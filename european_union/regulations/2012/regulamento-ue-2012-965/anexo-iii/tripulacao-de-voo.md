@@ -16,7 +16,7 @@ a) A composição da tripulação de voo e o número de tripulantes de voo nos p
 
 b) Sempre que requerido pelo tipo de operação, a tripulação de voo deve incluir um número adicional de tripulantes, que não poderá ser inferior ao especificado no manual de operações;
 
-c) Os tripulantes de voo devem ser titulares de uma licença e de qualificações emitidas ou reconhecidas em conformidade com o Regulamento (UE) n.º 1178/2011 da Comissão ([^18^](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0082)), adequadas às funções que lhes são atribuídas;
+c) Os tripulantes de voo devem ser titulares de uma licença e de qualificações emitidas ou reconhecidas em conformidade com o Regulamento (UE) n.º 1178/2011 da Comissão ([^18^](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0068)), adequadas às funções que lhes são atribuídas;
 
 d) Os tripulantes de voo podem ser substituídos durante o voo, nas suas funções aos comandos, por outros tripulantes devidamente qualificados para o efeito;
 
@@ -26,23 +26,29 @@ e) Ao contratar tripulantes de voo que prestam serviços por conta própria ou a
 
 2) As limitações em matéria de tempos de voo e de serviço aplicáveis e os requisitos em matéria de repouso.
 
-a) Nos termos do anexo IV, ponto 8.e, do Regulamento (CE) n.º 216/2008, o operador deve designar, de entre os membros da tripulação de voo, um piloto com a qualificação de piloto-comandante, de acordo com o anexo I (Parte-FCL) do Regulamento (UE) n.º 1178/2011, [**►M1**](http://publications.europa.eu/resource/celex/32013R0800) como piloto-comandante ou, nas operações de transporte aéreo comercial, como comandante;**◄**
+f) No caso das operações de helicópteros devem ser cumpridos requisitos específicos:
 
-b) O operador só pode designar um tripulante de voo como piloto-comandante/comandante se este tiver:
+1) Ser titular de um certificado que comprove a conclusão satisfatória de um curso sobre cooperação em tripulação múltipla (MCC) em helicópteros, em conformidade com o Regulamento (UE) n.º 1178/2011; ou
 
-1) O nível mínimo de experiência especificado no manual de operações;
+2) Ter pelo menos 500 horas de voo como piloto em operações multipiloto.
 
-2) Conhecimento adequado da rota ou área a sobrevoar e dos aeródromos a utilizar, incluindo dos aeródromos alternativos, bem como das instalações e dos procedimentos a aplicar;
+a) Nos termos do anexo V, ponto 8.6, do Regulamento (UE) 2018/1139, o operador deve designar, de entre os membros da tripulação de voo, um piloto com a qualificação de piloto-comandante, de acordo com o anexo I (Parte-FCL) do Regulamento (UE) n.º 1178/2011, como piloto-comandante ou, nas operações de transporte aéreo comercial, como comandante.
 
-3) No caso das operações com tripulações múltiplas, concluído um curso de comando ministrado pelo operador, se passar da categoria de copiloto para a de piloto-comandante/comandante;
+b) O operador só deverá designar um membro da tripulação de voo para desempenhar as funções de piloto-comandante/comandante se forem aplicáveis todas as seguintes condições:
 
-c) [**►M4**](http://publications.europa.eu/resource/celex/32014R0379) No caso das operações comerciais com aviões e helicópteros,**◄**o piloto-comandante/comandante ou piloto em quem possa ser delegada a condução do voo deve ter concluído uma formação inicial de familiarização com a rota ou área a sobrevoar, bem como com os aeródromos, as instalações e os procedimentos a aplicar. Para manter atualizados os conhecimentos sobre a rota/área e sobre o aeródromo, deve efetuar pelo menos uma operação nessa rota ou área ou com destino a esse aeródromo em cada período de 12 meses;
+1) O tripulante de voo tem o nível mínimo de experiência especificado no manual de operações;
 
-d) A alínea c) não se aplica nos seguintes casos:
+2) O tripulante de voo tem conhecimentos adequados da rota ou área a sobrevoar e dos aeródromos, incluindo aeródromos alternativos, instalações e procedimentos a utilizar;
 
-1) Aviões da classe de desempenho B envolvidos em operações de transporte aéreo comercial VFR realizadas durante o dia; e
+3) No caso de operações com tripulação múltipla, o tripulante de voo concluiu um curso de comando ministrado pelo operador se for promovido de copiloto para piloto em comando/comandante.
 
-2) Operações de transporte aéreo comercial de passageiros realizadas durante o dia e de acordo com as regras de voo visual (VFR), com início e fim no mesmo aeródromo ou local de operação ou numa área local especificada pela autoridade competente, com helicópteros diferentes dos helicópteros a motor complexos, monomotor, e uma MOPSC de cinco lugares.
+c) No caso das operações comerciais com aviões e helicópteros, o piloto-comandante/comandante ou piloto em quem possa ser delegada a condução do voo deve ter concluído uma formação inicial de familiarização com a rota ou área a sobrevoar, bem como com os aeródromos, as instalações e os procedimentos a aplicar e manterá atualizados os seus conhecimentos da seguinte forma:
+
+1) A validade dos conhecimentos do aeródromo deve ser mantida efetuando, pelo menos, uma operação no aeródromo no prazo de 12 meses de calendário.
+
+2) Os conhecimentos sobre itinerários ou áreas devem ser mantidos efetuando pelo menos uma operação nessa rota ou área em cada período de 36 meses. Além disso, é exigida formação de reciclagem em matéria de conhecimentos sobre essas rotas ou áreas se não operar nas mesmas durante 12 meses no período de 36 meses.
+
+d) Não obstante o disposto na alínea c), no caso de operações VFR diurnas com aviões e helicópteros das classes de desempenho B e C, a formação de familiarização com a rota e os aeródromos pode ser substituída por formação de familiarização com a área.
 
 Sempre que, num projeto de avião, esteja previsto um posto de técnico de voo separado, a tripulação de voo deve incluir um tripulante devidamente qualificado nos termos da regulamentação nacional aplicável.
 
@@ -58,33 +64,49 @@ a) No caso das operações com aviões ou helicópteros, os tripulantes de voo d
 
 b) O curso de conversão do operador deve incluir formação sobre o equipamento da aeronave, conforme pertinente para as funções a desempenhar pelo tripulante de voo.
 
-a) Os tripulantes de voo devem completar uma formação em diferenças ou de familiarização, conforme previsto no anexo I (Parte-FCL) do Regulamento (UE) n.º 1178/2011, e em caso da mudança de equipamento ou de procedimentos que exijam a aquisição de conhecimentos adicionais sobre os tipos ou variantes correntemente operados;
+a) Os tripulantes de voo devem concluir formação em diferenças ou familiarização quando exigido pelo anexo I (parte FCL) do Regulamento (UE) n.º 1178/2011.
 
-b) O manual de operações deve especificar em que circunstâncias é necessário concluir uma formação em diferenças ou de familiarização.
+b) Os tripulantes de voo devem completar a formação em equipamento e procedimentos quando mudarem de equipamento ou mudarem de procedimentos que exijam conhecimentos adicionais sobre os tipos ou variantes correntemente operados.
 
-a) Os tripulantes de voo devem concluir, todos os anos, uma formação periódica de voo e de assistência em terra pertinente para o tipo ou variante de aeronave em que desempenham funções, incluindo sobre a localização e o manuseamento de todos os equipamentos de emergência e de segurança;
+c) O manual de operações deve especificar o momento em que essa formação ou familiarização ou equipamento e procedimentos são necessários.
+
+a) Cada tripulante de voo deve completar uma formação anual contínua em voo e em terra relevante para o tipo ou variante da aeronave em que opera, incluindo formação sobre a localização e a utilização de todo o equipamento de segurança e de emergência a bordo da aeronave.
 
 b) Os tripulantes de voo devem efetuar provas periódicas para comprovar a sua competência para aplicar os procedimentos normais, anormais e de emergência.
 
 Os tripulantes de voo com possibilidade de ser nomeados para realizar operações em qualquer dos postos de pilotagem devem completar a formação e os controlos adequados, conforme indicado no manual de operações.
 
-a) Os tripulantes de voo que realizam operações em mais de um tipo ou variante de aeronave devem cumprir os requisitos da presente subparte para cada tipo ou variante, salvo se forem definidos créditos no que respeita aos requisitos relativos à formação, aos controlos e à experiência recente na parte obrigatória dos dados de adequação operacional estabelecidos em conformidade com o Regulamento (UE) n.º 748/2012 para os tipos ou variantes em causa;
+a) Os tripulantes de voo que realizam operações em mais de um tipo ou variante de aeronave devem cumprir os requisitos da presente subparte para cada tipo ou variante, salvo se forem definidos créditos no que respeita aos requisitos relativos à formação, aos controlos e à experiência recente na parte obrigatória dos dados de adequação operacional estabelecidos em conformidade com o Regulamento (UE) n.º 748/2012 para os tipos ou variantes em causa.
 
-b) O manual de operações deve especificar os procedimentos adequados e/ou as restrições operacionais no caso das operações realizadas em mais de um tipo ou variante de aeronave.
+b) O operador pode definir grupos de tipos de helicópteros monomotor. Uma verificação de proficiência de operador num tipo será válida para todos os outros tipos do grupo se estiverem preenchidas ambas as seguintes condições:
 
-a) Toda a formação, controlos e avaliação requeridos nesta secção devem ser realizados em conformidade com os programas e planos de formação estabelecidos pelo operador no manual de operações;
+1) O grupo inclui apenas helicópteros monomotor de turbina operados em VFR ou apenas helicópteros monomotor de pistão operados em VFR;
+
+2) Para as operações CAT, devem ser realizados pelo menos dois controlos de proficiência do operador por tipo num ciclo de 3 anos.
+
+c) No caso de operações especializadas, os elementos da formação de aeronave/FSTD e o controlo de proficiência do operador que abranjam os aspetos relevantes associados à tarefa especializada e não estejam relacionados com o tipo ou grupo de tipos podem ser creditados aos outros grupos ou tipos, com base numa avaliação dos riscos efetuada pelo operador.
+
+d) Para operações em mais do que um tipo ou variante de helicóptero utilizadas para realizar operações suficientemente análogas, se as provas de voo de linha alternarem entre tipos ou variantes, cada uma deve revalidar a prova de voo de linha para os outros tipos ou variantes de helicópteros.
+
+e) O manual de operações deve especificar os procedimentos adequados e as restrições operacionais no caso das operações realizadas em mais de um tipo ou variante de aeronave.
+
+a) Toda a formação, controlos e avaliação requeridos nesta secção devem ser realizados em conformidade com os programas e planos de formação estabelecidos pelo operador no manual de operações.
 
 b) Ao estabelecer os programas e planos de formação, o operador deve incluir os elementos pertinentes definidos na parte obrigatória dos dados de adequação operacional estabelecidos em conformidade com o Regulamento (UE) n.º 748/2012.
 
-c) No caso das operações CAT, os programas de formação e de controlo, incluindo os módulos dos cursos e o uso de dispositivos individuais de treino de simulação de voo (FSTD), devem ser aprovados pela autoridade competente.
+c) No caso das operações CAT, os programas de formação e verificação, incluindo os programas e a utilização dos meios para executar o programa, tais como dispositivos individuais de treino de simulação de voo (FSTD) e outras soluções de treino, devem ser aprovados pela autoridade competente.
 
-d) Os FSTD devem ser réplicas o mais aproximadas possível das aeronaves utilizadas pelo operador. As diferenças entre os FSTD e as aeronaves devem ser descritas e tratadas numa sessão de informação ou ação de formação, conforme adequado.
+d) O FSTD utilizado para cumprir os requisitos da presente subparte deve ser qualificado em conformidade com o Regulamento (UE) n.º 1178/2011 e, na medida do possível, deve reproduzir a aeronave utilizada pelo operador. As diferenças entre os FSTD e as aeronaves devem ser descritas e tratadas numa sessão de informação ou ação de formação, conforme adequado.
 
 e) O operador deve instituir um sistema para monitorização adequada das alterações aos FSTD e garantir que essas alterações não afetam a adequação dos programas de formação.
 
+f) O operador deve monitorizar a validade de cada formação contínua e dos controlos.
+
+g) Os períodos de validade exigidos na presente subparte contam a partir do final do mês em que foi concluída a atualização, a formação ou o controlo.
+
 a) Toda a formação, controlos e avaliação requeridos nesta secção devem ser realizados por pessoal devidamente qualificado.
 
-b) No caso da formação e dos controlos de voo e em simulador de voo, o pessoal que ministra a formação e efetua os controlos deve ser qualificado nos termos do anexo I (parte FCL) do Regulamento (UE) n.º 1178/2011.
+b) No caso da formação e dos controlos de voo e em simulador de voo e da avaliação, o pessoal que ministra a formação e efetua os controlos ou a avaliação deve ser qualificado nos termos do anexo I (parte FCL) do Regulamento (UE) n.º 1178/2011. Além disso, o pessoal que ministra formação e realiza controlos para operações especializadas deve possuir as qualificações adequadas para a operação em causa.
 
 c) No que respeita ao programa EBT, o pessoal encarregado da avaliação e formação deve:
 
@@ -93,6 +115,24 @@ c) No que respeita ao programa EBT, o pessoal encarregado da avaliação e forma
 2) completar o programa de estandardização do instrutor EBT do operador. Tal incluirá um programa de estandardização inicial e um programa de estandardização periódica.
 
 d) Sem prejuízo do disposto na alínea b), a avaliação de competência de linha deve ser efetuada por um comandante devidamente qualificado nomeado pelo operador e estandardizado nos conceitos EBT e na avaliação de competências (avaliador de linha).
+
+e) Não obstante o disposto na alínea b), a formação em aeronave/FSTD e o controlo de proficiência do operador podem ser realizados por um comandante devidamente qualificado titular de um certificado FI/TRI/SFI e nomeado pelo operador para qualquer uma das seguintes operações:
+
+1) Operações CAT de helicópteros que satisfaçam os critérios definidos na subsecção ORO.FC.005, alínea b), ponto 2;
+
+2) Operações CAT de helicópteros que não sejam helicópteros a motor complexos, diurnas e em rotas navegadas por referências visuais ao terreno;
+
+3) Operações CAT de aviões da classe de desempenho B que não satisfaçam os critérios definidos na subsecção ORO.FC.005, alínea b), ponto 1.
+
+f) Não obstante o disposto na alínea b), a formação em aeronave/FSTD e a demonstração de competência/controlo de proficiência do operador podem ser realizados por um piloto-comandante/comandante devidamente qualificado nomeado pelo operador para qualquer das seguintes operações:
+
+1) Operações especializadas;
+
+2) Operações CAT de aviões que satisfaçam os critérios definidos na subsecção ORO.FC.005, alínea b), ponto 2.
+
+g) Não obstante o disposto na alínea b), o controlo de linha pode ser efetuado por um comandante devidamente qualificado, nomeado pelo operador.
+
+h) O operador deve informar a autoridade competente sobre as pessoas nomeadas nos termos das alíneas e) a g).
 
 a) A tripulação de voo não deve incluir mais de um tripulante inexperiente;
 
@@ -105,14 +145,6 @@ c) No caso das operações de aviões de acordo com regras de voo por instrument
 2) Os aviões não abrangidos pela alínea c), ponto 1), podem efetuar operações com uma tripulação mínima composta por dois pilotos, salvo se forem cumpridos os requisitos da secção ORO.FC.202, caso em que podem efetuar operações monopiloto;
 
 d) No caso das operações de helicópteros devem ser cumpridos requisitos específicos:
-
-1) Nas operações de helicópteros com uma MOPSC superior a 19 lugares de passageiros e nas operações IFR de helicópteros com uma MOPSC superior a nove lugares de passageiros:
-
-i) a tripulação de voo mínima deve ser composta por dois pilotos, e
-
-ii) o comandante deve ser titular de uma licença de piloto de linha aérea (helicópteros) (ATPL(H)) e de uma qualificação de voo por instrumentos emitidas em conformidade com o anexo I (Parte-FCL) do Regulamento (UE) n.º 1178/2011.
-
-2) As operações não abrangidas pela alínea d), ponto 1), podem ser monopiloto no caso dos voos IFR ou noturnos, desde que sejam cumpridos os requisitos definidos na secção ORO.FC.202.
 
 a) O comandante pode delegar a condução do voo:
 
@@ -142,7 +174,7 @@ iii) formação periódica e controlos, de acordo com a secção ORO.FC.230, exc
 
 c) Um técnico de voo pode ser substituído em voo por um tripulante de voo devidamente qualificado em conformidade com as regras nacionais aplicáveis.
 
-Para poderem ser realizadas operações IFR ou noturnas com uma tripulação de voo mínima composta por um único piloto, conforme previsto na secção ORO.FC.200, alíneas c), ponto 2), e d), ponto 2), devem ser cumpridos os seguintes requisitos:
+Para poder voar em IFR ou em voos noturnos com uma tripulação de voo mínima de um piloto, deve ser cumprido o seguinte:
 
 a) O operador deve incluir, no manual de operações, um programa de formação periódica e de conversão de pilotos, que inclua os requisitos adicionais para operações monopiloto. O piloto deve concluir uma formação sobre os procedimentos do operador, em especial nas seguintes matérias:
 
@@ -160,7 +192,7 @@ a) O operador deve incluir, no manual de operações, um programa de formação 
 
 7) Gestão de tripulações, no caso das operações monopiloto;
 
-b) Os controlos periódicas previstos na secção ORO.FC.230 devem ser efetuados no âmbito de operações monopiloto, no tipo ou classe de aeronave em causa, num ambiente representativo da operação;
+b) INTENCIONALMENTE DEIXADO EM BRANCO
 
 c) No que diz respeito às operações IFR com aviões, o piloto deve:
 
@@ -220,7 +252,7 @@ c) Se os tripulantes de voo não tiverem previamente recebido formação teóric
 
 a) A formação CRM deve ser integrada no curso de formação de conversão do operador;
 
-b) Após terem iniciado o curso de conversão do operador, os tripulantes de voo não devem ser destacados para desempenhar funções de voo noutros tipos ou classes de aeronaves até completarem ou terminarem o curso. Os tripulantes de bordo que apenas realizam operações com aviões da classe de desempenho B podem ser destacados para voos de outros tipos de aviões da classe de desempenho B durante os cursos de conversão na medida do necessário para prossecução das operações;
+b) Após terem iniciado o curso de conversão do operador, os tripulantes de voo não devem ser destacados para desempenhar funções de voo noutros tipos ou classes de aeronaves até completarem ou terminarem o curso. Os tripulantes de bordo que apenas realizam operações com aviões da classe de desempenho B podem ser destacados para voos de outros tipos de aviões da classe de desempenho B durante os cursos de conversão na medida do necessário para prossecução das operações; Os tripulantes podem ser afetados a voos em helicópteros monomotor durante um curso de conversão de operador num helicóptero monomotor, desde que a formação não seja afetada.
 
 c) A quantidade de formação requerida pelo tripulante de voo no âmbito do curso de conversão do operador deve ser determinada de acordo com as normas aplicáveis em matéria de qualificação e experiência especificadas no manual de operações, tendo em conta a formação e a experiência prévia do tripulante;
 
@@ -238,21 +270,21 @@ e) No caso dos aviões, os pilotos que sejam titulares de uma qualificação de 
 
 3) Efetuar as primeiras quatro operações de descolagem e de aterragem em voo de linha com supervisão no avião, sob a supervisão de um TRI(A) que ocupa o outro posto de pilotagem. Se forem definidos créditos na parte obrigatória dos dados de adequação operacional estabelecidos em conformidade com o Regulamento (UE) n.º 748/2012, o número de descolagens e de aterragens pode ser inferior.
 
-a) Os tripulantes de voo devem completar a formação periódica e os controlos pertinentes para o tipo ou variante de aeronave em que prestam serviço;
+f) Se as condições operacionais, como requerer um COA novo acrescentar um novo tipo ou uma nova classe de aeronave à frota, não permitirem que o operador cumpra os requisitos especificados na alínea d), o operador pode estabelecer um curso de conversão específico, que se destine provisoriamente a um número restrito de pilotos.
 
-b) *Controlo de proficiência do operador* 1) Os tripulantes de voo devem submeter-se aos controlos de proficiência do operador como parte do complemento normal de formação da tripulação para comprovar a sua competência para aplicarem os procedimentos normais, anormais e de emergência. 2) Nos casos em que o tripulante de voo é designado para operações IFR, os controlos de proficiência do operador devem ser efetuados sem referência visual exterior, conforme adequado. 3) Os controlos de proficiência do operador têm uma validade de seis meses. No caso das operações VFR diurnas de aviões da classe de desempenho B durante períodos não superiores a oito meses consecutivos, é suficiente um controlo de proficiência do operador. O controlo de proficiência deve ser efetuado antes de começar a realizar operações de transporte aéreo comercial. [▼M5](http://publications.europa.eu/resource/celex/32015R0140) 4) Os tripulantes de voo afetos a operações diurnas em rotas navegadas com referências visuais terrestres com helicópteros diferentes dos helicópteros a motor complexos podem concluir o controlo de proficiência do operador em apenas um dos tipos em causa. O controlo de proficiência do operador deve ser efetuado no tipo de aparelho que não for controlado há mais tempo. Os tipos de helicópteros em causa, passíveis de serem agrupados para efeitos do controlo de proficiência do operador, devem constar do manual de operações. 5) Sem prejuízo do disposto na subsecção ORO.FC.145, alínea a), ponto 2), para as operações realizadas no período diurno com helicópteros diferentes dos helicópteros a motor complexos em rotas navegadas com referências visuais terrestres e com aviões da classe de desempenho B, o controlo pode ser efetuado por um comandante devidamente qualificado, nomeado pelo operador, com formação nas matérias e em avaliação de competências CRM. O operador deve informar a autoridade competente sobre as pessoas nomeadas. [▼B](http://publications.europa.eu/resource/celex/32012R0965)
+1) Cada membro da tripulação de voo será submetido a controlos de proficiência do operador, como parte de um complemento normal da tripulação de voo.
 
-c) *Prova de voo de linha* 1) Cada tripulante de voo deve efetuar uma prova de voo de linha a bordo da aeronave para demonstrar a sua competência na condução das operações de voos de linha normais descritas no manual de operações. O período de validade da prova de voo de linha é de 12 meses. 2) Sem prejuízo do disposto na secção ORO.FC.145, alínea a), subalínea 2), as provas de voo de linha podem ser conduzidas por um comandante devidamente qualificado, nomeado pelo operador, com formação nas matérias e em avaliação de competências CRM;
+2) Nos casos em que o tripulante de voo é designado para operações IFR, os controlos de proficiência do operador devem ser efetuados sem referência visual exterior, conforme adequado.
 
-d) *Formação sobre equipamento de segurança e de emergência e controlos* Os tripulantes de voo devem completar uma formação e passar nos controlos relativamente à localização e utilização do equipamento de segurança e de emergência transportado a bordo. Os controlos relativos ao equipamento de segurança e de emergência têm um período de validade de 12 meses;
+3) Os controlos de proficiência do operador têm uma validade de 6 meses. No caso das operações VFR diurnas de aviões da classe de desempenho B durante períodos não superiores a oito meses consecutivos, é suficiente um controlo de proficiência do operador. O controlo de proficiência deve ser realizado antes de iniciar as operações CAT.
 
-e) *Formação em CRM* 1) Todas as fases adequadas da formação periódica devem integrar módulos de CRM. 2) Os tripulantes de voo devem efetuar uma formação em CRM composta por módulos específicos. Os temas mais importantes da formação em CRM devem constar de sessões de formação por módulos distribuídos tão uniformemente quanto possível por cada período de três anos;
+Cada tripulante de voo deve efetuar uma prova de voo de linha na aeronave. O período de validade da prova de voo de linha é de 12 meses.
 
-f) Os tripulantes de voo devem receber formação em terra e em voo num FSTD ou numa aeronave, ou uma combinação da formação num FSTD e numa aeronave, no mínimo de 12 em 12 meses;
+Cada tripulante de voo deve concluir formação contínua e controlos sobre a localização e a utilização de todo o equipamento de segurança e de emergência a bordo da aeronave. Os controlos e a formação relativos ao equipamento de segurança e de emergência têm um período de validade de 12 meses;
 
-g) Os prazos de validade indicados na alínea b), ponto 3), e nas alíneas c) e d), começam a contar a partir do final do mês em que foi efetuado o controlo;
+1) Todas as fases adequadas da formação periódica devem incluir módulos de CRM;
 
-h) Quando a formação ou os controlos requeridos acima forem realizados nos três últimos meses de validade da formação, o novo prazo de validade começa a contar a partir da data de termo inicial.
+2) Os tripulantes de voo devem efetuar uma formação em CRM composta por módulos específicos. Os temas mais importantes da formação em CRM devem constar de sessões de formação por módulos distribuídos tão uniformemente quanto possível por cada período de três anos;
 
 a) PROGRAMA EBT
 
@@ -412,25 +444,27 @@ b) Os tópicos de avaliação e formação devem ser:
 
 3) relevantes para o tipo ou variante de aeronave em que o piloto opera.
 
-a) Os comandantes cujas funções obrigam a realizar operações em qualquer dos postos de pilotagem e que desempenham as funções de copiloto, ou os comandantes que ministram formação ou efetuam controlos, devem completar uma formação adicional e submeter-se aos controlos especificados no manual de operações. O controlo pode ser realizado juntamente com o controlo de proficiência do operador prescrito na secção ORO.FC.230, alínea b), ou no programa EBT prescrito na secção ORO.FC.231.
+a) Os comandantes de aviões cujas funções requeiram a sua operação no posto de piloto e o desempenho das funções de copiloto, ou os comandantes necessários para efetuarem formação ou controlos, devem concluir formação e controlos adicionais para assegurar que são capazes de efetuar os procedimentos normais, anormais e de emergência relevantes a partir de qualquer um dos postos. A formação e os controlos devem ser especificados no manual de operações. O controlo pode ser realizado juntamente com o controlo de proficiência do operador prescrito na subsecção ORO.FC.230, alínea b), ou no programa EBT prescrito na subsecção ORO.FC.231.
 
 b) A formação adicional e os controlos devem abranger, pelo menos, as seguintes situações:
 
 1) Falha de motor durante a descolagem;
 
-2) Aproximação e volta de pista com um motor inoperacional; e
+2) Aproximação e volta de pista com um motor inoperacional; e ainda
 
 3) Aterragem com um motor inoperacional;
 
-c) No caso dos helicópteros, os comandantes devem também submeter-se a controlos de proficiência de forma alternada, tanto no lugar da esquerda como no lugar da direita, desde que, quando o controlo de proficiência para qualificação de tipo for combinado com o controlo de proficiência do operador, a formação e os controlos sejam efetuados no lugar que o comandante ocupa normalmente;
+c) O prazo de validade é de 12 meses. Para os operadores com um programa EBT aprovado, a validade é determinada pelos tópicos de avaliação e formação em conformidade com a subsecção ORO.FC.232.
 
-d) Em caso de manobras com avaria no motor, as falhas de motor do avião devem ser simuladas;
+d) Ao operar no posto de copiloto, os controlos exigidos pela subsecção ORO.FC.230 ou a avaliação e formação exigidas pela subsecção OR.FC.231 para operar no posto de comandante devem, além disso, ser válidos e atualizados.
 
-e) Quando realiza operações no lugar do copiloto, os controlos requeridos pela secção ORO.FC.230 para realizar operações no lugar de comandante devem, além disso, estar válidos e atualizados;
+e) O piloto que substitui o comandante deve ter demonstrado, em simultâneo com os controlos de proficiência de operador previstos na subsecção ORO.FC.230, alínea b), ou com a avaliação e formação exigidas pela subsecção ORO.FC.231, a prática de exercícios e procedimentos que normalmente não seriam da sua responsabilidade. Quando as diferenças entre os lugares da direita e da esquerda não são significativas, a experiência prática pode ser adquirida em qualquer dos lugares.
 
-f) O piloto que substitui o comandante deve ter experiência prática comprovada, concordante com os controlos de proficiência do operador prescritos na secção ORO.FC.230, alínea b), de exercícios e procedimentos que, por norma, não seriam da sua responsabilidade. Quando as diferenças entre os lugares da direita e da esquerda não são significativas, a experiência prática pode ser adquirida em qualquer dos lugares;
+f) O piloto, com exceção do comandante, que ocupe o lugar do comandante deverá demonstrar prática de exercícios e procedimentos, concomitante com os controlos de proficiência de operador previstos na subsecção ORO.FC.230, alínea b), ou com a avaliação e formação exigidas pela subsecção ORO.FC.231, que são da responsabilidade do comandante, atuando na qualidade de piloto-monitor. Quando as diferenças entre os lugares da direita e da esquerda não são significativas, a experiência prática pode ser adquirida em qualquer dos lugares.
 
-g) O piloto, que não o comandante, que ocupa o lugar de comandante, deve ter experiência prática comprovada de exercícios e procedimentos, concordante com os controlos de proficiência do operador prescritos na secção ORO.FC.230, alínea b), que são da responsabilidade do comandante quando age na qualidade de piloto-monitor. Quando as diferenças entre os lugares da direita e da esquerda não são significativas, a experiência prática pode ser adquirida em qualquer dos lugares.
+a) Os pilotos de helicópteros cujas funções requeiram a sua operação em qualquer dos postos de pilotagem devem concluir formação e controlos adicionais para assegurar que são capazes de efetuar os procedimentos normais, anormais e de emergência relevantes a partir de qualquer um dos postos. O prazo de validade desta qualificação é de 12 meses.
+
+b) Considera-se que os FI ou TRI atuais do tipo relevante satisfazem o requisito da alínea a) se tiverem tido uma atividade FI ou TRI nos últimos 6 meses nesse tipo e no helicóptero.
 
 a) Os procedimentos ou restrições operacionais estabelecidos no manual de operações e aprovados pela autoridade competente, para qualquer operação realizada em mais do que um tipo ou variante de aparelho, devem abranger:
 
@@ -442,37 +476,45 @@ a) Os procedimentos ou restrições operacionais estabelecidos no manual de oper
 
 4) Todos os requisitos em termos de experiência recente aplicáveis a cada tipo ou variante;
 
-b) Se um tripulante de voo realizar operações com aviões e helicópteros, deve limitar-se a realizar apenas operações num único tipo de avião e num único tipo de helicóptero;
+b) INTENCIONALMENTE DEIXADO EM BRANCO
 
-c) A alínea a) não se aplica às operações com aviões da classe de desempenho B limitadas a classes de aviões monopiloto com motores alternativos em operações VFR diurnas. A alínea b) não se aplica às operações realizadas com aviões da classe de desempenho B limitadas a classes de aviões monopiloto com motores alternativos.
+c) A alínea a) não se aplica às operações com aviões da classe de desempenho B limitadas a classes de aviões monopiloto com motores alternativos em operações VFR diurnas.
 
 a) Os operadores de aviões com experiência adequada podem substituir um ou mais dos seguintes requisitos em matéria de formação e de controlos da tripulação de voo por um programa alternativo de formação e qualificação (ATQP) aprovado pela autoridade competente:
 
-1) Secção SPA.LVO.120 relativa à formação e às qualificações da tripulação de voo;
+1) Definido na subsecção SPA.LVO.120 relativa à formação e qualificações da tripulação de voo;
 
-2) Formação de conversão e controlos;
+2) Definido na subsecção ORO.FC.220 sobre formação e controlos de conversão;
 
-3) Formação em diferenças e formação de familiarização;
+3) Definido na subsecção ORO.FC.125 sobre formação em diferenças, familiarização e formação em equipamento e procedimentos;
 
-4) Curso de comando;
+4) Definido na subsecção ORO.FC.205 relativa ao curso de comando;
 
-5) Formação periódica e controlos; e
+5) Definido na subsecção ORO.FC.230 relativa à formação contínua e aos controlos; e ainda
 
-6) Realização de operações em mais de um tipo ou variante;
+6) Definido na subsecção ORO.FC.240 relativa à operação em mais de um tipo ou variante.
 
-b) O ATPQ deve incluir formação e controlos de modo a estabelecer e manter pelo menos um nível de proficiência equivalente ao alcançado se for cumprido o disposto nas secções ORO.FC.220 e ORO.FC.230. Previamente à aprovação do ATPQ pela autoridade competente, deve ser demonstrado o nível de proficiência da tripulação de voo em termos de formação e qualificações;
+b) O ATPQ deve incluir formação e controlos de modo a estabelecer e manter pelo menos um nível de proficiência equivalente ao alcançado se for cumprido o disposto nas secções ORO.FC.220 e ORO.FC.230. Previamente à aprovação do ATPQ pela autoridade competente, deve ser demonstrado o nível de proficiência da tripulação de voo em termos de formação e qualificações.
 
-c) O operador que apresenta um pedido de aprovação de um ATPQ deve facultar à autoridade competente um plano de execução, incluindo uma descrição do nível de proficiência a alcançar pela tripulação de voo em termos de formação e qualificações;
+c) O operador que apresenta um pedido de aprovação de um ATPQ deve facultar à autoridade competente um plano de execução, incluindo uma descrição do nível de proficiência a alcançar pela tripulação de voo em termos de formação e qualificações.
 
-d) Além dos controlos previstos nas secções ORO.FC.230 e FCL.060 do anexo I (Parte-FCL) do Regulamento (UE) n.º 1178/2011, os tripulantes de voo devem passar num teste orientado para os voos de linha (LOE) realizado num FSTD. O LOE tem um prazo de validade de 12 meses. O prazo de validade começa a contar a partir do final do mês em que foi efetuado o teste. Se o LOE for realizado nos três últimos meses do prazo de validade, o novo prazo de validade começa a contar a partir da data de termo inicial;
+d) Além dos controlos previstos nas secções ORO.FC.230 e FCL.060 do anexo I (Parte-FCL) do Regulamento (UE) n.º 1178/2011, os tripulantes de voo devem passar num teste orientado para os voos de linha (LOE) realizado num FSTD. O LOE tem um prazo de validade de 12 meses. O LOE está concluído quando estiverem preenchidas ambas as seguintes condições:
 
-e) Após dois anos de operações com um ATQP aprovado, o operador pode, mediante aprovação da autoridade competente, prorrogar a validade dos controlos previstos na secção ORO.FC.230, do seguinte modo:
+1) O programa do LOE está concluído; e ainda
 
-1) Controlo de proficiência do operador – 12 meses. O prazo de validade começa a contar a partir do final do mês em que foi efetuado o controlo. Se o controlo for efetuado nos três últimos meses do prazo de validade, o novo prazo de validade começa a contar a partir da data de termo inicial.
+2) O tripulante de voo demonstrou um nível de desempenho aceitável.
 
-2) Provas de voo de linha – 24 meses. O prazo de validade começa a contar a partir do final do mês em que foi realizada a prova. Se a prova for efetuada nos seis últimos meses do prazo de validade, o novo prazo de validade começa a contar a partir da data de termo inicial.
+e) Após dois anos de operações com um ATQP aprovado, o operador pode, mediante aprovação da autoridade competente, prorrogar a validade dos controlos previstos na subsecção ORO.FC.230 do seguinte modo:
 
-3) Controlos relativos ao equipamento de emergência e de segurança – 24 meses. O prazo de validade começa a contar a partir do final do mês em que foi efetuado o controlo. Se o controlo for efetuado nos 6 últimos meses do prazo de validade, o novo prazo de validade começa a contar a partir da data de termo inicial.
+1) Controlo de proficiência do operador – 12 meses.
+
+2) Prova de voo de linha – 24 meses.
+
+3) Controlos relativos ao equipamento de emergência e de segurança – 24 meses.
+
+f) Os tripulantes de voo devem efetuar uma formação em CRM composta por módulos específicos. Os temas mais importantes da formação em CRM devem constar de sessões de formação por módulos distribuídos tão uniformemente quanto possível por cada período de três anos.
+
+g) O programa alternativo de formação e qualificação (ATQP) deve incluir 48 horas num FSTD para cada tripulante de voo, distribuídas uniformemente ao longo de um programa de 3 anos. O operador pode reduzir o número de horas de FSTD, que não deverá ser inferior a 36 horas, desde que demonstre que o nível de segurança alcançado é equivalente ao do programa que o ATQP pode substituir em conformidade com a alínea a).
 
 a) Os titulares de licenças CPL(A) (aviões) só podem exercer as funções de comandante de aviões monopiloto de transporte aéreo comercial se for respeitada uma das seguintes condições:
 
@@ -484,9 +526,9 @@ a) Os titulares de licenças CPL(A) (aviões) só podem exercer as funções de 
 
 b) No caso dos aviões da classe de desempenho B envolvidos em operações VFR diurnas, a alínea a), ponto 1), não se aplica.
 
-a) Os titulares de licenças CPL(H) (helicópteros) só podem realizar operações como comandantes de helicópteros monopiloto de transporte aéreo comercial se:
+a) Os titulares de uma CPL (H) (helicóptero) só devem desempenhar as funções de comandantes em operações CAT num helicóptero monopiloto:
 
-1) Caso realizem operações IFR, tiverem um mínimo de 700 horas de tempo de voo em helicópteros, incluindo 300 horas como piloto-comandante. O total de horas inclui 100 horas de voo IFR. As 300 horas como piloto-comandante podem ser substituídas por horas de operação como copiloto no âmbito de um sistema de tripulação multi-piloto previsto no manual de operações, em que duas horas de tempo de voo como copiloto correspondem a uma hora de tempo de voo como piloto-comandante;
+1) Caso realizem operações IFR, se tiverem um mínimo de 700 horas de tempo de voo em helicópteros, incluindo 300 horas como piloto-comandante. O tempo total de voo em helicópteros deve incluir 100 horas de tempo de voo segundo as regras de voo por instrumentos (IFR). Até 50 horas de tempo por instrumentos executadas numa qualificação FFS(H) de nível B ou FTD de nível 3 ou superior para formação de instrumentos podem ser creditadas para perfazer as 100 horas. As 300 horas como piloto-comandante podem ser substituídas por horas de operação como copiloto no âmbito de um sistema de tripulação multipiloto previsto no manual de operações, em que 2 horas de tempo de voo como copiloto correspondem a 1 hora de tempo de voo como piloto-comandante;
 
 2) Caso realizem operações noturnas em condições meteorológicas visuais (VMC), tiverem:
 
@@ -494,8 +536,12 @@ i) uma qualificação de voo por instrumentos válida, ou
 
 ii) 300 horas de tempo de voo em helicópteros, incluindo 100 horas como piloto-comandante e 10 horas como piloto em condições de voo noturno.
 
-a) Os tripulantes de voo devem submeter-se aos controlos de proficiência do operador para comprovar a sua competência na aplicação dos procedimentos normais, anormais e de emergência, respeitantes aos aspetos pertinentes das atividades especializadas descritas no manual de operações.
+O curso de conversão do operador deve incluir testes de proficiência do operador.
+
+Se um tripulante de voo receber formação em equipamento e procedimentos que exija formação num FSTD adequado ou na aeronave, no que respeita aos procedimentos operacionais normalizados relacionados com uma operação especializada, os tripulantes de voo devem ser submetidos a testes de proficiência de operador.
+
+a) Cada tripulante de voo deve realizar formação de refrescamento e controlos de proficiência do operador. No caso de operações especializadas, a formação de refrescamento e os controlos devem abranger os aspetos pertinentes associados às tarefas especializadas descritas no manual de operações.
 
 b) É conveniente ter em conta os casos em que as operações são realizadas de acordo com as IFR ou durante a noite.
 
-c) Os controlos de proficiência do operador têm uma validade de 12 meses. O prazo de validade começa a contar a partir do final do mês em que foi efetuado o controlo. Se o controlo de proficiência do operador for efetuado nos três últimos meses do prazo de validade, o novo prazo de validade começa a contar a partir da data de termo inicial.
+c) Os controlos de proficiência do operador têm uma validade de 12 meses.

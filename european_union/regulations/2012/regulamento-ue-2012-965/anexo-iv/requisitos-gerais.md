@@ -4,9 +4,9 @@ A autoridade competente é a autoridade designada pelo Estado-Membro em que o op
 
 a) Os tripulantes são responsáveis pelo bom desempenho das suas funções:
 
-1) Ligadas à segurança da aeronave e dos seus ocupantes; e
+1) Relacionadas com a segurança da aeronave e dos seus ocupantes; e ainda
 
-2) Especificadas nas instruções e procedimentos que constam do manual de operações;
+2) Especificadas nas instruções e nos procedimentos constantes do manual de operações.
 
 b) O tripulante deve:
 
@@ -18,23 +18,25 @@ b) O tripulante deve:
 
 4) Respeitar todas as limitações de tempo de voo e de serviço (FTL) e cumprir todos os requisitos em matéria de repouso aplicáveis à sua atividade;
 
-5) Se prestarem serviços a mais de um operador:
+5) Se prestar serviços a mais de um operador, deve:
 
-i) conservar os registos individuais relativos a tempos de voo e de serviço, assim como a períodos de repouso, conforme previsto nos requisitos FTL aplicáveis, e
+i) Conservar os registos individuais relativos a tempos de voo e de serviço, assim como a períodos de repouso, conforme previsto nos requisitos FTL aplicáveis;
 
-ii) fornecer a cada operador os dados necessários para o planeamento das atividades em conformidade com os requisitos FTL aplicáveis;
+ii) Fornecer a cada operador os dados necessários para o planeamento das atividades em conformidade com os requisitos FTL aplicáveis; e ainda
 
-c) Os tripulantes não podem desempenhar funções a bordo de uma aeronave nos seguintes casos:
+iii) Fornecer a cada operador os dados necessários relativos às operações em mais do que um tipo ou variante.
+
+c) O tripulante não pode desempenhar funções a bordo de uma aeronave nos seguintes casos:
 
 1) Se estiver sob a influência de substâncias psicoativas ou incapacitado devido a ferimentos, fadiga, medicação, doença ou outras causas similares;
 
 2) Na sequência de um mergulho de profundidade ou de uma doação de sangue, salvo se já tiver decorrido um período de tempo razoável;
 
-3) Se não cumprirem os requisitos médicos aplicáveis;
+3) Se não cumprir os requisitos médicos aplicáveis;
 
-4) Se estiverem em dúvida sobre a sua capacidade para desempenhar as funções que lhe estão atribuídas; ou
+4) Se se colocarem dúvidas quanto à sua capacidade para desempenhar as funções que lhe estão atribuídas; ou
 
-5) Se tiverem conhecimento ou suspeitarem que sofrem de fadiga, conforme referido no anexo IV, ponto 7, alínea f), do Regulamento (CE) n.º 216/2008, ou se sentirem de algum modo incapacitados, a ponto de tal poder constituir um risco para a segurança do voo.
+5) Se tiver conhecimento ou suspeitar que sofre de fadiga, conforme previsto no anexo V, ponto 7.5, do Regulamento (UE) 2018/1139, ou se sentir de algum modo incapacitado, a ponto de poder representar um risco para a segurança do voo.
 
 a) Além de dever cumprir o disposto na secção CAT.GEN.MPA.100, o comandante:
 
@@ -300,7 +302,7 @@ d) O operador deve conservar e manter atualizada a documentação de que consta 
 
 e) Mediante decisão da autoridade competente, o operador deve disponibilizar todos os registos do equipamento de registo de voo que tenham sido conservados;
 
-f) Sem prejuízo do disposto no Regulamento (UE) n.º 996/2010 e no Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0088)):
+f) Sem prejuízo do disposto no Regulamento (UE) n.º 996/2010 e no Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0077)):
 
 1) Os registos sonoros de um equipamento de registo de voo não devem ser divulgados nem utilizados, exceto para garantir o bom funcionamento do equipamento, salvo se preenchidas todas as seguintes condições:
 

@@ -14,6 +14,10 @@ b) Sem prejuízo do disposto na alínea a) e salvo disposição em contrário co
 
 3) Operações locais com helicópteros,
 
+a) O operador deve estabelecer procedimentos para o controlo do altímetro antes de cada partida.
+
+b) O operador deve estabelecer procedimentos para a definição do altímetro para todas as fases do voo, que devem ter em conta os procedimentos estabelecidos pelo Estado do aeródromo ou do Estado do espaço aéreo, se aplicável.
+
 a) Os operadores devem utilizar apenas aeródromos e locais de operação adequados ao tipo de aeronave e de operação em causa.
 
 b) A utilização de locais de operação apenas se aplica:
@@ -22,55 +26,47 @@ b) A utilização de locais de operação apenas se aplica:
 
 2) Aos helicópteros.
 
-a) A utilização de um aeródromo isolado como aeródromo de destino de aviões exige a aprovação prévia da autoridade competente;
-
-b) Por aeródromo isolado entende-se um aeródromo relativamente ao qual a reserva alternativa e a reserva final de combustível requerida até ao aeródromo alternativo ao de destino mais próximo é superior:
-
-1) No caso dos aviões com motores alternativos, ao combustível necessário para voar durante 45 minutos mais 15 % do tempo de voo estimado em rota de cruzeiro ou duas horas, consoante o valor que for menor; ou
-
-2) No caso dos aviões com motor de turbina, ao combustível necessário para sobrevoar durante duas horas, a um consumo de cruzeiro normal, o aeródromo de destino, incluindo a reserva final de combustível.
-
 O operador considera um aeródromo adequado se, no momento em que está prevista a sua utilização, este estiver disponível e equipado com os serviços auxiliares necessários, designadamente serviços de tráfego aéreo (ATS), iluminação suficiente, comunicações, informação meteorológica, ajudas à navegação e serviços de emergência.
 
-a) O operador deve estabelecer os mínimos de operação em todos os aeródromos de partida, destino ou alternativos que tenha planeado utilizar. Esses mínimos não devem ser inferiores aos estabelecidos para esses aeródromos pelo Estado em que o aeródromo se encontra localizado, exceto se especificamente aprovados por aquele Estado. Qualquer aumento especificado pela autoridade competente deve ser aditado aos mínimos;
+a) O operador deve estabelecer mínimos de operação de aeródromo para cada aeródromo de partida, de destino ou alternativo que esteja previsto utilizar para assegurar a separação da aeronave do terreno e dos obstáculos e atenuar o risco de perda de referências visuais durante o segmento de voo visual das operações de aproximação por instrumentos.
 
-b) A utilização de colimadores de pilotagem frontal (HUD), de sistemas de aterragem por guiamento frontal (HUDLS) ou de sistemas de visibilidade melhorada (EVS) pode permitir operações em condições de visibilidade inferiores aos mínimos de operação do aeródromo, se aprovadas em conformidade com a secção SPA.LVO;
+b) O método utilizado para estabelecer os mínimos de operação dos aeródromos deve ter em conta todos os seguintes elementos:
 
-c) Ao estabelecer os mínimos de operação do aeródromo, o operador deve ter em conta:
+1) O tipo, desempenho e características de assistência da aeronave;
 
-1) O tipo, o desempenho e as características da assistência da aeronave;
+2) O equipamento disponível na aeronave para fins de navegação, aquisição de referências visuais e/ou controlo da trajetória de voo durante a descolagem, a aproximação, a aterragem e a aproximação falhada;
 
-2) A composição, as competências e a experiência da tripulação de voo;
+3) Quaisquer condições ou limitações indicadas no Manual de Voo da Aeronave (AFM);
 
-3) As dimensões e características das pistas e das áreas de aproximação final e de descolagem (FATO) que podem ser utilizadas;
+4) A experiência operacional relevante do operador;
 
-4) A adequação e o desempenho das ajudas visuais e não visuais disponíveis em terra;
+5) As dimensões e características das pistas e das áreas de aproximação final e de descolagem (FATO) que podem ser utilizadas;
 
-5) O equipamento disponível a bordo da aeronave para navegação e/ou controlo da trajetória de voo durante as operações de descolagem, aproximação, arredondamento, aterragem, rolagem e aproximação falhada;
+6) A adequação e o desempenho das ajudas visuais e não visuais e das infraestruturas disponíveis;
 
-6) Para calcular a distância livre de obstáculos, os obstáculos nas áreas de aproximação e de aproximação falhada e as áreas de subida necessárias para aplicação dos procedimentos de contingência;
+7) A altitude/altura livre de obstáculos (OCA/H) para os procedimentos de aproximação por instrumentos (IAP);
 
-7) A altitude/altura livre de obstáculos para os procedimentos de aproximação por instrumentos;
+8) Os obstáculos nas zonas de subida e as margens necessárias livres de obstáculos;
 
-8) Os meios para determinar e comunicar condições meteorológicas; e
+9) A composição da tripulação de voo, a sua competência e experiência;
 
-9) A técnica de voo a utilizar durante a aproximação final;
+10) Os IAP;
 
-d) O operador deve especificar no manual de operações o método de cálculo dos mínimos de operação do aeródromo;
+11) As características do aeródromo e os serviços de navegação aérea disponíveis (ANS);
 
-e) Em caso de procedimento específico de aproximação e aterragem, os mínimos só devem ser utilizados nas seguintes condições:
+12) Quaisquer mínimos que possam ser promulgados pelo Estado do aeródromo;
 
-1) Se o equipamento de terra constante do mapa requerido para o procedimento previsto estiver operacional;
+13) As condições prescritas nas especificações operacionais, incluindo eventuais aprovações específicas para operações de baixa visibilidade (LVO) ou operações com créditos operacionais;
 
-2) Se os sistemas da aeronave requeridos para o tipo de aproximação prevista estiverem operacionais;
+14) Quaisquer características não normalizadas do aeródromo, dos IAP ou do ambiente;
 
-3) Se forem cumpridos os critérios de desempenho requeridos para a aeronave; e
+c) O operador deve especificar no manual de operações o método de cálculo dos mínimos de operação do aeródromo.
 
-4) Se a tripulação tiver as qualificações adequadas.
+d) O método utilizado pelo operador para estabelecer os mínimos de operação do aeródromo e quaisquer alterações a esse método devem ser aprovados pela autoridade competente.
 
-a) Salvo autorização em contrário da autoridade competente para uma determinada aproximação a uma pista específica, todas as aproximações devem ser efetuadas como aproximações estabilizadas;
+a) Salvo autorização em contrário da autoridade competente para uma determinada operação de aproximação a uma pista específica, todas as operações de aproximação devem ser efetuadas como aproximações estabilizadas.
 
-b) Aproximações de não precisão 1) No caso das aproximações de não precisão, deve ser usada a técnica da aproximação final em descida contínua (CDFA). 2) Sem prejuízo do disposto no ponto 1), podem ser usadas outras técnica de aproximação para determinadas combinações aproximação/pista com a aprovação da autoridade competente. Nesse caso, o alcance visual na pista (RVR) mínimo aplicável deve: i) ser aumentado em 200 m no caso dos aviões das categorias A e B e em 400 m no caso dos aviões das categorias C e D, ou ii) no caso dos aeródromos em que existe um interesse público em manter as operações correntes e em que não pode ser aplicada a técnica CDFA, ser estabelecido e regularmente revisto pela autoridade competente, tendo em conta a experiência do operador, o programa de formação e as qualificações da tripulação de voo.
+b) A técnica de aproximação final de descida contínua (CDFA) deve ser utilizada para operações de aproximação utilizando procedimentos de aproximação de não precisão (NPA), exceto para as pistas específicas para as quais a autoridade competente tenha aprovado outra técnica de voo.
 
 a) O operador deve velar pelo cumprimento dos procedimentos estabelecidos pelo Estado do aeródromo para as partidas e as aproximações por instrumentos;
 
@@ -162,84 +158,6 @@ b) O método de cálculo das altitudes mínimas de voo deve ser aprovado pela au
 
 c) Em caso de discrepância entre as altitudes mínimas de voo estabelecidas pelo operador e pelo Estado sobrevoado, aplicam-se os valores mais elevados.
 
-a) O operador deve definir uma política de combustível para efeitos de planeamento de voo e de replaneamento em voo, de modo a garantir que todos os voos dispõem de combustível suficiente para realizar as operações planeadas e de reservas para cobrir desvios. A política de combustível ou as alterações da mesma requerem a aprovação prévia da autoridade competente.
-
-b) O operador deve certificar-se de que o planeamento dos voos se baseia, pelo menos:
-
-1) Nos procedimentos que constam do manual de operações e:
-
-i) nos dados fornecidos pelo fabricante da aeronave, ou
-
-ii) nos dados específicos da aeronave, obtidos através de um sistema de monitorização do consumo de combustível,
-
-2) Nas condições de operação do voo, incluindo:
-
-i) os dados de consumo de combustível da aeronave,
-
-ii) as massas previstas,
-
-iii) as condições meteorológicas expectáveis, e
-
-iv) os procedimentos do(s) prestador(es) de serviços de navegação aérea e as restrições;
-
-c) O operador deve assegurar que o cálculo pré-voo de combustível utilizável requerido para um voo inclui:
-
-1) O combustível necessário para a rolagem;
-
-2) O combustível de viagem;
-
-3) A reserva de combustível, que consiste no seguinte:
-
-i) combustível de contingência,
-
-ii) combustível alternativo, caso seja necessário utilizar um aeródromo alternativo de destino,
-
-iii) reserva final de combustível, e
-
-iv) combustível adicional, se necessário para o tipo de operação,
-
-4) O combustível extra, se exigido pelo comandante;
-
-d) O operador deve assegurar que os procedimentos de replaneamento em voo para calcular o combustível utilizável requerido no caso de um voo ter de prosseguir numa rota ou para um aeródromo de destino diferente do inicialmente planeado incluem:
-
-1) O combustível de viagem para a parte remanescente do voo; e
-
-2) A reserva de combustível, que consiste no seguinte:
-
-i) combustível de contingência,
-
-ii) combustível alternativo, caso seja necessário utilizar um aeródromo alternativo de destino,
-
-iii) reserva final de combustível, e
-
-iv) combustível adicional, se necessário para o tipo de operação;
-
-3) O combustível extra, se exigido pelo comandante.
-
-a) Sem prejuízo do disposto na secção CAT.OP.MPA.150, alíneas b) a d), no caso das operações com aeronaves da classe de desempenho B, o operador deve assegurar que o cálculo pré-voo do combustível utilizável requerido para um voo inclui:
-
-i) o combustível de rolagem, se significativo,
-
-ii) o combustível de viagem,
-
-iii) a reserva de combustível, que consiste no seguinte:
-
-A) combustível de contingência, em quantidade não inferior a 5 % do combustível de viagem previsto ou, em caso de replaneamento em voo, 5 % do combustível de viagem para a parte remanescente do voo, e
-
-B) reserva final de combustível para voar durante um período adicional de 45 minutos no caso dos motores alternativos, ou de 30 minutos no caso dos motores de turbina,
-
-iv) o combustível alternativo para chegar ao aeródromo alternativo de destino via o aeródromo de destino, caso seja necessário utilizar um aeródromo alternativo de destino, e
-
-v) o combustível extra, se exigido pelo comandante;
-
-a.1) Sem prejuízo do disposto na subsecção CAT.OP.MPA.150, alíneas b) a d), no caso das operações VFR diurnas realizadas com aviões ELA2 e com descolagem e aterragem no mesmo aeródromo ou local de operação, o operador deve indicar a reserva final mínima de combustível no manual de operações. A reserva final mínima de combustível não deve ser inferior à quantidade necessária para 45 minutos de voo.
-
-b) Sem prejuízo do disposto na secção CAT.OP.MPA.150, alíneas b) a d), no caso dos helicópteros com uma MCTOM de 3 175 kg, ou inferior, operados em condições diurnas e sobre rotas navegadas com referências visuais ao terreno, ou em operações locais, a política de combustível deve assegurar que, uma vez concluído o voo ou série de voos, a reserva final de combustível não é inferior a uma quantidade de combustível suficiente para:
-
-1) 30 minutos de voo à velocidade normal de cruzeiro; ou
-
-2) 20 minutos de voo à velocidade normal de cruzeiro, caso a operação tenha lugar numa área com locais de aterragem de precaução frequentes e adequados.
-
 a) Por SCP entende-se as pessoas que necessitam de condições, de assistência e/ou de equipamentos especiais durante um transporte aéreo, que incluem pelo menos:
 
 1) As pessoas com mobilidade reduzida (PRM) que, sem prejuízo do disposto no Regulamento (CE) n.º 1107/2006, são as pessoas cuja mobilidade se encontra reduzida devido a incapacidade física, sensorial ou locomotora, permanente ou temporária, a incapacidade ou deficiência intelectual, ou a qualquer outra causa de incapacidade, ou à idade;
@@ -290,7 +208,7 @@ b) O comandante só deve dar início ao voo após se ter certificado de que:
 
 6) Dispõe das instalações espaciais e terrestres e dos serviços adequados e exigidos para o voo planeado;
 
-7) É possível cumprir as disposições constantes do manual de operações no que respeita ao combustível, óleo, oxigénio, altitudes mínimas de segurança, mínimos de operação do aeródromo e disponibilidade de aeródromos alternativos, se for caso disso, para o voo planeado; [**►M9**](http://publications.europa.eu/resource/celex/32016R1199) —————**◄**
+7) É possível cumprir as disposições constantes do manual de operações no que respeita ao combustível/à energia, ao óleo, ao oxigénio, às altitudes mínimas de segurança, aos mínimos de operação do aeródromo e à disponibilidade de aeródromos alternativos, se for caso disso, para o voo planeado;
 
 7-A) As bases de dados de navegação exigidas para a navegação baseada no desempenho são adequadas e estão atualizadas; e
 
@@ -302,103 +220,271 @@ c) Sem prejuízo do disposto na alínea a), a realização de operações VFR n�
 
 2) Helicópteros com uma MCTOM de 3 175 kg, ou inferior, operados em condições diurnas e sobre rotas navegadas com referências visuais ao terreno, em operações locais, conforme indicado no manual de operações.
 
-a) Sempre que, devido às condições meteorológicas ou de desempenho, não seja possível utilizar o aeródromo de partida como aeródromo alternativo de descolagem, o operador deve escolher outro aeródromo alternativo de descolagem adequado que, em relação ao aeródromo de partida, não esteja localizado a uma distância superior:
+a) Se não for apresentado um plano de voo de serviços de tráfego aéreo (ATS) pelo facto de os regulamentos aeronáuticos não o exigirem, devem ser entregues informações adequadas para, se necessário, permitir ativar os serviços de alerta.
 
-1) No caso dos aviões bimotor:
+b) Se a operação decorrer com partida de um local onde seja impossível apresentar um plano de voo ATS, este deve ser transmitido assim que possível após a descolagem pelo comandante ou pelo operador.
 
-i) a uma hora de voo à velocidade de cruzeiro com um motor inoperacional, de acordo com o manual de voo da aeronave (AFM), em condições normais sem vento, com base na massa real à descolagem, ou
+a) O operador deve estabelecer, aplicar e manter um regime de combustível/energia que:
 
-ii) ao tempo de desvio ETOPS aprovado de acordo com o anexo V (Parte-SPA), subparte F, sujeito a eventuais restrições da lista de equipamento mínimo (MEL), até um máximo de duas horas, a uma velocidade de cruzeiro com um motor inoperacional, de acordo com o AFM, em condições normais sem vento, com base na massa real à descolagem;
+1) seja adequado para os tipos de operações executadas;
 
-2) No caso dos aviões com três ou quatro motores, a duas horas de voo à velocidade de cruzeiro com um motor inoperacional, de acordo com o AFM, em condições normais sem vento, com base na massa real à descolagem;
+2) corresponda à capacidade do operador para apoiar a sua execução; e ainda
 
-3) No caso das operações aprovadas em conformidade com o anexo V (Parte-SPA), Subparte L — OPERAÇÕES DE AVIÕES MONOMOTOR DE TURBINA EM VOOS NOTURNOS OU EM IMC (SET-IMC), 30 minutos de voo à velocidade normal de cruzeiro, em condições normais sem vento, com base na massa real à descolagem.
+3) seja:
 
-b) O operador deve escolher, pelo menos, um aeródromo alternativo de destino para cada voo IFR, salvo se o aeródromo de destino for um aeródromo isolado ou se:
+i) um regime básico de combustível/energia, que constituirá a base de um regime de combustível/energia de base com variações e um regime individual de combustível/energia; o regime básico de combustível/energia decorre de uma análise em larga escala dos dados operacionais e de segurança resultantes do desempenho e da experiência anterior do setor, aplicando princípios científicos; o regime básico de combustível/energia deve assegurar, por esta ordem, uma operação segura, eficaz e eficiente da aeronave; ou
 
-1) A duração do voo planeado, entre a descolagem e a aterragem, ou, em caso de replaneamento em voo em conformidade com a secção CAT.OP.MPA.150, alínea d), o tempo de voo remanescente até ao destino não exceder seis horas; e
+ii) um regime básico de combustível/energia com variações, que constitui um regime básico de combustível/energia em que a análise referida na subalínea i) é utilizada para estabelecer uma variação do regime básico de combustível/energia que assegure, neste sentido, uma operação segura, eficaz e eficiente da aeronave; ou
 
-2) O aeródromo de destino dispuser de duas pistas separadas e em condições de serem utilizadas e os boletins e/ou as previsões meteorológicas pertinentes para esse aeródromo indicarem que, no período compreendido entre uma hora antes e uma hora depois da hora prevista de chegada ao aeródromo de destino, o teto de nuvens será de pelo menos 2 000 pés ou a altura de circuito superior a 500 pés, conforme o valor que for mais elevado, e a visibilidade no solo será de pelo menos 5 km.
+iii) um regime individual de combustível/energia, resultante de uma análise comparativa dos dados operacionais e de segurança do operador, aplicando princípios científicos; a análise é utilizada para estabelecer um regime de combustível/energia com um nível de segurança superior ou equivalente ao do regime básico de combustível/energia, que garanta, por esta ordem, uma operação segura, eficaz e eficiente da aeronave.
 
-c) O operador deve escolher dois aeródromos alternativos de destino sempre que:
+b) Todos os regimes de combustível/energia devem incluir:
 
-1) Os boletins e/ou as previsões meteorológicas pertinentes para o aeródromo de destino indicarem que, no período compreendido entre uma hora antes e uma hora depois da hora prevista de chegada ao aeródromo, as condições meteorológicas estarão abaixo dos mínimos de planeamento aplicáveis; ou
+1) um planeamento de combustível/energia e uma política de replaneamento em voo;
 
-2) Não haja informação meteorológica disponível.
+2) uma política de escolha do aeródromo; e ainda
 
-d) O operador deve especificar o(s) aeródromo(s) alternativo(s) necessário(s) no plano de voo operacional.
+3) uma política de gestão de combustível/energia em voo.
 
-a) Para os voos em condições meteorológicas de voo por instrumentos (IMC), o comandante deve escolher um aeródromo alternativo ao de descolagem localizado a uma hora de voo à velocidade normal de cruzeiro, caso não seja possível regressar ao local de partida devido às condições meteorológicas.
+c) O regime de combustível/energia ou as alterações do mesmo requerem a aprovação prévia da autoridade competente.
 
-b) Para os voos IFR ou VFR, com navegação por outros meios que não por referências visuais terrestres, o comandante deve indicar pelo menos um aeródromo alternativo de destino no plano de voo operacional, salvo se:
+d) Se o operador pretender candidatar-se a um regime individual de combustível/energia, deverá:
 
-1) Para os voos com qualquer outro destino em terra, a duração do voo e as condições meteorológicas permitirem, à hora prevista de chegada ao local de aterragem pretendido, a utilização de técnicas de aproximação e de aterragem em condições meteorológicas de voo visual (VMC); ou
+1) estabelecer um modelo de referência do desempenho em matéria de segurança para o seu regime de combustível/energia em vigor;
 
-2) O local de aterragem pretendido for um local isolado e não existirem alternativas disponíveis. Nesse caso, deve ser fixado um ponto de não-retorno (PNR).
+2) demonstrar a sua capacidade para apoiar a aplicação do regime individual de combustível/energia proposto, incluindo a capacidade para exercer um controlo operacional adequado e para assegurar o intercâmbio das informações de segurança pertinentes entre o pessoal de controlo operacional e a tripulação de voo; e ainda
 
-c) O operador deve escolher dois aeródromos alternativos de destino sempre que:
+3) efetuar uma avaliação dos riscos para a segurança que demonstre como é alcançado um nível de segurança equivalente ao do atual regime de combustível/energia.
 
-1) Os boletins e/ou as previsões meteorológicas pertinentes para o aeródromo de destino indicarem que, no período compreendido entre uma hora antes e uma hora depois da hora prevista de chegada ao aeródromo, as condições meteorológicas estarão abaixo dos mínimos de planeamento aplicáveis; ou
+a) O operador deve:
 
-2) Não existam informações meteorológicas disponíveis para o aeródromo de destino.
+1) estabelecer uma política de planeamento de combustível/energia e de replaneamento em voo como parte do regime de combustível/energia;
 
-d) O operador deve indicar o(s) aeródromo(s) alternativo(s) pretendido(s) no plano de voo operacional.
+2) assegurar que o avião transporta uma quantidade suficiente de combustível/energia utilizável para concluir com segurança o voo planeado e para permitir desvios em relação à operação planeada;
 
-O operador deve assegurar a disponibilidade de meios suficientes para navegar e aterrar no aeródromo de destino ou em qualquer aeródromo alternativo de destino em caso de perda de capacidade para a operação de aproximação e de aterragem pretendida.
+3) desenvolver procedimentos para o planeamento do combustível/energia e a política de replaneamento em voo, que devem constar do manual de operações.
 
-O operador só deve escolher um aeródromo como aeródromo alternativo ao de descolagem se os boletins e/ou as previsões meteorológicas pertinentes indicarem que, no período compreendido entre uma hora antes e uma hora depois da hora prevista de chegada ao aeródromo, as condições meteorológicas serão iguais ou superiores aos mínimos de aterragem aplicáveis especificados na secção CAT.OP.MPA.110. Se as únicas operações de aproximação possíveis forem as aproximações de não-precisão (NPA) e/ou em circuito, o teto de nuvens deve ser tido em conta. Devem também ser tidas em conta as limitações relacionadas com as operações OEI.
+4) assegurar que o planeamento do voo em matéria de combustível/energia se baseie:
 
-O operador só deve escolher o aeródromo de destino quando:
+i) nos dados específicos da aeronave, obtidos através de um sistema de monitorização do consumo de combustível/energia ou, caso este não esteja disponível;
 
-1) Os boletins e/ou as previsões meteorológicas pertinentes indicarem que, no período compreendido entre uma hora antes e uma hora depois da hora prevista de chegada ao aeródromo, as condições meteorológicas serão iguais ou superiores aos mínimos de planeamento aplicáveis, como segue:
+ii) nas informações fornecidas pelo fabricante;
 
-i) RVR/visibilidade (VIS) especificados em conformidade com a secção CAT.OP.MPA.110, e
+b) O operador deve assegurar que o planeamento dos voos inclui as condições de operação em que o voo deve ser realizado; as condições de operação devem incluir, pelo menos:
 
-ii) no caso das NPA ou das aproximações em circuito, um teto igual ou superior à MDH,
+1) dados relativos ao consumo de combustível/energia da aeronave;
 
-2) Forem escolhidos dois aeródromos alternativos de destino;
+2) massas previstas;
 
-O operador só deve escolher um aeródromo para um destes fins se os boletins e/ou as previsões meteorológicas pertinentes indicarem que, no período compreendido entre uma hora antes e uma hora depois da hora prevista de chegada ao aeródromo, as condições meteorológicas serão iguais ou superiores aos mínimos de planeamento indicados no quadro 1.
+3) condições meteorológicas previsíveis;
 
-Tipo de aproximação Mínimos de planeamento
+4) os efeitos dos elementos de manutenção diferidos e/ou dos desvios de configuração;
 
-CAT II e III CAT I RVR
+5) as rotas previstas de partida e chegada e as pistas; e ainda
 
-CATI NPA RVR/VIS teto igual ou superior à MDH
+6) os atrasos previstos.
 
-NPA NPA RVR/VIS + 1 000 m teto igual ou superior à MDH + 200 pés
+c) O operador deve assegurar que o cálculo, antes do voo, do combustível/energia utilizável necessário para um voo inclui:
 
-aproximação em circuito aproximação em circuito
+1) combustível/energia para rolagem no solo, que não deve ser inferior à quantidade que se prevê utilizar antes da descolagem;
 
-O operador só deve escolher um aeródromo ou local de aterragem como aeródromo alternativo ao de descolagem se os boletins e/ou as previsões meteorológicas pertinentes indicarem que, no período compreendido entre uma hora antes e uma hora depois da hora prevista de chegada ao aeródromo, as condições meteorológicas serão iguais ou superiores aos mínimos de aterragem especificados na secção CAT.OP.MPA.110. Quando as únicas aproximações possíveis são de não precisão (NPA), deve ser tido em conta o teto de nuvens. Devem também ser tidas em conta as limitações relacionadas com as operações OEI;
+2) combustível/energia para a viagem, que será a quantidade de combustível/energia necessária para permitir que o avião voe desde a descolagem, ou desde o ponto de replaneamento em voo, até à aterragem no aeródromo de destino;
 
-O operador só deve escolher um aeródromo de destino e/ou um aeródromo alternativo de destino se os boletins e/ou as previsões meteorológicas pertinentes indicarem que, no período compreendido entre uma hora antes e uma hora depois da hora prevista de chegada ao aeródromo ou local de operação, as condições meteorológicas serão iguais ou superiores aos mínimos de planeamento aplicáveis, como segue:
+3) combustível/energia de contingência, que deve ser a quantidade de combustível/energia necessária para compensar fatores imprevistos;
 
-1) Sem prejuízo do disposto na secção CAT.OP.MPA.181, alínea d), os mínimos de planeamento para um aeródromo de destino são os seguintes:
+4) combustível/energia para voar até um aeródromo alternativo de destino:
 
-i) RVR/VIS especificados em conformidade com a secção CAT.OP.MPA.110, e
+i) se um voo for operado com pelo menos um aeródromo alternativo de destino, deve ser a quantidade de combustível/energia necessária para voar do aeródromo de destino até ao aeródromo alternativo de destino; ou
 
-ii) no caso das operações NPA, teto igual ou superior à MDH,
+ii) quando um voo é operado sem aeródromo alternativo de destino, deve ser a quantidade de combustível/energia necessária para manter o aeródromo de destino, permitindo ao avião efetuar uma aterragem em segurança e permitindo desvios em relação à operação planeada; no mínimo, deve ser a quantidade de combustível/energia necessária para sobrevoar durante 15 minutos à velocidade de espera a 1 500 pés (450 m) acima da elevação do aeródromo em condições normais, calculada em função da massa do avião prevista à chegada ao aeródromo de destino;
 
-2) Os mínimos de planeamento para os aeródromos alternativos de destino constam do quadro 1.
+5) reserva final de combustível/energia que deve ser a quantidade de combustível/energia calculada à velocidade de espera a 1 500 pés (450 m) acima da elevação do aeródromo em condições normais, calculada em função da massa do avião prevista à chegada ao aeródromo alternativo de destino, ou ao aeródromo de destino caso não seja exigido um aeródromo alternativo de destino, e que não deverá ser inferior a:
 
-Tipo de aproximação Mínimos de planeamento
+i) para aviões com motores alternativos, o combustível/a energia necessário/a para voar durante 45 minutos; ou
 
-CAT II e III CAT I RVR
+ii) para aviões com motor de turbina, o combustível/a energia necessário/a para voar durante 30 minutos;
 
-CAT I CAT I + 200 pés/400 m visibilidade
+6) combustível/energia adicional, se necessário para o tipo de operação; deve ser a quantidade de combustível/energia que permita ao avião aterrar num aeródromo alternativo de combustível/energia em rota (cenário crítico de aeródromo ERA de combustível/energia) em caso de falha da aeronave que aumente significativamente o consumo de combustível/energia no ponto mais crítico ao longo da rota; este combustível/energia adicional só é exigido se a quantidade mínima de combustível/energia calculado/a de acordo com a alínea c), pontos 2) a 5) não for suficiente para esse fim;
 
-NPA NPA RVR/VIS + 400 m teto igual ou superior à MDH + 200 pés
+7) combustível/energia extra, a fim de ter em conta atrasos previstos ou condicionalismos operacionais específicos; e ainda
 
-a) Se não for apresentado um plano de voo ATS pelo facto de os regulamentos aeronáuticos não o exigirem, devem ser entregues informações adequadas para, se necessário, permitir ativar os serviços de alerta.
+8) combustível/energia discricionário/a, se exigido pelo comandante.
 
-b) Se a operação decorrer num local onde seja impossível apresentar um plano de voo ATS, este deve ser transmitido assim que possível após a descolagem pelo comandante ou pelo operador.
+d) O operador deve assegurar que os procedimentos de replaneamento em voo para calcular o combustível/a energia utilizável, necessário/a quando um voo prossegue para uma rota ou um aeródromo de destino diferentes dos inicialmente previstos, observam o prescrito na alínea c), pontos 2) a 7).
 
-a) Não deve ser efetuada qualquer operação de reabastecimento/extração de Avgas (gasolina de aviação) ou de combustível do tipo Jet-B ou de uma mistura dos dois tipos de combustível, durante o embarque, o desembarque ou a permanência de passageiros a bordo da aeronave;
+a) Na fase de planeamento, o operador deve assegurar que, uma vez iniciado o voo, haja uma certeza razoável de que um aeródromo onde possa ser efetuada uma aterragem segura irá estar disponível na hora prevista de utilização do mesmo.
 
-b) No que respeita aos outros tipos de combustível, devem ser tomadas as precauções necessárias: a aeronave deve ser manobrada por pessoal qualificado preparado para iniciar e dirigir uma evacuação da aeronave da forma mais expedita e rápida possível.
+b) Na fase de planeamento, para permitir uma aterragem segura em caso de situação anormal ou de emergência após a descolagem, o operador deve selecionar e especificar no plano de voo operacional um aeródromo alternativo de descolagem se:
 
-As operações de reabastecimento/extração de combustível do tipo Jet B só devem ser realizadas se o operador tiver estabelecido procedimentos adequados tendo em conta o elevado risco que representa a utilização deste tipo de combustível.
+1) as condições meteorológicas no aeródromo de partida forem inferiores aos mínimos de aterragem estabelecidos pelo operador para essa operação; ou
+
+2) se fosse impossível regressar ao aeródromo de partida por outras razões.
+
+c) O aeródromo alternativo de descolagem deve situar-se a uma distância do aeródromo de partida que minimize o risco de exposição a potenciais situações anormais ou de emergência. Ao selecionar o aeródromo alternativo de descolagem, o operador deve ter em conta, pelo menos, o seguinte:
+
+1) as condições meteorológicas na altura e previsíveis;
+
+2) a disponibilidade e a qualidade da infraestrutura do aeródromo;
+
+3) as capacidades de navegação e aterragem da aeronave em condições anormais ou de emergência, tendo em conta a redundância de sistemas críticos; e ainda
+
+4) as homologações emitidas [por exemplo, exploração de aviões bimotores num raio alargado (ETOPS), operações com baixa visibilidade (LVO), etc.].
+
+d) Na fase de planeamento, para cada voo com regras de voo por instrumentos (IFR), o operador deverá selecionar e especificar nos planos de voo operacional e de tráfego aéreo (ATS) um ou mais aeródromos, de modo a que estejam disponíveis duas opções de aterragem segura durante a operação normal:
+
+1) ao chegar ao aeródromo de destino; ou
+
+2) ao chegar ao ponto de não retorno, qualquer aeródromo ERA de combustível/energia durante operações isoladas de aeródromo; um voo com destino a um aeródromo isolado não deve prosseguir após o ponto de não retorno, a menos que uma avaliação atualizada das condições meteorológicas, do tráfego e de outras condições operacionais indique que é possível efetuar uma aterragem em segurança no aeródromo de destino na hora prevista de utilização.
+
+e) O operador deve fornecer margens de segurança adequadas para o planeamento do voo, a fim de ter em conta uma possível deterioração das condições meteorológicas previstas na hora prevista de aterragem.
+
+f) Para cada voo IFR, o operador deve assegurar a disponibilidade de meios suficientes para navegar e aterrar no aeródromo de destino ou em qualquer aeródromo alternativo de destino na eventualidade de perda de capacidade para a operação de aproximação e de aterragem pretendida.
+
+a) O operador deve estabelecer procedimentos para a gestão do combustível/energia em voo que assegurem:
+
+1) a validação contínua dos pressupostos assumidos durante a fase de planeamento (pré-voo ou replaneamento em voo, ou ambos);
+
+2) uma nova análise e ajustamento, se necessário;
+
+3) que a quantidade de combustível/energia utilizável remanescente a bordo está salvaguardada e não é inferior ao combustível/à energia necessário/a para voar até um aeródromo onde possa ser efetuada uma aterragem segura; e ainda
+
+4) devem ser registados os dados pertinentes relativos ao combustível/à energia para efeitos dos pontos 1), 2) e 3).
+
+b) O operador deve dispor de procedimentos para exigir que o comandante obtenha informações sobre atrasos junto de uma fonte fiável sempre que circunstâncias imprevistas possam resultar numa aterragem no aeródromo de destino com uma quantidade de combustível/energia inferior à reserva final, acrescida de:
+
+1) combustível/energia para voar até um aeródromo alternativo, se necessário; ou
+
+2) combustível/energia necessário/a para voar até um aeródromo isolado.
+
+c) O comandante deve avisar o controlo de tráfego aéreo (ATC) do estado de «combustível/energia mínimo/a», declarando «MINIMUM FUEL» se:
+
+1) se comprometeu a aterrar num aeródromo específico; e
+
+2) calculou que qualquer alteração da autorização existente para esse aeródromo pode resultar numa aterragem com uma quantidade de combustível/energia de reserva final inferior ao previsto.
+
+d) O comandante deve declarar uma situação de «emergência em matéria de combustível/energia» por radiodifusão, declarando «MAYDAY MAYDAY MAYDAY FUEL» se o combustível/a energia utilizável que se prevê que esteja disponível no momento da aterragem no aeródromo mais próximo onde pode ser efetuada uma aterragem em segurança for inferior à reserva final prevista de combustível/energia.
+
+a) O operador deve estabelecer, aplicar e manter um regime de combustível/energia que inclua:
+
+1) um planeamento de combustível/energia e uma política de replaneamento em voo; e ainda
+
+2) uma política de gestão de combustível/energia em voo.
+
+b) O regime de combustível/energia deve:
+
+1) ser adequado aos tipos de operação executadas; e ainda
+
+2) corresponder à capacidade do operador para apoiar a sua execução.
+
+c) O regime de combustível/energia ou as alterações do mesmo requerem a aprovação prévia da autoridade competente.
+
+a) No âmbito do regime de combustível/energia, o operador deve estabelecer uma política de planeamento do combustível/energia e de replaneamento em voo, a fim de assegurar que a aeronave transporte uma quantidade suficiente de combustível/energia utilizável para concluir com segurança o voo planeado e para permitir desvios em relação à operação planeada.
+
+b) O operador deve assegurar que o planeamento do voo em matéria de combustível/energia se baseie, pelo menos, nos seguintes elementos:
+
+1) Nos procedimentos que constam do manual de operações e:
+
+i) nos dados específicos da aeronave, obtidos através de um sistema de monitorização do consumo de combustível/energia; ou
+
+ii) nos dados fornecidos pelo fabricante da aeronave; e ainda
+
+2) Nas condições de operação do voo, incluindo:
+
+i) dados relativos ao consumo de combustível/energia da aeronave;
+
+ii) massas previstas;
+
+iii) condições meteorológicas previstas;
+
+iv) os efeitos dos elementos de manutenção diferida ou dos desvios de configuração, ou ambos; e ainda
+
+v) procedimentos e restrições introduzidos pelos prestadores de serviços de navegação aérea.
+
+c) O operador deve assegurar que o cálculo, antes do voo, do combustível/energia utilizável necessário para um voo inclui:
+
+1) combustível para rolagem no solo, que não deve ser inferior à quantidade que se prevê utilizar antes da descolagem;
+
+2) combustível/energia para o voo;
+
+3) combustível/energia de contingência;
+
+4) combustível alternativo, caso seja necessário utilizar um aeródromo alternante de destino;
+
+5) reserva final de combustível/energia, que não deve ser inferior a:
+
+i) se o voo for efetuado de acordo com as regras de voo visual (VFR) e a navegar por referências visuais ao terreno, combustível/energia suficiente para 20 minutos à velocidade máxima; ou
+
+ii) se o voo for efetuado de acordo com as regras de voo visual (VFR) e a navegar por meios que não sejam referências visuais ao terreno ou durante a noite, combustível/energia suficiente para 30 minutos à velocidade máxima; ou
+
+iii) se o voo for efetuado de acordo com as regras de voo visual (VFR), o combustível/a energia necessário/a para sobrevoar durante 30 minutos, à velocidade de espera a 1 500 pés (450 m), acima da elevação do aeródromo em condições normais, calculado/a em função da massa prevista do helicóptero à chegada ao aeródromo alternativo de destino ou ao aeródromo de destino, caso não seja exigido um aeródromo alternativo de destino;
+
+6) combustível/energia extra, a fim de ter em conta atrasos previstos ou condicionalismos operacionais específicos; e ainda
+
+7) combustível/energia discricionários, se exigido pelo comandante.
+
+d) O operador deve assegurar que, se um voo tiver de prosseguir ao longo de uma rota ou para um aeródromo de destino diferente dos inicialmente planeados, os procedimentos de replaneamento em voo para calcular o combustível/a energia utilizável exigido/a incluem:
+
+1) combustível para a restante parte do voo;
+
+2) combustível/energia de reserva, incluindo:
+
+i) combustível/energia de contingência;
+
+ii) combustível/energia alternativo/a, caso seja exigido um aeródromo alternativo de destino;
+
+iii) combustível/energia de reserva final; e ainda
+
+iv) combustível/energia adicional, se necessário para o tipo de operação;
+
+3) combustível/energia extra, a fim de ter em conta atrasos previstos ou condicionalismos operacionais específicos; e ainda
+
+4) combustível/energia discricionário/a, se exigido pelo comandante.
+
+e) Em alternativa às alíneas b) a d), para os helicópteros com uma massa máxima certificada à descolagem (MCTOM) igual ou inferior a 3 175 kg, em voos diurnos e rotas navegadas por referências visuais ao terreno, ou para operações locais de helicópteros (LHO), a política em matéria de combustível/energia deve assegurar que, no final do voo ou da série de voos, a reserva final de combustível/energia deverá ser suficiente para:
+
+1) um tempo de voo de 30 minutos à velocidade máxima; ou
+
+2) 20 minutos de voo à velocidade máxima, desde que a operar numa área que proporcione locais de operação contínuos e adequados.
+
+a) Para os voos em condições meteorológicas de voo por instrumentos (IMC), o operador deve escolher um aeródromo alternativo de descolagem localizado a uma hora de voo à velocidade normal de cruzeiro, caso não seja possível regressar ao local de partida devido às condições meteorológicas.
+
+b) Na fase de planeamento, para cada voo com regras de voo por instrumentos (IFR), o operador deve selecionar e especificar nos planos de voo operacional e de tráfego aéreo (ATS) um ou mais aeródromos ou locais de operação, de modo a que estejam disponíveis duas opções de aterragem segura durante a operação normal, exceto nos casos previstos na subsecção SPA.HOFO.120, alínea b).
+
+c) O operador deve aplicar margens de segurança adequadas para o planeamento do voo, a fim de ter em conta uma possível deterioração das condições meteorológicas previsíveis na hora prevista de aterragem.
+
+d) Para cada voo IFR, o operador deve assegurar a disponibilidade de meios suficientes para navegar e aterrar no aeródromo de destino ou em qualquer aeródromo alternativo de destino na eventualidade de perda de capacidade para a operação de aproximação e de aterragem pretendida.
+
+a) O operador deve estabelecer procedimentos para garantir a realização de verificações e a gestão do combustível/da energia durante o voo;
+
+b) O comandante deve monitorizar a quantidade de combustível/energia utilizável remanescente a bordo para garantir que não é inferior ao combustível/energia necessário para voar até um aeródromo ou local de operação onde possa ser efetuada uma aterragem segura.
+
+c) O comandante deve avisar o controlo de tráfego aéreo (ATC) do estado de «combustível/energia mínimo/a», declarando «FUEL MINIMUM» se:
+
+1) se comprometeu a aterrar num aeródromo ou local de operação específico; e ainda
+
+2) calculou que qualquer alteração da autorização existente para esse aeródromo ou local de operação, ou atrasos de tráfego aéreo, podem resultar numa aterragem com uma quantidade de combustível/energia de reserva final inferior à prevista.
+
+d) O comandante deve declarar uma situação de «emergência em matéria de combustível/energia» por radiodifusão, declarando «MAYDAY MAYDAY MAYDAY FUEL» se o combustível/a energia utilizável que se previa estar disponível no momento da aterragem no aeródromo ou local de operação mais próximo onde pode ser efetuada uma aterragem em segurança for inferior à reserva final de combustível/energia prevista.
+
+a) O reabastecimento ou a extração especial de combustível da aeronave só devem ser efetuados se o operador:
+
+1) tiver efetuado uma avaliação dos riscos;
+
+2) tiver estabelecido procedimentos; e ainda
+
+3) tiver estabelecido um programa de formação para o seu pessoal envolvido nessas operações.
+
+b) O reabastecimento ou a extração especial de combustível aplicam-se:
+
+1) ao reabastecimento com o motor em funcionamento ou os rotores ligados;
+
+2) ao reabastecimento/à extração de combustível com passageiros a embarcar, a bordo ou a desembarcar; e ainda
+
+3) ao reabastecimento/extração de combustível do tipo Jet-B.
+
+c) No caso dos aviões, quaisquer procedimentos especiais de reabastecimento ou de extração de combustível, bem como qualquer alteração dos mesmos, devem ser previamente aprovados pela autoridade competente.
+
+d) No caso dos helicópteros, os procedimentos de reabastecimento com os rotores ligados e qualquer alteração dos mesmos devem ser previamente aprovados pela autoridade competente.
 
 As operações de recuo e de reboque especificadas pelo operador devem cumprir as normas e os procedimentos aplicáveis à aviação.
 
@@ -462,25 +548,25 @@ f) Nas zonas do compartimento de passageiros em que é fornecido oxigénio.
 
 a) Nos voos IFR, o comandante só deve:
 
-1) Iniciar a descolagem; ou
+1) Dar início a um voo; ou
 
 2) Continuar para além do ponto a partir do qual se aplica um plano de voo ATS revisto em caso de replaneamento em voo,
 
 b) Nos voos IFR, o comandante só deve seguir para o aeródromo de destino planeado se as últimas informações disponíveis indicarem que, na hora prevista de chegada, as condições meteorológicas no destino ou, pelo menos, num aeródromo alternativo de destino, são iguais ou superiores aos níveis mínimos de operação do aeródromo em causa;
 
-c) Nos voos VFR, o comandante só deve iniciar a descolagem se os boletins e/ou as previsões meteorológicas pertinentes indicarem que as condições meteorológicas ao longo da parte da rota efetuada em VFR serão, na hora adequada, iguais ou superiores aos limites VFR.
+c) Nos voos VFR, o comandante só deve iniciar o voo se os boletins e/ou as previsões meteorológicas pertinentes indicarem que as condições meteorológicas ao longo da parte da rota efetuada em VFR serão, na hora adequada, iguais ou superiores aos limites VFR.
 
-Além da secção CAT.OP.MPA.245, nos voos IFR com aviões, o comandante só deve continuar o voo para além:
+Além da subsecção CAT.OP.MPA.245, nos voos IFR com aviões, o comandante só deve continuar o voo para além:
 
-a) Do ponto de decisão, quando aplica o procedimento em caso de combustível de contingência reduzido (RCF); ou
+a) Do ponto de decisão, quando aplica o procedimento em caso de combustível/energia de contingência reduzido/a (RCF); ou
 
-b) Do ponto predeterminado, quando aplica o procedimento em caso de ponto predeterminado (PDP),
+b) Do ponto de não retorno quando se utiliza o procedimento do aeródromo isolado,
 
 se dispuser de informações que indiquem que as condições meteorológicas expectáveis na hora da chegada ao(s) aeródromo(s) de destino e/ou alternativo(s) requerido(s) são iguais ou superiores aos mínimos de operação do aeródromo aplicáveis.
 
 Além do disposto na secção CAT.OP.MPA.245:
 
-a) Nos voos VFR sobre a água e sem visão da costa, com helicópteros, o comandante só deve iniciar a descolagem se os boletins e/ou as previsões meteorológicas pertinentes indicarem que o teto de nuvens estará acima dos 600 pés durante o dia ou dos 1 200 pés durante a noite;
+a) Nos voos VFR sobre a água e sem visão da costa, com helicópteros, o comandante só deve iniciar a descolagem se os boletins e/ou as previsões meteorológicas pertinentes indicarem que o teto de nuvens estará acima dos 600 pés durante o dia ou dos 1 200 pés durante a noite.
 
 c) Os voos de helicópteros para uma heliplataforma ou FATO elevada só podem ser realizados se a velocidade média do vento na heliplataforma ou FATO elevada for inferior a 60 kt.
 
@@ -494,13 +580,21 @@ b) O comandante só deve iniciar um voo ou realizar intencionalmente operações
 
 c) Se o gelo exceder a intensidade para a qual a aeronave foi certificada ou se uma aeronave não certificada para voos em condições de gelo conhecidas encontrar gelo, o comandante deve sair imediatamente da zona de gelo, mudando de altitude e/ou de rota e, se necessário, declarando uma situação de emergência ao ATC.
 
-O comandante só deve iniciar ou continuar um voo, em caso de replaneamento em voo, após se ter certificado de que a aeronave transporta pelo menos a quantidade planeada de combustível e óleo utilizáveis para completar o voo em segurança, tendo em conta as condições operacionais esperadas.
+O comandante só deve iniciar ou continuar um voo, em caso de replaneamento em voo, após se ter certificado de que a aeronave transporta pelo menos a quantidade planeada de combustível/energia e óleo utilizáveis para completar o voo em segurança, tendo em conta as condições operacionais esperadas.
 
 Antes de iniciar a descolagem, o comandante deve certificar-se de que:
 
-a) Em face das informações de que dispõe, tanto as condições meteorológicas no aeródromo ou local de operação, como as condições da pista ou FATO que pretende utilizar permitem a partida e descolagem em segurança; e
+a) As condições meteorológicas no aeródromo ou local de operação e as condições da pista ou FATO que pretende utilizar permitem uma partida e uma descolagem em segurança; e ainda
 
-b) São cumpridos os mínimos de operação definidos para o aeródromo.
+b) Os mínimos de operação do aeródromo selecionados são coerentes com todos os seguintes elementos:
+
+1) O equipamento operativo no solo;
+
+2) Os sistemas operativos das aeronaves;
+
+3) O desempenho da aeronave;
+
+4) A qualificação da tripulação de voo.
 
 O comandante, ou o piloto em quem foi delegada a condução da aeronave, não deve voar abaixo das altitudes mínimas especificadas, exceto nos seguintes casos:
 
@@ -514,69 +608,25 @@ a) Situações anormais ou de emergência, que exijam a aplicação de procedime
 
 b) Voos em IMC por meios artificiais.
 
-O operador deve definir um procedimento para garantir a verificação e gestão do consumo de combustível durante o voo, de acordo com os seguintes critérios:
-
-1) O comandante deve assegurar a realização de verificações do combustível durante o voo, a intervalos regulares. O combustível utilizável remanescente deve ser registado e avaliado para:
-
-i) comparar o consumo real com o consumo estimado,
-
-ii) verificar se o combustível utilizável remanescente é suficiente para completar o voo, em conformidade com a alínea b), e
-
-iii) determinar a quantidade estimada de combustível utilizável remanescente à chegada ao aeródromo de destino.
-
-2) Deve ser criado um registo dos dados pertinentes relativos ao combustível;
-
-1) O voo deve ser realizado de modo que a quantidade estimada de combustível utilizável remanescente à chegada ao aeródromo de destino não seja inferior:
-
-i) à soma do combustível alternativo requerido e da reserva final de combustível, ou
-
-ii) à reserva final de combustível, caso não seja necessário utilizar um aeródromo alternativo.
-
-2) Se a verificação do combustível durante o voo revelar que a quantidade estimada de combustível utilizável remanescente à chegada ao aeródromo de destino é inferior:
-
-i) à soma do combustível alternativo requerido e da reserva final de combustível, o comandante deve ter em conta o tráfego e as condições operacionais no aeródromo de destino, no aeródromo alternativo de destino e em qualquer outro aeródromo adequado, a fim de decidir se segue para o aeródromo de destino ou efetua um desvio, de modo a aterrar em segurança com uma quantidade de combustível não inferior à reserva final, ou
-
-ii) à reserva final de combustível, caso não seja requerido um aeródromo alternativo, o comandante deve tomar as medidas apropriadas e seguir para um aeródromo adequado, de modo a aterrar em segurança com uma quantidade de combustível não inferior à reserva final.
-
-3) O comandante deve declarar uma situação de emergência se a quantidade calculada de combustível utilizável na aterragem no aeródromo adequado mais próximo em que possa realizar uma aterragem segura for inferior à reserva final.
-
-4) Condições adicionais para procedimentos específicos
-
-i) nos voos que utilizam o procedimento RCF para seguirem para o aeródromo de destino 1, o comandante deve garantir que a quantidade de combustível utilizável remanescente no ponto de decisão corresponde, pelo menos, ao total:
-
-A) do combustível de viagem, desde o ponto de decisão até ao aeródromo de destino 1,
-
-B) do combustível de contingência, equivalente a 5 % do combustível de viagem desde o ponto de decisão até ao aeródromo de destino 1,
-
-C) do combustível para o aeródromo alternativo de destino 1, caso seja exigido um aeródromo alternativo de destino 1, e
-
-D) da reserva final de combustível,
-
-ii) nos voos que utilizam o procedimento PDP (ponto predeterminado) para seguir para o aeródromo de destino, o comandante deve garantir que o combustível utilizável remanescente no ponto predeterminado corresponde, pelo menos, ao total:
-
-A) do combustível de viagem, desde o ponto predeterminado até ao aeródromo de destino,
-
-B) do combustível de contingência, desde o PDP até ao aeródromo de destino, e
-
-C) do combustível adicional.
-
-a) O operador deve definir um procedimento para garantir a realização de verificações e a gestão do consumo de combustível durante o voo;
-
-b) O comandante deve certificar-se de que a quantidade de combustível utilizável remanescente não é inferior à quantidade requerida para seguir para um aeródromo ou local de operação em que possa efetuar uma aterragem segura, mantendo a reserva final de combustível;
-
-c) Se o combustível utilizável existente a bordo for inferior à reserva final, o comandante deve declarar uma situação de emergência.
-
 O comandante deve assegurar que os tripulantes de voo que exercem funções essenciais para a operação segura das aeronaves em voo utilizam ininterruptamente oxigénio suplementar sempre que a altitude da cabina for superior a 10 000 pés durante um período superior a 30 minutos ou sempre que a altitude da cabina for superior a 13 000 pés.
 
 Se um tripulante de voo ou um sistema de aviso de proximidade do solo detetar uma proximidade excessiva do solo, o piloto-comandante deve imediatamente tomar medidas corretivas para criar condições de segurança do voo.
 
 Quando o sistema ACAS estiver instalado e operacional, o operador deve estabelecer procedimentos operacionais e programas de formação para que a tripulação de voo adquira treino adequado no evitamento de colisões e as competências necessárias para utilizar o equipamento ACAS II.
 
-Antes de iniciar uma aproximação para aterragem, o comandante deve:
+Antes de iniciar a descolagem, o comandante deve certificar-se de que:
 
-a) certificar-se de que, em face das informações de que dispõe, tanto as condições meteorológicas do aeródromo como as condições da pista que pretende utilizar permitem realizar uma aproximação e uma aterragem ou aproximação falhada em segurança, tendo em conta a informação de desempenho constante do manual de operações (MO);
+a) As condições meteorológicas no aeródromo ou local de operação e as condições da pista ou FATO que pretende utilizar não impedem uma aproximação, uma aterragem ou um «borrego» seguros, tendo em conta as informações de desempenho contidas no manual de operações; e ainda
 
-b) efetuar uma avaliação da distância para aterragem em conformidade com a subsecção CAT.OP.MPA.303.
+b) Os mínimos de operação do aeródromo selecionados são coerentes com todos os seguintes elementos:
+
+1) O equipamento operativo no solo;
+
+2) Os sistemas operativos das aeronaves;
+
+3) O desempenho da aeronave;
+
+4) A qualificação da tripulação de voo.
 
 Antes de iniciar uma aproximação para aterragem, o comandante deve certificar-se de que, em face das informações de que dispõe, tanto as condições meteorológicas do aeródromo como as condições da área de aproximação final e descolagem (FATO) que pretende utilizar permitem realizar uma aproximação e uma aterragem ou aproximação falhada em segurança, tendo em conta a informação de desempenho constante do manual de operações.
 
@@ -608,25 +658,49 @@ e) As informações de desempenho para a avaliação da LDTA devem basear-se em 
 
 f) O operador deve especificar no MO as informações de desempenho para a avaliação da LDTA e as hipóteses a ela subjacentes, incluindo outros dados que, em conformidade com a alínea e), possam ser utilizados para complementar os constantes do AFM.
 
-a) O comandante, ou o piloto em quem tenha sido delegada a condução do voo, pode iniciar uma aproximação por instrumentos independentemente dos valores RVR/VIS comunicados;
+a) No caso dos aviões, se a visibilidade comunicada (VIS) ou o controlo RVR para a pista a utilizar na aterragem for inferior ao mínimo aplicável, não será prosseguida a operação de aproximação por instrumentos:
 
-b) Se os valores RVR/VIS comunicados forem inferiores aos mínimos aplicáveis, a aproximação não deve prosseguir:
+1) Uma vez ultrapassado o ponto em que o avião esteja a 1 000 pés acima da elevação do aeródromo; ou
 
-1) abaixo dos 1 000 pés acima do aeródromo; ou
+2) No segmento de aproximação final (FAS), se a DH ou a MDH for superior a 1 000 pés.
 
-2) no segmento de aproximação final, se a DA/H ou MDA/H forem superiores a 1 000 pés acima do aeródromo;
+b) Para os helicópteros, se o RVR comunicado for inferior a 550 m e o RVR de controlo da pista a utilizar na aterragem for inferior ao mínimo aplicável, a operação de aproximação por instrumentos não deve ser prosseguida:
 
-c) Se os valores RVR não estiverem disponíveis, podem ser calculados mediante a conversão da visibilidade comunicada.
+1) Uma vez ultrapassado o ponto em que o helicóptero esteja a 1 000 pés acima da elevação do aeródromo; ou
 
-d) Se, depois de passar os 1 000 pés acima do aeródromo, os valores RVR/VIS comunicados descerem abaixo do mínimo aplicável, a aproximação pode prosseguir até à DA/H ou MDA/H;
+2) No segmento de aproximação final (FAS), se a DH ou a MDH for superior a 1 000 pés;
 
-e) Se for estabelecida e mantida a referência visual adequada para o tipo de operação de aproximação e para a pista programada na DA/H ou MDA/H, a aproximação pode prosseguir abaixo da DA/H ou MDA/H e a aterragem pode ser efetuada;
+c) Se a referência visual exigida não for estabelecida, deve ser executada uma aproximação falhada na DA/H ou na MDA/H.
 
-f) O valor RVR na zona de toque é sempre determinante. Se forem comunicados e pertinentes, os RVR do ponto médio e do extremo de pista são igualmente determinantes. O valor mínimo de RVR para o ponto médio da pista é de 125 m ou igual ao RVR requerido para a zona de toque, se este for inferior, sendo de 75 m para o extremo da pista. No caso das aeronaves equipadas com um sistema de guiamento ou de controlo da apresentação no solo, o valor mínimo do RVR para o ponto médio da pista é de 75 m.
+d) Se a referência visual requerida não for mantida após a DA/H ou a MDA/H, deve ser imediatamente executado um «borrego».
 
-O operador deve estabelecer procedimentos operacionais para assegurar que, ao efetuarem aproximações de precisão, os aviões atravessam a soleira da pista com uma margem de segurança na configuração e atitude de aterragem.
+e) Não obstante o disposto na alínea a), caso não seja comunicado um RVR e se o VIS comunicado for inferior ao mínimo aplicável, mas a visibilidade meteorológica convertida (CMV) for igual ou superior ao mínimo aplicável, a aproximação por instrumentos pode continuar até à DA/H ou à MDA/H.
+
+O operador deve estabelecer procedimentos operacionais para assegurar que, ao efetuarem operações de aproximação por instrumentos 3D, os aviões atravessam a soleira da pista com uma margem de segurança na configuração e atitude de aterragem.
 
 Sempre que a ação de travagem na pista encontrada durante a corrida de aterragem não seja tão boa como a relatada pelo operador do aeródromo no relatório sobre o estado da pista (RCR), o comandante deve notificar os serviços de tráfego aéreo (ATS) por meio de um reporte aéreo especial (AIREP), logo que possível.
+
+a) Um operador que pretenda realizar operações EFVS 200 deve assegurar-se de que:
+
+1) A aeronave está certificada para as operações previstas;
+
+2) Apenas são utilizados pistas, FATO e procedimentos de aproximação por instrumentos adequados para operações EFVS;
+
+3) Os membros da tripulação de voo são competentes para realizar a operação pretendida e é estabelecido um programa de formação e verificação para os tripulantes de voo e o pessoal competente envolvido na preparação do voo;
+
+4) Foram estabelecidos procedimentos operacionais;
+
+5) Todas as informações pertinentes estão documentadas na lista de equipamento mínimo (MEL);
+
+6) Todas as informações pertinentes estão documentadas no programa de manutenção;
+
+7) São realizadas avaliações de segurança e definidos indicadores de desempenho para monitorizar o nível de segurança da operação; e ainda
+
+8) Os mínimos de operação do aeródromo têm em conta a capacidade do sistema utilizado.
+
+b) O operador não deve realizar operações EFVS 200 quando efetuar LVO.
+
+c) Não obstante o disposto na alínea a), ponto 1, o operador pode utilizar SVE que satisfaçam os critérios mínimos para realizar operações EFVS 200, desde que tal seja aprovado pela autoridade competente.
 
 O operador deve comunicar à autoridade competente o número de horas voadas por cada helicóptero operado no ano civil anterior.
 

@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-08-12 | M13 e mais 3 atos |
 | 2022-04-03 | M21 |
 | 2022-06-09 | M22 |
+| 2022-10-30 | REGULAMENTO DE EXECUÇÃO (UE) 2021/2237 |

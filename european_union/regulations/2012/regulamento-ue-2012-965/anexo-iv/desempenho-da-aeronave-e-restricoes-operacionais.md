@@ -122,7 +122,7 @@ d) A trajetória limpa de voo deve ter um gradiente positivo a 1 500 pés acima 
 
 e) Se for utilizado um procedimento de segurança, é permitido o alijamento de combustível desde que se mantenha a quantidade necessária para chegar ao aeródromo com as reservas requeridas, tal como referido na alínea f).
 
-f) A massa prevista do avião no ponto em que se presume ocorrer a falha dos dois motores não pode ser inferior àquela que inclui uma reserva de combustível suficiente para prosseguir até ao aeródromo onde se prevê efetuar a aterragem, atingir esse aeródromo a uma altitude mínima de 450 m (1 500 pés) diretamente acima da área de aterragem e efetuar em seguida um voo à velocidade de cruzeiro ou com impulso, conforme adequado, durante 15 minutos.
+f) A massa prevista do avião no ponto em que se presume ocorrer a falha dos dois motores não pode ser inferior àquela que inclui uma reserva de combustível/energia suficiente para prosseguir até ao aeródromo onde se prevê efetuar a aterragem, atingir esse aeródromo a uma altitude mínima de 1 500 pés (450 m) diretamente acima da área de aterragem e efetuar em seguida um voo à velocidade de cruzeiro ou com impulso, conforme adequado, durante 15 minutos.
 
 a) A massa do avião à aterragem, calculada de acordo com a secção CAT.POL.A.105, alínea a), não deve exceder a massa máxima à aterragem especificada para a altitude e a temperatura ambiente previstas no aeródromo de destino ou alternativo à hora prevista de aterragem.
 
@@ -674,7 +674,7 @@ b) A trajetória de voo com dois motores inoperacionais deve permitir que o avi�
 
 c) Presume-se que os dois motores falham no ponto mais crítico do segmento da rota em que o avião, com todos os motores à velocidade de cruzeiro ou com impulso, conforme adequado, à temperatura padrão sem vento, se encontra a mais de 90 minutos de um aeródromo referido na alínea a).
 
-d) A massa prevista do avião no ponto em que se presume ocorrer a falha dos dois motores não pode ser inferior àquela que inclui uma reserva de combustível suficiente para prosseguir até ao aeródromo onde se prevê efetuar a aterragem, atingir esse aeródromo a uma altitude mínima de 450 m (1 500 pés) diretamente acima da área de aterragem e efetuar em seguida um voo à velocidade de cruzeiro ou com impulso, conforme adequado, durante 15 minutos.
+d) A massa prevista do avião no ponto em que se presume ocorrer a falha dos dois motores não pode ser inferior àquela que inclui uma reserva de combustível/energia suficiente para prosseguir até ao aeródromo onde se prevê efetuar a aterragem, atingir esse aeródromo a uma altitude mínima de 1 500 pés (450 m) diretamente acima da área de aterragem e efetuar em seguida um voo à velocidade de cruzeiro ou com impulso, conforme adequado, durante 15 minutos.
 
 e) O gradiente de subida disponível do avião deve ser de 150 pés por minuto inferior ao especificado.
 

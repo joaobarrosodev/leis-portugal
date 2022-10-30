@@ -18,6 +18,6 @@ e) Serviços de guarda, nomeadamente os serviços de assistência ou de reserva 
 
 f) Horários irregulares.
 
-2. A Agência deve efetuar uma análise permanente da eficácia das disposições relativas aos programas de apoio, à avaliação psicológica da tripulação de voo, e à realização de testes sistemáticos e aleatórios para despistagem de substâncias psicoativas para garantir a aptidão médica dos tripulantes de voo e de cabina, estabelecidas nos anexos II e IV. A Agência deve apresentar um primeiro relatório sobre os resultados dessa análise o mais tardar até 14 de agosto de 2022.
+2. [**►M20**](http://publications.europa.eu/resource/celex/32021R1296) A Agência deve efetuar uma análise permanente da eficácia das disposições relativas aos programas de apoio, à avaliação psicológica da tripulação de voo e à realização de testes sistemáticos e aleatórios para despistagem de substâncias psicoativas a fim de garantir a aptidão médica dos tripulantes de voo e de cabina, estabelecidas nos anexos II e IV. A Agência deve apresentar um primeiro relatório sobre os resultados dessa análise o mais tardar até 14 de agosto de 2023.
 
-Essa análise deve ter em consideração conhecimentos especializados pertinentes e basear-se nos dados recolhidos a longo prazo com a assistência dos Estados-Membros e da Agência.
+Essa análise deve ter em consideração conhecimentos especializados pertinentes e basear-se nos dados recolhidos a longo prazo com a assistência dos Estados-Membros e da Agência.**◄**

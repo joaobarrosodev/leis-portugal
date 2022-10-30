@@ -66,4 +66,4 @@ j) um sistema de ignição que se acione automaticamente, ou possa ser operado m
 
 k) um meio de monitorizar continuamente o sistema de lubrificação do grupo motopropulsor, a fim de detetar a presença de impurezas associadas à falha iminente de um componente do sistema de tração, incluindo um aviso no compartimento da tripulação de voo,
 
-l) um dispositivo de emergência para controlo da potência do motor, que permita o funcionamento contínuo do motor com uma gama de potências suficiente para concluir o voo de forma segura, em caso de uma probabilidade razoável de avaria na unidade de controlo do combustível.
+l) um dispositivo de emergência para controlo da potência do motor, que permita o funcionamento contínuo do motor com uma gama de potências suficiente para concluir o voo de forma segura, em caso de uma probabilidade razoável de avaria na unidade de controlo do combustível/da energia.

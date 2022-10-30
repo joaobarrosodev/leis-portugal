@@ -54,21 +54,7 @@ iii) se o voo for noturno e se efetuar num ambiente hostil;
 
 O operador só pode usar locais no mar compatíveis com o porte e a massa do tipo de helicóptero e com as operações em causa.
 
-a) *Aeródromo alternativo de destino em terra.* Não obstante o disposto nas subsecções CAT.OP.MPA.181, NCC.OP.152 e SPO.OP.151, quando realiza voos a partir de um local no mar para um aeródromo terrestre, o piloto-comandante/comandante não tem de especificar um aeródromo alternativo de destino no plano de voo operacional, se:
-
-1) O aeródromo de destino corresponder à definição de aeródromo costeiro; ou
-
-2) Forem satisfeitos os seguintes critérios:
-
-i) o aeródromo de destino dispõe de procedimentos publicados de aproximação por instrumentos,
-
-ii) o tempo de voo é inferior a 3 horas e
-
-iii) as previsões meteorológicas publicadas, válidas entre uma hora antes e uma hora depois da hora prevista de aterragem, indicam que:
-
-A) o teto de nuvens se situa pelo menos 700 pés acima dos mínimos associados ao procedimento de aproximação por instrumentos ou 1 000 pés acima do aeródromo de destino, consoante o valor que for mais elevado, e
-
-B) a visibilidade é de, pelo menos, 2 500 metros.
+a) *Aeródromo alternativo de destino em terra.* Não obstante o disposto nas subsecções CAT.OP.MPA.192, NCC.OP.152 e SPO.OP.151, ao efetuar voos a partir de um local no mar para um aeródromo terrestre, o piloto-comandante/comandante não tem de especificar um aeródromo alternativo de destino no plano de voo operacional, desde que exista um plano operacional de emergência suscetível de garantir um regresso seguro a partir do mar.
 
 b) *Heliplataforma alternativa de destino no mar*. O operador pode escolher uma heliplataforma alternativa de destino no mar, na condição de estarem preenchidos todos os seguintes critérios:
 
@@ -84,33 +70,35 @@ b) *Heliplataforma alternativa de destino no mar*. O operador pode escolher uma 
 
 6) Só deve ser escolhida uma heliplataforma alternativa de destino no mar se o operador tiver estabelecido um procedimento específico no manual de operações.
 
-a) Os operadores de transporte aéreo comercial (CAT) devem estabelecer procedimentos operacionais e velar por que só se efetuam ARA:
+a) O operador deve estabelecer procedimentos para assegurar que os procedimentos normalizados de aproximação *offshore* (OSAP) só são respeitados se:
 
-1) Se o helicóptero estiver equipado com um radar capaz de fornecer informações sobre a envolvente do obstáculo; e
+1) O helicóptero estiver apto a fornecer informações sobre a navegação e o ambiente de obstáculos em tempo real para a zona livre de obstáculos; e ainda
 
-2) Se:
+2) Conforme os casos:
 
-i) a altura mínima de descida (MDH) for determinada a partir de um radioaltímetro, ou
+i) A altura mínima de descida (MDH) for determinada a partir de um radioaltímetro ou de um dispositivo que garanta um desempenho equivalente; ou
 
-ii) for aplicada a altitude mínima de descida (MDA), acrescida de uma margem adequada.
+ii) Se aplicar a altitude mínima de descida (MDA) e esta incluir uma margem adequada.
 
-b) As ARA a plataformas ou navios a navegar devem ser efetuadas como operações multipiloto.
+b) Se o operador seguir OSAP para plataformas ou navios em trânsito, o voo deve ser efetuado em operações multipiloto.
 
-c) A distância de decisão deve garantir uma zona livre de obstáculos adequada na aproximação falhada a partir de qualquer destino para o qual esteja planeada a ARA.
+c) A distância de decisão deve garantir uma zona livre de obstáculos adequada na aproximação falhada a partir de qualquer destino para o qual esteja planeado um OSAP.
 
 d) A aproximação só deve prosseguir para lá da distância de decisão ou abaixo da altitude/altura mínima de descida (MDA/H) se tiverem sido estabelecidas referências visuais ao local de destino.
 
-e) Tratando-se de operações CAT monopiloto, a MDAH e a distância de decisão devem ser objeto dos incrementos apropriados.
+e) No que diz respeito às operações monopiloto, a MDA/H e a distância de decisão devem ser objeto dos incrementos adequados.
 
-f) Se se efetuar uma ARA a um local não-móvel no mar (por exemplo, uma instalação fixa ou um navio amarrado) e o sistema de navegação fornecer uma posição GPS fiável do local, deve utilizar-se o GPS/sistema de navegação de área para aumentar a segurança da ARA.
+f) Se se efetuar um OSAP para um local não-móvel no mar (por exemplo, uma instalação fixa ou um navio amarrado) e o sistema de navegação fornecer uma posição GNSS fiável do local, deve utilizar-se o GNSS/sistema de navegação de área para aumentar a segurança do OSAP.
+
+g) O operador deve incluir OSAP nos seus programas de formação inicial e contínua e de controlos.
 
 Não obstante o disposto nas subsecções CAT.OP.MPA.247, NCC.OP.180 e SPO.OP.170, no caso dos voos entre locais no mar situados num espaço aéreo da classe G em que a extensão do setor sobre a água é inferior a 10 milhas náuticas, podem efetuar-se voos VFR quando os limites forem iguais ou superiores aos seguintes valores:
 
 |  | Dia | Noite |  |  |
 | --- | --- | --- | --- | --- |
-|  | Altura [(^1^)](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0099) | Visibilidade | Altura [(^1^)](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0099) | Visibilidade |
+|  | Altura [(^1^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0088) | Visibilidade | Altura [(^1^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0088) | Visibilidade |
 | Operações monopiloto | 300 pés | 3 km | 500 pés | 5 km |
-| Operações bipiloto | 300 pés | 2 km [(^2^)](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0100) | 500 pés | 5 km [(^3^)](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0101) |
+| Operações bipiloto | 300 pés | 2 km [(^2^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0089) | 500 pés | 5 km [(^3^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0090) |
 | (^1^) O voo deve poder ser realizado à altura especificada, abaixo do teto de nuvens e com céu limpo. (^2^) Os helicópteros podem ser operados com uma visibilidade de voo até 800 m, desde que o local de destino ou uma estrutura intermédia estejam permanentemente visíveis. (^3^) Os helicópteros podem ser operados com uma visibilidade de voo até 1 500 m, desde que o local de destino ou uma estrutura intermédia estejam permanentemente visíveis. |  |  |  |  |
 
 Só devem efetuar-se operações com destino a locais no mar quando a velocidade do vento na heliplataforma não for superior a 60 nós, rajadas inclusive.

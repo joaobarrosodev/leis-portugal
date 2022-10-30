@@ -19,11 +19,11 @@ a) Os voos HEMS operados nas classes de desempenho 1 e 2 devem cumprir os mínim
 | DIA |  |  |  |
 | Teto | Visibilidade | Teto | Visibilidade |
 | a partir de 500 pés | Conforme definido nos mínimos VFR aplicáveis no espaço aéreo | a partir de 500 pés | Conforme definido nos mínimos VFR aplicáveis no espaço aéreo |
-| 499-400 pés | 1 000 m [(^*1^)](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0097) | 499-400 pés | 2 000 m |
+| 499-400 pés | 1 000 m [(^*1^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0086) | 499-400 pés | 2 000 m |
 | 399-300 pés | 2 000 m | 399-300 pés | 3 000 m |
 | NOITE |  |  |  |
 | Teto de nuvens | Visibilidade | Teto de nuvens | Visibilidade |
-| 1 200 pés [(^*2^)](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0098) | 2 500 m | 1 200 pés [(^*2^)](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0098) | 3 000 m |
+| 1 200 pés [(^*2^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0087) | 2 500 m | 1 200 pés [(^*2^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0087) | 3 000 m |
 | (^*1^) Durante a fase em rota, a visibilidade pode baixar para 800 m durante períodos curtos e com terra à vista, se o helicóptero for manobrado a uma velocidade que permita avistar eventuais obstáculos e evitar uma colisão. (^*2^) Durante a fase em rota, o teto de nuvens pode baixar para 1 000 pés durante períodos curtos. |  |  |  |
 
 b) Os mínimos meteorológicos para o despacho e a fase em rota de um voo HEMS operado na classe de desempenho 3 são um teto de nuvens de 600 pés e uma visibilidade de 1 500 m. A visibilidade pode baixar para 800 m durante períodos curtos e com terra à vista, se o helicóptero for manobrado a uma velocidade que permita avistar eventuais obstáculos e evitar uma colisão.
@@ -62,18 +62,10 @@ a) Se a tripulação for obrigada a estar de prevenção com um tempo de reaçã
 
 b) Em todas as bases de operações, os pilotos devem dispor de meios para obter informações meteorológicas atualizadas e previsões, assim como de comunicações satisfatórias com a unidade de serviços de tráfego aéreo (ATS) adequada. Devem dispor dos recursos necessários para o planeamento de todas as tarefas.
 
-a) Quando a missão HEMS for realizada em condições VFR numa área geográfica local definida, pode ser aplicado um planeamento normal de combustível, desde que o operador preveja uma reserva final de modo a garantir que, uma vez concluída a missão, o combustível restante não é inferior a uma quantidade suficiente para:
+Em alternativa à subsecção CAT.OP.MPA.191, alíneas b), c) e d), quando a missão dos serviços médicos de emergência (HEMS) de um helicóptero for realizada de acordo com regras de voo visual (VFR) numa zona geográfica local e definida, a política em matéria de combustível/energia deve assegurar que, após a conclusão da missão, a reserva final de combustível/energia seja suficiente para:
 
-1) 30 minutos de tempo de voo em condições normais de cruzeiro; ou
+a) Um tempo de voo de 30 minutos à velocidade máxima; ou
 
-2) 20 minutos de tempo de voo à velocidade normal de cruzeiro, quando a operação tem lugar numa área que dispõe de locais de aterragem de precaução frequentes e adequados.
+b) Um tempo de voo de 20 minutos à velocidade máxima durante o dia, ao operar numa área que proporcione locais de operação contínuos e adequados.
 
-Se o comandante entender que é necessário reabastecer com passageiros a bordo, pode fazê-lo, com os rotores ligados ou desligados, desde que sejam cumpridos os seguintes requisitos:
-
-a) A(s) porta(s) do lado do helicóptero pelo qual é feito o reabastecimento devem permanecer fechadas;
-
-b) A(s) porta(s) do lado oposto àquele pelo qual é feito o reabastecimento devem permanecer abertas, se as condições meteorológicas o permitirem;
-
-c) Os equipamentos de combate ao fogo à escala adequada devem ser posicionados de forma a estarem imediatamente disponíveis em caso de incêndio; e
-
-d) O pessoal deve ser em número suficiente e estar imediatamente disponível para retirar pacientes do helicóptero em caso de incêndio.
+Deve ser previsto um procedimento de reabastecimento com os rotores parados ou com os rotores ligados, em conformidade com a subsecção CAT.OP.MPA.200 «Reabastecimento ou extração especial de combustível da aeronave».

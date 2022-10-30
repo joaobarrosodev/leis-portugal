@@ -4,7 +4,9 @@
 
 1.-A Os operadores que realizam operações CAT com início e fim no mesmo aeródromo ou local de operação com aviões da classe de desempenho B ou com helicópteros não complexos devem cumprir o disposto nos anexos III e IV.
 
-2. Os operadores [**►M1**](http://publications.europa.eu/resource/celex/32013R0800) —————**◄** devem cumprir as disposições pertinentes do anexo V quando operam:
+2.
+
+Os operadores [**►M1**](http://publications.europa.eu/resource/celex/32013R0800) —————**◄** devem cumprir as disposições pertinentes do anexo V quando operam:
 
 a) Aviões e helicópteros usados para realizar:
 
@@ -14,7 +16,7 @@ ii) operações em conformidade com as especificações de desempenho mínimo de
 
 iii) operações no espaço aéreo com separação vertical mínima reduzida (RVSM),
 
-iv) operações de baixa visibilidade (LVO);
+iv) operações de baixa visibilidade (LVO) ou operações com créditos operacionais;
 
 b) Aviões e helicópteros usados para realizar transportes de mercadorias perigosas (DG);
 
@@ -32,7 +34,9 @@ g) Helicópteros utilizados para operações no mar (HOFO).
 
 4. Os operadores de aviões e helicópteros diferentes dos aviões e helicópteros a motor complexos, que efetuam operações de transporte não comercial, incluindo operações não comerciais especializadas, devem operar as aeronaves em conformidade com o disposto no anexo VII.
 
-5. Em caso de realização de formação de voo dentro ou fora do território da União, as organizações de formação que têm o seu estabelecimento principal num Estado-Membro e mencionadas no artigo 10.º-A do Regulamento (UE) n.º 1178/2011 devem utilizar:
+5.
+
+Em caso de realização de formação de voo dentro ou fora do território da União, as organizações de formação que têm o seu estabelecimento principal num Estado-Membro e mencionadas no artigo 10.º-A do Regulamento (UE) n.º 1178/2011 devem utilizar:
 
 a) Aviões e helicópteros a motor complexos, em conformidade com as disposições do anexo VI;
 

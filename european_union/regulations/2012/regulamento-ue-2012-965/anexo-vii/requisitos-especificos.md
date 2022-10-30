@@ -72,10 +72,6 @@ b) A informação referida na alínea a), ponto 2), pode não ser exigida se os 
 
 O piloto-comandante deve estabelecer altitudes mínimas para cada voo que prevejam as zonas livres de obstáculos necessárias para todos os segmentos de rota que devem ser efetuados de acordo com as IFR. As altitudes mínimas de voo não devem ser inferiores às publicadas pelo Estado sobrevoado.
 
-A subsecção NCO.OP.125, alínea a), ponto 1) i) não se aplica às operações de reboque de planadores, demonstrações aéreas, voos acrobáticos ou voos de competição.
-
-Sem prejuízo do disposto na subsecção NCO.OP.126, alínea a), ponto 1), o piloto-comandante de um helicóptero só pode iniciar um voo VFR diurno num raio de 25 milhas náuticas do aeródromo ou local de operação de partida se dispuser de uma reserva de combustível não inferior a 10 minutos de voo à velocidade com alcance máximo.
-
 A menos que o técnico especializado se encontre a bordo da aeronave para efeitos de formação, o piloto-comandante não deve, quando transporta técnicos especializados, proceder à simulação de:
 
 a) Situações que exijam a aplicação de procedimentos anormais ou de emergência; ou

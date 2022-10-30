@@ -344,7 +344,7 @@ c) O equipamento de registo deve dispor de capacidade para guardar os registos d
 
 d) Se o equipamento de registo não for ejetável, deve incluir um dispositivo que permita a sua localização na água. O mais tardar em 16 de junho de 2018, este dispositivo deve ter um tempo mínimo de transmissão subaquática de 90 dias. Se o equipamento de registo for ejetável, deve dispor de um transmissor localizador automático de emergência;
 
-e) Os requisitos para o sistema de arranque e de paragem do equipamento de registo são os mesmos que para o sistema de arranque e de paragem do CVR constantes de secção CAT.IDE.A.185, alíneas d) e e).
+e) Os requisitos aplicáveis à lógica de início e de paragem do equipamento de registo dos dados de ligação são os mesmos que os requisitos aplicáveis à lógica de início e de paragem do equipamento de registo de sons da cabina de pilotagem (CVR), que constam da subsecção CAT.IDE.A.185.
 
 Os requisitos para o CVR e o FDR podem ser cumpridos do seguinte modo:
 
@@ -474,9 +474,9 @@ h) O fornecimento mínimo obrigatório indicado no quadro 1, terceira linha, inc
 | --- | --- |
 | 1) Ocupantes dos lugares da cabina de pilotagem em serviço na cabina | a) Duração completa do voo, quando a altitude de pressão da cabina for superior a 13 000 pés b) Tempo de voo remanescente quando a altitude de pressão da cabina for superior a 10 000 pés, mas não exceder 13 000 pés, após os primeiros 30 minutos nessa altitude, mas nunca menos de: 1) 30 minutos, no caso dos aviões certificados para voos a altitudes não superiores a 25 000 pés; e 2) 2 horas, no caso dos aviões certificados para voos a altitudes superiores a 25 000 pés |
 | 2) N.º de tripulantes de cabina obrigatório | a) Duração completa do voo, quando a altitude de pressão da cabina for superior a 13 000 pés, mas não for inferior a 30 minutos b) Tempo de voo remanescente, quando a altitude de pressão da cabina for superior a 10 000 pés, mas não exceder 13 000 pés após os primeiros 30 minutos nessa altitude |
-| 3) 100 % dos passageiros [(^*1^)](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0092) | Totalidade do tempo de voo, quando a altitude de pressão da cabina for superior a 15 000 pés, mas nunca menos de 10 minutos |
-| 4) 30 % dos passageiros [(^*1^)](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0092) | Duração completa do voo quando a altitude de pressão da cabina exceder 14 000 pés, mas não for superior a 15 000 pés |
-| 5) 10 % dos passageiros [(^*1^)](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0092) | Tempo de voo remanescente quando a altitude de pressão da cabina exceder 10 000 pés, mas não for superior a 14 000 pés, após os primeiros 30 minutos nessa altitude |
+| 3) 100 % dos passageiros [(^*1^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0081) | Totalidade do tempo de voo, quando a altitude de pressão da cabina for superior a 15 000 pés, mas nunca menos de 10 minutos |
+| 4) 30 % dos passageiros [(^*1^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0081) | Duração completa do voo quando a altitude de pressão da cabina exceder 14 000 pés, mas não for superior a 15 000 pés |
+| 5) 10 % dos passageiros [(^*1^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0081) | Tempo de voo remanescente quando a altitude de pressão da cabina exceder 10 000 pés, mas não for superior a 14 000 pés, após os primeiros 30 minutos nessa altitude |
 | (^*1^) Os números que constam do quadro 1, relativos aos passageiros, referem-se aos passageiros efetivamente transportados a bordo, incluindo as crianças com menos de dois anos de idade. |  |
 
 Os aviões não pressurizados operados a altitudes de pressão acima de 10 000 pés devem dispor de equipamento de oxigénio suplementar a bordo, com capacidade para armazenar e fornecer as quantidades de oxigénio previstas no quadro 1.
@@ -485,8 +485,8 @@ Os aviões não pressurizados operados a altitudes de pressão acima de 10 000 p
 | --- | --- |
 | 1) Ocupantes dos lugares da cabina de pilotagem em serviço na cabina e tripulantes que prestam assistência à tripulação de voo | Duração completa do voo a altitudes de pressão superiores a 10 000 pés |
 | 2) N.º de tripulantes de cabina obrigatório | Duração completa do voo a altitudes de pressão superiores a 13 000 pés e durante qualquer período superior a 30 minutos, a altitudes de pressão acima de 10 000 pés, mas não superiores a 13 000 pés |
-| 3) Tripulantes adicionais e 100 % dos passageiros [(^*1^)](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0093) | Duração completa do voo a altitudes de pressão superiores a 13 000 pés |
-| 4) 10 % dos passageiros [(^*1^)](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0093) | Duração completa do voo após 30 minutos a altitudes de pressão acima de 10 000 pés, mas não superiores a 13 000 pés |
+| 3) Tripulantes adicionais e 100 % dos passageiros [(^*1^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0082) | Duração completa do voo a altitudes de pressão superiores a 13 000 pés |
+| 4) 10 % dos passageiros [(^*1^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0082) | Duração completa do voo após 30 minutos a altitudes de pressão acima de 10 000 pés, mas não superiores a 13 000 pés |
 | (^*1^) Os números que constam do quadro 1, relativos aos passageiros, referem-se aos passageiros efetivamente transportados a bordo, incluindo as crianças com menos de dois anos de idade. |  |
 
 a) Todos os aviões pressurizados e não pressurizados com uma MCTOM superior a 5 700 kg ou uma MOPSC superior a 19 lugares de passageiros devem dispor de equipamento de proteção respiratória (PBE) concebido para proteger os olhos, o nariz e a boca e fornecer, durante um período mínimo de 15 minutos:
@@ -1023,15 +1023,15 @@ Os helicópteros não pressurizados que realizam operações acima de 10 000 pé
 | --- | --- |
 | 1) Ocupantes dos lugares da cabina de pilotagem em serviço na cabina e tripulantes que prestam assistência à tripulação de voo | Duração completa do voo a altitudes de pressão superiores a 10 000 pés |
 | 2) N.º de tripulantes de cabina obrigatório | Duração completa do voo a altitudes de pressão superiores a 13 000 pés e durante qualquer período superior a 30 minutos, a altitudes de pressão acima de 10 000 pés, mas não superiores a 13 000 pés |
-| 3) Tripulantes adicionais e 100 % dos passageiros [(^*1^)](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0094) | Duração completa do voo a altitudes de pressão superiores a 13 000 pés |
-| 4) 10 % dos passageiros [(^*1^)](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0094) | Duração completa do voo após 30 minutos a altitudes de pressão acima de 10 000 pés, mas não superiores a 13 000 pés |
+| 3) Tripulantes adicionais e 100 % dos passageiros [(^*1^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0083) | Duração completa do voo a altitudes de pressão superiores a 13 000 pés |
+| 4) 10 % dos passageiros [(^*1^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0083) | Duração completa do voo após 30 minutos a altitudes de pressão acima de 10 000 pés, mas não superiores a 13 000 pés |
 | (^*1^) Os números que constam do quadro 1, relativos aos passageiros, referem-se aos passageiros efetivamente transportados a bordo, incluindo as crianças com menos de dois anos de idade. |  |
 
 | Fornecimento para | Duração e altitude de pressão de cabina |
 | --- | --- |
 | 1) Ocupantes dos lugares da cabina de pilotagem em serviço, tripulantes que prestam assistência à tripulação de voo e número de tripulantes de cabina obrigatório | Duração completa do voo a altitudes de pressão superiores a 13 000 pés e durante qualquer período superior a 30 minutos, a altitudes de pressão acima de 10 000 pés, mas não superiores a 13 000 pés |
-| 2) Tripulantes adicionais e 100 % dos passageiros [(^*1^)](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0095) | Duração completa do voo a altitudes de pressão superiores a 13 000 pés |
-| 3) 10 % dos passageiros [(^*1^)](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0095) | Duração completa do voo após 30 minutos a altitudes de pressão acima de 10 000 pés, mas não superiores a 13 000 pés |
+| 2) Tripulantes adicionais e 100 % dos passageiros [(^*1^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0084) | Duração completa do voo a altitudes de pressão superiores a 13 000 pés |
+| 3) 10 % dos passageiros [(^*1^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0084) | Duração completa do voo após 30 minutos a altitudes de pressão acima de 10 000 pés, mas não superiores a 13 000 pés |
 | (^*1^) Os números que constam do quadro 2, relativos aos passageiros, referem-se aos passageiros efetivamente transportados a bordo, incluindo as crianças com menos de doisanos de idade. |  |
 
 a) Os helicópteros devem estar equipados com, pelo menos, um extintor portátil localizado na cabina de pilotagem;

@@ -14,25 +14,17 @@ a) O operador deve estabelecer um sistema de massa e centragem a fim de determin
 
 2) Massa da carga de tráfego;
 
-3) Massa da carga de combustível;
+3) Massa da carga de combustível/energia;
 
 4) Carga da aeronave e respetiva distribuição;
 
-5) Massa à descolagem, à aterragem e sem combustível;
+5) Massa à descolagem, à aterragem e sem combustível/energia; e ainda
 
-6) Posições do CG aplicáveis à aeronave.
+6) Posições aplicáveis no centro de gravidade da aeronave (CG).
 
 b) A tripulação de voo deve dispor de meios que lhe permitam reproduzir e verificar qualquer estimativa de massa e centragem baseada em cálculos eletrónicos.
 
-c) O operador deve estabelecer procedimentos que permitam ao piloto-comandante calcular a massa da carga de combustível utilizando a densidade real ou, se esta não for conhecida, a densidade calculada de acordo com o método indicado no manual de operações.
-
-d) O piloto-comandante deve certificar-se de que:
-
-1) O carregamento das aeronaves é supervisionado por pessoal qualificado; e
-
-2) A carga de tráfego é compatível com os dados utilizados para calcular a massa e centragem da aeronave.
-
-e) O operador deve especificar, no manual de operações, os princípios e métodos utilizados no processo de carregamento e no sistema de cálculo da massa e da centragem, em cumprimento dos requisitos das alíneas a) a d). Esse sistema deve abranger todos os tipos de operações previstas.
+c) O operador deve estabelecer procedimentos que permitam ao piloto-comandante calcular a massa da carga de combustível/energia utilizando a densidade real ou, se esta não for conhecida, a densidade calculada de acordo com o método indicado no manual de operações.
 
 a) Antes de cada voo ou serie de voos, o operador deve definir os valores da massa e centragem e elaborar a correspondente documentação, especificando a carga e a sua distribuição de forma a não exceder os limites de massa e centragem da aeronave. A documentação relativa à massa e à centragem deve conter a seguinte informação:
 
@@ -46,13 +38,13 @@ a) Antes de cada voo ou serie de voos, o operador deve definir os valores da mas
 
 5) Massa operacional em vazio e CG correspondente da aeronave;
 
-6) Massa do combustível à descolagem e do combustível necessário para o voo;
+6) Massa do combustível/energia à descolagem e massa do combustível/energia de percurso;
 
-7) Massa dos consumíveis, que não o combustível, se aplicável;
+7) Massa dos consumíveis, que não o combustível/a energia, se aplicável;
 
 8) Componentes da carga;
 
-9) Massa à descolagem, à aterragem e sem combustível;
+9) Massa à descolagem, à aterragem e sem combustível/energia;
 
 10) Posições do CG aplicáveis à aeronave; e
 

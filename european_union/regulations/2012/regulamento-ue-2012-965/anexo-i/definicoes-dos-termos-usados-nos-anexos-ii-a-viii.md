@@ -18,6 +18,14 @@ b) «Criança», uma pessoa entre dois e 12 anos de idade;
 
 c) «Bebé», uma pessoa com menos de dois anos de idade;
 
+6. «Mínimos de operação de aeródromo», os limites operacionais de um aeródromo para efeitos de:
+
+a) Descolagem, expressa em termos de alcance visual da pista (RVR) e/ou visibilidade e, se necessário, de teto;
+
+b) Aterragem em operações de aproximação por instrumentos bidimensional (2D), expressa em termos de visibilidade e/ou de RVR, altitude/altura mínima de descida (MDA/H) e, se necessário, teto;
+
+c) Aterragem em operações de aproximação por instrumentos tridimensional (3D), expressa em termos de visibilidade e/ou de RVR e de altitude/altura de decisão (DA/H), consoante o tipo e/ou a categoria da operação;
+
 7. «Voo com sistema de visão noturna (NVIS)», no caso das operações NVIS, a parte do voo efetuada de acordo com regras de voo visual (VFR), em condições noturnas e em que um membro da tripulação usa óculos de visão noturna (NVG);
 
 8. «Aeronave», qualquer máquina cuja sustentação na atmosfera se deve a reações do ar distintas das reações do ar contra a superfície terrestre;
@@ -26,41 +34,33 @@ c) «Bebé», uma pessoa com menos de dois anos de idade;
 
 8.B. «Sistema de seguimento de aeronaves», sistema que assenta no seguimento de aeronaves, destinado a identificar um comportamento de voo anormal e a dar o alerta;
 
+8.C. «Aeródromo alternativo», o aeródromo adequado para o qual uma aeronave se poderá dirigir quando for impossível ou não for aconselhável dirigir-se para ou aterrar no aeródromo de destino, onde estão disponíveis as instalações e os serviços necessários, onde podem ser cumpridos os requisitos de desempenho da aeronave e que está operacional no momento esperado de utilização; São «aeródromos alternativos» os seguintes:
+
+a) «aeródromo alternativo de descolagem»: aeródromo alternativo no qual uma aeronave pode aterrar se necessário imediatamente após a descolagem caso não seja possível utilizar o aeródromo de partida;
+
+b) «aeródromo alternativo em rota (ERA)»: aeródromo alternativo no qual uma aeronave pode aterrar caso seja necessário divergir quando em rota;
+
+c) «aeródromo alternativo de combustível/energia em rota (ERA)», um aeródromo ERA necessário na fase de planeamento para efeitos de cálculo de combustível/energia;
+
+d) «aeródromo alternativo de destino»: aeródromo alternativo no qual uma aeronave pode aterrar se não for possível ou aconselhável aterrar no aeródromo de aterragem previsto;
+
 9. «Meios de conformidade alternativos (AMC)», meios que propõem alternativas a um meio de conformidade aceitável existente ou novos meios de estabelecer a conformidade com o Regulamento (CE) n.º 216/2008 e com as suas regras de execução, para os quais a Agência não adotou AMC correspondentes;
 
 10. «Antigelo», no caso dos procedimentos no solo, um procedimento de proteção contra a formação de geada ou de gelo e a acumulação de neve nas superfícies tratadas de uma aeronave por um determinado período de tempo (período de proteção);
 
-11. «Operação de acordo com o procedimento de aproximação com guiamento vertical (APV)», uma aproximação por instrumentos, que utiliza o guiamento lateral e vertical, mas que não satisfaz os requisitos estabelecidos para as operações de aproximação e de aterragem de precisão, com uma altura de decisão (DH) não inferior a 250 pés e um alcance visual de pista (RVR) não inferior a 600 metros;
-
 ►M1 12. ◄ «Tripulação de cabina», os tripulantes devidamente qualificados, à exceção dos tripulantes de voo e do pessoal técnico, designados por um operador para desempenharem funções ligadas à segurança dos passageiros e do voo durante as operações;
-
-►M1 13. ◄ «Operação de aproximação da categoria I (CAT I)», aproximação e aterragem de precisão por instrumentos, em que se utiliza um sistema de aterragem por instrumentos (ILS), um sistema de aterragem por micro-ondas (MLS), um sistema de aterragem GLS (baseado num sistema global terrestre reforçado de navegação por satélite (GNSS/GBAS)), um radar de aproximação de precisão (PAR) ou um GNSS com sistema reforçado de navegação por satélite (SBAS), com uma altura de decisão (DH) não inferior a 200 pés e um alcance visual de pista (RVR) não inferior a 550 m para os aviões e a 500 m para os helicópteros;
-
-►M1 14. ◄ «Operação de aproximação da categoria II (CAT II)», aproximação e aterragem de precisão por instrumentos em que se utiliza um sistema ILS ou MLS com:
-
-a) Uma DH inferior a 200 pés, mas não inferior a 100 pés; e
-
-b) Um RVR igual ou superior a 300 m;
-
-►M1 15. ◄ «Operação de aproximação da categoria IIIA (CAT IIIA)», aproximação e aterragem de precisão por instrumentos em que se utiliza um sistema ILS ou MLS com:
-
-a) Uma DH inferior a 100 pés; e
-
-b) Um RVR igual ou superior a 200 m;
-
-►M1 16. ◄ «Operação de aproximação da categoria IIIB (CAT IIIB)», aproximação e aterragem de precisão por instrumentos em que se utiliza um sistema ILS ou MLS com:
-
-a) Uma DH inferior a 100 pés, ou sem DH; e
-
-b) Um RVR inferior a 200 m, mas não inferior a 75 m;
 
 17. «Helicóptero da categoria A», um helicóptero multimotor com as características de isolamento dos motores e dos sistemas definidas nas especificações de certificação aplicáveis e capacidade para realizar operações com base em dados de descolagem e de aterragem estabelecidos de acordo com um conceito de falha do motor crítico que garante uma área de superfície designada adequada e uma capacidade de desempenho adequada para prosseguir um voo seguro ou efetuar uma descolagem interrompida em segurança, em caso de falha de motor;
 
 ►M1 18. ◄ «Helicóptero da categoria B», um helicóptero monomotor ou multimotor que não cumpre as normas para a categoria A. Os helicópteros da categoria B não têm capacidade garantida para continuar o voo em segurança em caso de falha de motor, assumindo-se a necessidade de executar uma aterragem não programada;
 
+18-A. «Teto de nuvens», altura acima do solo ou da água da base da camada mais baixa de nuvens abaixo de 6 000 m (20 000 pés) que cobre mais de metade do céu;
+
 ►M1 19. ◄ «Especificações de certificação (CS)», normas técnicas adotadas pela Agência, que estabelecem os meios para demonstrar a conformidade com o Regulamento (CE) n.º 216/2008 e com as suas regras de execução, e que podem ser utilizadas pela organização para fins de certificação;
 
-►M1 20. ◄ «Aproximação em circuito (*circling*)», fase visual de uma aproximação por instrumentos destinada a conduzir uma aeronave à posição de aterragem numa pista/FATO situada num local não adequado para aproximação direta;
+20. «Aproximação em circuito», a fase visual de uma operação de aproximação em circuito;
+
+20-A. «Operação de aproximação em circuito», uma operação de aproximação por instrumentos de tipo A para colocar uma aeronave em posição de aterragem numa pista/área de aproximação final e descolagem (FATO) que não está adequadamente localizada para uma aproximação direta;
 
 ►M1 21. ◄ «Zona livre de obstáculos», uma área retangular em terra ou na água, controlada pela autoridade competente, selecionada ou preparada como área adequada sobre a qual um avião pode realizar uma parte da sua subida inicial até determinada altitude;
 
@@ -80,9 +80,13 @@ b) Um RVR inferior a 200 m, mas não inferior a 75 m;
 
 25. «Pista contaminada», uma pista em que uma parte significativa da superfície (em zonas isoladas ou não), dentro do comprimento e da largura necessários, está coberta por uma ou mais das substâncias enumeradas nos descritores das condições da superfície da pista;
 
-►M1 26. ◄ «Combustível de contingência», o combustível necessário para fazer face a fatores imprevistos que possam influenciar o consumo de combustível até ao aeródromo de destino;
+26. «Combustível/energia de contingência», o combustível/a energia necessário/a para fazer face a fatores imprevistos que possam influenciar o consumo de combustível/energia até ao aeródromo de destino;
 
-►M1 27. ◄ «Aproximação final em descida contínua (CDFA)», uma técnica, coerente com os procedimentos de aproximação estabilizada, que consiste em efetuar o segmento de aproximação final de um processo de aproximação de não precisão por instrumentos em descida contínua, sem estabilização, desde uma altitude/altura igual ou superior à altitude/altura do ponto de aproximação final até um ponto aproximadamente 15 m (50 pés) acima da soleira da pista de aterragem ou ao ponto em que se deve dar início à manobra de arredondamento para o tipo de aeronave utilizada;
+27. «Aproximação final em descida contínua (CDFA)», uma técnica, coerente com procedimentos de aproximação estabilizada, para voar no segmento de aproximação final (FAS) de um procedimento de aproximação de não precisão por instrumentos (NPA) em descida contínua, sem nivelamento, com uma altitude/altura equivalente ou superior à altitude/altura do ponto de aproximação final:
+
+a) Para as operações de aproximação direta, até um ponto situado a cerca de 15 m (50 pés) acima da soleira da pista de aterragem ou do ponto de início da manobra de arredondamento; ou
+
+b) Para as operações de aproximação em circuito, até se atingir a altitude/altura da manobra de voo MDA/H ou a altitude/altura da manobra de voo visual;
 
 ►M1 28. ◄ «Visibilidade meteorológica convertida (CMV)», um valor (equivalente a um RVR) derivado da visibilidade meteorológica comunicada;
 
@@ -91,6 +95,8 @@ b) Um RVR inferior a 200 m, mas não inferior a 75 m;
 ►M1 30. ◄ «Fases críticas de voo», no caso dos aviões, a corrida de descolagem, a trajetória de descolagem do voo, a aproximação final, a aproximação falhada, a aterragem, incluindo a corrida de aterragem, e quaisquer outras fases de um voo conforme determinado pelo piloto-comandante ou comandante;
 
 ►M1 31. ◄ «Fases críticas de voo», no caso dos helicópteros, a rolagem, o voo estacionário, a descolagem, a aproximação final, a aproximação falhada, a aterragem e quaisquer outras fases de voo, conforme determinado pelo piloto-comandante ou comandante;
+
+31-A. «Regime atual de combustível/energia», o regime de combustível/energia aprovado, atualmente utilizado pelo operador;
 
 ►M1 33. ◄ «Mercadorias perigosas (DG)», artigos ou substâncias suscetíveis de constituírem um risco para a saúde, a segurança, os bens ou o meio ambiente, enumerados na lista de mercadorias perigosas constante das instruções técnicas ou classificados em conformidade com as referidas instruções;
 
@@ -101,6 +107,8 @@ b) Um RVR inferior a 200 m, mas não inferior a 75 m;
 a) Uma ocorrência, que não um acidente com mercadorias perigosas, associada e relacionada com o transporte aéreo de mercadorias perigosas, que não sobrevém necessariamente a bordo de uma aeronave, mas que está na origem de danos pessoais e materiais, incêndios, ruturas, derrames ou fugas de líquidos, radiações ou outros indícios de que a embalagem não manteve a integridade;
 
 b) Uma ocorrência relacionada com o transporte de mercadorias perigosas, que compromete gravemente a segurança de uma aeronave ou dos seus ocupantes;
+
+35-A. «Altitude de decisão (DA) ou altura de decisão (DH)», uma altitude ou altura especificada numa operação de aproximação por instrumentos tridimensional (3D) à qual deve ser iniciado um procedimento de aproximação falhada se a referência visual necessária para continuar a aproximação não tiver sido estabelecida;
 
 ►M1 36. ◄ «Degelo», no caso dos procedimentos no solo, um procedimento através do qual a geada, o gelo, a neve e a mistura de água e neve são removidos de uma aeronave para descontaminar as superfícies;
 
@@ -148,9 +156,13 @@ d) Um giroavião ultraleve com uma MTOM de 600 kg, ou inferior, de conceção si
 
 45-A. «Saída de emergência», um ponto de saída de emergência da aeronave, que permite a máxima oportunidade de evacuação da cabina de passageiros e de pilotagem num período de tempo adequado, e que inclui uma porta a nível do pavimento, uma saída pelas janelas ou outro tipo de saída como, por exemplo, a portinhola na cabina de pilotagem e a saída pelo cone da cauda;
 
-►M1 46. ◄ «Aeródromo alternativo em rota (ERA)», um aeródromo adequado ao longo da rota, que pode ser necessário na fase de planeamento;
+46. «Sistema de visibilidade em voo melhorada (EFVS)», um meio eletrónico para fornecer à tripulação de voo uma visualização sensorial ou melhorada em tempo real da topografia do ambiente exterior (características naturais ou artificiais de um local ou região, especialmente de modo a mostrar as suas posições e elevação relativas) recorrendo a sensores de imagem; O EFVS está integrado num sistema de orientação de voo e instalado num colimador de pilotagem frontal ou num sistema de visualização equivalente; Se o EFVS estiver certificado de acordo com os requisitos de aeronavegabilidade aplicáveis e o operador for titular de aprovação específica necessária (quando tal é exigido), pode ser utilizado para operações EFVS e permitir operações com créditos operacionais;
 
-►M1 47. ◄ «Sistema de visibilidade melhorada (EVS)», um sistema que permite visualizar em tempo real imagens eletrónicas do ambiente exterior, mediante utilização de sensores de imagem;
+46-A. «Operação EFVS», uma operação em que as condições de visibilidade exigem a utilização de um EFVS em vez de visão natural para efetuar uma aproximação ou aterragem, identificar as referências visuais exigidas ou realizar uma apresentação;
+
+46-B. «Operação EFVS 200», uma operação com um crédito operacional em que as condições de visibilidade exigem a utilização de um EFVS até 200 pés acima da FATO ou da soleira da pista. A partir desse ponto até à aterragem, utiliza-se a visão natural. O RVR não deve ser inferior a 550 m;
+
+47. «Sistema de visibilidade melhorada (SVE)», um meio eletrónico para fornecer à tripulação de voo uma imagem em tempo real da topografia do ambiente exterior (as características naturais ou artificiais de um local ou região, especialmente de modo a mostrar as suas posições e elevação relativas) utilizando sensores de imagem;
 
 47-A. «Inscrição», a ação administrativa executada pelo operador sempre que um piloto participa no programa EBT do operador;
 
@@ -168,6 +180,8 @@ d) Um giroavião ultraleve com uma MTOM de 600 kg, ou inferior, de conceção si
 
 48-A. «Tripulante de voo», tripulante titular de uma licença, encarregado de funções essenciais à operação de uma aeronave durante um período de serviço de voo;
 
+48-B. «Segmento de aproximação final (FAS)», o segmento de um procedimento de aproximação por instrumentos (IAP) em que se efetua o alinhamento e a descida para aterragem;
+
 ►M1 49. ◄ «Monitorização de dados de voo (FDM)» a utilização proativa e não punitiva de dados de operações de rotina, em formato digital, com o objetivo de melhorar a segurança da aviação;
 
 49-A. «Oficial de operações de voo» ou «despachante de voo», uma pessoa designada pelo operador para exercer o controlo e a supervisão das operações de voo, com as qualificações adequadas, que apoie, comunique e/ou assista o piloto-comandante na execução segura do voo;
@@ -176,23 +190,39 @@ d) Um giroavião ultraleve com uma MTOM de 600 kg, ou inferior, de conceção si
 
 49-C. «Equipamento de registo de voo», qualquer tipo de equipamento de registo instalado numa aeronave para facilitar as investigações de segurança em caso de acidente ou incidente;
 
+49-D. «Voo seguinte», o registo em tempo real das mensagens de partida e chegada pelo pessoal operacional, a fim de assegurar que um voo está a operar e chegou ao aeródromo de destino ou a um aeródromo alternativo;
+
+49-E. «Monitorização dos voos» significa, além dos requisitos definidos para o acompanhamento dos voos:
+
+a) a monitorização operacional dos voos por pessoal de controlo operacional devidamente qualificado desde a partida e durante todas as fases do voo;
+
+b) a comunicação de todas as informações de segurança pertinentes e disponíveis entre o pessoal de controlo operacional no solo e a tripulação de voo; e ainda
+
+c) a assistência crítica à tripulação de voo em caso de emergência ou de um problema de segurança durante o voo, ou a pedido da tripulação de voo;
+
 ►M1 50. ◄ «Dispositivo de treino de simulação de voo (FSTD)», um dispositivo de treino que seja:
 
 a) No caso das aeronaves, um simulador de voo completo (FFS), um dispositivo de treino de voo (FTD), um dispositivo de treino de procedimentos de voo e navegação (FNPT) ou um dispositivo de treino básico de instrumentos (BITD);
 
 b) No caso dos helicópteros, um simulador de voo completo (FFS), um dispositivo de treino de voo (FTD) ou um dispositivo de treino de procedimentos de voo e navegação (FNPT);
 
-►M1 51. ◄ «Aeródromo ERA de combustível», um aeródromo ERA selecionado para reduzir o combustível de contingência;
+50-A. «Tempo de voo»:
+
+a) para os aviões, significa o tempo total desde o momento em que o avião se desloca pela primeira vez para descolar até ao momento em que o avião se imobiliza definitivamente no fim do voo;
+
+b) para os helicópteros, significa o tempo total desde que as pás do rotor começam a girar para descolar até ao momento em que o helicóptero se imobiliza no fim do voo e as pás do rotor param de girar;
+
+50-B. «Vigilância do voo» significa, para além de todos os elementos definidos para a «monitorização de voo», o seguimento ativo de um voo por pessoal de controlo operacional devidamente qualificado durante todas as fases do voo, a fim de assegurar que o voo segue a rota prescrita sem desvios ou atrasos inesperados;
 
 ►M1 52. ◄ «Sistema de aterragem GBAS (GLS)», um sistema de aproximação para aterragem que utiliza as informações de um sistema global terrestre reforçado de navegação por satélite (GNSS/GBAS) para fornecer guiamento à aeronave com base na sua posição GNSS lateral e vertical. Utiliza a referência de altitude geométrica para o seu ângulo de aproximação final;
+
+52-A. «Borrego», a transição de uma operação de aproximação para uma subida estabilizada. Inclui manobras conduzidas em ou acima da MDA/H ou DA/H, ou abaixo da DA/H (aterragens interrompidas);
 
 ►M1 53. ◄ «Pessoal dos serviços de emergência de terra», o pessoal dos serviços de emergência de terra (nomeadamente autoridades policiais, bombeiros, etc.) afeto a serviços de emergência médica com helicópteros (HEMS) e cujas tarefas estejam de algum modo relacionadas com operações de helicópteros;
 
 ►M1 54. ◄ «Imobilização», a proibição formal de descolagem de uma aeronave e a adoção das medidas necessárias para o efeito;
 
-►M1 55. ◄ «Colimador de pilotagem frontal (HUD)», um sistema de visualização que apresenta informações sobre o voo no campo de visão externo à frente do piloto sem restringir de forma significativa a visão externa;
-
-►M1 56. ◄ «Sistema de aterragem por guiamento frontal (HUDLS)», sistema de bordo que fornece guiamento frontal ao piloto durante a aproximação e aterragem e/ou a aproximação falhada. Inclui todos os sensores, computadores, fontes de abastecimento energético, indicações e comandos;
+55. «Sistema de aterragem por colimador de pilotagem frontal (HUDLS)», o sistema de bordo total que fornece guiamento frontal ao piloto permitindo-lhe controlar a aeronave ou monitorizar o piloto automático durante a descolagem (se aplicável), a aproximação e a aterragem (e a apresentação, se aplicável), ou o «borrego». Inclui todos os sensores, computadores, fontes de abastecimento energético, indicações e comandos;
 
 ►M1 58. ◄ «Tripulante de helicóptero usado em operações com guincho (HHO)», um membro da tripulação técnica que desempenha funções relacionadas com a utilização de um guincho;
 
@@ -254,23 +284,37 @@ b) executar exercícios predeterminados agindo, no lugar de piloto, como piloto 
 
 69-C. «Concordância do instrutor», a coerência ou estabilidade das pontuações entre diferentes instrutores de EBT que revela a pontuação (ou pontuações) da homogeneidade ou consenso existentes nas classificações atribuídas pelos instrutores (avaliadores);
 
+69-D. «Operação de aproximação por instrumentos», uma aproximação e aterragem que utiliza instrumentos para guiamento da navegação com base num procedimento de aproximação por instrumentos (IAP). Existem dois métodos para realizar operações de aproximação por instrumentos:
+
+a) Uma operação de aproximação por instrumentos bidimensional (2D), que utiliza apenas o guiamento de navegação lateral; e ainda
+
+b) Uma operação de aproximação por instrumentos tridimensional (3D), que utiliza o guiamento de navegação lateral e vertical;
+
+69-E. «Procedimento de aproximação por instrumentos (IAP)», conjunto de manobras predefinidas por referência a instrumentos de voo, com uma margem especificada de proteção contra obstáculos desde a posição de aproximação inicial ou, quando aplicável, desde o início de uma rota de chegada definida até um ponto a partir do qual pode ser completada uma aterragem e, se a aterragem não for completada, até uma posição em que são aplicáveis os critérios de espera ou em rota livre de obstáculos. Os IAP são classificados do seguinte modo:
+
+a) Procedimento de aproximação de não precisão (NPA), ou seja, um IAP concebido para operações de aproximação por instrumentos bidimensional (2D) de tipo A;
+
+b) Procedimento de aproximação com guiamento vertical (APV), ou seja, um IAP de navegação baseada no desempenho (PBN) concebido para operações de aproximação por instrumentos tridimensional (3D) de tipo A;
+
+c) Procedimento de aproximação de precisão (PA), ou seja, um IAP baseado em sistemas de navegação concebidos para operações de aproximação por instrumentos tridimensional (3D) de tipo A ou B;
+
 ►M1 70. ◄ «Ponto de decisão de aterragem (LDP)», o ponto usado para determinar o desempenho à aterragem, a partir do qual, caso seja detetada uma falha de motor, se pode prosseguir uma aterragem em segurança ou iniciar uma aterragem interrompida;
 
 70-A. «Distância para aterragem à chegada (LDTA)», uma distância para aterragem viável em operações normais com base em dados de desempenho à aterragem e nos procedimentos correlatos determinados para as condições existentes no momento da aterragem;
 
 ►M1 71. ◄ «Distância disponível para aterragem (LDA)», o comprimento da pista declarado disponível pelo Estado do aeródromo e adequado para a corrida no solo de um avião quando da aterragem;
 
-72-A. «Cenário de voo orientado para a linha», a avaliação e a formação que implicam uma simulação realista e em tempo real de cenários representativos das operações de linha;
-
 ►M1 72. ◄ «Avião terrestre», uma aeronave de asa fixa concebida para descolar e aterrar em terra, incluindo os anfíbios operados como aviões terrestres;
 
-►M1 73. ◄ «Operação local com helicóptero», uma operação de transporte aéreo comercial em helicópteros com uma massa máxima à descolagem certificada (MCTOM) superior a 3 175 kg e uma configuração operacional máxima (MOPSC) de nove lugares de passageiros, ou inferior, em condições diurnas, nas rotas navegadas com referências visuais ao terreno, conduzida numa área geográfica local definida, especificada no manual de operações;
+72-A. «Cenário de voo orientado para a linha», a avaliação e a formação que implicam uma simulação realista e em tempo real de cenários representativos das operações de linha;
 
-►M1 74. ◄ «Procedimentos com baixa visibilidade (LVP)», os procedimentos aplicados num aeródromo para garantir operações seguras durante as aproximações da categoria I abaixo da norma, da categoria II distintas da norma e da categoria II e III, bem como durante as descolagens com baixa visibilidade;
+72-B. «Prova de voo de linha», um controlo efetuado pelo operador e completado pelo piloto ou pelo tripulante técnico para demonstrar a sua competência na realização das operações normais de linha descritas no manual de operações;
 
-►M1 75. ◄ «Descolagem com baixa visibilidade (LVTO)», uma descolagem com um RVR inferior a 400 m, mas não inferior a 75 m;
+73. «Operação local com helicóptero» (OLH), uma operação de transporte aéreo comercial em helicópteros com uma massa máxima à descolagem certificada (MCTOM) superior a 3 175 kg e uma configuração operacional máxima (MOPSC) de nove lugares de passageiros, ou inferior, em condições diurnas, nas rotas navegadas com referências visuais ao terreno, operados numa área geográfica local definida, especificada no manual de operações;
 
-►M1 76. ◄ «Operação da categoria I abaixo da norma (LTS CAT I)», operação de aproximação e aterragem por instrumentos da categoria I, que utiliza uma DH da categoria I, com um RVR inferior ao normalmente associado à DH aplicável, mas não inferior a 400 m;
+74. «Operações de baixa visibilidade (LVO)», operações de aproximação ou descolagem numa pista com um alcance visual de pista inferior a 550 m ou com uma altura de decisão inferior a 200 pés;
+
+75. «Descolagem com baixa visibilidade (LVTO)», uma descolagem com um RVR inferior a 550 m;
 
 76-A. «Voo de verificação de manutenção (“MCF”)», um voo de uma aeronave com um certificado de aeronavegabilidade ou com uma licença de voo, efetuado para efeitos de deteção de deficiências ou para verificar o funcionamento de um ou mais sistemas, peças ou equipamentos após manutenção, se o funcionamento dos sistemas, peças ou equipamentos não puder ser estabelecido durante os controlos no solo, realizado em qualquer das seguintes situações:
 
@@ -298,6 +342,8 @@ a) Constitui um perigo direto para o utilizador ou põe em risco a vida, a saúd
 
 b) Causa ou agrava um problema ou distúrbio profissional, social, mental ou físico;
 
+78-C. «Altitude mínima de descida (MDA) ou altura mínima de descida (MDH)», a altitude ou altura especificadas numa operação de aproximação por instrumentos bidimensional (2D) ou numa operação de aproximação em circuito abaixo da qual a descida não deve ser efetuada sem a referência visual requerida;
+
 ►M1 79. ◄ «Período noturno», o período compreendido entre o fim do crepúsculo civil vespertino e o início do crepúsculo civil matutino ou qualquer outro período entre o pôr e o nascer do sol determinado pela autoridade competente, conforme definido pelo Estado-Membro;
 
 ►M1 80. ◄ «Óculos de visão noturna (NVG)», um dispositivo binocular, de intensificação da luz, que se coloca na cabeça e permite melhorar a capacidade de manutenção das referências visuais de superfície durante a noite;
@@ -312,11 +358,11 @@ b) Os ocupantes do helicóptero podem ser protegidos dos elementos naturais; e
 
 c) A resposta/capacidade dos meios de busca e salvamento é adequada ao grau de exposição previsto;
 
-►M1 83. ◄ «Operação de aproximação de não precisão (NPA)», uma aproximação por instrumentos com uma altura mínima de descida (MDH) ou DH, caso seja utilizada a técnica de aproximação final em descida contínua (CDFA), não inferior a 250 pés e um valor RVR/CMV não inferior a 750 m para os aviões e a 600 m para os helicópteros;
-
 ►M1 84. ◄ «Tripulante NVIS», um membro da tripulação técnica destacado para um voo NVIS;
 
 ►M1 85. ◄ «Voo NVIS», um voo em condições meteorológicas de voo visual (VMC) noturnas, em que a tripulação de voo utiliza NVG, realizado num helicóptero com aprovação NVIS;
+
+85-A. «Altitude livre de obstáculos (OCA) ou altura livre de obstáculos (OCH)», a altitude mais baixa ou a altura mais baixa acima da elevação da soleira da pista relevante ou da elevação do aeródromo, consoante o caso, utilizada para estabelecer a conformidade com os critérios apropriados de zona livre de obstáculos;
 
 86. «Operação no mar (*offshore*)», operação de helicóptero com uma parte substancial de sobrevoo de áreas no alto mar, com destino a ou partida de um local no mar;
 
@@ -334,11 +380,9 @@ c) A resposta/capacidade dos meios de busca e salvamento é adequada ao grau de 
 
 ►M1 91. ◄ «Controlo operacional», a responsabilidade pelo início, continuação, conclusão ou desvio de um voo por motivos de segurança;
 
-►M1 92. ◄ «Operação da categoria II distinta da norma (OTS CAT II)», uma operação de aproximação e aterragem de precisão por instrumentos com ILS ou MLS, em que parte ou a totalidade dos elementos do sistema de iluminação para aproximações de precisão da categoria II não está disponível, e com:
+91-A. «Crédito operacional», um crédito para operações com aeronaves avançadas que permitam mínimos de operação de aeródromo inferiores aos normalmente estabelecidos pelo operador para uma aeronave de base, com base no desempenho de sistemas avançados de aeronaves que utilizam a infraestrutura externa disponível. Os mínimos de operação mais baixos podem incluir uma altura/altitude de decisão inferior ou uma altura/altitude mínima de descida, requisitos de visibilidade reduzidos ou instalações no solo reduzidas ou uma combinação destas;
 
-a) Uma DH inferior a 200 pés, mas não inferior a 100 pés; e
-
-b) Um RVR igual ou superior a 350 m;
+92. «Controlo de proficiência de operador», um teste realizado pelo operador e completado pelo piloto ou pelo tripulante técnico para demonstrar competência na execução de procedimentos normais, anormais e de emergência;
 
 ►M1 93. ◄ «Aviões da classe de desempenho A», aviões multimotor turbo-hélice com uma MOPSC superior a nove lugares de passageiros ou uma massa máxima à descolagem superior a 5 700 kg, e aviões multimotor turborreator;
 
@@ -350,7 +394,7 @@ b) Um RVR igual ou superior a 350 m;
 
 95-B. «Sistema de dispositivo simples de transporte de pessoal (“PCDS” simples)», um PCDS que cumpre as seguintes condições:
 
-a) Satisfaz uma norma harmonizada ao abrigo do Regulamento (UE) 2016/425 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0004)) ou da Diretiva 2006/42/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0005));
+a) Satisfaz uma norma harmonizada ao abrigo do Regulamento (UE) 2016/425 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0004)) ou da Diretiva 2006/42/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0005));
 
 b) Foi concebido para alojar uma única pessoa (por exemplo, um operador de guincho ou gancho, um técnico especializado ou um fotógrafo) no interior da cabina, ou duas pessoas, no máximo, no exterior da cabina;
 
@@ -382,11 +426,13 @@ c) Não se trata de uma estrutura rígida, como uma gaiola, uma plataforma ou um
 
 103-A. «Especificação RNP (desempenho de navegação exigido)», especificação de navegação para operações PBN que inclui um requisito de vigilância e alerta a bordo do desempenho de navegação;
 
-103-B. «Regras do ar», as regras estabelecidas no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/bbaa992d-01c8-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0006));
+103-B. «Regras do ar», as regras estabelecidas no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0006));
 
 103-C. «Relatório sobre o estado da pista (RCR)», um relatório exaustivo normalizado sobre as condições da superfície da pista e o seu efeito sobre o desempenho à aterragem e à descolagem do avião, descritos por meio dos códigos relativos às condições da pista;
 
 ►M1 104. ◄ «Alcance visual da pista (RVR)», a distância ao longo da qual, no eixo de uma pista, o piloto de uma aeronave pode ver a sinalização de superfície da pista ou as luzes que a delimitam ou identificam o seu eixo;
+
+104-A. «Aterragem segura», no contexto da política de combustível/energia ou dos regimes de combustível/energia, uma aterragem num aeródromo ou local de operação adequado com pelo menos a reserva final de combustível/energia e em conformidade com os procedimentos operacionais aplicáveis e os mínimos de operação do aeródromo;
 
 ►M1 105. ◄ «Aterragem forçada segura», uma aterragem ou amaragem inevitável com uma razoável expectativa de não causar ferimentos nas pessoas a bordo ou na superfície;
 
@@ -438,6 +484,18 @@ a) Cujo mau funcionamento ou avaria sejam classificados como condição de falha
 
 b) Que não substituem nem duplicam qualquer sistema ou funcionalidade exigidos pela regulamentação em matéria de aeronavegabilidade, espaço aéreo ou operações;
 
+120-C. «Formação em proficiência», formação concebida para alcançar objetivos de desempenho em condições finais, proporcionando garantias suficientes de que a pessoa formada é capaz de executar de forma coerente tarefas específicas com segurança e eficácia;
+
+120-D. «Operação de aproximação por instrumentos de tipo A», uma operação de aproximação por instrumentos com uma MDH ou DH igual ou superior a 250 pés;
+
+«120-E. Operação de aproximação por instrumentos de tipo B», uma operação com uma DH inferior a 250 pés.
+
+a) Categoria I (CAT I): uma DH não inferior a 200 pés e com uma visibilidade não inferior a 800 m ou um RVR não inferior a 550 m;
+
+b) Categoria II (CAT II): uma DH inferior a 200 pés, mas não inferior a 100 pés, e um RVR não inferior a 300 m;
+
+c) Categoria III (CAT III): uma DH inferior a 100 pés ou nenhuma DH e um RVR inferior a 300 m ou sem limitação de RVR;
+
 ►M1 121. ◄ «Voo NVIS não assistido», no caso das operações NVIS, a parte do voo VFR executado em condições noturnas e sem recurso a NVG;
 
 ►M1 122. ◄ «Empresa», qualquer pessoa singular ou coletiva, com ou sem fins lucrativos, ou organismo oficial, com ou sem personalidade jurídica própria;
@@ -446,7 +504,13 @@ b) Que não substituem nem duplicam qualquer sistema ou funcionalidade exigidos 
 
 ►M1 124. ◄ «VEF», a velocidade a que se presume que o motor crítico falhe durante a descolagem;
 
-►M1 125. ◄ «Aproximação visual», uma aproximação em que o procedimento de aproximação por instrumentos não é total ou parcialmente concluído e em que a aproximação é executada por meio de referências visuais ao terreno;
+124-A. «Visibilidade(VIS)», a visibilidade para fins aeronáuticos, sendo o valor mais elevado:
+
+a) A maior distância a que um objeto de cor negra de dimensões adequadas, localizado junto ao solo, pode ser avistado e reconhecido quando observado contra um fundo iluminado; e ainda
+
+b) A maior distância a que luzes com uma intensidade próxima de 1 000 candelas podem ser avistadas e identificadas contra um fundo não iluminado;
+
+125. «Operação de aproximação visual», uma operação de aproximação num voo IFR em que uma parte, ou todas as partes, do procedimento de aproximação por instrumentos (IAP) não estão concluídas e a operação de aproximação é executada por meio de referências visuais ao terreno;
 
 126. «Aeródromo com condições meteorológicas mínimas», um aeródromo adequado em relação ao qual, na hora prevista de utilização, os relatórios ou previsões meteorológicas, ou qualquer combinação destes, indicam que as condições meteorológicas estão dentro ou acima dos mínimos operacionais prescritos e os relatórios sobre o estado do pavimento da pista indicam que é possível realizar uma aterragem em segurança;
 
