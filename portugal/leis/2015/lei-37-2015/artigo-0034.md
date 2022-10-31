@@ -1,3 +1,7 @@
 ###### Artigo 34.º — Suporte da transmissão de informações
 
-A transmissão de informações entre os serviços de identificação criminal e as autoridades centrais dos restantes Estados membros da União Europeia é efetuada por via eletrónica, através do sistema de informação de suporte ao funcionamento do registo criminal ou através do sistema de informação disponibilizado para o efeito pelas instituições europeias competentes, sem prejuízo da possibilidade de ser efetuada por qualquer meio suscetível de deixar registo escrito nas situações de ausência de meios técnicos aptos à transmissão eletrónica.
+1 - A transmissão de informações entre os serviços de identificação criminal e as autoridades centrais dos restantes Estados-Membros da União Europeia é efetuada por via eletrónica, através do sistema europeu de informação sobre os registos criminais (ECRIS), previsto na Decisão-Quadro 2009/315/JAI do Conselho, de 26 de fevereiro de 2009, relativa à organização e ao conteúdo do intercâmbio de informações extraídas do registo criminal entre os Estados-Membros.
+
+2 - Caso o sistema referido no número anterior não esteja disponível, a transmissão de informações é efetuada, ponderando a segurança da transmissão, por qualquer meio suscetível de deixar registo escrito, em condições que permitam à autoridade central do Estado-Membro da receção verificar a sua autenticidade e garantir a confidencialidade e integridade dos dados pessoais a transmitir.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 14/2022 - Diário da República n.º 148/2022, Série I de 2022-08-02](https://diariodarepublica.pt/dr/detalhe/lei/14-2022-186949306), em vigor a partir de 2022-10-31

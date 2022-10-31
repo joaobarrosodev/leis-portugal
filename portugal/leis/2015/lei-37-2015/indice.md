@@ -74,7 +74,7 @@
 
 [Artigo 31.º — Dos pedidos de informação apresentados por autoridades centrais estrangeiras](artigo-0031.md)
 
-[Artigo 32.º — Conteúdo das respostas aos pedidos de informação das autoridades centrais estrangeiras](artigo-0032.md)
+[Artigo 32.º — Conteúdo e prazo das respostas aos pedidos de informação das autoridades centrais estrangeiras](artigo-0032.md)
 
 [Artigo 33.º — Pedido de cópia de decisões nacionais](artigo-0033.md)
 
@@ -109,3 +109,5 @@
 [Artigo 45.º — Regulamentação](artigo-0045.md)
 
 [Artigo 46.º — Norma revogatória](artigo-0046.md)
+
+[Assinatura](assinatura.md)

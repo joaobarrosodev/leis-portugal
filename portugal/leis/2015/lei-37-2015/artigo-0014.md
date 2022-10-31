@@ -6,22 +6,6 @@
 
 a) Tratando-se de pessoa singular, nome, sexo, filiação, naturalidade, data de nascimento, nacionalidade, estado civil, residência, número de identificação civil ou, na sua falta, do passaporte ou de outro documento de identificação idóneo e, quando se trate de decisão condenatória, estando presente o arguido no julgamento, as suas impressões digitais e assinatura;
 
-b) Tratando-se de pessoa coletiva ou entidade equiparada, denominação, sede e número de identificação de pessoa coletiva e, quando aquela tenha resultado da fusão ou cisão de outra pessoa coletiva ou equiparada, os dados correspetivos a esta atinentes;
+b) Tratando-se de pessoa coletiva ou entidade equiparada, denominação, sede e número de identificação de pessoa coletiva e, quando aquela tenha resultado da fusão ou cisão de outra pessoa coletiva ou equiparada, os dados correspetivos a esta atinentes.
 
-c) Do crime que é imputado ao arguido;
-
-d) Do conteúdo da decisão e das disposições legais aplicadas;
-
-e) Dos efeitos especiais da declaração de contumácia.
-
-3 - Os extratos das decisões a inscrever no registo de contumazes contêm a indicação:
-
-a) Do tribunal que proferiu a decisão e do número do processo;
-
-b) Da data da decisão, e da data do respetivo trânsito em julgado;
-
-c) Do crime que é imputado ao arguido;
-
-d) Do conteúdo da decisão e das disposições legais aplicadas;
-
-e) Dos efeitos especiais da declaração de contumácia.
+> Rectificado pelo/a [Declaração de Retificação n.º 28/2015 - Diário da República n.º 114/2015, Série I de 2015-06-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/28-2015-67477874), em vigor a partir de 2015-05-10
