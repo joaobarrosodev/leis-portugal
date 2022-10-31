@@ -477,7 +477,7 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  |  |  |
 | [▼M91](http://publications.europa.eu/resource/celex/32020R0355) |  |  |  |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/4bbe65ed-0784-11ed-acce-01aa75ed71a1.0020.02/DOC_1#E0038), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/6ac82d5f-5f66-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0038), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 10 000 |  | Unicamente emulsões gordas para panificação |  |
 | E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos | 5 000 |  | Unicamente emulsões gordas para fritura |  |
@@ -2346,6 +2346,11 @@
 | E 300 | Ácido ascórbico | *quantum satis* |  |  |  |
 | E 301 | Ascorbato de sódio | *quantum satis* |  |  |  |
 | E 302 | Ascorbato de cálcio | *quantum satis* |  |  |  |
+| [▼M103](http://publications.europa.eu/resource/celex/32022R1923) |  |  |  |  |  |
+| E 300 | Ácido ascórbico | 300 mg/kg | (96) | Unicamente atum |  |
+| E 301 | Ascorbato de sódio | 300 mg/kg | (96) | Unicamente atum |  |
+| E 302 | Ascorbato de cálcio | 300 mg/kg | (96) | Unicamente atum |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 315 | Ácido eritórbico | 1 500 | (9) | Unicamente peixe vermelho congelado e ultracongelado |  |
 | E 316 | Eritorbato de sódio | 1 500 | (9) | Unicamente peixe vermelho congelado e ultracongelado |  |
 | E 330 | Ácido cítrico | *quantum satis* |  |  |  |
@@ -2356,6 +2361,9 @@
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (9): Os aditivos E 315 e E 316 são autorizados estremes ou em combinação; teor máximo expresso em ácido eritórbico |  |  |  |  |  |
+| [▼M103](http://publications.europa.eu/resource/celex/32022R1923) |  |  |  |  |  |
+| (96): Os aditivos E 300, E 301 e E 302 são autorizados estremes ou em combinação; o teor máximo aplica-se à soma, expressa em ácido ascórbico |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **09.1.2** | **Moluscos e crustáceos não transformados** |  |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente crustáceos, moluscos e cefalópodes não transformados, congelados e ultracongelados; para fins que não a edulcoração |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
@@ -2506,6 +2514,11 @@
 | E 220-228 | Dióxido de enxofre — sulfitos | 270 | (3) (10) | Unicamente crustáceos cozidos das famílias Penaeidae, Solenoceridae e Aristaeidae, acima de 120 unidades por kg |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 251-252 | Nitratos | 500 |  | Unicamente conservas de arenque e espadilha em vinagre |  |
+| [▼M103](http://publications.europa.eu/resource/celex/32022R1923) |  |  |  |  |  |
+| E 300 | Ácido ascórbico | 300 mg/kg | (96) | Unicamente atum |  |
+| E 301 | Ascorbato de sódio | 300 mg/kg | (96) | Unicamente atum |  |
+| E 302 | Ascorbato de cálcio | 300 mg/kg | (96) | Unicamente atum |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 315 | Ácido eritórbico | 1 500 | (9) | Unicamente conservas e semiconservas à base de peixe |  |
 | E 316 | Eritorbato de sódio | 1 500 | (9) | Unicamente conservas e semiconservas à base de peixe |  |
 | [▼M26](http://publications.europa.eu/resource/celex/32013R0723) |  |  |  |  |  |
@@ -2559,6 +2572,8 @@
 | (85): Teor máximo para o alumínio proveniente de lacas de alumínio de [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 ácido carmínico, carmina**◄**: 2 mg/kg, apenas em pastas de peixe. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
 | (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
+| [▼M103](http://publications.europa.eu/resource/celex/32022R1923) |  |  |  |  |  |
+| (96): Os aditivos E 300, E 301 e E 302 são autorizados estremes ou em combinação; o teor máximo aplica-se à soma, expressa em ácido ascórbico |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **09.3** | **Ovas de peixe** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Unicamente ovas de peixe transformadas |  |
