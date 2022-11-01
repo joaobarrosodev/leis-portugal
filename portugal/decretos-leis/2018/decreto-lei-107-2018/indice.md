@@ -14,7 +14,7 @@
 
 [Artigo 6.º — Produto das coimas](artigo-0006.md)
 
-[Artigo 7.º — Protocolo com o Instituto de Registos e Notariado, I. P.](artigo-0007.md)
+[Artigo 7.º — Protocolo com o Instituto dos Registos e do Notariado, I. P.](artigo-0007.md)
 
 [Artigo 8.º — Alteração ao Código da Estrada](artigo-0008.md)
 
@@ -25,3 +25,5 @@
 [Artigo 11.º — Norma revogatória](artigo-0011.md)
 
 [Artigo 12.º — Produção de efeitos](artigo-0012.md)
+
+[Assinatura](assinatura.md)
