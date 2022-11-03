@@ -8,7 +8,7 @@ a) Estudos, projetos, atividades preparatórias e assessorias diretamente ligado
 
 b) Trabalhos de construção civil necessários à construção, ampliação, reabilitação e modernização de estabelecimentos de ensino, incluindo arranjos exteriores dentro do perímetro dos estabelecimentos;
 
-c) Revisões de preços decorrentes da legislação aplicável e do contrato até ao limite de 5 % do valor dos trabalhos contratuais efetivamente executados;
+c) Revisões de preços decorrentes da legislação aplicável e do contrato que incidam sobre o valor elegível dos trabalhos efetivamente executados;
 
 d) Coordenação e gestão do projeto, fiscalização, coordenação de segurança e assistência técnica;
 
@@ -21,6 +21,10 @@ g) Despesas relativas a ações de informação e publicidade imprescindíveis �
 h) Outras despesas ou custos necessários à boa execução da operação, desde que se enquadrem na tipologia e limites definidos na regulamentação nacional e europeia aplicável e sejam devidamente fundamentadas e discriminados pelo beneficiário e aprovados pela Autoridade de Gestão.
 
 3 - Não são elegíveis as despesas como tal definidas nos regulamentos europeus, bem como as intervenções de modernização de infraestruturas financiadas há menos de 10 anos.
+
+> Nota: [Artigo 3.º, Portaria n.º 266/2022 - Diário da República n.º 211/2022, Série I de 2022-11-02](https://diariodarepublica.pt/dr/detalhe/portaria/266-2022-202899921) As alterações introduzidas no presente artigo, produzem efeitos relativamente às operações aprovadas e em curso, desde que sobre as mesmas não tenha recaído decisão de saldo final.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 266/2022 - Diário da República n.º 211/2022, Série I de 2022-11-02](https://diariodarepublica.pt/dr/detalhe/portaria/266-2022-202899921), em vigor a partir de 2022-11-03
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 148/2016 - Diário da República n.º 99/2016, Série I de 2016-05-23](https://diariodarepublica.pt/dr/detalhe/portaria/148-2016-74498467), em vigor a partir de 2016-05-24
 
