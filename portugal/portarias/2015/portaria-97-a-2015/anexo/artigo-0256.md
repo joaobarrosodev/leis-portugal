@@ -14,7 +14,7 @@ e) Obras de apetrechamento, mediante a aquisição de equipamento móvel destina
 
 f) Aquisição de equipamentos, sistemas de monitorização, informação, tecnológicos, material e software;
 
-g) Revisões de preços decorrentes da legislação aplicável e do contrato até ao limite de 5 % do valor dos trabalhos contratuais efetivamente executados;
+g) Revisões de preços decorrentes da legislação aplicável e do contrato que incidam sobre o valor elegível dos trabalhos efetivamente executados;
 
 h) Coordenação e gestão do projeto, fiscalização, coordenação de segurança e assistência técnica;
 
@@ -65,3 +65,5 @@ a) Ao funcionamento, manutenção ou reparação ligadas à exploração das inf
 b) A intervenções de reconversão que alterem o uso dos equipamentos cofinanciadas há menos de dez anos.
 
 > Nota: [Artigo 3.º, Portaria n.º 265/2022 - Diário da República n.º 211/2022, Série I de 2022-11-02](https://diariodarepublica.pt/dr/detalhe/portaria/265-2022-202899920) As alterações introduzidas no presente artigo produzem efeitos relativamente às operações aprovadas e em curso, desde que sobre as mesmas não tenha sido proferida decisão de saldo final.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 265/2022 - Diário da República n.º 211/2022, Série I de 2022-11-02](https://diariodarepublica.pt/dr/detalhe/portaria/265-2022-202899920), em vigor a partir de 2022-11-03
