@@ -1,0 +1,5 @@
+###### Artigo 8.º — Amostragem para os controlos de conformidade
+
+1. A colheita de amostras para os controlos de conformidade deve ser efetuada de acordo com as normas internacionais EN ISO 661, relativa à preparação das amostras para análise, e EN ISO 5555, relativa à amostragem. Todavia, para os lotes de azeite embalado, a amostragem deve ser efetuada em conformidade com o anexo II. No caso dos azeites a granel cuja amostragem não possa ser realizada de acordo com a norma EN ISO 5555, a amostragem deve ser realizada segundo as instruções da autoridade competente do Estado-Membro.
+
+2. Sem prejuízo da norma EN ISO 5555 e do capítulo 6 da norma EN ISO 661, as amostras devem ser colocadas, o mais rapidamente possível, ao abrigo da luz e de temperaturas elevadas e ser enviadas para análise, ao laboratório, o mais tardar no quinto dia útil após a sua colheita. Caso contrário, as amostras devem ser conservadas de modo a que não se degradem nem deteriorem antes de chegarem ao laboratório, durante o seu transporte ou armazenamento.

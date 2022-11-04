@@ -1,0 +1,9 @@
+###### Artigo 11.º — Verificação das características organoléticas dos azeites virgens
+
+1. As características organoléticas dos azeites virgens estabelecidas no anexo I do Regulamento Delegado (UE) 2022/2104 são consideradas conformes com a categoria declarada se um painel de provadores aprovado por um Estado-Membro confirmar a categoria.
+
+2. Se o painel de provadores não confirmar a categoria declarada no respeitante às características organoléticas, as autoridades competentes devem fazer realizar, sem demora, duas contra-análises, a pedido do operador sujeito ao controlo, por outros painéis de provadores aprovados. Pelo menos um dos painéis de provadores deve ter sido aprovado pelo Estado-Membro em que o azeite foi produzido. As características em apreço serão consideradas conformes com as declaradas se as duas contra-análises confirmarem a categoria declarada. Caso contrário, sejam quais forem os defeitos detetados nas contra-análises, a categoria declarada deve ser declarada não conforme com as características e as despesas das contra-análises devem ser imputadas ao operador sujeito ao controlo.
+
+3. Se o azeite for produzido fora da União, as duas contra-análises devem ser efetuadas por dois painéis de provadores diferentes daquele que inicialmente determinou a não conformidade.
+
+4. Ao efetuar contra-avaliações, os painéis de provadores devem avaliar o azeite em duas sessões de prova distintas. Os resultados das duas sessões para o azeite objeto da contra-avaliação devem ser estatisticamente homogéneos. Se tal não suceder, a amostra deve ser reanalisada duas vezes. Os valores comunicados das características organoléticas do azeite objeto da contra-avaliação devem ser calculados como a média dos valores obtidos para essas características nas duas sessões estatisticamente homogéneas.
