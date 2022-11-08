@@ -921,3 +921,95 @@ A usar nas fitas de condecorações de valor militar e serviços distintos, conc
 Exemplos de passadeiras para as fitas das medalhas comemorativas de campanha, ou de comissões de serviço especiais; de prata, com as dimensões constantes da figura, levando os nomes do país, região ou regiões geográficas em que ocorrerem as campanhas ou comissões e o ano ou anos em que os agraciados participaram nelas, de harmonia com o fixado nas respectivas portarias de criação.
 
 (ver figura no documento original)
+
+VI-A - Medalha do apoio militar a emergências civis
+
+1 - Insígnia para o peito:
+
+a) Medalha de 1.ª Classe (fig. 6a-A e 6a-B):
+
+Anverso:
+
+Trifólio: rosa, em alusão aos três ramos das Forças Armadas e à proteção, por ser esta a função das pétalas na natureza;
+
+Proteção, Segurança e Bem-Estar: missão das Forças Armadas;
+
+Corrente: alude à cadeia de comando;
+
+Leão-Marinho Alado: alude ao Estado-Maior-General das Forças Armadas que, sob comando do Chefe do Estado-Maior-General das Forças Armadas, responde em permanência perante o Governo através do Ministério da Defesa Nacional, pela prontidão, disponibilidade, sustentação e emprego dos meios que constituem a componente operacional do sistema de forças;
+
+Rosa dos Ventos: alude à abrangência territorial das missões nacionais e internacionais;
+
+Reverso:
+
+Legenda 'APOIO MILITAR A EMERGÊNCIAS CIVIS', rodeado da legenda 'MEDALHA PRIVATIVA * FORÇAS ARMADAS PORTUGUESAS *'.
+
+Fita de suspensão de seda ondada:
+
+De ouro: em alusão ao Estado-Maior-General das Forças Armadas;
+
+À dextra um filete longitudinal de azul: alusivo à Marinha;
+
+Ao centro um filete longitudinal de vermelho: alusivo ao Exército;
+
+À sinistra um filete longitudinal de azul: alusivo à Força Aérea;
+
+Ao centro, trifólio rodeado por uma corrente com dez elos, tudo em ouro, e com o diâmetro igual a 12 milímetros;
+
+b) 2.ª, 3.ª e 4.ª classes: idênticas à insígnia de 1.ª classe, com as seguintes diferenças, respetivamente:
+
+i) 2.ª classe: Na fita de suspensão, ao centro, trifólio rodeado por uma corrente com 10 elos, tudo em ouro, e com o diâmetro igual a 10 milímetros;
+
+ii) 3.ª classe: Na fita de suspensão, ao centro, trifólio em ouro, e com o diâmetro igual a 8 milímetros;
+
+iii) 4.ª classe: Sem nenhuma peça a carregar a fita de suspensão.
+
+(ver documento original)
+
+Fig. 6a-A - Insígnia para o peito - Anverso
+
+(ver documento original)
+
+Fig. 6a-B - Insígnia para o peito - Reverso
+
+2 - Insígnia para o pescoço (1.ª classe) (fig. 6a-C):
+
+Gravata: constituída por fita com as características indicadas para a fita de suspensão, mas com a largura de 0,038 m;
+
+Passadeira espalmada cinzelada e canevão: dourados;
+
+Pendente: igual ao da insígnia para o peito.
+
+(ver documento original)
+
+Fig. 6a-C - Insígnia para o pescoço
+
+3 - Miniatura da insígnia (fig. 6a-D):
+
+Fita de suspensão idêntica à da insígnia para o peito, com a largura máxima de 0,015 m e o comprimento total da miniatura de 0,06 m.
+
+(ver documento original)
+
+Fig. 6a-D - Miniatura da insígnia
+
+4 - Roseta (fig. 6a-E):
+
+a) As rosetas são constituídas por um cilindro, com a altura de 0,003 m, forrado com o tecido da fita de suspensão;
+
+b) Tem o diâmetro de 0,017 m.
+
+(ver documento original)
+
+Fig. 6a-E - Rosetas
+
+5 - Fita simples (fig. 6a-F):
+
+As fitas simples, de tecido igual ao da fita de suspensão da insígnia de peito, com 0,03 m de comprimento e 0,012 m de largura, são colocadas em barras metálicas ou de material plástico rígido. Estas barras têm um alfinete de segurança para fixação;
+
+(ver documento original)
+
+Fig. 6a-F - Fitas simples
+
+115836443
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 77/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2022-203083712), em vigor a partir de 2022-11-08

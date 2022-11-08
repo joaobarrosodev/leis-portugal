@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Norma revogatória](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DA MEDALHA MILITAR E DAS MEDALHAS COMEMORATIVAS DAS FORÇAS ARMADAS
 
 ### Capítulo I — Da medalha militar

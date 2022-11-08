@@ -22,7 +22,7 @@ As insígnias das condecorações individuais de que trata o presente Regulament
 
 10.ª Ordem da Liberdade;
 
-11.ª As medalhas privativas, pela seguinte ordem: medalha da Defesa Nacional, medalha da cruz de São Jorge, medalha da cruz naval, medalha de D. Afonso Henriques - Patrono do Exército e medalha de mérito aeronáutico;
+11.ª As medalhas privativas, pela seguinte ordem: medalha da Defesa Nacional, medalha da cruz de São Jorge, medalha da cruz naval, medalha de D. Afonso Henriques - Patrono do Exército, medalha de mérito aeronáutico e medalha do apoio militar a emergências civis;
 
 12.ª Medalha de comportamento exemplar;
 
@@ -39,3 +39,5 @@ As insígnias das condecorações individuais de que trata o presente Regulament
 18.ª Outras condecorações nacionais, sendo a respectiva precedência determinada pela ordem cronológica da sua instituição;
 
 19.ª Condecorações estrangeiras, sendo a respectiva precedência determinada pela ordem alfabética dos nomes das respectivas nações ou organizações em língua portuguesa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 77/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2022-203083712), em vigor a partir de 2022-11-08
