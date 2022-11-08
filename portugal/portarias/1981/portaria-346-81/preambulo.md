@@ -76,21 +76,15 @@ Manda o Governo da República Portuguesa, pelo Secretário de Estado do Orçamen
 
 2.ª Repartição - Amora e Corroios.
 
-8.º - 1 - O concelho de Vila Nova de Famalicão é dividido em duas repartições de finanças.
+8.º - (Revogado.)
 
-2 - Cada repartição abrange a área das seguintes freguesias:
-
-1.ª Repartição - Abade de Vermoim, Antas, Avidos, Bairro, Bento, Carreira, Castelões, Delães, Joane, Lagos, Landim, Mogege, Novais, Oliveira (Santa Maria), Oliveira (S. Mateus), Pedome, Pousada, Requião, Riba de Ave, Ruivães, Seide (S. Miguel), Seide (S. Paio), Vermoim e Vila Nova de Famalicão;
-
-2.ª Repartição - Arnoso (Mosteiro), Arnoso (Santa Eulália), Arnoso (Santa Maria), Brufe, Cabeçudos, Calendário, Cavalões, Cruz Esmoriz, Fradelos, Gavião, Gondifelos, Jesufrei, Lemenhe, Louro, Lousado, Nine, Mouquim, Outiz, Portela, Ribeirão, Sezures, Telhado, Vale (S. Cosme), Vale (S. Martinho) e Vilarinho das Cambas.
+> Revogado pelo/a [Despacho n.º 12862/2022](https://diariodarepublica.pt/dr/detalhe/despacho/12862-2022-203158512), publicado em 2022-11-08.
 
 9.º - 1 - O concelho de Viseu é dividido em duas repartições de finanças.
 
-2 - Cada repartição abrange a área das seguintes freguesias:
+2 - (Revogado.)
 
-1.ª Repartição - Barreiros, Bodiosa, Calde, Cavernães, Campo, Cepões, Cota, Couto de Baixo, Couto de Cima, Lordosa, Mundão, Orgéns, Ribafeita, S. Pedro de France, Santa Maria de Viseu e Vil de Soito;
-
-2.ª Repartição - Abraveses, Boa Aldeia, Coração de Jesus, Fail, Farminhão, Fragosela, Povolide, Ranhados, Rio de Loba, S. Cipriano, S. João de Lou rosa, S. José, S. Salvador, Santos Evos, Silgueiros, Torredeita e Vila Chá de Sá.
+> Alterado pelo/a [Portaria n.º 453/96](https://diariodarepublica.pt/dr/detalhe/portaria/453-1996-241836), publicado em 1996-09-09.
 
 10.º As repartições de finanças criadas têm competência plena para praticar todas as realidades fiscais na sua área.
 
