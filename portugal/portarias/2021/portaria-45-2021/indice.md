@@ -24,7 +24,7 @@
 
 ### Capítulo II — Unidades de internamento da RNCCI e UCP-RNCCI
 
-[Artigo 10.º](artigo-0010.md)
+[Artigo 10.º — Encargos globais com medicamentos, com realização de exames auxiliares de diagnóstico e com apósitos e material de penso para tratamento de úlceras de pressão](artigo-0010.md)
 
 [Artigo 11.º — Subsistemas de saúde](artigo-0011.md)
 
