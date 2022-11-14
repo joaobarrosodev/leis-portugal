@@ -6,8 +6,14 @@
 
 3 - Nos casos previstos no número anterior, deve o ICP, em prazo razoável, dar conhecimento da decisão devidamente fundamentada aos titulares das licenças.
 
-4 - Nos casos previstos no n.º 2, será concedida uma compensação aos titulares das licenças para cobrir, no todo ou em parte, encargos que comprovadamente se verifiquem com a alteração, anulação ou substituição da consignação de frequências, nas condições e mediante os critérios gerais a definir por portaria do membro do Governo responsável pela área das comunicações.
+4 - Nos casos previstos no n.º 2, os titulares das licenças são compensados, total ou parcialmente, pelos encargos ou danos especiais e anormais que lhes sejam impostos, de acordo com as regras aplicáveis à indemnização pelo sacrifício previstas no regime da responsabilidade civil extracontratual do Estado e demais entidades públicas, aprovado pela Lei n.º 67/2007, de 31 de dezembro.
 
-5 - Quando se verifique uma alteração ou substituição da consignação de frequências, nos termos do n.º 2, designadamente para a atribuição de tais frequências ao funcionamento de novos serviços, pode o ICP determinar que a compensação a que se refere o número anterior seja paga pelo beneficiário da nova atribuição.
+5 - Compete à ANACOM apurar o montante da compensação a que se refere o número anterior, nos termos e condições gerais a definir pelo membro do Governo responsável pela área das comunicações.
+
+6 - Os encargos decorrentes da referida compensação são suportados por verbas do orçamento da ANACOM.
+
+7 - Quando se verifique uma alteração ou substituição da consignação de frequências, nos termos do n.º 2, designadamente para a atribuição de tais frequências na sequência de harmonizações técnicas, pode a ANACOM determinar que a compensação a que se refere o número anterior seja paga pelo beneficiário da nova atribuição.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 264/2009 - Diário da República n.º 188/2009, Série I de 2009-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2009-490695), em vigor a partir de 2009-10-03
