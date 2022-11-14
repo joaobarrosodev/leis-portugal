@@ -10,7 +10,7 @@ a) À lista das atividades dos navios de investigação referidas no artigo 4.º
 
 b) Às medidas relativas às zonas de pesca do camarão-ártico estabelecidas no artigo 9.º, bem como às pertinentes comunicações, à alteração das profundidades da pesca e às referências a zonas restringidas ou encerradas;
 
-c) Aos procedimentos relativos aos navios que tenham a bordo mais de 50 toneladas, em peso vivo, de capturas e que entrem na Área de Regulamentação para pescar alabote-da-gronelândia, ao conteúdo das notificações previstas no artigo 10.º, n.º 2, alíneas a) e b), e às condições para o início da pesca estabelecidas no artigo 10.º, n.º 2, alínea d);
+c) Aos procedimentos relativos aos navios que tenham a bordo mais de 50 toneladas, em peso vivo, de capturas e que entrem na Área de Regulamentação para pescar alabote-da-gronelândia, ao conteúdo das notificações previstas no artigo 10.º, n.º 2, alíneas a) e b), às condições para o início da pesca estabelecidas no artigo 10.º, n.º 2, alínea d), e às disposições relativas ao desembarque e inspeção de alabote-da-gronelândia previstas no artigo 10.º, n.º 1, alínea e);
 
 d) Ao conteúdo da transmissão por via eletrónica a que se refere o artigo 22.º, n.º 5, à lista dos documentos válidos que devem ser mantidos a bordo do navio, nos termos do artigo 22.º, n.º 8, e ao conteúdo do plano de capacidade descrito no artigo 22.º, n.º 10;
 
@@ -26,6 +26,8 @@ i) Às malhagens fixadas no artigo 13.º, n.º 2;
 
 j) Às especificações técnicas para as grelhas ou grades separadoras e bichanas na pesca do camarão-ártico previstas no artigo 14.º, n.º 2, bem como às especificações técnicas para as grelhas separadoras e os dispositivos de fixação previstos no artigo 14.º, n.^os^ 3 ou 3-A;
 
-k) Às restrições geográficas ou temporais às atividades de pesca de fundo previstas no artigo 18.º.
+k) Às restrições geográficas ou temporais às atividades de pesca de fundo previstas no artigo 18.º;
+
+l) Às medidas de controlo do bacalhau na divisão 3M previstas no artigo 9.º-A.
 
 3. As alterações nos termos do n.º 1 devem limitar-se estritamente à execução de alterações das MCE para o direito da União.

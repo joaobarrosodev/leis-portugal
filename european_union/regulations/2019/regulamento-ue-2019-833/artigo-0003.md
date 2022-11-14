@@ -20,7 +20,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 9) «Possibilidades de pesca»: as quotas de pesca atribuídas a um Estado-Membro por um ato jurídico da União em vigor na Área de Regulamentação;
 
-10) «AECP»: a Agência Europeia de Controlo das Pescas, criada pelo Regulamento (UE) 2019/473 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/00202f2a-1da2-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0004));
+10) «AECP»: a Agência Europeia de Controlo das Pescas, criada pelo Regulamento (UE) 2019/473 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/de28249f-6b7d-11ed-9887-01aa75ed71a1.0001.02/DOC_1#E0004));
 
 11) «Dia de pesca»: um dia civil ou uma fração de dia civil em que um navio de pesca está presente em qualquer divisão da Área de Regulamentação;
 

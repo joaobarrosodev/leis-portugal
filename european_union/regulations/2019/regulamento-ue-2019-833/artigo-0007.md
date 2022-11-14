@@ -22,7 +22,7 @@ b) Para o bacalhau na divisão 3NO: 1 000 kg ou 4 %, consoante o valor que for m
 
 c) Para todas as outras unidades populacionais incluídas na lista das possibilidades de pesca, sempre que não tenha sido atribuída uma quota específica para o Estado-Membro: 2 500 kg ou 10 %, consoante o valor que for mais elevado;
 
-d) Caso se aplique uma proibição de pesca (moratória), ou se a quota «Outros» para a unidade populacional em causa tiver sido totalmente utilizada: 1 250 kg ou 5 %, consoante o valor que for mais elevado;
+d) Caso se aplique uma proibição de pesca (moratória), ou se a quota «Outros» para a unidade populacional em causa tiver sido totalmente utilizada: 1 250 kg ou 5 %, consoante o valor que for mais elevado, para as partes contratantes que tenham notificado a utilização da quota «Outros» em conformidade com o artigo 6.º;
 
 e) Quando encerrada a pesca dirigida ao cantarilho na divisão 3M em conformidade com o artigo 6.º, n.º 1, alínea d): 1 250 kg ou 5 %, consoante o que for maior;
 

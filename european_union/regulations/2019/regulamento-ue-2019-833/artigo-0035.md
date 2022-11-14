@@ -16,7 +16,7 @@ e) A pesca numa zona encerrada, em incumprimento do disposto no artigo 9.º, n.�
 
 f) A pesca com artes de pesca de fundo numa zona encerrada às atividades de pesca de fundo, em incumprimento do disposto no capítulo III;
 
-g) A utilização de uma malhagem ou grelha de tamanho não autorizado em incumprimento do disposto no artigo 13.º ou no artigo 14.º;
+g) A pesca com malhagem não autorizada, com grelhas ou grades com uma distância máxima entre barras não autorizada, ou sem utilizar grelhas ou grades separadoras, em incumprimento do disposto no artigo 13.º ou no artigo 14.º;
 
 h) A pesca sem autorização válida;
 
