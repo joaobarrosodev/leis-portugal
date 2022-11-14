@@ -1,6 +1,6 @@
 ###### Artigo 21.º — Processo sumaríssimo
 
-1 - Quando se trate de infracção leve ou grave, pode o ICP-ANACOM, antes de acusar formalmente o arguido, comunicar-lhe a decisão de proferir uma admoes-tação ou de lhe aplicar uma coima cuja medida concreta não exceda o triplo do limite mínimo da moldura abstractamente prevista para a infracção.
+1 - Quando a gravidade e a ilicitude concreta da infração ou a intensidade da culpa o justifiquem, pode a ANACOM, antes de acusar formalmente o arguido, comunicar-lhe a decisão de proferir uma admoestação ou de lhe aplicar uma coima cuja medida concreta não exceda o triplo do limite mínimo da moldura abstratamente prevista para a infração.
 
 2 - Pode, ainda, ser determinado ao arguido que adopte o comportamento legalmente exigido, dentro do prazo que para o efeito seja fixado.
 
@@ -8,12 +8,14 @@
 
 4 - O arguido é notificado da decisão e informado de que lhe assiste o direito de a recusar, no prazo de cinco dias, e da consequência prevista nos números seguintes.
 
-5 - A recusa ou o silêncio do arguido neste prazo, o requerimento de qualquer diligência complementar, o incumprimento do disposto no n.º 2 ou o não pagamento da coima no prazo de 10 dias após a notificação referida no número anterior determinam o imediato prosseguimento do processo de contra-ordenação, ficando sem efeito a decisão referida no n.º 1.
+5 - A recusa ou silêncio do arguido neste prazo, o requerimento de qualquer diligência complementar, o incumprimento do disposto no n.º 2, o não pagamento da coima ou a não aceitação da admoestação no prazo de 20 dias após a notificação referida no número anterior determinam o imediato prosseguimento do processo de contraordenação, ficando sem efeito a decisão referida no n.º 1.
 
-6 - Tendo o arguido procedido ao cumprimento do disposto no n.º 2 e ao pagamento da coima que lhe tenha sido aplicada, a decisão torna-se definitiva, como decisão condenatória, não podendo o facto voltar a ser apreciado como contra-ordenação.
+6 - Tendo o arguido procedido ao cumprimento do disposto no n.º 2 e ao pagamento da coima que lhe tenha sido aplicada ou à aceitação da admoestação que tenha sido proferida, a decisão torna-se definitiva, como decisão condenatória, não podendo o facto voltar a ser apreciado como contraordenação.
 
 7 - As decisões proferidas em processo sumaríssimo são irrecorríveis.
 
 8 - Não são devidas custas no processo sumaríssimo.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
 
 > Retificado pelo/a [Declaração de Rectificação n.º 75/2009 - Diário da República n.º 197/2009, Série I de 2009-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/75-2009-491678), produz efeitos a partir de 2009-10-04

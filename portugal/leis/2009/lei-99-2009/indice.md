@@ -64,13 +64,15 @@
 
 [Artigo 23.º — Pagamento voluntário da coima](artigo-0023.md)
 
-[Artigo 24.º — Testemunhas](artigo-0024.md)
+[Artigo 24.º — Inquirições e depoimentos](artigo-0024.md)
 
 [Artigo 25.º — Adiamento da inquirição de testemunhas](artigo-0025.md)
 
 [Artigo 26.º — Ausência do arguido](artigo-0026.md)
 
 [Artigo 27.º — Notificações](artigo-0027.md)
+
+[Artigo 27.º-A — Tramitação eletrónica](artigo-0027-a.md)
 
 [Artigo 28.º — Forma dos actos processuais](artigo-0028.md)
 
@@ -82,7 +84,7 @@
 
 [Artigo 31.º — Suspensão da sanção](artigo-0031.md)
 
-[Artigo 32.º — Impugnação das sanções](artigo-0032.md)
+[Artigo 32.º — Impugnação das decisões da ANACOM](artigo-0032.md)
 
 ### Capítulo IV — Disposições finais
 

@@ -4,32 +4,40 @@
 
 2 - Constitui contra-ordenação do sector das comunicações, para efeitos da presente lei, todo o facto ilícito e censurável que preencha um tipo legal correspondente à violação de disposições legais e regulamentares relativas ao sector das comunicações, para as quais se comine uma coima, cujo processamento e punição seja da competência do ICP-ANACOM.
 
-3 - Para os efeitos do disposto nos números anteriores, são considerados como integrando o sector das comunicações, designadamente, os seguintes diplomas:
+3 - Para efeitos do disposto nos números anteriores são considerados como integrando o setor das comunicações, designadamente, as matérias tratadas nos seguintes diplomas ou nos que os venham a substituir:
 
-a) Decreto-Lei n.º 176/88, de 18 de Maio;
+a) Decreto -Lei n.º 176/88, de 18 de Maio;
 
-b) Decreto-Lei n.º 179/97, de 24 de Julho;
+b) Decreto -Lei n.º 179/97, de 24 de Julho;
 
-c) Decreto-Lei n.º 272/98, de 2 de Setembro;
+c) Decreto -Lei n.º 272/98, de 2 de Setembro;
 
-d) Decreto-Lei n.º 177/99, de 21 de Maio;
+d) Decreto -Lei n.º 177/99, de 21 de Maio;
 
-e) Decreto-Lei n.º 47/2000, de 24 de Março;
+e) (Revogada.)
 
-f) Decreto-Lei n.º 151-A/2000, de 20 de Julho;
+f) Decreto -Lei n.º 151 -A/2000, de 20 de Julho;
 
-g) Decreto-Lei n.º 192/2000, de 18 de Agosto;
+g) (Revogada.)
 
-h) Decreto-Lei n.º 150/2001, de 7 de Maio;
+h) (Revogada.)
 
-i) Decreto-Lei n.º 11/2003, de 18 de Janeiro;
+i) Decreto -Lei n.º 11/2003, de 18 de Janeiro;
 
 j) Lei n.º 5/2004, de 10 de Fevereiro;
 
-l) Decreto-Lei n.º 53/2009, de 2 de Março;
+l) Decreto -Lei n.º 53/2009, de 2 de Março;
 
-m) Decreto-Lei n.º 123/2009, de 21 de Maio;
+m) Decreto -Lei n.º 123/2009, de 21 de Maio;
 
-n) Decreto Regulamentar n.º 8/90, de 6 de Abril.
+n) (Revogada.)
 
-4 - As normas constantes da presente lei não são aplicáveis aos ilícitos previstos na Lei n.º 41/2004, de 18 de Agosto, no Decreto-Lei n.º 7/2004, de 7 de Janeiro, e no Decreto-Lei n.º 156/2005, de 15 de Setembro, sem prejuízo da competência neles atribuída ao ICP-ANACOM.
+o) Decreto-Lei n.º 56/2010, de 1 de junho;
+
+p) Lei n.º 17/2012, de 26 de abril;
+
+q) Decreto-Lei n.º 57/2017, de 9 de junho, com exceção das normas alteradas pelo Decreto-Lei n.º 9/2021, de 29 de janeiro.
+
+4 - As normas constantes da presente lei não são aplicáveis aos ilícitos previstos na Lei n.º 41/2004, de 18 de agosto, nos Decretos-Leis n.os 7/2004, de 7 de janeiro, 156/2005, de 15 de setembro, 134/2009, de 2 de junho, e 57/2008, de 26 de março, na Lei n.º 144/2015, de 8 de setembro, e no Decreto-Lei n.º 58/2016, de 29 de agosto, sem prejuízo da competência neles atribuída à ANACOM.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14

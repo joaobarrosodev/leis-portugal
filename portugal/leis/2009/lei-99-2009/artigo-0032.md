@@ -1,11 +1,25 @@
-###### Artigo 32.º — Impugnação das sanções
+###### Artigo 32.º — Impugnação das decisões da ANACOM
 
-1 - Sem prejuízo do número seguinte, impugnada decisão proferida pelo ICP-ANACOM no âmbito de um processo de contra-ordenação, aquele remete os autos respectivos ao Ministério Público, nos termos do regime que institui o ilícito de mera ordenação social e respectivo processo, aprovado pelo Decreto-Lei n.º 433/82, de 27 de Outubro, no prazo de 20 dias úteis.
+1 - Sem prejuízo do disposto no n.º 3, impugnada a decisão proferida pela ANACOM no âmbito de um processo de contraordenação, aquela remete os autos respetivos ao Ministério Público, preferencialmente por via eletrónica, no prazo de 20 dias úteis, podendo juntar alegações, bem como outros elementos ou informações que considere relevantes para a decisão da causa, e ainda oferecer meios de prova.
 
-2 - As decisões, despachos ou outras medidas adoptadas pelo ICP-ANACOM no âmbito de processos de contra-ordenação são impugnáveis para o tribunal da concorrência, regulação e supervisão.
+2 - A remessa dos autos por via eletrónica dispensa o envio dos respetivos originais, sem prejuízo do dever de exibição das peças processuais em suporte de papel e dos originais dos documentos dele constantes, quando existentes, sempre que o Ministério Público ou o juiz o determine.
 
-3 - A impugnação de quaisquer decisões proferidas pelo ICP-ANACOM que, no âmbito de processos de contra-ordenação, determinem a aplicação de coimas ou de sanções acessórias ou respeitem ao segredo de justiça têm efeito suspensivo.
+3 - As decisões, despachos ou outras medidas adotadas pela ANACOM no âmbito de processos de contraordenação são impugnáveis para o Tribunal da Concorrência, Regulação e Supervisão, devendo o recurso ser apresentado à ANACOM.
 
-4 - A impugnação das demais decisões, despachos ou outras medidas, incluindo as decisões de aplicação de sanções pecuniárias compulsórias, adoptados no âmbito de processos de contra-ordenação instaurados pelo ICP-ANACOM têm efeito meramente devolutivo.
+4 - A impugnação de quaisquer decisões proferidas pela ANACOM que, no âmbito de processos de contraordenação, determinem a aplicação de coimas ou de sanções acessórias ou respeitem ao segredo de justiça tem efeito suspensivo.
+
+5 - A impugnação das demais decisões, despachos ou outras medidas, incluindo as decisões de aplicação de sanções pecuniárias compulsórias, adotados no âmbito de processos de contraordenação, tem efeito meramente devolutivo e obedecem às regras previstas no presente artigo.
+
+6 - A ANACOM, o Ministério Público e os arguidos podem opor-se a que o tribunal decida por despacho, sem audiência de julgamento.
+
+7 - Em sede de recurso de decisão proferida em processo de contraordenação, a desistência da acusação pelo Ministério Público depende da concordância da ANACOM.
+
+8 - A ANACOM tem legitimidade para recorrer autonomamente de quaisquer sentenças e despachos que não sejam de mero expediente, incluindo os que versem sobre nulidades e outras questões prévias ou incidentais, ou sobre a aplicação de medidas cautelares, bem como para responder a recursos interpostos.
+
+9 - As decisões do Tribunal da Concorrência, Regulação e Supervisão que admitam recurso, nos termos previstos no regime geral das contraordenações, são impugnáveis junto do Tribunal da Relação de Lisboa.
+
+10 - O Tribunal da Relação, no âmbito da competência prevista no número anterior, decide em última instância, não cabendo recurso ordinário dos seus acórdãos.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
 
 > Alterado pelo/a Artigo 16.º do/a [Lei n.º 46/2011 - Diário da República n.º 120/2011, Série I de 2011-06-24](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368), em vigor a partir de 2011-06-29, produz efeitos a partir de 2012-03-30

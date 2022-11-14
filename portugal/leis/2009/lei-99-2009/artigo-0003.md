@@ -6,4 +6,10 @@
 
 3 - A responsabilidade das pessoas colectivas é excluída quando o agente actue contra ordens ou instruções expressas daquela.
 
-4 - A invalidade e a ineficácia jurídicas dos actos em que se funde a relação entre o agente individual e o ente colectivo não obstam a que seja aplicado o disposto no n.º 2.
+4 - Os diplomas legais que estabelecem as contraordenações do setor das comunicações podem prever que os titulares dos órgãos e cargos de administração ou direção, bem como os responsáveis pela direção ou fiscalização de áreas de atividade das pessoas coletivas em que seja praticada alguma contraordenação, incorrem na coima prevista para os atos dessas pessoas coletivas, especialmente atenuada, quando, com manifesta e grave violação dos deveres que lhes são inerentes, conhecendo ou devendo conhecer a prática da infração, não adotem as medidas adequadas para a evitar ou lhe pôr termo imediatamente, a não ser que sanção mais grave lhes caiba por força de outra disposição legal.
+
+5 - A responsabilidade das pessoas coletivas não exclui a responsabilidade individual dos respetivos agentes.
+
+6 - A invalidade e a ineficácia jurídicas dos actos em que se funde a relação entre o agente individual e o ente colectivo não obstam a que seja aplicado o disposto no n.º 2.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14

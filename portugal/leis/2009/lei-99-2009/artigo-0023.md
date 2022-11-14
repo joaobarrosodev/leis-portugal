@@ -1,6 +1,6 @@
 ###### Artigo 23.º — Pagamento voluntário da coima
 
-1 - Relativamente a infracções leves e graves, bem como a infracções muito graves praticadas com negligência, o arguido pode proceder ao pagamento voluntário da coima no prazo referido no artigo anterior.
+1 - Relativamente a infrações leves, bem como a infrações graves praticadas com negligência, o arguido pode proceder ao pagamento voluntário da coima no prazo referido no artigo anterior.
 
 2 - A coima é liquidada pelo valor mínimo, devendo ter em conta o agravamento a título de reincidência, nos termos previstos no artigo 9.º
 
@@ -15,3 +15,5 @@
 7 - O processo arquivado, nos termos do número anterior, é reaberto se for apresentada defesa no prazo legal.
 
 8 - Para efeitos do n.º 1 do artigo 9.º, o pagamento voluntário da coima equivale a condenação.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14

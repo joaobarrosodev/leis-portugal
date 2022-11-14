@@ -42,13 +42,13 @@ e) Se praticadas por grande empresa, coima mínima de (euro) 5000 e máxima de (
 
 6 - Para efeitos do presente artigo entende-se por:
 
-a) «Microempresa», a que empregar menos de 10 trabalhadores;
+a) «Microempresa», a que empregar menos de 10 trabalhadores, tiver um volume de negócios anual ou um balanço total anual que não exceda 2 milhões de euros e que cumpra o critério de independência, segundo o qual 20 % ou mais do seu capital social ou dos seus direitos de voto não sejam detidos, direta ou indiretamente, por uma pequena ou um conjunto de pequenas empresas, por uma média ou um conjunto de médias empresas, ou ainda por uma grande empresa ou conjunto de grandes empresas;
 
-b) «Pequena empresa», a que empregar menos de 50 trabalhadores, tiver um volume de negócios anual que não exceda 7 milhões de euros ou um balanço total anual que não exceda 5 milhões de euros e que cumpra o critério de independência, segundo o qual 20 % ou mais do seu capital social ou dos seus direitos de voto não sejam detidos, directa ou indirectamente, por uma grande empresa ou conjunto de médias empresas;
+b) «Pequena empresa», a que empregar menos de 50 trabalhadores, tiver um volume de negócios anual ou um balanço total anual que não exceda 10 milhões de euros e ainda aquela que, cumprindo os requisitos económicos e o número médio de trabalhadores previstos na alínea anterior, tenha 20 % ou mais do seu capital social ou dos seus direitos de voto detidos, direta ou indiretamente, por uma pequena empresa ou conjunto de pequenas empresas;
 
-c) «Média empresa», a que empregar menos de 250 trabalhadores, tiver um volume de negócios anual que não exceda 40 milhões de euros ou um balanço total anual que não exceda 27 milhões de euros e que cumpra o critério de independência, referido na alínea anterior;
+c) «Média empresa», a que empregar menos de 250 trabalhadores, tiver um volume de negócios anual que não exceda 50 milhões de euros ou um balanço total anual que não exceda 43 milhões de euros e ainda aquela que, cumprindo os requisitos económicos e o número médio de trabalhadores previstos nas alíneas a) ou b), tenha 20 % ou mais do seu capital social ou dos seus direitos de voto detidos, direta ou indiretamente, por uma média empresa ou conjunto de médias empresas;
 
-d) «Grande empresa», a que empregar mais de 250 trabalhadores e tiver um volume de negócios anual que exceda 40 milhões de euros ou um balanço total anual que exceda 27 milhões de euros.
+d) «Grande empresa», a que empregar mais de 250 trabalhadores e tiver um volume de negócios anual que exceda 50 milhões de euros ou um balanço total anual que exceda 43 milhões de euros e ainda aquela que, cumprindo os requisitos económicos e o número médio de trabalhadores previstos nas alíneas a), b) ou c), tenha 20 % ou mais do seu capital social ou dos seus direitos de voto detidos, direta ou indiretamente, por uma grande empresa ou conjunto de grandes empresas.
 
 7 - O limiar do critério de independência definido na alínea b) do número anterior pode ser excedido nos casos seguintes:
 
@@ -58,12 +58,14 @@ b) Se o capital se encontrar disperso de maneira que não seja possível determi
 
 8 - Para efeitos de aplicação do n.º 6, considera-se o número médio de trabalhadores ao serviço da empresa no ano anterior ao da acusação.
 
-9 - Para efeitos de aplicação dos n.os 6 e 7, a dimensão da empresa é apurada com base nos elementos conhecidos à data da acusação, sem prejuízo de poderem ser considerados, oficiosamente ou por indicação da arguida, novos elementos de facto que conduzam à alteração da classificação inicial.
+9 - Para efeitos de aplicação dos n.os 6 e 7, a dimensão da empresa é apurada com base nos dados económicos referentes ao ano anterior ao da acusação, sem prejuízo de poderem ser considerados, oficiosamente ou por indicação da arguida, novos elementos de facto que conduzam à alteração da classificação inicial.
 
-10 - No caso de não ser possível determinar a dimensão da empresa para efeitos de aplicação dos números anteriores, aplica-se a moldura contra-ordenacional prevista para as médias empresas, sem prejuízo de poderem ser considerados por indicação do arguido novos elementos de facto que conduzam à alteração dessa classificação.
+10 - No caso de não ser possível determinar a dimensão da empresa, para efeitos de aplicação do disposto nos números anteriores, aplica-se a moldura contraordenacional prevista para as médias empresas, sem prejuízo de poderem ser considerados novos elementos, nos termos previstos no número anterior.
 
 11 - Para os efeitos previstos nos números anteriores, consideram-se equiparadas:
 
 a) A microempresas, as pessoas colectivas de direito privado que não revistam a forma de sociedades, bem como as freguesias;
 
 b) A pequenas empresas, os municípios e as restantes pessoas colectivas de direito público que não constituam empresas nem sejam abrangidas pela alínea anterior.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
