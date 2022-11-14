@@ -2,7 +2,7 @@
 
 | *(em euros)* |  |
 | --- | --- |
-| Estado-Membro | Montante máximo dos auxílios *de minimis* [(^1^)](http://publications.europa.eu/resource/cellar/ea7ffcc0-6b76-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0003) |
+| Estado-Membro | Montante máximo dos auxílios *de minimis* [(^1^)](http://publications.europa.eu/resource/cellar/5a65eef2-651d-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0004) |
 | Bélgica | 106 269 708 |
 | Bulgária | 53 020 042 |
 | Chéquia | 61 865 750 |
@@ -30,5 +30,7 @@
 | Eslováquia | 29 947 167 |
 | Finlândia | 55 693 958 |
 | Suécia | 79 184 750 |
-| Reino Unido | 394 587 292 |
-| (^1^)Os montantes máximos são calculados com base na média dos três valores mais elevados da produção agrícola anual de cada Estado-Membro no período de 2012-2017. O método de cálculo garante que todos os Estados-Membros são tratados equitativamente e que nenhum dos valores médios nacionais é inferior aos montantes máximos anteriormente estabelecidos para o período 2014-2020. |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32022R2046) |  |
+| Reino Unido no que diz respeito à Irlanda do Norte | 29 741 417 |
+| [▼M1](http://publications.europa.eu/resource/celex/32019R0316) |  |
+| (^1^) Os montantes máximos são calculados com base na média dos três valores mais elevados da produção agrícola anual de cada Estado-Membro no período de 2012-2017. O método de cálculo garante que todos os Estados-Membros são tratados equitativamente e que nenhum dos valores médios nacionais é inferior aos montantes máximos anteriormente estabelecidos para o período 2014-2020. |  |

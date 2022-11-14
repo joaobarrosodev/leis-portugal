@@ -1,10 +1,12 @@
 ###### Artigo 1.º — Âmbito de aplicação
 
-1. O presente regulamento é aplicável aos auxílios concedidos a empresas que operam no setor da produção primária de produtos agrícolas, com exceção dos seguintes:
+1.
+
+O presente regulamento é aplicável aos auxílios concedidos a empresas que operam no setor da produção primária de produtos agrícolas, com exceção dos seguintes:
 
 a) Auxílios cujo montante é fixado com base no preço ou na quantidade dos produtos colocados no mercado;
 
-b) Auxílios concedidos a atividades relacionadas com a exportação para países terceiros ou Estados-Membros, nomeadamente os auxílios concedidos diretamente em função das quantidades exportadas, a favor da criação e do funcionamento de uma rede de distribuição ou a favor de outras despesas correntes atinentes às atividades de exportação;
+b) Auxílios concedidos a atividades relacionadas com a exportação para países terceiros ou Estados-Membros ([^1^](http://publications.europa.eu/resource/cellar/5a65eef2-651d-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0001)), nomeadamente os auxílios concedidos diretamente em função das quantidades exportadas, a favor da criação e do funcionamento de uma rede de distribuição ou a favor de outras despesas correntes atinentes às atividades de exportação;
 
 c) Auxílios que imponham a utilização de produtos nacionais em detrimento de produtos importados.
 
