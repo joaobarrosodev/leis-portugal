@@ -16,6 +16,8 @@ d) Pode efetuar controlos técnicos por qualquer método considerado adequado, p
 
 4 - O inspetor decide, com base nos resultados da inspeção inicial, se o veículo ou o seu reboque devem ser submetidos a uma inspeção minuciosa na estrada.
 
-5 - A inspeção técnica minuciosa na estrada abrange os itens enumerados no anexo II ao presente decreto-lei considerados necessários e relevantes, tendo nomeadamente em conta a segurança dos travões, dos pneus, das rodas e do quadro, bem como o nível sonoro e os métodos recomendados para a inspeção desses itens.
+5 - A inspeção técnica minuciosa na estrada abrange os itens enumerados no anexo ii à portaria a que se refere o n.º 1 do artigo 5.º considerados necessários e relevantes, tendo nomeadamente em conta a segurança dos travões, dos pneus, das rodas e do quadro, bem como o nível sonoro e os métodos recomendados para a inspeção desses itens.
 
-6 - No caso de o certificado de inspeção técnica ou o relatório de inspeção na estrada indicar que um dos itens enumerados no anexo II ao presente decreto-lei foi inspecionado nos três últimos meses, o inspetor abstém-se de o inspecionar, exceto se uma deficiência óbvia o justificar.
+6 - No caso de o certificado de inspeção técnica ou o relatório de inspeção na estrada indicar que um dos itens enumerados no anexo ii à portaria a que se refere o n.º 1 do artigo 5.º foi inspecionado nos três últimos meses, o inspetor abstém -se de o inspecionar, exceto se uma deficiência óbvia o justificar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 68/2022 - Diário da República n.º 197/2022, Série I de 2022-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2022-202127497), em vigor a partir de 2022-11-14

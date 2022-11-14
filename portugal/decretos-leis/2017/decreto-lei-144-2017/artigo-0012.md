@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Inspeção das condições de imobilização da carga
 
-1 - Durante uma inspeção na estrada, o veículo pode ser submetido a uma inspeção da imobilização da sua carga, conforme previsto no anexo III ao presente decreto-lei, a fim de garantir que a carga esteja imobilizada, de modo a não interferir com a condução em condições de segurança ou pôr em perigo a vida, a saúde, bens ou o ambiente.
+1 - Durante uma inspeção na estrada, o veículo pode ser submetido a uma inspeção da imobilização da sua carga, conforme previsto no anexo iii à portaria a que se refere o n.º 1 do artigo 5.º, a fim de garantir que a carga esteja imobilizada, de modo a não interferir com a condução em condições de segurança ou pôr em perigo a vida, a saúde, bens ou o ambiente.
 
 2 - Podem ser realizados controlos para verificar que, em qualquer situação de utilização do veículo, incluindo em situações de emergência ou arranques em subidas:
 
@@ -8,6 +8,8 @@ a) A posição das diversas cargas só sofre alterações mínimas, tanto no que
 
 b) As cargas não saem do espaço de carga ou deslocar-se para fora da superfície de carga.
 
-3 - Sem prejuízo dos requisitos aplicáveis ao transporte de determinadas categorias de mercadorias, tais como as abrangidas pelo Acordo Europeu relativo ao Transporte Internacional de Mercadorias Perigosas por Estrada (ADR), a imobilização da carga e a inspeção da imobilização da carga podem ser efetuadas em conformidade com os princípios e, se for caso disso, com as normas estabelecidas na secção I do anexo III ao presente decreto-lei, ou utilizada a versão mais recente das normas estabelecidas no n.º 5 da secção I do anexo III ao referido Acordo.
+3 - Sem prejuízo dos requisitos aplicáveis ao transporte de determinadas categorias de mercadorias, tais como as abrangidas pelo Acordo Europeu Relativo ao Transporte Internacional de Mercadorias Perigosas por Estrada (ADR), a imobilização da carga e a inspeção da imobilização da carga podem ser efetuadas em conformidade com os princípios e, se for caso disso, com as normas estabelecidas na secção i do anexo iii à portaria a que se refere o n.º 1 do artigo 5.º, ou utilizada a versão mais recente das normas estabelecidas no n.º 5 da secção i do anexo iii ao ADR.
 
 4 - As disposições a que se refere o artigo seguinte podem ser igualmente aplicáveis em caso de deficiência importante ou perigosa relacionada com a imobilização da carga.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 68/2022 - Diário da República n.º 197/2022, Série I de 2022-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2022-202127497), em vigor a partir de 2022-11-14

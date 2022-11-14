@@ -63,3 +63,15 @@
 [Artigo 26.º — Republicação](artigo-0026.md)
 
 [Artigo 27.º — Entrada em vigor e produção de efeitos](artigo-0027.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo I — (a que se refere o n.º 1 do artigo 5.º)](anexo-i/anexo.md)
+
+[Anexo II — (a que se referem o n.º 2 do artigo 5.º, os n.ºs 5 e 6 do artigo 9.º, os n.ºs 1 e 4 do artigo 11.º e o n.º 3 do artigo 12.º)](anexo-ii/anexo.md)
+
+[Anexo III — (a que se referem o n.º 2 do artigo 5.º e o n.º 1 do artigo 12.º)](anexo-iii/anexo.md)
+
+[Anexo IV — (a que se referem o n.º 2 do artigo 14.º, o n.º 2 do artigo 16.º e a alínea d) do n.º 2 do artigo 18.º)](anexo-iv/anexo.md)
+
+[Anexo V — (a que se refere o n.º 1 do artigo 18.º)](anexo-v/anexo.md)
