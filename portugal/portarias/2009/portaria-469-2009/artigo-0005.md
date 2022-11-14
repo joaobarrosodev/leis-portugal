@@ -22,4 +22,6 @@ h) As demais medidas previstas na Lei n.º 67/98, de 26 de Outubro, e na Lei n.�
 
 3 - O disposto nos números anteriores não prejudica o envio, conversão e tratamento dos dados para os fins para que foram transmitidos em outros formatos electrónicos, desde que o seu envio, conversão ou tratamento seja efectuado sob a direcção das autoridades judiciárias ou das autoridades competentes.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 694/2010 - Diário da República n.º 158/2010, Série I de 2010-08-16](https://diariodarepublica.pt/dr/detalhe/portaria/694-2010-343153), em vigor a partir de 2010-08-17
