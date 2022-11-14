@@ -16,4 +16,6 @@ c) Deferir o pedido de renovação com imposição de condições distintas das 
 
 5 - Os direitos de utilização de frequências não podem ser restringidos ou revogados antes de expirado o respectivo prazo de validade, salvo em casos devidamente justificados e, se aplicável, em conformidade com as condições fixadas no artigo anterior e sem prejuízo do regime do Decreto-Lei n.º 151-A/2000, de 20 de Julho, alterado pelos Decretos-Leis n.os 167/2006, de 18 de Agosto, e 264/2009, de 28 de Setembro.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

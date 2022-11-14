@@ -13,3 +13,5 @@ c) Quando a ARN entender que existem outros meios, incluindo a mediação, mais 
 3 - Se, no caso previsto na alínea c) do n.º 1, decorridos quatro meses sobre a notificação das partes, o litígio não estiver resolvido e não houver sido intentada uma acção em tribunal com esse objectivo, pode a ARN, a pedido de qualquer das partes, dar início ao processo previsto no artigo anterior, extinguindo-se o processo de resolução de litígios anteriormente iniciado.
 
 4 - Das decisões da ARN proferidas ao abrigo do presente artigo cabe recurso nos termos do n.º 2 do artigo 13.º
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14

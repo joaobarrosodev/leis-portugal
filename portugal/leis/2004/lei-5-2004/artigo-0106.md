@@ -14,6 +14,8 @@ b) O percentual referido na alínea anterior é aprovado anualmente por cada mun
 
 5 - O Estado e as Regiões Autónomas não cobram às empresas que oferecem redes e serviços de comunicações electrónicas acessíveis ao público taxas ou quaisquer outros encargos pela implantação, passagem ou atravessamento de sistemas, equipamentos e demais recursos físicos necessários à sua actividade, à superfície ou no subsolo, dos domínios público e privado do Estado e das Regiões Autónomas.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Alterado pelo/a [Lei n.º 127/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/lei/127-2015-70179156)
 
 > Alterado pelo/a Artigo 182.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527)

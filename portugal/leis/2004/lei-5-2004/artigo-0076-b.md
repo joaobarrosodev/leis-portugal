@@ -10,4 +10,6 @@
 
 5 - A entidade separada pode estar sujeita a qualquer das obrigações previstas nos artigos 67.º a 76.º, em qualquer mercado específico em que tenha sido designada com poder de mercado significativo pela ARN, em conformidade com o artigo 59.º, ou a quaisquer outras obrigações autorizadas pela Comissão Europeia, nos termos do n.º 4 do artigo 66.º
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

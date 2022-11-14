@@ -10,4 +10,6 @@
 
 5 - As empresas referidas no n.º 2 devem disponibilizar aos utilizadores finais com deficiência o acesso aos serviços de emergência de nível equivalente ao dos restantes utilizadores finais, devendo sempre que possível seguir as normas e especificações europeias publicadas nos termos previstos no artigo 29.º, sem prejuízo da adopção de requisitos suplementares mais exigentes destinados a assegurar o acesso aos referidos serviços.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

@@ -4,6 +4,8 @@
 
 ## Título I — Parte geral
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
@@ -14,7 +16,11 @@
 
 ## Título II — Autoridade reguladora nacional e princípios de regulação
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 ### Capítulo I — Disposições gerais e princípios de regulação
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
 
 [Artigo 4.º — Autoridade reguladora nacional](artigo-0004.md)
 
@@ -38,6 +44,8 @@
 
 ### Capítulo II — Frequências, números e mercados
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 [Artigo 14.º — Domínio público radioeléctrico](artigo-0014.md)
 
 [Artigo 15.º — Frequências](artigo-0015.md)
@@ -52,13 +60,19 @@
 
 ## Título III — Oferta de redes e serviços de comunicações electrónicas
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
 
 [Artigo 19.º — Oferta de redes e serviços](artigo-0019.md)
 
 [Artigo 20.º — Alteração dos direitos e obrigações](artigo-0020.md)
 
 ### Capítulo II — Regime de autorização geral
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
 
 [Artigo 21.º — Procedimentos](artigo-0021.md)
 
@@ -84,6 +98,8 @@
 
 ### Capítulo III — Direitos de utilização
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 [Artigo 30.º — Atribuição de direitos de utilização de frequências](artigo-0030.md)
 
 [Artigo 31.º — Limitação do número de direitos de utilização de frequências](artigo-0031.md)
@@ -103,6 +119,8 @@
 [Artigo 38.º — Transmissibilidade dos direitos de utilização de números](artigo-0038.md)
 
 ### Capítulo IV — Regras de exploração aplicáveis às empresas que oferecem redes de comunicações públicas e serviços acessíveis ao público
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)
 
@@ -150,6 +168,8 @@
 
 ### Capítulo V — Segurança e integridade das redes e serviços
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)
 
 [Artigo 54.º-A — Obrigações das empresas em matéria de segurança e integridade](artigo-0054-a.md)
@@ -168,7 +188,11 @@
 
 ## Título IV — Análise de mercados e controlos regulamentares
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 ### Capítulo I — Procedimento de análise de mercado e de imposição de obrigações
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
 
 [Artigo 55.º — Âmbito e princípios gerais](artigo-0055.md)
 
@@ -179,6 +203,8 @@
 [Artigo 57.º-A — Procedimento para aplicação coerente de obrigações regulamentares](artigo-0057-a.md)
 
 ### Capítulo II — Definição e análise de mercado
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
 
 [Artigo 58.º — Definição de mercados](artigo-0058.md)
 
@@ -192,7 +218,11 @@
 
 ### Capítulo III — Acesso e interligação
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
 
 [Artigo 62.º — Liberdade de negociação](artigo-0062.md)
 
@@ -203,6 +233,8 @@
 [Artigo 65.º — Confidencialidade](artigo-0065.md)
 
 #### Secção II — Obrigações aplicáveis a empresas com poder de mercado significativo
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
 
 [Artigo 66.º — Imposição, manutenção, alteração ou supressão de obrigações](artigo-0066.md)
 
@@ -232,6 +264,8 @@
 
 #### Secção III — Obrigações aplicáveis a todas as empresas
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 [Artigo 77.º — Imposição de obrigações de acesso e interligação](artigo-0077.md)
 
 [Artigo 78.º — Prestação de acesso condicional](artigo-0078.md)
@@ -244,6 +278,8 @@
 
 ### Capítulo IV — Controlos nos mercados retalhistas
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 [Artigo 82.º — Conjunto mínimo de circuitos alugados](artigo-0082.md)
 
 [Artigo 83.º — Condições de oferta de circuitos alugados](artigo-0083.md)
@@ -254,9 +290,15 @@
 
 ## Título V — Serviço universal e serviços obrigatórios adicionais
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 ### Capítulo I — Serviço universal
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 #### Secção I — Âmbito do serviço universal
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
 
 [Artigo 86.º — Conceito](artigo-0086.md)
 
@@ -274,11 +316,15 @@
 
 #### Secção II — Preços
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 [Artigo 93.º — Regime de preços](artigo-0093.md)
 
 [Artigo 94.º — Controlo de despesas](artigo-0094.md)
 
 #### Secção III — Financiamento do serviço universal
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
 
 [Artigo 95.º — Compensação do custo líquido](artigo-0095.md)
 
@@ -290,13 +336,19 @@
 
 #### Secção IV — Designação dos prestadores de serviço universal
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 [Artigo 99.º — Prestadores de serviço universal](artigo-0099.md)
 
 ### Capítulo II — Serviços obrigatórios adicionais
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 [Artigo 100.º — Serviços obrigatórios adicionais](artigo-0100.md)
 
 ## Título VI — Televisão digital e acesso condicional
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
 
 [Artigo 101.º — Serviços de televisão de ecrã largo](artigo-0101.md)
 
@@ -308,13 +360,19 @@
 
 ## Título VII — Taxas, supervisão e fiscalização
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 ### Capítulo I — Taxas
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
 
 [Artigo 105.º — Taxas](artigo-0105.md)
 
 [Artigo 106.º — Taxas pelos direitos de passagem](artigo-0106.md)
 
 ### Capítulo II — Supervisão e fiscalização
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
 
 [Artigo 107.º — Resolução extrajudicial de conflitos](artigo-0107.md)
 
@@ -344,9 +402,13 @@
 
 ### Capítulo III — Disponibilização de informações pela ARN
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 [Artigo 120.º — Publicação de informações](artigo-0120.md)
 
 ## Título VIII — Disposições transitórias e finais
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
 
 [Artigo 121.º — Reavaliação de direitos de utilização de frequências](artigo-0121.md)
 

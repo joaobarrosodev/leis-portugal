@@ -6,4 +6,6 @@
 
 3 - Para efeitos do disposto no número anterior, a ARN pode cooperar na criação dos referidos mecanismos ou estabelecer acordos com as entidades que já os tenham constituído, nomeadamente prevendo um sistema de informação periódica à ARN relativamente às queixas de consumidores que lhes tenham sido submetidas tendo em vista o exercício das suas competências de supervisão e fiscalização.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Revogado pelo/a Artigo 8.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

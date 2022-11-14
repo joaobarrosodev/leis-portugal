@@ -12,4 +12,6 @@ b) Cooperar com a Comissão Europeia e com o ORECE para identificar os tipos de 
 
 4 - A ARN deve, no desempenho das suas funções, ter em conta as recomendações da Comissão Europeia sobre a aplicação harmonizada do quadro regulamentar aplicável às comunicações electrónicas, tendo em vista a prossecução dos objectivos de regulação previstos no artigo 5.º, devendo informar de forma fundamentada a Comissão Europeia caso decida não seguir uma recomendação.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

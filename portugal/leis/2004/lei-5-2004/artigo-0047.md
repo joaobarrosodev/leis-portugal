@@ -36,6 +36,8 @@ g) Mecanismos de resolução de conflitos, incluindo os criados pela empresa que
 
 5 - A ARN pode promover ou assegurar a disponibilização ao público dos mecanismos referidos no número anterior, nomeadamente quando verifique que os mesmos não estão disponíveis gratuitamente ou a um preço acessível.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 15/2016 - Diário da República n.º 115/2016, Série I de 2016-06-17](https://diariodarepublica.pt/dr/detalhe/lei/15-2016-74717229)
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

@@ -52,6 +52,8 @@ j) Dispor da portabilidade dos números, nos termos do artigo 54.º
 
 6 - Compete à ARN determinar às empresas que oferecem redes de comunicações públicas ou serviços de comunicações electrónicas acessíveis ao público a observância de requisitos e exigências necessárias a assegurar que os utilizadores finais com deficiência obtenham acesso a serviços de comunicações electrónicas de nível equivalente ao disponibilizado à maioria dos utilizadores finais e beneficiem da escolha de empresas e serviços a que têm acesso a maioria dos utilizadores, bem como, quando adequado e na medida em que seja proporcional, a disponibilização à generalidade dos utilizadores dos serviços e recursos adicionais previstos nas alíneas c), d), f) e g) do n.º 1 do artigo 94.º
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 10/2013 - Diário da República n.º 19/2013, Série I de 2013-01-28](https://diariodarepublica.pt/dr/detalhe/lei/10-2013-257004)
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

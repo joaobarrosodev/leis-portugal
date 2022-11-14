@@ -15,3 +15,5 @@ c) Apresentar a descrição dos termos e condições associadas, incluindo os pr
 a) Alterações às ofertas de referência publicitadas, a qualquer tempo e se necessário com efeito retroactivo, por forma a tornar efectivas as obrigações impostas em conformidade com o disposto no artigo 66.º;
 
 b) A incorporação imediata nos acordos celebrados das alterações impostas, desde que as mesmas sejam de conteúdo certo e suficiente.
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14

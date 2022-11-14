@@ -8,4 +8,6 @@ b) Identificação da linha chamadora, em conformidade com as normas aplicáveis
 
 2 - Compete à ARN, decorrido o procedimento geral de consulta previsto no artigo 8.º, dispensar o cumprimento do disposto no número anterior, na totalidade ou em parte do território nacional, sempre que considere verificada a existência de acesso suficiente aos recursos aí referidos.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

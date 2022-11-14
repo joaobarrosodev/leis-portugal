@@ -14,4 +14,6 @@ c) Limitar a quantidade de espectro a atribuir a um mesmo titular em procediment
 
 4 - Sem prejuízo de outros mecanismos sancionatórios aplicáveis, o incumprimento das medidas previstas no presente artigo pode determinar a revogação, parcial ou total, pela ARN dos respectivos direitos de utilização de frequências, seguindo, para o efeito, o procedimento previsto no artigo 110.º
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

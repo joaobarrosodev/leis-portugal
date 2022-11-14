@@ -40,6 +40,8 @@ g) Compensação decorrente de reembolso.
 
 6 - Quando os prestadores de serviço universal ofereçam recursos e serviços adicionais para além dos previstos no artigo 87.º ou na alínea a) do n.º 3 do artigo 93.º, devem estabelecer termos e condições de modo que os assinantes não sejam obrigados a pagar recursos ou serviços desnecessários para o serviço pedido.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 10/2013 - Diário da República n.º 19/2013, Série I de 2013-01-28](https://diariodarepublica.pt/dr/detalhe/lei/10-2013-257004)
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

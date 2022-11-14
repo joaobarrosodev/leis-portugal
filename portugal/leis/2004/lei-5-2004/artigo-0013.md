@@ -28,6 +28,8 @@
 
 14 - A ARN deve manter informação actualizada sobre os recursos das decisões previstas no n.º 2, nomeadamente sobre o número de pedidos de recurso, o seu objecto e a duração dos respectivos processos, bem como sobre o número de decisões que imponham medidas cautelares, devendo, mediante pedido devidamente fundamentado, disponibilizar estes dados à Comissão Europeia e ao ORECE.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)
 
 > Alterado pelo/a Artigo 12.º do/a [Lei n.º 46/2011 - Diário da República n.º 120/2011, Série I de 2011-06-24](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368), em vigor a partir de 2011-06-29

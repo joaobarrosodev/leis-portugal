@@ -268,6 +268,8 @@ e) Se praticadas por grande empresa, de (euro) 20 000 a (euro) 5 000 000.
 
 14 - Nas contra-ordenações previstas na presente lei, são puníveis a tentativa e a negligência.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2020 - Diário da República n.º 150/2020, Série I de 2020-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2020-139472786), em vigor a partir de 2020-08-05
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 15/2016 - Diário da República n.º 115/2016, Série I de 2016-06-17](https://diariodarepublica.pt/dr/detalhe/lei/15-2016-74717229)

@@ -20,6 +20,8 @@ f) Apoiar a harmonização de números específicos ou séries de números espec
 
 4 - As entidades a quem compete a atribuição de nomes e endereços de redes e serviços de comunicações electrónicas devem coordenar as suas posições com as outras entidades competentes da União Europeia nas organizações e instâncias internacionais em que sejam tomadas decisões nessa matéria, sempre que tal seja adequado para garantir a interoperabilidade global dos serviços.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 32-A/2004 - Diário da República n.º 85/2004, 1º Suplemento, Série I-A de 2004-04-10](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/32-a-2004-477295)

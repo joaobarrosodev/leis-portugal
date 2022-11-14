@@ -32,4 +32,6 @@ m) Decreto-Lei n.º 133/2002, de 14 de Maio.
 
 4 - A Portaria n.º 791/98, de 22 de Setembro, aprovada ao abrigo do Decreto-Lei n.º 241/97, de 18 de Setembro, mantém-se em vigor.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

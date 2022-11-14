@@ -22,6 +22,8 @@ b) Serviços que tenham conteúdo erótico ou sexual.
 
 9 - Sempre que lhes seja determinado pelas autoridades competentes, com fundamento na existência de fraude ou utilização abusiva, as empresas que oferecem redes de comunicações públicas ou serviços de comunicações electrónicas acessíveis ao público devem bloquear, caso a caso, o acesso a determinados números ou serviços e reter as receitas provenientes da interligação com os mesmos.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 42/2013 - Diário da República n.º 126/2013, Série I de 2013-07-03](https://diariodarepublica.pt/dr/detalhe/lei/42-2013-497435)
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

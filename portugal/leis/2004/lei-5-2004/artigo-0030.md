@@ -36,4 +36,6 @@ b) Nos casos de procedimentos de selecção concorrencial ou por comparação, n
 
 10 - Quando a utilização de frequências tenha sido harmonizada na União Europeia e, nesse contexto, tenham sido acordadas as condições e procedimentos de acesso e seleccionadas as empresas às quais são atribuídas as frequências, em conformidade com acordos internacionais e regras comunitárias, a ARN deve atribuir os direitos de utilização dessas frequências de acordo com tais disposições e, sem prejuízo do cumprimento de todas as condições impostas a nível nacional associadas à sua utilização, não podem ser impostas quaisquer outras condições, critérios adicionais ou procedimentos que restrinjam, alterem ou atrasem a correcta implementação da atribuição dessas frequências no âmbito de um procedimento de selecção comum.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

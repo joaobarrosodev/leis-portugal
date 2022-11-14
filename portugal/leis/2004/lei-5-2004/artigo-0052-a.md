@@ -24,4 +24,6 @@
 
 12 - Aplica-se à suspensão do serviço por motivos não relacionados com o não pagamento de faturas o disposto no n.º 1 do artigo 52.º
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
+
 > Aditado pelo/a Artigo 5.º do/a [Lei n.º 10/2013 - Diário da República n.º 19/2013, Série I de 2013-01-28](https://diariodarepublica.pt/dr/detalhe/lei/10-2013-257004)

@@ -17,3 +17,5 @@ d) Respeitar o princípio da não discriminação no tratamento e apresentação
 4 - A ARN fica habilitada por esta lei a criar e gerir, directamente ou por intermédio de entidade independente por si designada, uma base de dados contendo as informações recebidas nos termos do número anterior, aprovando para o efeito as respectivas condições de funcionamento, mediante parecer prévio da CNPD.
 
 5 - Compete à ARN aprovar e divulgar a forma e as condições de disponibilização aos utilizadores finais das listas a que se refere o presente artigo.
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
