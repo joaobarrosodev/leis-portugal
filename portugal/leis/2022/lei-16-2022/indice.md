@@ -28,6 +28,8 @@
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — LEI DAS COMUNICAÇÕES ELETRÓNICAS
 
 > Nota: [Artigo 7.º, Decreto-Lei n.º 114/2024 - Diário da República n.º 247/2024, Série I de 2024-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2024-900840740) As alterações feitas pelo Decreto-lei n.º 114/2024, de 20 de dezembro aplicam-se às contribuições financeiras relativas aos anos de 2024 e seguintes.

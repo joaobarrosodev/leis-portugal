@@ -8,6 +8,8 @@
 
 4 - Aplica-se à resolução de contratos por iniciativa do utilizador final o disposto no n.º 6 do artigo 136.º
 
-5 - O consumidor pode exercer os direitos de cessação do contrato previstos no artigo 137.º e no presente artigo através de plataforma eletrónica criada para o efeito, gerida pela Direção-Geral do Consumidor (DGC).
+5 - O consumidor pode exercer os direitos de cessação do contrato previstos no artigo 136.º, no artigo anterior e no presente artigo através de plataforma eletrónica criada para o efeito, gerida pela Direção-Geral do Consumidor (DGC).
 
 6 - São aprovadas, por portaria do membro do Governo responsável pela área da defesa do consumidor, as funcionalidades da plataforma a que os operadores de comunicações eletrónicas ficam sujeitos nos termos do número anterior.
+
+> Retificado pelo/a [Declaração de Retificação n.º 25/2022 - Diário da República n.º 197/2022, Série I de 2022-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-2022-202127496), em vigor a partir de 2022-11-14
