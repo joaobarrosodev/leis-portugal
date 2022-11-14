@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-09-22 | Portaria n.º 791/98 |
 | 2000-08-23 | Decreto-Lei n.º 192/2000 |
+| 2022-11-14 | Lei n.º 16/2022 |
