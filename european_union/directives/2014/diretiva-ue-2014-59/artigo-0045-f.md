@@ -10,7 +10,9 @@ Para os grupos de resolução identificados nos termos do artigo 2.º, n.º 1, p
 
 Para as entidades referidas no presente número, o requisito a que se refere o artigo 45.º, n.º 1, é determinado em conformidade com os artigos 45.º-H e 89.º, se aplicáveis, com base nos requisitos estabelecidos no artigo 45.º-C.
 
-2. Para as entidades a que se refere o n.º 1 do presente artigo, o requisito a que se refere o artigo 45.º, n.º 1, é cumprido com recurso a um ou mais dos seguintes elementos:
+2.
+
+Para as entidades a que se refere o n.º 1 do presente artigo, o requisito a que se refere o artigo 45.º, n.º 1, é cumprido com recurso a um ou mais dos seguintes elementos:
 
 a) Passivos:
 
@@ -40,7 +42,9 @@ ii) outros fundos próprios que:
 
 — sejam emitidos a entidades que não estejam incluídas no mesmo grupo de resolução e sejam por elas comprados, desde que o exercício dos poderes de redução ou de conversão em conformidade com os artigos 59.º a 62.º não afete o controlo da filial pela entidade de resolução.
 
-3. A autoridade de resolução de uma filial que não seja uma entidade de resolução pode dispensar essa filial da aplicação do presente artigo, caso:
+3.
+
+A autoridade de resolução de uma filial que não seja uma entidade de resolução pode dispensar essa filial da aplicação do presente artigo, caso:
 
 a) A filial e a entidade de resolução estejam estabelecidas no mesmo Estado-Membro e façam parte do mesmo grupo de resolução;
 
@@ -54,7 +58,9 @@ e) Os procedimentos de avaliação, cálculo e controlo de riscos da entidade de
 
 f) A entidade de resolução detenha mais de 50 % dos direitos de voto correspondentes à detenção de ações no capital da filial ou tenha o direito de nomear ou destituir a maioria dos membros do órgão de administração da filial;
 
-4. A autoridade de resolução de uma filial que não seja uma entidade de resolução pode também dispensar essa filial da aplicação do presente artigo, caso:
+4.
+
+A autoridade de resolução de uma filial que não seja uma entidade de resolução pode também dispensar essa filial da aplicação do presente artigo, caso:
 
 a) A filial e a sua empresa-mãe estejam estabelecidas no mesmo Estado-Membro e façam parte do mesmo grupo de resolução;
 
@@ -68,7 +74,9 @@ e) Os procedimentos de avaliação, de cálculo e de controlo de riscos da empre
 
 f) A empresa-mãe detenha mais de 50 % dos direitos de voto correspondentes à detenção de ações no capital da filial ou tenha o direito de nomear ou destituir a maioria dos membros do órgão de administração da filial.
 
-5. Se estiverem preenchidas as condições estabelecidas no n.º 3, alíneas a) e b), a autoridade de resolução de uma filial pode permitir que o requisito referido no artigo 45.º, n.º 1, seja total ou parcialmente cumprido através de uma garantia prestada pela entidade de resolução que preencha as seguintes condições:
+5.
+
+Se estiverem preenchidas as condições estabelecidas no n.º 3, alíneas a) e b), a autoridade de resolução de uma filial pode permitir que o requisito referido no artigo 45.º, n.º 1, seja total ou parcialmente cumprido através de uma garantia prestada pela entidade de resolução que preencha as seguintes condições:
 
 a) A garantia é prestada pelo menos por um montante equivalente ao montante do requisito que substitui;
 
@@ -85,9 +93,3 @@ f) A garantia financeira tem um prazo de vencimento efetivo que preenche uma con
 g) Não existem obstáculos jurídicos, regulamentares ou operacionais à transferência da garantia financeira da entidade de resolução para a filial em causa, nomeadamente quando sejam tomadas medidas de resolução em relação à entidade de resolução.
 
 Para efeitos do primeiro parágrafo, alínea g), a pedido da autoridade de resolução, a entidade de resolução apresenta um parecer jurídico independente escrito e fundamentado ou, de outro modo, demonstra suficientemente que não existem obstáculos jurídicos, regulamentares ou operacionais à transferência da garantia financeira da entidade de resolução para a filial em causa.
-
-6. A EBA elabora projetos de normas técnicas de regulamentação que especifiquem mais pormenorizadamente os métodos a utilizar para evitar que os instrumentos reconhecidos para efeitos do presente artigo indiretamente subscritos, no todo ou em parte, pela entidade de resolução sejam um entrave à correta aplicação da estratégia de resolução. Tais métodos devem assegurar, em especial, a correta transferência das perdas para a entidade de resolução e a correta transferência de capital da entidade de resolução para as entidades que fazem parte do grupo de resolução, mas que não sejam elas próprias entidades de resolução, e devem prever um mecanismo para evitar a dupla contabilização dos instrumentos elegíveis reconhecidos para efeitos do presente artigo. Devem ainda consistir num regime de dedução ou numa abordagem de robustez equivalente e garantir às entidades que não sejam elas próprias a entidade de resolução um resultado equivalente ao de uma subscrição direta integral pela entidade de resolução de instrumentos elegíveis reconhecidos para efeitos do presente artigo.
-
-A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 28 de dezembro de 2019.
-
-A Comissão fica habilitada a adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

@@ -1,6 +1,8 @@
 ###### Artigo 45.º-H — Procedimento para determinar o requisito mínimo de fundos próprios e passivos elegíveis
 
-1. A autoridade de resolução da entidade de resolução, a autoridade de resolução a nível do grupo, caso seja diferente da primeira, e as autoridades de resolução responsáveis pelas filiais de um grupo de resolução sujeitas ao requisito a que se refere o artigo 45.º-F, em base individual, fazem tudo o que estiver ao seu alcance para chegar a uma decisão conjunta sobre:
+1.
+
+A autoridade de resolução da entidade de resolução, a autoridade de resolução a nível do grupo, caso seja diferente da primeira, e as autoridades de resolução responsáveis pelas filiais de um grupo de resolução sujeitas ao requisito a que se refere o artigo 45.º-F, em base individual, fazem tudo o que estiver ao seu alcance para chegar a uma decisão conjunta sobre:
 
 a) O montante do requisito aplicado ao nível consolidado do grupo de resolução para cada entidade de resolução; e
 
@@ -16,17 +18,21 @@ c) À empresa-mãe na União do grupo pela autoridade de resolução da entidade
 
 A decisão conjunta tomada nos termos do presente artigo pode dispor que, se tal for coerente com a estratégia de resolução e se a entidade de resolução não tiver comprado, direta ou indiretamente, instrumentos suficientes conformes com o artigo 45.º-F, n.º 2, os requisitos a que se refere o artigo 45.º-C, n.º 7, são parcialmente cumpridos pela filial em conformidade com o artigo 45.º-F, n.º 2, com instrumentos emitidos a entidades que não pertencem ao grupo de resolução e por elas comprados.
 
-2. Se várias entidades de G-SII pertencentes à mesma G-SII forem entidades de resolução, as autoridades de resolução referidas no n.º 1 devem discutir e, se tal for adequado e coerente com a estratégia de resolução da G-SII, chegar a acordo quanto à aplicação do artigo 72.º-E do Regulamento (UE) n.º 575/2013 e a qualquer ajustamento para minimizar ou eliminar a diferença entre a soma dos montantes referidos no artigo 45.º-D, n.º 4, alínea a), e no artigo 12.º-A do Regulamento (UE) n.º 575/2013 para entidades de resolução individuais e a soma dos montantes referidos no artigo 45.º-D, n.º 4, alínea b), e no artigo 12.º-A do Regulamento (UE) n.º 575/2013.
+2. Se várias entidades de G-SII que façam parte da mesma G-SII forem entidades de resolução ou entidades de países terceiros que seriam entidades de resolução se estivessem estabelecidas na União, as autoridades de resolução referidas no n.º 1 devem discutir e, se tal for adequado e coerente com a estratégia de resolução da G-SII, chegar a acordo quanto à aplicação do artigo 72.º-E do Regulamento (UE) n.º 575/2013 e a qualquer ajustamento para minimizar ou eliminar a diferença entre a soma dos montantes referidos no artigo 45.º-D, n.º 4, alínea a), da presente diretiva, e no artigo 12.º-A, alínea a), do Regulamento (UE) n.º 575/2013 para entidades de resolução individuais ou entidades de países terceiros e a soma dos montantes referidos no artigo 45.º-D, n.º 4, alínea b), da presente diretiva, e no artigo 12.º-A, alínea b), do Regulamento (UE) n.º 575/2013.
 
-Esse ajustamento pode ser aplicado nos seguintes termos:
+Este ajustamento pode ser aplicado nos seguintes termos:
 
-a) O ajustamento pode ser aplicado em relação às diferenças no cálculo dos montantes totais das posições em risco entre os Estados-Membros em causa, ajustando o nível do requisito;
+a) O ajustamento pode ser aplicado em relação às diferenças no cálculo dos montantes totais das posições em risco entre os Estados-Membros ou os países terceiros em causa, ajustando o nível do requisito;
 
 b) O ajustamento não pode ser aplicado para eliminar diferenças resultantes de posições em risco entre grupos de resolução.
 
+A soma dos montantes referidos no artigo 45.º-D, n.º 4, alínea a), da presente diretiva, e no artigo 12.º-A, alínea a) do Regulamento (UE) n.º 575/2013 para entidades de resolução individuais ou entidades de países terceiros que seriam entidades de resolução se estivessem estabelecidas na União, não pode ser inferior à soma dos montantes referidos no artigo 45.º-D, n.º 4, alínea b), da presente diretiva, e no artigo 12.º-A, alínea b), do Regulamento (UE) n.º 575/2013.
+
 3. Na falta dessa decisão conjunta no prazo de quatro meses, é tomada uma decisão em conformidade com o disposto nos n.^os^ 4 a 6.
 
-4. Se não for tomada uma decisão conjunta no prazo de quatro meses devido a um desacordo em relação a um requisito relativo a grupos de resolução em base consolidada a que se refere o artigo 45.º-E, a autoridade de resolução da entidade de resolução toma uma decisão sobre esse requisito, após ter tido devidamente em conta:
+4.
+
+Se não for tomada uma decisão conjunta no prazo de quatro meses devido a um desacordo em relação a um requisito relativo a grupos de resolução em base consolidada a que se refere o artigo 45.º-E, a autoridade de resolução da entidade de resolução toma uma decisão sobre esse requisito, após ter tido devidamente em conta:
 
 a) A avaliação das entidades do grupo de resolução que não sejam entidades de resolução, efetuada pelas autoridades de resolução relevantes;
 
@@ -42,7 +48,9 @@ A questão não pode ser submetida à EBA após o termo do prazo de quatro meses
 
 Na falta de uma decisão da EBA no prazo de um mês a contar da apresentação do assunto, aplica-se a decisão da autoridade de resolução da entidade de resolução.
 
-5. Se não for tomada uma decisão conjunta no prazo de quatro meses devido a um desacordo em relação ao nível do requisito a que se refere o artigo 45.º-F a aplicar a qualquer entidade de um grupo de resolução em base individual, a decisão é tomada pela autoridade de resolução dessa entidade, caso estejam preenchidas todas as condições seguintes:
+5.
+
+Se não for tomada uma decisão conjunta no prazo de quatro meses devido a um desacordo em relação ao nível do requisito a que se refere o artigo 45.º-F a aplicar a qualquer entidade de um grupo de resolução em base individual, a decisão é tomada pela autoridade de resolução dessa entidade, caso estejam preenchidas todas as condições seguintes:
 
 a) Os pareceres e as reservas expressos por escrito pela autoridade de resolução da entidade de resolução foram devidamente tidos em conta; e
 
@@ -64,7 +72,9 @@ Na falta de uma decisão da EBA no prazo de um mês a contar da apresentação d
 
 As decisões conjuntas e as decisões tomadas na falta de uma decisão conjunta são regularmente reexaminadas e, se necessário, atualizadas.
 
-6. Se não for tomada uma decisão conjunta no prazo de quatro meses devido a um desacordo em relação ao nível do requisito relativo a grupos de resolução em base consolidada e ao nível do requisito a aplicar às entidades do grupo de resolução em base individual, aplica-se o seguinte:
+6.
+
+Se não for tomada uma decisão conjunta no prazo de quatro meses devido a um desacordo em relação ao nível do requisito relativo a grupos de resolução em base consolidada e ao nível do requisito a aplicar às entidades do grupo de resolução em base individual, aplica-se o seguinte:
 
 a) É tomada uma decisão sobre o nível do requisito a aplicar às filiais do grupo de resolução em base individual, em conformidade com o n.º 5;
 
