@@ -75,3 +75,5 @@ O campo 9.1 é de redação livre. Assinala o número de folhas anexas, se houve
 a) No campo 10.1, de preenchimento não obrigatório, o avaliado escreve a sua opinião sobre a orientação de carreira, datando e rubricando;
 
 b) O campo 10.2, o avaliado indica o número total de folhas anexas, rubrica e data, após tomar conhecimento integral da FAV.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 275/2022 - Diário da República n.º 219/2022, Série I de 2022-11-14](https://diariodarepublica.pt/dr/detalhe/portaria/275-2022-203338167), em vigor a partir de 2022-11-15

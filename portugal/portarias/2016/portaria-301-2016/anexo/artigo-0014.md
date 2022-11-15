@@ -8,16 +8,18 @@
 
 a) Licença para estudos;
 
-b) Licença ilimitada;
+b) Inatividade temporária;
 
-c) Inatividade temporária;
+c) Frequência de cursos de promoção;
 
-d) Frequência de cursos de promoção;
+d) Frequência de curso que habilite ao ingresso nos quadros permanentes ou ao regime de contrato;
 
-e) Licença especial para exercício de capacidade eleitoral passiva.
+e) Frequência de cursos e ciclos de estudos, com duração superior a um ano, definidos por despacho do Chefe de Estado-Maior do respetivo ramo.
 
-4 - O período a que se refere a avaliação periódica reporta-se, em termos de tempo de observação do avaliador sobre o avaliado, a um período mínimo de cento e vinte dias.
+4 - O período a que se refere a avaliação periódica reporta-se, em termos de tempo de observação do avaliador sobre o avaliado, a um período mínimo de 120 dias seguidos.
 
-5 - As datas a que dizem respeito as avaliações periódicas, são as constantes do seguinte quadro:
+5 - As datas a que dizem respeito as avaliações periódicas são as constantes do seguinte quadro:
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 275/2022 - Diário da República n.º 219/2022, Série I de 2022-11-14](https://diariodarepublica.pt/dr/detalhe/portaria/275-2022-203338167), em vigor a partir de 2022-11-15

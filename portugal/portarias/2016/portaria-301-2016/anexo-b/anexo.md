@@ -29,3 +29,5 @@ c) As funções militares de exercício preferencial do avaliado:
 3) Chefia Técnica;
 
 4) Execução.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 275/2022 - Diário da República n.º 219/2022, Série I de 2022-11-14](https://diariodarepublica.pt/dr/detalhe/portaria/275-2022-203338167), em vigor a partir de 2022-11-15

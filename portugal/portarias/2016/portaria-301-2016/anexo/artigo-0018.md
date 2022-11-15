@@ -14,8 +14,10 @@ d) For titular de cargo situado no topo da hierarquia funcional de uma entidade 
 
 3 - Compete ao segundo avaliador:
 
-a) Emitir um parecer respeitante ao potencial do avaliado e indicar a sua posição relativa entre os militares do mesmo posto que evidenciaram potencial acima dos pares, a ser considerado na avaliação complementar;
+a) Emitir um parecer respeitante ao potencial do avaliado comparado com o potencial percecionado no universo dos outros militares do mesmo posto, a ser considerado na avaliação complementar;
 
-b) Pronunciar-se sobre a forma como o primeiro avaliador apreciou os avaliados do mesmo posto, considerados no seu conjunto;
+b) Pronunciar-se quanto ao modo como o primeiro avaliador apreciou o avaliado, fundamentando quando considerar essa apreciação subavaliada ou sobreavaliada;
 
-c) Pronunciar-se quanto ao modo como o primeiro avaliador apreciou o avaliado.
+c) Fundamentar, obrigatória e objetivamente, a seleção das opções da avaliação do potencial 'Não denota potencial adequado para assumir maior responsabilidade' ou 'Não aplicável'.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 275/2022 - Diário da República n.º 219/2022, Série I de 2022-11-14](https://diariodarepublica.pt/dr/detalhe/portaria/275-2022-203338167), em vigor a partir de 2022-11-15

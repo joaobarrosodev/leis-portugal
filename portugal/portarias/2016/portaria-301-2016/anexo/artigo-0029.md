@@ -6,8 +6,10 @@
 
 a) O potencial do avaliado comparado com o potencial percecionado no universo dos outros militares do mesmo posto;
 
-b) A posição relativa do avaliado face ao conjunto dos militares do mesmo posto por si avaliados com potencial «acima dos pares»;
+b) As funções militares de exercício preferencial do avaliado, considerando as definidas no EMFAR.
 
-c) As funções militares de exercício preferencial do avaliado.
+c) [Revogada.]
 
-3 - Quando o militar não denotar o potencial adequado para assumir maior responsabilidade, essa avaliação tem relevância para os efeitos do disposto no n.º 2 do artigo 22.º
+3 - Quando o militar não denotar o potencial adequado para assumir maior responsabilidade, essa avaliação pode ter relevância para os efeitos do disposto no n.º 2 do artigo 22.º
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 275/2022 - Diário da República n.º 219/2022, Série I de 2022-11-14](https://diariodarepublica.pt/dr/detalhe/portaria/275-2022-203338167), em vigor a partir de 2022-11-15

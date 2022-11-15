@@ -42,10 +42,10 @@ a) Coeficiente dois (2) as inerentes à especificidade militar: Decisão; Determ
 
 b) Coeficiente um (1) as que, para além das constantes na alínea anterior, são consideradas essenciais para o cumprimento das missões ou tarefas, bem como para a avaliação eclética dos militares: Adaptabilidade; Qualidade global do desempenho; Autodomínio; Iniciativa; Planeamento e organização; Técnico-profissional; Comunicação; Cultura Geral; Relações humanas e cooperação.
 
-5 - As competências a apreciar são as aplicáveis na tabela seguinte, considerando as funções militares definidas no artigo 34.º do EMFAR:
+5 - Os militares a desempenhar cargos ou exercer funções militares de execução, nos termos do artigo 39.º do EMFAR, não são avaliados na competência liderança militar, exceto nas situações em que, por quadro orgânico, tenham subordinados na sua dependência.
 
-(ver documento original)
+6 - Se o avaliador não detiver elementos suficientes para formular um juízo de valor preciso e objetivo sobre o desempenho do avaliado relativamente às competências previstas, pode apreciá-las como «não observado», com caráter excecional, justificando obrigatoriamente essa opção.
 
-6 - Os militares em atividades de docência e de investigação, bem como os oficiais subalternos e capitães e os primeiros-sargentos a desempenhar cargos ou exercer funções militares de execução, nos termos do artigo 39.º do EMFAR, para além das competências constantes no quadro da alínea anterior, são também apreciadas as competências de Cultura Geral, Julgamento e Planeamento e Organização.
+7 - [Revogado.]
 
-7 - Se o avaliador não detiver elementos suficientes para formular um juízo de valor preciso e objetivo sobre o desempenho do avaliado relativamente às competências previstas, pode apreciá-las como «não observado», com caráter excecional, justificando obrigatoriamente essa opção.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 275/2022 - Diário da República n.º 219/2022, Série I de 2022-11-14](https://diariodarepublica.pt/dr/detalhe/portaria/275-2022-203338167), em vigor a partir de 2022-11-15

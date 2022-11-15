@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — REGULAMENTO DA AVALIAÇÃO DO MÉRITO DOS MILITARES DAS FORÇAS ARMADAS](anexo/anexo.md)
 
 ### Capítulo I — Disposições Gerais
@@ -57,6 +59,8 @@
 [Artigo 18.º — Segundo avaliador](anexo/artigo-0018.md)
 
 [Artigo 19.º — Comandante, diretor ou chefe](anexo/artigo-0019.md)
+
+[Artigo 19.º-A — Homologação por oficial general](anexo/artigo-0019-a.md)
 
 [Artigo 20.º — Competências](anexo/artigo-0020.md)
 
