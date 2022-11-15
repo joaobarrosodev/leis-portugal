@@ -74,8 +74,6 @@
 
 ### MEDIDAS TÉCNICAS APLICÁVEIS NA ZONA 4
 
-[Artigo 28.º — Redução dos resíduos](artigo-0028.md)
-
 ## TÍTULO VI
 
 ### DISPOSIÇÕES DE APLICAÇÃO GERAL
@@ -98,4 +96,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/92c63573-7080-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 5 de 9.1.2004, p. 25. Regulamento alterado pelo Regulamento (CE) n.º 1799/2006 (JO L 341 de 7.12.2006, p. 26).
+> ([^1^](http://publications.europa.eu/resource/cellar/917f59c1-6a7a-11ed-b14f-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 5 de 9.1.2004, p. 25. Regulamento alterado pelo Regulamento (CE) n.º 1799/2006 (JO L 341 de 7.12.2006, p. 26).
