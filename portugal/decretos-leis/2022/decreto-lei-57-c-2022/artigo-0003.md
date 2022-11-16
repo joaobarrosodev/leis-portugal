@@ -13,3 +13,7 @@ b) A Segurança Social e a CGA, I. P., enquanto entidades responsáveis, no âmb
 4 - O pagamento do apoio é efetuado preferencialmente por transferência bancária através do International Bank Account Number (IBAN) que conste na declaração de rendimentos a que se refere o n.º 1 do artigo 57.º do Código do IRS referente ao ano de 2021 ou nos sistemas de informação da AT ou do ISS, I. P.
 
 5 - O âmbito, procedimentos e demais condições específicas de operacionalização que se revelem necessárias ao apuramento e atribuição do presente apoio podem ser definidos por portaria dos membros do Governo responsáveis pelas áreas das finanças e do trabalho, solidariedade e segurança social.
+
+6 - A atribuição do apoio extraordinário ordenada pela AT aos titulares de rendimentos e prestações sociais identificados nos termos da alínea a) do n.º 2 é paga por abate à receita do IRS, considerando-se autorizado o respetivo processamento e pagamento, nos termos e para os efeitos do artigo 35.º do Decreto-Lei n.º 155/92, de 28 de julho, e do Decreto-Lei n.º 492/88, de 30 de dezembro, ambos na sua redação atual.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 78-A/2022 - Diário da República n.º 220/2022, 1º Suplemento, Série I de 2022-11-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2022-203506992), em vigor a partir de 2022-11-16
