@@ -10,7 +10,7 @@ c) Pesca e da aquicultura;
 
 d) Produção primária de produtos agrícolas e florestas;
 
-e) Transformação e comércio de produtos agrícolas constantes do anexo i do Tratado de Funcionamento da União Europeia e transformação e comércio de produtos florestais.
+e) [Revogada];
 
 2 - Para além das empresas que integram os setores referidos nas alíneas do número anterior, não beneficiam tão-pouco do Programa Apoiar Indústrias Intensivas em Gás as empresas que estiverem sujeitas a sanções adotadas pela União Europeia, nomeadamente:
 
@@ -19,3 +19,5 @@ a) As que estiverem especificamente designadas nos atos jurídicos que impõem e
 b) As que sejam detidas ou controladas por pessoas, entidades ou organismos visados pelas sanções adotadas pela União Europeia; ou
 
 c) As que sejam ativas em setores visados pelas sanções adotadas pela União Europeia, na medida em que o apoio comprometa os objetivos das sanções em causa.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 78-A/2022 - Diário da República n.º 220/2022, 1º Suplemento, Série I de 2022-11-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2022-203506992), em vigor a partir de 2022-11-16
