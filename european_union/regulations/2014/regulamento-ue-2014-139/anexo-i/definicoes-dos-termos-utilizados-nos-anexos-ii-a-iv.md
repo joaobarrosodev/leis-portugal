@@ -186,11 +186,7 @@ h) neve molhada: neve com água suficiente para fazer uma bola bem compactada e 
 
 41-A) «Pista molhada escorregadia», uma pista molhada cujas características de atrito da superfície numa parte significativa da pista tenham sido determinadas degradadas;
 
-41-B) «SNOWTAM»,
-
-a) com efeitos a partir de 7 de janeiro de 2021 até 12 de agosto de 2021, série especial de NOTAM a notificar a presença ou a cessação de condições perigosas devido a neve, gelo, neve fundida ou águas paradas associadas a neve, neve fundida e gelo na área de movimento, através de um formato específico;
-
-b) com efeitos a partir de 12 de agosto de 2021, uma série especial de NOTAM, num formato normalizado, que reportam um estado da superfície, notificando a presença ou a cessação de condições perigosas devido a neve, gelo, neve fundida, geada ou água associada com neve, neve fundida, gelo ou geada na área de movimento;
+41-B) «SNOWTAM», uma série especial de NOTAM num formato normalizado, que reporta um estado da superfície, notificando a presença ou a cessação de condições perigosas devido a neve, gelo, neve fundida, geada, águas paradas ou água associada a neve, neve fundida, gelo ou geada na área de movimento;
 
 41-C) «Pista de inverno especialmente preparada», uma pista com uma superfície seca de neve ou gelo compactos, tratada com areia ou gravilha, ou tratada mecanicamente para melhorar o atrito da pista;
 
