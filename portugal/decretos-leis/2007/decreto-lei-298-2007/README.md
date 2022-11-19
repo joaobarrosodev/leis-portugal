@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-08-22 | Decreto-Lei n.º 298/2007 |
 | 2017-06-22 | Decreto-Lei n.º 73/2017 |
+| 2022-11-19 | Lei n.º 20/2022 |
