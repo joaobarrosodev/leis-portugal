@@ -1,25 +1,41 @@
-### 4. MÉTODOS DE ANÁLISE
+#### 4. MÉTODOS DE ANÁLISE
 
-O disposto na presente secção abrange apenas os métodos de análise necessários para efeitos de controlo e monitorização pós-registo.
-
-Para todas as áreas de avaliação do riscos, pode ser considerada uma monitorização pós-aprovação. É esse em especial o caso quando esteja em causa a aprovação de (estirpes de) microrganismos não indígenas para a área de aplicação prevista. Relativamente aos métodos de análise utilizados para a obtenção de dados em conformidade com as exigências do presente regulamento ou para outros efeitos, o requerente deve apresentar uma justificação para o método utilizado; sempre que seja necessário, serão desenvolvidas orientações separadas para esses métodos com base nos mesmos requisitos definidos para os métodos de controlo e monitorização pós-registo.
+Devem ser utilizados métodos de análise no contexto da análise da conformidade dos lotes de fabrico com as especificações acordadas, se relevante (secção 1), e da produção de dados para a avaliação dos riscos em termos de toxicologia humana ou ecotoxicologia. A aplicação de métodos de análise também apoiará as fases posteriores à aprovação, por exemplo para monitorizar os resíduos nas culturas (secção 6), se aplicável. Deve justificar-se o método utilizado.
 
 Devem ser apresentadas descrições dos métodos, devendo ser incluídas indicações pormenorizadas relativas ao equipamento, materiais e condições utilizados. Deve ser comunicada a aplicabilidade de quaisquer métodos internacionalmente reconhecidos.
 
-Na medida do possível, esses métodos devem utilizar a abordagem mais simples, ser o menos dispendiosos possível e utilizar equipamento correntemente disponível.
+São também exigidos dados sobre a especificidade, a linearidade, a exatidão e a repetibilidade, conforme definido na parte A, pontos 4.1 e 4.2, para os métodos de química analítica utilizados na análise de impurezas relevantes, metabolitos que suscitam preocupação e aditivos incluídos no MPCA tal como fabricado.
 
-São também exigidos dados sobre a especificidade, a linearidade, a exatidão e a repetibilidade, conforme definidas na parte A, pontos 4.1 e 4.2, para os métodos utilizados na análise dos microrganismos e respetivos resíduos.
+A pedido do Estado-Membro relator, devem fornecer-se:
 
-Para efeitos da presente secção é aplicável o seguinte:
+i) amostras do MPCA tal como fabricado,
 
-Impurezas, metabolitos, metabolitos relevantes, resíduos Como definidos no Regulamento (CE) n.º 1107/2009
-
-Impurezas relevantes Impurezas, conforme acima definidas, que possam constituir motivo de preocupação para a saúde humana ou animal e/ou para o ambiente
-
-Quando solicitadas, devem ser fornecidas as seguintes amostras:
-
-i) amostras do microrganismo conforme produzido,
-
-ii) padrões analíticos de metabolitos relevantes (especialmente toxinas) e de todos os outros componentes incluídos na definição de resíduo,
+ii) se for tecnicamente possível, padrões analíticos dos metabolitos que suscitam preocupação e de todos os outros componentes incluídos na definição dos resíduos (caso estas amostras não sejam apresentadas, deve ser fornecida uma justificação),
 
 iii) se disponíveis, amostras de substâncias de referência para as impurezas relevantes.
+
+Devem descrever-se os seguintes métodos, fornecendo dados de validação:
+
+a) Métodos para a identificação do microrganismo exigida em conformidade com o ponto 1.3, alíneas ii) e iv), incluindo os métodos de análise molecular ou fenotípicos mais adequados, baseados em marcadores genotípicos ou fenotípicos únicos para distinguir a estirpe de outras estirpes pertencentes à mesma espécie, com informações sobre os procedimentos de ensaio adequados e os critérios utilizados para a identificação (p. ex., morfologia, bioquímica, serologia e identificação molecular);
+
+b) Métodos para a caracterização do microrganismo, incluindo os métodos de análise molecular ou fenotípicos mais adequados, conforme exigido na secção 2, com informações sobre os procedimentos de ensaio adequados e os critérios utilizados para a identificação (p. ex., morfologia, bioquímica, serologia e identificação molecular);
+
+c) Métodos para o fornecimento de informação sobre a possível variabilidade do lote inicial/microrganismo ativo e a sua estabilidade durante a armazenagem (incluindo a perda de atividade e a sua avaliação), conforme exigido na secção 1;
+
+d) Métodos para distinguir entre um mutante espontâneo ou induzido do microrganismo e a sua estirpe parental selvagem, incluindo, por exemplo, os métodos de análise molecular mais adequados, conforme exigido na secção 1;
+
+e) Métodos para determinar a pureza do lote inicial a partir do qual os lotes são produzidos e métodos de controlo dessa pureza, incluindo, por exemplo, os métodos de análise molecular mais adequados, conforme exigido na secção 1;
+
+f) Métodos para determinar o teor do microrganismo no lote de fabrico e métodos para a deteção e contagem dos microrganismos contaminantes relevantes, conforme exigido na secção 1, a fim de permitir a verificação da conformidade do material/lote com um limiar máximo de microrganismos contaminantes relevantes;
+
+g) Métodos para a determinação das impurezas relevantes, dos metabolitos que suscitam preocupação e dos aditivos, quando presentes no material de fabrico, conforme exigido na secção 1.
+
+Devem ser descritos os métodos utilizados para determinar e quantificar:
+
+— a densidade dos microrganismos, se relevante, conforme exigido nos pontos 5.3, 5.4, 6.1 e 7.1.4 e na secção 8,
+
+— os resíduos de metabolitos que suscitam preocupação, se relevante, conforme exigido nos pontos 2.8, 5.5 e 8.8 e na secção 6,
+
+no interior e/ou à superfície das culturas, dos géneros alimentícios, dos alimentos para animais, dos tecidos e fluidos corporais humanos e de animais e nos compartimentos ambientais relevantes.
+
+Quando pertinente, devem ser descritos os métodos de monitorização pós-aprovação. Na medida do exequível, esses métodos devem ser tão simples quanto possível, implicar um custo mínimo e utilizar equipamento correntemente disponível.

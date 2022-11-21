@@ -1,3 +1,0 @@
-### 2.5. Solubilidade na água
-
-A solubilidade em água das substâncias ativas purificadas, à pressão atmosférica, deve ser determinada e indicada a 20 °C. Estas determinações da hidrossolubilidade devem ser feitas em meio neutro (isto é, em água destilada em equilíbrio com o dióxido de carbono atmosférico). Se o valor de pKa for entre 2 e 12, a hidrossolubilidade deve ser determinada em meio ácido (pH compreendido entre 4 e 5) e alcalino (pH compreendido entre 9 e 10). Quando a estabilidade da substância ativa no meio aquoso for tal que a solubilidade na água não possa ser determinada, deve ser fornecida uma justificação com base em dados de ensaio.
