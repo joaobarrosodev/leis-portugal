@@ -6,6 +6,10 @@
 
 5.1.3. Uma substância ativa que não seja um microrganismo, emitida e utilizada pelas plantas, animais e outros organismos para a comunicação, deve ser considerada de baixo risco se não preencher nenhuma das condições das alíneas a) a d) do ponto 5.1.1.
 
-5.2.1. Uma substância ativa que seja um microrganismo pode ser considerada de baixo risco salvo se, a nível da estirpe, tiver demonstrado múltipla resistência aos agentes antimicrobianos utilizados em medicina humana ou veterinária.
+5.2.1. Uma substância ativa que seja um microrganismo que não um vírus pode ser considerada uma substância ativa de baixo risco, a menos que a sua sensibilidade a pelo menos duas classes de agentes antimicrobianos não tenha sido demonstrada.
 
-5.2.2. Os baculovírus devem ser considerados de baixo risco salvo se, a nível da estirpe, tiverem demonstrado efeitos adversos em insetos não visados.
+5.2.2. Uma substância ativa que seja um vírus pode ser considerada uma substância ativa de baixo risco, a menos que seja:
+
+a) Um baculovírus com efeitos adversos demonstrados em insetos não visados; ou
+
+b) Uma variante não virulenta de um agente fitopatogénico com efeitos adversos demonstrados em vegetais não visados.

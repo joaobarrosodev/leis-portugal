@@ -21,7 +21,7 @@
 | 17. | Amianto crocidolite; Amianto, crocidolite | 12001-28-4 |  | Cancerígeno, cat.1A |  |
 | 18. | Amianto tremolite; Amianto, tremolite | 77536-68-6 |  | Cancerígeno, cat.1A |  |
 | 19. | Benzeno | Benzeno | 71-43-2 | 200-753-7 | Cancerígeno, cat.1A/ Mutagénico, cat. 1B |
-| 20. | Benzo[def]criseno [(^2^)](http://publications.europa.eu/resource/cellar/de111e62-8688-11eb-ac4c-01aa75ed71a1.0020.02/DOC_2#E0010); Benzo[*pqr*]tetrafeno | Benzo[*def*]criseno; Benzo[*a*]pireno | 50-32-8 | 200-028-5 | Cancerígeno, cat.1B/Mutagénico, cat.1B/ Tóxico para a reprodução, cat.1B |
+| 20. | Benzo[def]criseno [(^2^)](http://publications.europa.eu/resource/cellar/fc2164f3-54a4-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0010); Benzo[*pqr*]tetrafeno | Benzo[*def*]criseno; Benzo[*a*]pireno | 50-32-8 | 200-028-5 | Cancerígeno, cat.1B/Mutagénico, cat.1B/ Tóxico para a reprodução, cat.1B |
 | 21. | Benzeno-1,2-dicarboxilato de bis(2-metilpropilo) | Ftalato de di-isobutilo | 84-69-5 | 201-553-2 | Propriedades perturbadoras do sistema endócrino (REACH, artigo 57.º, alínea f), – Saúde humana), Tóxico para a reprodução, cat. 1B |
 | 22. | Ácido bórico | Ácido bórico | 10043-35-3 11113-50-1 | 233-139-2 234-343-4 | Tóxico para a reprodução, cat.1B |
 | 23. | Octaborato dissódico | Octaborato dissódico; Octaborato dissódico anidro | 12008-41-2 | 234-541-0 | Tóxico para a reprodução, cat.1B |
@@ -57,7 +57,7 @@
 | 53. | Nafta (petróleo), aromática, leve, predominantemente C8-C10 com um teor ≥ 0,1 % de benzeno (n.º CE 200-753-7) |  | 64742-95-6 | 265-199-0 | Cancerígeno, cat.1A/ Mutagénico, cat. 1B |
 | 54. | Nitrobenzeno | Nitrobenzeno; Benzeno, nitro- | 98-95-3 | 202-716-0 | Tóxico para a reprodução, cat.1B |
 | 55. | *N*-metilformamida | *N*-metilformamida; Formamida, *N*-metil- | 123-39-7 | 204-624-6 | Tóxico para a reprodução, cat.1B |
-| 56.. | Nonilfenóis: Substâncias com cadeia alquílica linear e/ou ramificada com um número de átomos de carbono de 9, ligada covalentemente em qualquer posição ao fenol, abrangendo também substâncias que incluem qualquer um dos isómeros individuais ou uma combinação destes. | 4-(3,5-Dimetil-heptan-3-il)fenol Fenol, 4-(1-etil-1,3-dimetilpentil)-; 4-(1-Etil-1,3-dimetilpentil)fenol | 186825-36-5 |  | Propriedades perturbadoras do sistema endócrino (REACH, artigo 57.º, alínea f) – Ambiente) |
+| 56. | Nonilfenóis: Substâncias com cadeia alquílica linear e/ou ramificada com um número de átomos de carbono de 9, ligada covalentemente em qualquer posição ao fenol, abrangendo também substâncias que incluem qualquer um dos isómeros individuais ou uma combinação destes. | 4-(3,5-Dimetil-heptan-3-il)fenol Fenol, 4-(1-etil-1,3-dimetilpentil)-; 4-(1-Etil-1,3-dimetilpentil)fenol | 186825-36-5 |  | Propriedades perturbadoras do sistema endócrino (REACH, artigo 57.º, alínea f) – Ambiente) |
 | 57. | 4-(3,6-Dimetil-heptan-3-il)fenol Fenol, 4-(1-etil-1,4-dimetilpentil)-; 4-(1-Etil-1,4-dimetilpentil)fenol | 142731-63-3 |  | Propriedades perturbadoras do sistema endócrino (REACH, artigo 57.º, alínea f) – Ambiente) |  |
 | 58. | 4-(2-Metiloctan-2-il)fenol *p-*(1,1-Dimetil-heptil)fenol; Fenol, 4-(1,1-dimetil-heptil)- | 30784-30-6 | 250-339-5 | Propriedades perturbadoras do sistema endócrino (REACH, artigo 57.º, alínea f) – Ambiente) |  |
 | 59. | 4-(3-Metiloctan-3-il)fenol Fenol, 4-(1-etil-1-metil-hexil)-; 4-(1-Etil-1-metil-hexil)fenol; | 52427-13-1 | 257-907-1 | Propriedades perturbadoras do sistema endócrino (REACH, artigo 57.º, alínea f) – Ambiente) |  |
