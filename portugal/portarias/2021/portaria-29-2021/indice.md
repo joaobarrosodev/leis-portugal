@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## ANEXO — REGULAMENTO DO CONSELHO NACIONAL DE HABITAÇÃO
 
 ### Capítulo I — Disposições gerais
