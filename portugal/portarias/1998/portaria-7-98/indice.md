@@ -10,6 +10,8 @@
 
 [Artigo 3.º — Conteúdo do programa dos concursos](artigo-0003.md)
 
+[Artigo 3.º-A — Definições](artigo-0003-a.md)
+
 [Artigo 4.º — Tipologia dos fogos](artigo-0004.md)
 
 [Artigo 5.º — Definição de agregado familiar e respectivo rendimento](artigo-0005.md)
