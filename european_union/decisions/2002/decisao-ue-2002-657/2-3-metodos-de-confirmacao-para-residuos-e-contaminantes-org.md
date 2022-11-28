@@ -44,8 +44,8 @@ em que C é a fracção mássica expressa sob a forma de uma potência de 10 (po
 
 | Fracção mássica | CV de reprodutibilidade (%) |
 | --- | --- |
-| 1 μg/kg | [(^*1^)](http://publications.europa.eu/resource/cellar/91486776-25f1-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#E0001) |
-| 10 μg/kg | [(^*1^)](http://publications.europa.eu/resource/cellar/91486776-25f1-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#E0001) |
+| 1 μg/kg | [(^*1^)](http://publications.europa.eu/resource/cellar/b85d5a65-2aef-11ee-839d-01aa75ed71a1.0019.02/DOC_1#E0001) |
+| 10 μg/kg | [(^*1^)](http://publications.europa.eu/resource/cellar/b85d5a65-2aef-11ee-839d-01aa75ed71a1.0019.02/DOC_1#E0001) |
 | 100 μg/kg | 23 |
 | 1 000 μg/kg (1 mg/kg) | 16 |
 | (^*1^) Para fracções mássicas inferiores a 100 μg/kg, a aplicação da equação de Horwitz resulta em valores inaceitavelmente elevados. Por conseguinte, os CV relativos a concentrações inferiores a 100 μg/kg devem ser o mais baixos possível. |  |
@@ -64,7 +64,7 @@ A detecção por espectrometria de massa deve ser levada a efeito com a utiliza�
 
 *SIM:* Quando a determinação por espectrometria de massa for efectuada por fragmentografia, o ião molecular deve, de preferência, ser um dos iões de diagnóstico seleccionados (ião molecular, aductos característicos do ião molecular, iões fragmentados característicos bem como todos os seus iões isótopos). Os iões de diagnóstico seleccionados não devem ter exclusivamente origem na mesma zona da molécula. A razão sinal/ruído para cada ião de diagnóstico deve ser ≥ 3:1.
 
-*Varrimento total e SIM:* As intensidades relativas dos iões detectados, expressas como percentagem da intensidade do ião ou da transição mais intensos, devem corresponder às do padrão de calibração, quer se trate de soluções de padrão de calibração quer de amostras fortificadas, em concentrações comparáveis, medidas nas mesmas condições, com as tolerâncias seguintes:
+Varrimento total e SIM: As intensidades relativas dos iões detectados, expressas como percentagem da intensidade do ião ou da transição mais intensos, devem corresponder às do padrão de calibração, quer se trate de soluções de padrão de calibração quer de amostras fortificadas, em concentrações comparáveis, medidas nas mesmas condições, com as tolerâncias seguintes:
 
 | Intensidade relativa (% do pico de base) | EI-GC-MS (relativa) | CI-GC-MS, GC-MS^n^ LC-MS, LC-MS^n^ (relativa) |
 | --- | --- | --- |
@@ -73,11 +73,11 @@ A detecção por espectrometria de massa deve ser levada a efeito com a utiliza�
 | > 10 % – 20 % | ±20 % | ±30 % |
 | ≤ 10 % | ±50 % | ±50 % |
 
-*Interpretação dos dados do espectro de massa:* As intensidades relativas dos iões de diagnóstico e/ou de pares de iões precursor/produto devem ser identificadas através da comparação de espectros ou pela integração dos sinais de riscas de massa unitária. Sempre que se aplicarem correcções de fundo, devem fazer-se uniformemente em todo o lote (ver quarto parágrafo do ponto 2.3.1) e indicar-se claramente.
+Interpretação dos dados do espectro de massa: As intensidades relativas dos iões de diagnóstico e/ou de pares de iões precursor/produto devem ser identificadas através da comparação de espectros ou pela integração dos sinais de riscas de massa unitária. Sempre que se aplicarem correcções de fundo, devem fazer-se uniformemente em todo o lote (ver quarto parágrafo do ponto 2.3.1) e indicar-se claramente.
 
-*Varrimento total:* Sempre que os espectros de varrimento total forem registados em espectrometria de massa simples, devem encontrar-se presentes, no mínimo, quatro iões com intensidades relativas ≥ 10 % do pico de base. O ião molecular deve ser incluído se se encontrar presente no espectro de referência com uma intensidade relativa ≥ 10 %. Pelo menos quatro iões devem situar-se dentro das tolerâncias máximas permitidas para as intensidades relativas de iões (quadro 5). Pode utilizar-se a pesquisa de dados de referência assistida por computador. Neste caso, a comparação dos dados do espectro de massa das amostras para ensaio com os da solução de calibração tem de exceder um factor crítico de concordância. Este factor deve ser determinado durante o processo de validação para cada substância a analisar com base nos espectros para os quais se cumpram os critérios descritos *infra*. Deve verificar-se a variabilidade dos espectros causada pela matriz da amostra e pelo desempenho do detector.
+Varrimento total: Sempre que os espectros de varrimento total forem registados em espectrometria de massa simples, devem encontrar-se presentes, no mínimo, quatro iões com intensidades relativas ≥ 10 % do pico de base. O ião molecular deve ser incluído se se encontrar presente no espectro de referência com uma intensidade relativa ≥ 10 %. Pelo menos quatro iões devem situar-se dentro das tolerâncias máximas permitidas para as intensidades relativas de iões (quadro 5). Pode utilizar-se a pesquisa de dados de referência assistida por computador. Neste caso, a comparação dos dados do espectro de massa das amostras para ensaio com os da solução de calibração tem de exceder um factor crítico de concordância. Este factor deve ser determinado durante o processo de validação para cada substância a analisar com base nos espectros para os quais se cumpram os critérios descritos *infra*. Deve verificar-se a variabilidade dos espectros causada pela matriz da amostra e pelo desempenho do detector.
 
-*SIM:* Sempre que os fragmentos forem medidos com outra técnica que não a do varrimento total, deve usar-se um sistema de pontos de identificação para interpretar os dados. Para a confirmação das substâncias enumeradas no grupo A do anexo I da Directiva 96/23/CE, é necessário um mínimo de quatro pontos de identificação. Para a confirmação das substâncias enumeradas no grupo B do anexo I da Directiva 96/23/CE, é necessário um mínimo de três pontos de identificação. No quadro *infra* mostra-se o número de pontos de identificação que cada uma das técnicas básicas de espectrometria de massa pode proporcionar. Contudo, para receber os pontos de identificação exigidos para a confirmação e para calcular o total dos pontos de identificação:
+SIM: Sempre que os fragmentos forem medidos com outra técnica que não a do varrimento total, deve usar-se um sistema de pontos de identificação para interpretar os dados. Para a confirmação das substâncias enumeradas no grupo A do anexo I da Directiva 96/23/CE, é necessário um mínimo de quatro pontos de identificação. Para a confirmação das substâncias enumeradas no grupo B do anexo I da Directiva 96/23/CE, é necessário um mínimo de três pontos de identificação. No quadro *infra* mostra-se o número de pontos de identificação que cada uma das técnicas básicas de espectrometria de massa pode proporcionar. Contudo, para receber os pontos de identificação exigidos para a confirmação e para calcular o total dos pontos de identificação:
 
 a) Deve medir-se um mínimo de, pelo menos, uma razão entre iões; e
 

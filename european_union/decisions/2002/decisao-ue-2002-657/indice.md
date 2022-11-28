@@ -24,10 +24,8 @@
 
 [3.5. EXEMPLOS DE CÁLCULO PARA O MÉTODO DA ADIÇÃO DE PADRÃO](3-5-exemplos-de-calculo-para-o-metodo-da-adicao-de-padrao.md)
 
-[ANEXO II](anexo-ii/anexo.md)
-
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/91486776-25f1-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Rendimento: a fracção mássica da substância a analisar contida na amostra que se encontra presente no extracto final.
+> ([^1^](http://publications.europa.eu/resource/cellar/b85d5a65-2aef-11ee-839d-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Rendimento: a fracção mássica da substância a analisar contida na amostra que se encontra presente no extracto final.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/91486776-25f1-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Recuperação (neste caso): a fracção mássica da substância a analisar adicionada à amostra que se encontra presente no extracto final. No resto do documento, assume-se que o rendimento e a recuperação são iguais e, por conseguinte, usa-se apenas o tremo «recuperação».
+> ([^2^](http://publications.europa.eu/resource/cellar/b85d5a65-2aef-11ee-839d-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Recuperação (neste caso): a fracção mássica da substância a analisar adicionada à amostra que se encontra presente no extracto final. No resto do documento, assume-se que o rendimento e a recuperação são iguais e, por conseguinte, usa-se apenas o tremo «recuperação».

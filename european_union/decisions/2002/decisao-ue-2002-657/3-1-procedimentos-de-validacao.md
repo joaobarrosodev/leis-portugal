@@ -145,7 +145,7 @@ Este método convencional para a determinação da recuperação é uma variante
 
 — a amostra é considerada como uma amostra em branco em vez duma amostra a analisar,
 
-— consideram-se o rendimento ([^1^](http://publications.europa.eu/resource/cellar/91486776-25f1-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#E0002))e a recuperação ([^2^](http://publications.europa.eu/resource/cellar/91486776-25f1-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#E0003))semelhantes para as duas tomas de ensaio,
+— consideram-se o rendimento ([^1^](http://publications.europa.eu/resource/cellar/b85d5a65-2aef-11ee-839d-01aa75ed71a1.0019.02/DOC_1#E0002))e a recuperação ([^2^](http://publications.europa.eu/resource/cellar/b85d5a65-2aef-11ee-839d-01aa75ed71a1.0019.02/DOC_1#E0003))semelhantes para as duas tomas de ensaio,
 
 — as amostras para ensaio têm a mesma massa e os extractos para tomas de ensaio o mesmo volume,
 
