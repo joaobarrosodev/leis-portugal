@@ -1,14 +1,14 @@
 ###### Artigo 33.º — Divisão de Inspeção e Apoio Jurídico
 
-1 - A Divisão de Inspeção e Apoio Jurídico, doravante designada por DIAJ, tem por missão realizar ações de fiscalização e controlo da pesca, realizar as averiguações necessárias para a adequada e eficaz conservação e gestão de recursos haliêuticos, bem como organizar e instruir os processos de contraordenação da competência da IRP.
+1 - A Divisão de Inspeção e Apoio Jurídico, doravante designada por DIAJ, tem por missão realizar ações de fiscalização e controlo da pesca e de atividades marítimo-turísticas, realizar as averiguações necessárias para a adequada e eficaz conservação e gestão de recursos haliêuticos, bem como organizar e instruir os processos de contraordenação da competência da IRP.
 
 2 - À DIAJ compete:
 
-a) Coadjuvar o inspetor regional das Pescas no âmbito das suas competências;
+a) Coadjuvar o inspetor regional das Pescas e de Usos Marítimos no âmbito das suas competências;
 
 b) Elaborar o plano anual de atividades e entregar o correspondente relatório de atividades;
 
-c) Programar, requerer e promover a realização de missões de vigilância, controlo e fiscalização marítima, aérea e terrestre ao nível do controlo da pesca;
+c) Programar, requerer e promover a realização de missões de vigilância, controlo e fiscalização marítima, aérea e terrestre ao nível do controlo da pesca e de atividades marítimo-turísticas;
 
 d) Participar e acompanhar missões de vigilância, controlo e fiscalização do exercício da pesca, desenvolvidas por outras entidades competentes;
 
@@ -36,8 +36,14 @@ o) Assegurar, através da elaboração de propostas de circulares internas, a ap
 
 p) Organizar e manter atualizadas compilações de legislação, jurisprudência e doutrina, regional, nacional e comunitária, bem como de informações necessárias às atividades dos serviços da IRP;
 
-q) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+q) Proceder à fiscalização do cumprimento das normas reguladoras das atividades marítimo-turísticas, incluindo observação de cetáceos, sem prejuízo das competências próprias de outros serviços;
 
-3 - À DIAJ compete ainda disponibilizar a informação estatística relativa à atividade da IRP, nomeadamente no que se refere ao controlo da pesca, da qualidade dos produtos e das normas de colocação no mercado dos produtos da pesca, organização e instrução de processos de contraordenação, assegurando os adequados sistemas de segurança e confidencialidade dos dados.
+r) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+
+3 - À DIAJ compete ainda disponibilizar a informação estatística relativa à atividade da IRP, nomeadamente no que se refere ao controlo da pesca, da qualidade dos produtos e das normas de colocação no mercado dos produtos da pesca, das atividades marítimo-turísticas, organização e instrução de processos de contraordenação, assegurando os adequados sistemas de segurança e confidencialidade dos dados.
 
 4 - A DIAJ é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+5 - O chefe de divisão referido no número anterior é coadjuvado, no desempenho das competências previstas nas alíneas c), e) a h) do n.º 2, por inspetores superiores e, ou, técnicos superiores, designados para o efeito pelo inspetor regional das Pescas e de Usos Marítimos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01

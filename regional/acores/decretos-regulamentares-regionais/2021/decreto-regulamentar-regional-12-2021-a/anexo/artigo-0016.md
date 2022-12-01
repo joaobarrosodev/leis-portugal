@@ -1,6 +1,6 @@
 ###### Artigo 16.º — Competências
 
-À DRP compete:
+1 - À DRP compete:
 
 a) Propor os objetivos, as prioridades e a estratégia para a formulação da política regional nos domínios da sua missão, bem como as medidas necessárias à concretização daquela política, incluindo o respetivo financiamento;
 
@@ -23,3 +23,7 @@ i) Contribuir para a formulação da legislação regional e pronunciar-se sobre
 j) Assegurar as ligações adequadas com os organismos internacionais, comunitários, nacionais e regionais nas áreas de relevância para o correto desempenho das suas atribuições;
 
 k) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+
+2 - O diretor regional das Pescas exerce as competências relativas ao Programa Nacional de Recolha de Dados da Pesca, no âmbito do programa mínimo a que se refere o Regulamento (UE) 2017/1004, do Parlamento Europeu e do Conselho, de 17 de maio, que institui um quadro comunitário para a recolha e gestão dos dados essenciais à condução da Política Comum das Pescas e seus atos modificativos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01

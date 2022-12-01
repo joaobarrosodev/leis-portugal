@@ -1,51 +1,65 @@
-###### Artigo 25.º — Direção de Serviços de Gestão Costeira e Licenciamentos
+###### Artigo 25.º — Direção de Serviços de Gestão Marítima
 
-1 - À Direção de Serviços de Gestão Costeira e Licenciamentos, doravante designada por DSGCL, compete:
+1 - À Direção de Serviços de Gestão Marítima, doravante designada por DSGM, compete:
 
-a) Desenvolver e implementar a gestão integrada das zonas costeiras, incluindo a identificação e hierarquização das prioridades nas intervenções a executar, em colaboração com os demais serviços do Governo Regional com competência em matéria de ordenamento do território;
+a) Gerir, operacionalizar e atualizar o Plano de Situação do Ordenamento do Espaço Marítimo Nacional - subdivisão Açores e a disponibilização de informação ao público sobre o mesmo;
 
-b) Apoiar o Diretor Regional dos Assuntos do Mar, na definição e enquadramento da necessidade de promover a avaliação e revisão dos planos de ordenamento da orla costeira em vigor, em cumprimento na legislação aplicável no âmbito dos planos especiais do ordenamento do território;
+b) Licenciar a utilização privativa no espaço marítimo nacional - subdivisão Açores, e emissão dos respetivos títulos;
 
-c) Definir e implementar, conjuntamente com o Estado, medidas de gestão sobre as águas interiores e o mar territorial, que pertençam ao território regional e que sejam compatíveis com a integração dos bens em causa no domínio público marítimo, assim como definir e implementar, num quadro de gestão partilhada com o Estado, as restantes medidas de gestão sobre as zonas marítimas sob soberania ou jurisdição nacional adjacentes ao arquipélago dos Açores;
+c) Apoiar os processos relativos aos planos de afetação do ordenamento do espaço marítimo nacional - subdivisão Açores;
 
-d) Gerir a utilização do domínio público marítimo na Região Autónoma dos Açores, por parte de entidades públicas e privadas, bem como o respetivo licenciamento;
+d) Integração do ordenamento do espaço marítimo nacional - subdivisão Açores, com a gestão integrada das zonas costeiras, em colaboração com os demais serviços do Governo Regional com competência em matéria de ordenamento e em políticas setoriais das atividades;
 
-e) Propor a aquisição e expropriação de terrenos, visando a minimização de riscos, incluindo erosão, abrasão e movimentos de massa, na orla costeira;
+e) Cooperar com outros serviços da administração pública regional em processos de licenciamento de atividades no espaço marítimo nacional, quando solicitado;
 
-f) Proceder ao inventário do domínio público marítimo, através da organização e permanente atualização do registo das águas e margens dominiais, em colaboração com as entidades nacionais competentes;
+f) Emitir pareceres quanto às interdições e condicionantes de atividades em áreas marinhas protegidas, bem como licenciamento nos termos dos instrumentos de gestão em vigor;
 
-g) Promover as iniciativas necessárias para a adaptação das zonas costeiras às alterações climáticas globais;
+g) Licenciar e acompanhar as atividades de extração de minerais no espaço marítimo;
 
-h) Licenciar as atividades de uso do espaço marítimo e costeiro que careçam de licenciamento, de acordo com a legislação em vigor;
+h) Analisar os requerimentos e documentação relativa a processos de licenciamento ou averbamento no âmbito da atividade marítimo-turística e propor decisão, incluindo a observação turística de cetáceos;
 
-i) Colaborar na avaliação e monitorização periódica dos planos de ordenamento da orla costeira, assegurando o cumprimento das respetivas estratégias de gestão integrada;
+i) Assegurar o processo de licenciamento no âmbito da atividade marítimo-turística, nos termos da legislação aplicável, incluindo emissão das licenças;
 
-j) Colaborar na elaboração dos planos de ordenamento do território de ilha, bem como na respetiva avaliação e monitorização, assegurando o cumprimento das respetivas estratégias de gestão integrada;
+j) Emitir certificados de lotação de segurança para as embarcações na atividade marítimo-turística;
 
-k) Colaborar na revisão e alteração de outros instrumentos de gestão territorial, quando solicitado;
+k) Analisar os pedidos de autorização de embarque e de viagens da atividade marítimo-turística;
 
-l) Coordenar a identificação das águas balneares e definir e implementar programas de monitorização da sua qualidade, bem como exercer as demais funções que, nessa matéria, estejam cometidas à administração regional;
+l) Garantir a prestação das comunicações obrigatórias no âmbito da atividade marítimo-turística;
 
-m) Cooperar com as entidades competentes na mitigação de eventos de contaminação e poluição marinha e costeira;
+m) Aplicar a legislação em matéria de acesso e exercício das atividades marítimo-turísticas;
 
-n) Acompanhar as atividades de extração de minerais, de aproveitamento energético, bem como de instalação de infraestruturas de qualquer natureza no mar;
+n) Preparar e tratar estatísticas específicas setoriais necessárias à integração e caracterização do setor das atividades marítimo-turísticas, bem como recolher, organizar, compilar e mapear os dados sobre os recursos regionais ligados às atividades de fruição do meio marinho;
 
-o) Cooperar com outros serviços, quando solicitado, em processos de avaliação de impacte e licenciamento ambientais;
+o) Propor legislação com interesse e incidência nas atividades marítimo-turísticas e seu licenciamento;
 
-p) Concretizar e gerir as bases de dados públicas relativas aos assuntos do mar, nomeadamente licenciamento, nas áreas de competência da DRAM, promovendo a divulgação dos normativos, bem como a divulgação generalizada de informação, visando o acesso público a serviços de interesse para os cidadãos e para outras entidades;
+p) Identificar necessidades de elaboração de projetos relevantes para a valorização e sustentabilidade ambiental das atividades marítimo-turísticas;
 
-q) Coordenar a elaboração e proceder ao envio, para os serviços competentes da SRMP, das propostas relativas aos planos de investimentos e orçamentos de funcionamento anuais da DRAM, bem como acompanhar a respetiva execução material e financeira;
+q) Colaborar na revisão e alteração de instrumentos de gestão territorial e demais legislação sobre ordenamento do território, quando solicitado;
 
-r) Propor e implementar medidas para o aumento da qualidade, eficácia e eficiência dos serviços prestados pela DRAM;
+r) Cooperar com as entidades competentes na mitigação de eventos de contaminação e poluição marinha;
 
-s) Apoiar o desenvolvimento de sistemas informáticos de suporte às atividades da DRAM, de modo a torná-los mais eficazes e eficientes;
+s) Coordenar a identificação das águas balneares e definir e implementar programas de monitorização da sua qualidade, bem como exercer as demais funções que, nessa matéria, estejam cometidas à administração pública regional;
 
-t) Colaborar na elaboração dos planos e relatórios anuais de atividades da DRAM;
+t) Cooperar com a entidade da administração pública regional com competência na gestão das zonas balneares;
 
-u) Elaborar normas, pareceres, estudos, informações e prestar esclarecimentos sobre assuntos que lhe sejam atribuídos;
+u) Cooperar com outros serviços, quando solicitado, em processos de avaliação ambiental;
 
-v) Assegurar a recolha e compilação, bem como o encaminhamento, para os serviços competentes da SRMP, dos elementos referentes à gestão e administração de pessoal da DRAM;
+v) Concretizar e gerir as bases de dados públicas em suporte físico e digital relativas ao espaço marítimo, incluindo dados geográficos, promovendo o seu acesso público e por parte de entidades públicas e privadas;
 
-w) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+w) Coordenar a elaboração e proceder ao envio, para os serviços competentes da SRMP, das propostas relativas aos planos de investimentos e orçamentos de funcionamento anuais da DRPM, bem como acompanhar a respetiva execução material e financeira;
 
-2 - A DSGCL é dirigida por um diretor de serviços, cargo de direção intermédia de 1.º grau.
+x) Propor e implementar medidas para o aumento da qualidade, eficácia e eficiência dos serviços prestados pela DRPM;
+
+y) Colaborar na elaboração dos planos e relatórios anuais de atividades da DRPM;
+
+z) Elaborar normas, pareceres, estudos, informações e prestar esclarecimentos sobre assuntos que lhe sejam atribuídos;
+
+aa) Assegurar a recolha e compilação, bem como o encaminhamento, para os serviços competentes da SRMP, dos elementos referentes à gestão e administração dos trabalhadores afetos à DRPM;
+
+bb) Promover a transição digital, através da implementação e desenvolvimento de plataformas que desmaterializem, modernizem e inovem os serviços e procedimentos administrativos, seguindo as linhas orientadoras definidas pelas entidades competentes, para a administração pública regional, nomeadamente quanto ao ordenamento do espaço marítimo, à gestão dos usos de áreas marinhas protegidas e das atividades marítimo-turísticas;
+
+cc) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+
+2 - A DSGM é dirigida por um diretor de serviços, cargo de direção intermédia de 1.º grau.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01

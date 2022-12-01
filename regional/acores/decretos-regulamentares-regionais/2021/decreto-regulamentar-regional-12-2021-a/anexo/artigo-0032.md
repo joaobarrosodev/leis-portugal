@@ -1,14 +1,14 @@
-###### Artigo 32.º — Inspetor regional das Pescas
+###### Artigo 32.º — Inspetor regional das Pescas e de Usos Marítimos
 
-1 - O inspetor regional das Pescas exerce as competências que, nos termos da lei, lhe forem atribuídas, bem como aquelas que superiormente lhe forem delegadas ou subdelegadas.
+1 - O inspetor regional das Pescas e de Usos Marítimos exerce as competências que, nos termos da lei, lhe forem atribuídas, bem como aquelas que superiormente lhe forem delegadas ou subdelegadas.
 
-2 - Ao inspetor regional das Pescas compete:
+2 - Ao inspetor regional das Pescas e de Usos Marítimos compete:
 
-a) Exercer todos os poderes que lhe são cometidos, no âmbito da fiscalização e controlo da pesca;
+a) Exercer todos os poderes que lhe são cometidos, no âmbito da fiscalização e controlo da pesca e de atividades marítimo-turísticas;
 
 b) Determinar a instauração e a instrução de processos de contraordenação cuja competência lhe esteja legalmente atribuída;
 
-c) Aplicar coimas e sanções acessórias em matéria de pesca;
+c) Aplicar coimas e sanções acessórias em matéria de pesca e de atividades marítimo-turísticas;
 
 d) Proferir a decisão final em todos os processos de contraordenação da responsabilidade da IRP;
 
@@ -30,4 +30,6 @@ l) Elaborar o relatório anual de atividades da IRP e apreciar os planos anuais 
 
 m) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
-3 - Nas ausências ou impedimentos do inspetor regional das Pescas, este é substituído pelo chefe da Divisão de Inspeção e Apoio Jurídico ou por inspetor superior designado para o efeito, nos termos da legislação aplicável em vigor.
+3 - Nas ausências ou impedimentos do inspetor regional das Pescas e de Usos Marítimos, este é substituído pelo chefe da Divisão de Inspeção e Apoio Jurídico ou por inspetor superior designado para o efeito.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01

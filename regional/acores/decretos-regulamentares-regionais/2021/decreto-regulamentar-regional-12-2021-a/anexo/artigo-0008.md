@@ -2,4 +2,8 @@
 
 1 - O Gabinete de Planeamento, doravante designado por GP, constitui o serviço de apoio técnico-jurídico e administrativo do secretário regional, do respetivo gabinete e dos restantes serviços da SRMP.
 
-2 - O GP é dirigido por um diretor, equiparado, para todos os efeitos legais, a diretor de serviços, cargo de direção intermédia de 1.º grau.
+2 - O GP funciona na dependência direta do Secretário Regional.
+
+3 - O GP é dirigido por um diretor, equiparado, para todos os efeitos legais, a diretor de serviços, cargo de direção intermédia de 1.º grau.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01

@@ -6,7 +6,7 @@ a) Orientar e coordenar as atividades dos serviços nela integrados;
 
 b) Propor o reconhecimento das associações de produtores, das organizações de produtores e das organizações interprofissionais, proceder ao respetivo registo, acompanhar e controlar a sua ação e, quando for caso disso, propor a cassação do reconhecimento emitido;
 
-c) Exercer as tarefas inerentes ao Programa Nacional de Recolha de Dados da Pesca, no âmbito do programa mínimo a que se refere o Regulamento (UE) 2017/1004 do Parlamento Europeu e do Conselho, de 17 de maio, que institui um quadro comunitário para a recolha e a gestão dos dados essenciais à condução da Política Comum das Pescas, e seus atos modificativos;
+c) (Revogada.)
 
 d) Desempenhar funções técnicas, no âmbito da gestão sustentável dos recursos marinhos e da gestão da frota de pesca regional, nomeadamente:
 
@@ -63,3 +63,5 @@ n) Assegurar a realização de outras tarefas que, no âmbito da sua área de co
 2 - A DSRFPA é dirigida por um diretor de serviços, cargo de direção intermédia de 1.º grau.
 
 3 - A DSRFPA integra a Divisão de Gestão da Frota, da Aquicultura e dos Recursos da Pesca.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01

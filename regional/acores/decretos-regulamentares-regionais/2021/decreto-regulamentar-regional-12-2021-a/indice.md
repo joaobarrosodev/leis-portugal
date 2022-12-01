@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Missão, atribuições e competências
@@ -78,7 +80,9 @@
 
 [Artigo 21.º — Divisão de Gestão da Frota, da Aquicultura e dos Recursos da Pesca](anexo/artigo-0021.md)
 
-##### Subsecção IV — Direção Regional dos Assuntos do Mar
+##### Subsecção IV — Direção Regional de Políticas Marítimas
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01
 
 [Artigo 22.º — Missão](anexo/artigo-0022.md)
 
@@ -86,7 +90,7 @@
 
 [Artigo 24.º — Estrutura](anexo/artigo-0024.md)
 
-[Artigo 25.º — Direção de Serviços de Gestão Costeira e Licenciamentos](anexo/artigo-0025.md)
+[Artigo 25.º — Direção de Serviços de Gestão Marítima](anexo/artigo-0025.md)
 
 [Artigo 26.º — Direção de Serviços de Biodiversidade e Política do Mar](anexo/artigo-0026.md)
 
@@ -96,7 +100,9 @@
 
 [Artigo 28.º — Competências](anexo/artigo-0028.md)
 
-#### Secção IV — Inspeção Regional das Pescas
+#### Secção IV — Inspeção Regional das Pescas e de Usos Marítimos
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01
 
 [Artigo 29.º — Natureza e missão](anexo/artigo-0029.md)
 
@@ -104,7 +110,7 @@
 
 [Artigo 31.º — Estrutura](anexo/artigo-0031.md)
 
-[Artigo 32.º — Inspetor regional das Pescas](anexo/artigo-0032.md)
+[Artigo 32.º — Inspetor regional das Pescas e de Usos Marítimos](anexo/artigo-0032.md)
 
 [Artigo 33.º — Divisão de Inspeção e Apoio Jurídico](anexo/artigo-0033.md)
 

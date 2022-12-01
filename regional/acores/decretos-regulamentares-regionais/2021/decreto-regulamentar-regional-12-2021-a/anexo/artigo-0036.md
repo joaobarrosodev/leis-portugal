@@ -2,44 +2,34 @@
 
 1 - Aos trabalhadores da carreira de inspetor superior de pesca estão cometidas as funções seguintes:
 
-a) Superintender a atividade inspetiva, programando, dirigindo ou executando ações de fiscalização e controlo da pesca, no âmbito das competências da IRP;
+a) Programar e executar, de acordo com as orientações superiores, as ações de fiscalização e controlo da pesca e de atividades marítimo-turísticas, no âmbito das atribuições e competências da IRP;
 
-b) Efetuar estudos, elaborar relatórios e emitir pareceres, visando o aperfeiçoamento do sistema de fiscalização e controlo do exercício da pesca marítima, das culturas marinhas e das atividades conexas diretamente abrangidas por medidas de conservação e gestão dos recursos da pesca;
+b) Efetuar estudos, elaborar relatórios e emitir pareceres, visando o aperfeiçoamento do sistema de fiscalização e controlo do exercício da pesca marítima, das culturas marinhas e das atividades conexas diretamente abrangidas por medidas de conservação e gestão dos recursos da pesca, bem como de atividades marítimo-turísticas, necessários à concretização da atividade inspetiva;
 
-c) Supervisionar e orientar todo o trabalho de aquisição e tratamento de informação relativa ao controlo da pesca marítima, nomeadamente no âmbito da monitorização contínua;
+c) Proceder à obtenção e ao tratamento de informação relativa ao controlo da pesca marítima, nomeadamente no âmbito da monitorização contínua, da fiscalização de declarações de descarga, de quotas e das possibilidades de pesca estabelecidas;
 
-d) Colaborar com as entidades a quem a lei atribua competência de fiscalização na área da pesca, das culturas marinhas e da atividade comercial e industrial dos produtos da pesca, para a concretização das políticas e orientações adotadas para o setor;
+d) Colaborar com as entidades a quem a lei atribua competência de fiscalização na área da pesca, das culturas marinhas e da atividade comercial e industrial dos produtos da pesca, para a concretização das políticas e orientações adotadas para o setor, bem como no que respeita às atividades marítimo-turísticas;
 
-e) Levantar autos de notícia/ocorrência por infrações detetadas no exercício de funções inspetivas e, caso se justifique, instruir processos de contraordenação;
+e) Levantar autos de notícia/ocorrência por infrações detetadas no exercício de funções inspetivas e instruir processos de contraordenação;
 
-f) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+f) Elaborar relatórios e informações e efetuar inquéritos acerca do cumprimento da legislação relativa ao exercício da pesca marítima, das culturas marinhas e das atividades da pesca, bem como das atividades marítimo-turísticas;
 
-2 - Aos trabalhadores da carreira de inspetor técnico de pesca estão cometidas as funções seguintes:
+g) Executar outras tarefas de natureza técnica que lhe sejam superiormente determinadas.
 
-a) Realizar ações de fiscalização, no âmbito das competências da IRP;
-
-b) Proceder à recolha, estudo e análise de todos os elementos necessários à concretização da atividade inspetiva;
-
-c) Realizar as diversas tarefas inerentes à obtenção e tratamento de informação relativa ao controlo da atividade da pesca, nomeadamente no âmbito da monitorização contínua;
-
-d) Elaborar relatórios e informações, bem como efetuar inquéritos, acerca do cumprimento da legislação relativa ao exercício das atividades da pesca marítima, das culturas marinhas e das atividades conexas;
-
-e) Colaborar com os inspetores superiores na programação e concretização da atividade inspetiva;
-
-f) Levantar autos de notícia/ocorrência por infrações detetadas nas suas áreas de intervenção e instruir processos de contraordenação;
-
-g) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+2 - (Revogado.)
 
 3 - Aos trabalhadores da carreira de inspetor-adjunto de pesca estão cometidas as funções seguintes:
 
-a) Realizar ações de fiscalização, no âmbito das competências da IRP;
+a) Realizar ações de fiscalização, no âmbito das atribuições e competências da IRP;
 
-b) Integrar ações de inspeção e vigilância multidisciplinares, no âmbito do exercício da pesca;
+b) Integrar ações de inspeção e vigilância multidisciplinares, no âmbito do exercício da pesca e de atividades marítimo-turísticas;
 
-c) Colaborar e elaborar, com os inspetores técnicos e com os inspetores superiores de pesca, relatórios e informações, bem como efetuar inquéritos acerca do cumprimento da legislação relativa ao exercício das atividades da pesca marítima, das culturas marinhas e das atividades conexas;
+c) Colaborar e elaborar, com os inspetores superiores de pesca, relatórios e informações, bem como efetuar inquéritos acerca do cumprimento da legislação relativa ao exercício das atividades da pesca marítima, das culturas marinhas e das atividades conexas, bem como das atividades marítimo-turísticas;
 
-d) Colaborar com os inspetores superiores de pesca e com os inspetores técnicos de pesca na programação e concretização da atividade inspetiva;
+d) Colaborar com os inspetores superiores de pesca na concretização da atividade inspetiva;
 
-e) Levantar autos de notícia por infrações detetadas nas suas áreas de intervenção;
+e) Levantar autos de notícia/ocorrência por infrações detetadas nas suas áreas de intervenção;
 
-f) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+f) Executar outras tarefas que lhe sejam superiormente determinadas.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01

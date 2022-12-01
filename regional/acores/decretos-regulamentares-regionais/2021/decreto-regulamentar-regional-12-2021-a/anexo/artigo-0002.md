@@ -10,8 +10,12 @@ c) Definir e executar, para a Região Autónoma dos Açores, a política maríti
 
 d) Promover a informação, sensibilização, educação e formação nas áreas do mar e das pescas;
 
-e) Exercer as funções de licenciamento, ordenamento e gestão do domínio público marítimo e ordenamento do espaço marítimo nacional, dentro das competências da Região Autónoma dos Açores;
+e) Exercer as funções respeitantes ao ordenamento do espaço marítimo nacional, dentro das competências da Região Autónoma dos Açores;
 
-f) Assegurar a cooperação com entidades públicas e privadas, regionais, nacionais e internacionais nas áreas do mar, das pescas e do domínio público marítimo, incluindo o desenvolvimento da investigação científica marinha;
+f) Definir e executar a política regional relativa às atividades marítimo-turísticas, incluindo gestão de infraestruturas de apoio à atividade, bem como o respetivo licenciamento e fiscalização;
 
-g) Promover o controlo, a auditoria e fiscalização em matéria das pescas.
+g) Assegurar a cooperação com entidades públicas e privadas, regionais, nacionais e internacionais nas áreas do mar e das pescas, incluindo o desenvolvimento da investigação científica marinha;
+
+h) Promover o controlo, a auditoria e a fiscalização em matéria das pescas e de atividades marítimo-turísticas.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01

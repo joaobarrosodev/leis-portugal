@@ -2,7 +2,7 @@
 
 1 - À Divisão de Apoio Técnico, Jurídico e Administrativo, doravante designada por DATJA, compete:
 
-a) Preparar, organizar e acompanhar os procedimentos conducentes à celebração dos contratos de aquisição de serviços, de locação e aquisição de bens móveis e imóveis da responsabilidade da SRMP;
+a) Preparar, organizar e acompanhar os procedimentos conducentes à celebração dos contratos de empreitadas, de aquisição de serviços, de locação e aquisição de bens móveis e imóveis da responsabilidade da SRMP;
 
 b) Coordenar a manutenção dos imóveis afetos à SRMP e aos seus serviços dependentes, sem prejuízo das competências que assistem ao departamento do Governo Regional com competências em matéria de obras públicas;
 
@@ -113,3 +113,5 @@ e) Assegurar a realização de outras tarefas que, no âmbito da sua área de co
 6 - A DATJA é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
 
 7 - A DATJA integra a Secção de Recursos Humanos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01
