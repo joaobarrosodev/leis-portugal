@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-01-01 | Lei n.º 75-B/2020 |
 | 2021-05-15 | Portaria n.º 102-B/2021 |
 | 2022-06-28 | Lei n.º 12/2022 |
+| 2022-12-01 | Portaria n.º 285/2022 |
