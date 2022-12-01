@@ -8,16 +8,16 @@ b) Igualdade e inclusão social;
 
 c) Habitação;
 
-d) Assuntos eleitorais;
+d) Aerogare Civil das Lajes;
 
-e) Aerogare Civil das Lajes;
+e) Ciência, investigação e tecnologia;
 
-f) Ciência, investigação e tecnologia;
+f) Fundo Regional da Ciência e Tecnologia;
 
-g) Fundo Regional da Ciência e Tecnologia;
+g) Relações, nas áreas da sua competência, com a Universidade dos Açores e demais instituições de formação superior;
 
-h) Relações, nas áreas da sua competência, com a Universidade dos Açores e demais instituições de formação superior;
+h) NONAGON - Parque de Ciência e Tecnologia de São Miguel e PCTTER - Parque de Ciência e Tecnologia da Ilha Terceira, TERINOV;
 
-i) NONAGON - Parque de Ciência e Tecnologia de São Miguel e PCTTER - Parque de Ciência e Tecnologia da Ilha Terceira, TERINOV;
+i) Instituto da Segurança Social dos Açores, I. P. R. A. (ISSA).
 
-j) Instituto da Segurança Social dos Açores, I. P. R. A. (ISSA).
+> Retificado pelo/a [Declaração de Retificação n.º 3/2022/A - Diário da República n.º 123/2022, Série I de 2022-06-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2022-185325081), em vigor a partir de 2022-05-01

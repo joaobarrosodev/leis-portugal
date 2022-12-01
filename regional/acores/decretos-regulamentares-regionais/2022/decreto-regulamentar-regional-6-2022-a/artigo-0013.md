@@ -18,6 +18,8 @@ g) Colaboração com a investigação científica marinha;
 
 h) Atividades marítimo-turísticas;
 
-i) Inspeção de pescas;
+i) Inspeção Regional das Pescas e de Usos Marítimos;
 
 j) Fundo de Compensação Salarial dos Profissionais da Pesca dos Açores (FUNDOPESCA).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01

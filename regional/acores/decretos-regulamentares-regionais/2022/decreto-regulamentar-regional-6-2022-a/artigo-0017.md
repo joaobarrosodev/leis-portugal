@@ -2,23 +2,25 @@
 
 Os departamentos do Governo Regional referidos no artigo 3.º integram as direções regionais e serviços a elas equiparados, bem como outros serviços e organismos nos termos seguintes:
 
-1 - Presidência do Governo Regional, na ilha de São Miguel:
+1 - Presidência do Governo Regional:
 
-a) No Gabinete do Subsecretário Regional da Presidência, a Direção Regional dos Assuntos Europeus e Cooperação Externa;
+a) Na ilha de São Miguel:
 
-b) Secretaria-Geral da Presidência;
+i) Gabinete do Subsecretário Regional da Presidência, a Direção Regional dos Assuntos Europeus e Cooperação Externa;
 
-c) Centro de Consulta e Estudos Jurídicos do Governo Regional;
+ii) Secretaria-Geral da Presidência;
 
-d) Direção Regional da Cooperação com o Poder Local;
+iii) Centro de Consulta e Estudos Jurídicos do Governo Regional;
 
-e) Direção Regional das Comunidades;
+iv) Direção Regional das Comunidades;
 
-f) Direção Regional das Comunicações e da Transição Digital;
+v) Direção Regional das Comunicações e da Transição Digital;
 
-g) Centro Histórico e Documental da Autonomia Regional;
+vi) Centro Histórico e Documental da Autonomia Regional;
 
-h) Fundo Regional de Apoio à Coesão e ao Desenvolvimento Económico.
+vii) Fundo Regional de Apoio à Coesão e ao Desenvolvimento Económico.
+
+b) Na ilha Terceira: Direção Regional da Cooperação com o Poder Local.
 
 2 - Vice-Presidência do Governo Regional:
 
@@ -54,7 +56,7 @@ ii) Direção Regional da Organização, Planeamento e Emprego Público;
 
 iii) Serviço Regional de Estatística dos Açores;
 
-iv) Inspeção Administrativa, da Transparência e do Combate à Corrupção;
+iv) Inspeção Administrativa Regional, da Transparência e do Combate à Corrupção;
 
 v) Agência para a Modernização Administrativa e Qualidade do Serviço ao Cidadão, I. P. - RIAC.
 
@@ -110,7 +112,7 @@ a) Direção Regional de Políticas Marítimas;
 
 b) Direção Regional das Pescas;
 
-c) Inspeção Regional das Pescas;
+c) Inspeção Regional das Pescas e de Usos Marítimos;
 
 d) Fundo de Compensação Salarial dos Profissionais da Pesca dos Açores (FUNDOPESCA).
 
@@ -160,6 +162,10 @@ e) Fundo Regional do Emprego.
 
 12 - Para efeitos do disposto na alínea g) do n.º 1, o Centro Histórico e Documental da Autonomia Regional é dirigido por um diretor, equiparado, para todos os efeitos legais, a cargo de direção intermédia de 1.º grau, nos termos do Estatuto do Pessoal Dirigente dos Organismos da Administração Regional.
 
-13 - A Inspeção Administrativa, da Transparência e do Combate à Corrupção, prevista na subalínea iv) da alínea b) do n.º 3, a Inspeção Regional da Educação e a Inspeção Regional das Atividades Culturais, previstas nas alíneas c) e d) do n.º 4, respetivamente, a Inspeção Regional da Saúde, prevista na subalínea v) da alínea a) do n.º 5, a Inspeção Regional das Pescas, prevista na alínea c) do n.º 7, a Inspeção Regional do Ambiente prevista na alínea c) do n.º 8, a Inspeção Regional do Turismo, prevista na subalínea v) da alínea a) do n.º 9, a Inspeção Regional das Atividades Económicas e a Inspeção Regional do Trabalho, previstas nas alíneas c) e d) do n.º 10, respetivamente, são dirigidas por inspetores regionais, cargos equiparados, para todos os efeitos legais, a cargo de direção superior de 2.º grau, nos termos do Estatuto do Pessoal Dirigente dos Organismos da Administração Regional.
+13 - A Inspeção Administrativa Regional, da Transparência e do Combate à Corrupção prevista na subalínea iv) da alínea b) do n.º 3, a Inspeção Regional da Educação e a Inspeção Regional das Atividades Culturais, previstas nas alíneas c) e d) do n.º 4, respetivamente, a Inspeção Regional da Saúde, prevista na subalínea v) da alínea a) do n.º 5, a Inspeção Regional das Pescas, prevista na alínea c) do n.º 7, a Inspeção Regional do Ambiente prevista na alínea c) do n.º 8, a Inspeção Regional do Turismo, prevista na subalínea v) da alínea a) do n.º 9, a Inspeção Regional das Atividades Económicas e a Inspeção Regional do Trabalho, previstas nas alíneas c) e d) do n.º 10, respetivamente, são dirigidas por inspetores regionais, cargos equiparados, para todos os efeitos legais, a cargo de direção superior de 2.º grau, nos termos do Estatuto do Pessoal Dirigente dos Organismos da Administração Regional.
 
 14 - Os diretores regionais e demais cargos equiparados aos cargos de direção superior de 1.º ou 2.º grau ou de direção intermédia de 1.º grau referidos nos n.os 11 a 13 anteriores são nomeados nos termos do Estatuto do Pessoal Dirigente dos Organismos da Administração Regional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01
+
+> Retificado pelo/a [Declaração de Retificação n.º 3/2022/A - Diário da República n.º 123/2022, Série I de 2022-06-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2022-185325081), em vigor a partir de 2022-05-01

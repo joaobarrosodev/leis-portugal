@@ -28,16 +28,18 @@ l) Capital de risco;
 
 m) Promoção do investimento privado;
 
-n) Administração pública regional;
+n) Administração pública regional e assuntos eleitorais;
 
 o) Estatística;
 
 p) Inspeção administrativa, da transparência e do combate à corrupção;
 
-q) Modernização administrativa;
+q) Modernização administrativa e qualidade do serviço ao cidadão;
 
 r) Polícia Administrativa para a Região Autónoma dos Açores;
 
 s) Agência para a Modernização Administrativa e Qualidade do Serviço ao Cidadão, I. P. - RIAC.
 
 2 - O Secretário Regional das Finanças, Planeamento e Administração Pública exerce, ainda, competências em matéria de assuntos parlamentares.
+
+> Retificado pelo/a [Declaração de Retificação n.º 3/2022/A - Diário da República n.º 123/2022, Série I de 2022-06-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2022-185325081), em vigor a partir de 2022-05-01
