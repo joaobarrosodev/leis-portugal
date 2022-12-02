@@ -12,13 +12,15 @@
 
 [Artigo 2.º — Procedimentos pré-contratuais relativos à execução de projetos financiados ou cofinanciados por fundos europeus](artigo-0002.md)
 
+[Artigo 2.º-A — Regime especial de empreitadas de conceção-construção](artigo-0002-a.md)
+
 [Artigo 3.º — Procedimentos pré-contratuais em matéria de habitação e descentralização](artigo-0003.md)
 
 [Artigo 4.º — Procedimentos pré-contratuais em matéria de tecnologias de informação e conhecimento](artigo-0004.md)
 
 [Artigo 5.º — Procedimentos pré-contratuais no âmbito do setor da saúde e do apoio social](artigo-0005.md)
 
-[Artigo 6.º — Procedimentos pré-contratuais relativos à execução do Programa de Estabilização Económica e Social e do Plano de Recuperação e Resiliência](artigo-0006.md)
+[Artigo 6.º — Procedimentos pré-contratuais relativos à execução do Programa de Estabilização Económica e Social](artigo-0006.md)
 
 [Artigo 7.º — Procedimentos pré-contratuais no âmbito do Sistema de Gestão Integrada de Fogos Rurais](artigo-0007.md)
 
@@ -71,6 +73,8 @@
 [Artigo 27.º — Aplicação no tempo](artigo-0027.md)
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
+
+[Assinatura](assinatura.md)
 
 ## Anexo — (a que se refere o artigo 23.º)
 

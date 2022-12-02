@@ -1,3 +1,5 @@
 ###### Artigo 5.º — Procedimentos pré-contratuais no âmbito do setor da saúde e do apoio social
 
-O disposto no artigo 2.º aplica-se também, até 31 de dezembro de 2022, à celebração de contratos que tenham por objeto a locação ou aquisição de bens móveis, assim como empreitadas de obras públicas que se destinem à construção, renovação ou reabilitação de imóveis no âmbito do setor da saúde, das unidades de cuidados continuados e integrados, e do apoio social no âmbito das pessoas idosas, da deficiência, da infância e da juventude.
+O disposto no artigo 2.º aplica-se também, até 31 de dezembro de 2026, à celebração de contratos que tenham por objeto a locação ou aquisição de bens móveis, a aquisição de serviços ou a realização de obras públicas e se destinem à construção, renovação ou reabilitação de imóveis no âmbito do setor da saúde, das unidades de cuidados continuados e integrados, e do apoio social no âmbito das pessoas idosas, da deficiência, da infância e da juventude.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713), em vigor a partir de 2022-12-02

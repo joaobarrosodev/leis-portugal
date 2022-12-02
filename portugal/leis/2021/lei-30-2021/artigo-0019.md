@@ -16,4 +16,6 @@ b) Elaborar semestralmente relatórios de avaliação sobre a tramitação dos p
 
 6 - Sem prejuízo do disposto no número seguinte, o apoio administrativo, logístico e financeiro da comissão é assegurado pela Assembleia da República.
 
-7 - O IMPIC, I. P., deve assegurar a criação de uma secção específica no portal dos contratos públicos, dedicada aos procedimentos e contratos referidos no n.º 1.
+7 - O IMPIC, I. P., deve assegurar a criação de uma secção específica no portal dos contratos públicos, dedicada aos procedimentos e contratos referidos no n.º 1, os quais devem, sob pena de ineficácia, ser eletronicamente enviados ao IMPIC, I. P., para efeitos de publicação no referido portal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713), em vigor a partir de 2022-12-02
