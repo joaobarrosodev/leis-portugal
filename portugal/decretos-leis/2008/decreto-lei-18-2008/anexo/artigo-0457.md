@@ -10,4 +10,8 @@ c) A não remessa do contrato assinado eletronicamente, no prazo fixado pelo ór
 
 d) No caso de o adjudicatário ser um agrupamento, o facto de os seus membros não se associarem, antes da celebração do contrato, na modalidade jurídica prevista no programa do procedimento, em violação do disposto no n.º 4 do artigo 54.º
 
+e) O não suprimento de irregularidades das candidaturas ou propostas, no prazo fixado para o efeito, em violação do disposto no n.º 3 do artigo 72.º
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713), em vigor a partir de 2022-12-02
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

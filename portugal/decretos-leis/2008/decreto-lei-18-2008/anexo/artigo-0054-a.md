@@ -6,13 +6,15 @@ a) Entidades cujo objeto principal seja a integração social e profissional de 
 
 b) Micro, pequenas ou médias empresas devidamente certificadas nos termos da lei, em procedimentos para a formação de:
 
-i) Contratos de locação ou aquisição de bens móveis ou de aquisição de serviços de valor inferior aos limiares referidos nas alíneas b) ou c) do n.º 3 ou b) do n.º 4 do artigo 474.º, consoante o caso;
+i) Contratos de locação ou aquisição de bens móveis ou de aquisição de serviços de valor inferior aos limiares referidos nas alíneas b) ou c) do n.º 3 do artigo 474.º, consoante o caso;
 
 ii) Contratos de empreitada de obras públicas ou de concessão de serviços públicos e de obras públicas de valor inferior a (euro) 500 000;
 
-c) Entidades com sede e atividade efetiva no território da entidade intermunicipal em que se localize a entidade adjudicante, em procedimentos promovidos por entidades intermunicipais, associações de autarquias locais, autarquias locais ou empresas locais para a formação de contratos de locação ou aquisição de bens móveis ou aquisição de serviços de uso corrente de valor inferior aos limiares referidos nas alíneas c) do n.º 3 ou b) do n.º 4 do artigo 474.º, consoante o caso.
+c) Entidades com sede e atividade efetiva no território da entidade intermunicipal em que se localize a entidade adjudicante, em procedimentos promovidos por entidades intermunicipais, associações de autarquias locais, autarquias locais ou empresas locais para a formação de contratos de locação ou aquisição de bens ou móveis ou aquisição de serviços de uso corrente, de valor inferior ao limiar referido na alínea c) do n.º 3 do artigo 474.º, e desde que os mesmos não revelem interesse transfronteiriço certo.
 
 2 - Quando a participação no procedimento se encontrar reservada nos termos do número anterior, o anúncio deve fazer referência ao presente artigo.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713), em vigor a partir de 2022-12-02
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 

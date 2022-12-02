@@ -4,7 +4,7 @@
 
 2 - São excluídas as propostas cuja análise revele:
 
-a) Que não apresentam algum dos atributos ou algum dos termos ou condições, nos termos, respetivamente, do disposto nas alíneas b) e c) do n.º 1 do artigo 57.º;
+a) Que desrespeitam manifestamente o objeto do contrato a celebrar, ou que não apresentam algum dos atributos ou algum dos termos ou condições, nos termos, respetivamente, do disposto nas alíneas b) e c) do n.º 1 do artigo 57.º;
 
 b) Que apresentam algum dos atributos que violem os parâmetros base fixados no caderno de encargos ou que apresentem quaisquer termos ou condições que violem aspetos da execução do contrato a celebrar por aquele não submetidos à concorrência, sem prejuízo do disposto nos n.os 10 a 12 do artigo 49.º;
 
@@ -31,6 +31,8 @@ a) Essa possibilidade se encontre prevista no programa do procedimento e a modal
 b) O preço da proposta a adjudicar respeite os limites previstos no n.º 4 do artigo 47.º;
 
 c) A decisão de autorização da despesa já habilite ou seja revista no sentido de habilitar a adjudicação por esse preço.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713), em vigor a partir de 2022-12-02
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 

@@ -10,7 +10,7 @@ b) Organização, qualificações e experiência do pessoal encarregado da execu
 
 c) Serviço e assistência técnica pós-venda e condições de entrega, designadamente a data de entrega, o processo de entrega, o prazo de entrega ou de execução e o tempo de prestação de assistência;
 
-d) Sustentabilidade ambiental ou social do modo de execução do contrato, designadamente no que respeita ao tempo de transporte e de disponibilização do produto ou serviço, em especial no caso de produtos perecíveis, à denominação de origem ou indicação geográfica, no caso de produtos certificados, à eficiência energética, em especial no fornecimento de energia, e à utilização de produtos de origem local ou regional, de produção biológica, bem como de produtos provenientes de detentores do Estatuto de Agricultura Familiar;
+d) Sustentabilidade ambiental ou social do modo de execução do contrato, designadamente no que respeita ao tempo de transporte e de disponibilização do produto ou serviço, em especial no caso de produtos perecíveis, à denominação de origem ou indicação geográfica, no caso de produtos certificados, à eficiência energética, em especial no fornecimento de energia, e à utilização de produtos provenientes de produção em modo biológico.
 
 e) Circularidade, designadamente a utilização de produtos e serviços circulares, a opção por circuitos curtos de distribuição, a eficiência no uso de materiais e a redução de impactos ambientais;
 
@@ -47,6 +47,8 @@ e) Custos imputados a externalidades ambientais ligadas ao bem, serviço ou obra
 9 - A metodologia referida no número anterior, quando for aplicada para o cálculo dos custos referidos na alínea e) do n.º 7, deve basear-se também em regras objetivamente verificáveis e não discriminatórias, permitindo que os dados a fornecer pelos concorrentes sejam por estes obtidos mediante esforço razoável.
 
 10 - Caso seja obrigatória, por força do Direito da União Europeia, a utilização de uma metodologia comum para o cálculo dos custos do ciclo de vida, a mesma deve ser aplicada.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713), em vigor a partir de 2022-10-02
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 

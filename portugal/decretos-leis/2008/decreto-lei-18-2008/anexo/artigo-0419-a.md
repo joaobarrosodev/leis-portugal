@@ -1,0 +1,11 @@
+###### Artigo 419.º-A — Trabalhadores afetos à concessão
+
+1 - Os trabalhadores afetos a concessões cujo prazo seja superior a um ano prestam a sua atividade em regime de contrato de trabalho sem termo.
+
+2 - Os trabalhadores afetos a concessões cujo prazo seja igual ou inferior a um ano podem prestar a sua atividade em regime de contrato de trabalho a termo, desde que por período de tempo não inferior ao prazo da concessão.
+
+3 - O disposto no n.º 1 não se aplica aos trabalhadores com contrato a termo de substituição celebrado nas situações previstas nas alíneas a) a d) do n.º 2 do artigo 140.º do Código do Trabalho.
+
+4 - O disposto nos n.os 1 e 2 não se aplica a trabalhadores que executem tarefas ocasionais ou serviços específicos e não duradouros no âmbito da execução da concessão.
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713), em vigor a partir de 2022-12-02

@@ -6,9 +6,9 @@
 
 3 - Nos contratos em que não haja obrigações de correcção de defeitos pelo co-contratante, designadamente obrigações de garantia, o contraente público deve promover a liberação integral da caução destinada a garantir o exacto e pontual cumprimento das obrigações contratuais no prazo de 30 dias após o cumprimento de todas as obrigações do co-contratante.
 
-4 - Nos contratos em que haja obrigações de correcção de defeitos pelo co-contratante, designadamente obrigações de garantia, sujeitas a um prazo igual ou inferior a dois anos, o contraente público deve promover a liberação integral da caução destinada a garantir o exacto e pontual cumprimento das obrigações contratuais no prazo de 30 dias após o termo do respectivo prazo.
+4 - Nos contratos em que haja obrigações de correção de defeitos pelo cocontratante, designadamente obrigações de garantia, sujeitas a um prazo igual ou inferior a três anos, o contraente público deve promover a liberação integral da caução destinada a garantir o exato e pontual cumprimento das obrigações contratuais no prazo de 30 dias após o termo do respetivo prazo.
 
-5 - Nos contratos referidos no número anterior em que o prazo aí referido das obrigações de correção de defeitos seja superior a dois anos, o contraente público promove a liberação da caução destinada a garantir o exato e pontual cumprimento das obrigações contratuais, nos seguintes termos:
+5 - Nos contratos referidos no número anterior em que o prazo aí referido das obrigações de correção de defeitos seja superior a três anos, o contraente público promove a liberação da caução destinada a garantir o exato e pontual cumprimento das obrigações contratuais, nos seguintes termos:
 
 a) No final do primeiro ano, 30 % do valor da caução;
 
@@ -29,6 +29,8 @@ e) No final do quinto ano, os 10 % restantes.
 9 - Decorrido o prazo previsto nos números anteriores para a liberação da caução sem que esta tenha ocorrido, o co-contratante pode notificar o contraente público para que este cumpra a obrigação de liberação da caução, ficando autorizado a promovê-la, a título parcial ou integral, se, 15 dias após a notificação, o contraente público não tiver dado cumprimento à referida obrigação.
 
 10 - A mora na liberação, total ou parcial, da caução confere ao co-contratante o direito de indemnização, designadamente pelos custos adicionais por este incorridos com a manutenção da caução prestada por período superior ao que seria devido.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713), em vigor a partir de 2022-12-02
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 

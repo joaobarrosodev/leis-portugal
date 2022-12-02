@@ -8,7 +8,7 @@ a) 10 anos, no caso de defeitos relativos a elementos construtivos estruturais;
 
 b) 5 anos, no caso de defeitos relativos a elementos construtivos não estruturais ou a instalações técnicas;
 
-c) 2 anos, no caso de defeitos relativos a equipamentos afectos à obra, mas dela autonomizáveis.
+c) 3 anos, no caso de defeitos relativos a equipamentos afetos à obra, mas dela autonomizáveis.
 
 3 - O contrato pode estipular prazos de garantia diferentes dos previstos no número anterior, mas tais prazos apenas podem ser superiores àqueles quando, tratando-se de aspecto da execução do contrato submetido à concorrência pelo caderno de encargos, o empreiteiro o tenha proposto.
 
@@ -19,3 +19,5 @@ c) 2 anos, no caso de defeitos relativos a equipamentos afectos à obra, mas del
 6 - Se os defeitos identificados não forem susceptíveis de correcção, o dono da obra pode, sem custos adicionais, exigir ao empreiteiro que repita a execução da obra com defeito ou que substitua os equipamentos defeituosos, salvo se tal se revelar impossível ou constituir abuso de direito, nos termos gerais.
 
 7 - Sem prejuízo da opção pelo exercício do direito de resolução do contrato, não sendo corrigidos os defeitos nem cumprido o disposto no número anterior, ainda que se verifiquem os casos previstos na sua parte final, o dono da obra pode exigir a redução do preço e tem direito de ser indemnizado nos termos gerais.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713), em vigor a partir de 2022-12-02

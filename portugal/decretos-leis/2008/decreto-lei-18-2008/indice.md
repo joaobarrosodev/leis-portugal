@@ -220,6 +220,8 @@
 
 [Artigo 57.º — Documentos da proposta](anexo/artigo-0057.md)
 
+[Artigo 57.º-A — Documento demonstrativo da estrutura de custos do trabalho](anexo/artigo-0057-a.md)
+
 [Artigo 58.º — Idioma dos documentos da proposta](anexo/artigo-0058.md)
 
 [Artigo 59.º — Propostas variantes](anexo/artigo-0059.md)
@@ -1203,6 +1205,8 @@
 [Artigo 418.º — Indicadores de acompanhamento e avaliação do desempenho do concessionário](anexo/artigo-0418.md)
 
 [Artigo 419.º — Bens afectos à concessão](anexo/artigo-0419.md)
+
+[Artigo 419.º-A — Trabalhadores afetos à concessão](anexo/artigo-0419-a.md)
 
 [Artigo 420.º — Direitos do concedente](anexo/artigo-0420.md)
 

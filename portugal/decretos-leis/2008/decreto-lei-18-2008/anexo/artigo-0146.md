@@ -10,7 +10,7 @@ b) Que sejam apresentadas por concorrentes em violação do disposto no n.º 2 d
 
 c) Que sejam apresentadas por concorrentes relativamente aos quais ou, no caso de agrupamentos concorrentes, relativamente a qualquer dos seus membros, a entidade adjudicante tenha conhecimento que se verifica alguma das situações previstas no artigo 55.º;
 
-d) Que não sejam constituídas por todos os documentos exigidos nos termos do disposto nos n.os 1 e 2 do artigo 57.º;
+d) Que não sejam constituídas por todos os documentos exigidos nos termos do disposto nos n.os 1 e 2 do artigo 57.º e no n.º 1 do artigo 57.º-A;
 
 e) Que não cumpram o disposto nos n.os 4 e 5 do artigo 57.º ou nos n.os 1 e 2 do artigo 58.º;
 
@@ -37,6 +37,8 @@ o) Cuja análise revele alguma das situações previstas no n.º 2 do artigo 70.
 4 - Do relatório preliminar deve ainda constar referência aos esclarecimentos prestados pelos concorrentes nos termos do disposto no artigo 72.º
 
 5 - Quando, nos termos do disposto na secção seguinte, seja adoptada uma fase de negociação aberta a todos os concorrentes cujas propostas não sejam excluídas, o júri não deve aplicar o critério de adjudicação nem propor a ordenação das propostas no relatório preliminar para efeitos do disposto no n.º 1.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713), em vigor a partir de 2022-12-02
 
 > Retificado pelo/a [Declaração de Retificação n.º 42/2017 - Diário da República n.º 231/2017, Série I de 2017-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/42-2017-114288878), em vigor a partir de 2018-01-01
 

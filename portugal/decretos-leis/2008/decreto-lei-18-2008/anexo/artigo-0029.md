@@ -12,11 +12,17 @@ d) Não for objetivamente possível definir com precisão as especificações t�
 
 e) (Revogada.)
 
+f) Em anterior concurso público ou concurso limitado por prévia qualificação, todas as propostas tenham sido excluídas com fundamento na segunda parte da alínea a) ou nas alíneas b) a g) do n.º 2 do artigo 70.º ou nas alíneas a) a n) do n.º 2 do artigo 146.º
+
 2 - (Revogado.)
 
 3 - (Revogado.)
 
 4 - (Revogado.)
+
+5 - Na hipótese prevista na alínea f) do n.º 1, a entidade adjudicante pode não publicar os anúncios a que se referem os artigos 197.º e 208.º se convidar a apresentar candidaturas todos e exclusivamente os concorrentes do anterior concurso cujas propostas tenham sido excluídas apenas com fundamento na segunda parte da alínea a) ou nas alíneas b) a g) do n.º 2 do artigo 70.º
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713), em vigor a partir de 2022-12-02
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 
