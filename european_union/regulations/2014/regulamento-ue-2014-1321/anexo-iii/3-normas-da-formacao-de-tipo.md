@@ -20,12 +20,12 @@ c) Duração:
 | B1.2 | 100 |
 | B2 | 100 |
 | C | 25 |
-| *Aviões com massa máxima à descolagem igual ou inferior a 5 700 kg* [(^1^)](http://publications.europa.eu/resource/cellar/fde11a88-e27d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0012) |  |
+| *Aviões com massa máxima à descolagem igual ou inferior a 5 700 kg* [(^1^)](http://publications.europa.eu/resource/cellar/70594972-7b90-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0015) |  |
 | B1.1 | 80 |
 | B1.2 | 60 |
 | B2 | 60 |
 | C | 15 |
-| *Helicópteros* [(^2^)](http://publications.europa.eu/resource/cellar/fde11a88-e27d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0013) |  |
+| *Helicópteros* [(^2^)](http://publications.europa.eu/resource/cellar/70594972-7b90-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0016) |  |
 | B1.3 | 120 |
 | B1.4 | 100 |
 | B2 | 100 |

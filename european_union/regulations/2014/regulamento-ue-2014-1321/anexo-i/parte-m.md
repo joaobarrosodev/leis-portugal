@@ -116,7 +116,9 @@
 |  | Apêndice I — Contrato de gestão da aeronavegabilidade permanente |
 |  | Apêndice II — Certificado Autorizado de Aptidão para Serviço — Formulário 1 da AESA |
 |  | Apêndice III — Certificado de Avaliação da Aeronavegabilidade — Formulário 15 da AESA |
-|  | Apêndice IV — Sistema de classes e de categorias a utilizar para a certificação de entidades de manutenção a que se refere o anexo I (parte M), subparte F, e o anexo II (parte 145) |
+| [▼M12](http://publications.europa.eu/resource/celex/32021R1963) |  |
+|  | Apêndice IV — Sistema de classes e de categorias utilizado para a certificação de entidades de manutenção a que se refere o anexo I (parte M), subparte F |
+| [▼C2](http://publications.europa.eu/resource/celex/32019R1383R%2801%29) |  |
 |  | Apêndice V — Certificado da entidade de manutenção referido no anexo I (parte M), subparte F — Formulário 3-MF da AESA |
 |  | Apêndice VI — Certificado da entidade de gestão da aeronavegabilidade permanente referido na subparte G do anexo I (parte M) — Formulário 14-MG da AESA |
 |  | Apêndice VII — Trabalhos de Manutenção Complexos |

@@ -11,3 +11,5 @@
 5. Consideram-se conformes com o presente regulamento os relatórios de conversão e os relatórios de créditos de exame que satisfaçam os requisitos aplicáveis antes do início da aplicação do Regulamento (UE) n.º 1149/2011.
 
 6. Enquanto os requisitos específicos aplicáveis ao pessoal de certificação de componentes não forem aditados ao presente regulamento, continuam a aplicar-se os requisitos estabelecidos na legislação nacional em vigor no Estado-Membro em causa, exceto os respeitantes às entidades de manutenção situadas fora da União, cujos requisitos devem ser aprovados pela Agência.
+
+7. As autorizações limitadas de pessoal de certificação emitidas aos titulares de licenças de técnico de voo nos termos do ponto 145.A.30, alínea j), pontos 3 ou 4, do anexo II (parte 145), até 2 de dezembro de 2022 permanecerão válidas até caducarem ou serem revogadas pela entidade de manutenção.

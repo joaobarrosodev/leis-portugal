@@ -10,7 +10,7 @@ b) O exame escrito deve consistir em perguntas de desenvolvimento ou perguntas d
 
 c) O exame prático deve consistir na avaliação da competência do examinando na execução de uma tarefa;
 
-d) Os exames devem basear-se numa amostra dos capítulos ([^11^](http://publications.europa.eu/resource/cellar/fde11a88-e27d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0015)) retirados do programa de formação/exame de tipo especificado no ponto 3, do nível indicado;
+d) Os exames devem basear-se numa amostra dos capítulos ([^12^](http://publications.europa.eu/resource/cellar/70594972-7b90-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0018)) retirados do programa de formação/exame de tipo especificado no ponto 3, do nível indicado;
 
 e) As opções incorretas devem parecer igualmente plausíveis a qualquer leigo na matéria. Todas as opções de resposta devem estar claramente relacionadas com a pergunta, e o vocabulário usado, a construção gramatical e a extensão devem ser semelhantes;
 

@@ -1,8 +1,8 @@
-### Sistema de classes e de categorias a utilizar para a certificação das entidades de manutenção a que se refere o anexo I (parte M), subparte F, e O anexo II (parte 145)
+### Sistema de classes e de categorias a utilizar para os termos de certificação das entidades de manutenção a que se refere o anexo I (parte M), subparte F
 
-1. Salvo especificação em contrário no ponto 12 para as entidades de menores dimensões, o quadro referido no ponto 13 prevê o sistema normalizado para a certificação da entidade de manutenção nos termos do anexo I (parte M), subparte F, e do anexo II (parte 145).A certificação pode variar entre uma única classe e categoria com limitações e todas as classes e categorias com limitações.
+1. Salvo especificação em contrário para as entidades de menores dimensões, referidas no ponto 11, o quadro referido no ponto 12 prevê o sistema normalizado para a certificação da entidade de manutenção nos termos do anexo I (parte M), subparte F. Qualquer entidade deverá ser titular de uma certificação que pode variar entre uma única classe e categoria limitadas e todas as classes e categorias limitadas.
 
-2. Além do quadro referido no ponto 13, a entidade de manutenção certificada deve indicar o *âmbito dos trabalhos* no seu manual. Ver também o ponto 11.
+2. Além do quadro referido no ponto 12, a entidade de manutenção certificada deve indicar o âmbito dos trabalhos no seu manual.
 
 3. Dentro da(s) classe(s)e categoria(s) de certificação atribuídas pela autoridade competente, o âmbito dos trabalhos especificados no manual da entidade de manutenção define os limites exatos da certificação. Por conseguinte, é essencial que a(s) classe(s) e a(s) categoria(s) de certificação sejam compatíveis com o âmbito de atuação das entidades.
 
@@ -14,15 +14,13 @@
 
 7. A atribuição de uma *categoria da classe D* é distinta e não necessariamente associada a uma aeronave, motor ou outro componente específico. O ensaio não destrutivo da categoria D1 apenas é necessário para as entidades de manutenção certificadas que realizam ensaios não destrutivos como tarefa especial para outra entidade. Uma entidade de manutenção certificada para uma categoria da classe A ou B ou C pode realizar ensaios não destrutivos dos produtos cuja manutenção efetua, segundo os procedimentos para ensaios não destrutivos constantes do seu manual, sem necessitar da atribuição da classe D1.
 
-8. No caso das entidades de manutenção certificadas em conformidade com o anexo II (parte 145), as atribuições de *categorias da classe A* subdividem-se em manutenção de «base» ou de «linha». Essas entidades podem ser certificadas para efetuar manutenção de «base» ou de «linha», ou ambas. Note-se que uma instalação de manutenção de «linha» situada na instalação principal de manutenção de «base» necessita de uma certificação para a manutenção de «linha».
+8. A secção *Limitações* visa proporcionar às autoridades competentes a flexibilidade para adaptar a certificação a uma entidade específica. As categorias só devem ser mencionadas na certificação quando devidamente limitadas. O quadro referido no ponto 12 especifica os tipos de limitações possíveis. Embora a manutenção conste em último lugar para cada categoria de classe, aceita-se que seja evidenciada a operação de manutenção em vez da aeronave, do tipo de motor ou do fabricante, se tal estiver mais adaptado à entidade (um exemplo poderia ser a instalação e a manutenção de sistemas aviónicos). Tal menção na secção «Limitações» indica que a entidade de manutenção está certificada para executar manutenção até este tipo de aeronave/operação, inclusive.
 
-9. A secção «Limitações» visa proporcionar às autoridades competentes a flexibilidade para adaptar a certificação a uma entidade específica. As categorias só devem ser mencionadas na certificação quando devidamente limitadas. O quadro referido no ponto 13 especifica os tipos de limitações possíveis. Embora a manutenção conste em último lugar para cada categoria de classe, aceita-se que seja evidenciada a operação de manutenção em vez da aeronave, do tipo de motor ou do fabricante, se tal estiver mais adaptado à entidade (um exemplo poderia ser a instalação e a manutenção de sistemas aviónicos). Tal menção na secção «Limitações» indica que a entidade de manutenção está certificada para executar manutenção até este tipo de aeronave/operação, inclusive.
+9. Quando na secção «Limitações» das categorias de classes A e B se faz referência a *séries, tipos e e grupos*«Série» significa a série de um tipo específico, como, por exemplo, a série Cessna 150, Cessna 172, Beech 55 ou a série continental O-200 continental, etc.; «Tipo» significa um tipo ou modelo específicos, como, por exemplo, o tipo Cessna 172RG; Podem ser indicadas quaisquer referências de série ou tipo; «Grupo» significa, por exemplo, uma aeronave Cessna com motor de êmbolo único ou motores Lycoming, não sobrealimentados de êmbolos, etc.
 
-10. Quando, na secção «Limitações» das categorias de classes A e B, se faz referência a *séries, tipos e grupos*, «Série» significa a série de um tipo específico, como, por exemplo, a série Airbus 300 ou 310 ou 319 ou a série Boeing 737-300 ou RB 211-524 ou a série Cessna 150 ou Cessna 172 ou a série Beech 55 ou a série continental O-200, etc. «Tipo» significa um tipo ou modelo específicos, como, por exemplo, o tipo Airbus 310-240 ou o tipo RB 211-524 B4 ou o tipo Cessna 172RG. Podem ser indicadas quaisquer referências de série ou tipo. «Grupo» significa, por exemplo, uma aeronave Cessna com motor de êmbolo único ou motores Lycoming, não sobrealimentados de êmbolos, etc.
+10. Caso seja utilizada uma *longa lista de competências* suscetível de ser regularmente alterada, tais alterações devem obedecer ao procedimento de certificação indireta a que se referem os pontos M.A.604, alínea c) e M.B.606, alínea c).
 
-11. Caso seja utilizada uma *longa lista de competências*, suscetível de ser regularmente alterada, tais alterações devem obedecer ao procedimento de certificação indireta a que se referem os pontos M.A.604, alínea c) e M.B.606, alínea c) ou 145.A.70, alínea c), e 145.B.40, conforme aplicável.
-
-12. Uma *entidade de manutenção que recorra a apenas uma pessoa* para planear e realizar a manutenção apenas pode ser titular de uma certificação de âmbito limitado. Os limites máximos admissíveis são os seguintes:
+11. Uma entidade de manutenção que recorra a apenas uma pessoa para planear e realizar a manutenção apenas pode ser titular de uma certificação de âmbito limitado. Os limites máximos admissíveis são os seguintes:
 
 | CLASSE | CATEGORIA | LIMITAÇÃO |
 | --- | --- | --- |
@@ -33,19 +31,13 @@
 | CLASSE DE COMPONENTES, QUE NÃO MOTORES COMPLETOS OU APU | C1 A C22 | CONSOANTE A LISTA DE COMPETÊNCIAS |
 | CLASSE DE SERVIÇOS ESPECIALIZADOS | D1 END | MÉTODO(S) DE END A ESPECIFICAR |
 
-13. Quadro
+12. Quadro
 
 | CLASSE | CATEGORIA | LIMITAÇÃO | BASE | LINHA |
 | --- | --- | --- | --- | --- |
-| [▼M1](http://publications.europa.eu/resource/celex/32015R1088) |  |  |  |  |
-| AERONAVE | A1 Aeronaves de mais de 5 700 kg | [Categoria reservada às entidades de manutenção certificadas em conformidade com o anexo II (parte 145)] [Indicar o fabricante ou o grupo ou a série ou o tipo de aeronave e/ou os trabalhos de manutenção] Exemplo: Série Airbus A320 | [SIM/NÃO] [(^*1^)](http://publications.europa.eu/resource/cellar/fde11a88-e27d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0011) | [SIM/NÃO] [(^*1^)](http://publications.europa.eu/resource/cellar/fde11a88-e27d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0011) |
-| [▼M8](http://publications.europa.eu/resource/celex/32020R0270) |  |  |  |  |
-| Aeronaves A2 de 5 700 kg ou menos | [Indicar o fabricante ou o grupo ou a série ou o tipo de aeronave e/ou os trabalhos de manutenção] *Exemplo: Série DHC-6 Twin Otter* Indicar se a emissão de certificados de avaliação da aeronavegabilidade é ou não autorizada. | [SIM/NÃO] [(^*1^)](http://publications.europa.eu/resource/cellar/fde11a88-e27d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0011) | [SIM/NÃO] [(^*1^)](http://publications.europa.eu/resource/cellar/fde11a88-e27d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0011) |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32015R1088) |  |  |  |  |
-| A3 Helicópteros | [Indicar o fabricante ou o grupo ou a série ou o tipo de helicóptero e/ou o(s) trabalho(s) de manutenção] Exemplo: Robinson R44 | [SIM/NÃO] [(^*1^)](http://publications.europa.eu/resource/cellar/fde11a88-e27d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0011) | [SIM/NÃO] [(^*1^)](http://publications.europa.eu/resource/cellar/fde11a88-e27d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0011) |  |
-| [▼M8](http://publications.europa.eu/resource/celex/32020R0270) |  |  |  |  |
-| Aeronave A4 diferente de A1, A2 e A3 | [Indicar a categoria (planador, balão, dirigível, etc.), o fabricante ou o grupo ou a série ou o tipo de aeronave e/ou o(s) trabalho(s) de manutenção] Indicar se a emissão de certificados de avaliação da aeronavegabilidade é ou não autorizada. | [SIM/NÃO] [(^*1^)](http://publications.europa.eu/resource/cellar/fde11a88-e27d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0011) | [SIM/NÃO] [(^*1^)](http://publications.europa.eu/resource/cellar/fde11a88-e27d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0011) |  |
-| [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |  |  |  |
+| AERONAVE | Aeronaves A2 de 5 700 kg ou menos | [Indicar o fabricante ou o grupo ou a série ou o tipo de aeronave e/ou os trabalhos de manutenção] *Exemplo: Série DHC-6 Twin Otter* Indicar se a emissão de certificados de avaliação da aeronavegabilidade é ou não autorizada. | [SIM/NÃO] [(^1^)](http://publications.europa.eu/resource/cellar/70594972-7b90-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0012) | [SIM/NÃO] [(^1^)](http://publications.europa.eu/resource/cellar/70594972-7b90-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0012) |
+| A3 Helicópteros | [Indicar o fabricante ou o grupo ou a série ou o tipo de helicóptero e/ou o(s) trabalho(s) de manutenção] *Exemplo: Robinson R44* | [SIM/NÃO] [(^1^)](http://publications.europa.eu/resource/cellar/70594972-7b90-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0012) | [SIM/NÃO] [(^1^)](http://publications.europa.eu/resource/cellar/70594972-7b90-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0012) |  |
+| Aeronave A4 diferente de A1, A2 e A3 | [Indicar a categoria (planador, balão, dirigível, etc.), o fabricante ou o grupo ou a série ou o tipo de aeronave e/ou o(s) trabalho(s) de manutenção] Indicar se a emissão de certificados de avaliação da aeronavegabilidade é ou não autorizada | [SIM/NÃO] [(^1^)](http://publications.europa.eu/resource/cellar/70594972-7b90-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0012) | [SIM/NÃO] [(^1^)](http://publications.europa.eu/resource/cellar/70594972-7b90-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0012) |  |
 | MOTORES | B1 Turbina | [Indicar a série ou o tipo do motor e/ou os trabalhos de manutenção] *Exemplo: Série PT6A* |  |  |
 | B2 Êmbolo | [Indicar o fabricante ou o grupo ou a série ou o tipo do motor e/ou os trabalhos de manutenção] |  |  |  |
 | B3 APU | [Indicar o fabricante ou a série ou o tipo do motor e/ou os trabalhos de manutenção] |  |  |  |
@@ -69,7 +61,7 @@
 | C18 Proteção contra gelo/chuva/incêndio |  |  |  |  |
 | C19 Janelas |  |  |  |  |
 | C20 Elementos estruturais |  |  |  |  |
-|  | C21 Água de lastro |  |  |  |
-|  | C22 Aumento da propulsão |  |  |  |
+| C21 Água de lastro |  |  |  |  |
+| C22 Aumento da propulsão |  |  |  |  |
 | SERVIÇOS ESPECIALIZADOS | D1 Ensaios não destrutivos | [Indicar método(s) de END] |  |  |
-| (^*1^) Riscar o que não interessa. [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |  |  |  |
+| (^1^) Riscar o que não interessa |  |  |  |  |
