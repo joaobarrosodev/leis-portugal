@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Procedimentos de formação de contratos de locação ou aquisição de bens móveis e serviços necessários ao desenvolvimento de atividades de investigação e desenvolvimento
 
-1 - No desenvolvimento de atividades de I&D pelas Instituições de I&D, a parte II do Código dos Contratos Públicos (CCP), aprovado pelo Decreto-Lei n.º 18/2008, de 29 de janeiro, na sua redação atual, não é aplicável à formação dos contratos de locação ou aquisição de bens móveis ou de serviços cujo valor seja inferior aos montantes limiares relevantes para os efeitos da Diretiva n.º 2014/24/UE, do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos.
+1 - No âmbito do desenvolvimento de atividades de I&D, a parte ii do Código dos Contratos Públicos, aprovado em anexo ao Decreto-Lei n.º 18/2008, de 29 de janeiro, na sua redação atual (CCP), não é aplicável à formação de contratos de locação, de aquisição de bens móveis ou de serviços cujo valor seja inferior aos limiares referidos no n.º 3 do artigo 474.º do CCP, independentemente de a entidade adjudicante ser uma instituição de I&D ou uma entidade financiadora para efeitos do disposto no presente decreto-lei.
 
 2 - Quando o procedimento pré-contratual não estiver excluído da aplicação da parte II do CCP, nos termos do número anterior, aplicam-se as seguintes regras:
 
@@ -11,3 +11,5 @@ b) A declaração prevista na alínea a) do n.º 1 do artigo 81.º do CCP, desde
 c) Quando, no país de origem do adjudicatário, os documentos previstos na alínea b) do n.º 1 do artigo 81.º do CCP puderem ser apresentados através de declaração sob compromisso de honra, a mesma pode ser redigida no idioma previsto para a apresentação da proposta, não carecendo de tradução devidamente legalizada nem de ser prestada perante notário, autoridade judiciária ou administrativa ou qualquer outra competente;
 
 d) Os demais documentos de habilitação exigidos, designadamente a declaração sob compromisso de honra de que o adjudicatário pode executar a prestação objeto do contrato a celebrar no Estado de que é nacional de acordo com as regras nele aplicáveis, podem ser redigidos no idioma previsto para a apresentação da proposta, não carecendo de tradução devidamente legalizada nem de ser prestados perante notário, autoridade judiciária ou administrativa ou qualquer outra.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713), em vigor a partir de 2022-12-02

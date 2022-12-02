@@ -15,3 +15,5 @@
 [Artigo 6.º — Execução do financiamento público da ciência, tecnologia e inovação](artigo-0006.md)
 
 [Artigo 7.º — Grupo de acompanhamento](artigo-0007.md)
+
+[Assinatura](assinatura.md)
