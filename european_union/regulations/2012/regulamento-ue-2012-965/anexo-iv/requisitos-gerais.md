@@ -302,7 +302,7 @@ d) O operador deve conservar e manter atualizada a documentação de que consta 
 
 e) Mediante decisão da autoridade competente, o operador deve disponibilizar todos os registos do equipamento de registo de voo que tenham sido conservados;
 
-f) Sem prejuízo do disposto no Regulamento (UE) n.º 996/2010 e no Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0077)):
+f) Sem prejuízo do disposto no Regulamento (UE) n.º 996/2010 e no Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/22d585bc-7af8-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0077)):
 
 1) Os registos sonoros de um equipamento de registo de voo não devem ser divulgados nem utilizados, exceto para garantir o bom funcionamento do equipamento, salvo se preenchidas todas as seguintes condições:
 
@@ -374,11 +374,11 @@ b) Os voos devem ser objeto de seguimento pelo operador, desde o momento da desc
 
 2) O operador tenha fornecido aos prestadores de serviços de navegação aérea competentes as informações de contacto necessárias.
 
-Os aviões enumerados abaixo devem estar equipados com meios automáticos e eficazes que lhes permitam determinar com precisão, após um acidente em que tenham ficado gravemente danificados, a localização do ponto de fim do voo:
+A partir de 1 de janeiro de 2025, os aviões enumerados abaixo devem estar equipados com meios automáticos e eficazes que permitam determinar com precisão, após um acidente em que tenham ficado gravemente danificados, a localização do ponto de fim do voo:
 
-1) Todos os aviões com uma MCTOM superior a 27 000 kg, com uma MOPSC superior a 19 lugares de passageiros e cujo primeiro CofA individual tenha sido emitido em ou após 1 de janeiro de 2023;
+a) todos os aviões com uma MCTOM superior a 27 000 kg, com uma MOPSC superior a 19 lugares de passageiros e cujo primeiro CofA individual tenha sido emitido em ou após 1 de janeiro de 2024; e
 
-2) Todos os aviões com uma MCTOM superior a 45 500 kg e cujo primeiro CofA individual tenha sido emitido em ou após 1 de janeiro de 2023.
+b) todos os aviões com uma MCTOM superior a 45 500 kg e cujo primeiro CofA individual tenha sido emitido em ou após 1 de janeiro de 2024.
 
 a) O operador deve permitir, facilitar e garantir o acesso a um programa de apoio proativo e não punitivo que apoie e ajude os tripulantes de voo a reconhecerem, enfrentarem e superarem quaisquer problemas que possam comprometer a sua capacidade para exercer com segurança os privilégios conferidos pela sua licença. O acesso a este programa deve ser disponibilizado a todos os tripulantes de voo;
 

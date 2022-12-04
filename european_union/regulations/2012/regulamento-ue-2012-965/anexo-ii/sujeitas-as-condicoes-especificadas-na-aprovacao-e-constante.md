@@ -1,11 +1,11 @@
 #### (sujeitas às condições especificadas na aprovação e constantes do manual de operações ou do manual de operações do piloto)
 
-| Autoridade emissora [(^1^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0038): |  |  |
+| Autoridade emissora [(^1^)](http://publications.europa.eu/resource/cellar/22d585bc-7af8-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0038): |  |  |
 | --- | --- | --- |
-| Lista de aprovações específicas # [(^2^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0039): Nome do operador: Data [(^3^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0040): Assinatura: |  |  |
-| Modelo e matrícula da aeronave [(^4^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0041): |  |  |
-| Tipos de operações especializadas (SPO), quando aplicável: □ [(^5^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0042)… |  |  |
-| Aprovações específicas [(^6^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0043): | Especificação [(^7^)](http://publications.europa.eu/resource/cellar/04624cd5-650b-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#E0044) | Observações |
+| Lista de aprovações específicas # [(^2^)](http://publications.europa.eu/resource/cellar/22d585bc-7af8-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0039): Nome do operador: Data [(^3^)](http://publications.europa.eu/resource/cellar/22d585bc-7af8-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0040): Assinatura: |  |  |
+| Modelo e matrícula da aeronave [(^4^)](http://publications.europa.eu/resource/cellar/22d585bc-7af8-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0041): |  |  |
+| Tipos de operações especializadas (SPO), quando aplicável: □ [(^5^)](http://publications.europa.eu/resource/cellar/22d585bc-7af8-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0042)… |  |  |
+| Aprovações específicas [(^6^)](http://publications.europa.eu/resource/cellar/22d585bc-7af8-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0043): | Especificação [(^7^)](http://publications.europa.eu/resource/cellar/22d585bc-7af8-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0044) | Observações |
 | … |  |  |
 | … |  |  |
 | … |  |  |
