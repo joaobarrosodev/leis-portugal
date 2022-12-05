@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-06-30 | Directiva 2009/48/CE do Parlamento Europeu e do Conselho, de 18 de Junho de 2009 |
 | 2021-05-21 | DIRETIVA 2012/7/UE DA COMISSÃO de 2 de março de 2012 e mais 13 atos |
 | 2022-07-05 | DIRETIVA (UE) 2020/2088 e mais 1 ato |
+| 2022-12-05 | DIRETIVA (UE) 2021/903 DA COMISSÃO de 3 de junho de 2021 |
