@@ -19,3 +19,5 @@ f) Cópias dos documentos que o fabricante tenha apresentado ao organismo notifi
 g) Relatórios de ensaio e uma descrição dos meios utilizados pelo fabricante para garantir a conformidade da produção com as normas harmonizadas, caso este tenha optado pelo procedimento de controlo interno de fabrico previsto no n.º 2 do artigo 22.º; e
 
 h) Uma cópia do certificado de exame «CE» de tipo, uma descrição dos meios utilizados pelo fabricante para garantir a conformidade da produção com o tipo de produto definido no certificado de exame «CE» de tipo e cópias dos documentos apresentados pelo fabricante ao organismo notificado, caso este tenha submetido o brinquedo ao exame «CE» de tipo e seguido o procedimento de conformidade com o tipo referido no n.º 4 do artigo 23.º
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 66/2022 - Diário da República n.º 190/2022, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2022-201699170), em vigor a partir de 2022-12-05

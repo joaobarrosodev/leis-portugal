@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Deveres gerais dos fabricantes
 
-1 - Os fabricantes devem assegurar que os brinquedos que colocam no mercado foram projectados e fabricados em conformidade com os requisitos enunciados no artigo 13.º e no anexo ii ao presente decreto-lei, do qual faz parte integrante, considerando-se «colocação no mercado» a primeira disponibilização de um brinquedo no mercado comunitário.
+1 - Os fabricantes devem assegurar que os brinquedos que colocam no mercado foram projetados e fabricados em conformidade com os requisitos enunciados no artigo 13.º e no anexo I à portaria a que se refere o artigo 40.º-A, considerando-se «colocação no mercado» a primeira disponibilização de um brinquedo no mercado comunitário.
 
 2 - Os fabricantes devem:
 
@@ -33,3 +33,5 @@ c) Informar os distribuidores das acções de controlo efectuadas.
 9 - Os fabricantes devem indicar o seu nome, nome comercial registado ou marca registada e um único endereço físico de contacto no brinquedo, ou, se tal não for possível, na embalagem ou num documento que acompanhe o brinquedo.
 
 10 - Os fabricantes devem assegurar que o brinquedo é acompanhado de instruções e informações de segurança, em língua portuguesa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66/2022 - Diário da República n.º 190/2022, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2022-201699170), em vigor a partir de 2022-12-05

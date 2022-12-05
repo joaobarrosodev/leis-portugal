@@ -98,6 +98,8 @@
 
 [Artigo 40.º — Avaliação da execução do decreto-lei](artigo-0040.md)
 
+[Artigo 40.º-A — Anexos à Diretiva 2009/48/CE, do Parlamento Europeu e do Conselho, de 18 de junho](artigo-0040-a.md)
+
 [Artigo 41.º — Regiões Autónomas](artigo-0041.md)
 
 [Artigo 42.º — Alteração ao Decreto-Lei n.º 291/2001, de 20 de Novembro](artigo-0042.md)
@@ -122,6 +124,12 @@
 
 ## Anexo VI — Requisitos, procedimentos e obrigações dos organismos notificados
 
+[Parte A — Requisitos aplicáveis aos organismos notificados](anexo-vi/parte-a.md)
+
+[Parte B — Subcontratação de actividades pelos organismos notificados](anexo-vi/parte-b.md)
+
 [Parte C — Pedido de notificação](anexo-vi/parte-c.md)
 
 [Parte D — Deveres funcionais dos organismos notificados](anexo-vi/parte-d.md)
+
+[Parte E — Obrigações dos organismos notificados](anexo-vi/parte-e.md)

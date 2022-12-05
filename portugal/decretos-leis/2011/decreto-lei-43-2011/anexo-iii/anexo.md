@@ -66,4 +66,6 @@ Os brinquedos que se destinam a ser suspensos por cima de um berço, de uma cama
 
 > Nota: [Artigo 2.º, Decreto-Lei n.º 11/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2013-256987) O anexos III ao Decreto-Lei n.º 43/2011, de 24 de março, passa a ter a redação constante do anexo ao decreto-lei n.º 11/2013, de 25 de janeiro.
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 66/2022 - Diário da República n.º 190/2022, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2022-201699170), em vigor a partir de 2022-12-05
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 11/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2013-256987), em vigor a partir de 2013-01-30, produz efeitos a partir de 2013-07-20

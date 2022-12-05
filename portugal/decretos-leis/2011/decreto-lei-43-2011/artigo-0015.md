@@ -6,6 +6,8 @@
 
 3 - Os avisos devem ser precedidos do termo «Atenção» ou «Avisos».
 
-4 - Os avisos que determinem a decisão de compra, como os que especifiquem as idades mínimas e máximas dos utilizadores, e os restantes avisos aplicáveis referidos no anexo iii ao presente decreto-lei, devem ser afixados na embalagem ou ser bem visíveis para que o consumidor possa lê-los antes da compra.
+4 - Os avisos que determinem a decisão de compra, como os que especifiquem as idades mínimas e máximas dos utilizadores, e os restantes avisos aplicáveis referidos no anexo II à portaria a que se refere o artigo 40.º-A, devem ser afixados na embalagem ou ser bem visíveis para que o consumidor possa lê-los antes da compra.
 
 5 - O previsto no número anterior aplica-se, também, quando a compra é efectuada através da Internet.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66/2022 - Diário da República n.º 190/2022, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2022-201699170), em vigor a partir de 2022-12-05

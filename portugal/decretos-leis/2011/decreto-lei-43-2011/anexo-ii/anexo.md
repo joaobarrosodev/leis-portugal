@@ -286,6 +286,8 @@ Valores-limite específicos para os produtos químicos utilizados em brinquedos 
 
 > Nota: [Artigo 2.º, Decreto-Lei n.º 11/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2013-256987) O anexos II ao Decreto-Lei n.º 43/2011, de 24 de março, passa a ter a redação constante do anexo ao decreto-lei n.º 11/2013, de 25 de janeiro.
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 66/2022 - Diário da República n.º 190/2022, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2022-201699170), em vigor a partir de 2022-12-05
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 48/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2021-165036158), em vigor a partir de 2021-07-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 59/2019 - Diário da República n.º 88/2019, Série I de 2019-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2019-122242530), em vigor a partir de 2019-07-01

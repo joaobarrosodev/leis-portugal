@@ -20,8 +20,10 @@ d) Uma lista dos ensaios realizados, acompanhados de uma referência ao respecti
 
 6 - O certificado de exame «CE» de tipo deve ser revisto sempre que necessário, sobretudo em caso de alteração do processo de fabrico, das matérias-primas ou dos componentes do brinquedo, e, sistematicamente, de cinco em cinco anos.
 
-7 - O certificado de exame «CE» de tipo deve ser retirado se o brinquedo não cumprir os requisitos previstos no artigo 13.º e no anexo ii ao presente decreto-lei.
+7 - O certificado de exame «CE» de tipo deve ser retirado se o brinquedo não cumprir os requisitos previstos no artigo 13.º e no anexo I à portaria a que se refere o artigo 40.º-A.
 
 8 - Os organismos notificados não podem conceder certificados de exame «CE» de tipo a brinquedos relativamente aos quais se tenha recusado ou retirado um certificado.
 
 9 - A documentação técnica e a correspondência relativas ao procedimento de exame «CE» de tipo devem ser redigidos em língua portuguesa ou numa língua aceite pelo organismo notificado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66/2022 - Diário da República n.º 190/2022, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2022-201699170), em vigor a partir de 2022-12-05

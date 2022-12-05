@@ -6,6 +6,8 @@ a) Qualquer certificado de exame «CE» de tipo que este tenha emitido ou retira
 
 b) Qualquer recusa de emissão de um certificado, incluindo os relatórios de ensaio e a documentação técnica.
 
-2 - Sempre que verifique que um brinquedo não está em conformidade com os requisitos previstos no artigo 13.º e no anexo ii ao presente decreto-lei, a ASAE pode dar instruções ao organismo notificado para este retirar o certificado de exame «CE» de tipo relativo ao brinquedo em questão.
+2 - Sempre que verifique que um brinquedo não está em conformidade com os requisitos previstos no artigo 13.º e no anexo I à portaria a que se refere o artigo 40.º-A, a ASAE pode dar instruções ao organismo notificado para este retirar o certificado de exame «CE» de tipo relativo ao brinquedo em questão.
 
 3 - Sempre que necessário, designadamente nos casos previstos no n.º 6 do artigo 23.º, a ASAE dá instruções ao organismo notificado no sentido de rever o certificado de exame «CE» de tipo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66/2022 - Diário da República n.º 190/2022, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2022-201699170), em vigor a partir de 2022-12-05
