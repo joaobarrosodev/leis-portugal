@@ -6,8 +6,10 @@
 
 a) N.º 1, alíneas b), c), d), f), j) e k);
 
-b) N.º 4, alíneas b), c), e) e f);
+b) n.º 4, alíneas b), c) e e);
 
-c) N.º 5, alíneas b), c), e) e f);
+c) n.º 5, alíneas b), c) e e);
 
-d) N.º 6, alíneas b), d), e), h) e j).
+d) n.º 6.1, alíneas b), d), e) e h);
+
+e) n.º 6.1, alínea i), com exceção dos casos em que o período de utilização (prazo de validade ou de reensaio, conforme aplicável) pode ser omitido na embalagem interna, em conformidade com as secções B.6.2 e B.6.3.

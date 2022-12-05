@@ -18,7 +18,7 @@ Para efeitos do presente regulamento, são igualmente aplicáveis as seguintes d
 
 6) «Prática clínica normal»: o regime de tratamento normalmente seguido para tratar, prevenir ou diagnosticar uma doença ou afeção;
 
-7) «Medicamento experimental de terapia avançada»: um medicamento experimental que constitui um medicamento de terapia avançada tal como definido no artigo 2.º, n.º 1, alínea a), do Regulamento (CE) n.º 1394/2007 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/5738ff88-db5c-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0001));
+7) «Medicamento experimental de terapia avançada»: um medicamento experimental que constitui um medicamento de terapia avançada tal como definido no artigo 2.º, n.º 1, alínea a), do Regulamento (CE) n.º 1394/2007 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e0288752-7571-11ed-9887-01aa75ed71a1.0001.02/DOC_1#E0001));
 
 8) «Medicamento auxiliar»: um medicamento utilizado para as necessidades de um ensaio clínico tal como descritas no protocolo, mas não como medicamento experimental;
 

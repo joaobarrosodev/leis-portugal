@@ -8,11 +8,9 @@ b) Forma farmacêutica, via de administração (informação não obrigatória n
 
 c) Número do lote e/ou número de código que identifique o conteúdo e a operação de embalagem;
 
-d) Um código de referência do ensaio que permita identificar o ensaio, o centro de ensaio clínico, o investigador e o promotor, se não tiver sido indicado noutro local;
+d) Um código de referência do ensaio que permita identificar o ensaio, o centro de ensaio clínico, o investigador e o promotor, se não tiver sido indicado noutro local; e
 
-e) Número de identificação do sujeito e/ou número do tratamento e, se for caso disso, número da consulta; e
-
-f) Período de utilização (prazo de validade ou de reensaio, conforme aplicável), indicado no formato mês e ano e de uma forma que evite qualquer ambiguidade.
+e) número de identificação do sujeito e/ou número do tratamento e, se for caso disso, número da consulta.
 
 5. Se o acondicionamento primário assumir a forma de blisters ou de pequenas unidades, por exemplo ampolas, em que as informações exigidas no ponto A.1 não podem ser apostas, essas informações devem figurar num rótulo na embalagem externa. O acondicionamento primário deve conter as seguintes indicações:
 
@@ -22,8 +20,6 @@ b) Via de administração (informação não obrigatória no caso de formas de d
 
 c) Número do lote ou número de código que identifique o conteúdo e a operação de embalagem;
 
-d) Um código de referência do ensaio clínico que permita identificar o ensaio, o centro de ensaio, o investigador e o promotor, se não tiver sido indicado noutro local;
+d) Um código de referência do ensaio clínico que permita identificar o ensaio, o centro de ensaio, o investigador e o promotor, se não tiver sido indicado noutro local; e
 
-e) Número de identificação do sujeito/número do tratamento e, se for caso disso, número da consulta; e
-
-f) Período de utilização (prazo de validade ou de reensaio, conforme aplicável), indicado no formato mês/ano e de uma forma que evite qualquer ambiguidade;
+e) número de identificação do sujeito/número do tratamento e, se for caso disso, número da consulta.
