@@ -302,8 +302,6 @@
 
 [Atos regulamentares para efeitos de homologação UE de veículos produzidos em séries ilimitadas](anexo-ii/atos-regulamentares-para-efeitos-de-homologacao-ue-de-veicul.md)
 
-[Notas explicativas](anexo-ii/notas-explicativas.md)
-
 [Apêndice 1](anexo-ii/apendice-1.md)
 
 [Apêndice 2](anexo-ii/apendice-2.md)
@@ -314,19 +312,33 @@
 
 #### PARTE III
 
-#### Lista dos atos regulamentares que estabelecem os requisitos de homologação UE dos veículos para fins especiais
+[Lista dos atos regulamentares que estabelecem os requisitos de homologação UE dos veículos para fins especiais](anexo-ii/lista-dos-atos-regulamentares-que-estabelecem-os-requisitos.md)
 
-[Apêndice 1](anexo-ii/apendice-1-2.md)
+## Apêndice 1
 
-[Apêndice 2](anexo-ii/apendice-2-2.md)
+[Autocaravanas, ambulâncias e carros funerários](anexo-ii/autocaravanas-ambulancias-e-carros-funerarios.md)
 
-[Apêndice 3](anexo-ii/apendice-3.md)
+## Apêndice 2
 
-[Apêndice 4](anexo-ii/apendice-4.md)
+[Veículos blindados](anexo-ii/veiculos-blindados.md)
 
-[Apêndice 5](anexo-ii/apendice-5.md)
+## Apêndice 3
 
-[Apêndice 6](anexo-ii/apendice-6.md)
+[Veículos acessíveis em cadeira de rodas](anexo-ii/veiculos-acessiveis-em-cadeira-de-rodas.md)
+
+## Apêndice 4
+
+### Outros veículos para fins especiais
+
+[(incluindo grupo especial, veículos transportadores de equipamento diverso e caravanas)](anexo-ii/incluindo-grupo-especial-veiculos-transportadores-de-equipam.md)
+
+## Apêndice 5
+
+[Gruas móveis](anexo-ii/gruas-moveis.md)
+
+## Apêndice 6
+
+[Veículos para transportar cargas excecionais](anexo-ii/veiculos-para-transportar-cargas-excecionais.md)
 
 ## ANEXO III
 
@@ -383,6 +395,8 @@
 [3. Disposições relativas à conformidade do produto](anexo-iv/3-disposicoes-relativas-a-conformidade-do-produto.md)
 
 [4. Disposições relativas à continuidade das inspeções](anexo-iv/4-disposicoes-relativas-a-continuidade-das-inspecoes.md)
+
+[5. Disposições relativas à atualização do software](anexo-iv/5-disposicoes-relativas-a-atualizacao-do-software.md)
 
 ## ANEXO V
 
@@ -514,32 +528,32 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/998c90dc-1ddc-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) n.º 167/2013 do Parlamento Europeu e do Conselho, de 5 de fevereiro de 2013, relativo à homologação e fiscalização do mercado de tratores agrícolas e florestais (JO L 60 de 2.3.2013, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/288a114d-7043-11ed-9887-01aa75ed71a1.0020.02/DOC_2#src.E0001)) Regulamento (UE) n.º 167/2013 do Parlamento Europeu e do Conselho, de 5 de fevereiro de 2013, relativo à homologação e fiscalização do mercado de tratores agrícolas e florestais (JO L 60 de 2.3.2013, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/998c90dc-1ddc-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) n.º 168/2013 do Parlamento Europeu e do Conselho, de 15 de janeiro de 2013, relativo à homologação e fiscalização do mercado dos veículos de duas ou três rodas e dos quadriciclos (JO L 60 de 2.3.2013, p. 52).
+> ([^2^](http://publications.europa.eu/resource/cellar/288a114d-7043-11ed-9887-01aa75ed71a1.0020.02/DOC_2#src.E0002)) Regulamento (UE) n.º 168/2013 do Parlamento Europeu e do Conselho, de 15 de janeiro de 2013, relativo à homologação e fiscalização do mercado dos veículos de duas ou três rodas e dos quadriciclos (JO L 60 de 2.3.2013, p. 52).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/998c90dc-1ddc-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 2006/42/CE do Parlamento Europeu e do Conselho, de 17 de maio de 2006, relativa às máquinas e que altera a Diretiva 95/16/CE (JO L 157 de 9.6.2006, p. 24).
+> ([^3^](http://publications.europa.eu/resource/cellar/288a114d-7043-11ed-9887-01aa75ed71a1.0020.02/DOC_2#src.E0003)) Diretiva 2006/42/CE do Parlamento Europeu e do Conselho, de 17 de maio de 2006, relativa às máquinas e que altera a Diretiva 95/16/CE (JO L 157 de 9.6.2006, p. 24).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/998c90dc-1ddc-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 96/53/CE do Conselho, de 25 de julho de 1996, que fixa as dimensões máximas autorizadas no tráfego nacional e internacional e os pesos máximos autorizados no tráfego internacional para certos veículos rodoviários em circulação na Comunidade (JO L 235 de 17.9.1996, p. 59).
+> ([^4^](http://publications.europa.eu/resource/cellar/288a114d-7043-11ed-9887-01aa75ed71a1.0020.02/DOC_2#src.E0004)) Diretiva 96/53/CE do Conselho, de 25 de julho de 1996, que fixa as dimensões máximas autorizadas no tráfego nacional e internacional e os pesos máximos autorizados no tráfego internacional para certos veículos rodoviários em circulação na Comunidade (JO L 235 de 17.9.1996, p. 59).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/998c90dc-1ddc-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Diretiva 2001/95/CE do Parlamento Europeu e do Conselho, de 3 de dezembro de 2001, relativa à segurança geral dos produtos (JO L 11 de 15.1.2002, p. 4).
+> ([^5^](http://publications.europa.eu/resource/cellar/288a114d-7043-11ed-9887-01aa75ed71a1.0020.02/DOC_2#src.E0005)) Diretiva 2001/95/CE do Parlamento Europeu e do Conselho, de 3 de dezembro de 2001, relativa à segurança geral dos produtos (JO L 11 de 15.1.2002, p. 4).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/998c90dc-1ddc-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) n.º 19/2011 da Comissão, de 11 de janeiro de 2011, relativo às prescrições para homologação das chapas regulamentares do fabricante e do número de identificação de veículos a motor e seus reboques e que aplica o Regulamento (CE) n.º 661/2009 do Parlamento Europeu e do Conselho relativo às prescrições para homologação no que se refere à segurança geral dos veículos a motor, seus reboques e sistemas, componentes e unidades técnicas a eles destinados (JO L 8 de 12.1.2011, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/288a114d-7043-11ed-9887-01aa75ed71a1.0020.02/DOC_2#src.E0006)) Regulamento (UE) n.º 19/2011 da Comissão, de 11 de janeiro de 2011, relativo às prescrições para homologação das chapas regulamentares do fabricante e do número de identificação de veículos a motor e seus reboques e que aplica o Regulamento (CE) n.º 661/2009 do Parlamento Europeu e do Conselho relativo às prescrições para homologação no que se refere à segurança geral dos veículos a motor, seus reboques e sistemas, componentes e unidades técnicas a eles destinados (JO L 8 de 12.1.2011, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/998c90dc-1ddc-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (CE) n.º 692/2008 da Comissão, de 18 de julho de 2008, que executa e altera o Regulamento (CE) n.º 715/2007 do Parlamento Europeu e do Conselho relativo à homologação dos veículos a motor no que respeita às emissões dos veículos ligeiros de passageiros e comerciais (Euro 5 e Euro 6) e ao acesso à informação relativa à reparação e manutenção de veículos (JO L 199 de 28.7.2008, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/288a114d-7043-11ed-9887-01aa75ed71a1.0020.02/DOC_2#src.E0007)) Regulamento (CE) n.º 692/2008 da Comissão, de 18 de julho de 2008, que executa e altera o Regulamento (CE) n.º 715/2007 do Parlamento Europeu e do Conselho relativo à homologação dos veículos a motor no que respeita às emissões dos veículos ligeiros de passageiros e comerciais (Euro 5 e Euro 6) e ao acesso à informação relativa à reparação e manutenção de veículos (JO L 199 de 28.7.2008, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/998c90dc-1ddc-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Diretiva 80/181/CEE do Conselho, de 20 de dezembro de 1979, relativa à aproximação das legislações dos Estados-Membros respeitantes às unidades de medida e que revoga a Diretiva 71/354/CEE (JO L 39 de 15.2.1980, p. 40).
+> ([^8^](http://publications.europa.eu/resource/cellar/288a114d-7043-11ed-9887-01aa75ed71a1.0020.02/DOC_2#src.E0008)) Diretiva 80/181/CEE do Conselho, de 20 de dezembro de 1979, relativa à aproximação das legislações dos Estados-Membros respeitantes às unidades de medida e que revoga a Diretiva 71/354/CEE (JO L 39 de 15.2.1980, p. 40).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/998c90dc-1ddc-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (UE) 2017/1151 da Comissão, de 1 de junho de 2017, que completa o Regulamento (CE) n.º 715/2007 do Parlamento Europeu e do Conselho relativo à homologação dos veículos a motor no que respeita às emissões dos veículos ligeiros de passageiros e comerciais (Euro 5 e Euro 6) e ao acesso à informação relativa à reparação e manutenção de veículos, que altera a Diretiva 2007/46/CE do Parlamento Europeu e do Conselho, o Regulamento (CE) n.º 692/2008 da Comissão e o Regulamento (UE) n.º 1230/2012 da Comissão, e revoga o Regulamento (CE) n.º 692/2008 da Comissão (JO L 175 de 7.7.2017, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/288a114d-7043-11ed-9887-01aa75ed71a1.0020.02/DOC_2#src.E0009)) Regulamento (UE) 2017/1151 da Comissão, de 1 de junho de 2017, que completa o Regulamento (CE) n.º 715/2007 do Parlamento Europeu e do Conselho relativo à homologação dos veículos a motor no que respeita às emissões dos veículos ligeiros de passageiros e comerciais (Euro 5 e Euro 6) e ao acesso à informação relativa à reparação e manutenção de veículos, que altera a Diretiva 2007/46/CE do Parlamento Europeu e do Conselho, o Regulamento (CE) n.º 692/2008 da Comissão e o Regulamento (UE) n.º 1230/2012 da Comissão, e revoga o Regulamento (CE) n.º 692/2008 da Comissão (JO L 175 de 7.7.2017, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/998c90dc-1ddc-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (UE) n.º 510/2011 do Parlamento Europeu e do Conselho, de 11 de maio de 2011, que define normas de desempenho em matéria de emissões dos veículos comerciais ligeiros novos como parte da abordagem integrada da União para reduzir as emissões de CO2 dos veículos ligeiros (JO L 145 de 31.5.2011, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/288a114d-7043-11ed-9887-01aa75ed71a1.0020.02/DOC_2#src.E0010)) Regulamento (UE) n.º 510/2011 do Parlamento Europeu e do Conselho, de 11 de maio de 2011, que define normas de desempenho em matéria de emissões dos veículos comerciais ligeiros novos como parte da abordagem integrada da União para reduzir as emissões de CO2 dos veículos ligeiros (JO L 145 de 31.5.2011, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/998c90dc-1ddc-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Regulamento (UE) n.º 1230/2012 da Comissão, de 12 de dezembro de 2012, que dá execução ao Regulamento (CE) n.º 661/2009 do Parlamento Europeu e do Conselho no que respeita aos requisitos de homologação para massas e dimensões dos veículos a motor e seus reboques e altera a Diretiva 2007/46/CE do Parlamento Europeu e do Conselho (JO L 353 de 21.12.2012, p. 31).
+> ([^11^](http://publications.europa.eu/resource/cellar/288a114d-7043-11ed-9887-01aa75ed71a1.0020.02/DOC_2#src.E0011)) Regulamento (UE) n.º 1230/2012 da Comissão, de 12 de dezembro de 2012, que dá execução ao Regulamento (CE) n.º 661/2009 do Parlamento Europeu e do Conselho no que respeita aos requisitos de homologação para massas e dimensões dos veículos a motor e seus reboques e altera a Diretiva 2007/46/CE do Parlamento Europeu e do Conselho (JO L 353 de 21.12.2012, p. 31).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/998c90dc-1ddc-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0031)) Na ausência de um documento de matrícula, a autoridade competente pode socorrer-se de documentos disponíveis que provem a data de fabrico ou a primeira compra.
+> ([^12^](http://publications.europa.eu/resource/cellar/288a114d-7043-11ed-9887-01aa75ed71a1.0020.02/DOC_2#src.E0013)) Na ausência de um documento de matrícula, a autoridade competente pode socorrer-se de documentos disponíveis que provem a data de fabrico ou a primeira compra.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/998c90dc-1ddc-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0034)) JO L 135 de 31.5.2018, p. 1.
+> ([^13^](http://publications.europa.eu/resource/cellar/288a114d-7043-11ed-9887-01aa75ed71a1.0020.02/DOC_2#src.E0016)) JO L 135 de 31.5.2018, p. 1.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/998c90dc-1ddc-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0035)) JO L 346 de 17.12.1997, p. 78.
+> ([^14^](http://publications.europa.eu/resource/cellar/288a114d-7043-11ed-9887-01aa75ed71a1.0020.02/DOC_2#src.E0017)) JO L 346 de 17.12.1997, p. 78.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/998c90dc-1ddc-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0036)) Para alterações subsequentes, ver UNECE TRANS/WP.29/343.
+> ([^15^](http://publications.europa.eu/resource/cellar/288a114d-7043-11ed-9887-01aa75ed71a1.0020.02/DOC_2#src.E0018)) Para alterações subsequentes, ver UNECE TRANS/WP.29/343.

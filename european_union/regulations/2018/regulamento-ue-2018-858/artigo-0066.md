@@ -1,6 +1,6 @@
 ###### Artigo 66.º — Fórum de Acesso às Informações sobre Veículos
 
-1. No que respeita ao acesso às informações do sistema OBD do veículo e às informações relativas à reparação e à manutenção de veículos, o Fórum de Acesso às Informações sobre Veículos, criado nos termos do artigo 13.º, n.º 9, do Regulamento (CE) n.º 692/2008 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/998c90dc-1ddc-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0007)), abrange igualmente todos os veículos que se enquadrem no âmbito de aplicação do presente regulamento.
+1. No que respeita ao acesso às informações do sistema OBD do veículo e às informações relativas à reparação e à manutenção de veículos, o Fórum de Acesso às Informações sobre Veículos, criado nos termos do artigo 13.º, n.º 9, do Regulamento (CE) n.º 692/2008 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/288a114d-7043-11ed-9887-01aa75ed71a1.0020.02/DOC_2#E0007)), abrange igualmente todos os veículos que se enquadrem no âmbito de aplicação do presente regulamento.
 
 O Fórum de Acesso às Informações sobre Veículos exerce as suas atividades nos termos do anexo X do presente regulamento.
 

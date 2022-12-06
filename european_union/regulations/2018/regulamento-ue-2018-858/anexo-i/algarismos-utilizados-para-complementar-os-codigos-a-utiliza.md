@@ -62,4 +62,6 @@
 
 31. Veículo de combate a incêndios;
 
+32. Lona lateral rebatível;
+
 99. Carroçaria não incluída na presente lista.
