@@ -2,15 +2,19 @@
 
 Os operadores das empresas do sector alimentar têm de garantir o cumprimento dos seguintes requisitos, sempre que estes sejam aplicáveis, nos estabelecimentos que manuseiam produtos da pesca.
 
-1. Quando os produtos refrigerados não embalados não forem distribuídos, expedidos, preparados ou transformados imediatamente após a sua chegada a um estabelecimento em terra, devem ser armazenados sob gelo em instalações adequadas. Deve ser readicionado gelo sempre que necessário. Os produtos frescos embalados devem ser refrigerados a uma temperatura próxima da do gelo fundente.
+1. Os produtos da pesca frescos inteiros e eviscerados podem ser transportados e armazenados em água refrigerada a bordo dos navios. Também podem continuar a ser transportados em água refrigerada após o desembarque, e ser transportados de estabelecimentos de aquicultura, até chegarem ao estabelecimento em terra que proceda a qualquer atividade que não o transporte ou a triagem. Quando forem utilizados recipientes de polietileno de tripla camada cheios de água e gelo, os produtos da pesca frescos inteiros e eviscerados podem ser transportados após a chegada ao estabelecimento em terra que proceda a qualquer atividade que não o transporte, desde que sejam cumpridos os requisitos do capítulo VIII, ponto 1, alínea a).
 
-2. As operações como o descabeçamento e a evisceração devem ser efectuadas de modo higiénico. Sempre que a evisceração for possível do ponto de vista técnico e comercial, deverá ser efectuada o mais rapidamente possível após a captura ou o desembarque. Imediatamente a seguir a essas operações, os produtos devem ser cuidadosamente lavados.
+2. Sempre que os produtos refrigerados e não embalados não forem distribuídos, expedidos, preparados ou transformados imediatamente após terem chegado a um estabelecimento em terra, devem ser armazenados sob gelo em instalações adequadas ou, no caso de produtos da pesca frescos inteiros ou eviscerados, em recipientes de polietileno de tripla camada constituídos por material isolante cheios de gelo e água.
 
-3. As operações como a filetagem e o corte devem ser efectuadas de modo a evitar a contaminação ou conspurcação dos filetes e postas. Os filetes e postas não devem permanecer nas mesas de trabalho para além do tempo necessário para a sua preparação. Os filetes e postas devem ser embalados e, sempre que necessário, acondicionados e devem ser refrigerados o mais rapidamente possível após a sua preparação.
+3. Deve ser readicionado gelo sempre que necessário. Quando se utilizam recipientes de polietileno de tripla camada cheios de água e gelo, estes devem estar limpos e não danificados. A água deve estar a uma temperatura tão próxima quanto possível de 0 °C e todos os peixes devem ficar submersos. O gelo deve cobrir toda a superfície da água no interior dos contentores, de forma a que todos os peixes se encontrem abaixo da camada de gelo.
 
-4. Os contentores utilizados para a distribuição ou a armazenagem em gelo dos produtos da pesca frescos preparados e não embalados têm de assegurar que a água de fusão do gelo seja escoada e não fique em contacto com qualquer produto da pesca.
+4. Os produtos frescos embalados devem ser refrigerados a uma temperatura próxima da do gelo fundente.
 
-5. Os produtos da pesca frescos inteiros e eviscerados podem ser transportados e armazenados em água refrigerada a bordo dos navios. Também podem continuar a ser transportados em água refrigerada após o desembarque, e ser transportados de estabelecimentos de aquicultura, até chegarem ao primeiro estabelecimento em terra que proceda a qualquer actividade que não o transporte ou a triagem.
+5. As operações como o descabeçamento e a evisceração devem ser efetuadas de modo higiénico. Sempre que a evisceração for possível do ponto de vista técnico e comercial, deverá ser efetuada o mais rapidamente possível após a captura ou o desembarque. Imediatamente a seguir a essas operações, os produtos devem ser cuidadosamente lavados.
+
+6. As operações como a filetagem e o corte devem ser efetuadas de modo a evitar a contaminação ou conspurcação dos filetes e postas. Os filetes e postas não devem permanecer nas mesas de trabalho para além do tempo necessário para a sua preparação. Os filetes e postas devem ser embalados e, sempre que necessário, acondicionados e devem ser refrigerados o mais rapidamente possível após a sua preparação.
+
+7. Deve assegurar-se que os contentores utilizados para a distribuição ou a armazenagem em gelo dos produtos da pesca frescos preparados e não embalados permitem que a água de fusão do gelo seja escoada e não fique em contacto com qualquer produto da pesca.
 
 Os estabelecimentos em terra que procedam à congelação ou armazenagem de produtos da pesca congelados têm de dispor de equipamento, adaptado à atividade exercida, que satisfaça os requisitos aplicáveis aos navios congeladores estabelecidos na secção VIII, capítulo I, parte I. C, pontos 1 e 2.
 

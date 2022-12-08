@@ -12,7 +12,7 @@ Os operadores das empresas do sector alimentar só podem proceder ao abate de av
 
 5. Devem ser cumpridos os requisitos em matéria de bem-estar dos animais.
 
-7. Para além das informações sobre a cadeia alimentar a apresentar em conformidade com o anexo II, secção III, do presente regulamento, o certificado oficial estabelecido no anexo IV, capítulo 3, do Regulamento de Execução (UE) 2020/2235 tem de acompanhar o animal abatido até ao matadouro ou à instalação de desmancha, ou ser enviado antecipadamente em qualquer formato.
+7. Para além das informações sobre a cadeia alimentar a apresentar em conformidade com o anexo II, secção III, do presente regulamento, o certificado sanitário estabelecido no anexo IV, capítulo 2, do Regulamento de Execução (UE) 2020/2235 tem de acompanhar o animal abatido até ao matadouro ou à instalação de desmancha, ou ser enviado antecipadamente em qualquer formato.
 
 8. No caso das aves de capoeira criadas para a produção de *foie gras*, as aves não evisceradas devem ser imediatamente transportadas e, se necessário, refrigeradas, para um matadouro ou uma sala de desmancha, devendo ser evisceradas no prazo de 24 horas a contar do abate, sob a supervisão da autoridade competente.
 
