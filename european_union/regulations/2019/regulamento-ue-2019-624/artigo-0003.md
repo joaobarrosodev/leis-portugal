@@ -36,6 +36,6 @@ c) Aos bovinos provenientes de efetivos que não tenham sido declarados oficialm
 
 d) Aos bovinos provenientes de efetivos e aos ovinos e caprinos provenientes de explorações que não tenham sido declarados oficialmente indemnes de brucelose ou cujo estatuto de oficialmente indemnes tenha sido suspenso;
 
-e) No caso de um surto de doenças dos animais, aos animais provenientes de uma região, na aceção do artigo 2.º da Diretiva 64/432/CEE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/2e79abb6-1690-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0003)), em que se apliquem restrições de sanidade animal em conformidade com a legislação da União;
+e) No caso de um surto de doenças dos animais, aos animais provenientes de uma região, na aceção do artigo 2.º da Diretiva 64/432/CEE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/c3f546d9-7b8d-11ed-9887-01aa75ed71a1.0010.02/DOC_1#E0003)), em que se apliquem restrições de sanidade animal em conformidade com a legislação da União;
 
 f) Aos animais sujeitos a controlos mais rigorosos devido à propagação de doenças emergentes ou de doenças específicas constantes das listas da Organização Mundial da Saúde Animal.

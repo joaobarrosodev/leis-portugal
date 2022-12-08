@@ -14,7 +14,7 @@ iii) os casos em que a inspeção *ante mortem* pode ser efetuada na exploraçã
 
 iv) as garantias que devem existir para a realização de inspeções *post mortem* e atividades de auditoria sob a responsabilidade do veterinário oficial, tal como referido no artigo 18.º, n.º 2, alíneas c) e d), do Regulamento (UE) 2017/625,
 
-v) as derrogações do disposto no artigo 18.º, n.º 6, do Regulamento (UE) 2017/625 no que respeita à classificação das zonas de produção e de afinação de *Pectinidae*, gastrópodes marinhos e *Holothuroidea*,
+v) as derrogações do disposto no artigo 18.º, n.º 6, do Regulamento (UE) 2017/625 no que respeita à classificação das zonas de produção e de afinação de *Pectinidae*, gastrópodes marinhos e equinodermes,
 
 vi) os casos em que os controlos oficiais nas salas de desmancha podem ser efetuados por pessoal designado pelas autoridades competentes para esse efeito e devidamente formado;
 
