@@ -24,4 +24,6 @@ c) Medidas relativas à prevenção do consumo excessivo de água em zonas em qu
 
 6 - Nos casos previstos do número anterior, os operadores económicos previstos no n.º 1 podem optar pela apresentação de certificação emitida ao abrigo de um regime voluntário reconhecido pela Comissão Europeia, nos termos do disposto na Diretiva 2009/28/CE, do Parlamento Europeu e do Conselho, de 23 de abril de 2009.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2021 - Diário da República n.º 13/2021, Série I de 2021-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2021-154483167), em vigor a partir de 2021-01-21

@@ -23,3 +23,5 @@ a) Os terrenos de pastagens naturais, ou seja, os que continuariam a ser terreno
 b) Os terrenos de pastagens não naturais, ou seja, os que deixariam de ser terrenos de pastagem caso não tivesse havido intervenção humana, com grande variedade de espécies e não degradados, a menos que se comprove que a colheita das referidas matérias-primas é necessária para a preservação do seu estatuto de terrenos de pastagem.
 
 6 - Incluem-se no n.º 2 os terrenos que desde Janeiro de 2008 se tenham incluído naqueles estatutos, ainda que entretanto tenham perdido as respectivas características.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
