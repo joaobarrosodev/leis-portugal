@@ -4,11 +4,15 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 1.º-A — Definições](artigo-0001-a.md)
 
 ### Capítulo II — Metas e cálculo da energia proveniente de fontes renováveis
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
 
 [Artigo 2.º — Metas nacionais](artigo-0002.md)
 
@@ -25,6 +29,8 @@
 [Artigo 8.º — Consumo final de energia nos transportes](artigo-0008.md)
 
 ### Capítulo III — Transferências estatísticas e projetos conjuntos
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898), em vigor a partir de 2013-03-19
 
@@ -44,6 +50,8 @@
 
 ### Capítulo IV — Promoção da utilização de energia proveniente de fontes renováveis
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898), em vigor a partir de 2013-03-19
 
 [Artigo 8.º-H — Procedimentos administrativos](artigo-0008-h.md)
@@ -57,6 +65,8 @@
 [Artigo 8.º-L — Instaladores e respetivas entidades formadoras](artigo-0008-l.md)
 
 ### Capítulo V — Garantias de origem
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898)
 
@@ -80,6 +90,8 @@
 
 ### Capítulo VI — Fiscalização e regime sancionatório
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 60/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2020-140431104), em vigor a partir de 2020-08-18
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898)
@@ -93,6 +105,8 @@
 [Artigo 14.º-D — Instrução de decisão e produto das coimas](artigo-0014-d.md)
 
 ### Capítulo VII — Disposições finais
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 60/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2020-140431104), em vigor a partir de 2020-08-18
 

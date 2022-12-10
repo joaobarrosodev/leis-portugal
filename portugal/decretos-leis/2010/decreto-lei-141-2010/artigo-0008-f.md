@@ -32,4 +32,6 @@ c) A interligação ser utilizada para a exportação para a União Europeia de 
 
 d) O pedido ser relativo a um projeto conjunto que preencha os critérios das alíneas b) e c) do número anterior e que venha a utilizar a interligação quando esta entrar em funcionamento, devendo o pedido reportar-se uma quantidade de eletricidade que não exceda a quantidade exportada para a União Europeia através da referida interligação.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898), em vigor a partir de 2013-03-19

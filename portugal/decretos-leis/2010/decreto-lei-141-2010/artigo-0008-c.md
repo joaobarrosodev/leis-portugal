@@ -26,4 +26,6 @@ e) Especificação do período, em anos civis completos, durante o qual a energi
 
 8 - Caso a pronúncia proferida ao abrigo do número anterior seja favorável à contabilização da energia produzida para a meta nacional do outro Estado-Membro, os interessados devem juntar, no pedido de atribuição de licença de produção ou na comunicação prévia, documentos comprovativos do acordo do referido Estado-Membro a esse respeito.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898), em vigor a partir de 2013-03-19

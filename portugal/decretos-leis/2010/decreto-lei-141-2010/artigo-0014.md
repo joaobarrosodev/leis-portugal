@@ -16,6 +16,8 @@ c) Permitir e cooperar na realização de acções de auditoria e monitorizaçã
 
 5 - Mediante autorização da DGEG e sob proposta da EEGO, podem ser isentos da obrigação referida no número anterior os centros produtores que não injetam energia nas redes do SEN que o requeiram e, ainda, os produtores em baixa tensão cuja atividade seja regulada pelos regimes jurídicos da atividade de produção de eletricidade através de unidades de microprodução e de miniprodução.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 60/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2020-140431104), em vigor a partir de 2020-08-18
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898), em vigor a partir de 2013-03-19

@@ -2,4 +2,6 @@
 
 Compete à ENSE, E. P. E., a fiscalização do cumprimento das disposições constantes no presente decreto-lei e respetivo quadro regulamentar, sem prejuízo das competências atribuídas por lei a outras entidades.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 60/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2020-140431104), em vigor a partir de 2020-08-18

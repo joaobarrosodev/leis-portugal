@@ -20,6 +20,8 @@ e) A realização de outras acções e procedimentos necessários ao desempenho 
 
 > Nota: [Artigo 5.º, Decreto-Lei n.º 60/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2020-140431104) O manual de procedimentos previsto no n.º 2 do artigo 12.º do Decreto-Lei n.º 141/2010, de 31 de dezembro, na sua redação atual, mantém-se em vigor até à sua atualização em conformidade com as alterações ora introduzidas.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 60/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2020-140431104), em vigor a partir de 2020-08-18
 
 > Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), produz efeitos a partir de 2015-05-01

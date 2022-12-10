@@ -18,4 +18,6 @@
 
 9 - Para os efeitos do disposto nos n.os 7 e 8, as receitas geradas pela contabilização da energia produzida para as metas nacionais de outros Estados-Membros revertem, líquidas dos custos incorridos pelo Estado português com a transação, a favor dos promotores dos projetos conjuntos, exceto se os referidos projetos beneficiarem de um regime de apoio atribuído em território nacional ao abrigo da lei ou regulamentos em vigor, caso em que as receitas líquidas devem reverter em benefício do SEN, no montante correspondente ao valor do referido regime de apoio concedido ou na proporção da participação do SEN no regime de apoio direto ao preço atribuído à energia produzida.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898), em vigor a partir de 2013-03-19

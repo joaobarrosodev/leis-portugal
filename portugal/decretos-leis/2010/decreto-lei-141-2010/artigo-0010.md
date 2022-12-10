@@ -38,6 +38,8 @@ f) A data e país de emissão e um número de identificação único.
 
 9 - As regras aplicáveis à emissão das garantias de origem pela EEGO e à entrega das referidas garantias de origem à DGEG, para os efeitos previstos nos n.os 9 e 10 do artigo 9.º, no n.º 1 do artigo 9.º-A, no n.º 1 do artigo 9.º-B e no n.º 1 do artigo 9.º-C e para a disponibilização ao público em geral da informação que sustenta a emissão das referidas garantias de origem, são aprovadas por despacho do diretor-geral de Energia e Geologia.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 60/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2020-140431104), em vigor a partir de 2020-08-18
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898)

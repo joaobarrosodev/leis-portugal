@@ -22,4 +22,6 @@ d) No caso da energia solar térmica, de equipamentos e sistemas certificados, b
 
 7 - Os edifícios públicos novos e os edifícios públicos existentes que sejam sujeitos a obras de alteração profundas devem contribuir para o cumprimento dos objetivos do presente decreto-lei, estabelecendo o Governo as medidas a adotar para esse efeito, mediante legislação complementar a aprovar no âmbito da revisão do regime jurídico da certificação energética e da qualidade do ar interior.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898), em vigor a partir de 2013-03-19

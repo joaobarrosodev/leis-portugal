@@ -24,6 +24,8 @@ b) 2,5 vezes o conteúdo em energia renovável da eletricidade de carga, quando 
 
 8 - Para o ano de 2030, é fixada uma meta mínima de 3,5 pontos percentuais em teor energético da quota de energia proveniente de fontes renováveis nos transportes referida no n.º 1, a cumprir com biocombustíveis produzidos a partir das matérias-primas enumerados na parte A do anexo IV do Decreto-Lei n.º 117/2010, de 25 de outubro, na sua redação atual.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 60/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2020-140431104), em vigor a partir de 2020-08-18
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 152-C/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-c-2017-114337041), em vigor a partir de 2018-01-01
