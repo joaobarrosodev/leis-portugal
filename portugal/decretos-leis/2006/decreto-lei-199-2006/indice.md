@@ -48,6 +48,8 @@
 
 [Artigo 8.º-A — Graduação dos créditos comuns emergentes de instrumentos de dívida](artigo-0008-a.md)
 
+[Artigo 8.º-B — Graduação dos créditos emergentes de instrumentos de fundos próprios](artigo-0008-b.md)
+
 [Artigo 9.º — Tramitação subsequente](artigo-0009.md)
 
 [Artigo 10.º — Liquidatário ou comissão liquidatária](artigo-0010.md)

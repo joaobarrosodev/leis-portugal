@@ -10,10 +10,12 @@ b) Os instrumentos de dívida não incorporam instrumentos financeiros derivados
 
 c) As disposições contratuais aplicáveis aos instrumentos de dívida e, se aplicável, o respetivo prospeto, referem expressamente que, em caso de insolvência, a graduação dos créditos emergentes dos instrumentos de dívida é a prevista no presente artigo.
 
-3 - O disposto nos números anteriores é aplicável aos instrumentos de dívida de entidades que, à data da emissão ou celebração, sejam instituições de crédito, empresas de investimento que exerçam as atividades previstas nas alíneas c) ou f) do n.º 1 do artigo 199.º-A do RGICSF, com exceção do serviço de colocação sem garantia, ou entidades referidas no n.º 1 do artigo 152.º do RGICSF.
+3 - O disposto nos números anteriores é aplicável aos instrumentos de dívida de entidades que, à data da emissão ou celebração, sejam instituições de crédito, empresas de investimento que exerçam as atividades de negociação por conta própria ou as atividades de tomada firme de instrumentos e/ou colocação de instrumentos financeiros com garantia, ou entidades referidas nas alíneas a) a c) do n.º 2 do artigo 152.º do RGICSF.
 
 4 - Para efeitos do disposto nos números anteriores, são instrumentos de dívida as obrigações, outros valores mobiliários representativos de dívida e quaisquer instrumentos que criem ou reconheçam um direito de crédito.
 
 5 - Os instrumentos de dívida com taxas de juro variáveis indexadas a taxas de referência amplamente utilizadas e os instrumentos de dívida que sejam denominados em moeda diferente do euro, desde que o capital e os juros sejam denominados na mesma moeda e que o reembolso do capital e o pagamento dos juros seja feito nessa mesma moeda, não incorporam instrumentos financeiros derivados para efeitos do disposto na alínea b) do n.º 2 apenas em virtude destas características.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 23/2019 - Diário da República n.º 51/2019, Série I de 2019-03-13](https://diariodarepublica.pt/dr/detalhe/lei/23-2019-120837264), em vigor a partir de 2019-03-14

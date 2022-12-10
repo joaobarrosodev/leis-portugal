@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-03-31 | Lei n.º 23-A/2015 |
 | 2019-03-14 | Lei n.º 23/2019 |
 | 2022-02-01 | Decreto-Lei n.º 109-H/2021 |
+| 2022-12-10 | Lei n.º 23-A/2022 |
