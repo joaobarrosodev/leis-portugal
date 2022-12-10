@@ -43,3 +43,5 @@ Redução de ruído no meio de transmissão;
 Medidas ou incentivos reguladores ou económicos.
 
 3 - Os planos de acção devem conter estimativas em termos de redução do número de pessoas afectadas (incomodadas, que sofram de perturbações do sono ou outras).
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 84-A/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-a-2022-204552601), em vigor a partir de 2022-12-10

@@ -57,3 +57,5 @@ Mapas em que é apresentado o valor de um indicador de ruído a uma altura difer
 8 - No que diz respeito às aglomerações, são elaborados mapas estratégicos de ruído distintos para o ruído do tráfego rodoviário, o ruído do tráfego ferroviário, o ruído do tráfego aéreo e o ruído industrial. Podem ser elaborados mapas adicionais para outras fontes de ruído.
 
 9 - A elaboração do mapa estratégico de ruído deve seguir as orientações expressas no guia de boas práticas publicado pela Comissão Europeia, contendo no mínimo a isófona de 55 dB(A) para o indicador L(índice den) e a isófona de 45 dB(A) para o indicador L(índice n).
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 84-A/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-a-2022-204552601), em vigor a partir de 2022-12-10

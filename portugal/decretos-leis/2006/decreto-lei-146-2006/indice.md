@@ -22,7 +22,9 @@
 
 [Artigo 8.º — Conteúdo dos planos de acção](artigo-0008.md)
 
-[Artigo 8.º-A — Tramitação do procedimento de aprovação](artigo-0008-a.md)
+[Artigo 8.º-A — Tramitação do procedimento de aprovação de mapas estratégicos de ruído](artigo-0008-a.md)
+
+[Artigo 8.º-B — Tramitação do procedimento de aprovação de planos de ação](artigo-0008-b.md)
 
 [Artigo 9.º — Elaboração e aprovação de mapas estratégicos de ruído](artigo-0009.md)
 

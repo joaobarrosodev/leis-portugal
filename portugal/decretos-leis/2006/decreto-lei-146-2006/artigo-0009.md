@@ -14,6 +14,14 @@
 
 7 - Os mapas estratégicos de ruído de zonas fronteiriças devem ser elaborados em colaboração com as autoridades competentes do Estado vizinho.
 
-8 - Sempre que um município ou uma infraestrutura de transporte rodoviário, ferroviário ou aéreo se constitua, respetivamente, aglomeração ou grande infraestrutura de transporte rodoviário ou ferroviário ou aéreo, de acordo com as definições constantes do artigo 3.º, deve elaborar e entregar à Agência Portuguesa do Ambiente, I. P. (APA, I. P.), no prazo de 18 meses, os respetivos mapas estratégicos de ruído.
+8 - (Revogado.)
+
+9 - Os mapas estratégicos de ruído para todas as aglomerações são elaborados, aprovados e enviados à APA, I. P., até ao dia 30 de junho de 2026, e daí por diante de cinco em cinco anos, juntamente com a informação referida na portaria referida no n.º 1 do artigo 5.º, em formato compatível com o repositório de dados estabelecido na Decisão de Execução (UE) n.º 2021/1967 da Comissão, de 11 de novembro de 2021.
+
+10 - Os mapas estratégicos de ruído para todas as grandes infraestruturas de transporte aéreo, rodoviário e ferroviário são elaborados e enviados à APA, I. P., até ao dia 31 de março de 2026, e daí por diante de cinco em cinco anos, juntamente com a informação referida na portaria referida no n.º 1 do artigo 5.º, em formato compatível com o repositório de dados estabelecido na Decisão de Execução (UE) n.º 2021/1967 da Comissão, de 11 de novembro de 2021.
+
+11 - A APA, I. P., aprova os mapas estratégicos de ruído referidos no número anterior até 30 de junho do ano em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 84-A/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-a-2022-204552601), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136-A/2019 - Diário da República n.º 171/2019, 1º Suplemento, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-a-2019-124532100), em vigor a partir de 2019-09-07

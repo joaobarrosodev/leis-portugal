@@ -72,4 +72,6 @@ O ruído tem fortes componentes tonais;
 
 O ruído tem características impulsivas.
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 84-A/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-a-2022-204552601), em vigor a partir de 2022-12-10
+
 > Retificado pelo/a [Declaração de Rectificação n.º 57/2006 - Diário da República n.º 168/2006, Série I de 2006-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/57-2006-540393), produz efeitos a partir de 2006-08-05

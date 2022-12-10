@@ -119,3 +119,5 @@ Adicionalmente deve indicar-se o número estimado de habitações (em centenas) 
 Os contornos correspondentes aos 55 dB(A) e 65 dB(A) são igualmente apresentados num ou mais mapas que incluem informações sobre a localização de zonas urbanas abrangidas pelas áreas delimitadas por esses contornos.
 
 2.8 - Um resumo do plano de acção, com 10 páginas no máximo, que abranja todos os aspectos relevantes referidos no anexo V.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 84-A/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-a-2022-204552601), em vigor a partir de 2022-12-10

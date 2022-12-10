@@ -24,6 +24,12 @@ b) Aglomerações com mais de 100000 habitantes.
 
 8 - A execução das medidas de redução de ruído e acções incluídas nos planos de acção relativos às aglomerações é da responsabilidade de cada entidade gestora ou da concessionária da fonte de ruído em causa.
 
-9 - Sempre que um município ou uma infraestrutura de transporte rodoviário, ferroviário ou aéreo se constitua, respetivamente, aglomeração ou grande infraestrutura de transporte rodoviário, ferroviário ou aéreo, de acordo com as definições constantes do artigo 3.º, deve elaborar e entregar à APA, I. P., no prazo de 18 meses, após aprovação dos mapas estratégicos de ruído, os respetivos planos de ação.
+9 - Os planos de ação para todas as aglomerações, baseados nos mapas estratégicos de ruído relativos ao ano civil de 2021, são elaborados, aprovados e enviados à APA, I. P., até 18 de julho de 2024, e daí por diante de cinco em cinco anos, juntamente com a informação na portaria referida no n.º 1 do artigo 5.º, em formato compatível com o repositório de dados estabelecido na Decisão de Execução (UE) n.º 2021/1967 da Comissão, de 11 de novembro de 2021.
+
+10 - Os planos de ação para todas as grandes infraestruturas de transporte aéreo, rodoviário e ferroviário, baseados nos mapas estratégicos de ruído relativos ao ano civil de 2021, são elaborados e enviados à APA, I. P., até 18 de março de 2024, e daí por diante de cinco em cinco anos, juntamente com a informação indicada na portaria referida no n.º 1 do artigo 5.º, em formato compatível com o repositório de dados estabelecido na Decisão de Execução (UE) n.º 2021/1967 da Comissão, de 11 de novembro de 2021.
+
+11 - A APA, I. P., aprova os planos de ação referidos no número anterior até 18 de julho de 2024, e daí por diante de cinco em cinco anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 84-A/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-a-2022-204552601), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136-A/2019 - Diário da República n.º 171/2019, 1º Suplemento, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-a-2019-124532100), em vigor a partir de 2019-09-07
