@@ -24,7 +24,21 @@
 
 [Artigo 8.º — Acordos setoriais](artigo-0008.md)
 
-### Capítulo IV — Requisitos aplicáveis aos produtos de plástico de utilização única
+### Capítulo IV — Regime de Responsabilidade Alargada do Produtor
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 83/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2022-204502327), em vigor a partir de 2022-10-10
+
+[Artigo 8.º-A — Regime de responsabilidade alargada do produtor para determinados produtos de plástico de utilização única](artigo-0008-a.md)
+
+[Artigo 8.º-B — Custos a suportar pelos produtores](artigo-0008-b.md)
+
+[Artigo 8.º-C — Limpeza urbana](artigo-0008-c.md)
+
+[Artigo 8.º-D — Rede de recolha própria para produtos do tabaco](artigo-0008-d.md)
+
+### Capítulo V — Requisitos aplicáveis aos produtos de plástico de utilização única
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 83/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2022-204502327), em vigor a partir de 2022-12-10
 
 [Artigo 9.º — Requisitos de conceção de recipientes para bebidas](artigo-0009.md)
 
@@ -32,11 +46,15 @@
 
 [Artigo 11.º — Requisitos de marcação](artigo-0011.md)
 
-### Capítulo V — Recolha seletiva
+### Capítulo VI — Recolha seletiva
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 83/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2022-204502327), em vigor a partir de 2022-12-10
 
 [Artigo 12.º — Metas nacionais de recolha seletiva de garrafas](artigo-0012.md)
 
-### Capítulo VI — Sensibilização e prestação de informação
+### Capítulo VII — Sensibilização e prestação de informação
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 83/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2022-204502327), em vigor a partir de 2022-12-10
 
 [Artigo 13.º — Medidas de sensibilização](artigo-0013.md)
 
@@ -44,7 +62,9 @@
 
 [Artigo 15.º — Representante autorizado](artigo-0015.md)
 
-### Capítulo VII — Fiscalização e regime contraordenacional
+### Capítulo VIII — Fiscalização e regime contraordenacional
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 83/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2022-204502327), em vigor a partir de 2022-12-10
 
 [Artigo 16.º — Inspeção e fiscalização](artigo-0016.md)
 
@@ -56,7 +76,9 @@
 
 [Artigo 20.º — Apreensão cautelar](artigo-0020.md)
 
-### Capítulo VIII — Alterações legislativas
+### Capítulo IX — Alterações legislativas
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 83/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2022-204502327), em vigor a partir de 2022-12-10
 
 [Artigo 21.º — Alteração à Lei n.º 76/2019, de 2 de setembro](artigo-0021.md)
 
@@ -64,7 +86,9 @@
 
 [Artigo 23.º — Aditamento à Lei n.º 77/2019, de 2 de setembro](artigo-0023.md)
 
-### Capítulo IX — Disposições complementares, transitórias e finais
+### Capítulo X — Disposições complementares, transitórias e finais
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 83/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2022-204502327), em vigor a partir de 2022-12-10
 
 [Artigo 24.º — Estudo de suporte aos regimes de responsabilidade alargada do produtor](artigo-0024.md)
 
@@ -77,6 +101,10 @@
 [Artigo 28.º — Norma revogatória](artigo-0028.md)
 
 [Artigo 29.º — Republicação](artigo-0029.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo I — (a que se refere o n.º 1 do artigo 29.º)](anexo-i/anexo.md)
 
 ### Capítulo I — Disposições gerais
 
@@ -107,25 +135,3 @@
 [Artigo 11.º — Relatório de avaliação](anexo-i/artigo-0011.md)
 
 [Artigo 12.º — Entrada em vigor](anexo-i/artigo-0012.md)
-
-[Artigo 1.º — Objeto](anexo-ii/artigo-0001.md)
-
-[Artigo 2.º — Definições](anexo-ii/artigo-0002.md)
-
-[Artigo 3.º — Âmbito](anexo-ii/artigo-0003.md)
-
-[Artigo 4.º — Impedimento de disponibilização de plástico](anexo-ii/artigo-0004.md)
-
-[Artigo 5.º — Disponibilização de alternativa](anexo-ii/artigo-0005.md)
-
-[Artigo 6.º — Contraordenações](anexo-ii/artigo-0006.md)
-
-[Artigo 7.º — Fiscalização, instrução e decisão](anexo-ii/artigo-0007.md)
-
-[Artigo 7.º-A — Produto das coimas](anexo-ii/artigo-0007-a.md)
-
-[Artigo 8.º — Sensibilização dos consumidores](anexo-ii/artigo-0008.md)
-
-[Artigo 9.º — Regulamentação](anexo-ii/artigo-0009.md)
-
-[Artigo 10.º — Entrada em vigor](anexo-ii/artigo-0010.md)
