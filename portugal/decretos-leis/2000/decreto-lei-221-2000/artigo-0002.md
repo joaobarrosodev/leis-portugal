@@ -4,13 +4,13 @@ Para efeitos do presente diploma entende-se por:
 
 a) (Revogada.)
 
-b) «Instituição de crédito» uma instituição tal como definida no artigo 2.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro, incluindo as instituições enumeradas no seu artigo 3.º;
+b) 'Instituição de crédito' uma instituição tal como definida no artigo 1.º-A do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, incluindo as instituições enumeradas no seu artigo 3.º;
 
-c) 'Empresa de investimento' uma empresa tal como definida no n.º 4 do artigo 199.º-A do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro;
+c) 'Empresa de investimento' uma empresa que, não sendo instituição de crédito, preste serviços e atividades de investimento nos termos do Regime das Empresas de Investimento, aprovado pelo Decreto-Lei n.º 109-H/2021, de 10 dezembro;
 
 d) «Instituição» uma instituição de crédito, uma empresa de investimento, um organismo público ou empresa que beneficie de garantia estatal, ou qualquer empresa estrangeira com funções idênticas às instituições de crédito ou às empresas de investimento, que participe num sistema e que seja responsável pela execução das obrigações financeiras decorrentes de ordens de transferência emitidas no âmbito desse sistema;
 
-e) «Contraparte central» uma entidade intermediária entre as instituições de um sistema, actuando como contraparte exclusiva dessas instituições no que respeita às ordens de transferência;
+e) 'Contraparte central' ou 'CCP' uma CCP na aceção do ponto 1 do artigo 2.º do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012;
 
 f) «Agente de liquidação» entidade na qual são abertas as contas para a liquidação de obrigações no quadro dos sistemas;
 
@@ -31,5 +31,7 @@ n) 'Conta de liquidação' conta aberta num banco central, num agente de liquida
 o) (Revogada.)
 
 p) 'Compensação' a conversão de créditos e obrigações decorrentes de ordens de transferência que um ou mais participantes emitem a favor de outro ou outros participantes, ou que dele ou deles recebem, num único crédito (líquido ou numa única obrigação líquida, de forma que apenas será exigível esse crédito líquido ou devida essa obrigação líquida).
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 85/2011 - Diário da República n.º 123/2011, Série I de 2011-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2011-670530), em vigor a partir de 2011-07-04

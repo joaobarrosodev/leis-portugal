@@ -18,12 +18,16 @@ d) Uma câmara de compensação;
 
 e) Um operador de sistema; ou
 
-f) Um participante indirecto.
+f) Um membro compensador de uma CCP autorizada nos termos do artigo 17.º do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012; ou
+
+g) Um participante indirecto.
 
 3 - O participante indirecto só é considerado participante de um sistema se o Banco de Portugal entender, nos casos dos sistemas referidos na alínea a) do n.º 1, que a qualidade de participante se justifica em razão do risco sistémico e desde que o participante seja conhecido do sistema.
 
 4 - Um participante é indirecto sempre que se encontre ligado a outro participante num sistema por uma relação contratual, notificada ao operador do sistema de acordo com as regras deste, sendo-lhe permitido executar ordens de transferência através do sistema do participante.
 
 5 - A qualidade de participante indirecto nos termos do número anterior depende da responsabilidade pela introdução das ordens de transferência no sistema referidas se manter no participante.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 85/2011 - Diário da República n.º 123/2011, Série I de 2011-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2011-670530), em vigor a partir de 2022-07-04
