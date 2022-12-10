@@ -26,4 +26,12 @@ iv) Pagamento de remunerações variáveis ou de benefícios discricionários de
 
 2 - As instituições de crédito mantêm procedimentos que garantam o cálculo rigoroso do montante dos lucros distribuíveis e do montante máximo distribuível, assegurando igualmente a demonstração desse rigor a pedido do Banco de Portugal.
 
+3 - A instituição de crédito que não cumpra o requisito de reserva para rácio de alavancagem e pretenda efetuar algum dos atos referidos no n.º 1, notifica o Banco de Portugal e presta-lhe a informação:
+
+a) Referida no n.º 1, com exceção do nível de fundos próprios de nível 2; e
+
+b) Sobre o montante máximo distribuível relativo ao rácio de alavancagem calculado nos termos dos n.os 5 e 6 do artigo anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23, produz efeitos a partir de 2016-01-01

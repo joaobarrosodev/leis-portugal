@@ -1,14 +1,14 @@
-###### Artigo 145.º-V — Aplicação da medida de recapitalização interna
+###### Artigo 145.º-V — Aplicação e efeitos da medida de recapitalização interna
 
 1 - Para efeitos da aplicação dos poderes previstos nos n.os 1 e 2 do artigo anterior, o Banco de Portugal determina, de forma agregada, com base na avaliação prevista no artigo 145.º-H:
 
-a) O montante no qual o valor nominal dos créditos elegíveis deve ser reduzido de modo a garantir que os capitais próprios da instituição de crédito sejam iguais a zero; e
+a) O montante de redução do valor nominal dos créditos incluídos no âmbito da recapitalização interna para garantir que os capitais próprios da instituição de crédito objeto de resolução sejam iguais a zero;
 
-b) O montante de créditos elegíveis que devem ser convertidos em capital social mediante a emissão de ações ordinárias ou de títulos representativos do capital social de modo a garantir o cumprimento do rácio de fundos próprios principais de nível 1 da instituição de crédito objeto de resolução ou da instituição de transição que lhe permita manter a autorização para o exercício da sua atividade durante pelo menos um ano e obter financiamento de forma autónoma e em condições sustentáveis junto dos mercados financeiros.
+b) O montante de conversão de créditos incluídos no âmbito da recapitalização interna em capital social, mediante a emissão de ações ordinárias ou de títulos representativos do capital social, para atingir um rácio de fundos próprios principais de nível 1 da instituição de crédito objeto de resolução ou da instituição de transição que lhe permita manter a autorização para o exercício da sua atividade durante, pelo menos, um ano e obter financiamento de forma autónoma e em condições sustentáveis junto dos mercados financeiros.
 
 2 - A determinação prevista na alínea a) do número anterior tem em conta o disposto no n.º 7 do artigo 145.º-Q e no n.º 10 do artigo 145.º-T.
 
-3 - O Banco de Portugal aplica os poderes previstos nos n.os 1 e 2 do artigo anterior de acordo com a graduação de créditos em caso de insolvência.
+3 - O Banco de Portugal aplica a medida de recapitalização interna de acordo com a graduação de créditos em caso de insolvência, não podendo o valor nominal de uma classe de créditos ser reduzido, ou uma classe de créditos ser convertida em capital social, enquanto aqueles poderes não forem exercidos em relação às classes de créditos hierarquicamente inferior de acordo com aquela graduação.
 
 4 - Na aplicação dos poderes previstos nos n.os 1 e 2 do artigo anterior, aplica-se, com as devidas adaptações, o disposto no artigo 145.º-J.
 
@@ -25,5 +25,11 @@ a) Metodologias adequadas para determinar o valor das categorias de instrumentos
 b) Princípios para determinar o momento relevante no qual deve ser estabelecido o valor de uma posição sobre instrumentos financeiros derivados; e
 
 c) Metodologias adequadas para comparar a perda de valor que decorreria da liquidação dos instrumentos financeiros derivados e da aplicação dos poderes previstos nos n.os 1 e 2 do artigo anterior a esses instrumentos com o montante das perdas que esses instrumentos sofreriam por força da aplicação da medida de recapitalização interna.
+
+9 - Após a aplicação dos poderes previstos nos n.os 1 e 2 do artigo 145.º-U, extingue-se a parte dos créditos incluídos no âmbito da recapitalização interna que tenha sido reduzida ao abrigo desses poderes, deixando o seu pagamento ou quaisquer outras obrigações não vencidas relacionadas com o mesmo de ser exigível.
+
+10 - O montante correspondente ao crédito incluído no âmbito da recapitalização interna que não tenha sido reduzido ao abrigo dos n.os 1 e 2 do artigo 145.º-U mantém-se em dívida nos termos contratuais aplicáveis, sem prejuízo de qualquer alteração do montante dos juros devido e de qualquer outra alteração das condições que o Banco de Portugal possa determinar nos termos do disposto na alínea j) do n.º 1 do artigo 145.º-AB.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31

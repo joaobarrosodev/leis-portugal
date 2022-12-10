@@ -6,13 +6,13 @@
 
 a) Idoneidade do proposto adquirente, tendo especialmente em consideração o disposto no artigo 30.º-D se se tratar de uma pessoa singular;
 
-b) Idoneidade, qualificação profissional, independência e disponibilidade dos membros do órgão de administração da instituição de crédito, a designar em resultado da aquisição projetada, nos termos do disposto nos artigos 30.º a 33.º-A;
+b) Idoneidade, qualificação profissional, independência e disponibilidade de qualquer membro do órgão de administração da instituição de crédito, a designar em resultado da aquisição projetada, nos termos do disposto nos artigos 30.º a 33.º-A;
 
 c) Solidez financeira do proposto adquirente, designadamente em função do tipo de actividade exercida ou a exercer na instituição de crédito;
 
 d) Capacidade da instituição de crédito para cumprir de forma continuada os requisitos prudenciais aplicáveis, tendo especialmente em consideração, caso integre um grupo, a existência de uma estrutura que permita o exercício de uma supervisão efectiva, a troca eficaz de informações entre as autoridades competentes e a determinação da repartição de responsabilidades entre as mesmas;
 
-e) Existência de razões suficientes para suspeitar que, relacionada com a aquisição projectada, teve lugar, está em curso ou foi tentada uma operação susceptível de configurar a prática de actos de branqueamento de capitais ou de financiamento do terrorismo, na acepção do artigo 1.º da Directiva n.º 2005/60/CE, do Parlamento Europeu e do Conselho, de 26 de Outubro, ou que a aquisição projectada poderá aumentar o respectivo risco de ocorrência.
+e) Existência de razões suficientes para suspeitar que, relacionada com a aquisição projetada, teve lugar, está em curso ou foi tentada uma operação suscetível de configurar a prática de atos de branqueamento de capitais ou de financiamento do terrorismo, na aceção do artigo 1.º da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, ou que a aquisição projetada pode aumentar o respetivo risco de ocorrência.
 
 3 - O Banco de Portugal pode solicitar ao proposto adquirente, por escrito, elementos e informações complementares, bem como realizar as averiguações que considere necessárias, até ao 50.º dia útil do prazo previsto no número seguinte.
 
@@ -39,6 +39,8 @@ b) Pode divulgar ao público as razões que fundamentam a oposição, por sua in
 10 - Quando não deduza oposição, o Banco de Portugal poderá fixar prazo razoável para a realização da operação projectada, entendendo-se, nos casos em que nada disser, que aquele é de um ano.
 
 11 - Na decisão do Banco de Portugal devem ser indicadas as eventuais observações ou reservas expressas pela autoridade competente no âmbito do processo de cooperação previsto no artigo 103.º-A.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

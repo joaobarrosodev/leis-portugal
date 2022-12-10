@@ -30,6 +30,10 @@ b) Avaliar periodicamente a adequação dos procedimentos de governação e moni
 
 6 - Sem prejuízo do disposto nos números anteriores, os relatórios de controlo de cumprimento dirigidos aos órgãos de administração e de fiscalização devem incluir informação sobre os depósitos e os produtos de crédito criados e comercializados pela instituição de crédito e a respetiva estratégia de comercialização, devendo ser disponibilizados ao Banco de Portugal, mediante solicitação deste.
 
+7 - Os membros dos órgãos de administração e fiscalização agem com honestidade, integridade e independência, para avaliar de forma crítica, efetiva e proativa as decisões da direção de topo, quando necessário, e fiscalizar e monitorizar efetivamente o processo de tomada de decisões de gestão.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
+
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

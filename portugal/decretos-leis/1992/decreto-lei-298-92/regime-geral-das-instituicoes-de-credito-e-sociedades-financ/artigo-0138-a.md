@@ -4,11 +4,13 @@
 
 a) Os requisitos relativos às reservas de fundos próprios especificados nas secções III a V do presente título;
 
-b) [Revogada];
+b) [Revogada.]
 
-c) O disposto no artigo 458.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013.
+c) O disposto nos artigos 124.º, 164.º e 458.º do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013.
 
-2 - Para efeitos do disposto no número anterior, o Banco de Portugal atua na função de autoridade macroprudencial nacional, nos termos da alínea c) do artigo 12.º da Lei n.º 5/98, de 31 de janeiro, alterada pelos Decretos-Leis n.os 118/2001, de 17 de abril, 50/2004, de 10 de março, 39/2007, de 20 de fevereiro, 31-A/2012, de 10 de fevereiro, e 142/2013, de 18 de outubro, e do artigo 2.º do Decreto-Lei n.º 228/2000, de 23 de setembro, alterado pelos Decretos-Leis n.os 211-A/2008, de 3 de novembro, e 143/2013, de 18 de outubro.
+2 - Para efeitos do disposto no número anterior, o Banco de Portugal atua na função de autoridade macroprudencial nacional, nos termos da alínea c) do artigo 12.º da Lei n.º 5/98, de 31 de janeiro, e do artigo 2.º do Decreto-Lei n.º 228/2000, de 23 de setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 

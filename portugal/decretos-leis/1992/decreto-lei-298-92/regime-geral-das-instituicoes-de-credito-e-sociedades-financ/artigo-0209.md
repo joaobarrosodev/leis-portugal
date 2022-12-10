@@ -8,10 +8,12 @@
 
 4 - Sem prejuízo de outras causas de suspensão ou de interrupção da prescrição, a prescrição do procedimento por contraordenação suspende-se a partir da notificação do despacho que procede ao exame preliminar do recurso da decisão que aplique sanção até à notificação da decisão final do recurso.
 
-5 - Quando as infrações sejam puníveis com coima até (euro) 1 500 000,00, tratando-se de pessoas coletivas, ou com coima até (euro) 500 000,00, tratando-se de pessoas singulares, a suspensão prevista no número anterior não pode ultrapassar 30 meses.
+5 - Quando se trate de infrações graves, a suspensão prevista no número anterior não pode ultrapassar 30 meses.
 
-6 - Quando as infrações sejam puníveis com coima superior a (euro) 1 500 000,00, tratando-se de pessoas coletivas, ou com coima superior a (euro) 500 000,00, tratando-se de pessoas singulares, a suspensão prevista no n.º 4 não pode ultrapassar os cinco anos.
+6 - Quando se trate de infrações especialmente graves, a suspensão prevista no n.º 4 não pode ultrapassar os cinco anos.
 
 7 - O prazo referido nos n.os 5 e 6 é elevado para o dobro se tiver havido recurso para o Tribunal Constitucional.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

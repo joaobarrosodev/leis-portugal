@@ -1,24 +1,26 @@
-###### Artigo 116.º-R — Âmbito do contrato de apoio financeiro intragrupo
+###### Artigo 116.º-R — Autorização da proposta de contrato de apoio financeiro intragrupo
 
-1 - As seguintes entidades podem celebrar entre si um contrato para a prestação de apoio financeiro às respetivas contrapartes relativamente às quais estejam preenchidos os requisitos para a aplicação de uma medida de intervenção corretiva previstos no artigo 141.º e os requisitos previstos nos artigos 116.º-V e 116.º-W:
+1 - A instituição de crédito-mãe na União Europeia ou em Portugal ou a empresa de investimento-mãe na União Europeia ou em Portugal apresenta ao Banco de Portugal, quando este seja a autoridade responsável pela supervisão em base consolidada, um pedido de autorização para a celebração de um contrato de apoio financeiro intragrupo.
 
-a) Instituições de crédito-mãe na União Europeia e em Portugal;
+2 - O pedido de autorização referido no número anterior é instruído com a minuta da proposta de contrato e com a identificação das partes.
 
-b) Empresas de investimento-mãe na União Europeia e em Portugal que exerça a atividade de negociação por conta própria ou as atividades de tomada firme de instrumentos e/ou colocação de instrumentos financeiros com garantia;
+3 - O Banco de Portugal remete uma cópia do pedido de autorização às autoridades de supervisão de cada filial que tenha sido proposta como parte do contrato de apoio financeiro intragrupo, tendo em vista a adoção de uma decisão conjunta no prazo de quatro meses a partir da receção do pedido de autorização.
 
-c) Instituições financeiras que sejam filiais de uma instituição de crédito, de uma empresa de investimento que exerça a atividade de negociação por conta própria ou as atividades de tomada firme de instrumentos financeiros e/ou colocação de instrumentos financeiros com garantia, ou de uma das entidades previstas nas alíneas d) e e), e que estejam abrangidas pela supervisão em base consolidada a que está sujeita a respetiva empresa-mãe;
+4 - A decisão conjunta prevista no número anterior tem em consideração o impacto potencial da execução do contrato de financiamento intragrupo na estabilidade financeira dos Estados-Membros onde o grupo tem atividade, incluindo quaisquer consequências a nível orçamental, e a compatibilidade dos termos da proposta de contrato com as condições legais para a prestação de apoio financeiro previstas no artigo 116.º-U.
 
-d) Companhias financeiras, companhias financeiras mistas e companhias mistas;
+5 - Durante o prazo previsto no n.º 3, o Banco de Portugal pode solicitar à Autoridade Bancária Europeia que auxilie as autoridades de supervisão na adoção de uma decisão conjunta.
 
-e) Companhias financeiras-mãe na União Europeia e em Portugal e companhias financeiras mistas-mãe na União Europeia e em Portugal;
+6 - Na ausência de uma decisão conjunta prevista no n.º 3, o Banco de Portugal toma uma decisão individual quanto ao pedido de autorização, tendo em conta os pareceres e reservas das autoridades de supervisão das filiais envolvidas no processo de decisão conjunta.
 
-f) Filiais em Portugal, noutros Estados-Membros ou países terceiros de entidades previstas nas alíneas anteriores que sejam instituições de crédito, empresas de investimento que exerçam a atividade de negociação por conta própria ou as atividades de tomada firme de instrumentos financeiros e/ou colocação de instrumentos financeiros com garantia ou instituições financeiras abrangidas pela supervisão em base consolidada da respetiva empresa-mãe.
+7 - Se o Banco de Portugal ou alguma das autoridades de supervisão das filiais envolvidas no processo de decisão conjunta tiver submetido à mediação da Autoridade Bancária Europeia, antes de decorrido o prazo referido no n.º 3, o diferendo que impossibilitou a adoção de uma decisão conjunta, o Banco de Portugal suspende a sua tomada de decisão nos termos do disposto no número anterior até que a Autoridade Bancária Europeia se pronuncie, devendo a sua decisão ser tomada em conformidade com a desta autoridade.
 
-2 - O disposto nos artigos 116.º-R a 116.º-Y não se aplica aos contratos financeiros intragrupo cujo financiamento não se destine a uma entidade relativamente à qual estejam preenchidos os requisitos para a aplicação de uma medida de intervenção corretiva previstos no artigo 141.º
+8 - Na ausência de uma decisão da Autoridade Bancária Europeia no prazo de um mês, o Banco de Portugal adota a sua decisão.
 
-3 - A celebração prévia de um contrato financeiro intragrupo não é condição para uma instituição de crédito desenvolver a sua atividade em Portugal nem para poder prestar apoio financeiro intragrupo a qualquer entidade do respetivo grupo em dificuldades financeiras, desde que respeitadas as normas legais e regulamentares aplicáveis.
+9 - O Banco de Portugal, como autoridade de supervisão da filial de um grupo que tenha sido proposta como parte num contrato de apoio financeiro intragrupo, participa no processo de decisão conjunta do pedido de autorização para a celebração daquele contrato, podendo submeter à mediação da Autoridade Bancária Europeia um diferendo que impossibilite a adoção de uma decisão conjunta antes de decorrido o prazo estabelecido no n.º 3.
 
-4 - O contrato só pode ser celebrado se relativamente a todas as suas partes, de acordo com a respetiva autoridade de supervisão, não estiverem preenchidos os requisitos para a aplicação de uma medida de intervenção corretiva ou os requisitos análogos estabelecidos na respetiva legislação quando a entidade do grupo não estiver sediada, autorizada ou estabelecida em Portugal.
+10 - O Banco de Portugal comunica às autoridades de resolução relevantes os contratos de apoio financeiro intragrupo que tenha autorizado ou em cujo processo de decisão conjunta tenha participado, bem como todas as alterações a esses contratos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 

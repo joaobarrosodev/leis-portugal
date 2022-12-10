@@ -12,19 +12,21 @@ d) Ter capital social não inferior ao mínimo legal, representado obrigatoriame
 
 e) Ter a sede principal e efetiva da administração situada em Portugal;
 
-f) Apresentar dispositivos sólidos em matéria de governo da sociedade, incluindo uma estrutura organizativa clara, com linhas de responsabilidade bem definidas, transparentes e coerentes;
+f) Dispor de sistemas sólidos em matéria de governo da sociedade, incluindo uma estrutura organizativa clara, com linhas de responsabilidade bem definidas, transparentes e coerentes;
 
-g) Organizar processos eficazes de identificação, gestão, controlo e comunicação dos riscos a que está ou possa vir a estar exposta;
+g) Dispor de processos eficazes de identificação, gestão, acompanhamento e comunicação dos riscos a que está ou possa vir a estar exposta;
 
 h) Dispor de mecanismos adequados de controlo interno, incluindo procedimentos administrativos e contabilísticos sólidos;
 
-i) Dispor de políticas e práticas de remuneração que promovam e sejam coerentes com uma gestão sã e prudente dos riscos;
+i) Dispor de políticas e práticas de remuneração que promovam e sejam consentâneas com uma gestão sã e prudente do risco, bem como neutras do ponto de vista do género;
 
-j) Ter nos órgãos de administração e fiscalização membros cuja idoneidade, qualificação profissional, independência e disponibilidade deem, quer a título Individual, quer ao nível dos órgãos no seu conjunto, garantias de gestão sã e prudente da instituição de crédito.
+j) Ter nos órgãos de administração e fiscalização membros cuja idoneidade, qualificação profissional, independência e disponibilidade deem, quer a título individual, quer ao nível dos órgãos no seu conjunto, garantias de gestão sã e prudente da instituição de crédito.
 
 2 - As condições previstas nas alíneas f) a i) do número anterior devem ser preenchidas de forma completa e proporcional aos riscos inerentes ao modelo de negócio e à natureza, nível e complexidade das atividades de cada instituição de crédito, devendo ser tomados em consideração os critérios técnicos previstos nos artigos 86.º-A, 86.º-B, 90.º-A a 90.º-C, 115.º-A a 115.º F, 115.º-H e 115.º-K a 115.º-V.
 
 3 - Na data da constituição, o capital social deve estar inteiramente subscrito e realizado em montante não inferior ao mínimo legal.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

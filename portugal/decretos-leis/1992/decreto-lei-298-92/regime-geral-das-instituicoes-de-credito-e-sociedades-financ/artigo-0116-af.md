@@ -8,4 +8,6 @@
 
 4 - O Banco de Portugal notifica a Autoridade Bancária Europeia sempre que aplique o disposto nos números anteriores.
 
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31

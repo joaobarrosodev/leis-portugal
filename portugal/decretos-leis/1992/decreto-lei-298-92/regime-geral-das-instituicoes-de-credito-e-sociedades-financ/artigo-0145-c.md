@@ -1,6 +1,6 @@
-###### Artigo 145.º-C — Finalidades das medidas de resolução
+###### Artigo 145.º-C — Finalidades da resolução
 
-1 - Na aplicação de medidas de resolução, o Banco de Portugal prossegue as seguintes finalidades:
+1 - A aplicação de medidas de resolução e o exercício de poderes previstos no presente capítulo prosseguem as seguintes finalidades:
 
 a) Assegurar a continuidade da prestação dos serviços financeiros essenciais para a economia;
 
@@ -19,6 +19,8 @@ e) Proteger os fundos e os ativos detidos pelas instituições de crédito em no
 4 - (Revogado.)
 
 5 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 

@@ -1,10 +1,10 @@
-###### Artigo 141.º — Medidas de intervenção correctiva
+###### Artigo 141.º — Medidas de intervenção corretiva
 
-1 - Quando uma instituição de crédito não cumpra, ou esteja em risco de não cumprir, normas legais ou regulamentares que disciplinem a sua atividade, o Banco de Portugal pode determinar a aplicação das seguintes medidas, num prazo que considere adequado, tendo em conta os princípios gerais enunciados no artigo 139.º:
+1 - Quando uma instituição de crédito não cumpra, ou esteja em risco de não cumprir, a legislação ou regulamentação da sua atividade, o Banco de Portugal pode determinar a aplicação das seguintes medidas, num prazo que considere adequado, tendo em conta os princípios gerais enunciados no artigo 139.º:
 
-a) Elaboração e apresentação, pelo órgão de administração da instituição de crédito, de um programa de ação que identifique e proponha soluções calendarizadas tendo em vista assegurar o cumprimento ou eliminar o risco de não cumprir normas legais ou regulamentares que disciplinem a sua atividade;
+a) Elaboração e apresentação, pelo órgão de administração da instituição de crédito, de um programa de ação que identifique e proponha soluções calendarizadas para cumprir a legislação ou regulamentação da atividade ou eliminar o risco de incumprimento;
 
-b) A execução, pelo órgão de administração, de mecanismos ou medidas estabelecidos no plano de recuperação ou a atualização, nos termos do disposto no n.º 7 do artigo 116.º-D, do referido plano quando as circunstâncias que motivaram a intervenção corretiva sejam distintas dos pressupostos previstos no plano de recuperação inicial e a execução de mecanismos ou medidas previstos no plano de recuperação atualizado, dentro de um prazo específico, tendo em vista assegurar o cumprimento ou eliminar o risco de não cumprir normas legais ou regulamentares que disciplinem a sua atividade.
+b) A execução, pelo órgão de administração, de mecanismos ou medidas estabelecidos no plano de recuperação ou a atualização, nos termos do disposto no n.º 1 do artigo 116.º-I, do referido plano quando as circunstâncias que motivaram a intervenção corretiva sejam distintas dos pressupostos previstos no plano de recuperação inicial e a execução de mecanismos ou medidas previstos no plano de recuperação atualizado, dentro de um prazo específico, para cumprir a legislação ou regulamentação da atividade ou eliminar o risco de não cumprimento;
 
 c) As medidas corretivas previstas no artigo 116.º-C;
 
@@ -36,7 +36,7 @@ p) Alterações nas estruturas funcionais da instituição de crédito, nomeadam
 
 q) Alteração na estratégia de gestão da instituição de crédito;
 
-r) Realização de inspeções no local visando reunir a informação necessária para atualizar o plano de resolução e preparar a eventual resolução da instituição de crédito, bem como para avaliar os seus ativos, passivos e elementos extrapatrimoniais nos termos do disposto no artigo 145.º-I;
+r) Realização de inspeções presenciais para recolher informação necessária para atualizar o plano de resolução e preparar a eventual resolução da instituição de crédito, bem como para avaliar os seus ativos, passivos e elementos extrapatrimoniais nos termos do disposto no artigo 145.º-H;
 
 s) Destituição e substituição de membros dos órgãos de administração e de fiscalização quando, por qualquer motivo, deixem de estar preenchidos os requisitos de idoneidade, qualificação profissional, independência ou disponibilidade, previstos no artigo 30.º;
 
@@ -52,7 +52,15 @@ c) O sistema de governo ou o órgão de administração da instituição de cré
 
 d) A organização contabilística ou o sistema de controlo interno da instituição de crédito apresentarem insuficiências graves que não permitam avaliar devidamente a situação patrimonial da instituição.
 
-3 - Os titulares de cargos de direção de topo, ou de outros cargos, que tenham cessado funções nos termos do disposto na alínea p) do n.º 1 devem fornecer de imediato todas as informações, bem como prestar a colaboração que lhes seja exigida pelo Banco de Portugal ou pela instituição de crédito quando esta o considere necessário.
+3 - Os titulares de cargos de direção de topo, ou de outros cargos, que tenham cessado funções nos termos do disposto na alínea p) do n.º 1 prestam de imediato todas as informações, bem como prestar a colaboração que lhes seja exigida pelo Banco de Portugal ou pela instituição de crédito quando esta o considere necessário.
+
+4 - Quando o Conselho Único de Resolução seja, nos termos da legislação aplicável, a autoridade de resolução da instituição de crédito em causa:
+
+a) O Banco de Portugal comunica-lhe, de imediato, qualquer decisão adotada nos termos do n.º 1;
+
+b) É-lhe comunicada a informação recolhida nos termos da alínea r) do n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 

@@ -1,35 +1,39 @@
 ###### Artigo 115.º-C — Política de remuneração
 
-1 - As instituições de crédito definem a política de remuneração aplicável, incluindo os benefícios discricionários de pensão, ao nível do grupo, da empresa-mãe e das filiais.
+1 - As instituições de crédito definem e implementam práticas remuneratórias decorrentes de políticas de remuneração sãs e prudentes para todos os seus colaboradores, consistentes com o respetivo perfil de risco e tolerância ao risco.
 
-2 - A política de remuneração abrange as seguintes categorias de colaboradores:
+2 - A política de remuneração abrange, pelo menos, as seguintes categorias de colaboradores cujas atividades profissionais têm um impacto significativo no perfil de risco da instituição de crédito:
 
 a) Os membros dos órgãos de administração e de fiscalização;
 
 b) A direção de topo;
 
-c) Os responsáveis pela assunção de riscos;
+c) Os responsáveis pelas unidades de negócios significativas da instituição de crédito;
 
-d) Os responsáveis pelas funções de controlo;
+d) Os responsáveis pelas funções de controlo interno;
 
-e) Os colaboradores cuja remuneração total os coloque no mesmo escalão de remuneração que o previsto para as categorias referidas nas alíneas a), b) ou c), desde que as respetivas atividades profissionais tenham um impacto material no perfil de risco da instituição de crédito.
+e) Os colaboradores que exerçam funções numa unidade de negócio significativa cuja atividade, devido à sua natureza, tem um impacto significativo no perfil de risco dessa unidade de negócio e tenham auferido, no exercício anterior, uma remuneração igual ou superior a 500 000 (euro) e igual ou superior à remuneração média atribuída aos membros dos órgãos de administração e fiscalização e da direção de topo da instituição.
 
-3 - A política de remuneração das instituições de crédito deve respeitar, de forma adequada à sua dimensão e organização interna e à natureza, ao âmbito e à complexidade das suas atividades, os seguintes requisitos:
+3 - A instituição de crédito define e aplica uma política de remuneração global, incluindo os salários e benefícios discricionários de pensão, das pessoas referidas no número anterior, de forma adequada à sua dimensão e organização interna e à natureza, ao âmbito e à complexidade das suas atividades, que:
 
-a) Promover e ser coerente com uma gestão de riscos sã e prudente e não incentivar a assunção de riscos superiores ao nível de risco tolerado pela instituição de crédito;
+a) Promove e é coerente com uma gestão de riscos sã e prudente, nomeadamente por não incentivar a assunção de riscos superior ao nível de risco tolerado pela instituição de crédito;
 
-b) Ser compatível com a estratégia empresarial da instituição de crédito, os seus objetivos, valores e interesses de longo prazo e incluir medidas destinadas a evitar conflitos de interesses;
+b) É compatível com a estratégia empresarial da instituição de crédito, os seus objetivos, valores e interesses de longo prazo e inclui medidas destinadas a evitar conflitos de interesses;
 
-c) Prever a independência dos colaboradores que exercem funções de controlo e de gestão de risco em relação às unidades de estrutura que controlam, atribuindo-lhes os poderes adequados e uma remuneração em função da realização dos objetivos associados às suas funções e de forma independente do desempenho das respetivas unidades de estrutura;
+c) Atribui uma remuneração aos colaboradores que desempenham funções de controlo interno em função da concretização dos objetivos associados às suas funções e de forma independente do desempenho das respetivas unidades de estrutura;
 
-d) Estabelecer que a remuneração dos colaboradores que desempenham funções de gestão do risco e controlo é fiscalizada diretamente pelo comité de remunerações ou, na falta deste, pelo órgão de fiscalização;
+d) Estabelece que a remuneração dos responsáveis pelas funções de controlo interno é fiscalizada diretamente pelo comité de remunerações ou, quando este não tenha sido constituído, pelo órgão de fiscalização;
 
-e) Distinguir de forma clara os critérios para a fixação da componente fixa da remuneração, fundamentados principalmente na experiência profissional relevante e na responsabilidade organizacional das funções do colaborador, e os critérios para a componente variável da remuneração, fundamentados no desempenho sustentável e adaptado ao risco da instituição de crédito, bem como no cumprimento das funções do colaborador para além do exigido.
+e) Distingue de forma clara os critérios para fixação da componente fixa da remuneração, fundamentados principalmente na experiência profissional relevante e na responsabilidade organizacional das funções exercidas, e os critérios para a componente variável da remuneração, fundamentados no desempenho sustentável e adaptado ao risco da instituição de crédito e no desempenho individual;
+
+f) É neutra do ponto de vista do género.
 
 4 - O órgão de administração ou o comité de remunerações, se existente, submete anualmente à aprovação da assembleia geral a política de remuneração respeitante aos colaboradores referidos na alínea a) do n.º 2.
 
 5 - O órgão de administração aprova e revê periodicamente a política de remuneração respeitante aos colaboradores referidos nas alíneas b) a e) do n.º 2.
 
 6 - A implementação da política de remuneração deve ser sujeita a uma análise interna centralizada e independente, com uma periodicidade mínima anual, a realizar pelo comité de remunerações, se existente, pelos membros não executivos do órgão de administração ou pelos membros do órgão de fiscalização, tendo como objetivo a verificação do cumprimento das políticas e procedimentos de remuneração adotados pelo órgão societário competente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

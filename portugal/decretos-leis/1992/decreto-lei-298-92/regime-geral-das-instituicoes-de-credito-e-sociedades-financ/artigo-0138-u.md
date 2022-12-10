@@ -1,23 +1,55 @@
 ###### Artigo 138.º-U — Reserva para risco sistémico
 
-1 - De modo a prevenir ou reduzir os riscos sistémicos ou macroprudenciais não cíclicos de longo prazo não cobertos pelo Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, que constituam um risco de perturbação do sistema financeiro suscetível de ter consequências negativas graves para o sistema financeiro e a economia nacional, o Banco de Portugal pode determinar às instituições de crédito sujeitas à sua supervisão, ou a um ou mais subconjuntos dessas instituições, a aplicação de uma reserva para risco sistémico constituída por fundos próprios principais de nível 1, em base individual, subconsolidada e consolidada.
+1 - O Banco de Portugal pode determinar às instituições de crédito sujeitas à sua supervisão, ou a um ou mais subconjuntos dessas instituições, a aplicação de uma reserva para risco sistémico a todas as posições em risco, ou a um subconjunto das posições em risco, constituída por fundos próprios principais de nível 1, em base individual, subconsolidada e consolidada:
 
-2 - Quando determinada pelo Banco de Portugal e sem prejuízo do disposto nos artigos seguintes, a reserva para risco sistémico é de pelo menos 1 % das posições em risco a que a reserva para risco sistémico se aplica nos termos do número seguinte.
+a) Para prevenir ou reduzir os riscos sistémicos ou macroprudenciais não cobertos pelo Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, ou pelas reservas contracíclicas e de G-SII ou O-SII; e
 
-3 - A reserva para risco sistémico pode ser aplicada às posições em risco situadas em Portugal, em países terceiros e noutros Estados-Membros da União Europeia, neste último caso sem prejuízo do disposto no n.º 3 do artigo 138.º-V e nos n.os 1 e 3 do artigo 138.º-W.
+b) Quando esses riscos sejam suscetíveis de perturbar o sistema financeiro com potenciais consequências graves para o sistema financeiro e a economia nacional.
 
-4 - A reserva para risco sistémico é determinada em intervalos de ajustamento gradual ou acelerado de 0,5 %, podendo introduzir-se diferentes requisitos para diferentes subconjuntos de instituições de crédito.
+2 - As instituições de crédito calculam a reserva para risco sistémico do seguinte modo:
 
-5 - Ao exigir a manutenção de uma reserva para risco sistémico, o Banco de Portugal respeita as seguintes condições:
+(ver documento original)
+
+3 - A reserva para risco sistémico pode ser aplicada:
+
+a) A todas as posições em risco situadas em Portugal;
+
+b) Às seguintes posições em risco setoriais situadas em Portugal:
+
+i) Todas as posições em risco sobre pessoas singulares garantidas por imóveis destinados a habitação;
+
+ii) Todas as posições em risco sobre pessoas singulares com exceção das especificadas na subalínea anterior;
+
+iii) Todas as posições em risco sobre pessoas coletivas garantidas por hipotecas sobre bens imóveis para fins comerciais;
+
+iv) Todas as posições em risco sobre pessoas coletivas com exceção das especificadas na subalínea anterior;
+
+c) A todas as posições em risco situadas noutros Estados-Membros, sem prejuízo do n.º 8 do artigo 138.º-V e do artigo 138.º-W;
+
+d) Às posições em risco setoriais, consoante identificadas na alínea b), situadas noutros Estados-Membros exclusivamente para permitir o reconhecimento de uma percentagem de reserva fixada por outro Estado-Membro nos termos do artigo 138.º-Z;
+
+e) Às posições em risco situadas em países terceiros;
+
+f) Aos subconjuntos de qualquer das categorias de posições em risco identificadas na alínea b).
+
+4 - A reserva para risco sistémico é determinada em intervalos de ajustamento de 0,5 %, ou múltiplos desse valor, podendo introduzir-se diferentes requisitos para diferentes subconjuntos de instituições de crédito e de posições em risco.
+
+5 - O Banco de Portugal só pode determinar a manutenção da reserva para risco sistémico nas seguintes condições:
 
 a) A reserva para risco sistémico não pode implicar efeitos adversos desproporcionados para a totalidade ou parte do sistema financeiro de outros Estados-Membros, ou da União Europeia no seu todo, que constituam ou criem um obstáculo ao funcionamento do mercado interno;
 
-b) A reserva para risco sistémico é revista pelo menos bianualmente.
+b) A reserva para risco sistémico é revista pelo menos bianualmente;
 
-6 - A reserva de fundos próprios exigida nos termos do n.º 3 é cumulativa com os requisitos previstos no artigo 92.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, no artigo 138.º-D e no artigo 138.º-E, e com os requisitos impostos nos termos da alínea a) do n.º 2 do artigo 116.º-C.
+c) A reserva para risco sistémico não pode ser utilizada para efeitos de riscos cobertos pelas reservas contracíclicas, O-SII e G-SII.
+
+6 - (Revogado.)
 
 7 - O incumprimento do disposto no n.º 1 sujeita as instituições de crédito às restrições previstas nos n.os 2 a 4 do artigo 138.º-AA.
 
 8 - Se a aplicação das restrições a que se refere o número anterior conduzir a uma melhoria insuficiente dos fundos próprios principais de nível 1 da instituição de crédito, à luz do risco sistémico relevante, o Banco de Portugal pode tomar medidas suplementares, quer nos termos dos seus poderes de supervisão quer mediante procedimentos contraordenacionais.
+
+9 - Quando o Banco de Portugal determine a reserva para risco sistémico com base em posições em risco noutros Estados-Membros, a reserva é fixada no mesmo nível para todas as posições em risco situadas na União Europeia, salvo se for fixada para reconhecer a percentagem da reserva para risco sistémico definida por outro Estado-Membro nos termos do artigo 138.º-Z.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23, produz efeitos a partir de 2014-11-23

@@ -1,11 +1,13 @@
 ###### Artigo 138.º-W — Procedimento de autorização relativo à reserva para risco sistémico
 
-1 - Sem prejuízo do disposto nos n.os 4 e 5 do artigo anterior, caso o Banco de Portugal determine uma percentagem de reserva para risco sistémico superior a 3 %, deve notificar desse facto a Comissão Europeia, o Comité Europeu do Risco Sistémico, a Autoridade Bancária Europeia, as autoridades competentes e designadas dos Estados-Membros interessados e as autoridades de supervisão dos países terceiros interessados, neste último caso se a reserva se aplicar às posições em risco situadas nesses países.
+1 - Caso determine uma percentagem ou percentagens para qualquer conjunto ou subconjunto de posições que resulte numa percentagem combinada de reserva em risco para risco sistémico superior a 5 %, o Banco de Portugal observa o procedimento de notificação previsto no artigo anterior e solicita a autorização da Comissão Europeia antes de aplicar uma reserva para risco sistémico.
 
-2 - Na notificação o Banco de Portugal cumpre o disposto no n.º 2 do artigo 138.º-V.
+2 - (Revogado.)
 
-3 - O Banco de Portugal implementa a percentagem de reserva para risco sistémico dois meses após a notificação prevista no n.º 1, salvo se a Comissão Europeia não se pronuncie ou não a autorize findo esse prazo.
+3 - (Revogado.)
 
-4 - Os procedimentos constantes dos números anteriores são aplicáveis a partir de 1 de janeiro de 2015, sempre que o Banco de Portugal determine uma percentagem de reserva para risco sistémico superior a 5 %, aplicável às posições em risco situadas em Portugal, podendo ser igualmente aplicável às posições em risco em países terceiros.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23, produz efeitos a partir de 2014-11-23

@@ -1,10 +1,12 @@
 ###### Artigo 196.º — Supervisão prudencial
 
-1 - Salvo o disposto em lei especial, o título VII é aplicável, com as necessárias adaptações, às sociedades financeiras com exceção dos artigos 91.º, 92.º, 116.º-D a 116.º-Z, 117.º a 117.º-B e 122.º a 124.º
+1 - Salvo o disposto em lei especial, o título vii é aplicável, com as necessárias adaptações, às sociedades financeiras com exceção dos artigos 91.º, 92.º, 116.º-G a 116.º-Z, 117.º a 117.º-B e 122.º a 124.º
 
-2 - As sociedades financeiras previstas nas subalíneas vii), viii) e x) da alínea b) do n.º 1 do artigo 6.º não estão sujeitas ao disposto nos artigos 102.º a 111.º, devendo os adquirentes de participações iguais ou superiores a 10 % do capital social ou dos direitos de voto de sociedade financeira não abrangida pelo título X-A comunicar esse facto ao Banco de Portugal, nos termos previstos no artigo 104.º, podendo nesta situação o Banco de Portugal exigir a prestação das informações a que se refere o n.º 5 do artigo 102.º e o n.º 3 do artigo 103.º e usar dos poderes previstos no artigo 106.º
+2 - As sociedades financeiras previstas nas subalíneas vii), viii) e x) da alínea b) do n.º 1 do artigo 6.º não estão sujeitas ao disposto nos artigos 102.º a 111.º, devendo os adquirentes de participações iguais ou superiores a 10 % do capital social ou dos direitos de voto de sociedade financeira não abrangida pelo título x-A comunicar esse facto ao Banco de Portugal, nos termos previstos no artigo 104.º, podendo nesta situação o Banco de Portugal exigir a prestação das informações a que se refere o n.º 5 do artigo 102.º e o n.º 3 do artigo 103.º e usar dos poderes previstos no artigo 106.º
 
 3 - Quando uma instituição financeira com sede no estrangeiro, que preste serviços ou disponha de escritório de representação em Portugal, exerça no País atividade de intermediação de instrumentos financeiros, a supervisão dessa atividade compete igualmente à Comissão do Mercado de Valores Mobiliários.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 

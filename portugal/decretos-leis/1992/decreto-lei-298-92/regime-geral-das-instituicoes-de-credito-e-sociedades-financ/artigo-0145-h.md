@@ -12,13 +12,13 @@ i) Verificação das condições para aplicar medidas de resolução ou para exe
 
 ii) Determinação das medidas de resolução adequadas a aplicar à instituição de crédito;
 
-iii) Medida da redução do capital social ou da diluição da participação social dos acionistas ou titulares de títulos representativos do capital social, nos termos do disposto no n.º 2 do artigo 145.º-J, bem como quanto à medida da redução do valor nominal dos créditos resultantes da titularidade dos demais instrumentos de fundos próprios ou da conversão daqueles créditos em capital social;
+iii) Medida da extinção ou da diluição das participações sociais dos acionistas ou titulares de títulos representativos do capital social, no caso de redução ou conversão de instrumentos de fundos próprios, nos termos do n.º 2 do artigo 145.º-J, bem como a medida da redução do valor nominal dos créditos resultantes da titularidade dos demais instrumentos de fundos próprios ou dos créditos elegíveis referidos no n.º 7 do artigo 145.º-I ou da conversão daqueles créditos em capital social;
 
 iv) Determinação dos direitos e obrigações, que constituam ativos, passivos, elementos extrapatrimoniais e ativos sob gestão, a transferir no âmbito da aplicação de medidas de resolução, bem como sobre o valor da eventual contrapartida a pagar à instituição de crédito objeto de resolução ou aos acionistas ou titulares de outros títulos representativos do capital social, nos termos do disposto no n.º 2 do artigo 145.º-Q e no n.º 4 do artigo 145.º-T;
 
 v) Determinação das condições que sejam consideradas condições comerciais, para efeitos do n.º 1 do artigo 145.º-N;
 
-vi) Medida da redução do valor nominal dos créditos elegíveis ou da conversão dos créditos elegíveis em capital social, nos termos do disposto nos n.os 1 e 2 do artigo 145.º-U.
+vi) Medida da redução do valor nominal dos créditos incluídos no âmbito da recapitalização interna ou da conversão desses créditos em capital social, nos termos do artigo 145.º-U.
 
 3 - A avaliação prevista no n.º 1 deve ser realizada com recurso a metodologias comummente aceites e deve basear-se em pressupostos prudentes e transparentes, que sejam o mais realistas possível e fundamentados de forma adequada e detalhada, nomeadamente quanto às taxas de incumprimento e à gravidade das perdas, não devendo pressupor qualquer apoio financeiro público extraordinário, a concessão pelo Banco de Portugal de liquidez em caso de emergência ou de liquidez em condições não convencionais quanto à prestação de garantias, prazos e taxas de juro.
 
@@ -71,6 +71,10 @@ c) A diferença entre os prejuízos a que se refere a alínea a) e os prejuízos
 17 - A avaliação prevista no n.º 1 ou a avaliação definitiva prevista na parte final do n.º 9 pode ser realizada pela mesma entidade independente que proceda à avaliação prevista no n.º 14, separada ou conjuntamente.
 
 18 - A entidade que realiza as avaliações previstas no n.º 1, na parte final do n.º 9 e no n.º 14 deve ser independente da instituição em causa, do Banco de Portugal e de qualquer autoridade pública.
+
+19 - O disposto nos números anteriores é igualmente aplicável, com as necessárias adaptações, ao exercício dos poderes de redução ou conversão previstos no artigo 145.º-I, quando exercidos isoladamente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 106/2019 - Diário da República n.º 153/2019, Série I de 2019-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2019-123891090), em vigor a partir de 2020-01-01
 

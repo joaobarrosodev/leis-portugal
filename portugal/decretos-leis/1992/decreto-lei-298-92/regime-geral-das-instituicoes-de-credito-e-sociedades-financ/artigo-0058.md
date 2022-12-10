@@ -12,11 +12,23 @@ c) Contas previsionais para cada um dos primeiros três anos de actividade da su
 
 d) Cópia do contrato de sociedade da instituição de crédito;
 
-e) Declaração de compromisso de que efectuará o depósito referido no n.º 2 do artigo seguinte.
+e) Declaração de compromisso de realização do depósito referido no n.º 2 do artigo 59.º
 
-3 - A autorização pode ser recusada nos casos referidos nas alíneas a), b) e e) do n.º 1 do artigo 20.º, bem como se o Banco de Portugal considerar insuficiente o sistema de supervisão a que a instituição de crédito estiver sujeita.
+3 - O Banco de Portugal pode recusar a autorização:
 
-4 - O Banco de Portugal notifica a Comissão Europeia, a Autoridade Bancária Europeia e o Comité Bancário Europeu das autorizações concedidas ao abrigo do disposto no n.º 1.
+a) Nos casos referidos nas alíneas a), b) e f) do n.º 1 do artigo 20.º;
+
+b) Se considerar que não estão verificados os requisitos previstos no presente artigo e no artigo anterior.
+
+4 - O Banco de Portugal notifica a Autoridade Bancária Europeia dos seguintes elementos:
+
+a) Todas as autorizações concedidas e quaisquer alterações subsequentes dessas autorizações;
+
+b) O total dos ativos e dos passivos das sucursais de instituições de crédito com sede num país terceiro, tal como periodicamente comunicado ao abrigo da alínea a) do n.º 1 do artigo 58.º-A;
+
+c) A designação do grupo do país terceiro ao qual pertence a sucursal autorizada.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 

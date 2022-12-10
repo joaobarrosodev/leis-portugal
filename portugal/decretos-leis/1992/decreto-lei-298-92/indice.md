@@ -20,7 +20,7 @@
 
 ## Título I — Disposições gerais
 
-[Artigo 1.º — Objeto](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0001.md)
+[Artigo 1.º — Objeto do diploma](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0001.md)
 
 [Artigo 1.º-A — Instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0001-a.md)
 
@@ -38,7 +38,7 @@
 
 [Artigo 6.º — Tipos de sociedades financeiras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0006.md)
 
-[Artigo 7.º — Actividade das sociedades financeiras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0007.md)
+[Artigo 7.º — Atividade das sociedades financeiras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0007.md)
 
 [Artigo 8.º — Princípio da exclusividade](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0008.md)
 
@@ -112,7 +112,7 @@
 
 [Artigo 29.º-A — Intervenção da Comissão do Mercado de Valores Mobiliários](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0029-a.md)
 
-[Artigo 29.º-B — Intervenção do Instituto de Seguros de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0029-b.md)
+[Artigo 29.º-B — Intervenção da Autoridade de Supervisão de Seguros e Fundos de Pensões](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0029-b.md)
 
 ### Capítulo III — Adequação dos membros dos órgãos de administração e fiscalização e dos titulares de funções essenciais nas instituições de crédito
 
@@ -150,7 +150,25 @@
 
 [Artigo 35.º-A — Dissolução voluntária](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0035-a.md)
 
-## Título III — Actividade no estrangeiro de instituições de crédito com sede em Portugal
+### Capítulo IV-A — Companhias financeiras e companhias financeiras mistas
+
+> Aditado pelo/a Artigo 9.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
+
+[Artigo 35.º-B — Autorização das companhias financeiras e das companhias financeiras mistas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0035-b.md)
+
+[Artigo 35.º-C — Instrução do pedido](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0035-c.md)
+
+[Artigo 35.º-D — Dispensa de autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0035-d.md)
+
+[Artigo 35.º-E — Decisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0035-e.md)
+
+[Artigo 35.º-F — Tomada de decisão conjunta](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0035-f.md)
+
+[Artigo 35.º-G — Decisões relativas a companhias financeiras mistas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0035-g.md)
+
+[Artigo 35.º-H — Aplicação de medidas de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0035-h.md)
+
+## Título III — Atividade no estrangeiro de instituições de crédito com sede em Portugal
 
 ### Capítulo I — Estabelecimento de sucursais e filiais
 
@@ -241,6 +259,8 @@
 [Artigo 57.º — Disposições aplicáveis](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0057.md)
 
 [Artigo 58.º — Autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0058.md)
+
+[Artigo 58.º-A — Dever de prestação de informação ao Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0058-a.md)
 
 [Artigo 59.º — Capital afecto](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0059.md)
 
@@ -338,6 +358,8 @@
 
 [Artigo 82.º — Cooperação com países terceiros](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0082.md)
 
+[Artigo 82.º-A — Cooperação com organismos internacionais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0082-a.md)
+
 [Artigo 83.º — Informações sobre riscos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0083.md)
 
 [Artigo 84.º — Violação do dever de segredo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0084.md)
@@ -347,6 +369,8 @@
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04
 
 [Artigo 85.º — Crédito a membros dos órgãos sociais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0085.md)
+
+[Artigo 85.º-A — Informação ao Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0085-a.md)
 
 [Artigo 86.º — Outras operações](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0086.md)
 
@@ -500,6 +524,12 @@
 
 [Artigo 115.º-W — Análise comparativa dos métodos internos de cálculo dos requisitos de fundos próprios](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-w.md)
 
+### Capítulo II-D — Sistema de comunicação de irregularidades
+
+> Aditado pelo/a Artigo 9.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2012-12-10
+
+[Artigo 115.º-X — Comunicação interna de irregularidades](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-x.md)
+
 ### Capítulo III — Supervisão
 
 #### Secção I — Supervisão em geral
@@ -510,51 +540,51 @@
 
 [Artigo 116.º-B — Critérios técnicos relativos à análise e avaliação pelo Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-b.md)
 
-[Artigo 116.º-C — Medidas correctivas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-c.md)
+[Artigo 116.º-C — Medidas corretivas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-c.md)
 
-[Artigo 116.º-D — Planos de recuperação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-d.md)
+[Artigo 116.º-D — Requisito de fundos próprios adicionais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-d.md)
 
-[Artigo 116.º-E — Obrigações simplificadas na elaboração dos planos de recuperação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-e.md)
+[Artigo 116.º-E — Orientações sobre fundos próprios adicionais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-e.md)
 
-[Artigo 116.º-F — Avaliação do plano de recuperação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-f.md)
+[Artigo 116.º-F — Notificação à autoridade de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-f.md)
 
-[Artigo 116.º-G — Desadequação do plano de recuperação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-g.md)
+[Artigo 116.º-G — Planos de recuperação individuais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-g.md)
 
-[Artigo 116.º-H — Plano de recuperação de grupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-h.md)
+[Artigo 116.º-H — Conteúdo e elementos do plano de recuperação individual](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-h.md)
 
-[Artigo 116.º-I — Avaliação do plano de recuperação de grupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-i.md)
+[Artigo 116.º-I — Revisão e atualização do plano de recuperação individual](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-i.md)
 
-[Artigo 116.º-J — Plano de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-j.md)
+[Artigo 116.º-J — Obrigações simplificadas na elaboração dos planos de recuperação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-j.md)
 
-[Artigo 116.º-K — Plano de resolução de grupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-k.md)
+[Artigo 116.º-K — Avaliação do plano de recuperação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-k.md)
 
-[Artigo 116.º-L — Âmbito do plano de resolução de grupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-l.md)
+[Artigo 116.º-L — Desadequação do plano de recuperação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-l.md)
 
-[Artigo 116.º-M — Deveres de comunicação de informação para elaboração dos planos de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-m.md)
+[Artigo 116.º-M — Plano de recuperação de grupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-m.md)
 
-[Artigo 116.º-N — Dispensa parcial do dever de comunicação de informação para elaboração dos planos de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-n.md)
+[Artigo 116.º-N — Conteúdo do plano de recuperação de grupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-n.md)
 
-[Artigo 116.º-O — Avaliação da resolubilidade de instituições de crédito e grupos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-o.md)
+[Artigo 116.º-O — Avaliação do plano de recuperação de grupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-o.md)
 
-[Artigo 116.º-P — Poderes para eliminar ou mitigar constrangimentos à resolubilidade das instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-p.md)
+[Artigo 116.º-P — Âmbito do contrato de apoio financeiro intragrupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-p.md)
 
-[Artigo 116.º-Q — Poderes para eliminar ou mitigar constrangimentos à resolubilidade de grupos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-q.md)
+[Artigo 116.º-Q — Objeto e conteúdo do contrato de apoio financeiro intragrupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-q.md)
 
-[Artigo 116.º-R — Âmbito do contrato de apoio financeiro intragrupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-r.md)
+[Artigo 116.º-R — Autorização da proposta de contrato de apoio financeiro intragrupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-r.md)
 
-[Artigo 116.º-S — Objeto e conteúdo do contrato de apoio financeiro intragrupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-s.md)
+[Artigo 116.º-S — Aprovação da proposta de contrato pelos acionistas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-s.md)
 
-[Artigo 116.º-T — Autorização da proposta de contrato de apoio financeiro intragrupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-t.md)
+[Artigo 116.º-T — Divulgação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-t.md)
 
-[Artigo 116.º-U — Aprovação da proposta de contrato pelos acionistas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-u.md)
+[Artigo 116.º-U — Condições para prestação de apoio financeiro intragrupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-u.md)
 
-[Artigo 116.º-V — Condições para prestação de apoio financeiro intragrupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-v.md)
+[Artigo 116.º-V — Decisão de prestar e de aceitar apoio financeiro intragrupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-v.md)
 
-[Artigo 116.º-W — Decisão de prestar e de aceitar apoio financeiro intragrupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-w.md)
+[Artigo 116.º-W — Notificação às autoridades de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-w.md)
 
 [Artigo 116.º-X — Oposição das autoridades de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-x.md)
 
-[Artigo 116.º-Y — Divulgação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-y.md)
+[Artigo 116.º-Y — Notificação e comunicação sobre a prestação de apoio financeiro intragrupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-y.md)
 
 [Artigo 116.º-Z — Dever de comunicação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-z.md)
 
@@ -576,7 +606,7 @@
 
 [Artigo 116.º-AI — Coerência das revisões, avaliações e medidas de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-ai.md)
 
-[Artigo 117.º — Sociedades gestoras de participações sociais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0117.md)
+[Artigo 117.º — Companhias financeiras, companhias financeiras mistas e gestoras de participações sociais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0117.md)
 
 [Artigo 117.º-A — Instituições de pagamento e instituições de moeda eletrónica](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0117-a.md)
 
@@ -650,7 +680,7 @@
 
 [Artigo 135.º-C — Processos de decisão conjunta](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0135-c.md)
 
-[Artigo 136.º — Colaboração do Instituto de Seguros de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0136.md)
+[Artigo 136.º — Cooperação com a Autoridade de Supervisão de Seguros e Fundos de Pensões](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0136.md)
 
 [Artigo 137.º — Colaboração com outras autoridades de supervisão de Estados-Membros da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0137.md)
 
@@ -665,6 +695,8 @@
 [Artigo 137.º-E — Consultas mútuas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0137-e.md)
 
 [Artigo 138.º — Colaboração com autoridades de supervisão de países terceiros](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138.md)
+
+[Artigo 137.º-F — Cooperação no contexto da prevenção do branqueamento de capitais e do financiamento do terrorismo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0137-f.md)
 
 ## Título VII-A — Reservas de Fundos Próprios
 
@@ -754,6 +786,126 @@
 
 [Artigo 138.º-AD — Plano de conservação de fundos próprios](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-ad.md)
 
+## Título VII-B — Planeamento da resolução e requisito mínimo de fundos próprios e créditos elegíveis
+
+> Aditado pelo/a Artigo 13.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
+
+### Capítulo I — Planos de resolução e avaliação da resolubilidade
+
+> Aditado pelo/a Artigo 13.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
+
+[Artigo 138.º-AE — Plano de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-ae.md)
+
+[Artigo 138.º-AF — Plano de resolução de grupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-af.md)
+
+[Artigo 138.º-AG — Âmbito do plano de resolução de grupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-ag.md)
+
+[Artigo 138.º-AH — Deveres de comunicação de informação para elaboração dos planos de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-ah.md)
+
+[Artigo 138.º-AI — Obrigações simplificadas e dispensa da elaboração de planos de resolução autónomos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-ai.md)
+
+[Artigo 138.º-AJ — Avaliação da resolubilidade](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-aj.md)
+
+[Artigo 138.º-AK — Redução ou eliminação de impedimentos à resolubilidade](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-ak.md)
+
+[Artigo 138.º-AL — Processo de decisão sobre redução ou eliminação de impedimentos à resolubilidade de grupos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-al.md)
+
+[Artigo 138.º-AM — Restrição de distribuições](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-am.md)
+
+[Artigo 138.º-AN — Montante máximo distribuível](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-an.md)
+
+### Capítulo II — Requisito mínimo de fundos próprios e créditos elegíveis
+
+> Aditado pelo/a Artigo 13.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
+
+#### Secção I — Disposições gerais
+
+> Aditado pelo/a Artigo 13.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
+
+[Artigo 138.º-AO — Requisito mínimo de fundos próprios e créditos elegíveis](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-ao.md)
+
+[Artigo 138.º-AP — Isenção do requisito de fundos próprios e créditos elegíveis](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-ap.md)
+
+[Artigo 138.º-AQ — Créditos elegíveis de entidades de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-aq.md)
+
+[Artigo 138.º-AR — Montante de fundos próprios e créditos elegíveis de filiais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-ar.md)
+
+#### Secção II — Determinação do requisito mínimo de fundos próprios e créditos elegíveis
+
+> Aditado pelo/a Artigo 13.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
+
+[Artigo 138.º-AS — Critérios gerais de determinação do requisito mínimo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-as.md)
+
+[Artigo 138.º-AT — Decisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-at.md)
+
+[Artigo 138.º-AU — Requisito mínimo de entidades de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-au.md)
+
+[Artigo 138.º-AV — Determinação do requisito mínimo de entidades de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-av.md)
+
+[Artigo 138.º-AW — Determinação do requisito mínimo de entidades de resolução com dimensão relevante](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-aw.md)
+
+[Artigo 138.º-AX — Requisito mínimo de instituições de importância sistémica global](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-ax.md)
+
+[Artigo 138.º-AY — Montante de fundos próprios e créditos elegíveis para o montante de subordinação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-ay.md)
+
+[Artigo 138.º-AZ — Montante de subordinação de entidades de resolução com dimensão relevante e de instituições de importância sistémica global](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-az.md)
+
+[Artigo 138.º-BA — Montante de subordinação do requisito mínimo de outras entidades de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-ba.md)
+
+[Artigo 138.º-BB — Disposições comuns](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-bb.md)
+
+[Artigo 138.º-BC — Requisito mínimo de fundos próprios e créditos elegíveis de filiais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-bc.md)
+
+[Artigo 138.º-BD — Determinação do requisito mínimo de filiais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-bd.md)
+
+[Artigo 138.º-BE — Dispensa](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-be.md)
+
+[Artigo 138.º-BF — Requisito mínimo de filiais de instituições de importância sistémica global estabelecidas num país terceiro](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-bf.md)
+
+#### Secção III — Períodos de transição
+
+> Aditado pelo/a Artigo 13.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
+
+[Artigo 138.º-BG — Determinação de períodos de transição](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-bg.md)
+
+#### Secção IV — Processos de decisão em caso de grupos
+
+> Aditado pelo/a Artigo 13.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
+
+[Artigo 138.º-BH — Decisão conjunta](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-bh.md)
+
+[Artigo 138.º-BI — Decisões conjuntas sobre instituições de importância sistémica global](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-bi.md)
+
+[Artigo 138.º-BJ — Decisões individuais sobre o requisito mínimo de entidades de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-bj.md)
+
+[Artigo 138.º-BK — Decisões individuais sobre o requisito mínimo de filiais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-bk.md)
+
+[Artigo 138.º-BL — Decisões individuais sobre o requisito mínimo de entidades de resolução e filiais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-bl.md)
+
+[Artigo 138.º-BM — Disposições comuns](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-bm.md)
+
+#### Secção V — Deveres de comunicação e divulgação
+
+> Aditado pelo/a Artigo 13.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
+
+[Artigo 138.º-BN — Deveres de comunicação das instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-bn.md)
+
+[Artigo 138.º-BO — Divulgação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-bo.md)
+
+[Artigo 138.º-BP — Comunicação à Autoridade Bancária Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-bp.md)
+
+#### Secção VI — Incumprimento do requisito mínimo
+
+> Aditado pelo/a Artigo 13.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
+
+[Artigo 138.º-BQ — Incumprimento do requisito mínimo de fundos próprios e créditos elegíveis](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-bq.md)
+
+#### Secção VII — Montante nominal mínimo de instrumentos financeiros
+
+> Aditado pelo/a Artigo 13.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
+
+[Artigo 138.º-BR — Distribuição e venda de instrumentos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-br.md)
+
 ## Título VIII — Intervenção correctiva, administração provisória e resolução
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
@@ -772,7 +924,7 @@
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 
-[Artigo 141.º — Medidas de intervenção correctiva](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0141.md)
+[Artigo 141.º — Medidas de intervenção corretiva](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0141.md)
 
 [Artigo 142.º — Plano de reestruturação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0142.md)
 
@@ -796,9 +948,9 @@
 
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
-[Artigo 145.º-C — Finalidades das medidas de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-c.md)
+[Artigo 145.º-C — Finalidades da resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-c.md)
 
-[Artigo 145.º-D — Princípios orientadores da aplicação de medidas de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-d.md)
+[Artigo 145.º-D — Princípios orientadores](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-d.md)
 
 [Artigo 145.º-E — Medidas de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-e.md)
 
@@ -808,15 +960,17 @@
 
 [Artigo 145.º-H — Avaliação para efeitos de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-h.md)
 
-#### Secção II — Redução ou conversão de instrumentos de fundos próprios
+#### Secção II — Poderes de redução ou de conversão de instrumentos de fundos próprios e créditos elegíveis
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
-[Artigo 145.º-I — Poderes de redução ou de conversão de instrumentos de fundos próprios](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-i.md)
+[Artigo 145.º-I — Poderes de redução ou de conversão de instrumentos de fundos próprios e créditos elegíveis](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-i.md)
 
 [Artigo 145.º-J — Procedimento geral](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-j.md)
 
-[Artigo 145.º-K — Aplicação em base consolidada](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-k.md)
+[Artigo 145.º-K — Procedimento de decisão em matéria de grupos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-k.md)
 
 #### Secção III — Medidas de resolução
 
@@ -842,11 +996,11 @@
 
 [Artigo 145.º-U — Recapitalização interna (bail-in)](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-u.md)
 
-[Artigo 145.º-V — Aplicação da medida de recapitalização interna](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-v.md)
+[Artigo 145.º-V — Aplicação e efeitos da medida de recapitalização interna](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-v.md)
 
 [Artigo 145.º-W — Plano de reorganização do negócio](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-w.md)
 
-[Artigo 145.º-X — Disposições complementares para a medida de recapitalização interna](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-x.md)
+[Artigo 145.º-X — Reconhecimento contratual da recapitalização interna](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-x.md)
 
 [Artigo 145.º-Y — Requisito mínimo de fundos próprios e créditos elegíveis para a recapitalização interna](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-y.md)
 
@@ -934,7 +1088,9 @@
 
 [Artigo 151.º — Filiais referidas no artigo 18.º](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0151.md)
 
-[Artigo 152.º — Instituições financeiras e companhias financeiras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0152.md)
+[Artigo 152.º — Âmbito subjetivo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0152.md)
+
+[Artigo 152.º-A — Regime aplicável às empresas de investimento](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0152-a.md)
 
 [Artigo 153.º — Sucursais de instituições não comunitárias](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0153.md)
 
@@ -1216,11 +1372,13 @@
 
 [Artigo 209.º — Prescrição](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0209.md)
 
+[Artigo 209.º-A — Decisão de não instauração do processo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0209-a.md)
+
 #### Secção II — Ilícitos em especial
 
-[Artigo 210.º — Coimas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0210.md)
+[Artigo 210.º — Infrações graves](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0210.md)
 
-[Artigo 211.º — Infracções especialmente graves](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0211.md)
+[Artigo 211.º — Infrações especialmente graves](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0211.md)
 
 [Artigo 211.º-A — Agravamento da coima](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0211-a.md)
 

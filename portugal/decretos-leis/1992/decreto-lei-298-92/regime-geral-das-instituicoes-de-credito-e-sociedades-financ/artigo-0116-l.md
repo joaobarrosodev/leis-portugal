@@ -1,50 +1,32 @@
-###### Artigo 116.º-L — Âmbito do plano de resolução de grupo
+###### Artigo 116.º-L — Desadequação do plano de recuperação
 
-1 - Os planos de resolução de grupo a que se refere o artigo anterior devem incluir um plano para a resolução do grupo no seu todo através da aplicação de medidas de resolução ao nível da empresa-mãe na União Europeia e um plano que preveja a separação do grupo e a aplicação de medidas de resolução às suas filiais.
+1 - Se a instituição de crédito não apresentar um plano de recuperação revisto ou se o Banco de Portugal considerar que o mesmo não corrige adequadamente as deficiências ou os potenciais impedimentos à sua execução e que não é possível corrigi-los através de alterações específicas ao plano de recuperação, o Banco de Portugal determina à instituição que indique, num prazo razoável, as alterações que pode introduzir na sua atividade para corrigir as referidas situações.
 
-2 - Os planos de resolução de grupo devem:
+2 - Se a instituição de crédito não indicar as alterações no prazo fixado ou se o Banco de Portugal entender que estas não são adequadas, o Banco de Portugal pode determinar-lhe, sem prejuízo da competência dos órgãos sociais da instituição, a execução das medidas que considere necessárias, adequadas e proporcionais à sua correção, tendo em consideração a gravidade das deficiências ou impedimentos identificados e o impacto dessas medidas na sua atividade, nomeadamente:
 
-a) Definir possíveis medidas de resolução a aplicar à empresa-mãe na União Europeia, às filiais da empresa-mãe na União Europeia e às filiais estabelecidas em países terceiros, às entidades referidas nas alíneas g) a m) do artigo 2.º-A estabelecidas na União Europeia, às instituições financeiras do grupo estabelecidas na União Europeia e que sejam filiais de uma instituição de crédito, de uma empresa de investimento que exerça a atividade de negociação por conta própria ou as atividades de tomada firme de instrumentos e/ou colocação de instrumentos financeiros com garantia, ou de uma das entidades previstas nas alíneas g) a m) do artigo 2.º-A, e que estejam abrangidas pela supervisão em base consolidada a que está sujeita a respetiva empresa-mãe;
+a) A redução do perfil de risco, incluindo o risco de liquidez;
 
-b) Conter a análise da medida em que os poderes e as medidas de resolução podem ser aplicados e exercidos de forma coordenada a entidades do grupo estabelecidas na União Europeia, incluindo medidas para facilitar a aquisição por terceiros do conjunto do grupo, de linhas de negócio ou atividades separadas desenvolvidas por uma ou várias entidades do grupo;
+b) Medidas tempestivas de reforço de fundos próprios;
 
-c) Identificar potenciais constrangimentos a uma resolução coordenada;
+c) A alteração da estratégia de financiamento de modo a reforçar a resiliência das linhas de negócio estratégicas e funções críticas;
 
-d) Caso um grupo inclua filiais estabelecidas em países terceiros, identificar mecanismos de cooperação e coordenação adequados com as autoridades relevantes desses países terceiros e as implicações da resolução na União Europeia;
+d) A revisão da estratégia empresarial, nomeadamente alterando a organização jurídico-societária, a estrutura de governo ou a estrutura operacional, ou as do grupo em que a instituição que se insere;
 
-e) Identificar medidas necessárias para facilitar a resolução do grupo quando estiverem reunidas as condições para a desencadear, nomeadamente a separação jurídica, económica e operacional de funções ou linhas de negócio específicas;
+e) A separação jurídica, ao nível do grupo em que a instituição se insere, entre as atividades financeiras e as atividades não financeiras;
 
-f) Definir medidas suplementares que se tencione aplicar na resolução do grupo;
+f) A segregação das atividades previstas nas alíneas a) a c) do n.º 1 do artigo 4.º das restantes atividades da instituição, na medida do possível e razoável;
 
-g) Identificar de que modo as medidas de resolução poderão ser financiadas e, se necessário, estabelecer princípios para a partilha de responsabilidades entre as fontes de financiamento nos diferentes Estados membros da União Europeia em causa que tenham por base critérios equitativos e equilibrados e tomem em consideração o disposto no artigo 145.º-AK e o impacto na estabilidade financeira daqueles Estados membros;
+g) A restrição das atividades, operações ou redes de balcões;
 
-h) Descrever detalhadamente a avaliação da resolubilidade efetuada nos termos do disposto no artigo 116.º-O.
+h) A redução do risco inerente às suas atividades, produtos e sistemas;
 
-3 - O plano de resolução do grupo deve ser elaborado no pressuposto de que, aquando da aplicação de medidas de resolução, não serão utilizados mecanismos de:
+i) A comunicação da informação adicional ao Banco de Portugal.
 
-a) Apoio financeiro público extraordinário, para além do apoio prestado pelo Fundo de Resolução e pelos restantes mecanismos nacionais de financiamento da resolução de cada uma das entidades que fazem parte do grupo;
+3 - Sem prejuízo do disposto no número anterior, o Banco de Portugal pode aplicar qualquer medida de intervenção corretiva prevista no artigo 141.º
 
-b) Cedência de liquidez em situação de emergência pelo Banco de Portugal ou por outros bancos centrais;
+4 - Se a instituição de crédito exercer uma atividade de intermediação financeira ou emitir instrumentos financeiros admitidos à negociação em mercado regulamentado, o Banco de Portugal comunica à Comissão do Mercado de Valores Mobiliários as medidas determinadas que possam ter impacto no exercício dessas atividades.
 
-c) Cedência de liquidez pelo Banco de Portugal ou por outros bancos centrais em condições não convencionais em termos de constituição de garantias, de prazo e de taxa de juro.
-
-4 - A empresa-mãe de um grupo sujeito a supervisão em base consolidada por parte do Banco de Portugal deve reportar a este o conjunto de informação elencado no n.º 1 do artigo seguinte, devendo essa informação ser relativa à própria empresa-mãe e a cada entidade do grupo, incluindo as referidas nas alíneas g) a m) do artigo 2.º-A.
-
-5 - O Banco de Portugal, como autoridade de resolução a nível do grupo, transmite as informações recebidas nos termos do disposto no número anterior, desde que sejam assegurados os requisitos de confidencialidade estabelecidos no artigo 145.º-AO:
-
-a) À Autoridade Bancária Europeia;
-
-b) Às autoridades de resolução das filiais do grupo;
-
-c) Às autoridades de resolução dos ordenamentos jurídicos em que estejam estabelecidas sucursais significativas, na medida em que tal seja relevante para essas sucursais;
-
-d) Às autoridades de supervisão relevantes referidas nos artigos 135.º-B e 137.º-B; e
-
-e) Às autoridades de resolução dos Estados membros da União Europeia onde se encontrem estabelecidas as entidades referidas nas alíneas g) a m) do artigo 2.º-A.
-
-6 - Relativamente às informações relativas a filiais do grupo estabelecidas em países terceiros, o Banco de Portugal, como autoridade de resolução a nível do grupo, apenas transmite essas informações com o consentimento da autoridade de supervisão ou da autoridade de resolução do país terceiro em causa.
-
-7 - O plano de resolução de um grupo não deve prever um impacto desproporcional em nenhum Estado membro da União Europeia.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 

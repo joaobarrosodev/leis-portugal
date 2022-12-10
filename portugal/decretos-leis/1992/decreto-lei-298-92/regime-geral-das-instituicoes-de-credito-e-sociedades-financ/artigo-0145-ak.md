@@ -12,33 +12,35 @@ b) Os prejuízos de cada entidade do grupo aquando da aplicação das medidas de
 
 c) Para cada entidade do grupo afetada, os prejuízos a suportar por cada categoria de acionistas e credores;
 
-d) O montante das contribuições a efetuar pelo Fundo de Garantia de Depósitos, nos termos do disposto no artigo 167.º-B, e pelos sistemas de garantia de depósitos dos Estados membros da União Europeia em que estão estabelecidas entidades do grupo abrangidas pelo programa de resolução, nos termos das suas legislações nacionais;
+d) O montante das contribuições a efetuar pelo Fundo de Garantia de Depósitos, nos termos do disposto no artigo 167.º-B, e pelos sistemas de garantia de depósitos dos Estados-Membros da União Europeia em que estão estabelecidas entidades do grupo abrangidas pelo programa de resolução, nos termos das suas legislações nacionais;
 
 e) A contribuição total de cada mecanismo de financiamento da resolução, bem como a descrição da finalidade e forma dessa contribuição;
 
-f) A base de cálculo do montante que cabe a cada um dos mecanismos de financiamento da resolução, dos Estados membros da União Europeia onde estão situadas as entidades do grupo afetadas;
+f) A base de cálculo do montante que cabe a cada um dos mecanismos de financiamento da resolução, dos Estados-Membros da União Europeia onde estão situadas as entidades do grupo afetadas;
 
-g) O montante que cabe a cada mecanismo nacional de financiamento da resolução dos Estados membros da União Europeia onde estão situadas as entidades do grupo afetadas e a forma dessa contribuição;
+g) O montante que cabe a cada mecanismo nacional de financiamento da resolução dos Estados-Membros da União Europeia onde estão situadas as entidades do grupo afetadas e a forma dessa contribuição;
 
-h) Se for o caso, o montante do empréstimo a contrair pelos mecanismos de financiamento da resolução dos Estados membros da União Europeia onde estão situadas as entidades do grupo afetadas;
+h) Se for o caso, o montante do empréstimo a contrair pelos mecanismos de financiamento da resolução dos Estados-Membros da União Europeia onde estão situadas as entidades do grupo afetadas;
 
-i) Calendarização para a intervenção dos mecanismos de financiamento dos Estados membros da União Europeia onde estão situadas as entidades do grupo afetadas, cujos prazos, se necessário, poderão ser alargados.
+i) Calendarização para a intervenção dos mecanismos de financiamento dos Estados-Membros da União Europeia onde estão situadas as entidades do grupo afetadas, cujos prazos, se necessário, poderão ser alargados.
 
-4 - Salvo disposição em contrário no plano de financiamento, a base de repartição da contribuição de cada mecanismo de financiamento da resolução é compatível com os princípios estabelecidos nos planos de resolução dos grupos previstos no artigo 116.º-K, e tem em conta, designadamente:
+4 - Salvo disposição em contrário no plano de financiamento, a base de repartição da contribuição de cada mecanismo de financiamento da resolução é compatível com os princípios estabelecidos nos planos de resolução dos grupos previstos no artigo 138.º-AF, e tem em conta, designadamente:
 
-a) Os ativos ponderados pelo risco e os ativos do grupo detidos pelas instituições de crédito, pelas empresas de investimento que exerçam a atividade de negociação por conta própria ou as atividades de tomada firme de instrumentos e/ou colocação de instrumentos financeiros com garantia, ou por uma das entidades previstas no n.º 1 do artigo 152.º, estabelecidas no Estado-Membro da União Europeia desse mecanismo de financiamento da resolução;
+a) Os ativos ponderados pelo risco e os ativos do grupo detidos pelas instituições de crédito, pelas empresas de investimento que exerçam a atividade de negociação por conta própria ou as atividades de tomada firme de instrumentos e/ou colocação de instrumentos financeiros com garantia, ou por uma das entidades previstas nas alíneas a) a c) do n.º 2 do artigo 152.º, estabelecidas no Estado-Membro da União Europeia desse mecanismo de financiamento da resolução;
 
-b) A proporção dos ativos do grupo detidos pelas instituições de crédito, pelas empresas de investimento que exerçam a atividade de negociação por conta própria ou as atividades de tomada firme de instrumentos e/ou colocação de instrumentos financeiros com garantia, ou por uma das entidades previstas no n.º 1 do artigo 152.º, estabelecidas no Estado-Membro da União Europeia desse mecanismo de financiamento da resolução;
+b) A proporção dos ativos do grupo detidos pelas instituições de crédito, pelas empresas de investimento que exerçam a atividade de negociação por conta própria ou as atividades de tomada firme de instrumentos e/ou colocação de instrumentos financeiros com garantia, ou por uma das entidades previstas nas alíneas a) a c) do n.º 2 do artigo 152.º, estabelecidas no Estado-Membro da União Europeia desse mecanismo de financiamento da resolução;
 
-c) Os prejuízos que determinadas entidades do grupo, supervisionadas no Estado membro da União Europeia desse mecanismo de financiamento da resolução, sofreram e, como tal, tornaram necessária a resolução do grupo; e
+c) Os prejuízos que determinadas entidades do grupo, supervisionadas no Estado-Membro da União Europeia desse mecanismo de financiamento da resolução, sofreram e, como tal, tornaram necessária a resolução do grupo; e
 
-d) Os recursos a disponibilizar pelo mecanismo de financiamento da resolução do Estado membro da União Europeia da autoridade de resolução a nível do grupo que, no âmbito do plano de financiamento, se espera que sejam utilizados para beneficiar diretamente as entidades do grupo estabelecidas nesse Estado membro.
+d) Os recursos a disponibilizar pelo mecanismo de financiamento da resolução do Estado-Membro da União Europeia da autoridade de resolução a nível do grupo que, no âmbito do plano de financiamento, se espera que sejam utilizados para beneficiar diretamente as entidades do grupo estabelecidas nesse Estado-Membro.
 
 5 - Sempre que o Banco de Portugal seja a autoridade de resolução a nível do grupo, o Fundo de Resolução é o mecanismo de financiamento do grupo e pode, nas condições definidas no n.º 4 do artigo 153.º-F, contrair empréstimos ou outras formas de apoio junto das instituições participantes, de instituições financeiras ou de terceiros.
 
-6 - Não sendo o Banco de Portugal a autoridade de resolução a nível do grupo, o Fundo de Resolução pode garantir os empréstimos contraídos pelo mecanismo de financiamento da resolução do Estado membro da autoridade de resolução a nível do grupo em termos semelhantes aos previstos no n.º 4 do artigo 153.º-F.
+6 - Não sendo o Banco de Portugal a autoridade de resolução a nível do grupo, o Fundo de Resolução pode garantir os empréstimos contraídos pelo mecanismo de financiamento da resolução do Estado-Membro da autoridade de resolução a nível do grupo em termos semelhantes aos previstos no n.º 4 do artigo 153.º-F.
 
 7 - As receitas ou os benefícios decorrentes da utilização do mecanismo de financiamento da resolução do grupo são afetos ao Fundo de Resolução de acordo com as suas contribuições para o financiamento da resolução do grupo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 

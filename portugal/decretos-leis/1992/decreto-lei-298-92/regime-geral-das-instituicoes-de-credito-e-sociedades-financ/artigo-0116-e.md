@@ -1,32 +1,50 @@
-###### Artigo 116.º-E — Obrigações simplificadas na elaboração dos planos de recuperação
+###### Artigo 116.º-E — Orientações sobre fundos próprios adicionais
 
-1 - O Banco de Portugal pode estabelecer que determinadas instituições de crédito estejam sujeitas a obrigações simplificadas relativamente a certos aspetos do plano de recuperação, nomeadamente o respetivo conteúdo e a frequência da sua atualização.
+1 - De acordo com as estratégias e os processos de autoavaliação previstos no artigo 115.º-J, as instituições de crédito mantêm o seu capital interno num nível adequado de fundos próprios que seja suficiente para cobrir todos os riscos a que estão expostas individualmente e para assegurar a absorção de potenciais perdas resultantes dos cenários de esforço, incluindo as identificadas no âmbito dos testes de esforço de supervisão.
 
-2 - Na determinação das obrigações simplificadas previstas no número anterior, o Banco de Portugal considera cumulativamente os seguintes critérios referentes à instituição de crédito, salvaguardando o princípio da proporcionalidade:
+2 - O Banco de Portugal revê periodicamente o nível de capital interno estabelecido por cada instituição de crédito nos termos do número anterior, no âmbito da análise e avaliação de supervisão, incluindo os resultados dos testes de esforço, determinando, para cada instituição de crédito, o nível global de fundos próprios que considera adequado.
 
-a) Natureza jurídica;
+3 - O Banco de Portugal comunica às instituições de crédito as suas orientações sobre fundos próprios adicionais correspondentes aos fundos próprios que, conforme o caso, são necessários para alcançar o nível global de fundos próprios que o Banco de Portugal considera adequado nos termos do número anterior, e excedem o montante de fundos próprios exigidos nos termos:
 
-b) Estrutura acionista;
+a) Dos requisitos de fundos próprios, de grandes riscos e alavancagem previstos, respetivamente nas partes III, IV e VII do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
 
-c) Prestação de serviços e exercício de atividades de investimento, previstos nos artigos 290.º e 291.º do Código dos Valores Mobiliários;
+b) Do rácio de reserva de alavancagem previsto no n.º 1-A do artigo 92.º do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
 
-d) Participação num sistema de proteção institucional ou noutros sistemas de solidariedade mutualizados;
+c) Dos requisitos de fundos próprios para titularizações previstos no capítulo 2 do Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017;
 
-e) Dimensão e importância sistémica, de acordo com o disposto nas alíneas a) e b) do n.º 2 do artigo 138.º-B;
+d) Do requisito combinado de fundos próprios e do requisito de fundos próprios adicionais previstos, respetivamente, na alínea g) do n.º 2 do artigo 138.º-B e na alínea a) do n.º 2 do artigo 116.º-C.
 
-f) Perfil de risco e modelo de negócio;
+4 - As orientações sobre fundos próprios adicionais:
 
-g) Âmbito, substituibilidade e complexidade das suas atividades, serviços ou operações desenvolvidos;
+a) São específicas para cada instituição de crédito; e
 
-h) Grau de interligação com outras instituições ou com o sistema financeiro em geral.
+b) Só podem cobrir os riscos contemplados pelos requisitos de fundos próprios adicionais na medida em que cubram aspetos desses riscos que não estejam cobertos por esses requisitos.
 
-3 - O Banco de Portugal pode dispensar, por aviso, as caixas de crédito agrícola mútuo associadas da Caixa Central de Crédito Agrícola Mútuo da apresentação de planos de recuperação nos termos do disposto no artigo anterior, devendo esta apresentar o plano de recuperação tendo por referência o Sistema Integrado do Crédito Agrícola Mútuo.
+5 - O cumprimento das orientações do Banco de Portugal sobre fundos próprios adicionais, para cobertura de outros riscos que não o risco de alavancagem excessiva, não pode ser efetuado com fundos próprios utilizados para cumprir os seguintes requisitos:
 
-4 - O Banco de Portugal pode especificar, por aviso, o modelo de análise dos critérios referidos no n.º 2 e os procedimentos de determinação de obrigações simplificadas.
+a) Os requisitos de fundos próprios principais de nível 1, de fundos próprios de nível 1 e de fundos próprios totais previstos, respetivamente, nas alíneas a), b) e c) do n.º 1 do artigo 92.º do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
 
-5 - O Banco de Portugal pode a qualquer momento revogar a decisão de aplicação de obrigações simplificadas relativas a certos aspetos do plano de recuperação nos termos do disposto nos n.os 1 e 3.
+b) O requisito de fundos próprios adicionais imposto pelo Banco de Portugal para cobertura de riscos que não o risco de alavancagem excessiva nos termos do artigo anterior; e
 
-6 - Sempre que o Banco de Portugal adote uma decisão nos termos do disposto nos n.os 1 ou 3, informa a Autoridade Bancária Europeia desse facto.
+c) O requisito combinado de reservas de fundos próprios previsto na alínea g) do n.º 2 do artigo 138.º-B.
+
+6 - O cumprimento das orientações do Banco de Portugal sobre fundos próprios adicionais, para cobertura do risco de alavancagem excessiva, não pode ser efetuado com fundos próprios utilizados para cumprir o:
+
+a) Requisito de fundos próprios relativo ao rácio de alavancagem previsto na alínea d) do n.º 1 do artigo 92.º do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
+
+b) Requisito imposto pelo Banco de Portugal no contexto do artigo anterior para cobertura do risco de alavancagem excessiva; e
+
+c) Requisito de reserva para rácio de alavancagem referida no n.º 1-A do artigo 92.º do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013.
+
+7 - O disposto nos artigos 138.º-AA e 138.º-AB não é aplicável em caso de inobservância das orientações do Banco de Portugal sobre fundos próprios adicionais quando a instituição de crédito cumpra:
+
+a) Os requisitos de fundos próprios em matéria de requisitos de fundos próprios, de grandes riscos, alavancagem e titularizações aplicáveis, respetivamente, ao abrigo das partes III, IV e VII do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, e do capítulo 2 do Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017;
+
+b) O requisito de fundos próprios adicionais previsto na alínea a) do n.º 2 do artigo 116.º-C;
+
+c) Se pertinente, o requisito combinado de reservas de fundos próprios ou o requisito de reserva para rácio de alavancagem referido referidos, respetivamente na alínea g) do n.º 2 do artigo 138.º-B e no n.º 1-A do artigo 92.º do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 

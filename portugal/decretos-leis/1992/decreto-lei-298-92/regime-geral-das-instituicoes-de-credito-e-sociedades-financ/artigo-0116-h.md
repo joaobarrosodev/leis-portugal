@@ -1,32 +1,52 @@
-###### Artigo 116.º-H — Plano de recuperação de grupo
+###### Artigo 116.º-H — Conteúdo e elementos do plano de recuperação individual
 
-1 - A empresa-mãe na União Europeia de um grupo sujeito a supervisão em base consolidada pelo Banco de Portugal deve apresentar a este um plano de recuperação tendo por referência o grupo no seu todo, identificando as medidas cuja execução pode ser necessária ao nível da empresa-mãe e de cada uma das filiais integradas no respetivo perímetro de supervisão em base consolidada.
+1 - O plano de recuperação contém, pelo menos, os seguintes elementos:
 
-2 - O plano de recuperação de grupo visa alcançar a estabilidade de um grupo no seu todo, ou de alguma das instituições do grupo, quando estejam em situação de esforço, de modo a resolver ou a eliminar as causas dessa perturbação e a restabelecer a situação financeira do grupo ou das instituições em causa, tendo simultaneamente em conta a situação financeira de outras entidades do grupo.
+a) Síntese dos seus principais elementos, uma análise estratégica e uma síntese da capacidade de recuperação global da instituição de crédito;
 
-3 - Quando o Banco de Portugal for a autoridade supervisão responsável pela supervisão de filiais de uma empresa-mãe de um grupo com sede num país terceiro ou na União Europeia, pode exigir-lhes a elaboração e a apresentação de um plano de recuperação em base individual, nos casos em que por decisão conjunta com a autoridade de supervisão em base consolidada se verifique a relevância desse plano no contexto do plano do grupo ou, na falta de decisão conjunta nesse sentido, a relevância seja entendida num contexto de importância sistémica em âmbito doméstico.
+b) Síntese das alterações significativas ocorridas na instituição de crédito desde a apresentação do anterior plano de recuperação;
 
-4 - Sem prejuízo do disposto no artigo 81.º, o Banco de Portugal, quando for a autoridade de supervisão responsável pela supervisão do grupo em base consolidada, comunica, quando for o caso, o plano de recuperação de grupo:
+c) Um plano de comunicação e divulgação que descreva a forma como a instituição de crédito tenciona gerir eventuais reações negativas dos mercados financeiros;
 
-a) Às autoridades de supervisão relevantes referidas nos artigos 135.º-B e 137.º-B;
+d) Medidas de reforço do capital e da liquidez necessárias para assegurar ou restabelecer a viabilidade e a situação financeira da instituição de crédito;
 
-b) Às autoridades de supervisão dos Estados membros da União Europeia em que estão estabelecidas sucursais significativas, na medida em que tal seja relevante para cada sucursal;
+e) Calendário provável para a execução de cada aspeto significativo do plano;
 
-c) Às autoridades de resolução das filiais.
+f) Descrição pormenorizada de qualquer constrangimento significativo à execução tempestiva e eficaz do plano, incluindo a consideração do impacto sobre o grupo, os clientes e as demais contrapartes;
 
-5 - O plano de recuperação de grupo, bem como o plano elaborado para cada uma das filiais naquele integradas incluem:
+g) Identificação das suas funções críticas;
 
-a) Os elementos especificados no artigo 116.º-D;
+h) Descrição pormenorizada dos processos para determinação do valor e da viabilidade comercial das linhas de negócio estratégicas, operações e ativos da instituição de crédito;
 
-b) Os mecanismos que assegurem a coordenação e a coerência das medidas a tomar a nível da empresa-mãe na União Europeia, das entidades referidas nas alíneas g) a m) do artigo 2.º-A estabelecidas na União Europeia, das instituições financeiras do grupo estabelecidas na União Europeia e que sejam filiais de uma instituição de crédito, de uma empresa de investimento que exerça a atividade de negociação por conta própria ou as atividades de tomada firme de instrumentos financeiros e/ou colocação de instrumentos financeiros com garantia, ou de uma das entidades previstas nas alíneas g) a m) do artigo 2.º-A e que estejam abrangidas pela supervisão em base consolidada a que está sujeita a respetiva empresa-mãe, bem como as medidas a tomar ao nível das filiais e, se aplicável, ao nível das sucursais significativas;
+i) Descrição pormenorizada da forma como o planeamento da recuperação é integrado na sua estrutura de governo, bem como as políticas e procedimentos de preparação, aprovação e execução do plano de recuperação e a identificação das pessoas na organização responsáveis pela sua preparação e execução;
 
-c) Quando aplicável, as medidas adotadas para apoio financeiro intragrupo nos termos de um contrato de apoio financeiro intragrupo celebrado ao abrigo do disposto no artigo 116.º-R e seguintes;
+j) Mecanismos e medidas para conservar ou restabelecer os seus fundos próprios;
 
-d) As diversas opções de recuperação que estabeleçam as medidas a adotar nos cenários previstos no n.º 3 do artigo 116.º-D, incluindo os constrangimentos existentes à aplicação das medidas de recuperação no seio do grupo, nos termos do disposto na alínea f) do n.º 2 do mesmo artigo, inclusive ao nível das entidades abrangidas pelo plano, ou impedimentos operacionais ou jurídicos relevantes a uma transferência rápida de fundos próprios ou à reestruturação de passivos ou ativos no seio do grupo.
+k) Mecanismos e medidas para garantir que a instituição de crédito tem acesso adequado a fontes de financiamento de contingência de modo a assegurar que pode continuar a exercer as suas atividades e cumprir as suas obrigações à medida que as mesmas se vençam, nomeadamente potenciais fontes de liquidez, uma avaliação dos ativos disponíveis para prestar em garantia e uma avaliação da possibilidade de transferência de liquidez entre entidades do grupo e linhas de negócio;
 
-6 - O plano de recuperação de grupo deve ser aprovado pelo órgão de administração da empresa-mãe do grupo sujeito a supervisão em base consolidada antes de ser apresentado ao Banco de Portugal.
+l) Mecanismos e medidas para reduzir o risco e a alavancagem;
 
-7 - É aplicável ao plano de recuperação de grupo, com as devidas adaptações, o disposto nos n.os 2 a 7 e 11 do artigo 116.º-D, no artigo 116.º-E e no artigo anterior.
+m) Mecanismos e medidas para a reestruturação de passivos;
+
+n) Mecanismos e medidas para reestruturar linhas de negócio;
+
+o) Mecanismos e medidas necessárias para manter o acesso contínuo a infraestruturas dos mercados financeiros;
+
+p) Mecanismos e medidas necessárias para manter o funcionamento continuado dos processos operacionais da instituição de crédito, incluindo as infraestruturas e os serviços de tecnologias de informação;
+
+q) Mecanismos preparatórios para facilitar a alienação de ativos ou linhas de negócio num prazo adequado ao restabelecimento da solidez financeira;
+
+r) Outras medidas ou estratégias de gestão para restabelecer a solidez financeira da instituição de crédito, bem como os potenciais efeitos financeiros resultantes dessas medidas ou estratégias;
+
+s) Medidas preparatórias que a instituição de crédito adotou, ou prevê adotar, para facilitar a execução do plano de recuperação, nomeadamente as necessárias para permitir o reforço atempado dos fundos próprios da instituição de crédito;
+
+t) Quadro de indicadores relativos à situação financeira da instituição de crédito, de natureza qualitativa e quantitativa, que sejam suscetíveis de verificação periódica, que assinale os aspetos sobre os quais as medidas referidas no plano de recuperação poderão incidir;
+
+u) Opções de recuperação, metodologias e procedimentos adequados para assegurar a execução tempestiva das medidas de recuperação.
+
+2 - O Banco de Portugal pode estabelecer, por aviso, elementos adicionais para os planos de recuperação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 

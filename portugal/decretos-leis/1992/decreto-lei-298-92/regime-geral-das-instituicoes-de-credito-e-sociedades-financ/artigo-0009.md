@@ -4,7 +4,7 @@
 
 2 - Para efeitos dos artigos anteriores, não são considerados como concessão de crédito:
 
-a) Os suprimentos e outras formas de empréstimos e adiantamentos entre uma sociedade e os respectivos sócios;
+a) Os suprimentos e outras formas de empréstimos e adiantamentos entre uma sociedade e os respetivos sócios;
 
 b) A concessão de crédito por empresas aos seus trabalhadores, por razões de ordem social;
 

@@ -1,88 +1,68 @@
-###### Artigo 116.º-D — Planos de recuperação
+###### Artigo 116.º-D — Requisito de fundos próprios adicionais
 
-1 - As instituições de crédito que não façam parte de um grupo sujeito a supervisão em base consolidada por parte de uma autoridade de supervisão de um Estado membro da União Europeia devem elaborar e apresentar ao Banco de Portugal um plano de recuperação que identifique as medidas suscetíveis de serem adotadas para corrigir tempestivamente uma situação em que uma instituição de crédito se encontre em desequilíbrio financeiro, ou em risco de o ficar, nomeadamente quando se verifique alguma das circunstâncias previstas no proémio do n.º 1 ou no n.º 2 do artigo 141.º
+1 - O Banco de Portugal impõe o requisito de fundos próprios adicionais previsto na alínea a) do n.º 2 do artigo anterior se, com base na sua análise e avaliação, determinar que:
 
-2 - O plano de recuperação deve conter, pelo menos, os seguintes elementos informativos:
+a) A instituição de crédito está exposta a riscos ou elementos de risco não cobertos ou insuficientemente cobertos, nos termos dos n.os 3 a 7, pelos requisitos de fundos próprios impostos em matéria de requisitos de fundos próprios, grandes riscos e alavancagem, e à titularização previstos, respetivamente nas partes III, IV e VII do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, e do capítulo 2 do Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017;
 
-a) Síntese dos seus principais elementos, uma análise estratégica e uma síntese da capacidade de recuperação global da instituição de crédito;
+b) A instituição de crédito não cumpre os requisitos em matéria de controlo e capital interno previstos nas alíneas f) a i) do n.º 1 e no n.º 2 do artigo 14.º, nos n.os 2 e 3 do artigo 17.º e no artigo 115.º-J do presente Regime Geral, em matéria de grandes riscos previstos no artigo 393.º do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, e é pouco provável que outras medidas de supervisão sejam suficientes para assegurar que os referidos requisitos possam ser cumpridos num prazo adequado;
 
-b) Síntese das alterações significativas ocorridas na instituição de crédito desde a apresentação do anterior plano de recuperação;
+c) Os ajustamentos à avaliação prudente relativamente às posições incluídas na carteira de negociação, nos termos do disposto no n.º 5 do artigo 116.º-B, são considerados insuficientes para que a instituição de crédito possa vender ou assegurar a cobertura das suas posições num período curto sem incorrer em perdas significativas em condições normais de mercado;
 
-c) Um plano de comunicação e divulgação que descreva a forma como a instituição de crédito tenciona gerir eventuais reações negativas dos mercados financeiros;
+d) A avaliação do Banco Portugal sobre a utilização de métodos internos prevista nos n.os 6 e 7 do artigo 116.º-AE demonstra que o incumprimento dos requisitos relativos à aplicação do método interno autorizado é suscetível de conduzir a requisitos de fundos próprios inadequados;
 
-d) Um conjunto de medidas de reforço do capital e da liquidez necessárias para assegurar ou restabelecer a viabilidade e a situação financeira da instituição de crédito;
+e) A instituição de crédito incumpre reiteradamente os termos das orientações emitidas para a constituição ou manutenção de um nível adequado de fundos próprios adicionais;
 
-e) Estimativa do calendário para a execução de cada aspeto significativo do plano;
+f) Existem outras situações específicas da instituição de crédito que suscitam fundamentadamente preocupações significativas em termos de supervisão.
 
-f) Descrição pormenorizada de qualquer constrangimento significativo à execução tempestiva e eficaz do plano, incluindo a consideração do impacto sobre o grupo, os clientes e as demais contrapartes;
+2 - O Banco de Portugal só pode impor o requisito de fundos próprios adicionais previsto na alínea a) do n.º 2 do artigo anterior para cobrir os riscos em que a instituição de crédito incorre a título individual devido à sua atividade, incluindo os riscos que refletem o impacto de determinadas evoluções económicas e do mercado no perfil de risco da instituição de crédito.
 
-g) Identificação das funções críticas da instituição de crédito;
+3 - Para efeitos da alínea a) do n.º 1, os riscos ou elementos de risco não estão cobertos ou estão insuficientemente cobertos pelos referidos requisitos de fundos próprios estabelecidos na legislação da União Europeia quando os montantes, os tipos e a distribuição de capital considerados adequados pelo Banco de Portugal, tendo em conta a sua revisão da autoavaliação efetuada pelas instituições de crédito, nos termos do n.º 1 do artigo 115.º-J, forem superiores aos requisitos de fundos próprios estabelecidos na referida legislação da União Europeia.
 
-h) Descrição pormenorizada dos processos para determinação do valor e da viabilidade comercial das linhas de negócio estratégicas, operações e ativos da instituição de crédito;
+4 - Para efeitos do número anterior, o Banco de Portugal avalia, tendo em conta o perfil de risco de cada instituição de crédito, os riscos a que esta está exposta, incluindo:
 
-i) Descrição pormenorizada da forma como o planeamento da recuperação é integrado na estrutura de governo da instituição de crédito, bem como as políticas e procedimentos que regulamentam a preparação, aprovação e execução do plano de recuperação e a identificação das pessoas na organização responsáveis pela preparação e execução do plano;
+a) Os riscos específicos da instituição de crédito ou os elementos desses riscos excluídos expressamente ou não abrangidos expressamente pelos requisitos de fundos próprios estabelecidos na legislação referida na alínea a) do n.º 1;
 
-j) Mecanismos e medidas para conservar ou restabelecer os fundos próprios da instituição de crédito;
+b) Os riscos específicos da instituição de crédito ou os elementos desses riscos suscetíveis de serem subestimados, apesar de cumprir com os requisitos de fundos próprios estabelecidos na legislação referida na alínea a) do n.º 1.
 
-k) Mecanismos e medidas para garantir que a instituição de crédito tem acesso adequado a fontes de financiamento de contingência de modo a assegurar que possam continuar a exercer as suas atividades e cumprir as suas obrigações à medida que as mesmas se vençam, nomeadamente potenciais fontes de liquidez, uma avaliação dos ativos disponíveis para serem prestados em garantia e uma avaliação da possibilidade de transferência de liquidez entre entidades do grupo e linhas de negócio;
+5 - O disposto na alínea b) do número anterior não se aplica caso os referidos riscos ou elementos desses riscos estejam sujeitos a disposições transitórias ou de salvaguarda de direitos adquiridos previstas no presente Regime Geral ou no Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013.
 
-l) Mecanismos e medidas para reduzir o risco e a alavancagem da instituição de crédito;
+6 - Para efeitos do n.º 3, o capital considerado adequado cobre todos os riscos ou elementos dos riscos identificados como sendo significativos, de acordo com a avaliação prevista no n.º 4, que não são cobertos ou são insuficientemente cobertos pelos requisitos de fundos próprios referidos na alínea a) do n.º 1.
 
-m) Mecanismos e medidas para a reestruturação de passivos;
+7 - O risco de taxa de juro resultante de posições não incluídas na carteira de negociação pode ser considerado significativo, pelo menos nos casos a que se refere o n.º 11 do artigo 116.º-B, salvo se a análise e avaliação do Banco de Portugal concluir que a gestão, pela instituição de crédito, do risco de taxa de juro resultante de atividades não incluídas na carteira de negociação é adequada e que a instituição de crédito não está excessivamente exposta ao risco de taxa de juro resultante de atividades não incluídas na carteira de negociação.
 
-n) Mecanismos e medidas para reestruturar linhas de negócio;
+8 - Caso sejam exigidos fundos próprios adicionais para cobertura de riscos, que não o risco de alavancagem excessiva insuficientemente cobertos pelo requisito relativo ao rácio de alavancagem previsto na alínea d) do n.º 1 do artigo 92.º do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, o Banco de Portugal determina que o nível de fundos próprios adicionais exigidos corresponde à diferença entre o capital considerado adequado nos termos dos n.os 3 a 7 e os requisitos de fundos próprios previstos nas partes III e IV do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, e no capítulo 2 do Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017.
 
-o) Mecanismos e medidas necessárias para manter o acesso contínuo a infraestruturas dos mercados financeiros;
+9 - Caso sejam exigidos fundos próprios adicionais para cobertura do risco de alavancagem excessiva insuficientemente coberto pelo requisito relativo ao rácio de alavancagem previsto na alínea d) do n.º 1 do artigo 92.º do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, o Banco de Portugal determina que o nível de fundos próprios adicionais exigidos corresponde à diferença entre o capital considerado adequado nos termos dos n.os 3 a 7 e os requisitos de fundos próprios previstos nas partes III e VII do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013.
 
-p) Mecanismos e medidas necessárias para manter o funcionamento continuado dos processos operacionais da instituição de crédito, incluindo as infraestruturas e os serviços de tecnologias de informação;
+10 - A instituição de crédito cumpre o requisito de fundos próprios adicionais para cobertura de riscos que não o risco de alavancagem excessiva nos seguintes termos:
 
-q) Mecanismos preparatórios para facilitar a alienação de ativos ou linhas de negócio num prazo adequado ao restabelecimento da solidez financeira;
+a) Pelo menos três quartos do requisito de fundos próprios adicionais são assegurados com fundos próprios de nível 1;
 
-r) Outras medidas ou estratégias de gestão para restabelecer a solidez financeira da instituição de crédito, bem como os potenciais efeitos financeiros resultantes dessas medidas ou estratégias;
+b) Pelo menos três quartos dos fundos próprios de nível 1 a que se refere a alínea anterior são constituídos por fundos próprios principais de nível 1.
 
-s) Medidas preparatórias que a instituição de crédito adotou, ou prevê adotar, para facilitar a execução do plano de recuperação, nomeadamente as necessárias para permitir o reforço atempado dos fundos próprios da instituição de crédito;
+11 - A instituição de crédito cumpre o requisito de fundos próprios adicionais para cobertura do risco de alavancagem excessiva com fundos próprios de nível 1.
 
-t) Um quadro de indicadores relativos à situação financeira da instituição de crédito, de natureza qualitativa e quantitativa, que sejam suscetíveis de verificação periódica, que assinale os aspetos sobre os quais as medidas referidas no plano de recuperação poderão incidir;
+12 - O Banco de Portugal pode exigir que a instituição de crédito cumpra o requisito de fundos próprios adicionais com uma parcela superior de fundos próprios de nível 1 ou de fundos próprios principais de nível 1, quando necessário, e tendo em conta as circunstâncias específicas da instituição de crédito.
 
-u) Um conjunto de opções de recuperação, metodologias e procedimentos adequados para assegurar a execução tempestiva das medidas de recuperação.
+13 - O cumprimento do requisito de fundos próprios adicionais exigido para cobertura de outros riscos que não o risco de alavancagem excessiva não pode ser efetuado com fundos próprios que sejam utilizados para cumprir os seguintes elementos:
 
-3 - O plano de recuperação deve ter em conta diversos cenários macroeconómicos adversos e de esforço financeiro grave, adequados às condições específicas da instituição de crédito, designadamente eventos sistémicos e situações de esforço específicas de uma dada pessoa coletiva individualizada ou de grupos.
+a) Requisitos de fundos próprios principais de nível 1, de fundos próprios de nível 1 e de fundos próprios totais estabelecidos, respetivamente nas alíneas a), b) ea c) do n.º 1 do artigo 92.º do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
 
-4 - O plano de recuperação não deve pressupor o acesso a apoio financeiro público extraordinário.
+b) Requisito combinado de reservas de fundos próprios;
 
-5 - Sem prejuízo do disposto no número anterior, o plano de recuperação deve incluir, quando aplicável, uma análise sobre a forma e o momento em que a instituição de crédito pode solicitar, nas condições previstas no plano, o acesso às operações de crédito junto do Banco de Portugal, devendo ainda identificar os ativos que para esse efeito possam ser prestados em garantia.
+c) Orientações do Banco de Portugal sobre fundos próprios adicionais, quando essas orientações se referem a outros riscos que não o risco de alavancagem excessiva.
 
-6 - O plano de recuperação deve ser aprovado pelo órgão de administração da instituição de crédito em causa antes de ser apresentado ao Banco de Portugal.
+14 - O cumprimento do requisito de fundos próprios adicionais exigido para cobertura ao risco de alavancagem excessiva insuficientemente coberto pelo requisito relativo ao rácio de alavancagem previsto na alínea d) do n.º 1 do artigo 92.º do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, não pode ser efetuado com fundos próprios que sejam utilizados para cumprir os seguintes elementos:
 
-7 - O plano de recuperação deve ser revisto e, se necessário, atualizado pela instituição de crédito:
+a) Requisito de fundos próprios relativo ao rácio de alavancagem estabelecido na alínea d) do n.º 1 do artigo 92.º do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
 
-a) Com uma periodicidade não superior a um ano;
+b) Requisito de reserva para rácio de alavancagem referida no n.º 1-A do artigo 92.º do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
 
-b) Após a verificação de qualquer evento relativo à organização jurídico-societária, à estrutura operacional, ao modelo de negócio ou à situação financeira da instituição de crédito, que possa ter um impacto relevante na execução do plano;
+c) Orientações do Banco de Portugal sobre fundos próprios adicionais, quando essas orientações se referem a riscos de alavancagem excessiva.
 
-c) Quando se verifique qualquer alteração nos pressupostos utilizados para a sua elaboração que possa ter um impacto relevante na execução do plano;
+15 - A decisão do Banco de Portugal é fundamentada, por escrito, perante cada instituição de crédito, explicando, pelo menos e de forma clara, a avaliação global dos elementos referidos nos números anteriores, incluindo uma exposição específica dos motivos pelos quais a imposição de orientações sobre fundos próprios adicionais deixou de ser considerada suficiente, no caso previsto na alínea e) do n.º 1.
 
-d) Sempre que o Banco de Portugal o solicite, com fundamento nas alíneas b) ou c).
-
-8 - O conteúdo do plano de recuperação não vincula o Banco de Portugal e não confere a terceiros nem à instituição de crédito qualquer direito à execução das medidas aí previstas, nem a impede de, ao abrigo de uma decisão do respetivo órgão de administração notificada ao Banco de Portugal em tempo útil:
-
-a) Tomar medidas em conformidade com o seu plano de recuperação independentemente do não cumprimento dos indicadores relevantes;
-
-b) Abster-se de tomar as medidas previstas no plano de recuperação se tal se revelar desadequado face às circunstâncias concretas.
-
-9 - Se a instituição de crédito obrigada a apresentar ao Banco de Portugal um plano de recuperação nos termos do disposto no n.º 1 exercer uma atividade de intermediação financeira ou emitir instrumentos financeiros admitidos à negociação em mercado regulamentado, o Banco de Portugal comunica à Comissão do Mercado de Valores Mobiliários o respetivo plano de recuperação.
-
-10 - Sem prejuízo do disposto no n.º 1, o Banco de Portugal pode exigir a apresentação de um plano de recuperação a qualquer outra instituição sujeita à sua supervisão, em função da sua relevância para o sistema financeiro nacional, nomeadamente o tipo previsto no artigo 117.º-B.
-
-11 - O Banco de Portugal pode estabelecer, por aviso, elementos adicionais para os planos de recuperação, bem como os procedimentos relativos à apresentação, manutenção e revisão desses planos.
-
-12 - (Revogado.)
-
-13 - (Revogado.)
-
-14 - (Revogado.)
-
-15 - (Revogado.)
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 

@@ -10,15 +10,15 @@ c) Segregação e transferência parcial ou total da atividade para veículos de
 
 d) Recapitalização interna.
 
-2 - O Banco de Portugal pode aplicar as medidas de resolução previstas no número anterior se estiverem preenchidos os seguintes requisitos:
+2 - As medidas de resolução previstas no número anterior podem ser aplicadas se estiverem preenchidos os seguintes requisitos:
 
-a) Tenha sido declarado pelo Banco de Portugal, no exercício das suas funções de autoridade de supervisão ou de resolução, que uma instituição de crédito está em risco ou em situação de insolvência;
+a) O Banco de Portugal tiver determinado, na qualidade de autoridade de supervisão ou de resolução, que a instituição de crédito se encontra em situação ou em risco de insolvência;
 
-b) Não seja previsível que a situação de insolvência seja evitada num prazo razoável através do recurso a medidas executadas pela própria instituição de crédito, da aplicação de medidas de intervenção corretiva ou do exercício dos poderes previstos no artigo 145.º-I;
+b) Não seja previsível que a situação de insolvência da instituição de crédito seja evitada num prazo razoável através do recurso a ações alternativas do setor privado, da aplicação de medidas de intervenção corretiva ou do exercício dos poderes de redução ou de conversão de instrumentos de fundos próprios e créditos elegíveis previstos no artigo 145.º-I;
 
-c) As medidas de resolução sejam necessárias e proporcionais à prossecução de alguma das finalidades previstas no n.º 1 do artigo 145.º-C; e
+c) As medidas de resolução são necessárias e proporcionais à prossecução de alguma das finalidades da resolução; e
 
-d) A entrada em liquidação da instituição de crédito, por força da revogação da autorização para o exercício da sua atividade, não permita atingir com maior eficácia as finalidades previstas no n.º 1 do artigo 145.º-C.
+d) A entrada em liquidação da instituição de crédito, por força da revogação da autorização para o exercício da sua atividade, não prossegue, com a mesma eficácia que a aplicação de medidas de resolução, as finalidades da resolução.
 
 3 - Para efeitos do disposto na alínea a) do número anterior, considera-se que uma instituição de crédito está em risco ou em situação de insolvência quando se verifique uma das seguintes circunstâncias:
 
@@ -35,6 +35,14 @@ i) Concessão pelo Estado de garantias pessoais ao cumprimento das obrigações 
 ii) Realização de operações de capitalização com recurso ao investimento público, desde que não se verifique, no momento em que o apoio financeiro público extraordinário é concedido, alguma das circunstâncias referidas nas alíneas a) a c) ou no n.º 2 do artigo 145.º-I.
 
 4 - A aplicação de medidas de resolução não depende da prévia aplicação de medidas de intervenção corretiva nem prejudica a sua aplicação em qualquer momento.
+
+5 - O Banco de Portugal pode aplicar medidas de resolução a um organismo central e às instituições de crédito a ele associadas de modo permanente que façam parte do mesmo grupo de resolução caso o grupo de resolução preencha, de forma global, os requisitos previstos no n.º 2.
+
+6 - Caso o Banco de Portugal considere que estão preenchidos os requisitos previstos nas alíneas a) e b) do n.º 2, mas não se encontra preenchido o requisito previsto na alínea c), tal constitui fundamento de revogação da autorização da instituição.
+
+7 - No caso previsto no número anterior, o Banco de Portugal promove a revogação da autorização da instituição, num prazo adequado, nos termos da legislação aplicável, seguindo-se o regime de dissolução e liquidação da instituição, após a decisão de revogação de autorização.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 

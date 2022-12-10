@@ -1,70 +1,36 @@
-###### Artigo 116.º-O — Avaliação da resolubilidade de instituições de crédito e grupos
+###### Artigo 116.º-O — Avaliação do plano de recuperação de grupo
 
-1 - Uma instituição de crédito ou um grupo é considerado passível de resolução se o Banco de Portugal considerar exequível e credível a sua liquidação nos termos da lei ou a aplicação de uma medida de resolução, que permita assegurar a continuidade das funções críticas desenvolvidas pela instituição de crédito ou pelas entidades do grupo, evitando, tanto quanto possível, consequências adversas significativas, incluindo situações de instabilidade financeira mais generalizada ou eventos sistémicos para o sistema financeiro nacional, de outros Estados membros da União Europeia ou da União Europeia.
+1 - Na qualidade de autoridade de supervisão responsável pelo exercício da supervisão em base consolidada, o Banco de Portugal, em conjunto com as autoridades de supervisão responsáveis pela supervisão das filiais da empresa-mãe na União Europeia e com as autoridades de supervisão das sucursais significativas, na medida em que isso seja relevante para essas sucursais, após consulta das autoridades de supervisão referidas no artigo 135.º-B, analisa o plano de recuperação de grupo e avalia o cumprimento dos requisitos legais aplicáveis.
 
-2 - O Banco de Portugal, sempre que elaborar e atualizar os planos de resolução, avalia a resolubilidade de uma instituição de crédito, tendo em consideração o seguinte:
+2 - A análise referida no número anterior é efetuada, com as devidas adaptações, de acordo com o procedimento e critérios previstos para os planos de recuperação individual e tem em conta o impacto potencial das medidas de recuperação para a estabilidade financeira em todos os Estados-Membros da União Europeia onde o grupo exerce a sua atividade.
 
-a) A capacidade da instituição de crédito para discriminar as linhas de negócio estratégicas e as funções críticas desenvolvidas por cada uma das pessoas coletivas do grupo;
+3 - Na qualidade de autoridade de supervisão responsável pelo exercício da supervisão em base consolidada ou de autoridade de supervisão de alguma filial de uma empresa-mãe na União Europeia, o Banco de Portugal procura adotar uma decisão conjunta com as demais autoridades de supervisão relevantes, no prazo de quatro meses a contar da data da entrega do plano de recuperação de grupo nos termos do disposto no artigo anterior, sobre:
 
-b) O alinhamento das estruturas jurídicas, societárias e operacionais com as linhas de negócio estratégicas e as funções críticas;
+a) A análise e a avaliação do plano de recuperação de grupo;
 
-c) A existência de mecanismos que assegurem os recursos humanos, as infraestruturas, o financiamento, a liquidez e o capital necessários para apoiar e manter as linhas de negócio estratégicas e as funções críticas;
+b) A necessidade de elaborar planos de recuperação individuais para as filiais que façam parte do grupo; e
 
-d) Em que medida será possível, em caso de aplicação de medidas de resolução, assegurar-se que a instituição de crédito não necessitará de recorrer a mecanismos de apoio financeiro público extraordinário, para além da utilização do apoio prestado pelo Fundo de Resolução, à cedência de liquidez pelo Banco de Portugal em situação de emergência, ou à cedência de liquidez pelo Banco de Portugal em condições não convencionais em termos de constituição de garantias, de prazo e taxas de juro;
+c) A aplicação das medidas em caso de deficiência e impedimentos à execução do plano de recuperação ou de desadequação do plano de recuperação.
 
-e) Em que medida será possível, em caso de resolução, assegurar-se a validade e eficácia dos contratos de prestação de serviços celebrados pela instituição de crédito;
+4 - O Banco de Portugal pode solicitar à Autoridade Bancária Europeia que auxilie as autoridades de supervisão no processo de decisão conjunta referido no número anterior.
 
-f) Em que medida a estrutura de governo da instituição de crédito é adequada a gerir e assegurar o cumprimento das políticas internas da instituição no que respeita aos seus acordos de nível de serviço;
+5 - Na qualidade de autoridade de supervisão responsável pela supervisão em base consolidada, na falta de uma decisão conjunta das autoridades de supervisão sobre as matérias referidas no n.º 3, o Banco de Portugal toma uma decisão individual sobre essas questões, no prazo de quatro meses a contar da data de apresentação do plano, tendo em conta os pareceres e as reservas expressos pelas demais autoridades de supervisão e notifica a empresa-mãe na União Europeia e as restantes autoridades de supervisão da sua decisão.
 
-g) Em que medida a instituição de crédito dispõe de processos que permitam a transição dos serviços prestados a terceiros ao abrigo dos acordos de nível de serviço, em caso de separação das funções críticas ou das linhas de negócio estratégicas;
+6 - Na qualidade de autoridade de supervisão responsável pela supervisão de filiais do grupo, na falta de uma decisão conjunta das autoridades de supervisão no prazo de quatro meses a contar da data de apresentação do plano, o Banco de Portugal toma uma decisão individual sobre:
 
-h) Em que medida existem planos e medidas de contingência para assegurar a continuidade do acesso aos sistemas de pagamento e liquidação;
+a) A necessidade de elaborar planos de recuperação específicos para as instituições de crédito sujeitas à sua supervisão; e
 
-i) Adequação dos sistemas de informação de gestão para assegurar que as autoridades de resolução podem obter informações exatas e completas no que respeita às linhas de negócio estratégicas e às funções críticas, de forma a facilitar um processo decisório rápido;
+b) A aplicação das medidas de revisão do plano de recuperação para eliminar deficiências ou impedimentos ou de correção do plano, caso aquelas não sejam eliminadas, ao nível das filiais.
 
-j) A capacidade dos sistemas de informação de gestão para fornecer as informações essenciais para a resolução eficaz da instituição de crédito em qualquer momento, mesmo em caso de célere alteração das condições;
+7 - Se, antes do final dos prazos previstos no n.º 5 ou no número anterior, ou da adoção de uma decisão conjunta, qualquer das autoridades de supervisão envolvidas tiver submetido à Autoridade Bancária Europeia uma questão sobre alguma das matérias previstas nas alíneas a) a c) do n.º 2 do artigo 116.º-L, nos termos do disposto no artigo 19.º do Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, o Banco de Portugal, como autoridade de supervisão responsável pela supervisão em base consolidada ou de autoridade de supervisão de alguma das filiais da empresa-mãe na União Europeia, aguarda pela decisão da Autoridade Bancária Europeia e decide de acordo com a mesma.
 
-k) Em que medida a instituição de crédito avaliou a adequação dos seus sistemas de informação de gestão, através da realização de testes com base em cenários de esforço definidos pelo Banco de Portugal;
+8 - Na falta de uma decisão da Autoridade Bancária Europeia no prazo de um mês, o Banco de Portugal adota a sua decisão, nos casos previstos nos n.os 5 e 6.
 
-l) Em que medida a instituição de crédito é capaz de assegurar a continuidade dos seus sistemas de informação de gestão, quer relativamente à instituição a resolver como a uma nova instituição a criar, no caso de as funções críticas e as linhas de negócio estratégicas serem separadas das restantes funções e linhas de negócio;
+9 - O Banco de Portugal pode adotar uma decisão conjunta com as demais autoridades de supervisão não discordantes relativamente à decisão conjunta nos termos do disposto no n.º 6.
 
-m) Em que medida a instituição de crédito estabeleceu mecanismos adequados para assegurar a prestação ao Banco de Portugal e às demais autoridades de resolução das informações necessárias à identificação dos seus depositantes e dos montantes garantidos pelo Fundo de Garantia de Depósitos, dentro do limite previsto no artigo 166.º;
+10 - A decisão conjunta referida no n.º 3 e no número anterior, bem como as decisões individuais adotadas pelas autoridades de supervisão na falta da decisão conjunta referida nos n.os 5 a 8, são reconhecidas como definitivas pelo Banco de Portugal.
 
-n) Em caso de prestação de garantias intragrupo, em que medida essas garantias são prestadas em condições de mercado e os sistemas de gestão do risco associados às mesmas são sólidos;
-
-o) Em caso de celebração pelo grupo de acordos de compra e venda simétrica (back-to-back transactions), em que medida esses acordos são celebrados em condições de mercado e os sistemas de gestão do risco associados aos mesmos são sólidos;
-
-p) Em que medida a prestação de garantias intragrupo ou de operações contabilísticas simétricas (back-to-back booking transactions) aumenta o contágio dentro do grupo;
-
-q) Em que medida a estrutura jurídica do grupo limita a aplicação de medidas de resolução em consequência do número de entidades, da complexidade da estrutura do grupo ou da dificuldade em identificar que entidades do grupo exercem cada uma das linhas de negócio do grupo;
-
-r) O montante e o tipo de créditos elegíveis da instituição de crédito;
-
-s) Caso a avaliação envolva uma companhia financeira mista, em que medida a resolução de entidades do grupo que sejam instituições de crédito ou instituições financeiras estabelecidas na União Europeia e que sejam filiais de uma instituição de crédito, de uma empresa de investimento que exerça a atividade de negociação por conta própria ou as atividades de tomada firme, colocação de instrumentos e/ou colocação de instrumentos financeiros com garantia, ou de uma das entidades previstas nas alíneas g) a m) do artigo 2.º-A, e que estejam abrangidas pela supervisão em base consolidada a que está sujeita a respetiva empresa-mãe, possa ter impacto negativo na parte não financeira do grupo;
-
-t) A existência e solidez dos acordos de nível de serviço;
-
-u) Em que medida as autoridades de países terceiros dispõem dos instrumentos de resolução necessários para apoiar as medidas de resolução adotadas pelas autoridades de resolução da União Europeia, bem como a possibilidade de executar medidas coordenadas entre estas e as autoridades de países terceiros;
-
-v) Adequação da aplicação de medidas de resolução às suas finalidades, tendo em conta as medidas disponíveis e a estrutura da instituição de crédito;
-
-w) Em que medida a estrutura do grupo permite que o Banco de Portugal proceda à resolução do grupo no seu todo ou das suas entidades sem provocar consequências negativas significativas no sistema financeiro, na confiança no mercado ou na economia e tendo em vista valorizar ao máximo o grupo no seu todo;
-
-x) Mecanismos e meios através dos quais a resolução poderá ser facilitada no caso de grupos com filiais estabelecidas em diversos ordenamentos jurídicos;
-
-y) Credibilidade da adoção de medidas de resolução de acordo com os seus objetivos, tendo em conta as possíveis consequências sobre os credores, trabalhadores, clientes e contrapartes, bem como as eventuais medidas que possam ser levadas a cabo por autoridades de países terceiros;
-
-z) Em que medida as consequências da resolução da instituição de crédito sobre o sistema financeiro e sobre a confiança nos mercados financeiros podem ser avaliadas de forma adequada;
-
-aa) Em que medida a resolução da instituição de crédito pode provocar consequências negativas significativas no sistema financeiro, na confiança no mercado ou na economia;
-
-bb) Em que medida o contágio a outras instituições de crédito ou aos mercados financeiros pode ser contido através da aplicação de medidas e poderes de resolução;
-
-cc) Em que medida a resolução da instituição de crédito pode provocar um efeito significativo sobre o funcionamento dos sistemas de pagamento e liquidação.
-
-3 - À avaliação da resolubilidade dos grupos aplica-se, com as necessárias adaptações, o disposto no número anterior, devendo essa avaliação ser sempre ponderada pelos colégios de resolução a que se refere o artigo 145.º-AG.
-
-4 - Caso uma instituição de crédito ou um grupo não sejam considerados passíveis de resolução, o Banco de Portugal notifica a Autoridade Bancária Europeia desse facto.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 

@@ -1,6 +1,6 @@
 ###### Artigo 138.º-AD — Plano de conservação de fundos próprios
 
-1 - A instituição de crédito que não cumpra o requisito combinado de reservas apresenta um plano de conservação de fundos próprios ao Banco de Portugal no prazo de cinco dias úteis a contar da data em que verifique o incumprimento desse requisito.
+1 - A instituição de crédito que não cumpra o requisito combinado de reservas de fundos próprios ou, se aplicável, o requisito de reserva para rácio de alavancagem apresenta um plano de conservação de fundos próprios ao Banco de Portugal no prazo de cinco dias úteis a contar da data em que verifique o incumprimento desses requisitos.
 
 2 - O Banco de Portugal pode alargar o prazo referido no número anterior até um máximo de 10 dias úteis considerando a situação específica da instituição de crédito e em função da escala e da complexidade das suas atividades.
 
@@ -21,5 +21,7 @@ d) Outras informações que o Banco de Portugal considere necessárias para efet
 a) Aumento dos fundos próprios da instituição de crédito para níveis e segundo um calendário determinados;
 
 b) Imposição de restrições à distribuição mais estritas do que as previstas pelos artigos desta secção, no âmbito dos poderes previstos no artigo 116.º-C.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23, produz efeitos a partir de 2016-01-01

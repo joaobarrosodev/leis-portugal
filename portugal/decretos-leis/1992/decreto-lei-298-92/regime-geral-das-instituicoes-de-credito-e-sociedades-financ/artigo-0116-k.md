@@ -1,40 +1,28 @@
-###### Artigo 116.º-K — Plano de resolução de grupo
+###### Artigo 116.º-K — Avaliação do plano de recuperação
 
-1 - O Banco de Portugal, como autoridade de resolução a nível do grupo, elabora e atualiza, juntamente com as autoridades de resolução das filiais do grupo no âmbito de colégios de resolução, e após consulta às autoridades de resolução e de supervisão dos ordenamentos jurídicos em que estejam estabelecidas sucursais significativas, na medida em que tal seja relevante para essas sucursais, às autoridades de supervisão relevantes e às autoridades de resolução dos Estados membros da União Europeia em que esteja estabelecida uma companhia financeira, companhia financeira mista ou companhia mista do grupo, ou a empresa-mãe de instituições de crédito do grupo, nos casos em que essa empresa-mãe seja uma companhia financeira-mãe na União Europeia, ou uma companhia financeira mista-mãe na União Europeia, um plano de resolução de grupo para cada grupo sujeito à sua supervisão em base consolidada.
+1 - O Banco de Portugal avalia a conformidade legal do plano de recuperação no prazo de 6 meses a contar da sua apresentação, bem como se é expectável que:
 
-2 - Na elaboração e atualização dos planos de resolução de grupo, o Banco de Portugal, como autoridade de resolução a nível do grupo, pode também consultar as autoridades de resolução dos países terceiros em cujo ordenamento jurídico o grupo tenha estabelecido filiais, companhias financeiras ou sucursais significativas, desde que essas autoridades cumpram os requisitos de confidencialidade previstos no artigo 145.º-AO.
+a) A aplicação dos mecanismos propostos pode razoavelmente manter ou restabelecer a viabilidade e a situação financeira da instituição de crédito ou do grupo a que pertence, tendo em conta as medidas preparatórias ou adotadas por cada instituição;
 
-3 - O plano de resolução do grupo é adotado por decisão conjunta da autoridade de resolução a nível do grupo e das autoridades de resolução das filiais do grupo, que deve ser tomada no prazo de 120 dias a contar da data de transmissão pela autoridade de resolução a nível do grupo das informações necessárias à elaboração do plano de resolução do grupo, recebidas nos termos do disposto no n.º 1 do artigo 116.º-M.
+b) O plano e as opções específicas nele contempladas podem ser executados de forma rápida e eficaz em situações de esforço financeiro, evitando ao máximo efeitos adversos significativos no sistema financeiro, incluindo cenários que levem outras instituições de crédito a executar planos de recuperação em simultâneo.
 
-4 - O Banco de Portugal pode solicitar à Autoridade Bancária Europeia que auxilie as autoridades de resolução no processo de decisão conjunta referido no número anterior.
+2 - O Banco de Portugal consulta as autoridades de supervisão dos Estados-Membros da União Europeia em que estejam estabelecidas sucursais significativas, na medida em que isso seja relevante para essas sucursais.
 
-5 - O Banco de Portugal, como autoridade de resolução a nível do grupo, na falta de uma decisão conjunta nos termos do disposto no n.º 3, toma uma decisão individual sobre o plano de resolução de grupo e comunica-a à empresa-mãe na União Europeia, devendo essa decisão ser fundamentada e ter em conta os pareceres e as reservas das demais autoridades de resolução.
+3 - Na avaliação do plano de recuperação, o Banco de Portugal tem em conta, nomeadamente, a adequação da estrutura de capital e de financiamento da instituição de crédito relativamente ao grau de complexidade da sua estrutura organizativa e do seu perfil de risco e se o plano de recuperação contém medidas suscetíveis de afetar negativamente a resolubilidade da instituição de crédito.
 
-6 - O Banco de Portugal, como autoridade de resolução responsável por alguma das filiais da empresa-mãe na União Europeia, na falta de uma decisão conjunta nos termos do disposto no n.º 3, toma uma decisão individual e elabora e atualiza um plano de resolução para as entidades com sede em Portugal, fundamentando-a e expondo os motivos do desacordo com o plano de resolução de grupo proposto e atendendo aos pareceres e às reservas das demais autoridades de supervisão e de resolução, notificando os demais membros do colégio de resolução da sua decisão.
+4 - O Banco de Portugal pode determinar, a qualquer momento, a prestação de informações complementares que considere relevantes para a avaliação do plano de recuperação em causa.
 
-7 - Se, antes da tomada da decisão conjunta referida no n.º 3 e durante o prazo aí estabelecido, alguma das autoridades de resolução tiver submetido à Autoridade Bancária Europeia questões nos termos previstos no artigo 19.º do Regulamento (UE) n.º 1093/2010, do Parlamento Europeu e do Conselho, de 24 de novembro, o Banco de Portugal, como autoridade de resolução a nível do grupo ou como autoridade de resolução de alguma das filiais de uma empresa-mãe na União Europeia, aguarda pela decisão a tomar pela Autoridade Bancária Europeia e decide em conformidade com a mesma.
+5 - Caso considere que o plano de recuperação contém deficiências significativas ou impedimentos significativos à sua execução, o Banco de Portugal notifica a instituição de crédito ou a empresa-mãe do grupo desse facto e, ouvida a instituição, determina que esta apresente, no prazo de dois meses, prorrogável por um mês com a aprovação do Banco de Portugal, um plano revisto em que demonstre que essas deficiências ou impedimentos são ultrapassados.
 
-8 - Na falta de uma decisão da Autoridade Bancária Europeia no prazo de 30 dias, aplica-se a decisão do Banco de Portugal como autoridade de resolução a nível do grupo, no caso previsto no n.º 5, e de autoridade de resolução de alguma das filiais de uma empresa-mãe na União Europeia, no caso previsto no n.º 6.
+6 - Caso o Banco de Portugal considere que se mantêm deficiências significativas ou impedimentos significativos à execução do plano de recuperação no plano revisto, o Banco de Portugal pode determinar às instituições de crédito que introduzam, num prazo razoável, alterações específicas ao plano que considere necessárias para assegurar o adequado cumprimento do objetivo subjacente à respetiva elaboração.
 
-9 - O Banco de Portugal pode opor-se a que a Autoridade Bancária Europeia preste a assistência referida no n.º 7 caso considere que a questão objeto de desacordo pode, de alguma forma, colidir com as responsabilidades orçamentais do país.
+7 - As instituições de crédito apresentam um plano de recuperação alterado, no prazo de um mês contado da determinação prevista no número anterior, que contemple as alterações específicas determinadas.
 
-10 - O Banco de Portugal, como autoridade de resolução de alguma das filiais de uma empresa-mãe na União Europeia, pode tomar uma decisão conjunta com as demais autoridades de resolução de filiais que não discordem nos termos do disposto no n.º 3 sobre um plano de resolução do grupo que abranja as entidades em causa.
+8 - O prazo previsto no n.º 1 suspende-se enquanto não forem prestadas as informações complementares, nos termos do disposto no n.º 4 e quando não seja dado cumprimento às determinações do Banco de Portugal previstas nos n.os 5 e 6.
 
-11 - As decisões conjuntas a que se referem o n.º 3 e o número anterior e as decisões individuais a que se referem os n.os 5 e 6, quando tomadas por outras autoridades de resolução na falta da decisão conjunta referida no n.º 3, são reconhecidas como definitivas pelo Banco de Portugal.
+9 - O Banco de Portugal comunica os planos de recuperação ao Conselho Único de Resolução, quando este seja, nos termos da legislação aplicável, a autoridade de resolução da instituição de crédito em causa.
 
-12 - Caso sejam adotadas decisões conjuntas nos termos do disposto nos n.os 3 e 10 e o Banco de Portugal considere que uma questão objeto de desacordo em matéria de planos de resolução de grupos pode ter impacto nas responsabilidades orçamentais do País, deve, como autoridade de resolução a nível de grupo, reavaliar o plano de resolução de grupo, incluindo o requisito mínimo de fundos próprios e créditos elegíveis.
-
-13 - O Banco de Portugal, como autoridade de resolução a nível do grupo, transmite o plano de resolução do grupo, bem como quaisquer alterações ao mesmo, às autoridades de supervisão relevantes.
-
-14 - Os planos de resolução de grupo devem ser revistos e, se necessário, atualizados:
-
-a) Com uma periodicidade não superior a um ano;
-
-b) Após a verificação de qualquer evento relativo à organização jurídico-societária, à estrutura operacional, ao modelo de negócio ou à situação financeira do grupo, ou de qualquer entidade do grupo, que possa ter um impacto relevante na execução do plano;
-
-c) Quando se verifique qualquer alteração nos pressupostos utilizados para a sua elaboração que possa ter um impacto relevante na execução do plano.
-
-15 - Tratando-se de um grupo que inclua entidades que exerçam atividades de intermediação financeira ou emitam instrumentos financeiros admitidos à negociação em mercado regulamentado, é aplicável o disposto no n.º 10 do artigo 116.º-J.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 

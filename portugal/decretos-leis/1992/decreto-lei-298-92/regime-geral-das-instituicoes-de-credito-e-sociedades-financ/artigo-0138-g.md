@@ -1,6 +1,6 @@
 ###### Artigo 138.º-G — Determinação da percentagem de reserva contracíclica
 
-1 - O Banco de Portugal avalia e determina trimestralmente a percentagem de reserva contracíclica para Portugal, considerando, para o efeito, os seguintes elementos:
+1 - O Banco de Portugal avalia a intensidade do risco sistémico cíclico e a adequação da percentagem de reserva contracíclica para Portugal, numa base trimestral, e fixa ou ajusta, se necessário, essa percentagem, considerando os seguintes elementos:
 
 a) O referencial de reserva calculado nos termos do artigo anterior;
 
@@ -17,5 +17,7 @@ c) Quaisquer outros elementos que o Banco de Portugal considere relevantes para 
 2 - A percentagem de reserva contracíclica é determinada entre 0 % e 2,5 % do montante total das posições em risco em Portugal, em intervalos de 0,25 %, ou múltiplos deste último valor.
 
 3 - Caso se justifique, e considerando os elementos referidos no n.º 1, o Banco de Portugal pode determinar uma percentagem de reserva contracíclica superior a 2,5 % do montante total das posições em risco.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23, produz efeitos a partir de 2016-01-01

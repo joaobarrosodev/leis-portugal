@@ -6,13 +6,13 @@ a) A indicação da forma como tenciona desempenhar as suas tarefas e afetar os 
 
 b) A identificação das instituições de crédito que devem ser objeto de uma supervisão reforçada e as medidas tomadas para essa supervisão nos termos do disposto no n.º 3;
 
-c) Um plano para as inspeções nas instalações das instituições de crédito, incluindo das respetivas sucursais e filiais estabelecidas noutros Estados membros da União Europeia.
+c) Um plano para as inspeções nas instalações das instituições de crédito, incluindo das respetivas sucursais e filiais estabelecidas noutros Estados-Membros da União Europeia.
 
 2 - O plano de atividades de supervisão deve abranger as instituições de crédito que:
 
-a) Apresentem resultados dos respetivos testes de esforço a que se referem as alíneas a) e g) do n.º 1 do artigo 116.º-B e o artigo seguinte, ou resultados do processo de análise e avaliação ao abrigo do artigo 116.º-A, que indiquem riscos significativos para a sua solidez financeira ou infrações às disposições constantes do presente Regime Geral e do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho;
+a) Apresentem resultados dos respetivos testes de esforço a que se referem as alíneas a) e g) do n.º 1 do artigo 116.º-B e o artigo seguinte, ou resultados do processo de análise e avaliação ao abrigo do artigo 116.º-A, que indiquem riscos significativos para a sua solidez financeira ou infrações às disposições constantes do presente Regime Geral e do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho;
 
-b) Representem riscos sistémicos para o sistema financeiro;
+b) [Revogada.]
 
 c) O Banco de Portugal considere necessário incluir.
 
@@ -28,6 +28,8 @@ d) Revisão adicional ou mais frequente dos planos operacionais, estratégicos o
 
 e) Inspeções temáticas para controlo de riscos específicos de ocorrência provável.
 
-4 - A adoção de um plano de atividades de supervisão pelo Banco de Portugal não obsta a que as autoridades competentes dos Estados membros de acolhimento procedam, numa base casuística, a verificações e inspeções in loco das atividades realizadas pelas sucursais das instituições de crédito com sede em Portugal.
+4 - A adoção de um plano de atividades de supervisão pelo Banco de Portugal não obsta a que as autoridades competentes dos Estados-Membros de acolhimento procedam, numa base casuística, a verificações e inspeções in loco das atividades realizadas pelas sucursais das instituições de crédito com sede em Portugal.
+
+> Alterado pelo/a Artigo 15.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31

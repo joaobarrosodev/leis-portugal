@@ -1,6 +1,6 @@
 ###### Artigo 17.º — Instrução do pedido
 
-1 - O pedido de autorização será instruído com os seguintes elementos:
+1 - O pedido de autorização é instruído com os seguintes elementos:
 
 a) Caracterização do tipo de instituição de crédito a constituir e projeto de contrato de sociedade;
 
@@ -12,19 +12,23 @@ d) Exposição fundamentada sobre a adequação da estrutura acionista à estabi
 
 e) Declaração de compromisso de que no ato da constituição, e como condição dela, se mostrará depositado numa instituição de crédito o montante do capital social exigido por lei;
 
-f) Dispositivos sólidos em matéria de governo da sociedade;
+f) Descrição dos sistemas sólidos em matéria de governo da sociedade;
 
-g) Identificação dos membros dos órgãos de administração e fiscalização com justificação dos proponentes quanto à adequação dos mesmos para assegurarem uma gestão sã e prudente da instituição de crédito.
+g) Identificação dos membros dos órgãos de administração e fiscalização com justificação dos proponentes quanto à adequação dos mesmos para assegurarem uma gestão sã e prudente da instituição de crédito;
 
-2 - Os dispositivos sólidos em matéria de governo da sociedade devem incluir:
+h) Indicação das empresas-mãe, companhias financeiras e companhias financeiras mistas do grupo.
+
+2 - Os sistemas sólidos em matéria de governo da sociedade incluem:
 
 a) Uma estrutura organizativa clara, com linhas de responsabilidade bem definidas, transparentes e coerentes;
 
-b) Processos eficazes de identificação, gestão, controlo e comunicação dos riscos a que está ou possa vir a estar exposta;
+b) Processos eficazes de identificação, gestão, acompanhamento e comunicação dos riscos a que está ou possa vir a estar exposta;
 
-c) Mecanismos adequados de controlo interno, incluindo procedimentos administrativos e contabilísticos sólidos e políticas e práticas de remuneração que promovam e sejam coerentes com uma gestão sã e prudente dos riscos.
+c) Mecanismos adequados de controlo interno, incluindo procedimentos administrativos e contabilísticos sólidos; e
 
-3 - Os dispositivos, processos, procedimentos, mecanismos, políticas e práticas previstos no número anterior devem ser completos e proporcionais aos riscos inerentes ao modelo de negócio e à natureza, nível e complexidade das atividades de cada instituição de crédito, devendo ser tomados em consideração os critérios técnicos previstos nos artigos 86.º-A, 86.º-B, 90.º-A a 90.º-C, 115.º-A a 115.º-F, 115.º-H e 115.º-K a 115.º-V.
+d) Políticas e práticas de remuneração que promovam e sejam consentâneas com uma gestão sã e prudente dos riscos, bem como neutras do ponto de vista do género.
+
+3 - Os sistemas, processos, procedimentos, políticas, práticas e mecanismos previstos no número anterior são completos e proporcionais aos riscos inerentes ao modelo de negócio e à natureza, nível e complexidade das atividades de cada instituição de crédito, tendo em conta os critérios técnicos previstos nos artigos 86.º-A, 86.º-B, 90.º-A a 90.º-C, 115.º-A a 115.º-F, 115.º-H e 115.º-K a 115.º-V.
 
 4 - Devem ainda ser apresentadas as seguintes informações relativas a acionistas, diretos ou indiretos, que sejam pessoas coletivas detentoras de participações qualificadas na instituição de crédito a constituir:
 
@@ -39,6 +43,8 @@ d) Relação das sociedades em cujo capital a pessoa coletiva participante deten
 5 - A apresentação de elementos referidos no número anterior poderá ser dispensada quando o Banco de Portugal deles já tenha conhecimento.
 
 6 - O Banco de Portugal poderá solicitar aos requerentes informações complementares e levar a efeito as averiguações que considere necessárias.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

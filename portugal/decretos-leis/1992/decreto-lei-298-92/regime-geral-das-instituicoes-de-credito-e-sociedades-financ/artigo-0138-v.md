@@ -1,10 +1,18 @@
 ###### Artigo 138.º-V — Procedimento de mera notificação e de obtenção de parecer relativo à reserva para risco sistémico
 
-1 - Caso o Banco de Portugal determine uma percentagem de reserva para risco sistémico de até 3 %, deve notificar, com a antecedência de um mês relativamente à publicação da respetiva decisão, a Comissão Europeia, o Comité Europeu do Risco Sistémico, a Autoridade Bancária Europeia, as autoridades competentes e designadas dos Estados-Membros interessados e as autoridades de supervisão dos países terceiros interessados.
+1 - O Banco de Portugal notifica:
 
-2 - Na notificação o Banco de Portugal especifica:
+a) O Comité Europeu do Risco Sistémico:
 
-a) O risco sistémico ou macroprudencial em Portugal;
+i) Antes da publicação da decisão de exigir a reserva para risco sistémico; e
+
+ii) Caso aplique uma percentagem da reserva para risco sistémico às posições em risco situadas em países terceiros;
+
+b) As autoridades do Estado-Membro em que esteja estabelecida a empresa-mãe da instituição filial à qual se aplica uma ou mais percentagens da reserva para risco sistémico.
+
+2 - A notificação referida no número anterior contém os seguintes elementos:
+
+a) Os riscos macroprudenciais ou sistémicos em Portugal;
 
 b) Os motivos pelos quais a dimensão dos riscos sistémicos e macroprudenciais constitui uma ameaça para a estabilidade do sistema financeiro nacional que justifica a percentagem da reserva para risco sistémico;
 
@@ -12,26 +20,36 @@ c) As razões pelas quais considera que a reserva para risco sistémico é efica
 
 d) A avaliação do provável impacto positivo ou negativo da reserva para risco sistémico sobre o mercado interno, com base nas informações ao seu dispor;
 
-e) As razões pelas quais nenhuma das medidas constantes da legislação ou regulamentação aplicável, com exceção dos artigos 458.º e 459.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, isolada ou conjuntamente, é suficiente para fazer face aos riscos macroprudenciais ou sistémicos identificados, tendo em conta a eficácia relativa dessas medidas;
+e) [Revogada.]
 
-f) A percentagem da reserva para risco sistémico que pretende impor.
+f) A percentagem da reserva para risco sistémico que pretende impor e as posições em risco às quais se aplicam essas percentagens, bem como as instituições sujeitas às mesmas;
 
-3 - Quando o Banco de Portugal determine a reserva para risco sistémico até ao limite de 3 % nos termos do n.º 1, indica também se a determina com base em posições em risco noutros Estados-Membros da União Europeia, caso em que a referida reserva é definida ao mesmo nível para todas as posições em risco situadas na União Europeia.
+g) Caso a percentagem da reserva para risco sistémico se aplique a todas as posições em risco, as razões pelas quais o Banco de Portugal considera que a reserva para risco sistémico não constitui uma duplicação do funcionamento da reserva de O-SII.
 
-4 - O Banco de Portugal pode, a partir de 1 de janeiro de 2015, determinar uma percentagem de reserva para risco sistémico de até 5 %, seguindo o procedimento previsto nos n.os 1 e 2, aplicável às posições em risco situadas em Portugal e que pode ser igualmente aplicável às posições em risco em países terceiros.
+3 - (Revogado.)
 
-5 - Caso o Banco de Portugal determine, nos termos do número anterior, uma percentagem de reserva para risco sistémico entre 3 % e 5 %, deve cumprir o procedimento seguinte:
+4 - (Revogado.)
 
-a) O Banco de Portugal notifica a Comissão Europeia e aguarda o seu parecer antes de adotar a medida em questão, devendo fundamentar caso aquele parecer seja negativo e o Banco de Portugal decida não o atender;
+5 - (Revogado.)
 
-b) Incluindo-se no conjunto de instituições de crédito a quem o requisito for imposto nos termos deste artigo uma filial cuja empresa-mãe esteja estabelecida noutro Estado-Membro da União Europeia, o Banco de Portugal:
+6 - A fixação de uma percentagem da reserva para risco sistémico que resulte numa diminuição ou na manutenção da percentagem da reserva anteriormente fixada rege-se exclusivamente pelo disposto nos números anteriores.
 
-i) Notifica as autoridades desse Estado-Membro, a Comissão Europeia e o Comité Europeu do Risco Sistémico;
+7 - Caso determine uma percentagem ou percentagens de reserva para risco sistémico para qualquer conjunto ou subconjunto de posições em risco a que se refere o n.º 3 do artigo anterior que resulte numa percentagem combinada de reserva para risco sistémico igual ou inferior a 3 %, o Banco de Portugal notifica o Comité Europeu do Risco Sistémico, com a antecedência de um mês relativamente à publicação da respetiva decisão.
 
-ii) Aguarda pelo prazo de um mês pela recomendação da Comissão Europeia e do Comité Europeu do Risco Sistémico;
+8 - Para efeitos do número anterior, o reconhecimento de uma percentagem da reserva para risco sistémico fixada por outro Estado-Membro não conta para o limiar de 3 %.
 
-iii) Em caso de discordância por parte das autoridades desse Estado-Membro e em caso de parecer negativo da Comissão Europeia e do Comité Europeu do Risco Sistémico, o Banco de Portugal pode remeter o assunto para a Autoridade Bancária Europeia e requerer a sua assistência nos termos do artigo 19.º do Regulamento (UE) n.º 1093/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010;
+9 - Caso determine uma percentagem ou percentagens de reserva para risco sistémico superior a 3 % e até 5 %, inclusive, em termos combinados, o Banco de Portugal observa o disposto nos n.os 1 e 2 e solicita o parecer da Comissão Europeia nessa notificação.
 
-iv) Suspende a decisão de estabelecer a reserva para as referidas posições em risco até que a Autoridade Bancária Europeia decida.
+10 - O Banco de Portugal pode adotar a medida, ainda que o parecer da Comissão Europeia seja negativo, fundamentando os motivos do não acolhimento do parecer.
+
+11 - Se o conjunto de instituições de crédito às quais se impõe a percentagem prevista no n.º 9 integrar uma filial cuja empresa-mãe está estabelecida noutro Estado-Membro, o Banco de Portugal:
+
+a) Solicita uma recomendação da Comissão Europeia e do Comité Europeu do Risco Sistémico, na notificação efetuada nos termos do n.º 1;
+
+b) Aguarda pelas referidas recomendações pelo prazo de seis semanas.
+
+12 - Nos termos do número anterior, em caso de discordância das autoridades desse Estado-Membro e de recomendação negativa da Comissão Europeia e do Comité Europeu do Risco Sistémico, o Banco de Portugal pode remeter o assunto para a Autoridade Bancária Europeia e requerer a sua assistência nos termos do artigo 19.º do Regulamento n.º 1093/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, suspendendo-se a decisão de estabelecer a percentagem ou percentagens de reserva para as referidas posições em risco até à decisão da Autoridade Bancária Europeia.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23, produz efeitos a partir de 2014-11-23

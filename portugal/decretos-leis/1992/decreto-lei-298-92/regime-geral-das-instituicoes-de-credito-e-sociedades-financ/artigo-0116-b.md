@@ -20,7 +20,7 @@ h) A localização geográfica das exposições das instituições de crédito;
 
 i) O modelo de negócio das instituições de crédito;
 
-j) A avaliação do risco sistémico, de acordo com os critérios previstos no artigo anterior.
+j) (Revogada.)
 
 2 - Para efeitos do disposto na alínea e) do n.º 1, o Banco de Portugal deve realizar uma avaliação da gestão global do risco de liquidez das instituições de crédito e promover o desenvolvimento de metodologias internas adequadas, tendo em conta o papel desempenhado pelas instituições de crédito nos mercados financeiros e o impacto potencial das suas decisões na estabilidade do sistema financeiro de todos os outros Estados membros da União Europeia interessados.
 
@@ -37,6 +37,28 @@ j) A avaliação do risco sistémico, de acordo com os critérios previstos no a
 8 - A análise e avaliação efetuadas pelo Banco de Portugal abrangem as disposições de sistema de governo das instituições de crédito, a sua cultura e valores empresariais e a capacidade dos membros do órgão de administração para desempenhar as suas funções.
 
 9 - Para efeitos do disposto no número anterior, o Banco de Portugal tem acesso, pelo menos às ordens do dia e a quaisquer documentos de apoio relativos às reuniões do órgão de administração e das respetivas comissões, bem como aos resultados da avaliação interna ou externa do desempenho do órgão de administração.
+
+10 - A análise e avaliação efetuadas pelo Banco de Portugal abrangem a exposição das instituições de crédito ao risco de taxa de juro resultante de atividades não incluídas na carteira de negociação.
+
+11 - Para efeitos do número anterior, o Banco de Portugal exerce os poderes de supervisão, pelo menos, nas seguintes circunstâncias:
+
+a) Os capitais próprios de uma instituição de crédito, a que se refere o n.º 1 do artigo 115.º-S, sofram uma redução de valor económico superior a 15 % dos seus fundos próprios de nível 1 em resultado de uma alteração súbita e inesperada das taxas de juro tal como previsto em qualquer um dos seis cenários de choque para efeitos de supervisão aplicados às taxas de juro;
+
+b) Os resultados líquidos de juros de uma instituição de crédito, a que se refere o n.º 1 do artigo 115.º-S, sofram uma grande redução em resultado de uma alteração súbita e inesperada das taxas de juro tal como previsto em qualquer dos dois cenários de choque para efeitos de supervisão aplicados às taxas de juro.
+
+12 - O disposto no número anterior não é aplicável quando o Banco de Portugal considere, com base na análise e avaliação a que se refere o n.º 10, que:
+
+a) A gestão, pela instituição de crédito, do risco de taxa de juro resultante de atividades não incluídas na carteira de negociação é adequada; e
+
+b) A instituição de crédito não está excessivamente exposta ao risco de taxa de juro resultante de atividades não incluídas na carteira de negociação.
+
+13 - Para efeitos dos n.os 11 e 12, entende-se por poderes de supervisão:
+
+a) Os poderes referidos no artigo 116.º-C; ou
+
+b) O poder de especificar pressupostos de modelização e paramétricos diferentes dos identificados pela Autoridade Bancária Europeia nos termos da regulamentação aplicável nesta matéria que as instituições devem refletir no seu cálculo do valor económico do capital próprio nos termos do n.º 1 do artigo 115.º-S.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 

@@ -12,16 +12,22 @@
 
 6 - A avaliação do Banco de Portugal baseia-se nas informações prestadas pela pessoa avaliada e pela instituição de crédito, em averiguações diretamente promovidas e, sempre que conveniente, em entrevista pessoal com o interessado.
 
-7 - As alterações dos membros dos órgãos de administração e fiscalização, bem como as renovações de mandatos, consideram-se autorizadas caso o Banco de Portugal não se pronuncie no prazo de 30 dias a contar da data em que receber o respetivo pedido devidamente instruído, ou, se tiver solicitado informações complementares, não se pronuncie no prazo de 30 dias após a receção destas.
+7 - As alterações dos membros dos órgãos de administração e fiscalização, bem como as renovações de mandatos, consideram-se autorizadas caso o Banco de Portugal não se pronuncie no prazo de 90 dias úteis a contar da data em que receber o respetivo pedido devidamente instruído, prorrogável por um ou mais períodos até ao limite máximo de 30 dias úteis, mediante decisão fundamentada.
 
 8 - Sem prejuízo do disposto no número anterior, o registo definitivo de designação de membro dos órgãos de administração ou fiscalização junto da conservatória do registo comercial depende da autorização do Banco de Portugal para o exercício de funções.
 
 9 - O disposto nos números anteriores aplica-se, com as necessárias adaptações, aos gerentes das sucursais e dos escritórios de representação previstos no artigo 45.º
 
-10 - Para efeitos do disposto no presente artigo, o Banco de Portugal pode trocar informações com a Comissão do Mercado de Valores Mobiliários e com o Instituto de Seguros de Portugal, bem como com as autoridades de supervisão referidas no artigo 18.º
+10 - Para efeitos do disposto no presente artigo, o Banco de Portugal pode trocar informações com a Comissão do Mercado de Valores Mobiliários e com a Autoridade de Supervisão de Seguros e Fundos de Pensões, bem como com as autoridades de supervisão referidas no artigo 18.º
 
-11 - Quando a atividade da instituição de crédito compreenda a atividade de intermediação em instrumentos financeiros, a consulta à Comissão do Mercado de Valores Mobiliários referida no número anterior é obrigatória.
+11 - Quando a atividade da instituição de crédito compreenda a atividade de intermediação em
+
+instrumentos financeiros, a consulta à Comissão do Mercado de Valores Mobiliários referida no
+
+número anterior é obrigatória.
 
 12 - O Banco de Portugal pode, através de regulamentação, fazer depender o exercício dos titulares de funções essenciais à sua autorização.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
