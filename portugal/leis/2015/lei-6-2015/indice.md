@@ -23,3 +23,5 @@
 [Artigo 10.º — Avaliação do impacto](artigo-0010.md)
 
 [Artigo 11.º — Entrada em vigor e produção de efeitos](artigo-0011.md)
+
+[Assinatura](assinatura.md)
