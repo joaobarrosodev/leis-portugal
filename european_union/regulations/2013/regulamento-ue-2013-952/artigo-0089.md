@@ -2,7 +2,9 @@
 
 1. Salvo disposição em contrário, o presente capítulo aplica-se às garantias relativas tanto a dívidas aduaneiras já constituídas como às que possam vir a ser constituídas.
 
-2. Caso as autoridades aduaneiras exijam a prestação de uma garantia relativamente a uma dívida aduaneira potencial ou existente, essa garantia deve cobrir o montante dos direitos de importação ou de exportação e as outras imposições devidas relacionadas com a importação ou exportação das mercadorias, nas seguintes situações sempre que:
+2.
+
+Caso as autoridades aduaneiras exijam a prestação de uma garantia relativamente a uma dívida aduaneira potencial ou existente, essa garantia deve cobrir o montante dos direitos de importação ou de exportação e as outras imposições devidas relacionadas com a importação ou exportação das mercadorias, nas seguintes situações sempre que:
 
 a) A garantia seja utilizada para a sujeição das mercadorias ao regime de trânsito da União; ou
 
@@ -24,7 +26,9 @@ Se a garantia não tiver sido liberada, pode igualmente ser utilizada, dentro do
 
 7. Não são exigidas garantias ao Estado, a autoridades regionais e locais, nem a outros organismos de direito público, no que respeita a atividades exercidas na qualidade de autoridades públicas.
 
-8. Não são exigidas garantias nas seguintes situações:
+8.
+
+Não são exigidas garantias nas seguintes situações:
 
 a) Mercadorias transportadas no Reno, nas vias renanas, no Danúbio ou nas vias danubianas;
 
@@ -34,4 +38,4 @@ c) Em casos específicos em que as mercadorias são sujeitas a um regime de impo
 
 d) Mercadorias sujeitas ao regime de trânsito da União com recurso à simplificação a que se refere o artigo 233.º, n.º 4, alínea e), transportadas por via marítima ou aérea entre portos ou aeroportos da União.
 
-9. As autoridades aduaneiras podem dispensar a prestação da garantia caso o montante dos direitos de importação ou de exportação a garantir não exceda o limiar do valor estatístico para as declarações fixado nos termos do artigo 3.º, n.º 4, do Regulamento (CE) n.º 471/2009 do Parlamento Europeu e do Conselho, de 6 de maio de 2009, relativo às estatísticas comunitárias do comércio externo com países terceiros ([^4^](http://publications.europa.eu/resource/cellar/ddb02417-4e80-11ea-aece-01aa75ed71a1.0020.03/DOC_1#E0004)).
+9. As autoridades aduaneiras podem dispensar a prestação da garantia caso o montante dos direitos de importação ou de exportação a garantir não exceda o limiar do valor estatístico para as declarações fixado nos termos do artigo 3.º, n.º 4, do Regulamento (CE) n.º 471/2009 do Parlamento Europeu e do Conselho, de 6 de maio de 2009, relativo às estatísticas comunitárias do comércio externo com países terceiros ([^5^](http://publications.europa.eu/resource/cellar/1c0f12d9-8b8e-11ed-999b-01aa75ed71a1.0020.02/DOC_1#E0005)).

@@ -910,12 +910,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ddb02417-4e80-11ea-aece-01aa75ed71a1.0020.03/DOC_1#src.E0001)) JO L 256 de 7.9.1987, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/1c0f12d9-8b8e-11ed-999b-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2022/2399 do Parlamento Europeu e do Conselho, de 23 de novembro de 2022, que estabelece o Ambiente de Janela Única Aduaneira da União Europeia e altera o Regulamento (UE) n.º 952/2013 (JO L 317 de 9.12.2022, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ddb02417-4e80-11ea-aece-01aa75ed71a1.0020.03/DOC_1#src.E0002)) JO L 124 de 8.6.1971, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/1c0f12d9-8b8e-11ed-999b-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 256 de 7.9.1987, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ddb02417-4e80-11ea-aece-01aa75ed71a1.0020.03/DOC_1#src.E0003)) JO L 324 de 10.12.2009, p. 23.
+> ([^3^](http://publications.europa.eu/resource/cellar/1c0f12d9-8b8e-11ed-999b-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 124 de 8.6.1971, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ddb02417-4e80-11ea-aece-01aa75ed71a1.0020.03/DOC_1#src.E0004)) JO L 152 de 16.6.2009, p. 23.
+> ([^4^](http://publications.europa.eu/resource/cellar/1c0f12d9-8b8e-11ed-999b-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 324 de 10.12.2009, p. 23.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/ddb02417-4e80-11ea-aece-01aa75ed71a1.0020.03/DOC_1#src.E0005)) JO L 82 de 22.3.1997, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/1c0f12d9-8b8e-11ed-999b-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 152 de 16.6.2009, p. 23.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/1c0f12d9-8b8e-11ed-999b-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 82 de 22.3.1997, p. 1.

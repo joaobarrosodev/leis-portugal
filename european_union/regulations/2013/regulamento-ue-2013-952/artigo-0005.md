@@ -14,6 +14,8 @@ c) A legislação relativa ao estabelecimento do regime de franquias aduaneiras 
 
 d) Os acordos internacionais que contenham disposições em matéria aduaneira, na medida em que sejam aplicáveis na União;
 
+e) O Regulamento (UE) 2022/2399 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/1c0f12d9-8b8e-11ed-999b-01aa75ed71a1.0020.02/DOC_1#E0001)) e as disposições que o completam ou executam;
+
 3) "Controlos aduaneiros": os atos específicos executados pelas autoridades aduaneiras a fim de garantirem o cumprimento da legislação aduaneira e de outra legislação que regule a entrada, a saída, o trânsito, a circulação, o armazenamento e a utilização para fins especiais de mercadorias que circulem entre o território aduaneiro da União e países ou territórios que não façam parte desse território, bem como a presença e a circulação no território aduaneiro da União de mercadorias não-UE e de mercadorias sujeitas ao regime de destino especial;
 
 4) "Pessoa": as pessoas singulares, as pessoas coletivas ou qualquer associação de pessoas a que seja reconhecida, ao abrigo do direito da União ou do direito nacional, capacidade para praticar atos jurídicos, sem ter o estatuto jurídico de pessoa coletiva;

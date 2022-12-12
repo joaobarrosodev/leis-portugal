@@ -1,6 +1,8 @@
 ###### Artigo 34.º — Gestão das decisões relativas a informações vinculativas
 
-1. Uma decisão IPV deixa de ser válida antes do termo do prazo referido no artigo 33.º, n.º 3, se deixar de estar em conformidade com o direito, em consequência de um dos seguintes casos:
+1.
+
+Uma decisão IPV deixa de ser válida antes do termo do prazo referido no artigo 33.º, n.º 3, se deixar de estar em conformidade com o direito, em consequência de um dos seguintes casos:
 
 a) Adoção de uma alteração das nomenclaturas a que se refere o artigo 56.º, n.º 2, alíneas a) e b);
 
@@ -8,7 +10,9 @@ b) Adoção de medidas a que se refere o artigo 57.º, n.º 4,
 
 com efeitos a partir da data de aplicação dessas alterações ou medidas.
 
-2. Uma decisão IVO deixa de ser válida antes do termo do prazo referido no artigo 33.º, n.º 3, em qualquer dos seguintes casos:
+2.
+
+Uma decisão IVO deixa de ser válida antes do termo do prazo referido no artigo 33.º, n.º 3, em qualquer dos seguintes casos:
 
 a) Sempre que for adotado um regulamento ou celebrado um acordo pela União, e nela se tornar aplicável, e a decisão IVO deixar de estar em conformidade as normas aí previstas, com efeitos a partir da data de aplicação desse regulamento ou acordo;
 
@@ -22,11 +26,13 @@ b) Sempre que deixar de ser compatível com o Acordo sobre as Regras de Origem e
 
 6. As decisões IPV e as decisões IVO não podem ser alteradas.
 
-7. As autoridades aduaneiras devem revogar as decisões IPV:
+7.
+
+As autoridades aduaneiras devem revogar as decisões IPV:
 
 a) Sempre que deixarem de ser compatíveis com a interpretação de uma das nomenclaturas referidas no artigo 56.º, n.º 2, alíneas a) e b), por força:
 
-i) Das notas explicativas referidas no artigo 9.º, n.º 1, alínea a), segundo travessão, do Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum ([^1^](http://publications.europa.eu/resource/cellar/ddb02417-4e80-11ea-aece-01aa75ed71a1.0020.03/DOC_1#E0001)), com efeitos a partir da data da respetiva publicação no *Jornal Oficial da União Europeia*;
+i) Das notas explicativas referidas no artigo 9.º, n.º 1, alínea a), segundo travessão, do Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum ([^2^](http://publications.europa.eu/resource/cellar/1c0f12d9-8b8e-11ed-999b-01aa75ed71a1.0020.02/DOC_1#E0002)), com efeitos a partir da data da respetiva publicação no *Jornal Oficial da União Europeia*;
 
 ii) De um acórdão do Tribunal de Justiça da União Europeia, com efeitos a partir da data de publicação da parte decisória do acórdão no *Jornal Oficial da União Europeia*;
 
@@ -34,7 +40,9 @@ iii) De decisões de classificação, fichas de classificação ou alterações 
 
 b) Noutros casos específicos.
 
-8. As decisões IVO devem ser revogadas:
+8.
+
+As decisões IVO devem ser revogadas:
 
 a) Sempre que deixarem de ser compatíveis com um acórdão do Tribunal de Justiça da União Europeia, com efeitos a partir da data de publicação da parte decisória do acórdão no *Jornal Oficial da União Europeia*; ou
 
@@ -46,7 +54,9 @@ A utilização prolongada referida no primeiro parágrafo não pode exceder seis
 
 A fim de beneficiar da utilização prolongada de uma decisão IPV ou IVO, o titular dessa decisão deve apresentar um pedido à autoridade aduaneira que tomou a decisão no prazo de 30 dias a contar da data em que a mesma deixar de ser válida ou for revogada, indicando as quantidades para as quais é solicitado um período de utilização prolongada e o Estados-Membro ou Estados-Membros onde as mercadorias serão desalfandegadas durante o período de utilização prolongada. A referida autoridade aduaneira deve tomar uma decisão sobre a utilização prolongada e notificar o titular sem demora, e no máximo no prazo de 30 dias a contar da data em que tiver recebido todas as informações necessárias para poder tomar essa decisão.
 
-10. A Comissão notifica as autoridades aduaneiras caso:
+10.
+
+A Comissão notifica as autoridades aduaneiras caso:
 
 a) Seja suspensa a tomada de decisões IPV e IVO para mercadorias relativamente às quais não está garantida a correta e uniforme classificação pautal ou a determinação de origem;
 
