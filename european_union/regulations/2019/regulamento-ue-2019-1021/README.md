@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-09-07 | REGULAMENTO DELEGADO (UE) 2020/1203 e mais 1 ato |
 | 2021-02-22 | REGULAMENTO DELEGADO (UE) 2021/115 |
 | 2021-03-15 | REGULAMENTO DELEGADO (UE) 2021/277 |
+| 2022-12-13 | REGULAMENTO DELEGADO (UE) 2022/2291 |
