@@ -16,9 +16,11 @@ a) Destinatário definido nas alíneas d) a j), l) e m) do n.º 1 do artigo 3.º
 
 b) Projetos de estágio em território do interior, nos termos definidos pela Portaria n.º 208/2017, de 13 de julho;
 
-4 - A comparticipação financeira do IEFP na bolsa de estágio não pode ultrapassar os 95 %.
+4 - Sempre que os destinatários referidos na alínea a) do número anterior tenham um ou mais filhos a seu cargo com idade compreendida até aos 17 anos inclusive, as percentagens de comparticipação dos custos com as bolsas de estágio são acrescidas de 15 pontos percentuais adicionais, não podendo em qualquer caso ser ultrapassado o limite referido no número seguinte.
 
-5 - O IEFP, I. P., comparticipa ainda:
+5 - A comparticipação financeira do IEFP na bolsa de estágio não pode ultrapassar os 95 %.
+
+6 - O IEFP, I. P., comparticipa ainda:
 
 a) A refeição;
 
@@ -26,4 +28,6 @@ b) O transporte, nas situações previstas no artigo 14.º e nos projetos de est
 
 c) O seguro de acidentes de trabalho.
 
-6 - A comparticipação financeira do IEFP, I. P., prevista no presente artigo é efetuada com base na modalidade de custos unitários, por mês e por estágio, nos termos a definir por despacho do membro do Governo responsável pela área do emprego.
+7 - A comparticipação financeira do IEFP, I. P., prevista no presente artigo é efetuada com base na modalidade de custos unitários, por mês e por estágio, nos termos a definir por despacho do membro do Governo responsável pela área do emprego.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 293/2022 - Diário da República n.º 237/2022, Série I de 2022-12-12](https://diariodarepublica.pt/dr/detalhe/portaria/293-2022-204552591), em vigor a partir de 2022-12-13, produz efeitos a partir de 2022-01-01

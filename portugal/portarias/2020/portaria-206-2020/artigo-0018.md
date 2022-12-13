@@ -14,8 +14,10 @@ c) Aquando do encerramento de contas, após a análise do pedido de pagamento ap
 
 a) A primeira prestação é paga no prazo de até 30 dias úteis a contar da data de comunicação da aprovação do pedido;
 
-b) A segunda prestação é paga no 13.º mês após o início de vigência do contrato de trabalho sem termo, verificada a manutenção do contrato de trabalho e a manutenção do nível de emprego observado à data da celebração do contrato, nos termos previstos no artigo 17.º
+b) A segunda prestação é paga no 13.º mês após o início de vigência do contrato de trabalho sem termo, verificada a manutenção do contrato de trabalho e a manutenção do nível de emprego observado à data de início do contrato, nos termos previstos no artigo 17.º
 
 > Nota: [Artigo 4.º, Portaria n.º 331-A/2021 - Diário da República n.º 253/2021, 2º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/331-a-2021-176907549) O disposto neste artigo, na redação dada pela presente portaria, aplica-se também aos projetos em execução.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 293/2022 - Diário da República n.º 237/2022, Série I de 2022-12-12](https://diariodarepublica.pt/dr/detalhe/portaria/293-2022-204552591), em vigor a partir de 2022-12-13, produz efeitos a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 331-A/2021 - Diário da República n.º 253/2021, 2º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/331-a-2021-176907549), em vigor a partir de 2022-01-01

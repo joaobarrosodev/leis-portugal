@@ -16,7 +16,7 @@ f) Pessoas cujos cônjuges ou pessoas com quem vivam em união de facto se encon
 
 g) Vítimas de violência doméstica;
 
-h) Refugiados;
+h) Refugiados e beneficiários de proteção temporária;
 
 i) Ex-reclusos e aqueles que cumpram ou tenham cumprido penas ou medidas judiciais não privativas de liberdade, em condições de se inserirem na vida ativa;
 
@@ -29,6 +29,8 @@ l) Pessoas em situação de sem-abrigo;
 m) Pessoas a quem tenha sido reconhecido o Estatuto do Cuidador Informal e que tenham prestado cuidados enquanto cuidador informal principal;
 
 n) Pertençam a outro público específico a definir em regulamentação própria ou por despacho do membro do Governo responsável pela área do emprego, em função das prioridades da política pública.
+
+o) Pessoa a quem tenha sido aplicada medida de promoção e proteção de acolhimento residencial.
 
 2 - Os níveis de qualificação do QNQ referidos no número anterior constam em anexo ao regulamento previsto no n.º 1 do artigo 23.º
 
@@ -51,6 +53,8 @@ b) Qualificação em área diferente, na qual o novo estágio se enquadra.
 9 - As condições de elegibilidade dos destinatários são aferidas à data da seleção realizada pelo IEFP, I. P.
 
 10 - Durante o desenvolvimento do estágio, os estagiários não podem exercer qualquer tipo de atividade profissional, por conta própria ou de outrem, salvo no caso de trabalho independente decorrente de regime de estágio para acesso a profissão regulada.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 293/2022 - Diário da República n.º 237/2022, Série I de 2022-12-12](https://diariodarepublica.pt/dr/detalhe/portaria/293-2022-204552591), em vigor a partir de 2022-12-13, produz efeitos a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 331-A/2021 - Diário da República n.º 253/2021, 2º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/331-a-2021-176907549), em vigor a partir de 2022-01-01
 

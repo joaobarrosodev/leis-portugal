@@ -26,7 +26,7 @@ b) A taxa de empregabilidade dos estagiários que celebraram contrato de estági
 
 a) Apresentar o termo de aceitação da decisão de aprovação ao IEFP, I. P., no prazo de 10 dias úteis;
 
-b) Apresentar comprovativo de IBAN ao IEFP, I. P., no prazo de 10 dias úteis;
+b) (Revogada.)
 
 c) Iniciar o primeiro estágio, no prazo de 60 dias úteis;
 
@@ -37,3 +37,5 @@ d) Iniciar os restantes estágios, no prazo de 90 dias úteis, considerando-se e
 12 - O número de estagiários que pode ser aprovado a cada entidade promotora, em cada ano civil, é limitado em função do número de trabalhadores da entidade, nos termos a definir no regulamento previsto no n.º 1 do artigo 23.º
 
 13 - Pode ser fixado um limite para aprovação de estágios a cada entidade promotora ou entidade pertencente ao mesmo grupo empresarial, em cada período de candidatura ou ano civil, nos termos a definir no regulamento previsto no n.º 1 do artigo 23.º
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 293/2022 - Diário da República n.º 237/2022, Série I de 2022-12-12](https://diariodarepublica.pt/dr/detalhe/portaria/293-2022-204552591), em vigor a partir de 2022-12-13, produz efeitos a partir de 2022-01-01
