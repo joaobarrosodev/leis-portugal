@@ -1,0 +1,5 @@
+###### Artigo 220.º-A — Estratégia de financiamento diversificada
+
+1. A Comissão aplica uma estratégia de financiamento diversificada que inclui a contração de empréstimos autorizada ao abrigo do artigo 5.º, n.º 1, da Decisão (UE, Euratom) 2020/2053 do Conselho ([^27^](http://publications.europa.eu/resource/cellar/2164dea8-913b-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0027)) e, salvo em casos devidamente justificados, operações de contração de empréstimos e de gestão da dívida com vista a financiar programas de assistência financeira. A estratégia de financiamento diversificada é executada através de todas as operações necessárias para assegurar uma presença regular no mercado de capitais, assenta no agrupamento de instrumentos de financiamento e recorre a uma reserva de liquidez comum.
+
+2. A Comissão estabelece as disposições necessárias para a execução da estratégia de financiamento diversificada. Além disso, a Comissão informa periódica e exaustivamente o Parlamento Europeu e o Conselho de todos os aspetos da sua estratégia de contração de empréstimos e gestão da dívida.

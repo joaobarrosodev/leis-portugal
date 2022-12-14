@@ -1,0 +1,19 @@
+###### Artigo 76.º — Poderes e funções dos chefes das delegações da União
+
+1. Caso ajam como gestores orçamentais subdelegados nos termos do artigo 60.º, n.º 2, os chefes das delegações da União respondem perante a Comissão enquanto instituição da União responsável pela definição, exercício, controlo e avaliação das suas funções e responsabilidades enquanto gestores orçamentais subdelegados, e cooperam estreitamente com a Comissão no que respeita à correta execução dos fundos, nomeadamente a fim de garantir a legalidade e a regularidade das operações financeiras, o respeito do princípio da boa gestão financeira na gestão dos fundos e a proteção eficaz dos interesses financeiros da União. Os chefes das delegações da União estão sujeitos às regras internas da Comissão e à Carta da Comissão para a execução das tarefas de gestão financeira que lhes são subdelegadas. Os chefes das delegações da União podem ser coadjuvados nas suas funções por agentes da Comissão das delegações da União.
+
+Para esse efeito, os chefes das delegações da União tomam as medidas necessárias para evitar situações suscetíveis de pôr em risco a capacidade da Comissão para exercer os poderes no que se refere à execução do orçamento cuja gestão lhes foi subdelegada, e para evitar conflitos de prioridades suscetíveis de ter incidência na execução das tarefas de gestão financeira que lhes foram subdelegadas.
+
+Caso surjam situações ou conflitos do tipo referido no segundo parágrafo, os chefes das delegações da União informam, sem demora, os diretores-gerais competentes da Comissão e do SEAE. Esses diretores-gerais tomam as medidas adequadas para resolver a situação.
+
+2. Se se virem perante uma das situações referidas no artigo 74.º, n.º 8, os chefes das delegações da União submetem o caso à instância referida no artigo 143.º. No caso de atividades ilegais, de fraude ou de corrupção suscetíveis de prejudicar os interesses da União, os chefes das delegações da União informam as autoridades e os organismos designados pela legislação aplicável.
+
+3. Os chefes das delegações da União que agem na qualidade de gestores orçamentais subdelegados nos termos do artigo 60.º, n.º 2, apresentam um relatório ao seu gestor orçamental delegado a fim de que este último possa integrar esses relatórios no seu relatório anual de atividades a que se refere o artigo 74.º, n.º 9. Os relatórios dos chefes das delegações da União incluem informações sobre a eficiência e a eficácia dos sistemas internos de controlo estabelecidos na sua delegação, bem como sobre a gestão das operações que lhes foram confiadas por subdelegação, e apresentam a declaração de fiabilidade a que se refere o artigo 92.º, n.º 5, terceiro parágrafo. Esses relatórios são anexados ao relatório anual de atividades do gestor orçamental delegado e postos à disposição do Parlamento Europeu e do Conselho, tendo devidamente em conta, se for caso disso, a sua confidencialidade.
+
+Os chefes das delegações da União cooperam plenamente com as instituições da União envolvidas no processo de quitação e, se for caso disso, facultam todas as informações adicionais necessárias. Neste contexto, podem ser convidados a participar em reuniões dos organismos relevantes e a coadjuvar o gestor orçamental delegado competente.
+
+Os chefes das delegações da União que agem na qualidade de gestores orçamentais subdelegados, nos termos do artigo 60.º, n.º 2, respondem às solicitações apresentadas pelo gestor orçamental delegado da Comissão, a pedido desta ou, no contexto da quitação, a pedido do Parlamento Europeu.
+
+A Comissão assegura que a subdelegação de poderes nos chefes das delegações da União não prejudique o procedimento de quitação previsto no artigo 319.º do TFUE.
+
+4. Os n.^os^ 1, 2 e 3 aplicam-se também aos chefes adjuntos das delegações da União quando agem na qualidade de gestores orçamentais subdelegados na ausência dos chefes das delegações da União.

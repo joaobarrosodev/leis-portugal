@@ -1,0 +1,5 @@
+###### Artigo 227.º — Garantias
+
+O gestor orçamental competente pode exigir, se o considerar adequado e proporcionado, numa base casuística e em função de uma análise dos riscos, que um partido político europeu apresente previamente uma garantia a fim de limitar os riscos financeiros associados ao pagamento dos pré-financiamentos, mas só pode fazê-lo se, em função da análise de riscos, o partido político europeu estiver em risco iminente de se ver numa das situações de exclusão previstas no artigo 136.º, n.º 1, alíneas a) e d), do presente regulamento, ou se a Autoridade para os Partidos Políticos Europeus e as Fundações Políticas Europeias, criada nos termos do artigo 6.º do Regulamento (UE, Euratom) n.º 1141/2014 (a «Autoridade») tiver comunicado uma decisão ao Parlamento Europeu e ao Conselho, nos termos do artigo 10.º, n.º 4, desse regulamento.
+
+O artigo 153.º aplica-se, com as devidas adaptações, às garantias que podem ser exigidas nos casos previstos no primeiro parágrafo do presente artigo para o pagamento de pré-financiamentos efetuado a partidos políticos europeus.

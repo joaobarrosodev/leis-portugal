@@ -1,0 +1,3 @@
+###### Artigo 161.º — Anexo relativo à contratação pública e à delegação de poderes
+
+No anexo I do presente regulamento, mencionam-se as regras pormenorizadas relativas à contratação pública. A fim de garantir que as instituições da União, ao adjudicarem contratos por conta própria, apliquem as mesmas normas que as normas impostas às entidades adjudicantes abrangidas pela Diretiva 2014/23/UE e pela Diretiva 2014/24/UE, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 269.º do presente regulamento para alterar o anexo I do presente regulamento a fim de o adaptar às alterações dessas diretivas e de nele introduzir as necessárias adaptações técnicas.

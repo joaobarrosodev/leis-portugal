@@ -1,0 +1,7 @@
+###### Artigo 132.º — Conservação de registos
+
+1. Os destinatários conservam os registos e os documentos comprovativos, incluindo os dados estatísticos e outros registos referentes ao financiamento, bem como os registos e os documentos em formato eletrónico, durante cinco anos a contar do pagamento do saldo ou, na falta de tal pagamento, a contar da transação. Este período é de três anos se o valor do financiamento for inferior ou igual a 60 000 EUR.
+
+2. Os registos e os documentos relativos às auditorias, aos recursos, aos litígios, à apresentação de reclamações referentes a compromissos jurídicos, ou a inquéritos do OLAF, são conservados até à conclusão dessas auditorias, recursos, litígios, reclamações ou inquéritos. No caso de registos e documentos relacionados com inquéritos do OLAF, a obrigação de conservação é aplicável após os inquéritos terem sido notificados ao destinatário.
+
+3. Os registos e os documentos são conservados na sua forma original ou sob a forma de cópias autenticadas dos documentos originais, ou através da utilização de suportes de dados normalmente aceites, incluindo as versões eletrónicas de documentos originais ou os documentos existentes apenas em versão eletrónica. Caso existam versões eletrónicas, não são necessários os originais se esses documentos cumprirem os requisitos legais aplicáveis para ser considerados conformes com os originais e fidedignos para fins de auditoria.

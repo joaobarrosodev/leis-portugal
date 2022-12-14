@@ -1,0 +1,5 @@
+#### 36. Disposições especiais relativas aos limiares e modalidades de adjudicação de contratos no domínio das ações externas
+
+O ponto 2, com exceção do ponto 2.5, os pontos 3, 4 e 6, o ponto 12.1, alíneas a) e c) a f), o ponto 12.4, o ponto 13.3, os pontos 14 e 15, os pontos 17.3 a 17.7, os pontos 20.4 e 23.3, o ponto 24, os pontos 25.2 e 25.3, e os pontos 26, 28 e 29, com exceção do ponto 29.3, não se aplicam aos contratos públicos celebrados pelas entidades adjudicantes referidas no artigo 178.º, n.º 2, ou em seu nome. Os pontos 32, 33 e 34 não se aplicam à contratação pública no domínio das ações externas. O ponto 35 aplica-se à contratação pública no domínio das ações externas. Para efeitos do ponto 35.1, segundo parágrafo, a duração do período de reflexão é a fixada no artigo 178.º, n.º 1.
+
+A aplicação das disposições relativas aos contratos abrangidas pelo presente capítulo é objeto de uma decisão da Comissão, incluindo no que respeita aos controlos adequados a aplicar pelo gestor orçamental competente sempre que a Comissão não seja a entidade adjudicante.

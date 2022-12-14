@@ -1,0 +1,5 @@
+###### Artigo 91.º — Responsabilidade dos intervenientes financeiros por atividades ilegais, fraude ou corrupção
+
+1. O presente capítulo não prejudica a responsabilidade, ao abrigo do direito penal, dos intervenientes financeiros a que se refere o artigo 90.º, nas condições previstas no direito nacional aplicável e nas disposições em vigor em matéria de proteção dos interesses financeiros da União e de luta contra a corrupção que envolva funcionários da União ou dos Estados-Membros.
+
+2. Sem prejuízo dos artigos 92.º, 94.º e 95.º do presente regulamento, os gestores orçamentais competentes, os contabilistas e os gestores de fundos para adiantamentos são responsáveis disciplinar e pecuniariamente nas condições previstas no Estatuto, e, no caso do pessoal contratado pela Comissão no domínio das ajudas à gestão de crises e das operações de ajuda humanitária a que se refere o artigo 89.º, n.º 1, do presente regulamento, nos seus contratos de trabalho. Em caso de atividades ilegais, de fraude ou de corrupção suscetíveis de prejudicar os interesses da União, a questão é submetida às autoridades e instâncias designadas pela legislação aplicável, nomeadamente ao OLAF.

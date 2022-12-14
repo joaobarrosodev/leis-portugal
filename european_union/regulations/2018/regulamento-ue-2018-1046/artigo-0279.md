@@ -1,0 +1,9 @@
+###### Artigo 279.º — Disposições transitórias
+
+1. Os compromissos jurídicos relativos às subvenções que dão execução ao orçamento ao abrigo do Quadro Financeiro Plurianual 2014-2020 podem continuar a assumir a forma de decisões de subvenção. As disposições do título VIII aplicáveis às convenções de subvenção aplicam-se, com as devidas adaptações, às decisões de subvenção. A Comissão procede à revisão da utilização de decisões de subvenção no âmbito do Quadro Financeiro Plurianual pós-2020, em especial à luz dos progressos realizados até então no que respeita à assinatura eletrónica e à gestão eletrónica de subvenções.
+
+2. Após a entrada em vigor do presente regulamento, as decisões da Comissão que autorizem a utilização de montantes fixos, custos unitários ou taxas fixas adotadas nos termos do artigo 124.º do Regulamento (UE, Euratom) n.º 966/2012 são alteradas pelo gestor orçamental competente, nos termos do artigo 181.º do presente regulamento.
+
+3. O Regulamento (UE, Euratom) n.º 966/2012 e o Regulamento Delegado (UE) n.º 1268/2012 continuam a aplicar-se aos compromissos jurídicos assumidos antes da entrada em vigor do presente regulamento. As avaliações por pilares, os modelos de acordos de contribuição e os acordos-quadro de parceria financeira em vigor podem continuar a aplicar-se e devem ser revistos, se necessário.
+
+4. Em relação às contribuições financeiras do FEG, incluindo o apoio a jovens NEET, para as quais não tenha terminado até 1 de janeiro de 2018 o prazo especificado no artigo 16.º, n.º 4, do Regulamento (UE) n.º 1309/2013, a Comissão avalia se os serviços personalizados prestados a jovens NEET são elegíveis para cofinanciamento pelo FEG para além de 31 de dezembro de 2017. Se a Comissão concluir que assim é, altera as decisões em causa sobre a contribuição financeira.

@@ -1,0 +1,3 @@
+###### Artigo 42.º — Carta retificativa do projeto de orçamento
+
+Com base em novas informações, não disponíveis aquando da elaboração do projeto de orçamento, a Comissão pode apresentar simultaneamente ao Parlamento Europeu e ao Conselho, por iniciativa própria ou a pedido de outras instituições da União relativamente à sua respetiva secção, cartas retificativas que alterem o projeto de orçamento antes da convocação do Comité de Conciliação referido no artigo 314.º do TFUE. Essas cartas podem incluir uma carta retificativa destinada a atualizar, nomeadamente, o mapa previsional das despesas agrícolas.

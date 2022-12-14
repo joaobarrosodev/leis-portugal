@@ -1,0 +1,3 @@
+###### Artigo 184.º — Avaliação periódica dos montantes fixos, dos custos unitários e das taxas fixas
+
+O método de determinação dos montantes fixos, dos custos unitários ou das taxas fixas, os dados subjacentes e os montantes resultantes, bem como a adequação desses montantes no que respeita às realizações e/ou aos resultados obtidos, são avaliados periodicamente e, se for caso disso, ajustados de acordo com o artigo 181.º. A frequência e o âmbito das avaliações dependem da evolução e da natureza dos custos, tendo nomeadamente em conta mudanças substanciais nos preços de mercado e outras circunstâncias relevantes.
