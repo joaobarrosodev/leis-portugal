@@ -30,6 +30,8 @@ l) No caso das empresas a que se refere a alínea b) do artigo 6.º, apresentar 
 
 3 - Para efeitos de comprovação da condição prevista nas alíneas b), g) e j) do n.º 1, o candidato, no momento de submissão da candidatura, deve autorizar a Agência para o Desenvolvimento e Coesão, I. P. (AD&C, I. P.) a proceder à verificação da quebra de faturação comunicada à AT no sistema e-Fatura, bem como à consulta da informação relativa à situação tributária e à informação cadastral relativa à atividade, sendo para o efeito celebrado um protocolo de troca de informação entre estas entidades.
 
-4 - O disposto nas alíneas g), h) e j) do n.º 1 anterior aplica-se retroativamente às candidaturas já submetidas, nos termos a definir nos avisos para apresentação de candidatura.
+4 - O disposto nas alíneas e), g), h) e j) do anterior n.º 1 aplica-se retroativamente às candidaturas já submetidas, nos termos a definir nos avisos para apresentação de candidatura, quando aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 295-A/2022 - Diário da República n.º 238/2022, 1º Suplemento, Série I de 2022-12-13](https://diariodarepublica.pt/dr/detalhe/portaria/295-a-2022-204672332), em vigor a partir de 2022-12-14, produz efeitos a partir de 2020-11-25
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 15-B/2021 - Diário da República n.º 10/2021, 2º Suplemento, Série I de 2021-01-15](https://diariodarepublica.pt/dr/detalhe/portaria/15-b-2021-154361181), em vigor a partir de 2021-01-16

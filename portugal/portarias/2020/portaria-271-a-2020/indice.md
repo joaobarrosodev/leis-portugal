@@ -68,7 +68,21 @@
 
 [Artigo 13.º-H — Pagamento aos beneficiários no 'APOIAR + SIMPLES'](anexo/artigo-0013-h.md)
 
-### Capítulo VI — Disposições comuns
+### Capítulo VI — APOIAR TURISMO
+
+> Aditado pelo/a Artigo 4.º do/a [Portaria n.º 295-A/2022 - Diário da República n.º 238/2022, 1º Suplemento, Série I de 2022-12-13](https://diariodarepublica.pt/dr/detalhe/portaria/295-a-2022-204672332), em vigor a partir de 2022-12-14
+
+[Artigo 13.º-I — Beneficiários e dotação no 'APOIAR TURISMO'](anexo/artigo-0013-i.md)
+
+[Artigo 13.º-J — Critérios de elegibilidade dos beneficiários e condições de acesso ao 'APOIAR TURISMO'](anexo/artigo-0013-j.md)
+
+[Artigo 13.º-K — Taxa de financiamento e forma de apoio no 'APOIAR TURISMO'](anexo/artigo-0013-k.md)
+
+[Artigo 13.º-L — Pedido de apoio e pagamentos aos beneficiários no 'APOIAR TURISMO'](anexo/artigo-0013-l.md)
+
+### Capítulo VII — Disposições Comuns
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 295-A/2022 - Diário da República n.º 238/2022, 1º Suplemento, Série I de 2022-12-13](https://diariodarepublica.pt/dr/detalhe/portaria/295-a-2022-204672332), em vigor a partir de 2022-12-14
 
 > Aditado pelo/a Artigo 5.º do/a [Portaria n.º 15-B/2021 - Diário da República n.º 10/2021, 2º Suplemento, Série I de 2021-01-15](https://diariodarepublica.pt/dr/detalhe/portaria/15-b-2021-154361181), em vigor a partir de 2021-01-16
 
@@ -87,3 +101,5 @@
 [Secção I — - Alojamento, Restauração e Similares](anexo-a/seccao-i.md)
 
 [Anexo B — Lista de Códigos de Atividade Elegíveis no APOIAR RESTAURAÇÃO](anexo-b/anexo.md)
+
+[Anexo C — Lista de Códigos de Atividade Elegíveis no APOIAR TURISMO](anexo-c/anexo.md)
