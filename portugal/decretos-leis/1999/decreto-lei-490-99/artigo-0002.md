@@ -11,3 +11,7 @@
 Presidente da câmara municipal, nas câmaras municipais;
 
 Junta de freguesia, nas juntas de freguesia.
+
+5 - Pode ser conferida pelo presidente da câmara municipal, ou pela pessoa a quem este delegar a competência, permissão genérica de condução de veículos da frota municipal, ou que devam ser transferidos para a frota municipal nos termos do Decreto-Lei n.º 23/2019, de 30 de janeiro, na sua redação atual, aos profissionais de saúde, no exercício exclusivo das suas funções.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 84-E/2022 - Diário da República n.º 239/2022, 1º Suplemento, Série I de 2022-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-e-2022-204734601), em vigor a partir de 2022-12-15

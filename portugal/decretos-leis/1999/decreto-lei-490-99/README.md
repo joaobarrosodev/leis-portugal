@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-11-17 | Decreto-Lei n.º 490/99 |
+| 2022-12-15 | Decreto-Lei n.º 84-E/2022 |
