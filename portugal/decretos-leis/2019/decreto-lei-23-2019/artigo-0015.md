@@ -10,7 +10,7 @@ c) Arranjos exteriores, incluindo a jardinagem;
 
 d) Fornecimento de eletricidade, gás, água e saneamento;
 
-e) Viaturas e respetivos encargos com seguros, imposto único de circulação, via verde, combustível, inspeção periódica obrigatória e manutenção;
+e) Encargos com meios de deslocação utilizados para a prestação de cuidados de saúde, exceto transporte de doentes;
 
 f) Encargos com meios de deslocação, utilizados para a prestação de cuidados de saúde;
 
@@ -22,15 +22,31 @@ i) Manutenção dos sistemas de aquecimento, ventilação e ar condicionado, inc
 
 j) Pagamento de rendas e de outros encargos, quando a eles haja lugar.
 
-2 - É transferida anualmente para os municípios uma verba para pagamento das despesas realizadas com os serviços de apoio logístico das unidades funcionais dos ACES que integram o SNS elencadas no número anterior, correspondente às despesas efetivamente realizadas naquele âmbito pelo Ministério da Saúde, no ano anterior à concretização da transferência de competências.
+2 - Para efeitos dos encargos previstos na alínea c) do número anterior, é transferida anualmente para os municípios uma verba correspondente a (euro) 0,50 por m2 de área descoberta, desde que os espaços em causa não estejam integrados no espaço público ou sejam objeto de contrato.
 
-3 - O disposto no presente artigo não prejudica os procedimentos contratuais e pré-contratuais já abertos pelo Ministério da Saúde e que se destinam aos serviços de apoio logístico.
+3 - É transferida anualmente para os municípios uma verba para pagamento de:
 
-4 - A posição contratual do Ministério da Saúde nos contratos de prestação de serviços de apoio logístico transfere-se para os municípios, nos termos do disposto no auto referido no artigo 20.º
+a) Despesas realizadas com os serviços de apoio logístico das unidades funcionais dos ACES que integram o SNS elencados no n.º 1;
 
-5 - A transferência para os municípios das competências de gestão e execução de serviços de apoio logístico das unidades funcionais dos ACES que integram o SNS, previstas na alínea e) do n.º 1, incluem a transferência da propriedade das respetivas viaturas.
+b) Despesas de seguro de acidentes de trabalho e de higiene, segurança e medicina no trabalho a que haja lugar por força dos trabalhadores transferidos e dos que sejam contratados dentro dos rácios definidos;
 
-6 - O montante das verbas a que se refere o n.º 2 é atualizado, anualmente, com base na última taxa de inflação anual apurada e publicada pelo Instituto Nacional de Estatística, I. P. (INE, I. P.).
+c) Abonos ou subsídios que os trabalhadores estejam a auferir no momento da transferência.
+
+4 - As verbas necessárias ao financiamento das despesas mencionadas nos números anteriores são incluídas naquelas anualmente fixadas, mediante despacho dos membros do Governo responsáveis pelas áreas das finanças, da saúde e das autarquias locais, e, em regra, correspondem às despesas realizadas pelo Ministério da Saúde no ano anterior à concretização da transferência de competências, sendo revistas a cada ano com base na última taxa de inflação anual apurada e publicada pelo Instituto Nacional de Estatística, I. P. (INE, I. P.)
+
+5 - O disposto no presente artigo não prejudica os procedimentos contratuais e pré-contratuais já abertos pelo Ministério da Saúde e que se destinam aos serviços de apoio logístico.
+
+6 - A posição contratual do Ministério da Saúde nos contratos de prestação de serviços de apoio logístico transfere-se para os municípios, nos termos do disposto no auto referido no artigo 20.º
+
+7 - A transferência para os municípios das competências de gestão e execução de serviços de apoio logístico das unidades funcionais dos ACES que integram o SNS, previstas na alínea e) do n.º 1, inclui a transferência da propriedade das viaturas existentes e das que venham a ser adquiridas no âmbito de fundos europeus.
+
+8 - As viaturas municipais ou que devam ser transferidas para o município podem ser conduzidas pelos profissionais de saúde nos termos e ao abrigo do Decreto-Lei n.º 490/99, de 17 de novembro, sempre que o município não disponha de motoristas suficientes para assegurar a normal prestação de cuidados de saúde.
+
+9 - Os rácios de viaturas a afetar a cada centro de saúde são definidos por portaria dos membros do Governo responsáveis pelas áreas das finanças, da saúde e das autarquias locais, a emitir até 31 de março de 2023, tendo em consideração os utentes e os serviços prestados na comunidade.
+
+10 - A Associação Nacional de Municípios Portugueses emite parecer vinculativo sobre o projeto de portaria referido no número anterior.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 84-E/2022 - Diário da República n.º 239/2022, 1º Suplemento, Série I de 2022-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-e-2022-204734601), em vigor a partir de 2022-12-15
 
 > Alterado pelo/a [Decreto-Lei n.º 56/2020 - Diário da República n.º 156/2020, Série I de 2020-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2020-140087206)
 

@@ -22,6 +22,8 @@ c) Um representante dos diretores executivos dos ACES.
 
 6 - A comissão de acompanhamento e monitorização aprova o respetivo regulamento interno.
 
-7 - A comissão de acompanhamento e monitorização extingue-se após a publicação do relatório referido no n.º 5 referente ao ano de 2021.
+7 - A comissão de acompanhamento e monitorização extingue-se com a publicação do relatório que reconhece que o processo está concluído, no limite até 31 de dezembro de 2026.
 
 8 - A participação em reuniões ou em quaisquer outras atividades da comissão de acompanhamento e monitorização não confere aos seus membros o direito a qualquer prestação, independentemente da respetiva natureza, designadamente a título de remuneração, abono, compensação, subsídio ou senha de presença.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 84-E/2022 - Diário da República n.º 239/2022, 1º Suplemento, Série I de 2022-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-e-2022-204734601), em vigor a partir de 2022-12-15

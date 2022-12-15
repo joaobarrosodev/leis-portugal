@@ -6,7 +6,7 @@
 
 3 - A verba referida no número anterior corresponde à soma dos valores apurados para cada edifício, de acordo com a seguinte fórmula: Valor por metro quadrado (Vm2) x Área bruta do edificado.
 
-4 - Para efeitos de apuramento do Vm2 dos edifícios cuja titularidade é transferida para os municípios, nos termos do artigo 11.º, deve-se ter em conta a antiguidade do edificado conforme mapa constante do anexo II ao presente decreto-lei, do qual faz parte integrante.
+4 - Para efeitos de apuramento do Vm2 dos edifícios transferidos nos termos do artigo 11.º ou cedidos aos municípios, deve ter-se em conta a antiguidade do edificado conforme mapa constante do anexo ii do presente decreto-lei e do qual faz parte integrante.
 
 5 - No que se refere aos edifícios arrendados o Vm2 a considerar, independentemente da antiguidade do edificado, é de quatro euros.
 
@@ -14,4 +14,6 @@
 
 7 - O montante que resultar da fórmula constante do n.º 3 é transferido para cada município tendo em conta a superfície total que as instalações aí indicadas ocupam no seu território.
 
-8 - O montante das verbas a que se refere o n.º 2 é atualizado, anualmente, com base na última taxa de inflação anual apurada e publicada pelo INE, I. P.
+8 - Os valores constantes do n.º 5 e do anexo ii do presente decreto-lei são atualizados anualmente com base na última taxa de inflação anual apurada e publicada pelo INE, I. P.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 84-E/2022 - Diário da República n.º 239/2022, 1º Suplemento, Série I de 2022-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-e-2022-204734601), em vigor a partir de 2022-12-15

@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Documentos estratégicos](artigo-0007.md)
 
+[Artigo 7.º-A — Participação dos municípios e das entidades intermunicipais na fixação dos horários dos estabelecimentos de saúde](artigo-0007-a.md)
+
 [Artigo 8.º — Articulação local em matéria de saúde](artigo-0008.md)
 
 [Artigo 9.º — Conselho municipal de saúde](artigo-0009.md)

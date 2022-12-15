@@ -16,8 +16,22 @@
 
 8 - São transferidos para os municípios os montantes equivalentes às remunerações devidas aos trabalhadores a transferir e, bem assim, os encargos a cargo da entidade empregadora.
 
-9 - As transferências de recursos referidas no número anterior são atualizadas, anualmente, nos termos equivalentes à variação prevista para as remunerações dos trabalhadores em funções públicas.
+9 - As transferências de recursos referidas no número anterior são revistas, anualmente, nos termos equivalentes à variação prevista para as remunerações dos trabalhadores em funções públicas, e abrangem também:
+
+a) Os montantes equivalentes às remunerações, e respetivos encargos sociais, devidas aos trabalhadores contratados para substituir trabalhadores transitados que cessem funções, a título temporário ou definitivo, por alguma das causas previstas no artigo 289.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual;
+
+b) Os montantes necessários ao pagamento de trabalho suplementar realizado por trabalhadores que transitem para os municípios ou dos que venham a ser contratados nos termos do presente decreto-lei.
 
 10 - Os trabalhadores a que se refere o presente artigo continuam a beneficiar do regime da ADSE e de reembolso das despesas com o SNS vigente nos respetivos lugares de origem.
 
-11 - Os encargos relativos às despesas com a ADSE e o SNS dos trabalhadores a transitar para os mapas de pessoal das câmaras municipais são da responsabilidade da Administração central.
+11 - O regime da ADSE - Instituto de Proteção e Assistência na Doença, I. P., e do SNS dos trabalhadores da administração central direta é aplicável:
+
+a) Aos trabalhadores que transitam da administração central para os municípios no âmbito do processo de descentralização de competências;
+
+b) Aos trabalhadores que sejam contratados para substituir os trabalhadores referidos na alínea anterior que tenham cessado funções, temporária ou definitivamente, conforme previsto na alínea a) do n.º 9;
+
+c) Aos novos recrutamentos dentro dos rácios definidos.
+
+12 - O disposto nos números anteriores é aplicável, com as necessárias adaptações, ao recrutamento de trabalhador adequado ao preenchimento de posto de trabalho anteriormente ocupado por trabalhador que, reunindo condições para ser abrangido pelo n.º 1, tenha cessado funções a título definitivo nos 12 meses anteriores à data do auto de transferência.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 84-E/2022 - Diário da República n.º 239/2022, 1º Suplemento, Série I de 2022-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-e-2022-204734601), em vigor a partir de 2022-12-15

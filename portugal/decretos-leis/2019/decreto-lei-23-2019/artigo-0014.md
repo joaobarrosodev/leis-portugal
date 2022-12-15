@@ -14,4 +14,6 @@ b) Prestar ao Ministério da Saúde a informação necessária ao exercício das
 
 c) Garantir os adequados níveis de prestação de serviços objeto de transferência.
 
-3 - Para efeitos da aplicação da alínea c) do número anterior, entende-se por adequados níveis de prestação de serviços o nível de prestação observado em cada uma das instalações e equipamentos afetos aos cuidados de saúde primários e à divisão de intervenção nos comportamentos aditivos e nas dependências das administrações regionais de saúde cujas competências de gestão são transferidas ao abrigo do presente decreto-lei, à data da respetiva transferência.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 84-E/2022 - Diário da República n.º 239/2022, 1º Suplemento, Série I de 2022-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-e-2022-204734601), em vigor a partir de 2022-12-15
