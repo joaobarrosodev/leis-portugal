@@ -16,6 +16,6 @@ b) Colaborar com as autoridades competentes em qualquer verificação dessas inf
 
 5. [**►C14**](http://publications.europa.eu/resource/celex/32022R1273R%2801%29) A obrigação estabelecida no n.º 2, alínea a),**◄** não se aplica até 1 de janeiro de 2023 no que diz respeito a fundos ou recursos económicos localizados num Estado-Membro que tenha imposto uma obrigação de comunicação semelhante nos termos da legislação nacional antes de 21 de julho de 2022.
 
-6. As informações comunicadas ou recebidas nos termos do presente artigo só podem ser utilizadas para os fins para os quais foram comunicadas ou recebidas.
+6. As informações comunicadas às autoridades competentes dos Estados-Membros ou recebidas pelas mesmas ao abrigo do presente artigo só podem ser utilizadas por essas autoridades para os fins para os quais foram comunicadas ou recebidas.
 
 7. Qualquer tratamento de dados pessoais deve ser efetuado em conformidade com o presente regulamento e com os Regulamentos (UE) 2016/679 e (UE) 2018/1725 e exclusivamente na medida do necessário para efeitos da aplicação do presente regulamento.
