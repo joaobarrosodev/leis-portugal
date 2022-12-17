@@ -27,3 +27,7 @@ e) Garantir a articulação entre o Sistema de Segurança Interna e o planeament
 f) Articular as instituições nacionais com as de âmbito local, incluindo nomeadamente as polícias municipais e os conselhos municipais de segurança;
 
 g) Estabelecer ligação com estruturas privadas, incluindo designadamente as empresas de segurança privada.
+
+h) Coordenar os trabalhos preparatórios no âmbito do mecanismo de avaliação da aplicação do acervo de Schengen e acompanhar, em estreita articulação com as diversas entidades competentes, o seguimento das ações decorrentes das avaliações realizadas naquele âmbito.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 24/2022 - Diário da República n.º 241/2022, Série I de 2022-12-16](https://diariodarepublica.pt/dr/detalhe/lei/24-2022-204841032), em vigor a partir de 2022-12-17
