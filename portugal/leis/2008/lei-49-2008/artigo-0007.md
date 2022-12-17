@@ -74,7 +74,7 @@ n) Relativos ao exercício ilícito da atividade de segurança privada;
 
 o) Conexos com os crimes referidos nas alíneas d), j) e l).
 
-4 - Compete também à Polícia Judiciária, sem prejuízo das competências da Unidade de Acção Fiscal da Guarda Nacional Republicana, do Serviço de Estrangeiros e Fronteiras e da Comissão do Mercado dos Valores Mobiliários, a investigação dos seguintes crimes:
+4 - Compete também à Polícia Judiciária, sem prejuízo das competências da Unidade de Ação Fiscal da Guarda Nacional Republicana e da Comissão do Mercado de Valores Mobiliários, a investigação dos seguintes crimes:
 
 a) Tributários de valor superior a (euro) 500 000;
 
@@ -89,6 +89,10 @@ e) Relativos ao mercado de valores mobiliários.
 5 - Nos casos previstos no número anterior, a investigação criminal é desenvolvida pelo órgão de polícia criminal que a tiver iniciado, por ter adquirido a notícia do crime ou por determinação da autoridade judiciária competente.
 
 6 - Ressalva-se do disposto no presente artigo a competência reservada da Polícia Judiciária Militar em matéria de investigação criminal, nos termos do respectivo Estatuto, sendo aplicável o mecanismo previsto no n.º 3 do artigo 8.º
+
+> Nota: [Artigo 7.º, Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808) As alterações introduzidas no presente artigo produzem efeitos apenas a partir da entrada em vigor do decreto-lei a que se refere a alínea a) do n.º 1 do art.º 3.º, da Lei n.º 73/2021, nos termos do art.º 14.º-A do mesmo diploma, aditado pela Lei n.º 11/2022.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808)
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 57/2015 - Diário da República n.º 120/2015, Série I de 2015-06-23](https://diariodarepublica.pt/dr/detalhe/lei/57-2015-67541738), em vigor a partir de 2015-06-24
 
