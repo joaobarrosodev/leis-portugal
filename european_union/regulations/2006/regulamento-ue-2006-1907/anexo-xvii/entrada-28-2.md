@@ -107,13 +107,20 @@
 | 1,4-Diclorobut-2-eno | 602-073-00-X | 212-121-8 | 764-41-0 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 2,3-Dibromopropano-1-ol; 2,3-dibromo-1-propanol | 602-088-00-1 | 202-480-9 | 96-13-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | α, α, α 4-Tetraclorotolueno tricloreto de p-clorobenzilo | 602-093-00-9 | 226-009-1 | 5216-25-1 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| Tetrafluoroetileno | 602-110-00-X | 204-126-9 | 116-14-3 |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Óxido de etileno; oxirano | 603-023-00-X | 200-849-9 | 75-21-8 |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| 1,4-Dioxano | 603-024-00-5 | 204-661-8 | 123-91-1 |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | 1-Cloro-2,3-epoxipropano; epicloridrina | 603-026-00-6 | 203-439-8 | 106-89-8 |  |
 | Óxido de propileno; 1,2-epoxipropano; metiloxirano | 603-055-00-4 | 200-879-2 | 75-56-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 2,2'-Bioxirano; 1,2:3,4-diepoxibutano | 603-060-00-1 | 215-979-1 | 1464-53-5 |  |
 | 2,3-Epoxipropano-1-ol; glicidol | 603-063-00-8 | 209-128-3 | 556-52-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
 | *M*-bis(2,3-epoxipropoxi)benzeno; éter diglicidílico de resorcinol | 603-065-00-9 | 202-987-5 | 101-90-6 |  |
+| 7-Oxa-3-oxiranilbiciclo[4.1.0]heptano; 1,2-epoxi-4-epoxietilciclo-hexano; diepóxido de 4-vinilciclo-hexeno | 603-066-00-4 | 203-437-7 | 106-87-6 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Éter fenil glicídico; Éter 2,3-epoxipropil fenílico; 1,2-Époxi-3-fenoxipropano | 603-067-00-X | 204-557-2 | 122-60-1 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Óxido de estireno; (epoxietil)benzeno; feniloxirano | 603-084-00-2 | 202-476-7 | 96-09-3 |  |

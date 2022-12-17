@@ -39,6 +39,9 @@
 | Octaborato dissódico anidro; [1] Octaborato dissódico tetra-hidratado [2] | 005-020-00-3 | 234-541-0 [1] 234-541-0 [2] | 12008-41-2 [1] 12280-03-4 [2] |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Linurão (ISO) 3-(3,4-diclorofenil)-1-metoxi-1-metilureia | 006-021-00-1 | 206-356-5 | 330-55-2 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| Mancozebe (ISO); complexo polimérico de etilenobis(ditiocarbamato) de manganês com o sal de zinco | 006-076-00-1 | - | 8018-01-7 |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | 6-(2-Cloroetil)-6(2-metoxietoxi)-2,5,7,10-tetraoxa-6-silaundecano; etacelasil | 014-014-00-X | 253-704-7 | 37894-46-5 |  |
 | Flusilazol (ISO); Bis(4-flurofenil)(metil)(1 H-1,2,4-triazol-1-ilmetil)silano | 014-017-00-6 | — | 85509-19-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Mistura de: 4-[[bis-(4-fluorofenil)metilsilil]-metil]-4H-1,2,4-triazole; 1-[[bis-(4-fluorofenil)metilsilil]metil]-1H-1,2,4-triazole | 014-019-00-7 | 403-250-2 | — | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
@@ -175,6 +178,9 @@
 | Tetra-hidro-2-furil-metanol; álcool tetra-hidrofurfurílico | 603-061-00-7 | 202-625-6 | 97-99-4 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | 2,3-Epoxipropano-1-ol; glicidol | 603-063-00-8 | 209-128-3 | 556-52-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| 7-Oxa-3-oxiranilbiciclo[4.1.0]heptano; 1,2-epoxi-4-epoxietilciclo-hexano; diepóxido de 4-vinilciclo-hexeno | 603-066-00-4 | 203-437-7 | 106-87-6 |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | 2-Metoxipropanol | 603-106-00-0 | 216-455-5 | 1589-47-5 |  |
 | Éter bis(2-metoxietílico) | 603-139-00-0 | 203-924-4 | 111-96-6 |  |
 | R-2,3-epoxi-1-propanol | 603-143-002 | 404-660-4 | 57044-25-4 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
@@ -196,6 +202,7 @@
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
 | Fenol, dodecil-, ramificado; [1] Fenol, 2-dodecil-, ramificado; [2] Fenol, 3-dodecil-, ramificado; [3] Fenol, 4-dodecil-, ramificado; [4] Fenol, derivados tetrapropenílicos [5] | 604-092-00-9 | 310-154-3 [1] - [2] - [3] - [4] - [5] | 121158-58-5 [1] - [2] - [3] 210555-94-5 [4] 74499-35-7 [5] |  |
 | [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| 6,6’-Di-*terc*-butil-2,2’-metilenodi-*p*-cresol; [DBMC] | 604-095-00-5 | 204-327-1 | 119-47-1 |  |
 | 2-(4-*terc*-butilbenzil)propionaldeído | 605-041-00-3 | 201-289-8 | 80-54-6 |  |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
 | Clorfacinona (ISO); 2-[(4-clorofenil)(fenil)acetil]-1H-inden-1,3(2H)-diona | 606-014-00-9 | 223-003-0 | 3691-35-8 |  |
@@ -298,6 +305,10 @@
 | Etilenotioureia; imidazolidina-2-tiona | 613-039-00-9 | 202-506-9 | 96-45-7 |  |
 | Carbendazima (ISO) Benzimidazole-2-ilcarbamato de metilo | 613-048-00-8 | 234-232-0 | 10605-21-7 |  |
 | Benomilo (ISO) 1-(butilcarbamoil)benzimi-dazole-2-ilcarbamato de metilo | 613-049-00-3 | 241-775-7 | 17804-35-2 |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| Dimetomorfe (ISO); (*E*,*Z*)-4-(3-(4-clorofenil)-3-(3,4-dimetoxifenil)acriloil)morfolina | 613-102-00-0 | 404-200-2 | 110488-70-5 |  |
+| 1,2,4-Triazole | 613-111-00-X | 206-022-9 | 288-88-0 |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Cicloeximida | 613-140-00-8 | 200-636-0 | 66-81-9 |  |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
 | Flumioxazina (ISO); 2-[7-fluoro-3-oxi-4-(prop-2-in-1-il)-3,4-di-hidro-2H-1,4-benzoxazina-6-il]-4,5,6,7-tetra-hidro-1H-isoindole-1,3(2H)-diona | 613-166-00-X | — | 103361-09-7 |  |
@@ -326,6 +337,7 @@
 | [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
 | Piritiona-zinco; (*T*-4)-bis[1-(hidroxi-.kappa.*O*)piridina-2(1*H*)-tionato-.kappa.*S*]zinco | 613-333-00-7 | 236-671-3 | 13463-41-7 |  |
 | Flurocloridona (ISO); 3-cloro-4-(clorometil)-1-[3-(trifluorometil)fenil]pirrolidin-2-ona | 613-334-00-2 | 262-661-3 | 61213-25-0 |  |
+| 3-Metilpirazole | 613-339-00-X | 215-925-7 | 1453-58-3 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | N, N-dimetilformamida | 616-001-00-X | 200-679-5 | 68-12-2 |  |
 | N, N-dimetilacetamida | 616-011-00-4 | 204-826-4 | 127-19-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
