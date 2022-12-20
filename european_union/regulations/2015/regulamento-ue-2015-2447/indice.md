@@ -80,7 +80,7 @@
 
 [Artigo 19.º](artigo-0019.md)
 
-[Artigo 20.º](artigo-0020.md)
+[Artigo 20.º — Monitorização das decisões relativas a informações vinculativas](artigo-0020.md)
 
 [Artigo 21.º](artigo-0021.md)
 
@@ -1236,7 +1236,7 @@
 
 ### PEDIDO DE OBTENÇÃO DO ESTATUTO DE EXPORTADOR REGISTADO
 
-[para efeitos dos regimes de preferências generalizadas da União Europeia, Noruega, Suíça e Turquia (^30^)](anexo-22-06/para-efeitos-dos-regimes-de-preferencias-generalizadas-da-un.md)
+[para efeitos dos regimes de preferências generalizadas da União Europeia, Noruega, Suíça e Turquia (^32^)](anexo-22-06/para-efeitos-dos-regimes-de-preferencias-generalizadas-da-un.md)
 
 #### Aviso
 
