@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-07-26 | REGULAMENTO (UE) 2017/1203 DA COMISSÃO de 5 de julho de 2017 |
 | 2021-04-08 | REGULAMENTO (UE) 2019/649 DA COMISSÃO de 24 de abril de 2019 e mais 2 atos |
 | 2022-06-22 | REGULAMENTO (UE) 2022/860 DA COMISSÃO de 1 de junho de 2022 |
+| 2022-12-21 | REGULAMENTO (UE) 2022/2340 |
