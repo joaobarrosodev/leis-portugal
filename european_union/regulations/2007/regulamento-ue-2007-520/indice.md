@@ -14,61 +14,9 @@
 
 [Artigo 4.º — Zonas](artigo-0004.md)
 
-## CAPÍTULO 1
-
-### Restrições à utilização de determinados tipos de navios e de artes
-
-[Artigo 5.º — Protecção do atum patudo em certas águas tropicais](artigo-0005.md)
-
-[Artigo 7.º — Pesca do gaiado, do atum patudo e do albacora em determinadas águas portuguesas](artigo-0007.md)
-
-## CAPÍTULO 2
-
-### Tamanho mínimo
-
-[Artigo 8.º — Dimensões](artigo-0008.md)
-
-[Artigo 9.º — Proibições](artigo-0009.md)
-
-[Artigo 10.º — Medição do tamanho](artigo-0010.md)
-
-## CAPÍTULO 3
-
-### Limitação do número de navios
-
-[Artigo 12.º — Atum patudo e voador do Atlântico Norte](artigo-0012.md)
-
-## CAPÍTULO 4
-
-### Espécies não alvo e pesca desportiva e de lazer
-
-[Artigo 13.º — Espadins](artigo-0013.md)
-
-[Artigo 14.º — Tubarões](artigo-0014.md)
-
-[Artigo 15.º — Tartarugas marinhas](artigo-0015.md)
-
-[Artigo 16.º — Pesca desportiva e de lazer no Mediterrâneo](artigo-0016.md)
-
-[Artigo 17.º — Relatório](artigo-0017.md)
-
 ## TÍTULO III
 
 ### MEDIDAS TÉCNICAS APLICÁVEIS NA ZONA 2
-
-## CAPÍTULO 1
-
-### Limitação do número de navios
-
-[Artigo 18.º — Número de navios autorizados](artigo-0018.md)
-
-## CAPÍTULO 2
-
-### Espécies não alvo
-
-[Artigo 19.º — Tubarões](artigo-0019.md)
-
-[Artigo 20.º — Tartarugas marinhas](artigo-0020.md)
 
 ## TÍTULO V
 
@@ -93,7 +41,3 @@
 ## ANEXO I
 
 [Lista das espécies altamente migradoras](anexo-i/lista-das-especies-altamente-migradoras.md)
-
-## Notas
-
-> ([^1^](http://publications.europa.eu/resource/cellar/917f59c1-6a7a-11ed-b14f-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 5 de 9.1.2004, p. 25. Regulamento alterado pelo Regulamento (CE) n.º 1799/2006 (JO L 341 de 7.12.2006, p. 26).
