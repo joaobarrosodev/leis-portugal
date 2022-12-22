@@ -48,6 +48,10 @@
 
 [Artigo 16.º-A — Regime complementar de diferimento de obrigações fiscais a cumprir no 2.º semestre de 2022](artigo-0016-a.md)
 
+[Artigo 16.º-B — Regime excecional de flexibilização de obrigações fiscais relativas a 2022](artigo-0016-b.md)
+
+[Artigo 16.º-C — Regime complementar de diferimento de obrigações fiscais](artigo-0016-c.md)
+
 ### Capítulo V — Disposições transitórias e finais
 
 [Artigo 17.º — Regime transitório](artigo-0017.md)

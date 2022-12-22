@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-12-30 | Decreto-Lei n.º 125/2021 |
 | 2022-03-26 | Decreto-Lei n.º 28-A/2022 |
 | 2022-06-30 | Decreto-Lei n.º 42/2022 |
+| 2022-12-22 | Decreto-Lei n.º 85/2022 |
