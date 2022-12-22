@@ -12,6 +12,8 @@ ii) (euro) 100 com exclusão do IVA para os bens e serviços previstos na subal�
 
 iii) Sem qualquer limite para os bens e serviços previstos na subalínea iii) da alínea c) do n.º 1 do artigo anterior.
 
-c) Às entidades e para os bens previstos na alínea d) do n.º 1 do artigo anterior, sem qualquer limite.
+c) Às entidades e para os bens previstos nas alíneas d) e e) do n.º 1 do artigo anterior, sem qualquer limite.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 85/2022 - Diário da República n.º 244/2022, Série I de 2022-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2022-205050312), em vigor a partir de 2022-12-22
 
 > Alterado pelo/a Artigo 340.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01

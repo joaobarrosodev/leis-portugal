@@ -16,7 +16,19 @@ iii) Aquisições de bens ou serviços de alimentação e bebidas no âmbito das
 
 d) As instituições de ensino superior e entidades sem fins lucrativos do sistema nacional de ciência e tecnologia inscritas no inquérito ao potencial científico e tecnológico nacional (IPTCN), quanto aos instrumentos, equipamentos, reagentes, consumíveis e licenças adquiridos no âmbito da sua atividade de investigação e desenvolvimento (I&D), desde que o IVA das despesas não se encontre excluído do direito à dedução nos termos do artigo 21.º do Código do IVA.
 
+e) As entidades com a classificação portuguesa de atividades económicas principal '82300 - Organização de feiras, congressos e outros eventos similares', quanto às seguintes despesas relativas à organização de congressos, feiras, exposições, seminários, conferências e similares, nos termos da alínea d) do n.º 2 do artigo 21.º do Código do IVA:
+
+i) Despesas de transportes e viagens de negócios e do seu pessoal, incluindo as portagens;
+
+ii) Despesas respeitantes a alojamento, alimentação e bebidas;
+
+iii) Despesas de receção, incluindo as relativas ao acolhimento de pessoas estranhas à empresa;
+
+iv) Despesas relativas a imóveis ou parte de imóveis e seu equipamento, destinados principalmente a tais receções.
+
 2 - Beneficiam ainda da restituição total ou parcial do montante equivalente ao IVA suportado as entidades públicas com competência para aquisições de bens ou serviços destinados exclusivamente às entidades previstas no número anterior que integrem a estrutura orgânica dos respetivos Ministérios, nos termos e com os limites aplicáveis àquelas entidades.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 85/2022 - Diário da República n.º 244/2022, Série I de 2022-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2022-205050312), em vigor a partir de 2022-12-22
 
 > Alterado pelo/a Artigo 320.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 

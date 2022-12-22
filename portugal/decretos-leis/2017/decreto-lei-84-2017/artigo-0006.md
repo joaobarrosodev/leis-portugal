@@ -14,6 +14,8 @@ e) Quanto ao ICNF, I. P., pelo presidente do conselho diretivo desta entidade;
 
 f) Quanto às instituições de ensino superior e às entidades sem fins lucrativos do sistema nacional de ciência e tecnologia, pela Fundação para a Ciência e Tecnologia, que deve ser apoiada pela Agência Nacional de Inovação, S. A. (ANI, S. A.), relativamente a projetos de investigação e desenvolvimento (I&D) da sua competência.
 
+g) Quanto às entidades com a classificação portuguesa de atividades económicas principal '82300 - Organização de feiras, congressos e outros eventos similares', pelo Turismo de Portugal, I. P.
+
 2 - A Autoridade Tributária e Aduaneira disponibiliza por interoperabilidade de dados ao Instituto da Segurança Social, I. P., objeto de protocolo, para efeitos de confirmação da elegibilidade referida na alínea d) do número anterior, a informação relativa aos pedidos de restituição submetidos no Portal das Finanças pelas instituições particulares de solidariedade social, onde se incluem os elementos relativos às faturas identificadas no pedido, constantes do sistema e-fatura, bem como a informação cadastral respeitante aos seus emitentes.
 
 3 - A Autoridade Tributária e Aduaneira pode proceder à correção do benefício apurado, por iniciativa própria ou com base em correção do pedido de restituição por iniciativa do beneficiário, determinando o montante a restituir ou a pagar, sendo o valor a pagar deduzido das restituições subsequentes no prazo de 90 dias e emitida liquidação adicional do remanescente.
@@ -21,6 +23,8 @@ f) Quanto às instituições de ensino superior e às entidades sem fins lucrati
 4 - A restituição fica suspensa enquanto a entidade requerente não tiver a sua situação tributária regularizada.
 
 5 - As restituições autorizadas e não suspensas são pagas exclusivamente por transferência bancária para o IBAN (número internacional de conta bancária) que conste da base de dados da Autoridade Tributária e Aduaneira.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 85/2022 - Diário da República n.º 244/2022, Série I de 2022-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2022-205050312), em vigor a partir de 2022-12-22
 
 > Alterado pelo/a Artigo 381.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 
