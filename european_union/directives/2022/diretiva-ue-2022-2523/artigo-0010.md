@@ -1,0 +1,3 @@
+###### Artigo 10.º — Mecanismo de compensação da IIR
+
+Caso uma entidade-mãe localizada num Estado-Membro detenha indiretamente um interesse de propriedade numa entidade constituinte sujeita a baixa tributação através de uma entidade-mãe intermédia ou de uma entidade-mãe parcialmente detida que esteja sujeita a uma IIR qualificada relativamente ao exercício fiscal, o imposto complementar devido nos termos dos artigos 5.º a 7.º é reduzido de um montante igual à parcela da parte que seja atribuível à entidade-mãe acima referida em primeiro lugar do imposto complementar que é devido pela entidade-mãe intermédia ou a entidade-mãe parcialmente detida.

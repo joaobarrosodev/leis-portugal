@@ -1,0 +1,15 @@
+###### Artigo 25.º — Ajustamentos após apresentação da declaração e alterações da taxa de imposto
+
+1. Se uma entidade constituinte registar um ajustamento dos seus impostos abrangidos relativos a um exercício fiscal anterior nas suas contas financeiras, tal ajustamento é tratado como um ajustamento dos impostos abrangidos no exercício fiscal em que o ajustamento é efetuado, a menos que o ajustamento diga respeito a um exercício fiscal em que existe uma diminuição dos impostos abrangidos relativamente à jurisdição.
+
+Caso se verifique uma diminuição dos impostos abrangidos que tenham sido incluídos nos impostos abrangidos ajustados da entidade constituinte relativamente a um exercício fiscal anterior, a taxa de imposto efetiva e o imposto complementar relativamente a esse exercício fiscal são recalculados em conformidade com o artigo 29.º, n.º 1, reduzindo os impostos abrangidos ajustados no montante da diminuição dos impostos abrangidos. Os rendimentos admissíveis relativamente ao exercício fiscal e a quaisquer exercícios fiscais anteriores são ajustados em conformidade.
+
+Mediante opção, exercida anualmente, nos termos do artigo 45.º, n.º 2, pela entidade constituinte declarante, uma diminuição não significativa dos impostos abrangidos pode ser tratada como um ajustamento dos impostos abrangidos no exercício fiscal em que o ajustamento é efetuado. Uma diminuição não significativa dos impostos abrangidos é uma diminuição agregada inferior a 1 000 000 EUR nos impostos abrangidos ajustados determinados para a jurisdição relativamente ao exercício fiscal.
+
+2. Se a taxa de imposto nacional aplicável for reduzida para um valor inferior à taxa mínima de imposto e se dessa redução resultar uma despesa com impostos diferidos, o montante dessa despesa com impostos diferidos é tratado como um ajustamento ao passivo da entidade constituinte por impostos abrangidos tidos em consideração nos termos do artigo 21.º relativamente a um exercício fiscal anterior.
+
+3. Se uma despesa com impostos diferidos tiver sido tida em conta a uma taxa inferior à taxa mínima de imposto e a taxa de imposto aplicável for posteriormente aumentada, o montante das despesas com impostos diferidos que resulte desse aumento é tratado, no momento do pagamento, como um ajustamento ao passivo da entidade constituinte por impostos abrangidos reclamados relativamente a um exercício fiscal anterior em conformidade com o artigo 21.º.
+
+O ajustamento previsto no primeiro parágrafo não pode exceder um montante igual às despesas com impostos diferidos recalculadas à taxa mínima de imposto.
+
+4. Se uma quantia superior a 1 000 000 EUR do montante acrescido por uma entidade constituinte como despesas com impostos correntes e incluído nos impostos abrangidos ajustados relativos a um exercício fiscal não for paga no prazo de três anos após o termo desse exercício fiscal, a taxa de imposto efetiva e o imposto complementar relativos ao exercício fiscal em que a quantia não paga foi reclamada como imposto abrangido são recalculados em conformidade com o artigo 29.º, n.º 1, excluindo essa quantia não paga dos impostos abrangidos ajustados.

@@ -1,0 +1,17 @@
+###### Artigo 18.º — Imputação dos rendimentos ou prejuízos admissíveis entre uma entidade principal e um estabelecimento estável
+
+1. Caso uma entidade constituinte seja um estabelecimento estável na aceção do artigo 3.º, ponto 13), alíneas a), b) ou c), os seus rendimentos líquidos ou prejuízos da contabilidade financeira correspondem aos rendimentos líquidos ou prejuízos refletidos nas contas financeiras separadas desse estabelecimento estável.
+
+Caso um estabelecimento estável não tenha contas financeiras separadas, os seus rendimentos líquidos ou prejuízos da contabilidade financeira correspondem ao montante que teria sido refletido nas suas contas financeiras separadas se estas tivessem sido elaboradas numa base autónoma e em conformidade com a norma de contabilidade utilizada na elaboração das demonstrações financeiras consolidadas da entidade-mãe final.
+
+2. Caso uma entidade constituinte corresponda à definição de estabelecimento estável constante do artigo 3.º, ponto 13), alíneas a) ou b), os seus rendimentos líquidos ou prejuízos da contabilidade financeira são ajustados de modo a refletir apenas os montantes e itens de rendimento e de despesa que lhe são imputáveis em conformidade com a convenção fiscal aplicável ou com o direito interno da jurisdição em que está localizada, independentemente do montante dos rendimentos sujeitos a imposto e do montante das despesas dedutíveis nessa jurisdição.
+
+Caso uma entidade constituinte corresponda à definição de estabelecimento estável constante do artigo 3.º, ponto 13), alínea c), os seus rendimentos líquidos ou prejuízos da contabilidade financeira são ajustados de modo a refletir apenas os montantes e itens de rendimento e de despesa que lhe teriam sido imputáveis em conformidade com o artigo 7.º do Modelo de Convenção Fiscal da OCDE sobre o Rendimento e o Património.
+
+3. Caso uma entidade constituinte corresponda à definição de estabelecimento estável constante do artigo 3.º, ponto 13), alínea d), os seus rendimentos líquidos ou prejuízos da contabilidade financeira são calculados com base nos montantes e itens de rendimento isentos na jurisdição em que a entidade principal está localizada e imputáveis às operações realizadas fora dessa jurisdição e nos montantes e itens de despesa que não são deduzidos para efeitos fiscais na jurisdição em que a entidade principal está localizada e que são imputáveis a essas operações.
+
+4. Os rendimentos líquidos ou prejuízos da contabilidade financeira de um estabelecimento estável não são tidos em conta na determinação dos rendimentos ou prejuízos admissíveis da entidade principal, salvo nos casos previstos no n.º 5.
+
+5. Um prejuízo admissível de um estabelecimento estável é tratado como uma despesa da entidade principal para efeitos do cálculo dos seus rendimentos ou prejuízos admissíveis, na medida em que o prejuízo do estabelecimento estável seja tratado como uma despesa para efeitos do cálculo do rendimento tributável nacional dessa entidade principal e não seja compensado por um item do rendimento tributável nacional que esteja sujeito a imposto nos termos do direito tanto da jurisdição da entidade principal como da jurisdição do estabelecimento estável.
+
+Os rendimentos admissíveis que posteriormente sejam auferidos pelo estabelecimento estável são tratados como rendimentos admissíveis da entidade principal até ao montante dos prejuízos admissíveis que, nos termos do primeiro parágrafo, foram anteriormente tratados como uma despesa da entidade principal.
