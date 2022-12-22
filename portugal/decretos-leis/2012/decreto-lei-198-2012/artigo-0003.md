@@ -66,6 +66,14 @@ d) Secção S, Classe 9602 - Atividades de salões de cabeleireiro e institutos 
 
 9 - Os sujeitos passivos referidos no n.º 1, que durante o mês não tenham emitidos documentos, devem comunicar esse facto à AT, através do Portal das Finanças, no prazo referido no n.º 2.
 
+10 - Sem prejuízo do disposto no n.º 1, a obrigação de comunicação dos elementos das faturas emitidas nos termos do n.º 14 do artigo 29.º do Código do IVA pode ser cumprida pelo adquirente, desde que previsto no âmbito do acordo prévio de autofaturação previsto na alínea a) do n.º 11 do artigo 36.º do Código do IVA.
+
+11 - A obrigação de comunicação dos elementos das faturas emitidas nos termos do n.º 15 do artigo 29.º do Código do IVA deve ser cumprida pelo adquirente, tendo o transmitente dos bens ou prestador de serviços a faculdade de indicar, no Portal das Finanças, até ao dia 25 de fevereiro do ano seguinte ao da sua emissão, as faturas que não titulam transmissões de bens ou prestações de serviços por si realizadas.
+
+12 - A faculdade prevista no número anterior não exclui a possibilidade de o transmitente dos bens ou prestador de serviços efetuar prova da existência de faturas que não titulam transmissões de bens ou prestações de serviços por si realizadas.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 85/2022 - Diário da República n.º 244/2022, Série I de 2022-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2022-205050312), em vigor a partir de 2022-12-22, produz efeitos a partir de 2023-01-01
+
 > Alterado pelo/a Artigo 317.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28, produz efeitos a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 16.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
