@@ -6,7 +6,7 @@ a) Promoção do planeamento e da gestão da estratégia de desenvolvimento econ
 
 b) Articulação dos investimentos municipais de interesse intermunicipal;
 
-c) Participação na gestão de programas de apoio ao desenvolvimento regional, designadamente no âmbito do QREN;
+c) Participação na gestão de programas de apoio ao desenvolvimento regional, designadamente no âmbito de fundos europeus;
 
 d) Planeamento das atuações de entidades públicas, de caráter supramunicipal.
 
@@ -32,4 +32,14 @@ i) Rede de equipamentos culturais, desportivos e de lazer.
 
 3 - Cabe às comunidades intermunicipais exercer as atribuições transferidas pela administração estadual e o exercício em comum das competências delegadas pelos municípios que as integram, nos termos da presente lei.
 
-4 - Cabe às comunidades intermunicipais designar os representantes das autarquias locais em entidades públicas e entidades empresariais sempre que a representação tenha natureza intermunicipal.
+4 - O disposto no presente artigo não se aplica às comunidades intermunicipais cujos territórios estão integrados em áreas metropolitanas, que apenas prosseguem as seguintes atribuições, com faculdade de delegação na área metropolitana do seu território:
+
+a) Promoção do planeamento e da gestão da estratégia de desenvolvimento económico, social e ambiental do território abrangido;
+
+b) Participação na gestão de programas de apoio ao desenvolvimento regional, designadamente no âmbito de fundos europeus.
+
+5 - As comunidades intermunicipais a que se refere o número anterior prosseguem ainda as atribuições que lhe forem delegadas, mediante contrato interadministrativo, pelas respetivas áreas metropolitanas.
+
+6 - Às delegações de atribuições previstas nos números anteriores aplica-se, com as devidas adaptações, o disposto nos artigos 120.º a 123.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 24-A/2022 - Diário da República n.º 246/2022, 1º Suplemento, Série I de 2022-12-23](https://diariodarepublica.pt/dr/detalhe/lei/24-a-2022-205198421), em vigor a partir de 2022-12-24

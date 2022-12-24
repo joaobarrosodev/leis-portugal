@@ -8,7 +8,7 @@ b) Promover o planeamento e a gestão da estratégia de desenvolvimento económi
 
 c) Articular os investimentos municipais de caráter metropolitano;
 
-d) Participar na gestão de programas de apoio ao desenvolvimento regional, designadamente no âmbito do Quadro de Referência Estratégico Nacional (QREN);
+d) Participação na gestão de programas de apoio ao desenvolvimento regional, designadamente no âmbito de fundos europeus;
 
 e) Participar, nos termos da lei, na definição de redes de serviços e equipamentos de âmbito metropolitano;
 
@@ -39,3 +39,5 @@ i) Rede de equipamentos culturais, desportivos e de lazer.
 3 - Cabe ainda às áreas metropolitanas de Lisboa e do Porto exercer as atribuições transferidas pela administração central e o exercício em comum das competências delegadas pelos municípios que as integram.
 
 4 - Cabe igualmente às áreas metropolitanas designar os representantes municipais em entidades públicas ou entidades empresariais sempre que tenham natureza metropolitana.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 24-A/2022 - Diário da República n.º 246/2022, 1º Suplemento, Série I de 2022-12-23](https://diariodarepublica.pt/dr/detalhe/lei/24-a-2022-205198421), em vigor a partir de 2022-12-24

@@ -56,4 +56,8 @@ t) Aprovar a constituição da entidade gestora da requalificação nas autarqui
 
 3 - Compete ainda ao conselho intermunicipal deliberar sobre a demissão do secretariado executivo intermunicipal.
 
+4 - Nas comunidades intermunicipais cujos territórios estão integrados em áreas metropolitanas, as competências do conselho intermunicipal estão limitadas pelas suas atribuições, incluindo as que venham a ser delegadas na respetiva comunidade intermunicipal, não sendo aplicável as alíneas d), e), f), n) e t) do n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 24-A/2022 - Diário da República n.º 246/2022, 1º Suplemento, Série I de 2022-12-23](https://diariodarepublica.pt/dr/detalhe/lei/24-a-2022-205198421), em vigor a partir de 2022-12-24
+
 > Retificado pelo/a [Declaração de Retificação n.º 46-C/2013 - Diário da República n.º 212/2013, 2º Suplemento, Série I de 2013-11-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-c-2013-263234)

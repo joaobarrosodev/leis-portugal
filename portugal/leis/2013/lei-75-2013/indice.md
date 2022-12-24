@@ -232,6 +232,8 @@
 
 #### Secção I — Órgãos
 
+[Artigo 79.º-A — Identificação das comunidades intermunicipais](anexo-i/artigo-0079-a.md)
+
 [Artigo 80.º — Instituição e estatutos](anexo-i/artigo-0080.md)
 
 [Artigo 81.º — Atribuições das comunidades intermunicipais](anexo-i/artigo-0081.md)
@@ -386,4 +388,6 @@
 
 [Artigo 139.º — Unidades administrativas](anexo-i/artigo-0139.md)
 
-[Anexo II — Comunidades Intermunicipais](anexo-ii/anexo.md)
+[Anexo II — Áreas Metropolitanas](anexo-ii/anexo.md)
+
+[Anexo III — Comunidades Intermunicipais](anexo-iii/anexo.md)
