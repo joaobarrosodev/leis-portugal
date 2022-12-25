@@ -1,0 +1,3 @@
+#### Parte B — Outros produtos excluídos da lista constante da parte A do presente anexo
+
+Interruptores e comutadores, lâmpadas fluorescentes de cátodo frio e lâmpadas fluorescentes de elétrodo externo para ecrãs eletrónicos e dispositivos de medição, quando sejam utilizadas para substituir um componente de um equipamento de maiores dimensões e se não existirem, para o componente em causa, alternativas viáveis sem mercúrio, nos termos da Diretiva 2000/53/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/73f405b9-a78e-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0006)) e da Diretiva 2011/65/UE.

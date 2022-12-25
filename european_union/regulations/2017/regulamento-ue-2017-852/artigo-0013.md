@@ -2,7 +2,7 @@
 
 1. Não obstante o disposto no artigo 5.º, n.º 3, alínea a), da Diretiva 1999/31/CE, os resíduos de mercúrio podem ser armazenados temporariamente na forma líquida, desde que sejam cumpridos os requisitos específicos aplicáveis à armazenagem temporária de resíduos de mercúrio, tal como estabelecidos nos anexos I, II e III da referida diretiva, e que a referida armazenagem seja efetuada em instalações à superfície concebidas e equipadas para a armazenagem temporária de resíduos de mercúrio.
 
-A exceção prevista no primeiro parágrafo deixa de ser aplicável a partir de 1 de janeiro de 2023.
+A exceção prevista no primeiro parágrafo deixa de ser aplicável a partir de 1 de janeiro de 2026.
 
 2. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 21.º, a fim de alterar o presente regulamento no sentido de prorrogar o prazo autorizado de armazenagem temporária dos resíduos de mercúrio referidos no n.º 1 do presente artigo por um período máximo de três anos.
 

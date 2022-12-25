@@ -1,6 +1,8 @@
 ###### Artigo 18.º — Relatório
 
-1. Até 1 de janeiro de 2020 e, posteriormente, a intervalos adequados, os Estados-Membros elaboram, apresentam à Comissão e disponibilizam ao público na Internet um relatório com o seguinte conteúdo:
+1.
+
+Até 1 de janeiro de 2020 e, posteriormente, a intervalos adequados, os Estados-Membros elaboram, apresentam à Comissão e disponibilizam ao público na Internet um relatório com o seguinte conteúdo:
 
 a) Informações relativas à aplicação do presente regulamento;
 
@@ -8,7 +10,7 @@ b) Informações necessárias ao cumprimento pela União da obrigação de prest
 
 c) Um resumo das informações coligidas nos termos do artigo 12.º do presente regulamento;
 
-d) Informações relativas ao mercúrio localizado nos seus territórios: i) uma lista dos locais onde há existências de mais de 50 toneladas métricas de mercúrio, exceto resíduos de mercúrio, bem como a quantidade de mercúrio em cada local, ii) uma lista dos locais onde estão acumuladas mais de 50 toneladas métricas de resíduos de mercúrio, bem como a quantidade de resíduos de mercúrio em cada local; e
+d) Informações relativas ao mercúrio localizado nos seus territórios:
 
 i) uma lista dos locais onde há existências de mais de 50 toneladas métricas de mercúrio, exceto resíduos de mercúrio, bem como a quantidade de mercúrio em cada local,
 
@@ -16,7 +18,7 @@ ii) uma lista dos locais onde estão acumuladas mais de 50 toneladas métricas d
 
 e) Uma lista das fontes de aprovisionamento que fornecem mais de 10 toneladas métricas de mercúrio por ano, caso os Estados-Membros tenham conhecimento dessas fontes.
 
-Os Estados-Membros podem decidir não disponibilizar ao público qualquer das informações a que se refere o primeiro parágrafo por qualquer dos motivos referidos no artigo 4.º, n.^os^ 1 e 2, da Diretiva 2003/4/CE do Parlamento Europeu e do Conselho [([^17])](http://publications.europa.eu/resource/cellar/687ef0ed-4045-11e7-a9b0-01aa75ed71a1.0019.02/DOC_1#ntr17-L_2017137PT.01000101-E0017), sem prejuízo do artigo 4.º, n.º 2, segundo parágrafo, dessa diretiva.
+Os Estados-Membros podem decidir não disponibilizar ao público qualquer das informações a que se refere o primeiro parágrafo por qualquer dos motivos referidos no artigo 4.º, n.^os^ 1 e 2, da Diretiva 2003/4/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/73f405b9-a78e-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0004)), sem prejuízo do artigo 4.º, n.º 2, segundo parágrafo, dessa diretiva.
 
 2. Para efeitos da apresentação de relatórios a que se refere o n.º 1, a Comissão faculta aos Estados-Membros uma ferramenta eletrónica para elaboração dos mesmos.
 

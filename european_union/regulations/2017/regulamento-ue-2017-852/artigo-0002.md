@@ -12,7 +12,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 5) «Resíduos de mercúrio», mercúrio metálico que preenche os requisitos para ser considerado resíduo, na aceção do artigo 3.º, ponto 1, da Diretiva 2008/98/CE;
 
-6) «Exportação», uma das seguintes operações: a) Exportação permanente ou temporária de mercúrio, de compostos de mercúrio, de misturas de mercúrio e de produtos com mercúrio adicionado que satisfaçam as condições estabelecidas no artigo 28.º, n.º 2, do TFEU; b) Reexportação de mercúrio, de compostos de mercúrio, de misturas de mercúrio e de produtos com mercúrio adicionado que não satisfaçam as condições estabelecidas artigo 28.º, n.º 2, do TFUE e sejam sujeitos a um procedimento aduaneiro distinto do regime de trânsito externo da União para a circulação de mercadorias que transitem pelo território aduaneiro da União;
+6) «Exportação», uma das seguintes operações:
 
 a) Exportação permanente ou temporária de mercúrio, de compostos de mercúrio, de misturas de mercúrio e de produtos com mercúrio adicionado que satisfaçam as condições estabelecidas no artigo 28.º, n.º 2, do TFEU;
 

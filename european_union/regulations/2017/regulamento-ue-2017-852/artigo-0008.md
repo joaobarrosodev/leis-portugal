@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Novos produtos com mercúrio adicionado e novos processos de fabrico
 
-1. Os operadores económicos não podem produzir ou colocar no mercado produtos com mercúrio adicionado que não eram fabricados antes de 1 de janeiro de 2018 (a seguir designados «novos produtos com mercúrio adicionado»), exceto se forem autorizados a fazê-lo através de uma decisão adotada ao abrigo do n.º 6 do presente artigo ou ao abrigo da Diretiva 2011/65/UE do Parlamento Europeu e do Conselho [([^15])](http://publications.europa.eu/resource/cellar/687ef0ed-4045-11e7-a9b0-01aa75ed71a1.0019.02/DOC_1#ntr15-L_2017137PT.01000101-E0015).
+1. Os operadores económicos não podem produzir ou colocar no mercado produtos com mercúrio adicionado que não eram fabricados antes de 1 de janeiro de 2018 (a seguir designados «novos produtos com mercúrio adicionado»), exceto se forem autorizados a fazê-lo através de uma decisão adotada ao abrigo do n.º 6 do presente artigo ou ao abrigo da Diretiva 2011/65/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/73f405b9-a78e-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0002)).
 
 O primeiro parágrafo não é aplicável a:
 
@@ -14,7 +14,9 @@ c) Melhorias técnicas ou a reformulação dos produtos com mercúrio adicionado
 
 O primeiro parágrafo do presente número não se aplica a processos que produzam ou utilizem produtos com mercúrio adicionado diversos dos sujeitos à proibição estabelecida no n.º 1.
 
-3. Se um operador económico pretender requerer uma decisão ao abrigo do n.º 6 para fabricar ou colocar no mercado um novo produto com mercúrio adicionado ou para utilizar um novo processo de fabrico que possa proporcionar benefícios significativos para o ambiente ou para a saúde, e que não apresente riscos significativos para o ambiente ou para a saúde humana, e na falta de alternativas sem mercúrio tecnicamente viáveis que proporcionem tais benefícios, esse operador económico notifica as autoridades competentes do Estado-Membro em causa. Essa notificação inclui os seguintes elementos:
+3.
+
+Se um operador económico pretender requerer uma decisão ao abrigo do n.º 6 para fabricar ou colocar no mercado um novo produto com mercúrio adicionado ou para utilizar um novo processo de fabrico que possa proporcionar benefícios significativos para o ambiente ou para a saúde, e que não apresente riscos significativos para o ambiente ou para a saúde humana, e na falta de alternativas sem mercúrio tecnicamente viáveis que proporcionem tais benefícios, esse operador económico notifica as autoridades competentes do Estado-Membro em causa. Essa notificação inclui os seguintes elementos:
 
 a) Uma descrição técnica do produto ou processo em causa;
 
