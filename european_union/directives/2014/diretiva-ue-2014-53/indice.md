@@ -12,6 +12,8 @@
 
 [Artigo 3.º — Requisitos essenciais](artigo-0003.md)
 
+[Artigo 3.º-A](artigo-0003-a.md)
+
 [Artigo 4.º — Prestação de informações sobre a conformidade das combinações de equipamentos de rádio e software](artigo-0004.md)
 
 [Artigo 5.º — Registo dos tipos de equipamentos de rádio em certas categorias](artigo-0005.md)
@@ -100,7 +102,9 @@
 
 [Artigo 39.º — Fiscalização do mercado da União e controlo dos equipamentos de rádio que entram no mercado da União](artigo-0039.md)
 
-[Artigo 40.º — Procedimento aplicável aos equipamentos de rádio que apresentem riscos a nível nacional](artigo-0040.md)
+[Artigo 40.º](artigo-0040.md)
+
+[Procedimento a nível nacional aplicável aos equipamentos de rádio que apresentam risco de não cumprir, ou não cumprem, requisitos essenciais](procedimento-a-nivel-nacional-aplicavel-aos-equipamentos-de.md)
 
 [Artigo 41.º — Procedimento de salvaguarda da União](artigo-0041.md)
 
@@ -138,6 +142,26 @@
 
 [EQUIPAMENTOS NÃO ABRANGIDOS PELA PRESENTE DIRETIVA](anexo-i/equipamentos-nao-abrangidos-pela-presente-diretiva.md)
 
+## ANEXO I-A
+
+### ESPECIFICAÇÕES E INFORMAÇÕES RELATIVAS AO CARREGAMENTO APLICÁVEIS A DETERMINADAS CATEGORIAS OU CLASSES DE EQUIPAMENTOS DE RÁDIO
+
+### Parte I
+
+[Especificações relativas às capacidades de carregamento](anexo-i-a/especificacoes-relativas-as-capacidades-de-carregamento.md)
+
+### Parte II
+
+[Informações sobre as especificações relativas às capacidades de carregamento e os dispositivos de carregamento compatíveis](anexo-i-a/informacoes-sobre-as-especificacoes-relativas-as-capacidades.md)
+
+### Parte III
+
+[Pictograma que indica se o equipamento de rádio inclui um dispositivo de carregamento](anexo-i-a/pictograma-que-indica-se-o-equipamento-de-radio-inclui-um-di.md)
+
+### Parte IV
+
+[Conteúdo e formato do rótulo](anexo-i-a/conteudo-e-formato-do-rotulo.md)
+
 ## ANEXO II
 
 [MÓDULO A DE AVALIAÇÃO DA CONFORMIDADE](anexo-ii/modulo-a-de-avaliacao-da-conformidade.md)
@@ -168,7 +192,7 @@
 
 ## ANEXO VI
 
-[DECLARAÇÃO UE DE CONFORMIDADE (N.º XXX) (^4^)](anexo-vi/declaracao-ue-de-conformidade-n-o-xxx-4.md)
+[DECLARAÇÃO UE DE CONFORMIDADE (N.º XXX) (^5^)](anexo-vi/declaracao-ue-de-conformidade-n-o-xxx-5.md)
 
 ## ANEXO VII
 
@@ -182,10 +206,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/52b108a1-e581-4a51-ba99-c6f743756833.0015.02/DOC_1#src.E0001)) Diretiva 2002/21/CE do Parlamento Europeu e do Conselho, de 7 de março de 2002, relativa a um quadro regulamentar comum para as redes e serviços de comunicações eletrónicas (diretiva-quadro) (JO L 108 de 24.4.2002, p. 33).
+> ([^1^](http://publications.europa.eu/resource/cellar/8a421632-966a-11ed-b508-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2002/21/CE do Parlamento Europeu e do Conselho, de 7 de março de 2002, relativa a um quadro regulamentar comum para as redes e serviços de comunicações eletrónicas (diretiva-quadro) (JO L 108 de 24.4.2002, p. 33).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/52b108a1-e581-4a51-ba99-c6f743756833.0015.02/DOC_1#src.E0002)) Diretiva 96/98/CE do Conselho, de 20 de dezembro de 1996, relativa aos equipamentos marítimos (JO L 46 de 17.2.1997, p. 25).
+> ([^2^](http://publications.europa.eu/resource/cellar/8a421632-966a-11ed-b508-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/52b108a1-e581-4a51-ba99-c6f743756833.0015.02/DOC_1#src.E0003)) Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, de 4 de julho de 2018, relativo a regras comuns no domínio da aviação civil, que cria a Agência da União Europeia para a Segurança da Aviação, altera os Regulamentos (CE) n.º 2111/2005, (CE) n.º 1008/2008, (UE) n.º 996/2010, (UE) n.º 376/2014 e Diretivas 2014/30/UE, e 2014/53/UE do Parlamento Europeu e do Conselho, e que revoga os Regulamentos (CE) n.º 552/2004 e (CE) n.º 216/2008 do Parlamento Europeu e do Conselho e o Regulamento do Conselho (CEE) n.º 3922/91 (JO L 212 de 22.8.2018, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/8a421632-966a-11ed-b508-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 96/98/CE do Conselho, de 20 de dezembro de 1996, relativa aos equipamentos marítimos (JO L 46 de 17.2.1997, p. 25).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/52b108a1-e581-4a51-ba99-c6f743756833.0015.02/DOC_1#src.E0004)) É facultativo para o fabricante atribuir um número à declaração UE de conformidade.
+> ([^4^](http://publications.europa.eu/resource/cellar/8a421632-966a-11ed-b508-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, de 4 de julho de 2018, relativo a regras comuns no domínio da aviação civil, que cria a Agência da União Europeia para a Segurança da Aviação, altera os Regulamentos (CE) n.º 2111/2005, (CE) n.º 1008/2008, (UE) n.º 996/2010, (UE) n.º 376/2014 e Diretivas 2014/30/UE, e 2014/53/UE do Parlamento Europeu e do Conselho, e que revoga os Regulamentos (CE) n.º 552/2004 e (CE) n.º 216/2008 do Parlamento Europeu e do Conselho e o Regulamento do Conselho (CEE) n.º 3922/91 (JO L 212 de 22.8.2018, p. 1).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/8a421632-966a-11ed-b508-01aa75ed71a1.0020.02/DOC_1#src.E0005)) É facultativo para o fabricante atribuir um número à declaração UE de conformidade.

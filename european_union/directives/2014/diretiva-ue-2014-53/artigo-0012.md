@@ -10,6 +10,12 @@ Caso considere ou tenha motivos para crer que o equipamento de rádio não é co
 
 4. Os importadores devem assegurar que o equipamento de rádio seja acompanhado de instruções e informações de segurança numa língua facilmente compreensível pelos consumidores e por outros utilizadores finais, de acordo com o que o Estado-Membro em questão decidir.
 
+Quando disponibilizam aos consumidores e a outros utilizadores finais os equipamentos de rádio a que se refere o artigo 3.º, n.º 4, os importadores devem assegurar que:
+
+a) Tais equipamentos de rádio exibem, ou são fornecidos com, um rótulo nos termos do artigo 10.º, n.º 8, terceiro parágrafo;
+
+b) Esse rótulo é exibido de forma visível e legível e, no caso de venda à distância, próximo da indicação do preço.
+
 5. Os importadores devem assegurar que, enquanto um equipamento de rádio estiver sob a sua responsabilidade, as suas condições de armazenamento ou de transporte não prejudiquem a sua conformidade com os requisitos essenciais previstos no artigo 3.º.
 
 6. Caso tal seja considerado apropriado em função dos riscos apresentados pelos equipamentos de rádio, e a fim de proteger a saúde e a segurança dos utilizadores finais, os importadores devem realizar ensaios por amostragem dos equipamentos de rádio disponibilizados no mercado, devem investigar e, se necessário, conservar um registo das reclamações, dos equipamentos de rádio não conformes e dos equipamentos de rádio recolhidos, e devem informar os distribuidores das medidas de controlo que aplicaram.

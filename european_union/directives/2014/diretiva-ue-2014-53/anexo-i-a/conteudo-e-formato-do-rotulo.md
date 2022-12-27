@@ -1,0 +1,7 @@
+### Conteúdo e formato do rótulo
+
+1. O rótulo tem o seguinte formato:
+
+2. As letras «XX» são substituídas pelo valor correspondente à potência mínima exigida pelo equipamento de rádio para ser carregado, que determina a potência mínima que o dispositivo de carregamento precisa de fornecer para carregar o equipamento de rádio. As letras «YY» são substituídas pelo valor correspondente à potência máxima exigida pelo equipamento de rádio para que a velocidade de carregamento máxima seja atingida, que determina a potência mínima que o dispositivo de carregamento precisa de fornecer para atingir, pelo menos, essa velocidade de carregamento máxima. A abreviatura «USB PD» (do inglês, USB Power Delivery) [alimentação de energia por porta USB] deve ser exibida caso o equipamento de rádio seja compatível com este protocolo de comunicação de carregamento. «USB PD» é um protocolo que negoceia o fornecimento mais rápido de corrente do dispositivo de carregamento ao equipamento de rádio sem encurtar a vida útil da bateria.
+
+3. A aparência do rótulo pode variar (por exemplo, no que concerne à cor, desenho a cheio ou com linha de contorno, espessura do traço) desde que seja visível e legível. Se o rótulo for reduzido ou ampliado, devem ser respeitadas as proporções previstas no grafismo constante do ponto 1 da presente parte. A dimensão «a» referida no ponto 1 deve ser superior ou igual a 7 mm, independentemente da variação.

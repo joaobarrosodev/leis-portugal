@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2014-05-22 | Diretiva 2014/53/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014 |
 | 2018-09-11 | REGULAMENTO (UE) 2018/1139 |
+| 2022-12-27 | DIRETIVA (UE) 2022/2380 |
