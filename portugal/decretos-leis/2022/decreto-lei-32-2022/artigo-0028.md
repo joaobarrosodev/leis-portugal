@@ -20,8 +20,10 @@ b) O Fundo para a Inovação Social.
 
 8 - A Ministra da Coesão Territorial, conjuntamente com o Ministro do Ambiente e da Ação Climática, com o Ministro da Economia e do Mar e com a Ministra da Agricultura e da Alimentação, exerce a direção, nas matérias da sua competência, sobre a Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território.
 
-9 - A Ministra da Coesão Territorial exerce a superintendência sobre a Agência para o Desenvolvimento e Coesão, I. P., em matérias exclusivamente referentes à Política Regional, à cooperação territorial europeia, aos Programas Regionais e aos Programas de Cooperação Territorial Europeia, em coordenação com a Ministra da Presidência.
+9 - A Ministra da Coesão Territorial exerce a superintendência sobre a Agência para o Desenvolvimento e Coesão, I. P., em matérias exclusivamente referentes à Política Regional, à cooperação territorial europeia, aos Programas Regionais e aos Programas de Cooperação Territorial Europeia, em coordenação com a Ministra da Presidência, e coordena a comissão especializada para a territorialização das políticas prevista na alínea e) do n.º 5 do artigo 9.º do Decreto-Lei n.º 137/2014, de 12 de setembro, na sua redação atual.
 
 10 - A Ministra da Coesão Territorial preside, com faculdade de delegação, à Comissão de Captação de Investimento para o Interior.
 
 11 - A Ministra da Coesão Territorial exerce ainda os poderes que lhe são conferidos pelo n.º 13 do artigo 13.º, pelo n.º 7 do artigo 17.º, pelo n.º 4 do artigo 18.º, pelo n.º 6 do artigo 26.º e pelo n.º 12 do artigo 29.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 86/2022 - Diário da República n.º 246/2022, Série I de 2022-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2022-205199886), em vigor a partir de 2022-12-28

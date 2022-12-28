@@ -12,11 +12,11 @@
 
 6 - A Ministra da Justiça é coadjuvada no exercício das suas funções pelo Secretário de Estado Adjunto e da Justiça e pelo Secretário de Estado da Justiça.
 
-7 - O Ministro das Finanças é coadjuvado no exercício das suas funções pela Secretária de Estado do Orçamento, pelo Secretário de Estado dos Assuntos Fiscais e pelo Secretário de Estado do Tesouro.
+7 - O Ministro das Finanças é coadjuvado no exercício das suas funções pela Secretária de Estado do Orçamento, pelo Secretário de Estado das Finanças, pelo Secretário de Estado dos Assuntos Fiscais e pela Secretária de Estado do Tesouro.
 
 8 - A Ministra Adjunta e dos Assuntos Parlamentares é coadjuvada no exercício das suas funções pela Secretária de Estado da Igualdade e Migrações e pelo Secretário de Estado da Juventude e do Desporto.
 
-9 - O Ministro da Economia e do Mar é coadjuvado no exercício das suas funções pelo Secretário de Estado da Economia, pela Secretária de Estado do Turismo, Comércio e Serviços e pelo Secretário de Estado do Mar.
+9 - O Ministro da Economia e do Mar é coadjuvado no exercício das suas funções pelo Secretário de Estado da Economia, pelo Secretário de Estado do Turismo, Comércio e Serviços e pelo Secretário de Estado do Mar.
 
 10 - O Ministro da Cultura é coadjuvado no exercício das suas funções pela Secretária de Estado da Cultura.
 
@@ -37,5 +37,7 @@
 18 - A Ministra da Agricultura e da Alimentação é coadjuvada no exercício das suas funções pelo Secretário de Estado da Agricultura e pela Secretária de Estado das Pescas.
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 65/2022 - Diário da República n.º 188/2022, Série I de 2022-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2022-201509739) As alterações introduzidas ao presente artigo produzem efeitos, na parte relativa aos membros do Governo a que diga respeito, a partir de 16 de setembro, considerando-se ratificados todos os atos entretanto praticados e cuja regularidade dependa da sua conformidade com o Decreto-Lei n.º 65/2022.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 86/2022 - Diário da República n.º 246/2022, Série I de 2022-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2022-205199886), em vigor a partir de 2022-12-28, produz efeitos a partir de 2022-12-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2022 - Diário da República n.º 188/2022, Série I de 2022-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2022-201509739), em vigor a partir de 2022-10-03
