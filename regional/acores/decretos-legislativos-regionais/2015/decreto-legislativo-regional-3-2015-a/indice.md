@@ -130,6 +130,8 @@
 
 [Artigo 50.º — Entrada em vigor](artigo-0050.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (planta a que se refere o n.º 5 do artigo 46.º)](anexo-i/anexo.md)
 
 [Anexo II — (planta a que se refere o n.º 5 do artigo 46.º)](anexo-ii/anexo.md)

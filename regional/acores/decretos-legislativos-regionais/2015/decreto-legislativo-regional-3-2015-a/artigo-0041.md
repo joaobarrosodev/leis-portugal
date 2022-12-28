@@ -15,3 +15,5 @@ c) Na zona de proteção, o depósito de materiais, seja qual for a sua natureza
 d) Qualquer operação que possa prejudicar o estado vegetativo dos exemplares classificados.
 
 4 - Quando o bem classificado for uma árvore, e não seja fixada outra, a zona de proteção é uma circunferência, com 50 metros de raio, centrada no eixo do tronco principal no seu ponto de inserção no solo.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto Legislativo Regional n.º 27/2022/A - Diário da República n.º 229/2022, Série I de 2022-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2022-203974448), em vigor a partir de 2022-12-28
