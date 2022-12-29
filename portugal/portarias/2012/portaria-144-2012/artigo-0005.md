@@ -23,3 +23,9 @@ i) Apoiar a definição da política interna de formação, elaborar o plano anu
 j) Assegurar a gestão administrativa, documental e arquivística da DGEEC, sem prejuízo das competências da Secretaria-Geral;
 
 l) Implementar a política de comunicação interna e externa.
+
+m) Apoiar os utilizadores de instrumentos de suporte à produção de estatísticas e estudos;
+
+n) Apoiar os processos de recolha e tratamento de dados estatísticos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 310/2022 - Diário da República n.º 249/2022, Série I de 2022-12-28](https://diariodarepublica.pt/dr/detalhe/portaria/310-2022-205378568), em vigor a partir de 2022-12-29, produz efeitos a partir de 2022-06-01
