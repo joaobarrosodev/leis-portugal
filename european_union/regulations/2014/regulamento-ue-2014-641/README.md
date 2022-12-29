@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2014-06-20 | Regulamento de Execução (UE) n. °641/2014 da Comissão, de 16 de junho de 2014 |
 | 2018-04-18 | REGULAMENTO DE EXECUÇÃO (UE) 2018/557 |
+| 2022-12-29 | leis-portugal (ato por identificar) |
