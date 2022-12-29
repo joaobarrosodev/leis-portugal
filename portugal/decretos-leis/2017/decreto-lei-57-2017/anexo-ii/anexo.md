@@ -8,7 +8,7 @@ Controlo Interno da Produção
 
 2 - Documentação técnica
 
-O fabricante deve elaborar a documentação técnica de acordo com o artigo 20.º
+O fabricante deve elaborar a documentação técnica de acordo com o artigo 21.º
 
 3 - Fabrico
 
@@ -27,3 +27,5 @@ O fabricante deve tomar todas as medidas necessárias para que o processo de fab
 5 - Mandatário
 
 Os deveres do fabricante, enunciados no ponto anterior, podem ser cumpridos, em seu nome e sob a sua responsabilidade, pelo seu mandatário, desde que se encontrem especificados no mandato.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 87/2022 - Diário da República n.º 249/2022, Série I de 2022-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2022-205378557), em vigor a partir de 2022-12-29

@@ -134,7 +134,7 @@
 
 [Anexo V — [a que se referem o n.º 2 do artigo 6.º, o n.º 1 do artigo 21.º e a alínea f) do n.º 3 do artigo 44.º]](anexo-v/anexo.md)
 
-[Anexo VI — [a que se refere a alínea a) do n.º 2 do artigo 18.º]](anexo-vi/anexo.md)
+[Anexo VI — [a que se referem o n.º 3 do artigo 5.º e a alínea a) do n.º 2 do artigo 18.º]](anexo-vi/anexo.md)
 
 [Anexo VII — [a que se refere a alínea a) do n.º 4 do artigo 18.º]](anexo-vii/anexo.md)
 

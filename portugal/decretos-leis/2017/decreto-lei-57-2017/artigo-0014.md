@@ -8,7 +8,7 @@ a) Verificar se o mesmo ostenta a marcação CE de acordo com os requisitos esta
 
 b) Verificar se o mesmo vem acompanhado dos documentos exigidos pelo presente decreto-lei e das instruções e informações de segurança, redigidas em língua portuguesa em linguagem clara;
 
-c) Verificar se o fabricante e o importador cumpriram os requisitos previstos, respetivamente, nas alíneas b) e j) e p) do n.º 1 do artigo 11.º e nas alíneas f) e g) do n.º 2 do artigo anterior;
+c) Verificar se o fabricante e o importador cumpriram os requisitos previstos, respetivamente, nas alíneas b) e j) a p) do n.º 1 do artigo 11.º e nas alíneas f) e g) do n.º 2 do artigo anterior;
 
 d) Abster-se de disponibilizar o equipamento de rádio até que seja resposta a conformidade, quando considere ou tenha motivos para crer que o mesmo não está conforme com os requisitos essenciais previstos no artigo 4.º;
 
@@ -25,3 +25,5 @@ i) Facultar, em língua facilmente compreensível pelas autoridades de fiscaliza
 j) Cooperar com as autoridades de fiscalização do mercado, a pedido destas, em todas as ações de eliminação dos riscos decorrentes de equipamentos de rádio que tenham disponibilizado no mercado.
 
 3 - O distribuidor é considerado fabricante para efeitos do presente decreto-lei, ficando sujeito aos deveres previstos no artigo 11.º, sempre que coloque no mercado equipamentos de rádio em seu nome ou ao abrigo de uma marca sua, ou altere os equipamentos de rádio já colocados no mercado de tal modo que a conformidade com o presente decreto-lei possa ser afetada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 87/2022 - Diário da República n.º 249/2022, Série I de 2022-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2022-205378557), em vigor a partir de 2022-12-29

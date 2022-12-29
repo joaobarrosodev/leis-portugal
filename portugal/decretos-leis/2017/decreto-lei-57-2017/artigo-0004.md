@@ -2,7 +2,7 @@
 
 1 - Os equipamentos de rádio devem ser construídos de modo a assegurar:
 
-a) A proteção da saúde e da segurança das pessoas e dos animais domésticos e a proteção dos bens, incluindo as disposições relativas aos requisitos de segurança previstos no Decreto-Lei n.º 31/2017, de 22 de março com exceção das disposições relativas à aplicação dos limites de tensão;
+a) A proteção da saúde e da segurança das pessoas e dos animais domésticos e a proteção dos bens, incluindo as disposições relativas aos requisitos de segurança previstos no Decreto-Lei n.º 21/2017, de 21 de fevereiro, na sua redação atual, com exceção das disposições relativas à aplicação dos limites de tensão;
 
 b) Um nível adequado de compatibilidade eletromagnética, tal como estabelecido no Decreto-Lei n.º 31/2017, de 22 de março.
 
@@ -27,3 +27,5 @@ g) Incluir funcionalidades que assegurem o acesso a serviços de emergência;
 h) Incluir funcionalidades que facilitem a sua utilização por utentes com deficiências;
 
 i) Incluir funcionalidades que assegurem que o software só possa ser carregado se a conformidade da combinação do equipamento de rádio com o software tiver sido demonstrada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 87/2022 - Diário da República n.º 249/2022, Série I de 2022-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2022-205378557), em vigor a partir de 2022-12-29

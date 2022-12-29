@@ -1,4 +1,4 @@
-## Anexo VI — [a que se refere a alínea a) do n.º 2 do artigo 18.º]
+## Anexo VI — [a que se referem o n.º 3 do artigo 5.º e a alínea a) do n.º 2 do artigo 18.º]
 
 Declaração UE de Conformidade (N.º XXX)
 
@@ -21,3 +21,5 @@ Declaração UE de Conformidade (N.º XXX)
 8 - Quando aplicável, descrição dos acessórios e dos componentes, incluindo o software, que permitem que o equipamento de rádio funcione conforme o pretendido, abrangidos pela declaração UE de conformidade: ...
 
 9 - Informações complementares: Assinado por e em nome de: ... (local e data de emissão) (nome, cargo) (assinatura)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 87/2022 - Diário da República n.º 249/2022, Série I de 2022-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2022-205378557), em vigor a partir de 2022-12-29
