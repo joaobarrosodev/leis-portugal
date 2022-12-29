@@ -1,0 +1,1 @@
+A Ministra de Estado e das Finanças, Maria Luís Casanova Morgado Dias de Albuquerque, em 11 de agosto de 2015. - O Ministro da Educação e Ciência, Nuno Paulo de Sousa Arrobas Crato, em 10 de agosto de 2015.

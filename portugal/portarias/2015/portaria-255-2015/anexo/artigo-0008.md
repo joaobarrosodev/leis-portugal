@@ -1,6 +1,6 @@
-###### Artigo 8.º — Departamento de Administração Geral e Contratação Pública
+###### Artigo 8.º — Departamento de Administração Geral
 
-Ao Departamento de Administração Geral e Contratação Pública, abreviadamente designado por DAGCP, compete:
+Ao Departamento de Administração Geral, abreviadamente designado por DAG, compete:
 
 a) Elaborar o projeto de orçamento do IGeFE, I. P.;
 
@@ -10,22 +10,24 @@ c) Implementar sistemas e procedimentos de controlo interno;
 
 d) Assegurar a gestão do aprovisionamento, a gestão e conservação do património, das instalações e equipamentos, mantendo atualizado o inventário;
 
-e) Implementar e coordenar a aplicação de normas sobre condições ambientais, saúde, higiene e segurança no trabalho;
+e) (Revogada.)
 
-f) Elaborar e gerir o plano de formação profissional do IGeFE, I. P.;
+f) (Revogada.)
 
-g) Acompanhar o Sistema Integrado de Gestão e Avaliação do Desempenho na Administração Pública - SIADAP 2 e 3, do IGeFE, I. P.;
+g) (Revogada.)
 
-h) Registar no Sistema de Informação da Organização do Estado (SIOE) a respetiva informação do IGeFE, I. P.;
+h) (Revogada.)
 
-i) Elaborar o balanço social do IGeFE, I. P.;
+i) (Revogada.)
 
-j) Assegurar as funções de Unidade Ministerial de Compras, no âmbito das unidades orgânicas do ensino básico e secundário da rede pública do MEC;
+j) Assegurar as funções de Unidade Ministerial de Compras, no âmbito das unidades orgânicas do ensino básico e secundário da rede pública;
 
-k) Promover a aquisição agregada de bens e serviços abrangida nos acordos quadro, no âmbito do MEC, sem prejuízo das competências atribuídas à Secretaria-Geral do MEC;
+k) Promover a aquisição agregada de bens e serviços abrangida nos acordos-quadro, no âmbito dos órgãos, serviços e estruturas que integram o programa orçamental do ensino básico e secundário e administração escolar, sem prejuízo das competências atribuídas à Secretaria-Geral da Educação e Ciência;
 
 l) Avaliar os resultados obtidos no âmbito do programa de compras públicas do IGeFE, I. P.;
 
 m) Promover o reporte estatístico anual das aquisições de bens e serviços, previsto no Código dos Contratos Públicos, no âmbito da competência do IGeFE,I. P.;
 
 n) Disponibilizar informação para a elaboração dos instrumentos de gestão, alinhada com o plano estratégico definido para a organização.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 310/2022 - Diário da República n.º 249/2022, Série I de 2022-12-28](https://diariodarepublica.pt/dr/detalhe/portaria/310-2022-205378568), em vigor a partir de 2022-12-29, produz efeitos a partir de 2022-06-01

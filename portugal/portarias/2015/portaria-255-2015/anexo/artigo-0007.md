@@ -21,3 +21,5 @@ h) Assegurar a exploração e o processamento dos dados que integram as aplicaç
 i) Prestar apoio aos utilizadores dos Departamentos do IGeFE, I. P., nas soluções aplicacionais, nas infraestruturas informáticas e nos meios de comunicação existentes;
 
 j) Disponibilizar informação para a elaboração dos instrumentos de gestão, alinhada com o plano estratégico definido para a organização.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 310/2022 - Diário da República n.º 249/2022, Série I de 2022-12-28](https://diariodarepublica.pt/dr/detalhe/portaria/310-2022-205378568), em vigor a partir de 2022-12-29, produz efeitos a partir de 2022-06-01
