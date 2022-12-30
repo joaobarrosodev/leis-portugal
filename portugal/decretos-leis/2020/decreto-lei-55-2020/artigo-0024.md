@@ -12,8 +12,10 @@ b) Sem prejuízo do disposto na alínea anterior, de quais os municípios e enti
 
 4 - Sem prejuízo do disposto no número seguinte todas as competências previstas no presente decreto-lei consideram-se transferidas para as autarquias locais e entidades intermunicipais até 31 de março de 2022.
 
-5 - O prazo previsto no número anterior pode ser prorrogado até 1 de janeiro de 2023, pelos municípios que entendam não reunir as condições necessárias para o exercício das competências previstas no presente decreto-lei no prazo previsto no número anterior, após prévia deliberação dos seus órgãos deliberativos e mediante comunicação à DGAL da intenção de prorrogar tal prazo.
+5 - O prazo previsto no número anterior pode ser prorrogado até 3 de abril de 2023, pelos municípios que entendam não reunir as condições necessárias para o exercício das competências previstas no presente decreto-lei no prazo previsto no número anterior, após prévia deliberação dos seus órgãos deliberativos e mediante comunicação à DGAL da intenção de prorrogar tal prazo.
 
-6 - A comunicação a que se refere o número anterior é efetuada até 14 de março de 2022, devendo a DGAL informar o Instituto da Segurança Social, I. P, no prazo de 5 dias após a sua receção.
+6 - A comunicação a que se refere o número anterior é efetuada até final de fevereiro de 2023, devendo a DGAL informar o ISS, I. P., no prazo de 5 dias após a sua receção.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 87-B/2022 - Diário da República n.º 250/2022, 1º Suplemento, Série I de 2022-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-b-2022-205493467), em vigor a partir de 2022-12-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 23/2022 - Diário da República n.º 31/2022, Série I de 2022-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2022-179008335), em vigor a partir de 2022-02-15
