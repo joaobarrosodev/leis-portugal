@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2021-12-30 | Decreto Legislativo Regional n.º 28-A/2021/M |
 | 2022-07-28 | Decreto Legislativo Regional n.º 14/2022/M |
+| 2022-12-30 | Decreto Legislativo Regional n.º 26/2022/M |

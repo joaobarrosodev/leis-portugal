@@ -1,0 +1,5 @@
+## MAPA VII — DESPESAS DOS SERVIÇOS, INSTITUTOS E FUNDOS AUTÓNOMOS POR CLASSIFICAÇÃO FUNCIONAL
+
+[art.°1.° a)]
+
+(ver documento original)
