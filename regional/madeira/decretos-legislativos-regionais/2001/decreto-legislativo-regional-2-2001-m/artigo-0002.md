@@ -14,13 +14,15 @@ c) Tenham sede ou direcção efectiva fora do território nacional e possuam est
 
 4 - Para efeitos da contagem do prazo referido no número anterior, no caso dos estaleiros de construção, de fiscalização ou de montagem, o prazo aplica-se a cada estaleiro, individualmente, a partir da data de início de actividade, incluindo os trabalhos preparatórios, não sendo relevantes as interrupções voluntárias ou a empreitada ter sido encomendada a diversas pessoas ou ainda, as subempreitadas.
 
-5 - No caso de sujeitos passivos que exerçam, diretamente e a título principal, uma atividade económica de natureza agrícola, comercial ou industrial, que sejam qualificados como pequena ou média empresa, nos termos previstos no anexo ao Decreto-Lei n.º 372/2007, de 6 de novembro, na redação atual, a taxa de IRC aplicável aos primeiros (euro) 25 000 de matéria coletável é de 11,9 %, aplicando-se a taxa prevista no n.º 1 ao excedente.
+5 - No caso de sujeitos passivos que exerçam, diretamente e a título principal, uma atividade económica de natureza agrícola, comercial ou industrial, que sejam qualificados como pequena ou média empresa ou empresa de pequena-média capitalização (Small Mid Cap), nos termos previstos no anexo ao Decreto-Lei n.º 372/2007, de 6 de novembro, a taxa de IRC aplicável aos primeiros 50 000 (euro) de matéria coletável é de 11,9 %, aplicando-se a taxa prevista no n.º 1 ao excedente.
 
 6 - A aplicação da taxa prevista no número anterior, está sujeita às regras comunitárias para os auxílios de minimis definidas no Regulamento (CE) n.º 1998/2006, da Comissão, de 15 de dezembro.
 
 7 - (Revogado.)
 
 > Nota: [Artigo 20.º, Decreto Legislativo Regional n.º 12/2020/M - Diário da República n.º 154/2020, Série I de 2020-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2020-139918084) A taxa de Imposto sobre o Rendimento das Pessoas Coletivas, introduzida pelo Decreto Legislativo Regional n.º 12/2020/M, é aplicável aos períodos de tributação que se iniciem em 1 de janeiro de 2020 ou após essa data.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto Legislativo Regional n.º 26/2022/M - Diário da República n.º 250/2022, Série I de 2022-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2022-205450899), em vigor a partir de 2022-12-30, produz efeitos a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 19.º do/a [Decreto Legislativo Regional n.º 18/2020/M - Diário da República n.º 253/2020, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/18-2020-152639812), em vigor a partir de 2021-01-01
 
