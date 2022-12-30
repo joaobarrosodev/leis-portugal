@@ -18,13 +18,15 @@ ii) vinhos com indicação geográfica protegida («IGP»),
 
 iii) vinhos sem indicação geográfica, incluindo vinhos com indicação da casta;
 
+a-A) critério de prioridade enunciado no artigo 64.º, n.º 2, alínea b), do Regulamento (UE) n.º 1308/2013: se for caso disso, os pedidos devem indicar as castas que o requerente tenciona cultivar na(s) superfície(s) plantada(s) de novo, que devem constar de uma lista de castas elegíveis para a conservação dos recursos genéticos da videira, estabelecida e publicada pela autoridade competente do Estado-Membro em causa, e ter sido classificadas em conformidade com o artigo 81.º, n.º 2, do mesmo regulamento;
+
 b) critério de prioridade enunciado no artigo 64.º, n.º 2, alínea e), do Regulamento (UE) n.º 1308/2013: os pedidos devem incluir informações de natureza económica que demonstrem a sustentabilidade económica do projeto, com base numa ou mais das metodologias utilizadas na análise financeira para projetos de investimento agrícola referidas no anexo II, parte E, do Regulamento Delegado (UE) 2018/273;
 
-c) critério de prioridade enunciado no artigo 64.º, n.º 2, alínea f), do Regulamento (UE) n.º 1308/2013: os pedidos devem incluir informações de natureza económica que demonstrem o potencial de aumento da competitividade, com base nas considerações enunciadas no anexo II, parte F, do Regulamento Delegado (UE) 2018/273;
+c) critério de prioridade enunciado no artigo 64.º, n.º 2, alínea f), do Regulamento (UE) n.º 1308/2013: os pedidos devem incluir informações de natureza económica sobre as explorações, que demonstrem um aumento da sua eficiência em termos de custos, da sua competitividade ou da sua presença nos mercados, com base nas considerações enunciadas no anexo II, parte F, do Regulamento Delegado (UE) 2018/273;
 
 d) critério de prioridade enunciado no artigo 64.º, n.º 2, alínea g), do Regulamento (UE) n.º 1308/2013: os pedidos devem incluir informações que demonstrem o potencial de melhoramento dos produtos com indicações geográficas, com base numa das condições enunciadas no anexo II, parte G, do Regulamento Delegado (UE) 2018/273;
 
-e) critério de prioridade enunciado no artigo 64.º, n.º 2, alínea h), do Regulamento (UE) n.º 1308/2013: os pedidos devem incluir informações que comprovem que a dimensão da exploração do requerente na data do pedido é conforme com os limiares, a estabelecer pelos Estados-Membros com base nas disposições do anexo II, parte H, do Regulamento Delegado (UE) 2018/273;
+e) critério de prioridade enunciado no artigo 64.º, n.º 2, alínea h), do Regulamento (UE) n.º 1308/2013: os pedidos devem incluir informações que comprovem que a dimensão das parcelas de vinha da exploração do requerente que não beneficiam das isenções previstas no artigo 62.º, n.º 4, do Regulamento (UE) n.º 1308/2013 respeita, à data do pedido, os limiares a estabelecer pelos Estados-Membros com base nas disposições do anexo II, parte H, do Regulamento Delegado (UE) 2018/273;
 
 f) se os Estados-Membros impuserem aos requerentes a assunção dos compromissos referidos no anexo I, partes A e B, e no anexo II, partes A, B, D, E, F, G e na parte I, ponto II, do Regulamento Delegado (UE) 2018/273 em relação aos critérios, os pedidos devem incluir esses compromissos.
 

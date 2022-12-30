@@ -4,12 +4,17 @@
 | --- | --- |
 | Data da comunicação: |  |
 | Ano: |  |
-| Superfície total (ha) efetivamente plantada (em 31 de julho passado): |  |
+| Método de cálculo em conformidade com o artigo 63.º, n.º 1, do Regulamento (UE) n.º 1308/2013: |  |
 | Percentagem a aplicar ao nível nacional: |  |
-| Superfície total (ha) para novas plantações ao nível nacional, com base na % decidida: |  |
 | Justificações da limitação da percentagem ao nível nacional (se inferior a 1 %): |  |
-| Superfície total (ha) transitada do ano anterior, em conformidade com o artigo 7.º, n.º 3: |  |
-| Superfície total (ha) a disponibilizar para novas plantações ao nível nacional: |  |
+| Área A: Área total (ha) em conformidade com o artigo 63.º, n.º 1, alínea a), do Regulamento (UE) n.º 1308/2013 efetivamente plantada (à data de 31 de julho): |  |
+| B1: Área total (ha) efetivamente plantada em 31 de julho de 2015: |  |
+| B2: Área (ha) abrangida por direitos de plantação disponíveis para conversão em autorizações em 1 de janeiro de 2016: |  |
+| Área B (B1+B2): Área em conformidade com o artigo 63.º, n.º 1, alínea b), do Regulamento (UE) n.º 1308/2013: |  |
+| (Área A ou área B multiplicada pela percentagem aplicada a nível nacional) = Área total (ha) para novas plantações a nível nacional, com base na percentagem e na referência decididas: |  |
+| Área total (ha) transitada do ano anterior, em conformidade com o artigo 7.º, n.º 3, do presente regulamento: |  |
+| Área (ha) em conformidade com o artigo 68.º, n.º 2-A, do Regulamento (UE) n.º 1308/2013 (apenas para os anos de 2023-2025): |  |
+| Área total (ha) de autorizações para novas plantações de vinhas a nível nacional: |  |
 
 Prazo de notificação: 1 de março.
 

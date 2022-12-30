@@ -2,7 +2,7 @@
 
 — 30 amostras na Bulgária,
 
-— 20 amostras na República Checa,
+— 20 amostras na Chéquia,
 
 — 200 amostras na Alemanha,
 
@@ -32,6 +32,4 @@
 
 — 20 amostras na Eslovénia,
 
-— 15 amostras na Eslováquia,
-
-— 4 amostras no Reino Unido.
+— 15 amostras na Eslováquia.
