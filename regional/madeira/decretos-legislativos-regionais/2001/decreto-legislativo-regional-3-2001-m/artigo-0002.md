@@ -4,13 +4,15 @@
 
 (ver documento original)
 
-2 - O quantitativo do rendimento coletável, quando superior a (euro) 7 091, é dividido em duas partes: uma igual ao limite do maior dos escalões que nele couber, à qual se aplica a taxa da coluna (B) correspondente a esse escalão; outra igual ao excedente, a que se aplica a taxa da coluna (A) respeitante ao escalão imediatamente superior.
+2 - O quantitativo do rendimento coletável, quando superior a (euro) 7479, é dividido em duas partes: uma igual ao limite do maior dos escalões que nele couber, à qual se aplica a taxa da coluna (B) correspondente a esse escalão; outra igual ao excedente, a que se aplica a taxa da coluna (A) respeitante ao escalão imediatamente superior.
 
 3 - A tabela de taxas prevista no n.º 1 é aplicável aos rendimentos obtidos pelos sujeitos passivos de IRS residentes na Região Autónoma da Madeira referidos na alínea a) do artigo 12.º da Lei n.º 13/98, de 24 de Fevereiro.
 
 4 - Na determinação do critério de residência dos sujeitos passivos de imposto em cada uma das circunscrições do território nacional é aplicável o disposto no artigo 17.º do CIRS.
 
 > Nota: [Artigo 20.º, Decreto Legislativo Regional n.º 12/2020/M - Diário da República n.º 154/2020, Série I de 2020-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2020-139918084) As alterações introduzidas pelo Decreto Legislativo Regional n.º 12/2020/M ao presente artigo, produzem efeitos desde 1 de janeiro de 2020, aplicando-se a taxa de Imposto sobre o Rendimento das Pessoas Coletivas aos períodos de tributação que se iniciem em ou após essa data.
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 26/2022/M - Diário da República n.º 250/2022, Série I de 2022-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2022-205450899), em vigor a partir de 2022-12-30, produz efeitos a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 28-A/2021/M - Diário da República n.º 252/2021, 1º Suplemento, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-a-2021-176800365), em vigor a partir de 2021-12-31, produz efeitos a partir de 2022-01-01
 
