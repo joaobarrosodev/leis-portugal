@@ -1,0 +1,3 @@
+de 11 de dezembro de 2017
+
+que completa o Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, no respeitante ao regime de autorizações para plantações de vinhas, ao cadastro vitícola, aos documentos de acompanhamento e à certificação, ao registo de entradas e de saídas, às declarações obrigatórias, às comunicações e notificações e à publicação das informações recebidas nesse âmbito, bem como o Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho, no respeitante à fiscalização e às sanções em causa, que altera os Regulamentos (CE) n.º 555/2008, (CE) n.º 606/2009 e (CE) n.º 607/2009 da Comissão e que revoga o Regulamento (CE) n.º 436/2009 da Comissão e o Regulamento Delegado (UE) 2015/560 da Comissão

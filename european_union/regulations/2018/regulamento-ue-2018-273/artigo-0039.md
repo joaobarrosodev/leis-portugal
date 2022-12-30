@@ -1,0 +1,3 @@
+###### Artigo 39.º — Banco de dados analítico de dados isotópicos
+
+O centro de referência europeu do controlo no setor vitivinícola deve manter e atualizar um banco de dados analítico de dados isotópicos a nível da União com base nos dados comunicados pelos laboratórios designados dos Estados-Membros. Os dados devem provir da análise isotópica harmonizada dos componentes do etanol e da água dos produtos vitivinícolas e permitir a realização de uma fiscalização adequada em toda a fase de comercialização, aplicando os métodos de análise estabelecidos nos termos do artigo 80.º, n.º 5, do Regulamento (UE) n.º 1308/2013 e dos procedimentos e normas previstos nos artigos 27.º, 28.º e 29.º do Regulamento de Execução (UE) 2018/274.
