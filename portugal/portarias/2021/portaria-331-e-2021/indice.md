@@ -47,3 +47,5 @@
 [Artigo 22.º — Disposições finais e transitórias](artigo-0022.md)
 
 [Artigo 23.º — Entrada em vigor e produção de efeitos](artigo-0023.md)
+
+[Assinatura](assinatura.md)
