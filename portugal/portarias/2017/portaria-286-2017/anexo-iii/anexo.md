@@ -40,6 +40,8 @@ c) A imagem deve cumprir um conjunto de características, definidas nas recomend
 
 2.4 - Deve ser utilizado preferencialmente o método de compressão JPEG2000, seguindo as orientações comuns definidas pela União Europeia para os passaportes dos Estados membros.
 
+2.5 - Para recolha de dados biométricos são aplicáveis às fotografias captadas por equipamentos móveis os requisitos técnicos previstos nas alíneas a) e b) do ponto 2.2.
+
 3 - Requisitos técnicos das impressões digitais captadas pelos equipamentos de recolha de dados biométricos:
 
 3.1 - O formato da imagem captada das impressões digitais deve cumprir as normas ISO/IEC 19794-4: «Finger image data»;
@@ -95,3 +97,5 @@ e) Execução de validações completas de qualidade de imagem conforme recomend
 5.4 - Geração de ficheiros com imagens de impressões digitais (comprimidos utilizando standard JPEG2000 ou WSQ) e metainformação em formato CBEFF;
 
 5.5 - Desenvolvimento de API (application programming interface) e ou framework para interligação de equipamentos de dados biométricos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 312-B/2022 - Diário da República n.º 251/2022, 1º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/312-b-2022-205509977), em vigor a partir de 2022-12-31

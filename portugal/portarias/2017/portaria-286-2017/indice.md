@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Modelos do cartão de cidadão e do cartão de cidadão provisório](anexo-i/anexo.md)
 
 [Anexo II — Elementos de segurança física e de interoperabilidade que compõem o cartão de cidadão e o cartão de cidadão provisório](anexo-ii/anexo.md)

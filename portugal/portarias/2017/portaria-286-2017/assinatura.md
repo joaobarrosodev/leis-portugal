@@ -1,0 +1,1 @@
+A Ministra da Presidência e da Modernização Administrativa, Maria Manuel de Lemos Leitão Marques, em 26 de setembro de 2017. - A Ministra da Administração Interna, Maria Constança Dias Urbano de Sousa, em 26 de setembro de 2017. - A Ministra da Justiça, Francisca Eugénia da Silva Dias Van Dunem, em 25 de setembro de 2017.
