@@ -17,3 +17,5 @@ d) Informar permanentemente a autoridade política respectiva de todos os factos
 e) Garantir a gestão e acompanhar todas as ocorrências, assegurando uma resposta adequada no âmbito do SIOPS.
 
 4 - A Comissão Nacional de Protecção Civil aprova o regulamento de funcionamento do Centro de Coordenação Operacional Nacional e dos centros de coordenação operacional distrital, que prevê, designadamente, as formas de mobilização e de articulação entre as entidades integrantes dos CCO, as relações operacionais com o Comando Nacional de Operações de Socorro e os comandos distritais de operações de socorro, a existência de elementos de ligação permanente, bem como a recolha e articulação da informação necessária à componente operacional.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 90-A/2022 - Diário da República n.º 251/2022, 1º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-a-2022-205450974), em vigor a partir de 2022-12-31, produz efeitos a partir de 2023-01-01
