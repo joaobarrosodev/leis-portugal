@@ -44,4 +44,6 @@
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Quadro de pessoal a que se refere o n.º 2 do artigo 11.º](anexo/anexo.md)
