@@ -10,7 +10,7 @@ c) Data de nascimento;
 
 d) Verificação da sua capacidade jurídica;
 
-e) Validade do documento de identificação civil ou passaporte;
+e) Validade do documento de identificação civil, do passaporte ou do título ou cartão de residência;
 
 f) Existência de medidas cautelares sobre o passaporte.
 
@@ -39,3 +39,5 @@ d) Nacionalidade.
 9 - São comunicados à AMA, mediante protocolo a celebrar com o Instituto dos Registos e do Notariado, I. P., a informação do cancelamento, sempre que ocorra a morte do titular da CMD ou a sua incapacidade superveniente e as situações de fraude de identidade.
 
 10 - Os protocolos previstos no presente artigo relativos à comunicação dos dados são notificados à Comissão Nacional de Proteção de Dados.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 312-A/2022 - Diário da República n.º 251/2022, 1º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/312-a-2022-205509975), em vigor a partir de 2022-12-31, produz efeitos a partir de 2022-12-31

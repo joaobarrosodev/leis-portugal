@@ -2,10 +2,6 @@
 
 1 - A presente portaria entra em vigor no dia 2 de abril de 2018.
 
-2 - Sem prejuízo do disposto no número anterior, entram em vigor no dia 1 de outubro de 2018:
+2 - [Revogado.]
 
-a) O desbloqueio presencial da CMD, previsto no n.º 2 do artigo 8.º nos balcões de atendimento do Instituto dos Registos e do Notariado, I. P.;
-
-b) O n.º 5 do artigo 3.º, relativamente a cidadãos estrangeiros, não abrangidos pelo Decreto-Lei n.º 154/2003, de 15 de julho; e
-
-c) O n.º 4 do artigo 12.º da presente portaria.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 312-A/2022 - Diário da República n.º 251/2022, 1º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/312-a-2022-205509975), em vigor a partir de 2022-12-31, produz efeitos a partir de 2022-12-31

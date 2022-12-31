@@ -10,6 +10,10 @@
 
 [Artigo 4.º — Solicitação eletrónica da CMD com Cartão de Cidadão](artigo-0004.md)
 
+[Artigo 4.º-A — Solicitação eletrónica da CMD através da recolha de dados biométricos](artigo-0004-a.md)
+
+[Artigo 4.º-B — Solicitação da CMD através de videoconferência](artigo-0004-b.md)
+
 [Artigo 5.º — Solicitação eletrónica da CMD através de envio de carta para a morada](artigo-0005.md)
 
 [Artigo 6.º — Utilização](artigo-0006.md)
@@ -24,7 +28,7 @@
 
 [Artigo 11.º — Modelo de sustentabilidade](artigo-0011.md)
 
-[Artigo 12.º — Segurança de dados](artigo-0012.md)
+[Artigo 12.º — Segurança dos dados e prazos de conservação](artigo-0012.md)
 
 [Artigo 13.º — Revogação](artigo-0013.md)
 
