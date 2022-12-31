@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+[Anexo I — (a que se refere o n.º 1 do artigo 22.º)](anexo-i/anexo.md)
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Natureza](artigo-0002.md)
@@ -44,9 +46,15 @@
 
 [Artigo 21.º — Comando Nacional de Emergência e Proteção Civil](artigo-0021.md)
 
+[Artigo 21.º-A — Competências do Comando Nacional de Emergência e Proteção Civil](artigo-0021-a.md)
+
 [Artigo 22.º — Comandos regionais de emergência e proteção civil](artigo-0022.md)
 
+[Artigo 22.º-A — Competências dos comandos regionais de emergência e proteção civil](artigo-0022-a.md)
+
 [Artigo 23.º — Comandos sub-regionais de emergência e proteção civil](artigo-0023.md)
+
+[Artigo 23.º-A — Atribuições dos comandos sub-regionais de emergência e proteção civil](artigo-0023-a.md)
 
 [Artigo 24.º — Salas de operações e comunicações](artigo-0024.md)
 

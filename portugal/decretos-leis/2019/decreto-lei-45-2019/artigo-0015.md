@@ -16,8 +16,10 @@ d) A Inspeção de Serviços de Emergência e Proteção Civil.
 
 a) O Comando Nacional de Emergência e Proteção Civil;
 
-b) Os comandos regionais de emergência e proteção civil, cuja circunscrição territorial corresponde às NUTS II do continente;
+b) Os comandos regionais de emergência e proteção civil;
 
-c) Os comandos sub-regionais de emergência e proteção civil, cuja circunscrição territorial corresponde ao território das entidades intermunicipais do continente.
+c) Os comandos sub-regionais de emergência e proteção civil.
 
 4 - As estruturas referidas no número anterior cooperam com as direções nacionais da ANEPC no exercício das respetivas competências.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 90-A/2022 - Diário da República n.º 251/2022, 1º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-a-2022-205450974), em vigor a partir de 2022-12-31, produz efeitos a partir de 2023-01-01

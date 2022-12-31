@@ -1,6 +1,6 @@
 ###### Artigo 22.º — Comandos regionais de emergência e proteção civil
 
-1 - Os comandos regionais de emergência e proteção civil são os seguintes:
+1 - Os comandos regionais de emergência e proteção civil, cuja circunscrição territorial consta do anexo i ao presente decreto-lei e do qual faz parte integrante, são os seguintes:
 
 a) Comando Regional do Norte;
 
@@ -12,7 +12,7 @@ d) Comando Regional do Alentejo;
 
 e) Comando Regional do Algarve.
 
-2 - Os comandos regionais de emergência e proteção civil são dirigidos pelo comandante regional de emergência e proteção civil, coadjuvado pelo 2.º comandante regional de emergência e proteção civil, cujas competências são as previstas no SIOPS, sem prejuízo de outras que lhes forem conferidas por lei.
+2 - Os comandos regionais de emergência e proteção civil são dirigidos pelo comandante regional de emergência e proteção civil, coadjuvado pelo 2.º comandante regional de emergência e proteção civil.
 
 3 - Compete ainda ao comandante regional de emergência e proteção civil assegurar a articulação permanente com os comandantes sub-regionais e com os 2.os comandantes sub-regionais no seu âmbito territorial.
 
@@ -33,5 +33,7 @@ e) Comando Regional do Algarve.
 11 - Os cargos de comandante regional e de 2.º comandante regional podem ser exercidos na sua área de jurisdição, em acumulação, com os cargos de comandante sub-regional e de 2.º comandante sub-regional, respetivamente.
 
 12 - O disposto no número anterior não confere o direito à cumulação de remunerações.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 90-A/2022 - Diário da República n.º 251/2022, 1º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-a-2022-205450974), em vigor a partir de 2022-12-31, produz efeitos a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 46/2021 - Diário da República n.º 112/2021, Série I de 2021-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2021-164955304), em vigor a partir de 2021-06-12
