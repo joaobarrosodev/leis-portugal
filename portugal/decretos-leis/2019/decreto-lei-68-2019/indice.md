@@ -36,13 +36,13 @@
 
 [Artigo 14.º — Rendimento anual e rendimento médio mensal](artigo-0014.md)
 
-[Artigo 15.º — Taxa de esforço e ocupação mínima](artigo-0015.md)
+[Artigo 15.º — Taxa de esforço e tipologia adequada](artigo-0015.md)
 
 [Artigo 16.º — Registo da candidatura](artigo-0016.md)
 
 [Artigo 17.º — Redefinição do âmbito da candidatura](artigo-0017.md)
 
-### Capítulo IV — Enquadramento no Programa de Arrendamento Acessível
+### Capítulo IV — Enquadramento no Programa de Apoio ao Arrendamento
 
 [Artigo 18.º — Celebração do contrato](artigo-0018.md)
 

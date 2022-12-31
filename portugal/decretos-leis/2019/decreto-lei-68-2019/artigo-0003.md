@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Fins
 
-O Programa de Arrendamento Acessível prossegue os seguintes fins:
+O Programa de Apoio ao Arrendamento prossegue os seguintes fins:
 
 a) Aumentar a acessibilidade à habitação por parte dos agregados familiares;
 

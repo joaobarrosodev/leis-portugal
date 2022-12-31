@@ -2,7 +2,7 @@
 
 Para os efeitos do presente decreto-lei, considera-se:
 
-a) «Alojamento», o objeto de determinada oferta para arrendamento no âmbito do Programa de Arrendamento Acessível, podendo consistir numa «habitação» ou numa «parte de habitação», nos termos definidos nas alíneas g) e h);
+a) «Alojamento», o objeto de determinada oferta para arrendamento no âmbito do Programa de Apoio ao Arrendamento, podendo consistir numa «habitação» ou numa «parte de habitação», nos termos definidos nas alíneas g) e h);
 
 b) «Agregado habitacional», a pessoa ou o conjunto de pessoas que integram uma candidatura a alojamento ao abrigo do presente decreto-lei, independentemente da prévia residência comum ou da existência de laços familiares;
 

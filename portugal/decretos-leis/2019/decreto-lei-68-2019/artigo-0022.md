@@ -16,7 +16,7 @@ e) O incumprimento dos deveres decorrentes do contrato de arrendamento, gerador 
 
 a) O rendimento anual do agregado habitacional apurado no seguimento da fiscalização é superior ao limite de elegibilidade estabelecido no n.º 1 do artigo 12.º; ou
 
-b) A taxa de esforço a suportar pelo agregado habitacional apurada no seguimento da fiscalização é inferior ao limite mínimo do intervalo definido nos termos da alínea a) do n.º 1 ou do n.º 2 do artigo 15.º
+b) [Revogada.]
 
 3 - A verificação de qualquer uma das situações de incumprimento previstas no n.º 1 determina o cancelamento da inscrição do alojamento ou do registo da candidatura e o impedimento, pelo período de cinco anos a contar da data da ocorrência, de nova inscrição do alojamento ou da participação em nova candidatura, consoante o incumprimento seja imputável ao prestador ou a candidato.
 
@@ -29,3 +29,5 @@ b) Em caso de incumprimento pelos candidatos, o pagamento ao Estado do valor cor
 5 - As decisões previstas nos números anteriores competem ao IHRU, I. P., após audiência prévia dos interessados, nos termos do Código do Procedimento Administrativo.
 
 6 - À cobrança da quantia devida nos termos da alínea b) do n.º 4 e dos respetivos encargos, na falta de pagamento voluntário após notificação, aplicam-se as regras da execução fiscal, devendo o IHRU, I. P., comunicar à AT os valores em dívida.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 90-C/2022 - Diário da República n.º 251/2022, 4º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-c-2022-205557210)

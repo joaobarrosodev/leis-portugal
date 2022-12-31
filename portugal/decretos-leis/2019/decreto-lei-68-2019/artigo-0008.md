@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Requisitos gerais
 
-Para além dos demais requisitos aplicáveis nos termos da lei ao arrendamento de prédios urbanos, constituem requisitos gerais da disponibilização de um alojamento no âmbito do Programa de Arrendamento Acessível:
+Para além dos demais requisitos aplicáveis nos termos da lei ao arrendamento de prédios urbanos, constituem requisitos gerais da disponibilização de um alojamento no âmbito do Programa de Apoio ao Arrendamento:
 
 a) O cumprimento das condições mínimas aplicáveis aos alojamentos em matéria de segurança, salubridade e conforto, nos termos a definir em portaria a aprovar pelo membro do Governo responsável pela área da habitação;
 

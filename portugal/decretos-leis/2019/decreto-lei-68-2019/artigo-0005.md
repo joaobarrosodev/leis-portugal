@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Entidade gestora
 
-1 - O Programa de Arrendamento Acessível é gerido pelo IHRU, I. P.
+1 - O Programa de Apoio ao Arrendamento é gerido pelo IHRU, I. P.
 
 2 - A par das suas competências enquanto entidade gestora, o IHRU, I. P., pode atuar diretamente como prestador, ficando sujeito a todos os deveres e requisitos que lhe sejam aplicáveis nessa qualidade.
 

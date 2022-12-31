@@ -1,8 +1,8 @@
 ###### Artigo 23.º — Compatibilidade de programas municipais
 
-1 - Os municípios podem solicitar à entidade gestora a verificação da compatibilidade de programas municipais de promoção de oferta para arrendamento habitacional, regulados pelas suas disposições próprias, com o Programa de Arrendamento Acessível, com vista ao enquadramento, para os efeitos previstos no presente decreto-lei, dos contratos celebrados no âmbito dos referidos programas.
+1 - Os municípios podem solicitar à entidade gestora a verificação da compatibilidade de programas municipais de promoção de oferta para arrendamento habitacional, regulados pelas suas disposições próprias, com o Programa de Apoio ao Arrendamento, com vista ao enquadramento, para os efeitos previstos no presente decreto-lei, dos contratos celebrados no âmbito dos referidos programas.
 
-2 - Consideram-se compatíveis com o Programa de Arrendamento Acessível os programas municipais cujas disposições assegurem o cumprimento dos seguintes requisitos:
+2 - Consideram-se compatíveis com o Programa de Apoio ao Arrendamento os programas municipais cujas disposições assegurem o cumprimento dos seguintes requisitos:
 
 a) Limites máximos do preço de renda aplicáveis ao alojamento, nos termos do artigo 10.º;
 
@@ -18,4 +18,4 @@ d) Limite máximo da taxa de esforço prevista no artigo 15.º
 
 5 - A entidade gestora pode solicitar ao município a prestação de esclarecimentos ou informações adicionais que considere necessárias.
 
-6 - A entidade gestora comunica ao município o resultado da verificação da compatibilidade do programa municipal com o Programa de Arrendamento Acessível no prazo de 30 dias a contar da receção da comunicação prevista no n.º 3 ou da resposta à solicitação prevista no número anterior.
+6 - A entidade gestora comunica ao município o resultado da verificação da compatibilidade do programa municipal com o Programa de Apoio ao Arrendamento no prazo de 30 dias a contar da receção da comunicação prevista no n.º 3 ou da resposta à solicitação prevista no número anterior.
