@@ -116,6 +116,8 @@
 
 [Artigo 47.º — Entrada em vigor e produção de efeitos](artigo-0047.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Carreira especial de gestão e inspeção tributária](anexo-i/anexo.md)
 
 [Anexo II — Carreira especial de inspeção e auditoria tributária](anexo-ii/anexo.md)
