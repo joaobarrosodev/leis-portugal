@@ -20,6 +20,8 @@ g) As competências necessárias que decorram das incumbências atribuídas ao c
 
 3 - O conselho de administração pode delegar em algum ou alguns dos seus membros o desempenho permanente de actividades que tenham a ver com a gestão ou o funcionamento do FET-M.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 28/2022/M - Diário da República n.º 251/2022, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2022-205493449), em vigor a partir de 2022-12-31
+
 > Alterado pelo/a Artigo 53.º do/a [Decreto Legislativo Regional n.º 18/2014/M - Diário da República n.º 252/2014, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/18-2014-66012654), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 29/2009/M - Diário da República n.º 235/2009, Série I de 2009-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2009-482640), produz efeitos a partir de 2009-01-01
