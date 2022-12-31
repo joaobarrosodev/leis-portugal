@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Troca de cartas de condução](artigo-0004.md)
 
+[Artigo 4.º-A — Reconhecimento dos cartões de estacionamento do Reino Unido](artigo-0004-a.md)
+
 [Artigo 5.º — Tratamento equivalente](artigo-0005.md)
 
 [Artigo 6.º — Processos pendentes](artigo-0006.md)
