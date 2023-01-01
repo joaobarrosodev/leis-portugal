@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1988-01-31 | Lei n.º 2/88 |
 | 1996-03-28 | Lei n.º 10-B/96 |
 | 2019-01-01 | Lei n.º 71/2018 |
+| 2023-01-01 | Lei n.º 24-D/2022 |
