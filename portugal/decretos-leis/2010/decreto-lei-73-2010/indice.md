@@ -52,6 +52,8 @@
 
 [Artigo 10.º-A — Introduções no consumo globalizadas](anexo/artigo-0010-a.md)
 
+[Artigo 10.º-B — Substituição das declarações de introdução no consumo](anexo/artigo-0010-b.md)
+
 ### Capítulo II — Liquidação, pagamento e reembolso do imposto
 
 [Artigo 11.º — Liquidação do imposto](anexo/artigo-0011.md)
@@ -116,6 +118,8 @@
 
 [Artigo 39.º — Alteração de destino e destino incerto](anexo/artigo-0039.md)
 
+[Artigo 39.º-A — Tratamento do documento administrativo eletrónico na exportação](anexo/artigo-0039-a.md)
+
 [Artigo 40.º — Controlo na circulação](anexo/artigo-0040.md)
 
 [Artigo 41.º — Inacessibilidade do sistema informatizado na expedição](anexo/artigo-0041.md)
@@ -126,7 +130,7 @@
 
 [Artigo 44.º — Inacessibilidade do sistema informatizado na recepção](anexo/artigo-0044.md)
 
-[Artigo 45.º — Provas alternativas](anexo/artigo-0045.md)
+[Artigo 45.º — Provas alternativas de receção e prova de saída](anexo/artigo-0045.md)
 
 [Artigo 46.º — Irregularidades na circulação em regime de suspensão de imposto](anexo/artigo-0046.md)
 
@@ -163,6 +167,10 @@
 ### Capítulo VII — Circulação e tributação após a introdução no consumo
 
 [Artigo 60.º — Produtos adquiridos para fins comerciais](anexo/artigo-0060.md)
+
+[Artigo 60.º-A — Estatuto de destinatário certificado](anexo/artigo-0060-a.md)
+
+[Artigo 60.º-B — Estatuto de expedidor certificado](anexo/artigo-0060-b.md)
 
 [Artigo 61.º — Produtos adquiridos para uso pessoal](anexo/artigo-0061.md)
 
@@ -214,7 +222,9 @@
 
 [Artigo 80.º — Pequenas cervejeiras](anexo/artigo-0080.md)
 
-[Artigo 81.º — Pequenos produtores de vinho e de sidra](anexo/artigo-0081.md)
+[Artigo 80.º-A — Pequenos produtores independentes](anexo/artigo-0080-a.md)
+
+[Artigo 81.º — Pequenos produtores de vinho](anexo/artigo-0081.md)
 
 [Artigo 82.º — Produção](anexo/artigo-0082.md)
 
@@ -223,6 +233,8 @@
 [Artigo 84.º — Entrepostos de armazenagem](anexo/artigo-0084.md)
 
 [Artigo 85.º — Circulação](anexo/artigo-0085.md)
+
+[Artigo 85.º-A — Certificado anual](anexo/artigo-0085-a.md)
 
 [Artigo 86.º — Sistema de selagem](anexo/artigo-0086.md)
 
@@ -260,7 +272,7 @@
 
 [Artigo 93.º — Taxas reduzidas](anexo/artigo-0093.md)
 
-[Artigo 93.º-A — Reembolso parcial para o gasóleo profissional](anexo/artigo-0093-a.md)
+[Artigo 93.º-A — Reembolso parcial para gasóleo e gás profissional](anexo/artigo-0093-a.md)
 
 [Artigo 94.º — Taxas na Região Autónoma dos Açores](anexo/artigo-0094.md)
 
@@ -276,7 +288,7 @@
 
 [Artigo 98.º — Constituição de entrepostos fiscais](anexo/artigo-0098.md)
 
-[Artigo 99.º — Obrigações do destinatário registado](anexo/artigo-0099.md)
+[Artigo 99.º — Obrigações do destinatário registado e do destinatário registado temporário](anexo/artigo-0099.md)
 
 [Artigo 100.º — Circulação](anexo/artigo-0100.md)
 
