@@ -17,3 +17,5 @@ e) Coordenação entre as organizações e associações.
 a) O reconhecimento ou a acreditação das organizações ou associações que mantêm ou criam livros genealógicos estão subordinados à observância dos princípios definidos pela organização ou associação que mantém o livro genealógico de origem da raça;
 
 b) Os critérios de inscrição ou registo nos livros genealógicos são fixados em função da especificidade da raça e, em especial no caso de certas raças puras, da necessidade de regulamentar a inscrição ou o registo de equídeos obtidos a partir de métodos de reprodução artificial.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 59/2022 - Diário da República n.º 177/2022, Série I de 2022-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657), em vigor a partir de 2023-01-01

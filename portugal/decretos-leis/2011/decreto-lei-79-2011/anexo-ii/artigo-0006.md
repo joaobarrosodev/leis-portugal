@@ -11,3 +11,5 @@
 5 - O sémen, óvulos e embriões devem ser colhidos, tratados e armazenados por um organismo e por pessoal aprovado pela DGV.
 
 6 - Os suínos machos reprodutores de raça pura ou híbridos e, os respectivos sémenes, óvulos e embriões provenientes de um outro Estado membro devem ser acompanhados do respectivo certificado zootécnico.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 59/2022 - Diário da República n.º 177/2022, Série I de 2022-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657), em vigor a partir de 2023-01-01
