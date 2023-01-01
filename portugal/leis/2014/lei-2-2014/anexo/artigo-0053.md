@@ -4,7 +4,7 @@
 
 2 - Os prejuízos fiscais apurados relativamente ao exercício de atividades comerciais, industriais ou agrícolas só podem ser deduzidos, nos termos e condições da parte aplicável do artigo 52.º, aos rendimentos da mesma categoria num ou mais dos doze períodos de tributação posteriores;
 
-a) Os prejuízos fiscais apurados relativamente ao exercício de atividades comerciais, industriais ou agrícolas só podem ser deduzidos, nos termos e condições da parte aplicável do artigo 52.º, aos rendimentos da mesma categoria num ou mais dos cinco períodos de tributação posteriores;
+a) Os prejuízos fiscais apurados relativamente ao exercício de atividades comerciais, industriais ou agrícolas, só podem ser deduzidos, nos termos e condições da parte aplicável do artigo 52.º, aos rendimentos da mesma categoria num ou mais dos períodos de tributação posteriores;
 
 b) As menos-valias só podem ser deduzidas aos rendimentos da mesma categoria num ou mais dos cinco períodos de tributação posteriores.
 
@@ -19,6 +19,8 @@ b) As menos-valias só podem ser deduzidas aos rendimentos da mesma categoria nu
 7 - Ao rendimento global apurado nos termos dos números anteriores são dedutíveis, até à respetiva concorrência, os gastos comprovadamente relacionados com a realização dos fins de natureza social, cultural, ambiental, desportiva ou educacional prosseguidos por essas pessoas coletivas ou entidades, desde que não exista qualquer interesse direto ou indireto dos membros de órgãos estatutários, por si mesmos ou por interposta pessoa, nos resultados da exploração das atividades económicas por elas prosseguidas.
 
 > Nota: [Artigo 5.º, Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083) A redação dada pela presente lei ao n.º 2 do artigo 53.º aplica-se aos prejuízos fiscais e às menos-valias apurados em períodos de tributação que se iniciem em ou após 1 de janeiro de 2014.
+
+> Alterado pelo/a Artigo 227.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 133.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

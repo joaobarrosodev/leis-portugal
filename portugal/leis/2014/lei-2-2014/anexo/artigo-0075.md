@@ -1,6 +1,6 @@
 ###### Artigo 75.º — Transmissibilidade dos prejuízos fiscais
 
-1 - Os prejuízos fiscais das sociedades fundidas podem ser deduzidos dos lucros tributáveis da nova sociedade ou da sociedade incorporante, nos termos e condições estabelecidos no artigo 52.º e até ao fim do período referido no n.º 1 do mesmo artigo, contado do período de tributação a que os mesmos se reportam.
+1 - Os prejuízos fiscais das sociedades fundidas podem ser deduzidos aos lucros tributáveis da nova sociedade ou da sociedade incorporante, nos termos e condições estabelecidos no artigo 52.º
 
 2 - (Revogado.)
 
@@ -19,5 +19,7 @@ d) (Revogada).
 5 - Relativamente às operações referidas nas alíneas a) e c) do n.º 1 do artigo 74.º, a dedução dos prejuízos é efetuada no lucro tributável do estabelecimento estável situado em território português e respeita apenas aos prejuízos que lhe sejam imputáveis.
 
 6 - Sempre que, durante o período de aplicação do regime especial de tributação dos grupos de sociedades previsto no artigo 69.º ou imediatamente após o seu termo, e em resultado de uma operação de fusão envolvendo a totalidade das sociedades abrangidas por aquele regime, uma das sociedades pertencentes ao grupo incorpore as restantes ou haja lugar à constituição de uma nova sociedade, pode o membro do Governo responsável pela área das finanças, a requerimento da sociedade dominante apresentado no prazo de 90 dias após o pedido do registo da fusão na conservatória do registo comercial, autorizar que os prejuízos fiscais do grupo ainda por deduzir possam ser deduzidos do lucro tributável da sociedade incorporante ou da nova sociedade resultante da fusão.
+
+> Alterado pelo/a Artigo 227.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083), em vigor a partir de 2015-01-05

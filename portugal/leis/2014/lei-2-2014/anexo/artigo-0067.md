@@ -26,7 +26,7 @@ d) Os gastos de financiamento líquidos de sociedades do grupo, bem como a parte
 
 7 - A opção e a renúncia mencionadas nos n.os 5 e 6, respetivamente, devem ser comunicadas à Autoridade Tributária e Aduaneira através do envio, por transmissão eletrónica de dados, da declaração prevista no artigo 118.º, até ao fim do 3.º mês do período de tributação em que se pretende iniciar a respetiva aplicação ou dela renunciar.
 
-8 - O previsto nos n.os 2 e 3 deixa de ser aplicável quando se verificar, à data do termo do período de tributação em que é efetuada a dedução ou acrescido o limite, que, em relação àquele a que respeitam os gastos de financiamento líquidos ou a parte do limite não utilizada, se verificou a alteração da titularidade de mais de 50 % do capital social ou da maioria dos direitos de voto do sujeito passivo, salvo no caso de ser aplicável o disposto no n.º 9 do artigo 52.º ou de ser obtida autorização do membro do Governo responsável pela área das finanças em caso de reconhecido interesse económico, mediante requerimento a apresentar na Autoridade Tributária e Aduaneira, nos prazos previstos nos n.os 13 e 14 do artigo 52.º, consoante os casos.
+8 - O previsto nos n.os 2 e 3 deixa de ser aplicável quando se verificar, à data do termo do período de tributação em que é efetuada a dedução ou acrescido o limite, que, em relação àquele a que respeitam os gastos de financiamento líquidos ou a parte do limite não utilizada, se verificou a alteração da titularidade de mais de 50 % do capital social ou da maioria dos direitos de voto do sujeito passivo, salvo no caso de ser aplicável o disposto no n.º 9 do artigo 52.º ou quando se conclua que a operação não teve como principal objetivo ou como um dos principais objetivos a evasão fiscal, o que pode considerar-se verificado, nomeadamente, nos casos em que a operação tenha sido realizada por razões económicas válidas.
 
 9 - O disposto no presente artigo aplica-se aos estabelecimentos estáveis de entidades não residentes, com as necessárias adaptações.
 
@@ -41,6 +41,8 @@ a) Gastos de financiamento, os juros de descobertos bancários e de empréstimos
 b) Gastos de financiamento líquidos, os gastos de financiamento que concorram para a formação do lucro tributável após a dedução, até à respetiva concorrência, do montante dos juros e outros rendimentos de idêntica natureza, sujeitos e não isentos.
 
 13 - Para efeitos do presente artigo, o resultado antes de depreciações, amortizações, gastos de financiamento líquidos e impostos corresponde ao lucro tributável ou prejuízo fiscal sujeito e não isento, adicionado dos gastos de financiamento líquidos e das depreciações e amortizações que sejam fiscalmente dedutíveis.
+
+> Alterado pelo/a Artigo 227.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 24/2020 - Diário da República n.º 129/2020, Série I de 2020-07-06](https://diariodarepublica.pt/dr/detalhe/lei/24-2020-137261493), em vigor a partir de 2020-07-06
 

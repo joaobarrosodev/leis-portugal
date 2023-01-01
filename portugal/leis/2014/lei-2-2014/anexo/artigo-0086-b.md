@@ -10,13 +10,15 @@ c) 0,10 dos restantes rendimentos de prestações de serviços e subsídios dest
 
 d) 0,30 dos subsídios não destinados à exploração;
 
-e) 0,95 dos rendimentos provenientes de contratos que tenham por objeto a cessão ou utilização temporária da propriedade intelectual ou industrial ou a prestação de informações respeitantes a uma experiência adquirida no setor industrial, comercial ou científico, dos outros rendimentos de capitais, do resultado positivo de rendimentos prediais, do saldo positivo das mais e menos-valias e dos restantes incrementos patrimoniais;
+e) 0,95 dos rendimentos provenientes da mineração de criptoativos, de contratos que tenham por objeto a cessão ou utilização temporária da propriedade intelectual ou industrial ou a prestação de informações respeitantes a uma experiência adquirida no setor industrial, comercial ou científico, dos outros rendimentos de capitais, do resultado positivo de rendimentos prediais, do saldo positivo das mais e menos-valias e dos restantes incrementos patrimoniais;
 
 f) 1,00 do valor de aquisição dos incrementos patrimoniais obtidos a título gratuito determinado nos termos do n.º 2 do artigo 21.º
 
 g) 0,50 dos rendimentos da exploração de estabelecimentos de alojamento local na modalidade de moradia ou apartamento, localizados em área de contenção;
 
 h) 0,35 dos rendimentos da exploração de estabelecimentos de alojamento local na modalidade de moradia ou apartamento não previstos na alínea anterior.
+
+i) 0,15 dos rendimentos relativos a criptoativos, excluindo os decorrentes da mineração, que não sejam considerados rendimentos de capitais, nem resultem do saldo positivo das mais e menos-valias e dos restantes incrementos patrimoniais.
 
 2 - (Revogado).
 
@@ -37,6 +39,8 @@ h) 0,35 dos rendimentos da exploração de estabelecimentos de alojamento local 
 10 - Em caso de correção aos valores de base contabilística utilizados para o apuramento da matéria coletável nos termos do n.º 1 por recurso a métodos indiretos, de acordo com o artigo 90.º da Lei Geral Tributária, é aplicável, com as necessárias adaptações, o disposto nos artigos 57.º a 62.º
 
 11 - Quando o sujeito passivo tenha beneficiado da aplicação do regime previsto no artigo 48.º, não sendo concretizado o reinvestimento até ao fim do 2.º período de tributação seguinte ao da realização, acresce à matéria coletável desse período de tributação a diferença ou a parte proporcional da diferença prevista no n.º 1 daquele artigo não incluída no lucro tributável majorada em 15 %.
+
+> Alterado pelo/a Artigo 227.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 335.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 

@@ -84,6 +84,10 @@ c) Ao final do período de tributação anterior ao da verificação de qualquer
 
 15 - A renúncia à taxa referida na alínea d) do n.º 4 deve ser mantida por um período mínimo de três anos.
 
+16 - Nas situações em que todas as sociedades do grupo tenham a sua sede e direção efetiva numa mesma região autónoma e não possuam sucursais, delegações, agências, escritórios, instalações ou quaisquer formas de representação permanente sem personalidade jurídica própria noutra circunscrição, o requisito previsto na parte final da alínea a) do n.º 3 considera-se cumprido quando todas as sociedades do grupo estejam sujeitas à taxa de IRC mais elevada aplicável na região autónoma respetiva.
+
+> Alterado pelo/a Artigo 227.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
+
 > Alterado pelo/a Artigo 133.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083), em vigor a partir de 2015-01-05
