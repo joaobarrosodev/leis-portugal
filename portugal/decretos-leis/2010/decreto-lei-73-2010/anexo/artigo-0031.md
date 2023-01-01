@@ -6,6 +6,8 @@
 
 a) Prestar-se a qualquer controlo que permita à autoridade aduaneira certificar-se da expedição dos produtos;
 
-b) Comunicar a nomeação ou a substituição de gerentes ou administradores, bem como qualquer alteração dos pressupostos subjacentes à concessão do estatuto;
+b) Comunicar a nomeação ou a substituição dos gerentes ou administradores, bem como qualquer alteração dos sócios ou dos pressupostos subjacentes à concessão do estatuto;
 
 c) Consoante os casos, prestar ou indicar uma garantia válida que cubra os riscos inerentes à introdução no consumo dos produtos sujeitos a impostos especiais de consumo que pretenda expedir.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01

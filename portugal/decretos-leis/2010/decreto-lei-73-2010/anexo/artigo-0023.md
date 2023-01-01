@@ -10,8 +10,12 @@ b) Da autorização do entreposto fiscal, nos termos do artigo seguinte.
 
 a) A actividade económica principal deve consistir na produção, transformação, armazenagem ou comercialização de produtos sujeitos a impostos especiais de consumo, excepto nos casos em que a actividade económica do operador seja exclusivamente a prestação de serviços de armazenagem;
 
-b) O comerciante em nome individual ou qualquer dos gerentes ou administradores, no caso de pessoa colectiva, não ter sido condenado por crime tributário ou por contra-ordenação tributária punível com coima igual ou superior a (euro) 5000 nos últimos cinco anos;
+b) O comerciante em nome individual ou qualquer dos sócios, gerentes ou administradores, no caso de pessoa coletiva, não ter sido condenado por crime tributário ou por contraordenação tributária punível com coima igual ou superior a 5 000 (euro), nos últimos cinco anos;
 
 c) Inexistência de dívidas tributárias ou contributivas em fase de cobrança coerciva, sem que haja reclamação graciosa, impugnação judicial, recurso judicial, oposição à execução ou pagamento em prestações com prestação de garantia.
 
 3 - A manutenção do estatuto de depositário autorizado depende da verificação dos requisitos fixados na alínea a) do n.º 1 e no número anterior, bem como do cumprimento das obrigações previstas no n.º 3 do artigo anterior, sem prejuízo das demais obrigações legais que sobre aquele impendem.
+
+4 - A atividade económica principal, para efeitos do presente Código, não obsta ao exercício, por parte do operador económico, de outras atividades não relacionadas com produtos sujeitos a impostos especiais de consumo.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01

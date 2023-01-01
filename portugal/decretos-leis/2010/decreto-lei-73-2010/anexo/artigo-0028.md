@@ -10,10 +10,12 @@ a) Prestar uma garantia que cubra os riscos inerentes à introdução no consumo
 
 b) No termo da circulação, cumprir as formalidades aplicáveis à introdução no consumo em território nacional;
 
-c) Comunicar a nomeação ou a substituição de gerentes ou administradores, bem como qualquer alteração dos pressupostos subjacentes à concessão do estatuto;
+c) Comunicar a nomeação ou a substituição dos gerentes ou administradores, bem como qualquer alteração dos sócios ou dos pressupostos subjacentes à concessão do estatuto;
 
 d) Manter um registo contabilístico atualizado dos produtos recebidos em regime de suspensão de imposto e introduzidos no consumo, com indicação da sua proveniência, destino e elementos relevantes para o cálculo do imposto;
 
 e) Prestar-se a qualquer controlo que permita à autoridade aduaneira certificar-se da recepção efectiva dos produtos.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 195.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01

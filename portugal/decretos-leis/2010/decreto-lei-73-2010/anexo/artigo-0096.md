@@ -1,6 +1,6 @@
 ###### Artigo 96.º — Produção de produtos petrolíferos e energéticos
 
-1 - Consideram-se estabelecimentos de produção de produtos petrolíferos e energéticos as instalações industriais onde os produtos referidos no n.º 2 do artigo 88.º são fabricados ou submetidos a um tratamento definido, na acepção da nota complementar 4 do capítulo 27 da NC.
+1 - Consideram-se estabelecimentos de produção de produtos petrolíferos e energéticos as instalações industriais onde os produtos referidos no n.º 2 do artigo 88.º são fabricados ou submetidos a um tratamento definido, na aceção da nota complementar 5 do capítulo 27 da NC.
 
 2 - Não se consideram produção de produtos petrolíferos e energéticos:
 
@@ -21,5 +21,7 @@ b) O montante pago não seja inferior ao montante do imposto devido por essa mis
 5 - A mistura de vários tipos de gases de petróleo com metano, gás natural ou outro tipo de gases, para obtenção de gás carburante para automóveis, só pode ser feita em entreposto fiscal.
 
 6 - A mistura ou incorporação de biocombustíveis noutros produtos petrolíferos e energéticos é obrigatoriamente feita em entreposto fiscal.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 280.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01

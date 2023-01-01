@@ -10,7 +10,9 @@
 
 5 - Os custos e encargos inerentes ao depósito, à inutilização ou à venda, incluindo análises e estudos, dos produtos apreendidos, abandonados ou declarados perdidos, são da responsabilidade das pessoas singulares ou colectivas que detinham os referidos produtos.
 
-6 - Para efeitos do n.º 4, o abandono dos produtos deve ser solicitado ao diretor da alfândega competente, no prazo previsto no n.º 2 do artigo seguinte.
+6 - Para efeitos do n.º 4, o abandono dos produtos deve ser solicitado junto da estância aduaneira competente no prazo de 30 dias após o término do prazo de pagamento do imposto.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 247.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 

@@ -6,13 +6,15 @@ a) A ser utilizados no âmbito das relações diplomáticas ou consulares;
 
 b) A organismos internacionais reconhecidos como tal pelo Estado Português, bem como aos membros desses organismos, dentro dos limites e nas condições fixadas pelas convenções internacionais que criam esses organismos ou pelos acordos de sede;
 
-c) Às forças de outros Estados que sejam Partes no Tratado do Atlântico Norte para uso dessas forças ou dos civis que as acompanhem ou para o abastecimento das suas messes ou cantinas, excluindo os membros dessa força que tenham nacionalidade portuguesa;
+c) Às forças armadas de outros Estados que sejam partes no Tratado do Atlântico Norte para uso dessas forças ou dos civis que as acompanhem ou para o aprovisionamento das suas messes ou cantinas, excluindo os membros dessa força que tenham nacionalidade portuguesa;
 
 d) A ser consumidos no âmbito de um acordo concluído com países terceiros ou com organismos internacionais, desde que esse acordo seja admitido ou autorizado em matéria de isenção do imposto sobre o valor acrescentado;
 
 e) A ser expedidos ou exportados;
 
 f) A ser consumidos como abastecimentos, sem prejuízo dos limites e condições fixados no n.º 3 para as provisões de bordo.
+
+g) Às forças armadas de qualquer Estado-Membro, que não seja aquele no qual o imposto é exigível, para utilização dessas forças ou do elemento civil que as acompanha, ou para o aprovisionamento das suas messes ou cantinas, quando as referidas forças armadas se encontrem afetas a um esforço de defesa realizado para a execução de uma atividade da União Europeia no âmbito da política comum de segurança e defesa.
 
 2 - As Forças Armadas e organismos referidos no número anterior estão autorizados a receber produtos sujeitos a impostos especiais de consumo provenientes de outros Estados membros, em regime de suspensão do imposto, a coberto do documento administrativo eletrónico previsto no artigo 36.º, desde que os produtos sejam acompanhados pelo certificado de isenção previsto no anexo ii ao Regulamento de Execução (UE) n.º 282/2011, do Conselho, de 15 de março.
 
@@ -49,6 +51,8 @@ b) A estância aduaneira de exportação seja a estância aduaneira de saída do
 a) O rapé, o tabaco de mascar, o tabaco aquecido e os líquidos, contendo nicotina em recipientes utilizados para carga e recarga de cigarros eletrónicos, nas quantidades previstas nas alíneas e) a h) do n.º 3 do artigo 61.º;
 
 b) As bebidas não alcoólicas, na quantidade prevista na alínea e) do n.º 4 do artigo 61.º
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-02-13
 
 > Alterado pelo/a Artigo 294.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 

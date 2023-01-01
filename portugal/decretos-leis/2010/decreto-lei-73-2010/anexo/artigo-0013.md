@@ -1,7 +1,15 @@
 ###### Artigo 13.º — Atraso no pagamento
 
-1 - Em caso de mora, o devedor só pode proceder a novas introduções no consumo após o pagamento ou a constituição de garantia das importâncias em dívida e dos juros de mora correspondentes.
+1 - Findo o prazo de pagamento voluntário do imposto sem que este tenha sido pago ou sem que tenha sido constituída garantia das importâncias em dívida, a estância aduaneira competente emite a respetiva certidão de dívida para efeitos de cobrança coerciva.
 
-2 - Decorridos 30 dias sobre o fim do prazo de pagamento do imposto sem que este tenha sido pago, a estância aduaneira competente acciona a garantia ou, na falta ou insuficiência daquela, desencadeia a cobrança coerciva, emitindo a respectiva certidão de dívida.
+2 - O devedor que não proceda ao pagamento atempado da dívida fica inibido de utilizar o respetivo estatuto até efetuar o pagamento das importâncias em dívida ou constituir a garantia prevista no número anterior.
 
-3 - A estância aduaneira competente deve remeter a certidão de dívida no prazo de 30 dias para o órgão de execução fiscal competente.
+3 - A inibição prevista no número anterior é objeto de notificação prévia por carta registada, com aviso de receção, pela estância aduaneira competente, para efeitos de exercício do direito de audição, no prazo máximo de cinco dias.
+
+4 - É dispensada a inibição de utilização do estatuto prevista nos números anteriores relativamente a dívidas resultantes de liquidações oficiosas:
+
+a) Quando as importâncias de imposto em dívida não ultrapassem 10 unidades de conta; ou
+
+b) Tendo em consideração a prática de regular cumprimento das obrigações declarativas e de pagamento inerentes ao estatuto, em casos devidamente justificados pela estância aduaneira competente.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01

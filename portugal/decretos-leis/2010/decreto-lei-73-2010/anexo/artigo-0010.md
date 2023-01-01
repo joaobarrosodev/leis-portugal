@@ -6,11 +6,13 @@
 
 3 - A DIC deve ser processada até ao final do dia útil seguinte àquele em que ocorra a introdução no consumo.
 
-4 - Em derrogação ao disposto no número anterior, a DIC pode ser processada com periodicidade mensal, até ao dia 5 do mês seguinte, para os produtos tributados à taxa 0 ou isentos, ou até ao 5.º dia útil do 2.º mês seguinte, para a eletricidade e para o gás natural.
+4 - Em derrogação ao disposto no número anterior, a DIC pode ser processada com periodicidade mensal, até ao dia cinco do mês seguinte, no caso dos produtos tributados à taxa 0 ou isentos, ou até ao dia cinco do mês seguinte ao da faturação, no caso da eletricidade e do gás natural.
 
 5 - Exclui-se do regime estabelecido no número anterior a DIC para os produtos que beneficiem da isenção prevista nas alíneas a) e b) do n.º 1 do artigo 6.º, que deve ser processada em conformidade com o previsto no n.º 3.
 
 6 - Para efeitos do presente Código, considera-se estância aduaneira competente a alfândega ou delegação aduaneira em cuja jurisdição se situa o domicílio fiscal do operador económico ou o entreposto fiscal, consoante o caso, ou outro local sujeito a controlo aduaneiro.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 207.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 

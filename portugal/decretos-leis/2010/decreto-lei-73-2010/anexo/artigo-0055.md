@@ -20,7 +20,7 @@
 
 a) Ao território nacional;
 
-b) A outro Estado membro, com o acordo desse Estado.
+b) A outro Estado-Membro ou, quando expedidos por via marítima, com o acordo desse Estado.
 
 10 - No caso da circulação ocorrida integralmente no território nacional, estão ainda dispensados da prestação de garantia os organismos e entidades referidos no n.º 2 do artigo anterior, bem como os produtos tributados à taxa zero.
 
@@ -29,6 +29,8 @@ b) A outro Estado membro, com o acordo desse Estado.
 12 - Tratando-se de bebidas não alcoólicas, a responsabilidade do garante cessa com a receção desses produtos pelo destinatário.
 
 13 - Sem prejuízo do regime aplicável aos pequenos produtores de vinho, o montante mínimo de fixação da garantia prevista no n.º 5 é reduzido para metade para os expedidores de produtos tributados à taxa 0 e para expedidores de produtos intermédios.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-02-13
 
 > Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 

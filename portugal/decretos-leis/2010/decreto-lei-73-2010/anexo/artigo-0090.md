@@ -4,7 +4,7 @@
 
 a) Produtos abrangidos pelos códigos NC 1507 a NC 1518;
 
-b) Produtos abrangidos pelos códigos NC 3824 90 55 e NC 3824 90 80 a NC 3824 90 97, para os respectivos componentes produzidos a partir da biomassa;
+b) Produtos abrangidos pelo código NC 3824 99 55, pelos códigos NC 3824 99 80, 3824 99 85, 3824 99 86, 3824 99 92, 3824 99 93 e 3824 99 96, com exceção de preparações antiferrugem que contenham aminas como elementos ativos e solventes e diluentes compósitos, inorgânicos, para vernizes e produtos semelhantes, e pelos códigos NC 3826 00 10 e 3826 00 90, para os respetivos componentes produzidos a partir de biomassa;
 
 c) Produtos abrangidos pelos códigos NC 2207 20 00 e NC 2905 11 00 que não sejam de origem sintética;
 
@@ -29,6 +29,8 @@ d) Produtos obtidos a partir da biomassa, incluindo os produtos abrangidos pelos
 10 - (Revogado.)
 
 11 - Beneficiam ainda de isenção total do imposto os biocombustíveis avançados, na aceção da alínea c) do n.º 1 do artigo 2.º do Decreto-Lei n.º 117/2010, de 25 de outubro, desde que certificados com o Título de Biocombustível (TdB), bem como os gases de origem renovável, na aceção da alínea bb) do artigo 3.º do Decreto-Lei n.º 62/2020, de 28 de agosto, desde que certificados com garantia de origem (GO).
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 385.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 

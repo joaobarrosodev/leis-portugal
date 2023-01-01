@@ -1,6 +1,6 @@
 ###### Artigo 22.º — Estatuto de depositário autorizado
 
-1 - Constitui depositário autorizado a pessoa singular ou colectiva autorizada pela autoridade aduaneira, no exercício da sua profissão, a produzir, transformar, deter, receber e expedir, num entreposto fiscal, produtos sujeitos a impostos especiais de consumo em regime de suspensão do imposto.
+1 - Adquire o estatuto de depositário autorizado a pessoa singular ou coletiva autorizada pela autoridade aduaneira, no exercício da sua atividade, a produzir, transformar, deter, armazenar, receber e expedir, num entreposto fiscal, produtos sujeitos a impostos especiais de consumo em regime de suspensão do imposto.
 
 2 - O depositário autorizado enquanto sujeito passivo de imposto é responsável pelas obrigações de declaração, mesmo relativamente a produtos de que não seja proprietário.
 
@@ -14,6 +14,8 @@ c) Introduzir os produtos no entreposto fiscal e inscrevê-los na contabilidade 
 
 d) Prestar-se aos varejos e outros controlos determinados pela autoridade aduaneira;
 
-e) Comunicar a nomeação ou a substituição de gerentes ou administradores, bem como qualquer alteração dos pressupostos subjacentes à concessão do estatuto;
+e) Comunicar a nomeação ou a substituição dos gerentes ou administradores, bem como qualquer alteração dos sócios ou dos pressupostos subjacentes à concessão do estatuto;
 
 f) Cumprir os demais procedimentos prescritos pela autoridade aduaneira.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-02-13
