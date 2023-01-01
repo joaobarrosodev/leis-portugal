@@ -4,7 +4,7 @@
 
 2 - A comunicação referida no número anterior é efectuada:
 
-a) Nas vinte e quatro horas anteriores ao início da produção de efeitos do contrato de trabalho;
+a) Nos 15 dias anteriores ao início da produção de efeitos do contrato de trabalho;
 
 b) Nas vinte e quatro horas seguintes ao início da actividade sempre que, por razões excepcionais e devidamente fundamentadas, ligadas à celebração de contratos de trabalho de muito curta duração ou à prestação de trabalho por turnos a comunicação não possa ser efectuada no prazo previsto na alínea anterior.
 
@@ -17,6 +17,8 @@ b) Nas vinte e quatro horas seguintes ao início da actividade sempre que, por r
 6 - A presunção referida nos n.os 4 e 5 é elidível por prova de que resulte a data em que teve, efectivamente, início a prestação do trabalho.
 
 7 - A violação do disposto nos n.os 1 a 3 constitui contra-ordenação leve quando seja cumprida nas vinte e quatro horas subsequentes ao termo do prazo e constitui contra-ordenação grave nas demais situações.
+
+> Alterado pelo/a Artigo 269.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 171.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 

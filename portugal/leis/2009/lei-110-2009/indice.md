@@ -74,6 +74,8 @@
 
 [Artigo 23.º-A — Notificações eletrónicas](anexo/artigo-0023-a.md)
 
+[Artigo 23.º-B — Diferimento e suspensão de prazos](anexo/artigo-0023-b.md)
+
 ## Parte II — Regimes contributivos do sistema previdencial
 
 ## Título I — Regime geral dos trabalhadores por conta de outrem
