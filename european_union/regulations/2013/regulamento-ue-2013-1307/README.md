@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-12-29 | REGULAMENTO (UE) 2020/2220 |
 | 2021-01-01 | REGULAMENTO DELEGADO (UE) 2021/1017 |
 | 2022-01-01 | REGULAMENTO DELEGADO (UE) 2022/42 |
+| 2023-01-01 | leis-portugal (ato por identificar) |
