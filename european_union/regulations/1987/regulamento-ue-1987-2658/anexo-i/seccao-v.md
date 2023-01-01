@@ -13,17 +13,31 @@
 | **1006 20 17** | – – – – Com uma relação comprimento/largura igual ou superior a 3 |  |
 |  | – – – – – Arroz aromático |  |
 |  | – – – – – – Arroz Basmati |  |
-| **1006201713** | – – – – – – – Das variedades Basmati 370, Basmati 386 (India), Type-3 (Dehradun India), Taraori Basmati (HBC-19 India), Basmati 217 (India), Ranbir Basmati (India), Kernel (Basmati Pakistan), Pusa Basmati, Super Basmati | — |
+| **1006201713** | – – – – – – – Das variedades Basmati 370, Basmati 386 (India), Type-3 (Dehradun) (India), Taraori Basmati (HBC-19) (India), Basmati 217 (India), Ranbir Basmati (India), Kernel (Basmati) (Pakistan), Pusa Basmati, Super Basmati | — |
 | **1006201718** | – – – – – – – Outro | — |
 | **1006201791** | – – – – – – Outro | — |
 | **1006201799** | – – – – – Outro | — |
+| **1006 20 19** | – – – Outro |  |
+|  | – – – – Arroz aromático |  |
+|  | – – – – – Arroz Basmati |  |
+| **1006201913** | – – – – – – Das variedades Basmati 370, Basmati 386 (India), Type-3 (Dehradun) (India), Taraori Basmati (HBC-19) (India), Basmati 217 (India), Ranbir Basmati (India), Kernel (Basmati) (Pakistan), Pusa Basmati, Super Basmati | — |
+| **1006201918** | – – – – – – Outro | — |
+| **1006201991** | – – – – – Outro | — |
+| **1006201999** | – – – – Outro | — |
 | **1006 20 98** | – – – – Com uma relação comprimento/largura igual ou superior a 3 |  |
 |  | – – – – – Arroz aromático |  |
 |  | – – – – – – Arroz Basmati |  |
-| **1006209813** | – – – – – – – Das variedades Basmati 370, Basmati 386 (India), Type-3 (Dehradun India), Taraori Basmati (HBC-19 India), Basmati 217 (India), Ranbir Basmati (India), Kernel (Basmati Pakistan), Pusa Basmati, Super Basmati | — |
+| **1006209813** | – – – – – – – Das variedades Basmati 370, Basmati 386 (India), Type-3 (Dehradun) (India), Taraori Basmati (HBC-19) (India), Basmati 217 (India), Ranbir Basmati (India), Kernel (Basmati) (Pakistan), Pusa Basmati, Super Basmati | — |
 | **1006209818** | – – – – – – – Outro | — |
 | **1006209891** | – – – – – – Outro | — |
 | **1006209899** | – – – – – Outro | — |
+| **1006 20 99** | – – – Outro |  |
+|  | – – – – Arroz aromático |  |
+|  | – – – – – Arroz Basmati |  |
+| **1006209913** | – – – – – – Das variedades Basmati 370, Basmati 386 (India), Type-3 (Dehradun) (India), Taraori Basmati (HBC-19) (India), Basmati 217 (India), Ranbir Basmati (India), Kernel (Basmati) (Pakistan), Pusa Basmati, Super Basmati | — |
+| **1006209918** | – – – – – – Outro | — |
+| **1006209991** | – – – – – Outro | — |
+| **1006209999** | – – – – Outro | — |
 | **1006 30 27** | – – – – – Com uma relação comprimento/largura igual ou superior a 3 |  |
 |  | – – – – – – Em embalagens imediatas de conteúdo líquido não superior a 5 kg |  |
 |  | – – – – – – – Arroz aromático |  |
@@ -40,6 +54,22 @@
 | **1006302792** | – – – – – – – – Arroz Basmati | — |
 | **1006302794** | – – – – – – – – Outro | — |
 | **1006302796** | – – – – – – – Outro | — |
+| **1006 30 29** | – – – – Outro |  |
+|  | – – – – – Em embalagens imediatas de conteúdo líquido não superior a 5 kg |  |
+|  | – – – – – – Arroz aromático |  |
+| **1006302912** | – – – – – – – Arroz Basmati | — |
+| **1006302914** | – – – – – – – Outro | — |
+| **1006302916** | – – – – – – Outro | — |
+|  | – – – – – Em embalagens imediatas de conteúdo líquido superior a 5 kg, mas não superior a 20 kg |  |
+|  | – – – – – – Arroz aromático |  |
+| **1006302922** | – – – – – – – Arroz Basmati | — |
+| **1006302924** | – – – – – – – Outro | — |
+| **1006302926** | – – – – – – Outro | — |
+|  | – – – – – Outro |  |
+|  | – – – – – – Arroz aromático |  |
+| **1006302992** | – – – – – – – Arroz Basmati | — |
+| **1006302994** | – – – – – – – Outro | — |
+| **1006302996** | – – – – – – Outro | — |
 | **1006 30 48** | – – – – – Com uma relação comprimento/largura igual ou superior a 3 |  |
 |  | – – – – – – Em embalagens imediatas de conteúdo líquido não superior a 5 kg |  |
 |  | – – – – – – – Arroz aromático |  |
@@ -56,6 +86,22 @@
 | **1006304892** | – – – – – – – – Arroz Basmati | — |
 | **1006304894** | – – – – – – – – Outro | — |
 | **1006304896** | – – – – – – – Outro | — |
+| **1006 30 49** | – – – – Outro |  |
+|  | – – – – – Em embalagens imediatas de conteúdo líquido não superior a 5 kg |  |
+|  | – – – – – – Arroz aromático |  |
+| **1006304912** | – – – – – – – Arroz Basmati | — |
+| **1006304914** | – – – – – – – Outro | — |
+| **1006304916** | – – – – – – Outro | — |
+|  | – – – – – Em embalagens imediatas de conteúdo líquido superior a 5 kg, mas não superior a 20 kg |  |
+|  | – – – – – – Arroz aromático |  |
+| **1006304922** | – – – – – – – Arroz Basmati | — |
+| **1006304924** | – – – – – – – Outro | — |
+| **1006304926** | – – – – – – Outro | — |
+|  | – – – – – Outro |  |
+|  | – – – – – – Arroz aromático |  |
+| **1006304992** | – – – – – – – Arroz Basmati | — |
+| **1006304994** | – – – – – – – Outro | — |
+| **1006304996** | – – – – – – Outro | — |
 | **1006 30 67** | – – – – – Com uma relação comprimento/largura igual ou superior a 3 |  |
 |  | – – – – – – Em embalagens imediatas de conteúdo líquido não superior a 5 kg |  |
 |  | – – – – – – – Arroz aromático |  |
@@ -72,6 +118,22 @@
 | **1006306792** | – – – – – – – – Arroz Basmati | — |
 | **1006306794** | – – – – – – – – Outro | — |
 | **1006306796** | – – – – – – – Outro | — |
+| **1006 30 69** | – – – – Outro |  |
+|  | – – – – – Em embalagens imediatas de conteúdo líquido não superior a 5 kg |  |
+|  | – – – – – – Arroz aromático |  |
+| **1006306912** | – – – – – – – Arroz Basmati | — |
+| **1006306914** | – – – – – – – Outro | — |
+| **1006306916** | – – – – – – Outro | — |
+|  | – – – – – Em embalagens imediatas de conteúdo líquido superior a 5 kg, mas não superior a 20 kg |  |
+|  | – – – – – – Arroz aromático |  |
+| **1006306922** | – – – – – – – Arroz Basmati | — |
+| **1006306924** | – – – – – – – Outro | — |
+| **1006306926** | – – – – – – Outro | — |
+|  | – – – – – Outro |  |
+|  | – – – – – – Arroz aromático |  |
+| **1006306992** | – – – – – – – Arroz Basmati | — |
+| **1006306994** | – – – – – – – Outro | — |
+| **1006306996** | – – – – – – Outro | — |
 | **1006 30 98** | – – – – – Com uma relação comprimento/largura igual ou superior a 3 |  |
 |  | – – – – – – Em embalagens imediatas de conteúdo líquido não superior a 5 kg |  |
 |  | – – – – – – – Arroz aromático |  |
@@ -88,6 +150,22 @@
 | **1006309892** | – – – – – – – – Arroz Basmati | — |
 | **1006309894** | – – – – – – – – Outro | — |
 | **1006309896** | – – – – – – – Outro | — |
+| **1006 30 99** | – – – – Outro |  |
+|  | – – – – – Em embalagens imediatas de conteúdo líquido não superior a 5 kg |  |
+|  | – – – – – – Arroz aromático |  |
+| **1006309912** | – – – – – – – Arroz Basmati | — |
+| **1006309914** | – – – – – – – Outro | — |
+| **1006309916** | – – – – – – Outro | — |
+|  | – – – – – Em embalagens imediatas de conteúdo líquido superior a 5 kg, mas não superior a 20 kg |  |
+|  | – – – – – – Arroz aromático |  |
+| **1006309922** | – – – – – – – Arroz Basmati | — |
+| **1006309924** | – – – – – – – Outro | — |
+| **1006309926** | – – – – – – Outro | — |
+|  | – – – – – Outro |  |
+|  | – – – – – – Arroz aromático |  |
+| **1006309992** | – – – – – – – Arroz Basmati | — |
+| **1006309994** | – – – – – – – Outro | — |
+| **1006309996** | – – – – – – Outro | — |
 |  | ***** |  |
 | **1509 20 00** | **– Azeite de oliveira (oliva) virgem extra** |  |
 | **1509200010** | – – Em recipientes de capacidade não superior a 5 l | — |
@@ -109,42 +187,44 @@
 | **2805301080** | – – – – Outros | — |
 |  | – – Outros: |  |
 |  | – – – De pureza, em peso, igual ou superior a 95 %: |  |
-| **2805 30 20** | – – – – Cério, lantânio, praseodímio, neodímio e samário: | — |
-| **2805302010** | – – – – – Cério | — |
-| **2805302020** | – – – – – Lantânio | — |
-| **2805302030** | – – – – – Praseodímio | — |
-| **2805302040** | – – – – – Neodímio | — |
-| **2805302050** | – – – – – Samário | — |
-| **2805 30 30** | – – – – Európio, gadolínio, térbio, disprósio, hólmio, érbio, túlio, itérbio, lutécio e ítrio: | — |
-| **2805303010** | – – – – – Európio | — |
-| **2805303015** | – – – – – Gadolínio | — |
-| **2805303020** | – – – – – Térbio | — |
-| **2805303025** | – – – – – Disprósio | — |
-| **2805303030** | – – – – – Hólmio | — |
-| **2805303035** | – – – – – Érbio | — |
-| **2805303040** | – – – – – Túlio | — |
-| **2805303045** | – – – – – Itérbio | — |
-| **2805303050** | – – – – – Lutécio | — |
-| **2805303055** | – – – – – Ítrio | — |
+| **2805 30 21** | – – – – Cério e lantânio: | — |
+| **2805302110** | – – – – – Cério | — |
+| **2805302120** | – – – – – Lantânio | — |
+| **2805 30 29** | – – – – Praseodímio, neodímio e samário: | — |
+| **2805302930** | – – – – – Praseodímio | — |
+| **2805302940** | – – – – – Neodímio | — |
+| **2805302950** | – – – – – Samário | — |
+| **2805 30 31** | – – – – Gadolínio, térbio e disprósio: | — |
+| **2805303115** | – – – – – Gadolínio | — |
+| **2805303120** | – – – – – Térbio | — |
+| **2805303125** | – – – – – Disprósio | — |
+| **2805 30 39** | – – – – Európio, hólmio, érbio, túlio, itérbio, lutécio e ítrio: | — |
+| **2805303910** | – – – – – Európio | — |
+| **2805303930** | – – – – – Hólmio | — |
+| **2805303935** | – – – – – Érbio | — |
+| **2805303940** | – – – – – Túlio | — |
+| **2805303945** | – – – – – Itérbio | — |
+| **2805303950** | – – – – – Lutécio | — |
+| **2805303955** | – – – – – Ítrio | — |
 |  | ***** |  |
 | **2846** | **Compostos, inorgânicos ou orgânicos, dos metais das terras raras, de ítrio ou de escândio ou das misturas destes metais:** |  |
 | **2846 90** | **– Outros:** |  |
-| **2846 90 10** | – – Compostos de lantânio, praseodímio, neodímio ou samário: |  |
-| **2846901020** | – – – Compostos de lantânio | — |
-| **2846901030** | – – – Compostos de praseodímio | — |
-| **2846901040** | – – – Compostos de neodímio | — |
-| **2846901050** | – – – Compostos de samário | — |
-| **2846 90 20** | – – Compostos de európio, gadolínio, térbio, disprósio, hólmio, érbio, túlio, itérbio, lutécio ou ítrio: |  |
-| **2846902010** | – – – Compostos de európio | — |
-| **2846902015** | – – – Compostos de gadolínio | — |
-| **2846902020** | – – – Compostos de térbio | — |
-| **2846902025** | – – – Compostos de disprósio | — |
-| **2846902030** | – – – Compostos de hólmio | — |
-| **2846902035** | – – – Compostos de érbio | — |
-| **2846902040** | – – – Compostos de túlio | — |
-| **2846902045** | – – – Compostos de itérbio | — |
-| **2846902050** | – – – Compostos de lutécio | — |
-| **2846902055** | – – – Compostos de ítrio | — |
+| **2846 90 50** | – – Compostos de praseodímio, neodímio ou samário: |  |
+| **2846905030** | – – – Compostos de praseodímio | — |
+| **2846905040** | – – – Compostos de neodímio | — |
+| **2846905050** | – – – Compostos de samário | — |
+| **2846 90 60** | – – Compostos de gadolínio, térbio ou disprósio: |  |
+| **2846906015** | – – – Compostos de gadolínio | — |
+| **2846906020** | – – – Compostos de térbio | — |
+| **2846906025** | – – – Compostos de disprósio | — |
+| **2846 90 70** | – – Compostos de európio, hólmio, érbio, túlio, itérbio, lutécio ou ítrio: |  |
+| **2846907010** | – – – Compostos de európio | — |
+| **2846907030** | – – – Compostos de hólmio | — |
+| **2846907035** | – – – Compostos de érbio | — |
+| **2846907040** | – – – Compostos de túlio | — |
+| **2846907045** | – – – Compostos de itérbio | — |
+| **2846907050** | – – – Compostos de lutécio | — |
+| **2846907055** | – – – Compostos de ítrio | — |
 |  | ***** |  |
 | **2903** | **Derivados halogenados dos hidrocarbonetos:** |  |
 |  | **– Derivados fluorados saturados dos hidrocarbonetos acíclicos** |  |
@@ -235,11 +315,11 @@
 | **3827680020** | – – – R455A (que contenha 75,5 % de 2,3,3,3-tetrafluoropropeno (HFC-1234yf), 21,5 % de difluorometano (HFC-32) e 3 % de dióxido de carbono) | t. CO2 |
 | **3827680030** | – – – Que contenham unicamente 1,1,1,3,3-pentafluorobutano (HFC-365mfc) e 1,1,1,2,3,3,3-heptafluoropropano (HFC-227ea) | t. CO2 |
 | **3827680040** | – – – Que contenham unicamente 1,1,1,3,3-pentafluorobutano (HFC-365mfc) e 1,1,1,3,3-pentafluoropropano (HFC-245fa) | t. CO2 |
+| **3827680050** | – – – R450A [que contenha 58 % de 1,3,3,3-tetrafluoropropeno (HFC-1234ze) e 42 % de 1,1,1,2-tetrafluoroetano (HFC-134a)] | t. CO2 |
+| **3827680060** | – – – R513A [que contenha 56 % de 2,3,3,3-tetrafluoropropeno (HFC-1234yf) e 44 % de 1,1,1,2-tetrafluoroetano (HFC-134a)] | t. CO2 |
 | **3827680090** | – – – Outros | t. CO2 |
 | **3827 69 00** | **– – Outros** |  |
 |  | – – – Que contenham hidrofluorocarbonetos insaturados |  |
-| **3827690010** | – – – – R450A [que contenha 58 % de 1,3,3,3-tetrafluoropropeno (HFC-1234ze) e 42 % de 1,1,1,2-tetrafluoroetano (HFC-134a)] | t. CO2 |
-| **3827690011** | – – – – R513A [que contenha 56 % de 2,3,3,3-tetrafluoropropeno (HFC-1234yf) e 44 % de 1,1,1,2-tetrafluoroetano (HFC-134a)] | t. CO2 |
 | **3827690012** | – – – – R514A [que contenha 74,7 % de 1,1,1,4,4,4-hexafluoro-2-buteno (HFC-1336mzz) e 25,3 % de trans-1,2-dicloroetileno] | t. CO2 |
 | **3827690019** | – – – – Outros | t. CO2 |
 | **3827690090** | – – – Outros | t. CO2 |
@@ -282,7 +362,7 @@
 | **8418 61 00** | **– – Bombas de calor, excluindo as máquinas e aparelhos de ar condicionado da posição 8415** |  |
 |  | – – – Outros (exceto os destinados a aeronaves civis) |  |
 | **8418610091** | – – – – Previamente carregado(a)(s) com hidrofluorocarbonetos (HFC) | t. CO2 |
-| **8418 69 00** | – – **Outros** |  |
+| **8418 69 00** | **– – Outros** |  |
 |  | – – – Outros (exceto os destinados a aeronaves civis) |  |
 | **8418690091** | – – – – Previamente carregado(a)(s) com hidrofluorocarbonetos (HFC) | t. CO2 |
 | **8418 99** | **– – Outros** |  |

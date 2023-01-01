@@ -120,7 +120,7 @@
 
 #### SECÇÃO XV
 
-#### METAIS COMUNS E SUAS OBRAS
+#### OUTROS METAIS COMUNS; CERMETS; OBRAS DESSAS MATÉRIAS
 
 [Notas](anexo-i/notas-5.md)
 
@@ -182,54 +182,54 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0001)) JO L 302 de 19.10.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 955/1999 (JO L 119 de 7.5.1999. p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0001)) JO L 302 de 19.10.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 955/1999 (JO L 119 de 7.5.1999. p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0002)) JO L 184 de 17.7.1999, p. 23. Rectificação (JO L 269 de 19.10.1999, p. 45).
+> ([^2^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0002)) JO L 184 de 17.7.1999, p. 23. Rectificação (JO L 269 de 19.10.1999, p. 45).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0003)) Entendem-se por «embalagens» os recipientes exteriores e interiores, acondicionamentos, invólucros e suportes, com exclusão dos utensílios de transporte — contentores, por exemplo —, encerados, aparelhos e material acessório de transporte. Este conceito não cobre os recetáculos visados na Regra Geral 5 a).
+> ([^3^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0003)) Entendem-se por «embalagens» os recipientes exteriores e interiores, acondicionamentos, invólucros e suportes, com exclusão dos utensílios de transporte — contentores, por exemplo —, encerados, aparelhos e material acessório de transporte. Este conceito não cobre os recetáculos visados na Regra Geral 5 a).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0004)) JO L 139 de 11.5.1998, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0004)) JO L 139 de 11.5.1998, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0005)) JO L 269 de 10.10.2013, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0005)) JO L 269 de 10.10.2013, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0006)) JO L 324 de 10.12.2009, p. 23.
+> ([^6^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0006)) JO L 324 de 10.12.2009, p. 23.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0007)) As subposições e os códigos TARIC em questão são os seguintes: 0408 11 20, 0408 19 20, 0408 91 20, 0408 99 20, 0701 10 00, 0712 90 11, 0806 10 10, 1001 91 10, 1005 10 13, 1005 10 15, 1005 10 18, 1006 10 10, 1007 10 10, 1106 20 10, 1201 10 00, 1202 30 00, 1204 00 10, 1205 10 10, 1206 00 10, 1207 21 00, 1207 40 10, 1207 50 10, 1207 91 10, 1207 99 20, 2401 10 35, 2401 10 85, 2401 10 95, 2401 20 35, 2401 20 85, 2401 20 95, 2501 00 51, 3102500010, 3105902010, 3105908010, 3502 11 10, 3502 19 10, 3502 20 10, 3502 90 20, 5911 20 00.
+> ([^7^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0007)) As subposições e os códigos TARIC em questão são os seguintes: 0408 11 20, 0408 19 20, 0408 91 20, 0408 99 20, 0701 10 00, 0712 90 11, 0806 10 10, 1001 91 10, 1005 10 13, 1005 10 15, 1005 10 18, 1006 10 10, 1007 10 10, 1106 20 10, 1201 10 00, 1202 30 00, 1204 00 10, 1205 10 10, 1206 00 10, 1207 21 00, 1207 40 10, 1207 50 10, 1207 91 10, 1207 99 20, 2401 10 35, 2401 10 85, 2401 10 95, 2401 20 35, 2401 20 85, 2401 20 95, 2501 00 51, 3102500010, 3105902010, 3105908010, 3502 11 10, 3502 19 10, 3502 20 10, 3502 90 20, 5911 20 00.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0008)) JO P 125 de 11.7.1966, p. 2309.
+> ([^8^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0008)) JO P 125 de 11.7.1966, p. 2309.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0009)) JO L 193 de 20.7.2002, p. 60.
+> ([^9^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0009)) JO L 193 de 20.7.2002, p. 60.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0010)) JO L 193 de 20.7.2002, p. 74.
+> ([^10^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0010)) JO L 193 de 20.7.2002, p. 74.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0011)) Por capacidade de carga útil em toneladas métricas (ct/l), entende-se a capacidade de carga de uma embarcação expressa em toneladas métricas, com abstração das mercadorias transportadas a título de provisões de bordo (carburantes, ferramentas, víveres, etc.). Da mesma forma, as pessoas transportadas (pessoal e passageiros), bem como as respetivas bagagens, não entram no cálculo da capacidade de carga útil.
+> ([^11^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0011)) Por capacidade de carga útil em toneladas métricas (ct/l), entende-se a capacidade de carga de uma embarcação expressa em toneladas métricas, com abstração das mercadorias transportadas a título de provisões de bordo (carburantes, ferramentas, víveres, etc.). Da mesma forma, as pessoas transportadas (pessoal e passageiros), bem como as respetivas bagagens, não entram no cálculo da capacidade de carga útil.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0012)) Tal como definido no Regulamento (UE) n.º 517/2014 do Parlamento Europeu e do Conselho relativo aos gases fluorados com efeito de estufa (JO L 150 de 20.5.2014, p. 195).
+> ([^12^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0012)) Tal como definido no Regulamento (UE) n.º 517/2014 do Parlamento Europeu e do Conselho relativo aos gases fluorados com efeito de estufa (JO L 150 de 20.5.2014, p. 195).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0029)) *Regulamento de Execução (UE) 2018/150 da Comissão, de 30 de janeiro de 2018, que altera o Regulamento (UE) 2016/1240 no respeitante aos métodos a utilizar para a análise e a avaliação da qualidade do leite e dos produtos lácteos elegíveis para intervenção pública e para a ajuda ao armazenamento privado (JO L 26 de 31.1.2018, p. 14).*
+> ([^13^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0029)) Regulamento de Execução (UE) 2018/150 da Comissão, de 30 de janeiro de 2018, que altera o Regulamento (UE) 2016/1240 no respeitante aos métodos a utilizar para a análise e a avaliação da qualidade do leite e dos produtos lácteos elegíveis para intervenção pública e para a ajuda ao armazenamento privado (JO L 26 de 31.1.2018, p. 14).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0054)) *Regulamento de Execução (UE) n.º 974/2014, de 11 de setembro de 2014, que estabelece o método refratométrico de medida do resíduo seco solúvel nos produtos transformados à base de fruta e produtos hortícolas para efeitos da sua classificação na Nomenclatura Combinada (JO L 274 de 16.9.2014, p. 6).*
+> ([^14^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0054)) Regulamento de Execução (UE) n.º 974/2014, de 11 de setembro de 2014, que estabelece o método refratométrico de medida do resíduo seco solúvel nos produtos transformados à base de fruta e produtos hortícolas para efeitos da sua classificação na Nomenclatura Combinada (JO L 274 de 16.9.2014, p. 6).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0072)) *Regulamento (CEE) n.º 2568/91 da Comissão, de 11 de julho de 1991, relativo às características dos azeites e dos óleos de bagaço de azeitona, bem como aos métodos de análise relacionados (JO L 248 de 5.9.1991, p. 1).*
+> ([^15^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0072)) Regulamento (CEE) n.º 2568/91 da Comissão, de 11 de julho de 1991, relativo às características dos azeites e dos óleos de bagaço de azeitona, bem como aos métodos de análise relacionados (JO L 248 de 5.9.1991, p. 1).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0073)) *Delta-5,23-estigmastadienol + clerosterol + beta-sitosterol + sitostanol + delta-5-avenasterol + delta-5,24-estigmastadienol.*
+> ([^16^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0073)) Delta-5,23-estigmastadienol + clerosterol + beta-sitosterol + sitostanol + delta-5-avenasterol + delta-5,24-estigmastadienol.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0081)) *Regulamento de Execução (UE) n.º 974/2014, de 11 de setembro de 2014, que estabelece o método refratométrico de medida do resíduo seco solúvel nos produtos transformados à base de fruta e produtos hortícolas para efeitos da sua classificação na Nomenclatura Combinada (JO L 274 de 16.9.2014, p. 6).*
+> ([^17^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0081)) Regulamento de Execução (UE) n.º 974/2014, de 11 de setembro de 2014, que estabelece o método refratométrico de medida do resíduo seco solúvel nos produtos transformados à base de fruta e produtos hortícolas para efeitos da sua classificação na Nomenclatura Combinada (JO L 274 de 16.9.2014, p. 6).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0091)) *Regulamento de Execução (UE) n.º 974/2014, de 11 de setembro de 2014, que estabelece o método refratométrico de medida do resíduo seco solúvel nos produtos transformados à base de fruta e produtos hortícolas para efeitos da sua classificação na Nomenclatura Combinada (JO L 274 de 16.9.2014, p. 6).*
+> ([^18^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0091)) Regulamento de Execução (UE) n.º 974/2014, de 11 de setembro de 2014, que estabelece o método refratométrico de medida do resíduo seco solúvel nos produtos transformados à base de fruta e produtos hortícolas para efeitos da sua classificação na Nomenclatura Combinada (JO L 274 de 16.9.2014, p. 6).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0092)) *Regulamento de Execução (UE) n.º 974/2014, de 11 de setembro de 2014, que estabelece o método refratométrico de medida do resíduo seco solúvel nos produtos transformados à base de fruta e produtos hortícolas para efeitos da sua classificação na Nomenclatura Combinada (JO L 274 de 16.9.2014, p. 6).*
+> ([^19^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0092)) Regulamento de Execução (UE) n.º 974/2014, de 11 de setembro de 2014, que estabelece o método refratométrico de medida do resíduo seco solúvel nos produtos transformados à base de fruta e produtos hortícolas para efeitos da sua classificação na Nomenclatura Combinada (JO L 274 de 16.9.2014, p. 6).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0093)) *Regulamento de Execução (UE) n.º 974/2014, de 11 de setembro de 2014, que estabelece o método refratométrico de medida do resíduo seco solúvel nos produtos transformados à base de fruta e produtos hortícolas para efeitos da sua classificação na Nomenclatura Combinada (JO L 274 de 16.9.2014, p. 6).*
+> ([^20^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0093)) Regulamento de Execução (UE) n.º 974/2014, de 11 de setembro de 2014, que estabelece o método refratométrico de medida do resíduo seco solúvel nos produtos transformados à base de fruta e produtos hortícolas para efeitos da sua classificação na Nomenclatura Combinada (JO L 274 de 16.9.2014, p. 6).
 
-> ([^21^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0101)) *Regulamento de Execução (UE) n.º 974/2014, de 11 de setembro de 2014, que estabelece o método refratométrico de medida do resíduo seco solúvel nos produtos transformados à base de fruta e produtos hortícolas para efeitos da sua classificação na Nomenclatura Combinada (JO L 274 de 16.9.2014, p. 6).*
+> ([^21^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0101)) Regulamento de Execução (UE) n.º 974/2014, de 11 de setembro de 2014, que estabelece o método refratométrico de medida do resíduo seco solúvel nos produtos transformados à base de fruta e produtos hortícolas para efeitos da sua classificação na Nomenclatura Combinada (JO L 274 de 16.9.2014, p. 6).
 
-> ([^22^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0106)) *Regulamento (CE) n.º 152/2009 da Comissão, de 27 de janeiro de 2009, que estabelece os métodos de amostragem e análise para o controlo oficial dos alimentos para animais (JO L 54 de 26.2.2009, p. 1).*
+> ([^22^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0106)) Regulamento (CE) n.º 152/2009 da Comissão, de 27 de janeiro de 2009, que estabelece os métodos de amostragem e análise para o controlo oficial dos alimentos para animais (JO L 54 de 26.2.2009, p. 1).
 
-> ([^23^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0123)) Salvo indicação em contrário, entende-se por «métodos» a última versão dos métodos de determinação fixados pelo Comité Europeu de Normalização (CEN), a Organização Internacional de Normalização (ISO) e a American Society for Testing and Materials (ASTM).
+> ([^23^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0123)) Salvo indicação em contrário, entende-se por «métodos» a última versão dos métodos de determinação fixados pelo Comité Europeu de Normalização (CEN), a Organização Internacional de Normalização (ISO) e a American Society for Testing and Materials (ASTM).
 
-> ([^24^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0205)) JO L 271 de 18.8.2020, p. 1.
+> ([^24^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0201)) JO L 271 de 18.8.2020, p. 1.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0207)) *JO L 271 de 18.8.2020, p. 1.*
+> ([^25^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0203)) JO L 271 de 18.8.2020, p. 1.
 
-> ([^26^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#src.E0211)) As regras de aplicação do preço de entrada para a fruta e produtos hortícolas estão estabelecidas no Regulamento de Execução (UE) n.º 543/2011 (JO L 157 de 15.6.2011, p. 1).
+> ([^26^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#src.E0207)) As regras de aplicação do preço de entrada no setor das frutas e produtos hortícolas estão estabelecidas no Regulamento Delegado (UE) 2017/891 da Comissão, de 13 de março de 2017, que complementa o Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho no respeitante aos setores das frutas e produtos hortícolas e das frutas e produtos hortícolas transformados, complementa o Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no respeitante às sanções a aplicar nesses setores, e altera o Regulamento de Execução (UE) n.º 543/2011 da Comissão (JO L 138 de 25.5.2017, p. 4).

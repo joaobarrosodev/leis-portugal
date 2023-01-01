@@ -95,7 +95,7 @@
 | **2845 90 10** | 35523-45-6 | fludalanina |
 |  | 122431-96-3 | zilascorb (^2^H) |
 |  | 474641-19-5 | deutolperisona |
-| **2846 90 20** | 72573-82-1 | ácido gadoterico |
+| **2846 90 60** | 72573-82-1 | ácido gadoterico |
 |  | 80529-93-7 | ácido gadopentetico |
 |  | 113662-23-0 | ácido gadobenico |
 |  | 117827-80-2 | gadopenamida |
@@ -137,7 +137,6 @@
 | **2903 92 00** | 50-29-3 | clofenotano |
 | **2903 99 80** | 53-19-0 | mitotano |
 |  | 479-68-5 | broparestrol |
-|  | 34563-73-0 | cloreto de feniodio |
 |  | 56917-29-4 | fluretofeno |
 | **2904 10 00** | 5560-69-0 | dibunato de etilo |
 |  | 6223-35-4 | gualenato sódico |
@@ -1656,6 +1655,7 @@
 |  | 546-88-3 | ácido acetoidroxamico |
 |  | 555-65-7 | brocresina |
 |  | 671-16-9 | procarbazina |
+|  | 1491-41-4 | naftalofos |
 |  | 2438-72-4 | bufexamac |
 |  | 2675-35-6 | sivifeno |
 |  | 3240-20-8 | carbenzida |
@@ -1713,7 +1713,6 @@
 | **2929 90 00** | 139-05-9 | ciclamato de sódio |
 |  | 154-93-8 | carmustina |
 |  | 299-86-5 | crufomato |
-|  | 1491-41-4 | naftalofos |
 |  | 3733-81-1 | defosfamida |
 |  | 4075-88-1 | oxifentorex |
 |  | 4317-14-0 | amitriptilinóxido |
@@ -1732,6 +1731,7 @@
 |  | 136470-65-0 | banoxantrona |
 |  | 166518-60-1 | avasimibe |
 |  | 168021-79-2 | disufenton sódico |
+| **2930 10 00** | 108-02-1 | captamina |
 | **2930 20 00** | 148-18-5 | ditiocarbo sódico |
 |  | 3735-90-8 | fencarbamida |
 |  | 27877-51-6 | tolindato |
@@ -1765,7 +1765,6 @@
 |  | 97-18-7 | bitional |
 |  | 97-24-5 | fenticlor |
 |  | 104-06-3 | tioacetazona |
-|  | 108-02-1 | captamina |
 |  | 109-57-9 | aliltioureia |
 |  | 121-55-1 | subatiazona |
 |  | 127-60-6 | acediasulfona sódica |
@@ -1944,6 +1943,7 @@
 |  | 5959-10-4 | estibosamina |
 |  | 19028-28-5 | cloreto de toliodio |
 |  | 33204-76-1 | quadrosilano |
+|  | 34563-73-0 | cloreto de feniodio |
 |  | 65606-61-3 | diciferron |
 |  | 68959-20-6 | disicuónio cloreto |
 |  | 75018-71-2 | ácido tauroselcólico |
@@ -4144,7 +4144,6 @@
 |  | 2056-56-6 | cinopentazona |
 |  | 2201-39-0 | roliciclidina |
 |  | 2210-77-7 | pirrocaina |
-|  | 2235-90-7 | etriptamina |
 |  | 2423-66-7 | quindoxina |
 |  | 2440-22-4 | drometrizole |
 |  | 2609-46-3 | amilorida |
@@ -6765,7 +6764,8 @@
 | **2939 44 00** | 14838-15-4 | fenilpropanolamina |
 | **2939 45 00** | 537-46-2 | metanfetamina |
 |  | 33817-09-3 | levometamfetamina |
-| **2939 49 00** | 26652-09-5 | ritodrina |
+| **2939 49 00** | 7681-79-0 | etafedrina |
+|  | 26652-09-5 | ritodrina |
 | **2939 51 00** | 3736-08-1 | fenetilina |
 | **2939 59 00** | 314-35-2 | etamifilina |
 |  | 317-34-0 | aminofilina |
@@ -6901,6 +6901,7 @@
 |  | 1178-28-5 | metoserpato |
 |  | 1242-69-9 | decitropina |
 |  | 1617-90-9 | vincamina |
+|  | 2235-90-7 | etriptamina |
 |  | 2444-46-4 | nonivamida |
 |  | 2589-47-1 | bitartarato de praimalio |
 |  | 3735-85-1 | mefeserpina |
@@ -6917,7 +6918,6 @@
 |  | 7008-24-4 | cloroserpidina |
 |  | 7008-42-6 | acronina |
 |  | 7009-65-6 | prampina |
-|  | 7681-79-0 | etafedrina |
 |  | 10405-02-4 | cloreto de trospio |
 |  | 15130-91-3 | sultropónio |
 |  | 15180-03-7 | cloreto de alcurónio |
@@ -6956,6 +6956,7 @@
 |  | 71031-15-7 | catinona |
 |  | 71486-22-1 | vinorelbina |
 |  | 72238-02-9 | retelliptina |
+|  | 72741-87-8 | tridolgosir |
 |  | 73573-42-9 | rescimetol |
 |  | 76352-13-1 | tropaprida |
 |  | 79467-19-9 | brometo de sintropio |
@@ -6989,7 +6990,6 @@
 |  | 292618-32-7 | gimatecan |
 |  | 850607-58-8 | brometo de darotrópio |
 | **2939 80 00** | 520-52-5 | psilocibina |
-|  | 72741-87-8 | tridolgosir |
 |  | 114899-77-3 | trabectedina |
 | **2940 00 00** | 488-69-7 | fosfrutose |
 |  | 585-86-4 | lactitol |
@@ -7744,7 +7744,7 @@
 |  | 181477-91-8 | ovemotida |
 |  | 295371-00-5 | verpasep caltespen |
 |  | 915019-08-8 | tertomotida |
-| **3002 90 90** | 86596-25-0 | tendamistat |
+| **3002 49 00** | 86596-25-0 | tendamistat |
 |  | 223577-45-5 | aviscumina |
 |  | 372075-36-0 | cintredekin besudotox |
 |  | 473553-86-5 | alferminogeno tadenovec |
@@ -7999,7 +7999,7 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 | **éster butílico** |  |  |
 | **éster *terc*-butílico** | éster t-butílico, éster de butilo terciário |  |
 | **butilo** |  |  |
-| *terc*-butilo | t-butilo, butilo terciário |  |
+| **terc-butilo** | t-butilo, butilo terciário |  |
 | **butirato** | butilato | butanoato |
 | **cálcio** |  |  |
 | **canforato** |  | 1,2,2-trimetil-1,3-ciclopentanodicarboxilato |
@@ -8048,7 +8048,7 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 | **diftitox (DCIRG)** |  | *N*-*L*-metionil-387-*L*-histidina-388-*L*-alanina-1-388-toxina (estirpe C7 de *Corynebacterium diphtheriae*) proteína (388→2′) (DCINQ) |
 | **digolilo (DCIRG)** |  | 2-(2-hidroxietoxi)etilo (DCINQ) |
 | **di-hidroxibenzoato** |  |  |
-| *N*,*N*-dimetil-β-alanina | *N*,*N*-dimetil-beta-alanina |  |
+| **N**,**N-dimetil-β-alanina** | *N*,*N*-dimetil-beta-alanina |  |
 | **dinitrobenzoato** |  |  |
 | **diolamina (DCIRG)** | dietanolamina | 2,2-azanodiildietanol (DCINQ) |
 | **dissulfureto** |  |  |
@@ -8222,7 +8222,7 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 | **tafenatox (DCIRG)** |  | enterotoxina A de *Staphylococcus aureus* (DCINQ) |
 | **tanato** |  |  |
 | **tartarato (DCIRG)** | *L*-tartarato | (2*R*,3*R*)-2,3-di-hidroxibutanodioato (DCINQ), *L*-tartarato |
-| *D*-tartarato |  | (2*S*,3*S*)-2,3-di-hidroxibutanodioato, *D*-tartarato |
+| **D-tartarato** |  | (2*S*,3*S*)-2,3-di-hidroxibutanodioato, *D*-tartarato |
 | **tebutato (DCIRG)** | actetato de *terc*-butilo, acetato de t-butilo, acetato de butilo terciário | 3,3-dimetilbutanoato (DCINQ) |
 | **tenoato (DCIRG)** |  | tiofeno-2-carboxilato (DCINQ) |
 | **teoclato (DCIRG)** | 8-cloroteofilinato | 8-cloro-1,3-dimetil-2,6-dioxo-3,6-di-hidro-1*H*-purin-7-(2*H*)-ida (DCINQ) |
@@ -8256,11 +8256,11 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 | **2909.49** | clorfenesine | carbamato de clorfenesine | 2924.29 | 886-74-8 |
 | **2907.29** | dienestrol | diacetato de dienestrol | 2915.39 | 84-19-5 |
 | **2907.29** | dietilestilbestrol | dibutirato de dietilestilbestrol | 2915.60 | 74664-03-2 |
-|  |  | diprópionato de dietilestilbestrol | 2915.50.00 | 130-80-3 |
+|  | diprópionato de dietilestilbestrol | 2915.50.00 | 130-80-3 |  |
 | **2918.99** | enoxolona | di-hidrogenofosfato de enoxolona | 2919.90 | 18416-35-8 |
 | **2905.51** | etclorvinol | carbomato de etclorvinol | 2924.19 | 74283-25-3 |
 | **2907.29** | hexestrol | dibutirato de hexestrol | 2915.60 | 36557-18-3 |
-|  |  | diprópionato de hexestrol | 2915.50.00 | 59386-02-6 |
+|  | diprópionato de hexestrol | 2915.50.00 | 59386-02-6 |  |
 | **2934.91** | fenemetrazina | teoclato de fenemetrazina | 2939.59 | 13931-75-4 |
 
 | Código NC | CAS RN | Denominação |
@@ -8408,7 +8408,7 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 28868-76-0 | cloromalonato de dimetilo |
 |  | 48059-97-8 | ácido (E)-oct-4-eno-1,8-dioico |
 |  | 71170-82-6 | 3-bromopropano-1,1,1-tricarboxilato de trietilo |
-| **2917 39 95** | 21601-78-5 | hidrogenofenilmalonato de fenilo |
+| **2917 39 85** | 21601-78-5 | hidrogenofenilmalonato de fenilo |
 |  | 27932-00-9 | hidrogenofenilmalonato de indano-5-ilo |
 | **2918 13 00** | 2743-38-6 | ácido dibenzoil-*L*-tartárico |
 | **2918 16 00** | 11116-97-5 | gluconato lactato de cálcio |
@@ -9519,12 +9519,12 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 38585-74-9 | tiazol-5-ilmetanol |
 |  | 64485-82-1 | 2-(2-amino-1,3-tiazole-4-il)-2-hidroxi-iminoacetato de etilo |
 |  | 64485-88-7 | (Z)-2-(2-aminotiazol-4-il)-2-(metoxi-imino)acetato de etilo |
+|  | 64485-90-1 | ácido (Z)-2-metoxi-imino-2-[2-(tritilamino)tiazol-4-il]acético |
 |  | 64486-18-6 | ácido (Z)-2-[2-(cloroacetamido)tiazol-4-il]-2-(metoxi-imino)acético |
 |  | 64987-03-7 | (2-formamido-1,3-tiazole-4-il)glioxilato de etilo |
 |  | 64987-06-0 | ácido (2-formamido-1,3-tiazole-4-il)glioxílico |
 |  | 65872-41-5 | ácido (Z)-2-(2-aminotiazol-4-il)-2-metoxi-iminoacético |
 |  | 65872-43-7 | ácido 2-(2-formamido-1,3-tiazole-4-il)-2-metoxi-iminoacético |
-|  | 66215-71-2 | ácido (Z)-2-metoxi-imino-2-[2-(tritilamino)tiazol-4-il]acético |
 |  | 66339-00-2 | 2-(hidroxi-imino)-2-[2-(tritilamino)tiazol-4-il]acetato de etilo, cloridrato |
 |  | 68672-66-2 | ácido (2Z)-{[(1-terc-butoxi-2-metil-1-oxopropan-2-il)oxi]imino}[2-(tritilamino)-1,3-tiazol-4-il]etanoico |
 |  | 76823-93-3 | 1-{4-[(2-cianoetil)tiometil]tiazol-2-il}guanidina |
@@ -9935,5 +9935,5 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 84449-81-0 | cloridrato de cloreto de 4-[2-(piperidin-1-il)etoxi]benzoíl, solução de 1,2-dicloroetano |
 |  | 127852-28-2 | (1*R*)-1-[3,5-bis(trifluorometil)fenil]etan-1-ol, solução de acetonitrilo |
 |  | 170277-77-7 | metanossulfonato de (3*S*)-3-[2-(mesiloxi)etoxi]-4-(tritiloxi)butilo, solução de dimetilformamida |
-| **3907 29 20** | 1350810-60-4 | poli(oxi-1,2-etanodi-il), α-hidro-ω-metoxi, diéster com 21N6,21’N6-[[(N2,N6-dicarboxi-L-lisil-β-alanil)imino]bis(1-oxo-2, 1-etanodi-il)]bis[N-acetilglicil-L-leucil-L-tirosil-L-alanil-L-cisteinil-L-histidil-L-metionilglicil-L-prolil-L-isoleucil-L-treonil-3-(1-naftalenil)-L-alanil-L-valil-L-cisteinil-L-glutaminil-L-prolil-L-leucil-L-arginil-N-metilglicil-L-lisinamida cíclico (6→15), (6’→15’), bis(dissulfeto) |
+| **3907 29 20** | 1350810-60-4 | poli(oxi-1,2-etanodi-il), α-hidro-ω-metoxi, diéster com 21N6,21’N6-[[(N2,N6-dicarboxi-L-lisil-β-alanil)imino]bis(1-oxo-2, 1-etanodi-il)]bis[N-acetilglicil-L-leucil-L-tirosil-L-alanil-L-cisteinil-L-histidil-L-metionilglicil-L-prolil-L-isoleucil-L-treonil-3-(1-naftalenil)-L-alanil-L-valil-L-cisteinil-L-glutaminil-L-prolil-L-leucil-L-arginil-N-metilglicil-L-lisinamida cíclico (6→15), (6′→15′), bis(dissulfeto) |
 | **3911 90** | 162430-94-6 | 1,6-hexanodiamina, polimero com 1,10-dibromodecano |

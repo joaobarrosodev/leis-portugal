@@ -27,7 +27,7 @@ A desnaturação de mercadorias impróprias para alimentação ou desnaturadas c
 | N.º de ordem | Código NC | Designação das mercadorias | Desnaturante |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | Denominação | Quantidade mínima (em g) a empregar por 100 kg do produto a desnaturar |  |  |
-|  |  |  | Denominação química ou descrição | Denominação usual | CI [(^1^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0251) |  |
+|  |  |  | Denominação química ou descrição | Denominação usual | CI [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0247) |  |
 | (1) | (2) | (3) | (4) | (4) | (4) | (5) |
 | 3 | 2501 00 | Sal (incluindo o sal de mesa e o sal desnaturado) e cloreto de sódio puro, mesmo em solução aquosa ou adicionados de agentes antiaglomerantes ou de agentes que assegurem uma boa fluidez; água do mar | Sal sódico de 4-sulfobenzenoazoresorcinol ou ácido 2,4-di-hidroxiazobenzo-4-sulfónico (cor: amarelo) | Crisoína S | 14270 | 6 |
 |  |  | – Sal (incluindo o sal de mesa e o sal desnaturado) e cloreto de sódio puro, mesmo em solução aquosa ou adicionados de agentes antiaglomerantes ou de agentes que assegurem uma boa fluidez: | Sal dissódico do ácido 1-(4-sulfo-1-fenilazo)-4-aminobenzeno-5-sulfónico (cor: amarelo) | Amarelo sólido | 13015 | 6 |
@@ -116,48 +116,55 @@ Em caso de fracionamento da remessa, deve ser feita uma fotocópia do original d
 |  |  | Federação das Indústrias do Estado de Santa Catarina | Florianópolis |
 |  |  | Federação das Indústrias do Estado do Paraná | Curitiba |
 |  |  | Federação das Indústrias do Estado do Rio Grande do Sul | Porto Alegre |
-|  | China | General Administration of Customs of China (GACC), ou seus organismos regionais | Shangai |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Shandong |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Hubei |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Guangdong |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Liaoning |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Yunnan |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Hainan |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Inner Mongolia |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Anhui |
+|  | China | General Administration of Customs of China (GACC), ou seus organismos regionais | Shanghai |
 |  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Beijing |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Qingdao |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Jinan |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Wuhan |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Guangzhou |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Dalian |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Shenyang |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Kunming |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Haikou |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Huhehaote |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Hefei |
 |  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Chongqing |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Fujian |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Gansu |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Guangxi |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Guizhou |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Hebei |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Henan |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Hunan |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Jiangsu |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Jiangxi |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Jilin |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Zhejiang |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Ningxia |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Qinghai |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Shaanxi |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Shanxi |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Fuzhou |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Lanzhou |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Manzhouli |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Nanning |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Guiyang |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Shijiazhuang |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Zhengzhou |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Changsha |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Nanjing |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Nanchang |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Changchun |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Hangzhou |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Yinchuan |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Xining |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Xi’an |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Taiyuan |
 |  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Ningbo |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Shenzen |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Sichuan |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Shenzhen |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Chengdu |
 |  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Tianjin |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Tibet |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Lasa |
 |  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Xiamen |
 |  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Urumqi |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Zhuhai |
-|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Heilongjiang |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Gongbei |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Shantou |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Huangpu |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Jiangmen |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Zhanjiang |
+|  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Harbin |
 |  | Colômbia | Superintendencia de Industria y Comercio, División de Control de Normas y Calidades ou organismos autorizados dela dependentes | Bogotá |
 |  | Cuba | Empresa Cubana del Tabaco «Cubatabaco» ou organismos autorizados dela dependentes | Havana |
 |  |  | Corporación Habanos S.A | La Habana |
 |  |  | Internacional Cubana de Tabacos S.A. | La Habana |
 |  | Guatemala | Dirección de Comercio Interior y Exterior del Ministerio de Economía ou organismos autorizados dela dependentes | Cidade da Guatemala |
 |  |  | VUPE (Ventanilla Unica para las Exportaciones) | Guatemala City |
-|  | Índia | Tobacco Board ou organismos autorizados dele dependentes | Guntur |
+|  | Índia | Tobacco Board – Min. of Commerce & Industry, Department of Commerce, Government of India | Guntur |
 |  | Indonésia | Ministry of Trade Republic of Indonesia - Lembaga Tembakau Surakarte (Tobacco Institution in Surakarta) | Surakarta |
 |  |  | Ministry of Trade Republic of Indonesia - Regional Laboratory for testing and quality control and tobacco institution | Jember |
 |  |  | Ministry of Trade Republic of Indonesia - Regional Laboratory for testing and quality control and tobacco institution | Surabaya - Jawa Timur |
@@ -167,14 +174,22 @@ Em caso de fracionamento da remessa, deve ser feita uma fotocópia do original d
 |  | Filipinas | Republic of Philippines Department of Agriculture National Tobacco Administration | Cidade de Quezon |
 |  | Coreia do Sul | Korea Tobacco and Ginseng Corporation, ou organismos autorizados dela dependentes | Taejon |
 |  | Sri Lanca | Department of Commerce ou organismos autorizados dele dependentes | Colombo |
-|  | Suíça | Eidgenössische Zollverwaltung EZV — Sektion Tabak- und Bierbesteuer Administration fédérale des douanes AFD — Section Impôts sur le tabac et sur la bière Amministrazione federale delle dogane AFD — Sezione Imposte sul tabacco e sulla bierra Federal Customs Administration FCA — Section Tobacco and beer Tax | Delémont |
-|  | Tailândia | Bureau of Foreign Trade Services | Nonthaburi |
-|  |  | Office Foreign Trade Region 1 (Chiangmai) | Chiangmai |
-|  |  | Office Foreign Trade Region 2 (Hatyai) | Hatyai |
-|  |  | Office Foreign Trade Region 3 (Chonburi) | Chonburi |
-|  |  | Office Foreign Trade Region 4 (Srakaew) | Srakaew |
-|  |  | Office Foreign Trade Region 5 (NongKhai) | NongKhai |
-|  |  | Office Foreign Trade Region 6 (Chiangrai) | Chiangrai |
+|  | Suíça | Bundesamt für Zoll und Grenzsicherheit BAZG - Tabak- und Biersteuer Office fédéral de la douane et de la sécurité des frontières OFDF - Impôts sur le tabac et sur la bière Ufficio federale della dogana e della sicurezza dei confini UDSC - Imposte sul tabacco e sulla birra Federal Office for Customs and Border Security FOCBS - Tobacco and Beer Tax | Delémont |
+|  | Tailândia | Bureau of Foreign Trade Services | Nonthaburi, Chatuchak, Samutprakan |
+|  |  | Office of Commercial Affairs - Chiang Mai Province | Chiang Mai |
+|  |  | Office of Commercial Affairs – Chiangrai Province | Chiangrai |
+|  |  | Office of Commercial Affairs – Chonburi Province | Chonburi |
+|  |  | Office of Commercial Affairs – Lamphun Province | Lamphun |
+|  |  | Office of Commercial Affairs – Mukdahan Province | Mukdahan |
+|  |  | Office of Commercial Affairs – Nakhonphanom Province | Nakhonphanom |
+|  |  | Office of Commercial Affairs – Narathiwat Province | Narathiwat |
+|  |  | Office of Commercial Affairs - Nong Khai Province | Nong Khai |
+|  |  | Office of Commercial Affairs - Phuket Province | Phuket |
+|  |  | Office of Commercial Affairs - Sakaeo Province | Sakaeo |
+|  |  | Office of Commercial Affairs - Satun Province | Satun |
+|  |  | Office of Commercial Affairs – Songkhla Province | Songkhla |
+|  |  | Office of Commercial Affairs – Tak Province | Tak |
+|  |  | Office of Commercial Affairs - Yala Province | Yala |
 | 3102 3105 | Chile | Servicio Nacional de Geología y Minería | Santiago |
 | (^1^) As alterações a introduzir à presente lista ao longo do ano serão publicadas no *Jornal Oficial da União Europeia*, série C. |  |  |  |
 

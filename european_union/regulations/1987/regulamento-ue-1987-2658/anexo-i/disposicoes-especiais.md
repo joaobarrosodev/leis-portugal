@@ -14,75 +14,75 @@ b) Tubos, cabos e suas peças de união, que ligam as plataformas de perfuraçã
 
 Código NC Designação das mercadorias
 
-**8901** **Transatlânticos, barcos de excursão, ferryboats, cargueiros, chatas e embarcações semelhantes, para o transporte de pessoas ou de mercadorias** **:**
+8901 **Transatlânticos, barcos de excursão, ferryboats, cargueiros, chatas e embarcações semelhantes, para o transporte de pessoas ou de mercadorias**
 
-**8901 10** **– Transatlânticos, barcos de excursão e embarcações semelhantes principalmente concebidas para o transporte de pessoas; ferryboats** **:**
+8901 10 – **Transatlânticos, barcos de excursão e embarcações semelhantes principalmente concebidas para o transporte de pessoas; ferryboats**
 
-**8901 10 10** – – Para navegação marítima
+8901 10 10 – – Para navegação marítima
 
-**8901 20** **– Navios-tanque** **:**
+8901 20 – **Navios-tanque**
 
-**8901 20 10** – – Para navegação marítima
+8901 20 10 – – Para navegação marítima
 
-**8901 30** **– Barcos frigoríficos, exceto os da subposição 8901 20** **:**
+8901 30 – **Barcos frigoríficos, exceto os da subposição 8901 20**
 
-**8901 30 10** – – Para navegação marítima
+8901 30 10 – – Para navegação marítima
 
-**8901 90** **– Outras embarcações para o transporte de mercadorias ou para o transporte de pessoas e de mercadorias** **:**
+8901 90 – **Outras embarcações para o transporte de mercadorias ou para o transporte de pessoas e de mercadorias**
 
-**8901 90 10** – – Para navegação marítima
+8901 90 10 – – Para navegação marítima
 
-**8902 00** **Barcos de pesca; navios-fábricas e outras embarcações para o tratamento ou conservação de produtos da pesca** **:**
+8902 00 **Barcos de pesca; navios-fábricas e outras embarcações para o tratamento ou conservação de produtos da pesca**
 
-**8902 00 10** – Para navegação marítima
+8902 00 10 – Para navegação marítima
 
-**8903** **Iates e outros barcos e embarcações de recreio ou de desporto; barcos a remos e canoas** **:**
+8903 **Iates e outros barcos e embarcações de recreio ou de desporto; barcos a remos e canoas**
 
-**– Barcos à vela, exceto os insufláveis, mesmo com motor auxiliar** **:**
+– **Barcos à vela, exceto os insufláveis, mesmo com motor auxiliar**
 
-**8903 22** **– – De comprimento superior a 7,5 m, mas não superior a 24 m** **:**
+8903 22 – – **De comprimento superior a 7,5 m, mas não superior a 24 m**
 
-**8903 22 10** – – – Para navegação marítima
+8903 22 10 – – – Para navegação marítima
 
-**8903 23** **– – De comprimento superior a 24 m** **:**
+8903 23 – – **De comprimento superior a 24 m**
 
-**8903 23 10** – – – Para navegação marítima
+8903 23 10 – – – Para navegação marítima
 
-**– Barcos a motor, exceto os insufláveis, não equipados com motor fora de borda** **:**
+– **Barcos a motor, exceto os insufláveis, não equipados com motor fora de borda**
 
-**8903 32** **– – De comprimento superior a 7,5 m, mas não superior a 24 m** **:**
+8903 32 – – **De comprimento superior a 7,5 m, mas não superior a 24 m**
 
-**8903 32 10** – – – Para navegação marítima
+8903 32 10 – – – Para navegação marítima
 
-**8903 33** **– – De comprimento superior a 24 m** **:**
+8903 33 – – **De comprimento superior a 24 m**
 
-**8903 33 10** – – – Para navegação marítima
+8903 33 10 – – – Para navegação marítima
 
-**8904 00** **Rebocadores e barcos concebidos para empurrar outras embarcações** **:**
+8904 00 **Rebocadores e barcos concebidos para empurrar outras embarcações**
 
-**8904 00 10** – Rebocadores
+8904 00 10 – Rebocadores
 
-– Barcos concebidos para empurrar outras embarcações:
+– Barcos concebidos para empurrar outras embarcações
 
-**8904 00 91** – – Para navegação marítima
+8904 00 91 – – Para navegação marítima
 
-**8905** **Barcos-faróis, barcos-bombas, dragas, guindastes flutuantes e outras embarcações em que a navegação é acessória da função principal; docas flutuantes; plataformas de perfuração ou de exploração, flutuantes ou submersíveis** **:**
+8905 **Barcos-faróis, barcos-bombas, dragas, guindastes flutuantes e outras embarcações em que a navegação é acessória da função principal; docas flutuantes; plataformas de perfuração ou de exploração, flutuantes ou submersíveis**
 
-**8905 10** **– Dragas** **:**
+8905 10 – **Dragas**
 
-**8905 10 10** – – Para navegação marítima
+8905 10 10 – – Para navegação marítima
 
-**8905 90** **– Outros** **:**
+8905 90 – **Outros**
 
-**8905 90 10** – – Para navegação marítima
+8905 90 10 – – Para navegação marítima
 
-**8906** **Outras embarcações, incluindo os navios de guerra e os barcos salva-vidas, exceto os barcos a remos** **:**
+8906 **Outras embarcações, incluindo os navios de guerra e os barcos salva-vidas, exceto os barcos a remos**
 
-**8906 10 00** **– Navios de guerra**
+8906 10 00 – ****Navios de guerra****
 
-**8906 90** **– Outras** **:**
+8906 90 – ****Outras****
 
-**8906 90 10** – – Para navegação marítima
+8906 90 10 – – Para navegação marítima
 
 3. O benefício destas suspensões está sujeito às condições previstas nas disposições da União Europeia em vigor na matéria com vista ao controlo aduaneiro do destino desses produtos.
 
@@ -102,7 +102,7 @@ Código NC Designação das mercadorias
 
 5. Os produtos elegíveis para a isenção de direitos aduaneiros estão compreendidos nas seguintes posições ou subposições:
 
-**Subposição** **Designação das mercadorias**
+Subposição Designação das mercadorias
 
 3917 21 90, 3917 22 90, 3917 23 90, 3917 29 00, 3917 31, 3917 33, 3917 39 00, 7413 00, 8307 10, 8307 90 Providos de acessórios
 
@@ -260,11 +260,11 @@ b) Beneficiam da isenção de direitos aduaneiros:
 
 3. As mercadorias a seguir enumeradas são classificadas nas subposições adequadas relativas a produtos destinados a sementeira desde que preencham as condições previstas pelas disposições da União Europeia em vigor na matéria:
 
-— o milho doce, a espelta, o milho híbrido de semente, o arroz e o sorgo destinados a sementeira: Diretiva 66/402/CEE do Conselho ([^8^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0008)),
+— o milho doce, a espelta, o milho híbrido de semente, o arroz e o sorgo destinados a sementeira: Diretiva 66/402/CEE do Conselho ([^8^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0008)),
 
-— a batata destinada a sementeira: Diretiva 2002/56/CE do Conselho, de 13 de junho de 2002 ([^9^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0009)),
+— a batata destinada a sementeira: Diretiva 2002/56/CE do Conselho, de 13 de junho de 2002 ([^9^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0009)),
 
-— as sementes e frutos oleaginosos destinados a sementeira: Diretiva 2002/57/CE do Conselho, de 13 de junho de 2002 ([^10^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0010)).
+— as sementes e frutos oleaginosos destinados a sementeira: Diretiva 2002/57/CE do Conselho, de 13 de junho de 2002 ([^10^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0010)).
 
 4. Será concedido um tratamento pautal favorável às gazes e telas para peneirar, não confecionadas, na condição de que estas mercadorias sejam marcadas de forma indelével de um modo que as identifique como tratando-se de gazes e telas para peneirar ou como destinando-se a uma utilização industrial idêntica.
 
@@ -320,7 +320,7 @@ c/k Número de quilates (1 quilate métrico = 2 × 10^–4^ kg)
 
 ce/el Número de elementos
 
-ct/l Capacidade de carga útil em toneladas métricas ([^11^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0011))
+ct/l Capacidade de carga útil em toneladas métricas ([^11^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0011))
 
 g Grama
 
@@ -370,6 +370,6 @@ p/st Número de unidades
 
 TJ Terajoule (poder calorífico superior)
 
-t. CO2 Tonelada equivalente de CO2 (dióxido de carbon) ([^12^](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0012))
+t. CO2 Tonelada equivalente de CO2 (dióxido de carbon) ([^12^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0012))
 
 — Sem unidade suplementar
