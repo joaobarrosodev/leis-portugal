@@ -58,7 +58,7 @@ As disposições específicas relativas à proteção das provisões de bordo en
 
 8.3.3. As disposições específicas relativas às disposições adicionais de segurança para as provisões de bordo de líquidos, aerossóis e géis e de sacos invioláveis são estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
 
-De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/cd02cb34-22e9-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0022)) e com os respetivos atos de execução,
+De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/cef4d20b-8124-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0022)) e com os respetivos atos de execução,
 
 Declaro que,
 
@@ -98,7 +98,7 @@ Data:
 
 Assinatura:
 
-De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/cd02cb34-22e9-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0023)) e com os respetivos atos de execução,
+De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/cef4d20b-8124-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0023)) e com os respetivos atos de execução,
 
 Declaro que,
 
