@@ -2,11 +2,13 @@
 
 1 - Aos cigarros fabricados nas Regiões Autónomas dos Açores e da Madeira por pequenos produtores cuja produção anual não exceda, individualmente, 500 t e que sejam consumidos na Região Autónoma dos Açores são aplicáveis as seguintes taxas:
 
-a) Elemento específico - 61,55 (euro);
+a) Elemento específico - 35,36 (euro);
 
 b) Elemento ad valorem - 42 %.
 
-2 - Os cigarros ficam sujeitos, no mínimo, a 88 % do montante do imposto que resulta da aplicação do disposto no n.º 5 do artigo 103.º
+2 - Os cigarros ficam sujeitos, no mínimo, a 80 % do montante do imposto que resulte da aplicação do disposto no n.º 5 do artigo 103.º
+
+> Alterado pelo/a Artigo 243.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 294.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
