@@ -1,15 +1,15 @@
 ###### Artigo 14.º — Informações específicas relativas a cada opção de investimento subjacente
 
-1.
+As informações específicas sobre cada opção de investimento subjacente, a que se refere o artigo 10.º, alínea b), devem ser fornecidas num documento de informação específico que complementa o documento de informação fundamental de caráter genérico. Os produtores de PRIIP devem incluir, para cada opção de investimento subjacente, todos os seguintes elementos:
 
-No que respeita às informações específicas a que se referem os artigos 11.º, 12.º e 13.º, os produtores de PRIIP incluem, para cada opção de investimento subjacente, todos os seguintes elementos:
+a) Uma advertência relativa à compreensão, se aplicável;
 
-a) Uma advertência relativa à compreensão, se for caso disso;
+b) Os objetivos de investimento, os meios para os atingir e o mercado-alvo visado, conforme referido no artigo 2.º, n.^os^ 2 e 3;
 
-b) Os objetivos de investimento, os meios para os atingir e o mercado-alvo visado, em conformidade com os n.^os^ 2 e 3 do artigo 2.º;
+c) Um indicador sumário de risco e a respetiva explicação, bem como cenários de desempenho, conforme referido no artigo 3.º;
 
-c) Um indicador sumário de risco e a respetiva explicação, bem como cenários de desempenho, em conformidade com o artigo 3.º;
+d) Uma apresentação dos custos, em conformidade com o artigo 5.º, incluindo uma declaração sobre se esses custos incluem ou não todos os custos do PRIIP no caso de o investidor não profissional investir apenas nessa opção de investimento específica;
 
-d) Uma apresentação dos custos, em conformidade com o artigo 5.º.
+e) Para opções de investimento subjacentes que sejam OICVM na aceção do ponto 1, alínea a), do anexo VIII, FIA na aceção do ponto 1, alínea b), do referido anexo, ou produtos de investimento com base em seguros ligados a fundos de investimento na aceção do ponto 1, alínea c) do referido anexo, informação sobre o desempenho passado, tal como exigido pelo artigo 8.º, n.º 3.
 
-2. Em derrogação ao disposto no n.º 1, os produtores de PRIIP podem utilizar o documento de informação fundamental destinado aos investidores elaborado em conformidade com os artigos 78.º a 81.º da Diretiva 2009/65/CE para fornecerem informações específicas para efeitos do disposto nos artigos 11.º a 13.º do presente regulamento delegado, se pelo menos uma das opções de investimento subjacentes a que se refere o n.º 1 for um fundo OICVM ou não-OICVM a que se refere o artigo 32.º do Regulamento (UE) n.º 1286/2014.
+As informações referidas nas alíneas a) a e) do presente número devem seguir a estrutura das partes relevantes do modelo estabelecido no anexo I.

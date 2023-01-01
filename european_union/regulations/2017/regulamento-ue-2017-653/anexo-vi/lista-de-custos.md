@@ -10,7 +10,7 @@ b) Deduzido de um pagamento recebido por ou devido ao investidor não profission
 
 3. Os custos pontuais incluem, sem se lhes limitarem, os seguintes tipos de custos iniciais à cabeça que devem ser tidos em conta no montante dos custos a divulgar no documento de informação fundamental:
 
-a) Comissão de distribuição, na medida em que a sociedade gestora conheça o montante. Se a sociedade gestora desconhecer o montante efetivo, deve ser indicado o valor máximo conhecido dos possíveis custos de distribuição do PRIIP específico;
+a) Comissão de distribuição, na medida em que a sociedade gestora de OICVM ou o GFIA conheça o montante; se a sociedade gestora de OICVM ou o GFIA desconhecer o montante efetivo, deve ser indicado o valor máximo conhecido dos possíveis custos de distribuição do PRIIP específico;
 
 b) Custos de constituição (parte paga à cabeça);
 
@@ -30,7 +30,7 @@ c) Custos de transação.
 
 a) Todos os pagamentos efetuados às seguintes pessoas, incluindo qualquer das pessoas seguintes, em quem delegaram qualquer função:
 
-i) A sociedade gestora do fundo;
+i) A sociedade gestora de OICVM ou o GFIA;
 
 ii) Os membros da direção do fundo, caso se trate de uma empresa de investimento;
 
@@ -62,19 +62,19 @@ e) Despesas de auditoria;
 
 f) Pagamentos a consultores jurídicos e técnicos;
 
-g) Custos de distribuição ou comercialização, na medidad em que a sociedade gestora conheça o montante. Se a sociedade gestora desconhecer o montante efetivo, deve ser indicado o valor máximo conhecido dos possíveis custos de distribuição do PRIIP específico;
+g) Custos de distribuição ou comercialização, na medida em que a sociedade gestora de OICVM ou o GFIA conheça o montante; se a sociedade gestora de OICVM ou o GFIA desconhecer o montante efetivo, deve ser indicado o valor máximo conhecido dos possíveis custos de distribuição do PRIIP específico;
 
 h) Custos de financiamento relacionados com a contração de empréstimos (fornecidos por partes relacionadas).
 
 i) Custos de garantia do capital fornecidos por um terceiro garante;
 
-j) Pagamentos a terceiros para satisfazer os custos necessariamente incorridos relacionados com a aquisição ou cessão de qualquer ativo da carteira do fundo (incluindo custos de transação tal como referidos nos pontos 7 a 23 do presente anexo);
+j) Pagamentos a terceiros para satisfazer os custos necessariamente incorridos relacionados com a aquisição ou cessão de qualquer ativo da carteira do fundo (incluindo custos de transação tal como referidos nos pontos 7 a 23-C, do presente anexo);
 
-k) O valor dos bens ou serviços recebidos pela sociedade gestora ou qualquer pessoa relacionada em troca da colocação de ordens de negociação;
+k) O valor dos bens ou serviços recebidos pela sociedade gestora de OICVM, pelo GFIA ou por qualquer pessoa relacionada em troca da colocação de ordens de negociação;
 
 l) Se um fundo investir os seus ativos em OICVM ou FIA, o respetivo indicador sumário de custos deve ter em conta os encargos incorridos no OICVM ou FIA. Nesse cálculo devem ser incluídos os seguintes elementos:
 
-i) Se o subjacente for um OICVM ou FIA, deve ser utilizado o valor do respetivo indicador sumário de custos mais recente disponível; pode tratar-se do valor publicado pelo OICVM ou FIA ou pelo seu operador ou sociedade gestora, ou de um valor calculado por um fonte externa fiável, caso seja mais atualizado do que o valor publicado;
+i) Se o subjacente for um OICVM ou FIA, deve ser utilizado o valor do respetivo indicador sumário de custos mais recente disponível, ajustado, se necessário, para mostrar a comissão de distribuição efetivamente incorrida; esse valor deve basear-se no valor publicado pelo OICVM, pelo FIA, pelo seu operador, pela sociedade gestora de OICVM ou pelo GFIA, ou num valor calculado por uma fonte externa fiável, caso seja mais atualizado do que o valor publicado;
 
 ii) O indicador sumário de custos pode ser reduzido na medida em que haja algum acordo em vigor (e que não esteja já refletido na conta de resultados do fundo) por via do qual o fundo de investimento beneficie de um desconto ou devolução de encargos do OICMV ou FIA subjacente;
 
@@ -82,7 +82,7 @@ iii) Se a aquisição ou cessão de unidades de participação não ocorrer ao p
 
 m) Se um fundo investir num PRIIP que não seja um OICVM ou FIA, o respetivo indicador sumário de custo deve ter em conta os encargos incorridos no PRIIP subjacente. Nesse cálculo devem ser incluídos os seguintes elementos:
 
-i) O indicador sumário de custos disponibilizado mais recente do PRIIP subjacente;
+i) O indicador sumário de custos mais recente disponível do PRIIP subjacente deve ser incluído no cálculo e, se necessário, ajustado para mostrar a comissão de subscrição efetivamente incorrida;
 
 ii) O indicador sumário de custos pode ser reduzido, na medida em que haja algum acordo em vigor (e que não esteja já refletido na conta de resultados do fundo) por via do qual o fundo de investimento beneficie de um desconto ou devolução de encargos do PRIIP subjacente;
 
@@ -94,27 +94,29 @@ o) Custos de exploração (ou qualquer remuneração) no âmbito de um acordo de
 
 p) Receitas decorrentes de técnicas eficientes de gestão da carteira, se estas não tiverem sido revertidas na carteira;
 
-q) Custos implícitos incorridos por fundos estruturados, tal como referidos na secção II do presente anexo, e, nomeadamente, nos pontos 36 a 46 do presente anexo;
+q) Custos implícitos incorridos por fundos de investimento estruturados, tal como referidos na secção II do presente anexo, e, nomeadamente, nos pontos 36 a 46 do presente anexo;
 
 r) Dividendos distribuídos pelas ações detidas na carteira dos fundos, caso os dividendos que não revertam para o fundo.
 
 6. Os tipos de custos acessórios que devem ser tidos em conta no montante a divulgar são os seguintes:
 
-a) Uma comissão relacionada com o desempenho a pagar à sociedade gestora ou a um consultor de investimento, incluindo as comissões de desempenho referidas no ponto 24 do presente anexo;
+a) Uma comissão relacionada com o desempenho a pagar à sociedade gestora de OICVM ou ao GFIA ou a um consultor de investimento, incluindo as comissões de desempenho a que se refere o ponto 24 do presente anexo;
 
 b) Juros transitados tal como referido no ponto 25 do presente anexo.
 
-7. Os custos de transação devem ser calculados de forma anualizada, com base numa média dos custos de transação incorridos pelo PRIIP ao longo dos três anos precedentes. Se o PRIIP estiver a operar há menos de três anos, os custos de transação devem ser calculados através da metodologia estabelecida no ponto 21 do presente anexo.
+7. Os custos de transação devem ser calculados de forma anualizada, com base numa média dos custos de transação incorridos pelo PRIIP ao longo dos três anos precedentes, sendo a média calculada a partir de todas as transações. Se o PRIIP estiver a operar há menos de três anos, os custos de transação devem ser calculados através da metodologia estabelecida nos pontos 21, 22 e 23 do presente anexo.
 
-8. Os custos de transação agregados de um PRIIP devem ser calculados como a soma dos custos de transação, calculados em conformidade com os pontos 9 a 23 do presente anexo, na moeda de base do PRIIP, para todas as transações realizadas pelo PRIIP no período especificado. Esse montante deve ser convertido numa percentagem, através da divisão pela média dos ativos líquidos do PRIIP durante o mesmo período.
+8. Os custos de transação agregados de um PRIIP devem ser calculados como sendo a soma dos custos de transação, calculados em conformidade com os pontos 8-A a 23-A do presente anexo, na moeda de base do PRIIP, para todas as transações realizadas pelo PRIIP no período especificado. Esse montante deve ser convertido numa percentagem, através da divisão pela média dos ativos líquidos do PRIIP durante o mesmo período.
+
+8-A. Devem ser divulgados os custos de transação explícitos mínimos, tal como referido no ponto 11, alínea a), do presente anexo.
 
 9. Aquando do cálculo dos custos de transação incorridos pelo PRIIP ao longo dos três anos anteriores, os custos de transação efetivos devem ser calculados através da metodologia descrita nos pontos 12 a 18 do presente anexo para os investimentos nos seguintes instrumentos:
 
-a) Valores mobiliários tal como definidos no artigo 2.º da Diretiva 2007/16/CE da Comissão ([^11^](http://publications.europa.eu/resource/cellar/ad8b6201-4eea-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0011));
+a) Valores mobiliários tal como definidos no artigo 2.º da Diretiva 2007/16/CE da Comissão ([^13^](http://publications.europa.eu/resource/cellar/ca54fe70-97f6-11ed-b508-01aa75ed71a1.0019.02/DOC_3#E0013));
 
 b) Outros instrumentos que oferecem oportunidades frequentes de alienação, resgate ou outra forma de liquidação a preços que são disponibilizados publicamente aos participantes no mercado, e que são ou preços de mercado ou preços disponibilizados, ou validados, por sistemas de avaliação independentes do emitente.
 
-10. As estimativas dos custos de transação através da metodologia descrita mais adiante, nos pontos 19 a 20 do presente anexo, devem ser utilizadas para os investimentos noutros instrumentos ou ativos.
+10. As estimativas dos custos de transação através da metodologia descrita mais adiante, nos pontos 19 e 20 do presente anexo, devem ser utilizadas para os investimentos em outros instrumentos ou ativos. Os custos de transação associados a ativos não financeiros devem ser calculados em conformidade com o ponto 20-A do presente anexo.
 
 11. Se o PRIIP dispuser de um mecanismo de fixação de preços que permita compensar o impacto da diluição das transações do próprio PRIIP, o montante dos benefícios que revertem para os detentores correntes do PRIIP decorrentes dos mecanismos anti-diluição podem ser deduzidos aos custos de transação incorridos no âmbito do PRIIP através da seguinte metodologia:
 
@@ -124,7 +126,13 @@ b) O benefício, para o PRIIP, da emissão de unidades de participação (ou de 
 
 i) a diferença entre o preço das unidades de participação emitidas e o preço médio, multiplicado pelo número líquido de unidades emitidas;
 
-ii) a diferença entre o preço das unidades anuladas e o preço médio, multiplicado pelo número líquido de unidades anuladas.
+ii) a diferença entre o preço das unidades anuladas e o preço médio, multiplicado pelo número líquido de unidades anuladas;
+
+c) O benefício antidiluição só deve ser tido em conta na medida em que não considere os custos totais de transação inferiores aos custos de transação explícitos.
+
+11-A. Os custos explícitos incluem custos e encargos incorridos pelo PRIIP, e pagos a partir do investimento financeiro dos investidores não profissionais no PRIIP, a fim de adquirir ou alienar os ativos subjacentes ao PRIIP, tais como, entre outros, comissões pagas a corretores ou outros intermediários, imposto de selo ou impostos de mercado, taxas contratuais e taxas de execução de derivados OTC, quando relevante.
+
+11-B. Os custos explícitos agregados devem ser calculados como sendo a soma dos custos incorridos em todas as transações efetuadas pelo PRIIP durante os três anos anteriores. Esse montante deve ser convertido numa percentagem, através da divisão pela média dos ativos líquidos do PRIIP durante o mesmo período. Os custos explícitos mínimos a divulgar devem ser calculados de forma anualizada com base numa média dos custos explícitos incorridos pelo PRIIP durante os três anos anteriores, sendo a média calculada a partir de todas as transações.
 
 12. Os custos de transação efetivos para cada transação devem ser calculados do do seguinte modo:
 
@@ -134,9 +142,9 @@ b) para cada venda efetuada pelo PRIIP, o preço de execução realizado líquid
 
 13. O preço de execução realizado líquido deve ser definido como o preço ao qual foi executada a transação, incluindo todas as despesas, comissões, impostos e outros pagamentos (por exemplo, quotizações anti-diluição) associados à transação, direta ou indiretamente, caso esses pagamentos sejam efetuados a partir dos ativos do PRIIP.
 
-14. O preço de chegada deve ser definido como o preço médio do mercado do investimento no momento em que a ordem para negociar é transmitida a outra pessoa. Em relação às ordens que são negociadas num dia diferente do dia em que a ordem foi transmitida originalmente a outra pessoa, o preço de chegada deve ser definido como o preço de abertura do investimento no dia da transação ou, se o preço de abertura não se encontrar disponível, o preço de fecho anterior. Se não se encontrar disponível um preço no momento em que a ordem de negociar é transmitida a outra pessoa (pelo facto de a ordem ser iniciada fora do horário de negociação do mercado ou em mercados de balcão, em que não existe transparência no que toca aos preços intradiários, por exemplo), o preço de chegada deve ser definido como o preço de abertura no dia da negociação ou, se o preço de abertura não se encontrar disponível, o preço de fecho anterior. Se uma ordem for executada sem ser transmitida a outra pessoa, o preço de chegada deve ser definido como o preço médio de mercado do investimento no momento em que a negociação foi executada.
+14. O preço de chegada deve ser definido como o preço médio do mercado do investimento no momento em que a ordem para negociar é transmitida a outra pessoa. Em relação às ordens que são negociadas num dia diferente do dia em que a ordem foi transmitida originalmente a outra pessoa, o preço de chegada deve ser definido como o preço de abertura do investimento no dia da transação ou, se o preço de abertura não se encontrar disponível, o preço de fecho anterior. Se não se encontrar disponível um preço no momento em que a ordem de negociar é transmitida a outra pessoa, o preço de chegada deve ser definido como o preço disponível mais recente ou, se não se encontrar disponível um preço recente, um preço independente justificável ou, se não se encontrar disponível um preço independente justificável, o preço de abertura no dia da negociação ou, se o preço de abertura não se encontrar disponível, o preço de fecho anterior. Se uma ordem for executada sem ser transmitida a outra pessoa, o preço de chegada deve ser definido como o preço médio de mercado do investimento no momento em que a negociação foi executada.
 
-15. Se a informação sobre a hora a que a ordem de negociar é transmitida a outra pessoa não se encontrar disponível (ou não estiver disponível com a precisão suficiente), ou se a informação sobre o preço nesse momento não se encontrar disponível, poderá ser utilizado como preço de chegada o preço de abertura do investimento no dia da negociação ou, se o preço de abertura não se encontrar disponível, o preço de fecho anterior. Ao calcular os custos de transação utilizando uma data anterior a 31 de dezembro de 2017, os preços intradiários podem ser considerados como não disponíveis.
+15. Se a informação sobre a hora a que a ordem de negociar é transmitida a outra pessoa não se encontrar disponível (ou não estiver disponível com a precisão suficiente), ou se a informação sobre o preço nesse momento não se encontrar disponível, pode ser utilizado como preço de chegada um preço independente justificável ou, se não se encontrar disponível um preço independente justificável, o preço de abertura do investimento no dia da negociação ou, se o preço de abertura não se encontrar disponível, o preço de fecho anterior.
 
 16. Os custos associados a transações efetuadas por PRIIP e respeitantes a instrumentos financeiros que são abrangidos numa das categorias referidas nos pontos 4 a 10 da Secção C do anexo I da Diretiva 2014/65/UE devem ser calculados do seguinte modo:
 
@@ -148,7 +156,25 @@ c) No que respeita aos instrumentos não lineares, os custos de transação pode
 
 17. No cálculo dos custos associados a divisas, o preço de chegada deve refletir uma estimativa razoável do preço consolidado, não devendo consistir simplesmente no preço disponibilizado por uma única contraparte ou plataforma de negociação cambial, mesmo que exista um acordo no sentido de realizar todas as transações em divisas com uma única contraparte.
 
-18. Ao calcular os custos associados a ordens que inicialmente deram entrada num leilão, o preço de chegada deve ser calculado como o preço médio imediatamente anterior ao leilão.
+18. Ao calcular os custos associados a ordens que inicialmente deram entrada num leilão, o preço de chegada deve ser calculado como sendo o preço médio imediatamente anterior ao leilão. Ao calcular os custos associados a ordens que são executadas a uma hora predeterminada, o preço de chegada deve ser calculado a essa hora predeterminada, mesmo que a ordem tenha sido transmitida para execução antes dessa hora.
+
+18-A. Em derrogação dos pontos 12 a 16 do presente anexo para transações executadas no mercado de balcão, os custos efetivos da transação devem ser calculados da seguinte forma:
+
+a) Quando uma transação é executada após serem obtidos preços de compra e preços de venda de mais de uma contraparte potencial, o preço de chegada deve ser determinado como:
+
+i) o ponto médio entre o melhor preço de compra e o melhor preço de venda, sendo o melhor preço de compra inferior ao melhor preço de venda;
+
+ii) o melhor preço de compra no caso de uma venda ou o melhor preço de venda no caso de uma compra, sendo o melhor preço de compra superior ao melhor preço de venda;
+
+b) Quando uma transação é executada sem que tenham sido obtidos os preços de compra e os preços de venda, o custo da transação deve ser calculado multiplicando o número de unidades transacionadas por metade do valor do diferencial entre o preço de compra e o preço de venda do instrumento, sendo que o valor desse diferencial deve ser calculado da seguinte forma:
+
+i) a partir de um composto de cotações de compra/venda de mercado ao vivo, quando disponível;
+
+ii) se não estiverem disponíveis cotações de compra/venda de mercado ao vivo, devem ser obtidas por referência aos diferenciais provenientes de:
+
+— transações anteriores em ativos com características semelhantes (duração, vencimento, cupão, capacidade de resgate/venda) e liquidez, utilizando transações previamente executadas pelo produtor do PRIIP; ou
+
+— dados verificados por um terceiro independente ou uma avaliação de ativos de um terceiro independente.
 
 19. Ao estimar os custos de transação para ativos diferentes dos ativos a que se refere o ponto 9 do presente anexo, deve ser utilizada a metodologia estabelecida no ponto 12 do presente anexo e o preço de chegada deve ser calculado do seguinte modo:
 
@@ -165,6 +191,8 @@ i) o preço de chegada deve ser calculado como o preço de avaliação independe
 ii) caso não se encontre disponível um preço de avaliação independente anterior do ativo, os custos de transação devem ser estimados com base na diferença entre o preço de transação e uma apreciação do justo valor do ativo antes da compra.
 
 20. A estimativa dos custos de transação não deve ser inferior ao montante dos custos identificáveis efetivos diretamente associados à transação.
+
+20-A. Ao calcular os custos associados a ativos não financeiros, os custos de transação devem ser calculados como sendo o agregado dos custos efetivos diretamente associados a essa transação, incluindo todos os encargos, comissões, impostos e outros pagamentos (tais como taxas antidiluição), sempre que esses ativos sejam criados a partir dos ativos do PRIIP. No que respeita à depreciação dos custos durante um período especificado nas políticas contabilísticas do PRIIP, os custos efetivos devem ser iguais aos montantes dos custos depreciados durante os últimos três anos.
 
 21. Em relação aos PRIIP que operam há menos de 3 anos e que investem predominantemente em ativos, como referido no ponto 9 do presente anexo, os custos de transação podem ser calculados multiplicando uma estimativa da rotação da carteira em cada classe de ativo pelos custos calculados em conformidade com a metodologia referida na alínea c), ou como uma média entre os custos de transação efetivos incorridos durante o período de atividade e uma estimativa normalizada do seguinte modo:
 
@@ -211,6 +239,18 @@ iii) relativamente às categorias de ativos indicadas no quadro mais abaixo, o c
 22. As estimativas da rotação da carteira de um PRIIP que opera há menos de um ano devem ser efetuadas numa base coerente com a política de investimento divulgada nos documentos de oferta. As estimativas da rotação da carteira de um PRIIP que opera há mais de um ano devem ser efetuadas numa base coerente com a rotação efetiva da carteira.
 
 23. Em relação aos PRIIP que operam há menos de três anos e que investem predominantemente em ativos diferentes dos referidos no ponto 9 do presente anexo, o produtor do PRIIP deve estimar os custos de transação com base no método do justo valor utilizando ativos comparáveis.
+
+23-A. Em derrogação do ponto 12 e do ponto 18-A do presente anexo, os custos de transação podem ser calculados utilizando a metodologia estabelecida no ponto 21, alínea b), do presente anexo caso sejam cumpridas uma ou mais das seguintes condições:
+
+a) Um PRIIP efetuou um número muito baixo de transações durante os três anos anteriores;
+
+b) O valor total de todas as transações efetuadas nos três anos anteriores representa uma percentagem muito baixa do valor líquido de ativos do PRIIP;
+
+c) A estimativa dos custos totais de transação não é significativa em comparação com a estimativa dos custos totais.
+
+23-B. Até 31 de dezembro de 2024, os custos de transação podem ser calculados utilizando a metodologia estabelecida no ponto 21 do presente anexo para os PRIIP que assumam a forma de OICVM ou FIA aos quais um Estado-Membro tenha aplicado, até 31 de dezembro de 2021, regras relativas ao formato e ao conteúdo do documento de informação fundamental estabelecidas nos artigos 78.º a 81.° da Diretiva 2009/65/CE.
+
+23-C. Até 31 de dezembro de 2024, se um produto de investimento com base em seguros investir num OICVM ou FIA a que se refere o ponto 23-B do presente anexo, os custos de transação desses investimentos podem ser calculados utilizando a metodologia estabelecida no ponto 21 do presente anexo.
 
 24. No cálculo das despesas relacionadas com o desempenho, devem seguir-se os seguintes passos:
 

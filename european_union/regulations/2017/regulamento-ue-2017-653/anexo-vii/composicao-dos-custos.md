@@ -1,11 +1,18 @@
-#### Composição dos custos
+#### “Composição dos custos
 
-O quadro a seguir indica:
+| **Custos pontuais de entrada ou saída** | (*PRIP)*: Se [sair] após [1 ano/período de detenção recomendado *(se inferior a 1 ano)*] *(Produtos de investimento com base em seguros)*: Impacto dos custos anuais se [sair] após [período de detenção recomendado] |  |
+| --- | --- | --- |
+| **Custos de entrada** | [*Descreva a natureza dos custos, num máximo de 300 carateres. Exemplos:* — ‘[] % do montante que paga ao entrar neste investimento’ — ‘[] % dos primeiros [] prémios que paga’ — ‘Estes custos já estão incluídos no [preço/prémios] que paga’ — ‘Este valor inclui custos de distribuição equivalentes a [[] % do montante investido/[] EUR]. [Este é o valor máximo que lhe será cobrado]. [A pessoa que lhe vender o produto irá informá-lo do custo efetivo]’ — ‘Não cobramos uma comissão de entrada’] | [Até] [] EUR (PRIP) ou [] % (IBIP) |
+| **Custos de saída** | *[Descreva a natureza dos custos, num máximo de 300 carateres. Exemplos:* — ‘[] % do seu investimento antes de lhe ser pago’ — ‘Não cobramos uma comissão de saída para este produto, [mas a pessoa que vender o produto pode fazê-lo]’ *(Quando os custos de saída só se aplicam em circunstâncias específicas)* - ‘Estes custos só se aplicam se *(explicar as circunstâncias ou fornecer um exemplo, num máximo de 200 carateres)*’. *No que respeita a produtos de investimento com base em seguros em que os custos de saída só se aplicam antes da saída no período de detenção recomendado, a coluna à direita deve indicar ‘N/A’ e incluir a seguinte declaração, para além das descrições acima*: ‘Os custos de saída são indicados como ‘N/A’ na coluna seguinte, uma vez que não se aplicam se o produto for mantido até ao período de detenção recomendado’ | [] EUR (PRIP) ou [] % (IBIP) |
+| **Custos recorrentes [cobrados anualmente]** |  |  |
+| **Comissões de gestão e outros custos administrativos ou operacionais** | [*Descreva a base, num máximo de 150 carateres. Exemplo:* ‘[] % do valor do seu investimento anualmente’]. Esta é uma estimativa baseada nos custos efetivos ao longo do último ano. | [] EUR (PRIP) ou [] % (IBIP) |
+| **Custos de transação** | [] % do valor do seu investimento anualmente. Esta é uma estimativa dos custos incorridos quando compramos e vendemos os investimentos subjacentes ao produto. O montante efetivo irá variar dependendo de quanto compramos e vendemos. | [] EUR (PRIP) ou [] % (IBIP) |
+| **Custos acessórios cobrados em condições específicas** |  |  |
+| **Comissões de desempenho [e juros transitados]** | *[Descreva com um máximo de 300 carateres]*. O montante efetivo irá variar de acordo com o desempenho do seu investimento. A estimativa de custos agregados acima inclui a média dos últimos 5 anos] ou [Não existe comissão de desempenho para este produto]. | [] EUR (PRIP) ou [] % (IBIP)” |
+| *(Quando aplicável):* “Aplicam-se custos diferentes de acordo com o montante do investimento [*explicar circunstâncias ou utilizar um exemplo, num máximo de 150 carateres*]” |  |  |
 
-— O impacto anual dos diferentes tipos de custos no retorno do investimento que poderá obter no final do período de detenção recomendado;
+No que respeita aos PRIIP que oferecem uma gama de opções de investimento, os seus produtores devem utilizar os quadros 1 e 2 do presente anexo aplicáveis a todos os PRIIP exceto os referidos no artigo 13.º, alínea b), e no ponto 76-C do anexo VI, para a apresentação dos custos, mostrando para os valores em cada quadro, consoante o caso, a gama de custos.
 
-— O significado das diferentes categorias de custos.
+No que respeita a PRIIP com um período de detenção recomendado inferior a um ano, em vez de “Impacto dos custos anuais”, a legenda do rácio de custos em termos percentuais nos quadros 1 e 2 deve ser “Impacto dos custos” e a nota de rodapé a seguir ao quadro 1 deve indicar o seguinte “Este quadro ilustra o efeito dos custos durante um período de detenção inferior a um ano. Esta percentagem não pode ser diretamente comparada com os valores de impacto dos custos previstos para outros PRIIP”.
 
-Em relação aos PRIIP que oferecem uma gama de opções de investimento, os seus produtores devem utilizar o quadro 1 e o quadro 2 do presente anexo para a apresentação dos custos, mostrando para cada um dos valores em cada quadro, consoante o caso, a gama de custos.
-
----
+No que respeita a PRIIP cujos rácios de custos percentuais sejam calculados utilizando o valor nocional, deve ser acrescentada a seguinte nota de rodapé a seguir ao quadro: “Este quadro ilustra os custos em relação ao valor teórico do PRIIP”.

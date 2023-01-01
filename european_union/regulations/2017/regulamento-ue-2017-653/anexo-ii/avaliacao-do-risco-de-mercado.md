@@ -4,21 +4,21 @@
 
 2. É atribuída ao PRIIP uma classe de MRM, de acordo com a tabela seguinte:
 
-Classe de MRM [**►C3**](http://publications.europa.eu/resource/celex/32017R0653R%2804%29) Volatilidade equivalente ao VaR (VEV)**◄**
+Classe de MRM Volatilidade em equivalente VaR (VEV)
 
 1 < 0,5 %
 
-2 0,5 % - 5,0 %
+2 ≥ 0,5 % e < 5,0 %
 
-3 5,0 % - 12 %
+3 ≥ 5,0 % e < 12 %
 
-4 12 % - 20 %
+4 ≥ 12 % e < 20 %
 
-5 20 % - 30 %
+5 ≥ 20 % e < 30 %
 
-6 30 % - 80 %
+6 ≥ 30 % e < 80 %
 
-7 > 80 %
+7 ≥ 80 %
 
 3. Para efeitos de determinação do risco de mercado, os PRIIP dividem-se em quatro categorias.
 
@@ -26,7 +26,7 @@ Classe de MRM [**►C3**](http://publications.europa.eu/resource/celex/32017R065
 
 a) Os PRIIP em que os investidores poderão perder um valor superior ao montante investido;
 
-b) Os PRIIP que são abrangidos por uma das categorias a que se referem os pontos 4 a 10 da secção C, do anexo I da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/ad8b6201-4eea-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0004));
+b) Os PRIIP que são abrangidos por uma das categorias a que se referem os pontos 4 a 10 da secção C, do anexo I da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/ca54fe70-97f6-11ed-b508-01aa75ed71a1.0019.02/DOC_3#E0005));
 
 c) Os PRIIP ou os investimentos subjacentes dos PRIIP cujo preço é calculado com periodicidade superior a um mês, ou que não têm um índice de referência ou indicador de substituição adequado, ou cujo índice de referência ou indicador de substituição adequado tem um preço que é calculado com periodicidade superior a um mês.
 
@@ -130,7 +130,7 @@ vii) escolhendo os vetores próprios que correspondem aos três valores próprio
 
 viii) formando uma matriz com 3 colunas em que a primeira coluna corresponde ao vetor próprio com o valor próprio mais elevado; A coluna do meio corresponde ao vetor próprio com o segundo valor próprio mais elevado e a última coluna ao vetor próprio com o terceiro valor próprio mais elevado.
 
-ix) projetando os retornos nos 3 principais vetores próprios calculados na etapa anterior, multiplicando a matriz N×M dos retornos obtidos na subalínea iv) pela matriz M×3 dos vetores próprios obtidos na subalínea viii);
+ix) projetando os retornos nos três principais vetores próprios calculados na etapa anterior, multiplicando a matriz NxM dos retornos obtidos na subalínea v) pela matriz Mx3 dos vetores próprios obtidos na subalínea viii);
 
 x) calculando a matriz dos retornos que deve ser utilizada na simulação, multiplicando os resultados obtidos na subalínea ix) pela transposição da matriz de vetores próprios obtida na subalínea viii). Este é o conjunto de valores que devem ser utilizados na simulação.
 

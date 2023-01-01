@@ -10,6 +10,8 @@ a) Se as informações contidas no documento de informação fundamental são co
 
 b) Se ocorreu alguma alteração relativamente ao cálculo do risco de crédito ou do risco de mercado do PRIIP; se essa alteração produz um efeito combinado que exija uma deslocação do PRIIP para uma categoria do indicador sumário de risco diferente da que lhe é atribuída no documento de informação fundamental que é objeto de reexame;
 
-c) Se o retorno médio correspondente ao cenário de desempenho moderado do PRIIP, expresso como um retorno percentual anualizado, variou em mais de cinco pontos percentuais.
+c) Se o retorno médio correspondente ao cenário de desempenho moderado do PRIIP, expresso como um retorno percentual anualizado, variou em mais de cinco pontos percentuais;
+
+d) Se os cenários de desempenho se baseiam em índices de referência ou indicadores de substituição apropriados, a coerência dos índices de referência ou indicadores de substituição com os objetivos do PRIIP.
 
 3. Para efeitos do n.º 1, os produtores de PRIIP estabelecem e mantêm procedimentos adequados, ao longo da vida do PRIIP, para que os investidores não profissionais estejam aptos a identificar, sem demora injustificada, as eventuais situações suscetíveis de conduzir a uma alteração que afete ou seja suscetível de afetar o caráter exato, correto ou claro das informações contidas no documento de informação fundamental.

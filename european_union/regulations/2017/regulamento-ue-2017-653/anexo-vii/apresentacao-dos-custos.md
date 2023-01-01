@@ -1,5 +1,7 @@
 ### APRESENTAÇÃO DOS CUSTOS
 
-A redução do rendimento (RIY) mostra o impacto que o total dos custos pagos terá sobre o retorno do investimento que pode obter. O total dos custos inclui os custos pontuais, os custos correntes e os custos acessórios.
+Imediatamente a seguir ao título da secção intitulada “Quais são os custos?”, deve ser incluída a seguinte advertência, a menos que o produtor do PRIIP saiba que não irão ser cobrados custos adicionais pela pessoa que presta consultoria sobre o PRIIP ou o vende:
 
-Os montantes aqui apresentados são os custos acumulados do próprio produto, para três períodos de detenção diferentes. Incluem eventuais penalizações por saída antecipada. Os valores pressupõem que investe [10 000 EUR (OU 1 000 EUR por ano, para os PRIIP com prémios regulares)]. Os valores apresentados são estimativas, podendo alterar-se no futuro.
+“A pessoa que presta consultoria sobre este produto ou que lhe vende o mesmo pode cobrar-lhe outros custos. Nesse caso, esta pessoa fornecer-lhe-á informações sobre os referidos custos e a forma como estes afetam o seu investimento.”
+
+Nos quadros de custos que se seguem, o termo “sair” é utilizado para representar o final do investimento. Caso esse termo possa induzir em erro relativamente a tipos específicos de PRIIP, pode ser utilizado um termo alternativo, tal como “cessar” ou “resgatar”.

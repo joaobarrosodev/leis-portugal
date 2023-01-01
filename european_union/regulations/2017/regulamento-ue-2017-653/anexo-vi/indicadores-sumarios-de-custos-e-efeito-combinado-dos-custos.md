@@ -1,36 +1,54 @@
 #### Indicadores sumários de custos e efeito combinado dos custos
 
-61. O indicador sumário de custos do PRIIP é a redução do rendimento devida aos custos totais calculados em conformidade com os pontos 70 a 72 do presente anexo.
+61. Os custos totais devem corresponder a todos os custos conhecidos pelo produtor do PRIIP, incluindo os custos de saída quando aplicável, para o período de detenção relevante e devem ser calculados da seguinte forma:
 
-62. No cálculo do indicador sumário de custos, os custos a divulgar, como referidos no ponto 72 do presente anexo, devem ser os custos totais. O que equivale a: para os fundos de investimento, a soma dos custos a que se referem os pontos 1 e 2 do presente anexo mais a soma dos custos a que se referem os pontos 4 e 6 do presente anexo; para os PRIP que não são fundos de investimento, excetuando os PRIIP indicados no ponto 17 do anexo IV, a soma dos custos a que se referem os pontos 27 e 28 do presente anexo mais a soma dos custos a que se referem os pontos 31 e 32 do presente anexo; para os PRIIP a que se refere o ponto 17 do anexo IV, a soma dos custos a que se referem os pontos 34 e 35 do presente anexo; e para os produtos de investimento com base em seguros, a soma dos custos a que se referem os pontos 47 e 48 mais a soma dos custos a que se referem os pontos 50 e 51 do presente anexo. O total dos custos deve também incluir as penalizações de saída, se existirem.
+a) Para os fundos de investimento, a soma dos custos a que se referem os pontos 1 e 2 do presente anexo mais a soma dos custos a que se referem os pontos 4 e 6 do presente anexo;
 
-63. Os rácios dos custos de entrada e saída do PRIIP correspondem à redução do rendimento anual devida aos custos de entrada e saída calculados de acordo com os pontos 70 a 72 do presente anexo.
+b) Para os PRIP que não são fundos de investimento, exceto os PRIIP referidos no ponto 30 do anexo IV, a soma dos custos a que se referem os pontos 27 e 28 do presente anexo mais a soma dos custos a que se referem os pontos 31 e 32 do presente anexo;
 
-[**►C3**](http://publications.europa.eu/resource/celex/32017R0653R%2804%29) 64. No cálculo dos rácios de custos de entrada e saída, os custos a divulgar referidos no ponto 72 do presente anexo, devem ser, para os fundos de investimento, os custos de entrada e saída de acordo com os pontos 1 e 2 do presente anexo; para os PRIP que não são fundos de investimento, salvo os PRIIP referidos no ponto 17 do anexo IV, os custos referidos nos pontos 27 e 28 do presente anexo; para os PRIIP referidos no ponto 17 do anexo IV, os custos referidos no ponto 35; e para os produtos de investimento com base em seguros, os custos referidos nos pontos 47 e 48 do presente anexo.**◄** Os custos de saída devem também incluir as penalizações de saída, se existirem.
+c) Para os PRIIP a que se refere o ponto 30 do anexo IV, a soma dos custos a que se referem os pontos 34 e 35 do presente anexo;
 
-65. Os rácios dos custos de transação da carteira, custos de seguro e outros custos recorrentes do PRIIP correspondem à redução do rendimento anual devida aos custos de transação da carteira e outros custos recorrentes calculados de acordo com os pontos 70 a 72 do presente anexo.
+d) Para os produtos de investimento com base em seguros, a soma dos custos a que se referem os pontos 47 e 48 mais a soma dos custos a que se referem os pontos 50 e 51 do presente anexo.
 
-66. No cálculo do rácio dos custos de transação da carteira e do rácio dos custos de seguro aplica-se o seguinte:
+62. O quadro “Custos ao longo do tempo” deve também incluir indicadores sumários de custos agregados do PRIIP calculados como a redução do rendimento devida aos custos totais calculados em conformidade com os pontos 70, 71 e 72 do presente anexo.
 
-a) No cálculo do rácio dos custos de transação da carteira, os custos a divulgar referidos no ponto 72 são os custos de transação da carteira referidos nos pontos 7 a 23 do presente anexo para os fundos de investimento; no ponto 29, alínea c), do presente anexo, para os PRIP que não são fundos de investimento, excetuando os PRIIP referidos no ponto 17 do anexo IV; e no ponto 52, alínea h), do presente anexo, para os produtos de investimento com base em seguros;
+63. Quando for necessário um pressuposto sobre o desempenho do PRIIP para o cálculo dos valores dos custos (para valores em termos monetários ou percentuais), o desempenho do PRIIP utilizado no cálculo deve ser determinado em conformidade com o ponto 71 do presente anexo.
 
-b) No cálculo do rácio dos custos de seguro, os custos a divulgar referidos no ponto 72 do presente anexo são os custos de seguro referidos nos pontos 59 e 60 do presente anexo, para os produtos de investimento com base em seguros.
+64. No cálculo dos indicadores de custos de entrada e saída, os custos a considerar devem ser os identificados como custos de subscrição e resgate em conformidade com a parte 1 do presente anexo. Para os produtos de investimento com base em seguros, os indicadores de custos de entrada e saída do PRIIP devem corresponder à redução do rendimento anual devida aos custos de entrada e saída considerando que o PRIIP é mantido até ao período de detenção recomendado, calculada em conformidade com os pontos 70, 71 e 72 do presente anexo. No que respeita aos PRIP, os indicadores de custos de entrada e saída devem ser os custos em unidades monetárias se o produto for mantido durante um ano (ou durante o período de detenção recomendado, se este for mais curto), calculados assumindo um desempenho líquido de 0 %.
 
-67. O rácio dos outros custos recorrentes corresponde à redução do rendimento anual devida a outros custos recorrentes, calculada como sendo a diferença entre o indicador sumário de custos, de acordo com o ponto 61 do presente anexo, e a soma do rácio dos custos pontuais, de acordo com o ponto 63 do presente anexo, com o rácio dos custos de transação da carteira, de acordo com o ponto 66, alínea a), o rácio dos custos de seguro, nos termos do ponto 66, alínea b), do presente anexo, e os rácios dos custos acessórios, de acordo com o ponto 68 do presente anexo.
+65. Os indicadores de custos recorrentes do PRIIP devem ser calculados da seguinte forma:
 
-68. No cálculo do rácio das comissões de desempenho, os custos a divulgar referidos no ponto 72 são os custos acessórios da carteira de acordo com o ponto 6, alínea a), do presente anexo, para os fundos de investimento. No cálculo do rácio dos juros transitados, os custos a divulgar referidos no ponto 72 do presente anexo são os custos acessórios da carteira referidos no ponto 6, alínea b), do presente anexo, para os fundos de investimento.
+a) Para os produtos de investimento com base em seguros, a redução do rendimento anual devida a esses custos considerando que o PRIIP é mantido até ao final do período de detenção recomendado, calculada em conformidade com os pontos 70, 71 e 72 do presente anexo;
 
-69. Os «custos correntes», as «comissões de desempenho» e os «juros transitados», referidos no anexo VII, são, respetivamente, os «custos recorrentes», o «rácio das comissões de desempenho» e o «rácio dos juros transitados», como referidos no presente anexo e no artigo 5.º.
+b) Para os PRIP, o montante dos custos recorrentes em unidades monetárias se o produto for mantido durante um ano (ou durante o período de detenção recomendado, se este for mais curto), calculados assumindo um desempenho líquido de 0 %.
 
-70. O indicador sumário de custos deve ser calculado como sendo a diferença entre duas percentagens, *i* e *r*, em que *r* é a taxa interna anual de retorno relativamente aos pagamentos brutos feitos pelo investidor não profissional e aos pagamentos de benefícios estimados ao investidor não profissional durante o período de detenção recomendado; e *i* é a taxa interna anual de retorno para o respetivo cenário isento de custos.
+66. Para o cálculo do indicador dos custos de transação, devem ser considerados os seguintes custos:
 
-71. A estimativa dos pagamentos de benefícios futuros de acordo com o ponto 70 do presente anexo deve basear-se nos seguintes pressupostos:
+a) Para os fundos de investimento, os custos de transação referidos nos pontos 7 a 23-C do presente anexo;
 
-a) Salvo em relação aos PRIIP referidos no ponto 17 do anexo IV, a taxa interna anual de retorno, ou seja, o desempenho, do PRIIP, deve ser calculada aplicando a metodologia e os pressupostos subjacentes utilizados na estimativa do cenário moderado, previstos na secção de cenários de desempenho do documento de informação fundamental;
+b) Para os PRIP que não são fundos de investimento, exceto os PRIIP referidos no ponto 30 do anexo IV, os custos referidos no ponto 29, alínea c), do presente anexo;
 
-b) Os pagamentos de benefícios devem ser estimados com base no pressuposto de que todos os custos incluídos nos custos totais, de acordo com o ponto 62 do presente anexo, são deduzidos;
+c) Para os produtos de investimento com base em seguros, os custos referidos no ponto 52, alínea h), do presente anexo.
 
-c) Para os PRIIP referidos no ponto 17 do anexo IV, e para os fundos OICVM e não OICVM para os quais os produtores de PRIIP utilizam o documento de informação fundamental destinado aos investidores, em conformidade com o artigo 14.º, n.º 2, do presente regulamento, o desempenho será 3 %.
+67. Para o cálculo do indicador de outros custos recorrentes (referidos no anexo VII como “comissões de gestão e outros custos administrativos ou operacionais”), os custos a considerar são a diferença entre os custos totais, nos termos do ponto 61 do presente anexo, e a soma do indicador de custos pontuais, nos termos do ponto 64 do presente anexo, mais o indicador de custos de transação, nos termos do ponto 66 do presente anexo, mais os indicadores de custos acessórios, nos termos dos pontos 68 e 69 do presente anexo.
+
+68. O indicador de custos acessórios do PRIIP deve ser calculado da seguinte forma:
+
+a) Para os produtos de investimento com base em seguros, a redução do rendimento anual devida a comissões de desempenho e juros transitados, ou ambos, considerando que o PRIIP é mantido até ao final do período de detenção recomendado, calculada em conformidade com os pontos 70, 71 e 72 do presente anexo;
+
+b) Para os PRIP, esses custos em unidades monetárias se o PRIIP for mantido durante um ano (ou durante o período de detenção recomendado, se este for mais curto), calculados assumindo um desempenho líquido de 0 %.
+
+69. Para o cálculo das comissões de desempenho, devem ser considerados os custos nos termos do ponto 6, alínea a), do presente anexo para os fundos de investimento. Para o cálculo dos juros transitados, devem ser considerados os custos nos termos do ponto 6, alínea b), do presente anexo para os fundos de investimento.
+
+70. A redução do rendimento mencionada nas partes I e II do presente anexo deve ser calculada utilizando montantes coerentes com os especificados nos pontos 90 e 91 do presente anexo. Deve ser calculada como sendo a diferença entre duas percentagens, *i* e *r,* em que *r* é a taxa interna anual de retorno relativamente aos pagamentos brutos feitos pelo investidor não profissional e a estimativa dos pagamentos de benefícios ao investidor não profissional durante o período de detenção relevante, e *i* é a taxa interna anual de retorno para o respetivo cenário isento de custos.
+
+71. A estimativa dos pagamentos de benefícios futuros para o cálculo dos custos de acordo com o ponto 70 do presente anexo deve basear-se nos seguintes pressupostos:
+
+a) Para os PRIIP a que se refere o ponto 30 do anexo IV, e para todos os PRIIP cujos indicadores de custos apresentem uma situação em que o PRIIP é mantido durante um ano ou menos, deve assumir-se um desempenho líquido normalizado de 0 %;
+
+b) Exceto quando se aplica a alínea a), o desempenho do PRIIP deve ser calculado aplicando a metodologia e os pressupostos subjacentes utilizados na estimativa do cenário moderado, previstos na secção de cenários de desempenho do documento de informação fundamental;
+
+c) Os pagamentos de benefícios devem ser estimados com base no pressuposto de que todos os custos incluídos nos custos totais, nos termos do ponto 61 do presente anexo, são deduzidos.
 
 72. Para efeitos do cálculo do cenário isento de custos, referido no ponto 70 do presente anexo, aplica-se o seguinte:
 
@@ -54,29 +72,43 @@ i) Os bónus de custos sejam declarados separadamente de outras partes do bónus
 
 ii) O produtor do PRIIP possa demonstrar, com base em métodos atuariais sólidos, que os futuros bónus de custos esperados são cobertos pelos lucros futuros esperados resultantes de pressupostos prudentes sobre os custos futuros.
 
+76-A A. Os indicadores de custos em termos percentuais devem ser calculados considerando o custo agregado no período dividido pelo montante do investimento, devendo ser acrescentada uma nota de rodapé para explicar esse cálculo e alertar para a falta de comparabilidade com os indicadores de custos anuais em termos percentuais apresentados para outros PRIIP.
+
+76-B. Os indicadores de custo em termos percentuais devem ser calculados considerando o montante nocional do contrato, devendo ser acrescentada uma nota de rodapé para explicar esse cálculo.
+
+76-C. Os valores dos custos devem ser apresentados assumindo dois cenários diferentes:
+
+a) O PRIIP é resgatado na primeira data possível;
+
+b) O PRIIP atinge o vencimento.
+
+Os valores dos custos devem ser calculados assumindo um desempenho coerente com cada cenário.
+
 77. Se um tipo de custo for abrangido por duas ou mais categorias de custos, tal como referidas no presente anexo, esse tipo de custo apenas deve ser tido em conta uma vez no cálculo dos indicadores (rácios) que nele se baseiam.
 
-78. Os rácios devem ser expressos sob a forma de percentagens, até duas décimas.
+78. Os valores dos custos em montantes monetários devem ser arredondados para o euro mais próximo. Os indicadores de custos em termos percentuais devem ser expressos com uma casa decimal.
 
-79. Os rácios devem ser calculados, no mínimo, uma vez por ano.
+79. Os indicadores de custos devem ser calculados, no mínimo, uma vez por ano.
 
-80. Os rácios devem basear-se nos cálculos de custos mais recentes determinados pelo produtor do PRIIP. Sem prejuízo do ponto 77 do presente anexo, os custos são avaliados com «todos os impostos incluídos».
+80. Os valores dos custos devem basear-se nos cálculos de custos mais recentes determinados pelo produtor do PRIIP. Sem prejuízo do ponto 77 do presente anexo, os custos devem ser avaliados com “todos os impostos incluídos”.
 
-a) Deve ser efetuado um cálculo separado para cada classe de unidades de participação, mas se as unidades de duas ou mais classes pertencerem à mesma emissão, poderá ser efetuado um único cálculo para as mesmas;
+No que respeita aos fundos de investimento, aplica-se o seguinte:
 
-b) No caso de um fundo de compartimentos (*umbrella fund*), cada compartimento ou subfundo que o compõe deve ser tratado separadamente para efeitos do presente anexo, mas os eventuais encargos atribuíveis ao fundo, no seu conjunto, devem ser repartidos entre todos os subfundos, de forma equitativa para todos os investidores.
+a) Deve ser efetuado um cálculo separado para cada categoria de unidades de participação, mas se as unidades de duas ou mais categorias tiverem o mesmo grau de prioridade, poderá ser efetuado um único cálculo para as mesmas;
+
+b) No caso de um fundo de compartimentos (*umbrella fund*), cada compartimento ou subfundo que o compõe deve ser tratado separadamente para efeitos do presente anexo, mas os eventuais encargos atribuíveis ao fundo no seu conjunto devem ser repartidos entre todos os subfundos, de forma equitativa para todos os investidores.
 
 81. Para além do primeiro cálculo relativo a um novo PRIIP, e salvo indicação em contrário, os rácios devem ser calculados, no mínimo, uma vez por ano, de modo *ex-post*. Se se considerar inadequado utilizar um valor *ex-post*, devido a uma alteração importante, este pode ser substituído por uma estimativa, enquanto não se encontrarem disponíveis valores *ex-post* fiáveis que traduzam o impacto daquela alteração.
 
-82. Os valores *ex-post* devem basear-se em cálculos recentes dos custos que o produtor do PRIIP considerou, com fundamentos razoáveis, serem adequados para esse efeito. Os valores podem basear-se nos custos estabelecidos na conta de exploração do PRIIP publicada no seu último relatório anual ou semestral, se for suficientemente recente. Se não for suficientemente recentes, deve recorrer-se a um cálculo comparável baseado nos custos cobrados num período de 12 meses mais recente.
+82. Os valores *ex post* devem basear-se em cálculos recentes dos custos que o produtor do PRIIP considerou, com fundamentos razoáveis, serem adequados para esse efeito. Os valores podem basear-se nos custos estabelecidos na conta de exploração do PRIIP publicada no seu último relatório anual ou semestral, se for suficientemente recente. Se não for suficientemente recente, deve recorrer-se a um cálculo comparável baseado nos custos cobrados num período de 12 meses mais recente.
 
 83. As informações sobre rácios que eram aplicáveis durante os anos/períodos anteriores devem ser publicadas no sítio indicado no documento de informação fundamental como constituindo a fonte geral de informação suplementar para os investidores que a exijam.
 
 84. Caso seja necessário ter em conta os custos atribuíveis a um OICVM ou FIA subjacente, aplica-se o seguinte:
 
-a) O indicador de custos de cada OICVM ou FIA subjacente deve ser ponderados de acordo com a percentagem, no valor dos ativos líquidos do PRIIP, que o OICVM ou o FIA representam na data relevante, sendo a data em que são considerados os valores do PRIIP;
+a) O indicador de custos de cada OICVM ou FIA subjacente deve ser ponderado de acordo com a percentagem, no valor dos ativos líquidos do PRIIP, que o OICVM ou o FIA representam na data relevante, sendo esta a data em que são considerados os valores do PRIIP;
 
-b) Todos os valores ponderados devem ser adicionados ao valor dos custos totais do do próprio PRIIP investidor, apresentando assim um total único.
+b) Todos os valores ponderados devem ser adicionados ao valor dos custos totais do próprio PRIIP investidor, apresentando assim um total único.
 
 85. Em lugar dos dados *ex-post*, devem ser utilizadas estimativas no cálculo dos diferentes tipos de custos. Essas estimativas devem ser realizadas através da adoção, como indicadores de substituição, de um PRIIP comparável ou de um grupo de pares.
 
@@ -88,12 +120,14 @@ b) Todos os valores ponderados devem ser adicionados ao valor dos custos totais 
 
 89. O produtor do PRIIP deve assegurar que a exatidão do valor estimado é regularmente analisada. O produtor do PRIIP deve determinar o momento mais adequado para começar a utilizar valores *ex-post* em lugar de estimativas. Mas, de qualquer modo, deve analisar, o mais tardar 12 meses após a data em que o PRIIP foi oferecido à venda pela primeira vez num Estado-Membro, a exatidão da estimativa, através do cálculo de um valor *ex-post*.
 
-90. O(s) quadro(s) referido(s) no artigo 5.º deve(m) conter uma indicação do total dos custos em termos monetários e percentuais, correspondentes uma situação em que o investidor não profissional inviste, respetivamente, 10 000 EUR (para todos os PRIIP, exceto os produtos de investimento com base em seguros com prémios regulares) ou 1 000 EUR anualmente (para os produtos de investimento com base em seguros com prémios regulares) durante diferentes períodos de detenção, incluindo o período de detenção recomendado. Os períodos de detenção a apresentar são os referidos nos pontos 14 a 16 do anexo IV. Caso se considere que um produto não dispõe de um mecanismo de liquidez alternativo promovido pelo produtor do PRIIP ou por um terceiro, ou na ausência de acordos de liquidez, ou no caso dos PRIIP referidos no ponto 17 do anexo IV, os custos indicativos podem ser apresentados apenas para a data de vencimento ou para o final do período de detenção recomendado.
+90. Os quadros referidos no artigo 5.º devem conter uma indicação dos custos conhecidos pelo produtor do PRIIP em termos monetários e percentuais, correspondentes à situação em que o investidor não profissional investe, respetivamente, 10 000 EUR no PRIIP (para todos os PRIIP, exceto os que são produtos de prémios regulares ou de pagamentos regulares) ou 1 000 EUR anualmente (para PRIIP de prémios regulares ou de pagamentos regulares). Os valores dos custos devem ser apresentados para diferentes períodos de detenção, incluindo o período de detenção recomendado, da seguinte forma:
+
+a) Para os PRIIP com um período de detenção recomendado igual ou inferior a um ano, apenas devem ser apresentados os custos em caso de saída no final do período de detenção recomendado;
+
+b) Para os PRIIP com um período de detenção recomendado compreendido entre 1 e 10 anos, os custos devem ser indicados considerando a saída no final do primeiro ano e no final do período de detenção recomendado;
+
+c) Para os PRIIP com um período de detenção recomendado igual ou superior a 10 anos, deve ser indicado um período de detenção adicional, apresentando os valores dos custos em caso de saída a meio do período de detenção recomendado arredondado para o final do ano mais próximo;
+
+d) Caso um PRIIP não permita a saída antes do final do período de detenção recomendado ou não disponha de um mecanismo de liquidez alternativo promovido pelo produtor do PRIIP ou por um terceiro, ou na ausência de acordos de liquidez, ou no caso dos PRIIP referidos no ponto 30 do anexo IV, os custos podem ser apresentados apenas para o final do período de detenção recomendado.
 
 91. Se a moeda do PRIIP não for o euro, deve ser utilizado um montante de magnitude semelhante à estabelecida no ponto 90 do presente anexo e que seja facilmente divisível por 1 000.
-
-92. O total dos custos deve incluir os custos pontuais, os custos recorrentes e os custos acessórios e, se existirem, as penalizações de saída.
-
-93. Importa distinguir as penalizações de saída relativamente aos demais custos de saída que têm de ser pagos de qualquer forma e, por conseguinte, devem ser incluídos nos custos pontuais.
-
-94. A relevância das penalizações de saída depende do período de detenção do investimento e do momento exato em que o produto é liquidado. As penalizações de saída não são relevantes se o investimento se mantiver durante o período de detenção recomendado.

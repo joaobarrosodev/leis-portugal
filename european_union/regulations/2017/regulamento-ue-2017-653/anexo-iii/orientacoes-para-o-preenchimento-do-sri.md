@@ -2,11 +2,13 @@
 
 2. A explicação descritiva apresentada a seguir ao SRI deve indicar sucintamente o objetivo do SRI e os riscos subjacentes.
 
-3. Imediatamente a seguir ao SRI, deve ser indicado o horizonte temporal do período de detenção recomendado. Além disso, deve ser incluída uma advertência, imediatamente abaixo do SRI, nos seguintes casos:
+3. Imediatamente a seguir ao SRI, deve ser indicado o horizonte temporal do período de detenção recomendado. Além disso, deve ser incluída uma advertência, imediatamente abaixo do SRI, conforme estabelecido no modelo acima, nos seguintes casos:
 
 a) Caso se considere que o risco do PRIIP é significativamente superior se o período de detenção for diferente;
 
-b) Caso se considere que o PRIIP comporta um risco de liquidez substancialmente relevante, ou é ilíquido, independentemente desse facto ser de natureza contratual ou não.
+b) Caso se considere que o PRIIP comporta um risco de liquidez substancialmente relevante, independentemente de esse facto ser de natureza contratual ou não;
+
+c) Caso se considere que o PRIIP é ilíquido, independentemente de esse facto ser de natureza contratual ou não.
 
 4. Consoante adequado para cada PRIIP, a explicação descritiva deve incluir:
 
@@ -33,3 +35,5 @@ v) As condições específicas das restrições, caso a proteção contra o risc
 5. Em relação aos PRIIP que oferecem uma variedade de alternativas de investimento, os seus produtores devem utilizar o formato indicado no ponto 1 do presente anexo para a apresentação do SRI, com a indicação de todas as categorias de risco oferecidas, da categoria de risco mais baixa à categoria mais elevada.
 
 6. Em relação aos instrumentos derivados que assumem a forma de futuros, opções de compra e opções de venda negociadas num mercado regulamentado ou num mercado de um país terceiro considerado equivalente a um mercado regulamentado em conformidade com o artigo 28.º do Regulamento (UE) n.º 600/2014, devem ser incluídos os Elementos A, B, e se adequado, o Elemento H.
+
+6-A. No que respeita aos PRIIP da Categoria 1, na aceção do ponto 4, alínea b), do anexo II, a terminologia utilizada nas explicações descritivas que acompanham o SRI deve ser ajustada, quando apropriado, para refletir as características específicas do PRIIP, tais como a ausência de um montante de investimento inicial.
