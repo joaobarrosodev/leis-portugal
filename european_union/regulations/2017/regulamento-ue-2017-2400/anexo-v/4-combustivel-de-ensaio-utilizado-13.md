@@ -1,4 +1,4 @@
-#### 4. Combustível de ensaio utilizado ([^13^](http://publications.europa.eu/resource/cellar/4d5b7210-4434-11ed-92ed-01aa75ed71a1.0022.02/DOC_1#E0035))
+#### 4. Combustível de ensaio utilizado ([^13^](http://publications.europa.eu/resource/cellar/8c5b39ee-80b8-11ed-9887-01aa75ed71a1.0012.02/DOC_1#E0035))
 
 4.1. Tipo de combustível (em conformidade com o ponto 6.1.9 do anexo V do Regulamento (UE) 2017/2400 da Comissão)
 

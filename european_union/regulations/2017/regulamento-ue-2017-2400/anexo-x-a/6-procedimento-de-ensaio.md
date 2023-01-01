@@ -2,135 +2,171 @@
 
 O veículo deve ser retirado da produção em série e ser selecionado de acordo com o ponto 3.
 
-O ficheiro de registos do fabricante relativo ao veículo selecionado deve ser usado como base para validar os dados de entrada. O número de identificação do veículo selecionado deve ser o mesmo que o número de identificação do veículo no ficheiro de informações ao cliente.
+O ficheiro de registos do fabricante e o ficheiro de informações ao cliente para o veículo selecionado devem ser utilizados como base para verificar os dados de entrada. O número de identificação do veículo selecionado deve ser o mesmo que o número de identificação do veículo no ficheiro de registos do fabricante e no ficheiro de informações ao cliente.
 
-Mediante pedido da entidade homologadora que concedeu a licença para operar a ferramenta de simulação, o fabricante do veículo deve fornecer, no prazo de 15 dias úteis, o ficheiro de registos do fabricante, a informação de entrada e os dados de entrada necessários para operar a ferramenta de simulação, bem como o certificado de emissões de CO2 e das propriedades relativas ao consumo de combustível de todos os componentes, unidades técnicas ou sistemas relevantes.
+Mediante pedido da entidade homologadora que concedeu a licença de utilização da ferramenta de simulação, o fabricante do veículo deve fornecer, no prazo de 15 dias úteis, o ficheiro de registos do fabricante, as informações de entrada e os dados de entrada necessários para a utilização da ferramenta de simulação, bem como o certificado das propriedades relativas às emissões de CO2 e ao consumo de combustível de todos os componentes, unidades técnicas ou sistemas relevantes.
 
 Devem ser efetuados os seguintes controlos dos componentes, unidades técnicas e sistemas montados no veículo:
 
-a) Integridade dos dados do instrumento de simulação: a integridade da dispersão criptográfica do ficheiro de registos do fabricante, em conformidade com o artigo 9.º, n.º 3, recalculada durante o procedimento de ensaio de verificação com a ferramenta de dispersão, deve ser verificada por comparação com a dispersão criptográfica no certificado de conformidade;
+(a) Integridade dos dados da ferramenta de simulação: a integridade da dispersão criptográfica do ficheiro de registos do fabricante, em conformidade com o artigo 9.º, n.º 3, recalculada durante o procedimento de ensaio de verificação com a ferramenta de dispersão, deve ser verificada por comparação com a dispersão criptográfica no certificado de conformidade;
 
-b) Dados sobre o veículo: o número de identificação do veículo, a configuração dos eixos, os dispositivos auxiliares selecionados e a tecnologia da tomada de força devem corresponder ao veículo selecionado;
+(b) Dados do veículo: o número de identificação do veículo, a configuração do eixo, os dispositivos auxiliares selecionados e a tecnologia de tomada de força, as velocidades desativadas em conformidade com o anexo III, ponto 6.2, e os requisitos relativos aos dispositivos aerodinâmicos ativos, conforme estabelecidos no anexo VIII, ponto 3.3.1.5, devem corresponder ao veículo selecionado;
 
-c) Dados sobre os componentes, as unidades técnicas independentes ou os sistemas: o número de certificação e o tipo de modelo em que é impresso o certificado das emissões de CO2 e das propriedades relativas ao consumo de combustível devem corresponder ao componente, à unidade técnica ou ao sistema instalado no veículo selecionado;
+(c) As limitações do binário do motor declaradas nos dados de entrada da ferramenta de simulação são sujeitas a uma verificação no VTP se forem declaradas para qualquer uma das velocidades que constem das 50 % mais elevadas (por exemplo, para qualquer uma das velocidades 7 a 12 de uma transmissão de 12 velocidades) e se se aplicar um dos seguintes casos:
 
-d) O valor da dispersão dos dados e informação de entrada da ferramenta de simulação deve corresponder ao valor de dispersão registado no certificado das emissões de CO2 e às propriedades relacionadas com o consumo de combustível para os seguintes componentes, unidades técnicas ou sistemas:
+i) limite de binário declarado a nível do veículo em conformidade com o anexo III, ponto 6.1,
 
-i) motores;
+ii) limite de binário declarado na entrada do componente da transmissão em conformidade com o parâmetro P157 do quadro 2 constante do anexo VI, apêndice 12, e se o valor declarado não exceder 90 % do binário máximo do motor.
 
-ii) transmissões;
+(d) Dados de componentes, unidades técnicas ou sistemas: o número de certificação e o tipo de modelo impresso no certificado das propriedades relativas às emissões de CO2 e ao consumo de combustível devem corresponder ao componente, à unidade técnica ou ao sistema instalado no veículo selecionado;
 
-iii) conversores de binário;
+(e) A dispersão dos dados e informações de entrada na ferramenta de simulação deve corresponder ao valor de dispersão registado no certificado das propriedades relativas às emissões de CO2 e ao consumo de combustível para os seguintes componentes, unidades técnicas ou sistemas:
 
-iv) outros componentes de transferência do binário;
+(i) motores,
 
-v) componentes adicionais da transmissão;
+(ii) transmissões,
 
-vi) eixos;
+(iii) conversores de binário,
 
-vii) resistência aerodinâmica da carroçaria ou do reboque;
+(iv) outros componentes de transferência do binário,
 
-viii) pneus.
+(v) componentes adicionais do sistema de tração,
 
-Se tal for solicitado pela entidade homologadora que concedeu a licença para operar a ferramenta de simulação, deve ser incluída uma verificação da massa efetiva do veículo corrigida na verificação dos dados de entrada.
+(vi) eixos,
 
-Para a verificação da massa, a massa em ordem de marcha do veículo deve ser verificada em conformidade com o anexo I, apêndice 2, ponto 2, do Regulamento (CE) n.º 1230/2012.
+(vii) resistência aerodinâmica da carroçaria ou do reboque,
 
-No caso de discrepâncias no número de certificação ou dispersão criptográfica de um ou vários ficheiros relativos aos componentes, unidades técnicas ou sistemas enumerados nas subalíneas i) a vii), alínea d), do ponto 6.1.1.1, deve utilizar-se o ficheiro correto de dados de entrada que respeite os controlos em conformidade com os pontos 6.1.1.1 e 6.1.1.2 em substituição dos dados incorretos para todas as outras ações. Caso esse ficheiro não esteja disponível para os componentes, unidades técnicas ou sistemas indicados nas subalíneas i) a vii), alínea d), do ponto 6.1.1.1, o ensaio de verificação deve ser terminado e o veículo reprovado.
+(viii) pneus.
 
-Após validação dos dados de entrada em conformidade com o ponto 6.1.1, pode ser executada uma fase de rodagem até 15 000 km de leitura no conta-quilómetros, sem que seja necessário utilizar o combustível de referência, se a leitura do veículo selecionado for inferior a 15 000 km. Em caso de anomalia de quaisquer componentes, unidades técnicas ou sistemas enumerados no ponto 6.1.1.1, pode proceder-se à sua substituição por outros componentes, unidades técnicas ou sistemas equivalentes com o mesmo número de certificação. A substituição deve ser registada no relatório de ensaio.
+Se a entidade homologadora que concedeu a licença de utilização da ferramenta de simulação o solicitar, a determinação das massas pelo fabricante deve ser verificada em conformidade com o anexo I, apêndice 2, ponto 2, do Regulamento (UE) n.º 1230/2012. Se essa verificação falhar, determina-se a massa efetiva corrigida, tal como definida no anexo III, ponto 2, subponto 4, do presente regulamento.
 
-Todos os componentes, unidades técnicas ou sistemas relevantes devem ser verificados antes das medições, para excluir condições não usuais, tais como níveis incorretos de enchimento de óleo, filtros de ar condicionado ligados ou avisos de diagnóstico a bordo.
+No caso de discrepâncias no número de certificação ou dispersão criptográfica de um ou vários ficheiros relativos aos componentes, unidades técnicas ou sistemas enumerados no ponto 6.1.1.1, alínea e), subpontos 1 a 8, deve utilizar-se o ficheiro correto de dados de entrada que respeite os controlos em conformidade com os pontos 6.1.1.1 e 6.1.1.2 em substituição dos dados incorretos para todas as outras ações. O mesmo se aplica a quaisquer outras informações incorretas identificadas no ponto 6.1.1.1, alíneas b) e c).
 
-Todos os sistemas de medição devem ser calibrados de acordo com as disposições do fabricante. Na ausência dessas disposições, devem seguir-se as recomendações do fabricante do equipamento para a calibração.
+Se a verificação dos resultados no ficheiro de registos do fabricante e no ficheiro de informações ao cliente falhar ou se não existir um conjunto completo de dados de entrada com certificados corretos das propriedades relativas às emissões de CO2 e ao consumo de combustível para os componentes, unidades técnicas ou sistemas enumerados no ponto 6.1.1.1, alínea e), subpontos 1 a 8, o ensaio de verificação deve terminar, sendo o veículo reprovado no procedimento de ensaio de verificação.
+
+Pode realizar-se uma fase de rodagem até um máximo de 15 000 km de leitura do conta-quilómetros. Em caso de anomalia de quaisquer componentes, unidades técnicas ou sistemas enumerados no ponto 6.1.1.1, pode proceder-se à sua substituição por outros componentes, unidades técnicas ou sistemas equivalentes com o mesmo número de certificação. A substituição deve ser registada no relatório de ensaio.
+
+Todos os componentes, unidades técnicas ou sistemas relevantes devem ser verificados antes das medições, para excluir condições não usuais, tais como níveis incorretos de enchimento de óleo, filtros de ar obstruídos ou avisos do sistema de diagnóstico a bordo.
+
+Todos os sistemas de medição devem ser calibrados de acordo com as disposições do respetivo fabricante. Na ausência dessas disposições, devem seguir-se as recomendações do fabricante do equipamento para a calibração.
 
 Após a fase de rodagem, o veículo deve estar equipado com os sistemas de medição referidos no ponto 5.
 
-Os tratores dos grupos de veículos definidos no quadro 1 do anexo I devem ser ensaiados com qualquer tipo de semirreboque, desde que seja respeita a carga a seguir definida.
+Os tratores dos grupos de veículos definidos nos quadros 1 e 2 do anexo I devem ser ensaiados com qualquer tipo de semirreboque, desde que seja respeitada a carga útil a seguir definida.
 
-Os camiões rígidos dos grupos de veículos definidos no quadro 1 do anexo I devem ser ensaiados com um reboque, se estiver montada uma ligação de reboque. Pode ser aplicado qualquer tipo de carroçaria ou outro dispositivo para transportar a carga a seguir indicada.
+Os camiões rígidos dos grupos de veículos definidos nos quadros 1 e 2 do anexo I devem ser ensaiados com reboque, se estiver montada uma ligação para reboque. Pode ser aplicado qualquer tipo de carroçaria ou outro dispositivo para suportar a carga útil definida no ponto 6.1.4.2. As carroçarias dos camiões rígidos podem divergir das carroçarias-padrão constantes do anexo VIII, apêndice 4, ponto 2.
 
-As carroçarias dos veículos podem diferir das carroçarias normalizadas previstas no quadro 1 do anexo I para a certificação das emissões de CO2 e das propriedades relativas ao consumo de combustível dos componentes, das unidades técnicas ou dos sistemas.
+Os furgões dos grupos de veículos definidos no quadro 2 do anexo I devem ser testados com as carroçarias finais do veículo completo ou completado.
 
-A carga útil do veículo deve corresponder, no mínimo, a um peso total ensaiado de 90 % do peso bruto máximo combinado ou do peso bruto do veículo, para os camiões rígidos sem reboque.
+Para camiões pesados do grupo 4 ou outro superior, a carga útil do veículo deve ser fixada, no mínimo, numa massa que conduza a um peso total de ensaio de 90 % do peso máximo autorizado em conformidade com a Diretiva 96/53/CE (*) para o veículo ou conjunto de veículos específico.
 
-A pressão de enchimento dos pneus deve estar em conformidade com a recomendação do fabricante. Os pneus do semirreboque podem diferir dos pneus normalizados indicados no quadro 2 da parte B do anexo II do Regulamento (CE) n.º 661/2009, para a certificação CO2 dos pneus.
+Para os camiões pesados dos grupos 1s, 1, 2 e 3 e os camiões médios, a carga útil deve situar-se entre 55 % e 75 % do peso máximo autorizado em conformidade com a Diretiva 96/53/CE para o veículo ou conjunto de veículos específico.
 
-Todas as definições que influenciem a procura de energia auxiliar devem ser reguladas num consumo mínimo razoável de energia, se for caso disso. O ar condicionado deve ser desativado e a ventilação da cabina deve ser inferior ao caudal mássico médio. Os consumidores de energia adicionais não necessários ao funcionamento do veículo devem ser desligados. Os dispositivos externos destinados a fornecer energia a bordo, como as baterias externas, só são autorizados para o funcionamento do equipamento de medição suplementar previsto para o procedimento de ensaio de verificação, indicado no quadro 2, mas não devem fornecer energia aos equipamentos de série do veículo.
+A pressão de enchimento dos pneus deve ser regulada de acordo com a recomendação do fabricante, com um desvio máximo inferior a 10 %. Os pneus do semirreboque podem diferir dos pneus normalizados indicados no quadro 2 do anexo II, parte B, do Regulamento (CE) n.º 661/2009, para a certificação CO2 dos pneus.
 
-Pode ser iniciada e deve ser realizada antes do ensaio de verificação uma regeneração dos filtros de partículas. Se tal não for possível, o ensaio não é válido e deve ser repetido.
+Todas as definições com influência no consumo de energia dos dispositivos auxiliares devem ser reguladas, caso aplicável, para um consumo mínimo razoável de energia. O ar condicionado deve ser desativado e a ventilação da cabina deve ser inferior ao caudal mássico médio. Os consumidores de energia adicionais não necessários para a condução do veículo devem ser desligados. Os dispositivos externos para fornecer energia a bordo, tais como baterias externas, só são autorizados para o funcionamento do equipamento de medição adicional para o procedimento de ensaio de verificação indicado no quadro 2, mas não devem fornecer energia ao equipamento do veículo que estará presente aquando da colocação do veículo no mercado.
+
+Caso aplicável, deve ser iniciada uma regeneração dos filtros de partículas antes do ensaio de verificação. Aplica-se o anexo II, ponto 4.6.10, do Regulamento (UE) n.º 582/2011.
 
 A rota selecionada para o ensaio de verificação deve cumprir os requisitos estabelecidos no quadro 3. As rotas podem incluir vias públicas e privadas.
 
-Não é exigido qualquer pré-condicionamento específico do veículo.
+Não é permitido qualquer outro pré-condicionamento para além da condição prévia determinada no ponto 6.1.5.3.
 
 Antes do início da medição do consumo de combustível, o veículo deve ser conduzido para aquecimento conforme indicado no quadro 3. A fase de aquecimento não deve ser considerada na avaliação do ensaio de verificação.
 
-A regulação no zero do equipamento de medição do binário deve ser efetuada de acordo com as instruções do fabricante de equipamentos. Para tal, o binário no eixo motor deve ser igual a zero. Do mesmo modo, o veículo deve ser parado diretamente após a fase de aquecimento e a regulação no zero deve ser efetuada imediatamente após a paragem do veículo para reduzir ao mínimo os efeitos de arrefecimento. Esta regulação deve ser concluída em menos de 20 minutos.
+Antes do início do aquecimento, os analisadores PEMS devem ser verificados e calibrados em conformidade com os procedimentos estabelecidos no anexo II, apêndice 1, do Regulamento (UE) n.º 582/2011.
 
-A medição do consumo de combustível deve começar diretamente após a regulação no zero do equipamento de medição do binário, com o veículo parado e o motor em marcha lenta sem carga. O veículo deve ser conduzido durante a medição de forma a evitar qualquer travagem desnecessária, bombagem de combustível e curvas agressivas. Deve ser utilizada a regulação dos sistemas de controlo eletrónico ativada automaticamente no arranque do veículo, e a engrenagem das velocidades deve ser assegurada pelo sistema automático, se aplicável. Se apenas estiverem disponíveis definições manuais para os sistemas de controlo eletrónico, devem ser selecionadas as definições que dão origem a um maior consumo de combustível por quilómetro. A duração da medição do consumo de combustível deve situar-se dentro das tolerâncias estabelecidas no quadro 3. A medição do consumo de combustível também termina com o veículo parado e o motor em marcha lenta sem carga, imediatamente antes da medição da deriva do equipamento de medição do binário.
+A colocação a zero dos medidores de binário deve ser efetuada do seguinte modo:
 
-Imediatamente após a medição do consumo de combustível, a deriva do equipamento de medição do binário deve ser registada medindo o binário nas mesmas condições do veículo que durante o processo de regulação no zero. Se a medição do consumo de combustível não terminar à velocidade zero do veículo, o veículo deve ser imobilizado para medir a deriva em desaceleração moderada.
+— imobilizar o veículo,
 
-As condições-limite a respeitar para um ensaio de verificação válido são as estabelecidas no quadro 3.
+— levantar as rodas instrumentadas do chão, de modo a que estas possam rodar livremente e não seja aplicado qualquer binário externo ao sensor do binário,
 
-Se o veículo passar o teste de verificação em conformidade com o ponto 7, o ensaio é válido mesmo que não estejam preenchidas as seguintes condições:
+— colocar a zero a leitura do amplificador dos medidores de binário. Esta regulação deve ser concluída em menos de 20 minutos.
 
-— valores mínimos insuficientes para os parâmetros 1, 2, 6 e 9 do quadro 3;
+A medição do consumo de combustível deve começar imediatamente após a colocação a zero do equipamento de medição do binário das rodas com o veículo imobilizado. O veículo deve ser conduzido durante a medição de forma a evitar travagens, acelerações e curvas agressivas desnecessárias. Deve ser utilizada a regulação dos sistemas avançados de assistência à condução que é ativada automaticamente quando se liga o veículo, as mudanças de velocidade devem ser efetuadas pelo sistema automatizado (no caso de transmissões AMT ou APT) e deve ser utilizado o controlo de cruzeiro (se aplicável). A duração da medição do consumo de combustível deve situar-se dentro das tolerâncias estabelecidas no quadro 3. A medição do consumo de combustível também termina com o veículo parado, imediatamente antes da medição da deriva do equipamento de medição do binário.
 
-— valores mínimos excessivos para os parâmetros 3, 4, 5, 7, 8, 10 e 12 do quadro 3.
+O registo dos sinais relevantes para a avaliação das emissões de poluentes deve ter início, o mais tardar, uma vez iniciada a medição do consumo de combustível e deve terminar juntamente com a medição do consumo de combustível.
 
-| N.º | Parâmetro | Mín. | Máx. | Aplicável a |
-| --- | --- | --- | --- | --- |
-| 1 | Aquecimento (minutos) | 60 |  |  |
-| 2 | Velocidade média no aquecimento (km/h) | 70 [(^1^)](http://publications.europa.eu/resource/cellar/4d5b7210-4434-11ed-92ed-01aa75ed71a1.0022.02/DOC_1#E0059) | 100 |  |
-| 3 | Duração da medição do consumo de combustível [minutos] | 80 | 120 |  |
-| 4 | Condução em condições urbanas com base na distância | 2 % | 8 % | Grupos de veículos 4, 5, 9 e 10 |
-| 5 | Condução em condições rurais com base na distância | 7 % | 13 % |  |
-| 6 | Condução em condições de autoestrada com base na distância | 74 % | — | Grupos de veículos 4, 5, 9 e 10 |
-| 7 | Percentagem de tempo com o veículo parado em marcha lenta sem carga |  | 5 % |  |
-| 8 | Temperatura ambiente média | 5 °C | 30 °C |  |
-| 9 | Estrada seca | 100 % |  |  |
-| 10 | Estrada com neve ou gelo |  | 0 % |  |
-| 11 | Altitude da estrada em relação ao nível do mar [m] | 0 | 800 |  |
-| 12 | Período com o veículo parado em marcha lenta sem carga [minutos] |  | 3 |  |
-| (^1^) Ou velocidade máxima do veículo, se inferior a 70 km/h. |  |  |  |  |
+Deve ser introduzida na ferramenta de simulação toda a sequência de ensaio, começando com o último intervalo de tempo de 0,5 s da fase de imobilização após a colocação a zero dos medidores de binário e terminando com o primeiro intervalo de tempo de 0,5 s da fase de imobilização final.
+
+Imediatamente após a medição do consumo de combustível, a deriva do equipamento de medição do binário deve ser registada medindo o binário nas mesmas condições do veículo que durante o processo de colocação a zero. Se a medição do consumo de combustível terminar antes da paragem para a medição da deriva, o veículo deve ser parado para a medição da deriva no espaço de 5 minutos. A deriva de cada medidor de binário deve ser calculada a partir da média de uma sequência mínima de 10 segundos.
+
+Imediatamente a seguir, as medições das emissões devem ser verificadas em conformidade com os procedimentos estabelecidos no anexo II, apêndice 1, ponto 2.7, do Regulamento (UE) n.º 582/2011.
+
+As condições-limite a respeitar para um ensaio de verificação válido são as estabelecidas nos quadros 3 a 3-B.
+
+Se o veículo passar no ensaio de verificação em conformidade com o ponto 7.3, o ensaio deve ser considerado válido mesmo que não estejam preenchidas as seguintes condições:
+
+— Valores mínimos dos parâmetros n.º 1, 2, 6 e 9 não alcançados;
+
+— Valores máximos dos parâmetros n.º 3, 4, 5, 7, 8, 10 e 12 excedidos;
+
+— Valores máximos do parâmetro n.º 7 excedidos, se o tempo total de ensaio com o veículo não imobilizado exceder 80 minutos.
+
+| N.º | Parâmetro | Mín. | Máx. |
+| --- | --- | --- | --- |
+| 1 | Aquecimento [minutos] | 60 |  |
+| 2 | Velocidade média no aquecimento [km/h] | 70 [(^1^)](http://publications.europa.eu/resource/cellar/8c5b39ee-80b8-11ed-9887-01aa75ed71a1.0012.02/DOC_1#E0063) | 100 |
+| 3 | Duração da medição do consumo de combustível [minutos] | 80 | 120 |
+| 8 | Temperatura ambiente média | 5 °C | 30 °C |
+| 9 | Estrada seca | 100 % |  |
+| 10 | Estrada com neve ou gelo |  | 0 % |
+| 11 | Altitude da estrada em relação ao nível do mar [m] |  | 800 |
+| 12 | Duração de *ralenti* contínuo com o veículo parado [minutos] |  | 3 |
+| (^1^) Se a velocidade máxima do veículo for inferior a 80 km/h, a velocidade média no aquecimento deve ser superior à velocidade máxima do veículo menos 10 km/h. |  |  |  |
+
+| N.º | Parâmetro | Mín. | Máx. |
+| --- | --- | --- | --- |
+| 4 | Percentagem da distância para condução urbana | 2 % | 8 % |
+| 5 | Percentagem da distância para condução rural | 7 % | 13 % |
+| 6 | Percentagem da distância para condução em autoestrada | 79 % | — |
+| 7 | Percentagem de tempo com o veículo parado em *ralenti* |  | 5 % |
+
+| N.º | Parâmetro | Mín. | Máx. |
+| --- | --- | --- | --- |
+| 4 | Percentagem da distância para condução urbana | 10 % | 50 % |
+| 5 | Percentagem da distância para condução rural | 15 % | 25 % |
+| 6 | Percentagem da distância para condução em autoestrada | 25 % | — |
+| 7 | Percentagem de tempo com o veículo parado em *ralenti* |  | 10 % |
 
 Em caso de condições de circulação extraordinárias, o ensaio de verificação deve ser repetido.
 
-Os dados registados durante o procedimento do ensaio de verificação devem ser comunicados à entidade homologadora que concedeu a licença para operar a ferramenta de simulação, do seguinte modo:
+Os dados registados durante o procedimento de ensaio de verificação devem ser comunicados à entidade homologadora que concedeu a licença de utilização da ferramenta de simulação, do seguinte modo:
 
-a) Os dados registados devem ser comunicados em sinais constantes de 2 Hz, como indicado no quadro 1. Os dados registados com frequências superiores a 2 Hz serão convertidos para 2 Hz através do cálculo da média dos intervalos de tempo próximos dos nós de 2 Hz. No caso, por exemplo, de uma amostra de 10 Hz, o primeiro nó de 2 Hz é definido pela média do segundo 0,1 a 0,5, e o segundo nó pela média do segundo 0,6 a 1,0. A marca temporal de cada nó deve ser a última marca temporal por nó, ou seja, 0,5, 1,0, 1,5 etc.
+Os dados registados devem ser comunicados em sinais constantes de 2 Hz, como indicado no quadro 4. Os dados registados com frequências superiores a 2 Hz devem ser convertidos para 2 Hz através do cálculo da média dos intervalos de tempo próximos dos nós de 2 Hz. No caso, por exemplo, de uma amostra de 10 Hz, o primeiro nó de 2 Hz é definido pela média do segundo 0,1 a 0,5, e o segundo nó pela média do segundo 0,6 a 1,0. A marca temporal de cada nó deve ser a última marca temporal por nó, ou seja, 0,5, 1,0, 1,5, etc.
 
-b) A potência de roda deve ser calculada a partir da medida do binário da roda e da velocidade de rotação da roda. Todos os valores devem ser primeiro convertidos em sinais de 2 Hz, em conformidade com a alínea a). De seguida, a potência da roda para cada roda motriz deve ser calculada a partir do binário de 2 Hz e dos sinais de velocidade como indicado na seguinte equação:
-
-| i | = | índice para a roda direita e esquerda do eixo motor |
-| --- | --- | --- |
-
-| Pwheel-i (t) | = | potência da roda motora esquerda e direita no nó temporal (t) [kW] |
-| --- | --- | --- |
-
-| nwheel-i (t) | = | velocidade de rotação da roda motora esquerda e direita no nó temporal (t) [rpm] |
-| --- | --- | --- |
-
-| Mdwheel-i (t) | = | binário medido na roda motora esquerda e direita no nó temporal (t) [Nm] |
-| --- | --- | --- |
-
-| Pwheel(t) | = | potência total numa roda motora no nó temporal (t) [kW] |
-| --- | --- | --- |
-
-| wd | = | número de rodas motoras |
-| --- | --- | --- |
-
-| Quantidade | Unit | Dados de entrada do cabeçalho | Observações |
+| Quantidade | Unidade | Dados de entrada do cabeçalho | Observações |
 | --- | --- | --- | --- |
-| nó temporal | [s] | <t> |  |
-| velocidade do veículo | [km/h] | <v> |  |
-| velocidade do motor | [rpm] | <n_eng> |  |
-| velocidade da ventoinha de arrefecimento do motor | [rpm] | <n_fan> |  |
-| roda esquerda do binário | [Nm] | <tq_left> |  |
-| roda direita do binário | [Nm] | <tq_right> |  |
-| velocidade de rotação da roda esquerda | [rpm] | <n_wh_left> |  |
-| velocidade de rotação da roda direita | [rpm] | <n_wh_right> |  |
-| velocidade engrenada | [-] | <gear> | sinal facultativo para MT e AMT |
-| caudal de combustível | [g/h] | <fc> | para o NCV normalizado (ponto 7.2) |
+| Nó temporal | [s] | <t> |  |
+| Velocidade do veículo | [km/h] | <v> |  |
+| Velocidade do motor | [rpm] | <n_eng> |  |
+| Velocidade da ventoinha de arrefecimento do motor | [rpm] | <n_fan> | No caso de ventoinhas de arrefecimento do motor não elétricas |
+| Potência elétrica da ventoinha de arrefecimento do motor | [W] | <Pel_fan> | No caso de ventoinhas de arrefecimento do motor elétricas |
+| Binário da roda esquerda | [Nm] | <tq_wh_left> |  |
+| Binário da roda direita | [Nm] | <tq_wh_right> |  |
+| Velocidade de rotação da roda esquerda | [rpm] | <n_wh_left> |  |
+| Velocidade de rotação da roda direita | [rpm] | <n_wh_right> |  |
+| Velocidade engrenada | [-] | <gear> | Obrigatório para as transmissões APT |
+| Conversor de binário ativo | [-] | <TC_active> | 0 = não ativo (bloqueado); 1 = ativo (desbloqueado); obrigatório para as transmissões AT, não aplicável a outros tipos de transmissão |
+| Caudal de combustível | [g/h] | <fc_*X*> | Caudal mássico do combustível em conformidade com o ponto 5.7 [(^1^)](http://publications.europa.eu/resource/cellar/8c5b39ee-80b8-11ed-9887-01aa75ed71a1.0012.02/DOC_1#E0064) O cabeçalho «X» deve apresentar o tipo de combustível em conformidade com o quadro 2 constante do anexo V, apêndice 7, do presente regulamento, por exemplo, «<fc_Diesel CI>». Para os motores com duplo combustível, deve ser apresentada uma coluna separada para cada combustível. |
+| Binário do motor | [Nm] | <tq_eng> | Binário do motor em conformidade com o ponto 5.10. |
+| Caudal mássico de CH4 | [g/s] | <CH4> | Apenas se for necessário medir este componente em conformidade com o anexo II, apêndice 1, ponto 1, do Regulamento (UE) n.º 582/2011. |
+| Caudal mássico de CO | [g/s] | <CO> |  |
+| Caudal mássico de hidrocarboneto não metânico | [g/s] | <NMHC> | Apenas se for necessário medir este componente em conformidade com o anexo II, apêndice 1, ponto 1, do Regulamento (UE) n.º 582/2011. |
+| Caudal mássico de NO | [g/s] | <NOx> |  |
+| Caudal mássico de THC | [g/s] | <THC> | Apenas se for necessário medir este componente em conformidade com o anexo II, apêndice 1, ponto 1, do Regulamento (UE) n.º 582/2011. |
+| Número de partículas no caudal | [#/s] | <PN> |  |
+| Caudal mássico de CO2 | [g/s] |  |  |
+| (^1^) A correção do caudal de combustível para o NCV normalizado é efetuada automaticamente pela ferramenta de simulação com base na entrada de poder calorífico inferior (NCV, *net calorific value*) do combustível utilizado no ensaio de verificação, em conformidade com o quadro 4-A. |  |  |  |
+
+Além disso, devem ser comunicados os dados indicados no quadro 4-A. Estes dados devem ser introduzidos diretamente na interface gráfica do utilizador da ferramenta de simulação aquando da avaliação do procedimento de ensaio de verificação.
+
+| Quantidade | Unidade | Observações |
+| --- | --- | --- |
+| NCV medido | [kg] | Poder calorífico inferior (NCV) do combustível utilizado no ensaio de verificação determinado em conformidade com o anexo V, ponto 3.2. Este dado deve ser fornecido para todos os tipos de combustível, ou seja, também para motores Diesel [(^1^)](http://publications.europa.eu/resource/cellar/8c5b39ee-80b8-11ed-9887-01aa75ed71a1.0012.02/DOC_1#E0065). No caso de motores com duplo combustível, devem ser fornecidos valores para ambos os combustíveis. |
+| Distância de rodagem | [km] | Em conformidade com o ponto 6.1.2 Com base nesta entrada, a ferramenta de simulação corrige o consumo de combustível medido em conformidade com o apêndice 1. |
+| Diâmetro da ventoinha | [mm] | Diâmetro da ventoinha de arrefecimento do motor. Esta entrada não é relevante para as ventoinhas de arrefecimento do motor elétricas. |
+| Deriva do medidor de binário, roda esquerda | [Nm] | Leituras médias dos medidores de binário em conformidade com o ponto 6.1.5.6. |
+| Deriva do medidor de binário, roda direita | [Nm] |  |
+| (^1^) No procedimento de ensaio de verificação, o veículo pode funcionar com gasóleo disponível no mercado. Contrariamente à situação do gasóleo de referência (B7), a variação do NCV do combustível disponível no mercado é considerada superior à precisão da medição aquando da determinação do NCV. |  |  |

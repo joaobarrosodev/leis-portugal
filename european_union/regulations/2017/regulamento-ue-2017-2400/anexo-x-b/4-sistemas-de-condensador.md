@@ -10,8 +10,8 @@
 
 | Produção anual total de sistemas de condensador | Número anual de ensaios | Em alternativa |
 | --- | --- | --- |
-| 0 – 3 000 | n.a. | 1 teste de 3 em 3 anos [(^*1^)](http://publications.europa.eu/resource/cellar/4d5b7210-4434-11ed-92ed-01aa75ed71a1.0022.02/DOC_1#E0065) |
-| 3 001 – 6 000 | n.a. | 1 teste de 2 em 2 anos [(^*1^)](http://publications.europa.eu/resource/cellar/4d5b7210-4434-11ed-92ed-01aa75ed71a1.0022.02/DOC_1#E0065) |
+| 0 – 3 000 | n.a. | 1 teste de 3 em 3 anos [(^*1^)](http://publications.europa.eu/resource/cellar/8c5b39ee-80b8-11ed-9887-01aa75ed71a1.0012.02/DOC_1#E0071) |
+| 3 001 – 6 000 | n.a. | 1 teste de 2 em 2 anos [(^*1^)](http://publications.europa.eu/resource/cellar/8c5b39ee-80b8-11ed-9887-01aa75ed71a1.0012.02/DOC_1#E0071) |
 | 6 001 – 12 000 | 1 | n.a. |
 | 12 001 – 30 000 | 2 | n.a. |
 | 30 001 – 60 000 | 3 | n.a. |
