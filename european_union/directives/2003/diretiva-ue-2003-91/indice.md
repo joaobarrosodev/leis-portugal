@@ -18,16 +18,6 @@
 
 [Artigo 8.º](artigo-0008.md)
 
-## ANEXO I
+[ANEXO I](anexo-i/anexo.md)
 
-[Lista de espécies, referidas no artigo 1.º, n.º 2, alínea a), que devem obedecer aos protocolos técnicos do ICVV (^1^)](anexo-i/lista-de-especies-referidas-no-artigo-1-o-n-o-2-alinea-a-que.md)
-
-## ANEXO II
-
-[Lista de espécies, referidas no artigo 1.º, n.º 2, alínea b), que devem obedecer aos princípios diretores da UPOV para a realização de ensaios (^2^)](anexo-ii/lista-de-especies-referidas-no-artigo-1-o-n-o-2-alinea-b-que.md)
-
-## Notas
-
-> ([^*1^](http://publications.europa.eu/resource/cellar/8835a6b2-53c6-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0001)) O texto destes protocolos encontra-se no sítio Web do ICVV (www.cpvo.europa.eu).
-
-> ([^*2^](http://publications.europa.eu/resource/cellar/8835a6b2-53c6-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0002)) O texto destes princípios diretores encontra-se no sítio Web da UPOV (www.upov.int).
+[ANEXO II](anexo-ii/anexo.md)
