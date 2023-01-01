@@ -1,5 +1,0 @@
-###### Artigo 75.º — Relatórios
-
-1. Se a Bulgária ou a Roménia decidirem conceder pagamentos diretos nacionais complementares nos termos do artigo 18.º do Regulamento (UE) n.º 1307/2013, devem apresentar o correspondente relatório à Comissão até 30 de junho de 2016. Do relatório devem constar, para cada pagamento direto nacional complementar, o número de beneficiários, o montante total dos pagamentos diretos nacionais complementares concedidos, os hectares para os quais o pagamento foi concedido e, se pertinente, a taxa do pagamento.
-
-2. Se um Estado-Membro decidir conceder a ajuda nacional transitória nos termos do artigo 37.º, n.º 1, do Regulamento (UE) n.º 1307/2013, deve apresentar o correspondente relatório anual à Comissão até 15 de setembro do ano seguinte ao da atribuição dessa ajuda. Do relatório devem constar, para cada setor, o número de beneficiários, o montante das ajudas nacionais transitórias concedidas, os hectares, o número de animais ou outras unidades com base nos quais tenha sido concedida a ajuda, assim como a taxa da ajuda, se pertinente.

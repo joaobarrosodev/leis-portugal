@@ -1,3 +1,0 @@
-###### Artigo 34.º — Determinação do valor dos direitos ao pagamento nos termos do artigo 26.º do Regulamento (UE) n.º 1307/2013 para os Estados-Membros que aplicam o artigo 21.º, n.º 3, desse regulamento
-
-Para efeitos da determinação do valor unitário inicial dos direitos ao pagamento, os Estados-Membros que aplicam o artigo 21.º, n.º 3, do Regulamento (UE) n.º 1307/2013 podem ajustar o montante dos pagamentos para 2014 conforme referido no artigo 26.º, n.º 5, do referido regulamento deduzindo, antes das reduções e exclusões, o montante resultante de direitos ao pagamento que tenham caducado nos termos do artigo 21.º, n.º 4, do Regulamento (UE) n.º 1307/2013.

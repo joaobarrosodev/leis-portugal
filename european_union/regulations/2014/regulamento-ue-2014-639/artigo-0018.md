@@ -1,3 +1,0 @@
-###### Artigo 18.º — Estabelecimento definitivo do valor e do número de direitos ao pagamento
-
-Quando as informações aos agricultores referidas no artigo 25.º, n.º 10, ou no artigo 40.º, n.º 4, segundo parágrafo, do Regulamento (UE) n.º 1307/2013 se basearem em dados provisórios, o valor e o número definitivo de direitos ao pagamento deve ser estabelecido e comunicado a esses agricultores após realização de todos os controlos necessários em conformidade com o artigo 74.º do Regulamento (UE) n.º 1306/2013 e, em qualquer caso, até 1 de abril do ano seguinte ao primeiro ano de aplicação do regime de pagamento de base pelo Estado-Membro em causa.

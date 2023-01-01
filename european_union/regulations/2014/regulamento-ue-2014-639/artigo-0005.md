@@ -1,3 +1,0 @@
-###### Artigo 5.º — Enquadramento das atividades mínimas nas superfícies agrícolas naturalmente mantidas num estado adequado para pastoreio ou cultivo
-
-Para efeitos do artigo 4.º, n.º 1, alínea c), subalínea iii), do Regulamento (UE) n.º 1307/2013, a atividade mínima, a estabelecer pelos Estados-Membros, que deve ser realizada nas superfícies agrícolas mantidas naturalmente num estado adequado para pastoreio ou cultivo consiste, pelo menos, numa atividade a realizar anualmente pelo agricultor. Quando razões ambientais o justifiquem, os Estados-Membros podem decidir reconhecer igualmente atividades realizadas apenas de dois em dois anos.
