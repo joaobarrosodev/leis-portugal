@@ -354,7 +354,7 @@ Instituição e funcionamento dos livros genealógicos e dos registos zootécnic
 
 36.ª A instituição dos livros genealógicos compete às associações de criadores legalmente constituídas, cuja capacidade para o efeito seja reconhecida pela Direcção-Geral dos Serviços Pecuários, ou, com carácter supletivo, a esta mesma Direcção-Geral.
 
-1 - Nos livros instituídos pelas associações de criadores, os secretários técnicos e os presidentes das comissões de admissão são técnicos reconhecidos pelo Instituto de Estruturas Agrárias e Desenvolvimento Rural e com curso superior adequado às funções a desempenhar.
+1 - Nos livros instituídos pelas associações de criadores, os secretários técnicos e os presidentes das comissões de admissão serão médicos veterinários de competência reconhecida pela Direcção-Geral dos Serviços Pecuários.
 
 2 - Quando instituídos pela Direcção-Geral dos Serviços Pecuários, os livros genealógicos funcionarão com a participação dos criadores aderentes, através de delegados seus na direcção e nas comissões de admissão.
 
@@ -1137,9 +1137,3 @@ Tabela de classificação
 Observação. - Esta tabela de classificação poderá ser corrigida sempre que as circunstâncias o aconselhem.
 
 Pelo Ministro da Agricultura e Pescas, António Carlos Ribeiro Campos, Secretário de Estado do Fomento Agrário.
-
-> Alterado pelo/a [Portaria n.º 820/81 - Diário da República n.º 218/1981, Série I de 1981-09-22](https://diariodarepublica.pt/dr/detalhe/portaria/820-1981-563219), em vigor a partir de 1981-09-27
-
-> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 228/92 - Diário da República n.º 243/1992, Série I-A de 1992-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-1992-221351), em vigor a partir de 1992-10-26
-
-> Alterado pelo/a [Portaria n.º 930/94 - Diário da República n.º 242/1994, Série I-B de 1994-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/930-1994-610182), em vigor a partir de 1994-10-24

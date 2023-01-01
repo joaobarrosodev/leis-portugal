@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1981-09-27 | Portaria n.º 820/81 |
 | 1992-10-26 | Decreto-Lei n.º 228/92 |
 | 1994-10-24 | Portaria n.º 930/94 |
+| 2023-01-01 | Decreto-Lei n.º 59/2022 |
