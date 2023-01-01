@@ -12,6 +12,9 @@ As taxas de conversão irrevogavelmente fixadas entre o euro e as moedas dos Est
 | [▼B](http://publications.europa.eu/resource/celex/31998R2866) |  |  |  |
 | = | 166,386 | pesetas espanholas |  |
 | = | 6,55957 | francos franceses |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R1208) |  |  |  |
+| = | 7,53450 | kunas croatas |  |
+| [▼B](http://publications.europa.eu/resource/celex/31998R2866) |  |  |  |
 | = | 0,787564 | libras irlandesas |  |
 | = | 1 936,27 | liras italianas |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32007R1135) |  |  |  |
