@@ -16,7 +16,7 @@ As sociedades gestoras cuja autorização abranja igualmente o serviço de gest�
 
 a) Não podem investir a totalidade ou parte da carteira de um investidor em unidades de participação de um organismo de investimento colectivo sob a sua gestão, salvo com o consentimento geral prévio do cliente;
 
-b) Ficam sujeitas, no que se refere aos serviços previstos no n.º 3 do artigo 6.º, às disposições da Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^6^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#E0006)).
+b) Ficam sujeitas, no que se refere aos serviços previstos no n.º 3 do artigo 6.º, às disposições da Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^6^](http://publications.europa.eu/resource/cellar/856a559a-90d7-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0006)).
 
 3.
 

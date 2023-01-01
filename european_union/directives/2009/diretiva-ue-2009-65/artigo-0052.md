@@ -30,7 +30,7 @@ c) Exposições resultantes de transacções de instrumentos derivados do mercad
 
 4.
 
-Os Estados-Membros podem elevar o limite de 5% a que se refere o n.º 1, primeiro parágrafo, até um máximo de 25% nos casos em que as obrigações tenham sido emitidas antes de 8 de julho de 2022 e preencham os requisitos estabelecidos no presente número, conforme aplicável à data da sua emissão, ou em que as obrigações sejam abrangidas pela definição de obrigações cobertas do artigo 3.º, ponto 1, da Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#E0019)).
+Os Estados-Membros podem elevar o limite de 5% a que se refere o n.º 1, primeiro parágrafo, até um máximo de 25% nos casos em que as obrigações tenham sido emitidas antes de 8 de julho de 2022 e preencham os requisitos estabelecidos no presente número, conforme aplicável à data da sua emissão, ou em que as obrigações sejam abrangidas pela definição de obrigações cobertas do artigo 3.º, ponto 1, da Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/856a559a-90d7-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0019)).
 
 Caso um OICVM invista mais de 5 % dos seus activos em obrigações a que se refere o primeiro parágrafo emitidas por um único emitente, o valor total destes investimentos não pode ser superior a 80 % do valor dos activos do OICVM.
 
