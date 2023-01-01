@@ -1,4 +1,4 @@
-### Países beneficiários ([^8^](http://publications.europa.eu/resource/cellar/1d485b4e-4711-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0010))do regime especial de incentivo ao desenvolvimento sustentável e à boa governação a que se refere o artigo 1.º, n.º 2, alínea b)
+### Países beneficiários ([^8^](http://publications.europa.eu/resource/cellar/7fa812cb-8119-11ed-9887-01aa75ed71a1.0020.02/DOC_1#E0010))do regime especial de incentivo ao desenvolvimento sustentável e à boa governação a que se refere o artigo 1.º, n.º 2, alínea b)
 
 | Coluna A | : | Código alfabético de acordo com a nomenclatura de países e territórios para as estatísticas do comércio externo da União |
 | --- | --- | --- |
