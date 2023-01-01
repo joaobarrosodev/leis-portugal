@@ -1,6 +1,8 @@
 ###### Artigo 8.º — Âmbito de aplicação e condições da troca automática de informações obrigatória
 
-1. A autoridade competente de cada Estado-Membro comunica à autoridade competente de qualquer outro Estado-Membro, mediante troca automática, as informações disponíveis sobre os períodos de tributação a partir de 1 de Janeiro de 2014 relativas a residentes nesse outro Estado-Membro, no que se refere às seguintes categorias específicas de rendimento e de património tal como devam ser entendidas nos termos da legislação nacional do Estado-Membro que comunica as informações:
+1.
+
+A autoridade competente de cada Estado-Membro comunica à autoridade competente de qualquer outro Estado-Membro, mediante troca automática, todas as informações disponíveis relativas a residentes nesse outro Estado-Membro, no que se refere às seguintes categorias específicas de rendimento e de património tal como devam ser entendidas nos termos da legislação nacional do Estado-Membro que comunica as informações:
 
 a) Rendimentos do trabalho;
 
@@ -10,13 +12,17 @@ c) Produtos de seguro de vida não abrangidos por outros instrumentos jurídicos
 
 d) Pensões;
 
-e) Propriedade e rendimento de bens imóveis.
+e) Propriedade e rendimento de bens imóveis;
 
-2. Antes de 1 de Janeiro de 2014, os Estados-Membros informam a Comissão das categorias enumeradas no n.º 1 em relação às quais disponham de informações. As alterações posteriores devem ser comunicadas à Comissão.
+f) *Royalties*.
+
+Para os períodos de tributação com início em 1 de janeiro de 2024 ou depois desta data, os Estados-Membros procuram incluir, na comunicação das informações referidas no primeiro parágrafo, o Número de Identificação Fiscal (NIF) de residentes emitido pelo Estado-Membro de residência.
+
+Os Estados-Membros informam anualmente a Comissão sobre, pelo menos, duas das categorias de rendimento e de património listadas no primeiro parágrafo relativamente às quais comunicam informações sobre os residentes de outro Estado-Membro.
+
+2. Antes de 1 de janeiro de 2024, os Estados-Membros informam a Comissão sobre, pelo menos, quatro das categorias enumeradas no n.º 1, primeiro parágrafo, relativamente às quais a autoridade competente de cada Estado-Membro comunica à autoridade competente de qualquer outro Estado-Membro, mediante troca automática, informações sobre os residentes nesse outro Estado-Membro. Tais informações dizem respeito a períodos de tributação com início em 1 de janeiro de 2025 ou depois desta data.
 
 3. A autoridade competente de um Estado-Membro pode indicar à autoridade competente de qualquer outro Estado-Membro que não pretende receber informações sobre uma ou várias das categorias de rendimento e de património referidas no n.º 1. Do facto informa igualmente a Comissão.
-
-Pode considerar-se que um Estado-Membro não pretende receber informações nos termos do n.º 1 se não informar a Comissão de cada uma das categorias em relação à qual disponha de informações.
 
 3-A. Cada Estado-Membro toma as medidas necessárias para exigir que as respetivas Instituições financeiras reportantes cumpram as regras em matéria de comunicação e diligência devida incluídas nos Anexos I e II e para garantir a execução eficaz e o cumprimento dessas regras nos termos do Anexo I, Secção IX.
 
@@ -42,9 +48,11 @@ g) No caso de uma conta não descrita na alínea e) ou f), o montante bruto tota
 
 Para efeitos da troca de informações nos termos do presente número, salvo disposição em contrário nele prevista ou nos anexos, o montante e a caracterização dos pagamentos efetuados a título de uma Conta sujeita a comunicação são determinadas nos termos da legislação nacional do Estado-Membro que comunica as informações.
 
-Os primeiro e segundo parágrafos do presente número prevalecem sobre o n.º 1, alínea c), ou sobre qualquer outro instrumento jurídico da União, incluindo a Diretiva 2003/48/CE do Conselho ([^1^](http://publications.europa.eu/resource/cellar/55b7c9be-b584-11ea-bb7a-01aa75ed71a1.0019.02/DOC_2#E0001)), na medida em que a troca de informações em questão esteja abrangida pelo âmbito de aplicação do n.º 1, alínea c), ou de qualquer outro instrumento jurídico da União, incluindo a Diretiva 2003/48/CE.
+Os primeiro e segundo parágrafos do presente número prevalecem sobre o n.º 1, alínea c), ou sobre qualquer outro instrumento jurídico da União, incluindo a Diretiva 2003/48/CE do Conselho ([^1^](http://publications.europa.eu/resource/cellar/6b77ccde-9665-11ed-b508-01aa75ed71a1.0019.02/DOC_2#E0001)), na medida em que a troca de informações em questão esteja abrangida pelo âmbito de aplicação do n.º 1, alínea c), ou de qualquer outro instrumento jurídico da União, incluindo a Diretiva 2003/48/CE.
 
-6. A comunicação das informações tem lugar do seguinte modo:
+6.
+
+A comunicação das informações tem lugar do seguinte modo:
 
 a) Para as categorias constantes do n.º 1, pelo menos uma vez por ano, no prazo de seis meses a contar do termo do ano fiscal do Estado-Membro durante o qual as informações foram disponibilizadas;
 

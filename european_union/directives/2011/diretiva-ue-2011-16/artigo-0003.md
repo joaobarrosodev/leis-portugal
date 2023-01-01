@@ -20,11 +20,11 @@ Para efeitos da presente directiva, entende-se por:
 
 9. Entende-se por «troca automática»:
 
-a) Para efeitos do artigo 8.º, n.º 1, e dos artigos 8.º-A, 8.º-AA e 8.º-AB, a comunicação sistemática de informações predefinidas a outro Estado-Membro, sem pedido prévio, a intervalos regulares preestabelecidos. Para efeitos do artigo 8.º, n.º 1, as referências às informações disponíveis dizem respeito às informações constantes dos registos fiscais do Estado-Membro que comunica as informações, que podem ser obtidas pelos procedimentos de recolha e tratamento de informações desse Estado-Membro;
+a) Para efeitos do artigo 8.º, n.º 1, e dos artigos 8.º-A a 8.º-AC, a comunicação sistemática de informações predefinidas a outro Estado-Membro, sem pedido prévio, a intervalos regulares preestabelecidos. Para efeitos do artigo 8.º, n.º 1, as referências às informações disponíveis dizem respeito às informações constantes dos registos fiscais do Estado-Membro que comunica as informações, que podem ser consultadas em conformidade com os procedimentos de recolha e tratamento de informações desse Estado-Membro;
 
 b) para efeitos do artigo 8.º, n.º 3-A, a comunicação sistemática de informações predefinidas sobre residentes noutros Estados-Membros ao Estado-Membro de residência relevante, sem pedido prévio, a intervalos regulares preestabelecidos;
 
-c) Para efeitos das disposições da presente diretiva que não sejam o artigo 8.º, n.^os^ 1 e 3-A, e os artigos 8.º-A, 8.º-AA e 8.º-AB, a comunicação sistemática de informações predefinidas prevista nas alíneas a) e b) do presente ponto.
+c) Para efeitos das disposições da presente diretiva que não sejam o artigo 8.º, n.^os^ 1 e 3-A, nem os artigos 8.º-A a 8.º-AC, a comunicação sistemática de informações predefinidas prevista nas alíneas a) e b) do primeiro parágrafo do presente ponto.
 
 10. «Troca espontânea», a comunicação não sistemática, a qualquer momento e sem pedido prévio, de informações a outro Estado-Membro;
 
@@ -114,4 +114,8 @@ d) uma pessoa tem direito a 25 % ou mais dos lucros de outra pessoa.
 
 24. «Mecanismo comercializável», um mecanismo transfronteiriço concebido, comercializado, pronto a aplicar ou disponibilizado para aplicação de uma forma que dispensa uma adaptação substancial desse mecanismo;
 
-25. «Mecanismo personalizado», qualquer mecanismo transfronteiriço que não seja um mecanismo comercializável.
+25. «Mecanismo personalizado», qualquer mecanismo transfronteiriço que não seja um mecanismo comercializável;
+
+26. «Auditoria conjunta» designa um inquérito administrativo conduzido conjuntamente pelas autoridades competentes de dois ou mais Estados-Membros e relacionado com uma ou mais pessoas de interesse comum ou complementar às autoridades competentes desses Estados-Membros;
+
+27. «Violação de dados» significa uma violação de segurança que leva à destruição, perda, alteração ou qualquer incidente de acesso inapropriado ou não autorizado, divulgação ou uso de informações, incluindo, mas não se limitando a dados pessoais transmitidos, armazenados ou processados de outra forma, como o resultado de atos ilícitos deliberados, negligência ou acidentes. Uma violação de dados pode dizer respeito à confidencialidade, disponibilidade e integridade dos dados.

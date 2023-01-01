@@ -8,7 +8,7 @@ Se as decisões fiscais prévias transfronteiriças e os acordos prévios sobre 
 
 Se as decisões fiscais prévias transfronteiriças e os acordos prévios sobre preços de transferência tiverem sido emitidos, alterados ou renovados entre 1 de janeiro de 2014 e 31 de dezembro de 2016, a comunicação de informações é efetuada independentemente de essas decisões e acordos estarem ainda válidos.
 
-Os Estados-Membros podem excluir da comunicação a que se refere o presente número as informações sobre decisões fiscais prévias transfronteiriças e acordos prévios sobre preços de transferência emitidos, alterados ou renovados antes de 1 de abril de 2016 em relação a uma determinada pessoa ou a um grupo de pessoas, com exceção daquelas pessoas ou grupos que exerçam principalmente atividades financeiras ou de investimento, e cujo volume de negócios líquido anual, na aceção do artigo 2.º, ponto 5, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/55b7c9be-b584-11ea-bb7a-01aa75ed71a1.0019.02/DOC_2#E0002)) seja, no conjunto do grupo, inferior a 40 000 000 EUR (ou a um montante equivalente noutra divisa) no exercício que antecede a data de emissão, alteração ou renovação dessas decisões fiscais prévias transfronteiriças e desses acordos prévios sobre preços de transferência.
+Os Estados-Membros podem excluir da comunicação a que se refere o presente número as informações sobre decisões fiscais prévias transfronteiriças e acordos prévios sobre preços de transferência emitidos, alterados ou renovados antes de 1 de abril de 2016 em relação a uma determinada pessoa ou a um grupo de pessoas, com exceção daquelas pessoas ou grupos que exerçam principalmente atividades financeiras ou de investimento, e cujo volume de negócios líquido anual, na aceção do artigo 2.º, ponto 5, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/6b77ccde-9665-11ed-b508-01aa75ed71a1.0019.02/DOC_2#E0002)) seja, no conjunto do grupo, inferior a 40 000 000 EUR (ou a um montante equivalente noutra divisa) no exercício que antecede a data de emissão, alteração ou renovação dessas decisões fiscais prévias transfronteiriças e desses acordos prévios sobre preços de transferência.
 
 3. Os acordos prévios bilaterais ou multilaterais sobre preços de transferência com países terceiros ficam excluídos do âmbito da troca automática de informações ao abrigo do presente artigo, caso o acordo fiscal internacional ao abrigo do qual tenha sido negociado o acordo prévio sobre preços de transferência não permita a sua divulgação a terceiros. Esses acordos prévios bilaterais ou multilaterais sobre preços de transferência serão objeto de troca ao abrigo do artigo 9.º, caso o acordo fiscal internacional ao abrigo do qual tenha sido negociado o acordo prévio sobre preços de transferência permita a sua divulgação, e a autoridade competente do país terceiro conceda autorização para a divulgação das informações.
 
@@ -16,17 +16,21 @@ No entanto, caso os acordos prévios bilaterais ou multilaterais sobre preços d
 
 4. O disposto nos n.^os^ 1 e 2 não é aplicável no caso de uma decisão fiscal prévia transfronteiriça ter por objeto e envolver exclusivamente a situação fiscal de uma ou mais pessoas singulares.
 
-5. A troca de informações tem lugar do seguinte modo:
+5.
 
-a) No que diz respeito às informações trocadas nos termos do n.º 1 — no prazo de três meses a contar do fim do semestre do ano civil durante o qual as decisões fiscais prévias transfronteiriças ou os acordos prévios sobre preços de transferência tenham sido emitidos, alterados ou renovados;
+A troca de informações tem lugar do seguinte modo:
+
+a) No que diz respeito às informações trocadas nos termos do n.º 1 — sem demora após a emissão, alteração ou renovação das decisões fiscais prévias transfronteiriças ou dos acordos prévios sobre preços de transferência e, o mais tardar, três meses a contar do fim do semestre do ano civil durante o qual as decisões fiscais prévias transfronteiriças ou os acordos prévios sobre preços de transferência foram emitidos, alterados ou renovados;
 
 b) No que diz respeito às informações trocadas nos termos do n.º 2 — antes de 1 de janeiro de 2018.
 
-6. As informações a comunicar por um Estado-Membro nos termos dos n.^os^ 1 e 2 do presente artigo incluem o seguinte:
+6.
+
+As informações a comunicar por um Estado-Membro nos termos dos n.^os^ 1 e 2 do presente artigo incluem o seguinte:
 
 a) A identificação da pessoa, que não seja uma pessoa singular, e, sendo o caso, do grupo de pessoas a que pertence;
 
-b) Um resumo do teor da decisão fiscal prévia transfronteiriça ou do acordo prévio sobre preços de transferência, incluindo uma descrição, apresentada em termos abstratos, das principais atividades ou operações ou série de operações, que não conduza à divulgação de um segredo comercial, industrial ou profissional ou de um processo comercial, ou de uma informação cuja divulgação seja contrária à ordem pública;
+b) Um resumo da decisão fiscal prévia transfronteiriça ou do acordo prévio sobre preços de transferência, que inclua uma descrição das atividades, operações ou séries de operações relevantes e qualquer outra informação que possa ajudar a autoridade competente a avaliar um potencial risco fiscal, mas que não conduza à divulgação de um segredo comercial, industrial ou profissional ou de um processo comercial, ou de uma informação cuja divulgação seja contrária à ordem pública;
 
 c) As datas de emissão, alteração ou renovação da decisão fiscal prévia transfronteiriça ou do acordo prévio sobre preços de transferência;
 

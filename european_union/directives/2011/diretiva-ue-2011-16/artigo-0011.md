@@ -1,14 +1,16 @@
 ###### Artigo 11.º — Âmbito de aplicação e condições
 
-1. Mediante acordo entre a autoridade requerente e a autoridade requerida e nos termos fixados por esta última, os funcionários autorizados pela autoridade requerente podem, tendo em vista a troca de informações a que se refere o n.º 1 do artigo 1.º:
+1.
 
-a) Estar presentes nos serviços em que exercem funções as autoridades administrativas do Estado-Membro requerido;
+Tendo em vista a troca de informações a que se refere o artigo 1.º, n.º 1, a autoridade competente de um Estado-Membro pode solicitar à autoridade competente de outro Estado-Membro que os funcionários autorizados pela primeira, e em conformidade com as disposições processuais fixadas pela segunda, possam:
 
-b) Estar presentes durante os inquéritos administrativos realizados no território do Estado-Membro requerido.
+a) Estar presentes nos serviços em que as autoridades administrativas do Estado-Membro requerido exercem as suas funções;
 
-Sempre que as informações solicitadas constem de documentação a que os funcionários da autoridade requerida tenham acesso, devem ser facultadas aos funcionários da autoridade requerente cópias dessa documentação.
+b) Estar presentes durante os inquéritos administrativos realizados no território do Estado-Membro requerido;
 
-2. Na medida em que a legislação do Estado-Membro requerido o permita, o acordo a que se refere o n.º 1 pode prever que, sempre que estejam presentes durante os inquéritos administrativos, os funcionários da autoridade requerente possam entrevistar pessoas e analisar registos.
+c) Participar nos inquéritos administrativos realizados pelo Estado-Membro requerido através do recurso a meios de comunicação eletrónicos, se for caso disso.
+
+2. [**►M7**](http://publications.europa.eu/resource/celex/32021L0514) Sempre que estejam presentes durante os inquéritos administrativos ou participem nos inquéritos administrativos através do recurso a meios de comunicação eletrónicos, os funcionários da autoridade requerente podem entrevistar pessoas e analisar registos, sob reserva das disposições processuais estabelecidas pelo Estado-Membro requerido.**◄**
 
 A eventual recusa da pessoa submetida a inquérito em respeitar as medidas de controlo dos funcionários da autoridade requerente é tratada pela autoridade requerida como uma recusa dirigida aos funcionários desta última.
 

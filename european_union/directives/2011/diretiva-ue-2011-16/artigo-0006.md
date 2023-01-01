@@ -2,7 +2,7 @@
 
 1. A autoridade requerida manda efectuar os inquéritos administrativos necessários para obter as informações a que se refere o artigo 5.º.
 
-2. O pedido a que se refere o artigo 5.º pode conter um pedido fundamentado de inquérito administrativo específico. Caso a autoridade requerida entenda que não é necessário um inquérito administrativo, informa imediatamente a autoridade requerente das razões que lhe assistem.
+2. O pedido a que se refere o artigo 5.º pode conter um pedido fundamentado de inquérito administrativo. Caso entenda que não é necessário um inquérito administrativo, a autoridade requerida informa imediatamente a autoridade requerente das razões que lhe assistem.
 
 3. Para obter as informações solicitadas ou para conduzir o inquérito administrativo requerido, a autoridade requerida procede como se agisse por iniciativa própria ou a pedido de outra autoridade do seu próprio Estado-Membro.
 

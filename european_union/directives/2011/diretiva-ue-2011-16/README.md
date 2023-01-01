@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-06-05 | DIRETIVA (UE) 2015/2376 DO CONSELHO de 8 de dezembro de 2015 e mais 1 ato |
 | 2018-01-01 | DIRETIVA (UE) 2016/2258 DO CONSELHO de 6 de dezembro de 2016 |
 | 2020-07-01 | DIRETIVA (UE) 2018/822 DO CONSELHO de 25 de maio de 2018 e mais 1 ato |
+| 2023-01-01 | DIRETIVA (UE) 2021/514 DO CONSELHO de 22 de março de 2021 |
