@@ -1,0 +1,18 @@
+#### 4.3. Produção de eletricidade a partir de energia eólica
+
+Construção ou exploração de centrais de produção de eletricidade a partir de energia eólica.
+
+Se a atividade económica incluir a «instalação, manutenção e reparação de tecnologias de energia de fontes renováveis» conforme previsto na secção 7.6 do presente anexo, aplicam-se os critérios técnicos de avaliação definidos na mesma secção.
+
+As atividades económicas incluídas nesta categoria poderão estar associadas a diversos códigos, nomeadamente D.35.11 e F.42.22 da NACE – nomenclatura estatística das atividades económicas estabelecida pelo Regulamento (CE) n.º 1893/2006.
+
+| Contribuir substancialmente para a mitigação das alterações climáticas |  |
+| --- | --- |
+| A atividade consiste na produção de eletricidade a partir de energia eólica. |  |
+| Não prejudicar significativamente («NPS») |  |
+| 2) Adaptação às alterações climáticas | A atividade satisfaz os critérios estabelecidos no apêndice A do presente anexo. |
+| 3) Utilização sustentável e proteção dos recursos hídricos e marinhos | No caso da construção de parques eólicos no mar alto, a atividade não compromete a realização do objetivo do bom estado ambiental das águas estabelecido na Diretiva 2008/56/CE do Parlamento Europeu e do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/f8da41fb-806c-11ed-9887-01aa75ed71a1.0024.02/DOC_1#E0158) – que prevê a adoção de medidas adequadas para prevenir ou atenuar os impactos no respeitante ao descritor 11 (ruído/energia), enunciado no anexo I da mesma diretiva – e na Decisão (UE) 2017/848 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/f8da41fb-806c-11ed-9887-01aa75ed71a1.0024.02/DOC_1#E0159), que estabelece os critérios e as normas metodológicas aplicáveis a esse descritor. |
+| 4) Transição para uma economia circular | Os operadores económicos avaliam a disponibilidade e, se possível, utilizam equipamentos e componentes de elevada durabilidade e reciclabilidade e de fácil desmontagem e reparação. |
+| 5) Prevenção e controlo da poluição | N/A |
+| 6) Proteção e restauro da biodiversidade e dos ecossistemas | A atividade satisfaz os critérios estabelecidos no apêndice D do presente anexo [(^3^)](http://publications.europa.eu/resource/cellar/f8da41fb-806c-11ed-9887-01aa75ed71a1.0024.02/DOC_1#E0160). No caso da produção de energia eólica no mar alto, a atividade não compromete a realização do objetivo do bom estado ambiental das águas estabelecido na Diretiva 2008/56/CE – que prevê a adoção de medidas adequadas para prevenir ou atenuar os impactos no respeitante aos descritores 1 (biodiversidade) e 6 (integridade dos fundos marinhos), enunciados no anexo I da mesma diretiva – e na Decisão (UE) 2017/848 da Comissão, que estabelece os critérios e as normas metodológicas aplicáveis a esses descritores. |
+| (^1^) Diretiva 2008/56/CE do Parlamento Europeu e do Conselho, de 17 de junho de 2008, que estabelece um quadro de ação comunitária no domínio da política para o meio marinho (Diretiva-Quadro Estratégia Marinha) (JO L 164 de 25.6.2008, p. 19). (^2^) Decisão (UE) 2017/848 da Comissão, de 17 de maio de 2017, que estabelece os critérios e as normas metodológicas de avaliação do bom estado ambiental das águas marinhas, bem como especificações e métodos normalizados para a sua monitorização e avaliação, e que revoga a Decisão 2010/477/UE (JO L 125 de 18.5.2017, p. 43). (^3^) As orientações práticas para a aplicação deste critério constam da Comunicação C(2020) 7730 final da Comissão Europeia «Documento de orientação sobre projetos de aproveitamento de energia eólica e legislação da UE no domínio da natureza», (versão de 4.6.2021: https://ec.europa.eu/environment/nature/natura2000/management/docs/wind_farms_en.pdf). |  |

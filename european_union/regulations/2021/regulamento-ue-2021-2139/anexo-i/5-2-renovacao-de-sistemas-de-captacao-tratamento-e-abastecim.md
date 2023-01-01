@@ -1,0 +1,16 @@
+#### 5.2. Renovação de sistemas de captação, tratamento e abastecimento de água
+
+Renovação de sistemas de captação, tratamento e abastecimento de água, incluindo a renovação de infraestruturas de captação, tratamento e distribuição de água para satisfazer necessidades domésticas e industriais. A atividade não implica alterações significativas no caudal volúmico da água captada, tratada ou fornecida.
+
+As atividades económicas incluídas nesta categoria poderão estar associadas a diversos códigos, nomeadamente E.36.00 e F.42.99 da NACE – nomenclatura estatística das atividades económicas estabelecida pelo Regulamento (CE) n.º 1893/2006.
+
+| Contribuir substancialmente para a mitigação das alterações climáticas |  |
+| --- | --- |
+| A renovação do sistema de abastecimento de água conduz ao aumento da eficiência energética, de uma das seguintes formas: a) reduzindo o consumo líquido médio de energia do sistema em, pelo menos, 20 % em relação ao seu desempenho médio de base durante um período de três anos, incluindo a captação e o tratamento, medidos em kWh por metro cúbico de água fornecida; b) corrigindo a diferença em, pelo menos, 20 %, entre o nível de perdas médias correntes ao longo de um período de três anos, calculado aplicando o método de classificação com base no índice de perdas da infraestrutura (ILI) e um ILI de 1,5 [(^1^)](http://publications.europa.eu/resource/cellar/f8da41fb-806c-11ed-9887-01aa75ed71a1.0024.02/DOC_1#E0215), ou entre o nível de perdas médias correntes ao longo de um período de três anos, calculado aplicando outro método adequado, e o valor-limite estabelecido de acordo com o disposto no artigo 4.º da Diretiva (UE) 2020/2184. O nível de perdas médias correntes ao longo de um período de três anos é calculado para toda a porção da rede de abastecimento (distribuição) de água em que são realizadas as obras, ou seja, para a rede de abastecimento (distribuição) de água renovada na(s) zona(s) de medição por setores (ZMS) ou zona(s) de gestão(s) da pressão (ZGP). |  |
+| Não prejudicar significativamente («NPS») |  |
+| 2) Adaptação às alterações climáticas | A atividade satisfaz os critérios estabelecidos no apêndice A do presente anexo. |
+| 3) Utilização sustentável e proteção dos recursos hídricos e marinhos | A atividade satisfaz os critérios estabelecidos no apêndice B do presente anexo. |
+| 4) Transição para uma economia circular | N/A |
+| 5) Prevenção e controlo da poluição | N/A |
+| 6) Proteção e restauro da biodiversidade e dos ecossistemas | A atividade satisfaz os critérios estabelecidos no apêndice D do presente anexo. |
+| (^1^) O índice de perdas da infraestrutura (ILI) é calculado como uma relação entre as perdas reais anuais correntes (CARL) e as perdas reais anuais inevitáveis (UARL): As perdas reais anuais correntes representam a quantidade de água efetivamente perdida na rede de distribuição (ou seja, a água não entregue aos utilizadores finais). As perdas reais anuais inevitáveis (UARL) têm em conta o facto de haver sempre perdas nas redes de distribuição de água. As perdas reais anuais inevitáveis são calculadas com base em fatores como a extensão da rede, o número de ramais de serviço e a pressão na rede. |  |

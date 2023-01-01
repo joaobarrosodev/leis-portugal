@@ -1,0 +1,5 @@
+### UTILIZAÇÃO SUSTENTÁVEL E PROTEÇÃO DOS RECURSOS HÍDRICOS E MARINHOS – CRITÉRIOS GENÉRICOS NPS
+
+Identificação e tratamento dos riscos de degradação ambiental ligados à preservação da qualidade da água e à prevenção do estresse hídrico, com vista a alcançar um bom estado das águas e um bom potencial ecológico, conforme definido no artigo 2.º, pontos 22 e 23, do Regulamento (UE) 2020/852, em conformidade com a Diretiva 2000/60/CE ([^102^](http://publications.europa.eu/resource/cellar/f8da41fb-806c-11ed-9887-01aa75ed71a1.0024.02/DOC_1#E1045)) e com um plano de gestão da utilização e da proteção dos recursos hídricos elaborado para a(s) massa(s) de água potencialmente afetada(s), em consulta com as partes interessadas em causa.
+
+Se for realizada uma avaliação do impacto ambiental em conformidade com a Diretiva 2011/92/UE que inclua uma avaliação do impacto nos recursos hídricos em conformidade com a Diretiva 2000/60/CE e tenha em conta os riscos identificados, não é necessário proceder a uma avaliação adicional do impacto nas águas.
