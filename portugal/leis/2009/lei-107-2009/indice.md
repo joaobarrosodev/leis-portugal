@@ -68,6 +68,8 @@
 
 [Artigo 27.º — Pagamento da coima em prestações](artigo-0027.md)
 
+[Artigo 27.º-A — Diferimento e suspensão de prazos](artigo-0027-a.md)
+
 ##### Subsecção I — Processo especial
 
 [Artigo 28.º — Âmbito](artigo-0028.md)
