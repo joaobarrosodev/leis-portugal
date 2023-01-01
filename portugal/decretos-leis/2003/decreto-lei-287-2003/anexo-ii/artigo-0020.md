@@ -2,7 +2,7 @@
 
 1 - Para efeitos da liquidação, deve o interessado fornecer os seguintes elementos:
 
-a) A identificação dos imóveis ou a indicação de estarem omissos nas matrizes, bem como o valor constante do acto ou do contrato;
+a) A identificação dos imóveis ou a indicação de estarem omissos nas matrizes, bem como o valor de cada prédio, da parte indivisa ou do direito a que o ato ou contrato respeitar, devendo também mencionar-se o valor global dos bens ou direitos transmitidos;
 
 b) O valor atribuído aos bens, com especificação do que corresponder às partes integrantes cujo valor não esteja compreendido no valor patrimonial tributário dos respectivos prédios;
 
@@ -15,3 +15,5 @@ d) Os demais esclarecimentos indispensáveis à exacta liquidação do imposto.
 3 - Quando se tratar de alienação de heranças ou de quinhões hereditários, devem declarar-se todos os bens imóveis e indicar-se a quota-parte que o alienante tem na herança.
 
 4 - Em caso de transmissão parcial de prédios inscritos em matrizes cadastrais, devem declarar-se as parcelas compreendidas na respectiva fracção do prédio.
+
+> Alterado pelo/a Artigo 247.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
