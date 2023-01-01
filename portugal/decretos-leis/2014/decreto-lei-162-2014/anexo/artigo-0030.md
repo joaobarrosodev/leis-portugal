@@ -30,6 +30,8 @@ b) Não sejam adquiridos a entidades com as quais existam relações especiais n
 
 > Nota: [Artigo 360.º, Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436) As alterações dos prazos previstos no n.º 1 do artigo 29.º e no n.º 5 do artigo 30.º do CFI, são aplicáveis aos prazos em curso no primeiro dia do período de tributação relativo a 2020.
 
+> Revogado pelo/a Artigo 281.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
+
 > Alterado pelo/a Artigo 359.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 284.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01

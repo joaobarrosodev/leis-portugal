@@ -6,7 +6,7 @@ a) Dedução à coleta do IRC apurada nos termos da alínea a) do n.º 1 do arti
 
 1) No caso de investimentos realizados em regiões elegíveis nos termos da alínea a) do n.º 3 do artigo 107.º do Tratado de Funcionamento da União Europeia constantes da tabela prevista no n.º 1 do artigo 43.º:
 
-i) 25 % das aplicações relevantes, relativamente ao investimento realizado até ao montante de 15 000 000 (euro);
+i) 30 % das aplicações relevantes, relativamente ao investimento realizado até ao montante de 15 000 000 (euro);
 
 ii) 10 % das aplicações relevantes, relativamente à parte do investimento realizado que exceda o montante de 15 000 000 (euro);
 
@@ -33,6 +33,8 @@ b) Nos restantes casos, até à concorrência de 50 % da coleta do IRC apurada e
 6 - Caso os investimentos beneficiem de outros auxílios de Estado, o cálculo dos limites referidos no número anterior deve ter em consideração o montante total dos auxílios de Estado com finalidade regional concedidos ao investimento em questão, proveniente de todas as fontes.
 
 7 - Para efeitos do disposto no número anterior, os sujeitos passivos ficam sujeitos aos procedimentos especiais de controlo do montante dos auxílios de Estado com finalidade regional concedidos ao investimento, nos termos a definir por portaria do membro do Governo responsável pelas áreas das finanças e da economia.
+
+> Alterado pelo/a Artigo 253.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 301.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
