@@ -40,3 +40,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-01-01 | REGULAMENTO (UE) 2021/1399 |
 | 2022-05-03 | REGULAMENTO (UE) 2022/617 DA COMISSÃO de 12 de abril de 2022 |
 | 2022-07-01 | REGULAMENTO (UE) 2020/2040 e mais 1 ato |
+| 2023-01-01 | REGULAMENTO (UE) 2022/1364 e mais 4 atos |
