@@ -1,0 +1,11 @@
+###### Artigo 3.º — Verificação das variedades de cânhamo e determinação quantitativa do teor de THC
+
+1. Os Estados-Membros devem estabelecer um sistema de verificação na determinação do teor de THC das variedades de cânhamo, que lhes permita aplicar o método de verificação das variedades de cânhamo e determinação quantitativa do teor de THC nas variedades de cânhamo definidas no anexo I.
+
+2. A autoridade competente do Estado-Membro conserva o registo dos elementos relativos à determinação do teor de THC. Os registos devem incluir para cada variedade, no mínimo, os resultados da determinação do teor de THC de cada amostra, expresso em percentagem, com arredondamento a duas casas decimais, o procedimento utilizado, o número de ensaios efetuado, o local de colheita da amostra e as medidas adotadas ao nível nacional.
+
+3. Se a média de todas as amostras de uma determinada variedade exceder o teor de THC estabelecido no artigo 4.º, n.º 4, segundo parágrafo, do Regulamento (UE) 2021/2115, os Estados-Membros aplicam o procedimento B descrito no anexo I do presente regulamento à variedade em causa no exercício seguinte. Esse procedimento é utilizado nos exercícios seguintes, salvo se todos os resultados analíticos da variedade em causa forem inferiores ao teor de THC estabelecido no artigo 4.º, n.º 4, segundo parágrafo, do Regulamento (UE) 2021/2115.
+
+4. Se, pelo segundo ano, a média de todas as amostras de uma determinada variedade exceder o teor de THC estabelecido no artigo 4.º, n.º 4, segundo parágrafo, do Regulamento (UE) 2021/2115, o Estado-Membro comunica à Comissão o nome da variedade em causa, o mais tardar, até 15 de janeiro do exercício seguinte. A partir desse exercício, o cultivo da variedade em causa não concede o direito a pagamentos diretos no Estado-Membro em causa.
+
+5. Os Estados-Membros asseguram que os produtores de cânhamo são informados atempadamente dos nomes das variedades de cânhamo que são inelegíveis para pagamentos diretos, em conformidade com o artigo 4.º, n.º 4, segundo parágrafo, do Regulamento (UE) 2021/2115, através de uma notificação ao abrigo do n.º 4 do presente artigo, tornando as informações notificadas acessíveis ao público o mais tardar na data de apresentação do pedido único.

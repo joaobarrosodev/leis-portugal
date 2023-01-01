@@ -1,0 +1,23 @@
+###### Artigo 26.º — Apoio
+
+1. Para o tipo de intervenção «retirada do mercado para distribuição gratuita ou outros destinos» a que se refere o artigo 47.º, n.º 2, alínea f), do Regulamento (UE) 2021/2115, no respeitante aos frutos e produtos hortícolas enumerados no anexo V, os custos de acondicionamento dos produtos retirados para distribuição gratuita referidos no artigo 33.º do presente regulamento, adicionados ao montante do apoio às retiradas do mercado, não pode exceder 80 % do preço de mercado médio «à saída da organização de produtores» do produto em causa no estado fresco nos últimos três anos.
+
+2. No caso do tipo de intervenção relacionado com a «retirada do mercado para distribuição gratuita ou outros fins» a que se refere o artigo 47.º, n.º 2, alínea f), do Regulamento (UE) 2021/2115, aplicado a produtos diversos dos enumerados no anexo V do presente regulamento, os Estados-Membros fixam montantes máximos de apoio que incluem a assistência financeira da União, a contribuição nacional e a contribuição da organização de produtores, da associação de organizações de produtores, da organização transnacional de produtores, da associação transnacional de organizações de produtores ou do agrupamento de produtores, num nível que não exceda 40 % dos preços médios do mercado referentes à «organização de ex-produtores» nos últimos cinco anos no caso da distribuição gratuita e a um nível que não exceda 30 % dos preços médios do mercado referentes à «organização de ex-produtores» nos últimos cinco anos para fins diversos da distribuição gratuita.
+
+3. Caso a organização de produtores, a associação de organizações de produtores, a organização transnacional de produtores, a associação transnacional de organizações de produtores ou o agrupamento de produtores tenha recebido compensação de terceiros por produtos retirados, o apoio referido no primeiro parágrafo é deduzido de um montante equivalente à compensação recebida. Para serem elegíveis para apoio, os produtos em causa não podem voltar a entrar no mercado comercial.
+
+4.
+
+A percentagem de retiradas do mercado com outros fins que não a distribuição gratuita de um determinado produto de uma organização de produtores, associação de organizações de produtores, organização transnacional de produtores, associação transnacional de organizações de produtores ou agrupamento de produtores realizadas num determinado ano deve ser a seguinte:
+
+a) Não deve exceder 10 % do volume médio da produção comercializada por essa organização de produtores, associação de organizações de produtores, organização transnacional de produtores, associação transnacional de organizações de produtores ou agrupamento de produtores durante os últimos três anos;
+
+b) No setor dos frutos e produtos hortícolas, no total, a soma das percentagens ao longo de três anos consecutivos não deve exceder 15 % ao adicionar-se a percentagem, calculada em conformidade com a alínea a), para o ano em curso e as percentagens das retiradas do mercado dos últimos dois anos, calculadas com base no respetivo volume da produção comercializada por essa organização de produtores durante esses últimos dois anos.
+
+Se as informações sobre o volume da produção comercializada de um ou de todos os anos anteriores não estiverem disponíveis, deve ser utilizado o volume da produção comercializada relativamente ao qual a organização de produtores, a associação de organizações de produtores, a organização transnacional de produtores, a associação transnacional de organizações de produtores ou o agrupamento de produtores foi reconhecido.
+
+No entanto, as quantidades de retiradas para distribuição gratuita que sejam escoadas de uma das formas referidas no artigo 52.º, n.º 6, do Regulamento (UE) 2021/2115 de qualquer outro destino equivalente aprovado pelos Estados-Membros, como referido no artigo 27.º, n.º 2 do presente regulamento, não são tidas em conta na percentagem de retiradas do mercado.
+
+5. No respeitante aos produtos enumerados no anexo V, o apoio a retiradas do mercado, incluindo a assistência financeira da União e a contribuição da organização de produtores, não pode exceder os montantes estabelecidos no referido anexo.
+
+A assistência financeira da União em caso de retiradas do mercado de frutos e produtos hortícolas que sejam escoados por distribuição gratuita a organizações, fundações e instituições de beneficência referidas no artigo 52.º, n.º 6, do Regulamento (UE) 2021/2115 cobre apenas o pagamento para os produtos escoados em conformidade com os n.^os^ 1 e 2 do presente artigo, sendo as despesas de acondicionamento as referidas no artigo 33.º do presente regulamento.

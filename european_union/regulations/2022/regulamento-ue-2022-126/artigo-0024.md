@@ -1,0 +1,3 @@
+###### Artigo 24.º — Produtos abrangidos
+
+Apenas os produtos relativamente aos quais a organização de produtores, a associação de organizações de produtores, a organização transnacional de produtores, a associação transnacional de organizações de produtores ou o agrupamento de produtores foi reconhecido são abrangidos pelo tipo de intervenção, desde que o valor dos produtos abrangidos pelo programa operacional represente mais de 50 % do valor da totalidade de produtos comercializados pela organização em causa no setor abrangido pelo programa operacional. Além disso, os produtos em causa devem provir dos membros da organização de produtores ou dos membros produtores de outra organização de produtores ou associação de organizações de produtores.
