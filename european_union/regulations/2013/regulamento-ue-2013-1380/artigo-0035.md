@@ -1,6 +1,8 @@
 ###### Artigo 35.º — Objetivos
 
-1. É estabelecida uma organização comum de mercados dos produtos da pesca e da aquicultura (organização comum de mercados), a fim de:
+1.
+
+É estabelecida uma organização comum de mercados dos produtos da pesca e da aquicultura (organização comum de mercados), a fim de:
 
 a) Contribuir para a realização dos objetivos previstos no artigo 2.º, e em especial para a exploração sustentável dos recursos biológicos marinhos vivos;
 
@@ -16,9 +18,11 @@ f) Contribuir para assegurar que os consumidores dispõem de um abastecimento di
 
 g) Fornecer ao consumidor informações verificáveis e precisas sobre a origem do produto e o seu modo de produção, em especial através da marcação e rotulagem.
 
-2. A organização comum de mercados aplica-se aos produtos da pesca e da aquicultura constantes do Anexo I do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/2aeea87f-dbc3-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#E0007)), comercializados na União.
+2. A organização comum de mercados aplica-se aos produtos da pesca e da aquicultura constantes do Anexo I do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/1d280d12-9118-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0007)), comercializados na União.
 
-3. A organização comum de mercados inclui, nomeadamente:
+3.
+
+A organização comum de mercados inclui, nomeadamente:
 
 a) A organização do setor, incluindo medidas de estabilização do mercado;
 

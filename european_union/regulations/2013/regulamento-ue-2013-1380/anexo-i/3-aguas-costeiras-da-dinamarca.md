@@ -1,4 +1,4 @@
-### 4. Faixa costeira da dinamarca
+### 3. Águas costeiras da Dinamarca
 
 | Zona geográfica | Estado-Membro | Espécies | Volume ou características especiais |
 | --- | --- | --- | --- |
@@ -14,7 +14,7 @@
 | Linguado | Ilimitado |  |  |
 | Thyborøn até Hanstholm | Bélgica | Badejo | Ilimitado, apenas de 1 de junho a 31 de julho |
 | Solha | Ilimitado, apenas de 1 de junho a 31 de julho |  |  |
-| Alemanha | Peixes-chatos | Ilimitado |  |
+|  | Alemanha | Peixes-chatos | Ilimitado |
 | Espadilha | Ilimitado |  |  |
 | Bacalhau | Ilimitado |  |  |
 | Escamudo | Ilimitado |  |  |
@@ -25,7 +25,7 @@
 | Países Baixos | Bacalhau | Ilimitado |  |
 | Solha | Ilimitado |  |  |
 | Linguado | Ilimitado |  |  |
-| Skagerrak (Hanstholm-Skagen) (4 a 12 milhas marítimas) | Bélgica | Solha | Ilimitado, apenas de 1 de junho a 31 de julho |
+| Skagerrak (Hanstholm — Skagen) (4 a 12 milhas marítimas) | Bélgica | Solha | Ilimitado, apenas de 1 de junho a 31 de julho |
 | Alemanha | Peixes-chatos | Ilimitado |  |
 | Espadilha | Ilimitado |  |  |
 | Bacalhau | Ilimitado |  |  |
@@ -51,6 +51,6 @@
 | Badejo | Ilimitado |  |  |
 | Sarda | Ilimitado |  |  |
 | Skagerrak (4 a 12 milhas) | Suécia | Todas | Ilimitado |
-| Kattegat (3 a 12 milhas [(^1^)](http://publications.europa.eu/resource/cellar/2aeea87f-dbc3-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#E0011)) | Suécia | Todas | Ilimitado |
+| Kattegat (3 a 12 milhas) [(^1^)](http://publications.europa.eu/resource/cellar/1d280d12-9118-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0011) | Suécia | Todas | Ilimitado |
 | Mar Báltico (3 a 12 milhas) | Suécia | Todas | Ilimitado |
-| (^1^)Medidas a partir da linha de costa. |  |  |  |
+| (^1^) Medidas a partir da linha de costa. |  |  |  |

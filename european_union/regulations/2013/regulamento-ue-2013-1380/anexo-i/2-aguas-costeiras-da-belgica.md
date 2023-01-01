@@ -1,4 +1,4 @@
-### 3. Faixa costeira da bélgica
+### 2. Águas costeiras da Bélgica
 
 | Zona geográfica | Estado-Membro | Espécies | Volume ou características especiais |
 | --- | --- | --- | --- |

@@ -186,31 +186,39 @@
 
 ## ANEXO I
 
-### ACESSO ÀS FAIXAS COSTEIRAS NA ACEÇÃO DO ARTIGO 5.º, N.º 2
+### ACESSO ÀS ÁGUAS COSTEIRAS NA ACEÇÃO DO ARTIGO 5.º, N.º 2
 
-[1. Faixa costeira do reino unido](anexo-i/1-faixa-costeira-do-reino-unido.md)
+### 1. Águas costeiras da Irlanda
 
-[2. Faixa costeira da irlanda](anexo-i/2-faixa-costeira-da-irlanda.md)
+[a) ACESSO PARA A FRANÇA](anexo-i/a-acesso-para-a-franca.md)
 
-[3. Faixa costeira da bélgica](anexo-i/3-faixa-costeira-da-belgica.md)
+[b) ACESSO PARA OS PAÍSES BAIXOS](anexo-i/b-acesso-para-os-paises-baixos.md)
 
-[4. Faixa costeira da dinamarca](anexo-i/4-faixa-costeira-da-dinamarca.md)
+[c) ACESSO PARA A ALEMANHA](anexo-i/c-acesso-para-a-alemanha.md)
 
-[5. Faixa costeira da alemanha](anexo-i/5-faixa-costeira-da-alemanha.md)
+[d) ACESSO PARA A BÉLGICA](anexo-i/d-acesso-para-a-belgica.md)
 
-[6. Faixa costeira da frança e dos departamentos ultramarinos](anexo-i/6-faixa-costeira-da-franca-e-dos-departamentos-ultramarinos.md)
+[2. Águas costeiras da Bélgica](anexo-i/2-aguas-costeiras-da-belgica.md)
 
-[7. Faixa costeira de espanha](anexo-i/7-faixa-costeira-de-espanha.md)
+[3. Águas costeiras da Dinamarca](anexo-i/3-aguas-costeiras-da-dinamarca.md)
 
-[8. Faixa costeira da croácia ()](anexo-i/8-faixa-costeira-da-croacia.md)
+[4. Águas costeiras da Alemanha](anexo-i/4-aguas-costeiras-da-alemanha.md)
 
-[9. Faixa costeira dos países baixos](anexo-i/9-faixa-costeira-dos-paises-baixos.md)
+[5. Águas costeiras da França e dos departamentos ultramarinos](anexo-i/5-aguas-costeiras-da-franca-e-dos-departamentos-ultramarinos.md)
 
-[10. Faixa costeira da eslovénia ()](anexo-i/10-faixa-costeira-da-eslovenia.md)
+[6. Águas costeiras de Espanha](anexo-i/6-aguas-costeiras-de-espanha.md)
 
-[11. Faixa costeira da finlândia](anexo-i/11-faixa-costeira-da-finlandia.md)
+[7. Águas costeiras da Croácia ()](anexo-i/7-aguas-costeiras-da-croacia.md)
 
-[12. Faixa costeira da suécia](anexo-i/12-faixa-costeira-da-suecia.md)
+[8. Águas costeiras dos Países Baixos](anexo-i/8-aguas-costeiras-dos-paises-baixos.md)
+
+[9. Águas costeiras da Eslovénia ()](anexo-i/9-aguas-costeiras-da-eslovenia.md)
+
+[10. Águas costeiras da Finlândia](anexo-i/10-aguas-costeiras-da-finlandia.md)
+
+[11. Águas costeiras da Suécia](anexo-i/11-aguas-costeiras-da-suecia.md)
+
+[12. Águas costeiras da Grécia](anexo-i/12-aguas-costeiras-da-grecia.md)
 
 [ANEXO II](anexo-ii/anexo.md)
 
@@ -224,22 +232,22 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2aeea87f-dbc3-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Regulamento (CE) n.º 1976/2006 da Comissão, de 20 de dezembro de 2006, que altera os Regulamentos (CE) n.º 2204/2002, (CE) n.º 70/2001 e (CE) n.º 68/2001 relativamente à prorrogação dos prazos de vigência (JO L 409 de 30.12.2006, p. 11).
+> ([^1^](http://publications.europa.eu/resource/cellar/1d280d12-9118-11ed-b508-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (CE) n.º 1976/2006 da Comissão, de 20 de dezembro de 2006, que altera os Regulamentos (CE) n.º 2204/2002, (CE) n.º 70/2001 e (CE) n.º 68/2001 relativamente à prorrogação dos prazos de vigência (JO L 409 de 30.12.2006, p. 11).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2aeea87f-dbc3-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Regulamento (CEE) n.º 2930/86 do Conselho de 22 de setembro de 1986 que define as características dos navios de pesca (JO L 274 de 25.9.1986, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/1d280d12-9118-11ed-b508-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (CEE) n.º 2930/86 do Conselho de 22 de setembro de 1986 que define as características dos navios de pesca (JO L 274 de 25.9.1986, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2aeea87f-dbc3-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#src.E0003)) Regulamento (CE) n.º 1224/2009 do Conselho, de 20 de novembro de 2009, que institui um regime comunitário de controlo a fim de assegurar o cumprimento das regras da Política Comum das Pescas, que altera os Regulamentos (CE) n.º 847/96, (CE) n.º 2371/2002, (CE) n.º 811/2004, (CE) n.º 768/2005, (CE) n.º 2115/2005, (CE) n.º 2166/2005, (CE) n.º 388/2006, (CE) n.º 509/2007, (CE) n.º 676/2007, (CE) n.º 1098/2007, (CE) n.º 1300/2008, (CE) n.º 1342/2008 e que revoga os Regulamentos (CEE) n.º 2847/93, (CE) n.º 1627/94 e (CE) n.º 1966/2006 (JO L 343 de 22.12.2009, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/1d280d12-9118-11ed-b508-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1224/2009 do Conselho, de 20 de novembro de 2009, que institui um regime comunitário de controlo a fim de assegurar o cumprimento das regras da Política Comum das Pescas, que altera os Regulamentos (CE) n.º 847/96, (CE) n.º 2371/2002, (CE) n.º 811/2004, (CE) n.º 768/2005, (CE) n.º 2115/2005, (CE) n.º 2166/2005, (CE) n.º 388/2006, (CE) n.º 509/2007, (CE) n.º 676/2007, (CE) n.º 1098/2007, (CE) n.º 1300/2008, (CE) n.º 1342/2008 e que revoga os Regulamentos (CEE) n.º 2847/93, (CE) n.º 1627/94 e (CE) n.º 1966/2006 (JO L 343 de 22.12.2009, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/2aeea87f-dbc3-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#src.E0004)) Regulamento (CE) n.º 1005/2008 do Conselho, de 29 de setembro de 2008, que estabelece um regime comunitário para prevenir, impedir e eliminar a pesca ilegal, não declarada e não regulamentada, que altera os Regulamentos (CEE) n.º 2847/93, (CE) n.º 1936/2001 e (CE) n.º 601/2004, e que revoga os Regulamentos (CE) n.º 1093/94 e (CE) n.º 1447/1999 (JO L 286 de 29.10.2008, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/1d280d12-9118-11ed-b508-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (CE) n.º 1005/2008 do Conselho, de 29 de setembro de 2008, que estabelece um regime comunitário para prevenir, impedir e eliminar a pesca ilegal, não declarada e não regulamentada, que altera os Regulamentos (CEE) n.º 2847/93, (CE) n.º 1936/2001 e (CE) n.º 601/2004, e que revoga os Regulamentos (CE) n.º 1093/94 e (CE) n.º 1447/1999 (JO L 286 de 29.10.2008, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/2aeea87f-dbc3-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#src.E0005)) Zonas CIEM (Conselho Internacional para a Exploração do Mar) na aceção do Regulamento (CE) n.º 218/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo à apresentação de estatísticas sobre as capturas nominais efetuadas pelos Estados-Membros que pescam no Nordeste do Atlântico (JO L 87 de 31.3.2009, p. 70).
+> ([^5^](http://publications.europa.eu/resource/cellar/1d280d12-9118-11ed-b508-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Zonas CIEM (Conselho Internacional para a Exploração do Mar) na aceção do Regulamento (CE) n.º 218/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo à apresentação de estatísticas sobre as capturas nominais efetuadas pelos Estados-Membros que pescam no Nordeste do Atlântico (JO L 87 de 31.3.2009, p. 70).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/2aeea87f-dbc3-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#src.E0006)) Zonas CECAF (Comité das Pescas do Atlântico Centro-Este) na aceção do Regulamento (CE) n.º 216/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo à apresentação de estatísticas de capturas nominais efetuadas pelos Estados-Membros que pescam em certas zonas, com exclusão das do Atlântico Norte (JO L 87 de 31.3.2009, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/1d280d12-9118-11ed-b508-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Zonas CECAF (Comité das Pescas do Atlântico Centro-Este) na aceção do Regulamento (CE) n.º 216/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo à apresentação de estatísticas de capturas nominais efetuadas pelos Estados-Membros que pescam em certas zonas, com exclusão das do Atlântico Norte (JO L 87 de 31.3.2009, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/2aeea87f-dbc3-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#src.E0007)) Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013 que estabelece uma organização comum dos mercados dos produtos da pesca e da aquicultura, que altera os Regulamentos (CE) n.º 1184/2006 e (CE) n.º 1224/2009 do Conselho e que revoga o Regulamento (CE) n.º 104/2000 do Conselho (Ver página 1 do presente Jornal Oficial).
+> ([^7^](http://publications.europa.eu/resource/cellar/1d280d12-9118-11ed-b508-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013 que estabelece uma organização comum dos mercados dos produtos da pesca e da aquicultura, que altera os Regulamentos (CE) n.º 1184/2006 e (CE) n.º 1224/2009 do Conselho e que revoga o Regulamento (CE) n.º 104/2000 do Conselho (Ver página 1 do presente Jornal Oficial).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/2aeea87f-dbc3-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#src.E0008)) Regulamento (CE) n.º 1954/2003 do Conselho, de 4 de novembro de 2003, relativo à gestão do esforço de pesca no que respeita a determinadas zonas e recursos de pesca comunitários, que altera o Regulamento (CEE) n.º 2847/93 e revoga os Regulamentos (CE) n.º 685/95 e (CE) n.º 2027/95 (JO L 289 de 7.11.2003, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/1d280d12-9118-11ed-b508-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (CE) n.º 1954/2003 do Conselho, de 4 de novembro de 2003, relativo à gestão do esforço de pesca no que respeita a determinadas zonas e recursos de pesca comunitários, que altera o Regulamento (CEE) n.º 2847/93 e revoga os Regulamentos (CE) n.º 685/95 e (CE) n.º 2027/95 (JO L 289 de 7.11.2003, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/2aeea87f-dbc3-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#src.E0009)) Regulamento (CE) n.º 639/2004 do Conselho, de 30 de março de 2004, relativo à gestão das frotas de pesca registadas nas regiões ultraperiféricas da Comunidade (JO L 102 de 7.4.2004, p. 9).
+> ([^9^](http://publications.europa.eu/resource/cellar/1d280d12-9118-11ed-b508-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (CE) n.º 639/2004 do Conselho, de 30 de março de 2004, relativo à gestão das frotas de pesca registadas nas regiões ultraperiféricas da Comunidade (JO L 102 de 7.4.2004, p. 9).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/2aeea87f-dbc3-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#src.E0010)) Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, relativo à Política Comum das Pescas, que altera os Regulamentos (CE) n.º 1954/2003 e (CE) n.º 1224/2009 do Conselho e revoga os Regulamentos (CE) n.º 2371/2002 e (CE) n.º 639/2004 do Conselho e a Decisão 2004/585/CE do Conselho (JO L 354 de 28.12.2013, p. 23).".
+> ([^*1^](http://publications.europa.eu/resource/cellar/1d280d12-9118-11ed-b508-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, relativo à Política Comum das Pescas, que altera os Regulamentos (CE) n.º 1954/2003 e (CE) n.º 1224/2009 do Conselho e revoga os Regulamentos (CE) n.º 2371/2002 e (CE) n.º 639/2004 do Conselho e a Decisão 2004/585/CE do Conselho (JO L 354 de 28.12.2013, p. 23).".

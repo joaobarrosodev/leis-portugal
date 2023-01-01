@@ -1,4 +1,4 @@
-### 9. Faixa costeira dos países baixos
+### 8. Águas costeiras dos Países Baixos
 
 | Zona geográfica | Estado-Membro | Espécies | Volume ou características especiais |
 | --- | --- | --- | --- |
@@ -10,4 +10,3 @@
 | Alemanha | Bacalhau | Ilimitado |  |
 | Camarões | Ilimitado |  |  |
 | (6 a 12 milhas marítimas) toda a costa | França | Todas | Ilimitado |
-| Ponta sul de Texel, para oeste, até à fronteira Países Baixos/Alemanha | Reino Unido | Demersais | Ilimitado |
