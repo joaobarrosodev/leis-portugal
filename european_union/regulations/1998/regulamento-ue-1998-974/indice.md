@@ -68,14 +68,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/0e742216-68b1-42fa-98c2-c123e5ffd6c8.0014.02/DOC_1#src.E0001)) JO C 369 de 7. 12. 1996, p. 10.
+> ([^1^](http://publications.europa.eu/resource/cellar/451c8ec3-85f3-11ed-9887-01aa75ed71a1.0001.02/DOC_1#src.E0001)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2005/1/CE (JO L 79 de 24.3.2005, p. 9).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/0e742216-68b1-42fa-98c2-c123e5ffd6c8.0014.02/DOC_1#src.E0002)) JO C 205 de 5. 7. 1997, p. 18.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/0e742216-68b1-42fa-98c2-c123e5ffd6c8.0014.02/DOC_1#src.E0003)) JO C 380 de 16. 12. 1996, p. 50.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/0e742216-68b1-42fa-98c2-c123e5ffd6c8.0014.02/DOC_1#src.E0004)) JO L 162 de 19. 6. 1997, p. 1.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/0e742216-68b1-42fa-98c2-c123e5ffd6c8.0014.02/DOC_1#src.E0005)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2005/1/CE (JO L 79 de 24.3.2005, p. 9).
-
-> ([^6^](http://publications.europa.eu/resource/cellar/0e742216-68b1-42fa-98c2-c123e5ffd6c8.0014.02/DOC_1#src.E0006)) JO L 141 de 11. 6. 1993, p. 27. Directiva com a redacção que lhe foi dada pela Directiva 95/26/CE do Parlamento Europeu e do Conselho (JO L 168 de 18.7.1995, p. 7).
+> ([^2^](http://publications.europa.eu/resource/cellar/451c8ec3-85f3-11ed-9887-01aa75ed71a1.0001.02/DOC_1#src.E0002)) JO L 141 de 11. 6. 1993, p. 27. Directiva com a redacção que lhe foi dada pela Directiva 95/26/CE do Parlamento Europeu e do Conselho (JO L 168 de 18.7.1995, p. 7).

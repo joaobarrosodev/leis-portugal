@@ -6,13 +6,15 @@
 
 3. Não obstante o n.º 1, qualquer montante expresso quer na unidade euro, quer na unidade monetária nacional de um determinado Estado-membro participante e pagável nesse Estado-membro por crédito em conta do credor, pode ser pago pelo devedor quer na unidade euro, quer nessa unidade monetária nacional. Esse montante deve ser creditado na conta do credor na unidade monetária dessa conta, sendo todas as conversões efectuadas às taxas de conversão.
 
-4. Não obstante o n.º 1, cada Estado-membro participante pode tomar as medidas que se revelem necessárias para:
+4.
+
+Não obstante o n.º 1, cada Estado-membro participante pode tomar as medidas que se revelem necessárias para:
 
 — redenominar na unidade euro a dívida em curso emitida pelas administrações públicas desse Estado-membro, tal como definidas no Sistema Europeu de Contas Integradas, expressa na respectiva unidade monetária nacional e emitida nos termos da respectiva legislação nacional. Se um Estado-membro tiver tomado tal medida, as entidades emitentes podem redenominar na unidade euro a dívida expressa na unidade monetária nacional desse Estado-membro, salvo se a redenominação for expressamente vedada nos termos do contrato; esta disposição aplica-se tanto à dívida emitida pelas administrações públicas de um Estado-membro como às obrigações e outros títulos de dívida negociáveis nos mercados de capitais, bem como aos instrumentos do mercado monetário, emitidos por outros devedores;
 
 — permitir a alteração da unidade de conta dos respectivos procedimentos operacionais, substituindo a unidade monetária nacional pela unidade euro, por parte de:
 
-a) Mercados em que se efectuam regularmente operações de negociação, compensação e liquidação quer de quaisquer instrumentos enumerados na secção B do Anexo da Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários ([^6^](http://publications.europa.eu/resource/cellar/0e742216-68b1-42fa-98c2-c123e5ffd6c8.0014.02/DOC_1#E0006)), quer de mercadorias;
+a) Mercados em que se efectuam regularmente operações de negociação, compensação e liquidação quer de quaisquer instrumentos enumerados na secção B do Anexo da Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários ([^2^](http://publications.europa.eu/resource/cellar/451c8ec3-85f3-11ed-9887-01aa75ed71a1.0001.02/DOC_1#E0002)), quer de mercadorias;
 
 b) Sistemas em que se efectuam regularmente operações de negociação, compensação e liquidação de pagamentos.
 

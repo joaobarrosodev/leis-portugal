@@ -10,6 +10,9 @@
 | Grécia | 1 de Janeiro de 2001 | 1 de Janeiro de 2002 | n/a |
 | Espanha | 1 de Janeiro de 1999 | 1 de Janeiro de 2002 | n/a |
 | França | 1 de Janeiro de 1999 | 1 de Janeiro de 2002 | n/a |
+| [▼M10](http://publications.europa.eu/resource/celex/32022R1207) |  |  |  |
+| Croácia | 1 de janeiro de 2023 | 1 de janeiro de 2023 | Não |
+| [▼M2](http://publications.europa.eu/resource/celex/32005R2169) |  |  |  |
 | Irlanda | 1 de Janeiro de 1999 | 1 de Janeiro de 2002 | n/a |
 | Itália | 1 de Janeiro de 1999 | 1 de Janeiro de 2002 | n/a |
 | [▼M4](http://publications.europa.eu/resource/celex/32007R0835) |  |  |  |
