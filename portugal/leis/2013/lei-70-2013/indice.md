@@ -32,6 +32,8 @@
 
 [Artigo 11.º-B — Dispensa de entregas ao Fundo de Compensação do Trabalho](artigo-0011-b.md)
 
+[Artigo 11.º-C — Diferimento e suspensão de prazos](artigo-0011-c.md)
+
 [Artigo 12.º — Montante das entregas](artigo-0012.md)
 
 [Artigo 13.º — Formas de pagamento das entregas](artigo-0013.md)
