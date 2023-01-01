@@ -14,6 +14,8 @@ e) Requisitar documentos dos notários, conservadores e outras entidades oficiai
 
 f) Utilizar as suas instalações quando a utilização for necessária ao exercício da acção inspectiva.
 
+g) Aceder aos dados constantes do Registo Central do Beneficiário Efetivo.
+
 2 - O acesso à informação protegida pelo segredo profissional ou qualquer outro dever de sigilo legalmente regulado depende de autorização judicial, nos termos da legislação aplicável.
 
 3 - Sem prejuízo do número anterior, o acesso à informação protegida pelo sigilo bancário e pelo sigilo previsto no Regime Jurídico do Contrato de Seguro faz-se nos termos previstos nos artigos 63.º-A, 63.º-B e 63.º-C.
@@ -39,6 +41,8 @@ a) Nos casos de acesso directo, cópia da decisão fundamentada proferida pelo d
 b) Nos casos de acesso directo com audição prévia obrigatória do sujeito passivo ou de familiares ou terceiros que se encontrem numa relação especial com o contribuinte, prevista no n.º 5 do artigo 63.º-B, cópia da decisão fundamentada proferida pelo director-geral dos Impostos ou pelo director-geral das Alfândegas e dos Impostos Especiais sobre o Consumo e cópia da notificação dirigida para o efeito de assegurar a referida audição prévia.
 
 8 - As instituições de crédito, sociedades financeiras e demais entidades devem cumprir as obrigações relativas ao acesso a elementos cobertos pelo sigilo a que estejam vinculadas no prazo de 10 dias úteis.
+
+> Alterado pelo/a Artigo 254.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 268.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
