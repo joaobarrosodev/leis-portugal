@@ -58,3 +58,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-09-07 | REGULAMENTO (UE) 2021/1372 |
 | 2022-02-11 | REGULAMENTO (UE) 2022/175 |
 | 2022-09-06 | M71 |
+| 2023-01-01 | REGULAMENTO (UE) 2022/2246 |
