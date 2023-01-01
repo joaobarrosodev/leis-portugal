@@ -24,4 +24,8 @@ b) Nos casos de sujeitos passivos já registados e abrangidos pelo regime normal
 
 8 - Para efeitos do disposto no n.º 1, consideram-se cumpridos os prazos aí previstos desde que a data da sua transmissão tenha ocorrido até ao termo desses prazos.
 
+9 - As declarações periódicas, nos termos da alínea a) do n.º 1, relativas ao mês de junho, e nos termos da alínea b) do n.º 1, relativas ao segundo trimestre, devem ser enviadas até 20 de setembro.
+
+> Alterado pelo/a Artigo 235.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
+
 > Alterado pelo/a Artigo 286.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28

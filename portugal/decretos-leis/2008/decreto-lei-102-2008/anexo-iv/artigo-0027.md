@@ -30,6 +30,10 @@ d) Não beneficiem, à data em que a opção produza efeitos, de diferimento do 
 
 9 - A forma e prazo de exercício da opção prevista no número anterior são reguladas por portaria do membro do Governo responsável pela área das finanças.
 
+10 - O prazo de entrega do montante de imposto exigível, nos termos da alínea a) do n.º 1, relativo ao mês de junho, e nos termos da alínea b) do n.º 1, relativo ao segundo trimestre, é prolongado até 25 de setembro.
+
+> Alterado pelo/a Artigo 235.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
+
 > Alterado pelo/a Artigo 286.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
