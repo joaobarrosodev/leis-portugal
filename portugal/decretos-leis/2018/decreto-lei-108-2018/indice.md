@@ -26,6 +26,8 @@
 
 [Artigo 10.º — Princípio da cooperação](artigo-0010.md)
 
+[Artigo 10.º-A — Princípio da abordagem proporcional](artigo-0010-a.md)
+
 [Artigo 11.º — Notificações e prazos](artigo-0011.md)
 
 ### Capítulo III — Quadro regulador
@@ -456,9 +458,21 @@
 
 [Artigo 183.º — Apreensão cautelar](artigo-0183.md)
 
-[Artigo 184.º — Contraordenações](artigo-0184.md)
+[Artigo 184.º — Contraordenações ambientais](artigo-0184.md)
 
-[Artigo 185.º — Instrução e decisão dos processos](artigo-0185.md)
+[Artigo 184.º-A — Contraordenações simples](artigo-0184-a.md)
+
+[Artigo 184.º-B — Contraordenações laborais](artigo-0184-b.md)
+
+[Artigo 184.º-C — Contraordenações económicas](artigo-0184-c.md)
+
+[Artigo 185.º — Instrução e decisão dos processos de contraordenações ambientais](artigo-0185.md)
+
+[Artigo 185.º-A — Instrução e decisão dos processos de contraordenações simples](artigo-0185-a.md)
+
+[Artigo 185.º-B — Instrução e decisão dos processos de contraordenações laborais](artigo-0185-b.md)
+
+[Artigo 185.º-C — Instrução e decisão dos processos de contraordenações económicas](artigo-0185-c.md)
 
 [Artigo 186.º — Produto das coimas](artigo-0186.md)
 
@@ -503,6 +517,8 @@
 [Artigo 205.º — Regulamentação](artigo-0205.md)
 
 [Artigo 206.º — Norma revogatória](artigo-0206.md)
+
+[Artigo 206.º-A — Regiões autónomas](artigo-0206-a.md)
 
 [Artigo 207.º — Entrada em vigor e produção de efeitos](artigo-0207.md)
 

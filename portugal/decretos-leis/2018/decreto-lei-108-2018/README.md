@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2018-12-03 | Decreto-Lei n.º 108/2018 |
 | 2019-04-02 | Declaração de Retificação n.º 4/2019 |
+| 2023-01-01 | Decreto-Lei n.º 81/2022 |
