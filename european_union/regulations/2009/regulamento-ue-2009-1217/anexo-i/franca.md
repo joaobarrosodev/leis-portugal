@@ -14,7 +14,7 @@
 
 7. Bourgogne
 
-8. Nord-Pas-de-Calais
+8. Nord-Pas de Calais
 
 9. Lorraine
 
@@ -40,12 +40,10 @@
 
 20. Languedoc-Roussillon
 
-21. Provence-Alpes-Côte-d'Azur
+21. Provence-Alpes-Côte d’Azur
 
 22. Corse
 
-23. Guadeloupe
+23. Antilles françaises
 
-24. Martinique
-
-25. La Réunion
+24. La Réunion
