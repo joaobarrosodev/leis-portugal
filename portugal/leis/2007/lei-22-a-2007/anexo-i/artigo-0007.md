@@ -4,8 +4,6 @@
 
 a) Aos automóveis de passageiros;
 
-b) Aos automóveis ligeiros de utilização mista e aos automóveis ligeiros de mercadorias, que não sejam tributados pelas taxas reduzidas nem pela taxa intermédia.
-
 TABELA A
 
 Componente cilindrada
@@ -65,6 +63,8 @@ Componente cilindrada
 8 - Os veículos que se encontrem equipados com motores preparados para o consumo, no seu sistema de propulsão, exclusivamente de gás de petróleo liquefeito (GPL), gás natural ou bioetanol, são tributados, na componente ambiental, pelas taxas correspondentes aos veículos a gasolina.
 
 9 - Os veículos que se encontrem equipados com motores preparados para o consumo, no seu sistema de propulsão, de biodiesel são tributados, na componente ambiental, pelas taxas correspondentes aos veículos a gasóleo.
+
+> Alterado pelo/a Artigo 246.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 299.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 

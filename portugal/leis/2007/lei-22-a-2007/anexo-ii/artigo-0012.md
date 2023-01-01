@@ -1,18 +1,18 @@
 ###### Artigo 12.º — Taxas - categoria D
 
-As taxas aplicáveis aos veículos da categoria D são as seguintes:
-
 Veículos de peso bruto inferior a 12 t
 
 (ver documento original)
 
-Veículos a motor de peso bruto (maior ou igual que) 12 t
+Veículos a motor de peso bruto igual ou superior a 12 t
 
 (ver documento original)
 
 Veículos articulados e conjuntos de veículos
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 249.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 84/2021 - Diário da República n.º 235/2021, Série I de 2021-12-06](https://diariodarepublica.pt/dr/detalhe/lei/84-2021-175397115), em vigor a partir de 2022-01-01
 
