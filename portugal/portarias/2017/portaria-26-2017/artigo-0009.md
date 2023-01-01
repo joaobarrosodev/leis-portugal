@@ -16,17 +16,25 @@ d) No caso referido na alínea anterior, sempre que o nome ou denominação soci
 
 e) Sempre que a referência ao município ou parte do município onde se localiza a sede de uma entidade que intervenha no circuito comercial do vinho contenha a indicação, no todo ou em parte, de uma DO ou de uma IG, não tendo direito a tal designação, esta deve ser substituída pelo respetivo código postal completo;
 
-f) A indicação do volume nominal deve ser efetuada em litros, centilitros ou mililitros e expressa em algarismos, acompanhados da unidade de medida utilizada, ou do símbolo desta unidade legalmente prevista;
+f) Quando o engarrafamento de vinho ou vinho licoroso com direito a DO ou IG ocorra fora de Portugal e o engarrafador seja uma entidade não sediada em Portugal, é obrigatória a identificação na rotulagem do operador nacional que procedeu à expedição do produto, na seguinte forma:
 
-g) A referência ao lote deve ser precedida da letra maiúscula «L», seguida da identificação do lote e de modo a ser facilmente visível, claramente legível e indelével.
+i) Se o operador nacional for o produtor, com a indicação do seu nome ou da denominação social, bem como do município ou parte do município e Estado-Membro onde este tem a sua sede, precedida da expressão 'produzido por' ou 'produtor';
 
-2 - Na rotulagem e apresentação dos vinhos são utilizadas, quando aplicável, as seguintes denominações de venda:
+ii) Se o operador nacional não for o produtor, com a indicação do seu nome ou da denominação social, bem como do município ou parte do município e Estado-Membro onde este tem a sua sede, precedida da expressão 'comercializado por', 'comercializador', 'expedido por' ou 'expedidor'.
 
-a) «Vinho Sem Álcool», a bebida que apresente um título alcoométrico volúmico adquirido não superior a 0,5 % vol. obtida exclusivamente a partir de vinhos submetidos a tratamentos específicos de desalcoolização previstos na legislação em vigor;
+g) A indicação do volume nominal deve ser efetuada em litros, centilitros ou mililitros e expressa em algarismos, acompanhados da unidade de medida utilizada, ou do símbolo desta unidade legalmente prevista;
 
-b) «Vinho Parcialmente Desalcoolizado», a bebida que tenha sido obtida exclusivamente a partir de vinhos submetidos a tratamentos específicos de desalcoolização e apresente um título alcoométrico volúmico adquirido superior a 0,5 % vol. e inferior ao título alcoométrico adquirido estabelecido para a categoria do produto em causa.
+h) A referência ao lote deve ser precedida da letra maiúscula «L», seguida da identificação do lote e de modo a ser facilmente visível, claramente legível e indelével.
+
+2 - Para as categorias de produtos vitivinícolas Vinho, Vinho Espumante, Vinho Espumante de Qualidade, Vinho Espumante de Qualidade Aromático, Vinho Espumante Gaseificado, Vinho Frisante e Vinho Frisante Gaseificado, quando submetidos a um tratamento de desalcoolização previsto na legislação em vigor, a denominação da categoria de produto é acompanhada:
+
+a) Da menção 'desalcoolizado', se o título alcoométrico volúmico adquirido do produto não for superior a 0,5 %, ou
+
+b) Da menção 'parcialmente desalcoolizado', se o título alcoométrico volúmico adquirido do produto for superior a 0,5 % e inferior ao título alcoométrico volúmico adquirido mínimo da categoria antes da desalcoolização.
 
 3 - As menções obrigatórias, com exceção da marca, do lote e dos alergénios, devem ser inscritas no mesmo campo visual, no recipiente, de modo a poderem ser lidas simultaneamente, sem necessidade de o rodar, e devem apresentar-se em carateres indeléveis e distinguir-se claramente de outras indicações escritas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 312/2022 - Diário da República n.º 250/2022, Série I de 2022-12-29](https://diariodarepublica.pt/dr/detalhe/portaria/312-2022-205450898), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 325/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/325-2019-124879311), em vigor a partir de 2019-09-21, produz efeitos a partir de 2017-01-14
 
