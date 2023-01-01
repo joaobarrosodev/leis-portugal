@@ -85,6 +85,10 @@ Número da família de interpolação Variante/versões
 | ECAC, weighted | … |  | … |  |
 | EAER (combinadas) | … |  | … |  |
 | EAER city | … |  | … |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32022R0195) |  |  |  |  |
+| AER | … |  | … |  |
+| AERcity | … |  | … |  |
+| [▼B](http://publications.europa.eu/resource/celex/32020R0683) |  |  |  |  |
 | f0 (N) | … |  | … |  |
 | f1 (N/(km/h)) | … |  | … |  |
 | f2 (N/(km/h) (^2^)) | … |  | … |  |
@@ -136,8 +140,6 @@ Número da família de interpolação Variante/versões
 | f2 (N/(km/h) (^2^) | … | … |
 | RR (kg/t) | … | … |
 | Massa de ensaio (kg) | … |  |
-
-3.5. O(s) relatório(s) dos resultados da ferramenta de correlação referida no Regulamento de Execução (UE) 2017/1152 da Comissão (^138^) ou no Regulamento de Execução (UE) 2017/1153 da Comissão (^139^) e os valores NEDC finais
 
 3.5.1. Fator de desvio (se aplicável)
 

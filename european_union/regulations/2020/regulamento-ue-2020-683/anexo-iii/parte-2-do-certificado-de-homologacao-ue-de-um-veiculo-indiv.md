@@ -311,6 +311,20 @@ Consumo de energia elétrica … Wh/km
 
 Consumo de energia elétrica (ECAC,weighted): … Wh/km
 
+49.1. Valor de dispersão criptográfico do ficheiro de registos do fabricante (^4^) (^119^): …
+
+49.2. Veículo pesado sem emissões: sim/não (^4^) (^72^) (^169^)
+
+49.3. Veículo de serviço: sim/não (^4^) (^72^) (^170^)
+
+49.4. Valor de dispersão criptográfico do ficheiro de informações ao cliente: … (^4^) (^120^) (^170^)
+
+49.5.1. Emissões específicas de CO2 … gCO2/pkm (^4^) (^171^)
+
+49.6.1. Ocupação média (número de pessoas): … (^4^) (^172^)
+
+49.7. Subgrupo/grupo de veículos (^4^) (^176^): …
+
 51. Para os veículos para fins especiais: designação nos termos do anexo I, parte A, ponto 5, do Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho: …
 
 52. Observações: …
@@ -462,6 +476,22 @@ Consumo de energia elétrica (ECAC,weighted): … Wh/km
 48. Emissões de escape [**►M1**](http://publications.europa.eu/resource/celex/32022R0195) —————**◄**:
 
 48.1. Valor corrigido do coeficiente de absorção dos fumos: … (m^–1^)
+
+49. Emissões de CO2/consumo de combustível/consumo de energia elétrica
+
+49.1. Valor de dispersão criptográfico do ficheiro de registos do fabricante (^4^) (^119^): …
+
+49.2. Veículo pesado sem emissões: sim/não (^4^) (^72^) (^169^)
+
+49.3. Veículo de serviço: sim/não (^4^) (^72^) (^170^)
+
+49.4. Valor de dispersão criptográfico do ficheiro de informações ao cliente: … (^4^) (^120^) (^170^)
+
+49.5. Emissões específicas de CO2 … gCO2/pkm (^4^) (^171^)
+
+49.6. Ocupação média (número de pessoas): … (^4^) (^172^)
+
+49.7. Subgrupo/grupo de veículos (^4^) (^176^): …
 
 51. Para os veículos para fins especiais: designação nos termos do anexo I, parte A, ponto 5, do Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho: …
 
@@ -790,7 +820,17 @@ Consumo de energia elétrica (ECAC,weighted): … Wh/km
 
 49.1. Valor de dispersão criptográfico do ficheiro de registos do fabricante (^119^):..................................................................................
 
+49.2. Veículo pesado sem emissões: sim/não (^4^) (^72^) (^169^)
+
+49.3. Veículo de serviço: sim/não (^4^) (^72^) (^170^)
+
 49.4. Valor de dispersão criptográfico do ficheiro de informações ao cliente:............................................................................ (^120^) (^121^)
+
+49.5. Emissões específicas de CO2 … gCO2/tkm (^4^) (^171^)
+
+49.6. Valor médio da carga útil: … t’ (^4^) (^172^)
+
+49.7. Subgrupo/grupo de veículos (^4^) (^176^): …
 
 50. Homologado de acordo com os requisitos de projeto para o transporte de mercadorias perigosas: sim/classe(s): …/não (^4^):
 
@@ -942,7 +982,17 @@ Consumo de energia elétrica (ECAC,weighted): … Wh/km
 
 49.1. Valor de dispersão criptográfico do ficheiro de registos do fabricante (^119^):..................................................................................
 
+49.2. Veículo pesado sem emissões: sim/não (^4^) (^72^) (^169^)
+
+49.3. Veículo de serviço: sim/não (^4^) (^72^) (^170^)
+
 49.4. Valor de dispersão criptográfico do ficheiro de informações ao cliente:............................................................................ (^120^)
+
+49.5. Emissões específicas de CO2 … gCO2/tkm (^4^) (^171^)
+
+49.6. Valor médio da carga útil: … t’ (^4^) (^172^)
+
+49.7. Subgrupo/grupo de veículos (^4^) (^176^): …
 
 50. Homologado de acordo com os requisitos de projeto para o transporte de mercadorias perigosas: sim/classe(s): …/não (^4^):
 

@@ -12,6 +12,8 @@ O abaixo assinado [… (nome completo e funções)] certifica que o veículo:
 
 0.2.2. Para veículos homologados em várias fases, informação sobre a homologação do veículo de base/das fases anteriores
 
+0.2.2.1. Valores de parâmetros permitidos para homologação em várias fases para usar os valores de emissão do veículo de base (inserir intervalo, se aplicável) (^1^):
+
 0.2.3. Identificadores (se aplicável) (^161^):
 
 0.2.3.1. Identificador da família de interpolação: …
@@ -55,6 +57,8 @@ O abaixo assinado [… (nome completo e funções)] certifica que o veículo:
 0.2. Modelo: …
 
 0.2.1. Designação(ões) comercial(is): …
+
+0.2.2.1. Valores de parâmetros permitidos para homologação em várias fases para usar os valores de emissão do veículo de base (inserir intervalo, se aplicável) (^1^):
 
 0.2.3. Identificadores (se aplicável) (^161^):
 
@@ -252,22 +256,9 @@ Parte 2
 
 49. Emissões de CO2/consumo de combustível/consumo de energia elétrica (^162^) (^1^):
 
-1. Todos os grupos motopropulsores, exceto veículos elétricos puros (se aplicável)
+1. Todos os grupos motopropulsores, exceto híbridos elétricos OVC (se aplicável)
 
-| Valores NEDC | Emissões de CO2 | Consumo de combustível |
-| --- | --- | --- |
-| Condições urbanas (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Condições extraurbanas (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Combinado (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Ponderado, combinado (^4^) | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km |
-| Fator de desvio (se aplicável) |  |  |
-| Fator de verificação (se aplicável) | «1» ou «0» |  |
-
-2. Veículos elétricos puros e veículos híbridos elétricos OVC (se aplicável)
-
-| Consumo de energia elétrica (ponderado, combinado (^4^)) |  | … Wh/km |
-| --- | --- | --- |
-| Autonomia elétrica: |  | ... km |
+2. Autonomia elétrica de veículos elétricos puros (se aplicável)
 
 3. Veículo equipado com ecoinovações: sim/não (^4^)
 
@@ -275,36 +266,11 @@ Parte 2
 
 3.2. Redução total das emissões de CO2 devido à(s) ecoinovação(ões) (^68^) (repetir para cada combustível de referência ensaiado):
 
-3.2.1. Redução NEDC:... g/km (se aplicável)
-
 3.2.2. Redução WLTP:... g/km (se aplicável)
 
-4. Todos os grupos motopropulsores, exceto veículos elétricos puros, ao abrigo do Regulamento (UE) 2017/1151 da Comissão (se aplicável)
+4. Veículos híbridos elétricos OVC (se aplicável)
 
-| Valores WLTP | Emissões de CO2 | Consumo de combustível |
-| --- | --- | --- |
-| Baixo (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Médio (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Alto (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Extra alto (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Combinado: | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Ponderado, combinado (^4^) | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-
-5. Veículos elétricos puros e veículos híbridos elétricos OVC, ao abrigo do Regulamento (UE) 2017/1151 da Comissão (se aplicável)
-
-5.1. Veículos elétricos puros
-
-| Consumo de energia elétrica |  | … Wh/km |
-| --- | --- | --- |
-| Autonomia elétrica: |  | ... km |
-| Autonomia elétrica (cidade) |  | ... km |
-
-5.2. Veículos híbridos elétricos
-
-| Consumo de energia elétrica (ECAC, weighted): |  | … Wh/km |
-| --- | --- | --- |
-| Autonomia elétrica (EAER) |  | ... km |
-| Autonomia elétrica (cidade) (EAER city) |  | ... km |
+5. Autonomia elétrica de veículos híbridos elétricos (se aplicável);
 
 52. Observações (^165^): …
 
@@ -518,51 +484,33 @@ Parte 2
 
 48.1. Valor corrigido do coeficiente de absorção dos fumos: … (m^–1^)
 
-49. Emissões de CO2/consumo de combustível/consumo de energia elétrica (^162^) (^1^):
+49. Emissões de CO2/consumo de combustível/consumo de energia elétrica (^162^) (^1^) [**►M1**](http://publications.europa.eu/resource/celex/32022R0195) (^4^)**◄**:
 
-1. Todos os grupos motopropulsores, exceto veículos elétricos puros (se aplicável)
+1. Todos os grupos motopropulsores, exceto híbridos elétricos OVC (se aplicável)
 
-| Valores NEDC | Emissões de CO2 | Consumo de combustível |
-| --- | --- | --- |
-| Condições urbanas (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Condições extraurbanas (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Combinado (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Ponderado, combinado (^4^) | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km |
-| Fator de desvio (se aplicável) |  |  |
-| Fator de verificação (se aplicável) | «1» ou «0» |  |
+2. Autonomia elétrica de veículos elétricos puros (se aplicável)
 
-2. Veículos elétricos puros e veículos híbridos elétricos OVC (se aplicável)
+4. Veículos híbridos elétricos OVC (se aplicável)
 
-| Consumo de energia elétrica (ponderado, combinado (^4^)) |  | … Wh/km |
-| --- | --- | --- |
-| Autonomia elétrica: |  | ... km |
+5. Autonomia em modo elétrico de veículos híbridos elétricos OVC (se aplicável);
 
-4. Todos os grupos motopropulsores, exceto veículos elétricos puros, ao abrigo do Regulamento (UE) 2017/1151 da Comissão (se aplicável)
+49. Emissões de CO2/consumo de combustível/consumo de energia elétrica (^4^)
 
-| Valores WLTP | Emissões de CO2 | Consumo de combustível |
-| --- | --- | --- |
-| Baixo (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Médio (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Alto (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Extra alto (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Combinado: | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Ponderado, combinado (^4^) | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
+49.1. Valor de dispersão criptográfico do ficheiro de registos do fabricante (^4^) (^119^): …
 
-5. Veículos elétricos puros e veículos híbridos elétricos OVC, ao abrigo do Regulamento (UE) 2017/1151 da Comissão (se aplicável)
+49.2. Veículo pesado sem emissões: sim/não (^4^) (^72^) (^169^)
 
-5.1. Veículos elétricos puros
+49.3. Veículo de serviço: sim/não (^4^) (^72^) (^170^)
 
-| Consumo de energia elétrica |  | … Wh/km |
-| --- | --- | --- |
-| Autonomia elétrica: |  | ... km |
-| Autonomia elétrica (cidade) |  | ... km |
+49.4. Valor de dispersão criptográfico do ficheiro de informações ao cliente: … (^4^) (^120^) (^170^)
 
-5.2. Veículos híbridos elétricos
+49.5.1. Emissões específicas de CO2 … gCO2/pkm (^4^) (^171^)
 
-| Consumo de energia elétrica (ECAC, weighted): |  | … Wh/km |
-| --- | --- | --- |
-| Autonomia elétrica (EAER) |  | ... km |
-| Autonomia elétrica (cidade) (EAER city) |  | ... km |
+49.6.1. Ocupação média (número de pessoas): … (^4^) (^172^)
+
+49.7. Subgrupo/grupo de veículos (^4^) (^176^): …
+
+49.8. Valor de dispersão criptográfico do ficheiro de informações do veículo: (^4^) (^180^) …
 
 52. Observações (^165^): …
 
@@ -737,6 +685,24 @@ Parte 2
 48. Emissões de escape (^162^) (^163^) (^164^):
 
 48.1. Valor corrigido do coeficiente de absorção dos fumos: … (m^–1^)
+
+49. Emissões de CO2/consumo de combustível/consumo de energia elétrica(^4^)
+
+49.1. Valor de dispersão criptográfico do ficheiro de registos do fabricante (^4^) (^119^): …
+
+49.2. Veículo pesado sem emissões: sim/não (^4^) (^72^) (^169^)
+
+49.3. Veículo de serviço: sim/não (^4^) (^72^) (^170^)
+
+49.4. Valor de dispersão criptográfico do ficheiro de informações ao cliente: … (^4^) (^120^) (^170^)
+
+49.5.1. Emissões específicas de CO2 … gCO2/pkm (^4^) (^171^)
+
+49.6.1. Ocupação média (número de pessoas): … (^4^) (^172^)
+
+49.7. Subgrupo/grupo de veículos (^4^) (^176^): …
+
+49.8. Valor de dispersão criptográfico do ficheiro de informações do veículo: (^4^) (^180^) …
 
 52. Observações (^165^): …
 
@@ -916,22 +882,9 @@ Parte 2
 
 49. Emissões de CO2/consumo de combustível/consumo de energia elétrica (^162^) (^1^):
 
-1. Todos os grupos motopropulsores, exceto veículos elétricos puros (se aplicável)
+1. Todos os grupos motopropulsores, exceto híbridos elétricos OVC (se aplicável)
 
-| Valores NEDC | Emissões de CO2 | Consumo de combustível |
-| --- | --- | --- |
-| Condições urbanas (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Condições extraurbanas (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Combinado (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Ponderado, combinado (^4^) | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km |
-| Fator de desvio (se aplicável) |  |  |
-| Fator de verificação (se aplicável) | «1» ou «0» |  |
-
-2. Veículos elétricos puros e veículos híbridos elétricos OVC (se aplicável)
-
-| Consumo de energia elétrica (ponderado, combinado (^4^)) |  | … Wh/km |
-| --- | --- | --- |
-| Autonomia elétrica: |  | ... km |
+2. Autonomia elétrica de veículos elétricos puros (se aplicável)
 
 3. Veículo equipado com ecoinovações: sim/não (^4^)
 
@@ -939,36 +892,11 @@ Parte 2
 
 3.2. Redução total das emissões de CO2 devido à(s) ecoinovação(ões) (^68^) (repetir para cada combustível de referência ensaiado):
 
-3.2.1. Redução NEDC:... g/km (se aplicável)
-
 3.2.2. Redução WLTP:... g/km (se aplicável)
 
-4. Todos os grupos motopropulsores, exceto veículos elétricos puros, ao abrigo do Regulamento (UE) 2017/1151 da Comissão (se aplicável)
+4. Veículos híbridos elétricos OVC (se aplicável)
 
-| Valores WLTP | Emissões de CO2 | Consumo de combustível |
-| --- | --- | --- |
-| Baixo (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Médio (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Alto (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Extra alto (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Combinado: | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Ponderado, combinado (^4^) | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-
-5. Veículos elétricos puros e veículos híbridos elétricos OVC, ao abrigo do Regulamento (UE) 2017/1151 da Comissão (se aplicável)
-
-5.1. Veículos elétricos puros
-
-| Consumo de energia elétrica |  | … Wh/km |
-| --- | --- | --- |
-| Autonomia elétrica: |  | ... km |
-| Autonomia elétrica (cidade) |  | ... km |
-
-5.2. Veículos híbridos elétricos
-
-| Consumo de energia elétrica (ECAC, weighted): |  | … Wh/km |
-| --- | --- | --- |
-| Autonomia elétrica (EAER) |  | ... km |
-| Autonomia elétrica (cidade) (EAER city) |  | ... km |
+5. Autonomia elétrica de veículos híbridos elétricos (se aplicável);
 
 52. Observações (^165^): …
 
@@ -1184,49 +1112,13 @@ Parte 2
 
 49. Emissões de CO2/consumo de combustível/consumo de energia elétrica (^162^) (^169^) (^1^)
 
-1. Todos os grupos motopropulsores, exceto veículos elétricos puros (se aplicável)
+1. Todos os grupos motopropulsores, exceto híbridos elétricos OVC (se aplicável)
 
-| Valores NEDC | Emissões de CO2 | Consumo de combustível |
-| --- | --- | --- |
-| Condições urbanas (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Condições extraurbanas (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Combinado (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Ponderado, combinado (^4^) | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km |
-| Fator de desvio (se aplicável) |  |  |
-| Fator de verificação (se aplicável) | «1» ou «0» |  |
+2. Autonomia elétrica de veículos elétricos puros (se aplicável)
 
-2. Veículos elétricos puros e veículos híbridos elétricos OVC (se aplicável)
+4. Veículos híbridos elétricos OVC (se aplicável)
 
-| Consumo de energia elétrica (ponderado, combinado (^4^)) |  | … Wh/km |
-| --- | --- | --- |
-| Autonomia elétrica: |  | ... km |
-
-4. Todos os grupos motopropulsores, exceto veículos elétricos puros, ao abrigo do Regulamento (UE) 2017/1151 da Comissão (se aplicável)
-
-| Valores WLTP | Emissões de CO2 | Consumo de combustível |
-| --- | --- | --- |
-| Baixo (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Médio (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Alto (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Extra alto (^4^): | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Combinado: | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-| Ponderado, combinado (^4^) | … g/km | … l/100 km ou m^3^/100 km ou kg/100 km (^4^) |
-
-5. Veículos elétricos puros e veículos híbridos elétricos OVC, ao abrigo do Regulamento (UE) 2017/1151 da Comissão (se aplicável)
-
-5.1. Veículos elétricos puros
-
-| Consumo de energia elétrica |  | … Wh/km |
-| --- | --- | --- |
-| Autonomia elétrica: |  | ... km |
-| Autonomia elétrica (cidade) |  | ... km |
-
-5.2. Veículos híbridos elétricos
-
-| Consumo de energia elétrica (ECAC, weighted): |  | … Wh/km |
-| --- | --- | --- |
-| Autonomia elétrica (EAER) |  | ... km |
-| Autonomia elétrica (cidade) (EAER city) |  | ... km |
+5. Autonomia elétrica de veículos híbridos elétricos (se aplicável);
 
 49.1. Valor de dispersão criptográfico do ficheiro de registos do fabricante (^119^):........................................................................
 
@@ -1659,3 +1551,5 @@ Parte 2
 45.1. Valores característicos (^4^): D: …/V: …/S: …/U: …
 
 52. Observações (^165^): …
+
+---

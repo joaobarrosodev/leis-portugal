@@ -4,7 +4,7 @@
 
 2.1.1. Ensaio do tipo 1 (^130^) (^131^), (emissões de escape dos veículos no ciclo de ensaio após arranque a frio)
 
-**Valores médios NEDC, valores mais elevados WLTP**
+Valores mais elevados WLTP
 
 | Variante/Versão do veículo: | … | … | … |
 | --- | --- | --- | --- |

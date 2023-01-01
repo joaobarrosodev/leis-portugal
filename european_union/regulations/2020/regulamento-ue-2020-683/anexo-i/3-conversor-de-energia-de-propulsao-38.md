@@ -1096,7 +1096,7 @@
 
 3.5.5.6. Ensaio WHTC ao consumo de combustível em modo duplo combustível (^42^) (^59^): … g/kWh
 
-3.5.6. Veículo equipado com uma ecoinovação, na aceção do artigo 12.º do Regulamento (CE) n.º 443/2009 do Parlamento Europeu e do Conselho (^60^), para veículos da categoria M1, ou do artigo 12.º do Regulamento (UE) n.º 510/2011 do Parlamento Europeu e do Conselho (^61^), para veículos da categoria N1: sim/não (^4^)
+3.5.6. Veículo equipado com uma ecoinovação, na aceção do artigo 11.º do Regulamento (UE) 2019/631 (^175^), no caso de veículos das categorias M1) ou N1: Sim/não (^1^)
 
 3.5.6.1. Modelo/variante/versão do veículo de referência, tal como referido no artigo 5.º do Regulamento de Execução (UE) n.º 725/2011 da Comissão (^62^) para os veículos M1, ou como referido no artigo 5.º do Regulamento de Execução (UE) n.º 427/2014 da Comissão (^63^) para os veículos N1 (se aplicável)...
 
@@ -1142,43 +1142,25 @@
 
 3.5.7.2.1.1. Veículo alto: … g/km
 
-3.5.7.2.1.1.0. Veículo alto (NEDC): … g/km
-
 3.5.7.2.1.2. Veículo baixo (se aplicável): … g/km
 
-3.5.7.2.1.2.0. Veículo baixo (se aplicável) (NEDC): … g/km
-
 3.5.7.2.1.3. Veículo M (se aplicável): … g/km
-
-3.5.7.2.1.3.0. Veículo M (se aplicável) (NEDC): … g/km
 
 3.5.7.2.2. Emissões mássicas de CO2 em conservação de carga no caso de OVC-HEV
 
 3.5.7.2.2.1. Emissões mássicas de CO2 em conservação de carga no caso de veículo alto: g/km
 
-3.5.7.2.2.1.0. Emissões mássicas de CO2 combinadas no caso de veículo alto (NEDC, Condição B): g/km
-
 3.5.7.2.2.2. Emissões mássicas de CO2 em conservação de carga no caso de veículo baixo (se aplicável): g/km
 
-3.5.7.2.2.2.0. Emissões mássicas de CO2 combinadas no caso de veículo baixo (se aplicável) (NEDC, Condição B): g/km
-
 3.5.7.2.2.3. Emissões mássicas de CO2 em conservação de carga no caso de veículo M (se aplicável): g/km
-
-3.5.7.2.2.3.0. Emissões mássicas de CO2 combinadas no caso de veículo M (se aplicável) (NEDC, Condição B): g/km
 
 3.5.7.2.3. Emissão mássica de CO2 em perda de carga e emissão mássica de CO2 ponderada para OVC-HEV
 
 3.5.7.2.3.1. Emissões mássicas de CO2 em perda de carga no caso de veículo alto: … g/km
 
-3.5.7.2.3.1.0. Emissões mássicas de CO2 em perda de carga no caso de veículo alto (NEDC, Condição A): … g/km
-
 3.5.7.2.3.2. Emissões mássicas de CO2 em perda de carga no caso de veículo baixo (se aplicável): … g/km
 
-3.5.7.2.3.2.0. Emissões mássicas de CO2 em perda de carga no caso de veículo baixo (se aplicável) (NEDC, Condição A): … g/km
-
 3.5.7.2.3.3. Emissões mássicas de CO2 em perda de carga no caso de veículo M (se aplicável): … g/km
-
-3.5.7.2.3.3.0. Emissões mássicas de CO2 em perda de carga no caso de veículo M (se aplicável) (NEDC, Condição A): … g/km
 
 3.5.7.2.3.4. Valores de CO2 ponderado mínimo e máximo dentro da família de interpolação OVC: … g/km
 
@@ -1220,7 +1202,7 @@
 
 3.5.7.5.2.3. Veículo M (se aplicável): … Wh/km
 
-3.5.8. Veículo equipado com uma ecoinovação, na aceção do artigo 12.º do Regulamento (CE) n.º 443/2009, no que diz respeito aos veículos da categoria M1, ou do artigo 12.º do Regulamento (UE) n.º 510/2011, no que diz respeito aos veículos da categoria N1: sim/não (^4^)
+3.5.8. Veículo equipado com uma ecoinovação, na aceção do artigo 11.º do Regulamento (UE) 2019/631, no caso de veículos das categorias M1) ou N1: sim/não(1)
 
 3.5.8.1. Modelo/variante/versão do veículo de referência, tal como referido no artigo 5.º do Regulamento de Execução (UE) n.º 725/2011, no que diz respeito à categoria de veículos M1, ou do artigo 5.º do Regulamento de Execução (UE) n.º 427/2014, no que diz respeito à categoria de veículos N1 (se aplicável): …
 
@@ -1231,7 +1213,8 @@
 | Decisão que aprova a ecoinovação (^65^) | Código da ecoinovação (^66^) | 1. Emissões de CO2 do veículo de referência (g/km) | 2. Emissões de CO2 do veículo ecoinovador (g/km) | 3. Emissões de CO2 do veículo de referência no ciclo de ensaio do tipo 1 (^67^) | 4. Emissões de CO2 do veículo ecoinovador no ciclo de ensaio de tipo 1 | 5. Taxa de utilização (UF), ou seja, proporção de tempo de utilização da tecnologia em condições normais de funcionamento | Reduções de emissões de CO2 ((1 – 2) – (3 – 4)) * 5 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | xxxx/201x |  |  |  |  |  |  |  |
-| Total da redução de emissões de CO2 nos NEDC (g/km) (^68^) |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32022R0195) ————— |  |  |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32020R0683) |  |  |  |  |  |  |  |
 | Total da redução de emissões de CO2 nos WLTP (g/km) (^68^) |  |  |  |  |  |  |  |
 
 3.5.9. Certificação das emissões de CO2 e do consumo de combustível [para veículos pesados, conforme especificado no artigo 6.º do Regulamento (UE) 2017/2400 da Comissão (^71^)]

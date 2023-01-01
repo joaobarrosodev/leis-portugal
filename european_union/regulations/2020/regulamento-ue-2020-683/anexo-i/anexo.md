@@ -344,13 +344,13 @@ NOTAS EXPLICATIVAS
 
 (^171^) Como indicado no ponto 2.3 do ficheiro de informações do cliente elaborado em conformidade com o modelo estabelecido no anexo IV, parte II, do Regulamento (UE) 2017/2400.
 
-(^172^) Como indicado no ponto 2.4 do ficheiro de informações do cliente elaborado em conformidade com o modelo estabelecido no anexo IV, parte II, do Regulamento (UE) 2017/2400.
+(^172^) Como indicado no ficheiro de informações do cliente elaborado em conformidade com o modelo estabelecido no anexo IV, parte II, do Regulamento (UE) 2017/2400
 
 (^173^) Regulamento n.º 105 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de veículos destinados ao transporte de mercadorias perigosas no que diz respeito às suas características específicas de construção (JO L 230 de 31.8.2010, p. 253).
 
 (^174^) Sobre o termo «ponto de engate 0», ver o anexo II, parte 2, secção A, ponto 1.3.1.2, do Regulamento de Execução (UE) 2021/535.
 
-(^175^) Regulamento de Execução (UE) 2022/1362 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/94617845-49b4-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0001)).
+(^175^) Regulamento de Execução (UE) 2022/1362 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/cf4e2ee3-9c44-11ed-b508-01aa75ed71a1.0012.02/DOC_1#E0001)).
 
 (^176^) Na aceção do anexo I, ponto 6, do Regulamento de Execução (UE) 2022/1362.
 
@@ -367,3 +367,15 @@ NOTAS EXPLICATIVAS
 (^182^) Em conformidade com os quadros constantes do anexo I do Regulamento de Execução (UE) 2022/1362.
 
 (^183^) sistemas homologados em conformidade com os requisitos estabelecidos nos atos regulamentares enumerados no anexo II do Regulamento (UE) 2018/858. Os acrónimos correspondem aos sistemas referidos nos pontos 6.7, 7.4, 8.12, 10.1.1, 12.2.4, 12.6.5, 12.8, 12.11, 12.12, 12.13, 12.16, 12.17 e 17.
+
+(^184^) Regulamento (UE) 2019/631 do Parlamento Europeu e do Conselho, de 17 de abril de 2019, que estabelece normas de desempenho em matéria de emissões de CO2 dos automóveis novos de passageiros e dos veículos comerciais ligeiros novos e que revoga os Regulamentos (CE) n.º 443/2009 e (UE) n.º 510/2011 (JO L 111 de 25.4.2019, p. 13).
+
+(^185^) Subgrupo de veículos em conformidade com o anexo I, ponto 1, do Regulamento (UE) 2019/1242 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que estabelece normas de desempenho em matéria de emissões de CO2 dos veículos pesados novos e que altera os Regulamentos (CE) n.º 595/2009 e (UE) 2018/956 do Parlamento Europeu e do Conselho e a Diretiva 96/53/CE do Conselho (JO L 198 de 25.7.2019, p. 202) ou, se não houver subgrupos, o grupo de veículos em conformidade com o anexo I, ponto 1, do Regulamento (UE) 2017/2400.
+
+(^186^) Em conformidade com o ponto 2.5.3.8.1 da adenda ao certificado de homologação CE constante do apêndice 4 do anexo I do Regulamento (UE) 2017/1151.
+
+(^187^) Em conformidade com o ponto 2.5.3.8.3 da adenda ao certificado de homologação CE constante do apêndice 4 do anexo I do Regulamento (UE) 2017/1151.
+
+(^188^) Aplicável a veículos homologados em conformidade com os requisitos estabelecidos no artigo 6.º, n.º 3, do Regulamento de Execução (UE) 2021/535 da Comissão
+
+(^189^) Redigido em conformidade com o modelo estabelecido no anexo IV, parte II, do Regulamento (UE) 2017/2400

@@ -238,7 +238,7 @@ c) as interações desses sistemas com outros sistemas no interior do modelo de 
 
 12.16.6. Instruções para a recuperação dos dados do EDR: …
 
-12.16.6.1. Descrição do método de comunicação das informações exigidas nos termos do artigo 4.º, n.º 3, alínea b), do Regulamento Delegado (UE) 2022/545 da Comissão ([^*1^](http://publications.europa.eu/resource/cellar/94617845-49b4-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0002)): manual/automatizado (^4^)
+12.16.6.1. Descrição do método de comunicação das informações exigidas nos termos do artigo 4.º, n.º 3, alínea b), do Regulamento Delegado (UE) 2022/545 da Comissão ([^*1^](http://publications.europa.eu/resource/cellar/cf4e2ee3-9c44-11ed-b508-01aa75ed71a1.0012.02/DOC_1#E0002)): manual/automatizado (^4^)
 
 12.16.7. Conformidade com os requisitos técnicos do Regulamento n.º 160 da ONU:
 
