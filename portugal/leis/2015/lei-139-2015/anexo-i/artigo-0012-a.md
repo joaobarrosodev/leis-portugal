@@ -32,15 +32,15 @@ d) 60 dias após a data limite de cumprimento da obrigação declarativa, no cas
 
 4 - O justo impedimento deve ser invocado na declaração entregue nos termos do número anterior.
 
-5 - O contabilista certificado deve, no prazo máximo de 15 dias úteis contados da data do cumprimento das obrigações declarativas fiscais previstas no n.º 3, apresentar à Autoridade Tributária e Aduaneira, através do Portal das Finanças, os seguintes documentos:
+5 - O contabilista certificado deve, no prazo máximo de 20 dias contados da data-limite do cumprimento das obrigações declarativas fiscais previstas no n.º 3, apresentar à Autoridade Tributária e Aduaneira, através do Portal das Finanças, os seguintes documentos:
 
 a) Para as situações previstas nas alíneas a) e b) do n.º 1, certidão de óbito e comprovativo do grau de parentesco;
 
-b) Para as situações previstas na alínea c) do n.º 1, o certificado de incapacidade emitido pelo médico de família ou documento emitido pelo centro hospitalar em caso de internamento que comprovem que se trata de uma doença súbita e grave que impossibilita o contabilista certificado de dar cumprimento às obrigações declarativas do cliente ou indicar um contabilista certificado suplente;
+b) Para as situações previstas na alínea c) do n.º 1, o certificado de incapacidade emitido pelas entidades competentes do Serviço Nacional de Saúde que comprove que se trata de uma situação que impossibilita o contabilista certificado de dar cumprimento às obrigações declarativas do cliente ou indicar um contabilista certificado suplente;
 
 c) Na situação de parentalidade, comprovativo do nascimento ou da adoção.
 
-d) Para as situações previstas na alínea c) do n.º 1, referentes a assistência inadiável e imprescindível, o certificado de incapacidade temporária para o trabalho para assistência a familiares emitido pelo médico de família que comprove que se trata de uma doença súbita e grave que impossibilita o contabilista certificado de dar cumprimento às obrigações declarativas do cliente ou indicar um contabilista certificado suplente.
+d) (Revogada.)
 
 6 - A ocorrência do justo impedimento afasta a responsabilidade contraordenacional ou penal, bem como os juros compensatórios, quando a obrigação declarativa em falta for cumprida nos prazos previstos no n.º 3.
 
@@ -49,6 +49,10 @@ d) Para as situações previstas na alínea c) do n.º 1, referentes a assistên
 8 - As obrigações declarativas fiscais abrangidas pelo regime previsto neste artigo são definidas por portaria do membro ao Governo responsável pela área das finanças.
 
 9 - O regime do justo impedimento de curta duração abrange ainda as obrigações de pagamento que não possam ser cumpridas sem a entrega das obrigações declarativas a que se referem os números anteriores.
+
+> Nota: [Artigo 275.º, Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192) confere natureza interpretativa à redação dada à alínea b) do n.º 5.
+
+> Alterado pelo/a Artigo 275.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 334.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28, produz efeitos a partir de 2023-01-01
 
