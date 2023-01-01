@@ -754,6 +754,12 @@
 
 [Artigo 307.º — Entrada em vigor](artigo-0307.md)
 
+[Assinatura](assinatura.md)
+
+[ANEXO I — [a que se referem os n.os 1 e 2 do artigo 24.º, a alínea b) do n.º 5 do artigo 25.º, a alínea e) do n.º 3 do artigo 33.º, o n.º 2 do artigo 35.º, o n.º 1 do artigo 43.º e o artigo 222.º]](anexo-i/anexo.md)
+
+[ANEXO II — Bases da concessão da rede nacional de transporte de eletricidade](anexo-ii/anexo.md)
+
 ### Capítulo I — Disposições e princípios gerais
 
 [Base I — Objeto da concessão](anexo-ii/base-i.md)
@@ -860,6 +866,8 @@
 
 [Base XLVI — Disposição transitória](anexo-ii/base-xlvi.md)
 
+[ANEXO III — Bases da concessão da Rede Nacional de Distribuição de Eletricidade em Média e Alta Tensão](anexo-iii/anexo.md)
+
 ### Capítulo I — Disposições e princípios gerais
 
 [Base I — Objeto da concessão](anexo-iii/base-i.md)
@@ -953,6 +961,8 @@
 [Base XXXIX — Litígios entre o concedente e a concessionária](anexo-iii/base-xxxix.md)
 
 [Base XL — Litígios entre a concessionária e os utilizadores da rede de distribuição](anexo-iii/base-xl.md)
+
+[ANEXO IV — Bases das concessões da rede de distribuição de eletricidade em baixa tensão](anexo-iv/anexo.md)
 
 ### Capítulo I — Disposições e princípios gerais
 

@@ -18,7 +18,7 @@ f) Beneficiem da pensão social de velhice.
 
 3 - Para efeitos do disposto no n.º 1 são, ainda, considerados clientes finais economicamente vulneráveis as pessoas singulares que, no universo dos clientes finais de energia elétrica em BT normal, obtenham um rendimento anual inferior ao rendimento anual máximo nos termos estabelecidos no número seguinte, ainda que não beneficiem de qualquer prestação social.
 
-4 - Considera-se economicamente vulnerável o cliente final que integre um agregado familiar cujo rendimento total anual seja igual ou inferior a (euro) 5808,00, acrescido de 50 % por cada elemento do agregado familiar que não aufira qualquer rendimento, incluindo o próprio, até um máximo de 10.
+4 - Considera-se economicamente vulnerável o cliente final que integre um agregado familiar cujo rendimento total anual seja igual ou inferior a 6272,64 (euro), acrescido de 50 % por cada elemento do agregado familiar que não aufira qualquer rendimento, incluindo o próprio, até um máximo de 10.
 
 5 - Para efeitos do disposto no número anterior, considera-se agregado familiar, em cada ano, o conjunto de pessoas constituído pelo cliente final e os dependentes a seu cargo nos termos definidos no Código do Imposto sobre o Rendimento das Pessoas Singulares, aprovado pelo Decreto-Lei n.º 442-A/88, de 30 de novembro, na sua redação atual.
 
@@ -27,3 +27,5 @@ f) Beneficiem da pensão social de velhice.
 7 - O rendimento anual máximo é anualmente revisto com vista à sua adequação à situação vigente no SEN.
 
 8 - Sem prejuízo da responsabilidade criminal a que possa haver lugar nos termos da lei, a prestação de falsas declarações pelo cliente final relativas aos critérios de elegibilidade e que visem a aplicação da tarifa social em seu benefício são sancionadas nos termos definidos no regime sancionatório do setor elétrico.
+
+> Alterado pelo/a Artigo 278.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01

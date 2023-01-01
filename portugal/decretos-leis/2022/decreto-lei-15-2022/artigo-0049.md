@@ -2,9 +2,9 @@
 
 1 - O titular de centro eletroprodutor de eletricidade de fonte renovável ou de instalação de armazenamento, com potência de ligação atribuída superior a 50 MVA, cede, por uma única vez e gratuitamente, ao município ou municípios onde se localiza o centro eletroprodutor, UPAC com potência instalada equivalente a 0,3 % da potência de ligação do centro eletroprodutor ou da instalação de armazenamento para instalação em edifícios municipais ou equipamentos de utilização coletiva ou, por indicação do município, às populações que se localizam na proximidade do centro eletroprodutor ou da instalação de armazenamento ou, em alternativa e com capacidade equivalente, postos de carregamento de veículos elétricos localizados em espaço público e destinados a utilização pública.
 
-2 - Os titulares de centros eletroprodutores de eletricidade de fonte renovável ou de instalação de armazenamento, com potência de ligação atribuída igual ou inferior a 50 MVA e superior a 1 MVA, efetuam a compensação prevista no artigo seguinte.
+2 - Os titulares de centros eletroprodutores de eletricidade de fonte renovável ou de instalação de armazenamento, com potência de ligação atribuída igual ou inferior a 50 MVA e superior a 1 MVA, efetuam a compensação prevista no número seguinte.
 
-3 - O titular do centro eletroprodutor ou da instalação de armazenamento procede à instalação da UPAC nos locais indicados e disponibilizados para o efeito pelos municípios beneficiários após obtenção por estes dos respetivos títulos de controlo prévio e, caso se verifique que as instalações referidas no número anterior já dispõem de UPAC instaladas, o município pode optar pela substituição da cedência referida no n.º 1 por uma compensação, única e em numerário, no valor de (euro) 1500,00 por MVA de potência de ligação atribuída.
+3 - O titular do centro eletroprodutor ou da instalação de armazenamento procede à instalação da UPAC nos locais indicados e disponibilizados para o efeito pelos municípios beneficiários após obtenção por estes dos respetivos títulos de controlo prévio e, caso se verifique que as instalações referidas no n.º 1 já dispõem de UPAC instaladas, o município pode optar pela substituição da cedência referida no n.º 1 por uma compensação, única e em numerário, no valor de (euro) 1500,00 por MVA de potência de ligação atribuída.
 
 4 - Nos casos referidos no número anterior, a compensação em numerário destina-se a ser aplicada na promoção da eficiência energética dos edifícios municipais ou equipamentos de utilização coletiva ou, ainda, dos edifícios habitacionais das populações, através da adoção das seguintes ações:
 
@@ -41,3 +41,5 @@ f) Intervenções para incorporação de soluções de arquitetura bioclimática
 8 - Não estão abrangidas pelo disposto nos números anteriores as alterações ao título de controlo prévio para reequipamento ou sobre-equipamento, nem a emissão de título de controlo prévio para hibridização.
 
 9 - Não podem ser solicitadas aos titulares de centro eletroprodutor ou instalação de armazenamento autónomo quaisquer outras contrapartidas ou cedências aos municípios para além das estabelecidas no presente decreto-lei.
+
+> Retificado pelo/a [Declaração de Retificação n.º 11-A/2022 - Diário da República n.º 51/2022, 1º Suplemento, Série I de 2022-03-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-a-2022-180477579), produz efeitos a partir de 2022-01-15
