@@ -22,4 +22,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4fa4532f-50f9-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Regulamento (UE) n.º 1408/2013 da Comissão, de 18 de dezembro de 2013, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia aos auxílios *de minimis* no setor agrícola (JO L 352 de 24.12.2013, p. 9).
+> ([^1^](http://publications.europa.eu/resource/cellar/92279ce4-9c11-11ed-b508-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1408/2013 da Comissão, de 18 de dezembro de 2013, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia aos auxílios *de minimis* no setor agrícola (JO L 352 de 24.12.2013, p. 9).
