@@ -1,7 +1,0 @@
-###### Artigo 35.º — Assistência financeira nacional
-
-1. Nas regiões dos Estados-Membros em que o grau de organização dos produtores do setor das frutas e produtos hortícolas seja significativamente inferior à média da União, os Estados-Membros podem conceder às organizações de produtores uma assistência financeira nacional, num montante não superior a 80 % das contribuições financeiras referidas no artigo 32.º, n.º 1, alínea a), e equivalente a 10 %, no máximo, do valor da produção comercializada de qualquer dessas organizações de produtores. Tal montante acresce ao fundo operacional.
-
-2. O grau de organização dos produtores numa região de um Estado-Membro é considerado significativamente inferior à média da União quando o grau médio de organização tiver sido inferior a 20 % durante três anos consecutivos anteriores à execução do programa operacional. O grau de organização é calculado dividindo o valor da produção de frutas e produtos hortícolas obtida na região em causa e comercializada por organizações de produtores, associações de organizações de produtores e agrupamentos de produtores, reconhecidos nos termos do artigo 125.º-E do Regulamento (CE) n.º 1234/2007 ou do Artigo 27.º do Regulamento (UE) n.º 1305/2013, pelo valor total da produção de frutas e produtos hortícolas obtida nessa região.
-
-3. Os Estados-Membros que concedem assistência financeira nacional nos termos do n.º 1 informam a Comissão das regiões que cumprem os critérios referidos no n.º 2 e da assistência financeira nacional concedida às organizações de produtores dessas regiões.

@@ -2,8 +2,6 @@
 
 A Comissão apresenta ao Parlamento Europeu e ao Conselho:
 
-a) De três em três anos e pela primeira vez até 21 de dezembro de 2016 um relatório sobre a aplicação das medidas relativas ao setor da apicultura estabelecidas nos artigos 55.º, 56.º e 57.º, nomeadamente sobre os últimos desenvolvimentos nos sistemas de identificação de colmeias;
-
 d) Até 31 de dezembro de 2025 e, posteriormente, de sete em sete anos, um relatório sobre a aplicação das regras de concorrência estabelecidas no presente regulamento ao sector agrícola em todos os Estados-Membros;
 
 d-A) Até 31 de dezembro de 2023, um relatório sobre os observatórios dos mercados da União criados nos termos do artigo 222.º-A;

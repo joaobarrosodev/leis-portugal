@@ -1,3 +1,0 @@
-###### Artigo 51.º — Inovação no setor vitivinícola
-
-Pode ser concedido apoio para investimentos corpóreos ou incorpóreos com vista ao desenvolvimento de novos produtos, processos e tecnologias respeitantes aos produtos referidos no Anexo VII, Parte II. O apoio tem por objetivo aumentar as possibilidades de comercialização e a competitividade dos produtos vitivinícolas da União e pode incluir um elemento de transferência de conhecimentos. As taxas máximas da ajuda relativas à contribuição da União para o apoio fornecido nos termos do presente artigo são idênticas às previstas no artigo 50.º, n.º 4.
