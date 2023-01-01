@@ -92,6 +92,8 @@
 
 [Artigo 19.º-A — Deduções no âmbito de parcerias de títulos de impacto social](anexo/artigo-0019-a.md)
 
+[Artigo 19.º-B — Incentivo fiscal à valorização salarial](anexo/artigo-0019-b.md)
+
 ### Capítulo II — Benefícios fiscais à poupança
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
@@ -195,6 +197,8 @@
 [Artigo 43.º-B — Incentivos à recapitalização das empresas](anexo/artigo-0043-b.md)
 
 [Artigo 43.º-C — Incentivo fiscal à aquisição de participações sociais pelos trabalhadores](anexo/artigo-0043-c.md)
+
+[Artigo 43.º-D — Regime fiscal de incentivo à capitalização das empresas](anexo/artigo-0043-d.md)
 
 ### Capítulo VII — Benefícios fiscais relativos a imóveis
 

@@ -28,6 +28,8 @@ d) Apenas considera as entradas em espécie correspondentes à conversão de cr�
 
 6 - O regime previsto no presente artigo não se aplica quando, no mesmo período de tributação ou num dos cinco períodos de tributação anteriores, o mesmo seja ou haja sido aplicado a sociedades que detenham direta ou indiretamente uma participação no capital social da empresa beneficiária, ou sejam participadas, direta ou indiretamente, pela mesma sociedade, na parte referente ao montante das entradas realizadas no capital social daquelas sociedades que haja beneficiado do presente regime.
 
+> Revogado pelo/a Artigo 281.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
+
 > Alterado pelo/a Artigo 263.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 224.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
