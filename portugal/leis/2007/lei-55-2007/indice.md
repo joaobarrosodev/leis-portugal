@@ -6,9 +6,9 @@
 
 [Artigo 2.º — Financiamento](artigo-0002.md)
 
-[Artigo 3.º — Contribuição de serviço rodoviário](artigo-0003.md)
+[Artigo 3.º — Consignação de serviço rodoviário](artigo-0003.md)
 
-[Artigo 4.º — Incidência e valor](artigo-0004.md)
+[Artigo 4.º — Montante da consignação](artigo-0004.md)
 
 [Artigo 5.º — Liquidação e cobrança](artigo-0005.md)
 
