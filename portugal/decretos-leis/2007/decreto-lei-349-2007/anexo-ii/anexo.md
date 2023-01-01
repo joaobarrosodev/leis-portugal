@@ -29,3 +29,5 @@ e) Ao sistema de utilização dos dados zootécnicos;
 f) À divisão do livro genealógico, se houver várias modalidades de inscrição ou se existirem várias modalidades de classificação dos animais;
 
 4) Dispor de um regulamento interno, adoptado de acordo com os estatutos, prevendo, particularmente, a ausência de discriminação dos seus aderentes.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 59/2022 - Diário da República n.º 177/2022, Série I de 2022-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657), em vigor a partir de 2023-01-01

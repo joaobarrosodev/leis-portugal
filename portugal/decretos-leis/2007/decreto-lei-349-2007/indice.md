@@ -4,11 +4,15 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 59/2022 - Diário da República n.º 177/2022, Série I de 2022-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657), em vigor a partir de 2023-01-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
 ### Capítulo II — Animais da espécie bovina reprodutores de raça pura
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 59/2022 - Diário da República n.º 177/2022, Série I de 2022-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657), em vigor a partir de 2023-01-01
 
 [Artigo 3.º — Importação de reprodutores](artigo-0003.md)
 
@@ -22,6 +26,8 @@
 
 ### Capítulo III — Admissão à reprodução de bovinos reprodutores de raça pura
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 59/2022 - Diário da República n.º 177/2022, Série I de 2022-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657), em vigor a partir de 2023-01-01
+
 [Artigo 8.º — Admissão de reprodutores](artigo-0008.md)
 
 [Artigo 9.º — Identificação dos reprodutores](artigo-0009.md)
@@ -29,6 +35,8 @@
 [Artigo 10.º — Trocas intracomunitárias](artigo-0010.md)
 
 ### Capítulo IV — Regime sancionatório
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 59/2022 - Diário da República n.º 177/2022, Série I de 2022-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657), em vigor a partir de 2023-01-01
 
 [Artigo 11.º — Fiscalização](artigo-0011.md)
 
@@ -41,6 +49,8 @@
 [Artigo 15.º — Afectação do produto das coimas](artigo-0015.md)
 
 ### Capítulo V — Disposições finais
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 59/2022 - Diário da República n.º 177/2022, Série I de 2022-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657), em vigor a partir de 2023-01-01
 
 [Artigo 16.º — Regiões Autónomas](artigo-0016.md)
 
