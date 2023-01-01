@@ -2,11 +2,11 @@
 
 1 - São tributados à taxa autónoma de 28 %:
 
-a) As mais-valias previstas nas alíneas a) e d) do n.º 1 do artigo 10.º auferidas por não residentes em território português que não sejam imputáveis a estabelecimento estável nele situado;
+a) (Revogada.)
 
 b) Outros rendimentos auferidos por não residentes em território português que não sejam imputáveis a estabelecimento estável nele situado e que não sejam sujeitos a retenção na fonte às taxas liberatórias;
 
-c) O saldo positivo entre as mais-valias e menos-valias, resultante das operações previstas nas alíneas b), c), e), f), g) e h) do n.º 1 do artigo 10.º;
+c) O saldo positivo entre as mais-valias e menos-valias, resultante das operações previstas nas alíneas b), c), e), f), g), h) e k) do n.º 1 do artigo 10.º;
 
 d) Os rendimentos de capitais, tal como são definidos no artigo 5.º, quando não sujeitos a retenção na fonte, nos termos do artigo anterior;
 
@@ -42,7 +42,7 @@ b) Não obstante o disposto no número anterior, os rendimentos previstos nas al
 
 14 - Não obstante o disposto na alínea c) do n.º 1, o saldo entre as mais-valias e menos-valias, resultante das operações previstas na alínea b) do n.º 1 do artigo 10.º, incluindo os rendimentos referidos nas alíneas b) e c) do n.º 18, são obrigatoriamente englobados quando resultem de ativos detidos por um período inferior a 365 dias e o sujeito passivo tenha um rendimento coletável, incluindo este saldo, igual ou superior ao valor do último escalão do n.º 1 do artigo 68.º
 
-15 - Os residentes noutro Estado-Membro da União Europeia ou do Espaço Económico Europeu, desde que, neste último caso, exista intercâmbio de informações em matéria fiscal, podem optar, relativamente aos rendimentos referidos nas alíneas a), b) e e) do n.º 1 e no n.º 2, pela tributação desses rendimentos à taxa que, de acordo com a tabela prevista no n.º 1 do artigo 68.º, seria aplicável no caso de serem auferidos por residentes em território português.
+15 - Os residentes noutro Estado-Membro da União Europeia ou do Espaço Económico Europeu, desde que, neste último caso, exista intercâmbio de informações em matéria fiscal, podem optar, relativamente aos rendimentos referidos nas alíneas b) e e) do n.º 1 e no n.º 6, pela tributação desses rendimentos à taxa que, de acordo com a tabela prevista no n.º 1 do artigo 68.º, seria aplicável no caso de serem auferidos por residentes em território português.
 
 16 - Para efeitos de determinação da taxa referida no número anterior são tidos em consideração todos os rendimentos, incluindo os obtidos fora deste território, nas mesmas condições que são aplicáveis aos residentes.
 
@@ -67,6 +67,8 @@ d) As mais-valias previstas na alínea a) do n.º 1 do artigo 10.º auferidas po
 22 - Para efeitos do presente imposto, considera-se que uma estrutura fiduciária está domiciliada em país, território ou região sujeitos a um regime fiscal claramente mais favorável, caso aí esteja o local da sede ou a direção efetiva da entidade administradora fiduciária ou, tratando-se o administrador fiduciário de uma pessoa singular, este ali seja considerado residente para efeitos fiscais.
 
 > Nota: [Artigo 280.º, Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662) determina que o disposto no presente artigo aplica-se aos rendimentos auferidos a partir de 1 de janeiro de 2023.
+
+> Alterado pelo/a Artigo 218.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 278.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 

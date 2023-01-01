@@ -424,6 +424,8 @@
 
 [Artigo 124.º — Operações com instrumentos financeiros](anexo/artigo-0124.md)
 
+[Artigo 124.º-A — Declaração de comunicação de operações com criptoativos](anexo/artigo-0124-a.md)
+
 [Artigo 125.º — Registo ou depósito de valores mobiliários](anexo/artigo-0125.md)
 
 [Artigo 126.º — Entidades emitentes e utilizadoras de títulos de compensação extrassalarial](anexo/artigo-0126.md)

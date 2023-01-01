@@ -21,3 +21,7 @@ a) Não pode ser exercida por titulares que, no ano anterior, tenham auferido re
 b) Cessa no mês seguinte àquele em que tiver sido atingido o limite nela fixado.
 
 4 - Não obstante o disposto na alínea b) do n.º 1 do artigo 71.º, nas situações previstas nos n.os 4 a 6 do artigo 81.º, os rendimentos a que se aplicar o método de isenção estão dispensados de retenção na fonte.
+
+5 - Não obstante o disposto na alínea a) do n.º 1 do artigo 71.º, os rendimentos previstos na alínea u) do n.º 2 do artigo 5.º estão dispensados de retenção na fonte.
+
+> Alterado pelo/a Artigo 218.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01

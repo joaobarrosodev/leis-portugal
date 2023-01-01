@@ -18,4 +18,8 @@
 
 9 - No caso de remunerações de anos anteriores, para efeitos de determinação da taxa de retenção na fonte que lhes é aplicável, o respetivo valor é dividido pela soma do número de meses a que respeitam, aplicando-se a taxa assim determinada à totalidade dessas remunerações.
 
+10 - A taxa de retenção autónoma a aplicar à remuneração referente a trabalho suplementar, nos termos do disposto nos n.os 5 e 8, é reduzida em 50 % a partir da 101.ª hora, inclusive.
+
+> Alterado pelo/a Artigo 218.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
+
 > Alterado pelo/a Artigo 257.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01

@@ -8,7 +8,7 @@ b) O resultado líquido negativo apurado em determinado ano na categoria F só p
 
 c) A percentagem do saldo negativo a que se refere o n.º 2 do artigo 43.º só pode ser reportada aos cinco anos seguintes àquele a que respeita;
 
-d) O saldo negativo apurado num determinado ano, relativo às operações previstas nas alíneas b), c), e), f), g) e h) do n.º 1 do artigo 10.º, pode ser reportado para os cinco anos seguintes quando o sujeito passivo opte ou seja obrigado a englobar esses rendimentos.
+d) O saldo negativo apurado num determinado ano, relativo às operações previstas nas alíneas b), c), e), f), g), h) e k) do n.º 1 do artigo 10.º, pode ser reportado para os cinco anos seguintes quando o sujeito passivo opte pelo englobamento.
 
 2 - (Revogado.)
 
@@ -25,5 +25,7 @@ d) O saldo negativo apurado num determinado ano, relativo às operações previs
 8 - O direito ao reporte do resultado líquido negativo previsto na alínea b) do n.º 1 fica sem efeito quando os prédios a que os gastos digam respeito não gerem rendimentos da categoria F em pelo menos 36 meses, seguidos ou interpolados, dos cinco anos subsequentes àquele em que os gastos foram incorridos.
 
 > Nota: [Artigo 280.º, Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662) determina que o disposto no presente artigo aplica-se aos rendimentos auferidos a partir de 1 de janeiro de 2023.
+
+> Alterado pelo/a Artigo 218.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 278.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28

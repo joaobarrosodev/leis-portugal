@@ -1,6 +1,6 @@
 ###### Artigo 24.º — Rendimentos em espécie
 
-1 - A equivalência pecuniária dos rendimentos em espécie faz-se de acordo com as seguintes regras, de aplicação sucessiva:
+1 - A equivalência pecuniária dos rendimentos em espécie, incluindo quando assumam a forma de criptoativos, faz-se de acordo com as seguintes regras, de aplicação sucessiva:
 
 a) Pelo preço tabelado oficialmente;
 
@@ -47,3 +47,5 @@ e) Nos planos de atribuição de valores mobiliários ou direitos equiparados em
 6 - No caso de aquisição de viatura pelo trabalhador ou membro de órgão social, o rendimento corresponde à diferença positiva entre o respetivo valor de mercado e o somatório dos rendimentos anuais tributados como rendimentos decorrentes da atribuição do uso com a importância paga a título de preço de aquisição.
 
 7 - Na determinação dos rendimentos previstos nos n.os 5 e 6, considera-se valor de mercado o que corresponder à diferença entre o valor de aquisição e o produto desse valor pelo coeficiente de desvalorização acumulada constante de tabela a aprovar por portaria do membro do Governo responsável pela área das finanças.
+
+> Alterado pelo/a Artigo 218.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
