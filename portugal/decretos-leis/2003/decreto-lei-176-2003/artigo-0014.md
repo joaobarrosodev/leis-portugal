@@ -16,7 +16,7 @@
 
 3 - O valor anual dos rendimentos a considerar para efeitos do número anterior corresponde a 14 vezes o valor do IAS.
 
-4 - O montante do abono de família para crianças e jovens inseridos em agregados familiares monoparentais é majorado em 35 %.
+4 - O montante do abono de família para crianças e jovens inseridos em agregados familiares monoparentais é majorado em 50 %.
 
 5 - Nos primeiros 6 anos de vida, o montante do abono de família para crianças e jovens é majorado em função da idade, nos termos a fixar em portaria.
 
@@ -27,6 +27,8 @@
 8 - Os efeitos decorrentes da reavaliação, prevista no número anterior, produzem-se a partir do mês seguinte àquele em que ocorreram os factos determinantes da alteração do escalão.
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 56/2022 - Diário da República n.º 160/2022, Série I de 2022-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2022-192209136) determina que o disposto no presente artigo, com a redação introduzida pelo decreto-lei n.º 56/2022, de 19 de agosto: a) se aplica às prestações familiares em curso e aos requerimentos que estejam dependentes de decisão por parte da entidade gestora, à data da entrada em vigor do presente decreto-lei; b) Implica a reavaliação oficiosa dos escalões de rendimentos dos agregados familiares dos titulares das prestações familiares.
+
+> Alterado pelo/a Artigo 276.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01, produz efeitos a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2022 - Diário da República n.º 160/2022, Série I de 2022-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2022-192209136), em vigor a partir de 2022-08-20, produz efeitos a partir de 2022-07-01
 
