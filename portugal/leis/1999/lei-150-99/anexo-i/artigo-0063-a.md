@@ -1,8 +1,10 @@
 ###### Artigo 63.º-A — Levantamento de valores
 
-1 - Nenhuma pessoa singular ou coletiva pode autorizar o levantamento de quaisquer depósitos de valores monetários, participações sociais, valores mobiliários, títulos e certificados de dívida pública que lhe tenham sido confiados, que hajam constituído objeto de uma transmissão gratuita, por ela de qualquer forma conhecida, sem que se mostre pago o imposto do selo relativo a esses bens, ou, verificando-se qualquer isenção, sem que se mostre cumprida a respetiva obrigação declarativa a que se refere o n.º 2 do artigo 26.º
+1 - Nenhuma pessoa singular ou coletiva pode autorizar o levantamento de quaisquer depósitos de valores monetários, participações sociais, valores mobiliários, títulos, certificados de dívida pública e criptoativos que lhe tenham sido confiados, que hajam constituído objeto de uma transmissão gratuita, por ela de qualquer forma conhecida, sem que se mostre pago o imposto do selo relativo a esses bens, ou, verificando-se qualquer isenção, sem que se mostre cumprida a respetiva obrigação declarativa a que se refere o n.º 2 do artigo 26.º
 
 2 - A inobservância do disposto no número anterior importará a responsabilidade solidária da pessoa singular ou colectiva pelo pagamento do imposto, bem como a dos administradores, directores ou gerentes desta última que tomaram ou sancionaram a decisão.
+
+> Alterado pelo/a Artigo 239.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02
 

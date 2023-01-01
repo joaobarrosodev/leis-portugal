@@ -58,6 +58,8 @@
 
 [Artigo 14.º — Valor tributável dos bens móveis](anexo-i/artigo-0014.md)
 
+[Artigo 14.º-A — Valor tributável dos criptoativos](anexo-i/artigo-0014-a.md)
+
 [Artigo 15.º — Valor tributável de participações sociais, títulos de créditos e valores monetários](anexo-i/artigo-0015.md)
 
 [Artigo 16.º — Valor tributável dos estabelecimentos comerciais, industriais ou agrícolas](anexo-i/artigo-0016.md)

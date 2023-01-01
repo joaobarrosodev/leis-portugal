@@ -44,6 +44,12 @@ i) As contrapartes centrais, instituições de crédito, sociedades financeiras 
 
 ii) O primeiro alienante domiciliado em território nacional, caso as operações não tenham sido intermediadas pelas entidades referidas na subalínea anterior.
 
+u) Os prestadores de serviços de criptoativos, nas operações previstas na verba n.º 30 da Tabela Geral, salvo se estes não forem domiciliados em território nacional, caso em que os sujeitos passivos do imposto são:
+
+i) Os prestadores de serviços de criptoativos domiciliados em território nacional que tenham intermediado as operações;
+
+ii) Os representantes que, para o efeito, são obrigatoriamente nomeados em Portugal, caso as operações não tenham sido intermediadas pelas entidades referidas na subalínea anterior.
+
 2 - Nas transmissões gratuitas, são sujeitos passivos do imposto as pessoas singulares para quem se transmitam os bens, sem prejuízo das seguintes regras:
 
 a) Nas sucessões por morte, o imposto é devido pela herança, representada pelo cabeça-de-casal, e pelos legatários;
@@ -61,6 +67,8 @@ b) Nas demais transmissões gratuitas, incluindo as aquisições por usucapião,
 a) Em caso de pluralidade de locadores ou de sublocadores, aquele que proceder à apresentação da declaração prevista no artigo 60.º ou o primeiro locador ou sublocador identificado na referida declaração, quando apresentada por terceiro autorizado, sem prejuízo da responsabilidade de qualquer dos locadores ou sublocadores, nos termos gerais, em caso de incumprimento da obrigação declarativa;
 
 b) No arrendamento e subarrendamento de prédio pertencente a herança indivisa ou de parte comum de prédio constituído em propriedade horizontal, a herança indivisa representada pelo cabeça de casal e o condomínio representado pelo administrador, respetivamente.
+
+> Alterado pelo/a Artigo 239.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 242.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 

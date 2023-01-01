@@ -46,9 +46,13 @@ v) Nas situações previstas na verba n.º 29 da Tabela Geral, no último dia do
 
 w) Nas situações previstas na verba n.º 29 da Tabela Geral, no último dia dos meses de março, junho, setembro e dezembro de cada ano.
 
+x) Nas operações previstas na verba n.º 30 da Tabela Geral, no momento da cobrança das comissões e outras contraprestações.
+
 2 - Caso os prémios referidos na alínea t) do número anterior sejam pagos de forma fracionada, a obrigação tributária considera-se constituída no momento de cada pagamento, por referência à parte proporcional do imposto calculado nos termos da verba 11.4 da Tabela Geral sobre a totalidade do prémio.
 
 > Nota: [Artigo 206.º, Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527) As alterações introduzidas pela presente lei aos artigos 5.º, 8.º, 23.º, 41.º, 42.º, 44.º e 60.º do Código do Imposto do Selo, aprovado pela Lei n.º 150/99, de 11 de setembro, apenas produzem efeitos a partir de 1 de abril de 2015.
+
+> Alterado pelo/a Artigo 239.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 343.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
