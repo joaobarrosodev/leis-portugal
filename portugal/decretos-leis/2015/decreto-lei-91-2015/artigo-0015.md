@@ -2,7 +2,7 @@
 
 1 - São receitas da IP, S. A.:
 
-a) O produto da contribuição de serviço rodoviário;
+a) A receita parcial efetiva de imposto sobre os produtos petrolíferos e energéticos, a título de consignação de serviço rodoviário nacional;
 
 b) O valor de taxas de portagem;
 
@@ -33,3 +33,5 @@ n) As receitas provenientes do exercício das atividades complementares ou subsi
 2 - A cobrança coerciva de receitas próprias decorrentes da sua atividade principal é efetuada nos termos do processo de execução fiscal previsto no Código de Procedimento e Processo Tributário, quando aplicável, sendo os créditos correspondentes equiparados aos créditos do Estado para todos os efeitos legais, constituindo títulos executivos as respetivas faturas, certidões de dívida ou documentos equivalentes.
 
 3 - A IP, S. A., pode obter financiamentos, a curto, médio ou longo prazo, em moeda nacional ou estrangeira, junto de instituições financeiras, incluindo outras operações no mercado financeiro doméstico e internacional, nos termos previstos no regime jurídico do setor público empresarial, aprovado pelo Decreto-Lei n.º 133/2013, de 3 de outubro, ou, desde que apresente capital próprio positivo e obtenha parecer prévio favorável da Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E., mediante autorização prévia do titular da função acionista.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01
