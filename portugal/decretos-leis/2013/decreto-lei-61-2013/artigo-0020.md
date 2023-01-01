@@ -14,7 +14,9 @@ a) As instituições financeiras reportantes devem comunicar as informações a 
 
 i) Ao dia 31 de julho de 2017, no que respeita às informações relativas ao período de tributação a que se refere a alínea a) do número anterior;
 
-ii) Ao dia 31 de julho de 2018 e dos anos subsequentes, no que respeita às informações relativas a períodos de tributação seguintes;
+ii) Ao dia 31 de julho de 2018, 2019, 2020, 2021 e 2022 no que respeita às informações relativas aos períodos de tributação iniciados a 1 de janeiro de 2017, 2018, 2019, 2020 e 2021, respetivamente;
+
+iii) Ao dia 31 de maio de 2023 e dos anos subsequentes, no que respeita às informações relativas a períodos de tributação seguintes;
 
 b) A Autoridade Tributária a Aduaneira deve concretizar a troca de informação a que se referem os n.os 3 a 5 do artigo 6.º até:
 
@@ -25,6 +27,8 @@ ii) Ao dia 30 de setembro de 2018 e dos anos subsequentes, no que respeita às i
 4 - A comunicação da declaração por país, a que se refere o n.º 17 do artigo 6.º, é efetuada no prazo de 15 meses a contar do último dia do exercício fiscal do grupo de empresas multinacionais a que respeita a declaração por país.
 
 5 - Para efeitos do número anterior, considera-se que a primeira declaração por país é comunicada relativamente ao exercício fiscal do grupo de empresas multinacionais com início em 1 de janeiro de 2016 ou após esta data, sendo efetuada no prazo de 18 meses a contar do último dia desse exercício fiscal.
+
+> Alterado pelo/a Artigo 266.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25
 
