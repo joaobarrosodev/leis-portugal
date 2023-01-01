@@ -54,6 +54,8 @@ Para efeitos do primeiro parágrafo, alínea a), só podem ser consideradas inst
 
 Para efeitos do primeiro parágrafo, alínea d), do presente artigo, caso alguns dos passivos excluídos a que se refere o artigo 72.º-A, n.º 2, estejam subordinados a créditos ordinários não garantidos ao abrigo do regime nacional de insolvência, devido, entre outros, ao facto de o respetivo credor ter uma relação estreita com o devedor, por ser ou ter sido acionista, estar ou ter estado numa relação de controlo ou de grupo, ser ou ter sido membro do órgão de administração ou estar ou ter estado relacionado com qualquer uma dessas pessoas, a subordinação não é avaliada por referência aos créditos decorrentes de tais passivos excluídos.
 
+Para efeitos do artigo 92.º-B, as referências à entidade de resolução nas alíneas c), k), l) e m) do primeiro parágrafo do presente número são igualmente entendidas como referências a uma instituição que seja uma filial importante de uma G-SII extra-UE.
+
 3.
 
 Para além dos passivos a que se refere o n.º 2, do presente artigo, a autoridade de resolução pode autorizar que os passivos sejam considerados instrumentos de passivos elegíveis até um montante agregado que não exceda 3,5 % do montante total das posições em risco calculado nos termos do artigo 92.º, n.^os^ 3 e 4, desde que:

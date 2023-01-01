@@ -37,9 +37,11 @@ em que:
 
 4.
 
-Caso uma instituição-mãe na UE ou uma instituição-mãe num Estado-Membro que esteja sujeita ao artigo 92.º-A detenha participações diretas, indiretas ou sintéticas em instrumentos de fundos próprios ou instrumentos de passivos elegíveis de uma ou mais filiais que não pertençam ao mesmo grupo de resolução que a instituição-mãe, a autoridade de resolução dessa instituição-mãe, depois de analisar devidamente o parecer das autoridades de resolução de qualquer uma das filiais em questão, pode autorizar a instituição-mãe a deduzir tais participações mediante a dedução de um montante inferior especificado pela autoridade de resolução dessa instituição-mãe. Esse montante ajustado tem de ser, no mínimo, igual ao montante (m) calculado do seguinte modo:
+Caso uma instituição-mãe na UE ou uma instituição-mãe num Estado-Membro que esteja sujeita ao artigo 92.º-A detenha participações diretas, indiretas ou sintéticas em instrumentos de fundos próprios ou instrumentos de passivos elegíveis de uma ou mais filiais que não pertençam ao mesmo grupo de resolução que a instituição-mãe, a autoridade de resolução dessa instituição-mãe, depois de analisar devidamente o parecer das autoridades de resolução ou autoridades relevantes de países terceiros de qualquer uma das filiais em questão, pode autorizar a instituição-mãe a deduzir tais participações mediante a dedução de um montante inferior especificado pela autoridade de resolução dessa instituição-mãe. Esse montante ajustado tem de ser, no mínimo, igual ao montante (m) calculado do seguinte modo:
 
-mi = max {0; OPi + LPi – max {0; β · [Oi + Li – ri · aRWAi]}} em que:
+mi = max{0; OPi + LPi – max{0; β · [Oi + Li – max{ri · aRWAi; wi · aLREi}]}}
+
+em que:
 
 | i | = | índice que designa a filial; |
 | --- | --- | --- |
@@ -50,7 +52,7 @@ mi = max {0; OPi + LPi – max {0; β · [Oi + Li – ri · aRWAi]}} em que:
 | LPi | = | montante dos instrumentos de passivos elegíveis emitidos pela filial i e detidos pela instituição-mãe; |
 | --- | --- | --- |
 
-| β | = | percentagem de instrumentos de fundos próprios e de instrumentos de passivos elegíveis emitidos pela filial i e detidos pela empresa-mãe, calculada como:; |
+| β | = | percentagem de instrumentos de fundos próprios e de instrumentos de passivos elegíveis emitidos pela filial i e detidos pela empresa-mãe, calculada do seguinte modo:; |
 | --- | --- | --- |
 
 | Oi | = | montante dos fundos próprios da filial i, sem ter em conta a dedução calculada nos termos do presente número; |
@@ -59,10 +61,16 @@ mi = max {0; OPi + LPi – max {0; β · [Oi + Li – ri · aRWAi]}} em que:
 | Li | = | montante dos passivos elegíveis da filial i, sem ter em conta a dedução calculada nos termos do presente número; |
 | --- | --- | --- |
 
-| ri | = | rácio aplicável à filial i a nível do seu grupo de resolução nos termos do artigo 92.º-A, n.º 1, alínea a), do presente regulamento e do artigo 45.º-C, n.º 3, primeiro parágrafo, alínea a), da Diretiva 2014/59/UE; e |
+| ri | = | rácio aplicável à filial i a nível do seu grupo de resolução nos termos do artigo 92.º-A, n.º 1, alínea a), do presente regulamento e do artigo 45.º-C, n.º 3, primeiro parágrafo, alínea a), da Diretiva 2014/59/UE ou, no caso de filiais de países terceiros, um requisito de resolução equivalente aplicável à filial i no país terceiro em que tem a sua sede, na medida em que esse requisito seja cumprido com instrumentos que seriam considerados fundos próprios ou passivos elegíveis nos termos do presente regulamento; |
 | --- | --- | --- |
 
-| aRWAi | = | montante total das posições em risco da entidade G-SII i calculado nos termos do artigo 92.º, n.ºs 3 e 4, tendo em conta os ajustamentos estabelecidos no artigo 12.º-A. |
+| aRWAi | = | montante total das posições em risco da entidade G-SII i calculado nos termos do artigo 92.º, n.º 3, tendo em conta os ajustamentos estabelecidos no artigo 12.º-A ou, no caso de filiais de países terceiros, calculado de acordo com a regulamentação local aplicável; |
+| --- | --- | --- |
+
+| wi | = | rácio aplicável à filial i a nível do seu grupo de resolução nos termos do artigo 92.º-A, n.º 1, alínea b), do presente regulamento e do artigo 45.º-C, n.º 3, primeiro parágrafo, alínea b), da Diretiva 2014/59/UE ou, no caso de filiais de países terceiros, um requisito de resolução equivalente aplicável à filial i no país terceiro em que tem a sua sede, na medida em que esse requisito seja cumprido com instrumentos que seriam considerados fundos próprios ou passivos elegíveis nos termos do presente regulamento; |
+| --- | --- | --- |
+
+| aLREi | = | medida da exposição total da entidade G-SII i calculada nos termos do artigo 429.º, n.º 4 ou, no caso de filiais de países terceiros, calculada de acordo com a regulamentação local aplicável. |
 | --- | --- | --- |
 
 Caso a instituição-mãe seja autorizada a deduzir o montante ajustado nos termos do primeiro parágrafo, a diferença entre o montante das participações em instrumentos de fundos próprios e instrumentos de passivos elegíveis a que se refere o primeiro parágrafo e esse montante ajustado é deduzida pela filial.

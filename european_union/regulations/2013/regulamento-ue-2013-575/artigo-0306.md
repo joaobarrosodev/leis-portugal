@@ -12,7 +12,7 @@ c) Caso a instituição atue como intermediário financeiro entre um cliente e u
 
 d) Caso uma instituição atue como intermediário financeiro entre um cliente e uma CCP, e os termos da operação relacionada com a CCP estipulem que a instituição é obrigada a reembolsar o cliente por quaisquer perdas sofridas devido a alterações do valor dessa operação em caso de incumprimento da CCP, essa instituição aplica o tratamento definido na alínea a) ou b), consoante aplicável, ao risco comercial com a CCP que corresponde a essa operação relacionada com a CCP.
 
-2. Em derrogação do n.º 1, se os ativos dados em garantia a uma CCP ou a um membro compensador estiverem em situação de falência remota no caso de a CCP, o membro compensador, ou um ou vários dos outros clientes do membro compensador se tornarem insolventes, a instituição pode atribuir um valor nulo às posições em risco de crédito de contraparte sobre esses ativos.
+2. [**►C8**](http://publications.europa.eu/resource/celex/32019R0876R%2813%29) Em derrogação do n.º 1, se os ativos dados em garantia a uma CCP ou a um membro compensador estiverem em situação de proteção contra a insolvência no caso de a CCP, o membro compensador, ou um ou vários dos outros clientes do membro compensador se tornarem insolventes**◄**, a instituição pode atribuir um valor nulo às posições em risco de crédito de contraparte sobre esses ativos.
 
 3. As instituições calculam os valores dos riscos comerciais com CCP nos termos do presente capítulo, secções 1 a 8, e do capítulo 4, secção 4, consoante aplicável.
 

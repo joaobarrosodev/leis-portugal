@@ -12,6 +12,14 @@ c) Rácio de fundos próprios totais de 8 %;
 
 d) Um rácio de alavancagem de 3 %.
 
+1-A. Para além do requisito estabelecido no n.º 1, alínea d), do presente artigo, as G-SII mantêm uma reserva para rácio de alavancagem igual à medida da exposição total das G-SII a que se refere o artigo 429.º, n.° 4, do presente regulamento, multiplicada por 50% da reserva para rácio de alavancagem aplicável à G-SII, nos termos do artigo 131.º da Diretiva 2013/36/UE.
+
+As G-SII cumprem o requisito de reserva para rácio de alavancagem apenas com fundos próprios de nível 1. Os fundos próprios de nível 1 que sejam utilizados para cumprir o requisito de reserva para rácio de alavancagem não podem ser utilizados para cumprir nenhum dos requisitos baseados na alavancagem definidos no presente regulamento e na Diretiva 2013/36/UE, salvo disposição expressa em contrário nesses atos.
+
+Caso as G-SII não cumpram o requisito de reserva para rácio de alavancagem, ficam sujeitas ao requisito de conservação de fundos próprios nos termos do artigo 141.º-B da Diretiva 2013/36/UE.
+
+Caso as G-SII não cumpram simultaneamente o requisito de reserva para rácio de alavancagem e o requisito combinado de reservas de fundos próprios tal como definido no artigo 128.º, ponto 6, da Diretiva 2013/36/UE, ficam sujeitas ao maior dos requisitos de conservação de fundos próprios nos termos dos artigos 141.º e 141.º-B dessa diretiva.
+
 2.
 
 As instituições calculam os seus rácios de fundos próprios do seguinte modo:

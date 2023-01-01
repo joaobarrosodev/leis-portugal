@@ -1,7 +1,11 @@
 ###### Artigo 12.º-A — Cálculo consolidado para G-SII com várias entidades de resolução
 
-Caso pelo menos duas entidades G-SII, pertencentes à mesma G-SII, sejam entidades de resolução, a instituição-mãe na UE dessa G-SII calcula o montante de fundos próprios e passivos elegíveis a que se refere o artigo 92.º-A, n.º 1, alínea a), do presente regulamento. Esse cálculo é realizado com base na situação consolidada da instituição-mãe na UE, como se se tratasse da única entidade de resolução da G-SII.
+Caso pelo menos duas entidades G-SII que façam parte da mesma G-SII constituam entidades de resolução ou entidades de países terceiros que seriam entidades de resolução se estivessem estabelecidas na União, a instituição-mãe na UE dessa G-SII calcula o montante de fundos próprios e passivos elegíveis a que se refere o artigo 92.º-A, n.º 1, alínea a):
 
-Caso o montante calculado nos termos do n.º 1 do presente artigo seja inferior à soma dos montantes de fundos próprios e passivos elegíveis a que se refere o artigo 92.º-A, n.º 1, alínea a), do presente regulamento, de todas as entidades de resolução pertencentes a essa G-SII, as autoridades de resolução atuam nos termos do artigo 45.º-D, n.º 4, e do artigo 45.º-H, n.º 2, da Diretiva 2014/59/UE.
+a) Para cada entidade de resolução ou entidade de um país terceiro que seria uma entidade de resolução se estivesse estabelecida na União;
 
-Caso o montante calculado nos termos do n.º 1 do presente artigo seja superior à soma dos montantes de fundos próprios e passivos elegíveis a que se refere o artigo 92.º-A, n.º 1, alínea a), do presente regulamento, de todas as entidades de resolução pertencentes a essa G-SII, as autoridades de resolução podem atuar nos termos do artigo 45.º-D, n.º 4, e do artigo 45.º-H, n.º 2, da Diretiva 2014/59/UE.
+b) Para a instituição-mãe na União como se fosse a única entidade de resolução da G-SII.
+
+O cálculo referido na alínea b) do primeiro parágrafo é realizado com base na situação consolidada da instituição-mãe na UE.
+
+As autoridades de resolução atuam em conformidade com o artigo 45.º-D, n.º 4, e o artigo 45.º-H, n.º 2, da Diretiva 2014/59/UE.

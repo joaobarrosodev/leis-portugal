@@ -2,7 +2,7 @@
 
 Para efeitos da presente secção e da parte VII, aplicam-se as seguintes definições:
 
-1) "Falência remota": em relação aos ativos do cliente, a existência de mecanismos eficazes que garantem que esses ativos não estarão disponíveis para os credores de uma CCP ou de um membro compensador em caso de insolvência dessa CCP ou desse membro compensador respetivamente, ou que os ativos não estarão disponíveis para o membro compensador cobrir as perdas em que incorreu na sequência do incumprimento de um ou vários clientes que não os fornecedores desses ativos;
+1) [**►C9**](http://publications.europa.eu/resource/celex/32013R0575R%2805%29) "Proteção contra a insolvência": em relação aos ativos do cliente, a existência de mecanismos eficazes que garantem que esses ativos não estarão disponíveis para os credores de uma CCP ou de um membro compensador em caso de insolvência dessa CCP ou desse membro compensador respetivamente,**◄** ou que os ativos não estarão disponíveis para o membro compensador cobrir as perdas em que incorreu na sequência do incumprimento de um ou vários clientes que não os fornecedores desses ativos;
 
 2) "Operação relacionada com uma CCP": um contrato ou uma operação, constante do artigo 301.º, n.º 1, entre um cliente e um membro compensador que está diretamente relacionado com um contrato ou uma operação constante desse número, entre esse membro compensador e uma CCP;
 
