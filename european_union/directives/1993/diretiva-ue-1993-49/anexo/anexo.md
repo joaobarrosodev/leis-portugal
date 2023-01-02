@@ -4,6 +4,9 @@
 | --- | --- | --- |
 | RNQP ou sintomas causados por RNQP | Género ou espécie de material de propagação de plantas ornamentais | Limiar para a presença de RNQP no material de propagação de plantas ornamentais |
 | *Erwinia amylovora* (Burrill) Winslow *et al*. [ERWIAM] | Material de propagação de plantas ornamentais, com exceção de sementes *Amelanchier* Medik., *Chaenomeles* Lindl., *Cotoneaster* Medik., *Crataegus* Tourn. ex L., *Cydonia* Mill., *Eriobtrya* Lindl., *Malus* Mill., *Mespilus* Bosc ex Spach, *Photinia davidiana* Decne., *Pyracantha* M. Roem., *Pyrus* L., *Sorbus* L. | 0 % |
+| [▼M4](http://publications.europa.eu/resource/celex/32022L2438) |  |  |
+| *Pseudomonas syringae* pv. *actinidiae* Takikawa, Serizawa, Ichikawa, Tsuyumu & Goto [PSDMAK] | Vegetais para plantação, com exceção de sementes *Actinidia* Lindl. | 0 % |
+| [▼M3](http://publications.europa.eu/resource/celex/32020L0177) |  |  |
 | *Pseudomonas syringae* pv. *persicae* (Prunier, Luisetti &. Gardan) Young, Dye & Wilkie [PSDMPE] | Material de propagação de plantas ornamentais, com exceção de sementes *Prunus persica* (L.) Batsch, *Prunus salicina* Lindl. | 0 % |
 | *Spiroplasma citri* Saglio *et al.* [SPIRCI] | Material de propagação de plantas ornamentais, com exceção de sementes *Citrus* L., híbridos de *Citrus* L., *Fortunella* Swingle., híbridos de *Fortunella* Swingle., *Poncirus* Raf., híbridos de *Poncirus* Raf. | 0 % |
 | *Xanthomonas arboricola pv. pruni* (Smith) Vauterin *et al*. [XANTPR] | Material de propagação de plantas ornamentais, com exceção de sementes *Prunus* L. | 0 % |
@@ -17,6 +20,9 @@
 | *Dothistroma pini* Hulbary [DOTSPI] | Material de propagação de plantas ornamentais, com exceção de sementes *Pinus* L. | 0 % |
 | *Dothistroma septosporum* (Dorogin) Morelet [SCIRPI] | Material de propagação de plantas ornamentais, com exceção de sementes *Pinus* L. | 0 % |
 | *Lecanosticta acicola* (von Thümen) Sydow [SCIRAC] | Material de propagação de plantas ornamentais, com exceção de sementes *Pinus* L. | 0 % |
+| [▼M4](http://publications.europa.eu/resource/celex/32022L2438) |  |  |
+| *Phytophthora ramorum* (isolados da UE) Werres, De Cock & Man in ‘t Veld [PHYTRA] | Vegetais para plantação, com exceção de pólen e de sementes *Camellia* L., *Castanea sativa* Mill., *Fraxinus excelsior* L., *Larix decidua* Mill., *Larix kaempferi* (Lamb.) Carrière, *Larix × eurolepis* A. Henry, *Pseudotsuga menziesii* (Mirb.) Franco, *Quercus cerris* L., *Quercus ilex* L., *Quercus rubra* L., *Rhododendron* L. que não *R. simsii* L., *Viburnum* L. | 0 % |
+| [▼M3](http://publications.europa.eu/resource/celex/32020L0177) |  |  |
 | *Plasmopara halstedii* (Farlow) Berlese & de Toni [PLASHA] | Sementes *Helianthus annuus* L. | 0 % |
 | *Plenodomus tracheiphilus* (Petri) Gruyter, Aveskamp & Verkley [DEUTTR] | Material de propagação de plantas ornamentais, com exceção de sementes *Citrus* L., híbridos de *Citrus* L., *Fortunella* Swingle., híbridos de *Fortunella* Swingle., *Poncirus* Raf., híbridos de *Poncirus* Raf. | 0 % |
 | *Puccinia horiana* P. Hennings [PUCCHN] | Material de propagação de plantas ornamentais, com exceção de sementes *Chrysanthemum* L. | 0 % |

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-12-31 | leis-portugal (ato por identificar) |
 | 2018-10-01 | DIRECTIVA 1999/67/CE DA COMISSÃO de 28 de Junho de 1999 e mais 1 ato |
 | 2020-02-16 | DIRETIVA DE EXECUÇÃO (UE) 2020/177 |
+| 2023-01-02 | DIRETIVA DE EXECUÇÃO (UE) 2022/2438 |
