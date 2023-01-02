@@ -158,7 +158,7 @@ Doença do mosaico da figueira [FGM000]
 
 *Candidatus* Phytoplasma asteris Lee *et al*. [PHYPAS]
 
-*Candidatus* Phytoplasma australiense Davis *et al*. [PHYPAU]
+[**►M2**](http://publications.europa.eu/resource/celex/32022L2438) *Candidatus*—*et al*—**◄**
 
 *Candidatus* Phytoplasma fragariae Valiunas, Staniulis & Davis [PHYPFG]
 

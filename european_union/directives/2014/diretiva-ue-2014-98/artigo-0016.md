@@ -14,4 +14,10 @@ O organismo oficial responsável e, se for caso disso, o fornecedor devem enviar
 
 4. As medidas para assegurar a conformidade com os requisitos do n.º 1 são estabelecidas no anexo IV, no que diz respeito ao género ou espécie em causa e à categoria.
 
-5. O n.º 1 não é aplicável às plantas-mãe básicas e ao material básico durante a criopreservação.
+5.
+
+O n.º 1 não é aplicável:
+
+a) às plantas-mãe básicas e ao material básico durante a criopreservação;
+
+b) ao material básico se esse material tiver sido produzido em áreas conhecidas ou estabelecidas como isentas das pragas em causa, em conformidade com as normas internacionais pertinentes em matéria de medidas fitossanitárias («Requirements for the establishment of pest free areas». NIMF n.º 4, 1995, Roma, IPPC, FAO 2017).

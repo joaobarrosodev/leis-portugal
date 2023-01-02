@@ -132,155 +132,35 @@
 
 [Requisitos relativos às medidas por género ou espécie e por categoria, em conformidade com o artigo 10.º, n.º 4, o artigo 16.º, n.º 4, o artigo 21.º, n.º 4, e o artigo 26.º, n.º 2](anexo-iv/requisitos-relativos-as-medidas-por-genero-ou-especie-e-por.md)
 
-### 1. Castanea sativa Mill.
+[1. Castanea sativa Mill.](anexo-iv/1-castanea-sativa-mill.md)
 
-[a) Todas as categorias](anexo-iv/a-todas-as-categorias.md)
-
-[b) Categoria pré-básica](anexo-iv/b-categoria-pre-basica.md)
-
-[c) Categoria básica](anexo-iv/c-categoria-basica.md)
-
-[d) Categorias certificadas e CAC](anexo-iv/d-categorias-certificadas-e-cac.md)
-
-### 2. Citrus L., Fortunella Swingle e Poncirus Raf.
-
-[a) Categoria pré-básica](anexo-iv/a-categoria-pre-basica.md)
-
-[b) Categoria básica](anexo-iv/b-categoria-basica.md)
-
-[c) Categoria certificada](anexo-iv/c-categoria-certificada.md)
-
-[d) Categorias básica e certificada](anexo-iv/d-categorias-basica-e-certificada.md)
-
-[e) Categoria CAC](anexo-iv/e-categoria-cac.md)
+[2. Citrus L., Fortunella Swingle e Poncirus Raf.](anexo-iv/2-citrus-l-fortunella-swingle-e-poncirus-raf.md)
 
 [3. Corylus avellana L.](anexo-iv/3-corylus-avellana-l.md)
 
-### 4. Cydonia oblonga Mill.
-
-[a) Todas as categorias](anexo-iv/a-todas-as-categorias-2.md)
-
-[b) Categoria pré-básica](anexo-iv/b-categoria-pre-basica-2.md)
-
-[c) Categoria básica](anexo-iv/c-categoria-basica-2.md)
-
-[d) Categoria certificada](anexo-iv/d-categoria-certificada.md)
-
-[e) Categorias básica e certificada](anexo-iv/e-categorias-basica-e-certificada.md)
-
-[f) Categoria CAC](anexo-iv/f-categoria-cac.md)
+[4. Cydonia oblonga Mill.](anexo-iv/4-cydonia-oblonga-mill.md)
 
 [5. Ficus carica L.](anexo-iv/5-ficus-carica-l.md)
 
-### 6. Fragaria L.
+[6. Fragaria L.](anexo-iv/6-fragaria-l.md)
 
-[a) Todas as categorias](anexo-iv/a-todas-as-categorias-3.md)
+[7. Juglans regia L.](anexo-iv/7-juglans-regia-l.md)
 
-[b) Categoria pré-básica](anexo-iv/b-categoria-pre-basica-3.md)
+[8. Malus Mill.](anexo-iv/8-malus-mill.md)
 
-[c) Categoria básica](anexo-iv/c-categoria-basica-3.md)
-
-[d) Categoria certificada](anexo-iv/d-categoria-certificada-2.md)
-
-[e) Categoria CAC](anexo-iv/e-categoria-cac-2.md)
-
-### 7. Juglans regia L.
-
-[a) Todas as categorias](anexo-iv/a-todas-as-categorias-4.md)
-
-[b) Categoria pré-básica](anexo-iv/b-categoria-pre-basica-4.md)
-
-[c) Categoria básica](anexo-iv/c-categoria-basica-4.md)
-
-[d) Categoria certificada](anexo-iv/d-categoria-certificada-3.md)
-
-[e) Categoria CAC](anexo-iv/e-categoria-cac-3.md)
-
-### 8. Malus Mill.
-
-[a) Todas as categorias](anexo-iv/a-todas-as-categorias-5.md)
-
-[b) Categoria pré-básica](anexo-iv/b-categoria-pre-basica-5.md)
-
-[c) Categoria básica](anexo-iv/c-categoria-basica-5.md)
-
-[d) Categoria certificada](anexo-iv/d-categoria-certificada-4.md)
-
-[e) Categorias básica e certificada](anexo-iv/e-categorias-basica-e-certificada-2.md)
-
-[f) Categoria CAC](anexo-iv/f-categoria-cac-2.md)
-
-### 9. Olea europaea L.
-
-[a) Todas as categorias](anexo-iv/a-todas-as-categorias-6.md)
-
-[b) Categoria pré-básica](anexo-iv/b-categoria-pre-basica-6.md)
-
-[c) Categoria básica](anexo-iv/c-categoria-basica-6.md)
-
-[d) Categoria certificada](anexo-iv/d-categoria-certificada-5.md)
-
-[e) Categoria CAC](anexo-iv/e-categoria-cac-4.md)
+[9. Olea europaea L.](anexo-iv/9-olea-europaea-l.md)
 
 [10. Pistacia vera L.](anexo-iv/10-pistacia-vera-l.md)
 
-### 11. Prunus armeniaca L., Prunus avium L., Prunus cerasifera Ehrh., Prunus cerasus L., Prunus domestica L., Prunus dulcis (Miller) Webb, Prunus persica (L.) Batsch e Prunus salicina Lindley
+[11. Prunus armeniaca L., Prunus avium L., Prunus cerasifera Ehrh., Prunus cerasus L., Prunus domestica L., Prunus dulcis (Miller) Webb, Prunus persica (L.) Batsch e Prunus salicina Lindley](anexo-iv/11-prunus-armeniaca-l-prunus-avium-l-prunus-cerasifera-ehrh.md)
 
-[a) Categoria pré-básica](anexo-iv/a-categoria-pre-basica-2.md)
+[12. Pyrus L.](anexo-iv/12-pyrus-l.md)
 
-[b) Categorias básicas, certificadas e CAC](anexo-iv/b-categorias-basicas-certificadas-e-cac.md)
+[13. Ribes L.](anexo-iv/13-ribes-l.md)
 
-[c) Categoria básica](anexo-iv/c-categoria-basica-7.md)
+[14. Rubus L.](anexo-iv/14-rubus-l.md)
 
-[d) Categoria certificada](anexo-iv/d-categoria-certificada-6.md)
-
-[e) Categorias básica e certificada](anexo-iv/e-categorias-basica-e-certificada-3.md)
-
-[f) Categoria CAC](anexo-iv/f-categoria-cac-3.md)
-
-### 12. Pyrus L.
-
-[a) Todas as categorias](anexo-iv/a-todas-as-categorias-7.md)
-
-[b) Categoria pré-básica](anexo-iv/b-categoria-pre-basica-7.md)
-
-[c) Categoria básica](anexo-iv/c-categoria-basica-8.md)
-
-[d) Categoria certificada](anexo-iv/d-categoria-certificada-7.md)
-
-[e) Categorias básica e certificada](anexo-iv/e-categorias-basica-e-certificada-4.md)
-
-[f) Categoria CAC](anexo-iv/f-categoria-cac-4.md)
-
-### 13. Ribes L.
-
-[a) Categoria pré-básica](anexo-iv/a-categoria-pre-basica-3.md)
-
-[b) Categorias básicas, certificadas e CAC](anexo-iv/b-categorias-basicas-certificadas-e-cac-2.md)
-
-[c) Categoria básica](anexo-iv/c-categoria-basica-9.md)
-
-[d) Categoria certificada](anexo-iv/d-categoria-certificada-8.md)
-
-### 14. Rubus L.
-
-[a) Categoria pré-básica](anexo-iv/a-categoria-pre-basica-4.md)
-
-[b) Categoria básica](anexo-iv/b-categoria-basica-2.md)
-
-[c) Categoria certificada](anexo-iv/c-categoria-certificada-2.md)
-
-[d) Categoria CAC](anexo-iv/d-categoria-cac.md)
-
-### 15. Vaccinium L.
-
-[a) Categoria pré-básica](anexo-iv/a-categoria-pre-basica-5.md)
-
-[b) Categoria básica](anexo-iv/b-categoria-basica-3.md)
-
-[c) Categorias certificadas e CAC](anexo-iv/c-categorias-certificadas-e-cac.md)
-
-[d) Categoria certificada](anexo-iv/d-categoria-certificada-9.md)
+[15. Vaccinium L.](anexo-iv/15-vaccinium-l.md)
 
 ## ANEXO V
 
@@ -318,11 +198,11 @@
 
 [Categoria básica](anexo-v/categoria-basica-8.md)
 
-### Prunus amygdalus, P. armeniaca, P. domestica, P. persica e P. salicina
+### Prunus armeniaca L., Prunus domestica L., Prunus dulcis (Mill.) D. A. Webb, Prunus persica (L.) Batsch e Prunus salicina Lindl.
 
 [Categoria básica](anexo-v/categoria-basica-9.md)
 
-### Prunus avium e P. cerasus
+### Prunus avium L. e Prunus cerasus L.
 
 [Categoria básica](anexo-v/categoria-basica-10.md)
 
@@ -340,6 +220,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/004f29f6-68a2-11ea-b735-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Diretiva de Execução 2014/97/UE da Comissão, de 15 de outubro de 2014, que dá execução à Diretiva 2008/90/CE do Conselho no que se refere ao registo dos fornecedores e das variedades e à lista comum das variedades (ver página 16 do presente Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/dfa4d491-9c0e-11ed-b508-01aa75ed71a1.0019.02/DOC_2#src.E0001)) Diretiva de Execução 2014/97/UE da Comissão, de 15 de outubro de 2014, que dá execução à Diretiva 2008/90/CE do Conselho no que se refere ao registo dos fornecedores e das variedades e à lista comum das variedades (ver página 16 do presente Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/004f29f6-68a2-11ea-b735-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Decisão de Execução (UE) 2017/925 da Comissão, de 29 de maio de 2017, que autoriza temporariamente determinados Estados-Membros a certificar material pré-básico de certas espécies de fruteiras produzidas em campo em condições que não sejam à prova de insetos e que revoga a Decisão de Execução (UE) 2017/167 (JO L 140 de 31.5.2017, p. 7).
+> ([^2^](http://publications.europa.eu/resource/cellar/dfa4d491-9c0e-11ed-b508-01aa75ed71a1.0019.02/DOC_2#src.E0002)) Decisão de Execução (UE) 2017/925 da Comissão, de 29 de maio de 2017, que autoriza temporariamente determinados Estados-Membros a certificar material pré-básico de certas espécies de fruteiras produzidas em campo em condições que não sejam à prova de insetos e que revoga a Decisão de Execução (UE) 2017/167 (JO L 140 de 31.5.2017, p. 7)

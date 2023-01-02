@@ -4,11 +4,13 @@
 
 Essa aceitação deve ocorrer com base numa inspeção oficial e nos resultados de análises, registos e procedimentos, nos termos do artigo 30.º
 
-2. O organismo oficial responsável deve determinar a conformidade da planta-mãe pré-básica com a descrição da sua variedade através da observação da expressão das características da variedade. Esta observação deve basear-se num dos seguintes elementos:
+2.
+
+O organismo oficial responsável deve determinar a conformidade da planta-mãe pré-básica com a descrição da sua variedade através da observação da expressão das características da variedade. Esta observação deve basear-se num dos seguintes elementos:
 
 a) a descrição oficial, para as variedades registadas em qualquer um dos registos nacionais e para as variedades legalmente protegidas por um direito de obtenção;
 
-b) a descrição que acompanha o pedido, para as variedades objeto de um pedido de registo em qualquer Estado-Membro, como referido no artigo 5.º, n.º 1, da Diretiva de Execução 2014/97/UE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/004f29f6-68a2-11ea-b735-01aa75ed71a1.0019.02/DOC_1#E0001))
+b) a descrição que acompanha o pedido, para as variedades objeto de um pedido de registo em qualquer Estado-Membro, como referido no artigo 5.º, n.º 1, da Diretiva de Execução 2014/97/UE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/dfa4d491-9c0e-11ed-b508-01aa75ed71a1.0019.02/DOC_2#E0001))
 
 c) a descrição que acompanha o pedido, para as variedades objeto de um pedido de direito de obtenção;
 

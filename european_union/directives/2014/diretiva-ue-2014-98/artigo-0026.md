@@ -10,4 +10,10 @@ Os materiais de propagação CAC e as fruteiras CAC em lotes, após a fase de pr
 
 O fornecedor deve levar a cabo as medidas para assegurar a conformidade com os requisitos do n.º 1 nos termos do anexo IV, no que diz respeito ao género ou espécie em causa e à categoria.
 
-2. O n.º 1 não é aplicável ao material CAC durante a criopreservação.
+2.
+
+O n.º 1 não é aplicável:
+
+a) ao material CAC durante a criopreservação;
+
+b) ao material CAC se esse material tiver sido produzido em áreas conhecidas ou estabelecidas como isentas das pragas em causa, em conformidade com as normas internacionais pertinentes em matéria de medidas fitossanitárias («Requirements for the establishment of pest free areas». NIMF n.º 4, 1995, Roma, IPPC, FAO 2017).
