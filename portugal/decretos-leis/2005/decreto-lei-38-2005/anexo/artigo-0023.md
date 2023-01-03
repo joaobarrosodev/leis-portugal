@@ -1,27 +1,27 @@
 ###### Artigo 23.º — Composição
 
-O conselho consultivo é constituído:
+a) Por três representantes do membro do Governo responsável pela área da cultura, por este nomeados, sendo que um preside;
 
-a) Por um representante do Ministério da Cultura, nomeado pelo respectivo Ministro, que presidirá;
+b) Por um representante do membro do Governo responsável pela área da ciência, tecnologia e ensino superior, por este nomeado, que assume a vice-presidência;
 
-b) Por um representante do Ministério da Ciência, Inovação e Ensino Superior, nomeado pelo respectivo Ministro, que assumirá a vice-presidência;
+c) Por um representante do membro do Governo responsável pela área da educação, por este nomeado, que assume a vice-presidência;
 
-c) Por um representante do Ministério da Educação, nomeado pelo respectivo Ministro, que assumirá a vice-presidência;
+d) Por um representante do Instituto da Mobilidade e dos Transportes, I. P.;
 
-d) Por um representante do Instituto Nacional do Transporte Ferroviário;
+e) (Revogada.)
 
-e) Por um representante do Instituto Português de Museus;
+f) (Revogada.)
 
-f) Por um representante do Instituto dos Arquivos Nacionais/Torre do Tombo;
-
-g) Por um representante do Instituto de Turismo de Portugal;
+g) Por um representante do Instituto de Turismo de Portugal, I. P.;
 
 h) Por um representante da Associação Nacional de Municípios Portugueses;
 
 i) Por um representante da Câmara Municipal do Entroncamento e de cada uma das câmaras municipais com núcleos museológicos do Museu Nacional Ferroviário;
 
-j) Pelos anteriores presidentes da Fundação;
+j) Pelos anteriores presidentes do conselho diretivo da Fundação;
 
 l) Por um representante das associações de amigos dos caminhos de ferro;
 
-m) Por três personalidades indicadas pelo Ministro das Obras Públicas, Transportes e Comunicações.
+m) Por três personalidades indicadas pelo membro do Governo responsável pela área das infraestruturas.
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 1/2023 - Diário da República n.º 1/2023, Série I de 2023-01-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2023-205557198), em vigor a partir de 2023-01-03

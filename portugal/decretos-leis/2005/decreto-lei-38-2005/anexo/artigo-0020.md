@@ -1,21 +1,27 @@
 ###### Artigo 20.º — Competência
 
-1 - Compete ao conselho de fundadores:
+a) Emitir parecer, até ao final do mês de julho de cada ano, sobre o orçamento e plano de atividades da Fundação para o ano seguinte;
 
-a) Dar parecer, até 15 de Dezembro de cada ano, sobre o orçamento e o plano de actividades da Fundação para o ano seguinte;
+b) (Revogada.)
 
-b) Eleger o vice-presidente do conselho de administração;
+c) (Revogada.)
 
-c) Eleger um membro do conselho fiscal;
+d) (Revogada.)
 
-d) Designar uma sociedade de revisores oficiais de contas para integrar o conselho fiscal;
+e) Emitir parecer sobre qualquer matéria que lhe for apresentada para o efeito pelo conselho diretivo;
 
-e) Dar parecer sobre qualquer matéria que lhe for apresentada para o efeito pelo conselho de administração;
+f) Emitir parecer nos termos do n.º 4 do artigo 9.º;
 
-f) Dar parecer sobre a participação da Fundação em sociedades comerciais;
+g) (Revogada.)
 
-g) Fixar a remuneração dos membros do conselho de administração e do conselho fiscal, bem como o direito ao recebimento de senhas de presença e ajudas de custo pelos membros dos órgãos sociais;
+h) Emitir parecer sobre propostas de alteração aos estatutos, de transformação ou extinção da Fundação;
 
-h) Pronunciar-se sobre as propostas de alteração dos estatutos ou da transformação ou extinção da Fundação.
+i) Emitir parecer sobre o relatório anual de atividades e contas da Fundação, acompanhadas de parecer do fiscal único;
 
-2 - O conselho de fundadores pode dirigir ao conselho de administração recomendações não vinculativas, de cujo seguimento é obrigatoriamente apresentado relatório fundamentado, bem como solicitar pareceres ao conselho consultivo.
+j) Emitir parecer sobre proposta do conselho diretivo ao abrigo do n.º 3 do artigo 8.º
+
+2 - O prazo para a emissão dos pareceres referidos no número anterior é de 15 dias a contar da receção dos documentos a que respeitam.
+
+3 - O conselho de fundadores pode dirigir ao conselho diretivo recomendações, bem como solicitar relativamente a essas recomendações o parecer do conselho consultivo.
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 1/2023 - Diário da República n.º 1/2023, Série I de 2023-01-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2023-205557198), em vigor a partir de 2023-01-03

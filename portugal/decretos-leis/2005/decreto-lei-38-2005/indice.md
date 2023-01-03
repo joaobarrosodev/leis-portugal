@@ -22,11 +22,13 @@
 
 [Artigo 10.º — Revogação](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 1.º — Designação](anexo/artigo-0001.md)
+[Artigo 1.º — Natureza e designação](anexo/artigo-0001.md)
 
 [Artigo 2.º — Duração](anexo/artigo-0002.md)
 
@@ -38,9 +40,11 @@
 
 ### Capítulo II — Regime patrimonial e financeiro
 
-[Artigo 6.º — Património](anexo/artigo-0006.md)
+[Artigo 6.º — Património e modo de funcionamento](anexo/artigo-0006.md)
 
 [Artigo 7.º — Gestão patrimonial e financeira](anexo/artigo-0007.md)
+
+[Artigo 7.º-A — Orçamento anual](anexo/artigo-0007-a.md)
 
 [Artigo 8.º — Regime especial de afectação do património](anexo/artigo-0008.md)
 
@@ -62,13 +66,13 @@
 
 [Artigo 14.º — Competência](anexo/artigo-0014.md)
 
-[Artigo 15.º — Competência do presidente da Fundação](anexo/artigo-0015.md)
+[Artigo 15.º — Competência do presidente do conselho diretivo](anexo/artigo-0015.md)
 
 [Artigo 16.º — Funcionamento](anexo/artigo-0016.md)
 
-[Artigo 17.º — Delegação de funções](anexo/artigo-0017.md)
+[Artigo 17.º — Delegação de competências](anexo/artigo-0017.md)
 
-[Artigo 18.º — Vinculação](anexo/artigo-0018.md)
+[Artigo 18.º — Representação](anexo/artigo-0018.md)
 
 #### Secção III — Conselho de fundadores
 
@@ -88,9 +92,13 @@
 
 [Artigo 25.º — Funcionamento](anexo/artigo-0025.md)
 
-#### Secção V — Conselho fiscal
+#### Secção V — Fiscal único
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 1/2023 - Diário da República n.º 1/2023, Série I de 2023-01-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2023-205557198), em vigor a partir de 2023-01-03
 
 [Artigo 26.º — Composição](anexo/artigo-0026.md)
+
+[Artigo 26.º-A — Designação, mandato e remuneração](anexo/artigo-0026-a.md)
 
 [Artigo 27.º — Competência](anexo/artigo-0027.md)
 
@@ -98,11 +106,21 @@
 
 [Artigo 29.º — Modificação dos Estatutos](anexo/artigo-0029.md)
 
-### Capítulo IV — Modificação dos Estatutos e extinção da Fundação
+### Capítulo IV — Regime financeiro
 
-### Capítulo V — Disposições finais e transitórias
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 1/2023 - Diário da República n.º 1/2023, Série I de 2023-01-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2023-205557198), em vigor a partir de 2023-01-03
+
+[Artigo 29.º-A — Gestão económico-financeira](anexo/artigo-0029-a.md)
+
+### Capítulo V — Extinção da Fundação
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 1/2023 - Diário da República n.º 1/2023, Série I de 2023-01-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2023-205557198), em vigor a partir de 2023-01-03
 
 [Artigo 30.º — Extinção da Fundação](anexo/artigo-0030.md)
+
+### Capítulo VI — Disposições complementares, transitórias e finais
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 1/2023 - Diário da República n.º 1/2023, Série I de 2023-01-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2023-205557198), em vigor a partir de 2023-01-03
 
 [Artigo 31.º — Composição inicial do conselho de fundadores](anexo/artigo-0031.md)
 

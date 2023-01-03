@@ -1,7 +1,11 @@
 ###### Artigo 1.º — Natureza e regime
 
-1 - É instituída a Fundação Museu Nacional Ferroviário Armando Ginestal Machado.
+1 - É instituída a Fundação Museu Nacional Ferroviário Armando Ginestal Machado, F. P., doravante designada por Fundação.
 
-2 - A Fundação é uma pessoa colectiva de direito privado, que durará por tempo indeterminado.
+2 - A Fundação é uma fundação pública de direito privado, constituída por tempo indeterminado, e tem como beneficiários os cidadãos em geral.
 
-3 - A Fundação rege-se pelo disposto no presente decreto-lei e pelos estatutos publicados em anexo e que dele fazem parte integrante.
+3 - A Fundação rege-se pelo disposto no presente decreto-lei, pelos respetivos Estatutos aprovados em anexo ao presente decreto-lei e do qual faz parte integrante, pela Lei-Quadro das Fundações, aprovada em anexo à Lei n.º 24/2012, de 9 de julho, alterada pelas Leis n.os 150/2015, de 10 de setembro, 36/2021, de 14 de junho, e 67/2021, de 25 de agosto, e pela demais legislação aplicável.
+
+4 - A Fundação encontra-se sujeita à superintendência e tutela dos membros do Governo responsáveis pelas áreas da cultura e das infraestruturas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 1/2023 - Diário da República n.º 1/2023, Série I de 2023-01-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2023-205557198), em vigor a partir de 2023-01-03

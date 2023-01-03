@@ -1,5 +1,7 @@
-###### Artigo 17.º — Delegação de funções
+###### Artigo 17.º — Delegação de competências
 
-1 - O conselho de administração pode delegar num dos seus membros, que receberá o título de administrador-delegado, a prática dos actos de gestão corrente da Fundação, ou constituir para esse efeito uma comissão executiva composta por três membros, fixando as regras de funcionamento.
+1 - O conselho diretivo pode delegar num dos seus membros a prática dos atos de gestão corrente da Fundação.
 
-2 - O conselho de administração pode ainda delegar poderes para a prática de actos de gestão corrente num director que assistirá às reuniões do conselho, sem direito a voto, sempre que para tal for convocado.
+2 - (Revogado.)
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 1/2023 - Diário da República n.º 1/2023, Série I de 2023-01-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2023-205557198), em vigor a partir de 2023-01-03

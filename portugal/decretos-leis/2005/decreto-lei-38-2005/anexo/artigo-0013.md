@@ -1,15 +1,15 @@
 ###### Artigo 13.º — Composição
 
-1 - O conselho de administração é composto por:
+1 - O conselho diretivo da Fundação é composto pelo presidente, por um vice-presidente, e por dois vogais.
 
-a) O presidente da Fundação, designado por despacho conjunto do Ministro das Obras Públicas, Transportes e Comunicações e do Ministro da Cultura;
+2 - (Revogado.)
 
-b) O vice-presidente da Fundação, eleito pelo conselho de fundadores,
+3 - O presidente do conselho diretivo é designado por despacho dos membros do Governo responsáveis pelas áreas da cultura e das infraestruturas.
 
-c) Um administrador designado pela Caminhos de Ferro Portugueses, E. P.;
+4 - Os demais membros do conselho diretivo são igualmente designados por despacho dos membros do Governo responsáveis pelas áreas da cultura e das infraestruturas, sob proposta das entidades envolvidas, nos seguintes termos:
 
-d) Um administrador designado pela Rede Ferroviária Nacional - REFER, E. P.;
+a) O vice-presidente e um dos vogais são propostos, alternadamente, entre a CP, E. P. E., e a IP, S. A.;
 
-e) Um administrador designado pela Câmara Municipal do Entroncamento.
+b) O outro vogal é proposto pelo Município do Entroncamento.
 
-2 - O mandato do presidente da Fundação só é renovável uma vez.
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 1/2023 - Diário da República n.º 1/2023, Série I de 2023-01-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2023-205557198), em vigor a partir de 2023-01-03

@@ -1,10 +1,10 @@
-###### Artigo 6.º — Património
+###### Artigo 6.º — Património e modo de funcionamento
 
 1 - O património da Fundação é constituído:
 
-a) Pelos bens da infra-estrutura ferroviária da Rede Ferroviária Nacional - REFER, E. P., necessários à instalação do Museu Nacional Ferroviário e dos núcleos museológicos;
+a) Pelos bens da infraestrutura ferroviária necessários à instalação e funcionamento do Museu Nacional Ferroviário e dos núcleos museológicos, incluindo infraestruturas transferidas para a Fundação por acordo com a Infraestruturas de Portugal, S. A. (IP, S. A.);
 
-b) Pelo material circulante integrado no património da Caminhos de Ferro Portugueses, E. P., de interesse histórico e outros bens de interesse cultural;
+b) Pelos bens patrimoniais considerados pela Fundação como tendo interesse histórico, incluindo material circulante transferido para a Fundação por acordo com a CP - Comboios de Portugal, E. P. E. (CP, E. P. E.);
 
 c) Pela comparticipação financeira do Estado no montante de (euro) 750000;
 
@@ -12,26 +12,34 @@ d) Pelo montante em dinheiro correspondente à dotação da Câmara Municipal do
 
 e) Pelo montante em dinheiro correspondente à soma das dotações dos demais fundadores, no valor de (euro) 25000 cada, que se encontra depositado à ordem da Fundação.
 
-2 - O património da Fundação é ainda integrado:
+f) Pelo património documental histórico produzido ou à guarda das empresas fundadoras, IP, S. A., e CP, E. P. E., bem como de outras entidades públicas que detenham património documental histórico de âmbito ferroviário, que lhe seja transferido por acordo;
 
-a) Pelas verbas atribuídas por entidades equiparadas a fundadores, nos termos dos presentes Estatutos;
+g) Pelas verbas atribuídas por entidades equiparadas a fundadores, nos termos dos presentes Estatutos;
 
-b) Por quaisquer subsídios, subvenções, contribuições, donativos, heranças, legados ou doações de entidades públicas ou privadas, portuguesas ou estrangeiras;
+h) Por quaisquer subsídios, subvenções, contribuições, donativos, heranças, legados ou doações de entidades públicas ou privadas, portuguesas ou estrangeiras;
 
-c) Pelos bens imóveis ou móveis e direitos que adquira a qualquer título;
+i) Pelos bens imóveis ou móveis e direitos que adquira a qualquer título;
 
-d) Pelo produto da alienação de bens ou direitos de que seja titular;
+j) Pelo produto da alienação de bens ou direitos de que seja titular;
 
-e) Pelos rendimentos de direitos de que seja ou venha a ser detentora;
+k) Pelos rendimentos de direitos de que seja ou venha a ser detentora;
 
-f) Pelas receitas provenientes de aplicações financeiras;
+l) Pelas receitas provenientes de aplicações financeiras;
 
-g) Pelo produto de subscrições públicas;
+m) Pelo produto de subscrições públicas;
 
-h) Pelo produto da prestação de serviços a terceiros;
+n) Pelo produto da prestação de serviços a terceiros;
 
-i) Por contrapartidas financeiras no âmbito de protocolos ou qualquer outro tipo de contratos com instituições nacionais ou estrangeiras;
+o) Por contrapartidas financeiras no âmbito de protocolos ou qualquer outro tipo de contratos com instituições nacionais ou estrangeiras;
 
-j) Pelo produto da venda de bilhetes, obras bibliográficas ou fonográficas, filmes, vídeos, bens de consumo multimedia, diapositivos, postais, cartazes, gravuras, serigrafias, reproduções, miniaturas, bem como outros artigos de sua produção ou de terceiros, cuja venda seja autorizada;
+p) Pelo produto da venda de bilhetes, da locação dos bens e direitos referidos na alínea i), serviços e quaisquer obras ou bens da sua produção ou de terceiros, cuja venda seja autorizada;
 
-l) Quaisquer outros rendimentos ou valores que provenham da sua actividade ou que, por lei ou negócio jurídico, lhe devam pertencer.
+q) Pelas comparticipações financeiras das respetivas entidades instituidoras e do Fundo de Fomento Cultural;
+
+r) Pelo produto das taxas dos contratos de concessão ou subconcessão de uso privativo dos bens do domínio público ferroviário sob a sua gestão;
+
+s) Quaisquer outros rendimentos ou valores que provenham da sua atividade ou que, por lei ou negócio jurídico, lhe devam pertencer.
+
+2 - (Revogado.)
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 1/2023 - Diário da República n.º 1/2023, Série I de 2023-01-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2023-205557198), em vigor a partir de 2023-01-03

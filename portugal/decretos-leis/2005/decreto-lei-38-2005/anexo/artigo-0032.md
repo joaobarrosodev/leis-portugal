@@ -5,3 +5,5 @@
 2 - O presidente da Fundação convocará, para os 15 dias subsequentes à data do despacho que o nomear, a primeira reunião do conselho de fundadores para proceder às eleições e designações previstas nos presentes Estatutos.
 
 3 - No prazo referido no número anterior, o presidente da Fundação diligenciará junto das entidades competentes para a designação dos restantes titulares dos órgãos sociais.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 1/2023 - Diário da República n.º 1/2023, Série I de 2023-01-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2023-205557198), em vigor a partir de 2023-01-03

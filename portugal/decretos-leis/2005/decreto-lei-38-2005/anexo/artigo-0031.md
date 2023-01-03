@@ -2,20 +2,22 @@
 
 1 - O conselho de fundadores tem a seguinte composição inicial:
 
-Estado Português;
+a) Estado português, representado pelos membros do Governo responsáveis pelas áreas da cultura e das infraestruturas;
 
-Câmara Municipal do Entroncamento;
+b) Câmara Municipal do Entroncamento;
 
-Caminhos de Ferro Portugueses, E. P.;
+c) CP - Comboios de Portugal, E. P. E.;
 
-Rede Ferroviária Nacional - REFER, E. P.;
+d) Infraestruturas de Portugal, S. A.;
 
-Somague Engenharia, S. A./NEOPUL - Sociedade de Estudos e Construções, S. A.;
+e) Sacyer Engenharia e Infraestruturas;
 
-Siemens, S. A.;
+f) Siemens, S. A.;
 
-EDIFER - Construções Pires Coelho e Fernandes, S. A.;
+g) Grupo Elevo;
 
-Efacec Engenharia, S. A.
+h) Efacec.
 
 2 - Caso dois ou mais fundadores assumam essa qualidade conjuntamente, serão os mesmos representados nas reuniões do conselho de fundadores por um único representante pessoa singular designada para o efeito, sendo os respectivos direitos e deveres inerentes à qualidade de fundador exercidos conjuntamente.
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 1/2023 - Diário da República n.º 1/2023, Série I de 2023-01-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2023-205557198), em vigor a partir de 2023-01-03
