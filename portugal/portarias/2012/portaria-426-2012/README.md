@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-12-28 | Portaria n.º 426/2012 |
+| 2023-01-04 | Declaração de Retificação n.º 1/2023 e mais 1 ato |
