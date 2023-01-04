@@ -48,6 +48,8 @@
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Ações que integram os programas de conservação e ou melhoramento genético vegetal](anexo-i/anexo.md)
 
 [Anexo II — Grupo de espécies](anexo-ii/anexo.md)
