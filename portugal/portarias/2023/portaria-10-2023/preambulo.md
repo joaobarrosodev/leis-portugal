@@ -1,0 +1,19 @@
+Portaria n.º 10/2023
+
+de 4 de janeiro
+
+Sumário: Determina a fórmula de cálculo das transferências financeiras do Fundo de Financiamento da Descentralização para o exercício, pelos órgãos das autarquias locais, da competência relativa ao financiamento das despesas com a aquisição de equipamentos utilizados para a realização das atividades educativas.
+
+O quadro de transferência de competências para os órgãos municipais e entidades intermunicipais no domínio da educação, concretizado pelo Decreto-Lei n.º 21/2019, de 30 de janeiro, na sua redação atual, estabelece a correspondência entre as competências descentralizadas e a organização da oferta pública de ensino básico e secundário que assegura o cumprimento da escolaridade obrigatória das crianças e jovens em idade escolar. Por conseguinte, os órgãos municipais passaram a exercer competências, anteriormente exercidas pela administração central, no âmbito do investimento em equipamento básico, mobiliário, material didático e equipamentos desportivos, laboratoriais, musicais e tecnológicos, utilizados para a realização das atividades educativas.
+
+Neste contexto, a atuação das autarquias locais constitui, no domínio da educação, um importante agente de coesão populacional e territorial, permitindo criar sinergias entre os recursos e as competências existentes na comunidade e integrando perspetivas inovadoras relativamente à descentralização das competências na área da educação. A proximidade e o conhecimento aprofundado da realidade e das dinâmicas locais, bem assim das respostas públicas que, prontamente e com melhor conhecimento de causa, podem as autarquias prestar às comunidades educativas, são um dos fatores decisivos de intervenção, designadamente em situações de vulnerabilidade e exclusão social, permitindo a conjugação de uma resposta de proximidade mais adequada e mais célere com o desenvolvimento de uma ação social integrada.
+
+Por conseguinte, decorrido o período de concretização gradual do quadro de transferência de competências definido pelo artigo 76.º, em resultado do trabalho desenvolvido pela Comissão de Acompanhamento e Monitorização criada nos termos do artigo 65.º, ambos do Decreto-Lei n.º 21/2019, de 30 de janeiro, na sua redação atual e implementado o Fundo de Financiamento da Descentralização, previsto no artigo 5.º da Lei n.º 50/2018, de 16 de agosto e nos artigos 30.º-A e 80.º-B da Lei n.º 73/2013, de 3 de setembro, na sua redação atual, é necessário determinar a forma de cálculo do montante da transferência da componente relativa à aquisição de equipamento básico, mobiliário, material didático e equipamentos desportivos, laboratoriais, musicais e tecnológicos, utilizados para a realização das atividades educativas, cujo custo, em cada ano letivo, varia em função do número de crianças e alunos matriculados e ainda do número de turmas em cada agrupamento de escolas ou escola não agrupada.
+
+De igual modo, no que concerne ao equipamento das residências escolares a que se refere o n.º 2 do artigo 37.º do Decreto-Lei n.º 21/2019, de 30 de janeiro, na sua atual redação, importa fixar o montante da transferência, em cada ano letivo, em função do número de alunos que beneficiam desta modalidade de apoio.
+
+Foi ouvida a Associação Nacional de Municípios Portugueses (ANMP).
+
+Assim:
+
+Ao abrigo do disposto no artigo 11.º da Lei n.º 50/2018, de 16 de agosto e da alínea b) do n.º 2 do artigo 68.º, para efeitos do disposto no n.º 1 do artigo 32.º e no artigo 51.º, todos do Decreto-Lei n.º 21/2019, de 30 de janeiro, manda o Governo, pelo Ministro das Finanças, pela Ministra da Coesão Territorial e pelo Secretário de Estado da Educação, no uso da competência que lhe foi delegada pelo Despacho n.º 8462/2022, de 11 de julho, do Ministro da Educação, publicado no Diário da República, 2.ª série, n.º 132, de 11 de julho de 2022, o seguinte:
