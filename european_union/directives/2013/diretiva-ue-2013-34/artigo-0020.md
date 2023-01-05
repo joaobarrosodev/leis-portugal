@@ -16,13 +16,15 @@ b) Se uma empresa, nos termos do direito nacional, divergir do código de govern
 
 c) Uma descrição dos principais elementos dos sistemas de controlo interno e de gestão de riscos da empresa relativamente ao processo de relato financeiro;
 
-d) As informações exigidas no artigo 10.º, n.º 1, alíneas c), d), f), h) e i), da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa às ofertas públicas de aquisição ([^5^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#E0005)), se a empresa estiver sujeita a essa diretiva;
+d) As informações exigidas no artigo 10.º, n.º 1, alíneas c), d), f), h) e i), da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa às ofertas públicas de aquisição ([^15^](http://publications.europa.eu/resource/cellar/3945a181-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_3#E0017)), se a empresa estiver sujeita a essa diretiva;
 
 e) A não ser que estas informações estejam já cabalmente previstas no direito nacional, uma descrição do funcionamento da assembleia de acionistas e dos seus principais poderes, bem como uma descrição dos direitos dos acionistas e do modo como podem ser exercidos; e
 
 f) A composição e o funcionamento dos órgãos de administração, de direção e de supervisão e respetivos comités; e
 
-g) Uma descrição da política de diversificação aplicada pela empresa relativamente aos seus órgãos de administração, de direção e de supervisão, por exemplo, em termos de idade, sexo, habilitações e antecedentes profissionais, os objetivos dessa política de diversificação, a forma como foi aplicada e os resultados no período de referência. Caso essa política não seja aplicada, a demonstração deve conter uma explicação para esse facto.
+g) Uma descrição da política de diversidade aplicada pela empresa relativamente aos seus órgãos de administração, de direção e de supervisão em termos de género e outros aspetos, tais como idade, deficiências ou habilitações e experiência profissional, os objetivos dessa política de diversidade, a forma como foi aplicada e os resultados no período de referência. Caso essa política não seja aplicada, a declaração deve conter uma explicação para esse facto.
+
+Considera-se que as empresas abrangidas pelo disposto no artigo 19.º-A cumpriram a obrigação prevista no primeiro parágrafo, alínea g), do presente número se incluírem as informações exigidas ao abrigo dessa alínea como parte do respetivo relato de sustentabilidade e uma referência a essas informações for feita na declaração sobre a governação da sociedade.
 
 2.
 

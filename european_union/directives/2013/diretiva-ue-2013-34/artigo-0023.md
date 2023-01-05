@@ -18,7 +18,7 @@ As dispensas a que se refere o n.º 3 satisfazem cumulativamente as seguintes co
 
 a) A empresa dispensada e, sem prejuízo do n.º 9, todas as suas empresas filiais são consolidadas nas demonstrações financeiras de um conjunto maior de empresas cuja empresa-mãe seja regida pelo direito de um Estado-Membro;
 
-b) As demonstrações financeiras consolidadas a que se refere a alínea a) e o relatório de gestão consolidado do conjunto maior de empresas são elaborados pela empresa-mãe desse conjunto, segundo o direito do Estado-Membro pelo qual se rege essa empresa-mãe, nos termos da presente diretiva ou das normas internacionais de contabilidade adotadas nos termos do Regulamento (CE) n.º 1606/2002;
+b) As demonstrações financeiras consolidadas a que se refere a alínea a) e o relatório de gestão consolidado do conjunto maior de empresas são elaborados pela empresa-mãe desse conjunto, segundo o direito do Estado-Membro pelo qual se rege essa empresa-mãe, nos termos da presente diretiva, salvo no que respeita aos requisitos previstos no artigo 29.º-A, ou em conformidade com as normas internacionais de contabilidade adotadas nos termos do Regulamento (CE) n.º 1606/2002;
 
 c) Em relação à empresa dispensada são publicados os seguintes documentos, segundo os moldes prescritos pelo direito do Estado-Membro pelo qual essa empresa dispensada se rege, nos termos do artigo 30.º:
 
@@ -70,13 +70,13 @@ a) A empresa dispensada e, sem prejuízo do disposto no n.º 9, todas as suas em
 
 b) As demonstrações financeiras consolidadas a que se refere a alínea a) e, se for caso disso, o relatório de gestão consolidado, são elaborados:
 
-i) nos termos da presente diretiva,
+i) nos termos da presente diretiva, salvo no que respeita aos requisitos previstos no artigo 29.º-A,
 
 ii) nos termos das normas internacionais de contabilidade adotadas por força do Regulamento (CE) n.º 1606/2002,
 
-iii) em moldes equivalentes às demonstrações financeiras consolidadas e relatórios de gestão consolidados elaborados nos termos da presente diretiva, ou
+iii) em moldes equivalentes às demonstrações financeiras consolidadas e relatórios de gestão consolidados elaborados nos termos da presente diretiva, salvo no que respeita aos requisitos previstos no artigo 29.º-A, ou
 
-iv) em moldes equivalentes às normas internacionais de contabilidade tal como determinado nos termos do Regulamento (CE) n.º 1596/2007 da Comissão, de 21 de dezembro de 2007, que estabelece um mecanismo de determinação da equivalência das normas contabilísticas aplicadas pelos emitentes de valores mobiliários de países terceiros, em aplicação das Diretivas 2003/71/CE e 2004/109/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#E0006));
+iv) em moldes equivalentes às normas internacionais de contabilidade tal como determinado nos termos do Regulamento (CE) n.º 1596/2007 da Comissão, de 21 de dezembro de 2007, que estabelece um mecanismo de determinação da equivalência das normas contabilísticas aplicadas pelos emitentes de valores mobiliários de países terceiros, em aplicação das Diretivas 2003/71/CE e 2004/109/CE do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/3945a181-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_3#E0018));
 
 c) As demonstrações financeiras consolidadas a que se refere a alínea a) foram auditadas por um ou mais revisores oficiais de contas ou sociedades de revisores oficiais de contas autorizados a auditar as demonstrações financeiras nos termos do direito nacional que rege a empresa que elaborou essas demonstrações.
 

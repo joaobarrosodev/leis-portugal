@@ -6,7 +6,11 @@ Essa exposição deve consistir numa análise equilibrada e global do desenvolvi
 
 Na medida do necessário à compreensão do desenvolvimento, do desempenho ou da situação da empresa, a análise abrange tanto os aspetos financeiros como, se adequado, indicadores-chave de desempenho não financeiros relevantes para as atividades específicas da empresa, incluindo informações sobre questões ambientais e laborais. Na apresentação da análise, o relatório de gestão inclui, se adequado, referências aos montantes inscritos nas demonstrações financeiras anuais e explicações adicionais relativas a esses montantes.
 
-2. O relatório de gestão inclui igualmente indicações sobre:
+As grandes empresas e as pequenas e médias empresas, com exceção das microempresas, que sejam entidades de interesse público na aceção do artigo 2.º, ponto 1), alínea a), prestam informações sobre os recursos intangíveis essenciais e explicam de que forma o modelo empresarial da empresa depende fundamentalmente desses recursos e de que forma esses recursos representam uma fonte de criação de valor para a empresa.
+
+2.
+
+O relatório de gestão inclui igualmente indicações sobre:
 
 a) A evolução previsível da empresa;
 

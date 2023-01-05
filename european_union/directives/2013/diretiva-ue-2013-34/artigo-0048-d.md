@@ -1,6 +1,6 @@
 ###### Artigo 48.º-D — Publicação e acessibilidade
 
-1. O relatório sobre as informações relativas ao imposto sobre o rendimento e a declaração a que se refere o artigo 48.º-B da presente diretiva são publicados no prazo de 12 meses a contar da data do balanço do exercício em relação ao qual o relatório é elaborado, tal como disposto por cada Estado-Membro nos termos dos artigos 14.º a 28.º da Diretiva (UE) 2017/1132 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#E0012)) e, se relevante, nos termos do artigo 36.º dessa mesma diretiva.
+1. O relatório sobre as informações relativas ao imposto sobre o rendimento e a declaração a que se refere o artigo 48.º-B da presente diretiva são publicados no prazo de 12 meses a contar da data do balanço do exercício em relação ao qual o relatório é elaborado, tal como disposto por cada Estado-Membro nos termos dos artigos 14.º a 28.º da Diretiva (UE) 2017/1132 do Parlamento Europeu e do Conselho ([^32^](http://publications.europa.eu/resource/cellar/3945a181-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_3#E0034)) e, se relevante, nos termos do artigo 36.º dessa mesma diretiva.
 
 2.
 
