@@ -26,13 +26,13 @@ b) Não intervenha na gestão do emitente em causa nem exerça qualquer influên
 
 6.
 
-O presente artigo não se aplica aos direitos de voto detidos na carteira de negociação, na aceção do artigo 11.º da Diretiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito ([^11^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0011)), de instituições de crédito ou empresas de investimento, desde que:
+O presente artigo não se aplica aos direitos de voto detidos na carteira de negociação, na aceção do artigo 11.º da Diretiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito ([^13^](http://publications.europa.eu/resource/cellar/5a7e9324-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_1#E0013)), de instituições de crédito ou empresas de investimento, desde que:
 
 a) Os direitos de voto detidos na carteira de negociação não excedam 5 %; e
 
 b) Os direitos de voto associados às ações detidas na carteira de negociação não sejam exercidos nem de outro modo utilizados para intervir na gestão do emitente.
 
-6-A. O presente artigo não se aplica aos direitos de voto associados a ações adquiridas para efeitos de estabilização ao abrigo do Regulamento (CE) n.º 2273/2003 da Comissão, de 22 de dezembro de 2003, que estabelece as medidas de aplicação da Diretiva 2003/6/CE do Parlamento Europeu e do Conselho no que diz respeito às derrogações para os programas de recompra e para as operações de estabilização de instrumentos financeiros ([^12^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0012)), desde que os direitos de voto associados a essas ações não sejam exercidos nem de outro modo utilizados para intervir na gestão do emitente.
+6-A. O presente artigo não se aplica aos direitos de voto associados a ações adquiridas para efeitos de estabilização ao abrigo do Regulamento (CE) n.º 2273/2003 da Comissão, de 22 de dezembro de 2003, que estabelece as medidas de aplicação da Diretiva 2003/6/CE do Parlamento Europeu e do Conselho no que diz respeito às derrogações para os programas de recompra e para as operações de estabilização de instrumentos financeiros ([^14^](http://publications.europa.eu/resource/cellar/5a7e9324-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_1#E0014)), desde que os direitos de voto associados a essas ações não sejam exercidos nem de outro modo utilizados para intervir na gestão do emitente.
 
 6-B. A ESMA redige projetos de normas técnicas de regulamentação destinadas a especificar o método de cálculo do limiar de 5 % a que se referem os n.^os^ 5 e 6, inclusive no caso de grupos de empresas, tendo em conta o artigo 12.º, n.^os^ 4 e 5.
 
