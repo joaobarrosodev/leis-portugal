@@ -4,15 +4,17 @@
 
 2. Todos os revisores oficiais de contas e todas as sociedades de revisores oficiais de contas devem estar sujeitos a supervisão pública.
 
-3. A autoridade competente é dirigida por pessoas que não exercem a profissão de revisor oficial de contas mas que têm um bom conhecimento das matérias relevantes para a revisão legal de contas. Essas pessoas são selecionadas com base num procedimento de nomeação independente e transparente.
+3. A autoridade competente é dirigida por pessoas que não exercem a profissão de revisor oficial de contas mas que têm um bom conhecimento das matérias relevantes para a revisão legal de contas e, se for caso disso, para a garantia de fiabilidade do relato de sustentabilidade. Essas pessoas são selecionadas com base num procedimento de nomeação independente e transparente.
 
 A autoridade competente pode contratar profissionais em exercício para executarem funções específicas, podendo também ser assessorada por peritos caso tal seja essencial para desempenhar devidamente as suas funções. Nesses casos, nem os profissionais nem os peritos participam nos processos de tomada de decisões da autoridade competente.
 
-4. A autoridade competente assume a responsabilidade final pela supervisão:
+4.
+
+A autoridade competente assume a responsabilidade final pela supervisão:
 
 a) Da aprovação e do registo dos revisores oficiais de contas e das sociedades de revisores oficiais de contas;
 
-b) Da adoção das normas em matéria de deontologia profissional, de controlo de qualidade interno das sociedades de revisores oficiais de contas e da revisão ou auditoria, salvo quando essas normas forem adotadas ou aprovadas por outras autoridades dos Estados-Membros;
+b) Da adoção das normas em matéria de deontologia profissional, de controlo de qualidade interno das sociedades de revisores oficiais de contas, da revisão ou auditoria e da garantia de fiabilidade do relato de sustentabilidade, salvo quando essas normas forem adotadas ou aprovadas por outras autoridades dos Estados-Membros;
 
 c) Da formação contínua;
 

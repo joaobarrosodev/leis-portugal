@@ -6,7 +6,7 @@
 
 ### OBJECTO E DEFINIÇÕES
 
-[Artigo 1.º — Objecto](artigo-0001.md)
+[Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
@@ -24,7 +24,7 @@
 
 [Artigo 6.º — Qualificações académicas](artigo-0006.md)
 
-[Artigo 7.º — Exame da aptidão profissional](artigo-0007.md)
+[Artigo 7.º — Exame de aptidão profissional](artigo-0007.md)
 
 [Artigo 8.º — Prova de conhecimentos teóricos](artigo-0008.md)
 
@@ -39,6 +39,8 @@
 [Artigo 13.º — Formação contínua](artigo-0013.md)
 
 [Artigo 14.º — Aprovação dos revisores oficiais de contas de outros Estados-Membros](artigo-0014.md)
+
+[Artigo 14.º-A — Revisores oficiais de contas aprovados ou reconhecidos antes de 1 de janeiro de 2024 e pessoas em processo de aprovação para revisores oficiais de contas em 1 de janeiro de 2024](artigo-0014-a.md)
 
 ## CAPÍTULO III
 
@@ -78,9 +80,15 @@
 
 [Artigo 24.º-B — Organização do trabalho](artigo-0024-b.md)
 
-[Artigo 25.º — Honorários de auditoria](artigo-0025.md)
+[Artigo 25.º — Honorários de auditoria e de garantia de fiabilidade](artigo-0025.md)
 
 [Artigo 25.º-A — Âmbito da revisão legal de contas](artigo-0025-a.md)
+
+[Artigo 25.º-B — Deontologia profissional, independência, objetividade, confidencialidade e sigilo profissional no que respeita à garantia de fiabilidade do relato de sustentabilidade](artigo-0025-b.md)
+
+[Artigo 25.º-C — Serviços distintos da auditoria proibidos nos casos em que o revisor oficial de contas realize a garantia de fiabilidade do relato de sustentabilidade de uma entidade de interesse público](artigo-0025-c.md)
+
+[Artigo 25.º-D — Irregularidades](artigo-0025-d.md)
 
 ## CAPÍTULO V
 
@@ -88,9 +96,15 @@
 
 [Artigo 26.º — Normas de auditoria](artigo-0026.md)
 
+[Artigo 26.º-A — Normas de garantia de fiabilidade do relato de sustentabilidade](artigo-0026-a.md)
+
 [Artigo 27.º — Revisão legal de demonstrações financeiras consolidadas](artigo-0027.md)
 
+[Artigo 27.º-A — Garantia de fiabilidade do relato de sustentabilidade a nível consolidado](artigo-0027-a.md)
+
 [Artigo 28.º — Relatório de auditoria ou certificação legal das contas](artigo-0028.md)
+
+[Artigo 28.º-A — Relatório de garantia de fiabilidade relativo ao relato de sustentabilidade](artigo-0028-a.md)
 
 ## CAPÍTULO VI
 
@@ -127,6 +141,8 @@
 [Artigo 34.º — Reconhecimento mútuo de disposições regulamentares entre Estados-Membros](artigo-0034.md)
 
 [Artigo 36.º — Sigilo profissional e cooperação regulamentar entre Estados-Membros](artigo-0036.md)
+
+[Artigo 36.º-A — Acordos regulamentares entre Estados-Membros no que respeita à garantia de fiabilidade do relato de sustentabilidade](artigo-0036-a.md)
 
 ## CAPÍTULO IX
 
@@ -176,58 +192,28 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0001)) JO C 157 de 28.6.2005, p. 115.
+> ([^1^](http://publications.europa.eu/resource/cellar/4c560083-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 28 de Setembro de 2005 (ainda não publicado no Jornal Oficial) e Decisão do Conselho de 25 de Abril de 2006.
+> ([^2^](http://publications.europa.eu/resource/cellar/4c560083-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 207 de 18.8.2003, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0003)) JO L 222 de 14.8.1978, p. 11. Directiva com a última redacção que lhe foi dada pela Directiva 2003/51/CE do Parlamento Europeu e do Conselho (JO L 178 de 17.7.2003, p. 16).
+> ([^3^](http://publications.europa.eu/resource/cellar/4c560083-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0004)) JO L 193 de 18.7.1983, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2003/51/CE.
+> ([^4^](http://publications.europa.eu/resource/cellar/4c560083-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece os requisitos de acreditação e que revoga o Regulamento (CEE) n.º 339/93 (JO L 218 de 13.8.2008, p. 30).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0005)) JO L 372 de 31.12.1986, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2003/51/CE.
+> ([^5^](http://publications.europa.eu/resource/cellar/4c560083-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Diretiva 2005/36/CE do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa ao reconhecimento das qualificações profissionais (JO L 255 de 30.9.2005, p. 22).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0006)) JO L 374 de 31.12.1991, p. 7. Directiva alterada pela Directiva 2003/51/CE.
+> ([^6^](http://publications.europa.eu/resource/cellar/4c560083-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 13 de 19.1.2000, p. 12.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0007)) JO L 126 de 12.5.1984, p. 20.
+> ([^7^](http://publications.europa.eu/resource/cellar/4c560083-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Diretiva 2004/72/CE da Comissão, de 29 de abril de 2004, relativa às modalidades de aplicação da Diretiva 2003/6/CE do Parlamento Europeu e do Conselho no que diz respeito às práticas de mercado aceites, à definição da informação privilegiada em relação aos instrumentos derivados sobre mercadorias, à elaboração de listas de iniciados, à notificação das operações efetuadas por pessoas com responsabilidades diretivas e à notificação das operações suspeitas (JO L 162 de 30.4.2004, p. 70).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0008)) JO C 143 de 8.5.1998, p. 12.
+> ([^8^](http://publications.europa.eu/resource/cellar/4c560083-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_1#src.E0008)) Diretiva 2003/71/CE do Parlamento Europeu e do Conselho, de 4 de novembro de 2003, relativa ao prospeto a publicar em caso de oferta pública de valores mobiliários ou da sua admissão à negociação e que altera a Diretiva 2001/34/CE (JO L 345 de 31.12.2003, p. 64).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0009)) JO L 91 de 31.3.2001, p. 91.
+> ([^9^](http://publications.europa.eu/resource/cellar/4c560083-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_1#src.E0009)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0010)) JO L 191 de 19.7.2002, p. 22.
+> ([^10^](http://publications.europa.eu/resource/cellar/4c560083-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_1#src.E0010)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0011)) JO L 145 de 30.4.2004, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/4c560083-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_1#src.E0011)) Regulamento (CE) n.º 809/2004 da Comissão, de 29 de abril de 2004, que estabelece normas de aplicação da Diretiva 2003/71/CE do Parlamento Europeu e do Conselho no que diz respeito à informação contida nos prospetos, bem como os respetivos modelos, à inserção por remissão, à publicação dos referidos prospetos e divulgação de anúncios publicitários (JO L 149 de 30.4.2004, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0012)) JO L 184 de 17.7.1999, p. 23.
+> ([^12^](http://publications.europa.eu/resource/cellar/4c560083-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_1#src.E0012)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0013)) JO L 52 de 25.2.2005, p. 51.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0014)) Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) (JO L 375 de 31.12.1985, p. 3). Directiva com a última redacção que lhe foi dada pela Directiva 2005/1/CE do Parlamento Europeu e do Conselho (JO L 79 de 24.3.2005, p. 9).
-
-> ([^15^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0015)) JO L 281 de 23.11.1995, p. 31. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
-
-> ([^16^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0016)) Regulamento (UE) n.º 537/2014 do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativo aos requisitos específicos para a revisão legal das contas de entidades de interesse público (JO L 158 de 27.5.2014, p. 77).
-
-> ([^17^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0017)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
-
-> ([^18^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0018)) JO L 207 de 18.8.2003, p. 1.
-
-> ([^19^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0019)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
-
-> ([^20^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0020)) Diretiva 2005/36/CE do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa ao reconhecimento das qualificações profissionais (JO L 255 de 30.9.2005, p. 22).
-
-> ([^21^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0021)) JO L 13 de 19.1.2000, p. 12.
-
-> ([^22^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0022)) Diretiva 2004/72/CE da Comissão, de 29 de abril de 2004, relativa às modalidades de aplicação da Diretiva 2003/6/CE do Parlamento Europeu e do Conselho no que diz respeito às práticas de mercado aceites, à definição da informação privilegiada em relação aos instrumentos derivados sobre mercadorias, à elaboração de listas de iniciados, à notificação das operações efetuadas por pessoas com responsabilidades diretivas e à notificação das operações suspeitas (JO L 162 de 30.4.2004, p. 70).
-
-> ([^23^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0023)) Diretiva 2003/71/CE do Parlamento Europeu e do Conselho, de 4 de novembro de 2003, relativa ao prospeto a publicar em caso de oferta pública de valores mobiliários ou da sua admissão à negociação e que altera a Diretiva 2001/34/CE (JO L 345 de 31.12.2003, p. 64).
-
-> ([^24^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0024)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
-
-> ([^25^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0025)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
-
-> ([^26^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0026)) Regulamento (CE) n.º 809/2004 da Comissão, de 29 de abril de 2004, que estabelece normas de aplicação da Diretiva 2003/71/CE do Parlamento Europeu e do Conselho no que diz respeito à informação contida nos prospetos, bem como os respetivos modelos, à inserção por remissão, à publicação dos referidos prospetos e divulgação de anúncios publicitários (JO L 149 de 30.4.2004, p. 1).
-
-> ([^27^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0027)) Diretiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado e que altera a Diretiva 2001/34/CE (JO L 390 de 31.12.2004, p. 38).
-
-> ([^28^](http://publications.europa.eu/resource/cellar/de5c1eba-02b6-11e4-831f-01aa75ed71a1.0014.02/DOC_1#src.E0028)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^13^](http://publications.europa.eu/resource/cellar/4c560083-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_1#src.E0013)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).

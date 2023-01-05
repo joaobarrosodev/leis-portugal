@@ -1,8 +1,8 @@
 ###### Artigo 30.º — Sistemas de inspeção e de sanções
 
-1. Os Estados-Membros devem assegurar a existência de sistemas eficazes de inspeção e de sanções com o objetivo de detetar, corrigir e prevenir uma execução inadequada da revisão legal das contas.
+1. Os Estados-Membros devem assegurar a existência de sistemas eficazes de inspeção e de sanções com o objetivo de detetar, corrigir e prevenir uma execução inadequada da revisão legal das contas e da garantia de fiabilidade do relato de sustentabilidade.
 
-2. Sem prejuízo dos regimes de responsabilidade civil dos Estados-Membros, estes estabelecem sanções efetivas, proporcionadas e dissuasivas relativamente aos revisores oficiais de contas e às sociedades de revisores oficiais de contas, sempre que as revisões legais de contas não sejam realizadas em conformidade com as disposições adotadas em execução da presente diretiva e, se aplicável, do Regulamento (UE) n.º 537/2014.
+2. Sem prejuízo dos regimes de responsabilidade civil dos Estados-Membros, estes estabelecem sanções efetivas, proporcionadas e dissuasivas relativamente aos revisores oficiais de contas e às sociedades de revisores oficiais de contas, sempre que as revisões legais de contas ou os trabalhos de garantia de fiabilidade do relato de sustentabilidade não sejam realizados em conformidade com as disposições adotadas em execução da presente diretiva e, se aplicável, do Regulamento (UE) n.º 537/2014.
 
 Os Estados-Membros podem decidir não estabelecer regras em matéria de sanções administrativas às infrações que já estejam sujeitas ao direito penal nacional. Nesse caso, comunicam à Comissão as disposições do direito penal aplicáveis.
 

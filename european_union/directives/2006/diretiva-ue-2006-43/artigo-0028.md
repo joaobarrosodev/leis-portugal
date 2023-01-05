@@ -2,7 +2,9 @@
 
 1. Os revisores oficiais de contas ou as sociedades de revisores oficiais de contas apresentam os resultados da revisão legal de contas num relatório de auditoria ou certificação legal das contas. O relatório é elaborado de acordo com os requisitos das normas de auditoria adotadas pela União ou pelo Estado-Membro em causa, a que se refere o artigo 26.º.
 
-2. O relatório de auditoria ou certificação legal das contas é elaborado por escrito e:
+2.
+
+O relatório de auditoria ou certificação legal das contas é elaborado por escrito e:
 
 a) Identifica a entidade cujas demonstrações financeiras anuais ou consolidadas foram objeto de revisão legal de contas, especifica as demonstrações financeiras anuais ou consolidadas e a data e o período a que dizem respeito, e identifica a estrutura de relato financeiro utilizada na sua elaboração;
 
@@ -16,7 +18,7 @@ ii) se for caso disso, a questão de saber se as demonstrações financeiras anu
 
 d) Faz referência a quaisquer outras questões para as quais o revisor oficial de contas ou a sociedade de revisores oficiais de contas tenham chamado claramente a atenção sem emitir reservas na opinião de auditoria;
 
-e) Inclui um parecer e uma declaração, ambos baseados nos trabalhos realizados durante a revisão ou auditoria, tal como referido no artigo 34.º, n.º 1, segundo parágrafo, da Diretiva 2013/34/UE;
+e) Inclui um parecer e uma declaração, ambos baseados nos trabalhos realizados durante a revisão ou auditoria, tal como referido no artigo 34.º, n.º 1, segundo parágrafo, alíneas a) e b), da Diretiva 2013/34/UE;
 
 f) Contém uma declaração sobre qualquer incerteza material relacionada com acontecimentos ou condições que possam lançar dúvidas significativas sobre a capacidade da entidade para dar continuidade às suas atividades;
 
