@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Coordenadas das captações](anexo-i/anexo.md)
 
 [Anexo II — Zona de proteção imediata](anexo-ii/anexo.md)
@@ -22,4 +24,4 @@
 
 [Anexo IV — Zona de proteção alargada](anexo-iv/anexo.md)
 
-[Anexo V — Planta de localização das zonas de proteção](anexo-v/anexo.md)
+[Anexo V — Plantas com a representação das zonas de proteção](anexo-v/anexo.md)

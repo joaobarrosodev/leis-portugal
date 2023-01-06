@@ -6,6 +6,8 @@ a) Sernadas, Palheiros de Baixo, Ortigosa, Eirigo, Paredes, Carvalhal, Aveleira,
 
 b) Covas, Vila Nova de Oliveirinha, Vale de Gaios e Covelo, localizadas no concelho de Tábua;
 
-c) Tondela e Campo de Besteiros, localizadas no concelho de Tondela.
+c) Campo de Besteiros, localizada no concelho de Tondela.
 
 2 - As coordenadas das captações referidas no número anterior constam do anexo I à presente portaria, que dela faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 18/2023 - Diário da República n.º 4/2023, Série I de 2023-01-05](https://diariodarepublica.pt/dr/detalhe/portaria/18-2023-205758498), em vigor a partir de 2023-01-06
