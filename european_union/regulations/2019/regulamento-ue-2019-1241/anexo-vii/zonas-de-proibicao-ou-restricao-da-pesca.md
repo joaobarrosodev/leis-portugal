@@ -71,3 +71,133 @@ b) De 1 de maio a 31 de agosto:
 4.2. É proibida a pesca dirigida aos tubarões de profundidade indicados no anexo I do Regulamento (UE) 2016/2336 a uma profundidade indicada nas cartas inferior a 600 m. Quando capturados acidentalmente, os tubarões de profundidade cuja pesca é proibida por força do presente regulamento e de outros atos legislativos da União devem ser registados e ser imediatamente soltos, na medida do possível, incólumes. Os tubarões de profundidade sujeitos a limites de captura devem ser mantidos a bordo. Essas capturas devem ser desembarcadas e imputadas a quotas. Nos casos em que o Estado-Membro em causa não disponha de uma quota ou esta seja insuficiente, a Comissão pode recorrer ao artigo 105.º, n.º 5, do Regulamento (CE) n.º 1224/2009. Quando as capturas acidentais de tubarões de profundidade pelos navios de qualquer Estado-Membro excedam 10 toneladas, tais navios deixam de poder recorrer às derrogações estabelecidas no ponto 4.1.
 
 4.3. Condições aplicáveis à pesca com determinadas artes rebocadas autorizadas no Golfo da Biscaia.
+
+5.1. De 1 de fevereiro a 30 de setembro de cada ano, a pesca com palangres de fundo (LLS) e redes de arrasto pelo fundo (OTB) na zona ocidental do mar Cantábrico, face às Astúrias e à Galiza, é proibida nas zonas geográficas delimitadas pelas linhas de rumo que unem sequencialmente as seguintes coordenadas, medidas em conformidade com o sistema WGS84:
+
+— 43°47'00'' N, 005°15'00'' W
+
+— 43°47'00'' N, 005°12'00'' W
+
+— 43°43'00'' N, 005°12'00'' W
+
+— 43°43'00'' N, 005°15'00'' W
+
+— 43°55'00'' N, 006°46'00'' W
+
+— 43°55'00'' N, 006°37'00'' W
+
+— 43°53'00'' N, 006°46'00'' W
+
+— 43°53'00'' N, 006°37'00'' W
+
+— 44°00'49'' N, 007°01'12'' W
+
+— 44°00'49'' N, 006°57'26'' W
+
+— 43°58'32'' N, 006°57'26'' W
+
+— 43°58'32'' N, 007°01'12'' W
+
+— 44°02'48'' N, 007°13'49'' W
+
+— 44°00'15'' N, 007°10'03'' W
+
+— 44°00'15'' N, 007°10'03'' W
+
+— 44°00'15'' N, 007°13'49'' W
+
+— 44°10'00'' N, 008°18'00'' W
+
+— 44°10'00'' N, 008°14'00'' W
+
+— 44°07'00'' N, 008°14'00'' W
+
+— 44°07'00'' N, 008°18'00'' W
+
+— 43°34'00'' N, 004°44'00'' W
+
+— 43°34'00'' N, 004°39'00'' W
+
+— 43°32'00'' N, 004°39'00'' W
+
+— 43°32'00'' N, 004°44'00'' W
+
+— 44°07'00'' N, 007°50'00'' W
+
+— 44°07'00'' N, 007°45'00'' W
+
+— 44°05'00'' N, 007°45'00'' W
+
+— 44°05'00'' N, 007°50'00'' W
+
+5.2. De 1 de janeiro a 30 de junho de cada ano, a pesca do goraz na subzona CIEM 8 é proibida aos navios que arvoram pavilhão francês.
+
+5.3. No que diz respeito à pesca recreativa, a pesca de goraz é proibida nas zonas geográficas delimitadas pelas linhas de rumo que unem sequencialmente as seguintes coordenadas, medidas em conformidade com o sistema WGS84:
+
+— 43°46'23'' N, 007°52'04'' W
+
+— 43°48'30'' N, 007°52'04'' W
+
+— 43°49'26'' N, 007°41'17'' W
+
+— 43°45'44'' N, 007°33'21'' W
+
+— 43°43'49'' N, 007°33'21'' W
+
+— 43°33'26'' N, 007°02'58'' W
+
+— 43°35'27'' N, 007°02'58'' W
+
+— 43°35'29'' N, 007°01'20'' W
+
+— 43°33'33'' N, 007°01'20'' W
+
+— 43°33'51'' N, 006°44'02'' W
+
+— 43°35'52'' N, 006°44'02'' W
+
+— 43°35'52'' N, 006°42'32'' W
+
+— 43°33'52'' N, 006°42'32'' W
+
+— 43°33'10'' N, 006°28'55'' W
+
+— 43°34'53'' N, 006°30'17'' W
+
+— 43°36'14'' N, 006°28'13'' W
+
+— 43°34'18'' N, 006°28'13'' W
+
+— 43°26'18'' N, 004°04'51'' W
+
+— 43°28'22'' N, 004°04'51'' W
+
+— 43°28'55'' N, 004°01'17'' W
+
+— 43°26'56'' N, 004°01'17'' W
+
+— 43°27'49'' N, 003°25'58'' W
+
+— 43°28'59'' N, 003°23'36'' W
+
+— 43°26'16'' N, 003°22'27'' W
+
+— 43°25'09'' N, 003°24'41'' W
+
+— 43°21'18'' N, 003°07'47'' W
+
+— 43°23'18'' N, 003°07'47'' W
+
+— 43°28'13'' N, 002°56'42'' W
+
+— 43°26'08'' N, 002°56'42'' W
+
+— 43°25'36'' N, 002°43'23'' W
+
+— 43°27'35'' N, 002°43'23'' W
+
+— 43°26'57'' N, 002°38'45'' W
+
+— 43°24'57'' N, 002°38'45'' W
+
+5.4. As medidas enumeradas nos pontos 5.1 a 5.3 são aplicáveis até 31 de dezembro de 2023.

@@ -1,6 +1,6 @@
 #### Malhagem
 
-1.1. Sem prejuízo da obrigação de desembarcar, os navios utilizam uma malhagem de pelo menos 120 mm ([^14^](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0030)), ou de pelo menos 100 mm na subzona CIEM 7b-7k.
+1.1. Sem prejuízo da obrigação de desembarcar, os navios utilizam uma malhagem de pelo menos 120 mm ([^15^](http://publications.europa.eu/resource/cellar/f47afcd3-a74b-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0034)), ou de pelo menos 100 mm na subzona CIEM 7b-7k.
 
 1.2. Sem prejuízo da obrigação de desembarcar, e em derrogação do ponto 1.1, os navios podem utilizar malhagens mais pequenas, tal como enunciado no quadro seguidamente apresentado para as águas ocidentais norte, desde que:
 
@@ -10,9 +10,9 @@ ii) sejam utilizadas outras modificações de seletividade que tenham sido avali
 
 | Malhagem | Zonas geográficas | Condições |
 | --- | --- | --- |
-| No mínimo, 80 mm [(^1^)](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0031) | Subzona CIEM 7 | Pesca dirigida à pescada, ao areeiro e ao tamboril ou dirigida ao badejo, à sarda/cavala e a espécies não sujeitas a limites de capturas e que não se encontram classificadas noutra categoria no quadro, utilizando redes de arrasto pelo fundo. A arte deve estar equipada com um pano de malha quadrada de, no mínimo, 120 mm [(^4^)](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0034) [(^7^)](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0037). Pesca com redes de arrasto com portas dirigida ao linguado ou a espécies não cobertas por limites de captura. A arte deve estar equipada com um pano de malha quadrada de, no mínimo, 80 mm [(^4^)](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0034). |
-| No mínimo, 80 mm | Toda a zona | Pesca dirigida ao lagostim (*Nephrops Norvegicus*) [(^3^)](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0033). A arte deve estar equipada com um pano de malha quadrada de pelo menos 120 mm ou uma grelha separadora com uma distância máxima entre barras de 35 mm ou outro dispositivo de seletividade equivalente. |
-| No mínimo, 80 mm | Divisões CIEM 7a, 7b, 7d, 7e, 7f, 7g, 7h e 7j | Pesca dirigida ao linguado com redes de arrasto de vara. A arte deve estar equipada com um pano com uma malhagem mínima de pelo menos 180 mm [(^6^)](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0036) montada na metade superior da parte anterior da rede. |
+| No mínimo, 80 mm [(^1^)](http://publications.europa.eu/resource/cellar/f47afcd3-a74b-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0035) | Subzona CIEM 7 | Pesca dirigida à pescada, ao areeiro e ao tamboril ou dirigida ao badejo, à sarda/cavala e a espécies não sujeitas a limites de capturas e que não se encontram classificadas noutra categoria no quadro, utilizando redes de arrasto pelo fundo. A arte deve estar equipada com um pano de malha quadrada de, no mínimo, 120 mm [(^4^)](http://publications.europa.eu/resource/cellar/f47afcd3-a74b-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0038) [(^7^)](http://publications.europa.eu/resource/cellar/f47afcd3-a74b-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0041). Pesca com redes de arrasto com portas dirigida ao linguado ou a espécies não cobertas por limites de captura. A arte deve estar equipada com um pano de malha quadrada de, no mínimo, 80 mm [(^4^)](http://publications.europa.eu/resource/cellar/f47afcd3-a74b-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0038). |
+| No mínimo, 80 mm | Toda a zona | Pesca dirigida ao lagostim (*Nephrops Norvegicus*) [(^3^)](http://publications.europa.eu/resource/cellar/f47afcd3-a74b-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0037). A arte deve estar equipada com um pano de malha quadrada de pelo menos 120 mm ou uma grelha separadora com uma distância máxima entre barras de 35 mm ou outro dispositivo de seletividade equivalente. |
+| No mínimo, 80 mm | Divisões CIEM 7a, 7b, 7d, 7e, 7f, 7g, 7h e 7j | Pesca dirigida ao linguado com redes de arrasto de vara. A arte deve estar equipada com um pano com uma malhagem mínima de pelo menos 180 mm [(^6^)](http://publications.europa.eu/resource/cellar/f47afcd3-a74b-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0040) montada na metade superior da parte anterior da rede. |
 | No mínimo, 80 mm | Divisões CIEM 7d, 7e | Pesca dirigida ao badejo, à sarda/cavala e a espécies não sujeitas a limites de capturas e que não se encontram classificadas noutra categoria no quadro, utilizando redes de arrasto pelo fundo. |
 | No mínimo, 40 mm | Toda a zona | Pesca dirigida às lulas e potas (*Lolignidae*, *Ommastrephidae*) |
 | No mínimo, 16 mm | Toda a zona | Pesca dirigida a pequenos pelágicos que não estão abrangidos por outras partes do quadro. Pesca dirigida ao camarão-negro e ao camarão-boreal. A arte deve estar equipada com uma rede de arrasto seletiva ou uma grelha separadora, em conformidade com as regras estabelecidas a nível nacional. |
@@ -53,9 +53,9 @@ ii) um pano Seltra;
 
 iii) uma grelha separadora com uma distância entre barras de 35 mm ou um dispositivo de seletividade Netgrid semelhante;
 
-iv) um saco com malhagem de 100 mm, com um pano de malha quadrada de 100 mm;
+iv) um saco com uma malhagem de 100 mm, com um pano de malha quadrada de 100 mm;
 
-v) até 31 de julho de 2022, um saco duplo devendo o saco superior ser construído com malhagem T90 de, pelo menos, 90 mm e estar dotado de um pano de rede seletivo com malhagem máxima de 300 mm.
+v) um saco duplo, devendo o saco superior ser construído com malhagem T90 de, pelo menos, 100 mm e estar dotado de um pano de rede seletivo com malhagem máxima de 300 mm.
 
 b) Os navios que operam com redes de arrasto pelo fundo ou redes envolventes-arrastantes cujas capturas são constituídas em mais de 55 % por badejo ou por uma combinação de tamboril, pescada ou areeiros devem utilizar uma das seguintes artes:
 
@@ -71,7 +71,7 @@ a) Os navios devem utilizar um pano de malha quadrada (posição mantida) de, pe
 
 b) Os navios cujas capturas são constituídas em mais de 30 % por lagostim devem utilizar um pano de malha quadrada (posição mantida) de, pelo menos, 160 mm para os navios que utilizam um saco de malhagem de 100–119 mm.
 
-1.4.2. Aos navios de pesca que operam com redes de arrasto pelo fundo ou redes envolventes-arrastantes na divisão CIEM 7a (mar da Irlanda) aplica-se o seguinte:
+1.4.2. O ponto 1,4.2. Aos navios de pesca que operam com redes de arrasto pelo fundo ou redes envolventes-arrastantes na divisão CIEM 7a (mar da Irlanda) aplica-se o seguinte:
 
 a) Os navios que operam com redes de arrasto pelo fundo ou redes envolventes-arrastantes com um saco de malhagem igual ou superior a 70 mm e inferior a 100 mm e cujas capturas são constituídas em mais de 30 % por lagostim devem utilizar uma das seguintes artes:
 
@@ -85,26 +85,20 @@ iv) um dispositivo de seletividade Netgrid CEFAS;
 
 v) uma rede de arrasto com língua;
 
-b) Os navios de comprimento de fora a fora igual ou superior a 12 metros que operam com redes de arrasto pelo fundo ou redes envolventes-arrastantes cujas capturas são constituídas em mais de 10 % por uma combinação de arinca, bacalhau e raias devem utilizar um saco de malhagem de 120 mm;
-
-c) Os navios de comprimento de fora a fora igual ou superior a 12 metros que operam com redes de arrasto pelo fundo ou redes envolventes-arrastantes cujas capturas são constituídas por menos de 10 % de uma combinação de arinca, bacalhau e raias devem utilizar um saco de malhagem de 100 mm, com um pano de malha quadrada de 100 mm. Esta disposição não se aplica aos navios cujas capturas são constituídas em mais de 30 % por lagostim ou em mais de 85 % por leques;
-
-d) Os navios que operam com redes de arrasto pelo fundo ou redes envolventes-arrastantes podem utilizar um saco T90 de malhagem de 100 mm.
-
-Em derrogação do ponto 1.4.2, alíneas a) a d), é permitida a utilização de artes de pesca alternativas desde que resultem numa seletividade pelo menos idêntica ou superior para o bacalhau, a arinca e o badejo. Tais artes devem ser avaliadas pelo CCTEP e aprovadas pela Comissão e devem satisfazer os critérios estabelecidos no artigo 15.º, n.º 4.
+b) Os navios de comprimento de fora a fora igual ou superior a 12 metros que operam com redes de arrasto pelo fundo ou redes envolventes-arrastantes cujas capturas são constituídas em mais de 10 % por uma combinação de arinca, bacalhau e raias devem utilizar um saco de malhagem de 120 mm.
 
 1.5. As percentagens de capturas referidas nos pontos 1.3 e 1.4 são calculadas como a proporção em peso vivo de todos os recursos biológicos marinhos desembarcados após cada viagem de pesca, em conformidade com o artigo 15.º do Regulamento (UE) n.º 1380/2013 e o artigo 27.º, n.º 2, do presente regulamento.
 
-1.6. As medidas previstas nos pontos 1.3 a 1.5 são aplicáveis até 31 de dezembro de 2022.
+1.6. As medidas previstas nos pontos 1.3 a 1.5 são aplicáveis até 31 de dezembro de 2023.
 
-2.1. Sem prejuízo da obrigação de desembarcar, os navios utilizam uma malhagem mínima de 120 mm ([^15^](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0038)).
+2.1. Sem prejuízo da obrigação de desembarcar, os navios utilizam uma malhagem mínima de 120 mm ([^16^](http://publications.europa.eu/resource/cellar/f47afcd3-a74b-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0042)).
 
 2.2. Sem prejuízo da obrigação de desembarcar, e em derrogação do ponto 2.1, os navios podem utilizar malhagens mais pequenas, tal como enunciado no quadro seguidamente apresentado para o mar do Norte, o Skagerrak e o Kattegat, desde que sejam cumpridas as condições associadas previstas nesse quadro e que as capturas acessórias de bacalhau, arinca e escamudo não excedam 20 % das capturas totais em peso vivo de todos os recursos biológicos marinhos desembarcados após cada saída de pesca.
 
 | Malhagem | Zonas geográficas | Condições |
 | --- | --- | --- |
-| No mínimo, 100 mm [(^1^)](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0039) | Toda a zona | Pesca dirigida aos peixes-chatos ou a espécies não sujeitas a limites de captura e que não estão abrangidas por outras partes do quadro. Pesca dirigida ao badejo, à solha-escura-do-mar-do-Norte e ao robalo-legítimo |
+| No mínimo, 100 mm [(^1^)](http://publications.europa.eu/resource/cellar/f47afcd3-a74b-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0043) | Toda a zona | Pesca dirigida aos peixes-chatos ou a espécies não sujeitas a limites de captura e que não estão abrangidas por outras partes do quadro. Pesca dirigida ao badejo, à solha-escura-do-mar-do-Norte e ao robalo-legítimo |
 | No mínimo, 50 mm | Toda a zona | Pesca dirigida a pequenos pelágicos que não estão abrangidos por outras partes do quadro. Pesca dirigida ao salmonete |
 | (^1^) Na divisão 7d, é aplicável pelo menos 90 mm. |  |  |
 
-3. Esta parte é sem prejuízo da aplicação do Regulamento Delegado (UE) 2018/2034 ([^16^](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0040)) da Comissão, para as pescarias abrangidas por esse regulamento delegado.
+3. Esta parte é sem prejuízo da aplicação do Regulamento Delegado (UE) 2018/2034 ([^17^](http://publications.europa.eu/resource/cellar/f47afcd3-a74b-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0044)) da Comissão, para as pescarias abrangidas por esse regulamento delegado.
