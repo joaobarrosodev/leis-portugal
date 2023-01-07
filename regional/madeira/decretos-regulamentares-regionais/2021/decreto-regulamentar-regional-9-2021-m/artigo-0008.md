@@ -8,7 +8,7 @@ b) Solidariedade e segurança social;
 
 c) Emprego;
 
-d) Políticas públicas integradas e longevidade;
+d) [Revogado];
 
 e) Trabalho;
 
@@ -39,6 +39,8 @@ b) Instituto de Segurança Social da Madeira, IP-RAM.
 3 - (Revogado.)
 
 4 - A manutenção, gestão dos recursos humanos e encargos respeitantes ao funcionamento do Parque Desportivo dos Trabalhadores Dr. Sidónio Fernandes, compete à Secretaria Regional de Inclusão Social e Cidadania.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 1/2023/M - Diário da República n.º 5/2023, Série I de 2023-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2023-205822996), em vigor a partir de 2023-01-07
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 16/2021/M - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2021-176147944), em vigor a partir de 2021-12-21
 
