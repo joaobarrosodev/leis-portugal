@@ -10,8 +10,10 @@
 
 5 - Os veículos a motor e os reboques que devam ser apresentados a despacho nas alfândegas pelas entidades que se dediquem à sua admissão, importação, montagem ou fabrico podem delas sair com dispensa de matrícula, nas condições fixadas em diploma próprio.
 
-6 - O processo de atribuição de matrícula, a composição do respetivo número, bem como as características da respetiva chapa e, quando haja adesão voluntária do proprietário do veículo nesse sentido, do dispositivo eletrónico de matrícula, são fixados nos termos previstos em regulamentos.
+6 - O processo de atribuição de matrícula, a composição do respetivo número, bem como as características da respetiva chapa são fixados nos termos previstos em regulamentos.
 
 7 - A entidade competente deve organizar, nos termos fixados em regulamento, um registo nacional de matrículas.
 
 8 - Quem puser em circulação veículo não matriculado nos termos dos números anteriores é sancionado com coima de (euro) 600 a (euro) 3000, salvo quando se tratar de ciclomotor ou veículo agrícola, casos em que a coima é de (euro) 300 a (euro) 1500.
+
+> Alterado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 84-C/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-c-2022-204552603), em vigor a partir de 2023-01-08

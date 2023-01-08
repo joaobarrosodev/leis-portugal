@@ -42,11 +42,13 @@ d) Quando o veículo deixe de ser utilizado na via pública, mediante apresenta�
 
 10 - Não podem ser repostas ou atribuídas novas matrículas a veículos quando o cancelamento da matrícula anterior tenha tido por fundamento a destruição do mesmo.
 
-11 - Quando tiver lugar o cancelamento da matrícula de um veículo que tenha instalado dispositivo eletrónico de matrícula, o proprietário, ou quem o represente para o efeito, deve proceder à entrega daquele dispositivo nos serviços competentes, onde o processo de cancelamento da matrícula tiver lugar.
+11 - (Revogado.)
 
 12 - O titular do registo de propriedade pode ainda requerer o cancelamento da matrícula, quando tenha transferido a propriedade do veículo a terceiro há mais de um ano e este não tenha procedido à respetiva atualização do registo de propriedade, mediante apresentação de pedido de apreensão de veículo, apresentado há mais de seis meses.
 
 13 - Quem infringir o prazo previsto no n.º 4 é sancionado com coima de (euro) 60 a (euro) 300.
+
+> Alterado pelo/a Artigo 55.º do/a [Decreto-Lei n.º 84-C/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-c-2022-204552603), em vigor a partir de 2023-01-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08
 
