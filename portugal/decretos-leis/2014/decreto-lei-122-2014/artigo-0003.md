@@ -4,7 +4,7 @@ Para efeitos do presente decreto-lei, considera-se:
 
 a) «Ampliação», o processo que visa ampliar a capacidade de utilização de uma obra existente, com exceção da capacidade estrutural;
 
-b) «Auditor de segurança rodoviária», a pessoa singular detentora de título profissional válido emitido nos termos da Lei n.º 49/2014, de 11 de agosto, a quem compete avaliar os estudos e projetos na ótica da segurança rodoviária;
+b) «Auditor de segurança rodoviária», a pessoa singular detentora de título profissional válido emitido nos termos da Lei n.º 49/2014, de 11 de agosto, e da Portaria n.º 300/2021, de 14 de dezembro, a quem compete avaliar os estudos e projetos na ótica da segurança rodoviária;
 
 c) «Auditor coordenador», o auditor que escolhe a equipa auditora, promove o seu funcionamento e é o elemento de ligação entre esta e terceiros, nomeadamente com o dono da obra, o Projetista e os consultores;
 
@@ -28,6 +28,8 @@ l) «Projeto de engenharia de segurança e tráfego rodoviários», o documento 
 
 m) «Reabilitação», o processo que visa repor ou melhorar as condições de funcionamento de uma obra existente, sem aumento da capacidade de utilização original;
 
-n) «Rede rodoviária transeuropeia», a rede rodoviária identificada na secção 2 do anexo I da Decisão n.º 1692/96/CE, do Parlamento Europeu e do Conselho, de 23 de julho de 1996, sobre as orientações europeias para o desenvolvimento da rede transeuropeia de transportes, com as alterações introduzidas pela Decisão n.º 884/2004/CE, do Parlamento Europeu e do Conselho, de 29 de abril de 2004, tal como se encontra especificado no anexo ao Decreto-Lei n.º 138/2010, de 28 de dezembro;
+n) «Rede rodoviária transeuropeia», a rede rodoviária identificada no Regulamento (UE) n.º 1315/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, na sua redação atual, relativo às orientações da União para o desenvolvimento da rede transeuropeia de transportes e que revoga a Decisão n.º 661/2010/UE;
 
 o) «Estrada», via de comunicação terrestre afeta ao trânsito público.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 84-B/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-b-2022-204552602), em vigor a partir de 2023-01-08

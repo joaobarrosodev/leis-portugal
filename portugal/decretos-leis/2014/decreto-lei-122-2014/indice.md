@@ -74,4 +74,6 @@
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — [a que se refere a alínea d) do n.º 2 do artigo 18.º]](anexo/anexo.md)

@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Obrigatoriedade e incidência das auditorias de segurança rodoviária
 
-1 - A realização de ASR é obrigatória para os projetos de intervenções rodoviárias nas vias que integram a rede rodoviária transeuropeia independentemente do montante do investimento, nomeadamente nos seguintes casos:
+1 - A realização de ASR é obrigatória para os projetos de intervenções rodoviárias nas vias abrangidas pelo presente decreto-lei, referidas no artigo 2.º, nomeadamente nos seguintes casos:
 
 a) Projetos de novos traçados;
 
@@ -18,6 +18,8 @@ b) Equipamentos de carácter nacional ou regional, nomeadamente aeroportos, port
 
 3 - Nos casos referidos no número anterior as ASR devem, também, incidir sobre o impacte dos referidos projetos na segurança das infraestruturas referidas no n.º 1.
 
-4 - A entidade certificadora pode determinar a realização de ASR com caráter excecional, aos projetos de intervenções rodoviárias referidos no presente artigo, relativos a vias integradas no Plano Rodoviário Nacional que não integrem a rede rodoviária transeuropeia.
+4 - (Revogado.)
 
-5 - Nos casos previstos no número anterior, a entidade certificadora deve comunicar, por escrito, os termos da sua decisão à respetiva entidade gestora da infraestrutura rodoviária, nomeadamente os fundamentos técnicos que justificam essa decisão e os termos em que a ASR se deve realizar.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 84-B/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-b-2022-204552602), em vigor a partir de 2023-01-08
