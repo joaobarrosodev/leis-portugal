@@ -12,7 +12,7 @@ d) Uma percentagem de 30% da receita do IMT, I.P., proveniente da comparticipaç
 
 e) Uma percentagem de 30% da receita do IMT, I.P., proveniente da comparticipação das entidades privadas autorizadas a realizar exames de condução, nos termos do artigo 5.º do Decreto-Lei n.º 138/2012, de 5 de julho, alterado pelo Decreto-Lei n.º 37/2014, de 14 de março;
 
-f) Uma percentagem de 30% da receita do IMT, I.P., proveniente da tarifa de transação eletrónica, a ser suportada pelas concessionárias, pelas subconcessionárias ou por outras entidades que, para pagamento dos seus serviços por parte dos utentes ou clientes, aceitem o dispositivo eletrónico como meio de cobrança, por cada transação eletrónica agregada ou não, consoante o caso, desde que não associada a uma isenção do pagamento de taxas de portagem, nos termos do artigo 18.º-A da Portaria 314-B/2010, de 14 de junho, alterada pelas Portarias n.os 1033-C/2010, de 6 de outubro, 1296-A/2010, de 20 de dezembro, 135-A/2011, de 4 de abril, e 343/2012, de 26 de outubro;
+f) (Revogada);
 
 g) Um montante correspondente a 40% do produto das sanções contratuais pecuniárias previstas nos contratos de concessão e de subconcessão, sendo 60% destinados ao Estado.
 
@@ -41,3 +41,5 @@ f) Quaisquer outras receitas que lhe sejam atribuídas por lei ou contrato.
 7 - A cobrança coerciva de créditos prevista no número anterior pode ser promovida pela Autoridade Tributária e Aduaneira, nos termos a definir por protocolo a celebrar, para o efeito, entre este serviço e a AMT.
 
 8 - Para efeitos do disposto no n.º 6, o conselho de administração emite certidão com valor de título executivo, em conformidade com o disposto nos artigos 162.º e 163.º do Código de Procedimento e de Processo Tributário.
+
+> Alterado pelo/a Artigo 55.º do/a [Decreto-Lei n.º 84-C/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-c-2022-204552603), em vigor a partir de 2023-01-08
