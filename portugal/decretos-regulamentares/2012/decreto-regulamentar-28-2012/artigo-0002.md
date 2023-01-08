@@ -18,4 +18,8 @@ f) Uniformizar e coordenar a ação fiscalizadora das demais entidades interveni
 
 g) Contribuir financeiramente, em colaboração com a Direção-Geral de Infraestruturas e Equipamentos do Ministério da Administração Interna, para a aquisição de equipamentos e aplicações a utilizar pelas entidades do MAI intervenientes em matéria rodoviária, segundo orientação superior.
 
+h) Promover e apoiar iniciativas que visem melhorar o socorro a vítimas de acidentes de trânsito, nomeadamente através do apoio financeiro, segundo orientação superior, à aquisição de veículos de socorro e de desencarceramento, a operar por entidades públicas ou privadas.
+
 3 - O regulamento dos apoios financeiros a atribuir a entidades públicas e privadas sem fins lucrativos, no âmbito do previsto na alínea c) do número anterior, é aprovado por portaria dos membros do Governo responsáveis pelas áreas das finanças e da administração interna.
+
+> Alterado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 84-C/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-c-2022-204552603), em vigor a partir de 2023-01-08
