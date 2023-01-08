@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2010-06-14 | Portaria n.º 314-A/2010 |
 | 2010-10-07 | Portaria n.º 1033-B/2010 |
+| 2023-01-08 | Decreto-Lei n.º 84-C/2022 |
