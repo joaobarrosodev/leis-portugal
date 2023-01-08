@@ -20,6 +20,8 @@ d) As condições de acreditação e de certificação de entidades e de tecnolo
 
 6 - A presente portaria determina, ainda, o valor das tarifas a cobrar pela SIEV - Sistema de Identificação Electrónica de Veículos, S. A. (SIEV, S. A.), nos termos do n.º 3 do artigo 8.º do Decreto-Lei n.º 111/2009, de 18 de Maio.
 
+> Revogado pelo/a Artigo 55.º do/a [Decreto-Lei n.º 84-C/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-c-2022-204552603), em vigor a partir de 2023-01-08
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 343/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/portaria/343-2012-192439), em vigor a partir de 2012-10-27
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1033-C/2010 - Diário da República n.º 194/2010, 1º Suplemento, Série I de 2010-10-06](https://diariodarepublica.pt/dr/detalhe/portaria/1033-c-2010-405304), em vigor a partir de 2010-10-07

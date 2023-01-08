@@ -32,6 +32,8 @@ h) (Revogada.)
 
 4 - As tarifas previstas no anexo iii foram calculadas em função dos custos previsíveis da SIEV, S. A., devendo ser revistas caso se verifique um desequilíbrio entre a estrutura de despesas e de receitas.
 
+> Revogado pelo/a Artigo 55.º do/a [Decreto-Lei n.º 84-C/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-c-2022-204552603), em vigor a partir de 2023-01-08
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1296-A/2010 - Diário da República n.º 244/2010, 1º Suplemento, Série I de 2010-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/1296-a-2010-555262), em vigor a partir de 2010-12-21
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1033-C/2010 - Diário da República n.º 194/2010, 1º Suplemento, Série I de 2010-10-06](https://diariodarepublica.pt/dr/detalhe/portaria/1033-c-2010-405304), em vigor a partir de 2010-10-07

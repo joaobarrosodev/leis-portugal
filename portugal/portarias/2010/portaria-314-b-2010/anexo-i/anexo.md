@@ -75,3 +75,5 @@ Alterações de temperatura - IEC 68-2-14 teste Nb e IEC 68-2-33;
 Choque - IEC 68-2-27 teste Ea, impulso semi-sinusoidal 30 g/11 ms;
 
 Choque permanente - IEC 68-2-29 test Eb, impulso semi-sinusoidal 10 g/16 ms, 1000 choques/direcção, duas direcções.
+
+> Revogado pelo/a Artigo 55.º do/a [Decreto-Lei n.º 84-C/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-c-2022-204552603), em vigor a partir de 2023-01-08

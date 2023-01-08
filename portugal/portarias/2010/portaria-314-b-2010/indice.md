@@ -4,15 +4,21 @@
 
 ### Capítulo I — Objecto
 
+> Revogado pelo/a Artigo 55.º do/a [Decreto-Lei n.º 84-C/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-c-2022-204552603), em vigor a partir de 2023-01-08
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 ### Capítulo II — Sistema de identificação electrónica de veículos
+
+> Revogado pelo/a Artigo 55.º do/a [Decreto-Lei n.º 84-C/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-c-2022-204552603), em vigor a partir de 2023-01-08
 
 [Artigo 2.º — Registo de entidades, reconhecimento de utilizadores e aprovação de modelos e de soluções tecnológicas](artigo-0002.md)
 
 [Artigo 3.º — Regulamentação administrativa, técnica e de segurança](artigo-0003.md)
 
 ### Capítulo III — Normas e especificações dos DE e do DDIE
+
+> Revogado pelo/a Artigo 55.º do/a [Decreto-Lei n.º 84-C/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-c-2022-204552603), em vigor a partir de 2023-01-08
 
 > Alterado pelo/a Artigo 6.º do/a [Portaria n.º 1033-C/2010 - Diário da República n.º 194/2010, 1º Suplemento, Série I de 2010-10-06](https://diariodarepublica.pt/dr/detalhe/portaria/1033-c-2010-405304), em vigor a partir de 2010-10-07
 
@@ -23,6 +29,8 @@
 [Artigo 6.º — Normas de instalação dos DE](artigo-0006.md)
 
 ### Capítulo IV — Normas relativas à produção, à distribuição, à fiscalização e à manutenção
+
+> Revogado pelo/a Artigo 55.º do/a [Decreto-Lei n.º 84-C/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-c-2022-204552603), em vigor a partir de 2023-01-08
 
 [Artigo 7.º — Requisitos essenciais, compatibilidade electromagnética, avaliação de conformidade e marcação](artigo-0007.md)
 
@@ -50,6 +58,8 @@
 
 ### Capítulo V — Cobrança electrónica de portagens
 
+> Revogado pelo/a Artigo 55.º do/a [Decreto-Lei n.º 84-C/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-c-2022-204552603), em vigor a partir de 2023-01-08
+
 [Artigo 14.º — Entidade de cobrança de portagens](artigo-0014.md)
 
 [Artigo 15.º — Transmissão da propriedade do veículo](artigo-0015.md)
@@ -66,11 +76,15 @@
 
 ### Capítulo VI — Requisitos de segurança
 
+> Revogado pelo/a Artigo 55.º do/a [Decreto-Lei n.º 84-C/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-c-2022-204552603), em vigor a partir de 2023-01-08
+
 [Artigo 19.º — Requisitos de segurança](artigo-0019.md)
 
 [Artigo 20.º — Circuito de recolha do DEM](artigo-0020.md)
 
 ### Capítulo VII — Custos administrativos e tarifas
+
+> Revogado pelo/a Artigo 55.º do/a [Decreto-Lei n.º 84-C/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-c-2022-204552603), em vigor a partir de 2023-01-08
 
 [Artigo 21.º — Custos administrativos](artigo-0021.md)
 
@@ -79,6 +93,8 @@
 [Artigo 23.º — Aplicação às Regiões Autónomas](artigo-0023.md)
 
 ### Capítulo VIII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 55.º do/a [Decreto-Lei n.º 84-C/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-c-2022-204552603), em vigor a partir de 2023-01-08
 
 [Artigo 24.º — Cobrança de portagens com base na matrícula](artigo-0024.md)
 
