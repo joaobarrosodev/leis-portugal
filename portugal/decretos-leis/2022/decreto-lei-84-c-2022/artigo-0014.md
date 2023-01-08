@@ -8,7 +8,7 @@
 
 4 - As portageiras colaboram de forma não discriminatória com os fornecedores do SEEP, fabricantes ou organismos notificados de qualquer Estado-Membro da União Europeia, tendo em vista avaliar a aptidão para utilização dos componentes de interoperabilidade nos seus setores do SEEP, devendo atuar de modo similar ao nível do SENP, tendo em vista a interoperabilidade ao nível nacional.
 
-5 - As portageiras de um setor SEEP ou do SENP estão cumprem o disposto no Regulamento Delegado (UE) 2020/203 da Comissão, e no Regulamento de Execução (UE) 2020/204 da Comissão, ambos de 28 de novembro de 2019.
+5 - As portageiras de um setor SEEP ou do SENP cumprem o disposto no Regulamento Delegado (UE) 2020/203 da Comissão e no Regulamento de Execução (UE) 2020/204 da Comissão, ambos de 28 de novembro de 2019.
 
 6 - As portageiras definem formas de remuneração transparentes, não discriminatórias e idênticas, para todos os fornecedores do SEEP ou do SENP acreditados para determinado setor do SEEP ou do SENP.
 
@@ -27,3 +27,5 @@
 a) Pelo custo dos requisitos e deveres específicos que são aplicáveis ao fornecedor principal do serviço e não aos fornecedores do SEEP; e
 
 b) Pela necessidade de deduzir, da remuneração dos fornecedores do SEEP, os encargos fixos impostos pela portageira com base nos custos que esta suporta com o fornecimento, o funcionamento e a manutenção de um sistema conforme com o SEEP no seu setor portajado, incluindo os custos de acreditação, se esses custos não estiverem incluídos na portagem.
+
+> Retificado pelo/a [Declaração de Retificação n.º 1-B/2023 - Diário da República n.º 5/2023, 1º Suplemento, Série I de 2023-01-06](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1-b-2023-205870274), em vigor a partir de 2023-01-08

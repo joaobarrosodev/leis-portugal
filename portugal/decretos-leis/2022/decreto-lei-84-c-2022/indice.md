@@ -144,6 +144,8 @@
 
 [Artigo 56.º — Entrada em vigor](artigo-0056.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Dados necessários para fazer a pesquisa automatizada referida no n.º 3 do artigo 38.º](anexo-i/anexo.md)
 
 [Parte I — Dados relativos aos veículos](anexo-i/parte-i.md)
