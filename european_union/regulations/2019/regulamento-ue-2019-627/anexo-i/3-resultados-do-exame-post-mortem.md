@@ -18,7 +18,7 @@ Carcaça parcialmente ou totalmente rejeitada (indicar a razão)
 
 Data de abate
 
-3.3. Resultados laboratoriais ([^15^](http://publications.europa.eu/resource/cellar/feb9efb5-2b4c-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#E0015))
+3.3. Resultados laboratoriais ([^15^](http://publications.europa.eu/resource/cellar/0641d0fe-9675-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0015))
 
 3.4. Outros resultados
 

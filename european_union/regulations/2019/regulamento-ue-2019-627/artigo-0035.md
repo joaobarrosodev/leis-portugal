@@ -4,7 +4,7 @@
 
 As autoridades competentes devem verificar se os operadores das empresas do setor alimentar aplicam corretamente o anexo I, capítulo 2, pontos 2.1.3, 2.1.4 e 2.1.5, do Regulamento (CE) n.º 2073/2005, mediante uma ou várias das seguintes medidas:
 
-a) Colheita oficial de amostras, utilizando o mesmo método e a mesma área de amostragem que os utilizados pelos operadores das empresas do setor alimentar. Devem ser tomadas, pelo menos, 49 amostras aleatórias ([^11^](http://publications.europa.eu/resource/cellar/feb9efb5-2b4c-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#E0011)) em cada matadouro todos os anos. O número de amostras pode ser reduzido em matadouros pequenos, com base numa avaliação dos riscos;
+a) Colheita oficial de amostras, utilizando o mesmo método e a mesma área de amostragem que os utilizados pelos operadores das empresas do setor alimentar. Devem ser tomadas, pelo menos, 49 amostras aleatórias ([^11^](http://publications.europa.eu/resource/cellar/0641d0fe-9675-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0011)) em cada matadouro todos os anos. O número de amostras pode ser reduzido em matadouros pequenos, com base numa avaliação dos riscos;
 
 b) Recolha de todas as informações sobre o número total de amostras e o número de amostras positivas a salmonelas colhidas pelos operadores das empresas do setor alimentar em conformidade com o artigo 5.º do Regulamento (CE) n.º 2073/2005, no contexto do anexo I, capítulo 2, pontos 2.1.3, 2.1.4 e 2.1.5, desse regulamento;
 

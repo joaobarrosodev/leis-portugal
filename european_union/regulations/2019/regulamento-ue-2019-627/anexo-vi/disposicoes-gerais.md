@@ -1,8 +1,10 @@
 #### DISPOSIÇÕES GERAIS
 
-Devem ser efetuados controlos organoléticos aleatórios em todas as fases da produção, transformação e distribuição. Um dos objetivos desses controlos é verificar o cumprimento dos critérios de frescura estabelecidos em conformidade com o presente regulamento. Tal inclui, em especial, verificar, em todas as fases da produção, transformação e distribuição, se os produtos da pesca satisfazem pelo menos os critérios básicos de frescura estabelecidos em conformidade com o Regulamento (CE) n.º 2406/96 do Conselho ([^19^](http://publications.europa.eu/resource/cellar/feb9efb5-2b4c-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#E0019)).
+Devem ser efetuados controlos organoléticos aleatórios em todas as fases da produção, transformação e distribuição. Um dos objetivos desses controlos é verificar o cumprimento dos critérios de frescura estabelecidos em conformidade com o presente regulamento. Tal inclui, em especial, verificar, em todas as fases da produção, transformação e distribuição, se os produtos da pesca satisfazem pelo menos os critérios básicos de frescura estabelecidos em conformidade com o Regulamento (CE) n.º 2406/96 do Conselho ([^19^](http://publications.europa.eu/resource/cellar/0641d0fe-9675-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0019)).
 
 Se o exame organolético levantar qualquer dúvida quanto à frescura dos produtos da pesca, podem ser colhidas amostras que serão submetidas a testes laboratoriais para determinação dos teores de azoto básico volátil total (ABVT) e de azoto trimetilamínico (ATMA), em conformidade com as disposições técnicas estabelecidas no capítulo II.
+
+Se o exame organolético levantar qualquer dúvida quanto ao facto de peixe previamente congelado ser apresentado para comercialização como fresco, podem ser colhidas amostras para efeitos de verificação e submetidas a análises laboratoriais, tais como os testes de défice de hidroxiacil-coenzima A desidrogenase (HADH), a análise histológica, a espetroscopia de ultravioleta visível/infravermelho próximo (UV-VIS/NIR) e a imagiografia hiperespetral.
 
 As autoridades competentes devem utilizar os critérios estabelecidos no presente regulamento.
 

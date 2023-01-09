@@ -24,7 +24,7 @@ j) Consistir em fígados e rins de animais com mais de dois anos de idade proven
 
 k) Tiver sido ilegalmente tratada com substâncias descontaminantes;
 
-l) Tiver sido ilegalmente tratada com radiação ionizante, incluindo raios UV;
+l) Tiver sido ilegalmente tratada com radiação ionizante ou radiação UV;
 
 m) Contiver corpos estranhos, exceto, no caso da caça selvagem, o material utilizado para caçar o animal;
 
