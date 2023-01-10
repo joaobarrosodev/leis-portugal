@@ -8,7 +8,9 @@ b) Técnicos de orientação, reconhecimento e validação de competências;
 
 c) Formadores ou professores das diferentes áreas de competências-chave e das diferentes áreas de educação e formação.
 
-2 - A equipa do Centro Qualifica pode ainda ser apoiada por um técnico administrativo que desenvolve as suas tarefas sob a orientação do coordenador e dos técnicos de orientação, reconhecimento e validação de competências.
+d) Um técnico administrativo.
+
+2 - (Revogado.)
 
 3 - Compete ao coordenador, designado pela entidade promotora do Centro Qualifica:
 
@@ -42,10 +44,24 @@ d) Desenvolver atividades de acompanhamento e documentos de apoio aos processos 
 
 e) Integrar a Comissão de Avaliação e Certificação, quando designado pelo coordenador.
 
-6 - Os trabalhadores da entidade promotora que integram as equipas dos Centros Qualifica devem estar afetos a estes Centros, preferencialmente, não menos do que 80 % do seu período normal de trabalho na entidade.
+6 - Compete ao técnico administrativo:
 
-7 - Sem prejuízo do disposto no número anterior, no caso dos Centros Qualifica cuja entidade promotora seja um agrupamento de escolas ou escola não agrupada:
+a) Participar na implementação de ações de informação e de divulgação com vista à mobilização dos adultos para processos de aprendizagem ao longo da vida;
+
+b) Apoiar o coordenador nas tarefas inerentes ao funcionamento da Comissão de Avaliação e Certificação;
+
+c) Participar na elaboração das propostas de protocolos a celebrar pelo Centro Qualifica, no domínio da aprendizagem ao longo da vida e da qualificação escolar e profissional dos adultos, com outras entidades da sociedade civil organizada, sob orientação do coordenador;
+
+d) Preparar o planeamento da itinerância e do recurso a instalações e equipamentos de entidades locais e entidades parceiras, sob orientação do coordenador;
+
+e) Apoiar o coordenador e os técnicos de orientação, reconhecimento e validação de competências no desempenho das suas competências.
+
+7 - Os trabalhadores da entidade promotora que integram as equipas dos Centros Qualifica devem estar afetos a estes Centros, preferencialmente, não menos do que 80 % do seu período normal de trabalho na entidade.
+
+8 - Sem prejuízo do disposto no número anterior, no caso dos Centros Qualifica cuja entidade promotora seja um agrupamento de escolas ou escola não agrupada:
 
 a) O coordenador não pode acumular esta função com a de diretor de agrupamento de escolas ou escola não agrupada;
 
 b) Os professores que usufruam de crédito horário devem afetar, no mínimo, 28 horas semanais do seu período normal de trabalho à atividade dos Centros Qualifica, das quais 16 horas são da componente letiva a que estão obrigados.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 23/2023 - Diário da República n.º 6/2023, Série I de 2023-01-09](https://diariodarepublica.pt/dr/detalhe/portaria/23-2023-205855981), em vigor a partir de 2023-01-10, produz efeitos a partir de 2023-01-01
