@@ -50,6 +50,8 @@
 
 [Artigo 22.º — Matrizes curriculares](artigo-0022.md)
 
+[Artigo 22.º-A — Anexo aos diplomas e certificados](artigo-0022-a.md)
+
 ### Capítulo III — Disposições transitórias e finais
 
 [Artigo 23.º — Regime de transição para alunos com a extinta medida de currículo específico individual](artigo-0023.md)
@@ -63,6 +65,8 @@
 [Artigo 27.º — Norma revogatória](artigo-0027.md)
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o artigo 22.º)](anexo-i/anexo.md)
 
