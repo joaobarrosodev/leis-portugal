@@ -110,8 +110,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/f7c808a9-0fd2-4fcd-b7a0-1dbb0dcdbf72.0015.02/DOC_1#src.E0001)) JO L 293 de 24.10.1990, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 29/2002 da Comissão (JO L 6 de 10.1.2002, p. 3).
+> ([^1^](http://publications.europa.eu/resource/cellar/1052462e-9bfa-11ed-b508-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 293 de 24.10.1990, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 29/2002 da Comissão (JO L 6 de 10.1.2002, p. 3).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/f7c808a9-0fd2-4fcd-b7a0-1dbb0dcdbf72.0015.02/DOC_1#src.E0002)) JO L 279 de 23.10.2001, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/1052462e-9bfa-11ed-b508-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 279 de 23.10.2001, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/f7c808a9-0fd2-4fcd-b7a0-1dbb0dcdbf72.0015.02/DOC_1#src.E0003)) JO L 42 de 23.2.1970, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/1052462e-9bfa-11ed-b508-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 42 de 23.2.1970, p. 1.

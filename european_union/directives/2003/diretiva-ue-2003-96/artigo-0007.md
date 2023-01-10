@@ -6,10 +6,12 @@ O mais tardar em 1 de Janeiro de 2012, o Conselho, deliberando por unanimidade a
 
 2. Os Estados-Membros podem estabelecer uma diferenciação entre o gasóleo utilizado como carburante para fins comerciais e para fins não comerciais, desde que sejam observados os novos níveis mínimos comunitários e que a taxa para a utilização comercial do gasóleo utilizado como carburante não desça abaixo do nível nacional de tributação vigente em 1 de Janeiro de 2003, não obstante quaisquer derrogações ao disposto na presente directiva relativamente a esta utilização.
 
-3. Entende-se por «gasóleo utilizado como carburante para fins comerciais», o gasóleo utilizado como carburante para os seguintes fins:
+3.
+
+Entende-se por «gasóleo utilizado como carburante para fins comerciais», o gasóleo utilizado como carburante para os seguintes fins:
 
 a) Transporte de mercadorias, por conta própria ou por conta de outrem, por um veículo a motor ou um conjunto de veículos acoplados destinados exclusivamente ao transporte rodoviário de mercadorias e com um peso total em carga permitido não inferior a 7,5 toneladas;
 
-b) Transporte de passageiros, regular ou ocasional, por um veículo automóvel das categorias M2 ou M3, tal como definidas na Directiva 70/156/CEE, de 6 de Fevereiro de 1970, relativa à aproximação das legislações dos Estados-Membros respeitantes à homologação dos veículos a motor e seus reboques ([^3^](http://publications.europa.eu/resource/cellar/f7c808a9-0fd2-4fcd-b7a0-1dbb0dcdbf72.0015.02/DOC_1#E0003)).
+b) Transporte de passageiros, regular ou ocasional, por um veículo automóvel das categorias M2 ou M3, tal como definidas na Directiva 70/156/CEE, de 6 de Fevereiro de 1970, relativa à aproximação das legislações dos Estados-Membros respeitantes à homologação dos veículos a motor e seus reboques ([^3^](http://publications.europa.eu/resource/cellar/1052462e-9bfa-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0003)).
 
 4. Em derrogação do n.º 2, os Estados-Membros que adoptem um sistema de taxas de utilização das rodovias para os veículos a motor ou conjuntos de veículos acoplados destinados exclusivamente ao transporte rodoviário de mercadorias podem aplicar ao gasóleo utilizado por esses veículos uma taxa de imposto reduzida de valor inferior ao nível nacional de tributação vigente em 1 de Janeiro de 2003, desde que a carga fiscal global permaneça sensivelmente equivalente, sejam observados os níveis mínimos comunitários e o nível nacional de tributação em vigor a 1 de Janeiro de 2003 para o gasóleo utilizado como carburante seja pelo menos duplo do nível mínimo de tributação aplicável em 1 de Janeiro de 2004.
