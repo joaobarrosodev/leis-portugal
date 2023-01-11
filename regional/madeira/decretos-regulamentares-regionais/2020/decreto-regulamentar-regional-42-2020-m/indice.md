@@ -16,6 +16,8 @@
 
 ### Capítulo I — Natureza, missão, atribuições e órgãos
 
+> Reposto em Vigor pelo/a Artigo 5.º do/a [Decreto Regulamentar Regional n.º 2/2023/M - Diário da República n.º 7/2023, Série I de 2023-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2023-205928639), em vigor a partir de 2023-01-11, produz efeitos a partir de 2021-11-05
+
 > Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
 
 [Artigo 1.º — Natureza](anexo-a/artigo-0001.md)
@@ -27,6 +29,8 @@
 [Artigo 4.º — Diretor regional](anexo-a/artigo-0004.md)
 
 ### Capítulo II — Estrutura e funcionamento geral
+
+> Reposto em Vigor pelo/a Artigo 5.º do/a [Decreto Regulamentar Regional n.º 2/2023/M - Diário da República n.º 7/2023, Série I de 2023-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2023-205928639), em vigor a partir de 2023-01-11, produz efeitos a partir de 2021-11-05
 
 > Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
 
@@ -41,6 +45,8 @@
 [Artigo 9.º — Despesas](anexo-a/artigo-0009.md)
 
 ### Capítulo III — Disposições finais
+
+> Reposto em Vigor pelo/a Artigo 5.º do/a [Decreto Regulamentar Regional n.º 2/2023/M - Diário da República n.º 7/2023, Série I de 2023-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2023-205928639), em vigor a partir de 2023-01-11, produz efeitos a partir de 2021-11-05
 
 > Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
 
@@ -58,6 +64,8 @@
 
 ### Capítulo I — Natureza, missão, atribuições e órgãos
 
+> Reposto em Vigor pelo/a Artigo 5.º do/a [Decreto Regulamentar Regional n.º 2/2023/M - Diário da República n.º 7/2023, Série I de 2023-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2023-205928639), em vigor a partir de 2023-01-11, produz efeitos a partir de 2021-11-05
+
 > Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
 
 [Artigo 1.º — Natureza](anexo-b/artigo-0001.md)
@@ -69,6 +77,8 @@
 [Artigo 4.º — Diretor Regional](anexo-b/artigo-0004.md)
 
 ### Capítulo II — Estrutura e funcionamento
+
+> Reposto em Vigor pelo/a Artigo 5.º do/a [Decreto Regulamentar Regional n.º 2/2023/M - Diário da República n.º 7/2023, Série I de 2023-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2023-205928639), em vigor a partir de 2023-01-11, produz efeitos a partir de 2021-11-05
 
 > Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
 
@@ -85,6 +95,8 @@
 [Artigo 10.º — Despesas](anexo-b/artigo-0010.md)
 
 ### Capítulo III — Disposições finais
+
+> Reposto em Vigor pelo/a Artigo 5.º do/a [Decreto Regulamentar Regional n.º 2/2023/M - Diário da República n.º 7/2023, Série I de 2023-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2023-205928639), em vigor a partir de 2023-01-11, produz efeitos a partir de 2021-11-05
 
 > Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
 

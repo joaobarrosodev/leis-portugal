@@ -4,4 +4,6 @@
 
 2 - A Direção Regional de informática, em matérias das suas atribuições, pode ainda prestar serviços a outras entidades, nos termos do disposto no artigo 6.º do presente diploma, designadamente de aprovisionamento de material informático ou de consultadoria e suporte técnico.
 
+> Reposto em Vigor pelo/a Artigo 5.º do/a [Decreto Regulamentar Regional n.º 2/2023/M - Diário da República n.º 7/2023, Série I de 2023-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2023-205928639), em vigor a partir de 2023-01-11, produz efeitos a partir de 2021-11-05
+
 > Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
