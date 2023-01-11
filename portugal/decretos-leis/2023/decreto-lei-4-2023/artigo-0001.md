@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto e âmbito territorial
+
+O presente decreto-lei aprova o Sistema de Apoio à Reposição das Capacidades Produtivas e da Competitividade, que tem como objetivo a recuperação dos ativos empresariais danificados, total ou parcialmente, para as situações de prejuízos reportados até 200 mil euros, causados por situações adversas reconhecidas por resolução do Conselho de Ministros.
