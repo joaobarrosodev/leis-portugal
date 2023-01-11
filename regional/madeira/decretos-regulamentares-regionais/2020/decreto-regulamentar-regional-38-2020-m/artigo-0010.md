@@ -5,3 +5,5 @@
 2 - O disposto no número anterior não prejudica a integração na tabela remuneratória única, feita ao abrigo do artigo 5.º da Lei n.º 75/2014, de 12 de setembro.
 
 3 - Os postos de trabalho relativos à carreira de coordenador são extintos à medida que vagarem.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto Regulamentar Regional n.º 3/2023/M - Diário da República n.º 7/2023, Série I de 2023-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2023-205928640), em vigor a partir de 2023-01-11

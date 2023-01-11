@@ -4,6 +4,8 @@
 
 ### Capítulo I — Natureza, missão, atribuições e órgão
 
+> Revogado pelo/a Artigo 13.º do/a [Decreto Regulamentar Regional n.º 3/2023/M - Diário da República n.º 7/2023, Série I de 2023-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2023-205928640), em vigor a partir de 2023-01-11
+
 [Artigo 1.º — Natureza](artigo-0001.md)
 
 [Artigo 2.º — Missão](artigo-0002.md)
@@ -16,7 +18,11 @@
 
 ### Capítulo II — Estrutura e funcionamento geral
 
+> Revogado pelo/a Artigo 13.º do/a [Decreto Regulamentar Regional n.º 3/2023/M - Diário da República n.º 7/2023, Série I de 2023-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2023-205928640), em vigor a partir de 2023-01-11
+
 #### Secção I — Estrutura hierarquizada
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto Regulamentar Regional n.º 3/2023/M - Diário da República n.º 7/2023, Série I de 2023-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2023-205928640), em vigor a partir de 2023-01-11
 
 [Artigo 6.º — Organização interna](artigo-0006.md)
 
@@ -24,11 +30,15 @@
 
 #### Secção II — Órgãos consultivos e equipas de projeto
 
+> Revogado pelo/a Artigo 13.º do/a [Decreto Regulamentar Regional n.º 3/2023/M - Diário da República n.º 7/2023, Série I de 2023-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2023-205928640), em vigor a partir de 2023-01-11
+
 [Artigo 8.º — Conselho da Qualidade](artigo-0008.md)
 
 [Artigo 9.º — Gabinete para a Modernização Administrativa](artigo-0009.md)
 
 ### Capítulo III — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto Regulamentar Regional n.º 3/2023/M - Diário da República n.º 7/2023, Série I de 2023-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2023-205928640), em vigor a partir de 2023-01-11
 
 [Artigo 10.º — Carreiras subsistentes](artigo-0010.md)
 

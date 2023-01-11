@@ -15,3 +15,5 @@ d) Exercer, por inerência, em representação da DRAPMA ou da Vice-Presidência
 3 - O diretor regional pode, nos termos da lei, delegar ou subdelegar competências em titulares de cargos de direção.
 
 4 - O diretor regional é substituído, nas suas ausências, faltas e impedimentos, pelo subdiretor regional, ou, na ausência deste, por um titular de cargo de direção intermédia a designar.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto Regulamentar Regional n.º 3/2023/M - Diário da República n.º 7/2023, Série I de 2023-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2023-205928640), em vigor a partir de 2023-01-11
