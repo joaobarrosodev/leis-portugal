@@ -42,7 +42,7 @@
 
 [Artigo 14.º — Direção Regional de Informática](artigo-0014.md)
 
-[Artigo 15.º — Direção Regional da Administração Pública e da Modernização Administrativa](artigo-0015.md)
+[Artigo 15.º — Direção Regional da Administração Pública](artigo-0015.md)
 
 [Artigo 16.º — Direção Regional dos Assuntos Europeus](artigo-0016.md)
 
@@ -50,7 +50,7 @@
 
 #### Secção II — Missão dos serviços da administração indireta e Fundos
 
-[Artigo 18.º — Gabinete de Gestão da Loja do Cidadão da Madeira](artigo-0018.md)
+[Artigo 18.º — Agência de Inovação e Modernização da Região Autónoma da Madeira, IP-RAM](artigo-0018.md)
 
 [Artigo 19.º — Instituto de Desenvolvimento Regional](artigo-0019.md)
 
@@ -83,6 +83,8 @@
 [Artigo 31.º — Norma revogatória](artigo-0031.md)
 
 [Artigo 32.º — Entrada em vigor](artigo-0032.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 1 do artigo 24.º)](anexo-i/anexo.md)
 
