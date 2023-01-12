@@ -27,3 +27,5 @@ k) «Processo de auto-emprego» a criação do próprio posto de trabalho por um
 l) «Projecto de reemprego» o conjunto de actividades desenvolvidas com vista a proporcionar a recolocação dos trabalhadores, cujos postos de trabalho se achem extintos ou em vias de extinção, mediante a realização de um projecto de investimento na reorganização da entidade empregadora ou na utilização de capacidade produtiva subutilizada;
 
 m) «Medidas de apoio à redução da precariedade laboral» aquelas que promovam a integração de trabalhadores nos quadros das entidades empregadoras e tenham como objectivo a transformação de contratos de trabalho a termo em contratos de trabalho permanentes.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12

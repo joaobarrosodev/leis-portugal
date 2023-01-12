@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12
+
 [Artigo 1.º — Objecto e âmbito](artigo-0001.md)
 
 [Artigo 2.º — Plano Regional de Emprego](artigo-0002.md)
@@ -13,6 +15,8 @@
 [Artigo 4.º — Definições](artigo-0004.md)
 
 ### Capítulo II — Melhoria da empregabilidade dos trabalhadores
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12
 
 [Artigo 5.º — Melhoria da qualificação](artigo-0005.md)
 
@@ -40,6 +44,8 @@
 
 ### Capítulo III — Promoção do emprego
 
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12
+
 [Artigo 17.º — Criação de postos de trabalho](artigo-0017.md)
 
 [Artigo 18.º — Manutenção de postos de trabalho](artigo-0018.md)
@@ -53,6 +59,8 @@
 [Artigo 22.º — Programa integrado de incentivos ao emprego](artigo-0022.md)
 
 ### Capítulo IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12
 
 [Artigo 23.º — Atribuição de comparticipações](artigo-0023.md)
 

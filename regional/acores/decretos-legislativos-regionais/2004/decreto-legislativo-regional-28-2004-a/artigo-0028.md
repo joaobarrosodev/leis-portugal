@@ -15,3 +15,5 @@ a) As competências atribuídas ao Ministério do Emprego e da Segurança Social
 b) As referências aos centros de formação profissional entendem-se reportadas às escolas profissionais.
 
 3 - Na aplicação do Decreto-Lei n.º 95/92, de 23 de Maio, as referências ao Instituto do Emprego e Formação Profissional consideram-se reportados ao departamento da administração regional autónoma competente em matéria de formação profissional.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12

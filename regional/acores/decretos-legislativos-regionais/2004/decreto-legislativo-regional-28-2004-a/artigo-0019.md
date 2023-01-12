@@ -9,3 +9,5 @@
 4 - O montante a que se referem os números anteriores pode ainda ser utilizado para permitir a adesão do beneficiário a cooperativas ou outras formas associativas, bem como assegurar a participação no capital social de sociedades já constituídas, desde que qualquer destas entidades demonstre ter capacidade económico-financeira para assegurar o emprego do beneficiário a tempo inteiro, mediante contrato de trabalho sem prazo, e a tal se obrigue.
 
 5 - A tramitação, prazos e demais regulamentação a seguir nos processo de auto-emprego são fixados por portaria conjunta dos secretários regionais competentes em matéria de segurança social e de emprego.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12

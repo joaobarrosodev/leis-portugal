@@ -11,3 +11,5 @@
 5 - A comparticipação para redução da precariedade laboral não é cumulativa com qualquer outro incentivo ao emprego previsto no presente diploma e regulamentos e apenas será concedida nos períodos em que a situação no mercado laboral a isso aconselhe.
 
 6 - Os períodos de candidatura são fixados no diploma a que se refere o n.º 2 do artigo seguinte.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12

@@ -21,3 +21,5 @@ h) Despacho Normativo n.º 93/86, de 12 de Agosto;
 i) Despacho Normativo n.º 94/86, de 12 de Agosto;
 
 j) Despacho Normativo n.º 139/90, de 31 de Julho.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12

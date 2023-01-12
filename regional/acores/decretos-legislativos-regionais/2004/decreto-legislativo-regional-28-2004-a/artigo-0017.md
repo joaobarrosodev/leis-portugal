@@ -11,3 +11,5 @@
 5 - A entidade beneficiária obriga-se a manter ocupado o número líquido de postos de trabalho existente após a utilização do incentivo durante pelo menos cinco anos contados do recebimento da primeira prestação da comparticipação concedida.
 
 6 - Quando tal se mostre adequado, o regime de apoio à criação de postos de trabalho poderá incluir incentivos à mobilidade geográfica dos trabalhadores e à sua fixação.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12

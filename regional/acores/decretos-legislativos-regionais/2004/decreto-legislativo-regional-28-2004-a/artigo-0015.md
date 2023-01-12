@@ -7,3 +7,5 @@
 3 - Os programas de substituição temporária de trabalhadores devem privilegiar os sectores económicos e os grupos sócio-profissionais em desfavorecimento perante o mercado de emprego, nomeadamente as trabalhadoras.
 
 4 - Por decreto regulamentar regional é fixado o regulamento do programa de ocupação temporária de trabalhadores beneficiários de prestação de desemprego.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12

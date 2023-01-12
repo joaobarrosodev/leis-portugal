@@ -22,4 +22,6 @@ b) O perfil de saída do curso corresponda a uma profissão ou conjunto de profi
 
 6 - O número mínimo de alunos por tipologia de curso e as normas procedimentais a seguir para autorização dos cursos são fixadas por portaria do membro do governo regional competente em matéria de formação profissional.
 
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12
+
 > Alterado pelo/a Artigo 26.º do/a [Decreto Legislativo Regional n.º 25/2009/A - Diário da República n.º 251/2009, Série I de 2009-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2009-482136), produz efeitos a partir de 2010-01-01

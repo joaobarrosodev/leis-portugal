@@ -17,3 +17,5 @@ d) Cumprir os requisitos gerais e específicos fixados para o exercício da fun�
 4 - Quando as acções ou cursos a realizar exijam o contributo de especialistas detentores de determinada qualificação académica ou profissional ou do domínio de técnicas específicas em matérias para os quais não estejam disponíveis formadores certificados, pode, mediante requerimento fundamentado da entidade formadora, ser autorizada pelo director regional competente em matéria de formação profissional a participação como formador, transitória e restrita à acção ou curso para que seja solicitada, de indivíduos não certificados como tal.
 
 5 - As normas regulamentares que se mostrem necessárias à certificação de formadores são fixadas por portaria do membro do Governo Regional competente em matéria de formação profissional.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12

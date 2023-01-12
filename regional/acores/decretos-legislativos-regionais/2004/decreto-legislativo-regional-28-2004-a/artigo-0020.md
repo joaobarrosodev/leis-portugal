@@ -19,3 +19,5 @@ f) Apresentação dos elementos que forem considerados necessários à análise 
 3 - A comparticipação prevista no presente artigo será concedida a fundo perdido, e o seu montante será determinado em função das necessidades avaliadas pelos serviços competentes da administração regional autónoma, não podendo, no entanto, ultrapassar, por trabalhador, o equivalente ao valor mensal mais elevado da remuneração mínima garantida por lei multiplicado por 14, nem, por entidade empregadora, 50% do investimento total a realizar nem ultrapassar o valor de 250 vezes o salário mínimo regional.
 
 4 - O montante da comparticipação destina-se exclusivamente a contribuir para o pagamento de salários correspondentes a períodos de desocupação e ou sub-ocupação e para acções de formação e reconversão profissional.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12

@@ -15,3 +15,5 @@ d) Número de empregos produtivos permanentes a criar, quando aplicável.
 3 - As entidades requerentes obrigam-se a apresentar os elementos de contabilidade e outros documentos que forem solicitados pelos serviços competentes do departamento governamental competente em matéria de emprego.
 
 4 - Quando o processo esteja retido por período superior a 45 dias por motivos imputáveis à entidade requerente será arquivado.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12

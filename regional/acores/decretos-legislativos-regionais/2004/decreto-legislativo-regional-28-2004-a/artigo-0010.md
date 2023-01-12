@@ -15,3 +15,5 @@ d) Caso seja uma entidade dependente do sector público administrativo, deter au
 3 - As entidades que se encontrem acreditadas em outras regiões do País deverão fazer prova dessa condição, sendo, com dispensa de qualquer outra formalidade, admitidas ao registo regional.
 
 4 - As normas regulamentares necessárias à acreditação das entidades formadores são fixadas por decreto regulamentar regional.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12

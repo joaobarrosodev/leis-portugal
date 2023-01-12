@@ -23,3 +23,5 @@ b) Apoio à manutenção de postos de trabalho;
 c) Promoção da redução da precariedade laboral;
 
 d) Fomento do auto-emprego e do reemprego.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12

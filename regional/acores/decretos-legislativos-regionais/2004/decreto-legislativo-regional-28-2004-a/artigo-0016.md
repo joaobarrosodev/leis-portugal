@@ -17,3 +17,5 @@ e) A realização de acções destinadas a aumentar a empregabilidade de pessoas
 f) A realização de iniciativas locais de emprego.
 
 3 - Por decreto regulamentar regional será fixado o regime de apoios a conceder ao funcionamento do mercado social de emprego e as normas a seguir para a sua concessão.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12

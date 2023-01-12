@@ -13,3 +13,5 @@ b) Analisar os conhecimentos profissionais obtidos no estrangeiro e fixar a resp
 4 - Quando necessário, por despacho do director regional competente em matéria de formação profissional, poderão ser criados júris adicionais a funcionar junto das agências oficiais de emprego.
 
 5 - O modelo dos certificados e as regras processuais a seguir na sua emissão são fixadas por portaria do membro do governo regional competente em matéria de formação profissional.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12
