@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-07-25 | Regulamento (UE) 2019/1243 do Parlamento Europeu e do Conselho, de 20 de junho de 2019 |
+| 2023-01-12 | DIRETIVA (UE) 2022/1999 e mais 1 ato |
