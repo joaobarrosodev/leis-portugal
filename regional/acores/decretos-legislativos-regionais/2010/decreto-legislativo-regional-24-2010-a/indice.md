@@ -10,7 +10,7 @@
 
 [Artigo 4.º — Orientação profissional](artigo-0004.md)
 
-[Artigo 5.º — Plano de estágios](artigo-0005.md)
+[Artigo 5.º — Programas de estágios](artigo-0005.md)
 
 [Artigo 6.º — Programa Estagiar](artigo-0006.md)
 
@@ -37,3 +37,5 @@
 [Artigo 17.º — Norma revogatória](artigo-0017.md)
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
+
+[Assinatura](assinatura.md)
