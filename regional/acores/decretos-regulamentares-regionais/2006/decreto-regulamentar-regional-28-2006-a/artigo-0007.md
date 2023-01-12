@@ -13,3 +13,5 @@ d) Assumir contratualmente o compromisso de regularização atempada das remuner
 e) Pagar integral e pontualmente as contribuições para a segurança social a partir da data de concessão do empréstimo;
 
 f) Proceder à imediata cobrança de eventuais dívidas dos sócios à empresa e à consolidação de suprimentos quando os houver.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12

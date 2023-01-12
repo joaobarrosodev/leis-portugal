@@ -7,3 +7,5 @@
 3 - Nos casos em que a actividade principal do promotor seja de natureza essencialmente sazonal, podem não ser considerados os acréscimos no volume de emprego que manifestamente decorram de necessidades sazonais de mão-de-obra.
 
 4 - No cômputo dos postos de trabalho não são relevados os vínculos contratuais firmados nos termos das alíneas a) a g) do n.º 2 do artigo 129.º da Lei n.º 99/2003, de 27 de Agosto, cuja duração seja inferior a seis meses.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12

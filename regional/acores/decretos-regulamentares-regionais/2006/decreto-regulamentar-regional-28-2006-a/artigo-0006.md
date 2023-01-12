@@ -15,3 +15,5 @@ d) Não tenha efectuado despedimentos colectivos no período de um ano anteceden
 e) Exista, no caso de o empréstimo se concretizar, o acordo dos eventuais credores relativamente à consolidação ou moratórias dos respectivos passivos.
 
 > Nota: [Artigo 5.º, Decreto Legislativo Regional n.º 12/2020/A - Diário da República n.º 108/2020, Série I de 2020-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2020-135056056) suspende os requisitos de acesso aos apoios previstos no presente artigo.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto Legislativo Regional n.º 2/2023/A - Diário da República n.º 8/2023, Série I de 2023-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2023-205994958), em vigor a partir de 2023-01-12
