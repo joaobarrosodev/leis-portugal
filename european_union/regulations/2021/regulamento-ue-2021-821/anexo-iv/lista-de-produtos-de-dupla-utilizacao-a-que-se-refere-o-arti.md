@@ -1,6 +1,6 @@
 ### LISTA DE PRODUTOS DE DUPLA UTILIZAÇÃO A QUE SE REFERE O ARTIGO 11.º, N.º 1 DO PRESENTE REGULAMENTO
 
-*As entradas nem sempre contêm a descrição completa do produto e as notas com ele relacionadas constantes do anexo I* ([^11^](http://publications.europa.eu/resource/cellar/517ba936-cd27-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0014)). *Só no anexo I se pode encontrar a descrição completa dos produtos.*
+*As entradas nem sempre contêm a descrição completa do produto e as notas com ele relacionadas constantes do anexo I* ([^11^](http://publications.europa.eu/resource/cellar/6f9f3cfc-a75c-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0014)). *Só no anexo I se pode encontrar a descrição completa dos produtos.*
 
 *A referência a um produto neste anexo não afeta a aplicação das disposições relativas aos produtos de grande difusão que constam do anexo I.*
 

@@ -18,7 +18,7 @@ A presente autorização é válida em todo o território aduaneiro da União pa
 
 — Suíça, incluindo o Listenstaine,
 
-— Reino Unido (sem prejuízo da aplicação do presente regulamento ao Reino Unido e no seu território, no que respeita à Irlanda do Norte, em conformidade com o anexo 2, ponto 47, do Protocolo relativo à Irlanda/Irlanda do Norte (o «Protocolo») anexo ao Acordo de Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica ([^10^](http://publications.europa.eu/resource/cellar/517ba936-cd27-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0011)), que enumera as disposições do Direito da União a que se refere o artigo 5.º, n.º 4, do Protocolo),
+— Reino Unido (sem prejuízo da aplicação do presente regulamento ao Reino Unido e no seu território, no que respeita à Irlanda do Norte, em conformidade com o anexo 2, ponto 47, do Protocolo relativo à Irlanda/Irlanda do Norte (o «Protocolo») anexo ao Acordo de Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica ([^10^](http://publications.europa.eu/resource/cellar/6f9f3cfc-a75c-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0011)), que enumera as disposições do Direito da União a que se refere o artigo 5.º, n.º 4, do Protocolo),
 
 — Estados Unidos.
 
