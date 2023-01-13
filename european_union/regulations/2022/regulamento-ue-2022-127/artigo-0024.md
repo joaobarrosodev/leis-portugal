@@ -12,7 +12,7 @@ a) 2 % por cada dia consecutivo que exceda o prazo estabelecido, se a obrigaçã
 
 b) 5 % por cada dia consecutivo que exceda o prazo estabelecido, se a obrigação disser respeito à saída de produtos do território aduaneiro da União.
 
-4. Se a obrigação for cumprida atempadamente e a apresentação de prova do seu cumprimento estiver sujeita a um prazo determinado, a garantia que cobre a obrigação em causa é executada, por cada dia consecutivo que exceda o prazo estabelecido, por aplicação do coeficiente «0,2/prazo fixado em dias», tendo em conta o artigo 27.º.
+4. Jeżeli zobowiązanie zostanie wypełnione w terminie, a dowód jego wypełnienia należy przedstawić w ustalonym terminie, zabezpieczenie dotyczące tego zobowiązania ulega przepadkowi za każdy dzień kalendarzowy przekraczający ten termin, według wzoru 0,2/ustalony termin w dniach i z uwzględnieniem art. 26.
 
 Se a prova a que se refere o primeiro parágrafo consistir na apresentação de um certificado de importação ou de exportação utilizado ou caducado são executados 15 % da garantia se a prova for apresentada depois do prazo determinado referido no primeiro parágrafo, mas antes de transcorridos 730 dias consecutivos após a data de validade do certificado, se for o caso. Transcorridos esses 730 dias consecutivos, a garantia restante é integralmente executada.
 

@@ -6,7 +6,7 @@
 
 Se as despesas do FEAGA ou do FEADER efetuadas após o termo do prazo previsto na legislação da União forem superiores ao limiar de 5 % para o FEAGA e o FEADER, respetivamente, todas as despesas suplementares efetuadas em atraso devem ser reduzidas de acordo com as seguintes regras:
 
-a) No caso das despesas do FEAGA: i) às despesas efetuadas no primeiro mês após o mês de termo do prazo de pagamento aplica-se uma redução de 10 %, ii) às despesas efetuadas no segundo mês após o mês de termo do prazo de pagamento aplica-se uma redução de 25 %, iii) às despesas efetuadas no terceiro mês após o mês de termo do prazo de pagamento aplica-se uma redução de 45 %, iv) às despesas efetuadas no quarto mês após o mês de termo do prazo de pagamento aplica-se uma redução de 70 %, v) às despesas efetuadas com atraso superior a quatro meses em relação ao mês de termo do prazo de pagamento aplica-se uma redução de 100 %;
+a) No caso das despesas do FEAGA:
 
 i) às despesas efetuadas no primeiro mês após o mês de termo do prazo de pagamento aplica-se uma redução de 10 %,
 
@@ -18,7 +18,7 @@ iv) às despesas efetuadas no quarto mês após o mês de termo do prazo de paga
 
 v) às despesas efetuadas com atraso superior a quatro meses em relação ao mês de termo do prazo de pagamento aplica-se uma redução de 100 %;
 
-b) No caso das despesas do FEADER: i) às despesas efetuadas entre 1 de julho e 15 de outubro do ano em que termina o prazo de pagamento aplica-se uma redução de 25 %, ii) às despesas efetuadas entre 16 de outubro e 31 de dezembro do ano em que termina o prazo de pagamento aplica-se uma redução de 60 %, iii) às despesas efetuadas após 31 de dezembro do ano em que termina o prazo de pagamento aplica-se uma redução de 100 %.
+b) No caso das despesas do FEADER:
 
 i) às despesas efetuadas entre 1 de julho e 15 de outubro do ano em que termina o prazo de pagamento aplica-se uma redução de 25 %,
 
@@ -26,7 +26,9 @@ ii) às despesas efetuadas entre 16 de outubro e 31 de dezembro do ano em que te
 
 iii) às despesas efetuadas após 31 de dezembro do ano em que termina o prazo de pagamento aplica-se uma redução de 100 %.
 
-3. Em derrogação do n.º 2, aplicam-se as seguintes condições:
+3.
+
+Em derrogação do n.º 2, aplicam-se as seguintes condições:
 
 a) Se, para as despesas relativas a intervenções sob a forma de pagamentos diretos ou despesas do FEADER, o limiar referido no n.º 2, primeiro parágrafo, não tiver sido utilizado na totalidade para pagamentos efetuados em relação ao ano civil N até 15 de outubro do ano N + 1 para o FEAGA e até 31 de dezembro do ano N + 1 para o FEADER e a parte restante do limiar for superior a 2 %, essa parte restante deve ser reduzida para 2 %;
 
