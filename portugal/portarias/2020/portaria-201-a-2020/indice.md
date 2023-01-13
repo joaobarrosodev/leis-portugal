@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 6.º)](anexo/anexo.md)
 
 [Anexo — (a que se refere o n.º 22.6 do Regulamento)](anexo-2/anexo.md)
