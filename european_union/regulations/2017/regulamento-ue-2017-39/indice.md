@@ -54,4 +54,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e28bbead-afa0-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento de Execução (UE) n.º 908/2014 da Comissão, de 6 de agosto de 2014, que estabelece as normas de execução do Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no que diz respeito aos organismos pagadores e outros organismos, gestão financeira, apuramento das contas, controlos, garantias e transparência (JO L 255 de 28.8.2014, p. 59).
+> ([^1^](http://publications.europa.eu/resource/cellar/923ded8c-acea-11ed-8912-01aa75ed71a1.0001.02/DOC_1#src.E0001)) Decisão de Execução (UE) 2023/106 da Comissão, de 11 de janeiro de 2023, que fixa as dotações indicativas da ajuda da União aos Estados-Membros para a distribuição de fruta e produtos hortícolas nas escolas e a distribuição de leite nas escolas para o período de 1 de agosto de 2023 a 31 de julho de 2029 (JO L 12 de 13.1.2023, p. 84).
+
+> ([^2^](http://publications.europa.eu/resource/cellar/923ded8c-acea-11ed-8912-01aa75ed71a1.0001.02/DOC_1#src.E0002)) Regulamento de Execução (UE) n.º 908/2014 da Comissão, de 6 de agosto de 2014, que estabelece as normas de execução do Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no que diz respeito aos organismos pagadores e outros organismos, gestão financeira, apuramento das contas, controlos, garantias e transparência (JO L 255 de 28.8.2014, p. 59).

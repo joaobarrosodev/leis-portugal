@@ -4,7 +4,7 @@ Os Estados-Membros devem apresentar anualmente, até 31 de janeiro, os pedidos d
 
 a) Informações relativas ao ano escolar seguinte:
 
-i) dotação indicativa da ajuda para o regime de distribuição de fruta e produtos hortícolas e o regime de distribuição de leite nas escolas, constante do anexo 1 do Regulamento (UE) n.º 1370/2013,
+i) dotação indicativa da ajuda para o regime de distribuição de fruta e produtos hortícolas e o regime de distribuição de leite nas escolas, constante do anexo da Decisão de Execução (UE) 2023/106 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/923ded8c-acea-11ed-8912-01aa75ed71a1.0001.02/DOC_1#E0001)),
 
 ii) intenção de transferir, até à percentagem máxima referida no artigo 23.º-A, n.º 4, do Regulamento (UE) n.º 1308/2013, parte da dotação indicativa do regime de distribuição de fruta e produtos hortícolas ou do regime de distribuição de leite nas escolas para a outra dotação indicativa assim como percentagem e montante da transferência,
 

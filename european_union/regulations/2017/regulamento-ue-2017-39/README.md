@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-12-02 | REGULAMENTO DE EXECUÇÃO (UE) 2019/1983 |
 | 2020-09-04 | REGULAMENTO DE EXECUÇÃO (UE) 2020/1239 |
 | 2022-02-25 | REGULAMENTO DE EXECUÇÃO (UE) 2022/246 |
+| 2023-01-14 | REGULAMENTO DE EXECUÇÃO (UE) 2023/102 |
