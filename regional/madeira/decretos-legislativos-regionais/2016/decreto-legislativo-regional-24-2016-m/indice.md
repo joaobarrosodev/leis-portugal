@@ -72,6 +72,8 @@
 
 [Artigo 23.º — Benefícios fiscais](anexo/artigo-0023.md)
 
+[Artigo 23.º-A — Setor tecnológico](anexo/artigo-0023-a.md)
+
 [Artigo 24.º — Exclusividade dos benefícios fiscais](anexo/artigo-0024.md)
 
 [Artigo 25.º — Obrigações acessórias](anexo/artigo-0025.md)

@@ -1,6 +1,6 @@
 ###### Artigo 22.º — Âmbito de aplicação e definições
 
-1 - O RFAI-RAM é aplicável aos sujeitos passivos de IRC que exerçam uma atividade nos setores especificamente previstos no n.º 2 do artigo 2.º, tendo em consideração os códigos de atividade definidos na portaria prevista no n.º 4 do referido artigo, com exceção das atividades excluídas do âmbito sectorial de aplicação das OAR e do RGIC.
+1 - O RFAI-RAM é aplicável aos sujeitos passivos de IRC que exerçam uma atividade nos setores especificamente previstos no n.º 3 do artigo 2.º, tendo em consideração os códigos de atividade definidos na portaria prevista no n.º 4 do referido artigo, com exceção das atividades excluídas do âmbito setorial de aplicação das OAR e do RGIC.
 
 2 - Para efeitos do disposto no presente regime, consideram-se aplicações relevantes os investimentos nos seguintes ativos, desde que afetos à exploração da empresa:
 
@@ -22,7 +22,7 @@ b) Ativos intangíveis, constituídos por despesas com transferência de tecnolo
 
 3 - No caso de sujeitos passivos de IRC que não se enquadrem na categoria das micro, pequenas e médias empresas, tal como definidas na Recomendação n.º 2003/361/CE, da Comissão, de 6 de maio de 2003, as aplicações relevantes a que se refere a alínea b) do número anterior não podem exceder 50 % das aplicações relevantes.
 
-4 - Podem beneficiar dos incentivos fiscais previstos no presente capítulo os sujeitos passivos de IRC que preencham cumulativamente as seguintes condições:
+4 - Podem beneficiar dos incentivos fiscais previstos no presente capítulo os sujeitos passivos de IRC que preencham, cumulativamente, as seguintes condições:
 
 a) Disponham de contabilidade regularmente organizada, de acordo com a normalização contabilística e outras disposições legais em vigor para o respetivo setor de atividade;
 
@@ -41,3 +41,7 @@ f) Efetuem investimento relevante que proporcione a criação de postos de traba
 6 - Para efeitos do disposto no número anterior, não se consideram as adições de ativos que resultem de transferências de investimentos em curso transitado de períodos anteriores, exceto se forem adiantamentos.
 
 7 - Nas regiões elegíveis para auxílios nos termos da alínea c) do n.º 3 do artigo 107.º, do Tratado sobre o Funcionamento da União Europeia constantes do artigo 45.º, no caso de empresas que não se enquadrem na categoria das micro, pequenas e médias empresas, tal como definidas na Recomendação n.º 2003/361/CE, da Comissão, de 6 de maio de 2003, apenas podem beneficiar do RFAI-RAM os investimentos que respeitem a uma nova atividade económica, ou seja, a um investimento em ativos fixos tangíveis e intangíveis relacionados com a criação de um novo estabelecimento, ou com a diversificação da atividade de um estabelecimento, na condição de a nova atividade não ser a mesma ou uma atividade semelhante à anteriormente exercida no estabelecimento.
+
+8 - Para efeito do apuramento da condição referida na alínea f) do n.º 4 são considerados os trabalhadores por conta de outrem admitidos por efeitos do investimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 6/2023/M - Diário da República n.º 11/2023, Série I de 2023-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2023-206158537), em vigor a partir de 2023-01-17

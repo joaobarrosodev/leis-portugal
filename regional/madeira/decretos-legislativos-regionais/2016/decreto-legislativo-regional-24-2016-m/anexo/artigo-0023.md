@@ -2,11 +2,11 @@
 
 1 - Aos sujeitos passivos de IRC previstos no n.º 1 do artigo anterior, são concedidos os seguintes benefícios fiscais:
 
-a) Dedução à coleta do IRC apurada nos termos da alínea a) do n.º 1 do artigo 90.º do Código do IRC, das seguintes importâncias das aplicações relevantes:
+a) Dedução à coleta do IRC apurada nos termos da alínea a) do n.º 1 do artigo 90.º do Código do IRC, de 35 % das aplicações relevantes;
 
-i) 35 % das aplicações relevantes, relativamente ao investimento realizado até ao montante de 1.500.000,00 euros;
+i) (Revogada.)
 
-ii) 15 % das aplicações relevantes, relativamente à parte do investimento realizado que exceda o montante de 1.500.000,00 euros;
+ii) (Revogada.)
 
 b) Isenção ou redução de IMI, por um período até 10 anos a contar do ano de aquisição ou construção do imóvel, relativamente aos prédios utilizados pelo promotor no âmbito dos investimentos que constituam aplicações relevantes, nos termos do artigo 22.º;
 
@@ -28,4 +28,6 @@ b) Nos restantes casos, até à concorrência de 50 % da coleta do IRC apurada e
 
 6 - Caso os investimentos beneficiem de outros auxílios de Estado, o cálculo dos limites referidos no número anterior deve ter em consideração o montante total dos auxílios de Estado com finalidade regional concedidos ao investimento em questão, proveniente de todas as fontes.
 
-7 - Para efeitos do disposto no número anterior, os sujeitos passivos ficam sujeitos aos procedimentos especiais de controlo do montante dos auxílios de Estado com finalidade regional concedidos ao investimento, nos termos a definir por portaria dos membros do Governo responsáveis pelas áreas das finanças e da economia.
+7 - Para efeitos do disposto no número anterior, os sujeitos passivos ficam sujeitos aos procedimentos especiais de controlo do montante dos auxílios de Estado com finalidade regional concedidos ao investimento, nos termos a definir por portaria dos membros do Governo responsáveis pelas áreas das finanças e dos assuntos europeus.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 6/2023/M - Diário da República n.º 11/2023, Série I de 2023-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2023-206158537), em vigor a partir de 2023-01-17
