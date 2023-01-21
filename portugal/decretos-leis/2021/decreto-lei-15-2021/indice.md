@@ -21,3 +21,5 @@
 [Artigo 9.º — Regime subsidiário](artigo-0009.md)
 
 [Artigo 10.º — Entrada em vigor e vigência](artigo-0010.md)
+
+[Assinatura](assinatura.md)
