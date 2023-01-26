@@ -354,4 +354,8 @@ b) A maior distância a que luzes com uma intensidade próxima de 1 000 candelas
 
 144. «Área crítica», área de dimensões definidas que se estende em torno do equipamento de terra de uma aproximação por instrumentos de precisão no âmbito da qual a presença de veículos ou aeronaves causará perturbações inaceitáveis dos sinais de orientação;
 
-145. «Área sensível», área situada além da área crítica onde o estacionamento ou a circulação, ou ambos, de aeronaves ou de veículos afetará o sinal de orientação ao ponto de poder causar perturbações inaceitáveis às aeronaves que utilizam o sinal.
+145. «Área sensível», área situada além da área crítica onde o estacionamento ou a circulação, ou ambos, de aeronaves ou de veículos afetará o sinal de orientação ao ponto de poder causar perturbações inaceitáveis às aeronaves que utilizam o sinal;
+
+146. «Espaço aéreo “U”», uma zona geográfica dos UAS designada pelos Estados-Membros na qual as operações dos UAS só podem realizar-se com o apoio de serviços do «espaço U»;
+
+147. «Serviço do espaço “U”», um serviço que assenta em serviços digitais e na automatização de funções concebidas para apoiar o acesso seguro, eficiente e protegido ao espaço aéreo «U» para um grande número de UAS.

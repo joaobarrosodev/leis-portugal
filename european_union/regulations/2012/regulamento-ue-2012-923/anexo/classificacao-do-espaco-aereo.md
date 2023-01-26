@@ -20,10 +20,14 @@ a) os Estados-Membros devem designar o espaço aéreo de acordo com a classifica
 
 b) a designação da classificação do espaço aéreo deve ser adequada às necessidades dos Estados-Membros, sendo que todo o espaço aéreo acima do nível de voo 195 deve ser classificado como espaço aéreo da classe C.
 
-1) Nos voos VFR realizados em partes do espaço aéreo das classes E, F ou G e nos voos IFR realizados em partes do espaço aéreo das classes F ou G, designadas como zonas de equipamento rádio obrigatório (RMZ) pela autoridade competente, deve manter-se uma escuta contínua às comunicações de voz ar-solo e, se necessário, estabelecer comunicações bidirecionais no canal de comunicações adequado, salvo para cumprir disposições alternativas prescritas pelo ANSP para esse espaço aéreo específico.
+a) Zona de equipamento rádio obrigatório (RMZ)
 
-2) Antes de entrarem numa zona de equipamento rádio obrigatório, os pilotos devem efetuar no canal de comunicações adequado uma chamada inicial, que deve incluir a designação da estação que está a ser contactada, o indicativo de chamada, o tipo de aeronave, a posição, o nível de voo, as intenções do voo e outras informações determinadas pela autoridade competente;
+1) Nos voos VFR realizados em partes do espaço aéreo das classes E, F ou G e nos voos IFR realizados em partes do espaço aéreo das classes F ou G, designadas como zonas de equipamento rádio obrigatório (RMZ) pela autoridade competente, deve manter-se uma escuta contínua às comunicações de voz ar-solo e, se necessário, estabelecer comunicações bidirecionais no canal de comunicações adequado, salvo para cumprir disposições alternativas prescritas pelos prestadores de SNA para esse espaço aéreo específico.
 
-1) Todos os voos realizados no espaço aéreo designado pela autoridade competente como zona de equipamento *transponder* obrigatório (TMZ) devem dispor de e utilizar *transponders* SSR com capacidade para funcionar nos modos A e C ou no modo S, a não ser que se cumpram disposições alternativas prescritas pelo ANSP para esse espaço aéreo específico;
+2) Antes de entrar numa zona de equipamento rádio obrigatório, os pilotos devem efetuar no canal de comunicações adequado uma chamada inicial, que deve incluir a designação da estação que está a ser contactada, o indicativo de chamada, o tipo de aeronave, a posição, o nível de voo, as intenções do voo e outras informações determinadas pela autoridade competente.
 
-c) Os espaços aéreos designados como zona de equipamento rádio e/ou zona de equipamento *transponder* obrigatórios devem ter divulgação adequada nas publicações de informação aeronáutica.
+b) Zona de equipamento *transponder* obrigatório (TMZ)
+
+c) Espaço aéreo «U»
+
+d) Os espaços aéreos designados como zona de equipamento rádio obrigatório, zona de equipamento *transponder* obrigatório ou espaço aéreo «U» devem ter divulgação adequada nas publicações de informação aeronáutica.
