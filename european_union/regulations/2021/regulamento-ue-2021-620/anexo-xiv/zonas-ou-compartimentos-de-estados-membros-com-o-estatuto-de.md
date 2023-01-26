@@ -1,6 +1,6 @@
 ### zonas ou compartimentos de Estados-Membros com o estatuto de indemnidade de infeção pelo VAIS com supressão da HPR em que a bacia hidrográfica que abastece essas zonas ou compartimentos do Estado-Membro é partilhada com outro Estado-Membro ou com um país terceiro
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/4d6cd7e5-126c-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0011) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/96dee97c-b8f6-11ed-8912-01aa75ed71a1.0020.02/DOC_1#E0011) | Território |
 | --- | --- |
 | Bélgica | Todo o território |
 | Bulgária | Todo o território |
