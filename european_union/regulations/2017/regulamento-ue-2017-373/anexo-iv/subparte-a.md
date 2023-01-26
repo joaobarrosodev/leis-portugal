@@ -46,6 +46,12 @@ c) Antes de introduzirem alterações nos sistemas de navegação aérea sob a s
 
 d) Os prestadores de serviços de tráfego aéreo devem respeitar as datas efetivas de controlo e regulação da informação aeronáutica acordada internacionalmente (AIRAC), além do prazo de 14 dias para os serviços postais, para a transmissão aos prestadores de serviços de informação aeronáutica de informações ou dados em bruto, ou ambos, em conformidade com o ciclo AIRAC.
 
+Os prestadores de serviços de tráfego aéreo devem:
+
+a) fornecer, numa base não discriminatória, as informações de tráfego pertinentes relativas às aeronaves tripuladas que sejam necessárias no contexto dos serviços de informação comum referidos no Regulamento de Execução (UE) 2021/664 ([^3^](http://publications.europa.eu/resource/cellar/56c313af-9648-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0008)) da Comissão para um espaço aéreo “U” estabelecido no espaço aéreo controlado em que o prestador de serviços de tráfego aéreo se encontra designado para prestar os seus serviços;
+
+b) estabelecer os procedimentos de coordenação e os meios de comunicação entre os órgãos dos serviços de tráfego aéreo adequados, os prestadores de serviços no “espaço U” e, se for caso disso, os prestadores únicos de serviços de informação comum que permitem o fornecimento desses dados.
+
 a) Os prestadores de serviços de tráfego aéreo devem assegurar que os órgãos dos serviços de tráfego aéreo dispõem de relógios que indicam o tempo, em horas, minutos e segundos, claramente visíveis em cada posição operacional do órgão em causa.
 
 b) Os prestadores de serviços de tráfego aéreo devem assegurar que os relógios ou outros dispositivos de registo da hora utilizados pelos serviços de tráfego aéreo são verificados conforme necessário, a fim de assegurar que a hora correta está contida em mais ou menos 30 segundos do UTC. Sempre que as comunicações por ligações de dados sejam utilizadas por um órgão de serviços de tráfego aéreo, os relógios e outros dispositivos de registo da hora devem ser verificados conforme necessário, a fim de garantir a correção da hora, dentro de 1 segundo do UTC.
@@ -160,7 +166,7 @@ c) Prevenir e atenuar os efeitos negativos da fadiga sobre os controladores de t
 
 a) O prestador de serviços de controlo de tráfego aéreo deve desenvolver e aplicar uma política e procedimentos conexos, a fim de garantir que a utilização problemática de substâncias psicoativas não afeta a prestação do serviço de controlo de tráfego aéreo.
 
-b) Sem prejuízo das disposições estabelecidas na Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/d3b41a98-85d4-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0008)), e da legislação nacional aplicável em matéria de controlos de pessoas, o prestador de serviços de controlo de tráfego aéreo deve desenvolver e aplicar um procedimento objetivo, transparente e não discriminatório para deteção de casos de utilização problemática de substâncias psicoativas pelos controladores de tráfego aéreo. Este procedimento deve ter em conta as disposições estabelecidas na secção ATCO.A.015, do Regulamento (UE) 2015/340.
+b) Sem prejuízo das disposições estabelecidas na Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/56c313af-9648-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0009)), e da legislação nacional aplicável em matéria de controlos de pessoas, o prestador de serviços de controlo de tráfego aéreo deve desenvolver e aplicar um procedimento objetivo, transparente e não discriminatório para deteção de casos de utilização problemática de substâncias psicoativas pelos controladores de tráfego aéreo. Este procedimento deve ter em conta as disposições estabelecidas na secção ATCO.A.015, do Regulamento (UE) 2015/340.
 
 c) O procedimento a que se refere a alínea b) deve ser aprovado pela autoridade competente.
 

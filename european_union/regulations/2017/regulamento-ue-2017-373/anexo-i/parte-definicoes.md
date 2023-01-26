@@ -582,6 +582,14 @@ f) Fly-by waypoint (ponto de referência na proximidade) — um ponto de referê
 
 g) Fly-over waypoint (ponto de referência de sobrevoo) — um ponto de referência, no qual se inicia uma volta para alcançar o segmento seguinte de uma rota ou procedimento;
 
+260) «Espaço aéreo ‘U’», uma área geográfica de UAS designada pelos Estados-Membros, na qual as operações de UAS só podem realizar-se com o apoio de serviços no “espaço U”;
+
+261) «Serviço no espaço ‘U’», um serviço que assenta em serviços digitais e na automatização de funções concebidas para apoiar o acesso seguro, protegido e eficiente ao espaço aéreo “U” para um grande número de UAS;
+
+262) “Serviço de informação comum», um serviço que consiste na divulgação de dados estáticos e dinâmicos, a fim de permitir a prestação de serviços no «espaço U» para a gestão do tráfego de aeronaves não tripuladas;
+
+263) «Reconfiguração dinâmica do espaço aéreo», a modificação temporária do espaço aéreo «U», a fim de ter em conta as alterações de curto prazo na procura por parte do tráfego tripulado, ajustando os limites geográficos desse espaço aéreo «U»;
+
 264) «Observatório vulcanológico», um prestador de serviços, selecionado pela autoridade competente, que observa a atividade de um vulcão ou de um grupo de vulcões e disponibiliza estas observações a uma lista aprovada de destinatários do setor da aviação;
 
 265) «Linguagem de marcação geográfica (GML)», uma norma de codificação do Open Geospatial Consortium (OGC);

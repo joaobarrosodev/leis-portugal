@@ -420,6 +420,12 @@ iii) Exceto quando coordenadas, as autorizações a jusante não devem afetar o 
 
 (5) Quando uma aeronave tenciona sair de uma área de controlo para efetuar um voo fora do espaço aéreo controlado e, subsequentemente, voltar a entrar nessa mesma área ou noutra área de controlo, pode ser-lhe concedida uma autorização desde o ponto de partida até ao aeródromo em que prevê efetuar a primeira aterragem. A autorização, ou eventuais reautorizações, só se aplicam às partes do voo realizadas no espaço aéreo controlado.
 
+Os órgãos de controlo do tráfego aéreo devem:
+
+a) limitar temporariamente a área dentro do espaço aéreo «U» designado onde as operações dos UAS se podem realizar, a fim de ter em conta alterações de curto prazo na procura por parte do tráfego tripulado, ajustando os limites laterais e verticais do espaço aéreo «U»;
+
+b) assegurar que os prestadores de serviços no espaço “U” pertinentes e, se for caso disso, os prestadores únicos de serviços de informação comum são notificados, em tempo útil e de forma eficaz, da ativação, desativação e limitações temporárias do espaço aéreo “U” designado.
+
 (a) O movimento de pessoas e veículos na área de manobra de um aeródromo, incluindo o reboque de aeronaves, deve ser controlado por uma torre de controlo do aeródromo, a fim de evitar riscos para os mesmos ou para as aeronaves na aterragem, rolagem ou descolagem.
 
 (b) Em condições que exijam a aplicação de procedimentos de baixa visibilidade:

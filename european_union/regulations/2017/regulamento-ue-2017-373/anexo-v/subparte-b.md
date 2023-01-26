@@ -298,7 +298,7 @@ B) 10 minutos para os METAR e para os SPECI, exceto quando o período de 10 minu
 
 1) A pressão atmosférica deve ser medida e os valores QFE e QNH calculados e comunicados em hectopascais.
 
-2) Monitor [▼M3](http://publications.europa.eu/resource/celex/32021R1338) i) Sempre que for utilizado equipamento automático para a medição da pressão atmosférica, os monitores de QNH e, se necessário em conformidade com a subsecção MET.TR.205, alínea g), ponto 3), subalínea ii), de QFE ligados ao barómetro, devem situar-se na estação meteorológica aeronáutica com monitores correspondentes nos órgãos dos serviços de tráfego aéreo apropriados. [▼B](http://publications.europa.eu/resource/celex/32017R0373) ii) Quando são indicados valores QFE para mais de uma pista, os monitores devem estar claramente marcados de modo a identificar a pista a que o valor QFE se refere.
+2) Monitor [▼M4](http://publications.europa.eu/resource/celex/32021R1338) i) Sempre que for utilizado equipamento automático para a medição da pressão atmosférica, os monitores de QNH e, se necessário em conformidade com a subsecção MET.TR.205, alínea g), ponto 3), subalínea ii), de QFE ligados ao barómetro, devem situar-se na estação meteorológica aeronáutica com monitores correspondentes nos órgãos dos serviços de tráfego aéreo apropriados. [▼B](http://publications.europa.eu/resource/celex/32017R0373) ii) Quando são indicados valores QFE para mais de uma pista, os monitores devem estar claramente marcados de modo a identificar a pista a que o valor QFE se refere.
 
 3) Nível de referênciaDeve ser utilizado um nível de referência para o cálculo do QFE.
 
