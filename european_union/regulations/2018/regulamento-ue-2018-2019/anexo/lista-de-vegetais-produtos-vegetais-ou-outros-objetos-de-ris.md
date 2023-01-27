@@ -58,7 +58,7 @@ ex 06 02 [**►M5**](http://publications.europa.eu/resource/celex/32021R1936) *P
 
 ex 06 02 *Populus* L.
 
-ex 06 02 *Prunus* L.
+ex 06 02 [**►M13**](http://publications.europa.eu/resource/celex/32023R0158) *Prunus* L., com exceção de vegetais para plantação com a raiz nua, em dormência, sem folhas, de *Prunus domestica* enxertados em porta-enxertos de *Prunus cerasifera* originários da Ucrânia**◄**
 
 ex 06 02 *Quercus* L.
 
