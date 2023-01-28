@@ -8,7 +8,13 @@
 
 [Artigo 3.º — Critérios de elegibilidade e condições de acesso](artigo-0003.md)
 
-[Artigo 4.º — Forma e taxa de apoio](artigo-0004.md)
+[Artigo 4.º — Apoiar Indústrias Intensivas em Gás](artigo-0004.md)
+
+[Artigo 4.º-A — Apoiar Indústrias Intensivas em Gás 2M](artigo-0004-a.md)
+
+[Artigo 4.º-B — Apoiar Indústrias Intensivas em Gás 5M](artigo-0004-b.md)
+
+[Artigo 4.º-C — Limite máximo de auxílio](artigo-0004-c.md)
 
 [Artigo 5.º — Procedimentos de análise, seleção e decisão das candidaturas](artigo-0005.md)
 
