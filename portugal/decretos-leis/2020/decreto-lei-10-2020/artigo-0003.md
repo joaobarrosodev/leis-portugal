@@ -2,12 +2,14 @@
 
 1 - O Gabinete de Gestão é constituído por elementos da Guarda Nacional Republicana, da Polícia de Segurança Pública, da Polícia Judiciária e do Serviço de Estrangeiros e Fronteiras, designados coordenadores de gabinete.
 
-2 - Cada coordenador de gabinete chefia uma das unidades orgânicas referidas no n.º 4 do artigo anterior.
+2 - Cada coordenador de gabinete chefia uma das unidades orgânicas referidas no n.º 4 do artigo anterior, cabendo ao coordenador de gabinete da Polícia Judiciária a chefia do Gabinete Europol e Interpol.
 
-3 - Os coordenadores de gabinete são nomeados por despacho dos membros do Governo responsáveis pelas áreas da administração interna e da justiça, sob proposta do Secretário-Geral do Sistema de Segurança Interna, e exercem funções em comissão de serviço pelo período de três anos.
+3 - Os coordenadores de gabinete, cargos de direção intermédia de 1.º grau, são nomeados por despacho do Secretário-Geral do Sistema de Segurança Interna, sob proposta dos dirigentes máximos das respetivas forças ou serviços de origem, e exercem funções em comissão de serviço pelo período de três anos, renovável.
 
 4 - A coordenação do Gabinete de Gestão é assegurada, rotativamente e em acumulação de funções, por cada um dos coordenadores do gabinete, nessas funções denominado coordenador-geral.
 
 5 - O coordenador-geral é responsável pelo encaminhamento dos pedidos nacionais, pela decisão de distribuição dos pedidos ou informações recebidas do exterior e pela validação das respostas nacionais emitidas nos termos do presente decreto-lei, sem prejuízo das competências que lhe sejam atribuídas por delegação do Secretário-Geral do Sistema de Segurança Interna.
 
 6 - Por despacho do Secretário-Geral do Sistema de Segurança Interna é designado, anualmente, o coordenador-geral.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 8/2023 - Diário da República n.º 22/2023, Série I de 2023-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2023-206767450), em vigor a partir de 2023-02-01

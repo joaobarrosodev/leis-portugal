@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Ponto Único de Contacto para a Cooperação Policial Internacional
 
-1 - O PUC-CPI é o centro operacional responsável pela coordenação da cooperação policial internacional, que assegura o encaminhamento dos pedidos de informação nacionais, a receção, o encaminhamento e a difusão nacional de informação proveniente das autoridades policiais estrangeiras, a transmissão de informação e a satisfação dos pedidos por estas formulados.
+1 - O PUC-CPI é o centro operacional responsável pela coordenação da cooperação policial internacional, que assegura o encaminhamento dos pedidos de informação nacionais, a receção, o encaminhamento e a difusão nacional de informação proveniente das autoridades estrangeiras, a transmissão de informação e a satisfação dos pedidos por estas formulados.
 
 2 - Compete ao PUC-CPI, designadamente:
 
@@ -14,13 +14,17 @@ d) Definir e implementar boas práticas internas em matéria de cooperação pol
 
 e) Definir os critérios para a escolha dos canais adequados para a transmissão de informações, nos termos da lei;
 
-f) Identificar e promover a utilização de soluções de gestão de processos eficazes e definir fluxos de trabalho especificamente destinados à cooperação policial internacional em matéria de assistência jurídica mútua;
+f) Identificar e promover a utilização de soluções de gestão de processos eficazes e definir fluxos de trabalho especificamente destinados à cooperação policial internacional;
 
 g) Assegurar a necessária articulação com as estruturas nacionais responsáveis pela cooperação judiciária internacional;
 
 h) Assegurar a coordenação da representação externa, nas instâncias europeias e internacionais, no âmbito da cooperação policial internacional, por si, ou pelos órgãos de polícia criminal que a integram;
 
-i) Programar e implementar ações destinadas à formação contínua dos trabalhadores em funções públicas em exercício na área da cooperação policial internacional, bem como das demais autoridades de aplicação da lei.
+j) Auxiliar as autoridades judiciárias, nos termos da lei processual penal, no âmbito da cooperação judiciária internacional em matéria penal;
+
+k) Receber e encaminhar os pedidos de detenção provisória que devam ser executados em processos de extradição, nos termos da Lei n.º 144/99, de 31 de agosto, na sua redação atual;
+
+l) Garantir a operacionalidade dos mecanismos em matéria de coadjuvação às autoridades judiciárias na cooperação judiciária internacional em matéria penal, no âmbito da Organização Internacional de Polícia Criminal (OIPC/Interpol), da Europol e de outros organismos internacionais da mesma natureza.
 
 3 - A coordenação do PUC-CPI é assegurada, rotativamente, por cada um dos coordenadores de gabinete do Gabinete de Gestão, nesta função denominado coordenador-geral.
 
@@ -39,5 +43,7 @@ e) Gabinete de Informações de Passageiros.
 5 - O funcionamento ininterrupto do PUC-CPI é assegurado, em regime de turnos, por elementos da Guarda Nacional Republicana, da Polícia de Segurança Pública, da Polícia Judiciária, do Serviço de Estrangeiros e Fronteiras e, no âmbito do Gabinete de Informações de Passageiros, igualmente por elementos da Autoridade Tributária e Aduaneira, podendo ainda integrar um elemento de ligação da Polícia Marítima, nos termos do n.º 4 do artigo 3.º da Lei n.º 21/2019, de 25 de fevereiro.
 
 6 - Os procedimentos internos do PUC-CPI são fixados em regulamento a aprovar pelo Secretário-Geral do Sistema de Segurança Interna, sob proposta do coordenador-geral, ouvidos os demais coordenadores.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 8/2023 - Diário da República n.º 22/2023, Série I de 2023-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2023-206767450), em vigor a partir de 2023-02-01
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 122/2021 - Diário da República n.º 252/2021, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2021-176800371), em vigor a partir de 2021-12-31
