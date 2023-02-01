@@ -18,9 +18,9 @@ e) A Direção-Geral de Política do Mar;
 
 f) A Comissão Técnica do Registo Internacional de Navios da Madeira.
 
-4 - O Ministro da Economia e do Mar, conjuntamente com o Ministro das Infraestruturas e da Habitação e com a Ministra da Agricultura e da Alimentação, exerce a direção sobre a Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos, em razão das matérias relacionadas com as respetivas áreas.
+4 - O Ministro da Economia e do Mar, conjuntamente com o Ministro das Infraestruturas e com a Ministra da Agricultura e da Alimentação, exerce a direção sobre a Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos em razão das matérias relacionadas com as respetivas áreas.
 
-5 - O Ministro da Economia e do Mar exerce a direção sobre o Gabinete de Investigação de Acidentes Marítimos e da Autoridade para a Meteorologia Aeronáutica, em coordenação com o Ministro das Infraestruturas e da Habitação e com a Ministra da Agricultura e da Alimentação.
+5 - O Ministro da Economia e do Mar exerce a direção sobre o Gabinete de Investigação de Acidentes Marítimos e da Autoridade para a Meteorologia Aeronáutica, em coordenação com o Ministro das Infraestruturas e com a Ministra da Agricultura e da Alimentação.
 
 6 - O Ministro da Economia e do Mar exerce a direção sobre a Autoridade de Segurança Alimentar e Económica, em coordenação com a Ministra da Agricultura e da Alimentação, no que diz respeito às suas áreas de competência.
 
@@ -48,7 +48,7 @@ g) As Entidades Regionais de Turismo.
 
 11 - O Ministro da Economia e do Mar, conjuntamente com a Ministra da Agricultura e da Alimentação, exerce a superintendência e tutela sobre o Instituto Português do Mar e da Atmosfera, I. P., em coordenação com a Ministra da Ciência, Tecnologia e Ensino Superior e com o Ministro do Ambiente e da Ação Climática.
 
-12 - O Ministro da Economia e do Mar exerce a tutela sobre a Escola Superior Náutica Infante D. Henrique, em coordenação com a Ministra da Ciência, Tecnologia e Ensino Superior e com o Ministro das Infraestruturas e da Habitação.
+12 - O Ministro da Economia e do Mar exerce a tutela sobre a Escola Superior Náutica Infante D. Henrique, em coordenação com a Ministra da Ciência, Tecnologia e Ensino Superior e com o Ministro das Infraestruturas.
 
 13 - O Ministro da Economia e do Mar coordena a Comissão Interministerial para os Assuntos do Mar e substitui o Primeiro-Ministro na respetiva presidência, nas suas ausências e impedimentos.
 
@@ -68,6 +68,8 @@ g) As Entidades Regionais de Turismo.
 
 21 - Sem prejuízo dos poderes legalmente conferidos ao Conselho de Ministros e ao Ministro das Finanças, o Ministro da Economia e do Mar exerce as competências que lhe são conferidas por lei sobre as entidades do setor empresarial do Estado, no domínio das matérias referidas no n.º 1.
 
-22 - O Ministro da Economia e do Mar exerce ainda os poderes que lhe são conferidos pelos n.os 5 e 6 do artigo 14.º, pelo n.º 7 do artigo 15.º, pelo n.º 5 do artigo 17.º, pelos n.os 10 e 13 do artigo 22.º, pelo n.º 6 do artigo 23.º, pelos n.os 6 e 7 do artigo 24.º, pela alínea c) do n.º 4 e pelo n.º 6 do artigo 27.º e pelo n.º 3 do artigo 29.º
+22 - O Ministro da Economia e do Mar exerce ainda os poderes que lhe são conferidos pelos n.os 5 e 6 do artigo 14.º, pelo n.º 7 do artigo 15.º, pelo n.º 5 do artigo 17.º, pelos n.os 10 e 13 do artigo 22.º, pelo n.º 6 do artigo 23.º, pelos n.os 6 e 7 do artigo 24.º, pela alínea b) do n.º 4 e pelo n.º 6 do artigo 27.º e pelo n.º 3 do artigo 29.º
 
 > Nota: [Artigo 4.º, Decreto-Lei n.º 7/2023 - Diário da República n.º 20/2023, Série I de 2023-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2023-206618939) A redação dada pelo presente decreto-lei produz efeitos, nas partes relativas aos membros do Governo a que digam respeito, a partir da data da respetiva nomeação, considerando-se ratificados todos os atos entretanto praticados e cuja regularidade dependa da sua conformidade com o presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2023 - Diário da República n.º 20/2023, Série I de 2023-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2023-206618939), em vigor a partir de 2023-02-01

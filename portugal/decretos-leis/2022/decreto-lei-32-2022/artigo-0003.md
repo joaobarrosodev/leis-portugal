@@ -12,7 +12,7 @@
 
 6 - A Ministra da Justiça é coadjuvada no exercício das suas funções pelo Secretário de Estado Adjunto e da Justiça e pelo Secretário de Estado da Justiça.
 
-7 - O Ministro das Finanças é coadjuvado no exercício das suas funções pela Secretária de Estado do Orçamento, pelo Secretário de Estado das Finanças, pelo Secretário de Estado dos Assuntos Fiscais e pela Secretária de Estado do Tesouro.
+7 - O Ministro das Finanças é coadjuvado no exercício das suas funções pela Secretária de Estado do Orçamento, pelo Secretário de Estado das Finanças, pelo Secretário de Estado dos Assuntos Fiscais e pelo Secretário de Estado do Tesouro.
 
 8 - A Ministra Adjunta e dos Assuntos Parlamentares é coadjuvada no exercício das suas funções pela Secretária de Estado da Igualdade e Migrações e pelo Secretário de Estado da Juventude e do Desporto.
 
@@ -28,15 +28,21 @@
 
 14 - O Ministro da Saúde é coadjuvado no exercício das suas funções pela Secretária de Estado da Promoção da Saúde e pelo Secretário de Estado da Saúde.
 
-15 - O Ministro do Ambiente e da Ação Climática é coadjuvado no exercício das suas funções pelo Secretário de Estado do Ambiente e da Energia, pelo Secretário de Estado da Conservação da Natureza e Florestas e pelo Secretário de Estado da Mobilidade Urbana.
+15 - O Ministro do Ambiente e da Ação Climática é coadjuvado no exercício das suas funções pela Secretária de Estado da Energia e Clima, pelo Secretário de Estado do Ambiente, pelo Secretário de Estado da Conservação da Natureza e Florestas e pelo Secretário de Estado da Mobilidade Urbana.
 
-16 - O Ministro das Infraestruturas e da Habitação é coadjuvado no exercício das suas funções pelo Secretário de Estado das Infraestruturas e pela Secretária de Estado da Habitação.
+16 - O Ministro das Infraestruturas é coadjuvado no exercício das suas funções pelo Secretário de Estado das Infraestruturas.
 
-17 - A Ministra da Coesão Territorial é coadjuvada no exercício das suas funções pela Secretária de Estado do Desenvolvimento Regional e pelo Secretário de Estado da Administração Local e Ordenamento do Território.
+17 - A Ministra da Habitação é coadjuvada no exercício das suas funções pela Secretária de Estado da Habitação.
 
-18 - A Ministra da Agricultura e da Alimentação é coadjuvada no exercício das suas funções pelo Secretário de Estado da Agricultura e pela Secretária de Estado das Pescas.
+18 - A Ministra da Coesão Territorial é coadjuvada no exercício das suas funções pela Secretária de Estado do Desenvolvimento Regional e pelo Secretário de Estado da Administração Local e Ordenamento do Território.
+
+19 - A Ministra da Agricultura e da Alimentação é coadjuvada no exercício das suas funções pela Secretária de Estado das Pescas.
+
+> Nota: [Artigo 4.º, Decreto-Lei n.º 7/2023 - Diário da República n.º 20/2023, Série I de 2023-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2023-206618939) A redação dada pelo presente decreto-lei produz efeitos, nas partes relativas aos membros do Governo a que digam respeito, a partir da data da respetiva nomeação, considerando-se ratificados todos os atos entretanto praticados e cuja regularidade dependa da sua conformidade com o presente decreto-lei.
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 65/2022 - Diário da República n.º 188/2022, Série I de 2022-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2022-201509739) As alterações introduzidas ao presente artigo produzem efeitos, na parte relativa aos membros do Governo a que diga respeito, a partir de 16 de setembro, considerando-se ratificados todos os atos entretanto praticados e cuja regularidade dependa da sua conformidade com o Decreto-Lei n.º 65/2022.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2023 - Diário da República n.º 20/2023, Série I de 2023-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2023-206618939), em vigor a partir de 2023-02-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 86/2022 - Diário da República n.º 246/2022, Série I de 2022-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2022-205199886), em vigor a partir de 2022-12-28, produz efeitos a partir de 2022-12-02
 

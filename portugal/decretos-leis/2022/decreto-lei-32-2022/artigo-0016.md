@@ -20,6 +20,8 @@ f) A Inspeção-Geral da Administração Interna.
 
 4 - O Ministro da Administração Interna exerce a tutela sobre o Instituto Superior de Ciências Policiais e de Segurança Interna, em coordenação com a Ministra da Ciência, Tecnologia e Ensino Superior no que respeita às matérias de ensino e investigação.
 
-5 - O Ministro da Administração Interna exerce ainda os poderes que lhe são conferidos pelo n.º 8 do artigo 15.º, pelos n.os 9 e 10 do artigo 19.º e pela alínea c) do n.º 4 do artigo 27.º
+5 - O Ministro da Administração Interna exerce ainda os poderes que lhe são conferidos pelo n.º 8 do artigo 15.º, pelos n.os 9 e 10 do artigo 19.º e pela alínea b) do n.º 4 do artigo 27.º
 
 > Nota: [Artigo 4.º, Decreto-Lei n.º 7/2023 - Diário da República n.º 20/2023, Série I de 2023-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2023-206618939) A redação dada pelo presente decreto-lei produz efeitos, nas partes relativas aos membros do Governo a que digam respeito, a partir da data da respetiva nomeação, considerando-se ratificados todos os atos entretanto praticados e cuja regularidade dependa da sua conformidade com o presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2023 - Diário da República n.º 20/2023, Série I de 2023-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2023-206618939), em vigor a partir de 2023-02-01

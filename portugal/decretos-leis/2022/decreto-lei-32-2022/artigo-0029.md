@@ -18,7 +18,7 @@ f) Autoridade de Gestão do Programa Operacional Mar 2020.
 
 3 - A Ministra da Agricultura e da Alimentação exerce a direção sobre a Autoridade de Gestão do Programa Operacional Mar 2020 (Mar 2020), em coordenação com o Ministro da Economia e do Mar, no que respeita a matérias relacionadas com a política marítima integrada.
 
-4 - A Ministra da Agricultura e da Alimentação exerce, conjuntamente com o Ministro da Economia e do Mar e com o Ministro das Infraestruturas e da Habitação, a direção sobre a Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos, em razão das matérias relacionadas com as respetivas áreas.
+4 - A Ministra da Agricultura e da Alimentação exerce, conjuntamente com o Ministro da Economia e do Mar e com o Ministro das Infraestruturas, a direção sobre a Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos em razão das matérias relacionadas com as respetivas áreas.
 
 5 - A Ministra da Agricultura e da Alimentação exerce a superintendência e tutela sobre:
 
@@ -46,6 +46,6 @@ b) O Instituto dos Vinhos do Douro e do Porto, I. P.
 
 15 - A Ministra da Agricultura e da Alimentação exerce ainda os poderes que lhe são conferidos pelo n.º 6 do artigo 14.º, pelos n.os 5 e 6 do artigo 20.º e pelo n.º 5 do artigo 26.º
 
-> Nota: [Artigo 4.º, Decreto-Lei n.º 49/2023 - Diário da República n.º 126/2023, Série I de 2023-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2023-215034449) A revogação da alínea d) do n.º 2 do presente artigo entra em vigor na data de entrada em vigor da portaria que aprova os estatutos da respetiva CCDR, I. P.
-
 > Nota: [Artigo 4.º, Decreto-Lei n.º 7/2023 - Diário da República n.º 20/2023, Série I de 2023-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2023-206618939) A redação dada pelo presente decreto-lei produz efeitos, nas partes relativas aos membros do Governo a que digam respeito, a partir da data da respetiva nomeação, considerando-se ratificados todos os atos entretanto praticados e cuja regularidade dependa da sua conformidade com o presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2023 - Diário da República n.º 20/2023, Série I de 2023-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2023-206618939), em vigor a partir de 2023-02-01

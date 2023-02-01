@@ -62,7 +62,9 @@
 
 [Artigo 26.º — Ambiente e Ação Climática](artigo-0026.md)
 
-[Artigo 27.º — Infraestruturas e Habitação](artigo-0027.md)
+[Artigo 27.º — Infraestruturas](artigo-0027.md)
+
+[Artigo 27.º-A — Habitação](artigo-0027-a.md)
 
 [Artigo 28.º — Coesão Territorial](artigo-0028.md)
 
