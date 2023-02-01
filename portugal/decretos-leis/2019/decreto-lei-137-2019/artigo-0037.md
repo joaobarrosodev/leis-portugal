@@ -2,7 +2,7 @@
 
 À USIC compete:
 
-a) Instalar, explorar e manter os sistemas de telecomunicações da PJ, bem como garantir a sua interligação às redes da Organização Internacional de Polícia Criminal (OIPC/INTERPOL), da EUROPOL e de outros organismos internacionais da mesma natureza;
+a) Instalar, explorar e manter os sistemas de telecomunicações da PJ;
 
 b) Desenvolver, gerir e proceder à manutenção dos sistemas de informação da PJ, equipamentos especiais e respetivas redes de comunicação;
 
@@ -17,3 +17,5 @@ f) Garantir os algoritmos de encriptação das comunicações;
 g) Assegurar o controlo do sistema de interceções de comunicações, nos termos do disposto no artigo 27.º da Lei n.º 53/2008, de 29 de agosto, na sua redação atual; e
 
 h) Administrar os equipamentos e recursos necessários ao funcionamento dos sistemas de recolha e obtenção de prova, nos termos do disposto nos artigos 187.º a 189.º do Código de Processo Penal e na Lei de Segurança Interna.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2023 - Diário da República n.º 22/2023, Série I de 2023-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2023-206767450), em vigor a partir de 2023-02-01

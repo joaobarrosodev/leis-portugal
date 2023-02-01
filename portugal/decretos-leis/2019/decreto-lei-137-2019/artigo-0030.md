@@ -4,7 +4,7 @@
 
 2 - A UNCT tem competências em matéria de prevenção, deteção, investigação criminal e de coadjuvação das autoridades judiciárias relativamente aos seguintes crimes e outros cuja competência lhe seja atribuída pelo diretor nacional:
 
-a) Terrorismo, terrorismo internacional, organizações terroristas, financiamento do terrorismo e, em articulação com a UNC3T, de ciberterrorismo;
+a) Infrações terroristas, infrações relacionadas com um grupo terrorista, infrações relacionadas com atividades terroristas e financiamento do terrorismo e, em articulação com a UNC3T, de ciberterrorismo;
 
 b) Contra a segurança do Estado, com exceção dos que respeitem ao processo eleitoral;
 
@@ -41,3 +41,5 @@ b) Apresentar ao diretor nacional o resultado das análises táticas e estratég
 c) Proceder, em conjugação com a UIC, à recolha e tratamento de dados estatísticos no âmbito da sua competência material; e
 
 d) Representar a PJ, no plano operacional, na Unidade de Coordenação Antiterrorismo.
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 2/2023 - Diário da República n.º 11/2023, Série I de 2023-01-16](https://diariodarepublica.pt/dr/detalhe/lei/2-2023-206158533), em vigor a partir de 2023-02-15

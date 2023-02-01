@@ -4,6 +4,8 @@
 
 2 - Compete ainda à PJ:
 
-a) Assegurar o funcionamento do gabinete nacional da INTERPOL e da unidade nacional da EUROPOL para efeitos da partilha de informação, nos termos do artigo 12.º da Lei da Organização de Investigação Criminal, aprovada pela Lei n.º 49/2008, de 27 de agosto, na sua redação atual, e do artigo 23.º-A da Lei n.º 53/2008, de 29 de agosto, na sua redação atual;
+a) [Revogada.]
 
 b) Assegurar a execução do controlo do sistema de interceções de comunicações, nos termos do disposto no artigo 27.º da Lei n.º 53/2008, de 8 de agosto, na sua redação atual.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 8/2023 - Diário da República n.º 22/2023, Série I de 2023-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2023-206767450), em vigor a partir de 2023-02-01
