@@ -112,6 +112,8 @@
 
 #### Secção III — Órgãos
 
+[Artigo 43.º — Órgãos](artigo-0043.md)
+
 ##### Subsecção I — Diretor executivo e conselho clínico e de saúde
 
 [Artigo 44.º — Designação do diretor executivo](artigo-0044.md)
@@ -181,6 +183,8 @@
 [Artigo 67.º — Tutela setorial e financeira](artigo-0067.md)
 
 #### Secção III — Órgãos
+
+[Artigo 68.º — Órgãos](artigo-0068.md)
 
 ##### Subsecção I — Órgãos de administração
 
@@ -279,6 +283,8 @@
 [Artigo 105.º — Norma revogatória](artigo-0105.md)
 
 [Artigo 106.º — Entrada em vigor e produção de efeitos](artigo-0106.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 3 do artigo 63.º)](anexo-i/anexo.md)
 
