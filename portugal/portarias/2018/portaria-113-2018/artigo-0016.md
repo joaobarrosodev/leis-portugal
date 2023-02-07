@@ -26,4 +26,10 @@ h) Cumprir os normativos legais em matéria de contratação pública relativame
 
 5 - O disposto nos n.os 1 e 2 é aplicável, com as necessárias adaptações, às entidades requerentes das ajudas à monitorização, avaliação e publicidade.
 
+6 - Excecionalmente, para o ano letivo 2022/2023, a data-limite prevista no n.º 1 do presente artigo é prorrogada até 1 de março de 2023.
+
+7 - Excecionalmente, para o ano letivo 2022/2023, a data-limite prevista no n.º 4 do presente artigo é prorrogada até 15 de março de 2023.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 40/2023 - Diário da República n.º 26/2023, Série I de 2023-02-06](https://diariodarepublica.pt/dr/detalhe/portaria/40-2023-207062784), em vigor a partir de 2023-02-07, produz efeitos a partir de 2022-08-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 94/2019 - Diário da República n.º 62/2019, Série I de 2019-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/94-2019-121665683), em vigor a partir de 2019-03-29, produz efeitos a partir de 2018-05-01

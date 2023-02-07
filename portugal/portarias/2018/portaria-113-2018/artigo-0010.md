@@ -10,4 +10,10 @@ b) Medidas destinadas a promover o conhecimento das crianças sobre a agricultur
 
 3 - As medidas escolares devem ser acessíveis a todos os alunos e a sua aplicação é obrigatória em todos os anos letivos abrangidos pelo regime escolar.
 
-4 - O regime escolar abrange, ainda, uma medida de âmbito nacional, designada medida educativa nacional, a implementar através de concurso público, cujo caderno de encargos é definido conjuntamente pelo Gabinete de Planeamento, Políticas e Administração Geral (GPP), pelo Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.), pela Direção-Geral de Educação e pela Direção-Geral da Saúde, e divulgado nos respetivos sítios da Internet.
+4 - O regime escolar abrange, ainda, uma medida de âmbito nacional, designada "medida educativa nacional", a implementar através de candidatura, a submeter na área reservada do portal do Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.).
+
+5 - Para efeitos de candidatura ao apoio previsto no número anterior, é publicitado aviso de candidatura definido conjuntamente pelo Gabinete de Planeamento, Políticas e Administração Geral (GPP), pelo IFAP, I. P., pela Direção-Geral de Educação (DGE) e pela Direção-Geral da Saúde (DGS) e é divulgado nos respetivos sítios da Internet.
+
+6 - O GPP, em conjunto com o IFAP, I. P., estabelecem as regras de elegibilidade para a aprovação das candidaturas apresentadas ao abrigo do n.º 4 do presente artigo, as quais são publicitadas em conjunto com o aviso de abertura de candidaturas referido no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 40/2023 - Diário da República n.º 26/2023, Série I de 2023-02-06](https://diariodarepublica.pt/dr/detalhe/portaria/40-2023-207062784), em vigor a partir de 2023-02-07, produz efeitos a partir de 2022-08-01
