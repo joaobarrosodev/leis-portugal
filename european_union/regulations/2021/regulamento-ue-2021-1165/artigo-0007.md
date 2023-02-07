@@ -1,0 +1,5 @@
+###### Artigo 7.º — Ingredientes de origem agrícola não biológicos utilizáveis na produção de géneros alimentícios biológicos transformados
+
+Para efeitos do disposto no artigo 24.º, n.º 2, alínea b), do Regulamento (UE) 2018/848, apenas os ingredientes de origem agrícola não biológicos enumerados no anexo V, parte B, do presente regulamento podem ser utilizados na produção de géneros alimentícios biológicos transformados, desde que a sua utilização seja conforme com as disposições aplicáveis do direito da União e, se for o caso, com as disposições nacionais baseadas no direito da União.
+
+O disposto no primeiro parágrafo não obsta a que tenham de ser cumpridos os requisitos pormenorizados para a produção biológica de géneros alimentícios transformados, estabelecidos no anexo II, parte IV, secção 2, do Regulamento (UE) 2018/848. O primeiro parágrafo não se aplica, nomeadamente, aos ingredientes de origem agrícola não biológicos utilizados como aditivos alimentares ou auxiliares tecnológicos ou como substâncias ou produtos referidos no anexo II, parte IV, ponto 2.2.2, do Regulamento (UE) 2018/848.
