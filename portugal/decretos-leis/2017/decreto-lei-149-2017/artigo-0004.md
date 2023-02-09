@@ -1,8 +1,8 @@
 ###### Artigo 4.º — Direção
 
-1 - O JurisAPP é dirigido por um/a diretor/a, cargo de direção superior de 1.º grau, com possibilidade de delegação nos/as chefes das equipas multidisciplinares.
+1 - O JurisAPP é dirigido por um/a diretor/a e um/a diretor/a adjunto/a, cargos de direção superior de 1.º e 2.º grau, respetivamente, com possibilidade de delegação nos/as chefes das equipas multidisciplinares.
 
-2 - O recrutamento e provimento do/a Diretor/a é feito nos termos do regime do pessoal dirigente, de entre licenciados das áreas da ciência jurídica, de reconhecido mérito e comprovada experiência profissional adequada à função.
+2 - O recrutamento e provimento do/a diretor/a e do/a diretor/a adjunto/a é feito nos termos do regime do pessoal dirigente, de entre licenciados das áreas da ciência jurídica, de reconhecido mérito e comprovada experiência profissional adequada à função.
 
 3 - Compete ao/à diretor/a:
 
@@ -44,4 +44,6 @@ ii) Relatórios de monitorização e de avaliação sobre a harmonização de bo
 
 iii) Ações de formação especializada e novidades jurisprudenciais, doutrinais e bibliográficas de que tenha conhecimento ou que lhe sejam transmitidas pelos membros da REJURIS, com relevância para o exercício da função jurídica nos órgãos e serviços integrados na administração direta e indireta do Estado.
 
-5 - O/A diretor/a é substituído/a, nas suas faltas e impedimentos, pelo/a chefe de equipa multidisciplinar que para o efeito designar, mediante prévia comunicação dessa designação ao membro do Governo responsável pela direção do JurisAPP.
+5 - O/A diretor/a é substituído/a, nas suas faltas e impedimentos, pelo/a diretor/a adjunto/a.
+
+> Alterado pelo/a Artigo 150.º do/a [Decreto-Lei n.º 10/2023 - Diário da República n.º 28/2023, Série I de 2023-02-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2023-207177836), em vigor a partir de 2023-02-09, produz efeitos a partir de 2023-01-01
