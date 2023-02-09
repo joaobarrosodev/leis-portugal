@@ -6,8 +6,10 @@ a) Até ao limite previsto na alínea c) do n.º 1 do artigo 17.º do Decreto-Le
 
 b) Até (euro) 10 000 000,00, os membros de Governo responsáveis pelas áreas setoriais;
 
-c) Sem limite, o Conselho de Ministros.
+c) Sem limite, os membros do Governo responsáveis pelas áreas setoriais, mediante confirmação da 'Recuperar Portugal' de que a despesa corresponde aos termos contratualizados, bem como da DGO de que a despesa se encontra adequadamente inscrita nos sistemas orçamentais.
 
-2 - As competências previstas nas alíneas b) e c) do número anterior comportam a faculdade da respetiva delegação nos diretores-gerais ou equiparados e nos órgãos máximos dos serviços com autonomia administrativa, assim como nos órgãos máximos dos organismos dotados de autonomia administrativa e financeira, com ou sem personalidade jurídica, ou no membro do Governo responsável pela área setorial em causa, respetivamente, com faculdade de subdelegação.
+2 - A competência prevista na alínea b) do número anterior comporta a faculdade da respetiva delegação nos diretores-gerais ou equiparados e nos órgãos máximos dos serviços com autonomia administrativa, assim como nos órgãos máximos dos organismos dotados de autonomia administrativa e financeira, com ou sem personalidade jurídica, com faculdade de subdelegação.
 
-3 - A faculdade do Conselho de Ministros de delegar a competência que lhe é atribuída pelos números anteriores é exercida através de deliberação.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 153.º do/a [Decreto-Lei n.º 10/2023 - Diário da República n.º 28/2023, Série I de 2023-02-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2023-207177836), em vigor a partir de 2023-02-09, produz efeitos a partir de 2023-01-01
