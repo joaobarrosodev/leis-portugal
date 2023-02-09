@@ -34,7 +34,9 @@ d) A produção de dísticos, impressos, estampilhas, e outros meios fiscais, qu
 
 e) A produção de moeda metálica corrente e de coleção;
 
-f) A autenticação de artigos com metais preciosos.
+f) A autenticação de artigos com metais preciosos;
+
+g) Gerir o DIGESTO - Sistema Integrado de Tratamento da Informação Jurídica, assegurando o tratamento da informação legislativa e jurídica de base, e administrar a PCMLEX - Base de Dados Central de Informação Legislativa do DIGESTO.
 
 3 - A INCM pode ainda exercer quaisquer atividades que sejam complementares, subsidiárias ou acessórias das referidas nos números anteriores.
 
@@ -43,3 +45,5 @@ f) A autenticação de artigos com metais preciosos.
 5 - A INCM pode representar Portugal junto das instituições comunitárias ou em outras organizações ou instâncias internacionais nas áreas que integram o seu objeto social.
 
 6 - A superintendência sobre a atividade da INCM relacionada com a edição do Diário da República cabe ao Primeiro-Ministro, com faculdade de delegação.
+
+> Alterado pelo/a Artigo 148.º do/a [Decreto-Lei n.º 10/2023 - Diário da República n.º 28/2023, Série I de 2023-02-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2023-207177836), em vigor a partir de 2023-02-09, produz efeitos a partir de 2023-01-01
