@@ -2,8 +2,6 @@
 
 [Diploma](preambulo.md)
 
-[Anexo I — (a que se refere o n.º 1 do artigo 22.º)](anexo-i/anexo.md)
-
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Natureza](artigo-0002.md)
@@ -54,7 +52,7 @@
 
 [Artigo 23.º — Comandos sub-regionais de emergência e proteção civil](artigo-0023.md)
 
-[Artigo 23.º-A — Atribuições dos comandos sub-regionais de emergência e proteção civil](artigo-0023-a.md)
+[Artigo 23.º-A — Competências dos comandos sub-regionais de emergência e proteção civil](artigo-0023-a.md)
 
 [Artigo 24.º — Salas de operações e comunicações](artigo-0024.md)
 
@@ -95,5 +93,7 @@
 [Artigo 42.º — Entrada em vigor](artigo-0042.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo I — (a que se refere o n.º 1 do artigo 22.º)](anexo-i/anexo.md)
 
 [Anexo — Mapa de cargos de direção](anexo/anexo.md)
