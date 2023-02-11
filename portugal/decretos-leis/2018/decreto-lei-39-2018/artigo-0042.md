@@ -14,4 +14,6 @@
 
 7 - As instalações existentes sujeitas aos VLE referidos no n.º 5 do artigo 18.º, dispõem de dois anos para se adaptarem aos VLE previstos na portaria referida no mesmo artigo mantendo-se em vigor, até ao decurso desse prazo, os VLE fixados nos anexos IV, V e VI, da Portaria n.º 286/93, de 12 de março
 
-8 - Sem prejuízo do disposto no n.º 2 do artigo 5.º, estão dispensadas do procedimento de TEAR as instalações abrangidas pelo Decreto-Lei n.º 127/2013, de 30 de agosto, que disponham de TUA válido à data da entrada em vigor do presente decreto-lei.
+8 - [Revogada.]
+
+> Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01

@@ -1,4 +1,4 @@
-## Parte 2
+## Parte 2 — Atividades industriais
 
 Atividades industriais, com exclusão dos estabelecimentos referidos na "Parte 2-A - Estabelecimentos industriais a que se refere a alínea b) do n.º 3 do artigo 18.º" e na "Parte 2 B - Estabelecimentos industriais a que se refere a alínea a) do n.º 3 do artigo 18.º" do SIR:
 

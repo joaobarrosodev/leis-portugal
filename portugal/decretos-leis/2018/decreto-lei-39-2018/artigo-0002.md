@@ -6,11 +6,11 @@ a) Instalações de combustão, com uma potência térmica nominal igual ou supe
 
 b) Complexos constituídos por MIC novas referidas no n.º 1 da parte 1 do anexo III ao presente decreto-lei, do qual faz parte integrante, incluindo o complexo em que a potência térmica nominal total seja igual ou superior a 50 MW, exceto se esse complexo constituir uma instalação de combustão abrangida pelo capítulo III do Decreto-Lei n.º 127/2013, de 30 de agosto, na sua redação atual;
 
-c) Atividades industriais, nos termos previstos na parte 2 do anexo I ao presente decreto-lei, do qual faz parte integrante;
+c) Atividades industriais, nos termos previstos na parte 2 do anexo i do presente decreto-lei e do qual faz parte integrante, com exceção das instalações de combustão, fornos de processo e secadores com potência térmica nominal inferior a 1 MW;
 
-d) Instalações de combustão que queimem combustíveis de refinaria, isolada ou juntamente com outros combustíveis, para a produção de energia no interior de refinarias de petróleo e de gás;
+d) (Revogada.)
 
-e) Fornalhas e queimadores das atividades industriais, com uma potência térmica igual ou superior a 1 MW e inferior a 50 MW.
+e) (Revogada.)
 
 2 - Excluem-se do âmbito de aplicação do presente decreto-lei:
 
@@ -33,3 +33,5 @@ h) Os equipamentos técnicos utilizados para a propulsão de veículos, embarca�
 i) As turbinas a gás, motores a gás e motores diesel utilizados em plataformas off-shore.
 
 3 - O presente regime jurídico aplica-se subsidiariamente às instalações abrangidas pelo Decreto-Lei n.º 127/2013, de 30 de agosto, nas matérias por este não reguladas.
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01

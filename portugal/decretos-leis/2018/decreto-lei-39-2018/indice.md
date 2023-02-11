@@ -94,6 +94,10 @@
 
 [Artigo 36.º — Alteração ao anexo do Decreto-Lei n.º 75/2015, de 11 de maio](artigo-0036.md)
 
+[Artigo 37.º — Alteração ao Decreto-Lei n.º 169/2012, de 1 de agosto](artigo-0037.md)
+
+[Artigo 38.º — Alteração ao anexo IV do Decreto-Lei n.º 169/2012, de 1 de agosto](artigo-0038.md)
+
 #### Secção IV — Disposições complementares, transitórias e finais
 
 [Artigo 39.º — Articulação com a Comissão Europeia](artigo-0039.md)
@@ -108,11 +112,13 @@
 
 [Artigo 44.º — Entrada em vigor](artigo-0044.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — [a que se refere a alínea c) do artigo 2.º]
 
 [Parte 1 — Informação a fornecer pelo operador à entidade competente no âmbito do título de emissões para o ar da instalação](anexo-i/parte-1.md)
 
-[Parte 2](anexo-i/parte-2.md)
+[Parte 2 — Atividades industriais](anexo-i/parte-2.md)
 
 ## Anexo II — (a que se referem os n.os 4 e 6 do artigo 13.º, o n.º 2 do artigo 14.º, os n.os 1, 4, 5 e 8 do artigo 15.º, o n.º 2 do artigo 17.º e o n.º 1 do artigo 24.º)
 
