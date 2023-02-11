@@ -16,7 +16,7 @@
 
 2.1 - Não devem ser depositados numa instalação de armazenagem subterrânea os resíduos passíveis de transformação física, química ou biológica indesejável após deposição, incluindo os seguintes resíduos:
 
-a) Resíduos enumerados no n.º 1 do artigo 6.º;
+a) Resíduos enumerados no artigo 6.º;
 
 b) Resíduos e seus contentores que possam reagir com a água ou com as rochas hospedeiras em condições de armazenagem e produzir:
 
@@ -126,7 +126,7 @@ ii) A inexistência de riscos inaceitáveis de desenvolvimento de uma via entre 
 
 iii) A inexistência de riscos inaceitáveis que afetem a exploração da instalação.
 
-Na demonstração da segurança da exploração deve ser efetuada uma análise sistemática da exploração da instalação com base em dados específicos sobre o inventário de resíduos, a gestão da instalação e o sistema de exploração. Deve demonstrar-se que os resíduos não reagirão com as rochas de qualquer forma química ou física que possa prejudicar a resistência e impermeabilidade das rochas e pôr em perigo a própria armazenagem. Por estas razões, para além dos resíduos proibidos nos termos do n.º 1 do artigo 6.º, não devem ser admitidos os resíduos passíveis de combustão espontânea em condições de armazenagem (temperatura, humidade), produtos gasosos, resíduos voláteis e resíduos provenientes de recolhas sob a forma de misturas não identificadas.
+Na demonstração da segurança da exploração deve ser efetuada uma análise sistemática da exploração da instalação com base em dados específicos sobre o inventário de resíduos, a gestão da instalação e o sistema de exploração. Deve demonstrar-se que os resíduos não reagirão com as rochas de qualquer forma química ou física que possa prejudicar a resistência e impermeabilidade das rochas e pôr em perigo a própria armazenagem. Por estas razões, para além dos resíduos proibidos nos termos do artigo 6.º, não devem ser admitidos os resíduos passíveis de combustão espontânea em condições de armazenagem (temperatura, humidade), produtos gasosos, resíduos voláteis e resíduos provenientes de recolhas sob a forma de misturas não identificadas.
 
 Devem ser identificados incidentes especiais que possam levar ao desenvolvimento de vias entre os resíduos e a biosfera na fase de exploração. Os diferentes tipos de possíveis riscos de exploração devem ser resumidos em categorias específicas e devem ser avaliados os seus possíveis efeitos. Deve demonstrar-se que não existe nenhum risco inaceitável de rutura do confinamento. Devem prever-se medidas de emergência.
 
@@ -247,3 +247,5 @@ g) Números de identificação dos recipientes;
 h) Eventuais observações específicas.
 
 6.1.4.2 - Os atestados devem ser passados pelo produtor dos resíduos ou, não sendo possível, pelo responsável pela gestão dos resíduos.
+
+> Retificado pelo/a [Declaração de Retificação n.º 3/2021 - Diário da República n.º 14/2021, Série I de 2021-01-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-154820684), produz efeitos a partir de 2020-12-15

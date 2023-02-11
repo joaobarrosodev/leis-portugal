@@ -6,7 +6,7 @@
 
 a) Princípio da proteção da saúde pública e do ambiente;
 
-b) Princípio da promoção tendencial da universalidade e da igualdade de acesso;
+b) Princípio da promoção da universalidade, da igualdade de acesso e da coesão territorial;
 
 c) Princípio da qualidade e da continuidade do serviço e da proteção dos interesses dos utilizadores;
 
@@ -27,3 +27,7 @@ j) Princípio da estabilidade tarifária.
 3 - Sem prejuízo do disposto nos diplomas que disciplinam o regime jurídico de cada um dos serviços de gestão de resíduos urbanos, a tarifa deve assegurar a recuperação económica e financeira dos custos dos serviços em cenário de eficiência, a proteção dos interesses dos utilizadores e a qualidade do serviço.
 
 4 - A fixação da tarifa deve observar o regulamento tarifário aprovado pela entidade reguladora do setor.
+
+5 - O regulamento tarifário de gestão de resíduos estabelece medidas de discriminação positiva para os municípios dos territórios de baixa densidade, tendo em vista a aplicação de uma tarifa mais reduzida para os utilizadores domésticos desses territórios e, consequentemente, a prossecução do princípio da coesão territorial, sem prejuízo do equilíbrio financeiro dos sistemas.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), produz efeitos a partir de 2021-07-01

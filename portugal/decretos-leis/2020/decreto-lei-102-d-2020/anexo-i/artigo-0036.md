@@ -2,7 +2,7 @@
 
 1 - Os produtores e operadores de gestão de resíduos asseguram que os resíduos são recolhidos separadamente, por forma a facilitar e promover a sua gestão em observância do princípio da hierarquia dos resíduos, sem prejuízo do disposto no artigo seguinte.
 
-2 - Sem prejuízo do disposto no artigo seguinte, as entidades responsáveis pelo sistema municipal ou multimunicipal de gestão de resíduos urbanos, de acordo com as respetivas competências, operacionalizam a recolha seletiva, no mínimo, das seguintes frações de resíduos:
+2 - Sem prejuízo do disposto no artigo seguinte, os municípios, de acordo com as respetivas competências, operacionalizam a recolha seletiva, no mínimo, das seguintes frações de resíduos:
 
 a) Papel, metais, plástico e vidro;
 
@@ -20,7 +20,7 @@ g) Resíduos de construção e demolição resultantes de pequenas reparações 
 
 3 - No caso dos resíduos proveniente das origens identificadas no n.º 3 do artigo 10.º geridos pelos operadores privados, a recolha seletiva dos resíduos identificados no número anterior é também obrigatória.
 
-4 - A recolha seletiva prevista na alínea b) do n.º 2 e no n.º 2 do artigo 30.º não pode permitir a mistura com outros resíduos a não ser quando os biorresíduos sejam recolhidos em conjunto com outros resíduos com propriedades de biodegradabilidade e compostabilidade semelhantes que cumpram as normas nacionais ou europeias aplicáveis ou outras equivalentes para embalagens valorizáveis através da compostagem e biodigestão.
+4 - A recolha seletiva prevista na alínea b) do n.º 2 e no n.º 2 do artigo 30.º pode ser efetuada em conjunto com o resíduo urbano misturado, desde que se encontre devidamente acondicionada em saco ótico e segregado dos restantes, garantindo a sua adequada separação e tratamento biológico, não sendo permitida a mistura com outros resíduos.
 
 5 - A ANR elabora requisitos e/ou diretrizes de recolha seletiva específicos para os resíduos urbanos perigosos, em particular para os biorresíduos perigosos, e para os resíduos de embalagens que contenham substâncias perigosas, após auscultação dos setores com responsabilidades na matéria, nomeadamente os sistemas municipais e multimunicipais.
 
@@ -35,3 +35,5 @@ g) Resíduos de construção e demolição resultantes de pequenas reparações 
 10 - Para efeitos de cumprimento do n.º 2 e do n.º 4 pode ser estabelecida pela ANR a percentagem máxima de contaminantes em cada uma das frações para que a recolha possa ser considerada seletiva.
 
 11 - Para garantir a integridade e harmonização, a nível nacional, da mensagem constante nos equipamentos de recolha seletiva, a ANR desenvolve as normas a observar.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), produz efeitos a partir de 2021-07-01

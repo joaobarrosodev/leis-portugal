@@ -24,7 +24,7 @@ b) Assegurar a disponibilização adequada de sistemas de recolha de resíduos n
 
 c) Dispor de meios financeiros ou dos meios financeiros e organizacionais necessários para cumprir as obrigações decorrentes da responsabilidade alargada do produtor;
 
-d) Criar mecanismos de autocontrolo adequado, com auditorias independentes periódicas, para avaliar:
+Criar mecanismos de autocontrolo adequados, com auditorias independentes periódicas, para avaliar:
 
 i) A sua gestão financeira, incluindo o cumprimento dos requisitos estabelecidos nas alíneas a) e b) do número seguinte;
 
@@ -67,3 +67,5 @@ c) Limitar-se à cobertura dos custos necessários para prestar os serviços de 
 10 - Os sistemas de gestão de fluxos específicos de resíduos abrangidos pela responsabilidade alargada do produtor já criados devem tomar as medidas necessárias para garantir o cumprimento dos requisitos previstos no presente artigo até 5 de janeiro de 2023.
 
 11 - A disponibilização de informações ao público ao abrigo do presente artigo é realizada sem prejuízo da preservação da confidencialidade das informações comercialmente sensíveis em conformidade com o direito nacional e da União Europeia aplicável.
+
+> Retificado pelo/a [Declaração de Retificação n.º 3/2021 - Diário da República n.º 14/2021, Série I de 2021-01-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-154820684), produz efeitos a partir de 2020-12-15

@@ -74,7 +74,7 @@ a) [...];
 
 b) [...];
 
-c) [...];
+c) 'Aparelho' qualquer equipamento elétrico ou eletrónico definido nos termos da alínea x), que seja alimentado por pilhas ou acumuladores ou suscetível de o ser;
 
 d) [...];
 
@@ -100,7 +100,7 @@ n) [...];
 
 o) [...];
 
-p) [...];
+p) 'Distribuidor' pessoa singular ou coletiva que exerce a atividade de venda ou revenda em quantidade de bens novos ou usados a outros operadores económicos, sendo que um distribuidor pode ser considerado simultaneamente produtor do produto, se atuar como tal na aceção constante da alínea rr);
 
 q) 'Embalador', aquele que embale ou faça embalar os seus produtos, ou proceda à importação ou aquisição intracomunitária de produtos embalados, e que é responsável pela sua colocação no mercado, sendo considerado o produtor do produto para efeitos do cumprimento das obrigações previstas no presente decreto-lei;
 
@@ -174,7 +174,7 @@ uu) (Revogada.)
 
 vv) (Revogada.)
 
-ww) (Revogada.)
+ww) 'Reutilização de componentes de VFV' qualquer operação através da qual os componentes de VFV sejam utilizados para o mesmo fim para que foram concebidos;
 
 xx) [Anterior alínea pp).]
 
@@ -237,6 +237,10 @@ Artigo 7.º
 2 - (Revogado.)
 
 3 - Para efeitos do cumprimento das obrigações estabelecidas no presente decreto-lei, os embaladores que utilizam embalagens reutilizáveis ficam obrigados a gerir, individual ou coletivamente, as embalagens que colocam no mercado e os respetivos resíduos através de um sistema de reutilização de embalagens, nos termos do presente decreto-lei.
+
+4 - O Governo ouve os municípios e elabora um estudo com vista a definir um mecanismo de compensação dos sistemas municipais e multimunicipais de gestão de resíduos pelos resíduos de embalagens depositados nos respetivos equipamentos de recolha seletiva que não caibam no âmbito da sua responsabilidade.
+
+5 - Até 31 de dezembro de 2022, o Governo apresenta à Assembleia da República um relatório do estudo referido no número anterior.
 
 Artigo 9.º
 
@@ -304,7 +308,7 @@ h) Estratégia no âmbito da prevenção da produção de resíduos;
 
 i) Circuito económico concebido para o tratamento, evidenciando os termos da relação entre o produtor o embalador ou o fornecedor de embalagens de serviço, conforme aplicável, e os operadores económicos envolvidos.
 
-15 - A APA, I. P., e a DGAE emitem parecer conjunto sobre o requerimento previsto no n.º 9, dirigido aos membros do Governo responsáveis pelas áreas da economia e do ambiente, no prazo máximo de 120 dias consecutivos, mediante parecer prévio das Regiões Autónomas.
+15 - A APA, I. P., e a DGAE emitem parecer conjunto sobre o requerimento previsto no n.º 13, dirigido aos membros do Governo responsáveis pelas áreas da economia e do ambiente, no prazo máximo de 120 dias consecutivos, mediante parecer prévio das regiões autónomas.
 
 16 - No caso de se tratar de requerimento para renovação de licença, o prazo previsto no número anterior é de 90 dias consecutivos.
 
@@ -356,7 +360,7 @@ Artigo 11.º
 
 2 - A entidade gestora é constituída obrigatoriamente pelos produtores do produto ou embaladores no caso do fluxo específico das embalagens, cuja representatividade não deve ser inferior a 70 %, ou por entidades por eles constituídas nas quais a sua representatividade não seja inferior à referida, e não pode integrar entidades com atividade suscetível de gerar conflitos de interesses com as funções da entidade gestora, nomeadamente operadores de gestão de resíduos.
 
-3 - A entidade gestora não pode deter participação no capital social de outras entidades.
+3 - A entidade gestora não pode deter participação no capital social de outras entidades, devendo, caso detenha participações desta natureza, extingui-las no prazo de 180 dias a contar da entrada em vigor do presente diploma.
 
 4 - (Anterior n.º 3.)
 
@@ -368,7 +372,11 @@ Artigo 11.º
 
 8 - A caução prevista no número anterior é constituída de acordo com o modelo aprovado e divulgado no sítio na Internet da APA, I. P.
 
-9 - Caso os resultados líquidos positivos da entidade gestora ultrapassem o limite definido para as reservas, devem os mesmos ser utilizados na diminuição da prestação financeira suportada pelos produtores do produto, pelos embaladores ou pelos fornecedores de embalagens de serviço.
+9 - Caso os resultados líquidos positivos da entidade gestora ultrapassem o limite definido para as reservas, devem os mesmos ser utilizados:
+
+a) Na diminuição da prestação financeira suportada pelos produtores do produto, embaladores ou fornecedores de embalagens de serviço, nos casos em que se encontre assegurado o cumprimento das metas previstas na respetiva licença;
+
+b) Em ações especificamente direcionadas ao cumprimento das metas previstas na respetiva licença, nos casos em que não se encontre assegurado, devendo apresentar à APA, I. P., e à DGAE o respetivo plano de ações para aprovação.
 
 10 - A entidade gestora deve ter implementado um sistema de contabilidade de gestão, que deve permitir a separação entre fluxos quando aquela tenha licença para a gestão de mais do que um fluxo específico, por forma a assegurar a adequada prestação de contas nos termos exigidos pelas licenças.
 
@@ -376,7 +384,7 @@ Artigo 11.º
 
 12 - (Anterior n.º 8.)
 
-13 - Com vista ao cumprimento dos objetivos e metas de gestão, os sistemas integrados devem tendencialmente evoluir no sentido de garantir a gestão financeira e operacional dos resíduos, em que a entidade gestora assume a posse dos resíduos, sendo estes obrigatoriamente encaminhados para os operadores de gestão de resíduos através de procedimentos concursais que observem os princípios da transparência, da igualdade e da concorrência, devendo ser publicitados no sítio na Internet da entidade gestora:
+13 - Com vista ao cumprimento dos objetivos e metas de gestão, os sistemas integrados devem tendencialmente evoluir no sentido de garantir a gestão financeira e operacional dos resíduos, em que a entidade gestora assume a informação e monitorização do circuito da gestão dos resíduos, sendo estes obrigatoriamente encaminhados para os operadores de gestão de resíduos através de procedimentos concursais que observem os princípios da transparência, da igualdade e da concorrência, com inclusão e evidência obrigatórias de critérios e vantagens ambientais e económicas, devendo ser publicitados no sítio na Internet da entidade gestora:
 
 a) O anúncio dos procedimentos concursais e dos termos dos mesmos;
 
@@ -386,9 +394,11 @@ b) Após validação por uma entidade independente, os resultados dos procedimen
 
 15 - (Anterior n.º 11.)
 
-16 - Para efeitos de gestão operacional dos resíduos, a entidade gestora pode efetuar, direta ou indiretamente, a recolha, o transporte e a armazenagem e triagem preliminares dos resíduos provenientes da sua rede de recolha própria, na medida em que são detentores dos mesmos, em cumprimento das disposições legais aplicáveis e sem prejuízo do disposto no artigo 24.º, com vista ao seu envio para tratamento adequado.
+16 - Os critérios mínimos a observar pelos procedimentos concursais previstos no n.º 13 são estabelecidos pela APA, I. P., e pela DGAE, para cada fluxo específico, ouvidas as entidades gestoras, as associações representativas dos operadores de gestão de resíduos e demais entidades que se entenda relevante consultar.
 
-17 - (Anterior n.º 12.)
+17 - (Anterior n.º 16.)
+
+18 - (Anterior n.º 17.)
 
 Artigo 12.º
 
@@ -410,7 +420,7 @@ f) [...];
 
 g) [...];
 
-h) Despender anualmente uma verba em ações de sensibilização, comunicação e educação e em projetos de investigação e desenvolvimento, correspondente a uma percentagem dos rendimentos provenientes das prestações financeiras orçamentadas para esse ano;
+h) Despender anualmente uma verba em ações de sensibilização, comunicação e educação, em projetos de investigação e desenvolvimento, e em ações de reutilização e preparação para reutilização, correspondente a uma percentagem dos rendimentos provenientes das prestações financeiras orçamentadas para esse ano;
 
 i) Remeter à APA, I. P., e à DGAE o relatório anual de atividade, em formato digital, até 15 de abril do ano imediato àquele a que se reporta, demonstrativo das ações levadas a cabo e dos resultados obtidos no âmbito das obrigações previstas na sua licença, o qual deve conter pelo menos os elementos constantes da lista publicada nos sítios na Internet da APA, I. P., e da DGAE, e ser acompanhado do relatório e contas, após aprovação em assembleia geral de acionistas, devidamente auditado, bem como do relatório resumo;
 
@@ -430,11 +440,27 @@ p) Informar a APA, I. P., e a DGAE das situações de cessação de contratos co
 
 2 - [...].
 
-3 - Parte da verba a despender em ações de sensibilização, comunicação e educação referida na alínea h) do n.º 1 é destinada, até um máximo de 30 %, a ações de sensibilização, comunicação e educação concertadas entre as entidades gestoras do mesmo fluxo específico de resíduos e aprovadas pela DGAE e pela APA, I. P., nos termos a definir nas respetivas licenças.
+3 - Parte da verba destinada a ações de sensibilização, comunicação e educação, referida na alínea h) do n.º 1, é destinada, num mínimo de 30 %, a ações de sensibilização, comunicação e educação concertadas entre as entidades gestoras do mesmo fluxo específico de resíduos e aprovadas pela DGAE e pela APA, I. P., nos termos a definir nas respetivas licenças.
 
-4 - Para efeitos da alínea l) do n.º 1, a APA, I. P., determina anualmente, em articulação com a DGAE, o universo de produtores, embaladores e fornecedores de embalagens de serviço a auditar, com base em critérios mínimos a publicitar no seu sítio na Internet.
+4 - A DGAE e a APA, I. P., publicam os critérios de elegibilidade, relativos às ações e/ou projetos de sensibilização, comunicação e educação, de investigação e desenvolvimento e de prevenção a desenvolver pelas entidades gestoras, a observar pelos respetivos planos previstos nas licenças.
 
-5 - Os membros do Governo responsáveis pelas áreas da economia e do ambiente, sob proposta da DGAE e da APA, I. P., podem determinar que uma entidade gestora cumpra prazos diferentes daqueles a que se referem as alíneas i), j) e m) do n.º 1 e o n.º 4 do artigo 18.º, no âmbito de um pedido de renúncia à licença apresentado pela mesma ou de outras formas de cessação da vigência da licença.
+5 - (Anterior n.º 4.)
+
+6 - (Anterior n.º 5.)
+
+7 - O Governo aprova legislação para integrar os seguintes fluxos de resíduos em sistemas de responsabilidade alargada do produtor:
+
+a) Óleos alimentares, até 31 de dezembro de 2022;
+
+b) Têxteis, até 31 de dezembro de 2024;
+
+c) E outros, até 31 de dezembro de 2026.
+
+8 - Os sistemas de responsabilidade alargada do produtor previstos no número anterior entram em funcionamento, para cada fluxo de resíduos, dois anos após as datas indicadas no número anterior.
+
+9 - O Governo elabora e apresenta à Assembleia da República, até 31 de dezembro de 2022, um estudo de análise dos benefícios ambientais e de melhoria de desempenho do setor dos resíduos, da introdução de um sistema de verificação e autentificação da durabilidade dos bens têxteis, nomeadamente do vestuário, e da introdução de um sistema de regulamentação sobre os mesmos no sentido de promover a sua durabilidade, podendo, no caso de esta se verificar, excluí-los das obrigações da alínea b) do n.º 7.
+
+10 - O Governo elabora e apresenta à Assembleia da República, até 31 de dezembro de 2022, um estudo de análise dos benefícios ambientais e de melhoria de desempenho do setor dos resíduos sobre a possibilidade de criação de sistemas de responsabilidade alargada do produtor nos fluxos dos RCD, biorresíduos e outros fluxos que considere necessários.
 
 Artigo 13.º
 
@@ -510,7 +536,7 @@ Artigo 14.º
 
 6 - A não apresentação da declaração prevista no número anterior determina, quando aplicável, a obrigatoriedade de liquidação dos valores de prestação financeira em causa.
 
-7 - Sem prejuízo do disposto no n.º 10, os produtores e distribuidores discriminam ao longo da cadeia, nas transações entre operadores económicos, num item específico a consagrar na respetiva fatura, o valor correspondente à prestação financeira fixada a favor da entidade gestora.
+7 - Sem prejuízo do disposto nos n.os 9 e 10, os produtores e distribuidores discriminam ao longo da cadeia, nas transações entre operadores económicos, num item específico a consagrar na respetiva fatura, o valor correspondente à prestação financeira fixada a favor da entidade gestora.
 
 8 - (Anterior n.º 7.)
 
@@ -822,11 +848,19 @@ d) Ser claramente identificado na embalagem e ou no suporte utilizado para a ind
 
 16 - Em linha com as melhores práticas a nível internacional e no sentido de melhorar o desempenho ambiental dos sistemas de reutilização de embalagens, os produtores de um mesmo setor devem privilegiar embalagens normalizadas.
 
+17 - Até 2030, 30 % das embalagens colocadas anualmente no mercado, independentemente do material em que são produzidas, são reutilizáveis.
+
+18 - O Governo regulamenta a estatuição prevista no número anterior, até 2025, garantindo a sua aplicação às empresas a partir de um determinado número de embalagens colocadas no mercado e com escalões crescentes para a sua aplicação.
+
 Artigo 23.º-B
 
 Áreas dedicadas a bebidas em embalagens reutilizáveis e a produtos a granel
 
-As grandes superfícies comerciais devem destinar áreas devidamente assinaladas dedicadas ao comércio de bebidas em embalagens reutilizáveis e de produtos a granel.
+1 - (Anterior corpo do artigo.)
+
+2 - Nas grandes superfícies comerciais, as bebidas são disponibilizadas em embalagens reutilizáveis sempre que exista essa oferta no mercado, no mesmo formato/capacidade, em embalagens primárias reutilizáveis e identificadas em conformidade.
+
+3 - Nas áreas de venda de produtos a granel, o consumidor tem o direito a usar as suas próprias embalagens, desde que adequadas para o armazenamento e o transporte do produto.
 
 Artigo 23.º-C
 
@@ -869,6 +903,8 @@ d) [Anterior alínea b).]
 3 - [...].
 
 4 - Sem prejuízo do disposto no número anterior e com o objetivo de evitar a colocação no mercado de embalagens supérfluas, é proibida a disponibilização gratuita de sacos de caixa, isto é, sacos com ou sem pega, incluindo bolsas e cartuchos, feitos de qualquer material, que são destinados a enchimento no ponto de venda para acondicionamento ou transporte de produtos para ou pelo consumidor, com exceção dos que se destinam a enchimento no ponto de venda de produtos a granel.
+
+5 - Todos os intervenientes no comércio eletrónico, incluindo os prestadores intermediários de serviços em rede, produtores e distribuidores, devem, salvaguardando a integridade dos produtos durante o transporte e as adequadas condições para o seu consumo, privilegiar, sempre que possível, o uso de materiais e soluções ambientalmente responsáveis e contribuir ativamente para a redução do consumo de sacos e de outras embalagens utilizadas para a entrega do produto.
 
 Artigo 26.º
 
@@ -1120,6 +1156,8 @@ Artigo 55.º
 
 5 - Os fabricantes nacionais de EEE devem evidenciar à APA, I. P., e à DGAE, até 30 de abril de cada ano, as medidas tomadas no ano anterior para cumprimento do disposto no n.º 3, com o devido respeito pelo segredo comercial, industrial ou relativo à propriedade científica, e de acordo com o modelo a ser publicitado nos respetivos sítios na Internet.
 
+6 - Os fabricantes internacionais de EEE devem evidenciar à APA, I. P., e à DGAE, através de formulário, a definir por portaria do Governo, as medidas tomadas no ano anterior para cumprimento do disposto no n.º 3, sem prejuízo dos direitos de propriedade intelectual e industrial.
+
 Artigo 56.º
 
 [...]
@@ -1156,7 +1194,7 @@ Artigo 58.º
 
 1 - Os produtores, através de sistemas individuais ou integrados de gestão, devem adotar medidas para garantir um elevado nível de recolha seletiva de REEE, em especial no que respeita aos equipamentos de regulação da temperatura que contêm substâncias que empobrecem a camada de ozono e gases fluorados com efeito de estufa, às lâmpadas fluorescentes que contêm mercúrio, aos painéis fotovoltaicos, e aos equipamentos de pequenas dimensões referidos nas categorias 5 e 6 previstas nas subalíneas v) e vi) da alínea e) do n.º 1 do artigo 2.º
 
-2 - Para efeitos do disposto no número anterior, os produtores, através de sistemas individuais ou integrados de gestão, devem estruturar uma rede de recolha com vista a reduzir a eliminação de REEE sob a forma de resíduos urbanos não triados, assegurar o tratamento de todos os REEE recolhidos e incluir nos seus planos de sensibilização, comunicação e educação ações concretas com vista a priorizar a recolha seletiva dos REEE especificados no número anterior.
+2 - Para efeitos do disposto no número anterior, os produtores, através de sistemas individuais ou integrados de gestão, devem estruturar uma rede de recolha, que pode incluir formas de recolha de maior proximidade como a recolha porta-a-porta, com vista a reduzir a eliminação de REEE sob a forma de resíduos urbanos não triados, assegurar o tratamento de todos os REEE recolhidos e incluir nos seus planos de sensibilização, comunicação e educação ações concretas com vista a priorizar a recolha seletiva dos REEE especificados no número anterior.
 
 3 - O modelo de cálculo das contrapartidas financeiras previstas na alínea c) do n.º 1 do artigo 12.º, bem como as contrapartidas financeiras a prestar aos distribuidores e/ou comerciantes previstos na alínea b) do n.º 2 do artigo 13.º, e respetivos valores, são fixados por despacho dos membros do Governo responsáveis pelas áreas da economia e do ambiente, ouvida a ERSAR, as entidades gestoras dos sistemas integrados, os SGRU e demais entidades que se entenda relevante consultar, e devem atender a critérios de qualidade e eficiência.
 
@@ -1232,15 +1270,13 @@ b) A alteração da forma física de REEE, nomeadamente através de compactaçã
 
 c) A aceitação de REEE para efeitos de corte, fragmentação ou outro processamento que vise alterar a sua forma física, que não tenham sido previamente submetidos a um tratamento adequado nos termos do n.º 2 do artigo anterior;
 
-b)
+d) A aceitação de REEE fisicamente alterados que não tenham sido previamente submetidos a um tratamento adequado nos termos do n.º 2 do artigo anterior;
 
-a) A aceitação de REEE fisicamente alterados que não tenham sido previamente submetidos a um tratamento adequado nos termos do n.º 2 do artigo anterior;
+e) A comercialização, incluindo quando é usada uma técnica de venda por comunicação à distância, de peças usadas de REEE para reutilização que não sejam provenientes de operadores de desmantelamento licenciados e não sejam acompanhadas de informação sobre o número da licença do operador de proveniência;
 
-b) A comercialização, incluindo quando é usada uma técnica de venda por comunicação à distância, de peças usadas de REEE para reutilização que não sejam provenientes de operadores de desmantelamento licenciados e não sejam acompanhadas de informação sobre o número da licença do operador de proveniência;
+f) A receção de REEE classificados como perigosos por operadores de tratamento de resíduos que não atuem ao abrigo de um contrato com os respetivos sistemas individuais ou integrados de gestão previstos no n.º 1 do artigo 7.º;
 
-c) A receção de REEE classificados como perigosos por operadores de tratamento de resíduos que não atuem ao abrigo de um contrato com os respetivos sistemas individuais ou integrados de gestão previstos no n.º 1 do artigo 7.º;
-
-d) A receção de REEE provenientes de utilizadores particulares por operadores de tratamento de resíduos.
+g) A receção de REEE provenientes de utilizadores particulares por operadores de tratamento de resíduos.
 
 5 - Para além do previsto no n.º 3 do artigo 58.º, as entidades gestoras devem igualmente aplicar critérios de diferenciação aos demais operadores de tratamento, de acordo com a qualidade e integridade dos REEE, prevendo em particular os casos em que os equipamentos não contenham os componentes essenciais ou contenham outros resíduos que não sejam REEE.
 
@@ -1658,7 +1694,7 @@ d) [...];
 
 e) O incumprimento pelos produtores de produtos ou pelos fornecedores de embalagens de serviço, do pagamento dos valores de prestação financeira a que se refere o n.º 2 do artigo 10.º;
 
-f) A celebração de contratos com operadores de gestão de resíduos que impeçam o livre acesso à atividade de gestão de resíduos por parte de outros operadores, em violação do disposto no n.º 17 do artigo 11.º;
+f) A celebração de contratos com operadores de gestão de resíduos que impeçam o livre acesso à atividade de gestão de resíduos por parte de outros operadores, em violação do disposto no n.º 18 do artigo 11.º;
 
 g) [...];
 
@@ -1790,7 +1826,7 @@ rrr) O incumprimento por parte dos operadores de desmantelamento da realização
 
 sss) O incumprimento de alguma das proibições referidas nas alíneas a) a e) do n.º 9 do artigo 87.º;
 
-ttt) O incumprimento das proibições referidas nos n.os 1 e 2 do artigo 88.º
+ttt) ttt) O incumprimento das proibições referidas nos n.os 1 a 4 do artigo 88.º
 
 3 - [...]:
 
@@ -1854,7 +1890,7 @@ aa) O incumprimento por parte dos produtores de veículos das obrigações de in
 
 6 - [...].
 
-7 - A condenação pela prática da infração prevista na segunda parte da alínea h) do n.º 2, relativa ao incumprimento do n.º 8 do artigo 18.º, pode, em função da culpa do agente, implicar a cassação da licença da entidade gestora.
+7 - A condenação pela prática da infração prevista na alínea p) do n.º 2, relativa ao incumprimento do n.º 8 do artigo 18.º, pode, em função da culpa do agente, implicar a cassação da licença da entidade gestora.
 
 Artigo 98.º
 
@@ -1865,3 +1901,7 @@ Artigo 98.º
 2 - [...].
 
 3 - As administrações regionais devem habilitar a Autoridade Nacional dos Resíduos de informação necessária para o cumprimento legal das obrigações de reporte de âmbito nacional.»
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), produz efeitos a partir de 2021-07-01
+
+> Retificado pelo/a [Declaração de Retificação n.º 3/2021 - Diário da República n.º 14/2021, Série I de 2021-01-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-154820684), produz efeitos a partir de 2020-12-15

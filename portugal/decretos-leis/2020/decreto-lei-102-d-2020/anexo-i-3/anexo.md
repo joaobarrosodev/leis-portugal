@@ -188,7 +188,7 @@ f) Incêndios.
 
 5 - Recirculação de lixiviados
 
-5.1 - Em aterros para resíduos não perigosos, e exclusivamente com o intuito de promover o processo de degradação biológica dos resíduos e reduzir a temperatura na massa de resíduos, durante a fase de exploração do aterro é permitida a humidificação dos mesmos através da reinjeção de lixiviados, desde que não seja afetada a estabilidade da massa de resíduos depositada e que os potenciais impactes adversos sobre o ambiente sejam minimizados.
+5.1 - Em aterros para resíduos não perigosos, e exclusivamente com o intuito de promover o processo de degradação biológica dos resíduos e reduzir a temperatura na massa de resíduos, é permitida a humidificação dos mesmos através da reinjeção de lixiviados ou de concentrado da unidade de tratamento avançado por membranas desde que não seja afetada a estabilidade da massa de resíduos depositada e que os potenciais impactes adversos sobre o ambiente sejam minimizados.
 
 5.2 - Este procedimento apenas pode ser realizado quando não se verifica acumulação de lixiviado na base do aterro, se não for fonte de odores incómodos para as populações, e desde que previsto na licença ou autorizado pela entidade licenciadora a título excecional.
 
@@ -215,3 +215,5 @@ f) Os recipientes devem estar arrumados de um modo que permita a sua fácil remo
 7.1 - Por despacho do conselho diretivo da Agência Portuguesa do Ambiente, I. P. (APA, I. P.), podem ser estabelecidas medidas a aplicar em fase de construção, exploração e encerramento dos aterros, que visem garantir a proteção do ambiente, bem como evitar incómodos para as populações.
 
 7.2 - O despacho referido no número anterior é publicado no sítio na Internet da APA, I. P., e no Diário da República.
+
+> Alterado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01

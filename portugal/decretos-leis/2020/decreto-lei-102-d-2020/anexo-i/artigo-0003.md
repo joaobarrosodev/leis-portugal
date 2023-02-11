@@ -22,7 +22,7 @@ i) «Detentor», o produtor de resíduos ou a pessoa singular ou coletiva que te
 
 j) «Eliminação», qualquer operação de tratamento de resíduos que não seja de valorização, nomeadamente as incluídas no anexo i ao presente regime, ainda que se verifique como consequência secundária a recuperação de substâncias ou de energia;
 
-k) «Enchimento», qualquer operação de valorização em que, para efeitos de recuperação em zonas escavadas ou para fins de engenharia paisagística, são empregues resíduos não perigosos adequados para esse fim em substituição de outros materiais que não são resíduos, limitando-se às quantidades estritamente necessárias para esses efeitos;
+k) 'Enchimento', qualquer operação de valorização em que, para efeitos de recuperação em zonas escavadas ou para fins de engenharia paisagística, são empregues exclusivamente materiais provenientes da atividade extrativa mineral ou da sua transformação, incluindo Resíduos de Construção e Demolição (RCD), que não apresentem características de perigosidade, testados segundo os valores de referência estabelecidos no Guia Técnico da APA, I. P., para Solos Contaminados (2019), limitando-se às quantidades estritamente necessárias para esses efeitos;
 
 l) «Entidade coordenadora», a entidade a quem compete, nos termos da legislação aplicável, a coordenação do procedimento de licenciamento ou autorização de estabelecimentos onde são efetuadas atividades de tratamento de resíduos abrangidos por outros regimes específicos de licenciamento de atividades económicas e a emissão da autorização ou da licença para a instalação, alteração e exploração desses estabelecimentos;
 
@@ -123,3 +123,5 @@ rr) «Valorização material», qualquer operação de valorização, que não s
 a) «Estabelecimento», «instalação» e «licença de exploração», as mesmas expressões, tal como definidas no Regime de Licenciamento Único de Ambiente (LUA), aprovado pelo Decreto-Lei n.º 75/2015, de 11 de maio, na sua redação atual;
 
 b) «Melhores técnicas disponíveis», as melhores técnicas disponíveis, tal como definidas no Decreto-Lei n.º 127/2013, de 30 de agosto.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), produz efeitos a partir de 2021-07-01

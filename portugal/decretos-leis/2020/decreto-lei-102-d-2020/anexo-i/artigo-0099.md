@@ -18,4 +18,8 @@ g) Tipo e quantidade de produtos e/ou material e quantidade de embalagens coloca
 
 h) Informação referente às medidas no âmbito da prevenção de resíduos.
 
+i) Caracterização dos resíduos.
+
 2 - A informação a submeter referida no número anterior pode ser pré-preenchida com os dados resultantes da utilização de e-GAR e dos módulos MTR do SIRER, devendo neste caso ser verificada e/ou corrigida antes da submissão pela entidade a ela obrigada.
+
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01

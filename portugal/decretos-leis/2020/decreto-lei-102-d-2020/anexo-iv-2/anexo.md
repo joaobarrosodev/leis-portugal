@@ -1,6 +1,6 @@
 ## Anexo IV — Procedimentos de acompanhamento e controlo nas fases de construção, exploração e pós-encerramento
 
-(a que se referem os artigos 25.º e 26.º)
+(a que se referem os artigos 19.º e 27.º)
 
 PARTE A
 
@@ -32,7 +32,7 @@ h) Procedimentos a adotar em caso de reclamações.
 
 a) Avaliação do estado do aterro, efetuada através da superfície ocupada pelos resíduos, quantidade, volume e composição dos resíduos, métodos de deposição, início e duração da deposição e cálculo da capacidade de deposição ainda disponível no aterro, acompanhada do plano de enchimento, com eventual redefinição de cotas;
 
-b) Processos, resultados, análises e conclusões do controlo efetuado nos termos dos n.os 4 a 9 e comparação com a respetiva situação de referência, os quais devem ser enviados em suporte informático;
+b) Processos, resultados, análises e conclusões do controlo efetuado nos termos dos n.os 4 a 10 e comparação com a respetiva situação de referência, os quais devem ser enviados em suporte informático
 
 c) Identificação de quantidade e tipologia de material utilizado como terras de cobertura, especificando o código da Lista Europeia de Resíduos (LER) no caso da utilização de resíduos em substituição de terras de cobertura e também da quantidade de lixiviado recirculado, por mês;
 
@@ -220,7 +220,7 @@ h) O local de armazenagem deve estar dotado de plano de emergência interno e eq
 
 11.2 - Manutenção de registos
 
-Os documentos que contêm as informações referidas no n.º 6 do anexo iii e no n.º 10.1, incluindo o atestado que acompanha cada recipiente, bem como os registos da desarmazenagem e da expedição do mercúrio metálico, depois da armazenagem temporária, e do destino e do tratamento previsto do mercúrio, devem ser conservados durante pelo menos três anos após o termo da armazenagem.
+Os documentos que contêm as informações referidas no n.º 6 do anexo iii e no n.º 11.1, incluindo o atestado que acompanha cada recipiente, bem como os registos da desarmazenagem e da expedição do mercúrio metálico, depois da armazenagem temporária, e do destino e do tratamento previsto do mercúrio, devem ser conservados durante pelo menos três anos após o termo da armazenagem.
 
 PARTE B
 
@@ -327,3 +327,5 @@ f) Caso o aterro seja a causa da alteração da qualidade observada nas águas s
 g) Caso o operador não leve a cabo as medidas atrás discriminadas, a entidade licenciadora realiza os estudos, a manutenção da instalação, os controlos, as medidas corretivas e a reposição das condições ambientais anteriores ao incidente;
 
 h) As operações supracitadas devem ser custeadas pelo operador.
+
+> Retificado pelo/a [Declaração de Retificação n.º 3/2021 - Diário da República n.º 14/2021, Série I de 2021-01-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-154820684), produz efeitos a partir de 2020-12-15

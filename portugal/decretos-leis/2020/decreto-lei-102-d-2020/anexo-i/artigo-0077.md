@@ -4,7 +4,7 @@
 
 a) Dados necessários à identificação do proponente, do local, e do responsável pela operação;
 
-b) Dados relativos à avaliação da contaminação e definição dos objetivos da remediação;
+b) Dados relativos à avaliação da contaminação do local, incluindo análise de risco à saúde humana e/ou para o ambiente, bem como a definição dos objetivos da remediação;
 
 c) Descrição detalhada da operação de remediação dos solos, respetivo cronograma e plano de monitorização para avaliação da eficácia da operação.
 
@@ -17,3 +17,5 @@ c) Descrição detalhada da operação de remediação dos solos, respetivo cron
 5 - Os critérios de aceitabilidade do risco, a utilizar numa análise de risco para a saúde humana e/ou para o ambiente efetuada para determinação dos valores objetivo de remediação, são disponibilizados no sítio na Internet da ANR.
 
 6 - O disposto nos números anteriores não se aplica às situações de dano ambiental na aceção do regime jurídico da responsabilidade por danos ambientais, estabelecido pelo Decreto-Lei n.º 147/2008, de 29 de julho, na sua redação atual.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), produz efeitos a partir de 2021-07-01

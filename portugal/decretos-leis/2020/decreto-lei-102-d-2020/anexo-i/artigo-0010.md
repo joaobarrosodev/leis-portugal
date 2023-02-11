@@ -26,8 +26,10 @@ c) Outras categorias de resíduos, a definir por despacho do membro do Governo r
 
 7 - O âmbito da gestão dos resíduos urbanos inclui ainda os resíduos da manutenção de parques e jardins, os resíduos resultantes dos serviços de limpeza de mercados e ruas, tais como o conteúdo dos contentores de lixo e os resíduos provenientes da varredura das ruas, exceto materiais como areia, pedra, lama ou pó.
 
-8 - O âmbito da gestão dos resíduos urbanos não inclui os resíduos do processo produtivo, da agricultura, da silvicultura, das pescas, de fossas séticas ou redes de saneamento e tratamento, incluindo as lamas de depuração, os veículos em fim de vida, Resíduos de Construção e Demolição (RCD), bem como os resíduos da indústria, resíduos do comércio e outras atividades não previstos no n.º 3 ou cujos resíduos não sejam provenientes das tipologias referidas no n.º 6.
+8 - O âmbito da gestão dos resíduos urbanos não inclui os resíduos do processo produtivo, da agricultura, da silvicultura, das pescas, de fossas séticas ou redes de saneamento e tratamento, incluindo as lamas de depuração, os veículos em fim de vida, Resíduos de Construção e Demolição (RCD), bem como os resíduos da indústria, resíduos do comércio e outras atividades não previstos no n.º 3 ou cujos resíduos sejam provenientes das tipologias referidas no n.º 6.
 
 9 - Os resíduos abrangidos por capítulos da LER distintos dos constantes do n.º 1 não são abrangidos pelo âmbito da gestão dos resíduos urbanos, exceto nos casos em que os resíduos urbanos são sujeitos a tratamento e são classificados com os códigos enumerados no capítulo 19 da LER.
 
 10 - Os resíduos abrangidos por capítulos da LER 1501 e 20 que não se encontrem no âmbito do n.º 3 não são abrangidos pelo âmbito da gestão dos resíduos urbanos para efeitos do presente regime.
+
+> Retificado pelo/a [Declaração de Retificação n.º 3/2021 - Diário da República n.º 14/2021, Série I de 2021-01-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-154820684), produz efeitos a partir de 2020-12-15

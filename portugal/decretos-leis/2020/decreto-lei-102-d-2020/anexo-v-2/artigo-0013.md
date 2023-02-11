@@ -8,9 +8,9 @@ b) Seja de fácil acesso para a deposição e para a recolha dos resíduos;
 
 c) Contribua para uma correta triagem dos resíduos;
 
-d) Centros de receção de resíduos;
+d) Promova a reutilização e o encaminhamento dos resíduos que não possam ser reutilizados para a reciclagem ou outras formas de valorização;
 
-e) Outros operadores de gestão de resíduos.
+e) Previna riscos para o ambiente, a saúde pública e a segurança das pessoas e bens.
 
 2 - A rede de receção e recolha seletiva é estruturada nos termos a fixar nas licenças das entidades gestoras dos sistemas integrados, constituindo-se, nomeadamente, a partir da conjugação de:
 
@@ -18,9 +18,11 @@ a) Municípios, associações de municípios, empresas gestoras de sistemas mult
 
 b) Distribuidores e/ou comerciantes, assegurando a recolha ou retoma de resíduos;
 
-c) Outros pontos de recolha, nomeadamente, as redes de recolha própria instaladas pela entidade gestora licenciada nos termos do presente decreto-lei ou sob responsabilidade desta;
+c) Outros pontos de recolha, nomeadamente as redes de recolha própria instaladas pela entidade gestora licenciada nos termos do presente decreto-lei ou sob responsabilidade desta;
 
-d) Operadores de gestão de resíduos.
+d) Centros de receção de resíduos;
+
+e) Outros operadores de gestão de resíduos.
 
 3 - A entrega e a receção dos resíduos na respetiva rede de receção e de recolha seletiva são efetuadas sem encargos para o respetivo detentor.
 
@@ -61,3 +63,5 @@ f) A informação clara ao consumidor, no ato da compra do produto, da possibili
 15 - Os comerciantes de EEE, pilhas e acumuladores e pneus que utilizem técnicas de venda à distância, incluindo as empresas de plataformas de vendas por via eletrónica ou à distância, estão obrigados a informar o consumidor sobre a possibilidade de retoma gratuita dos resíduos, à razão de um por um, e a assegurar essa retoma por indicação do consumidor, podendo para o efeito organizar a recolha ao domicílio, privilegiando soluções de logística inversa, ou, quando se trate de venda de produtos de pequena dimensão, recorrer a um serviço postal pré-pago com etiqueta de retorno, devendo assegurar o encaminhamento dos resíduos retomados nos termos do previsto no presente decreto-lei.
 
 16 - Para efeitos do número anterior, o consumidor deve ser informado, de forma clara e no ato da compra do produto, das possibilidades de retoma à sua disposição.
+
+> Retificado pelo/a [Declaração de Retificação n.º 3/2021 - Diário da República n.º 14/2021, Série I de 2021-01-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-154820684), produz efeitos a partir de 2020-12-15

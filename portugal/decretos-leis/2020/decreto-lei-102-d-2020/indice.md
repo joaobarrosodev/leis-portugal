@@ -16,7 +16,7 @@
 
 [Artigo 5.º — Aditamento ao Decreto-Lei n.º 152-D/2017, de 11 de dezembro](artigo-0005.md)
 
-[Artigo 6.º — Alteração aos anexos i, iii a vi, viii, e xix do Decreto-Lei n.º 152-D/2017, de 11 de dezembro](artigo-0006.md)
+[Artigo 6.º — Alteração aos anexos I, III a VI, VIII e XIX do Decreto-Lei n.º 152-D/2017, de 11 de dezembro](artigo-0006.md)
 
 ### Capítulo III — Disposições complementares, transitórias e finais
 
@@ -45,6 +45,8 @@
 [Artigo 18.º — Republicação](artigo-0018.md)
 
 [Artigo 19.º — Produção de efeitos](artigo-0019.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — REGIME GERAL DA GESTÃO DE RESÍDUOS](anexo-i/anexo.md)
 
@@ -134,7 +136,7 @@
 
 [Artigo 33.º — Celebração de acordos](anexo-i/artigo-0033.md)
 
-[Artigo 34.º — Sensibilização, informação, e investigação e desenvolvimento](anexo-i/artigo-0034.md)
+[Artigo 34.º — Sensibilização, informação e investigação e desenvolvimento](anexo-i/artigo-0034.md)
 
 ### Capítulo III — Recolha de resíduos
 
@@ -322,6 +324,8 @@
 
 [Artigo 107.º — Tarifa de resíduos urbanos ao utilizador final](anexo-i/artigo-0107.md)
 
+[Artigo 107.º-A — Tarifa social automatizada nos resíduos urbanos](anexo-i/artigo-0107-a.md)
+
 ### Capítulo II — Taxas administrativas
 
 [Artigo 108.º — Taxas de apreciação administrativa](anexo-i/artigo-0108.md)
@@ -462,6 +466,10 @@
 
 [Anexo II — Processos de determinação da admissibilidade e critérios de admissão de resíduos em aterro](anexo-ii-3/anexo.md)
 
+[Parte A — Processos de determinação da admissibilidade de resíduos em aterro](anexo-ii-3/parte-a.md)
+
+[Parte B — Critérios de admissão de resíduos em aterro](anexo-ii-3/parte-b.md)
+
 [Parte C — Métodos de amostragem e de ensaio](anexo-ii-3/parte-c.md)
 
 [Anexo III — Critérios para armazenagem subterrânea e para a armazenagem de resíduos de mercúrio](anexo-iii-2/anexo.md)
@@ -470,7 +478,7 @@
 
 [Anexo III — (a que se refere o artigo 6.º)](anexo-iii-3/anexo.md)
 
-[Anexo IV — (a que se refere o artigo 9.º)](anexo-iv-3/anexo.md)
+[Anexo IV — (a que se refere o artigo 8.º)](anexo-iv-3/anexo.md)
 
 [Anexo V — REPUBLICAÇÃO DO DECRETO-LEI N.º 152-D/2017, de 11 de dezembro](anexo-v-2/anexo.md)
 
@@ -529,6 +537,38 @@
 ### Capítulo III — Fluxos de resíduos abrangidos pela responsabilidade alargada do produtor
 
 #### Secção I — Embalagens e resíduos de embalagens
+
+[Artigo 21.º — Responsabilidade pela gestão das embalagens e resíduos de embalagens](anexo-v-2/artigo-0021.md)
+
+[Artigo 22.º — Sistemas de Gestão de Embalagens e resíduos de embalagens não reutilizáveis](anexo-v-2/artigo-0022.md)
+
+[Artigo 23.º — Sistemas de reutilização de embalagens](anexo-v-2/artigo-0023.md)
+
+[Artigo 23.º-A — Sistema de incentivo à devolução de embalagens de bebidas em plástico não reutilizáveis](anexo-v-2/artigo-0023-a.md)
+
+[Artigo 23.º-B — Áreas dedicadas a bebidas em embalagens reutilizáveis e a produtos a granel](anexo-v-2/artigo-0023-b.md)
+
+[Artigo 23.º-C — Sistema de depósito de embalagens não reutilizáveis de bebidas em plástico, vidro, metais ferrosos e alumínio](anexo-v-2/artigo-0023-c.md)
+
+[Artigo 24.º — Rede de recolha própria das entidades gestoras de sistemas integrados de gestão de embalagens e resíduos de embalagens](anexo-v-2/artigo-0024.md)
+
+[Artigo 25.º — Prevenção](anexo-v-2/artigo-0025.md)
+
+[Artigo 25.º-A — Reutilização de embalagens](anexo-v-2/artigo-0025-a.md)
+
+[Artigo 25.º-B — Reutilização de embalagens no regime de pronto a comer](anexo-v-2/artigo-0025-b.md)
+
+[Artigo 26.º — Requisitos essenciais das embalagens](anexo-v-2/artigo-0026.md)
+
+[Artigo 27.º — Normas relativas aos requisitos técnicos das embalagens](anexo-v-2/artigo-0027.md)
+
+[Artigo 28.º — Símbolo](anexo-v-2/artigo-0028.md)
+
+[Artigo 29.º — Objetivos de valorização](anexo-v-2/artigo-0029.md)
+
+[Artigo 29.º-A — Metas de gestão de embalagens reutilizáveis de bebidas](anexo-v-2/artigo-0029-a.md)
+
+[Artigo 30.º — Especificações técnicas](anexo-v-2/artigo-0030.md)
 
 ##### Subsecção I — Embalagens e resíduos de embalagens - Sacos de plástico leves
 
@@ -670,7 +710,7 @@
 
 [Artigo 90.º — Contraordenações ambientais](anexo-v-2/artigo-0090.md)
 
-[Artigo 91.º — Outras contraordenações](anexo-v-2/artigo-0091.md)
+[Artigo 91.º — Contraordenações económicas](anexo-v-2/artigo-0091.md)
 
 [Artigo 92.º — Instrução e decisão dos processos](anexo-v-2/artigo-0092.md)
 

@@ -1,6 +1,6 @@
 ## Anexo VIII — Modelo de termo de responsabilidade para procedimento de licenciamento simplificado
 
-(a que se refere o artigo 72.º)
+(a que se refere o artigo 75.º)
 
 Termo de Responsabilidade
 
@@ -15,3 +15,5 @@ Data ___
 Assinatura ___
 
 (*) Riscar o que não interessa. No caso de instalação, colocar a identificação e n.º de contribuinte do estabelecimento.
+
+> Retificado pelo/a [Declaração de Retificação n.º 3/2021 - Diário da República n.º 14/2021, Série I de 2021-01-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-154820684), produz efeitos a partir de 2020-12-15

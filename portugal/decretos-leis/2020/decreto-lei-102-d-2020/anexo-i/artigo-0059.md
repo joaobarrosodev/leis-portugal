@@ -19,3 +19,7 @@ b) Se desenvolvam atividades licenciadas ao abrigo de regimes diferentes do prev
 a) Operações de valorização de resíduos;
 
 b) Operações de eliminação de resíduos não perigosos efetuadas pelo seu produtor no local de produção.
+
+7 - Consideram-se isentas de licenciamento, nos termos do presente capítulo, as atividades de criação artística (CAE 90030) bem como as atividades artesanais que envolvam resíduos não perigosos.
+
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01

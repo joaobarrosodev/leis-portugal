@@ -4,4 +4,6 @@
 
 2 - Através do despacho previsto no n.º 1 do artigo 7.º do Decreto-Lei n.º 42-A/2016, de 12 de agosto, na sua redação atual, que criou o Fundo Ambiental, são estabelecidos apoios financeiros aos municípios, em função dos objetivos de política de resíduos.
 
-3 - Com base no montante das receitas referidas na alínea b) do n.º 2 do artigo anterior, o Fundo Ambiental abre avisos específicos para o apoio aos produtores de produtos abrangidos pela responsabilidade alargada do produtor, em articulação com as associações setoriais.
+3 - O Fundo Ambiental, com recurso às receitas referidas na alínea b) do n.º 2 do artigo anterior, abre avisos específicos para o apoio aos produtores de produtos abrangidos pela responsabilidade alargada do produtor e aos sistemas municipais e multimunicipais, em articulação com as associações setoriais, com respeito pelas regras de auxílios de Estado.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), produz efeitos a partir de 2021-07-01

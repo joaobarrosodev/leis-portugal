@@ -7,3 +7,7 @@
 3 - Para efeitos da aplicação do n.º 1 é fixada uma lista pela ANR com os produtos abrangidos, previamente acordada com as associações setoriais.
 
 4 - As entidades públicas devem procurar doar equipamentos ou materiais que já não utilizem, nomeadamente, a associações e estruturas da economia social e solidária.
+
+5 - As entidades abrangidas pelo n.º 1, bem como as entidades abrangidas pela Decisão de Execução (UE) 2021/19 da Comissão, de 18 de dezembro de 2020, que estabelece uma metodologia comum e um modelo de relatório sobre a reutilização em conformidade com a Diretiva 2008/98/CE, do Parlamento Europeu e do Conselho, contribuem com a informação prevista na referida Decisão, com vista a implementar um modelo de quantificação dos resíduos desviados por esta via, permitindo uma adequada gestão destes recursos e procedimentos.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), produz efeitos a partir de 2021-07-01

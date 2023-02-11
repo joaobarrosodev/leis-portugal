@@ -22,6 +22,8 @@ c) Registar-se no SIRER e preencher e-GAR no transporte dos resíduos recolhidos
 
 5 - Os resíduos resultantes do tratamento de resíduos urbanos efetuado pelos sistemas referidos neste artigo podem ser geridos como resíduos urbanos, nomeadamente para efeitos de deposição em aterro para resíduos urbanos.
 
-6 - Até 1 de janeiro de 2025, os sistemas municipais disponibilizam uma rede de pontos ou centros de recolha seletiva para os resíduos urbanos perigosos da sua responsabilidade de forma a garantir o cumprimento do disposto nos artigos 6.º e 7.º e a não contaminação dos outros fluxos de resíduos.
+6 - Os sistemas municipais disponibilizam, até 1 de janeiro de 2025, uma rede de pontos ou centros de recolha seletiva para os resíduos urbanos perigosos da sua responsabilidade, de forma a cumprir o disposto nos artigos 6.º e 7.º e a não contaminar dos outros fluxos de resíduos, devendo os sistemas municipais garantir a correta gestão dos resíduos urbanos perigosos, assegurando o seu encaminhamento para destino final adequado.
 
 7 - Até 31 de dezembro de 2023, os sistemas municipais asseguram a implementação de soluções de reciclagem na origem e a recolha seletiva dos biorresíduos e o seu encaminhamento para reciclagem, sem prejuízo do disposto no n.º 4 do artigo 36.º
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), produz efeitos a partir de 2021-07-01

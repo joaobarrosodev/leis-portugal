@@ -16,7 +16,7 @@ d) A substância ou objeto cumprir os requisitos relevantes como produto em mat�
 
 4 - Caso estejam reunidas as condições previstas nos números anteriores, o produtor da substância ou objeto, individualmente ou através de associação representativa do setor, declara no SIRER a qualificação da mesma como subproduto, juntando os documentos comprovativos do cumprimento das referidas condições.
 
-5 - Sempre que a utilização posterior da substância ou objeto esteja normativamente regulada, deve ainda ser apresentada autorização e/ou parecer, conforme aplicável, da autoridade competente no âmbito do regime aplicável.
+5 - Sempre que a utilização posterior da substância ou objeto esteja normativamente regulada, esta deve ainda ser comunicada à autoridade competente no âmbito do regime aplicável.
 
 6 - A ANR, em articulação com as entidades da administração com responsabilidade no licenciamento dos processos produtivos em questão, nomeadamente a Agência para a Competitividade e Inovação, I. P. (IAPMEI, I. P.), define o procedimento de qualificação de substâncias ou objetos como subprodutos.
 
@@ -28,6 +28,8 @@ d) A substância ou objeto cumprir os requisitos relevantes como produto em mat�
 
 10 - A ANR publicita no seu sítio na Internet os critérios referidos no n.º 2, bem como o registo atualizado de subprodutos.
 
-11 - Pode ser autorizada pela ANR, mediante requerimento das entidades interessadas e após consulta às entidades com competência na matéria, a constituição de espaços de experimentação e de inovação para testar a utilização de subprodutos previamente à aplicação do procedimento de qualificação de substâncias ou objetos como subprodutos, desde que constituída com os laboratórios colaborativos reconhecidos pela FCT, I. P., ou centros tecnológicos que atuem no âmbito do processo produtivo do subproduto.
+11 - Pode ser autorizada pela ANR, mediante requerimento das entidades interessadas, a constituição de espaços de experimentação e de inovação para testar a utilização de subprodutos previamente à aplicação do procedimento de qualificação de substâncias ou objetos como subprodutos, desde que constituída com os laboratórios colaborativos reconhecidos pela FCT, I. P., ou centros tecnológicos que atuem no âmbito do processo produtivo do subproduto.
 
 12 - Os subprodutos qualificados como tal segundo critérios nacionais provenientes de outros países da União Europeia podem ser qualificados como subprodutos em Portugal desde que cumpram os mesmos critérios estabelecidos a nível nacional e desde que o mesmo subproduto classificado como tal a nível nacional possa ser considerado subproduto nesses países.
+
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01

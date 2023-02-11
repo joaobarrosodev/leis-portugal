@@ -1,6 +1,6 @@
 ###### Artigo 23.º — Prevenção do desperdício alimentar
 
-1 - Os estabelecimentos de restauração com produção de biorresíduos superior a 12 t/ano adotam, até 31 de dezembro de 2023, medidas para combater o desperdício de alimentos.
+1 - Os estabelecimentos de restauração com produção de biorresíduos superior a 9 t/ano adotam, até 31 de dezembro de 2023, medidas para combater o desperdício de alimentos.
 
 2 - As indústrias agroalimentares, empresas de catering, supermercados e hipermercados que empreguem mais de 10 pessoas adotam, até 31 de dezembro de 2023, medidas para combater o desperdício de alimentos.
 
@@ -11,3 +11,5 @@
 5 - Para efeitos do número anterior podem estas entidades estabelecer acordos de doação de alimentos, designadamente com instituições de solidariedade social, sendo as entidades referidas responsáveis pela qualidade dos produtos doados até ao momento da entrega ao cliente final ou a quem procede à recolha dos produtos.
 
 6 - Os planos municipais, intermunicipais ou multimunicipais referidos no artigo 18.º devem integrar medidas tendentes à redução do desperdício alimentar.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), produz efeitos a partir de 2021-07-01

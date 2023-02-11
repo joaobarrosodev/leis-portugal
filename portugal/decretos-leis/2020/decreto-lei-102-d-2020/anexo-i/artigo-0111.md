@@ -18,7 +18,7 @@ c) O valor da TGR definida na alínea c) do número anterior, por cada tonelada 
 
 d) A metodologia para determinação da tonelagem de resíduos objeto de deduções à TGR deve ser aprovada previamente pela ANR mediante proposta devidamente fundamentada do sujeito passivo.
 
-3 - No caso dos aterros para resíduos não perigosos geridos no âmbito dos sistemas municipais ou multimunicipais de gestão de resíduos urbanos, o valor da TGR previsto na alínea a) do n.º 1 é agravado, relativamente às quantidades de resíduos adequados para reciclagem ou outra valorização material, nos seguintes termos:
+3 - No caso dos aterros para resíduos não perigosos, o valor da TGR previsto na alínea a) do n.º 1 é agravado, relativamente às quantidades de resíduos adequados para reciclagem ou outra valorização material, nos seguintes termos:
 
 a) 10 p.p. em 2023;
 
@@ -36,7 +36,7 @@ c) 65 p.p. a partir de 2025.
 
 5 - A TGR, bem como a penalização prevista nos n.os 3 e 4 relativas aos resíduos de embalagens, resíduos de equipamentos elétricos e eletrónicos e pilhas contidos nos resíduos com potencial de reciclagem ou valorização material é da responsabilidade dos sistemas de gestão de resíduos urbanos municipais ou multimunicipais quando estes tenham a competência da recolha seletiva e não cumpram os indicadores de qualidade de serviço estabelecidos pela ERSAR.
 
-6 - Ao montante da TGR aplicável aos resíduos abrangidos pelas alíneas a) e b) do n.º 1 que sejam resultantes de outros já sujeitos a TGR nos termos do n.º 1, nomeadamente lamas do tratamento por osmose inversa dos lixiviados de aterro, rejeitados, inqueimados, cinzas, e escórias, é deduzido o valor correspondente à taxa cobrada relativamente à operação sujeita a TGR prévia à eliminação.
+6 - Ao montante da TGR aplicável aos resíduos abrangidos pelas alíneas a), b) e c) do n.º 1 que sejam resultantes de outros já sujeitos a TGR nos termos do n.º 1, nomeadamente lamas do tratamento por osmose inversa dos lixiviados de aterro, rejeitados, inqueimados, cinzas, e escórias, é deduzido o valor correspondente à taxa cobrada relativamente à operação sujeita a TGR prévia à eliminação.
 
 7 - No caso dos resíduos depositados em aterros geridos no âmbito dos sistemas municipais ou multimunicipais de gestão de resíduos urbanos, o valor da TGR previsto na alínea a) do n.º 1 é desagravado, nos seguintes termos:
 
@@ -54,7 +54,7 @@ b) 5,5 p.p., se o município demonstrar ter separado e reciclado na origem ou re
 
 c) 8,5 p.p., se o município demonstrar ter separado e reciclado na origem ou recolhido seletivamente pelo menos 30 % dos biorresíduos.
 
-9 - Para efeitos de aplicação dos n.os 3 a 8, devem os sistemas municipais ou multimunicipais proceder à caracterização física dos resíduos nos termos estabelecidos por portaria do membro do Governo responsável pela área do ambiente.
+9 - Para efeitos de aplicação dos n.os 3 a 5, 7 e 8 devem os sistemas municipais ou multimunicipais proceder à caracterização física dos resíduos nos termos estabelecidos por portaria do membro do Governo responsável pela área do ambiente.
 
 10 - O n.º 1 não é aplicável aos resíduos produzidos em Portugal relativamente aos quais a lei imponha operações de tratamento sujeitas a TGR, nem aos materiais que sejam eliminados por ordem judicial.
 
@@ -75,3 +75,7 @@ c) 10 p.p., se tiver sido incorporado mais de 60 % de resíduos de origem nacion
 15 - A verificação dos requisitos referidos no número anterior é reconhecida por despacho do membro do Governo responsável pela área do ambiente.
 
 16 - Os fatores de desagravamento previstos nos n.os 7, 8 e 11, estão sujeitos a revisão periódica no âmbito do processo de monitorização dos Planos Nacionais de Gestão de Resíduos Urbanos e de Gestão de Resíduos Não Urbanos, e a parecer prévio da CAGER, tendo em consideração, nos fatores referidos, os objetivos a atingir e, quanto ao fator previsto no n.º 11, o volume apurado de resíduos de origem nacional efetivamente disponíveis no mercado.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), produz efeitos a partir de 2021-07-01
+
+> Retificado pelo/a [Declaração de Retificação n.º 3/2021 - Diário da República n.º 14/2021, Série I de 2021-01-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-154820684), produz efeitos a partir de 2020-12-15

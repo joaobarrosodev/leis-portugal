@@ -24,7 +24,7 @@ R 3 F - Reciclagem/recuperação de papel.
 
 R 3 G - reciclagem de óleos alimentares usados.
 
-R 3 H - Valorização de materiais inorgânicos em operações de enchimento
+R 3 H - Valorização de materiais orgânicos em operações de enchimento
 
 R 3 I - Valorização associada a um Fim de Estatuto de Resíduos
 
@@ -80,7 +80,7 @@ R 9 B - Reciclagem de óleos minerais usados para outros usos
 
 R 9 C - Produção de combustíveis
 
-R 9 C - Outras operações R 9 não previstas
+R 9 D - Outras operações R 9 não previstas
 
 R 10 - Tratamento do solo para benefício agrícola ou melhoramento ambiental.
 
@@ -136,7 +136,7 @@ R 12 Q - Outras operações R 12 não especificadas
 
 R 13 - Armazenagem de resíduos destinados a uma das operações enumeradas de R 1 a R 12 (com exclusão da armazenagem preliminar).
 
-R 13 A - Armazenagem de resíduos no âmbito da recolha
+R 13 A - (Revogado)
 
 R 13 B - Armazenagem de resíduos no âmbito do tratamento.
 
@@ -177,3 +177,7 @@ Esta fórmula é aplicada nos termos do documento de referência sobre as melhor
 (4) Esta operação inclui a preparação para reutilização, a limpeza dos solos para efeitos de valorização, a reciclagem de materiais de construção inorgânicos e a valorização de materiais inorgânicos sob a forma de enchimento.
 
 (5) Se não houver outro código R adequado, este pode incluir operações preliminares anteriores à valorização, incluindo o pré-processamento, tais como o desmantelamento, a triagem, a trituração, a compactação, a peletização, a secagem, a fragmentação, o acondicionamento, a reembalagem, a separação e a mistura antes de qualquer das operações enumeradas de R 1 a R 11.
+
+> Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01
+
+> Retificado pelo/a [Declaração de Retificação n.º 3/2021 - Diário da República n.º 14/2021, Série I de 2021-01-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-154820684), produz efeitos a partir de 2020-12-15

@@ -12,4 +12,6 @@ c) Sejam corretores ou comerciantes de resíduos;
 
 d) Se pretendam licenciar enquanto operadores de tratamento de resíduos nos termos do capítulo viii do título ii.
 
-3 - A ANR pode isentar os produtores ou detentores referidos na alínea a) do n.º 2 da obrigação de inscrição no SIRER quando estes se enquadrem nas exceções previstas na portaria referida no n.º 4 do artigo 38.º
+3 - A ANR pode isentar os produtores ou detentores referidos na alínea a) do n.º 2 da obrigação de inscrição no SIRER quando estes se enquadrem nas exceções previstas na portaria referida no n.º 2 do artigo 95.º
+
+> Retificado pelo/a [Declaração de Retificação n.º 3/2021 - Diário da República n.º 14/2021, Série I de 2021-01-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-154820684), produz efeitos a partir de 2020-12-15

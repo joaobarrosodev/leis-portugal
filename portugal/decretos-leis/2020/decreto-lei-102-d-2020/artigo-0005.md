@@ -8,13 +8,13 @@ Reutilização de embalagens
 
 1 - A partir de 1 de janeiro de 2023, as bebidas refrigerantes, os sumos, as cervejas, os vinhos de mesa e as águas minerais naturais, de nascentes ou outras águas embaladas, destinadas a consumo imediato no próprio local, nos estabelecimentos do setor HORECA, são acondicionadas em embalagens primárias reutilizáveis, sempre que exista essa oferta no mercado.
 
-2 - A partir de 1 de janeiro de 2023, os distribuidores e retalhistas que comercializem bebidas refrigerantes, sumos, cervejas, vinhos de mesa e águas minerais naturais, de nascentes ou outras águas embaladas, acondicionados em embalagens primárias não reutilizáveis devem disponibilizar, sempre que exista essa oferta no mercado, a mesma categoria de produtos em embalagens primárias reutilizáveis.
+2 - A partir de 1 de janeiro de 2023, os distribuidores e retalhistas que comercializem bebidas refrigerantes, sumos, cervejas, vinhos de mesa e águas minerais naturais, de nascentes ou outras águas embaladas, acondicionados em embalagens primárias não reutilizáveis, devem disponibilizá-las, sempre que exista essa oferta no mercado, no mesmo formato/capacidade, em embalagens primárias reutilizáveis e identificadas em conformidade.
 
 3 - As obrigações previstas nos números anteriores não se aplicam à comercialização de vinhos de mesa com a classificação de vinho regional e de vinhos de qualidade produzidos em região determinada com Indicação Geográfica Protegida e com Denominação de Origem Protegida.
 
 4 - A APA, I. P., e a DGAE apresentam aos respetivos membros do Governo, até 31 de dezembro de 2022, um estudo de avaliação do potencial de substituição de embalagens não reutilizáveis por embalagens reutilizáveis para outros produtos não abrangidos pelos números anteriores, acompanhado, se for o caso, de propostas de medidas.
 
-5 - Nos estabelecimentos do setor HORECA, é obrigatório manter à disposição dos clientes um recipiente com água da torneira e copos higienizados para consumo no local, de forma gratuita ou a um custo inferior ao da água embalada disponibilizada pelos estabelecimentos.
+5 - Nos estabelecimentos do setor HORECA, é obrigatório manter à disposição dos clientes um recipiente com água da torneira e copos não descartáveis higienizados para consumo no local, de forma gratuita.
 
 Artigo 25.º-B
 
@@ -70,6 +70,10 @@ Financiamento da gestão de resíduos de equipamentos elétricos e eletrónicos 
 
 5 - Os produtores podem acordar com os distribuidores condições de recolha de REEE recebidos nos termos das alíneas a) e b) do n.º 4 do artigo 13.º, em função de determinados quantitativos mínimos e/ou da sua distância aos centros de receção.
 
+6 - As plataformas eletrónicas de venda e distribuição de bens são responsáveis pelo financiamento dos custos de gestão de resíduos provenientes de todos os produtos que comercializem através de um sistema individual ou integrado de gestão.
+
+7 - A condição referida no número anterior deve ser regulada por portaria do Governo, no prazo de um ano a contar da entrada em vigor do presente diploma, em observância dos princípios das bases da política de ambiente, definidas na Lei n.º 19/2014, de 14 de abril, que define as bases da política de ambiente.
+
 Artigo 70.º-A
 
 Responsabilidade pela gestão de resíduos de pilhas e acumuladores perigosos
@@ -89,3 +93,5 @@ Obrigações de informação à Comissão Europeia
 4 - O reporte efetuado pelos produtores de produtos, pelos embaladores e pelos fornecedores de embalagens de serviço e pelas entidades gestoras no SIRER tem em conta a informação necessária para que Portugal dê cumprimento às obrigações anuais de informação referidas nos números anteriores.
 
 5 - A APA, I. P., publicita os resultados de gestão alcançados a nível nacional para cada fluxo específico de resíduos, até cinco dias úteis após a validação pela Comissão Europeia do reporte previsto no n.º 1.»
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), produz efeitos a partir de 2021-07-01

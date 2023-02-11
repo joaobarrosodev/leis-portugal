@@ -2,7 +2,7 @@
 
 1 - Os planos de gestão de resíduos de nível nacional devem integrar:
 
-a) A análise da situação atual da gestão de resíduos;
+a) A análise da situação atual da gestão de resíduos, incluindo o diagnóstico de constrangimentos e ineficiências do sistema;
 
 b) A identificação de ações de prevenção, incluindo a reutilização de produtos que constituem as principais fontes de matérias-primas críticas;
 
@@ -18,4 +18,8 @@ g) A identificação dos planos de ação a elaborar, bem como o seu âmbito de 
 
 h) Os programas de prevenção de resíduos, nos termos do disposto no artigo seguinte.
 
+i) A previsão dos valores dos investimentos a realizar para executar as medidas preconizadas.
+
 2 - A elaboração dos planos de gestão de resíduos de nível nacional deve obedecer ao disposto no anexo iv ao presente regime e do qual faz parte integrante.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), produz efeitos a partir de 2021-07-01
