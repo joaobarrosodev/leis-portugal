@@ -24,7 +24,7 @@ c) Indeferimento de título de emissão de gases com efeito de estufa, inscrito 
 
 d) Indeferimento de título ou de decisão sobre o pedido de informação prévia de utilização dos recursos hídricos em instalações industriais, inscrito no TUA;
 
-e) Indeferimento do pedido de alvará de operação de gestão de resíduos, inscrito no TUA;
+e) [Revogada.]
 
 f) Falta de decisão ou decisão desfavorável quanto à atribuição do número de controlo veterinário ou número de identificação individual, consoante se trate de operador no setor dos géneros alimentícios ou subprodutos de origem animal ou do setor dos alimentos para animais respetivamente, quando tal atribuição seja exigível nos termos da legislação aplicável;
 
@@ -37,6 +37,8 @@ g) Indeferimento do pedido do título de emissões para o ar, inscrito no TUA, o
 9 - O requerente deve comunicar à entidade coordenadora a data de início da exploração com uma antecedência não inferior a cinco dias, sendo tal comunicação notificada automaticamente através do «Balcão do empreendedor» a todas as entidades consultadas, bem como às entidades cuja consulta tenha sido dispensada nos termos do n.º 3 do artigo 23.º
 
 10 - Verificando-se uma causa de não emissão do título de exploração, nos termos previstos no n.º 6, o «Balcão do empreendedor» envia notificação ao requerente e demais entidades referidas no n.º 7.
+
+> Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01
 
 > Alterado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
 

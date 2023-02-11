@@ -32,6 +32,10 @@ e) Necessidade de obtenção de alvará para realização de operação de gest�
 
 6 - A alteração superveniente de alguma das circunstâncias previstas no n.º 3, que determine a inclusão do estabelecimento industrial como tipo 2 só determina um novo processo de licenciamento quando as mesmas perdurarem por um período superior a seis meses.
 
+7 - A substituição de matérias-primas por resíduos, sempre que o processo permita a valorização dos mesmos, não altera a tipologia do estabelecimento industrial.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01
+
 > Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 20/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2019-118748847), em vigor a partir de 2019-01-31, produz efeitos a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

@@ -26,13 +26,15 @@ d) De tipo 1 ou 2 que, não se encontrando abrangida pelo n.º 1, implique, por 
 
 e) De tipo 3 que implique a sua classificação como estabelecimento de tipo 2;
 
-f) De qualquer tipo, que implique a alteração do título de emissões para o ar na aceção do Regime da prevenção e controlo das emissões de poluentes para o ar, e das características de efluentes rejeitados após tratamento ou dos volumes titulados, bem como das áreas do domínio hídrico ocupadas, nos termos do disposto no regime de utilização de recursos hídricos.
+f) De qualquer tipo que implique a alteração do título de emissões para o ar na aceção do regime da prevenção e controlo das emissões de poluentes para o ar, bem como das áreas do domínio hídrico ocupadas, nos termos do disposto no regime de utilização de recursos hídricos.
 
 4 - Fica sujeita a procedimento de mera comunicação prévia a alteração a estabelecimento industrial de tipo 3 que não se encontre abrangida pelo disposto nos n.os 1 e 3, que implique a alteração da atividade económica, classificada de acordo com a respetiva CAE, exercida no estabelecimento.
 
 5 - O âmbito dos procedimentos de alteração de estabelecimento referidos nos números anteriores e das respetivas avaliações técnicas limita-se aos elementos e partes da instalação industrial que possam ser afetados pela alteração, exceto se o requerente pedir a antecipação do reexame global das condições de exploração, sendo os respetivos elementos instrutórios definidos na portaria referida no n.º 1 do artigo 21.º
 
 6 - O procedimento de alteração do estabelecimento industrial implica a atualização do título digital correspondente.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01
 
 > Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 20/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2019-118748847), em vigor a partir de 2019-01-31, produz efeitos a partir de 2019-01-01
 
