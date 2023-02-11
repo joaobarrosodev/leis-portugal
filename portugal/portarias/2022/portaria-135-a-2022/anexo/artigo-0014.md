@@ -8,4 +8,8 @@
 
 4 - A decisão sobre o financiamento dos projetos é tomada pelo IAPMEI no prazo de 40 dias úteis a contar da data-limite para a submissão de candidatura constante no aviso de abertura de concurso.
 
-5 - O IAPMEI notifica os candidatos da decisão final no prazo máximo de 5 dias úteis, a contar da data da decisão.
+5 - O prazo previsto no número anterior pode ser prorrogado até ao máximo de 90 dias úteis, em função da natureza e complexidade das medidas de investimento, através dos avisos de abertura de concurso.
+
+6 - O IAPMEI notifica os candidatos da decisão final no prazo máximo de 5 dias úteis, a contar da data da decisão.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 43/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/portaria/43-2023-207272804), em vigor a partir de 2023-02-11

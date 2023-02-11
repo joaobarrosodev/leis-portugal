@@ -8,6 +8,10 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — Regulamento do sistema de incentivos «Empresas 4.0»
+
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
 
 [Artigo 2.º — Definições](anexo/artigo-0002.md)
@@ -51,3 +55,7 @@
 [Artigo 21.º — Enquadramento europeu de auxílios de Estado](anexo/artigo-0021.md)
 
 [Artigo 22.º — Redução, revogação e resolução](anexo/artigo-0022.md)
+
+[Anexo I — Despesas elegíveis e intensidade de auxílios por medida de investimento](anexo-i/anexo.md)
+
+[Anexo II — Grupos de acompanhamento do comité coordenador para as iniciativas da Componente «Empresas 4.0»](anexo-ii/anexo.md)
