@@ -190,7 +190,7 @@ g) O incumprimento da obrigação de reporte da informação, por parte dos fabr
 
 h) O não cumprimento da obrigação de comunicação à APA, I. P., das alterações do registo e do cancelamento do mesmo, nos termos do n.º 9 do artigo 19.º;
 
-i) A nomeação de representante autorizado sem observância dos requisitos estabelecidos nos n.os 4 e 5 do artigo 20.º;
+i) (Revogada.)
 
 j) O incumprimento da obrigação de comunicação à APA, I. P., nos termos do n.º 6 do artigo 20.º;
 
@@ -235,6 +235,8 @@ aa) O incumprimento por parte dos produtores de veículos das obrigações de in
 6 - A condenação pela prática das infrações muito graves e graves previstas nos n.os 1 e 2 pode ser objeto de publicidade quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstratamente aplicável, nos termos do disposto na Lei-Quadro das Contraordenações Ambientais.
 
 7 - A condenação pela prática da infração prevista na alínea p) do n.º 2, relativa ao incumprimento do n.º 8 do artigo 18.º, pode, em função da culpa do agente, implicar a cassação da licença da entidade gestora.
+
+> Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), em vigor a partir de 2021-08-15
 
