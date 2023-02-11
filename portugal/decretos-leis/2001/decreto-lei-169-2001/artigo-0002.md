@@ -6,9 +6,11 @@
 
 a) Empreendimentos de imprescindível utilidade pública;
 
-b) Empreendimentos agrícolas com relevante e sustentável interesse para a economia local, com as condicionantes constantes no n.º 6 do artigo 3.º e no artigo 6.º;
+b) Empreendimentos agrícolas com relevante e sustentável interesse para a economia local, com as condicionantes constantes do n.º 7 do artigo 3.º e do artigo 6.º;
 
 c) Alteração do regime referido no artigo 10.º do presente diploma.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01
 
 > Reposto em Vigor pelo/a Artigo 3.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
