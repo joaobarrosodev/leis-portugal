@@ -97,3 +97,5 @@
 [Artigo 41.º — Anteriores actos de classificação e inventariação](artigo-0041.md)
 
 [Artigo 42.º — Entrada em vigor](artigo-0042.md)
+
+[Assinatura](assinatura.md)
