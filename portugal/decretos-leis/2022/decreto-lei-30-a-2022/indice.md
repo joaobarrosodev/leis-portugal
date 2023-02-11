@@ -14,6 +14,10 @@
 
 [Artigo 4.º-B — Compensação aos municípios](artigo-0004-b.md)
 
+[Artigo 4.º-C — Prazo especial de declaração de impacte ambiental dos projetos sujeitos a análise ambiental de alternativas de corredores](artigo-0004-c.md)
+
+[Artigo 4.º-D — Regime especial para centros eletroprodutores destinados a autoconsumo](artigo-0004-d.md)
+
 [Artigo 5.º — Regras técnicas a observar na instalação de centros eletroprodutores de fontes de energia renováveis e de unidades de produção para autoconsumo](artigo-0005.md)
 
 [Artigo 6.º — Projeto de envolvimento das comunidades locais](artigo-0006.md)
