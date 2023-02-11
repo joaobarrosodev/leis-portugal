@@ -12,11 +12,13 @@
 
 6 - (Revogado.)
 
-7 - Quando a pretensão em causa esteja sujeita a procedimento de avaliação de impacte ambiental ou de avaliação de incidências ambientais, a pronúncia favorável da comissão de coordenação e desenvolvimento regional no âmbito desses procedimentos determina a não rejeição da comunicação prévia.
+7 - Quando a pretensão em causa esteja sujeita a procedimento de avaliação de impacte ambiental ou de avaliação de incidências ambientais em fase de projeto de execução, a pronúncia favorável expressa ou tácita da comissão de coordenação e desenvolvimento regional no âmbito desses procedimentos, incluindo na fase de verificação da conformidade ambiental do projeto de execução, dispensa a comunicação prévia.
 
 8 - (Revogado.)
 
 9 - Nos casos em que a comissão de coordenação e desenvolvimento regional autorize ou emita parecer sobre uma pretensão ao abrigo de um regime específico, deve nesse ato também decidir sobre a possibilidade de afetação de áreas integradas na REN, nos termos do presente decreto-lei, sendo neste caso aplicável o prazo previsto no respetivo regime.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 124/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2019-124256708), em vigor a partir de 2019-08-29
 
