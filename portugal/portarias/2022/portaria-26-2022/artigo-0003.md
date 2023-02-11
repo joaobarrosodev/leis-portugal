@@ -12,4 +12,8 @@ d) Mentoria e consultoria especializada na área do empreendedorismo para refor�
 
 e) Possibilidade de instalação em incubadoras, sempre que necessário.
 
-2 - No âmbito da presente portaria, as normas que se referem a «empresas» são aplicáveis a todas as tipologias de projetos previstas no n.º 1 do artigo 5.º, salvo menção em contrário.
+2 - Os apoios financeiros referidos nas alíneas a) e b) do número anterior, não podem exceder no seu conjunto, ou em separado, o apoio máximo atribuído pelo IEFP de (euro) 200 000,00.
+
+3 - No âmbito da presente portaria, as normas que se referem a «empresas» são aplicáveis a todas as tipologias de projetos previstas no n.º 1 do artigo 5.º, salvo menção em contrário.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 44/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/portaria/44-2023-207272805), em vigor a partir de 2023-02-11

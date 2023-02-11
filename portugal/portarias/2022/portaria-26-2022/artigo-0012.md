@@ -14,6 +14,8 @@ iii) Alargamento de competências na área do empreendedorismo e da capacitaçã
 
 2 - Durante os períodos referidos no número anterior, podem ser realizadas outras atividades complementares, nomeadamente bootcamps, bem como instalação das novas empresas criadas em incubadoras.
 
-3 - A mentoria e consultoria especializada, bem como as atividades previstas no número anterior, são desenvolvidas por entidades pertencentes à Rede Nacional de Incubadoras e Aceleradoras e que são credenciadas pelo IEFP, I. P., como parceiro de acompanhamento Empreende XXI, nos termos definidos no regulamento previsto no artigo 23.º
+3 - A mentoria e consultoria especializada, bem como as atividades previstas no número anterior, são desenvolvidas por incubadoras protocoladas com a Startup Portugal e que são credenciadas pelo IEFP, I. P., como parceiro de acompanhamento Empreende XXI, nos termos definidos no regulamento previsto no artigo 23.º
 
 4 - No âmbito do apoio prestado podem ainda ser disponibilizados mentores para acompanhamento do projeto em contexto de trabalho colaborativo ou de incubação de projetos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 44/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/portaria/44-2023-207272805), em vigor a partir de 2023-02-11
