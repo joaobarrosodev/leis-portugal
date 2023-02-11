@@ -16,9 +16,9 @@ f) Informação sobre os meios de reação judiciais e extrajudiciais de resolu�
 
 2 - Os balcões eletrónicos devem poder intermediar nos procedimentos a serem desenvolvidos entre os interessados e as autoridades administrativas competentes, recebendo os atos de uns e outros, mediante a entrega do correspondente recibo, e transmitindo-o imediatamente.
 
-3 - O tempo que medeia entre a receção pelo balcão eletrónico dos documentos apresentados e a sua entrega ao destinatário é descontado nos prazos procedimentais em caso de justo impedimento, designadamente quando ocorra, de modo comprovado, uma interrupção técnica do funcionamento dos meios eletrónicos indispensáveis à transmissão, que não seja imputável ao órgão competente.
+3 - Os prazos procedimentais iniciam a sua contagem com a submissão do requerimento no balcão eletrónico.
 
-4 - Salvo o disposto em lei especial, os balcões eletrónicos asseguram a emissão automatizada de atos meramente certificativos e a notificação de decisões que incidam sobre os requerimentos formulados através daquele suporte eletrónico.
+4 - Os balcões eletrónicos asseguram a emissão automatizada de atos meramente certificativos e a notificação de decisões que incidam sobre os requerimentos formulados e podem proceder à emissão automatizada de atos.
 
 5 - Sem prejuízo do exercício imediato dos direitos ou interesses legalmente protegidos do interessado no procedimento, não são devidas taxas quando, sempre que tal esteja legalmente previsto, os respetivos valores ou fórmulas de cálculo não sejam introduzidos nas plataformas eletrónicas no âmbito das quais correm os procedimentos a que dizem respeito.
 
@@ -28,4 +28,4 @@ a) A falta de introdução dos respetivos valores ou fórmulas de cálculo nas p
 
 b) No prazo de cinco dias contados do início do procedimento, sejam inseridos os respetivos valores ou fórmulas de cálculo nas plataformas e notificado o interessado para proceder ao seu pagamento.
 
-> Nota: [Declaração de Retificação n.º 7-A/2023 - Diário da República n.º 42/2023, 2º Suplemento, Série I de 2023-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-a-2023-208013507) retifica a data de produção de efeitos das alterações ao presente artigo, determinadas pelo Decreto-Lei n.º 11/2023, de 10 de fevereiro, de 2024-01-01 para 2023-03-01.
+> Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2024-01-01

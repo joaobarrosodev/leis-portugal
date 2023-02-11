@@ -2,7 +2,9 @@
 
 1 - O responsável pela direção do procedimento pode determinar aos interessados a prestação de informações, a apresentação de documentos ou coisas, a sujeição a inspeções e a colaboração noutros meios de prova.
 
-2 - É legítima a recusa às determinações previstas no número anterior, quando a obediência às mesmas:
+2 - A solicitação, aos interessados, de informações, documentos ou coisas e de elementos complementares, o convite do interessado ao aperfeiçoamento do pedido, a sujeição a inspeções ou o pedido de prestação de provas aos interessados apenas pode ocorrer por uma única vez no procedimento.
+
+3 - É legítima a recusa às determinações previstas no número anterior, quando a obediência às mesmas:
 
 a) Envolver a violação de sigilo profissional ou segredo comercial ou industrial;
 
@@ -12,4 +14,6 @@ c) Importar a revelação de factos puníveis, praticados pelo próprio interess
 
 d) For suscetível de causar dano moral ou material ao próprio interessado ou a alguma das pessoas referidas na alínea anterior.
 
-> Nota: [Declaração de Retificação n.º 7-A/2023 - Diário da República n.º 42/2023, 2º Suplemento, Série I de 2023-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-a-2023-208013507) retifica a data de produção de efeitos das alterações ao presente artigo, determinadas pelo Decreto-Lei n.º 11/2023, de 10 de fevereiro, de 2024-01-01 para 2023-03-01.
+4 - As situações previstas no n.º 2 só suspendem a contagem de prazos a partir do décimo dia após a sua receção pelo interessado sem que este as observe.
+
+> Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2024-01-01

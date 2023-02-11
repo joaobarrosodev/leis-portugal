@@ -2,8 +2,10 @@
 
 1 - Se o requerimento inicial não satisfizer o disposto no artigo 102.º, o requerente é convidado a suprir as deficiências existentes.
 
-2 - Sem prejuízo do disposto no número anterior, devem os órgãos e agentes administrativos procurar suprir oficiosamente as deficiências dos requerimentos, de modo a evitar que os interessados sofram prejuízos por virtude de simples irregularidades ou de mera imperfeição na formulação dos seus pedidos.
+2 - Para efeitos do disposto no número anterior, o convite é efetuado segundo os trâmites previstos no artigo 117.º e, quando haja lugar a solicitação de prova aos interessados, no mesmo momento que esta.
 
-3 - São liminarmente rejeitados os requerimentos não identificados e aqueles cujo pedido seja ininteligível.
+3 - Sem prejuízo do disposto no n.º 1, devem os órgãos e agentes administrativos procurar suprir oficiosamente as deficiências dos requerimentos, de modo a evitar que os interessados sofram prejuízos por virtude de simples irregularidades ou de mera imperfeição na formulação dos seus pedidos.
 
-> Nota: [Declaração de Retificação n.º 7-A/2023 - Diário da República n.º 42/2023, 2º Suplemento, Série I de 2023-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-a-2023-208013507) retifica a data de produção de efeitos das alterações ao presente artigo, determinadas pelo Decreto-Lei n.º 11/2023, de 10 de fevereiro, de 2024-01-01 para 2023-03-01.
+4 - São liminarmente rejeitados os requerimentos não identificados e aqueles cujo pedido seja ininteligível.
+
+> Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2024-01-01

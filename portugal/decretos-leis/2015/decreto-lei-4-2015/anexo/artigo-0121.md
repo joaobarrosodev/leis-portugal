@@ -4,6 +4,10 @@
 
 2 - No exercício do direito de audiência, os interessados podem pronunciar-se sobre todas as questões com interesse para a decisão, em matéria de facto e de direito, bem como requerer diligências complementares e juntar documentos.
 
-3 - A realização da audiência suspende a contagem de prazos em todos os procedimentos administrativos.
+3 - O órgão competente apenas pode realizar uma única audiência prévia, na qual deve incluir toda a matéria de facto e de direito que sustenta o sentido provável da decisão.
 
-> Nota: [Declaração de Retificação n.º 7-A/2023 - Diário da República n.º 42/2023, 2º Suplemento, Série I de 2023-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-a-2023-208013507) retifica a data de produção de efeitos das alterações ao presente artigo, determinadas pelo Decreto-Lei n.º 11/2023, de 10 de fevereiro, de 2024-01-01 para 2023-03-01.
+4 - O disposto no número anterior não prejudica a realização de audiência prévia adicional em virtude de ocorrência de factos supervenientes que alterem o sentido da decisão.
+
+5 - A realização da audiência não suspende a contagem de prazos em procedimentos administrativos.
+
+> Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2024-01-01

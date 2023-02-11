@@ -10,4 +10,6 @@
 
 5 - A interpelação a que se refere o número anterior deve ser efetuada decorridos 10 dias, a contar do termo do prazo para a autorização ou aprovação, devendo o órgão competente, nesse caso, emiti-las no prazo de 20 dias.
 
-> Nota: [Declaração de Retificação n.º 7-A/2023 - Diário da República n.º 42/2023, 2º Suplemento, Série I de 2023-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-a-2023-208013507) retifica a data de produção de efeitos das alterações ao presente artigo, determinadas pelo Decreto-Lei n.º 11/2023, de 10 de fevereiro, de 2024-01-01 para 2023-03-01.
+6 - A falta de pagamento de taxas ou despesas não impede a formação de deferimento tácito.
+
+> Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2024-01-01
