@@ -6,7 +6,7 @@
 
 3 - A autoridade competente pode impor ao utilizador, no prazo de 30 dias a contar da entrega do título, a adopção de medidas destinadas a eliminar ou minimizar a alteração da composição qualitativa e quantitativa dos efluentes brutos ou após tratamento e o incumprimento dos objectivos ambientais resultantes da utilização.
 
-4 - No prazo de seis meses antes do respetivo termo e desde que se mantenham as condições previstas no artigo 21.º ou aquelas que determinaram a sua atribuição, pode ser solicitada a renovação de licença:
+4 - Caso se mantenham as condições previstas no artigo 21.º ou aquelas que determinaram a sua atribuição, incluindo o cumprimento das obrigações determinadas no título, e se mantenham as circunstâncias de facto existentes à data da sua emissão, são automaticamente renovadas, pelo mesmo prazo, salvo oposição expressa do seu titular, as seguintes licenças:
 
 a) De rejeição de águas residuais;
 
@@ -23,6 +23,8 @@ a) O título é emitido por 30 anos, podendo, findo este período, ser emitido n
 b) Em caso de morte do respetivo titular, o título é transmissível aos seus herdeiros ou legatários, caso se verifique a manutenção das condições e requisitos que determinaram a sua atribuição.
 
 6 - A licença de pesquisa é válida pelo prazo máximo de um ano.
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2018 - Diário da República n.º 44/2018, Série I de 2018-03-02](https://diariodarepublica.pt/dr/detalhe/lei/12-2018-114796183), em vigor a partir de 2018-03-03
 
