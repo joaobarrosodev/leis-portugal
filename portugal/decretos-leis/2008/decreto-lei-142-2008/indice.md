@@ -58,7 +58,7 @@
 
 [Artigo 23.º-A — Áreas sujeitas a regimes de proteção](artigo-0023-a.md)
 
-[Artigo 23.º-B — Atividades condicionadas](artigo-0023-b-o.md)
+[Artigo 23-B.º — Atividades condicionadas](artigo-0023-b-o.md)
 
 [Artigo 24.º — Sinalização](artigo-0024.md)
 
