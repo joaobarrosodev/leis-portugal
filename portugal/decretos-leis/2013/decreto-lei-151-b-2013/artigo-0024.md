@@ -8,10 +8,12 @@
 
 4 - A decisão de prorrogação do prazo de validade da decisão sobre a conformidade ambiental do projeto de execução é proferida pela autoridade de AIA no prazo máximo de 50 dias a contar da data do pedido, e comunicada à entidade licenciadora ou competente para a autorização e ao proponente.
 
-5 - A autoridade de AIA pode solicitar, por uma única vez, elementos adicionais necessários à análise do pedido de prorrogação referidos nos números anteriores, suspendendo-se o prazo de decisão da prorrogação durante o período que for fixado para a resposta do proponente ao solicitado.
+5 - A autoridade de AIA pode solicitar, por uma única vez, elementos adicionais necessários à análise do pedido de prorrogação referidos nos números anteriores.
 
 6 - Terminado o prazo fixado para apresentação dos elementos mencionados no número anterior sem que os mesmos tenham sido apresentados ou sem que tenha sido solicitada a extensão do referido prazo, o pedido de prorrogação é dado sem efeito e o procedimento extinto.
 
 7 - O pedido de prorrogação da DIA ou da decisão sobre a conformidade ambiental do projeto de execução só pode ser deferido por uma única vez e caso se mantenham válidas as condições que presidiram à emissão das mesmas, designadamente no que se refere à situação do ambiente potencialmente afetado pelo projeto.
 
 8 - Caso não seja proferida decisão nos prazos referidos nos n.os 3 e 4 consideram-se os respetivos pedidos tacitamente deferidos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11

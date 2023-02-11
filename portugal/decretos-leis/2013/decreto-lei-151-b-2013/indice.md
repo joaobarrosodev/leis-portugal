@@ -86,7 +86,23 @@
 
 [Artigo 31.º — Modalidades de divulgação](artigo-0031.md)
 
-### Capítulo IV — Impactes transfronteiriços e interlocução com a Comissão Europeia
+### Capítulo IV — Análise ambiental de corredores
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11
+
+[Artigo 31.º-A — Objetivo e âmbito da análise ambiental de corredores](artigo-0031-a.md)
+
+[Artigo 31.º-B — Entidades intervenientes](artigo-0031-b.md)
+
+[Artigo 31.º-C — Procedimento de análise ambiental de corredores](artigo-0031-c.md)
+
+[Artigo 31.º-D — Efeitos da decisão e articulação com os regimes de avaliação ambiental estratégica e avaliação de impacte ambiental](artigo-0031-d.md)
+
+[Artigo 31.º-E — Prorrogação do prazo de validade da decisão](artigo-0031-e.md)
+
+### Capítulo V — Impactes transfronteiriços e interlocução com a Comissão Europeia
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11
 
 [Artigo 32.º — Consulta recíproca](artigo-0032.md)
 
@@ -98,7 +114,9 @@
 
 [Artigo 36.º — Intercâmbio de informação com a Comissão Europeia](artigo-0036.md)
 
-### Capítulo V — Fiscalização e sanções
+### Capítulo VI — Fiscalização e sanções
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11
 
 [Artigo 37.º — Tutela graciosa e contenciosa](artigo-0037.md)
 
@@ -116,7 +134,9 @@
 
 [Artigo 44.º — Destino das coimas](artigo-0044.md)
 
-### Capítulo VI — Disposições finais
+### Capítulo VII — Disposições finais
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11
 
 [Artigo 45.º — Articulação com outros regimes](artigo-0045.md)
 
@@ -138,7 +158,7 @@
 
 [Anexo I — [a que se refere a alínea a) do n.º 3 do artigo 1.º]](anexo-i/anexo.md)
 
-[Anexo II — [a que se refere a alínea b) do n.º 3 do artigo 1.º do Decreto -Lei n.º 151-B/2013, de 31 de outubro]](anexo-ii/anexo.md)
+[Anexo II — [a que se refere a alínea b) do n.º 3 do artigo 1.º do Decreto -Lei n.º 151 -B/2013, de 31 de outubro]](anexo-ii/anexo.md)
 
 [Anexo III — [a que se referem as subalíneas ii) e iii) da alínea b) e a alínea c) do n.º 3 do artigo 1.º, o n.º 4 e a alínea a) do n.º 11 do artigo 3.º e a alínea a) do n.º 1 do artigo 10.º]](anexo-iii/anexo.md)
 
@@ -147,3 +167,5 @@
 [Anexo V — (a que se refere o n.º 1 do artigo 13.º e o n.º 2 do artigo 14.º)](anexo-v/anexo.md)
 
 [Anexo VI — (a que se refere o n.º 1 do artigo 29.º)](anexo-vi/anexo.md)
+
+[Anexo VII — (a que se refere o n.º 3 do artigo 31.º-C)](anexo-vii/anexo.md)

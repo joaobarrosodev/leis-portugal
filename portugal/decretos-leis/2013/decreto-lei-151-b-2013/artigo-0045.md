@@ -12,6 +12,10 @@
 
 6 - Sem prejuízo do disposto nos números anteriores, o proponente deve ter em conta, na informação a apresentar para efeitos de cumprimento das obrigações constantes no presente regime, e sempre que pertinente, os resultados disponíveis de outras avaliações de natureza ambiental.
 
+7 - A avaliação ambiental nos termos do Decreto-Lei n.º 232/2007, de 15 de junho, na sua redação atual, dos parques ou polos de desenvolvimento industrial, zonas industriais e logísticas e plataformas logísticas dispensa a necessidade de AIA e de análise caso a caso dos mesmos, ao abrigo do presente decreto-lei, sem prejuízo da eventual necessidade de AIA relativamente aos projetos específicos aí a instalar.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 152-B/2017 - Diário da República n.º 236/2017, 1º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-b-2017-114337013), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2014 - Diário da República n.º 58/2014, Série I de 2014-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2014-572123), em vigor a partir de 2014-03-29

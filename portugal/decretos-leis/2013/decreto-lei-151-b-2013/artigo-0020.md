@@ -2,7 +2,11 @@
 
 1 - O projeto de execução está sujeito à verificação de conformidade ambiental com a DIA sempre que o procedimento de AIA ocorra em fase de estudo prévio ou de anteprojeto.
 
-2 - Para efeitos do disposto no número anterior o proponente apresenta, junto da entidade licenciadora ou competente para a autorização do projeto, o projeto de execução, acompanhado do RECAPE, os quais são remetidos, no prazo de cinco dias, à autoridade de AIA.
+2 - Para efeitos do disposto no número anterior, o proponente apresenta o projeto de execução, acompanhado do RECAPE:
+
+a) Através de uma plataforma eletrónica da entidade licenciadora ou competente para a autorização do projeto; ou
+
+b) Caso a entidade licenciadora ou competente para autorização do projeto não disponha de plataforma eletrónica ou o projeto em causa não esteja sujeito a procedimento de licenciamento ou autorização, o proponente deve submeter o RECAPE através da plataforma SILiAmb, a qual comunica o RECAPE, no prazo de um dia, à entidade licenciadora ou competente para autorização do projeto.
 
 3 - Excetuam-se do disposto no número anterior os projetos para os quais não se encontram definidos procedimentos de licenciamento ou autorização, caso em que o proponente apresenta a documentação diretamente na autoridade de AIA.
 
@@ -15,5 +19,7 @@
 7 - No prazo de sete dias após o termo do período da consulta pública, a autoridade de AIA elabora e disponibiliza o relatório da consulta pública.
 
 8 - A autoridade de AIA ou a CA, considerando o previsto no n.º 5, e tendo em conta a análise técnica do RECAPE, do relatório da consulta pública e de outros elementos relevantes constantes do processo, elabora o parecer técnico final sobre a conformidade ambiental do projeto de execução e, quando essa tarefa recaia sobre a CA, remete-o à autoridade de AIA até 10 dias antes do termo do prazo previsto no n.º 7 do artigo seguinte.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 152-B/2017 - Diário da República n.º 236/2017, 1º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-b-2017-114337013), em vigor a partir de 2018-01-01
