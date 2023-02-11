@@ -72,6 +72,8 @@
 
 [Artigo 28.º-A — Dispensa de apresentação de documentos](artigo-0028-a.md)
 
+[Artigo 28.º-B — Certificação de deferimentos tácitos e de comunicação prévia com prazo sem pronúncia da entidade competente](artigo-0028-b.md)
+
 [Artigo 29.º — Respostas por meios eletrónicos e via postal sem franquia](artigo-0029.md)
 
 [Artigo 30.º — Meios automáticos de pagamento](artigo-0030.md)
@@ -135,3 +137,7 @@
 [Artigo 52.º — Norma revogatória](artigo-0052.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo I — Modelo de aviso a enviar ao ministério ou à pessoa coletiva sobre a ocorrência de pedido de emissão de certidão de ato tácito e o envio de informação sobre a existência de ato expresso, previsto no n.º 4 do artigo 28.º-A](anexo-i/anexo.md)
+
+[Anexo II — Modelo de certidão de deferimento tácito previsto no n.º 6 do artigo 28.º-A](anexo-ii/anexo.md)
