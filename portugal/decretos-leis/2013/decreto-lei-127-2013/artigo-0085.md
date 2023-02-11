@@ -4,7 +4,7 @@
 
 2 - A decisão final da APA, I.P., é proferida no prazo de 10 dias contados da data da realização da vistoria conduzida pela EC competente, sendo-lhe remetida cópia da apólice de seguro de responsabilidade civil extracontratual.
 
-3 - Na falta de disposições aplicáveis no regime jurídico de licenciamento da atividade relativas à realização de vistoria prévia ao início de exploração ou alteração ou renovação de instalações de incineração ou coincineração de resíduos, o requerente solicita à APA, I.P., a realização de uma vistoria com uma antecedência mínima de 30 dias relativamente à data prevista para o início da exploração da instalação.
+3 - Na falta de disposições aplicáveis no regime jurídico de licenciamento da atividade relativas à realização de vistoria prévia ao início de exploração ou alteração de instalações de incineração ou coincineração de resíduos, o requerente solicita à APA, I. P., a realização de uma vistoria com uma antecedência mínima de 30 dias relativamente à data prevista para o início da exploração da instalação.
 
 4 - A APA, I.P., conduz a vistoria prevista no número anterior e notifica a EC para estar presente.
 
@@ -21,3 +21,5 @@ b) A verificação do cumprimento das condições previamente estabelecidas, des
 8 - A APA, I.P., defere o pedido caso o auto de vistoria seja favorável ao início da exploração da instalação e indefere-o nos casos previstos no n.º 6 do artigo 77.º.
 
 9 - A APA, I.P., comunica a decisão final à EC competente e à CCDR territorialmente competente.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01

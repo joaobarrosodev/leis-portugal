@@ -30,4 +30,6 @@ vii) Deficiente instrução do pedido de LA, que não seja suscetível de suprim
 
 5 - Não ocorrendo o indeferimento liminar previsto no número anterior, o pedido de LA passa à fase de avaliação técnica e consulta pública.
 
-6 - Verificando-se o recurso a entidades acreditadas, o operador, em conformidade com o estabelecido no n.º 3 do artigo 10.º do Sistema da Industria Responsável (SIR), previsto no Decreto-Lei n.º 169/2012, de 1 de agosto, entrega o pedido de LA à EC, acompanhado de um relatório de conformidade, elaborado e validado de acordo com o formato disponibilizado no portal da APA, I.P..
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01

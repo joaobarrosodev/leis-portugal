@@ -20,7 +20,7 @@ f) As medidas relativas às condições não habituais de exploração que possa
 
 g) Os prazos de entrega de relatórios ou planos complementares, nomeadamente para a melhoria do desempenho ambiental ou para a desativação da instalação, quando aplicável;
 
-h) O prazo de validade da LA.
+h) (Revogada);
 
 4 - A LA deve, ainda, prever condições suplementares para garantir o cumprimento do objetivo de qualidade ambiental, se para esse efeito forem exigíveis condições mais restritivas do que as que podem ser obtidas com a utilização das MTD.
 
@@ -41,3 +41,5 @@ b) Ter em consideração as características técnicas da instalação em causa,
 10 - Em qualquer dos casos previstos no número anterior, as condições da LA devem prever disposições relativas à minimização da poluição a longa distância ou transfronteiras e garantir um nível elevado de proteção do ambiente no seu todo.
 
 11 - A LA de uma instalação que desenvolva atividades abrangidas pelo anexo II do Decreto-Lei n.º 38/2013, de 15 de março, não deve incluir um VLE aplicável às emissões diretas de um GEE, previsto no mesmo anexo, salvo se for necessário assegurar que não é causada qualquer poluição local significativa.
+
+> Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01

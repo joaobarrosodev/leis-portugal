@@ -10,7 +10,7 @@ b) A monitorização referida na alínea anterior pode ser efetuada apenas uma v
 
 c) A monitorização pontual pode ser efetuada apenas uma vez por ano no caso de fontes associadas a atividades ou instalações em que o caudal mássico de emissão de COV é inferior a 2 kg/h.
 
-d) No caso de fontes com as mesmas caraterísticas técnicas, associadas aos mesmos tipo e fase de processo produtivo, cujos efluentes gasosos têm a mesma natureza e a mesma composição qualitativa e quantitativa, as medições de COV podem ser efetuadas, com carácter rotativo, num número representativo de fontes pontuais, em conformidade com o Quadro 57, assumindo-se para as restantes fontes os valores medidos nas fontes caraterizadas nessa campanha.
+d) No caso de fontes com as mesmas caraterísticas técnicas, associadas aos mesmos tipo e fase de processo produtivo, cujos efluentes gasosos têm a mesma natureza e a mesma composição qualitativa e quantitativa, as medições de COV podem ser efetuadas, com carácter rotativo, num número representativo de fontes pontuais, em conformidade com o Quadro 56, assumindo-se para as restantes fontes os valores medidos nas fontes caraterizadas nessa campanha.
 
 3. As fontes pontuais cujos efluentes gasosos são constituídos por poluentes classificados com frases de risco ou de advertência de perigo não podem usufruir do caso particular previsto na alínea d).
 
@@ -23,3 +23,5 @@ QUADRO 56
 Número de chaminés a monitorizar no caso de fontes múltiplas
 
 (ver documento original)
+
+> Retificado pelo/a [Declaração de Retificação n.º 45-A/2013 - Diário da República n.º 209/2013, 2º Suplemento, Série I de 2013-10-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/45-a-2013-169457), produz efeitos a partir de 2013-08-31

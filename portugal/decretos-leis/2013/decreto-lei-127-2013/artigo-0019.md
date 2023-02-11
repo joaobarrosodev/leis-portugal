@@ -43,3 +43,7 @@ a) Por decisão fundamentada da APA, I.P., que imponha ao operador a adoção da
 b) Por requerimento do operador quando pretenda introduzir uma alteração ou ajustamento ao projeto da instalação, nos termos do disposto no capítulo IV.
 
 10 - No caso da alínea b) do número anterior, o pedido de alteração é instruído com os elementos relevantes referidos no artigo 71.º.
+
+11 - Sempre que se verifique uma das situações referidas no n.º 7 sem que o operador solicite a atualização da LA, a APA, I. P., pode determinar, por decisão fundamentada, a necessidade dessa atualização, sob pena de suspensão da LA.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01

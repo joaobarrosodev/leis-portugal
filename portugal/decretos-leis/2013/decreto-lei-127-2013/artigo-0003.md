@@ -8,13 +8,13 @@ b) «Águas subterrâneas», as águas subterrâneas na aceção da definição 
 
 c) «Alteração substancial», uma alteração da natureza ou do funcionamento ou uma qualquer modificação ou ampliação de uma instalação, de uma instalação de combustão, de uma instalação de incineração de resíduos ou de uma instalação de coincineração de resíduos, que seja suscetível de produzir efeitos nocivos e significativos na saúde humana ou no ambiente;
 
-d) «Licença de exploração» ou «LE», decisão final emitida pela Agência Portuguesa do Ambiente, I.P. (APA, I.P.), sobre o licenciamento da exploração de instalação de incineração ou coincineração de resíduos nos casos em que seja aplicável o procedimento de licenciamento articulado, previsto na secção III do capítulo IV;
+d) «Licença de exploração» ou «LE», decisão final emitida pela Agência Portuguesa do Ambiente, I.P. (APA, I.P.), sobre o licenciamento da exploração de instalação de incineração ou coincineração de resíduos nos casos em que seja aplicável o procedimento de licenciamento autónomo, previsto na secção II do capítulo IV;
 
 e) «Aves de capoeira», as aves de capoeira na aceção do n.º 1 do artigo 5.º do anexo VIII ao Decreto-Lei n.º 79/2011, de 20 de junho, relativo às condições de polícia sanitária que regem o comércio intracomunitário e as importações de aves de capoeira e de ovos para incubação provenientes de países terceiros;
 
 f) «Biomassa», produtos que consistem, na totalidade ou em parte, numa matéria vegetal proveniente da agricultura ou da silvicultura que pode ser utilizada como combustível para efeitos de recuperação do seu teor energético, bem como os seguintes resíduos quando utilizados como combustível:
 
-i) Matéria-prima vegetal resultantes de atividades nos domínios da agricultura e da silvicultura;
+i) Matéria-prima vegetal resultante de atividades nos domínios da agricultura e da silvicultura;
 
 ii) Resíduos vegetais da indústria de transformação de produtos alimentares, se o calor gerado for recuperado;
 
@@ -175,3 +175,5 @@ mmm) «Valores de emissão associados às Melhores Técnicas Disponíveis (MDT)�
 nnn) «Valor limite de emissão» ou «VLE», a massa, expressa em função de determinados parâmetros específicos, a concentração ou o nível de uma emissão, que não deve ser excedido durante um ou mais períodos determinados;
 
 ooo) «Verniz», um revestimento transparente.
+
+> Retificado pelo/a [Declaração de Retificação n.º 45-A/2013 - Diário da República n.º 209/2013, 2º Suplemento, Série I de 2013-10-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/45-a-2013-169457), produz efeitos a partir de 2013-08-31

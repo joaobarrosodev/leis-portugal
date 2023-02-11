@@ -280,7 +280,9 @@
 
 [Artigo 120.º — Entrada em vigor e produção de efeitos](artigo-0120.md)
 
-[Anexo I — Categorias de atividades industriais e agropecuárias a que se refere o Capítulo II](anexo-i/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo I — Categorias de atividades industriais e agropecuárias a que se refere o capítulo ii](anexo-i/anexo.md)
 
 [Anexo II — Lista indicativa das principais substâncias poluentes a considerar para a fixação dos VLE prevista na alínea a) do n.º 3 do artigo 41.º](anexo-ii/anexo.md)
 
@@ -298,7 +300,7 @@
 
 [Parte 4 — Avaliação do cumprimento de VLE, a que se refere o artigo 55.º](anexo-v/parte-4.md)
 
-[Parte 5 — Taxa mínima de dessulfurização, a que se refere o artigo 46.º](anexo-v/parte-5.md)
+[Parte 5 — Taxa mínima de dessulfurização, a que se refere o artigo 47.º](anexo-v/parte-5.md)
 
 [Parte 6 — Cumprimento da taxa de dessulfurização, a que se refere o artigo 47.º](anexo-v/parte-6.md)
 

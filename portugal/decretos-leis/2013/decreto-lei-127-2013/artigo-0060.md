@@ -24,4 +24,6 @@ b) Licença de exploração, no caso do procedimento autónomo, ou decisão de e
 
 4 - Os procedimentos previstos nos números anteriores envolvem a decisão sobre a autorização da instalação associada ao desenvolvimento da operação de incineração ou coincineração de resíduos, e a vistoria em momento anterior à emissão de decisão final sobre a autorização do desenvolvimento da operação de gestão de resíduos em apreço.
 
-5 - Os prazos referidos no n.º 2 são reduzidos a um quinto quando se verifique a intervenção de entidades acreditadas ao nível da instrução do pedido de licença.
+5 - Os prazos referidos no n.º 2 são reduzidos em um quinto quando se verifique a intervenção de entidades acreditadas ao nível da instrução do pedido de licença.
+
+> Retificado pelo/a [Declaração de Retificação n.º 45-A/2013 - Diário da República n.º 209/2013, 2º Suplemento, Série I de 2013-10-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/45-a-2013-169457), produz efeitos a partir de 2013-08-31

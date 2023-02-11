@@ -11,3 +11,5 @@
 5 - O disposto no presente artigo não dispensa o operador da entrega do relatório de base previsto no n.º 1 do artigo 42.º, quando aplicável.
 
 6 - A decisão de renovação das licenças em caso de atualização é proferida nos prazos previstos nos artigos 40.º e 60.º.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01

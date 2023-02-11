@@ -1,4 +1,4 @@
-## Anexo I — Categorias de atividades industriais e agropecuárias a que se refere o Capítulo II
+## Anexo I — Categorias de atividades industriais e agropecuárias a que se refere o capítulo ii
 
 Os limiares estabelecidos neste anexo referem-se, regra geral, à capacidade de produção ou a rendimentos. Se o mesmo operador exercer várias atividades da mesma rubrica na mesma instalação ou no mesmo local, as capacidades dessas atividades são adicionadas.
 
@@ -52,17 +52,29 @@ b) Produção de cal em fornos com uma capacidade de produção superior a 50 t 
 
 c) Produção de óxido de magnésio em fornos com capacidade superior a 50 t por dia;
 
-d) Produção de amianto e de fabrico de produtos à base de amianto;
+3.2 Produção de amianto e de fabrico de produtos à base de amianto;
 
-e) Produção de vidro, incluindo fibras de vidro, com uma capacidade de fusão superior a 20 t por dia;
+3.3 Produção de vidro, incluindo fibras de vidro, com uma capacidade de fusão superior a 20 t por dia;
 
-f) Fusão de matérias minerais, incluindo a produção de fibras minerais, com uma capacidade de fusão superior a 20 t por dia;
+3.4 Fusão de matérias minerais, incluindo a produção de fibras minerais, com uma capacidade de fusão superior a 20 t por dia;
 
-g) Fabrico de produtos cerâmicos por aquecimento, nomeadamente telhas, tijolos, refratários, ladrilhos, produtos de grés ou porcelanas, com uma capacidade de produção superior a 75 t por dia, com uma capacidade de forno superior a 4 m3 e uma densidade de carga enformada por forno superior a 300 kg/m3.
+3.5 Fabrico de produtos cerâmicos por aquecimento, nomeadamente telhas, tijolos, refratários, ladrilhos, produtos de grés ou porcelanas, com uma capacidade de produção superior a 75 t por dia, com uma capacidade de forno superior a 4 m3 e uma densidade de carga enformada por forno superior a 300 kg/m3.
 
 4. Instalações do setor químico:
 
-Para efeitos do presente número, considera-se «produção» a produção em quantidade industrial por transformação química ou biológica das substâncias ou grupos de substâncias referidas nos pontos 4.1 a 4.6.
+Para efeitos do presente número, considera-se «produção» a produção em quantidade industrial por transformação química ou biológica das substâncias ou grupos de substâncias referidas nos pontos 4.1 a 4.6. A existência de propósito comercial não determina só por si a existência de escala industrial.
+
+Não possui escala industrial:
+
+i) O desenvolvimento e a aplicação de técnicas emergentes, consideradas como as técnicas utilizadas pela primeira vez numa atividade industrial que, se comercialmente desenvolvida, pode assegurar um nível geral de proteção do ambiente mais elevado ou permitir, pelo menos, o mesmo nível de proteção do ambiente e maiores poupanças;
+
+ii) A preparação final de produtos em loja;
+
+iii) A produção em estabelecimentos comerciais;
+
+iv) A produção em loja de retalho;
+
+v) As pequenas atividades de fabrico artesanal, entendendo-se como tais as que sejam exercidas em estabelecimentos com potência elétrica igual ou inferior a 99 kVA, potência térmica não superior a 4 x 10(elevado a 6) kJ/h e número de trabalhadores não superior a 20.
 
 4.1 Fabrico de produtos químicos orgânicos, como:
 
@@ -90,7 +102,7 @@ k) Detergentes e tensioativos;
 
 4.2 Fabrico de produtos químicos inorgânicos, como:
 
-a) Gases, como amoníaco, cloro ou cloreto de hidrogénio, flúor e fluoreto de hidrogénio, óxidos de carbono, compostos de enxofre, óxidos de azoto, hidrogénio, dióxido de enxofre, dicloreto de carbonilo;
+a) Gases, como amoníaco, cloro ou cloreto de hidrogénio, flúor e fluoreto de hidrogénio, óxidos de carbono, compostos de enxofre, óxidos de azoto, hidrogénio, dióxido de enxofre, dicloreto de carbonilo, com exceção do hidrogénio de origem renovável, produzido por eletrólise de água, quando inorgânico;
 
 b) Ácidos, como ácido crómico, ácido fluorídrico, ácido fosfórico, ácido nítrico, ácido clorídrico, ácido sulfúrico, óleum, ácidos sulfurados;
 
@@ -235,3 +247,7 @@ c) 750 lugares para porcas;
 6.10 Conservação de madeiras e de produtos à base de madeira com químicos, com uma capacidade de produção superior a 75 m3 por dia, para além do tratamento exclusivo contra o azulamento;
 
 6.11 Tratamento realizado independentemente de águas residuais não abrangidas pelo Decreto-Lei n.º 152/97, de 19 de junho, provenientes de uma instalação abrangida pelo capítulo II.
+
+> Alterado pelo/a Anexo III do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01
+
+> Retificado pelo/a [Declaração de Retificação n.º 45-A/2013 - Diário da República n.º 209/2013, 2º Suplemento, Série I de 2013-10-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/45-a-2013-169457), produz efeitos a partir de 2013-08-31

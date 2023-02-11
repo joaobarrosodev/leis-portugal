@@ -2,7 +2,7 @@
 
 1 - A alteração das entradas máximas numa instalação existente, nos termos previstos no n.º 2 do artigo 98.º, expressas como a massa de solventes orgânicos média utilizada por dia, quando a instalação estiver a funcionar com o volume de produção para o qual foi projetado e excluídas as operações de arranque e de paragem ou a manutenção dos equipamentos, é considerada uma alteração substancial se conduzir a um aumento das emissões de COV superior a:
 
-a) 25 % para uma instalação em que se realize uma atividade abrangida pelos limiares inferiores referidos nos n.os 1, 3, 4, 5, 8, 10, 13, 16 ou 17 do quadro n.º 54 constante da parte 2 do anexo VII, ou uma atividade abrangida por um dos outros números desse quadro, e que tenha um consumo de solventes inferior a 10 toneladas/ano;
+a) 25% para uma instalação em que se realize uma atividade abrangida pelos limiares inferiores referidos nos n.os 1, 3, 4, 5, 8, 10, 13, 16 ou 17 do quadro n.º 53 constante da parte 2 do anexo VII, ou uma atividade abrangida por um dos outros números desse quadro, e que tenha um consumo de solventes inferior a 10 toneladas/ano;
 
 b) 10 % para todas as outras instalações.
 
@@ -15,3 +15,5 @@ b) 10 % para todas as outras instalações.
 5 - As EC remetem à entidade competente as notificações recebidas no âmbito do número anterior.
 
 6 - Em caso de alterações substanciais, a entidade competente verifica a conformidade da instalação com os requisitos do presente decreto-lei.
+
+> Retificado pelo/a [Declaração de Retificação n.º 45-A/2013 - Diário da República n.º 209/2013, 2º Suplemento, Série I de 2013-10-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/45-a-2013-169457), produz efeitos a partir de 2013-08-31

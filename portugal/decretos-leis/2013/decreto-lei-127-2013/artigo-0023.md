@@ -1,6 +1,6 @@
 ###### Artigo 23.º — Deferimento tácito
 
-1 - Decorrido o prazo estabelecido para a decisão do pedido de licença sem que esta tenha sido proferida e não se verificando nenhuma causa de indeferimento, considera-se tacitamente deferido o pedido de licenciamento.
+1 - Decorrido o prazo estabelecido para a decisão do pedido de licença sem que esta tenha sido notificada ao interessado, considera-se tacitamente deferido o pedido de licenciamento.
 
 2 - O deferimento tácito do pedido de licenciamento não dispensa o cumprimento de todas as obrigações legais aplicáveis, designadamente, das seguintes:
 
@@ -16,6 +16,8 @@ e) Condições estabelecidas no título ou na informação prévia de utilizaç�
 
 f) Condições estabelecidas no título de emissão de gases com efeito de estufa (TEGEE).
 
-3 - Ocorrendo o deferimento tácito do pedido de LA, a APA, I.P., emite automaticamente, através do balcão único, certidão comprovativa do decurso do prazo para a emissão da LA.
+3 - (Revogado.)
 
-4 - A certidão prevista no número anterior é substituída pela LA respetiva assim que possível, devendo a decisão da EC sobre o início da exploração ter em conta o conteúdo do pedido de LA.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01

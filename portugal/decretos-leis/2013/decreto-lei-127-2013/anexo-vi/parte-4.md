@@ -89,3 +89,5 @@ b) No ou nos outros fluxos de águas residuais, antes da respetiva entrada na ET
 c) No ponto da descarga final das águas residuais provenientes da instalação de incineração ou de coincineração de resíduos, após tratamento.
 
 3.3. A monitorização da concentração dos poluentes presentes nas águas residuais tratadas é efetuada de acordo com a legislação aplicável e nos termos previstos na licença da instalação, da qual deve constar, igualmente, a frequência das medições.
+
+> Retificado pelo/a [Declaração de Retificação n.º 45-A/2013 - Diário da República n.º 209/2013, 2º Suplemento, Série I de 2013-10-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/45-a-2013-169457), produz efeitos a partir de 2013-08-31
