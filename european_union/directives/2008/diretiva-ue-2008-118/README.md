@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-01-01 | DIRETIVA (UE) 2019/475 e mais 1 ato |
 | 2022-04-26 | DIRETIVA (UE) 2022/543 DO CONSELHO de 5 de abril de 2022 |
 | 2022-07-01 | DIRETIVA (UE) 2019/2235 |
+| 2023-02-13 | leis-portugal (ato por identificar) |
