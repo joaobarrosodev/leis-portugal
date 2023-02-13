@@ -1,6 +1,8 @@
 ###### Artigo 15.º — Troca obrigatória de informações
 
-1. A autoridade competente de cada Estado-Membro comunica, sem pedido prévio, por meio da troca automática regular ou na sequência de um evento, as informações necessárias à correta aplicação da legislação relativa aos impostos especiais de consumo às autoridades competentes de todos os outros Estados-Membros interessados, nos seguintes casos:
+1.
+
+A autoridade competente de cada Estado-Membro comunica, sem pedido prévio, por meio da troca automática regular ou na sequência de um evento, as informações necessárias à correta aplicação da legislação relativa aos impostos especiais de consumo às autoridades competentes de todos os outros Estados-Membros interessados, nos seguintes casos:
 
 a) Sempre que tenha sido cometida ou existam suspeitas de que terá sido cometida uma irregularidade ou uma infração à legislação relativa aos impostos especiais de consumo noutro Estado-Membro;
 
@@ -8,7 +10,7 @@ b) Sempre que tenha sido cometida ou existam suspeitas de que terá sido cometid
 
 c) Sempre que exista um risco de fraude ou perda de impostos especiais de consumo noutro Estado-Membro;
 
-d) Sempre que tenha ocorrido a inutilização total ou a perda irremediável dos produtos sujeitos a impostos especiais de consumo em regime de suspensão do imposto;
+d) Sempre que tenha ocorrido a inutilização total ou a perda irremediável dos produtos sujeitos a impostos especiais de consumo;
 
 e) Sempre que se verifique um evento excecional durante a circulação de produtos sujeitos a impostos especiais de consumo na União que não esteja previsto nas disposições da Diretiva 2008/118/CE e que possa afetar o cálculo dos impostos especiais de consumo devidos por um operador económico.
 
@@ -20,7 +22,9 @@ No entanto, se a utilização do referido documento não for viável, a troca de
 
 4. Se o sistema informatizado estiver indisponível, é utilizado o documento de assistência mútua administrativa de substituição em vez do documento a que se refere o n.º 3.
 
-5. A Comissão adota atos de execução a fim de determinar:
+5.
+
+A Comissão adota atos de execução a fim de determinar:
 
 a) As categorias exatas das informações objeto de troca a título do n.º 1, que devam incluir, para as pessoas singulares, dados tais como o nome, apelido, rua e número, código postal, cidade, Estado-Membro, número de identificação fiscal ou outro número de identificação, código ou descrição do produto e outros dados pessoais conexos, quando disponíveis;
 

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2012-05-08 | Regulamento (UE) n. ° 389/2012 do Conselho, de 2 de maio de 2012 |
 | 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |
+| 2023-02-13 | REGULAMENTO (UE) 2020/261 e mais 2 atos |

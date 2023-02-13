@@ -108,26 +108,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c0d2aa9f-9ced-4d12-9e58-179a514cf85a.0018.03/DOC_1#src.E0001)) Parecer de 29 de março de 2012 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/5299c370-9667-11ed-b508-01aa75ed71a1.0019.02/DOC_2#src.E0001)) JO L 162 de 1.7.2003, p. 5.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c0d2aa9f-9ced-4d12-9e58-179a514cf85a.0018.03/DOC_1#src.E0002)) JO C 68 de 6.3.2012, p. 45.
+> ([^2^](http://publications.europa.eu/resource/cellar/5299c370-9667-11ed-b508-01aa75ed71a1.0019.02/DOC_2#src.E0002)) JO L 84 de 31.3.2010, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/c0d2aa9f-9ced-4d12-9e58-179a514cf85a.0018.03/DOC_1#src.E0003)) JO L 359 de 4.12.2004, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/5299c370-9667-11ed-b508-01aa75ed71a1.0019.02/DOC_2#src.E0003)) Diretiva (UE) 2020/262 do Conselho, de 19 de dezembro de 2019, que estabelece o regime geral dos impostos especiais de consumo (JO L 58 de 27.2.2020, p. 4.).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/c0d2aa9f-9ced-4d12-9e58-179a514cf85a.0018.03/DOC_1#src.E0004)) JO L 9 de 14.1.2009, p. 12.
+> ([^4^](http://publications.europa.eu/resource/cellar/5299c370-9667-11ed-b508-01aa75ed71a1.0019.02/DOC_2#src.E0004)) Regulamento Delegado (UE) 2022/1636 da Comissão, de 5 de julho de 2022, que complementa a Diretiva (UE) 2020/262 do Conselho ao estabelecer a estrutura e o conteúdo dos documentos trocados no contexto da circulação de produtos sujeitos a impostos especiais de consumo e ao estabelecer limiares para as perdas devidas à natureza dos produtos (JO L 247 de 23.9.2022, p. 2).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/c0d2aa9f-9ced-4d12-9e58-179a514cf85a.0018.03/DOC_1#src.E0005)) JO L 162 de 1.7.2003, p. 5.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/c0d2aa9f-9ced-4d12-9e58-179a514cf85a.0018.03/DOC_1#src.E0006)) JO L 281 de 23.11.1995, p. 31.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/c0d2aa9f-9ced-4d12-9e58-179a514cf85a.0018.03/DOC_1#src.E0007)) JO L 8 de 12.1.2001, p. 1.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/c0d2aa9f-9ced-4d12-9e58-179a514cf85a.0018.03/DOC_1#src.E0008)) JO L 55 de 28.2.2011, p. 13.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/c0d2aa9f-9ced-4d12-9e58-179a514cf85a.0018.03/DOC_1#src.E0009)) Parecer de 18 de janeiro de 2012.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/c0d2aa9f-9ced-4d12-9e58-179a514cf85a.0018.03/DOC_1#src.E0010)) JO L 162 de 1.7.2003, p. 5.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/c0d2aa9f-9ced-4d12-9e58-179a514cf85a.0018.03/DOC_1#src.E0011)) JO L 84 de 31.3.2010, p. 1.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/c0d2aa9f-9ced-4d12-9e58-179a514cf85a.0018.03/DOC_1#src.E0012)) JO L 197 de 29.7.2009, p. 24.
+> ([^5^](http://publications.europa.eu/resource/cellar/5299c370-9667-11ed-b508-01aa75ed71a1.0019.02/DOC_2#src.E0005)) Diretiva (UE) 2020/262 do Conselho, de 19 de dezembro de 2019, que estabelece o regime geral dos impostos especiais de consumo (JO L 58 de 27.2.2020, p. 4.).**◄**
