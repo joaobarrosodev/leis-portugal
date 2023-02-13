@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1996-01-11 | Regulamento (CE) nº 31/96 da Comissão, de 10 de Janeiro de 1996 |
 | 2022-07-01 | REGULAMENTO DE EXECUÇÃO (UE) 2022/829 |
+| 2023-02-13 | leis-portugal (ato por identificar) |
