@@ -13,3 +13,7 @@ c) Exercer funções de regulamentação, inspeção e fiscalização relativame
 d) Promover e adotar as ações necessárias de proteção civil para a segurança das pessoas e bens, em articulação com as demais entidades com competência nesta matéria;
 
 e) Prevenção, combate, tratamento e dissuasão das dependências.
+
+f) Assegurar as ações necessárias à conceção, promoção e avaliação das políticas públicas para a longevidade, bem como a implementação de medidas integradas destinadas a garantir a proteção na fragilidade relacionada com o envelhecimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2023/M - Diário da República n.º 31/2023, Série I de 2023-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2023-207332030), em vigor a partir de 2023-02-14

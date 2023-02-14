@@ -42,7 +42,9 @@
 
 [Subsecção II — Missão do serviço executivo](anexo/subseccao-ii.md)
 
-[Artigo 10.º — Missão e atribuições](anexo/artigo-0010.md)
+[Artigo 10.º — Direção Regional da Saúde](anexo/artigo-0010.md)
+
+[Artigo 10.º-A — Direção Regional para as Políticas Públicas Integradas e Longevidade](anexo/artigo-0010-a.md)
 
 ##### Subsecção III — Missão do órgão consultivo
 
