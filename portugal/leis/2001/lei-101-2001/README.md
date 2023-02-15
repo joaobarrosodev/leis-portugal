@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-08-25 | Lei n.º 101/2001 |
 | 2013-08-28 | Lei n.º 60/2013 |
 | 2015-06-25 | Lei n.º 61/2015 |
+| 2023-02-15 | Lei n.º 2/2023 |

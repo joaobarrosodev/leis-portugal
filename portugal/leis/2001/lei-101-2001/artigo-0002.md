@@ -12,7 +12,7 @@ d) Escravidão, sequestro e rapto ou tomada de reféns;
 
 e) Tráfico de pessoas;
 
-f) Organizações terroristas, terrorismo, terrorismo internacional e financiamento do terrorismo;
+f) Infrações terroristas, infrações relacionadas com um grupo terrorista, infrações relacionadas com atividades terroristas e financiamento do terrorismo;
 
 g) Captura ou atentado à segurança de transporte por ar, água, caminho-de-ferro ou rodovia a que corresponda, em abstracto, pena igual ou superior a 8 anos de prisão;
 
@@ -37,6 +37,8 @@ q) Infracções económico-financeiras de dimensão internacional ou transnacion
 r) Contrafacção de moeda, títulos de créditos, valores selados, selos e outros valores equiparados ou a respectiva passagem;
 
 s) Relativos ao mercado de valores mobiliários.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 2/2023 - Diário da República n.º 11/2023, Série I de 2023-01-16](https://diariodarepublica.pt/dr/detalhe/lei/2-2023-206158533), em vigor a partir de 2023-02-15
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2015 - Diário da República n.º 121/2015, Série I de 2015-06-24](https://diariodarepublica.pt/dr/detalhe/lei/61-2015-67579528), em vigor a partir de 2015-06-25
 
