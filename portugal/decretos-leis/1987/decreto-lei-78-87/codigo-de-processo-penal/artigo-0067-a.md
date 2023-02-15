@@ -18,11 +18,13 @@ d) 'Criança ou jovem', uma pessoa singular com idade inferior a 18 anos.
 
 2 - Para os efeitos previstos na subalínea ii) da alínea a) do n.º 1 integram o conceito de vítima, pela ordem e prevalência seguinte, o cônjuge sobrevivo não separado judicialmente de pessoas e bens, ou a pessoa que convivesse com a vítima em condições análogas às dos cônjuges, os descendentes e os ascendentes, na medida estrita em que tenham sofrido um dano com a morte, com exceção do autor dos factos que provocaram a morte.
 
-3 - As vítimas de criminalidade violenta e de criminalidade especialmente violenta são sempre consideradas vítimas especialmente vulneráveis para efeitos do disposto na alínea b) do n.º 1.
+3 - As vítimas de criminalidade violenta, de criminalidade especialmente violenta e de terrorismo são sempre consideradas vítimas especialmente vulneráveis para efeitos do disposto na alínea b) do n.º 1.
 
 4 - Assistem à vítima os direitos de informação, de assistência, de proteção e de participação ativa no processo penal, previstos neste Código e no Estatuto da Vítima.
 
 5 - A vítima tem direito a colaborar com as autoridades policiais ou judiciárias competentes, prestando informações e facultando provas que se revelem necessárias à descoberta da verdade e à boa decisão da causa.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 2/2023 - Diário da República n.º 11/2023, Série I de 2023-01-16](https://diariodarepublica.pt/dr/detalhe/lei/2-2023-206158533), em vigor a partir de 2023-02-15
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 57/2021 - Diário da República n.º 158/2021, Série I de 2021-08-16](https://diariodarepublica.pt/dr/detalhe/lei/57-2021-169602019), em vigor a partir de 2021-08-17
 

@@ -18,13 +18,15 @@ g) Relatório social: informação sobre a inserção familiar e sócio-profissi
 
 h) Informação dos serviços de reinserção social: resposta a solicitações concretas sobre a situação pessoal, familiar, escolar, laboral ou social do arguido e, eventualmente, da vítima, elaborada por serviços de reinserção social, com o objectivo referido na alínea anterior, para os efeitos e nos casos previstos neste diploma.
 
-i) «Terrorismo» as condutas que integram os crimes de organizações terroristas, terrorismo, terrorismo internacional e financiamento do terrorismo;
+i) 'Terrorismo' as condutas que integram os crimes de infrações terroristas, infrações relacionadas com um grupo terrorista, infrações relacionadas com atividades terroristas e financiamento do terrorismo;
 
 j) 'Criminalidade violenta' as condutas que dolosamente se dirigirem contra a vida, a integridade física, a liberdade pessoal, a liberdade e autodeterminação sexual ou a autoridade pública e forem puníveis com pena de prisão de máximo igual ou superior a 5 anos;
 
 l) 'Criminalidade especialmente violenta' as condutas previstas na alínea anterior puníveis com pena de prisão de máximo igual ou superior a 8 anos;
 
 m) 'Criminalidade altamente organizada' as condutas que integrarem crimes de associação criminosa, tráfico de órgãos humanos, tráfico de pessoas, tráfico de armas, tráfico de estupefacientes ou de substâncias psicotrópicas, corrupção, tráfico de influência, participação económica em negócio ou branqueamento.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 2/2023 - Diário da República n.º 11/2023, Série I de 2023-01-16](https://diariodarepublica.pt/dr/detalhe/lei/2-2023-206158533), em vigor a partir de 2023-02-15
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 102/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/102-2019-124500716), em vigor a partir de 2019-09-07
 
