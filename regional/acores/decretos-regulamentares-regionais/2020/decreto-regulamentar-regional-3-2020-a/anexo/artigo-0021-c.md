@@ -14,4 +14,6 @@ e) Assegurar a realização de outras tarefas que, no âmbito da sua área de co
 
 2 - A Rede do Conhecimento dos Açores é dirigida por um diretor, cargo de direção específica de 1.º grau.
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 4/2023/A - Diário da República n.º 32/2023, Série I de 2023-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2023-207417313), em vigor a partir de 2023-02-15
+
 > Aditado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 21/2021/A - Diário da República n.º 169/2021, Série I de 2021-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2021-170514957), em vigor a partir de 2021-09-01
