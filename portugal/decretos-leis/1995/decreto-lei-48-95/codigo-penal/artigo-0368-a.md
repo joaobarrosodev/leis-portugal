@@ -10,7 +10,7 @@ c) Falsidade informática, contrafação de cartões ou outros dispositivos de p
 
 d) Associação criminosa;
 
-e) Terrorismo;
+e) Infrações terroristas, infrações relacionadas com um grupo terrorista, infrações relacionadas com atividades terroristas e financiamento do terrorismo;
 
 f) Tráfico de estupefacientes e substâncias psicotrópicas;
 
@@ -49,6 +49,8 @@ m) Violação do exclusivo da patente, do modelo de utilidade ou da topografia d
 11 - A pena pode ser especialmente atenuada se o agente auxiliar concretamente na recolha das provas decisivas para a identificação ou a captura dos responsáveis pela prática dos factos ilícitos típicos de onde provêm as vantagens.
 
 12 - A pena aplicada nos termos dos números anteriores não pode ser superior ao limite máximo da pena mais elevada de entre as previstas para os factos ilícitos típicos de onde provêm as vantagens.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 2/2023 - Diário da República n.º 11/2023, Série I de 2023-01-16](https://diariodarepublica.pt/dr/detalhe/lei/2-2023-206158533), em vigor a partir de 2023-02-15
 
 > Alterado pelo/a Artigo 12.º do/a [Lei n.º 79/2021 - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/lei/79-2021-174824631), em vigor a partir de 2021-12-24
 

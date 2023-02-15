@@ -538,6 +538,8 @@
 
 [Artigo 176.º-B — Organização de viagens para fins de turismo sexual com menores](codigo-penal/artigo-0176-b.md)
 
+[Artigo 179.º — Inibição do poder paternal e proibição do exercício de funções](codigo-penal/artigo-0179.md)
+
 #### Secção III — Disposições comuns
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 101/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/101-2019-124500715), em vigor a partir de 2019-10-01
@@ -545,8 +547,6 @@
 [Artigo 177.º — Agravação](codigo-penal/artigo-0177.md)
 
 [Artigo 178.º — Queixa](codigo-penal/artigo-0178.md)
-
-[Artigo 179.º — Inibição do poder paternal e proibição do exercício de funções](codigo-penal/artigo-0179.md)
 
 ### Capítulo VI — Dos crimes contra a honra
 
