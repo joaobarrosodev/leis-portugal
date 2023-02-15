@@ -24,7 +24,7 @@ i) Branqueamento;
 
 j) Tráfico de influência, corrupção, peculato e participação económica em negócio;
 
-l) Organizações terroristas, terrorismo, terrorismo internacional e financiamento do terrorismo;
+l) Infrações terroristas, infrações relacionadas com um grupo terrorista, infrações relacionadas com atividades terroristas e financiamento do terrorismo;
 
 m) Praticados contra o Presidente da República, o Presidente da Assembleia da República, o Primeiro-Ministro, os presidentes dos tribunais superiores e o Procurador-Geral da República, no exercício das suas funções ou por causa delas;
 
@@ -91,6 +91,8 @@ e) Relativos ao mercado de valores mobiliários.
 6 - Ressalva-se do disposto no presente artigo a competência reservada da Polícia Judiciária Militar em matéria de investigação criminal, nos termos do respectivo Estatuto, sendo aplicável o mecanismo previsto no n.º 3 do artigo 8.º
 
 > Nota: [Artigo 7.º, Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808) As alterações introduzidas no presente artigo produzem efeitos apenas a partir da entrada em vigor do decreto-lei a que se refere a alínea a) do n.º 1 do art.º 3.º, da Lei n.º 73/2021, nos termos do art.º 14.º-A do mesmo diploma, aditado pela Lei n.º 11/2022.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 2/2023 - Diário da República n.º 11/2023, Série I de 2023-01-16](https://diariodarepublica.pt/dr/detalhe/lei/2-2023-206158533), em vigor a partir de 2023-02-15
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808)
 
