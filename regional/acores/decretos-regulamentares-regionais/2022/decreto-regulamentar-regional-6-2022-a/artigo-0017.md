@@ -160,11 +160,13 @@ e) Fundo Regional do Emprego.
 
 11 - Para efeitos do disposto nas alíneas b) e c) do n.º 1, a Secretaria-Geral é dirigida por um secretário-geral e o Centro de Consulta e Estudos Jurídicos do Governo Regional por um diretor, ambos equiparados, para todos os efeitos legais, a cargo de direção superior de 1.º grau, nos termos do Estatuto do Pessoal Dirigente dos Organismos da Administração Regional.
 
-12 - Para efeitos do disposto na alínea g) do n.º 1, o Centro Histórico e Documental da Autonomia Regional é dirigido por um diretor, equiparado, para todos os efeitos legais, a cargo de direção intermédia de 1.º grau, nos termos do Estatuto do Pessoal Dirigente dos Organismos da Administração Regional.
+12 - (Revogado.)
 
 13 - A Inspeção Administrativa Regional, da Transparência e do Combate à Corrupção prevista na subalínea iv) da alínea b) do n.º 3, a Inspeção Regional da Educação e a Inspeção Regional das Atividades Culturais, previstas nas alíneas c) e d) do n.º 4, respetivamente, a Inspeção Regional da Saúde, prevista na subalínea v) da alínea a) do n.º 5, a Inspeção Regional das Pescas, prevista na alínea c) do n.º 7, a Inspeção Regional do Ambiente prevista na alínea c) do n.º 8, a Inspeção Regional do Turismo, prevista na subalínea v) da alínea a) do n.º 9, a Inspeção Regional das Atividades Económicas e a Inspeção Regional do Trabalho, previstas nas alíneas c) e d) do n.º 10, respetivamente, são dirigidas por inspetores regionais, cargos equiparados, para todos os efeitos legais, a cargo de direção superior de 2.º grau, nos termos do Estatuto do Pessoal Dirigente dos Organismos da Administração Regional.
 
 14 - Os diretores regionais e demais cargos equiparados aos cargos de direção superior de 1.º ou 2.º grau ou de direção intermédia de 1.º grau referidos nos n.os 11 a 13 anteriores são nomeados nos termos do Estatuto do Pessoal Dirigente dos Organismos da Administração Regional.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 4/2023/A - Diário da República n.º 32/2023, Série I de 2023-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2023-207417313), em vigor a partir de 2023-02-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01
 

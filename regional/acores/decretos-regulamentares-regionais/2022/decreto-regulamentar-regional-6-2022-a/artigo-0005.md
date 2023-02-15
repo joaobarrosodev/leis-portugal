@@ -42,10 +42,12 @@ n) Coordenação dos assuntos relacionados com projetos e programas relativos ao
 
 o) Coordenação e mediação das relações entre os departamentos do Governo Regional e o programa BLUEAZORES, bem como com a comunidade científica que apoia o Governo Regional na definição e redefinição da Rede Regional de Áreas Marinhas Protegidas dos Açores;
 
-p) Fundo Regional de Apoio à Coesão e ao Desenvolvimento Económico.
+p) (Revogada.)
 
 7 - Sem prejuízo da coordenação que incumbe ao Presidente do Governo Regional, são, desde já, genericamente delegadas no Vice-Presidente do Governo Regional as competências relativas ao acompanhamento do Acordo de Cooperação e Defesa celebrado entre Portugal e os Estados Unidos da América.
 
 8 - Sem prejuízo dos poderes de superintendência, orientação e coordenação que incumbe ao Presidente do Governo Regional, são, desde já, genericamente delegadas no Subsecretário Regional da Presidência as competências previstas nas alíneas d) e e) do n.º 6.
 
 9 - A delegação de competências prevista no número anterior não prejudica a faculdade que assiste ao Presidente do Governo Regional de supervenientemente vir a delegar no Subsecretário Regional da Presidência, e nos mesmos termos, algumas das competências previstas no n.º 6.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 4/2023/A - Diário da República n.º 32/2023, Série I de 2023-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2023-207417313), em vigor a partir de 2023-02-15

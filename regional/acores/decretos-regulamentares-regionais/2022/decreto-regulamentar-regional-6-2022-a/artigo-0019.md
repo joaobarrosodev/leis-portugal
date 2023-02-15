@@ -30,7 +30,7 @@ i) Direção Regional de Cooperação com o Poder Local;
 
 ii) Direção Regional das Comunidades;
 
-iii) Fundo Regional de Apoio à Coesão e ao Desenvolvimento Económico;
+iii) (Revogada.)
 
 b) Para a dependência da Vice-Presidência do Governo Regional, o Fundo Regional da Ciência e Tecnologia;
 
@@ -71,3 +71,5 @@ i) Direção Regional das Comunicações.
 4 - A extinção da Direção Regional dos Assuntos do Mar referida na alínea d) do número anterior determina que a Direção de Serviços de Gestão Costeira e Licenciamentos, prevista na alínea a) do artigo 24.º do Decreto Regulamentar Regional n.º 12/2021/A, de 2 de julho, que aprova a orgânica e quadro de pessoal dirigente, de direção específica e de chefia da Secretaria Regional do Mar e das Pescas, transita para a Direção Regional do Ordenamento do Território e dos Recursos Hídricos, prevista no artigo 21.º do Decreto Regulamentar Regional n.º 17/2021/A, de 8 de julho, que aprova a orgânica e quadro de pessoal dirigente da Secretaria Regional do Ambiente e Alterações Climáticas.
 
 5 - Para efeitos do referido no número anterior e do estatuído no n.º 5 do artigo 18.º do presente diploma, as competências da Direção de Serviços de Gestão Costeira e Licenciamentos são distribuídas pelo Gabinete de Planeamento e Promoção Ambiental e pela Direção Regional do Ordenamento do Território e dos Recursos Hídricos, previstos respetivamente nos artigos 6.º e 7.º e 19.º e 20.º do Decreto Regulamentar Regional n.º 17/2021/A, de 8 de julho, que aprova a orgânica e quadro de pessoal dirigente, da Secretaria Regional do Ambiente e Alterações Climáticas.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 4/2023/A - Diário da República n.º 32/2023, Série I de 2023-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2023-207417313), em vigor a partir de 2023-02-15
