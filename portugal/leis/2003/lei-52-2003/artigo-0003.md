@@ -1,5 +1,17 @@
-###### Artigo 3.º — Outras organizações terroristas
+###### Artigo 3.º — Infrações relacionadas com um grupo terrorista
 
-1 - Aos grupos, organizações e associações previstas no n.º 1 do artigo anterior são equiparados os agrupamentos de duas ou mais pessoas que, actuando concertadamente, visem, mediante a prática dos factos aí descritos, prejudicar a integridade ou a independência de um Estado, impedir, alterar ou subverter o funcionamento das instituições desse Estado ou de uma organização pública internacional, forçar as respectivas autoridades a praticar um acto, a abster-se de o praticar ou a tolerar que se pratique, ou ainda intimidar certos grupos de pessoas ou populações.
+1 - Quem:
 
-2 - É correspondentemente aplicável o disposto nos n.os 2 a 5 do artigo anterior.
+a) Promover ou fundar grupo terrorista;
+
+b) Aderir a grupo terrorista ou apoiar grupo terrorista, nomeadamente através do fornecimento de informações ou de meios materiais ou do financiamento das suas atividades;
+
+é punido com pena de prisão de 8 a 15 anos.
+
+2 - Quem chefiar ou dirigir grupo terrorista é punido com pena de prisão de 15 a 20 anos.
+
+3 - Quem praticar atos preparatórios da constituição de grupo terrorista é punido com pena de prisão de 1 a 8 anos.
+
+4 - A pena pode ser especialmente atenuada ou não ter lugar a punição se o agente abandonar voluntariamente a sua atividade, afastar ou fizer diminuir consideravelmente o perigo por ela provocado ou auxiliar concretamente na recolha das provas decisivas para a identificação ou a captura de outros responsáveis.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 2/2023 - Diário da República n.º 11/2023, Série I de 2023-01-16](https://diariodarepublica.pt/dr/detalhe/lei/2-2023-206158533), em vigor a partir de 2023-02-15

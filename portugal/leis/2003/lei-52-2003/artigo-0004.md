@@ -1,30 +1,70 @@
-###### Artigo 4.º — Terrorismo
+###### Artigo 4.º — Infrações terroristas e infrações relacionadas com atividades terroristas
 
-1 - Quem praticar os factos previstos no n.º 1 do artigo 2.º, com a intenção nele referida, é punido com pena de prisão de 2 a 10 anos, ou com a pena correspondente ao crime praticado, agravada de um terço nos seus limites mínimo e máximo, se for igual ou superior àquela, não podendo a pena aplicada exceder o limite referido no n.º 2 do artigo 41.º do Código Penal.
+1 - Quem praticar uma infração terrorista é punido com pena de prisão de 2 a 10 anos ou com a pena correspondente ao crime praticado, agravada de um terço nos seus limites mínimo e máximo, se for igual ou superior àquela, sem prejuízo do disposto no n.º 2 do artigo 41.º do Código Penal.
 
-2 - Quem praticar crime de furto qualificado, roubo, extorsão, burla informática e nas comunicações, abuso de cartão de garantia ou de cartão, dispositivo ou dados de pagamento, falsidade informática, contrafação de cartões ou outros dispositivos de pagamento, uso de cartões ou outros dispositivos de pagamento contrafeitos, aquisição de cartões ou outros dispositivos de pagamento contrafeitos, atos preparatórios da contrafação ou falsificação de documento com vista ao cometimento dos factos previstos no n.º 1 do artigo 2.º, é punido com a pena correspondente ao crime praticado, agravada em um terço nos seus limites mínimo e máximo.
+2 - Quem praticar crime de furto qualificado, roubo, extorsão, burla informática e nas comunicações, abuso de cartão de garantia ou de cartão, dispositivo ou dados de pagamento, falsificação ou contrafação de documento, falsidade informática, contrafação de cartões ou outros dispositivos de pagamento, uso de cartões ou outros dispositivos de pagamento contrafeitos, aquisição de cartões ou outros dispositivos de pagamento contrafeitos ou atos preparatórios da contrafação, com vista à prática de uma infração terrorista, à contribuição para a prática de uma infração terrorista, ou à prática dos factos previstos nos n.os 1 e 2 do artigo 3.º ou nos n.os 10 a 14, é punido com a pena correspondente ao crime praticado, agravada de um terço nos seus limites mínimo e máximo.
 
-3 - Quem, por qualquer meio, difundir mensagem ao público incitando à prática dos factos previstos no n.º 1 do artigo 2.º, com a intenção nele referida, é punido com pena de prisão de 1 a 5 anos.
+3 - Quem, defendendo, elogiando, incentivando ou apelando à prática de infrações terroristas, por qualquer meio distribuir ou difundir mensagem ao público que incite à prática das infrações terroristas previstas nas alíneas a) a i) do n.º 3 do artigo 2.º, é punido com pena de prisão de 1 a 5 anos.
 
-4 - Quando os factos previstos no número anterior forem praticados por meio de comunicação eletrónica, acessíveis por Internet, o agente é punido com pena de prisão de 1 a 6 anos.
+4 - Quando os factos previstos no número anterior forem praticados através de meios de comunicação eletrónica, acessíveis por Internet, o agente é punido com pena de prisão de 1 a 6 anos.
 
-5 - Quem, com o propósito de ser recrutado para a prática dos factos previstos no n.º 1 do artigo 2.º, com a intenção nele referida, aceder ou obtiver acesso, através de sistema informático ou por qualquer outro meio, às mensagens aludidas no n.º 3 e delas fizer uso na prática dos respetivos atos preparatórios, é punido com pena de prisão até 3 anos ou multa até 360 dias.
+5 - (Revogado.)
 
-6 - Quem, por qualquer meio, recrutar outrem para a prática dos factos previstos no n.º 1 do artigo 2.º, com a intenção nele referida, é punido com pena de prisão de 2 a 5 anos.
+6 - Quem, por qualquer meio:
 
-7 - Quem, por qualquer meio, treinar ou instruir outrem, receber de outrem ou adquirir por si próprio treino, instrução ou conhecimentos, sobre o fabrico ou a utilização de explosivos, armas de fogo ou outras armas e substâncias nocivas ou perigosas, ou sobre outros métodos e técnicas específicos para a prática dos factos previstos no n.º 1 do artigo 2.º, com a intenção nele referida, é punido com pena de prisão de 2 a 5 anos.
+a) Recrutar outrem para grupo terrorista, inclusive para a sua chefia ou direção, para apoiar grupo terrorista, para praticar infração terrorista ou para contribuir para a prática de qualquer uma destas infrações;
 
-8 - Quem, em reunião pública, através de meio de comunicação social, por divulgação de escrito ou outro meio de reprodução técnica, recompensar ou louvar outra pessoa, grupo, organização ou associação pela prática dos factos previstos no n.º 1 do artigo 2.º, de forma adequada a criar perigo da prática de outro crime da mesma espécie, é punido com pena de prisão até 3 anos ou com pena de multa até 360 dias.
+b) Solicitar a outrem que adira a grupo terrorista, inclusive para a sua chefia ou direção, que apoie grupo terrorista, que pratique uma infração terrorista ou que contribua para a prática de qualquer uma destas infrações;
 
-9 - Quando os factos previstos no número anterior forem praticados por meios de comunicação eletrónica, acessíveis por Internet, o agente é punido com pena de prisão até 4 anos ou com pena de multa até 480 dias.
+é punido com pena de prisão de 2 a 5 anos.
 
-10 - Quem, por qualquer meio, viajar ou tentar viajar para um território diferente do seu Estado de residência ou nacionalidade, com vista a dar, receber ou adquirir por si próprio apoio logístico, treino, instrução ou conhecimentos, sobre o fabrico ou a utilização de explosivos, armas de fogo ou outras armas e substâncias nocivas ou perigosas, ou sobre outros métodos e técnicas específicas para a prática de factos previstos no n.º 1 do artigo 2.º, com a intenção nele referida, é punido com pena de prisão até 5 anos.
+7 - Quem, por qualquer meio:
 
-11 - Quem, por qualquer meio, viajar ou tentar viajar para um território diferente do seu Estado de residência ou nacionalidade, com vista à adesão a uma organização terrorista ou ao cometimento de factos previstos no n.º 1 do artigo 2.º, com a intenção nele referida, é punido com pena de prisão até 5 anos.
+a) Treinar ou instruir outrem sobre o fabrico ou a utilização de explosivos, armas de fogo ou outras armas e substâncias nocivas ou perigosas, ou sobre outros métodos e técnicas específicos para a prática de atos previstos nas alíneas a) a i) do n.º 3 do artigo 2.º ou para a contribuição para a prática desses atos, sabendo que tal treino ou instrução visa a prática de uma infração terrorista ou a contribuição para a sua prática;
 
-12 - Quem organizar ou facilitar a viagem ou tentativa de viagem previstas nos números anteriores, é punido com pena de prisão até 4 anos.
+b) Receber de outrem ou adquirir por si mesmo treino, instrução ou conhecimentos sobre o fabrico ou a utilização de explosivos, armas de fogo ou outras armas e substâncias nocivas ou perigosas, ou sobre outros métodos e técnicas específicos para a prática de atos previstos nas alíneas a) a i) do n.º 3 do artigo 2.º ou para a contribuição para a prática desses atos, com intenção de cometer uma infração terrorista ou de contribuir para a sua prática;
 
-13 - A pena pode ser especialmente atenuada ou não ter lugar a punição se o agente abandonar voluntariamente a sua actividade, afastar ou fizer diminuir consideravelmente o perigo por ela provocado, impedir que o resultado que a lei quer evitar se verifique, ou auxiliar concretamente na recolha das provas decisivas para a identificação ou a captura de outros responsáveis.
+é punido com pena de prisão de 2 a 5 anos.
+
+8 - Quem, em reunião pública, através de meio de comunicação social, por divulgação de escrito ou outro meio de reprodução técnica, recompensar ou louvar outra pessoa ou grupo terrorista pela prática de infrações terroristas previstas nas alíneas a) a i) do n.º 3 do artigo 2.º, de forma adequada a criar perigo da prática de infração terrorista, é punido com pena de prisão até 4 anos ou com pena de multa até 360 dias.
+
+9 - Quando os factos previstos no número anterior forem praticados através de meios de comunicação eletrónica, acessíveis por Internet, o agente é punido com pena de prisão até 5 anos ou com pena de multa até 480 dias.
+
+10 - Quem, por qualquer meio, viajar ou tentar viajar para um território diferente do seu Estado de residência, de nacionalidade ou do Estado onde se encontre, com vista a:
+
+a) Treinar, instruir, transmitir conhecimentos ou apoiar logisticamente outrem relativamente ao fabrico ou à utilização de explosivos, armas de fogo ou outras armas e substâncias nocivas ou perigosas, ou relativamente a outros métodos e técnicas específicos para a prática de atos previstos nas alíneas a) a i) do n.º 3 do artigo 2.º ou para a contribuição para a prática desses atos, sabendo que tal treino, instrução, conhecimentos ou apoio visa a prática de uma infração terrorista ou a contribuição para a sua prática;
+
+b) Receber de outrem ou adquirir por si mesmo apoio logístico, treino, instrução ou conhecimentos relativamente ao fabrico ou à utilização de explosivos, armas de fogo ou outras armas e substâncias nocivas ou perigosas, ou relativamente a outros métodos e técnicas específicos para a prática de atos previstos nas alíneas a) a i) do n.º 3 do artigo 2.º ou para a contribuição para a prática desses atos, com intenção de cometer uma infração terrorista ou de contribuir para a sua prática;
+
+é punido com pena de prisão até 5 anos.
+
+11 - Quem, por qualquer meio, viajar ou tentar viajar para um território diferente do seu Estado de residência, de nacionalidade, ou do Estado onde se encontre, com vista a:
+
+a) Aderir a um grupo terrorista, inclusive para o chefiar ou dirigir, ou apoiar um grupo terrorista;
+
+b) Praticar uma infração terrorista ou contribuir para a sua prática;
+
+é punido com pena de prisão até 5 anos.
+
+12 - Quem, independentemente do seu local de residência ou da sua nacionalidade, viajar ou tentar viajar, por qualquer meio, para o território nacional, com vista a:
+
+a) Aderir a um grupo terrorista, inclusive para o chefiar ou dirigir, ou apoiar um grupo terrorista;
+
+b) Apoiar logisticamente, treinar, instruir ou transmitir conhecimentos a outrem relativamente ao fabrico ou à utilização de explosivos, armas de fogo ou outras armas e substâncias nocivas ou perigosas, ou relativamente a outros métodos e técnicas específicos para a prática de atos previstos nas alíneas a) a i) do n.º 3 do artigo 2.º ou para a contribuição para a prática desses atos, sabendo que tal apoio, treino, instrução ou conhecimento visa a prática de uma infração terrorista ou a contribuição para a sua prática;
+
+c) Receber de outrem ou adquirir por si mesmo apoio logístico, treino, instrução ou conhecimentos relativamente ao fabrico ou à utilização de explosivos, armas de fogo ou outras armas e substâncias nocivas ou perigosas, ou relativamente a outros métodos e técnicas específicos para a prática de atos previstos nas alíneas a) a i) do n.º 3 do artigo 2.º ou para a contribuição para a prática desses atos, com intenção de cometer uma infração terrorista ou de contribuir para a sua prática;
+
+d) Praticar uma infração terrorista ou contribuir para a sua prática;
+
+é punido com pena de prisão até 5 anos.
+
+13 - Quem organizar ou facilitar a outra pessoa viagem ou tentativa de viagem prevista nos n.os 10 a 12 é punido com pena de prisão até 4 anos.
+
+14 - Quem praticar atos preparatórios das infrações terroristas previstas nas alíneas a) a i) do n.º 3 do artigo 2.º é punido com pena de prisão de 1 a 5 anos.
+
+15 - A pena pode ser especialmente atenuada ou não ter lugar a punição se o agente abandonar voluntariamente a sua actividade, afastar ou fizer diminuir consideravelmente o perigo por ela provocado, impedir que o resultado que a lei quer evitar se verifique, ou auxiliar concretamente na recolha das provas decisivas para a identificação ou a captura de outros responsáveis.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 2/2023 - Diário da República n.º 11/2023, Série I de 2023-01-16](https://diariodarepublica.pt/dr/detalhe/lei/2-2023-206158533), em vigor a partir de 2023-02-15
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 79/2021 - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/lei/79-2021-174824631), em vigor a partir de 2021-12-24
 

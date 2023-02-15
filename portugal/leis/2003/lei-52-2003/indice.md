@@ -4,11 +4,11 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Organizações terroristas](artigo-0002.md)
+[Artigo 2.º — Conceito de grupo terrorista e de infração terrorista](artigo-0002.md)
 
-[Artigo 3.º — Outras organizações terroristas](artigo-0003.md)
+[Artigo 3.º — Infrações relacionadas com um grupo terrorista](artigo-0003.md)
 
-[Artigo 4.º — Terrorismo](artigo-0004.md)
+[Artigo 4.º — Infrações terroristas e infrações relacionadas com atividades terroristas](artigo-0004.md)
 
 [Artigo 5.º — Terrorismo internacional](artigo-0005.md)
 
