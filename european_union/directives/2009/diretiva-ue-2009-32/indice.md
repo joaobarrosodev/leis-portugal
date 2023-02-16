@@ -40,6 +40,10 @@
 
 [Solventes de extracção cujas condições de utilização são especificadas](anexo-i/solventes-de-extraccao-cujas-condicoes-de-utilizacao-sao-esp-2.md)
 
+#### PARTE IV
+
+[Critérios de pureza específicos para os solventes de extração constantes do anexo I](anexo-i/criterios-de-pureza-especificos-para-os-solventes-de-extraca.md)
+
 ## ANEXO II
 
 [PARTE A](anexo-ii/parte-a.md)
@@ -50,8 +54,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2136d39e-78d1-428b-9b01-0cebb3ec4081.0015.02/DOC_1#src.E0001)) JO L 31 de 1.2.2002, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/5b6dcd40-bd27-11ed-8912-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 31 de 1.2.2002, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2136d39e-78d1-428b-9b01-0cebb3ec4081.0015.02/DOC_1#src.E0002)) Considera-se que um solvente de extracção é utilizado respeitando as boas práticas de fabrico se o seu emprego levar apenas à presença de resíduos ou de derivados em quantidades tecnicamente inevitáveis e que não representem riscos para a saúde humana.
+> ([^2^](http://publications.europa.eu/resource/cellar/5b6dcd40-bd27-11ed-8912-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Considera-se que um solvente de extracção é utilizado respeitando as boas práticas de fabrico se o seu emprego levar apenas à presença de resíduos ou de derivados em quantidades tecnicamente inevitáveis e que não representem riscos para a saúde humana.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2136d39e-78d1-428b-9b01-0cebb3ec4081.0015.02/DOC_1#src.E0003)) É proibido o uso de acetona na refinação de óleo de bagaço de azeitona.
+> ([^3^](http://publications.europa.eu/resource/cellar/5b6dcd40-bd27-11ed-8912-01aa75ed71a1.0019.02/DOC_1#src.E0003)) É proibido o uso de acetona na refinação de óleo de bagaço de azeitona.
