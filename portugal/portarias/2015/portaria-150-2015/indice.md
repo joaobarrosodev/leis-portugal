@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — (a que se refere o artigo 1.º)
 
 ### Capítulo I — Taxa de registo e contribuição regulatória
