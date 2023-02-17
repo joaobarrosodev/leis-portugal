@@ -302,6 +302,8 @@
 
 [Artigo 107.º — Tipologia das refeições a servir](anexo/artigo-0107.md)
 
+[Artigo 107.º-A — Estabelece a obrigatoriedade da existência de opção vegetariana nas ementas das refeições escolares](anexo/artigo-0107-a.md)
+
 [Artigo 108.º — Colaboração com outras entidades](anexo/artigo-0108.md)
 
 [Artigo 109.º — Custo das refeições](anexo/artigo-0109.md)

@@ -11,3 +11,5 @@
 5 - Podem ainda adquirir refeições nos refeitórios escolares as entidades ligadas ao sistema educativo que para tal estejam autorizadas pelo director regional competente em matéria de educação.
 
 6 - É expressamente proibido preparar ou manter nos refeitórios ou bufetes quaisquer refeições, alimentos ou bebidas diferentes dos destinados aos alunos em geral.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto Legislativo Regional n.º 6/2023/A - Diário da República n.º 35/2023, Série I de 2023-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2023-207577646), em vigor a partir de 2023-02-17

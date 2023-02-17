@@ -19,3 +19,5 @@ e) Escalão V - 50 %.
 4 - Os alunos do ensino profissional que tenham direito a subsídio de almoço pagam por cada refeição esse valor.
 
 5 - Dependendo da disponibilidade do refeitório, podem ser aceites inscrições para aquisição de refeições no próprio dia, mediante o pagamento de uma taxa equivalente a 30 % do preço fixado para a refeição para o escalão v.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto Legislativo Regional n.º 6/2023/A - Diário da República n.º 35/2023, Série I de 2023-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2023-207577646), em vigor a partir de 2023-02-17

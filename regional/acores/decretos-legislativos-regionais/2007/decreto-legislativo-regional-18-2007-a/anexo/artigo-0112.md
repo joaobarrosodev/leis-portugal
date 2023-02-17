@@ -7,3 +7,5 @@
 3 - Os restantes alunos do ensino básico recebem gratuitamente o leite escolar ou os produtos lácteos equivalentes, quando o solicitem no bufete da escola.
 
 4 - É elaborado um mapa diário da distribuição de leite e produtos lácteos, a remeter no final de cada mês ao conselho administrativo da unidade orgânica que tenha assumido a responsabilidade de adquirir o leite e os produtos lácteos.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto Legislativo Regional n.º 6/2023/A - Diário da República n.º 35/2023, Série I de 2023-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2023-207577646), em vigor a partir de 2023-02-17
