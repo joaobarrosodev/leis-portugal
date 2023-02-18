@@ -12,7 +12,7 @@ b) Pelo menos um representante dos coordenadores de núcleo, eleito em assemblei
 
 c) Um docente da educação pré-escolar ou do 1.º ciclo, eleito pelos respectivos docentes, quando não houver departamentos específicos;
 
-d) O coordenador do núcleo de educação especial;
+d) [Revogada.]
 
 e) Os coordenadores de departamento curricular;
 
@@ -27,6 +27,8 @@ h) Quando a unidade orgânica inclua ensino secundário, pelo menos um represent
 5 - O regulamento interno poderá ainda determinar a inclusão no conselho pedagógico de outros membros, até ao máximo de dois elementos.
 
 6 - Nas reuniões em que sejam tratados assuntos que envolvam sigilo, designadamente a provas de exame, avaliação global dos alunos e avaliação do desempenho do pessoal docente, apenas participam os membros docentes.
+
+> Alterado pelo/a Artigo 45.º do/a [Decreto Legislativo Regional n.º 5/2023/A - Diário da República n.º 35/2023, Série I de 2023-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2023-207577645), em vigor a partir de 2023-02-18
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31
 

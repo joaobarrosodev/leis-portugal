@@ -24,10 +24,14 @@ j) A realização de actividades de formação profissional e profissionalizante
 
 l) A realização das acções de formação contínua necessárias ao aperfeiçoamento profissional do pessoal docente e não docente que preste serviço na unidade orgânica, incluindo o pagamento das ajudas de custo e das despesas com deslocações e alojamento a que haja lugar;
 
-m) O pagamento de despesas com pessoal da unidade orgânica ou outro contratado nos termos legalmente aplicáveis, realizadas no âmbito de projectos específicos autorizados para a unidade orgânica ou da utilização das instalações escolares por entidades exteriores à comunidade educativa;
+m) Despesas com pessoal docente e não docente;
 
-n) Outras despesas que por lei ou regulamento venham a ser atribuídas aos fundos escolares, desde que salvaguardadas as devidas contrapartidas financeiras.
+n) Despesas correntes;
+
+o) Outras despesas que por lei ou regulamento venham a ser atribuídas aos fundos escolares, desde que salvaguardadas as devidas contrapartidas financeiras.
 
 2 - Os fundos escolares podem, cumpridas as formalidades legais aplicáveis, conceder a entidades terceiras a exploração de refeitórios, bufetes, papelarias, reprografias e outras valências similares, celebrando para tal os contratos a que haja lugar.
 
-3 - Os fundos escolares podem, ainda, assumir o processamento das despesas com pessoal docente e não docente, nos termos de regulamento a aprovar por decreto regulamentar regional.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 61.º do/a [Decreto Legislativo Regional n.º 1/2019/A - Diário da República n.º 4/2019, Série I de 2019-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2019-117612825), produz efeitos a partir de 2019-01-01
