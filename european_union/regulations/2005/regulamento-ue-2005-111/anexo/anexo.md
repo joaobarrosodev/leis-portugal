@@ -1,12 +1,14 @@
 ## ANEXO
 
-| Substância | Denominação NC (caso seja diferente) | Código NC [(^1^)](http://publications.europa.eu/resource/cellar/c673b549-441f-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0009) | Número CAS [(^2^)](http://publications.europa.eu/resource/cellar/c673b549-441f-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0010) |
+| Substância | Denominação NC (caso seja diferente) | Código NC [(^1^)](http://publications.europa.eu/resource/cellar/affe22cb-c2cf-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0009) | Número CAS [(^2^)](http://publications.europa.eu/resource/cellar/affe22cb-c2cf-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0010) |
 | --- | --- | --- | --- |
 | 1-Fenil-2-propanona | Fenilacetona | 2914 31 00 | 103-79-7 |
+| [▼M6](http://publications.europa.eu/resource/celex/32023R0196) |  |  |  |
+| (Fenilacetil)propanodioato de dietilo (DEPAPD) |  | 2918 30 00 | 20320-59-6 |
 | [▼M4](http://publications.europa.eu/resource/celex/32020R1737) |  |  |  |
 | *Alfa*-fenilacetoacetato de metilo (MAPA) |  | 2918 30 00 | 16648-44-5 |
 | [▼M5](http://publications.europa.eu/resource/celex/32022R1518) |  |  |  |
-| Alfa-fenilacetoacetato de etilo (EAPA) [(^4^)](http://publications.europa.eu/resource/cellar/c673b549-441f-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0012) |  | ex 2918 30 00 | 5413-05-8 |
+| Alfa-fenilacetoacetato de etilo (EAPA) [(^4^)](http://publications.europa.eu/resource/cellar/affe22cb-c2cf-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0012) |  | ex 2918 30 00 | 5413-05-8 |
 | [▼M4](http://publications.europa.eu/resource/celex/32020R1737) |  |  |  |
 | 2-Metil-3-feniloxirano-2-carboxilato de metilo (metilglicidato de BMK) |  | 2918 99 90 | 80532-66-7 |
 | Ácido 2-metil-3-feniloxirano-2-carboxílico (ácido BMK-glicídico) |  | 2918 99 90 | 25547-51-7 |
@@ -21,15 +23,21 @@
 | 3,4-Metilenodioxifenilpropano-2-ona | 1-(1,3-benzodioxol-5-ilo)propan-2-ona | 2932 92 00 | 4676-39-5 |
 | Piperonal |  | 2932 93 00 | 120-57-0 |
 | Safrol |  | 2932 94 00 | 94-59-7 |
+| [▼M6](http://publications.europa.eu/resource/celex/32023R0196) |  |  |  |
+| 3-(2*H*-1,3-benzodioxol-5-il)-2-metiloxirano-2-carboxilato de etilo (etilglicidato de PMK) |  | 2932 99 00 | 28578-16-7 |
 | [▼M4](http://publications.europa.eu/resource/celex/32020R1737) |  |  |  |
 | 3-(1,3-Benzodioxol-5-il)-2-metiloxirano-2-carboxilato de metilo (metilglicidato de PMK) |  | 2932 99 00 | 13605-48-6 |
 | [▼M5](http://publications.europa.eu/resource/celex/32022R1518) |  |  |  |
-| 3-oxo-2-(3,4-metilenodioxifenil)butanoato de metilo (MAMDPA) [(^5^)](http://publications.europa.eu/resource/cellar/c673b549-441f-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0013) | 3-oxo-2-(3,4-metilenodioxifenil)butanoato de metilo | ex 2932 99 00 | 1369021-80-6 |
+| 3-oxo-2-(3,4-metilenodioxifenil)butanoato de metilo (MAMDPA) [(^5^)](http://publications.europa.eu/resource/cellar/affe22cb-c2cf-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0013) | 3-oxo-2-(3,4-metilenodioxifenil)butanoato de metilo | ex 2932 99 00 | 1369021-80-6 |
 | [▼M4](http://publications.europa.eu/resource/celex/32020R1737) |  |  |  |
 | Ácido 3-(1,3-benzodioxol-5-il)-2-metiloxirano-2-carboxílico (ácido PMK-glicídico) |  | 2932 99 00 | 2167189-50-4 |
-| [▼M3](http://publications.europa.eu/resource/celex/32018R0729) |  |  |  |
-| 4-anilino-*N*-fenetilpiperidina (ANPP) |  | 2933 39 99 | 21409-26-7 |
-| *N*-fenetil-4-piperidona (NPP) |  | 2933 39 99 | 39742-60-4 |
+| [▼M6](http://publications.europa.eu/resource/celex/32023R0196) |  |  |  |
+| *N*-fenil-1-(2-feniletil)piperidina-4-amina | 4-anilino-*N*-fenetilpiperidina (ANPP) | 2933 36 00 | 21409-26-7 |
+| 1-(2-feniletil)piperidina-4-ona | *N*-fenetil-4-piperidona (NPP) | 2933 37 00 | 39742-60-4 |
+| [▼M6](http://publications.europa.eu/resource/celex/32023R0196) |  |  |  |
+| *N*-fenilpiperidina-4-amina (4-AP) |  | 2933 39 99 | 23056-29-3 |
+| 4-anilinopiperidina-1-carboxilato de *terc*-butilo (1-boc-4-AP) |  | 2933 39 99 | 125541-22-2 |
+| *N*-fenil-*N*-(piperidina-4-il)propanamida (norfentanilo) |  | 2933 39 99 | 1609-66-1 |
 | [▼B](http://publications.europa.eu/resource/celex/32005R0111) |  |  |  |
 | Efedrina |  | 2939 41 00 | 299-42-3 |
 | Pseudoefedrina |  | 2939 42 00 | 90-82-4 |
@@ -43,11 +51,11 @@
 | (1S,2S)-(+)-Cloropseudoefedrina |  | [**►M4**](http://publications.europa.eu/resource/celex/32020R1737) 2939 79 90 **◄** | 73393-61-0 |
 | (1R,2R)-(-)-Cloropseudoefedrina |  | [**►M4**](http://publications.europa.eu/resource/celex/32020R1737) 2939 79 90 **◄** | 771434-80-1 |
 | [▼B](http://publications.europa.eu/resource/celex/32005R0111) |  |  |  |
-| Formas estereoisoméricas das substâncias enumeradas na presente categoria, sempre que tais formas sejam possíveis, excepto as da catina [(^3^)](http://publications.europa.eu/resource/cellar/c673b549-441f-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0011). |  |  |  |
+| Formas estereoisoméricas das substâncias enumeradas na presente categoria, sempre que tais formas sejam possíveis, excepto as da catina [(^3^)](http://publications.europa.eu/resource/cellar/affe22cb-c2cf-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0011). |  |  |  |
 | Sais das substâncias enumeradas na presente categoria, sempre que a existência desses sais seja possível, excepto os sais da catina. |  |  |  |
 | (^1^) JO L 290 de 28.10.2002, p. 1. (^2^) O número de registo CAS é o «*Chemical Abstracts Service Registry Number*» (número de registo do *Chemical Abstracts Service*), um identificador numérico único específico de cada substância e da sua estrutura. O número CAS é específico de cada isómero e de cada sal de isómero. Importa sublinhar que o número CAS dos sais das substâncias acima enumeradas é diferente do número CAS das próprias substâncias. (^3^) Também denominada (+)-norpseudoefedrina (código NC 2939 43 00 e número CAS 492-39-7). (^4^) Também conhecido por 3-oxo-2-fenilbutanoato de etilo, segundo a IUPAC (União Internacional de Química Pura e Aplicada). (^5^) Também conhecido por 2-(2H-1,3-benzodioxol-5-yl)-3-oxobutanoato de metilo, segundo a IUPAC. |  |  |  |
 
-| Substância | Denominação NC (caso seja diferente) | Código NC [(^1^)](http://publications.europa.eu/resource/cellar/c673b549-441f-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0014) | Número CAS [(^2^)](http://publications.europa.eu/resource/cellar/c673b549-441f-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0015) |
+| Substância | Denominação NC (caso seja diferente) | Código NC [(^1^)](http://publications.europa.eu/resource/cellar/affe22cb-c2cf-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0014) | Número CAS [(^2^)](http://publications.europa.eu/resource/cellar/affe22cb-c2cf-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0015) |
 | --- | --- | --- | --- |
 | [▼M4](http://publications.europa.eu/resource/celex/32020R1737) |  |  |  |
 | Fósforo vermelho |  | 2804 70 00 | 7723-14-0 |
@@ -60,7 +68,7 @@
 | Sais das substâncias enumeradas na presente categoria, sempre que a existência desses sais seja possível. |  |  |  |
 | (^1^) JO L 290 de 28.10.2002, p. 1. (^2^) O número CAS é o «*Chemical Abstracts Service Registry Number*» (número de registo do *Chemical Abstracts Service*), um identificador numérico único específico de cada substância e da sua estrutura. O número CAS é específico de cada isómero e de cada sal de isómero. Importa sublinhar que o número CAS dos sais das substâncias acima enumeradas é diferente do número CAS das próprias substâncias. |  |  |  |
 
-| Substância | Denominação NC (caso seja diferente) | Código NC [(^1^)](http://publications.europa.eu/resource/cellar/c673b549-441f-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0016) | Número CAS [(^2^)](http://publications.europa.eu/resource/cellar/c673b549-441f-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0017) |
+| Substância | Denominação NC (caso seja diferente) | Código NC [(^1^)](http://publications.europa.eu/resource/cellar/affe22cb-c2cf-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0016) | Número CAS [(^2^)](http://publications.europa.eu/resource/cellar/affe22cb-c2cf-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0017) |
 | --- | --- | --- | --- |
 | Ácido clorídrico | Cloreto de hidrogénio | 2806 10 00 | 7647-01-0 |
 | Ácido sulfúrico |  | [**►M4**](http://publications.europa.eu/resource/celex/32020R1737) 2807 00 00 **◄** | 7664-93-9 |
