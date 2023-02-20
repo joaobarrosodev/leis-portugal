@@ -32,4 +32,4 @@ b) O registo, incluindo, se for o caso, as categorias de dados pessoais a fornec
 
 c) A inclusão dos operadores e utilizadores na base de dados europeia a que se refere o artigo 13.º-A, nos termos do n.º 7 do presente artigo.
 
-As categorias de dados pessoais a que se refere o primeiro parágrafo, alíneas a) e b), do presente número não incluem as categorias especiais de dados a que se refere o artigo 8.º, n.º 1, da Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/faeae72b-43df-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0004)).
+As categorias de dados pessoais a que se refere o primeiro parágrafo, alíneas a) e b), do presente número não incluem as categorias especiais de dados a que se refere o artigo 8.º, n.º 1, da Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/62cf52a5-c2a5-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0004)).
