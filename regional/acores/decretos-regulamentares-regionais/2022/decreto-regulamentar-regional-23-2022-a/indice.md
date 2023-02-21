@@ -76,6 +76,8 @@
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Conteúdo da memória descritiva do projeto de investimento](anexo-i/anexo.md)
 
 [Anexo II — Consultoria para o desenvolvimento de estudos específicos](anexo-ii/anexo.md)
