@@ -26,6 +26,14 @@ b) A tripulação de voo deve dispor de meios que lhe permitam reproduzir e veri
 
 c) O operador deve estabelecer procedimentos que permitam ao piloto-comandante calcular a massa da carga de combustível/energia utilizando a densidade real ou, se esta não for conhecida, a densidade calculada de acordo com o método indicado no manual de operações.
 
+d) O piloto-comandante deve assegurar o seguinte:
+
+1. o carregamento das aeronaves é supervisionado por pessoal qualificado;
+
+2. a carga de tráfego é compatível com os dados utilizados para calcular a massa e centragem da aeronave.
+
+e) O operador deve especificar, no manual de operações, os princípios e os métodos utilizados no processo de carregamento e no sistema de cálculo da massa e da centragem, em cumprimento dos requisitos das alíneas a) a d). Esse sistema deve abranger todos os tipos de operações previstas.
+
 a) Antes de cada voo ou serie de voos, o operador deve definir os valores da massa e centragem e elaborar a correspondente documentação, especificando a carga e a sua distribuição de forma a não exceder os limites de massa e centragem da aeronave. A documentação relativa à massa e à centragem deve conter a seguinte informação:
 
 1) Matrícula da aeronave e tipo;

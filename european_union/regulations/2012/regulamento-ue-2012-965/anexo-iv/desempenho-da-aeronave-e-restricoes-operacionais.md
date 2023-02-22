@@ -100,7 +100,7 @@ c) A trajetória limpa de voo em rota deve permitir que o avião continue o voo 
 
 2) São tidos em conta os efeitos dos ventos na trajetória de voo;
 
-3) Se for aplicado um procedimento de segurança, é permitido o alijamento de combustível desde que se mantenha a quantidade necessária para chegar ao aeródromo com as reservas obrigatórias em conformidade com a subsecção CAT.OP.MPA.150, adequadas para um aeródromo alternativo; e
+3) Se for aplicado um procedimento de segurança, é permitido o alijamento de combustível desde que se mantenha a quantidade necessária para chegar ao aeródromo com as reservas obrigatórias em conformidade com a secção CAT.OP.MPA.181, adequadas para um aeródromo alternativo;
 
 4) O aeródromo onde se pretende efetuar a aterragem após uma falha do motor deve satisfazer os seguintes critérios:
 
@@ -146,7 +146,7 @@ d) Para calcular a massa à aterragem, o operador deve ter em conta os seguintes
 
 e) Para despachar o avião, este deve:
 
-(1) aterrar na pista mais favorável, sem vento;
+(1) aterrar na pista mais favorável, sem vento; e ainda
 
 (2) aterrar na pista com maior probabilidade de atribuição, tendo em conta a velocidade e a direção prováveis do vento, assim como as características da assistência em terra à aeronave e outros condicionalismos como as ajudas à aterragem e o terreno;
 
@@ -178,9 +178,9 @@ d) Relativamente às alíneas a) e b), os critérios da subsecção CAT.POL.A.23
 
 e) Para despachar o avião, este deve:
 
-(1) aterrar na pista mais favorável, sem vento;
+(1) aterrar na pista mais favorável, sem vento; e ainda
 
-(2) aterrar na pista com maior probabilidade de atribuição, tendo em conta a velocidade e a direção prováveis do vento, assim como as características da assistência em terra à aeronave e outros condicionalismos como as ajudas à aterragem e o terreno;
+(2) aterrar na pista com maior probabilidade de atribuição, tendo em conta a velocidade e a direção prováveis do vento, assim como as características da assistência em terra à aeronave e outros condicionalismos como as ajudas à aterragem e o terreno.
 
 f) Se o operador não estiver em condições de cumprir o disposto na alínea e), ponto 1) relativamente a um aeródromo de destino se os boletins ou as previsões meteorológicas pertinentes indicarem que a pista poderá estar contaminada à hora prevista de chegada e a aterragem depender de um componente específico do vento, o avião só deve ser despachado se forem designados dois aeródromos alternativos.
 
@@ -666,7 +666,7 @@ c) O gradiente de subida disponível do avião deve ser de 150 pés por minuto i
 
 d) Se a precisão de navegação não cumprir, pelo menos, a especificação de navegação RNAV5, as margens de largura previstas na alínea a) devem ser aumentadas até 18,5 km (10 milhas náuticas);
 
-e) Se for aplicado um procedimento de segurança, é permitido o alijamento de combustível desde que se mantenha a quantidade necessária para chegar ao aeródromo com as reservas obrigatórias em conformidade com a subsecção CAT.OP.MPA.150, adequadas para um aeródromo alternativo.
+e) Se for aplicado um procedimento de segurança, é permitido o alijamento de combustível desde que se mantenha a quantidade necessária para chegar ao aeródromo com as reservas obrigatórias em conformidade com a subsecção CAT.OP.MPA.181, adequadas para um aeródromo alternativo.
 
 a) Um avião com três ou mais motores não pode em nenhum ponto da rota programada, utilizando todos os motores à velocidade de cruzeiro ou com impulso, conforme adequado, à temperatura padrão sem vento, distar mais de 90 minutos de um aeródromo que cumpre os requisitos da subsecção CAT.POL.A.430, aplicável à massa prevista à aterragem, salvo se cumprir o disposto nas alíneas b) a e).
 

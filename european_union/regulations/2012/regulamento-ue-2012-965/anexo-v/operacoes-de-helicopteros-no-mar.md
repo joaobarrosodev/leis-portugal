@@ -96,18 +96,18 @@ Não obstante o disposto nas subsecções CAT.OP.MPA.247, NCC.OP.180 e SPO.OP.17
 
 |  | Dia | Noite |  |  |
 | --- | --- | --- | --- | --- |
-|  | Altura [(^1^)](http://publications.europa.eu/resource/cellar/4775e56c-90e6-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0088) | Visibilidade | Altura [(^1^)](http://publications.europa.eu/resource/cellar/4775e56c-90e6-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0088) | Visibilidade |
+|  | Altura [(^1^)](http://publications.europa.eu/resource/cellar/ae741dd9-c2c3-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0088) | Visibilidade | Altura [(^1^)](http://publications.europa.eu/resource/cellar/ae741dd9-c2c3-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0088) | Visibilidade |
 | Operações monopiloto | 300 pés | 3 km | 500 pés | 5 km |
-| Operações bipiloto | 300 pés | 2 km [(^2^)](http://publications.europa.eu/resource/cellar/4775e56c-90e6-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0089) | 500 pés | 5 km [(^3^)](http://publications.europa.eu/resource/cellar/4775e56c-90e6-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0090) |
+| Operações bipiloto | 300 pés | 2 km [(^2^)](http://publications.europa.eu/resource/cellar/ae741dd9-c2c3-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0089) | 500 pés | 5 km [(^3^)](http://publications.europa.eu/resource/cellar/ae741dd9-c2c3-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0090) |
 | (^1^) O voo deve poder ser realizado à altura especificada, abaixo do teto de nuvens e com céu limpo. (^2^) Os helicópteros podem ser operados com uma visibilidade de voo até 800 m, desde que o local de destino ou uma estrutura intermédia estejam permanentemente visíveis. (^3^) Os helicópteros podem ser operados com uma visibilidade de voo até 1 500 m, desde que o local de destino ou uma estrutura intermédia estejam permanentemente visíveis. |  |  |  |  |
 
 Só devem efetuar-se operações com destino a locais no mar quando a velocidade do vento na heliplataforma não for superior a 60 nós, rajadas inclusive.
 
 Os helicópteros que descolam e aterram em locais no mar devem ser operados em conformidade com os requisitos de desempenho constantes do anexo pertinente para o tipo de operação.
 
-a) Para efeitos da realização de operações CAT com helicópteros equipados com um aparelho de registo dos dados de voo, o operador deve estabelecer e manter, a partir de 1 de janeiro de 2019, um sistema FDM como parte do seu sistema de gestão integrada.
+a) Para efeitos da realização de operações CAT com helicópteros equipados com um aparelho de registo dos dados de voo, o operador deve estabelecer e manter, a partir de 1 de janeiro de 2019, um programa FDM como parte do seu sistema de gestão integrada.
 
-b) O sistema FDM não deve ser punitivo e deve conter salvaguardas adequadas para proteger a(s) fonte(s) dos dados.
+b) O programa FDM não deve ser punitivo e deve conter salvaguardas adequadas para proteger a(s) fonte(s) dos dados.
 
 Para efeitos da realização de operações no mar em ambiente hostil, o operador deve estabelecer e manter um sistema de seguimento de aeronaves capaz de monitorizar o helicóptero da partida à chegada ao destino final.
 

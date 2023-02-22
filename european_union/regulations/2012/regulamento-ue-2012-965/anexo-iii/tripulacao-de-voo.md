@@ -16,7 +16,7 @@ a) A composição da tripulação de voo e o número de tripulantes de voo nos p
 
 b) Sempre que requerido pelo tipo de operação, a tripulação de voo deve incluir um número adicional de tripulantes, que não poderá ser inferior ao especificado no manual de operações;
 
-c) Os tripulantes de voo devem ser titulares de uma licença e de qualificações emitidas ou reconhecidas em conformidade com o Regulamento (UE) n.º 1178/2011 da Comissão ([^18^](http://publications.europa.eu/resource/cellar/4775e56c-90e6-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0068)), adequadas às funções que lhes são atribuídas;
+c) Os tripulantes de voo devem ser titulares de uma licença e de qualificações emitidas ou reconhecidas em conformidade com o Regulamento (UE) n.º 1178/2011 da Comissão ([^18^](http://publications.europa.eu/resource/cellar/ae741dd9-c2c3-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0068)), adequadas às funções que lhes são atribuídas;
 
 d) Os tripulantes de voo podem ser substituídos durante o voo, nas suas funções aos comandos, por outros tripulantes devidamente qualificados para o efeito;
 
@@ -128,7 +128,7 @@ f) Não obstante o disposto na alínea b), a formação em aeronave/FSTD e a dem
 
 1) Operações especializadas;
 
-2) Operações CAT de aviões que satisfaçam os critérios definidos na subsecção ORO.FC.005, alínea b), ponto 2.
+2) Operações CAT de aviões que satisfaçam os critérios definidos na subsecção ORO.FC.005, alínea b), ponto 1.
 
 g) Não obstante o disposto na alínea b), o controlo de linha pode ser efetuado por um comandante devidamente qualificado, nomeado pelo operador.
 
