@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+A presente portaria estabelece o âmbito, circuito, prazos, procedimento e termos da autorização para a atualização extraordinária do preço dos contratos de aquisição de serviços de limpeza, de serviços de segurança e vigilância humana, de manutenção de edifícios, instalações ou equipamentos e de serviços de refeitórios com duração plurianual, celebrados em data anterior a 1 de janeiro de 2023 ou, tendo sido celebrados após aquela data, que tenham tido origem em procedimentos concursais cujas propostas tenham sido apresentadas em data anterior a 1 de janeiro de 2023, previsto no n.º 2 do artigo 42.º da Lei n.º 24-D/2022, de 30 de dezembro.
