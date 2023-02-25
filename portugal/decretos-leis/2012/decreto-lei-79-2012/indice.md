@@ -16,6 +16,12 @@
 
 [Artigo 7.º — Fiscal único](artigo-0007.md)
 
+[Artigo 7.º-A — Portugal Film Commission](artigo-0007-a.md)
+
+[Artigo 7.º-B — Rede de pontos focais](artigo-0007-b.md)
+
+[Artigo 7.º-C — Conselho consultivo](artigo-0007-c.md)
+
 [Artigo 8.º — Organização interna](artigo-0008.md)
 
 [Artigo 9.º — Receitas](artigo-0009.md)
@@ -29,3 +35,5 @@
 [Artigo 13.º — Norma revogatória](artigo-0013.md)
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
+
+[Assinatura](assinatura.md)
