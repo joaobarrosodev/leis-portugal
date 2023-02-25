@@ -7,3 +7,5 @@
 3 - Ao médico que acorde prestar trabalho ao abrigo do presente artigo aplica-se o regime previsto na Portaria n.º 70/2015, de 10 de março, sem prejuízo do número seguinte.
 
 4 - Ao abrigo do presente regime excecional, as ajudas de custo e despesas de transporte previstas na Portaria n.º 70/2015, de 10 de março, são devidas quando os estabelecimentos de saúde distem entre si uma distância igual ou superior a 30 km e se situem em concelhos distintos.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 15/2023 - Diário da República n.º 40/2023, Série I de 2023-02-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2023-207760044), em vigor a partir de 2023-02-25, produz efeitos a partir de 2023-02-01
