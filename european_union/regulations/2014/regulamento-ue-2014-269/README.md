@@ -46,3 +46,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-12-16 | REGULAMENTO DE EXECUÇÃO (UE) 2022/2430 e mais 2 atos |
 | 2023-01-30 | REGULAMENTO DE EXECUÇÃO (UE) 2023/192 |
 | 2023-02-08 | REGULAMENTO DE EXECUÇÃO (UE) 2023/253 |
+| 2023-02-25 | REGULAMENTO (UE) 2023/426 e mais 1 ato |

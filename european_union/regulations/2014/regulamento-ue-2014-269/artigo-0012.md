@@ -4,7 +4,7 @@
 
 A Comissão e os Estados-Membros devem informar-se reciprocamente das medidas adotadas ao abrigo do presente regulamento, bem como partilhar quaisquer outras informações pertinentes de que disponham com ele relacionadas, nomeadamente:
 
-a) No que diz respeito aos fundos congelados ao abrigo do artigo 2.º e às autorizações concedidas ao abrigo das derrogações previstas no presente regulamento;
+a) No que respeita aos fundos e recursos económicos congelados ao abrigo do artigo 2.º e às autorizações concedidas ao abrigo das derrogações previstas no presente regulamento;
 
 b) No que diz respeito a eventuais violações do presente regulamento e a outros problemas relacionados com a sua aplicação, assim como às sentenças proferidas pelos tribunais nacionais.
 
