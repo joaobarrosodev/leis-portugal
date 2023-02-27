@@ -1,0 +1,16 @@
+# Portaria n.º 54-L/2023
+
+Aprova o Regulamento dos pedidos de ajuda e de pagamento a apresentar ao Instituto de Financiamento da Agricultura
+
+- Identificador: `pt:dre:207942906:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2023-210520867)
+- Registo no leis-portugal: `data/portugal/portarias/2023/portaria-54-l-2023.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2023-02-27 | Portaria n.º 54-L/2023 |
