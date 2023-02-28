@@ -142,7 +142,7 @@
 
 [Artigo 50.º — Financiamento da construção, requalificação e modernização de edifícios escolares](artigo-0050.md)
 
-[Artigo 51.º](artigo-0051.md)
+[Artigo 51.º — Financiamento de equipamento, conservação e manutenção de edifícios escolares e de residências escolares](artigo-0051.md)
 
 [Artigo 52.º — Competências de investimento e de gestão](artigo-0052.md)
 

@@ -12,14 +12,28 @@
 
 6 - As situações de mobilidade, em todas as suas modalidades, existentes à data da transição dos trabalhadores para os mapas de pessoal das câmaras municipais prevista no n.º 1, mantêm-se inalteradas até ao respetivo termo.
 
-7 - A transição dos trabalhadores para os mapas de pessoal das câmaras municipais, prevista no n.º 1 produz efeitos com a publicação de lista nominativa dos referidos trabalhadores, organizada por município, na 2.ª série do Diário da República, homologada pelo membro do Governo responsável pelo serviço de origem.
+7 - Sem prejuízo do disposto no número anterior, os trabalhadores integrados na carreira geral de assistente técnico, que transitaram nos termos do n.º 1, podem exercer funções noutro agrupamento de escolas ou escola não agrupada e nos demais serviços municipais ao abrigo do regime geral de mobilidade, previsto na Lei Geral do Trabalho em Funções Públicas.
 
-8 - A lista referida no número anterior contém obrigatoriamente a caracterização do posto de trabalho nos serviços de origem, bem como a carreira, categoria e posição remuneratória de cada trabalhador.
+8 - A transição dos trabalhadores para os mapas de pessoal das câmaras municipais, prevista no n.º 1 produz efeitos com a publicação de lista nominativa dos referidos trabalhadores, organizada por município, na 2.ª série do Diário da República, homologada pelo membro do Governo responsável pelo serviço de origem.
 
-9 - Os postos de trabalho necessários para dar cumprimento ao disposto nos números anteriores são automaticamente aditados ao mapa de pessoal da câmara municipal para onde transitam os trabalhadores referidos no n.º 1.
+9 - A lista referida no número anterior contém obrigatoriamente a caracterização do posto de trabalho nos serviços de origem, bem como a carreira, categoria e posição remuneratória de cada trabalhador.
 
-10 - Os processos individuais dos trabalhadores são entregues pelo serviço de origem nos serviços da câmara municipal de destino no prazo de 90 dias após a publicação referida no n.º 7.
+10 - Os postos de trabalho necessários para dar cumprimento ao disposto nos números anteriores são automaticamente aditados ao mapa de pessoal da câmara municipal para onde transitam os trabalhadores referidos no n.º 1.
 
-11 - Os trabalhadores a que se refere o presente artigo continuam a beneficiar do regime da Direção-Geral de Proteção Social aos Trabalhadores em Funções Pública (ADSE) e de reembolso das despesas com o Serviço Nacional de Saúde (SNS) vigente nos respetivos lugares de origem.
+11 - Os processos individuais dos trabalhadores são entregues pelo serviço de origem nos serviços da câmara municipal de destino no prazo de 90 dias após a publicação referida no n.º 7.
+
+12 - Os trabalhadores a que se refere o presente artigo continuam a beneficiar da aplicação do regime da ADSE - Instituto de Proteção e Assistência na Doença, I. P., e do reembolso das despesas com o Serviço Nacional de Saúde (SNS) vigente nos respetivos lugares de origem.
+
+13 - O regime da ADSE - Instituto de Proteção e Assistência na Doença, I. P., e do SNS dos trabalhadores da administração central direta é aplicável:
+
+a) Aos trabalhadores que transitam da administração central para os municípios no âmbito do processo de descentralização de competências;
+
+b) Aos trabalhadores que sejam contratados para substituir os trabalhadores referidos na alínea anterior que tenham cessado funções, temporária ou definitivamente, por alguma das causas previstas no artigo 289.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual;
+
+c) Aos novos recrutamentos dentro dos rácios definidos.
+
+14 - O disposto no presente artigo é aplicável, com as necessárias adaptações, à substituição temporária ou definitiva de trabalhadores e aos novos trabalhadores recrutados, observada a dotação máxima fixada na portaria a que se refere o n.º 3 do artigo 42.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 16/2023 - Diário da República n.º 41/2023, Série I de 2023-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2023-207881789), em vigor a partir de 2023-02-28
 
 > Alterado pelo/a Artigo 189.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29

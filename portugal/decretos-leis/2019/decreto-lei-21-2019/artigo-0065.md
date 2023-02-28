@@ -2,11 +2,13 @@
 
 1 - É constituída uma comissão que define e propõe fórmulas de financiamento das despesas cujas competências são transferidas para os municípios ao abrigo do presente decreto-lei.
 
-2 - Para efeitos do número anterior consideram-se as despesas com:
+2 - Para efeitos do número anterior, consideram-se despesas com:
 
-a) Equipamento, conservação e manutenção de edifícios e residências escolares:
+a) Equipamento, apetrechamento, conservação e manutenção de edifícios e residências escolares;
 
 b) Transporte escolar.
+
+c) O pessoal não docente tendo por referência a respetiva dotação máxima por agrupamento de escolas ou escola não agrupada.
 
 3 - A comissão é ainda encarregue de desenvolver trabalho técnico a fim de definir e propor novos critérios e a respetiva fórmula de cálculo para a determinação da dotação máxima de referência do pessoal não docente, por agrupamento de escolas ou escolas não agrupadas.
 
@@ -31,3 +33,5 @@ e) Para efeitos do disposto na alínea b) do n.º 2 a comissão integra um repre
 8 - Por deliberação da comissão, podem ser convidados a participar nas suas reuniões, quando a natureza das matérias a tratar o justifique, sem direito de voto, pessoas de reconhecido mérito ou representantes de outras entidades públicas ou privadas cuja presença seja considerada útil para os trabalhos.
 
 9 - A comissão é presidida pelo representante previsto na alínea c) do n.º 4.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 16/2023 - Diário da República n.º 41/2023, Série I de 2023-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2023-207881789), em vigor a partir de 2023-02-28

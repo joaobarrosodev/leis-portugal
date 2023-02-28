@@ -22,4 +22,6 @@ c) Os diretores dos agrupamentos de escolas e de escolas não agrupadas da área
 
 6 - A comissão de acompanhamento e monitorização aprova o respetivo regulamento interno.
 
-7 - A comissão de acompanhamento e monitorização extingue-se após a publicação do relatório referido no n.º 5 referente ao ano de 2021.
+7 - A comissão de acompanhamento e monitorização mantém-se em funcionamento até 31 de dezembro de 2026.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 16/2023 - Diário da República n.º 41/2023, Série I de 2023-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2023-207881789), em vigor a partir de 2023-02-28
