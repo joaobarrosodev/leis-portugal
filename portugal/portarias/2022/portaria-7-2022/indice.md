@@ -26,4 +26,6 @@
 
 [Artigo 12.º — Entrada em vigor e produção de efeitos](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Requisitos do sistema informático para publicidade dos horários de trabalho](anexo/anexo.md)

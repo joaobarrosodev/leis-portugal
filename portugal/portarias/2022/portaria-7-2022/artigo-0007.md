@@ -17,3 +17,7 @@ d) Os períodos de trabalho prestado pelos seus trabalhadores a qualquer outro e
 4 - O registo dos tempos de trabalho prestado pode ser feito em suporte informático e deve reunir caraterísticas de integralidade, autenticidade e inviolabilidade e ser visado pelos trabalhadores com uma periodicidade quinzenal.
 
 5 - O empregador deve entregar ao trabalhador, a pedido deste, cópia dos registos referidos nos números anteriores no prazo de oito dias úteis.
+
+6 - Ficam excecionados da obrigação de efetuar os registos previstos no n.º 1 do presente artigo, os empregadores que publicitem os horários de trabalho, nas formas previstas, nas alíneas a) e b) do n.º 1 do artigo 4.º da presente portaria.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 54-R/2023 - Diário da República n.º 42/2023, 1º Suplemento, Série I de 2023-02-28](https://diariodarepublica.pt/dr/detalhe/portaria/54-r-2023-207987300), em vigor a partir de 2023-03-01
