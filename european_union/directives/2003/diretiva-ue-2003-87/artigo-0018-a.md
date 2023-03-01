@@ -4,7 +4,7 @@
 
 O Estado-Membro responsável em relação a um operador de aeronaves é:
 
-a) No caso de um operador de aeronaves com uma licença de exploração válida concedida por um Estado-Membro em conformidade com as disposições do Regulamento (CEE) n.º 2407/92 do Conselho, de 23 de Julho de 1992, relativo à concessão de licenças às transportadoras aéreas ([^10^](http://publications.europa.eu/resource/cellar/65e2fb2e-ac87-11ed-8912-01aa75ed71a1.0019.02/DOC_1#E0010)), o Estado-Membro que concedeu a licença de exploração a esse operador de aeronaves; e
+a) No caso de um operador de aeronaves com uma licença de exploração válida concedida por um Estado-Membro em conformidade com as disposições do Regulamento (CEE) n.º 2407/92 do Conselho, de 23 de Julho de 1992, relativo à concessão de licenças às transportadoras aéreas ([^13^](http://publications.europa.eu/resource/cellar/357b0450-c7d1-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0013)), o Estado-Membro que concedeu a licença de exploração a esse operador de aeronaves; e
 
 b) Nos restantes casos, o Estado-Membro com a estimativa mais elevada de emissões atribuídas à aviação em relação aos voos efectuados por esse operador de aeronaves durante o ano de base.
 

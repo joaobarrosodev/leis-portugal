@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Leilão de licenças de emissão
 
-1. A partir de 2019, os Estados-Membros procedem à venda em leilão de todas as licenças de emissão que não sejam atribuídas a título gratuito nos termos dos artigos 10.º-A e 10.º-C da presente diretiva, e que não sejam inseridas na reserva de estabilização do mercado criada pela Decisão (UE) 2015/1814 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/65e2fb2e-ac87-11ed-8912-01aa75ed71a1.0019.02/DOC_1#E0002)) (a «reserva de estabilização do mercado»), nem canceladas nos termos do artigo 12.º, n.º 4 da presente diretiva.
+1. A partir de 2019, os Estados-Membros procedem à venda em leilão de todas as licenças de emissão que não sejam atribuídas a título gratuito nos termos dos artigos 10.º-A e 10.º-C da presente diretiva, e que não sejam inseridas na reserva de estabilização do mercado criada pela Decisão (UE) 2015/1814 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/357b0450-c7d1-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0002)) (a «reserva de estabilização do mercado»), nem canceladas nos termos do artigo 12.º, n.º 4 da presente diretiva.
 
 A partir de 2021, e sem prejuízo de uma possível redução nos termos do artigo 10.º-A, n.º 5-A, a quota-parte de licenças de emissão a leiloar é de 57 %.
 
