@@ -1,11 +1,13 @@
-#### 3.1. Transferências e contribuições ([^36^](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0104))
+#### 3.1. Transferências e contribuições ([^37^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0105))
 
-Referência: artigos 14.º, 26.º e 27.º do RDC
+Referência: artigos 14.º, 26.º, 26.º-A e 27.º do RDC
 
 | Alteração ao programa relacionada com | □ uma contribuição para o InvestEU |
 | --- | --- |
 | □ uma transferência para instrumentos em regime de gestão direta ou indireta |  |
 | □ uma transferência entre o FEDER, o FSE+ e o Fundo de Coesão ou para outro Fundo ou Fundos |  |
+| □ a contribuição dos Fundos para os objetivos estabelecidos no artigo 21.º-C, n.º 3, do Regulamento (UE) 2021/241 [(^1^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0106) |  |
+| (^1^) Indicar se a alteração do programa contribui, nos termos do artigo 26.º-A do presente regulamento, para os objetivos estabelecidos no artigo 21.º-C, n.º 3, do Regulamento (UE) 2021/241. Em caso afirmativo, indicar o montante adicional por Fundo, por ano e por categoria de região a nível do programa no Quadro 21. |  |
 
 | Contribuição de | Contribuição para | Repartição por ano |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -49,7 +51,7 @@ Referência: artigos 14.º, 26.º e 27.º do RDC
 | Fundo de Coesão | Não aplicável |  |  |  |  |  |  |  |  |  |
 | FEAMPA | Não aplicável |  |  |  |  |  |  |  |  |  |
 
-| Fundo | Categoria de região | Instrumento 1 | Instrumento 2 | Instrumento 3 | Instrumento 4 | Instrumento 5 [(^*2^)](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0108) | Total |
+| Fundo | Categoria de região | Instrumento 1 | Instrumento 2 | Instrumento 3 | Instrumento 4 | Instrumento 5 [(^*2^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0110) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | a) | b) | c) | d) | e) | f)=a)+b)+c)+d)+e) |
 | FEDER | Mais desenvolvidas |  |  |  |  |  |  |
@@ -95,3 +97,16 @@ Referência: artigos 14.º, 26.º e 27.º do RDC
 
 | Campo de texto [3 500 ] (justificação) |
 | --- |
+
+| Fundo | Categoria de regiões | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| FEDER | Mais desenvolvidas |  |  |  |  |  |  |  |
+|  | Transição |  |  |  |  |  |  |  |
+| Menos desenvolvidas |  |  |  |  |  |  |  |  |
+| Total |  |  |  |  |  |  |  |  |
+| FSE+ | Mais desenvolvidas |  |  |  |  |  |  |  |
+|  | Transição |  |  |  |  |  |  |  |
+| Menos desenvolvidas |  |  |  |  |  |  |  |  |
+| Total |  |  |  |  |  |  |  |  |
+| Fundo de Coesão | Sem dados |  |  |  |  |  |  |  |
+| Total |  |  |  |  |  |  |  |  |

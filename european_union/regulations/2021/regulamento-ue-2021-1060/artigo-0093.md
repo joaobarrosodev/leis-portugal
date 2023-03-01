@@ -24,7 +24,7 @@ Os montantes reembolsados nos termos do artigo 36.º, n.º 5, não são tidos em
 
 A pedido de um Estado-Membro, os pagamentos intercalares podem ser aumentados em 10 % para além da taxa de cofinanciamento aplicável a cada prioridade dos Fundos, se estiver preenchida uma das seguintes condições após 1 de julho de 2021:
 
-a) O Estado-Membro recebe um empréstimo da União nos termos do Regulamento (UE) n.º 407/2010 do Conselho ([^20^](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0020));
+a) O Estado-Membro recebe um empréstimo da União nos termos do Regulamento (UE) n.º 407/2010 do Conselho ([^21^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0021));
 
 b) O Estado-Membro recebe assistência financeira a médio prazo no âmbito do Mecanismo de Estabilidade Europeu, tal como estabelecido no Tratado que cria o Mecanismo de Estabilidade Europeu de 2 de fevereiro de 2012, ou como referido no Regulamento (CE) n.º 332/2002, sob condição de execução de um programa de ajustamento macroeconómico;
 

@@ -1,6 +1,6 @@
 #### Referência: artigo 6.º, n.º 2, e artigo 11.º, n.º 1, alínea d), do RDC
 
-| Fundo | Contribuição preliminar para a ação climática [(^1^)](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0078) |
+| Fundo | Contribuição preliminar para a ação climática [(^1^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0079) |
 | --- | --- |
 | FEDER |  |
 | Fundo de Coesão |  |

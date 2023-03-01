@@ -12,7 +12,7 @@ Em meu entender, e com base no trabalho de auditoria executado:
 
 2) Legalidade e regularidade das despesas incluídas nas contas
 
-— as despesas incluídas nas contas são legais e regulares ([^51^](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0205)),
+— as despesas incluídas nas contas são legais e regulares ([^52^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0207)),
 
 3) Sistema de gestão e de controlo em vigor à data do presente parecer de auditoria
 
@@ -36,7 +36,7 @@ Em meu entender, e com base no trabalho de auditoria executado:
 
 3) Sistema de gestão e de controlo em vigor à data do presente parecer de auditoria
 
-— o sistema de gestão e de controlo estabelecido funciona adequadamente [se as reservas se aplicarem ao sistema de gestão e de controlo, é aditado o seguinte texto:] exceto nos seguintes aspetos ([^52^](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0206)): …
+— o sistema de gestão e de controlo estabelecido funciona adequadamente [se as reservas se aplicarem ao sistema de gestão e de controlo, é aditado o seguinte texto:] exceto nos seguintes aspetos ([^53^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0208)): …
 
 O impacto das reservas é limitado [ou significativo] e corresponde a … (montante em EUR do montante total das despesas incluídas nas contas).
 
@@ -62,11 +62,11 @@ O presente parecer negativo tem por base os seguintes aspetos:
 
 — em relação aos elementos materialmente relevantes relativos à legalidade e regularidade das despesas incluídas nas contas cujo reembolso foi pedido à Comissão:
 
-— em relação aos elementos materialmente relevantes relativos ao funcionamento do sistema de gestão e de controlo: ([^53^](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0207))
+— em relação aos elementos materialmente relevantes relativos ao funcionamento do sistema de gestão e de controlo: ([^54^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0209))
 
 O trabalho de auditoria efetuado põe em causa as afirmações constantes da declaração de gestão, nos seguintes aspetos:
 
-[A autoridade de auditoria pode também incluir uma observação, que não afete o seu parecer, como estabelecem as normas de auditoria internacionalmente aceites. Pode ser prevista uma escusa de parecer em casos excecionais ([^54^](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0208)).]
+[A autoridade de auditoria pode também incluir uma observação, que não afete o seu parecer, como estabelecem as normas de auditoria internacionalmente aceites. Pode ser prevista uma escusa de parecer em casos excecionais ([^55^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0210)).]
 
 Data:
 

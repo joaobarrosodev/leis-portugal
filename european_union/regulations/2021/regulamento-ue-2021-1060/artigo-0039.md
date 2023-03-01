@@ -1,6 +1,6 @@
 ###### Artigo 39.º — Composição do comité de acompanhamento
 
-1. Cada Estado-Membro decide da composição do comité de acompanhamento e garante uma representação equilibrada das autoridades competentes dos Estados-Membros, dos organismos intermédios e dos parceiros referidos no artigo 8.º, n.º 1, através de um processo transparente.
+1. Cada Estado-Membro decide da composição do comité de acompanhamento e garante uma representação equilibrada das autoridades competentes dos Estados-Membros, dos organismos intermédios e dos representantes dos parceiros referidos no artigo 8.º, n.º 1, através de um processo transparente.
 
 Todos os membros do comité de acompanhamento têm direito de voto. O regulamento interno regula o exercício do direito de voto e detalha os procedimentos do procedimento do comité de acompanhamento em conformidade com o quadro institucional, jurídico e financeiro do Estado-Membro em causa.
 
