@@ -26,6 +26,8 @@ b) A contribuição financeira e, se for o caso, o montante do apoio sob a forma
 
 c) A descrição das reformas e dos projetos de investimento e o montante do custo total estimado do plano de recuperação e resiliência;
 
+c-A) Um resumo das medidas propostas no capítulo REPowerEU que têm uma dimensão ou efeitos transfronteiriços ou plurinacionais, incluindo as medidas destinadas a responder aos desafios identificados na mais recente avaliação das necessidades efetuada pela Comissão; caso os custos estimados dessas medidas correspondam a um montante que represente menos de 30 % dos custos estimados de todas as medidas constantes do capítulo REPowerEU, uma explicação das razões para tal, em particular uma demonstração de que outras medidas constantes do capítulo REPowerEU cumprem melhor os objetivos estabelecidos no artigo 21.º-C, n.º 3, ou de que não existem projetos realistas suficientes com dimensão ou efeitos transfronteiriços ou plurinacionais, em particular tendo em conta a duração do Mecanismo;
+
 d) A data limite, que deverá ser no máximo 31 de agosto de 2026, para a conclusão dos marcos definitivos e das metas definitivas, tanto para os projetos de investimento como para as reformas;
 
 e) As disposições e o calendário para o acompanhamento e a execução do plano de recuperação e resiliência, nomeadamente, se for o caso, as medidas necessárias para dar cumprimento ao disposto no artigo 22.º;

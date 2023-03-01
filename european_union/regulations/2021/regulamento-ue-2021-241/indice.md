@@ -56,6 +56,18 @@
 
 [Artigo 21.º — Alteração do plano de recuperação e resiliência do Estado-Membro](artigo-0021.md)
 
+## CAPÍTULO III-A
+
+### REPower EU
+
+[Artigo 21.º-A — Receitas do sistema de comércio de emissões sob a Diretiva 2003/87/CE](artigo-0021-a.md)
+
+[Artigo 21.º-B — Recursos dos programas de gestão partilhada para apoiar os objetivos REPowerEU](artigo-0021-b.md)
+
+[Artigo 21.º-C — Capítulos REPowerEU nos planos de recuperação e resiliência](artigo-0021-c.md)
+
+[Artigo 21.º-D — Pré-financiamento REPowerEU](artigo-0021-d.md)
+
 ## CAPÍTULO IV
 
 ### DISPOSIÇÕES FINANCEIRAS
@@ -71,6 +83,8 @@
 ### DISPOSIÇÕES INSTITUCIONAIS
 
 [Artigo 25.º — Transparência](artigo-0025.md)
+
+[Artigo 25.º-A — Transparência em relação aos destinatários finais](artigo-0025-a.md)
 
 [Artigo 26.º — Diálogo sobre a recuperação e a resiliência](artigo-0026.md)
 
@@ -116,6 +130,8 @@
 
 [ANEXO IV](anexo-iv/anexo.md)
 
+[ANEXO IV-A](anexo-iv-a/anexo.md)
+
 ## ANEXO V
 
 ### Orientações para a avaliação do mecanismo
@@ -134,12 +150,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/12e9dcd8-8694-11eb-ac4c-01aa75ed71a1.0022.02/DOC_1#src.E0001)) Regulamento (CE) n.º 1466/97 do Conselho, de 7 de julho de 1997, relativo ao reforço da supervisão das situações orçamentais e à supervisão e coordenação das políticas económicas (JO L 209 de 2.8.1997, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (CE) n.º 1466/97 do Conselho, de 7 de julho de 1997, relativo ao reforço da supervisão das situações orçamentais e à supervisão e coordenação das políticas económicas (JO L 209 de 2.8.1997, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/12e9dcd8-8694-11eb-ac4c-01aa75ed71a1.0022.02/DOC_1#src.E0002)) Regulamento (UE, Euratom) 2020/2092 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2020, relativo a um regime geral de condicionalidade para a proteção do orçamento da União (JO L 433I de 22.12.2020, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE, Euratom) 2020/2092 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2020, relativo a um regime geral de condicionalidade para a proteção do orçamento da União (JO L 433I de 22.12.2020, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/12e9dcd8-8694-11eb-ac4c-01aa75ed71a1.0022.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1467/97 do Conselho, de 7 de julho de 1997, relativo à aceleração e clarificação da aplicação do procedimento relativo aos défices excessivos (JO L 209 de 2.8.1997, p. 6).
+> ([^3^](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1467/97 do Conselho, de 7 de julho de 1997, relativo à aceleração e clarificação da aplicação do procedimento relativo aos défices excessivos (JO L 209 de 2.8.1997, p. 6).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/12e9dcd8-8694-11eb-ac4c-01aa75ed71a1.0022.02/DOC_1#src.E0004)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
+> ([^4^](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, relativa à criação de um sistema de comércio de licenças de emissão de gases com efeito de estufa na União e que altera a Diretiva 96/61/CE do Conselho (JO L 275 de 25.10.2003, p. 32).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/12e9dcd8-8694-11eb-ac4c-01aa75ed71a1.0022.02/DOC_1#src.E0005)) Todos os dados constantes do regulamento provêm do Eurostat; data-limite de maio de 2020 para os dados históricos.
+> ([^5^](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) 2021/1755 do Parlamento Europeu e do Conselho, de 6 de outubro de 2021, que estabelece a Reserva de Ajustamento ao Brexit (JO L 357 de 8.10.2021, p. 1).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Todos os dados constantes do regulamento provêm do Eurostat; data-limite de maio de 2020 para os dados históricos.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Todos os dados do presente regulamento são do Eurostat. Data-limite de 20 de setembro de 2022 para os dados históricos utilizados para a aplicação da chave de alocação deste anexo. Os combustíveis fósseis incluem combustíveis fósseis sólidos, gases manufaturados, turfa e produtos de turfa, xisto betuminoso e areias betuminosas, petróleo e produtos petrolíferos (excluindo a parte de biocombustíveis), gás natural e resíduos não renováveis.

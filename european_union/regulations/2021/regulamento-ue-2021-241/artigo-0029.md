@@ -1,6 +1,6 @@
 ###### Artigo 29.º — Acompanhamento da execução
 
-1. A Comissão acompanha a execução do mecanismo e mede a realização dos objetivos fixados no artigo 4.º. O acompanhamento da execução deve ser orientado e proporcional às atividades realizadas ao abrigo do mecanismo.
+1. A Comissão acompanha a execução do Mecanismo e mede a consecução dos objetivos estabelecidos no artigo 4.º, incluindo a execução das reformas e investimentos constantes dos capítulos REPowerEU e a sua contribuição para os objetivos estabelecidos no artigo 21.º-C, n.º 3. O acompanhamento da execução deve ser orientado e proporcional às atividades realizadas ao abrigo do Mecanismo.
 
 2. O sistema de declaração de desempenho da Comissão assegura que os dados para efeitos de acompanhamento da execução das atividades e dos resultados sejam recolhidos de forma eficiente, eficaz e atempada. Para o efeito, devem impor-se aos destinatários dos fundos da União requisitos proporcionados em matéria de apresentação de informações.
 

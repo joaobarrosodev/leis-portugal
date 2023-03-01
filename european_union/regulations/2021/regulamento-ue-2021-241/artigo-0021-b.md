@@ -1,0 +1,5 @@
+###### Artigo 21.º-B — Recursos dos programas de gestão partilhada para apoiar os objetivos REPowerEU
+
+1. No âmbito dos recursos que lhes são afetados, os Estados-Membros podem solicitar, ao abrigo do Regulamento sobre as Disposições Comuns para 2021-2027, apoio para os objetivos estabelecidos no artigo 21.º-C, n.º 3, do presente regulamento, a partir de programas apoiados pelo Fundo Europeu do Desenvolvimento Regional, pelo Fundo Social Europeu Mais e pelo Fundo de Coesão, sob reserva das condições estabelecidas no artigo 26.º-A do Regulamento sobre as Disposições Comuns para 2021-2027 e nos regulamentos específicos dos Fundos. Esse apoio é executado em conformidade com o disposto no Regulamento sobre as Disposições Comuns para 2021-2027 e nos regulamentos específicos dos Fundos.
+
+2. Os recursos podem ser transferidos ao abrigo do artigo 4.º-A do Regulamento (UE) 2021/1755 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0005)) para apoiar as medidas a que se refere o artigo 21.º-C do presente regulamento.

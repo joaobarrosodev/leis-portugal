@@ -12,7 +12,7 @@ em quee,
 
 υi ≤ 1,5 para os Estados-Membros com.
 
-Definindo ([^5^](http://publications.europa.eu/resource/cellar/12e9dcd8-8694-11eb-ac4c-01aa75ed71a1.0022.02/DOC_1#E0005)):
+Definindo ([^7^](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0007)):
 
 — como o PIB nominal per capita do Estado-Membro i em 2019;
 
