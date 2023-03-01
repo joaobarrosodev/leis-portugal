@@ -10,12 +10,14 @@
 
 5 - A APA, I. P., solicita parecer vinculativo ao delegado de saúde regional territorialmente competente e, no caso da rega agrícola ou florestal, solicita igualmente parecer vinculativo à direção regional de agricultura territorialmente competente.
 
-6 - A APA, I. P., promove as consultas referidas no número anterior, bem como as demais que sejam legal e regulamentarmente exigíveis, no prazo de 15 dias a contar da receção do pedido ou da receção dos elementos adicionais referidos nos n.os 3 e 4, conforme aplicável.
+6 - A APA, I. P., promove as consultas referidas no número anterior, bem como as demais que sejam legal e regulamentarmente exigíveis, no prazo de três dias a contar da receção do pedido ou da receção dos elementos adicionais referidos nos n.os 3 e 4, conforme aplicável.
 
-7 - Os pareceres referidos no n.º 5 devem ser emitidos no prazo de 30 dias.
+7 - Os pareceres referidos no n.º 5 devem ser emitidos no prazo de 10 dias.
 
 8 - A APA, I. P., pode convocar a realização de conferência procedimental, à qual preside, a realizar com os órgãos de competência consultiva, nos termos e para efeitos do disposto no Código do Procedimento Administrativo.
 
 9 - Em caso de decisão final favorável, a APA, I. P., notifica, no prazo de 10 dias, o requerente para prestar a caução prevista no artigo seguinte, a qual deve ser assegurada no prazo máximo de 15 dias, sob pena de caducidade do procedimento.
 
 10 - A licença de produção de ApR ou a licença de utilização de ApR, consoante aplicável, é remetida pela APA, I. P., ao requerente após a prestação da caução prevista no número anterior.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-03-01

@@ -22,11 +22,11 @@
 
 #### Secção II — Licenças
 
-[Artigo 7.º — Licença de produção e de utilização de ApR](artigo-0007.md)
+[Artigo 7.º — Produção e utilização de água para reutilização](artigo-0007.md)
 
-[Artigo 8.º — Licença de produção de ApR](artigo-0008.md)
+[Artigo 8.º — Licença de produção de água para reutilização](artigo-0008.md)
 
-[Artigo 9.º — Condições de cedência de ApR a terceiros](artigo-0009.md)
+[Artigo 9.º — Condições de cedência de água para reutilização a terceiros](artigo-0009.md)
 
 [Artigo 10.º — Licença de utilização de ApR](artigo-0010.md)
 
@@ -36,6 +36,12 @@
 
 [Artigo 13.º — Prazo e renovação das licenças](artigo-0013.md)
 
+[Artigo 13.º-A — Comunicação prévia com prazo](artigo-0013-a.md)
+
+[Artigo 13.º-B — Tramitação da comunicação prévia com prazo](artigo-0013-b.md)
+
+[Artigo 13.º-C — Prazo e renovação das comunicações prévias com prazo](artigo-0013-c.md)
+
 #### Secção III — Vicissitudes das licenças
 
 [Artigo 14.º — Transmissão das licenças](artigo-0014.md)
@@ -44,7 +50,7 @@
 
 ### Capítulo III — Requisitos e condições aplicáveis à produção e utilização de ApR
 
-[Artigo 16.º — Normas de qualidade da ApR](artigo-0016.md)
+[Artigo 16.º — Normas de qualidade da água para reutilização](artigo-0016.md)
 
 [Artigo 17.º — Aplicação de barreiras ou medidas de prevenção](artigo-0017.md)
 
@@ -52,9 +58,9 @@
 
 [Artigo 19.º — Amostragem e métodos analíticos](artigo-0019.md)
 
-[Artigo 20.º — Monitorização da produção e utilização de ApR](artigo-0020.md)
+[Artigo 20.º — Monitorização da produção e utilização de água para reutilização](artigo-0020.md)
 
-[Artigo 21.º — Transporte de ApR ou de água residual destinada à produção de ApR em sistemas descentralizados](artigo-0021.md)
+[Artigo 21.º — Transporte de água para reutilização ou de água residual destinada a produção de água para reutilização em sistemas descentralizados](artigo-0021.md)
 
 [Artigo 22.º — Condições anómalas de funcionamento](artigo-0022.md)
 
@@ -74,6 +80,8 @@
 
 [Artigo 28.º — Informação ao público](artigo-0028.md)
 
+[Artigo 28.º-A — Gratuitidade](artigo-0028-a.md)
+
 [Artigo 29.º — Disposições transitórias](artigo-0029.md)
 
 [Artigo 30.º — Regiões Autónomas](artigo-0030.md)
@@ -83,6 +91,8 @@
 [Artigo 32.º — Norma revogatória](artigo-0032.md)
 
 [Artigo 33.º — Entrada em vigor](artigo-0033.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o artigo 16.º)](anexo-i/anexo.md)
 
@@ -98,4 +108,8 @@
 
 [Anexo VII — (a que se refere o artigo 11.º)](anexo-vii/anexo.md)
 
+[Anexo VII-A — (a que se refere o n.º 2 do artigo 11.º-A)](anexo-vii-a/anexo.md)
+
 [Anexo VIII — (a que se refere o artigo 12.º)](anexo-viii/anexo.md)
+
+[Anexo IX — (a que se refere o n.º 3 do artigo 11.º-A)](anexo-ix/anexo.md)

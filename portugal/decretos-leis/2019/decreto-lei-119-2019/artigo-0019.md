@@ -6,8 +6,10 @@
 
 3 - Nos pontos de aplicação das ApR, sempre que, pela natureza da aplicação, não seja possível a recolha de amostras compostas ou a ApR a aplicar resulte de um armazenamento superior a 24 horas, é admissível a recolha de amostras pontuais.
 
-4 - A verificação da conformidade com as normas de qualidade, para efeitos de fiscalização ou inspeção, pode não ser efetuada de acordo com o disposto no número anterior se, com base na avaliação do risco para a saúde e para o ambiente, resultar, por decisão da APA, I. P., vertida na licença, a imposição de condições distintas.
+4 - A verificação da conformidade com as normas de qualidade, para efeitos de fiscalização ou inspeção, pode não ser efetuada de acordo com o disposto no número anterior se, com base na avaliação do risco para a saúde e para o ambiente, resultar, por decisão da APA, I. P., a imposição de condições distintas.
 
 5 - Os métodos analíticos a utilizar devem dar cumprimento ao disposto no Decreto-Lei n.º 83/2011, de 20 de junho, podendo, em alternativa, ser utilizados métodos analíticos devidamente acreditados, caso se verifique a impossibilidade de demonstração dos critérios definidos no presente decreto-lei.
 
-6 - Sem prejuízo do disposto na licença de produção ou na licença de utilização de ApR, na sequência da avaliação do risco, a amostragem de ApR no ponto de entrega bem como no ponto de aplicação deve ser efetuada com a periodicidade descrita no anexo iv ao presente decreto-lei, do qual faz parte integrante.
+6 - Sem prejuízo do disposto na licença de produção ou na licença de utilização de ApR ou do resultante da comunicação prévia com prazo, na sequência da avaliação do risco, a amostragem de ApR no ponto de entrega bem como no ponto de aplicação deve ser efetuada com a periodicidade descrita no anexo iv do presente decreto-lei e do qual faz parte integrante.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-03-01

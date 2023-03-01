@@ -2,11 +2,11 @@
 
 1 - Constitui contraordenação ambiental muito grave, punível nos termos do regime aplicável às contraordenações ambientais, previsto na Lei n.º 50/2006, de 29 de agosto, na sua redação atual (LQCOA), a prática dos seguintes atos:
 
-a) A produção e a utilização de ApR sem licença;
+a) A produção e a utilização de ApR sem licença ou sem a prestação de comunicação prévia com prazo, nos casos previstos no artigo 13.º-A.
 
 b) A não aplicação de barreiras ou medidas de prevenção nos termos previstos no artigo 8.º e de acordo com o especificado na licença;
 
-c) O incumprimento das condições estabelecidas na licença, no que respeita:
+c) O incumprimento das condições estabelecidas, no que respeita:
 
 i) À promoção da prática em local distinto do licenciado;
 
@@ -21,6 +21,8 @@ v) Aos métodos analíticos estabelecidos para caraterização das ApR e ou meio
 vi) Às disposições referentes à manutenção da integridade das barreiras;
 
 vii) Às disposições referentes à restrição excecional da prática.
+
+viii) Ao termo de responsabilidade ambiental e de risco contra terceiros, referido no n.º 3 do artigo 13.º-B;
 
 2 - Constitui contraordenação ambiental grave, punível nos termos da LQCOA, a prática dos seguintes atos:
 
@@ -51,3 +53,7 @@ b) Às disposições de reporte do programa de monitorização do meio recetor n
 5 - A condenação pela prática das infrações muito graves e graves previstas nos n.os 1 e 2 pode ser objeto de publicidade quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstratamente aplicável, nos termos do disposto na LQCOA.
 
 6 - O produto das coimas previstas no presente artigo é repartido de acordo com o disposto no artigo 73.º LQCOA.
+
+> Retificado pelo/a [Declaração de Retificação n.º 7-A/2023 - Diário da República n.º 42/2023, 2º Suplemento, Série I de 2023-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-a-2023-208013507), produz efeitos a partir de 2023-02-11
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-03-01

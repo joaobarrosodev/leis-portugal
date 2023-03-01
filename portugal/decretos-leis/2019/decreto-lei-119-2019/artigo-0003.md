@@ -22,48 +22,52 @@ e) «Barreira ou medida de prevenção», qualquer meio físico, químico ou bio
 
 f) «Barreira equivalente», medida de controlo que produz um resultado equivalente a uma determinada redução microbiológica correspondente à eliminação de perigo determinado ou redução do mesmo até um nível aceitável;
 
-g) «Contaminante», qualquer substância física, química ou biológica presente na água, independentemente de constituir ou não um perigo para a saúde ou ambiente;
+g) 'Comunicação prévia com prazo', comunicação efetuada pelo produtor ou utilizador de ApR para produção de ApR em sistemas descentralizados ou utilização de ApR em sistemas centralizados;
 
-h) «Desinfeção», processo de destruição, remoção ou inativação seletiva dos organismos passíveis de causarem doenças até ao nível previamente estabelecido como apropriado para o uso e definido na respetiva licença;
+h) «Contaminante», qualquer substância física, química ou biológica presente na água, independentemente de constituir ou não um perigo para a saúde ou ambiente;
 
-i) «Licença de produção de ApR», licença emitida ao abrigo do presente decreto-lei para produção de ApR para uso próprio ou, nos sistemas centralizados, para cedência a terceiros da ApR;
+i) 'Desinfeção', processo de destruição, remoção ou inativação seletiva dos organismos passíveis de causarem doenças até ao nível apropriado e definido na respetiva licença ou resposta a comunicação prévia quando esta tenha lugar;
 
-j) «Licença de utilização de ApR», licença emitida ao abrigo do presente decreto-lei para utilização de ApR produzida por terceiros;
+j) «Licença de produção de ApR», licença emitida ao abrigo do presente decreto-lei para produção de ApR para uso próprio ou, nos sistemas centralizados, para cedência a terceiros da ApR;
 
-k) «Perigo», contaminantes ou poluentes, bem como a respetiva origem, ou outra situação com potencial para provocar danos na saúde, a curto ou longo prazo, ou no ambiente, em particular nos recursos hídricos;
+k) «Licença de utilização de ApR», licença emitida ao abrigo do presente decreto-lei para utilização de ApR produzida por terceiros;
 
-l) «Poluente», qualquer substância física, química ou biológica presente na água que constitui um perigo para a saúde ou para o ambiente;
+l) «Perigo», contaminantes ou poluentes, bem como a respetiva origem, ou outra situação com potencial para provocar danos na saúde, a curto ou longo prazo, ou no ambiente, em particular nos recursos hídricos;
 
-m) «Ponto de aplicação», local onde a ApR é aplicada;
+m) «Poluente», qualquer substância física, química ou biológica presente na água que constitui um perigo para a saúde ou para o ambiente;
 
-n) «Ponto de entrega», local onde um sistema centralizado entrega ApR a um utilizador final;
+n) «Ponto de aplicação», local onde a ApR é aplicada;
 
-o) «Recetor», as pessoas, os animais ou as componentes ambientais naturais, designadamente os recursos hídricos, o solo, a vegetação, vulneráveis aos efeitos adversos de um dado perigo;
+o) «Ponto de entrega», local onde um sistema centralizado entrega ApR a um utilizador final;
 
-p) «Rega sem restrição de acesso», rega de áreas com ApR com a possibilidade de permanência de pessoas no local durante o período de rega;
+p) «Recetor», as pessoas, os animais ou as componentes ambientais naturais, designadamente os recursos hídricos, o solo, a vegetação, vulneráveis aos efeitos adversos de um dado perigo;
 
-q) «Rega com restrição de acesso», rega de áreas com ApR durante determinados períodos e sem permanência de pessoas no local durante esses mesmos períodos;
+q) «Rega sem restrição de acesso», rega de áreas com ApR com a possibilidade de permanência de pessoas no local durante o período de rega;
 
-r) «Reutilização de água», a utilização de águas residuais tratadas ou de águas de drenagem de sistemas de rega para benefício de interesses particulares ou da comunidade em geral;
+r) «Rega com restrição de acesso», rega de áreas com ApR durante determinados períodos e sem permanência de pessoas no local durante esses mesmos períodos;
 
-s) «Risco», possibilidade de ocorrência de danos decorrentes de um determinado perigo, num dado período temporal ou sob certas circunstâncias;
+s) «Reutilização de água», a utilização de águas residuais tratadas ou de águas de drenagem de sistemas de rega para benefício de interesses particulares ou da comunidade em geral;
 
-t) «Sistemas centralizados», sistemas de tratamento de águas residuais urbanas abrangidos pelo Decreto-Lei n.º 152/97, de 19 de junho, na sua redação atual, geridos por uma única entidade gestora, que podem produzir ApR para uso próprio, bem como para cedência a terceiros dessa ApR;
+t) «Risco», possibilidade de ocorrência de danos decorrentes de um determinado perigo, num dado período temporal ou sob certas circunstâncias;
 
-u) «Sistemas descentralizados», sistemas coletivos ou particulares, geridos por uma entidade coletiva ou particular, que apenas podem produzir ApR para uso próprio;
+u) «Sistemas centralizados», sistemas de tratamento de águas residuais urbanas abrangidos pelo Decreto-Lei n.º 152/97, de 19 de junho, na sua redação atual, geridos por uma única entidade gestora, que podem produzir ApR para uso próprio, bem como para cedência a terceiros dessa ApR;
 
-v) «Sistemas descentralizados em simbiose», sistemas de produção de ApR a partir de água remanescente;
+v) «Sistemas descentralizados», sistemas coletivos ou particulares, geridos por uma entidade coletiva ou particular, que apenas podem produzir ApR para uso próprio;
 
-w) «Sistema de distribuição», rede de recolha, drenagem, elevação ou armazenamento de ApR desde o ponto de entrega até ao ponto de aplicação;
+w) «Sistemas descentralizados em simbiose», sistemas de produção de ApR a partir de água remanescente;
 
-x) «Sistema de produção de ApR», sistema de tratamento de águas residuais apto a produzir água com qualidade compatível com o uso final pretendido, que inclui a infraestrutura de drenagem até ao ponto de aplicação, ou, tratando-se de um sistema centralizado, o sistema de tratamento incluindo a infraestrutura de drenagem até ao ponto de entrega, podendo a água ter uma qualidade inferior, desde que, após o ponto de entrega, exista um sistema de tratamento adicional que garanta a compatibilidade com o uso final pretendido;
+x) «Sistema de distribuição», rede de recolha, drenagem, elevação ou armazenamento de ApR desde o ponto de entrega até ao ponto de aplicação;
 
-y) «Usos industriais», utilização de ApR em atividades industriais ou serviços, incluindo os sistemas de arrefecimento e as lavagens de veículos em unidades industriais;
+y) «Sistema de produção de ApR», sistema de tratamento de águas residuais apto a produzir água com qualidade compatível com o uso final pretendido, que inclui a infraestrutura de drenagem até ao ponto de aplicação, ou, tratando-se de um sistema centralizado, o sistema de tratamento incluindo a infraestrutura de drenagem até ao ponto de entrega, podendo a água ter uma qualidade inferior, desde que, após o ponto de entrega, exista um sistema de tratamento adicional que garanta a compatibilidade com o uso final pretendido;
 
-z) «Usos paisagísticos», utilização de ApR para criação ou para a manutenção de planos de água de enquadramento paisagístico ou de suporte de vida aquática, fora do contexto urbano;
+z) «Usos industriais», utilização de ApR em atividades industriais ou serviços, incluindo os sistemas de arrefecimento e as lavagens de veículos em unidades industriais;
 
-aa) «Usos próprios», utilização de ApR em atividades afetas ao produtor de ApR;
+aa) «Usos paisagísticos», utilização de ApR para criação ou para a manutenção de planos de água de enquadramento paisagístico ou de suporte de vida aquática, fora do contexto urbano;
 
-bb) «Usos urbanos», utilização de ApR, produzidas em sistemas centralizados, em contexto urbano, designadamente para usos recreativos, para enquadramento paisagístico, designadamente fontes ou outros elementos de água, para lavagem de ruas, combate a incêndios, sistemas de arrefecimento, sistemas de enchimento de autoclismos e sistemas de lavagem de veículos;
+bb) «Usos próprios», utilização de ApR em atividades afetas ao produtor de ApR;
 
-cc) «Utilizações indiretas de ApR», a utilização de ApR que, de forma indireta, possa afetar os recursos hídricos, como os fenómenos de lixiviação, percolação, escorrência ou a condução através de sistemas de drenagem de águas pluviais, e que não implique o retorno direto ao sistema de tratamento de águas residuais ou ao sistema de produção de ApR.
+cc) «Usos urbanos», utilização de ApR, produzidas em sistemas centralizados, em contexto urbano, designadamente para usos recreativos, para enquadramento paisagístico, designadamente fontes ou outros elementos de água, para lavagem de ruas, combate a incêndios, sistemas de arrefecimento, sistemas de enchimento de autoclismos e sistemas de lavagem de veículos;
+
+dd) «Utilizações indiretas de ApR», a utilização de ApR que, de forma indireta, possa afetar os recursos hídricos, como os fenómenos de lixiviação, percolação, escorrência ou a condução através de sistemas de drenagem de águas pluviais, e que não implique o retorno direto ao sistema de tratamento de águas residuais ou ao sistema de produção de ApR.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-03-01

@@ -4,6 +4,22 @@
 
 2 - O presente decreto-lei aplica-se, ainda, à reutilização de água remanescente proveniente de certos tipos de cultura agrícola, nomeadamente as culturas fora do solo, que, sendo recolhida, seja passível de ser usada na rega de outro tipo de cultura.
 
-3 - Exclui-se do âmbito de aplicação do presente decreto-lei a reutilização de água para usos potáveis, os quais requerem uma qualidade compatível com o consumo humano, definida no Decreto-Lei n.º 306/2007, de 27 de agosto, na sua redação atual, bem como a recirculação ou a reciclagem de água, quando a mesma ocorra em circuito fechado dentro de um ou mais processos.
+3 - Exclui-se do âmbito de aplicação do presente decreto-lei:
 
-4 - Os riscos de contágio por legionella, decorrentes da utilização de ApR, são avaliados no âmbito da Lei n.º 52/2018, de 20 de agosto, que estabelece o regime de prevenção e controlo da doença dos legionários.
+a) A reutilização de água para usos potáveis, os quais requerem uma qualidade compatível com o consumo humano, definida no Decreto-Lei n.º 306/2007, de 27 de agosto, na sua redação atual;
+
+b) A recirculação ou a reciclagem de água, quando a mesma ocorra em circuito fechado dentro de um ou mais processos;
+
+c) A reutilização de água para suporte e manutenção de ecossistemas e de garantia de caudais mínimos na massa de água que viabilizem os usos da massa de água recetora;
+
+d) A reutilização de água em sistemas centralizados, desde que os recetores ambientais sejam os mesmos da descarga de água residual tratada que lhe dá origem;
+
+e) A reutilização para utilização pelo próprio, incluindo:
+
+i) Pela mesma pessoa singular ou coletiva;
+
+ii) Pelas entidades incluídas no mesmo grupo, quanto exista influência dominante ou quando uma terceira exerça influência dominante sobre ambas.
+
+4 - Os riscos de contágio por Legionella, decorrentes da utilização de ApR, são avaliados no âmbito da Lei n.º 52/2018, de 20 de agosto, na sua redação atual, que estabelece o regime de prevenção e controlo da doença dos legionários.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-03-01

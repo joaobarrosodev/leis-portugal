@@ -1,32 +1,26 @@
 ## Anexo VI — (a que se referem os artigos 8.º e 10.º)
 
-Elementos a constar nas licenças
-
 1 - A licença de produção de ApR é emitida com a seguinte informação:
 
 a) A identificação do titular;
 
-b) A localização exata do local de produção com identificação da licença de rejeição de águas residuais associada à origem de água para o sistema de produção;
+b) A localização do local de produção com identificação da licença de rejeição de águas residuais associada à origem de água para o sistema de produção;
 
-c) A identificação do(s) uso(s) potencial(ais)s e respetiva localização a que se destina a ApR produzida (em caso de cedência a terceiros) e identificação da(s) finalidade(s) e respetiva localização (em caso de uso próprio);
+c) A identificação e localização do(s) ponto(s) de entrega de ApR (em caso de cedência a terceiros);
 
-d) A identificação das barreiras ou medidas de prevenção a aplicar, em caso de uso próprio;
+d) A identificação das barreiras ou medidas de prevenção a aplicar;
 
-e) A identificação e localização do(s) ponto(s) de entrega de ApR (em caso de cedência a terceiros);
+e) Os procedimentos a adotar para a manutenção da qualidade da ApR produzida;
 
-f) Os procedimentos a adotar para a manutenção da qualidade da ApR produzida até ao(s) ponto(s) de entrega (em caso de cedência a terceiros) e a utilizar (em caso de uso próprio);
+f) O volume de ApR a produzir e a utilizar para uso próprio, previsto no horizonte de projeto (caudal máximo);
 
-g) O volume de ApR a produzir e a utilizar para uso próprio, previsto no horizonte de projeto (caudal máximo);
+g) As normas de qualidade a aplicar na produção e/ou utilização de ApR e os respetivos níveis de tratamento requeridos;
 
-h) A obrigatoriedade de instalação de instrumentos que assegurem a medição do volume de ApR produzido e, se aplicável, da água residual rececionada a partir de terceiros para produção de ApR em sistemas descentralizados com usos industriais ou em sistemas descentralizados em simbiose, incluindo uma unidade eletrónica com ecrã local, para leitura de caudal instantâneo e totalizador, para volumes superiores a 500 m3/dia, e, caso se revele necessário, dispositivos de registo e transmissão de dados que permitam comunicar à APA, I. P., os dados recolhidos em tempo real;
+h) A definição dos programas de monitorização a aplicar nas atividades de produção e/ou utilização de ApR, incluindo as medições de água residual rececionada a partir de terceiros para produção de ApR em sistemas descentralizados com usos industriais ou em sistemas descentralizados em simbiose, as medições do volume de ApR produzido, utilizado internamente e cedido a terceiros, bem como, e sempre que se justifique, dos recetores afetados;
 
-i) As normas de qualidade a aplicar na produção e/ou utilização de ApR e os respetivos níveis de tratamento requeridos;
+i) A periodicidade e formato de envio à APA, I. P., dos dados resultantes do programa de monitorização previsto na alínea seguinte;
 
-j) A definição dos programas de monitorização a aplicar nas atividades de produção e/ou utilização de ApR, incluindo as medições de água residual rececionada a partir de terceiros para produção de ApR em sistemas descentralizados com usos industriais ou em sistemas descentralizados em simbiose, as medições do volume de ApR produzido, utilizado internamente e cedido a terceiros, bem como, e sempre que se justifique, dos recetores afetados;
-
-k) A periodicidade e formato de envio à APA, I. P., dos dados resultantes do programa de monitorização previsto na alínea j);
-
-l) Quaisquer outras condições impostas no procedimento de emissão da licença.
+j) Quaisquer outras condições impostas no procedimento de emissão da licença.
 
 2 - A licença de utilização de ApR é emitida com a seguinte informação:
 
@@ -40,18 +34,14 @@ d) O volume de ApR a utilizar e o previsto no horizonte de projeto (caudal máxi
 
 e) A identificação das barreiras ou medidas de prevenção a aplicar;
 
-f) A obrigatoriedade de instalação de instrumentos que assegurem a medição do volume de ApR utilizado, incluindo uma unidade eletrónica com ecrã local, para leitura de caudal instantâneo e totalizador, para volumes superiores a 500 m3/dia, e, caso se revele necessário, dispositivos de registo e transmissão de dados que permitam comunicar à APA, I. P., os dados recolhidos em tempo real;
+f) As normas de qualidade a aplicar a cada aplicação de ApR;
 
-g) As normas de qualidade a aplicar a cada aplicação de ApR;
+g) As medidas a adotar para a manutenção da qualidade da ApR que evitem a sua degradação;
 
-h) As medidas a adotar para a manutenção da qualidade da ApR que evitem a sua degradação após o ponto de entrega;
+h) A definição do programa de monitorização da ApR a utilizar, incluindo as medições do volume utilizado, bem como, e sempre que se justifique, dos recetores afetados;
 
-i) Os procedimentos de afinação da ApR de acordo com a(s) finalidade(s) pretendida(s) que assegurem a qualidade necessária para o(s) fim/fins a que se destina(m);
+i) A periodicidade e formato de envio à APA, I. P., dos dados resultantes do programa de monitorização previsto na alínea j);
 
-j) A definição do programa de monitorização da ApR a utilizar, incluindo as medições do volume utilizado bem como, e sempre que se justifique, dos recetores afetados;
+j) Quaisquer outras condições impostas no procedimento de emissão da licença de produção de ApR associada.
 
-k) A periodicidade e formato de envio à APA, I. P., dos dados resultantes do programa de monitorização previsto na alínea j);
-
-l) A indicação do valor da caução para recuperação ambiental a prestar nos termos previstos no artigo 17.º do presente decreto-lei;
-
-m) Quaisquer outras condições impostas no procedimento de emissão da licença de produção de ApR associada.
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-03-01
