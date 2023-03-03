@@ -6,7 +6,11 @@
 
 [Artigo 2.º — Destinatários](artigo-0002.md)
 
-[Artigo 3.º — Requisitos de concessão dos apoios](artigo-0003.md)
+[Artigo 3.º — Requisitos de concessão dos apoios no âmbito de nova atividade](artigo-0003.md)
+
+[Artigo 3.º-A — Requisitos de concessão dos apoios no âmbito de atividade existente](artigo-0003-a.md)
+
+[Artigo 3.º-B — Requisitos de concessão dos apoios para exercício de atividade profissional prestada de forma remota para fora do território nacional](artigo-0003-b.md)
 
 [Artigo 4.º — Apoio financeiro](artigo-0004.md)
 
