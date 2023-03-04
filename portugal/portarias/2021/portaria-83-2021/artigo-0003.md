@@ -40,7 +40,7 @@ a) Os produtores individualmente devem remeter à Direção-Geral de Alimentaç�
 
 b) A notificação referida na alínea anterior deve ser acompanhada do documento de Caracterização da Exploração Agrícola de um beneficiário (iE) e do documento que contém informação gráfica dos limites das parcelas do beneficiário, com fundo fotográfico (P3), conforme registo no Sistema de Identificação Parcelar (iSIP), referente ao local onde será exercida a atividade de cultivo;
 
-c) Apenas podem ser cultivadas variedades inscritas no Catálogo Comum de Variedades de Espécies Agrícolas e que contenham um teor de tetrahidrocanabinol (THC) inferior a 0,2 %;
+c) Apenas podem ser cultivadas variedades inscritas no Catálogo Comum de Variedades de Espécies Agrícolas e que contenham um teor de tetrahidrocanabinol (THC) não superior a 0,3 %;
 
 d) O produtor deve anexar à respetiva notificação, declaração oficial do país de registo da variedade, ou do país de produção da semente certificada, atestando o teor de THC de cada variedade que pretende cultivar;
 
@@ -49,6 +49,8 @@ e) As sementes a serem utilizadas anualmente nas sementeiras, das variedades men
 f) Os produtores devem guardar as faturas de compra das sementes e as etiquetas oficiais das embalagens usadas na sementeira durante pelo menos 1 ano.
 
 g) Indicar os destinatários da produção e que produtos serão produzidos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 64/2023 - Diário da República n.º 45/2023, Série I de 2023-03-03](https://diariodarepublica.pt/dr/detalhe/portaria/64-2023-208124554), em vigor a partir de 2023-03-04
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 14/2022 - Diário da República n.º 3/2022, Série I de 2022-01-05](https://diariodarepublica.pt/dr/detalhe/portaria/14-2022-177160275), em vigor a partir de 2022-01-06
 
