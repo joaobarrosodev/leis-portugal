@@ -13,3 +13,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-10-30 | leis-portugal (ato por identificar) |
 | 2009-12-03 | DECISÃO DA COMISSÃO de 30 de Novembro de 2009 |
+| 2023-03-06 | DECISÃO DE EXECUÇÃO (UE) 2023/468 |
