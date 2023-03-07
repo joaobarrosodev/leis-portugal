@@ -32,7 +32,9 @@
 
 [Certificação de aeronaves e respetivos produtos, peças e equipamentos, e certificação de entidades de projeto e de produção](anexo-i/certificacao-de-aeronaves-e-respetivos-produtos-pecas-e-equi.md)
 
-[21.1 Generalidades](anexo-i/21-1-generalidades.md)
+[21.1. Autoridade competente](anexo-i/21-1-autoridade-competente.md)
+
+[21.2. Âmbito de aplicação](anexo-i/21-2-ambito-de-aplicacao.md)
 
 #### SECÇÃO A
 
@@ -74,7 +76,7 @@
 
 ## Apêndice VIII
 
-### Declaração de Conformidade da Aeronave — Formulário 52 da AESA
+[Declaração de Conformidade da Aeronave — Formulário 52 da AESA](anexo-i/declaracao-de-conformidade-da-aeronave.md)
 
 ### Instruções de utilização do formulário 52 da AESA — Declaração de Conformidade da Aeronave
 
@@ -92,11 +94,11 @@
 
 ## Apêndice X
 
-### Certificados de Aprovação como Entidade de Produção referidos na subparte G do anexo I (parte 21) — Formulário 55 da AESA
+[Certificado de aprovação como entidade de produção — Formulário 55 da AESA](anexo-i/certificado-de-aprovacao-como-entidade-de-producao.md)
 
 ## Apêndice XI
 
-### Carta de Acordo — Formulário 65 da AESA referido na subparte F do anexo I (parte 21)
+[Carta de acordo para produção sem aprovação como entidade de produção — Formulário AESA 65](anexo-i/carta-de-acordo-para-producao-sem-aprovacao-como-entidade-de.md)
 
 ## Apêndice XII
 
@@ -122,12 +124,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/035b1339-fc7b-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) 2015/640 da Comissão, de 23 de abril de 2015, relativo a especificações de aeronavegabilidade adicionais para um determinado tipo de operações e que altera o Regulamento (UE) n.º 965/2012 (JO L 106 de 24.4.2015, p. 18).
+> ([^1^](http://publications.europa.eu/resource/cellar/2ff97a76-de1d-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento Delegado (UE) 2022/201 da Comissão, de 10 de dezembro de 2021, que altera o Regulamento (UE) n.º 748/2012 no que respeita aos sistemas de gestão e aos sistemas de comunicação de ocorrências a estabelecer pelas entidades de projeto e produção, bem como aos procedimentos aplicados pela Agência, e retifica esse regulamento (ver página JO L 33 de …, p. 7 do presente Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/035b1339-fc7b-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) n.º 1321/2014 da Comissão, de 26 de novembro de 2014, relativo à aeronavegabilidade permanente das aeronaves e dos produtos, peças e equipamentos aeronáuticos, bem como à certificação das entidades e do pessoal envolvidos nestas tarefas (JO L 362 de 17.12.2014, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/2ff97a76-de1d-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento Delegado (UE) 2022/201 da Comissão, de 10 de dezembro de 2021, que altera o Regulamento (UE) n.º 748/2012 no que respeita aos sistemas de gestão e aos sistemas de comunicação de ocorrências a estabelecer pelas entidades de projeto e produção, bem como aos procedimentos aplicados pela Agência, e retifica esse regulamento (JO L 33 de 15.2.2022, p. 7).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/035b1339-fc7b-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) n.º 1321/2014 da Comissão, de 26 de novembro de 2014, relativo à aeronavegabilidade permanente das aeronaves e dos produtos, peças e equipamentos aeronáuticos, bem como à certificação das entidades e do pessoal envolvidos nestas tarefas (JO L 362 de 17.12.2014, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/2ff97a76-de1d-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho, de 3 de abril de 2014, relativo à comunicação, à análise e ao seguimento de ocorrências na aviação civil, que altera o Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho e revoga a Diretiva 2003/42/CE do Parlamento Europeu e do Conselho, e os Regulamentos (CE) n.º 1321/2007 e (CE) n.º 1330/2007 da Comissão (JO L 122 de 24.4.2014, p. 18).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/035b1339-fc7b-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento (UE) n.o 379/2014 da Comissão, de 7 de abril de 2014, que altera o Regulamento (UE) n.o 965/2012 da Comissão, que estabelece os requisitos técnicos e os procedimentos administrativos para as operações aéreas, em conformidade com o Regulamento (CE) n.o 216/2008 do Parlamento Europeu e do Conselho (JO L 123 de 24.4.2014, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/2ff97a76-de1d-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento (UE) 2015/640 da Comissão, de 23 de abril de 2015, relativo a especificações de aeronavegabilidade adicionais para um determinado tipo de operações e que altera o Regulamento (UE) n.º 965/2012 (JO L 106 de 24.4.2015, p. 18).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/035b1339-fc7b-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (UE) n.º 1178/2011 da Comissão, de 3 de novembro de 2011, que estabelece os requisitos técnicos e os procedimentos administrativos para as tripulações da aviação civil, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 311 de 25.11.2011, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/2ff97a76-de1d-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (UE) n.º 1321/2014 da Comissão, de 26 de novembro de 2014, relativo à aeronavegabilidade permanente das aeronaves e dos produtos, peças e equipamentos aeronáuticos, bem como à certificação das entidades e do pessoal envolvidos nestas tarefas (JO L 362 de 17.12.2014, p. 1).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/2ff97a76-de1d-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (UE) n.º 1321/2014 da Comissão, de 26 de novembro de 2014, relativo à aeronavegabilidade permanente das aeronaves e dos produtos, peças e equipamentos aeronáuticos, bem como à certificação das entidades e do pessoal envolvidos nestas tarefas (JO L 362 de 17.12.2014, p. 1).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/2ff97a76-de1d-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento (UE) n.o 379/2014 da Comissão, de 7 de abril de 2014, que altera o Regulamento (UE) n.o 965/2012 da Comissão, que estabelece os requisitos técnicos e os procedimentos administrativos para as operações aéreas, em conformidade com o Regulamento (CE) n.o 216/2008 do Parlamento Europeu e do Conselho (JO L 123 de 24.4.2014, p. 1).
+
+> ([^8^](http://publications.europa.eu/resource/cellar/2ff97a76-de1d-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Regulamento (UE) n.º 1178/2011 da Comissão, de 3 de novembro de 2011, que estabelece os requisitos técnicos e os procedimentos administrativos para as tripulações da aviação civil, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 311 de 25.11.2011, p. 1).

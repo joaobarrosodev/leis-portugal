@@ -1,22 +1,38 @@
 #### REQUISITOS TÉCNICOS
 
-A presente secção estabelece as disposições gerais que regem os direitos e obrigações dos requerentes e do titular de qualquer certificado emitido, ou a emitir, em conformidade com a presente secção.
+A presente subparte estabelece os direitos e as obrigações gerais dos requerentes e do titular de qualquer certificado emitido, ou a emitir, em conformidade com o presente anexo.
 
 As ações a realizar e as obrigações a assumir pelo titular ou requerente de um certificado para um produto, peça ou equipamento, ao abrigo da presente secção, podem ser realizadas ou assumidas, em seu nome, por toda e qualquer outra pessoa singular ou coletiva, desde que o titular ou requerente do referido certificado possa demonstrar que celebrou um acordo com outra pessoa, com vista a assegurar o cumprimento adequado das obrigações do titular.
 
-a) Sistema de recolha, investigação e análise de dados
+a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/2ff97a76-de1d-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0004)) e nos seus atos delegados e de execução, todas as pessoas singulares ou coletivas que tenham solicitado ou sido titulares de um certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, autorização ETSO, aprovação de projeto de grande reparação ou qualquer outra aprovação pertinente considerada como tendo sido emitida nos termos do presente regulamento devem:
 
-b) Comunicação à Agência
+1. estabelecer e manter um sistema de recolha, investigação e análise dos relatórios de ocorrências, a fim de identificar tendências adversas ou corrigir deficiências e de extrair as ocorrências cuja comunicação é obrigatória em conformidade com o ponto 3 e as que são comunicadas voluntariamente. Para as entidades que tenham o seu estabelecimento principal num Estado-Membro, pode ser estabelecido um sistema único para cumprir os requisitos do Regulamento (UE) n.º 376/2014 e dos seus atos de execução, bem como do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução. O sistema de comunicação deve incluir:
 
-1. O titular de um certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, autorização ETSO, aprovação de projeto de grandes reparações, ou qualquer outra aprovação relevante considerada como tendo sido emitida em conformidade com o presente regulamento, deve comunicar à Agência a deteção de qualquer falha, avaria, defeito ou outro tipo de ocorrência que saiba estar associada a um produto, peça ou equipamento contemplado pelo certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, autorização ETSO, aprovação de projeto de grandes reparações, ou qualquer outra aprovação relevante considerada como tendo sido emitida em conformidade com o presente regulamento, e que constitua, ou seja suscetível de constituir, risco para a segurança.
+i) relatórios e informações relativas a falhas, avarias, defeitos ou outras ocorrências que causem ou possam ter efeitos adversos na aeronavegabilidade permanente do produto, peça ou equipamento abrangido pelo certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, autorização ETSO, aprovação de projeto de grande reparação ou qualquer outra aprovação relevante considerada como tendo sido emitida nos termos do presente regulamento;
 
-2. As referidas comunicações devem ser efetuadas nos moldes estabelecidos pela Agência, logo que exequível, e enviadas sempre no prazo máximo de 72 horas após a identificação da eventual condição de insegurança, salvo se tal for impedido por circunstâncias excecionais.
+ii) erros, falhas evitadas e perigos não abrangidos pela subalínea i);
 
-c) Investigação de ocorrências comunicadas
+2. disponibilizar aos operadores conhecidos do produto, peça ou equipamento e, a pedido, a qualquer pessoa autorizada ao abrigo de outros atos de execução ou delegados, as informações sobre o sistema estabelecido em conformidade com o ponto 1, bem como sobre a forma de apresentar relatórios e informações relacionadas com falhas, avarias, defeitos ou outras ocorrências referidas no ponto 1, alínea i);
 
-1. Sempre que uma ocorrência comunicada nos termos da alínea b), ou nos termos do disposto nos pontos 21.A.129, alínea f), subalínea 2), ou 21.A.165, alínea f), subalínea 2), resultar de um defeito a nível de projeto ou a nível de produção, o titular do certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, aprovação de projeto de grandes reparações, autorização ETSO, ou qualquer outra aprovação relevante considerada como tendo sido emitida em conformidade com o presente regulamento, ou o fabricante, conforme o caso, deve investigar a razão desse defeito e comunicar à Agência os resultados da investigação realizada e das medidas implementadas, ou que se propõe implementar, para corrigir o defeito em questão.
+3. comunicar à Agência a deteção de quaisquer falhas, avarias, defeitos ou outras ocorrências relacionadas com um produto, peça ou equipamento abrangido pelo certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, autorização ETSO, aprovação de projeto de grande reparação ou qualquer outra aprovação relevante considerada como tendo sido emitida nos termos do presente regulamento, e que constitua, ou seja suscetível de constituir, risco para a segurança.
 
-2. Caso a Agência considere a necessidade de se aplicarem medidas para corrigir o defeito em questão, o titular do certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, aprovação de projeto de grandes reparações, autorização ETSO, ou qualquer outra aprovação relevante considerada como tendo sido emitida em conformidade com o presente regulamento, ou o fabricante, conforme o caso, deve apresentar os dados pertinentes à Agência.
+b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho e nos seus atos delegados e de execução, qualquer pessoa singular ou coletiva que possua ou tenha pedido um certificado de aprovação como entidade de produção ao abrigo da subparte G da presente secção, ou que produza um produto, peça ou equipamento ao abrigo da subparte F da presente secção, deve:
+
+1. estabelecer e manter um sistema de recolha e análise dos relatórios de ocorrências, incluindo relatórios sobre erros, falhas evitadas e perigos, a fim de identificar tendências adversas ou corrigir deficiências e de extrair as ocorrências cuja comunicação é obrigatória em conformidade com os pontos 2 e 3 e as que são comunicadas voluntariamente. Para as entidades que tenham o seu estabelecimento principal num Estado-Membro, pode ser estabelecido um sistema único para cumprir os requisitos do Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho e dos seus atos de execução, bem como do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução;
+
+2. comunicar ao titular da aprovação de projeto responsável todos os casos em que os produtos, peças ou equipamentos foram certificados pela entidade de produção e os eventuais desvios em relação aos dados de projeto aplicáveis foram posteriormente identificados, e investigar com o titular da aprovação de projeto para identificar os desvios suscetíveis de constituir risco para a segurança;
+
+3. comunicar à autoridade competente do Estado-Membro responsável, em conformidade com o ponto 21.1, e à Agência, os desvios que tenham sido identificados em conformidade com o ponto 21.A.3A, alínea b) 2, e suscetíveis de constituir risco para a segurança;
+
+4. no caso de a entidade de produção ser fornecedora de uma outra entidade de produção, comunicar igualmente a essa entidade todos os casos em que possua produtos, peças ou equipamentos «aptos para serviço» destinados à mesma e posteriormente identificados como apresentando eventuais desvios aos dados do projeto aplicáveis.
+
+c) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho e nos seus atos delegados e de execução, qualquer pessoa singular ou coletiva, ao comunicar informações em conformidade com as alíneas a), subalínea 3), b) subalínea 2), b) subalínea 3) e b) subalínea 4), protege adequadamente a confidencialidade da pessoa que apresenta o relatório e da(s) pessoa(s) mencionada(s) no mesmo.
+
+d) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho e nos seus atos delegados e de execução, qualquer pessoa singular ou coletiva deve efetuar os relatórios referidos nas alíneas a) subalínea 3) e b) subalínea 3) da forma estabelecida pela Agência ou pela autoridade competente, respetivamente, e enviá-los o mais rapidamente possível e, em qualquer caso, o mais tardar 72 horas após a pessoa singular ou coletiva ter identificado que a ocorrência pode ser suscetível de constituir risco para a segurança, a menos que circunstâncias excecionais o impeçam.
+
+e) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho e nos seus atos delegados e de execução, se uma ocorrência comunicada nos termos da alínea a) subalínea 3) ou da alínea b) subalínea 3) resultar de uma deficiência no projeto ou numa deficiência de produção, o titular do certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, aprovação de projeto de grande reparação, autorização ETSO ou qualquer outra certificação relevante considerada como tendo sido emitida ao abrigo do presente regulamento, ou a entidade de produção, consoante o caso, deve investigar o motivo da deficiência e comunicar à autoridade competente, em conformidade com o ponto 21.1, e à Agência os resultados da sua investigação e quaisquer medidas que pretenda tomar ou proponha tomar para corrigir essa deficiência.
+
+f) Caso a autoridade competente considere ser necessário aplicar medidas para corrigir a deficiência, o titular do certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, aprovação de projeto de grandes reparações, autorização ETSO, ou qualquer outra aprovação relevante considerada como tendo sido emitida em conformidade com o presente regulamento, ou a entidade de produção, conforme o caso, deve apresentar os dados pertinentes à autoridade competente, a pedido desta.
 
 a) Entende-se por «diretiva de aeronavegabilidade» um documento emitido ou adotado pela Agência que obriga à intervenção técnica numa aeronave com vista a repor um nível de segurança aceitável, nos casos em que a segurança da aeronave seja suscetível de ficar comprometida.
 
@@ -50,7 +66,33 @@ a) a coordenação satisfatória entre o projeto e a produção, nos termos do d
 
 b) o apoio adequado à aeronavegabilidade permanente do produto, peça ou equipamento.
 
-O titular do certificado-tipo, do certificado-tipo restrito, do certificado-tipo suplementar, da alteração de projeto, da aprovação de projeto de reparação ou de uma autorização ETSO deve guardar em arquivo, e facultar à Agência, todas as informações de projeto, desenhos e relatórios de ensaio relevantes, incluindo registos da inspeção do produto ou artigo ensaiado para efeitos de certificação, de modo a fornecer as informações necessárias para garantir a aeronavegabilidade permanente, a continuidade da validade dos dados de adequação operacional e a conformidade com os requisitos de proteção ambiental aplicáveis do produto ou do artigo.
+Todas as pessoas singulares ou coletivas que sejam ou tenham requerido um certificado-tipo, um certificado-tipo restrito, um certificado-tipo suplementar, uma autorização ETSO, uma aprovação de projeto ou de reparação, uma licença de voo, um certificado de aprovação como entidade de produção ou uma carta de acordo nos termos do presente regulamento devem:
+
+a) quando projetarem um produto, peça ou equipamento, ou alterações ou reparações aos mesmos, estabelecer um sistema de arquivamento de registos e conservar as informações/dados de projeto pertinentes; essas informações/dados devem ser disponibilizados à Agência a fim de fornecer as informações/dados necessários para garantir a aeronavegabilidade permanente do produto, peça ou equipamento, a validade contínua dos dados de adequação operacional e a conformidade com os requisitos de proteção ambiental aplicáveis;
+
+b) quando produzem um produto, peça ou equipamento, registam os pormenores do processo de produção relevantes para a conformidade do produto, peça ou equipamento com os dados de projeto aplicáveis, bem como os requisitos impostos aos seus parceiros e fornecedores, e disponibilizam esses dados à autoridade competente, a fim de fornecer as informações necessárias para garantir a aeronavegabilidade permanente do produto, peça ou equipamento;
+
+c) no que respeita às licenças de voo:
+
+1. manter os documentos apresentados para estabelecer e justificar as condições de voo e disponibilizá-los à Agência e à respetiva autoridade competente do Estado-Membro, a fim de fornecer as informações necessárias para assegurar a aeronavegabilidade permanente da aeronave;
+
+2. sempre que emitam uma licença de voo sob o privilégio das entidades certificadas, mantenham os documentos a ela associados, incluindo registos e documentos de inspeção que fundamentem a aprovação das condições de voo e a emissão da licença de voo, e os coloquem à disposição da Agência e da respetiva autoridade competente do Estado-Membro responsável pela supervisão da entidade, a fim de fornecer as informações necessárias para assegurar a aeronavegabilidade permanente da aeronave;
+
+d) conservar registos das competências e qualificações referidas nos pontos 21.A.139 alínea c), 21.A.145 alínea b), 21.A.145 alínea c), 21.A.239 alínea c), 21.A.245 alínea a) ou 21.A.245 alínea e) subalínea 1) do pessoal envolvido nas seguintes funções:
+
+1. projeto ou produção;
+
+2. monitorização independente da conformidade da entidade com os requisitos pertinentes;
+
+3. gestão da segurança;
+
+e) conservação de registos da autorização do pessoal, sempre que empregue pessoal que:
+
+1. exercer as prerrogativas da entidade certificada nos termos dos pontos 21.A.163 e/ou 21.A.263, consoante o caso;
+
+2. desempenhar a função independente de monitorizar a conformidade da entidade com os requisitos aplicáveis nos termos do ponto 21.A.139, alínea e), e/ou do ponto 21.A.239, alínea e), consoante o caso;
+
+3. desempenhar a função de verificação independente da demonstração da conformidade nos termos do ponto 21.A.239 alínea d) subalínea 2).
 
 O titular de um certificado-tipo, de um certificado-tipo restrito ou de um certificado-tipo suplementar deve elaborar, conservar e atualizar os originais de todos os manuais ou das variantes incluídas nos manuais exigidos pela fundamentação da certificação de tipo, pela fundamentação da certificação dos dados de adequação operacional e pelos requisitos de proteção ambiental aplicáveis referentes ao produto ou artigo, bem como facultar cópias à Agência, sempre que esta o solicite.
 
@@ -67,6 +109,12 @@ b) Pelo menos um conjunto de instruções completas de aeronavegabilidade perman
 c) Em derrogação do disposto na alínea b), o titular do certificado-tipo ou do certificado-tipo restrito pode prorrogar disponibilidade de uma parte das instruções relativas à aeronavegabilidade permanente, de acordo com instruções de execução minuciosas de natureza programada, até depois da entrada em serviço do produto ou do produto modificado, devendo, porém, disponibilizar essas instruções antes de a utilização desses dados ser necessária para o produto ou produto modificado.
 
 d) O titular da certificação de projeto, vinculado à prestação de instruções para a aeronavegabilidade permanente em conformidade com a alínea b), deve também introduzir alterações nessas instruções a todos os operadores conhecidos do produto afetado pela alteração e, a pedido, a qualquer outra pessoa responsável pelo cumprimento dessas alterações. O titular da certificação de projeto deve demonstrar à Agência, a pedido, a adequação do processo de alteração das instruções de aeronavegabilidade permanente, disponível em conformidade com o presente ponto.
+
+Todas as pessoas singulares ou coletivas que sejam ou tenham requerido um certificado-tipo, um certificado-tipo restrito, um certificado-tipo suplementar, uma autorização ETSO, uma aprovação de alteração de projeto ou de reparação, um certificado de aeronavegabilidade, um certificado de ruído, uma licença de voo, um certificado de aprovação como entidade de projeto, um certificado de aprovação como entidade de produção ou uma carta de acordo nos termos do presente regulamento devem:
+
+a) Conceder à autoridade competente o acesso a qualquer instalação, produto, peça ou equipamento, documento, registo, dados, processo, procedimento ou qualquer outro material, a fim de analisar qualquer relatório, efetuar qualquer inspeção ou realizar ou testemunhar quaisquer voos e ensaios em terra, conforme necessário, a fim de verificar a conformidade inicial e contínua da organização com os requisitos aplicáveis do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução;
+
+b) Tomar medidas para assegurar que a autoridade competente tem acesso, tal como previsto na alínea a), também aos parceiros, fornecedores e subcontratantes da pessoa singular ou coletiva.
 
 A presente subparte estabelece os procedimentos para a emissão de certificados-tipo para produtos e certificados-tipo restritos para aeronaves, e define os direitos e obrigações dos requerentes e titulares desses certificados.
 
@@ -220,13 +268,13 @@ O certificado-tipo e o certificado-tipo restrito incluem o projeto de tipo, as l
 
 Todo e qualquer titular de um certificado-tipo ou certificado-tipo restrito deve:
 
-a) cumprir as obrigações especificadas nos pontos 21.A.3A, 21.A.3B, 21.A.4, 21.A.55, 21.A.57, 21.A.61, 21.A.62 e 21.A.65; e, para esse efeito, continuar a satisfazer os requisitos de qualificação para elegibilidade referidos no ponto 21.A.14; e
+a) cumprir as obrigações especificadas nos pontos 21.A.3A, 21.A.3B, 21.A.4, 21.A.5, 21.A.6, 21.A.7, 21.A.9, 21.A.62 e 21.A.65; e, para esse efeito, continuar a satisfazer os requisitos de qualificação para elegibilidade referidos no ponto 21.A.13;
 
 b) especificar as marcas apostas, em conformidade com a subparte Q.
 
 A partir de 18 de maio de 2022, a obrigação de cumprir as obrigações previstas na alínea a) deve ser entendida como referência aos pontos 21.A.3A, 21.A.3B, 21.A.4, 21.A.5, 21.A.6, 21.A.7, 21.A.62 e 21.A.65; e, para esse efeito, cada titular de um certificado-tipo ou certificado-tipo restrito deverá continuar a satisfazer os requisitos de habilitação para elegibilidade referidos no ponto 21.A.14.
 
-Um certificado-tipo ou um certificado-tipo restrito só pode ser transferido para uma pessoa singular ou coletiva habilitada a assumir as obrigações previstas no ponto 21.A.44 e que, para esse efeito, tenha demonstrado que satisfaz os critérios enunciados no ponto 21.A.14.
+A transferência de um certificado-tipo, de um certificado-tipo restrito ou de uma autorização ETSO para uma unidade de potência auxiliar só pode ser efetuada a uma pessoa singular ou coletiva que esteja apta a cumprir as obrigações estabelecidas no ponto 21.A.44 e, para esse efeito, tenha demonstrado a sua capacidade em conformidade com o ponto 21.A.14.
 
 a) O certificado-tipo e o certificado-tipo restrito emitidos têm um prazo de validade ilimitado. Permanecem válidos desde que:
 
@@ -392,7 +440,7 @@ f) Se o requerente optar por cumprir uma especificação de certificação defin
 
 g) Quando o requerimento de alteração de um certificado-tipo para uma aeronave incluir alterações dos dados de adequação operacional, ou for completado após o requerimento inicial de modo a incluí-las, a fundamentação da certificação dos dados de adequação operacional deve ser estabelecida em conformidade com as alíneas a) a f).
 
-h) No caso dos aviões de grande porte abrangidos pelo ponto 26.300 do anexo I do Regulamento (UE) 2015/640 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/035b1339-fc7b-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#E0002)), o requerente deve cumprir especificações de certificação que forneçam um nível de segurança equivalente ao dos pontos 26.300 e 26.330 do anexo I do Regulamento (UE) 2015/640, exceto para os requerentes de certificados de tipo suplementares que não são obrigados a ter em conta o ponto 26.303.
+h) No caso dos aviões de grande porte abrangidos pelo ponto 26.300 do anexo I do Regulamento (UE) 2015/640 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/2ff97a76-de1d-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0005)), o requerente deve cumprir especificações de certificação que forneçam um nível de segurança equivalente ao dos pontos 26.300 e 26.330 do anexo I do Regulamento (UE) 2015/640, exceto para os requerentes de certificados de tipo suplementares que não são obrigados a ter em conta o ponto 26.303.
 
 Em caso de alteração que afete os dados de adequação operacional, o titular da aprovação da pequena alteração deve disponibilizar:
 
@@ -408,7 +456,7 @@ c) a pedido, as partes pertinentes das alterações referidas nas alíneas a) e 
 
 O titular da aprovação de uma pequena alteração de um certificado-tipo deve:
 
-a) cumprir as obrigações especificadas nos pontos 21.A.4, 21.A.5, 21.A.7 e 21.A.108; e
+a) cumprir as obrigações especificadas nos pontos 21.A.4, 21.A.5, 21.A.6, 21.A.7, 21.A.9 e 21.A.108;
 
 b) especificar as marcas apostas, incluindo os carateres EPA (Aprovação Europeia de Componentes), em conformidade com o ponto 21.A.804, alínea a).
 
@@ -470,7 +518,7 @@ Todo e qualquer titular de um certificado-tipo suplementar deve:
 
 a) cumprir as obrigações:
 
-1. especificadas nos pontos 21.A.3A, 21.A.3B, 21.A.4, 21.A.5, 21.A.6, 21.A.7 e 21.A.120B;
+1. especificadas nos pontos 21.A.3A, 21.A.3B, 21.A.4, 21.A.5, 21.A.6, 21.A.7, 21.A.9 e 21.A.120B;
 
 2. implícitas na colaboração com o titular do certificado-tipo, de acordo com o ponto 21.A.115, alínea d), subalínea 2);
 
@@ -518,6 +566,10 @@ ii) a certificação ou aprovação de um produto, peça ou equipamento, nos ter
 
 2. uma resenha das informações exigidas pelo ponto 21.A.125A, alínea b).
 
+a) Uma entidade pode utilizar quaisquer meios alternativos de conformidade para estabelecer a conformidade com o presente regulamento.
+
+b) Se pretender utilizar um meio de conformidade alternativo, a entidade deve, antes de o fazer, fornecer à autoridade competente uma descrição completa. Essa descrição deve incluir eventuais revisões de manuais ou procedimentos que possam ser relevantes, bem como uma explicação que indique como é alcançada a conformidade com o presente regulamento.
+
 O requerente só pode ser titular de uma carta de acordo emitida pela autoridade competente que avaliza a demonstração da conformidade de produtos, peças e equipamentos, nos termos da presente subparte, após:
 
 a) ter estabelecido um sistema de inspeção da produção para garantir que os produtos, peças ou equipamentos estão em conformidade com os dados de projeto aplicáveis e se apresentam em condições para funcionar em segurança;
@@ -532,33 +584,27 @@ b) ter facultado um manual que contenha:
 
 c) ter demonstrado a sua capacidade para prestar assistência, em conformidade com os pontos 21.A.3A e 21.A.129, alínea d).
 
-a) Sempre que for feita uma constatação objetiva de não conformidade, revelando que o titular de uma carta de acordo não cumpre os requisitos aplicáveis do presente anexo, a constatação em questão deve ser classificada da forma a seguir especificada:
+a) Após receção da notificação de constatações em conformidade com o ponto 21.B.125, o titular de uma carta de acordo deve:
 
-1. uma constatação de nível 1 é uma não conformidade com os requisitos do presente anexo suscetível de ocasionar a não conformidade com os dados do projeto aplicáveis e que pode afetar a segurança da aeronave;
+1. Identificar a causa principal ou as causas e os fatores que contribuem para a não conformidade;
 
-2. uma constatação de nível 2 é uma não conformidade com os requisitos do presente anexo não classificada como constatação de nível 1.
+2. Definir um plano de medidas corretivas;
 
-b) Uma constatação de nível 3 é o caso de um elemento relativamente ao qual tenham sido detetados, através de constatação objetiva, potenciais problemas suscetíveis de constituir uma não conformidade nos termos da alínea a).
+3. Demonstrar a aplicação de medidas corretivas a contento da autoridade competente.
 
-c) Após receção da notificação das constatações de acordo com o ponto 21.B.125:
+b) As ações referidas na alínea a), devem ser executadas no prazo acordado com a autoridade competente como definido no ponto 21.B.125.
 
-1. no caso de uma constatação de nível 1, o titular da carta de acordo deve comprovar a tomada de medidas corretivas perante a autoridade competente num prazo máximo de 21 dias úteis, após confirmação por escrito da constatação;
+c) As observações recebidas em conformidade com o ponto 21.B.125, alínea e), devem ser devidamente tidas em conta pelo titular da carta de acordo. A entidade deve registar as decisões tomadas relativamente a essas observações.
 
-2. no caso de constatações de nível 2, o período autorizado pela autoridade competente para a realização da ação corretiva deve ser adequado à natureza da constatação. Em todo o caso, o período inicial não pode exceder três meses. Em certas circunstâncias e dependendo da natureza da constatação, a autoridade competente pode prolongar o período de três meses desde que um plano de ação corretiva satisfatório tenha sido por ela acordado;
+a) A carta de acordo é emitida com um prazo limitado que nunca pode exceder 1 ano. Permanece válida sob reserva do cumprimento, por parte da entidade, de todas as seguintes condições:
 
-3. as constatações de nível 3 não exigem que o titular da carta de acordo adote uma medida corretiva imediata.
+1. A entidade de produção continua a satisfazer os requisitos aplicáveis do presente anexo.
 
-d) No caso de uma constatação de nível 1 ou 2, a carta de acordo pode ser total ou parcialmente limitada, suspensa ou revogada, em conformidade com o ponto 21.B.145. O titular da carta de acordo deve confirmar, atempadamente, a receção do aviso de limitação, suspensão ou revogação da carta de acordo.
+2. A entidade de produção ou qualquer dos seus parceiros, fornecedores ou subcontratantes reconhece que a autoridade competente pode realizar investigações em conformidade com o ponto 21.A.9;
 
-a) A carta de acordo deve ser emitida por um prazo limitado não superior a um ano. A carta de acordo mantém-se válida, salvo se:
+3. A entidade de produção está em condições de fornecer à autoridade competente provas de que mantém um controlo satisfatório do fabrico de produtos, peças e equipamentos ao abrigo da carta de acordo;
 
-1. o titular da carta de acordo não conseguir demonstrar a sua conformidade com os requisitos aplicáveis da presente subparte; ou
-
-2. existirem provas de que o fabricante não está apto a garantir um controlo satisfatório do fabrico dos produtos, peças ou equipamentos, conforme estipulado no acordo; ou
-
-3. o fabricante deixar de respeitar os requisitos constantes no ponto 21.A.122; ou
-
-4. a carta de acordo tiver sido objeto de renúncia ou de revogação, nos termos do ponto 21.B.145, ou tiver expirado.
+4. A carta de acordo não foi revogada pela autoridade competente nos termos do ponto 21.B.65, não foi devolvida pela entidade de produção e a sua duração não expirou.
 
 b) Em caso de renúncia, revogação ou expiração, a carta de acordo deve ser devolvida à autoridade competente.
 
@@ -582,9 +628,7 @@ b) O sistema de inspeção da produção, exigido pelo ponto 21.A.125A, alínea 
 
 4. os materiais e as peças rejeitados são separados e identificados de modo a não serem instalados no produto final;
 
-5. os materiais e as peças que ficam retidos devido a desvios relativamente aos dados ou às especificações do projeto, e que devem ser considerados para instalação no produto final, são sujeitos a um procedimento de revisão de engenharia e de produção aprovado. Os materiais e as peças, considerados pelo procedimento atrás referido «aptos para serviço», devem ser devidamente identificados e reinspecionados, caso tenham de ser novamente trabalhados ou reparados. Os materiais e as peças rejeitados por esse procedimento devem ser marcados e eliminados, de modo a garantir a sua não inclusão no produto final;
-
-6. os registos elaborados no âmbito do sistema de inspeção da produção são mantidos, identificados com o produto completo ou a peça, conforme aplicável, e guardados pelo fabricante, de modo a facultar as informações necessárias para garantir a aeronavegabilidade permanente do produto.
+5. os materiais e as peças que ficam retidos devido a desvios relativamente ao projeto de tipo ou às especificações do projeto, e que devem ser considerados para instalação no produto final, são sujeitos a um procedimento de revisão de engenharia e de produção aprovado. Os materiais e peças que, nesse procedimento, tenham sido considerados operacionais devem ser devidamente identificados e reinspecionados, caso seja necessário serem retrabalhados ou reparados. Os materiais e as peças rejeitados por esse procedimento devem ser marcados e eliminados, de modo a garantir a sua não inclusão no produto final.
 
 a) Todo e qualquer fabricante de uma aeronave construída de acordo com a presente subparte deve estabelecer um procedimento aprovado de ensaios de receção, no solo e em voo, e os respetivos formulários e, de acordo com esses formulários, ensaiar cada aeronave construída, de modo a estabelecer os aspetos pertinentes da conformidade com o ponto 21.A.125A, alínea a).
 
@@ -614,15 +658,7 @@ c) manter o sistema de inspeção da produção que assegura que cada produto es
 
 d) prestar assistência ao titular do certificado-tipo, certificado-tipo restrito, ou aprovação de projeto, em quaisquer ações para a aeronavegabilidade permanente dos produtos, peças ou equipamentos fabricados;
 
-e) criar e manter um sistema de comunicação interna de ocorrências por razões de segurança, de modo a possibilitar a recolha e avaliação de relatórios de ocorrências para a identificação de tendências negativas ou a resolução de problemas, bem como para a seleção de ocorrências comunicáveis. O referido sistema deve incluir a avaliação das informações pertinentes respeitantes às ocorrências, bem como a publicação dessas informações;
-
-f)
-
-1. informar o titular do certificado-tipo, certificado-tipo restrito, ou aprovação de projeto sobre todos os casos em que os produtos, peças ou equipamentos foram considerados «aptos para serviço» pelo fabricante e posteriormente identificados como apresentando desvios face aos dados do projeto aplicáveis e determinar, juntamente com o titular do certificado-tipo, certificado-tipo restrito, ou aprovação de projeto, se esses desvios são suscetíveis de resultar em condições que comprometem a segurança;
-
-2. comunicar à Agência e à autoridade competente do Estado-Membro, os desvios suscetíveis de resultar em condições que comprometem a segurança e identificados de acordo com o n.º 1. As referidas comunicações devem ser efetuadas nos moldes estabelecidos pela Agência em conformidade com o ponto 21.A.3A, alínea b), subalínea 2), ou aceites pela autoridade competente do Estado-Membro;
-
-3. no caso de o fabricante ser fornecedor de uma outra entidade de produção, comunicar igualmente a essa entidade todos os casos em que possua produtos, peças ou equipamentos «aptos para serviço» destinados à mesma e posteriormente identificados como apresentando eventuais desvios aos dados do projeto aplicáveis.
+e) cumprir o disposto na subparte A da presente secção.
 
 a) Todo e qualquer fabricante de um produto, peça ou equipamento fabricado de acordo com a presente subparte deve emitir uma declaração de conformidade: um formulário 52 da AESA, para uma aeronave completa (ver apêndice VIII), ou um formulário 1 da AESA para outros produtos, peças ou equipamentos (ver apêndice I). A referida declaração deve ser assinada por uma pessoa autorizada, que possua um cargo de responsabilidade junto da entidade de fabrico.
 
@@ -666,51 +702,91 @@ c) ter assegurado, de modo satisfatório, a coordenação entre a produção e o
 
 O requerimento de um título de certificação de uma entidade de produção deve ser efetuado nos moldes estabelecidos pela autoridade competente e incluir uma resenha das informações exigidas pelo ponto 21.A.143, bem como os termos de certificação a emitir de acordo como ponto 21.A.151.
 
+a) Uma entidade pode utilizar quaisquer meios alternativos de conformidade para estabelecer a conformidade com o presente regulamento.
+
+b) Se pretender utilizar um meio de conformidade alternativo, a entidade deve, antes de o fazer, fornecer à autoridade competente uma descrição completa. Essa descrição deve incluir eventuais revisões de manuais ou procedimentos que possam ser relevantes, bem como uma explicação que indique como é alcançada a conformidade com o presente regulamento.
+
 Uma entidade apenas pode ser titular de um título de certificação de entidade de produção emitido pela autoridade competente após demonstrar a conformidade com os requisitos aplicáveis ao abrigo da presente subparte.
 
-a) A entidade de produção deve comprovar ter criado um sistema de qualidade, bem como a sua aptidão para a manutenção do mesmo. O sistema de qualidade deve estar documentado. O sistema de qualidade deve permitir à entidade assegurar a conformidade dos produtos, peças ou equipamentos, fabricados por si ou por qualquer um dos seus parceiros, ou fornecidos por terceiros ou subcontratantes, com os dados do projeto aplicáveis, e que os mesmos estão aptos a funcionar em condições de segurança e, desse modo, exercer as prerrogativas estipuladas no ponto 21.A.163.
+a) A entidade de produção deve estabelecer, aplicar e manter um sistema de gestão da produção que inclua um elemento de gestão da segurança e um elemento de gestão da qualidade, com responsabilidades e linhas de responsabilidade claramente definidas em toda a entidade.
 
-b) O sistema de qualidade deve conter:
+b) O sistema de gestão da produção deve:
 
-1. conforme aplicável no âmbito da certificação, os procedimentos de controlo para:
+1. corresponder à dimensão da entidade e à natureza e complexidade das suas atividades, tendo em conta os perigos e riscos associados inerentes a essas atividades;
 
-i) emissão, certificação ou alteração de documentos,
+2. ser criado, implementado e mantido sob a responsabilidade direta de um único administrador nomeado nos termos do ponto 21.A.145 alínea c) subalínea 1).
+
+c) No âmbito do elemento de gestão da segurança do sistema de gestão da produção, a entidade de produção deve:
+
+1. estabelecer, aplicar e manter uma política de segurança e os correspondentes objetivos de segurança;
+
+2. nomear pessoal-chave de segurança em conformidade com o ponto 21.A.145 alínea c) subalínea 2);
+
+3. estabelecer, aplicar e manter um processo de gestão dos riscos para a segurança para identificar os perigos para a segurança decorrentes das suas atividades de aviação, avaliá-los e gerir os riscos associados, incluindo a adoção de medidas para mitigar os riscos e verificar a sua eficácia;
+
+4. estabelecer, aplicar e manter um processo de garantia da segurança que inclua:
+
+i) a medição e a monitorização do desempenho da organização em matéria de segurança;
+
+ii) a gestão das alterações em conformidade com o ponto 21.A.147;
+
+iii) os princípios para a melhoria contínua do elemento de gestão da segurança;
+
+5. promover a segurança operacional na entidade através de:
+
+i) formação e ensino;
+
+ii) comunicação;
+
+6. estabelecer um sistema de comunicação de ocorrências em conformidade com o ponto 21.A.3A, a fim de contribuir para a melhoria contínua da segurança operacional.
+
+d) No âmbito do elemento de gestão da qualidade do sistema de gestão da produção, a entidade de produção deve:
+
+1. assegurar a conformidade dos produtos, peças ou equipamentos, fabricados por si ou por qualquer um dos seus parceiros, ou fornecidos por terceiros ou subcontratantes, com os dados do projeto aplicáveis, e que os mesmos estão aptos a funcionar em condições de segurança e, desse modo, exercer as prerrogativas estipuladas no ponto 21.A.163.
+
+2. estabelecer, aplicar e manter, conforme adequado, no âmbito da certificação, procedimentos de controlo para:
+
+i) emissão, aprovação ou alteração de documentos;
 
 ii) avaliação, auditoria e controlo do vendedor e do subcontratante,
 
-iii) verificação de que os produtos, peças, materiais e equipamentos recebidos, incluindo artigos novos ou usados fornecidos por compradores de produtos, cumprem os requisitos especificados nos dados do projeto aplicáveis,
+iii) verificação de que os produtos, peças, materiais e equipamentos recebidos, incluindo artigos novos ou usados fornecidos por compradores de produtos, cumprem os requisitos especificados nos dados do projeto aplicáveis;
 
-iv) identificação e rastreabilidade,
+iv) identificação e rastreabilidade;
 
-v) processos de fabrico,
+v) processos de fabrico;
 
-vi) inspeções e ensaios, incluindo ensaios de receção em voo,
+vi) inspeções e ensaios, incluindo ensaios de receção em voo;
 
-vii) calibragem de ferramentas, padrões e equipamentos de ensaio,
+vii) calibragem de ferramentas, padrões e equipamentos de ensaio;
 
-viii) controlo de artigos não conformes,
+viii) controlo de artigos não conformes;
 
-ix) coordenação da aeronavegabilidade com o requerente, ou titular, da aprovação de projeto,
+ix) coordenação da aeronavegabilidade com o requerente, ou titular, da aprovação de projeto;
 
-x) preenchimento e conservação de registos,
+x) preenchimento e conservação de registos;
 
-xi) competências e qualificações do pessoal,
+xi) competências e qualificações do pessoal;
 
-xii) emissão de documentos de aeronavegabilidade,
+xii) emissão de documentos de aeronavegabilidade;
 
-xiii) manuseamento, armazenagem e embalagem,
+xiii) manuseamento, armazenagem e embalagem;
 
-xiv) auditorias de qualidade internas e medidas corretivas resultantes,
+xiv) auditorias de qualidade internas e medidas corretivas resultantes;
 
-(xv) trabalhos realizados no âmbito dos termos da certificação em qualquer local que não seja as instalações aprovadas,
+xv) trabalhos realizados no âmbito dos termos da certificação em qualquer local que não seja as instalações aprovadas;
 
-xvi) trabalhos realizados após a conclusão da produção, mas antes do fornecimento, a fim de manter a aeronave apta a funcionar em condições de segurança,
+xvi) trabalhos realizados após a conclusão da produção, mas antes do fornecimento, a fim de manter a aeronave apta a funcionar em condições de segurança;
 
-xvii) emissão da licença de voo e aprovação das condições de voo conexas.
+xvii) emissão da licença de voo e aprovação das condições de voo conexas;
 
-2. uma função autónoma de garantia da qualidade com vista a monitorizar a conformidade (e a adequação) com os procedimentos documentados do sistema de qualidade. A referida monitorização deve incluir um sistema de *feedback* à pessoa ou ao grupo de pessoas especificados no ponto 21.A.145, alínea c), subalínea 2) e, em último caso, ao diretor mencionado no ponto 21.A.145, alínea c), subalínea 1), com vista a assegurar, conforme necessário, a execução de medidas corretivas.
+3. incluir disposições específicas nos procedimentos de controlo para quaisquer áreas críticas.
 
-a) A entidade deve apresentar à autoridade competente um manual da entidade de produção contendo as seguintes informações:
+e) A entidade de produção deve estabelecer, como parte do sistema de gestão da produção, uma função de monitorização independente para verificar a conformidade da entidade com os requisitos pertinentes do presente anexo, bem como a conformidade e a adequação do sistema de gestão da produção. A referida monitorização deve incluir um sistema de feedback à pessoa ou ao grupo de pessoas especificados no ponto 21.A.145, alínea c), subalínea 2) e ao diretor mencionado no ponto 21.A.145 alínea c), subalínea 1) com vista a assegurar, conforme necessário, a execução de medidas corretivas.
+
+f) Sempre que a entidade de produção seja titular de um ou vários certificados de entidade adicionais no âmbito do Regulamento (UE) 2018/1139, o sistema de gestão da produção pode ser integrado no sistema exigido por esse(s) certificado(s).
+
+a) A entidade de produção deve estabelecer e manter um manual da entidade de produção (POE) que forneça, diretamente ou por referência cruzada, as seguintes informações relacionadas com o sistema de gestão da produção descrito no ponto 21.A.139:
 
 1. uma declaração, assinada pelo diretor responsável, a atestar que o manual da entidade de produção e quaisquer outros manuais associados que definem a conformidade da entidade certificada com os requisitos da presente subparte são cumpridos permanentemente;
 
@@ -732,9 +808,9 @@ a) A entidade deve apresentar à autoridade competente um manual da entidade de 
 
 10. o procedimento para a introdução de alterações ao manual da entidade de produção;
 
-11. uma descrição do sistema de qualidade e dos procedimentos previstos no ponto 21.A.139, alínea b), subalínea 1);
+11. uma descrição do sistema de gestão da produção, da política, dos processos e dos procedimentos previstos no ponto21.A.139 alínea c);
 
-12. uma lista das partes terceiras previstas no ponto 21.A.139, alínea a);
+12. uma lista das partes terceiras previstas no ponto 21.A.139, alínea d), subalínea 1);
 
 13. caso se devam realizar voos de ensaio, um manual de operações de voo de ensaio que defina as políticas e os procedimentos da entidade para os voos de ensaio. O manual de operações de voo de ensaio deve incluir:
 
@@ -750,41 +826,37 @@ v) procedimentos para identificar os instrumentos e o equipamento a transportar,
 
 vi) uma lista dos documentos a apresentar para os voos de ensaio.
 
-b) Com vista à atualização das informações respeitantes à entidade de produção, o referido manual deve ser alterado em conformidade, devendo a autoridade competente receber uma cópia de toda e qualquer alteração.
+b) A versão inicial do POE deve ser aprovada pela autoridade competente.
 
-Com base nas informações apresentadas ao abrigo do ponto 21.A.143, a entidade de produção deve demonstrar que:
+c) O POE deve ser alterado, na medida do necessário, para atualizar a descrição da entidade. Devem ser fornecidas cópias de quaisquer alterações à autoridade competente.
 
-a) No que diz respeito aos requisitos gerais de certificação, os meios, as condições de trabalho, os equipamentos e as ferramentas, os processos e materiais associados, a quantidade e competência do pessoal e a organização geral são adequados à execução das obrigações previstas no ponto 21.A.165;
+A entidade de produção deve demonstrar que:
 
-b) [▼M8](http://publications.europa.eu/resource/celex/32021R1088)
+a) Os meios, as condições de trabalho, os equipamentos e as ferramentas, os processos e materiais associados, a quantidade e competência do pessoal e a organização geral são adequados à execução das obrigações previstas no ponto 21.A.165;
 
-No que diz respeito a todos os dados de aeronavegabilidade e ambientais necessários:
+b) No que diz respeito a todos os dados de aeronavegabilidade e ambientais necessários:
 
-1. dispõe de todos os dados atrás referidos, fornecidos pela Agência e pelo titular, ou requerente, do certificado-tipo, certificado-tipo restrito ou aprovação de projeto, incluindo qualquer isenção concedida em relação aos requisitos de proteção ambiental, para determinar a sua conformidade com os dados do projeto aplicáveis;
+1. a entidade de produção detém todos os dados de que necessita para determinar a conformidade com os dados de projeto aplicáveis. Esses dados podem provir da Agência e do titular ou requerente do certificado-tipo, certificado-tipo restrito ou aprovação de projeto, podendo incluir qualquer isenção concedida aos requisitos de proteção ambiental;
 
-2. estabeleceu um procedimento para garantir a incorporação correta dos dados de aeronavegabilidade e ambientais nos seus dados de produção e
+2. A entidade de produção estabeleceu um procedimento para garantir a incorporação correta dos dados de aeronavegabilidade e ambientais nos seus dados de produção;
 
-3. os dados supramencionados são mantidos atualizados e facultados ao pessoal que deles necessite para o exercício das suas funções;
+3. Os dados supramencionados são mantidos atualizados e facultados ao pessoal que deles necessite para o exercício das suas funções;
 
 c) No que diz respeito à administração e ao pessoal:
 
-1. nomeou um diretor que responde perante a autoridade competente. No exercício das suas funções, no seio da entidade, o diretor assegura a conformidade de toda a produção com as normas exigidas e a conformidade permanente da entidade de produção com os dados e procedimentos especificados no manual previsto no ponto 21.A.143;
+1. A entidade de produção nomeou um administrador responsável com a autoridade para assegurar que, dentro da entidade, toda a produção é executada de acordo com as normas exigidas e que a entidade de produção cumpre continuamente os requisitos do sistema de gestão da produção referido no ponto 21.A.139, bem como os dados e procedimentos identificados no POE referido no ponto 21.A.143;
 
-2. nomeou uma pessoa ou um grupo de pessoas responsável(eis) pela conformidade da entidade com os requisitos do presente anexo (parte 21). São igualmente indicados o(s) nome(s) e as funções dessa(s) pessoa(s). A(s) referida(s) pessoa(s) atua(m) sob as ordens diretas do diretor responsável mencionado no n.º 1. A(s) pessoa(s) nomeada(s) deve(m) estar apta(s) a demonstrar possuir os conhecimentos, o historial e a experiência adequados ao exercício das suas funções;
+2. O administrador responsável nomeou uma pessoa ou um grupo de pessoas responsável(eis) pela conformidade da entidade com os requisitos do presente anexo. São igualmente indicados o(s) nome(s) e as funções dessa(s) pessoa(s); Essa pessoa ou grupo de pessoas é responsável perante o administrador responsável e tem acesso direto ao mesmo. A(s) pessoa(s) nomeada(s) deve(m) possuir os conhecimentos, o historial e a experiência adequados ao exercício das suas funções;
 
-3. foram delegados a todo o pessoal os poderes necessários ao desempenho das suas funções e existe uma coordenação plena e eficaz com a entidade de produção em matéria de dados de aeronavegabilidade e ambientais;
+3. Foram delegados a todo o pessoal os poderes necessários ao desempenho das suas funções e existe uma coordenação plena e eficaz com a entidade de produção em matéria de dados de aeronavegabilidade e proteção ambiental;
 
-d) No que diz respeito ao pessoal de certificação, autorizado pela entidade de produção a assinar os documentos emitidos ao abrigo do ponto 21.A.163 no âmbito ou nos termos da certificação:
+d) No que diz respeito ao pessoal de certificação, autorizado pela entidade de produção a assinar os documentos emitidos ao abrigo do ponto 21.A.163 no âmbito dos termos da certificação:
 
-1. os conhecimentos, as habilitações (incluindo outras funções desempenhadas junto da entidade) e a experiência do pessoal de certificação são adequados ao exercício das suas funções;
+1. possuem os conhecimentos, os antecedentes (incluindo outras funções na entidade) e experiência adequados para cumprir as responsabilidades que lhes foram atribuídas;
 
-2. a entidade de produção conserva um registo de todo o pessoal de certificação, contendo informações pormenorizadas sobre o âmbito das suas responsabilidades;
+2. possuem um documento comprovativo do âmbito das suas responsabilidades.
 
-3. o pessoal de certificação possui um documento comprovativo do âmbito das suas responsabilidades.
-
-a) Após a emissão da certificação de entidade de produção, qualquer alteração à entidade de produção certificada, considerada importante para a demonstração de conformidade ou para a aeronavegabilidade e as características de proteção ambiental do produto, peça ou equipamento, em especial, alterações ao sistema de qualidade, deve ser aprovada pela autoridade competente. O requerimento para a aprovação deve ser submetido por escrito à autoridade competente e a entidade deve demonstrar à autoridade competente que age em conformidade com a presente subparte, antes de implementar a alteração.
-
-b) No decurso de tais alterações, a autoridade competente fixa as condições de funcionamento para a entidade de produção certificada em conformidade com o disposto na presente subparte, salvo se a primeira decidir suspender a certificação.
+Após a emissão de um certificado de entidade de produção, cada alteração do sistema de gestão da produção que seja significativa para a demonstração da conformidade ou das características de aeronavegabilidade e de proteção ambiental do produto, peça ou equipamento deve ser aprovada pela autoridade competente antes de ser aplicada. A entidade de produção deve apresentar um pedido de aprovação à autoridade competente demonstrando que continuará a cumprir o disposto no presente anexo.
 
 A mudança de local das instalações fabris da entidade de produção certificada é considerada uma alteração importante e, consequentemente, deve satisfazer o disposto no ponto 21.A.147.
 
@@ -796,39 +868,29 @@ Os termos de certificação são parte integrante da certificação da entidade 
 
 As alterações aos termos de certificação devem ser aprovadas pela autoridade competente. Os pedidos de alteração aos termos de certificação devem ser efetuados nos moldes estabelecidos pela autoridade competente. O requerente deve satisfazer os requisitos aplicáveis da presente subparte.
 
-A entidade de produção deve estabelecer um acordo com a autoridade competente por forma a que esta fique autorizada a realizar todas as investigações necessárias, incluindo averiguações sobre os parceiros e os subcontratantes, a fim de verificar a conformidade e a manutenção da conformidade com os requisitos aplicáveis da presente subparte.
+a) Após receção da notificação de constatações em conformidade com o ponto 21.B.225, o titular de uma certificação de entidade de produção deve:
 
-a) Sempre que for detetada uma constatação objetiva de não conformidade, revelando que o titular de uma certificação de entidade de produção não cumpre os requisitos aplicáveis do presente anexo, a constatação em questão deve ser classificada da forma a seguir especificada:
+1. Identificar a causa principal ou as causas e os fatores que contribuem para a não conformidade;
 
-1. uma constatação de nível 1 é uma não conformidade com os requisitos do presente anexo, suscetível de ocasionar a não conformidade com os dados do projeto aplicáveis e que pode afetar a segurança da aeronave;
+2. Definir um plano de medidas corretivas;
 
-2. uma constatação de nível 2 é uma não conformidade com os requisitos do presente anexo, não classificada como constatação de nível 1.
+3. Demonstrar a aplicação de medidas corretivas a contento da autoridade competente.
 
-b) Uma constatação de nível 3 é o caso de um elemento relativamente ao qual tenham sido detectados, através de constatação objectiva, potenciais problemas susceptíveis de constituir uma não conformidade nos termos da alínea a).
+b) As ações referidas na alínea a), devem ser executadas no prazo acordado com a autoridade competente como definido no ponto 21.B.225.
 
-c) Após receção da notificação de constatações, ao abrigo do ponto 21.B.225:
+c) As observações recebidas em conformidade com o ponto 21.B.225 alínea e), devem ser devidamente tidas em conta pelo titular da certificação da entidade de produção. A entidade deve registar as decisões tomadas relativamente a essas observações.
 
-1. no caso de uma constatação de nível 1, o titular da certificação da entidade de produção deve comprovar a tomada de medidas corretivas perante a autoridade competente num prazo máximo de 21 dias úteis, após confirmação por escrito da constatação;
+a) Os títulos de certificação das entidades de produção são emitidos com um prazo ilimitado. Permanecem válidos sob reserva do cumprimento, por parte da entidade, de todas as seguintes condições:
 
-2. no caso de constatações de nível 2, o período de ação corretiva permitido pela autoridade competente deve ser adequado à natureza da constatação, não devendo em caso algum exceder três meses. Em determinadas circunstâncias e dependendo da natureza das constatações, a autoridade competente pode prolongar o período de três meses desde que um plano de ação corretiva satisfatório tenha sido por ela acordado;
+1. a entidade de produção continua a cumprir os requisitos aplicáveis do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução;
 
-3. as constatações de nível 3 não exigem que o titular da certificação de entidade de produção adote uma medida corretiva imediata.
+2. a autoridade competente é autorizada, pela entidade de produção, ou qualquer um dos seus parceiros ou subcontratantes, a efetuar as investigações previstas no ponto 21.A.9;
 
-d) No caso de uma constatação de nível 1 ou 2, a certificação da entidade de produção pode ser total ou parcialmente limitada, suspensa ou revogada, ao abrigo do ponto 21.B.245. O titular da certificação de entidade de produção deve confirmar, atempadamente, a receção do aviso de limitação, suspensão ou revogação da certificação da entidade de produção.
+3. a entidade de produção está em condições de fornecer à autoridade competente provas de que mantém um controlo satisfatório do fabrico de produtos, peças e equipamentos ao abrigo da certificação;
 
-a) Os títulos de certificação das entidades de produção têm um prazo de validade ilimitado. Permanecem válidos, salvo se:
+4. a certificação da entidade de produção não foi revogada pela autoridade competente nos termos do ponto 21.B.65, nem devolvida pela entidade de produção.
 
-1. a entidade de produção não conseguir demonstrar a sua conformidade com os requisitos aplicáveis da presente subparte; ou
-
-2. o titular ou qualquer um dos seus parceiros ou subcontratantes impedir a autoridade competente de efetuar as investigações previstas no ponto 21.A.157; ou
-
-3. existirem provas de que a entidade de produção não consegue manter um controlo satisfatório do fabrico de produtos, peças ou equipamentos, no âmbito da certificação; ou
-
-4. a entidade de produção deixar de satisfazer o disposto no ponto 21.A.133; ou
-
-5. o certificado tiver sido objeto de renúncia ou de revogação, ao abrigo do ponto 21.B.245.
-
-b) Em caso de renúncia ou revogação, o certificado deve ser devolvido à autoridade competente.
+b) Em caso de renúncia ou revogação, a certificação da entidade de produção deve ser devolvida à autoridade competente.
 
 No âmbito dos termos de certificação emitidos ao abrigo do ponto 21.A.135, o titular de uma certificação de entidade de produção pode:
 
@@ -862,27 +924,15 @@ ii) o avião completo obedece aos requisitos aplicáveis em matéria de emissõe
 
 4. determinar que os outros produtos, peças ou equipamentos estão em conformidade com os dados aplicáveis, antes da emissão do formulário 1 da AESA como certificado de conformidade;
 
-d) registar todas as informações pormenorizadas respeitantes aos trabalhos;
+d) prestar assistência ao titular do certificado-tipo ou da aprovação de projeto, em quaisquer ações para a aeronavegabilidade permanente dos produtos, peças ou equipamentos fabricados;
 
-e) criar e manter um sistema de comunicação interna de ocorrências por razões de segurança, de modo a possibilitar a recolha e avaliação de relatórios de ocorrências para a identificação de tendências negativas ou a resolução de problemas, bem como para a seleção de ocorrências comunicáveis. O referido sistema deve incluir a avaliação das informações pertinentes respeitantes às ocorrências, bem como a publicação dessas informações;
+e) sempre que, ao abrigo dos seus termos de certificação, o titular de uma certificação de entidade de produção pretender emitir um certificado de aptidão para serviço, certificar-se de que cada aeronave completa foi sujeita às operações de manutenção necessárias e está em condições de funcionar com segurança, antes da emissão do referido certificado;
 
-f)
+f) se aplicável, determinar, no exercício da prerrogativa prevista no ponto 21.A.163, alínea e), as condições em que pode ser emitida uma licença de voo;
 
-1. informar o titular do certificado-tipo ou da aprovação de projeto sobre todos os casos em que os produtos, peças ou equipamentos foram considerados «aptos para serviço» pela entidade de produção e posteriormente identificados como apresentando eventuais desvios face aos dados do projeto aplicáveis, e determinar, juntamente com o titular do certificado-tipo ou da aprovação de projeto, se esses desvios são suscetíveis de resultar em condições que comprometem a segurança;
+g) se aplicável, determinar, no exercício da prerrogativa prevista no ponto 21.A.163, alínea e), a conformidade com o ponto 21.A.711, alíneas c) e e), previamente à emissão de uma licença de voo para uma aeronave;
 
-2. comunicar à Agência e à autoridade competente do Estado-Membro, os desvios suscetíveis de resultar em condições que comprometem a segurança e identificados de acordo com o n.º 1. As referidas comunicações devem ser efetuadas nos moldes estabelecidos pela Agência em conformidade com o ponto 21.A.3A, alínea b), subalínea 2), ou aceites pela autoridade competente do Estado-Membro;
-
-3. no caso de o titular da aprovação da entidade de produção ser fornecedor de uma outra entidade de produção, comunicar igualmente a essa entidade todos os casos em que possua produtos, peças ou equipamentos «aptos para serviço» destinados à mesma e posteriormente identificados como apresentando eventuais desvios aos dados do projeto aplicáveis;
-
-g) prestar assistência ao titular do certificado-tipo ou da aprovação de projeto, em quaisquer ações para a aeronavegabilidade permanente dos produtos, peças ou equipamentos fabricados;
-
-h) criar um sistema de arquivo que inclua os requisitos impostos aos seus parceiros, fornecedores e subcontratantes, assegurando a conservação dos dados utilizados para justificar a conformidade dos produtos, peças ou equipamentos. Os referidos dados devem ser facultados à autoridade competente e guardados de modo a fornecer as informações necessárias para garantir a aeronavegabilidade permanente dos produtos, peças ou equipamentos;
-
-i) no caso de emissão de um certificado de aptidão para serviço, no âmbito dos termos de certificação, certificar-se de que cada aeronave completa foi sujeita às operações de manutenção necessárias e está em condições de funcionar com segurança, antes da emissão do referido certificado;
-
-j) se aplicável, determinar, no exercício da prerrogativa prevista no ponto 21.A.163, alínea e), as condições em que pode ser emitida uma licença de voo;
-
-k) se aplicável, determinar, no exercício da prerrogativa prevista no ponto 21.A.163, alínea e), a conformidade com o ponto 21.A.711, alíneas c) e e), previamente à emissão de uma licença de voo para uma aeronave.
+h) Cumprir o disposto na subparte A da presente secção.
 
 A presente subparte estabelece o procedimento para a emissão de certificados de aeronavegabilidade.
 
@@ -920,7 +970,7 @@ iii) o manual de voo, sempre que seja exigido pelas especificações de certific
 
 3. no caso de uma aeronave usada, oriunda de:
 
-i) um Estado-Membro, um certificado de avaliação da aeronavegabilidade emitido em conformidade com o anexo I (parte M) ou o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/035b1339-fc7b-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#E0003));
+i) um Estado-Membro, um certificado de avaliação da aeronavegabilidade emitido em conformidade com o anexo I (parte M) ou o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/2ff97a76-de1d-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0006));
 
 ii) um país terceiro:
 
@@ -932,7 +982,7 @@ ii) um país terceiro:
 
 — registos históricos da aeronave respeitantes ao seu fabrico, às alterações e às operações de manutenção realizadas, incluindo todas as limitações associadas ao certificado de aeronavegabilidade emitido em conformidade com o ponto 21.B.327;
 
-— uma recomendação para a emissão de um certificado de aeronavegabilidade ou certificado de aeronavegabilidade restrito e para um certificado de avaliação da navegabilidade, após a realização da avaliação da aeronavegabilidade prevista no anexo I (parte M) do Regulamento (UE) n.º 1321/2014 ([^3^](http://publications.europa.eu/resource/cellar/035b1339-fc7b-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#E0004)) ou um certificado de aeronavegabilidade permanente em conformidade com o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014;
+— uma recomendação para a emissão de um certificado de aeronavegabilidade ou certificado de aeronavegabilidade restrito e para um certificado de avaliação da navegabilidade, após a realização da avaliação da aeronavegabilidade prevista no anexo I (parte M) do Regulamento (UE) n.º 1321/2014 ([^6^](http://publications.europa.eu/resource/cellar/2ff97a76-de1d-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0007)) ou um certificado de aeronavegabilidade permanente em conformidade com o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014;
 
 — a data de emissão do primeiro certificado de aeronavegabilidade e, se se aplicarem as normas do anexo 16, volume III, da Convenção de Chicago, os dados do valor métrico de CO2.
 
@@ -954,17 +1004,15 @@ ii) se forem cumpridas as disposições previstas no ponto 21.A.175;
 
 b) Caso a aeronave tenha um novo proprietário e seja detentora de um certificado de aeronavegabilidade restrito não conforme com um certificado-tipo restrito, o certificado de aeronavegabilidade deve ser transferido juntamente com a aeronave se esta não mudar de registo, ou reemitido com o aval oficial da autoridade competente do Estado-Membro de registo para que é feita a transferência.
 
-O titular do certificado de aeronavegabilidade deve facultar o acesso à aeronave objeto do referido certificado caso a autoridade competente do Estado-Membro de registo o solicite.
+a) O prazo de validade dos certificados de aeronavegabilidade é ilimitado. Permanece válido sob reserva do cumprimento de todas as seguintes condições:
 
-a) O prazo de validade dos certificados de aeronavegabilidade é ilimitado. A sua validade mantém-se, desde que:
-
-1. haja conformidade com os requisitos do projeto de tipo e da aeronavegabilidade permanente aplicáveis; e
+1. a aeronave continua a cumprir os requisitos aplicáveis ao projeto de tipo e à aeronavegabilidade permanente; e
 
 2. a aeronave não mude de registo; e
 
 3. o certificado-tipo ou certificado-tipo restrito, emitido para a aeronave em questão, não tenha sido anteriormente invalidado nos termos do ponto 21.A.51;
 
-4. o certificado não tenha sido objeto de renúncia nem de revogação nos termos do ponto 21.B.330.
+4. a certificação não foi revogada pela autoridade competente nos termos do ponto 21.B.65, nem devolvida pelo titular do certificado.
 
 b) Em caso de renúncia ou revogação, o certificado deve ser devolvido à autoridade competente do Estado-Membro de registo.
 
@@ -1006,17 +1054,15 @@ a) se a aeronave não mudar de registo, o certificado de ruído deve ser transfe
 
 b) se a aeronave mudar para o registo de outro Estado-Membro, o certificado de ruído deve ser emitido mediante a apresentação do anterior certificado de ruído.
 
-O titular do certificado de ruído deve facultar o acesso à aeronave objeto do referido certificado caso a autoridade competente do Estado-Membro de registo o solicite, ou caso a Agência pretenda efetuar uma inspeção.
+a) O prazo de validade dos certificados de ruído é ilimitado. Permanece válido sob reserva do cumprimento de todas as seguintes condições:
 
-a) Os certificados de ruído emitidos têm um prazo de validade ilimitado. A sua validade mantém-se, desde que:
-
-1. haja conformidade com os requisitos aplicáveis em termos do projeto de tipo, da proteção ambiental e da aeronavegabilidade permanente; e
+1. a aeronave continua a cumprir os requisitos aplicáveis ao projeto de tipo e à aeronavegabilidade permanente; e
 
 2. a aeronave não mude de registo; e
 
 3. o certificado-tipo ou certificado-tipo restrito, emitido para a aeronave em questão, não tenha sido anteriormente invalidado nos termos do ponto 21.A.51;
 
-4. o certificado não tenha sido objeto de renúncia nem de revogação nos termos do ponto 21.B.430.
+4. a certificação não foi revogada pela autoridade competente nos termos do ponto 21.B.65, nem devolvida pelo titular do certificado.
 
 b) Em caso de renúncia ou revogação, o certificado deve ser devolvido à autoridade competente do Estado-Membro de registo.
 
@@ -1032,49 +1078,103 @@ O requerimento para a emissão da certificação de entidade de projeto deve ser
 
 Uma entidade apenas pode ser titular de uma certificação de entidade de projeto emitida pela Agência após demonstrar a conformidade com os requisitos aplicáveis ao abrigo da presente subparte.
 
-a) A entidade de projeto deve comprovar ter criado um sistema de garantia do projeto, bem como a sua aptidão para a manutenção do mesmo, com vista ao controlo e à supervisão do projeto (e alterações ao projeto) de produtos, peças e equipamentos contemplados no requerimento. O referido sistema deve permitir à entidade:
+a) A entidade de projeto deve estabelecer, aplicar e manter um sistema de gestão de projeto que inclua um elemento de gestão da segurança e um elemento de garantia do projeto, com responsabilidades e linhas de responsabilidade claramente definidas em toda a entidade.
 
-1. assegurar a conformidade do projeto dos produtos, peças e equipamentos (ou das respetivas alterações do projeto) com a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional e os requisitos de proteção ambiental aplicáveis; e
+b) O sistema de gestão do projeto deve:
 
-2. assegurar o exercício adequado das suas funções de acordo com:
+1. corresponder à dimensão da entidade e à natureza e complexidade das suas atividades, tendo em conta os perigos e riscos associados inerentes a essas atividades;
 
-i) as disposições adequadas do presente anexo, e
+2. ser criado, implementado e mantido sob a responsabilidade de um único administrador nomeado nos termos do ponto 21.A.245 alínea a).
 
-ii) os termos de certificação emitidos ao abrigo do ponto 21.A.251;
+c) No âmbito do elemento de gestão da segurança do sistema de gestão de projeto, a entidade de projeto deve:
 
-3. realizar uma monitorização independente da conformidade com os procedimentos do sistema documentados e a adequabilidade destes. A referida monitorização deve incluir um sistema de *feedback* à pessoa ou ao grupo de pessoas responsáveis pela execução de medidas corretivas.
+1. estabelecer, aplicar e manter uma política de segurança e os correspondentes objetivos de segurança;
 
-b) O sistema de garantia do projeto deve incluir uma função de verificação independente das demonstrações de conformidade, que servirá de base à entidade para apresentar à Agência declarações de conformidade e documentação associada.
+2. nomear pessoal-chave de segurança em conformidade com o ponto 21.A.245 alínea b);
 
-c) A entidade de projeto deve especificar o modo como o sistema de garantia do projeto assegura a aceitação das peças ou dos equipamentos concebidos, ou das tarefas realizadas pelos parceiros ou subcontratantes, em conformidade com os métodos descritos nos procedimentos documentados.
+3. estabelecer, aplicar e manter um processo de gestão dos riscos para a segurança que inclua identificar os perigos para a segurança decorrentes das suas atividades de aviação, avaliá-los e gerir os riscos associados, incluindo a adoção de medidas para mitigar os riscos e verificar a sua eficácia;
 
-a) A entidade de projeto deve fornecer à Agência um manual que descreva, seja diretamente, seja por referência cruzada, a organização, os procedimentos pertinentes e os produtos ou alterações aos produtos em projeto. Caso devam realizar-se voos de ensaio, um manual de operações de voo de ensaio que defina as políticas e os procedimentos da entidade para os voos de ensaio. O manual de operações de voo de ensaio deve incluir:
+4. estabelecer, aplicar e manter um processo de garantia da segurança que inclua:
 
-i) uma descrição dos processos da entidade para os voos de ensaio, incluindo a participação da entidade de voo de ensaio no processo de emissão da autorização de voo,
+i) a medição e a monitorização do desempenho da organização em matéria de segurança;
 
-ii) a política para a tripulação, incluindo a composição, as competências, as atualizações e as limitações ao tempo de voo, em conformidade com o apêndice XII do presente anexo (parte 21), quando aplicável,
+ii) a gestão das alterações em conformidade com os pontos 21.A.243, alínea c), e 21.A.247;
 
-iii) procedimentos para o transporte de pessoas que não os tripulantes e para a formação em voos de ensaio, quando aplicável,
+iii) os princípios para a melhoria contínua do elemento de gestão da segurança;
 
-iv) uma política para a gestão dos riscos e da segurança e as respetivas metodologias,
+5. promover a segurança operacional na entidade através de:
 
-v) procedimentos para identificar os instrumentos e o equipamento a transportar,
+i) formação e ensino;
 
-vi) uma lista dos documentos a apresentar para os voos de ensaio.
+ii) comunicação;
 
-b) Caso o projeto das peças ou dos equipamentos, ou quaisquer alterações aos produtos sejam da responsabilidade de entidades parceiras ou subcontratantes, o manual deve incluir uma declaração que explique o modo como a entidade assegura a conformidade de todas as peças e equipamentos, exigida pelo ponto 21.A.239, alínea b), bem como, seja diretamente seja por referência cruzada, descrições e informações sobre as atividades do projeto e sobre a organização dos parceiros ou subcontratantes, na medida do necessário, com vista à elaboração da referida declaração.
+6. estabelecer um sistema de comunicação de ocorrências em conformidade com o ponto 21.A.3A, a fim de contribuir para a melhoria contínua da segurança operacional.
+
+d) No âmbito do elemento de garantia de projeto do sistema de gestão de projeto, a entidade de projeto deve:
+
+1. estabelecer, aplicar e manter um sistema de controlo e supervisão do projeto, bem como das alterações e reparações do projeto, dos produtos, peças e equipamentos abrangidos pelos termos de certificação; Esse sistema deve:
+
+i) Incluir um responsável pela função de aeronavegabilidade para assegurar a conformidade do projeto dos produtos, peças e equipamentos (ou das respetivas alterações e reparações do projeto) com a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional e os requisitos de proteção ambiental aplicáveis;
+
+ii) Assegurar que a entidade de projeto cumpre devidamente as suas responsabilidades nos termos do presente anexo e dos termos de certificação emitidos nos termos do ponto 21.A.251;
+
+2. estabelecer, implementar e manter uma função de verificação independente com base na qual a entidade de projeto demonstre a conformidade com os requisitos de aeronavegabilidade, os dados de adequação operacional e os requisitos de proteção ambiental aplicáveis;
+
+3. especificar o modo como o sistema de garantia do projeto assegura a aceitação das peças ou dos equipamentos concebidos, ou das tarefas realizadas pelos parceiros ou subcontratantes, em conformidade com os métodos descritos nos procedimentos documentados.
+
+e) A entidade de projeto deve estabelecer, como parte do sistema de gestão de projeto, uma função de monitorização independente para verificar a conformidade da entidade com os requisitos pertinentes do presente anexo, bem como a conformidade e a adequação do sistema de gestão de projeto. A referida monitorização deve incluir um sistema de feedback à pessoa ou ao grupo de pessoas especificados no ponto 21.A.245, alínea b) e ao diretor mencionado no ponto 21.A.245 alínea a), com vista a assegurar, conforme necessário, a execução de medidas corretivas.
+
+f) Sempre que a entidade de projeto seja titular de um ou vários certificados de entidade adicionais no âmbito do Regulamento (UE) 2018/1139, o sistema de gestão de projeto pode ser integrado no sistema exigido por esse(s) certificado(s).
+
+a) No âmbito do sistema de gestão de projeto, a entidade de projeto deve criar e fornecer à Agência um manual que descreva, diretamente ou por referência cruzada, a entidade, as suas políticas, processos e procedimentos pertinentes, o tipo de trabalho de projeto e as categorias de produtos, peças e equipamentos para as quais a entidade de projeto é titular de um certificado de aprovação como entidade de projeto, tal como identificadas nos termos da certificação emitida em conformidade com o ponto 21.A.251 e, se for caso disso, as interfaces com os seus parceiros ou subcontratantes e o controlo dos mesmos.
+
+1. uma descrição dos processos da organização para os voos de ensaio, incluindo o seu envolvimento no processo de emissão de licenças de voo;
+
+2. a política para a tripulação, incluindo a composição, as competências, as atualizações e as limitações ao tempo de voo, em conformidade com o apêndice XII, quando aplicável;
+
+3. procedimentos para o transporte de pessoas que não tripulantes e para a formação em voos de ensaio, sempre que for aplicável;
+
+4. uma política para a gestão dos riscos e da segurança e as respetivas metodologias;
+
+5. procedimentos para identificar os instrumentos e o equipamento a transportar;
+
+6. uma lista dos documentos a apresentar para os voos de ensaio.
+
+b) Caso o projeto das peças ou dos equipamentos, ou quaisquer alterações aos produtos sejam da responsabilidade de entidades parceiras ou subcontratantes, o manual deve incluir uma declaração que explique o modo como a entidade de projeto assegura a conformidade de todas as peças e equipamentos, exigida pelo ponto 21.A.239, alínea d), subalínea 2), bem como, seja diretamente seja por referência cruzada, descrições e informações sobre as atividades do projeto e sobre a organização dos parceiros ou subcontratantes, na medida do necessário, com vista à elaboração da referida declaração.
 
 c) O manual deve ser alterado, na medida do necessário, de modo a manter atualizada a descrição da entidade, devendo a Agência receber uma cópia das alterações ao mesmo.
 
-d) A entidade de projeto deve entregar uma declaração sobre as habilitações e a experiência do quadro administrativo, bem como do restante pessoal responsável pela tomada de decisões em matéria de aeronavegabilidade e proteção ambiental no seio da entidade.
+d) A entidade de projeto deve elaborar e manter uma declaração das qualificações e da experiência do pessoal de gestão e de outras pessoas da entidade responsáveis pela tomada de decisões que afetem a aeronavegabilidade, os dados de adequação operacional e as questões de proteção ambiental. Deve apresentar essa declaração à autoridade competente.
 
-Com base nas informações apresentadas ao abrigo do ponto 21.A.243, a entidade de projeto deve demonstrar que, para além de satisfazer as disposições do ponto 21.A.239:
+a) A entidade deve nomear um administrador responsável pela entidade de projeto com a autoridade para assegurar que, dentro da entidade, todas as atividades de projeto são executadas de acordo com as normas exigidas e que a entidade de projeto cumpre continuamente os requisitos do sistema de gestão de projeto referido no ponto 21.A.239, bem como os procedimentos identificados no manual referido no ponto 21.A.243;
 
-a) todos os departamentos técnicos dispõem de pessoal em número e com experiência suficientes, a quem foram delegados poderes adequados ao exercício das suas funções e que estes, juntamente com as infraestruturas, instalações e equipamentos, se revelam adequados à concretização, por parte do pessoal, dos objetivos definidos para o produto em matéria de aeronavegabilidade, adequação operacional e proteção ambiental;
+b) O responsável pela entidade de projeto deve nomear e especificar o âmbito da autoridade de:
 
-b) existe uma coordenação plena e eficiente, tanto a nível interdepartamental como no interior dos departamentos, em matéria de aeronavegabilidade, adequação operacional e proteção ambiental.
+1. um chefe da função de aeronavegabilidade;
 
-Após a emissão de uma aprovação como entidade de projeto, todas as alterações efetuadas no sistema de garantia do projeto, que sejam importantes para a demonstração da conformidade ou para a aeronavegabilidade, a adequação operacional e a proteção ambiental do produto, devem ser aprovadas pela Agência. O requerimento de aprovação deve ser apresentado por escrito à Agência e a entidade de projeto deve demonstrar-lhe, com base nas alterações do manual propostas e antes da implementação destas, que continuará a satisfazer os requisitos da presente subparte após essas alterações.
+2. um chefe da função de monitorização independente;
+
+3. em função da dimensão da entidade e da natureza e complexidade das suas atividades, qualquer outra pessoa ou grupo de pessoas que seja necessário para assegurar que esta cumpre os requisitos do presente anexo.
+
+c) Em derrogação do disposto no ponto 21.A.245, alínea b), subalínea 1), a função de aeronavegabilidade referida no ponto 21.A.239, alínea d), subalínea 1), subalínea i), pode ser desempenhada sob a supervisão direta do responsável pela entidade de projeto em qualquer dos seguintes casos:
+
+1. se o âmbito das atividades da entidade de projeto/do trabalho da entidade de projeto, tal como identificado nos termos da certificação emitida em conformidade com o ponto 21.A.251, se limitar a pequenas alterações e/ou pequenas reparações;
+
+2. durante um período limitado, quando a entidade de projeto não tiver um responsável principal nomeado para a função de aeronavegabilidade e o exercício dessa função sob a supervisão direta do responsável da entidade de projeto for proporcional ao âmbito e ao nível das atividades da entidade.
+
+d) A pessoa ou grupo de pessoas nomeada nos termos da alínea b) deve:
+
+1. ser responsável perante o responsável da entidade de projeto e ter acesso direto à mesma;
+
+2. possuir os conhecimentos, o historial e a experiência adequados ao exercício das suas funções.
+
+e) A entidade de projeto deve assegurar que:
+
+1. todos os departamentos técnicos dispõem de pessoal em número e com experiência suficientes, a quem foram delegados poderes adequados ao exercício das suas funções e que estes, juntamente com as infraestruturas, instalações e equipamentos, se revelam adequados à concretização, por parte do pessoal, dos objetivos definidos para o produto em matéria de aeronavegabilidade, adequação operacional e proteção ambiental;
+
+2. existe uma coordenação plena e eficiente, tanto a nível interdepartamental como no interior dos departamentos, em matéria de aeronavegabilidade, dados de adequação operacional e proteção ambiental.
+
+Após a emissão de um certificado de aprovação como entidade de projeto, todas as alterações efetuadas no sistema de gestão do projeto, que sejam importantes para a demonstração da conformidade ou para a aeronavegabilidade, a adequação operacional e a proteção ambiental do produto, peça ou equipamento, devem ser aprovadas pela Agência. A entidade de projeto apresentará à Agência um pedido de aprovação demonstrando, com base nas alterações propostas ao manual, que continuará a cumprir o disposto no presente anexo.
 
 Com exceção das situações decorrentes de uma mudança de propriedade e relevantes para efeitos do disposto no ponto 21.A.247, a certificação de entidade de projeto não é transmissível.
 
@@ -1082,37 +1182,27 @@ Os termos da certificação devem identificar os tipos de atividades de projeto,
 
 As alterações aos termos de certificação devem ser aprovadas pela Agência. Os pedidos de alteração dos termos de certificação devem ser efetuados segundo a forma e o procedimento estabelecidos pela Agência. A entidade de projeto deve satisfazer os requisitos aplicáveis da presente subparte.
 
-a) A entidade de projeto deve estabelecer um acordo com a Agência, por forma a que esta fique autorizada a realizar todas as investigações necessárias, incluindo averiguações sobre os parceiros e os subcontratantes, a fim de verificar a conformidade e a manutenção da conformidade com os requisitos aplicáveis da presente subparte.
+a) Após receção da notificação de constatações em conformidade com o ponto 21.B.433, o titular de um certificado de aprovação como entidade de projeto deve:
 
-b) A entidade de projeto deve autorizar a Agência a rever todos os relatórios e a realizar todas as inspeções, assim como elaborar ou testemunhar todos os ensaios em voo e no solo considerados necessários a fim de verificar a validade das declarações de conformidade apresentadas pelo requerente ao abrigo do ponto 21.A.239, alínea b).
+1. Identificar a causa principal ou as causas e os fatores que contribuem para a não conformidade;
 
-a) Sempre que, no quadro das investigações referidas nos pontos 21.A.257 e 21.B.100, for detetada uma constatação que demonstre a não conformidade do titular de uma certificação de entidade de projeto com os requisitos aplicáveis do presente anexo, a constatação deve ser classificada da forma seguinte:
+2. Estabelecer um plano de medidas corretivas;
 
-1. uma constatação de «nível» 1 corresponde a uma não conformidade com os requisitos do presente anexo, suscetível de ocasionar a não conformidade com os requisitos aplicáveis e de afetar a segurança da aeronave;
+3. Demonstrar a aplicação de medidas corretivas a contento da Agência.
 
-2. uma constatação de «nível 2» corresponde a uma não conformidade com os requisitos do presente anexo que não é classificada como constatação de «nível 1».
+b) As ações referidas na alínea a), devem ser executadas no prazo acordado pela Agência em conformidade com o ponto 21.B.433.
 
-b) Uma constatação de nível 3 é o caso de um elemento relativamente ao qual tenham sido detetados, através de constatação objetiva, potenciais problemas suscetíveis de constituírem uma não conformidade nos termos da alínea a).
+c) As observações recebidas em conformidade com o ponto 21.B.433, alínea e), devem ser devidamente tidas em conta pelo titular do certificado de aprovação como entidade de projeto. A entidade deve registar as decisões tomadas relativamente a essas observações.
 
-c) Após receção da notificação de constatações em conformidade com os procedimentos administrativos aplicáveis estabelecidos pela Agência:
+a) Os certificados de aprovação como entidade de projeto são emitidos com um prazo ilimitado. Permanecem válidos sob reserva do cumprimento, por parte da entidade, de todas as seguintes condições:
 
-1. no caso de uma constatação de «nível 1», o titular da certificação da entidade de projeto deve demonstrar, a contento da Agência, que tomou as medidas corretivas necessárias num prazo não superior a 21 dias úteis após a confirmação por escrito da constatação;
+1. A entidade de projeto continua a cumprir os requisitos aplicáveis do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução; Tendo em conta as disposições do ponto 21.B.433 do presente anexo relativas ao tratamento das constatações;
 
-2. no caso de constatações de «nível 2», o titular da certificação da entidade de projeto deve demonstrar, a contento da Agência, que tomou as medidas corretivas adequadas no prazo fixado pela Agência que seja adequado à natureza da constatação e que não seja inicialmente superior a três meses. A Agência pode prorrogar esse prazo inicial, caso considere que a natureza da constatação permite essa prorrogação e se o requerente tiver apresentado um plano de medidas corretivas a contento da Agência; e
+2. O titular do certificado de aprovação como entidade de projeto ou qualquer dos seus parceiros, fornecedores ou subcontratantes reconhece que a autoridade competente pode realizar investigações em conformidade com o ponto 21.A.9;
 
-3. as constatações de «nível 3» não exigem que a entidade de projeto titular de uma certificação adote uma medida corretiva imediata.
+3. A entidade de projeto está em condições de fornecer à Agência provas de que o sistema de gestão do projeto da entidade mantém um controlo e supervisão satisfatórios do projeto dos produtos, das reparações e das respetivas alterações ao abrigo da certificação;
 
-d) No caso de constatações de «nível 1» ou de «nível 2», a certificação da entidade de projeto pode ser total ou parcialmente suspensa ou revogada, em conformidade com os procedimentos administrativos aplicáveis estabelecidos pela Agência. Nesse caso, o titular da certificação da entidade de projeto deve confirmar, atempadamente, a receção do aviso de suspensão ou revogação da certificação da entidade de projeto.
-
-a) As certificações emitidas às entidades de projeto têm um prazo de validade ilimitado. Mantêm-se válidas, salvo se:
-
-1. a entidade de projeto não conseguir demonstrar a sua conformidade com os requisitos aplicáveis da presente subparte; ou
-
-2. o titular ou qualquer um dos seus parceiros ou subcontratantes impedir a Agência de efetuar as investigações previstas no ponto 21.A.257; ou
-
-3. existirem provas de que o sistema de garantia do projeto não assegura um nível de controlo e supervisão satisfatório relativamente ao projeto dos produtos ou respetivas alterações previstas no âmbito da certificação; ou
-
-4. o certificado tiver sido objeto de renúncia ou de revogação, nos termos dos procedimentos administrativos aplicáveis estabelecidos pela Agência.
+4. A certificação não foi revogada pela Agência nos termos do ponto 21.B.65, nem devolvida pela entidade de projeto.
 
 b) Em caso de renúncia ou revogação, o certificado deve ser devolvido à Agência.
 
@@ -1120,7 +1210,9 @@ a) (Reservado)
 
 b) (Reservado)
 
-c) O titular de uma certificação de entidade de projeto pode, no âmbito dos termos de certificação da mesma, como estabelecido pela Agência, e em conformidade com os procedimentos relevantes do sistema de garantia do projeto:
+c) [▼M9](http://publications.europa.eu/resource/celex/32022R0201)
+
+O titular de um certificado de aprovação como entidade de projeto pode, no âmbito dos termos de certificação da mesma emitidos ao abrigo do ponto 21.A.251 e em conformidade com os procedimentos relevantes do sistema de gestão do projeto:
 
 1. classificar as alterações do certificado-tipo ou do certificado-tipo suplementar e os projetos de reparação como «grandes» ou «pequenos»;
 
@@ -1150,7 +1242,7 @@ a) manter o manual exigido ao abrigo do disposto no ponto 21.A.243 em conformida
 
 b) garantir que esse manual ou os procedimentos relevantes incluídos por referência cruzada sejam utilizados, no âmbito da entidade, como um documento de trabalho de base;
 
-c) determinar que o projeto dos produtos ou as alterações ou reparações aos mesmos satisfazem as especificações e requisitos aplicáveis e não apresentam quaisquer características que possam comprometer a segurança;
+c) determinar que o projeto dos produtos, ou das respetivas alterações ou reparações, cumpre a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional e os requisitos de proteção ambiental aplicáveis e não apresenta características de insegurança;
 
 d) apresentar à Agência declarações e documentação conexa que atestem a conformidade com a alínea c), exceto para os procedimentos de aprovação efetuados em conformidade com o disposto no ponto 21.A.263, alínea c);
 
@@ -1160,7 +1252,9 @@ f) determinar, em conformidade com o ponto 21.A.263, alínea c), subalínea 6, a
 
 g) estabelecer, de acordo com o disposto no ponto 21.A.263, alínea c), subalínea 7, a conformidade com as alíneas b) e e) do ponto 21.A.711 antes de emitir uma licença de voo a uma aeronave;
 
-h) designar os dados e as informações emitidos sob a autoridade da entidade de projeto certificada no âmbito dos seus termos de certificação, tal como estabelecido pela Agência com a seguinte declaração: «O conteúdo técnico do presente documento foi aprovado sob a autoridade da DOA, ref.ª AESA. 21J.[XXXX]».
+h) designar os dados e as informações emitidos sob a autoridade da entidade de projeto certificada no âmbito dos seus termos de certificação, tal como estabelecido pela Agência com a seguinte declaração: «O conteúdo técnico do presente documento foi aprovado sob a autoridade da DOA, ref.a AESA. 21J. [XXXX]»;
+
+i) cumprir o disposto na subparte A da presente secção.
 
 A presente subparte define o procedimento relativo à homologação de peças e equipamentos.
 
@@ -1192,7 +1286,7 @@ iii) se destinem a instalação numa aeronave cujo proprietário tenha verificad
 
 4. em caso de incorporação de uma alteração normalizada nos termos do ponto 21.A.90B ou de uma reparação normalizada em conformidade com o ponto 21.A.431B, peças ou equipamentos, cujas consequências de não conformidade com os dados do projeto tenham um efeito de segurança negligenciável no produto, que estejam identificados como tal nas especificações de certificação para as alterações normalizadas e reparações normalizadas em conformidade com a alínea a), ponto 2, do ponto 21.A.90B e a alínea a), ponto 2, do ponto 21.A.431B. A fim de determinar os efeitos de peças ou equipamentos não conforme, as atividades de verificação específicas a realizar pela pessoa que instala a peça ou equipamento podem ser estabelecidas nas especificações de certificação acima referidas;
 
-5. peças ou equipamentos isentos de uma aprovação de aeronavegabilidade em conformidade com o Regulamento (UE) n.º 965/2012 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/035b1339-fc7b-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#E0005)); e
+5. peças ou equipamentos isentos de uma aprovação de aeronavegabilidade em conformidade com o Regulamento (UE) n.º 965/2012 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/2ff97a76-de1d-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0008)); e
 
 6. peças ou equipamentos que constituam parte de um conjunto superior identificado na alínea b), pontos 1 a 5.
 
@@ -1308,7 +1402,7 @@ a) Os titulares de uma aprovação de projeto de grande reparação devem:
 
 1. cumprir as obrigações:
 
-i) especificadas nos pontos 21.A.3A, 21.A.3B, 21.A.4, 21.A.5, 21.A.7, 21.A.439, 21.A.441 e 21.A.443;
+i) especificadas nos pontos 21.A.3A, 21.A.3B, 21.A.4, 21.A.5, 21.A.6, 21.A.7, 21.A.9, 21.A.439, 21.A.441 e 21.A.443;
 
 ii) implícitas na colaboração com o titular de um certificado-tipo, de um certificado-tipo suplementar e de uma autorização ETSO para unidades de potência auxiliares (APU), de acordo com o ponto 21.A.433, alínea b), conforme aplicável;
 
@@ -1316,7 +1410,7 @@ ii) implícitas na colaboração com o titular de um certificado-tipo, de um cer
 
 b) À exceção dos titulares de um certificado-tipo ou de uma autorização APU abrangidos pelas disposições do ponto 21.A.44, os titulares de uma aprovação de projeto de pequena reparação devem:
 
-1. cumprir as obrigações especificadas nos pontos 21.A.4, 21.A.5 e 21.A.7; e
+1. cumprir as obrigações especificadas nos pontos 21.A.4, 21.A.5 e 21.A.7;
 
 2. especificar as marcas apostas, incluindo os carateres EPA, em conformidade com o ponto 21.A.804, alínea a).
 
@@ -1340,7 +1434,7 @@ b) Sempre que estiver prevista a realização de uma série de alterações pequ
 
 No que diz respeito a uma autorização ETSO para APU:
 
-a) em derrogação ao disposto nos pontos 21.A.603, 21.A.610 e 21.A.615, aplicam-se os seguintes pontos: 21.A.15, 21.A.20, 21.A.21, 21.A.31, 21.A.33, 21.A.44, 21.B.75 e 21.B.80. Não obstante, será emitida uma autorização ETSO em conformidade com o ponto 21.A.606 em vez de um certificado-tipo;
+a) em derrogação ao disposto nos pontos 21.A.603, 21.A.610 e 21.A.621, aplicam-se os seguintes pontos: 21.A.15, 21.A.20, 21.A.21, 21.A.31, 21.A.33, 21.A.44, 21.A.47, 21.B.75 e 21.B.80. Não obstante, será emitida uma autorização ETSO em conformidade com o ponto 21.A.606 em vez de um certificado-tipo.
 
 b) em derrogação ao ponto 21.A.611, os requisitos da subparte D são aplicáveis à aprovação de alterações do projeto pelo titular da autorização ETSO para unidades de potência auxiliares (APU) e de alterações do projeto por outros requerentes consideradas pequenas alterações, e os requisitos da subparte E são aplicáveis à aprovação de alterações do projeto por outros requerentes consideradas grandes alterações. Sempre que sejam aplicáveis os requisitos da subparte E, será emitida uma autorização ETSO separada em vez de um certificado-tipo suplementar.
 
@@ -1406,7 +1500,7 @@ d) colocar à disposição dos utilizadores do artigo e da Agência, a pedido de
 
 e) marcar cada artigo em conformidade com o disposto no ponto 21.A.807;
 
-f) cumprir os requisitos dos pontos 21.A.3A, 21.A.3B e 21.A.4;
+f) cumprir os requisitos dos pontos 21.A.3A, 21.A.3B, 21.A.4 e 21.A.9;
 
 g) continuar a cumprir os requisitos de qualificação constantes do ponto 21.A.602B.
 
@@ -1420,23 +1514,19 @@ b) Qualquer alteração ao projeto efetuada pelo titular de uma autorização ET
 
 c) Nenhuma alteração ao projeto efetuada por outra pessoa singular ou coletiva que não o titular de uma autorização ETSO que apresentou a declaração de conformidade para o artigo pode ser aprovada ao abrigo da presente subparte O, salvo se o requerente da aprovação solicitar, nos termos do ponto 21.A.603, uma autorização ETSO individual.
 
-Quando solicitados pela Agência, todos os requerentes ou titulares de uma autorização ETSO devem permitir que a Agência:
+a) O prazo de validade das autorizações ETSO é ilimitado. Permanece válido sob reserva do cumprimento de todas as seguintes condições:
 
-a) assista a qualquer ensaio;
+1. As condições estabelecidas aquando da concessão da autorização ETSO continuam a ser respeitadas pelo requerente;
 
-b) inspecione os arquivos dos dados técnicos referentes ao artigo em causa.
+2. As obrigações especificadas no ponto 21.A.609 continuam a ser cumpridas pelo titular da autorização ETSO;
 
-a) As autorizações ETSO emitidas têm um prazo de validade ilimitado. Mantêm-se válidas, salvo se:
+3. O titular da autorização ETSO ou qualquer dos seus parceiros, fornecedores ou subcontratantes reconhece que a autoridade competente pode realizar investigações em conformidade com o ponto 21.A.9;
 
-1. as obrigações exigidas para a concessão da autorização ETSO deixaram de ser cumpridas; ou
+4. Se provar que o artigo ETSO não dá origem a perigos inaceitáveis em serviço;
 
-2. o titular deixar de cumprir as obrigações especificadas no ponto 21.A.609; ou
+5. A autorização ETSO não foi revogada pela Agência nos termos do ponto 21.B.65, nem devolvida pelo seu titular.
 
-3. o artigo revelar ser suscetível de causar perigos inaceitáveis em serviço; ou
-
-4. a autorização tiver sido objeto de renúncia ou de revogação, nos termos dos procedimentos administrativos aplicáveis pela Agência.
-
-b) Em caso de renúncia ou revogação, o certificado deve ser devolvido à Agência.
+b) Em caso de renúncia ou de revogação, a autorização ETSO deve ser devolvida à Agência.
 
 Salvo qualquer mudança de titular, que deve ser considerada uma alteração importante e, por essa razão, deve cumprir o disposto nos pontos 21.A.147 e 21.A.247, conforme o caso, as autorizações ETSO emitidas ao abrigo do presente anexo são intransmissíveis.
 
@@ -1479,12 +1569,6 @@ b) A presente subparte define o procedimento de emissão de licenças de voo e d
 a) Toda e qualquer pessoa singular ou coletiva pode requerer a emissão de uma licença de voo, com exceção das licenças de voo para os fins previstos no ponto 21.A.701, alínea a), subalínea 15), cujo requerente tem de ser o proprietário.
 
 b) Toda e qualquer pessoa singular ou coletiva pode apresentar um requerimento para aprovação das condições de voo.
-
-Sem prejuízo do disposto no ponto 21.1 do presente anexo, para efeitos da presente subparte, entende-se por «autoridade competente»:
-
-a) a autoridade designada pelo Estado-Membro de registo; ou
-
-b) tratando-se de aeronaves não registadas, a autoridade designada pelo Estado-Membro que prescreveu as marcas de identificação.
 
 a) Nos termos do ponto 21.A.703, e nos casos em que o requerente não tenha a prerrogativa de emitir uma licença de voo, o requerimento para emissão de uma licença de voo deve ser apresentado à autoridade competente nos moldes por esta estabelecidos.
 
@@ -1568,15 +1652,15 @@ a) As licenças de voo são intransmissíveis.
 
 b) Sem prejuízo do disposto na alínea a), e tratando-se de uma licença de voo emitida para efeitos do ponto 21.A.701, alínea a), subalínea 15, caso a aeronave tenha um novo proprietário, a licença de voo é transferida juntamente com a aeronave se esta não mudar de registo, ou reemitida com o aval oficial da autoridade competente do Estado-Membro de registo para que é feita a transferência.
 
-O titular, ou o requerente, de uma licença de voo deve facultar o acesso à aeronave em questão, caso a autoridade competente o solicite.
-
 a) As licenças de voo são emitidas por um período máximo de 12 meses e permanecem válidas na condição de:
 
-1. serem respeitadas as condições e restrições especificadas no ponto 21.A.711, alínea e) associadas à licença de voo;
+1. A entidade continua a cumprir as condições e restrições associadas à licença de voo estabelecidas no ponto 21.A.711, alínea e);
 
-2. a licença de voo não ter sido objeto de renúncia ou revogação;
+2. O titular ou qualquer dos seus parceiros, fornecedores ou subcontratantes reconhece que a autoridade competente pode realizar investigações em conformidade com o ponto 21.A.9;
 
-3. a aeronave não mudar de registo.
+3. A licença de voo não foi revogada pela autoridade competente nos termos do ponto 21.B.65, nem devolvida pelo seu titular;
+
+4. A aeronave não mudar de registo.
 
 b) Sem prejuízo do disposto na alínea a), as licenças de voo emitidas para efeitos do ponto 21.A.701, alínea a), subalínea 15, podem ser emitidas por tempo ilimitado.
 
@@ -1585,10 +1669,6 @@ c) Em caso de renúncia ou revogação, a licença deve ser devolvida à autorid
 A renovação de licenças de voo é equiparada a uma alteração e tratada em conformidade com o ponto 21.A.713.
 
 O titular de uma licença de voo deve assegurar que são cumpridas e mantidas as condições e restrições associadas à licença de voo.
-
-a) O titular da aprovação das condições de voo deve conservar todos os documentos elaborados para estabelecer e justificar as condições de voo, com vista ao fornecimento das informações necessárias para assegurar a aeronavegabilidade permanente da aeronave, e mantê-los à disposição da Agência e da autoridade competente.
-
-b) As entidades certificadas que emitam licenças de voo no exercício das suas prerrogativas devem conservar todos os documentos associados à emissão das licenças de voo, incluindo os registos de inspeção, os documentos que serviram de base à aprovação de condições de voo e a própria licença de voo, com vista ao fornecimento das informações necessárias para assegurar a aeronavegabilidade permanente da aeronave, e mantê-los à disposição da Agência e da autoridade competente.
 
 a) Na identificação dos produtos, devem ser incluídos os seguintes dados:
 

@@ -1,40 +1,120 @@
 #### PROCEDIMENTOS DAS AUTORIDADES COMPETENTES
 
-a) A presente secção estabelece o procedimento a seguir pela autoridade competente no exercício das suas tarefas e responsabilidades em matéria de emissão, manutenção, alteração, suspensão e revogação de certificados, aprovações e autorizações referidos no presente anexo I.
+A autoridade competente deve disponibilizar todos os atos legislativos, normas, regras, publicações técnicas e documentos conexos ao pessoal interessado, para que este possa desempenhar as suas funções e cumprir as responsabilidades que lhe incumbem.
 
-b) A Agência deve elaborar, nos termos do artigo 19.º do Regulamento (CE) n.º 216/2008, especificações de certificação e material de orientação para auxiliar os Estados-Membros na implementação das disposições da presente secção.
+a) a autoridade competente notifica a autoridade competente do Estado-Membro em caso de problemas importantes relacionados com a aplicação do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução no prazo de 30 dias a contar da data em que a autoridade tomou conhecimento dos problemas.
 
-A autoridade competente de cada Estado-Membro é responsável pela aplicação das disposições da secção A, subpartes F, G, H, I e P, no que se refere apenas aos requerentes ou titulares cujo estabelecimento principal se situe no seu território.
+b) sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho e nos respetivos atos delegados e de execução, a autoridade competente do Estado-Membro deve fornecer à Agência, o mais rapidamente possível, informações importantes do ponto de vista da segurança, decorrentes dos relatórios de ocorrências carregados na base de dados nacional em conformidade com o artigo 6.º, n.º 6, do Regulamento (UE) n.º 376/2014.
 
-a) Generalidades:
+a) sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho e dos atos delegados e de execução com base nele adotados, a autoridade competente deve criar um sistema que assegure a recolha, a análise e a divulgação adequadas das informações relativas à segurança.
 
-b) Recursos:
+b) a Agência deve implementar um sistema para analisar adequadamente todas as informações pertinentes que tenha recebido em matéria de segurança e fornecer sem demora à autoridade competente dos Estados-Membros e à Comissão todas as informações, incluindo recomendações ou medidas corretivas a adotar, que se revelem necessárias para dar resposta atempada a um problema de segurança relacionado com produtos, peças, dispositivos, pessoas ou entidades abrangidos pelo Regulamento (UE) 2018/1139 e seus atos delegados e de execução.
 
-1. a autoridade competente deve dispor de pessoal em número suficiente para executar as tarefas consignadas;
+c) ao receber as informações referidas nas alíneas a) e b), a autoridade competente tomará as medidas adequadas para resolver o problema de segurança.
 
-2. a autoridade competente de cada Estado-Membro deve nomear um ou vários administradores, responsáveis pela execução das tarefas conexas dentro da autoridade, incluindo a comunicação com a Agência e com as outras autoridades nacionais apropriadas.
+d) a autoridade competente notifica imediatamente as medidas adotadas ao abrigo da alínea c) a todas as pessoas ou entidades que as deverão cumprir nos termos do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução. A autoridade competente do Estado-Membro deve notificar também a Agência dessas medidas e, caso seja necessário adotar medidas concertadas, os outros Estados-Membros aos quais estas digam respeito.
 
-c) Qualificações e formação:
+a) a autoridade competente estabelece e mantém um sistema de gestão que deve, no mínimo, incluir:
 
-a) A autoridade competente de cada Estado-Membro deve estabelecer procedimentos documentados para descrever a sua organização, bem como os meios e métodos utilizados para cumprir os requisitos do presente anexo. Os procedimentos devem ser atualizados e servir de documentos-base de trabalho para todas as atividades relacionadas.
+1. Políticas e procedimentos documentados que descrevam a sua organização, os meios e métodos usados para dar cumprimento ao disposto no Regulamento (UE) 2018/1139 e seus atos delegados e de execução. Os procedimentos devem ser mantidos atualizados e servir de documentos de trabalho de base dessa autoridade competente para todas as funções conexas;
 
-b) Deve ser mantida à disposição da Agência uma cópia dos procedimentos e receção alterações.
+2. Meios humanos em número suficiente para exercer a sua atividade e cumprir as suas responsabilidades. Deve ser estabelecido um sistema para poder planear a disponibilidade do pessoal, de modo a garantir a boa execução de todas as tarefas;
 
-a) A autoridade competente deve notificar à Agência todas as alterações significativas introduzidas na sua organização e nos seus procedimentos documentados.
+3. Pessoal qualificado para desempenhar as funções atribuídas, dotado de conhecimentos e experiência, e que recebeu a formação inicial e contínua necessária para manter o seu nível de competências;
 
-b) A autoridade competente deve atualizar os seus procedimentos documentados em função de todas as alterações introduzidas nos regulamentos, de forma atempada, para assegurar a sua implementação efetiva.
+4. Instalações e equipamentos adequados para o desempenho pelo pessoal das funções que lhe foram atribuídas;
 
-a) A autoridade competente de cada Estado-Membro deve estabelecer um procedimento relativo à resolução de litígios no âmbito dos seus procedimentos documentados em matéria de organização.
+5. Uma função para controlar a conformidade do sistema de gestão com os requisitos pertinentes e a adequação dos procedimentos, incluindo o estabelecimento de processos de auditoria interna e de gestão de riscos no domínio da segurança. O controlo da conformidade deve incluir um sistema de retorno de informação (feedback) sobre as conclusões das auditorias aos órgãos superiores da autoridade competente, de modo a garantir a aplicação das medidas corretivas eventualmente necessárias;
 
-b) Sempre que surgir entre as autoridades competentes dos Estados-Membros um litígio que não possa ser resolvido pelas vias normais, cabe aos administradores mencionados no ponto 21.B.25, alínea b), subalínea 2), notificar a Agência, que deve servir de mediadora na resolução do problema em questão.
+6. Uma pessoa ou grupo de pessoas responsáveis perante os órgãos superiores da autoridade competente pelo controlo da conformidade.
 
-a) A autoridade competente de cada Estado-Membro deve assegurar a necessária coordenação entre os seus diferentes serviços de certificação, investigação, aprovação, ou autorização, os outros Estados-Membros e a Agência, por forma a assegurar a troca eficaz de todas as informações pertinentes para a segurança dos produtos, peças e equipamentos.
+b) a autoridade competente deve nomear, para cada área de atividade, incluindo o sistema de gestão, uma ou mais pessoas com a responsabilidade geral pela gestão das tarefas em causa.
 
-b) As autoridades competentes dos Estados-Membros devem comunicar à Agência qualquer dificuldade com que se deparem na aplicação das disposições do presente anexo.
+c) a autoridade competente deve estabelecer procedimentos para a participação num intercâmbio de todas as informações e assistência necessárias com as outras autoridades competentes em causa, do Estado-Membro ou de outros Estados-Membros, incluindo:
 
-A autoridade competente de cada Estado-Membro deve conservar ou manter os registos apropriados relativos às certificações, aprovações e autorizações por si concedidas em conformidade com a respetiva regulamentação nacional e cuja responsabilidade é transferida para a Agência, até que os referidos registos sejam transmitidos à Agência.
+1. Todas as constatações pertinentes e as medidas de acompanhamento tomadas na sequência da supervisão das pessoas e entidades que exercem atividades no território de um Estado-Membro, mas certificadas pela autoridade competente de outro Estado-Membro ou pela Agência;
 
-Sempre que a autoridade competente de um Estado-Membro receber uma diretiva de aeronavegabilidade da autoridade competente de um Estado não membro, a diretiva de aeronavegabilidade em questão deve ser transmitida à Agência e sujeita a análise, em conformidade com o artigo 20.º do Regulamento (CE) n.º 216/2008.
+2. Informações decorrentes da comunicação obrigatória e voluntária de ocorrências, conforme exigido pelo ponto 21.A.3A.
+
+d) para efeitos de normalização, deve ser disponibilizada à Agência uma cópia dos procedimentos relacionados com o sistema de gestão da autoridade competente do Estado-Membro, bem como das respetivas alterações.
+
+a) a autoridade competente pode atribuir a entidades qualificadas tarefas relacionadas com a certificação inicial ou com a supervisão contínua de produtos e peças, bem como de pessoas singulares ou coletivas abrangidas pelo Regulamento (UE) 2018/1139 e respetivos atos delegados e de execução. Aquando da atribuição de funções, a autoridade competente deve certificar-se de que:
+
+1. Dispõe de um sistema de avaliação inicial e contínua do cumprimento do disposto no anexo VI do Regulamento (UE) 2018/1139 pela entidade qualificada. Esse sistema e os resultados das avaliações devem ser documentados;
+
+2. Deve ser estabelecido um acordo por escrito com a entidade qualificada, aprovado por ambas as partes ao nível adequado da gestão, que estipule:
+
+i) as funções a desempenhar,
+
+ii) as declarações, relatórios e registos a fornecer,
+
+iii) as condições técnicas a satisfazer no desempenho dessas funções,
+
+iv) a correspondente cobertura das responsabilidades,
+
+v) a proteção das informações recolhidas no desempenho dessas funções.
+
+b) a autoridade competente deve assegurar que o processo de auditoria interna e o processo de gestão dos riscos para a segurança, estabelecidos nos termos do ponto 21.B.25, alínea a), ponto 5, abrangem todas as atividades de certificação e supervisão contínua realizadas pela entidade qualificada em seu nome.
+
+a) a autoridade competente deve instituir um sistema que lhe permita identificar as alterações que afetem a sua capacidade para desempenhar as funções e cumprir as responsabilidades que lhe incumbem, conforme definidas no Regulamento (UE) 2018/1139 e seus atos delegados e de execução. Esse sistema deve permitir à autoridade competente tomar as medidas necessárias para manter a adequação e a eficácia do seu sistema de gestão.
+
+b) a autoridade competente deve atualizar, em tempo útil, o seu sistema de gestão, de modo a refletir qualquer alteração no Regulamento (UE) 2018/1139 e seus atos delegados e de execução, a fim de garantir uma aplicação eficaz.
+
+c) a autoridade competente do Estado-Membro deve notificar a Agência de quaisquer alterações que afetem a sua capacidade para desempenhar as funções e cumprir as responsabilidades que lhe incumbem, conforme definidas no Regulamento (UE) 2018/1139 e seus atos delegados e de execução.
+
+a) a autoridade competente deve instituir um sistema de conservação de registos que garanta um armazenamento e um acesso adequados e uma rastreabilidade fiável:
+
+1. das políticas e procedimentos documentados do sistema de gestão;
+
+2. da formação, das qualificações e das autorizações do pessoal;
+
+3. da atribuição das funções, abrangendo os elementos previstos no ponto 21.B.30, e descrição das funções atribuídas;
+
+4. dos processos de certificação e da supervisão contínua das entidades certificadas, incluindo:
+
+i) o pedido de certificação, aprovação, autorização e carta de acordo,
+
+ii) o programa de supervisão contínua da autoridade competente, incluindo todos os registos das avaliações, auditorias e inspeções,
+
+iii) os certificados, as aprovações, as autorizações e as cartas de acordo emitidos, incluindo quaisquer alterações aos mesmos,
+
+iv) uma cópia do programa de supervisão indicando as datas das auditorias realizadas e a realizar,
+
+v) cópias de toda a correspondência oficial,
+
+vi) recomendações para a emissão ou manutenção de um certificado, de uma autorização de aprovação ou de uma carta de acordo, pormenores das conclusões e medidas tomadas pelas entidades para encerrar essas conclusões, incluindo a data de encerramento, as medidas coercivas e as observações,
+
+vii) os relatórios de avaliação, auditoria e inspeção emitidos por outra autoridade competente nos termos do ponto 21.B.120, alínea d), do ponto 21.B.221, alínea c) ou do ponto 21.B.431, alínea c),
+
+viii) cópias de todos os manuais da entidade, bem como de quaisquer alterações aos mesmos,
+
+ix) cópias de quaisquer outros documentos aprovados pela autoridade competente;
+
+5. das declarações de conformidade (formulário 52 da AESA, ver apêndice VIII) e dos certificados de aptidão para o serviço (Formulário 1 da EASA, ver apêndice I) que tenham sido validados e emitidos para as entidades que fabriquem produtos, peças ou equipamentos sem uma aprovação de entidade que exerça atividades de produção em conformidade com a secção A, subparte F, do presente anexo.
+
+b) a autoridade competente deve incluir na conservação de registos:
+
+1. documentos comprovativos da utilização de meios de conformidade alternativos;
+
+2. informações de segurança em conformidade com o ponto 21.B.15 e medidas de acompanhamento;
+
+3. sobre a aplicação das disposições de salvaguarda e flexibilidade, em conformidade com os artigos 70.º, 71.°, n.º 1, e com o artigo 76.º, n.º 4, do Regulamento (UE) 2018/1139.
+
+c) a autoridade competente deve manter uma lista de todos os certificados, aprovações, autorizações e cartas de acordo que tiver emitido.
+
+d) todos os registos referidos nas alíneas a), b) e c) devem ser conservados por um período mínimo de cinco anos, sob reserva da legislação aplicável em matéria de proteção de dados.
+
+e) todos os registos referidos nas alíneas a), b) e c) devem ser disponibilizados, mediante pedido, a uma autoridade competente de outro Estado-Membro ou à Agência.
+
+A autoridade competente deve:
+
+a) suspender um certificado, uma aprovação, uma licença de voo, uma autorização ou uma carta de acordo, se considerar que existem motivos razoáveis para considerar que tais medidas são necessárias para prevenir uma ameaça credível à segurança da aeronave;
+
+b) suspender, revogar ou limitar um certificado, aprovação, licença de voo, autorização ou carta de acordo, se tal for necessário nos termos do disposto nos pontos 21.B.125, 21.B.225 ou 21.B.433;
+
+c) suspender ou revogar um certificado de aeronavegabilidade ou um certificado de ruído mediante prova de que algumas das condições especificadas nos pontos 21.A.181, alínea a) ou 21.A.211, alínea a) não são cumpridas;
+
+d) suspender ou limitar, total ou parcialmente, um certificado, uma aprovação, uma licença de voo, uma autorização ou uma carta de acordo, se circunstâncias imprevisíveis alheias ao controlo da autoridade competente impedirem os seus inspetores de exercerem as suas responsabilidades de supervisão durante o ciclo de planeamento da supervisão.
 
 Em conformidade com o artigo 76.º, n.º 3, do Regulamento (UE) 2018/1139, a Agência deve elaborar especificações de certificação e outras especificações pormenorizadas, incluindo as especificações de certificação para a aeronavegabilidade, os dados de adequação operacional e a proteção ambiental, que as autoridades competentes, as entidades e o pessoal possam utilizar para demonstrar a conformidade dos produtos, peças ou equipamentos com os requisitos essenciais aplicáveis definidos nos anexos II, IV e V do referido regulamento, bem como com os de proteção ambiental previstos no artigo 9.º, n.º 2, e no anexo III do mesmo regulamento. Estas especificações devem ser suficientemente pormenorizadas e específicas para indicar aos requerentes as condições em que serão emitidos, alterados ou completados os certificados.
 
@@ -210,41 +290,55 @@ c) A aprovação das alterações dos dados de adequação operacional deve ser 
 
 d) O certificado-tipo suplementar limitar-se-á à(s) configuração(ões) específica(s) no certificado-tipo a que a grande alteração correspondente se refere.
 
-a) A autoridade competente deve nomear uma equipa de investigação para cada requerente ou titular de uma carta de acordo, para assumir todas as tarefas necessárias relacionadas com essa carta de acordo. Essa equipa é constituída por um chefe de equipa que orienta e lidera a equipa e, caso necessário, um ou vários membros. O chefe de equipa presta contas ao administrador responsável mencionado no ponto 21.B.25, alínea b), subalínea 2), sobre a sua atividade.
+a) a Agência elabora os meios de conformidade aceitáveis («AMC») que podem ser utilizados para estabelecer a conformidade com o Regulamento (UE) 2018/1139 e com os seus atos delegados e de execução.
 
-b) A autoridade competente deve efetuar todas as investigações necessárias sobre os requerentes ou titulares de uma carta de acordo, por forma a fundamentar as recomendações para a sua emissão, revalidação, alteração, suspensão ou revogação.
+b) podem ser utilizados meios de conformidade alternativos para estabelecer a conformidade com o presente regulamento.
 
-c) A autoridade competente deve elaborar, no âmbito dos seus procedimentos documentados, procedimentos relativos à investigação dos requerentes ou titulares de uma carta de acordo, que abrangem, no mínimo, os seguintes aspetos:
+c) as autoridades competentes informam a Agência de quaisquer meios de conformidade alternativos utilizados pelas organizações sob a sua supervisão, ou por elas próprias, a fim de estabelecer a conformidade com o presente regulamento.
 
-1. análise dos pedidos recebidos;
+a) ao receber um pedido de emissão de uma carta de acordo com o objetivo de demonstrar a conformidade de cada um dos produtos, peças e equipamentos, a autoridade competente deve verificar se o requerente cumpre os requisitos aplicáveis.
 
-2. constituição da equipa de investigação;
+b) a autoridade competente deve registar todas as constatações emitidas, as medidas de encerramento e as recomendações relacionadas com a emissão da carta de acordo.
 
-3. preparação e planeamento da investigação;
+c) a autoridade competente deve confirmar por escrito ao requerente todas as constatações efetuadas durante a verificação. Para a certificação inicial, todos as constatações devem ser corrigidas, a contento da autoridade competente, antes de o certificado poder ser emitido.
 
-4. análise da documentação (manual, procedimentos, etc.);
+d) se verificar a contento que o requerente cumpre todos os requisitos aplicáveis, a autoridade competente emitirá a carta de acordo (Formulário 65 da EASA, ver apêndice XI).
 
-5. auditorias e inspeção;
+e) a carta de acordo deve incluir o âmbito de aplicação do acordo, uma data de cessação e, se for caso disso, as limitações adequadas.
 
-6. acompanhamento das medidas corretivas; e
+f) o prazo de validade da carta de acordo não deve exceder um ano.
 
-7. recomendação para a emissão, alteração, suspensão ou revogação da carta de acordo.
+a) a autoridade competente deve estabelecer um sistema para analisar as constatações em função da sua relevância para a segurança.
 
-a) Sempre que, no decurso de auditorias ou por outros meios, a autoridade competente constatar, de forma objetiva, uma situação de não conformidade, que revela que o titular de uma carta de acordo não cumpre os requisitos aplicáveis da secção A do presente anexo, essa constatação deve ser classificada de acordo com as disposições do ponto 21.A.125B, alínea a).
+b) nos casos de não conformidade significativa com os requisitos aplicáveis do Regulamento (UE) 2018/1139 e seus atos delegados e de execução, com os procedimentos e manuais da entidade ou com os termos da carta de acordo, que baixe o nível de segurança ou gere um risco grave para a segurança dos voos, a autoridade competente deve emitir uma constatação de nível 1.
 
-b) A autoridade competente deve tomar as seguintes medidas:
+1. A não concessão de acesso por parte da autoridade competente às instalações da entidade, referidas no ponto 21.A.9, nas horas normais de funcionamento e após dois pedidos escritos;
 
-1. no caso de uma constatação de nível 1, a autoridade competente deve tomar medidas imediatas para limitar, suspender ou revogar, total ou parcialmente, a carta de acordo, em função da gravidade da constatação, até que a entidade aplique as medidas corretivas adequadas;
+2. A obtenção da carta de acordo ou a manutenção da sua validade mediante a falsificação das provas documentais apresentadas; e ainda
 
-2. no caso de uma constatação de nível 2, a autoridade competente deve conceder um prazo para adoção de medidas corretivas, adequado à natureza da constatação, que não deve exceder três meses. Em determinadas circunstâncias, findo o referido prazo e dependendo da natureza das constatações, a autoridade competente pode prorrogar o prazo de três meses, desde que seja apresentado um plano de ação corretiva satisfatório.
+3. A adoção de práticas comprovadamente irregulares ou a utilização fraudulenta da carta de acordo.
 
-c) Em caso de incumprimento do calendário estabelecido pela autoridade competente, esta toma medidas para suspender total ou parcialmente a carta de acordo.
+c) nos casos de não conformidade com os requisitos aplicáveis do Regulamento (UE) 2018/1139 e seus atos delegados e de execução, com os procedimentos e manuais da entidade ou com os termos da carta de acordo, que baixe o nível de segurança ou gere um risco grave para a segurança dos voos, que não seja classificada como uma constatação de nível 1, a autoridade competente deve emitir uma constatação de nível 2.
 
-a) Sempre que a autoridade competente confirmar que o fabricante satisfaz os requisitos aplicáveis da secção A, subparte F, emite no devido prazo uma carta de acordo mediante prova de conformidade dos produtos, peças ou equipamentos individuais (ver apêndice XI, formulário 65 da AESA).
+d) se, durante a supervisão, ou por qualquer outro meio, for detetada uma constatação, a autoridade competente, sem prejuízo de qualquer medida adicional exigida pelo Regulamento (UE) 2018/1139 e seus atos delegados e de execução, deve comunicar essa constatação por escrito à entidade e exigir a tomada de medidas corretivas para resolver os casos de não conformidade identificados. Sempre que uma constatação de nível 1 estiver diretamente relacionada com uma aeronave, a autoridade competente deve informar o Estado em que a aeronave foi registada.
 
-b) Na carta de acordo, devem ser especificados o âmbito do acordo, o prazo de validade e, caso aplicável, as receção limitações relativas à autorização.
+1. No caso das constatações de nível 1, a autoridade competente deve tomar medidas imediatas e adequadas para proibir ou limitar as atividades da entidade em causa e, se for caso disso, revogar, restringir ou suspender, total ou parcialmente, a carta de acordo, conforme o grau de gravidade da constatação de nível 1, até que a entidade aplique medidas corretivas adequadas.
 
-c) O prazo de validade da carta de acordo não deve exceder um ano.
+2. No caso das constatações de nível 2, a autoridade competente deve:
+
+i) conceder à entidade um prazo para a aplicação de medidas corretivas que seja adequado à natureza da constatação, que não deverá, em caso algum, inicialmente, ser superior a três meses. Este prazo começa a contar a partir da data da comunicação escrita da constatação à entidade, solicitando a adoção de medidas corretivas para resolver o incumprimento constatado. No final deste período, e tendo em conta a natureza da constatação, o prazo pode ser prorrogado por mais três meses, sujeito à apresentação de um plano de medidas corretivas satisfatório, aprovado pela autoridade competente,
+
+ii) avaliar o plano de medidas corretivas e execução proposto pela entidade, e se a avaliação concluir que são suficientes para resolver os casos de não conformidade, aceitá-los,
+
+iii) se uma entidade não apresentar um plano de medidas corretivas aceitável ou não aplicar as medidas corretivas no prazo acordado ou prorrogado pela autoridade competente, o grau de gravidade da constatação aumenta para o nível 1 e são tomadas as medidas previstas na alínea f), ponto 1, subalínea i);
+
+e) a autoridade competente pode emitir observações relativamente a quaisquer dos seguintes casos que não exijam constatações de nível 1 ou 2:
+
+1. Relativamente a qualquer elemento cujo desempenho tenha sido avaliado como ineficaz;
+
+2. Se se tiver constatado que um elemento pode suscitar um incumprimento nos termos das alíneas b) ou c);
+
+3. Se as sugestões ou melhorias forem de interesse para o desempenho global da organização em matéria de segurança.
 
 A autoridade competente mantém válida a carta de acordo desde que:
 
@@ -270,107 +364,129 @@ a) Todas as alterações a uma carta de acordo devem ser objeto de investigaçã
 
 b) Sempre que a autoridade competente confirmar que os requisitos da secção A, subparte F, continuam a ser cumpridos, deve efetuar as devidas alterações à carta de acordo.
 
-a) A limitação, suspensão ou revogação de uma carta de acordo deve ser notificada por escrito ao seu titular. A autoridade competente deve expor os motivos da limitação, suspensão ou revogação e informar o titular da carta de acordo dos direitos de recurso que lhe assistem.
+a) a Agência elabora os meios de conformidade aceitáveis («AMC») que podem ser utilizados para estabelecer a conformidade com o Regulamento (UE) 2018/1139 e com os seus atos delegados e de execução.
 
-b) Em caso de suspensão, a carta de acordo só pode ser revalidada após ter sido confirmada a conformidade com os requisitos da secção A, subparte F.
+b) podem ser utilizados meios de conformidade alternativos para estabelecer a conformidade com o presente regulamento.
 
-a) A autoridade competente deve criar um sistema de arquivamento de registos, que permita efetuar o rastreio adequado de cada processo relativo à emissão, revalidação, alteração, suspensão ou revogação de cada carta de acordo.
+c) as autoridades competentes informam a Agência de quaisquer meios de conformidade alternativos utilizados pelas organizações sob a sua supervisão ou por elas próprias para estabelecer a conformidade com o presente regulamento.
 
-b) Os registos devem conter, no mínimo, os seguintes elementos:
+a) ao receber um pedido de emissão inicial de um certificado para uma entidade de produção, a autoridade competente deve verificar se a mesma cumpre os requisitos aplicáveis.
 
-1. a documentação fornecida pelo requerente ou titular de uma carta de acordo;
+b) deve ser convocada, pelo menos uma vez durante a investigação para certificação inicial, uma reunião com o administrador responsável do requerente, a fim de assegurar que essa pessoa compreende o seu papel e responsabilidade.
 
-2. os documentos elaborados durante as ações de investigação e inspeção, nos quais estejam averbadas as atividades e os resultados finais dos elementos especificados no ponto 21.B.120;
+c) a autoridade competente deve registar todas as constatações emitidas, as medidas de encerramento e as recomendações para o certificado de aprovação da entidade de produção.
 
-3. a carta de acordo, incluindo eventuais alterações; e
+d) a autoridade competente deve confirmar por escrito ao requerente todas as constatações efetuadas durante a verificação. Para a certificação inicial, todos as constatações devem ser corrigidas, a contento da autoridade competente, antes de o certificado poder ser emitido.
 
-4. as atas das reuniões realizadas com o fabricante.
+e) se considerar que o requerente cumpre todos os requisitos aplicáveis, a autoridade competente emite o certificado de aprovação da entidade de produção (Formulário 55 da EASA, ver apêndice X).
 
-c) Os registos devem ser conservados durante um período mínimo de seis anos após a expiração do prazo da carta de acordo.
+f) o número de referência deve ser incluído no formulário 55 da AESA da forma especificada pela Agência.
 
-d) A autoridade competente deve igualmente conservar os registos de todas as declarações de conformidade (ver apêndice VIII, formulário 52 da AESA) e de todos os certificados de aptidão para voo (ver apêndice I, formulário 1 da AESA) por si validados.
+g) o certificado será emitido por prazo indeterminado. As prerrogativas e o âmbito das atividades que a entidade está autorizada a realizar, incluindo quaisquer limitações aplicáveis, são especificados nos termos de certificação anexos ao certificado.
 
-a) A autoridade competente deve nomear uma equipa de certificação de entidade de produção para cada requerente ou titular de uma certificação de entidade de produção, para assumir todas as tarefas necessárias relacionadas com a certificação em causa. Essa equipa é constituída por um chefe de equipa que orientar e liderar a equipa de certificação e, caso necessário, um ou vários membros. O chefe de equipa presta contas ao administrador responsável mencionado no ponto 21.B.25, alínea b), subalínea 2), sobre a sua atividade.
+a) a autoridade competente verifica:
 
-b) A autoridade competente deve efetuar todas as investigações necessárias sobre os requerentes ou titulares de uma certificação de entidade de produção, por forma a fundamentar as recomendações para a emissão, revalidação, alteração, suspensão ou revogação da certificação.
+1. A conformidade com os requisitos aplicáveis às entidades, antes da emissão do certificado de aprovação da organização de produção;
 
-c) A autoridade competente deve elaborar, no âmbito dos seus procedimentos documentados, procedimentos relativos à investigação de uma certificação de entidade de produção, que devem abranger, no mínimo, os seguintes aspetos:
+2. O cumprimento permanente dos requisitos aplicáveis pelas entidades por si certificadas;
 
-1. análise dos pedidos recebidos;
+3. A implementação de medidas de segurança adequadas previstas pela autoridade competente, nos termos do ponto 21.B.20, alíneas c) e d).
 
-2. constituição da equipa de certificação da entidade de produção;
+b) essa verificação deve:
 
-3. preparação e planeamento da investigação;
+1. Apoiar-se na documentação especificamente destinada a fornecer ao pessoal responsável pela supervisão orientações para o exercício das suas funções;
 
-4. análise da documentação (manual da entidade de produção, procedimentos, etc.);
+2. Fornecer às pessoas e entidades interessadas os resultados das atividades de supervisão;
 
-5. auditorias;
+3. Basear-se em avaliações, auditorias e inspeções, incluindo, se necessário, inspeções sem aviso prévio;
 
-6. acompanhamento das medidas corretivas;
+4. Fornecer à autoridade competente os elementos de prova indispensáveis, caso seja necessário tomar medidas adicionais, incluindo as previstas no ponto 21.B.225.
 
-7. recomendação para a emissão, alteração, suspensão ou revogação de uma certificação de entidade de produção;
+c) a autoridade competente deve definir o âmbito da supervisão definida nas alíneas a) e b) deve ter em conta os resultados das atividades de supervisão anteriores, assim como as prioridades no domínio da segurança.
 
-8. supervisão contínua.
+d) se as instalações de uma organização estiverem localizadas em mais do que um Estado, a autoridade competente, tal como definida no ponto 21.1, pode acordar em que as tarefas de supervisão sejam desempenhadas pela(s) autoridade(s) competente(s) do(s) Estado(s)-Membro(s) onde as instalações estão localizadas, ou pela Agência no caso de instalações situadas fora de um território pelo qual os Estados-Membros sejam responsáveis ao abrigo da Convenção de Chicago. Qualquer entidade que seja visada por essa autorização deve ser informada da sua existência e do seu âmbito de aplicação.
 
-a) Sempre que, no decurso de auditorias ou por outros meios, a autoridade competente constatar, de forma objetiva, uma situação de não conformidade, que revela que o titular da certificação de entidade de produção não cumpre os requisitos aplicáveis da secção A do presente anexo, essa constatação deve ser classificada de acordo com as disposições do ponto 21.A.158, alínea a).
+e) no caso de quaisquer atividades de supervisão realizadas em instalações situadas num Estado-Membro diferente daquele em que a organização tem o seu estabelecimento principal, a autoridade competente, na aceção do ponto 21.1, deve informar a autoridade competente desse Estado-Membro antes de proceder a qualquer auditoria ou inspeção no local das instalações.
 
-b) A autoridade competente toma as seguintes medidas:
+f) a autoridade competente deve coligir e tratar todas as informações consideradas necessárias para a realização de atividades de supervisão.
 
-1. no caso de uma constatação de nível 1, a autoridade competente toma medidas imediatas para limitar, suspender ou revogar a certificação de entidade de produção, total ou parcialmente, conforme a gravidade da constatação, até que a entidade aplique as medidas corretivas adequadas;
+a) a autoridade competente deve estabelecer e manter um programa de supervisão que inclua as atividades de supervisão previstas no ponto 21.B.221, alínea a).
 
-2. no caso de uma constatação de nível 2, a autoridade competente concede um prazo para adoção de medidas corretivas, adequado à natureza da constatação, que não deve exceder três meses. Em determinadas circunstâncias, findo o referido prazo e dependendo da natureza das constatações, a autoridade competente pode prorrogar o prazo de três meses, desde que seja apresentado um plano de ação corretiva satisfatório.
+b) o programa de supervisão deve ter em conta a natureza específica da entidade, a complexidade das suas atividades e os resultados de atividades de certificação e/ou de supervisão anteriores, e basear-se na avaliação dos riscos conexos. O programa deve incluir, no quadro de cada ciclo de planeamento da supervisão:
 
-c) Em caso de incumprimento do prazo estabelecido pela autoridade competente, esta toma medidas para suspender total ou parcialmente a certificação.
+1. Avaliações, auditorias e inspeções, incluindo, se for caso disso:
 
-a) Sempre que a autoridade competente confirmar que a entidade de produção satisfaz os requisitos aplicáveis da secção A, subparte G, emite no devido prazo uma certificação de entidade de produção (ver apêndice X, formulário 55 da AESA).
+i) avaliações do sistema de gestão e auditorias dos processos,
 
-b) O número de referência deve ser incluído no formulário 55 da AESA da forma especificada pela Agência.
+ii) auditorias de produtos a uma amostra relevante dos produtos, peças e equipamentos abrangidos pelo âmbito de aplicação da entidade,
 
-a) Para justificar a manutenção da certificação da entidade de produção, a autoridade competente deve efetuar uma supervisão contínua, por forma a:
+iii) amostragem do trabalho realizado, e ainda
 
-1. verificar se o sistema de qualidade do titular de uma certificação de entidade de produção cumpre os requisitos da secção A, subparte G;
+iv) inspeções sem aviso prévio;
 
-2. verificar se o titular da certificação de entidade de produção opera em conformidade com o respetivo manual;
+2. Reuniões entre o administrador responsável e a autoridade competente para assegurar que ambos se mantêm informados sobre questões importantes.
 
-3. verificar a eficiência dos procedimentos especificados no manual da entidade de produção; e
+c) o ciclo de planeamento da supervisão não deve exceder 24 meses.
 
-4. monitorizar, através de um processo de amostragem, as características dos produtos, peças ou equipamentos.
+d) não obstante a alínea c), o ciclo de planeamento da supervisão pode ser alargado até 36 meses, se a autoridade competente tiver concluído que, nos 24 meses anteriores:
 
-b) A supervisão contínua deve ser efetuada em conformidade com as disposições do ponto 21.B.220.
+1. A organização demonstrou ser capaz de identificar eficazmente os perigos para a segurança da aviação e de gerir os riscos associados;
 
-c) A autoridade competente deve assegurar, através de um supervisão contínua devidamente planificada, que as certificações de entidades de produção são sujeitas a uma revisão completa para verificar se satisfazem os requisitos do presente anexo durante um período de 24 meses. A supervisão contínua pode consistir em várias ações de investigação realizadas durante esse período. O número de auditorias pode variar em função da complexidade da organização, do número de instalações e do grau de importância da produção. O titular de uma certificação de entidade de produção deve, no mínimo, uma vez por ano, ser sujeito a um controlo pela autoridade competente, no âmbito da supervisão contínua.
+2. A entidade demonstrou continuamente a conformidade com os pontos 21.A.147 e 21.A.148 e tem pleno controlo de todas as alterações ao sistema de gestão da produção;
 
-a) A autoridade competente deve monitorizar todas as pequenas alterações introduzidas numa certificação, mediante controlos efetuados no âmbito da supervisão contínua.
+3. Não foram emitidas constatações de nível 1;
 
-b) Sempre que necessário, a autoridade competente deve efetuar as investigações previstas no ponto 21.B.220, relativamente a quaisquer pequenas alterações introduzidas numa certificação de entidade de produção ou no respetivo requerimento pelo seu titular, que incidam sobre o âmbito e os termos da certificação.
+4. Todas as medidas corretivas foram implementadas no prazo aceite ou prorrogado pela autoridade competente, conforme definido no ponto 21.B.225.
 
-c) Quando a autoridade confirmar que os requisitos da secção A, subparte G, continuam a ser cumpridos, deve efetuar as devidas alterações à certificação da entidade de produção.
+e) se ficar comprovado que a organização apresenta um nível de desempenho inferior em matéria de segurança, o ciclo de planeamento da supervisão pode ser mais curto.
 
-a) No caso de uma constatação de nível 1 ou 2, a autoridade competente deve suspender ou revogar total ou parcialmente uma certificação de entidade de produção nos seguintes casos:
+f) o programa de supervisão deve incluir registos das datas previstas das avaliações, auditorias, inspeções e reuniões, bem como da sua execução.
 
-1. no caso de uma constatação de nível 1, a certificação de entidade de produção deve ser imediatamente limitada ou suspensa. Se a entidade de produção titular da certificação não estiver em conformidade com o disposto no ponto 21.A.158, alínea c), subalínea 1), a certificação em questão deve ser revogada;
+g) após a conclusão de cada ciclo de planeamento da supervisão, a autoridade competente apresentará um relatório de recomendação sobre a continuação da certificação, refletindo os resultados da supervisão.
 
-2. no caso de uma constatação de nível 2, a autoridade competente estabelece as restrições a aplicar ao âmbito de aplicação da aprovação mediante suspensão temporária da certificação da entidade de produção ou receção partes. Se o titular da carta de acordo não estiver em conformidade com o disposto no ponto 21.A.158B, alínea c), subalínea 2), a certificação da entidade de produção é revogada.
+a) a autoridade competente deve estabelecer um sistema para analisar as constatações em função da sua relevância para a segurança.
 
-b) A limitação, suspensão ou revogação de uma certificação de entidade de produção deve ser comunicada por escrito ao respetivo titular. A autoridade competente deve especificar os motivos que a levaram a tomar tal decisão e informar o titular de uma certificação de entidade de produção sobre os direitos de recurso que lhe assistem.
+b) nos casos de não conformidade significativa com os requisitos aplicáveis do Regulamento (UE) 2018/1139 e seus atos delegados e de execução, com os procedimentos e manuais da entidade ou com o certificado, incluindo os termos de aprovação, que baixe o nível de segurança ou gere um risco grave para a segurança dos voos, a autoridade competente deve emitir uma constatação de nível 1.
 
-c) Sempre que uma certificação de entidade de produção tenha sido suspensa, só pode ser revalidada após ter sido confirmada a conformidade com os requisitos da secção A, subparte G.
+1. A não concessão de acesso por parte da autoridade competente às instalações da entidade, referidas no ponto 21.A.9, nas horas normais de funcionamento e após dois pedidos escritos;
 
-a) A autoridade competente deve criar um sistema de arquivamento de registos, que permita efetuar o rastreio adequado de cada processo relativo à emissão, revalidação, alteração, suspensão ou revogação de cada certificação de entidade de produção.
+2. A obtenção do certificado de aprovação da entidade de produção ou a manutenção da sua validade através da falsificação das provas documentais apresentadas;
 
-b) Os registos devem conter, no mínimo, os seguintes elementos:
+3. A adoção de práticas comprovadamente irregulares ou a utilização fraudulenta do certificado de aprovação da entidade de produção; e ainda
 
-1. a documentação fornecida pelo requerente ou titular de um certificado de certificação de entidade de produção;
+4. A não nomeação de um administrador responsável nos termos do ponto 21.A.245, alínea a).
 
-2. os documentos elaborados durante as ações de investigação, nos quais estejam averbadas as atividades e os resultados finais dos elementos especificados no ponto 21.B.220, incluindo as constatações efetuadas em conformidade com o ponto 21.B.225;
+c) nos casos de não conformidade com os requisitos aplicáveis do Regulamento (UE) 2018/1139 e seus atos delegados e de execução, com os procedimentos e manuais da entidade, ou com o certificado, incluindo os termos de aprovação, que baixe o nível de segurança ou gere um risco grave para a segurança dos voos, que não seja classificada como uma constatação de nível 1, a autoridade competente deve emitir uma constatação de nível 2.
 
-3. o programa de supervisão contínua, incluindo os registos das investigações efetuadas;
+d) se, durante a supervisão ou por qualquer outro meio, for detetada uma constatação, a autoridade competente, sem prejuízo de qualquer medida adicional exigida pelo Regulamento (UE) 2018/1139 e seus atos delegados e de execução, deve comunicar essa constatação por escrito à entidade e exigir a tomada de medidas corretivas para resolver os casos de não conformidade identificados. Sempre que uma constatação de nível 1 estiver diretamente relacionada com uma aeronave, a autoridade competente deve informar o Estado em que a aeronave foi registada.
 
-4. a certificação da entidade de produção, incluindo eventuais alterações;
+1. No caso das constatações de nível 1, a autoridade competente deve tomar medidas imediatas e adequadas para proibir ou limitar as atividades da entidade em causa e, se for caso disso, revogar, restringir ou suspender, total ou parcialmente, o certificado de aprovação da organização de produção, conforme o grau de gravidade da constatação de nível 1, até que a entidade aplique medidas corretivas adequadas.
 
-5. as atas das reuniões realizadas com o titular da certificação de entidade de produção.
+2. No caso das constatações de nível 2, a autoridade competente deve:
 
-c) Os registos devem ser conservados durante um período mínimo de seis anos.
+i) conceder à entidade um prazo para aplicação de medidas corretivas adequado à natureza da constatação, que não deverá, em caso algum, inicialmente, ser superior a três meses. Este prazo começa a contar a partir da data da comunicação escrita da constatação à entidade, solicitando a adoção de medidas corretivas para resolver a não conformidade constatada. No final deste período, e tendo em conta a natureza da constatação, o prazo pode ser prorrogado por mais três meses, sujeito à apresentação de um plano de medidas corretivas satisfatório, aprovado pela autoridade competente,
+
+ii) avaliar o plano de medidas corretivas e execução proposto pela entidade, e se a avaliação concluir que são suficientes para resolver os casos de não conformidade, aceitá-los,
+
+iii) se uma entidade não apresentar um plano de medidas corretivas aceitável ou não aplicar as medidas corretivas no prazo acordado ou prorrogado pela autoridade competente, o grau de gravidade da constatação aumenta para o nível 1 e são tomadas as medidas previstas na alínea d), ponto 1.
+
+e) a autoridade competente pode emitir observações relativamente a qualquer dos seguintes casos que não exijam constatações de nível 1 ou 2:
+
+1. Relativamente a qualquer elemento cujo desempenho tenha sido avaliado como ineficaz; ou
+
+2. Se se tiver constatado que um elemento pode causar um incumprimento nos termos das alíneas b) ou c); ou
+
+3. Se as sugestões ou melhorias forem de interesse para o desempenho global da organização em matéria de segurança.
+
+a) ao receber um pedido de alterações significativas ao sistema de gestão da produção, a autoridade competente deve verificar, previamente à certificação, se a entidade cumpre os requisitos aplicáveis constantes do presente anexo.
+
+b) a autoridade competente deve estabelecer as condições de funcionamento da entidade durante a avaliação das alterações, salvo se a mesma concluir pela necessidade de suspensão do certificado da entidade de produção.
+
+c) caso considere que a entidade cumpre os requisitos aplicáveis, a autoridade competente aprova as alterações.
+
+d) sem prejuízo de eventuais medidas de execução adicionais, sempre que a entidade introduzir alterações significativas no sistema de gestão da produção sem a aprovação da autoridade competente nos termos da alínea c), a autoridade competente deve considerar a necessidade de suspender, restringir ou revogar o certificado da entidade.
+
+e) em caso de alterações não significativas introduzidas no sistema de gestão da produção, a autoridade competente deve incluir a revisão dessas alterações na sua supervisão contínua, em conformidade com os princípios estabelecidos no ponto 21.B.221. Se for detetado qualquer incumprimento, a autoridade competente deve notificar a entidade, solicitar novas alterações e agir em conformidade com o ponto 21.B.225.
 
 a) A autoridade competente do Estado-Membro de registo deve efetuar todas as investigações necessárias sobre os requerentes ou titulares de um certificado de aeronavegabilidade, por forma a fundamentar a emissão, revalidação, alteração, suspensão ou revogação do certificado ou licença.
 
@@ -454,22 +570,6 @@ b) No caso das aeronaves que não satisfazem os requisitos essenciais previstos 
 
 c) As limitações de utilização devem ser associadas aos certificados de aeronavegabilidade restritos, incluindo as restrições de espaço aéreo, na medida do necessário, de modo a ter em conta os desvios aos requisitos essenciais em matéria de aeronavegabilidade especificados no Regulamento (CE) n.º 216/2008.
 
-a) Quando haja provas de incumprimento de qualquer das condições especificadas no ponto 21.A.181, alínea a), a autoridade competente do Estado-Membro de registo suspende ou revoga o certificado de aeronavegabilidade.
-
-b) Ao emitir a notificação da suspensão ou revogação de um certificado de aeronavegabilidade ou de um certificado de aeronavegabilidade restrito, a autoridade competente do Estado-Membro de registo deve expor os motivos da suspensão ou revogação e informar o titular do certificado dos direitos de recurso que lhe assistem.
-
-a) A autoridade competente do Estado-Membro de registo deve criar um sistema de arquivamento de registos, que permita efetuar o rastreio adequado de cada processo relativo à emissão, revalidação, alteração, suspensão ou revogação de cada certificado de aeronavegabilidade.
-
-b) Os registos devem conter, no mínimo, os seguintes elementos:
-
-1. a documentação fornecida pelo requerente;
-
-2. os documentos elaborados durante as ações de investigação, nos quais estejam averbadas as atividades e os resultados finais dos elementos especificados no ponto 21.B.320, alínea b); e
-
-3. uma cópia do certificado ou licença, incluindo eventuais alterações.
-
-c) Os registos devem ser conservados durante um período mínimo de seis anos, a contar da data em que o certificado deixou de constar no registo nacional.
-
 a) A autoridade competente do Estado-Membro de registo deve efetuar todas as investigações necessárias sobre os requerentes ou titulares de um certificado de ruído, por forma a fundamentar a emissão, revalidação, alteração, suspensão ou revogação do certificado ou licença.
 
 b) A autoridade competente do Estado-Membro de registo deve elaborar, no âmbito dos seus procedimentos documentados, procedimentos de avaliação que devem abranger, no mínimo, os seguintes aspetos:
@@ -482,23 +582,119 @@ b) A autoridade competente do Estado-Membro de registo deve elaborar, no âmbito
 
 A autoridade competente do Estado-Membro de registo deve, no devido prazo e conforme necessário, emitir ou alterar certificados de ruído (ver apêndice VII, formulário 45 da AESA) sempre que estejam cumpridos os requisitos da secção A, subparte I.
 
-a) Sempre que as condições especificadas no ponto 21.A.211, alínea a) não sejam cumpridas, a autoridade competente do Estado-Membro de registo suspende ou revoga o certificado de ruído.
+a) Ao receber um pedido de emissão inicial de um certificado de aprovação como entidade de projeto, a autoridade competente deve verificar se a mesma cumpre os requisitos aplicáveis.
 
-b) Sempre que emitir uma notificação de suspensão ou revogação de um certificado de ruído, a autoridade competente do Estado-Membro de registo deve expor os motivos da suspensão ou revogação em causa e informar o titular do respetivo certificado sobre os direitos de recurso que lhe assistem.
+b) Deve ser convocada, pelo menos uma vez durante a investigação para certificação inicial, uma reunião com o administrador responsável da entidade de projeto, a fim de assegurar que essa pessoa compreende o seu papel e responsabilidade.
 
-a) A autoridade competente do Estado-Membro de registo deve criar um sistema de arquivamento de registos, com critérios mínimos de conservação, que permita efetuar o rastreio adequado de cada processo relativo à emissão, revalidação, alteração, suspensão ou revogação de cada certificado de ruído.
+c) A autoridade competente deve registar todas as constatações emitidas, as medidas de encerramento e as recomendações relacionadas com a emissão do certificado de aprovação como entidade de projeto.
 
-b) Os registos devem conter, no mínimo, os seguintes elementos:
+d) A autoridade competente deve confirmar por escrito ao requerente todas as constatações efetuadas durante a verificação. Para a certificação inicial, todos as constatações devem ser corrigidas, a contento da autoridade competente, antes de o certificado de aprovação como entidade de projeto poder ser emitido.
 
-1. a documentação fornecida pelo requerente;
+e) Se considerar que o requerente cumpre todos os requisitos aplicáveis, a autoridade competente emite o certificado de aprovação como entidade de projeto.
 
-2. os documentos elaborados durante as ações de investigação, nos quais estejam averbadas as atividades e os resultados finais dos elementos especificados no ponto 21.B.420, alínea b);
+f) O número de referência deve ser incluído no certificado de aprovação como entidade de projeto da forma especificada pela Agência.
 
-3. uma cópia do certificado, incluindo eventuais alterações.
+g) O prazo de validade do certificado é ilimitado. As prerrogativas e o âmbito das atividades que a entidade de projeto fica aprovada a realizar, incluindo quaisquer limitações aplicáveis, são especificados nos termos de certificação anexos ao certificado.
 
-c) Os registos devem ser conservados durante um período mínimo de seis anos, a contar da data em que o certificado deixarem de constar do registo nacional.
+A autoridade competente deve verificar se as entidades certificadas continuam a cumprir os requisitos aplicáveis.
 
-Devem ser aplicados os procedimentos administrativos estabelecidos pela Agência.
+a) A verificação deve:
+
+1. Apoiar-se na documentação especificamente destinada a fornecer ao pessoal responsável pela supervisão orientações para o exercício das suas funções;
+
+2. Fornecer às entidades interessadas os resultados das atividades de supervisão;
+
+3. Basear-se em avaliações, auditorias e inspeções, incluindo, se necessário, inspeções sem aviso prévio;
+
+4. Fornecer à autoridade competente os elementos de prova indispensáveis, caso seja necessário tomar medidas adicionais, incluindo as previstas no ponto 21.B.433.
+
+b) A autoridade competente deve definir o âmbito da supervisão prevista na alínea a) tendo em conta os resultados das atividades de supervisão anteriores, assim como as prioridades no domínio da segurança.
+
+c) A autoridade competente deve recolher e processar todas as informações que considerar úteis para a atividade de supervisão.
+
+a) A autoridade competente deve estabelecer e manter um programa de supervisão que inclua as atividades de supervisão previstas para o cumprimento do ponto 21.B.431, alínea a).
+
+b) O programa de supervisão deve ter em conta a natureza específica da entidade, a complexidade das suas atividades e os resultados de atividades de certificação e/ou de supervisão anteriores, e basear-se na avaliação dos riscos conexos. O programa deve incluir, no quadro de cada ciclo de planeamento da supervisão:
+
+1. Avaliações, auditorias e inspeções, incluindo, se for caso disso:
+
+i) avaliações do sistema de gestão e auditorias dos processos;
+
+ii) auditorias de produtos a uma amostra relevante do projeto e da certificação dos produtos, peças e equipamentos abrangidos pelo âmbito de aplicação das atividades da entidade;
+
+iii) amostragem do trabalho realizado;
+
+iv) inspeções sem aviso prévio;
+
+2. Reuniões entre a direção da organização de formação e a autoridade competente para assegurar que ambas se mantêm informadas sobre questões importantes.
+
+c) O ciclo de planeamento da supervisão não deve exceder 24 meses.
+
+d) Não obstante a alínea c), o ciclo de planeamento da supervisão pode ser alargado até 36 meses, se a autoridade competente tiver concluído que, nos 24 meses anteriores:
+
+1. A entidade demonstrou ser capaz de identificar eficazmente os perigos para a segurança da aviação e de gerir os riscos associados;
+
+2. A entidade demonstrou continuamente a conformidade com o ponto 21.A.147 e tem pleno controlo de todas as alterações ao sistema de gestão da produção;
+
+3. Não foram emitidas constatações de nível 1;
+
+4. Todas as medidas corretivas foram implementadas no prazo aceite ou prorrogado pela autoridade competente, conforme definido no ponto 21.B.433, alínea d).
+
+e) Se ficar comprovado que a organização apresenta um nível de desempenho inferior em matéria de segurança, o ciclo de planeamento da supervisão pode ser mais curto.
+
+f) O programa de supervisão deve incluir registos das datas previstas das avaliações, auditorias, inspeções e reuniões, bem como da sua execução efetiva.
+
+g) Após a conclusão de cada ciclo de planeamento da supervisão, a autoridade competente apresentará um relatório de recomendação sobre a continuação da certificação, refletindo os resultados da supervisão.
+
+a) A autoridade competente deve estabelecer um sistema para analisar as constatações em função da sua relevância para a segurança.
+
+b) Nos casos de não conformidade detetada com os requisitos aplicáveis do Regulamento (UE) 2018/1139 e seus atos delegados e de execução, com os procedimentos e manuais da entidade ou com o certificado da entidade de projeto, incluindo os termos de certificação, suscetível de ocasionar não conformidades não controladas e um risco potencial para a segurança, a autoridade competente deve emitir uma constatação de nível 1.
+
+1. A não concessão de acesso por parte da autoridade competente às instalações da entidade, referidas no ponto 21.A.9, nas horas normais de funcionamento e após dois pedidos escritos;
+
+2. A obtenção do certificado de aprovação como entidade de projeto ou a manutenção da sua validade através da falsificação das provas documentais apresentadas;
+
+3. A adoção de práticas comprovadamente irregulares ou a utilização fraudulenta do certificado de aprovação como entidade de projeto;
+
+4. A não nomeação de um responsável da entidade de projeto, nos termos do ponto 21.A.245, alínea a).
+
+c) Nos casos de não conformidade com os requisitos aplicáveis do Regulamento (UE) 2018/1139 e seus atos delegados e de execução, com os procedimentos e manuais da entidade ou com o certificado da entidade, incluindo os termos de certificação, que baixe o nível de segurança ou gere um risco grave para a segurança dos voos, que não seja classificada como constatação de nível 1, a autoridade competente deve emitir uma constatação de nível 2.
+
+d) Se, durante a supervisão, ou por qualquer outro meio, for detetada uma constatação, a autoridade competente, sem prejuízo de qualquer medida adicional exigida pelo Regulamento (UE) 2018/1139 e seus atos delegados e de execução, deve comunicar essa constatação por escrito à entidade e exigir a tomada de medidas corretivas para resolver os casos de não conformidade identificados. Sempre que uma constatação de nível 1 estiver diretamente relacionada com um produto, a autoridade competente deve informar a autoridade competente do Estado-Membro em que a aeronave foi registada.
+
+1. No caso das constatações de nível 1, a autoridade competente deve:
+
+i) conceder à entidade um prazo para aplicação de medidas corretivas adequado à natureza da constatação, que não deverá, em caso algum, ser superior a 21 dias úteis. Este prazo começa a contar a partir da data da comunicação escrita da constatação à entidade, solicitando a adoção de medidas corretivas para resolver o incumprimento constatado.
+
+ii) avaliar o plano de medidas corretivas e execução proposto pela entidade, e se concluir que são suficientes para resolver os casos de não conformidade, aceitá-los;
+
+iii) se a organização não apresentar um plano de medidas corretivas aceitável, ou não executar as medidas corretivas dentro do prazo aceite pela autoridade competente, tomar medidas imediatas e adequadas para proibir ou limitar as atividades da organização envolvida e, se for caso disso, tomar medidas para revogar o certificado de aprovação como entidade de projeto ou para o limitar ou suspender, no todo ou em parte, em função da extensão da constatação de nível 1, até que a entidade tome as medidas corretivas adequadas.
+
+2. No caso das constatações de nível 2, a autoridade competente deve:
+
+i) conceder à entidade um prazo para aplicação de medidas corretivas adequado à natureza da constatação, que não deverá, em caso algum, inicialmente, ser superior a 3 meses. Este prazo começa a contar a partir da data da comunicação escrita da constatação solicitando a adoção de medidas corretivas. No final deste período, e tendo em conta a natureza da constatação, o prazo pode ser prorrogado por mais 3 meses, sujeito à apresentação de um plano de medidas corretivas satisfatório, aprovado pela autoridade competente;
+
+ii) avaliar o plano de medidas corretivas e execução proposto pela entidade, e se concluir que são suficientes para resolver os casos de não conformidade, aceitá-los;
+
+iii) se uma entidade não apresentar um plano de medidas corretivas aceitável ou não aplicar as medidas corretivas no prazo acordado ou prorrogado pela autoridade competente, o grau de gravidade da constatação aumenta para o nível 1 e são tomadas as medidas previstas na alínea d), subalínea 1).
+
+e) A autoridade competente pode emitir observações relativamente a qualquer dos seguintes casos que não exijam constatações de nível 1 ou 2:
+
+1. Para qualquer elemento cujo desempenho tenha sido avaliado como ineficaz;
+
+2. Se se tiver constatado que um elemento pode causar um incumprimento nos termos das alíneas b) ou c);
+
+3. Se as sugestões ou melhorias forem de interesse para o desempenho global da entidade em matéria de segurança.
+
+a) Ao receber um pedido de alterações significativas ao sistema de gestão da produção, a autoridade competente deve verificar, previamente à certificação, se a entidade cumpre os requisitos aplicáveis do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução.
+
+b) A autoridade competente deve estabelecer as condições de funcionamento da entidade durante a realização das alterações, salvo se a mesma concluir pela necessidade de suspensão do certificado da entidade.
+
+c) Se considerar que a entidade cumpre os requisitos aplicáveis do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução, a autoridade competente aprova a alteração.
+
+d) Sem prejuízo de eventuais medidas de execução adicionais, sempre que a entidade introduzir alterações significativas no sistema de gestão de projeto sem a aprovação da autoridade competente nos termos da alínea c), a autoridade competente deve considerar a necessidade de suspender, restringir ou revogar o certificado da entidade.
+
+e) Em caso de alterações não significativas introduzidas no sistema de gestão de projeto, a autoridade competente deve incluir a revisão dessas alterações na sua supervisão contínua, em conformidade com os princípios estabelecidos no ponto 21.B.431. Se for detetado qualquer incumprimento, a autoridade competente deve notificar a entidade, solicitar novas alterações e agir em conformidade com o ponto 21.B.433.
 
 Devem ser aplicados os procedimentos administrativos estabelecidos pela Agência.
 
@@ -545,21 +741,5 @@ a) mediante a apresentação dos dados exigidos no ponto 21.A.707; e
 b) se as condições de voo referidas no ponto 21.A.708 tiverem sido aprovadas em conformidade com o ponto 21.A.710; e
 
 c) se considerar, com base nas suas próprias investigações, que podem incluir a realização de inspeções, ou através de procedimentos acordados com o requerente, que a aeronave está em conformidade com a configuração definida antes de voo nos termos do ponto 21.A.708.
-
-a) Quando haja provas de incumprimento de qualquer das condições especificadas no ponto 21.A.723, alínea a), relativamente a uma licença de voo que tenha emitido, a autoridade competente deve revogar essa licença.
-
-b) Ao emitir a notificação de revogação de uma licença de voo, a autoridade competente deve expor os motivos da revogação e informar o titular da licença dos direitos de recurso que lhe assistem.
-
-a) A autoridade competente deve criar um sistema de arquivamento de registos que permita um rastreio adequado de cada processo de emissão ou revogação de uma licença de voo.
-
-b) Os registos devem conter, no mínimo, os seguintes elementos:
-
-1. a documentação fornecida pelo requerente;
-
-2. os documentos elaborados durante as investigações em que estejam averbadas as atividades e os resultados finais dos elementos especificados no ponto 21.B.520, alínea b); e
-
-3. uma cópia da licença de voo.
-
-c) Os registos devem ser conservados durante um período mínimo de seis anos a contar da data de fim de validade da licença.
 
 Devem ser aplicados os procedimentos administrativos estabelecidos pela Agência.
