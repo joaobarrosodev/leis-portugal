@@ -8,4 +8,8 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Artigo 3.º-A — Aquisição de medicamentos](artigo-0003-a.md)
+
 [Artigo 4.º](artigo-0004.md)
+
+[Assinatura](assinatura.md)
