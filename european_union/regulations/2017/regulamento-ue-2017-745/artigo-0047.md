@@ -1,0 +1,13 @@
+###### Artigo 47.º — Contestação da competência dos organismos notificados
+
+1. A Comissão, juntamente com o MDCG, investiga todos os casos em relação aos quais lhe tenham sido comunicadas preocupações quanto ao cumprimento permanente, por parte de um organismo notificado ou de uma ou várias das suas filiais ou subcontratantes, dos requisitos estabelecidos no anexo VII ou das obrigações que lhes incumbem. A Comissão assegura que a autoridade pertinente responsável pelos organismos notificados é informada desse facto e que lhe é dada oportunidade de investigar esses casos.
+
+2. O Estado-Membro notificador faculta à Comissão, a pedido desta, todas as informações relacionadas com a designação do organismo notificado em causa.
+
+3. A Comissão, juntamente com o MDCG, pode dar início, consoante o que for aplicável, ao procedimento de avaliação descrito no artigo 39.º, n.^os^ 3 e 4, caso haja preocupações razoáveis em relação ao cumprimento permanente dos requisitos estabelecidos no anexo VII por um organismo notificado, ou uma filial ou subcontratante do organismo notificado, e caso se considere que a investigação da autoridade responsável pelos organismos notificados não resolveu cabalmente os casos de preocupação, ou mediante pedido da autoridade nacional responsável pelos organismos notificados. A comunicação e o resultado dessa avaliação respeita os princípios estabelecidos no artigo 39.º. Em alternativa, e consoante a severidade do problema, a Comissão, juntamente com o MDCG, pode solicitar que a autoridade responsável pelos organismos notificados permita que, no máximo, dois dos peritos que figuram na lista estabelecida nos termos do artigo 40.º participem numa avaliação *in loco* como parte das atividades de monitorização e fiscalização planeadas nos termos do artigo 44.º e definidas no plano anual de avaliação descrito no artigo 44.º, n.º 4.
+
+4. Sempre que verifique que um organismo notificado deixou de cumprir os requisitos para a sua designação, a Comissão informa o Estado-Membro notificador desse facto e solicita-lhe que tome as medidas corretivas necessárias, incluindo, se necessário, a suspensão, restrição ou retirada da designação.
+
+Se o Estado-Membro não tomar as medidas corretivas necessárias, a Comissão pode, por meio de atos de execução, suspender, restringir ou retirar a designação. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 114.º, n.º 3. A Comissão notifica o Estado-Membro em causa da sua decisão e atualiza a NANDO e o sistema eletrónico referido no artigo 57.º.
+
+5. A Comissão assegura que todas as informações confidenciais obtidas no decurso das suas investigações são tratadas em conformidade.

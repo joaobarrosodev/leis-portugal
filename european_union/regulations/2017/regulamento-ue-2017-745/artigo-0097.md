@@ -1,0 +1,7 @@
+###### Artigo 97.º — Outras não conformidades
+
+1. Se, tendo procedido a uma avaliação nos termos do artigo 94.º, as autoridades competentes de um Estado-Membro verificarem que um dado dispositivo não cumpre os requisitos estabelecidos no presente regulamento, não constituindo porém um risco inaceitável para a saúde ou a segurança dos doentes, utilizadores ou outras pessoas, ou para outros aspetos de proteção da saúde pública, essas mesmas autoridades exigem que o operador económico em causa ponha termo à não conformidade verificada, dentro de um prazo razoável, claramente definido e comunicado ao operador económico, e proporcionado em relação à não conformidade.
+
+2. Se o operador económico não puser termo à não conformidade no prazo referido no n.º 1 do presente artigo, o Estado-Membro em causa toma, sem demora, todas as medidas adequadas para restringir ou proibir a disponibilização do produto no mercado ou para garantir que ele seja recolhido ou retirado do mercado. Esse Estado-Membro informa, sem demora, a Comissão e os outros Estados-Membros dessas medidas através do sistema eletrónico referido no artigo 100.º.
+
+3. A fim de assegurar a aplicação uniforme do presente artigo, a Comissão pode, por meio de atos de execução, especificar as medidas adequadas a tomar pelas autoridades competentes para dar resposta a determinados tipos de não conformidade. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 114.º, n.º 3.

@@ -1,0 +1,9 @@
+###### Artigo 4.º — Estatuto regulamentar dos produtos
+
+1. Sem prejuízo do disposto no artigo 2.º, n.º 2, da Diretiva 2001/83/CE, a pedido devidamente fundamentado de um Estado-Membro, a Comissão, depois de consultar o Grupo de Coordenação dos Dispositivos Médicos criado nos termos do artigo 103.º do presente Regulamento (MDCG, sigla inglesa de *Medical Device Coordination Group*), determina, por meio de atos de execução, se um produto específico, ou uma categoria ou grupo de produtos, está ou não abrangido pela definição de «dispositivo médico» ou de «acessório de um dispositivo médico». Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 114.º, n.º 3, do presente regulamento.
+
+2. A Comissão pode também, por iniciativa própria, depois de consultar o MDCG, decidir, por meio de atos de execução, sobre as questões referidas no n.º 1 do presente artigo. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 114.º, n.º 3.
+
+3. A Comissão assegura que os Estados-Membros partilhem conhecimentos especializados no domínio dos dispositivos médicos, dos dispositivos médicos para diagnóstico *in vitro*, dos medicamentos, das células e tecidos humanos, dos cosméticos, dos biocidas, dos géneros alimentícios e, se necessário, de outros produtos, a fim de determinar o estatuto regulamentar adequado de um produto ou de uma categoria ou grupo de produtos.
+
+4. Ao deliberar sobre o possível estatuto regulamentar enquanto dispositivo dos produtos que envolvam medicamentos, células e tecidos humanos, produtos biocidas ou produtos alimentares, a Comissão assegura um nível adequado de consulta à Agência Europeia de Medicamentos (EMA), à Agência Europeia dos Produtos Químicos (ECHA) e à Autoridade Europeia para a Segurança dos Alimentos (EFSA), consoante as necessidades.

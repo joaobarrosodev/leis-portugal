@@ -1,0 +1,5 @@
+###### Artigo 43.º — Número de identificação e lista dos organismos notificados
+
+1. A Comissão atribui um número de identificação a cada organismo notificado para o qual a notificação tenha sido validada nos termos do artigo 42.º, n.º 11. A Comissão atribui um número de identificação único, mesmo que o organismo seja notificado ao abrigo de vários atos da União. Os organismos notificados nos termos das Diretivas 90/385/CEE e 93/42/CEE mantêm o número de identificação que lhes foi atribuído por força dessas diretivas se tiverem sido validamente designados nos termos do presente regulamento.
+
+2. A Comissão disponibiliza ao público, na NANDO, a lista dos organismos notificados ao abrigo do presente regulamento, incluindo os números de identificação que lhes foram atribuídos, as atividades de avaliação da conformidade definidas no presente regulamento e os tipos de dispositivos para os quais foram notificados. Faculta também essa lista através do sistema eletrónico referido no artigo 57.º. A Comissão assegura a atualização dessa lista.

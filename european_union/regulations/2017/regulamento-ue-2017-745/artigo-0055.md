@@ -1,0 +1,7 @@
+###### Artigo 55.º — Mecanismo de escrutínio das avaliações da conformidade de determinados dispositivos das classes III e IIb
+
+1. Os organismos notificados notificam as autoridades competentes dos certificados que emitiram a dispositivos cuja avaliação da conformidade tenha sido efetuada nos termos do artigo 54.º, n.º 1. Essa notificação, que é feita através do sistema eletrónico a que se refere o artigo 57.º, inclui o resumo da segurança e do desempenho clínico previsto no artigo 32.º, o relatório de análise da avaliação clínica elaborado pelo organismo notificado, as instruções de utilização referidas no anexo I, secção 23.4 e, se for caso disso, o parecer científico dos painéis de peritos a que se refere o anexo IX, secção 5.1 ou o anexo X, secção 6, consoante o que for aplicável. Em caso de divergência de opiniões entre o organismo notificado e os painéis de peritos, deve ser igualmente incluída, uma justificação cabal.
+
+2. Uma autoridade competente e, se for caso disso, a Comissão, pode, com base em preocupações razoáveis, aplicar outros procedimentos em conformidade com os artigos 44.º, 45.º, 46.º, 47.º ou 94.º e, se considerado necessário, tomar medidas adequadas, nos termos dos artigos 95.º e 97.º.
+
+3. O MDCG e, se for caso disso, a Comissão, pode, com base em preocupações razoáveis, solicitar um parecer científico aos painéis de peritos relativamente à segurança e ao desempenho de qualquer dispositivo.

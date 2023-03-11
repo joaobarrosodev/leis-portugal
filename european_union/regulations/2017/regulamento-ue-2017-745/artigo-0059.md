@@ -1,0 +1,11 @@
+###### Artigo 59.º — Derrogação dos procedimentos de avaliação da conformidade
+
+1. Em derrogação do disposto no artigo 52.º do presente regulamento ou, durante o período compreendido entre 24 de abril de 2020 e 25 de maio de 2021, em derrogação do disposto no artigo 9.º, n.^os^ 1 e 2, da Diretiva 90/385/CEE ou do disposto no artigo 11.º, n.^os^ 1 a 6, da Diretiva 93/42/CEE, qualquer autoridade competente pode, mediante pedido devidamente justificado, autorizar a colocação no mercado ou a entrada em serviço, no território do Estado-Membro em causa, de um dispositivo específico para o qual os procedimentos aplicáveis referidos nesses artigos não tenham sido realizados, mas cuja utilização contribua para a saúde pública ou para a segurança ou saúde dos doentes.
+
+2. O Estado-Membro informa a Comissão e os outros Estados-Membros de qualquer decisão no sentido de autorizar a colocação no mercado ou entrada em serviço de um dispositivo em conformidade com o n.º 1, sempre que tal autorização seja concedida para uma utilização não limitada a um único doente.
+
+O Estado-Membro pode informar a Comissão e os outros Estados-Membros de qualquer autorização concedida nos termos do artigo 9.º, n.º 9, da Diretiva 90/385/CEE ou do artigo 11.º, n.º 13, da Diretiva 93/42/CEE antes de 24 de abril de 2020.
+
+3. [**►M1**](http://publications.europa.eu/resource/celex/32020R0561) Na sequência da notificação a que se refere o n.º 2 do presente artigo, a Comissão, em casos excecionais relacionados com a saúde pública ou com a segurança ou saúde dos doentes, pode, por meio de atos de execução, tornar extensiva ao território da União, por um período limitado, a validade de uma autorização concedida por um Estado-Membro nos termos do n.º 1 do presente artigo ou, quando concedida antes de 24 de abril de 2020, nos termos do artigo 9.º, n.º 9, da Diretiva 90/385/CEE ou do artigo 11.º, n.º 13, da Diretiva 93/42/CEE, e estabelecer as condições em que o dispositivo pode ser colocado no mercado ou entrar em serviço. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 114.º, n.º 3.**◄**
+
+Por imperativos de urgência devidamente justificados que digam respeito à saúde e à segurança das pessoas, a Comissão adota atos de execução imediatamente aplicáveis pelo procedimento a que se refere o artigo 114.º, n.º 4.

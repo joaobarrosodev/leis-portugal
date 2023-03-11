@@ -1,0 +1,11 @@
+###### Artigo 29.º — Registo dos dispositivos
+
+1. Antes de colocar no mercado um dispositivo, exceto se se tratar de um dispositivo feito por medida, o fabricante atribui-lhe, nos termos das regras relativas à entidade emissora a que se refere o artigo 27.º, n.º 2, um UDI-DI básico, na aceção do anexo VI, parte C, e transmite-o à base de dados UDI, juntamente com os outros elementos de dados essenciais referidos no anexo VI, parte B, respeitantes a esse dispositivo.
+
+2. Antes de colocar no mercado um sistema ou um conjunto para intervenções, nos termos do artigo 22.º, n.^os^ 1 e 3, que não seja um dispositivo feito por medida, a pessoa singular ou coletiva responsável atribui ao sistema ou conjunto para intervenções, em cumprimento das regras da entidade emissora, um UDI-DI básico e transmite-o à base de dados UDI, juntamente com os outros elementos de dados essenciais referidos no anexo VI, parte B, respeitantes a esse sistema ou conjunto para intervenções.
+
+3. No caso de dispositivos que são objeto de uma avaliação de conformidade, tal como referido no artigo 52.º, n.º 3 e n.º 4, segundo e terceiro parágrafos, a atribuição de um UDI-DI básico, referido no n.º 1 do presente artigo, deve ser efetuada antes de o fabricante apresentar a um organismo notificado um pedido para proceder a essa avaliação.
+
+No caso dos dispositivos a que se refere o primeiro parágrafo, o organismo notificado inclui uma remissão para o UDI-DI básico no certificado emitido nos termos do anexo XII, capítulo I, secção 4, alínea a), e confirma na Eudamed que as informações referidas no anexo VI, parte A, secção 2.2, estão corretas. Depois da emissão do certificado relevante e antes de colocar o dispositivo no mercado, o fabricante transmite à base de dados UDI o UDI-DI básico juntamente com os outros elementos de dados essenciais referidos no anexo VI, parte B, respeitantes a esse dispositivo.
+
+4. Antes de colocar um dispositivo no mercado, com exceção dos dispositivos feitos por medida, o fabricante introduz ou, se já tiverem sido fornecidas, verifica na Eudamed as informações referidas no anexo VI, parte A, secção 2, com exceção da sua secção 2.2, e posteriormente mantém essas informações atualizadas.
