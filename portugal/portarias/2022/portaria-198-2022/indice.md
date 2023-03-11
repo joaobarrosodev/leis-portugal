@@ -32,4 +32,6 @@
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Critérios de admissão e priorização](anexo/anexo.md)
