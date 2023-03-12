@@ -42,7 +42,7 @@ a) Em caso de dificuldades significativas com a aplicação do Regulamento (CE) 
 
 b) A autoridade competente deve fornecer à Agência as informações pertinentes do ponto de vista da segurança operacional que constam dos relatórios de ocorrências anteriores.
 
-a) A autoridade competente implementa um sistema para recolher, analisar e divulgar adequadamente todas as informações de segurança, em conformidade com o Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/4c3dde0a-6a89-11ed-b14f-01aa75ed71a1.0018.02/DOC_1#E0002)).
+a) A autoridade competente implementa um sistema para recolher, analisar e divulgar adequadamente todas as informações de segurança, em conformidade com o Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/16ffb240-cdee-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0002)).
 
 b) A Agência implementa um sistema para analisar adequadamente todas as informações pertinentes que tenha recebido em matéria de segurança operacional e fornece sem demora aos Estados-Membros e à Comissão todas as informações, incluindo as recomendações formuladas ou as medidas corretivas a adotar, que se revelem necessárias para responder atempadamente a um problema de segurança operacional relacionado com aeródromos, operadores de aeródromos e prestadores de serviços de gestão da placa de estacionamento abrangidos pelo Regulamento (CE) n.º 216/2008 e pelas suas regras de execução.
 
