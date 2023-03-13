@@ -1,0 +1,15 @@
+###### Artigo 43.º — Apresentação das contas anuais e resultado da execução orçamental
+
+1. Até ao dia 15 de maio seguinte ao encerramento do exercício, cada contabilista do Mecanismo, com a assistência do administrador responsável, elabora e fornece ao Colégio de Auditores o projeto de contas anuais do Mecanismo relativamente às matérias que são da sua responsabilidade. O contabilista das operações utiliza as contas disponibilizadas pelos comandantes das operações, incluindo as contas das medidas de assistência, ou de qualquer parte das mesmas, que tenham sido executadas através da operação. O contabilista das medidas de assistência utiliza as contas disponibilizadas pelos responsáveis pela execução. Até à mesma data, cada contabilista informa o Comité do excedente orçamental do exercício em relação a cada título do orçamento pelo qual é responsável. Cada administrador apresenta ao Comité um relatório anual de atividades relativamente às matérias que são da sua responsabilidade.
+
+2. Com base nos trabalhos de auditoria realizados, nomeadamente pelo apoio externo qualificado referido no artigo 42.º, n.º 3, o Colégio de Auditores apresenta a cada contabilista e a cada comandante da operação os resultados da auditoria das respetivas contas até ao dia 15 de julho.
+
+3. Cada contabilista, coadjuvado pelo administrador responsável, transmite ao Comité, até ao dia 30 de setembro, as contas anuais finais auditadas do Mecanismo relativamente às matérias que são da sua responsabilidade.
+
+4. O Colégio de Auditores deve apresentar o seu relatório de auditoria, incluindo o parecer de auditoria, ao Comité até ao dia 30 de setembro seguinte ao encerramento do exercício. O Comité examina o relatório de auditoria, o parecer de auditoria e as contas anuais, tendo em vista dar quitação a cada administrador e a cada comandante da operação.
+
+5. Os documentos comprovativos das contas anuais do Mecanismo são conservados durante um período de cinco anos a contar da data em que tiver sido dada a quitação correspondente. Quando uma operação cessar, o comandante da operação assegura a transmissão ao administrador das operações de todos os documentos comprovativos, incluindo os relativos à execução de qualquer medida de assistência, ou de qualquer parte da mesma, que tenha sido executada através da operação.
+
+6. O Comité decide inscrever no orçamento para o exercício seguinte o resultado da execução orçamental de um exercício cujas contas tenham sido aprovadas, enquanto receitas ou despesas, consoante as circunstâncias. Contudo, o Comité pode decidir, antes de as contas serem aprovadas, inscrever uma estimativa do resultado da execução orçamental, depois de ter recebido o parecer de auditoria do Colégio de Auditores. O administrador responsável apresenta os orçamentos retificativos necessários tendo em conta os fundos transitados.
+
+7. Se o reembolso não puder ser efetuado integralmente por dedução das contribuições devidas ao Mecanismo, o saldo do resultado da execução orçamental é restituído aos Estados-Membros em causa de acordo com a chave de repartição em função do RNB do ano de reembolso.

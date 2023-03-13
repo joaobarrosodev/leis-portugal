@@ -1,0 +1,3 @@
+###### Artigo 65.º — Suspensão e rescisão de contratos com os responsáveis pela execução
+
+O administrador pode suspender ou rescindir um contrato celebrado nos termos do artigo 61.º, se o responsável pela execução violar as suas obrigações contratuais. O administrador informa o Comité imediatamente após a suspensão de um contrato. O administrador informa o Comité em tempo útil antes de rescindir um contrato. Enquanto a rescisão não ocorrer, qualquer membro do Comité pode solicitar informações complementares e um debate no Comité sobre as eventuais implicações da rescisão para a medida de assistência em causa.

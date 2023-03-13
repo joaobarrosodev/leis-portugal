@@ -1,0 +1,5 @@
+###### Artigo 49.º — Gestão pelo Mecanismo de pré-financiamentos e de despesas não incluídas nos custos comuns para facilitar a projeção inicial de forças numa operação
+
+1. Sob proposta do administrador das operações, com a assistência do comandante da operação, ou de um Estado-Membro, o Comité pode decidir, caso as circunstâncias operacionais específicas o exijam, que o pré-financiamento e a gestão administrativa de certas despesas relativas a uma operação, embora continuando a cargo do Estado-Membro a que dizem respeito, sejam confiados ao Mecanismo para facilitar a projeção inicial de forças numa operação, antes de se confirmar quais os Estados-Membros que contribuem com pessoal ou com ativos para a operação.
+
+2. A gestão desses custos é efetuada com os meios e recursos existentes e a despesa inicial é limitada a um máximo de 20 % do montante de referência. Neste caso, o Comité delineia na sua decisão as disposições de pré-financiamento e de reembolso dos montantes pré-financiados pelos Estados-Membros e por terceiros que contribuam com pessoal ou meios para a operação.

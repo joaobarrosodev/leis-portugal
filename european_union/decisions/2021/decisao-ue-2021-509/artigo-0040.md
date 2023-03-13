@@ -1,0 +1,9 @@
+###### Artigo 40.º — Regras gerais aplicáveis aos controlos
+
+1. O Mecanismo, através dos seus representantes ou através dos organismos de controlo ou de auditoria que pode designar, efetua verificações no local ao nível das operações e dos responsáveis pela execução, tendo em vista assegurar a devida execução das regras fixadas na presente decisão e nas decisões do Comité e o cumprimento das disposições constantes dos contratos celebrados com os responsáveis pela execução.
+
+2. Antes de executarem a sua incumbência, as pessoas encarregadas da auditoria às receitas e despesas do Mecanismo devem possuir uma habilitação de segurança para poderem ter acesso a informações classificadas, pelo menos até ao nível «SECRET UE/EU SECRET», ou dispor de uma habilitação equivalente emitida por um Estado-Membro ou pela OTAN, conforme o caso. Essas pessoas devem velar pelo respeito da confidencialidade das informações e pela proteção dos dados de que tomam conhecimento durante o desempenho da sua função de auditoria, em conformidade com as regras aplicáveis a essas informações e dados.
+
+3. As pessoas encarregadas da auditoria às receitas e despesas do Mecanismo têm acesso imediato e sem pré-aviso aos documentos e ao conteúdo de todos os suportes de informação relativos a essas receitas e despesas, bem como aos locais onde são conservados esses documentos e suportes. Podem efetuar cópias desses documentos. As pessoas que participam na execução das receitas e despesas do Mecanismo prestam aos administradores e às pessoas encarregadas da auditoria a assistência necessária para o desempenho da sua função.
+
+4. Caso sejam detetadas irregularidades que impliquem um prejuízo financeiro, o Mecanismo toma as medidas necessárias junto da operação, do responsável pela execução ou do fornecedor em causa para garantir a recuperação ou a restituição dos montantes em causa.

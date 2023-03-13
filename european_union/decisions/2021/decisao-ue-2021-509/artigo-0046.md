@@ -1,0 +1,3 @@
+###### Artigo 46.º — Montante de referência para uma operação
+
+Todas as decisões do Conselho que estabelecem ou prorrogam uma operação incluem um montante de referência para os custos comuns dessa operação. O administrador das operações avalia, nomeadamente com a colaboração do Estado-Maior da UE e, caso esteja em funções, do comandante da operação, o montante considerado necessário para cobrir os custos comuns da operação para o período previsto. O administrador das operações transmite o montante proposto à Presidência do Conselho para que seja examinado pela instância preparatória do Conselho encarregada de analisar o projeto de decisão. Os membros do Comité são convidados a assistir aos debates desse órgão sobre o montante de referência.
