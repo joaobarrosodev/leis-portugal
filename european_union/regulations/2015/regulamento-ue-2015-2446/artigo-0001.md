@@ -18,7 +18,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 8) «Porto da União», qualquer porto marítimo situado no território aduaneiro da União;
 
-9) «Convenção relativa a um regime de trânsito comum», a Convenção relativa a um regime de trânsito comum ([^1^](http://publications.europa.eu/resource/cellar/bc4d10f5-5d1b-11ec-9c6c-01aa75ed71a1.0007.02/DOC_2#E0001));
+9) «Convenção relativa a um regime de trânsito comum», a Convenção relativa a um regime de trânsito comum ([^1^](http://publications.europa.eu/resource/cellar/0eb9f6e6-be9b-11ed-8912-01aa75ed71a1.0023.02/DOC_1#E0001));
 
 10) « [**►C2**](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) País de trânsito comum**◄**», qualquer país que não seja um Estado-Membro da União que seja parte contratante na Convenção relativa a um regime de trânsito comum;
 
@@ -154,6 +154,8 @@ b) No contexto de quaisquer atividades militares realizadas:
 
 51) «Formulário 302 da UE», um documento para fins aduaneiros estabelecido no anexo 52-01 e emitido por ou em nome das autoridades militares nacionais competentes de um Estado-Membro para que as mercadorias sejam transportadas ou utilizadas no contexto de atividades militares;
 
-52) «Resíduos provenientes de navios», resíduos provenientes de navios na aceção do artigo 2.º, ponto 3, da Diretiva (UE) 2019/883 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/bc4d10f5-5d1b-11ec-9c6c-01aa75ed71a1.0007.02/DOC_2#E0002));
+52) «Resíduos provenientes de navios», resíduos provenientes de navios na aceção do artigo 2.º, ponto 3, da Diretiva (UE) 2019/883 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/0eb9f6e6-be9b-11ed-8912-01aa75ed71a1.0023.02/DOC_1#E0002));
 
-53) «Plataforma nacional única para o setor marítimo», uma plataforma nacional única para o setor marítimo, na aceção do artigo 2.º, ponto 3), do Regulamento (UE) 2019/1239 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/bc4d10f5-5d1b-11ec-9c6c-01aa75ed71a1.0007.02/DOC_2#E0003)).
+53) «Plataforma nacional única para o setor marítimo», uma plataforma nacional única para o setor marítimo, na aceção do artigo 2.º, ponto 3), do Regulamento (UE) 2019/1239 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/0eb9f6e6-be9b-11ed-8912-01aa75ed71a1.0023.02/DOC_1#E0003));
+
+54) «Operador postal de um país terceiro», um operador estabelecido num país terceiro e por este designado para prestar os serviços internacionais regidos pela Convenção Postal Universal.

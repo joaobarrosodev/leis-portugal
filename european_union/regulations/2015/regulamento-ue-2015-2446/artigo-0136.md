@@ -4,7 +4,9 @@ Declaração aduaneira verbal de importação temporária e de reexportação
 
 (Artigo 158.º, n.º 2, do Código)
 
-1. Podem ser objeto de uma declaração aduaneira de importação temporária verbal as seguintes mercadorias:
+1.
+
+Podem ser objeto de uma declaração aduaneira de importação temporária verbal as seguintes mercadorias:
 
 a) Paletes, contentores e meios de transporte, bem como peças sobressalentes, acessórios e equipamentos para essas paletes, contentores e meios de transporte, conforme referido nos artigos 208.º a 216.º;
 
@@ -24,7 +26,7 @@ h) Materiais destinados a combater os efeitos de catástrofes utilizados no âmb
 
 i) Instrumentos de música portáteis importados temporariamente pelos viajantes e destinados a ser utilizados como equipamento profissional;
 
-j) Embalagens que sejam importadas cheias e se destinem à reexportação, vazias ou cheias, e ostentem marcas indeléveis e não amovíveis de identificação de uma pessoa estabelecida fora do território aduaneiro da União;
+j) Embalagens que sejam importadas cheias ou vazias e se destinem à reexportação, cheias ou vazias, e ostentem marcas indeléveis e não amovíveis de identificação de uma pessoa estabelecida dentro ou fora do território aduaneiro da União;
 
 k) Materiais de produção e de reportagens de radiodifusão e de televisão e equipamento de radiodifusão, bem como os veículos especialmente adaptados para serem utilizados para efeitos de produção e de reportagens de radiodifusão ou televisão e respetivos equipamentos, importados por organismos públicos ou privados, estabelecidos fora do território aduaneiro da União, reconhecidos pelas autoridades aduaneiras que emitem a autorização para a importação temporária desses equipamentos e veículos;
 

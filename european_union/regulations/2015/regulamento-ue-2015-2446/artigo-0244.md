@@ -28,7 +28,7 @@ i) quando a viagem de comboio desde a última estação de formação de comboio
 
 ii) em todos os outros casos, o mais tardar duas horas antes de as mercadorias saírem do território aduaneiro da União.
 
-2. Sem prejuízo do disposto no n.º 1, sempre que disser respeito a mercadorias objeto de um pedido de restituição, em conformidade com o Regulamento (CE) n.º 612/2009 da Comissão ([^17^](http://publications.europa.eu/resource/cellar/bc4d10f5-5d1b-11ec-9c6c-01aa75ed71a1.0007.02/DOC_2#E0018)), a declaração prévia de saída é apresentada na estância aduaneira competente, o mais tardar no momento do carregamento das mercadorias, em conformidade com o artigo 5.º, n.º 7, do mesmo regulamento.
+2. Sem prejuízo do disposto no n.º 1, sempre que disser respeito a mercadorias objeto de um pedido de restituição, em conformidade com o Regulamento (CE) n.º 612/2009 da Comissão ([^17^](http://publications.europa.eu/resource/cellar/0eb9f6e6-be9b-11ed-8912-01aa75ed71a1.0023.02/DOC_1#E0018)), a declaração prévia de saída é apresentada na estância aduaneira competente, o mais tardar no momento do carregamento das mercadorias, em conformidade com o artigo 5.º, n.º 7, do mesmo regulamento.
 
 3.
 

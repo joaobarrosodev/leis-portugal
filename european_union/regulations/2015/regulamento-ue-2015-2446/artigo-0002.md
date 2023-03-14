@@ -6,7 +6,7 @@ Requisitos comuns em matéria de dados
 
 1. O intercâmbio e o armazenamento de informações exigidos para os pedidos e decisões ficam sujeitos aos requisitos comuns em matéria de dados estabelecidos no anexo A.
 
-2. O intercâmbio e o armazenamento de informações exigidos para as declarações, notificações e prova do estatuto aduaneiro ficam sujeitos aos requisitos comuns em matéria de dados estabelecidos no anexo B, a partir das datas de implementação ou de atualização dos sistemas eletrónicos enumerados no anexo C, tal como estabelecido no anexo da Decisão de Execução (UE) 2019/2151 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/bc4d10f5-5d1b-11ec-9c6c-01aa75ed71a1.0007.02/DOC_2#E0004)).
+2. O intercâmbio e o armazenamento de informações exigidos para as declarações, notificações e prova do estatuto aduaneiro ficam sujeitos aos requisitos comuns em matéria de dados estabelecidos no anexo B, a partir das datas de implementação ou de atualização dos sistemas eletrónicos enumerados no anexo C, tal como estabelecido no anexo da Decisão de Execução (UE) 2019/2151 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/0eb9f6e6-be9b-11ed-8912-01aa75ed71a1.0023.02/DOC_1#E0004)).
 
 4.
 

@@ -30,7 +30,7 @@ d) As mercadorias devem ser declaradas para o mesmo regime aduaneiro que as erra
 
 3.
 
-Quando as mercadorias que foram vendidas ao abrigo de um contrato à distância, conforme definido no artigo 2.º, n.º 7, da Diretiva 2011/83/UE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/bc4d10f5-5d1b-11ec-9c6c-01aa75ed71a1.0007.02/DOC_2#E0014)), tenham sido introduzidas em livre prática e sejam objeto de retorno, a declaração aduaneira é anulada após a autorização de saída das mercadorias, mediante pedido fundamentado do declarante, se estiverem preenchidas as seguintes condições:
+Quando as mercadorias que foram vendidas ao abrigo de um contrato à distância, conforme definido no artigo 2.º, n.º 7, da Diretiva 2011/83/UE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/0eb9f6e6-be9b-11ed-8912-01aa75ed71a1.0023.02/DOC_1#E0014)), tenham sido introduzidas em livre prática e sejam objeto de retorno, a declaração aduaneira é anulada após a autorização de saída das mercadorias, mediante pedido fundamentado do declarante, se estiverem preenchidas as seguintes condições:
 
 a) O pedido for apresentado no prazo de 90 dias a contar data de aceitação da declaração aduaneira;
 
@@ -48,7 +48,15 @@ c) Quando as mercadorias tiverem sido erradamente declaradas ao abrigo de mais d
 
 d) Quando for concedida uma autorização com efeitos retroativos, em conformidade com o artigo 211.º, n.º 2, do Código;
 
-e) Quando as mercadorias UE tiverem sido sujeitas ao regime de entreposto aduaneiro, em conformidade com o artigo 237.º, n.º 2, do Código e deixarem de poder estar sujeitas a esse regime em conformidade com a mesma disposição.
+e) Quando as mercadorias UE tiverem sido sujeitas ao regime de entreposto aduaneiro, em conformidade com o artigo 237.º, n.º 2, do Código e deixarem de poder estar sujeitas a esse regime em conformidade com a mesma disposição;
+
+f) Quando as mercadorias tiverem sido introduzidas em livre prática e for apresentada prova suficiente às autoridades aduaneiras de que as mercadorias não foram utilizadas nem consumidas no território aduaneiro da União, desde que:
+
+i) o pedido seja apresentado no prazo de um ano a contar data de aceitação da declaração aduaneira,
+
+ii) as mercadorias tenham sido entregues gratuitamente a organizações caritativas ou filantrópicas que exerçam as suas atividades no território aduaneiro da União e, no momento da aceitação da declaração aduaneira referida na subalínea iii), as mercadorias possam beneficiar da franquia de direitos de importação se forem introduzidas em livre prática, e
+
+iii) uma declaração aduaneira de introdução em livre prática com franquia total de direitos de importação para as mercadorias em causa tenha sido apresentada pelas referidas organizações caritativas ou filantrópicas, ou por conta destas, no prazo fixado na subalínea i).
 
 5.
 

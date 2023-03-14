@@ -14,7 +14,7 @@ b) Mercadorias que entrem por canalização (conduta);
 
 c) Envios de correspondência;
 
-d) O recheio da casa, na aceção do artigo 2.º, n.º 1, alínea d), do Regulamento (CE) n.º 1186/2009 do Conselho, de 16 de novembro de 2009, relativo ao estabelecimento do regime comunitário das franquias aduaneiras ([^9^](http://publications.europa.eu/resource/cellar/bc4d10f5-5d1b-11ec-9c6c-01aa75ed71a1.0007.02/DOC_2#E0010)), desde que não seja transportado ao abrigo de um contrato de transporte;
+d) O recheio da casa, na aceção do artigo 2.º, n.º 1, alínea d), do Regulamento (CE) n.º 1186/2009 do Conselho, de 16 de novembro de 2009, relativo ao estabelecimento do regime comunitário das franquias aduaneiras ([^9^](http://publications.europa.eu/resource/cellar/0eb9f6e6-be9b-11ed-8912-01aa75ed71a1.0023.02/DOC_1#E0010)), desde que não seja transportado ao abrigo de um contrato de transporte;
 
 e) Mercadorias para as quais é permitida uma declaração aduaneira verbal, em conformidade com o artigo 135.º e com o artigo 136.º, n.º 1, desde que não sejam transportadas ao abrigo de um contrato de transporte;
 
@@ -60,7 +60,7 @@ q) Resíduos provenientes de navios, desde que a notificação prévia de resíd
 
 É dispensada a apresentação de uma declaração sumária de entrada no que respeita às mercadorias incluídas em remessas postais:
 
-a) Se as remessas postais forem transportadas por via aérea e tiverem um Estado-Membro como destino final, até à data estabelecida em conformidade com o anexo da Decisão de Execução (UE) 2019/2151 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/bc4d10f5-5d1b-11ec-9c6c-01aa75ed71a1.0007.02/DOC_2#E0011)) para a implementação da versão 1 do sistema referido no artigo 182.º, n.º 1, do Regulamento de Execução (UE) 2015/2447;
+a) Se as remessas postais forem transportadas por via aérea e tiverem um Estado-Membro como destino final, até à data estabelecida em conformidade com o anexo da Decisão de Execução (UE) 2019/2151 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/0eb9f6e6-be9b-11ed-8912-01aa75ed71a1.0023.02/DOC_1#E0011)) para a implementação da versão 1 do sistema referido no artigo 182.º, n.º 1, do Regulamento de Execução (UE) 2015/2447;
 
 b) Se as remessas postais forem transportadas por via aérea e tiverem como destino final um país ou território terceiro, até à data estabelecida em conformidade com o anexo da Decisão de Execução (EU) 2019/2151 para a implementação da versão 2 do sistema referido no artigo 182.º, n.º 1, do Regulamento de Execução (UE) 2015/2447;
 
