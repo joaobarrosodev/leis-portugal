@@ -20,7 +20,7 @@ e) O diário de pesca, a declaração de desembarque, a declaração de transbor
 
 f) Um dos meios de prova referidos nos artigos 207.º a 210.º do presente regulamento;
 
-g) Os dados da declaração de impostos especiais de consumo a que se referem os artigos 21.º, 26.º e 34.º da Diretiva 2008/118/CE do Conselho ([^18^](http://publications.europa.eu/resource/cellar/a804529c-80a8-11ed-9887-01aa75ed71a1.0023.02/DOC_1#E0020));
+g) Os dados da declaração de impostos especiais de consumo a que se referem os artigos 21.º, 26.º e 34.º da Diretiva 2008/118/CE do Conselho ([^18^](http://publications.europa.eu/resource/cellar/5b45db5e-e900-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0020));
 
 h) O rótulo referido no artigo 290.º do presente regulamento.
 

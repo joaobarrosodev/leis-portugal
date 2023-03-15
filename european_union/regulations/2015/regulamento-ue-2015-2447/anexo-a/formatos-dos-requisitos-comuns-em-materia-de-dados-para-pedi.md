@@ -5,7 +5,7 @@
 | Título I | 1/1 | Tipo de código de pedido/decisão | an..4 | 1x | S |  |
 | Título I | 1/2 | Assinatura/autenticação | an..256 | 1x | N |  |
 | Título I | 1/3 | Tipo de pedido | *Código:* n1 + (se aplicável) *Número de referência da decisão:* — código do país: a2 + — tipo de código da decisão: an..4 + — número de referência: an..29 | 1x | S |  |
-| Título I | 1/4 | Validade geográfica — União | *Código:* n1 + (se aplicável) *Código do país:* a2 | Código de validade: 1x Código do país: 99x | S | Tal como para o código do país, é utilizado o código definido no Regulamento (UE) n.º 1106/2012 da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/a804529c-80a8-11ed-9887-01aa75ed71a1.0023.02/DOC_1#E0027). |
+| Título I | 1/4 | Validade geográfica — União | *Código:* n1 + (se aplicável) *Código do país:* a2 | Código de validade: 1x Código do país: 99x | S | Tal como para o código do país, é utilizado o código definido no Regulamento (UE) n.º 1106/2012 da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/5b45db5e-e900-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0027). |
 | Título I | 1/5 | Validade geográfica — países de trânsito comum | *Código do país:* a2 | 99x | N | O código de cada país é constituído pelo código ISO alfa 2 países (ISO 3166). |
 | Título I | 1/6 | Número de referência da decisão | *Código do país:* a2 + *Tipo de código da decisão:* an..4 + *Número de referência:.* an..29 | 1x | S | A estrutura é definida no título II. |
 | Título I | 1/7 | Autoridade aduaneira de decisão | *Codificada:* an8 Ou *Nome:* an..70 + *Rua e número:* an..70 + *País:* a2 + *Código postal:* an..9 + *Localidade:* an..35 | 1x | N | A estrutura dos códigos é definida no título II. |
@@ -100,7 +100,7 @@
 | Título IV | IV/8 | Estabelecimento comercial permanente (*Permanent Business Establishment* — PBE) | *Nome:* an..70 + *Rua e número:* an..70 + *País:* a2 + *Código postal:* an..9 + *Localidade:* an..35 + *Número de IVA:* an..17 | 99x | N |  |
 | Título IV | IV/9 | [**►C2**](http://publications.europa.eu/resource/celex/32015R2447R%2802%29) Escritório(s)**◄** onde a documentação aduaneira é conservada e se encontra acessível | *Nome:* an..70 + *Rua e número:* an..70 + *País:* a2 + *Código postal:* an..9 + *Localidade:* an..35 + | 99x | N |  |
 | Título IV | IV/10 | Local onde se realizam as atividades gerais de logística | *Nome:* an..70 + *Rua e número:* an..70 + *País:* a2 + *Código postal:* an..9 + *Localidade:* an..35 + | 1x | N |  |
-| Título IV | IV/11 | Atividades comerciais | an..4 | 99x | N | Devem ser utilizados os códigos estabelecidos no Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/a804529c-80a8-11ed-9887-01aa75ed71a1.0023.02/DOC_1#E0028). |
+| Título IV | IV/11 | Atividades comerciais | an..4 | 99x | N | Devem ser utilizados os códigos estabelecidos no Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/5b45db5e-e900-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0028). |
 | Título V | V/1 | Objeto e natureza da simplificação | *Texto livre:* an..512 | 1x | N |  |
 | Título VI | VI/1 | Montante dos direitos e outros encargos | *Moeda:* a3 + *Montante:* n..16,2 | 99x | N | Devem ser utilizados para a moeda em questão os códigos de divisas ISO-alfa-3 (ISO 4217). |
 | Título VI | VI/2 | Período médio entre a sujeição das mercadorias ao regime e o apuramento do regime | *Texto livre:* an..35 | 99x | N |  |

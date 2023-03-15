@@ -7,7 +7,7 @@
 | Código | Descrição | Conjunto de dados estabelecido no quadro relativo aos requisitos de dados do Título I do anexo B do Regulamento Delegado (UE) 2015/2446 |
 | --- | --- | --- |
 | C | Mercadorias UE não sujeitas a um regime de trânsito | D3 |
-| CO | Para mercadorias UE sujeitas a medidas especiais durante o período transitório que se segue à adesão de novos Estados-Membros. Sujeição de mercadorias UE ao regime de entreposto aduaneiro referido na coluna B3 do quadro relativo aos requisitos de dados do Título I do anexo B do Regulamento Delegado (UE) 2015/2446 a fim de obter o pagamento antecipado das restituições especiais à exportação ou transformação sob controlo aduaneiro e sob fiscalização aduaneira antes da exportação e do pagamento das restituições à exportação. As mercadorias UE no âmbito do comércio entre partes do território aduaneiro da União a que se aplicam as disposições da Diretiva 2006/112/CE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/a804529c-80a8-11ed-9887-01aa75ed71a1.0023.02/DOC_1#E0033) ou Diretiva 2008/118/CE do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/a804529c-80a8-11ed-9887-01aa75ed71a1.0023.02/DOC_1#E0034) e partes desse território às quais essas disposições não se aplicam, ou no âmbito do comércio entre partes desse território onde estas disposições não se aplicam, tal como referido nas colunas B4 e H5 do quadro relativo aos requisitos de dados do Título I do anexo B do Regulamento Delegado (UE) 2015/2446. | B3, B4, H1, H5, I1 |
+| CO | Para mercadorias UE sujeitas a medidas especiais durante o período transitório que se segue à adesão de novos Estados-Membros. Sujeição de mercadorias UE ao regime de entreposto aduaneiro referido na coluna B3 do quadro relativo aos requisitos de dados do Título I do anexo B do Regulamento Delegado (UE) 2015/2446 a fim de obter o pagamento antecipado das restituições especiais à exportação ou transformação sob controlo aduaneiro e sob fiscalização aduaneira antes da exportação e do pagamento das restituições à exportação. As mercadorias UE no âmbito do comércio entre partes do território aduaneiro da União a que se aplicam as disposições da Diretiva 2006/112/CE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/5b45db5e-e900-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0033) ou Diretiva 2008/118/CE do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/5b45db5e-e900-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0034) e partes desse território às quais essas disposições não se aplicam, ou no âmbito do comércio entre partes desse território onde estas disposições não se aplicam, tal como referido nas colunas B4 e H5 do quadro relativo aos requisitos de dados do Título I do anexo B do Regulamento Delegado (UE) 2015/2446. | B3, B4, H1, H5, I1 |
 | EX | No âmbito do comércio com os países e territórios situados fora do território aduaneiro da União. Para a sujeição de mercadorias a um dos regimes aduaneiros referidos nas colunas B1, B2 e C1 e para a reexportação referida na coluna B1 do quadro relativo aos requisitos de dados do Título I do anexo B do Regulamento Delegado (UE) 2015/2446. | B1, B2, C1 |
 | IM | No âmbito do comércio com os países e territórios situados fora do território aduaneiro da União. Para a sujeição de mercadorias a um dos regimes aduaneiros referidos nas colunas H1 a H4, H6 e I1 do quadro relativo aos requisitos de dados do Título I do anexo B do Regulamento Delegado (UE) 2015/2446. Para a sujeição de mercadorias não-UE a um regime aduaneiro no âmbito do comércio entre Estados-Membros. | H1, H2, H3, H4, H5, H6, H7, I1 |
 | T | Remessas mistas incluindo simultaneamente mercadorias que devam ser sujeitas ao regime de trânsito externo da União e mercadorias que devam ser sujeitas ao regime de trânsito interno da União, abrangidas pelo artigo 294.º do presente regulamento. | D1, D2, D3 |
@@ -184,7 +184,7 @@ Estes elementos de base devem ser combinados dois a dois para formar um código 
 | --- | --- | --- |
 | *Exemplo* | : | Regime de aperfeiçoamento passivo no âmbito dos artigos 259.º a 262.º do Código. A aplicação simultânea do regime de aperfeiçoamento passivo e do regime de aperfeiçoamento passivo económico aos produtos têxteis [Regulamento (CE) n.º 3036/94 do Conselho] não é abrangida pelo presente código. |
 
-**22** Exportação temporária que não a referida nos códigos 21 e 23. O presente código abrange as seguintes situações: — A aplicação simultânea do regime de aperfeiçoamento passivo e do regime de aperfeiçoamento passivo económico aos produtos têxteis [Regulamento (CE) n.º 3036/94 do Conselho ([^28^](http://publications.europa.eu/resource/cellar/a804529c-80a8-11ed-9887-01aa75ed71a1.0023.02/DOC_1#E0035))]. — Exportação temporária de mercadorias a partir da União para reparação, transformação, adaptação, confeção ou reformulação nos casos em que não são cobrados direitos aduaneiros na reimportação.
+**22** Exportação temporária que não a referida nos códigos 21 e 23. O presente código abrange as seguintes situações: — A aplicação simultânea do regime de aperfeiçoamento passivo e do regime de aperfeiçoamento passivo económico aos produtos têxteis [Regulamento (CE) n.º 3036/94 do Conselho ([^28^](http://publications.europa.eu/resource/cellar/5b45db5e-e900-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0035))]. — Exportação temporária de mercadorias a partir da União para reparação, transformação, adaptação, confeção ou reformulação nos casos em que não são cobrados direitos aduaneiros na reimportação.
 
 | **23** | Exportação temporária com vista a uma reimportação posterior no estado inalterado. *Exemplo*: Exportação temporária de artigos para exposições como amostras, material profissional, etc. |  |
 | --- | --- | --- |
@@ -296,7 +296,7 @@ Axx Aperfeiçoamento ativo (Artigo 256.º do Código)
 
 Bxx Aperfeiçoamento passivo (artigo 259.º do Código)
 
-Cxx Franquias [Regulamento (CE) n.º 1186/2009 do Conselho ([^29^](http://publications.europa.eu/resource/cellar/a804529c-80a8-11ed-9887-01aa75ed71a1.0023.02/DOC_1#E0036))]
+Cxx Franquias [Regulamento (CE) n.º 1186/2009 do Conselho ([^29^](http://publications.europa.eu/resource/cellar/5b45db5e-e900-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0036))]
 
 Dxx Importação temporária [Regulamento Delegado (UE) 2015/2446]
 
@@ -440,7 +440,7 @@ B54 Aperfeiçoamento passivo só IVA
 | --- | --- |
 |  | **Importação** |
 | E01 | Aplicação do preço unitário para a determinação do valor aduaneiro para determinadas mercadorias perecíveis (artigo 74.º, n.º 2, alínea c), do Código e artigo 142.º, n.º 6) |
-| E02 | Valores forfetários de importação [por exemplo: Regulamento (UE) n.º 543/2011] [(^*1^)](http://publications.europa.eu/resource/cellar/a804529c-80a8-11ed-9887-01aa75ed71a1.0023.02/DOC_1#E0038) |
+| E02 | Valores forfetários de importação [por exemplo: Regulamento (UE) n.º 543/2011] [(^*1^)](http://publications.europa.eu/resource/cellar/5b45db5e-e900-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0038) |
 |  | **Exportação** |
 | E51 | Produtos agrícolas enumerados no anexo I do Tratado sobre o Funcionamento da União Europeia para os quais é solicitada uma restituição subordinada a um certificado de exportação |
 | E52 | Produtos agrícolas enumerados no anexo I do Tratado sobre o Funcionamento da União Europeia para os quais é solicitada uma restituição que não está subordinada a um certificado de exportação |
@@ -448,7 +448,7 @@ B54 Aperfeiçoamento passivo só IVA
 | E61 | Produtos agrícolas transformados não enumerados no anexo I do Tratado sobre o Funcionamento da União Europeia, para os quais é solicitada uma restituição, subordinados a um certificado de restituição |
 | E62 | Produtos agrícolas transformados não enumerados no anexo I do Tratado sobre o Funcionamento da União Europeia, para os quais é solicitada uma restituição, que não estão subordinados a um certificado de restituição |
 | E63 | Produtos agrícolas transformados não enumerados no anexo I do Tratado sobre o Funcionamento da União Europeia, para os quais é solicitada uma restituição, exportados em pequenas quantidades, sem certificado de restituição |
-| E64 | Abastecimento de mercadorias suscetíveis de beneficiar de restituições [artigo 33.º do Regulamento (CE) n.º 612/2009 da Comissão] [(^*2^)](http://publications.europa.eu/resource/cellar/a804529c-80a8-11ed-9887-01aa75ed71a1.0023.02/DOC_1#E0039) |
+| E64 | Abastecimento de mercadorias suscetíveis de beneficiar de restituições [artigo 33.º do Regulamento (CE) n.º 612/2009 da Comissão] [(^*2^)](http://publications.europa.eu/resource/cellar/5b45db5e-e900-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0039) |
 | E65 | Colocação em entreposto de abastecimento [artigo 37.º do Regulamento (CE) n.º 612/2009] |
 | E71 | Produtos agrícolas para os quais é solicitada uma restituição, exportados em pequenas quantidades, e em relação aos quais não se tem em conta as taxas mínimas de controlo para o cálculo. |
 | (^*1^) Regulamento de Execução (UE) n.º 543/2011 da Comissão, de 7 de junho de 2011, que estabelece regras de execução do Regulamento (CE) n.º 1234/2007 do Conselho nos setores das frutas e produtos hortícolas e das frutas e produtos hortícolas transformados (JO L 157 de 15.6.2011, p. 1). (^*2^) Regulamento (CE) n.º 612/2009 da Comissão, de 7 de julho de 2009, que estabelece regras comuns de execução do regime das restituições à exportação para os produtos agrícolas (JO L 186 de 17.7.2009, p. 1). |  |
@@ -468,7 +468,7 @@ B54 Aperfeiçoamento passivo só IVA
 | F21 | Isenção de direitos de importação dos produtos da pesca marítima e de outros produtos extraídos do mar territorial de um país ou território situado fora do território aduaneiro da União por navios exclusivamente matriculados ou registados num Estado-Membro e que arvorem pavilhão desse Estado |
 | F22 | Isenção de direitos de importação dos produtos obtidos a partir de produtos da pesca marítima e de outros produtos extraídos do mar territorial de um país ou território situado fora do território aduaneiro da União a bordo de navios-fábrica matriculados ou registados num Estado-Membro e que arvorem pavilhão desse Estado |
 | F44 | Introdução em livre prática de produtos transformados, quando é aplicável o artigo 86.º, n.º 3, do Código |
-| F45 | Isenção do imposto sobre o valor acrescentado na importação definitiva de determinadas mercadorias [Diretiva 2009/132/CE do Conselho [(^*1^)](http://publications.europa.eu/resource/cellar/a804529c-80a8-11ed-9887-01aa75ed71a1.0023.02/DOC_1#E0040)] |
+| F45 | Isenção do imposto sobre o valor acrescentado na importação definitiva de determinadas mercadorias [Diretiva 2009/132/CE do Conselho [(^*1^)](http://publications.europa.eu/resource/cellar/5b45db5e-e900-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0040)] |
 | F46 | Utilização da classificação pautal inicial das mercadorias nas situações previstas no artigo 86.º, n.º 2, do Código |
 | F47 | Simplificação do preenchimento das declarações aduaneiras para as mercadorias classificadas em diferentes subposições pautais prevista no artigo 177.º do Código |
 | F48 | Importação ao abrigo do regime especial de vendas à distância de bens importados de países terceiros ou territórios terceiros previsto no Título XII, Capítulo 6, Secção 4, da Diretiva 2006/112/CE. |
@@ -561,8 +561,8 @@ Código 4xxxx - Outras
 | 00900 | Artigo 238.º do Regulamento Delegado (UE) 2015/2446 | Apuramento de importação temporária | «IT» e o n.º de autorização em causa |
 | 01000 | Artigo 36.º, n.º 2, da Convenção de Viena sobre Relações Diplomáticas de 1961 | A bagagem pessoal dos agentes diplomáticos não está sujeita a inspeção | «Mercadorias diplomáticas - Isentas de inspeção» |
 | 10600 | Título II do anexo B do Regulamento Delegado (UE) 2015/2446 | Nos casos de declarações sumárias de entrada referentes a conhecimentos de embarque negociáveis «com endosso em branco» em que os dados do destinatário são desconhecidos. | «Destinatário desconhecido» |
-| 20100 | Artigo 18.º do «regime de trânsito comum» [(^*1^)](http://publications.europa.eu/resource/cellar/a804529c-80a8-11ed-9887-01aa75ed71a1.0023.02/DOC_1#E0041) | Exportação de um país de trânsito comum sujeita a restrições ou exportação da União sujeita a restrições |  |
-| 20200 | Artigo 18.º do «regime de trânsito comum» [(^*1^)](http://publications.europa.eu/resource/cellar/a804529c-80a8-11ed-9887-01aa75ed71a1.0023.02/DOC_1#E0041) | Exportação de um país de trânsito comum sujeita a direitos ou exportação da União sujeita a direitos |  |
+| 20100 | Artigo 18.º do «regime de trânsito comum» [(^*1^)](http://publications.europa.eu/resource/cellar/5b45db5e-e900-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0041) | Exportação de um país de trânsito comum sujeita a restrições ou exportação da União sujeita a restrições |  |
+| 20200 | Artigo 18.º do «regime de trânsito comum» [(^*1^)](http://publications.europa.eu/resource/cellar/5b45db5e-e900-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0041) | Exportação de um país de trânsito comum sujeita a direitos ou exportação da União sujeita a direitos |  |
 | 20300 | Artigo 18.º do «regime de trânsito comum» | Exportação | «Exportação» |
 | 30300 | Artigo 254.º, n.º 4, alínea b), do Código | Exportação de mercadorias sujeitas ao regime de utilização para fins especiais | «E-U» |
 | 30500 | Artigo 329.º, n.º 7 | Pedido de que a estância aduaneira responsável pelo local em que as mercadorias são tomadas a cargo ao abrigo de um contrato de transporte único para o transporte das mercadorias para fora do território aduaneiro da União seja a estância aduaneira de saída. | Estância aduaneira de saída |
@@ -840,11 +840,11 @@ Os códigos relevantes são:
 
 19 Suspensão temporária para produtos importados com um certificado autorizado de aptidão para serviço (Formulário 1 da AESA) ou um certificado equivalente
 
-20 Contingente pautal ([^*1^](http://publications.europa.eu/resource/cellar/a804529c-80a8-11ed-9887-01aa75ed71a1.0023.02/DOC_1#E0042))
+20 Contingente pautal ([^*1^](http://publications.europa.eu/resource/cellar/5b45db5e-e900-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0042))
 
-25 Contingente pautal com certificado relativo à natureza especial do produto [(*1)](http://publications.europa.eu/resource/cellar/a804529c-80a8-11ed-9887-01aa75ed71a1.0023.02/DOC_1#E0042)
+25 Contingente pautal com certificado relativo à natureza especial do produto [(*1)](http://publications.europa.eu/resource/cellar/5b45db5e-e900-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0042)
 
-28 Contingente pautal após aperfeiçoamento passivo [(*1)](http://publications.europa.eu/resource/cellar/a804529c-80a8-11ed-9887-01aa75ed71a1.0023.02/DOC_1#E0042)
+28 Contingente pautal após aperfeiçoamento passivo [(*1)](http://publications.europa.eu/resource/cellar/5b45db5e-e900-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0042)
 
 50 Certificado relativo à natureza especial do produto
 
@@ -1044,7 +1044,7 @@ Os códigos aplicáveis são os seguintes:
 | 2 | Em caso de garantia isolada sob a forma de compromisso pela entidade garante (artigo 92.º, n.º 1, alínea b), do Código) |
 | 3 | Em caso de garantia isolada em numerário ou por outros meios de pagamento reconhecidos pelas autoridades aduaneiras como equiparados a um depósito em numerário, em euros ou na moeda do Estado-Membro onde é exigida (artigo 92.º, n.º 1, alínea a), do Código) |
 | 4 | Em caso de garantia isolada sob a forma de títulos [artigo 92.º, n.º 1, alínea b), do Código e artigo 160.º] |
-| 5 | Em caso de dispensa de garantia quando o montante dos direitos de importação ou de exportação a garantir não exceda o limiar do valor estatístico para as declarações fixado em conformidade com o artigo 3.º, n.º 4, do Regulamento (CE) n.º 471/2009 do Parlamento Europeu e do Conselho [(^*1^)](http://publications.europa.eu/resource/cellar/a804529c-80a8-11ed-9887-01aa75ed71a1.0023.02/DOC_1#E0043) (artigo 89.º, n.º 9, do Código) |
+| 5 | Em caso de dispensa de garantia quando o montante dos direitos de importação ou de exportação a garantir não exceda o limiar do valor estatístico para as declarações fixado em conformidade com o artigo 3.º, n.º 4, do Regulamento (CE) n.º 471/2009 do Parlamento Europeu e do Conselho [(^*1^)](http://publications.europa.eu/resource/cellar/5b45db5e-e900-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0043) (artigo 89.º, n.º 9, do Código) |
 | 8 | Em caso de dispensa de garantia para determinados organismos da administração pública (artigo 89.º, n.º 7, do Código) |
 | B | Em caso de garantia prestada para as mercadorias expedidas ao abrigo do regime TIR |
 | R | Em caso de dispensa de garantia para as mercadorias transportadas no Reno, nas vias navegáveis renanas, no Danúbio ou nas vias navegáveis do Danúbio (artigo 89.º, n.º 8, alínea a), do Código) |
