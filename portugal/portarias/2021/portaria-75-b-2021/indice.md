@@ -4,6 +4,16 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
+[Artigo 2.º — Aprovação](artigo-0002.md)
+
+[Artigo 3.º — Entrada em vigor](artigo-0003.md)
+
+[Assinatura](assinatura.md)
+
+## Anexo — Regulamento do Programa Garantir Cultura (tecido empresarial)
+
+[Artigo 1.º — Objeto e âmbito](anexo/artigo-0001.md)
+
 [Artigo 2.º — Definições](anexo/artigo-0002.md)
 
 [Artigo 3.º — Âmbito territorial](anexo/artigo-0003.md)
