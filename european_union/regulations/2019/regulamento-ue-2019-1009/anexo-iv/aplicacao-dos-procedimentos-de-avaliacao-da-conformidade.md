@@ -32,6 +32,8 @@ a) Compostos inibidores da nitrificação, da desnitrificação ou da urease, ta
 
 b) Plantas, partes de plantas ou extratos de plantas, conforme especificados na CMC 2, anexo II, parte II;
 
+b-A) Microrganismos, tal como especificados na CMC 7, anexo II, parte II;
+
 c) Outros polímeros além dos polímeros de nutrientes, tal como especificados na CMC 9, anexo II, parte II;
 
 d) Produtos derivados, na aceção do Regulamento (CE) n.º 1069/2009, tal como especificados na CMC 10, anexo II, parte II;
