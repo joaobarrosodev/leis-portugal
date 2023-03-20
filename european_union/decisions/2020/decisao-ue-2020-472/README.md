@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2020-04-01 | leis-portugal (ato por identificar) |
 | 2021-03-26 | DECISÃO (PESC) 2021/542 DO CONSELHO de 26 de março de 2021 |
+| 2023-03-20 | DECISÃO (PESC) 2023/653 DO CONSELHO de 20 de março de 2023 |
