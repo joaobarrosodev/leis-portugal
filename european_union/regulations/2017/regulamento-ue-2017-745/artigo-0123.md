@@ -62,7 +62,7 @@ d) Sem prejuízo das obrigações da Comissão nos termos do artigo 34.º, se, d
 
 — artigo 99.º, n.º 4, e
 
-— artigo 120.º, n.º 3, primeiro parágrafo, segundo período.
+— artigo 120.º, n.º 3-D.
 
 e) O artigo 29.º, n.º 4, e o artigo 56.º, n.º 5, são aplicáveis 18 meses após a última das datas referidas na alínea d);
 
