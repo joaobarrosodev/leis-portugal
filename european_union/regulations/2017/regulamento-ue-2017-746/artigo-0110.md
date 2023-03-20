@@ -24,15 +24,7 @@ Em derrogação do primeiro parágrado do presente número, os requisitos do pre
 
 Sem prejuízo do capítulo IV e do n.º 1 do presente artigo, o organismo notificado que emitiu o certificado referido no segundo parágrafo do presente número continua a ser responsável pelo acompanhamento adequado no que diz respeito a todos os requisitos aplicáveis relativamente aos dispositivos que certificou.
 
-4. Os dispositivos legalmente colocados no mercado nos termos da Diretiva 98/79/CE antes de 26 de maio de 2022 podem continuar a ser disponibilizados no mercado ou a entrar em serviço até 26 de maio de 2025.
-
-Os dispositivos legalmente colocados no mercado a partir de 26 de maio de 2022 nos termos do n.º 3 do presente artigo podem continuar a ser disponibilizados no mercado ou a entrar em serviço até às seguintes datas:
-
-a) 26 de maio de 2026 para os dispositivos referidos no n.º 3, segundo parágrafo, ou no n.º 3, terceiro parágrafo, alínea a);
-
-b) 26 de maio de 2027 para os dispositivos referidos no n.º 3, terceiro parágrafo, alínea b);
-
-c) 26 de maio de 2028 para os dispositivos referidos no n.º 3, terceiro parágrafo, alíneas c) e d).
+4. Os dispositivos legalmente colocados no mercado nos termos da Diretiva 98/79/CE antes de 26 de maio de 2022 e os dispositivos legalmente colocados no mercado a partir de 26 de maio de 2022 nos termos do n.º 3 do presente artigo podem continuar a ser disponibilizados no mercado ou a entrar em serviço.
 
 5. Em derrogação do disposto na Diretiva 98/79/CE, os dispositivos que cumpram com o disposto no presente regulamento podem ser colocados no mercado antes de 26 de maio de 2022.
 
