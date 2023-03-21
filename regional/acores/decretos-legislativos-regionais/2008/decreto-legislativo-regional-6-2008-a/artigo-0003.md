@@ -13,3 +13,5 @@
 6 - O património afecto à Escola Profissional de Capelas reingressa, com dispensa de qualquer formalidade, no património da Região Autónoma dos Açores.
 
 7 - Todos os activos e passivos financeiros da Escola Profissional de Capelas, bem como as dotações orçamentais inscritas a seu favor, transitam, com dispensa de quaisquer formalidades, para o fundo escolar da Escola Profissional de Capelas.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto Legislativo Regional n.º 10/2023/A - Diário da República n.º 56/2023, Série I de 2023-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2023-210488520), em vigor a partir de 2023-03-21

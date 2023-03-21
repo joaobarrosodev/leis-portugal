@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Norma revogatória](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Republicação do Decreto Legislativo Regional n.º 26/2005/A](anexo/anexo.md)
 
 ### Capítulo I — Objecto e âmbito
