@@ -21,7 +21,7 @@
 | succinato de D-alfa-tocoferil-polietilenoglicol-1000 (TPGS) |  |  | X |  |  |  |
 | Vitamina K |  |  |  |  |  |  |
 | filoquinona (fitomenadiona) | X | X | X | X |  |  |
-| menaquinona [(^1^)](http://publications.europa.eu/resource/cellar/66b58a63-ad04-11eb-9767-01aa75ed71a1.0020.02/DOC_1#E0002) |  |  | X | X |  |  |
+| menaquinona [(^1^)](http://publications.europa.eu/resource/cellar/c8ecead3-d369-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0002) |  |  | X | X |  |  |
 | Vitamina C |  |  |  |  |  |  |
 | Ácido L-ascórbico | X | X | X | X |  |  |
 | L-ascorbato de sódio | X | X | X | X |  |  |
@@ -37,6 +37,9 @@
 | Niacina |  |  |  |  |  |  |
 | ácido nicotínico | X | X | X | X |  |  |
 | nicotinamida | X | X | X | X |  |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32023R0439) |  |  |  |  |  |  |
+| cloreto de nicotinamida-ribósido |  |  | X | X |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32013R0609) |  |  |  |  |  |  |
 | Vitamina B6 |  |  |  |  |  |  |
 | cloridrato de piridoxina | X | X | X | X |  |  |
 | piridoxina-5’-fosfato | X | X | X | X |  |  |
@@ -149,7 +152,7 @@
 | selenato de sódio | X |  | X | X |  |  |
 | hidrogenosselenito de sódio |  |  | X | X |  |  |
 | selenito de sódio | X |  | X | X |  |  |
-| levedura enriquecida em selénio [(^2^)](http://publications.europa.eu/resource/cellar/66b58a63-ad04-11eb-9767-01aa75ed71a1.0020.02/DOC_1#E0003) |  |  | X | X |  |  |
+| levedura enriquecida em selénio [(^2^)](http://publications.europa.eu/resource/cellar/c8ecead3-d369-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0003) |  |  | X | X |  |  |
 | Crómio |  |  |  |  |  |  |
 | cloreto de crómio (III) e a sua forma hexa-hidratada |  |  | X | X |  |  |
 | sulfato de crómio (III) e a sua forma hexa-hidratada |  |  | X | X |  |  |
@@ -174,13 +177,13 @@
 | Boro |  |  |  |  |  |  |
 | borato de sódio |  |  | X | X |  |  |
 | ácido bórico |  |  | X | X |  |  |
-| Aminoácidos [(^3^)](http://publications.europa.eu/resource/cellar/66b58a63-ad04-11eb-9767-01aa75ed71a1.0020.02/DOC_1#E0004) |  |  |  |  |  |  |
+| Aminoácidos [(^3^)](http://publications.europa.eu/resource/cellar/c8ecead3-d369-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0004) |  |  |  |  |  |  |
 | L-alanina |  |  | X | X |  |  |
 | L-arginina | X e respetivo cloridrato | X e respetivo cloridrato | X | X |  |  |
 | ácido L-aspártico |  |  | X |  |  |  |
 | L-citrulina |  |  | X |  |  |  |
 | L-cisteína | X e respetivo cloridrato | X e respetivo cloridrato | X | X |  |  |
-| Cistina [(^4^)](http://publications.europa.eu/resource/cellar/66b58a63-ad04-11eb-9767-01aa75ed71a1.0020.02/DOC_1#E0005) | X e respetivo cloridrato | X e respetivo cloridrato | X | X |  |  |
+| Cistina [(^4^)](http://publications.europa.eu/resource/cellar/c8ecead3-d369-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0005) | X e respetivo cloridrato | X e respetivo cloridrato | X | X |  |  |
 | L-histidina | X e respetivo cloridrato | X e respetivo cloridrato | X | X |  |  |
 | ácido L-glutâmico |  |  | X | X |  |  |
 | L-glutamina |  |  | X | X |  |  |
