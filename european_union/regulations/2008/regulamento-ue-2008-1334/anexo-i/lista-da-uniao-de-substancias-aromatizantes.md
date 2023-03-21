@@ -17,12 +17,12 @@ O quadro 1 contém as seguintes informações:
 | 10 | Ovos e ovoprodutos |
 | 11 | Açúcares, xaropes, mel e edulcorantes de mesa |
 | 12 | Sais, especiarias, sopas, molhos, saladas e produtos proteicos |
-| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/3f0a2fdc-4f0b-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0005) |
+| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/a551ced9-cd6b-11ed-a05c-01aa75ed71a1.0014.02/DOC_1#E0005) |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.2 | Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico |
 | 15 | Aperitivos e salgadinhos prontos a comer |
 | 16 | Sobremesas, exceto produtos abrangidos pelas categorias 1, 3 e 4 |
-| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/3f0a2fdc-4f0b-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0006), exceto suplementos alimentares destinados a lactentes e crianças jovens |
+| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/a551ced9-cd6b-11ed-a05c-01aa75ed71a1.0014.02/DOC_1#E0006), exceto suplementos alimentares destinados a lactentes e crianças jovens |
 | 18 | Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, exceto géneros alimentícios destinados a lactentes e crianças jovens |
 | (^1^) JO L 124 de 20.5.2009, p. 21. (^2^) JO L 183 de 12.7.2002, p. 51. |  |
 
@@ -637,6 +637,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 05.224 | (4E)-Hexenal | 25166-87-4 | 1622 |  |  |  |  | AESA |
 | 05.225 | 6-Metil-heptanal | 63885-09-6 |  |  |  |  |  | AESA |
 | 05.226 | E-4-Undecenal | 68820-35-9 |  |  |  |  |  | AESA |
+| [▼M31](http://publications.europa.eu/resource/celex/32023R0441) |  |  |  |  |  |  |  |  |
+| 05.229 | 2-hidroxi-4-metoxibenzaldeído | 673-22-3 |  |  |  | Isolado a partir de *Periploca sepium* |  | EFSA |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 06.001 | 1,1-Dietoxietano | 105-57-7 | 941 | 35 |  |  |  | AESA |
 | 06.002 | 5-Hidroxi-2-fenil-1,3-dioxano | 1708-40-3 | 838 | 36 | No mínimo 98 % (soma de 5-hidroxi-2-fenil-1,3-dioxano e 2-fenil-4-hidroximetil-1,3-dioxalano) |  |  | AESA |
 | 06.003 | alfa-alfa-Dimetoxitolueno | 1125-88-8 | 837 | 37 |  |  |  | AESA |
