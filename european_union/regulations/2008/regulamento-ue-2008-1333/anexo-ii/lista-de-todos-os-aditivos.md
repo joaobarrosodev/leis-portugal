@@ -21,7 +21,7 @@
 | E 140 | Clorofilas e clorofilinas |
 | E 141 | Complexos cúpricos de clorofilas e clorofilinas |
 | E 142 | Verde S |
-| E 150a | Caramelo simples [(^1^)](http://publications.europa.eu/resource/cellar/6ac82d5f-5f66-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0019) |
+| E 150a | Caramelo simples [(^1^)](http://publications.europa.eu/resource/cellar/f8d6113d-d85d-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0019) |
 | E 150b | Caramelo sulfítico cáustico |
 | E 150c | Caramelo de amónia |
 | E 150d | Caramelo sulfítico de amónia |
@@ -39,12 +39,12 @@
 | E 160d | Licopeno |
 | E 160e | Beta-apo-8′-carotenal (C 30) |
 | E 161b | Luteína |
-| E 161g | Cantaxantina [(^*1^)](http://publications.europa.eu/resource/cellar/6ac82d5f-5f66-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0020) |
+| E 161g | Cantaxantina [(^*1^)](http://publications.europa.eu/resource/cellar/f8d6113d-d85d-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0020) |
 | E 162 | Vermelho de beterraba, betanina |
 | E 163 | Antocianinas |
 | E 170 | Carbonato de cálcio |
 | [▼M98](http://publications.europa.eu/resource/celex/32022R0063) |  |
-| E 171 | Dióxido de titânio [(^*2^)](http://publications.europa.eu/resource/cellar/6ac82d5f-5f66-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0021) |
+| E 171 | Dióxido de titânio [(^*2^)](http://publications.europa.eu/resource/cellar/f8d6113d-d85d-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0021) |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 172 | Óxidos e hidróxidos de ferro |
 | E 173 | Alumínio |
@@ -69,6 +69,8 @@
 | E 960a | Glicosídeos de esteviol provenientes de estévia |
 | [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |
 | E 960c | Glicosídeos de esteviol produzidos enzimaticamente |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |
+| E 960d | Glicosídeos de esteviol glicosilados |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 961 | Neotame |
 | E 962 | Sal de aspartame-acessulfame |
@@ -93,10 +95,10 @@
 | E 202 | Sorbato de potássio |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) ————— |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
-| E 210 | Ácido benzóico [(^1^)](http://publications.europa.eu/resource/cellar/6ac82d5f-5f66-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0022) |
-| E 211 | Benzoato de sódio [(^1^)](http://publications.europa.eu/resource/cellar/6ac82d5f-5f66-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0022) |
-| E 212 | Benzoato de potássio [(^1^)](http://publications.europa.eu/resource/cellar/6ac82d5f-5f66-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0022) |
-| E 213 | Benzoato de cálcio [(^1^)](http://publications.europa.eu/resource/cellar/6ac82d5f-5f66-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0022) |
+| E 210 | Ácido benzóico [(^1^)](http://publications.europa.eu/resource/cellar/f8d6113d-d85d-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0022) |
+| E 211 | Benzoato de sódio [(^1^)](http://publications.europa.eu/resource/cellar/f8d6113d-d85d-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0022) |
+| E 212 | Benzoato de potássio [(^1^)](http://publications.europa.eu/resource/cellar/f8d6113d-d85d-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0022) |
+| E 213 | Benzoato de cálcio [(^1^)](http://publications.europa.eu/resource/cellar/f8d6113d-d85d-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0022) |
 | E 214 | *p*-Hidroxibenzoato de etilo |
 | E 215 | *p*-Hidroxibenzoato de etilo sódico |
 | E 218 | *p*-Hidroxibenzoato de metilo |
@@ -124,7 +126,7 @@
 | E 252 | Nitrato de potássio |
 | E 260 | Ácido acético |
 | [▼M20](http://publications.europa.eu/resource/celex/32013R0025) |  |
-| E 261 | Acetatos de potássio [(^4^)](http://publications.europa.eu/resource/cellar/6ac82d5f-5f66-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0025) |
+| E 261 | Acetatos de potássio [(^4^)](http://publications.europa.eu/resource/cellar/f8d6113d-d85d-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0025) |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 262 | Acetatos de sódio |
 | E 263 | Acetato de cálcio |
@@ -306,9 +308,9 @@
 | E 554 | Silicato de alumínio e sódio |
 | E 555 | Silicato de alumínio e potássio |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |
-| E 556 | Silicato de alumínio e cálcio [(^2^)](http://publications.europa.eu/resource/cellar/6ac82d5f-5f66-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0023) |
-| E 558 | Bentonite [(^3^)](http://publications.europa.eu/resource/cellar/6ac82d5f-5f66-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0024) |
-| E 559 | Silicato de alumínio (caulino) [(^3^)](http://publications.europa.eu/resource/cellar/6ac82d5f-5f66-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0024) |
+| E 556 | Silicato de alumínio e cálcio [(^2^)](http://publications.europa.eu/resource/cellar/f8d6113d-d85d-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0023) |
+| E 558 | Bentonite [(^3^)](http://publications.europa.eu/resource/cellar/f8d6113d-d85d-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0024) |
+| E 559 | Silicato de alumínio (caulino) [(^3^)](http://publications.europa.eu/resource/cellar/f8d6113d-d85d-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0024) |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 570 | Ácidos gordos |
 | E 574 | Ácido glucónico |
@@ -377,6 +379,8 @@
 | E 1208 | Copolímero de acetato de vinilo-polivinilpirrolidona. |
 | [▼M43](http://publications.europa.eu/resource/celex/32014R0685) |  |
 | E 1209 | Copolímero de enxerto de álcool polivinílico-polietilenoglicol |
+| [▼M104](http://publications.europa.eu/resource/celex/32023R0440) |  |
+| E 1210 | Carbómero |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 1404 | Amido oxidado |
 | E 1410 | Fosfato de monoamido |

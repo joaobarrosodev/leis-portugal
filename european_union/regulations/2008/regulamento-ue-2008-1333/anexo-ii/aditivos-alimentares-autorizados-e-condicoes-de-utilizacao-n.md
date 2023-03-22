@@ -80,8 +80,8 @@
 | E 955 | Sucralose | 400 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 957 | Taumatina | 5 |  | Unicamente como intensificador de sabor |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 100 | (1) (60) | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 100 | (1) (60) | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 961 | Neotame | 32 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
@@ -477,7 +477,7 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  |  |  |
 | [▼M91](http://publications.europa.eu/resource/celex/32020R0355) |  |  |  |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/6ac82d5f-5f66-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0038), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/f8d6113d-d85d-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0038), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 10 000 |  | Unicamente emulsões gordas para panificação |  |
 | E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos | 5 000 |  | Unicamente emulsões gordas para fritura |  |
@@ -537,8 +537,8 @@
 | E 955 | Sucralose | 320 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 957 | Taumatina | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 200 | (1) (60) | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 200 | (1) (60) | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 26 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 800 | (11)b (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
@@ -710,8 +710,8 @@
 | E 954 | Sacarina e seus sais de Na, K e Ca | 160 | (52) | Unicamente conservas agridoces de fruta e de produtos hortícolas |  |
 | E 955 | Sucralose | 180 |  | Unicamente conservas agridoces de fruta e de produtos hortícolas |  |
 | E 959 | Neo-hesperidina DC | 100 |  | Unicamente conservas agridoces de fruta e de produtos hortícolas |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 100 | (1) (60) | Unicamente conservas agridoces de fruta e de produtos hortícolas |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 100 | (1) (60) | Unicamente conservas agridoces de fruta e de produtos hortícolas |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 10 |  | Unicamente conservas agridoces de fruta e de produtos hortícolas |  |
 | E 962 | Sal de aspartame-acessulfame | 200 | (11)a (49) (50) | Unicamente conservas agridoces de fruta e de produtos hortícolas |  |
@@ -905,8 +905,8 @@
 | E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (52) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 955 | Sucralose | 400 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 200 | (1) (60) | Unicamente com valor energético reduzido |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 200 | (1) (60) | Unicamente com valor energético reduzido |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
@@ -968,8 +968,8 @@
 | E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (51) | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 955 | Sucralose | 400 | (52) | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 200 | (1) (60) | Unicamente doces, geleias e citrinadas com valor energético reduzido |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 200 | (1) (60) | Unicamente doces, geleias e citrinadas com valor energético reduzido |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 961 | Neotame | 2 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄**, como intensificador de sabor |  |
@@ -1048,8 +1048,8 @@
 | E 955 | Sucralose | 400 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 959 | Neo-hesperidina DC | 5 |  | Unicamente geleias de frutos como intensificador de sabor |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 200 | (1) (60) | Unicamente doces, geleias e citrinadas com valor energético reduzido |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 200 | (1) (60) | Unicamente doces, geleias e citrinadas com valor energético reduzido |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 961 | Neotame | 2 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄**, como intensificador de sabor |  |
@@ -1131,8 +1131,8 @@
 | E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (52) | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
 | E 955 | Sucralose | 400 |  | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 200 | (1) (60) | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 200 | (1) (60) | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
 | [▼M48](http://publications.europa.eu/resource/celex/32014R1092) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
@@ -1233,8 +1233,8 @@
 | E 955 | Sucralose | 800 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 957 | Taumatina | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 100 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 270 | (1) (60) | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 270 | (1) (60) | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 65 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
@@ -1332,8 +1332,8 @@
 | E 955 | Sucralose | 800 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 957 | Taumatina | 50 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 100 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 270 | (1) (60) | Unicamente produtos à base de cacau ou fruta seca, com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 270 | (1) (60) | Unicamente produtos à base de cacau ou fruta seca, com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 65 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
@@ -1353,8 +1353,8 @@
 | E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (52) | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 955 | Sucralose | 400 |  | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 330 | (1) (60) | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 330 | (1) (60) | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
@@ -1382,8 +1382,8 @@
 | E 955 | Sucralose | 1 000 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 957 | Taumatina | 50 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 100 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 350 | (1) (60) | Unicamente produtos de confeitaria sem adição de açúcares Unicamente produtos de confeitaria duros com valor energético reduzido (rebuçados e chupa-chupas) Unicamente produtos de confeitaria moles com valor energético reduzido (caramelos, gomas de frutos e produtos esponjosos de açúcar/*marshmallows*) Unicamente alcaçuz com valor energético reduzido Unicamente nogado com valor energético reduzido Unicamente maçapão com valor energético reduzido |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 350 | (1) (60) | Unicamente produtos de confeitaria sem adição de açúcares Unicamente produtos de confeitaria duros com valor energético reduzido (rebuçados e chupa-chupas) Unicamente produtos de confeitaria moles com valor energético reduzido (caramelos, gomas de frutos e produtos esponjosos de açúcar/*marshmallows*) Unicamente alcaçuz com valor energético reduzido Unicamente nogado com valor energético reduzido Unicamente maçapão com valor energético reduzido |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) | Unicamente produtos de confeitaria sem adição de açúcar |  |
@@ -1395,8 +1395,8 @@
 | E 954 | Sacarina e seus sais de Na, K e Ca | 3 000 | (52) | Unicamente mini-rebuçados para refrescar o hálito sem adição de açúcar |  |
 | E 955 | Sucralose | 2 400 |  | Unicamente mini-rebuçados para refrescar o hálito sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 400 |  | Unicamente mini-rebuçados para refrescar o hálito sem adição de açúcar |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 2 000 | (1) (60) | Unicamente minirrebuçados para refrescar o hálito, com valor energético reduzido ou sem adição de açúcares |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 2 000 | (1) (60) | Unicamente mini-rebuçados para refrescar o hálito, com valor energético reduzido ou sem adição de açúcares |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 200 |  | Unicamente mini-rebuçados para refrescar o hálito sem adição de açúcar |  |
 | E 961 | Neotame | 3 |  | Unicamente mini-rebuçados para refrescar o hálito e pastilhas para a garganta muito aromatizadas, sem adição de açúcar, como intensificador de sabor |  |
@@ -1406,8 +1406,8 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 951 | Aspartame | 2 000 |  | Unicamente pastilhas refrescantes muito aromatizadas para a garganta, sem adição de açúcar |  |
 | E 955 | Sucralose | 1 000 |  | Unicamente pastilhas refrescantes muito aromatizadas para a garganta, sem adição de açúcar |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 670 | (1) (60) | Unicamente pastilhas refrescantes muito aromatizadas para a garganta, com valor energético reduzido ou sem adição de açúcares |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 670 | (1) (60) | Unicamente pastilhas refrescantes muito aromatizadas para a garganta, com valor energético reduzido ou sem adição de açúcares |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 65 |  | Unicamente pastilhas refrescantes muito aromatizadas para a garganta, sem adição de açúcar |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
@@ -1499,8 +1499,8 @@
 | E 955 | Sucralose | 3 000 |  | Unicamente produtos sem adição de açúcar |  |
 | E 957 | Taumatina | 50 |  | Unicamente produtos sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 400 |  | Unicamente produtos sem adição de açúcar |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 3 300 | (1) (60) | Unicamente produtos sem adição de açúcar |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 3300 | (1) (60) | Unicamente produtos sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 250 |  | Unicamente produtos sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 2 000 | (11)a (49) (50) | Unicamente produtos sem adição de açúcar |  |
@@ -1624,8 +1624,8 @@
 | E 955 | Sucralose | 1 000 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 957 | Taumatina | 50 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 100 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 330 | (1) (60) | Unicamente produtos de confeitaria sem adição de açúcar |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 330 | (1) (60) | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) | Unicamente produtos de confeitaria sem adição de açúcar |  |
@@ -1638,8 +1638,8 @@
 | E 955 | Sucralose | 800 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 957 | Taumatina | 50 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 100 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 270 | (1) (60) | Unicamente produtos à base de cacau ou fruta seca, com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 270 | (1) (60) | Unicamente produtos à base de cacau ou fruta seca, com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 65 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
@@ -1726,8 +1726,8 @@
 | E 954 | Sacarina e seus sais de Na, K e Ca | 100 | (52) | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 955 | Sucralose | 400 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 330 | (1) (60) | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15%, contendo pelo menos 20% de farelo, de valor energético reduzido ou sem adição de açúcar |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 330 | (1) (60) | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
@@ -1972,8 +1972,8 @@
 | E 951 | Aspartame | 1 000 |  | Unicamente hóstias e obreias (*essoblaten*) |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 800 | (52) | Unicamente hóstias e obreias (*essoblaten*) |  |
 | E 955 | Sucralose | 800 |  | Unicamente hóstias e obreias (*essoblaten*) |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 330 | (1) (60) | Unicamente hóstias e obreias (*essoblaten*) |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 330 | (1) (60) | Unicamente hóstias e obreias (*essoblaten*) |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 60 |  | Unicamente hóstias e obreias (*essoblaten*) |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente hóstias e obreias (*essoblaten*) |  |
@@ -2534,8 +2534,8 @@
 | E 954 | Sacarina e seus sais de Na, K e Ca | 160 |  | Unicamente conservas e semiconservas agridoces de peixe e marinadas de peixe, crustáceos e moluscos |  |
 | E 955 | Sucralose | 120 |  | Unicamente conservas e semiconservas agridoces de peixe e marinadas de peixe, crustáceos e moluscos |  |
 | E 959 | Neo-hesperidina DC | 30 |  | Unicamente conservas e semiconservas agridoces de peixe e marinadas de peixe, crustáceos e moluscos |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 200 | (1) (60) | Unicamente conservas e semiconservas agridoces de peixe e marinadas de peixe, crustáceos e moluscos |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 200 | (1) (60) | Unicamente conservas e semiconservas agridoces de peixe e marinadas de peixe, crustáceos e moluscos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 10 |  | Unicamente conservas e semiconservas agridoces de peixe e marinadas de peixe, crustáceos e moluscos |  |
 | E 962 | Sal de aspartame-acessulfame | 200 | (11)a | Unicamente conservas e semiconservas agridoces de peixe e marinadas de peixe, crustáceos e moluscos |  |
@@ -2681,8 +2681,8 @@
 | E 955 | Sucralose | *quantum satis* |  |  |  |
 | E 957 | Taumatina | *quantum satis* |  |  |  |
 | E 959 | Neo-hesperidina DC | *quantum satis* |  |  |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | *quantum satis* | (1) (60) |  |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | *quantum satis* | (1) (60) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | *quantum satis* |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | *quantum satis* |  |  |  |
@@ -2730,8 +2730,8 @@
 | E 955 | Sucralose | *quantum satis* |  |  |  |
 | E 957 | Taumatina | *quantum satis* |  |  |  |
 | E 959 | Neo-hesperidina DC | *quantum satis* |  |  |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | *quantum satis* | (1) (60) |  |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | *quantum satis* | (1) (60) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | *quantum satis* |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | *quantum satis* |  |  |  |
@@ -2786,8 +2786,8 @@
 | E 955 | Sucralose | *quantum satis* |  |  |  |
 | E 957 | Taumatina | *quantum satis* |  |  |  |
 | E 959 | Neo-hesperidina DC | *quantum satis* |  |  |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | *quantum satis* | (1) (60) |  |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | *quantum satis* | (1) (60) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | *quantum satis* |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | *quantum satis* |  |  |  |
@@ -2949,8 +2949,8 @@
 | E 954 | Sacarina e seus sais de Na, K e Ca | 320 | (52) |  |  |
 | E 955 | Sucralose | 140 |  |  |  |
 | E 959 | Neo-hesperidina DC | 50 |  |  |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 120 | (1) (60) |  |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 120 | (1) (60) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 12 |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)b (49) (50) |  |  |
@@ -2997,8 +2997,8 @@
 | E 954 | Sacarina e seus sais de Na, K e Ca | 110 | (52) | Unicamente sopas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 955 | Sucralose | 45 |  | Unicamente sopas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente sopas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 40 | (1) (60) | Unicamente sopas com valor energético reduzido |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 40 | (1) (60) | Unicamente sopas com valor energético reduzido |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 5 |  | Unicamente sopas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 962 | Sal de aspartame-acessulfame | 110 | (11)b (49) (50) | Unicamente sopas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
@@ -3070,9 +3070,9 @@
 | E 957 | Taumatina | 5 |  | Unicamente como intensificador de sabor |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 959 | Neo-hesperidina DC | 50 |  |  |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 120 | (1) (60) | Exceto molho de soja (fermentado e não fermentado |  |
-| E 960a – 960c | Glicosídeos de esteviol | 175 | (1) (60) | Unicamente molho de soja (fermentado e não fermentado) |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 120 | (1) (60) | Exceto molho de soja (fermentado e não fermentado) |  |
+| E 960a – 960d | Glicosídeos de esteviol | 175 | (1) (60) | Unicamente molho de soja (fermentado e não fermentado) |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 12 |  |  |  |
 | E 961 | Neotame | 2 |  | Unicamente como intensificador de sabor |  |
@@ -3430,8 +3430,8 @@
 | E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (52) |  |  |
 | E 955 | Sucralose | 400 |  |  |  |
 | E 959 | Neo-hesperidina DC | 100 |  |  |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 330 | (1) (60) |  |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 330 | (1) (60) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | 450 | (11)a (49) (50) |  |  |
@@ -3483,8 +3483,8 @@
 | E 954 | Sacarina e seus sais de Na, K e Ca | 240 | (52) |  |  |
 | E 955 | Sucralose | 320 |  |  |  |
 | E 959 | Neo-hesperidina DC | 100 |  |  |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 270 | (1) (60) |  |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 270 | (1) (60) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 26 |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | 450 | (11)a (49) (50) |  |  |
@@ -3562,8 +3562,8 @@
 | E 954 | Sacarina e seus sais de Na, K e Ca | 80 | (52) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 955 | Sucralose | 300 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 30 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 100 | (1) (60) | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 100 | (1) (60) | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 20 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
@@ -3638,8 +3638,8 @@
 | E 959 | Neo-hesperidina DC | 30 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar, excepto bebidas aromatizadas à base de leite e derivados do leite |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente bebidas aromatizadas à base de leite e derivados do leite, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 957 | Taumatina | 0,5 |  | Unicamente bebidas aromatizadas à base de água, não alcoólicas; unicamente como intensificador de sabor |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 80 | (1) (60) | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 80 | (1) (60) | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 20 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 961 | Neotame | 2 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar, como intensificador de sabor |  |
@@ -3694,10 +3694,10 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente produtos em pó para a preparação de bebidas quentes |  |
 | E 481-482 | Estearoíl-2-lactilatos de sódio e cálcio | 2 000 | (1) | Unicamente produtos em pó para a preparação de bebidas quentes |  |
 | E 491-495 | Ésteres de sorbitano | 500 | (1) | Unicamente chá líquido concentrado e infusões líquidas concentradas de frutos e plantas |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 30 | (1) (60) 93 | Unicamente café, chá e infusões de plantas, com baixo valor energético ou sem adição de açúcar |  |
-| E 960a – 960c | Glicosídeos de esteviol | 30 | (1) (60) 93 | Unicamente produtos aromatizados de café instantâneo e de *cappuccino* instantâneo, com baixo valor energético ou sem adição de açúcar |  |
-| E 960a – 960c | Glicosídeos de esteviol | 20 | (1) (60) 93 | Unicamente bebidas à base de malte e bebidas aromatizadas com chocolate/*cappuccino*, com baixo valor energético ou sem adição de açúcar |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 30 | (1) (60) (93) | Unicamente café, chá e infusões de plantas, com baixo valor energético ou sem adição de açúcar |  |
+| E 960a – 960d | Glicosídeos de esteviol | 30 | (1) (60) (93) | Unicamente produtos aromatizados de café instantâneo e de *cappuccino* instantâneo, com baixo valor energético ou sem adição de açúcar |  |
+| E 960a – 960d | Glicosídeos de esteviol | 20 | (1) (60) (93) | Unicamente bebidas à base de malte e bebidas aromatizadas com chocolate/*cappuccino*, com baixo valor energético ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -3736,8 +3736,8 @@
 | E 954 | Sacarina e seus sais de Na, K e Ca | 80 | (52) | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; «Bière de table/Tafelbier/Table Beer» (com um teor original de mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 miliequivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
 | E 955 | Sucralose | 250 |  | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; «Bière de table/Tafelbier/Table Beer» (com um teor original de mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 miliequivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
 | E 959 | Neo-hesperidina DC | 10 |  | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; «Bière de table/Tafelbier/Table Beer» (com um teor original de mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 miliequivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 70 | (1) (60) | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2% vol.; «Bière de table/Tafelbier/Table Beer» (com um teor original do mosto inferior a 6%) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 miliequivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 70 | (1) (60) | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol.; “Bière de table/Tafelbier/Table Beer” (com um teor original do mosto inferior a 6 %) com exclusão da “Obergäriges Einfachbier”; cervejas com uma acidez mínima de 30 mili-equivalentes, expressos em NaOH; cervejas pretas do tipo “oud bruin” |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 20 |  | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; «Bière de table/Tafelbier/Table Beer» (com um teor original de mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 miliequivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; «Bière de table/Tafelbier/Table Beer» (com um teor original de mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 miliequivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
@@ -4086,8 +4086,8 @@
 | E 954 | Sacarina e seus sais de Na, K e Ca | 80 | (52) |  |  |
 | E 955 | Sucralose | 250 |  |  |  |
 | E 959 | Neo-hesperidina DC | 30 |  |  |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 150 | (1) (60) |  |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 150 | (1)(60) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 20 |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) |  |  |
@@ -4157,8 +4157,8 @@
 | E 957 | Taumatina | 5 |  | Unicamente como intensificador de sabor |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 959 | Neo-hesperidina DC | 50 |  |  |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 20 | (1) (60) |  |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 20 | (1) (60) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 18 |  |  |  |
 | E 961 | Neotame | 2 |  | Unicamente como intensificador de sabor |  |
@@ -4212,8 +4212,8 @@
 | E 954 | Sacarina e seus sais de Na, K e Ca | 100 | (52) |  |  |
 | E 955 | Sucralose | 200 |  |  |  |
 | E 959 | Neo-hesperidina DC | 50 |  |  |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 20 | (1) (60) |  |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 20 | (1) (60) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 18 |  |  |  |
 | E 961 | Neotame | 2 |  | Unicamente como intensificador de sabor |  |
@@ -4287,8 +4287,8 @@
 | E 955 | Sucralose | 400 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 957 | Taumatina | 5 |  | Unicamente como intensificador de sabor |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 100 | (1) (60) | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 100 | (1) (60) | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
@@ -4371,9 +4371,9 @@
 | E 957 | Taumatina | 400 |  | Unicamente suplementos alimentares para mastigar |  |
 | E 959 | Neo-hesperidina DC | 100 |  |  |  |
 | E 959 | Neo-hesperidina DC | 400 |  | Unicamente suplementos alimentares para mastigar |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 670 | (1) (60) |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 1 800 | (1) (60) | Unicamente suplementos alimentares para mastigar |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 670 | (1) (60) |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 1800 | (1) (60) | Unicamente suplementos alimentares para mastigar |  |
 | [▼M83](http://publications.europa.eu/resource/celex/32018R1497) |  |  |  |  |  |
 | E 961 | Neotame | 60 |  |  |  |
 | E 961 | Neotame | 185 |  | Unicamente suplementos alimentares para mastigar |  |
@@ -4392,6 +4392,9 @@
 | E 1207 | Copolímero de metacrilato aniónico | 100 000 |  | Exceto suplementos alimentares para mastigar |  |
 | E 1208 | Copolímero de acetato de vinilo-polivinilpirrolidona | 100 000 |  | Exceto suplementos alimentares para mastigar |  |
 | E 1209 | Copolímero de enxerto de álcool polivinílico-polietilenoglicol | 100 000 |  | Exceto suplementos alimentares para mastigar |  |
+| [▼M104](http://publications.europa.eu/resource/celex/32023R0440) |  |  |  |  |  |
+| E 1210 | Carbómero | 200 000 |  |  |  |
+| [▼M83](http://publications.europa.eu/resource/celex/32018R1497) |  |  |  |  |  |
 | E 1505 | Citrato trietílico | 3 500 |  | Unicamente suplementos alimentares em cápsulas e comprimidos |  |
 | E 1521 | Polietilenoglicol | 10 000 |  | Unicamente suplementos alimentares em cápsulas e comprimidos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -4453,9 +4456,9 @@
 | E 957 | Taumatina | 400 |  | Unicamente suplementos alimentares em xarope |  |
 | E 959 | Neo-hesperidina DC | 50 |  |  |  |
 | E 959 | Neo-hesperidina DC | 400 |  | Unicamente suplementos alimentares em xarope |  |
-| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |  |  |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 200 | (1) (60) |  |  |
-| E 960a – 960c | Glicosídeos de esteviol | 1 800 | (1) (60) | Unicamente suplementos alimentares em xarope |  |
+| [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 200 | (1) (60) |  |  |
+| E 960a – 960d | Glicosídeos de esteviol | 1800 | (1) (60) | Unicamente suplementos alimentares em xarope |  |
 | [▼M83](http://publications.europa.eu/resource/celex/32018R1497) |  |  |  |  |  |
 | E 961 | Neotame | 20 |  |  |  |
 | E 961 | Neotame | 185 |  | Unicamente suplementos alimentares em xarope |  |
@@ -4465,6 +4468,8 @@
 | E 962 | Sal de aspartame-acessulfame | 2 000 | (11)a (49) (50) | Unicamente suplementos alimentares em xarope |  |
 | E 969 | Advantame | 6 |  |  |  |
 | E 969 | Advantame | 55 |  | Unicamente suplementos alimentares em xarope |  |
+| [▼M104](http://publications.europa.eu/resource/celex/32023R0440) |  |  |  |  |  |
+| E 1210 | Carbómero | 30 000 |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
