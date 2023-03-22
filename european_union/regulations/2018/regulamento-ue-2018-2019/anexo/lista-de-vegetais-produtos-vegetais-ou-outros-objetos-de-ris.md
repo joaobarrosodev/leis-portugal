@@ -46,7 +46,7 @@ ex 06 02 [**►M12**](http://publications.europa.eu/resource/celex/32022R1942) *
 
 ex 06 02 [**►M11**](http://publications.europa.eu/resource/celex/32022R1916) *Juglans* L., com exceção de: — vegetais para plantação, até dois anos, com a raiz nua, sem folhas e com um diâmetro máximo de 2 cm na base do caule, de *Juglans regia* L. originários da Turquia; e — vegetais para plantação enxertados e porta-enxertos, até dois anos, com a raiz nua, em dormência, sem folhas, de *Juglans regia* L. originários da Moldávia **◄**
 
-ex 06 02 *Ligustrum* L.
+ex 06 02 [**►M14**](http://publications.europa.eu/resource/celex/32023R0446) *Ligustrum* L., com exceção dos vegetais para plantação de *Ligustrum delavayanum* e *Ligustrum japonicum*, com um máximo de 20 anos, em meio de cultura, com um diâmetro máximo de 18 cm na base do caule, originários do Reino Unido**◄**
 
 ex 06 02 [**►M10**](http://publications.europa.eu/resource/celex/32022R1404) *Lonicera* L., com exceção de vegetais enraizados para plantação em meio de cultura, até quatro anos, de *Lonicera x bella*, *Lonicera caprifolium*, *Lonicera caucasica*, *Lonicera etrusca*, *Lonicera fragrantissima*, *Lonicera hellenica*, *Lonicera ligustrina*, *Lonicera sempervirens* e *Lonicera tatarica* originários da Turquia**◄**
 
