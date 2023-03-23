@@ -17,3 +17,11 @@
 8 - No caso das comunicações por telefonia vocal a que se refere o artigo 18.º do Decreto-Lei n.º 95/2006, de 29 de maio, alterado pelo Decreto-Lei n.º 317/2009, de 30 de outubro, pelas Leis n.os 46/2011, de 24 de junho, e 14/2012, de 26 de março, e pelo Decreto-Lei n.º 242/2012, de 7 de novembro, a descrição das características principais do serviço financeiro a prestar deve incluir, nos termos do artigo 14.º daquele diploma, pelo menos os elementos a que se referem as secções 3 a 6 da parte I do anexo I ao presente decreto-lei.
 
 9 - Qualquer informação adicional que os mutuantes ou, se for caso disso, os intermediários de crédito entendam prestar ao consumidor deve ser dada em documento separado, anexo à FINE.
+
+10 - Quando o contrato de crédito se destine à aquisição ou construção de habitação própria permanente, o mutuante apresenta ao consumidor:
+
+a) A ficha de informação normalizada, prevista no n.º 1, com a simulação das condições do contrato de crédito para as modalidades de taxa de juro variável, fixa e mista;
+
+b) Uma proposta de contrato de crédito com a modalidade de taxa de juro escolhida pelo consumidor, na sequência da simulação prevista na alínea anterior.
+
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 20-B/2023 - Diário da República n.º 58/2023, 1º Suplemento, Série I de 2023-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-b-2023-210543863), em vigor a partir de 2023-03-23, produz efeitos a partir de 2023-01-01
