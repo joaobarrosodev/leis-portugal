@@ -937,8 +937,10 @@
 | Tiossulfato de sódio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Tirosina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Toldimfos |  | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| Toltrazuril | Toltrazuril sulfona | Todos os mamíferos destinados à produção de alimentos | 100 μg/kg 150 μg/kg 500 μg/kg 250 μg/kg | Músculo Tecido adiposo Fígado Rim | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de leite para consumo humano. Não utilizar em animais produtores de ovos para consumo humano. | Agentes antiparasitários/Agentes activos contra os protozoários |
-| Aves de capoeira | 100 μg/kg 200 μg/kg 600 μg/kg 400 μg/kg | Músculo Pele e tecido adiposo Fígado Rim |  |  |  |  |
+| [▼M87](http://publications.europa.eu/resource/celex/32023R0454) |  |  |  |  |  |  |
+| Toltrazuril | Toltrazuril sulfona | Todas as espécies de mamíferos destinadas à produção de alimentos | 100 μg/kg 150 μg/kg 500 μg/kg 250 μg/kg | Músculo Tecido adiposo Fígado Rim | No que diz respeito aos suínos, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de leite para consumo humano. | Agentes antiparasitários/Agentes ativos contra os protozoários |
+| Aves de capoeira | 100 μg/kg 200 μg/kg 600 μg/kg 400 μg/kg 140 μg/kg | Músculo Pele e tecido adiposo Fígado Rim Ovos | NENHUMA ENTRADA |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Tosilcloramida de sódio | NÃO SE APLICA | Bovinos, equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico. | NENHUMA ENTRADA |
 | Peixes de barbatana | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em meio aquático. |  |  |  |
 | Tragacanto | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
