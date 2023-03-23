@@ -84,7 +84,7 @@ xxxiv) Artigo 54.º, n.º 1, n.º 2, primeiro parágrafo, e n.º 3,
 
 xxxv) Artigo 57.º, n.^os^ 1, 2 e 8 e n.º 10, primeiro parágrafo
 
-xxxvi) Artigo 58.º, n.^os^ 1 a 4,
+xxxvi) Artigo 58.º, n.^os^ 1 a 4, e
 
 b) Em relação ao Regulamento (UE) n.º 600/2014:
 
