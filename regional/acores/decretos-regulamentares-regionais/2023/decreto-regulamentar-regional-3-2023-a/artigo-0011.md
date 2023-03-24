@@ -12,4 +12,6 @@ c) Que, no caso de despesas realizadas e efetivamente pagas pelos beneficiários
 
 3 - As despesas abrangidas por um contrato de factoring são elegíveis para apoio após concretização do seu pagamento, pelo beneficiário da operação, à empresa de factoring.
 
-4 - Os investimentos ligados à produção de biocombustíveis ou de energia proveniente de fontes renováveis nas explorações agrícolas, devem respeitar os requisitos previstos no artigo 14.º do Regulamento (UE) n.º 702/2014, da Comissão, de 25 de junho de 2014, na sua redação atual.
+4 - Os investimentos ligados à produção de biocombustíveis ou de energia proveniente de fontes renováveis nas explorações agrícolas devem respeitar os requisitos previstos no artigo 14.º do Regulamento (UE) 2022/2472 da Comissão, de 14 de dezembro de 2022.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 11/2023/A - Diário da República n.º 59/2023, Série I de 2023-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2023-210875032), em vigor a partir de 2023-03-24

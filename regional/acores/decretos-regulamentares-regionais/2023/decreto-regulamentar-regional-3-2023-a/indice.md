@@ -77,3 +77,5 @@
 [Artigo 28.º — Direito subsidiário](artigo-0028.md)
 
 [Artigo 29.º — Entrada em vigor](artigo-0029.md)
+
+[Assinatura](assinatura.md)
