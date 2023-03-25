@@ -416,6 +416,8 @@
 
 [Artigo 152.º — Modo de recolha](anexo/artigo-0152.md)
 
+[Artigo 152.º-A — Conservação dos dados](anexo/artigo-0152-a.md)
+
 [Artigo 153.º — Comunicação e acesso aos dados](anexo/artigo-0153.md)
 
 [Artigo 154.º — Direito de acesso e de informação](anexo/artigo-0154.md)
@@ -427,3 +429,19 @@
 [Artigo 157.º — Lei de proteção de dados pessoais](anexo/artigo-0157.md)
 
 ## Anexo I
+
+[Lista I — a que se refere a alínea a) do n.º 1 do artigo 1.º e a alínea a) do n.º 1 do artigo 4.º](lista-i/anexo.md)
+
+[Lista II — a que se refere a alínea c) do n.º 1 do artigo 1.º e a alínea b) do n.º 1 do artigo 5.º](lista-ii/anexo.md)
+
+[Lista III — a que se refere a alínea d) do n.º 1 do artigo 1.º e alínea a) do n.º 1 do artigo 5.º](lista-iii/anexo.md)
+
+[Lista IV — a que se refere a alínea l) do n.º 1 do artigo 1.º e a alínea h) do n.º 1 do artigo 4.º](lista-iv/anexo.md)
+
+[Lista V — a que se refere a alínea q) do n.º 1 do artigo 1.º](lista-v/anexo.md)
+
+[Lista VI — a que se refere a alínea bb) do artigo 2.º](lista-vi/anexo.md)
+
+[Lista VII — a que se referem as alíneas e) e f) do n.º 1 do artigo 4.º](lista-vii/anexo.md)
+
+[Anexo II — As atividades e estabelecimentos enquadrados, nas seguintes Divisões e Grupos da Classificação Portuguesa das Atividades Económicas, Revisão 3 (CAE Rev.3):](anexo-ii/anexo.md)
