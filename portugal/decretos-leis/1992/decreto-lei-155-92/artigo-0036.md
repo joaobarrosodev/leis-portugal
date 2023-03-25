@@ -8,4 +8,8 @@
 
 4 - O disposto no n.º 3 do artigo 174.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho, alterada pelas Leis n.os 82-B/2014, de 31 de dezembro, 84/2015, de 7 de agosto, e 18/2016, de 20 de junho, é aplicável, com as necessárias adaptações, à reposição por compensação prevista no presente artigo.
 
+5 - Quando a reposição seja dispensada ao abrigo do artigo 39.º, as quantias recebidas pelos beneficiários consideram-se devidamente pagas pelo Estado e pelos seus agentes para todos os efeitos legais, exceto se o despacho de relevação determinar o contrário.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 21/2023 - Diário da República n.º 60/2023, Série I de 2023-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2023-210923317), em vigor a partir de 2023-03-25
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 85/2016 - Diário da República n.º 243/2016, Série I de 2016-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2016-105583346), em vigor a partir de 2016-12-22
