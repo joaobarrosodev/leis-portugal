@@ -1,0 +1,3 @@
+#### PRINCÍPIO DO ENSAIO
+
+Expõem-se culturas de células humanas ou de outros mamíferos ao produto químico em estudo, juntamente com uma fonte exógena de ativação metabólica e sem essa fonte, a menos que se utilizem células com capacidade metabólica adequada (ver ponto 13). Após um período adequado, pré-estabelecido, de exposição das células ao produto químico em estudo, adiciona-se um produto para o bloqueio em metáfase (por exemplo, Colcemid ou colquicina); as células em metáfase são colhidas, coradas e analisadas microscopicamente para detetar a presença de aberrações cromatídicas ou cromossómicas.

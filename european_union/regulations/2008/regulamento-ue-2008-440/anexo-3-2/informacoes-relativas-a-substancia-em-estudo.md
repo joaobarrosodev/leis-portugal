@@ -1,0 +1,5 @@
+#### INFORMAÇÕES RELATIVAS À SUBSTÂNCIA EM ESTUDO
+
+Para além das propriedades da substância em estudo apresentadas na introdução (ponto 3), as outras informações necessárias são a toxicidade para a espécie de peixe a utilizar no ensaio, de preferência a toxicidade assintótica LC50 (*isto é,* independente do tempo) e/ou a toxicidade estimada a partir de ensaios a longo prazo com peixes [p. ex., métodos C.47 (22), C.15 (23), C.14 (24)].
+
+Para a quantificação da substância nas soluções de ensaio, bem como no material biológico, deve utilizar-se um método analítico adequado, de exatidão, precisão e sensibilidade conhecidas, devendo possuir-se informações pormenorizadas sobre a preparação e armazenagem da amostra. Deve também conhecer-se o limite de quantificação da substância em estudo na água e nos tecidos dos peixes. Sempre que se utilizem substâncias com marcação radioativa, estas devem ser de um grau de pureza extremamente elevado (por exemplo, de preferência > 98 %) e a percentagem de radioatividade associada às impurezas deve ser conhecida.

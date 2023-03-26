@@ -1,0 +1,3 @@
+#### PRODUTOS QUÍMICOS DE REFERÊNCIA
+
+9. Para verificar o procedimento, um produto químico de referência é testado em paralelo em recipientes apropriados como parte da experiência: o 3,5-diclorofenol mostrou ser um bom inibidor da produção anaeróbia de gás, assim como para o consumo de oxigénio por lamas ativadas e outras reações bioquímicas. Outros produtos químicos mostraram se mais efetivos na inibição da produção de metano que o 3,5-diclorofenol — é o caso, nomeadamente, do bis-tiocianato de metileno (MBT) e do pentaclorofenol –, mas os resultados obtidos com estes produtos químicos ainda não foram validados. O pentaclorofenol não é recomendado, pois não se encontra disponível na forma pura.

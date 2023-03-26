@@ -1,0 +1,9 @@
+#### INTRODUÇÃO
+
+1. O presente método de ensaio é equivalente à *Test Guideline* 483 (2016) da OCDE. Os métodos de ensaio são revistos periodicamente à luz do progresso científico, das necessidades normativas em evolução e de considerações de bem-estar animal. A presente versão alterada do método de ensaio reflete muitos anos de experiência com este ensaio e o potencial de integração ou de combinação deste ensaio com outros estudos de toxicidade ou genotoxicidade. A combinação de estudos de toxicidade tem potencial para reduzir o número de animais utilizados em ensaios de toxicidade. O presente método faz parte de uma série de métodos de ensaio no domínio da toxicologia genética. Está disponível um documento da OCDE que fornece informações sucintas sobre ensaios de toxicologia genética e resume as alterações recentemente introduzidas nas orientações da OCDE neste domínio (1).
+
+2. O objetivo do ensaio *in vivo* de aberrações cromossómicas em espermatogónias de mamífero consiste em identificar os produtos químicos que causam aberrações cromossómicas estruturais nas células espermatogónias de mamíferos (2) (3) (4). Além disso, o presente ensaio é relevante para a avaliação da genotoxicidade, porquanto, embora possam variar consoante as espécies, os fatores do metabolismo *in vivo*, da farmacocinética e dos processos de reparação do ADN estão ativos e contribuem para a resposta. O método do presente ensaio não foi concebido para medir aberrações numéricas e não é normalmente utilizado para esse efeito.
+
+3. O presente ensaio mede aberrações cromossómicas estruturais (tanto cromossómicas como cromatídicas) na divisão das células germinais espermatogónias e, por conseguinte, pressupõe-se que tenha um caráter de previsão da indução de mutações hereditárias nas células germinais.
+
+4. Os termos-chave encontram-se definidos no apêndice.

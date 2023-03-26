@@ -1,0 +1,3 @@
+### B.68. MÉTODO DE ENSAIO IN VITRO DE EXPOSIÇÃO DE CURTA DURAÇÃO PARA IDENTIFICAR i) PRODUTOS QUÍMICOS INDUTORES DE LESÕES OCULARES GRAVES E ii) PRODUTOS QUÍMICOS QUE NÃO NECESSITAM DE SER CLASSIFICADOS EM TERMOS DE IRRITAÇÃO OCULAR NEM DE LESÕES OCULARES GRAVES
+
+A descrição completa deste método de ensaio foi suprimida. O método de ensaio internacional equivalente consta do quadro 2 da parte 0.

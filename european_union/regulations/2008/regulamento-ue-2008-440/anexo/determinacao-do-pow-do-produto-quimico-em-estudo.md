@@ -1,0 +1,3 @@
+#### DETERMINAÇÃO DO POW DO PRODUTO QUÍMICO EM ESTUDO
+
+25. O produto químico em estudo é injetado na menor quantidade detetável. Determina-se o tempo de retenção em duplicado. O coeficiente de partição do produto é obtido por interpolação do fator de capacidade calculado na curva de calibração. Para coeficientes de partição muito baixos ou muito elevados, é necessária uma extrapolação. Nestes casos, em particular, deve prestar-se especial atenção aos intervalos de confiança da curva de regressão. Se o tempo de retenção da amostra estiver fora da gama de tempos de retenção obtidos para as substâncias de referência, é necessário definir um valor-limite.

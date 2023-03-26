@@ -1,0 +1,5 @@
+#### INFORMAÇÕES SOBRE O PRODUTO QUÍMICO EM ESTUDO
+
+Os resultados de um ensaio de toxicidade aguda (ver capítulo C2 do presente anexo: ensaio de imobilização aguda com *Daphnia magna*) podem ser úteis para a seleção de uma gama adequada de concentrações nos ensaios de reprodução. Importa conhecer a solubilidade em água e a pressão de vapor do produto químico em estudo, devendo existir um método analítico fiável para a quantificação do produto químico nas soluções de ensaio, relativamente ao qual estejam descritos a eficiência de recuperação e o limite de determinação.
+
+A fórmula estrutural, o grau de pureza do produto químico em estudo, a estabilidade à luz, a estabilidade nas condições do ensaio, o pKa, o Pow e os resultados do ensaio de biodegradabilidade direta constituem informações relativas ao produto químico em estudo que podem ser úteis para o estabelecimento das condições do ensaio — ver capítulos C.4 (determinação da biodegradabilidade direta) e C.29 (biodegradabilidade direta — CO2 em frascos selados) do presente anexo.

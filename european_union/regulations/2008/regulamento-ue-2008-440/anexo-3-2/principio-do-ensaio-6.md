@@ -1,0 +1,9 @@
+#### PRINCÍPIO DO ENSAIO
+
+16. O produto químico em estudo é administrado, em doses escalonadas, a vários grupos de machos e fêmeas. Os machos devem ser tratados durante, pelo menos, quatro semanas, até ao dia anterior ao da eutanásia, inclusive, o que abrange, no mínimo, duas semanas antes do acasalamento, o período de acasalamento e aproximadamente duas semanas após o acasalamento. Tendo em conta o período limitado de dosagem pré-acasalamento dos machos, a fertilidade pode não constituir um indicador particularmente sensível da toxicidade testicular. Por conseguinte, é essencial um exame histológico pormenorizado dos testículos. A combinação de um período de dosagem pré-acasalamento de duas semanas e de observações subsequentes de acasalamento/fertilidade com um período global de dosagem de, pelo menos, quatro semanas, seguido de histopatologia pormenorizada das gónadas do macho, é considerada suficiente para permitir a deteção da maioria dos efeitos na fertilidade masculina e na espermatogénese.
+
+17. As fêmeas devem ser tratadas ao longo de todo o estudo, ou seja, duas semanas antes do acasalamento – com o objetivo de abranger, pelo menos, dois ciclos éstricos completos –, o período variável até à conceção, a gravidez e, pelo menos, treze dias após o parto, até ao dia anterior ao da eutanásia, inclusive.
+
+18. A duração do estudo, após a aclimatização, com uma avaliação do ciclo éstrico efetuada antes do início do tratamento, depende do desempenho das fêmeas, e é de cerca de 63 dias, [pelo menos 14 dias antes do acasalamento, até 14 dias de acasalamento, 22 dias de gestação, 13 dias de aleitamento].
+
+19. No decurso do período de administração, verifica-se atentamente, todos os dias, se os animais evidenciam sinais de toxicidade. Os que morrem ou são eutanasiados no período de ensaio são autopsiados; no final do ensaio, são eutanasiados e autopsiados os animais sobreviventes.

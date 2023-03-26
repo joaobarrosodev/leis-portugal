@@ -1,0 +1,35 @@
+#### DESCRIÇÃO DO MÉTODO
+
+Os recipientes de ensaio e outros aparelhos que entrem em contacto com as soluções de ensaio devem ser, exclusivamente, de vidro ou outro material quimicamente inerte. Tratar-se-á, normalmente, de copos de vidro.
+
+Por outro lado, será necessário utilizar parte ou a totalidade do seguinte equipamento:
+
+— medidor de oxigénio (com microelétrodo ou outro equipamento adequado para a medição de oxigénio dissolvido em amostras com volume reduzido);
+
+— aparelho adequado para o controlo da temperatura;
+
+— medidor de pH;
+
+— equipamento para a determinação da dureza da água;
+
+— equipamento para a determinação da concentração de carbono orgânico total (COT) da água ou equipamento para a determinação da carência química de oxigénio (CQO);
+
+— aparelho adequado para o controlo do regime de luz e a medição da intensidade da luz.
+
+A espécie a utilizar no ensaio é *Daphnia magna* Straus ([^76^](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0204)).
+
+É desejável que os clones tenham sido identificados, por genotipagem. A investigação já efetuada nesse domínio (1) demonstrou que a reprodução do clone A (proveniente do 1RCHA, em França) (5) obedece de modo sistemático ao critério de validade de uma média ≥ 60 descendentes vivos por animal progenitor sobrevivente, quando cultivado nas condições descritas no presente método de ensaio. No entanto, são aceitáveis outros clones, desde que se demonstre que a cultura de *Daphnia* satisfaz os critérios de validade para o ensaio.
+
+No início do ensaio, os animais devem ter menos de 24 horas de vida e não fazer parte da primeira geração produzida pelo progenitor. Devem provir de uma população saudável, isto é, não evidenciar sinais de distúrbios, tais como elevada mortalidade, presença de machos e ovos de resistência (*ephippia*), atraso na primeira postura, alterações na cor, etc. O lote de animais deve ser mantido em condições de cultura (luz, temperatura, meio, alimentação e número de animais por unidade de volume) semelhantes às que se utilizarão no ensaio. Se o meio de cultura de *Daphnia* a utilizar no ensaio for diferente do utilizado para a cultura de rotina de *Daphnia*, é boa prática incluir um período de aclimatação de cerca de três semanas antes do ensaio (ou seja, uma geração) para evitar perturbações nos animais progenitores.
+
+Recomenda-se a utilização, neste ensaio, de um meio totalmente definido, o que permite evitar o uso de aditivos (por exemplo, algas marinhas, extrato de solo), que são difíceis de caracterizar, melhorando assim o processo de padronização entre laboratórios. Foram considerados adequados para este fim os meios Elendt M4 (6) e M7 (ver apêndice 2). São aceitáveis, porém, outros meios (ver, por exemplo, (7) e (8)), desde que as características da cultura de *Daphnia* satisfaçam os critérios de validade para o ensaio.
+
+Se se utilizar um meio que inclua aditivos não definidos, estes terão de ser claramente especificados e o relatório do ensaio terá de incluir informações sobre a sua composição, nomeadamente no que respeita ao teor de carbono, pois este poderá contribuir para o alimento fornecido. Recomenda-se a determinação do carbono orgânico total (COT) e/ou da carência química de oxigénio (CQO) da solução de reserva do aditivo orgânico, bem como uma estimativa da contribuição resultante para os valores COT/CQO no meio de ensaio. Recomenda-se, ainda, que os níveis de COT no meio (isto é, antes da adição das algas) sejam inferiores a 2 mg/l (9).
+
+Quando os produtos químicos contêm metais, é importante reconhecer que as propriedades do meio de ensaio (por exemplo, dureza, capacidade quelante) podem ter influência na toxicidade do produto químico de ensaio. Por esta razão, é desejável utilizar um meio cuja composição seja totalmente conhecida. Contudo, na atualidade, os únicos meios totalmente definidos que se sabe serem adequados para a cultura a longo prazo da *Daphnia magna* são os meios Elendt M4 e M7. Ambos contêm o agente quelante EDTA. Alguns estudos (2) demonstram que a «toxicidade aparente» do cádmio é geralmente menor quando o ensaio da reprodução é realizado em meios M4 e M7 do que quando é realizado num meio que não contém EDTA. Por isso, os meios M4 e M7 não são recomendados para o ensaio de produtos químicos que contenham metais, devendo igualmente ser evitados outros meios que contenham agentes quelantes. Para os produtos químicos que contenham metais, poderá ser aconselhável um meio alternativo, como, por exemplo, água dura ASTM reconstituída (9), que não contém EDTA. Esta combinação de água dura ASTM reconstituída e extrato de algas marinhas (10) é adequada para culturas de longo prazo de *Daphnia magna* (2).
+
+A concentração de oxigénio dissolvido no início e ao longo do ensaio deve ser superior a 3 mg/l. O pH deve situar-se entre 6 e 9 e não variar mais de 1,5 unidades em nenhum ensaio. Recomenda-se uma dureza superior a 140 mg/l (expressa em CaCO3). Ensaios a este nível e a níveis superiores demonstraram que, nessas condições, a produção de descendência cumpre os critérios de validade (11) (12).
+
+De modo geral, preparam-se as soluções de ensaio às concentrações escolhidas, por diluição de uma solução de reserva. As soluções de reserva devem ser preparadas, se possível, sem recurso a solventes ou dispersantes, por mistura ou agitação do produto químico em estudo no meio de ensaio, utilizando meios mecânicos como a agitação e a dispersão ultrassónica ou outros métodos adequados. É preferível que os sistemas de ensaio às concentrações do produto químico a utilizar no ensaio sejam expostos durante o tempo necessário para comprovar a estabilidade das concentrações de exposição antes da introdução dos organismos. Caso seja difícil dissolver em água o produto químico, procede-se como descrito no *Guidance Document* da OCDE sobre manipulação de substâncias difíceis (13). Deve evitar-se a utilização de solventes ou dispersantes, embora estes possam ser necessários em alguns casos, para obter uma solução de reserva com a concentração adequada para doseamento.
+
+Além do ensaio das concentrações de exposição, deve realizar-se um ensaio de controlo da água de diluição com um número adequado de replicados e, se absolutamente necessário, um ensaio de controlo do solvente também com um número adequado de replicados. Apenas devem ser utilizados nestes ensaios solventes ou dispersantes que, comprovadamente, tenham influência mínima ou nula nas variáveis de resposta. A referência (13) contém exemplos de solventes (acetona, etanol, metanol, dimetilformamida, trietilenoglicol) e dispersantes (Cremofor RH 40, metilcelulose a 0,01 % e HCO-40) adequados. Caso se utilize um solvente ou dispersante, a concentração final do mesmo não pode exceder 0,1 ml/l (13) e deve ser idêntica em todos os recipientes de ensaio, exceto no grupo de controlo da água de diluição. No entanto, deve fazer-se o possível para manter a concentração do solvente a um nível mínimo.

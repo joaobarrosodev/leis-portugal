@@ -1,0 +1,3 @@
+#### APLICABILIDADE DO MÉTODO
+
+8. O presente método é válido para produtos químicos solúveis e insolúveis em água, incluindo produtos voláteis. Devem tomar-se cuidados particulares com materiais de baixa solubilidade em água (12) e alta volatilidade. Podem, também, ser utilizados inóculos de outros locais anaeróbios, como lodos, solos saturados e sedimentos. Os sistemas bacterianos anaeróbios que tenham sido previamente expostos a produtos químicos tóxicos podem ser adaptados para manterem a sua atividade na presença de produtos químicos xenobióticos. Estes inóculos podem apresentar uma elevada tolerância aos produtos químicos em estudo quando comparados com inóculos obtidos em sistemas que não tenham sofrido essa adaptação.

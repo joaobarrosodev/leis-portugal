@@ -1,0 +1,7 @@
+#### CONSIDERAÇÕES INICIAIS E LIMITAÇÕES
+
+Os ensaios *in vitro* necessitam, normalmente, de uma fonte exógena de ativação metabólica, a menos que as células sejam metabolicamente competentes em relação aos produtos químicos em estudo. O sistema exógeno de ativação metabólica não reproduz inteiramente as condições *in vivo*. Deve ter-se o cuidado de evitar condições suscetíveis de gerar falsos resultados positivos que não espelhem a genotoxicidade do produto químico em estudo, condições essas que incluem alterações do pH (41) (42) (43) ou da pressão osmótica, interações com o meio de cultura das células (44) (45) ou níveis excessivos de citotoxicidade (ver o ponto 29).
+
+Para analisar a indução de micronúcleos, é essencial que tanto as culturas tratadas como as não-tratadas tenham sofrido mitose. A etapa mais informativa para a contagem de micronúcleos corresponde às células que tenham sofrido uma mitose durante ou após o tratamento com o produto químico em estudo. No caso dos nanomateriais fabricados, são necessárias adaptações específicas do método de ensaio, que não são descritas no presente método.
+
+Antes da aplicação do método de ensaio a uma mistura para obter dados relacionados com exigências normativas, importa ponderar se — e, em caso afirmativo, por que motivo — o método pode fornecer resultados adequados para o efeito. Essa ponderação não é necessária se exigências normativas impuserem o ensaio da mistura em causa.

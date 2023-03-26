@@ -1,0 +1,5 @@
+#### CRITÉRIOS DE VALIDADE E DE REPRODUTIBILIDADE
+
+11. Nos ensaios em branco (sem o produto químico em estudo nem o produto químico de referência), a taxa de consumo de oxigénio por hora não deve ser inferior a 20 mg de oxigénio por 1 grama de lama ativada (peso seco dos sólidos em suspensão). Se a taxa for inferior, deve repetir-se o ensaio com lamas ativadas lavadas ou com lamas de outra proveniência. O coeficiente de variação da absorção de oxigénio nos replicados de controlo não deve ser superior a 30 %, no final do ensaio definitivo.
+
+12. Em 2004, num estudo interlaboratorial comparativo organizado pela ISO (4), que utilizou lamas ativadas provenientes de efluentes domésticos, verificou-se que a EC50 do 3,5-DCP se situa na gama de 2 mg/l a 25 mg/l no caso da respiração total, 5 mg/l a 40 mg/l no caso da respiração heterotrófica e 0,1 mg/l a 10 mg/l no caso da respiração com nitrificação. Se a EC50 do 3,5-DCP não se situar no intervalo previsto, o ensaio deve ser repetido com lamas ativadas de outra proveniência. A EC50 do sulfato de cobre (II) penta-hidratado deve situar-se na gama de 53-155 mg/l no caso da respiração total (9).

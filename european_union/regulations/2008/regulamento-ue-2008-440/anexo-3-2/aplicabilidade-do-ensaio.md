@@ -1,0 +1,3 @@
+#### APLICABILIDADE DO ENSAIO
+
+13. O presente método de ensaio é de aplicação mais fácil para produtos químicos hidrossolúveis que, nas condições de ensaio, permaneçam dissolvidos na água. Para o ensaio de produtos químicos voláteis, fortemente adsorventes, corados, com baixa hidrossolubilidade ou que possam afetar a disponibilidade de nutrientes ou de minerais no meio de ensaio, poderão ser necessárias alterações do procedimento descrito (por exemplo: utilização de sistemas fechados, condicionamento dos recipientes de ensaio). Para mais orientações sobre algumas alterações adequadas, consultar as referências bibliográficas (2) (3) (4).

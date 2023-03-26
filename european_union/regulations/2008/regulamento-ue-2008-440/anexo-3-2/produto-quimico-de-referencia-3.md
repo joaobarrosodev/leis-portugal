@@ -1,0 +1,3 @@
+#### PRODUTO QUÍMICO DE REFERÊNCIA
+
+11. Para a verificação do procedimento de ensaio, podem ser ensaiados um ou mais produtos químicos de referência, como o 3,5-diclorofenol (3,5-DCP), que se utiliza no estudo interlaboratorial (4); a partir dos dados do estudo interlaboratorial, os valores médios de EC50 do 3,5-DCP para as diferentes variáveis de resposta (ver pontos 37-41 do presente método de ensaio) situam-se entre 3,2 mg/l e 6,9 mg/l (ver relatório do estudo interlaboratorial para informações sobre o intervalo de confiança destes valores). É aconselhável submeter a ensaio um produto químico de referência pelo menos duas vezes por ano ou, se os ensaios forem realizados com menor frequência, em paralelo com a determinação da toxicidade do produto químico em estudo.

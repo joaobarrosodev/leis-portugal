@@ -1,0 +1,7 @@
+#### CONSIDERAÇÕES INICIAIS
+
+Uma vez que os eritrócitos são produzidos na medula óssea, o tecido-alvo dos danos genéticos avaliados neste ensaio é medula óssea de roedores adultos jovens. Desde que se apresentem razões científicas para isso, pode igualmente realizar-se a contagem de micronúcleos em eritrócitos imaturos de sangue periférico de outras espécies de mamíferos, cuja sensibilidade na deteção de produtos químicos causadores de aberrações cromossómicas estruturais ou numéricas tenha sido demonstrado ser adequada (por indução de micronúcleos em eritrócitos imaturos). A frequência dos eritrócitos imaturos micronucleados é o parâmetro principal. Se os animais forem expostos ao produto químico em estudo de forma contínua durante um período superior ao tempo de vida dos eritrócitos da espécie em causa (por exemplo, no caso do rato, quatro ou mais semanas), a frequência de eritrócitos maduros micronucleados no sangue periférico pode igualmente utilizar-se como parâmetro em espécies sem grande seleção esplénica contra células micronucleadas.
+
+Se houver provas de que nem o produto ou os produtos químicos em estudo nem nenhum dos seus metabolitos entram em contacto com o tecido-alvo, o presente ensaio pode não ser adequado.
+
+Antes da aplicação deste método de ensaio a uma mistura para obter dados relacionados com exigências normativas, importa ponderar se — e, em caso afirmativo, por que motivo — o método pode fornecer resultados adequados para o efeito. Essa ponderação não é necessária se exigências normativas impuserem o ensaio da mistura em causa.

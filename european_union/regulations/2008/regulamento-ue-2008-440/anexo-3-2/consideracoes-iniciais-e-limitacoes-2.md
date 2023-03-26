@@ -1,0 +1,7 @@
+#### CONSIDERAÇÕES INICIAIS E LIMITAÇÕES
+
+Os ensaios *in vitro* necessitam, normalmente, de uma fonte exógena de ativação metabólica, a menos que as células sejam metabolicamente competentes em relação aos produtos químicos em estudo. O sistema exógeno de ativação metabólica não reproduz inteiramente as condições *in vivo*. Deve ter-se o cuidado de evitar condições que possam conduzir a falsos resultados positivos, ou seja, danos cromossomáticos não causados pela interação direta entre os produtos químicos em estudo e os cromossomas, condições essas que incluem alterações do pH ou da pressão osmótica (8) (9) (10), a interação com os componentes do meio (11) (12) ou níveis excessivos de citotoxicidade (13) (14) (15) (16).
+
+O presente ensaio é utilizado para a deteção de aberrações cromossómicas que possam resultar de eventos clastogénicos. A análise da indução de aberrações cromossómicas deve utilizar células em metáfase. É, pois, essencial que as células atinjam a mitose tanto em culturas tratadas como não tratadas. No caso dos nanomateriais fabricados, podem ser necessárias adaptações específicas ao presente método de ensaio, que não são descritas no mesmo.
+
+Antes da aplicação do método de ensaio a uma mistura para obter dados com fins regulamentares, importa ponderar se, e em caso afirmativo, por que motivo, o método pode proporcionar resultados adequados para o efeito. Tais considerações não são necessárias se existir um requisito regulamentar para o ensaio da mistura.

@@ -1,0 +1,3 @@
+#### VALIDADE DO ENSAIO
+
+12. Para que o ensaio seja válido, o tempo de duplicação do número de frondes no controlo deve ser inferior a 2,5 dias (60 horas), o que corresponde aproximadamente a uma multiplicação por 7 ao cabo de sete dias e a uma taxa média de crescimento específico de 0,275 d^-1^. Utilizando os meios e as condições de ensaio descritas no presente método, este critério pode ser cumprido por meio de um regime de ensaio estático (5). Parte-se igualmente do princípio de que o critério poderá ser cumprido no caso de ensaios semiestáticos ou contínuos. O cálculo do tempo de duplicação figura no ponto 49.

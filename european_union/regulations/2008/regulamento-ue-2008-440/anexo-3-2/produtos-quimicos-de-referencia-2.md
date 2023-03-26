@@ -1,0 +1,3 @@
+#### PRODUTOS QUÍMICOS DE REFERÊNCIA
+
+10. Os produtos químicos de referência devem ser ensaiados periodicamente, de forma a garantir a fiabilidade do método e das condições de ensaio e a verificar a sensibilidade de cada lote de lamas ativadas utilizadas como inóculo microbiano no dia da exposição. Recomenda-se a utilização de 3,5-diclorofenol (3,5-DCP) como substância inibidora de referência, dado que é um conhecido inibidor da respiração e é utilizado em vários tipos de ensaios de inibição/toxicidade (4). O sulfato de cobre (II) penta-hidratado pode também ser utilizado como substância de referência para a inibição da respiração total (9). A *N*-metilanilina pode ser utilizada como inibidor de referência específico da nitrificação (4).

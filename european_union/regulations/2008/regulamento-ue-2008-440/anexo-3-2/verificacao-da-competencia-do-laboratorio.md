@@ -1,0 +1,3 @@
+#### VERIFICAÇÃO DA COMPETÊNCIA DO LABORATÓRIO
+
+10. A competência para este ensaio deve ser estabelecida mediante a demonstração da capacidade de reproduzir os resultados esperados em termos de frequências estruturais de aberrações cromossómicas em espermatogónias com substâncias de controlo positivo (incluindo respostas fracas), como as enumeradas no quadro 1, e a obtenção de frequências de controlo negativo coerentes com a gama aceitável de dados de controlo constantes da literatura publicada – p. ex.: (2) (3) (6) (7) (8) (9) (10) – ou com a distribuição do controlo histórico do laboratório, se disponível.

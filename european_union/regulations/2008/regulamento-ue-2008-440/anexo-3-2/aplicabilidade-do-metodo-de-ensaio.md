@@ -1,0 +1,3 @@
+#### APLICABILIDADE DO MÉTODO DE ENSAIO
+
+9. O método de ensaio é aplicável a produtos químicos solúveis e pouco solúveis em água, bem como a produtos químicos voláteis. Contudo, nem sempre será possível obter valores de EC50 no caso de produtos químicos com solubilidade reduzida; por outro lado, só será possível obter resultados válidos com produtos químicos voláteis se a maior parte (por exemplo, > 80 %) do produto em causa permanecer na mistura reacional no termo do(s) período(s) de exposição. Se houver incerteza sobre a estabilidade ou a volatilidade do produto químico em estudo, é necessário fornecer dados analíticos suplementares que permitam estabelecer a concentração correspondente a ECx.

@@ -1,0 +1,5 @@
+#### Apêndice 6
+
+Esta incubadora é constituída por um tubo de centrifugação de vidro com um corte transversal, ligado por uma manga de aço inoxidável e sustido pela tampa de rosca da centrifugadora. Um pequeno tubo em vidro ou em aço inoxidável atravessa a tampa e é posicionado perto do fundo redondo, garantindo uma difusão suave das bolhas de ar para colocar os ovos em suspensão e reduzir a transmissão entre os ovos de infeções fúngicas por organismos saprofíticos e facilitando simultaneamente as trocas químicas entre a incubadora e a cuba onde está colocada.
+
+Esta incubadora é constituída por um corpo cilíndrico de vidro (5 cm de diâmetro e 10 cm de altura) e por uma grelha metálica em aço inoxidável (0,25 φ e 32 mesh), mantida no fundo do corpo cilíndrico com um anel em PTFE. As incubadoras são suspensas por uma barra de movimento vertical sobre as cubas e agitadas verticalmente (aproximadamente 5 cm de amplitude) num ciclo adequado aos ovos de peixe-do-arroz-japonês (aproximadamente uma vez a cada 4 segundos).

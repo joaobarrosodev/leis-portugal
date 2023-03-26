@@ -1,0 +1,15 @@
+#### Apêndice 2
+
+Neste modelo são ensaiados, no mínimo, 5 machos e 5 fêmeas a cada concentração, totalizando, no mínimo, 40 animais (20 machos e 20 fêmeas, além dos controlos positivos necessários).
+
+Este modelo, que constitui um dos modelos fatoriais mais simples, equivale a uma análise de variância bidirecional em que o sexo e a concentração são os efeitos principais. Os dados podem ser analisados por vários pacotes de *software* estatístico correntes, como o SPSS, o SAS, o STATA e o Genstat, bem como por recurso à linguagem R.
+
+A análise discrimina, no conjunto de dados, a variabilidade entre os sexos, a variabilidade entre as concentrações e a variabilidade ligada à interação entre os sexos e as concentrações. Cada um destes termos é comparado com uma estimativa da variabilidade entre os animais replicados nos grupos do mesmo sexo expostos à mesma concentração. Em muitos manuais de estatística (ver «Referências»), bem como na função «ajuda» dos pacotes estatísticos, encontram-se disponíveis dados pormenorizados da metodologia em causa.
+
+Analisa-se em seguida o termo da interação sexo-concentração num quadro ANOVA ([^12^](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0019)). Na ausência de um termo de interação significativo, a combinação dos valores correspondentes aos sexos ou aos níveis de concentração permite realizar testes estatísticos válidos entre os níveis, com base no termo de variabilidade intragrupo combinada resultante da ANOVA.
+
+A análise prossegue repartindo a estimativa da variabilidade entre as concentrações por contrastes, o que permite testar os contrastes lineares e quadráticos das respostas às concentrações. Quando há interação significativa sexo-concentração, este termo pode igualmente ser repartido num contraste de interação linear em função do sexo e num contraste de interação quadrática em função do sexo. Estes termos permitem verificar se as respostas às concentrações são paralelas para os dois sexos ou se a resposta difere de um sexo para o outro.
+
+A estimativa da variabilidade intragrupo combinada pode servir para testar par-a-par diferenças entre médias. Estas comparações podem ser efetuadas entre as médias correspondentes a cada um dos sexos e entre as médias correspondentes a concentrações diferentes (comparações com os níveis dos controlos negativos, por exemplo). Caso haja interação significativa, podem efetuar-se comparações entre as médias correspondentes a várias concentrações para um dos sexos ou entre as médias dos dois sexos para a mesma concentração.
+
+Há muitos manuais de estatística que abordam a teoria, a modelação, a metodologia, a análise e a interpretação de modelos fatoriais, que vão desde a forma mais simples (bifatorial) às formas mais complexas utilizadas na metodologia descrita em «*Design of Experiments*». Apresenta-se a seguir uma lista não-exaustiva. Algumas publicações dão exemplos concretos de modelos comparáveis, incluindo, por vezes, o código para efetuar as análises por recurso a vários pacotes de *software*.
