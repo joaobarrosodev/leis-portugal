@@ -1,12 +1,16 @@
 ###### Artigo 4.º — Prevenção
 
-1. Com o objectivo de promover a prevenção dos resíduos, os Estados-Membros devem, nomeadamente, dar incentivos para que:
+1.
+
+Com o objectivo de promover a prevenção dos resíduos, os Estados-Membros devem, nomeadamente, dar incentivos para que:
 
 a) Os fabricantes de veículos, em colaboração com os fabricantes de materiais e equipamentos, controlem a utilização de substâncias perigosas nos veículos e reduzam o seu uso, tanto quanto possível, a partir da fase de projecto dos veículos, em especial a fim de evitar a libertação dessas substâncias para o ambiente, facilitar a reciclagem e evitar a necessidade de eliminar resíduos perigosos;
 
 b) Nas fases de projecto e produção de veículos novos sejam tomados plenamente em consideração e facilitados o desmantelamento, a reutilização e a valorização, especialmente a reciclagem, dos veículos em fim de vida, bem como dos seus componentes e materiais;
 
 c) Os fabricantes de veículos, em colaboração com os fabricantes de materiais e equipamentos, integrem uma quantidade crescente de material reciclado em veículos e outros produtos, a fim de desenvolver os mercados de materiais reciclados.
+
+2.
 
 a) Os Estados-Membros assegurarão que os materiais e componentes dos veículos comercializados a partir de 1 de Julho de 2003 não contenham chumbo, mercúrio, cádmio ou crómio hexavalente, excepto nos casos enunciados no Anexo II e nas condições aí especificadas;
 

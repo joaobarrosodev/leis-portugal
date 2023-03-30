@@ -42,10 +42,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/1af7847a-7378-11ea-a07e-01aa75ed71a1.0019.02/DOC_2#src.E0001)) JO L 353 de 31.12.2008, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/47e6fd60-e3f0-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 353 de 31.12.2008, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/1af7847a-7378-11ea-a07e-01aa75ed71a1.0019.02/DOC_2#src.E0002)) Diretiva 2008/98/CE do Parlamento Europeu e do Conselho, de 19 de novembro de 2008, relativa aos resíduos e que revoga certas diretivas (JO L 312 de 22.11.2008, p. 3).
+> ([^2^](http://publications.europa.eu/resource/cellar/47e6fd60-e3f0-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva 2008/98/CE do Parlamento Europeu e do Conselho, de 19 de novembro de 2008, relativa aos resíduos e que revoga certas diretivas (JO L 312 de 22.11.2008, p. 3).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/1af7847a-7378-11ea-a07e-01aa75ed71a1.0019.02/DOC_2#src.E0004)) JO L 123 de 12.5.2016, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/47e6fd60-e3f0-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/1af7847a-7378-11ea-a07e-01aa75ed71a1.0019.02/DOC_2#src.E0005)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^4^](http://publications.europa.eu/resource/cellar/47e6fd60-e3f0-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
