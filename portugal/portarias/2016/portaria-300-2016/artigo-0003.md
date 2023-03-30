@@ -14,15 +14,15 @@ iii) Outros requisitos específicos.
 
 2 - São condições especiais para a modalidade de concurso interno limitado:
 
-a) Ser primeiro-marinheiro, ou segundo-marinheiro com o mínimo de três anos de posto e possuir o curso de promoção de marinheiros; ou, no caso de candidatos na RD, ter sido primeiro-marinheiro ou ter cumprido três anos de posto de segundo-marinheiro e possuir o curso de promoção de marinheiros;
+a) Ser militar da Marinha em RC ou a frequentar a formação que habilita ao ingresso no RC, ou, no caso de candidatos na RD, ter cumprido três anos de serviço efetivo na Marinha;
 
-b) Possuir idade não superior a 31 anos no ano civil de abertura do concurso para ingresso no QP.
+b) Possuir idade não superior a 31 anos, no ano civil de abertura do concurso.
 
 3 - São condições especiais para a modalidade de concurso interno geral:
 
 a) Para militares do Exército e da Força Aérea:
 
-i) Cumprir três anos de serviço efetivo, no ano civil de abertura do concurso;
+i) Ser militar em RC ou a frequentar a formação que habilita ao ingresso no RC ou, no caso de candidatos na RD, ter cumprido três anos de serviço efetivo;
 
 ii) Possuir idade não superior a 29 anos, no ano civil de abertura do concurso;
 
@@ -32,7 +32,7 @@ iv) Possuir a autorização do chefe do estado-maior do ramo a que pertence, par
 
 b) Para militares da Marinha:
 
-i) Cumprir três anos de serviço efetivo, no ano civil de abertura do concurso;
+i) Ser militar em RC ou a frequentar a formação que habilita ao ingresso no RC ou, no caso de candidatos na RD, ter cumprido três anos de serviço efetivo;
 
 ii) Possuir idade não superior a 31 anos, ou 30 anos caso, à data do concurso, ainda não esteja habilitado com o curso de promoção de marinheiros, no ano civil de abertura do concurso;
 
@@ -42,4 +42,6 @@ iii) Possuir avaliação de mérito favorável, relativa ao período de serviço
 
 a) No caso de militares, verificarem-se as condições especiais previstas no número anterior;
 
-b) No caso de civis, possuir idade mínima de 18 anos e não superior a 23 anos, no ano civil de abertura do concurso.
+b) No caso de civis, possuir idade mínima de 18 anos e não superior a 24 anos, no ano civil de abertura do concurso.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 93/2023 - Diário da República n.º 63/2023, Série I de 2023-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/93-2023-211131300), em vigor a partir de 2023-03-30
