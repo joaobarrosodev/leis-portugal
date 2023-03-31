@@ -31,3 +31,7 @@
 [Artigo 14.º — Suspensão do mecanismo de ajuste](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor e vigência](artigo-0015.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — (a que se refere o n.º 5 do artigo 4.º)](anexo/anexo.md)

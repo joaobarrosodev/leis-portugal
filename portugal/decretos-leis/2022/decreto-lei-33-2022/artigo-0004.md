@@ -18,4 +18,6 @@ c) «P(índice RGN)» é o preço de referência do gás natural em (euro)/MWh, 
 
 4 - A determinação da variável P(índice GN) pode ser alterada por despacho do membro do Governo responsável pela área da energia.
 
-5 - A partir do primeiro dia do sétimo mês da aplicação do mecanismo de ajuste, o valor da variável P(índice RGN) incorpora um aumento nominal de 5 (euro)/MWh, que se repete no primeiro dia dos meses seguintes sobre o mês precedente.
+5 - A partir do mês de abril de 2023, o valor da variável P(índice RGN) incorpora os aumentos nominais nos termos da tabela constante do anexo ao presente decreto-lei e do qual faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 21-B/2023 - Diário da República n.º 64/2023, 1º Suplemento, Série I de 2023-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-b-2023-211172339), em vigor a partir de 2023-03-31
