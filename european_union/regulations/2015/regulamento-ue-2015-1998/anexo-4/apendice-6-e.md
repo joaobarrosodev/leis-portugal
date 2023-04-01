@@ -1,8 +1,8 @@
 #### APÊNDICE 6-E
 
-De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho [()](http://publications.europa.eu/resource/cellar/cef4d20b-8124-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0021) e com os respetivos atos de execução,
+De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho [()](http://publications.europa.eu/resource/cellar/3a9ea3bf-e3a4-11ed-a05c-01aa75ed71a1.0022.02/DOC_1#E0021) e com os respetivos atos de execução,
 
-Confirmo que, na recolha, transporte, armazenamento e entrega de carga aérea/correio aéreo submetido aos controlos de segurança [por conta de *nome do agente reconhecido/da transportadora aérea que realiza controlos de segurança da carga ou do correio/do expedidor conhecido/do expedidor avençado*], serão aplicados os seguintes procedimentos de segurança:
+Confirmo que, na recolha, transporte, armazenamento e entrega de carga/correio aéreos submetidos aos controlos de segurança [por conta de *nome do agente reconhecido/da transportadora aérea que realiza controlos de segurança da carga ou do correio/do expedidor conhecido*], serão aplicados os seguintes procedimentos de segurança:
 
 — Todo o pessoal que efetua o transporte de carga e correio terá recebido formação de sensibilização em matéria de segurança geral, em conformidade com o ponto 11.2.7. Além disso, se esse pessoal também tiver acesso não supervisionado à carga e ao correio submetidos aos controlos de segurança necessários, terá recebido formação em matéria de segurança em conformidade com o ponto 11.2.3.9;
 
@@ -18,11 +18,11 @@ Confirmo que, na recolha, transporte, armazenamento e entrega de carga aérea/co
 
 — Os serviços de transporte não serão subcontratados a terceiros, exceto se estes:
 
-a) Tiverem celebrado um contrato de transporte com o agente reconhecido, expedidor conhecido ou expedidor avençado responsável pelo transporte [o mesmo que acima]; ou
+a) Tiverem celebrado um contrato de transporte com o agente reconhecido ou expedidor conhecido responsável pelo transporte [o mesmo que acima]; ou
 
 b) Tiverem sido aprovados ou certificados pela autoridade competente; ou
 
-c) Tiverem celebrado um contrato de transporte com o transportador abaixo assinado que prevê que o terceiro não recorrerá a nova subcontratação e aplicarem os procedimentos de segurança constantes da presente declaração. O transportador abaixo assinado é inteiramente responsável por toda a operação de transporte em nome do agente reconhecido, expedidor conhecido ou expedidor avençado; e
+c) Tiverem celebrado um contrato de transporte com o transportador abaixo assinado que prevê que o terceiro não recorrerá a nova subcontratação e aplicarem os procedimentos de segurança constantes da presente declaração. O transportador abaixo assinado é inteiramente responsável por toda a operação de transporte em nome do agente reconhecido ou expedidor conhecido; e
 
 — Nenhum outro serviço (por exemplo, armazenamento) será subcontratado a terceiros que não sejam um agente reconhecido ou uma entidade certificada ou aprovada e incluída na lista de fornecedores destes serviços pela autoridade competente.
 

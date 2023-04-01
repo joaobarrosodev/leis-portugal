@@ -18,7 +18,7 @@
 
 9.1.2.2. O rastreio das provisões do aeroporto deve ser ainda sujeito às disposições adicionais estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
 
-9.1.2.3. Devem ser aplicados os seguintes meios ou métodos de rastreio, individualmente ou em combinação: a) Inspeção visual; b) Revista manual; c) Equipamento de raios X; d) Equipamento SDE; e) Equipamento DVE em combinação com a alínea a); f) Cães detetores de explosivos em combinação com a alínea a). Se o operador responsável pelo rastreio não conseguir determinar se o objeto contém ou não artigos proibidos, deve recusá-lo ou repetir o rastreio até obter um resultado satisfatório.
+9.1.2.3. Devem ser aplicados os seguintes meios ou métodos de rastreio, individualmente ou em combinação: a) Inspeção visual; b) Revista manual; c) Equipamento de raios X; d) Equipamento SDE; e) Equipamento DVE em combinação com a alínea a); [▼M16](http://publications.europa.eu/resource/celex/32023R0566) f) Cães detetores de explosivos em combinação com a alínea a); [▼M16](http://publications.europa.eu/resource/celex/32023R0566) g) Equipamento DVEX aplicado em conformidade com as disposições pertinentes constantes do apêndice 6-J e em combinação com a alínea a). [▼B](http://publications.europa.eu/resource/celex/32015R1998) Se o operador responsável pelo rastreio não conseguir determinar se o objeto contém ou não artigos proibidos, deve recusá-lo ou repetir o rastreio até obter um resultado satisfatório.
 
 9.1.3.1. Qualquer entidade («fornecedor») que garanta os controlos de segurança previstos no ponto 9.1.4 e entregue provisões do aeroporto deve ser designada como fornecedor conhecido pelo operador aeroportuário.
 
@@ -46,7 +46,7 @@ As disposições específicas relativas à proteção das provisões do aeroport
 
 9.3.3. As disposições específicas relativas às disposições adicionais de segurança para as provisões de líquidos, aerossóis e géis e de sacos invioláveis são estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
 
-De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/cef4d20b-8124-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0024)) e com os respetivos atos de execução,
+De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/3a9ea3bf-e3a4-11ed-a05c-01aa75ed71a1.0022.02/DOC_1#E0024)) e com os respetivos atos de execução,
 
 Declaro que,
 

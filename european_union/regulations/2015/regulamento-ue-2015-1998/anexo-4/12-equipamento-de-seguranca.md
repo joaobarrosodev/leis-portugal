@@ -10,13 +10,13 @@
 
 12.0.1.5. O equipamento deve ser disposto, instalado e mantido em conformidade com os requisitos dos respetivos fabricantes.
 
-12.0.2.1. Sem prejuízo do disposto no ponto 12.0.5, os seguintes equipamentos de segurança só podem ser instalados após 1 de outubro de 2020 se lhes for concedido um «Selo UE» ou um «Selo UE pendente», tal como se refere no ponto 12.0.2.5:
+12.0.2.1. Sem prejuízo do disposto no ponto 12.0.5, os seguintes equipamentos e *software* de segurança só podem ser instalados após 1 de outubro de 2020 se lhes for concedido um «Selo UE» ou um «Selo UE pendente», tal como se refere no ponto 12.0.2.5:
 
 a) Equipamento do tipo pórtico de deteção de metais (PDM);
 
-b) Sistemas de deteção de explosivos (SDE);
+b) Equipamento de sistemas de deteção de explosivos (SDE);
 
-c) Detetores de vestígios de explosivos (DVE);
+c) Equipamento de deteção de vestígios de explosivos (DVE);
 
 d) Equipamento de sistemas de deteção de explosivos líquidos (SDEL);
 
@@ -26,7 +26,9 @@ f) Scâneres de segurança;
 
 g) Scâneres de calçado;
 
-h) Equipamento de deteção de vapores de explosivos (DVEX).
+h) Equipamento de deteção de vapores de explosivos (DVEX);
+
+i) *Software* de deteção automatizada de objetos proibidos (DAOP).
 
 12.0.2.2. A Comissão aprova os equipamentos de segurança enumerados no ponto 12.0.2.1 e procede à concessão do «Selo UE».
 
@@ -150,11 +152,11 @@ a) equipamentos de raios-X de visão única instalados antes de 1 de janeiro de 
 
 b) equipamentos de raios-X de visão única instalados a partir de 1 de janeiro de 2016, por um período máximo de dez anos a contar da data da respetiva instalação ou, o mais tardar, até 31 de dezembro de 2027, consoante o que ocorrer primeiro.
 
-12.4.1.1. Os sistemas de deteção de explosivos (SDE) devem ser capazes de detetar e assinalar, por meio de um alarme, quantidades individuais especificadas e maiores de materiais explosivos contidos na bagagem ou noutras remessas.
+12.4.1.1. O equipamento de sistemas de deteção de explosivos (SDE) deve ser capaz de detetar e assinalar, por meio de um alarme, quantidades individuais especificadas e maiores de materiais explosivos ou químicos contidos na bagagem ou noutras remessas.
 
-12.4.1.2. A deteção deve ser independente do formato, da posição ou da orientação dos materiais explosivos.
+12.4.1.2. A deteção não deve ser dependente do formato, da posição ou da orientação dos materiais explosivos ou químicos.
 
-12.4.1.3. O SDE deve emitir um alarme em qualquer uma das seguintes circunstâncias: — quando deteta material explosivo, e — quando deteta a presença de um objeto que impede a deteção de material explosivo, e — quando o conteúdo de uma peça de bagagem ou de uma remessa é demasiado denso para ser analisado.
+12.4.1.3. O SDE deve emitir um alarme em qualquer uma das seguintes circunstâncias: [▼M16](http://publications.europa.eu/resource/celex/32023R0566) — quando deteta material explosivo ou químico, e — quando deteta a presença de um objeto que impede a deteção de material explosivo ou químico, e [▼B](http://publications.europa.eu/resource/celex/32015R1998) — quando o conteúdo de uma peça de bagagem ou de uma remessa é demasiado denso para ser analisado.
 
 12.4.2.1. Todos os equipamentos SDE devem satisfazer os seguintes requisitos:
 
@@ -218,9 +220,9 @@ A qualidade de imagem dos SDE deve cumprir os requisitos específicos estabeleci
 
 12.5.2.5. A estrutura do sistema PIA deve ser ainda sujeita às disposições adicionais específicas estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
 
-12.6.1. O equipamento DVE deve ser capaz de recolher e analisar vestígios de partículas ou vapor em superfícies contaminadas, ou o conteúdo de bagagens ou remessas, e indicar, por meio de alarme, a presença de explosivos. Para efeitos de rastreio, deve cumprir os seguintes requisitos: a) Os consumíveis não devem ser utilizados para além do previsto nas recomendações do fabricante ou caso o seu desempenho pareça ter-se deteriorado com o uso; b) O equipamento DVE só deve ser utilizado num ambiente para o qual tenha sido aprovado. Devem ser estabelecidas normas para o equipamento DVE que utiliza amostras de partículas e de vapor. Os requisitos específicos destas normas são estabelecidos na Decisão de Execução C(2015) 8005 da Comissão.
+12.6.1. [**►M16**](http://publications.europa.eu/resource/celex/32023R0566) O equipamento DVE deve ser capaz de recolher e analisar vestígios de partículas em superfícies contaminadas, ou o conteúdo de bagagens ou remessas, e indicar, por meio de alarme, a presença de explosivos ou químicos.**◄** Para efeitos de rastreio, deve cumprir os seguintes requisitos: a) Os consumíveis não devem ser utilizados para além do previsto nas recomendações do fabricante ou caso o seu desempenho pareça ter-se deteriorado com o uso; b) O equipamento DVE só deve ser utilizado num ambiente para o qual tenha sido aprovado. [▼M16](http://publications.europa.eu/resource/celex/32023R0566) Devem ser estabelecidas normas para o equipamento DVE que utiliza amostras de partículas. Os requisitos específicos destas normas são estabelecidos na Decisão de Execução C(2015) 8005 da Comissão.
 
-12.6.2. A norma respeitante ao equipamento DVE que utiliza amostras de partículas é aplicável ao equipamento DVE instalado a partir de 1 de setembro de 2014.
+12.6.2. A norma respeitante ao equipamento DVE para deteção de explosivos que utiliza amostras de partículas é aplicável ao equipamento DVE instalado a partir de 1 de setembro de 2014. A norma respeitante ao equipamento DVE para deteção de químicos que utiliza amostras de partículas é aplicável a partir de 1 de julho de 2024 ao equipamento DVE instalado a partir de 1 de setembro de 2014.
 
 12.7.1.1. O equipamento SDEL deve ser capaz de detetar e assinalar, por meio de um alarme, a presença nos LAG de quantidades individuais especificadas e maiores de materiais que representam uma ameaça.
 
@@ -344,7 +346,7 @@ e) O funcionamento correto dos scâneres de segurança deve ser testado diariame
 
 f) O scâner de segurança deve ser utilizado em conformidade com o conceito de operações definido pelo fabricante.
 
-Os scâneres de segurança para rastreio de passageiros devem ser instalados e utilizados em conformidade com a Recomendação 1999/519/CE do Conselho ([^26^](http://publications.europa.eu/resource/cellar/cef4d20b-8124-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0029)) e com a Diretiva 2013/35/UE do Parlamento Europeu e do Conselho ([^27^](http://publications.europa.eu/resource/cellar/cef4d20b-8124-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0030)).
+Os scâneres de segurança para rastreio de passageiros devem ser instalados e utilizados em conformidade com a Recomendação 1999/519/CE do Conselho ([^26^](http://publications.europa.eu/resource/cellar/3a9ea3bf-e3a4-11ed-a05c-01aa75ed71a1.0022.02/DOC_1#E0029)) e com a Diretiva 2013/35/UE do Parlamento Europeu e do Conselho ([^27^](http://publications.europa.eu/resource/cellar/3a9ea3bf-e3a4-11ed-a05c-01aa75ed71a1.0022.02/DOC_1#E0030)).
 
 Os requisitos de desempenho para scâneres de segurança são estabelecidos no apêndice 12-K, que deve ser classificado «CONFIDENTIEL UE/EU CONFIDENTIAL» e tratado em conformidade com a Decisão (UE, Euratom) 2015/444.
 
@@ -382,27 +384,31 @@ Os scâneres de segurança devem cumprir as normas definidas no apêndice 12-K a
 
 12.12.3.1. Os requisitos específicos desta norma encontram-se estabelecidos na Decisão de Execução C(2015) 8005 da Comissão.
 
-12.13.1.1. O *software* de validação automática (ACS) deve ser capaz de avaliar todas as imagens radioscópicas produzidas por raios X ou SDE, a fim de averiguar se contêm objetos que representam uma ameaça, e de validar diretamente imagens simples sem tais objetos.
+12.13. *SOFTWARE* DE DETEÇÃO AUTOMATIZADA DE OBJETOS PROIBIDOS (DAOP) 12.13.1. **Princípios gerais** 12.13.1.1. O *software* de deteção automatizada de objetos proibidos (DAOP) deve ser capaz de detetar e indicar, por meio de um alarme, os objetos proibidos contidos na bagagem ou noutras remessas. 12.13.2. **Normas aplicáveis ao *software* DAOP** 12.13.2.1. Existem três normas aplicáveis ao *software* DAOP. Os requisitos específicos correspondentes a estas normas encontram-se estabelecidos na Decisão de Execução C(2015) 8005 da Comissão.
 
-12.13.1.2. O ACS deve mostrar ao operador responsável pelo rastreio imagens que contenham eventuais artigos que representam uma ameaça ou que são demasiado complexas para serem analisadas pelo *software*.
+12.13.1. **Princípios gerais** 12.13.1.1. O *software* de deteção automatizada de objetos proibidos (DAOP) deve ser capaz de detetar e indicar, por meio de um alarme, os objetos proibidos contidos na bagagem ou noutras remessas.
 
-12.13.1.3. O ACS não deve prejudicar o desempenho nem o normal funcionamento do equipamento de raios X e SDE.
+12.13.1.1. O *software* de deteção automatizada de objetos proibidos (DAOP) deve ser capaz de detetar e indicar, por meio de um alarme, os objetos proibidos contidos na bagagem ou noutras remessas.
 
-12.13.1.4. Quando um ACS está em funcionamento, o operador responsável pelo rastreio deve receber uma indicação visual.
+12.13.2. **Normas aplicáveis ao *software* DAOP** 12.13.2.1. Existem três normas aplicáveis ao *software* DAOP. Os requisitos específicos correspondentes a estas normas encontram-se estabelecidos na Decisão de Execução C(2015) 8005 da Comissão.
 
-12.13.1.5. Quando utilizado num SDE, o ACS não deve impedir uma indicação de alarme.
+12.13.2.1. Existem três normas aplicáveis ao *software* DAOP. Os requisitos específicos correspondentes a estas normas encontram-se estabelecidos na Decisão de Execução C(2015) 8005 da Comissão.
 
-12.13.1.6. O ACS não deve validar imagens PIA nem as imagens radioscópicas produzidas por equipamentos de raios X ou SDE que contenham FTI projetadas pelo sistema PIA.
+12.14. EQUIPAMENTO DE DETEÇÃO DE VAPORES DE EXPLOSIVOS (DVEX) 12.14.1. **Princípios gerais** 12.14.1.1. O equipamento de deteção de vapores de explosivos (DVEX) deve ser capaz de recolher amostras de ar e analisar a amostra recolhida para deteção de vapores, aerossóis e/ou partículas em suspensão no ar, indicando a presença de explosivos e materiais relacionados com explosivos. Se forem detetados vestígios de explosivos ou de materiais explosivos conexos na amostra, o equipamento DVEX deve fazer disparar um alarme. 12.14.1.2. Para efeitos de rastreio com equipamento DVEX, aplicam-se os seguintes requisitos: a) O equipamento DVEX só pode ser utilizado num ambiente e para os fins para que foi aprovado, ou seja, rastreio de: — Passageiros e pessoas que não sejam passageiros (DVEX-PX); — Bagagem de cabina (DVEX-CB); — Bagagem de porão (DVEX-HB); — Carga e correio aéreos, correio e materiais da transportadora aérea, provisões de bordo e provisões do aeroporto (DVEX-CS); b) Os consumíveis não devem ser utilizados para além do previsto nas recomendações do respetivo fabricante ou caso o seu desempenho pareça ter-se deteriorado com o uso. 12.14.2. **Normas aplicáveis ao DVEX** 12.14.2.1. Todo o equipamento DVEX utilizado para o rastreio da bagagem de porão, da carga e do correio aéreos, do correio da transportadora aérea e dos materiais da transportadora aérea carregados no porão da aeronave, das provisões de bordo e das provisões do aeroporto deve satisfazer, pelo menos, a norma 1. 12.14.2.2. Todo o equipamento DVEX utilizado no rastreio de passageiros e pessoas que não sejam passageiros, bem como da bagagem de cabina, deve satisfazer, pelo menos, a norma 3. 12.14.2.3. Os requisitos específicos correspondentes a estas normas são estabelecidos na Decisão de Execução C(2015) 8005 da Comissão.
 
-12.13.1.7. Os meios de gestão do ACS devem ser protegidos e de acesso exclusivo a pessoas autorizadas.
+12.14.1. **Princípios gerais** 12.14.1.1. O equipamento de deteção de vapores de explosivos (DVEX) deve ser capaz de recolher amostras de ar e analisar a amostra recolhida para deteção de vapores, aerossóis e/ou partículas em suspensão no ar, indicando a presença de explosivos e materiais relacionados com explosivos. Se forem detetados vestígios de explosivos ou de materiais explosivos conexos na amostra, o equipamento DVEX deve fazer disparar um alarme. 12.14.1.2. Para efeitos de rastreio com equipamento DVEX, aplicam-se os seguintes requisitos: a) O equipamento DVEX só pode ser utilizado num ambiente e para os fins para que foi aprovado, ou seja, rastreio de: — Passageiros e pessoas que não sejam passageiros (DVEX-PX); — Bagagem de cabina (DVEX-CB); — Bagagem de porão (DVEX-HB); — Carga e correio aéreos, correio e materiais da transportadora aérea, provisões de bordo e provisões do aeroporto (DVEX-CS); b) Os consumíveis não devem ser utilizados para além do previsto nas recomendações do respetivo fabricante ou caso o seu desempenho pareça ter-se deteriorado com o uso.
 
-12.13.2.1. As disposições específicas relativas aos requisitos de desempenho para ACS encontram-se estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
+12.14.1.1. O equipamento de deteção de vapores de explosivos (DVEX) deve ser capaz de recolher amostras de ar e analisar a amostra recolhida para deteção de vapores, aerossóis e/ou partículas em suspensão no ar, indicando a presença de explosivos e materiais relacionados com explosivos. Se forem detetados vestígios de explosivos ou de materiais explosivos conexos na amostra, o equipamento DVEX deve fazer disparar um alarme.
 
-12.14.1.1. Todos os DVEX utilizados no rastreio de bagagem de porão ou carga devem cumprir, no mínimo, a norma 1.
+12.14.1.2. Para efeitos de rastreio com equipamento DVEX, aplicam-se os seguintes requisitos: a) O equipamento DVEX só pode ser utilizado num ambiente e para os fins para que foi aprovado, ou seja, rastreio de: — Passageiros e pessoas que não sejam passageiros (DVEX-PX); — Bagagem de cabina (DVEX-CB); — Bagagem de porão (DVEX-HB); — Carga e correio aéreos, correio e materiais da transportadora aérea, provisões de bordo e provisões do aeroporto (DVEX-CS); b) Os consumíveis não devem ser utilizados para além do previsto nas recomendações do respetivo fabricante ou caso o seu desempenho pareça ter-se deteriorado com o uso.
 
-12.14.1.2. Todos os DVEX utilizados no rastreio de pessoas ou de bagagem de cabina devem cumprir, no mínimo, a norma 3.
+12.14.2. **Normas aplicáveis ao DVEX** 12.14.2.1. Todo o equipamento DVEX utilizado para o rastreio da bagagem de porão, da carga e do correio aéreos, do correio da transportadora aérea e dos materiais da transportadora aérea carregados no porão da aeronave, das provisões de bordo e das provisões do aeroporto deve satisfazer, pelo menos, a norma 1. 12.14.2.2. Todo o equipamento DVEX utilizado no rastreio de passageiros e pessoas que não sejam passageiros, bem como da bagagem de cabina, deve satisfazer, pelo menos, a norma 3. 12.14.2.3. Os requisitos específicos correspondentes a estas normas são estabelecidos na Decisão de Execução C(2015) 8005 da Comissão.
 
-12.14.1.3. Os requisitos específicos destas normas encontram-se estabelecidos na Decisão de Execução C(2015) 8005 da Comissão.
+12.14.2.1. Todo o equipamento DVEX utilizado para o rastreio da bagagem de porão, da carga e do correio aéreos, do correio da transportadora aérea e dos materiais da transportadora aérea carregados no porão da aeronave, das provisões de bordo e das provisões do aeroporto deve satisfazer, pelo menos, a norma 1.
+
+12.14.2.2. Todo o equipamento DVEX utilizado no rastreio de passageiros e pessoas que não sejam passageiros, bem como da bagagem de cabina, deve satisfazer, pelo menos, a norma 3.
+
+12.14.2.3. Os requisitos específicos correspondentes a estas normas são estabelecidos na Decisão de Execução C(2015) 8005 da Comissão.
 
 As disposições específicas relativas aos requisitos de desempenho para PDM e DMC encontram-se estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
 
@@ -428,7 +434,7 @@ As disposições específicas relativas aos requisitos de desempenho para scâne
 
 As disposições específicas relativas aos requisitos de desempenho para detetores de vestígios de explosivos (DVE) encontram-se estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
 
-As disposições específicas relativas aos requisitos de desempenho para ACS encontram-se estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
+As disposições específicas relativas aos requisitos de desempenho do equipamento de DAOP são estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
 
 As disposições específicas relativas aos requisitos de desempenho para DEC encontram-se estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
 
@@ -444,7 +450,7 @@ A autoridade ou autoridades competentes que prestam apoio ao destacamento de equ
 
 …
 
-Para a identificação das seguintes funções ([^28^](http://publications.europa.eu/resource/cellar/cef4d20b-8124-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0031)), a fim de assegurar que o destacamento de equipas cinotécnicas para deteção de explosivos cumpre os requisitos da UE:
+Para a identificação das seguintes funções ([^28^](http://publications.europa.eu/resource/cellar/3a9ea3bf-e3a4-11ed-a05c-01aa75ed71a1.0022.02/DOC_1#E0031)), a fim de assegurar que o destacamento de equipas cinotécnicas para deteção de explosivos cumpre os requisitos da UE:
 
 Autoridade competente responsável pela especificação ou aprovação do conteúdo dos cursos de formação:
 

@@ -6,9 +6,11 @@
 
 1.3.1.3. Os cães detetores de explosivos, os DVE e os DVE em combinação com DEC só podem ser utilizados como meios complementares de rastreio de pessoas que não sejam passageiros ou, de forma aleatória, em alternância com revistas manuais, revistas manuais em combinação com DMC, PDM ou scâneres de segurança.
 
-1.3.1.4. O rastreio dos objetos transportados por pessoas que não sejam passageiros deve ser efetuado por um dos seguintes meios: a) Revista manual; b) Equipamento de raios X; c) Sistemas de deteção de explosivos (SDE); d) Cães detetores de explosivos; e) Detetores de vestígios de explosivos (DVE).
+1.3.1.4. O rastreio dos objetos transportados por pessoas que não sejam passageiros deve ser efetuado por um dos seguintes meios: a) Revista manual; b) Equipamento de raios X; c) Sistemas de deteção de explosivos (SDE); d) *Software* de deteção automatizada de objetos proibidos (DAOP) em combinação com a alínea c); e) Cães detetores de explosivos; f) Detetores de vestígios de explosivos (DVE).
 
-1.3.1.5. Os pontos 4.1.2.4 a 4.1.2.7 e 4.1.2.11 são aplicáveis ao rastreio dos objetos transportados por pessoas que não sejam passageiros.
+Se o operador responsável pelo rastreio não conseguir determinar se o objeto transportado contém ou não artigos proibidos, deve recusá-lo ou repetir o rastreio até obter um resultado satisfatório.
+
+1.3.1.5. Os pontos 4.1.2.4 a 4.1.2.7 e 4.1.2.11 a 4.1.2.12 são aplicáveis ao rastreio dos objetos transportados por pessoas que não sejam passageiros.
 
 1.3.1.6. Os cães detetores de explosivos e os DVE só podem ser utilizados como meios complementares de rastreio de objetos transportados por pessoas que não sejam passageiros ou de forma aleatória, em alternância com revistas manuais, equipamento de raios X ou SDE.
 
