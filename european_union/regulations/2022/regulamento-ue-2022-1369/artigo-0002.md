@@ -10,8 +10,8 @@ Para efeitos do presente regulamento, entende-se por:
 
 4) «matéria-prima», a «utilização não energética de gás natural» a que se referem os «Balanços Energéticos» da Comissão (Eurostat);
 
-5) «consumo de gás de referência», o volume do consumo médio de gás de um Estado-Membrodurante o período de referência; para os Estados-Membros cujo consumo de gás aumentou, no mínimo, 8% entre 1 de agosto de 2021 e 31 de março de 2022 em comparação com o consumo médio de gás durante o período de referência, o «consumo de gás de referência» corresponde apenas ao volume de consumo de gás entre 1 de agosto de 2021 e 31 de março de 2022;
+5) «consumo de gás de referência», o volume do consumo médio de gás de um Estado-Membro durante o período de referência; para os Estados-Membros cujo consumo de gás aumentou, no mínimo, 8% no período entre 1 de abril de 2021 e 31 de março de 2022 em comparação com o consumo médio de gás durante o período de referência, entende-se por «consumo de gás de referência» apenas o volume de consumo de gás no período entre 1 de abril de 2021 e 31 de março de 2022;
 
-6) «período de referência», o período entre 1 de agosto e 31 de março durante os cinco anos consecutivos anteriores à entrada em vigor do presente regulamento, a começar no período entre 1 de agosto de 2017 e 31 de março de 2018;
+6) «período de referência», o período entre 1 de abril de 2017 e 31 de março de 2022;
 
 7) «meta intermédia», a meta intermédia tal como estabelecida no anexo IA do Regulamento (UE) 2017/1938.

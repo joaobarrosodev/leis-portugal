@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2022-08-08 | Regulamento (UE) 2022/1369 do Conselho de 5 de agosto de 2022 |
+| 2023-04-01 | REGULAMENTO (UE) 2023/706 DO CONSELHO de 30 de março de 2023 |
