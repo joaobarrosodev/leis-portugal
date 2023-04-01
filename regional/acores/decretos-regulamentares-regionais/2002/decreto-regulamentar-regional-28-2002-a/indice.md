@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Natureza e atribuições](artigo-0001.md)
+[Artigo 1.º — Natureza, missão e competências](artigo-0001.md)
 
 [Artigo 2.º — Composição](artigo-0002.md)
 
