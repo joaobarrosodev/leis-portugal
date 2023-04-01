@@ -24,10 +24,12 @@ j) Manter o reconhecimento como entidade prestadora de serviços de aconselhamen
 
 k) Não locar ou alienar os equipamentos cofinanciados, durante o período de cinco anos a contar da data da aceitação da concessão do apoio, ou até ao termo da perenidade da operação, definida no termo de aceitação, sem prévia autorização da autoridade de gestão;
 
-l) Concluir a prestação de cada serviço de aconselhamento agrícola ou florestal no prazo de um ano após a celebração do respetivo contrato de aconselhamento.
+l) Concluir a prestação de cada serviço de aconselhamento agrícola ou florestal no prazo de seis meses após a celebração do respetivo contrato de aconselhamento.
 
 m) Comprovar o início da execução física da operação no prazo definido para o efeito, através da apresentação, no mesmo prazo, de pedido de pagamento, não incluindo o pedido de pagamento a título de adiantamento.
 
 2 - Em casos excecionais e devidamente justificados, o gestor pode autorizar a prorrogação do prazo estabelecido na alínea m) do número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 98/2023 - Diário da República n.º 65/2023, Série I de 2023-03-31](https://diariodarepublica.pt/dr/detalhe/portaria/98-2023-211241822), em vigor a partir de 2023-04-01
 
 > Alterado pelo/a Artigo 21.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27

@@ -10,13 +10,13 @@ c) Tenham início após a data de apresentação da candidatura.
 
 2 - Para além do disposto no número anterior, as operações devem reunir as seguintes condições:
 
-a) Quando respeite à operação n.º 2.2.1, «Apoio ao fornecimento de serviços de aconselhamento agrícola e florestal»:
+a) Quando respeite à operação n.º 2.2.1, 'Apoio ao fornecimento de serviços de aconselhamento agrícola e florestal':
 
 i) Identifiquem as metodologias a serem utilizadas na prestação do serviço de aconselhamento, o qual deverá incluir, pelo menos, uma visita à exploração;
 
-ii) Em caso de aconselhamento agrícola, incidam sobre as áreas temáticas previstas no anexo I da presente portaria, da qual faz parte integrante, devendo o primeiro serviço incluir, no mínimo, as áreas temáticas previstas nas alíneas a), b), c) e d) do referido anexo;
+ii) Em caso de aconselhamento agrícola, incidam sobre as áreas temáticas previstas no anexo i da presente portaria, da qual faz parte integrante, devendo o primeiro serviço incluir, no mínimo, as áreas temáticas previstas nas alíneas a), c), d) e n) do referido anexo;
 
-iii) Em caso do aconselhamento florestal, incidam sobre as áreas temáticas previstas no anexo II da presente portaria, da qual faz parte integrante, devendo o primeiro serviço incluir, no mínimo, as áreas temáticas previstas nas alíneas a), b), f) e h) do referido anexo;
+iii) Em caso do aconselhamento florestal, incidam sobre as áreas temáticas previstas no anexo ii da presente portaria, da qual faz parte integrante, devendo o primeiro serviço incluir, no mínimo, as áreas temáticas previstas nas alíneas a), b), d) e e) do referido anexo;
 
 iv) Incluam, em caso de segundo serviço de aconselhamento, as áreas temáticas não abrangidas no primeiro serviço, exceto em casos devidamente justificados;
 
@@ -45,3 +45,5 @@ ii) Domínio temático e duração;
 iii) Identificação dos perfis dos destinatários;
 
 iv) Identificação dos recursos humanos e materiais envolvidos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 98/2023 - Diário da República n.º 65/2023, Série I de 2023-03-31](https://diariodarepublica.pt/dr/detalhe/portaria/98-2023-211241822), em vigor a partir de 2023-04-01
