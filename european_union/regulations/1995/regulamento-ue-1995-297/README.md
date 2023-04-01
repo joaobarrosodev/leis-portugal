@@ -28,3 +28,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-04-01 | REGULAMENTO (UE) 2018/471 DA COMISSÃO de 21 de março de 2018 |
 | 2020-04-01 | M15 e mais 1 ato |
 | 2022-04-01 | REGULAMENTO (UE) 2022/510 DA COMISSÃO de 29 de março de 2022 |
+| 2023-04-01 | REGULAMENTO (UE) 2023/699 DA COMISSÃO de 29 de março de 2023 |
