@@ -100,7 +100,7 @@
 
 [Artigo 34.º-A — Contraordenações](artigo-0034-a.md)
 
-[Artigo 34.º-B — Determinação da medida da coima](artigo-0034-b.md)
+[Artigo 34.º-B — Determinação da coima](artigo-0034-b.md)
 
 [Artigo 34.º-C — Fiscalização, instrução e aplicação de coimas](artigo-0034-c.md)
 

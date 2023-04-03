@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-01-01 | Decreto-Lei n.º 323/2001 |
 | 2021-08-25 | Lei n.º 32/2021 |
 | 2022-01-01 | Decreto-Lei n.º 108/2021 |
+| 2023-04-03 | Lei n.º 10/2023 |
