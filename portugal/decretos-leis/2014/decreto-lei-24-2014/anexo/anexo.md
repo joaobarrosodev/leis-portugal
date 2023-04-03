@@ -1,4 +1,4 @@
-## Anexo — (a que se refere alínea j) do n.º 1 do artigo 4.º)
+## Anexo — [a que se refere a alínea m) do n.º 1 do artigo 4.º]
 
 A. Formulário de informação sobre o direito de livre resolução
 
@@ -36,7 +36,7 @@ d) No caso de um contrato relativo à entrega de um bem constituído por vários
 
 e) No caso de um contrato de entrega periódica de bens durante um determinado período: «em que adquire ou um terceiro por si indicado, que não seja o transportador, adquire a posse física do primeiro bem.».
 
-(2) Inserir aqui o seu nome, endereço geográfico e, eventualmente, número de telefone, e endereço de correio eletrónico.
+(2) Inserir aqui o seu nome, endereço geográfico, número de telefone e endereço de correio eletrónico.
 
 (3) Se der ao consumidor a possibilidade de preencher e apresentar por via eletrónica informação sobre a resolução do contrato através do seu sítio Internet, inserir o seguinte: «Dispõe também da possibilidade de preencher e apresentar por via eletrónica o modelo de formulário de livre resolução ou qualquer outra declaração inequívoca de resolução através do nosso sítio Internet [inserir endereço Internet]. Se fizer uso dessa possibilidade, enviar-lhe-emos sem demora, num suporte duradouro (por exemplo, por correio eletrónico), um aviso de receção do pedido de resolução.».
 
@@ -68,7 +68,7 @@ B. Modelo de formulário de livre resolução
 
 (só deve preencher e devolver o presente formulário se quiser resolver o contrato)
 
-- Para [inserir aqui o nome, o endereço geográfico e, eventualmente, e o endereço de correio eletrónico do profissional]:
+- Para [inserir aqui o nome, o endereço geográfico e o endereço de correio eletrónico do profissional]:
 
 - Pela presente comunico/comunicamos (*) que resolvo/resolvemos (*) do meu/nosso (*) contrato de compra e venda relativo ao seguinte bem/para a prestação do seguinte serviço (*)
 
@@ -81,5 +81,7 @@ B. Modelo de formulário de livre resolução
 - Assinatura do(s) consumidor(es) (só no caso de o presente formulário ser notificado em papel)
 
 (*) Riscar o que não interessa
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 10/2023 - Diário da República n.º 45/2023, Série I de 2023-03-03](https://diariodarepublica.pt/dr/detalhe/lei/10-2023-208124552), em vigor a partir de 2023-04-03
 
 > Alterado pelo/a Anexo do/a [Decreto-Lei n.º 109-G/2021 - Diário da República n.º 238/2021, 1º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207), em vigor a partir de 2022-05-28
