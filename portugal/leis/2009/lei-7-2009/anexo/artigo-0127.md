@@ -32,11 +32,13 @@ l) Instaurar procedimento disciplinar sempre que tiver conhecimento de alegadas 
 
 4 - O empregador deve afixar nas instalações da empresa toda a informação sobre a legislação referente ao direito de parentalidade ou, se for elaborado regulamento interno a que alude o artigo 99.º, consagrar no mesmo toda essa legislação.
 
-5 - (Revogado).
+5 - (Revogado.)
 
-6 - O empregador deve comunicar ao serviço com competência inspetiva do ministério responsável pela área laboral a adesão ao fundo de compensação do trabalho ou a mecanismo equivalente, previstos em legislação específica.
+6 - (Revogado.)
 
-7 - Constitui contraordenação grave a violação do disposto nas alíneas k) e l) do n.º 1 e contraordenação leve a violação do disposto na alínea j) do n.º 1 e nos n.os 5 e 6.
+7 - Constitui contraordenação grave a violação do disposto nas alíneas k) e l) do n.º 1 e contraordenação leve a violação do disposto na alínea j) do n.º 1 e no n.º 4.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01
 

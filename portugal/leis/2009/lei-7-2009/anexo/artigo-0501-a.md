@@ -20,6 +20,16 @@
 
 10 - É aplicável, ao local em que decorre a mediação e ao seu apoio administrativo, o disposto em legislação específica sobre o local de funcionamento e apoio administrativo do tribunal arbitral, com as necessárias adaptações.
 
+11 - Qualquer das partes pode requerer imediatamente a arbitragem necessária prevista no artigo 510.º:
+
+a) Caso a negociação não seja remetida para mediação nos termos do disposto no n.º 4;
+
+b) Nas situações em que haja mediação, mas esta se conclua sem acordo quanto à revisão total ou parcial da convenção coletiva.
+
+12 - No caso previsto no número anterior, suspende-se o período de sobrevigência até à decisão arbitral proferida em sede de arbitragem necessária.
+
 > Nota: [Artigo 13.º, Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106) Produz efeitos a partir da entrada em vigor de legislação específica que regular a mesma matéria.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-04-04
 
 > Aditado pelo/a Artigo 6.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01

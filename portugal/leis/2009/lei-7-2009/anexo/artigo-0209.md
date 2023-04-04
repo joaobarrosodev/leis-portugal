@@ -9,3 +9,7 @@ b) Por instrumento de regulamentação colectiva para estabelecer um horário de
 2 - Aos trabalhadores abrangidos por regime de horário de trabalho concentrado não pode ser simultaneamente aplicável o regime de adaptabilidade.
 
 3 - O instrumento de regulamentação colectiva de trabalho que institua o horário concentrado regula a retribuição e outras condições da sua aplicação.
+
+4 - Constitui contraordenação grave a violação do disposto no n.º 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01

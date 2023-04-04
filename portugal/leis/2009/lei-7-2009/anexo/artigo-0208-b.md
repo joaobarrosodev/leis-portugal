@@ -34,9 +34,13 @@ c) Os aspetos referidos no n.º 4 do artigo 208.º
 
 a) Trabalhador abrangido por convenção coletiva que disponha de modo contrário a esse regime ou, relativamente ao regime referido no n.º 1, a trabalhador representado por associação sindical que tenha deduzido oposição a portaria de extensão da convenção coletiva em causa; ou
 
-b) Trabalhador com filho menor de 3 anos de idade que não manifeste, por escrito, a sua concordância.
+b) Salvo manifestação, por escrito, da sua concordância, trabalhador com filho menor de três anos ou, independentemente da idade, filho com deficiência ou doença crónica;
+
+c) Trabalhador com filho entre os três e os seis anos, que apresente declaração de que o outro progenitor exerce atividade profissional e está impossibilitado de prestar assistência.
 
 14 - Constitui contraordenação grave a prática de horário de trabalho em violação do disposto neste artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01
 

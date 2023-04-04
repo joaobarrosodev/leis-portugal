@@ -21,3 +21,7 @@ h) Celebrar contratos de mútuo na qualidade de mutuante;
 i) Proceder a levantamentos de tesouraria para fim alheio à actividade da empresa.
 
 2 - A proibição a que se refere qualquer das alíneas d) a g) do número anterior cessa em caso de declaração expressa neste sentido, por escrito, de dois terços dos trabalhadores abrangidos.
+
+3 - Constitui contraordenação grave a violação do disposto no presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01

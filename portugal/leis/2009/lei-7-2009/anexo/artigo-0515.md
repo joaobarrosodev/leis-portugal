@@ -1,3 +1,7 @@
 ###### Artigo 515.º — Subsidiariedade
 
-A portaria de extensão só pode ser emitida na falta de instrumento de regulamentação colectiva de trabalho negocial.
+1 - A portaria de extensão só pode ser aplicada na falta de instrumento de regulamentação coletiva de trabalho negocial.
+
+2 - O disposto no número anterior não obsta à emissão de portaria de extensão aplicável a trabalhador não filiado em associação sindical, que tenha escolhido um instrumento de regulamentação coletiva de trabalho negocial, quando já tenha decorrido o prazo referido no n.º 3 do artigo 497.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01

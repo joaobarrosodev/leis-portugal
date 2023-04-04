@@ -10,4 +10,6 @@
 
 5 - O empregador fica constituído em mora se o trabalhador, por facto que não lhe seja imputável, não puder dispor do montante da retribuição na data do vencimento.
 
-6 - Constitui contra-ordenação grave a violação do disposto no n.º 4.
+6 - Constitui contraordenação grave a violação do disposto nos n.os 2, 3 ou 4.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01

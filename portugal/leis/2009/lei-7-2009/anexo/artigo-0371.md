@@ -26,8 +26,10 @@ d) 75 dias, no caso de trabalhador com antiguidade igual ou superior a 10 anos.
 
 4 - O pagamento da compensação, dos créditos vencidos e dos exigíveis por efeito da cessação do contrato de trabalho deve ser efectuado até ao termo do prazo de aviso prévio.
 
-5 - Constitui contraordenação grave o despedimento efetuado com violação do disposto nos n.os 1 e 2, assim como a falta de comunicação ao trabalhador referida no n.º 3;
+5 - Constitui contraordenação grave o despedimento efetuado com violação do disposto nos n.os 1 e 2, assim como a falta de comunicação ao trabalhador referida no n.º 3 e a falta de pagamento ao trabalhador no prazo referido no n.º 4.
 
 6 - Constitui contraordenação leve a falta de comunicação às entidades e ao serviço referidos no n.º 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01

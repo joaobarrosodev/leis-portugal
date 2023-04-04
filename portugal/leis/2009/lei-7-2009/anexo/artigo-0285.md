@@ -32,9 +32,11 @@ b) A conduta do transmitente ou do adquirente que não reconheça ter havido tra
 
 12 - A decisão condenatória pela prática de contraordenação referida na alínea a) ou na alínea b) do número anterior deve declarar, respetivamente, que a posição do empregador nos contratos de trabalho dos trabalhadores não se transmitiu, ou que a mesma se transmitiu.
 
-13 - Constitui contraordenação grave a violação do disposto nos n.os 7, 8 ou 9.
+13 - Constitui contraordenação grave a violação do disposto nos n.os 1, 2, 3, 7, 8 ou 9.
 
 14 - Aos trabalhadores das empresas ou estabelecimentos transmitidos ao abrigo do presente artigo aplica-se o disposto na alínea m) do n.º 1 do artigo 3.º e no artigo 498.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2021 - Diário da República n.º 68/2021, Série I de 2021-04-08](https://diariodarepublica.pt/dr/detalhe/lei/18-2021-161091058), em vigor a partir de 2021-04-09
 

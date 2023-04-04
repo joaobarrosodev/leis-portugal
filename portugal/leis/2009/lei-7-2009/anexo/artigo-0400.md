@@ -9,3 +9,7 @@
 4 - No caso de contrato a termo incerto, para efeito do prazo de aviso prévio a que se refere o número anterior, atende-se à duração do contrato já decorrida.
 
 5 - É aplicável à denúncia o disposto no n.º 4 do artigo 395.º
+
+6 - O trabalhador a quem tenha sido reconhecido o estatuto de vítima de violência doméstica, nos termos de legislação específica, fica dispensado do cumprimento do aviso prévio previsto nos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01

@@ -22,6 +22,8 @@ c) A exercer outra actividade remunerada.
 
 8 - Em caso de não pagamento pontual do montante previsto na alínea a) do n.º 1 durante o período de redução, o trabalhador tem direito a suspender o contrato nos termos do artigo 325.º
 
-9 - Constitui contraordenação grave a violação do disposto na alínea b) do n.º 1.
+9 - Constitui contraordenação grave a violação do disposto no n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01

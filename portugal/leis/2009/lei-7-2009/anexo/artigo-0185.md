@@ -10,7 +10,7 @@
 
 5 - O trabalhador tem direito à retribuição mínima de instrumento de regulamentação colectiva de trabalho aplicável à empresa de trabalho temporário ou ao utilizador que corresponda às suas funções, ou à praticada por este para trabalho igual ou de valor igual, consoante a que for mais favorável.
 
-6 - O trabalhador tem direito, em proporção da duração do respectivo contrato, a férias, subsídios de férias e de Natal, bem como a outras prestações regulares e periódicas a que os trabalhadores do utilizador tenham direito por trabalho igual ou de valor igual.
+6 - O trabalhador tem direito a férias, subsídios de férias e de Natal, bem como a outras prestações regulares e periódicas, em dinheiro ou em espécie, a que os trabalhadores do utilizador tenham direito por trabalho igual ou de valor igual.
 
 7 - A retribuição do período de férias e os subsídios de férias e de Natal de trabalhador contratado por tempo indeterminado para cedência temporária são calculados com base na média das retribuições auferidas nos últimos 12 meses, ou no período de execução do contrato se este for inferior, excluindo as compensações referidas no artigo 184.º e os períodos correspondentes.
 
@@ -22,6 +22,8 @@
 
 11 - O utilizador deve informar o trabalhador temporário dos postos de trabalho disponíveis na empresa ou estabelecimento para funções idênticas às exercidas por este, com vista à sua candidatura.
 
-12 - Constitui contra-ordenação grave a violação do disposto no n.º 3 e o exercício de poder disciplinar por parte do utilizador ou a violação do disposto no número anterior.
+12 - Constitui contraordenação grave a violação do disposto nos n.os 3, 5, 8 ou 11 e o exercício de poder disciplinar por parte do utilizador.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01

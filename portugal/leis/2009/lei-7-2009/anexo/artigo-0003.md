@@ -32,11 +32,15 @@ l) Capítulo sobre prevenção e reparação de acidentes de trabalho e doenças
 
 m) Transmissão de empresa ou estabelecimento;
 
-n) Direitos dos representantes eleitos dos trabalhadores.
+n) Direitos dos representantes eleitos dos trabalhadores;
+
+o) Uso de algoritmos, inteligência artificial e matérias conexas, nomeadamente no âmbito do trabalho nas plataformas digitais.
 
 4 - As normas legais reguladoras de contrato de trabalho só podem ser afastadas por contrato individual que estabeleça condições mais favoráveis para o trabalhador, se delas não resultar o contrário.
 
 5 - Sempre que uma norma legal reguladora de contrato de trabalho determine que a mesma pode ser afastada por instrumento de regulamentação colectiva de trabalho entende-se que o não pode ser por contrato de trabalho.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 83/2021 - Diário da República n.º 235/2021, Série I de 2021-12-06](https://diariodarepublica.pt/dr/detalhe/lei/83-2021-175397114), em vigor a partir de 2022-01-01
 

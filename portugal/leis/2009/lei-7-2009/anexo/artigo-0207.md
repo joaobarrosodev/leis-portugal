@@ -40,4 +40,6 @@ i) Acidente ou risco de acidente iminente.
 
 3 - Sem prejuízo do disposto em instrumento de regulamentação colectiva de trabalho, o período de referência apenas pode ser alterado durante o seu decurso quando circunstâncias objectivas o justifiquem e o total de horas de trabalho prestadas não seja superior às que teriam sido realizadas caso não vigorasse o regime de adaptabilidade, aplicando-se com as necessárias adaptações o disposto no n.º 3 do artigo 205.º
 
-4 - Constitui contra-ordenação grave a violação do disposto no número anterior.
+4 - Constitui contraordenação leve a violação do disposto no n.º 1 e contraordenação grave a violação do disposto no n.º 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01

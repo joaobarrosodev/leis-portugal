@@ -62,6 +62,10 @@
 
 [Artigo 10.º — Situações equiparadas](anexo/artigo-0010.md)
 
+[Artigo 10.º-A — Representação e negociação coletiva](anexo/artigo-0010-a.md)
+
+[Artigo 10.º-B — Aplicação do regime de trabalhador independente](anexo/artigo-0010-b.md)
+
 ## Título II — Contrato de trabalho
 
 ### Capítulo I — Disposições gerais
@@ -71,6 +75,8 @@
 [Artigo 11.º — Noção de contrato de trabalho](anexo/artigo-0011.md)
 
 [Artigo 12.º — Presunção de contrato de trabalho](anexo/artigo-0012.md)
+
+[Artigo 12.º-A — Presunção de contrato de trabalho no âmbito de plataforma digital](anexo/artigo-0012-a.md)
 
 #### Secção II — Sujeitos
 
@@ -146,6 +152,8 @@
 
 [Artigo 38.º — Licença por interrupção da gravidez](anexo/artigo-0038.md)
 
+[Artigo 38.º-A — Falta por luto gestacional](anexo/artigo-0038-a.md)
+
 [Artigo 39.º — Modalidades de licença parental](anexo/artigo-0039.md)
 
 [Artigo 40.º — Licença parental inicial](anexo/artigo-0040.md)
@@ -158,7 +166,7 @@
 
 [Artigo 44.º — Licença por adopção](anexo/artigo-0044.md)
 
-[Artigo 45.º — Dispensa para avaliação para a adopção](anexo/artigo-0045.md)
+[Artigo 45.º — Dispensa no âmbito dos processos de adoção e acolhimento familiar](anexo/artigo-0045.md)
 
 [Artigo 46.º — Dispensa para consulta pré-natal](anexo/artigo-0046.md)
 
@@ -258,6 +266,8 @@
 
 [Artigo 89.º — Noção de trabalhador-estudante](anexo/artigo-0089.md)
 
+[Artigo 89.º-A — Contrato de trabalho com estudante em período de férias ou interrupção letiva](anexo/artigo-0089-a.md)
+
 [Artigo 90.º — Organização do tempo de trabalho de trabalhador-estudante](anexo/artigo-0090.md)
 
 [Artigo 91.º — Faltas para prestação de provas de avaliação](anexo/artigo-0091.md)
@@ -285,6 +295,26 @@
 [Artigo 100.º — Tipos de empresas](anexo/artigo-0100.md)
 
 [Artigo 101.º — Pluralidade de empregadores](anexo/artigo-0101.md)
+
+##### Subsecção X — Trabalhador cuidador
+
+> Aditado pelo/a Artigo 20.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
+
+[Artigo 101.º-A — Trabalhador cuidador](anexo/artigo-0101-a.md)
+
+[Artigo 101.º-B — Licença do cuidador](anexo/artigo-0101-b.md)
+
+[Artigo 101.º-C — Trabalho a tempo parcial de trabalhador cuidador](anexo/artigo-0101-c.md)
+
+[Artigo 101.º-D — Horário flexível de trabalhador cuidador](anexo/artigo-0101-d.md)
+
+[Artigo 101.º-E — Autorização de trabalho a tempo parcial ou em regime de horário flexível de trabalhador cuidador](anexo/artigo-0101-e.md)
+
+[Artigo 101.º-F — Proteção em caso de despedimento de trabalhador cuidador](anexo/artigo-0101-f.md)
+
+[Artigo 101.º-G — Dispensa de prestação de trabalho suplementar](anexo/artigo-0101-g.md)
+
+[Artigo 101.º-H — Acumulação de regimes](anexo/artigo-0101-h.md)
 
 #### Secção III — Formação do contrato
 
@@ -912,6 +942,8 @@
 
 [Artigo 338.º — Proibição de despedimento sem justa causa](anexo/artigo-0338.md)
 
+[Artigo 338.º-A — Proibição do recurso à terceirização de serviços](anexo/artigo-0338-a.md)
+
 [Artigo 339.º — Imperatividade do regime de cessação do contrato de trabalho](anexo/artigo-0339.md)
 
 [Artigo 340.º — Modalidades de cessação do contrato de trabalho](anexo/artigo-0340.md)
@@ -1148,7 +1180,7 @@
 
 [Artigo 432.º — Procedimento para apuramento do resultado](anexo/artigo-0432.md)
 
-[Artigo 433.º — Regras gerais da eleição de comissão e subcomissões de trabalhadores](anexo/artigo-0433.md)
+[Artigo 433.º — Regras gerais da eleição dos membros da comissão e subcomissões de trabalhadores](anexo/artigo-0433.md)
 
 [Artigo 434.º — Conteúdo dos estatutos da comissão de trabalhadores](anexo/artigo-0434.md)
 
@@ -1312,11 +1344,15 @@
 
 [Artigo 498.º — Aplicação de convenção em caso de transmissão de empresa ou estabelecimento](anexo/artigo-0498.md)
 
+[Artigo 498.º-A — Terceirização de serviços](anexo/artigo-0498-a.md)
+
 #### Secção V — Âmbito temporal de convenção colectiva
 
 [Artigo 499.º — Vigência e renovação de convenção colectiva](anexo/artigo-0499.md)
 
 [Artigo 500.º — Denúncia de convenção colectiva](anexo/artigo-0500.md)
+
+[Artigo 500.º-A — Arbitragem para apreciação da denúncia de convenção coletiva](anexo/artigo-0500-a.md)
 
 [Artigo 501.º — Sobrevigência e caducidade de convenção colectiva](anexo/artigo-0501.md)
 

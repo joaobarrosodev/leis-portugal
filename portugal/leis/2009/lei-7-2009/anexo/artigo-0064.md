@@ -4,7 +4,7 @@
 
 a) Dispensa para aleitação;
 
-b) Licença parental complementar em qualquer das modalidades, licença para assistência a filho e licença para assistência a filho com deficiência ou doença crónica;
+b) Licença parental inicial, licença parental complementar em qualquer das modalidades, licença para assistência a filho e licença para assistência a filho com deficiência ou doença crónica;
 
 c) Falta para assistência a filho ou a neto;
 
@@ -15,3 +15,5 @@ e) Trabalho a tempo parcial de trabalhador com responsabilidades familiares;
 f) Horário flexível de trabalhador com responsabilidades familiares.
 
 2 - Sempre que o exercício dos direitos referidos nos números anteriores dependa de uma relação de tutela ou confiança judicial ou administrativa do menor, o respectivo titular deve, para que o possa exercer, mencionar essa qualidade ao empregador.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01

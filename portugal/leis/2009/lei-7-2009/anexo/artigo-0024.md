@@ -12,7 +12,7 @@ c) A retribuição e outras prestações patrimoniais, promoção a todos os ní
 
 d) A filiação ou participação em estruturas de representação colectiva, ou em qualquer outra organização cujos membros exercem uma determinada profissão, incluindo os benefícios por elas atribuídos.
 
-3 - O disposto nos números anteriores não prejudica a aplicação:
+3 - O disposto nos números anteriores também se aplica no caso de tomada de decisões baseadas em algoritmos ou outros sistemas de inteligência artificial e não prejudica a aplicação:
 
 a) De disposições legais relativas ao exercício de uma actividade profissional por estrangeiro ou apátrida;
 
@@ -21,5 +21,7 @@ b) De disposições relativas à especial protecção de património genético, 
 4 - O empregador deve afixar na empresa, em local apropriado, a informação relativa aos direitos e deveres do trabalhador em matéria de igualdade e não discriminação.
 
 5 - Constitui contra-ordenação muito grave a violação do disposto no n.º 1 e constitui contra-ordenação leve a violação do disposto no n.º 4.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 28/2015 - Diário da República n.º 72/2015, Série I de 2015-04-14](https://diariodarepublica.pt/dr/detalhe/lei/28-2015-66970761), em vigor a partir de 2015-05-01

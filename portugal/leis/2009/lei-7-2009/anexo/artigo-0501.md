@@ -16,7 +16,11 @@ c) Apresentação de proposta de revisão da convenção que inclua a revisão d
 
 5 - Para efeitos dos n.os 3 e 4 o período de negociação, com suspensão, não pode exceder o prazo de 18 meses.
 
-6 - Decorrido o período referido nos n.os 3 e 5, consoante o caso, a convenção mantém-se em vigor durante 45 dias após qualquer das partes comunicar ao ministério responsável pela área laboral e à outra parte que o processo de negociação terminou sem acordo, após o que caduca.
+6 - Decorrido o período referido nos n.os 3 e 5, consoante o caso, a convenção mantém-se em vigor durante 45 dias após qualquer das partes comunicar ao ministério responsável pela área laboral e à outra parte que o processo de negociação terminou sem acordo, após o que caduca, produzindo a caducidade efeitos:
+
+a) No dia seguinte à publicação referida no n.º 9 do artigo 502.º; ou
+
+b) Decorridos 90 dias daquela comunicação, devendo, neste caso, a entidade empregadora publicitar o facto nos termos do n.º 1 do artigo 480.º e informar os serviços competentes do ministério responsável pela área laboral da data dessa publicitação.
 
 7 - Na ausência de acordo anterior sobre os efeitos decorrentes da convenção em caso de caducidade, o ministro responsável pela área laboral notifica as partes, dentro do prazo referido no número anterior, para que, querendo, acordem esses efeitos, no prazo de 15 dias.
 
@@ -27,6 +31,8 @@ c) Apresentação de proposta de revisão da convenção que inclua a revisão d
 10 - As partes podem acordar, durante o período de sobrevigência, a prorrogação da vigência da convenção por um período determinado, ficando o acordo sujeito a depósito e publicação.
 
 11 - O acordo sobre os efeitos decorrentes da convenção em caso de caducidade está sujeito a depósito e publicação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-04-04
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01
 

@@ -22,11 +22,11 @@ i) Dispensa de prestação de trabalho no período nocturno;
 
 j) Dispensa da prestação de trabalho por parte de trabalhadora grávida, puérpera ou lactante, por motivo de protecção da sua segurança e saúde;
 
-k) Dispensa para avaliação para adopção.
+k) Dispensa no âmbito dos processos de adoção e de acolhimento familiar;
 
 l) Dispensa do acompanhante da mulher grávida, que se encontre numa das ilhas das regiões autónomas sem unidade hospitalar, nas deslocações desta à unidade hospitalar onde decorrerá o parto.
 
-2 - A dispensa para consulta de PMA ou pré-natal, amamentação ou aleitação não determina perda de quaisquer direitos e é considerada como prestação efetiva de trabalho.
+2 - A falta por luto gestacional, bem como a dispensa para consulta de PMA ou pré-natal, amamentação ou aleitação não determinam a perda de quaisquer direitos e são consideradas como prestação efetiva de trabalho.
 
 3 - As licenças por situação de risco clínico durante a gravidez, para deslocação a unidade hospitalar localizada fora da ilha de residência para realização de parto, por interrupção de gravidez, por adoção e licença parental em qualquer modalidade:
 
@@ -50,8 +50,10 @@ d) Terminam com a cessação da situação que originou a respectiva licença qu
 
 6 - A licença para assistência a filho ou para assistência a filho com deficiência, doença crónica ou doença oncológica suspende os direitos, deveres e garantias das partes na medida em que pressuponham a efetiva prestação de trabalho, designadamente a retribuição, mas não prejudica os benefícios complementares de assistência médica e medicamentosa a que o trabalhador tenha direito.
 
-7 - Constitui contra-ordenação grave a violação do disposto nos n.os 1, 2, 3 ou 4.
+7 - Constitui contraordenação grave a violação do disposto no presente artigo.
 
 > Nota: [Artigo 9.º, Lei n.º 90/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/90-2019-124417103) Entra em vigor com o Orçamento do Estado posterior à sua publicação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 90/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/90-2019-124417103)

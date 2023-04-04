@@ -10,4 +10,8 @@ a) Prova do carácter imprescindível e da duração da deslocação para o part
 
 b) Declaração comprovativa passada pelo estabelecimento hospitalar onde se realize o parto.
 
+4 - Constitui contraordenação grave a violação do disposto no n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 90/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/90-2019-124417103)

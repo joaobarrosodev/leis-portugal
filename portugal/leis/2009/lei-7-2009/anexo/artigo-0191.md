@@ -22,4 +22,8 @@ d) Demais encargos com os trabalhadores.
 
 7 - Relativamente aos trabalhadores com novos contratos de trabalho estão excluídas dos critérios de precedência as compensações por cessação de contrato de trabalho previstas na alínea c) do número anterior.
 
+8 - Constitui contraordenação leve a violação do disposto nos n.os 2 ou 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/lei/69-2013-499541), em vigor a partir de 2013-10-01

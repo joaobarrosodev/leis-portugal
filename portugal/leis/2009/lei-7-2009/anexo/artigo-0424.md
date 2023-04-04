@@ -18,6 +18,10 @@ g) Modalidades de financiamento;
 
 h) Encargos fiscais e parafiscais;
 
-i) Projecto de alteração do objecto, do capital social ou de reconversão da actividade da empresa.
+i) Projecto de alteração do objecto, do capital social ou de reconversão da actividade da empresa;
+
+j) Parâmetros, critérios, regras e instruções em que se baseiam os algoritmos ou outros sistemas de inteligência artificial que afetam a tomada de decisões sobre o acesso e a manutenção do emprego, assim como condições de trabalho, incluindo a elaboração de perfis e o controlo da atividade profissional.
 
 2 - Constitui contra-ordenação grave a violação do disposto no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01

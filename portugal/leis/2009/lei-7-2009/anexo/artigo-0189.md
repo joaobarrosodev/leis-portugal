@@ -8,4 +8,6 @@
 
 4 - A empresa de trabalho temporário deve incluir a informação relativa a trabalhador temporário no mapa do quadro de pessoal e nos relatórios anuais da formação profissional e da actividade dos serviços de segurança e saúde no trabalho.
 
-5 - Constitui contra-ordenação leve a violação do disposto no n.º 3.
+5 - Constitui contraordenação leve a violação do disposto nos n.os 3 ou 4.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01

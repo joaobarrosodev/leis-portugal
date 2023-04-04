@@ -18,14 +18,18 @@ f) A motivada pelo acompanhamento de grávida que se desloque a unidade hospital
 
 g) A motivada por deslocação a estabelecimento de ensino de responsável pela educação de menor por motivo da situação educativa deste, pelo tempo estritamente necessário, até quatro horas por trimestre, por cada um;
 
-h) A de trabalhador eleito para estrutura de representação colectiva dos trabalhadores, nos termos do artigo 409.º;
+h) A motivada por luto gestacional, nos termos do artigo 38.º-A;
 
-i) A de candidato a cargo público, nos termos da correspondente lei eleitoral;
+i) A de trabalhador eleito para estrutura de representação colectiva dos trabalhadores, nos termos do artigo 409.º;
 
-j) A autorizada ou aprovada pelo empregador;
+j) A de candidato a cargo público, nos termos da correspondente lei eleitoral;
 
-k) A que por lei seja como tal considerada.
+k) A autorizada ou aprovada pelo empregador;
+
+l) A que por lei seja como tal considerada.
 
 3 - É considerada injustificada qualquer falta não prevista no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 90/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/90-2019-124417103), em vigor a partir de 2019-10-04
