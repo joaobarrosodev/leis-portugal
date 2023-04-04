@@ -14,31 +14,29 @@ b) A demonstração da distribuição e/ou difusão e/ou comercialização atrav
 
 a) No caso de obras nacionais ou em coprodução:
 
-i) Duas cópias da versão definitiva da obra, tal como disponibilizada para exibição em sala, no caso de obras cinematográficas, ou tal como disponibilizada para efeitos de difusão televisiva ou de comercialização através de outros serviços audiovisuais, legendados em português se necessário, desde que adequados para efeitos de preservação e de visionamento das obras, dos quais um é destinado à Cinemateca, I. P., respeitando as especificações técnicas estabelecidas em regulamento conjunto a aprovar pelo ICA, I. P., e pela Cinemateca, I. P.;
+i) Suportes da versão definitiva da obra, adequados para efeitos de projeção, difusão, exibição museográfica e preservação das obras, incluindo os que são destinados à Cinemateca Portuguesa - Museu do Cinema, I. P., com as especificações técnicas e formulários estabelecidos no Regulamento n.º 630/2018, de 3 de outubro;
 
-ii) Os materiais de acompanhamento destinados a atividades de divulgação e promoção, constantes do Despacho aprovado pelo membro do Governo responsável pela área da cultura, destinado à Cinemateca, I. P.;
+ii) Filme-anúncio para utilização na promoção e divulgação da obra por parte do ICA;
 
-iii) Filme-anúncio para utilização na promoção e divulgação da obra por parte do ICA, I. P.;
+iii) Sinopse da obra e dos episódios, quando aplicável, para fins promocionais (máximo 500 caracteres);
 
-iv) Press kit, ou sinopse para fins promocionais, com um máximo de 500 caracteres;
+iv) Guião, se aplicável;
 
-v) Contrato com o autor, no caso de existência de música original;
+v) Lista de diálogos do filme, se aplicável;
 
-vi) Declaração da produtora em como adquiriu os direitos necessários à exibição e divulgação do filme, nomeadamente relativos à utilização de músicas e de imagens;
+vi) Contrato com o autor, no caso de existência de música original;
 
-vii) Lista de músicas («music cue sheet»);
+vii) Declaração da produtora em como adquiriu os direitos necessários à exibição e divulgação da obra, nomeadamente relativos à utilização de músicas e de imagens;
 
-viii) Registo da obra no ICA, I. P.;
+viii) Lista de músicas - music cue sheet, se aplicável;
 
-ix) Cartaz do filme;
+ix) Registo da obra cinematográfica ou audiovisual no ICA;
 
-x) Contratos de distribuição ou difusão em conformidade com o plano apresentado com o requerimento de admissão ao benefício, não bastando, para o efeito, os contratos de mandato com agentes de vendas;
+x) Fotografias para efeito de divulgação e promoção da obra;
 
-b) No caso de obras estrangeiras:
+xi) Cartaz do filme em ficheiro digital, se aplicável;
 
-i) Dois exemplares em BluRay ou, não existindo este, em DVD, em lugar dos suportes da obra referidos na subalínea i) da alínea a);
-
-ii) Os elementos referidos nas subalíneas iii), iv) e ix) da alínea anterior;
+xii) Dossier de imprensa, se aplicável.
 
 5 - O relatório de auditoria referido no n.º 1 inclui, para além da certificação de contas do projeto, a certificação do cumprimento pelo requerente de outros requisitos estabelecidos no presente regulamento e, em especial, da verificação das condições determinantes da pontuação do projeto nos termos do n.º 2 do artigo 7.º e do cálculo das percentagens de incentivo, nos termos do artigo 8.º
 
@@ -51,3 +49,5 @@ ii) Os elementos referidos nas subalíneas iii), iv) e ix) da alínea anterior;
 9 - O apuramento definitivo do Incentivo atesta a conformidade geral e a elegibilidade das despesas e inclui o apuramento final das taxas de incentivo aplicáveis e do montante do respetivo Incentivo.
 
 10 - As decisões do ICA, I. P., e do Turismo de Portugal, I. P., são comunicadas ao requerente até ao final do dia útil seguinte ao da respetiva deliberação.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 159-A/2023 - Diário da República n.º 66/2023, 1º Suplemento, Série II de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/portaria/159-a-2023-211393782), em vigor a partir de 2023-04-04

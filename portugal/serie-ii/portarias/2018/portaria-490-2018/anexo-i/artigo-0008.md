@@ -10,9 +10,9 @@ b) No caso de obras de iniciativa estrangeira produzidas mediante recurso a prod
 
 c) No caso de projetos cujas atividades de produção em Portugal não incluam filmagens, no mínimo 10 pontos na tabela de análise e classificação em anexo.
 
-3 - Independentemente da taxa aplicada a cada projeto, nos termos dos números anteriores, às despesas elegíveis realizadas nos territórios de baixa densidade, de acordo com a área geográfica considerada para efeitos do Programa Nacional de Coesão Territorial, e às despesas elegíveis relativas a remunerações e encargos, designadamente ajudas de custo, contribuições para a segurança social e seguros, de elementos das equipas artística e técnica que sejam portadores de deficiência aplica-se a taxa de 30 %.
+3 - Independentemente da taxa aplicada a cada projeto, nos termos dos números anteriores, às despesas elegíveis realizadas nos territórios de baixa densidade, e às despesas elegíveis relativas a remunerações e encargos, designadamente ajudas de custo, contribuições para a segurança social e seguros, de elementos da equipa artística e técnica que sejam portadores de deficiência aplica-se a taxa de 40 %.
 
-4 - Os incentivos são atribuídos até ao limite das disponibilidades financeiras do Fundo em cada exercício, por ordem de entrada dos pedidos de admissão ao benefício do Incentivo.
+4 - Os incentivos são atribuídos, em cada fase de candidaturas, até ao limite do montante definido pelo despacho previsto nos n.os 3 e 4 do artigo 12.º, por ordem de entrada dos pedidos de admissão ao benefício do Incentivo.
 
 5 - O montante máximo de apoio por projeto é em regra de (euro) 4 000 000,00, podendo ser aprovados apoios de montante superior a este, mediante deliberação do órgão responsável pela gestão do Fundo, uma vez assegurado que o apoio em causa não põe em risco a capacidade do Fundo no exercício ou nos exercícios em que tal decisão tiver impacto, nem a capacidade específica de assegurar, nesse ou nesses exercícios, a atribuição de incentivo a diferentes tipos de produções.
 
@@ -31,5 +31,7 @@ c) Contributo do projeto para a realização dos objetivos definidos na Estraté
 9 - O Fundo comunica e divulga publicamente, através do site do ICA, I. P., o momento a partir do qual o disposto no n.º 7 passa a ser aplicável.
 
 10 - Os projetos aos quais seja aplicado o procedimento previsto nos n.os 7 e 8 do presente artigo e não sejam deferidos, só podem voltar a candidatar-se ao incentivo uma vez submetidos a modificações significativas, em especial no que se refere aos fatores que tenham determinado o seu indeferimento.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 159-A/2023 - Diário da República n.º 66/2023, 1º Suplemento, Série II de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/portaria/159-a-2023-211393782), em vigor a partir de 2023-04-04
 
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 198/2019 - Diário da República n.º 121/2019, Série I de 2019-06-27](https://diariodarepublica.pt/dr/detalhe/portaria/198-2019-122728689), em vigor a partir de 2019-06-28

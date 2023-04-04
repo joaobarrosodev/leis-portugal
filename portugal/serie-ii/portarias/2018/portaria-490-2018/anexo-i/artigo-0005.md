@@ -14,4 +14,6 @@ b) Um ou mais territórios de distribuição, totalizando uma população igual 
 
 5 - À data da entrega do requerimento de admissão ao benefício do Incentivo, ou, se tal não for possível até à data do início de realização das despesas de produção em Portugal (excluindo despesas de desenvolvimento ou pré-produção), o requerente tem de comprovar dispor de financiamento confirmado que cubra 80 % da despesa elegível prevista.
 
-6 - A rodagem ou animação principal só pode ter lugar após a entrega do requerimento de admissão ao benefício do Incentivo.
+6 - A rodagem ou animação principal só pode ter lugar após a entrega do requerimento de admissão ao benefício do Incentivo ou após o registo prévio do pedido de auxílio, de acordo com formulário disponibilizado para esse efeito pelo Instituto do Cinema e Audiovisual, I. P.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 159-A/2023 - Diário da República n.º 66/2023, 1º Suplemento, Série II de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/portaria/159-a-2023-211393782), em vigor a partir de 2023-04-04

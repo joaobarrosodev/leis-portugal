@@ -10,4 +10,8 @@ c) «Produção estrangeira», aquela que é realizada sem coprodução portugue
 
 d) «Produtor executivo», a pessoa coletiva que efetua uma produção executiva, isto é, por conta de um produtor devidamente habilitado a produzir uma obra cinematográfica ou audiovisual de sua iniciativa, e, nos termos de contrato de prestação de serviços celebrado com este, é encarregada de reunir os meios artísticos e técnicos com vista à realização da obra e de assegurar a gestão de operações conducentes à realização da obra ou de partes desta, de acordo com um orçamento previamente acordado, sem participar na titularidade de direitos de propriedade intelectual da obra.
 
+e) 'Territórios de baixa densidade', aqueles que se encontram identificados no Programa Nacional para a Coesão Territorial, aprovado pela Resolução do Conselho de Ministros n.º 72/2016, de 24 de novembro.
+
 2 - Os demais termos utilizados no presente regulamento que estejam definidos na Lei n.º 55/2012, de 6 de setembro, alterada pela Lei n.º 28/2014, de 19 de maio, ou no Decreto-Lei n.º 25/2018, de 24 de abril, e respetiva regulamentação são entendidos na aceção expressa nesses diplomas, se o presente regulamento não dispuser noutro sentido.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 159-A/2023 - Diário da República n.º 66/2023, 1º Suplemento, Série II de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/portaria/159-a-2023-211393782), em vigor a partir de 2023-04-04

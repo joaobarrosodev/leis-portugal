@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2018-09-28 | Portaria n.º 490/2018 |
 | 2019-06-28 | Portaria n.º 198/2019 |
+| 2023-04-04 | Portaria n.º 159-A/2023 - 2.ª Série |
