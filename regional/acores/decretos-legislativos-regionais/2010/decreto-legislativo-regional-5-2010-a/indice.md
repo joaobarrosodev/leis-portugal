@@ -20,6 +20,8 @@
 
 [Artigo 8.º — Natureza e montante do incentivo](artigo-0008.md)
 
+[Artigo 8.º-A — Natureza e montante do incentivo para sistemas de armazenamento adquiridos para complementar sistemas fotovoltaicos](artigo-0008-a.md)
+
 [Artigo 9.º — Apresentação de candidaturas](artigo-0009.md)
 
 [Artigo 10.º — Competências do organismo gestor](artigo-0010.md)
