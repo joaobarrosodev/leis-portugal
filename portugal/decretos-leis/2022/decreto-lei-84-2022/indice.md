@@ -140,7 +140,11 @@
 
 [Artigo 60.º — Entrada em vigor](artigo-0060.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — [a que se referem a alínea b) do n.º 1 do artigo 2.º, a subalínea ii) da alínea a) do n.º 1 e a alínea c) do n.º 3 do artigo 6.º, o n.º 3 do artigo 8.º, as alíneas j) e k) do n.º 3 do artigo 18.º, os n.os 4 a 7 do artigo 41.º, o n.º 1 e a alínea b) do n.º 2 do artigo 42.º e a alínea b) do n.º 1 e a alínea b) do n.º 2 do artigo 44.º]
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 [Anexo II — Teor energético dos combustíveis para transportes](anexo-ii/anexo.md)
 

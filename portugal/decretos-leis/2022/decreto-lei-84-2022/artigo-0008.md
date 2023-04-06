@@ -18,7 +18,7 @@ e) A partir de 2029, 16 %.
 
 a) Em 2022, 0,2 %;
 
-b) Em 2023, 0,7 %;
+b) Em 2023 e 2024, 0,7 %;
 
 c) Em 2025 e 2026, 2,0 %;
 
@@ -38,4 +38,12 @@ f) Em 2030, 10 %.
 
 8 - A ENSE, E. P. E., procede ao cancelamento dos TdB e TdC apresentados ao abrigo do número anterior.
 
-> Nota: [Artigo 3.º, Decreto-Lei n.º 85/2025 - Diário da República n.º 119/2025, Série I de 2025-06-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2025-922231851) As remissões feitas para o presente artigo têm-se por referentes, com as devidas adaptações, ao n.º 1 do artigo 22.º-A e aos n.ºs 1 e 2 do artigo 25.º da Diretiva (UE) 2018/2001.
+9 - Para o cumprimento das metas fixadas no n.º 1:
+
+a) A quota de biocombustíveis e biogás produzidos a partir de culturas alimentares para consumo humano e animal não pode ser superior à percentagem estabelecida na alínea a) do n.º 3 do artigo 6.º sobre a quantidade de combustíveis rodoviários introduzidos no consumo pelo fornecedor de combustíveis;
+
+b) A quota de biocombustíveis e biogás produzidos a partir das matérias-primas enumeradas na parte B do anexo i do presente decreto-lei não pode ser superior à percentagem a estabelecer pela portaria referida na subalínea ii) da alínea a) do n.º 1 do artigo 6.º;
+
+c) Aplica-se o multiplicador referido na alínea f) do n.º 3 do artigo 6.º aos TdB relativos aos combustíveis de baixo carbono destinados aos transportes marítimos e aéreos.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
