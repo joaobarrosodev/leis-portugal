@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Republicação do Decreto-Lei n.º 146/2006, de 31 de julho](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais
