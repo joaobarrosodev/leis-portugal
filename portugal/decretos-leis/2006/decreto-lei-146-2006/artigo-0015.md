@@ -18,10 +18,12 @@ c) A informação fornecida pelos mapas estratégicos de ruído referidos nos n.
 
 d) Os resumos dos planos de acção referidos no n.º 4 do artigo 10.º, até 18 de Janeiro de 2014;
 
-e) A informação contida nos mapas estratégicos de ruído referidos nos n.os 8 e 9 do artigo 9.º e no n.º 1 do artigo 11.º, até 30 de dezembro de 2022, e daí por diante de cinco em cinco anos;
+e) A informação contida nos mapas estratégicos de ruído referidos nos n.os 9 e 10 do artigo 9.º e no n.º 1 do artigo 11.º do presente decreto-lei, e no artigo 5.º do Decreto-Lei n.º 84-A/2022, de 9 de dezembro, até 30 de dezembro de 2022, e daí por diante de cinco em cinco anos;
 
 f) Os resumos dos planos de ação referidos nos n.os 9 e 10 do artigo 10.º e no n.º 1 do artigo 11.º, até 18 de janeiro de 2025, e daí por diante de cinco em cinco anos.
 
 6 - Para efeitos do disposto no número anterior, sempre que a APA, I. P., proceda à atualização da informação no repositório de dados, deve apresentar as razões justificativas da mesma e indicar as diferenças entre a informação inicial e a informação atualizada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 84-A/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-a-2022-204552601), em vigor a partir de 2022-12-10

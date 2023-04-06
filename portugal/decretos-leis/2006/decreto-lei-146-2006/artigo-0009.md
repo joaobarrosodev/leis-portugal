@@ -16,11 +16,13 @@
 
 8 - (Revogado.)
 
-9 - Os mapas estratégicos de ruído para todas as aglomerações são elaborados, aprovados e enviados à APA, I. P., até ao dia 30 de junho de 2026, e daí por diante de cinco em cinco anos, juntamente com a informação referida na portaria referida no n.º 1 do artigo 5.º, em formato compatível com o repositório de dados estabelecido na Decisão de Execução (UE) n.º 2021/1967 da Comissão, de 11 de novembro de 2021.
+9 - Os mapas estratégicos de ruído relativos ao ano civil de 2026, para todas as aglomerações, são elaborados, aprovados e enviados à APA, I. P., até ao dia 30 de junho de 2027, e daí por diante de cinco em cinco anos, juntamente com a informação contida na portaria referida no n.º 1 do artigo 5.º, em formato compatível com o repositório de dados estabelecido na Decisão de Execução (UE) 2021/1967 da Comissão, de 11 de novembro de 2021.
 
-10 - Os mapas estratégicos de ruído para todas as grandes infraestruturas de transporte aéreo, rodoviário e ferroviário são elaborados e enviados à APA, I. P., até ao dia 31 de março de 2026, e daí por diante de cinco em cinco anos, juntamente com a informação referida na portaria referida no n.º 1 do artigo 5.º, em formato compatível com o repositório de dados estabelecido na Decisão de Execução (UE) n.º 2021/1967 da Comissão, de 11 de novembro de 2021.
+10 - Os mapas estratégicos de ruído, relativos ao ano civil de 2026, para todas as grandes infraestruturas de transporte aéreo, rodoviário e ferroviário, são elaborados e enviados à APA, I. P., até ao dia 31 de março de 2027, e daí por diante de cinco em cinco anos, juntamente com a informação referida na portaria referida no n.º 1 do artigo 5.º, em formato compatível com o repositório de dados estabelecido na Decisão de Execução (UE) 2021/1967 da Comissão, de 11 de novembro de 2021.
 
 11 - A APA, I. P., aprova os mapas estratégicos de ruído referidos no número anterior até 30 de junho do ano em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 84-A/2022 - Diário da República n.º 236/2022, 2º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-a-2022-204552601), em vigor a partir de 2022-12-10
 
