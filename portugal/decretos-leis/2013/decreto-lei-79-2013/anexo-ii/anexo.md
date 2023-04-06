@@ -84,15 +84,11 @@ a) Soldas,
 
 b) Revestimentos de pontos terminais de componentes elétricos e eletrónicos e placas de circuito impresso,
 
-c) Ligações de cabos elétricos, blindagens e conectores protegidos,
+c) Bobinas de IRM não integradas, para as quais a declaração de conformidade deste modelo seja emitida pela primeira vez antes de 23 de setembro de 2022; ou
 
-Que são utilizados em
+d) Dispositivos de IRM, incluindo bobinas integradas, utilizados em campos magnéticos dentro de uma esfera com 1 m de raio em torno do isocentro do íman em equipamentos médicos de imagiologia por ressonância magnética, para os quais a declaração de conformidade seja emitida pela primeira vez antes de 30 de junho de 2024.
 
-a) Campos magnéticos situados numa esfera de 1 m de raio em torno do isocentro do íman em equipamentos médicos de imagem por ressonância magnética, incluindo os monitores de paciente concebidos para serem usados dentro dessa esfera, ou
-
-b) Campos magnéticos situados até 1 m de distância das superfícies externas dos ímanes do ciclotrão ou dos ímanes que servem para o transporte de feixes e o controlo da direção dos feixes utilizados na terapia com partículas.
-
-Caduca em 30 de junho de 2020.
+Caduca em 30 de junho de 2027.
 
 28 - Chumbo em soldas para a montagem de detetores digitais de telureto de cádmio e de telureto de cádmio e zinco em placas de circuito impresso. Caduca em 31 de dezembro de 2017.
 
@@ -192,7 +188,13 @@ Caduca em 1 de janeiro de 2024.
 
 Caduca em 21 de julho de 2028.
 
+48 - Chumbo em cabos e fios supercondutores de óxido de bismuto, estrôncio, cálcio e cobre (BSCCO) e nas ligações elétricas a esses cabos e fios.
+
+Caduca em 30 de junho de 2027.
+
 > Nota: [Artigo 4.º, Decreto-Lei n.º 86/2020 - Diário da República n.º 200/2020, Série I de 2020-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2020-145359680) os n.ºs 37 e 41 do anexo ii do Decreto-Lei n.º 79/2013, de 11 de junho, com a redação introduzida pelo presente decreto-lei, produzem efeitos no dia 31 de março de 2021.
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06, produz efeitos a partir de 2023-03-01
 
 > Alterado pelo/a ANEXO do/a [Decreto-Lei n.º 60/2022 - Diário da República n.º 178/2022, Série I de 2022-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2022-201054617), em vigor a partir de 2022-09-15, produz efeitos a partir de 2021-07-21
 

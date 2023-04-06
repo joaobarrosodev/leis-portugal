@@ -6,6 +6,8 @@
 
 > Nota: [Artigo 23.º, Decreto-Lei n.º 41/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2018-115487880) Revoga o n.º 39 do presente anexo.
 
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06, produz efeitos a partir de 2022-10-01
+
 > Alterado pelo/a ANEXO do/a [Decreto-Lei n.º 60/2022 - Diário da República n.º 178/2022, Série I de 2022-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2022-201054617), em vigor a partir de 2022-09-15, produz efeitos a partir de 2022-10-01
 
 > Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 100/2021 - Diário da República n.º 223/2021, Série I de 2021-11-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2021-174480991), em vigor a partir de 2021-11-18, produz efeitos a partir de 2021-11-01
