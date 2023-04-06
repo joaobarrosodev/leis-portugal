@@ -26,7 +26,7 @@ k) «Exploração florestal» o prédio ou conjunto de prédios, de forma contí
 
 l) «Fogo controlado» o uso do fogo na gestão de espaços florestais, sob condições, normas e procedimentos conducentes à satisfação de objetivos específicos e quantificáveis e que é executada sob responsabilidade de técnico credenciado, nos termos da legislação especial aplicável;
 
-m) 'Intervenções com escala territorial relevante', as intervenções que abranjam áreas mínimas de 750 ha, ou que, no caso da operação 8.1.4, incidam em áreas afetadas superiores a 750 ha identificadas pelo ICNF, I. P., para efeitos de estabilização da emergência, sem prejuízo do disposto no artigo seguinte;
+m) 'Intervenções com escala territorial relevante', as intervenções que abranjam áreas mínimas de 750 ha, ou que, no caso da operação n.º 8.1.4, incidam em áreas afetadas superiores a 500 ha identificadas pelo ICNF, I. P., para efeitos de estabilização da emergência, sem prejuízo do disposto no artigo seguinte;
 
 n) (Revogada);
 
@@ -75,6 +75,8 @@ gg) 'Entidade gestora de área agrupada', a pessoa coletiva ou o organismo de in
 4 - (Revogado).
 
 5 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 100/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/portaria/100-2023-211443517), em vigor a partir de 2023-04-06
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 76-A/2020 - Diário da República n.º 55/2020, 1º Suplemento, Série I de 2020-03-18](https://diariodarepublica.pt/dr/detalhe/portaria/76-a-2020-130366458), em vigor a partir de 2020-03-19, produz efeitos a partir de 2020-03-19
 
