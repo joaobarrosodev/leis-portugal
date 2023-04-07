@@ -1,10 +1,10 @@
 ###### Artigo 6.º — Veículos utilizados no transporte de doentes
 
-1 - Os veículos utilizados no transporte de doentes devem ser previamente licenciados pela Direcção-Geral de Viação.
+1 - Os veículos utilizados no transporte de doentes devem ser previamente vistoriados pelo Instituto Nacional de Emergência Médica, I. P. (INEM, I. P.), que emite um certificado de vistoria.
 
-2 - As características específicas dos veículos que podem efectuar o transporte de doentes serão fixadas por portaria conjunta dos Ministros da Administração Interna e da Saúde.
+2 - As características específicas dos veículos que podem efetuar o transporte de doentes são fixadas por portaria dos membros do Governo responsáveis pelas áreas da administração interna e da saúde.
 
-3 - As licenças das viaturas são canceladas pela Direcção-Geral de Viação nos seguintes casos:
+3 - O certificado previsto no n.º 1 é cancelado pelo INEM, I. P., nos seguintes casos:
 
 a) Cassação do alvará;
 
@@ -14,12 +14,12 @@ c) Transferência de propriedade dos veículos a que respeitem;
 
 d) Cancelamento da matrícula dos respectivos veículos;
 
-e) Manutenção por períodos superiores a 60 dias das causas de suspensão da licença previstas no número seguinte.
+e) (Revogada.)
 
-4 - As licenças podem ser suspensas até que cesse a situação determinante da suspensão, quando os veículos a que respeitam:
+4 - (Revogado.)
 
-a) Não forem aprovados em inspecção;
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2023-211499215), publicado em 2023-04-06.
 
-b) Não se apresentem, sem motivo justificado, às inspecções a que estão obrigados;
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 24/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2023-211499215), publicado em 2023-04-06.
 
-c) Tenham sido apreendidos.
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 24/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2023-211499215), publicado em 2023-04-06.

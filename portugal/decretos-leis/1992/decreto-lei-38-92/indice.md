@@ -26,6 +26,10 @@
 
 [Artigo 12.º — Infracções e coimas](artigo-0012.md)
 
+[Artigo 12.º-A — Sanções acessórias](artigo-0012-a.md)
+
+[Artigo 12.º-B — Medida cautelar](artigo-0012-b.md)
+
 [Artigo 13.º — Processo de contra-ordenação](artigo-0013.md)
 
 [Artigo 14.º — Norma transitória](artigo-0014.md)
