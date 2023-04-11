@@ -58,8 +58,14 @@
 
 ## ANEXO
 
-[Critérios comuns para apreciação de uma proibição de operação por motivos de segurança ao nível comunitário](anexo/criterios-comuns-para-apreciacao-de-uma-proibicao-de-operaca.md)
+[Critérios comuns a considerar para a imposição de uma proibição de operação a nível da União](anexo/criterios-comuns-a-considerar-para-a-imposicao-de-uma-proibi.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/fc673b43-eb77-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/fa426ddb-d889-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/fa426ddb-d889-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Programa europeu relativo à realização de inspeções na plataforma de estacionamento a aeronaves utilizadas por operadores de países terceiros (SAFA) ou utilizadas por operadores sob a supervisão regulamentar de outro Estado-Membro da UE (SACA).
+
+> ([^3^](http://publications.europa.eu/resource/cellar/fa426ddb-d889-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) n.º 965/2012 da Comissão, de 5 de outubro de 2012, que estabelece os requisitos técnicos e os procedimentos administrativos para as operações aéreas, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 296 de 25.10.2012, p. 1).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/fa426ddb-d889-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) n.º 452/2014 da Comissão, de 29 de abril de 2014, que estabelece os requisitos técnicos e os procedimentos administrativos para as operações aéreas dos operadores de países terceiros, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 133 de 6.5.2014, p. 12).
