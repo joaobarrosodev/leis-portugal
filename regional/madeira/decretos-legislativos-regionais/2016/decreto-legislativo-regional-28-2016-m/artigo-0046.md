@@ -2,7 +2,7 @@
 
 1 - Os contratos a termo resolutivo têm como duração mínima 30 dias e máxima um ano escolar, incluindo o período de férias.
 
-2 - Os contratos a termo resolutivo sucessivos celebrados com o departamento do Governo Regional responsável pela educação, em horário anual e completo, no mesmo grupo de recrutamento, não podem exceder o limite de 5 anos.
+2 - Os contratos a termo resolutivo sucessivos celebrados com o departamento do Governo Regional responsável pela educação, em horário anual e completo, independentemente do grupo de recrutamento, não podem exceder o limite de 5 anos.
 
 3 - A verificação do limite indicado no número anterior, determina a abertura de vaga no quadro de zona pedagógica em que se insere a escola onde o docente se encontrava a exercer funções no ano escolar anterior a que diz respeito o concurso.
 
@@ -21,6 +21,8 @@
 10 - Quando, cessando a colocação do docente, ocorra uma contratação subsequente que impossibilite o gozo de férias na forma prevista no número anterior, gozará a totalidade dos dias de férias, correspondentes aos sucessivos contratos a termo celebrados, no fim do último contrato.
 
 11 - Para efeitos do previsto nos números anteriores, a cessação do contrato é comunicada à direção regional responsável pela área da administração e gestão das organizações escolares, pelo órgão de gestão das escolas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 16/2023/M - Diário da República n.º 70/2023, Série I de 2023-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2023-211573086), em vigor a partir de 2023-04-11
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 9/2021/M - Diário da República n.º 94/2021, Série I de 2021-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2021-163332294), em vigor a partir de 2021-05-15
 

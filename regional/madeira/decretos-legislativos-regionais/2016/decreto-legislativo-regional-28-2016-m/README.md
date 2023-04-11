@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-07-15 | Decreto Legislativo Regional n.º 28/2016/M |
 | 2018-06-30 | Decreto Legislativo Regional n.º 9/2018/M |
 | 2021-05-15 | Decreto Legislativo Regional n.º 9/2021/M |
+| 2023-04-11 | Decreto Legislativo Regional n.º 16/2023/M |
