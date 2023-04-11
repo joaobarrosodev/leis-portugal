@@ -50,6 +50,8 @@
 
 [Artigo 17.º — Estabelecimentos](artigo-0017.md)
 
+[Artigo 17.º-A — Designação dos estabelecimentos](artigo-0017-a.md)
+
 [Artigo 18.º — Investigação científica](artigo-0018.md)
 
 ##### Subsecção IV — Modalidades especiais de educação escolar
@@ -163,6 +165,8 @@
 [Artigo 64.º — Regime de transição](artigo-0064.md)
 
 [Artigo 65.º — Disposições transitórias](artigo-0065.md)
+
+[Artigo 65.º-A — Revisão do regime jurídico das instituições de ensino superior](artigo-0065-a.md)
 
 [Artigo 66.º — Disposições finais](artigo-0066.md)
 
