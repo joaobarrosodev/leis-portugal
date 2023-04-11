@@ -60,7 +60,7 @@
 
 [Artigo 22.º — Elaboração](artigo-0022.md)
 
-[Artigo 23.º — Avaliação de impacte ambiental](artigo-0023.md)
+[Artigo 23.º — Avaliação ambiental](artigo-0023.md)
 
 [Artigo 24.º — Articulação do plano de afetação com programas e planos territoriais](artigo-0024.md)
 

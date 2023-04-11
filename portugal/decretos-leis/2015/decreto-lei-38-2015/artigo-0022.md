@@ -10,7 +10,7 @@ c) A indicação da entidade pública competente responsável pela elaboração 
 
 d) O prazo de elaboração do plano;
 
-e) A sujeição do plano de afetação à avaliação de impacte ambiental, nos termos do artigo seguinte;
+e) A sujeição do plano de afetação à avaliação ambiental ou avaliação de impacte ambiental, nos termos do artigo seguinte;
 
 f) A composição e as regras de funcionamento da comissão consultiva para apoio e acompanhamento do desenvolvimento do plano.
 
@@ -21,3 +21,5 @@ f) A composição e as regras de funcionamento da comissão consultiva para apoi
 4 - O despacho referido no n.º 1 é precedido da consulta dos representantes dos vários ministérios que tutelam os sectores de usos ou de atividades desenvolvidos na área do espaço marítimo nacional objeto do plano de afetação e zona costeira adjacente, bem como dos representantes dos municípios diretamente interessados e das Regiões Autónomas, no âmbito das suas competências, os quais se pronunciam no prazo de 15 dias sobre a existência de condicionantes à afetação da área e ou volume aos usos e atividades propostos.
 
 5 - No que respeita à intervenção dos órgãos de governo próprio das Regiões Autónomas na elaboração dos planos de afetação, é aplicável, com as necessárias adaptações, o disposto nos n.os 2 a 6 do artigo 12.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2023 - Diário da República n.º 70/2023, Série I de 2023-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2023-211573085), em vigor a partir de 2023-04-11
