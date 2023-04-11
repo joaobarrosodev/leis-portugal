@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2014-05-06 | Regulamento (UE) n. ° 452/2014 da Comissão, de 29 de abril de 2014 |
 | 2016-08-05 | REGULAMENTO (UE) 2016/1158 |
+| 2023-04-11 | REGULAMENTO DELEGADO (UE) 2023/659 |

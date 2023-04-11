@@ -1,4 +1,4 @@
-### TCO.320 Validade contínua
+#### TCO.320 Validade contínua
 
 a) A autorização mantém-se válida enquanto:
 
@@ -12,6 +12,8 @@ a) A autorização mantém-se válida enquanto:
 
 5) a autorização não tiver sido objeto de renúncia, de suspensão ou de revogação;
 
-6) o operador do país terceiro tiver realizado pelo menos um voo em cada 24 meses de calendário no território abrangido pelas disposições do Tratado, ou com partida ou destino nesse território, ao abrigo dessa autorização.
+6) o operador do país terceiro está em condições de justificar, a pedido da Agência, a sua intenção de continuar a realizar operações ao abrigo da sua autorização de TCO;
 
-b) Em caso de renúncia ou de revogação, a autorização deve ser devolvida à Agência.
+(7) o operador do país terceiro que opera pelo menos uma aeronave ao abrigo da sua autorização de TCO.
+
+b) Se a autorização deixar de ser válida, o operador do país terceiro deverá obter uma nova autorização emitida pela Agência antes de retomar as operações no território abrangido pelas disposições dos Tratados, ou com partida ou destino nesse território. O operador do país terceiro deve solicitar a sua nova autorização na forma e do modo estabelecidos pela Agência e fornecer todos os documentos necessários para determinar se os motivos para a autorização caducar deixaram de existir e se o operador do país terceiro cumpre os requisitos para obter a autorização ao abrigo da parte TCO.

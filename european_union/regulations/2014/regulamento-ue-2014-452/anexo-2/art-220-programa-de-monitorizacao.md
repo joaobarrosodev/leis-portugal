@@ -1,4 +1,4 @@
-### ART.220 Programa de monitorização
+#### ART.220 Programa de monitorização
 
 a) A Agência deve estabelecer e manter um programa de monitorização das atividades, conforme previsto na subsecção ART.215 e, quando aplicável, na subparte ARO.RAMP.
 
@@ -15,3 +15,5 @@ c) A Agência deve efetuar uma avaliação dos operadores de países terceiros a
 4) todas as medidas corretivas foram tomadas no prazo aceite ou prorrogado pela Agência, conforme definido na subsecção ART.230, alínea e), subalínea 1).
 
 d) O programa de monitorização deve incluir um registo com as datas das atividades de monitorização, incluindo as reuniões.
+
+e) Ao determinar a periodicidade da revisão, a Agência tem em conta a dimensão, o tipo e a complexidade da operação, as informações disponíveis sobre o número de voos efetuados ao abrigo da autorização de TCO e os elementos pertinentes referidos no ponto ART.200, alínea c).

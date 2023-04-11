@@ -1,4 +1,4 @@
-### ART. 110 Intercâmbio de informações
+#### ART. 110 Intercâmbio de informações
 
 a) A Agência deve informar a Comissão e os Estados-Membros sempre que:
 
@@ -6,7 +6,7 @@ a) A Agência deve informar a Comissão e os Estados-Membros sempre que:
 
 2) impuser uma limitação por motivos de segurança ou suspender ou revogar uma autorização.
 
-b) A Agência deve informar os Estados-Membros das notificações recebidas em conformidade com a subsecção TCO.305 no prazo de um dia útil após a data de receção da referida notificação.
+b) A Agência deve informar, sem demora injustificada, os Estados-Membros das notificações recebidas em conformidade com o anexo 1, subsecção TCO.305.
 
 c) A Agência deve disponibilizar regularmente aos Estados-Membros uma lista atualizada das autorizações emitidas ou objeto de limitações, alterações, suspensão ou revogação.
 

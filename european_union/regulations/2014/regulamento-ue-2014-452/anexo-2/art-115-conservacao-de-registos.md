@@ -1,4 +1,4 @@
-### ART.115 Conservação de registos
+#### ART.115 Conservação de registos
 
 a) A Agência deve estabelecer um sistema de conservação de registos que permita arquivar de forma adequada, aceder e rastrear de modo fiável:
 
@@ -10,10 +10,10 @@ a) A Agência deve estabelecer um sistema de conservação de registos que permi
 
 4) as constatações, as medidas corretivas acordadas e a data de conclusão dessas mesmas medidas;
 
-5) as medidas de repressão tomadas, incluindo as multas aplicadas pela Agência em conformidade com o Regulamento (CE) n.º 216/2008;
+5) as medidas de repressão tomadas, incluindo as multas aplicadas pela Agência em conformidade com o Regulamento (UE) 2018/1139;
 
-6) as medidas corretivas impostas pela Agência em conformidade com o artigo 22.º, n.º 1, do Regulamento (CE) n.º 216/2008; e
+6) as medidas corretivas impostas pela Agência em conformidade com o artigo 76.º, n.º 6, do Regulamento (UE) 2018/1139; e
 
-7) as disposições utilizadas em matéria de flexibilidade, em conformidade com o artigo 18.º, alínea d), do Regulamento (CE) n.º 216/2008.
+7) as disposições utilizadas em matéria de flexibilidade, em conformidade com o artigo 71.º do Regulamento (UE) 2018/1139.
 
 b) Os registos devem ser conservados por um período mínimo de 5 anos, sujeito à legislação aplicável em matéria de proteção de dados.

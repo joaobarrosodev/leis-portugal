@@ -1,3 +1,3 @@
-### TCO.215 Apresentação da documentação, dos manuais e dos registos
+#### TCO.215 Apresentação da documentação, dos manuais e dos registos
 
-Num prazo razoável a contar do pedido para o efeito por uma pessoa autorizada pela Agência ou pela autoridade competente do Estado-Membro onde a aeronave efetuou a aterragem, o piloto-comandante deve apresentar a essa pessoa a documentação, os manuais e os registos que devem ser transportados a bordo.
+A pedido de uma pessoa autorizada pela Agência ou pela autoridade competente do Estado-Membro em que a aeronave operada por um operador de um país terceiro tiver aterrado, o piloto-comandante dessa aeronave deve apresentar, sem demora injustificada, todos os documentos, manuais ou registos que devam ser mantidos a bordo.
