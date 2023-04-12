@@ -1,0 +1,17 @@
+###### Artigo 28.º — Enquadramento europeu de auxílios de Estado
+
+1 - As operações enquadradas na tipologia de operação «Investimento Empresarial Produtivo» respeitam o enquadramento europeu de auxílios de Estado, nos termos estabelecidos nos números seguintes.
+
+2 - As despesas previstas nas alíneas a) e b) do n.º 1 e nos n.os 3 a 5 do artigo 25.º:
+
+a) Para os territórios previstos no mapa de auxílios com finalidade regional 2022-2027, aprovado pela Comissão Europeia (Auxílio Estatal n.º SA 100752), respeitam:
+
+i) As orientações relativas aos auxílios estatais com finalidade regional para 2022-2027 (Comunicação 2021/C 153/01), para as operações que ultrapassem os limiares de notificação previstos no artigo 4.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual;
+
+ii) Os artigos 13.º e 14.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual, para as operações que não ultrapassem os limiares de notificação previstos no artigo 4.º do mesmo Regulamento, podendo ainda, no caso de operações localizadas nos territórios das NUTS II do Algarve e da Área Metropolitana de Lisboa, respeitar o Regulamento (UE) n.º 1407/2013, da Comissão, de 18 de dezembro, relativo aos auxílios de minimis, na sua redação atual;
+
+b) Para os territórios não previstos no mapa de auxílios com finalidade regional, respeitam o artigo 17.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual, ou o Regulamento (UE) n.º 1407/2013, da Comissão, de 18 de dezembro, relativo aos auxílios de minimis, na sua redação atual, sem prejuízo do previsto no artigo 4.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual.
+
+3 - As despesas previstas na alínea c) do n.º 1 do artigo 25.º respeitam o artigo 28.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual.
+
+4 - As despesas previstas na alínea d) do n.º 1 do artigo 25.º respeitam o artigo 31.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual.
