@@ -15,3 +15,5 @@
 7 - Aos formandos aprovados nos termos do número anterior é atribuído o certificado de conclusão com aprovação do Programa de Capacitação Avançada para a Preparação de Futuros Líderes (CAT - Futuros Líderes), com indicação da classificação final obtida.
 
 8 - Aos formandos que tenham concluído apenas alguns dos percursos formativos ou que tenham concluído o programa com classificação inferior a 14 valores, é atribuído o certificado de frequência do Programa de Capacitação Avançada para a Preparação de Futuros Líderes (CAT - Futuros Líderes).
+
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 103/2023 - Diário da República n.º 72/2023, Série I de 2023-04-12](https://diariodarepublica.pt/dr/detalhe/portaria/103-2023-211666654), em vigor a partir de 2023-04-13

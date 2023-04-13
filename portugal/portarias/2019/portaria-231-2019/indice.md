@@ -30,6 +30,8 @@
 
 ### Capítulo III — CAT - Futuros Líderes
 
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 103/2023 - Diário da República n.º 72/2023, Série I de 2023-04-12](https://diariodarepublica.pt/dr/detalhe/portaria/103-2023-211666654), em vigor a partir de 2023-04-13
+
 [Artigo 12.º — Destinatários](artigo-0012.md)
 
 [Artigo 13.º — Definição de contingente](artigo-0013.md)

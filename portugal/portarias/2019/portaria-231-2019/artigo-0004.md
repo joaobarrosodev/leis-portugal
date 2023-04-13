@@ -6,4 +6,6 @@ a) Formação inicial obrigatória que assegure elevados níveis de qualificaç�
 
 b) Formação inicial que assegure elevados níveis de qualificação em domínios especializados para diferentes perfis profissionais.
 
-2 - O CAT - Futuros Líderes destina-se a preparar os trabalhadores em funções públicas para o futuro exercício de funções dirigentes ou de liderança de equipas na administração pública, proporcionando o desenvolvimento de conhecimentos e competências adequadas, através da formação qualificada nos aspetos científico, técnico e comportamental, com especial enfoque nas matérias de liderança, sem prejuízo da formação profissional específica prevista no artigo 12.º da Lei n.º 2/2004, de 15 de janeiro, na sua atual redação.
+2 - [Regogado].
+
+> Alterado pelo/a Artigo 10.º do/a [Portaria n.º 103/2023 - Diário da República n.º 72/2023, Série I de 2023-04-12](https://diariodarepublica.pt/dr/detalhe/portaria/103-2023-211666654), em vigor a partir de 2023-04-13
