@@ -1,0 +1,16 @@
+# Lei n.º 17/2023
+
+Procede à aplicação transitória de isenção de IVA a certos produtos alimentares
+
+- Identificador: `pt:dre:211783460:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2023-223649897)
+- Registo no leis-portugal: `data/portugal/leis/2023/lei-17-2023.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2023-04-14 | Lei n.º 17/2023 |
