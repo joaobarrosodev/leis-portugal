@@ -124,8 +124,6 @@
 
 ### Capítulo VII — Taxas, supervisão, fiscalização
 
-> Nota: [Artigo 7.º, Decreto-Lei n.º 4/2026 - Diário da República n.º 9/2026, Série I de 2026-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2026-1006464118) A alteração ao presente capítulo aplica-se às contribuições financeiras relativas aos anos de 2025 e seguintes.
-
 #### Secção I — Taxas
 
 > Nota: [Artigo 7.º, Decreto-Lei n.º 4/2026 - Diário da República n.º 9/2026, Série I de 2026-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2026-1006464118) A alteração ao presente capítulo aplica-se às contribuições financeiras relativas aos anos de 2025 e seguintes.
@@ -177,3 +175,7 @@
 [Artigo 62.º — Entrada em vigor](artigo-0062.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo I — (a que se refere o n.º 3 artigo 44.º)](anexo-i/anexo.md)
+
+[Anexo II — (a que se refere o n.º 4 artigo 44.º)](anexo-ii/anexo.md)
