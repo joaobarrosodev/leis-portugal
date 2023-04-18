@@ -38,34 +38,32 @@
 
 [Artigo 9.º — Apresentação da candidatura](anexo/artigo-0009.md)
 
-[Artigo 10.º — Legitimidade para apresentação de candidatura](anexo/artigo-0010.md)
+[Artigo 10.º — Instrução do processo de candidatura](anexo/artigo-0010.md)
 
-[Artigo 11.º — Instrução do processo de candidatura](anexo/artigo-0011-2.md)
+[Artigo 11.º — Indeferimento liminar](anexo/artigo-0011.md)
 
-[Artigo 12.º — Indeferimento liminar](anexo/artigo-0011.md)
+[Artigo 12.º — Júri das provas](anexo/artigo-0012.md)
 
-[Artigo 13.º — Júri das provas](anexo/artigo-0012.md)
+[Artigo 13.º — Edital](anexo/artigo-0013.md)
 
-[Artigo 14.º — Edital](anexo/artigo-0013.md)
+[Artigo 14.º — Seriação](anexo/artigo-0014.md)
 
-[Artigo 15.º — Seriação](anexo/artigo-0014.md)
+[Artigo 15.º — Colocação](anexo/artigo-0015.md)
 
-[Artigo 16.º — Colocação](anexo/artigo-0015.md)
+[Artigo 16.º — Desempate](anexo/artigo-0016.md)
 
-[Artigo 17.º — Desempate](anexo/artigo-0016.md)
+[Artigo 17.º — Competência](anexo/artigo-0017.md)
 
-[Artigo 18.º — Competência](anexo/artigo-0017.md)
+[Artigo 18.º — Resultado final](anexo/artigo-0018.md)
 
-[Artigo 19.º — Resultado final](anexo/artigo-0018.md)
+[Artigo 19.º — Comunicação do resultado final](anexo/artigo-0019.md)
 
-[Artigo 20.º — Comunicação do resultado final](anexo/artigo-0019.md)
+[Artigo 20.º — Reclamações](anexo/artigo-0020.md)
 
-[Artigo 21.º — Reclamações](anexo/artigo-0020.md)
+[Artigo 21.º — Matrícula e inscrição](anexo/artigo-0021.md)
 
-[Artigo 22.º — Matrícula e inscrição](anexo/artigo-0021.md)
+[Artigo 22.º — Exclusão dos candidatos](anexo/artigo-0022.md)
 
-[Artigo 23.º — Exclusão dos candidatos](anexo/artigo-0022.md)
+[Artigo 23.º — Comunicação à Direção-Geral do Ensino Superior](anexo/artigo-0023.md)
 
-[Artigo 24.º — Comunicação à Direção-Geral do Ensino Superior](anexo/artigo-0023.md)
-
-[Artigo 25.º — Prazos](anexo/artigo-0024.md)
+[Artigo 24.º — Prazos](anexo/artigo-0024.md)

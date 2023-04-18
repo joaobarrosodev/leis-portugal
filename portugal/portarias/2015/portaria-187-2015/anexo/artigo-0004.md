@@ -4,7 +4,7 @@
 
 a) Uma prova prática de desenho de representação que se destina a avaliar as capacidades de observação, de representação e de expressão dos candidatos;
 
-b) A apresentação de uma seleção de trabalhos, em formato A3 ou A4, até ao máximo de 10, que tenham sido realizados pelo candidato, relevantes e relacionados com os estudos em artes visuais;
+b) A apresentação de uma seleção de trabalhos, até ao máximo de 10, que tenham sido realizados pelo candidato, relevantes e relacionados com os estudos em artes visuais;
 
 c) Uma entrevista, através da qual se pretende avaliar, através da análise de uma ficha de inquérito, as competências e motivações artísticas adquiridas no percurso escolar e ou profissional que levam o candidato a escolher este curso.
 
@@ -12,7 +12,7 @@ c) Uma entrevista, através da qual se pretende avaliar, através da análise de
 
 CFS = Pdr x 0,65 + At x 0,05 + E x 0,30
 
-Em que:
+em que:
 
 CFS = classificação final da seleção;
 
@@ -21,3 +21,5 @@ Pdr = classificação da prova prática de desenho de representação;
 At = classificação da apresentação da seleção de trabalhos;
 
 E = classificação da entrevista.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 106/2023 - Diário da República n.º 75/2023, Série I de 2023-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/106-2023-211844897), em vigor a partir de 2023-04-18
