@@ -42,6 +42,8 @@ b) Declaração médica que ateste que a condição clínica da pessoa não se c
 
 11 - (Revogado.)
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26-A/2023 - Diário da República n.º 75/2023, 1º Suplemento, Série I de 2023-04-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-a-2023-211928286), em vigor a partir de 2023-04-18
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 57-A/2022 - Diário da República n.º 165/2022, 1º Suplemento, Série I de 2022-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-a-2022-200363306), em vigor a partir de 2022-08-27
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 30-E/2022 - Diário da República n.º 78/2022, 1º Suplemento, Série I de 2022-04-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-e-2022-182432341), em vigor a partir de 2022-04-22
