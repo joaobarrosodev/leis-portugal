@@ -11,3 +11,5 @@ b) Proceder à apreensão de objetos ou documentos que serviram ou estavam desti
 a) Até ao seu levantamento pelo presidente do conselho diretivo do INEM ou por decisão Judicial;
 
 b) Até ao início da aplicação da sanção acessória de interdição do exercício da atividade.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 107/2023 - Diário da República n.º 76/2023, Série I de 2023-04-18](https://diariodarepublica.pt/dr/detalhe/portaria/107-2023-211912789), em vigor a partir de 2023-04-19

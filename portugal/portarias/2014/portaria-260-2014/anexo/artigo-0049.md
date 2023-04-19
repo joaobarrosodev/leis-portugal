@@ -13,3 +13,5 @@ c) Se o titular deixar de possuir os recursos humanos e técnicos adequados.
 3. A cassação é comunicada ao IMT,I.P., para os efeitos previstos na alínea a) do n.º 3 do artigo 6.º do Decreto-Lei n.º 38/92, de 28 de março.
 
 4. Independentemente do processamento das contraordenações e da aplicação das respetivas sanções, o INEM pode notificar a entidade licenciada para, no prazo fixado para o efeito, suspender as atividades desenvolvidas em violação do disposto no presente regulamento.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 107/2023 - Diário da República n.º 76/2023, Série I de 2023-04-18](https://diariodarepublica.pt/dr/detalhe/portaria/107-2023-211912789), em vigor a partir de 2023-04-19
