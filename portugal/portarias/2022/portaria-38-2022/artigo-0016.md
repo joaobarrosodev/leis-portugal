@@ -28,7 +28,7 @@ i) Despedimento coletivo, despedimento por extinção de posto de trabalho ou de
 
 ii) A declaração de ilicitude de despedimento por facto imputável ao trabalhador, salvo se este for reintegrado no mesmo estabelecimento da empresa, sem prejuízo da sua categoria e antiguidade, nos termos estabelecidos no artigo 389.º do Código do Trabalho;
 
-iii) Cessação do contrato de trabalho durante o período experimental por iniciativa da entidade empregadora, salvo se a entidade empregadora proceder à substituição do trabalhador apoiado que cessou o contrato por desempregado inscrito no IEFP, I. P., que se encontre nas mesmas condições, no prazo de 30 dias;
+iii) Cessação do contrato de trabalho durante o período experimental por iniciativa da entidade empregadora, salvo se a entidade empregadora proceder à substituição do trabalhador apoiado que cessou o contrato por desempregado inscrito no IEFP, I. P., que se encontre nas mesmas condições ou por outro desempregado elegível, nos termos do disposto no n.º 4, no prazo de 30 dias;
 
 iv) Resolução do contrato de trabalho com justa causa pelo trabalhador, nos casos previstos no n.º 2 e na alínea c) do n.º 3 do artigo 394.º do Código do Trabalho;
 
@@ -50,4 +50,6 @@ b) Nos casos previstos no n.º 5, os apoios financeiros cessam na totalidade, ef
 
 10 - A entidade empregadora fica impedida, durante dois anos a contar da notificação referida no n.º 8, de beneficiar de qualquer apoio ou comparticipação do Estado com a mesma natureza e finalidade, exceto quando se verifique uma das situações previstas nas alíneas a), b) e d) do n.º 2.
 
-11 - Não é devido qualquer apoio à entidade empregadora quando o contrato de trabalho apoiado cesse antes de decorrido um mês completo de vigência, independentemente da causa.
+11 - Não é devido qualquer apoio à entidade empregadora quando o contrato de trabalho apoiado cesse antes de decorrido um mês completo de vigência, independentemente da causa, salvo se ocorrer a substituição do trabalhador apoiado nos casos previstos nos n.os 3 e 4 e na subalínea iii) da alínea a) do n.º 5.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 109/2023 - Diário da República n.º 77/2023, Série I de 2023-04-19](https://diariodarepublica.pt/dr/detalhe/portaria/109-2023-211996392), em vigor a partir de 2023-04-20
