@@ -1,4 +1,4 @@
-### 2.10. Misturas não destinadas ao grande público
+#### 2.10. Misturas não destinadas ao grande público
 
 No rótulo das embalagens das misturas não classificadas como perigosas que contenham:
 
@@ -15,6 +15,10 @@ No rótulo das embalagens das misturas não classificadas como perigosas que con
 — classificada como representando um perigo para a saúde ou para o ambiente; ou
 
 — para a qual a regulamentação comunitária preveja limites de exposição no local de trabalho
+
+— ≥ 0,1 % de uma substância classificada como desregulador endócrino para a categoria de saúde humana 2; ou
+
+— ≥ 0,1 % de uma substância classificada como desregulador endócrino para a categoria ambiental 2.
 
 deve figurar a advertência:
 
