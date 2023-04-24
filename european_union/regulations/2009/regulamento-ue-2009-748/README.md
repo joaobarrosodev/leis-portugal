@@ -28,3 +28,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-04-24 | M12 e mais 2 atos |
 | 2021-04-26 | REGULAMENTO (UE) 2021/662 DA COMISSÃO de 22 de abril de 2021 |
 | 2022-03-25 | REGULAMENTO (UE) 2022/455 DA COMISSÃO de 14 de março de 2022 |
+| 2023-04-24 | REGULAMENTO (UE) 2023/838 DA COMISSÃO de 23 de março de 2023 |

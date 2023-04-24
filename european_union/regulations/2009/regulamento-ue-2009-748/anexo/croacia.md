@@ -1,9 +1,0 @@
-### CROÁCIA
-
-| N.º de identificação CRCO | Nome do operador | Estado do operador |
-| --- | --- | --- |
-| 35661 | AVIATION DYNAMIX LLC | ESTADOS UNIDOS |
-| 12495 | CROATIA AIRLINES HRVATSKA ZRAKOPLOVNA TVRTKA D.D. | CROÁCIA |
-| 48249 | ETF AIRWAYS | CROÁCIA |
-| 23236 | TRADE AIR | CROÁCIA |
-| 32152 | WYNDHAM WORLDWIDE | ESTADOS UNIDOS |
