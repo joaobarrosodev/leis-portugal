@@ -12,16 +12,18 @@
 
 6 - A sanção disciplinar de expulsão é aplicável quando, tendo em conta a natureza da profissão, a infração disciplinar tenha posto em causa a vida, a integridade física das pessoas ou seja gravemente lesiva da honra ou do património alheios ou de valores equivalentes, sem prejuízo do direito à reabilitação, nos termos dos respetivos estatutos.
 
-7 - O exercício das funções disciplinares das associações públicas profissionais é definido nos respetivos estatutos, competindo, pelo menos em última instância, ao órgão previsto na alínea c) do n.º 2 do artigo 15.º
+7 - O exercício das funções disciplinares das associações públicas profissionais é definido nos respetivos estatutos, competindo ao órgão disciplinar.
 
 8 - Nos casos omissos, são aplicáveis, com as necessárias adaptações, as normas procedimentais previstas no Estatuto Disciplinar dos Trabalhadores Que Exercem Funções Públicas.
 
-9 - Têm legitimidade para participar factos suscetíveis de constituir infração disciplinar ao órgão com competência disciplinar, designadamente:
+9 - Têm legitimidade para participar factos suscetíveis de constituir infração disciplinar ao órgão disciplinar e para recorrer jurisdicionalmente das decisões:
 
 a) Os órgãos de governo da associação;
 
-b) O provedor dos destinatários dos serviços, quando exista;
+b) O provedor dos destinatários dos serviços;
 
 c) O Ministério Público; e
 
 d) Qualquer pessoa direta ou indiretamente afetada pelos factos participados.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2023 - Diário da República n.º 62/2023, Série I de 2023-03-28](https://diariodarepublica.pt/dr/detalhe/lei/12-2023-211059785), em vigor a partir de 2023-04-27, produz efeitos a partir de 2023-06-26

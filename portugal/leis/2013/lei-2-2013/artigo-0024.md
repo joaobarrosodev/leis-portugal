@@ -12,12 +12,14 @@
 
 6 - Para efeitos do número anterior, a inscrição definitiva de profissional depende apenas da titularidade da habilitação legalmente exigida para o exercício da profissão e, caso sejam justificadamente necessários para o exercício desta, por razões imperiosas de interesse público ou inerentes à própria capacidade das pessoas, do cumprimento de algum dos seguintes requisitos:
 
-a) Verificação das capacidades profissionais pela sujeição a estágio profissional ou outro, previstos em lei especial;
+a) Verificação das capacidades profissionais pela sujeição a estágio profissional ou outro, previstos em lei especial, nos termos e com os limites definidos na presente lei;
 
 b) Formação e verificação dos conhecimentos relativos ao código deontológico da profissão;
 
-c) Realização de exame final de estágio com o objetivo de avaliar os conhecimentos e as competências necessárias para a prática de atos de confiança pública.
+c) Realização de exame final de estágio com o objetivo de avaliar os conhecimentos e as competências necessárias para a prática de atos de confiança pública, a realizar por um júri independente, nos termos e com os limites definidos na presente lei.
 
 7 - Sem prejuízo do disposto n.º 1 do artigo 33.º, em caso algum pode verificar-se a fixação de numerus clausus no acesso à profissão, incluindo a qualquer especialidade, associado ou não a restrições territoriais em função da população ou de distâncias geográficas entre profissionais ou suas sociedades e organizações associativas, ou a acreditação, pelas associações públicas profissionais, de cursos oficialmente reconhecidos.
 
 8 - Salvo disposição legal em contrário, a concessão de permissões administrativas para o acesso à profissão, individualmente ou em sociedade de profissionais ou outra organização associativa de profissionais nos termos do n.º 4 do artigo 37.º, não está sujeita ao princípio do deferimento tácito, sendo no entanto sempre aplicável o disposto na alínea a) do n.º 2 do artigo 9.º do Decreto-Lei n.º 92/2010, de 26 de julho.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2023 - Diário da República n.º 62/2023, Série I de 2023-03-28](https://diariodarepublica.pt/dr/detalhe/lei/12-2023-211059785), em vigor a partir de 2023-04-27, produz efeitos a partir de 2023-06-26

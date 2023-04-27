@@ -16,9 +16,11 @@
 
 [Artigo 6.º — Princípio da especialidade](artigo-0006.md)
 
-[Artigo 7.º — Criação](artigo-0007.md)
+[Artigo 7.º — Criação e extinção](artigo-0007.md)
 
 [Artigo 8.º — Estatutos](artigo-0008.md)
+
+[Artigo 8.º-A — Remuneração do estágio](artigo-0008-a.md)
 
 [Artigo 9.º — Autonomia administrativa](artigo-0009.md)
 
@@ -36,6 +38,8 @@
 
 [Artigo 15.º — Órgãos](artigo-0015.md)
 
+[Artigo 15.º-A — Órgão de supervisão](artigo-0015-a.md)
+
 [Artigo 16.º — Elegibilidade](artigo-0016.md)
 
 [Artigo 17.º — Poder regulamentar](artigo-0017.md)
@@ -44,7 +48,7 @@
 
 [Artigo 19.º — Incompatibilidades no exercício de funções](artigo-0019.md)
 
-[Artigo 20.º — Provedor](artigo-0020.md)
+[Artigo 20.º — Provedor dos destinatários dos serviços](artigo-0020.md)
 
 [Artigo 21.º — Referendo interno](artigo-0021.md)
 
@@ -60,7 +64,7 @@
 
 [Artigo 26.º — Exercício da profissão em geral](artigo-0026.md)
 
-[Artigo 27.º — Sociedades de profissionais](artigo-0027.md)
+[Artigo 27.º — Sociedades de profissionais e multidisciplinares](artigo-0027.md)
 
 [Artigo 28.º — Princípios e regras deontológicos e normas técnicas](artigo-0028.md)
 
@@ -125,3 +129,5 @@
 [Artigo 54.º — Norma revogatória](artigo-0054.md)
 
 [Artigo 55.º — Entrada em vigor](artigo-0055.md)
+
+[Assinatura](assinatura.md)
