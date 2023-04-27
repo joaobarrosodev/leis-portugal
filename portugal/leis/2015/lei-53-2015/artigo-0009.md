@@ -2,8 +2,10 @@
 
 1 - O capital social de uma sociedade de profissionais é estipulado pelas partes, com respeito pela legislação referida no n.º 3 do artigo 4.º
 
-2 - A maioria do capital social com direito de voto de uma sociedade de profissionais ou a maioria dos direitos de voto, conforme aplicável, pertencem obrigatoriamente aos seus sócios profissionais.
+2 - [Revogado.]
 
 3 - Pelo menos um dos gerentes ou administradores da sociedade de profissionais, que desempenhe funções executivas, deve estar legalmente estabelecido em território nacional para o exercício da profissão em causa, independentemente da modalidade de estabelecimento.
 
 4 - A sociedade de profissionais e os seus sócios profissionais autorizados a exercer atividade profissional a título individual, nos termos do n.º 5 do artigo 8.º, não podem prestar serviços que consubstanciem, entre eles, uma situação de conflito de interesses.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 12/2023 - Diário da República n.º 62/2023, Série I de 2023-03-28](https://diariodarepublica.pt/dr/detalhe/lei/12-2023-211059785), em vigor a partir de 2023-04-27, produz efeitos a partir de 2023-06-26
