@@ -1,0 +1,15 @@
+###### Artigo 29.º — Planos de ação relativos a deficiências nos sistemas de governação
+
+1. O Estado-Membro deve apresentar o plano de ação previsto no artigo 42.º do Regulamento (UE) 2021/2116 no prazo de dois meses a contar da receção do pedido da Comissão. No seu plano de ação, o Estado-Membro em causa deve propor medidas concretas para corrigir cada uma das deficiências graves assinaladas pela Comissão. As medidas corretivas devem ser adequadamente descritas de modo a permitir à Comissão avaliar se o plano de ação é suficiente para corrigir as deficiências.
+
+2. O Estado-Membro deve fixar, para cada uma das medidas, o prazo de execução previsto, que não deve ser superior a dois anos a contar da data de início do plano de ação. Para permitir a análise dos indicadores de progressos, o Estado-Membro deve igualmente estabelecer as metas a alcançar pelo menos de três em três meses ao longo do período de vigência do plano de ação, até ao termo desse prazo.
+
+3. No prazo de dois meses a contar da receção do plano de ação do Estado-Membro em causa, a Comissão deve, se for caso disso, informar por escrito esse Estado-Membro das suas objeções em relação ao plano apresentado e requerer a sua alteração. O Estado-Membro em causa deve prestar esclarecimentos adicionais e apresentar um plano de ação atualizado no prazo de dois meses a contar da receção das observações da Comissão. Em casos devidamente justificados, o prazo pode ser prorrogado.
+
+4. Na sequência dos intercâmbios a que se refere o n.º 3, e o mais tardar dois meses após a receção da última comunicação do Estado-Membro, a Comissão informa-o por escrito da sua avaliação. Em caso de avaliação positiva, considera-se que a receção dessa avaliação pelo Estado-Membro é a data de início da execução do plano de ação. A data de início não prejudica a possibilidade de o Estado-Membro em causa começar a aplicar medidas corretivas mais cedo. Em caso de avaliação negativa, devido a um plano de ação manifestamente insuficiente, a Comissão informa o Estado-Membro em causa da sua intenção no que toca à suspensão dos pagamentos prevista no artigo 42.º, n.º 2, do Regulamento (UE) 2021/2116.
+
+5. Se não se verificarem progressos suficientes na execução do plano de ação ou se este não tiver sido apresentado em conformidade com o pedido escrito da Comissão, esta última informa o Estado-Membro em causa da sua intenção relativamente à suspensão dos pagamentos prevista no artigo 42.º, n.º 2, do Regulamento (UE) 2021/2116.
+
+6. Se os relatórios de avaliação da qualidade a que se referem o artigo 68.º, n.º 3, o artigo 69.º, n.º 6, e o artigo 70.º, n.º 2, do Regulamento (UE) 2021/2116 apontarem para deficiências graves recorrentes e não se detetarem melhorias pelo segundo ano consecutivo, a Comissão solicita a apresentação de um plano de ação em conformidade com o artigo 42.º, n.º 1, do mesmo regulamento.
+
+7. Os Estados-Membros devem preparar os planos de ação e comunicar os progressos alcançados na sua execução em conformidade com o modelo disponibilizado pela Comissão. O modelo deve estar disponível e ser utilizado em formato eletrónico.

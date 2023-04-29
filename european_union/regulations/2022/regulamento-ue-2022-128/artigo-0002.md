@@ -1,0 +1,15 @@
+###### Artigo 2.º — Revisão e retirada da acreditação de organismos pagadores
+
+1. A autoridade competente deve manter sob supervisão constante os organismos pagadores pelos quais seja responsável, através, nomeadamente, dos certificados e relatórios elaborados pelo organismo de certificação a que se refere o artigo 12.º do Regulamento (UE) 2021/2116, e efetuar o seguimento de quaisquer deficiências detetadas.
+
+De três em três anos, a autoridade competente deve informar a Comissão, por escrito, da sua supervisão dos organismos pagadores e do acompanhamento das suas atividades. O relatório deve incluir uma análise sobre o cumprimento permanente dos critérios de acreditação pelos organismos pagadores, assim como uma síntese das medidas adotadas para corrigir as deficiências detetadas. A autoridade competente deve confirmar se o organismo pagador pelo qual é responsável continua a satisfazer os critérios de acreditação.
+
+2. Os Estados-Membros devem instituir um sistema que garanta a transmissão imediata à autoridade competente de quaisquer informações que indiciem que um organismo pagador não satisfaz os critérios de acreditação.
+
+3. Sempre que a autoridade competente determinar que um organismo pagador acreditado deixou de satisfazer um ou mais dos critérios de acreditação de forma suscetível de entravar o bom desempenho das funções enunciadas no artigo 1.º, n.º 1, do Regulamento Delegado (UE) 2022/127, a autoridade competente deve submeter imediatamente a acreditação do organismo pagador a uma moratória. Além disso, deve elaborar um plano que inclui as ações e o calendário para correção das deficiências detetadas num período a fixar de acordo com a gravidade do problema, mas não superior a doze meses a contar da data em que a acreditação tiver sido colocada sob moratória. Em casos devidamente justificados, a Comissão pode, a pedido do Estado-Membro em causa, autorizar a prorrogação desse período.
+
+4. A autoridade competente deve informar a Comissão da sua decisão de colocar a acreditação do organismo pagador sob moratória, do plano elaborado nos termos do n.º 3 e, posteriormente, dos progressos realizados na execução desse plano.
+
+5. Em caso de retirada da acreditação, a autoridade competente deve acreditar sem demora outro organismo pagador que satisfaça as condições estabelecidas no artigo 9.º, n.º 2, do Regulamento (UE) 2021/2116, de modo a garantir a continuidade dos pagamentos aos beneficiários.
+
+6. Se verificar que a autoridade competente não cumpriu a obrigação que lhe incumbe de elaborar um plano de medidas corretivas nos termos do n.º 3 ou que o organismo pagador mantém a acreditação apesar de não ter executado integralmente esse plano no prazo fixado, a Comissão dever pedir à autoridade competente que retire a acreditação desse organismo pagador, salvo introdução das necessárias alterações num prazo a fixar pela Comissão em função da gravidade do problema. Nesse caso, a Comissão pode decidir atuar relativamente a quaisquer deficiências através do procedimento de conformidade, de acordo com o artigo 55.º do Regulamento (UE) 2021/2116.
