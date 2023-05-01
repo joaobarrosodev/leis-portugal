@@ -20,7 +20,7 @@
 
 [Artigo 5.º — Licença para o exercício da actividade de empresa de trabalho temporário](artigo-0005.md)
 
-[Artigo 6.º](artigo-0006.md)
+[Artigo 6.º — Procedimento de concessão da licença para o exercício da actividade de empresa de trabalho temporário](artigo-0006.md)
 
 [Artigo 7.º — Caução para o exercício da actividade de trabalho temporário](artigo-0007.md)
 
@@ -30,7 +30,7 @@
 
 [Artigo 10.º — Deveres para utilização de trabalhadores no estrangeiro](artigo-0010.md)
 
-[Artigo 11.º](artigo-0011.md)
+[Artigo 11.º — Verificação da manutenção dos requisitos para o exercício da actividade de empresa de trabalho temporário](artigo-0011.md)
 
 [Artigo 12.º — Suspensão ou cessação da licença](artigo-0012.md)
 
@@ -80,11 +80,23 @@
 
 [Artigo 28.º-A — Responsabilidade penal e civil por não repatriamento](artigo-0028-a.md)
 
+[Artigo 28.º-B — Responsabilidade contraordenacional por intermediação laboral ilegal](artigo-0028-b.md)
+
 ### Capítulo IV — Do controlo do exercício da actividade
 
 [Artigo 29.º — Competência para inspecção](artigo-0029.md)
 
-### Capítulo V — Disposições complementares, transitórias e finais
+### Capítulo V — Penas acessórias
+
+> Aditado pelo/a Artigo 21.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
+
+[Artigo 29.º-A — Proibição do exercício de atividade em empresa de trabalho temporário ou agência privada de colocação](artigo-0029-a.md)
+
+### Capítulo VI — Disposições complementares, transitórias e finais
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863)
+
+[Artigo 29.º-B — Responsabilidade penal](artigo-0029-b.md)
 
 [Artigo 30.º — Eliminação de certidões](artigo-0030.md)
 

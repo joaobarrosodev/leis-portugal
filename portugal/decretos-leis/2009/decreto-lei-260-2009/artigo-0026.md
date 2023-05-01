@@ -22,4 +22,8 @@ e) Referir a eventual existência de caução ou de instrumento financeiro equiv
 
 6 - Constitui contraordenação grave a violação do disposto no n.º 1, punível com coima de (euro) 1200 a (euro) 2600 ou (euro) 4000, consoante se trate de pessoa singular ou pessoa coletiva.
 
+7 - Em caso de incumprimento do previsto na alínea a) do n.º 1, as agências privadas de colocação são subsidiariamente responsáveis pelos créditos laborais devidos e não pagos de trabalhadores por estas selecionados, nos seis meses subsequentes à colocação.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 5/2014 - Diário da República n.º 30/2014, Série I de 2014-02-12](https://diariodarepublica.pt/dr/detalhe/lei/5-2014-572582), em vigor a partir de 2014-03-13

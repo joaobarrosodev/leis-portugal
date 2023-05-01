@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Suspensão ou cessação da licença
 
-1 - O serviço público de emprego suspende, durante dois meses, a licença de exercício de actividade de cedência temporária de trabalhadores para utilização de terceiros utilizadores sempre que se verifique o incumprimento do previsto no n.º 1 do artigo anterior.
+1 - O serviço público de emprego suspende, durante dois meses, a licença de exercício de atividade de cedência temporária de trabalhadores para utilização de terceiros utilizadores sempre que se verifique o incumprimento do previsto nos n.os 1 ou 2 do artigo anterior.
 
 2 - A empresa de trabalho temporário é equiparada, em caso de exercício de actividade durante o período de suspensão da licença, a empresa não licenciada.
 
@@ -11,3 +11,5 @@
 5 - A licença caduca se a empresa de trabalho temporário suspender o exercício da actividade durante 12 meses, por motivo diverso da proibição ou interdição do exercício da actividade.
 
 6 - O titular da licença está obrigado à devolução do respectivo alvará ao serviço público de emprego, sempre que haja lugar a alteração do seu termo ou a mesma cesse.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01

@@ -1,18 +1,22 @@
 ###### Artigo 7.º — Caução para o exercício da actividade de trabalho temporário
 
-1 - O requerente constitui, a favor do serviço público de emprego, uma caução para o exercício da atividade de trabalho temporário, de valor correspondente a 100 meses da retribuição mínima mensal garantida, acrescida do montante da taxa social única incidente sobre aquele valor.
+1 - O requerente constitui, a favor do serviço público de emprego, uma caução para o exercício da atividade de trabalho temporário, de valor correspondente a 150 meses da retribuição mínima mensal garantida, acrescida do montante da taxa contributiva global incidente sobre aquele valor.
 
 2 - A caução deve ser anualmente atualizada por referência ao montante da retribuição mínima mensal garantida fixado para cada ano e à dimensão da empresa de trabalho temporário.
 
 3 - Para efeitos do disposto no n.º 2, a dimensão da empresa de trabalho temporário é definida em função do número médio de trabalhadores temporários ao serviço no ano anterior, de acordo com os seguintes escalões:
 
-a) Até 100 trabalhadores, a caução corresponde ao valor equivalente a 100 meses da retribuição mínima mensal garantida, acrescida do montante da taxa social única incidente sobre aquele valor;
+a) Até 100 trabalhadores, a caução corresponde ao valor equivalente a 150 meses da retribuição mínima mensal garantida, acrescida do montante da taxa contributiva global incidente sobre aquele valor;
 
-b) De 101 a 200 trabalhadores, a caução corresponde ao valor equivalente a 150 meses da retribuição mínima mensal garantida, acrescida do montante da taxa social única incidente sobre aquele valor;
+b) De 101 a 200 trabalhadores, a caução corresponde ao valor equivalente a 200 meses da retribuição mínima mensal garantida, acrescida do montante da taxa contributiva global incidente sobre aquele valor;
 
-c) De 201 a 300 trabalhadores, a caução corresponde ao valor equivalente a 200 meses da retribuição mínima mensal garantida, acrescida do montante da taxa social única incidente sobre aquele valor;
+c) De 201 a 300 trabalhadores, a caução corresponde ao valor equivalente a 250 meses da retribuição mínima mensal garantida, acrescida do montante da taxa contributiva global incidente sobre aquele valor;
 
-d) Mais de 300 trabalhadores, a caução corresponde ao valor equivalente a 250 meses da retribuição mínima mensal garantida, acrescida do montante da taxa social única incidente sobre aquele valor.
+d) De 301 a 1000 trabalhadores, a caução corresponde ao valor equivalente a 300 meses da retribuição mínima mensal garantida, acrescida do montante da taxa contributiva global incidente sobre aquele valor;
+
+e) De 1001 a 2000 trabalhadores, a caução corresponde ao valor equivalente a 400 meses da retribuição mínima mensal garantida, acrescida do montante da taxa contributiva global incidente sobre aquele valor;
+
+f) Mais de 2000 trabalhadores, a caução corresponde ao valor equivalente a 500 meses da retribuição mínima mensal garantida, acrescida do montante da taxa contributiva global incidente sobre aquele valor.
 
 4 - A atualização referida no n.º 2 deve ser efetuada até ao final do primeiro trimestre de cada ano ou até 30 dias após a publicação do diploma que determine alteração ao valor da retribuição mínima mensal garantida, se posterior.
 
@@ -37,5 +41,7 @@ d) Mais de 300 trabalhadores, a caução corresponde ao valor equivalente a 250 
 14 - Para efeitos do número anterior, o número de trabalhadores temporários ao serviço em cada mês corresponde ao somatório do número de trabalhadores temporários ao serviço no início do mês com o número de trabalhadores temporários contratados no decurso do mês.
 
 15 - Constitui contraordenação muito grave a violação do disposto no n.º 1, e contraordenação grave a violação do disposto nos n.os 2, 4, 5 e 7 a 10.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 5/2014 - Diário da República n.º 30/2014, Série I de 2014-02-12](https://diariodarepublica.pt/dr/detalhe/lei/5-2014-572582), em vigor a partir de 2014-03-13
