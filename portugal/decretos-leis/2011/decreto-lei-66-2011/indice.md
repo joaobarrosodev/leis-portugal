@@ -35,3 +35,5 @@
 [Artigo 16.º — Adaptação da regulamentação aplicável a estágios profissionais](artigo-0016.md)
 
 [Artigo 17.º — Aplicação no tempo](artigo-0017.md)
+
+[Assinatura](assinatura.md)

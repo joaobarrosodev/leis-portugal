@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Subsídio de estágio
 
-1 - Durante o decurso do período de estágio, a entidade promotora paga ao estagiário um subsídio mensal de estágio, cujo valor não pode ser inferior ao valor correspondente ao indexante dos apoios sociais (IAS), instituído pela Lei n.º 53-B/2006, de 29 de Dezembro, alterada pelo Decreto-Lei n.º 323/2009, de 24 de Dezembro, e pelas Leis n.os 3-B/2010, de 28 de Abril, e 55-A/2010, de 31 de Dezembro.
+1 - Durante o decurso do período de estágio, a entidade promotora paga ao estagiário um subsídio mensal de estágio, cujo montante não pode ser inferior ao previsto na alínea a) do n.º 1 do artigo 275.º do Código do Trabalho.
 
 2 - O subsídio de estágio não é devido:
 
@@ -15,3 +15,5 @@ d) Pelas faltas justificadas que excedam 15 dias, seguidos ou interpolados, ocor
 3 - O disposto nos números anteriores pode ser afastado por instrumento de regulamentação colectiva de trabalho quando deste resulte regime mais favorável ao estagiário.
 
 4 - Constitui contra-ordenação muito grave, punível com coima nos termos do artigo 14.º, a violação do disposto no n.º 1.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
