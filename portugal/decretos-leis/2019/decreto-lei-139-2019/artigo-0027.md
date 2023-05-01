@@ -2,7 +2,7 @@
 
 1 - Nos termos do acordo de promoção e proteção ou da decisão judicial, as famílias de acolhimento exercem, em relação à criança ou jovem, os poderes-deveres inerentes às responsabilidades que decorrem da confiança da criança ou do jovem à família de acolhimento, nomeadamente de guarda, de orientação e de educação, beneficiando dos direitos previstos no artigo 64.º do Código do Trabalho.
 
-2 - As famílias de acolhimento beneficiam, sempre que aplicável e com as devidas adaptações, da proteção na parentalidade, concretizada na atribuição dos subsídios previstos nas alíneas c), d), g), h) e i) do n.º 1 do artigo 7.º do Decreto-Lei n.º 91/2009, de 9 de abril, para os beneficiários do regime geral de segurança social, e nas alíneas d), f), g) e h) do n.º 1 do artigo 4.º do Decreto-Lei n.º 89/2009, de 9 de abril, para os subscritores do regime de proteção social convergente.
+2 - As famílias de acolhimento beneficiam, sempre que aplicável e com as devidas adaptações, da proteção na parentalidade, concretizada na atribuição dos subsídios previstos nas alíneas d), e), f), h), i) e j) do n.º 1 do artigo 7.º do Decreto-Lei n.º 91/2009, de 9 de abril, para os beneficiários do regime geral de segurança social, e nas alíneas d), e), g), h) e i) do n.º 1 do artigo 4.º do Decreto-Lei n.º 89/2009, de 9 de abril, para os subscritores do regime de proteção social convergente.
 
 3 - As famílias de acolhimento têm, ainda, direito a:
 
@@ -22,4 +22,4 @@ g) Integrar grupos de apoio e de trabalho entre famílias de acolhimento, possib
 
 4 - Às famílias de acolhimento pode ser concedido, nos termos da lei, o exercício das responsabilidades parentais, relativamente à criança ou jovem acolhido, no estrito respeito pelo princípio enunciado na alínea g) do artigo 4.º da LPCJP e pelo superior interesse da criança e do jovem.
 
-> Nota: [Artigo 6.º, Lei n.º 37/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/lei/37-2025-913048481) A alteração ao presente artigo entra em vigor com o Orçamento do Estado para 2026.
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01

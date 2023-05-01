@@ -109,3 +109,5 @@
 [Artigo 39.º — Norma revogatória](artigo-0039.md)
 
 [Artigo 40.º — Entrada em vigor](artigo-0040.md)
+
+[Assinatura](assinatura.md)
