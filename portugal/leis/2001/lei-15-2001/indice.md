@@ -38,7 +38,7 @@
 
 [Assinatura](assinatura.md)
 
-## REGIME GERAL DAS INFRACÇÕES TRIBUTÁRIAS
+## Anexo — REGIME GERAL DAS INFRACÇÕES TRIBUTÁRIAS
 
 ## Parte I — Princípios gerais
 
@@ -292,6 +292,8 @@
 
 [Artigo 106.º — Fraude contra a segurança social](anexo/artigo-0106.md)
 
+[Artigo 106.º-A — Omissão de comunicação de admissão de trabalhadores](anexo/artigo-0106-a.md)
+
 [Artigo 107.º — Abuso de confiança contra a segurança social](anexo/artigo-0107.md)
 
 ## Título II — Contra-ordenações tributárias
@@ -360,7 +362,7 @@
 
 [Artigo 129.º — Violação da obrigação de possuir e movimentar contas bancárias e de transações em numerário](anexo/artigo-0129.md)
 
-## CÓDIGO DE PROCEDIMENTO E DE PROCESSO TRIBUTÁRIO
+## Anexo — CÓDIGO DE PROCEDIMENTO E DE PROCESSO TRIBUTÁRIO
 
 ## Título I — Disposições gerais
 
@@ -1112,7 +1114,7 @@
 
 [Artigo 293.º — Revisão da sentença](anexo-2/artigo-0293.md)
 
-## LEI GERAL TRIBUTÁRIA
+## Anexo — LEI GERAL TRIBUTÁRIA
 
 ## Título I — Da ordem tributária
 
