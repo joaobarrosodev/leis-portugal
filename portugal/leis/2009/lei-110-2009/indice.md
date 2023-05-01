@@ -108,6 +108,8 @@
 
 [Artigo 33.º — Declaração do trabalhador](anexo/artigo-0033.md)
 
+[Artigo 33.º-A — Trabalhadores estrangeiros](anexo/artigo-0033-a.md)
+
 ##### Subsecção II — Das entidades empregadoras
 
 [Artigo 34.º — Efectivação da inscrição](anexo/artigo-0034.md)
@@ -427,6 +429,8 @@
 [Artigo 139.º — Situações excluídas](anexo/artigo-0139.md)
 
 [Artigo 140.º — Entidades contratantes](anexo/artigo-0140.md)
+
+[Artigo 140.º-A — Extensão](anexo/artigo-0140-a.md)
 
 [Artigo 141.º — Âmbito material](anexo/artigo-0141.md)
 
