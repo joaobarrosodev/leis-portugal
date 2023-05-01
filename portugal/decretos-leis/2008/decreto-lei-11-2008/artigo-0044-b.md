@@ -10,4 +10,6 @@
 
 > Nota: [Artigo 4.º, Lei n.º 47/2019 - Diário da República n.º 128/2019, Série I de 2019-07-08](https://diariodarepublica.pt/dr/detalhe/lei/47-2019-122996203) As alterações produzidas pela Lei n.º 47/2019, de 8 de julho, entram em vigor com o Orçamento do Estado para 2020.
 
+> Revogado pelo/a Artigo 33.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 47/2019 - Diário da República n.º 128/2019, Série I de 2019-07-08](https://diariodarepublica.pt/dr/detalhe/lei/47-2019-122996203)
