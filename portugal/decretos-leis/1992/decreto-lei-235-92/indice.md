@@ -76,6 +76,8 @@
 
 [Artigo 37.º — Norma revogatória](artigo-0037.md)
 
+[Artigo 37.º-A — Aplicação subsidiária](artigo-0037-a.md)
+
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
 
 [Assinatura](assinatura.md)

@@ -1,6 +1,6 @@
 ###### Artigo 30.º — Justa causa de rescisão por parte do empregador
 
-Constituem justa causa de despedimento por parte do empregador, entre outros, os seguintes factos e comportamentos do trabalhador:
+Constitui justa causa de despedimento por parte do empregador, entre outros, os seguintes factos e comportamentos culposos por parte do trabalhador:
 
 a) Desobediência ilegítima às ordens dadas pelo empregador ou outros membros do agregado familiar;
 
@@ -31,3 +31,5 @@ n) Recusa em prestar contas de dinheiros que lhe tenham sido confiados para comp
 o) Hábitos ou comportamentos que não se coadunem com o ambiente normal do agregado familiar ou tendam a afectar gravemente a respectiva saúde ou qualidade de vida;
 
 p) Negligência reprovável ou reiterada na utilização de aparelhagem electrodoméstica, utensílios de serviço, louças, roupas e objectos incluídos no recheio da habitação, quando daí resulte avaria, quebra ou inutilização que impliquem dano grave para o empregador.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01

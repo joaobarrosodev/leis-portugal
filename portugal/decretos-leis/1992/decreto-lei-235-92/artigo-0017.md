@@ -4,4 +4,6 @@
 
 2 - O trabalhador contratado com alojamento e alimentação ou só com alimentação tem direito a receber a retribuição correspondente ao período de férias integralmente em dinheiro, no valor equivalente àquelas prestações, salvo se, por acordo, se mantiver o direito às mesmas durante o período de férias.
 
-3 - Para efeitos do número anterior, os valores do alojamento e da alimentação são os determinados por referência ao valor da remuneração mínima garantida para os trabalhadores do serviço doméstico, nos termos da respectiva legislação.
+3 - Para efeitos do número anterior, os valores do alojamento e da alimentação são os determinados por referência ao valor da remuneração mínima mensal garantida.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01

@@ -7,3 +7,5 @@
 3 - Terminado o impedimento, o trabalhador deve, dentro de 10 dias, apresentar-se à entidade empregadora para retomar o serviço, sob pena de se considerar abandono do trabalho, com consequente cessação do contrato de trabalho.
 
 4 - Sendo o contrato sujeito a termo, a suspensão não impede a sua caducidade pela verificação daquele.
+
+> Revogado pelo/a Artigo 33.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
