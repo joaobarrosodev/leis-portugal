@@ -126,6 +126,8 @@
 
 [Artigo 33.º-A — Âmbito](anexo/artigo-0033-a.md)
 
+[Artigo 33.º-B — Intervenção do Ministério Público](anexo/artigo-0033-b.md)
+
 [Artigo 34.º — Requerimento](anexo/artigo-0034.md)
 
 [Artigo 35.º — Meios de prova](anexo/artigo-0035.md)
