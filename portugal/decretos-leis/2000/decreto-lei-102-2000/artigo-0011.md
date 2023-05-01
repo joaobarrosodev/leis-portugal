@@ -29,3 +29,9 @@ l) Notificar o empregador para que proceda ao apuramento das quantias em dívida
 m) Solicitar a colaboração de autoridades policiais, nomeadamente no caso de impedimento ou obstrução ao exercício da acção inspectiva, ou se for previsível a sua verificação.
 
 2 - No exercício das suas funções, o inspector do trabalho pode efectuar a detenção em flagrante delito, nos termos da lei.
+
+3 - Sempre que um inspetor do trabalho verifique a existência de indícios de um despedimento em violação das alíneas a), c) ou d) do artigo 381.º e dos artigos 382.º, 383.º ou 384.º do Código do Trabalho, lavra um auto e notifica o empregador para regularizar a situação.
+
+4 - Findo o prazo concedido no auto referido no número anterior sem que a situação do trabalhador em causa se mostre devidamente regularizada, a Autoridade para as Condições do Trabalho remete, em cinco dias, participação dos factos para os serviços do Ministério Público junto do tribunal do lugar da prestação de trabalho, acompanhada de todos os elementos de prova recolhidos, para fins de instauração de procedimento cautelar de suspensão de despedimento.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
