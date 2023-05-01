@@ -1,15 +1,17 @@
-###### Artigo 6.º — Direção de Serviços de Instrumentos de Aplicação
+###### Artigo 6.º — Direção de Serviços de Apoio ao Cidadão e ao Contribuinte
 
-À Direção de Serviços de Instrumentos de Aplicação, abreviadamente designada por DSIA, em matéria de conceção, coordenação e apoio técnico, no domínio dos procedimentos e da informação necessários à aplicação dos instrumentos internacionais de segurança social e do direito interno regulador do sistema de segurança social, tendo em vista o reforço da sua eficácia e modernização, compete:
+1 - À Direção de Serviços de Apoio ao Cidadão e ao Contribuinte, abreviadamente designada DSACC, em matéria de modernização do sistema de segurança social para garantia de maior proximidade ao cidadão e, bem assim, em matéria de definição e desenvolvimento de circuitos, procedimentos e meios para a correta e célere aplicação das normas do sistema de segurança social, compete:
 
-a) Proceder à definição dos circuitos administrativos e dos procedimentos inerentes ao processo de aplicação das normas do direito interno e das normas dos instrumentos internacionais do sistema de segurança social;
+a) Assegurar a prestação de informação adequada ao exercício dos direitos de defesa dos cidadãos, entidades e instituições relevantes para a segurança social, com a colaboração dos organismos visados;
 
-b) Proceder à conceção dos suportes de informação determinados pelas normas dos instrumentos internacionais e do direito interno do sistema de segurança social;
+b) Receber exposições e reclamações referentes a injustiças ou irregularidades em procedimentos administrativos do sistema de segurança social, bem como de processos executivos e de contraordenações de segurança social, e promover a respetiva informação e resposta pelos serviços competentes, procedendo ao respetivo encaminhamento e acompanhamento e, quando apropriado, colaborando na resolução das situações relatadas;
 
-c) Realizar estudos no âmbito do acompanhamento e avaliação dos suportes de informação tendentes à sua racionalização e simplificação;
+c) Dirigir às entidades competentes as recomendações necessárias para a adoção de medidas destinadas a ultrapassar constrangimentos que sejam identificados nas exposições e reclamações individualmente consideradas;
 
-d) Colaborar no estudo das implicações da legislação na definição dos requisitos técnicos para o desenvolvimento e implementação do sistema de informação da segurança social;
+d) Identificar lacunas ou incongruências no quadro legal vigente e identificar as necessidades de alterações legislativas que se mostrem adequadas a garantir a defesa dos direitos dos cidadãos, entidades e instituições relevantes para a segurança social;
 
-e) Proceder à análise das normas do direito interno do sistema de segurança social, tendo em vista assegurar a conceção da informação de natureza global, com vista à sua divulgação através das diferentes redes de informação nacionais e internacionais;
+e) Promover, junto das entidades competentes, orientações sobre os conteúdos da informação disponibilizada ao público, nos diversos suportes de informação.
 
-f) Desenvolver ações informativas específicas, decorrentes da avaliação da respetiva necessidade, no âmbito da aplicação da legislação.
+2 - Compete ainda à DSACC elaborar anualmente um relatório de atividades, com a identificação das exposições e reclamações recebidas, das diligências realizadas, iniciativas tomadas, bem como os resultados obtidos e propostas de alteração de procedimentos, o qual é enviado ao membro do Governo responsável pela área da segurança social.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 105/2023 - Diário da República n.º 75/2023, Série I de 2023-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/105-2023-211844896), em vigor a partir de 2023-05-01

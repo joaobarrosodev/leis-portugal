@@ -12,10 +12,12 @@
 
 [Artigo 5.º — Direção de Serviços da Ação Social e Assuntos Institucionais](artigo-0005.md)
 
-[Artigo 6.º — Direção de Serviços de Instrumentos de Aplicação](artigo-0006.md)
+[Artigo 6.º — Direção de Serviços de Apoio ao Cidadão e ao Contribuinte](artigo-0006.md)
 
 [Artigo 7.º — Direção de Serviços de Apoio à Gestão](artigo-0007.md)
 
 [Artigo 8.º — Unidades orgânicas flexíveis](artigo-0008.md)
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
+
+[Assinatura](assinatura.md)

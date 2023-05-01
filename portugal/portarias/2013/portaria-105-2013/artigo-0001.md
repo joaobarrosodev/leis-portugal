@@ -10,8 +10,10 @@ c) Direção de Serviços de Negociação e Coordenação da Aplicação dos Ins
 
 d) Direção de Serviços da Ação Social e Assuntos Institucionais;
 
-e) Direção de Serviços de Instrumentos de Aplicação;
+e) Direção de Serviços de Apoio ao Cidadão e ao Contribuinte;
 
 f) Direção de Serviços de Apoio à Gestão.
 
 2. As unidades orgânicas referidas no número anterior são dirigidas por diretores de serviços, cargos de direção intermédia de 1º. grau.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 105/2023 - Diário da República n.º 75/2023, Série I de 2023-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/105-2023-211844896), em vigor a partir de 2023-05-01
