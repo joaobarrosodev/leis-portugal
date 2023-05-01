@@ -1,14 +1,6 @@
 ###### Artigo 10.º — Procedimentos inspectivos
 
-1 - No exercício das suas funções profissionais o inspector do trabalho efectua, sem prejuízo do disposto em legislação específica, os seguintes procedimentos:
-
-a) Requisitar, com efeitos imediatos ou para apresentação nos serviços desconcentrados do serviço com competência inspectiva do ministério responsável pela área laboral, examinar e copiar documentos e outros registos que interessem para o esclarecimento das relações de trabalho e das condições de trabalho;
-
-b) Notificar o empregador para adoptar medidas de prevenção no domínio da avaliação dos riscos profissionais, designadamente promover, através de organismos especializados, medições, testes ou peritagens incidentes sobre os componentes materiais de trabalho;
-
-c) Notificar para que sejam adoptadas medidas imediatamente executórias, incluindo a suspensão de trabalhos em curso, em caso de risco grave ou probabilidade séria da verificação de lesão da vida, integridade física ou saúde dos trabalhadores;
-
-d) Levantar autos de notícia e participações, relativamente a infracções constatadas no exercício das respectivas competências, podendo ainda levantar autos de advertência em caso de infracções classificadas como leves e das quais ainda não tenha resultado prejuízo grave para os trabalhadores, para a administração do trabalho ou para a segurança social.
+1 - [Revogado.]
 
 2 - No exercício das suas funções profissionais o inspector da segurança social efectua, sem prejuízo dos previstos em legislação específica, os seguintes procedimentos:
 
@@ -26,6 +18,8 @@ f) Trocar correspondência, em serviço, com todas as entidades públicas ou pri
 
 g) Requisitar a colaboração necessária das autoridades policiais e administrativas, para o exercício das suas funções.
 
-3 - O inspector do trabalho ou da segurança social, consoante os casos, pode, caso assim o entenda, notificar ou entregar imediatamente ao infractor os instrumentos referidos nos n.os 1 e 2.
+3 - O inspetor do trabalho ou da segurança social, consoante os casos, pode, caso assim o entenda, notificar ou entregar imediatamente ao infrator os instrumentos referidos no n.º 2.
 
 4 - A notificação ou a entrega deve ser feita com a indicação da contra-ordenação verificada, das medidas recomendadas ao infractor e do prazo para o seu cumprimento, avisando-o de que o incumprimento das medidas recomendadas influi na determinação da medida da coima.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01

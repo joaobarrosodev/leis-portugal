@@ -8,7 +8,15 @@ b) Ao Instituto da Segurança Social, I. P. (ISS, I. P.), quando estejam em caus
 
 2 - Sempre que se verifique uma situação de prestação de actividade, por forma aparentemente autónoma, em condições características de contrato de trabalho, que possa causar prejuízo ao trabalhador ou ao Estado ou a falta de comunicação de admissão do trabalhador na segurança social, qualquer uma das autoridades administrativas referidas no número anterior é competente para o procedimento das contra-ordenações por esse facto.
 
-3 - A ACT é igualmente competente e instaura o procedimento previsto no artigo 15.º-A da presente lei, sempre que se verifique, na relação entre a pessoa que presta uma atividade e outra ou outras que dela beneficiam, a existência de características de contrato de trabalho, nos termos previstos no n.º 1 do artigo 12.º do Código do Trabalho, aprovado pela Lei n.º 7/2009, de 12 de fevereiro.
+3 - A ACT é igualmente competente e instaura o procedimento previsto no artigo 15.º-A da presente lei, sempre que se verifique a existência de características de contrato de trabalho, nomeadamente:
+
+a) Nos termos previstos no n.º 1 do artigo 12.º e no n.º 1 do artigo 12.º-A do Código do Trabalho, aprovado pela Lei n.º 7/2009, de 12 de fevereiro, incluindo nos casos em que o prestador de serviço atue como empresário em nome individual ou através de sociedade unipessoal; e
+
+b) Em caso de indício de violação dos artigos 175.º e 180.º do Código do Trabalho, no âmbito do trabalho temporário.
+
+4 - O procedimento referido no número anterior é igualmente aplicável nas situações previstas nos n.os 1 e 2 do artigo 147.º do Código do Trabalho.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 55/2017 - Diário da República n.º 136/2017, Série I de 2017-07-17](https://diariodarepublica.pt/dr/detalhe/lei/55-2017-107693725), em vigor a partir de 2017-08-01
 

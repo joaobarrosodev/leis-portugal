@@ -1,13 +1,9 @@
 ###### Artigo 29.º — Procedimento
 
-1 - A autoridade administrativa competente, antes da acusação, notifica o infractor da descrição sumária dos factos imputados, com menção das disposições legais violadas e indicação do valor da coima calculada.
+1 - A autoridade administrativa competente comunica ao infrator, através de suporte informático com aposição de assinatura eletrónica simples, nomeadamente através do sistema de notificações eletrónicas previsto no artigo 23.º-A do Código dos Regimes Contributivos, aprovado em anexo à Lei n.º 110/2009, de 16 de setembro, a descrição sumária dos factos imputados, com menção das disposições legais violadas, e a indicação do valor da coima calculada.
 
-2 - Na mesma notificação o infractor é informado da possibilidade de pagamento da coima, no prazo de cinco dias, com a redução prevista nos termos do artigo seguinte, desde que proceda simultaneamente ao cumprimento da obrigação devida.
+2 - Na mesma comunicação, o infrator é informado da possibilidade de pagamento da coima, no prazo de cinco dias, com a redução prevista nos termos do artigo seguinte.
 
-3 - A ausência de resposta do infractor, recusa de pagamento no prazo referido no n.º 2 ou o não cumprimento da obrigação devida, determina o imediato prosseguimento do processo de acordo com as regras previstas nos artigos 17.º a 27.º, com as seguintes adaptações:
+3 - A falta de pagamento no prazo referido no número anterior determina o imediato prosseguimento do processo nos termos previstos nos artigos 17.º a 27.º
 
-a) O prazo previsto no n.º 1 dos artigos 17.º e 18.º é reduzido para 10 dias;
-
-b) O prazo previsto no n.º 1 do artigo 19.º é reduzido para 10 dias;
-
-c) O prazo previsto no n.º 1 do artigo 24.º é reduzido para 30 dias.
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01

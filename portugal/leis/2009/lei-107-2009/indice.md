@@ -150,6 +150,8 @@
 
 [Artigo 62.º — Comunicações entre autoridades administrativas competentes](artigo-0062.md)
 
+[Artigo 62.º-A — Competência para a instauração e instrução do processo de execução](artigo-0062-a.md)
+
 [Artigo 63.º — Regiões Autónomas](artigo-0063.md)
 
 [Artigo 64.º — Norma revogatória](artigo-0064.md)
