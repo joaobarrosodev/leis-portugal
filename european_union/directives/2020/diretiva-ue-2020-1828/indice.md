@@ -66,22 +66,10 @@
 
 [Artigo 26.º — Destinatários](artigo-0026.md)
 
-## Notas
+## ANEXO I
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/b5ff45c2-35f4-11eb-b27b-01aa75ed71a1.0019.03/DOC_1#ntc1-L_2020409PT.01000101-E0001) [JO C 440 de 6.12.2018, p. 66](http://publications.europa.eu/resource/oj/JOC_2018_440_R_TOC).
+[LISTA DAS DISPOSIÇÕES DO DIREITO DA UNIÃO A QUE SE REFERE O Artigo 2.º, N.º 1](anexo-i/lista-das-disposicoes-do-direito-da-uniao-a-que-se-refere-o.md)
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/b5ff45c2-35f4-11eb-b27b-01aa75ed71a1.0019.03/DOC_1#ntc2-L_2020409PT.01000101-E0002) [JO C 461 de 21.12.2018, p. 232](http://publications.europa.eu/resource/oj/JOC_2018_461_R_TOC).
+## ANEXO II
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/b5ff45c2-35f4-11eb-b27b-01aa75ed71a1.0019.03/DOC_1#ntc3-L_2020409PT.01000101-E0003) Posição do Parlamento Europeu de 26 de março de 2019 (ainda não publicada no Jornal Oficial) e posição do Conselho em primeira leitura de 4 de novembro de 2020 (ainda não publicada no Jornal Oficial). Posição do Parlamento Europeu de 24 de novembro de 2020 (ainda não publicada no Jornal Oficial).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/b5ff45c2-35f4-11eb-b27b-01aa75ed71a1.0019.03/DOC_1#ntc4-L_2020409PT.01000101-E0004) Diretiva 2009/22/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa às ações inibitórias em matéria de proteção dos interesses dos consumidores ([JO L 110 de 1.5.2009, p. 30](http://publications.europa.eu/resource/oj/JOL_2009_110_R_TOC)).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/b5ff45c2-35f4-11eb-b27b-01aa75ed71a1.0019.03/DOC_1#ntc5-L_2020409PT.01000101-E0005) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) ([JO L 119 de 4.5.2016, p. 1](http://publications.europa.eu/resource/oj/JOL_2016_119_R_TOC)).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/b5ff45c2-35f4-11eb-b27b-01aa75ed71a1.0019.03/DOC_1#ntc6-L_2020409PT.01000101-E0006) Regulamento (CE) n.º 864/2007 do Parlamento Europeu e do Conselho, de 11 de julho de 2007, relativo à lei aplicável às obrigações extracontratuais (Roma II) ([JO L 199 de 31.7.2007, p. 40](http://publications.europa.eu/resource/oj/JOL_2007_199_R_TOC)).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/b5ff45c2-35f4-11eb-b27b-01aa75ed71a1.0019.03/DOC_1#ntc7-L_2020409PT.01000101-E0007) Regulamento (CE) n.º 593/2008 do Parlamento Europeu e do Conselho, de 17 de junho de 2008, relativo à lei aplicável às obrigações contratuais (Roma I) ([JO L 177 de 4.7.2008, p. 6](http://publications.europa.eu/resource/oj/JOL_2008_177_R_TOC)).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/b5ff45c2-35f4-11eb-b27b-01aa75ed71a1.0019.03/DOC_1#ntc8-L_2020409PT.01000101-E0008) Regulamento (UE) n.º 1215/2012 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2012, relativo à competência judiciária, ao reconhecimento e à execução de decisões em matéria civil e comercial ([JO L 351 de 20.12.2012, p. 1](http://publications.europa.eu/resource/oj/JOL_2012_351_R_TOC)).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/b5ff45c2-35f4-11eb-b27b-01aa75ed71a1.0019.03/DOC_1#ntc9-L_2020409PT.01000101-E0009) [JO C 369 de 17.12.2011, p. 14](http://publications.europa.eu/resource/oj/JOC_2011_369_R_TOC).
+[TABELA DE CORRESPONDÊNCIA](anexo-ii/tabela-de-correspondencia.md)
