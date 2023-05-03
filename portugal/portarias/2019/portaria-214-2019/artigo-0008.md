@@ -12,21 +12,25 @@ b) Cópia do contrato do trabalho que permita verificar o cumprimento dos requis
 
 c) Cópia de declaração de início de atividade ou certidão permanente ou outra documentação que permita verificar o cumprimento dos requisitos previstos na alínea b) do n.º 1 e nos n.os 6 a 8 do artigo 4.º, para as candidaturas baseadas em atividade laboral por conta própria;
 
-d) Declaração de não dívida ou autorização de consulta online da situação contributiva perante a Autoridade Tributária e Aduaneira e a segurança social.
+d) Cópia do contrato de bolsa que permitam verificar o cumprimento do requisito da alínea c) do n.º 1 do artigo 4.º, para as candidaturas baseadas em atividade ao abrigo de bolsa;
 
-4 - O IEFP, I. P., decide a candidatura no prazo de 20 dias úteis a contar da data da sua apresentação.
+e) Declaração de não dívida ou autorização de consulta online da situação contributiva perante a Autoridade Tributária e Aduaneira e a segurança social.
+
+4 - O IEFP, I. P., decide a candidatura no prazo de 30 dias úteis a contar da data da sua apresentação.
 
 5 - Após a notificação da decisão de aprovação da candidatura, o destinatário deve apresentar ao IEFP, I. P., nomeadamente, os seguintes documentos:
 
 a) Termo de aceitação da decisão de aprovação e comprovativo de IBAN, no prazo de 10 dias úteis;
 
-b) Comprovativos das despesas já efetuadas com as viagens do destinatário e dos restantes membros do agregado familiar;
+b) (Revogada.)
 
-c) Comprovativos das despesas já efetuadas com o transporte de bens;
+c) (Revogada.)
 
-d) Comprovativos das despesas já efetuadas com o reconhecimento de qualificações.
+d) Comprovativos das despesas efetuadas com o reconhecimento de qualificações, até ao 12.º mês após a data de início do contrato de trabalho ou da data de aprovação da candidatura, para as situações de trabalho por conta própria.
 
 6 - A falta de envio dos documentos previstos no número anterior, bem como o seu envio fora de prazo, salvo apresentação de motivo justificativo que seja aceite, determina a caducidade da decisão de aprovação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 114/2023 - Diário da República n.º 84/2023, Série I de 2023-05-02](https://diariodarepublica.pt/dr/detalhe/portaria/114-2023-212447684), em vigor a partir de 2023-05-03
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 23/2021 - Diário da República n.º 19/2021, Série I de 2021-01-28](https://diariodarepublica.pt/dr/detalhe/portaria/23-2021-155601285), em vigor a partir de 2021-01-29
 
