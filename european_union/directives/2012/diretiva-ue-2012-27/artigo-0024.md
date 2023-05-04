@@ -34,6 +34,6 @@ Essa avaliação inclui:
 
 a) Uma análise da questão de adaptar ou não, após 2030, os requisitos e a abordagem alternativa estabelecidos no artigo 5.º;
 
-b) Uma avaliação da eficácia geral da presente diretiva e da necessidade de a ajustar mais à política de eficiência energética da União em conformidade com os objetivos do Acordo de Paris de 2015 sobre as alterações climáticas na sequência da 21.ª Conferência das Partes na Convenção-Quadro das Nações Unidas sobre Alterações Climáticas ([^10^](http://publications.europa.eu/resource/cellar/146b6f09-5666-11eb-b59f-01aa75ed71a1.0019.03/DOC_2#E0011)) e à luz da evolução económica e em termos de inovação.
+b) Uma avaliação da eficácia geral da presente diretiva e da necessidade de a ajustar mais à política de eficiência energética da União em conformidade com os objetivos do Acordo de Paris de 2015 sobre as alterações climáticas na sequência da 21.ª Conferência das Partes na Convenção-Quadro das Nações Unidas sobre Alterações Climáticas ([^10^](http://publications.europa.eu/resource/cellar/28acdca4-f984-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0011)) e à luz da evolução económica e em termos de inovação.
 
 Esse relatório é acompanhado, se for caso disso, de propostas de novas medidas.
