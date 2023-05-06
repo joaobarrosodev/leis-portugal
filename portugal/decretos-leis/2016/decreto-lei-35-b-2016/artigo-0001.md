@@ -14,4 +14,12 @@ e) Às remunerações e abonos previstos no n.º 1 do artigo 18.º e no n.º 1 d
 
 f) Às remunerações previstas nos artigos 7.º e 14.º do Decreto-Lei n.º 165-B/2009, de 28 de julho, alterado pelo Decreto-Lei n.º 118/2012, de 15 de junho.
 
+g) Aos abonos previstos no Decreto-Lei n.º 55/81, de 31 de março, na sua redação atual, no Decreto-Lei n.º 56/81, de 31 de março, na sua redação atual, e no Decreto-Lei n.º 233/81, de 1 de agosto, na sua redação atual;
+
+h) Às remunerações previstas no artigo 9.º do Decreto-Lei n.º 49/2018, de 21 de junho.
+
 2 - O disposto no presente decreto-lei é também aplicável às remunerações e aos abonos auferidos pelos trabalhadores da Agência para o Investimento e Comércio Externo de Portugal, E. P. E., e do Turismo de Portugal, I. P., que exerçam funções na dependência funcional dos chefes de missão diplomática.
+
+3 - O disposto no presente decreto-lei aplica-se ainda às remunerações e aos abonos auferidos pelo pessoal militar e civil das Forças Armadas em comissão de serviço em cargos internacionais no estrangeiro, em missões militares junto das representações diplomáticas ou em missões militares portuguesas na Organização do Tratado do Atlântico Norte ou na União Europeia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2023 - Diário da República n.º 87/2023, Série I de 2023-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2023-212665075), em vigor a partir de 2023-05-06, produz efeitos a partir de 2023-01-01
