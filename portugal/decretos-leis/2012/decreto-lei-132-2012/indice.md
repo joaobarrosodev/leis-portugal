@@ -4,7 +4,11 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
+
 #### Secção I — Objeto e âmbito do concurso
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
@@ -16,9 +20,13 @@
 
 #### Secção II — Natureza e objetivos do concurso
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
+
 [Artigo 5.º — Natureza e objetivos](artigo-0005.md)
 
 #### Secção III — Procedimentos dos concursos
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
 
 [Artigo 6.º — Abertura dos concursos](artigo-0006.md)
 
@@ -48,7 +56,11 @@
 
 ### Capítulo II — Necessidades permanentes
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
+
 #### Secção I — Dotação de pessoal
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
 
 [Artigo 19.º — Dotação das vagas](artigo-0019.md)
 
@@ -56,11 +68,15 @@
 
 #### Secção II — Concurso interno
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
+
 [Artigo 21.º — Vagas a concurso](artigo-0021.md)
 
 [Artigo 22.º — Candidatos](artigo-0022.md)
 
 #### Secção III — Concurso externo
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
 
 [Artigo 23.º — Vagas a concurso](artigo-0023.md)
 
@@ -68,7 +84,11 @@
 
 ### Capítulo III — Necessidades temporárias
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
+
 #### Secção I — Identificação e suprimento das necessidades temporárias
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
 
 [Artigo 25.º — Necessidades temporárias](artigo-0025.md)
 
@@ -77,6 +97,8 @@
 [Artigo 27.º — Procedimento de colocação](artigo-0027.md)
 
 #### Secção II — Mobilidade interna
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
 
 [Artigo 28.º — Candidatos](artigo-0028.md)
 
@@ -88,6 +110,8 @@
 
 #### Secção III — Contratação inicial
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
+
 [Artigo 32.º — Âmbito de aplicação](artigo-0032.md)
 
 [Artigo 33.º — Contratação inicial](artigo-0033.md)
@@ -98,11 +122,15 @@
 
 #### Secção IV — Reserva de recrutamento
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
+
 [Artigo 36.º — Constituição de reserva](artigo-0036.md)
 
 [Artigo 37.º — Procedimento](artigo-0037.md)
 
 #### Secção V — Contratação de escola
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
 
 [Artigo 38.º — Objeto](artigo-0038.md)
 
@@ -114,6 +142,8 @@
 
 #### Secção VI — Contrato
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
+
 [Artigo 42.º — Contrato a termo resolutivo](artigo-0042.md)
 
 [Artigo 42.º-A — Horário anual](artigo-0042-a.md)
@@ -124,17 +154,25 @@
 
 ### Capítulo IV — Situações especiais
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
+
 #### Secção I — Licença sem vencimento de longa duração
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
 
 [Artigo 45.º — Docentes em gozo de licença sem vencimento de longa duração](artigo-0045.md)
 
 #### Secção II — Permutas
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
 
 [Artigo 46.º — Âmbito de aplicação](artigo-0046.md)
 
 [Artigo 47.º — Procedimento da permuta](artigo-0047.md)
 
 #### Secção III — Mobilidade por iniciativa da Administração
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
 
 > Aditado pelo/a Artigo 43.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
 
@@ -154,6 +192,8 @@
 
 > Nota: [Artigo 44.º, Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160) O regime de requalificação, na redação dada pela Lei n.º 80/2013, de 28 de novembro, é aplicado aos docentes a partir do ano escolar de 2014-2015.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
+
 > Aditado pelo/a Artigo 43.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
 
 [Artigo 47.º-G — Requalificação](artigo-0047-g.md)
@@ -164,6 +204,8 @@
 
 #### Secção V — Normas transitórias
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
+
 > Alterado pelo/a Artigo 43.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
 
 [Artigo 48.º — Consolidação da mobilidade](artigo-0048.md)
@@ -171,6 +213,8 @@
 [Artigo 49.º — Situações específicas de graduação profissional](artigo-0049.md)
 
 ### Capítulo V — Disposições finais
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 32-A/2023 - Diário da República n.º 88/2023, 1º Suplemento, Série I de 2023-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), em vigor a partir de 2023-05-09
 
 [Artigo 50.º — Autorização para a celebração de contratos a termo resolutivo](artigo-0050.md)
 
