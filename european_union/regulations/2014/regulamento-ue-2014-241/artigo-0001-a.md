@@ -1,0 +1,3 @@
+###### Artigo 1.º-A — Aplicação do presente regulamento às entidades sujeitas ao requisito mínimo de fundos próprios e passivos elegíveis e aos passivos elegíveis referidos na Diretiva 2014/59/UE
+
+Para efeitos da aplicação dos artigos 8.º, 9.° e 20.° e do capítulo IV, secção 2, do presente regulamento, as entidades sujeitas ao requisito mínimo de fundos próprios e passivos elegíveis referido no artigo 45.º, n.º 1, da Diretiva 2014/59/UE são consideradas «instituições», e os «passivos elegíveis» referidos no artigo 45.º-B e no artigo 45.º-F, n.º 2, alínea a), da mesma diretiva são considerados «instrumentos de passivos elegíveis».

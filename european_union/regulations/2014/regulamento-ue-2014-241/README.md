@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-04-03 | leis-portugal (ato por identificar) |
 | 2015-04-13 | REGULAMENTO DELEGADO (UE) 2015/488 |
 | 2020-12-23 | REGULAMENTO DELEGADO (UE) 2015/850 e mais 2 atos |
+| 2023-05-09 | REGULAMENTO DELEGADO (UE) 2023/827 |

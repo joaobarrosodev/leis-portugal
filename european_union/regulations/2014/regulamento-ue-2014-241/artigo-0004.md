@@ -2,7 +2,9 @@
 
 1. As autoridades competentes podem determinar que um tipo de empresa reconhecido pelo direito nacional aplicável pode ser considerado uma sociedade cooperativa para efeitos da parte II do Regulamento (UE) n.º 575/2013, se estiverem preenchidas todas as condições previstas nos n.^os^ 2, 3 e 4.
 
-2. Para poder ser considerada uma sociedade cooperativa para efeitos do n.º 1, o estatuto jurídico de uma instituição deverá integrar uma das seguintes categorias:
+2.
+
+Para poder ser considerada uma sociedade cooperativa para efeitos do n.º 1, o estatuto jurídico de uma instituição deverá integrar uma das seguintes categorias:
 
 a) Na Áustria: instituições registadas como «*eingetragene Genossenschaft (e.Gen.)*» ou «*registrierte Genossenschaft*» nos termos da «*Gesetz uber Erwerbs- und Wirtschaftsgenossenschaften (GenG)*»;
 
@@ -38,6 +40,8 @@ k) Em Itália: instituições registadas com um das seguintes formas:
 
 (3) «*Banche di garanzia collettiva dei fidi*» a que se refere o artigo 13.º do Decreto-Lei de 30 de setembro de 2003, n.º 269, convertido na Lei de 24 de novembro de 2003, n.º 326;
 
+k-A) Na Lituânia: instituições registadas como «Centrinė kredito unija» nos termos da «Centrinių kredito unijų įstatymas»;
+
 l) No Luxemburgo: instituições registadas como «*Sociétés copératives*», como definidas na Secção VI da Lei das Sociedades Comerciais, de 10 de agosto de 1915;
 
 m) Nos Países Baixos: instituições registadas como «*Coöperaties*» ou «*onderlinge warborgmatschappijen*» nos termos do «*Title 3 of Bok 2 Rechtspersonen of the Burgerlijk wetboek*»;
@@ -50,7 +54,7 @@ p) Na Roménia: instituições registadas como «*Organizații cooperatiste de c
 
 q) Em Espanha: as instituições registadas como «*Coperativas de Crédito*» nos termos da «*Ley 13/1989, de 26 de mayo, de Cooperativas de Crédito*»;
 
-r) Na Suécia: instituições registadas como «*Medlemsbank*» nos termos da «*Lag (1995:1570) om medlemsbanker*» ou como «*Kreditmarknadsförening*» nos termos da «*Lag (2004:297) om bank- och finansieringsrörelse*»;
+r) Na Suécia: instituições registadas como «Medlemsbank» ou como «Kreditmarknadsförening» nos termos da «Lag (2004:297) om bank- och finansieringsrörelse»;
 
 s) No Reino Unido: instituições registadas como «*coperative societies*» nos termos do «*Provident Societies Act 1965*» e nos termos do «*Industrial and Provident Societies Act (Northern Ireland) 1969*».
 

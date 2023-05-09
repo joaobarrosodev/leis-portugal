@@ -1,6 +1,6 @@
 ###### Artigo 34.º-B — Cálculo do capital elegível de, pelo menos, um quarto das despesas gerais fixas do ano anterior para efeitos do artigo 97.º, n.º 1, do Regulamento (UE) n.º 575/2013
 
-1. Para efeitos do presente capítulo, por «empresa» entende-se uma entidade referida no artigo 4.º, n.º 1, ponto 2, alínea c), do Regulamento (UE) n.º 575/2013 que presta os serviços ou exerce as atividades de investimento enumerados no anexo I, secção A, pontos 2 e 4, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/428288cd-5a4b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0010)) ou uma empresa de investimento.
+1. Para efeitos do presente capítulo, por «empresa» entende-se uma entidade referida no artigo 4.º, n.º 1, ponto 2, alínea c), do Regulamento (UE) n.º 575/2013 que presta os serviços ou exerce as atividades de investimento enumerados no anexo I, secção A, pontos 2 e 4, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/9bcf2cc6-007a-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#E0010)) ou uma empresa de investimento.
 
 2.
 

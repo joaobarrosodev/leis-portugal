@@ -1,0 +1,5 @@
+###### Artigo 32.º-E — Informações adicionais a apresentar juntamente com o pedido de autorização geral prévia para as operações enumeradas no artigo 77.º, n.º 2, do Regulamento (UE) n.º 575/2013
+
+1. Caso seja solicitada a autorização geral prévia referida no artigo 78.º-A, n.º 1, segundo parágrafo, do Regulamento (UE) n.º 575/2013 para uma operação nos termos do artigo 77.º, n.º 2, do mesmo regulamento, a instituição deve especificar no pedido o montante total dos instrumentos de passivos elegíveis em circulação, incluindo o montante total dos instrumentos de passivos elegíveis em circulação que cumprem as condições do artigo 88.º-A do Regulamento (UE) n.º 575/2013 ou do artigo 45.º-B, n.º 3, da Diretiva 2014/59/UE.
+
+2. O pedido de autorização geral prévia para uma operação nos termos do artigo 77.º, n.º 2, do Regulamento (UE) n.º 575/2013 pode incluir instrumentos de passivos elegíveis ainda não emitidos, sob reserva da especificação do montante final referido no n.º 1, a comunicar à autoridade de resolução após a emissão em causa.

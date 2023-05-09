@@ -8,13 +8,15 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
+[Artigo 1.º-A — Aplicação do presente regulamento às entidades sujeitas ao requisito mínimo de fundos próprios e passivos elegíveis e aos passivos elegíveis referidos na Diretiva 2014/59/UE](artigo-0001-a.md)
+
 ## CAPÍTULO II
 
-### ELEMENTOS DE FUNDOS PRÓPRIOS
+### ELEMENTOS DE FUNDOS PRÓPRIOS E PASSIVOS ELEGÍVEIS
 
 ## SECÇÃO 1
 
-### Fundos próprios principais de nível 1 e respetivos instrumentos
+### Elementos e instrumentos de fundos próprios principais de nível 1 e de passivos elegíveis
 
 ## Subsecção 1
 
@@ -48,9 +50,9 @@
 
 ### Financiamento indireto
 
-[Artigo 8.º — Financiamento indireto dos instrumentos de fundos próprios para efeitos do artigo 28.º, n.º 1, alínea b), do artigo 52.º, n.º 1, alínea c), e do artigo 63.º, alínea c), do Regulamento (UE) n.º 575/2013](artigo-0008.md)
+[Artigo 8.º — Financiamento indireto de instrumentos de fundos próprios para efeitos do artigo 28.º, n.º 1, alínea b), do artigo 52.º, n.º 1, alínea c), e do artigo 63.º, alínea c), bem como dos passivos para efeitos do artigo 72.º-B, n.º 2, alínea c), do Regulamento (UE) n.º 575/2013](artigo-0008.md)
 
-[Artigo 9.º — Formas aplicáveis e natureza do financiamento indireto dos instrumentos de fundos próprios para efeitos do artigo 28.º, n.º 1, alínea b), do artigo 52.º, n.º 1, alínea c), e do artigo 63.º, alínea c), do Regulamento (UE) n.º 575/2013](artigo-0009.md)
+[Artigo 9.º — Formas aplicáveis e natureza do financiamento indireto de instrumentos de fundos próprios para efeitos do artigo 28.º, n.º 1, alínea b), do artigo 52.º, n.º 1, alínea c), e do artigo 63.º, alínea c), bem como de passivos para efeitos do artigo 72.º-B, n.º 2, alínea c), do Regulamento (UE) n.º 575/2013](artigo-0009.md)
 
 ## Subsecção 4
 
@@ -112,13 +114,13 @@
 
 ## CAPÍTULO III
 
-### FUNDOS PRÓPRIOS ADICIONAIS DE NÍVEL 1
+### FUNDOS PRÓPRIOS ADICIONAIS DE NÍVEL 1 E NÍVEL 2 E PASSIVOS ELEGÍVEIS
 
 ## SECÇÃO 1
 
 ### Forma e natureza dos incentivos ao reembolso
 
-[Artigo 20.º — Forma e natureza dos incentivos ao reembolso para efeitos dos artigos 52.º, n.º 1, alínea g), e 63.º, alínea h), do Regulamento (UE) n.º 575/2013](artigo-0020.md)
+[Artigo 20.º — Forma e natureza dos incentivos ao resgate para efeitos do artigo 52.º, n.º 1, alínea g), do artigo 63.º, alínea h), do artigo 72.º-B, n.º 2, alínea g), e do artigo 72.º-C, n.º 3, do Regulamento (UE) n.º 575/2013](artigo-0020.md)
 
 ## SECÇÃO 2
 
@@ -150,31 +152,61 @@
 
 ### Participações indiretas resultantes de participações detidas através de índices
 
-[Artigo 25.º — Grau de prudência necessário nas estimativas para o cálculo de posições em risco utilizadas como uma alternativa às posições em risco subjacentes para efeitos do artigo 76.º, n.º 2, do Regulamento (UE) n.º 575/2013](artigo-0025.md)
+[Artigo 25.º — Grau de prudência necessário nas estimativas para o cálculo de exposições utilizadas como uma alternativa às exposições subjacentes para efeitos do artigo 76.º, n.º 2, do Regulamento (UE) n.º 575/2013](artigo-0025.md)
 
 [Artigo 26.º — Significado de operacionalmente oneroso para efeitos do artigo 76.º, n.º 3, do Regulamento (UE) n.º 575/2013](artigo-0026.md)
 
 ## SECÇÃO 2
 
+### Autorização para a redução dos fundos próprios e passivos elegíveis
+
+## Subsecção 1
+
 ### Autorização das autoridades de supervisão para a redução dos fundos próprios
 
-[Artigo 27.º — Significado de sustentável no que respeita à capacidade da instituição em termos de receitas para efeitos do artigo 78.º, n.º 1, alínea a), do Regulamento (UE) n.º 575/2013](artigo-0027.md)
+[Artigo 27.º — Significado de «sustentável para a capacidade da instituição em termos de receitas» para efeitos do artigo 78.º, n.º 1, alínea a), e do artigo 78.º, n.º 4, alínea d), do Regulamento (UE) n.º 575/2013](artigo-0027.md)
 
-[Artigo 28.º — Processos e requisitos de informação relativamente a um pedido de autorização, por uma instituição, de reembolsos, reduções e recompras – para efeitos do artigo 77.º do Regulamento (UE) n.º 575/2013](artigo-0028.md)
+[Artigo 28.º — Requisitos processuais, incluindo limites e procedimentos de apresentação de pedidos de redução dos fundos próprios, por uma instituição, nos termos do artigo 77.º, n.º 1, do Regulamento (UE) n.º 575/2013](artigo-0028.md)
 
-[Artigo 29.º — Apresentação de um pedido de autorização, por uma instituição, de reembolsos, reduções e recompras nos termos dos artigos 77.º e 78.º do Regulamento (UE) n.º 575/2013 e bases apropriadas para a limitação dos reembolsos para efeitos do artigo 78.º, n.º 3, do Regulamento (UE) n.º 575/2013](artigo-0029.md)
+[Artigo 29.º — Apresentação de um pedido de autorização, por uma instituição, para a redução dos fundos próprios nos termos do artigo 77.º, n.º 1, do Regulamento (UE) n.º 575/2013](artigo-0029.md)
 
-[Artigo 30.º — Conteúdo dos pedidos a apresentar pela instituição para efeitos do artigo 77.º do Regulamento (UE) n.º 575/2013](artigo-0030.md)
+[Artigo 30.º — Conteúdo dos pedidos a apresentar pela instituição para efeitos do artigo 77.º, n.º 1, do Regulamento (UE) n.º 575/2013](artigo-0030.md)
 
-[Artigo 31.º — Calendário da apresentação dos pedidos a apresentar pela instituição e do tratamento desses mesmos pedidos pela autoridade competente para efeitos do artigo 77.º do Regulamento (UE) n.º 575/2013](artigo-0031.md)
+[Artigo 30.º-A — Informações adicionais a apresentar juntamente com o pedido de autorização geral prévia para as operações enumeradas no artigo 77.º, n.º 1, do Regulamento (UE) n.º 575/2013](artigo-0030-a.md)
 
-[Artigo 32.º — Pedidos de reembolsos, reduções e recompras por mútuas, sociedades cooperativas, instituições de poupança ou instituições semelhantes para efeitos do artigo 77.º do Regulamento (UE) n.º 575/2013](artigo-0032.md)
+[Artigo 30.º-B — Informações a apresentar juntamente com o pedido de renovação da autorização geral prévia para as operações enumeradas no artigo 77.º, n.º 1, do Regulamento (UE) n.º 575/2013](artigo-0030-b.md)
+
+[Artigo 31.º — Calendário da apresentação dos pedidos a apresentar pela instituição e do tratamento desses mesmos pedidos pela autoridade competente para efeitos do artigo 77.º, n.º 1, do Regulamento (UE) n.º 575/2013](artigo-0031.md)
+
+[Artigo 32.º — Pedidos de resgates, reduções e recompras por mútuas, sociedades cooperativas, instituições de poupança ou instituições semelhantes para efeitos do artigo 77.º, n.º 1, do Regulamento (UE) n.º 575/2013](artigo-0032.md)
+
+## Subsecção 2
+
+### Autorização para a redução dos instrumentos de passivos elegíveis
+
+[Artigo 32.º-A — Significado de «sustentável no que respeita à capacidade da instituição em termos de receitas» para efeitos do artigo 78.º-A, n.º 1, alínea a), do Regulamento (UE) n.º 575/2013](artigo-0032-a.md)
+
+[Artigo 32.º-B — Requisitos processuais, incluindo os limites e procedimentos de apresentação de pedidos, por uma instituição, para a redução dos instrumentos de passivos elegíveis nos termos do artigo 77.º, n.º 2, do Regulamento (UE) n.º 575/2013](artigo-0032-b.md)
+
+[Artigo 32.º-C — Apresentação de um pedido de autorização, por uma instituição, para a redução dos instrumentos de passivos elegíveis nos termos do artigo 77.º, n.º 2, do Regulamento (UE) n.º 575/2013](artigo-0032-c.md)
+
+[Artigo 32.º-D — Conteúdo dos pedidos a apresentar pela instituição para efeitos do artigo 77.º, n.º 2, do Regulamento (UE) n.º 575/2013](artigo-0032-d.md)
+
+[Artigo 32.º-E — Informações adicionais a apresentar juntamente com o pedido de autorização geral prévia para as operações enumeradas no artigo 77.º, n.º 2, do Regulamento (UE) n.º 575/2013](artigo-0032-e.md)
+
+[Artigo 32.º-F — Informações a apresentar juntamente com o pedido de renovação da autorização geral prévia para as operações enumeradas no artigo 77.º, n.º 2, do Regulamento (UE) n.º 575/2013](artigo-0032-f.md)
+
+[Artigo 32.º-G — Calendário da apresentação dos pedidos a apresentar pela instituição e do tratamento desses mesmos pedidos pela autoridade de resolução para efeitos do artigo 77.º, n.º 2, do Regulamento (UE) n.º 575/2013](artigo-0032-g.md)
+
+[Artigo 32.º-H — Requisitos simplificados para as instituições relativamente às quais a autoridade de resolução tenha fixado o requisito mínimo de fundos próprios e passivos elegíveis estabelecido no artigo 45.º, n.º 1, da Diretiva 2014/59/UE num nível que não exceda um montante suficiente para absorver as perdas](artigo-0032-h.md)
+
+[Artigo 32.º-I — Processo de cooperação entre a autoridade competente e a autoridade de resolução no momento da concessão da autorização referida no artigo 78.º-A do Regulamento (UE) n.º 575/2013](artigo-0032-i.md)
 
 ## SECÇÃO 3
 
-### Derrogação temporária da dedução aos fundos próprios
+### Dispensa temporária da dedução aos fundos próprios e passivos elegíveis
 
-[Artigo 33.º — Derrogação temporária da dedução aos fundos próprios para efeitos do artigo 79.º, n.º 1, do Regulamento (UE) n.º 575/2013](artigo-0033.md)
+[Artigo 33.º — Dispensa temporária da dedução aos fundos próprios e passivos elegíveis para efeitos do artigo 79.º, n.º 1, do Regulamento (UE) n.º 575/2013](artigo-0033.md)
 
 ## CAPÍTULO V
 
@@ -206,22 +238,22 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/428288cd-5a4b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
+> ([^1^](http://publications.europa.eu/resource/cellar/9bcf2cc6-007a-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/428288cd-5a4b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento de Execução (UE) n.º 680/2014 da Comissão, de 16 de abril de 2014, que estabelece normas técnicas de execução no que diz respeito ao relato para fins de supervisão das instituições de acordo com o Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho (JO L 191 de 28.6.2014, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/9bcf2cc6-007a-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento de Execução (UE) n.º 680/2014 da Comissão, de 16 de abril de 2014, que estabelece normas técnicas de execução no que diz respeito ao relato para fins de supervisão das instituições de acordo com o Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho (JO L 191 de 28.6.2014, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/428288cd-5a4b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho, de 19 de julho de 2002, relativo à aplicação das normas internacionais de contabilidade (JO L 243 de 11.9.2002, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/9bcf2cc6-007a-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho, de 19 de julho de 2002, relativo à aplicação das normas internacionais de contabilidade (JO L 243 de 11.9.2002, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/428288cd-5a4b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Diretiva 2002/87/CE do Parlamento Europeu e do Conselho, de 16 de dezembro de 2002, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro (JO L 35 de 11.2.2003, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/9bcf2cc6-007a-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Diretiva 2002/87/CE do Parlamento Europeu e do Conselho, de 16 de dezembro de 2002, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro (JO L 35 de 11.2.2003, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/428288cd-5a4b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Diretiva 86/635/CEE do Conselho, de 8 de dezembro de 1986, relativa às contas anuais e às contas consolidadas dos bancos e outras instituições financeiras (JO L 372 de 31.12.1986, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/9bcf2cc6-007a-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Diretiva 86/635/CEE do Conselho, de 8 de dezembro de 1986, relativa às contas anuais e às contas consolidadas dos bancos e outras instituições financeiras (JO L 372 de 31.12.1986, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/428288cd-5a4b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva 2009/110/CE do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativa ao acesso à atividade das instituições de moeda eletrónica, ao seu exercício e à sua supervisão prudencial (JO L 267 de 10.10.2009, p. 7).
+> ([^6^](http://publications.europa.eu/resource/cellar/9bcf2cc6-007a-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva 2009/110/CE do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativa ao acesso à atividade das instituições de moeda eletrónica, ao seu exercício e à sua supervisão prudencial (JO L 267 de 10.10.2009, p. 7).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/428288cd-5a4b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Diretiva 2007/64/CE do Parlamento Europeu e do Conselho, de 13 de novembro de 2007, relativa aos serviços de pagamento no mercado interno (JO L 319 de 5.12.2007, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/9bcf2cc6-007a-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Diretiva 2007/64/CE do Parlamento Europeu e do Conselho, de 13 de novembro de 2007, relativa aos serviços de pagamento no mercado interno (JO L 319 de 5.12.2007, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/428288cd-5a4b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos (JO L 174 de 1.7.2011, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/9bcf2cc6-007a-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos (JO L 174 de 1.7.2011, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/428288cd-5a4b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
+> ([^9^](http://publications.europa.eu/resource/cellar/9bcf2cc6-007a-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/428288cd-5a4b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Diretiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa aos mercados de instrumentos financeiros, que altera as Diretivas 85/611/CEE e 93/6/CEE do Conselho e a Diretiva 2000/12/CE do Parlamento Europeu e do Conselho, e que revoga a Diretiva 93/22/CEE do Conselho (JO L 145 de 30.4.2004, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/9bcf2cc6-007a-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Diretiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa aos mercados de instrumentos financeiros, que altera as Diretivas 85/611/CEE e 93/6/CEE do Conselho e a Diretiva 2000/12/CE do Parlamento Europeu e do Conselho, e que revoga a Diretiva 93/22/CEE do Conselho (JO L 145 de 30.4.2004, p. 1).

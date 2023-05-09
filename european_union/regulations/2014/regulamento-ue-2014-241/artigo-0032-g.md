@@ -1,0 +1,11 @@
+###### Artigo 32.º-G — Calendário da apresentação dos pedidos a apresentar pela instituição e do tratamento desses mesmos pedidos pela autoridade de resolução para efeitos do artigo 77.º, n.º 2, do Regulamento (UE) n.º 575/2013
+
+1. No que respeita à autorização prévia, com exceção da autorização geral prévia referida no artigo 78.º-A, n.º 1, segundo parágrafo, do Regulamento (UE) n.º 575/2013, a instituição deve transmitir um pedido completo e as informações referidas no artigo 32.º-D à autoridade de resolução pelo menos quatro meses antes da data em que será anunciada aos detentores dos instrumentos uma das operações enumeradas no artigo 77.º, n.º 2, do Regulamento (UE) n.º 575/2013.
+
+2. No que respeita à autorização geral prévia referida no artigo 78.º-A, n.º 1, segundo parágrafo, do Regulamento (UE) n.º 575/2013, a instituição deve transmitir um pedido completo e as informações referidas nos artigos 32.º-D e 32.°-E à autoridade de resolução pelo menos quatro meses antes da data em que será efetuada uma das operações enumeradas no artigo 77.º, n.º 2, do Regulamento (UE) n.º 575/2013.
+
+3. Em derrogação do n.º 2, caso seja solicitada a renovação de uma autorização geral prévia nos termos do artigo 78.º-A, n.º 1, segundo parágrafo, do Regulamento (UE) n.º 575/2013 e do artigo 32.º-F, a instituição deve transmitir o pedido e as informações exigidas nos artigos 32.º-D, 32.°-E e 32.°-F à autoridade de resolução pelo menos três meses antes do termo do prazo para o qual a autorização geral prévia inicial foi concedida.
+
+4. As autoridades de resolução podem autorizar as instituições, mediante análise caso a caso e em circunstâncias excecionais, a apresentar os pedidos a que se referem os n.^os^ 1, 2 ou 3 num prazo mais curto do que os períodos estabelecidos nos referidos números.
+
+5. A autoridade de resolução deve tratar os pedidos durante os períodos referidos nos n.^os^ 1, 2 e 3 ou durante o período referido no n.º 4. As autoridades de resolução devem ter em conta as novas informações recebidas durante este período, caso estas estejam disponíveis e se considerarem que tais informações são significativas. As autoridades de resolução só tratam o pedido se considerarem que a instituição lhes forneceu todas as informações exigidas nos termos do artigo 32.º-D e, se aplicável, dos artigos 32.º-E e 32.°-F.
