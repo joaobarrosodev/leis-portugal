@@ -48,7 +48,7 @@
 
 [Artigo 17.º — Tramitação da recusa de atos processuais eletrónicos](artigo-0017.md)
 
-[Artigo 18.º — Publicação](artigo-0018.md)
+[Artigo 18.º — Pauta e ata](artigo-0018.md)
 
 ### Capítulo IV — Atos processuais de magistrados e funcionários judiciais
 

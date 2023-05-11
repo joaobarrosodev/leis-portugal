@@ -2,11 +2,11 @@
 
 1 - A presente portaria regulamenta a tramitação eletrónica dos processos nos tribunais judiciais.
 
-2 - No que respeita à tramitação eletrónica dos processos penais nos tribunais judiciais de 1.ª instância, o regime previsto na presente portaria é aplicável apenas a partir da receção dos autos em tribunal a que se referem o n.º 1 do artigo 311.º e os artigos 386.º, 391.º-C e 396.º do Código de Processo Penal.
+2 - No que respeita à tramitação eletrónica dos processos penais nos tribunais judiciais de 1.ª instância, o regime previsto na presente portaria é aplicável a partir da receção dos autos em tribunal a que se referem o n.º 1 do artigo 311.º e os artigos 386.º, 391.º-C e 396.º do Código de Processo Penal e, apenas no que respeita à distribuição por meios eletrónicos, aos atos processuais que careçam de intervenção jurisdicional até esse momento.
 
 3 - No que respeita à tramitação eletrónica nos tribunais judiciais de 1.ª instância das impugnações judiciais das decisões e das demais medidas das autoridades administrativas tomadas em processo de contraordenação, o regime previsto na presente portaria é aplicável apenas a partir do momento em que os autos são presentes ao juiz.
 
-4 - No que respeita à tramitação eletrónica dos processos tutelares educativos nos tribunais judiciais de 1.ª instância, o regime previsto na presente portaria é aplicável apenas a partir da receção do requerimento para abertura da fase jurisdicional nos termos do artigo 92.º-A da Lei Tutelar Educativa, aprovada pela Lei n.º 166/99, de 14 de setembro.
+4 - No que respeita à tramitação eletrónica dos processos tutelares educativos nos tribunais judiciais de 1.ª instância, o regime previsto na presente portaria é aplicável a partir da receção do requerimento para abertura da fase jurisdicional nos termos do artigo 92.º-A da Lei Tutelar Educativa, aprovada pela Lei n.º 166/99, de 14 de setembro, e, apenas no que respeita à distribuição por meios eletrónicos, aos atos processuais que careçam de intervenção jurisdicional até esse momento.
 
 5 - O disposto nos números anteriores abrange as ações principais, os procedimentos cautelares, os incidentes, as notificações judiciais avulsas e quaisquer outros procedimentos que corram por apenso ou de forma autónoma.
 
@@ -39,6 +39,8 @@ l) Comunicações entre tribunais e entre estes e os agentes de execução.
 m) Prática de atos processuais pelos mandatários perante administradores judiciais por via eletrónica, nos termos do n.º 2 do artigo 17.º e do n.º 2 do artigo 128.º do Código da Insolvência e da Recuperação de Empresas.
 
 7 - A presente portaria regula ainda a apresentação de peças processuais e documentos por transmissão eletrónica de dados, distribuição de processos por meios eletrónicos, prática de atos processuais por meios eletrónicos por magistrados e funcionários judiciais e notificações e comunicações por transmissão eletrónica de dados, de acordo com o previsto no Livro II do Código da Execução das Penas e Medidas Privativas da Liberdade.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 86/2023 - Diário da República n.º 61/2023, Série I de 2023-03-27](https://diariodarepublica.pt/dr/detalhe/portaria/86-2023-210982935), em vigor a partir de 2023-05-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 267/2018 - Diário da República n.º 182/2018, Série I de 2018-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/267-2018-116433035), em vigor a partir de 2018-09-30, produz efeitos a partir de 2019-04-02
 
