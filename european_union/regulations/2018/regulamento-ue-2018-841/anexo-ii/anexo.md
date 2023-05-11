@@ -10,7 +10,9 @@
 | Estónia | 0,5 | 30 | 2 |
 | Irlanda | 0,1 | 20 | 5 |
 | Grécia | 0,3 | 25 | 2 |
-| Espanha | 1,0 | 20 | 3 |
+| [▼M2](http://publications.europa.eu/resource/celex/32023R0839) |  |  |  |
+| Espanha | 1,0 | 20 A partir da apresentação do inventário de gases com efeitos de estufa em 2028: 10 | 3 |
+| [▼B](http://publications.europa.eu/resource/celex/32018R0841) |  |  |  |
 | França | 0,5 | 10 | 5 |
 | Croácia | 0,1 | 10 | 2 |
 | Itália | 0,5 | 10 | 5 |
@@ -25,8 +27,12 @@
 | Polónia | 0,1 | 10 | 2 |
 | Portugal | 1,0 | 10 | 5 |
 | Roménia | 0,25 | 10 | 5 |
-| Eslovénia | 0,25 | 30 | 2 |
+| [▼M2](http://publications.europa.eu/resource/celex/32023R0839) |  |  |  |
+| Eslovénia | 0,25 | 10 | 5 |
+| [▼B](http://publications.europa.eu/resource/celex/32018R0841) |  |  |  |
 | Eslováquia | 0,3 | 20 | 5 |
-| Finlândia | 0,5 | 10 | 5 |
+| [▼M2](http://publications.europa.eu/resource/celex/32023R0839) |  |  |  |
+| Finlândia | 0,25 | 10 | 5 |
+| [▼B](http://publications.europa.eu/resource/celex/32018R0841) |  |  |  |
 | Suécia | 0,5 | 10 | 5 |
-| Reino Unido | 0,1 | 20 | 2 |
+| [▼M2](http://publications.europa.eu/resource/celex/32023R0839) ————— |  |  |  |

@@ -6,7 +6,7 @@ O Regulamento (UE) n.º 525/2013 é alterado do seguinte modo:
 
 a) É inserida a seguinte alínea:
 
-«d-A) A partir de 2023, as suas emissões e remoções abrangidas pelo artigo 2.º do Regulamento (UE) 2018/841 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/921a9e36-869c-11eb-ac4c-01aa75ed71a1.0020.02/DOC_1#E0001)), em conformidade com as metodologias especificadas no anexo III-A do presente regulamento;
+«d-A) A partir de 2023, as suas emissões e remoções abrangidas pelo artigo 2.º do Regulamento (UE) 2018/841 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/c43008f0-ef39-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0006)), em conformidade com as metodologias especificadas no anexo III-A do presente regulamento;
 
 b) É aditado o seguinte parágrafo:
 

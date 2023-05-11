@@ -1,0 +1,3 @@
+###### Artigo 13.º-C — Governação
+
+Se, em resultado da revisão exaustiva realizada em 2032, a Comissão concluir que, tendo em conta as flexibilidades utilizadas nos termos dos artigos 12.º e 13.º-B, o orçamento para 2026 a 2029 referido no artigo 4.º, n.º 4, não foi cumprido, ao valor das emissões líquidas de gases com efeito de estufa comunicado por esse Estado-Membro em 2030, de acordo com as medidas adotadas nos termos do artigo 15.º, é adicionado um volume correspondente ao das emissões líquidas excedentárias de gases com efeito de estufa, expressas em toneladas de equivalente CO2, multiplicado por um fator de 1,08.

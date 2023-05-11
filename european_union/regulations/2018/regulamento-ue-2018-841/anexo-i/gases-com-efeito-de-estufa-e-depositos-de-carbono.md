@@ -10,14 +10,16 @@ c) Óxido nitroso (N2O).
 
 B. Depósitos de carbono a que se refere o artigo 5.º, n.º 4:
 
-a) Biomassa aérea;
+a) Biomassa viva;
 
-b) Biomassa subterrânea;
+b) Manta morta ([^7^](http://publications.europa.eu/resource/cellar/c43008f0-ef39-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0007));
 
-c) Manta morta;
+c) Madeira morta**^1^**;
 
-d) Madeira morta;
+d) Matéria orgânica morta ([^8^](http://publications.europa.eu/resource/cellar/c43008f0-ef39-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0008));
 
-e) Carbono orgânico do solo;
+e) Solos minerais;
 
-f) Produtos de madeira abatida nas categorias contabilísticas dos solos florestados e solos florestais geridos.
+f) Solos orgânicos;
+
+g) Produtos de madeira abatida nas categorias contabilísticas de solos florestados e solos florestais geridos.

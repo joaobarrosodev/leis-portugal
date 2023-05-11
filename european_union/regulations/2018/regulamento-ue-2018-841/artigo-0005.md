@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Regras contabilísticas gerais
 
-1. Cada Estado-Membro elabora e mantém uma contabilidade que reflita de forma exata as emissões e as remoções resultantes das categorias de contabilização dos solos referidas no artigo 2.º. Os Estados-Membros garantem que a sua contabilidade e outros dados previstos ao abrigo do presente regulamento sejam precisos, exaustivos, coerentes, comparáveis e transparentes. Os Estados-Membros indicam as emissões com o sinal positivo (+) e as remoções com o sinal negativo (-).
+1. Cada Estado-Membro elabora e mantém uma contabilidade que reflita de forma exata as emissões e as remoções resultantes das categorias de contabilização dos solos referidas no artigo 2.º. Os Estados-Membros garantem que a sua contabilidade e outros dados previstos ao abrigo do presente regulamento sejam precisos, exaustivos, coerentes, publicamente acessíveis, comparáveis e transparentes. Os Estados-Membros indicam as emissões com o sinal positivo (+) e as remoções com o sinal negativo (-).
 
 2. Os Estados-Membros devem evitar a dupla contabilização das emissões ou remoções assegurando, nomeadamente, que as emissões e as remoções não sejam contabilizadas em mais de uma categoria contabilística.
 
