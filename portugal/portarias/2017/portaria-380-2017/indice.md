@@ -42,7 +42,7 @@
 
 [Artigo 14.º — Tramitação da recusa de atos processuais](artigo-0014.md)
 
-[Artigo 15.º — Publicação](artigo-0015.md)
+[Artigo 15.º — Pauta e ata](artigo-0015.md)
 
 ### Capítulo IV — Atos processuais de magistrados e oficiais de justiça
 
