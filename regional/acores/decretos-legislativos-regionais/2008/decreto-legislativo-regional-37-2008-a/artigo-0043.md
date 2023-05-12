@@ -42,6 +42,10 @@ ii) Categoria F2, englobando os fogos-de-artifício que apresentam um risco baix
 
 iii) Categoria F3, englobando os fogos-de-artifício que apresentam um risco médio, que se destinam a ser utilizados em grandes áreas exteriores abertas e cujo nível sonoro não é prejudicial para a saúde humana.
 
+s) 'Sinal sonoro de recurso', sinal passível de ser audível, de forma clara, expressa e inimitável, em todo o percurso da tourada à corda, quando, por imperativos legais, ou por motivos de força maior devidamente comprovados, não possa ser utilizado o artigo de pirotecnia.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 16/2023/A - Diário da República n.º 91/2023, Série I de 2023-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2023-212905823), em vigor a partir de 2023-05-12
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 5/2018/A - Diário da República n.º 91/2018, Série I de 2018-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2018-115276180), em vigor a partir de 2018-05-12
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 12/2010/A - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2010-612624), em vigor a partir de 2010-03-31

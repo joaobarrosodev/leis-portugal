@@ -10,13 +10,17 @@ b) No caso de tourada não tradicional, informação do presidente da junta de f
 
 c) Documento emitido pela entidade competente, comprovativo de que o gado a afetar à tourada está inscrito no livro genealógico da raça brava ou registo zootécnico respetivo, existente no departamento do Governo Regional competente na matéria;
 
-d) Declaração de que se encontram cumpridos os requisitos legais quanto à utilização de artigos pirotécnicos;
+d) Declaração de que se encontram cumpridos os requisitos legais quanto à utilização de artigos pirotécnicos, ou declaração da Polícia de Segurança Pública atestando a impossibilidade legal de utilização de artigos pirotécnicos;
 
 e) Informação da Polícia de Segurança Pública sobre a inexistência de impedimentos de ordem pública que obstem à realização da tourada à corda.
 
 3 - Quando a tourada à corda se realizar em areais e portos ou varadouros sujeitos à jurisdição da Autoridade Marítima Nacional, a informação prevista na alínea e) do número anterior deve também ser solicitada às autoridades marítimas competentes.
 
-4 - Verificados os requisitos estabelecidos no presente diploma, nomeadamente nos números anteriores, o presidente da câmara municipal emite a competente licença, mas condicionando-a sempre à apresentação, por parte do requerente, de um recibo de seguro de responsabilidade civil para foguetes e foguetões no valor mínimo de (euro) 5.000 (cinco mil euros) e uma apólice de seguro de responsabilidade civil geral, no mesmo valor, que cubra os danos que ocorram dentro dos limites do percurso do arraial ou que sejam motivados por fugas dos animais em todos os casos em que estas não sejam imputáveis ao ganadeiro.
+4 - Verificados os requisitos estabelecidos no presente diploma, nomeadamente nos números anteriores, o presidente da câmara municipal emite a competente licença, mas condicionando-a sempre à apresentação, por parte do requerente:
+
+a) De uma apólice de seguro de responsabilidade civil geral, no valor mínimo de 5000,00 (euro) (cinco mil euros), que cubra os danos que ocorram dentro dos limites do percurso do arraial ou que sejam motivados por fugas dos animais em todos os casos em que estas não sejam imputáveis ao ganadeiro;
+
+b) De um recibo de seguro de responsabilidade civil para foguetes e foguetões no valor mínimo de 5000,00 (euro) (cinco mil euros), quando haja lugar à utilização de material pirotécnico.
 
 5 - O presidente da câmara municipal pode, tendo em vista a segurança pública, condicionar também a emissão da licença à apresentação, por parte do requerente respectivo, de um documento comprovativo da requisição de uma ambulância de prevenção no local de realização da tourada.
 
@@ -25,6 +29,8 @@ e) Informação da Polícia de Segurança Pública sobre a inexistência de impe
 7 - A licença apenas pode ser emitida após a liquidação das taxas que sejam devidas nos termos do presente diploma e demais legislação aplicável.
 
 8 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 16/2023/A - Diário da República n.º 91/2023, Série I de 2023-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2023-212905823), em vigor a partir de 2023-05-12
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 5/2018/A - Diário da República n.º 91/2018, Série I de 2018-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2018-115276180), em vigor a partir de 2018-05-12
 
