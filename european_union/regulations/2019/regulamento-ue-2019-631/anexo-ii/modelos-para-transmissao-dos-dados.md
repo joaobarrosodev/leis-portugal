@@ -2,7 +2,7 @@
 
 Modelos a utilizar pelos Estados-Membros na comunicação anual das informações especificadas na parte A, pontos 1 e 3:
 
-| Estado-Membro [(^1^)](http://publications.europa.eu/resource/cellar/f03aad6f-5775-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0005) |  |
+| Estado-Membro [(^1^)](http://publications.europa.eu/resource/cellar/3cdbe16e-f582-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0008) |  |
 | --- | --- |
 | Ano |  |
 | Número de novas matrículas de automóveis novos de passageiros objeto da homologação CE |  |
@@ -10,7 +10,7 @@ Modelos a utilizar pelos Estados-Membros na comunicação anual das informaçõe
 | Número de novas matrículas de automóveis novos de passageiros objeto da homologação nacional de pequenas séries |  |
 | (^1^) Códigos ISO 3166 alfa-2, com exceção da Grécia e do Reino Unido, cujos códigos são «EL» e «UK», respetivamente. |  |
 
-| **Referência da parte A, pontos 1 e 1-A** | **Dados pormenorizados por veículo matriculado** | **Fontes dos dados** Certificado de conformidade [anexo VIII do Regulamento de Execução (UE) 2020/683 da Comissão [(^*1^)](http://publications.europa.eu/resource/cellar/f03aad6f-5775-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0007)], salvo indicação em contrário |  |
+| **Referência da parte A, pontos 1 e 1-A** | **Dados pormenorizados por veículo matriculado** | **Fontes dos dados** Certificado de conformidade [anexo VIII do Regulamento de Execução (UE) 2020/683 da Comissão [(^*1^)](http://publications.europa.eu/resource/cellar/3cdbe16e-f582-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0010)], salvo indicação em contrário |  |
 | --- | --- | --- | --- |
 | 1) | Nome do fabricante (denominação normalizada na UE)^(1)^ | Nome atribuído pela Comissão |  |
 | Nome do fabricante^(2)^ | 0.5 ou, no caso de mais do que um nome de fabricante, o nome registado na entrada 0.5.1 |  |  |

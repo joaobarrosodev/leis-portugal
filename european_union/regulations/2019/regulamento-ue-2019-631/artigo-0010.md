@@ -12,7 +12,7 @@ c) Esteja integrado num grupo de fabricantes ligados, mas tenha instalações pr
 
 2.
 
-A derrogação requerida ao abrigo do n.º 1 pode ser concedida por um período máximo, renovável, de cinco anos civis. Os pedidos devem ser apresentados à Comissão e incluir:
+[**►M5**](http://publications.europa.eu/resource/celex/32023R0851) A derrogação requerida ao abrigo do n.º 1 relativamente aos objetivos de emissões específicas aplicáveis pode ser concedida até ao ano civil de 2035, inclusive.**◄** Os pedidos devem ser apresentados à Comissão e incluir:
 
 a) Nome do fabricante e respetiva pessoa de contacto;
 
@@ -26,7 +26,7 @@ d) Um objetivo de emissões específicas coerente com o seu potencial de reduç�
 
 O requerimento deve ser apresentado até 31 de outubro do primeiro ano a que se aplique a derrogação.
 
-4. Podem requerer derrogações ao objetivo de emissões específicas calculado nos termos do anexo I, parte A, pontos 1 a 4 e ponto 6.3, os fabricantes que sejam responsáveis, juntamente com todas as suas empresas ligadas, por 10 000 a 300 000 automóveis novos de passageiros matriculados por ano civil na União.
+4. Podem requerer derrogações ao objetivo de emissões específicas calculado nos termos do anexo I, parte A, pontos 1 a 4 e ponto 6.3, relativamente aos anos até 2028, inclusive, os fabricantes que sejam responsáveis, juntamente com todas as suas empresas ligadas, por 10 000 a 300 000 automóveis novos de passageiros matriculados por ano civil na União.
 
 Os pedidos podem ser apresentados pelo fabricante em seu nome ou conjuntamente em seu nome e no de qualquer das suas empresas ligadas. Os pedidos devem ser apresentados à Comissão e incluir:
 
@@ -50,4 +50,4 @@ A Comissão concede a derrogação ao fabricante caso se prove estarem preenchid
 
 A Comissão fica igualmente habilitada a adotar atos delegados nos termos do artigo 17.º a fim de alterar a parte A do anexo I para determinar as fórmulas de cálculo dos objetivos da derrogação a que se refere o n.º 4, segundo parágrafo, alínea c), do presente artigo.
 
-9. Os pedidos de derrogação e as informações que os instruem, as notificações feitas nos termos do n.º 5, as revogações ao abrigo do n.º 6, a imposição de taxas sobre as emissões excedentárias ao abrigo do n.º 7 e as medidas aprovadas ao abrigo do n.º 8 são facultados ao público sem prejuízo do disposto no Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/f03aad6f-5775-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0001)).
+9. Os pedidos de derrogação e as informações que os instruem, as notificações feitas nos termos do n.º 5, as revogações ao abrigo do n.º 6, a imposição de taxas sobre as emissões excedentárias ao abrigo do n.º 7 e as medidas aprovadas ao abrigo do n.º 8 são facultados ao público sem prejuízo do disposto no Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/3cdbe16e-f582-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0001)).

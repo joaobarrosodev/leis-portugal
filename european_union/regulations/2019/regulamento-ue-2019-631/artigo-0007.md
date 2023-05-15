@@ -28,6 +28,8 @@ A Comissão examina as notificações dos fabricantes e, até 31 de outubro, con
 
 As autoridades competentes designadas asseguram a exatidão e exaustividade dos dados transmitidos à Comissão e devem indicar um ponto de contacto, que deve estar disponível para responder rapidamente aos pedidos da Comissão para corrigir os erros e omissões nos conjuntos de dados transmitidos.
 
+6-A. Se considerar que os dados provisórios apresentados pelos Estados-Membros em conformidade com o n.º 2, ou os dados notificados pelos fabricantes em conformidade com o n.º 5, se baseiam em dados incorretos registados na documentação de homologação ou nos certificados de conformidade, a Comissão deve informar a entidade homologadora ou, se for esse o caso, o fabricante, e solicitar à entidade homologadora ou, se for esse o caso, ao fabricante, que emita uma declaração retificativa onde sejam especificados os dados corrigidos. A declaração retificativa é entregue à Comissão, que utiliza os dados corrigidos para alterar os cálculos provisórios nos termos do n.º 4.
+
 7. A Comissão adota, por meio de atos de execução, regras pormenorizadas relativas aos procedimentos de vigilância e à comunicação de dados ao abrigo dos n.^os^ 1 a 6 do presente artigo e à aplicação dos anexos II e III. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 16.º, n.º 2.
 
 8. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 17.º a fim de alterar os anexos II e III no que respeita aos requisitos de dados e parâmetros de dados.
@@ -37,7 +39,3 @@ As autoridades competentes designadas asseguram a exatidão e exaustividade dos 
 A Comissão deve ter esses desvios em conta no cálculo das emissões médias específicas de CO2 de um fabricante.
 
 A Comissão adota, por meio de atos de execução, regras pormenorizadas sobre os procedimentos para comunicar esses desvios e para os ter em conta no cálculo das emissões médias específicas de CO2. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 16.º, n.º 2.
-
-10. A Comissão deve, o mais tardar até 2023, avaliar a possibilidade de desenvolver uma metodologia comum da União para a avaliação e a comunicação coerente de dados sobre as emissões de CO2 ao longo do ciclo de vida dos automóveis de passageiros e dos veículos comerciais ligeiros colocados no mercado da União. A Comissão transmite ao Parlamento Europeu e ao Conselho a referida avaliação, incluindo, se for caso disso, propostas de medidas de acompanhamento, como, por exemplo, propostas legislativas.
-
-11. Os Estados-Membros devem também recolher e comunicar dados, nos termos do presente artigo sobre a matrícula de veículos das categorias M2 e N2, na aceção do anexo II da Diretiva 2007/46/CE, cuja massa de referência não exceda 2 610 kg e de veículos aos quais seja alargada a homologação nos termos do artigo 2.º, n.º 2, do Regulamento (CE) n.º 715/2007.

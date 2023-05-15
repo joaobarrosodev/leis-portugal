@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Vigilância e comunicação das emissões médias](artigo-0007.md)
 
+[Artigo 7.º-A — Emissões de CO2 ao longo do ciclo de vida](artigo-0007-a.md)
+
 [Artigo 8.º — Taxa sobre as emissões excedentárias](artigo-0008.md)
 
 [Artigo 9.º — Publicação do desempenho dos fabricantes](artigo-0009.md)
@@ -29,6 +31,8 @@
 [Artigo 13.º — Verificação das emissões de CO2 dos veículos em circulação](artigo-0013.md)
 
 [Artigo 14.º — Adaptação dos valores de M0 e TM0](artigo-0014.md)
+
+[Artigo 14.º-A — Relatório intercalar](artigo-0014-a.md)
 
 [Artigo 15.º — Avaliação e relatório](artigo-0015.md)
 
@@ -82,10 +86,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/f03aad6f-5775-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão (JO L 145 de 31.5.2001, p. 43).
+> ([^1^](http://publications.europa.eu/resource/cellar/3cdbe16e-f582-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão (JO L 145 de 31.5.2001, p. 43).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/f03aad6f-5775-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva 2014/94/UE do Parlamento Europeu e do Conselho, de 22 de outubro de 2014, relativa à criação de uma infraestrutura para combustíveis alternativos (JO L 307 de 28.10.2014, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/3cdbe16e-f582-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento de Execução (UE) 2021/392 da Comissão, de 4 de março de 2021, relativo à vigilância e comunicação de dados respeitantes às emissões de CO2 dos automóveis de passageiros e dos veículos comerciais ligeiros nos termos do Regulamento (UE) 2019/631 do Parlamento Europeu e do Conselho e que revoga os Regulamentos de Execução (UE) n.º 1014/2010, (UE) n.º 293/2012, (UE) 2017/1152 e (UE) 2017/1153 da Comissão (JO L 77 de 5.3.2021, p. 8).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/f03aad6f-5775-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) 2018/1999 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativo à Governação da União da Energia e da Ação Climática, que altera os Regulamentos (CE) n.º 663/2009 e (CE) n.º 715/2009 do Parlamento Europeu e do Conselho, as Diretivas 94/22/CE, 98/70/CE, 2009/31/CE, 2009/73/CE, 2010/31/UE, 2012/27/UE e 2013/30/UE do Parlamento Europeu e do Conselho, as Diretivas 2009/119/CE e (UE) 2015/652 do Conselho, e revoga o Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho (JO L 328 de 21.12.2018, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/3cdbe16e-f582-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 2010/31/UE do Parlamento Europeu e do Conselho, de 19 de maio de 2010, relativa ao desempenho energético dos edifícios (JO L 153 de 18.6.2010, p. 13).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/f03aad6f-5775-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0004)) A quota de veículos com nível nulo ou baixo de emissões na frota de automóveis novos de passageiros de um Estado-Membro em 2017 é calculada dividindo o número total de veículos novos com nível nulo ou baixo de emissões matriculados em 2017 pelo número total de automóveis novos de passageiros matriculados no mesmo ano.
+> ([^4^](http://publications.europa.eu/resource/cellar/3cdbe16e-f582-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2008/50/CE do Parlamento Europeu e do Conselho, de 21 de maio de 2008, relativa à qualidade do ar ambiente e a um ar mais limpo na Europa (JO L 152 de 11.6.2008, p. 1).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/3cdbe16e-f582-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) 2018/1999 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativo à Governação da União da Energia e da Ação Climática, que altera os Regulamentos (CE) n.º 663/2009 e (CE) n.º 715/2009 do Parlamento Europeu e do Conselho, as Diretivas 94/22/CE, 98/70/CE, 2009/31/CE, 2009/73/CE, 2010/31/UE, 2012/27/UE e 2013/30/UE do Parlamento Europeu e do Conselho, as Diretivas 2009/119/CE e (UE) 2015/652 do Conselho, e revoga o Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho (JO L 328 de 21.12.2018, p. 1).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/3cdbe16e-f582-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#src.E0007)) A quota de veículos com nível nulo ou baixo de emissões na frota de automóveis novos de passageiros de um Estado-Membro em 2017 é calculada dividindo o número total de veículos novos com nível nulo ou baixo de emissões matriculados em 2017 pelo número total de automóveis novos de passageiros matriculados no mesmo ano.

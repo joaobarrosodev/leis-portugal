@@ -18,16 +18,16 @@ b) Para as emissões médias da frota de veículos comerciais ligeiros novos, um
 
 A partir de 1 de janeiro de 2030, aplicam-se os seguintes objetivos à frota da União:
 
-a) Para as emissões médias da frota de automóveis novos de passageiros, um objetivo de redução para a frota da União igual a 37,5 % do objetivo estabelecido para 2021, determinado nos termos do anexo I, parte A, ponto 6.1;
+a) Para as emissões médias da frota de automóveis novos de passageiros, um objetivo de redução para a frota da União igual a [**►M5**](http://publications.europa.eu/resource/celex/32023R0851) 55 %**◄** do objetivo estabelecido para 2021, determinado nos termos do anexo I, parte A, ponto 6.1;
 
-b) Para as emissões médias da frota de veículos comerciais ligeiros novos, um objetivo de redução para a frota da União igual a 31 %, do objetivo estabelecido para 2021, determinado nos termos do anexo I, parte B, ponto 6.1.2.
+b) Para as emissões médias da frota de veículos comerciais ligeiros novos, um objetivo de redução para a frota da União igual a [**►M5**](http://publications.europa.eu/resource/celex/32023R0851) 50 %**◄**, do objetivo estabelecido para 2021, determinado nos termos do anexo I, parte B, ponto 6.1.2.
 
-6. A partir de 1 de janeiro de 2025, é aplicável um valor de referência para veículos com nível nulo ou baixo de emissões igual a 15 % das respetivas frotas de automóveis novos de passageiros e de veículos comerciais ligeiros novos, nos termos do anexo I, partes A e B, ponto 6.3, respetivamente.
+5-A.
 
-7.
+A partir de 1 de janeiro de 2035, aplicam-se os seguintes objetivos à frota da União:
 
-A partir de 1 de janeiro de 2030, são aplicáveis os seguintes valores de referência para veículos com nível nulo ou baixo de emissões, nos termos do anexo I, partes A e B, ponto 6.3 respetivamente:
+a) Para as emissões médias da frota de automóveis novos de passageiros, um objetivo de redução para a frota da União igual a 100 % do objetivo estabelecido para 2021, determinado nos termos do anexo I, parte A, ponto 6.1.3;
 
-a) Um valor de referência igual a 35 % da frota de automóveis novos de passageiros; e
+b) Para as emissões médias da frota de veículos comerciais ligeiros novos, um objetivo de redução para a frota da União igual a 100 % do objetivo estabelecido para 2021, determinado nos termos do anexo I, parte B, ponto 6.1.3.
 
-b) Um valor de referência igual a 30 % da frota de veículos comerciais ligeiros novos.
+6. De 1 de janeiro de 2025 a 31 de dezembro de 2029, é aplicável um valor de referência para veículos com nível nulo ou baixo de emissões igual a 25 % da frota de automóveis novos de passageiros e igual a 17 % da frota de veículos comerciais ligeiros novos, nos termos do anexo I, partes A e B, ponto 6.3, respetivamente.

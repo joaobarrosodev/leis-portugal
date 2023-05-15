@@ -10,6 +10,8 @@ b) Em cada ano civil a partir de 2021 até 2024, os objetivos de emissões espec
 
 c) Em cada ano civil a partir de 2025, os objetivos de emissões específicas determinados de acordo com o anexo I, parte A ou B, ponto 6.3, ou, caso seja concedida ao fabricante uma derrogação ao abrigo do artigo 10.º, de acordo com essa derrogação.
 
+Para efeitos do primeiro parágrafo, alínea c), se o objetivo de emissões específicas determinado de acordo com o anexo I, parte A, ponto 6.3, ou com o anexo I, parte B, ponto 6.3, for negativo, o objetivo de emissões específicas é fixado em 0 g/km.
+
 2. Relativamente aos veículos comerciais ligeiros, caso não disponha dos dados sobre as emissões específicas de CO2 do veículo completado, o fabricante do veículo de base deve utilizar as emissões específicas de CO2 do veículo de base para determinar as suas emissões médias específicas de CO2.
 
 3.

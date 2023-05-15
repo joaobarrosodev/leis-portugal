@@ -1,12 +1,18 @@
 ###### Artigo 11.º — Ecoinovação
 
-1. Mediante pedido do fornecedor ou do fabricante, devem ser tomadas em consideração as reduções de CO2 obtidas através da utilização de tecnologias inovadoras ou da combinação de tecnologias inovadoras («pacotes tecnológicos inovadores»).
+1. A pedido do fornecedor ou do fabricante, devem ser tomadas em consideração as reduções de CO2 obtidas através da utilização de tecnologias inovadoras ou da combinação de tecnologias inovadoras («pacotes tecnológicos inovadores»).
 
 Essas tecnologias só devem ser tomadas em consideração se a metodologia adotada para as avaliar for capaz de produzir resultados verificáveis, repetíveis e comparáveis.
 
-A contribuição total dessas tecnologias para reduzir as emissões médias específicas de CO2 de um fabricante não podem ultrapassar 7 g de CO2/km.
+A contribuição total dessas tecnologias para reduzir as emissões médias específicas de CO2 de um fabricante não podem ultrapassar:
 
-A Comissão fica habilitada a adotar atos delegados nos termos do artigo 17.º que alterem o presente regulamento através do ajustamento do limite máximo referido no terceiro parágrafo do presente número, com efeitos a partir de 2025, a fim de ter em conta a evolução tecnológica, garantindo simultaneamente uma proporção equilibrada do nível desse limite máximo em relação às emissões específicas médias de CO2 dos fabricantes.
+— 7 g CO2/km até 2024;
+
+— 6 g CO2/km de 2025 até 2029;
+
+— 4 g CO2/km de 2030 até 2034, inclusive.
+
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 17.º que alterem o presente regulamento através do ajustamento dos valores do limite máximo referido no terceiro parágrafo do presente número para um valor inferior, com efeitos a partir de 2025, a fim de ter em conta a evolução tecnológica, garantindo simultaneamente uma proporção equilibrada do nível desse limite máximo em relação às emissões específicas médias de CO2 dos fabricantes.
 
 2.
 

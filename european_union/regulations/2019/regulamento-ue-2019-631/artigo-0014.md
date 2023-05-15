@@ -12,4 +12,4 @@ c) Até 31 de outubro de 2022, o valor TM0 indicativo para 2025 deve ser determi
 
 d) Até 31 de outubro de 2024, e subsequentemente de dois em dois anos, o valor TM0 referido no anexo I, partes A e B, ponto 6.2, deve ser adaptado ao valor médio da massa de ensaio de todos os automóveis novos de passageiros e de todos os veículos comerciais ligeiros novos matriculados nos dois anos civis anteriores, com início em 2022 e 2023. Os novos valores TM0 são aplicáveis a partir de 1 de janeiro do ano civil seguinte à data da adaptação.
 
-2. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 17.º, a fim de complementar o presente regulamento estabelecendo as medidas a que se refere o n.º 1 do presente artigo.
+2. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 17.º, no sentido de alterar o anexo I conforme previsto no n.º 1 do presente artigo.
