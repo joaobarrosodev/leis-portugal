@@ -20,6 +20,14 @@
 
 [Artigo 6.º — Recolha de animais](artigo-0006.md)
 
+[Artigo 6.º-A — Procedimento para a adoção de animais](artigo-0006-a.md)
+
+[Artigo 6.º-B — Programas CED](artigo-0006-b.md)
+
+[Artigo 6.º-C — Criadores de animais](artigo-0006-c.md)
+
+[Artigo 6.º-D — Animal comunitário](artigo-0006-d.md)
+
 [Artigo 7.º — Registo dos animais recolhidos](artigo-0007.md)
 
 ### Capítulo IV — Esterilização
@@ -40,7 +48,7 @@
 
 ### Capítulo VI — Disposições finais
 
-[Artigo 14.º — Campanhas de sensibilização](artigo-0014.md)
+[Artigo 14.º — Campanhas para promoção do bem-estar animal](artigo-0014.md)
 
 [Artigo 15.º — Cooperação](artigo-0015.md)
 
