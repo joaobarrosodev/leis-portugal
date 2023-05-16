@@ -1,0 +1,3 @@
+###### Artigo 4.º — Disposições transitórias
+
+Ao darem cumprimento às obrigações que lhes incumbem por força do artigo 3.º, n.º 1, da presente diretiva, os Estados-Membros asseguram que a legislação nacional de transposição do artigo 3.º, alínea u), do artigo 10.º-A, n.^os^ 3 e 4, do artigo 10.º-C, n.º 7, e do anexo I, pontos 1 e 3, da Diretiva 2003/87/CE, na versão aplicável em 4 de junho de 2023, continua a ser aplicável até 31 de dezembro de 2025. Em derrogação do artigo 3.º, n.º 1, primeiro parágrafo, último período, os Estados-Membros aplicam as suas disposições nacionais de transposição das alterações a essas disposições a partir de 1 de janeiro de 2026.
