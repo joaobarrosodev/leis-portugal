@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-07-11 | Portaria n.º 207-A/2017 |
 | 2020-04-04 | Portaria n.º 82-A/2020 |
 | 2021-03-27 | Portaria n.º 71/2021 |
+| 2023-05-16 | Portaria n.º 134/2023 |

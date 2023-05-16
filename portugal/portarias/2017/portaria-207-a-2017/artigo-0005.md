@@ -13,3 +13,5 @@ b) Entrega para alimentação animal.
 4 - Podem ser definidas pelo IVV, I. P., outras modalidades de cumprimento da retirada sob supervisão.
 
 5 - O IVV, I. P., publicita, na sua página eletrónica, os procedimentos aplicáveis à retirada de subprodutos sob supervisão.
+
+> Revogado pelo/a Artigo 9.º do/a [Portaria n.º 134/2023 - Diário da República n.º 93/2023, Série I de 2023-05-15](https://diariodarepublica.pt/dr/detalhe/portaria/134-2023-213069633), em vigor a partir de 2023-05-16, produz efeitos a partir de 2023-08-01

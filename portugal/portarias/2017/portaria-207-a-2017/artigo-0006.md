@@ -21,3 +21,5 @@ b) Borras de vinho: 4 l de álcool puro por cada 100 kg.
 5 - Se após a data limite para a entrega para destilação, definida nos termos do n.º 1 do artigo 4.º, resultar uma percentagem de cumprimento da prestação vínica inferior a 100 % e superior a 85 % da obrigação calculada, o produtor pode cumprir com a quantidade remanescente até 30 de junho da campanha vitivinícola seguinte, inclusive, através da entrega de vinho para destilação ou para fabrico de vinagre.
 
 6 - O produto obtido pela destilação, nos termos do número anterior, não é objeto de ajuda no âmbito da presente portaria.
+
+> Revogado pelo/a Artigo 9.º do/a [Portaria n.º 134/2023 - Diário da República n.º 93/2023, Série I de 2023-05-15](https://diariodarepublica.pt/dr/detalhe/portaria/134-2023-213069633), em vigor a partir de 2023-05-16, produz efeitos a partir de 2023-08-01
