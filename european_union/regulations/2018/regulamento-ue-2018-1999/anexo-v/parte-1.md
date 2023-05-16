@@ -18,7 +18,7 @@ g) Informações relativas às medidas adotadas para melhorar as estimativas dos
 
 h) A atribuição efetiva ou prevista das emissões verificadas, comunicadas pelos operadores das instalações nos termos da Diretiva 2003/87/CE, para as categorias de fontes constantes do inventário nacional de GEE, bem como o rácio entre essas emissões verificadas e o total de emissões de GEE comunicadas para estas categorias de fontes, para o ano X-2;
 
-(i) Se for caso disso, os resultados dos controlos efetuados para verificar a coerência das emissões comunicadas nos inventários de GEE, em relação ao ano X-2, com as emissões verificadas, comunicadas nos termos da Diretiva 2003/87/CE;
+i) Se for caso disso, os resultados dos controlos efetuados para verificar a coerência das emissões comunicadas nos inventários de GEE, em relação ao ano X-2, com as emissões verificadas, comunicadas nos termos da Diretiva 2003/87/CE;
 
 j) Se for caso disso, os resultados dos controlos efetuados para verificar a coerência dos dados utilizados para estimar as emissões na elaboração dos inventários de GEE, em relação ao ano X-2, com:
 
@@ -34,6 +34,12 @@ l) Uma descrição de alterações dos registos nacionais, se aplicável;
 
 m) Informações sobre os seus planos de garantia de qualidade e planos de controlo da qualidade, uma avaliação geral da incerteza e uma avaliação geral da exaustividade e quaisquer outros elementos do relatório de inventário nacional de GEE necessários para a elaboração do relatório sobre o inventário de GEE da União;
 
-n) Informações sobre as intenções dos Estados-Membros de utilizar as flexibilidades ao abrigo do artigo 5.º, n.^os^ 4 e 5, e do artigo 7.º, n.º 1, do Regulamento (UE) 2018/842, e sobre a utilização das receitas nos termos do artigo 5.º, n.º 6 do referido regulamento.
+n) Informações sobre:
+
+i) as intenções dos Estados-Membros de utilizar as flexibilidades ao abrigo do artigo 5.º, n.^os^ 4 e 5, do Regulamento (UE) 2018/842, incluindo, sempre que possível, informações sobre as quantidades, o tipo de transferência e a gama estimada dos preços,
+
+ii) a utilização das receitas nos termos do artigo 5.º, n.º 6, do Regulamento (UE) 2018/842,
+
+iii) as intenções dos Estados-Membros de utilizar a flexibilidade referida no artigo 7.º, n.º 1, do Regulamento (UE) 2018/842.
 
 Os Estados-Membros podem requerer que lhes seja concedida uma derrogação pela Comissão do primeiro parágrafo da alínea c) para aplicar uma metodologia diferente da especificada na parte 3 do presente anexo, se a melhoria de metodologia necessária não puder ser alcançada a tempo de ser tida em conta nos inventários de GEE do período de 2021-2030, ou se o custo da melhoria da metodologia for desproporcionalmente elevado em comparação com os benefícios da aplicação dessa metodologia para melhorar a contabilização das emissões e remoções devido à reduzida importância das emissões e remoções dos depósitos de carbono em causa. Os Estados-Membros que pretendam beneficiar desta derrogação devem apresentar um pedido fundamentado à Comissão até 31 de dezembro de 2020, indicando o prazo para a realização da melhoria da metodologia, a metodologia alternativa proposta, ou ambas, bem como uma avaliação dos potenciais impactos na exatidão da contabilidade. A Comissão pode solicitar informações suplementares a apresentar num prazo razoável especificado. Sempre que considere que o pedido se justifica, a Comissão deve conceder a derrogação. Se a Comissão recusar o pedido, deve apresentar os motivos da sua decisão.

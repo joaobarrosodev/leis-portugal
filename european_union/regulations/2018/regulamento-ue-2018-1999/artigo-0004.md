@@ -8,7 +8,7 @@ a) Em relação à dimensão «Descarbonização»:
 
 i) a meta vinculativa nacional do Estado-Membro para as emissões de gases com efeito de estufa e limites vinculativos nacionais anuais por força do Regulamento (UE) 2018/842,
 
-ii) os compromissos do Estado-Membro nos termos do Regulamento (UE) 2018/841,
+ii) os compromissos e as metas nacionais do Estado-Membro quanto a remoções líquidas de gases com efeito de estufa nos termos do artigo 4.º, n.ºs 1 e 2, do Regulamento (UE) 2018/841,
 
 iii) se aplicável, outros objetivos e metas, incluindo metas do setor e objetivos de adaptação, para cumprir os objetivos e as metas da União da Energia e os compromissos de longo prazo em matéria de emissões de gases com efeito de estufa da União coerentes com o Acordo de Paris.
 

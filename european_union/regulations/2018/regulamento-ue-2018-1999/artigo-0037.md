@@ -8,6 +8,16 @@
 
 4. A Comissão deve realizar uma verificação inicial da exatidão dos dados preliminares do inventário dos gases com efeito de estufa a apresentar pelos Estados-Membros nos termos do artigo 26.º, n.º 3. A Comissão deve comunicar aos Estados-Membros os resultados dessa verificação no prazo de seis semanas a contar do termo do prazo para a apresentação dos dados. Os Estados-Membros devem responder a todas as questões pertinentes suscitadas pela verificação inicial até 15 de março, juntamente com a apresentação do inventário final relativo ao ano X-2.
 
+4-A.
+
+Se a Comissão constatar, durante o controlo inicial efetuado nos termos do n.º 4 do presente artigo, uma diferença entre a média anual das remoções líquidas nos anos especificados no artigo 4.º, n.º 2, do Regulamento (UE) 2018/841, comunicada por qualquer Estado-Membro entre 2020 e 2023, ou a subsequente apresentação do inventário de gases com efeito de estufa, superior a 500 quilotoneladas de equivalente CO2, a Comissão confere:
+
+a) A transparência, exatidão, coerência, comparabilidade e exaustividade das informações apresentadas; e
+
+b) Se a comunicação do LULUCF é efetuada em conformidade com as orientações da CQNUAC ou com as regras da União.
+
+A Comissão divulga ao público os resultados dessas verificações.
+
 5. Se um Estado-Membro não apresentar os dados do inventário necessários para compilar o inventário da União até 15 de março, a Comissão pode preparar estimativas para completar os dados apresentados pelo Estado-Membro, em consulta e estreita cooperação com este. Para o efeito, a Comissão deve utilizar as orientações aplicáveis à elaboração dos inventários nacionais de gases com efeito de estufa.
 
 6. A Comissão, assistida pelo Comité das Alterações Climáticas a que se refere o artigo 44.º, n.º 1, alínea a), adota atos de execução a fim de estabelecer regras sobre a estrutura, o modelo e o processo de apresentação das informações relacionadas com os sistemas de inventário nacionais e com os requisitos para o estabelecimento e funcionamento dos sistemas de inventário nacionais.

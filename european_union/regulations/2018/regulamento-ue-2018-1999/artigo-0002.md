@@ -128,4 +128,8 @@ b) No contexto das recomendações da Comissão baseadas na avaliação nos term
 
 61) «Bomba de calor», bomba de calor, na aceção do artigo 2.º, ponto 18, da Diretiva 2010/31/UE;
 
-62) «Combustíveis fósseis», fontes de energia não renováveis à base de carbono, tais como os combustíveis sólidos, o gás natural e o petróleo.
+62) «Combustíveis fósseis», fontes de energia não renováveis à base de carbono, tais como os combustíveis sólidos, o gás natural e o petróleo;
+
+63) «Sistema de informação geográfica», um sistema informático capaz de captar, armazenar, analisar e visualizar informações geograficamente referenciadas;
+
+64) «Aplicação geoespacial», um formulário de pedido eletrónico que inclui uma aplicação informática baseada num sistema de informação geográfica que permite aos beneficiários declarar espacialmente as parcelas agrícolas da exploração e as áreas não agrícolas para as quais é solicitado pagamento.

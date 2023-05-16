@@ -6,4 +6,4 @@ A Diretiva 2009/73/CE é alterada do seguinte modo:
 
 2) O artigo 52.º passa a ter a seguinte redação:
 
-A Comissão monitoriza e examina a aplicação da presente diretiva e apresenta um relatório de situação ao Parlamento Europeu e ao Conselho, em anexo ao relatório sobre o Estado da União da Energia a que se refere o artigo 35.º do Regulamento (UE) 2018/1999 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/bd1d579c-15c5-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0004)).
+A Comissão monitoriza e examina a aplicação da presente diretiva e apresenta um relatório de situação ao Parlamento Europeu e ao Conselho, em anexo ao relatório sobre o Estado da União da Energia a que se refere o artigo 35.º do Regulamento (UE) 2018/1999 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0004)).

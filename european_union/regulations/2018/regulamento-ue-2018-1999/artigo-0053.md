@@ -10,7 +10,7 @@ a) No n.º 1, o proémio passa a ter a seguinte redação:
 
 b) É aditado o seguinte número:
 
-«8. A estratégia de renovação de longo prazo de cada Estado-Membro deve ser apresentada à Comissão como parte da versão final do seu plano nacional integrado em matéria de energia e de clima, a que se refere o artigo 3.º do Regulamento (UE) 2018/1999 do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/bd1d579c-15c5-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0005)). Em derrogação do artigo 3.º, n.º 1, do referido regulamento, a primeira estratégia de renovação de longo prazo nos termos do n.º 1 do presente artigo deve ser apresentada à Comissão até 10 de março de 2020.
+«8. A estratégia de renovação de longo prazo de cada Estado-Membro deve ser apresentada à Comissão como parte da versão final do seu plano nacional integrado em matéria de energia e de clima, a que se refere o artigo 3.º do Regulamento (UE) 2018/1999 do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0005)). Em derrogação do artigo 3.º, n.º 1, do referido regulamento, a primeira estratégia de renovação de longo prazo nos termos do n.º 1 do presente artigo deve ser apresentada à Comissão até 10 de março de 2020.
 
 2) No artigo 5.º, n.º 2, segundo parágrafo, é suprimida a frase: «O relatório pode ser incluído nos planos de ação para a eficiência energética a que se refere o n.º 2 do artigo 14.º da Diretiva 2006/32/CE»;
 
