@@ -8,7 +8,7 @@ b) Assegurar as ações necessárias à definição, coordenação, execução e
 
 c) Promover o crescimento e a qualidade do emprego, através da implementação de programas e medidas ativas;
 
-d) Assegurar as ações necessárias à conceção, promoção e avaliação das políticas públicas para a longevidade, bem como a implementação de medidas integradas destinadas a garantir a proteção na fragilidade relacionada com o envelhecimento;
+d) (Revogada.)
 
 e) Promover a valorização do trabalho, o diálogo e a concertação social, através de um adequado relacionamento institucional entre os parceiros sociais e os departamentos laborais, visando a criação de condições para a paz, estabilidade e justiça social;
 
@@ -39,5 +39,7 @@ q) Planear, conceber, gerir e monitorizar os programas e os projetos da sua resp
 r) Promover a informação, sensibilização e formação nos domínios sob a sua tutela;
 
 s) Exercer as funções de direção, regulamentação, planeamento, financiamento, orientação, acompanhamento, avaliação, auditoria, inspeção e fiscalização, na execução do referido nas alíneas anteriores, nos termos da lei.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar Regional n.º 10/2023/M - Diário da República n.º 93/2023, Série I de 2023-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2023-213069636), em vigor a partir de 2023-05-16
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 11/2022/M - Diário da República n.º 127/2022, Série I de 2022-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2022-185601685), em vigor a partir de 2022-07-05
