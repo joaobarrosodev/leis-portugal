@@ -26,4 +26,6 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Cargos de direção superior a que se refere o artigo 6.º](anexo-i/anexo.md)

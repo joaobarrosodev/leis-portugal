@@ -32,6 +32,16 @@ m) Decidir sobre recursos respeitantes a avaliação de alunos, de acordo com a 
 
 n) Decidir sobre o pedido do ensino individual, nos termos legalmente previstos.
 
+o) Elaborar os regulamentos internos necessários ao bom funcionamento dos serviços e decidir sobre todas as situações relativas ao pessoal no âmbito dos poderes que lhe estão conferidos por lei;
+
+p) Efetuar a mobilidade e assegurar o recrutamento dos trabalhadores;
+
+q) Afetar os trabalhadores recrutados para os serviços da DRE ao exercício de funções em qualquer um daqueles serviços;
+
+r) Disponibilizar os recursos educativos digitais para os diferentes níveis de ensino, disciplinas, componentes do currículo e formação.
+
 3 - A suplência do DR é assegurada, nas suas ausências, faltas ou impedimentos, pelo diretor de serviços para o efeito designado.
 
 4 - O DR pode, nos termos da lei, delegar ou subdelegar competências em titulares de cargos de direção.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 11/2023/M - Diário da República n.º 94/2023, Série I de 2023-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2023-213129672), em vigor a partir de 2023-05-17
