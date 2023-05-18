@@ -1,6 +1,6 @@
 ###### Artigo 50.º-A — Rendimentos de direitos de autor e de direitos de propriedade industrial
 
-1 - Para efeitos de determinação do lucro tributável, pode ser deduzido, nos termos e até ao limite previsto no n.º 8, um montante correspondente aos rendimentos provenientes de contratos que tenham por objeto a cessão ou a utilização temporária dos seguintes direitos de propriedade industrial sujeitos a registo:
+1 - Para efeitos de determinação do lucro tributável, pode ser deduzido, nos termos e até ao limite previsto no n.º 8, um montante correspondente aos rendimentos provenientes de contratos que tenham por objeto a cessão ou a utilização temporária dos seguintes direitos de autor e direitos de propriedade industrial quando registados:
 
 a) Patentes;
 
@@ -47,6 +47,8 @@ RT = 'Rendimento total derivado do ativo', o qual corresponde ao montante apurad
 a) Apenas são considerados os gastos ou perdas incorridos ou suportados que estejam diretamente relacionados com as atividades de investigação e desenvolvimento, tal como definidas no artigo 36.º do Código Fiscal ao Investimento, aprovado pelo Decreto-Lei n.º 162/2014, de 31 de outubro, alterado pela Lei n.º 7-A/2016, de 30 de março, ficando excluídos, nomeadamente, os gastos e perdas de natureza financeira tais como juros, bem como os relativos à aquisição, construção ou depreciação de imóveis;
 
 b) O montante total das 'Despesas qualificáveis incorridas para desenvolver o ativo protegido' é majorado em 30 %, tendo como limite o montante das 'Despesas totais incorridas para desenvolver o ativo protegido'.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 20/2023 - Diário da República n.º 95/2023, Série I de 2023-05-17](https://diariodarepublica.pt/dr/detalhe/lei/20-2023-213132930), em vigor a partir de 2023-05-18, produz efeitos a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 283.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
