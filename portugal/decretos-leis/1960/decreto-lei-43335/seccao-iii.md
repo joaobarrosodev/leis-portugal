@@ -1,8 +1,8 @@
 #### SECÇÃO III — Dos concessionários
 
-Art. 19.º As concessões a que se refere o artigo 5.º só poderão ser dadas a cidadãos portugueses ou a empresas colectivas nacionais que tenham pelo menos dois terços de capital português e ficarão em tudo sujeitas exclusivamente às leis portuguesas.
+Art. 19.º (Revogado.)
 
-§ único. À mesma entidade poderão ser outorgadas cumulativamente mais de uma concessão, da mesma categoria ou de categorias diferentes.
+> Revogado pelo/a [Decreto-Lei n.º 99/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-1991-468022), publicado em 1991-03-02, com efeitos a partir de 1991-03-07.
 
 Art. 20.º O Estado poderá, se o julgar conveniente, participar no capital de empresas concessionárias da produção, do transporte, ou da grande distribuição, directamente ou por intermédio das suas instituições de crédito; mas esta participação não excederá, normalmente, 50 por cento do capital das empresas.
 
