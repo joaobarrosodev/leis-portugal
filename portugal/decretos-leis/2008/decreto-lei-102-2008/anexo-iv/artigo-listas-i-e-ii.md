@@ -1,4 +1,4 @@
-###### Listas I e II
+###### Artigo Listas I e II
 
 LISTA I
 
@@ -338,7 +338,7 @@ Bens e serviços sujeitos a taxa intermédia
 
 2.2 – (Revogado.)
 
-2.3 – Petróleo e gasóleo, coloridos e marcados, comercializados nas condições e para as finalidades legalmente definidas, e fuelóleo e respetivas misturas.
+2.3 - Gasóleo colorido e marcado comercializado, nas condições e para as finalidades legalmente definidas, e fuelóleo e respetivas misturas.
 
 2.4 – (Revogado.)
 
@@ -356,11 +356,15 @@ Bens e serviços sujeitos a taxa intermédia
 
 Quando o serviço incorpore elementos sujeitos a taxas distintas para o qual é fixado um preço único, o valor tributável deve ser repartido pelas várias taxas, tendo por base a relação proporcional entre o preço de cada elemento da operação e o preço total que seria aplicado de acordo com a tabela de preços ou proporcionalmente ao valor normal dos serviços que compõem a operação. Não sendo efetuada aquela repartição, é aplicável a taxa mais elevada à totalidade do serviço.
 
+> Nota: [Declaração de Retificação n.º 7/2023 - Diário da República n.º 33/2023, Série I de 2023-02-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2023-207485802) As verbas 2.40 e 2.41 da lista i cessam a sua vigência em 30 de junho de 2025.
+
 > Nota: [Artigo 282.º, Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192) As verbas 2.39 e 2.40 da lista i cessam a sua vigência em 30 de junho de 2025.
 
 > Nota: [Artigo 4.º, Lei n.º 19/2022 - Diário da República n.º 204/2022, Série I de 2022-10-21](https://diariodarepublica.pt/dr/detalhe/lei/19-2022-202455960) adita, com efeitos entre 01/10/2022 e 31/12/2023, a verba 2.38 à presente lista I, com a seguinte redação: «2.38 - Fornecimento de eletricidade para consumo, com exclusão das suas componentes fixas, relativamente a uma potência contratada que não ultrapasse 6,90 kVA, na parte que não exceda: a) 100 kWh por período de 30 dias; b) 150 kWh por período de 30 dias, quando adquirida para consumo de famílias numerosas, considerando-se como tais os agregados familiares constituídos por cinco ou mais pessoas. As regras a que deve obedecer a aplicação da verba, nomeadamente no que respeita à eletricidade adquirida para consumo de famílias numerosas, ao seu apuramento em tarifas multi-horárias ou à definição das regras aplicáveis ao cálculo da proporção dos limites a que se referem as alíneas a) e b) para os casos em que se verifiquem períodos inferiores ou superiores a 30 dias, são determinadas por portaria dos membros do Governo responsáveis pelas áreas das finanças e da energia.»
 
 > Nota: [Artigo 330.º, Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662) determina a seguinte produção de efeitos em matéria fiscal: o aditamento das verbas 1.13, 2.36 e 2.37 à lista I produz efeitos a partir de 1 de julho de 2022; e o aditamento da verba 2.37 cessa a sua vigência em 30 de junho de 2025.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 20/2023 - Diário da República n.º 95/2023, Série I de 2023-05-17](https://diariodarepublica.pt/dr/detalhe/lei/20-2023-213132930), em vigor a partir de 2023-05-18, produz efeitos a partir de 2023-07-01
 
 > Alterado pelo/a Artigo 236.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 

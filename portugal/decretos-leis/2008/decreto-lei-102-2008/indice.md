@@ -310,7 +310,7 @@
 
 [Artigo 102.º — Procedimento a aplicar a bens provenientes ou com destino a territórios terceiros](anexo-iv/artigo-0102.md)
 
-[Listas I e II](anexo-iv/artigo-listas-i-e-ii.md)
+[Artigo Listas I e II](anexo-iv/artigo-listas-i-e-ii.md)
 
 [Anexo A — Lista das actividades de produção agrícola](anexo-a/anexo.md)
 
