@@ -10,9 +10,11 @@ c) 40 %, aos automóveis ligeiros de passageiros que utilizem exclusivamente com
 
 d) 25 %, aos automóveis ligeiros de passageiros equipados com motores híbridos plug-in, cuja bateria possa ser carregada através de ligação à rede elétrica e que tenham uma autonomia mínima, no modo elétrico, de 50 km e emissões oficiais inferiores a 50 gCO(índice 2)/km.
 
-2 - É aplicável uma taxa intermédia, correspondente a 95 % do imposto resultante da aplicação da tabela B a que se refere o n.º 2 do artigo anterior, aos veículos fabricados antes de 1970, aos quais, independentemente da sua proveniência ou origem, é aplicável a tabela D a que se refere o n.º 1 do artigo 11.º
+2 - [Revogado]
 
 3 - É aplicável uma taxa intermédia, correspondente a 50 % do imposto resultante da aplicação da tabela B a que se refere o n.º 2 do artigo anterior, aos automóveis ligeiros de mercadorias, de caixa aberta, ou sem caixa, com lotação superior a três lugares, incluindo o do condutor, que apresentem tracção às quatro rodas, permanente ou adaptável.
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 20/2023 - Diário da República n.º 95/2023, Série I de 2023-05-17](https://diariodarepublica.pt/dr/detalhe/lei/20-2023-213132930), em vigor a partir de 2023-05-18, produz efeitos a partir de 2023-07-01
 
 > Alterado pelo/a Artigo 391.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 

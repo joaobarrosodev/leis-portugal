@@ -44,6 +44,8 @@ c) Aos automóveis abrangidos pelos n.os 2 e 3 do artigo seguinte, nas percentag
 
 d) Aos automóveis abrangidos pelo artigo 9.º, nas percentagens aí previstas.
 
+e) Na totalidade do imposto, às autocaravanas, sem prejuízo da aplicação do disposto no n.º 3 do artigo 9.º
+
 TABELA B
 
 Componente cilindrada
@@ -63,6 +65,8 @@ Componente cilindrada
 8 - Os veículos que se encontrem equipados com motores preparados para o consumo, no seu sistema de propulsão, exclusivamente de gás de petróleo liquefeito (GPL), gás natural ou bioetanol, são tributados, na componente ambiental, pelas taxas correspondentes aos veículos a gasolina.
 
 9 - Os veículos que se encontrem equipados com motores preparados para o consumo, no seu sistema de propulsão, de biodiesel são tributados, na componente ambiental, pelas taxas correspondentes aos veículos a gasóleo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2023 - Diário da República n.º 95/2023, Série I de 2023-05-17](https://diariodarepublica.pt/dr/detalhe/lei/20-2023-213132930), em vigor a partir de 2023-05-18, produz efeitos a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 246.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
