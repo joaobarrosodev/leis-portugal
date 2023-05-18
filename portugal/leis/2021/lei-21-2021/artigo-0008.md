@@ -4,4 +4,6 @@
 
 2 - Sem prejuízo do disposto no número anterior, as alterações introduzidas pelo artigo anterior produzem efeitos a partir de 1 de julho de 2021.
 
-3 - Sem prejuízo do disposto nos números anteriores, o disposto no artigo 28.º do EBF, na redação anterior à introduzida pela presente lei, continua a ser aplicável relativamente aos contratos celebrados até 31 de dezembro de 2020, ainda que o requerimento a que alude o referido artigo seja apresentado em data posterior, desde que dentro do prazo previsto na alínea a) do n.º 3 do artigo 65.º do Código de Procedimento e de Processo Tributário, aprovado pelo Decreto-Lei n.º 433/99, de 26 de outubro.
+3 - Sem prejuízo do disposto nos números anteriores, o disposto no artigo 28.º do EBF, na redação anterior à introduzida pela presente lei, continua a ser aplicável aos contratos celebrados até 31 de dezembro de 2020, ainda que o requerimento a que alude o referido artigo seja apresentado em data posterior, desde que dentro do prazo previsto na alínea a) do n.º 3 do artigo 65.º do Código de Procedimento e de Processo Tributário, aprovado pelo Decreto-Lei n.º 433/99, de 26 de outubro, aplicando-se a redação atual às alterações contratuais que ocorram após 1 de janeiro de 2021.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 20/2023 - Diário da República n.º 95/2023, Série I de 2023-05-17](https://diariodarepublica.pt/dr/detalhe/lei/20-2023-213132930), em vigor a partir de 2023-05-18, produz efeitos a partir de 2023-07-01
