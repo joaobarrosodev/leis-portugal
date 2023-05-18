@@ -258,9 +258,11 @@ Art. 45.º Apólices. - Os contratos de fornecimento de energia em alta tensão 
 
 § 3.º Os contratos de fornecimento em que se não respeitem as prescrições deste artigo são considerados nulos e de nenhum efeito.
 
-Art. 46.º Caução. - O distribuidor tem o direito de exigir, antes da assinatura do contrato, o depósito em caução de uma quantia equivalente ao valor do consumo de energia, durante um mês, correspondente à utilização de 100 horas da potência contratada.
+Art. 46.º Caução. - (Revogado.)
 
-§ único. No fim do contrato, ou no caso de cessação de fornecimento, será o depósito restituído ao consumidor, com dedução das quantias eventualmente em dívida.
+> Revogado pelo/a [Decreto-Lei n.º 103-C/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-c-1989-146549), publicado em 1989-04-04, com efeitos a partir de 1989-04-05.
+
+> Alterado pelo/a [Decreto-Lei n.º 116/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-1987-662314), publicado em 1987-03-14.
 
 Art. 47.º Cessação ou mudança da designação do consumidor. - Se o consumidor de algum modo ceder a exploração das suas instalações, participará ao distribuidor, dentro do prazo de quinze dias, o nome e a morada ou sede do novo consumidor; deverá igualmente, o no mesmo prazo, comunicar ao distribuidor qualquer modificação que se dê no seu nome, firma ou denominação social, sem que daí lhe resultem quaisquer encargos.
 
