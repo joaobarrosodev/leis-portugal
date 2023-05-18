@@ -1,8 +1,8 @@
 #### SECÇÃO VIII — Do regime fiscal
 
-Art. 67.º Todas as concessões do Estado outorgadas ou revistas nos termos deste decreto-lei serão isentas de contribuição industrial, com excepção das que digam respeito a produção térmica em centrais que utilizem combustíveis estrangeiros.
+Art. 67.º - (Revogado.)
 
-§ único. Não se consideram abrangidas pela excepção referida no corpo do artigo as centrais que utilizem combustíveis estrangeiros apenas para arranque e suporte da queima de combustíveis nacionais ou cobertura de pontas, desde que o peso dos combustíveis estrangeiros utilizados não exceda 10 por cento do total na média de cada ano.
+> Alterado pelo/a [Lei n.º 20/2023](https://diariodarepublica.pt/dr/detalhe/lei/20-2023-213132930), publicado em 2023-05-17.
 
 Art. 68.º Todas as concessões de produção hidroeléctrica e de grande distribuição serão gratuitas nos primeiros dez anos de exploração e depois pagarão ao Estado, a título de renda:
 
