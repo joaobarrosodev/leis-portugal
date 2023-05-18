@@ -20,7 +20,7 @@ h) (Revogada.)
 
 i) Sejam utilizados no transporte de passageiros e de mercadorias por caminhos de ferro, no que se refere aos produtos classificados pelos códigos NC 2710 19 43 a 2710 19 48 e 2710 20 11 a 2710 20 19;
 
-j) Sejam utilizados como carburantes no âmbito do fabrico, projecto, ensaio e manutenção de aeronaves e embarcações;
+j) (Revogada.)
 
 l) Sejam utilizados pelos clientes finais economicamente vulneráveis, beneficiários de tarifa social, nos termos da legislação aplicável, no que se refere ao gás natural classificado pelos códigos NC 2711 11 00 e NC 2711 21 00.
 
@@ -55,6 +55,8 @@ c) Os reservatórios fixados com carácter permanente pelo construtor em todos o
 7 - Para efeitos de aplicação da alínea f) do n.º 2, fica a Direção-Geral de Energia e Geologia obrigada a comunicar trimestralmente à Autoridade Tributária e Aduaneira, por transmissão eletrónica de dados, informação a definir por protocolo relativa aos autoprodutores sujeitos a registo ou comunicação prévia.
 
 8 - As isenções previstas nas alíneas a), c), d), e), f), i) e j) do n.º 1 e nas alíneas a), c) e e) do n.º 2 dependem de reconhecimento prévio da autoridade aduaneira competente.
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 20/2023 - Diário da República n.º 95/2023, Série I de 2023-05-17](https://diariodarepublica.pt/dr/detalhe/lei/20-2023-213132930), em vigor a partir de 2023-05-18, produz efeitos a partir de 2023-07-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01
 
