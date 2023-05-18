@@ -6,14 +6,16 @@
 
 3 - Em caso de ausência de remuneração auferida em território português ou no estrangeiro, devida por qualquer entidade a título de trabalho dependente por período superior a seis meses no período de tributação anterior àquele a que respeitam os rendimentos, o montante global das remunerações regulares com carácter de retribuição sujeitas a imposto auferidas no ano anterior deve ser apurado, relativamente aos meses em que não tenha havido remuneração, por referência à retribuição mínima mensal garantida.
 
-4 - Podem optar pela tributação prevista nos números anteriores, nos termos aplicáveis aos sujeitos passivos residentes em território português, os sujeitos passivos que, tendo sido deslocados para o estrangeiro nos termos estabelecidos no n.º 1, não sejam considerados residentes em território português, com o limite de três anos após a data do deslocamento.
+4 - Para efeitos do n.º 1, apenas são considerados os residentes nos termos da alínea d) do n.º 1 do artigo 16.º do Código do IRS.
 
-5 - Exercida a opção prevista no número anterior, é aplicável aos rendimentos abrangidos pelo n.º 1 o disposto nos n.os 3 e seguintes do artigo 17.º-A do Código do IRS, com as devidas adaptações.
+5 - (Revogado.)
 
 6 - O disposto no n.º 1 determina o englobamento dos rendimentos isentos, para efeitos do disposto no n.º 4 do artigo 22.º do Código do IRS.
 
 7 - A isenção prevista no n.º 1 não é cumulável com quaisquer outros benefícios fiscais aplicáveis aos rendimentos da categoria A, automáticos ou de reconhecimento prévio, previstos neste ou noutros diplomas legais e com o regime previsto para os residentes não habituais.
 
 8 - A isenção prevista no presente artigo fica dependente de acordo escrito celebrado entre o sujeito passivo e a entidade empregadora, no qual expressamente se identifique o destino e o período da deslocação, bem como a remuneração total a pagar ou a colocar à disposição do sujeito passivo e a compensação a que se refere o n.º 1, devendo o sujeito passivo ficar na posse de uma cópia do documento.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 20/2023 - Diário da República n.º 95/2023, Série I de 2023-05-17](https://diariodarepublica.pt/dr/detalhe/lei/20-2023-213132930), em vigor a partir de 2023-05-18, produz efeitos a partir de 2023-07-01
 
 > Aditado pelo/a Artigo 6.º do/a [Lei n.º 82-E/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-e-2014-66022085), em vigor a partir de 2015-01-01

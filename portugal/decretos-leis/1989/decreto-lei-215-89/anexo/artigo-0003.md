@@ -4,7 +4,9 @@
 
 2 - São mantidos os benefícios fiscais cujo direito tenha sido adquirido durante a vigência das normas que os consagram, sem prejuízo de disposição legal em contrário.
 
-3 - O disposto no n.º 1 não se aplica aos benefícios fiscais constantes dos artigos 16.º, 17.º, 18.º, 21.º, 22.º, 22.º-A, 23.º, 24.º, 32.º, 44.º, 60.º, 62.º-B e 66.º-A, bem como ao capítulo v da parte ii do presente Estatuto.
+3 - O disposto no n.º 1 não se aplica aos benefícios fiscais constantes dos artigos 16.º, 17.º, 18.º, 21.º, 22.º, 22.º-A, 23.º, 24.º, 32.º, 44.º, 60.º e 66.º-A, bem como ao capítulo v da parte ii do presente Estatuto.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 20/2023 - Diário da República n.º 95/2023, Série I de 2023-05-17](https://diariodarepublica.pt/dr/detalhe/lei/20-2023-213132930), em vigor a partir de 2023-05-18, produz efeitos a partir de 2023-07-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 21/2021 - Diário da República n.º 76/2021, Série I de 2021-04-20](https://diariodarepublica.pt/dr/detalhe/lei/21-2021-161766414), em vigor a partir de 2021-04-21, produz efeitos a partir de 2021-01-01
 
