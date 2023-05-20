@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Complemento excecional a pensionistas](artigo-0004.md)
 
+[Artigo 4.º-A — Complemento excecional a pensionistas do setor bancário](artigo-0004-a.md)
+
 [Artigo 5.º — Requisitos do conteúdo das faturas](artigo-0005.md)
 
 [Artigo 6.º — Entrada em vigor e produção de efeitos](artigo-0006.md)
