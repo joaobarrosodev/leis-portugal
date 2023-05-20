@@ -831,6 +831,22 @@ As deficiências que não constam do presente anexo devem ser avaliadas de acord
 |  |  | d) Interruptor danificado ou com funcionamento incorreto |  | X |  |
 | e) Indicador de mau funcionamento do sistema ESC indica falha |  | X |  |  |  |
 | f) O sistema indica a falha através do interface eletrónico do veículo (OBD) |  | X |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32021L1717) |  |  |  |  |  |
+| 7.13. eCall (se instalado, em conformidade com a legislação da UE em matéria de homologação) |  |  |  |  |  |
+| 7.13.1. Instalação e configuração sobre | Inspeção visual complementada, sempre que possível, pelas características técnicas do veículo e sempre que sejam disponibilizados os dados necessários, com recurso ao interface eletrónico | a) Sistema ou componente inexistente |  | X |  |
+| b) Versão do *software* incorreta | X |  |  |  |  |
+| c) Codificação incorreta do sistema | X |  |  |  |  |
+| 7.13.2. Condição | Inspeção visual complementada, sempre que possível, pelas características técnicas do veículo e sempre que sejam disponibilizados os dados necessários, com recurso a uma interface eletrónica | a) Sistema ou componentes danificados | X |  |  |
+| b) eCall MIL indica qualquer tipo de falha do sistema | X |  |  |  |  |
+| c) Avaria da unidade de controlo eletrónico eCall | X |  |  |  |  |
+| d) Falha do dispositivo de comunicação da rede móvel | X |  |  |  |  |
+| e) Falha do sinal GPS | X |  |  |  |  |
+|  | f) Componentes áudio não ligados | X |  |  |  |
+|  | g) Fonte de alimentação não ligada ou carga insuficiente | X |  |  |  |
+|  | h) O sistema indica a falha através do interface eletrónico do veículo | X |  |  |  |
+| 7.13.3. Desempenho | Inspeção visual complementada, sempre que possível, pelas características técnicas do veículo e sempre que sejam disponibilizados os dados necessários, com recurso ao interface eletrónico | a) Conjunto mínimo de dados incorreto | X |  |  |
+| b) Componentes áudio com deficiências de funcionamento | X |  |  |  |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32014L0045R%2804%29) |  |  |  |  |  |
 
 | 8.1.1. Sistema de supressão de ruído | Avaliação subjetiva (exceto se o inspetor considerar que o nível de ruído está próximo do limite, caso em que pode ser medido o ruído com o veículo imobilizado utilizando um equipamento de medição do nível sonoro) | a) Níveis de ruído superiores aos permitidos nos requisitos^1^ |  | X |  |
 | --- | --- | --- | --- | --- | --- |

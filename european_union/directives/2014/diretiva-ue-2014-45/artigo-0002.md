@@ -2,7 +2,7 @@
 
 1.
 
-A presente diretiva é aplicável aos veículos com uma velocidade de projeto superior a 25 km/h das seguintes categorias, tal como referido nos Regulamentos (UE) n.º 167/2013 ([^1^](http://publications.europa.eu/resource/cellar/fa7e7b1f-3e67-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0001)), (UE) n.º 168/2013 ([^2^](http://publications.europa.eu/resource/cellar/fa7e7b1f-3e67-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0002)) e (UE) 2018/858 ([^3^](http://publications.europa.eu/resource/cellar/fa7e7b1f-3e67-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0003)) do Parlamento Europeu e do Conselho:
+A presente diretiva é aplicável aos veículos com uma velocidade de projeto superior a 25 km/h das seguintes categorias, tal como referido nos Regulamentos (UE) n.º 167/2013 ([^1^](http://publications.europa.eu/resource/cellar/bed625d6-f987-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0001)), (UE) n.º 168/2013 ([^2^](http://publications.europa.eu/resource/cellar/bed625d6-f987-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0002)) e (UE) 2018/858 ([^3^](http://publications.europa.eu/resource/cellar/bed625d6-f987-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0003)) do Parlamento Europeu e do Conselho:
 
 — veículos a motor concebidos e fabricados essencialmente para o transporte de passageiros e da sua bagagem, com oito lugares sentados, no máximo, além do lugar sentado do condutor – categoria M1,
 
@@ -14,9 +14,7 @@ A presente diretiva é aplicável aos veículos com uma velocidade de projeto su
 
 — reboques concebidos e fabricados para o transporte de mercadorias ou de passageiros, e para acomodar pessoas, com massa máxima superior a 3,5 toneladas – categorias O3 e O4,
 
-— a partir de 1 de janeiro de 2022, veículos de duas ou três rodas — veículos das categorias L3e, L4e, L5e e L7e equipados com um motor de combustão com uma cilindrada superior a 125 cm^3^;
-
-— tratores de rodas das categorias T1b, T2b, T3b, T4.1b, T4.2b e T4.3b, cuja utilização ocorre principalmente na via pública, com uma velocidade máxima de projeto superior a 40 km/h.
+— a partir de 1 de janeiro de 2022, veículos de duas ou três rodas — veículos das categorias L3e, L4e, L5e e L7e equipados com um motor de combustão com uma cilindrada superior a 125 cm^3^; tratores de rodas das categorias T1b, T2b, T3b, T4.1b, T4.2b e T4.3b, cuja utilização ocorre principalmente na via pública, com uma velocidade máxima de projeto superior a 40 km/h.
 
 2.
 

@@ -30,7 +30,7 @@ c) Para veículos com uma massa máxima superior a 3,5 toneladas, as placas sati
 
 9) Sonómetro de classe II, se o nível sonoro for medido;
 
-10) Analisador de quatro gases conforme com a Diretiva 2004/22/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/fa7e7b1f-3e67-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0006));
+10) Analisador de quatro gases conforme com a Diretiva 2004/22/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/bed625d6-f987-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0006));
 
 11) Opacímetro com exatidão suficiente;
 
