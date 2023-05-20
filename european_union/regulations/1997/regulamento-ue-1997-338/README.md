@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-11-26 | REGULAMENTO (UE) 2016/2029 e mais 1 ato |
 | 2020-01-01 | M22 e mais 2 atos |
 | 2022-01-19 | REGULAMENTO (UE) 2021/2280 |
+| 2023-05-20 | REGULAMENTO (UE) 2023/966 DA COMISSÃO de 15 de maio de 2023 |
