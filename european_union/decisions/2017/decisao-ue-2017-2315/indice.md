@@ -44,11 +44,7 @@
 
 [2.1. O nível global terá a seu cargo a coerência e a execução credível da CEP.](anexo-iii-governacao/2-1-o-nivel-global-tera-a-seu-cargo-a-coerencia-e-a-execucao.md)
 
-### 2.2. Governação dos projetos
-
-[2.2.1. O exame dos projetos da CEP basear-se-á numa avaliação realizada pelo alto-representante, apoiada pelo SEAE, incluindo o EMUE, e pela AED; a seleção dos projetos exigirá uma decisão do Conselho](anexo-iii-governacao/2-2-1-o-exame-dos-projetos-da-cep-basear-se-a-numa-avaliacao.md)
-
-[2.2.2. A governação dos projetos cabe, em primeira instância, aos Estados-Membros participantes](anexo-iii-governacao/2-2-2-a-governacao-dos-projetos-cabe-em-primeira-instancia-a.md)
+[2.2. Governação dos projetos](anexo-iii-governacao/2-2-governacao-dos-projetos.md)
 
 [3. Uma abordagem faseada e precisa com objetivos realistas e vinculativos para cada fase](anexo-iii-governacao/3-uma-abordagem-faseada-e-precisa-com-objetivos-realistas-e.md)
 
@@ -60,6 +56,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/28a186f4-473a-4d00-8bad-0726047d9fc5.0015.02/DOC_1#src.E0001)) Decisão (PESC) 2015/1835 do Conselho, de 12 de outubro de 2015, que define o estatuto, a sede e as regras de funcionamento da Agência Europeia de Defesa (JO L 266 de 13.10.2015, p. 55).
+> ([^1^](http://publications.europa.eu/resource/cellar/a3f8df29-0a7d-11ee-b12e-01aa75ed71a1.0005.02/DOC_1#src.E0001)) Decisão (PESC) 2015/1835 do Conselho, de 12 de outubro de 2015, que define o estatuto, a sede e as regras de funcionamento da Agência Europeia de Defesa (JO L 266 de 13.10.2015, p. 55).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/28a186f4-473a-4d00-8bad-0726047d9fc5.0015.02/DOC_1#src.E0002)) Decisão 2013/488/UE do Conselho, de 23 de setembro de 2013, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 274 de 15.10.2013, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/a3f8df29-0a7d-11ee-b12e-01aa75ed71a1.0005.02/DOC_1#src.E0002)) Decisão 2013/488/UE do Conselho, de 23 de setembro de 2013, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 274 de 15.10.2013, p. 1).

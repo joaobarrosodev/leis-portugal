@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2017-12-14 | leis-portugal (ato por identificar) |
+| 2023-05-23 | DECISÃO (PESC) 2023/1015 DO CONSELHO de 23 de maio de 2023 |

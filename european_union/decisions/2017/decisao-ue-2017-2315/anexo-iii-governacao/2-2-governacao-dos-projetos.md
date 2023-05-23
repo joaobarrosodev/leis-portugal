@@ -1,4 +1,4 @@
-### 2.2.1. O exame dos projetos da CEP basear-se-á numa avaliação realizada pelo alto-representante, apoiada pelo SEAE, incluindo o EMUE, e pela AED; a seleção dos projetos exigirá uma decisão do Conselho
+#### 2.2. Governação dos projetos
 
 Os Estados-Membros participantes são livres de apresentar qualquer projeto que considerem útil para efeitos da CEP. Os Estados-Membros publicitarão a sua intenção a fim de angariar apoio e apresentar coletivamente os projetos ao Secretariado da CEP, e partilham simultaneamente esses projetos com todos os Estados-Membros participantes.
 
@@ -13,3 +13,9 @@ A recomendação do alto-representante dará ao Conselho elementos para tomar um
 Os Estados-Membros da UE não participantes podem a qualquer momento comunicar a sua intenção de participar em projetos mediante a assunção dos compromissos e a adesão à CEP.
 
 Os Estados terceiros podem ser convidados, a título excecional, pelos participantes nos projetos, em conformidade com disposições gerais a decidir em tempo útil pelo Conselho nos termos do artigo 46.º, n.º 6 do TUE. Esses Estados teriam de representar um valor acrescentado significativo para o projeto, contribuir para reforçar a CEP e a PCSD e cumprir compromissos mais exigentes. Tal não concederá poderes de decisão a esses Estados terceiros na governação da CEP. Além disso, o Conselho, em formação CEP, decidirá se cada um dos Estados terceiros convidados pelos respetivos participantes no projeto cumpre as condições estabelecidas nas disposições gerais.
+
+Quando o Conselho aprovar a lista de projetos para a CEP, é necessário anexar uma lista dos Estados-Membros participantes associados a cada projeto. Os Estados-Membros participantes num projeto terão previamente apresentado coletivamente esse projeto.
+
+Os Estados-Membros participantes associados a um projeto decidirão entre si, por unanimidade, as modalidades e o âmbito da sua cooperação, incluindo o contributo necessário exigido para aderir ao projeto. Estabelecerão as regras de governação do projeto e decidirão da admissão de outros Estados-Membros participantes durante o ciclo do projeto, com estatuto de participante ou de observador. No entanto, seria conveniente elaborar um conjunto comum de regras de governação que possa ser adaptado a cada projeto individual. Tal asseguraria uma forma de normalização na governação de todos os projetos e facilitaria o seu lançamento. No que respeita em particular aos projetos de desenvolvimento de capacidades, a gestão do projeto (especificações, estratégia de aquisição, escolha da agência de execução, seleção das empresas, etc.) será da exclusiva responsabilidade dos Estados-Membros participantes associados ao projeto.
+
+Os Estados-Membros participantes devem informar os Estados-Membros não participantes acerca dos projetos, consoante for adequado.
