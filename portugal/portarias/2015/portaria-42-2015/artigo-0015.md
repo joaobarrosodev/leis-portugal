@@ -5,3 +5,7 @@ Nas explorações, nos NPB ou NPOC, com capacidade inferior a 35 CN, podem ser a
 a) As estruturas de carga e descarga dos animais dos meios de transporte e os seus sistemas de contenção podem ser assegurados por terceiros, não carecendo de justificação;
 
 b) Para explorações e NP com efetivos que utilizem pastoreio itinerante acompanhado, a condição de produção extensiva pode ser aceite sem justificação de superfícies forrageiras de suporte do efetivo, desde que seja verificada a existência de um parque de retenção ou de uma instalação fixa de alojamento do efetivo.
+
+2 - Podem ficar sujeitos ao regime aplicável para a classe 3 os NPB ou NPOC, com capacidade instalada inferior a 35 CN, em sistema de produção extensivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 138/2023 - Diário da República n.º 100/2023, Série I de 2023-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/138-2023-213435109), em vigor a partir de 2023-05-25
