@@ -1,37 +1,32 @@
 ## Anexo VII — (a que se refere o artigo 7.º)
 
-Planta de localização das zonas de proteção
-
-Extrato da Carta Militar de Portugal
-
-Série M888 - 1/25 000 (IGeoE)
-
-Polos de captação de Santo André/Monte Chãos e de Porte Peixe
+Planta de Localização das Zonas de Proteção
 
 Zonas de Proteção Alargada e Especial
 
-(ver documento original)
+| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/213435108/213461879.png) |
+| --- |
 
-Zonas de Proteção Intermédia e Rede de Monitorização e Controlo da Cunha Salina
+Zonas de Proteção Imediata
 
-(ver documento original)
+| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/213435108/213461880.png) |
+| --- |
 
-Zona de Proteção Imediata AdSA02, AdSA03, AdSA04, AdSA05, AdSA06
+| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/213435108/213461881.png) |
+| --- |
 
-(ver documento original)
+| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/213435108/213461882.png) |
+| --- |
 
-Zona de Proteção Imediata AdSA07
+| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/213435108/213461883.png) |
+| --- |
 
-(ver documento original)
+Zonas de Proteção Intermédia
 
-Zona de Proteção Imediata AdSA08 e AdSA09
+| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/213435108/213461884.png) |
+| --- |
 
-(ver documento original)
+| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/213435108/213461885.png) |
+| --- |
 
-Zona de Proteção Imediata AdSA10
-
-(ver documento original)
-
-Zona de Proteção Imediata AdSA11
-
-(ver documento original)
+> Alterado pelo/a ANEXO VII do/a [Portaria n.º 137/2023 - Diário da República n.º 100/2023, Série I de 2023-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/137-2023-213435108), em vigor a partir de 2023-05-25

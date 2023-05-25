@@ -2,60 +2,53 @@
 
 Zona de proteção imediata
 
-Captação AdSA02 Judia (505/68)
+| Captação | Vértices | X (metros) | Y (metros) |
+| --- | --- | --- | --- |
+|  |  |  |  |
+| AdSA02 Judia (505/68)... | 1... | - 56536,07 | - 177045,03 |
+|  | 2... | - 56527,14 | - 177040,86 |
+|  | 3... | - 56524,76 | - 177045,63 |
+|  | 4... | - 56533,89 | - 177049,80 |
+| AdSA03 Moinho Novo (505/69)... | 1... | - 56933,19 | - 176807,53 |
+|  | 2... | - 56903,22 | - 176823,13 |
+|  | 3... | - 56909,70 | - 176834,83 |
+|  | 4... | - 56939,03 | - 176818,69 |
+| AdSA04 Várzea (505/171)... | 1... | - 56774,92 | - 176900,48 |
+|  | 2... | - 56770,68 | - 176903,22 |
+|  | 3... | - 56771,87 | - 176906,59 |
+|  | 4... | - 56776,58 | - 176905,55 |
+| AdSA05 Judia (505/46)... | 1... | - 56494,62 | - 177011,33 |
+|  | 2... | - 56483,62 | - 177010,33 |
+|  | 3... | - 56474,62 | - 177014,33 |
+|  | 4... | - 56476,62 | - 177019,33 |
+|  | 5... | - 56483,62 | - 177021,33 |
+|  | 6... | - 56484,62 | - 177017,33 |
+|  | 7... | - 56493,62 | - 177020,33 |
+| AdSA06 Moinho Novo (505/172)... | 1... | - 57107,73 | - 176652,67 |
+|  | 2... | - 57102,73 | - 176649,67 |
+|  | 3... | - 57098,73 | - 176658,67 |
+|  | 4... | - 57103,73 | - 176661,67 |
+| AdSA07 Carregueira (505/173)... | 1... | - 55880,24 | - 174625,08 |
+|  | 2... | - 55885,65 | - 174627,44 |
+|  | 3... | - 55889,02 | - 174618,97 |
+|  | 4... | - 55884,08 | - 174616,81 |
+| AdSA08 Porto Peixe (505/174)... | 1... | - 56702,02 | - 174490,06 |
+|  | 2... | - 56686,55 | - 174499,72 |
+|  | 3... | - 56691,79 | - 174507,30 |
+|  | 4... | - 56706,97 | - 174497,81 |
+| AdSA09 Porto Peixe (505/175)... | 1... | - 56783,79 | - 174723,03 |
+|  | 2... | - 56776,32 | - 174709,97 |
+|  | 3... | - 56754,49 | - 174722,70 |
+|  | 4... | - 56761,93 | - 174736,22 |
+| AdSA10 Galiza (505/47)... | 1... | - 56449,80 | - 176265,59 |
+|  | 2... | - 56444,14 | - 176268,81 |
+|  | 3... | - 56447,80 | - 176275,59 |
+|  | 4... | - 56453,54 | - 176272,13 |
+| AdSA11 Monte Velho (505/37)... | 1... | - 57566,13 | - 176840,14 |
+|  | 2... | - 57558,98 | - 176841,72 |
+|  | 3... | - 57560,20 | - 176846,58 |
+|  | 4... | - 57553,95 | - 176848,47 |
+|  | 5... | - 57560,04 | - 176860,91 |
+|  | 6... | - 57571,57 | - 176857,34 |
 
-(ver documento original)
-
-Zona de proteção imediata
-
-Captação AdSA03 Moinho Novo (505/69)
-
-(ver documento original)
-
-Zona de proteção imediata
-
-Captação AdSA04 Várzea (505/171)
-
-(ver documento original)
-
-Zona de proteção imediata
-
-Captação AdSA05 Judia (505/46)
-
-(ver documento original)
-
-Zona de proteção imediata
-
-Captação AdSA06 Moinho Novo (505/172)
-
-(ver documento original)
-
-Zona de proteção imediata
-
-Captação AdSA07 Carregueira (505/173)
-
-(ver documento original)
-
-Zona de proteção imediata
-
-Captação AdSA08 Porto Peixe (505/174)
-
-(ver documento original)
-
-Zona de proteção imediata
-
-Captação AdSA09 Porto Peixe (505/175)
-
-(ver documento original)
-
-Zona de proteção imediata
-
-Captação AdSA10 Galiza (505/47)
-
-(ver documento original)
-
-Zona de proteção imediata
-
-Captação AdSA11 Monte Velho (505/37)
-
-(ver documento original)
+> Alterado pelo/a ANEXO II do/a [Portaria n.º 137/2023 - Diário da República n.º 100/2023, Série I de 2023-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/137-2023-213435108), em vigor a partir de 2023-05-25
