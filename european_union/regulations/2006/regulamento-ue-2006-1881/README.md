@@ -42,3 +42,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-07-01 | REGULAMENTO (UE) 2020/2040 e mais 1 ato |
 | 2023-01-01 | REGULAMENTO (UE) 2022/1364 e mais 4 atos |
 | 2023-03-26 | REGULAMENTO (UE) 2023/465 DA COMISSÃO de 3 de março de 2023 |
+| 2023-05-25 | leis-portugal (ato por identificar) |

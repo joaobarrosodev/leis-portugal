@@ -1,7 +1,0 @@
-###### Artigo 5.º — Disposições específicas relativas aos amendoins, a outras sementes oleaginosas, aos respectivos produtos derivados e aos cereais
-
-O rótulo de cada embalagem, caixa, etc., e o original do documento de acompanhamento têm de indicar claramente a utilização prevista. Este documento de acompanhamento tem de apresentar uma ligação clara com a remessa, razão pela qual deve mencionar o código de identificação desta, que consta de cada embalagem, caixa, etc., da mesma. Além disso, a actividade comercial do destinatário da remessa mencionado no documento de acompanhamento tem de ser compatível com a utilização prevista.
-
-Na ausência de uma indicação clara de que a respectiva utilização prevista não é o consumo humano, os teores máximos fixados nos pontos 2.1.5 e 2.1.11 do anexo são aplicáveis a todos os amendoins, outras sementes oleaginosas, respectivos produtos derivados e cereais colocados no mercado.
-
-Quanto à excepção prevista para os amendoins e outras sementes oleaginosas destinados a serem triturados e à aplicação dos teores máximos estabelecidos no ponto 2.1.1 do anexo, essa excepção apenas se aplica às remessas das quais conste claramente a utilização e que ostentem a indicação «produto destinado a ser triturado para a produção de óleo vegetal refinado». Esta indicação deve constar do rótulo de cada embalagem, caixa, etc., e do(s) documento(s) de acompanhamento. O destino final tem de ser uma instalação de trituração.
