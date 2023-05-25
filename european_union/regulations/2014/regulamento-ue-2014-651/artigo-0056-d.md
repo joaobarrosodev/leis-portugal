@@ -4,7 +4,7 @@
 
 2. Os auxílios devem ser compatíveis com o mercado interno, na aceção do artigo 107.º, n.º 3, do Tratado, e devem ser isentos da obrigação de notificação imposta pelo artigo 108.º, n.º 3, do Tratado, desde que preencham as condições estabelecidas no capítulo I, no presente artigo, e no artigo 56.º-E ou no artigo 56.º-F.
 
-3. Os auxílios devem preencher todas as condições aplicáveis estabelecidas no Regulamento (UE) 2021/523 do Parlamento Europeu e do Conselho e nas Orientações em matéria de Investimento do InvestEU previstas no anexo do Regulamento Delegado (UE) 2021/1078 da Comissão ([^48^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0048)).
+3. Os auxílios devem preencher todas as condições aplicáveis estabelecidas no Regulamento (UE) 2021/523 do Parlamento Europeu e do Conselho e nas Orientações em matéria de Investimento do InvestEU previstas no anexo do Regulamento Delegado (UE) 2021/1078 da Comissão ([^48^](http://publications.europa.eu/resource/cellar/8fcd7471-f587-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0048)).
 
 4.
 

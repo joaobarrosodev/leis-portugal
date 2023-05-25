@@ -60,7 +60,7 @@ a) Um investimento em ativos corpóreos e incorpóreos relacionado com a criaç�
 
 b) Uma aquisição de ativos pertencentes a um estabelecimento que tenha fechado ou teria fechado se não tivesse sido adquirido, desde que seja adquirido por um investidor não vinculado ao vendedor e exclua a mera aquisição das ações de uma empresa;
 
-50) «A mesma atividade ou atividade semelhante», uma atividade que se insere na mesma classe (código numérico de quatro dígitos) da nomenclatura estatística das atividades económicas NACE Rev. 2, nos termos do Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, que estabelece a nomenclatura estatística das atividades económicas NACE Revisão 2 e que altera o Regulamento (CEE) n.º 3037/90 do Conselho, assim como certos regulamentos CE relativos a domínios estatísticos específicos ([^7^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0007));
+50) «A mesma atividade ou atividade semelhante», uma atividade que se insere na mesma classe (código numérico de quatro dígitos) da nomenclatura estatística das atividades económicas NACE Rev. 2, nos termos do Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, que estabelece a nomenclatura estatística das atividades económicas NACE Revisão 2 e que altera o Regulamento (CEE) n.º 3037/90 do Conselho, assim como certos regulamentos CE relativos a domínios estatísticos específicos ([^7^](http://publications.europa.eu/resource/cellar/8fcd7471-f587-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0007));
 
 51) «Investimento inicial a favor de uma nova atividade económica»,
 

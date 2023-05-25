@@ -10,13 +10,13 @@ Devem ser publicadas as seguintes informações sobre cada concessão, tal como 
 
 — Tipo de empresa (PME/grandes empresas) na data de concessão do auxílio
 
-— Região em que o beneficiário está localizado, ao nível II da NUTS ([^51^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0054))
+— Região em que o beneficiário está localizado, ao nível II da NUTS ([^51^](http://publications.europa.eu/resource/cellar/8fcd7471-f587-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0054))
 
-— Setor de atividade ao nível de grupo da NACE ([^52^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0055))
+— Setor de atividade ao nível de grupo da NACE ([^52^](http://publications.europa.eu/resource/cellar/8fcd7471-f587-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0055))
 
-— Elemento de auxílio, expresso em montante total na moeda nacional ([^53^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0056))
+— Elemento de auxílio, expresso em montante total na moeda nacional ([^53^](http://publications.europa.eu/resource/cellar/8fcd7471-f587-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0056))
 
-— Instrumento de auxílio ([^54^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0057)) (Subvenção/Bonificação de juros, Empréstimo/Adiantamentos reembolsáveis/Subvenção reembolsável, Garantia, Benefício fiscal ou isenção fiscal, Financiamento de risco, Outro (especificar)]
+— Instrumento de auxílio ([^54^](http://publications.europa.eu/resource/cellar/8fcd7471-f587-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0057)) (Subvenção/Bonificação de juros, Empréstimo/Adiantamentos reembolsáveis/Subvenção reembolsável, Garantia, Benefício fiscal ou isenção fiscal, Financiamento de risco, Outro (especificar)]
 
 — Data de concessão
 
@@ -26,6 +26,6 @@ Devem ser publicadas as seguintes informações sobre cada concessão, tal como 
 
 — No caso dos regimes ao abrigo dos artigos 16.º e 21.º, nome da entidade mandatada, bem como os nomes dos intermediários financeiros selecionados;
 
-— Referência da medida de auxílio ([^55^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0058)).
+— Referência da medida de auxílio ([^55^](http://publications.europa.eu/resource/cellar/8fcd7471-f587-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0058)).
 
 ---

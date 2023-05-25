@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-06-26 | Regulamento (UE) n. ° 651/2014 da Comissão, de 16 de junho de 2014 |
 | 2021-04-05 | REGULAMENTO (UE) 2017/1084 DA COMISSÃO de 14 de junho e 2017 e mais 2 atos |
 | 2021-08-01 | REGULAMENTO (UE) 2021/1237 |
+| 2023-05-25 | M5 |

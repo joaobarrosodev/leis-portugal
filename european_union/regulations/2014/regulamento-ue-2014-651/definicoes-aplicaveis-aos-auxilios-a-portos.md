@@ -22,4 +22,4 @@
 
 164) «Embarcação de navegação interior», uma embarcação destinada exclusiva ou essencialmente a navegar nas vias navegáveis interiores ou em águas situadas no interior ou na proximidade de águas abrigadas;
 
-165) «Infraestrutura de receção de resíduos gerados em navios e de resíduos da carga», uma estrutura portuária fixa, flutuante ou móvel apta para a receção de resíduos gerados em navios ou de resíduos da carga, na aceção da Diretiva 2000/59/CE do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0024)).
+165) «Infraestrutura de receção de resíduos gerados em navios e de resíduos da carga», uma estrutura portuária fixa, flutuante ou móvel apta para a receção de resíduos gerados em navios ou de resíduos da carga, na aceção da Diretiva 2000/59/CE do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/8fcd7471-f587-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0024)).

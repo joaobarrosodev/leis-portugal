@@ -32,7 +32,7 @@ Os auxílios à produção de energia e às infraestruturas energéticas devem p
 
 a) só podem ser concedidos auxílios a investimentos em infraestruturas energéticas no setor do gás e da eletricidade que não estejam isentas do acesso de terceiros, da regulação tarifária e da desagregação, em conformidade com a legislação relativa ao mercado interno da energia, para as seguintes categorias de projetos:
 
-i) no que respeita às infraestruturas de gás, projetos incluídos na lista em vigor de projetos de interesse comum da União constante do anexo VII do Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho ([^49^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0049)),
+i) no que respeita às infraestruturas de gás, projetos incluídos na lista em vigor de projetos de interesse comum da União constante do anexo VII do Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho ([^49^](http://publications.europa.eu/resource/cellar/8fcd7471-f587-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0049)),
 
 ii) no que respeita às infraestruturas de eletricidade:
 
@@ -86,7 +86,7 @@ i) projetos de interesse comum na aceção do artigo 3.º, alínea a), do Regula
 
 ii) ligações a nós urbanos da rede transeuropeia de transportes;
 
-iii) material circulante apenas para a prestação de serviços de transporte ferroviário não abrangidos por um contrato de serviço público na aceção do Regulamento (CE) n.º 1370/2007 do Parlamento Europeu e do Conselho ([^50^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0050)), desde que o beneficiário seja um novo operador;
+iii) material circulante apenas para a prestação de serviços de transporte ferroviário não abrangidos por um contrato de serviço público na aceção do Regulamento (CE) n.º 1370/2007 do Parlamento Europeu e do Conselho ([^50^](http://publications.europa.eu/resource/cellar/8fcd7471-f587-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0050)), desde que o beneficiário seja um novo operador;
 
 iv) transportes urbanos;
 

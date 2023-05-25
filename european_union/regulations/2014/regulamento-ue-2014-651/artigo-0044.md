@@ -1,6 +1,6 @@
 ###### Artigo 44.º — Auxílios sob a forma de reduções dos impostos ambientais nos termos da Diretiva 2003/96/CE
 
-1. Os regimes de auxílio sob a forma de reduções dos impostos ambientais que preencham as condições da Diretiva 2003/96/CE do Conselho, de 27 de outubro de 2003, que reestrutura o quadro comunitário de tributação dos produtos energéticos e da eletricidade ([^41^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0041)) devem ser compatíveis com o mercado interno, na aceção do artigo 107.º, n.º 3, do Tratado, e isentos da obrigação de notificação prevista no artigo 108.º, n.º 3, do Tratado, desde que preencham as condições estabelecidas no presente artigo e no capítulo I.
+1. Os regimes de auxílio sob a forma de reduções dos impostos ambientais que preencham as condições da Diretiva 2003/96/CE do Conselho, de 27 de outubro de 2003, que reestrutura o quadro comunitário de tributação dos produtos energéticos e da eletricidade ([^41^](http://publications.europa.eu/resource/cellar/8fcd7471-f587-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0041)) devem ser compatíveis com o mercado interno, na aceção do artigo 107.º, n.º 3, do Tratado, e isentos da obrigação de notificação prevista no artigo 108.º, n.º 3, do Tratado, desde que preencham as condições estabelecidas no presente artigo e no capítulo I.
 
 2. Os beneficiários da redução fiscal devem ser selecionados com base em critérios transparentes e objetivos e devem pagar, pelo menos, o respetivo nível mínimo de tributação fixado pela Diretiva 2003/96/CE.
 

@@ -4,7 +4,7 @@ Indicar a disposição do RGIC ao abrigo da qual a medida de auxílio é aplicad
 
 | Objetivo principal — Objetivos gerais (lista) | Objetivos (lista) | Intensidade máxima de auxílio em % ou Montante máximo anual do auxílio em moeda nacional (em montantes totais) | Majorações PME em % |  |
 | --- | --- | --- | --- | --- |
-| Auxílios com finalidade regional — auxílios ao investimento [(^1^)](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0051) (artigo 14.º) | □ Regime | ...% | ...% |  |
+| Auxílios com finalidade regional — auxílios ao investimento [(^1^)](http://publications.europa.eu/resource/cellar/8fcd7471-f587-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0051) (artigo 14.º) | □ Regime | ...% | ...% |  |
 | □ Auxílio *ad hoc* | ...% | ...% |  |  |
 | Auxílios com finalidade regional – auxílios ao funcionamento (artigo 15.º) | □ Em zonas escassamente povoadas (artigo 15.º, n.º 2) | …% | ...% |  |
 | □ Em zonas muito escassamente povoadas (artigo 15.º, n.º 3) | ...% | ...% |  |  |
@@ -14,9 +14,9 @@ Indicar a disposição do RGIC ao abrigo da qual a medida de auxílio é aplicad
 | □ Auxílios em matéria de consultoria a favor das PME (artigo 18.º) | ...% | ...% |  |  |
 | □ Auxílios às PME para a participação em feiras (artigo 19.º) | ...% | ...% |  |  |
 | □ Auxílios aos custos suportados pelas PME que participam em projetos de desenvolvimento local de base comunitária («DLBC») ou em projetos do grupo operacional da Parceria Europeia de Inovação para a produtividade e a sustentabilidade agrícolas («PEI») (artigo 19.º-A) | ...% | ...% |  |  |
-| □ Montantes limitados de auxílio às PME que participam em projetos de desenvolvimento local de base comunitária («DLBC») ou em projetos do grupo operacional da Parceria Europeia de Inovação para a produtividade e a sustentabilidade agrícolas («PEI») (artigo 19.º-B) [(^2^)](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0052) | ...moeda nacional | ...% |  |  |
+| □ Montantes limitados de auxílio às PME que participam em projetos de desenvolvimento local de base comunitária («DLBC») ou em projetos do grupo operacional da Parceria Europeia de Inovação para a produtividade e a sustentabilidade agrícolas («PEI») (artigo 19.º-B) [(^2^)](http://publications.europa.eu/resource/cellar/8fcd7471-f587-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0052) | ...moeda nacional | ...% |  |  |
 | Auxílios à Cooperação Territorial Europeia (artigos 20.º e 20.º-A) | □ Auxílios aos custos de cooperação incorridos pelas empresas que participam em projetos de cooperação territorial europeia (artigo 20.º) | ...% | ...% |  |
-| □ Montantes limitados de auxílio a empresas pela participação em projetos de cooperação territorial europeia (artigo 20.º-A) [(^3^)](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0053) | ...moeda nacional | ...% |  |  |
+| □ Montantes limitados de auxílio a empresas pela participação em projetos de cooperação territorial europeia (artigo 20.º-A) [(^3^)](http://publications.europa.eu/resource/cellar/8fcd7471-f587-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0053) | ...moeda nacional | ...% |  |  |
 | Auxílios às PME — acesso das PME ao financiamento (artigos 21.º e 22.°) | □ Auxílios ao financiamento de risco (artigo 21.º) | ...moeda nacional | ...% |  |
 | □ Auxílios às empresas em fase de arranque (artigo 22.º) | ...moeda nacional | ...% |  |  |
 | □ Auxílios às PME — auxílios a plataformas de negociação alternativas especializadas em PME (artigo 23.º) | ... %; caso a medida de auxílio assuma a forma de auxílio a empresas em fase de arranque: … moeda nacional | ...% |  |  |

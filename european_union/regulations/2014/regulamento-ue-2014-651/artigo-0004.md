@@ -92,7 +92,7 @@ cc) No caso dos auxílios ao investimento a favor de infraestruturas locais: 10 
 
 dd) No caso dos auxílios a favor de aeroportos regionais: as intensidades e montantes de auxílio definidos no artigo 56.º-A;
 
-ee) No caso dos auxílios a favor de portos marítimos: custos elegíveis de 130 milhões de EUR por projeto [ou 150 milhões de EUR por projeto num porto marítimo incluído no plano de atividades de um corredor da rede principal, tal como se refere no artigo 47.º do Regulamento (UE) n.º 1315/2013 do Parlamento Europeu e do Conselho ([^28^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0028))]; no que se refere à dragagem, um projeto é definido como todas as dragagens realizadas no decurso de um ano civil; e
+ee) No caso dos auxílios a favor de portos marítimos: custos elegíveis de 130 milhões de EUR por projeto [ou 150 milhões de EUR por projeto num porto marítimo incluído no plano de atividades de um corredor da rede principal, tal como se refere no artigo 47.º do Regulamento (UE) n.º 1315/2013 do Parlamento Europeu e do Conselho ([^28^](http://publications.europa.eu/resource/cellar/8fcd7471-f587-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0028))]; no que se refere à dragagem, um projeto é definido como todas as dragagens realizadas no decurso de um ano civil; e
 
 ff) No caso dos auxílios a favor de portos interiores: custos elegíveis de 40 milhões de EUR por projeto [ou 50 milhões de EUR por projeto num porto interior incluído no plano de atividades de um corredor da rede principal, tal como se refere no artigo 47.º do Regulamento (UE) n.º 1315/2013]; no que se refere à dragagem, um projeto é definido como todas as dragagens realizadas no decurso de um ano civil;
 
