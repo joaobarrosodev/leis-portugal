@@ -12,6 +12,8 @@ d) Os rendimentos de capitais, tal como são definidos no artigo 5.º, quando n�
 
 e) Os rendimentos prediais, incluindo os referidos na alínea b) do n.º 5 do artigo 8.º
 
+f) Os ganhos previstos no n.º 7) da alínea b) do n.º 3 do artigo 2.º, quando beneficiem do regime previsto no artigo 43.º-C do Estatuto dos Benefícios Fiscais.
+
 2 - Aos rendimentos prediais decorrentes de contratos de arrendamento para habitação permanente com duração igual ou superior a dois anos e inferior a cinco anos, é aplicada uma redução de dois pontos percentuais da respetiva taxa autónoma; e por cada renovação com igual duração, é aplicada uma redução de dois pontos percentuais até ao limite de catorze pontos percentuais.
 
 3 - Aos rendimentos prediais decorrentes de contratos de arrendamento para habitação permanente celebrados com duração igual ou superior a cinco anos e inferior a dez anos, é aplicada uma redução de cinco pontos percentuais da respetiva taxa autónoma; e por cada renovação com igual duração, é aplicada uma redução de cinco pontos percentuais até ao limite de catorze pontos percentuais.
@@ -38,7 +40,7 @@ b) Não obstante o disposto no número anterior, os rendimentos previstos nas al
 
 12 - Os residentes não habituais em território português são ainda tributados à taxa de 10 % relativamente aos rendimentos líquidos de pensões, incluindo os da categoria H e os previstos na alínea d) do n.º 1 e subalíneas 3) e 11) da alínea b) do n.º 3 do artigo 2.º, quando, pelos critérios previstos no n.º 1 do artigo 18.º, não sejam de considerar obtidos em território português, na parte em que os mesmos, quando tenham origem em contribuições, não tenham gerado uma dedução para efeitos do n.º 2 do artigo 25.º
 
-13 - Os rendimentos previstos nas alíneas c) a e) do n.º 1, com exceção do disposto no número seguinte, nos n.os 2 a 5 e nos n.os 9, 10 e 12 podem ser englobados por opção dos respetivos titulares residentes em território português.
+13 - Os rendimentos previstos nas alíneas c) a f) do n.º 1, com exceção do disposto no número seguinte, nos n.os 2 a 5 e nos n.os 9, 10 e 12 podem ser englobados por opção dos respetivos titulares residentes em território português.
 
 14 - Não obstante o disposto na alínea c) do n.º 1, o saldo entre as mais-valias e menos-valias, resultante das operações previstas na alínea b) do n.º 1 do artigo 10.º, incluindo os rendimentos referidos nas alíneas b) e c) do n.º 18, são obrigatoriamente englobados quando resultem de ativos detidos por um período inferior a 365 dias e o sujeito passivo tenha um rendimento coletável, incluindo este saldo, igual ou superior ao valor do último escalão do n.º 1 do artigo 68.º
 
@@ -67,6 +69,8 @@ d) As mais-valias previstas na alínea a) do n.º 1 do artigo 10.º auferidas po
 22 - Para efeitos do presente imposto, considera-se que uma estrutura fiduciária está domiciliada em país, território ou região sujeitos a um regime fiscal claramente mais favorável, caso aí esteja o local da sede ou a direção efetiva da entidade administradora fiduciária ou, tratando-se o administrador fiduciário de uma pessoa singular, este ali seja considerado residente para efeitos fiscais.
 
 > Nota: [Artigo 280.º, Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662) determina que o disposto no presente artigo aplica-se aos rendimentos auferidos a partir de 1 de janeiro de 2023.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 21/2023 - Diário da República n.º 101/2023, Série I de 2023-05-25](https://diariodarepublica.pt/dr/detalhe/lei/21-2023-213498830), em vigor a partir de 2023-05-26, produz efeitos a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 218.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
