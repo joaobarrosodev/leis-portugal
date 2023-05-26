@@ -2,33 +2,33 @@
 
 1A001Componentes fabricados a partir de compostos fluorados, como se segue:
 
-a. Vedantes, juntas ou reservatórios flexíveis de combustível especialmente concebidos para aplicações «aeronáuticas» ou espaciais e constituídos em mais de 50 %, em massa, de qualquer dos materiais especificados em 1C009.b. ou 1C009.c.;
+a. Vedantes, juntas ou reservatórios flexíveis de combustível especialmente concebidos para aplicações "aeronáuticas" ou espaciais e constituídos em mais de 50 %, em massa, de qualquer dos materiais especificados em 1C009.b. ou 1C009.c.;
 
 b. Não utilizado;
 
 c. Não utilizado.
 
-1A002Estruturas ou laminados «compósitos», como se segue:
+1A002Estruturas ou laminados "compósitos", como se segue:
 
 *N.B.* *VER TAMBÉM 1A202, 9A010 E 9A110.*
 
 a. Fabricados com:
 
-1. Uma «matriz» orgânica e «materiais fibrosos ou filamentosos» especificados em 1C010.c. ou 1C010.d.; ou
+1. Uma "matriz" orgânica e "materiais fibrosos ou filamentosos" especificados em 1C010.c. ou 1C010.d.; ou
 
 2. Pré-impregnados ou pré-formas especificados em 1C010.e.;
 
-b. Feitos a partir de uma «matriz» metálica ou de carbono e qualquer dos seguintes materiais:
+b. Feitos a partir de uma "matriz" metálica ou de carbono e qualquer dos seguintes materiais:
 
-1. «Materiais fibrosos ou filamentosos» de carbono com todas as seguintes características:
+1. "Materiais fibrosos ou filamentosos" de carbono com todas as seguintes características:
 
-a. «Módulo de elasticidade específico» superior a 10,15 × 10^6^ m; e
+a. "Módulo de elasticidade específico" superior a 10,15 × 10^6^ m; e
 
-b. «Resistência específica à tração» superior a 17,7 × 10^4^ m; ou
+b. "Resistência específica à tração" superior a 17,7 × 10^4^ m; ou
 
 2. Os materiais especificados em 1C010.c.
 
-*Nota 1*: *1A002 não abrange as estruturas ou laminados «compósitos» fabricados com «materiais fibrosos ou filamentosos» de carbono impregnados de resinas epoxídicas destinados à reparação de estruturas ou laminados de «aeronaves civis» com todas as seguintes características:*
+*Nota 1*: *1A002 não abrange as estruturas ou laminados "compósitos" fabricados com "materiais fibrosos ou filamentosos" de carbono impregnados de resinas epoxídicas destinados à reparação de estruturas ou laminados de "aeronaves civis" com todas as seguintes características:*
 
 a. *Área não superior a 1 m^2^;*
 
@@ -52,19 +52,19 @@ a. *Fornos de tratamento térmico para a têmpera de metais;*
 
 b. *Equipamentos de produção de bolas de silício.*
 
-*Nota 4*: *1A002 não abrange os produtos acabados especialmente concebidos para uma aplicação específica.*
+*Nota 4:* *1A002 não abrange os produtos acabados especialmente concebidos para uma aplicação específica.*
 
-*Nota 5*: *1A002.b.1. não abrange os «materiais fibrosos ou filamentosos» de carbono triturados, moídos ou cortados mecanicamente, de comprimento igual ou inferior a 25,0 mm.*
+*Nota 5:* *1A002.b.1. não abrange os "materiais fibrosos ou filamentosos" de carbono triturados, moídos ou cortados mecanicamente, de comprimento igual ou inferior a 25,0 mm.*
 
-1A003Produtos fabricados com poli-imidas aromáticas não «fusíveis», sob a forma de película, folha, banda ou fita, com qualquer das seguintes características:
+1A003Produtos fabricados com poli-imidas aromáticas não "fusíveis", sob a forma de película, folha, banda ou fita, com qualquer das seguintes características:
 
 a. Espessura superior a 0,254 mm; ou
 
 b. Revestidos ou laminados com carbono, grafite, metais ou substâncias magnéticas.
 
-*Nota*: *1A003 não abrange os produtos revestidos ou laminados com cobre destinados à produção de placas de circuitos impressos eletrónicos.*
+*Nota:* *1A003 não abrange os produtos revestidos ou laminados com cobre destinados à produção de placas de circuitos impressos eletrónicos.*
 
-*N.B.* *Para poli-imidas aromáticas «fusíveis», sob qualquer forma, ver 1C008.a.3.*
+*N.B.* *Para poli-imidas aromáticas "fusíveis", sob qualquer forma, ver 1C008.a.3.*
 
 1A004Equipamento de proteção e deteção e seus componentes não especialmente concebidos para uso militar, como se segue:
 
@@ -80,13 +80,13 @@ a. Máscaras completas, filtros e equipamento para a sua descontaminação, conc
 
 2. *Os filtros incluem cartuchos de filtragem.*
 
-1. «Agentes biológicos»;
+1. "Agentes biológicos";
 
-2. «Materiais radioativos»;
+2. ‘Materiais radioativos’;
 
 3. Agentes de guerra química (CW); ou
 
-4. «Agentes antimotim», incluindo:
+4. "Agentes antimotim", incluindo:
 
 a. α-Bromobenzeneacetonitrilo, (Cianeto de bromobenzilo) (CA) (CAS 5798-79-8);
 
@@ -102,27 +102,27 @@ f. N-Nonanoilmorfolina, (MPA) (CAS 5299-64-9);
 
 b. Fatos, luvas e calçado de proteção especialmente concebidos ou modificados para defesa contra qualquer um dos seguintes agentes ou materiais:
 
-1. «Agentes biológicos»;
+1. "Agentes biológicos";
 
-2. «Materiais radioativos»; ou
+2. ‘Materiais radioativos’; ou
 
 3. Agentes de guerra química (CW);
 
 c. Sistemas de deteção especialmente concebidos ou modificados para a deteção ou identificação de qualquer um dos seguintes agentes ou materiais e componentes especialmente concebidos para os mesmos:
 
-1. «Agentes biológicos»;
+1. "Agentes biológicos";
 
-2. «Materiais radioativos»; ou
+2. ‘Materiais radioativos’; ou
 
 3. Agentes de guerra química (CW);
 
-d. Equipamentos eletrónicos concebidos para detetar ou identificar automaticamente a presença de resíduos de «explosivos» utilizando as técnicas de «deteção de resíduos» (por exemplo, onda acústica de superfície, espetrometria de mobilidade iónica, espetrometria de mobilidade diferencial, espetrometria de massa).
+d. Equipamentos eletrónicos concebidos para detetar ou identificar automaticamente a presença de resíduos de "explosivos" utilizando as técnicas de ‘deteção de resíduos’ (por exemplo, onda acústica de superfície, espetrometria de mobilidade iónica, espetrometria de mobilidade diferencial, espetrometria de massa).
 
-*Por «deteção de resíduos» entende-se a capacidade de detetar quantidades inferiores a 1 ppm de vapor ou inferiores a 1 mg de sólido ou líquido.*
+*Por ‘deteção de resíduos’ entende-se a capacidade de detetar quantidades inferiores a 1 ppm de vapor ou inferiores a 1 mg de sólido ou líquido.*
 
-*Nota 1*: *1A004.d. não abrange equipamentos de controlo especialmente concebidos para uso laboratorial.*
+*Nota 1:* *1A004.d. não abrange equipamentos de controlo especialmente concebidos para uso laboratorial.*
 
-*Nota 2*: *1A004.d. não abrange pórticos de segurança sem contacto.*
+*Nota 2:* *1A004.d. não abrange pórticos de segurança sem contacto.*
 
 *Nota*: *1A004 não abrange:*
 
@@ -148,11 +148,11 @@ b. *Equipamento de medicina no trabalho e segurança limitado, por projeto ou fu
 
 9. *a indústria alimentar.*
 
-*1.* *1A004 abrange equipamento e componentes que tenham sido identificados, ensaiados com êxito segundo as normas nacionais ou cuja eficácia tenha sido demonstrada por outros meios, para a deteção ou defesa contra «materiais radioativos», «agentes biológicos», agentes de guerra química, «simuladores» ou «agentes antimotim», mesmo que esse equipamento ou esses componentes sejam utilizados em indústrias civis como a mineração, a exploração de pedreiras, a agricultura, a indústria farmacêutica, a medicina, a veterinária, a proteção do ambiente, a gestão de resíduos ou a indústria alimentar.*
+*1.* *1A004 abrange equipamento e componentes que tenham sido identificados, ensaiados com êxito segundo as normas nacionais ou cuja eficácia tenha sido demonstrada por outros meios, para a deteção ou defesa contra ‘materiais radioativos’, "agentes biológicos", agentes de guerra química, ‘simuladores’ ou "agentes antimotim", mesmo que esse equipamento ou esses componentes sejam utilizados em indústrias civis como a mineração, a exploração de pedreiras, a agricultura, a indústria farmacêutica, a medicina, a veterinária, a proteção do ambiente, a gestão de resíduos ou a indústria alimentar.*
 
-*2.* *«Simulador» é uma substância ou um material utilizado em substituição de um agente tóxico (químico ou biológico) em situações de formação, investigação, ensaio ou avaliação.*
+*2.* *‘Simulador’ é uma substância ou um material utilizado em substituição de um agente tóxico (químico ou biológico) em situações de formação, investigação, ensaio ou avaliação.*
 
-*3.* *Para efeitos de 1A004, «materiais radioativos» são materiais selecionados ou modificados de modo a aumentar a sua capacidade para causar vítimas humanas ou animais, degradar equipamento, destruir colheitas ou danificar o ambiente.*
+*3.* *Para efeitos de 1A004, ‘materiais radioativos’ são materiais selecionados ou modificados de modo a aumentar a sua capacidade para causar vítimas humanas ou animais, degradar equipamento, destruir colheitas ou danificar o ambiente.*
 
 1A005Fatos blindados e componentes para os mesmos, como se segue:
 
@@ -160,15 +160,15 @@ b. *Equipamento de medicina no trabalho e segurança limitado, por projeto ou fu
 
 a. Fatos blindados maleáveis não fabricados segundo normas ou especificações militares, ou equivalentes, e componentes especialmente concebidos para os mesmos;
 
-b. Chapas rígidas para os fatos blindados que confiram uma proteção balística de nível IIIA ou inferior (norma NIJ 0101.06, de julho de 2008) ou «normas equivalentes».
+b. Chapas rígidas para os fatos blindados que confiram uma proteção balística de nível IIIA ou inferior (norma NIJ 0101.06, de julho de 2008) ou "normas equivalentes".
 
-*N.B.* *Para «materiais fibrosos ou filamentosos» utilizados no fabrico de fatos blindados, ver 1C010.*
+*N.B.* *Para "materiais fibrosos ou filamentosos" utilizados no fabrico de fatos blindados, ver 1C010.*
 
 *Nota 1*: *1A005 não abrange os fatos blindados que acompanhem o utilizador para efeitos da sua proteção pessoal.*
 
-*Nota 2:* *1A005 não abrange os fatos blindados concebidos para assegurar a proteção frontal apenas contra os estilhaços e o sopro provocados por engenhos explosivos não militares.*
+*Nota 2*: *1A005 não abrange os fatos blindados concebidos para assegurar a proteção frontal apenas contra os estilhaços e o sopro provocados por engenhos explosivos não militares.*
 
-*Nota 3:* *1A005 não abrange os fatos blindados concebidos para assegurar a proteção apenas contra facas, pregos, agulhas ou traumatismos contundentes.*
+*Nota 3*: *1A005 não abrange os fatos blindados concebidos para assegurar a proteção apenas contra facas, pregos, agulhas ou traumatismos contundentes.*
 
 1A006Equipamento especialmente concebido ou modificado para a eliminação de engenhos explosivos improvisados (EEI), como se segue, e componentes e acessórios especialmente concebidos para esse equipamento:
 
@@ -176,13 +176,13 @@ b. Chapas rígidas para os fatos blindados que confiram uma proteção balístic
 
 a. Veículos telecomandados;
 
-b. «Disruptores».
+b. ‘Disruptores’.
 
-*Para efeitos de 1A006.b., «disruptores» são dispositivos especialmente concebidos para a prevenção do funcionamento de um engenho explosivo mediante a projeção de material líquido, sólido ou frangível.*
+*Para efeitos de 1A006.b., ‘disruptores’ são dispositivos especialmente concebidos para a prevenção do funcionamento de um engenho explosivo mediante a projeção de material líquido, sólido ou frangível.*
 
 *Nota*: *1A006 não abrange o equipamento quando este acompanha o seu operador.*
 
-1A007Equipamento e dispositivos especialmente concebidos para detonar cargas e engenhos explosivos contendo «materiais energéticos», por meios elétricos, como se segue:
+1A007Equipamento e dispositivos especialmente concebidos para detonar cargas e engenhos explosivos contendo "materiais energéticos", por meios elétricos, como se segue:
 
 *N.B.* *VER TAMBÉM A LISTA DE MATERIAL DE GUERRA, 3A229 E 3A232.*
 
@@ -204,7 +204,7 @@ b. Detonadores de explosivos controlados eletricamente, como se segue:
 
 1A008Cargas, dispositivos e componentes, como se segue:
 
-a. «Cargas moldadas» com todas as seguintes características:
+a. ‘Cargas moldadas’ com todas as seguintes características:
 
 1. Peso líquido de explosivo superior a 90 g; e
 
@@ -220,7 +220,7 @@ c. Cordão detonador com alma explosiva de mais de 64 g/m;
 
 d. Instrumentos de corte, exceto os especificados em 1A008.b., e ferramentas de separação, que tenham um peso líquido de explosivo superior a 3,5 kg.
 
-*«Cargas moldadas» são cargas explosivas moldadas para concentrar os efeitos da explosão.*
+*‘Cargas moldadas’ são cargas explosivas moldadas para concentrar os efeitos da explosão.*
 
 1A102Componentes de carbono-carbono pirolisado ressaturado concebidos para os veículos lançadores espaciais especificados em 9A004 ou para os foguetes-sonda especificados em 9A104.
 
@@ -230,7 +230,7 @@ d. Instrumentos de corte, exceto os especificados em 1A008.b., e ferramentas de 
 
 a. Diâmetro interior compreendido entre 75 mm e 400 mm; e
 
-b. Fabricadas com os «materiais fibrosos ou filamentosos» especificados em 1C010.a. ou b. ou 1C210.a. ou com materiais de carbono pré-impregnados especificados em 1C210.c.
+b. Fabricadas com os "materiais fibrosos ou filamentosos" especificados em 1C010.a. ou b. ou 1C210.a. ou com materiais de carbono pré-impregnados especificados em 1C210.c.
 
 1A225Catalisadores platinados especialmente concebidos ou preparados para promover a reação de permuta isotópica do hidrogénio entre o hidrogénio e a água, para a recuperação de trítio da água pesada ou para a produção de água pesada.
 
@@ -242,27 +242,27 @@ b. Estarem concebidos para ser utilizados em colunas de destilação de vácuo.
 
 1A227Janelas de alta densidade (vidro de chumbo ou outro) de proteção contra radiações, com todas as seguintes características, e caixilhos especialmente concebidos para essas janelas:
 
-a. «Zona fria» de dimensão superior a 0,09 m^2^;
+a. ‘Zona fria’ de dimensão superior a 0,09 m^2^;
 
 b. Densidade superior a 3 g/cm^3^; e
 
 c. Espessura igual ou superior a 100 mm.
 
-*Em 1A227, o termo «zona fria» designa a zona de observação da janela exposta ao menor nível de radiações no caso da aplicação de projeto.*
+*Em 1A227, o termo ‘zona fria’ designa a zona de observação da janela exposta ao menor nível de radiações no caso da aplicação de projeto.*
 
-1B001Equipamentos para a produção ou inspeção de estruturas ou laminados «compósitos» especificados em 1A002 ou «materiais fibrosos ou filamentosos» especificados em 1C010 e componentes e acessórios especialmente concebidos para esses equipamentos:
+1B001Equipamentos para a produção ou inspeção de estruturas ou laminados "compósitos" especificados em 1A002 ou "materiais fibrosos ou filamentosos" especificados em 1C010 e componentes e acessórios especialmente concebidos para esses equipamentos:
 
 *N.B.* *VER TAMBÉM 1B101 e 1B201.*
 
-a. Máquinas de bobinar filamentos em que os movimentos de posicionamento, enrolamento e bobinagem das fibras sejam coordenados e programados em três ou mais eixos de «posicionamento do servo primário», especialmente concebidas para o fabrico de estruturas ou laminados «compósitos» a partir de «materiais fibrosos ou filamentosos»;
+a. Máquinas de bobinar filamentos em que os movimentos de posicionamento, enrolamento e bobinagem das fibras sejam coordenados e programados em três ou mais eixos de ‘posicionamento do servo primário’, especialmente concebidas para o fabrico de estruturas ou laminados "compósitos" a partir de "materiais fibrosos ou filamentosos";
 
-b. «Máquinas para a colocação de bandas» em que os movimentos de posicionamento e colocação das bandas ou folhas sejam coordenados e programados em cinco ou mais eixos de «posicionamento do servo primário», especialmente concebidas para o fabrico de estruturas «compósitas» de células ou «mísseis»;
+b. ‘Máquinas para a colocação de bandas’ em que os movimentos de posicionamento e colocação das bandas ou folhas sejam coordenados e programados em cinco ou mais eixos de ‘posicionamento do servo primário’, especialmente concebidas para o fabrico de estruturas "compósitas" de células ou ‘mísseis’;
 
-*Nota*: *Em 1B001.b., por «mísseis» entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados.*
+*Nota*: *Em 1B001.b., por ‘mísseis’ entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados.*
 
-*Para efeitos de 1B001.b., as «máquinas para a colocação de bandas» têm capacidade para colocar uma ou mais «bandas de filamentos» limitadas a larguras superiores a 25,4 mm e inferiores ou iguais a 304,8 mm, e cortar e reiniciar camadas individuais de «bandas de filamentos» durante o processo de colocação.*
+*Para efeitos de 1B001.b., as ‘máquinas para a colocação de bandas’ têm capacidade para colocar uma ou mais ‘bandas de filamentos’ limitadas a larguras superiores a 25,4 mm e inferiores ou iguais a 304,8 mm, e cortar e reiniciar camadas individuais de ‘bandas de filamentos’ durante o processo de colocação.*
 
-c. Máquinas de tecer multidirecionais e multidimensionais ou máquinas de entrelaçar, incluindo adaptadores e conjuntos de modificação, especialmente concebidos ou modificados para tecer, entrelaçar ou entrançar fibras destinadas a estruturas «compósitas»;
+c. Máquinas de tecer multidirecionais e multidimensionais ou máquinas de entrelaçar, incluindo adaptadores e conjuntos de modificação, especialmente concebidos ou modificados para tecer, entrelaçar ou entrançar fibras destinadas a estruturas "compósitas";
 
 *Para efeitos de 1B001.c., a técnica de entrelaçamento inclui a tricotagem.*
 
@@ -278,19 +278,19 @@ d. Equipamentos especialmente concebidos ou adaptados para o fabrico de fibras d
 
 e. Equipamentos para a produção dos pré-impregnados especificados em 1C010.e. pelo método da fusão a quente;
 
-f. Equipamentos para a inspeção não destrutiva especialmente concebidos para materiais «compósitos», como se segue:
+f. Equipamentos para a inspeção não destrutiva especialmente concebidos para materiais "compósitos", como se segue:
 
 1. Sistemas de tomografia por raios X para inspeção tridimensional de defeitos;
 
 2. Máquinas de ensaio ultrassónicas de controlo numérico em que os movimentos de posicionamento dos transmissores ou dos recetores sejam simultaneamente coordenados e programados em quatro ou mais eixos por forma a acompanhar os contornos tridimensionais da componente a inspecionar;
 
-g. «Máquinas para a colocação de cabos de fibras (*tows*)» em que os movimentos de posicionamento e colocação dos cabos de fibras (*tows*) sejam coordenados e programados em dois ou mais eixos de «posicionamento do servo primário», especialmente concebidas para o fabrico de estruturas «compósitas» de células ou «mísseis».
+g. ‘Máquinas para a colocação de cabos de fibras (tows)’ em que os movimentos de posicionamento e colocação dos cabos de fibras (tows) sejam coordenados e programados em dois ou mais eixos de ‘posicionamento do servo primário’, especialmente concebidas para o fabrico de estruturas "compósitas" de células ou ‘mísseis’.
 
-*Para efeitos de 1B001.g., as «máquinas para a colocação de cabos de fibras (tows)» têm a possibilidade de colocar uma ou mais «bandas de filamentos» com larguras inferiores ou iguais a 25,4 mm e a cortar e reiniciar cursos individuais de «banda de filamentos» durante o processo de colocação.*
+*Para efeitos de 1B001.g., as ‘máquinas para a colocação de cabos de fibras (tows)’ têm a possibilidade de colocar uma ou mais ‘bandas de filamentos’ com larguras inferiores ou iguais a 25,4 mm e a cortar e reiniciar cursos individuais de ‘banda de filamentos’ durante o processo de colocação.*
 
-*1.* *Para efeitos de 1B001, os eixos de «posicionamento do servo primário» controlam, através de programas informáticos, a posição espacial do efetor terminal (isto é, a cabeça) em relação à peça a trabalhar, de modo a dar-lhe uma orientação e direção corretas para a realização do processo pretendido.*
+*1.* *Para efeitos de 1B001, os eixos de ‘posicionamento do servo primário’ controlam, através de programas informáticos, a posição espacial do efetor terminal (isto é, a cabeça) em relação à peça a trabalhar, de modo a dar-lhe uma orientação e direção corretas para a realização do processo pretendido.*
 
-*2.* *Para efeitos de 1B001, uma «banda de filamentos» é uma largura contínua única de bandas, cabos de fibras ou fibras total ou parcialmente impregnados de resina. As «bandas de filamentos» total ou parcialmente impregnadas de resina incluem as que são revestidas com pó seco termoadesivo.*
+*2.* *Para efeitos de 1B001, uma ‘banda de filamentos’ é uma largura contínua única de bandas, cabos de fibras ou fibras total ou parcialmente impregnados de resina. As ‘bandas de filamentos’ total ou parcialmente impregnadas de resina incluem as que são revestidas com pó seco termoadesivo.*
 
 1B002Equipamentos concebidos para produzir materiais a partir de pós ou partículas de ligas metálicas, com todas as seguintes características:
 
@@ -300,25 +300,25 @@ b. Especialmente concebidos para um dos processos especificados em 1C002.c.2.
 
 *N.B.* *VER TAMBÉM 1B102.*
 
-1B003Ferramentas, matrizes, moldes ou dispositivos de fixação, para «enformação superplástica» ou «soldadura por difusão» de titânio, alumínio ou ligas destes metais, especialmente concebidos para o fabrico de qualquer dos seguintes elementos:
+1B003Ferramentas, matrizes, moldes ou dispositivos de fixação, para "enformação superplástica" ou "soldadura por difusão" de titânio, alumínio ou ligas destes metais, especialmente concebidos para o fabrico de qualquer dos seguintes elementos:
 
 a. Células ou estruturas aeroespaciais;
 
-b. Motores «aeronáuticos» ou aeroespaciais; ou
+b. Motores "aeronáuticos" ou aeroespaciais; ou
 
 c. Componentes especialmente concebidos para as estruturas especificadas em 1B003.a. ou para os motores especificados em 1B003.b.
 
-1B101Equipamentos, que não os especificados em 1B001, para a «produção» de materiais compósitos estruturais; e componentes e acessórios especialmente concebidos para esses equipamentos:
+1B101Equipamentos, que não os especificados em 1B001, para a "produção" de materiais compósitos estruturais; e componentes e acessórios especialmente concebidos para esses equipamentos:
 
 *N.B.* *VER TAMBÉM 1B201.*
 
 *Nota*: *Os componentes e acessórios especificados em 1B101 compreendem moldes, mandris, matrizes, dispositivos de fixação e ferramentas para a compressão, cura, vazamento, sinterização ou soldadura de pré-formas de estruturas e laminados compósitos e respetivos produtos.*
 
-a. Máquinas de bobinar filamentos ou máquinas de colocação de fibras em que os movimentos de posicionamento, enrolamento e bobinagem das fibras possam ser coordenados e programados em três ou mais eixos, concebidas para o fabrico de estruturas ou laminados compósitos a partir de «materiais fibrosos ou filamentosos», bem como os respetivos comandos de coordenação e de programação;
+a. Máquinas de bobinar filamentos ou máquinas de colocação de fibras em que os movimentos de posicionamento, enrolamento e bobinagem das fibras possam ser coordenados e programados em três ou mais eixos, concebidas para o fabrico de estruturas ou laminados compósitos a partir de "materiais fibrosos ou filamentosos", bem como os respetivos comandos de coordenação e de programação;
 
-b. Máquinas para a colocação de bandas em que os movimentos de posicionamento e colocação das bandas e folhas possam ser coordenados e programados em dois ou mais eixos, concebidas para o fabrico de estruturas compósitas de células e «mísseis»;
+b. Máquinas para a colocação de bandas em que os movimentos de posicionamento e colocação das bandas e folhas possam ser coordenados e programados em dois ou mais eixos, concebidas para o fabrico de estruturas compósitas de células e "mísseis";
 
-c. Equipamentos concebidos ou modificados para a «produção» de «materiais fibrosos ou filamentosos», como se segue:
+c. Equipamentos concebidos ou modificados para a "produção" de "materiais fibrosos ou filamentosos", como se segue:
 
 1. Equipamentos para a conversão de fibras poliméricas (por exemplo, poliacrilonitrilo, rayon ou policarbossilano), incluindo equipamentos especiais para a estiragem das fibras durante o aquecimento;
 
@@ -330,13 +330,13 @@ d. Equipamentos concebidos ou modificados para tratamentos especiais da superfí
 
 *Nota*: *1B101.d. abrange cilindros, estiradores, equipamentos de revestimento, equipamentos de corte e clicker dies.*
 
-1B102«Equipamento de produção» de pós metálicos, salvo o especificado em 1B002, e respetivos componentes, como se segue:
+1B102"Equipamento de produção" de pós metálicos, salvo o especificado em 1B002, e respetivos componentes, como se segue:
 
 *N.B.* *VER TAMBÉM 1B115.b.*
 
-a. «Equipamento de produção» de pós metálicos utilizável para a «produção», em ambiente controlado, dos materiais esferulados, esferoidais ou atomizados especificados em 1C011.a., 1C011.b., 1C111.a.1., 1C111.a.2. ou na Lista de Material de Guerra.
+a. "Equipamento de produção" de pós metálicos utilizável para a "produção", em ambiente controlado, dos materiais esferulados, esferoidais ou atomizados especificados em 1C011.a., 1C011.b., 1C111.a.1., 1C111.a.2. ou na Lista de Material de Guerra.
 
-b. Componentes especialmente concebidos para o «equipamento de produção» especificado em 1B002 ou 1B102.a.
+b. Componentes especialmente concebidos para o "equipamento de produção" especificado em 1B002 ou 1B102.a.
 
 *Nota*: *1B102 abrange:*
 
@@ -344,19 +344,19 @@ a. *Geradores de plasma (jato de arco elétrico de alta frequência) utilizávei
 
 b. *Equipamento de eletroexplosão utilizável para a obtenção de pós metálicos esferulados ou atomizados, com organização do processo em ambiente árgon-água;*
 
-c. *Equipamento utilizável para a «produção» de pó de alumínio esferulado por pulverização de massa fundida em atmosfera inerte (por exemplo, azoto).*
+c. *Equipamento utilizável para a "produção" de pó de alumínio esferulado por pulverização de massa fundida em atmosfera inerte (por exemplo, azoto).*
 
 1B115Equipamentos, que não os especificados em 1B002 ou 1B102, para a produção de propelentes e seus constituintes e componentes especialmente concebidos para esses equipamentos, como se segue:
 
-a. «Equipamento de produção» para a «produção», o manuseamento ou ensaios de receção dos propelentes líquidos ou seus constituintes especificados em 1C011.a., 1C011.b., 1C111 ou na Lista de Material de Guerra;
+a. "Equipamento de produção" para a "produção", o manuseamento ou ensaios de receção dos propelentes líquidos ou seus constituintes especificados em 1C011.a., 1C011.b., 1C111 ou na Lista de Material de Guerra;
 
-b. «Equipamento de produção» para «produção», manuseamento, mistura, cura, vazamento, prensagem, maquinagem, extrusão ou ensaios de receção dos propelentes sólidos ou seus constituintes especificados em 1C011.a., 1C011.b., 1C111 ou na Lista de Material de Guerra.
+b. "Equipamento de produção" para "produção", manuseamento, mistura, cura, vazamento, prensagem, maquinagem, extrusão ou ensaios de receção dos propelentes sólidos ou seus constituintes especificados em 1C011.a., 1C011.b., 1C111 ou na Lista de Material de Guerra.
 
 *Nota*: *1B115.b. não abrange os misturadores descontínuos, os misturadores contínuos nem os moinhos de jato de fluido. Para o controlo de misturadores descontínuos, misturadores contínuos e moinhos de jato de fluido, ver 1B117, 1B118 e 1B119.*
 
 *Nota 1*: *No que se refere ao equipamento especialmente concebido para a produção de material de guerra, ver a Lista de Material de Guerra.*
 
-*Nota 2:* *1B115 não abrange o equipamento para a «produção», o manuseamento e os ensaios de receção do carboneto de boro.*
+*Nota 2*: *1B115 não abrange o equipamento para a "produção", o manuseamento e os ensaios de receção do carboneto de boro.*
 
 1B116Tubeiras especialmente concebidas para a produção de materiais por processos pirolíticos, formados em moldes, mandris ou outros substratos, a partir de gases precursores que se decomponham a temperaturas entre 1 573 K (1 300 °C) e 3 173 K (2 900 °C), sob pressões de 130 Pa a 20 kPa.
 
@@ -368,9 +368,9 @@ b. Dotados de controlo da temperatura da câmara de mistura;
 
 c. Capacidade volumétrica total igual ou superior a 110 litros; e
 
-d. Pelo menos uma «pá misturadora/malaxadora» excêntrica.
+d. Pelo menos uma ‘pá misturadora/malaxadora’ excêntrica.
 
-*Nota*: *Em 1B117.d., o termo «pá misturadora/malaxadora» não se refere a desaglomeradores ou molinetes.*
+*Nota*: *Em 1B117.d., o termo ‘pá misturadora/malaxadora’ não se refere a desaglomeradores ou molinetes.*
 
 1B118Misturadores contínuos com todas as características a seguir indicadas, e componentes especialmente concebidos para os mesmos:
 
@@ -396,7 +396,7 @@ a. Máquinas de bobinar filamentos com todas as seguintes características:
 
 1. Movimentos de posicionamento, enrolamento e bobinagem das fibras coordenados e programados em dois ou mais eixos;
 
-2. Especialmente concebidas para o fabrico de estruturas ou laminados compósitos a partir de «materiais fibrosos ou filamentosos»; e
+2. Especialmente concebidas para o fabrico de estruturas ou laminados compósitos a partir de "materiais fibrosos ou filamentosos"; e
 
 3. Com capacidade para bobinar tubos cilíndricos de diâmetro interior compreendido entre 75 mm e 650 mm e comprimento igual ou superior a 300 mm;
 
@@ -416,7 +416,7 @@ b. *Cujas fontes e coletores de iões se situem no interior do campo magnético,
 
 1B228Colunas de destilação criogénica do hidrogénio com todas as seguintes características:
 
-a. Concebidas para funcionamento a temperaturas interiores iguais ou inferiores a 35 K (– 238 °C);
+a. Concebidas para funcionamento a temperaturas interiores iguais ou inferiores a 35 K (- 238 °C);
 
 b. Concebidas para funcionamento a pressões interiores compreendidas entre 0,5 e 5 MPa;
 
@@ -426,9 +426,9 @@ c. Construídas:
 
 2. Em materiais equivalentes que sejam simultaneamente criogénicos e compatíveis com o hidrogénio (H2); e
 
-d. De diâmetro interior igual ou superior a 30 cm e «comprimento efetivo» igual ou superior a 4 m.
+d. De diâmetro interior igual ou superior a 30 cm e ‘comprimento efetivo’ igual ou superior a 4 m.
 
-*Em 1B228, por «comprimento efetivo» entende-se a altura ativa do material de enchimento numa coluna de enchimento ou a altura ativa das placas internas do contactor numa coluna do tipo de placas.*
+*Em 1B228, por ‘comprimento efetivo’ entende-se a altura ativa do material de enchimento numa coluna de enchimento ou a altura ativa das placas internas do contactor numa coluna do tipo de placas.*
 
 1B230Bombas capazes de garantir a circulação de soluções concentradas ou diluídas do catalisador amida de potássio em amoníaco líquido (KNH2/NH3), com todas as seguintes características:
 
@@ -448,13 +448,13 @@ a. Instalações para a produção, recuperação, extração, concentração ou
 
 b. Equipamento para instalações de trítio, como se segue:
 
-1. Unidades de refrigeração a hidrogénio ou hélio capazes de arrefecer até temperaturas iguais ou inferiores a 23 K (– 250 °C), com capacidade de refrigeração superior a 150 W;
+1. Unidades de refrigeração a hidrogénio ou hélio capazes de arrefecer até temperaturas iguais ou inferiores a 23 K (- 250 °C), com capacidade de refrigeração superior a 150 W;
 
 2. Sistemas de armazenagem ou de purificação de isótopos de hidrogénio que utilizem hidretos metálicos como meio de armazenagem ou de purificação.
 
 1B232Turboexpansores ou conjuntos turboexpansor-compressor com ambas as seguintes características:
 
-a. Concebidos para funcionamento com uma temperatura de saída igual ou inferior a 35 K (– 238 °C); e
+a. Concebidos para funcionamento com uma temperatura de saída igual ou inferior a 35 K (- 238 °C); e
 
 b. Concebidos para um caudal de hidrogénio gasoso igual ou superior a 1 000 kg/h.
 
@@ -528,9 +528,9 @@ d. *Absorventes planos fabricados em ferrite sinterizada com todas as seguintes 
 
 2. *Temperatura máxima de funcionamento de 548 K (275 °C) ou inferior;*
 
-e. *Absorventes planos sem perdas magnéticas e fabricados a partir de matérias plásticas de «espuma de células abertas» com uma densidade igual ou inferior a 0,15 g/cm^3^.*
+e. *Absorventes planos sem perdas magnéticas e fabricados a partir de matérias plásticas de ‘espuma de células abertas’ com uma densidade igual ou inferior a 0,15 g/cm^3^.*
 
-*«As espumas de células abertas» são materiais flexíveis e porosos, de estrutura interna aberta à atmosfera. As «espumas de células abertas» são também conhecidas como espumas reticuladas.*
+*‘As espumas de células abertas’ são materiais flexíveis e porosos, de estrutura interna aberta à atmosfera. As ‘espumas de células abertas’ são também conhecidas como espumas reticuladas.*
 
 *Nota 2*: *Nada na nota 1 a 1C001.a. isenta os materiais magnéticos de garantir a absorção quando contidos em tintas.*
 
@@ -538,11 +538,11 @@ b. Materiais não transparentes à luz visível e especialmente concebidos para 
 
 *Nota*: *1C001.b. não abrange os materiais especialmente concebidos ou formulados para qualquer das seguintes aplicações:*
 
-a. *Marcação a «laser» de polímeros; ou*
+a. *Marcação a "laser" de polímeros; ou*
 
-b. *Soldadura a «laser» de polímeros.*
+b. *Soldadura a "laser" de polímeros.*
 
-c. Materiais poliméricos intrinsecamente condutores, de «condutividade elétrica global» superior a 10 000 S/m (Siemens por metro) ou «resistividade superficial» inferior a 100 ohms/m^2^, à base de qualquer dos seguintes polímeros:
+c. Materiais poliméricos intrinsecamente condutores, de ‘condutividade elétrica global’ superior a 10 000 S/m (Siemens por metro) ou ‘resistividade superficial’ inferior a 100 ohms/m^2^, à base de qualquer dos seguintes polímeros:
 
 1. Polianilina;
 
@@ -556,7 +556,7 @@ c. Materiais poliméricos intrinsecamente condutores, de «condutividade elétri
 
 *Nota*: *1C001.c. não abrange materiais em forma líquida.*
 
-*A «condutividade elétrica global» e a «resistividade superficial» devem ser determinadas de acordo com a norma ASTM D-257 ou equivalentes nacionais.*
+*A ‘condutividade elétrica global’ e a ‘resistividade superficial’ devem ser determinadas de acordo com a norma ASTM D-257 ou equivalentes nacionais.*
 
 1C002Ligas metálicas, pós de ligas metálicas ou materiais ligados, como se segue:
 
@@ -566,9 +566,9 @@ c. Materiais poliméricos intrinsecamente condutores, de «condutividade elétri
 
 *1.* *As ligas metálicas abrangidas por 1C002 são ligas com uma percentagem mássica do metal indicado maior do que a de qualquer outro elemento.*
 
-*2.* *A «vida útil à rotura sob tensão» deve ser medida de acordo com a norma ASTM E-139 ou com equivalentes nacionais.*
+*2.* *A ‘vida útil à rotura sob tensão’ deve ser medida de acordo com a norma ASTM E-139 ou com equivalentes nacionais.*
 
-*3.* *A «resistência à fadiga de baixo ciclo» deve ser medida de acordo com a norma ASTM E-606 «Recommended Practice for Constant-Amplitude Low-Cycle Fatigue Testing» (Método recomendado para o ensaio à fadiga de baixo ciclo a amplitude constante) ou com equivalentes nacionais. O ensaio deve ser axial, com uma razão de tensões média igual a 1 e um coeficiente de concentração de tensões (Kt) igual a 1. A razão de tensões média define-se como sendo a diferença entre as tensões máxima e mínima dividida pela tensão máxima.*
+*3.* *A ‘resistência à fadiga de baixo ciclo’ deve ser medida de acordo com a norma ASTM E-606 ‘Recommended Practice for Constant-Amplitude Low-Cycle Fatigue Testing’ (Método recomendado para o ensaio à fadiga de baixo ciclo a amplitude constante) ou com equivalentes nacionais. O ensaio deve ser axial, com uma razão de tensões média igual a 1 e um coeficiente de concentração de tensões (Kt) igual a 1. A razão de tensões média define-se como sendo a diferença entre as tensões máxima e mínima dividida pela tensão máxima.*
 
 a. Aluminetos, como se segue:
 
@@ -580,21 +580,21 @@ b. Ligas metálicas, como se segue, obtidas a partir dos pós ou partículas esp
 
 1. Ligas de níquel com qualquer das seguintes características:
 
-a. «Vida útil à rotura sob tensão» igual ou superior a 10 000 horas, a 923 K (650 °C) e a uma tensão de 676 MPa; ou
+a. ‘Vida útil à rotura sob tensão’ igual ou superior a 10 000 horas, a 923 K (650 °C) e a uma tensão de 676 MPa; ou
 
-b. «Resistência à fadiga de baixo ciclo» igual ou superior a 10 000 ciclos, a 823 K (550 °C) e a uma tensão máxima de 1 095 MPa;
+b. ‘Resistência à fadiga de baixo ciclo’ igual ou superior a 10 000 ciclos, a 823 K (550 °C) e a uma tensão máxima de 1 095 MPa;
 
 2. Ligas de nióbio com qualquer das seguintes características:
 
-a. «Vida útil à rotura sob tensão» igual ou superior a 10 000 horas, a 1 073 K (800 °C) e a uma tensão de 400 MPa; ou
+a. ‘Vida útil à rotura sob tensão’ igual ou superior a 10 000 horas, a 1 073 K (800 °C) e a uma tensão de 400 MPa; ou
 
-b. «Resistência à fadiga de baixo ciclo» igual ou superior a 10 000 ciclos, a 973 K (700 °C) e a uma tensão máxima de 700 MPa;
+b. ‘Resistência à fadiga de baixo ciclo’ igual ou superior a 10 000 ciclos, a 973 K (700 °C) e a uma tensão máxima de 700 MPa;
 
 3. Ligas de titânio com qualquer das seguintes características:
 
-a. «Vida útil à rotura sob tensão» igual ou superior a 10 000 horas, a 723 K (450 °C) e a uma tensão de 200 MPa; ou
+a. ‘Vida útil à rotura sob tensão’ igual ou superior a 10 000 horas, a 723 K (450 °C) e a uma tensão de 200 MPa; ou
 
-b. «Resistência à fadiga de baixo ciclo» igual ou superior a 10 000 ciclos, a 723 K (450 °C) e a uma tensão máxima de 400 MPa;
+b. ‘Resistência à fadiga de baixo ciclo’ igual ou superior a 10 000 ciclos, a 723 K (450 °C) e a uma tensão máxima de 400 MPa;
 
 4. Ligas de alumínio com qualquer das seguintes características:
 
@@ -626,21 +626,21 @@ e. Ligas de magnésio (Mg-Al-X ou Mg-X-Al);
 
 2. Obtidos, em atmosfera controlada, por qualquer dos seguintes processos:
 
-a. «Atomização sob vácuo»;
+a. ‘Atomização sob vácuo’;
 
-b. «Atomização por gás»;
+b. ‘Atomização por gás’;
 
-c. «Atomização centrífuga»;
+c. ‘Atomização centrífuga’;
 
-d. «Solidificação rápida»;
+d. ‘Solidificação rápida’;
 
-e. «Solidificação em rotação com enregelamento» e «cominuição»;
+e. ‘Solidificação em rotação com enregelamento’ e ‘cominuição’;
 
-f. «Solidificação em extração com enregelamento» e «cominuição»;
+f. ‘Solidificação em extração com enregelamento’ e ‘cominuição’;
 
-g. «Obtenção de ligas por meios mecânicos»; ou
+g. ‘Obtenção de ligas por meios mecânicos’; ou
 
-h. «Atomização por plasma»; e
+h. ‘Atomização por plasma’; e
 
 3. Capazes de formar os materiais especificados em 1C002.a. ou 1C002.b.;
 
@@ -652,31 +652,31 @@ d. Materiais ligados, com todas as seguintes características:
 
 3. Obtidos em ambiente controlado por qualquer dos seguintes métodos:
 
-a. «Solidificação rápida»;
+a. ‘Solidificação rápida’;
 
-b. «Solidificação em rotação com enregelamento»; ou
+b. ‘Solidificação em rotação com enregelamento’; ou
 
-c. «Solidificação em extração com enregelamento».
+c. ‘Solidificação em extração com enregelamento’.
 
-*1.* *«Atomização sob vácuo» — Processo de redução de um fluxo de metal fundido a gotículas de diâmetro igual ou inferior a 500 micrómetros, pela evolução rápida de um gás dissolvido após exposição ao vácuo.*
+*1.* *‘Atomização sob vácuo’ — Processo de redução de um fluxo de metal fundido a gotículas de diâmetro igual ou inferior a 500 μm, pela evolução rápida de um gás dissolvido após exposição ao vácuo.*
 
-*2.* *«Atomização por gás» — Processo destinado a transformar o vazamento de uma liga metálica fundida em gotículas de diâmetro igual ou inferior a 500 micrómetros, por meio de uma corrente gasosa a alta pressão.*
+*2.* *‘Atomização por gás’ — Processo destinado a transformar o vazamento de uma liga metálica fundida em gotículas de diâmetro igual ou inferior a 500 μm, por meio de uma corrente gasosa a alta pressão.*
 
-*3.* *«Atomização centrífuga» — Processo destinado a reduzir um fluxo ou um banho de metal fundido em gotículas de diâmetro igual ou inferior a 500 micrómetros, por ação de força centrífuga.*
+*3.* *‘Atomização centrífuga’ — Processo destinado a reduzir um fluxo ou um banho de metal fundido em gotículas de diâmetro igual ou inferior a 500 μm, por ação de força centrífuga.*
 
-*4.* *«Solidificação rápida» — Processo destinado a «solidificar rapidamente» um fluxo de metal fundido que colide com um bloco refrigerado para obter um produto sob a forma de flocos.*
+*4.* *‘Solidificação rápida’ — Processo destinado a ‘solidificar rapidamente’ um fluxo de metal fundido que colide com um bloco refrigerado para obter um produto sob a forma de flocos.*
 
-*5.* *«Solidificação em rotação com enregelamento» — Processo destinado a «solidificar rapidamente» um fluxo de metal fundido que colide com um bloco rotativo refrigerado, para obter um produto sob a forma de flocos, tiras ou varas.*
+*5.* *‘Solidificação em rotação com enregelamento’ — Processo destinado a ‘solidificar rapidamente’ um fluxo de metal fundido que colide com um bloco rotativo refrigerado, para obter um produto sob a forma de flocos, tiras ou varas.*
 
-*6.* *«Cominuição» — Processo de redução de um material a partículas, por trituração ou moagem.*
+*6.* *‘Cominuição’ — Processo de redução de um material a partículas, por trituração ou moagem.*
 
-*7.* *«Solidificação em extração com enregelamento» — Processo destinado a «solidificar rapidamente» e a extrair um produto ligado em forma de tira pela introdução de um pequeno segmento de um bloco rotativo refrigerado no banho de uma liga metálica fundida.*
+*7.* *‘Solidificação em extração com enregelamento’ — Processo destinado a ‘solidificar rapidamente’ e a extrair um produto ligado em forma de tira pela introdução de um pequeno segmento de um bloco rotativo refrigerado no banho de uma liga metálica fundida.*
 
-*8.* *«Obtenção de ligas por meios mecânicos» — Processo de obtenção de ligas resultante da ligação, fratura e nova ligação de pós elementares e de pós de ligas-mãe, por impacto mecânico. Podem incorporar-se partículas não metálicas na liga recorrendo à adição de pós apropriados.*
+*8.* *‘Obtenção de ligas por meios mecânicos’ — Processo de obtenção de ligas resultante da ligação, fratura e nova ligação de pós elementares e de pós de ligas-mãe, por impacto mecânico. Podem incorporar-se partículas não metálicas na liga recorrendo à adição de pós apropriados.*
 
-*9.* *«Atomização por plasma» — Processo destinado a transformar um vazamento ou metal sólido em gotículas com um diâmetro igual ou inferior a 500 μm mediante a utilização de tochas de plasma num ambiente de gás inerte.*
+*9.* *‘Atomização por plasma’ — Processo destinado a transformar um vazamento ou metal sólido em gotículas com um diâmetro igual ou inferior a 500 μm mediante a utilização de tochas de plasma num ambiente de gás inerte.*
 
-*10.* *«Solidificar rapidamente» — Processo que envolve a solidificação de um material fundido a velocidades de arrefecimento superiores a 1 000 K/s.*
+*10.* *‘Solidificar rapidamente’ — Processo que envolve a solidificação de um material fundido a velocidades de arrefecimento superiores a 1 000 K/s.*
 
 1C003Metais magnéticos, de todos os tipos e em todas as formas, com qualquer das seguintes características:
 
@@ -690,7 +690,7 @@ b. Ligas magnetostritivas com qualquer das seguintes características:
 
 2. Fator de acoplamento magnetomecânico (k) superior a 0,8; ou
 
-c. Bandas de liga amorfa ou «nanocristalina» com todas as seguintes características:
+c. Bandas de liga amorfa ou ‘nanocristalina’ com todas as seguintes características:
 
 1. No mínimo, 75 %, em massa, de ferro, cobalto ou níquel;
 
@@ -702,9 +702,9 @@ a. Espessura igual ou inferior a 0,02 mm; ou
 
 b. Resistividade elétrica igual ou superior a 2 × 10^–4^ ohm cm.
 
-*Por materiais «nanocristalinos», em 1C003.c., entendem-se os materiais com cristais de granulometria igual ou inferior a 50 nm, determinada por difração aos raios X.*
+*Por materiais ‘nanocristalinos’, em 1C003.c., entendem-se os materiais com cristais de granulometria igual ou inferior a 50 nm, determinada por difração aos raios X.*
 
-1C004Ligas de urânio e titânio ou ligas de tungsténio com «matriz» à base de ferro, níquel ou cobre, com todas as seguintes características:
+1C004Ligas de urânio e titânio ou ligas de tungsténio com "matriz" à base de ferro, níquel ou cobre, com todas as seguintes características:
 
 a. Densidade superior a 17,5 g/cm^3^;
 
@@ -714,23 +714,23 @@ c. Tensão de rotura à tração superior a 1 270 MPa; e
 
 d. Alongamento superior a 8 %.
 
-1C005Condutores de materiais «compósitos»«supercondutores», com comprimentos superiores a 100 m ou massa superior a 100 g, como se segue:
+1C005Condutores de materiais "compósitos" "supercondutores", com comprimentos superiores a 100 m ou massa superior a 100 g, como se segue:
 
-a. «Compósitos»«supercondutores» com um ou mais «filamentos» de nióbio-titânio, com todas as seguintes características:
+a. "Compósitos" "supercondutores" com um ou mais ‘filamentos’ de nióbio-titânio, com todas as seguintes características:
 
-1. Integrados numa «matriz» que não seja de cobre ou de uma mistura à base de cobre; e
+1. Integrados numa "matriz" que não seja de cobre ou de uma mistura à base de cobre; e
 
-2. Com uma secção transversal de área inferior a 0,28 × 10^–4^ mm^2^ (6 μm de diâmetro no caso de «filamentos» de secção circular);
+2. Com uma secção transversal de área inferior a 0,28 × 10^–4^ mm^2^ (6 μm de diâmetro no caso de ‘filamentos’ de secção circular);
 
-b. Condutores de materiais «compósitos»«supercondutores», constituídos por um ou mais «filamentos»«supercondutores» que não sejam de nióbio-titânio, com todas as seguintes características:
+b. Condutores de materiais "compósitos" "supercondutores", constituídos por um ou mais ‘filamentos’ "supercondutores" que não sejam de nióbio-titânio, com todas as seguintes características:
 
-1. «Temperatura crítica», a indução magnética nula, superior a 9,85 K (– 263,31 °C); e
+1. "Temperatura crítica", a indução magnética nula, superior a 9,85 K (– 263,31 °C); e
 
-2. Que permaneçam no estado «supercondutor» à temperatura de 4,2 K (– 268,96 °C), quando expostos a um campo magnético orientado em qualquer direção perpendicular ao eixo longitudinal do condutor e correspondente a uma indução magnética de 12 T com uma densidade de corrente crítica superior a 1 750 A/mm^2^ na secção transversal do condutor;
+2. Que permaneçam no estado "supercondutor" à temperatura de 4,2 K (– 268,96 °C), quando expostos a um campo magnético orientado em qualquer direção perpendicular ao eixo longitudinal do condutor e correspondente a uma indução magnética de 12 T com uma densidade de corrente crítica superior a 1 750 A/mm^2^ na secção transversal do condutor;
 
-c. Condutores de materiais «compósitos»«supercondutores», constituídos por um ou mais «filamentos»«supercondutores» que permaneçam no estado «supercondutor» a uma temperatura superior a 115 K (– 158,16 °C).
+c. Condutores de materiais "compósitos" "supercondutores", constituídos por um ou mais ‘filamentos’ "supercondutores" que permaneçam no estado "supercondutor" a uma temperatura superior a 115 K (– 158,16 °C).
 
-*Para efeitos de 1C005, os «filamentos» podem ter a forma de fio, cilindro, película, fita ou banda.*
+*Para efeitos de 1C005, os ‘filamentos’ podem ter a forma de fio, cilindro, película, fita ou banda.*
 
 1C006Fluidos e produtos lubrificantes, como se segue:
 
@@ -772,7 +772,7 @@ d. Perfluoroalcanos;
 
 *Nota*: *1C006.d. não abrange materiais especificados e embalados como medicamentos.*
 
-1C007Pós cerâmicos, materiais «compósitos» de «matriz» cerâmica e «materiais precursores», como se segue:
+1C007Pós cerâmicos, materiais "compósitos" de "matriz" cerâmica e ‘materiais precursores’, como se segue:
 
 *N.B.* *VER TAMBÉM 1C107.*
 
@@ -780,9 +780,9 @@ a. Pós cerâmicos de diboreto de titânio (TiB2) (CAS 12045-63-5), com um total
 
 b. Não utilizado;
 
-c. Materiais «compósitos» de «matriz» cerâmica como se segue:
+c. Materiais "compósitos" de "matriz" cerâmica como se segue:
 
-1. Materiais «compósitos» cerâmicos-cerâmicos com «matriz» de vidro ou de óxidos e reforçados com qualquer dos métodos seguintes:
+1. Materiais "compósitos" cerâmicos-cerâmicos com "matriz" de vidro ou de óxidos e reforçados com qualquer dos métodos seguintes:
 
 a. Fibras contínuas obtidas de qualquer dos seguintes materiais:
 
@@ -790,7 +790,7 @@ a. Fibras contínuas obtidas de qualquer dos seguintes materiais:
 
 2. Si-C-N; ou
 
-*Nota*: *1C007.c.1.a. não abrange «compósitos» que contenham fibras com uma resistência à tração inferior a 700 MPa a 1 273 K (1 000 °C) ou com uma resistência à fluência superior a 1 % de deformação à fluência sob uma solicitação de 100 MPa a 1 273 K (1 000 °C) durante 100 horas.*
+*Nota*: *1C007.c.1.a. não abrange "compósitos" que contenham fibras com uma resistência à tração inferior a 700 MPa a 1 273 K (1 000 °C) ou com uma resistência à fluência superior a 1 % de deformação à fluência sob uma solicitação de 100 MPa a 1 273 K (1 000 °C) durante 100 horas.*
 
 b. Por fibras entende-se tudo o que se segue:
 
@@ -804,13 +804,13 @@ c. Si-Al-O-N; ou
 
 d. Si-O-N; e
 
-2. Com uma «resistência específica à tração» superior a 12,7 × 10^3^m;
+2. Com uma "resistência específica à tração" superior a 12,7 × 10^3^m;
 
-2. Materiais «compósitos» de «matriz» cerâmica, com «matriz» constituída por carbonetos ou nitretos de silício, de zircónio ou de boro;
+2. Materiais "compósitos" de "matriz" cerâmica, com "matriz" constituída por carbonetos ou nitretos de silício, de zircónio ou de boro;
 
 d. Não utilizado;
 
-e. «Materiais precursores» especialmente concebidos para a «produção» de materiais especificados em 1C007.c., como se segue:
+e. ‘Materiais precursores’ especialmente concebidos para a "produção" de materiais especificados em 1C007.c., como se segue:
 
 1. Polidiorganossilanos;
 
@@ -820,7 +820,7 @@ e. «Materiais precursores» especialmente concebidos para a «produção» de m
 
 f. Não utilizado.
 
-*Para efeitos de 1C007, os «materiais precursores» são materiais poliméricos ou metalo-orgânicos para fins especiais utilizados para a «produção» de carboneto de silício, nitreto de silício, ou de materiais cerâmicos com silício, carbono e azoto.*
+*Para efeitos de 1C007, os ‘materiais precursores’ são materiais poliméricos ou metalo-orgânicos para fins especiais utilizados para a "produção" de carboneto de silício, nitreto de silício, ou de materiais cerâmicos com silício, carbono e azoto.*
 
 1C008Polímeros não fluorados, como se segue:
 
@@ -828,15 +828,15 @@ a. Imidas, como se segue:
 
 1. Bismaleimidas;
 
-2. Poliamidimidas aromáticas (PAI) com uma «temperatura de transição vítrea (Tg)» superior a 563 K (290 °C);
+2. Poliamidimidas aromáticas (PAI) com uma ‘temperatura de transição vítrea (Tg)’ superior a 563 K (290 °C);
 
-3. Poli-imidas aromáticas com uma «temperatura de transição vítrea (Tg)» superior a 505 K (232 °C);
+3. Poli-imidas aromáticas com uma ‘temperatura de transição vítrea (Tg)’ superior a 505 K (232 °C);
 
-4. Polieterimidas aromáticas com uma «temperatura de transição vítrea (Tg)» superior a 563 K (290 °C);
+4. Polieterimidas aromáticas com uma ‘temperatura de transição vítrea (Tg)’ superior a 563 K (290 °C);
 
-*Nota*: *1C008.a. abrange substâncias «fusíveis» na forma líquida ou sólida, incluindo resinas, pós, granulados, películas, folhas, fitas ou bandas.*
+*Nota*: *1C008.a. abrange substâncias "fusíveis" na forma líquida ou sólida, incluindo resinas, pós, granulados, películas, folhas, fitas ou bandas.*
 
-*N.B.* *Para poli-imidas aromáticas não «fusíveis» sob a forma de película, folha, banda ou fita, ver 1A003.*
+*N.B.* *Para poli-imidas aromáticas não "fusíveis" sob a forma de película, folha, banda ou fita, ver 1A003.*
 
 b. Não utilizado;
 
@@ -846,11 +846,11 @@ d. Poliarilenocetonas;
 
 e. Poli(sulfuretos de arileno) em que o grupo arileno seja bifenileno, trifenileno ou uma combinação destes grupos;
 
-f. Poli(bifenilenoetersulfona) com uma «temperatura de transição vítrea (Tg)» superior a 563 K (290 °C).
+f. Poli(bifenilenoetersulfona) com uma ‘temperatura de transição vítrea (Tg)’ superior a 563 K (290 °C).
 
-*1.* *A «temperatura de transição vítrea (Tg)» para os materiais termoplásticos especificados em 1C008.a.2. e materiais especificados em 1C008.a.4. e 1C008.f. determina-se pelo método descrito na norma ISO 11357-2:1999 ou em equivalentes nacionais.*
+*1.* *A ‘temperatura de transição vítrea (Tg)’ para os materiais termoplásticos especificados em 1C008.a.2. e materiais especificados em 1C008.a.4. e 1C008.f. determina-se pelo método descrito na norma ISO 11357-2:1999 ou em equivalentes nacionais.*
 
-*2.* *A «temperatura de transição vítrea (Tg)» para os materiais termoestáveis especificados em 1C008.a.2. e os materiais especificados em 1C008.a.3. é determinada pelo método de flexão em 3 pontos descrito na norma ASTM D 7028-07 ou em norma nacional equivalente. O ensaio deve ser realizado utilizando um espécime de ensaio seco que tenha atingido um mínimo de 90 % do grau de cura, tal como especificado na norma ASTM E 2160-04 ou em norma nacional equivalente, e tenha sido curado através da combinação de processos normais de cura e pós-cura que produzem a maior Tg.*
+*2.* *A ‘temperatura de transição vítrea (Tg)’ para os materiais termoestáveis especificados em 1C008.a.2. e os materiais especificados em 1C008.a.3. é determinada pelo método de flexão em 3 pontos descrito na norma ASTM D 7028-07 ou em norma nacional equivalente. O ensaio deve ser realizado utilizando um espécime de ensaio seco que tenha atingido um mínimo de 90 % do grau de cura, tal como especificado na norma ASTM E 2160-04 ou em norma nacional equivalente, e tenha sido curado através da combinação de processos normais de cura e pós-cura que produzem a maior Tg.*
 
 1C009Compostos fluorados não tratados, como se segue:
 
@@ -860,31 +860,31 @@ b. Poli-imidas fluoradas com 10 % em massa, ou mais, de flúor combinado;
 
 c. Elastómeros de fosfazenos fluorados com 30 % em massa, ou mais, de flúor combinado.
 
-1C010«Materiais fibrosos ou filamentosos», como se segue:
+1C010"Materiais fibrosos ou filamentosos", como se segue:
 
 *N.B.* *VER TAMBÉM 1C210 e 9C110.*
 
-*1.* *Para efeitos do cálculo da «resistência específica à tração», «módulo de elasticidade específico» ou peso específico de «materiais fibrosos ou filamentosos» em 1C010.a., 1C010.b., 1C010.c. ou 1C010.e.1.b., a resistência à tração e módulo de elasticidade devem ser determinados utilizando o método A descrito na norma ISO 10618:2004 ou em equivalentes nacionais.*
+*1.* *Para efeitos do cálculo da "resistência específica à tração", "módulo de elasticidade específico" ou peso específico de "materiais fibrosos ou filamentosos" em 1C010.a., 1C010.b., 1C010.c. ou 1C010.e.1.b., a resistência à tração e módulo de elasticidade devem ser determinados utilizando o método A descrito na norma ISO 10618:2004 ou em equivalentes nacionais.*
 
-*2.* *A avaliação da «resistência específica à tração», do «módulo de elasticidade específico» ou do peso específico de «materiais fibrosos ou filamentosos» não unidirecionais (por exemplo, tecidos, emaranhados irregulares e entrançados) em 1C010 deve basear-se nas propriedades mecânicas dos monofilamentos unidirecionais constituintes (por exemplo, monofilamentos, fios, mechas ou cabos de fibras (tows)), antes da transformação em «materiais fibrosos ou filamentosos» não unidirecionais.*
+*2.* *A avaliação da "resistência específica à tração", do "módulo de elasticidade específico" ou do peso específico de "materiais fibrosos ou filamentosos" não unidirecionais (por exemplo, tecidos, emaranhados irregulares e entrançados) em 1C010 deve basear-se nas propriedades mecânicas dos monofilamentos unidirecionais constituintes (por exemplo, monofilamentos, fios, mechas ou cabos de fibras (tows)), antes da transformação em "materiais fibrosos ou filamentosos" não unidirecionais.*
 
-a. «Materiais fibrosos ou filamentosos» orgânicos com todas as seguintes características:
+a. "Materiais fibrosos ou filamentosos" orgânicos com todas as seguintes características:
 
-1. «Módulo de elasticidade específico» superior a 12,7 × 10^6^ m; e
+1. "Módulo de elasticidade específico" superior a 12,7 × 10^6^ m; e
 
-2. «Resistência específica à tração» superior a 23,5 × 10^4^ m;
+2. "Resistência específica à tração" superior a 23,5 × 10^4^ m;
 
 *Nota*: *1C010.a. não abrange o polietileno.*
 
-b. «Materiais fibrosos ou filamentosos» de carbono com todas as seguintes características:
+b. "Materiais fibrosos ou filamentosos" de carbono com todas as seguintes características:
 
-1. «Módulo de elasticidade específico» superior a 14,65 × 10^6^ m; e
+1. "Módulo de elasticidade específico" superior a 14,65 × 10^6^ m; e
 
-2. «Resistência específica à tração» superior a 26,82 × 10^4^ m;
+2. "Resistência específica à tração" superior a 26,82 × 10^4^ m;
 
 *Nota*: *1C010.b. não abrange:*
 
-a. *Os «materiais fibrosos ou filamentosos» destinados à reparação de estruturas ou laminados de «aeronaves civis» com todas as seguintes características:*
+a. *Os "materiais fibrosos ou filamentosos" destinados à reparação de estruturas ou laminados de "aeronaves civis" com todas as seguintes características:*
 
 1. *Área não superior a 1 m^2^;*
 
@@ -892,21 +892,21 @@ a. *Os «materiais fibrosos ou filamentosos» destinados à reparação de estru
 
 3. *Largura superior a 15 mm.*
 
-b. *Os «materiais fibrosos ou filamentosos» de carbono triturados, moídos ou cortados mecanicamente, de comprimento igual ou inferior a 25,0 mm.*
+b. *Os "materiais fibrosos ou filamentosos" de carbono triturados, moídos ou cortados mecanicamente, de comprimento igual ou inferior a 25,0 mm.*
 
-c. «Materiais fibrosos ou filamentosos» inorgânicos com todas as seguintes características:
+c. "Materiais fibrosos ou filamentosos" inorgânicos com todas as seguintes características:
 
 1. Com qualquer das seguintes características:
 
-a. Com teor igual ou superior a 50 %, em massa, de dióxido de silício e com um «módulo de elasticidade específico» superior a 2,54 × 10^6^ m; ou
+a. Com teor igual ou superior a 50 %, em massa, de dióxido de silício e com um "módulo de elasticidade específico" superior a 2,54 × 10^6^ m; ou
 
-b. Não especificado em 1C010.c.1.a. e com um «módulo de elasticidade específico» superior a 5,6 × 10^6^ m; e
+b. Não especificado em 1C010.c.1.a. e com um "módulo de elasticidade específico" superior a 5,6 × 10^6^ m; e
 
 2. Ponto de fusão, de amolecimento, de decomposição ou de sublimação superior a 1 922 K (1 649 °C) em ambiente inerte;
 
 *Nota*: *1C010.c. não abrange:*
 
-a. *Fibras policristalinas, multifásicas e descontínuas de alumina sob a forma de fibras cortadas ou de emaranhados irregulares com teor, em massa, de sílica igual ou superior a 3 % e «módulo de elasticidade específico» inferior a 10×10^6^ m;*
+a. *Fibras policristalinas, multifásicas e descontínuas de alumina sob a forma de fibras cortadas ou de emaranhados irregulares com teor, em massa, de sílica igual ou superior a 3 % e "módulo de elasticidade específico" inferior a 10×10^6^ m;*
 
 b. *Fibras de molibdénio e de ligas de molibdénio;*
 
@@ -914,7 +914,7 @@ c. *Fibras de boro;*
 
 d. *Fibras cerâmicas descontínuas com ponto de fusão, de amolecimento, de decomposição ou de sublimação inferior a 2 043 K (1 770 °C) em ambiente inerte.*
 
-d. «Materiais fibrosos ou filamentosos» com qualquer das seguintes características:
+d. "Materiais fibrosos ou filamentosos" com qualquer das seguintes características:
 
 1. Constituídos por:
 
@@ -922,35 +922,35 @@ a. Polieterimidas especificadas em 1C008.a.; ou
 
 b. Materiais especificados em 1C008.d. a 1C008.f.; ou
 
-2. Constituídos pelos materiais especificados em 1C010.d.1.a. ou 1C010.d.1.b. e «misturados» com outras fibras, especificadas em 1C010.a., 1C010.b. ou 1C010.c.;
+2. Constituídos pelos materiais especificados em 1C010.d.1.a. ou 1C010.d.1.b. e ‘misturados’ com outras fibras, especificadas em 1C010.a., 1C010.b. ou 1C010.c.;
 
-*«Misturados» — Mistura, filamento a filamento, de fibras termoplásticas e fibras de reforço, de modo a obter-se uma «matriz» de mistura de fibras de reforço totalmente fibrosa.*
+*‘Misturados’ — Mistura, filamento a filamento, de fibras termoplásticas e fibras de reforço, de modo a obter-se uma "matriz" de mistura de fibras de reforço totalmente fibrosa.*
 
-e. «Materiais fibrosos ou filamentosos» total ou parcialmente impregnados de resinas ou de breu (pré-impregnados), «materiais fibrosos ou filamentosos» revestidos de metal ou de carbono (pré-formas) ou «pré-formas de fibras de carbono», com todas as seguintes características:
+e. "Materiais fibrosos ou filamentosos" total ou parcialmente impregnados de resinas ou de breu (pré-impregnados), "materiais fibrosos ou filamentosos" revestidos de metal ou de carbono (pré-formas) ou ‘pré-formas de fibras de carbono’, com todas as seguintes características:
 
 1. Com qualquer das seguintes características:
 
-a. «Materiais fibrosos ou filamentosos» inorgânicos especificados em 1C010.c.; ou
+a. "Materiais fibrosos ou filamentosos" inorgânicos especificados em 1C010.c.; ou
 
-b. «Materiais fibrosos ou filamentosos» orgânicos ou de carbono com todas as seguintes características:
+b. "Materiais fibrosos ou filamentosos" orgânicos ou de carbono com todas as seguintes características:
 
-1. «Módulo de elasticidade específico» superior a 10,15 × 10^6^ m; e
+1. "Módulo de elasticidade específico" superior a 10,15 × 10^6^ m; e
 
-2. «Resistência específica à tração» superior a 17,7 × 10^4^ m; e
+2. "Resistência específica à tração" superior a 17,7 × 10^4^ m; e
 
 2. Com qualquer das seguintes características:
 
 a. Resina ou breu especificados em 1C008 ou 1C009.b.;
 
-b. «Temperatura de transição vítrea por Análise Mecânica Dinâmica (DMA Tg)» igual ou superior a 453 K (180 °C) e com uma resina fenólica; ou
+b. ‘Temperatura de transição vítrea por Análise Mecânica Dinâmica (DMA Tg)’ igual ou superior a 453 K (180 °C) e com uma resina fenólica; ou
 
-c. «Temperatura de transição vítrea por Análise Mecânica Dinâmica (DMA Tg)» igual ou superior a 505 K (232 °C) e com uma resina ou breu não especificados em 1C008 ou 1C009.b., e que não seja uma resina fenólica;
+c. ‘Temperatura de transição vítrea por Análise Mecânica Dinâmica (DMA Tg)’ igual ou superior a 505 K (232 °C) e com uma resina ou breu não especificados em 1C008 ou 1C009.b., e que não seja uma resina fenólica;
 
-*Nota 1*: *Os «materiais fibrosos ou filamentosos» revestidos de metal ou de carbono (pré-formas) ou as «pré-formas de fibras de carbono» não impregnados de resinas ou de breu encontram-se especificados como «materiais fibrosos ou filamentosos» em 1C010.a., 1C010.b. ou 1C010.c.*
+*Nota 1:* *Os "materiais fibrosos ou filamentosos" revestidos de metal ou de carbono (pré-formas) ou as ‘pré-formas de fibras de carbono’ não impregnados de resinas ou de breu encontram-se especificados como "materiais fibrosos ou filamentosos" em 1C010.a., 1C010.b. ou 1C010.c.*
 
 *Nota 2*: *1C010.e. não abrange:*
 
-a. *Os «materiais fibrosos ou filamentosos» de carbono impregnados em «matrizes» de resina epoxídica (pré-impregnados), destinados à reparação de estruturas ou laminados de «aeronaves civis», com todas as seguintes características:*
+a. *Os "materiais fibrosos ou filamentosos" de carbono impregnados em "matrizes" de resina epoxídica (pré-impregnados), destinados à reparação de estruturas ou laminados de "aeronaves civis", com todas as seguintes características:*
 
 1. *Área não superior a 1 m^2^;*
 
@@ -958,11 +958,11 @@ a. *Os «materiais fibrosos ou filamentosos» de carbono impregnados em «matriz
 
 3. *Largura superior a 15 mm.*
 
-b. *Os «materiais fibrosos ou filamentosos» de carbono triturados, moídos ou cortados mecanicamente, total ou parcialmente impregnados de resinas ou de breu e de comprimento inferior ou igual a 25,0 mm, quando sejam utilizados uma resina ou breu não especificados em 1C008 ou 1C009.b.*
+b. *Os "materiais fibrosos ou filamentosos" de carbono triturados, moídos ou cortados mecanicamente, total ou parcialmente impregnados de resinas ou de breu e de comprimento inferior ou igual a 25,0 mm, quando sejam utilizados uma resina ou breu não especificados em 1C008 ou 1C009.b.*
 
-*1.* *«Pré-formas de fibras de carbono» — Disposição ordenada de fibras, revestidas ou não, destinada a servir de estrutura de suporte de um componente antes de a «matriz» ser introduzida para a formação de um «compósito».*
+*1.* *‘Pré-formas de fibras de carbono’ — Disposição ordenada de fibras, revestidas ou não, destinada a servir de estrutura de suporte de um componente antes de a "matriz" ser introduzida para a formação de um "compósito".*
 
-*2.* *A «temperatura de transição vítrea por Análise Mecânica Dinâmica (DMA Tg)» para os materiais especificados em 1C010.e. é determinada pelo método descrito na norma ASTM D 7028-07, ou em norma nacional equivalente, num espécime de ensaio seco. No caso dos materiais termocurados, o grau de cura do espécime de ensaio seco deve ser de pelo menos 90 %, como definido na norma ASTM E 2160-04 ou em norma nacional equivalente.*
+*2.* *A ‘temperatura de transição vítrea por Análise Mecânica Dinâmica (DMA Tg)’ para os materiais especificados em 1C010.e. é determinada pelo método descrito na norma ASTM D 7028-07, ou em norma nacional equivalente, num espécime de ensaio seco. No caso dos materiais termocurados, o grau de cura do espécime de ensaio seco deve ser de pelo menos 90 %, como definido na norma ASTM E 2160-04 ou em norma nacional equivalente.*
 
 1C011Metais e compostos, como se segue:
 
@@ -998,15 +998,15 @@ a. Plutónio sob qualquer forma, com um teor do isótopo plutónio-238 superior 
 
 a. *Exportações com um teor de plutónio igual ou inferior a 1 g;*
 
-b. *Exportações de 3 «gramas efetivos» ou menos, quando contidas em elementos sensores de instrumentos.*
+b. *Exportações de 3 "gramas efetivos" ou menos, quando contidas em elementos sensores de instrumentos.*
 
-b. Neptúnio-237 «previamente separado», sob qualquer forma.
+b. Neptúnio-237 "previamente separado", sob qualquer forma.
 
 *Nota*: *1C012.b. não abrange exportações com um teor de neptúnio-237 igual ou inferior a 1 g.*
 
-1C101Materiais e dispositivos que reduzam parâmetros de deteção, como a refletividade ao radar e as assinaturas no ultravioleta/infravermelho e acústicas, não especificados em 1C001 e utilizáveis em «mísseis», subsistemas de «mísseis», ou veículos aéreos não tripulados especificados em 9A012 ou 9A112.a.
+1C101Materiais e dispositivos que reduzam parâmetros de deteção, como a refletividade ao radar e as assinaturas no ultravioleta/infravermelho e acústicas, não especificados em 1C001 e utilizáveis em ‘mísseis’, subsistemas de "mísseis", ou veículos aéreos não tripulados especificados em 9A012 ou 9A112.a.
 
-*Nota 1*: *1C101 abrange:*
+*Nota 1:* *1C101 abrange:*
 
 a. *Materiais estruturais e revestimentos especialmente concebidos para uma reduzida refletividade ao radar;*
 
@@ -1014,7 +1014,7 @@ b. *Revestimentos, incluindo tintas, especialmente concebidos para uma refletivi
 
 *Nota 2*: *1C101 não abrange os revestimentos especialmente utilizados no controlo térmico dos satélites.*
 
-*Em 1C101, por «mísseis» entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
+*Em 1C101, por ‘mísseis’ entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
 1C102Materiais de carbono-carbono pirolisado ressaturado concebidos para os veículos lançadores espaciais especificados em 9A004 ou para os foguetes-sonda especificados em 9A104.
 
@@ -1030,23 +1030,23 @@ a. Grafites de grão fino, com uma densidade aparente igual ou superior a 1,72 g
 
 *N.B.* *Ver também 0C004.*
 
-b. Grafites pirolíticas ou reforçadas com fibras utilizáveis em tubeiras de foguetes e nas pontas de ogiva dos veículos de reentrada utilizáveis em «mísseis», veículos lançadores espaciais especificados em 9A004 ou foguetes-sonda especificados em 9A104;
+b. Grafites pirolíticas ou reforçadas com fibras utilizáveis em tubeiras de foguetes e nas pontas de ogiva dos veículos de reentrada utilizáveis em "mísseis", veículos lançadores espaciais especificados em 9A004 ou foguetes-sonda especificados em 9A104;
 
 *N.B.* *Ver também 0C004.*
 
-c. Materiais compósitos cerâmicos (de constante dielétrica inferior a 6 a quaisquer frequências compreendidas entre 100 MHz e 100 GHz), aplicáveis em radomes utilizáveis em «mísseis», veículos lançadores espaciais especificados em 9A004 ou foguetes-sonda especificados em 9A104;
+c. Materiais compósitos cerâmicos (de constante dielétrica inferior a 6 a quaisquer frequências compreendidas entre 100 MHz e 100 GHz), aplicáveis em radomes utilizáveis em "mísseis", veículos lançadores espaciais especificados em 9A004 ou foguetes-sonda especificados em 9A104;
 
-d. Materiais cerâmicos maquináveis crus, reforçados com carboneto de silício, a granel, aplicáveis em pontas de ogiva utilizáveis em «mísseis», veículos lançadores espaciais especificados em 9A004 ou foguetes-sonda especificados em 9A104;
+d. Materiais cerâmicos maquináveis crus, reforçados com carboneto de silício, a granel, aplicáveis em pontas de ogiva utilizáveis em "mísseis", veículos lançadores espaciais especificados em 9A004 ou foguetes-sonda especificados em 9A104;
 
-e. Materiais compósitos cerâmicos reforçados com carboneto de silício aplicáveis em pontas de ogiva, veículos de reentrada e aletas de tubeira utilizáveis em «mísseis», veículos lançadores espaciais especificados em 9A004 ou foguetes-sonda especificados em 9A104;
+e. Materiais compósitos cerâmicos reforçados com carboneto de silício aplicáveis em pontas de ogiva, veículos de reentrada e aletas de tubeira utilizáveis em "mísseis", veículos lançadores espaciais especificados em 9A004 ou foguetes-sonda especificados em 9A104;
 
-f. Materiais compósitos cerâmicos maquináveis de base, consistindo numa matriz de «materiais cerâmicos de ultra-alta temperatura (UHTC)» com um ponto de fusão igual ou superior a 3 000 °C e reforçados com fibras ou filamentos, utilizáveis em componentes de mísseis (como, por exemplo, pontas de ogiva, veículos de reentrada, bordos de ataque, palhetas de jatos, superfícies de controlo ou inserções da garganta de propulsores de foguete) em «mísseis», veículos lançadores espaciais especificados em 9A004, foguetes-sonda especificados em 9A104 ou «mísseis».
+f. Materiais compósitos cerâmicos maquináveis de base, consistindo numa matriz de ‘materiais cerâmicos de ultra-alta temperatura (UHTC)’ com um ponto de fusão igual ou superior a 3 000 °C e reforçados com fibras ou filamentos, utilizáveis em componentes de mísseis (como, por exemplo, pontas de ogiva, veículos de reentrada, bordos de ataque, palhetas de jatos, superfícies de controlo ou inserções da garganta de propulsores de foguete) em "mísseis", veículos lançadores espaciais especificados em 9A004, foguetes-sonda especificados em 9A104 ou ‘mísseis’.
 
-*Nota*: *1C107.f. não abrange «materiais cerâmicos de ultra-alta temperatura (UHTC)» sob forma não compósita.*
+*Nota*: *1C107.f. não abrange ‘materiais cerâmicos de ultra-alta temperatura (UHTC)’ sob forma não compósita.*
 
-*Em 1C107.f. por «mísseis» entendem-se sistemas completos de foguetes e sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
+*Em 1C107.f. por ‘mísseis’ entendem-se sistemas completos de foguetes e sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
-*«Materiais cerâmicos de ultra-alta temperatura (UHTC)» incluem:*
+*‘Materiais cerâmicos de ultra-alta temperatura (UHTC)’ incluem:*
 
 1. *Diboreto de titânio (TiB2);*
 
@@ -1078,7 +1078,7 @@ a. Substâncias propulsoras:
 
 2. Pós de metais, exceto os especificados na Lista de Material de Guerra, como se segue:
 
-a. Pós metálicos de zircónio, berílio ou magnésio, ou ligas destes metais, se pelo menos 90 % do total de partículas por volume ou peso de partículas são constituídos por partículas de granulometria inferior a 60 μm (determinadas por medições técnicas tais como utilizando um crivo, difração por *laser* ou leitura ótica), esféricas, atomizadas, esferoidais, em palhetas ou moídas, com um teor igual ou superior a 97 %, em massa, de:
+a. Pós metálicos de zircónio, berílio ou magnésio, ou ligas destes metais, se pelo menos 90 % do total de partículas por volume ou peso de partículas são constituídos por partículas de granulometria inferior a 60 μm (determinadas por medições técnicas tais como utilizando um crivo, difração por laser ou leitura ótica), esféricas, atomizadas, esferoidais, em palhetas ou moídas, com um teor igual ou superior a 97 %, em massa, de:
 
 1. Zircónio;
 
@@ -1088,7 +1088,7 @@ a. Pós metálicos de zircónio, berílio ou magnésio, ou ligas destes metais, 
 
 *O teor natural de háfnio no zircónio (normalmente de 2 % a 7 %) conta como zircónio.*
 
-b. Pós metálicos de boro ou ligas de boro, com um teor de boro igual ou superior a 85 %, em massa, se pelo menos 90 % do total de partículas por volume ou peso de partículas são constituídos por partículas de granulometria inferior a 60 μm (determinadas por medições técnicas tais como utilizando um crivo, difração por *laser* ou leitura ótica), esféricas, atomizadas, esferoidais, em palhetas ou moídas;
+b. Pós metálicos de boro ou ligas de boro, com um teor de boro igual ou superior a 85 %, em massa, se pelo menos 90 % do total de partículas por volume ou peso de partículas são constituídos por partículas de granulometria inferior a 60 μm (determinadas por medições técnicas tais como utilizando um crivo, difração por laser ou leitura ótica), esféricas, atomizadas, esferoidais, em palhetas ou moídas;
 
 *Nota*: *1C111a.2.a. e 1C111a.2.b. abrangem misturas de pós com uma distribuição de partículas multimodal (por exemplo, misturas de grãos de diferentes dimensões) se um ou mais modos estiverem abrangidos.*
 
@@ -1146,15 +1146,15 @@ p. 1,1-Nitrato de dietil-hidrazina (DEHN) / 1,2-Nitrato de dietil-hidrazina (DEH
 
 q. Nitrato de 3,6-di-hidrazino tetrazina (nitrato de 1,4-di-hidrazina) (DHTN);
 
-5. Materiais de alta densidade de energia, exceto os especificados na Lista de Material de Guerra, utilizáveis em «mísseis» ou veículos aéreos não tripulados especificados em 9A012 ou 9A112.a.;
+5. Materiais de alta densidade de energia, exceto os especificados na Lista de Material de Guerra, utilizáveis em ‘mísseis’ ou veículos aéreos não tripulados especificados em 9A012 ou 9A112.a.;
 
 a. Combustíveis mistos que contêm combustíveis sólidos e líquidos, como a pasta de boro, com densidade de energia por massa igual ou superior a 40 × 10^6^ J/kg;
 
 b. Outros combustíveis e aditivos para combustíveis de alta densidade de energia (ex. cubano, soluções iónicas, JP-10), com densidade de energia por volume igual ou superior a 37,5 × 10^9^ J/m^3^, à temperatura de 20 °C e à pressão de uma atmosfera (101,325 kPa);
 
-*Nota*: *1C111.a.5.b. não abrange os combustíveis fósseis refinados nem os biocombustíveis produzidos a partir de vegetais, incluindo os combustíveis destinados a motores aprovados para utilização na aviação civil, a não ser que sejam especialmente formulados para «mísseis» ou veículos aéreos não tripulados especificados em 9A012 ou 9A112.a.*
+*Nota*: *1C111.a.5.b. não abrange os combustíveis fósseis refinados nem os biocombustíveis produzidos a partir de vegetais, incluindo os combustíveis destinados a motores aprovados para utilização na aviação civil, a não ser que sejam especialmente formulados para ‘mísseis’ ou veículos aéreos não tripulados especificados em 9A012 ou 9A112.a..*
 
-*Em 1C111.a.5. por «mísseis» entendem-se sistemas completos de foguetes e sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
+*Em 1C111.a.5. por ‘mísseis’ entendem-se sistemas completos de foguetes e sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
 6. Combustíveis de substituição da hidrazina, como se segue:
 
@@ -1224,15 +1224,15 @@ o. Outros derivados do ferroceno utilizáveis como modificadores da velocidade d
 
 7. 4,5-Diazidometilo-2-metilo-1,2,3-triazol (iso-DAMTR), exceto os especificados na Lista de Material de Guerra.
 
-d. «Propelentes gel», exceto os especificados na Lista de Material de Guerra, especificamente formulados para utilização em «mísseis».
+d. ‘Propelentes gel’, exceto os especificados na Lista de Material de Guerra, especificamente formulados para utilização em ‘mísseis’.
 
-*1.* *Em 1C111.d., um «propelente gel» é um preparado combustível/oxidante que utiliza um gelificante do tipo silicatos, caulino (argila), carbono ou gelificante polimérico'.*
+*1.* *Em 1C111.d., um ‘propelente gel’ é um preparado combustível/oxidante que utiliza um gelificante do tipo silicatos, caulino (argila), carbono ou gelificante polimérico'.*
 
-*2.* *Em 1C111.d., por «mísseis» entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
+*2.* *Em 1C111.d., por ‘mísseis’ entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
 *Nota*: *No que se refere aos propelentes e aos produtos químicos constituintes de propelentes não especificados em 1C111, ver a Lista de Material de Guerra.*
 
-1C116Aços maraging, utilizáveis em «mísseis», com todas as seguintes características:
+1C116Aços maraging, utilizáveis em ‘mísseis’, com todas as seguintes características:
 
 *N.B.* *VER TAMBÉM 1C216.*
 
@@ -1254,9 +1254,9 @@ b. Em qualquer das seguintes formas:
 
 2. *Submetidas a ciclos de tratamento térmico para facilitar o processo de transformação martensítica (fase de recozimento da solução) e, subsequentemente, endurecidas por envelhecimento (fase endurecida de precipitação).*
 
-*Em 1C116, por «mísseis» entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
+*Em 1C116, por ‘mísseis’ entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
-1C117Materiais para o fabrico de componentes de «mísseis», como se segue:
+1C117Materiais para o fabrico de componentes de ‘mísseis’, como se segue:
 
 a. Tungsténio e ligas na forma de partículas com teor de tungsténio igual ou superior a 97 %, em massa, e granulometria igual ou inferior a 50 × 10^–6^ m (50 μm);
 
@@ -1280,7 +1280,7 @@ b. Tubos de diâmetro interior igual ou superior a 65 mm, espessura igual ou sup
 
 c. Blocos de dimensões iguais ou superiores a 120 × 120 × 50 mm.
 
-*Em 1C117, por «mísseis» entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
+*Em 1C117, por ‘mísseis’ entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
 1C118Aço inoxidável duplex estabilizado ao titânio (Ti-DSS), com todas as seguintes características:
 
@@ -1304,45 +1304,45 @@ b. Em qualquer das seguintes formas:
 
 a. Ligas de alumínio com ambas as seguintes características:
 
-1. «Capazes de» uma tensão de rotura à tração igual ou superior a 460 MPa a 293 K (20 °C); e
+1. ‘Capazes de’ uma tensão de rotura à tração igual ou superior a 460 MPa a 293 K (20 °C); e
 
 2. Sob a forma de tubos ou formas cilíndricas maciças (incluindo peças forjadas) de diâmetro exterior superior a 75 mm;
 
 b. Ligas de titânio com ambas as seguintes características:
 
-1. «Capazes de» uma tensão de rotura à tração igual ou superior a 900 MPa a 293 K (20 °C); e
+1. ‘Capazes de’ uma tensão de rotura à tração igual ou superior a 900 MPa a 293 K (20 °C); e
 
 2. Sob a forma de tubos ou formas cilíndricas maciças (incluindo peças forjadas) de diâmetro exterior superior a 75 mm.
 
-*A expressão ligas «capazes de» aplica-se às ligas antes ou depois do tratamento térmico.*
+*A expressão ligas ‘capazes de’ aplica-se às ligas antes ou depois do tratamento térmico.*
 
-1C210«Materiais fibrosos ou filamentosos» ou pré-impregnados, exceto os especificados em 1C010.a.,.b. ou.e., como se segue:
+1C210‘Materiais fibrosos ou filamentosos’ ou pré-impregnados, exceto os especificados em 1C010.a.,.b. ou.e., como se segue:
 
-a. «Materiais fibrosos ou filamentosos» de carbono ou de aramida com uma das seguintes características:
+a. ‘Materiais fibrosos ou filamentosos’ de carbono ou de aramida com uma das seguintes características:
 
-1. «Módulo de elasticidade específico» igual ou superior a 12,7 × 10^6^ m; ou
+1. "Módulo de elasticidade específico" igual ou superior a 12,7 × 10^6^ m; ou
 
-2. «Resistência específica à tração» igual ou superior a 23,5 × 10^4^ m;
+2. "Resistência específica à tração" igual ou superior a 23,5 × 10^4^ m;
 
-*Nota*: *1C210.a. não abrange «materiais fibrosos ou filamentosos» de aramida com 0,25 % ou mais, em massa, de um modificador de superfície das fibras à base de ésteres;*
+*Nota*: *1C210.a. não abrange ‘materiais fibrosos ou filamentosos’ de aramida com 0,25 % ou mais, em massa, de um modificador de superfície das fibras à base de ésteres;*
 
-b. «Materiais fibrosos ou filamentosos» de vidro com ambas as seguintes características:
+b. ‘Materiais fibrosos ou filamentosos’ de vidro com ambas as seguintes características:
 
-1. «Módulo de elasticidade específico» igual ou superior a 3,18 × 10^6^ m; e
+1. "Módulo de elasticidade específico" igual ou superior a 3,18 × 10^6^ m; e
 
-2. «Resistência específica à tração» igual ou superior a 7,62 × 10^4^ m;
+2. "Resistência específica à tração" igual ou superior a 7,62 × 10^4^ m;
 
-c. «Fios», «mechas», «bandas» ou «cabos de fibras (*tows*)» contínuos impregnados de resina termocurada, de largura igual ou inferior a 15 mm (pré-impregnados), fabricados a partir dos «materiais fibrosos ou filamentosos» de carbono ou vidro especificados em 1C210.a. ou.b.
+c. "Fios", "mechas", "bandas" ou "cabos de fibras (tows)" contínuos impregnados de resina termocurada, de largura igual ou inferior a 15 mm (pré-impregnados), fabricados a partir dos ‘materiais fibrosos ou filamentosos’ de carbono ou vidro especificados em 1C210.a. ou.b.
 
 *A resina forma a matriz do compósito.*
 
-*Nota*: *Em 1C210, os «materiais fibrosos ou filamentosos» restringem-se a «monofilamentos», «fios», «mechas», «bandas» ou «cabos de fibras (tows)» contínuos.*
+*Nota*: *Em 1C210, os ‘materiais fibrosos ou filamentosos’ restringem-se a "monofilamentos", "fios", "mechas", "bandas" ou "cabos de fibras (tows)" contínuos.*
 
-1C216Aços maraging não abrangidos por 1C116, «capazes de» uma tensão de rotura à tração igual ou superior a 1 950 MPa a 293 K (20 °C).
+1C216Aços maraging não abrangidos por 1C116, ‘capazes de’ uma tensão de rotura à tração igual ou superior a 1 950 MPa a 293 K (20 °C).
 
 *Nota*: *1C216 não abrange formas em que todas as dimensões lineares sejam iguais ou inferiores a 75 mm.*
 
-*A expressão aços maraging «capazes de» aplica-se aos aços maraging antes ou depois do tratamento térmico.*
+*A expressão aços maraging ‘capazes de’ aplica-se aos aços maraging antes ou depois do tratamento térmico.*
 
 1C225Boro enriquecido no isótopo boro-10 (^10^B) de modo a apresentar uma abundância isotópica superior à natural, sob as seguintes formas: boro elementar, compostos e misturas com boro, e produtos, resíduos ou sucata de qualquer destes materiais.
 
@@ -1408,7 +1408,7 @@ c. *Berilo (silicato de berílio e alumínio) sob a forma de esmeraldas ou água
 
 *Nota*: *1C235 não abrange produtos ou dispositivos que contenham menos de 1,48 × 10^3^ GBq (40 Ci) de trítio.*
 
-1C236«Radionuclídeos» adequados para fazer fontes neutrónicas com base em reação alpha-n, não especificados em 0C001 e 1C012.a., sob as seguintes formas:
+1C236‘Radionuclídeos’ adequados para fazer fontes neutrónicas com base em reação alpha-n, não especificados em 0C001 e 1C012.a., sob as seguintes formas:
 
 a. Elementar;
 
@@ -1420,7 +1420,7 @@ d. Produtos ou dispositivos que contenham qualquer destes materiais.
 
 *Nota*: *1C236 não abrange produtos ou dispositivos que contenham menos de 3,7 GBq (100 milicuries) de atividade.*
 
-*Em 1C236, «radionuclídeos» são quaisquer dos seguintes:*
+*Em 1C236, ‘radionuclídeos’ são quaisquer dos seguintes:*
 
 — *Actínio-225 (^225^Ac)*
 
@@ -1448,7 +1448,7 @@ d. Produtos ou dispositivos que contenham qualquer destes materiais.
 
 — *Plutónio-238 (^238^Pu)*
 
-— *Polónio-208 ( ^208^Po)*
+— *Polónio-208 (^208^Po)*
 
 — *Polónio-209 (^209^Po)*
 
@@ -1470,7 +1470,7 @@ d. Produtos ou dispositivos que contenham qualquer destes materiais.
 
 a. *Aplicadores médicos;*
 
-b. *Produtos ou dispositivos que contenham menos de 0,37 GBq (10 milicuries) de rádio-226.*
+b. *Produtos ou dispositivos que contenham menos de 0,37 GBq (10 milicuries) de rádio*-*226.*
 
 1C238Trifluoreto de cloro (ClF3).
 
@@ -1500,7 +1500,7 @@ a. Em formas de simetria cilíndrica oca (incluindo segmentos cilíndricos) de d
 
 b. Massa superior a 20 kg.
 
-1C350Produtos químicos que podem ser utilizados como precursores de agentes químicos tóxicos, dos seguintes tipos, bem como as «misturas químicas» que contenham um ou vários desses produtos:
+1C350Produtos químicos que podem ser utilizados como precursores de agentes químicos tóxicos, dos seguintes tipos, bem como as "misturas químicas" que contenham um ou vários desses produtos:
 
 *N.B.* *VER TAMBÉM A LISTA DE MATERIAL DE GUERRA E 1C450.*
 
@@ -1682,17 +1682,17 @@ b. Massa superior a 20 kg.
 
 89. N,N-Dipropil-isobutanamidina (CAS 1342700-45-1).
 
-*Nota 1*: *Para as exportações para os «Estados não Partes na Convenção sobre as Armas Químicas», 1C350 não abrange as «misturas químicas» que contenham uma ou várias das substâncias químicas especificadas em 1C350.1,.3,.5,.11,.12,.13,.17,.18,.21,.22,.26,.27,.28,.31,.32,.33,.34,.35,.36,.54,.55,.56,.57,.63 e.65 em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 10 %, em massa, da mistura.*
+*Nota 1*: *Para as exportações para os "Estados não Partes na Convenção sobre as Armas Químicas", 1C350 não abrange as "misturas químicas" que contenham uma ou várias das substâncias químicas especificadas em 1C350.1,.3,.5,.11,.12,.13,.17,.18,.21,.22,.26,.27,.28,.31,.32,.33,.34,.35,.36,.54,.55,.56,.57,.63 e.65 em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 10 %, em massa, da mistura.*
 
-*Nota 2:* *Para as exportações para os «Estados Partes na Convenção sobre as Armas Químicas», 1C350 não abrange as «misturas químicas» que contenham uma ou várias das substâncias químicas especificadas em 1C350.1,.3,.5,.11,.12,.13,.17,.18,.21,.22,.26,.27,.28,.31,.32,.33,.34,.35,.36,.54,.55,.56,.57,.63 e.65 em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 30 %, em massa, da mistura.*
+*Nota 2*: *Para as exportações para os "Estados Partes na Convenção sobre as Armas Químicas", 1C350 não abrange as "misturas químicas" que contenham uma ou várias das substâncias químicas especificadas em 1C350.1,.3,.5,.11,.12,.13,.17,.18,.21,.22,.26,.27,.28,.31,.32,.33,.34,.35,.36,.54,.55,.56,.57,.63 e.65 em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 30 %, em massa, da mistura.*
 
-*Nota 3:* *1C350 não abrange as «misturas químicas» que contenham uma ou várias das substâncias químicas especificadas em 1C350.2,.6,.7,.8,.9,.10,.14,.15,.16,.19,.20,.24,.25,.30,.37,.38,.39,.40,.41,.42,.43,.44,.45,.46,.47,.48,.49,.50,.51,.52,.53,.58,.59,.60,.61,.62,.64,.66,.67,.68,.69,.70,.71,.72,.73,.74,.75,.76,.77,.78,.79,.80,.81,.82,.83,.84,.85,.86,.87,.88 e.89 em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 30 %, em massa, da mistura.*
+*Nota 3*: *1C350 não abrange as "misturas químicas" que contenham uma ou várias das substâncias químicas especificadas em 1C350.2,.6,.7,.8,.9,.10,.14,.15,.16,.19,.20,.24,.25,.30,.37,.38,.39,.40,.41,.42,.43,.44,.45,.46,.47,.48,.49,.50,.51,.52,.53,.58,.59,.60,.61,.62,.64,.66,.67,.68,.69,.70,.71,.72,.73,.74,.75,.76,.77,.78,.79,.80,.81,.82,.83,.84,.85,.86,.87,.88 e.89 em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 30 %, em massa, da mistura.*
 
-*Nota 4:* *1C350 não abrange os produtos identificados como bens de consumo acondicionados para venda a retalho para uso pessoal ou acondicionados para uso individual.*
+*Nota 4*: *1C350 não abrange os produtos identificados como bens de consumo acondicionados para venda a retalho para uso pessoal ou acondicionados para uso individual.*
 
-1C351Agentes patogénicos para o homem e para os animais e «toxinas», como se segue:
+1C351Agentes patogénicos para o homem e para os animais e "toxinas", como se segue:
 
-a. Vírus, naturais, melhorados ou modificados, quer sob a forma de «culturas vivas isoladas», quer sob a forma de materiais, incluindo materiais vivos, deliberadamente inoculados ou contaminados com essas culturas, como se segue:
+a. Vírus, naturais, melhorados ou modificados, quer sob a forma de "culturas vivas isoladas", quer sob a forma de materiais, incluindo materiais vivos, deliberadamente inoculados ou contaminados com essas culturas, como se segue:
 
 1. Vírus da febre do cavalo africano;
 
@@ -1822,7 +1822,7 @@ b. Definidos no anexo I, ponto 2, da Diretiva 2005/94/CE (JO L 10 de 14.1.2006, 
 
 b. Não utilizado;
 
-c. Bactérias, naturais, melhoradas ou modificadas, quer sob a forma de «culturas vivas isoladas», quer sob a forma de materiais, incluindo materiais vivos, deliberadamente inoculados ou contaminados com essas culturas, como se segue:
+c. Bactérias, naturais, melhoradas ou modificadas, quer sob a forma de "culturas vivas isoladas", quer sob a forma de materiais, incluindo materiais vivos, deliberadamente inoculados ou contaminados com essas culturas, como se segue:
 
 1. Bacillus anthracis;
 
@@ -1832,35 +1832,35 @@ c. Bactérias, naturais, melhoradas ou modificadas, quer sob a forma de «cultur
 
 4. Brucella suis;
 
-5. *Burkholderia mallei* (Pseudomonas mallei);
+5. Burkholderia mallei (Pseudomonas mallei);
 
-6. *Burkholderia pseudomallei* (Pseudomonas pseudomallei);
+6. Burkholderia pseudomallei (Pseudomonas pseudomallei);
 
-7. *Chlamydia psittaci* (Chlamydophila psittaci);
+7. Chlamydia psittaci (Chlamydophila psittaci);
 
-8. *Clostridium argentinense* (anteriormente conhecida como *Clostridium botulinum* Tipo G), estirpes produtoras de neurotoxina botulínica;
+8. Clostridium argentinense (anteriormente conhecida como Clostridium botulinum Tipo G), estirpes produtoras de neurotoxina botulínica;
 
-9. *Clostridium baratii*, estirpes produtoras de neurotoxina botulínica;
+9. Clostridium baratii, estirpes produtoras de neurotoxina botulínica;
 
 10. Clostridium botulinum;
 
-11. *Clostridium butyricum*, estirpes produtoras de neurotoxina botulínica;
+11. Clostridium butyricum, estirpes produtoras de neurotoxina botulínica;
 
-12. Tipos produtores da toxina *clostridium perfringens* epsilon;
+12. Tipos produtores da toxina clostridium perfringens epsilon;
 
 13. Coxiella burnetii;
 
 14. Francisella tularensis;
 
-15. *Mycoplasma capricolum* subespécie capripneumoniae (estirpe F38);
+15. Mycoplasma capricolum subespécie capripneumoniae (estirpe F38);
 
-16. *Mycoplasma mycoides* subespécie mycoides SC (pequena colónia);
+16. Mycoplasma mycoides subespécie mycoides SC (pequena colónia);
 
 17. Rickettsia prowazekii;
 
-18. *Salmonella enterica* subespécie *enterica serovar Typhi* (*Salmonella typhi*);
+18. Salmonella enterica subespécie enterica serovar Typhi (Salmonella typhi);
 
-19. *Escherichia coli* produtora de toxina Shiga (STEC) dos serogrupos O26, O45, O103, O104, O111, O121, O145, O157 e outros serogrupos produtores de toxina Shiga;
+19. Escherichia coli produtora de toxina Shiga (STEC) dos serogrupos O26, O45, O103, O104, O111, O121, O145, O157 e outros serogrupos produtores de toxina Shiga;
 
 *Nota*: *A Escherichia coli produtora de toxina Shiga (STEC) inclui a E. coli entero-hemorrágica (EHEC), a E. Coli produtora de verotoxina (VTEC) e a E. Coli produtora de verocitotoxina (VTEC).*
 
@@ -1870,11 +1870,11 @@ c. Bactérias, naturais, melhoradas ou modificadas, quer sob a forma de «cultur
 
 22. Yersinia pestis;
 
-d. «Toxinas» e respetivas «subunidades de toxina», como se segue:
+d. "Toxinas" e respetivas "subunidades de toxina", como se segue:
 
 1. Toxinas botulínicas;
 
-2. Toxinas alfa, beta 1, beta 2, epsilon e iota do *clostridium perfringens*;
+2. Toxinas alfa, beta 1, beta 2, epsilon e iota do clostridium perfringens;
 
 3. Conotoxinas;
 
@@ -1884,7 +1884,7 @@ d. «Toxinas» e respetivas «subunidades de toxina», como se segue:
 
 6. Toxinas Shiga (toxinas do tipo shiga, verotoxinas e verocitotoxinas),
 
-7. Enterotoxinas do *staphylococcus aureus*, toxina alfa hemolisina e toxina da síndrome do choque tóxico (anteriormente designada enterotoxina estafilocócica F);
+7. Enterotoxinas do staphylococcus aureus, toxina alfa hemolisina e toxina da síndrome do choque tóxico (anteriormente designada enterotoxina estafilocócica F);
 
 8. Tetrodotoxina;
 
@@ -1896,7 +1896,7 @@ d. «Toxinas» e respetivas «subunidades de toxina», como se segue:
 
 12. Abrina;
 
-13. Toxina da cólera;
+13. Não utilizado;
 
 14. Diacetoxiscirpenol;
 
@@ -1910,6 +1910,14 @@ d. «Toxinas» e respetivas «subunidades de toxina», como se segue:
 
 19. Viscumina (Viscum Album Lectin 1);
 
+20. Brevetoxinas;
+
+21. Goniautoxinas;
+
+22. Nodularinas;
+
+23. Palitoxinas.
+
 *Nota*: *1C351.d. não abrange as toxinas ou conotoxinas botulínicas sob a forma de produtos que satisfaçam todos os seguintes critérios:*
 
 1. *Serem fórmulas farmacêuticas para administração a seres humanos no tratamento de doenças;*
@@ -1918,75 +1926,75 @@ d. «Toxinas» e respetivas «subunidades de toxina», como se segue:
 
 3. *Poderem ser comercializados como medicamentos, com autorização de uma entidade oficial competente.*
 
-e. Fungos, naturais, melhorados ou modificados, quer sob a forma de «culturas vivas isoladas», quer sob a forma de materiais, incluindo materiais vivos, deliberadamente inoculados ou contaminados com essas culturas, como se segue:
+e. Fungos, naturais, melhorados ou modificados, quer sob a forma de "culturas vivas isoladas", quer sob a forma de materiais, incluindo materiais vivos, deliberadamente inoculados ou contaminados com essas culturas, como se segue:
 
 1. Coccidioides immitis;
 
 2. Coccidioides posadasii.
 
-*Nota*: *1C351 não abrange as «vacinas» nem as «imunotoxinas».*
+*Nota*: *1C351 não abrange as "vacinas" nem as "imunotoxinas".*
 
-1C353«Elementos genéticos» e «organismos geneticamente modificados», como se segue:
+1C353‘Elementos genéticos’ e ‘organismos geneticamente modificados’, como se segue:
 
-a. Qualquer «organismo geneticamente modificado» que contenha ou qualquer «elemento genético» que codifique para qualquer um dos seguintes elementos:
+a. Qualquer ‘organismo geneticamente modificado’ que contenha ou qualquer ‘elemento genético’ que codifique para qualquer um dos seguintes elementos:
 
-1. Qualquer gene ou quaisquer genes específicos para qualquer vírus especificado em 1C351.a. ou 1C354.a.;
+1. Qualquer(Quaisquer) gene(s) ou produto(s) traduzido(s), específico(s) para qualquer vírus especificado em 1C351.a. ou 1C354.a.;
 
 2. Qualquer gene ou quaisquer genes específicos para qualquer bactéria especificada em 1C351.c. ou 1C354.b. ou fungo especificado em 1C351.e. ou 1C354.c., e que:
 
 a. Por si mesmo ou através dos seus produtos transcritos ou transpostos apresente um risco significativo para a saúde humana, animal ou vegetal; ou
 
-b. Possa «conferir ou aumentar a patogenicidade»; ou
+b. Possa ‘conferir ou aumentar a patogenicidade’; ou
 
-3. Quaisquer «toxinas» especificadas em 1C351.d. ou respetivas «subunidades de toxina»;
+3. Quaisquer "toxinas" especificadas em 1C351.d. ou respetivas "subunidades de toxina";
 
 b. Não utilizado.
 
-*1.* *Os «organismos geneticamente modificados» incluem os organismos em que as sequências do ácido nucleico foram criadas ou alteradas por uma manipulação molecular deliberada.*
+*1.* *Os ‘organismos geneticamente modificados’ incluem os organismos em que as sequências do ácido nucleico foram criadas ou alteradas por uma manipulação molecular deliberada.*
 
-*2.* *Os «elementos genéticos» incluem, nomeadamente, cromossomas, genomas, plasmídeos, transposões, vetores e organismos inativados contendo fragmentos de ácido nucleico recuperáveis, geneticamente modificados ou não, ou de síntese química, no todo ou em parte. Para efeitos do controlo dos elementos genéticos, considera-se que os ácidos nucleicos de um organismo inativado, vírus ou amostra são considerados recuperáveis se a inativação e a preparação do material tiverem por objetivo ou forem conhecidas por facilitar o isolamento, a purificação, a amplificação, a deteção ou a identificação de ácidos nucleicos.*
+*2.* *Os ‘elementos genéticos’ incluem, nomeadamente, cromossomas, genomas, plasmídeos, transposões, vetores e organismos inativados contendo fragmentos de ácido nucleico recuperáveis, geneticamente modificados ou não, ou de síntese química, no todo ou em parte. Para efeitos do controlo dos elementos genéticos, considera-se que os ácidos nucleicos de um organismo inativado, vírus ou amostra são considerados recuperáveis se a inativação e a preparação do material tiverem por objetivo ou forem conhecidas por facilitar o isolamento, a purificação, a amplificação, a deteção ou a identificação de ácidos nucleicos.*
 
-*3.* *«Conferir ou aumentar a patogenicidade» significa que a inserção ou a integração da sequência ou das sequências do ácido nucleico é suscetível de permitir ou aumentar a capacidade de um organismo recetor ser usado para provocar deliberadamente uma doença ou a morte. Isto pode incluir alterações, nomeadamente, aos aspetos seguintes: virulência, transmissibilidade, estabilidade, via de infeção, gama de hospedeiros, reprodutibilidade, capacidade de evitar ou suprimir a imunidade do hospedeiro, resistência a contramedidas médicas ou detetabilidade.*
+*3.* *‘Conferir ou aumentar a patogenicidade’ significa que a inserção ou a integração da sequência ou das sequências do ácido nucleico é suscetível de permitir ou aumentar a capacidade de um organismo recetor ser usado para provocar deliberadamente uma doença ou a morte. Isto pode incluir alterações, nomeadamente, aos aspetos seguintes: virulência, transmissibilidade, estabilidade, via de infeção, gama de hospedeiros, reprodutibilidade, capacidade de evitar ou suprimir a imunidade do hospedeiro, resistência a contramedidas médicas ou detetabilidade.*
 
 *Nota 1*: *1C353 não abrange as sequências do ácido nucleico da Escherichia coli produtora de toxina Shiga dos serogrupos O26, O45, O103, O104, O111, O121, O145, O157 e de outros serogrupos produtores de toxina Shiga, exceto os elementos genéticos que codificam para a toxina Shiga ou para as suas subunidades.*
 
-*Nota 2:* *1C353 não abrange as «vacinas».*
+*Nota 2*: *1C353 não abrange as "vacinas".*
 
 1C354Agentes patogénicos para as plantas, como se segue:
 
-a. Vírus, naturais, melhorados ou modificados, quer sob a forma de «culturas vivas isoladas», quer sob a forma de materiais, incluindo materiais vivos, deliberadamente inoculados ou contaminados com essas culturas, como se segue:
+a. Vírus, naturais, melhorados ou modificados, quer sob a forma de "culturas vivas isoladas", quer sob a forma de materiais, incluindo materiais vivos, deliberadamente inoculados ou contaminados com essas culturas, como se segue:
 
 1. Vírus andino latente da batateira (timovírus andino latente da batateira);
 
 2. Viroide do afuselamento do tubérculo da batateira;
 
-b. Bactérias, naturais, melhoradas ou modificadas, quer sob a forma de «culturas vivas isoladas», quer sob a forma de materiais deliberadamente inoculados ou contaminados com essas culturas, como se segue:
+b. Bactérias, naturais, melhoradas ou modificadas, quer sob a forma de "culturas vivas isoladas", quer sob a forma de materiais deliberadamente inoculados ou contaminados com essas culturas, como se segue:
 
-1. *Xanthomonas albilineans;*
+1. Xanthomonas albilineans;
 
-2. *Xanthomonas axonopodis pv. citri* (*Xanthomonas campestris pv. citri* A) [*Xanthomonas campestris pv. citri*];
+2. Xanthomonas citri pv. citri (Xanthomonas axonopodis pv. Citri, Xanthomonas campestris pv. citri);
 
-3. *Xanthomonas oryzae pv. oryzae* (*Pseudomonas campestris pv. oryzae*);
+3. Xanthomonas oryzae pv. oryzae (Pseudomonas campestris pv. oryzae);
 
-4. *Clavibacter michiganensis subsp. sepedonicus* (*Corynebacterium michiganensis subsp. sepedonicum* ou *Corynebacterium sepedonicum*);
+4. Clavibacter michiganensis subsp. sepedonicus (Clavibacter sepedonicus, Clavibacter michiganense subsp. sepedonicus, Corynebacterium michiganensis subsp. sepedonicum ou Corynebacterium sepedonicum);
 
 5. Ralstonia solanacearum, race 3, biovar 2;
 
-c. Fungos, naturais, melhorados ou modificados, quer sob a forma de «culturas vivas isoladas», quer sob a forma de materiais deliberadamente inoculados ou contaminados com essas culturas, como se segue:
+c. Fungos, naturais, melhorados ou modificados, quer sob a forma de "culturas vivas isoladas", quer sob a forma de materiais deliberadamente inoculados ou contaminados com essas culturas, como se segue:
 
-1. *Colletotrichum kahawae* (*Colletotrichum coffeanum var. virulans*);
+1. Colletotrichum kahawae (Colletotrichum coffeanum var. virulans);
 
-2. *Cochliobolus miyabeanus* (*Helminthosporium oryzae*);
+2. Bipolaris oryzae (Cochliobolus miyabeanus, Helminthosporium oryzae);
 
-3. *Microcyclus ulei* (sinónimo: *Dothidella ulei*);
+3. Pseudocercospora ulei (Microcyclus ulei, Dothidella ulei);
 
-4. *Puccinia graminis ssp. graminis var. graminis* / *Puccinia graminis ssp. graminis var. stakmanii* (*Puccinia graminis* [sinónimo: *Puccinia graminis f. sp. tritici*]);
+4. Puccinia graminis ssp. graminis var. graminis / Puccinia graminis ssp. graminis var. stakmanii (Puccinia graminis [sinónimo: Puccinia graminis f. sp. tritici]);
 
-5. *Puccinia striiformis* (sinónimo: *Puccinia glumarum*);
+5. Puccinia striiformis (sinónimo: Puccinia glumarum);
 
-6. *Magnaporthe oryzae* (*Pyricularia oryzae*);
+6. Magnaporthe oryzae (Pyricularia oryzae);
 
-7. *Peronosclerospora philippinensis* (*Peronosclerospora sacchari*);
+7. Peronosclerospora philippinensis (Peronosclerospora sacchari);
 
 8. Sclerophthora rayssiae var. zeae;
 
@@ -1996,7 +2004,7 @@ c. Fungos, naturais, melhorados ou modificados, quer sob a forma de «culturas v
 
 11. Thecaphora solani.
 
-1C450Produtos químicos tóxicos e precursores de produtos químicos tóxicos, como se segue, e «misturas químicas» que contenham um ou vários desses produtos e precursores:
+1C450Produtos químicos tóxicos e precursores de produtos químicos tóxicos, como se segue, e "misturas químicas" que contenham um ou vários desses produtos e precursores:
 
 *N.B.* *VER TAMBÉM 1C350, 1C351.d. E A LISTA DE MATERIAL DE GUERRA.*
 
@@ -2016,13 +2024,13 @@ a. Produtos químicos tóxicos, como se segue:
 
 7. Cloropicrina: Tricloronitrometano (CAS 76-06-2);
 
-*Nota 1*: *Para as exportações para «Estados não Partes na Convenção sobre as Armas Químicas», 1C450 não abrange as «misturas químicas» que contenham uma ou várias das substâncias químicas especificadas em 1C450.a.1. e.a.2. em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 1 %, em massa, da mistura.*
+*Nota 1*: *Para as exportações para "Estados não Partes na Convenção sobre as Armas Químicas", 1C450 não abrange as "misturas químicas" que contenham uma ou várias das substâncias químicas especificadas em 1C450.a.1. e.a.2. em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 1 %, em massa, da mistura.*
 
-*Nota 2:* *Para as exportações para «Estados Partes na Convenção sobre as Armas Químicas», 1C450 não abrange as «misturas químicas» que contenham uma ou várias das substâncias químicas especificadas em 1C450.a.1. e.a.2. em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 30 %, em massa, da mistura.*
+*Nota 2*: *Para as exportações para "Estados Partes na Convenção sobre as Armas Químicas", 1C450 não abrange as "misturas químicas" que contenham uma ou várias das substâncias químicas especificadas em 1C450.a.1. e.a.2. em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 30 %, em massa, da mistura.*
 
-*Nota 3*: *1C450 não abrange as «misturas químicas» que contenham uma ou várias das substâncias químicas especificadas em 1C450.a.4.,.a.5.,.a.6. e.a.7. em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 30 %, em massa, da mistura.*
+*Nota 3*: *1C450 não abrange as "misturas químicas" que contenham uma ou várias das substâncias químicas especificadas em 1C450.a.4.,.a.5.,.a.6. e.a.7. em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 30 %, em massa, da mistura.*
 
-*Nota 4:* *1C450 não abrange os produtos identificados como bens de consumo acondicionados para venda a retalho para uso pessoal ou acondicionados para uso individual.*
+*Nota 4*: *1C450 não abrange os produtos identificados como bens de consumo acondicionados para venda a retalho para uso pessoal ou acondicionados para uso individual.*
 
 b. Precursores de produtos químicos tóxicos, como se segue:
 
@@ -2052,35 +2060,35 @@ b. *Sais protonados de N,N-Dietilaminoetanol (CAS 100-37-8);*
 
 8. Metildietanolamina (CAS 105-59-9).
 
-*Nota 1*: *Para as exportações para «Estados não Partes na Convenção sobre as Armas Químicas», 1C450 não abrange «misturas químicas» que contenham uma ou mais das substâncias químicas especificadas em 1C450.b.1.,.b.2.,.b.3.,.b.4.,.b.5. e.b.6. em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 10 %, em massa, da mistura.*
+*Nota 1*: *Para as exportações para "Estados não Partes na Convenção sobre as Armas Químicas", 1C450 não abrange "misturas químicas" que contenham uma ou mais das substâncias químicas especificadas em 1C450.b.1.,.b.2.,.b.3.,.b.4.,.b.5. e.b.6. em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 10 %, em massa, da mistura.*
 
-*Nota 2*: *Para as exportações para «Estados Partes na Convenção sobre as Armas Químicas», 1C450 não abrange «misturas químicas» que contenham uma ou mais das substâncias químicas especificadas em 1C450.b.1.,.b.2.,.b.3.,.b.4.,.b.5. e.b.6. em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 30 %, em massa, da mistura.*
+*Nota 2*: *Para as exportações para "Estados Partes na Convenção sobre as Armas Químicas", 1C450 não abrange "misturas químicas" que contenham uma ou mais das substâncias químicas especificadas em 1C450.b.1.,.b.2.,.b.3.,.b.4.,.b.5. e.b.6. em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 30 %, em massa, da mistura.*
 
-*Nota 3*: *1C450 não abrange «misturas químicas» que contenham uma ou mais das substâncias químicas especificadas em 1C450.b.8., em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 30 %, em massa, da mistura.*
+*Nota 3*: *1C450 não abrange "misturas químicas" que contenham uma ou mais das substâncias químicas especificadas em 1C450.b.8., em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 30 %, em massa, da mistura.*
 
 *Nota 4*: *1C450 não abrange os produtos identificados como bens de consumo acondicionados para venda a retalho para uso pessoal ou acondicionados para uso individual.*
 
-1D001«*Software*» especialmente concebido ou modificado para o «desenvolvimento», a «produção» ou a «utilização» dos equipamentos especificados em 1B001 a 1B003.
+1D001"Software" especialmente concebido ou modificado para o "desenvolvimento", a "produção" ou a "utilização" dos equipamentos especificados em 1B001 a 1B003.
 
-1D002«*Software*» para o «desenvolvimento» de laminados ou «compósitos» com «matriz» orgânica, metálica ou de carbono.
+1D002"Software" para o "desenvolvimento" de laminados ou "compósitos" com "matriz" orgânica, metálica ou de carbono.
 
-1D003«*Software*» especialmente concebido ou modificado para permitir que equipamentos desempenhem as funções do equipamento especificado em 1A004.c. ou 1A004.d.
+1D003"Software" especialmente concebido ou modificado para permitir que equipamentos desempenhem as funções do equipamento especificado em 1A004.c. ou 1A004.d.
 
-1D101«*Software*» especialmente concebido ou modificado para operação ou manutenção dos produtos especificados em 1B101, 1B102, 1B115, 1B117, 1B118 ou 1B119.
+1D101"Software" especialmente concebido ou modificado para operação ou manutenção dos produtos especificados em 1B101, 1B102, 1B115, 1B117, 1B118 ou 1B119.
 
-1D103«*Software*» especialmente concebido para a análise de parâmetros de deteção reduzidos, como a refletividade ao radar e as assinaturas no ultravioleta/infravermelho e acústicas.
+1D103"Software" especialmente concebido para a análise de parâmetros de deteção reduzidos, como a refletividade ao radar e as assinaturas no ultravioleta/infravermelho e acústicas.
 
-1D201«*Software*» especialmente concebido para a «utilização» dos produtos especificados em 1B201.
+1D201"Software" especialmente concebido para a "utilização" dos produtos especificados em 1B201.
 
-1E001«Tecnologia», na aceção da Nota Geral sobre Tecnologia, para o «desenvolvimento» ou a «produção» dos equipamentos ou materiais especificados em 1A002 a 1A005, 1A006.b., 1A007, 1B ou 1C.
+1E001"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" ou a "produção" dos equipamentos ou materiais especificados em 1A002 a 1A005, 1A006.b., 1A007, 1B ou 1C.
 
-1E002Outra «tecnologia», como se segue:
+1E002Outra "tecnologia", como se segue:
 
-a. «Tecnologia» para o «desenvolvimento» ou a «produção» de polibenzotiazolos ou de polibenzoxazolos;
+a. "Tecnologia" para o "desenvolvimento" ou a "produção" de polibenzotiazolos ou de polibenzoxazolos;
 
-b. «Tecnologia» para o «desenvolvimento» ou a «produção» de compostos fluoroelastómeros com pelo menos um monómero de viniléter;
+b. "Tecnologia" para o "desenvolvimento" ou a "produção" de compostos fluoroelastómeros com pelo menos um monómero de viniléter;
 
-c. «Tecnologia» para a conceção ou a «produção» dos pós cerâmicos ou dos materiais cerâmicos não «compósitos» a seguir enumerados:
+c. "Tecnologia" para a conceção ou a "produção" dos pós cerâmicos ou dos materiais cerâmicos não "compósitos" a seguir enumerados:
 
 1. Pós cerâmicos com todas as seguintes características:
 
@@ -2106,32 +2114,32 @@ c. Constituídos por:
 
 2. Outros pós cerâmicos com granulometria média igual ou inferior a 5 μm e não mais de 10 % das partículas com dimensões superiores a 10 μm;
 
-2. Materiais cerâmicos não «compósitos» constituídos por materiais especificados em 1E002.c.1.;
+2. Materiais cerâmicos não "compósitos" constituídos por materiais especificados em 1E002.c.1.;
 
-*Nota*: *1E002.c.2. não abrange a «tecnologia» para abrasivos.*
+*Nota*: *1E002.c.2. não abrange a "tecnologia" para abrasivos.*
 
 d. Não utilizado;
 
-e. «Tecnologia» para a instalação, a manutenção ou a reparação dos materiais especificados em 1C001;
+e. "Tecnologia" para a instalação, a manutenção ou a reparação dos materiais especificados em 1C001;
 
-f. «Tecnologia» para a reparação das estruturas, laminados ou materiais «compósitos» especificados em 1A002 ou 1C007.c.;
+f. "Tecnologia" para a reparação das estruturas, laminados ou materiais "compósitos" especificados em 1A002 ou 1C007.c.;
 
-*Nota*: *1E002.f. não abrange a «tecnologia» para a reparação de estruturas de «aeronaves civis» com «materiais fibrosos ou filamentosos» de carbono e resinas epoxídicas, descrita nos manuais dos fabricantes de «aeronaves».*
+*Nota*: *1E002.f. não abrange a "tecnologia" para a reparação de estruturas de "aeronaves civis" com "materiais fibrosos ou filamentosos" de carbono e resinas epoxídicas, descrita nos manuais dos fabricantes de "aeronaves".*
 
-g. «Bibliotecas» especialmente concebidas ou modificadas para permitir que equipamentos desempenhem as funções do equipamento especificado em 1A004.c. ou 1A004.d.
+g. "Bibliotecas" especialmente concebidas ou modificadas para permitir que equipamentos desempenhem as funções do equipamento especificado em 1A004.c. ou 1A004.d.
 
-1E101«Tecnologia», na aceção da Nota Geral sobre Tecnologia, para a «utilização» dos produtos especificados em 1A102, 1B001, 1B101, 1B102, 1B115 a 1B119, 1C001, 1C101, 1C107, 1C111 a 1C118, 1D101 ou 1D103.
+1E101"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "utilização" dos produtos especificados em 1A102, 1B001, 1B101, 1B102, 1B115 a 1B119, 1C001, 1C101, 1C107, 1C111 a 1C118, 1D101 ou 1D103.
 
-1E102«Tecnologia», na aceção da Nota Geral sobre Tecnologia, para o «desenvolvimento» do «*software*» especificado em 1D001, 1D101 ou 1D103.
+1E102"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" do "software" especificado em 1D001, 1D101 ou 1D103.
 
-1E103«Tecnologia» para a regulação da temperatura, da pressão ou da atmosfera em autoclaves ou hidroclaves utilizados na «produção» de materiais «compósitos» ou de materiais «compósitos» parcialmente transformados.
+1E103"Tecnologia" para a regulação da temperatura, da pressão ou da atmosfera em autoclaves ou hidroclaves utilizados na "produção" de materiais "compósitos" ou de materiais "compósitos" parcialmente transformados.
 
-1E104«Tecnologia» para a «produção» de materiais obtidos por processos pirolíticos, formados em moldes, mandris ou outros substratos, a partir de gases precursores que se decomponham a temperaturas entre 1 573 K (1 300 °C) e 3 173 K (2 900 °C), sob pressões de 130 Pa a 20 kPa.
+1E104"Tecnologia" para a "produção" de materiais obtidos por processos pirolíticos, formados em moldes, mandris ou outros substratos, a partir de gases precursores que se decomponham a temperaturas entre 1 573 K (1 300 °C) e 3 173 K (2 900 °C), sob pressões de 130 Pa a 20 kPa.
 
-*Nota*: *1E104 abrange a «tecnologia» utilizada na composição de gases precursores, e os programas e parâmetros de comando de caudais e de processos.*
+*Nota*: *1E104 abrange a "tecnologia" utilizada na composição de gases precursores, e os programas e parâmetros de comando de caudais e de processos.*
 
-1E201«Tecnologia», na aceção da Nota Geral sobre Tecnologia, para a «utilização» dos produtos especificados em 1A002, 1A007, 1A202, 1A225 a 1A227, 1B201, 1B225 a 1B235, 1C002.b.3. ou b.4., 1C010.b., 1C202, 1C210, 1C216, 1C225 a 1C241 ou 1D201.
+1E201"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "utilização" dos produtos especificados em 1A002, 1A007, 1A202, 1A225 a 1A227, 1B201, 1B225 a 1B235, 1C002.b.3. ou b.4., 1C010.b., 1C202, 1C210, 1C216, 1C225 a 1C241 ou 1D201.
 
-1E202«Tecnologia», na aceção da Nota Geral sobre Tecnologia, para o «desenvolvimento» ou a «produção» dos produtos especificados em 1A007, 1A202 ou 1A225 a 1A227.
+1E202"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" ou a "produção" dos produtos especificados em 1A007, 1A202 ou 1A225 a 1A227.
 
-1E203«Tecnologia», na aceção da Nota Geral sobre Tecnologia, para o «desenvolvimento» do «*software*» especificado em 1D201.
+1E203"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" do "software" especificado em 1D201.
