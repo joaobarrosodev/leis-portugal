@@ -196,7 +196,7 @@
 
 [Artigo 43.º-B — Incentivos à recapitalização das empresas](anexo/artigo-0043-b.md)
 
-[Artigo 43.º-C — Incentivo fiscal à aquisição de participações sociais pelos trabalhadores](anexo/artigo-0043-c.md)
+[Artigo 43.º-C — Incentivo fiscal à aquisição de participações sociais de startups](anexo/artigo-0043-c.md)
 
 [Artigo 43.º-D — Regime fiscal de incentivo à capitalização das empresas](anexo/artigo-0043-d.md)
 
