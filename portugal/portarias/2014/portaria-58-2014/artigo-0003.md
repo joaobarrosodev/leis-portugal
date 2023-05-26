@@ -2,7 +2,7 @@
 
 1 - Os portos designados para a descarga ou transbordo de atum-rabilho (Thunnus thynnus), capturado na área regulamentar da Comissão Internacional para a Conservação dos Tunídeos do Atlântico (ICCAT), no Atlântico Este e Mediterrâneo, são:
 
-a) No Continente: Olhão, Peniche, Sesimbra e Viana do Castelo;
+a) No continente: Viana do Castelo, Matosinhos, Figueira da Foz, Peniche, Sesimbra, Sines e Olhão;
 
 b) Na Região Autónoma da Madeira: Funchal e Caniçal;
 
@@ -33,3 +33,5 @@ a) No Continente: Aveiro;
 b) Na Região Autónoma da Madeira: Funchal e Caniçal;
 
 c) Na Região Autónoma dos Açores: Horta.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 139/2023 - Diário da República n.º 101/2023, Série I de 2023-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/139-2023-213498833), em vigor a partir de 2023-05-26
