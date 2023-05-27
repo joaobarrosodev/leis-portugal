@@ -16,4 +16,8 @@
 
 8 - O disposto nos n.os 2 e 3 não é aplicável às despesas gerais decorrentes da organização e realização da ação de informação, classificadas como custos indiretos, as quais decorrem das despesas com pessoal apresentadas no pedido de pagamento.
 
+9 - O disposto nos n.os 2 e 3 não é aplicável a planos de ação apoiados exclusivamente através de custos simplificados.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 141/2023 - Diário da República n.º 102/2023, Série I de 2023-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/141-2023-213558640), em vigor a partir de 2023-05-27
+
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27
