@@ -19,3 +19,5 @@ d) Grau de preferência no reembolso, no pagamento de rendimentos e no pagamento
 5 - O valor das unidades de participação de cada categoria, quando diferente do de outras categorias, é calculado autonomamente pela divisão do valor líquido global de cada categoria pelo número de unidades de participação em circulação dessa mesma categoria.
 
 6 - Não obstante o disposto nos números anteriores, as diferentes categorias de unidades de participação não constituem compartimentos patrimoniais autónomos, devendo esta característica ser destacada nos respetivos documentos constitutivos.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

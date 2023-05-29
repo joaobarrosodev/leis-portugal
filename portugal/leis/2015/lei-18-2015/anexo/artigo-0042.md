@@ -37,3 +37,5 @@ a) A discriminação de todas as operações efetuadas tendo em vista a liquida�
 b) Declaração do liquidatário no sentido de que foram acautelados todos os direitos dos participantes do fundo de capital de risco.
 
 13 - O reembolso das unidades de participação mediante o pagamento referido no n.º 9 deve ocorrer no prazo máximo de um ano a contar da data de início da liquidação do fundo de capital de risco, podendo a CMVM, a pedido da entidade gestora devidamente fundamentado, prorrogar esse prazo.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

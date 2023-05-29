@@ -10,6 +10,8 @@
 
 5 - Aos fundos de capital de risco e de empreendedorismo social qualificados que se registem como gestores nos termos e para os efeitos previstos no Regulamento (UE) n.º 345/2013, do Parlamento Europeu e do Conselho, de 17 de abril e no Regulamento (UE) n.º 346/2013, do Parlamento Europeu e do Conselho, de 17 de abril, conforme alterados pelo Regulamento (UE) n.º 2017/1991, do Parlamento Europeu e do Conselho, de 25 de outubro, são aplicáveis as regras previstas nos números anteriores.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

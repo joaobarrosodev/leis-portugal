@@ -15,3 +15,5 @@ b) Disposições legais, regulamentares ou administrativas de países terceiros 
 c) Dificuldades relacionadas com a aplicação das referidas disposições legais, regulamentares ou administrativas.
 
 3 - Havendo fundamento para a recusa nos termos previstos no número anterior, a CMVM, antes de recusar o pedido, notifica os requerentes, dando-lhes o prazo máximo de 10 dias para suprirem a insuficiência ou para se pronunciarem quanto à apreciação da CMVM.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

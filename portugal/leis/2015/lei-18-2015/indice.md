@@ -20,6 +20,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
 
 [Artigo 2.º — Regras comuns](anexo/artigo-0002.md)
@@ -42,6 +44,8 @@
 
 ### Capítulo I — Condições de acesso
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 6.º — Âmbito de aplicação](anexo/artigo-0006.md)
 
 [Artigo 7.º — Registo e comunicação prévia](anexo/artigo-0007.md)
@@ -54,6 +58,8 @@
 
 ### Capítulo II — Sociedades de capital de risco
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 11.º — Forma jurídica, representação e capital social](anexo/artigo-0011.md)
 
 [Artigo 12.º — Fundos próprios](anexo/artigo-0012.md)
@@ -62,11 +68,17 @@
 
 ### Capítulo III — Investidores em capital de risco
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 14.º — Forma jurídica e firma](anexo/artigo-0014.md)
 
 ### Capítulo IV — Fundos de capital de risco
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 15.º — Forma e regime jurídico](anexo/artigo-0015.md)
 
@@ -74,11 +86,15 @@
 
 #### Secção II — Entidades gestoras
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 17.º — Gestão](anexo/artigo-0017.md)
 
 [Artigo 18.º — Deveres das entidades gestoras](anexo/artigo-0018.md)
 
 #### Secção III — Regulamento de gestão e funcionamento dos fundos de capital de risco
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 19.º — Regulamento de gestão](anexo/artigo-0019.md)
 
@@ -114,6 +130,8 @@
 
 #### Secção IV — Assembleias de participantes
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 35.º — Assembleia de participantes](anexo/artigo-0035.md)
 
 [Artigo 36.º — Assembleia anual de participantes](anexo/artigo-0036.md)
@@ -121,6 +139,8 @@
 [Artigo 37.º — Invalidade das deliberações](anexo/artigo-0037.md)
 
 #### Secção V — Vicissitudes dos fundos de capital de risco
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 38.º — Duração e prorrogação](anexo/artigo-0038.md)
 
@@ -136,7 +156,11 @@
 
 ## Título III — Atividade de investimento em capital de risco acima dos limiares relevantes
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 ### Capítulo I — Entidades e organismos abrangidos
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 44.º — Âmbito de aplicação](anexo/artigo-0044.md)
 
@@ -172,6 +196,8 @@
 
 ### Capítulo IV — Condições de funcionamento dos organismos de investimento em capital de risco
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 58.º — Organismos de investimento em capital de risco geridos por entidades acima dos limiares relevantes](anexo/artigo-0058.md)
 
 [Artigo 59.º — Gestão da liquidez](anexo/artigo-0059.md)
@@ -190,11 +216,15 @@
 
 ### Capítulo VI — Gestão e comercialização em Portugal e na União Europeia
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 65.º — Direitos e procedimentos aplicáveis](anexo/artigo-0065.md)
 
 [Artigo 65.º-A — Regime jurídico dos gestores de fundos de capital de risco e de empreendedorismo social qualificados](anexo/artigo-0065-a.md)
 
 ## Título IV — «Gestão e comercialização de fundos de capital de risco e de empreendedorismo social qualificados sob a designação EuVECA ou EuSEF»
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)
 
@@ -215,6 +245,8 @@
 [Artigo 73.º — Cooperação e troca de informação](anexo/artigo-0073.md)
 
 ## Título V — Regime sancionatório
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 74.º — Âmbito de aplicação](anexo/artigo-0074.md)
 

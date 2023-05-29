@@ -13,3 +13,5 @@
 6 - O regulamento de gestão do fundo de capital de risco define as condições aplicáveis à transferência de unidades de participação entre compartimentos patrimoniais autónomos.
 
 7 - São mantidas contas autónomas para cada um dos compartimentos patrimoniais autónomos.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

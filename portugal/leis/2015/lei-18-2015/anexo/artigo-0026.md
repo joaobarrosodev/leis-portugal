@@ -13,3 +13,5 @@
 6 - São nulos os atos da entidade gestora ou as deliberações das assembleias de participantes que isentem, total ou parcialmente, os participantes da obrigação de efetuar as entradas estipuladas, salvo no caso de redução do capital.
 
 7 - A CMVM deve participar ao Ministério Público os atos a que se refere o número anterior para efeitos de interposição, por este, das competentes ações de declaração de nulidade.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

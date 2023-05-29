@@ -37,3 +37,5 @@ f) A medida em que o efeito de alavancagem está garantido;
 g) O rácio entre o ativo e o passivo;
 
 h) A escala, a natureza e a extensão da atividade das sociedades gestoras de fundos de capital de risco e sociedades de investimento em capital de risco nos mercados em questão.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

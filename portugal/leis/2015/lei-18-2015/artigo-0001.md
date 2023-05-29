@@ -13,3 +13,5 @@ b) Assegura a execução, na ordem jurídica interna, do Regulamento (UE) n.º 3
 2 - Em concretização do disposto na alínea a) do número anterior, a presente lei procede à revisão do regime aplicável ao exercício da atividade de investimento em capital de risco, aprovado pelo Decreto-Lei n.º 375/2007, de 8 de novembro, e aprova um novo regime jurídico, que inclui igualmente a atividade de investimento em empreendedorismo social e de investimento alternativo especializado.
 
 3 - Em concretização do disposto na alínea b) do número anterior, a presente lei procede à designação da autoridade competente para a supervisão das entidades gestoras dos fundos europeus de capital de risco («EuVECA») e dos fundos europeus de empreendedorismo social («EuSEF») bem como à definição do regime sancionatório aplicável às entidades gestoras dos EuVECA e EuSEF pela violação das normas dos referidos Regulamentos.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

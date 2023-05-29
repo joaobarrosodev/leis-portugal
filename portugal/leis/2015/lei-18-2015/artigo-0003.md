@@ -13,3 +13,5 @@
 6 - Os pedidos de registo de fundos de capital de risco e de sociedades de capital de risco pendentes à data da entrada em vigor da presente lei devem adequar-se ao regime previsto no Regime Jurídico, aprovado em anexo à presente lei, e demais normas regulamentares.
 
 7 - As remissões legais ou contratuais para o Decreto-Lei n.º 375/2007, de 8 de novembro, consideram-se feitas para as disposições correspondentes do Regime Jurídico, aprovado em anexo à presente lei.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

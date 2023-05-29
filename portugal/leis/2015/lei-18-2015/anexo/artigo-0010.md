@@ -54,4 +54,6 @@ e) As que sejam integradas por membros dos órgãos sociais das entidades referi
 
 11 - Compete à sociedade de capital de risco e à entidade gestora do fundo de capital de risco conhecer as circunstâncias e relações previstas nas alíneas a) e c) do n.º 2 e no n.º 8.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

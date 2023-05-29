@@ -25,3 +25,5 @@
 12 - A assembleia de participantes apenas pode deliberar sobre matérias que, nos termos do presente Regime Jurídico, sejam da sua competência, ou sobre aquelas para as quais sejam expressamente solicitadas pela entidade gestora e, unicamente, com base em propostas apresentadas pela entidade gestora, não podendo, salvo acordo da entidade gestora, modificar ou substituir as propostas por esta submetidas a deliberação da assembleia.
 
 13 - As deliberações da assembleia de participantes vinculam os titulares de unidades de participação que não estiveram presentes, bem como os que se abstiveram ou votaram vencidos.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

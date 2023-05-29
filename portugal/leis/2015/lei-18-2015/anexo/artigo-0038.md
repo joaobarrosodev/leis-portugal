@@ -11,3 +11,5 @@
 5 - À liquidação financeira do resgate das unidades de participação aplica-se, com as devidas adaptações, o disposto no n.º 13 do artigo 42.º
 
 6 - A entidade gestora comunica à CMVM a prorrogação da duração do fundo de capital de risco no prazo de 15 dias a contar da data da deliberação.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

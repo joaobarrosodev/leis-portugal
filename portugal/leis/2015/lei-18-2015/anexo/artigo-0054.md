@@ -35,3 +35,5 @@ b) Ser comunicada ao depositário do organismo de investimento em capital de ris
 7 - A reutilização de ativos pelo depositário do organismo de investimento em capital de risco depende de consentimento prévio da sociedade gestora de fundos de capital de risco ou da sociedade de investimento em capital de risco, conforme aplicável.
 
 8 - A previsão da possibilidade referida nos n.os 5 e 7 apenas é possível nos organismos de investimento em capital de risco exclusivamente destinados a investidores qualificados.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

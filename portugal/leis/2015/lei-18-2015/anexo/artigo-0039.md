@@ -9,3 +9,5 @@
 4 - O direito de preferência referido no n.º 2 pode ser suprimido ou limitado por deliberação da assembleia de participantes tomada por maioria de, pelo menos, dois terços dos votos emitidos, sob proposta da entidade gestora, na qual não podem votar os beneficiários da referida supressão ou limitação.
 
 5 - À realização das entradas por virtude de aumento de capital aplica-se o disposto na segunda parte do n.º 4 do artigo 20.º e no artigo 27.º
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

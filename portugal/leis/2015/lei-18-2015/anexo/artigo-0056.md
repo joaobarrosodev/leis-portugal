@@ -13,3 +13,5 @@ b) Dispor de procedimentos de controlo interno adequados, incluindo, em especial
 a) Cada transação em que o organismo de investimento em capital de risco participe possa ser reconstituída quanto à sua origem, às partes nela envolvidas, à sua natureza e o momento e local em que foi efetuada; e
 
 b) Os ativos dos organismos de investimento em capital de risco sejam investidos de acordo com os respetivos regulamento de gestão e com a legislação em vigor.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
