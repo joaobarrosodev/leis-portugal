@@ -19,3 +19,5 @@ a) Permitam à entidade responsável pela gestão calcular o valor da unidade de
 b) Assentem em dados de mercado ou em modelos de avaliação, incluindo sistemas baseados em custos amortizados.
 
 6 - Considera-se que os critérios referidos nos n.os 4 e 5 são respeitados no caso de instrumentos financeiros que são normalmente negociados no mercado monetário, conforme referidos no n.º 1, e que são admitidos à negociação ou negociados num mercado regulamentado, em conformidade com a alínea a) do n.º 1 do artigo 172.º, exceto se a entidade responsável pela gestão disponha de informações que conduzam a uma conclusão diferente.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

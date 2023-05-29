@@ -34,6 +34,8 @@ c) Usado sem alteração ou aditamentos, com exceção da tradução, em todos o
 
 9 - O disposto no n.º 1 não é aplicável aos organismos de investimento alternativo dirigidos exclusivamente a investidores profissionais.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

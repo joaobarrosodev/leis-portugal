@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-12-10 | Decreto-Lei n.º 109-F/2021 |
 | 2022-01-30 | Lei n.º 99-A/2021 |
 | 2022-07-01 | Decreto-Lei n.º 31/2022 |
+| 2023-05-29 | Decreto-Lei n.º 27/2023 |

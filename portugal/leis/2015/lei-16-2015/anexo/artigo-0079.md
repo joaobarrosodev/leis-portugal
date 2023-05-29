@@ -42,4 +42,6 @@ d) Observam o disposto nos artigos 44.º e 45.º do Regulamento Delegado (UE) n.
 
 9 - Tendo em conta a natureza, dimensão e complexidade das atividades do organismo de investimento coletivo, a CMVM verifica a adequação dos processos de avaliação de crédito da entidade gestora, avalia a utilização das referências a notações de risco nas políticas de investimento dos organismos de investimento coletivo e, caso se justifique, incentiva a atenuação do impacto de tais referências, tendo em vista reduzir a dependência exclusiva ou mecânica das entidades gestoras em relação às notações de risco.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

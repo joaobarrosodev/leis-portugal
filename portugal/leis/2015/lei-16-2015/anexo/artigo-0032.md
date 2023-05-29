@@ -17,3 +17,5 @@ f) Data prevista para a produção de efeitos da fusão;
 g) Normas aplicáveis, respetivamente, à transferência dos ativos e passivos, quando ocorra, e à troca das unidades de participação.
 
 2 - Para efeitos da realização da operação de fusão, adotam-se critérios de avaliação idênticos para o mesmo tipo de ativos e de passivos que integram o património dos organismos de investimento coletivo em valores mobiliários envolvidos, sendo adotados, para esse fim, os critérios de avaliação estabelecidos nos documentos constitutivos do organismo de investimento coletivo em valores mobiliários que resultar da fusão.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

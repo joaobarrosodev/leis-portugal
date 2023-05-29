@@ -11,3 +11,5 @@
 5 - A disponibilização do documento com as informações fundamentais destinadas aos investidores e do prospeto em suporte duradouro diferente do papel ou através da Internet obedece às condições estabelecidas no Regulamento (UE) n.º 583/2010, de 1 de julho de 2010.
 
 6 - A publicação dos relatórios e contas e os respetivos relatórios do auditor pode ser substituída pela divulgação de um aviso com a menção de que os documentos se encontram à disposição do público nos locais indicados no prospeto e no documento com as informações fundamentais destinadas aos investidores e que os mesmos podem ser enviados sem encargos aos participantes que o requeiram.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

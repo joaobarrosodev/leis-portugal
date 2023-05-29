@@ -27,3 +27,5 @@ h) Cujas ações estejam admitidas à negociação em mercado regulamentado ou e
 a) Definir os termos em que são valorizadas as participações das sociedades imobiliárias a adquirir e detidas pelos organismos de investimento imobiliário;
 
 b) Impor condições adicionais de transparência para que as sociedades imobiliárias possam, em qualquer momento, integrar o ativo dos organismos de investimento imobiliário.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

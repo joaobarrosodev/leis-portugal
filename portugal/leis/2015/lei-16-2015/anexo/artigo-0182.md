@@ -69,3 +69,5 @@ e) Devem ser comunicadas outras alterações às regras em vigor que o organismo
 a) Caso o organismo de tipo alimentação e o organismo de tipo principal estejam autorizados no mesmo Estado membro, o contrato fica sujeito à sua legislação e os seus tribunais são o único foro competente;
 
 b) Caso estejam autorizados em Estados membros diferentes, o contrato fica sujeito à legislação de um deles e os tribunais do Estado membro cuja legislação seja a aplicável são o único foro competente.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

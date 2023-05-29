@@ -15,3 +15,5 @@ c) São publicados de forma adequada, devendo para o efeito:
 i) O seu processo de publicação assentar em procedimentos sólidos para recolher preços, calcular e, posteriormente, publicar o valor do índice, incluindo o método de determinação do valor dos ativos para os quais o preço de mercado não se encontra disponível;
 
 ii) Ser prestadas, numa base alargada e em tempo útil, informações relevantes sobre assuntos como as metodologias de cálculo e de reformulação dos índices, as alterações dos índices ou quaisquer dificuldades operacionais na prestação de informações atempadas ou exatas.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

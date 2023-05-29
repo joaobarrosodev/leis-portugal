@@ -35,3 +35,5 @@ b) O organismo de tipo alimentação se tornar participante de um dos organismos
 4 - Sem prejuízo do disposto no n.º 1, caso a entidade responsável pela gestão do organismo de investimento coletivo em valores mobiliários de tipo principal tenha enviado à entidade responsável pela gestão do organismo de tipo alimentação a informação referida no artigo 181.º ou informação equivalente, com uma antecedência superior a quatro meses em relação à respetiva data de produção de efeitos, a entidade responsável pela gestão do organismo de tipo alimentação pode remeter à CMVM o pedido ou a comunicação até três meses antes da data efetiva de fusão ou cisão do organismo de tipo principal.
 
 5 - A entidade responsável pela gestão do organismo de investimento coletivo em valores mobiliários de tipo alimentação comunica de imediato aos seus participantes e à entidade responsável pela gestão do organismo de tipo principal sobre a sua intenção de liquidação.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

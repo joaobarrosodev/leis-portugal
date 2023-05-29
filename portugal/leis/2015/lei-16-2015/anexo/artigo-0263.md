@@ -12,4 +12,6 @@
 
 6 - O reembolso pelas despesas referidas no número anterior é calculado à razão de metade de 1 UC nas primeiras 100 folhas ou fração do processado e de um décimo de UC por cada conjunto subsequente de 25 folhas ou fração do processado.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Revogado pelo/a Artigo 6.º do/a [Lei n.º 25/2020 - Diário da República n.º 130/2020, Série I de 2020-07-07](https://diariodarepublica.pt/dr/detalhe/lei/25-2020-137350708), em vigor a partir de 2020-07-08

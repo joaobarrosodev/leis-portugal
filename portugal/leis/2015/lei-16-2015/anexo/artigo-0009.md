@@ -13,3 +13,5 @@ b) Excecionalmente, e mediante autorização da CMVM, nos restantes casos.
 4 - A subscrição implica a aceitação do disposto nos documentos constitutivos do organismo de investimento coletivo e confere à entidade responsável pela gestão os poderes necessários para realizar os atos relativos à sua administração.
 
 5 - Os participantes de organismos de investimento coletivo fechados gozam de direito de preferência na subscrição de novas unidades de participação, salvo previsão em contrário nos documentos constitutivos.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

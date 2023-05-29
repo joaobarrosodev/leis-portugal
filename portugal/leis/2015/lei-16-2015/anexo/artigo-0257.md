@@ -30,6 +30,8 @@ m) A violação do dever de alterar imediatamente a firma e o objeto social da S
 
 n) A prática de atos sem a autorização ou sem o registo devidos, ou fora do âmbito que resulta da autorização ou do registo, ou relativamente aos quais tenha havido oposição prévia da CMVM, não punidos como contraordenação muito grave.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 25/2020 - Diário da República n.º 130/2020, Série I de 2020-07-07](https://diariodarepublica.pt/dr/detalhe/lei/25-2020-137350708), em vigor a partir de 2020-07-08
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01

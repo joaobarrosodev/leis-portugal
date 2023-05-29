@@ -31,3 +31,5 @@ f) A forma e o momento em que devem ser tratados os pedidos adicionais de assist
 9 - Caso o organismo de investimento coletivo em valores mobiliários de tipo alimentação e o de tipo principal não usem a mesma data de fecho de contas, o contrato de troca de informações deve incluir a forma e o momento em que o auditor do organismo de tipo principal deve apresentar o relatório exigido pelo n.º 4, e respetivos projetos, ao auditor do organismo de tipo alimentação.
 
 10 - Em relação à jurisdição e foro competente do contrato de troca de informações, aplica-se, com as devidas adaptações, o disposto no n.º 7 do artigo 182.º
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

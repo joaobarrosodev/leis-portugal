@@ -19,3 +19,5 @@ e) Se o organismo de investimento coletivo em valores mobiliários de tipo princ
 4 - Caso o organismo de investimento coletivo em valores mobiliários de tipo principal não seja autorizado em Portugal, o organismo de investimento coletivo em valores mobiliários de tipo alimentação deve igualmente fornecer à CMVM um certificado emitido pelas autoridades competentes do organismo de tipo principal, atestando que o mesmo é um organismo de investimento coletivo em valores mobiliários, ou um compartimento patrimonial autónomo deste, que satisfaz as condições estabelecidas nas alíneas b) e c) do n.º 4 do artigo anterior.
 
 5 - Os documentos devem ser fornecidos pelo organismo de investimento coletivo em valores mobiliários de tipo alimentação em português, numa língua de uso corrente na esfera financeira internacional ou noutro idioma autorizado pela CMVM.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

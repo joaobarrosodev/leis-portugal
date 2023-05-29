@@ -39,3 +39,5 @@ a) Informados, devidamente e sem demoras indevidas, da aquisição de uma posiç
 b) Tenham acesso à informação referida no número anterior.
 
 7 - A entidade responsável pela gestão fornece à CMVM e aos participantes do organismo de investimento alternativo informações sobre o financiamento da aquisição de posição de controlo em sociedade não cotada.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

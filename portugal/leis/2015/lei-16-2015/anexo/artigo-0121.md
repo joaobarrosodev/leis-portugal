@@ -48,6 +48,8 @@ a) Da receção de todos os pagamentos efetuados pelos participantes ou em nome 
 
 b) Do correto registo de qualquer numerário do organismo de investimento coletivo em contas abertas em nome do organismo de investimento coletivo ou da entidade responsável pela gestão que age em nome deste, num banco central, numa instituição de crédito da União Europeia ou num banco autorizado num país terceiro ou noutra entidade da mesma natureza no mercado relevante onde são exigidas contas em numerário, desde que essa entidade esteja sujeita a regulamentação e supervisão prudenciais eficazes que tenham o mesmo efeito que a legislação da União e sejam efetivamente aplicadas, nos termos dos n.os 5 a 7 do artigo 306.º do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29

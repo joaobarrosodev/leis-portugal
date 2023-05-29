@@ -218,4 +218,6 @@ b) Nas alíneas a) a c) do artigo 49.º, tratando-se do estabelecimento de sucur
 
 14 - As atividades das sociedades gestoras de fundos de investimento mobiliário e das sociedades gestoras de fundos de investimento imobiliário com sede noutro Estado membro da União Europeia que exerçam atividades em Portugal mediante o estabelecimento de uma sucursal ficam sujeitas às regras de conduta, incluindo no que respeita a conflitos de interesse, previstas na legislação portuguesa.»
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Retificado pelo/a [Declaração de Retificação n.º 16/2015 - Diário da República n.º 77/2015, Série I de 2015-04-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/16-2015-67040486), em vigor a partir de 2015-03-26

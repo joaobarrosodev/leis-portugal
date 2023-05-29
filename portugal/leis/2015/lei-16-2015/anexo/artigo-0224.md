@@ -31,3 +31,5 @@ b) Qualquer pessoa singular ou coletiva atuando em nome próprio, mas por conta 
 7 - A presente secção aplica-se sem prejuízo do disposto nos artigos 412.º e 413.º do Código do Trabalho, aprovado pela Lei n.º 7/2009, de 12 de fevereiro, quanto ao tratamento de informações confidenciais.
 
 8 - As regras previstas na presente secção aplicam-se apenas na medida em que não sejam aplicáveis as regras relativas a participações qualificadas e a ofertas públicas de aquisição obrigatórias previstas no Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

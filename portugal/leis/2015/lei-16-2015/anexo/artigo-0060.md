@@ -20,4 +20,6 @@ iii) O preço de subscrição ou resgate, definido pela entidade responsável pe
 
 5 - A CMVM pode definir, por regulamento, os termos de divulgação da informação contida no parecer do auditor, nos relatórios de avaliação considerados para efeitos dos aumentos e reduções do capital do organismo de investimento e noutros elementos de informação.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

@@ -25,3 +25,5 @@ g) Uma descrição das incidências fiscais para o organismo de investimento col
 5 - Os organismos de investimento coletivo em valores mobiliários de tipo alimentação devem indicar, em todas as ações publicitárias, o organismo de tipo principal no qual investem permanentemente 85 % ou mais do valor líquido global.
 
 6 - É transmitida pelo organismo de investimento coletivo em valores mobiliários de tipo alimentação aos investidores, a pedido destes e sem encargos, uma cópia em papel do prospeto e dos relatórios e contas anual e semestral do organismo de tipo principal.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

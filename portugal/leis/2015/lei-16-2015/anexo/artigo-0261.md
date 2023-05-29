@@ -24,6 +24,8 @@ g) Suspensão do exercício do direito de voto atribuído aos titulares de parti
 
 5 - No caso de ser aplicada a sanção acessória prevista nas alíneas c), e) e f) do n.º 1, a CMVM ou o tribunal comunicam a condenação à entidade que concedeu a autorização ou averbou o registo, para execução dos efeitos da sanção.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 25/2020 - Diário da República n.º 130/2020, Série I de 2020-07-07](https://diariodarepublica.pt/dr/detalhe/lei/25-2020-137350708), em vigor a partir de 2020-07-08
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29

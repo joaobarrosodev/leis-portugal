@@ -27,3 +27,5 @@ a) Com pelo menos um mês de antecedência em relação à data de respetiva pro
 b) Imediatamente, no caso de alterações imprevistas.
 
 9 - É correspondentemente aplicável o disposto nos n.os 2 e 3 do artigo 232.º
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

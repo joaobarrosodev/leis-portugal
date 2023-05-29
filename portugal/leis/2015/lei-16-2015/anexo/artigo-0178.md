@@ -15,3 +15,5 @@ c) São fornecidos por entidade independente do organismo de investimento coleti
 4 - A alínea c) do número anterior não exclui a situação em que o fornecedor do índice e o organismo de investimento coletivo em valores mobiliários fazem parte do mesmo grupo económico, desde que existam disposições efetivas para a gestão de conflitos de interesse.
 
 5 - O limite referido no n.º 1 é elevado para 35 %, apenas em relação a uma única entidade, se tal for justificado por condições excecionais verificadas nos mercados regulamentados em que predominem determinados valores mobiliários ou instrumentos do mercado monetário.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

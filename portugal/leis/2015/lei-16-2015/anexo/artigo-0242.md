@@ -13,3 +13,5 @@ a) Após informar as autoridades do Estado membro de origem do organismo de inve
 b) Se necessário, remete a questão para a Autoridade Europeia dos Valores Mobiliários e dos Mercados, que pode agir no exercício das suas competências.
 
 5 - A CMVM notifica a Comissão Europeia e a Autoridade Europeia dos Valores Mobiliários e dos Mercados das medidas tomadas ao abrigo da alínea a) do número anterior.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

@@ -19,3 +19,5 @@ d) Uma declaração de que os participantes têm o direito de pedir o resgate da
 5 - O organismo de investimento coletivo em valores mobiliários de tipo alimentação não pode investir em unidades de participação do organismo de investimento coletivo em valores mobiliários de tipo principal, para além do limite aplicável nos termos do n.º 1 do artigo 177.º, antes do termo do período de 30 dias referido no n.º 3.
 
 6 - As informações previstas no n.º 1 devem ser prestadas nos termos do disposto nos n.os 3 e 4 do artigo 37.º
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

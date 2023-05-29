@@ -27,3 +27,5 @@ i) Respeitem os critérios estabelecidos na alínea a);
 ii) Tenham como subjacentes outros ativos, ainda que estes difiram dos referidos no artigo 172.º;
 
 2 - Consideram-se na situação prevista na alínea a) do número anterior, salvo informações obtidas pela entidade responsável pela gestão que conduzam a conclusão diferente, os valores mobiliários admitidos à negociação ou negociados num mercado regulamentado.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

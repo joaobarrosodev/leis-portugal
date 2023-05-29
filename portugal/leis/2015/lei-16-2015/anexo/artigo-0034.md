@@ -18,4 +18,6 @@
 
 9 - Entre a data em que o documento de informação previsto no n.º 1 é fornecido aos participantes e a data em que a fusão produz efeitos, o documento de informação e o documento com informações fundamentais destinadas aos investidores atualizado respeitante ao organismo de investimento coletivo em valores mobiliários incorporante são disponibilizados a cada novo participante que adquira ou subscreva unidades de participação dos organismos de investimento coletivo em valores mobiliários envolvidos, assim como a qualquer investidor que os solicite.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

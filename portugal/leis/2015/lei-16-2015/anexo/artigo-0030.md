@@ -25,3 +25,5 @@ b) No caso de fusões transfronteiriças, as autoridades competentes do Estado m
 8 - A autorização da fusão abrange igualmente a autorização para a constituição do novo organismo de investimento coletivo em valores mobiliários ou a aprovação das alterações dos documentos constitutivos do organismo incorporante, consoante os casos, se este for constituído em Portugal, e tem em conta os órgãos de administração e as entidades gestoras envolvidas, a adequação dos meios técnicos, materiais e humanos da entidade responsável pela gestão do organismo de investimento coletivo em valores mobiliários que resultar da fusão.
 
 9 - Caso sejam igualmente competentes para a autorização da fusão autoridades de outros Estados membros, deve a CMVM tomar a sua decisão em estreita colaboração com as mesmas.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

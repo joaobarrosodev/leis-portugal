@@ -20,4 +20,6 @@ c) Alteração ou revogação dos contratos celebrados com intermediário financ
 
 7 - A entidade responsável pela gestão presta à CMVM e aos investidores que mantenham investimentos no OICVM a informação e os documentos legalmente exigíveis no âmbito da sua comercialização no Estado-Membro de acolhimento do OICVM, através de meios eletrónicos ou quaisquer outros meios de comunicação à distância, na língua oficial ou numa das línguas oficiais desse Estado-Membro, ou numa língua aprovada pelas suas autoridades competentes.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2021-12-10

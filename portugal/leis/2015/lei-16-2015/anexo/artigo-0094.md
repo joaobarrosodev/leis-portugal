@@ -10,4 +10,6 @@ b) Por avaliador externo, que deverá ser uma pessoa singular ou coletiva indepe
 
 3 - Caso a função de avaliação dos ativos não seja desempenhada por um avaliador externo, a CMVM pode exigir que os procedimentos de avaliação sejam verificados por um auditor registado na CMVM, se adequado, ou por outro avaliador externo, nos termos previstos em regulamento da CMVM.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

@@ -9,3 +9,5 @@
 4 - Os ativos subjacentes dos índices financeiros são suficientemente líquidos, permitindo, com base na informação divulgada nos termos da alínea c) do artigo 167.º, a reprodução dos índices pelos investidores.
 
 5 - São instrumentos financeiros derivados sobre uma combinação dos ativos referidos na alínea e) do n.º 1 do artigo 172.º aqueles que, não cumprindo os critérios estabelecidos nos números anteriores e no artigo 167.º, preenchem os critérios estabelecidos na alínea e) do n.º 1 do artigo 172.º, com exceção dos índices financeiros.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

@@ -11,3 +11,5 @@ c) À CMVM.
 2 - A notificação de posição de controlo prevista no número anterior deve informar sobre as matérias referidas nas alíneas d) a f) do n.º 4 do artigo anterior.
 
 3 - A entidade responsável pela gestão solicita na notificação à sociedade emitente, com sede na União Europeia, de ações admitidas à negociação em mercado regulamentado, que o órgão de administração desta informe devidamente e de imediato os representantes dos trabalhadores ou, na falta desses representantes, os próprios trabalhadores, da aquisição de uma posição de controlo pelo organismo de investimento alternativo por si gerido e das informações referidas no número anterior.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

@@ -9,3 +9,5 @@ a) Estas operações se enquadrarem no exercício da atividade dos participantes
 b) Nos organismos de investimento alternativo de subscrição particular ou exclusivamente dirigidos a investidores qualificados, haja acordo prévio de todos os participantes e previsão nos documentos constitutivos.
 
 3 - A entidade responsável pela gestão não pode, por conta do organismo de investimento alternativo sob gestão, efetuar promessas de venda de imóveis que ainda não estejam na titularidade do organismo de investimento alternativo, salvo as promessas de venda de imóveis efetuadas no âmbito de projetos de construção e de reabilitação de imóveis.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

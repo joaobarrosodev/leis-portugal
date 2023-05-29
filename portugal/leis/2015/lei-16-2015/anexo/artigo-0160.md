@@ -13,3 +13,5 @@ a) Quatro meses para o relatório e contas relativos ao exercício económico an
 b) Dois meses para o relatório e contas relativos ao primeiro semestre.
 
 3 - Não se aplica o disposto na alínea b) do n.º 1 aos organismos de investimento alternativo de subscrição particular ou dirigidos exclusivamente a investidores qualificados.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

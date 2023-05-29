@@ -15,3 +15,5 @@ c) Comercialização de organismos de investimento alternativo da União Europei
 d) Gestão de organismos de investimento alternativo da União Europeia em Estado membro diferente do Estado membro de referência por entidade gestora de país terceiro autorizada em Portugal.
 
 4 - Os regulamentos da CMVM necessários à execução do Regime Geral entram em vigor no dia útil seguinte à entrada em vigor do mesmo, sem prejuízo de serem publicados previamente.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

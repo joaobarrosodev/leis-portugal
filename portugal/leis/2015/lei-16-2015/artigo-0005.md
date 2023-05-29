@@ -31,3 +31,5 @@ c) Autorização junto da CMVM, no que respeita aos organismos de investimento c
 12 - O artigo 237.º do Regime Geral aprovado em anexo à presente lei cessa a sua vigência na data fixada nos termos do ato delegado a ser adotado pela Comissão nos termos do n.º 6 do artigo 68.º da Diretiva n.º 2011/61/UE, do Parlamento Europeu e do Conselho, de 8 de junho de 2011.
 
 13 - As remissões legais ou contratuais para o regime jurídico dos fundos de investimento imobiliário e para o regime jurídico dos organismos de investimento coletivo consideram-se feitas para as disposições equivalentes do Regime Geral aprovado em anexo à presente lei, com as adaptações necessárias.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

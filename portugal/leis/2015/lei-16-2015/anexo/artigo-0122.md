@@ -36,4 +36,6 @@ d) Tenha sido celebrado um contrato escrito entre o depositário e a entidade re
 
 e) Tenha sido celebrado um contrato escrito entre o depositário e o terceiro que transfira expressamente a responsabilidade do depositário para a entidade local em causa e permita à entidade responsável pela gestão ou ao depositário em nome desta responsabilizar de forma idêntica a entidade local relativamente à perda dos instrumentos financeiros.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29

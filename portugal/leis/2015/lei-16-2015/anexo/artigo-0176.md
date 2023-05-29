@@ -44,6 +44,8 @@ b) 5 % do seu valor líquido global, nos outros casos.
 
 18 - No caso de investimento em instrumentos financeiros derivados baseados num índice, os valores que o integram não contam para efeitos dos limites referidos no presente artigo e no n.º 1 do artigo 148.º desde que, quanto a este, o índice cumpra os requisitos previstos no n.º 3 do artigo 178.º
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 31/2022 - Diário da República n.º 88/2022, Série I de 2022-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2022-183079162), em vigor a partir de 2022-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

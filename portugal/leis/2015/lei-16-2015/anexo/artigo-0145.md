@@ -11,3 +11,5 @@ a) Pelo mesmo perito avaliador em mais do que duas datas sucessivas;
 b) Em cada período de quatro anos, pelo mesmo perito avaliador em mais do que 50 % das valorizações.
 
 4 - Excetuam-se dos n.os 2 e 3 as avaliações de projetos de construção ou de reabilitação de imóveis ou de obras de melhoramento, ampliação e requalificação de imóveis de montante significativo, caso em que os mesmos peritos avaliadores podem realizar todas as avaliações exigíveis até à conclusão do projeto ou da obra.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

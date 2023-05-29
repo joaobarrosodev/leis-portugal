@@ -11,3 +11,5 @@ b) Afetar a continuidade do exercício da atividade do organismo de investimento
 c) Determinar a emissão de um relatório de auditoria qualificado, designadamente nas modalidades de «opinião com reservas», «escusa de opinião» ou «opinião adversa».
 
 3 - Não obstante o disposto no n.º 1, as entidades responsáveis pela gestão que comercializem organismos de investimento alternativo de país terceiro exclusivamente dirigido a investidores qualificados em Portugal podem submeter a informação financeira contida nos documentos de prestação de contas relativa a esses organismos a auditoria conforme às normas internacionais de auditoria em vigor no Estado membro ou em país terceiro em que os organismos se encontrem estabelecidos.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

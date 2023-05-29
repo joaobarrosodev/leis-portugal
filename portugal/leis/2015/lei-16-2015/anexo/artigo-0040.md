@@ -9,3 +9,5 @@
 4 - As fusões que tenham produzido efeitos nos termos do n.º 2 não podem ser declaradas nulas.
 
 5 - No caso das fusões transfronteiriças em que o organismo de investimento coletivo em valores mobiliários incorporante não esteja estabelecido em Portugal, as datas referidas no n.º 2 são fixadas pela lei do Estado membro deste.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

@@ -14,4 +14,6 @@ b) Gerem um ou mais OIA cujos únicos investidores sejam a entidade gestora ou a
 
 3 - A referência a SGOIC abrange as sociedades de investimento coletivo autogeridas, sem prejuízo da aplicação das exceções previstas no número anterior quando aquelas forem OIA.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 50/2020 - Diário da República n.º 165/2020, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/lei/50-2020-141084326), em vigor a partir de 2020-08-26

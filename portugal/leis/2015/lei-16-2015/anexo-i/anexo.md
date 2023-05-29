@@ -52,6 +52,8 @@ u) As regras previamente previstas não podem ser afastadas, designadamente atra
 
 4 - O comité de remunerações é responsável pela preparação das decisões relativas à remuneração, incluindo as decisões com implicações em termos de riscos e gestão dos riscos da entidade gestora ou do organismo de investimento coletivo em causa, que devam ser tomadas pelo órgão de fiscalização. O comité de remunerações é presidido por um membro do órgão de administração que não desempenhe funções executivas na entidade gestora em causa. O comité de remunerações é composto por membros do órgão de administração que não desempenhem funções executivas na entidade gestora em causa.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

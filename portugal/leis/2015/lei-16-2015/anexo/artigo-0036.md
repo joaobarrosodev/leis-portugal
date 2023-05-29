@@ -49,3 +49,5 @@ c) A informação que, caso votem contra a proposta de fusão ou que se abstenha
 5 - Se os principais elementos da fusão forem resumidos no início do documento que informe os participantes do projeto de fusão devem ser feitas referências às partes do documento onde se encontra a informação desenvolvida.
 
 6 - No caso de fusões transfronteiriças, os organismos de investimento coletivo em valores mobiliários incorporados e o organismo de investimento coletivo em valores mobiliários incorporante explicam em linguagem não técnica os termos e procedimentos que caracterizam o outro organismo de investimento coletivo em valores mobiliários que difiram dos termos e procedimentos utilizados em Portugal.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

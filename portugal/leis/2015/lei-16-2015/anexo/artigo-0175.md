@@ -25,3 +25,5 @@ c) Efetuar vendas a descoberto de valores mobiliários, instrumentos do mercado 
 d) Conceder créditos ou dar garantias.
 
 5 - O disposto na alínea d) do número anterior não obsta à aquisição dos instrumentos financeiros referidos na alínea c) do mesmo número, não inteiramente realizados.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

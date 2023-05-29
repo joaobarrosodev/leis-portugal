@@ -36,6 +36,8 @@ i) Benefícios ilegítimos, ao disposto nos artigos 313.º e 313.º-A, nos n.os 
 
 j) Avaliação do caráter adequado da operação, ao disposto nos n.os 1 a 5 do artigo 314.º, no artigo 314.º-A e nas alíneas a) a d) do n.º 1 e nos n.os 2 e 3 do artigo 314.º-D.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30
 
 > Aditado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01

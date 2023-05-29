@@ -15,3 +15,5 @@ a) Aos participantes dos organismos de investimento coletivo em valores mobiliá
 b) À CMVM no prazo máximo de cinco dias após a data de produção de efeitos da fusão e, no caso de fusões transfronteiriças, às demais autoridades competentes envolvidas, a seu pedido.
 
 3 - Considera-se independente qualquer dos auditores dos organismos de investimento coletivo em valores mobiliários envolvidos na fusão.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

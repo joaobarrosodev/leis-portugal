@@ -33,3 +33,5 @@ c) Alterem os documentos constitutivos de forma a converterem-se em organismos d
 11 - Exceto na situação referida na alínea a) do n.º 9, o organismo de investimento coletivo em valores mobiliários de tipo principal autoriza os de tipo alimentação a readquirir ou reembolsar todas as respetivas unidades de participação antes de a fusão ou cisão do organismo de investimento coletivo em valores mobiliários de tipo principal produzir efeitos.
 
 12 - A CMVM decide os pedidos relativos às autorizações previstas nos n.os 7 e 9 no prazo de 15 dias.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

@@ -22,7 +22,11 @@
 
 ## Título I — Dos organismos de investimento coletivo
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 1.º — Âmbito de aplicação material](anexo/artigo-0001.md)
 
@@ -64,6 +68,8 @@
 
 ### Capítulo II — Condições de acesso e de exercício da atividade
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 19.º — Autorização e constituição](anexo/artigo-0019.md)
 
 [Artigo 19.º-A — Regime de autorização](anexo/artigo-0019-a.md)
@@ -84,15 +90,23 @@
 
 ### Capítulo III — Vicissitudes dos organismos de investimento coletivo
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 #### Secção I — Fusão, cisão e transformação
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 ##### Subsecção I — Regras gerais
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 27.º — Admissibilidade e autoridade competente](anexo/artigo-0027.md)
 
 [Artigo 28.º — Regime aplicável](anexo/artigo-0028.md)
 
 ##### Subsecção II — Fusão de organismos de investimento coletivo em valores mobiliários
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 29.º — Instrução e procedimento da fusão](anexo/artigo-0029.md)
 
@@ -122,6 +136,8 @@
 
 #### Secção II — Dissolução e liquidação
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 42.º — Dissolução](anexo/artigo-0042.md)
 
 [Artigo 43.º — Liquidação, partilha e extinção](anexo/artigo-0043.md)
@@ -137,6 +153,8 @@
 [Artigo 48.º — Reversão da liquidação](anexo/artigo-0048.md)
 
 ### Capítulo IV — Sociedades de investimento coletivo
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
@@ -174,6 +192,8 @@
 
 ### Capítulo V — Organismos de investimento alternativo fechados
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 60.º — Termos da subscrição, resgate e variação do número ou valor das unidades de participação](anexo/artigo-0060.md)
 
 [Artigo 61.º — Assembleias de participantes](anexo/artigo-0061.md)
@@ -186,9 +206,15 @@
 
 ## Título II — Das entidades relacionadas com os organismos de investimento coletivo
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 ### Capítulo I — Entidades gestoras
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 65.º — Entidades gestoras](anexo/artigo-0065.md)
 
@@ -197,6 +223,8 @@
 [Artigo 67.º — Remuneração](anexo/artigo-0067.md)
 
 #### Secção II — Condições de acesso à atividade por parte de entidades gestoras
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 68.º — Atividades permitidas à sociedade gestora de fundos de investimento mobiliário](anexo/artigo-0068.md)
 
@@ -207,6 +235,8 @@
 [Artigo 71.º — Fundos próprios](anexo/artigo-0071.md)
 
 ##### Subsecção I — Elegibilidade
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Aditado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
@@ -219,6 +249,8 @@
 [Artigo 71.º-D — Regime aplicável à atividade de comercialização e às atividades adicionais e acessórias](anexo/artigo-0071-d.md)
 
 ##### Subsecção II — Autorização
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Aditado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
@@ -238,9 +270,13 @@
 
 #### Secção II-A — Requisitos prudenciais e supervisão prudencial
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Aditado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 ##### Subsecção I — Requisitos gerais e supervisão prudencial
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Aditado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
@@ -260,6 +296,8 @@
 
 ##### Subsecção II — Adequação dos membros do órgão de administração de SGOIC
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Aditado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 [Artigo 71.º-S — Adequação dos membros dos órgãos de administração e fiscalização de SGOIC](anexo/artigo-0071-s.md)
@@ -269,6 +307,8 @@
 [Artigo 71.º-U — Supervisão contínua e medidas corretivas](anexo/artigo-0071-u.md)
 
 ##### Subsecção III — Adequação dos titulares de participações qualificadas em SGOIC
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Aditado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
@@ -284,7 +324,11 @@
 
 #### Secção III — Organização e exercício
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 72.º — Regime aplicável à atividade de gestão de organismos de investimento coletivo](anexo/artigo-0072.md)
 
@@ -305,6 +349,8 @@
 [Artigo 78.º — Política de remuneração](anexo/artigo-0078.md)
 
 ##### Subsecção I-A — Gestão de riscos
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
@@ -327,6 +373,8 @@
 [Artigo 79.º-F — Relatório sobre os instrumentos financeiros derivados no âmbito da gestão de OICVM e de OIAVM](anexo/artigo-0079-f.md)
 
 ##### Subsecção II — Organização interna
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 79.º-G — Requisitos gerais](anexo/artigo-0079-g.md)
 
@@ -368,6 +416,8 @@
 
 ##### Subsecção III — Conflitos de interesses
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 [Artigo 88.º-A — Conflitos de interesses no âmbito da gestão de organismos de investimento coletivo em valores mobiliários](anexo/artigo-0088-a.md)
@@ -390,6 +440,8 @@
 
 ##### Subsecção III-A — «Transparência das entidades gestoras de OICVM e de OIA sobre sociedades emitentes de ações admitidas à negociação em mercado regulamentado
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 50/2020 - Diário da República n.º 165/2020, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/lei/50-2020-141084326), em vigor a partir de 2020-08-26
 
 [Artigo 92.º-A — Âmbito de aplicação](anexo/artigo-0092-a.md)
@@ -399,6 +451,8 @@
 [Artigo 92.º-C — Transparência das SGOIC](anexo/artigo-0092-c.md)
 
 ##### Subsecção IV — Avaliação de ativos
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
@@ -410,11 +464,15 @@
 
 #### Secção IV — Países terceiros
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 ##### Subsecção I — Entidades gestoras de países terceiros autorizadas em Portugal a gerir ou comercializar OIA
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Aditado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
@@ -448,6 +506,8 @@
 
 ##### Subsecção II — Atividade na União Europeia de entidades gestoras de países terceiros autorizadas em Portugal
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Aditado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 [Artigo 109.º-A — Direito de estabelecimento de sucursal e liberdade de prestação de serviços noutro Estado membro](anexo/artigo-0109-a.md)
@@ -455,6 +515,8 @@
 [Artigo 109.º-B — Colaboração na supervisão de entidades autorizadas em Portugal](anexo/artigo-0109-b.md)
 
 ##### Subsecção III — Atividade em Portugal com conexão a países terceiros
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Aditado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
@@ -465,6 +527,8 @@
 [Artigo 109.º-E — Direito aplicável à constituição e funcionamento de organismos de investimento coletivo](anexo/artigo-0109-e.md)
 
 #### Secção V — Entidades gestoras de países terceiros autorizadas em Portugal a gerir ou comercializar organismos de investimento alternativo
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
@@ -490,6 +554,8 @@
 
 #### Secção VI — Atividade na União Europeia de entidades gestoras estabelecidas em Portugal e de entidades gestoras de país terceiro autorizadas em Portugal
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 [Artigo 114.º — Direito de estabelecimento e liberdade de prestação de serviços](anexo/artigo-0114.md)
@@ -510,13 +576,19 @@
 
 #### Secção VII — Atividade em Portugal com conexão a países terceiros
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 [Artigo 119.º — Gestão de organismos de investimento alternativo de países terceiros não comercializados na União Europeia](anexo/artigo-0119.md)
 
 ### Capítulo II — Depositários
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 120.º — Depositário](anexo/artigo-0120.md)
 
@@ -540,11 +612,15 @@
 
 #### Secção II — Contrato entre o depositário e a entidade responsável pela gestão
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 127.º — Contrato com o depositário relativo a organismo de investimento coletivo estabelecido em Portugal](anexo/artigo-0127.md)
 
 [Artigo 128.º — Conteúdo do contrato](anexo/artigo-0128.md)
 
 #### Secção III — Funções do depositário relativas ao registo de unidades de participação
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
@@ -554,11 +630,15 @@
 
 ### Capítulo III — Entidades comercializadoras
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 129.º — Entidades comercializadoras](anexo/artigo-0129.md)
 
 [Artigo 130.º — Deveres das entidades comercializadoras](anexo/artigo-0130.md)
 
 ### Capítulo IV — Auditores
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 131.º — Auditor](anexo/artigo-0131.md)
 
@@ -566,15 +646,25 @@
 
 ### Capítulo V — Avaliadores externos
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 133.º — Funções](anexo/artigo-0133.md)
 
 ## Título III — Da atividade dos organismos de investimento coletivo
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 #### Secção I — Gestão
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 ##### Subsecção I — Exposição global a instrumentos financeiros derivados dos organismos de investimento coletivo em valores mobiliários e dos organismos de investimento alternativo em valores mobiliários
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 134.º — Cálculo da exposição global a instrumentos financeiros derivados](anexo/artigo-0134.md)
 
@@ -587,6 +677,8 @@
 [Artigo 138.º — Relatório sobre os instrumentos financeiros derivados](anexo/artigo-0138.md)
 
 ##### Subsecção II — Disposições comuns relativas a gestão
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 139.º — Encargos e receitas](anexo/artigo-0139.md)
 
@@ -620,7 +712,11 @@
 
 #### Secção II — Documentos constitutivos e informação
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 ##### Subsecção I — Informações fundamentais destinadas aos investidores
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 153.º — Natureza e conteúdo essencial do documento com informações fundamentais destinadas aos investidores](anexo/artigo-0153.md)
 
@@ -634,6 +730,8 @@
 
 ##### Subsecção II — Prospeto e regulamento de gestão
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 [Artigo 157.º — Elaboração do prospeto](anexo/artigo-0157.md)
@@ -643,6 +741,8 @@
 [Artigo 159.º — Conteúdo do regulamento de gestão](anexo/artigo-0159.md)
 
 ##### Subsecção III — Relatório, contas e outra informação
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 160.º — Elaboração e prazos de divulgação dos relatórios e contas](anexo/artigo-0160.md)
 
@@ -654,6 +754,8 @@
 
 ##### Subsecção IV — Divulgação
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 163.º — Divulgação](anexo/artigo-0163.md)
 
 [Artigo 164.º — Comunicação às autoridades competentes](anexo/artigo-0164.md)
@@ -662,15 +764,23 @@
 
 #### Secção III — Agrupamentos, garantias e índices
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 166.º — Agrupamentos e garantias](anexo/artigo-0166.md)
 
 [Artigo 167.º — Índices](anexo/artigo-0167.md)
 
 ### Capítulo II — Da atividade dos organismos de investimento coletivo em valores mobiliários
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 #### Secção I — Património
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 ##### Subsecção I — Ativos elegíveis e gestão
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 168.º — Valores mobiliários](anexo/artigo-0168.md)
 
@@ -686,6 +796,8 @@
 
 ##### Subsecção II — Limites
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 174.º — Endividamento](anexo/artigo-0174.md)
 
 [Artigo 175.º — Operações proibidas ao organismo de investimento coletivo em valores mobiliários](anexo/artigo-0175.md)
@@ -698,7 +810,11 @@
 
 #### Secção II — Estruturas de tipo principal e de tipo alimentação (master-feeder)
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 179.º — Âmbito](anexo/artigo-0179.md)
 
@@ -714,11 +830,15 @@
 
 ##### Subsecção II — Depositários e auditores de organismo de investimento coletivo em valores mobiliários de tipo principal e de tipo alimentação
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 185.º — Depositários](anexo/artigo-0185.md)
 
 [Artigo 186.º — Auditores](anexo/artigo-0186.md)
 
 ##### Subsecção III — Fiscalização
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 187.º — Fiscalização do organismo de investimento coletivo em valores mobiliários de tipo principal](anexo/artigo-0187.md)
 
@@ -729,6 +849,8 @@
 [Artigo 190.º — Prestação de informação pelas autoridades competentes](anexo/artigo-0190.md)
 
 ##### Subsecção IV — Vicissitudes do organismo de investimento coletivo em valores mobiliários de tipo principal
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 191.º — Liquidação do organismo de investimento coletivo em valores mobiliários de tipo principal](anexo/artigo-0191.md)
 
@@ -742,7 +864,11 @@
 
 #### Secção III — Comercialização transfronteiriça
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 ##### Subsecção I — Comercialização em Portugal de organismos de investimento coletivo em valores mobiliários da União Europeia
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 196.º — Condições da comercialização em Portugal](anexo/artigo-0196.md)
 
@@ -760,6 +886,8 @@
 
 ##### Subsecção II — Comercialização na União Europeia de organismos de investimento coletivo em valores mobiliários autorizados em Portugal
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 202.º — Condições da comercialização noutro Estado membro](anexo/artigo-0202.md)
 
 [Artigo 203.º — Atualização de informações](anexo/artigo-0203.md)
@@ -768,11 +896,19 @@
 
 ### Capítulo III — Da atividade dos organismos de investimento alternativo
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 #### Secção I — Regimes particulares
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 ##### Subsecção I — Organismos de investimento imobiliário
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 ##### Divisão I — Património e funcionamento
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 204.º — Imóveis integrantes do património](anexo/artigo-0204.md)
 
@@ -790,9 +926,13 @@
 
 ##### Divisão II — Organismos de investimento imobiliário abertos
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 211.º — Património dos organismos de investimento imobiliário abertos](anexo/artigo-0211.md)
 
 ##### Divisão III — Organismos de investimento imobiliário fechados
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 212.º — Património dos organismos de investimento imobiliário fechados de subscrição pública](anexo/artigo-0212.md)
 
@@ -802,6 +942,8 @@
 
 ##### Divisão IV — Organismos especiais de investimento imobiliário
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 215.º — Património e limites dos organismos especiais de investimento imobiliário](anexo/artigo-0215.md)
 
 [Artigo 216.º — Regulamento de gestão](anexo/artigo-0216.md)
@@ -810,9 +952,13 @@
 
 ##### Subsecção II — Organismos de investimento em ativos não financeiros e organismos de investimento alternativo em valores mobiliários
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 218.º — Património e documentos constitutivos](anexo/artigo-0218.md)
 
 #### Secção II — Informação
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 219.º — Possibilidade de transferência e reutilização de ativos pelo corretor principal](anexo/artigo-0219.md)
 
@@ -826,6 +972,8 @@
 
 #### Secção III — Obrigações decorrentes de posição de controlo em sociedades não cotadas e em sociedades emitentes de ações admitidas à negociação em mercado regulamentado
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 224.º — Âmbito de aplicação](anexo/artigo-0224.md)
 
 [Artigo 225.º — Comunicação sobre aquisição de participações qualificadas e de uma posição de controlo em sociedade não cotada](anexo/artigo-0225.md)
@@ -838,13 +986,21 @@
 
 #### Secção IV — Comercialização transfronteiriça
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 ##### Subsecção I — Comercialização em Portugal de organismos de investimento alternativo não estabelecidos em Portugal
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 ##### Divisão I — Disposições gerais
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 229.º — Informação aos investidores](anexo/artigo-0229.md)
 
 ##### Divisão I-A — Pré-comercialização de OIA
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2021-12-10
 
@@ -858,6 +1014,8 @@
 
 ##### Divisão II — Comercialização em Portugal de organismos de investimento alternativo da União Europeia
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 230.º — Comercialização por sociedades gestoras nacionais e por entidades gestoras de países terceiros autorizadas em Portugal](anexo/artigo-0230.md)
 
 [Artigo 231.º — Decisão da CMVM](anexo/artigo-0231.md)
@@ -870,6 +1028,8 @@
 
 ##### Divisão III — Comercialização em Portugal de organismos de investimento alternativo de país terceiro
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 234.º — Comercialização por entidades gestoras autorizadas em Portugal](anexo/artigo-0234.md)
 
 [Artigo 235.º — Comercialização por entidades gestoras da União Europeia ou de países terceiros autorizadas noutro Estado membro](anexo/artigo-0235.md)
@@ -878,6 +1038,8 @@
 
 ##### Divisão IV — Regime não harmonizado de comercialização de organismos de investimento alternativo
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 237.º — Comercialização exclusiva em Portugal de organismos de investimento alternativo não estabelecidos em Portugal](anexo/artigo-0237.md)
 
 [Artigo 237.º-A — Comercialização em Portugal de organismos de investimento alternativo junto de investidores não profissionais](anexo/artigo-0237-a.md)
@@ -885,6 +1047,8 @@
 [Artigo 237.º-B — Meios de comercialização](anexo/artigo-0237-b.md)
 
 ##### Subsecção II — Comercialização na União Europeia
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 238.º — Comunicação prévia à CMVM](anexo/artigo-0238.md)
 
@@ -895,6 +1059,8 @@
 [Artigo 240.º-A — Cessação da comercialização noutro Estado-Membro de OIA da União Europeia por entidade responsável pela gestão](anexo/artigo-0240-a.md)
 
 ## Título IV — Da supervisão, cooperação e regulamentação
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 241.º — Supervisão](anexo/artigo-0241.md)
 
@@ -930,7 +1096,11 @@
 
 ## Título V — Regime sancionatório
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 ### Capítulo I — Ilícitos em especial
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 255.º — Disposições comuns](anexo/artigo-0255.md)
 
@@ -939,6 +1109,8 @@
 [Artigo 257.º — Contraordenações graves](anexo/artigo-0257.md)
 
 ### Capítulo II — Disposições gerais
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 258.º — Responsabilidade pelas contraordenações](anexo/artigo-0258.md)
 
@@ -955,6 +1127,8 @@
 [Artigo 264.º — Direito subsidiário](anexo/artigo-0264.md)
 
 ### Capítulo III — Disposições processuais
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 265.º — Competência](anexo/artigo-0265.md)
 
@@ -989,6 +1163,8 @@
 [Anexo I — Política de Remuneração](anexo-i/anexo.md)
 
 ## Anexo II
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Retificado pelo/a [Declaração de Retificação n.º 31/2018 - Diário da República n.º 173/2018, Série I de 2018-09-07](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/31-2018-116345874), em vigor a partir de 2018-08-01
 

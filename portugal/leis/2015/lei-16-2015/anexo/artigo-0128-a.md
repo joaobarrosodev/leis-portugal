@@ -26,4 +26,6 @@ b) Não são aplicáveis os deveres e regras previstos nos artigos 32.º, 33.º,
 
 8 - Os relatórios mensais e anuais são conservados pelo prazo de 5 anos desde a data da sua finalização ou da sua apresentação ao órgão de administração do depositário.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
