@@ -4,11 +4,15 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
+
 [Artigo 1.º — Constituição, funcionamento e denominação dos fundos de sindicação de capital de risco](artigo-0001.md)
 
 [Artigo 2.º — Noção e objecto](artigo-0002.md)
 
 ### Capítulo II — Constituição e estrutura orgânica dos FSCR
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 3.º — Constituição dos FSCR](artigo-0003.md)
 
@@ -19,6 +23,8 @@
 [Artigo 6.º — Conselho geral](artigo-0006.md)
 
 ### Capítulo III — Recursos, composição da carteira e contas dos FSCR
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 7.º — Recursos dos FSCR](artigo-0007.md)
 
@@ -39,6 +45,8 @@
 [Artigo 15.º — Aplicação de resultados](artigo-0015.md)
 
 ### Capítulo IV — Disposições finais
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 [Artigo 16.º — Extinção](artigo-0016.md)
 
