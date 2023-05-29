@@ -1664,6 +1664,8 @@
 
 [Artigo 397.º-A — Negociação algorítmica, acesso eletrónico direto e membros compensadores](anexo/artigo-0397-a.md)
 
+[Artigo 397.º-B — Organismos de investimento coletivo](anexo/artigo-0397-b.md)
+
 [Artigo 398.º — Deveres profissionais](anexo/artigo-0398.md)
 
 [Artigo 399.º — Ordens da CMVM](anexo/artigo-0399.md)

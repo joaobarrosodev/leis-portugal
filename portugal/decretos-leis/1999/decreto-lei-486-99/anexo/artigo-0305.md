@@ -38,7 +38,9 @@ c) Emitidos por entidades que detenham participação qualificada no intermediá
 
 d) Emitidos por entidades que se encontrem em relação de domínio ou de grupo com as entidades referidas na alínea anterior;
 
-e) Geridos por sociedades gestoras de organismos de investimento coletivo que tenham com o intermediário financeiro uma das relações previstas nas alíneas anteriores.
+e) Geridos por sociedade gestora de organismo de investimento coletivo ou sociedade de capital de risco que tenham com o intermediário financeiro uma das relações previstas nas alíneas anteriores.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 

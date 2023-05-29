@@ -6,13 +6,15 @@ a) Devam ser submetidos à CMVM;
 
 b) Devam ser publicados no âmbito de pedido de admissão à negociação em mercado regulamentado; ou
 
-c) Respeitem a instituições de investimento colectivo.
+c) Respeitem a organismos de investimento coletivo.
 
 2 - O revisor oficial de contas e a sociedade de revisor oficial de contas referidos no número anterior são, para efeitos deste Código, designados por auditor, e por auditoria a atividade por eles desenvolvida.
 
 3 - (Revogado.)
 
 4 - No caso de as informações trimestrais ou semestrais terem sido sujeitas a auditoria ou a revisão limitada, é incluído o relatório de auditoria ou de revisão ou, no caso de não terem sido, deve ser declarado tal facto.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22/2016 - Diário da República n.º 107/2016, Série I de 2016-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2016-74605300), em vigor a partir de 2016-06-04
 

@@ -8,12 +8,14 @@ b) Os valores mobiliários distribuídos através de oferta pública e outros qu
 
 c) Os valores mobiliários emitidos conjuntamente por mais de uma entidade;
 
-d) As unidades de participação em instituição de investimento colectivo.
+d) As unidades de participação em organismo de investimento coletivo.
 
-2 - O intermediário financeiro registador é indicado pelo emitente ou pela entidade gestora da instituição de investimento colectivo, que suportam os custos da eventual mudança de entidade registadora.
+2 - O intermediário financeiro registador é indicado pelo emitente ou pela sociedade gestora, que suportam os custos da eventual mudança de entidade registadora.
 
 3 - Se o emitente for um intermediário financeiro, o registo a que se refere o presente artigo é feito noutro intermediário financeiro.
 
 4 - O intermediário financeiro adopta todas as medidas necessárias para prevenir e, com a colaboração do emitente, corrigir qualquer divergência entre a quantidade, total e por categorias, de valores mobiliários emitidos e a quantidade dos que se encontram em circulação.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 15/2017 - Diário da República n.º 85/2017, Série I de 2017-05-03](https://diariodarepublica.pt/dr/detalhe/lei/15-2017-106960758), em vigor a partir de 2017-05-04

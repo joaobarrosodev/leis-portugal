@@ -28,7 +28,7 @@ j) Imputáveis a qualquer das pessoas referidas numa das alíneas anteriores por
 
 2 - Os titulares dos valores mobiliários a que são inerentes os direitos de voto imputáveis ao detentor de participação qualificada devem prestar a este as informações necessárias para efeitos do artigo 16.º
 
-3 - Não se consideram imputáveis à sociedade que exerça domínio sobre entidade gestora de fundo de investimento, sobre entidade gestora de fundo de pensões, sobre entidade gestora de fundo de capital de risco ou sobre intermediário financeiro autorizado a prestar o serviço de gestão de carteiras por conta de outrem e às sociedades associadas de fundos de pensões os direitos de voto inerentes a acções integrantes de fundos ou carteiras geridas, desde que a entidade gestora ou o intermediário financeiro exerça os direitos de voto de modo independente da sociedade dominante ou das sociedades associadas.
+3 - Não se consideram imputáveis à sociedade que exerça domínio sobre sociedade gestora de organismo de investimento coletivo, sobre sociedade de capital de risco, sobre entidade gestora de fundo de pensões ou sobre intermediário financeiro autorizado a prestar o serviço de gestão de carteiras por conta de outrem e às sociedades associadas de fundos de pensões os direitos de voto inerentes a ações integrantes de fundos ou carteiras geridas, desde que a sociedade gestora ou o intermediário financeiro exerça os direitos de voto de modo independente da sociedade dominante ou das sociedades associadas.
 
 4 - Para efeitos da alínea h) do n.º 1, presume-se serem instrumento de exercício concertado de influência os acordos relativos à transmissibilidade das acções representativas do capital social da sociedade participada.
 
@@ -43,6 +43,8 @@ a) Com base no número total de direitos de voto inerentes às ações subjacent
 b) No caso de instrumentos com exclusiva liquidação financeira, numa base de correspondência ajustada ao delta (delta adjusted), multiplicando o número total de direitos de voto inerentes às ações subjacentes pelo delta do instrumento, nos termos previstos na legislação da União Europeia, sendo apenas consideradas as posições longas, que não devem ser compensadas com posições curtas relativas ao mesmo emitente do ativo subjacente;
 
 c) No caso de instrumentos financeiros indexados a um cabaz de ações ou a um índice, nos termos da legislação da União Europeia.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 

@@ -8,7 +8,7 @@ b) Os serviços auxiliares dos serviços e atividades de investimento;
 
 c) [Revogada];
 
-d) O exercício das funções de depositário de instituições de investimento coletivo.
+d) O exercício das funções de depositário de organismo de investimento coletivo.
 
 2 - Só os intermediários financeiros podem exercer, a título profissional, atividades de intermediação financeira.
 
@@ -71,6 +71,8 @@ b) Os serviços prestados a clientes ou fornecedores como atividade auxiliar.
 9 - Os membros ou participantes de mercado regulamentado ou sistema de negociação multilateral que não sejam intermediários financeiros estão sujeitos aos deveres previstos na Secção IV-A do Capítulo I do presente título.
 
 10 - A CMVM pode regulamentar o conteúdo e a forma da informação prevista na subalínea iv) da alínea g) do n.º 3 e no n.º 7.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 

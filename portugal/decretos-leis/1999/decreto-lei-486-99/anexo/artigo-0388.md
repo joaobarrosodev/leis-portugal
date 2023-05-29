@@ -18,13 +18,15 @@ c) Nas contraordenações por uso ou transmissão de informação privilegiada e
 
 3 - As contraordenações previstas nos artigos seguintes respeitam tanto à violação de deveres consagrados neste Código e sua regulamentação, como à violação de deveres consagrados em outras leis, nacionais ou da União Europeia, e sua regulamentação, que digam respeito às seguintes matérias:
 
-a) Instrumentos financeiros, ofertas públicas relativas a valores mobiliários, formas organizadas de negociação de instrumentos financeiros, sistemas de liquidação e compensação, contraparte central, intermediação financeira, titularização de créditos, capital de risco, fundos de capital de risco ou entidades legalmente habilitadas a administrar fundos de capital de risco, notação de risco, elaboração, administração e utilização de índices de referência e fornecimento de dados de cálculo para os mesmos e regime da informação e de publicidade relativa a qualquer destas matérias;
+a) Instrumentos financeiros, ofertas públicas relativas a valores mobiliários, formas organizadas de negociação de instrumentos financeiros, sistemas de liquidação e compensação, contraparte central, intermediação financeira, titularização de créditos, notação de risco, elaboração, administração e utilização de índices de referência e fornecimento de dados de cálculo para os mesmos e regime da informação e de publicidade relativa a qualquer destas matérias;
 
 b) Entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral ou organizado, de sistemas de liquidação, de câmara de compensação, de sistemas centralizados de valores mobiliários, de registo inicial ou de administração de sistema de registo centralizado, contrapartes centrais ou sociedades gestoras de participações sociais nestas entidades, empresas de investimento e prestadores de serviços de comunicação de dados;
 
 c) Ao regime relativo ao abuso de mercado;
 
-d) Deveres dos particulares em relação à CMVM enquanto supervisor.
+d) Organismos de investimento coletivo;
+
+e) Deveres dos particulares em relação à CMVM enquanto supervisor.
 
 4 - Se a lei ou o regulamento exigirem que dever seja cumprido num determinado prazo considera-se que existe incumprimento logo que o prazo fixado tenha sido ultrapassado.
 
@@ -35,6 +37,8 @@ d) Deveres dos particulares em relação à CMVM enquanto supervisor.
 7 - Quando norma diversa das previstas no n.º 3 determinar a competência contraordenacional da CMVM, é aplicável o regime substantivo e processual do presente Código.
 
 > Nota: [Artigo 30.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/tipo/0) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
