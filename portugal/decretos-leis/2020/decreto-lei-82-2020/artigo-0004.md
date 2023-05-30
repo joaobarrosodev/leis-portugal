@@ -2,9 +2,13 @@
 
 1 - Cabe ao Instituto da Habitação e da Reabilitação Urbana, I. P. (IHRU, I. P.), realizar o Inventário.
 
-2 - O Inventário integra os imóveis das entidades referidas no artigo 2.º que sejam de uso habitacional, bem como os devolutos ou disponíveis, incluindo terrenos, cujas condições e características permitam a sua afetação àquele uso, diretamente ou mediante processo de reconversão ou de construção.
+2 - O Inventário integra os imóveis devolutos ou disponíveis, incluindo terrenos, das entidades referidas no artigo 2.º, que:
 
-3 - Para efeitos do número anterior, no que se refere a terrenos devolutos e disponíveis, a verificação das condições e características que permitam a afetação a uso habitacional, obedece ao disposto nos planos territoriais municipais, designadamente no que concerne à classificação como solo urbano.
+a) Sejam de uso habitacional; ou
+
+b) Cujas condições e características permitam a sua afetação àquele uso, diretamente ou mediante processo de reconversão ou de construção, nos termos previstos no número seguinte.
+
+3 - Para efeitos da alínea b) do número anterior, a verificação das condições e características que permitam a afetação a uso habitacional, obedece ao disposto nos planos territoriais municipais, designadamente no que concerne à classificação como solo urbano.
 
 4 - A Direção-Geral do Tesouro e Finanças (DGTF), a Autoridade Tributária e Aduaneira (AT) e o Instituto dos Registos e do Notariado, I. P. (IRN, I. P.), têm o dever de cooperar com o IHRU, I. P., na elaboração do Inventário, diretamente ou, no caso do IRN, I. P., também através de serviços ou entidades deles dependentes.
 
@@ -17,3 +21,5 @@
 8 - A informação a disponibilizar nos termos dos números anteriores é efetuada de modo e gratuito, sendo ainda garantido o acesso ao interior dos imóveis pelas respetivas entidades gestoras ou pelas entidades afetatárias, desde que os mesmos estejam devolutos ou disponíveis.
 
 9 - A transmissão de informação e documentos para o Inventário pode ser realizada eletronicamente através da Plataforma de Interoperabilidade da Administração Pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 38/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805), em vigor a partir de 2023-05-30

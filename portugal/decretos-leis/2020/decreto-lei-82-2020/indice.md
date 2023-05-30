@@ -66,6 +66,8 @@
 
 [Artigo 13.º — Promoção pelo Instituto da Habitação e da Reabilitação Urbana, I. P.](artigo-0013.md)
 
+[Artigo 13.º-A — Arrendamento de longo prazo com obrigação de reabilitar](artigo-0013-a.md)
+
 [Artigo 14.º — Integração no Fundo Nacional de Reabilitação do Edificado](artigo-0014.md)
 
 [Artigo 15.º — Promoção público-comunitária](artigo-0015.md)
