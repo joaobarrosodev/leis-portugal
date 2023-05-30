@@ -6,17 +6,19 @@ a) O preço das aquisições ou das empreitadas;
 
 b) Os trabalhos e fornecimentos necessários às soluções de acessibilidades e de sustentabilidade ambiental que não estejam incluídos nos fornecimentos da empreitada;
 
-c) As prestações de serviços relacionadas com projetos, fiscalização e segurança da obra, bem como os encargos com a publicitação prevista no n.º 4 do artigo 18.º;
+c) As prestações de serviços relacionadas com projetos, sondagens, fiscalização e segurança da obra, bem como os encargos com a publicitação prevista no n.º 4 do artigo 18.º;
 
-d) Os atos notariais e de registo de que dependa a regular contratação e garantia dos apoios;
+d) Os atos notariais e de registo de que dependa a regular contratação e garantia dos apoios, designadamente despesas com escrituras de habilitação de herdeiros e respetivos registos, assim como despesas com escrituras de propriedade horizontal e sucessivos registos;
 
-e) As despesas com o arrendamento de frações ou de prédios para alojamento temporário de pessoas e agregados, no âmbito da realização de obras financiadas ao abrigo do 1.º Direito, quando esse alojamento for imprescindível para a promoção das mesmas;
+e) As despesas com o alojamento temporário em soluções dignas, de arrendamento habitacional, aquisição e arrendamento de alojamentos provisórias e empreendimento turístico ou similar, de pessoas e agregados, no âmbito da realização de obras financiadas ao abrigo do 1.º Direito, quando esse alojamento for imprescindível para a promoção das mesmas, em função das despesas efetivas com os valores máximos de referência aplicáveis ao arrendamento habitacional nos termos do Decreto-Lei n.º 29/2018, de 4 de maio, na sua redação atual, com as necessárias adaptações;
 
 f) Os atos e os serviços necessários à constituição de uma associação de moradores ou de uma cooperativa de habitação e construção, nos termos da alínea c) do n.º 2 do artigo 11.º
 
 2 - As despesas referidas no número anterior incluem o valor do Imposto sobre o Valor Acrescentado (IVA) aplicável, salvo no caso de a entidade financiada poder exercer o direito à sua dedução.
 
 3 - Nas condições previstas no número anterior, quando o IHRU, I. P., atue como beneficiário intermediário ao abrigo do disposto no artigo 9.º do Decreto-Lei n.º 29-B/2021, de 4 de maio, pode receber as transferências, na qualidade de substituto do respetivo beneficiário final, nos termos do disposto no artigo 16.º do Decreto-Lei n.º 53-B/2021, de 23 de junho, com as necessárias adaptações, incluindo nas situações em que os beneficiários finais que não se enquadrem no âmbito do n.º 1 do artigo 2.º do mesmo decreto-lei.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 38/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805), em vigor a partir de 2023-05-30
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 89/2021 - Diário da República n.º 213/2021, Série I de 2021-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2021-173732851), em vigor a partir de 2021-11-04
 
