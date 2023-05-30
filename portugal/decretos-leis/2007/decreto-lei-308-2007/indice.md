@@ -2,13 +2,23 @@
 
 [Diploma](preambulo.md)
 
-### Capítulo I — Disposições gerais
+## Título I — Programa Porta 65
 
-[Artigo 1.º — Objecto](artigo-0001.md)
+> Aditado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 38/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805), em vigor a partir de 2023-05-30, produz efeitos a partir de 2023-06-01
+
+[Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
 
 [Artigo 3.º — Conceitos](artigo-0003.md)
+
+## Título II — Porta 65 - Arrendamento por Jovens
+
+> Aditado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 38/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805), em vigor a partir de 2023-05-30, produz efeitos a partir de 2023-06-01
+
+### Capítulo I — Requisitos
+
+> Aditado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 38/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805), em vigor a partir de 2023-05-30, produz efeitos a partir de 2023-06-01
 
 [Artigo 4.º — Beneficiários](artigo-0004.md)
 
@@ -16,7 +26,7 @@
 
 ### Capítulo II — Candidatura
 
-[Artigo 6.º — Forma e períodos de candidatura](artigo-0006.md)
+[Artigo 6.º — Forma de candidatura](artigo-0006.md)
 
 [Artigo 6.º-A — Pré-candidatura](artigo-0006-a.md)
 
@@ -26,7 +36,7 @@
 
 [Artigo 9.º — Bolsa de habitação](artigo-0009.md)
 
-[Artigo 10.º — Hierarquização das candidaturas](artigo-0010.md)
+[Artigo 10.º — Aprovação das candidaturas](artigo-0010.md)
 
 [Artigo 11.º — Pluralidade de candidatos](artigo-0011.md)
 
@@ -38,6 +48,8 @@
 
 ### Capítulo IV — Candidaturas subsequentes
 
+> Aditado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 38/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805), em vigor a partir de 2023-05-30, produz efeitos a partir de 2023-06-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 43/2010 - Diário da República n.º 84/2010, Série I de 2010-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2010-614285), em vigor a partir de 2010-05-01
 
 [Artigo 14.º — Condições das candidaturas subsequentes](artigo-0014.md)
@@ -46,7 +58,29 @@
 
 [Artigo 16.º — Mudança de escalão](artigo-0016.md)
 
-### Capítulo V — Gestão de dados
+## Título III — Porta 65 +
+
+> Aditado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 38/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805), em vigor a partir de 2023-05-30, produz efeitos a partir de 2023-06-01
+
+[Artigo 16.º-A — Beneficiários](artigo-0016-a.md)
+
+[Artigo 16.º-B — Rendimentos do candidato](artigo-0016-b.md)
+
+[Artigo 16.º-C — Candidatura](artigo-0016-c.md)
+
+[Artigo 16.º-D — Requisitos](artigo-0016-d.md)
+
+[Artigo 16.º-E — Modelo do apoio financeiro](artigo-0016-e.md)
+
+[Artigo 16.º-F — Regime supletivo](artigo-0016-f.md)
+
+## Título IV — Disposições complementares, transitórias e finais
+
+> Aditado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 38/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805), em vigor a partir de 2023-05-30, produz efeitos a partir de 2023-06-01
+
+### Capítulo I — Gestão de dados
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 38/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805), em vigor a partir de 2023-05-30, produz efeitos a partir de 2023-06-01
 
 [Artigo 17.º — Plataforma informática](artigo-0017.md)
 
@@ -60,13 +94,17 @@
 
 [Artigo 22.º — Direito à informação e correcção](artigo-0022.md)
 
-### Capítulo VI — Obrigações e fiscalização
+### Capítulo II — Obrigações e fiscalização
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 38/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805), em vigor a partir de 2023-05-30, produz efeitos a partir de 2023-06-01
 
 [Artigo 23.º — Verificação e fiscalização](artigo-0023.md)
 
 [Artigo 24.º — Suspensão e cessação do apoio](artigo-0024.md)
 
-### Capítulo VII — Disposições finais e transitórias
+### Capítulo III — Disposições finais e transitórias
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 38/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805), em vigor a partir de 2023-05-30, produz efeitos a partir de 2023-06-01
 
 [Artigo 25.º — Avaliação do programa](artigo-0025.md)
 
