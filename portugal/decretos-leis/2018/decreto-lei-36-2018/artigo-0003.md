@@ -4,4 +4,6 @@ Para efeitos do presente decreto-lei, entende-se por núcleo de habitações pre
 
 a) Constitua um conjunto de fogos existentes e habitados, no mesmo prédio ou em prédios contíguos, independentemente da plena regularidade perante o quadro jurídico aplicável, designadamente o regime de urbanização e edificação;
 
-b) Seja expressamente identificado pela câmara municipal competente como «núcleo de habitações precárias», no prazo de um ano a contar da data de entrada em vigor do presente decreto-lei.
+b) Seja expressamente identificado pela câmara municipal competente como 'núcleo de habitações precárias'.
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 38/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805), em vigor a partir de 2023-05-30
