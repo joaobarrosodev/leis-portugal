@@ -19,3 +19,7 @@ b) Informa o mutuário sobre as diligências necessárias à execução da retom
 7 - A instituição em causa desenvolve as diligências necessárias à concretização do pedido no prazo máximo de 10 dias após a receção do pedido referido no número anterior.
 
 8 - O mutuário que exerça o direito previsto no n.º 3 não pode beneficiar novamente do alargamento do prazo com opção de retoma previsto no n.º 1.
+
+9 - Os limites à maturidade dos empréstimos nos créditos à habitação adotados pelo Banco de Portugal, sob a forma de recomendação a dirigir aos novos contratos de crédito, não podem limitar ou impedir o alargamento do prazo de amortização do contrato de crédito celebrado ao abrigo do presente artigo.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 24/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/lei/24-2023-213650800), em vigor a partir de 2023-05-30
