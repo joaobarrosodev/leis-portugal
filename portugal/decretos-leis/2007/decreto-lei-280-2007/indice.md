@@ -132,6 +132,10 @@
 
 [Artigo 51.º — Operações urbanísticas posteriores](artigo-0051.md)
 
+[Artigo 51.º-A — Regularização no âmbito de programas de apoio à habitação social](artigo-0051-a.md)
+
+[Artigo 51.º-B — Aplicação aos municípios](artigo-0051-b.md)
+
 #### Secção II — Administração
 
 [Artigo 52.º — Noção](artigo-0052.md)
