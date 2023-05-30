@@ -2,7 +2,7 @@
 
 1 - Para efeitos do presente decreto-lei, considera-se:
 
-a) «Acontecimento imprevisível ou excecional», o acontecimento cuja ocorrência não é possível prever e ou evitar e que tem um impacto significativo nas condições habitacionais das pessoas por ele afetadas, relacionado nomeadamente com catástrofes, movimentos migratórios e edificações em situação de risco;
+a) 'Acontecimento imprevisível ou excecional', o acontecimento cuja ocorrência não é possível prever e/ou evitar e que tem um impacto significativo nas condições habitacionais das pessoas por ele afetadas, relacionado nomeadamente com catástrofes, movimentos migratórios e edificações em situação de risco, de insalubridade ou insegurança;
 
 b) «Agregado» ou «agregado habitacional», o conjunto de pessoas que mantêm ou criaram entre si vínculos de dependência e de convivência estável em comum;
 
@@ -32,7 +32,11 @@ iv) 0,25 ao adulto não dependente que viva sozinho e tenha idade igual ou super
 
 k) «Serviços sociais competentes», os serviços e organismos com atribuições legais em matéria de assistência e solidariedade social, nomeadamente os serviços do Instituto da Segurança Social, I. P., e as comissões de proteção de crianças e jovens.
 
+l) 'Edificação em situação de insalubridade ou insegurança', o prédio urbano ou a construção que se encontrem destituídos de condições básicas de salubridade ou de segurança estrutural ou de estanquidade ou de higiene ou de habitabilidade, atestado por parecer dos serviços municipais de proteção civil, no âmbito das suas atribuições.
+
 2 - No caso de não ser possível apurar o rendimento anual nos termos previstos na alínea j) do número anterior, o rendimento médio mensal da pessoa ou do agregado é o resultado da divisão do total dos rendimentos referidos no n.º 2 do artigo 3.º da Portaria n.º 311-D/2011, de 27 de dezembro, na sua redação atual, pelo número de meses em que foram efetivamente auferidos, deduzido dos valores das subalíneas i), ii), iii) e iv) da alínea j) do número anterior aplicáveis ao caso concreto.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 38/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805), em vigor a partir de 2023-05-30
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 74/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2022-202552707), em vigor a partir de 2022-10-25
 

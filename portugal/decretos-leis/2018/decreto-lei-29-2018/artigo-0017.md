@@ -4,7 +4,7 @@
 
 a) No caso de alojamento em estabelecimento hoteleiro ou similar, o valor diário correspondente ao rendimento médio por quarto disponível (RevPAR), relativo ao total da hotelaria, por regiões (NUTS II), constante da Estatística do Turismo mais recente divulgada pelo Instituto Nacional de Estatística, I. P. (INE, I. P.);
 
-b) No caso de arrendamento ou subarrendamento, o último valor mediano das rendas por m2 de alojamentos familiares (euro) da freguesia ou, se este não estiver disponível, do concelho de localização da habitação, divulgado pelo INE, I. P., sem prejuízo do disposto no n.º 3;
+b) No caso de arrendamento ou subarrendamento, o valor mais elevado correspondente ao último valor mediano das rendas por m2 de alojamentos familiares (euro) da freguesia ou do concelho de localização da habitação, divulgado pelo INE, I. P., sem prejuízo do disposto no n.º 3;
 
 c) No caso de obras de reabilitação ou de reconstrução e construção, o preço máximo por metro quadrado aplicável às habitações reabilitadas ou construídas ao abrigo do regime de habitação de custos controlados;
 
@@ -17,6 +17,8 @@ e) No caso de aquisição ou de aquisição e reabilitação, o último valor me
 3 - Nos casos de habitações situadas em concelhos não identificados na informação do INE, I. P., a que se referem as alíneas b) e e) do n.º 1, o limite máximo de referência para efeito de apoio à respetiva aquisição é o correspondente ao valor mediano da NUTS III ou, se esse não estiver disponível, da NUTS II.
 
 4 - Sempre que os preços e encargos objeto dos apoios financeiros sejam de valor superior ao valor de referência que lhes é aplicável nos termos do presente artigo, o montante da comparticipação é calculado em função desse valor de referência.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 38/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805), em vigor a partir de 2023-05-30
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 74/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2022-202552707), em vigor a partir de 2022-10-25
 

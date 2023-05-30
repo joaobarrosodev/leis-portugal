@@ -10,4 +10,8 @@
 
 5 - A participação das Regiões Autónomas e dos municípios nos protocolos de cooperação pode ser assegurada através de organismos das administrações regional e local com competências nos domínios da habitação, da construção e ou da reabilitação.
 
-6 - O IHRU, I. P., deve promover as diligências necessárias para assegurar a dotação orçamental necessária ao apoio total estimado para a execução de cada protocolo de cooperação institucional.
+6 - Nas situações de necessidade de alojamento motivadas por um acontecimento imprevisível ou excecional relacionado com movimentos migratórios, o protocolo de cooperação institucional pode, ainda, ser celebrado entre o IHRU, I. P., e o Alto Comissariado para as Migrações, I. P. (ACM, I. P.), com conhecimento ao município competente, aplicando-se o disposto no n.º 7 do artigo 20.º e, com as devidas adaptações, as demais disposições do presente decreto-lei.
+
+7 - O IHRU, I. P., deve promover as diligências necessárias para assegurar a dotação orçamental necessária ao apoio total estimado para a execução de cada protocolo de cooperação institucional.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 38/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805), em vigor a partir de 2023-05-30
