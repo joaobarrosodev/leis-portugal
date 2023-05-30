@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-05-22 | Decreto-Lei n.º 68/2019 |
 | 2020-12-30 | Declaração de Retificação n.º 48-A/2020 e mais 1 ato |
 | 2022-12-31 | Decreto-Lei n.º 90-C/2022 |
+| 2023-05-30 | Decreto-Lei n.º 38/2023 |
