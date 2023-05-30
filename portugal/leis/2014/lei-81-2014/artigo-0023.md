@@ -22,4 +22,8 @@ b) Aplicação da correção prevista na alínea g) do artigo 3.º em caso de su
 
 9 - Não há lugar a aumento de renda por efeito de atualização quando, em resultado de vistoria técnica à habitação por parte da entidade locadora, se constate um estado de conservação mau ou péssimo, nos termos do disposto no Decreto-Lei n.º 266-B/2012, de 31 de dezembro, que não resulte de razões imputáveis ao arrendatário e enquanto tal condição persistir.
 
+10 - Quando no âmbito de processos de regularização de dívida o valor da renda revista representar um aumento superior ao dobro da renda anterior, há lugar à sua aplicação faseada nos primeiros três anos contados desde a data da celebração do acordo de liquidação de dívida, aplicando-se as condições previstas nas alíneas a) e b) do n.º 2 do artigo 37.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 38/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805), em vigor a partir de 2023-05-30
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2016 - Diário da República n.º 162/2016, Série I de 2016-08-24](https://diariodarepublica.pt/dr/detalhe/lei/32-2016-75194221), em vigor a partir de 2016-11-01
