@@ -14,7 +14,9 @@
 
 59200;
 
-74900
+74900;
+
+85520;
 
 90010;
 
@@ -27,6 +29,8 @@
 93291.
 
 2 - Lista de códigos de IRS (CIRS) de acordo com a tabela aprovada pela Portaria n.º 1011/2001, de 21 de agosto, na sua redação atual:
+
+1337;
 
 2010;
 
@@ -52,4 +56,4 @@
 
 8013.
 
-114883202
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 143/2023 - Diário da República n.º 104/2023, Série I de 2023-05-30](https://diariodarepublica.pt/dr/detalhe/portaria/143-2023-213706997), em vigor a partir de 2023-05-31

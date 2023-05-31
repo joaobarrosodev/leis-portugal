@@ -38,6 +38,8 @@
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 7.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o artigo 8.º)](anexo-ii/anexo.md)
