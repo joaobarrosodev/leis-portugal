@@ -1,4 +1,4 @@
-## Anexo III — [a que se refere a alínea a) do n.º 1 do artigo 9.º, a alínea a) n.º 1 do artigo 11.º, a alínea b) n.º 1 do artigo 18.º e n.º 12 do artigo 20.º]
+## Anexo III — [a que se refere a alínea a) do n.º 1 do artigo 9.º, a alínea a) do n.º 1 do artigo 11.º, a alínea b) do n.º 1 do artigo 18.º e o n.º 12 do artigo 20.º]
 
 Montantes das ajudas para regiões menos desenvolvidas e de transição
 
@@ -24,7 +24,7 @@ ii) Construção de muros em gabião - (euro) 100,00/m3;
 
 1.4 - Nas candidaturas conjuntas, as ajudas previstas nos n.os 1.1 e 1.2 são limitadas a 30 % do valor total da «Instalação de vinha», prevista para esta situação;
 
-1.5 - As candidaturas que incluam a ação «Melhoria das infraestruturas fundiárias», apenas são consideradas desde que efetuadas em parcelas de propriedade do candidato ou mediante apresentação de autorização do respetivo proprietário.
+1.5 - As candidaturas que incluam a ação «Melhoria das infraestruturas fundiárias» apenas são consideradas desde que efetuadas em parcelas de propriedade do candidato ou mediante apresentação de autorização do respetivo proprietário.
 
 2 - Instalação da vinha:
 
@@ -50,9 +50,9 @@ vi) Em 10 % no caso de plantação apenas com utilização de garfos em pé-fran
 
 4 - A densidade, expressa em número de plantas por hectare, é calculada em função do compasso de plantação utilizado.
 
-5 - Entende-se por «alteração do perfil do terreno» a realização de grandes movimentações de terras, prévias ao trabalho de surriba, que modifiquem o declive natural das encostas através da abertura sistemática de terraços, permitam mecanizar as operações culturais ou combater os riscos de erosão, não decorram apenas de correções pontuais do declive das encostas e:
+5 - Entende-se por «alteração do perfil do terreno», a realização de grandes movimentações de terras, prévias ao trabalho de surriba, que modifiquem o declive natural das encostas através da abertura sistemática de terraços, permitam mecanizar as operações culturais ou combater os riscos de erosão, não decorram apenas de correções pontuais do declive das encostas e:
 
-i) Sejam efetuadas em parcelas com um declive igual ou superior a 15 % em pelo menos 50 % da sua área total; ou
+i) Sejam efetuadas em parcelas com um declive igual ou superior a 15 %, em pelo menos 50 % da sua área total; ou
 
 ii) Quando a parcela possua mais de 50 % da sua superfície com declive inferior a 15 %, a ajuda será calculada em função da respetiva repartição, «com» e «sem» alteração do perfil.
 
@@ -62,4 +62,6 @@ a) A alteração de perfil com terraceamento ou manutenção dos socalcos do Dou
 
 b) Vinha ao alto, vinha em que os bardos de videiras se dispõem segundo as linhas de maior declive da encosta (com declive maior que 5 %), em plataformas inclinadas com declive uniforme, com acesso direto às parcelas pelos seus topos superior e inferior;
 
-c) Parcelas de vinhas históricas, com manutenção dos terraços pré e pós filoxéricos suportados por muros de «pedra posta».
+c) Parcelas de vinhas históricas, com manutenção dos terraços pré e pós-filoxéricos, suportados por muros de 'pedra posta'.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 147/2023 - Diário da República n.º 104/2023, Série I de 2023-05-30](https://diariodarepublica.pt/dr/detalhe/portaria/147-2023-213707001), em vigor a partir de 2023-05-31, produz efeitos a partir de 2023-01-01

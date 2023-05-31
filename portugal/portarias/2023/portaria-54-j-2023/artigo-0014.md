@@ -14,7 +14,11 @@ e) As regras e as condições técnicas a observar para efeitos de elegibilidade
 
 f) A obrigatoriedade do beneficiário optar, se aplicável, por uma das intervenções.
 
-2 - Sempre que circunstâncias o justifiquem, os prazos de submissão e de decisão das candidaturas podem ser prorrogados pelo IVV, I. P., após consulta ao IFAP, I. P., sendo os mesmos publicados nos respetivos sítios da Internet.
+2 - Sempre que as circunstâncias o justifiquem, o IVV, I. P., após consulta ao IFAP, I. P., pode:
+
+a) Prorrogar os prazos de submissão e de decisão das candidaturas;
+
+b) Publicar aviso de abertura dos concursos para um segundo período de candidaturas, fora do período de publicação definido na presente portaria.
 
 3 - As candidaturas, bem como todos os documentos necessários à sua formalização, são submetidos eletronicamente através do preenchimento de um formulário online, constante da aplicação iDIGITAL do IFAP, I. P.
 
@@ -24,4 +28,8 @@ a) A superfície máxima de vinha elegível;
 
 b) O montante máximo a atribuir a título da ajuda à perda de receita.
 
-5 - O aviso de abertura do concurso pode prever que, no caso de o conjunto das candidaturas elegíveis numa das intervenções não esgotar a respetiva dotação financeira, o remanescente pode ser utilizado na aprovação de candidaturas elegíveis da outra intervenção que não tenham condições de ser deferidas por insuficiência de dotação financeira da mesma.
+5 - O aviso de abertura do concurso pode prever que, no caso de o conjunto das candidaturas elegíveis numa das intervenções não esgotar a respetiva dotação financeira, o remanescente pode ser utilizado na aprovação de candidaturas elegíveis da outra intervenção, que não tenham condições de ser deferidas por insuficiência da respetiva dotação financeira, ou num novo período de candidatura, nos termos da alínea b) do n.º 2.
+
+6 - Os novos prazos e o novo aviso de abertura referidos no n.º 2 são objeto de publicação nos sítios da Internet identificados no n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 147/2023 - Diário da República n.º 104/2023, Série I de 2023-05-30](https://diariodarepublica.pt/dr/detalhe/portaria/147-2023-213707001), em vigor a partir de 2023-05-31, produz efeitos a partir de 2023-01-01
