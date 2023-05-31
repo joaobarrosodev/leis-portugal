@@ -78,9 +78,9 @@
 
 ### Capítulo IV — Regime excecional
 
-[Artigo 31.º — Espécies usadas em aquicultura e agricultura](artigo-0031.md)
+[Artigo 31.º — Espécies usadas em aquicultura, agricultura e pesca em águas interiores](artigo-0031.md)
 
-[Artigo 32.º — Planos de controlo para espécies usadas em aquicultura e agricultura](artigo-0032.md)
+[Artigo 32.º — Planos de controlo para espécies usadas em aquicultura, agricultura e pesca em águas interiores](artigo-0032.md)
 
 ### Capítulo V — Regime sancionatório
 
@@ -115,6 +115,8 @@
 [Artigo 46.º — Norma revogatória](artigo-0046.md)
 
 [Artigo 47.º — Entrada em vigor](artigo-0047.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I](anexo-i/anexo.md)
 

@@ -14,10 +14,8 @@ A detenção de um ou mais exemplares de espécies exóticas implica o cumprimen
 
 A introdução na natureza de espécies exóticas está sujeita a AUTORIZAÇÃO, incorrendo os infratores em responsabilidade contraordenacional sancionada com coimas, para além do pagamento dos custos de ativação de mecanismos de controlo a que possam dar origem e de reposição da situação anterior à infração.
 
-A introdução na natureza de espécies exóticas é regulada pelo DECRETO-LEI N.º XXX/2019, de XX de XXXXXX.
+A introdução na natureza de espécies exóticas é regulada pelo Decreto-Lei n.º 92/2019, de 10 de julho.
 
-Mais informação disponível na página eletrónica do Instituto da Conservação da Natureza e das Florestas, I. P., ou através dos seguintes contactos:
+Mais informação disponível na página eletrónica do Instituto da Conservação da Natureza e das Florestas, I. P., ou através dos respetivos contactos.
 
-Tel.:
-
-Email:
+> Retificado pelo/a [Declaração de Retificação n.º 40-B/2019 - Diário da República n.º 171/2019, 2º Suplemento, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-b-2019-124539894), em vigor a partir de 2019-07-11

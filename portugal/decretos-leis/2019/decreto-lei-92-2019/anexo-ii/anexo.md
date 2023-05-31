@@ -550,8 +550,6 @@ Lepomis cyanellus
 
 Lepomis gibbosus
 
-Micropterus salmoides
-
 Misgurnus anguillicaudatus
 
 Oreochromis spp.
@@ -697,3 +695,5 @@ Sciurus niger
 Tamias sibiricus
 
 (*) Espécies classificadas como invasoras apenas na Região Autónoma da Madeira.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 25/2023 - Diário da República n.º 104/2023, Série I de 2023-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2023-213706992), em vigor a partir de 2023-05-31

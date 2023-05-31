@@ -1,4 +1,4 @@
-###### Artigo 32.º — Planos de controlo para espécies usadas em aquicultura e agricultura
+###### Artigo 32.º — Planos de controlo para espécies usadas em aquicultura, agricultura e pesca em águas interiores
 
 1 - Para as espécies incluídas no anexo III ao presente decreto-lei são elaborados planos de controlo.
 
@@ -7,3 +7,5 @@
 3 - Quando os instrumentos de gestão territorial e os instrumentos de ordenamento do espaço marítimo nacional definam as áreas para as quais seja permitida a aquicultura ou a agricultura com as espécies incluídas no anexo III ao presente decreto-lei, são estas as que devem ser consideradas para efeito de aplicação dos planos de controlo.
 
 4 - Os planos de controlo devem ser elaborados, na sequência da publicação da portaria referida no n.º 2, pela Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos (DGRM) ou pela Direção-Geral da Alimentação e Veterinária (DGAV), de acordo com a atividade económica em causa, em articulação com o ICNF, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 25/2023 - Diário da República n.º 104/2023, Série I de 2023-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2023-213706992), em vigor a partir de 2023-05-31
