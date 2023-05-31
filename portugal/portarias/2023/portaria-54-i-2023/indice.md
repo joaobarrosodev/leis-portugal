@@ -118,6 +118,8 @@
 
 [Artigo 40.º — Entrada em vigor e produção de efeitos](artigo-0040.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Lista das raças bovinas](anexo-i/anexo.md)
 
 [Anexo II — Processo de aprovação, obrigações e situações de exclusão dos primeiros transformadores de tomate para indústria](anexo-ii/anexo.md)
