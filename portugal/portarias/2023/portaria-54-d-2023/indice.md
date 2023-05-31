@@ -88,6 +88,8 @@
 
 [Artigo 34.º — Entrada em vigor e produção de efeitos](artigo-0034.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Tabela de conversão em cabeças normais (CN)](anexo-i/anexo.md)
 
 [Anexo II — Envelopes financeiros indicativos](anexo-ii/anexo.md)

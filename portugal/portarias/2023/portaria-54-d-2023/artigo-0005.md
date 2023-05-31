@@ -41,3 +41,7 @@ b) Estejam associados à marca de exploração do baldio e sejam residentes nos 
 7 - Incluem-se no hectare elegível, as subparcelas com atividades não agrícolas, em parcelas de uso predominantemente agrícola, cuja duração seja limitada a um máximo de 30 dias, devendo as mesmas serem previamente comunicadas ao IFAP, I. P.
 
 8 - A comunicação referida no número anterior deve ser realizada com uma antecedência mínima de 10 dias úteis, devendo incluir a identificação das subparcelas onde essas atividades são desenvolvidas, a data de início, a duração e a finalidade das mesmas.
+
+9 - A título excecional, no ano de 2023, os agricultores que submetam o PU após o dia 31 de maio de 2023 devem ter as subparcelas candidatas à respetiva ajuda à sua disposição na última data prevista para a submissão do PU.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 147-A/2023 - Diário da República n.º 104/2023, 1º Suplemento, Série I de 2023-05-30](https://diariodarepublica.pt/dr/detalhe/portaria/147-a-2023-213761245), em vigor a partir de 2023-05-31
