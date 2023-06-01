@@ -578,7 +578,7 @@
 
 [Artigo 192.º — Devassa da vida privada](codigo-penal/artigo-0192.md)
 
-[Artigo 193.º — Devassa por meio de informática](codigo-penal/artigo-0193.md)
+[Artigo 193.º — Devassa através de meio de comunicação social, da Internet ou de outros meios de difusão pública generalizada](codigo-penal/artigo-0193.md)
 
 [Artigo 194.º — Violação de correspondência ou de telecomunicações](codigo-penal/artigo-0194.md)
 
