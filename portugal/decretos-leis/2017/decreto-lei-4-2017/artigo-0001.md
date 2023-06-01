@@ -12,4 +12,8 @@ d) Pessoal do corpo da Guarda Prisional;
 
 e) Funcionários e agentes integrados nos corpos especiais do Sistema de Informações da República Portuguesa, desde que contem, pelo menos, oito anos de serviço nestes organismos.
 
+f) Pessoal das carreiras de guarda-florestal das Regiões Autónomas dos Açores e da Madeira.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 15/2023 - Diário da República n.º 69/2023, Série I de 2023-04-06](https://diariodarepublica.pt/dr/detalhe/lei/15-2023-211499214), em vigor a partir de 2023-06-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 5/2020 - Diário da República n.º 32/2020, Série I de 2020-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2020-129208004), em vigor a partir de 2020-02-15
