@@ -19,3 +19,5 @@ g) Organização de programas e ações de qualificação especificamente direci
 2 - Podem ainda ser consideradas como elegíveis as despesas com o pessoal do promotor que intervenha a nível técnico ou a nível de acompanhamento e gestão do projeto, desde que devidamente justificadas em sede de candidatura, assim como as respetivas deslocações e estadas na Região Autónoma dos Açores demonstradas como essenciais ao desenvolvimento do projeto, até ao limite de 60 % das despesas elegíveis.
 
 3 - Podem ser consideradas elegíveis outras despesas para além das referidas nos números anteriores, até ao limite de 25 % do investimento elegível desde que devidamente justificadas em sede de candidatura e demonstradas como essenciais ao desenvolvimento do projeto.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01
