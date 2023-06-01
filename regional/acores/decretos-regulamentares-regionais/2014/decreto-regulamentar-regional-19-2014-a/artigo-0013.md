@@ -56,6 +56,8 @@ c) 10 % de incentivo não reembolsável, para os projetos a que se refere o n.º
 
 13 - Para os projetos do setor do turismo, a taxa referida no número anterior pode ser majorada em 10 % sobre o investimento elegível que seja executado entre 1 de julho e 31 de dezembro de 2021, devendo os pedidos de pagamento a que respeitam estas despesas ser apresentados até 31 de dezembro de 2021.
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 30/2021/A - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/30-2021-174824639), em vigor a partir de 2021-11-25
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 9/2021/A - Diário da República n.º 117/2021, Série I de 2021-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2021-165346916), em vigor a partir de 2021-06-21

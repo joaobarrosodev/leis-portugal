@@ -1,3 +1,5 @@
+Decreto Regulamentar Regional n.º 19/2014/A
+
 SUBSISTEMA DE INCENTIVOS PARA O FOMENTO DA BASE ECONÓMICA DE EXPORTAÇÃO
 
 O Sistema de Incentivos para a Competitividade Empresarial, abreviadamente designado por COMPETIR+, aprovado pelo Decreto Legislativo Regional n.º 12/2014/A, de 9 de julho, visa promover o desenvolvimento sustentável da economia regional, reforçar a competitividade, a capacidade de penetração em novos mercados e a internacionalização das empresas regionais, assim como alargar a base económica de exportação da Região Autónoma dos Açores.

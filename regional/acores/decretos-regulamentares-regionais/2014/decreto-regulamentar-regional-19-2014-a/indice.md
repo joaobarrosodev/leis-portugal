@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições Gerais
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 1.º-A — Definições](artigo-0001-a.md)
@@ -30,6 +32,8 @@
 
 ### Capítulo II — Bens e serviços transacionáveis
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01
+
 [Artigo 5.º — Âmbito](artigo-0005.md)
 
 [Artigo 6.º — Outras despesas elegíveis](artigo-0006.md)
@@ -39,6 +43,8 @@
 [Artigo 8.º — Concessão dos incentivos](artigo-0008.md)
 
 ### Capítulo III — Turismo
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01
 
 [Artigo 9.º — Âmbito](artigo-0009.md)
 
@@ -50,11 +56,15 @@
 
 ### Capítulo IV — Incentivo
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01
+
 [Artigo 13.º — Natureza e montante do incentivo](artigo-0013.md)
 
 [Artigo 13.º-A — Regime transitório](artigo-0013-a.md)
 
 ### Capítulo V — Disposições Finais
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
 
