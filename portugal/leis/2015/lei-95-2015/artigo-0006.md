@@ -18,4 +18,8 @@ c) Publicações que ocupem com conteúdo publicitário comercial uma superfíci
 
 d) Publicações que não se integrem no conceito de imprensa, nos termos da lei;
 
-e) Publicações periódicas gratuitas.
+e) Publicações periódicas gratuitas, com exceção das que se dirigem às comunidades portuguesas residentes no estrangeiro;
+
+f) Órgãos de comunicação social locais e regionais que tenham participação de forma maioritária, direta ou indiretamente, por entidades públicas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2023 - Diário da República n.º 92/2023, Série I de 2023-05-12](https://diariodarepublica.pt/dr/detalhe/lei/19-2023-212982266), em vigor a partir de 2023-06-01

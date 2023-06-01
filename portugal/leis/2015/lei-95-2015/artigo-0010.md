@@ -1,7 +1,9 @@
-###### Artigo 10.º — Registo e fiscalização
+###### Artigo 10.º — Obrigatoriedade de registo prévio
 
-1 - Compete à ERC verificar e fiscalizar o cumprimento dos deveres de comunicação e transparência previstos na presente lei, bem como o dever de aplicação da percentagem a afetar a órgãos de comunicação local e regional em cada campanha, de acordo com o n.º 4 do artigo 8.º
+1 - (Revogado.)
 
 2 - Não é permitido o pagamento de campanhas de publicidade institucional sem que a respetiva despesa esteja antecipadamente registada na ERC e sem que esteja cumprido o disposto no artigo 8.º
 
-3 - A ERC deve comunicar ao Tribunal de Contas os casos de incumprimento dos deveres referidos no n.º 1.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2023 - Diário da República n.º 92/2023, Série I de 2023-05-12](https://diariodarepublica.pt/dr/detalhe/lei/19-2023-212982266), em vigor a partir de 2023-06-01

@@ -2,7 +2,7 @@
 
 1 - Deve ser afeta aos órgãos de comunicação social regionais e locais uma percentagem não inferior a 25 % do custo global previsto de cada campanha de publicidade institucional do Estado de valor unitário igual ou superior a 5000 (euro).
 
-2 - O disposto no número anterior não é aplicável à publicidade institucional do Estado que seja especialmente destinada ao estrangeiro, não se considerando para este efeito a mera difusão da indicação em suporte eletrónico de que a publicidade é especialmente destinada ao estrangeiro.
+2 - O disposto no número anterior não é aplicável à publicidade institucional do Estado que seja especialmente destinada a um público ou instituições estrangeiras.
 
 3 - A distribuição da publicidade pelos vários meios de comunicação social locais e regionais tem por objetivo promover a otimização da difusão da mensagem, nomeadamente tendo em conta a audiência e circulação dos meios selecionados.
 
@@ -19,6 +19,8 @@ d) Órgãos de comunicação social digitais: 6 %.
 5 - Sem prejuízo do disposto no n.º 1, sempre que as percentagens previstas no número anterior não sejam cumpridas, a entidade promotora, quando solicitada pelo órgão de fiscalização, deve fundamentar tecnicamente a necessidade de uso de determinado ou determinados meios de comunicação local e regional em detrimento de um outro ou outros e fazer prova da afetação realizada.
 
 6 - A publicidade institucional do Estado realizada na Rádio e Televisão de Portugal, S. A. (RTP), concessionária dos serviços públicos de rádio e televisão, não releva para efeitos das percentagens de afetação constantes do n.º 4.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2023 - Diário da República n.º 92/2023, Série I de 2023-05-12](https://diariodarepublica.pt/dr/detalhe/lei/19-2023-212982266), em vigor a partir de 2023-06-01
 
 > Alterado pelo/a Artigo 432.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 
