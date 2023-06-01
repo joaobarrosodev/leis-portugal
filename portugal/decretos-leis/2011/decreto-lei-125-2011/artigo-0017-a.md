@@ -10,7 +10,7 @@ b) Acompanhar, coordenar e apoiar a organização e funcionamento das escolas e 
 
 c) Participar no planeamento da rede escolar;
 
-d) Assegurar a concretização da política nacional no domínio das instalações e equipamentos escolares;
+d) Revogada;
 
 e) Definir, gerir e acompanhar a requalificação, modernização e conservação da rede de escolas;
 
@@ -21,5 +21,7 @@ g) Recolher as informações necessárias à conceção e execução das políti
 h) Acompanhar os procedimentos e as atividades desenvolvidas no âmbito do sistema educativo respeitantes ao controlo da qualidade do ensino;
 
 i) Cooperar com outros serviços, organismos e entidades, tendo em vista a realização de ações conjuntas em matéria de educação e formação profissional.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 36/2023 - Diário da República n.º 102/2023, Série I de 2023-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), em vigor a partir de 2023-06-01
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 266-G/2012 - Diário da República n.º 252/2012, 3º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-g-2012-632419), em vigor a partir de 2013-01-05, produz efeitos a partir de 2012-12-31
