@@ -14,11 +14,11 @@ e) Assegurar a implementação a nível regional dos diversos programas, projeto
 
 f) Participar no planeamento da rede escolar da circunscrição regional, promovendo, sem prejuízo das competências dos restantes serviços do MEC, ações de planeamento e execução do ordenamento das redes da educação pré-escolar, dos ensinos básico e secundário, incluindo as suas modalidades especiais, bem como as de educação e formação de jovens e adultos;
 
-g) Apoiar os estabelecimentos de educação e as autarquias locais na manutenção dos contratos de execução celebrados anos termos do Decreto-Lei n.º 144/2008, de 28 de julho;
+g) (Revogada);
 
 h) Assegurar a divulgação local das orientações dos serviços do MEC e da informação técnica às escolas;
 
-i) Prestar apoio técnico à manutenção do parque escolar;
+i)  (Revogada);
 
 j) Apoiar o funcionamento das juntas médicas regionais;
 
@@ -39,3 +39,5 @@ q) Propor a certificação do tempo de serviço do pessoal docente nos termos da
 r) Assegurar o apoio jurídico e contencioso, em articulação com a Secretaria-Geral;
 
 s) Cooperar com outros serviços, organismos e entidades, tendo em vista a realização de ações conjuntas em matéria de educação.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 36/2023 - Diário da República n.º 102/2023, Série I de 2023-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), em vigor a partir de 2023-06-01
