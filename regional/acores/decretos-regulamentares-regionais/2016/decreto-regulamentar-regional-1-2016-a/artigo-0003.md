@@ -17,3 +17,5 @@ f) «Economia digital», melhoria dos modelos de negócios e promoção de negó
 g) «Acesso aos mercados», comparticipação dos encargos com o transporte de produtos regionais no interior da Região Autónoma dos Açores e desta para o seu exterior, de forma a compensar os custos adicionais decorrentes da condição ultraperiférica da Região Autónoma dos Açores;
 
 h) «Cooperação empresarial», iniciativas de cooperação entre empresas e entre estas e outras entidades com vista à criação de serviços conjuntos de suporte aos projetos de penetração em mercados exteriores à Região Autónoma dos Açores, nomeadamente a nível do conhecimento dos mercados externos e da divulgação de oportunidades de negócio e de investimento.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01

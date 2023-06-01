@@ -70,26 +70,24 @@ a) 5 %, se os projetos referidos nas alíneas a) e c) do artigo 4.º envolverem 
 
 b) 10 %, se o projeto de cooperação empresarial referido na alínea c) do artigo 4.º, sendo coordenado por uma grande ou média empresa, envolver pequenas empresas das ilhas de Santa Maria, Graciosa, São Jorge, Pico, Faial, Flores e Corvo.
 
-7 - Os incentivos a conceder às despesas elegíveis para os projetos a que se referem as alíneas a) e c) do artigo 4.º não devem ultrapassar as percentagens de 65 %, 55 % e 45 % caso sejam atribuídos, respetivamente, a uma pequena, média ou grande empresa e são concedidos como um auxílio regional ao funcionamento, ao abrigo da alínea b) do n.º 2 do artigo 15.º do Regulamento (UE) n.º 651/2014, de 16 de junho, que declara certas categorias de auxílio compatíveis com o mercado interno, em aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia.
+7 - Os incentivos a conceder às despesas elegíveis para os projetos a que se referem as alíneas a) e c) do artigo 4.º não devem ultrapassar as percentagens de 65 %, 55 % e 45 % caso sejam atribuídos, respetivamente, a uma pequena, média ou grande empresa e são concedidos como um auxílio regional ao funcionamento, ao abrigo do n.º 4 do artigo 15.º do Regulamento (UE) n.º 651/2014, da Comissão, de 16 de junho de 2014, que declara certas categorias de auxílio compatíveis com o mercado interno, em aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia, na redação que lhe é dada pelo Regulamento (UE) n.º 2017/1084, da Comissão, de 14 de junho de 2017.
 
-8 - O montante anual por beneficiário dos auxílios ao funcionamento previstos nas alíneas a) e c) do artigo 4.º não deverá exceder os seguintes limites:
+8 - O montante anual por beneficiário dos auxílios ao funcionamento previstos no presente Subsistema de Incentivos para a Internacionalização e noutros regimes de auxílio ao funcionamento em resultado dos constrangimentos da ultraperifericidade elencados no artigo 349.º do Tratado sobre o Funcionamento da União Europeia não deverá exceder um dos seguintes limites:
 
-a) 15 % do valor acrescentado bruto obtido anualmente pelo beneficiário na Região Autónoma dos Açores; ou
+a) 35 % do valor acrescentado bruto obtido anualmente pelo beneficiário na Região Autónoma dos Açores; ou
 
-b) 25 % dos custos anuais de mão de obra incorridos pelo beneficiário na Região Autónoma dos Açores; ou
+b) 40 % dos custos anuais de mão de obra incorridos pelo beneficiário na Região Autónoma dos Açores; ou
 
-c) 10 % do volume anual de negócios do beneficiário realizado na Região Autónoma dos Açores.
+c) 30 % do volume anual de negócios do beneficiário realizado na Região Autónoma dos Açores.
 
-9 - Os incentivos a conceder às despesas elegíveis para os projetos a que se refere a alínea b) do artigo 4.º só podem ser atribuídos na condição de:
+9 - Os incentivos a conceder às despesas elegíveis para os projetos a que se refere a alínea b) do artigo 4.º só podem ser atribuídos na condição do beneficiário exercer a sua atividade na Região Autónoma dos Açores.
 
-a) O beneficiário exercer a sua atividade na Região Autónoma dos Açores;
-
-b) O incentivo ser objetivamente quantificável ex ante com base num montante fixo ou por tonelada/quilómetro ou qualquer outra unidade apropriada;
-
-c) Os custos adicionais de transporte serem calculados em função do percurso das mercadorias dentro das fronteiras de Portugal, utilizando os meios de transporte com os custos mais baixos para o beneficiário.
-
-10 - Os incentivos para os projetos a que se refere a alínea b) do artigo 4.º são concedidos como um auxílio regional ao funcionamento, ao abrigo da alínea a) do n.º 2 do artigo 15.º do Regulamento (UE) n.º 651/2014, de 16 de junho, que declara certas categorias de auxílio compatíveis com o mercado interno, em aplicação dos artigos 107.º e 108.º do Tratado, e a sua intensidade máxima, em caso algum, deverá exceder 90 % das despesas elegíveis, o montante anual de (euro) 200 000,00 (duzentos mil euros), ou o montante trianual de (euro) 400 000,00 (quatrocentos mil euros), por promotor.
+10 - Os incentivos para os projetos a que se refere a alínea b) do artigo 4.º são concedidos como um auxílio regional ao funcionamento, ao abrigo do n.º 4 do artigo 15.º do Regulamento (UE) n.º 651/2014, da Comissão, de 16 de junho de 2014, que declara certas categorias de auxílio compatíveis com o mercado interno, em aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia, com a redação que lhe é dada pelo Regulamento (UE) n.º 2017/1084, da Comissão, de 14 de junho de 2017, e a sua intensidade máxima, em caso algum, deverá exceder 90 % das despesas elegíveis, o montante anual de (euro) 200.000,00 (duzentos mil euros), ou o montante trianual de (euro) 400.000,00 (quatrocentos mil euros), por promotor.
 
 11 - Os incentivos para os projetos de participação de produtores de produtos agrícolas em regimes de qualidade, assim como para os projetos de prestação de assistência técnica no setor agrícola, para os projetos de cooperação no setor agrícola e para os projetos de promoção de produtos agrícolas, são concedidos no respeito pelas Orientações da União Europeia relativas aos auxílios estatais nos setores agrícola e florestal e nas zonas rurais para 2014-2020 e não podem envolver pagamentos diretos aos beneficiários, devendo ser pagos ao prestador dos serviços em causa.
 
 12 - A intensidade de auxílio a favor de campanhas de promoção centradas nos produtos abrangidos por regimes de qualidade a que se refere a alínea d) do n.º 4 do artigo 7.º não pode ser superior a 50 % das despesas elegíveis da campanha, exceto nos casos em que o setor agrícola contribua com, pelo menos, 50 % daquelas.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 1/2018/A - Diário da República n.º 5/2018, Série I de 2018-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2018-114472725), em vigor a partir de 2018-01-01

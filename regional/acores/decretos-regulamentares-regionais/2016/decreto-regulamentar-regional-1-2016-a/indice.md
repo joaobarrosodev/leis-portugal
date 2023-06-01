@@ -30,6 +30,8 @@
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Plano de internacionalização](anexo-i/anexo.md)
 
 [Anexo II — Plano de cooperação](anexo-ii/anexo.md)

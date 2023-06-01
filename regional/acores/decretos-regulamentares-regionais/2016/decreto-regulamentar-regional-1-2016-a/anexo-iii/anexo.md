@@ -403,3 +403,5 @@ D3 - Nível de enquadramento na RIS3
 O critério D3 é medido pelo nível de enquadramento na RIS3 e traduz-se no grau de alinhamento do plano de cooperação com a Estratégia de Investigação e Inovação para a Especialização Inteligente da Região Autónoma dos Açores (RIS3 Açores), tendo por referência o documento com o mesmo nome e obtém-se pela aplicação da seguinte matriz:
 
 (ver documento original)
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01

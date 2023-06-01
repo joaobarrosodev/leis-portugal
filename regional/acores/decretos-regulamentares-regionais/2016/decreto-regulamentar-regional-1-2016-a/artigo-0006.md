@@ -29,3 +29,5 @@ ii) Ser suportado por um Plano de Cooperação devidamente fundamentado, nos ter
 4 - Quando os promotores forem grandes empresas, as mesmas devem explicar contrafactualmente o que teria acontecido caso não tivessem recebido o auxílio, indicando se o auxílio incentiva a decisão de investimento ou a decisão de localização, e apresentar documentos que comprovem a situação contrafactual descrita no formulário de pedido de incentivo a que se refere a alínea a) do n.º 1 do artigo 5.º do Decreto Legislativo Regional n.º 12/2014/A, de 9 de julho.
 
 5 - O elenco de produtos relativamente aos quais podem ser apresentados projetos de acesso aos mercados no âmbito do presente Subsistema de Incentivos é aprovado por despacho do membro do Governo Regional com competência em matéria de competitividade empresarial.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01

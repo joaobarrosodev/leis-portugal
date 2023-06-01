@@ -36,7 +36,7 @@ p) Medidas de controlo obrigatórias em relação aos regimes de qualidade insti
 
 q) Aquisição e desenvolvimento de software específico;
 
-r) Custos salariais dos novos postos de trabalho criados com a realização do investimento, considerando para o efeito o salário bruto antes de impostos e as contribuições obrigatórias para a Segurança Social, durante um período de tempo de dois anos, tendo por limite máximo mensal o valor correspondente a 3 vezes o salário mínimo regional, por trabalhador, caso o posto de trabalho seja preenchido por um licenciado e 1,5 vezes o salário mínimo regional, caso o posto de trabalho seja preenchido por um não licenciado;
+r) (Revogada);
 
 s) Serviços de aconselhamento mencionados nos pontos 299 a 306 das Orientações da União Europeia relativas aos auxílios estatais nos setores agrícola e florestal e nas zonas rurais para 2014-2020, até ao limite de (euro) 1500,00 (mil e quinhentos euros);
 
@@ -135,3 +135,7 @@ ii) Aquisição ou desenvolvimento de programas informáticos e aquisição de p
 a) Despesas de funcionamento da cooperação, como salários de coordenadores;
 
 b) Despesas com as atividades de promoção.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 1/2018/A - Diário da República n.º 5/2018, Série I de 2018-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2018-114472725), em vigor a partir de 2018-01-01
