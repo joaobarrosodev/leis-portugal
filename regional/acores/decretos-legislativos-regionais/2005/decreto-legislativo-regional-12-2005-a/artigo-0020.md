@@ -15,3 +15,5 @@ e) Capacidade de iniciativa própria na regulamentação do funcionamento e acti
 f) Inserção da unidade orgânica no desenvolvimento conjunto de projectos educativos, desportivos e culturais em resposta às solicitações da comunidade onde cada estabelecimento de educação e de ensino se insere;
 
 g) Instrumentalidade dos meios administrativos e financeiros face a objectivos educativos e pedagógicos.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01

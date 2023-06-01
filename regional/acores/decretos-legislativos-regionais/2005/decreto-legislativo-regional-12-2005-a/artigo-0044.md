@@ -11,3 +11,5 @@ c) Publicitar a cedência gratuita dos bens, móveis ou imóveis, mediante placa
 2 - A cedência gratuita de equipamentos ou a prestação gratuita de serviços a estabelecimentos de educação e de ensino confere à entidade disponente o direito de efectuar publicidade por período, meios e em local a acordar com o conselho executivo da respectiva unidade orgânica.
 
 3 - Pode constituir objecto da transmissão gratuita referida nos números anteriores o direito de propriedade ou qualquer outro direito real.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01

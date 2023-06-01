@@ -44,6 +44,8 @@ q) Exercer as demais competências que lhe forem atribuídas pela lei e pelo reg
 
 4 - O regimento do conselho executivo fixa a distribuição de funções a cada um dos seus membros, as competências que lhes sejam delegadas e as áreas de intervenção e competências dos assessores técnico-pedagógicos.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 35/2006/A - Diário da República n.º 172/2006, Série I de 2006-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/35-2006-539978), em vigor a partir de 2006-09-07

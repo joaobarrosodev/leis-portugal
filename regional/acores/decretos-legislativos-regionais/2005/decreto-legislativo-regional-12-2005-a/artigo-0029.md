@@ -9,3 +9,5 @@ b) Planificar a utilização diária e semanal dos espaços, tendo em conta as a
 c) Determinar, em articulação com a administração educativa e as outras unidades orgânicas, o número total de turmas, o número de alunos por turma ou grupo e a hierarquia de prioridades na utilização de espaços, sem prejuízo do que estiver fixado no regulamento de gestão administrativa e pedagógica de alunos;
 
 d) Autorizar, mediante condições definidas no regulamento respectivo, a utilização de espaços e instalações escolares pela comunidade local.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01

@@ -41,3 +41,5 @@ h) Até três membros a designar pela assembleia da unidade orgânica.
 6 - O regulamento interno estabelece as normas necessárias ao funcionamento da equipa e a duração do mandato dos seus membros.
 
 7 - Quando exista pessoal docente afecto total ou parcialmente ao núcleo de acção social escolar, as horas que lhe estejam atribuídas são consideradas como serviço não lectivo, integrado no regime de apoio educativo aos alunos.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01

@@ -19,3 +19,5 @@ f) Escola secundária - estabelecimento de ensino prioritariamente vocacionado p
 g) Escola profissional - estabelecimento de ensino vocacionado para o ensino profissionalizante e profissional, de qualquer tipo ou modalidade;
 
 h) Conservatório - estabelecimento de ensino, ou secção de uma unidade orgânica do sistema educativo, destinado ao ensino vocacional das artes.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01

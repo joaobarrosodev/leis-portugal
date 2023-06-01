@@ -23,3 +23,5 @@ c) Biblioteca/mediateca de núcleo - fundo destinado a atender às necessidades 
 8 - Quando uma obra não esteja disponível numa biblioteca escolar, pode a mesma ser requisitada para empréstimo entre bibliotecas a outra biblioteca escolar ou a qualquer das bibliotecas públicas regionais.
 
 9 - A definição da política de aquisições de cada biblioteca escolar é competência do conselho executivo da unidade orgânica o qual as autorizará, através do fundo escolar e das verbas para tal incluídas no orçamento corrente.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01

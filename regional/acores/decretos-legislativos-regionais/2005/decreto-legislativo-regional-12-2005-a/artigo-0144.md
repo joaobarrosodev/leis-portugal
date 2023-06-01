@@ -12,4 +12,6 @@
 
 6 - O pagamento dos subsídios de invalidez e velhice que foram assegurados pelo extinto Fundo Regional de Acção Social Escolar são suportados pelo Orçamento regional, através das verbas afectas à direcção regional competente em matéria de administração escolar.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 35/2006/A - Diário da República n.º 172/2006, Série I de 2006-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/35-2006-539978), em vigor a partir de 2006-09-07

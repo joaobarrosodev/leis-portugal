@@ -34,4 +34,6 @@ o) Outras despesas que por lei ou regulamento venham a ser atribuídas aos fundo
 
 3 - (Revogado.)
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
+
 > Alterado pelo/a Artigo 61.º do/a [Decreto Legislativo Regional n.º 1/2019/A - Diário da República n.º 4/2019, Série I de 2019-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2019-117612825), produz efeitos a partir de 2019-01-01

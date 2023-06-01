@@ -9,3 +9,5 @@ b) Outro nome alusivo ao território onde a escola cultural e geograficamente se
 c) Nome da localidade onde se situa o estabelecimento, seguido do nome do concelho.
 
 2 - A inclusão do elemento referido na alínea b) do número anterior na denominação do estabelecimento é facultativa, excepto nas localidades onde exista mais de um estabelecimento de educação e de ensino com a mesma tipologia.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01

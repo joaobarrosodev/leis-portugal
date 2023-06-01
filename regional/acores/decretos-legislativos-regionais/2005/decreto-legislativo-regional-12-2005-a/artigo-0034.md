@@ -15,3 +15,5 @@ e) Fornecer os serviços logísticos necessários à realização de provas e ex
 f) Apoiar as entidades que tenham de coordenar a distribuição, correcção e classificação de provas e exames;
 
 g) Resolver, de modo expedito, situações especiais que ocorram durante a realização dos exames.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01

@@ -22,6 +22,8 @@ b) Possuam experiência correspondente a um mandato completo no exercício de ca
 
 6 - Quando numa unidade orgânica não existam pelo menos seis docentes que satisfaçam as condições estabelecidas nos n.os 3 e 5 do presente artigo, são elegíveis para os cargos de presidente ou vice-presidente os docentes profissionalizados em exercício de funções na unidade orgânica, qualquer que seja o quadro a que pertençam e tempo de serviço de que sejam detentores.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14

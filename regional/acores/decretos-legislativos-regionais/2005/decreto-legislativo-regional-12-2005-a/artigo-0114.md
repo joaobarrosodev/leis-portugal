@@ -33,3 +33,5 @@ f) Um representante de cada escola profissional onde esteja em funcionamento um 
 5 - O Conselho Regional do Desporto Escolar aprova o seu regimento, podendo este contemplar a existência de comissões especializadas, sendo os relatórios dessas comissões apreciados na reunião plenária subsequente à sua conclusão.
 
 6 - Os membros do Conselho Regional do Desporto Escolar que não sejam funcionários ou agentes da administração regional autónoma beneficiam do mesmo regime de fornecimento de transporte, alojamento e ajudas de custo fixado para aqueles funcionários, no escalão mais elevado.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01

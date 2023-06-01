@@ -29,3 +29,5 @@ b) Nos contratos subsequentes, uma avaliação favorável realizada pela adminis
 a) O modo como estão a ser prosseguidos os objectivos constantes do projecto educativo;
 
 b) O grau de cumprimento do plano de actividades e dos objectivos correspondentes aos contratos de autonomia que tenham sido celebrados.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01

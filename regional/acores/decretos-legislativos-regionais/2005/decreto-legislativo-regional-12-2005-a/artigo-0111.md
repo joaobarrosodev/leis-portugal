@@ -7,3 +7,5 @@
 3 - Para os efeitos do disposto no número anterior, sempre que possível, devem ser considerados períodos de tempo específicos, coordenando a sua existência com os estabelecimentos vizinhos, de forma a facilitar a actividade e o intercâmbio desportivo.
 
 4 - As actividades de 1.º nível são desenvolvidas de modo a assegurar a participação dos alunos que o desejem, devendo ser promovido o desporto adaptado quando existam na unidade orgânica alunos portadores de deficiência.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01

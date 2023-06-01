@@ -9,3 +9,5 @@
 4 - A coordenação de cada núcleo escolar é assegurada por um conselho presidido por um coordenador, tendo o mandato deste a duração de três anos.
 
 5 - Nos estabelecimentos a que não pertence o coordenador de núcleo haverá um encarregado de estabelecimento, eleito de entre o pessoal docente que nele preste serviço, por um mandato coincidente com o de coordenador de núcleo, devendo ambos os mandatos terminar na mesma data.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01

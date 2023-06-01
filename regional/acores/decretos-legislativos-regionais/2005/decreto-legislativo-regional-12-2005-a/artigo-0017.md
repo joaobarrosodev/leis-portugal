@@ -11,3 +11,5 @@
 5 - Sempre que disponíveis devem igualmente ser utilizados os símbolos autárquicos, devendo, caso a unidade orgânica sirva alunos residentes em mais de um concelho, utilizar os símbolos de todos os concelhos servidos.
 
 6 - Os estabelecimentos de educação e de ensino públicos podem usar estandarte, brasão ou símbolo próprios nos seus documentos e afixados ou hasteados nos respectivos edifícios, desde que respeitem as regras heráldicas e sejam aprovados pela respectiva assembleia e incluídos no seu regulamento interno.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01

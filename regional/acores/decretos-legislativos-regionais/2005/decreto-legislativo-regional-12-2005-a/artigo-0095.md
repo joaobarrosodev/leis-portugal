@@ -31,3 +31,5 @@ b) O pessoal docente e não docente que por decisão do conselho executivo seja 
 5 - Quando na escola exista um psicólogo, compete-lhe coordenar o serviço de psicologia e orientação.
 
 6 - Quando na escola preste serviço mais do que um psicólogo, cabe ao conselho executivo designar, de entre eles, o coordenador.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01

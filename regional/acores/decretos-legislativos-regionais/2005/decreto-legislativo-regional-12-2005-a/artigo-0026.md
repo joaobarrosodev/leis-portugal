@@ -13,3 +13,5 @@ d) Planificar e gerir formas de complemento pedagógico e de compensação educa
 e) Estabelecer protocolos com entidades exteriores para a concretização de componentes curriculares específicas, designadamente, as de carácter vocacional ou profissionalizante;
 
 f) Conceber e implementar experiências e inovações pedagógicas próprias, sem prejuízo de orientações genéricas definidas pelos serviços competentes da administração regional autónoma.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01

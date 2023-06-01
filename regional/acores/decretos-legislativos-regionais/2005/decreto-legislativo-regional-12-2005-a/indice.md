@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
@@ -12,7 +14,11 @@
 
 ### Capítulo II — Unidades orgânicas
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
+
 #### Secção I — Criação e tipologia
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
 
 [Artigo 4.º — Criação de unidades orgânicas](artigo-0004.md)
 
@@ -30,11 +36,15 @@
 
 #### Secção II — Regime de instalação de unidades orgânicas
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
+
 [Artigo 11.º — Instalação](artigo-0011.md)
 
 [Artigo 12.º — Comissão executiva instaladora](artigo-0012.md)
 
 #### Secção III — Denominação
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
 
 [Artigo 13.º — Processo](artigo-0013.md)
 
@@ -50,13 +60,19 @@
 
 ### Capítulo III — Regimes de autonomia
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
+
 #### Secção I — Autonomia das unidades orgânicas
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
 
 [Artigo 19.º — Autonomia](artigo-0019.md)
 
 [Artigo 20.º — Princípios orientadores](artigo-0020.md)
 
 #### Secção II — Autonomia cultural
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
 
 [Artigo 21.º — Âmbito](artigo-0021.md)
 
@@ -67,6 +83,8 @@
 [Artigo 24.º — Promoção desportiva](artigo-0024.md)
 
 #### Secção III — Autonomia pedagógica
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
 
 [Artigo 25.º — Âmbito](artigo-0025.md)
 
@@ -84,6 +102,8 @@
 
 #### Secção IV — Autonomia administrativa
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
+
 [Artigo 32.º — Âmbito](artigo-0032.md)
 
 [Artigo 33.º — Admissão de alunos](artigo-0033.md)
@@ -100,6 +120,8 @@
 
 #### Secção V — Autonomia financeira
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
+
 [Artigo 39.º — Princípios gerais](artigo-0039.md)
 
 [Artigo 40.º — Âmbito](artigo-0040.md)
@@ -114,6 +136,8 @@
 
 #### Secção VI — Desenvolvimento da autonomia
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
+
 [Artigo 45.º — Âmbito](artigo-0045.md)
 
 [Artigo 46.º — Contratos de autonomia](artigo-0046.md)
@@ -126,7 +150,11 @@
 
 ### Capítulo IV — Gestão e administração
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
+
 #### Secção I — Princípios orientadores e órgãos
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
 
 [Artigo 50.º — Princípios orientadores da gestão das unidades orgânicas](artigo-0050.md)
 
@@ -135,6 +163,8 @@
 [Artigo 52.º — Incompatibilidades](artigo-0052.md)
 
 #### Secção II — Assembleia
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
 
 [Artigo 53.º — Definição](artigo-0053.md)
 
@@ -154,17 +184,21 @@
 
 #### Secção III — Conselho executivo
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
+
 [Artigo 61.º — Definição](artigo-0061.md)
 
 [Artigo 62.º — Composição](artigo-0062.md)
 
 [Artigo 63.º — Competências](artigo-0063.md)
 
-[Artigo 64.º — Funcionamento](artigo-0074.md)
+[Artigo 74.º — Funcionamento](artigo-0074.md)
 
 [Artigo 65.º — Gratificação do presidente](artigo-0065.md)
 
 #### Secção IV — Conselho pedagógico
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
 
 [Artigo 66.º — Definição](artigo-0066.md)
 
@@ -192,6 +226,8 @@
 
 #### Secção V — Conselho administrativo
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
+
 [Artigo 78.º — Definição](artigo-0078.md)
 
 [Artigo 79.º — Composição](artigo-0079.md)
@@ -201,6 +237,8 @@
 [Artigo 81.º — Funcionamento](artigo-0081.md)
 
 #### Secção VI — Estruturas de gestão intermédia
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
 
 [Artigo 82.º — Núcleos escolares](artigo-0082.md)
 
@@ -242,6 +280,8 @@
 
 #### Secção VII — Disposições comuns
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
+
 [Artigo 101.º — Responsabilidade](artigo-0101.md)
 
 [Artigo 102.º — Processo eleitoral](artigo-0102.md)
@@ -254,6 +294,8 @@
 
 ### Capítulo V — Clubes escolares
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
+
 [Artigo 106.º — Criação e âmbito](artigo-0106.md)
 
 [Artigo 107.º — Clubes culturais escolares](artigo-0107.md)
@@ -261,6 +303,8 @@
 [Artigo 108.º — Clubes desportivos escolares](artigo-0108.md)
 
 ### Capítulo VI — Desporto escolar
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
 
 [Artigo 109.º — Âmbito](artigo-0109.md)
 
@@ -276,11 +320,15 @@
 
 ### Capítulo VII — Participação dos pais e alunos
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
+
 [Artigo 115.º — Princípio geral](artigo-0115.md)
 
 [Artigo 116.º — Representação](artigo-0116.md)
 
 ### Capítulo VIII — Associações de escolas
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
 
 [Artigo 117.º — Constituição e extinção](artigo-0117.md)
 
@@ -308,6 +356,8 @@
 
 ### Capítulo IX — Conselho Coordenador do Sistema Educativo
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
+
 [Artigo 129.º — Competências](artigo-0129.md)
 
 [Artigo 130.º — Composição](artigo-0130.md)
@@ -317,6 +367,8 @@
 [Artigo 132.º — Comissões](artigo-0132.md)
 
 ### Capítulo X — Conselhos locais de educação
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
 
 [Artigo 133.º — Criação e âmbito](artigo-0133.md)
 
@@ -329,6 +381,8 @@
 [Artigo 137.º — Periodicidade](artigo-0137.md)
 
 ### Capítulo XI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 19/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240), em vigor a partir de 2023-06-01
 
 [Artigo 138.º — Estruturas de apoio ao sistema educativo](artigo-0138.md)
 
