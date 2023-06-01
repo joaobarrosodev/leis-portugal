@@ -9,3 +9,5 @@
 4 - O incentivo reembolsável pode ser concedido através de instituições de crédito, nos termos definidos em protocolo a celebrar para o efeito com o departamento do Governo Regional com competência em matéria de competitividade empresarial.
 
 5 - No caso do incentivo reembolsável ser disponibilizado pelo Governo Regional, os promotores obrigam-se a apresentar uma garantia bancária, de valor idêntico ao montante total do incentivo reembolsável aprovado ou de valor idêntico ao montante de cada tranche liquidada em cada momento.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01

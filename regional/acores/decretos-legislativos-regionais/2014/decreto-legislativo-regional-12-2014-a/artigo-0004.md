@@ -18,6 +18,8 @@ f) Não se tratar de uma empresa sujeita a uma injunção de recuperação, aind
 
 3 - Quando os promotores sejam agrupamentos complementares de empresas dever-se-á ter em conta, para aferir o cumprimento dos requisitos referidos no n.º 1, o conjunto das empresas agrupadas.
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01
+
 > Alterado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 1/2018/A - Diário da República n.º 2/2018, Série I de 2018-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2018-114440373), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 44.º do/a [Decreto Legislativo Regional n.º 1/2016/A - Diário da República n.º 5/2016, Série I de 2016-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2016-73070297), em vigor a partir de 2016-01-01

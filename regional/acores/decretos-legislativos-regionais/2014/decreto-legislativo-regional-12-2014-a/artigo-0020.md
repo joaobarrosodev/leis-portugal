@@ -24,4 +24,6 @@ i) Um representante de cada uma das centrais sindicais.
 
 3 - A Comissão de Acompanhamento reúne, ordinariamente, com periodicidade semestral, podendo reunir, extraordinariamente, mediante pedido de qualquer dos seus elementos.
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 2/2019/A - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2019-117821874), em vigor a partir de 2019-02-15

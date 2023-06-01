@@ -32,4 +32,6 @@ f) Desenvolvimento Local - incentivo à realização de projetos de investimento
 
 g) Eficiência Empresarial - promoção da melhoria das condições gerais de competitividade das empresas regionais, no seu todo ou a nível de um setor ou grupo de setores, incentivando a realização de projetos que se desenvolvam nas tipologias de ações coletivas de eficiência empresarial ou constituição de clusters.
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01
+
 > Alterado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 1/2018/A - Diário da República n.º 2/2018, Série I de 2018-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2018-114440373), em vigor a partir de 2018-01-01

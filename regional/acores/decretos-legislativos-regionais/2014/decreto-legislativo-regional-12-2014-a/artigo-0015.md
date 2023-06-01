@@ -10,4 +10,6 @@
 
 5 - No caso dos microprojetos de investimento até (euro) 15.000,00, enquadrados no Subsistema de Incentivos ao Desenvolvimento Local, deve ser apresentado um único pedido de pagamento, não se aplicando o disposto no artigo seguinte.
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 20/2023/A - Diário da República n.º 105/2023, Série I de 2023-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2023-213761241), em vigor a partir de 2023-06-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 9/2016/A - Diário da República n.º 96/2016, Série I de 2016-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2016-74454667), em vigor a partir de 2016-05-19
