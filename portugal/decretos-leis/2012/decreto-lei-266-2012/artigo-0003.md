@@ -90,7 +90,7 @@ i) Prestar apoio técnico, através da figura do gestor de cliente,e apoio finan
 
 ii) Prestar apoio técnico para a otimização das fontes de financiamento, em função das fases de desenvolvimento da empresa;
 
-iii) Intervir na gestão de áreas e parques empresariais vocacionados para instalação de empresas, nomeadamente para promoção de dinâmicas de inovação, de agregação empresarial e de sinergia logística.
+iii) Revogada;
 
 h) No domínio do comércio e serviços, assegurar a presença regional e a prestação de proximidade dos serviços aos investidores e às empresas;
 
@@ -111,6 +111,8 @@ ii) Propor e desenvolver atividades no âmbito da cooperação internacional, eu
 k) No domínio da transição digital, intervir na promoção, coordenação e desenvolvimento da Rede Nacional de Polos de Inovação Digital, promovendo a adoção de tecnologias digitais avançadas por parte das empresas e desenvolvendo instrumentos direcionados para a capacitação, inclusão e transformação digital do tecido empresarial, no âmbito do Plano de Ação para a Transição Digital.
 
 3 - O IAPMEI, I. P., demonstrada a prossecução do interesse público e no âmbito das suas atribuições, pode participar em associações ou colaborar com entidades nacionais e internacionais, podendo ainda, exclusivamente no âmbito da sua intervenção no Plano de Recuperação e Resiliência enquanto beneficiário, conceder apoios financeiros e celebrar protocolos de cooperação ou contratos-programa específicos com empresas públicas e entidades nacionais sem fins lucrativos, desde que desenvolvam atividades de interesse público e comum e prestem apoio ou promovam o reforço da competitividade das atividades empresariais.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 36/2023 - Diário da República n.º 102/2023, Série I de 2023-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), em vigor a partir de 2023-06-01
 
 > Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01
 
