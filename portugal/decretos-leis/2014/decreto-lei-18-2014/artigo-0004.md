@@ -12,14 +12,6 @@ d) A Direção-Geral de Política do Mar;
 
 e) A Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos.
 
-2 - Integram também a administração direta do Estado, no âmbito do MAM, os seguintes serviços periféricos com atribuições nas áreas da agricultura, do mar e das florestas:
+2 - (Revogado).
 
-a) A Direção Regional de Agricultura e Pescas do Norte;
-
-b) A Direção Regional de Agricultura e Pescas do Centro;
-
-c) A Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo;
-
-d) A Direção Regional de Agricultura e Pescas do Alentejo;
-
-e) A Direção Regional de Agricultura e Pescas do Algarve.
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 36/2023 - Diário da República n.º 102/2023, Série I de 2023-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), em vigor a partir de 2023-06-01

@@ -27,3 +27,5 @@ i) Colaborar na execução das ações enquadradas nas políticas de ordenamento
 4 - Cada uma das DRAP é dirigida por um diretor regional, cargo de direção superior de 1.º grau.
 
 5 - Os diretores regionais são coadjuvados por diretores regionais-adjuntos, cargos de direção superior de 2.º grau, num total de sete, distribuídos pelas DRAP nos termos da orgânica de cada serviço.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 36/2023 - Diário da República n.º 102/2023, Série I de 2023-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), em vigor a partir de 2023-06-01
