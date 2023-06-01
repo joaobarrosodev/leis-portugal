@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-02-07 | Decreto-Lei n.º 24/2015 |
 | 2020-06-18 | Declaração de Retificação n.º 24/2020 e mais 1 ato |
 | 2020-08-18 | Lei n.º 37/2020 |
+| 2023-06-01 | Decreto-Lei n.º 36/2023 |

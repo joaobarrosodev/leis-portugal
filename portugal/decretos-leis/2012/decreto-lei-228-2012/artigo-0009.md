@@ -24,4 +24,6 @@ h) Quaisquer outras receitas que por lei, contrato ou outro título lhes sejam a
 
 4 - O elenco dos serviços prestados pelas CCDR, referidos na alínea b) do n.º 2, bem como o montante das taxas a cobrar pela sua prestação, é definido por portaria dos membros do Governo responsáveis pelas áreas das finanças, do desenvolvimento regional, do ambiente e do ordenamento do território.
 
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 36/2023 - Diário da República n.º 102/2023, Série I de 2023-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), em vigor a partir de 2023-06-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 68/2014 - Diário da República n.º 88/2014, Série I de 2014-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2014-25343749), em vigor a partir de 2014-05-13

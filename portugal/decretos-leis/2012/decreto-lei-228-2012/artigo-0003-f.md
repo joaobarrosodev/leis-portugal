@@ -12,6 +12,8 @@
 
 6 - No contencioso sobre o processo eleitoral cumpre ao tribunal central administrativo competente proferir decisão no prazo de 48 horas, a contar da data da receção dos autos.
 
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 36/2023 - Diário da República n.º 102/2023, Série I de 2023-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), em vigor a partir de 2023-06-01
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 37/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/lei/37-2020-140431101), em vigor a partir de 2020-08-18
 
 > Retificado pelo/a [Declaração de Retificação n.º 24/2020 - Diário da República n.º 123/2020, Série I de 2020-06-26](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/24-2020-136675187), em vigor a partir de 2020-06-18

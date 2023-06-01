@@ -19,3 +19,5 @@ O presente decreto-lei procede, assim, à definição do modelo organizacional d
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Nota: [Artigo 3.º, Lei n.º 37/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/lei/37-2020-140431101) As matérias relativas à elegibilidade, candidaturas e procedimentos, relativos à eleição do presidente e dos vice-presidentes das CCDR, são regulamentadas pelo Governo, até ao 30.º dia posterior ao da entrada em vigor da presente lei.

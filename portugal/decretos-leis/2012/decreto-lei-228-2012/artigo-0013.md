@@ -25,3 +25,5 @@ c) Identificar quaisquer pessoas ou entidades que violem disposições legais e 
 d) Intimar à imediata remoção de ocupações ilegais em bens do domínio público sob a administração das CCDR e determinar o embargo de quaisquer construções em áreas de ocupação proibida ou condicionada em zonas de proteção estabelecidas por lei ou em violação da lei, dos regulamentos ou das condições de licenciamento ou autorização.
 
 3 - Os trabalhadores das CCDR que desempenhem funções de fiscalização e vigilância usam um documento de identificação próprio, de modelo a aprovar pelo membro do Governo de que dependem as CCDR.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 36/2023 - Diário da República n.º 102/2023, Série I de 2023-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), em vigor a partir de 2023-06-01
