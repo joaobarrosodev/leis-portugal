@@ -24,8 +24,10 @@ i) Acompanhar os procedimentos e as atividades desenvolvidas no âmbito do siste
 
 j) Cooperar com outros serviços, organismos e entidades, tendo em vista a realização de ações conjuntas em matéria de educação e formação profissional;
 
-k) Prestar apoio técnico aos municípios nas intervenções que estes realizem no parque escolar;
+k) Revogada;
 
 l) Promover, coordenar e acompanhar a prevenção e intervenção na área da segurança escolar e assegurar a atividade de vigilância no espaço escolar, garantindo a necessária articulação com o Programa Escola Segura, realizando a formação de pessoal docente e não docente na área da segurança escolar;
 
 m) Assegurar o apoio jurídico e contencioso nas diversas circunscrições regionais, no âmbito das atribuições da DGEstE, em articulação com a Secretaria-Geral.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 36/2023 - Diário da República n.º 102/2023, Série I de 2023-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), em vigor a partir de 2023-06-01
