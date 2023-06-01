@@ -2,7 +2,7 @@
 
 1 - As entidades regionais da RAN têm a seguinte composição:
 
-a) O director regional de Agricultura e Pescas territorialmente competente, que presidirá;
+a) Um representante da área governativa da agricultura, a designar de entre os dirigentes dos serviços, pelo membro do Governo responsável pela área da agricultura, que presidirá;
 
 b) Um representante da CCDR, cuja área de actuação coincida maioritariamente com a região da RAN em causa;
 
@@ -17,3 +17,5 @@ c) Um representante da ANMP.
 5 - Podem ser convocados para participar em reuniões, especialistas dos organismos envolvidos, ou de outros organismos ou entidades, no tocante a matérias cuja especificidade o exija.
 
 6 - As entidades regionais da RAN têm o apoio técnico e logístico das DRAP.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 36/2023 - Diário da República n.º 102/2023, Série I de 2023-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), em vigor a partir de 2023-06-01
