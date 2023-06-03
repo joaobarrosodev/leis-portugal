@@ -17,3 +17,5 @@ b) A um subsídio de instalação de montante líquido correspondente a 60 dias 
 4 - O funcionário colocado nas Regiões Autónomas tem direito a um subsídio de fixação de montante a estabelecer por despacho conjunto dos Ministros da Administração Interna, das Finanças e da Reforma do Estado e da Administração Pública.
 
 5 - Até à publicação do despacho conjunto previsto no número anterior, mantém-se em vigor o despacho que actualmente fixa o referido subsídio.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03

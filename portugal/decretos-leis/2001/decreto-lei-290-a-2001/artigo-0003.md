@@ -61,3 +61,5 @@ h) Como especialista-adjunto no nível 4 os actuais técnicos profissionais de 2
 8 - O pessoal pertencente ao quadro do SEF à data da entrada em vigor deste diploma que não pretenda ser integrado na carreira de apoio à investigação e fiscalização poderá optar, no prazo de 30 dias, pela manutenção do seu lugar na carreira a que pertence, em lugares de quadro a extinguir quando vagarem.
 
 9 - Os actuais chefes de secção, quando atingirem o tempo legalmente exigido para a progressão ao escalão 3, nível 2, transitam automaticamente para o escalão 1, nível 1.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03

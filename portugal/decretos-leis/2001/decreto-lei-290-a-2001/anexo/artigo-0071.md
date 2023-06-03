@@ -10,4 +10,6 @@ b) Do direito ao acesso e progressão na carreira.
 
 3 - Sempre que chamado a prestar serviço nos termos do número anterior, aquele pessoal usufrui remuneração igual àquela a que teria direito se estivesse no activo.
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
+
 > Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 229/2005 - Diário da República n.º 249/2005, Série I-A de 2005-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2005-469069), em vigor a partir de 2006-01-01

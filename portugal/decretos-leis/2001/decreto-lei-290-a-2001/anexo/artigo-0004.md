@@ -7,3 +7,5 @@
 3 - A transferência referida nos números anteriores será sempre precedida de requisição nos termos da lei, pelo período mínimo de um ano.
 
 4 - Em casos excepcionais, devidamente justificados, podem também prestar serviço no SEF funcionários de outros serviços ou organismos da Administração Pública, em regime de requisição, bem como elementos das Forças Armadas e das forças de segurança, em regime de comissão especial.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03

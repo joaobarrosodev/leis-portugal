@@ -28,7 +28,11 @@
 
 ### Capítulo I — Regime e estatuto de pessoal
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
 
 [Artigo 1.º — Objecto e âmbito de aplicação](anexo/artigo-0001.md)
 
@@ -64,7 +68,11 @@
 
 #### Secção II — Recrutamento e provimento
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
+
 ##### Subsecção I — Cargos dirigentes e de chefia
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
 
 [Artigo 17.º — Cargos dirigentes](anexo/artigo-0017.md)
 
@@ -73,6 +81,8 @@
 [Artigo 18.º — Cargos de chefia](anexo/artigo-0018.md)
 
 ##### Subsecção II — Carreira de investigação e fiscalização
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
 
 [Artigo 19.º — Inspector superior](anexo/artigo-0019.md)
 
@@ -102,9 +112,13 @@
 
 ##### Subsecção III
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
+
 [Artigo 32.º — Oficial de ligação de imigração](anexo/artigo-0032.md)
 
 ##### Subsecção IV — Carreira de vigilância e segurança
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
 
 [Artigo 33.º — Ingresso](anexo/artigo-0033.md)
 
@@ -113,6 +127,8 @@
 [Artigo 35.º — Vigilante e segurança](anexo/artigo-0035.md)
 
 ##### Subsecção V — Pessoal da carreira de apoio à investigação e fiscalização
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
 
 [Artigo 36.º — Regra geral](anexo/artigo-0036.md)
 
@@ -138,15 +154,23 @@
 
 ##### Subsecção VI — Pessoal de informática
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
+
 [Artigo 47.º — Carreiras de pessoal de informática](anexo/artigo-0047.md)
 
 ##### Subsecção VII — Pessoal auxiliar e operário
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
 
 [Artigo 48.º — Carreiras de pessoal auxiliar e operário](anexo/artigo-0048.md)
 
 ### Capítulo II — Conteúdo funcional
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
+
 #### Secção I — Carreira de investigação e fiscalização
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
 
 [Artigo 49.º — Disposição geral](anexo/artigo-0049.md)
 
@@ -160,6 +184,8 @@
 
 #### Secção II — Carreira de vigilância e segurança
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
+
 [Artigo 54.º — Disposição geral](anexo/artigo-0054.md)
 
 [Artigo 55.º — Chefe de vigilância e segurança](anexo/artigo-0055.md)
@@ -167,6 +193,8 @@
 [Artigo 56.º — Vigilante e segurança](anexo/artigo-0056.md)
 
 #### Secção III — Carreira de apoio à investigação e fiscalização
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
 
 [Artigo 57.º — Disposição geral](anexo/artigo-0057.md)
 
@@ -180,15 +208,23 @@
 
 #### Secção IV — Pessoal de informática
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
+
 [Artigo 62.º — Disposição geral](anexo/artigo-0062.md)
 
 #### Secção V — Pessoal auxiliar e operário
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
 
 [Artigo 63.º — Disposição geral](anexo/artigo-0063.md)
 
 ### Capítulo III — Estatuto remuneratório
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
+
 #### Secção I — Remuneração
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
 
 [Artigo 64.º — Dirigentes](anexo/artigo-0064.md)
 
@@ -197,6 +233,8 @@
 [Artigo 66.º — Remuneração base](anexo/artigo-0066.md)
 
 #### Secção II — Suplementos
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
 
 [Artigo 67.º — Suplemento de serviço da CIF](anexo/artigo-0067.md)
 

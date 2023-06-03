@@ -25,3 +25,5 @@ j) Colaborar em acções de formação especializada;
 l) Elaborar despachos, relatórios e pareceres dentro do âmbito das suas competências;
 
 m) Representar, sempre que necessário, as respectivas unidades orgânicas em serviços, comissões e grupos de trabalho, tendo em vista preparar a tomada de decisão superior sobre medidas de prevenção da imigração clandestina e de investigação criminal no âmbito das competências do SEF.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03

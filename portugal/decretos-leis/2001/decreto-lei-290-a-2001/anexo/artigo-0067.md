@@ -9,3 +9,5 @@
 4 - A opção pela remuneração do lugar de origem não prejudica o direito ao suplemento fixado no presente artigo.
 
 5 - Excepciona-se do direito ao suplemento previsto neste artigo o pessoal da carreira de investigação e fiscalização admitido a estágio, até que se verifique o provimento na categoria de ingresso das respectivas carreiras.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03

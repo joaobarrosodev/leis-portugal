@@ -30,6 +30,8 @@ c) Inspector-adjunto com maior antiguidade.
 
 6 - Nos concursos externos, o número de candidatos a admitir ao estágio não pode ultrapassar o dobro do número de lugares vagos postos a concurso.
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2014 - Diário da República n.º 6/2014, Série I de 2014-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2014-606114), em vigor a partir de 2014-01-10
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 92/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/lei/92-2009-488486), em vigor a partir de 2009-09-05

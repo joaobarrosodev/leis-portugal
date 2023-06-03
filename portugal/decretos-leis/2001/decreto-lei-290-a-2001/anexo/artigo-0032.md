@@ -17,3 +17,5 @@
 8 - Os encargos com a assistência médica e medicamentosa dos oficiais de ligação de imigração em serviço no estrangeiro, bem como dos familiares beneficiários dos serviços sociais da Presidência do Conselho de Ministros, são comparticipados por estes serviços de acordo com os limites a fixar em despacho do Ministro da tutela.
 
 9 - Os Ministros dos Negócios Estrangeiros e da Administração Interna, nos termos da lei geral, autorizarão o desempenho de funções em organismos internacionais por funcionários do Serviço de Estrangeiros e Fronteiras que para eles sejam designados ou a eles se candidatem.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03

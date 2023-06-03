@@ -11,3 +11,5 @@
 5 - A admissão à acção de formação dentro das vagas fixadas nos termos do número anterior será feita de acordo com a classificação obtida na prova de conhecimentos específicos referida no n.º 2, sendo, em caso de igualdade desta classificação, admitidos os candidatos com maior antiguidade na categoria e com maiores habilitações literárias.
 
 6 - A progressão para o nível 1 da categoria de inspector-adjunto principal faz-se de entre inspectores-adjuntos principais no nível 2, com três anos de serviço nesse nível classificados de Muito bom ou cinco anos classificados de Bom, e nas condições previstas no Regulamento de Progressão da CIF, aprovado por portaria do Ministro da Administração Interna, nos termos da lei.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03

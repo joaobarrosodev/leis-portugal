@@ -13,3 +13,5 @@
 3 - ...»
 
 2 - O n.º 2 do artigo 72.º do Decreto-Lei n.º 252/2000, de 16 de Outubro, com a redacção dada pelo presente decreto-lei, tem natureza interpretativa e os seus efeitos retroagem à data da entrada em vigor daquele diploma legal.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03

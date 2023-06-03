@@ -19,3 +19,5 @@ f) Quando em serviço, dentro da área de circunscrição em que exerçam funç�
 3 - O direito previsto no n.º 1 abrange o agregado familiar que acompanhe os funcionários na sua deslocação, excepto no caso das alíneas d) e e) para deslocações inferiores a 180 dias.
 
 4 - Para efeitos do disposto nos números anteriores, considera-se agregado familiar do funcionário o cônjuge ou equiparado e ainda os parentes e afins na linha recta que estejam a seu cargo e de si dependentes.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03

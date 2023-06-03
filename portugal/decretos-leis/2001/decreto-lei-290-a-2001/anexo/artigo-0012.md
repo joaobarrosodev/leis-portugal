@@ -25,3 +25,5 @@ a) Contrato de arrendamento em nome do funcionário ou do cônjuge;
 b) Recibo comprovativo de pagamento de renda de casa em nome do funcionário ou do cônjuge.
 
 7 - O montante do subsídio de residência previsto nos n.os 1 e 2 é de valor igual ao da renda efectivamente paga, até ao limite de (euro) 175, actualizável por portaria dos Ministros da Administração Interna e das Finanças.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 40/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447), em vigor a partir de 2023-06-03
