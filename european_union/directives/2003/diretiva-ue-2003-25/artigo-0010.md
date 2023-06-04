@@ -1,3 +1,3 @@
-###### Artigo 10.º — Adaptações
+###### Artigo 10.º — Alteração dos anexos
 
-Os anexos poderão ser alterados, segundo o procedimento previsto no n.o 2 do artigo 11.o, a fim de ter em conta os desenvolvimentos registados a nível internacional, e, nomeadamente no âmbito da Organização Marítima Internacional (OMI), e reforçar a eficácia da presente directiva à luz da experiência adquirida e do progresso técnico.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 10.º-A no que diz respeito a alterar os anexos a fim de ter em conta a evolução a nível internacional, nomeadamente na OMI, e melhorar a eficácia da presente diretiva à luz da experiência adquirida e dos progressos técnicos.
