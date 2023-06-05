@@ -1,6 +1,6 @@
 ### Estados-Membros ou respetivas zonas com o estatuto de indemnidade de infeção pelo VRAI
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/96dee97c-b8f6-11ed-8912-01aa75ed71a1.0020.02/DOC_1#E0005) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/ea989ba9-1554-11ee-806b-01aa75ed71a1.0015.02/DOC_1#E0005) | Território |
 | --- | --- |
 | Bélgica | Todo o território |
 | Bulgária | Todo o território |
@@ -31,7 +31,9 @@
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Portugal | Todo o território |
 | Eslovénia | Todo o território |
-| Eslováquia | Todo o território |
+| [▼M6](http://publications.europa.eu/resource/celex/32023R1071) |  |
+| Eslováquia | Todo o território, exceto as seguintes regiões: Humenné, Medzilaborce, Snina, Stropkov, Svidnik, Vranov nad Topl’ou in kraj Prešovský Michalovce, Sobrance, Trebišov in kraj Košický |
+| [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Finlândia | Todo o território |
 | Suécia | Todo o território |
 | Reino Unido (Irlanda do Norte) | Irlanda do Norte |
