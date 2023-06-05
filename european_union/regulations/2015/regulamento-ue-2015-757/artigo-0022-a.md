@@ -1,0 +1,3 @@
+###### Artigo 22.º-A — Reexame
+
+O mais tardar em 31 de dezembro de 2024, a Comissão reexamina o presente regulamento, tendo nomeadamente em conta a experiência adquirida com a respetiva aplicação, designadamente a fim de incluir os navios com arqueação bruta inferior a 5 000 toneladas mas não inferior a 400 toneladas no âmbito de aplicação do presente regulamento, na perspetiva da eventual subsequente inclusão de tais navios no âmbito de aplicação da Diretiva 2003/87/CE, ou de propor outras medidas para reduzir as emissões de gases com efeito de estufa provenientes de tais navios. Esse reexame é acompanhado, se for caso disso, de uma proposta legislativa para alterar o presente regulamento.

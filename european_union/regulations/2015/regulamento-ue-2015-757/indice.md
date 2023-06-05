@@ -22,7 +22,7 @@
 
 [Artigo 4.º — Princípios comuns de monitorização e comunicação de informações](artigo-0004.md)
 
-[Artigo 5.º — Métodos de monitorização de emissões de CO2 e de outras informações pertinentes](artigo-0005.md)
+[Artigo 5.º — Métodos de monitorização de emissões de ►M2 gases com efeito de estufa◄ e de outras informações pertinentes](artigo-0005.md)
 
 ## SECÇÃO 2
 
@@ -34,7 +34,7 @@
 
 ## SECÇÃO 3
 
-### Monitorização das emissões de CO2 e outras informações relevantes
+### Monitorização das emissões de [►M2](http://publications.europa.eu/resource/celex/32023R0957) gases com efeito de estufa◄ e outras informações relevantes
 
 [Artigo 8.º — Monitorização das atividades durante um período de informação](artigo-0008.md)
 
@@ -48,7 +48,11 @@
 
 [Artigo 11.º — Conteúdo do relatório de emissões](artigo-0011.md)
 
-[Artigo 12.º — Formato do relatório de emissões](artigo-0012.md)
+[Artigo 11.º-A — Comunicação e apresentação dos dados relativos às emissões agregadas a nível da companhia](artigo-0011-a.md)
+
+[Artigo 12.º](artigo-0012.md)
+
+[Formato do relatório de emissões e comunicação dos dados relativos às emissões agregadas a nível da companhia](formato-do-relatorio-de-emissoes-e-comunicacao-dos-dados-rel.md)
 
 ## CAPÍTULO III
 
@@ -82,6 +86,8 @@
 
 [Artigo 22.º — Cooperação internacional](artigo-0022.md)
 
+[Artigo 22.º-A — Reexame](artigo-0022-a.md)
+
 ## CAPÍTULO VI
 
 ### PODERES DELEGADOS, COMPETÊNCIAS DE EXECUÇÃO E DISPOSIÇÕES FINAIS
@@ -102,14 +108,6 @@
 
 [B. MÉTODOS PARA DETERMINAÇÃO DAS EMISSÕES DE CO2](anexo-i/b-metodos-para-determinacao-das-emissoes-de-co2.md)
 
-[1. Método A: BDN e inventários periódicos dos tanques de combustível](anexo-i/1-metodo-a-bdn-e-inventarios-periodicos-dos-tanques-de-combu.md)
-
-[2. Método B: monitorização dos tanques de combustível a bordo](anexo-i/2-metodo-b-monitorizacao-dos-tanques-de-combustivel-a-bordo.md)
-
-[3. Método C: medidores de fluxo para os processos de combustão aplicáveis](anexo-i/3-metodo-c-medidores-de-fluxo-para-os-processos-de-combustao.md)
-
-[4. Método D: medição direta das emissões de CO2](anexo-i/4-metodo-d-medicao-direta-das-emissoes-de-co2.md)
-
 ## ANEXO II
 
 ### Monitorização de outras informações pertinentes em termos de clima
@@ -128,10 +126,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/62a0862f-d1bd-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0001)) Regulamento (CE) n.º 1367/2006 do Parlamento Europeu e do Conselho, de 6 de setembro de 2006, relativo à aplicação das disposições da Convenção de Aarhus sobre o acesso à informação, participação do público no processo de tomada de decisão e acesso à justiça em matéria de ambiente às instituições e órgãos comunitários (JO L 264 de 25.9.2006, p. 13).
+> ([^1^](http://publications.europa.eu/resource/cellar/6b339f0d-1ab2-11ee-806b-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (CE) n.º 1367/2006 do Parlamento Europeu e do Conselho, de 6 de setembro de 2006, relativo à aplicação das disposições da Convenção de Aarhus sobre o acesso à informação, participação do público no processo de tomada de decisão e acesso à justiça em matéria de ambiente às instituições e órgãos comunitários (JO L 264 de 25.9.2006, p. 13).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/62a0862f-d1bd-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1406/2002 do Parlamento Europeu e do Conselho, de 27 de junho de 2002, que institui a Agência Europeia da Segurança Marítima (JO L 208 de 5.8.2002, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/6b339f0d-1ab2-11ee-806b-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1406/2002 do Parlamento Europeu e do Conselho, de 27 de junho de 2002, que institui a Agência Europeia da Segurança Marítima (JO L 208 de 5.8.2002, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/62a0862f-d1bd-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0003)) Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, relativo à criação de um mecanismo de monitorização e de comunicação de informações sobre emissões de gases com efeito de estufa e de comunicação a nível nacional e da União de outras informações relevantes no que se refere às alterações climáticas, e que revoga a Decisão n.º 280/2004/CE (JO L 165 de 18.6.2013, p. 13).
+> ([^3^](http://publications.europa.eu/resource/cellar/6b339f0d-1ab2-11ee-806b-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, relativo à criação de um mecanismo de monitorização e de comunicação de informações sobre emissões de gases com efeito de estufa e de comunicação a nível nacional e da União de outras informações relevantes no que se refere às alterações climáticas, e que revoga a Decisão n.º 280/2004/CE (JO L 165 de 18.6.2013, p. 13).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/62a0862f-d1bd-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0004)) JO L 123 de 19.5.2015, p. 55».
+> ([^*1^](http://publications.europa.eu/resource/cellar/6b339f0d-1ab2-11ee-806b-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 123 de 19.5.2015, p. 55».

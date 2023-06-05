@@ -2,10 +2,14 @@
 
 1. O verificador avalia a conformidade do plano de monitorização com os requisitos estabelecidos nos artigos 6.º e 7.º. Se a avaliação do verificador identificar não conformidades com esses requisitos, a companhia em causa revê o seu plano de monitorização em conformidade e submete o plano revisto à avaliação final do verificador antes do início do período de informação. A companhia acorda com o verificador o prazo necessário para fazer essa revisão. Esse prazo não pode nunca exceder o início do período de informação.
 
-2. O verificador avalia a conformidade do relatório de emissões com os requisitos estabelecidos nos artigos 8.º a 12.º e nos anexos I e II.
-
-Especificamente, o verificador avalia se as emissões de CO2 e outras informações pertinentes constantes do relatório de emissões foram determinadas em conformidade com o disposto nos artigos 8.º, 9.º e 10.º e com o plano de monitorização.
+2. O verificador avalia a conformidade do relatório de emissões e do relatório referido no artigo 11.º, n.º 2, com os requisitos estabelecidos nos artigos 8.º a 12.° e nos anexos I e II.
 
 3. Se, uma vez a verificação avaliada, o verificador concluir com razoável certeza que o relatório de emissões está isento de inexatidões materiais, apresenta um relatório de verificação atestando como satisfatório o relatório de emissões. Esse relatório inclui todas as questões relevantes para o trabalho executado pelo verificador.
 
 4. Caso a avaliação da verificação conclua que o relatório de emissões contém inexatidões ou não conformidades com os requisitos do presente regulamento, o verificador informa atempadamente a companhia. A companhia corrige então quaisquer inexatidões ou não conformidades de modo que o processo de verificação seja concluído a tempo, submetendo ao verificador o relatório de emissões revisto e quaisquer outras informações que tenham sido necessárias para superar as não-conformidades identificadas. No seu relatório de verificação, o verificador declara se as inexatidões ou não conformidades identificadas durante o processo de avaliação da verificação foram ou não corrigidas pela companhia. Se as inexatidões ou não conformidades comunicadas não tiverem sido corrigidas e, individualmente ou em conjunto, originarem inexatidões materiais, o verificador apresenta um relatório de verificação que ateste que o relatório de emissões não preenche os requisitos do presente regulamento.
+
+5. O verificador avalia a conformidade dos dados relativos às emissões agregadas a nível da companhia com os requisitos estabelecidos nos atos delegados adotados nos termos do n.º 6.
+
+Se o verificador concluir, com razoável certeza, que os dados relativos às emissões agregadas a nível da companhia estão isentos de inexatidões materiais, apresenta um relatório de verificação atestando como satisfatórios os dados relativos às emissões agregadas a nível da companhia, em conformidade com as regras estabelecidas nos atos delegados adotados nos termos do n.º 6.
+
+6. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 23.º para completar o presente regulamento no respeitante às regras de verificação dos dados relativos às emissões agregadas a nível da companhia, incluindo os métodos de verificação e o procedimento de verificação, e à apresentação de um relatório de verificação.
