@@ -8,8 +8,12 @@
 
 4 - As inspeções facultativas não interferem com a periodicidade das inspeções periódicas, aplicando-se procedimentos idênticos aos das inspeções periódicas, extraordinárias ou para nova matrícula, conforme a finalidade da inspeção.
 
-5 - Tanto nas inspeções extraordinárias como nas inspeções para atribuição de matrícula deve ser emitida a respetiva ficha de inspeção periódica, sempre que o veículo se encontre dentro da periodicidade estabelecida, sem alteração da mesma.
+5 - A aprovação nas inspeções extraordinárias e nas inspeções para atribuição de matrícula é válida por 90 dias.
 
-6 - Por deliberação do conselho diretivo do IMT, I. P., são estabelecidos os casos em que não é necessária a emissão da ficha a que se refere o número anterior.
+6 - Tanto nas inspeções extraordinárias como nas inspeções para atribuição de matrícula deve ser emitida a respetiva ficha de inspeção periódica, sempre que o veículo se encontre dentro da periodicidade estabelecida, sem alteração da mesma.
+
+7 - Por deliberação do conselho diretivo do IMT, I. P., são estabelecidos os casos em que não é necessária a emissão da ficha a que se refere o número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 29/2023 - Diário da República n.º 87/2023, Série I de 2023-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2023-212591472), em vigor a partir de 2023-06-05
 
 > Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 144/2017 - Diário da República n.º 230/2017, Série I de 2017-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2017-114276584), em vigor a partir de 2018-01-01
