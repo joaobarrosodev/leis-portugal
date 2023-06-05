@@ -1,3 +1,5 @@
-###### Artigo 18.º-B — Assistência do Eurocontrol
+###### Artigo 18.º-B — Assistência da Comissão, da EMSA e de outras organizações competentes
 
-Para efeitos do cumprimento das obrigações que lhe incumbem nos termos do n.º 4 do artigo 3.º-C e do artigo 18.º-A, a Comissão pode solicitar a assistência do Eurocontrol ou de outra organização pertinente, podendo para tal celebrar acordos apropriados com essas organizações.
+1. Para efeitos do cumprimento das obrigações que lhes incumbem nos termos do artigo 3.º-C, n.º 4, e dos artigos 3.º-G, 3.º-GD, 3.º-GE, 3.º-GF, 3.º-GG e 18.º-A, a Comissão, o Estado-Membro responsável e as autoridades administradoras de companhias de transporte marítimo podem solicitar a assistência da EMSA ou de outra organização competente, podendo para tal celebrar acordos apropriados com essas organizações.
+
+2. A Comissão, assistida pela EMSA, deve procurar desenvolver instrumentos e orientações adequados para facilitar e coordenar as atividades de verificação e execução relacionadas com a aplicação da presente diretiva ao transporte marítimo. Na medida do possível, essas orientações e instrumentos devem ser disponibilizados aos Estados-Membros e aos verificadores para fins de partilha de informações e com vista a melhor assegurar uma aplicação sólida das medidas nacionais de transposição da presente diretiva.

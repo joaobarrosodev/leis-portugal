@@ -28,3 +28,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-01-01 | REGULAMENTO DELEGADO (UE) 2021/1416 |
 | 2023-01-21 | DECISÃO (UE) 2023/136 |
 | 2023-03-01 | REGULAMENTO (UE) 2023/435 |
+| 2023-06-05 | DIRETIVA (UE) 2023/958 e mais 1 ato |

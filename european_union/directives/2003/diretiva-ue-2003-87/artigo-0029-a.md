@@ -1,17 +1,15 @@
 ###### Artigo 29.º-A — Medidas em caso de flutuações excessivas dos preços
 
-1. Se, por um período superior a seis meses consecutivos, o preço das licenças de emissão for superior ao triplo do preço médio das licenças de emissão durante os dois anos anteriores no mercado europeu do carbono, a Comissão convoca de imediato uma reunião do comité criado pelo artigo 9.º da Decisão n.º 280/2004/CE.
+1. Se o preço médio das licenças de emissão para os seis meses civis anteriores for superior a 2,4 vezes o preço médio das licenças de emissão para o anterior período de referência de dois anos, devem ser retiradas 75 milhões de licenças de emissão da reserva de estabilização do mercado, nos termos do artigo 1.º, n.º 7, da Decisão (UE) 2015/1814.
 
-2.
+O preço das licenças de emissão a que se refere o primeiro parágrafo do presente número é, para as licenças de emissão abrangidas pelos capítulos II e III, o preço das vendas em leilão realizadas em conformidade com os atos delegados adotados nos termos do artigo 10.º, n.º 4.
 
-Se a evolução dos preços referida no n.º 1 não corresponder à mudança dos princípios fundamentais do mercado, pode ser aprovada uma das seguintes medidas, tendo em conta o grau de flutuação dos preços:
+O anterior período de referência de dois anos a que se refere o primeiro parágrafo é o período de dois anos que termina antes do primeiro mês do período de seis meses civis referido nesse parágrafo.
 
-a) Uma medida que permita aos Estados-Membros antecipar a venda em leilão de uma parte da quantidade a leiloar;
+Se a condição prevista no primeiro parágrafo do presente número for preenchida e o n.º 2 não for aplicável, a Comissão publica um aviso para o efeito no *Jornal Oficial da União Europeia*, indicando a data em que a condição foi preenchida.
 
-b) Uma medida que permita aos Estados-Membros leiloar até 25 % das restantes licenças da reserva para novos operadores.
+A Comissão publica, nos três primeiros dias úteis de cada mês, o preço médio das licenças de emissão para os seis meses civis anteriores e o preço médio das licenças de emissão para o anterior período de referência de dois anos. Se a condição referida no primeiro parágrafo não for preenchida, a Comissão publica igualmente o nível que o preço médio das licenças de emissão deverá atingir no mês seguinte, a fim de preencher a condição referida nesse parágrafo.
 
-Essas medidas são aprovadas pelo procedimento de gestão a que se refere o n.º 4 do artigo 23.º.
+2. Quando estiver preenchida a condição para a retirada de licenças de emissão da reserva de estabilização do mercado nos termos do n.º 1, a condição referida nesse número não deve ser considerada novamente preenchida até, pelo menos, doze meses após o termo da retirada anterior.
 
-3. As medidas devem ter na máxima consideração os relatórios apresentados pela Comissão ao Parlamento Europeu e ao Conselho nos termos do artigo 29.º, bem como quaisquer outras informações relevantes prestadas pelos Estados-Membros.
-
-4. As regras de aplicação destas disposições são estabelecidas nos [**►M9**](http://publications.europa.eu/resource/celex/32018L0410) atos**◄** a que se refere o n.º 4 do artigo 10.º.
+3. As regras pormenorizadas de aplicação das medidas a que se referem os n.ºs 1 e 2 do presente artigo são estabelecidas nos atos delegados a que se refere o artigo 10.º, n.º 4.

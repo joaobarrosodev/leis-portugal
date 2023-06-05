@@ -1,7 +1,7 @@
 ###### Artigo 2.º — Âmbito de aplicação
 
-1. A presente directiva aplica-se às emissões provenientes das actividades enumeradas no anexo I e aos gases com efeito de estufa enumerados no anexo II.
+1. A presente diretiva aplica-se às atividades enumeradas nos anexos I e III e aos gases com efeito de estufa enumerados no anexo II. Se uma instalação abrangida pelo âmbito de aplicação do CELE, em razão da exploração de unidades de combustão com uma potência térmica nominal total superior a 20 MW, alterar os seus processos de produção para reduzir as respetivas emissões de gases com efeito de estufa e deixar de atingir esse limiar, o Estado-Membro em que a instalação se situa proporciona ao operador a opção de essa instalação continuar a ser abrangida pelo âmbito de aplicação do CELE até ao termo do período de cinco anos em curso e até ao termo do período de cinco anos seguinte mencionado no artigo 11.º, n.º 1, segundo parágrafo, após a alteração dos seus processos de produção. O operador dessa instalação pode decidir que a instalação se mantém no âmbito de aplicação do CELE apenas até ao termo do período de cinco anos em curso ou também do período de cinco anos seguinte, após a alteração dos seus processos de produção. O Estado-Membro em causa notifica à Comissão as alterações em relação à lista apresentada à Comissão nos termos do artigo 11.º, n.º 1.
 
-2. A presente directiva é aplicável sem prejuízo dos requisitos constantes da Directiva 96/61/CE.
+2. A presente diretiva aplica-se sem prejuízo dos requisitos estabelecidos na Diretiva 2010/75/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/170d81e9-254b-11ee-94cb-01aa75ed71a1.0019.02/DOC_1#E0003)).
 
 3. A aplicação da presente directiva ao aeroporto de Gibraltar entende-se sem prejuízo das posições jurídicas do Reino de Espanha e do Reino Unido relativamente ao diferendo sobre a soberania do território em que o aeroporto se encontra situado.

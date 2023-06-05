@@ -1,0 +1,3 @@
+###### Artigo 30.º-I — Reexame do presente capítulo
+
+Até 1 de janeiro de 2028, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório sobre a aplicação das disposições do presente capítulo no que diz respeito à sua eficácia, administração e aplicação prática, incluindo sobre a aplicação das regras previstas na Decisão (UE) 2015/1814. Se for caso disso, a Comissão acompanha esse relatório de uma proposta legislativa que altera o presente capítulo. Até 31 de outubro de 2031, a Comissão avalia a viabilidade da inclusão dos sectores abrangidos pelo anexo III da presente diretiva no CELE que abrange os sectores enumerados no anexo I da presente diretiva.
