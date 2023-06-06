@@ -72,7 +72,7 @@ e-ea) Adota relatórios sobre o ponto da situação do desenvolvimento dos compo
 
 ff) Adota relatórios sobre o funcionamento técnico:
 
-i) do SIS nos termos do artigo 60.º, n.º 7, do Regulamento (UE) 2018/1861 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/c6be6e0d-f1a1-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0008)) e do artigo 74.º, n.º 8, do Regulamento (UE) 2018/1862 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/c6be6e0d-f1a1-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0009)),
+i) do SIS nos termos do artigo 60.º, n.º 7, do Regulamento (UE) 2018/1861 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/604413ad-0490-11ee-87ec-01aa75ed71a1.0020.02/DOC_1#E0009)) e do artigo 74.º, n.º 8, do Regulamento (UE) 2018/1862 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/604413ad-0490-11ee-87ec-01aa75ed71a1.0020.02/DOC_1#E0010)),
 
 ii) do VIS nos termos do artigo 50.º, n.º 3, do Regulamento (CE) n.º 767/2008 e do artigo 17.º, n.º 3, da Decisão 2008/633/JAI,
 
@@ -85,6 +85,8 @@ v) do ECRIS-TCN e da aplicação de referência do ECRIS nos termos do artigo 36
 vi) dos componentes de interoperabilidade nos termos do artigo 78.º, n.º 3, do Regulamento (UE) 2019/817 e do artigo 74.º, n.º 3, do Regulamento (UE) 2019/818,
 
 vii) do sistema e-CODEX nos termos do artigo 16.º, n.º 1, do Regulamento (UE) 2022/850;
+
+viii) da plataforma de colaboração das equipas de investigação conjuntas, nos termos do artigo 26.º, n.º 6, do Regulamento (UE) 2023/969;
 
 gg) Adota o relatório anual sobre as atividades do Sistema Central do Eurodac, nos termos do artigo 40.º, n.º 1, do Regulamento (UE) n.º 603/2013;
 

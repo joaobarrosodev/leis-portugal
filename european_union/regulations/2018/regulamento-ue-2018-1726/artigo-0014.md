@@ -2,7 +2,7 @@
 
 Acompanhamento de atividades de investigação
 
-1. A Agência acompanha a evolução das atividades de investigação pertinentes para a gestão operacional do SIS II, do VIS, do Eurodac, do SES, do ETIAS, da DubliNet, do ECRIS-TCN, do sistema e-CODEX e de outros sistemas informáticos de grande escala a que se refere o artigo 1.º, n.º 5.
+1. A Agência acompanha a evolução das atividades de investigação pertinentes para a gestão operacional do SIS II, do VIS, do Eurodac, do SES, do ETIAS, da DubliNet, do ECRIS-TCN, do sistema e-CODEX, da plataforma de colaboração das equipas de investigação conjuntas e de outros sistemas informáticos de grande escala a que se refere o artigo 1.º, n.º 5.
 
 2.
 
