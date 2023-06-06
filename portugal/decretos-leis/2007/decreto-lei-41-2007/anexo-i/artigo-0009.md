@@ -20,4 +20,6 @@ h) Requerer, nos termos do Código das Expropriações, às autoridades competen
 
 i) Exercer as competências que lhe sejam delegadas.
 
-2 - O presidente do conselho de administração é substituído nas suas ausências e impedimentos pelo vogal por si designado.
+2 - O presidente do conselho de administração é substituído nas suas ausências e impedimentos pelo vogal por si designado ou, na falta de designação, pelo vogal mais antigo e, em caso de igualdade, pelo que tenha mais anos de experiência como gestor público.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 42/2023 - Diário da República n.º 108/2023, Série I de 2023-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2023-213918209), em vigor a partir de 2023-06-06

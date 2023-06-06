@@ -40,7 +40,7 @@
 
 [Artigo 2.º — Objecto](anexo-i/artigo-0002.md)
 
-[Artigo 3.º — Programa plurianual](anexo-i/artigo-0003.md)
+[Artigo 3.º — Programa de Modernização do Parque Escolar Destinado ao Ensino Secundário](anexo-i/artigo-0003.md)
 
 [Artigo 4.º — Capital estatutário](anexo-i/artigo-0004.md)
 

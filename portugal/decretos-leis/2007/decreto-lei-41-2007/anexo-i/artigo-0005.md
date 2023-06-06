@@ -4,7 +4,7 @@
 
 a) Transmitidos aquando da sua criação;
 
-b) Transitados do domínio privado do Estado, desde que destinados directamente à realização do seu objecto principal, mediante lista aprovada por despacho conjunto dos membros do Governo responsáveis pelas áreas das finanças e da educação;
+b) Transitados do domínio privado do Estado, desde que destinados diretamente à realização do seu objeto, mediante lista aprovada por despacho dos membros do Governo responsáveis pelas áreas das finanças e, em função da matéria, da educação ou da habitação;
 
 c) Adquiridos no âmbito da sua actividade.
 
@@ -15,5 +15,7 @@ c) Adquiridos no âmbito da sua actividade.
 4 - A Parque Escolar, E. P. E., mantém actualizados os registos referentes ao cadastro dos bens e direitos do seu património autónomo e dos bens do domínio público do Estado que lhe sejam afectos.
 
 5 - Ao património autónomo transmitido pelo Estado ou por instituto público para a Parque Escolar, E. P. E., é aplicável o regime previsto no Decreto-Lei n.º 199/2004, de 18 de Agosto, relativo à regularização da situação jurídica do património imobiliário do Estado e dos institutos públicos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 42/2023 - Diário da República n.º 108/2023, Série I de 2023-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2023-213918209), em vigor a partir de 2023-06-06
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 83/2009 - Diário da República n.º 65/2009, Série I de 2009-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2009-603244), em vigor a partir de 2009-04-03
