@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-06-30 | Decreto-Lei n.º 76/2017 |
 | 2019-08-07 | Decreto-Lei n.º 102/2019 |
 | 2021-02-11 | Decreto-Lei n.º 13/2021 |
+| 2023-06-07 | Declaração de Retificação n.º 17-A/2023 e mais 1 ato |

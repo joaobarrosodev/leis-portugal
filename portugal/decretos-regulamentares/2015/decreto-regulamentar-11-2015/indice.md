@@ -20,7 +20,7 @@
 
 [Artigo 6.º — Departamento de Assessoria Jurídica e Contencioso](artigo-0006.md)
 
-[Artigo 7.º — Repartição de Comunicação, Relações Públicas e Protocolo](artigo-0007.md)
+[Artigo 7.º — Divisão de Comunicação do Exército](artigo-0007.md)
 
 [Artigo 8.º — Repartição de Relações Externas de Defesa](artigo-0008.md)
 
@@ -32,11 +32,13 @@
 
 [Artigo 10.º — Natureza e órgãos dependentes](artigo-0010.md)
 
-[Artigo 11.º — Direção de Comunicações e Sistemas de Informação](artigo-0011.md)
+[Artigo 11.º — Direção de Comunicações e Informação](artigo-0011.md)
 
 [Artigo 12.º — Direção de História e Cultura Militar](artigo-0012.md)
 
 [Artigo 13.º — Direção de Educação](artigo-0013.md)
+
+[Artigo 13.º-A — Centro de Experimentação e Modernização Tecnológica do Exército](artigo-0013-a.md)
 
 #### Secção II — Estado-Maior do Exército
 
@@ -52,7 +54,7 @@
 
 [Artigo 19.º — Divisão de Doutrina, Normalização e Lições Aprendidas](artigo-0019.md)
 
-[Artigo 20.º — Unidade de Apoio do Estado-Maior do Exército](artigo-0020.md)
+[Artigo 20.º — Unidade de Apoio ao Estado-Maior do Exército](artigo-0020.md)
 
 ### Capítulo III — Órgãos centrais de administração e direção
 
@@ -76,6 +78,8 @@
 
 [Artigo 28.º — Direção de Saúde](artigo-0028.md)
 
+[Artigo 28.º-A — Centro de Psicologia Aplicada do Exército](artigo-0028-a.md)
+
 [Artigo 29.º — Unidade de Apoio do Comando do Pessoal](artigo-0029.md)
 
 #### Secção III — Comando da Logística
@@ -86,7 +90,9 @@
 
 [Artigo 32.º — Gabinete do Comandante da Logística](artigo-0032.md)
 
-[Artigo 33.º — Direção de Material e Transportes](artigo-0033.md)
+[Artigo 33.º — Direção de Reabastecimento e Transportes](artigo-0033.md)
+
+[Artigo 33.º-A — Direção de Manutenção e Sistemas de Armas](artigo-0033-a.md)
 
 [Artigo 34.º — Direção de Aquisições](artigo-0034.md)
 
@@ -97,6 +103,16 @@
 #### Secção IV — Direção de Finanças
 
 [Artigo 37.º — Natureza e competências](artigo-0037.md)
+
+[Artigo 37.º-A — Estrutura](artigo-0037-a.md)
+
+[Artigo 37.º-B — Gabinete do Diretor de Finanças](artigo-0037-b.md)
+
+[Artigo 37.º-C — Divisão de Gestão Orçamental e Financeira](artigo-0037-c.md)
+
+[Artigo 37.º-D — Divisão de Auditoria e Controlo Interno](artigo-0037-d.md)
+
+[Artigo 37.º-E — Repartição de Apoio Geral](artigo-0037-e.md)
 
 ### Capítulo IV — Comando da componente terrestre
 
@@ -174,6 +190,14 @@
 
 [Artigo 62.º — Centro de Segurança Militar e Informações do Exército](artigo-0062.md)
 
+[Artigo 62.º-A — Centro de Informação Geoespacial do Exército](artigo-0062-a.md)
+
+[Artigo 62.º-B — Centro de Transmissões do Exército](artigo-0062-b.md)
+
+[Artigo 62.º-C — Centro de Guerra de Informação e Ciberespaço](artigo-0062-c.md)
+
+[Artigo 62.º-D — Centro de Capacitação Tática, Simulação e Certificação](artigo-0062-d.md)
+
 #### Secção IV — Apoio logístico
 
 [Artigo 63.º — Âmbito](artigo-0063.md)
@@ -238,9 +262,9 @@
 
 [Artigo 89.º — Unidade Militar de Medicina Veterinária](artigo-0089.md)
 
-### Capítulo X — Disposições transitórias e finais
-
 [Artigo 89.º-A — Laboratório Nacional do Medicamento](artigo-0089-a.md)
+
+### Capítulo X — Disposições transitórias e finais
 
 [Artigo 90.º — Organização interna](artigo-0090.md)
 
