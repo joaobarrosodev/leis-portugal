@@ -12,4 +12,6 @@ c) Processar a credenciação do pessoal da Força Aérea;
 
 d) Coordenar as operações relacionadas com o transporte internacional da documentação classificada;
 
-e) Realizar inspeções técnicas, determinadas pela IGFA.
+e) Executar inspeções técnicas, em coordenação com a IGFA, bem como no âmbito da dependência funcional e técnica do Registo Central e Autoridade Nacional de Segurança.
+
+> Alterado pelo/a Artigo 106.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

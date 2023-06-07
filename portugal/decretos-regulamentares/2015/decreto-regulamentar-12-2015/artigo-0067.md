@@ -10,10 +10,12 @@ b) Receber e fomentar a recolha de espólios documentais de interesse histórico
 
 c) Proceder ao tratamento (organização, descrição e catalogação) do acervo documental à sua guarda;
 
-d) Propor a celebração de protocolos ou convénios de cooperação com arquivos nacionais e internacionais, privilegiando os congéneres militares;
+d) (Revogada.)
 
 e) Produzir instrumentos de descrição documental, tais como catálogos, guias, roteiros e inventários, e promover a sua divulgação;
 
 f) Cooperar em trabalhos de investigação com interesse histórico-cultural aeronáutico;
 
-g) Preservar e salvaguardar o património e o acervo documental, protegendo-o de potenciais agentes agressores.
+g) (Revogada.)
+
+> Alterado pelo/a Artigo 106.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

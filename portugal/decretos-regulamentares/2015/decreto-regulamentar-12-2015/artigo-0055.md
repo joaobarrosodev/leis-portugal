@@ -6,10 +6,12 @@
 
 a) Processar e difundir a documentação e informação científica, administrativa e legislativa de interesse para a Força Aérea;
 
-b) Assegurar a difusão, analisar a aplicação e verificar o cumprimento das normas e das técnicas de tratamento de documentação e informação;
+b) Assegurar a difusão, analisar a aplicação e verificar o cumprimento das normas e das técnicas de tratamento de documentação e informação não classificada;
 
 c) Processar e controlar o arquivo inativo da Força Aérea;
 
-d) Assessorar tecnicamente, no seu âmbito, as unidades, órgãos ou serviços da Força Aérea na aquisição de equipamento e material;
+d) Executar inspeções técnicas, em coordenação com a IGFA.
 
-e) Realizar inspeções técnicas funcionais, determinadas pela IGFA.
+e) (Revogada.)
+
+> Alterado pelo/a Artigo 106.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

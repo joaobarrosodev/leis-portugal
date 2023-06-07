@@ -1,9 +1,5 @@
 ###### Artigo 17.º — Órgãos de apoio direto
 
-Constituem órgãos de apoio direto do CPESFA:
+Os órgãos de apoio direto são criados e extintos por despacho do CEMFA.
 
-a) O Gabinete do CPESFA;
-
-b) O Gabinete de Administração da Informação da Área de Pessoal;
-
-c) A Secretaria.
+> Alterado pelo/a Artigo 106.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

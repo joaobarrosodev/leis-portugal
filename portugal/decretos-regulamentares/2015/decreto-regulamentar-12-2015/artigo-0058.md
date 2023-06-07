@@ -6,14 +6,16 @@
 
 a) Proceder ao recrutamento normal e especial, para a prestação voluntária de serviço militar na Força Aérea, nos quadros permanentes ou em regime de contrato;
 
-b) Proceder à mobilização do pessoal do quadro permanente nas situações de reserva e fora da efetividade de serviço, nos termos da Lei do Serviço Militar;
+b) Planear e coordenar a realização das provas de classificação e seleção dos cidadãos para prestarem serviço militar na Força Aérea;
 
-c) Colaborar com o MDN na divulgação dos incentivos à prestação de serviço militar e no planeamento, direção e coordenação do processo de recrutamento;
+c) Planear, conceber, executar e coordenar as operações de divulgação dos concursos de admissão da Força Aérea;
 
-d) Representar a Força Aérea junto do órgão central de recrutamento e divulgação e assegurar a realização das atividades específicas do ramo nos locais onde decorre o Dia da Defesa Nacional;
+d) Prestar apoio administrativo e social aos militares da Força Aérea nas situações de reserva fora da efetividade de serviço, reforma, ex-militares e ainda às famílias de militares falecidos, conforme aplicável;
 
-e) Prestar apoio administrativo e social aos militares nas situações de reserva fora da efetividade de serviço, reserva de disponibilidade e reforma;
+e) Proceder à convocação dos militares dos quadros permanentes na situação de reserva fora da efetividade de serviço, nos termos do EMFAR;
 
 f) Colaborar na inserção na vida ativa do pessoal na disponibilidade e na reserva fora da efetividade de serviço;
 
-g) Planear, executar e coordenar as operações de divulgação da Força Aérea no âmbito do recrutamento.
+g) Proceder à convocação e mobilização dos cidadãos na situação de reserva de recrutamento ou de disponibilidade, nos termos da Lei do Serviço Militar.
+
+> Alterado pelo/a Artigo 106.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

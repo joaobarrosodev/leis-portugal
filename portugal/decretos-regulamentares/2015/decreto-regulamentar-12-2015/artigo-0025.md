@@ -18,4 +18,8 @@ d) A Direção de Infraestruturas (DI);
 
 e) A Direção de Manutenção de Sistemas de Armas (DMSA).
 
+f) O Gabinete do Coordenador de Missão no Âmbito dos Incêndios Rurais (GCMIR).
+
 3 - Depende do CLAFA, como órgão de base, o Depósito Geral de Material da Força Aérea (DGMFA).
+
+> Alterado pelo/a Artigo 106.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

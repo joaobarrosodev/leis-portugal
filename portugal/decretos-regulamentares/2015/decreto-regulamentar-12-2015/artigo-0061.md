@@ -4,8 +4,6 @@
 
 2 - Os aeródromos de manobra constituem unidades dotadas de aeródromo destinadas a acolher e apoiar destacamentos temporários de aeronaves.
 
-3 - Os aeródromos de manobra na dependência hierárquica do Comandante Aéreo são:
+3 - O Aeródromo de Manobra n.º 3, em Porto Santo, está na dependência hierárquica do Comandante Aéreo, através do CZAM.
 
-a) O Aeródromo de Manobra n.º 1 - Maceda;
-
-b) O Aeródromo de Manobra n.º 3 - Porto Santo, através do CZAM.
+> Alterado pelo/a Artigo 106.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

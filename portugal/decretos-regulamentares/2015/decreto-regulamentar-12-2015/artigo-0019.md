@@ -25,3 +25,5 @@ i) Organizar e dirigir a realização de atividades culturais, desportivas e out
 j) Assegurar o cumprimento do Programa para a Prevenção e Combate à Droga e ao Alcoolismo nas Forças Armadas, nos aspetos relativos à ação social;
 
 k) Efetuar inspeções setoriais aos serviços sob a sua dependência funcional, em coordenação com a IGFA.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

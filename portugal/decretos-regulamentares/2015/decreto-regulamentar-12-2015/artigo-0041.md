@@ -19,3 +19,5 @@ f) Assegurar a função logística abastecimento, com vista a obter, distribuir,
 g) Garantir a execução dos processos administrativos relativos à aquisição de bens, serviços e empreitadas de obras públicas necessários ao CA;
 
 h) Assegurar o estado sanitário do pessoal do CA.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

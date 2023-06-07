@@ -21,3 +21,5 @@ g) Efetuar inspeções setoriais aos serviços sob a sua dependência funcional,
 h) Supervisionar a prontidão operacional do NOTP;
 
 i) Planear, coordenar e supervisionar as medidas ativas e passivas de deteção, dissuasão e controlo ou a repressão ao tráfico e consumo de drogas ilícitas e ao abuso de álcool, enquanto ameaças à segurança militar.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

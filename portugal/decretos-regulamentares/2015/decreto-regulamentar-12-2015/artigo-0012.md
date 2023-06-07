@@ -17,3 +17,5 @@ e) Estudar e acompanhar a evolução das comunicações e dos sistemas de inform
 f) Estudar e promover a aplicação dos padrões de normalização e interoperabilidade dos sistemas de comunicações e de informação;
 
 g) Colaborar com o Diretor de Informação na definição dos objetivos de informação das áreas funcionais da Força Aérea.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07
