@@ -23,3 +23,5 @@ i) Prestar apoio psicológico a militares ou civis, em território nacional ou n
 j) Organizar, treinar e manter as forças operacionais que lhes sejam fixadas;
 
 k) Executar operações de seleção para funções e cargos específicos do Exército.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

@@ -39,3 +39,5 @@ q) Propor a formação e atualização do pessoal militar e civil do Exército n
 r) Garantir a preparação e a atualização dos processos de credenciação do pessoal militar e civil do Exército, tendo em vista as habilitações de segurança adequadas para o acesso e o manuseamento de matérias classificadas;
 
 s) Supervisionar e controlar periodicamente, através de inspeções de segurança, os postos de controlo na sua dependência técnica e os locais onde é registada, controlada e armazenada a informação classificada nas UEO do Exército que não disponham de posto de controlo.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

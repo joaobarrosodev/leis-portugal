@@ -68,4 +68,6 @@ t) O Regimento de Guarnição n.º 3;
 
 u) O Regimento de Apoio Militar de Emergência.
 
-3 - O regimento referido na alínea f) do número anterior é extinto após a transferência do Regimento de Engenharia n.º 3 para o aquartelamento de Chaves.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 104.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

@@ -13,3 +13,7 @@ a) A Direção de Comunicações e Sistemas de Informação (DCSI);
 b) A Direção de História e Cultura Militar (DHCM);
 
 c) A Direção de Educação (DE).
+
+d) O Centro de Experimentação e Modernização Tecnológica do Exército (CEMTEx).
+
+> Alterado pelo/a Artigo 104.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

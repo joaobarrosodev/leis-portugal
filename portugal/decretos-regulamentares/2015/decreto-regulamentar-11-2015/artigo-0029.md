@@ -20,8 +20,10 @@ g) Garantir o cumprimento das disposições legais sobre servidões militares na
 
 h) Registar e controlar todo o material à carga do CMDPESS e órgãos apoiados, bem como promover a obtenção e distribuição dos materiais necessários;
 
-i) Elaborar o plano de atividades do CMDPESS e coordenar o dos órgãos apoiados;
+i) (Revogada.)
 
 j) Promover as medidas necessárias à segurança e saúde no trabalho, de acordo com as orientações superiores;
 
-k) Assegurar a vigilância das instalações e promover as medidas necessárias à sua segurança e defesa.
+k) (Revogada.)
+
+> Alterado pelo/a Artigo 104.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

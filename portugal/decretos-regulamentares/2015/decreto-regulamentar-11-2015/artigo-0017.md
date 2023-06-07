@@ -29,3 +29,5 @@ l) Realizar estudos e elaborar propostas no âmbito do comando e controlo e da c
 m) Conceber e coordenar a metodologia de gestão de projeto no Exército;
 
 n) Preparar e difundir as normas, os planos e as diretivas que orientem e determinem as ações a realizar no âmbito da sua área funcional.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

@@ -1,8 +1,8 @@
 ###### Artigo 38.º — Natureza e composição
 
-1 - O CFT é um comando destinado ao cumprimento das missões de natureza operacional e dispõe de um quartel-general, designado por Quartel-General do Comando das Forças Terrestres (QGCFT), que assegura a administração e direção das unidades e órgãos da componente fixa colocados na sua dependência hierárquica.
+1 - O DFIN assegura as atividades do Exército no domínio da administração dos recursos financeiros, de acordo com os planos e diretivas aprovados pelo CEME.
 
-2 - O Comandante das Forças Terrestres é um tenente-general, na direta dependência do CEME, coadjuvado por um major-general, designado por 2.º Comandante do CFT.
+2 - Ao DFIN compete, em especial:
 
 3 - O Comandante das Forças Terrestres dispõe de autoridade funcional e técnica no âmbito das operações terrestres.
 
@@ -16,6 +16,8 @@ c) Os comandos das grandes unidades e os respetivos quartéis-generais;
 
 d) Os ECOSF.
 
+e) O Centro de Capacitação Tática, Simulação e Certificação (CCTSC).
+
 5 - Os quartéis-generais referidos nas alíneas b) e c) do número anterior são estruturas de comando da componente fixa que asseguram as competências no âmbito territorial e são designados por:
 
 a) Quartel-General da Zona Militar dos Açores (QGZMA);
@@ -27,3 +29,5 @@ c) Quartel-General da Brigada Mecanizada (QGBRIGMEC);
 d) Quartel-General da Brigada de Intervenção (QGBRIGINT);
 
 e) Quartel-General da Brigada de Reação Rápida (QGBRIGRR).
+
+> Alterado pelo/a Artigo 104.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

@@ -18,6 +18,16 @@ f) Promover a contratação de apoio de serviços às FND;
 
 g) Executar os atos necessários ao processamento e pagamento das rendas relativas aos prédios militares arrendados ao Exército;
 
-h) Coordenar, supervisionar e apoiar as UEO do Exército na área da contratação pública.
+h) Apoiar as UEO do Exército na área da contratação pública;
+
+i) Garantir a obtenção dos despachos necessários ao lançamento dos procedimentos aquisitivos, no âmbito da sua área de responsabilidade;
+
+j) Submeter os contratos a fiscalização prévia do Tribunal de Contas, nos termos das normas legais em vigor;
+
+k) Garantir a coordenação entre o Exército, a Unidade Ministerial de Compras do MDN e a Entidade de Serviços Partilhados da Administração Pública, I. P., para a implementação das orientações emanadas por aquelas entidades, no âmbito da contratação centralizada;
+
+l) Promover a liberação de cauções e executar a aplicação de penalidades por mora ou incumprimento contratual.
 
 3 - O diretor da DA é um brigadeiro-general.
+
+> Alterado pelo/a Artigo 104.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

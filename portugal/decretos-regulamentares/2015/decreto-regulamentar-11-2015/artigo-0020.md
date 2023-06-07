@@ -1,4 +1,4 @@
-###### Artigo 20.º — Unidade de Apoio do Estado-Maior do Exército
+###### Artigo 20.º — Unidade de Apoio ao Estado-Maior do Exército
 
 1 - A Unidade de Apoio do EME assegura o apoio administrativo-logístico, de segurança e de comunicações e sistemas de informação necessários ao funcionamento do EME e dos órgãos apoiados.
 
@@ -22,14 +22,16 @@ h) Garantir o cumprimento das disposições legais sobre servidões militares na
 
 i) Registar e controlar todo o material à carga do EME e órgãos apoiados, bem como promover a obtenção e distribuição dos materiais necessários;
 
-j) Elaborar o plano de atividades do EME e acompanhar o dos órgãos apoiados;
+j) (Revogada.)
 
 k) Promover as medidas necessárias à segurança e saúde no trabalho, de acordo com as orientações superiores;
 
-l) Assegurar a vigilância das instalações e promover as medidas necessárias à sua segurança e defesa;
+l) (Revogada.)
 
 m) Prestar cuidados de saúde de proximidade, através da Unidade de Saúde, aos militares do Exército, e, na sua capacidade sobrante, a outros utentes, de acordo com as diretivas superiores e ao abrigo de protocolos estabelecidos;
 
 n) Garantir o apoio a militares, ex-militares e antigos combatentes para tratar de assuntos documentais, de acordo com as diretivas emanadas superiormente;
 
 o) Assegurar o apoio de comunicações e sistemas de informação ao EME e órgãos apoiados.
+
+> Alterado pelo/a Artigo 104.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

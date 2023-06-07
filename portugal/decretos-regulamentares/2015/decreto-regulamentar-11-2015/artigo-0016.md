@@ -47,3 +47,5 @@ u) Colaborar no desenvolvimento ou na revisão de doutrina, nas suas áreas espe
 v) Colaborar na elaboração do plano de médio e longo prazo, no âmbito da sua área funcional;
 
 w) Preparar e difundir as normas, os planos e as diretivas que orientem e determinem as ações a realizar no âmbito da sua área funcional.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07
