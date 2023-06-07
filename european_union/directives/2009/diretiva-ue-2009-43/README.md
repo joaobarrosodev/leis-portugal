@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-07-05 | DIRETIVA (UE) 2019/514 |
 | 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
 | 2021-10-07 | DIRETIVA DELEGADA (UE) 2021/1047 |
+| 2023-06-07 | DIRETIVA DELEGADA (UE) 2023/277 |
