@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2015-07-31 | Decreto Regulamentar n.º 12/2015 |
+| 2023-06-07 | Declaração de Retificação n.º 17-A/2023 e mais 1 ato |
