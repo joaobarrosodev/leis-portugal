@@ -22,9 +22,11 @@
 
 [Artigo 6.º — Definição e competências](artigo-0006.md)
 
-#### Secção IV — Grupo de Estudos e Reflexão Estratégica
+#### Secção IV — Centro de Estudos Estratégicos da Marinha
 
-[Artigo 7.º — Grupo de Estudos e Reflexão Estratégica](artigo-0007.md)
+> Alterado pelo/a Artigo 103.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07
+
+[Artigo 7.º — Centro de Estudos Estratégicos da Marinha](artigo-0007.md)
 
 ### Capítulo II — Estado-Maior da Armada
 
@@ -124,9 +126,11 @@
 
 [Artigo 50.º — Direção de Contabilidade e Operações Financeiras](artigo-0050.md)
 
-[Artigo 51.º — Direção de Auditoria e Controlo Financeiro](artigo-0051.md)
+[Artigo 51.º — Direção de Controlo Financeiro](artigo-0051.md)
 
-#### Secção V — Superintendência das Tecnologias da Informação
+#### Secção V — Superintendência da Informação
+
+> Alterado pelo/a Artigo 103.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07
 
 [Artigo 52.º — Missão](artigo-0052.md)
 
@@ -134,7 +138,7 @@
 
 [Artigo 54.º — Estrutura](artigo-0054.md)
 
-[Artigo 55.º — Superintendente das Tecnologias da Informação](artigo-0055.md)
+[Artigo 55.º — Superintendente da Informação](artigo-0055.md)
 
 [Artigo 56.º — Centro de Documentação, Informação e Arquivo Central da Marinha](artigo-0056.md)
 
@@ -180,13 +184,27 @@
 
 [Artigo 73.º — Funcionamento](artigo-0073.md)
 
-### Capítulo VI — Juntas médicas da Armada
+#### Secção III — Conselho Superior de Disciplina da Armada
 
-#### Secção I — Disposição geral
+> Aditado pelo/a Artigo 103.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07
 
-[Artigo 74.º — Juntas médicas da Armada](artigo-0074.md)
+[Artigo 73.º-A — Conselho Superior de Disciplina da Armada](artigo-0073-a.md)
 
-#### Secção II — Junta de Recrutamento e Classificação
+#### Secção IV — Junta Médica de Revisão da Armada
+
+> Aditado pelo/a Artigo 103.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07
+
+[Artigo 73.º-B — Missão](artigo-0073-b.md)
+
+[Artigo 73.º-C — Competências](artigo-0073-c.md)
+
+[Artigo 73.º-D — Composição](artigo-0073-d.md)
+
+### Capítulo VI — Juntas médicas da Marinha
+
+> Alterado pelo/a Artigo 103.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07
+
+[Artigo 74.º — Juntas médicas da Marinha](artigo-0074.md)
 
 [Artigo 75.º — Dependência](artigo-0075.md)
 
@@ -202,8 +220,6 @@
 
 [Artigo 81.º — Gabinete de Avaliação da Condição Física e Psíquica](artigo-0081.md)
 
-#### Secção III — Juntas de saúde dos comandos
-
 [Artigo 82.º — Constituição das juntas](artigo-0082.md)
 
 [Artigo 83.º — Competências](artigo-0083.md)
@@ -214,8 +230,6 @@
 
 [Artigo 86.º — Decisão](artigo-0086.md)
 
-#### Secção IV — Junta de Saúde Naval
-
 [Artigo 87.º — Dependência](artigo-0087.md)
 
 [Artigo 88.º — Competências](artigo-0088.md)
@@ -225,8 +239,6 @@
 [Artigo 90.º — Apresentação à Junta de Saúde Naval](artigo-0090.md)
 
 [Artigo 91.º — Decisão](artigo-0091.md)
-
-#### Secção V — Junta Médica de Revisão da Armada
 
 [Artigo 92.º — Natureza](artigo-0092.md)
 
@@ -241,8 +253,6 @@
 [Artigo 97.º — Participação e audições](artigo-0097.md)
 
 [Artigo 98.º — Pareceres](artigo-0098.md)
-
-#### Secção VI — Disposições comuns
 
 [Artigo 99.º — Apoio administrativo](artigo-0099.md)
 
@@ -262,7 +272,7 @@
 
 [Artigo 106.º — Departamento de Organização e Processos](artigo-0106.md)
 
-[Artigo 107.º — Departamento de Segurança e Ambiente](artigo-0107.md)
+[Artigo 107.º — Departamento de Segurança, Saúde no Trabalho e Ambiente](artigo-0107.md)
 
 ### Capítulo VIII — Órgãos de base
 
@@ -276,15 +286,17 @@
 
 [Artigo 110.º — Base Naval de Lisboa](artigo-0110.md)
 
+[Artigo 110.º-A — Base de Fuzileiros](artigo-0110-a.md)
+
 [Artigo 111.º — Unidade de Apoio às Instalações Centrais de Marinha](artigo-0111.md)
 
 #### Secção III — Escola Naval
 
 [Artigo 112.º — Escola Naval](artigo-0112.md)
 
-#### Secção IV — Escolas e centros de formação do Sistema de Formação Profissional da Marinha
-
 ##### Subsecção I — Disposições gerais
+
+> Aditado pelo/a Artigo 103.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07
 
 [Artigo 113.º — Sistema de Formação Profissional da Marinha](artigo-0113.md)
 
@@ -292,57 +304,73 @@
 
 ##### Subsecção II — Escolas do Sistema de Formação Profissional da Marinha
 
+> Aditado pelo/a Artigo 103.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07
+
+[Artigo 114.º-A — Escola de Fuzileiros](artigo-0114-a.md)
+
 [Artigo 115.º — Escola de Tecnologias Navais](artigo-0115.md)
 
 ##### Subsecção III — Centros do Sistema de Formação Profissional da Marinha
 
-[Artigo 116.º — Centro Integrado de Treino e Avaliação Naval](artigo-0116.md)
+> Aditado pelo/a Artigo 103.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07
+
+[Artigo 116.º — Centro Integrado de Tática e Análise Naval](artigo-0116.md)
 
 [Artigo 117.º — Centro de Educação Física da Armada](artigo-0117.md)
 
-#### Secção V — Esquadrilhas
+#### Secção IV — Flotilha
 
-[Artigo 118.º — Esquadrilhas](artigo-0118.md)
+> Alterado pelo/a Artigo 103.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07
 
-#### Secção VI — Órgãos de execução de serviços
+[Artigo 118.º — Competências](artigo-0118.md)
 
-##### Subsecção I — Disposição geral
+[Artigo 118.º-A — Estrutura](artigo-0118-a.md)
 
-[Artigo 119.º — Composição](artigo-0119.md)
+[Artigo 118.º-B — Comandante da Flotilha](artigo-0118-b.md)
 
-##### Subsecção II — Sistema de Saúde Naval
+[Artigo 118.º-C — Centro de Experimentação Operacional da Marinha](artigo-0118-c.md)
+
+#### Secção V — Órgãos de execução de serviços
+
+> Alterado pelo/a Artigo 103.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07
+
+[Artigo 119.º — Órgãos de execução de serviços](artigo-0119.md)
 
 [Artigo 120.º — Centro de Medicina Subaquática e Hiperbárica](artigo-0120.md)
 
 [Artigo 121.º — Centro de Medicina Naval](artigo-0121.md)
 
-##### Subsecção III — Laboratórios
-
 [Artigo 122.º — Laboratório de Análise Químicas](artigo-0122.md)
 
 [Artigo 123.º — Laboratório de Explosivos da Marinha](artigo-0123.md)
 
-##### Subsecção IV — Depósitos
-
 [Artigo 124.º — Depósito de Munições NATO de Lisboa](artigo-0124.md)
-
-##### Subsecção V — Outros órgãos
 
 [Artigo 125.º — Pontos de apoio naval](artigo-0125.md)
 
 [Artigo 126.º — Centro de Armamento e Munições](artigo-0126.md)
 
-#### Secção VII — Órgãos de natureza cultural
+#### Secção VI — Órgãos culturais
 
-##### Subsecção I — Órgãos de natureza cultural na dependência do Diretor da Comissão Cultural de Marinha
+> Alterado pelo/a Artigo 103.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07
+
+##### Subsecção I — Órgãos culturais
+
+> Alterado pelo/a Artigo 103.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07
 
 [Artigo 127.º — Missão](artigo-0127.md)
 
-[Artigo 128.º — Competências](artigo-0128.md)
+[Artigo 128.º — Academia de Marinha](artigo-0128.md)
 
-[Artigo 129.º — Estrutura](artigo-0129.md)
+[Artigo 128.º-A — Direção Cultural da Marinha](artigo-0128-a.md)
 
-[Artigo 130.º — Diretor da Comissão Cultural de Marinha](artigo-0130.md)
+[Artigo 129.º — Direção Cultural da Marinha](artigo-0129.md)
+
+[Artigo 130.º — Diretor Cultural da Marinha](artigo-0130.md)
+
+##### Subsecção II — Órgãos de natureza cultural
+
+> Alterado pelo/a Artigo 103.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07
 
 [Artigo 131.º — Aquário Vasco da Gama](artigo-0131.md)
 
@@ -350,13 +378,15 @@
 
 [Artigo 133.º — Biblioteca Central da Marinha](artigo-0133.md)
 
+[Artigo 133.º-A — Fragata D. Fernando II e Glória](artigo-0133-a.md)
+
+[Artigo 133.º-B — Fragata D. Fernando II e Glória](artigo-0133-b.md)
+
 [Artigo 134.º — Museu de Marinha](artigo-0134.md)
 
-[Artigo 135.º — Planetário Calouste Gulbenkian](artigo-0135.md)
+[Artigo 135.º — Planetário de Marinha](artigo-0135.md)
 
 [Artigo 136.º — Revista da Armada](artigo-0136.md)
-
-##### Subsecção II — Academia de Marinha
 
 [Artigo 137.º — Academia de Marinha](artigo-0137.md)
 
@@ -366,13 +396,17 @@
 
 [Artigo 139.º — Comando do Corpo de Fuzileiros](artigo-0139.md)
 
-[Artigo 140.º — Forças e unidades operacionais](artigo-0140.md)
+[Artigo 140.º — Forças, unidades e destacamentos operacionais](artigo-0140.md)
 
 [Artigo 141.º — Centros da componente operacional do sistema de forças](artigo-0141.md)
 
 ### Capítulo X — Órgãos regulados por legislação própria
 
 [Artigo 142.º — Órgãos regulados por legislação própria](artigo-0142.md)
+
+[Artigo 142.º-A — Instituto Hidrográfico](artigo-0142-a.md)
+
+[Artigo 142.º-B — Serviço de Busca e Salvamento Marítimo](artigo-0142-b.md)
 
 ### Capítulo XI — Comissão de Direito Marítimo Internacional
 
@@ -382,7 +416,7 @@
 
 [Artigo 145.º — Competências](artigo-0145.md)
 
-[Artigo 146.º — Composição](artigo-0146.md)
+[Artigo 146.º — Composição e funcionamento](artigo-0146.md)
 
 [Artigo 147.º — Pareceres](artigo-0147.md)
 
@@ -398,7 +432,7 @@
 
 [Artigo 152.º — Norma transitória](artigo-0152.md)
 
-[Artigo 153.º — Regulamentos internos](artigo-0153.md)
+[Artigo 153.º — Organização interna](artigo-0153.md)
 
 [Artigo 154.º — Cooperação institucional](artigo-0154.md)
 

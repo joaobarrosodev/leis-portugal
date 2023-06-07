@@ -23,3 +23,5 @@ g) Realizar a certificação médica dos militares em preparação para missões
 h) Colaborar com o SNS, através do apoio terapêutico, quer nos acidentes de mergulho, quer facultando terapêutica com oxigénio hiperbárico a doentes sofrendo de patologias médicas e cirúrgicas, utilizando a sua capacidade sobrante de atuação.
 
 4 - A estrutura e o funcionamento do CMSH são definidos no respetivo regulamento interno.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

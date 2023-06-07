@@ -13,3 +13,5 @@ d) Não havendo oficial da classe de médicos navais, as juntas constituem-se no
 2 - No caso de ser apreciada a aptidão física ou psíquica de pessoal do MPCM, o funcionário pode indicar um médico, militar ou civil, que participa na sessão da junta durante o período de apreciação.
 
 3 - A constituição das JSC e a nomeação dos respetivos membros são da competência do comandante do comando, força ou unidade naval onde funciona a junta, devendo ser comunicadas à DP e à DS, para conhecimento.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

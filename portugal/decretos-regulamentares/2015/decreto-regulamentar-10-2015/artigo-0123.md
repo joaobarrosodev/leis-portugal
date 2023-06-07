@@ -11,3 +11,5 @@ c) Apoiar os outros ramos das Forças Armadas, as forças de segurança e organi
 2 - O Diretor do LEM é um oficial superior, com formação superior na área da química e com especialização em materiais energéticos ou reconhecida experiência na área, na direta dependência do Diretor do DMNL, ao qual compete dirigir o LEM.
 
 3 - A estrutura e o funcionamento do LEM são definidos no respetivo regulamento interno.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

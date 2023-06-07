@@ -15,3 +15,5 @@ c) Dois vogais nomeados com caráter eventual e em conformidade com os casos em 
 4 - O vogal mais moderno presente na sessão da JMRA desempenha as funções de secretário.
 
 5 - Os membros da JMRA são nomeados por despacho do CEMA.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

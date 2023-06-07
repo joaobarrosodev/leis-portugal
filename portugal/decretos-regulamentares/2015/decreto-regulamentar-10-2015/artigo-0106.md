@@ -6,6 +6,8 @@ a) Conduzir a atividade da IGM no âmbito da organização e processos, através
 
 b) Elaborar e apresentar, nos prazos estabelecidos para o efeito, os relatórios das atividades inspetivas realizadas;
 
-c) Propor e implementar a doutrina da atividade inspetiva, no âmbito da organização e processos;
+c) Elaborar estudos, informações e propostas no âmbito das ações de auditoria e inspeção, da sua competência, bem como no âmbito da doutrina de auditoria e inspeção;
 
-d) Emitir pareceres sobre as matérias da sua competência.
+d) (Revogada.)
+
+> Alterado pelo/a Artigo 101.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

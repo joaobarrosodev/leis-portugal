@@ -12,4 +12,6 @@ c) Elaborar estudos relativos às operações navais e propor a respetiva doutri
 
 d) Estudar, propor e promover a observância dos requisitos de treino e padrões de prontidão das forças e meios da componente operacional do sistema de forças.
 
-3 - Ao Chefe do Estado-Maior do CN, na dependência do 2.º Comandante Naval, compete chefiar o Estado-Maior.
+3 - O Chefe do Estado-Maior do CN encontra-se na direta dependência do Comandante Naval.
+
+> Alterado pelo/a Artigo 101.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

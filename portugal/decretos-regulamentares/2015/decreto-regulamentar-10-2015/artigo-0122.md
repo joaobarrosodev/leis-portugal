@@ -13,3 +13,5 @@ d) Apoiar os outros ramos das Forças Armadas, as forças de segurança e organi
 2 - O Chefe do LAQ é um oficial ou civil com formação superior na área da química, na dependência do Diretor de Abastecimento, ao qual compete chefiar o LAQ.
 
 3 - A estrutura e o funcionamento do LAQ são definidos no respetivo regulamento interno.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

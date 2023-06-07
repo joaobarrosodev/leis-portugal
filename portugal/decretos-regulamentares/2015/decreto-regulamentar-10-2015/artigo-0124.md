@@ -23,3 +23,5 @@ g) Assegurar o exato cumprimento das disposições legais e pareceres emitidos n
 4 - O Diretor do DMNL encontra-se na direta dependência do Diretor de Navios.
 
 5 - A estrutura e o funcionamento do DMNL são definidos no respetivo regulamento interno.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

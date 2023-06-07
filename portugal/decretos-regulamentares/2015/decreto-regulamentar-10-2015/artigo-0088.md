@@ -15,3 +15,5 @@ e) Emitir parecer sobre propostas de «Participação Obrigatória/Parecer Clín
 f) Propor a apresentação do pessoal à junta médica competente, para efeitos de confirmação da incapacidade para o serviço;
 
 g) Analisar os processos de apreciação periódica da aptidão física e psíquica, particularmente no que respeita ao controlo sobre os problemas de saúde identificados.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

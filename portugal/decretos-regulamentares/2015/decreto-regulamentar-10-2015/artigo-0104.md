@@ -6,6 +6,8 @@ a) O Inspetor-Geral;
 
 b) O Departamento de Organização e Processos (DOP);
 
-c) O Departamento de Segurança e Ambiente (DSA).
+c) O Departamento de Segurança, Saúde no Trabalho e Ambiente (DSSTA).
 
-2 - A estrutura e o funcionamento da IGM são definidos no respetivo regulamento interno.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 101.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

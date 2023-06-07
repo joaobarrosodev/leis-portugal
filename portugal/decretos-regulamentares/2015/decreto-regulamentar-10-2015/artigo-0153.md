@@ -1,3 +1,5 @@
-###### Artigo 153.º — Regulamentos internos
+###### Artigo 153.º — Organização interna
 
-Os regulamentos internos referidos no presente decreto regulamentar são aprovados por despacho do CEMA, no prazo de 180 dias, a contar da data da entrada em vigor do presente decreto regulamentar.
+A organização interna das UEO é definida nos respetivos regulamentos internos, a aprovar por despacho do CEMA.
+
+> Alterado pelo/a Artigo 101.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

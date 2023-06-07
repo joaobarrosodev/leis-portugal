@@ -8,6 +8,8 @@ b) A Direção de Administração Financeira (DAF);
 
 c) A Direção de Contabilidade e Operações Financeiras (DCOF);
 
-d) A Direção de Auditoria e Controlo Financeiro (DACF).
+d) A Direção de Controlo Financeiro (DCF).
 
-2 - A estrutura e o funcionamento da SF, DAF, DCOF e DACF são definidos nos respetivos regulamentos internos.
+2 - A SF integra ainda na sua estrutura o Gabinete de Normativo e Apoio à Contratação Pública, cuja dependência, estrutura e competências são definidas no regulamento interno da SF.
+
+> Alterado pelo/a Artigo 101.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

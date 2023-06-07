@@ -17,3 +17,5 @@ f) Propor a apresentação de pessoal do MPCM à junta competente, para efeitos 
 2 - A licença referida na alínea b) do número anterior pode ser concedida até 60 dias, no que se refere aos militares, ou até 30 dias, prorrogáveis, no que aos civis diz respeito, nos termos da lei em vigor.
 
 3 - O pessoal referido na alínea c) do n.º 1 deve ser presente à JSN logo após a chegada ao continente.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

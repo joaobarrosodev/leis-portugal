@@ -37,3 +37,5 @@ j) Programar, coordenar e controlar os programas de investimento da Marinha;
 k) Programar, coordenar e controlar os processos de candidaturas a fundos europeus estruturais e de investimento, em articulação com as várias áreas funcionais;
 
 l) Elaborar, coordenar e propor, para aprovação, as linhas de orientação relativas à disponibilização de recursos humanos e materiais aos órgãos e serviços da AMN.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

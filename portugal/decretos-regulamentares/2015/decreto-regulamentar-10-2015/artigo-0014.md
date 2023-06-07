@@ -11,3 +11,5 @@ c) Coordenar a ligação com os representantes militares acreditados no estrange
 d) Coordenar as atividades, no âmbito da Marinha, relacionadas com os acordos estabelecidos no âmbito da CTM;
 
 e) Assegurar o cumprimento das diretivas, normas diplomáticas e do protocolo nas relações com forças e unidades navais, missões e adidos de defesa e navais estrangeiros.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

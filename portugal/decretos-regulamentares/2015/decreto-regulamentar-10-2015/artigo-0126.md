@@ -15,3 +15,5 @@ e) Garantir a segurança da área e infraestruturas onde o CAM se encontra insta
 2 - O Diretor do CAM acumula com as funções de Diretor do DMNL, na direta dependência do Diretor de Navios.
 
 3 - A estrutura e o funcionamento do CAM são definidos no respetivo regulamento interno.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

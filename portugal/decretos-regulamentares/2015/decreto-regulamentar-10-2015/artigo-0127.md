@@ -1,3 +1,11 @@
 ###### Artigo 127.º — Missão
 
-A Comissão Cultural de Marinha (CCM) tem por missão apoiar a representação institucional e a comunicação estratégica da Marinha, divulgar e garantir a preservação da sua memória histórica e contribuir para o desenvolvimento científico e cultural nacional, no âmbito do mar e das ciências náuticas, competindo-lhe dirigir as atividades dos ONC, com exceção da Academia de Marinha.
+1 - Os órgãos culturais são órgãos de base que têm por missão realizar atividades de apoio geral da Marinha no domínio do património cultural, histórico, artístico, literário e científico.
+
+2 - São órgãos culturais:
+
+a) A Academia de Marinha (AM);
+
+b) A Direção Cultural da Marinha (DCM).
+
+> Alterado pelo/a Artigo 101.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

@@ -12,4 +12,6 @@ d) A Direção de Navios (DN);
 
 e) A Direção de Transportes (DT).
 
-2 - A estrutura e o funcionamento da SM, DA, DI, DN e DT são definidos nos respetivos regulamentos internos.
+2 - A SM integra ainda na sua estrutura o Gabinete de Ambiente, Energia e Recursos, cuja dependência, estrutura e competências são definidas no regulamento interno da SM.
+
+> Alterado pelo/a Artigo 101.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

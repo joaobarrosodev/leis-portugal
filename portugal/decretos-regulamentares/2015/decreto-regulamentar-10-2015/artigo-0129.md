@@ -1,23 +1,27 @@
-###### Artigo 129.º — Estrutura
+###### Artigo 129.º — Direção Cultural da Marinha
 
-1 - A CCM compreende:
+1 - A DCM compreende:
 
-a) O Diretor da CCM;
+a) O diretor Cultural da Marinha;
 
-b) Os órgãos de apoio, definidos no regulamento interno da CCM.
+b) Os ONC:
 
-2 - São ONC na direta dependência do Diretor da CCM:
+i) O Aquário Vasco da Gama (AVG);
 
-a) O Aquário Vasco da Gama (AVG);
+ii) A Banda da Armada (BA);
 
-b) A Banda da Armada (BA);
+iii) A Biblioteca Central de Marinha (BCM);
 
-c) A Biblioteca Central de Marinha (BCM);
+iv) A fragata D. Fernando II e Glória (FDFG);
 
-d) O Museu de Marinha (MM);
+v) O Museu de Marinha (MM);
 
-e) O Planetário Calouste Gulbenkian (PCG);
+vi) O Planetário de Marinha (PM);
 
-f) A Revista da Armada (RA).
+vii) A Revista da Armada (RA).
 
-3 - A estrutura e o funcionamento da CCM são definidos no respetivo regulamento interno.
+2 - (Revogado.)
+
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 101.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

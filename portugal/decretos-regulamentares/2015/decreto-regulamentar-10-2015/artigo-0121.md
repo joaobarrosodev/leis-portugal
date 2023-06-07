@@ -17,3 +17,5 @@ d) Assegurar o aprontamento médico-sanitário das forças e unidades operaciona
 e) Proceder à implementação, nos serviços de saúde, de um sistema de informação que permita dotar a DS com os dados relevantes referentes à assistência médico-sanitária, em ambulatório.
 
 4 - A estrutura e o funcionamento do CMN são definidos no respetivo regulamento interno.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

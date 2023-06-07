@@ -12,8 +12,10 @@ d) Propor a alteração do grau de classificação de segurança de documentos d
 
 e) Propor e implementar a doutrina de gestão de arquivo e programar a avaliação, a seleção e a eliminação da documentação produzida pelas UEO;
 
-f) Inspecionar as UEO, no âmbito das suas competências;
+f) (Revogada;)
 
 g) Apoiar os serviços técnicos das UEO, no âmbito das respetivas competências;
 
 h) Assegurar a coordenação entre os diversos arquivos da Marinha e cooperar com outras instituições arquivísticas externas à Marinha.
+
+> Alterado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

@@ -10,6 +10,8 @@ b) O Conselho Superior de Disciplina da Armada (CSDA);
 
 c) A Junta Médica de Revisão da Armada (JMRA).
 
-3 - A composição, o funcionamento e as competências do CSDA constam do Regulamento de Disciplina Militar.
+3 - (Revogado);
 
-4 - A composição e as competências da JMRA são regulamentadas na secção V do capítulo VI do presente decreto regulamentar.
+4 -(Revogado);
+
+> Alterado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

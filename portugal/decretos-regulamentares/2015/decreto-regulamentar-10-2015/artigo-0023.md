@@ -16,4 +16,6 @@ f) A Direção de Apoio Social (DAS);
 
 g) A Direção Jurídica (DJ).
 
-2 - A estrutura e o funcionamento da SP, DF, DP, DS, CAR, DAS e DJ são definidos nos respetivos regulamentos internos.
+2 - A SP integra ainda na sua estrutura o Departamento Administrativo e Financeiro, o Gabinete de SST, o Gabinete de Estudos e Planeamento e Sistemas de Informação do Pessoal e o Gabinete da Qualidade do Sistema de Gestão das Pessoas da Marinha, cuja dependência, estrutura e competência são definidas no regulamento interno da SP.
+
+> Alterado pelo/a Artigo 101.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07

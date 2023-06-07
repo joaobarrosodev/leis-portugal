@@ -27,3 +27,5 @@ f) Coordenar e controlar as atividades de segurança militar, de informações m
 g) Coordenar a ação da Marinha em matéria de segurança e defesa do ciberespaço e da informação, assegurando a ligação com entidades externas;
 
 h) Apoiar o desenvolvimento do planeamento centralizado no âmbito do orçamento da Marinha e das forças nacionais destacadas.
+
+> Revogado pelo/a Artigo 109.º do/a [Decreto Regulamentar n.º 2/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394), em vigor a partir de 2023-06-07
