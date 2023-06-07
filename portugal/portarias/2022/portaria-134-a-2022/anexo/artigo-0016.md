@@ -15,3 +15,7 @@
 7 - Após realização da audiência de interessados, a comissão elabora a lista final de classificação das candidaturas por tipologia de resposta, que remete ao conselho diretivo da respetiva ARS, I. P., para decisão final.
 
 8 - A decisão final é notificada aos candidatos e publicitada nos sítios da Internet da ACSS, I. P., e da respetiva ARS, I. P.
+
+9 - A apreciação de candidaturas referida no n.º 1 é realizada em articulação com a Direção Executiva do Serviço Nacional de Saúde, I. P. (DE-SNS, I. P.).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 155-A/2023 - Diário da República n.º 109/2023, 1º Suplemento, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/portaria/155-a-2023-214119138), em vigor a partir de 2023-06-07

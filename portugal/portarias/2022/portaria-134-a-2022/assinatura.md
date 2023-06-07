@@ -1,0 +1,1 @@
+O Ministro de Estado e das Finanças, João Rodrigo Reis Carvalho Leão, em 28 de março de 2022. - O Ministro do Planeamento, Ângelo Nelson Rosário de Souza, em 29 de março de 2022. - A Ministra da Saúde, Marta Alexandra Fartura Braga Temido de Almeida Simões, em 29 de março de 2022.
