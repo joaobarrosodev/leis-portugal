@@ -10,19 +10,21 @@ c) Respeitem as densidades mínimas e máximas previstas no anexo vi da presente
 
 d) As ações de arborização ou rearborização estejam autorizadas ou com comprovativo da apresentação do pedido de autorização, ou com comunicação prévia válida, no âmbito do regime jurídico das ações de arborização e rearborização (RJAAR), estabelecido pelo Decreto-Lei n.º 96/2013, de 19 de julho, na sua redação atual;
 
-e) Apresentem PGF aprovado, quando obrigatório por força do Decreto-Lei n.º 16/2009, de 14 de janeiro, na sua redação atual, ou comprovativo da entrega do PGF no ICNF, I. P.; sem prejuízo do disposto no número seguinte;
+e) Apresentem PGF aprovado, em conformidade com os programas regionais de ordenamento florestal em vigor, ou comprovativo da sua entrega no ICNF, I. P., quando obrigatório por força do Decreto-Lei n.º 16/2009, de 14 de janeiro, na sua redação atual;
 
 f) Apresentem coerência técnica.
 
-2 - O cumprimento do critério de elegibilidade previsto na alínea e) do número anterior pode ser cumprido por apresentação do comprovativo do pedido de autorização, ou com comunicação prévia válida, no âmbito do RJAAR, sempre que o PGF não se encontre aprovado à data da submissão da candidatura.
+2 - (Revogado.)
 
-3 - O PGF integra todos os elementos técnicos resultantes da conformidade com o RJAAR, devendo ser entregue o PGF aprovado até à data da apresentação do último pedido de pagamento.
+3 - (Revogado.)
 
 4 - A existência de rede de faixas de gestão de combustível não prejudica a contiguidade das áreas confinantes.
 
 5 - Não são elegíveis os investimentos que sejam incompatíveis com os compromissos existentes, anuais ou plurianuais, no âmbito das MAA, MZD, RPB, RPA ou outros a definir em OTE.
 
 6 - Em derrogação do disposto na alínea c) do n.º 1, as operações da tipologia 'Cortinas de abrigo' apenas devem respeitar as densidades mínimas previstas no anexo vi da presente portaria, da qual faz parte integrante.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 156/2023 - Diário da República n.º 110/2023, Série I de 2023-06-07](https://diariodarepublica.pt/dr/detalhe/portaria/156-2023-214100365), em vigor a partir de 2023-06-08, produz efeitos a partir de 2023-05-31
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 76-A/2020 - Diário da República n.º 55/2020, 1º Suplemento, Série I de 2020-03-18](https://diariodarepublica.pt/dr/detalhe/portaria/76-a-2020-130366458), em vigor a partir de 2020-03-19, produz efeitos a partir de 2020-03-19
 
