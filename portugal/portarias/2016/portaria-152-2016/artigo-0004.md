@@ -54,9 +54,13 @@ u) «Titular de exploração agrícola», o detentor, a qualquer título, do pat
 
 v) «Vendas de proximidade», as vendas efetuadas pelos produtores agrícolas ou agroalimentares ao consumidor, diretamente ou através de um único intermediário, em que se incluem, designadamente, as vendas realizadas em mercados locais, feiras de produtos locais, pontos de venda coletivos, e as vendas para entidades coletivas de direito público ou privado, como sejam as cantinas de escolas, dos hospitais e das instituições particulares de solidariedade social;
 
-w) 'Membro de agrupamento ou organização de produtores reconhecidos', a pessoa singular ou coletiva associada da entidade reconhecida como agrupamento ou organização de produtores ou, ainda, no caso do setor leiteiro, os associados de cooperativas associadas da entidade reconhecida.
+w) 'Vendas à distância', as vendas em que os bens são objeto de expedição pelo vendedor com destino aos adquirentes, nas quais se incluem, designadamente, as vendas pela Internet;
 
-x) 'Pontos específicos', os pontos destinados à concentração da entrega de produtos locais agrícolas e agroalimentares, sob a gestão de uma entidade diversa do consumidor final e que comprova a entrega, localizados nos concelhos da área geográfica correspondente aos territórios de intervenção do GAL, ou ainda, no caso de estruturas móveis, na área dos concelhos limítrofes e dos concelhos que integram a mesma comunidade intermunicipal.
+x) 'Membro de agrupamento ou organização de produtores reconhecidos', a pessoa singular ou coletiva associada da entidade reconhecida como agrupamento ou organização de produtores ou, ainda, no caso do setor leiteiro, os associados de cooperativas associadas da entidade reconhecida.
+
+y) 'Pontos específicos', os pontos destinados à concentração da entrega de produtos locais agrícolas e agroalimentares, sob a gestão de uma entidade diversa do consumidor final e que comprova a entrega, localizados nos concelhos da área geográfica correspondente aos territórios de intervenção do GAL, ou ainda, no caso de estruturas móveis, na área dos concelhos limítrofes e dos concelhos que integram a mesma comunidade intermunicipal.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 158/2023 - Diário da República n.º 110/2023, Série I de 2023-06-07](https://diariodarepublica.pt/dr/detalhe/portaria/158-2023-214100367), em vigor a partir de 2023-06-08, produz efeitos a partir de 2023-05-31
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 177/2022 - Diário da República n.º 130/2022, Série I de 2022-07-07](https://diariodarepublica.pt/dr/detalhe/portaria/177-2022-185719069), em vigor a partir de 2022-07-08, produz efeitos a partir de 2019-10-01
 

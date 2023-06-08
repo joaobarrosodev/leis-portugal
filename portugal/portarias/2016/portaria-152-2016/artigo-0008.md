@@ -26,7 +26,9 @@ j) (Revogado.)
 
 3 - Para efeitos do disposto na alínea h) do n.º 1, consideram-se pagamentos diretos os previstos nas alíneas a) a e) do n.º 1 do artigo 1.º da Portaria n.º 57/2015, de 27 de fevereiro, na sua atual redação, nas alíneas a) e b) do n.º 1 do artigo 4.º do Despacho normativo n.º 2/2015, de 20 de janeiro, na sua atual redação, e nas alíneas a) a c) do n.º 1 do artigo 3.º do Despacho normativo n.º 14/2014, de 29 de outubro, na sua atual redação.
 
-4 - O disposto na alínea h) do n.º 1, do presente artigo, não é aplicável às candidaturas com investimentos em explorações agrícolas abrangidas por fenómenos de seca.
+4 - O disposto na alínea h) do n.º 1 do presente artigo não é aplicável às candidaturas com investimentos em explorações agrícolas abrangidas por fenómenos de seca ou quando se trate de investimentos para melhoria das condições de segurança e prevenção de acidentes no trabalho agrícola.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 158/2023 - Diário da República n.º 110/2023, Série I de 2023-06-07](https://diariodarepublica.pt/dr/detalhe/portaria/158-2023-214100367), em vigor a partir de 2023-06-08, produz efeitos a partir de 2023-05-31
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 187/2021 - Diário da República n.º 174/2021, Série I de 2021-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/187-2021-170880299), em vigor a partir de 2021-09-08
 
