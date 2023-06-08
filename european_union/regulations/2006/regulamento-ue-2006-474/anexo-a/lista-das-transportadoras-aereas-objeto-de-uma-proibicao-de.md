@@ -1,4 +1,4 @@
-### LISTA DAS TRANSPORTADORAS AÉREAS OBJETO DE UMA PROIBIÇÃO DE OPERAÇÃO NA UNIÃO, COM EXCEÇÕES ([^1^](http://publications.europa.eu/resource/cellar/8f2f49d5-8b87-11ed-999b-01aa75ed71a1.0019.02/DOC_1#E0001))
+### LISTA DAS TRANSPORTADORAS AÉREAS OBJETO DE UMA PROIBIÇÃO DE OPERAÇÃO NA UNIÃO, COM EXCEÇÕES ([^1^](http://publications.europa.eu/resource/cellar/62c3e1f3-1a7e-11ee-806b-01aa75ed71a1.0019.02/DOC_1#E0001))
 
 | Nome da entidade jurídica da transportadora aérea, conforme consta do COA (e sua designação comercial, caso seja diferente) | Número do certificado de operador aéreo («COA») ou número da licença de exploração | Código da companhia aérea da OACI com três letras | Estado do operador |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | *SONAIR* | OA-002/11-08/17 SOR | SOR | Angola |
 | **Todas as transportadoras aéreas certificadas pelas autoridades da Arménia responsáveis pela supervisão regulamentar, incluindo:** |  |  | **Arménia** |
 | *AIR COMPANY ARMENIA* | AM COA 065 | NGT | Arménia |
+| *ARMENIAN AIRLINES* | AM COA 076 | AAG | Arménia |
 | *ARMENIA AIRWAYS* | AM COA 063 | AMW | Arménia |
 | *ARMENIAN HELICOPTERS* | AM COA 067 | KAV | Arménia |
 | *FLY ARNA* | AM COA 075 | ACY | Arménia |
@@ -33,17 +34,20 @@
 | *EQUAJET* | RAC06-007 | EKJ | Congo (Brazzaville) |
 | *TRANS AIR CONGO* | CG-CTA 001 | TSG | Congo (Brazzaville) |
 | *SOCIETE NOUVELLE AIR CONGO* | CG-CTA 004 | Desconhecido | Congo (Brazzaville) |
-| **Todas as transportadoras aéreas certificadas pelas autoridades da República Democrática do Congo (RDC) responsáveis pela supervisão regulamentar, incluindo:** |  |  | **República Democrática do Congo (RDC)** |
-| *AIR FAST CONGO* | AAC/DG/OPS-09/03 | Desconhecido | República Democrática do Congo (RDC) |
-| *AIR KATANGA* | AAC/DG/OPS-09/08 | Desconhecido | República Democrática do Congo (RDC) |
-| *BUSY BEE CONGO* | AAC/DG/OPS-09/04 | Desconhecido | República Democrática do Congo (RDC) |
-| *COMPAGNIE AFRICAINE D'AVIATION (CAA)* | AAC/DG/OPS-09/02 | Desconhecido | República Democrática do Congo (RDC) |
-| *CONGO AIRWAYS* | AAC/DG/OPS-09/01 | Desconhecido | República Democrática do Congo (RDC) |
-| *KIN AVIA* | AAC/DG/OPS-09/10 | Desconhecido | República Democrática do Congo (RDC) |
-| *MALU AVIATION* | AAC/DG/OPS-09/05 | Desconhecido | República Democrática do Congo (RDC) |
-| *SERVE AIR CARGO* | AAC/DG/OPS-09/07 | Desconhecido | República Democrática do Congo (RDC) |
-| *SWALA AVIATION* | AAC/DG/OPS-09/06 | Desconhecido | República Democrática do Congo (RDC) |
-| *MWANT JET* | AAC/DG/OPS-09/09 | Desconhecido | República Democrática do Congo (RDC) |
+| **Todas as transportadoras aéreas certificadas pelas autoridades da República Democrática do Congo (DRC) responsáveis pela supervisão regulamentar, incluindo:** |  |  | **República Democrática do Congo (DRC)** |
+| *AB BUSINESS* | AAC/DG/OPS-09/14 | Desconhecido | República Democrática do Congo (DRC) |
+| *AIR FAST CONGO* | AAC/DG/OPS-09/03 | Desconhecido | República Democrática do Congo (DRC) |
+| *AIR KASAI* | AAC/DG/OPS-09/11 | Desconhecido | República Democrática do Congo (DRC) |
+| *AIR KATANGA* | AAC/DG/OPS-09/08 | Desconhecido | República Democrática do Congo (DRC) |
+| *BUSY BEE CONGO* | AAC/DG/OPS-09/04 | Desconhecido | República Democrática do Congo (DRC) |
+| *COMPAGNIE AFRICAINE D'AVIATION (CAA)* | AAC/DG/OPS-09/02 | DBP | República Democrática do Congo (DRC) |
+| *CONGO AIRWAYS* | AAC/DG/OPS-09/01 | COG | República Democrática do Congo (DRC) |
+| *GOMA EXPRESS* | AAC/DG/OPS-09/13 | Desconhecido | República Democrática do Congo (DRC) |
+| *KIN AVIA* | AAC/DG/OPS-09/10 | Desconhecido | República Democrática do Congo (DRC) |
+| *MALU AVIATION* | AAC/DG/OPS-09/05 | Desconhecido | República Democrática do Congo (DRC) |
+| *SERVE AIR CARGO* | AAC/DG/OPS-09/07 | Desconhecido | República Democrática do Congo (DRC) |
+| *SWALA AVIATION* | AAC/DG/OPS-09/06 | Desconhecido | República Democrática do Congo (DRC) |
+| *TRACEP CONGO AVIATION* | AAC/DG/OPS-09/15 | Desconhecido | República Democrática do Congo (DRC) |
 | **Todas as transportadoras aéreas certificadas pelas autoridades de Jibuti responsáveis pela supervisão regulamentar, incluindo:** |  |  | **Jibuti** |
 | *DAALLO AIRLINES* | Desconhecido | DAO | Jibuti |
 | **Todas as transportadoras aéreas certificadas pelas autoridades da Guiné Equatorial responsáveis pela supervisão regulamentar, incluindo:** |  |  | **Guiné Equatorial** |
@@ -53,16 +57,22 @@
 | *ERITREAN AIRLINES* | COA N.º 004 | ERT | Eritreia |
 | *NASAIR ERITREA* | COA N.º 005 | NAS | Eritreia |
 | **Todas as transportadoras aéreas certificadas pelas autoridades do Quirguistão responsáveis pela supervisão regulamentar, incluindo:** |  |  | **Quirguistão** |
-| *AEROSTAN* | *08* | *BSC* | Quirguistão |
+| *AERO NOMAD AIRLINES* | 57 | ANK | Quirguistão |
+| *AEROSTAN* | 08 | BSC | Quirguistão |
 | *AIR COMPANY AIR KG* | 50 | KGC | Quirguistão |
-| *AIR MANAS* | 17 | MBB | Quirguistão |
+| *AIRCOMPANY MOALEM AVIATION* | 56 | AMA | Quirguistão |
 | *AVIA TRAFFIC COMPANY* | 23 | AVJ | Quirguistão |
+| *CENTRAL ASIAN AVIATION SERVICES* | 58 | KAS | Quirguistão |
 | *FLYSKY AIRLINES* | 53 | FSQ | Quirguistão |
+| *GLOBAL 8 AIRLINES* | 59 | Desconhecido | Quirguistão |
 | *HELI SKY* | 47 | HAC | Quirguistão |
 | *KAP.KG AIR COMPANY* | 52 | KGS | Quirguistão |
+| *MAC.KG AIRLINES* | 61 | MSK | Quirguistão |
+| *SAPSAN AIRLINE* | 54 | KGB | Quirguistão |
+| *SKY JET* | 60 | SJL | Quirguistão |
 | *SKY KG AIRLINES* | 41 | KGK | Quirguistão |
+| *TRANS CARAVAN KG* | 55 | TCK | Quirguistão |
 | *TEZ JET* | 46 | TEZ | Quirguistão |
-| *VALOR AIR* | 07 | VAC | Quirguistão |
 | **Todas as transportadoras aéreas certificadas pelas autoridades da Libéria responsáveis pela supervisão regulamentar.** |  |  | **Libéria** |
 | **Todas as transportadoras aéreas certificadas pelas autoridades da Líbia responsáveis pela supervisão regulamentar, incluindo:** |  |  | **Líbia** |
 | *AFRIQIYAH AIRWAYS* | 007/01 | AAW | Líbia |
@@ -100,10 +110,10 @@
 | *AURORA AIRLINES* | 486 | SHU | Rússia |
 | *AVIACOMPANY «AVIASTAR-TU» CO. LTD* | 458 | TUP | Rússia |
 | *IZHAVIA* | 479 | IZA | Rússia |
-| *JOINT STOCK COMPANY «AIR COMPANY ‘YAKUTIA»* | 464 | SYL | Rússia |
+| *JOINT STOCK COMPANY «AIR COMPANY "YAKUTIA»* | 464 | SYL | Rússia |
 | *JOINT STOCK COMPANY «RUSJET»* | 498 | RSJ | Rússia |
-| *JOINT STOCK COMPANY “UVT AERO»* | 567 | UVT | Rússia |
-| *JOINT-STOCK COMPANY «SIBERIA AIRLINES»* | 31 | SBI | Rússia |
+| *JOINT STOCK COMPANY «UVT AERO»* | 567 | UVT | Rússia |
+| *JOINT STOCK COMPANY «SIBERIA AIRLINES»* | 31 | SBI | Rússia |
 | *JOINT-STOCK COMPANY «SMARTAVIA AIRLINES»* | 466 | AUL | Rússia |
 | *JOINT-STOCK COMPANY «IRAERO» AIRLINES* | 480 | IAE | Rússia |
 | *JOINT-STOCK COMPANY «URAL AIRLINES»* | 18 | SVR | Rússia |
@@ -113,15 +123,15 @@
 | *JSC YAMAL AIRLINES* | 142 | LLM | Rússia |
 | *LLC «NORD WIND»* | 516 | NWS | Rússia |
 | *LLC «AIRCOMPANY IKAR»* | 36 | KAR | Rússia |
-| *LTD I FLY* | 533 | RSY | Rússia |
+| *LTD. I FLY* | 533 | RSY | Rússia |
 | *POBEDA AIRLINES LIMITED LIABILITY COMPANY* | 562 | PBD | Rússia |
-| *PUBLIC JOINT STOCK COMPANY «AEROFLOT — RUSSIAN AIRLINES»* | 1 | AFL | Rússia |
+| *PUBLIC JOINT STOCK COMPANY «AEROFLOT - RUSSIAN AIRLINES»* | 1 | AFL | Rússia |
 | *ROSSIYA AIRLINES, JOINT STOCK COMPANY* | 2 | SDM | Rússia |
 | *SKOL AIRLINE LLC* | 228 | CDV | Rússia |
 | *UTAIR AVIATION, JOINT-STOCK COMPANY* | 6 | UTA | Rússia |
 | **Todas as transportadoras aéreas certificadas pelas autoridades de São Tomé e Príncipe responsáveis pela supervisão regulamentar, incluindo:** |  |  | **São Tomé e Príncipe** |
 | *AFRICA'S CONNECTION* | 10/COA/2008 | ACH | São Tomé e Príncipe |
-| *STP AIRWAYS* | 03/COA/2006 | STP | São Tomé e Príncipe |
+| *STP AIRWAYS* | 03/AOC/2006 | STP | São Tomé e Príncipe |
 | **Todas as transportadoras aéreas certificadas pelas autoridades da Serra Leoa responsáveis pela supervisão regulamentar** |  |  | **Serra Leoa** |
 | **Todas as transportadoras aéreas certificadas pelas autoridades do Sudão responsáveis pela supervisão regulamentar, incluindo:** |  |  | **Sudão** |
 | *ALFA AIRLINES* | 54 | AAJ | Sudão |
