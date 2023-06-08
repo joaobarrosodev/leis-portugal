@@ -14,7 +14,7 @@ iv) Incidam em áreas onde o risco é reconhecido por entidade pública competen
 
 v) Obedeçam aos requisitos específicos integrados no POSF, e publicitado no portal do ICNF, I. P., em www.icnf.pt e no portal do PDR 2020, em www.pdr-2020.pt;
 
-vi) Apresentem PGF aprovado, quando obrigatório por força do Decreto-Lei n.º 16/2009, de 14 de janeiro, na sua redação atual, sem prejuízo do disposto no número seguinte.
+vi) Apresentem PGF aprovado, em conformidade com os programas regionais de ordenamento florestal em vigor, ou comprovativo da sua entrega no ICNF, I. P., quando obrigatório por força do Decreto-Lei n.º 16/2009, de 14 de janeiro, na sua redação atual;
 
 b) Agentes abióticos:
 
@@ -28,7 +28,11 @@ iv) Incidam em áreas classificadas como de média e muito alta perigosidade de 
 
 v) As ações estejam em consonância com as orientações aprovadas no âmbito dos PMDFCI;
 
-vi) Apresentem PGF aprovado, quando obrigatório por força do Decreto-Lei n.º 16/2009, de 14 de janeiro, na sua redação atual, sem prejuízo do disposto no número seguinte.
+vi) Apresentem PGF aprovado, em conformidade com os programas regionais de ordenamento florestal em vigor, ou comprovativo da sua entrega no ICNF, I. P., quando obrigatório por força do Decreto-Lei n.º 16/2009, de 14 de janeiro, na sua redação atual.
+
+2 - (Revogado.)
+
+3 - (Revogado.)
 
 2 - O critério de elegibilidade previsto na subalínea vi) da alínea a) e na subalínea vi) da alínea b) do número anterior pode ser cumprido por apresentação do comprovativo da entrega do PGF no ICNF, I. P., ou com análise da consonância das ações com os instrumentos de gestão para espaços florestais, requerida nos termos de formulário próprio, disponível no sítio na Internet do ICNF, I. P.
 
@@ -41,6 +45,8 @@ b) O PGF integra todos os elementos técnicos resultantes da análise realizada,
 4 - A análise da consonância referida na subalínea v) da alínea a) e na subalínea v) da alínea b) do n.º 1 e no n.º 2 do presente artigo é realizada pelo ICNF, I. P., e pode ter lugar até à data da emissão do termo de aceitação.
 
 5 - A análise da coerência e consonância referida na subalínea v) das alíneas a) e b) do número anterior é realizada pelo ICNF, I.P.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 156/2023 - Diário da República n.º 110/2023, Série I de 2023-06-07](https://diariodarepublica.pt/dr/detalhe/portaria/156-2023-214100365), em vigor a partir de 2023-06-08, produz efeitos a partir de 2023-05-31
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 76-A/2020 - Diário da República n.º 55/2020, 1º Suplemento, Série I de 2020-03-18](https://diariodarepublica.pt/dr/detalhe/portaria/76-a-2020-130366458), em vigor a partir de 2020-03-19, produz efeitos a partir de 2020-03-19
 
