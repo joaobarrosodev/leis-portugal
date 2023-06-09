@@ -6,15 +6,11 @@ Os navios de investigação não podem:
 
 a) Exercer atividades de pesca não conformes com o seu plano de investigação; ou
 
-b) Capturar mais camarão-ártico na divisão 3L do que a quantidade atribuída ao Estado-Membro de pavilhão do navio.
+b) Capturar mais camarão-ártico na divisão 3L do que a quantidade atribuída ao Estado-Membro de pavilhão do navio;
 
-1-A.
+c) Efetuar num ano civil capturas de bacalhau da divisão 3M acima das 15 toneladas da União. Se as capturas de um navio de investigação excederem essa quantidade, o excedente será imputado à quantidade atribuída ao Estado-Membro de pavilhão do navio. Além disso, se a quantidade atribuída ao Estado-Membro para o bacalhau da divisão 3M estiver esgotada, esse Estado-Membro não autoriza os seus navios a realizar outras atividades de investigação. Todas as atividades de investigação em curso devem ser interrompidas pelo Estado-Membro de pavilhão logo que as capturas da União atinjam 15 toneladas; ou
 
-Em 2022, os navios de investigação não podem:
-
-a) Capturar mais do que 15 toneladas de bacalhau da divisão 3M. Se as capturas de um navio de investigação excederem essa quantidade, o excedente será imputado à quantidade atribuída à parte contratante que é o Estado de pavilhão do navio. Se a quantidade atribuída ao Estado-Membro para o bacalhau da divisão 3M estiver esgotada, o Estado-Membro não autoriza os seus navios a realizar outras atividades de investigação. Todas as atividades de investigação em curso devem ser interrompidas pelo operador logo que tenham sido capturadas 15 toneladas;
-
-b) Capturar mais do que 10 toneladas de camarão da divisão 3M. Dado que, em 2022, não é autorizada a pesca dirigida ao camarão da divisão 3M, todas as atividades de investigação em curso devem ser interrompidas pelo operador logo que tenham sido capturadas 10 toneladas.
+d) Efetuar num ano civil capturas de camarão da divisão 3M acima das 10 toneladas da União. O Estado-Membro em causa interrompe as atividades de investigação sobre o camarão da divisão 3M logo que as capturas da União atinjam 10 toneladas.
 
 2.
 

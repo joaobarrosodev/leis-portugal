@@ -6,4 +6,4 @@ a) Tenha sido avistado ou identificado por outro meio a exercer atividades de pe
 
 b) Tenha participado em operações de transbordo com outro navio de uma parte não contratante avistado ou identificado a exercer atividades de pesca dentro ou fora da Área de Regulamentação; e/ou
 
-c) Consta da lista INN da Comissão de Pescas do Atlântico Nordeste («NEAFC») ([^6^](http://publications.europa.eu/resource/cellar/de28249f-6b7d-11ed-9887-01aa75ed71a1.0001.02/DOC_1#E0006)).
+c) Consta da lista INN da Comissão de Pescas do Atlântico Nordeste («NEAFC») ([^6^](http://publications.europa.eu/resource/cellar/8d5db0ff-1abe-11ee-806b-01aa75ed71a1.0020.02/DOC_1#E0006)).

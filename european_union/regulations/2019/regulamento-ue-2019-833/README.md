@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-08-19 | REGULAMENTO (UE) 2021/1231 |
 | 2022-07-25 | REGULAMENTO DELEGADO (UE) 2022/1281 |
 | 2022-11-14 | REGULAMENTO (UE) 2022/2037 |
+| 2023-06-09 | REGULAMENTO DELEGADO (UE) 2023/1090 |

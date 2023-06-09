@@ -56,8 +56,6 @@ c) Elaboram um relatório sobre as medidas de seguimento e submetem o mesmo à C
 
 Os Estados-Membros fornecem:
 
-a) O mais tardar 24 horas antes do destacamento de um observador a bordo de um navio de pesca, o nome do navio de pesca e o respetivo indicativo de chamada rádio internacional, juntamente com o nome e identificação (se aplicável) do observador em causa;
-
 b) No prazo de 20 dias após a chegada do navio ao porto, o relatório de viagem do observador a que se refere o n.º 11;
 
 c) Até 15 de fevereiro de cada ano, relativamente ao ano anterior, um relatório sobre o cumprimento das suas obrigações previstas no presente artigo.

@@ -12,7 +12,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 5) «Atividades de pesca»: a colheita ou transformação de recursos haliêuticos, o desembarque ou o transbordo de recursos haliêuticos, ou de produtos provenientes de recursos haliêuticos, e qualquer outra atividade de apoio ou de preparação da colheita de recursos haliêuticos na Área de Regulamentação, ou que com ela esteja relacionada, incluindo: a) a procura, captura ou colheita de recursos haliêuticos ou qualquer tentativa nesse sentido, b) o exercício de qualquer outra atividade da qual possa razoavelmente esperar-se que resulte na localização, captura, ou colheita de recursos haliêuticos para quaisquer fins, e c) qualquer operação no mar de apoio ou de preparação de qualquer atividade descrita na presente definição, mas que não inclua operações de emergência relacionadas com a saúde e a segurança da tripulação ou com a segurança de um navio;
 
-6) «Navio de pesca»:: um navio da União que esteja equipado para o exercício de atividades de pesca ou destinado a essas atividades ou que exerça atividades de pesca, incluindo a transformação e o transbordo de pescado e quaisquer outras atividades de preparação da pesca ou relacionadas com o seu exercício, incluindo atividades de pesca experimental ou exploratória;
+6) «Navio de pesca»: um navio da União que esteja equipado para o exercício de atividades de pesca ou destinado a essas atividades ou que exerça atividades de pesca, incluindo a transformação e o transbordo de pescado e quaisquer outras atividades de preparação da pesca ou relacionadas com o seu exercício, incluindo atividades de pesca experimental ou exploratória;
 
 7) «Navio de investigação»: um navio permanentemente utilizado para a investigação ou um navio normalmente utilizado em atividades de pesca ou de apoio à pesca que seja temporariamente utilizado para a investigação no domínio das pescas;
 
@@ -20,7 +20,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 9) «Possibilidades de pesca»: as quotas de pesca atribuídas a um Estado-Membro por um ato jurídico da União em vigor na Área de Regulamentação;
 
-10) «AECP»: a Agência Europeia de Controlo das Pescas, criada pelo Regulamento (UE) 2019/473 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/de28249f-6b7d-11ed-9887-01aa75ed71a1.0001.02/DOC_1#E0004));
+10) «AECP»: a Agência Europeia de Controlo das Pescas, criada pelo Regulamento (UE) 2019/473 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/8d5db0ff-1abe-11ee-806b-01aa75ed71a1.0020.02/DOC_1#E0004));
 
 11) «Dia de pesca»: um dia civil ou uma fração de dia civil em que um navio de pesca está presente em qualquer divisão da Área de Regulamentação;
 
@@ -62,4 +62,4 @@ Para efeitos do presente regulamento, entende-se por:
 
 30) «Observador»: uma pessoa autorizada e certificada por um Estado-Membro ou por uma parte contratante para observar, acompanhar e recolher informações a bordo de navios de pesca;
 
-31) «Sítio Web dedicado ao acompanhamento, ao controlo e à vigilância»:: o sítio Web da NAFO dedicado ao acompanhamento, ao controlo e à vigilância e que contém informações pertinentes para as inspeções no mar e no porto.
+31) «Sítio Web dedicado ao acompanhamento, ao controlo e à vigilância»: o sítio Web da NAFO dedicado ao acompanhamento, ao controlo e à vigilância e que contém informações pertinentes para as inspeções no mar e no porto.
