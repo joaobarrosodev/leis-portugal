@@ -4,7 +4,7 @@ Substância (n.º CAS)
 
 Hexaclorobenzeno (HCB) (n.º CAS: 118-74-1)
 
-Hidrocarbonetos aromáticos policíclicos (PAH) ([^4^](http://publications.europa.eu/resource/cellar/000c40c9-7ba0-11ed-9887-01aa75ed71a1.0007.02/DOC_1#E0012))
+Hidrocarbonetos aromáticos policíclicos (PAH) ([^4^](http://publications.europa.eu/resource/cellar/9265eaf7-ff2c-11ed-a05c-01aa75ed71a1.0019.02/DOC_2#E0012))
 
 Pentaclorobenzeno (N.º CAS 608-93-5)
 

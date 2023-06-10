@@ -1,0 +1,5 @@
+###### Artigo 21.º-A — Disposição transitória
+
+1. É aplicável um valor de 10 μg/kg às cinzas volantes provenientes de unidades de biomassa para a produção de calor e eletricidade que contenham ou estejam contaminadas por dibenzo-p-dioxinas e dibenzofuranos policlorados (PCDD/PCDF) e bifenilos policlorados sob a forma de dioxina (dl-PCB), enumeradas no anexo IV até 30 de dezembro de 2023. O valor de 5 μg/kg previsto no anexo IV é aplicável às cinzas volantes provenientes de unidades de biomassa para a produção de calor e eletricidade a partir de 31 de dezembro de 2023.
+
+2. Continua a ser aplicável um valor de 15 μg/kg às cinzas e fuligem provenientes de habitações particulares que contenham ou estejam contaminadas por dibenzo-p-dioxinas e dibenzofuranos policlorados (PCDD/PCDF), enumeradas no anexo IV, até 31 de dezembro de 2024. No que respeita a cinzas e fuligem provenientes de habitações particulares que contenham ou estejam contaminadas por dibenzo-p-dioxinas e dibenzofuranos policlorados (PCDD/PCDF) e bifenilos policlorados sob a forma de dioxina (dl-PCB), o valor de 5 μg/kg previsto no anexo IV é aplicável a partir de 1 de janeiro de 2025.
