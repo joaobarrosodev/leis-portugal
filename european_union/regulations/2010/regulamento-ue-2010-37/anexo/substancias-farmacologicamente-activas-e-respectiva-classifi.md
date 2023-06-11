@@ -778,7 +778,9 @@
 | Polissorbato 80 | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Poloxaleno | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Poloxamer | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| Praziquantel | NÃO SE APLICA | Ovinos, equídeos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼M88](http://publications.europa.eu/resource/celex/32023R0981) |  |  |  |  |  |  |
+| Praziquantel | NÃO SE APLICA | Todos os ruminantes exceto bovinos, equídeos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| Praziquantel (soma dos isómeros) | Peixes de barbatana | 20 μg/kg | Músculo e pele em proporções naturais | NENHUMA ENTRADA | NENHUMA ENTRADA |  |
 | [▼M27](http://publications.europa.eu/resource/celex/32013R0406) |  |  |  |  |  |  |
 | Prednisolona | Prednisolona | Bovinos | 4 μg/kg | Músculo | NENHUMA ENTRADA | Corticoides/Glucocorticoides |
 | 4 μg/kg | Tecido adiposo |  |  |  |  |  |
