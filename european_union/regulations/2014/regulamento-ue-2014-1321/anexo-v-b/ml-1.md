@@ -36,7 +36,7 @@ c) Todas as pessoas ou entidades que executam trabalhos de manutenção da aeron
 
 d) O piloto-comandante da aeronave é responsável pela realização satisfatória da inspeção pré-voo. Essa inspeção deve ser realizada pelo piloto ou por outra pessoa qualificada, mas não necessariamente por uma entidade de manutenção certificada ou pelo pessoal de certificação.
 
-e) Para aeronaves operadas por organizações de formação certificadas comerciais («ATO») e organizações de formação declarada comerciais (DTO) a que se refere o artigo 10.º-A do Regulamento (UE) n.º 1178/2011 ou que não sejam operadas em conformidade com o anexo VII do Regulamento (UE) n.º 965/2012 (parte NCO) ou operadas em conformidade com a subparte ADD do anexo II (parte BOP) do Regulamento (UE) 2018/395 ou subparte DEC do anexo II (parte SAO) do Regulamento (UE) 2018/1976 ([^13^](http://publications.europa.eu/resource/cellar/70594972-7b90-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0020)), o operador deve:
+e) Para aeronaves operadas por organizações de formação certificadas comerciais («ATO») e organizações de formação declarada comerciais (DTO) a que se refere o artigo 10.º-A do Regulamento (UE) n.º 1178/2011 ou que não sejam operadas em conformidade com o anexo VII do Regulamento (UE) n.º 965/2012 (parte NCO) ou operadas em conformidade com a subparte ADD do anexo II (parte BOP) do Regulamento (UE) 2018/395 ou subparte DEC do anexo II (parte SAO) do Regulamento (UE) 2018/1976 ([^13^](http://publications.europa.eu/resource/cellar/7c906f53-09cd-11ee-b12e-01aa75ed71a1.0018.02/DOC_1#E0020)), o operador deve:
 
 1. Ser aprovado como CAMO ou como CAO, para a gestão da aeronavegabilidade permanente da sua aeronave, em conformidade com o anexo V-C (parte CAMO), a subparte G do anexo I (parte M) ou o anexo V-D (parte CAO), ou contratar uma das referidas entidades, utilizando o contrato que consta do apêndice I do presente anexo;
 
@@ -48,7 +48,7 @@ f) [**►M8**](http://publications.europa.eu/resource/celex/32020R0270) Para as 
 
 g) O proprietário deve conceder à autoridade competente o acesso à aeronave e aos registos da aeronave, para que a mesma possa determinar se a aeronave cumpre os requisitos do presente anexo.
 
-h) Caso uma aeronave que figura num certificado de operador aéreo seja utilizada para operações não comerciais ou operações especializadas nos termos da subsecção ORO.GEN.310 do anexo III ou da subsecção NCO.GEN.104 do anexo VII do Regulamento (UE) n.º 965/2012 ([^14^](http://publications.europa.eu/resource/cellar/70594972-7b90-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0021)), o operador deve assegurar que as tarefas associadas à aeronavegabilidade permanente sejam executadas pela CAMO certificada em conformidade com o anexo V-C (parte CAMO) ou com a subparte G do anexo I (parte M) pela entidade de aeronavegabilidade combinada («CAO»), certificada em conformidade com o anexo V-D (parte CAO), consoante o caso, do titular do certificado de operador aéreo.
+h) Caso uma aeronave que figura num certificado de operador aéreo seja utilizada para operações não comerciais ou operações especializadas nos termos da subsecção ORO.GEN.310 do anexo III ou da subsecção NCO.GEN.104 do anexo VII do Regulamento (UE) n.º 965/2012 ([^14^](http://publications.europa.eu/resource/cellar/7c906f53-09cd-11ee-b12e-01aa75ed71a1.0018.02/DOC_1#E0021)), o operador deve assegurar que as tarefas associadas à aeronavegabilidade permanente sejam executadas pela CAMO certificada em conformidade com o anexo V-C (parte CAMO) ou com a subparte G do anexo I (parte M) pela entidade de aeronavegabilidade combinada («CAO»), certificada em conformidade com o anexo V-D (parte CAO), consoante o caso, do titular do certificado de operador aéreo.
 
 a) Sem prejuízo dos requisitos de comunicação estabelecidos no anexo II (parte 145) e no anexo V-C (parte CAMO), qualquer pessoa ou entidade responsável em conformidade com o ponto ML.A.201 deve comunicar todas as condições identificadas de uma aeronave ou componente de aeronave que ponham em risco a segurança do voo:
 
@@ -94,19 +94,21 @@ b) O PMA e todas as subsequentes alterações devem ser, alternativamente:
 
 c) O PMA:
 
-1. Deve identificar claramente o proprietário da aeronave e a aeronave a que se refere, incluindo os motores e hélices instalados, consoante o caso;
+(1) Deve identificar claramente o proprietário da aeronave e a aeronave a que se refere, incluindo os motores e hélices instalados, consoante o caso;
 
-2. Deve incluir, alternativamente:
+(2) Deve incluir, alternativamente:
 
 a) As tarefas ou inspeções previstas no programa mínimo de inspeção (MIP) aplicável a que se refere a alínea d);
 
 b) As instruções de aeronavegabilidade permanente (ICA) emitidas pelo titular da aprovação de projeto (DAH);
 
-3. Pode incluir medidas de manutenção adicionais às referidas na alínea c)(2) ou medidas de manutenção alternativas às referidas na alínea c)(2)b) mediante proposta do proprietário, CAMO ou CAO, uma vez aprovadas ou declaradas em conformidade com a alínea b). As medidas de manutenção alternativas às referidas na alínea c)(2)b) não devem ser menos restritivas do que as previstas no MIP aplicável;
+c) As ICA emitidas pelo declarante de uma declaração de conformidade do projeto;
 
-4. Deve incluir todos os requisitos de aeronavegabilidade permanente obrigatórios, designadamente as diretivas de aeronavegabilidade repetitivas, a secção «Limitações de aeronavegabilidade» (ALS) das instruções de aeronavegabilidade permanente (ICA) e os requisitos de manutenção específicos contidos na ficha técnica do certificado-tipo (TCDS);
+(3) Pode incluir medidas de manutenção adicionais às referidas na alínea c), ponto 2, ou medidas de manutenção alternativas às referidas na alínea c), ponto 2, alínea b), mediante proposta do proprietário, CAMO ou CAO, uma vez aprovadas ou declaradas em conformidade com a alínea b). As medidas de manutenção alternativas às referidas na alínea c), ponto 2, alínea b), não devem ser menos restritivas do que as previstas no MIP aplicável;
 
-5. Deve identificar todos os trabalhos de manutenção adicionais a serem executados devido ao tipo específico de aeronave, à configuração da aeronave e ao tipo e especificidade da operação. No mínimo, devem ser tidos em conta os elementos seguintes:
+(4) Deve incluir todos os requisitos de aeronavegabilidade permanente obrigatórios, designadamente as diretivas de aeronavegabilidade repetitivas, a secção “Limitações de aeronavegabilidade” (ALS) das instruções de aeronavegabilidade permanente (ICA) e os requisitos de manutenção específicos contidos na ficha técnica do certificado-tipo (TCDS);
+
+(5) Deve identificar todos os trabalhos de manutenção adicionais a serem executados devido ao tipo específico de aeronave, à configuração da aeronave e ao tipo e especificidade da operação. No mínimo, devem ser tidos em conta os elementos seguintes:
 
 a) Equipamento específico instalado e modificações da aeronave;
 
@@ -122,13 +124,13 @@ f) Aprovações operacionais especiais;
 
 g) Utilização da aeronave e ambiente operacional;
 
-6. Deve indicar se os pilotos-proprietários estão autorizados a efetuar operações de manutenção;
+(6) Deve indicar se os pilotos-proprietários estão autorizados a efetuar operações de manutenção;
 
-7. Quando declarado pelo proprietário, deve conter uma declaração assinada em que o proprietário declara ser esse o PMA para a aeronave de matrícula específica e que assume total responsabilidade pelo seu conteúdo e, nomeadamente, por quaisquer desvios em relação às recomendações do DAH;
+(7) Quando declarado pelo proprietário, deve conter uma declaração assinada em que o proprietário declara ser esse o PMA para a aeronave de matrícula específica e que assume total responsabilidade pelo seu conteúdo e, nomeadamente, por quaisquer desvios em relação às recomendações do DAH;
 
-8. Quando aprovado pela CAMO ou CAO, deve ser assinado por esta entidade, que conservará registos com a justificação de qualquer desvio introduzido nas recomendações do DAH;
+(8) Quando aprovado pela CAMO ou CAO, deve ser assinado por esta entidade, que conservará registos com a justificação de qualquer desvio introduzido nas recomendações do DAH;
 
-9. Deve ser revisto, pelo menos, anualmente, para avaliar a sua eficácia. Esta revisão do programa de manutenção deve ser efetuada, alternativamente:
+(9) Deve ser revisto, pelo menos, anualmente, para avaliar a sua eficácia. Esta revisão do programa de manutenção deve ser efetuada, alternativamente:
 
 a) Em conjugação com a avaliação da aeronavegabilidade da aeronave, pela pessoa que efetua essa avaliação da aeronavegabilidade;
 
@@ -474,7 +476,7 @@ b) A avaliação da aeronavegabilidade e a emissão do CAA devem ser efetuadas e
 
 3. Pela entidade de manutenção certificada que executa a inspeção 100 horas/ano prevista no PMA;
 
-4. Para aeronaves operadas ao abrigo do anexo VII (parte NCO) do Regulamento (UE) n.º 965/2012, ou no caso de balões não operados ao abrigo da subparte ADD do anexo II (parte BOP) do Regulamento (UE) 2018/395 ([^15^](http://publications.europa.eu/resource/cellar/70594972-7b90-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0022)), ou ainda, no caso de planadores não abrangidos pela subparte DEC do anexo II (parte SAO) do Regulamento (UE) 2018/1976 ([^16^](http://publications.europa.eu/resource/cellar/70594972-7b90-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0023)), pelo pessoal de certificação independente que executa a inspeção 100 horas/ano prevista no PMA, quando seja:
+4. Para aeronaves operadas ao abrigo do anexo VII (parte NCO) do Regulamento (UE) n.º 965/2012, ou no caso de balões não operados ao abrigo da subparte ADD do anexo II (parte BOP) do Regulamento (UE) 2018/395 ([^15^](http://publications.europa.eu/resource/cellar/7c906f53-09cd-11ee-b12e-01aa75ed71a1.0018.02/DOC_1#E0022)), ou ainda, no caso de planadores não abrangidos pela subparte DEC do anexo II (parte SAO) do Regulamento (UE) 2018/1976 ([^16^](http://publications.europa.eu/resource/cellar/7c906f53-09cd-11ee-b12e-01aa75ed71a1.0018.02/DOC_1#E0023)), pelo pessoal de certificação independente que executa a inspeção 100 horas/ano prevista no PMA, quando seja:
 
 i) titular de uma licença emitida em conformidade com o anexo III (parte 66) para a aeronave correspondente ou, se o anexo III (parte 66) não for aplicável à aeronave em causa, de um qualificação nacional de profissional de certificação válida para essa aeronave,
 
