@@ -8,7 +8,7 @@ c) Os operadores comerciais especializados devem obter aprovação prévia da au
 
 1) Tomada em locação com tripulação de uma aeronave de um operador de um país terceiro:
 
-i) as normas de segurança do operador de um país terceiro no que respeita à aeronavegabilidade permanente e às operações aéreas são equivalentes aos requisitos aplicáveis estabelecidos pelo Regulamento (UE) n.º 1321/2014 ([^17^](http://publications.europa.eu/resource/cellar/ae741dd9-c2c3-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0067)) e pelo presente regulamento;
+i) as normas de segurança do operador de um país terceiro no que respeita à aeronavegabilidade permanente e às operações aéreas são equivalentes aos requisitos aplicáveis estabelecidos pelo Regulamento (UE) n.º 1321/2014 ([^17^](http://publications.europa.eu/resource/cellar/cc65d82b-045d-11ee-87ec-01aa75ed71a1.0018.02/DOC_1#E0067)) e pelo presente regulamento;
 
 ii) a aeronave dispõe de um operador de um país terceiro é titular de um CofA normalizado, emitido em conformidade com o anexo 8 da Convenção sobre a Aviação Civil Internacional;
 
