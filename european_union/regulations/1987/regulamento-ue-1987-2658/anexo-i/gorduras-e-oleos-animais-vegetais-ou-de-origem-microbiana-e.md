@@ -36,7 +36,7 @@ b) *Os óleos vegetais fixos, fluidos ou concretos, obtidos por extração consi
 
 c) *Também se consideram como «óleos em bruto» o óleo de soja a que se extraiu a goma e o óleo de algodão do qual se extraiu o gossipol.*
 
-A. *Só são classificáveis nas posições 1509 e 1510 os óleos que sejam provenientes exclusivamente do tratamento de azeitonas e cujas características, no que respeita a teores de ácidos gordos e de esteróis, referidos no anexo I do Regulamento (CEE) n.º 2568/91 da Comissão* ([^15^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0072))*. A sua presença pode ser determinada pelos métodos indicados nos anexos X e XIX do referido regulamento.*
+A. *Só são classificáveis nas posições 1509 e 1510 os óleos que sejam provenientes exclusivamente do tratamento de azeitonas e cujas características, no que respeita a teores de ácidos gordos e de esteróis, referidos no anexo I do Regulamento (CEE) n.º 2568/91 da Comissão* ([^15^](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0072))*. A sua presença pode ser determinada pelos métodos indicados nos anexos X e XIX do referido regulamento.*
 
 B. *Só são classificáveis nas subposições 1509 20 00, 1509 30 00 e 1509 40 00 os azeites definidos nos pontos 1, 2 e 3 *infra* que tenham sido obtidos unicamente por processos mecânicos ou outros processos físicos, em condições que não alterem o azeite, e que não tenham sido submetidos a qualquer tratamento para além da lavagem, decantação, centrifugação e filtração. Os azeites obtidos por solventes, por adjuvantes da ação química ou bioquímica, ou por métodos de reesterificação, bem como qualquer mistura com óleos de outra natureza, são excluídos destas subposições.*
 
@@ -56,7 +56,7 @@ E. *São classificáveis na subposição 1510 90 00 os óleos obtidos por tratam
 
 a) *Os resíduos provenientes do tratamento de matérias gordas com óleos cujo índice de iodo, determinado pelo método indicado no anexo XVI do Regulamento (CEE) n.º 2568/91, seja inferior a 70 ou superior a 100;*
 
-b) *Os resíduos provenientes do tratamento das matérias gordas com óleos cujo índice de iodo esteja compreendido entre 70 e 100, mas cuja superfície do pico com um tempo de retenção do beta-sitosterol* ([^16^](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0073))*, determinado de acordo com o anexo XIX do Regulamento (CEE) n.º 2568/91, represente menos de 93,0 % da superfície total dos picos dos esteróis.*
+b) *Os resíduos provenientes do tratamento das matérias gordas com óleos cujo índice de iodo esteja compreendido entre 70 e 100, mas cuja superfície do pico com um tempo de retenção do beta-sitosterol* ([^16^](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0073))*, determinado de acordo com o anexo XIX do Regulamento (CEE) n.º 2568/91, represente menos de 93,0 % da superfície total dos picos dos esteróis.*
 
 *4.* *Os métodos de análise na determinação das características dos produtos acima mencionados são os constantes dos anexos do Regulamento (CEE) n.º 2568/91. Para o efeito, ter-se-ão igualmente em conta as notas de rodapé do anexo I do referido regulamento.*
 
@@ -67,31 +67,31 @@ b) *Os resíduos provenientes do tratamento das matérias gordas com óleos cujo
 | 1 | 2 | 3 | 4 |
 | 1501 | **Gorduras de porco (incluindo a banha) e gorduras de aves, exceto as das posições 0209 ou 1503:** |  |  |
 | 1501 10 | – **Banha:** |  |  |
-| 1501 10 10 | – – Destinadas a usos industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | Isenção | — |
+| 1501 10 10 | – – Destinadas a usos industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | Isenção | — |
 | 1501 10 90 | – – Outras | 17,2 €/100 kg/net | — |
 | 1501 20 | – **Outras gorduras de porco:** |  |  |
-| 1501 20 10 | – – Destinadas a usos industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | Isenção | — |
+| 1501 20 10 | – – Destinadas a usos industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | Isenção | — |
 | 1501 20 90 | – – Outras | 17,2 €/100 kg/net | — |
 | 1501 90 00 | – **Outras** | 11,5 | — |
 | 1502 | **Gorduras de animais das espécies bovina, ovina ou caprina, exceto as da posição 1503:** |  |  |
 | 1502 10 | – **Sebo:** |  |  |
-| 1502 10 10 | – – Destinadas a usos industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | Isenção | — |
+| 1502 10 10 | – – Destinadas a usos industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | Isenção | — |
 | 1502 10 90 | – – Outras | 3,2 | — |
 | 1502 90 | – **Outras:** |  |  |
-| 1502 90 10 | – – Destinadas a usos industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | Isenção | — |
+| 1502 90 10 | – – Destinadas a usos industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | Isenção | — |
 | 1502 90 90 | – – Outras | 3,2 | — |
 | 1503 00 | **Estearina solar, óleo de banha de porco, oleoestearina, oleomargarina e óleo de sebo, não emulsionados nem misturados, nem preparados de outro modo:** |  |  |
 |  | – Estearina solar e oleoestearina: |  |  |
-| 1503 00 11 | – – Destinados a usos industriais [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | Isenção | — |
+| 1503 00 11 | – – Destinados a usos industriais [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | Isenção | — |
 | 1503 00 19 | – – Outros | 5,1 | — |
-| 1503 00 30 | – Óleo de sebo, destinado a usos industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | Isenção | — |
+| 1503 00 30 | – Óleo de sebo, destinado a usos industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | Isenção | — |
 | 1503 00 90 | – Outros | 6,4 | — |
 | 1504 | **Gorduras, óleos e respetivas frações, de peixes ou de mamíferos marinhos, mesmo refinados, mas não quimicamente modificados:** |  |  |
 | 1504 10 | – **Óleos de fígados de peixes e respetivas frações:** |  |  |
 | 1504 10 10 | – – De teor em vitamina A inferior ou igual a 2 500 unidades internacionais, por grama | 3,8 | — |
 |  | – – Outros: |  |  |
 | 1504 10 91 | – – – De alabotes | Isenção | — |
-| 1504 10 99 | – – – Outros | 3,8 [(^2^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0075) | — |
+| 1504 10 99 | – – – Outros | 3,8 [(^2^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0075) | — |
 | 1504 20 | – **Gorduras e óleos de peixe e respetivas frações, exceto óleos de fígados:** |  |  |
 | 1504 20 10 | – – Frações sólidas | 10,9 | — |
 | 1504 20 90 | – – Outros | Isenção | — |
@@ -104,58 +104,58 @@ b) *Os resíduos provenientes do tratamento das matérias gordas com óleos cujo
 | 1506 00 00 | **Outras gorduras e óleos animais, e respetivas frações, mesmo refinados, mas não quimicamente modificados** | Isenção | — |
 | 1507 | **Óleo de soja e respetivas frações, mesmo refinados, mas não quimicamente modificados:** |  |  |
 | 1507 10 | – **Óleo em bruto, mesmo degomado:** |  |  |
-| 1507 10 10 | – – Destinado a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 3,2 | — |
+| 1507 10 10 | – – Destinado a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 3,2 | — |
 | 1507 10 90 | – – Outro | 6,4 | — |
 | 1507 90 | – **Outros:** |  |  |
-| 1507 90 10 | – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 5,1 | — |
+| 1507 90 10 | – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 5,1 | — |
 | 1507 90 90 | – – Outros | 9,6 | — |
 | 1508 | **Óleo de amendoim e respetivas frações, mesmo refinados, mas não quimicamente modificados:** |  |  |
 | 1508 10 | – **Óleo em bruto:** |  |  |
-| 1508 10 10 | – – Destinado a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | Isenção | — |
+| 1508 10 10 | – – Destinado a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | Isenção | — |
 | 1508 10 90 | – – Outro | 6,4 | — |
 | 1508 90 | – **Outros:** |  |  |
-| 1508 90 10 | – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 5,1 | — |
+| 1508 90 10 | – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 5,1 | — |
 | 1508 90 90 | – – Outros | 9,6 | — |
 | 1509 | **Azeite de oliveira (oliva) e respetivas frações, mesmo refinados, mas não quimicamente modificados:** |  |  |
-| 1509 20 00 | – **Azeite de oliveira (oliva) virgem extra** [(^3^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0076) | 124,5 €/100 kg/net | — |
-| 1509 30 00 | – **Azeite de oliveira (oliva) virgem** [(^3^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0076) | 124,5 €/100 kg/net | — |
+| 1509 20 00 | – **Azeite de oliveira (oliva) virgem extra** [(^3^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0076) | 124,5 €/100 kg/net | — |
+| 1509 30 00 | – **Azeite de oliveira (oliva) virgem** [(^3^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0076) | 124,5 €/100 kg/net | — |
 | 1509 40 00 | – **Outros azeites de oliveira (oliva) virgens** | 122,6 €/100 kg/net | — |
-| 1509 90 00 | – **Outros** [(^3^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0076) | 134,6 €/100 kg/net | — |
+| 1509 90 00 | – **Outros** [(^3^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0076) | 134,6 €/100 kg/net | — |
 | 1510 | **Outros óleos e respetivas frações, obtidos exclusivamente a partir de azeitonas, mesmo refinados, mas não quimicamente modificados, e misturas desses óleos ou frações com óleos ou frações da posição 1509:** |  |  |
 | 1510 10 00 | – **Óleo de bagaço de azeitona em bruto** | 110,2 €/100 kg/net | — |
 | 1510 90 00 | – **Outros** | 160,3 €/100 kg/net | — |
 | 1511 | **Óleo de palma (dendê) e respetivas frações, mesmo refinados, mas não quimicamente modificados:** |  |  |
 | 1511 10 | – **Óleo em bruto:** |  |  |
-| 1511 10 10 | – – Destinado a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | Isenção | — |
+| 1511 10 10 | – – Destinado a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | Isenção | — |
 | 1511 10 90 | – – Outro | 3,8 | — |
 | 1511 90 | – **Outros:** |  |  |
 |  | – – Frações sólidas: |  |  |
 | 1511 90 11 | – – – Apresentadas em embalagens imediatas de conteúdo líquido de 1 kg ou menos | 12,8 | — |
 | 1511 90 19 | – – – Apresentadas de outro modo | 10,9 | — |
 |  | – – Outros: |  |  |
-| 1511 90 91 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 5,1 | — |
+| 1511 90 91 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 5,1 | — |
 | 1511 90 99 | – – – Outros | 9 | — |
 | 1512 | **Óleos de girassol, de cártamo ou de algodão, e respetivas frações, mesmo refinados, mas não quimicamente modificados:** |  |  |
 |  | – **Óleos de girassol ou de cártamo, e respetivas frações:** |  |  |
 | 1512 11 | – – **Óleos em bruto:** |  |  |
-| 1512 11 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 3,2 | — |
+| 1512 11 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 3,2 | — |
 |  | – – – Outros: |  |  |
 | 1512 11 91 | – – – – De girassol | 6,4 | — |
 | 1512 11 99 | – – – – De cártamo | 6,4 | — |
 | 1512 19 | – – **Outros:** |  |  |
-| 1512 19 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 5,1 | — |
+| 1512 19 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 5,1 | — |
 | 1512 19 90 | – – – Outros | 9,6 | — |
 |  | – **Óleo de algodão e respetivas frações:** |  |  |
 | 1512 21 | – – **Óleo em bruto, mesmo desprovido de gossipol:** |  |  |
-| 1512 21 10 | – – – Destinado a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 3,2 | — |
+| 1512 21 10 | – – – Destinado a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 3,2 | — |
 | 1512 21 90 | – – – Outro | 6,4 | — |
 | 1512 29 | – – **Outros:** |  |  |
-| 1512 29 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 5,1 | — |
+| 1512 29 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 5,1 | — |
 | 1512 29 90 | – – – Outros | 9,6 | — |
 | 1513 | **Óleos de coco (copra), de amêndoa de palma (palmiste) (coconote) ou de babaçu, e respetivas frações, mesmo refinados, mas não quimicamente modificados:** |  |  |
 |  | – **Óleo de coco (copra) e respetivas frações:** |  |  |
 | 1513 11 | – – **Óleo em bruto:** |  |  |
-| 1513 11 10 | – – – Destinado a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 2,5 | — |
+| 1513 11 10 | – – – Destinado a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 2,5 | — |
 |  | – – – Outro: |  |  |
 | 1513 11 91 | – – – – Apresentado em embalagens imediatas de conteúdo líquido de 1 kg ou menos | 12,8 | — |
 | 1513 11 99 | – – – – Apresentado de outro modo | 6,4 | — |
@@ -164,13 +164,13 @@ b) *Os resíduos provenientes do tratamento das matérias gordas com óleos cujo
 | 1513 19 11 | – – – – Apresentadas em embalagens imediatas de conteúdo líquido de 1 kg ou menos | 12,8 | — |
 | 1513 19 19 | – – – – Apresentadas de outro modo | 10,9 | — |
 |  | – – – Outros: |  |  |
-| 1513 19 30 | – – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 5,1 | — |
+| 1513 19 30 | – – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 5,1 | — |
 |  | – – – – Outros: |  |  |
 | 1513 19 91 | – – – – – Apresentados em embalagens imediatas de conteúdo líquido de 1 kg ou menos | 12,8 | — |
 | 1513 19 99 | – – – – – Apresentados de outro modo | 9,6 | — |
 |  | – **Óleos de amêndoa de palma (palmiste) (coconote) ou de babaçu, e respetivas frações:** |  |  |
 | 1513 21 | – – **Óleos em bruto:** |  |  |
-| 1513 21 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 3,2 | — |
+| 1513 21 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 3,2 | — |
 |  | – – – Outros: |  |  |
 | 1513 21 30 | – – – – Apresentados em embalagens imediatas de conteúdo líquido de 1 kg ou menos | 12,8 | — |
 | 1513 21 90 | – – – – Apresentados de outro modo | 6,4 | — |
@@ -179,56 +179,56 @@ b) *Os resíduos provenientes do tratamento das matérias gordas com óleos cujo
 | 1513 29 11 | – – – – Apresentadas em embalagens imediatas de conteúdo líquido de 1 kg ou menos | 12,8 | — |
 | 1513 29 19 | – – – – Apresentadas de outro modo | 10,9 | — |
 |  | – – – Outros: |  |  |
-| 1513 29 30 | – – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 5,1 | — |
+| 1513 29 30 | – – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 5,1 | — |
 |  | – – – – Outros: |  |  |
 | 1513 29 50 | – – – – – Apresentados em embalagens imediatas de conteúdo líquido de 1 kg ou menos | 12,8 | — |
 | 1513 29 90 | – – – – – Apresentados de outro modo | 9,6 | — |
 | 1514 | **Óleos de nabo silvestre, de colza ou de mostarda, e respetivas frações, mesmo refinados, mas não quimicamente modificados:** |  |  |
 |  | – **Óleos de nabo silvestre ou de colza com baixo teor de ácido erúcico, e respetivas frações:** |  |  |
 | 1514 11 | – – **Óleos em bruto:** |  |  |
-| 1514 11 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 3,2 | — |
+| 1514 11 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 3,2 | — |
 | 1514 11 90 | – – – Outros | 6,4 | — |
 | 1514 19 | – – **Outros:** |  |  |
-| 1514 19 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 5,1 | — |
+| 1514 19 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 5,1 | — |
 | 1514 19 90 | – – – Outros | 9,6 | — |
 |  | – **Outros:** |  |  |
 | 1514 91 | – – **Óleos em bruto:** |  |  |
-| 1514 91 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 3,2 | — |
+| 1514 91 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 3,2 | — |
 | 1514 91 90 | – – – Outros | 6,4 | — |
 | 1514 99 | – – **Outros:** |  |  |
-| 1514 99 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 5,1 | — |
+| 1514 99 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 5,1 | — |
 | 1514 99 90 | – – – Outros | 9,6 | — |
 | 1515 | **Outras gorduras e óleos vegetais (incluindo o óleo de jojoba) ou de origem microbiana e respetivas frações, fixos, mesmo refinados, mas não quimicamente modificados:** |  |  |
 |  | – **Óleo de linhaça (sementes de linho) e respetivas frações:** |  |  |
 | 1515 11 00 | – – **Óleo em bruto** | 3,2 | — |
 | 1515 19 | – – **Outros:** |  |  |
-| 1515 19 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 5,1 | — |
+| 1515 19 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 5,1 | — |
 | 1515 19 90 | – – – Outros | 9,6 | — |
 |  | – **Óleo de milho e respetivas frações:** |  |  |
 | 1515 21 | – – **Óleo em bruto:** |  |  |
-| 1515 21 10 | – – – Destinado a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 3,2 | — |
+| 1515 21 10 | – – – Destinado a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 3,2 | — |
 | 1515 21 90 | – – – Outro | 6,4 | — |
 | 1515 29 | – – **Outros:** |  |  |
-| 1515 29 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 5,1 | — |
+| 1515 29 10 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 5,1 | — |
 | 1515 29 90 | – – – Outros | 9,6 | — |
 | 1515 30 | – **Óleo de rícino (mamona) e respetivas frações:** |  |  |
-| 1515 30 10 | – – Destinado à produção do ácido amino-undecanóico, para fabricação de fibras sintéticas ou de plástico [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | Isenção | — |
+| 1515 30 10 | – – Destinado à produção do ácido amino-undecanóico, para fabricação de fibras sintéticas ou de plástico [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | Isenção | — |
 | 1515 30 90 | – – Outros | 5,1 | — |
 | 1515 50 | – **Óleo de gergelim (sésamo) e respetivas frações:** |  |  |
 |  | – – Óleo em bruto: |  |  |
-| 1515 50 11 | – – – Destinado a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 3,2 | — |
+| 1515 50 11 | – – – Destinado a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 3,2 | — |
 | 1515 50 19 | – – – Outro | 6,4 | — |
 |  | – – Outros: |  |  |
-| 1515 50 91 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 5,1 | — |
+| 1515 50 91 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 5,1 | — |
 | 1515 50 99 | – – – Outros | 9,6 | — |
 | 1515 60 | – **Gorduras e óleos de origem microbiana e respetivas frações:** |  |  |
 |  | – – Óleo em bruto: |  |  |
-| 1515 60 11 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 3,2 | — |
+| 1515 60 11 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 3,2 | — |
 |  | – – – Outros: |  |  |
 | 1515 60 51 | – – – – Concretos, apresentados em embalagens imediatas de conteúdo líquido de 1 kg ou menos | 12,8 | — |
 | 1515 60 59 | – – – – Concretos, apresentados de outro modo; fluidos | 6,4 | — |
 |  | – – Outros: |  |  |
-| 1515 60 60 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 5,1 | — |
+| 1515 60 60 | – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 5,1 | — |
 |  | – – – Outros: |  |  |
 | 1515 60 91 | – – – – Concretos, apresentados em embalagens imediatas de conteúdo líquido de 1 kg ou menos | 12,8 | — |
 | 1515 60 99 | – – – – Concretos, apresentados de outro modo; fluidos | 9,6 | — |
@@ -236,19 +236,19 @@ b) *Os resíduos provenientes do tratamento das matérias gordas com óleos cujo
 | 1515 90 11 | – – Óleo de tungue; óleo de jojoba, de oiticica; cera de mirica e cera do Japão; respetivas frações | Isenção | — |
 |  | – – Óleo de sementes de tabaco e respetivas frações: |  |  |
 |  | – – – Óleo em bruto: |  |  |
-| 1515 90 21 | – – – – Destinado a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | Isenção | — |
+| 1515 90 21 | – – – – Destinado a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | Isenção | — |
 | 1515 90 29 | – – – – Outro | 6,4 | — |
 |  | – – – Outros: |  |  |
-| 1515 90 31 | – – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | Isenção | — |
+| 1515 90 31 | – – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | Isenção | — |
 | 1515 90 39 | – – – – Outros | 9,6 | — |
 |  | – – Outros óleos e respetivas frações: |  |  |
 |  | – – – Óleos em bruto: |  |  |
-| 1515 90 40 | – – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 3,2 | — |
+| 1515 90 40 | – – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 3,2 | — |
 |  | – – – – Outros: |  |  |
 | 1515 90 51 | – – – – – Concretos, apresentados em embalagens imediatas de conteúdo líquido de 1 kg ou menos | 12,8 | — |
 | 1515 90 59 | – – – – – Concretos, apresentados de outro modo; fluidos | 6,4 | — |
 |  | – – – Outros: |  |  |
-| 1515 90 60 | – – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 5,1 | — |
+| 1515 90 60 | – – – – Destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 5,1 | — |
 |  | – – – – Outros: |  |  |
 | 1515 90 91 | – – – – – Concretos, apresentados em embalagens imediatas de conteúdo líquido de 1 kg ou menos | 12,8 | — |
 | 1515 90 99 | – – – – – Concretos, apresentados de outro modo; fluidos | 9,6 | — |
@@ -261,7 +261,7 @@ b) *Os resíduos provenientes do tratamento das matérias gordas com óleos cujo
 |  | – – Outros: |  |  |
 | 1516 20 91 | – – – Apresentados em embalagens imediatas de conteúdo líquido de 1 kg ou menos | 12,8 | — |
 |  | – – – Apresentados de outro modo: |  |  |
-| 1516 20 95 | – – – – Óleos de nabo silvestre, de colza, de linhaça, de girassol, de *illipé*, de *karité*, de Makoré, de *touloucouná* ou de babaçu, destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074) | 5,1 | — |
+| 1516 20 95 | – – – – Óleos de nabo silvestre, de colza, de linhaça, de girassol, de *illipé*, de *karité*, de Makoré, de *touloucouná* ou de babaçu, destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074) | 5,1 | — |
 |  | – – – – Outros: |  |  |
 | 1516 20 96 | – – – – – Óleos de amendoim, de algodão, de soja ou de girassol; outros óleos com um teor de ácidos gordos (graxos) livres inferior a 50 %, em peso, e com exclusão dos óleos de palmiste, de *illipé*, de coco, de nabo silvestre, de colza e de copaíba | 9,6 | — |
 | 1516 20 98 | – – – – – Outros | 10,9 | — |
@@ -280,13 +280,13 @@ b) *Os resíduos provenientes do tratamento das matérias gordas com óleos cujo
 | 1517 90 99 | – – – Outros | 16 | — |
 | 1518 00 | **Gorduras e óleos animais, vegetais ou de origem microbiana e respetivas frações, cozidos, oxidados, desidratados, sulfurados, soprados (aerados), estandolizados ou modificados quimicamente por qualquer outro processo, com exclusão dos da posição 1516; misturas ou preparações não alimentícias, de gorduras ou de óleos animais, vegetais ou de origem microbiana ou de frações de diferentes gorduras ou óleos do presente Capítulo, não especificadas nem compreendidas noutras posições:** |  |  |
 | 1518 00 10 | – Linoxina | 7,7 | — |
-|  | – Óleos vegetais fixos, fluidos, misturados, destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0074): |  |  |
+|  | – Óleos vegetais fixos, fluidos, misturados, destinados a usos técnicos ou industriais, exceto fabricação de produtos para alimentação humana [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0074): |  |  |
 | 1518 00 31 | – – Em bruto | 3,2 | — |
 | 1518 00 39 | – – Outros | 5,1 | — |
 |  | – Outros: |  |  |
 | 1518 00 91 | – – Gorduras e óleos animais, vegetais ou de origem microbiana e respetivas frações, cozidos, oxidados, desidratados, sulfurados, soprados (aerados), estandolizados ou modificados quimicamente por qualquer outro processo, com exclusão dos da posição 1516 | 7,7 | — |
 |  | – – Outros: |  |  |
-| 1518 00 95 | – – – Misturas e preparações não alimentícias de gorduras e óleos animais ou de gorduras e óleos animais, vegetais ou de origem microbiana e respetivas frações | 2 | — |
+| 1518 00 95 | – – – [**►C63**](http://publications.europa.eu/resource/celex/32022R1998R%2801%29) Misturas e preparações não alimentícias de gorduras e óleos animais, ou de gorduras e óleos animais e vegetais ou de origem microbiana e respetivas frações**◄** | 2 | — |
 | 1518 00 99 | – – – Outros | 7,7 | — |
 | [1519 ] |  |  |  |
 | 1520 00 00 | **Glicerol em bruto; águas e lixívias, glicéricas** | Isenção | — |

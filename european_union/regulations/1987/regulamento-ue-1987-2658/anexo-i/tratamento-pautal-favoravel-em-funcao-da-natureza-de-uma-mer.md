@@ -27,7 +27,7 @@ A desnaturação de mercadorias impróprias para alimentação ou desnaturadas c
 | N.º de ordem | Código NC | Designação das mercadorias | Desnaturante |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | Denominação | Quantidade mínima (em g) a empregar por 100 kg do produto a desnaturar |  |  |
-|  |  |  | Denominação química ou descrição | Denominação usual | CI [(^1^)](http://publications.europa.eu/resource/cellar/36f721c2-9d7a-11ed-b508-01aa75ed71a1.0023.02/DOC_2#E0247) |  |
+|  |  |  | Denominação química ou descrição | Denominação usual | CI [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0245) |  |
 | (1) | (2) | (3) | (4) | (4) | (4) | (5) |
 | 3 | 2501 00 | Sal (incluindo o sal de mesa e o sal desnaturado) e cloreto de sódio puro, mesmo em solução aquosa ou adicionados de agentes antiaglomerantes ou de agentes que assegurem uma boa fluidez; água do mar | Sal sódico de 4-sulfobenzenoazoresorcinol ou ácido 2,4-di-hidroxiazobenzo-4-sulfónico (cor: amarelo) | Crisoína S | 14270 | 6 |
 |  |  | – Sal (incluindo o sal de mesa e o sal desnaturado) e cloreto de sódio puro, mesmo em solução aquosa ou adicionados de agentes antiaglomerantes ou de agentes que assegurem uma boa fluidez: | Sal dissódico do ácido 1-(4-sulfo-1-fenilazo)-4-aminobenzeno-5-sulfónico (cor: amarelo) | Amarelo sólido | 13015 | 6 |
