@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2022-08-18 | Resolução do Conselho de Ministros n.º 71/2022 |
+| 2023-06-17 | Declaração de Retificação n.º 14/2023 |
