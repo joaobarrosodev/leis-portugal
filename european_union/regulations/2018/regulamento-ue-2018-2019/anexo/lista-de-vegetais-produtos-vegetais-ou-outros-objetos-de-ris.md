@@ -30,7 +30,7 @@ ex 06 02 *Cornus* L.
 
 ex 06 02 [**►M6**](http://publications.europa.eu/resource/celex/32022R0230) *Corylus* L., com exceção de vegetais para plantação de *Corylus avellana* L. ou *Corylus colurna* L. originários da Sérvia**◄**
 
-ex 06 02 *Crataegus* L.
+ex 06 02 [**►M15**](http://publications.europa.eu/resource/celex/32023R1174) *Crataegus* L., com exceção dos vegetais para plantação de *Crataegus monogyna*, com um máximo de 15 anos, com um diâmetro máximo de 13 cm na base do caule, originários do Reino Unido**◄**
 
 ex 06 02 *Diospyros* L.
 

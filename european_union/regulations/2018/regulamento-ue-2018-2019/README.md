@@ -28,3 +28,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-10-17 | REGULAMENTO DE EXECUÇÃO (UE) 2022/1942 |
 | 2023-01-27 | REGULAMENTO DE EXECUÇÃO (UE) 2023/158 |
 | 2023-03-22 | REGULAMENTO DE EXECUÇÃO (UE) 2023/446 |
+| 2023-06-19 | REGULAMENTO DE EXECUÇÃO (UE) 2023/1174 |
