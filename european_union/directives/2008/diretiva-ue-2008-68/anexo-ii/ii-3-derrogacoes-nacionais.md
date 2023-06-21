@@ -4,17 +4,13 @@ Derrogações para os Estados-Membros, relativas ao transporte de mercadorias pe
 
 Numeração das derrogações: RA-a/bi/bii-EM-nn
 
-| RA | = | caminho de-ferro |
-| --- | --- | --- |
+**RA** = caminho de-ferro
 
-| a/bi/bii | = | artigo 6.º, n.º 2, alínea a) ou alínea b) i)/ii) |
-| --- | --- | --- |
+**a/bi/bii** = artigo 6.º, n.º 2, alínea a) ou alínea b) i)/ii)
 
-| EM | = | Designação abreviada do Estado-Membro |
-| --- | --- | --- |
+**EM** = Designação abreviada do Estado-Membro
 
-| nn | = | Número de ordem |
-| --- | --- | --- |
+**nn** = Número de ordem
 
 Assunto: Autorização de embalagem combinada.
 
@@ -106,7 +102,7 @@ Teor da legislação nacional: Transporte local de mercadorias com o n.º ONU 13
 
 Referência inicial à legislação nacional: *Ausnahme Eisenbahn-Bundesamt E 1/92*
 
-*Data de vencimento: 30 de janeiro de 2025*
+Data de vencimento: 30 de janeiro de 2025
 
 Assunto: Transporte de resíduos perigosos para instalações de eliminação.
 
@@ -136,18 +132,6 @@ Observações: As disposições do anexo II, secção II.1, subsecções 6.1.5.2
 
 Data de vencimento: 30 de junho de 2027
 
-Assunto: Transporte local de cianeto de hidrogénio estabilizado, líquido (ONU 1051), com 1 % ou menos de água em massa, em vagões-cisterna, em derrogação ao disposto no anexo II, secção II.1, ponto 1, da Diretiva 2008/68/CE.
-
-Referência ao anexo II, secção II.1, da Diretiva 2008/68/CE: 3.2, 4.3.2.1.1.
-
-Teor do anexo da diretiva: Interdição de transportar cianeto de hidrogénio estabilizado, líquido (ONU 1051), com 1 % ou menos de água em massa, em vagões-cisterna (cisternas RID).
-
-Teor da legislação nacional: Transporte local por caminho de ferro, em itinerários predefinidos, integrado num processo industrial específico e objeto de um controlo rigoroso, em condições claramente estabelecidas. O transporte é efetuado em vagões-cisterna especificamente licenciados para o efeito e cuja construção e equipamento são adaptados em permanência em conformidade com as prescrições de segurança mais recentes. A operação de transporte é regulada de forma pormenorizada por disposições de segurança operacional adicionais, com o acordo das autoridades competentes em matéria de segurança e de emergências, e monitorizada pelas autoridades de fiscalização competentes.
-
-Referência original às disposições nacionais: *Ausnahmezulassung Eisenbahn-Bundesamt E 1/97*
-
-Data de vencimento: 1 de janeiro de 2023
-
 Assunto: Transporte local, em vagões, em itinerários predefinidos, de mercadorias com o n.º ONU 1402 (carboneto de cálcio), grupo de embalagem I, em contentores.
 
 Referência ao anexo II, secção II.1, da Diretiva 2008/68/CE: 3.2, 7.3.1.1.
@@ -158,4 +142,4 @@ Teor da legislação nacional: Transporte local por caminho de ferro de mercador
 
 Referência inicial à legislação nacional: *Ausnahme Eisenbahn-Bundesamt E 3/10*
 
-Data de vencimento: 15 de janeiro de 2024
+Data de vencimento: 30 de junho de 2027

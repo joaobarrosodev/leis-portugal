@@ -4,19 +4,15 @@ Derrogações para os Estados-Membros, relativas ao transporte de mercadorias pe
 
 Numeração das derrogações: RO-a/bi/bii-EM-nn
 
-| RO | = | Estrada |
-| --- | --- | --- |
+RO = Estrada
 
-| A/bi/bii | = | artigo 6.º, n.º 2, alínea a) ou alínea b) i)/ii) |
-| --- | --- | --- |
+A/bi/bii = artigo 6.º, n.º 2, alínea a) ou alínea b) i)/ii)
 
-| EM | = | Designação abreviada do Estado-Membro |
-| --- | --- | --- |
+EM = Designação abreviada do Estado-Membro
 
-| nn | = | Número de ordem |
-| --- | --- | --- |
+nn = Número de ordem
 
-Assunto: Transporte de embalagens vazias, por limpar, que contiveram produtos de diferentes classes.
+***Assunto: Transporte de embalagens vazias, por limpar, que contiveram produtos de diferentes classes.***
 
 Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: 5.4.1.1.6.
 
@@ -40,7 +36,7 @@ A Diretiva 2002/96/CE (relativa aos resíduos de equipamentos elétricos e eletr
 
 Nos pontos de recolha são disponibilizadas embalagens metálicas com capacidade máxima para 1 000 detetores de fumo. As embalagens contendo esses detetores podem ser transportadas juntamente com outros resíduos para uma unidade de armazenagem intermédia ou para uma instalação de tratamento. A embalagem deve levar uma etiqueta contendo a menção «detetores de fumo».
 
-Referência inicial à legislação nacional: *O plano de recolha seletiva de detetores de fumo é uma das condições para a eliminação de equipamentos homologados previstas no artigo 3.1.d.2 do Decreto Real de 20 de julho de 2001: regulamentação geral em matéria de proteção contra as radiações.*
+Referência inicial à legislação nacional: *O plano de recolha seletiva de detetores de fumo é uma das condições para a eliminação de equipamentos homologados previstas no artigo 3.1.d.2 do Decreto Real de 20 de Julho de 2001: regulamentação geral em matéria de proteção contra as radiações.*
 
 Observações: Trata-se de uma derrogação necessária para permitir a recolha seletiva dos detetores iónicos de fumo usados.
 
@@ -94,7 +90,7 @@ Teor do anexo da diretiva: Disposições relativas à embalagem em comum e ao ca
 
 Teor da legislação nacional: As mercadorias com os n.^os^ ONU 0431 e 0503 podem ser carregadas conjuntamente com certas mercadorias perigosas (produtos de construção automóvel) em determinadas quantidades, indicadas na isenção. O valor 1 000 (comparável ao do ponto 1.1.3.6.4) não deve ser excedido.
 
-Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung — GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350); Derrogação 28.*
+Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung — GGAV 2002 vom 6.11.2002 (BGBl. IS. 4350); Derrogação 28.*
 
 Observações: A isenção é necessária para possibilitar a entrega rápida de componentes de segurança para automóveis em resposta à procura local. Dada a grande variedade de gamas, o armazenamento destes produtos em oficinas locais não é prática corrente.
 
@@ -118,7 +114,7 @@ Data de vencimento: 30 de junho de 2027
 
 Assunto: Transporte de calibradores e depósitos de combustível (vazios, por limpar).
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Disposições aplicáveis aos n.^os^ ONU 1 202, 1 203 e 1 223.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Disposições aplicáveis aos n.^os^ ONU 1202, 1203 e 1223.
 
 Teor do anexo da diretiva: Embalagem, marcação, documentação, instruções de transporte e movimentação, instruções para as tripulações dos veículos.
 
@@ -138,7 +134,7 @@ Teor do anexo da diretiva: Interdição de embalagem combinada.
 
 Teor da legislação nacional: Classes 1.4S, 2, 3 e 6.1; autorização de embalagem combinada de objetos da classe 1.4S (cartuchos para armas de pequeno calibre), aerossóis (classe 2) e produtos de limpeza e tratamento das classes 3 e 6.1 (n.^os^ ONU indicados) como conjuntos para venda em embalagens combinadas do grupo de embalagem II, em pequenas quantidades.
 
-Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung — GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350); Derrogação 21.*
+Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung — GGAV 2002 vom 6.11.2002 (BGBl. IS. 4350); Derrogação 21.*
 
 Observações: 30*, 30a, 30b, 30c, 30d, 30e, 30f e 30g na lista.
 
@@ -180,7 +176,7 @@ Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Subsecção 1.1.4.
 
 Teor do anexo da diretiva: Prescrições aplicáveis às operações de transporte multimodal que incluem um segmento marítimo e à utilização, construção e ensaio de garrafas e tambores para gases sob pressão da classe 2 do ADR.
 
-Teor da legislação nacional: As prescrições dos capítulos 4.1 e 6.2 não se aplicam às garrafas e tambores que contêm gases sob pressão da classe 2, na condição de tais garrafas e tambores sob pressão: i) terem sido construídos e ensaiados em conformidade com o Código IMDG; ii) serem utilizados em conformidade com o Código IMDG; iii) terem sido entregues ao distribuidor via uma operação de transporte multimodal, incluindo um segmento marítimo; iv) serem entregues pelo destinatário do transporte multimodal (a que se refere a alínea iii)) ao utilizador final via uma única operação de transporte, concluída no mesmo dia; v) não voltarem a ser enchidos no país e serem devolvidos nominalmente vazios ao país de origem da operação de transporte multimodal [a que se refere a alínea iii)]; e vi) se destinarem à distribuição local, em pequenas quantidades, no território irlandês.
+Teor da legislação nacional: As prescrições dos capítulos 4.1 e 6.2 não se aplicam às garrafas e tambores que contêm gases sob pressão da classe 2, na condição de tais garrafas e tambores sob pressão: i) terem sido construídos e ensaiados em conformidade com o Código IMDG; ii) serem utilizados em conformidade com o Código IMDG; iii) terem sido entregues ao distribuidor via uma operação de transporte multimodal, incluindo um segmento marítimo; iv) serem entregues pelo destinatário do transporte multimodal (a que se refere a subalínea iii)) ao utilizador final via uma única operação de transporte, concluída no mesmo dia; v) não voltarem a ser enchidos no país e serem devolvidos nominalmente vazios ao país de origem da operação de transporte multimodal [a que se refere a alínea iii)]; e vi) se destinarem à distribuição local, em pequenas quantidades, no território irlandês.
 
 Referência inicial à legislação nacional: *«Carriage of Dangerous Goods by Road Regulations, 2004» – Proposta de alteração.*
 
@@ -202,7 +198,7 @@ Observações: O transporte de pequenas quantidades de dispositivos pirotécnico
 
 Data de vencimento: 30 de junho de 2027
 
-Assunto: Adoção da *RO-a-HU-2*.
+Assunto: Adoção da derrogação **RO-a-HU-2**.
 
 Referência inicial à legislação nacional: -
 
@@ -272,7 +268,7 @@ Teor do anexo da diretiva: Disposições gerais, classificação, disposições 
 
 Teor da legislação nacional: As amostras de substâncias químicas, misturas e artigos que contenham mercadorias perigosas e sejam transportadas para análise no quadro da atividade de fiscalização do mercado devem ser acondicionadas em embalagens combinadas e cumprir as regras relativas às quantidades máximas para a embalagem interior, de acordo com o tipo de mercadorias perigosas em causa. A embalagem exterior deve satisfazer as prescrições para as caixas de plástico sólidas (4H2, anexo I, secção I.1, capítulo 6.1, da Diretiva 2008/68/CE). A embalagem exterior deve ostentar a marcação prevista no anexo I, secção I.1, subsecção 3.4.7, da Diretiva 2008/68/CE e incluir o texto «amostras para análise» (em inglês: «Samples for analysis» e em francês: «Echantillons destinés à l’analyse»). Se forem cumpridas estas disposições, o transporte não está sujeito às disposições do anexo I, secção I.1, da Diretiva 2008/68/CE.
 
-Referência inicial à legislação nacional: *Arrêté du 12 décembre 2012 modifiant l’arrêté du 29 mai 2009 relatif aux transports de marchandises dangereuses par voies terrestres.*
+Referência inicial à legislação nacional: *Arrêté du 12 décembre 2012 modifiant l’arrêté du 29 mai 2009 relatif aux transports de marchandises dangereuses par voies terrestres*
 
 Observações: A isenção prevista no anexo I, secção I.1, subsecção 1.1.3, da Diretiva 2008/68/CE não se aplica ao transporte de amostras de mercadorias perigosas para análise colhidas pelas autoridades competentes ou por terceiros em seu nome. Para assegurar a fiscalização efetiva do mercado, a França introduziu um procedimento baseado no sistema aplicável às quantidades limitadas, de modo a garantir a segurança do transporte de amostras que contêm mercadorias perigosas. Como nem sempre é possível aplicar as disposições do quadro A, a quantidade máxima para a embalagem interior foi definida de uma forma mais funcional.
 
@@ -330,7 +326,7 @@ Referência inicial à legislação nacional: *«Gefahrgutbeförderungsverordnun
 
 Data de vencimento: 30 de junho de 2028
 
-Assunto: Adoção da derrogação *RO-a-HU-2*
+Assunto: Adoção da derrogação **RO-a-HU-2**
 
 Referência inicial à legislação nacional: *Deliberação n.º 2053/2015, de 9 de novembro de 2015*
 
@@ -406,7 +402,7 @@ Observações: Esta regulamentação pode ser aplicada ao transporte de pequenas
 
 Data de vencimento: 31 de dezembro de 2028
 
-Assunto: Adoção da derrogação *RO-bi-SE-5*
+Assunto: Adoção da derrogação **RO-bi-SE-5**
 
 Referência inicial à legislação nacional: *Derrogação 01-2004*
 
@@ -428,7 +424,7 @@ Teor da legislação nacional: A proibição da abertura de volumes é derrogada
 
 Referência inicial à legislação nacional: *Arrêté royal relatif au transport de marchandises dangereuses par route*
 
-Observações: Se tomada à letra, a proibição constante do anexo, tal como formulada, poderia criar sérios problemas ao setor retalhista.
+Observações: Se tomada à letra, a proibição constante do anexo, tal como foi formulada, poderia criar sérios problemas ao setor retalhista.
 
 Data de vencimento: 31 de dezembro de 2028
 
@@ -472,7 +468,7 @@ Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: 6.2.3.4 a 6.2.3.9.
 
 Teor do anexo da diretiva: as garrafas de gás devem ser fabricadas e testadas de acordo com o Capítulo 6.2 do ADR
 
-Teor da legislação nacional: As garrafas de gás fabricadas e testadas de acordo com as prescrições do United States Department of Transportation (DOT) podem ser utilizados para o transporte de uma lista limitada de gases, que consta de anexo à derrogação
+Teor da legislação nacional: As garrafas de gás fabricadas e testadas de acordo com as prescrições do *United States Department of Transportation* (DOT) podem ser utilizadas para o transporte de uma lista limitada de gases, que consta de anexo à derrogação
 
 Referência inicial à legislação nacional: *Derrogação BWV01-2017*
 
@@ -524,7 +520,7 @@ Teor da legislação nacional: As mercadorias perigosas recolhidas em habitaçõ
 
 Referência inicial à legislação nacional: *Bekendtgørelse nr. 818 af 28. juni 2011 om vejtransport af farligt gods § 4, stk. 3.(Diploma relativo ao transporte rodoviário de mercadorias perigosas, artigo 4.º, n.º 3).*
 
-Observações: Os gestores de resíduos e as empresas não podem aplicar todas as disposições do anexo I, secção I.1, da Diretiva 2008/68/CE quando os resíduos que podem conter restos de mercadorias perigosas são transportados de habitações e/ou empresas para pontos de recolha de resíduos nas imediações para fins de eliminação. Regra geral, trata-se de embalagens inicialmente transportadas ao abrigo da isenção prevista no anexo I, secção I.1, subsecção 1.1.3.1, alínea c), I.1 da Diretiva 2008/68/CE, e/ou vendidos a retalho. No entanto, a isenção prevista na subsecção 1.1.3.1, alínea c), não se aplica ao transporte para pontos de recolha de resíduos, e as disposições do anexo I, secção I.1, capítulo 3.4, I.1 da Diretiva 2008/68/CE não são apropriadas no caso do transporte de embalagens interiores que contêm resíduos.
+Observações: Os gestores de resíduos e as empresas não podem aplicar todas as disposições do anexo I, secção I.1, da Diretiva 2008/68/CE quando os resíduos que podem conter restos de mercadorias perigosas são transportados de habitações e/ou empresas para pontos de recolha de resíduos nas imediações para fins de eliminação. Regra geral, trata-se de embalagens inicialmente transportadas ao abrigo da isenção prevista no anexo I, secção I.1, subsecção 1.1.3.1, alínea c), da Diretiva 2008/68/CE, e/ou vendidos a retalho. No entanto, a isenção prevista na subsecção 1.1.3.1, alínea c), não se aplica ao transporte para pontos de recolha de resíduos, e as disposições do anexo I, secção I.1, capítulo 3.4, da Diretiva 2008/68/CE não são apropriadas no caso do transporte de embalagens interiores que contêm resíduos.
 
 Data de vencimento: 1 de janeiro de 2025
 
@@ -588,15 +584,11 @@ Teor do anexo da diretiva: Prescrições aplicáveis à utilização de contento
 
 Teor das disposições nacionais: Transporte local de nitroglicerina (ONU 3343) em contentores-cisterna, em distâncias curtas, sob reserva do preenchimento das seguintes condições:
 
-1. **Prescrições aplicáveis aos contentores-cisterna**
-
 1.1. É obrigatório utilizar contentores-cisterna especificamente aprovados para o efeito, que cumpram as prescrições aplicáveis em matéria de construção, equipamento, aprovação do tipo, ensaios, marcação e exploração, constantes do anexo I, secção I.1, capítulo 6.8, da Diretiva 2008/68/CE.
 
 1.2. O mecanismo de fecho do contentor-cisterna deve dispor de um dispositivo de descompressão, com abertura para cima e uma superfície mínima de 135 cm^2^ (132 mm de diâmetro), que ceda a uma pressão interna de 300 kPa (3 bar) acima da pressão normal. Uma vez ativada, a abertura não deverá voltar a fechar-se. Como dispositivo de segurança, é permitido utilizar um ou mais elementos de segurança com atuação similar e superfície de descompressão correspondente. O tipo do dispositivo de segurança deve ter sido submetido a ensaio e aprovado pela autoridade competente.
 
-2. **Rotulagem**
-
-3. **Prescrições relativas à exploração**
+Cada contentor-cisterna deve ostentar em ambos os lados etiquetas de perigo conformes com o modelo 3 constante do anexo I, secção I.1, ponto 5.2.2.2.2, da Diretiva 2008/68/E.
 
 3.1. Durante o transporte devem ser criadas condições para que a nitroglicerina se mantenha uniformemente distribuída no meio estabilizante e não possa ocorrer separação da mistura.
 
@@ -610,7 +602,7 @@ Observações: Estas disposições abrangem o transporte local por estrada, em d
 
 Termo do período de validade: 30 de junho de 2028
 
-Assunto: Adoção da derrogação RO-bi-SE-6
+Assunto: Adoção da derrogação **RO-bi-SE-6**
 
 Referência inicial à legislação nacional: *ƒ 1 Absatz 3 Nummer 1 der Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt (GGVSEB)*
 
@@ -676,11 +668,9 @@ a) entre instalações privativas e outro veículo na proximidade imediata dessa
 
 b) entre duas partes de instalações privativas na proximidade imediata uma da outra, mas que podem estar separadas por uma via pública,
 
-desde que o transporte seja efetuado usando o itinerário mais direto.
-
 Referência inicial à legislação nacional: *European Communities (Carriage of Dangerous Goods by Road and Use of Transportable Pressure Equipment) Regulations 2011 and 2013, regra 56.*
 
-Observações: Podem ocorrer situações em que as mercadorias são transferidas entre duas partes de instalações privativas ou entre instalações privativas e veículos separados por uma via pública. Na aceção comum, esta operação não constitui um transporte de mercadorias perigosas, pelo que não lhe devem ser aplicadas as disposições relativas a este transporte. Ver também derrogações RO-bi-SE-3 e *RO-bi-DK-3*.
+Observações: Podem ocorrer situações em que as mercadorias são transferidas entre duas partes de instalações privativas ou entre instalações privativas e veículos separados por uma via pública. Na aceção comum, esta operação não constitui um transporte de mercadorias perigosas, pelo que não lhe devem ser aplicadas as disposições relativas a este transporte. Ver também derrogações RO-bi-SE-3 e **RO-bi-DK-3**.
 
 Data de vencimento: 30 de junho de 2027
 
@@ -696,11 +686,11 @@ Teor da legislação nacional: Disposição temporária: As cisternas fixas (ve�
 
 2. As cisternas devem satisfazer as prescrições dos pontos 6.8.2.1.28, 6.8.2.2.1 e 6.8.2.2.2.
 
-No campo «Notas» do certificado de matrícula do veículo, deve ser redigido o seguinte: «VÁLIDO ATÉ 30.6.2021.»
+No campo H «Duração da validade» do certificado de matrícula do veículo deve figurar «30.6.2027».
 
 Referência inicial à legislação nacional: *Τεχνικές Προδιαγραφές κατασκευής, εξοπλισμού και ελέγχων των δεξαμενών μεταφοράς συγκεκριμένων κατηγοριών επικινδύνων εμπορευμάτων για σταθερές δεξαμενές (οχήματα-δεξαμενές), αποσυναρμολογούμενες δεξαμενές που βρίσκονται σε κυκλοφορία [prescrições relativas à construção, equipamento, inspeções e ensaios de cisternas fixas (veículos-cisterna) e cisternas desmontáveis em circulação, para algumas categorias de mercadorias perigosas].*
 
-Data de vencimento: 30 de junho de 2023
+Data de vencimento: 30 de junho de 2027
 
 Assunto: Equipamento especial para a distribuição de amoníaco anidro.
 
@@ -738,7 +728,7 @@ Referência inicial à legislação nacional: *Arrêté du 1er juin 2001 relatif
 
 Data de vencimento: 30 de junho de 2027
 
-Assunto: Adoção da derrogação *RO-bi-BE-8*
+Assunto: Adoção da derrogação **RO-bi-BE-8**
 
 Referência inicial à legislação nacional: *Arrêté du 29 mai 2009 modifié relatif aux transports de marchandises dangereuses par voies terrestres.*
 
@@ -789,6 +779,12 @@ Teor da legislação nacional: Disposições relativas ao transporte de pequenas
 Referência inicial à legislação nacional: *Regime para o transporte de resíduos domésticos perigosos, 2015.*
 
 Observações: O regime foi criado para permitir que os particulares e as empresas depositem pequenas quantidades de resíduos químicos num ponto único. Trata-se, por conseguinte, de resíduos como, por exemplo, restos de tintas. O nível de perigo é minimizado pela escolha do meio de transporte, que envolve, nomeadamente, a utilização de elementos especiais e a afixação de avisos «proibido fumar», além de uma luz intermitente amarela, bem visíveis pelo público. A questão crucial é garantir a segurança no transporte. Esta pode ser assegurada, designadamente, transportando os resíduos em embalagens seladas, de modo a prevenir a dispersão ou o risco de entrada ou de acumulação de fumos tóxicos no veículo. O veículo tem incorporados recetáculos adequados para acondicionar as várias categorias de resíduos e que oferecem proteção contra os deslocamentos causados pelas manobras ou acidentais, bem como contra a abertura intempestiva. Apesar das pequenas quantidades de resíduos depositadas, o transportador deve dispor de um certificado de capacidade profissional, dada a natureza diversa das matérias em causa. Dada a falta de conhecimento dos particulares quanto aos níveis de perigo associados a estas matérias, devem ser dadas instruções por escrito, conforme especificado no anexo do diploma que estabelece o regime.
+
+Data de vencimento: 30 de junho de 2027
+
+Assunto: Adoção da derrogação RO-bi-SE-4
+
+Referência inicial à legislação nacional: *Wet Vervoer Gevaarlijke Stoffen, VLG*
 
 Data de vencimento: 30 de junho de 2027
 
@@ -846,13 +842,13 @@ Observações: Informação considerada suficiente em caso de transporte naciona
 
 Data de vencimento: 30 de junho de 2027
 
-Assunto: Adoção da derrogação *RO-bi-DE-1*
+Assunto: Adoção da derrogação **RO-bi-DE-1**
 
 Referência inicial à legislação nacional: *Regulamento relativo ao transporte rodoviário de mercadorias perigosas da Agência Finlandesa dos Transportes e Comunicações*
 
 Data de vencimento: 30 de junho de 2027
 
-Assunto: Adoção da derrogação *RO-bi-SE-6*
+Assunto: Adoção da derrogação **RO-bi-SE-6**
 
 Referência inicial à legislação nacional: *Government Decree on a Driving Certificate for Drivers of Vehicles Carrying Dangerous Goods (Decreto governamental sobre um Certificado para condutores de veículos de condução que transportem mercadorias perigosas) (401/2011)*
 
@@ -1042,7 +1038,7 @@ Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Anexo B, 7.2.4, V2
 
 Teor do anexo da diretiva: Disposições para a utilização de veículos EX/II e EX/III.
 
-Teor da legislação nacional: A disposição especial V2 (1) da secção 7.4.2 apenas se aplica ao transporte de artifícios de divertimento com o n.º ONU 335 se a quantidade líquida de matéria explosiva exceder 3 000 kg (4 000 kg com reboque), desde que a afetação a artifícios de divertimento do n.º ONU 335 tenha sido feita de acordo com a tabela de classificação por defeito 2.1.3.5.5 da décima quarta edição revista das recomendações da ONU para o transporte de mercadorias perigosas.
+Teor da legislação nacional: A disposição especial V2 (1) da secção 7.2.4 apenas se aplica ao transporte de artifícios de divertimento com o n.º ONU 335 se a quantidade líquida de matéria explosiva exceder 3 000 kg (4 000 kg com reboque), desde que a afetação a artifícios de divertimento do n.º ONU 335 tenha sido feita de acordo com a tabela de classificação por defeito 2.1.3.5.5 da décima quarta edição revista das recomendações da ONU para o transporte de mercadorias perigosas.
 
 Tal atribuição é feita com o acordo da autoridade competente. Esta afetação deve ser feita com o acordo da autoridade competente e objeto de verificação na unidade de transporte.
 
