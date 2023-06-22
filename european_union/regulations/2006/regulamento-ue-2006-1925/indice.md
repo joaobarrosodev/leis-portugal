@@ -80,14 +80,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a263ddac-85fc-11ed-9887-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 31 de 1.2.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 575/2006 da Comissão (JO L 100 de 8.4.2006, p. 3).
+> ([^1^](http://publications.europa.eu/resource/cellar/20609d55-1a81-11ee-806b-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 31 de 1.2.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 575/2006 da Comissão (JO L 100 de 8.4.2006, p. 3).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a263ddac-85fc-11ed-9887-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 179 de 14.7.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2165/2005 (JO L 345 de 28.12.2005, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/20609d55-1a81-11ee-806b-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 179 de 14.7.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2165/2005 (JO L 345 de 28.12.2005, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a263ddac-85fc-11ed-9887-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 304 de 22.11.2011, p. 18.
+> ([^3^](http://publications.europa.eu/resource/cellar/20609d55-1a81-11ee-806b-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 304 de 22.11.2011, p. 18.
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/a263ddac-85fc-11ed-9887-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Menaquinona essencialmente sob a forma de menaquinona-7 e, em menor grau, menaquinona-6.
+> ([^*1^](http://publications.europa.eu/resource/cellar/20609d55-1a81-11ee-806b-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Menaquinona essencialmente sob a forma de menaquinona-7 e, em menor grau, menaquinona-6.
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/a263ddac-85fc-11ed-9887-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Leveduras enriquecidas em selénio produzidas por fermentação na presença de selenito de sódio como fonte de selénio e contendo, na forma seca tal como é comercializada, 2,5 mg Se/g, no máximo. A espécie orgânica com selénio predominantemente presente na levedura é a selenometionina (entre 60 e 85 % do selénio total extraído do produto). O teor de outros compostos orgânicos com selénio, incluindo a selenocisteína, não deve exceder 10 % do selénio total extraído. Os níveis de selénio inorgânico não devem normalmente exceder 1 % do selénio total extraído.
+> ([^*2^](http://publications.europa.eu/resource/cellar/20609d55-1a81-11ee-806b-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Leveduras enriquecidas em selénio produzidas por fermentação na presença de selenito de sódio como fonte de selénio e contendo, na forma seca tal como é comercializada, 2,5 mg Se/g, no máximo. A espécie orgânica com selénio predominantemente presente na levedura é a selenometionina (entre 60 e 85 % do selénio total extraído do produto). O teor de outros compostos orgânicos com selénio, incluindo a selenocisteína, não deve exceder 10 % do selénio total extraído. Os níveis de selénio inorgânico não devem normalmente exceder 1 % do selénio total extraído.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a263ddac-85fc-11ed-9887-01aa75ed71a1.0019.02/DOC_1#src.E0007)) excluindo extratos de chá verde aquosos que contenham (-)-epigalocatequina-3-galato que, após reconstituição em bebidas, tenham uma composição comparável à das infusões de chá verde tradicionais.
+> ([^4^](http://publications.europa.eu/resource/cellar/20609d55-1a81-11ee-806b-01aa75ed71a1.0019.02/DOC_1#src.E0007)) excluindo extratos de chá verde aquosos que contenham (-)-epigalocatequina-3-galato que, após reconstituição em bebidas, tenham uma composição comparável à das infusões de chá verde tradicionais.
