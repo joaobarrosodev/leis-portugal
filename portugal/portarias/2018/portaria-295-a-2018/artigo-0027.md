@@ -19,3 +19,5 @@ a) Apresentação do programa operacional;
 b) Conteúdo do programa operacional;
 
 c) Aspetos financeiros inerentes ao programa operacional.
+
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 166/2023 - Diário da República n.º 119/2023, Série I de 2023-06-21](https://diariodarepublica.pt/dr/detalhe/portaria/166-2023-214618955), em vigor a partir de 2023-06-22, produz efeitos a partir de 2023-01-01

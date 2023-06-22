@@ -24,4 +24,6 @@ b) Os pareceres prévios de comprovação referidos no n.º 4 do artigo 13.º de
 
 7 - Nos casos previstos no número anterior, são aplicáveis os prazos máximos previstos no n.º 5 do presente artigo, devendo a validação e os pareceres prévios de comprovação ser emitidos até 27 de dezembro de 2019.
 
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 166/2023 - Diário da República n.º 119/2023, Série I de 2023-06-21](https://diariodarepublica.pt/dr/detalhe/portaria/166-2023-214618955), em vigor a partir de 2023-06-22, produz efeitos a partir de 2023-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 306/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/portaria/306-2019-124642995), em vigor a partir de 2019-09-13

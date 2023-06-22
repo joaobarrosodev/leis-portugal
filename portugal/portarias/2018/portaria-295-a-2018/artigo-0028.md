@@ -7,3 +7,5 @@
 a) Cópia da ata da assembleia geral, na qual conste a aprovação das contribuições financeiras de cada um dos membros para o fundo operacional, de modo a demonstrar que as ações são integralmente financiadas através dos fundos operacionais das organizações de produtores associadas;
 
 b) Declaração emitida por cada organização de produtores associada da qual resulte que as ações identificadas no programa operacional não são aplicadas por estas.
+
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 166/2023 - Diário da República n.º 119/2023, Série I de 2023-06-21](https://diariodarepublica.pt/dr/detalhe/portaria/166-2023-214618955), em vigor a partir de 2023-06-22, produz efeitos a partir de 2023-01-01

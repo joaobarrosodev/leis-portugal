@@ -60,7 +60,7 @@
 
 [Artigo 20.º — Exclusão](artigo-0020.md)
 
-[Artigo 21.º — Montante máximo elegível](artigo-0021.md)
+[Artigo 21.º — Prémio de seguro](artigo-0021.md)
 
 [Artigo 22.º — Contrato de seguro](artigo-0022.md)
 
@@ -83,6 +83,10 @@
 [Artigo 29.º — Análise e decisão](artigo-0029.md)
 
 [Artigo 30.º — Alterações dos programas operacionais](artigo-0030.md)
+
+[Artigo 30.º-A — Regras específicas para as alterações do ano em curso](artigo-0030-a.md)
+
+[Artigo 30.º-B — Regras específicas de alteração para o ano seguinte](artigo-0030-b.md)
 
 [Artigo 31.º — Fusões de organizações de produtores](artigo-0031.md)
 
@@ -130,4 +134,4 @@
 
 [Anexo III — Limites das ações e medidas](anexo-iii/anexo.md)
 
-[Anexo IV — Montantes máximos de apoio às retiradas de mercado](anexo-iv/anexo.md)
+[Anexo IV — Montantes de apoio às retiradas de mercado](anexo-iv/anexo.md)
