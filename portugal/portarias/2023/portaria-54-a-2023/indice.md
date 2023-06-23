@@ -24,6 +24,12 @@
 
 ### Capítulo II — Planos zonais agroambientais
 
+[Artigo 10.º — Objetivos](artigo-0010.md)
+
+[Artigo 11.º — Âmbito geográfico de aplicação](artigo-0011.md)
+
+[Artigo 12.º — Montante e limites do apoio](artigo-0012.md)
+
 #### Secção I — Apoio Zonal Peneda-Gerês
 
 [Artigo 13.º — Critérios de elegibilidade](artigo-0013.md)
@@ -80,6 +86,8 @@
 
 ### Capítulo V — Proteção de espécies com estatuto - Superfície Agrícola
 
+[Artigo 33.º — Objetivo](artigo-0033.md)
+
 #### Secção I — Proteção do Lobo-ibérico
 
 [Artigo 34.º — Âmbito geográfico de aplicação](artigo-0034.md)
@@ -111,6 +119,8 @@
 [Artigo 45.º — Montante e limites do apoio](artigo-0045.md)
 
 ### Capítulo VI — Proteção de espécies com estatuto - Silvoambientais
+
+[Artigo 46.º — Objetivo](artigo-0046.md)
 
 #### Secção I — Manutenção de habitats do Lince-ibérico
 
@@ -161,6 +171,8 @@
 [Artigo 65.º — Disposição transitória](artigo-0065.md)
 
 [Artigo 66.º — Entrada em vigor e produção de efeitos](artigo-0066.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Tabela de conversão em cabeças normais (CN)*](anexo-i/anexo.md)
 
