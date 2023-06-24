@@ -12,16 +12,16 @@ b) A homogeneidade quanto ao tipo de cultura, salvaguardando-se a existência de
 
 c) Que o contorno exterior da parcela é fixado de modo a incluir, sem prejuízo do disposto na alínea anterior, a partir da extremidade das linhas de videiras, uma faixa periférica com largura equivalente a metade da largura da entrelinha até ao limite físico do terreno;
 
-d) Que são excluídas as superfícies sem cepas existentes no interior daquele contorno, quando a menor das suas dimensões, incluindo a faixa periférica definida nos moldes referidos na alínea anterior, for, em média, superior a 4 m, utilizando-se, para efeitos da sua delimitação, o critério ali utilizado.
+d) Que são excluídas as superfícies sem videiras existentes no interior daquele contorno, quando a menor das suas dimensões, incluindo a faixa periférica definida na alínea anterior, for superior a 4 metros;
+
+e) Que, no caso de vinhas instaladas em patamares ou socalcos, em locais com declives acima de 35 %, o valor a considerar na alínea anterior é de 6 metros e o contorno exterior da parcela é fixado de modo a incluir, sem prejuízo do disposto na alínea a), uma faixa periférica com largura de 3 metros até ao limite físico do terreno ou da extremidade de outra parcela, a partir da extremidade das linhas de videiras.
 
 4 - A área da parcela é a que resulta da sua medição efectuada na projecção horizontal.
 
 5 - Experimentalmente, e sem perda do direito à DO, o IVDP, I. P., pode autorizar práticas culturais que constituam um avanço dentro da técnica vitivinícola e, comprovadamente, não prejudiquem a qualidade das uvas e dos vinhos produzidos.
 
-6 - A rega da vinha só é admitida para obstar a situações de défice hídrico que possam provocar desequilíbrios na composição e qualidade da uva e pôr em causa o normal desenvolvimento fisiológico da videira e desde que:
+6 - A rega da vinha só é admitida para obstar a situações de défice hídrico que possam provocar desequilíbrios na composição e qualidade da uva e pôr em causa o normal desenvolvimento fisiológico da videira, devendo o viticultor informar o IVDP, I. P., na sua área reservada no portal daquele instituto.
 
-a) A vinha se encontre em região na qual o IVDP, I. P., tenha autorizado a rega, identificada no respetivo portal, e desde que observados os requisitos aí estabelecidos; ou
-
-b) O viticultor informe o IVDP, I. P., na sua área reservada no portal daquele instituto.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 48/2023 - Diário da República n.º 121/2023, Série I de 2023-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2023-214724639), em vigor a partir de 2023-06-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2019 - Diário da República n.º 10/2019, Série I de 2019-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2019-117821809), em vigor a partir de 2019-01-16
