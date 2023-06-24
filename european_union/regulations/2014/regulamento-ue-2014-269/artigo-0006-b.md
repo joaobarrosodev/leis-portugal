@@ -26,14 +26,38 @@ b) O produto dessa venda e transferência permanece congelado.
 
 5-A.
 
-Em derrogação do artigo 2.º, as autoridades competentes dos Estados-Membros podem, nas condições que considerem adequadas, autorizar o desbloqueamento de determinados fundos ou recursos económicos congelados pertencentes à entidade constante da entrada 101 na rubrica «Entidades» do anexo I, ou a disponibilização de determinados fundos ou recursos económicos a essa entidade, após terem determinado que:
+Em derrogação do artigo 2.°, as autoridades competentes dos Estados-Membros podem, nas condições que considerem adequadas, autorizar o desbloqueamento de determinados fundos ou recursos económicos congelados pertencentes às entidades constantes das entradas 82 e 101 na rubrica «Entidades» do anexo I, ou a disponibilização de determinados fundos ou recursos económicos a essas entidades, após terem determinado que:
 
-a) Esses fundos ou recursos económicos são necessários para a alienação ou transferência de valores mobiliários por parte de uma entidade estabelecida na União, controlada, no presente ou no passado, pela entidade constante da entrada 82 do anexo I;
+a) Esses fundos ou recursos económicos são necessários para a alienação ou transferência de valores mobiliários por parte de uma entidade estabelecida na União, controlada, no presente ou no passado, pela entidade constante da entrada 82 na rubrica «Entidades» do anexo I;
 
-b) Essa alienação ou transferência estará concluída até 24 de julho de 2023; e
+b) Essa alienação ou transferência estará concluída até 31 de dezembro de 2023; e
 
-c) Essa alienação ou transferência é efetuada com base em operações, contratos ou outros acordos celebrados com a entidade constante da entrada 101 na rubrica "Entidades" do anexo I, ou que de outra forma a envolvam, antes de 3 de junho de 2022.
+c) Essa alienação ou transferência é efetuada com base em operações, contratos ou outros acordos celebrados com as entidades constantes das entradas 82 e 101 na rubrica «Entidades» do anexo I, ou que de outra forma as envolvam, antes de 3 de junho de 2022.
+
+5-AA.
+
+Em derrogação do artigo 2.º, as autoridades competentes podem autorizar a conversão, até 25 de dezembro de 2023, por nacionais ou residentes de um Estado-Membro ou por uma entidade estabelecida na União, de recibos de depositário com com valores mobiliários russos subjacentes detidos junto da entidade mencionada na entrada 101 na rubrica «Entidades» do anexo I, para efeitos da venda do valor mobiliário subjacente e da disponibilização dos fundos ligados à conversão do recibo de depositário e à venda do valor mobiliário subjacente direta ou indiretamente a essa entidade na Rússia, nas condições que as autoridades competentes considerem adequadas e após terem determinado que:
+
+a) O recibo de depositário foi emitido antes de 3 de junho de 2022;
+
+b) O pedido de autorização pertinente foi apresentado até 25 de setembro de 2023;
+
+c) O detentor do recibo de depositário está em condições de demonstrar que essa conversão é necessária para a venda do valor mobiliário subjacente;
+
+d) A venda do valor mobiliário subjacente é conforme com as proibições estabelecidas no Regulamento (CE) n.º 833/2014, nomeadamente nos artigos 5.º e 5.º-F; e
+
+e) Não serão disponibilizados fundos a qualquer outra entidade incluída no anexo I.
 
 5-B. Em derrogação do artigo 2.º, as autoridades competentes dos Estados-Membros podem, nas condições que considerem adequadas, autorizar o desbloqueamento de determinados fundos ou recursos económicos congelados pertencentes à entidade constante da entrada 190 na rubrica «Entidades» do anexo I, ou a disponibilização de determinados fundos ou recursos económicos a essa entidade, após terem determinado que tais fundos ou recursos económicos são necessários para pôr termo até 26 de agosto de 2023 a operações, contratos ou outros acordos celebrados com essa entidade, ou que de outra forma a envolvam, antes de 25 de fevereiro de 2023.
+
+5-C. Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar o desbloqueamento de determinados fundos ou recursos económicos congelados pertencentes à pessoa singular constante da entrada 695 na rubrica «Pessoas» do anexo I, ou a disponibilização de determinados fundos ou recursos económicos a essa pessoa singular ou a uma entidade que seja propriedade dessa pessoa singular, nas condições que as autoridades competentes considerem adequadas e após terem determinado que esses fundos ou recursos económicos são necessários para concluir transações, incluindo vendas, que sejam estritamente necessárias para a liquidação, até 31 de agosto de 2023, de empresas comuns ou estruturas jurídicas similares estabelecidas na Rússia com a referida pessoa singular ou com uma entidade que seja propriedade dessa pessoa singular antes de 28 de fevereiro de 2022.
+
+5-D.
+
+Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar o desbloqueamento de determinados fundos ou recursos económicos congelados pertencentes, na posse, à disposição ou sob controlo de uma pessoa singular ou coletiva, entidade ou organismo constante do anexo I, ou a prestação de serviços a essa pessoa singular ou coletiva, entidade ou organismo, nas condições que as autoridades competentes considerem adequadas, após terem determinado que tal é estritamente necessário para a criação, certificação ou avaliação de uma barreira de segurança que:
+
+a) Elimine o controlo exercido pela pessoa singular ou coletiva, entidade ou organismo constante do anexo I sobre os ativos de uma pessoa singular ou coletiva, entidade ou organismo, registado ou constituído nos termos do direito de um Estado-Membro, que sejam detidos ou controlados pelo primeiro; e
+
+b) Assegure que a pessoa singular ou coletiva, entidade ou organismo constante da lista não retira benefício de quaisquer outros fundos ou recursos económicos.
 
 6. O Estado-Membro em causa informa os outros Estados-Membros e a Comissão de qualquer autorização concedida ao abrigo do presente artigo no prazo de duas semanas a contar da mesma.
