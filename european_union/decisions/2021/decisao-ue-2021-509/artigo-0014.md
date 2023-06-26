@@ -6,7 +6,7 @@
 
 3. O administrador adjunto das operações substitui o administrador das operações na sua ausência. O contabilista adjunto das operações substitui o contabilista das operações na sua ausência.
 
-4. Ao exercerem funções em nome do Mecanismo, os funcionários e outros agentes da União continuam sujeitos ao Estatuto dos Funcionários da União Europeia e ao Regime aplicável aos Outros Agentes da União, previstos no Regulamento (CEE, Euratom, CECA) n.° 259/68 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/f866a02a-d872-11ed-a05c-01aa75ed71a1.0020.02/DOC_2#E0003)) («Estatuto dos Funcionários»).
+4. Ao exercerem funções em nome do Mecanismo, os funcionários e outros agentes da União continuam sujeitos ao Estatuto dos Funcionários da União Europeia e ao Regime aplicável aos Outros Agentes da União, previstos no Regulamento (CEE, Euratom, CECA) n.° 259/68 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/be76a793-2b27-11ee-839d-01aa75ed71a1.0020.02/DOC_1#E0003)) («Estatuto dos Funcionários»).
 
 5. O pessoal que os Estados-Membros colocam à disposição do Mecanismo fica sujeito às regras aplicáveis aos peritos nacionais destacados para a instituição da União encarregada da sua gestão administrativa, bem como às disposições acordadas entre a respetiva administração nacional e a instituição da União ou o respetivo administrador em nome do Mecanismo.
 

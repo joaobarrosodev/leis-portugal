@@ -1,3 +1,3 @@
 ###### Artigo 71.º — Acesso do público aos documentos
 
-O Comité, sob proposta do alto representante, adota as regras necessárias sobre o acesso do público aos documentos conservados pelo Mecanismo, em conformidade com o Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/f866a02a-d872-11ed-a05c-01aa75ed71a1.0020.02/DOC_2#E0008)).
+O Comité, sob proposta do alto representante, adota as regras necessárias sobre o acesso do público aos documentos conservados pelo Mecanismo, em conformidade com o Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/be76a793-2b27-11ee-839d-01aa75ed71a1.0020.02/DOC_1#E0008)).
