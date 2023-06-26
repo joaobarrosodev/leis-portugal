@@ -76,6 +76,8 @@
 
 #### Secção I — Manutenção de sistemas extensivos com valor ambiental ou paisagístico - Montados e Lameiros
 
+[Artigo 29.º — Objetivos](artigo-0029.md)
+
 ##### Subsecção I — Montados
 
 [Artigo 30.º — Âmbito geográfico de aplicação](artigo-0030.md)
@@ -99,6 +101,8 @@
 [Artigo 38.º — Montantes e limites do apoio](artigo-0038.md)
 
 #### Secção III — Manutenção de sistemas extensivos com valor ambiental ou paisagístico - Culturas permanentes e paisagens tradicionais
+
+[Artigo 39.º — Objetivos](artigo-0039.md)
 
 ##### Subsecção I — Culturas permanentes tradicionais
 
@@ -168,9 +172,13 @@
 
 ### Capítulo IX — Disposições finais
 
+[Artigo 69.º — Entrada em vigor e produção de efeitos](artigo-0069.md)
+
 [Artigo 67.º — Contributo para o desempenho do PEPAC Portugal](artigo-0067.md)
 
 [Artigo 68.º — Disposição transitória](artigo-0068.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere a alínea c) do artigo 3.º)](anexo-i/anexo.md)
 
