@@ -21,3 +21,5 @@ b) Declaração, sob compromisso de honra, da cessação imediata da actividade 
 3 - Compete aos serviços centrais da direcção regional de educação ou à unidade orgânica do sistema educativo, consoante o disposto, respectivamente, nos n.os 1 e 2 do artigo 179.º, verificar, no prazo de 15 dias, da compatibilidade do requerido com as condições estabelecidas no presente Estatuto e remeter o pedido de acumulação à entidade competente para a sua decisão.
 
 4 - A recusa de autorização carece de fundamentação nos termos legais.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27

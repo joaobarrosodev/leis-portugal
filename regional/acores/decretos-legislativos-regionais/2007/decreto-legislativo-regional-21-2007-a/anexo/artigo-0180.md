@@ -28,4 +28,6 @@ d) Para acções de formação profissional ou o exercício da actividade de for
 
 5 - O limite global de horas letivas a que se referem os números anteriores é sucessivamente reduzido, no caso dos professores dos 2.º e 3.º ciclos do ensino básico e do ensino secundário, em igual número ao da redução da componente letiva de que estes docentes beneficiem ao abrigo do artigo 124.º do presente Estatuto.
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

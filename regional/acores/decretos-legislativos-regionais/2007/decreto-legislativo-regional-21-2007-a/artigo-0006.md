@@ -34,6 +34,8 @@ b) São integrados na nova estrutura de carreira no 5.º escalão após perfazer
 
 14 - A transição para a nova carreira e escalão efectua-se sem quaisquer formalidades, para além da elaboração pela unidade orgânica de uma lista nominativa de transição, a afixar em local apropriado que possibilite a sua consulta pelos interessados.
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 > Alterado pelo/a Artigo 52.º do/a [Decreto Legislativo Regional n.º 3/2017/A - Diário da República n.º 74/2017, Série I de 2017-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2017-106874649), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

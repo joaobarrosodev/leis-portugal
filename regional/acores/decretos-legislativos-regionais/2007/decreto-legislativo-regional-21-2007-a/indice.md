@@ -38,7 +38,11 @@
 
 ## Anexo
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 ### Capítulo I — Princípios gerais
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 1.º — Âmbito de aplicação](anexo/artigo-0001.md)
 
@@ -50,7 +54,11 @@
 
 ### Capítulo II — Direitos e deveres profissionais
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 #### Secção I — Direitos
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 5.º — Direitos profissionais](anexo/artigo-0005.md)
 
@@ -76,6 +84,8 @@
 
 #### Secção II — Deveres
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 [Artigo 16.º — Deveres profissionais](anexo/artigo-0016.md)
 
 [Artigo 17.º — Deveres para com os alunos](anexo/artigo-0017.md)
@@ -86,7 +96,11 @@
 
 ### Capítulo III — Formação
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 #### Secção I — Dispositivo e modalidades de formação
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 20.º — Formação do pessoal docente](anexo/artigo-0020.md)
 
@@ -94,11 +108,15 @@
 
 #### Secção II — Formação inicial e especializada
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 [Artigo 22.º — Formação inicial](anexo/artigo-0022.md)
 
 [Artigo 23.º — Formação especializada](anexo/artigo-0023.md)
 
 #### Secção III — Formação contínua e complementar
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 24.º — Formação contínua](anexo/artigo-0024.md)
 
@@ -124,6 +142,8 @@
 
 ### Capítulo IV — Recrutamento e selecção do pessoal docente
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 [Artigo 35.º — Princípios gerais](anexo/artigo-0035.md)
 
 [Artigo 36.º — Natureza do concurso](anexo/artigo-0036.md)
@@ -140,6 +160,8 @@
 
 ### Capítulo V — Quadros
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 [Artigo 42.º — Quadros de pessoal docente](anexo/artigo-0042.md)
 
 [Artigo 43.º — Quadros de escola](anexo/artigo-0043.md)
@@ -147,6 +169,8 @@
 [Artigo 44.º — Ajustamento dos quadros](anexo/artigo-0044.md)
 
 ### Capítulo VI — Vinculação
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 45.º — Formas de vinculação](anexo/artigo-0045.md)
 
@@ -163,6 +187,8 @@
 [Artigo 51.º — Necessidades remanescentes](anexo/artigo-0051.md)
 
 ### Capítulo VII — Natureza e estrutura da carreira docente
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 52.º — Natureza e estrutura da carreira docente](anexo/artigo-0052.md)
 
@@ -193,6 +219,8 @@
 [Artigo 65.º — Intercomunicabilidade com carreiras do regime geral](anexo/artigo-0065.md)
 
 ### Capítulo VIII — Avaliação do desempenho
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 66.º — Caracterização e objectivos](anexo/artigo-0066.md)
 
@@ -226,6 +254,8 @@
 
 ### Capítulo IX — Aquisição de outras habilitações e capacitações
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 [Artigo 80.º — Aquisição de outras habilitações por docentes profissionalizados](anexo/artigo-0080.md)
 
 [Artigo 81.º — Progressão por aquisição de outras habilitações](anexo/artigo-0081.md)
@@ -238,6 +268,8 @@
 
 ### Capítulo X — Regime remuneratório
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 [Artigo 85.º — Índices remuneratórios](anexo/artigo-0085.md)
 
 [Artigo 86.º — Remuneração de outras funções educativas](anexo/artigo-0086.md)
@@ -249,6 +281,8 @@
 [Artigo 89.º — Prémios de desempenho](anexo/artigo-0089.md)
 
 ### Capítulo XI — Incentivos à estabilidade
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 90.º — Natureza e âmbito de aplicação dos incentivos](anexo/artigo-0090.md)
 
@@ -264,7 +298,11 @@
 
 ### Capítulo XII — Mobilidade e distribuição de serviço
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 #### Secção I — Mobilidade
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 96.º — Formas de mobilidade](anexo/artigo-0096.md)
 
@@ -296,6 +334,8 @@
 
 #### Secção II — Distribuição de serviço
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 [Artigo 110.º — Distribuição do serviço docente](anexo/artigo-0110.md)
 
 [Artigo 111.º — Transição entre estabelecimentos de ensino](anexo/artigo-0111.md)
@@ -306,6 +346,8 @@
 
 ### Capítulo XIII — Exercício de funções docentes por outros trabalhadores
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18
 
 [Artigo 114.º — Exercício a tempo inteiro de funções docentes](anexo/artigo-0114.md)
@@ -313,6 +355,8 @@
 [Artigo 115.º — Acumulação de funções](anexo/artigo-0115.md)
 
 ### Capítulo XIV — Condições de trabalho
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 116.º — Regime geral](anexo/artigo-0116.md)
 
@@ -358,9 +402,13 @@
 
 ### Capítulo XV — Férias, faltas e licenças
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 [Artigo 137.º — Regime geral](anexo/artigo-0137.md)
 
 #### Secção I — Férias
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 138.º — Direito a férias](anexo/artigo-0138.md)
 
@@ -371,6 +419,8 @@
 [Artigo 141.º — Interrupção do gozo de férias](anexo/artigo-0141.md)
 
 #### Secção II — Interrupção da actividade docente e faltas
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 142.º — Interrupção da actividade](anexo/artigo-0142.md)
 
@@ -396,6 +446,8 @@
 
 #### Secção III — Licenças
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 [Artigo 153.º — Licença sem remuneração até noventa dias](anexo/artigo-0153.md)
 
 [Artigo 154.º — Licença sem remuneração por um ano por motivo de interesse público](anexo/artigo-0154.md)
@@ -403,6 +455,8 @@
 [Artigo 155.º — Licença sem remuneração de longa duração](anexo/artigo-0155.md)
 
 ### Capítulo XVI — Licença sabática
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 156.º — Licença sabática](anexo/artigo-0156.md)
 
@@ -421,6 +475,8 @@
 [Artigo 163.º — Relatório da licença sabática](anexo/artigo-0163.md)
 
 ### Capítulo XVII — Equiparação a bolseiro
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 164.º — Condições da equiparação a bolseiro](anexo/artigo-0164.md)
 
@@ -452,6 +508,8 @@
 
 ### Capítulo XVIII — Serviço docente em regime de acumulação
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 [Artigo 178.º — Acumulações](anexo/artigo-0178.md)
 
 [Artigo 179.º — Autorização](anexo/artigo-0179.md)
@@ -476,6 +534,8 @@
 
 ### Capítulo XIX — Regime disciplinar
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 [Artigo 189.º — Princípio geral](anexo/artigo-0189.md)
 
 [Artigo 190.º — Responsabilidade disciplinar](anexo/artigo-0190.md)
@@ -489,6 +549,8 @@
 [Artigo 194.º — Aplicação de sanções aos contratados a termo resolutivo](anexo/artigo-0194.md)
 
 ### Capítulo XX — Realização de estágios pedagógicos
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 195.º — Participação da escola no processo formativo](anexo/artigo-0195.md)
 
@@ -511,6 +573,8 @@
 [Artigo 204.º — Repetência e suas consequências](anexo/artigo-0204.md)
 
 ### Capítulo XXI — Profissionalização em exercício
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 205.º — Profissionalização em exercício](anexo/artigo-0205.md)
 
@@ -544,7 +608,11 @@
 
 ### Capítulo XXII — Organização e certificação da formação contínua dos docentes
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 #### Secção I — Princípios gerais
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 220.º — Objectivos](anexo/artigo-0220.md)
 
@@ -553,6 +621,8 @@
 [Artigo 222.º — Efeitos](anexo/artigo-0222.md)
 
 #### Secção II — Áreas e modalidades das acções de formação contínua
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 223.º — Áreas de formação](anexo/artigo-0223.md)
 
@@ -563,6 +633,8 @@
 [Artigo 226.º — Comunicação e divulgação](anexo/artigo-0226.md)
 
 #### Secção III — Avaliação, certificação e acreditação
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18
 
@@ -578,6 +650,8 @@
 
 #### Secção IV — Entidades formadoras
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18
 
 [Artigo 232.º — Entidades formadoras](anexo/artigo-0232.md)
@@ -588,6 +662,8 @@
 
 #### Secção V — Processos de acreditação e estatuto do formador
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 [Artigo 235.º — Acreditação das entidades formadoras](anexo/artigo-0235.md)
 
 [Artigo 236.º — Acreditação de acções de formação](anexo/artigo-0236.md)
@@ -597,6 +673,8 @@
 [Artigo 238.º — Estatuto do formador de centro de formação](anexo/artigo-0238.md)
 
 #### Secção VI — Administração da formação contínua e apoio à sua realização
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 239.º — Orientação da formação contínua de professores](anexo/artigo-0239.md)
 
@@ -613,6 +691,8 @@
 [Artigo 245.º — Efeitos da formação contínua](anexo/artigo-0245.md)
 
 ### Capítulo XXIII — Disposições finais
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Artigo 246.º — Aposentação](anexo/artigo-0246.md)
 
@@ -635,5 +715,7 @@
 [Anexo I — Índices remuneratórios da carreira docente](anexo-i/anexo.md)
 
 ## Parte C
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
 
 [Anexo II — (lista a que se refere o n.º 3 do artigo 128.º)](anexo-ii/anexo.md)

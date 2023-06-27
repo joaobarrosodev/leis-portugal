@@ -13,3 +13,5 @@ c) Perspectiva o trabalho de equipa como factor de enriquecimento da sua formaç
 d) Desenvolve competências pessoais, sociais e profissionais, numa perspectiva de formação ao longo da vida, considerando as diversidades e semelhanças das realidades regionais, nacionais e internacionais, nomeadamente na União Europeia;
 
 e) Participa em projectos de investigação relacionados com o ensino, a aprendizagem e o desenvolvimento dos alunos.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27

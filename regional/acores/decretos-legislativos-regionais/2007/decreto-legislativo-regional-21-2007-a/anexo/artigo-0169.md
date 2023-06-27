@@ -7,3 +7,5 @@
 3 - A equiparação a bolseiro para a realização de mestrado é concedida pelo prazo máximo de dois anos escolares, sendo concedida pelo período de um ano no caso de a mesma se destinar apenas à preparação da dissertação ou à frequência de curso de formação especializada.
 
 4 - Quando o equiparado a bolseiro não puder concretizar o seu projecto por motivos supervenientes que não lhe sejam imputáveis, pode requerer a cessação da equiparação a bolseiro antes do termo do prazo previsto no presente artigo.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27

@@ -49,3 +49,5 @@ b) O artigo 143.º do Decreto Legislativo Regional n.º 12/2005/A, de 16 de Junh
 c) O n.º 10 da Resolução n.º 260/87, de 1 de Setembro;
 
 d) O n.º 3 do artigo 17.º e os artigos 35.º, 36.º, 56.º, 57.º, 66.º, 96.º, 97.º e 109.º do Regulamento anexo à Portaria n.º 35/2006, de 4 de Maio.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27

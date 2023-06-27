@@ -15,3 +15,5 @@ d) O direito de participar em experiências pedagógicas, bem como nos respectiv
 e) O direito de eleger e ser eleito para órgãos colegiais ou singulares das unidades orgânicas e dos estabelecimentos de educação ou de ensino.
 
 3 - O direito de participação pode ainda ser exercido, através das organizações profissionais e sindicais do pessoal docente, em órgãos que, no âmbito regional ou local, assegurem a interligação do sistema educativo à comunidade.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27

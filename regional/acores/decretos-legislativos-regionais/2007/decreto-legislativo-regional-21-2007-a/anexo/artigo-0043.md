@@ -5,3 +5,5 @@
 2 - Sem prejuízo do disposto no número seguinte, a dotação de lugares dos quadros de escola, discriminada por grau ou nível de ensino, é fixada, tendo em conta o estabelecido no presente Estatuto, por portaria do membro do Governo Regional competente em matéria de educação.
 
 3 - Quando da portaria a que se refere o número anterior resulte um aumento global do número de lugares dos quadros no sistema educativo regional, a portaria é emitida conjuntamente pelos membros do Governo Regional competentes em matéria de finanças e de educação.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27

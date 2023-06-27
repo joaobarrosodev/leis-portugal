@@ -15,3 +15,5 @@ c) Frequência de cursos especializados.
 a) Esteja inserido em áreas de estudo com implicações directas no exercício da actividade docente e no reforço das respectivas competências profissionais, podendo, no entanto, não respeitar ao grau e nível de ensino a que o docente pertence;
 
 b) Seja exequível no período de tempo a que a licença respeita.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27

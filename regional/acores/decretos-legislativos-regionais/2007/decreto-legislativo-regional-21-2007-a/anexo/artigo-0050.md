@@ -16,6 +16,8 @@ b) O exercício transitório de funções docentes com vista à satisfação de 
 
 > Nota: [Artigo 4.º, Decreto Legislativo Regional n.º 20/2022/A - Diário da República n.º 163/2022, Série I de 2022-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2022-200200942) determina que a nova redação dada ao n.º 2 do presente artigo entra em vigor a partir da entrada em vigor do Orçamento da Região Autónoma dos Açores para o ano económico de 2023.
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 20/2022/A - Diário da República n.º 163/2022, Série I de 2022-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2022-200200942), em vigor a partir de 2022-08-25
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

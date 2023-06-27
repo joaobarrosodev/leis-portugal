@@ -7,3 +7,5 @@
 3 - O período ou períodos de férias são marcados tendo em consideração os interesses dos docentes e a conveniência da escola, sem prejuízo de em todos os casos ser assegurado o funcionamento dos estabelecimentos de educação ou de ensino.
 
 4 - Não se verificando acordo, as férias são marcadas pelo órgão de administração e gestão da unidade orgânica, nos termos previstos no n.º 1.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27

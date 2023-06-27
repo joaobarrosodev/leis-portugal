@@ -9,3 +9,5 @@ b) Venham a completar o módulo de tempo de serviço efectivo que seria necessá
 c) Tenham obtido, relativamente ao documento mencionado na alínea a), a menção qualitativa mínima de Satisfaz, nos termos do Decreto Regulamentar n.º 11/98, de 15 de Maio, aplicado à Região Autónoma dos Açores pelo Decreto Regulamentar Regional n.º 1/99/A, de 3 de Fevereiro, ou tenham sido dispensados da avaliação do desempenho, na sequência de reposicionamento na carreira ou bonificação de tempo de serviço.
 
 2 - O regime especial de reposicionamento salarial fixado no presente artigo aplica-se igualmente aos docentes a que refere o n.º 3 do artigo anterior, desde que tenham obtido menção qualitativa mínima de Satisfaz na avaliação ali referida.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27

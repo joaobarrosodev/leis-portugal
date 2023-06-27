@@ -11,3 +11,5 @@ c) Incentivar a participação dos pais ou encarregados de educação na activid
 d) Facultar regularmente aos pais ou encarregados de educação a informação sobre o desenvolvimento das aprendizagens e o percurso escolar dos filhos, bem como sobre quaisquer outros elementos relevantes para a sua educação;
 
 e) Participar activamente em acções específicas de formação ou informação para os pais ou encarregados de educação que contribuam para a sua participação na escola e para que possam prestar um apoio mais adequado aos alunos.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27

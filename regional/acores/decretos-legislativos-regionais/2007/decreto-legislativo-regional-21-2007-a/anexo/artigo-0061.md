@@ -7,3 +7,5 @@
 3 - O ingresso na carreira dos docentes portadores de qualificação profissional faz-se no escalão correspondente ao tempo de serviço prestado em funções docentes e classificado com a menção qualitativa mínima de Bom, de acordo com os critérios gerais de progressão.
 
 4 - O disposto no número anterior é também aplicável aos docentes que satisfaçam os requisitos fixados no artigo 248.º do presente Estatuto.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730), em vigor a partir de 2023-06-27
