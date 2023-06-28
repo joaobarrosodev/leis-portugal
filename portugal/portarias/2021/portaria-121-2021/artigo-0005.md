@@ -41,3 +41,7 @@ ii) A indicação de o testamento ter sido ou não cosido e lacrado;
 d) Relativamente aos instrumentos de depósito ou de abertura de testamentos cerrados e de testamentos internacionais: o nome completo, a filiação, a data de nascimento, a naturalidade, o estado civil e a morada do testador, bem como a respetiva nacionalidade, caso este não seja português ou tenha outra nacionalidade para além da portuguesa, e ainda, caso sejam conhecidos, o número de identificação civil, ou equivalente relativamente a estrangeiros, e o número de identificação fiscal do testador.
 
 4 - Para além dos referidos nos números anteriores e quando determinado pela entidade gestora podem ser registados na plataforma eletrónica outros elementos relativos aos atos titulados pelo documento.
+
+5 - Devem ser registados no momento de arquivamento os dados relativos ao livro em que o documento foi lavrado ou ao maço em que se encontra fisicamente arquivado, devendo os restantes dados ser registados em prazo a definir pela entidade gestora, de acordo com os prazos legais aplicáveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 178/2023 - Diário da República n.º 123/2023, Série I de 2023-06-27](https://diariodarepublica.pt/dr/detalhe/portaria/178-2023-214847018), em vigor a partir de 2023-06-28

@@ -14,4 +14,8 @@ b) Entidades nas quais seja delegada, nos termos da lei processual, a prática d
 
 c) Entidades com competência legal para garantir a segurança interna e prevenir a sabotagem, o terrorismo, a espionagem e a prática de atos que, pela sua natureza, podem alterar ou destruir o Estado de direito constitucionalmente estabelecido, no âmbito da prossecução dos seus fins.
 
+d) Agentes de execução, no âmbito da prossecução das suas atribuições, quando autorizados pelo juiz do processo.
+
 3 - A comprovação, para efeitos de registo predial, dos factos constantes de documentos sujeitos a arquivo eletrónico nos termos da alínea a) do n.º 1 do artigo 2.º, elaborados a partir da data de entrada em vigor da presente portaria, é feita através da consulta eletrónica do documento, mediante apresentação do código de acesso à certidão notarial permanente.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 178/2023 - Diário da República n.º 123/2023, Série I de 2023-06-27](https://diariodarepublica.pt/dr/detalhe/portaria/178-2023-214847018), em vigor a partir de 2023-06-28
