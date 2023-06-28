@@ -10,8 +10,12 @@ b) Constitua um ou mais contratos de seguro adequado, relacionado com o contrato
 
 3 - Quando sejam propostos ao consumidor outros produtos ou serviços financeiros como forma de reduzir as comissões ou outros custos do contrato de crédito, nomeadamente o spread da taxa de juro, o mutuante apresenta ao consumidor uma TAEG que reflita aquela redução de comissões ou outros custos, indicando clara e expressamente que a efetiva aplicação desta está condicionada à contratação dos produtos ou serviços financeiros adicionais.
 
-4 - Os mutuantes não podem exigir o cumprimento de condição relativa à contratação de outros produtos ou serviços financeiros, acordada nos termos do número anterior, depois de decorrido um ano da decisão de não-contratação dessa taxa reduzida.
+4 - Para efeitos do disposto no número anterior, deve ser apresentada ao consumidor informação sobre a simulação da prestação para cada item de desconto entre o spread base e o spread contratado, tanto no momento inicial de contratação do crédito como futuramente a pedido do consumidor.
 
-5 - O membro do Governo responsável pela área das finanças estabelece, através de portaria, os requisitos para a aplicação da alínea b) do n.º 2, nomeadamente a fixação de um prazo máximo para a apreciação da equivalência pelo mutante, o conteúdo aceitável para a recusa, e a possibilidade de uma entidade terceira independente reexaminar a recusa, pelo mutante, de um contrato de seguro distinto que lhe haja sido apresentado pelo mutuário.
+5 - Os mutuantes não podem exigir o cumprimento de condição relativa à contratação de outros produtos ou serviços financeiros, acordada nos termos do número anterior, depois de decorrido um ano da decisão de não-contratação dessa taxa reduzida.
+
+6 - O membro do Governo responsável pela área das finanças estabelece, através de portaria, os requisitos para a aplicação da alínea b) do n.º 2, nomeadamente a fixação de um prazo máximo para a apreciação da equivalência pelo mutante, o conteúdo aceitável para a recusa, e a possibilidade de uma entidade terceira independente reexaminar a recusa, pelo mutante, de um contrato de seguro distinto que lhe haja sido apresentado pelo mutuário.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 24/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/lei/24-2023-213650800), em vigor a partir de 2023-06-28
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 57/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/lei/57-2020-141377977), em vigor a partir de 2021-01-01

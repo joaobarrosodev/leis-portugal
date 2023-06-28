@@ -6,6 +6,10 @@
 
 3 - Durante a vigência do contrato de crédito, os mutuantes devem ainda prestar informação regular aos consumidores, incluindo a informação referida no n.º 1, nos termos, periodicidade e suporte a definir, mediante aviso, pelo Banco de Portugal.
 
-4 - No prazo máximo de 14 dias úteis após o termo do contrato, tem o credor a obrigação de emitir e enviar ao consumidor o respetivo distrate, não havendo lugar à cobrança de comissão adicional por esse ato, verificado o cumprimento integral das obrigações contratuais.
+4 - No prazo de 14 dias úteis após o termo do contrato, o credor emite e envia ao consumidor o respetivo distrate, não podendo cobrar comissões por esse ato, verificado o cumprimento integral das obrigações contratuais.
+
+5 - O credor não pode imputar ao consumidor a despesa adicional em que incorra caso opte por emitir o documento para cancelamento da hipoteca através de forma distinta da prevista na parte final do n.º 2 ou no n.º 3 do artigo 56.º do Código do Registo Predial.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 24/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/lei/24-2023-213650800), em vigor a partir de 2023-06-28
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 57/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/lei/57-2020-141377977), em vigor a partir de 2021-01-01
