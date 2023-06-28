@@ -2,10 +2,8 @@
 
 1 - A presente lei entra em vigor no dia 1 de janeiro de 2021, com exceção do artigo 7.º, que entra em vigor no dia seguinte ao da sua publicação.
 
-2 - As seguintes alterações efetuadas pela presente lei apenas são aplicáveis aos contratos celebrados a partir da data da sua entrada em vigor:
+2 - (Revogado.)
 
-a) Aditamento da alínea a) do artigo 23.º-A do Decreto-Lei n.º 133/2009, de 2 de junho;
-
-b) Aditamento da alínea a) do artigo 28.º-A do Decreto-Lei n.º 74-A/2017, de 23 de junho.
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 24/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/lei/24-2023-213650800), em vigor a partir de 2023-06-28
 
 > Retificado pelo/a [Declaração de Retificação n.º 38/2020 - Diário da República n.º 195/2020, Série I de 2020-10-07](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/38-2020-144730227), em vigor a partir de 2021-01-01

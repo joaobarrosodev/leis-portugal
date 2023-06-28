@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2020-08-28 | Lei n.º 57/2020 |
 | 2021-01-01 | Declaração de Retificação n.º 38/2020 |
+| 2023-06-28 | Lei n.º 24/2023 |
