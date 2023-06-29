@@ -116,4 +116,6 @@
 
 [Artigo 38.º — Manutenção de vínculo em funções públicas](anexo/artigo-0038.md)
 
+[Artigo 38.º-A — Consolidação da cedência de interesse público no SESARAM, EPERAM](anexo/artigo-0038-a.md)
+
 [Artigo 39.º — Centros de responsabilidade integrada](anexo/artigo-0039.md)
