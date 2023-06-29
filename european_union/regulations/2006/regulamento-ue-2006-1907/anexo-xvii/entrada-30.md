@@ -9,8 +9,9 @@
 | Ácido silícico, sal de chumbo e níquel | 028-050-00-9 | — | 68130-19-8 |  |
 | [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
 | Cloreto metilmercúrico | 080-012-00-0 | 204-064-2 | 115-09-3 |  |
+| [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
+| Compostos de chumbo, com exceção dos expressamente referidos no anexo VI do Regulamento (CE) n.º 1272/2008 | 082-001-00-6 | - | - | A |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
-| Compostos de chumbo, com excepção dos expressamente referidos no presente anexo | 082-001-00-6 |  |  | A [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Alquilos de chumbo | 082-002-00-1 |  |  | A [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Azida de chumbo: azoteto de chumbo | 082-003-00-7 | 236-542-1 | 13424-46-9 |  |
 | Cromato de chumbo | 082-004-00-2 | 231-846-0 | 7758-97-6 |  |

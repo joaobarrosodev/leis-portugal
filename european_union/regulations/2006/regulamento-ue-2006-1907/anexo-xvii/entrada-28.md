@@ -154,8 +154,8 @@
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Trióxido de diarsénio; trióxido de arsénio | 033-003-00-0 | 215-481-4 | 1327-53-3 |  |
 | Pentóxido de diarsénio | 033-004-00-6 | 215-116-9 | 1303-28-2 |  |
-| [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
-| Ácido arsénico e seus sais, com exceção dos expressamente referidos no presente anexo | 033-005-00-1 | — | — | A |
+| [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
+| Ácido arsénico e seus sais, com exceção dos expressamente referidos no anexo VI do Regulamento (CE) n.º 1272/2008 | 033-005-00-1 | - | - | A |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Hidrogenoarsenato de chumbo | 082-011-00-0 | 232-064-2 | 7784-40-9 |  |
 | Butano [contém ≥ 0,1 % butadieno (203-450-8)] [1] | 601-004-01-8 | 203-448-7 [1] | 106-97-8 [1] | C [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |

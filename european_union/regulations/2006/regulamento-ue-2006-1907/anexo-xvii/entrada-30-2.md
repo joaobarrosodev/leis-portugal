@@ -149,8 +149,8 @@
 | Fluoreto de cádmio | 048-006-00-2 | 232-222-0 | 7790-79-6 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Cloreto de cádmio | 048-008-00-3 | 233-296-7 | 10108-64-2 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Sulfato de cádmio | 048-009-00-9 | 233-331-6 | 10124-36-4 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
-| [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
-| Compostos de tributilestanho, com exceção dos expressamente referidos no presente anexo | 050-008-00-3 | — | — |  |
+| [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
+| Compostos de tributilestanho, com exceção dos expressamente referidos no anexo VI do Regulamento (CE) n.º 1272/2008 | 050-008-00-3 | - | - |  |
 | [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
 | Diclorodioctilestanano | 050-021-00-4 | 222-583-2 | 3542-36-7 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
@@ -288,7 +288,9 @@
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Binapacrilo (ISO); 3-metilcrotonato de 2-sec-butil-4,6-dinitrofenilo | 609-024-00-1 | 207-612-9 | 485-31-4 |  |
 | Dinosebe; 2-(1-metilpropil)-4,6-dinitrofenol | 609-025-00-7 | 201-861-7 | 88-85-7 |  |
-| Sais e ésteres do dinosebe, com excepção dos expressamente referidos no presente anexo | 609-026-00-2 |  |  |  |
+| [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
+| Sais e ésteres de dinosebe, com exceção dos expressamente referidos no anexo VI do Regulamento (CE) n.º 1272/2008 | 609-026-00-2 | - | - |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Dinoterbe; 2-terc-butil-4,6-dinitrofenol | 609-030-00-4 | 215-813-8 | 1420-07-1 |  |
 | Sais e ésteres de dinoterbe | 609-031-00-X |  |  |  |
 | Nitrofene (ISO); éter 2,4-diclorofenilo 4-nitrofenílico | 609-040-00-9 | 217-406-0 | 1836-75-5 |  |
