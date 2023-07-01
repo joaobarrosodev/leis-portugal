@@ -25,3 +25,27 @@
 ## ANEXO III
 
 [CARACTERES NO QUE DIZ RESPEITO AO EXAME DO VALOR AGRONÓMICO E DE UTILIZAÇÃO](anexo-iii/caracteres-no-que-diz-respeito-ao-exame-do-valor-agronomico.md)
+
+## ANEXO IV
+
+### PARTE A
+
+[Lista de espécies referidas no artigo 1.º, n.º 2, segundo parágrafo](anexo-iv/lista-de-especies-referidas-no-artigo-1-o-n-o-2-segundo-para.md)
+
+### PARTE B
+
+### Disposições específicas respeitantes a ensaios de distinção, homogeneidade e estabilidade para as variedades biológicas de espécies de plantas agrícolas adequadas à produção biológica
+
+[1. Regra geral](anexo-iv/1-regra-geral.md)
+
+[2. Derrogação dos protocolos técnicos](anexo-iv/2-derrogacao-dos-protocolos-tecnicos.md)
+
+## ANEXO V
+
+### PARTE A
+
+[Lista de espécies referidas no artigo 1.º, n.º 3, segundo parágrafo](anexo-v/lista-de-especies-referidas-no-artigo-1-o-n-o-3-segundo-para.md)
+
+### PARTE B
+
+[Condições a preencher — Valor agronómico e de utilização para as variedades biológicas adequadas à produção biológica](anexo-v/condicoes-a-preencher.md)

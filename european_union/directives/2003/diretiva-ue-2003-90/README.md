@@ -29,3 +29,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-06-01 | DIRETIVA DE EXECUÇÃO (UE) 2019/1985 |
 | 2022-01-01 | DIRETIVA DE EXECUÇÃO (UE) 2021/746 |
 | 2023-01-01 | DIRETIVA DE EXECUÇÃO (UE) 2022/905 |
+| 2023-07-01 | DIRETIVA DE EXECUÇÃO (UE) 2022/1647 |
