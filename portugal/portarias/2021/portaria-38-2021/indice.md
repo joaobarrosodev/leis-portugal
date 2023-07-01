@@ -38,7 +38,7 @@
 
 [Artigo 15.º — Encargo da taxa de carbono de carbono sobre viagens aéreas](artigo-0015.md)
 
-[Artigo 16.º — Liquidação e cobrança](artigo-0016.md)
+[Artigo 16.º — Liquidação, cobrança e entrega da taxa de carbono sobre viagens aéreas](artigo-0016.md)
 
 [Artigo 17.º — Transportadoras aéreas não estabelecidas em território nacional](artigo-0017.md)
 

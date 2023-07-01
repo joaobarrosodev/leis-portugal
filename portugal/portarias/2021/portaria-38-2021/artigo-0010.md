@@ -6,10 +6,20 @@ a) «Aeródromo», uma área definida (incluindo edifícios, instalações e equ
 
 b) «Aeroporto», o aeródromo que dispõe de forma permanente de instalações, equipamentos e serviços adequados ao tráfego aéreo comercial internacional;
 
-c) «Passageiro», qualquer pessoa transportada ou a transportar numa aeronave com o consentimento do transportador, estando excluídos os membros da tripulação;
+c) «Consumidor de viagens aéreas», para efeitos da taxa prevista na alínea b) do artigo anterior, considera-se o passageiro, o fretador e o proprietário da aeronave movida a energia fóssil com capacidade máxima para passageiros de até 19 lugares, utilizada em voo comercial ou não comercial com partida dos aeroportos e aeródromos situados em território português, sobre quem recai o encargo económico da taxa, incluindo o voo não comercial sem passageiros a bordo da aeronave, em que o proprietário opte por realizar ou operar o mesmo com partida dos aeroportos e aeródromos situados em território português, mesmo como o tripulante de voo;
 
-d) «Transporte aéreo comercial», uma operação de aeronave realizada para transportar passageiros, carga ou correio, mediante remuneração ou outra retribuição;
+d) «Passageiro», qualquer pessoa transportada ou a transportar numa aeronave com o consentimento da transportadora ou operador, não incluindo os membros da tripulação ou pessoas afetas à operação;
 
-e) «Transportadora aérea», uma empresa titular de uma licença de exploração válida, nos termos do Regulamento (CE) n.º 1008/2008, do Parlamento Europeu e do Conselho, de 24 de setembro de 2008, na sua redação atual, ou titulares de uma licença de exploração, ou equivalente, proveniente de países terceiros;
+e) «Operador da aeronave», a pessoa ou entidade, que não seja uma transportadora aérea, que disponha de forma contínua e real da utilização ou exploração da aeronave, presumindo-se que o operador é a pessoa singular ou coletiva em cujo nome está registada a aeronave, a menos que aquela possa provar que o operador é outra pessoa;
 
-f) «Tripulação», a tripulação de um determinado voo, incluindo a tripulação de cabina, a tripulação técnica ou ao seu serviço.
+f) «Transporte aéreo comercial», uma operação de aeronave realizada para transportar passageiros, carga ou correio, mediante remuneração ou outra retribuição;
+
+g) «Transportadora aérea», uma empresa titular de uma licença de exploração válida, nos termos do Regulamento (CE) n.º 1008/2008, do Parlamento Europeu e do Conselho, de 24 de setembro de 2008, na sua redação atual, ou titulares de uma licença de exploração, ou equivalente, proveniente de países terceiros;
+
+h) «Tripulação», a tripulação de um determinado voo, incluindo a tripulação de cabina, a tripulação técnica ou ao seu serviço.
+
+i) «Voo comercial», o voo realizado por aeronave para utilização do consumidor de viagens aéreas, mediante remuneração ou outra retribuição;
+
+j) «Voo não comercial», o voo realizado por aeronave para utilização do consumidor de viagens aéreas efetuado sem qualquer tipo de remuneração ou outra retribuição.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 110/2023 - Diário da República n.º 79/2023, Série I de 2023-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/110-2023-212137580), em vigor a partir de 2023-07-01, produz efeitos a partir de 2023-07-01
