@@ -21,3 +21,17 @@
 [ANEXO I](anexo-i/anexo.md)
 
 [ANEXO II](anexo-ii/anexo.md)
+
+## ANEXO III
+
+### PARTE A
+
+### Lista de espécies referidas no artigo 1.º, n.º 2, segundo parágrafo
+
+### PARTE B
+
+### Disposições específicas respeitantes a ensaios de distinção, homogeneidade e estabilidade para as variedades biológicas de espécies hortícolas adequadas à produção biológica
+
+[1. Regra geral](anexo-iii/1-regra-geral.md)
+
+[2. Derrogação dos protocolos técnicos](anexo-iii/2-derrogacao-dos-protocolos-tecnicos.md)
