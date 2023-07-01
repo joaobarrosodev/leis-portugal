@@ -28,4 +28,4 @@ b) Auxílios ao funcionamento a favor de infraestruturas desportivas.
 
 11. No que respeita aos auxílios ao funcionamento a favor de infraestruturas desportivas, o montante de auxílio não deve exceder as perdas operacionais no período relevante. Tal deve ser assegurado *ex ante*, com base em projeções razoáveis, ou através de um mecanismo de recuperação (*claw-back*).
 
-12. No que respeita aos auxílios não superiores a 2 milhões de EUR, o montante máximo do auxílio pode ser fixado em 80 % dos custos elegíveis, em alternativa à aplicação do método referido nos n.^os^ 10 e 11.
+12. No que respeita aos auxílios não superiores a 2,2 milhões de EUR, o montante máximo do auxílio pode ser fixado em 80 % dos custos elegíveis, em alternativa à aplicação do método referido nos n.^os^ 10 e 11.

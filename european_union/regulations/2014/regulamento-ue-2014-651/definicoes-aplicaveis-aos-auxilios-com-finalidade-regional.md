@@ -1,12 +1,10 @@
 ### Definições aplicáveis aos auxílios com finalidade regional
 
-40) As definições aplicáveis aos auxílios a infraestruturas de banda larga (secção 10) são aplicáveis às disposições pertinentes em matéria de auxílios com finalidade regional.
-
 41) «Auxílios regionais ao investimento», os auxílios com finalidade regional concedidos para um investimento inicial ou um investimento inicial a favor de uma nova atividade económica;
 
-42) «Auxílios regionais ao funcionamento», os auxílios destinados a reduzir as despesas correntes de uma empresa. Incluem categorias de custos como os custos do pessoal, materiais, serviços contratados, comunicações, energia, manutenção, rendas, administração, mas excluem os encargos de amortização e os custos de financiamento, se estes tiverem sido incluídos nos custos elegíveis aquando da concessão do auxílio ao investimento;
+42) «Auxílios regionais ao funcionamento», os auxílios destinados a reduzir as despesas correntes de uma empresa, incluindo categorias como custos de pessoal, materiais, serviços contratados, comunicações, energia, manutenção, rendas e administração, mas excluindo os custos de amortização e os custos de financiamento relacionados com um investimento que beneficiou de auxílios ao investimento;
 
-43) «Setor siderúrgico», todas as atividades relacionadas com a produção dos seguintes produtos:
+43) «Setor siderúrgico», a produção de um ou mais dos seguintes materiais:
 
 a) Gusa e ligas de ferro:
 
@@ -18,21 +16,15 @@ d) Produtos acabados a frio:
 
 e) Tubos:
 
-44) «Setor das fibras sintéticas»:
+43-A) «Lenhite», a lenhite de grau inferior C ou ortolenhite e de grau inferior B ou metalenhite, tal como definidas pelo Sistema Internacional de Codificação dos Carvões estabelecido pela Comissão Económica para a Europa das Nações Unidas;
 
-a) Extrusão/texturização de todos os tipos genéricos de fibras e fios com base em poliéster, poliamida, acrílico ou polipropileno, independentemente da sua utilização final; ou
+45) «Setor dos transportes», o transporte de passageiros por via aérea, marítima, rodoviária, ferroviária e por vias navegáveis interiores ou serviços de transporte de mercadorias por conta de outrem; mais especificamente, entende-se por «setor dos transportes» as seguintes atividades nos termos da nomenclatura estatística das atividades económicas (NACE Rev. 2), estabelecida pelo Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/e29b65e7-3061-11ee-9e98-01aa75ed71a1.0020.03/DOC_2#E0008)):
 
-b) Polimerização (incluindo a policondensação), quando esta se encontra integrada na extrusão em termos do equipamento utilizado; ou
-
-c) Qualquer processo conexo associado à instalação simultânea de uma capacidade de extrusão/texturização pelo futuro beneficiário ou por outra empresa pertencente ao mesmo grupo e que, na atividade industrial específica em causa, possua normalmente tais capacidades em termos de máquinas utilizadas.
-
-45) «Setor dos transportes», o transporte de passageiros por via aérea, marítima, rodoviária, ferroviária e por vias navegáveis interiores ou serviços de transporte de mercadorias por conta de outrem; mais especificamente, por «setor dos transportes» entende-se as seguintes atividades nos termos da NACE Rev. 2:
-
-a) NACE 49: Transportes terrestres e transportes por oleodutos ou gasodutos, exceto NACE 49.32 Transporte ocasional de passageiros em veículos ligeiros, 49.42 serviços de mudanças, 49.5 Transportes por oleodutos ou gasodutos;
+a) NACE 49: Transportes terrestres e transportes por oleodutos ou gasodutos, exceto NACE 49.32 Transporte ocasional de passageiros em veículos ligeiros, 49.39 Exploração de teleféricos, funiculares e elevadores de esqui, se não fizerem parte de sistemas de trânsito urbano ou suburbano, 49.42 Serviços de mudanças, 49.5 Transportes por oleodutos ou gasodutos;
 
 b) NACE 50: Transportes por água;
 
-c) NACE 51: Transportes aéreos, exceto NACE 51.22 Transportes espaciais.
+c) NACE 51: Transportes aéreos, exceto NACE 51.22 Transportes espaciais;
 
 46) «Regime direcionado para um número limitado de setores específicos de atividade económica», um regime que cobre atividades abrangidas pelo âmbito de menos de cinco classes (código numérico de quatro dígitos) da nomenclatura estatística NACE Rev. 2;
 
@@ -50,23 +42,37 @@ e) NACE 91: Atividades de bibliotecas, arquivos, museus, locais históricos, jar
 
 f) NACE 93: Atividades desportivas, de diversão e recreativas;
 
+47-A) «Conclusão do investimento», o momento em que as autoridades nacionais consideram o investimento concluído ou, na sua falta, três anos após o início dos trabalhos;
+
 48) «Zonas escassamente povoadas», as regiões NUTS 2 com uma densidade populacional inferior a oito habitantes por km^2^ ou as regiões NUTS 3 com uma densidade populacional inferior a 12,5 habitantes por km^2^ ou as zonas que são reconhecidas pela Comissão como tais numa decisão individual sobre um mapa de auxílios com finalidade regional em vigor aquando da concessão do auxílio;
 
 48-A) «Zonas muito escassamente povoadas», as regiões NUTS 2 com uma densidade populacional inferior a oito habitantes por km^2^ ou as zonas que são reconhecidas pela Comissão como tais numa decisão individual sobre um mapa de auxílios com finalidade regional em vigor aquando da concessão do auxílio;
 
-49) «Investimento inicial»,
+49) «Investimento inicial», um dos seguintes:
 
-a) Um investimento em ativos corpóreos e incorpóreos relacionado com a criação de um novo estabelecimento, aumento da capacidade de um estabelecimento existente, diversificação da produção de um estabelecimento para produtos não produzidos anteriormente no estabelecimento ou mudança fundamental do processo de produção global de um estabelecimento existente; ou
+a) Um investimento em ativos corpóreos e incorpóreos relacionado com um ou mais dos seguintes elementos:
 
-b) Uma aquisição de ativos pertencentes a um estabelecimento que tenha fechado ou teria fechado se não tivesse sido adquirido, desde que seja adquirido por um investidor não vinculado ao vendedor e exclua a mera aquisição das ações de uma empresa;
+— a criação de um novo estabelecimento,
 
-50) «A mesma atividade ou atividade semelhante», uma atividade que se insere na mesma classe (código numérico de quatro dígitos) da nomenclatura estatística das atividades económicas NACE Rev. 2, nos termos do Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, que estabelece a nomenclatura estatística das atividades económicas NACE Revisão 2 e que altera o Regulamento (CEE) n.º 3037/90 do Conselho, assim como certos regulamentos CE relativos a domínios estatísticos específicos ([^7^](http://publications.europa.eu/resource/cellar/8fcd7471-f587-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0007));
+— o aumento da capacidade de um estabelecimento já existente,
 
-51) «Investimento inicial a favor de uma nova atividade económica»,
+— a diversificação da produção de um estabelecimento no que se refere a produtos não fabricados ou serviços não prestados anteriormente nesse estabelecimento, ou
 
-a) Um investimento em ativos corpóreos e incorpóreos relacionados com a criação de um novo estabelecimento, ou com a diversificação da atividade de um estabelecimento, na condição de a nova atividade não ser a mesma ou uma atividade semelhante à atividade anteriormente exercida no estabelecimento;
+— uma alteração fundamental do processo de produção global do(s) produto(s) ou da prestação global do(s) serviço(s) abrangido(s) pelo investimento no estabelecimento;
 
-b) A aquisição dos ativos pertencentes a um estabelecimento que tenha fechado ou teria fechado se não tivesse sido adquirido, desde que seja adquirido por um investidor não vinculado ao vendedor, na condição de a nova atividade a efetuar com os ativos adquiridos não ser a mesma atividade ou uma atividade semelhante à anteriormente exercida no estabelecimento antes da aquisição;
+b) A aquisição dos ativos pertencentes a um estabelecimento que encerrou ou teria encerrado se não tivesse sido adquirido. A mera aquisição das ações de uma empresa não é considerada um investimento inicial.
+
+50) «A mesma atividade ou uma atividade semelhante», uma atividade da mesma classe (código numérico de quatro dígitos) da nomenclatura estatística das atividades económicas NACE Rev. 2 (NACE Rev. 2);
+
+51) «Investimento inicial a favor de uma nova atividade económica»:
+
+a) Um investimento em ativos corpóreos e incorpóreos relacionado com um ou ambos os seguintes elementos:
+
+— a criação de um novo estabelecimento,
+
+— a diversificação da atividade de um estabelecimento, na condição de a nova atividade não ser a mesma atividade ou uma atividade semelhante a uma atividade anteriormente realizada no estabelecimento; ou
+
+b) A aquisição de ativos pertencentes a um estabelecimento que encerrou ou teria encerrado se não tivesse sido adquirido, na condição de a nova atividade a efetuar com os ativos adquiridos não ser a mesma atividade ou uma atividade semelhante à anteriormente exercida no estabelecimento antes da aquisição.
 
 52) «Grande projeto de investimento», um investimento inicial que envolva custos elegíveis superiores a 50 milhões de EUR, calculados a preços e à taxa de câmbio na data em que o auxílio é concedido;
 

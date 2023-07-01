@@ -4,27 +4,31 @@
 
 2.
 
-Os custos elegíveis devem ser um dos seguintes custos ou ambos:
+São elegíveis um ou vários dos seguintes custos:
 
-a) Os custos de investimento em ativos corpóreos e incorpóreos;
+a) Os custos de investimento em ativos corpóreos e incorpóreos, incluindo os custos pontuais não amortizáveis diretamente relacionados com o investimento e a sua instalação inicial;
 
-b) Os custos salariais estimados do emprego diretamente criado pelo projeto de investimento, calculados para um período de dois anos.
+b) Os custos salariais estimados do emprego diretamente criado pelo projeto de investimento, calculados ao longo de dois anos;
+
+c) Uma combinação de parte dos custos a que se referem as alíneas a) e b), que não exceda o montante da alínea a) ou b), consoante o que for mais elevado.
 
 3.
 
 A fim de serem considerados custos elegíveis para efeitos do presente artigo, os investimentos devem incluir:
 
-a) Um investimento em ativos corpóreos e/ou incorpóreos relacionado com a criação de um novo estabelecimento, alargamento de um estabelecimento existente, diversificação da produção de um estabelecimento para novos produtos adicionais ou mudança fundamental do processo de produção global de um estabelecimento existente; ou
+a) Um investimento em ativos corpóreos e incorpóreos relacionado com a criação de um novo estabelecimento; o aumento da capacidade de um estabelecimento existente; a diversificação da produção de um estabelecimento em produtos não fabricados ou serviços não prestados anteriormente nesse estabelecimento; ou uma alteração fundamental do processo de produção global do(s) produto(s) ou da prestação global do(s) serviço(s) abrangido(s) pelo investimento no estabelecimento; ou
 
-b) A aquisição dos ativos pertencentes a um estabelecimento, se forem preenchidas as seguintes condições:
+b) A aquisição dos ativos pertencentes a um estabelecimento que encerrou ou teria encerrado se não tivesse sido adquirido. A mera aquisição das ações de uma empresa não é considerada um investimento. A operação deve ser realizada em condições de mercado. Em princípio, apenas devem ser tomados em consideração os custos de aquisição dos ativos a terceiros não relacionados com o comprador. Contudo, se um membro da família do proprietário inicial, ou um ou mais empregados, adquirir uma pequena empresa, não se aplica a condição segundo a qual os ativos devem ser adquiridos a terceiros não relacionados com o adquirente.
 
-— o estabelecimento encerrou ou teria encerrado se não tivesse sido adquirido,
+Por conseguinte, um investimento de substituição não constitui um investimento na aceção do presente número.
 
-— os ativos são adquiridos a terceiros não relacionados com o adquirente,
+3-A.
 
-— a operação é realizada em condições de mercado.
+Os custos relacionados com a locação de ativos corpóreos podem ser tidos em conta nas seguintes condições:
 
-Se um membro da família do proprietário inicial, ou um empregado, adquirir uma pequena empresa, não deve ser exigida a condição segundo a qual os ativos devem ser adquiridos a terceiros não relacionados com o adquirente. A mera aquisição das ações de uma empresa não deve ser considerada um investimento.
+a) No caso de terrenos e edifícios, o contrato de locação deve continuar a vigorar pelo menos três anos após a data prevista de conclusão do investimento;
+
+b) No caso de instalações ou máquinas, o contrato de locação deve assumir a forma de uma locação financeira e prever a obrigação de o beneficiário do auxílio adquirir o ativo no termo do contrato.
 
 4.
 
@@ -32,11 +36,11 @@ Os ativos incorpóreos devem preencher todas as seguintes condições:
 
 a) Devem ser exclusivamente utilizados no estabelecimento beneficiário do auxílio;
 
-b) Devem ser considerados como ativos amortizáveis;
+b) Devem ser amortizáveis;
 
 c) Devem ser adquiridos em condições de mercado a terceiros não relacionados com o adquirente;
 
-d) Devem ser incluídos nos ativos da empresa durante, pelo menos, três anos.
+d) Devem ser incluídos nos ativos da empresa que recebe o auxílio durante, pelo menos, três anos.
 
 5.
 

@@ -12,13 +12,13 @@ b) São cofinanciados pelos fundos estruturais e de investimento europeus;
 
 c) Apoiam a implementação de uma «estratégia integrada de desenvolvimento urbano sustentável».
 
-3. O investimento total num projeto de desenvolvimento urbano, no âmbito de qualquer medida de auxílio ao desenvolvimento urbano, não deve exceder 20 milhões de EUR.
+3. O investimento total num projeto de desenvolvimento urbano, no âmbito de qualquer medida de auxílio ao desenvolvimento urbano, não deve exceder 22 milhões de EUR.
 
 4. Os custos elegíveis devem ser os custos globais do projeto de desenvolvimento urbano na medida em que sejam conformes com os artigos 37.º e 65.° do Regulamento (UE) n.º 1303/2013, ou com os artigos 67.º e 68.º do Regulamento (UE) 2021/1060, conforme aplicável.
 
 5. Os auxílios concedidos por um fundo de desenvolvimento urbano a projetos de desenvolvimento urbano elegíveis podem assumir a forma de instrumentos de capital próprio, quase-capital, empréstimos, garantias, ou uma combinação dos mesmos.
 
-6. Os auxílios ao desenvolvimento urbano devem mobilizar investimentos adicionais por parte de investidores privados, ao nível dos fundos de desenvolvimento urbano ou dos projetos de desenvolvimento urbano, de modo a atingir um montante agregado de, no mínimo, 30 % do total do financiamento concedido a um projeto de desenvolvimento urbano.
+6. Os auxílios ao desenvolvimento urbano devem mobilizar investimentos adicionais por parte de investidores privados independentes, na aceção do artigo 2.º, ponto 72, ao nível dos fundos de desenvolvimento urbano ou dos projetos de desenvolvimento urbano, de modo a atingir um montante agregado de, no mínimo, 20 % do total do financiamento concedido a um projeto de desenvolvimento urbano.
 
 7. Os investidores públicos e privados podem fornecer contribuições pecuniárias ou em espécie ou uma combinação de ambas para a execução de um projeto de desenvolvimento urbano. Uma contribuição em espécie deve ser tida em conta pelo seu valor de mercado, tal como certificado por um perito qualificado independente ou por um organismo oficial autorizado.
 

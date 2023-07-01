@@ -4,4 +4,4 @@
 
 2. O intermediário financeiro comercial que concede financiamento ao beneficiário final deve reter uma exposição ao risco mínima de 20% para cada operação de financiamento.
 
-3. O montante nominal do financiamento total concedido a cada beneficiário final através do intermediário financeiro comercial não deve exceder 7,5 milhões de euros.
+3. O montante nominal do financiamento total concedido a cada beneficiário final através de todos os intermediários financeiros comerciais não deve exceder 8,25 milhões de EUR.

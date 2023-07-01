@@ -8,13 +8,13 @@ Nas zonas escassamente povoadas, os regimes de auxílio regional ao funcionament
 
 a) O auxílio é objetivamente quantificável *ex ante* com base num montante fixo ou por tonelada/quilómetro ou qualquer outra unidade apropriada;
 
-b) Os custos adicionais de transporte são calculados em função do percurso das mercadorias dentro da fronteira nacional do Estado-Membro em causa, utilizando os meios de transporte com os custos mais baixos para o beneficiário.
+b) Os custos adicionais de transporte são calculados em função do percurso das mercadorias dentro da fronteira nacional do Estado-Membro em causa, utilizando os meios de transporte com os custos mais baixos para o beneficiário. O Estado-Membro pode impor normas ambientais a cumprir pelo modo de transporte escolhido e, se essas normas forem impostas ao beneficiário, pode basear o cálculo dos custos adicionais de transporte no custo mais baixo para o cumprimento dessas normas ambientais.
 
 A intensidade de auxílio não deve exceder 100 % dos custos adicionais de transporte, tal como estabelecidos no presente número.
 
 3.
 
-Em zonas muito escassamente povoadas, os regimes de auxílio regional ao funcionamento devem prevenir ou reduzir o despovoamento nas seguintes condições:
+Em regiões escassamente povoadas e muito escassamente povoadas, os regimes de auxílio regional ao funcionamento devem prevenir ou reduzir o despovoamento nas seguintes condições:
 
 a) Os beneficiários exercem a sua atividade económica na zona em causa;
 

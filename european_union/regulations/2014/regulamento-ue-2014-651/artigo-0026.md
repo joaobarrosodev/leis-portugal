@@ -10,6 +10,6 @@
 
 5. Os custos elegíveis devem ser os custos de investimento em ativos incorpóreos e corpóreos.
 
-6. A intensidade de auxílio não deve exceder 50 % dos custos elegíveis.
+6. A intensidade de auxílio não deve exceder 50 % dos custos elegíveis. A intensidade de auxílio pode ser aumentada até 60 %, desde que pelo menos dois Estados-Membros concedam o financiamento público ou uma infraestrutura de investigação avaliada e selecionada a nível da União.
 
 7. Sempre que uma infraestrutura de investigação receber financiamento público tanto para atividades económicas como para atividades não económicas, os Estados-Membros devem criar um mecanismo de monitorização e de reembolso destinado a assegurar que a intensidade de auxílio aplicável não é excedida em resultado de um aumento da proporção das atividades económicas comparativamente à situação prevista na altura da concessão do auxílio.

@@ -4,7 +4,7 @@
 
 2.
 
-Na medida em que estejam relacionados com o projeto de cooperação, os custos seguintes, que terão o significado que lhes é atribuído pelo Regulamento Delegado (UE) n.º 481/2014 da Comissão ([^38^](http://publications.europa.eu/resource/cellar/8fcd7471-f587-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0038)) ou pelos artigos 38.º a 44.° do Regulamento (UE) 2021/1059, conforme aplicável, são custos elegíveis:
+Na medida em que estejam relacionados com o projeto de cooperação, os custos seguintes, que terão o significado que lhes é atribuído pelo Regulamento Delegado (UE) n.º 481/2014 da Comissão ([^56^](http://publications.europa.eu/resource/cellar/e29b65e7-3061-11ee-9e98-01aa75ed71a1.0020.03/DOC_2#E0058)) ou pelos artigos 38.º a 44.° do Regulamento (UE) 2021/1059, conforme aplicável, são custos elegíveis:
 
 a) os custos do pessoal;
 

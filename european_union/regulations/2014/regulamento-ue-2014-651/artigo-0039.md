@@ -2,29 +2,33 @@
 
 1. Os auxílios ao investimento a favor de projetos de eficiência energética em edifícios devem ser compatíveis com o mercado interno, na aceção do artigo 107.º, n.º 3, do Tratado, e devem ser isentos da obrigação de notificação imposta pelo artigo 108.º, n.º 3, do Tratado, desde que preencham as condições estabelecidas no presente artigo e no capítulo I.
 
-2. São elegíveis ao abrigo do presente artigo os projetos de eficiência energética relacionados com edifícios.
+2. São elegíveis para auxílio ao abrigo do presente artigo os investimentos destinados a melhorar a eficiência energética dos edifícios.
 
 2-A.
 
-Se o investimento estiver relacionado com a melhoria da eficiência energética de: i) edifícios residenciais; ii) edifícios afetos à prestação de serviços de educação ou de serviços sociais; iii) edifícios afetos a atividades relacionadas com a administração pública ou com serviços de justiça, de polícia ou de combate a incêndios, ou iv) edifícios referidos nas subalíneas i), ii) ou iii) e em que as atividades que não sejam as referidas nessas subalíneas ocupem menos de 35% da superfície, os projetos de eficiência energética ao abrigo do presente artigo podem também ser combinados com qualquer um dos seguintes investimentos:
+Os auxílios concedidos para a melhoria da eficiência energética do edifício podem ser combinados com auxílios para todas ou algumas das seguintes medidas:
 
-a) instalações de energia renovável integradas no local, que produzem eletricidade e/ou calor;
+a) Instalação de equipamentos integrados no local que produzam eletricidade, aquecimento ou arrefecimento a partir de fontes de energia renováveis, incluindo, nomeadamente, painéis fotovoltaicos e bombas de calor;
 
-b) equipamento para armazenamento da energia produzida pelas instalações locais de produção de energia renovável;
+b) Instalação de equipamento de armazenamento de energia gerada por instalações de energia renovável no local. O equipamento de armazenamento deve absorver anualmente, pelo menos, 75 % da sua energia a partir da instalação de produção de energia renovável diretamente ligada;
 
-c) equipamentos e infraestruturas conexas incorporados no edifício para o carregamento de veículos elétricos dos utilizadores do edifício;
+c) Investimentos na ligação a um sistema de aquecimento e/ou arrefecimento urbano energeticamente eficiente e equipamento conexo;
 
-d) investimentos na digitalização do edifício, em especial para aumentar a sua aptidão para tecnologias inteligentes. Os investimentos elegíveis podem incluir intervenções limitadas à cablagem passiva no interior dos edifícios ou à cablagem estruturada para redes de dados e, se necessário, à parte acessória da rede passiva na propriedade privada fora do edifício. Exclui-se a cablagem para redes de dados situadas fora da propriedade privada.
+d) Construção e instalação de infraestruturas de carregamento para utilização por utilizadores do edifício e infraestruturas conexas, como condutas, quer o parque de estacionamento se encontre dentro do edifício, quer se encontre num local fisicamente adjacente ao edifício;
+
+e) Instalação de equipamento para a digitalização do edifício, em especial para aumentar a aptidão para tecnologias inteligentes. Os investimentos elegíveis podem incluir as intervenções limitadas à cablagem passiva no interior do edifício ou cablagem estruturada para redes de dados e a parte auxiliar da infraestrutura de banda larga na propriedade a que o edifício pertence, com exceção da cablagem para redes de dados exteriores à propriedade;
+
+f) Investimentos em coberturas ecológicas e equipamento para retenção e utilização de águas pluviais.
 
 3. Os custos elegíveis são os custos totais do projeto de eficiência energética, com exceção dos relativos aos edifícios a que se refere o n.º 2-A, em que os custos elegíveis são os custos totais do projeto de eficiência energética, bem como os custos de investimento dos diversos equipamentos enumerados no n.º 2-A.
 
 4. Os auxílios são concedidos sob a forma de dotação, capital próprio, garantia ou empréstimo a um fundo de eficiência energética ou a outro intermediário financeiro, que o deve transferir, tanto quanto possível, para os beneficiários finais, ou seja, os proprietários ou arrendatários dos edifícios, sob a forma de financiamento acrescido, menos requisitos em matéria de garantias, prémios de garantia mais baixos ou taxas de juro reduzidas.
 
-5. Os auxílios concedidos pelo fundo de eficiência energética ou por outro intermediário financeiro aos projetos de eficiência energética elegíveis podem assumir a forma de empréstimos ou garantias. O valor nominal do empréstimo ou o montante garantido não deve exceder 15 milhões de euros por projeto a nível dos beneficiários finais, exceto no caso dos investimentos combinados referidos no n.º 2-A, em que não deve exceder 30 milhões de euros. A garantia não deve exceder 80% do empréstimo subjacente.
+5. [**►M6**](http://publications.europa.eu/resource/celex/32023R1315) O fundo de eficiência energética ou outro intermediário financeiro deve conceder empréstimos ou garantias aos projetos de eficiência energética elegíveis. O valor nominal do empréstimo ou o montante garantido não deve exceder 25 milhões de EUR por beneficiário final e por projeto, exceto no caso dos investimentos combinados referidos no n.º 2-A, em que não deve exceder 30 milhões de EUR.**◄** A garantia não deve exceder 80% do empréstimo subjacente.
 
 6. O reembolso pelos proprietários do edifício ao fundo de eficiência energética ou a outro intermediário financeiro não deve ser inferior ao valor nominal do empréstimo.
 
-7. Os auxílios à eficiência energética devem mobilizar um investimento adicional por parte dos investidores privados de, no mínimo, 30 % do financiamento total concedido a um projeto de eficiência energética. Quando o auxílio for concedido por um fundo de eficiência energética, a mobilização do investimento privado pode ser efetuada ao nível do fundo de eficiência energética e/ou ao nível dos projetos de eficiência energética, de modo a alcançar, no total, um mínimo de 30 % do financiamento total concedido a um projeto de eficiência energética.
+7. Os auxílios à eficiência energética devem mobilizar um investimento adicional por parte dos investidores privados independentes, na aceção do artigo 2.º, ponto 72, de, no mínimo, 30 % do financiamento total concedido a um projeto de eficiência energética. Quando o auxílio for concedido por um fundo de eficiência energética, a mobilização de tal investimento privado pode ser efetuada ao nível do fundo de eficiência energética e/ou ao nível dos projetos de eficiência energética, de modo a alcançar, no total, um mínimo de 30 % do financiamento total concedido a um projeto de eficiência energética.
 
 8.
 
@@ -40,7 +44,7 @@ d) No caso das garantias, a taxa de garantia deve ser limitada a 80 % e as perda
 
 e) Os investidores devem ter a possibilidade de ser representados nos órgãos de governação do fundo de eficiência energética ou do intermediário financeiro, como o conselho de supervisão ou o comité consultivo:
 
-f) O fundo deficiência energética ou o intermediário financeiro devem ser estabelecidos de acordo com a legislação aplicável e o Estado-Membro deve prever um processo de devida diligência para assegurar uma estratégia de investimento sólida do ponto de vista comercial, a fim de implementar a medida de auxílio a favor da eficiência energética.
+f) O fundo de eficiência energética ou o intermediário financeiro devem ser estabelecidos de acordo com a legislação aplicável e o Estado-Membro deve garantir um processo de devida diligência para assegurar a aplicação de uma estratégia de investimento sólida do ponto de vista comercial, a fim de implementar a medida de auxílio a favor da eficiência energética.
 
 9.
 
@@ -56,4 +60,12 @@ d) Devem definir uma estratégia de investimento, critérios e uma proposta de c
 
 e) Para os fundos públicos investidos no fundo de eficiência energética ou concedidos ao intermediário financeiro deve haver uma estratégia clara e realista de saída, permitindo que o mercado financie projetos de eficiência energética quando pronto a fazê-lo.
 
-10. As melhorias em termos de eficiência energética efetuadas para assegurar que o beneficiário cumpre as normas da União já adotadas não devem ser isentas da obrigação de notificação ao abrigo do presente artigo.
+10. Não devem ser concedidos auxílios ao abrigo do presente artigo a favor de investimentos destinados a cumprir as normas da União já adotadas e em vigor.
+
+11. Podem ser concedidos auxílios ao abrigo do presente artigo a favor de investimentos destinados a cumprir as normas da União que já tenham sido adotadas, mas ainda não estejam em vigor. Se as normas pertinentes da União forem normas mínimas de desempenho energético, o auxílio deve ser concedido antes de as normas se tornarem obrigatórias para a empresa em causa. Nesse caso, o Estado-Membro tem de assegurar que os beneficiários apresentam um plano de renovação e um calendário precisos que demonstrem que a renovação objeto de auxílio é, pelo menos, suficiente para assegurar o cumprimento das normas mínimas de desempenho energético. Se as normas pertinentes da União forem diferentes das normas mínimas de desempenho energético, o investimento deve ser executado e concluído pelo menos 18 meses antes de a norma entrar em vigor.
+
+12. Também podem ser concedidos auxílios à melhoria da eficiência energética do equipamento de aquecimento e arrefecimento no interior do edifício.
+
+13. Os auxílios à instalação de equipamento energético alimentado a combustíveis fósseis, incluindo gás natural, não estão isentos, ao abrigo do presente artigo, da obrigação de notificação imposta pelo artigo 108.º, n.º 3, do Tratado.
+
+14. O Estado-Membro pode confiar a implementação da medida de auxílio a uma entidade mandatada.

@@ -4,4 +4,4 @@
 
 2. Sempre que o operador da plataforma for uma pequena empresa, a medida de auxílio pode assumir a forma de auxílio a empresas em fase de arranque a favor do operador da plataforma, sendo neste caso aplicáveis as condições estabelecidas no artigo 22.º.
 
-A medida de auxílio pode assumir a forma de incentivos fiscais a favor de investidores privados independentes que sejam pessoas singulares, no que se refere aos seus investimentos em financiamento de risco em empresas elegíveis, efetuados através de uma plataforma de negociação alternativa nas condições previstas no artigo 21.º.
+A medida de auxílio pode assumir a forma de incentivos fiscais a favor de investidores privados independentes que sejam pessoas singulares, no que se refere aos seus investimentos em financiamento de risco em empresas elegíveis, efetuados através de uma plataforma de negociação alternativa nas condições previstas no artigo 21.º-A, n.^os^ 2 e 5.

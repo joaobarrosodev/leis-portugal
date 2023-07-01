@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-04-05 | REGULAMENTO (UE) 2017/1084 DA COMISSÃO de 14 de junho e 2017 e mais 2 atos |
 | 2021-08-01 | REGULAMENTO (UE) 2021/1237 |
 | 2023-05-25 | M5 |
+| 2023-07-01 | REGULAMENTO (UE) 2023/1315 |

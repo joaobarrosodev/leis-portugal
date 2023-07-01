@@ -44,7 +44,7 @@ Em derrogação aos n.^os^ 2, 3 e 4, as seguintes categorias de auxílio não s�
 
 a) Auxílios regionais ao funcionamento e auxílios regionais ao desenvolvimento urbano, se forem satisfeitas as condições pertinentes definidas nos artigos 15.º e 16.º;
 
-b) Auxílios ao acesso das PME ao financiamento, se forem satisfeitas as condições relevantes definidas nos artigos 21.º e 22.º;
+b) Auxílios ao acesso das PME ao financiamento, se estiverem preenchidas as condições relevantes definidas nos artigos 21.º, 21.º-A e 22.º;
 
 c) Auxílios à contratação de trabalhadores desfavorecidos sob a forma de subvenções salariais e auxílios ao emprego de trabalhadores com deficiência sob a forma de subvenções salariais, se forem satisfeitas as condições definidas nos artigos 32.º e 33.º, respetivamente;
 
@@ -64,4 +64,14 @@ j) auxílios a projetos de investigação e desenvolvimento aos quais tenha sido
 
 k) auxílios incluídos em produtos financeiros apoiados pelo Fundo InvestEU, se estiverem preenchidas as condições previstas na secção 16 do capítulo III;
 
-l) auxílios às PME que participam ou beneficiam de projetos de desenvolvimento local de base comunitária («DLBC») e em projetos do grupo operacional da Parceria Europeia de Inovação para a produtividade e a sustentabilidade agrícolas («PEI»), se estiverem preenchidas as condições pertinentes previstas no artigo 19.º-A ou no artigo 19.º-B
+l) Auxílios às PME que participam ou beneficiam de projetos de desenvolvimento local de base comunitária («DLBC»), se estiverem preenchidas as condições pertinentes previstas no artigo 19.º-A ou 19.º-B;
+
+m) Auxílios à reparação de danos ambientais e à reabilitação de *habitats* naturais e ecossistemas, sempre que os custos de reparação ou reabilitação excedam o aumento do valor do terreno ou da propriedade e estejam preenchidas as condições estabelecidas no artigo 45.º;
+
+n) Auxílios à proteção da biodiversidade e à aplicação de soluções baseadas na natureza para a adaptação às alterações climáticas e a atenuação dos seus efeitos, se estiverem preenchidas as condições estabelecidas no artigo 45.º;
+
+o) Auxílios à promoção de energia proveniente de fontes renováveis ao abrigo dos artigos 41.º, 42.º e 43.º, quando sejam concedidos automaticamente de acordo com critérios objetivos e não discriminatórios, não exercendo o Estado-Membro nenhum outro poder discricionário, e a medida tenha sido adotada e esteja em vigor antes do início dos trabalhos relativos ao projeto ou à atividade objeto de auxílio;
+
+p) Auxílios às microempresas sob a forma de intervenções públicas relativas ao fornecimento de eletricidade, gás ou calor, se estiverem preenchidas as condições previstas no artigo 19.º-C;
+
+q) Auxílios às PME sob a forma de intervenções públicas temporárias relativas ao fornecimento de eletricidade, de gás ou de calor produzido a partir de gás natural ou de eletricidade para atenuar o impacto das subidas de preços após a guerra de agressão da Rússia contra a Ucrânia, se estiverem preenchidas as condições previstas no artigo 19.º-D.

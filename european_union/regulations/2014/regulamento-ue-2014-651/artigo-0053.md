@@ -60,7 +60,7 @@ f) Custos de serviços de consultoria e serviços de apoio prestados por consult
 
 7. No que respeita aos auxílios ao funcionamento, o montante de auxílio não deve exceder o que é necessário para cobrir as perdas operacionais e um lucro razoável no período relevante. Tal deve ser assegurado *ex ante*, com base em projeções razoáveis, ou através de um mecanismo de recuperação (*claw-back*).
 
-8. No que respeita aos auxílios não superiores a 2 milhões de EUR, o montante máximo do auxílio pode ser fixado em 80 % dos custos elegíveis, em alternativa à aplicação do método referido nos n.^os^ 6 e 7.
+8. No que respeita aos auxílios não superiores a 2,2 milhões de EUR, o montante máximo do auxílio pode ser fixado em 80 % dos custos elegíveis, em alternativa à aplicação do método referido nos n.^os^ 6 e 7.
 
 9. [**►M1**](http://publications.europa.eu/resource/celex/32017R1084) Para as atividades definidas no n.º 2, alínea f), o montante máximo de auxílio não deve exceder quer a diferença entre os custos elegíveis e as receitas atualizadas do projeto quer 70 % dos custos elegíveis.**◄** As receitas devem ser deduzidas dos custos elegíveis *ex ante* ou através de um mecanismo de recuperação (*claw-back*). Os custos elegíveis devem ser os custos com a edição de música e literatura, nomeadamente os honorários dos autores (direitos de autor), tradutores e editores, outros custos editoriais (leitura, correção e revisão de provas tipográficas), *layout* e custos de pré-impressão e impressão ou custos de publicação eletrónica.
 
