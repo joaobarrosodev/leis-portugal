@@ -16,7 +16,7 @@ b) Identificar, de forma devidamente fundamentada, a forma de revisão extraordi
 
 a) Apresentar, de forma devidamente fundamentada, uma contraproposta;
 
-b) Realizar a revisão de preços segundo a forma contratualmente estabelecida, sendo, para os casos de revisão por fórmula, os coeficientes de atualização (Ct) resultantes dos respetivos cálculos multiplicados por um fator de compensação de 1,1;
+b) Realizar a revisão de preços segundo a forma contratualmente estabelecida, sendo, para os casos de revisão por fórmula, os coeficientes de atualização (Ct) resultantes dos respetivos cálculos multiplicados por um fator de compensação de 1,1, para pedidos realizados até 30 de junho de 2023, ou 1,04, para pedidos realizados a partir de 1 de julho de 2023;
 
 c) Incluir determinados materiais e mão de obra com revisão calculada pelo método de garantia de custos, aplicando-se aos restantes a fórmula constante do contrato, sem qualquer majoração.
 
@@ -29,3 +29,5 @@ c) Incluir determinados materiais e mão de obra com revisão calculada pelo mé
 7 - A correção das revisões de preços já apuradas segundo a forma de revisão de preços estabelecida no contrato é efetuada no mês seguinte à determinação da forma de revisão de preços.
 
 8 - A revisão extraordinária de preços prevista no presente artigo afasta a aplicação da revisão ordinária prevista nas cláusulas específicas constantes do contrato ao abrigo do Decreto-Lei n.º 6/2004, de 6 de janeiro, na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49-A/2023 - Diário da República n.º 126/2023, 1º Suplemento, Série I de 2023-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-a-2023-215066007), em vigor a partir de 2023-07-01
