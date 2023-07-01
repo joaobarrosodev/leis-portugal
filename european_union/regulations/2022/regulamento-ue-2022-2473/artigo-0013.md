@@ -1,0 +1,3 @@
+###### Artigo 13.º — Controlo
+
+Os Estados-Membros devem manter registos pormenorizados com as informações e a documentação de apoio necessárias para comprovar que todas as condições previstas no presente regulamento se encontram satisfeitas. Esses registos devem ser conservados durante 10 anos a contar da data em que o auxílio *ad hoc* foi concedido ou da data em que o último auxílio foi concedido ao abrigo do regime. O Estado-Membro em causa deve comunicar à Comissão, no prazo de 20 dias úteis ou num prazo mais alargado eventualmente fixado no pedido, todas as informações e documentação de apoio que a Comissão considere necessárias para controlar a aplicação do presente regulamento.
