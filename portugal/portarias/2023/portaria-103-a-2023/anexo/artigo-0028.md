@@ -4,7 +4,7 @@
 
 2 - As despesas previstas nas alíneas a) e b) do n.º 1 e nos n.os 3 a 5 do artigo 25.º:
 
-a) Para os territórios previstos no mapa de auxílios com finalidade regional 2022-2027, aprovado pela Comissão Europeia (Auxílio Estatal n.º SA 100752), respeitam:
+a) Para os territórios previstos no mapa de auxílios com finalidade regional para 2022-2027, aprovado pela Comissão Europeia (Auxílio Estatal n.º SA. 100752 e n.º SA. 106697), respeitam:
 
 i) As orientações relativas aos auxílios estatais com finalidade regional para 2022-2027 (Comunicação 2021/C 153/01), para as operações que ultrapassem os limiares de notificação previstos no artigo 4.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual;
 
@@ -15,3 +15,5 @@ b) Para os territórios não previstos no mapa de auxílios com finalidade regio
 3 - As despesas previstas na alínea c) do n.º 1 do artigo 25.º respeitam o artigo 28.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual.
 
 4 - As despesas previstas na alínea d) do n.º 1 do artigo 25.º respeitam o artigo 31.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual.
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 184/2023 - Diário da República n.º 127/2023, Série I de 2023-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/184-2023-215085999), em vigor a partir de 2023-07-04

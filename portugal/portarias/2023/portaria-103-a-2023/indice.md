@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## ANEXO — REGULAMENTO ESPECÍFICO DA ÁREA TEMÁTICA INOVAÇÃO E TRANSIÇÃO DIGITAL, NO ÂMBITO DOS SISTEMAS DE INCENTIVOS DO PORTUGAL 2030
+
 ## Título I — Disposições gerais
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
