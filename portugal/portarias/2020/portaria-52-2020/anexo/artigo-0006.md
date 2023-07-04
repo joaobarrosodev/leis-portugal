@@ -36,10 +36,12 @@ xii) Vítima de tráfico de seres humanos;
 
 e) Criação de postos de trabalho para destinatários com qualificação de nível 5, 6, 7 ou 8 do Quadro Nacional de Qualificações, inativos ou desempregados e residentes em territórios não classificados como Territórios do Interior, estimulando a mobilidade geográfica de trabalhadores;
 
-f) Criação de postos de trabalho para pessoas que não tenham registos na segurança social como trabalhadores por conta de outrem, nem como trabalhadores independentes nos 6 meses anteriores à contratação.
+f) Criação de postos de trabalho para pessoas que não tenham registos na segurança social como trabalhadores por conta de outrem, nem como trabalhadores independentes, nos 6 meses anteriores à contratação.
 
 2 - São elegíveis os contratos de trabalho sem termo, desde que celebrados após a apresentação da candidatura.
 
 3 - As situações previstas na alínea e) do n.º 1 do presente artigo só se aplicam à modalidade + CO3SO Emprego Interior.
 
 > Nota: [Portaria n.º 185/2023 - Diário da República n.º 127/2023, Série I de 2023-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/185-2023-215086000) A alteração ao presente artigo produz efeitos relativamente às operações que, à data de 4 de julho de 2023, se encontram em curso.
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 185/2023 - Diário da República n.º 127/2023, Série I de 2023-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/185-2023-215086000), em vigor a partir de 2023-07-04

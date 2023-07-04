@@ -2,7 +2,7 @@
 
 1 - O incumprimento, por parte dos beneficiários, das obrigações relativas ao apoio financeiro concedido no âmbito do presente regulamento determina a revogação da decisão, total ou parcial, e a restituição a que haja lugar, nos termos do artigo 26.º do Decreto-Lei n.º 159/2014, de 27 de outubro, na sua redação atual.
 
-2 - O disposto no número anterior não é aplicável no caso em que o beneficiário proceda à substituição do trabalhador, no prazo de 20 dias úteis a contar da data em que se verificou o motivo que fundamenta a substituição, cujo posto de trabalho é objeto de apoio, por cessação do respetivo contrato de trabalho, quando ao abrigo dos motivos previstos nas alíneas a) a c) do número seguinte, por outro trabalhador, desde que este cumpra as condições previstas no artigo 6.º
+2 - O disposto no número anterior não é aplicável no caso em que o beneficiário proceda à substituição do trabalhador, no prazo de 20 dias úteis a contar da data em que se verificou o motivo que fundamenta a substituição, quando ao abrigo dos motivos previstos nas alíneas a) a c) do número seguinte, e desde que cumpridas as condições previstas no artigo 6.º, podendo o referido prazo de 20 dias úteis ser prorrogado, mediante autorização da respetiva autoridade de gestão.
 
 3 - Sempre que não se verifique a substituição prevista no número anterior, o financiamento é reduzido relativamente ao posto de trabalho em causa e apenas a partir do momento em que se verifica uma das seguintes situações:
 
@@ -29,3 +29,5 @@ b) Resolução lícita de contrato de trabalho pelo trabalhador.
 113059058
 
 > Nota: [Portaria n.º 185/2023 - Diário da República n.º 127/2023, Série I de 2023-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/185-2023-215086000) A alteração ao presente artigo produz efeitos relativamente às operações que, à data de 4 de julho de 2023, se encontram em curso.
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 185/2023 - Diário da República n.º 127/2023, Série I de 2023-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/185-2023-215086000), em vigor a partir de 2023-07-04
