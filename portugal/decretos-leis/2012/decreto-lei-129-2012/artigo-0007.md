@@ -2,13 +2,7 @@
 
 1 - A comissão de jogos é o órgão responsável pela orientação, acompanhamento e supervisão da atividade do Serviço de Regulação e Inspeção de Jogos, assegurando a ligação com o conselho diretivo do Turismo de Portugal, I.P..
 
-2 - A comissão de jogos é composta:
-
-a) Pelo presidente do conselho diretivo, que preside;
-
-b) Pelo vice-presidente;
-
-c) Pelo diretor do Serviço de Regulação e Inspeção de Jogos.
+2 - A comissão de jogos é composta por dois membros do conselho diretivo, dos quais um preside, a designar por este conselho, e pelo diretor do Serviço de Regulação e Inspeção de Jogos.
 
 3 - Sem prejuízo das competências conferidas por lei ou que nela sejam delegadas ou subdelegadas, a comissão de jogos possui poderes de controlo, inspeção, regulação e sancionatórios, competindo-lhe, com a faculdade de delegar, nomeadamente:
 
@@ -57,5 +51,7 @@ u) Autorizar a aquisição, oneração e locação de bens e serviços, nos term
 4 - A comissão de jogos tem ainda competência em todas as matérias que, nos termos do presente decreto-lei e da demais legislação aplicável, não se encontrem atribuídas a outro órgão.
 
 5 - As regras de funcionamento da comissão de jogos são estabelecidas em regulamento interno, a aprovar pelo conselho diretivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2023 - Diário da República n.º 127/2023, Série I de 2023-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2023-215085998), em vigor a partir de 2023-07-04
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 66/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2015-67098359), em vigor a partir de 2015-06-28

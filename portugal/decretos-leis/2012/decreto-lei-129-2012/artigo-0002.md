@@ -6,4 +6,6 @@
 
 3 - O Turismo de Portugal, I. P., dispõe de escolas de hotelaria e turismo, que se caracterizam como serviços territorialmente desconcentrados, cuja composição, competências e funcionamento constam de diploma próprio.
 
-4 - O Turismo de Portugal, I. P., pode constituir equipas de turismo, que funcionam de forma unificada, e na dependência funcional do chefe de missão diplomática, ou a ele equiparado, nos serviços periféricos externos do Ministério dos Negócios Estrangeiros (MNE).
+4 - O Turismo de Portugal, I. P., desenvolve a sua ação no exterior, através de uma rede de equipas de turismo no estrangeiro, que atua de forma unificada com os serviços periféricos externos do Ministério dos Negócios Estrangeiros (MNE), da respetiva área geográfica e na dependência funcional do chefe de missão diplomática, ou a ele equiparado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2023 - Diário da República n.º 127/2023, Série I de 2023-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2023-215085998), em vigor a partir de 2023-07-04

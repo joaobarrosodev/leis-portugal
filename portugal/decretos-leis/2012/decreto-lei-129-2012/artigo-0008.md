@@ -2,19 +2,13 @@
 
 1 - O conselho de crédito é o órgão responsável por coadjuvar o conselho diretivo em matéria de controlo orçamental e financeiro do Turismo de Portugal, I. P.
 
-2 - O conselho de crédito é composto:
-
-a) Pelo presidente do conselho diretivo, que preside;
-
-b) Por um membro do conselho diretivo, por este designado;
-
-c) Pelo dirigente responsável pela área financeira do Turismo de Portugal, I. P.
+2 - O conselho de crédito é composto por dois membros do conselho diretivo, dos quais um preside, a designar por este conselho, e pelo diretor financeiro do Turismo de Portugal, I. P.
 
 3 - Sem prejuízo das competências conferidas por lei ou que nele sejam delegadas ou subdelegadas, compete ao conselho de crédito:
 
 a) Apoiar o conselho diretivo em matéria de controlo orçamental e financeiro;
 
-b) Apoiar o conselho diretivo no acompanhamento da evolução da receita;
+b) Apoiar o conselho diretivo no acompanhamento da evolução da receita e da despesa
 
 c) Autorizar o pagamento de parcelas dos apoios e financiamentos aprovados, independentemente do seu âmbito;
 
@@ -23,3 +17,5 @@ d) Autorizar a libertação de verbas provenientes das contrapartidas das zonas 
 e) Autorizar todos os pagamentos, bem como a concessão de moratórias.
 
 4 - As regras de funcionamento do conselho de crédito são estabelecidas em regulamento interno, a aprovar pelo conselho diretivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2023 - Diário da República n.º 127/2023, Série I de 2023-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2023-215085998), em vigor a partir de 2023-07-04

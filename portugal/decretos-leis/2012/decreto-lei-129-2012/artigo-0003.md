@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Missão e atribuições
 
-1 - O Turismo de Portugal, I. P., tem por missão o apoio ao investimento no setor do turismo, a qualificação e desenvolvimento das infraestruturas turísticas, a coordenação da promoção interna e externa de Portugal como destino turístico e o desenvolvimento da formação de recursos humanos do setor, bem como o controlo, inspeção e regulação da exploração e prática de jogos de fortuna ou azar de base territorial (jogos de base territorial) e de jogos de fortuna ou azar, de apostas desportivas à cota e de apostas hípicas, mútuas e à cota, quando praticados à distância, através de suportes eletrónicos, informáticos, telemáticos e interativos, ou por quaisquer outros meios (jogos e apostas online).
+1 - O Turismo de Portugal, I. P., tem por missão o apoio ao investimento no setor do turismo, a qualificação e desenvolvimento das infraestruturas turísticas, a coordenação da promoção interna e externa de Portugal como destino turístico, o desenvolvimento da formação de recursos humanos do setor, a promoção turística da competitividade das acessibilidades aéreas, rodoferroviárias e de navegabilidade ao território nacional, bem como o controlo, inspeção e regulação da exploração e prática de jogos de fortuna ou azar de base territorial (jogos de base territorial) e de jogos de fortuna ou azar, de apostas desportivas à cota e de apostas hípicas, mútuas e à cota, quando praticados à distância, através de suportes eletrónicos, informáticos, telemáticos e interativos, ou por quaisquer outros meios (jogos e apostas online).
 
 2 - São atribuições do Turismo de Portugal, I. P.:
 
@@ -38,6 +38,12 @@ p) Controlar, inspecionar e regular a exploração e prática de jogos e apostas
 
 q) Gerir, em nome e representação do Estado, os contratos de concessão dos jogos, bem como acompanhar o seu cumprimento, quando não esteja expressamente prevista a intervenção do membro do Governo responsável pela área do turismo, e sem prejuízo da faculdade de subdelegação.
 
+r) Apoiar o Governo na dinamização das políticas de turismo que promovam a competitividade das acessibilidades aéreas, rodoferroviárias e de navegabilidade ao território nacional;
+
+s) Gerir, de forma integrada, a rede de equipas de turismo no estrangeiro a que se refere o n.º 4 do artigo anterior.
+
 3 - As atribuições do Turismo de Portugal, I.P., em matéria de controlo, inspeção e regulação dos jogos de base territorial e dos jogos e apostas online, são prosseguidas pela comissão de jogos e pelo Serviço de Regulação e Inspeção de Jogos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2023 - Diário da República n.º 127/2023, Série I de 2023-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2023-215085998), em vigor a partir de 2023-07-04
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 66/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2015-67098359), em vigor a partir de 2015-06-28

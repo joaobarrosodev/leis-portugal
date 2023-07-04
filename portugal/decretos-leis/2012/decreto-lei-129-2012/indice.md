@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Conselho de crédito](artigo-0008.md)
 
+[Artigo 8.º-A — Equipas de turismo](artigo-0008-a.md)
+
 [Artigo 9.º — Organização interna](artigo-0009.md)
 
 [Artigo 10.º — Estatuto dos membros do conselho diretivo](artigo-0010.md)
