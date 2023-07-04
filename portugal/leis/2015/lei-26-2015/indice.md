@@ -92,6 +92,10 @@
 
 [Artigo 36.º — Relações com os utilizadores](artigo-0036.md)
 
+[Artigo 36.º-A — Licenças coletivas com efeitos alargados](artigo-0036-a.md)
+
+[Artigo 36.º-B — Procedimento e publicitação](artigo-0036-b.md)
+
 [Artigo 37.º — Balcões de licenciamento conjunto](artigo-0037.md)
 
 [Artigo 37.º-A — Procedimentos de reclamação](artigo-0037-a.md)
