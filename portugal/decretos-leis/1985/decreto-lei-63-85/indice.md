@@ -120,6 +120,8 @@
 
 > Alterado pelo/a [Declaração - Diário da República n.º 99/1985, 2º Suplemento, Série I de 1985-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-422599), em vigor a partir de 1985-03-19
 
+[Artigo 39.º-A — Obras de arte visual no domínio público](anexo/artigo-0039-a.md)
+
 [Artigo 40.º — (Disponibilidade dos poderes patrimoniais)](anexo/artigo-0040.md)
 
 [Artigo 41.º — (Regime da autorização)](anexo/artigo-0041.md)
@@ -129,6 +131,18 @@
 [Artigo 43.º — (Transmissão ou oneração parciais)](anexo/artigo-0043.md)
 
 [Artigo 44.º — (transmissão total)](anexo/artigo-0044.md)
+
+[Artigo 44.º-A — Princípio de remuneração adequada e proporcionada](anexo/artigo-0044-a.md)
+
+[Artigo 44.º-B — Dever de informação](anexo/artigo-0044-b.md)
+
+[Artigo 44.º-C — Remuneração adicional](anexo/artigo-0044-c.md)
+
+[Artigo 44.º-D — Procedimento de resolução alternativa de litígios](anexo/artigo-0044-d.md)
+
+[Artigo 44.º-E — Direito de revogação](anexo/artigo-0044-e.md)
+
+[Artigo 44.º-F — Caráter imperativo](anexo/artigo-0044-f.md)
 
 [Artigo 45.º — (Usufruto)](anexo/artigo-0045.md)
 
@@ -212,6 +226,24 @@
 
 [Artigo 74.º — Registo da representação](anexo/artigo-0074.md)
 
+#### Secção III — Utilização de obras fora do circuito comercial
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 47/2023 - Diário da República n.º 117/2023, Série I de 2023-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214524782), em vigor a partir de 2023-07-04
+
+[Artigo 74.º-A — Obra fora do circuito comercial e instituição responsável pelo património cultural](anexo/artigo-0074-a.md)
+
+[Artigo 74.º-B — Utilizações de obras fora do circuito comercial](anexo/artigo-0074-b.md)
+
+[Artigo 74.º-C — Procedimento e publicitação](anexo/artigo-0074-c.md)
+
+[Artigo 74.º-D — Utilizações livres de obra fora do circuito comercial](anexo/artigo-0074-d.md)
+
+#### Secção IV — Do acesso a obras audiovisuais através de plataformas de vídeo a pedido e disponibilidade das mesmas
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 47/2023 - Diário da República n.º 117/2023, Série I de 2023-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214524782), em vigor a partir de 2023-07-04
+
+[Artigo 74.º-E — Mecanismos de negociação](anexo/artigo-0074-e.md)
+
 ### Capítulo II — Da utilização livre e permitida
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 92/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/92-2019-124417105), em vigor a partir de 2019-10-04
@@ -228,9 +260,9 @@
 
 [Artigo 78.º — (Publicação de obra não protegida)](anexo/artigo-0078.md)
 
-[Artigo 80.º — (Processo Braille)](anexo/artigo-0080.md)
-
 [Artigo 79.º — (Prelecções)](anexo/artigo-0079.md)
+
+[Artigo 80.º — (Processo Braille)](anexo/artigo-0080.md)
 
 [Artigo 81.º — Outras utilizações](anexo/artigo-0081.md)
 
@@ -454,6 +486,28 @@
 
 [Artigo 175.º — (Publicação fraccionada e periódica)](anexo/artigo-0175.md)
 
+#### Secção XI — Da utilização da obra por prestador de serviços de partilha de conteúdos em linha
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 47/2023 - Diário da República n.º 117/2023, Série I de 2023-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214524782), em vigor a partir de 2023-07-04
+
+[Artigo 175.º-A — Definições](anexo/artigo-0175-a.md)
+
+[Artigo 175.º-B — Utilização de conteúdos protegidos por prestadores de serviços de partilha de conteúdos em linha](anexo/artigo-0175-b.md)
+
+[Artigo 175.º-C — Atos de comunicação ao público não autorizados](anexo/artigo-0175-c.md)
+
+[Artigo 175.º-D — Limitação de obrigações quanto a novos prestadores de serviços de partilha de conteúdos em linha](anexo/artigo-0175-d.md)
+
+[Artigo 175.º-E — Dever de informação](anexo/artigo-0175-e.md)
+
+[Artigo 175.º-F — Procedimento de reclamação e reapreciação](anexo/artigo-0175-f.md)
+
+[Artigo 175.º-G — Resolução alternativa de litígios](anexo/artigo-0175-g.md)
+
+[Artigo 175.º-H — Proteção de dados pessoais](anexo/artigo-0175-h.md)
+
+[Artigo 175.º-I — Disponibilidade de conteúdos](anexo/artigo-0175-i.md)
+
 ## Título III — Dos direitos conexos
 
 [Artigo 176.º — Noção](anexo/artigo-0176.md)
@@ -483,6 +537,10 @@
 [Artigo 187.º — Direitos dos organismos de radiodifusão](anexo/artigo-0187.md)
 
 [Artigo 188.º — Duração](anexo/artigo-0188.md)
+
+[Artigo 188.º-A — Proteção de publicações de imprensa em utilizações em linha](anexo/artigo-0188-a.md)
+
+[Artigo 188.º-B — Remuneração](anexo/artigo-0188-b.md)
 
 [Artigo 189.º — Utilizações livres](anexo/artigo-0189.md)
 

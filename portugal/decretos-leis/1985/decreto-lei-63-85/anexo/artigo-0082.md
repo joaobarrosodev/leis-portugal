@@ -4,7 +4,9 @@
 
 2 - (Revogado).
 
-3 - O disposto no n.º 1 deste artigo não se aplica quando os aparelhos e suportes ali mencionados sejam adquiridos por organismos de comunicação áudio-visual ou produtores de fonogramas e videogramas exclusivamente para as suas próprias produções ou por organismos que os utilizem para fins exclusivos de auxílio a diminuídos físicos visuais ou auditivos.
+3 - O disposto no n.º 1 não se aplica quando os aparelhos e suportes ali mencionados sejam adquiridos por órgãos de comunicação social e organismos de comunicação audiovisual ou produtores de fonogramas e videogramas exclusivamente para as suas próprias produções ou por organismos que os utilizem para fins exclusivos de auxílio a diminuídos físicos visuais ou auditivos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 47/2023 - Diário da República n.º 117/2023, Série I de 2023-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214524782), em vigor a partir de 2023-07-04
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 92/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/92-2019-124417105)
 

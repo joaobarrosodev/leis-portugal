@@ -26,9 +26,11 @@ l) Projectos, esboços e obras plásticas respeitantes à arquitectura, ao urban
 
 m) Lemas ou divisas, ainda que de carácter publicitário, se se revestirem de originalidade;
 
-n) Paródias e outras composições literárias, ou musicais, ainda que inspiradas num tema ou motivo de outra obra.
+n) (Revogada)
 
 2 - As sucessivas edições de uma obra, ainda que corrigidas, aumentadas, refundidas ou com mudança de título ou de formato, não são obras distintas da obra original, nem o são as reproduções de obra de arte, embora com diversas dimensões.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 47/2023 - Diário da República n.º 117/2023, Série I de 2023-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214524782), em vigor a partir de 2023-07-04
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22
 

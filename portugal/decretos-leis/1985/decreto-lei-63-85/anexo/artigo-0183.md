@@ -16,7 +16,13 @@ c) Após a primeira emissão pelo organismo de radiodifusão, quer a emissão se
 
 5 - O termo «filme» designa uma obra cinematográfica ou áudio-visual e toda e qualquer sequência de imagens em movimento, acompanhadas ou não de som.
 
-6 - É aplicável às entidades referidas nas alíneas a), b) e c) do n.º 1 o disposto no artigo 37.º
+6 - Os direitos conexos dos editores de imprensa caducam dois anos após a primeira publicação em publicação de imprensa.
+
+7 - É aplicável às entidades referidas nas alíneas a), b) e c) do n.º 1 e no número anterior o disposto no artigo 37.º
+
+8 - Aos prazos de caducidade previstos no presente artigo é aplicável o disposto no n.º 2 do artigo 31.º
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 47/2023 - Diário da República n.º 117/2023, Série I de 2023-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214524782), em vigor a partir de 2023-07-04
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2015 - Diário da República n.º 80/2015, Série I de 2015-04-24](https://diariodarepublica.pt/dr/detalhe/lei/32-2015-67072250), em vigor a partir de 2015-04-25
 

@@ -1,6 +1,6 @@
 ###### Artigo 176.º — Noção
 
-1 - As prestações dos artistas intérpretes ou executantes, dos produtores de fonogramas e de videogramas e dos organismos de radiodifusão são protegidas nos termos deste título.
+1 - As prestações dos artistas intérpretes ou executantes, dos produtores de fonogramas e de videogramas, dos editores de imprensa e dos organismos de radiodifusão são protegidas nos termos do presente título.
 
 2 - Artistas intérpretes ou executantes são os actores, cantores, músicos, bailarinos e outros que representem, cantem, recitem, declamem, interpretem ou executem de qualquer maneira obras literárias ou artísticas.
 
@@ -19,6 +19,22 @@
 9 - Organismo de radiodifusão é a entidade que efectua emissões de radiodifusão sonora ou visual, entendendo-se por emissão de radiodifusão a difusão dos sons ou de imagens, ou a representação destes, separada ou cumulativamente, por fios ou sem fios, nomeadamente por ondas hertzianas, fibras ópticas, cabo ou satélite, destinada à recepção pelo público.
 
 10 - Retransmissão é a emissão simultânea por um organismo de radiodifusão de uma emissão de outro organismo de radiodifusão.
+
+11 - Para efeitos do disposto no presente Código, considera-se:
+
+a) 'Publicação de imprensa' uma coleção composta, principalmente, por obras literárias de caráter jornalístico, mas que pode, igualmente, incluir outras obras ou outro material protegido, desde que cumulativamente:
+
+i) Constitua uma parte autónoma da publicação periódica ou regularmente atualizada sob um único título, tal como um jornal ou uma revista de interesse geral ou específico;
+
+ii) Tenha por objetivo fornecer ao público em geral informações relacionadas com notícias ou outros temas;
+
+iii) Seja publicada em todos os suportes no âmbito da iniciativa, sob a responsabilidade editorial e o controlo de um prestador de serviços;
+
+iv) Não sejam publicações periódicas com fins científicos ou académicos, onde se incluem designadamente as revistas científicas;
+
+b) 'Editor de imprensa' é a pessoa singular ou coletiva sob cuja iniciativa e responsabilidade é publicada a publicação de imprensa, incluindo, nomeadamente, as empresas jornalísticas, e prestadores de serviços, como os editores de notícias e as agências noticiosas, quando publicam publicações de imprensa na aceção da alínea anterior.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 47/2023 - Diário da República n.º 117/2023, Série I de 2023-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214524782), em vigor a partir de 2023-07-04
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2004 - Diário da República n.º 199/2004, Série I-A de 2004-08-24](https://diariodarepublica.pt/dr/detalhe/lei/50-2004-479605), em vigor a partir de 2004-09-23, produz efeitos a partir de 2002-12-22
 

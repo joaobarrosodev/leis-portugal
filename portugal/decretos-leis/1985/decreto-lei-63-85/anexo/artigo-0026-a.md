@@ -50,4 +50,8 @@ d) Os dados de contacto e quaisquer informações pertinentes.
 
 9 - As entidades referidas no n.º 2 que façam utilização de obras órfãs, em ordem a assegurar exclusivamente a cobertura dos custos de digitalização, tratamento, salvaguarda e preservação destes bens, podem celebrar acordos comerciais com entidades públicas e privadas e obter os financiamentos devidos, não podendo, contudo, estabelecer qualquer restrição à utilização das referidas obras.
 
+10 - O disposto nos números anteriores e no artigo seguinte é aplicável, com as devidas adaptações, às prestações artísticas, aos fonogramas e aos videogramas.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 47/2023 - Diário da República n.º 117/2023, Série I de 2023-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214524782), em vigor a partir de 2023-07-04
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 32/2015 - Diário da República n.º 80/2015, Série I de 2015-04-24](https://diariodarepublica.pt/dr/detalhe/lei/32-2015-67072250), em vigor a partir de 2015-04-25
