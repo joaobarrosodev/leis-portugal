@@ -19,3 +19,5 @@ O artigo 3.º do Decreto-Lei n.º 6-E/2021, de 15 de janeiro, passa a ter a segu
 6 - Para efeitos do cálculo do apoio conferido no âmbito do apoio extraordinário à redução de atividade económica do trabalhador independente, previsto no n.º 1, e da medida extraordinária de incentivo à atividade profissional, é considerado o rendimento médio anual mensualizado do trabalhador no ano de 2019.»
 
 > Nota: [Acórdão do Tribunal Constitucional n.º 545/2021 - Diário da República n.º 181/2021, Série I de 2021-09-16](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/545-2021-171441502) Da norma do artigo 2.º da Lei n.º 15/2021, de 7 de abril, que alterou, em sede de apreciação parlamentar, o artigo 3.º, n.os 1 e 6 do Decreto-Lei n.º 6-E/2021, de 15 de janeiro, com fundamento em violação do disposto nos artigos 13.º e 167.º, n.º 2, da Constituição.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05
