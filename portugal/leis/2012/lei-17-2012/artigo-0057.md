@@ -20,4 +20,8 @@
 
 10 - (Revogado.)
 
+11 - A atividade de venda de bilhetes de lotaria e de lotaria instantânea nas estações de correio, durante a vigência da concessão do serviço postal universal, depende de autorização do Governo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 30/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/30-2023-215097638), em vigor a partir de 2023-07-05, produz efeitos a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22-A/2022 - Diário da República n.º 26/2022, 1º Suplemento, Série I de 2022-02-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-a-2022-178716215), em vigor a partir de 2022-02-08
