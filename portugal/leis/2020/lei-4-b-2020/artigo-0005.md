@@ -6,4 +6,6 @@
 
 3 - O valor reportado no número anterior não releva para a aplicação do previsto nos n.os 1 e 3 do artigo 52.º da Lei n.º 73/2013, de 3 de setembro, na sua redação atual.
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2020 - Diário da República n.º 157/2020, Série I de 2020-08-13](https://diariodarepublica.pt/dr/detalhe/lei/35-2020-140210518), em vigor a partir de 2020-08-14

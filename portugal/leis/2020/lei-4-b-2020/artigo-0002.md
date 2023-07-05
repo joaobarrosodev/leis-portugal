@@ -31,3 +31,5 @@ k) Proporcionar condições para a efetivação do ensino à distância para tod
 l) O apoio social aos grupos mais vulneráveis ou que ficaram sem nenhum rendimento.
 
 4 - O disposto nos números anteriores não prejudica a apresentação de outras medidas pontuais de apoio por parte dos municípios junto do Fundo de Apoio Municipal, ficando a direção executiva autorizada a pronunciar-se sobre a aplicabilidade da medida proposta.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05

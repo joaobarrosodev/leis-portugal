@@ -51,3 +51,5 @@ c) Procedimentos administrativos e tributários no que respeita à prática de a
 12 - Não são suspensos os prazos relativos à prática de atos realizados exclusivamente por via eletrónica no âmbito das atribuições do Instituto Nacional da Propriedade Industrial, I. P.
 
 13 - Após a data da cessação da situação excecional referida no n.º 1, a Assembleia da República procede à adaptação, em diploma próprio, dos períodos de férias judiciais a vigorar em 2020.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05
