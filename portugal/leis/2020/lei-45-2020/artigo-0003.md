@@ -44,4 +44,8 @@ Regimes mais favoráveis
 
 4 - No caso previsto no n.º 2, as quantias que já tenham sido pagas a título de renda não são devolvidas ao arrendatário, relevando antes para efeitos de cálculo do montante total em dívida a que se refere a alínea b) do n.º 3 do artigo 8.º
 
-5 - O disposto no n.º 1 do artigo 10.º do NRAU não se aplica à comunicação referida no n.º 1 deste artigo, aplicando-se, nesta situação, o regime previsto nos n.os 3 a 5 daquela disposição legal.»
+5 - O disposto no n.º 1 do artigo 10.º do NRAU não se aplica à comunicação referida no n.º 2 deste artigo, aplicando-se, nesta situação, o regime previsto nos n.os 3 a 5 daquela disposição legal.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05
+
+> Retificado pelo/a [Declaração de Retificação n.º 39/2020 - Diário da República n.º 198/2020, Série I de 2020-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-2020-145132198), em vigor a partir de 2020-08-21
