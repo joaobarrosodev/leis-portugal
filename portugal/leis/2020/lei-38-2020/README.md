@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2020-08-18 | Lei n.º 38/2020 |
 | 2021-06-09 | Lei n.º 35/2021 |
+| 2023-07-05 | Lei n.º 31/2023 |
