@@ -30,13 +30,15 @@ c) 30 anos, em operações financiadas pelo Banco Europeu de Investimento (BEI).
 
 9 - O prazo do empréstimo referido no n.º 3 é contado a partir da data de produção de efeitos, podendo atingir o máximo previsto no n.º 7, independentemente da finalidade do empréstimo substituído.
 
-10 - Os empréstimos têm um prazo de utilização do capital máximo de dois anos, não podendo o início da amortização ser diferida para além desse período, salvo nos casos legalmente previstos.
+10 - Os empréstimos têm um prazo de utilização do capital máximo de três anos, não podendo o início da amortização ser diferida para além desse período, salvo nos casos legalmente previstos.
 
 11 - As amortizações anuais previstas para cada empréstimo não podem ser inferiores a 80 % da amortização média de empréstimos, tal como definida no n.º 4 do artigo 40.º.
 
 12 - Aos empréstimos celebrados no âmbito dos instrumentos financeiros referidos no n.º 1 do artigo 7.º do Decreto-Lei n.º 159/2014, de 27 de outubro, na sua redação atual, não são aplicáveis os n.os 10 e 11.
 
 13 - Os empréstimos previstos na alínea a) do n.º 5 do artigo 52.º, quando contratualizados ao abrigo das linhas de financiamento disponibilizadas pelo BEI e instituições similares, podem ser utilizados para financiar despesas pagas ou por pagar, desde que as operações não se encontrem física e financeiramente concluídas à data da submissão do pedido de financiamento.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 29/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/29-2023-215097637), em vigor a partir de 2023-07-05, produz efeitos a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 365.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
