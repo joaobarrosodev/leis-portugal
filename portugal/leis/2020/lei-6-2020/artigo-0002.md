@@ -5,3 +5,5 @@
 2 - O disposto no número anterior não abrange quaisquer impostos previstos na Lei n.º 73/2013, de 3 de setembro, na sua redação atual.
 
 3 - As isenções concedidas ao abrigo do n.º 1 devem ser comunicadas ao órgão deliberativo, por meio eletrónico, no prazo de 48 horas sobre a sua prática.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05
