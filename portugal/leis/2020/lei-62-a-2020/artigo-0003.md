@@ -13,3 +13,5 @@ ii) De declaração médica que ateste que a condição clínica da pessoa não 
 b) Quando o uso de máscara seja incompatível com a natureza das atividades que as pessoas se encontrem a realizar;
 
 c) Em relação a pessoas que integrem o mesmo agregado familiar, quando não se encontrem na proximidade de terceiros.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05
