@@ -18,4 +18,6 @@ O artigo 11.º do Decreto-Lei n.º 10-I/2020, de 26 de março, passa a ter a seg
 
 6 - As entidades referidas no n.º 1 devem garantir a conclusão dos procedimentos de formação de contratos públicos para os quais já tenha sido emitida a decisão de contratar e envio de convite à apresentação de propostas, nos casos de programação já anunciada, mas ainda não contratualizada, aplicando-se o disposto nos números anteriores após a assinatura do contrato.»
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05
+
 > Retificado pelo/a [Declaração de Retificação n.º 18/2020 - Diário da República n.º 85/2020, Série I de 2020-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2020-132721067), em vigor a partir de 2020-04-11

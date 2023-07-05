@@ -6,4 +6,6 @@
 
 3 - Para efeitos do presente artigo, não é aplicável o disposto no n.º 4 do artigo 21.º do Estatuto dos Benefícios Fiscais, desde que tenham sido subscritos até 31 de março de 2020.
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2020 - Diário da República n.º 105/2020, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/lei/18-2020-134762425), em vigor a partir de 2020-05-30
