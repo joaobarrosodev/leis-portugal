@@ -7,3 +7,5 @@
 3 - As entidades públicas com imóveis arrendados ou cedidos sob outra forma contratual podem isentar do pagamento de renda os seus arrendatários que comprovem ter deixado de auferir quaisquer rendimentos após 1 de março de 2020.
 
 4 - As entidades públicas com imóveis arrendados ou cedidos sob outra forma contratual podem estabelecer moratórias aos seus arrendatários.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05

@@ -18,4 +18,6 @@ b) O pagamento é efetuado em 24 prestações sucessivas, de valor correspondent
 
 7 - O diferimento no pagamento das rendas nos termos do presente artigo não constitui falta ou mora no pagamento das rendas em causa para quaisquer efeitos legais.
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05
+
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 75-A/2020 - Diário da República n.º 252/2020, 3º Suplemento, Série I de 2020-12-30](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2020-152639820), em vigor a partir de 2020-12-31

@@ -10,6 +10,8 @@
 
 5 - O disposto no n.º 1 do artigo 10.º do NRAU não se aplica à comunicação referida no n.º 2 deste artigo, aplicando-se, nesta situação, o regime previsto nos n.os 3 a 5 daquela disposição legal.
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05
+
 > Retificado pelo/a [Declaração de Retificação n.º 39/2020 - Diário da República n.º 198/2020, Série I de 2020-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-2020-145132198), em vigor a partir de 2020-08-21
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 45/2020 - Diário da República n.º 162/2020, Série I de 2020-08-20](https://diariodarepublica.pt/dr/detalhe/lei/45-2020-140631236), em vigor a partir de 2020-08-21

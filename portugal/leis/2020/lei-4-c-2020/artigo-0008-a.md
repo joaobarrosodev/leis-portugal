@@ -20,4 +20,6 @@ c) As consequências da falta de resposta, nos termos do n.º 5.
 
 7 - O disposto no n.º 1 do artigo 10.º do Novo Regime do Arrendamento Urbano (NRAU) não se aplica às comunicações referidas nos n.os 1 e 2 deste artigo, aplicando-se, nesta situação, o regime previsto nos n.os 3 a 5 daquela disposição legal.
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 45/2020 - Diário da República n.º 162/2020, Série I de 2020-08-20](https://diariodarepublica.pt/dr/detalhe/lei/45-2020-140631236), em vigor a partir de 2020-08-21
