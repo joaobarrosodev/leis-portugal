@@ -30,4 +30,8 @@ v) Instituições científicas e de ensino superior com parecer favorável do In
 
 4 - As entidades referidas na subalínea v) da alínea d) do n.º 1 apenas beneficiam da isenção de IVA prevista no presente artigo relativamente aos reagentes e outros bens necessários ao cumprimento dos protocolos celebrados com o Estado.
 
+> Nota: [Artigo 10.º, Decreto-Lei n.º 119-A/2021 - Diário da República n.º 246/2021, 1º Suplemento, Série I de 2021-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-a-2021-176412619) A vigência do presente artigo, na sua redação atual, é prorrogada até ao dia 30 de junho de 2022.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05
+
 > Alterado pelo/a Artigo 441.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
