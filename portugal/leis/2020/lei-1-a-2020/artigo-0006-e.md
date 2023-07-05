@@ -40,4 +40,10 @@ e) Os prazos de prescrição e de caducidade relativos aos processos cujas dilig
 
 11 - Os tribunais e demais entidades referidas no n.º 1 devem estar dotados dos meios de proteção e de higienização determinados pelas recomendações da DGS.
 
+> Nota: [Artigo 4.º, Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639) A revogação das alíneas b) a e) do n.º 7 e do n.º 8 do presente artigo, produz efeitos em 3 de agosto de 2023.
+
+> Nota: [Artigo 3.º, Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639) A revogação da alínea a) do n.º 7 do presente artigo: a) Determina o início da contagem dos prazos para apresentação à insolvência previstos no artigo 18.º do Código da Insolvência e da Recuperação de Empresas, aprovado em anexo ao Decreto-Lei n.º 53/2004, de 18 de março; b) Exonera as empresas que se apresentem ao processo extraordinário de viabilização de empresas, aprovado pela Lei n.º 75/2020, de 27 de novembro, verificados os respetivos requisitos, do dever de apresentação à insolvência previsto no artigo 18.º do Código da Insolvência e da Recuperação de Empresas.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 13-B/2021 - Diário da República n.º 65/2021, 2º Suplemento, Série I de 2021-04-05](https://diariodarepublica.pt/dr/detalhe/lei/13-b-2021-160893638), em vigor a partir de 2021-03-06

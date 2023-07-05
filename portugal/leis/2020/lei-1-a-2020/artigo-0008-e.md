@@ -8,4 +8,6 @@
 
 4 - As entidades responsáveis pelos sistemas e serviços no âmbito dos quais sejam tratados dados pessoais, para efeitos do disposto no presente artigo, asseguram a implementação das medidas e requisitos técnicos mínimos de segurança inerentes ao tratamento de dados, nomeadamente no que respeita à definição de permissões de acesso, fixação de requisitos de autenticação prévia e registo eletrónico dos acessos e dados acedidos.
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05
+
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 4-B/2021 - Diário da República n.º 21/2021, 1º Suplemento, Série I de 2021-02-01](https://diariodarepublica.pt/dr/detalhe/lei/4-b-2021-156125156), em vigor a partir de 2021-02-02, produz efeitos a partir de 2021-01-22

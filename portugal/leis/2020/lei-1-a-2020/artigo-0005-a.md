@@ -16,6 +16,8 @@ b) Caso algum dos condóminos não tenha, fundamentadamente, condições para pa
 
 6 - As assembleias de condóminos e a assinatura ou subscrição das respetivas atas que tenham sido realizadas antes da data de entrada em vigor do presente regime são válidas e eficazes desde que tenha sido observado o procedimento previsto nos números anteriores.
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 91/2021 - Diário da República n.º 243/2021, Série I de 2021-12-17](https://diariodarepublica.pt/dr/detalhe/lei/91-2021-176075680), em vigor a partir de 2021-12-18
 
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 4-B/2021 - Diário da República n.º 21/2021, 1º Suplemento, Série I de 2021-02-01](https://diariodarepublica.pt/dr/detalhe/lei/4-b-2021-156125156), em vigor a partir de 2021-02-21

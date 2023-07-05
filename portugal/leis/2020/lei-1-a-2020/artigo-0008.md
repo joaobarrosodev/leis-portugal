@@ -22,6 +22,8 @@ e) A execução de hipoteca sobre imóvel que constitua habitação própria e p
 
 6 - A suspensão de efeitos prevista no n.º 1 e a prorrogação prevista no n.º 5 cessam se, a qualquer momento, o arrendatário manifestar ao senhorio que não pretende beneficiar das mesmas ou se o arrendatário se constituir em mora quanto ao pagamento da renda vencida a partir da data da reabertura do estabelecimento, salvo se tiverem efetuado o respetivo diferimento.
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 75-A/2020 - Diário da República n.º 252/2020, 3º Suplemento, Série I de 2020-12-30](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2020-152639820), em vigor a partir de 2020-12-31
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 58-A/2020 - Diário da República n.º 191/2020, 1º Suplemento, Série I de 2020-09-30](https://diariodarepublica.pt/dr/detalhe/lei/58-a-2020-144273514), em vigor a partir de 2020-10-01

@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-02-02 | Lei n.º 4-B/2021 |
 | 2021-04-06 | Lei n.º 13-B/2021 |
 | 2021-12-18 | Lei n.º 91/2021 |
+| 2023-07-05 | Lei n.º 31/2023 |

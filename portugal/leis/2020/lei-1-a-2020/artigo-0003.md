@@ -20,6 +20,8 @@ c) Acesso a credencial para intervenção na reunião aos cidadãos que se inscr
 
 7 - Para efeitos do disposto no n.º 2 do artigo 132.º da Lei n.º 75-B/2020, de 31 de dezembro, que aprova o Orçamento do Estado para 2021, a prestação de contas nas reuniões ordinárias dos órgãos deliberativos das autarquias locais previstas para o mês de abril pode realizar-se até ao dia 30 de junho de 2021.
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 91/2021 - Diário da República n.º 243/2021, Série I de 2021-12-17](https://diariodarepublica.pt/dr/detalhe/lei/91-2021-176075680), em vigor a partir de 2021-12-18
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 13-B/2021 - Diário da República n.º 65/2021, 2º Suplemento, Série I de 2021-04-05](https://diariodarepublica.pt/dr/detalhe/lei/13-b-2021-160893638), em vigor a partir de 2021-04-06

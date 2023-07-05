@@ -6,4 +6,6 @@
 
 3 - A competência para a decisão judicial referida no número anterior é atribuída aos tribunais do trabalho.
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 31/2023 - Diário da República n.º 128/2023, Série I de 2023-07-04](https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639), em vigor a partir de 2023-07-05
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 14/2020 - Diário da República n.º 90-A/2020, Série I de 2020-05-09](https://diariodarepublica.pt/dr/detalhe/lei/14-2020-133459190), em vigor a partir de 2020-05-10
