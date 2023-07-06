@@ -12,4 +12,8 @@ b) 75% das situações no ano de 2007;
 
 c) A totalidade das situações a partir de 2008.
 
+4 - No âmbito do regime dos trabalhadores independentes, são verificadas as situações de incapacidade temporária que se prolonguem por mais de 20 dias.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 53/2018 - Diário da República n.º 125/2018, Série I de 2018-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2018-115620691), em vigor a partir de 2018-07-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 146/2005 - Diário da República n.º 164/2005, Série I-A de 2005-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/146-2005-245281), em vigor a partir de 2005-09-01
