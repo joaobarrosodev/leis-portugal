@@ -74,7 +74,7 @@
 
 [Artigo 27.º — Articulação com a protecção na eventualidade desemprego](artigo-0027.md)
 
-[Artigo 28.º — Inacumulabilidade com rendimentos de trabalho e com prestações sociais](artigo-0028.md)
+[Artigo 28 — Inacumulabilidade com rendimentos de trabalho e com prestações sociais](artigo-0028.md)
 
 [Artigo 29.º — Acumulação com indemnizações e pensões por riscos profissionais](artigo-0029.md)
 
