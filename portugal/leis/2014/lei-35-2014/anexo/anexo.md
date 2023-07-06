@@ -1,3 +1,3 @@
-## Anexo — (a que se refere o artigo 2.º)
+## Anexo — Lei Geral do Trabalho em Funções Públicas
 
-Lei Geral do Trabalho em Funções Públicas
+(a que se refere o artigo 2.º)

@@ -1,11 +1,13 @@
 ###### Artigo 336.º — Cancelamento do registo
 
-1 - A extinção da comissão de trabalhadores ou comissão coordenadora deve ser comunicada ao ministério responsável pela área da Administração Pública, para que se proceda de imediato ao cancelamento do registo da sua constituição e dos seus estatutos e à publicação de aviso na 2.ª série do Diário da República.
+1 - A extinção da comissão de trabalhadores ou comissão coordenadora deve ser comunicada ao ministério responsável pela área da Administração Pública, para que se proceda de imediato ao cancelamento do registo da sua constituição e dos seus estatutos e, mediante articulação com o ministério responsável pela área laboral, promova a publicação de aviso no Boletim do Trabalho e Emprego.
 
 2 - O ministério responsável pela área da Administração Pública remete ao magistrado do Ministério Público no tribunal competente cópia certificada da comunicação relativa à extinção voluntária, acompanhada de apreciação fundamentada sobre a legalidade da deliberação, nos oito dias posteriores à publicação do aviso referido no número anterior.
 
 3 - No caso de a deliberação de extinção ser desconforme com a lei ou os estatutos, o magistrado do Ministério Público promove, no prazo de 15 dias, a contar da receção, a declaração judicial de nulidade da deliberação.
 
-4 - O tribunal comunica a declaração judicial de nulidade da deliberação de extinção, transitada em julgado, ao ministério responsável pela área da Administração Pública, o qual revoga o cancelamento e promove a publicação imediata de aviso na 2.ª série do Diário da República.
+4 - O tribunal comunica a declaração judicial de nulidade da deliberação de extinção, transitada em julgado, ao ministério responsável pela área da Administração Pública, o qual revoga o cancelamento e, mediante articulação com o ministério responsável pela área laboral, promove a publicação imediata de aviso no Boletim do Trabalho e Emprego.
 
 5 - A extinção da comissão de trabalhadores ou da comissão coordenadora ou a revogação do cancelamento produz efeitos a partir da publicação do respetivo aviso.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 84-F/2022 - Diário da República n.º 241/2022, 1º Suplemento, Série I de 2022-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-f-2022-204916688), produz efeitos a partir de 2023-01-01

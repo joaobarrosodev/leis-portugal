@@ -92,7 +92,7 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo — (a que se refere o artigo 2.º)](anexo/anexo.md)
+[Anexo — Lei Geral do Trabalho em Funções Públicas](anexo/anexo.md)
 
 ## Parte I — Disposições gerais
 
@@ -221,6 +221,8 @@
 [Artigo 39.º — Curso de Estudos Avançados em Gestão Pública](anexo/artigo-0039.md)
 
 [Artigo 39.º-A — Programa de capacitação avançada para trabalhadores em funções públicas](anexo/artigo-0039-a.md)
+
+[Artigo 39.º-B — Obtenção de grau de doutor](anexo/artigo-0039-b.md)
 
 ### Capítulo II — Forma, período experimental e invalidades
 

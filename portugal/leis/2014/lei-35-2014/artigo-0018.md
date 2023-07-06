@@ -24,4 +24,6 @@ i) A menção expressa de que a doença não implica a permanência na residênc
 
 3 - Cada declaração de doença é válida pelo período que o médico indicar como duração previsível da doença, o qual não pode exceder 30 dias.
 
-4 - Se a situação de doença se mantiver para além do período previsto pelo médico, deve ser entregue nova declaração, sendo aplicável o disposto nos n.os 1 e 5 do artigo anterior.
+4 - Se a situação de doença se mantiver para além do período previsto pelo médico, deve ser entregue nova declaração, sendo aplicável o disposto nos n.os 1 e 6 do artigo anterior.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 53/2023 - Diário da República n.º 129/2023, Série I de 2023-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2023-215210816), em vigor a partir de 2023-07-06, produz efeitos a partir de 2023-05-01

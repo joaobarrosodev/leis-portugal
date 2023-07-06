@@ -8,25 +8,29 @@ b) Direitos de personalidade;
 
 c) Igualdade e não discriminação;
 
-d) Assédio;
+d) Deveres de informação;
 
-e) Parentalidade;
+e) Assédio;
 
-f) Trabalhador com capacidade reduzida e trabalhadores com deficiência ou doença crónica;
+f) Parentalidade;
 
-g) Trabalhador estudante;
+g) Trabalhador com capacidade reduzida e trabalhadores com deficiência ou doença crónica;
 
-h) Organização e tempo de trabalho;
+h) Trabalhador estudante;
 
-i) Tempos de não trabalho;
+i) Trabalhador cuidador;
 
-j) Promoção da segurança e saúde no trabalho, incluindo a prevenção;
+j) Organização e tempo de trabalho;
 
-k) Comissões de trabalhadores, associações sindicais e representantes dos trabalhadores em matéria de segurança e saúde no trabalho;
+k) Tempos de não trabalho;
 
-l) Mecanismos de resolução pacífica de conflitos coletivos;
+l) Promoção da segurança e saúde no trabalho, incluindo a prevenção;
 
-m) Greve e lock-out.
+m) Comissões de trabalhadores, associações sindicais e representantes dos trabalhadores em matéria de segurança e saúde no trabalho;
+
+n) Mecanismos de resolução pacífica de conflitos coletivos;
+
+o) Greve e lock-out.
 
 2 - Sem prejuízo do disposto no número seguinte, quando da aplicação do Código do Trabalho e legislação complementar referida no número anterior resultar a atribuição de competências ao serviço com competência inspetiva do ministério responsável pela área do trabalho, estas devem ser entendidas como atribuídas ao serviço com competência inspetiva do ministério que dirija, superintenda ou tutele o empregador público em causa e, cumulativamente, à Inspeção-Geral de Finanças (IGF), no que se refere às suas competências de coordenação, enquanto autoridade de auditoria neste domínio.
 
@@ -39,6 +43,8 @@ m) Greve e lock-out.
 6 - Para efeitos de fiscalização do cumprimento da legislação relativa à segurança e saúde no trabalho, é aplicável o regime das contraordenações laborais previsto no Código do Trabalho e legislação complementar, com as adaptações constantes do título IV da parte I da presente lei.
 
 > Nota: [Artigo 406.º, Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436) Esta alteração é aplicável a todos os processos que se encontrem pendentes à data da entrada em vigor da presente lei
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 53/2023 - Diário da República n.º 129/2023, Série I de 2023-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2023-215210816), em vigor a partir de 2023-07-06, produz efeitos a partir de 2023-05-01
 
 > Alterado pelo/a Artigo 406.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
