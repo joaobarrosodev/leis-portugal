@@ -48,6 +48,8 @@
 
 [Artigo 23.º — Acompanhamento, avaliação e fiscalização](artigo-0023.md)
 
+[Artigo 23.º-A — Reconversão de espaços e aumento da capacidade](artigo-0023-a.md)
+
 [Artigo 24.º — Revogação](artigo-0024.md)
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)

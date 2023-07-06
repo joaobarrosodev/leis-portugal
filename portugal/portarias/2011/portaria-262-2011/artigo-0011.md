@@ -10,7 +10,7 @@ c) Identificação da direcção técnica;
 
 d) Horários de funcionamento;
 
-e) Preçário ou tabela da comparticipação familiar;
+e) Preçário ou tabela da comparticipação familiar, quando aplicável;
 
 f) Mapa semanal de ementas;
 
@@ -22,6 +22,8 @@ i) Plano de actividades;
 
 j) Planta de emergência;
 
-l) Identificação da apólice de seguro escolar;
+l) Identificação da apólice de acidentes pessoais;
 
 m) Identificação da existência do livro de reclamações.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 190-A/2023 - Diário da República n.º 129/2023, 1º Suplemento, Série I de 2023-07-05](https://diariodarepublica.pt/dr/detalhe/portaria/190-a-2023-215270116), em vigor a partir de 2023-07-06
