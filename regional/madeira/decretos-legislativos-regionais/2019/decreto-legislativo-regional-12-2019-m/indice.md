@@ -12,7 +12,7 @@
 
 #### Secção I — Disposições gerais relativas às instalações
 
-[Artigo 3.º — Obrigatoriedade da instalação de gás nos edifícios](artigo-0003.md)
+[Artigo 3.º — Instalação de gás nos edifícios](artigo-0003.md)
 
 [Artigo 4.º — Elementos principais das instalações](artigo-0004.md)
 
@@ -91,3 +91,5 @@
 [Artigo 33.º — Norma revogatória](artigo-0033.md)
 
 [Artigo 34.º — Entrada em vigor](artigo-0034.md)
+
+[Assinatura](assinatura.md)
