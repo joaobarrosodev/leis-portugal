@@ -3,3 +3,9 @@
 1 - Para efeitos do ano de 2023, o compromisso de partilha de dados, previsto na alínea g) do n.º 1 do artigo 13.º, alínea g) do artigo 18.º, alínea c) do n.º 1 do artigo 22.º e alínea f) do n.º 1 do artigo 27.º é cumprido através da detenção dos dados em formato eletrónico.
 
 2 - No ano de 2023, em derrogação da alínea a) do artigo 55.º, podem ainda beneficiar do apoio previsto no presente capítulo, os beneficiários cujas fêmeas reprodutoras do efetivo pecuário não tenham sido exploradas em linha pura, desde que a exploração pecuária possua um macho reprodutor registado no livro genealógico da mesma raça ou tenha aderido a um programa de inseminação artificial desenvolvido pela entidade gestora do livro genealógico.
+
+3 - No PU de 2023, a apresentação dos resultados das análises conforme o previsto na alínea b) do artigo 12.º e na alínea b) do artigo 17.º pode ser efetuada até dia 30 de setembro de 2023.
+
+4 - No PU de 2023, o PGPF previsto na alínea a) do n.º 3 do artigo 22.º pode ser entregue até dia 30 de setembro de 2023.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 194-B/2023 - Diário da República n.º 131/2023, 2º Suplemento, Série I de 2023-07-07](https://diariodarepublica.pt/dr/detalhe/portaria/194-b-2023-215375646), em vigor a partir de 2023-07-08, produz efeitos a partir de 2023-02-28

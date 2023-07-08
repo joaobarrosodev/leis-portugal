@@ -172,11 +172,11 @@
 
 ### Capítulo IX — Disposições finais
 
-[Artigo 69.º — Entrada em vigor e produção de efeitos](artigo-0069.md)
-
 [Artigo 67.º — Contributo para o desempenho do PEPAC Portugal](artigo-0067.md)
 
 [Artigo 68.º — Disposição transitória](artigo-0068.md)
+
+[Artigo 69.º — Entrada em vigor e produção de efeitos](artigo-0069.md)
 
 [Assinatura](assinatura.md)
 
