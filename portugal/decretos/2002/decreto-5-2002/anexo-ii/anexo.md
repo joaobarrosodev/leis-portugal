@@ -210,7 +210,9 @@ Centro Cultural de Belém, na Praça do Império e na Avenida da Índia, Lisboa,
 
 Cine-Teatro Politeama, na Rua das Portas de Santo Antão, 109 a 115, Lisboa, freguesia de Santa Justa;
 
-Edifício do antigo Jardim Cinema, nomeadamente a zona do monumental salão de jogos, na Avenida de Álvares Cabral, 33 a 37, Lisboa, freguesia de Santa Isabel (que havia sido classificado, como imóvel de interesse público, pela igreja e antigo Convento do Grilo, na Rua do Grilo, 116-A a 116-E, e na Calçada do Grilo, 2, Lisboa, freguesia do Beato);
+Edifício do antigo Jardim Cinema, nomeadamente a zona do monumental salão de jogos, na Avenida de Álvares Cabral, 33 a 37, Lisboa, freguesia de Santa Isabel (que havia sido classificado, como imóvel de interesse público pelo Decreto n.º 28/82, de 26 de Fevereiro, classificação anulada por Acórdão do Supremo Tribunal Administrativo de 11 de Novembro de 1997);
+
+Igreja e antigo Convento do Grilo, na Rua do Grilo, 116-A a 116-E, e na Calçada do Grilo, 2, Lisboa, freguesia do Beato);
 
 Moradia (palacete) na Avenida de Fontes Pereira de Melo, incluindo as áreas do antigo jardim, anexo residencial e garagem, que foi pertença de José Maria Marques (1.º proprietário), actual sede social do Metropolitano de Lisboa, na Avenida de Fontes Pereira de Melo, 28, e na Rua de Andrade Corvo, 34 a 38, Lisboa, freguesia de São Jorge de Arroios;
 
@@ -316,7 +318,7 @@ Conjunto da Capela da Senhora de Cervães e da Capela do Calvário, junto ao adr
 
 Município de Nelas:
 
-Casa das Fidalgas, no Largo da Torre, Santar, junto à estrada nacional n.º 2312, freguesia de Santar;
+Casa das Fidalgas, no Largo da Torre, Santar, junto à estrada nacional n.º 231-2, freguesia de Santar;
 
 Orca de Pramelas, delimitada a sul por caminho público que segue na direcção de Chaveiro, Tramelas, freguesia de Canas de Senhorim.
 
@@ -330,8 +332,10 @@ Igreja de Sarzeda, no Largo do Dr. João Fraga de Azevedo, Sarzeda, freguesia de
 
 Município de Tondela:
 
-Anta da Arquinha da Moura, com acesso por caminho florestal, à esquerda da estrada municipal da Lajeosa, Ferreirós do Dão, ao quilómetro 2600, devidamente sinalizado, lugar da Pedra da Merenda, freguesia da Lajeosa do Dão.
+Anta da Arquinha da Moura, com acesso por caminho florestal, à esquerda da estrada municipal da Lajeosa-Ferreirós do Dão, ao quilómetro 2600, devidamente sinalizado, lugar da Pedra da Merenda, freguesia da Lajeosa do Dão.
 
 Município de Vila Nova de Paiva:
 
 Anta de Pendilhe, também denominada «Orca de Pendilhe» ou «Casa da Moira», no ponto mais elevado do planalto a sudeste de Pendilhe, a cerca de 2 km no lado esquerdo da estrada de terra batida que liga Pendilhe a Vila Cova à Coelheira, freguesia de Pendilhe.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 15-I/2002 - Diário da República n.º 75/2002, 2º Suplemento, Série I-B de 2002-03-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-i-2002-459455), produz efeitos a partir de 2002-02-24

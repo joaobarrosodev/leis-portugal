@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Rectificações](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Monumentos nacionais](anexo-i/anexo.md)
 
 [Anexo II — Imóveis de interesse público](anexo-ii/anexo.md)
