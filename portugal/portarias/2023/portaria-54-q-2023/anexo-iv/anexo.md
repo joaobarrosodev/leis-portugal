@@ -1,6 +1,6 @@
-## Anexo IV — Boas Condições Agrícolas e Ambientais das terras
+## Anexo IV — (a que se refere o n.º 2 do artigo 6.º)
 
-(a que se refere o n.º 2 do artigo 6.º)
+Boas Condições Agrícolas e Ambientais das terras
 
 Sem prejuízo do disposto na legislação comunitária e nacional relativamente ao ambiente, os beneficiários que recebem pagamentos diretos ao abrigo do Capítulo II ou pagamentos anuais ao abrigo dos artigos 70.º, 71.º e 72.º do Regulamento (UE) 2021/2115, devem cumprir as seguintes normas:
 
@@ -22,7 +22,7 @@ b) A alteração de uso de subparcelas de prados e pastagens permanentes apenas 
 
 c) As novas subparcelas de prados e pastagens permanentes que tenham sido objeto de reconversão, através de permuta ou em resultado de reconversão nacional, ficam obrigadas a permanecer com essa ocupação, durante os cinco anos seguintes ao facto que lhes deu origem.
 
-6 - «Conversão automática para subparcela de prado e pastagem permanente» - Sempre que seja declarada, durante cinco anos consecutivos, uma subparcela de pousio ou com ervas e outras forrageiras herbáceas, e em que durante o esse período não foi registado qualquer pedido prévio de alteração de uso da subparcela em causa ao IFAP, I. P. a subparcela é convertida, automaticamente, para uma subparcela de prado e pastagem permanente.
+6 - "Conversão automática para subparcela de prado e pastagem permanente" - Sempre que seja declarada, durante cinco anos consecutivos, uma subparcela de pousio ou com ervas e outras forrageiras herbáceas, e em que durante o esse período não foi registado qualquer pedido prévio de alteração de uso da subparcela em causa ao IFAP, I. P., a subparcela é convertida, automaticamente, para uma subparcela de prado e pastagem permanente, com exceção das subparcelas de pousio "Superfície de Interesse Ambiental e Ecológico".
 
 BCAA 2 - Proteção das zonas húmidas e das turfeiras
 
@@ -201,3 +201,5 @@ BCAA 9 - Proibição de conversão ou lavoura de prados permanentes designados c
 1 - «Manutenção de prados permanentes em Rede Natura 2000» - As subparcelas de prados permanentes, localizadas em zonas abrangidas pelas Diretivas Aves e Habitats, e que estejam classificados e identificados no iSIP como ambientalmente sensíveis, não podem ser convertidas para outros usos ou culturas, nem lavradas.
 
 2 - Sempre que se verifique que foram convertidas ou lavradas subparcelas de prados ambientalmente sensíveis o beneficiário é notificado da obrigação de reconversão das mesmas e do respetivo prazo, o qual não deve ser posterior à data prevista para apresentação do PU para o ano seguinte.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 194/2023 - Diário da República n.º 131/2023, Série I de 2023-07-07](https://diariodarepublica.pt/dr/detalhe/portaria/194-2023-215338992), em vigor a partir de 2023-07-08, produz efeitos a partir de 2023-01-01

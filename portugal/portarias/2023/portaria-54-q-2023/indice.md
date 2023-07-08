@@ -18,18 +18,14 @@
 
 [Artigo 8.º — Entrada em vigor e produção de efeitos](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Ocupações Culturais](anexo-i/anexo.md)
 
 [Anexo II — Elegibilidade para efeitos das subparcelas de culturas permanentes e prados e pastagens permanentes](anexo-ii/anexo.md)
 
-[I - Regras de elegibilidade das subparcelas agrícolas com árvores](anexo-ii/i-regras-de-elegibilidade-das-subparcelas-agricolas-com-arvo.md)
-
-[II - Regras de elegibilidade das subparcelas de prado e pastagem permanente](anexo-ii/ii-regras-de-elegibilidade-das-subparcelas-de-prado-e-pastag.md)
-
-[III - Regra de elegibilidade das subparcelas de prado e pastagens arbustivas](anexo-ii/iii-regra-de-elegibilidade-das-subparcelas-de-prado-e-pastag.md)
-
 [Anexo III — Requisitos legais de gestão - Lista de indicadores](anexo-iii/anexo.md)
 
-[Anexo IV — Boas Condições Agrícolas e Ambientais das terras](anexo-iv/anexo.md)
+[Anexo IV — (a que se refere o n.º 2 do artigo 6.º)](anexo-iv/anexo.md)
 
 [Anexo V — Fatores de conversão e de ponderação a que se refere o n.º 5 da BCAA 8.1 do Anexo IV](anexo-v/anexo.md)
