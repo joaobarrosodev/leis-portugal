@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2022-06-26 | leis-portugal (ato por identificar) |
+| 2023-07-08 | Portaria n.º 194-B/2023 |

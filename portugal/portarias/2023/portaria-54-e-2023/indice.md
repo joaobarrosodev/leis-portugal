@@ -142,6 +142,8 @@
 
 [Artigo 58.º — Entrada em vigor e produção de efeitos](artigo-0058.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Tabela de conversão em cabeças normais (CN*)](anexo-i/anexo.md)
 
 [Anexo II — Requisitos mínimos obrigatórios aplicáveis às Intervenções da presente Portaria](anexo-ii/anexo.md)
