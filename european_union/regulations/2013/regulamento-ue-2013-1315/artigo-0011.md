@@ -1,8 +1,10 @@
 ###### Artigo 11.º — Componentes da infraestrutura
 
-1. A infraestrutura de transporte ferroviário compreende, em especial:
+1.
 
-a) As linhas ferroviárias convencionais e de alta velocidade, nomeadamente: i) os ramais, ii) os túneis, iii) as pontes;
+A infraestrutura de transporte ferroviário compreende, em especial:
+
+a) As linhas ferroviárias convencionais e de alta velocidade, nomeadamente:
 
 i) os ramais,
 
@@ -20,9 +22,11 @@ e) Os equipamentos associados;
 
 f) As aplicações telemáticas.
 
-2. As linhas ferroviárias apresentam-se sob uma das seguintes formas:
+2.
 
-a) Linhas ferroviárias para o transporte de alta velocidade: i) linhas especialmente construídas para a alta velocidade, equipadas para velocidades iguais ou superiores a 250 km/h, ii) linhas convencionais especialmente adaptadas, equipadas para velocidades na ordem dos 200 km/h, iii) linhas para a alta velocidade especialmente adaptadas que apresentam características especiais devido a condicionalismos topográficos, de relevo ou de ambiente urbano, em que a velocidade deve ser adaptada caso a caso. Esta categoria compreende também as linhas de interligação entre as redes de alta velocidade e as redes convencionais, as vias de travessia das estações e os acessos aos terminais e aos depósitos, percorridas a uma velocidade convencional por material circulante de alta velocidade;
+As linhas ferroviárias apresentam-se sob uma das seguintes formas:
+
+a) Linhas ferroviárias para o transporte de alta velocidade:
 
 i) linhas especialmente construídas para a alta velocidade, equipadas para velocidades iguais ou superiores a 250 km/h,
 

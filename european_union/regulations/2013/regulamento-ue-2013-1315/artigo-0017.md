@@ -1,8 +1,10 @@
 ###### Artigo 17.º — Componentes da infraestrutura
 
-1. A infraestrutura de transporte rodoviário compreende, nomeadamente:
+1.
 
-a) As vias rodoviárias de qualidade elevada, nomeadamente: i) as pontes, ii) os túneis, iii) os entroncamentos, iv) os cruzamentos, v) os nós de ligação, vi) as bermas pavimentadas;
+A infraestrutura de transporte rodoviário compreende, nomeadamente:
+
+a) As vias rodoviárias de qualidade elevada, nomeadamente:
 
 i) as pontes,
 
@@ -30,9 +32,11 @@ g) As estações de autocarros.
 
 2. As vias rodoviárias de elevada qualidade a que se refere o n.º 1, alínea a), desempenham um papel importante no transporte de mercadorias e de passageiros de longo curso, integram os principais centros urbanos e económicos, interligam outros modos de transporte e ligam as regiões NUTS 2 montanhosas, remotas, encravadas e periféricas às regiões centrais da União. Essas vias devem ser mantidas adequadamente para garantir a segurança do trânsito.
 
-3. As vias rodoviárias de qualidade elevada devem ser especialmente projetadas e construídas para o tráfego motorizado, e podem ser autoestradas, vias rápidas ou vias estratégicas convencionais.
+3.
 
-a) Uma autoestrada é uma via rodoviária especialmente projetada e construída para o tráfego motorizado, que não serve as propriedades limítrofes e que: i) inclui, exceto em pontos específicos ou a título temporário, faixas de rodagem distintas para os dois sentidos de tráfego, separadas por uma faixa não destinada à circulação ou, excecionalmente, por outros meios, ii) não tem cruzamentos ao mesmo nível com estradas, vias de caminho-de-ferro, trilhos de elétricos, ciclovias ou caminhos pedonais, e iii) está especificamente sinalizada como autoestrada;
+As vias rodoviárias de qualidade elevada devem ser especialmente projetadas e construídas para o tráfego motorizado, e podem ser autoestradas, vias rápidas ou vias estratégicas convencionais.
+
+a) Uma autoestrada é uma via rodoviária especialmente projetada e construída para o tráfego motorizado, que não serve as propriedades limítrofes e que:
 
 i) inclui, exceto em pontos específicos ou a título temporário, faixas de rodagem distintas para os dois sentidos de tráfego, separadas por uma faixa não destinada à circulação ou, excecionalmente, por outros meios,
 
@@ -40,7 +44,7 @@ ii) não tem cruzamentos ao mesmo nível com estradas, vias de caminho-de-ferro,
 
 iii) está especificamente sinalizada como autoestrada;
 
-b) Uma via rápida é uma via rodoviária projetada para o tráfego motorizado, acessível essencialmente a partir de nós de ligação ou de cruzamentos regulados, na qual: i) é proibido parar e estacionar na faixa de rodagem, e ii) não existem cruzamentos ao mesmo nível com vias de caminho-de-ferro ou trilhos de elétricos;
+b) Uma via rápida é uma via rodoviária projetada para o tráfego motorizado, acessível essencialmente a partir de nós de ligação ou de cruzamentos regulados, na qual:
 
 i) é proibido parar e estacionar na faixa de rodagem, e
 
