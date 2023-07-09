@@ -1,8 +1,18 @@
 ###### Artigo 10.º — Pedidos de normalização às organizações europeias de normalização
 
-1. Dentro dos limites das competências que lhe são atribuídas pelos Tratados, a Comissão pode solicitar a uma ou mais organizações europeias de normalização que elaborem um projeto de norma europeia ou um produto de normalização europeu dentro de um prazo estabelecido. As normas europeias e os produtos de normalização europeus devem ter em conta o mercado, o interesse do público e os objetivos políticos enunciados claramente no pedido da Comissão, e devem assentar numa base consensual. A Comissão determina os requisitos relativos ao conteúdo do documento solicitado e o prazo para a sua aprovação.
+1. Dentro dos limites das competências que lhe são atribuídas pelos Tratados, a Comissão pode solicitar que uma ou mais organizações europeias de normalização elaborem um projeto de norma europeia ou um produto de normalização europeu dentro de um prazo estabelecido, desde que a organização europeia de normalização em causa cumpra o disposto no n.º 2-A. As normas europeias e os produtos de normalização europeus devem ter em conta o mercado, o interesse do público e os objetivos políticos enunciados claramente no pedido da Comissão, e devem assentar numa base consensual. A Comissão determina os requisitos relativos ao conteúdo do documento solicitado e o prazo para a sua aprovação.
 
 2. As decisões referidas no n º 1 são adotadas pelo procedimento previsto no artigo 22.º, n.º 3, após consulta às organizações europeias de normalização e às organizações europeias de interessados que tenham obtido financiamento da União nos termos do presente regulamento, bem como ao comité criado pela legislação correspondente da União, caso esse comité exista, ou após outras formas de consulta de especialistas do setor.
+
+2-A.
+
+Sem prejuízo de outros pareceres consultivos, cada organização europeia de normalização deve assegurar que as seguintes decisões relativas às normas europeias e aos produtos de normalização europeus a que se refere o n.º 1 sejam tomadas exclusivamente por representantes dos organismos nacionais de normalização no âmbito do órgão de decisão competente dessa organização:
+
+a) decisões relativas à aceitação e à recusa de pedidos de normalização;
+
+b) decisões relativas à aceitação de novas tarefas necessárias ao cumprimento do pedido de normalização; e
+
+c) decisões relativas à adoção, revisão e anulação de normas europeias ou de produtos de normalização europeus.
 
 3. A organização europeia de normalização relevante deve indicar, no prazo de um mês a contar da sua receção, se aceita o pedido referido no n.º 1.
 
