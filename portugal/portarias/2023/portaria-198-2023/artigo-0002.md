@@ -1,0 +1,11 @@
+###### Artigo 2.º — Definição e tipos de arte de arrasto
+
+Por pesca por arte de arrasto entende-se qualquer método de pesca que utiliza estruturas rebocadas essencialmente compostas por um saco, prolongado para os lados por «asas», podendo ser de um dos seguintes tipos:
+
+a) Arrasto de vara pelo fundo (código FAO TBB 03.11): rede de arrasto composta por um corpo cónico normalmente constituída por duas a quatro faces que termina num saco, que retém as espécies capturadas, sendo a abertura da boca assegurada por uma vara de madeira ou metal e/ou por estruturas rígidas laterais denominadas patins;
+
+b) Arrasto pelo fundo com portas (código FAO OTB 03.12): rede de arrasto, operando sobre o fundo marinho ou próximo dele composta por um corpo cónico, normalmente constituída por duas a quatro faces, que termina num saco, que retém as espécies capturadas. A partir da abertura da rede, denominada boca, é prolongada lateralmente por panos de rede denominados «asas». A boca da rede é mantida aberta através de flutuadores no pano superior, e lastros no pano inferior. A rede é manobrada por uma única embarcação, sendo a abertura horizontal da boca mantida pela tração das portas de arrasto ligadas às asas laterais;
+
+c) Arrasto pelágico (código FAO OTM 03.21): rede de arrasto cónica, composta por um corpo normalmente constituído por quatro ou mais faces que termina num saco e tem asas laterais que se estendem para a frente a partir da boca. A rede é manobrada por uma única embarcação, sendo a abertura da boca mantida, na horizontal, pela tração das portas de arrasto e na vertical por flutuadores na face superior e lastros na face inferior, e opera exclusivamente na coluna de água, não tendo qualquer contacto com o fundo;
+
+d) Arrasto de parelha pelo fundo (código FAO PTB 03.15): rede composta por um corpo, normalmente constituída por duas, quatro ou mais faces, fechada por um ou dois sacos e munida de asas laterais que se estendem para a frente a partir da boca, a qual dispõe de flutuadores na face superior e lastros na face inferior para assegurar a abertura vertical da boca. A operação da arte é realizada em simultâneo por duas embarcações de pesca, em que a abertura horizontal da rede é assegurada pela distância entre as duas embarcações.
