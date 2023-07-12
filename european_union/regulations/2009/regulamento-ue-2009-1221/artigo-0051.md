@@ -1,14 +1,18 @@
 ###### Artigo 51.º — Revogação e disposições transitórias
 
-1. São revogados os seguintes actos jurídicos:
+1.
+
+São revogados os seguintes actos jurídicos:
 
 a) Regulamento (CE) n.º 761/2001;
 
-b) Decisão 2001/681/CE da Comissão, de 7 de Setembro de 2001, relativa a orientações para a aplicação do Regulamento (CE) n.º 761/2001 do Parlamento Europeu e do Conselho que permite a participação voluntária de organizações num sistema comunitário de ecogestão e auditoria (EMAS) [([^13])](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntr13-L_2009342PT.01000101-E0013);
+b) Decisão 2001/681/CE da Comissão, de 7 de Setembro de 2001, relativa a orientações para a aplicação do Regulamento (CE) n.º 761/2001 do Parlamento Europeu e do Conselho que permite a participação voluntária de organizações num sistema comunitário de ecogestão e auditoria (EMAS) ([^4^](http://publications.europa.eu/resource/cellar/87b7925d-2550-11ee-94cb-01aa75ed71a1.0020.02/DOC_1#E0004));
 
-c) Decisão 2006/193/CE da Comissão, de 1 de Março de 2006, que estabelece disposições, nos termos do Regulamento (CE) n.º 761/2001 do Parlamento Europeu e do Conselho relativas à utilização do logótipo EMAS nos casos excepcionais das embalagens de transporte e das embalagens terciárias [([^14])](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntr14-L_2009342PT.01000101-E0014).
+c) Decisão 2006/193/CE da Comissão, de 1 de Março de 2006, que estabelece disposições, nos termos do Regulamento (CE) n.º 761/2001 do Parlamento Europeu e do Conselho relativas à utilização do logótipo EMAS nos casos excepcionais das embalagens de transporte e das embalagens terciárias ([^5^](http://publications.europa.eu/resource/cellar/87b7925d-2550-11ee-94cb-01aa75ed71a1.0020.02/DOC_1#E0005)).
 
-2. Não obstante o n.º 1:
+2.
+
+Não obstante o n.º 1:
 
 a) Os sistemas nacionais de acreditação e organismos competentes instituídos por força do Regulamento (CE) n.º 761/2001 continuam a desempenhar as suas actividades. Os Estados-Membros devem alterar os procedimentos aplicados pelos sistemas de acreditação e organismos competentes nos termos do presente regulamento. Os Estados-Membros devem assegurar que os sistemas de aplicação dos procedimentos alterados se encontrem plenamente operacionais até 11 de Janeiro de 2011;
 

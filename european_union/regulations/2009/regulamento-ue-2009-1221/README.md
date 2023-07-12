@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-12-22 | Regulamento (CE) n. o 1221/2009 do Parlamento Europeu e do Conselho, de 25 de Novembro de 2009 |
+| 2023-07-12 | REGULAMENTO (UE) N. o 517/2013 e mais 3 atos |

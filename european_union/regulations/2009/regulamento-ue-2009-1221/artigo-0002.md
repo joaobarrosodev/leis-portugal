@@ -36,7 +36,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 17. «Auditor», uma pessoa ou grupo de pessoas, pertencente ou não aos quadros da organização, ou uma pessoa singular ou colectiva exterior à organização, agindo em nome da organização, que efectua uma avaliação, nomeadamente do sistema de gestão ambiental em vigor e determina a conformidade com a política e o programa ambientais da organização, incluindo o cumprimento dos requisitos legais aplicáveis em matéria de ambiente.
 
-18. «Declaração ambiental», a informação completa ao público e a outras partes interessadas sobre: a) A estrutura e actividades de uma organização; b) A política ambiental e o sistema de gestão ambiental de uma organização; c) Os aspectos e impactes ambientais de uma organização; d) A política, os objectivos e as metas ambientais de uma organização; e) O desempenho ambiental de uma organização e a sua conformidade com as obrigações legais aplicáveis em matéria de ambiente, tal como está previsto no anexo IV;
+18. «Declaração ambiental», a informação completa ao público e a outras partes interessadas sobre:
 
 a) A estrutura e actividades de uma organização;
 
@@ -50,7 +50,7 @@ e) O desempenho ambiental de uma organização e a sua conformidade com as obrig
 
 19. «Declaração ambiental actualizada», a informação completa ao público e a outras partes interessadas mediante a actualização da última declaração ambiental validada, apenas relativamente ao desempenho ambiental de uma organização e à sua conformidade com as obrigações legais aplicáveis em matéria de ambiente, tal como está previsto no anexo IV.
 
-20. «Verificador ambiental»: a) Um organismo de avaliação da conformidade tal como definido no Regulamento (CE) n.º 765/2008, ou qualquer associação ou grupo de pessoas singulares ou colectivas que tenha obtido acreditação nos termos do presente regulamento; ou b) Qualquer pessoa singular ou colectiva, associação ou grupo de pessoas singulares ou colectivas, que tenha obtido autorização para proceder a uma verificação e validação nos termos do presente regulamento.
+20. «Verificador ambiental»:
 
 a) Um organismo de avaliação da conformidade tal como definido no Regulamento (CE) n.º 765/2008, ou qualquer associação ou grupo de pessoas singulares ou colectivas que tenha obtido acreditação nos termos do presente regulamento; ou
 
@@ -70,11 +70,11 @@ b) Qualquer pessoa singular ou colectiva, associação ou grupo de pessoas singu
 
 27. «Indicador de desempenho ambiental», uma expressão específica que permite medir o desempenho ambiental de uma organização.
 
-28. «Pequenas organizações»: a) Micro, pequenas e médias empresas, tal como definidas na Recomendação 2003/361/CE da Comissão, de 6 de Maio de 2003, relativa à definição de micro, pequenas e médias empresas [([^10])](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntr10-L_2009342PT.01000101-E0010); ou b) Autoridades locais que governam menos de 10 000 habitantes ou outras autoridades locais que empregam menos de 250 pessoas e têm um orçamento anual não superior a 50 milhões de EUR, ou um balanço anual não superior a 43 milhões de EUR, incluindo todas as seguintes entidades: i) administrações governamentais ou outras administrações públicas ou órgãos públicos consultivos, a nível nacional, regional ou local, ii) pessoas singulares ou colectivas que desempenhem funções de administração pública nos termos das disposições do seu direito nacional, incluindo o exercício de deveres específicos, a realização de actividades ou a prestação de serviços relacionados com o ambiente, e iii) pessoas singulares ou colectivas que tenham responsabilidades ou exerçam funções públicas ou que prestem serviços públicos relacionados com o ambiente, sob o controlo de um organismo ou pessoa referido na alínea b).
+28. «Pequenas organizações»:
 
-a) Micro, pequenas e médias empresas, tal como definidas na Recomendação 2003/361/CE da Comissão, de 6 de Maio de 2003, relativa à definição de micro, pequenas e médias empresas [([^10])](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntr10-L_2009342PT.01000101-E0010); ou
+a) Micro, pequenas e médias empresas, tal como definidas na Recomendação 2003/361/CE da Comissão, de 6 de Maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^1^](http://publications.europa.eu/resource/cellar/87b7925d-2550-11ee-94cb-01aa75ed71a1.0020.02/DOC_1#E0001)); ou
 
-b) Autoridades locais que governam menos de 10 000 habitantes ou outras autoridades locais que empregam menos de 250 pessoas e têm um orçamento anual não superior a 50 milhões de EUR, ou um balanço anual não superior a 43 milhões de EUR, incluindo todas as seguintes entidades: i) administrações governamentais ou outras administrações públicas ou órgãos públicos consultivos, a nível nacional, regional ou local, ii) pessoas singulares ou colectivas que desempenhem funções de administração pública nos termos das disposições do seu direito nacional, incluindo o exercício de deveres específicos, a realização de actividades ou a prestação de serviços relacionados com o ambiente, e iii) pessoas singulares ou colectivas que tenham responsabilidades ou exerçam funções públicas ou que prestem serviços públicos relacionados com o ambiente, sob o controlo de um organismo ou pessoa referido na alínea b).
+b) Autoridades locais que governam menos de 10 000 habitantes ou outras autoridades locais que empregam menos de 250 pessoas e têm um orçamento anual não superior a 50 milhões de EUR, ou um balanço anual não superior a 43 milhões de EUR, incluindo todas as seguintes entidades:
 
 i) administrações governamentais ou outras administrações públicas ou órgãos públicos consultivos, a nível nacional, regional ou local,
 

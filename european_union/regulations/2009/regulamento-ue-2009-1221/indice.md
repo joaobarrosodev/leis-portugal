@@ -142,32 +142,82 @@
 
 [Artigo 52.º — Entrada em vigor](artigo-0052.md)
 
+## ANEXO I
+
+[LEVANTAMENTO AMBIENTAL](anexo-i/levantamento-ambiental.md)
+
+[1. Determinação do contexto da organização](anexo-i/1-determinacao-do-contexto-da-organizacao.md)
+
+[2. Determinação das partes interessadas e das suas necessidades e expetativas legítimas](anexo-i/2-determinacao-das-partes-interessadas-e-das-suas-necessidad.md)
+
+[3. Identificação dos requisitos legais aplicáveis em matéria de ambiente](anexo-i/3-identificacao-dos-requisitos-legais-aplicaveis-em-materia.md)
+
+[4. Identificação de aspetos ambientais diretos e indiretos e determinação daqueles que são significativos](anexo-i/4-identificacao-de-aspetos-ambientais-diretos-e-indiretos-e.md)
+
+[5. Avaliação do caráter significativo do impacte ambiental](anexo-i/5-avaliacao-do-carater-significativo-do-impacte-ambiental.md)
+
+[6. Avaliação da experiência obtida com a investigação de incidentes anteriores](anexo-i/6-avaliacao-da-experiencia-obtida-com-a-investigacao-de-inci.md)
+
+[7. Determinação e documentação de riscos e oportunidades](anexo-i/7-determinacao-e-documentacao-de-riscos-e-oportunidades.md)
+
+[8. Exame dos processos, práticas e procedimentos existentes](anexo-i/8-exame-dos-processos-praticas-e-procedimentos-existentes.md)
+
+## ANEXO II
+
+[REQUISITOS DO SISTEMA DE GESTÃO AMBIENTAL E REQUISITOS ADICIONAIS A CUMPRIR PELAS ORGANIZAÇÕES QUE IMPLEMENTAM O EMAS](anexo-ii/requisitos-do-sistema-de-gestao-ambiental-e-requisitos-adici.md)
+
+## ANEXO III
+
+### AUDITORIA AMBIENTAL INTERNA
+
+[1. Programa de auditoria e frequência de auditoria](anexo-iii/1-programa-de-auditoria-e-frequencia-de-auditoria.md)
+
+[2. Atividades de auditoria](anexo-iii/2-atividades-de-auditoria.md)
+
+[3. Comunicação dos resultados e conclusões da auditoria](anexo-iii/3-comunicacao-dos-resultados-e-conclusoes-da-auditoria.md)
+
+## ANEXO IV
+
+### COMUNICAÇÃO AMBIENTAL
+
+[A. Introdução](anexo-iv/a-introducao.md)
+
+[B. Declaração ambiental](anexo-iv/b-declaracao-ambiental.md)
+
+[C. Comunicação com base em indicadores de desempenho ambiental e informações qualitativas](anexo-iv/c-comunicacao-com-base-em-indicadores-de-desempenho-ambienta.md)
+
+[D. Responsabilidade local](anexo-iv/d-responsabilidade-local.md)
+
+[E. Disponibilização ao público](anexo-iv/e-disponibilizacao-ao-publico.md)
+
+## ANEXO V
+
+[LOGÓTIPO EMAS](anexo-v/logotipo-emas.md)
+
+## ANEXO VI
+
+### REQUISITOS DE INFORMAÇÃO PARA O REGISTO
+
+[(informações a fornecer, quando aplicável)](anexo-vi/informacoes-a-fornecer-quando-aplicavel.md)
+
+## ANEXO VII
+
+[DECLARAÇÃO DO VERIFICADOR AMBIENTAL SOBRE AS ACTIVIDADES DE VERIFICAÇÃO E VALIDAÇÃO](anexo-vii/declaracao-do-verificador-ambiental-sobre-as-actividades-de.md)
+
+## ANEXO VIII
+
+[QUADRO DE CORRESPONDÊNCIA](anexo-viii/quadro-de-correspondencia.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntc1-L_2009342PT.01000101-E0001) Parecer emitido em 25 de Fevereiro de 2009 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/87b7925d-2550-11ee-94cb-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 124 de 20.5.2003, p. 36.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntc2-L_2009342PT.01000101-E0002) [JO C 120 de 28.5.2009, p. 56](http://publications.europa.eu/resource/oj/JOC_2009_120_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/87b7925d-2550-11ee-94cb-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho, de 20 de Dezembro de 2006, que estabelece a nomenclatura estatística das actividades económicas NACE Revisão 2 (JO L 393 de 30.12.2006, p. 1).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntc3-L_2009342PT.01000101-E0003) Parecer do Parlamento Europeu de 2 de Abril de 2009 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 26 de Outubro de 2009.
+> ([^3^](http://publications.europa.eu/resource/cellar/87b7925d-2550-11ee-94cb-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 149 de 11.6.2005, p. 22.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntc4-L_2009342PT.01000101-E0004) [JO L 242 de 10.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_242_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/87b7925d-2550-11ee-94cb-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 247 de 17.9.2001, p. 24.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntc5-L_2009342PT.01000101-E0005) [JO L 114 de 24.4.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_114_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/87b7925d-2550-11ee-94cb-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 70 de 9.3.2006, p. 63.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntc6-L_2009342PT.01000101-E0006) [JO L 218 de 13.8.2008, p. 30](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntc7-L_2009342PT.01000101-E0007) [JO L 247 de 17.9.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_247_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntc8-L_2009342PT.01000101-E0008) [JO L 184 de 23.7.2003, p. 19](http://publications.europa.eu/resource/oj/JOL_2003_184_R_TOC).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntc9-L_2009342PT.01000101-E0009) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntc10-L_2009342PT.01000101-E0010) [JO L 124 de 20.5.2003, p. 36](http://publications.europa.eu/resource/oj/JOL_2003_124_R_TOC).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntc11-L_2009342PT.01000101-E0011) Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho, de 20 de Dezembro de 2006, que estabelece a nomenclatura estatística das actividades económicas NACE Revisão 2 ([JO L 393 de 30.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_393_R_TOC)).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntc12-L_2009342PT.01000101-E0012) [JO L 149 de 11.6.2005, p. 22](http://publications.europa.eu/resource/oj/JOL_2005_149_R_TOC).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntc13-L_2009342PT.01000101-E0013) [JO L 247 de 17.9.2001, p. 24](http://publications.europa.eu/resource/oj/JOL_2001_247_R_TOC).
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntc14-L_2009342PT.01000101-E0014) [JO L 70 de 9.3.2006, p. 63](http://publications.europa.eu/resource/oj/JOL_2006_070_R_TOC).
+> ([^*1^](http://publications.europa.eu/resource/cellar/87b7925d-2550-11ee-94cb-01aa75ed71a1.0020.02/DOC_1#src.E0007)) risque o que não interessa.

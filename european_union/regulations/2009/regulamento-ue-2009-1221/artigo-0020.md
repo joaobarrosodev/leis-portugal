@@ -1,10 +1,14 @@
 ###### Artigo 20.º — Requisitos aplicáveis aos verificadores ambientais
 
-1. A fim de obter a acreditação ou a autorização nos termos do presente regulamento, o candidato a verificador ambiental deve apresentar um pedido junto do organismo de acreditação ou de autorização pelo qual pretende ser acreditado ou autorizado.
+1.
 
-Esse pedido deve especificar o âmbito da acreditação ou da autorização solicitada em função da classificação das actividades económicas estabelecida no Regulamento (CE) n.º 1893/2006 [([^11])](http://publications.europa.eu/resource/cellar/09f9cd75-04ba-4d6b-a917-acebe166aa90.0019.02/DOC_1#ntr11-L_2009342PT.01000101-E0011).
+A fim de obter a acreditação ou a autorização nos termos do presente regulamento, o candidato a verificador ambiental deve apresentar um pedido junto do organismo de acreditação ou de autorização pelo qual pretende ser acreditado ou autorizado.
 
-2. O verificador ambiental deve fornecer ao organismo de acreditação ou de autorização provas suficientes da sua competência, incluindo os seus conhecimentos, a experiência pertinente e as capacidades técnicas relevantes para o âmbito da acreditação ou da autorização solicitada nos seguintes domínios:
+Esse pedido deve especificar o âmbito da acreditação ou da autorização solicitada em função da classificação das actividades económicas estabelecida no Regulamento (CE) n.º 1893/2006 ([^2^](http://publications.europa.eu/resource/cellar/87b7925d-2550-11ee-94cb-01aa75ed71a1.0020.02/DOC_1#E0002)).
+
+2.
+
+O verificador ambiental deve fornecer ao organismo de acreditação ou de autorização provas suficientes da sua competência, incluindo os seus conhecimentos, a experiência pertinente e as capacidades técnicas relevantes para o âmbito da acreditação ou da autorização solicitada nos seguintes domínios:
 
 a) O presente regulamento;
 
@@ -18,7 +22,7 @@ e) Os aspectos e impactes ambientais, incluindo a dimensão ambiental do desenvo
 
 f) Os aspectos técnicos, relevantes para as questões ambientais, da actividade sujeita a verificação e validação;
 
-g) O funcionamento geral da actividade sujeita a verificação e validação, a fim de avaliar a adequação do sistema de gestão em relação à interacção da organização e dos seus produtos, serviços e operações com o ambiente, incluindo pelo menos: i) as tecnologias utilizadas pela organização, ii) a terminologia e as ferramentas utilizadas nas actividades, iii) as actividades operacionais e as características da sua interacção com o ambiente, iv) as metodologias de avaliação dos aspectos ambientais significativos, v) as tecnologias de controlo e atenuação da poluição;
+g) O funcionamento geral da actividade sujeita a verificação e validação, a fim de avaliar a adequação do sistema de gestão em relação à interacção da organização e dos seus produtos, serviços e operações com o ambiente, incluindo pelo menos:
 
 i) as tecnologias utilizadas pela organização,
 
@@ -44,7 +48,9 @@ j) A dimensão ambiental dos produtos e serviços, incluindo os aspectos e o des
 
 6. O verificador ambiental deve dispor de métodos e processos documentados, incluindo mecanismos de controlo da qualidade e disposições de confidencialidade, para o cumprimento dos requisitos de verificação e validação estabelecidos no presente regulamento.
 
-7. Se o verificador ambiental for uma organização, deve manter um organigrama da organização em que figurem detalhadamente as estruturas e responsabilidades dentro da organização e uma declaração do seu estatuto legal, propriedade e fontes de financiamento.
+7.
+
+Se o verificador ambiental for uma organização, deve manter um organigrama da organização em que figurem detalhadamente as estruturas e responsabilidades dentro da organização e uma declaração do seu estatuto legal, propriedade e fontes de financiamento.
 
 Esse organigrama deve ser colocado à disposição, mediante pedido.
 
