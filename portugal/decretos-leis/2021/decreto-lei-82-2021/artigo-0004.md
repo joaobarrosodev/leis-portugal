@@ -12,8 +12,10 @@ b) Gestão do fogo rural, orientada para a defesa e fomento do valor dos territ�
 
 4 - O SGIFR assenta no princípio da especialização do conhecimento, utilizando os recursos com qualificação e capacitação adequados a cada um dos eixos de intervenção referidos no n.º 2, garantindo a atuação concertada de todos os recursos.
 
-5 - As entidades com responsabilidade de coordenação em gestão do fogo rural e proteção contra incêndios rurais podem, no âmbito das suas responsabilidades nos processos do SGIFR e nos termos da lei, e sempre que tal solução se revele mais eficiente e eficaz, contratualizar a colaboração ou execução de tarefas com entidades públicas ou privadas, dando resposta às várias fases da cadeia de processos inscrita no Plano Nacional de Gestão Integrada de Fogos Rurais (PNGIFR).
+5 - As entidades com responsabilidade de coordenação em gestão do fogo rural e proteção contra incêndios rurais podem, no âmbito das suas responsabilidades nos processos do SGIFR e nos termos da lei, e sempre que tal solução se revele mais eficiente e eficaz, estabelecer contratos-programa para execução de tarefas, com entidades públicas ou privadas, dando resposta às várias fases da cadeia de processos inscrita no Plano Nacional de Gestão Integrada de Fogos Rurais (PNGIFR).
 
 6 - O SGIFR prossegue princípios de transparência, eficácia, subsidiariedade, flexibilidade operacional, múltiplo empenhamento de forças, afetação racional de recursos, capacitação dos agentes e avaliação.
 
 7 - O SGIFR adota os padrões de qualidade e exigência inspirados nas boas práticas internacionais, aplicando em Portugal os princípios de gestão integrada do fogo delineados pela Organização das Nações Unidas para a Agricultura e Alimentação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2023-215647907), em vigor a partir de 2023-07-15

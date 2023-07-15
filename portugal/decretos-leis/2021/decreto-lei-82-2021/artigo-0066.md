@@ -10,12 +10,14 @@ c) A queima de amontoados, incluindo a que decorra de exigências fitossanitári
 
 2 - Quando o índice de perigo de incêndio rural no concelho seja inferior ao nível «muito elevado», nos termos do artigo 43.º, a queima de amontoados, incluindo a que decorra de exigências fitossanitárias de cumprimento obrigatório, depende de:
 
-a) Autorização da câmara municipal no período de 1 de junho a 31 de outubro, devendo esta definir o acompanhamento necessário para a sua concretização, tendo em conta a suscetibilidade ao fogo da área no dado momento;
+a) Autorização da câmara municipal no período de 1 de junho a 31 de outubro, nos termos do artigo anterior, devendo esta definir o acompanhamento necessário para a sua concretização, tendo em conta a suscetibilidade ao fogo da área no dado momento;
 
-b) Mera comunicação prévia à câmara municipal, nos restantes períodos do ano.
+b) Mera comunicação prévia à câmara municipal, nos restantes períodos do ano, nos termos do n.º 5 do artigo anterior.
 
 3 - O responsável pela queima de amontoados referida no número anterior não pode abandonar o local durante o tempo em que a mesma decorre e até que se encontre devidamente apagada e garantida a sua efetiva extinção.
 
 4 - A queima de amontoados, sem autorização e sem o acompanhamento definido pela autarquia local, é considerada uso de fogo intencional.
 
 5 - Os municípios, as freguesias e as organizações de produtores podem desenvolver métodos alternativos de eliminação e tratamento de sobrantes, nomeadamente via compostagem, áreas para depósito e armazenamento temporário de biomassa ou sistema de recolha junto dos munícipes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2023-215647907), em vigor a partir de 2023-07-15

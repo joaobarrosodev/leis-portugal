@@ -21,3 +21,7 @@ f) As atividades que nelas se possam desenvolver e contribuir para a sua sustent
 4 - A rede primária de faixas de gestão de combustível é definida nos programas regionais de ação e obrigatoriamente integrada nos programas sub-regionais de ação.
 
 5 - O ICNF, I. P., é a entidade responsável pela execução e monitorização da rede primária de faixas de gestão de combustível, sem prejuízo do disposto no n.º 2 do artigo 53.º
+
+6 - Até à definição prevista no n.º 4 mantém-se em vigor a rede primária de faixas de gestão de combustível aprovada em sede de plano distrital de defesa da floresta contra incêndios.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2023-215647907), em vigor a partir de 2023-07-15

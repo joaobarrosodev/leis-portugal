@@ -8,6 +8,8 @@
 
 4 - A realização de queimadas por técnicos credenciados em fogo controlado carece de comunicação prévia.
 
-5 - O pedido de autorização ou a comunicação prévia são dirigidos ao município, por via telefónica ou através de plataforma eletrónica disponibilizada pelo ICNF, I. P., tendo a autarquia de registar obrigatoriamente nesta plataforma todos os pedidos de autorização e comunicações prévias recebidas telefonicamente.
+5 - O pedido de autorização ou a comunicação prévia são dirigidos ao município, por via telefónica ou eletrónica, ou através de plataforma disponibilizada pelo ICNF, I. P., tendo a autarquia de registar obrigatoriamente nesta plataforma todos os pedidos de autorização e comunicações prévias recebidas telefónica ou eletronicamente.
 
 6 - A realização de queimadas sem autorização e sem o acompanhamento definido no presente artigo deve ser considerada uso de fogo intencional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2023-215647907), em vigor a partir de 2023-07-15

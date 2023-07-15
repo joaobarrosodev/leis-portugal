@@ -16,7 +16,7 @@ f) O incumprimento dos deveres de gestão de combustível estabelecidos nos term
 
 g) O incumprimento do dever de manutenção das infraestruturas da rede de pontos de água, estabelecido na subalínea iii) da alínea c) do n.º 1 do artigo 56.º;
 
-h) O incumprimento dos deveres de permissão de acesso e utilização de infraestruturas da rede de pontos de água por parte das forças envolvidas nas fases de prevenção, pré-supressão ou supressão e socorro da cadeia de processos do SGIFR, ou de proceder ao corte de árvores ou à remoção de qualquer estrutura ou instalação que interfira com o acesso e visibilidade do ponto de água, em violação do disposto nas subalíneas ii) e iii) da alínea c) do n.º 1 do artigo 56.º;
+h) O incumprimento dos deveres de permissão de acesso e utilização de infraestruturas da rede de pontos de água por parte das forças envolvidas nas fases de prevenção, pré-supressão ou supressão e socorro da cadeia de processos do SGIFR em violação do disposto nas subalíneas i) e ii) da alínea c) do n.º 1 do artigo 56.º;
 
 i) O incumprimento do dever de facultar o acesso aos postos de vigia à entidade responsável pela sua coordenação ou utilização, em violação do disposto na subalínea ii) da alínea d) do n.º 1 do artigo 56.º;
 
@@ -28,7 +28,7 @@ l) A inexecução dos trabalhos de gestão de combustível após a intimação p
 
 m) A realização de operações urbanísticas interditas nas APPS, em solo rústico, fora dos aglomerados rurais, em violação do disposto no n.º 1 ou no n.º 2 do artigo 60.º;
 
-n) O incumprimento das condições aplicáveis a obras de construção ou ampliação em solo rústico fora de aglomerados rurais, quando aquelas se situem em território florestal ou a menos de 100 m de território florestal, em violação do disposto nos n.ºs 1 ou 3 do artigo 61.º;
+n) O incumprimento das condições aplicáveis a obras de construção ou ampliação em solo rústico fora de aglomerados rurais, quando aquelas se situem em território florestal ou a menos de 50 m de território florestal, em violação do disposto nos n.ºs 1 e 3 do artigo 61.º;
 
 o) A realização de fogo controlado em incumprimento das normas técnicas e funcionais definidas em regulamento aprovado pelo ICNF, I. P., ou sem a orientação e responsabilidade de técnico credenciado para o efeito, em violação do disposto nos n.ºs 1 e 2 do artigo 63.º, respetivamente;
 
@@ -38,9 +38,9 @@ q) A realização de queimadas quando se verifique um nível de perigo de incên
 
 r) A realização de queimadas sem autorização do município, exigível nos termos do n.º 2 do artigo 65.º, ou em incumprimento das condições estabelecidas no n.º 3 do mesmo artigo;
 
-s) A realização de queimadas sem a comunicação prévia exigível nos termos do n.º 4 do artigo 65.º;
+s) A realização de queimadas sem a comunicação prévia exigível nos termos do n.º 5 do artigo 65.º;
 
-t) A realização de fogueiras, a utilização de fogo ou a queima de amontoados quando se verifique um nível de perigo de incêndio rural 'muito elevado' ou 'máximo', em incumprimento das condições estabelecidas nos n.ºs 1 e 3 do artigo 66.º;
+t) A realização de fogueiras, a utilização de fogo ou a queima de amontoados em incumprimento das condições estabelecidas nos n.ºs 1 a 3 do artigo 66.º;
 
 u) A queima de amontoados em violação do disposto na alínea a) do n.º 2 do artigo 66.º;
 
@@ -52,7 +52,7 @@ x) A realização de ações de fumigação ou desinfestação em apiários, que
 
 y) Fumar ou fazer lume de qualquer tipo no interior de territórios rurais, ou nas vias que os delimitam ou os atravessam, quando se verifique um nível de perigo de incêndio rural «muito elevado» ou «máximo», em violação do disposto na alínea d) do n.º 1 do artigo 67.º;
 
-z) A realização, nas APPS, quando se verifique um nível de perigo de incêndio rural «muito elevado» ou «máximo», de atividades que impliquem a concentração de pessoas em territórios florestais, a utilização de equipamentos florestais de recreio ou a circulação em territórios florestais, incluindo a rede viária abrangida, bem como a utilização de aeronaves não tripuladas ou o sobrevoo por planadores, dirigíveis, ultraleves, parapentes ou equipamentos similares, em violação do disposto, respetivamente, nas alíneas a) a d) do n.º 1 do artigo 68.º, fora das exceções previstas nos n.ºs 2 e 3 do mesmo artigo;
+z) A realização, nos territórios incluídos nas APPS com condicionamentos à realização de atividades, nos concelhos em que se verifique um nível de perigo de incêndio rural «muito elevado» ou «máximo», de atividades que impliquem a concentração de pessoas em territórios florestais, a utilização de equipamentos florestais de recreio ou a circulação em territórios florestais, incluindo a rede viária abrangida, bem como a utilização de aeronaves não tripuladas ou o sobrevoo por planadores, dirigíveis, ultraleves, parapentes ou equipamentos similares, em violação do disposto, respetivamente, nas alíneas a) a d) do n.º 1 do artigo 68.º, fora das exceções previstas nos n.ºs 2 e 3 do mesmo artigo;
 
 aa) A utilização de máquinas motorizadas nos trabalhos e outras atividades que decorram em território rural, quando se verifique um nível de perigo de incêndio rural «muito elevado» ou «máximo», sem os equipamentos exigíveis, nos termos do n.º 1 do artigo 69.º ;
 
@@ -99,6 +99,8 @@ d) Suspensão de autorizações, licenças ou alvarás.
 7 - Para efeitos do disposto na alínea c) do n.º 5, a entidade decisora comunica a decisão, no prazo de 10 dias, à comissão de coordenação e desenvolvimento regional competente, para efeitos de notificação das entidades públicas responsáveis pela concessão de subsídios ou benefícios, tendo em vista a aplicação da sanção.
 
 8 - O incumprimento das restrições e condicionamentos determinados pelo CCON e difundidos nos termos dos n.ºs 5 e 7 do artigo 43.º é punido como contraordenação leve, nos termos da alínea a) do n.º 2, se contraordenação mais grave não couber por força de outra disposição legal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2023-215647907), em vigor a partir de 2023-07-15.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2022 - Diário da República n.º 138/2022, Série I de 2022-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2022-186307878), em vigor a partir de 2022-07-20.
 

@@ -10,6 +10,8 @@
 
 5 - Após a sua aprovação, as comissões sub-regionais de gestão integrada de fogos rurais remetem os programas sub-regionais de gestão integrada de fogos rurais aos municípios para adaptação à sua escala.
 
-6 - Os programas sub-regionais de ação definem a rede secundária de faixas de gestão de combustível e as áreas estratégicas de mosaicos de gestão de combustível e indicam as redes viária, de pontos de água e de vigilância e deteção de incêndios nos termos do presente decreto-lei, integrando uma peça gráfica com a sua representação georreferenciada.
+6 - Os programas sub-regionais de ação definem a área e a tipologia das APPS e respetivas condicionantes, a rede secundária de faixas de gestão de combustível e as áreas estratégicas de mosaicos de gestão de combustível e indicam as redes viárias, de pontos de água e de vigilância e deteção de incêndios nos termos do presente decreto-lei, integrando uma peça gráfica com a sua representação georreferenciada.
 
-> Retificado pelo/a [Declaração de Retificação n.º 39-A/2021 - Diário da República n.º 238/2021, 3º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2021-175780056), produz efeitos a partir de 2022-01-01
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2023-215647907), em vigor a partir de 2023-07-15
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2021 - Diário da República n.º 238/2021, 3º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2021-175780056), com efeitos a partir de 2021-10-14.

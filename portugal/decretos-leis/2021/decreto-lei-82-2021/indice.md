@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+[Anexo — [a que se referem as subalíneas i) e iii) da alínea f) do n.º 3 do artigo 69.º]](anexo/anexo.md)
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Objeto](artigo-0001.md)

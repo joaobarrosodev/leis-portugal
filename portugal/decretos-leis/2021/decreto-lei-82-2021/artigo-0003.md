@@ -22,20 +22,24 @@ i) «Incêndio rural» a deflagração ou progressão do fogo, de modo não plan
 
 j) «Interface de áreas edificadas» a linha poligonal fechada que delimita as áreas edificadas, separando-as de outros territórios;
 
-k) «Ocupação compatível» a ocupação do solo de modo diverso do previsto nas normas de gestão de combustível, desde que conciliável com o objetivo de gestão de combustível, reduzindo a sua disponibilidade para a ignição e progressão do fogo, e geradora de valor para os proprietários ou para as comunidades;
+k) «Máquinas agrícolas ou florestais» as máquinas motorizadas utilizadas em atividades agrícolas ou florestais, com ou sem condutor;
 
-l) «Queima de amontoados» o uso do fogo para eliminar sobrantes de exploração ou de gestão de vegetação, florestais ou agrícolas, totalmente cortados e depois de amontoados num espaço limitado que não ultrapasse 4 m2 e uma altura de 1,3 m;
+l) «Ocupação compatível» a ocupação do solo de modo diverso do previsto nas normas de gestão de combustível, desde que conciliável com o objetivo de gestão de combustível, reduzindo a sua disponibilidade para a ignição e progressão do fogo, e geradora de valor para os proprietários ou para as comunidades;
 
-m) «Queimada» o uso do fogo para renovação de pastagens, eliminação de restolho e eliminação de sobrantes de exploração ou de gestão de vegetação, florestais ou agrícolas, cortados, mas não amontoados;
+m) «Queima de amontoados» o uso do fogo para eliminar sobrantes de exploração ou de gestão de vegetação, florestais ou agrícolas, totalmente cortados e depois de amontoados num espaço limitado que não ultrapasse 4 m2 e uma altura de 1,3 m;
 
-n) «Solo rústico» o solo classificado como tal em plano territorial, ao abrigo da alínea b) do n.º 2 do artigo 71.º do Decreto-Lei n.º 80/2015, de 14 de maio, na sua redação atual;
+n) «Queimada» o uso do fogo para renovação de pastagens, eliminação de restolho e eliminação de sobrantes de exploração ou de gestão de vegetação, florestais ou agrícolas, cortados, mas não amontoados;
 
-o) «Solo urbano» o solo classificado como tal em plano territorial, ao abrigo da alínea a) do n.º 2 do artigo 71.º do Decreto-Lei n.º 80/2015, de 14 de maio, na sua redação atual;
+o) «Solo rústico» o solo classificado como tal em plano territorial, ao abrigo da alínea b) do n.º 2 do artigo 71.º do Decreto-Lei n.º 80/2015, de 14 de maio, na sua redação atual;
 
-p) «Territórios agrícolas» terrenos ocupados com agricultura e pastagens melhoradas, segundo as especificações técnicas da carta de uso e ocupação do solo de Portugal continental;
+p) «Solo urbano» o solo classificado como tal em plano territorial, ao abrigo da alínea a) do n.º 2 do artigo 71.º do Decreto-Lei n.º 80/2015, de 14 de maio, na sua redação atual;
 
-q) «Territórios florestais» terrenos ocupados com florestas, matos, pastagens espontâneas, superfícies agroflorestais e vegetação esparsa, segundo as especificações técnicas da carta de uso e ocupação do solo de Portugal continental e compatíveis com os critérios do inventário florestal nacional;
+q) «Territórios agrícolas» terrenos ocupados com agricultura e pastagens melhoradas, segundo as especificações técnicas da carta de uso e ocupação do solo de Portugal continental;
 
-r) «Territórios rurais» os territórios florestais e os territórios agrícolas.
+r) «Territórios florestais» terrenos ocupados com florestas, matos, pastagens espontâneas, superfícies agroflorestais e vegetação esparsa, segundo as especificações técnicas da carta de uso e ocupação do solo de Portugal continental e compatíveis com os critérios do inventário florestal nacional;
+
+s) «Territórios rurais» os territórios florestais e os territórios agrícolas.
 
 2 - Sempre que não contrariem o disposto no presente decreto-lei, são subsidiariamente aplicáveis as definições constantes de outras normas legais ou regulamentares que regem as matérias em questão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2023-215647907), em vigor a partir de 2023-07-15

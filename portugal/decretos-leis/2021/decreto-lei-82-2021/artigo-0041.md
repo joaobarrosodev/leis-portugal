@@ -10,4 +10,6 @@
 
 5 - A definição da metodologia, elaboração e divulgação da cartografia de risco de incêndio rural, em escala 1:25 000 ou superior, é realizada pelo ICNF, I. P., em articulação com a ANEPC, a DGT e a AGIF, I. P.
 
-6 - A carta de perigosidade de incêndio rural é submetida para publicação no Diário da República através do sistema de submissão automática dos instrumentos de gestão territorial, divulgada no sistema nacional de informação territorial, e é obrigatoriamente integrada na planta de condicionantes dos planos territoriais.
+6 - A carta de perigosidade de incêndio rural é submetida para publicação no Diário da República através do sistema de submissão automática dos instrumentos de gestão territorial e divulgada no sistema nacional de informação territorial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2023-215647907), em vigor a partir de 2023-07-15

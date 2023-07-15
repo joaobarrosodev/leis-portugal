@@ -2,7 +2,7 @@
 
 1 - No âmbito do SGIFR, as autarquias locais, de acordo com as atribuições que lhes são conferidas por lei:
 
-a) Contribuem para a construção de programas de ação sub-regionais que, respeitando as necessidades operacionais de cada concelho, sejam transpostos para o nível municipal, em sede de programa municipal de execução;
+a) Contribuem para a construção de programas de ação sub-regionais que, respeitando as necessidades operacionais de cada território, sejam transpostos para o nível municipal, em sede de programa municipal de execução;
 
 b) Articulam o planeamento de gestão territorial com o programa municipal de execução a que se refere o artigo 35.º;
 
@@ -38,6 +38,10 @@ q) Fornecem informação de apoio à decisão e apoio logístico aos comandantes
 
 r) Executam, à escala municipal, as intervenções da sua responsabilidade definidas nos programas sub-regionais de ação;
 
-s) Inserem na planta de condicionantes dos planos territoriais as áreas de perigosidade «alta» e «muito alta» constantes na carta de perigosidade de incêndio rural e as servidões administrativas que sejam estabelecidas no âmbito do SGIFR e divulgam as APPS e as redes de faixas de gestão de combustível localizadas nos respetivos concelhos.
+s) Inserem na planta de condicionantes dos planos territoriais as APPS delimitadas nos termos do artigo 42.º, bem como as servidões administrativas estabelecidas no âmbito do SGIFR, no quadro das respetivas dinâmicas de revisão ou de alteração;
+
+t) Divulgam as APPS e as redes de faixas de gestão de combustível localizadas no respetivo território.
 
 2 - Os municípios, através da câmara municipal, podem contratualizar com as freguesias, ou delegar nestas, as competências necessárias para a execução de medidas previstas no número anterior, nos termos e com os limites estabelecidos na lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2023-215647907), em vigor a partir de 2023-07-15

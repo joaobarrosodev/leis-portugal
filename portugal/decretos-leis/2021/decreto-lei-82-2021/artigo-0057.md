@@ -18,6 +18,8 @@ i) Na falta de recolha dos produtos florestais resultantes da operação de gest
 
 ii) Em caso de oposição à execução dos trabalhos de gestão de combustível objeto da notificação, a execução desses trabalhos é exigível ao proprietário, sem prejuízo da contraordenação a que haja lugar.
 
-4 - Em caso de incumprimento da intimação prevista no n.º 2, a GNR notifica a câmara municipal competente, para os efeitos de execução coerciva, nos termos previstos no n.º 3 do artigo 58.º
+4 - Em caso de incumprimento da intimação prevista no n.º 2, a GNR notifica a câmara municipal competente, para os efeitos de execução coerciva, nos termos previstos no artigo 58.º
 
 5 - O disposto nos números anteriores aplica-se, com as devidas adaptações, à oposição efetuada por outros possuidores ou detentores, a qualquer título, que invoquem o direito que lhes confere a posse ou detenção do imóvel, sem prejuízo da notificação cumulativa do proprietário.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2023-215647907), em vigor a partir de 2023-07-15

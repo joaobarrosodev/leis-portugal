@@ -4,7 +4,7 @@
 
 a) Adoção pelo interessado de uma faixa de gestão de combustível com a largura de 50 m em redor do edifício ou conjunto de edifícios;
 
-b) Afastamento à estrema do prédio, ou à estrema de prédio confinante pertencente ao mesmo proprietário, nunca inferior a 50 m;
+b) Afastamento à estrema do prédio, ou à estrema de prédio confinante pertencente ao mesmo proprietário, nunca inferior a 50 m, no caso de obras de construção.
 
 c) Adoção de medidas de proteção relativas à resistência do edifício à passagem do fogo, de acordo com os requisitos estabelecidos por despacho do presidente da ANEPC e a constar em ficha de segurança ou projeto de especialidade no âmbito do regime jurídico de segurança contra incêndio em edifícios, de acordo com a categoria de risco, sujeito a parecer obrigatório da entidade competente e à realização de vistoria;
 
@@ -17,5 +17,7 @@ d) Adoção de medidas relativas à contenção de possíveis fontes de igniçã
 4 - O disposto nas alíneas c) e d) do n.º 1 aplica-se também às obras de reconstrução de edifícios.
 
 5 - O disposto no presente artigo não obsta à reclassificação de solo rústico como solo urbano, nos termos da lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2023-215647907), em vigor a partir de 2023-07-15
 
 > Retificado pelo/a [Declaração de Retificação n.º 39-A/2021 - Diário da República n.º 238/2021, 3º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2021-175780056), produz efeitos a partir de 2022-01-01
