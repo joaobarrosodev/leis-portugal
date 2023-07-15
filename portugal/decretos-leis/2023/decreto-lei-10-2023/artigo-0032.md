@@ -33,3 +33,7 @@ k) Efetuar o reporte dos investimentos estruturantes das entidades abrangidas, a
 5 - As entidades coordenadoras procedem mensalmente, até ao décimo dia útil, à validação dos fundos disponíveis, previstos no artigo 5.º do Decreto-Lei n.º 127/2012, de 21 de junho, na sua redação atual, reportados pelas entidades do programa orçamental.
 
 6 - As entidades coordenadoras dos programas orçamentais constam do anexo i ao presente decreto-lei e do qual faz parte integrante.
+
+7 - As entidades coordenadoras asseguram a prestação de informação, trimestralmente, relativa às ações que contribuam para o cumprimento dos Objetivos de Desenvolvimento Sustentável - Agenda 2030, nos termos a definir pela DGO na circular de execução orçamental.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 54/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2023-215647905), em vigor a partir de 2023-07-15

@@ -314,6 +314,8 @@
 
 [Artigo 136.º — Plano de Recuperação e Resiliência](artigo-0136.md)
 
+[Artigo 136.º-A — Exercício de funções na comissão técnica independente](artigo-0136-a.md)
+
 ### Capítulo X — Regime de apoios em benefício da Ucrânia
 
 [Artigo 137.º — Formas da assistência excecional a favor da Ucrânia](artigo-0137.md)
@@ -362,15 +364,21 @@
 
 [Artigo 157.º — Aplicação do Decreto-Lei n.º 14/2003, de 30 de janeiro](artigo-0157.md)
 
+[Artigo 157.º-A — Participação nos negócios jurídicos em comunidade intermunicipal](artigo-0157-a.md)
+
 [Artigo 158.º — Norma revogatória](artigo-0158.md)
 
 [Artigo 159.º — Produção de efeitos](artigo-0159.md)
 
 [Artigo 160.º — Entrada em vigor](artigo-0160.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o n.º 6 do artigo 32.º)](anexo-i/anexo.md)
 
 ## Anexo II — [a que se referem a alínea e) do n.º 1 do artigo 33.º e os n.os 1 e 2 do artigo 34.º]
+
+[Parte I — Entidades que cumprem os critérios estabelecidos no n.º 10 do artigo 4.º da Lei n.º 71/2018, de 31 de dezembro, aplicável nos termos do artigo 3.º da Lei do Orçamento do Estado](anexo-ii/parte-i.md)
 
 [Parte II — Entidades abrangidas pelo artigo 34.º](anexo-ii/parte-ii.md)
 

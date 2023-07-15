@@ -66,6 +66,8 @@ d) Demonstração da vantagem económica da aquisição em relação à contrata
 
 15 - No seguimento do reporte ou atualização da informação no SGPVE pelas entidades vinculadas ao regime jurídico do PVE, nos termos do n.º 2 do artigo 9.º do Regulamento n.º 329/2009, de 30 de julho, as entidades proprietárias de veículos com mais de 20 anos de data de registo inicial de matrícula e com uma quilometragem média inferior a 6000 km/ano devem proceder ao seu abate junto da ESPAP, I. P., exceto se comprovarem a capacidade operacional dos mesmos mediante obtenção do respetivo despacho favorável pela ESPAP, I. P.
 
-16 - Carecem de despacho do membro do Governo responsável pela área das finanças a aquisição, permuta, aluguer ou locação de veículos da qual resulte um aumento de encargos financeiros para os serviços ou empresas do setor empresarial do Estado.
+16 - O membro do Governo responsável pela área dos serviços partilhados da Administração Pública envia trimestralmente ao membro do Governo responsável pela área das finanças o reporte relativo à aquisição, permuta, aluguer ou locação de veículos da qual resulte um aumento de encargos financeiros para os serviços ou empresas do setor empresarial do Estado, ao abrigo do presente artigo e do disposto no artigo 7.º do Decreto-Lei n.º 170/2008, de 26 de agosto, na sua redação atual.
 
 17 - As competências dos membros do Governo responsáveis pela área das finanças e dos serviços partilhados da Administração Pública previstas no presente artigo podem ser delegadas no conselho diretivo da ESPAP, I. P.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 54/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2023-215647905), em vigor a partir de 2023-07-15

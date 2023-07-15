@@ -26,7 +26,7 @@ k) As aquisições de serviços, diretas ou acessórias, necessárias à realiza
 
 l) As aquisições de serviços, no âmbito do Plano Estratégico Nacional de Segurança Rodoviária, aprovado pela Resolução do Conselho de Ministros n.º 85/2017, de 19 de junho, a efetuar pela Autoridade Nacional de Segurança Rodoviária;
 
-m) As aquisições de serviços a efetuar pela ANEPC, no âmbito da prevenção de incêndios, que sejam necessárias ao desenvolvimento das medidas previstas na Estratégia Nacional para uma Proteção Civil Preventiva, aprovada pela Resolução do Conselho de Ministros n.º 160/2017, de 30 de outubro, ou à implementação da restruturação decorrente da nova lei orgânica.
+m) As aquisições de serviços a efetuar pela ANEPC, no âmbito da prevenção de incêndios, que sejam necessárias ao desenvolvimento das medidas previstas na Estratégia Nacional para uma Proteção Civil Preventiva 2030, aprovada pela Resolução do Conselho de Ministros n.º 112/2021, de 11 de agosto, ou à implementação da restruturação decorrente da nova lei orgânica.
 
 2 - Ficam dispensadas do disposto no n.º 2 do artigo 64.º da Lei n.º 2/2020, de 31 de março, aplicável nos termos do artigo 39.º da Lei do Orçamento do Estado:
 
@@ -55,3 +55,5 @@ c) O procedimento para formação do contrato a utilizar seja o concurso públic
 9 - As aquisições de serviços previstas nos n.os 6 e 7 do artigo 41.º da Lei do Orçamento do Estado, bem como a celebração de contratos de aquisição de serviços nas modalidades de tarefa e avença pelas instituições de ensino superior, não estão sujeitas à emissão da declaração a que se refere o n.º 5 do artigo 34.º do regime da valorização profissional dos trabalhadores com vínculo de emprego público, aprovado em anexo à Lei n.º 25/2017, de 30 de maio, na sua redação atual.
 
 10 - O Camões, I. P., na contratação de bens e serviços, destinados a serem entregues ou prestados fora do território nacional, no âmbito de projetos, programas e ações de cooperação para o desenvolvimento, fica igualmente dispensado das obrigações inerentes à qualidade de entidade compradora vinculada, nos termos do disposto no Decreto-Lei n.º 37/2007, de 19 de fevereiro, na sua redação atual.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 54/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2023-215647905), em vigor a partir de 2023-07-15
