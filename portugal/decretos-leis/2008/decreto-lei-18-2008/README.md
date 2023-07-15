@@ -28,3 +28,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-06-20 | Declaração de Retificação n.º 25/2021 e mais 1 ato |
 | 2022-10-02 | Decreto-Lei n.º 78/2022 |
 | 2022-12-02 | Decreto-Lei n.º 78/2022 |
+| 2023-07-15 | Decreto-Lei n.º 54/2023 |
