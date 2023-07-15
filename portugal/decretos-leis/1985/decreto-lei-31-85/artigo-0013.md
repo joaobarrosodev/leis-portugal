@@ -6,10 +6,12 @@
 
 3 - O juiz ordenará a produção de prova por arbitramento, se a considerar necessária, devendo o relatório pericial ser apresentado em prazo não superior a 15 dias.
 
-4 - O perito por parte do Estado é indicado pelo membro do Governo responsável pela área dos serviços partilhados da Administração Pública.
+4 - O perito por parte do Estado é indicado pelo membro do Governo responsável pela área dos serviços partilhados da Administração Pública, podendo tal competência ser delegada no conselho diretivo da Entidade de Serviços Partilhado da Administração Pública, I. P.
 
 5 - O pedido da fixação judicial da indemnização não obsta ao recebimento do montante apurado nos termos do n.º 3 do artigo 11.º, bem como à entrega da viatura, sem prejuízo do disposto no artigo 12.º
 
 6 - No restante agora não previsto aplicar-se-ão as regras do processo civil para o processo sumário.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 54/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2023-215647905), em vigor a partir de 2023-07-15, produz efeitos a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 143.º do/a [Decreto-Lei n.º 10/2023 - Diário da República n.º 28/2023, Série I de 2023-02-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2023-207177836), em vigor a partir de 2023-02-09, produz efeitos a partir de 2023-01-01
