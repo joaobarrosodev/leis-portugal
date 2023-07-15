@@ -6,13 +6,15 @@
 
 3 - Até 31 de dezembro de 2020 os cocontratantes podem utilizar mecanismos de faturação diferentes dos previstos no artigo 299.º-B do Código dos Contratos Públicos, sem prejuízo do estabelecido no número seguinte.
 
-4 - O prazo referido no número anterior é alargado até 31 de dezembro de 2022 para as micro, pequenas e médias empresas, definidas nos termos da Recomendação 2003/361/CE, da Comissão Europeia, de 6 de maio de 2003, e para as entidades públicas enquanto entidades cocontratantes.
+4 - O prazo referido no número anterior é alargado até 31 de dezembro de 2023 para as micro, pequenas e médias empresas, definidas nos termos da Recomendação 2003/361/CE, da Comissão Europeia, de 6 de maio de 2003, e para as entidades públicas enquanto entidades cocontratantes.
 
 5 - As empresas e entidades referidas nos números anteriores, que utilizem mecanismos de faturação diferentes dos previstos no artigo 299.º-B do Código dos Contratos Públicos até ao termo dos prazos estabelecidos no presente artigo, não podem, em caso algum, ser objeto de discriminação por parte dos contraentes públicos no âmbito dos procedimentos previstos no referido Código.
 
 6 - Os processos contraordenacionais por infração ao Código dos Contratos Públicos que se encontrem pendentes em fase de instrução na Autoridade de Segurança Alimentar e Económica, à data da entrada em vigor do presente decreto-lei, são remetidos oficiosamente ao Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P.
 
 7 - Para assegurar o cumprimento dos prazos referidos nos números anteriores devem os cocontratantes desenvolver as atividades conducentes à implementação da fatura eletrónica nos contratos públicos, com vista a acelerar os prazos de conferência e pagamento pelos contraentes públicos.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 54/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2023-215647905), em vigor a partir de 2023-07-15, produz efeitos a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42-A/2022 - Diário da República n.º 125/2022, 1º Suplemento, Série I de 2022-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2022-185452470), em vigor a partir de 2022-07-01, produz efeitos a partir de 2022-07-01
 
