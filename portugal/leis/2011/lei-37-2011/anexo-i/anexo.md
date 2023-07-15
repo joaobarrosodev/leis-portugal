@@ -1774,6 +1774,10 @@ ML10 - "Veículos mais leves do que o ar" - Balões e aeronaves, que para se ele
 
 ML7 - "Vetores de expressão" - Vetores (por exemplo, plasmídeos ou vírus) utilizados para introduzir material genético em células hospedeiras.
 
+> Nota: [Artigo 3.º, Decreto-Lei n.º 55/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2023-215647906) O presente anexo mantém-se em vigor, até à publicação da portaria a que se refere o artigo 2.º
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 55/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2023-215647906), em vigor a partir de 2023-07-15
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 85/2021 - Diário da República n.º 202/2021, Série I de 2021-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2021-172938302), em vigor a partir de 2021-10-19
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 98/2019 - Diário da República n.º 144/2019, Série I de 2019-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2019-123578707), em vigor a partir de 2019-07-31
