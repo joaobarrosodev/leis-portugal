@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 198/2023 - Diário da República n.º 133/2023, Série I de 2023-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/198-2023-215486102), em vigor a partir de 2023-07-16
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definição da arte](artigo-0002.md)
@@ -25,6 +27,8 @@
 [Artigo 10.º — Licenciamento](artigo-0010.md)
 
 ### Capítulo II — Pesca com ganchorra
+
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 198/2023 - Diário da República n.º 133/2023, Série I de 2023-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/198-2023-215486102), em vigor a partir de 2023-07-16
 
 [Artigo 11.º — Zonas de operação](artigo-0011.md)
 
@@ -55,6 +59,8 @@
 [Artigo 22.º-A — Comissão de Acompanhamento da Pesca com Ganchorra](artigo-0022-a.md)
 
 ### Capítulo III — Arrasto de vara
+
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 198/2023 - Diário da República n.º 133/2023, Série I de 2023-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/198-2023-215486102), em vigor a partir de 2023-07-16
 
 [Artigo 23.º — Âmbito e espécies alvo](artigo-0023.md)
 

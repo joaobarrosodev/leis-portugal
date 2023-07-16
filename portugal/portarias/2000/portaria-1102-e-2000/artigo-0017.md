@@ -40,6 +40,8 @@ b) 35 mm, nos casos em que se destina à captura de longueirão ou navalha;
 
 c) 70 mm, nos caso em que se destina à captura de ameijola.
 
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 198/2023 - Diário da República n.º 133/2023, Série I de 2023-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/198-2023-215486102), em vigor a partir de 2023-07-16
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 66/2017 - Diário da República n.º 31/2017, Série I de 2017-02-13](https://diariodarepublica.pt/dr/detalhe/portaria/66-2017-106434270), em vigor a partir de 2017-02-14
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 349/2013 - Diário da República n.º 232/2013, Série I de 2013-11-29](https://diariodarepublica.pt/dr/detalhe/portaria/349-2013-484165), em vigor a partir de 2013-11-30

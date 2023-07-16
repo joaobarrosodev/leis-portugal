@@ -24,4 +24,6 @@ b) Avaliar, anualmente, a adequação das medidas em vigor e propor medidas de g
 
 7 - A organização e o funcionamento de cada uma das Comissões são fixados por regulamento interno, cabendo à entidade coordenadora da respetiva Comissão convocar as reuniões e definir o local de realização das mesmas.
 
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 198/2023 - Diário da República n.º 133/2023, Série I de 2023-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/198-2023-215486102), em vigor a partir de 2023-07-16
+
 > Aditado pelo/a Artigo 5.º do/a [Portaria n.º 66/2017 - Diário da República n.º 31/2017, Série I de 2017-02-13](https://diariodarepublica.pt/dr/detalhe/portaria/66-2017-106434270), em vigor a partir de 2017-02-14

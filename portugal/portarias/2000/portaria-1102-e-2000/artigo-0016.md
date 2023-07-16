@@ -28,4 +28,6 @@ c) Rede - malhagem mínima de 25 mm.
 
 6 - A medição da malhagem referida nas alíneas b) e c) do n.º 3 é efectuada nos termos do n.º 2 do artigo 50.º do Decreto Regulamentar n.º 43/87, de 17 de Julho, na redacção dada pelo Decreto Regulamentar n.º 7/2000, de 30 de Maio.
 
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 198/2023 - Diário da República n.º 133/2023, Série I de 2023-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/198-2023-215486102), em vigor a partir de 2023-07-16
+
 > Retificado pelo/a [Declaração de Rectificação n.º 16-M/2000 - Diário da República n.º 277/2000, 4º Suplemento, Série I-B de 2000-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-m-2000-515208), em vigor a partir de 2000-11-23
