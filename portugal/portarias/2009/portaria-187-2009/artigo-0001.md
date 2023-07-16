@@ -30,6 +30,8 @@ iii) Zona Sul, da Capitania de Lagos à Capitania de Vila Real de Santo António
 
 10 - A repartição das quotas prevista nos n.º 1 e n.º 2 é divulgada na página da Internet da DGRM em www.dgrm.min-agricultura.pt.
 
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 198/2023 - Diário da República n.º 133/2023, Série I de 2023-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/198-2023-215486102), em vigor a partir de 2023-07-16
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 186/2013 - Diário da República n.º 97/2013, Série I de 2013-05-21](https://diariodarepublica.pt/dr/detalhe/portaria/186-2013-261123), em vigor a partir de 2013-05-22
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 177/2012 - Diário da República n.º 106/2012, Série I de 2012-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/177-2012-177796), em vigor a partir de 2012-06-01

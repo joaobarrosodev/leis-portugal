@@ -14,6 +14,8 @@ c) Por todas as embarcações da frota nacional, quando for determinado o encerr
 
 4 - As embarcações que se viram impossibilitadas de pescar a totalidade da respectiva quota, devido ao excesso de capturas feitas por outras, são compensadas, na medida das disponibilidades, na quota do ano seguinte.
 
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 198/2023 - Diário da República n.º 133/2023, Série I de 2023-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/198-2023-215486102), em vigor a partir de 2023-07-16
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 186/2013 - Diário da República n.º 97/2013, Série I de 2013-05-21](https://diariodarepublica.pt/dr/detalhe/portaria/186-2013-261123), em vigor a partir de 2013-05-22
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 246/2010 - Diário da República n.º 85/2010, Série I de 2010-05-03](https://diariodarepublica.pt/dr/detalhe/portaria/246-2010-614301), em vigor a partir de 2010-05-04

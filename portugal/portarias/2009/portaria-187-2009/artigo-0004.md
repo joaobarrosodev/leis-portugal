@@ -26,6 +26,8 @@ c) Das situações de trânsito entre portos ou atravessamento de área regulame
 
 10 - Em caso de não licenciamento de uma embarcação num determinado ano, ou em caso de retirada definitiva da frota de pesca de embarcação incluída na lista referida no n.º 2 do artigo 1.º, o esforço de pesca que ficar disponível é objeto de redistribuição, por despacho do diretor-geral da DGRM, pelas restantes embarcações do mesmo segmento a que pertence a embarcação não licenciada ou retirada definitivamente.
 
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 198/2023 - Diário da República n.º 133/2023, Série I de 2023-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/198-2023-215486102), em vigor a partir de 2023-07-16
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 186/2013 - Diário da República n.º 97/2013, Série I de 2013-05-21](https://diariodarepublica.pt/dr/detalhe/portaria/186-2013-261123), em vigor a partir de 2013-05-22
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 177/2012 - Diário da República n.º 106/2012, Série I de 2012-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/177-2012-177796), em vigor a partir de 2012-06-01
