@@ -10,6 +10,10 @@ c) Instrução diária;
 
 d) Frequência de formação;
 
-e) Reconhecimento dos locais de risco e das zonas críticas;
+e) Reconhecimento dos locais de risco, das zonas críticas e de infraestruturas e equipamentos;
 
-f) Limpeza e manutenção de equipamento, viaturas e instalações.
+f) Limpeza e manutenção de equipamento, veículos e instalações;
+
+g) Participação em ações de formação e sensibilização.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 210/2023 - Diário da República n.º 137/2023, Série I de 2023-07-17](https://diariodarepublica.pt/dr/detalhe/portaria/210-2023-215716632), em vigor a partir de 2023-07-18

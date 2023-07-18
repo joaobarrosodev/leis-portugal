@@ -43,3 +43,5 @@
 [Artigo 20.º — Aplicação no tempo](artigo-0020.md)
 
 [Artigo 21.º — Norma revogatória](artigo-0021.md)
+
+[Assinatura](assinatura.md)
