@@ -20,10 +20,12 @@ h) Outras ações que se revelem indispensáveis para garantir níveis adequados
 
 i) Ações constantes dos planos de atividades da ETA da RRN;
 
-j) Ações constantes dos planos de atividades das ELA ou das estruturas equivalentes;
+j) Ações constantes dos planos de atividades das ELA e dos GLA;
 
 k) Outras ações que se revelem necessárias à preparação das atividades do próximo período de programação, incluindo a avaliação ex ante.
 
 2 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 214/2023 - Diário da República n.º 137/2023, Série I de 2023-07-17](https://diariodarepublica.pt/dr/detalhe/portaria/214-2023-215716636), em vigor a partir de 2023-07-18
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 48/2020 - Diário da República n.º 38/2020, Série I de 2020-02-24](https://diariodarepublica.pt/dr/detalhe/portaria/48-2020-129529698), em vigor a partir de 2020-02-25

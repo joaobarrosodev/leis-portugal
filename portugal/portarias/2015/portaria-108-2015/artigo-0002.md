@@ -20,4 +20,6 @@ h) Ações integradas nos planos de atividades da Estrutura Técnica de Animaç�
 
 i) Ações integradas nos planos de atividades das Estruturas Locais de Apoio criadas no âmbito da Medida 7 «Agricultura e recursos naturais».
 
-2 - São, ainda, suscetíveis de serem financiadas pela medida «Assistência Técnica» as atividades relativas à preparação do próximo período de programação, bem como ao encerramento do Programa de Desenvolvimento Rural do Continente para o período de 2007-2013 (PRODER) e do Programa da Rede Rural Nacional (PRRN).
+2 - São, ainda, suscetíveis de serem financiadas pela medida 'Assistência Técnica' as atividades relativas à preparação da execução do Plano Estratégico da Política Agrícola Comum (PEPAC).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 214/2023 - Diário da República n.º 137/2023, Série I de 2023-07-17](https://diariodarepublica.pt/dr/detalhe/portaria/214-2023-215716636), em vigor a partir de 2023-07-18

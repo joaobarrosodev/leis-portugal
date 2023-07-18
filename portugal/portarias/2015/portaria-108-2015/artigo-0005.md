@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Despesas elegíveis
 
-1 - Sem prejuízo do estabelecido na regulamentação comunitária aplicável, são elegíveis ao financiamento pelo FEADER através da presente medida as seguintes despesas, desde que pagas entre 1 de janeiro de 2014 e 31 de dezembro de 2023:
+1 - Sem prejuízo do estabelecido na regulamentação europeia aplicável, são elegíveis ao financiamento pelo FEADER através da presente medida as seguintes despesas, desde que pagas entre 1 de janeiro de 2014 e 31 de dezembro de 2025:
 
 a) Remunerações e outras prestações de natureza salarial, encargos sociais e outras despesas associadas;
 
@@ -39,5 +39,7 @@ p) Despesas com atividades relativas ao encerramento do PRODER e PRRN.
 3 - A elegibilidade temporal é comprovada pelas datas constantes nas faturas ou outros documentos de valor probatório equivalente das despesas apresentadas.
 
 4 - As despesas são justificadas pelos custos elegíveis efetivamente incorridos e pagos, podendo ser imputadas através de custos simplificados, com base em critérios de imputação devidamente justificados e quantificáveis, desde que verificáveis ao longo da execução da operação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 214/2023 - Diário da República n.º 137/2023, Série I de 2023-07-17](https://diariodarepublica.pt/dr/detalhe/portaria/214-2023-215716636), em vigor a partir de 2023-07-18
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 37/2020 - Diário da República n.º 24/2020, Série I de 2020-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/37-2020-128792816), em vigor a partir de 2020-02-05
