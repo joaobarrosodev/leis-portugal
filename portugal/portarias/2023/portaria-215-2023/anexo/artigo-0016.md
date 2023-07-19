@@ -1,0 +1,5 @@
+###### Artigo 16.º — Impugnação administrativa
+
+Sem prejuízo da impugnação junto dos tribunais administrativos, dos atos de exclusão do candidato do procedimento concursal e de homologação da lista de ordenação final cabe recurso hierárquico nos termos do EMFAR e do CPA.
+
+116665195
