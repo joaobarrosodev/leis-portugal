@@ -12,4 +12,6 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Plano Estratégico de Prevenção e Gestão de Resíduos dos Açores](anexo/anexo.md)

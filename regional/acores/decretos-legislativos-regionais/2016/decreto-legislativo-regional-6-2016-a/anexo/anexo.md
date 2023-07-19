@@ -2463,3 +2463,7 @@ O processo de participação e consulta pública é efetuado em simultâneo para
 Figura 11.1 - Articulação entre os processos de participação do PEPGRA e da AAE
 
 > Nota: [Declaração de Retificação n.º 6/2016 - Diário da República n.º 80/2016, Série I de 2016-04-26](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2016-74243464) retifica a TABELA 2.20 (Entidade Gestora de Óleos Minerais Usados na RAA).
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 29/2023/A - Diário da República n.º 138/2023, Série I de 2023-07-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2023-215798228), em vigor a partir de 2023-07-19
+
+> Retificado pelo/a [Declaração de Retificação n.º 6/2016 - Diário da República n.º 80/2016, Série I de 2016-04-26](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2016-74243464), produz efeitos a partir de 2016-03-30
