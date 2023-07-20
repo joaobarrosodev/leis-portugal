@@ -107,3 +107,5 @@
 [Artigo 38.º — Reconhecimento mútuo](artigo-0038.md)
 
 [Artigo 39.º — Entrada em vigor](artigo-0039.md)
+
+[Assinatura](assinatura.md)
