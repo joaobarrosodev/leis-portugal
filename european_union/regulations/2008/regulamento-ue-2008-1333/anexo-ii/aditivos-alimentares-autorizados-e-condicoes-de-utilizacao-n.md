@@ -477,7 +477,7 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  |  |  |
 | [▼M91](http://publications.europa.eu/resource/celex/32020R0355) |  |  |  |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/f8d6113d-d85d-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0038), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/92f151f3-2c18-11ee-95a2-01aa75ed71a1.0020.02/DOC_1#E0038), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 10 000 |  | Unicamente emulsões gordas para panificação |  |
 | E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos | 5 000 |  | Unicamente emulsões gordas para fritura |  |
@@ -528,6 +528,9 @@
 | E 427 | Goma de cássia | 2 500 |  |  |  |
 | E 432-436 | Polissorbatos | 1 000 | (1) |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 5 000 | (1) |  |  |
+| [▼M106](http://publications.europa.eu/resource/celex/32023R1329) |  |  |  |  |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | exceto sorvetes |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 3 000 |  |  |  |
 | E 491-495 | Ésteres de sorbitano | 500 | (1) |  |  |
 | E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  | Unicamente bolachas com gelado pré-embaladas |  |
@@ -3058,8 +3061,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 432-436 | Polissorbatos | 5 000 | (1) | Unicamente molhos emulsionados |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) |  |  |
-| [▼M79](http://publications.europa.eu/resource/celex/32018R0682) |  |  |  |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente molhos emulsionados |  |
+| [▼M106](http://publications.europa.eu/resource/celex/32023R1329) |  |  |  |  |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente molhos emulsionados com um teor de matéria gorda inferior a 20 % |  |
+| E 476 | Polirricinoleato de poliglicerol | 8 000 |  | Unicamente molhos emulsionados com um teor de matéria gorda igual ou superior a 20 % |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 491-495 | Ésteres de sorbitano | 5 000 | (1) | Unicamente molhos emulsionados |  |
 | E 950 | Acessulfame K | 350 |  |  |  |
@@ -3737,7 +3741,7 @@
 | E 955 | Sucralose | 250 |  | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; «Bière de table/Tafelbier/Table Beer» (com um teor original de mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 miliequivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
 | E 959 | Neo-hesperidina DC | 10 |  | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; «Bière de table/Tafelbier/Table Beer» (com um teor original de mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 miliequivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
 | [▼M105](http://publications.europa.eu/resource/celex/32023R0447) |  |  |  |  |  |
-| E 960a – 960d | Glicosídeos de esteviol | 70 | (1) (60) | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol.; “Bière de table/Tafelbier/Table Beer” (com um teor original do mosto inferior a 6 %) com exclusão da “Obergäriges Einfachbier”; cervejas com uma acidez mínima de 30 mili-equivalentes, expressos em NaOH; cervejas pretas do tipo “oud bruin” |  |
+| E 960a – 960d | Glicosídeos de esteviol | 70 | (1) (60) | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol.; «Bière de table/Tafelbier/Table Beer» (com um teor original do mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 mili-equivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 20 |  | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; «Bière de table/Tafelbier/Table Beer» (com um teor original de mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 miliequivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; «Bière de table/Tafelbier/Table Beer» (com um teor original de mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 miliequivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
