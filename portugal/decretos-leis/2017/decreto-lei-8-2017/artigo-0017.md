@@ -10,4 +10,6 @@
 
 5 - A ativação e forma de intervenção das equipas de sapadores florestais nas ações referidas no presente artigo está sujeita ao cumprimento das regras estabelecidas no manual de procedimentos para vigilância armada, primeira intervenção, apoio ao rescaldo e vigilância ativa pós-rescaldo, aprovado pelo ICNF, I. P., e divulgado no seu sítio na Internet.
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 58/2023 - Diário da República n.º 139/2023, Série I de 2023-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2023-215874580), em vigor a partir de 2023-07-20
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2020 - Diário da República n.º 141/2020, Série I de 2020-07-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2020-138571583), em vigor a partir de 2020-07-23

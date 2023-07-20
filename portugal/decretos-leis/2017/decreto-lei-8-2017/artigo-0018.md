@@ -14,14 +14,16 @@ e) Garantir a operacionalidade do equipamento individual e coletivo da equipa de
 
 f) Zelar pela aplicação das normas de segurança, higiene e saúde no trabalho e assegurar o cumprimento da legislação aplicável à atividade desenvolvida pela equipa de sapadores florestais;
 
-g) Garantir a necessária flexibilidade de horário de trabalho que o exercício das ações de defesa da floresta contra incêndios exige, nomeadamente durante o período crítico;
+g) Garantir a necessária flexibilidade de horário de trabalho que o exercício das ações de defesa da floresta contra incêndios exige, nomeadamente durante o período de nível de empenhamento operacional mais elevado, definido na Diretiva Operacional Nacional da ANEPC que estabelece o dispositivo especial de combate a incêndios rurais;
 
-h) Dispor de serviço técnico habilitado na área da silvicultura que supervisione a atividade da equipa de sapadores florestais;
+h) Dispor de serviço técnico habilitado, preferencialmente na área da silvicultura, que supervisione a atividade da equipa de sapadores florestais;
 
 i) Manter permanentemente atualizado o SISF, com o registo da informação relativa à identificação dos sapadores florestais e respetiva formação profissional, da atividade desenvolvida pela equipa e dos elementos relevantes da entidade titular;
 
 j) Reportar a atividade das equipas de sapadores florestais através dos relatórios de atividade;
 
 k) Assegurar a utilização obrigatória do equipamento de proteção individual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 58/2023 - Diário da República n.º 139/2023, Série I de 2023-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2023-215874580), em vigor a partir de 2023-07-20
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2020 - Diário da República n.º 141/2020, Série I de 2020-07-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2020-138571583), em vigor a partir de 2020-07-23
