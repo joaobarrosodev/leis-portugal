@@ -6,4 +6,4 @@ Contudo, a taxa de câmbio a aplicar é:
 
 a) Para os casos previstos no artigo 29.º, n.º 2, do presente regulamento, em que o facto gerador da taxa de câmbio é a aceitação da declaração aduaneira, a referida no artigo 53.º, n.º 1, do Regulamento (UE) n.º 952/2013;
 
-b) Para as despesas de intervenção efetuadas no quadro de operações de armazenagem pública, a taxa de câmbio a aplicar é a taxa resultante da aplicação do artigo 3.º, n.º 2, do Regulamento Delegado (UE) n.º 906/2014 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/0de4dc8d-ae37-11ed-8912-01aa75ed71a1.0020.03/DOC_2#E0005)).
+b) Para as despesas de intervenção efetuadas no quadro de operações de armazenagem pública, a taxa de câmbio a aplicar é a taxa resultante da aplicação do artigo 3.º, n.º 2, do Regulamento Delegado (UE) n.º 906/2014 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/f3687162-4c10-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0006)).
