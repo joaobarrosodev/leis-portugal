@@ -48,6 +48,8 @@ c) Três ou mais eixos - 24 t.
 
 7 - Com exceção dos reboques agrícolas, o peso bruto do reboque não pode ser superior a uma vez e meia o peso bruto do veículo trator.
 
-8 - Para os veículos a motor movidos a combustíveis alternativos a que se referem a alínea b) do n.º 2 e as alíneas b) e c) do n.º 3, ao peso máximo autorizado é acrescentado o peso adicional necessário para a tecnologia de combustíveis alternativos, que não poderá exceder 1 tonelada.
+8 - Para os veículos a motor movidos a combustíveis alternativos ou com nível nulo de emissões, a que se referem as alíneas a) e b) do n.º 2, as alíneas b) e c) do n.º 3 bem como os n.os 4 e 5, ao peso máximo autorizado é acrescentado o peso adicional necessário para a tecnologia de combustíveis alternativos ou para a tecnologia de combustível com nível nulo de emissões, que não pode exceder 1 tonelada, no caso de veículos movidos a combustíveis alternativos, e 2 toneladas no caso de veículos com nível nulo de emissões.
 
-9 - O peso adicional necessário para os veículos movidos a combustíveis alternativos é definido com base na documentação fornecida pelo fabricante aquando da homologação dos modelos dos veículos, constando dos respetivos certificados de matrícula.
+9 - O peso adicional necessário para os veículos movidos a combustíveis alternativos ou com nível nulo de emissões é definido com base na documentação fornecida pelo fabricante aquando da homologação dos modelos dos veículos, constando dos respetivos certificados de matrícula.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 59/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2023-215980342), em vigor a partir de 2023-07-22

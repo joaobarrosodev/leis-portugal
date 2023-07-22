@@ -4,7 +4,7 @@
 
 2 - Estabelece-se como pesos brutos máximos de um eixo simples:
 
-a) Frente (veículos a motor) - 7,5 t;
+a) (Revogada.)
 
 b) Não motor - 10 t;
 
@@ -26,4 +26,6 @@ a) Se D for inferior a 2,6 m - 21 t;
 
 b) Se D for igual ou superior a 2,6 m - 24 t.
 
-5 - O peso bruto máximo por eixo dos veículos a motor e dos seus reboques, que efetuem o transporte de material lenhoso, papel, pasta de papel, produtos cerâmicos, produtos siderúrgicos, minérios, produtos vitivinícolas, frutas e produtos hortícolas transformados ou não, pecuários e cereais, nos termos do n.º 5 do artigo 11.º e do n.º 3 do artigo 13.º, é de 12 t, com exceção do eixo da frente dos veículos a motor, que não deve ultrapassar as 7,5 t.
+5 - O peso bruto máximo por eixo dos veículos a motor e dos seus reboques, que efetuem transporte de material lenhoso, papel, pasta de papel, produtos cerâmicos, produtos siderúrgicos, minérios, produtos vitivinícolas, frutas e produtos hortícolas transformados ou não, pecuários e cereais, nos termos do n.º 5 do artigo 11.º e do n.º 3 do artigo 13.º, é de 12 t, com exceção do eixo da frente dos veículos a motor, que não deve ultrapassar 10 t.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 59/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2023-215980342), em vigor a partir de 2023-07-22

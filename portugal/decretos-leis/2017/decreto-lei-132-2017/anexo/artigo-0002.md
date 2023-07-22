@@ -50,4 +50,8 @@ n) «Expedidor», uma entidade jurídica ou uma pessoa singular ou coletiva cujo
 
 o) «Conjuntos de veículos em configuração Euro-Modular», os conjuntos de veículos de mercadorias com 6 ou mais eixos, constituídos por elementos que separadamente não ultrapassam os limites máximos de pesos e dimensões estabelecidos no presente Regulamento para os veículos a motor, reboques e semirreboques.
 
+p) 'Veículo com nível nulo de emissões', um veículo pesado, sem motor de combustão interna ou cujo motor de combustão interna emita menos de 1 g de CO(índice 2)/kWh, ou menos de 1 g de CO(índice 2)/km, determinado conforme previsto no n.º 11 do artigo 3.º do Regulamento (UE) 2019/1242, do Parlamento Europeu e do Conselho.
+
 2 - As definições de reboque, semirreboque, conjunto de veículos, veículo pesado de passageiros, comboio turístico e objeto indivisível são as que constam do Código da Estrada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 59/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2023-215980342), em vigor a partir de 2023-07-22

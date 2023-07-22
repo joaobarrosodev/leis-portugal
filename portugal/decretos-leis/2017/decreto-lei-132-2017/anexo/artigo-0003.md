@@ -24,7 +24,7 @@ i) Máquinas com motor de propulsão ou rebocáveis - 20,00 m.
 
 3 - Estabelece-se como largura máxima dos veículos:
 
-a) Qualquer veículo, exceto os referidos nas alíneas b) e c) do número anterior - 2,55 m;
+a) Qualquer veículo, exceto os referidos nas alíneas b) e c) - 2,55 m;
 
 b) Veículos de transporte condicionado ou contentores ou caixas amovíveis condicionadas transportadas nos veículos - 2,60 m;
 
@@ -63,3 +63,5 @@ b) A distância máxima medida paralelamente ao eixo longitudinal do conjunto ve
 9 - Se um veículo pesado de passageiros tiver instalado quaisquer acessórios amovíveis, o comprimento do veículo, incluindo aqueles acessórios, não deve exceder o comprimento máximo fixado no n.º 2.
 
 10 - Os veículos ou conjuntos de veículos que efetuam o transporte de contentores de 45 pés ou de caixas amovíveis de 45 pés, com ou sem carga, sem prejuízo do cumprimento do disposto no artigo 6.º, e na alínea a) do n.º 6 do presente artigo, quando aplicáveis, podem exceder em 150 mm os comprimentos máximos previstos no n.º 2 do presente artigo, desde que o transporte rodoviário do contentor ou caixa amovível em causa faça parte de uma operação de transporte intermodal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 59/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2023-215980342), em vigor a partir de 2023-07-22

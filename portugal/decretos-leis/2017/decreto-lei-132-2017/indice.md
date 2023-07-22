@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — REGULAMENTO QUE FIXA OS PESOS E AS DIMENSÕES MÁXIMOS AUTORIZADOS PARA OS VEÍCULOS EM CIRCULAÇÃO](anexo/anexo.md)
 
 ### Capítulo I — Âmbito de aplicação e definições
@@ -48,11 +50,11 @@
 
 [Artigo 10.º — Peso bruto máximo dos veículos](anexo/artigo-0010.md)
 
-[Artigo 11.º — Transporte de material lenhoso, papel, pasta de papel, produtos cerâmicos, ácido tereftálico, produtos siderúrgicos, minérios, produtos vitivinícolas, frutas e produtos hortícolas e pecuários, incluindo os transformados.](anexo/artigo-0011.md)
+[Artigo 11.º — Transporte de material lenhoso, papel, pasta de papel, produtos cerâmicos, ácido tereftálico, produtos siderúrgicos, minérios, produtos vitivinícolas, frutas e produtos hortícolas e pecuários, incluindo os transformados e cereais e oleaginosas destinados à alimentação animal](anexo/artigo-0011.md)
 
 [Artigo 12.º — Peso bruto máximo das máquinas](anexo/artigo-0012.md)
 
-[Artigo 13.º — Transporte de produtos vitivinícolas, frutas e produtos hortícolas, pecuários e cereais](anexo/artigo-0013.md)
+[Artigo 13.º — Transporte de produtos vitivinícolas, frutas e produtos hortícolas, pecuários e cereais e oleaginosas destinados à alimentação animal](anexo/artigo-0013.md)
 
 [Artigo 14.º — Peso bruto máximo por eixo](anexo/artigo-0014.md)
 
