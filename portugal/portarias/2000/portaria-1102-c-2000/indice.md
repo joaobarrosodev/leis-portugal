@@ -21,3 +21,5 @@
 [Artigo 9.º — Modalidades](artigo-0009.md)
 
 [Artigo 10.º — Licenciamento](artigo-0010.md)
+
+[Assinatura](assinatura.md)
