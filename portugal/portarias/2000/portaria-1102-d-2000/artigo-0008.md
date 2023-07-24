@@ -14,6 +14,8 @@ d) Não podem manter a bordo ou descarregar capturas em cuja composição a perc
 
 3 - É proibido utilizar caranguejo-mouro, também designado por caranguejo-verde, como isco vivo, na costa algarvia a leste do meridiano que passa pelo farol do cabo de São Vicente (8º 59' 8'' W).
 
+> Revogado pelo/a Artigo 9.º do/a [Portaria n.º 217/2023 - Diário da República n.º 139/2023, Série I de 2023-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/217-2023-215874584), em vigor a partir de 2023-07-24
+
 > Alterado pelo/a [Portaria n.º 230/2012 - Diário da República n.º 150/2012, Série I de 2012-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/230-2012-179024), em vigor a partir de 2012-08-04
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1054/2010 - Diário da República n.º 200/2010, Série I de 2010-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/1054-2010-307775), em vigor a partir de 2010-10-15

@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 9.º do/a [Portaria n.º 217/2023 - Diário da República n.º 139/2023, Série I de 2023-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/217-2023-215874584), em vigor a partir de 2023-07-24
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definição da arte](artigo-0002.md)
@@ -12,11 +14,15 @@
 
 ### Capítulo II — Pesca por armadilhas de abrigo
 
+> Revogado pelo/a Artigo 9.º do/a [Portaria n.º 217/2023 - Diário da República n.º 139/2023, Série I de 2023-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/217-2023-215874584), em vigor a partir de 2023-07-24
+
 [Artigo 4.º — Caracterização](artigo-0004.md)
 
 [Artigo 5.º — Condicionalismos ao exercício da pesca](artigo-0005.md)
 
 ### Capítulo III — Pesca por armadilha de gaiola
+
+> Revogado pelo/a Artigo 9.º do/a [Portaria n.º 217/2023 - Diário da República n.º 139/2023, Série I de 2023-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/217-2023-215874584), em vigor a partir de 2023-07-24
 
 [Artigo 6.º — Caracterização](artigo-0006.md)
 
@@ -32,11 +38,11 @@
 
 [Artigo 11.º — Pesca da lagosta e do lavagante](artigo-0011.md)
 
-[Assinatura](assinatura.md)
-
 [Artigo 12.º — Caracterização](artigo-0012.md)
 
 [Artigo 13.º — Condicionalismos ao licenciamento](artigo-0013.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 1 do artigo 7.º)](anexo-i/anexo.md)
 

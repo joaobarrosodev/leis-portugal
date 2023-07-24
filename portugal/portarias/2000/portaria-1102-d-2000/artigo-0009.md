@@ -18,6 +18,8 @@ d) Com um máximo de 100 armadilhas por embarcação.
 
 3 - Só podem ser licenciadas para o uso das armadilhas referidas no n.º 1 as embarcações de pesca registadas na frota local nas áreas de jurisdição das capitanias de Caminha à Figueira da Foz.
 
+> Revogado pelo/a Artigo 9.º do/a [Portaria n.º 217/2023 - Diário da República n.º 139/2023, Série I de 2023-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/217-2023-215874584), em vigor a partir de 2023-07-24
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 118-C/2016 - Diário da República n.º 83/2016, 1º Suplemento, Série I de 2016-04-29](https://diariodarepublica.pt/dr/detalhe/portaria/118-c-2016-74316116), em vigor a partir de 2010-04-30
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 447/2009 - Diário da República n.º 82/2009, Série I de 2009-04-28](https://diariodarepublica.pt/dr/detalhe/portaria/447-2009-607731), em vigor a partir de 2009-05-03

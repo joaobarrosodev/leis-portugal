@@ -16,6 +16,8 @@ b) As armadilhas utilizadas tenham a forma de um paralelepípedo ou cilindro, co
 
 6 - Durante o período compreendido entre 1 de janeiro e 30 de abril, todos os exemplares ovados de navalheira (Necora puber) que forem capturados devem ser rejeitados e devolvidos ao mar, não podendo ser mantidos a bordo, transbordados, desembarcados, transportados, armazenados, expostos ou vendidos.
 
+> Revogado pelo/a Artigo 9.º do/a [Portaria n.º 217/2023 - Diário da República n.º 139/2023, Série I de 2023-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/217-2023-215874584), em vigor a partir de 2023-07-24
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 255/2019 - Diário da República n.º 153/2019, Série I de 2019-08-12](https://diariodarepublica.pt/dr/detalhe/portaria/255-2019-123891093), em vigor a partir de 2019-08-17
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 118-C/2016 - Diário da República n.º 83/2016, 1º Suplemento, Série I de 2016-04-29](https://diariodarepublica.pt/dr/detalhe/portaria/118-c-2016-74316116), em vigor a partir de 2010-04-30
