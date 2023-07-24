@@ -16,6 +16,8 @@
 
 8 - Nas áreas de jurisdição das capitanias da RAM a utilização de fontes luminosas para efeitos de chamariz só é permitida para além da batimétrica dos 50 m.
 
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 218/2023 - Diário da República n.º 139/2023, Série I de 2023-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/218-2023-215874585), em vigor a partir de 2023-07-24
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 397/2007 - Diário da República n.º 67/2007, Série I de 2007-04-04](https://diariodarepublica.pt/dr/detalhe/portaria/397-2007-520228), em vigor a partir de 2007-04-09
 
 > Retificado pelo/a [Declaração de Rectificação n.º 19-L/2002 - Diário da República n.º 100/2002, 2º Suplemento, Série I-B de 2002-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/19-l-2002-414661), produz efeitos a partir de 2002-04-07

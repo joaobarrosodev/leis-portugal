@@ -10,4 +10,6 @@
 
 (ver tabela no documento original)
 
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 218/2023 - Diário da República n.º 139/2023, Série I de 2023-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/218-2023-215874585), em vigor a partir de 2023-07-24
+
 > Alterado pelo/a [Portaria n.º 346/2002 - Diário da República n.º 77/2002, Série I-B de 2002-04-02](https://diariodarepublica.pt/dr/detalhe/portaria/346-2002-301007), em vigor a partir de 2002-04-07

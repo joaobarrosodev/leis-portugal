@@ -7,3 +7,5 @@
 3 - A captura de isco vivo, nos termos do presente artigo, só pode ser efectuada mediante licenciamento específico para o efeito.
 
 4 - O disposto nos n.os 3 e 4 do artigo 11.º não se aplica à captura de isco vivo.
+
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 218/2023 - Diário da República n.º 139/2023, Série I de 2023-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/218-2023-215874585), em vigor a partir de 2023-07-24
