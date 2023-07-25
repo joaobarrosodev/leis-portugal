@@ -13,3 +13,5 @@ d) Efetuar vistorias aos imóveis do Estado ou em uso pelos serviços e organism
 e) Elaborar, atualizar e gerir o inventário, em suporte físico e digital dos bens imóveis e dos direitos imobiliários do Estado e dos institutos públicos;
 
 f) Recolher, tratar e processar a informação relativa aos imóveis para a constituição e gestão de uma base de dados de gestão do património imobiliário público.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 60/2023 - Diário da República n.º 142/2023, Série I de 2023-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2023-216055960), em vigor a partir de 2023-07-25

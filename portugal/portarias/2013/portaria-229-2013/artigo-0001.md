@@ -8,9 +8,9 @@ b) Direção de Serviços de Apoios Financeiros;
 
 c) Direção de Serviços de Gestão Financeira e Orçamental;
 
-d) Direção de Serviços de Gestão Patrimonial;
+d) Revogada;
 
-e) Direção de Serviços de Avaliações e Valorização do Património;
+e) Revogada;
 
 f) Direção de Serviços de Regularizações Financeiras;
 
@@ -19,3 +19,5 @@ g) Gabinete de Apoio e Coordenação do Setor Empresarial do Estado;
 h) Direção de Serviços Jurídicos e Coordenação.
 
 2. As unidades orgânicas referidas no número anterior são dirigidas por diretores de serviços, cargos de direção intermédia de 1.º grau.
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 60/2023 - Diário da República n.º 142/2023, Série I de 2023-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2023-216055960), em vigor a partir de 2023-07-25
