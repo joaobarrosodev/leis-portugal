@@ -51,3 +51,5 @@
 ### Capítulo VII — Disposições finais
 
 [Artigo 15.º — Produção de efeitos e entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)
