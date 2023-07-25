@@ -30,18 +30,30 @@ l) Um representante da Confederação Cooperativa Portuguesa.
 
 3 - A CNA reúne ordinariamente pelo menos duas vezes por ano e, extraordinariamente, por convocatória do seu presidente, de acordo com o regulamento interno aprovado na primeira reunião da CNA.
 
-4 - Compete à CNA:
+4 - Compete ao presidente da CNA:
+
+a) Assegurar a coordenação geral dos trabalhos da CNA;
+
+b) Representar institucionalmente a CNA;
+
+c) Assegurar a articulação com as restantes entidades responsáveis pelo modelo de governação;
+
+d) Executar outras tarefas no âmbito da missão e competência da CNA.
+
+5 - Compete à CNA:
 
 a) Acompanhar a execução do PRR, desenvolvendo as iniciativas que considere oportunas, designadamente na esfera territorial envolvendo os atores regionais e locais;
 
 b) Acompanhar as medidas de informação, comunicação e de promoção de uma maior transparência, participando ativamente na definição dos modelos a utilizar;
 
-c) Acompanhar os progressos na implementação do PRR e propor recomendações de melhoria dos mecanismos de implementação;
+c) Acompanhar os progressos na implementação do PRR, designadamente através da produção de relatórios, podendo para o efeito reunir com beneficiários diretos, intermediários ou finais, e propor recomendações de melhoria dos mecanismos de implementação e execução;
 
 d) Emitir parecer sobre os relatórios semestrais ou anuais de monitorização apresentados pela estrutura de missão «Recuperar Portugal», podendo efetuar recomendações;
 
 e) Analisar os relatórios de avaliação de resultados e de impacto do PRR.
 
-5 - O presidente da CNA pode convidar a participar nas reuniões, sempre que tal se justifique, especialistas ou personalidades de reconhecido mérito, em função das matérias agendadas na qualidade de observadores, sempre que tal se justifique.
+6 - O presidente da CNA pode convidar a participar nas reuniões, sempre que tal se justifique, especialistas ou personalidades de reconhecido mérito, em função das matérias agendadas na qualidade de observadores, sempre que tal se justifique.
 
-6 - O apoio logístico e administrativo decorrente do funcionamento da CNA é assegurado pela estrutura de missão «Recuperar Portugal».
+7 - O apoio logístico e administrativo decorrente do funcionamento da CNA é assegurado pela estrutura de missão «Recuperar Portugal».
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 61/2023 - Diário da República n.º 142/2023, Série I de 2023-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2023-216055961), em vigor a partir de 2023-07-25

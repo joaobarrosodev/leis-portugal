@@ -6,6 +6,8 @@
 
 3 - A estrutura de missão «Recuperar Portugal» emite as ordens de pagamento em cumprimento dos contratos celebrados com os beneficiários nos termos do artigo anterior.
 
-4 - Os financiamentos do PRR recebidos da União Europeia que não sejam executados na totalidade nos projetos aprovados e concluídos são afetos a outros projetos em curso no PRR cuja conclusão e cumprimento das metas e milestones implique a necessidade de reforço da respetiva dotação.
+4 - Os financiamentos do PRR recebidos da União Europeia que não sejam executados na totalidade nos projetos aprovados e concluídos são afetos a projetos em curso no PRR cuja conclusão e cumprimento das metas e marcos implique a necessidade de reforço da respetiva dotação.
 
 5 - Os apoios do PRR recebidos da União Europeia a título de empréstimos são objeto de orientações específicas a estabelecer por portaria dos membros do Governo responsáveis pelas áreas das finanças e do planeamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 61/2023 - Diário da República n.º 142/2023, Série I de 2023-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2023-216055961), em vigor a partir de 2023-07-25

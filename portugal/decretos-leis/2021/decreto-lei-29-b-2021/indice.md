@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Fluxos financeiros e pagamentos a beneficiários](artigo-0010.md)
 
+[Artigo 10.º-A — Recuperação dos financiamentos Plano de Recuperação e Resiliência](artigo-0010-a.md)
+
 [Artigo 11.º — Mecanismo de informação e transparência](artigo-0011.md)
 
 [Artigo 12.º — Duplo financiamento](artigo-0012.md)
@@ -29,3 +31,5 @@
 [Artigo 13.º — Regiões Autónomas](artigo-0013.md)
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
+
+[Assinatura](assinatura.md)

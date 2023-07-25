@@ -12,7 +12,7 @@ c) As restantes obrigações decorrentes do Regulamento (UE) 2021/241.
 
 3 - Os beneficiários intermediários reportam à estrutura de missão «Recuperar Portugal» a informação relativa aos beneficiários finais.
 
-4 - A informação referida nos n.os 2 e 3 é submetida por meios eletrónicos através do Balcão dos Fundos Europeus.
+4 - A informação referida nos n.ºs 2 e 3 é submetida por meios eletrónicos através do sistema de informação disponibilizado para o efeito pela «Recuperar Portugal», podendo, sempre que necessária, ser utilizada a informação residente no Balcão dos Fundos Europeus.
 
 5 - Para efeito do disposto nos números anteriores, entende-se por:
 
@@ -21,3 +21,5 @@ a) «Beneficiário direto», a entidade responsável pela implementação e exec
 b) «Beneficiário intermediário», a entidade pública globalmente responsável pela implementação física e financeira de uma reforma e ou de um investimento inscrito no PRR, mas cuja execução é assegurada por entidades terceiras por si selecionadas;
 
 c) «Beneficiário final», a entidade responsável pela implementação e execução física e financeira de uma reforma e ou de um investimento, beneficiando de um financiamento do PRR diretamente enquanto «beneficiário direto», ou através do apoio de um «beneficiário intermediário».
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 61/2023 - Diário da República n.º 142/2023, Série I de 2023-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2023-216055961), em vigor a partir de 2023-07-25.
