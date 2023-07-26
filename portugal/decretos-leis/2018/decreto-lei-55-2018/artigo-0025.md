@@ -16,12 +16,14 @@ c) Potenciar uma intervenção pedagógica atempada, dirigida às dificuldades i
 
 a) Disciplina de Português, da componente de formação geral;
 
-b) Disciplina trienal da componente de formação específica;
+b) Duas disciplinas bienais da componente de formação específica ou uma dessas disciplinas bienais e a disciplina trienal da mesma componente, de acordo com o percurso formativo próprio do aluno, podendo qualquer das disciplinas ser substituída pela disciplina de Filosofia, da componente de formação geral;
 
-c) Duas disciplinas bienais da componente de formação específica, de acordo com o percurso formativo próprio do aluno, ou uma disciplina bienal da componente de formação específica do curso frequentado e a disciplina de Filosofia.
+c) (Revogada.)
 
 5 - A avaliação dos alunos nos cursos artísticos especializados do ensino secundário integra a prova de aptidão artística.
 
 6 - A avaliação dos alunos nos cursos profissionais integra a prova de aptidão profissional.
 
 > Nota: [Artigo 6.º, Decreto-Lei n.º 62/2023 - Diário da República n.º 143/2023, Série I de 2023-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2023-216154388) As alterações introduzidas ao presente artigo, aplicam-se a partir do ano letivo de: a) 2023-2024, aos alunos que ingressaram no 10.º ano de escolaridade no ano letivo de 2022-2023 e que realizam exames finais nacionais no 11.º ano de escolaridade; b) 2024-2025, aos alunos que realizam exames finais nacionais no 12.º ano de escolaridade.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 62/2023 - Diário da República n.º 143/2023, Série I de 2023-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2023-216154388), em vigor a partir de 2023-07-26
