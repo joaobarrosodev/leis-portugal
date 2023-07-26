@@ -36,11 +36,15 @@ b) A saída da sala durante a realização da prova/exame;
 
 c) A adaptação do espaço ou do material;
 
-d) A presença de intérprete de língua gestual portuguesa;
+d) A transcrição das respostas;
 
-e) A consulta de dicionário de língua portuguesa;
+e) A leitura de enunciados;
 
-f) A realização de provas adaptadas.
+f) A presença de intérprete de língua gestual portuguesa;
+
+g) A consulta de dicionário de língua portuguesa;
+
+h) A realização de provas adaptadas.
 
 6 - No ensino secundário, a escola pode requerer autorização ao Júri Nacional de Exames para realizar as seguintes adaptações ao processo de avaliação externa:
 
@@ -48,8 +52,12 @@ a) A realização de exame de português língua segunda (PL2);
 
 b) O acompanhamento por um docente;
 
-c) A utilização de instrumentos de apoio à aplicação de critérios de classificação de provas, para alunos com dislexia, conforme previsto no Regulamento das provas de avaliação externa;
+c) A utilização de instrumentos de apoio à aplicação de critérios de classificação de provas para alunos com dislexia ou perturbação específica da linguagem, conforme previsto no Regulamento das provas de avaliação externa;
 
 d) A utilização de tempo suplementar.
 
 7 - As adaptações ao processo de avaliação externa devem constar do processo do aluno.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 62/2023 - Diário da República n.º 143/2023, Série I de 2023-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2023-216154388), em vigor a partir de 2023-07-26
+
+> Retificado pelo/a [Declaração de Retificação n.º 47/2019 - Diário da República n.º 190/2019, Série I de 2019-10-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/47-2019-125047267), em vigor a partir de 2019-09-14
