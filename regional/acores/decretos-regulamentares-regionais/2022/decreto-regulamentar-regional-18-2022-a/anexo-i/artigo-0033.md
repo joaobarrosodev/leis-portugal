@@ -16,8 +16,10 @@ f) Participar superiormente as irregularidades ou deficiências detetadas em sed
 
 g) Propor a emissão de ordens de processamento dos pagamentos das operações cofinanciadas;
 
-h) Participar em ações de verificação no local no âmbito das operações cofinanciadas pelo Fundo Social Europeu;
+h) (Revogada.)
 
 i) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
 2 - A DAAFSE é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 17/2023/A - Diário da República n.º 143/2023, Série I de 2023-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2023-216154393), em vigor a partir de 2023-07-26

@@ -16,7 +16,7 @@ f) Aplicar a legislação sobre proteção no desemprego, na parte que lhe compe
 
 g) Acompanhar a integração no mercado de trabalho dos candidatos colocados;
 
-h) Intervir na seleção para a inserção de deficientes no mercado de trabalho;
+h) Intervir na reabilitação profissional e na seleção para a inserção de deficientes no mercado de trabalho;
 
 i) Apoiar o funcionamento e aconselhamento da Rede Eures;
 
@@ -37,3 +37,5 @@ b) O Núcleo Operacional do Pico;
 c) O Núcleo Operacional do Faial.
 
 3 - O CQE é dirigido por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 17/2023/A - Diário da República n.º 143/2023, Série I de 2023-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2023-216154393), em vigor a partir de 2023-07-26

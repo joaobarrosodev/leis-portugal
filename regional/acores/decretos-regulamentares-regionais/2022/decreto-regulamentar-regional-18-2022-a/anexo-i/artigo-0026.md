@@ -4,7 +4,7 @@
 
 a) A Direção de Serviços do Emprego;
 
-b) A Direção de Serviços do Fundo Social Europeu e da Formação;
+b) A Direção de Serviços do Fundo Social Europeu;
 
 c) A Direção de Serviços da Promoção do Emprego;
 
@@ -12,7 +12,7 @@ d) A Direção de Serviços do Trabalho;
 
 e) A Divisão de Certificação e Qualificação Profissional;
 
-f) O Núcleo de Qualificação e Certificação de Competências.
+f) (Revogada.)
 
 2 - Na dependência da DRQPE funciona o Serviço Regional de Conciliação e Arbitragem do Trabalho, doravante designado por SERCAT.
 
@@ -23,3 +23,5 @@ f) O Núcleo de Qualificação e Certificação de Competências.
 5 - Compete à DRQPE providenciar o apoio técnico, logístico e administrativo necessário ao funcionamento do Conselho Económico e Social dos Açores.
 
 6 - A DRQPE é dirigida por um diretor regional, cargo de direção superior de 1.º grau.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 17/2023/A - Diário da República n.º 143/2023, Série I de 2023-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2023-216154393), em vigor a partir de 2023-07-26

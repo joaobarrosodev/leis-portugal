@@ -26,8 +26,10 @@ k) Estabelecer, desenvolver e promover atividades informativas, preventivas e in
 
 l) Promover o cumprimento das normas que disciplinam a área laboral, nomeadamente em matéria de prevenção e inspeção das condições de trabalho;
 
-m) Avaliar, propor e executar instrumentos de recolha e tratamento de informação que permitam adequar e decidir as políticas relativas ao emprego e à qualificação profissional.
+m) Avaliar, propor e executar instrumentos de recolha e tratamento de informação que permitam adequar e decidir as políticas relativas às áreas do emprego, formação e qualificação profissional.
 
 2 - O secretário regional pode delegar competências para a prática de atos de gestão corrente, com a faculdade de subdelegação, no chefe e nos adjuntos do respetivo gabinete, ou nos titulares de cargos de direção e de chefia dos órgãos e serviços de si dependentes.
 
 3 - Para efeitos do referido no número anterior, e sem prejuízo do disposto na lei, consideram-se atos de gestão corrente os que respeitem à gestão do pessoal, do equipamento, dos recursos orçamentais e de outros que constituam simples condição de exercício de competências.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 17/2023/A - Diário da República n.º 143/2023, Série I de 2023-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2023-216154393), em vigor a partir de 2023-07-26

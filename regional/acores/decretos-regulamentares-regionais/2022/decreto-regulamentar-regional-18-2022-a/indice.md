@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Orgânica da Secretaria Regional da Juventude, Qualificação Profissional e Emprego](anexo-i/anexo.md)
 
 ### Capítulo I — Atribuições e competências
@@ -112,13 +114,15 @@
 
 [Artigo 31.º — Núcleo Operacional do Faial](anexo-i/artigo-0031.md)
 
-[Artigo 32.º — Direção de Serviços do Fundo Social Europeu e da Formação](anexo-i/artigo-0032.md)
+[Artigo 32.º — Direção de Serviços do Fundo Social Europeu](anexo-i/artigo-0032.md)
 
 [Artigo 33.º — Divisão de Análise e Acompanhamento do Fundo Social Europeu](anexo-i/artigo-0033.md)
 
 [Artigo 34.º — Núcleo de Auditoria e Monitorização do Fundo Social Europeu](anexo-i/artigo-0034.md)
 
 [Artigo 35.º — Direção de Serviços da Promoção do Emprego](anexo-i/artigo-0035.md)
+
+[Artigo 35.º-A — Divisão de Programas para o Emprego](anexo-i/artigo-0035-a.md)
 
 [Artigo 36.º — Núcleo de Acompanhamento e Controlo](anexo-i/artigo-0036.md)
 

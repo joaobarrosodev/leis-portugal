@@ -10,7 +10,7 @@ c) Acompanhar os processos de negociação coletiva das relações de trabalho e
 
 d) Elaborar estudos e análises do conteúdo das convenções coletivas de trabalho e da estrutura e características das organizações representativas de trabalhadores e empregadores;
 
-e) Proceder ao registo e publicação das convenções coletivas de trabalho, decisões arbitrais e acordos de adesão;
+e) Proceder ao depósito e publicação das convenções coletivas de trabalho, decisões arbitrais e acordos de adesão;
 
 f) Assegurar os estudos preparatórios da regulamentação coletiva de trabalho por via administrativa;
 
@@ -22,9 +22,9 @@ i) Assegurar as competências previstas na lei em matéria de despedimentos cole
 
 j) Promover a intervenção conciliatória e de mediação que lhe seja solicitada nos termos da lei;
 
-k) Receber as comunicações de celebração e cessação de contratos de trabalho de cidadãos estrangeiros;
+k) (Revogada.)
 
-l) Coordenar a organização dos dispositivos legais, convencionais, estatutários e outros de índole laboral para publicação na respetiva série do Jornal Oficial;
+l) Coordenar a organização dos dispositivos legais, convencionais, estatutários e outros de índole laboral, para publicação na respetiva série do Jornal Oficial;
 
 m) Promover a organização e manutenção de base de dados sobre informação jurídico-normativa atinente às relações laborais e organizações do trabalho;
 
@@ -39,3 +39,5 @@ p) Assegurar a realização de outras tarefas que, no âmbito da sua área de co
 3 - A DST integra a Divisão das Relações do Trabalho.
 
 4 - A DST é dirigida por um diretor de serviços, cargo de direção intermédia de 1.º grau.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 17/2023/A - Diário da República n.º 143/2023, Série I de 2023-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2023-216154393), em vigor a partir de 2023-07-26

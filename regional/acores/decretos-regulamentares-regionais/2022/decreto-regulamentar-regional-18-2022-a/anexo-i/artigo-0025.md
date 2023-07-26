@@ -4,7 +4,7 @@
 
 a) Coadjuvar e apoiar o secretário regional na formulação e concretização das políticas de emprego, trabalho, formação e qualificação profissional, acompanhando a execução das medidas delas decorrentes;
 
-b) Implementar mecanismos de coordenação regional e intersetorial para as políticas de emprego, formação e qualificação;
+b) Implementar mecanismos de coordenação regional e intersetorial para as políticas de emprego, formação e qualificação profissional, reabilitação profissional e trabalho;
 
 c) Participar nos estudos preparatórios, elaboração ou reformulação da legislação sobre emprego, formação e qualificação profissional e trabalho;
 
@@ -24,24 +24,30 @@ j) Coordenar e gerir os assuntos referentes ao Fundo Social Europeu;
 
 k) Coordenar os assuntos referentes à qualidade e à certificação da formação profissional e promover, desenvolver e apoiar a realização de ações de formação profissional, articulando-as num plano regional de formação inserido na área do emprego e com iniciativas de inovação e transferência de conhecimentos;
 
-l) Fomentar projetos transnacionais nas áreas dos recursos humanos;
+l) Coordenar, acompanhar, avaliar e propor orientações relativamente ao ensino profissional, incluindo a autorização da oferta formativa de cursos, nos termos da legislação aplicável;
 
-m) Articular os programas de emprego com os programas de formação;
+m) Fomentar projetos transnacionais nas áreas dos recursos humanos;
 
-n) Assegurar a aplicação de sistemas de proteção no desemprego na parte que lhe compete;
+n) Articular os programas de emprego com os programas de formação;
 
-o) Acompanhar o cumprimento das disposições legais, regulamentares e convencionais respeitantes ao apoio ao emprego e à proteção no desemprego;
+o) Assegurar a aplicação de sistemas de proteção no desemprego na parte que lhe compete;
 
-p) Promover e desenvolver estudos, nomeadamente de monitorização, no âmbito das matérias integrantes da sua missão;
+p) Acompanhar o cumprimento das disposições legais, regulamentares e convencionais respeitantes ao apoio ao emprego e à proteção no desemprego;
 
-q) Promover e acompanhar os processos de negociação de convenções coletivas de trabalho, prevenir os conflitos laborais e intervir, quando solicitada, na conciliação, mediação ou arbitragem de conflitos de trabalho;
+q) Promover e desenvolver estudos, nomeadamente de monitorização, no âmbito das matérias integrantes da sua missão;
 
-r) Coordenar a elaboração dos estudos preparatórios de regulamentação coletiva de trabalho, por via administrativa, assegurar a organização dos respetivos processos e promover a sua publicação;
+r) Promover e acompanhar os processos de negociação de convenções coletivas de trabalho, prevenir os conflitos laborais e intervir, quando solicitada, na conciliação, mediação ou arbitragem de conflitos de trabalho;
 
-s) Promover o depósito e a publicação das convenções coletivas de trabalho e praticar os atos que, nos termos da lei, competem à Administração Pública quanto às organizações do trabalho;
+s) Coordenar a elaboração dos estudos preparatórios de regulamentação coletiva de trabalho, por via administrativa, assegurar a organização dos respetivos processos e promover a sua publicação;
 
-t) Exercer as competências previstas na lei em matéria de despedimentos coletivos;
+t) Promover o depósito e a publicação das convenções coletivas de trabalho e praticar os atos que, nos termos da lei, competem à Administração Pública quanto às organizações do trabalho;
 
-u) Autorizar a abertura e o funcionamento dos centros de reconhecimento e validação de competências;
+u) Exercer as competências previstas na lei em matéria de despedimentos coletivos;
 
-v) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+v) Autorizar a abertura e o funcionamento dos centros de reconhecimento e validação de competências;
+
+w) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade;
+
+x) Coordenar a participação da Região Autónoma dos Açores nos campeonatos das profissões.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 17/2023/A - Diário da República n.º 143/2023, Série I de 2023-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2023-216154393), em vigor a partir de 2023-07-26

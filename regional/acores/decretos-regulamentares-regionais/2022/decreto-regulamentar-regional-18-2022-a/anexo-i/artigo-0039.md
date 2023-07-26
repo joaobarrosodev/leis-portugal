@@ -12,18 +12,26 @@ d) Instruir os processos relativos à certificação dos formandos;
 
 e) Acompanhar, em termos pedagógicos, as entidades formadoras;
 
-f) Emitir orientações que se mostrem necessárias no âmbito das competências da divisão;
+f) Propor, acompanhar e avaliar medidas no âmbito da qualificação e formação profissional;
 
-g) Emitir, enquanto entidade certificadora e nos termos da lei, certificados de competências pedagógicas e de competências profissionais;
+g) Assegurar a concretização das políticas relativas ao ensino profissional, designadamente no que concerne à autorização da oferta formativa de cursos nas escolas profissionais da rede pública e privada, e à autorização dos formadores da componente de formação tecnológica, necessários ao funcionamento de cada curso;
 
-h) Proceder a ações de divulgação sobre formação, certificação e qualificação;
+h) Estudar, propor e acompanhar as medidas necessárias ao aperfeiçoamento do ensino profissional;
 
-i) Proceder à análise e acompanhamento de processos de atribuição de bolsas ocupacionais e de formação;
+i) Emitir orientações que se mostrem necessárias no âmbito das competências da divisão;
 
-j) Emitir pareceres relacionados com a formação profissional e certificação;
+j) Emitir, enquanto entidade certificadora e nos termos da lei, certificados de competências pedagógicas e de competências profissionais;
 
-k) Organizar e gerir bases de dados de formadores, entidades formadoras, formandos e ex-formandos, bem como outras que se tornem necessárias;
+k) Proceder a ações de divulgação sobre formação, certificação e qualificação;
 
-l) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+l) Proceder à análise e acompanhamento de processos de atribuição de bolsas ocupacionais e de formação;
+
+m) Emitir pareceres relacionados com a qualificação, formação profissional e certificação;
+
+n) Organizar e gerir bases de dados de formadores, entidades formadoras, formandos, ex-formandos e profissionais certificados, bem como outras que se tornem necessárias;
+
+o) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
 2 - A DCQP é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 17/2023/A - Diário da República n.º 143/2023, Série I de 2023-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2023-216154393), em vigor a partir de 2023-07-26

@@ -8,7 +8,7 @@ b) Políticas ativas de empregabilidade;
 
 c) Políticas de valorização profissional e de diminuição da precariedade laboral;
 
-d) Trabalho, formação e reconversão de ativos;
+d) Trabalho, formação, qualificação profissional e reconversão de ativos;
 
 e) Concorrência e defesa do consumidor;
 
@@ -17,3 +17,5 @@ f) Artesanato;
 g) Inspeção das atividades económicas;
 
 h) Inspeção do trabalho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 17/2023/A - Diário da República n.º 143/2023, Série I de 2023-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2023-216154393), em vigor a partir de 2023-07-26

@@ -10,7 +10,7 @@ c) Proceder à verificação e controlo das condições de acesso e de manutenç
 
 d) Desenvolver ações de informação e divulgação sobre perspetivas de emprego, possibilidade de formação profissional, na Região Autónoma dos Açores e fora dela, bem como sobre os programas e mecanismos de apoio à promoção do emprego;
 
-e) Acompanhar e intervir, em colaboração com os serviços e organismos competentes em matéria inspetiva, nos processos para a criação, manutenção e recuperação dos postos de trabalho, bem como nos processos relativos às medidas de inserção socioprofissional e estágios;
+e) Acompanhar e intervir, em colaboração com os serviços e organismos competentes em matéria inspetiva, nos processos para a criação, manutenção e recuperação dos postos de trabalho, bem como nos processos relativos às medidas de inserção socioprofissional, reabilitação profissional e estágios;
 
 f) Recolher dados sobre o emprego e disponibilizá-los às entidades que o solicitem;
 
@@ -38,6 +38,8 @@ q) Proceder à apreciação das manifestações de interesse de entidades empreg
 
 r) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
-2 - A DSE integra o Centro de Qualificação e Emprego.
+2 - A DSE integra o Centro de Qualificação e Emprego (CQE).
 
 3 - A DSE é dirigida por um diretor de serviços, cargo de direção intermédia de 1.º grau.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 17/2023/A - Diário da República n.º 143/2023, Série I de 2023-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2023-216154393), em vigor a partir de 2023-07-26
