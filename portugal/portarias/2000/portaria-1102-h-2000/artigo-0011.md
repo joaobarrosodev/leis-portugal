@@ -24,6 +24,8 @@ h) Os pescadores apenas poderão operar na área de jurisdição da capitania on
 
 2 - Os condicionalismos e os critérios para atribuição de licenças de pesca apeada para o uso desta arte serão fixados por despacho do membro de Governo responsável pelo sector das pescas.
 
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 227/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/portaria/227-2023-215980344), em vigor a partir de 2023-07-26
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 594/2010 - Diário da República n.º 146/2010, Série I de 2010-07-29](https://diariodarepublica.pt/dr/detalhe/portaria/594-2010-333869), em vigor a partir de 2010-07-30
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 983/2009 - Diário da República n.º 171/2009, Série I de 2009-09-03](https://diariodarepublica.pt/dr/detalhe/portaria/983-2009-489484), em vigor a partir de 2009-09-08

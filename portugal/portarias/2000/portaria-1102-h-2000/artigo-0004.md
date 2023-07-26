@@ -7,3 +7,5 @@
 3 - É proibido o exercício da pesca com redes de emalhar a uma distância inferior a 1 milha da linha de costa, nas águas da subárea da Madeira da ZEE.
 
 4 - O disposto no n.º 1 não se aplica nas águas da subárea dos Açores da ZEE.
+
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 227/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/portaria/227-2023-215980344), em vigor a partir de 2023-07-26

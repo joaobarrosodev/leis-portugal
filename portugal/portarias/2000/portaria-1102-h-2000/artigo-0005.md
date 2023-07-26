@@ -18,6 +18,8 @@ b) Nas restantes áreas da ZEE nacional - classe igual ou maior que 100 mm.
 
 7 - Na subárea da Madeira da ZEE apenas podem ser licenciadas redes de emalhar com malhagem igual ou superior a 120 mm, com a qual se poderão capturar todas as espécies.
 
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 227/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/portaria/227-2023-215980344), em vigor a partir de 2023-07-26
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 220/2017 - Diário da República n.º 139/2017, Série I de 2017-07-20](https://diariodarepublica.pt/dr/detalhe/portaria/220-2017-107714214), em vigor a partir de 2017-07-21
 
 > Alterado pelo/a [Portaria n.º 386/2001 - Diário da República n.º 88/2001, Série I-B de 2001-04-14](https://diariodarepublica.pt/dr/detalhe/portaria/386-2001-356770), em vigor a partir de 2001-04-19

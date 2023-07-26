@@ -10,6 +10,8 @@
 
 5 - O disposto nos números anteriores não se aplica às redes majoeiras.
 
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 227/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/portaria/227-2023-215980344), em vigor a partir de 2023-07-26
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 983/2009 - Diário da República n.º 171/2009, Série I de 2009-09-03](https://diariodarepublica.pt/dr/detalhe/portaria/983-2009-489484), em vigor a partir de 2009-09-08
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 759/2007 - Diário da República n.º 126/2007, Série I de 2007-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/759-2007-635816), em vigor a partir de 2007-07-08
