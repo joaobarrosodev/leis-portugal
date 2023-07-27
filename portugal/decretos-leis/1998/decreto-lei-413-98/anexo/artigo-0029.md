@@ -20,7 +20,9 @@ h) Controlar, nos termos da lei, os bens em circulação;
 
 i) Solicitar informações às administrações tributárias estrangeiras, no âmbito dos instrumentos de assistência mútua e cooperação administrativa europeia ou internacional.
 
-j) Verificar o cumprimento das obrigações de comunicação de informações financeiras e de diligência devida por parte das instituições financeiras reportantes no âmbito da troca automática de informações para fins fiscais ou do regime de comunicação obrigatória previsto no artigo 10.º-A do Decreto-Lei n.º 64/2016, de 11 de outubro.
+j) Verificar o cumprimento das obrigações de comunicação de informações financeiras e de diligência devida por parte das instituições financeiras reportantes no âmbito da troca automática de informações para fins fiscais ou do regime de comunicação obrigatória previsto no artigo 10.º-A do Decreto-Lei n.º 64/2016, de 11 de outubro, e
+
+k) Verificar o cumprimento das obrigações de comunicação de informações e de diligência devida por parte dos operadores de plataformas reportantes, no âmbito da troca obrigatória e automática de informações para fins fiscais prevista no Decreto-Lei n.º 61/2013, de 10 de maio.
 
 2 - Para efeitos do disposto na alínea a) do número anterior, consideram-se susceptíveis de revelar a situação tributária dos contribuintes os seguintes elementos:
 
@@ -45,6 +47,8 @@ a) Enviar aos contribuintes, bem como a quaisquer outras entidades públicas ou 
 b) Solicitar às entidades referidas na alínea anterior o envio de cópia de documentos e informações relevantes para o apuramento e controlo da sua situação ou de terceiro, designadamente facturas, documentos de transporte, registos contabilísticos e cópias ou extractos de actos e documentos de cartórios notariais, conservatórias e outros serviços oficiais.
 
 4 - Os pedidos e as requisições referidos no número anterior serão efectuados por carta registada com aviso de recepção, fixando-se para o seu cumprimento um prazo não inferior a 10 dias.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 36/2023 - Diário da República n.º 144/2023, Série I de 2023-07-26](https://diariodarepublica.pt/dr/detalhe/lei/36-2023-216188321), em vigor a partir de 2023-07-27
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 17/2019 - Diário da República n.º 32/2019, Série I de 2019-02-14](https://diariodarepublica.pt/dr/detalhe/lei/17-2019-119556787), em vigor a partir de 2019-02-15
 
