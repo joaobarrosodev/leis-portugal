@@ -8,7 +8,7 @@ a) Períodos de uma hora, tratando-se de educadores de infância e de professore
 
 b) Períodos de quarenta e cinco minutos, tratando-se de docentes dos 2.º e 3.º ciclos do ensino básico e do ensino secundário.
 
-3 - É considerado um dia de falta a ausência a um número de horas igual ao quociente da divisão por cinco do número de horas de serviço docente que deva ser obrigatoriamente registado no horário semanal do docente.
+3 - É considerado um dia de falta a ausência a um número de horas igual ao quociente da divisão por cinco do número de horas de componente letiva semanal do docente, arredondado por excesso.
 
 4 - É ainda considerada falta a um dia:
 
@@ -23,3 +23,5 @@ b) A ausência do docente a reuniões que visem a avaliação sumativa de alunos
 7 - As faltas a serviço de exames, bem como a reuniões que visem a avaliação sumativa de alunos, apenas podem ser justificadas por casamento, por maternidade, por nascimento, por falecimento de familiar, por doença, por doença prolongada, por acidente em serviço, por isolamento profiláctico e para cumprimento de obrigações legais, reguladas na lei geral.
 
 8 - A falta ao serviço lectivo que dependa de autorização apenas pode ser permitida quando o docente tenha apresentado ao órgão de administração e gestão da escola o plano da aula a que pretende faltar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 30/2023/M - Diário da República n.º 144/2023, Série I de 2023-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/30-2023-216188327), em vigor a partir de 2023-07-27
