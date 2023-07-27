@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+A presente portaria estabelece as regras complementares nacionais, para o continente, da intervenção «Destilação de subprodutos da vinificação» do domínio «B.3 - Programa Nacional para Apoio ao Setor da Vitivinicultura» do eixo «B - Abordagem setorial integrada» do Plano Estratégico da Política Agrícola Comum para Portugal (PEPAC Portugal), nos termos do [Regulamento (UE) 2021/2115](http://data.europa.eu/eli/reg/2021/2115/oj?locale=pt), do Parlamento Europeu e do Conselho, do [Regulamento Delegado (UE) 2022/126](http://data.europa.eu/eli/reg/2022/126/oj?locale=pt), da Comissão, e do [Regulamento de Execução (UE) 2022/1475](http://data.europa.eu/eli/reg/2022/1475/oj?locale=pt), da Comissão.
