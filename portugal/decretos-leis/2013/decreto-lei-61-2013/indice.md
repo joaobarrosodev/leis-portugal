@@ -32,17 +32,27 @@
 
 [Artigo 4.º-H — Outras definições](artigo-0004-h.md)
 
+[Artigo 4.º-J — Operadores de plataformas reportantes](artigo-0004-j.md)
+
+[Artigo 4.º-K — Vendedores sujeitos a comunicação](artigo-0004-k.md)
+
+[Artigo 4.º-L — Outras definições relativas ao regime dos operadores de plataformas](artigo-0004-l.md)
+
 ### Capítulo III — Troca de informações
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-16, produz efeitos a partir de 2016-01-01
 
 [Artigo 5.º — Troca de informações a pedido](artigo-0005.md)
 
+[Artigo 5.º-A — Relevância previsível](artigo-0005-a.md)
+
 [Artigo 6.º — Troca obrigatória e automática de informações](artigo-0006.md)
 
 [Artigo 6.º-A — Condições para a troca obrigatória e automática de informações relativas a decisões e acordos transfronteiriços](artigo-0006-a.md)
 
 [Artigo 6.º-B — Informação estatística sobre troca obrigatória e automática de informações](artigo-0006-b.md)
+
+[Artigo 6.º-C — Âmbito e condições para a troca obrigatória e automática de informações comunicadas pelos operadores de plataformas](artigo-0006-c.md)
 
 [Artigo 7.º — Troca espontânea de informações](artigo-0007.md)
 
@@ -61,6 +71,8 @@
 [Artigo 8.º — Presença de funcionários de um Estado-Membro nos serviços administrativos e participação em diligências administrativas](artigo-0008.md)
 
 [Artigo 9.º — Controlos simultâneos](artigo-0009.md)
+
+[Artigo 9.º-A — Auditorias conjuntas](artigo-0009-a.md)
 
 [Artigo 10.º — Notificação administrativa](artigo-0010.md)
 
@@ -104,7 +116,7 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo — (a que se refere o artigo 6.º)](anexo-i/anexo.md)
+[Anexo Anexo — I](anexo-i/anexo.md)
 
 ### Capítulo I — Requisitos gerais
 
@@ -227,3 +239,5 @@
 [Artigo 36.º — Aplicação a titulares residentes noutras jurisdições incluídas no âmbito da Diretiva 2014/107/UE, do Conselho, de 9 de dezembro de 2014](anexo-i/artigo-0036.md)
 
 [Artigo 37.º — Aplicação alargada a outros não residentes em território português](anexo-i/artigo-0037.md)
+
+[Anexo II — Procedimentos de diligência devida, obrigações de comunicação e outras regras aplicáveis aos operadores de plataformas reportantes](anexo-ii/anexo.md)

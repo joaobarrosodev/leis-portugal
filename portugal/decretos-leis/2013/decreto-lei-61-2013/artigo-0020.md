@@ -28,6 +28,14 @@ ii) Ao dia 30 de setembro de 2018 e dos anos subsequentes, no que respeita às i
 
 5 - Para efeitos do número anterior, considera-se que a primeira declaração por país é comunicada relativamente ao exercício fiscal do grupo de empresas multinacionais com início em 1 de janeiro de 2016 ou após esta data, sendo efetuada no prazo de 18 meses a contar do último dia desse exercício fiscal.
 
+6 - A comunicação prevista nos n.os 22 a 24 do artigo 6.º deve ser efetuada usando o formato eletrónico normalizado previsto no n.º 4 do artigo 18.º, no prazo de dois meses a contar do final do período sujeito a comunicação a que se referem as obrigações de comunicação impostas ao operador de plataforma reportante.
+
+7 - Para efeitos do disposto no número anterior, as primeiras informações devem ser comunicadas relativamente aos períodos sujeitos a comunicação que se iniciem a partir de 1 de janeiro de 2023.
+
+8 - Os operadores de plataformas reportantes devem comunicar as informações previstas no artigo 12.º do anexo ii ao presente decreto-lei, o mais tardar, em 31 de janeiro do ano seguinte ao ano civil em que o vendedor tenha sido identificado como vendedor sujeito a comunicação, sem prejuízo da aplicação das regras constantes do artigo 10.º do referido anexo.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 36/2023 - Diário da República n.º 144/2023, Série I de 2023-07-26](https://diariodarepublica.pt/dr/detalhe/lei/36-2023-216188321), em vigor a partir de 2023-07-27, produz efeitos a partir de 2023-01-01
+
 > Alterado pelo/a Artigo 266.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25

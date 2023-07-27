@@ -18,12 +18,14 @@ b) Abrangidas pela troca espontânea de informações nos termos previstos no ar
 
 a) Nas situações a que se refere a alínea a) do n.º 1, até 1 de janeiro de 2018;
 
-b) Nas situações a que se refere a alínea b) do n.º 1, no prazo de três meses a contar do fim do semestre do ano civil durante o qual as decisões fiscais prévias transfronteiriças ou os acordos prévios sobre preços de transferência tenham sido emitidos, alterados ou renovados.
+b) Nas situações a que se refere a alínea b) do n.º 1, imediatamente após a emissão, alteração ou renovação das decisões fiscais prévias transfronteiriças ou dos acordos prévios sobre preços de transferência e, o mais tardar, no prazo de três meses a contar do fim do semestre do ano civil durante o qual as decisões fiscais prévias transfronteiriças ou os acordos prévios sobre preços de transferência tenham sido emitidos, alterados ou renovados.
 
 5 - As informações a comunicar pelas autoridades competentes no âmbito da troca obrigatória e automática de informações a que se refere o n.º 10 do artigo anterior são registadas no diretório central seguro a nível dos Estados-Membros que é desenvolvido e implementado, com o apoio técnico e logístico da Comissão Europeia, até 31 de dezembro de 2017.
 
 6 - O acesso às informações registadas no diretório a que se refere o número anterior fica assegurado às autoridades competentes de todos os Estados-Membros e à Comissão Europeia com as limitações previstas no n.º 13 do artigo anterior.
 
 7 - Até à operacionalização do diretório central seguro, a troca obrigatória e automática de informações a que se refere o n.º 10 do artigo 6.º deve realizar-se nos termos do artigo 19.º
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 36/2023 - Diário da República n.º 144/2023, Série I de 2023-07-26](https://diariodarepublica.pt/dr/detalhe/lei/36-2023-216188321), em vigor a partir de 2023-07-27, produz efeitos a partir de 2023-01-01
 
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25
