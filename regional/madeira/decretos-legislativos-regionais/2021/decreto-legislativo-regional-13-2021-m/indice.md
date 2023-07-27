@@ -36,6 +36,10 @@
 
 [Artigo 13.º — Conteúdo funcional](artigo-0013.md)
 
+[Artigo 13.º-A — Coordenador dos serviços administrativos escolares](artigo-0013-a.md)
+
+[Artigo 13.º-B — Competências do coordenador dos serviços administrativos escolares](artigo-0013-b.md)
+
 ### Capítulo V — Mobilidade
 
 [Artigo 14.º — Formas de mobilidade](artigo-0014.md)
@@ -99,6 +103,8 @@
 [Artigo 36.º — Norma revogatória](artigo-0036.md)
 
 [Artigo 37.º — Entrada em vigor](artigo-0037.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 3 do artigo 11.º)](anexo-i/anexo.md)
 
