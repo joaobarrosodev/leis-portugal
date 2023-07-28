@@ -1,0 +1,3 @@
+#### 11. Emissões de gases
+
+As baterias podem conter quantidades significativas de materiais potencialmente perigosos (por exemplo, eletrólitos facilmente inflamáveis, componentes corrosivos e tóxicos). Se exposta a determinadas condições, a integridade da bateria pode ser comprometida que resultam na libertação de gases perigosos. Por conseguinte, é importante identificar as emissões de gases das substâncias libertadas da bateria durante os ensaios: é necessário ter devidamente em conta o risco de emissão de gases tóxicos por eletrólitos não aquosos em relação a todos os parâmetros de segurança enumerados nos pontos 1 a 10.

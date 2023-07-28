@@ -1,0 +1,5 @@
+###### Artigo 68.º — Restrições relativas à entrega de resíduos de baterias portáteis e de resíduos de baterias de meios de transporte ligeiros
+
+1. Os Estados-Membros podem restringir a possibilidade de os distribuidores, os operadores das instalações de tratamento de resíduos a que se refere o artigo 65.º, as autoridades públicas de gestão de resíduos a que se refere o artigo 66.º e os pontos de recolha voluntária a que se refere o artigo 67.º entregarem os resíduos de baterias portáteis e os resíduos de baterias de meios de transporte ligeiros recolhidos aos produtores ou às organizações competentes em matéria de responsabilidade do produtor, ou a um operador de gestão de resíduos, para que procedam ao tratamento nos termos do artigo 70.º. Os Estados-Membros asseguram que essas restrições não têm efeitos negativos nos sistemas de recolha e de reciclagem.
+
+2. Os Estados-Membros podem igualmente adotar disposições que permitam que as autoridades públicas de gestão de resíduos a que se refere o artigo 66.º procedam, elas próprias, ao tratamento nos termos do artigo 70.º.

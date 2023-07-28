@@ -1,0 +1,3 @@
+#### 3. Proteção contra sobrecarga
+
+Este ensaio avalia o desempenho de uma bateria em termos de segurança, em caso de sobrecarga. Os principais riscos para a segurança resultantes de sobrecargas são a decomposição do eletrólito, do cátodo e do ânodo, a decomposição exotérmica da camada de interfase do eletrólito sólido, a degradação do separador e a metalização de lítio, que podem levar ao autoaquecimento da bateria e a embalamento térmico. Os fatores que influenciam o resultado do ensaio incluem, pelo menos, a taxa de carga e o estado de carga final. A proteção pode ser assegurada mediante controlo da tensão (interrupção uma vez atingido o limite da tensão de carga) ou controlo da corrente (interrupção uma vez ultrapassada a corrente de carga máxima).

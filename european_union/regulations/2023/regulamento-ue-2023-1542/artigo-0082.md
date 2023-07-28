@@ -1,0 +1,3 @@
+###### Artigo 82.º — Atividades conjuntas
+
+As autoridades de fiscalização do mercado podem realizar atividades conjuntas com organizações que representem operadores económicos ou utilizadores finais. Tais atividades conjuntas podem incluir a criação pelos Estados-Membros ou pelas autoridades de fiscalização do mercado de centros de competência para baterias, a fim de promover o cumprimento, identificar situações de incumprimento, aumentar a sensibilização e fornecer orientações em relação aos requisitos estabelecidos pelo presente regulamento, nos termos do artigo 9.º do Regulamento (UE) 2019/1020.

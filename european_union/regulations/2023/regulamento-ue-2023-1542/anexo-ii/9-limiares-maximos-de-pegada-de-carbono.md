@@ -1,0 +1,5 @@
+#### 9. Limiares máximos de pegada de carbono
+
+Com base nas informações recolhidas por via das declarações relativas à pegada de carbono e na distribuição relativa das classes de desempenho em matéria de pegada de carbono dos modelos de bateria colocados no mercado, e tendo em consideração o progresso científico e técnico neste domínio, a Comissão define limiares máximos da pegada de carbono ao longo do ciclo de vida para as categorias de baterias referidas no artigo 7.º, n.º 1, na sequência de uma avaliação de impacto destinada a determinar os valores dos limiares.
+
+Na determinação de limiares máximos da pegada de carbono ao longo do ciclo de vida referidos no primeiro parágrafo, a Comissão tem em conta a distribuição relativa dos valores de pegada de carbono das baterias disponíveis no mercado, os progressos registados em termos de redução da pegada de carbono das baterias colocadas no mercado da União e o contributo, efetivo e potencial, desses limiares da pegada de carbono ao longo do ciclo de vida para a concretização dos objetivos da União para 2050 em termos de mobilidade sustentável e neutralidade climática.
