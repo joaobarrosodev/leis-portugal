@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+As presentes normas complementares de execução, aprovadas ao abrigo do Artigo 23.º da [Lei n.º 5/2019](https://diariodarepublica.pt/dr/detalhe/lei/5-2019-117714174), de 11 de janeiro, conjugado com o n.º 3 do Artigo 1.º e a alínea b) do n.º 3 do Artigo 3.º dos Estatutos da ERSE, aprovados pelo [Decreto-Lei n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2002-303200), de 12 de abril, na redação vigente, têm por objeto regular o regime de cumprimento do dever de informação do comercializador de eletricidade e/ou de gás ao cliente através da respetiva fatura, e constituem o Anexo I ao Regulamento de Relações Comerciais do setor elétrico e do setor do gás.
