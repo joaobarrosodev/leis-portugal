@@ -1,0 +1,3 @@
+#### SECÇÃO C: Informações sobre o COEC anteriormente emitido
+
+Os dados são conservados em conformidade com o COEC emitido em …… (indicar a data de emissão do pedido) e transmitido em …… (indicar a data de emissão do pedido), com o número de processo …… (indicar o número do processo), e transmitido a ……

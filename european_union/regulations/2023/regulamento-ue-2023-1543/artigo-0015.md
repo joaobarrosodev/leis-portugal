@@ -1,0 +1,5 @@
+###### Artigo 15.º — Sanções
+
+1. Sem prejuízo das disposições de direito nacional que prevejam a imposição de sanções penais, os Estados-Membros estabelecem regimes de sanções pecuniárias aplicáveis à violação dos artigos 10.º e 11.º e do artigo 13.º, n.º 4, nos termos do artigo 16.º, n.º 10, devendo adotar todas as medidas necessárias para garantir a sua aplicação. As sanções pecuniárias previstas devem ser eficazes, proporcionadas e dissuasivas. Os Estados-Membros asseguram que podem ser aplicadas sanções pecuniárias até 2 % do volume de negócios anual a nível mundial do prestador de serviços durante o exercício precedente. Os Estados-Membros notificam a Comissão, sem demora, dessas regras e dessas medidas e também, sem demora, de qualquer alteração ulterior.
+
+2. Sem prejuízo das obrigações que lhes incumbem em matéria de proteção de dados, os prestadores de serviços não são considerados responsáveis nos Estados-Membros pelos prejuízos causados aos seus utilizadores ou a terceiros que resultem exclusivamente do cumprimento de boa-fé de um COEP ou COEC.

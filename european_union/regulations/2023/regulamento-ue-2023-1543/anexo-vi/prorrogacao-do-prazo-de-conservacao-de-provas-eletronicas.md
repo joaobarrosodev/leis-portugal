@@ -1,0 +1,3 @@
+### PRORROGAÇÃO DO PRAZO DE CONSERVAÇÃO DE PROVAS ELETRÓNICAS
+
+Nos termos do Regulamento (UE) 2023/1543 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/357ff89f-fea6-11ef-9503-01aa75ed71a1.0020.02/DOC_1#E0026)), após a receção do certificado de ordem europeia de conservação (COEC), o destinatário deve, sem demora indevida, conservar os dados solicitados. A conservação cessa no prazo de 60 dias, salvo se a autoridade emissora confirmar que foi emitido o pedido de produção subsequente. Durante esses 60 dias, a autoridade emissora pode prorrogar a duração do prazo de conservação por mais 30 dias, se necessário, de modo a permitir a emissão do pedido de produção subsequente, utilizando o formulário constante do presente anexo.
