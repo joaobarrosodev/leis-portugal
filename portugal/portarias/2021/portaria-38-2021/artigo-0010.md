@@ -6,7 +6,7 @@ a) «Aeródromo», uma área definida (incluindo edifícios, instalações e equ
 
 b) «Aeroporto», o aeródromo que dispõe de forma permanente de instalações, equipamentos e serviços adequados ao tráfego aéreo comercial internacional;
 
-c) «Consumidor de viagens aéreas», para efeitos da taxa prevista na alínea b) do artigo anterior, considera-se o passageiro, o fretador e o proprietário da aeronave movida a energia fóssil com capacidade máxima para passageiros de até 19 lugares, utilizada em voo comercial ou não comercial com partida dos aeroportos e aeródromos situados em território português, sobre quem recai o encargo económico da taxa, incluindo o voo não comercial sem passageiros a bordo da aeronave, em que o proprietário opte por realizar ou operar o mesmo com partida dos aeroportos e aeródromos situados em território português, mesmo como o tripulante de voo;
+c) 'Consumidor de viagens aéreas', para efeitos da taxa prevista na alínea b) do artigo anterior, considera-se o passageiro, o fretador e o proprietário da aeronave movida a energia fóssil com capacidade máxima para passageiros de até 19 lugares, sobre quem recai o encargo económico da taxa, quando a aeronave seja utilizada na atividade de transporte aéreo de passageiros em voo comercial ou não comercial com partida dos aeroportos e aeródromos situados em território português, incluindo o voo não comercial sem passageiros a bordo da aeronave, em que o proprietário opte por realizar ou operar o mesmo como tripulante de voo;
 
 d) «Passageiro», qualquer pessoa transportada ou a transportar numa aeronave com o consentimento da transportadora ou operador, não incluindo os membros da tripulação ou pessoas afetas à operação;
 
@@ -21,5 +21,7 @@ h) «Tripulação», a tripulação de um determinado voo, incluindo a tripulaç
 i) «Voo comercial», o voo realizado por aeronave para utilização do consumidor de viagens aéreas, mediante remuneração ou outra retribuição;
 
 j) «Voo não comercial», o voo realizado por aeronave para utilização do consumidor de viagens aéreas efetuado sem qualquer tipo de remuneração ou outra retribuição.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 242/2023 - Diário da República n.º 146/2023, Série I de 2023-07-28](https://diariodarepublica.pt/dr/detalhe/portaria/242-2023-216323580), em vigor a partir de 2023-07-29, produz efeitos a partir de 2023-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 110/2023 - Diário da República n.º 79/2023, Série I de 2023-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/110-2023-212137580), em vigor a partir de 2023-07-01, produz efeitos a partir de 2023-07-01
