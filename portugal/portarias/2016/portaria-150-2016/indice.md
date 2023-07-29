@@ -80,7 +80,7 @@
 
 [Anexo II — Despesas elegíveis e não elegíveis](anexo-ii/anexo.md)
 
-[Anexo III — Despesas elegíveis e não elegíveis](anexo-iii/anexo.md)
+[Anexo III — Despesas Elegíveis e não elegíveis](anexo-iii/anexo.md)
 
 [Anexo IV — Nível dos apoios](anexo-iv/anexo.md)
 
