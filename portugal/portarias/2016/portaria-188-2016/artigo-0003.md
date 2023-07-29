@@ -54,10 +54,12 @@ s) «Territórios Rurais», os territórios constantes da lista de freguesias de
 
 t) «Zonas de caça», as áreas onde é permitida a atividade de caça, podendo as mesmas possuir natureza de interesse nacional (ZCN), municipal (ZCM), turístico (ZCT) ou associativo (ZCA), nos termos do artigo 9.º do Decreto-Lei n.º 202/2004, de 18 de agosto, na sua atual redação;
 
-u) 'Zonas de pesca lúdica', as massas de água ou zonas ou troços destas em que a gestão da pesca e dos recursos aquícolas está concessionada a terceiros e a prática da pesca lúdica e da pesca desportiva se encontram sujeitas, para além das normas gerais a normas específicas consignadas nos respetivos planos de gestão e exploração, nos termos da Lei n.º 7/2008, de 15 de fevereiro, alterada e republicada pelo Decreto-Lei n.º 221/2015, de 8 de outubro e pelo Decreto-Lei n.º 112/2017, de 6 de setembro;
+u) «Zonas de pesca lúdica», as massas de água, ou zonas, ou troços destas, em que a gestão da pesca e dos recursos aquícolas está concessionada a terceiros, e a prática da pesca lúdica e da pesca desportiva se encontram sujeitas, para além das normas gerais, a normas específicas consignadas nos respetivos planos de gestão e exploração, nos termos da Lei n.º 7/2008, de 15 de fevereiro, na sua redação atual;
 
-v) 'Zonas de pesca profissional', as massas de água em que a gestão da pesca é efetuada pelo Estado e onde é praticada a pesca como atividade comercial, sujeita, para além das normas gerais, a normas específicas consignadas nos respetivos planos de gestão e exploração, nos termos da Lei n.º 7/2008, de 15 de fevereiro, alterada e republicada pelo Decreto-Lei n.º 221/2015, de 8 de outubro e pelo Decreto-Lei n.º 112/2017, de 6 de setembro;
+v) «Zonas de pesca profissional», as massas de água em que a gestão da pesca é efetuada pelo Estado e onde é praticada a pesca como atividade comercial, sujeita, para além das normas gerais, a normas específicas consignadas nos respetivos planos de gestão e exploração, nos termos da Lei n.º 8/2008, de 15 de fevereiro, na sua redação atual;
 
-w) «Zonas de pesca reservada», as massas de água ou troços ou zonas destas onde é praticada a pesca desportiva, sujeita, para além das normas gerais, a normas específicas consignadas no respetivo regulamento, nos termos da Lei n.º 2097, de 6 de junho de 1959, alterada e republicada pela Lei n.º 30/2006, de 11 de julho, e do Decreto n.º 44623, de 10 de outubro de 1962.
+w) «Zonas de pesca reservada», as massas de água ou troços ou zonas destas onde é praticada a pesca desportiva, sujeita, para além das normas gerais, a normas específicas consignadas no respetivo regulamento, nos termos da Lei n.º 2097, de 6 de junho de 1959, na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 243/2023 - Diário da República n.º 146/2023, Série I de 2023-07-28](https://diariodarepublica.pt/dr/detalhe/portaria/243-2023-216323581), em vigor a partir de 2023-07-29
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 90/2018 - Diário da República n.º 63/2018, Série I de 2018-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/90-2018-114944614), em vigor a partir de 2018-03-30
