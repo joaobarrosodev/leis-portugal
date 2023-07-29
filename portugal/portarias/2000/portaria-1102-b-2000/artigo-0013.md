@@ -14,6 +14,8 @@
 
 7 - O modelo da licença de apanhador de animais marinhos é aprovado por despacho do director-geral das Pescas e Aquicultura.
 
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 229/2023 - Diário da República n.º 142/2023, Série I de 2023-07-24](https://diariodarepublica.pt/dr/detalhe/portaria/229-2023-216055969), em vigor a partir de 2023-07-29
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 157/2020 - Diário da República n.º 121/2020, Série I de 2020-06-24](https://diariodarepublica.pt/dr/detalhe/portaria/157-2020-136476387), em vigor a partir de 2020-07-01
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1228/2010 - Diário da República n.º 235/2010, Série I de 2010-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/1228-2010-306657), em vigor a partir de 2010-12-11

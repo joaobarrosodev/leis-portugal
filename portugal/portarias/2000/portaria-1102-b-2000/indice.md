@@ -4,11 +4,15 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 229/2023 - Diário da República n.º 142/2023, Série I de 2023-07-24](https://diariodarepublica.pt/dr/detalhe/portaria/229-2023-216055969), em vigor a partir de 2023-07-29
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Conceito](artigo-0002.md)
 
 ### Capítulo II — Regime de actividade
+
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 229/2023 - Diário da República n.º 142/2023, Série I de 2023-07-24](https://diariodarepublica.pt/dr/detalhe/portaria/229-2023-216055969), em vigor a partir de 2023-07-29
 
 [Artigo 3.º — Espécies](artigo-0003.md)
 
@@ -31,6 +35,8 @@
 [Artigo 12.º — Tamanhos mínimos](artigo-0012.md)
 
 ### Capítulo III — Licenciamento
+
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 229/2023 - Diário da República n.º 142/2023, Série I de 2023-07-24](https://diariodarepublica.pt/dr/detalhe/portaria/229-2023-216055969), em vigor a partir de 2023-07-29
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1228/2010 - Diário da República n.º 235/2010, Série I de 2010-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/1228-2010-306657), em vigor a partir de 2010-12-11
 
