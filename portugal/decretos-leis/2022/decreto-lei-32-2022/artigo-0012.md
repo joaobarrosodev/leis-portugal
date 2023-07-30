@@ -38,7 +38,7 @@ f) A Comissão para a Cidadania e a Igualdade de Género;
 
 g) O Instituto Nacional de Estatística, I. P.;
 
-h) O Alto Comissariado para as Migrações, I. P.;
+h) (Revogada.)
 
 i) A Agência para a Gestão Integrada de Fogos Rurais, I. P.;
 
@@ -46,7 +46,9 @@ j) A Agência para a Modernização Administrativa, I. P.;
 
 k) A Agência para o Desenvolvimento e Coesão, I. P.;
 
-l) O Instituto Português do Desporto e Juventude, I. P.
+l) Agência para a Integração, Migrações e Asilo, I. P.;
+
+m) O Instituto Português do Desporto e Juventude, I. P.
 
 4 - Os serviços, organismos, entidades e estruturas integrados na Presidência do Conselho de Ministros dependem do Primeiro-Ministro, salvo disposição legal em contrário e sem prejuízo do disposto nos números seguintes, podendo a respetiva competência ser delegada na Ministra da Presidência ou nos demais membros do Governo integrados na Presidência do Conselho de Ministros, que a podem subdelegar.
 
@@ -57,6 +59,8 @@ l) O Instituto Português do Desporto e Juventude, I. P.
 > Nota: [Artigo 4.º, Decreto-Lei n.º 7/2023 - Diário da República n.º 20/2023, Série I de 2023-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2023-206618939) A redação dada pelo presente decreto-lei produz efeitos, nas partes relativas aos membros do Governo a que digam respeito, a partir da data da respetiva nomeação, considerando-se ratificados todos os atos entretanto praticados e cuja regularidade dependa da sua conformidade com o presente decreto-lei.
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 65/2022 - Diário da República n.º 188/2022, Série I de 2022-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2022-201509739) As alterações introduzidas ao presente artigo produzem efeitos, na parte relativa aos membros do Governo a que diga respeito, a partir de 16 de setembro, considerando-se ratificados todos os atos entretanto praticados e cuja regularidade dependa da sua conformidade com o Decreto-Lei n.º 65/2022.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2023 - Diário da República n.º 126/2023, Série I de 2023-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2023-215034449), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2023 - Diário da República n.º 20/2023, Série I de 2023-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2023-206618939), em vigor a partir de 2023-02-01
 

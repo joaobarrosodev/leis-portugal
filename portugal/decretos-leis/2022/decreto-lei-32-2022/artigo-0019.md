@@ -14,9 +14,11 @@ c) A Autoridade Antidopagem de Portugal.
 
 4 - A Ministra Adjunta e dos Assuntos Parlamentares exerce a superintendência e tutela sobre:
 
-a) O Alto Comissariado para as Migrações, I. P.;
+a) (Revogada.)
 
-b) O Instituto Português do Desporto e Juventude, I. P.
+b) A Agência para a Integração, Migrações e Asilo, I. P.;
+
+c) O Instituto Português do Desporto e Juventude, I. P.
 
 5 - A Ministra Adjunta e dos Assuntos Parlamentares exerce as competências legalmente previstas sobre a Agência Nacional Erasmus+ Juventude/Desporto e Corpo Europeu de Solidariedade.
 
@@ -33,3 +35,5 @@ b) O Instituto Português do Desporto e Juventude, I. P.
 11 - Encontra-se na dependência da Ministra Adjunta e dos Assuntos Parlamentares o grupo de projeto para a Jornada Mundial da Juventude 2023.
 
 12 - A Ministra Adjunta e dos Assuntos Parlamentares exerce ainda os poderes que lhe são conferidos pelo artigo 47.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2023 - Diário da República n.º 126/2023, Série I de 2023-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2023-215034449), em vigor a partir de 2023-10-29

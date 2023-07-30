@@ -10,7 +10,7 @@ b) A Direção-Geral de Agricultura e Desenvolvimento Rural;
 
 c) O Gabinete de Planeamento, Políticas e Administração Geral;
 
-d) As direções regionais de agricultura e pesca;
+d) (Revogada.)
 
 e) Autoridade de Gestão do Programa de Desenvolvimento Rural do Continente 2020;
 
@@ -46,6 +46,10 @@ b) O Instituto dos Vinhos do Douro e do Porto, I. P.
 
 15 - A Ministra da Agricultura e da Alimentação exerce ainda os poderes que lhe são conferidos pelo n.º 6 do artigo 14.º, pelos n.os 5 e 6 do artigo 20.º e pelo n.º 5 do artigo 26.º
 
+> Nota: [Artigo 4.º, Decreto-Lei n.º 49/2023 - Diário da República n.º 126/2023, Série I de 2023-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2023-215034449) A revogação da alínea d) do n.º 2 do presente artigo entra em vigor na data de entrada em vigor da portaria que aprova os estatutos da respetiva CCDR, I. P.
+
 > Nota: [Artigo 4.º, Decreto-Lei n.º 7/2023 - Diário da República n.º 20/2023, Série I de 2023-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2023-206618939) A redação dada pelo presente decreto-lei produz efeitos, nas partes relativas aos membros do Governo a que digam respeito, a partir da data da respetiva nomeação, considerando-se ratificados todos os atos entretanto praticados e cuja regularidade dependa da sua conformidade com o presente decreto-lei.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 49/2023 - Diário da República n.º 126/2023, Série I de 2023-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2023-215034449)
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2023 - Diário da República n.º 20/2023, Série I de 2023-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2023-206618939), em vigor a partir de 2023-02-01

@@ -30,10 +30,12 @@ c) O Instituto da Conservação da Natureza e das Florestas, I. P.
 
 9 - Encontra-se na dependência do Ministro do Ambiente e da Ação Climática e da Ministra da Justiça a Estrutura de Missão para a Expansão do Sistema de Informação Cadastral Simplificado, em coordenação com a Ministra da Coesão Territorial.
 
-10 - O Ministro do Ambiente e da Ação Climática exerce ainda os poderes que lhe são conferidos pelo n.º 6 do artigo 14.º, pelos n.os 11 e 16 do artigo 20.º, pela alínea c) do n.º 4 do artigo 27.º, pelos n.os 4 e 7 do artigo 28.º e pelos n.os 7 e 12 do artigo 29.º
+10 - (Revogado.)
 
-11 - O Ministro do Ambiente e da Ação Climática exerce ainda os poderes que lhe são conferidos pelo n.º 6 do artigo 14.º, pelos n.os 11 e 16 do artigo 20.º, pela alínea b) do n.º 4 do artigo 27.º, pelos n.os 4 e 7 do artigo 28.º e pelos n.os 7 e 12 do artigo 29.º
+11 - O Ministro do Ambiente e da Ação Climática exerce ainda os poderes que lhe são conferidos pelo n.º 6 do artigo 14.º, pelos n.os 11 e 16 do artigo 20.º, pela alínea b) do n.º 4 do artigo 27.º, pelo n.º 4 do artigo 28.º e pelos n.os 7 e 12 do artigo 29.º
 
 > Nota: [Artigo 4.º, Decreto-Lei n.º 7/2023 - Diário da República n.º 20/2023, Série I de 2023-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2023-206618939) A redação dada pelo presente decreto-lei produz efeitos, nas partes relativas aos membros do Governo a que digam respeito, a partir da data da respetiva nomeação, considerando-se ratificados todos os atos entretanto praticados e cuja regularidade dependa da sua conformidade com o presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2023 - Diário da República n.º 126/2023, Série I de 2023-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2023-215034449)
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2023 - Diário da República n.º 20/2023, Série I de 2023-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2023-206618939), em vigor a partir de 2023-02-01

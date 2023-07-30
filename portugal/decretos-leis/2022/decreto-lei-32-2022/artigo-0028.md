@@ -12,11 +12,23 @@ b) O Fundo para a Inovação Social.
 
 4 - A Ministra da Coesão Territorial exerce a direção sobre a Direção-Geral do Território, em coordenação com o Ministro do Ambiente e da Ação Climática relativamente ao ordenamento em matérias da sua competência, incluindo do espaço rústico.
 
-5 - A Ministra da Coesão Territorial exerce a superintendência e tutela sobre o Fundo de Apoio Municipal.
+5 - A Ministra da Coesão Territorial exerce a superintendência e tutela sobre:
+
+a) O Fundo de Apoio Municipal;
+
+b) A Comissão de Coordenação e Desenvolvimento Regional do Norte, I. P.;
+
+c) A Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.;
+
+d) A Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, I. P.;
+
+e) A Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P.;
+
+f) A Comissão de Coordenação e Desenvolvimento Regional do Algarve, I. P.
 
 6 - A Ministra da Coesão Territorial é responsável pelo Programa de Valorização do Interior e pelo Programa de Revitalização do Pinhal Interior, pela Estratégia Comum de Desenvolvimento Transfronteiriço e pelo Programa Nacional de Apoio ao Investimento da Diáspora, este último conjuntamente com o Ministro dos Negócios Estrangeiros.
 
-7 - A Ministra da Coesão Territorial exerce a direção sobre as comissões de coordenação e desenvolvimento regional, em coordenação com o Ministro do Ambiente e da Ação Climática, em matérias de ambiente.
+7 - (Revogado.)
 
 8 - A Ministra da Coesão Territorial, conjuntamente com o Ministro do Ambiente e da Ação Climática, com o Ministro da Economia e do Mar e com a Ministra da Agricultura e da Alimentação, exerce a direção, nas matérias da sua competência, sobre a Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território.
 
@@ -25,5 +37,7 @@ b) O Fundo para a Inovação Social.
 10 - A Ministra da Coesão Territorial preside, com faculdade de delegação, à Comissão de Captação de Investimento para o Interior.
 
 11 - A Ministra da Coesão Territorial exerce ainda os poderes que lhe são conferidos pelo n.º 13 do artigo 13.º, pelo n.º 7 do artigo 17.º, pelo n.º 4 do artigo 18.º, pelo n.º 6 do artigo 26.º e pelo n.º 12 do artigo 29.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2023 - Diário da República n.º 126/2023, Série I de 2023-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2023-215034449), em vigor a partir de 2023-07-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 86/2022 - Diário da República n.º 246/2022, Série I de 2022-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2022-205199886), em vigor a partir de 2022-12-28

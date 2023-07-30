@@ -258,6 +258,8 @@
 
 [Artigo 12.º — Republicação](anexo-a-que-se-refere-o-artigo-87-o/artigo-0012.md)
 
+[Artigo 13.º — Anexos](anexo-a-que-se-refere-o-artigo-87-o/artigo-0013.md)
+
 [Artigo 14.º — Disposições complementares, transitórias e finais](anexo-a-que-se-refere-o-artigo-87-o/artigo-0014.md)
 
 [Artigo 15.º — Clareza no discurso](anexo-a-que-se-refere-o-artigo-87-o/artigo-0015.md)
