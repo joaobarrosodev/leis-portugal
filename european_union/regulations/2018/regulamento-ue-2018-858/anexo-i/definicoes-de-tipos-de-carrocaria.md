@@ -51,7 +51,7 @@
 | 5.2. | DB | Reboque com lança | Reboque com, pelo menos, dois eixos, devendo pelo menos um deles ser um eixo direcional: a) Equipado com um dispositivo de reboque capaz de mover-se verticalmente (em relação ao reboque); e b) Que transmite menos de 100 daN como carga vertical estática ao veículo trator. |
 | 5.3. | DC | Reboque de eixo(s) central(is) | Reboque em que os eixos se situam perto do centro de gravidade do veículo (quando uniformemente carregado), de modo que apenas uma pequena carga vertical estática, não superior a 10 % da carga correspondente à massa máxima do reboque ou a uma carga de 1 000 daN (considerando-se a que for menor) é transmitida ao veículo trator. |
 | 5.4. | DE | Reboque com lança rígida | Reboque com um eixo ou um grupo de eixos equipados com uma lança que transmite uma carga estática não superior a 4 000 daN ao veículo trator devido à sua construção e que não corresponde à definição de reboque de eixos centrais. O dispositivo de engate a utilizar num conjunto de veículos deve ser constituído por um cabeçote e um prato de engate. |
-| [▼M3](http://publications.europa.eu/resource/celex/32022R2236) |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32022R2236) |  |  |  |
 | 5.5. | DF | Semirreboque de ligação | Um semirreboque de ligação é um semirreboque equipado com um prato de engate na sua extremidade posterior, o que permite rebocar um outro semirreboque. |
 | 5.6. | DG | Reboque de ligação com lança | Um reboque de ligação é um reboque com um prato de engate na sua extremidade posterior, o que permite rebocar um outro semirreboque. |
 | [▼B](http://publications.europa.eu/resource/celex/32018R0858) |  |  |  |
