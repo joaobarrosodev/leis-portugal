@@ -122,6 +122,8 @@
 
 [Artigo 46.º — Objetivo](artigo-0046.md)
 
+[Artigo 46.º-A — Auxílios de Estado](artigo-0046-a.md)
+
 #### Secção I — Manutenção de habitats do Lince-ibérico
 
 [Artigo 47.º — Âmbito geográfico de aplicação](artigo-0047.md)
