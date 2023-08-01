@@ -19,3 +19,5 @@ g) Incentivar, estimular e desenvolver a criação na Região;
 h) Incentivar a comunidade para a participação nas diferentes atividades do programa cultural e artístico do Arquipélago - Centro de Artes Contemporâneas;
 
 i) Fomentar o estreitamento das relações do Arquipélago - Centro de Artes Contemporâneas com o tecido académico regional, nacional e internacional e a rede escolar dos Açores, ativando o intercâmbio de valências no sentido de potenciar a criação de públicos e a produção e valores culturais e científicos.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 18/2023/A - Diário da República n.º 147/2023, Série I de 2023-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/18-2023-216406850), em vigor a partir de 2023-08-01

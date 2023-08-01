@@ -21,3 +21,5 @@ h) Exercer, em representação da Região, o direito de preferência na alienaç
 i) Promover diligências junto das câmaras municipais e de outras entidades públicas e privadas na posse de fundos documentais com valor cultural para que estes sejam convenientemente conservados e tratados segundo regras uniformes de inventário, classificação e indexação;
 
 j) Organizar e fomentar ações de formação, com vista a melhorar o nível científico, técnico e profissional dos seus trabalhadores.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 18/2023/A - Diário da República n.º 147/2023, Série I de 2023-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/18-2023-216406850), em vigor a partir de 2023-08-01

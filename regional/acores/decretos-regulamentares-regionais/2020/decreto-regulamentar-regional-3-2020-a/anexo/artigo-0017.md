@@ -31,3 +31,5 @@ m) Valorizar e divulgar o património cultural da Região, nomeadamente através
 n) Promover o acesso dos cidadãos a todos os tipos de informação de interesse para a comunidade local.
 
 2 - À Divisão de Bibliotecas Públicas e Documentação da Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro compete ainda conferir, tratar, acondicionar, conservar e difundir a documentação recebida por depósito legal.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 18/2023/A - Diário da República n.º 147/2023, Série I de 2023-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/18-2023-216406850), em vigor a partir de 2023-08-01

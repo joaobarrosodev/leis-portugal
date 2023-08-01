@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-09-01 | Decreto Regulamentar Regional n.º 21/2021/A |
 | 2023-02-15 | Decreto Regulamentar Regional n.º 4/2023/A |
 | 2023-03-22 | Decreto Regulamentar Regional n.º 7/2023/A |
+| 2023-08-01 | Decreto Regulamentar Regional n.º 18/2023/A |
