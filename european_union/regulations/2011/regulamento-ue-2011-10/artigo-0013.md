@@ -2,7 +2,9 @@
 
 1. Num material ou objecto de matéria plástica multicamadas, a composição de cada camada de matéria plástica deve estar em conformidade com o disposto no presente regulamento.
 
-2. Em derrogação ao disposto no n.º 1, uma camada de plástico que não se encontre em contacto directo com os alimentos e esteja separada dos mesmos por uma barreira funcional pode:
+2.
+
+Em derrogação ao disposto no n.º 1, uma camada de plástico que não se encontre em contacto directo com os alimentos e esteja separada dos mesmos por uma barreira funcional pode:
 
 a) Não respeitar as restrições e especificações previstas no presente regulamento, excepto no que se refere ao cloreto de vinilo monómero, tal como estabelecido no anexo I; e/ou
 
@@ -10,9 +12,11 @@ b) Ser fabricada com substâncias que não constem da lista da União nem da lis
 
 3. As substâncias referidas no n.º 2, alínea b), não podem migrar para os alimentos ou os simuladores alimentares, em conformidade com o artigo 11.º, n.º 4. O limite de deteção estabelecido no artigo 11.º, n.º 4, segundo parágrafo, é aplicável a grupos de substâncias, desde que estejam estrutural e toxicologicamente relacionadas, incluindo isómeros ou substâncias com o mesmo grupo funcional relevante, ou a substâncias individuais que não estejam relacionadas, e inclui a eventual transferência proveniente das tintas de impressão ou dos revestimentos externos.
 
-4. As substâncias que não constam da lista da União nem da lista provisória referidas na alínea b) do n.º 2 não devem pertencer a nenhuma das seguintes categorias:
+4.
 
-a) Substâncias classificadas como «mutagénicas», «cancerígenas» ou «tóxicas para a reprodução», em conformidade com os critérios previstos nas secções 3.5, 3.6 e 3.7 do anexo I do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0004));
+As substâncias que não constam da lista da União nem da lista provisória referidas na alínea b) do n.º 2 não devem pertencer a nenhuma das seguintes categorias:
+
+a) Substâncias classificadas como «mutagénicas», «cancerígenas» ou «tóxicas para a reprodução», em conformidade com os critérios previstos nas secções 3.5, 3.6 e 3.7 do anexo I do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#E0004));
 
 b) Substâncias em nanoformas.
 

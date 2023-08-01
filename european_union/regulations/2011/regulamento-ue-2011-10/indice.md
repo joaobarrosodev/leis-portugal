@@ -136,33 +136,7 @@
 
 [2.1. Método de verificação](anexo-v/2-1-metodo-de-verificacao.md)
 
-[2.1.1. Preparação da amostra](anexo-v/2-1-1-preparacao-da-amostra.md)
-
-[2.1.2. Escolha do simulador alimentar](anexo-v/2-1-2-escolha-do-simulador-alimentar.md)
-
-[2.1.3. Condições de contacto ao usar simuladores alimentares](anexo-v/2-1-3-condicoes-de-contacto-ao-usar-simuladores-alimentares.md)
-
-[2.1.4. Condições específicas aplicáveis a tempos de contacto superiores a 30 dias, à temperatura ambiente ou a temperaturas inferiores](anexo-v/2-1-4-condicoes-especificas-aplicaveis-a-tempos-de-contacto.md)
-
-[2.1.5. Condições específicas para a combinação entre tempos de contacto e temperaturas](anexo-v/2-1-5-condicoes-especificas-para-a-combinacao-entre-tempos-d.md)
-
-[2.1.6. Materiais e objetos reutilizáveis](anexo-v/2-1-6-materiais-e-objetos-reutilizaveis.md)
-
-[2.1.7. Análise das substâncias que migraram](anexo-v/2-1-7-analise-das-substancias-que-migraram.md)
-
-[2.1.8. Verificação da conformidade através da quantidade residual por área superficial em contacto com o alimento (QMA)](anexo-v/2-1-8-verificacao-da-conformidade-atraves-da-quantidade-resi.md)
-
 [2.2. Abordagens de determinação por aproximação](anexo-v/2-2-abordagens-de-determinacao-por-aproximacao.md)
-
-[2.2.1. Substituir a migração específica pela migração global](anexo-v/2-2-1-substituir-a-migracao-especifica-pela-migracao-global.md)
-
-[2.2.2. Quantidade residual](anexo-v/2-2-2-quantidade-residual.md)
-
-[2.2.3. Modelização da migração](anexo-v/2-2-3-modelizacao-da-migracao.md)
-
-[2.2.4. Substitutos de simuladores alimentares](anexo-v/2-2-4-substitutos-de-simuladores-alimentares.md)
-
-[2.2.5. Ensaio único para combinações sucessivas de tempo e temperatura](anexo-v/2-2-5-ensaio-unico-para-combinacoes-sucessivas-de-tempo-e-te.md)
 
 ### CAPÍTULO 3
 
@@ -172,17 +146,9 @@
 
 [3.2. Ensaios de migração global de substituição dos ensaios com o simulador alimentar D2](anexo-v/3-2-ensaios-de-migracao-global-de-substituicao-dos-ensaios-c.md)
 
-### 3.3. Verificação da conformidade
-
-[3.3.1. Materiais e objetos de uso único](anexo-v/3-3-1-materiais-e-objetos-de-uso-unico.md)
-
-[3.3.2. Materiais e objetos reutilizáveis](anexo-v/3-3-2-materiais-e-objetos-reutilizaveis.md)
+[3.3. Verificação da conformidade](anexo-v/3-3-verificacao-da-conformidade.md)
 
 [3.4. Abordagens de determinação por aproximação](anexo-v/3-4-abordagens-de-determinacao-por-aproximacao.md)
-
-[3.4.1. Quantidade residual](anexo-v/3-4-1-quantidade-residual.md)
-
-[3.4.2. Substitutos de simuladores alimentares](anexo-v/3-4-2-substitutos-de-simuladores-alimentares.md)
 
 ### CAPÍTULO 4
 
@@ -196,18 +162,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 384 de 29.12.2006, p. 75.
+> ([^1^](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 384 de 29.12.2006, p. 75.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 401 de 30.12.2006, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 401 de 30.12.2006, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 339 de 6.12.2006, p. 16.
+> ([^3^](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 339 de 6.12.2006, p. 16.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 353 de 31.12.2008, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 353 de 31.12.2008, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 372 de 31.12.1985, p. 14.
+> ([^5^](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 372 de 31.12.1985, p. 14.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0016)) Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição dos produtos químicos (REACH), que cria a Agência Europeia dos Produtos Químicos, que altera a Diretiva 1999/45/CE e revoga o Regulamento (CEE) n.º 793/93 do Conselho e o Regulamento (CE) n.º 1488/94 da Comissão, bem como a Diretiva 76/769/CEE do Conselho e as Diretivas 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE da Comissão (JO L 396 de 30.12.2006, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#src.E0017)) Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição dos produtos químicos (REACH), que cria a Agência Europeia dos Produtos Químicos, que altera a Diretiva 1999/45/CE e revoga o Regulamento (CEE) n.º 793/93 do Conselho e o Regulamento (CE) n.º 1488/94 da Comissão, bem como a Diretiva 76/769/CEE do Conselho e as Diretivas 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE da Comissão (JO L 396 de 30.12.2006, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0018)) Quando são aplicadas estas condições de ensaio acelerado, a amostra de ensaio não deve sofrer quaisquer alterações físicas ou outras em comparação com as condições reais de utilização, incluindo uma transição de fase do material.
+> ([^7^](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#src.E0019)) Quando são aplicadas estas condições de ensaio acelerado, a amostra de ensaio não deve sofrer quaisquer alterações físicas ou outras em comparação com as condições reais de utilização, incluindo uma transição de fase do material.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0019)) Regulamento (UE) 2017/625 do Parlamento Europeu e do Conselho, de 15 de março de 2017, relativo aos controlos oficiais e outras atividades oficiais que visam assegurar a aplicação da legislação em matéria de géneros alimentícios e alimentos para animais e das regras sobre saúde e bem-estar animal, fitossanidade e produtos fitofarmacêuticos, que altera os Regulamentos (CE) n.º 999/2001, (CE) n.º 396/2005, (CE) n.º 1069/2009, (CE) n.º 1107/2009, (UE) n.º 1151/2012, (UE) n.º 652/2014, (UE) 2016/429 e (UE) 2016/2031 do Parlamento Europeu e do Conselho, os Regulamentos (CE) n.º 1/2005 e (CE) n.º 1099/2009 do Conselho, e as Diretivas 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE e 2008/120/CE do Conselho, e que revoga os Regulamentos (CE) n.º 854/2004 e (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, as Diretivas 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE do Conselho e a Decisão 92/438/CEE do Conselho (Regulamento sobre os controlos oficiais) (JO L 95 de 7.4.2017, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#src.E0020)) Regulamento (UE) 2017/625 do Parlamento Europeu e do Conselho, de 15 de março de 2017, relativo aos controlos oficiais e outras atividades oficiais que visam assegurar a aplicação da legislação em matéria de géneros alimentícios e alimentos para animais e das regras sobre saúde e bem-estar animal, fitossanidade e produtos fitofarmacêuticos, que altera os Regulamentos (CE) n.º 999/2001, (CE) n.º 396/2005, (CE) n.º 1069/2009, (CE) n.º 1107/2009, (UE) n.º 1151/2012, (UE) n.º 652/2014, (UE) 2016/429 e (UE) 2016/2031 do Parlamento Europeu e do Conselho, os Regulamentos (CE) n.º 1/2005 e (CE) n.º 1099/2009 do Conselho, e as Diretivas 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE e 2008/120/CE do Conselho, e que revoga os Regulamentos (CE) n.º 854/2004 e (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, as Diretivas 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE do Conselho e a Decisão 92/438/CEE do Conselho (Regulamento sobre os controlos oficiais) (JO L 95 de 7.4.2017, p. 1).

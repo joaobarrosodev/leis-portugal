@@ -21,7 +21,9 @@ Coluna 4 (Especificação da restrição de grupo): indicação da substância c
 | 4 | 212 435 | 15 | expresso como caprolactama |
 | 5 | 137 472 | 3 | expresso como a soma das substâncias |
 | 6 | 412 512 513 588 | 1 | expresso como iodo |
-| 7 | 19 20 | 1,2 | expresso como amina terciária |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R1442) |  |  |  |
+| 7 | 19 20 1081 | 1,2 | expresso como amina terciária |
+| [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |
 | 8 | 317 318 319 359 431 464 | 6 | expresso como a soma das substâncias |
 | 9 | 650 695 697 698 726 | 0,18 | expresso como estanho |
 | 10 | 28 29 30 31 32 33 466 582 618 619 620 646 676 736 | 0,006 | expresso como estanho |
@@ -45,7 +47,9 @@ Coluna 4 (Especificação da restrição de grupo): indicação da substância c
 | 23 | 150 156 181 183 184 355 370 374 439 440 447 457 482 | 6 | expresso como ácido metacrílico |
 | 24 | 756 758 | 5 | expresso como a soma das substâncias |
 | 25 | 720 747 | 0,05 | soma de tris(iso-octil-mercaptoacetato) de mono-n-dodecilestanho, bis(iso-octil-mercaptoacetato) de di-n-dodecilestanho, tricloreto de mono-dodecilestanho e dicloreto de di-dodecilestanho) expresso como a soma de cloreto de mono e di-dodecilestanho |
-| 26 | 728 729 | 9 | expresso como a soma das substâncias |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R1442) |  |  |  |
+| 26 | 728 729 | 1,8 | expresso como a soma das substâncias |
+| [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |
 | 27 | 188 291 | 5 | expresso como ácido isoftálico |
 | 28 | 191 192 785 | 7,5 | expresso como ácido tereftálico |
 | 29 | 342 672 | 0,05 | expresso como a soma de ácido 6-hidroxi-hexanóico e caprolactona |
@@ -53,11 +57,16 @@ Coluna 4 (Especificação da restrição de grupo): indicação da substância c
 | 30 | 254 344 672 | 5 | expresso como 1,4-butanodiol |
 | [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |
 | 31 | 73 797 | 30 | expresso como a soma das substâncias |
-| 32 | 8 72 73 138 140 157 159 207 242 283 532 670 728 729 775 783 797 798 810 815 | 60 | expresso como a soma das substâncias |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R1442) |  |  |  |
+| 32 | 8 72 73 138 140 157 159 207 242 283 532 670 728 729 775 783 797 798 810 815 1078 1085* | 60 | expresso como a soma das substâncias (plastificantes) * O ftalato de di-isobutilo, MCA n.º 1085, com os sinónimos benzeno-1,2-dicarboxilato de 1,2-bis(2-metilpropilo) ou «DIBP» e o número CAS 84-69-5, não consta como substância autorizada no quadro 1. No entanto, pode ocorrer juntamente com outros ftalatos em consequência da sua utilização como auxiliar de polimerização e é incluído nas restrições de grupo com a atribuição MCA n.º 1085. |
 | [▼M3](http://publications.europa.eu/resource/celex/32012R1183) |  |  |  |
 | 33 | 180 874 | ND | expresso como eugenol |
 | [▼M4](http://publications.europa.eu/resource/celex/32014R0202) |  |  |  |
 | 34 | 421 988 | 0,05 | Expresso como 1,3-benzenodimetanamina |
 | [▼M12](http://publications.europa.eu/resource/celex/32019R0037) |  |  |  |
 | 35 | 467 744 1059 | 0,05 | expresso como ácido crotónico |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R1442) |  |  |  |
+| 36 | 157 159 283 1085* | 0,6 | soma de ftalato de dibutilo (DBP), ftalato de di-isobutilo (DIBP), ftalato de benzilbutilo (BBP) e ftalato de bis(2-etil-hexilo) (DEHP), expressa em equivalentes de DEHP, utilizando a seguinte equação: DBP*5 + DIBP*4 + BBP*0,1 + DEHP*1. * Ver observação sobre o MCA n.º 1085 na linha 32. |
+| 37 | 793 1080 | 0,05 | expresso como a soma de trietanolamina e do produto de adição com cloridrato, expresso como trietanolamina |
+| 38 | 822 1080 | 0,002 | expresso como perclorato – aplica-se a nota 4 do quadro 3 |
 | [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |

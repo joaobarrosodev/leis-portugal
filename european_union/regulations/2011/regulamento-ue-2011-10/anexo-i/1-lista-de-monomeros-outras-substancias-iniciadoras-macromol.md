@@ -125,7 +125,8 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 93 | 95858 | — | Ceras, parafínicas, refinadas, derivadas de hidrocarbonetos petrolíferos ou sintéticos, viscosidade baixa | sim | não | não | 0,05 |  | Não utilizar para objectos em contacto com alimentos gordos para os quais é indicado o [**►M7**](http://publications.europa.eu/resource/celex/32016R1416) simulador alimentar D1 e/ou D2**◄**. Peso molecular médio não inferior a 350 Da. Viscosidade, a 100 °C, não inferior a 2,5 cSt (2,5 × 10^-6^ m^2^/s). Teor de hidrocarbonetos com número de átomos de carbono inferior a 25: não superior a 40 % (p/p). |  |
 | 94 | 95859 | — | Ceras, refinadas, derivadas de hidrocarbonetos petrolíferos ou sintéticos, viscosidade elevada | sim | não | não |  |  | Peso molecular médio não inferior a 500 Da. Viscosidade, a 100 °C, não inferior a 11 cSt (11 × 10^-6^ m^2^/s). Teor de hidrocarbonetos minerais com número de átomos de carbono inferior a 25: não superior a 5 % (p/p). |  |
 | 95 | 95883 | — | Óleos minerais brancos, parafínicos, derivados de hidrocarbonetos petrolíferos | sim | não | não |  |  | Peso molecular médio não inferior a 480 Da. Viscosidade, a 100 °C, não inferior a 8,5 cSt (8,5 × 10^-6^ m^2^/s). Teor de hidrocarbonetos minerais com número de átomos de carbono inferior a 25: não superior a 5 % (p/p). |  |
-| 96 | 95920 | — | Serradura e fibras de madeira, não tratadas | sim | não | não |  |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R1442) ————— |  |  |  |  |  |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |  |  |  |  |  |  |  |
 | 97 | 72081/10 | — | Resinas de hidrocarbonetos de petróleo (hidrogenadas) | sim | não | não |  |  | As resinas hidrogenadas de hidrocarbonetos de petróleo são produzidas pela polimerização catalítica ou térmica de dienos e olefinas de tipo alifático, alicíclico e/ou arilalcenos monobenzénicos a partir de destilados do *cracking* de petróleo com um intervalo de ebulição não superior a 220 °C, bem como dos monómeros puros encontrados nestes fluxos de destilação, seguida de destilação, hidrogenação e transformação adicional. Propriedades: — Viscosidade: > 3 Pa.s a 120 °C. — Ponto de amolecimento: > 95 °C determinado pelo método ASTM E 28-67. — Índice de bromo: < 40 (ASTM D1159). — Cor de uma solução a 50 % em tolueno: < 11 na escala de Gardner. — Monómero aromático residual ≤ 50 ppm. |  |
 | 98 | 17260 | 0000050-00-0 | Formaldeído | sim | sim | não |  | (15) |  |  |
 | 54880 |  |  |  |  |  |  |  |  |  |  |
@@ -161,8 +162,8 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 81882 |  |  |  |  |  |  |  |  |  |  |
 | 119 | 30295 | 0000067-64-1 | Acetona | sim | não | não |  |  |  |  |
 | 120 | 49540 | 0000067-68-5 | Sulfóxido de dimetilo | sim | não | não |  |  |  |  |
-| 121 | 24270 | 0000069-72-7 | Ácido salicílico | sim | sim | não |  |  |  |  |
-| 84640 |  |  |  |  |  |  |  |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R1442) ————— |  |  |  |  |  |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |  |  |  |  |  |  |  |
 | 122 | 23800 | 0000071-23-8 | 1-Propanol | não | sim | não |  |  |  |  |
 | 123 | 13840 | 0000071-36-3 | 1-Butanol | não | sim | não |  |  |  |  |
 | 124 | 22870 | 0000071-41-0 | 1-Pentanol | não | sim | não |  |  |  |  |
@@ -187,7 +188,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 141 | 13380 | 0000077-99-6 | 1,1,1-Trimetilolpropano | sim | sim | não | 6 |  |  |  |
 | 25600 |  |  |  |  |  |  |  |  |  |  |
 | 94960 |  |  |  |  |  |  |  |  |  |  |
-| 142 | 26305 | 0000078-08-0 | Viniltrietoxissilano | não | sim | não | 0,05 |  | A utilizar unicamente como agente de tratamento de superfície | [**►M8**](http://publications.europa.eu/resource/celex/32017R0752) (1)**◄** |
+| 142 | 26305 | 0000078-08-0 | Viniltrietoxissilano | não | sim | não | 0,05 |  | A utilizar unicamente como agente de tratamento de superfície | [**►M8**](http://publications.europa.eu/resource/celex/32017R0752) —**◄** |
 | 143 | 62450 | 0000078-78-4 | Isopentano | sim | não | não |  |  |  |  |
 | 144 | 19243 | 0000078-79-5 | 2-Metil-1,3-butadieno | não | sim | não | ND |  | 1 mg/kg no produto final |  |
 | 21640 |  |  |  |  |  |  |  |  |  |  |
@@ -199,7 +200,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 149 | 19990 | 0000079-39-0 | Metacrilamida | não | sim | não | ND |  |  |  |
 | 150 | 20020 | 0000079-41-4 | Ácido metacrílico | não | sim | não |  | (23) |  |  |
 | [▼M10](http://publications.europa.eu/resource/celex/32018R0213) |  |  |  |  |  |  |  |  |  |  |
-| 151 | 13480 | 0000080-05-7 | 2,2-Bis(4-hidroxifenil)propano | não | sim | não | 0,05 |  | Não utilizar no fabrico de biberões [(^6^)](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0011) de policarbonato para lactentes [(^7^)](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0012). Não utilizar no fabrico de copos ou garrafas de policarbonato que, devido às suas características à prova de fugas, são destinados a lactentes [(^9^)](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0014) e crianças pequenas [(^10^)](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0015). |  |
+| 151 | 13480 | 0000080-05-7 | 2,2-Bis(4-hidroxifenil)propano | não | sim | não | 0,05 |  | Não utilizar no fabrico de biberões [(^6^)](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#E0011) de policarbonato para lactentes [(^7^)](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#E0012). Não utilizar no fabrico de copos ou garrafas de policarbonato que, devido às suas características à prova de fugas, são destinados a lactentes [(^9^)](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#E0014) e crianças pequenas [(^10^)](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#E0015). |  |
 | 13607 |  |  |  |  |  |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |  |  |  |  |  |  |  |
 | 152 | 15610 | 0000080-07-9 | 4,4′-Diclorodifenilsulfona | não | sim | não | 0,05 |  |  |  |
@@ -208,10 +209,14 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 16090 |  |  |  |  |  |  |  |  |  |  |
 | 155 | 23470 | 0000080-56-8 | α-Pineno | não | sim | não |  |  |  |  |
 | 156 | 21130 | 0000080-62-6 | Metacrilato de metilo | não | sim | não |  | (23) |  |  |
-| 157 | 74880 | 0000084-74-2 | Ftalato de dibutilo | sim | não | não | 0,3 | (32) | A utilizar apenas como: a) Plastificante em materiais e objectos reutilizáveis que estejam em contacto com alimentos não gordos; b) Adjuvante tecnológico em poliolefinas em concentrações até 0,05 % no produto final | (7) |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R1442) |  |  |  |  |  |  |  |  |  |  |
+| 157 | 74880 | 0000084-74-2 | Ftalato de dibutilo («DBP») | sim | não | não | 0,12 | (32) (36) | A utilizar apenas como: a) Plastificante em materiais e objetos reutilizáveis que estejam em contacto com alimentos não gordos; b) Adjuvante tecnológico em poliolefinas em concentrações até 0,05 % (p/p) no produto final. | (7) |
+| [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |  |  |  |  |  |  |  |
 | 158 | 23380 | 0000085-44-9 | Anidrido ftálico | sim | sim | não |  |  |  |  |
 | 76320 |  |  |  |  |  |  |  |  |  |  |
-| 159 | 74560 | 0000085-68-7 | Ftalato de benzilbutilo | sim | não | não | 30 | (32) | A utilizar apenas como: a) Plastificante em materiais e objectos reutilizáveis; b) Plastificante em materiais e objectos de uso único que estejam em contacto com alimentos não gordos, exceptuando fórmulas para lactentes e fórmulas de transição, como definidas na Directiva 2006/141/CE, ou alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, como definidos na Directiva 2006/125/CE; c) Adjuvante tecnológico em concentrações até 0,1 % no produto final. | (7) |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R1442) |  |  |  |  |  |  |  |  |  |  |
+| 159 | 74560 | 0000085-68-7 | Ftalato de benzilbutilo («BBP») | sim | não | não | 6 | (32) (36) | A utilizar apenas como: a) Plastificante em materiais e objetos reutilizáveis; b) Plastificante em materiais e objetos de uso único que estejam em contacto com alimentos não gordos, excetuando fórmulas para lactentes e fórmulas de transição (^11^); c) Adjuvante tecnológico em concentrações até 0,1 % (p/p) no produto final. | (7) |
+| [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |  |  |  |  |  |  |  |
 | 160 | 84800 | 0000087-18-3 | Salicilato de 4-terc-butilfenilo | sim | não | sim | 12 |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32015R0174) |  |  |  |  |  |  |  |  |  |  |
 | 161 | 92160 | 000087-69-4 | Ácido L-(+)-tartárico | sim | não | não |  |  |  |  |
@@ -223,7 +228,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 74480 |  |  |  |  |  |  |  |  |  |  |
 | 166 | 24057 | 0000089-32-7 | Anidrido piromelítico | não | sim | não | 0,05 |  |  |  |
 | 167 | 25240 | 0000091-08-7 | 2,6-Di-isocianato de tolueno | não | sim | não |  | (17) | 1 mg/kg no produto final expresso como grupo isocianato (NCO) | (10) |
-| 168 | 13075 | 0000091-76-9 | 2,4-Diamino-6-fenil-1,3,5-triazina | não | sim | não | 5 |  |  | [**►M8**](http://publications.europa.eu/resource/celex/32017R0752) (1)**◄** |
+| 168 | 13075 | 0000091-76-9 | 2,4-Diamino-6-fenil-1,3,5-triazina | não | sim | não | 5 |  |  | [**►M8**](http://publications.europa.eu/resource/celex/32017R0752) —**◄** |
 | 15310 |  |  |  |  |  |  |  |  |  |  |
 | 169 | 16240 | 0000091-97-4 | 4,4′-Di-isocianato de 3,3′-dimetildifenilo | não | sim | não |  | (17) | 1 mg/kg no produto final expresso como grupo isocianato (NCO) | (10) |
 | 170 | 16000 | 0000092-88-6 | 4,4′-Di-hidroxibifenilo | não | sim | não | 6 |  |  |  |
@@ -261,7 +266,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 199 | 24073 | 0000101-90-6 | Éter diglicidílico do resorcinol | não | sim | não | ND |  | Não utilizar para objectos em contacto com alimentos gordos para os quais é indicado o [**►M7**](http://publications.europa.eu/resource/celex/32016R1416) simulador alimentar D1 e/ou D2**◄**. Apenas para contacto indirecto com os alimentos, por detrás de uma camada PET. | (8) |
 | 200 | 51680 | 0000102-08-9 | N,N′-Difeniltioureia | sim | não | sim | 3 |  |  |  |
 | 201 | 16540 | 0000102-09-0 | Carbonato de difenilo | não | sim | não | 0,05 |  |  |  |
-| 202 | 23070 | 0000102-39-6 | Ácido (1,3-fenilenodioxi)diacético | não | sim | não | 0,05 |  |  | [**►M8**](http://publications.europa.eu/resource/celex/32017R0752) (1)**◄** |
+| 202 | 23070 | 0000102-39-6 | Ácido (1,3-fenilenodioxi)diacético | não | sim | não | 0,05 |  |  | [**►M8**](http://publications.europa.eu/resource/celex/32017R0752) —**◄** |
 | 203 | 13323 | 0000102-40-9 | 1,3-Bis(2-hidroxietoxi)benzeno | não | sim | não | 0,05 |  |  |  |
 | 204 | 25180 | 0000102-60-3 | N,N,N′,N′-Tetrakis(2-hidroxipropil)etilenodiamina | sim | sim | não |  |  |  |  |
 | 92640 |  |  |  |  |  |  |  |  |  |  |
@@ -373,7 +378,9 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 280 | 73720 | 0000115-96-8 | Fosfato de tricloroetilo | sim | não | não | ND |  |  |  |
 | 281 | 25120 | 0000116-14-3 | Tetrafluoroetileno | não | sim | não | 0,05 |  |  |  |
 | 282 | 18430 | 0000116-15-4 | Hexafluoropropileno | não | sim | não | ND |  |  |  |
-| 283 | 74640 | 0000117-81-7 | Ftalato de bis(2-etil-hexilo) | sim | não | não | 1,5 | (32) | A utilizar apenas como: a) Plastificante em materiais e objectos reutilizáveis que estejam em contacto com alimentos não gordos; b) Adjuvante tecnológico em concentrações até 0,1 % no produto final. | (7) |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R1442) |  |  |  |  |  |  |  |  |  |  |
+| 283 | 74640 | 0000117-81-7 | Ftalato de bis(2-etil-hexilo) («DEHP») | sim | não | não | 0,6 | (32) (36) | A utilizar apenas como: a) Plastificante em materiais e objetos reutilizáveis que estejam em contacto com alimentos não gordos; b) Adjuvante tecnológico em concentrações até 0,1 % (p/p) no produto final. | (7) |
+| [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |  |  |  |  |  |  |  |
 | 284 | 84880 | 0000119-36-8 | Salicilato de metilo | sim | não | não | 30 |  |  |  |
 | 285 | 66480 | 0000119-47-1 | 2,2′-Metileno-bis(4-metil-6-terc-butilfenol) | sim | não | sim |  | (13) |  |  |
 | 286 | 38240 | 0000119-61-9 | Benzofenona | sim | não | sim | 0,6 |  |  |  |
@@ -504,7 +511,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 384 | 40000 | 0000991-84-4 | 2,4-Bis(octiltio)-6-(4-hidroxi-3,5-di-terc-butilanilino)-1,3,5-triazina | sim | não | sim | 30 |  |  |  |
 | 385 | 11530 | 0000999-61-1 | Acrilato de 2-hidroxipropilo | não | sim | não | 0,05 |  | LME expresso como a soma do acrilato de 2-hidroxipropilo e do acrilato de 2-hidroxi-isopropilo. Poderá conter até 25 % (m/m) de acrilato de 2-hidroxi-isopropilo (n.º CAS 002918-23-2) | (1) |
 | 386 | 55280 | 0001034-01-1 | Galato de octilo | sim | não | não |  | (20) |  |  |
-| 387 | 26155 | 0001072-63-5 | 1-Vinilimidazole | não | sim | não | 0,05 |  |  | [**►M8**](http://publications.europa.eu/resource/celex/32017R0752) (1)**◄** |
+| 387 | 26155 | 0001072-63-5 | 1-Vinilimidazole | não | sim | não | 0,05 |  |  | [**►M8**](http://publications.europa.eu/resource/celex/32017R0752) —**◄** |
 | 388 | 25080 | 0001120-36-1 | 1-Tetradeceno | não | sim | não | 0,05 |  |  |  |
 | 389 | 22360 | 0001141-38-4 | Ácido 2,6-naftalenodicarboxílico | não | sim | não | 5 |  |  |  |
 | 390 | 55200 | 0001166-52-5 | Galato de dodecilo | sim | não | não |  | (20) |  |  |
@@ -551,7 +558,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 423 | 22937 | 0001623-05-8 | Éter perfluoropropilperfluorovinílico | não | sim | não | 0,05 |  |  |  |
 | 424 | 15070 | 0001647-16-1 | 1,9-Decadieno | não | sim | não | 0,05 |  |  |  |
 | 425 | 10840 | 0001663-39-4 | Acrilato de terc-butilo | não | sim | não |  | (22) |  |  |
-| 426 | 13510 | 0001675-54-3 | Éter bis(2,3-epoxipropílico) de 2,2-bis(4-hidroxifenil)propano | não | sim | não |  |  | Em conformidade com o Regulamento (CE) n.º 1895/2005 [(^1^)](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0006) |  |
+| 426 | 13510 | 0001675-54-3 | Éter bis(2,3-epoxipropílico) de 2,2-bis(4-hidroxifenil)propano | não | sim | não |  |  | Em conformidade com o Regulamento (CE) n.º 1895/2005 [(^1^)](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#E0006) |  |
 | 13610 |  |  |  |  |  |  |  |  |  |  |
 | 427 | 18896 | 0001679-51-2 | 4-(Hidroximetil)-1-ciclo-hexeno | não | sim | não | 0,05 |  |  |  |
 | 428 | 95200 | 0001709-70-2 | 1,3,5-Trimetil-2,4,6-tris(3,5-di-terc-butil-4-hidroxibenzil)benzeno | sim | não | não |  |  |  |  |
@@ -594,7 +601,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 459 | 46870 | 0003135-18-0 | 3,5-Di-terc-butil-4-hidroxibenzilfosfonato de dioctadecilo | sim | não | não |  |  |  |  |
 | 460 | 14950 | 0003173-53-3 | Isocianato de ciclo-hexilo | não | sim | não |  | (17) | 1 mg/kg no produto final expresso como grupo isocianato (NCO) | (10) |
 | 461 | 22420 | 0003173-72-6 | 1,5-Di-isocianato de naftaleno | não | sim | não |  | (17) | 1 mg/kg no produto final expresso como grupo isocianato (NCO) | (10) |
-| 462 | 26170 | 0003195-78-6 | N-Vinil-N-metilacetamida | não | sim | não | 0,02 |  |  | [**►M8**](http://publications.europa.eu/resource/celex/32017R0752) (1)**◄** |
+| 462 | 26170 | 0003195-78-6 | N-Vinil-N-metilacetamida | não | sim | não | 0,02 |  |  | [**►M8**](http://publications.europa.eu/resource/celex/32017R0752) —**◄** |
 | 463 | 25840 | 0003290-92-4 | Trimetacrilato de 1,1,1-trimetilolpropano | não | sim | não | 0,05 |  |  |  |
 | 464 | 61280 | 0003293-97-8 | 2-Hidroxi-4-n-hexiloxibenzofenona | sim | não | sim |  | (8) |  |  |
 | 465 | 68040 | 0003333-62-8 | 7-[2H-Nafto-(1,2-D)triazol-2-il]-3-fenilcumarina | sim | não | não |  |  |  |  |
@@ -616,7 +623,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 478 | 60180 | 0004191-73-5 | 4-Hidroxibenzoato de isopropilo | sim | não | não |  |  |  |  |
 | 479 | 12970 | 0004196-95-6 | Anidrido azelaico | não | sim | não |  |  |  |  |
 | 480 | 46790 | 0004221-80-1 | 3,5-Di-terc-butil-4-hidroxibenzoato de 2,4-di-terc-butilfenilo | sim | não | não |  |  |  |  |
-| 481 | 13060 | 0004422-95-1 | Tricloreto do ácido 1,3,5-benzenotricarboxílico | não | sim | não | 0,05 |  | LME expresso como ácido 1,3,5-benzenotricarboxílico | [**►M8**](http://publications.europa.eu/resource/celex/32017R0752) (1)**◄** |
+| 481 | 13060 | 0004422-95-1 | Tricloreto do ácido 1,3,5-benzenotricarboxílico | não | sim | não | 0,05 |  | LME expresso como ácido 1,3,5-benzenotricarboxílico | [**►M8**](http://publications.europa.eu/resource/celex/32017R0752) —**◄** |
 | 482 | 21100 | 0004655-34-9 | Metacrilato de isopropilo | não | sim | não |  | (23) |  |  |
 | 483 | 68860 | 0004724-48-5 | Ácido n-octilfosfónico | sim | não | não | 0,05 |  |  |  |
 | 484 | 13395 | 0004767-03-7 | Ácido 2,2-Bis(hidroximetil)propiónico | não | sim | não | 0,05 |  |  | (1) |
@@ -639,7 +646,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 65020 |  |  |  |  |  |  |  |  |  |  |
 | 500 | 38560 | 0007128-64-5 | 2,5-Bis(5-terc-butil-2-benzoxazolil)tiofeno | sim | não | sim | 0,6 |  |  |  |
 | 501 | 34480 | — | Alumínio (fibras, flocos, pó) | sim | não | não |  |  |  |  |
-| 502 | 22778 | 0007456-68-0 | 4,4′-oxi-bis(benzenossulfonilazida) | não | sim | não | 0,05 |  |  | [**►M8**](http://publications.europa.eu/resource/celex/32017R0752) (1)**◄** |
+| 502 | 22778 | 0007456-68-0 | 4,4′-oxi-bis(benzenossulfonilazida) | não | sim | não | 0,05 |  |  | [**►M8**](http://publications.europa.eu/resource/celex/32017R0752) —**◄** |
 | 503 | 46080 | 0007585-39-9 | β-Dextrina | sim | não | não |  |  |  |  |
 | 504 | 86240 | 0007631-86-9 | Dióxido de silício | sim | não | não |  |  | Para o dióxido de silício sintético amorfo: as partículas primárias de 1 - 100 nm, agregadas até uma dimensão de 0,1 – 1 μm, podem formar aglomerados dentro da distribuição dimensional de 0,3 μm até à ordem dos mm. |  |
 | 505 | 86480 | 0007631-90-5 | Bissulfito de sódio | sim | não | não |  | (19) |  |  |
@@ -654,7 +661,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 512 | 81680 | 0007681-11-0 | Iodeto de potássio | sim | não | não |  | (6) |  |  |
 | 513 | 86800 | 0007681-82-5 | Iodeto de sódio | sim | não | não |  | (6) |  |  |
 | 514 | 91840 | 0007704-34-9 | Enxofre | sim | não | não |  |  |  |  |
-| 515 | 26360 | 0007732-18-5 | Água | sim | sim | não |  |  | Em conformidade com a Directiva 98/83/CE [(^2^)](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0007) |  |
+| 515 | 26360 | 0007732-18-5 | Água | sim | sim | não |  |  | Em conformidade com a Directiva 98/83/CE [(^2^)](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#E0007) |  |
 | 95855 |  |  |  |  |  |  |  |  |  |  |
 | 516 | 86960 | 0007757-83-7 | Sulfito de sódio | sim | não | não |  | (19) |  |  |
 | 517 | 81520 | 0007758-02-3 | Brometo de potássio | sim | não | não |  |  |  |  |
@@ -696,7 +703,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 549 | 80000 | 0009002-88-4 | Cera de polietileno | sim | não | não |  |  |  |  |
 | 550 | 81060 | 0009003-07-0 | Cera de polipropileno | sim | não | não |  |  |  |  |
 | 551 | 79920 | 0009003-11-6 0106392-12-5 | Poli(etileno propileno) glicol | sim | não | não |  |  |  |  |
-| 552 | 81500 | 0009003-39-8 | Polivinilpirrolidona | sim | não | não |  |  | A substância deve obedecer aos critérios de pureza previstos na Directiva 2008/84/CE [(^3^)](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0008) |  |
+| 552 | 81500 | 0009003-39-8 | Polivinilpirrolidona | sim | não | não |  |  | A substância deve obedecer aos critérios de pureza previstos na Directiva 2008/84/CE [(^3^)](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#E0008) |  |
 | 553 | 14500 | 0009004-34-6 | Celulose | sim | sim | não |  |  |  |  |
 | 43280 |  |  |  |  |  |  |  |  |  |  |
 | 554 | 43300 | 0009004-36-8 | Acetobutirato de celulose | sim | não | não |  |  |  |  |
@@ -814,7 +821,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 659 | 82800 | 0027194-74-7 | Monolaurato de 1,2-propilenoglicol | sim | não | não |  |  |  |  |
 | 660 | 47540 | 0027458-90-8 | Dissulfureto de di-terc-dodecilo | sim | não | sim | 0,05 |  |  |  |
 | 661 | 95360 | 0027676-62-6 | 1,3,5-Tris(3,5-di-terc-butil-4-hidroxibenzil)-1,3,5-triazina-2,4,6-(1H,3H,5H)-triona | sim | não | sim | 5 |  |  |  |
-| 662 | 25927 | 0027955-94-8 | 1,1,1-Tris(4-hidroxifenol)etano | não | sim | não | 0,005 |  | Para utilizar apenas em policarbonatos | [**►M8**](http://publications.europa.eu/resource/celex/32017R0752) (1)**◄** |
+| 662 | 25927 | 0027955-94-8 | 1,1,1-Tris(4-hidroxifenol)etano | não | sim | não | 0,005 |  | Para utilizar apenas em policarbonatos | [**►M8**](http://publications.europa.eu/resource/celex/32017R0752) —**◄** |
 | 663 | 64150 | 0028290-79-1 | Ácido linolénico | sim | não | não |  |  |  |  |
 | 664 | 95000 | 0028931-67-1 | Copolímero trimetacrilato de trimetilolpropano – metacrilato de metilo | sim | não | não |  |  |  |  |
 | 665 | 83120 | 0029013-28-3 | Monopalmitato de 1,2-propilenoglicol | sim | não | não |  |  |  |  |
@@ -868,7 +875,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 711 | 42000 | 0063438-80-2 | Tris(iso-octilo mercaptoacetato) de (2-carbobutoxietil)estanho | sim | não | sim | 30 |  |  |  |
 | 712 | 42960 | 0064147-40-6 | Óleo de rícino desidratado | sim | não | não |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32015R0174) |  |  |  |  |  |  |  |  |  |  |
-| 713 | 43480 | 0064365-11-3 | Carvão ativado | sim | não | não |  |  | A utilizar apenas em PET num máximo de 10 mg/kg de polímero. Mesmos requisitos de pureza que para o carvão vegetal (E 153) estabelecidos pelo Regulamento (UE) n.º 231/2012 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0009), à exceção do teor de cinzas que pode ir até 10 % (p/p). |  |
+| 713 | 43480 | 0064365-11-3 | Carvão ativado | sim | não | não |  |  | A utilizar apenas em PET num máximo de 10 mg/kg de polímero. Mesmos requisitos de pureza que para o carvão vegetal (E 153) estabelecidos pelo Regulamento (UE) n.º 231/2012 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#E0009), à exceção do teor de cinzas que pode ir até 10 % (p/p). |  |
 | 0007440-44-0 |  |  |  |  |  |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |  |  |  |  |  |  |  |
 | 714 | 84400 | 0064365-17-9 | Éster de colofónia hidrogenada com pentaeritritol | sim | não | não |  |  |  |  |
@@ -881,12 +888,14 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 721 | 46800 | 0067845-93-6 | 3,5-Di-terc-butil-4-hidroxibenzoato de hexadecilo | sim | não | não |  |  |  |  |
 | 722 | 17200 | 0068308-53-2 | Ácidos gordos de óleo de soja | não | sim | não |  |  |  |  |
 | 723 | 88880 | 0068412-29-3 | Amido hidrolisado | sim | não | não |  |  |  |  |
-| 724 | 24903 | 0068425-17-2 | Xaropes, amido hidrolisado, hidrogenados | não | sim | não |  |  | Em conformidade com os critérios de pureza relativos ao xarope de maltitol E 965 ii) previstos na Directiva 2008/60/CE [(^5^)](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0010) |  |
+| 724 | 24903 | 0068425-17-2 | Xaropes, amido hidrolisado, hidrogenados | não | sim | não |  |  | Em conformidade com os critérios de pureza relativos ao xarope de maltitol E 965 ii) previstos na Directiva 2008/60/CE [(^5^)](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#E0010) |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32015R0174) ————— |  |  |  |  |  |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |  |  |  |  |  |  |  |
 | 726 | 83599 | 0068442-12-6 | Produtos da reacção de oleato de 2-mercaptoetilo com diclorodimetilestanho, sulfureto de sódio e triclorometilestanho | sim | não | sim |  | (9) |  |  |
 | 727 | 43360 | 0068442-85-3 | Celulose regenerada | sim | não | não |  |  |  |  |
-| 728 | 75100 | 0068515-48-0 0028553-12-0 | Diésteres do ácido ftálico com álcoois primários ramificados, saturados em C8-C10, com mais de 60 % C9 | sim | não | não |  | (26) (32) | A utilizar apenas como: a) Plastificante em materiais e objectos reutilizáveis; b) Plastificante em materiais e objectos de uso único que estejam em contacto com alimentos não gordos, exceptuando fórmulas para lactentes e fórmulas de transição, como definidas na Directiva 2006/141/CE, ou alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, como definidos na Directiva 2006/125/CE; c) Adjuvante tecnológico em concentrações até 0,1 % no produto final. | (7) |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R1442) |  |  |  |  |  |  |  |  |  |  |
+| 728 | 75100 | 0068515-48-0 0028553-12-0 | Diésteres do ácido ftálico com álcoois primários ramificados, saturados em C8-C10, com mais de 60 % C9 («DINP») | sim | não | não |  | (26) (32) | A utilizar apenas como: a) Plastificante em materiais e objetos reutilizáveis; b) Plastificante em materiais e objetos de uso único que estejam em contacto com alimentos não gordos, excetuando fórmulas para lactentes e fórmulas de transição (^11^); c) Adjuvante tecnológico em concentrações até 0,1 % (p/p) no produto final. Não utilizar em combinação com as substâncias MCA n.^os^ 157, 159, 283 ou 1085. | (7) |
+| [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |  |  |  |  |  |  |  |
 | 729 | 75105 | 0068515-49-1 0026761-40-0 | Diésteres do ácido ftálico com álcoois primários, saturados em C9-C11, com mais de 90 % C10 | sim | não | não |  | (26) (32) | A utilizar apenas como: a) Plastificante em materiais e objectos reutilizáveis; b) Plastificante em materiais e objectos de uso único que estejam em contacto com alimentos não gordos, exceptuando fórmulas para lactentes e fórmulas de transição, como definidas na Directiva 2006/141/CE, ou alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, como definidos na Directiva 2006/125/CE; c) Adjuvante tecnológico em concentrações até 0,1 % no produto final. | (7) |
 | 730 | 66930 | 0068554-70-1 | Metilsilsesquioxano | sim | não | não |  |  | Monómero residual em metilsilsesquioxano: < 1 mg de metiltrimetoxissilano/kg de metilsilsesquioxano |  |
 | 731 | 18220 | 0068564-88-5 | Ácido N-heptilamino-undecanóico | não | sim | não | 0,05 |  |  | (2) |
@@ -944,7 +953,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 777 | 31542 | 0174254-23-0 | Telómero de acrilato de metilo com os ésteres alquílicos (C16-C18) de 1-dodecanotiol | sim | não | não |  |  | 0,5 % no produto final | (1) |
 | 778 | 71670 | 0178671-58-4 | Tetraquis(2-ciano-3,3-difenilacrilato) de pentaeritritol | sim | não | sim | 0,05 |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32016R1416) |  |  |  |  |  |  |  |  |  |  |
-| 779 | 39815 | 0182121-12-6 | 9,9-Bis(metoximetil)fluoreno | sim | não | sim | 0,05 |  |  | [**►M8**](http://publications.europa.eu/resource/celex/32017R0752) (2)**◄** |
+| 779 | 39815 | 0182121-12-6 | 9,9-Bis(metoximetil)fluoreno | sim | não | sim | 0,05 |  |  | [**►M8**](http://publications.europa.eu/resource/celex/32017R0752) —**◄** |
 | [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |  |  |  |  |  |  |  |
 | 780 | 81220 | 0192268-64-7 | Poli-[[6-[N-(2,2,6,6-tetrametil-4-piperidinil)-n-butilamino]-1,3,5-triazina-2,4-diil][2,2,6,6-tetrametil-4-piperidinil)imino]-1,6-hexanodiil[2,2,6,6-tetrametil-4-piperidinil)imino]]-α-[N,N,N′,N′-tetrabutil-N′-(2,2,6,6-tetrametil-4-piperidinil)-N′-[6-(2,2,6,6-tetrametil-4-piperidinilamino)-hexil][1,3,5-triazina-2,4,6-triamina]-ω- N,N,N′,N′-tetrabutil-1,3,5-triazina-2,4-diamina | sim | não | não | 5 |  |  |  |
 | 781 | 95265 | 0227099-60-7 | 1,3,5-Tris(4-benzoilfenil) benzeno | sim | não | não | 0,05 |  |  |  |
@@ -961,7 +970,8 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 790 | 80480 | 0090751-07-8 0082451-48-7 | Poli(6-morfolino-1,3,5-triazina-2,4-diil)-[(2,2,6,6-tetrametil-4-piperidil)imino)]-hexametileno-[(2,2,6,6-tetrametil-4-piperidil)imino)] | sim | não | não | 5 |  | Peso molecular médio não inferior a 2 400 Da. Teor residual de morfolina ≤ 30 mg/kg, de N,N′-bis(2,2,6,6-tetrametilpiperidin-4-il)hexano-1,6-diamina < 15 000 mg/kg, e de 2,4-dicloro-6-morfolino-1,3,5-triazina ≤ 20 mg/kg | (16) |
 | 791 | 92470 | 0106990-43-6 | N,N′,N″,N″-Tetraquis(4,6-bis(N-butil-(N-metil-2,2,6,6-tetrametilpiperidin-4-il)amino)triazin-2-il)-4,7-diazadecano-1,10-diamina | sim | não | não | 0,05 |  |  |  |
 | 792 | 92475 | 0203255-81-6 | 3,3′,5,5′-Tetraquis(terc-butil)-2,2′-di-hidroxibifenil, éster cíclico com ácido [3-(3-terc-butil-4-hidroxi-5-metilfenil)propil]oxifosfonoso | sim | não | sim | 5 |  | LME expresso como a soma das formas fosfito e fosfato da substância e dos produtos de hidrólise |  |
-| 793 | 94000 | 0000102-71-6 | Trietanolamina | sim | não | não | 0,05 |  | LME expresso como a soma de trietanolamina e do produto de adição com cloridrato, expresso como trietanolamina |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R1442) |  |  |  |  |  |  |  |  |  |  |
+| 793 | 94000 | 0000102-71-6 | Trietanolamina | sim | não | não |  | (37) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1282) |  |  |  |  |  |  |  |  |  |  |
 | 794 | 18117 | 0000079-14-1 | Ácido glicólico | não | sim | não |  |  | A utilizar apenas no fabrico de ácido poliglicólico (PGA) para i) contacto indirecto com os alimentos, por detrás de poliésteres como tereftalato de polietileno (PET) ou ácido poliláctico (PLA) e ii) contacto directo com os alimentos de uma mistura de PGA até 3 % (p/p) em PET ou PLA. |  |
 | [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |  |  |  |  |  |  |  |
@@ -1000,8 +1010,8 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 819 | 68110 | — | Ácido neodecanóico, sais | sim | não | não | 0,05 |  | Não utilizar em polímeros que estejam em contacto com alimentos gordos. Não utilizar para objectos em contacto com alimentos gordos para os quais é indicado o [**►M7**](http://publications.europa.eu/resource/celex/32016R1416) simulador alimentar D1 e/ou D2**◄**. LME expresso como ácido neodecanóico |  |
 | 820 | 76420 | — | Ácido pimélico, sais | sim | não | não |  |  |  |  |
 | 821 | 90810 | — | Ácido estearoíl-2-láctico, sais | sim | não | não |  |  |  |  |
-| [▼M11](http://publications.europa.eu/resource/celex/32018R0831) |  |  |  |  |  |  |  |  |  |  |
-| 822 | 71938 |  | Ácido perclórico, sais | sim | não | não | 0,002 |  |  | (4) |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R1442) |  |  |  |  |  |  |  |  |  |  |
+| 822 | 71983 | 14797-73-0 | Ácido perclórico, sais (perclorato) | sim | não | não |  | (38) |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |  |  |  |  |  |  |  |
 | 823 | 24889 | — | Ácido 5-sulfoisoftálico, sais | não | sim | não | 5 |  |  |  |
 | 854 | 71943 | 0329238-24-6 | Ácido perfluoro-acético substituído na posição alfa com o copolímero de perfluoro-1,2-propileno-glicol e perfluoro-1,1-etileno-glicol tendo como terminações grupos cloro-hexafluoropropiloxi | sim | não | não |  |  | A utilizar apenas em concentrações até 0,5 % (p/p) na polimerização de fluoropolímeros que são processados a temperaturas iguais ou superiores a 340 °C e se destinam a ser utilizados em objectos reutilizáveis. |  |
@@ -1059,7 +1069,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 895 | 47060 | 0171090-93-0 | Ácido propanóico, 3-(3,5-di-terc-butil-4-hidroxifenil), ésteres de álcoois de cadeia linear e ramificada C13-C15 | sim | não | não | 0,05 |  | A utilizar apenas em poliolefinas em contacto com alimentos que não sejam gordos, nem de teor de álcool elevado nem produtos lácteos. |  |
 | 896 | 71958 | 0958445-44-8 | Sal de amónio de 3H-perfluoro-3-[(3-metoxi-propoxi)ácido propanóico] | sim | não | não |  |  | A utilizar apenas na polimerização de fluoropolímeros quando: — processados a temperaturas superiores a 280 °C durante, pelo menos, 10 minutos, — processados a temperaturas superiores a 190 °C até 30 % p/p para serem utilizados nas misturas com polímeros de polioximetileno e destinados a objectos reutilizáveis. |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32012R1183) |  |  |  |  |  |  |  |  |  |  |
-| 902 |  | 0000128-44-9 | 1,1-Dióxido de 1,2-benzisotiazol-3(2H)-ona, sal de sódio | sim | não | não |  |  | A substância deve obedecer aos critérios de pureza específicos previstos no Regulamento (UE) n.º 231/2012 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0009) |  |
+| 902 |  | 0000128-44-9 | 1,1-Dióxido de 1,2-benzisotiazol-3(2H)-ona, sal de sódio | sim | não | não |  |  | A substância deve obedecer aos critérios de pureza específicos previstos no Regulamento (UE) n.º 231/2012 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#E0009) |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32015R0174) |  |  |  |  |  |  |  |  |  |  |
 | 903 |  | 37486-69-4 | 2H-perfluoro-[(5,8,11,14-tetrametil)-tetraetilenoglicol, éter etílico e propílico] | sim | não | não |  |  | A utilizar apenas como adjuvante de polimerização na produção de fluoropolímeros destinados a: a) materiais e objetos reutilizáveis ou de uso único quando sinterizados ou transformados (não sinterizados) a temperatura igual ou superior a 360°C durante, pelo menos, 10 minutos ou a temperaturas superiores por períodos proporcionalmente mais reduzidos; b) materiais e objetos reutilizáveis quando transformados (não sinterizados) a temperaturas entre 300°C e 360°C durante, pelo menos, 10 minutos. |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1282) |  |  |  |  |  |  |  |  |  |  |
@@ -1080,8 +1090,9 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 988 |  | 3634-83-1 | 1,3-Bis(isocianatometil)benzeno | não | sim | não |  | (34) | LME(T) aplica-se à migração do seu produto de hidrólise, 1,3-benzenodimetanamina A utilizar apenas como comonómero no fabrico de uma camada intermédia de um revestimento de uma película polimérica de poli(tereftalato de etileno) numa película multicamadas |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32015R0174) |  |  |  |  |  |  |  |  |  |  |
 | 998 |  |  | Copolímero de (butadieno, acrilato de etilo, metacrilato de metilo, estireno) não reticulado, em nanoformas | sim | não | não |  |  | A utilizar apenas como partículas em PVC não plastificado até um teor de 10 % p/p em contacto com todos os tipos de alimentos à temperatura ambiente ou inferior, incluindo a armazenagem de longo prazo. Quando usado em conjunto com a substância MCA n.º 859 e/ou com a substância MCA n.º 1043, a restrição de 10 % p/p aplica-se à soma das substâncias. O diâmetro das partículas deve ser > 20 nm, e, para pelo menos 95 % em número, deve ser > 40 nm. |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R1442) |  |  |  |  |  |  |  |  |  |  |
+| 1007 |  | 976-56-7 | [[3,5-Bis(1,1-dimetiletil)-4-hidroxifenil]metil]fosfonato de dietilo | não | sim | não |  |  | A utilizar apenas até 0,2 % (p/p) com base no peso final do polímero no processo de polimerização para o fabrico de poli(tereftalato de etileno) (PET) e de poli(2,5-furanodicarboxilato de etileno) (PEF). |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32017R0752) |  |  |  |  |  |  |  |  |  |  |
-| 1007 |  | 976-56-7 | [[3,5-Bis(1,1-dimetiletil)-4-hidroxifenil]metil]fosfonato de dietilo | não | sim | não |  |  | A utilizar apenas até 0,2 % p/p com base no peso final do polímero no processo de polimerização para o fabrico de poli(tereftalato de etileno) (PET). |  |
 | 1016 |  |  | Copolímero de (ácido metacrílico, acrilato de etilo, acrilato de n-butilo, metacrilato de metilo e butadieno) em nanoforma | sim | não | não |  |  | A utilizar apenas até: a) 10 % p/p em PVC não plastificado; b) 15 % p/p em PLA não plastificado; O material final deve ser utilizado à temperatura ambiente ou inferior. |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32015R0174) |  |  |  |  |  |  |  |  |  |  |
 | 1017 |  | 25618-55-7 | Poliglicerol | sim | não | não |  |  | Deve ser transformado em condições que evitem a decomposição da substância e até uma temperatura máxima de 275°C. |  |
@@ -1102,8 +1113,8 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 1053 |  |  | Ácidos gordos, C16–18 saturados, ésteres de dipentaeritritol | sim | não | não |  |  | A utilizar apenas quando produzido a partir de um precursor de ácido gordo obtido a partir de óleos e gorduras alimentares. |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32017R0752) |  |  |  |  |  |  |  |  |  |  |
 | 1055 |  | 7695-91-2 58-95-7 | Acetato de α-tocoferol | sim | não | não |  |  | A utilizar apenas como antioxidante em poliolefinas. | (24) |
-| [▼M14](http://publications.europa.eu/resource/celex/32019R1338) |  |  |  |  |  |  |  |  |  |  |
-| 1059 |  | 147398-31-0 | Poli((R)-3-hidroxibutirato-co-(R)-3-hidroxi-hexanoato) | não | sim | não |  | (35) | A utilizar apenas isoladamente ou numa mistura com outros polímeros em contacto com todos os alimentos em condições de contacto de até 6 meses e/ou 6 meses ou mais, à temperatura ambiente ou a uma temperatura inferior, incluindo fases de enchimento a quente ou de aquecimento breve. A migração de todos os oligómeros com peso molecular inferior a 1 000 Da não deve exceder 5,0 mg/kg de alimento. | (23) |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R1442) |  |  |  |  |  |  |  |  |  |  |
+| 1059 |  | 147398-31-0 | Poli((*R*)-3-hidroxibutirato-co-(*R*)-3-hidroxi-hexanoato) («PHBH») | não | sim | não |  | (35) | A substância é uma macromolécula obtida por fermentação microbiana. A utilizar apenas em condições de temperatura que não excedam as condições definidas no ponto 2.1.4, alínea d), do anexo V. A migração de todos os oligómeros com peso molecular inferior a 1 000 Da não deve exceder 5,0 mg/kg de alimento. | (23) |
 | [▼M8](http://publications.europa.eu/resource/celex/32017R0752) |  |  |  |  |  |  |  |  |  |  |
 | 1060 |  |  | Cascas de sementes de girassol trituradas | sim | não | não |  |  | A utilizar apenas à temperatura ambiente ou inferior, em contacto com alimentos para os quais o quadro 2 do anexo III atribui o simulador alimentar E. As cascas de sementes devem ser obtidas a partir de sementes de girassol próprias para consumo humano. A temperatura de transformação do plástico que contém o aditivo não deve exceder os 240 °C. |  |
 | [▼M9](http://publications.europa.eu/resource/celex/32018R0079) |  |  |  |  |  |  |  |  |  |  |
@@ -1124,7 +1135,15 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 1069 |  | 75-28-5 | Isobutano | sim | não | não |  |  | A utilizar apenas como agente de expansão. |  |
 | [▼M15](http://publications.europa.eu/resource/celex/32020R1245) |  |  |  |  |  |  |  |  |  |  |
 | 1075 |  |  | Argila de montemorilonite alterada pelo brometo de hexadeciltrimetilamónio | sim | não | não |  |  | Unicamente para utilização como aditivo até 4,0 % p/p em plásticos de ácido poliláctico destinados a armazenagem de água a longo prazo à temperatura ambiente ou inferior. Pode formar plaquetas em nanoforma de tamanho inferior a 100 nm numa ou em duas dimensões. Tais plaquetas devem estar orientadas paralelamente à superfície do polímero e devem estar completamente integradas no polímero. |  |
-| 1076 |  | 1227937-46-3 | Ácido fosforoso, éster trifenílico, polímero com alfa-hidro-omega-hidroxipoli[oxi(metil-1,2-etanodiilo)], éster alquílico C10-16 | sim | não | não | 0,05 |  | A utilizar apenas como aditivo até 0,2 % p/p em materiais e objetos de poliestireno de alto impacto destinados a entrar em contacto com os alimentos à temperatura ambiente e inferior, incluindo o enchimento a quente e/ou o aquecimento até 100 °C durante 2 horas, no máximo. Não deve ser utilizado em contacto com alimentos para os quais o simulador C e/ou D1 são atribuídos no anexo III. |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R1442) |  |  |  |  |  |  |  |  |  |  |
+| 1076 |  | 1227937-46-3 | Ácido fosforoso, éster trifenílico, polímero com alfa-hidro-omega-hidroxipoli[oxi(metil-1,2-etanodi-ilo)], ésteres alquílicos C10-16 | sim | não | não | 0,05 |  | A utilizar apenas como: a) Aditivo até 0,2 % p/p em materiais e objetos de poliestireno de alto impacto destinados a entrar em contacto com os alimentos à temperatura ambiente e inferior, incluindo o enchimento a quente e/ou o aquecimento até 100 °C durante 2 horas, no máximo. Não deve ser utilizado em contacto com alimentos para os quais o simulador C e/ou D1 são atribuídos no anexo III; b) Aditivo até 0,025 % p/p em materiais de acrilonitrilo-butadieno-estireno (ABS) destinados a utilização à temperatura ambiente ou inferior. |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32020R1245) |  |  |  |  |  |  |  |  |  |  |
 | 1077 |  |  | Dióxido de titânio tratado à superfície com alumina modificada com fluoretos | sim | não | não |  |  | A utilizar apenas até 25,0 % p/p, incluindo em nanoforma. | 29 |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R1442) |  |  |  |  |  |  |  |  |  |  |
+| 1078 |  | 3319-31-1 | Benzeno-1,2,4-tricarboxilato de tris(2-etil-hexilo) | sim | não | não | 1 | (32) | A utilizar apenas como plastificante no fabrico de poli(cloreto de vinilo) flexível. Não utilizar em contacto com alimentos para lactentes [(^11^)](http://publications.europa.eu/resource/cellar/25d63bce-484e-11ee-aeff-01aa75ed71a1.0019.03/DOC_1#E0016). |  |
+| 1080 |  | 156157-97-0 | Dímero de (trietanolamina-perclorato, sal de sódio) | sim | não | não |  | (37) (38) | A utilizar apenas em poli(cloreto de vinilo) rígido em contacto com alimentos incluídos na categoria de alimentos com o número de referência 01.01.ª no quadro 2 do anexo III. |  |
+| 1081 |  | — | *N*,*N*-bis(2-hidroxietil)estearilamina parcialmente esterificada com ácidos gordos C16/C18 saturados | sim | não | não |  | (7) | A utilizar apenas até 2 % (p/p) em materiais e objetos de matéria plástica destinados à embalagem, por operadores de empresas do setor alimentar, de alimentos secos para os quais é atribuído o simulador E no quadro 2 do anexo III. | (30) |
+| 1082 |  | 52628-03-2 | Mistura de ésteres de ácido fosfórico com metacrilato de 2-hidroxietilo | não | sim | não | 0,05 |  | A utilizar apenas até 0,35 % (p/p) para o fabrico de polimetilmetacrilato. LME expresso como a soma dos mono, di e triésteres do ácido fosfórico e dos mono, di, tri e tetraésteres do ácido difosfórico. |  |
+| 1083 |  | 2421-28-5 | Dianidrido benzofenona-3,3’,4,4’-tetracarboxílico (“BTDA”) | não | sim | não | 0,05 |  | A utilizar apenas até 43 % (p/p) como comonómero na produção de poli-imidas para utilização em contacto com alimentos para os quais só são estão previstos os simuladores B e/ou D2 no quadro 2 do anexo III, a temperaturas até 250 °C. |  |
 | [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |  |  |  |  |  |  |  |
-| (^1^)JO L 302 de 19.11.2005, p. 28. (^2^)JO L 330 de 5.12.1998, p. 32. (^3^)JO L 253 de 20.9.2008, p. 1. (^4^)Regulamento (UE) n.º 231/2012 da Comissão, de 9 de março de 2012, que estabelece especificações para os aditivos alimentares enumerados nos anexos II e III do Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho (JO L 83 de 22.3.2012, p. 1). (^5^)JO L 158 de 18.6.2008, p. 17. (^6^)Esta restrição é aplicável a partir de 1 de maio de 2011 no que diz respeito ao fabrico e a partir de 1 de junho de 2011 no que diz respeito à colocação no mercado e à importação para a União. (^7^)Lactentes em conformidade com a definição constante do artigo 2.º, n.o 2, alínea a), do Regulamento (UE) n.º 609/2013 do Parlamento Europeu e do Conselho, de 12 de junho de 2013, relativo aos alimentos para lactentes e crianças pequenas, aos alimentos destinados a fins medicinais específicos e aos substitutos integrais da dieta para controlo do peso e que revoga a Diretiva 92/52/CEE do Conselho, as Diretivas 96/8/CE, 1999/21/CE, 2006/125/CE e 2006/141/CE da Comissão, a Diretiva 2009/39/CE do Parlamento Europeu e do Conselho e os Regulamentos (CE) n.º 41/2009 e (CE) n.º 953/2009 da Comissão (JO L 181 de 29.6.2013, p. 35). (^8^)JO L 83 de 22.3.2012, p. 1. (^9^)Lactentes em conformidade com a definição constante do artigo 2.º, n.º 2, alínea a), do Regulamento (UE) n.º 609/2013. (^10^)Crianças pequenas em conformidade com a definição constante do artigo 2.º, n.º 2, alínea b), do Regulamento (UE) n.º 609/2013. |  |  |  |  |  |  |  |  |  |  |
+| (^1^) JO L 302 de 19.11.2005, p. 28. (^2^) JO L 330 de 5.12.1998, p. 32. (^3^) JO L 253 de 20.9.2008, p. 1. [**►M6**](http://publications.europa.eu/resource/celex/32015R0174) (^4^) Regulamento (UE) n.º 231/2012 da Comissão, de 9 de março de 2012, que estabelece especificações para os aditivos alimentares enumerados nos anexos II e III do Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho (JO L 83 de 22.3.2012, p. 1). **◄** (^5^) JO L 158 de 18.6.2008, p. 17. [**►M1**](http://publications.europa.eu/resource/celex/32011R0321) (^6^) Esta restrição é aplicável a partir de 1 de maio de 2011 no que diz respeito ao fabrico e a partir de 1 de junho de 2011 no que diz respeito à colocação no mercado e à importação para a União. (^7^) Lactentes em conformidade com a definição constante do artigo 2.º, n.o 2, alínea a), do Regulamento (UE) n.º 609/2013 do Parlamento Europeu e do Conselho, de 12 de junho de 2013, relativo aos alimentos para lactentes e crianças pequenas, aos alimentos destinados a fins medicinais específicos e aos substitutos integrais da dieta para controlo do peso e que revoga a Diretiva 92/52/CEE do Conselho, as Diretivas 96/8/CE, 1999/21/CE, 2006/125/CE e 2006/141/CE da Comissão, a Diretiva 2009/39/CE do Parlamento Europeu e do Conselho e os Regulamentos (CE) n.º 41/2009 e (CE) n.º 953/2009 da Comissão (JO L 181 de 29.6.2013, p. 35). **◄** [**►M3**](http://publications.europa.eu/resource/celex/32012R1183) (^8^) JO L 83 de 22.3.2012, p. 1. **◄** [**►M10**](http://publications.europa.eu/resource/celex/32018R0213) (^9^) Lactentes em conformidade com a definição constante do artigo 2.º, n.º 2, alínea a), do Regulamento (UE) n.º 609/2013. (^10^) Crianças pequenas em conformidade com a definição constante do artigo 2.º, n.º 2, alínea b), do Regulamento (UE) n.º 609/2013. **◄** (^11^) Lactentes, fórmulas para lactentes e fórmulas de transição, em conformidade com a definição constante do artigo 2.º, n.º 2, do Regulamento (UE) n.º 609/2013 do Parlamento Europeu e do Conselho, de 12 de junho de 2013, relativo aos alimentos para lactentes e crianças pequenas, aos alimentos destinados a fins medicinais específicos e aos substitutos integrais da dieta para controlo do peso e que revoga a Diretiva 92/52/CEE do Conselho, as Diretivas 96/8/CE, 1999/21/CE, 2006/125/CE e 2006/141/CE da Comissão, a Diretiva 2009/39/CE do Parlamento Europeu e do Conselho e os Regulamentos (CE) n.º 41/2009 e (CE) n.º 953/2009 da Comissão (JO L 181 de 29.6.2013, p. 35). |  |  |  |  |  |  |  |  |  |  |
