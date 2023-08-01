@@ -58,6 +58,8 @@
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Estrutura da carreira de técnico de espaços verdes](anexo-i/anexo.md)
 
 [Anexo II — Posições remuneratórias complementares](anexo-ii/anexo.md)
