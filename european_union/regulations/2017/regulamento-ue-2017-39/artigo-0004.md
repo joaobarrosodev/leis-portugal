@@ -2,6 +2,8 @@
 
 1. Os Estados-Membros devem determinar a forma, o teor e a frequência dos pedidos de ajuda em conformidade com a sua estratégia e as normas estabelecidas nos n.^os^ 2 a 6.
 
+1-A. Os requerentes de ajuda devem apresentar um pedido de ajuda, incluindo nos casos em que tenha sido pago um adiantamento, para solicitar o reembolso das despesas efetuadas na execução das atividades no âmbito do regime de distribuição nas escolas. O pedido de ajuda só pode ser apresentado após a execução integral das atividades a que diz respeito.
+
 2.
 
 Os pedidos de ajuda relativos ao fornecimento e à distribuição de produtos devem conter, pelo menos, as seguintes informações:
@@ -11,6 +13,8 @@ a) Quantidades de produtos distribuídos, por grupos de produtos, em conformidad
 b) Identificação do requerente, e nome e endereço, ou número de identificação único, do estabelecimento de ensino ou da autoridade educativa a que essas quantidades foram distribuídas;
 
 c) Número de crianças matriculadas no estabelecimento de ensino no início do ano letivo com direito a receber os produtos abrangidos pelo regime de distribuição nas escolas no período a que se refere o pedido de ajuda.
+
+2-A. Caso tenha sido pago um adiantamento, o pedido de ajuda deve incluir informações sobre o montante do mesmo.
 
 3. Os pedidos de ajuda relativos ao fornecimento e à distribuição de produtos, assim como as medidas educativas de acompanhamento, podem abranger períodos de duas semanas ou o ano escolar completo.
 
@@ -28,12 +32,8 @@ Se o prazo for excedido em mais de 60 dias, a ajuda deve ainda ser reduzida de 1
 
 6.
 
-[**►M3**](http://publications.europa.eu/resource/celex/32022R0246) Os Estados-Membros devem indicar os documentos a apresentar em apoio dos pedidos de ajuda. Os montantes indicados nos pedidos de ajuda devem ser corroborados por documentos comprovativos:
+Os Estados-Membros devem indicar os documentos a apresentar em apoio dos pedidos de ajuda. Como requisito mínimo, os montantes indicados nos pedidos de ajuda devem ser corroborados por documentos comprovativos:
 
-a) do preço dos produtos, bens ou serviços prestados, assim como por um recibo ou prova de pagamento ou equivalente; ou
+a) Das quantidades fornecidas ou distribuídas e/ou dos bens entregues ou serviços prestados para efeitos do regime de distribuição nas escolas; e
 
-b) das quantidades fornecidas e/ou distribuídas para efeitos do regime de distribuição nas escolas, se o Estado-Membro autorizar a utilização de tabelas normalizadas de custos unitários, financiamento a taxas fixas e/ou montantes fixos.
-
-**◄**
-
-No caso dos pedidos de ajuda relacionados com as medidas educativas de acompanhamento e as atividades de controlo, avaliação e publicidade, nos documentos comprovativos devem incluir-se a repartição financeira por atividade e os dados referentes aos custos conexos.
+b) Caso o Estado-Membro utilize um sistema baseado nos custos, do preço dos produtos e bens distribuídos ou entregues, ou dos serviços prestados, juntamente com um recibo ou prova de pagamento ou equivalente.
