@@ -24,7 +24,7 @@
 
 [Artigo 7.º — Ciclos de estudos a que se podem candidatar](artigo-0007.md)
 
-[Artigo 8.º — Prova de ingresso](artigo-0008.md)
+[Artigo 8.º — Condições específicas](artigo-0008.md)
 
 #### Secção III — Titulares de um diploma de técnico superior profissional
 
@@ -69,6 +69,8 @@
 [Artigo 19.º — Ciclos de estudos objeto de concurso local](artigo-0019.md)
 
 [Artigo 20.º — Universidade Aberta](artigo-0020.md)
+
+[Artigo 20.º-A — Ciclos de estudo em regime de ensino à distância](artigo-0020-a.md)
 
 [Artigo 21.º — Creditação](artigo-0021.md)
 
