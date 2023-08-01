@@ -6,11 +6,11 @@
 
 3 - Constitui condição necessária à constituição do vínculo de emprego público da carreira especial de sapador florestal a posse de carta de condução que habilite o seu titular a conduzir as seguintes categorias de veículos:
 
-a) Veículos a motor com massa máxima autorizada não superior a 3500 kg, concebidos e construídos para transportar um número de passageiros não superior a 8, excluindo o condutor, a que pode ser atrelado um reboque com massa máxima até 750 kg ou, sendo esta superior, desde que a massa máxima do conjunto formado não exceda 3500 kg;
+a) Veículos a motor com massa máxima autorizada não superior a 3500 kg, concebidos e construídos para transportar um número de passageiros não superior a 8, excluindo o condutor, a que pode ser atrelado um reboque com massa máxima até 750 kg ou, sendo esta superior, desde que a massa máxima do conjunto formado não exceda 3500 kg; e,
 
-b) Veículos com massa máxima autorizada superior a 3500 kg e inferior a 7500 kg, concebidos e construídos para transportar um número de passageiros não superior a 8, excluindo o condutor. A estes veículos pode ser atrelado um reboque com massa máxima autorizada não superior a 750 kg; e,
+b) Veículos com massa máxima autorizada superior a 3500 kg e inferior a 7500 kg, concebidos e construídos para transportar um número de passageiros não superior a 8, excluindo o condutor, sendo que a estes veículos pode ser atrelado um reboque com massa máxima autorizada não superior a 750 kg.
 
-c) Tratores agrícolas ou florestais com ou sem reboque, máquinas agrícolas ou florestais e industriais.
+c) (Revogada.)
 
 4 - O documento comprovativo da posse de carta de condução referida no número anterior deve ser apresentado no momento da constituição do vínculo de emprego público.
 
@@ -27,3 +27,5 @@ c) Outros elementos a recolher pelo júri.
 7 - A avaliação final traduz-se numa escala de 0 a 20 valores, considerando-se concluído com sucesso o período experimental quando o trabalhador tenha obtido uma avaliação não inferior a 12 valores.
 
 > Nota: [Artigo 7.º, Decreto Legislativo Regional n.º 32/2023/M - Diário da República n.º 147/2023, Série I de 2023-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2023-216406852) A redação conferida ao presente artigo 5.º, produz efeitos desde 21-08-2018, não produzindo a alínea c) do n.º 3 do mesmo artigo quaisquer efeitos desde essa data.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2023/M - Diário da República n.º 147/2023, Série I de 2023-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2023-216406852), em vigor a partir de 2023-08-01

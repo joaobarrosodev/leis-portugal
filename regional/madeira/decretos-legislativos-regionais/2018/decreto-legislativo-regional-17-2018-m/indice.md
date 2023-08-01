@@ -56,4 +56,6 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Posições e níveis remuneratórios da carreira de sapador florestal](anexo/anexo.md)

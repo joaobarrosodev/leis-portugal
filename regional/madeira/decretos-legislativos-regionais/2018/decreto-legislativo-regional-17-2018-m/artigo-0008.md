@@ -34,10 +34,12 @@ e) Realizar Planos de Fogo Controlado, bem como os Planos Operacionais de Queima
 
 9 - A comissão de serviço a que se refere o número anterior é renovável por iguais períodos se, antes do seu termo, houver manifestação expressa de vontade do membro do Governo Regional que tutela o setor das florestas nesse sentido, na sequência de proposta apresentada pelo Presidente do Conselho Diretivo do Instituto das Florestas e Conservação da Natureza, IP-RAM.
 
-10 - O tempo de serviço prestado no cargo de coordenador ou no cargo de coordenador geral conta, para todos os efeitos legais, como prestado no lugar de origem, designadamente para nomeação em categoria superior à detida na respetiva carreira de origem e mudança de posição remuneratória na categoria em que o trabalhador estiver integrado.
+10 - O tempo de serviço prestado e a avaliação do desempenho obtida no cargo de coordenador ou no cargo de coordenador geral contam, para todos os efeitos legais, como prestado no lugar de origem, designadamente para nomeação em categoria superior à detida na respetiva carreira de origem e mudança de posição remuneratória na categoria em que o trabalhador estiver integrado.
 
 11 - O provimento no cargo de coordenador geral não prejudica o direito de o trabalhador que exerce tal cargo, na pendência do exercício do mesmo, se candidatar a procedimentos concursais e ou de ser nomeado em categoria superior à detida na respetiva carreira de origem.
 
-12 - O trabalhador provido no cargo de coordenador geral pode, mediante autorização expressa no despacho de designação, optar pelo vencimento ou remuneração base da categoria de origem, não podendo, todavia, exceder, em caso algum, o vencimento-base do Presidente do Governo Regional, sem prejuízo de outro limite legalmente aplicável.
+12 - O trabalhador provido no cargo de coordenador geral tem o direito de optar, a todo o tempo, pela remuneração base devida na categoria de origem, não podendo, todavia, exceder, em caso algum, o vencimento-base do Presidente do Governo Regional, sem prejuízo de outro limite legalmente aplicável.
 
 > Nota: [Artigo 7.º, Decreto Legislativo Regional n.º 32/2023/M - Diário da República n.º 147/2023, Série I de 2023-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2023-216406852) A redação conferida ao n.º 10 do presente artigo, produz efeitos desde 21-08-2018
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2023/M - Diário da República n.º 147/2023, Série I de 2023-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2023-216406852), em vigor a partir de 2023-08-01
