@@ -35,3 +35,5 @@
 [Artigo 13.º — Aditamento ao Decreto-Lei n.º 296-A/98, de 25 de Setembro](artigo-0013.md)
 
 [Artigo 14.º — Aplicação](artigo-0014.md)
+
+[Assinatura](assinatura.md)
