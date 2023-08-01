@@ -80,7 +80,7 @@
 
 [Artigo 29.º — Candidatura aos cursos ministrados em estabelecimentos de ensino superior particular e cooperativo](artigo-0029.md)
 
-[Artigo 30.º — Regulamento dos concursos institucionais para ingresso nos cursos ministrados em estabelecimentos de ensino superior particular e cooperativo](artigo-0030.md)
+[Artigo 30.º — Regulamento dos concursos institucionais para ingresso nos cursos ministrados em estabelecimentos de ensino superior privados](artigo-0030.md)
 
 ### Capítulo VI — Comissão de acompanhamento
 
@@ -108,7 +108,7 @@
 
 [Artigo 40.º — Prazos](artigo-0040.md)
 
-[Artigo 41.º — Emigrantes e seus familiares](artigo-0041.md)
+[Artigo 41.º — Candidatos emigrantes, familiares que com eles residam e lusodescendentes](artigo-0041.md)
 
 [Artigo 42.º — Melhoria da classificação final do ensino secundário](artigo-0042.md)
 
