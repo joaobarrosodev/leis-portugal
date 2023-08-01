@@ -16,20 +16,28 @@ b) Procede à distribuição do serviço referente às provas;
 
 c) Marca as provas.
 
-6 - Na reunião do júri para decidir sobre o resultado final:
+6 - Nas provas públicas a que se refere o artigo 13.º:
 
-a) Só votam os membros do júri que tenham estado presentes em todas as provas a que se refere o artigo 5.º;
+a) Deve ser assegurado que o presidente do júri e o candidato, pelo menos, participam presencialmente nas provas;
 
-b) O júri só pode deliberar quando estiverem presentes e puderem votar pelo menos dois terços dos seus vogais.
+b) O presidente do júri pode autorizar a participação de vogais por teleconferência em qualquer número, em qualquer uma das sessões ou em ambas, desde que se verifiquem as condições técnicas necessárias para a sua plena participação nos trabalhos.
 
-7 - O presidente do júri tem voto de qualidade.
+7 - Na reunião do júri para decidir sobre o resultado final das provas de agregação:
 
-8 - O presidente do júri só vota:
+a) Só votam os membros do júri que tenham estado presentes, fisicamente ou em teleconferência, em todas as provas a que se refere o artigo 5.º;
+
+b) O júri só pode deliberar quando estiverem presentes, fisicamente ou em teleconferência, e puderem votar pelo menos dois terços dos seus vogais.
+
+8 - O presidente do júri tem voto de qualidade.
+
+9 - O presidente do júri só vota:
 
 a) Quando seja professor ou investigador do ramo do conhecimento ou especialidade em que são prestadas as provas; ou
 
 b) Em caso de empate.
 
-9 - Das reuniões do júri são lavradas actas contendo, designadamente, um resumo do que nelas tiver ocorrido, bem como os votos emitidos por cada um dos seus membros e respectiva fundamentação.
+10 - Das reuniões do júri são lavradas actas contendo, designadamente, um resumo do que nelas tiver ocorrido, bem como os votos emitidos por cada um dos seus membros e respectiva fundamentação.
 
-10 - Sempre que entenda necessário, o júri pode solicitar ao candidato a apresentação de outros trabalhos mencionados no currículo.
+11 - Sempre que entenda necessário, o júri pode solicitar ao candidato a apresentação de outros trabalhos mencionados no currículo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 64/2023 - Diário da República n.º 147/2023, Série I de 2023-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2023-216406849), em vigor a partir de 2023-08-01

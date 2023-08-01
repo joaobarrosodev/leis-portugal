@@ -44,6 +44,8 @@
 
 [Artigo 15.º — Equiparação legal](artigo-0015.md)
 
+[Artigo 15.º-A — Reconhecimento de títulos académicos estrangeiros](artigo-0015-a.md)
+
 [Artigo 16.º — Estabelecimentos de ensino universitário não integrados](artigo-0016.md)
 
 [Artigo 17.º — Divulgação](artigo-0017.md)
@@ -57,3 +59,5 @@
 [Artigo 21.º — Revogação](artigo-0021.md)
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
+
+[Assinatura](assinatura.md)

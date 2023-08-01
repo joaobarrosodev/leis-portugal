@@ -2,7 +2,7 @@
 
 1 - As provas de agregação têm lugar no prazo máximo de 40 dias úteis após a homologação da decisão de admissão.
 
-2 - As provas são realizadas em duas sessões, com a duração máxima de duas horas cada, separadas por um intervalo mínimo de vinte e duas e máximo de quarenta e oito horas.
+2 - As provas são realizadas em duas sessões, com a duração máxima de duas horas cada, separadas por um intervalo mínimo de duas horas e um máximo de vinte e quatro horas.
 
 3 - A apreciação fundamentada do currículo é feita por dois membros do júri, em separado, seguida de discussão; a apreciação fundamentada do relatório é precedida pela sua breve apresentação pelo candidato e seguida de discussão.
 
@@ -13,3 +13,5 @@
 a) Podem intervir todos os membros do júri;
 
 b) O candidato dispõe de tempo igual ao utilizado pelos membros do júri.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 64/2023 - Diário da República n.º 147/2023, Série I de 2023-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2023-216406849), em vigor a partir de 2023-08-01
