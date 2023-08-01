@@ -11,3 +11,5 @@
 a) As vagas não preenchidas num par instituição/ciclo de estudos não revertem para outras modalidades de acesso previstas no n.º 2 do artigo 3.º do Decreto-Lei n.º 113/2014, de 16 de julho, na sua redação atual, ou do regime geral de acesso;
 
 b) As vagas do concurso especial não podem ser aumentadas por reversão de vagas sobrantes noutra ou noutras modalidades de acesso previstas no n.º 2 do artigo 3.º do Decreto-Lei n.º 113/2014, de 16 de julho, na sua redação atual, ou no regime geral de acesso.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 64-A/2023 - Diário da República n.º 147/2023, 2º Suplemento, Série I de 2023-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-2023-216512899), em vigor a partir de 2023-08-01
