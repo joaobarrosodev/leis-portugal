@@ -39,3 +39,5 @@ b) Sejam titulares de diploma terminal do ensino secundário do seu país de ori
 é facultada a matrícula no ensino secundário português para a conclusão de um curso secundário adequado ao plano curricular seguido no país de origem e às condições de acesso ao curso superior português em que pretendem inscrever-se.
 
 5 - Dentro dos limites da capacidade de acolhimento das instituições de ensino superior, podem ainda ser admitidos ao abrigo deste regime outros bolseiros não abrangidos pela alínea d) do n.º 1 que satisfaçam as restantes condições, nomeadamente os bolseiros ao abrigo de protocolos, convénios, contratos ou outros que hajam sido homologados pelo Ministro da Educação.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 64-A/2023 - Diário da República n.º 147/2023, 2º Suplemento, Série I de 2023-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-2023-216512899), em vigor a partir de 2023-08-01

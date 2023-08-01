@@ -10,4 +10,6 @@ b) Alteração da candidatura, aos candidatos que já a hajam apresentado.
 
 > Nota: [Artigo 11.º, Decreto-Lei n.º 11/2020 - Diário da República n.º 66/2020, Série I de 2020-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2020-131016733) As alterações introduzidas pelo presente decreto-lei produzem efeitos a partir da candidatura à matrícula e inscrição no ensino superior do ano letivo de 2020-2021.
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 64-A/2023 - Diário da República n.º 147/2023, 2º Suplemento, Série I de 2023-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-2023-216512899), em vigor a partir de 2023-08-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 11/2020 - Diário da República n.º 66/2020, Série I de 2020-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2020-131016733), em vigor a partir de 2020-04-07

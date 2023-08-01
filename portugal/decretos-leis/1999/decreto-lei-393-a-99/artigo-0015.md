@@ -11,3 +11,5 @@ b) Par estabelecimento/curso não congénere daquele em que tenham estado inscri
 3 - Os estudantes abrangidos pelo n.º 3 do artigo anterior podem requerer a matrícula e inscrição no par estabelecimento/curso em que tenham estado inscritos ou em par estabelecimento/curso congénere.
 
 4 - Aos estudantes abrangidos pelo n.º 5 do artigo anterior aplicam-se, conforme o caso, os n.os 1, 2 ou 3 do presente artigo.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 64-A/2023 - Diário da República n.º 147/2023, 2º Suplemento, Série I de 2023-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-2023-216512899), em vigor a partir de 2023-08-01
