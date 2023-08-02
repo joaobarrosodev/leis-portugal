@@ -16,4 +16,6 @@ b) Por deliberação da assembleia municipal, sujeita a ratificação do Governo
 
 6 - O parecer da direção regional com a tutela do ordenamento do território, quando emitido, acompanha a proposta de suspensão de plano intermunicipal ou municipal a submeter a aprovação.
 
-7 - A suspensão prevista na alínea b) do n.º 1 implica obrigatoriamente o estabelecimento de medidas preventivas e a abertura de procedimento de elaboração, alteração ou revisão de plano intermunicipal ou municipal para a área em causa, em conformidade com a deliberação tomada, o qual deve estar concluído no prazo em que vigorem as medidas preventivas, sob pena de, na área abrangida, não poderem ser praticados quaisquer atos ou operações que impliquem a ocupação, uso e transformação do solo.
+7 - A suspensão prevista na alínea b) do n.º 1 implica obrigatoriamente o estabelecimento de medidas preventivas e a abertura de procedimento de elaboração, alteração ou revisão de plano intermunicipal ou municipal para a área em causa, em conformidade com a deliberação tomada, o qual deve estar concluído no prazo em que vigorem as medidas preventivas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 34/2023/M - Diário da República n.º 148/2023, Série I de 2023-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/34-2023-216512882), em vigor a partir de 2023-08-02

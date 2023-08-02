@@ -12,6 +12,8 @@ d) Correção de lapsos gramaticais, ortográficos, de cálculo ou de natureza a
 
 e) Correção de erros materiais provenientes de divergências entre o ato original e o ato efetivamente publicado.
 
-2 - As correções materiais podem ser efetuadas a todo o tempo, por comunicação da entidade responsável pela elaboração dos programas ou dos planos, e são publicadas no Jornal Oficial da Região Autónoma da Madeira.
+2 - As correções materiais são obrigatórias e podem ser efetuadas a todo o tempo por comunicação da entidade responsável pela elaboração do programa ou do plano, sujeita a publicação e publicitação idênticas às dos instrumentos de gestão territorial objeto de correção.
 
 3 - A comunicação referida no número anterior é transmitida previamente ao órgão competente para a aprovação do programa ou do plano, quando este seja diferente do órgão responsável pela respetiva elaboração, sendo depois transmitida à direção regional com a tutela do ordenamento do território e remetida para publicação e depósito, nos termos previstos no presente diploma.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 34/2023/M - Diário da República n.º 148/2023, Série I de 2023-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/34-2023-216512882), em vigor a partir de 2023-08-02

@@ -23,3 +23,7 @@ d) Derrube de árvores em maciço ou destruição do solo vivo e do coberto vege
 7 - Quando as medidas preventivas envolvam a sujeição a parecer vinculativo, o órgão competente para o seu estabelecimento determina quais as entidades a consultar, bem como os prazos para o efeito.
 
 8 - Para salvaguardar situações excecionais de reconhecido interesse regional, nomeadamente a execução de empreendimentos de relevante interesse público, situações de calamidade pública ou outras situações de risco, bem como para garantir a elaboração, alteração ou revisão de programas especiais, o Governo Regional pode estabelecer medidas preventivas, sendo aplicáveis as disposições previstas nos números anteriores.
+
+9 - As medidas preventivas estabelecidas para garantir a elaboração, alteração ou revisão de programas especiais caducam com a entrada em vigor da atualização dos planos de âmbito intermunicipal ou municipal preexistentes, nas áreas respetivamente abrangidas, não se aplicando o disposto na alínea c) do n.º 2 do artigo 115.º e suspendendo-se o respetivo prazo de vigência durante o prazo estabelecido para atualização do plano.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 34/2023/M - Diário da República n.º 148/2023, Série I de 2023-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/34-2023-216512882), em vigor a partir de 2023-08-02
