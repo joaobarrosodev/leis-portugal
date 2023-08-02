@@ -9,3 +9,5 @@ b) O incumprimento do disposto nos n.os 4, 5 ou 6 do artigo 30.º, implica a dev
 c) A não constituição da reserva especial nos termos do n.º 1 do artigo 32.º, implica a devolução do montante de imposto que deixou de ser liquidado, ao qual é adicionado o montante de imposto a pagar relativo ao segundo período de tributação seguinte, acrescido dos correspondentes juros compensatórios majorados em 15 pontos percentuais;
 
 d) O incumprimento do disposto no n.º 2 do artigo 32.º implica a devolução do montante de imposto que deixou de ser liquidado correspondente à parte da reserva que seja utilizada para distribuição aos sócios, ao qual é adicionado o montante de imposto a pagar relativo ao segundo período de tributação seguinte, acrescido dos correspondentes juros compensatórios majorados em 15 pontos percentuais.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 33/2023/M - Diário da República n.º 148/2023, Série I de 2023-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/33-2023-216512881), em vigor a partir de 2023-08-02, produz efeitos a partir de 2023-07-27

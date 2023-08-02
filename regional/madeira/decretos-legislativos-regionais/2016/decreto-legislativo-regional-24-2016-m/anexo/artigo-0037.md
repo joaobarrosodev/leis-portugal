@@ -10,9 +10,9 @@ c) Despesas com a participação de dirigentes e quadros na gestão de institui�
 
 d) Despesas de funcionamento, até ao máximo de 55 % das despesas com o pessoal com habilitações literárias mínimas do nível 4 do Quadro Nacional de Qualificações diretamente envolvido em tarefas de investigação e desenvolvimento contabilizadas a título de remunerações, ordenados ou salários, respeitantes ao exercício;
 
-e) Despesas relativas à contratação de atividades de investigação e desenvolvimento junto de entidades públicas ou beneficiárias do estatuto de utilidade pública ou de entidades cuja idoneidade em matéria de investigação e desenvolvimento seja reconhecida por despacho dos membros do Governo responsáveis pelas áreas da economia, da inovação, da ciência, da tecnologia e do ensino superior;
+e) Despesas relativas à contratação de atividades de investigação e desenvolvimento junto de entidades públicas ou beneficiárias do estatuto de utilidade pública ou de entidades cuja idoneidade em matéria de investigação e desenvolvimento seja reconhecida nos termos do artigo 37.º-A;
 
-f) Participação no capital de instituições de investigação e desenvolvimento e contributos para fundos de investimentos, públicos ou privados, destinados a financiar empresas dedicadas sobretudo a investigação e desenvolvimento, incluindo o financiamento da valorização dos seus resultados, cuja idoneidade em matéria de investigação e desenvolvimento seja reconhecida por despacho membros do Governo responsáveis pelas áreas da economia, do emprego, da educação e da ciência;
+f) Participação no capital de instituições de investigação e desenvolvimento de contribuições para fundos de investimento, públicos ou privados, que realizem investimentos de capital próprio e de quase-capital, tal como definidos na Comunicação da Comissão 2014/C19/04, de 22 de janeiro de 2014, em empresas dedicadas sobretudo a investigação e desenvolvimento, incluindo o financiamento da valorização dos seus resultados, cuja idoneidade em matéria de investigação e desenvolvimento seja reconhecida pela ARDITI - Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação - Associação, nos termos do n.º 1 do artigo 37.º-A;
 
 g) Custos com registo e manutenção de patentes;
 
@@ -29,3 +29,13 @@ j) Despesas com ações de demonstração que decorram de projetos de investiga�
 4 - As despesas referidas na alínea j) do n.º 1 apenas são elegíveis quando tenham sido previamente comunicadas à entidade referida no n.º 1 do artigo 40.º
 
 5 - As despesas referidas na alínea b) do n.º 1, quando digam respeito a pessoal com habilitações literárias mínimas do nível 8 do Quadro Nacional de Qualificações, são consideradas em 120 % do seu quantitativo.
+
+6 - As despesas que digam respeito a atividades de investigação e desenvolvimento associadas a projetos de conceção ecológica de produtos são consideradas em 120 %.
+
+7 - Para efeitos do previsto na alínea f) do n.º 1, considera-se empresa dedicada sobretudo a investigação e desenvolvimento aquela que cumpra os requisitos para o reconhecimento como empresa do setor da tecnologia, previstos no n.º 1 do artigo 3.º da Portaria n.º 195/2018, de 5 de julho, ainda que tenham sido constituídas há mais de seis anos e independentemente de terem obtido ou solicitado tal reconhecimento.
+
+8 - O disposto na alínea f) do n.º 1 não é aplicável às operações realizadas entre entidades com relações especiais nos termos do artigo 63.º do Código do IRC.
+
+9 - Para efeitos do número anterior considera-se existirem relações especiais entre o fundo de investimento e a respetiva sociedade gestora.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 33/2023/M - Diário da República n.º 148/2023, Série I de 2023-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/33-2023-216512881), em vigor a partir de 2023-08-02, produz efeitos a partir de 2023-01-01

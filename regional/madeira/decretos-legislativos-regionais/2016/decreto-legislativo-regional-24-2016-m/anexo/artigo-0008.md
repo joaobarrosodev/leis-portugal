@@ -2,7 +2,7 @@
 
 1 - Aos projetos de investimento previstos nos artigos anteriores podem ser concedidos, cumulativamente, os seguintes benefícios fiscais:
 
-a) Crédito de imposto, determinado com base na aplicação de uma percentagem, compreendida entre 10 % e 35 % das aplicações relevantes do projeto de investimento efetivamente realizadas, a deduzir ao montante da coleta do IRC apurada nos termos da alínea a) do n.º 1 do artigo 90.º do Código do IRC;
+a) Crédito de imposto, determinado com base na aplicação de uma percentagem, compreendida entre 25 % e 40 % das aplicações relevantes do projeto de investimento efetivamente realizadas, a deduzir ao montante da coleta do IRC apurada nos termos da alínea a) do n.º 1 do artigo 90.º do Código do IRC;
 
 b) Isenção ou redução de IMI, durante a vigência do contrato, relativamente aos prédios utilizados pelo promotor no âmbito do projeto de investimento;
 
@@ -23,3 +23,5 @@ b) No caso de projetos em sociedades já existentes, a dedução máxima anual n
 5 - As isenções dos impostos previstos nas alíneas c) e d) do n.º 1 são comprovadas mediante apresentação do contrato referido no artigo 16.º à entidade competente pela respetiva liquidação, no momento da realização do ato sobre o qual essas isenções incidem.
 
 6 - O disposto nos n.os 4 e 5 deve estar devidamente documentado e justificado no processo de documentação fiscal previsto no artigo 130.º do Código do IRC.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 33/2023/M - Diário da República n.º 148/2023, Série I de 2023-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/33-2023-216512881), em vigor a partir de 2023-08-02, produz efeitos a partir de 2023-01-01

@@ -21,3 +21,5 @@ e) Ativos afetos a atividades no âmbito de acordos de concessão ou de parceria
 5 - As aplicações relevantes em que seja concretizado o reinvestimento dos lucros retidos devem ser detidas e contabilizadas de acordo com as regras que determinaram a sua elegibilidade, por um período mínimo de cinco anos.
 
 6 - Quando ocorra a transmissão onerosa dos ativos em que seja concretizado o reinvestimento dos lucros retidos antes de decorrido o prazo previsto no número anterior, o sujeito passivo deve reinvestir, no mesmo período de tributação ou no período de tributação seguinte, o respetivo valor de realização em aplicações relevantes nos termos do presente artigo, os quais devem ser detidos, pelo menos, pelo período necessário para completar aquele prazo.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 33/2023/M - Diário da República n.º 148/2023, Série I de 2023-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/33-2023-216512881), em vigor a partir de 2023-08-02, produz efeitos a partir de 2023-07-27

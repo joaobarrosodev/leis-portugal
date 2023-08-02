@@ -106,6 +106,8 @@
 
 [Artigo 37.º — Despesas elegíveis](anexo/artigo-0037.md)
 
+[Artigo 37.º-A — Reconhecimento da idoneidade e do caráter de investigação e desenvolvimento das entidades](anexo/artigo-0037-a.md)
+
 [Artigo 38.º — Âmbito da dedução](anexo/artigo-0038.md)
 
 [Artigo 39.º — Condições](anexo/artigo-0039.md)

@@ -14,4 +14,6 @@ b) É feita até 25 % do montante mencionado na alínea anterior e não pode ult
 
 5 - No caso dos sujeitos passivos que sejam micro e pequenas empresas, tal como definidas na Recomendação 2003/361/CE, da Comissão, de 6 de maio de 2003, a dedução prevista no n.º 2, nos termos da alínea c) do n.º 2 do artigo 90.º do Código do IRC, é feita até à concorrência de 50 % da coleta do IRC.
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 33/2023/M - Diário da República n.º 148/2023, Série I de 2023-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/33-2023-216512881), em vigor a partir de 2023-08-02, produz efeitos a partir de 2023-07-27
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 6/2023/M - Diário da República n.º 11/2023, Série I de 2023-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2023-206158537), em vigor a partir de 2023-01-17, produz efeitos a partir de 2022-01-01
