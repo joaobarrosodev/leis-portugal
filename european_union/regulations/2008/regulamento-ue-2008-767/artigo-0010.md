@@ -24,10 +24,10 @@ h) Número de entradas autorizadas pelo visto no território para o qual é vál
 
 i) Duração da estada autorizada pelo visto;
 
-j) Se for caso disso, a informação de que o visto foi emitido numa folha separada, nos termos do Regulamento (CE) n.º 333/2002 do Conselho, de 18 de Fevereiro de 2002, relativo a um modelo uniforme de impresso para a aposição de vistos concedidos pelos Estados-Membros a titulares de documentos de viagem não reconhecidos pelo Estado-Membro que emite o impresso ([^6^](http://publications.europa.eu/resource/cellar/a326f462-17d7-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0006));
+j) Se for caso disso, a informação de que o visto foi emitido numa folha separada, nos termos do Regulamento (CE) n.º 333/2002 do Conselho, de 18 de Fevereiro de 2002, relativo a um modelo uniforme de impresso para a aposição de vistos concedidos pelos Estados-Membros a titulares de documentos de viagem não reconhecidos pelo Estado-Membro que emite o impresso ([^6^](http://publications.europa.eu/resource/cellar/3c79072e-3052-11ee-9e98-01aa75ed71a1.0021.02/DOC_1#E0006));
 
 k) Se for caso disso, a informação de que a vinheta de visto foi preenchida à mão;
 
-l) Caso seja aplicável, estatuto da pessoa, indicando que o nacional de país terceiro é um membro da família de um cidadão da União a quem se aplica a Diretiva 2004/38/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/a326f462-17d7-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0007)), ou de um nacional de país terceiro que beneficia do direito de livre circulação equivalente ao dos cidadãos da União nos termos de acordo entre a União e os seus Estados-Membros, por uma lado, e um país terceiro, por outro.
+l) Caso seja aplicável, estatuto da pessoa, indicando que o nacional de país terceiro é um membro da família de um cidadão da União a quem se aplica a Diretiva 2004/38/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/3c79072e-3052-11ee-9e98-01aa75ed71a1.0021.02/DOC_1#E0007)), ou de um nacional de país terceiro que beneficia do direito de livre circulação equivalente ao dos cidadãos da União nos termos de acordo entre a União e os seus Estados-Membros, por uma lado, e um país terceiro, por outro.
 
 2. No caso de retirada de um pedido ou se o requerente tiver desistido do pedido antes de ser tomada a decisão de emitir ou não o visto, a autoridade responsável pelos vistos à qual foi apresentado o pedido indica que o pedido foi arquivado por estas razões e a data em que tal sucedeu.
