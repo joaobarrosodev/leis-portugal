@@ -90,6 +90,8 @@
 
 [Artigo 40.º — Entrada em vigor](artigo-0040.md)
 
-[Anexo I — Estrutura da carreira de vigilante da natureza](anexo-i/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo I — Estrutura da carreira especial de vigilante da natureza](anexo-i/anexo.md)
 
 [Anexo II — Posições remuneratórias complementares](anexo-ii/anexo.md)

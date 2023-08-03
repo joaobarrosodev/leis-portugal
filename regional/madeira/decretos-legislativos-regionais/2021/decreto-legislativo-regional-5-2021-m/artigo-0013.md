@@ -1,12 +1,12 @@
 ###### Artigo 13.º — Cargos específicos de coordenação
 
-1 - Sem prejuízo de em caso de necessidade praticarem todas as funções inerentes às categorias de vigilante da natureza e vigilante da natureza especialista enunciadas nos artigos 7.º e 8.º, para o desempenho das funções de supervisão, de controlo, de coordenação, de orientação e de superintendência da atuação dos vigilantes da natureza afetos à respetiva área a definir por despacho do presidente do conselho diretivo do Instituto das Florestas e Conservação da Natureza, IP-RAM, podem ser providos dois lugares de vigilante da natureza coordenador, com remuneração correspondente ao nível remuneratório 17 da tabela remuneratória única.
+1 - Sem prejuízo de em caso de necessidade praticarem todas as funções inerentes às categorias de vigilante da natureza e vigilante da natureza especialista enunciadas nos artigos 7.º e 8.º, para o desempenho das funções de supervisão, de controlo, de coordenação, de orientação e de superintendência da atuação dos vigilantes da natureza afetos à respetiva área a definir por despacho do presidente do conselho diretivo do Instituto das Florestas e Conservação da Natureza, IP-RAM, podem ser providos dois lugares de vigilante da natureza coordenador, com remuneração correspondente ao nível remuneratório 19 da tabela remuneratória única.
 
 2 - O cargo de vigilante da natureza coordenador é exercido em regime de comissão de serviço com a duração de três anos, renováveis por iguais períodos, se, antes do seu termo, houver manifestação expressa de vontade do membro do Governo Regional que tutela os setores do ambiente e conservação da natureza nesse sentido, na sequência de proposta apresentada pelo presidente do conselho diretivo do Instituto das Florestas e Conservação da Natureza, IP-RAM.
 
 3 - O recrutamento para os lugares de vigilante da natureza coordenador far-se-á mediante procedimento concursal, nos termos a estabelecer através de portaria conjunta dos membros do Governo Regional que tutelam os setores do ambiente e conservação da natureza e da administração pública regional, de entre vigilantes da natureza especialistas cuja última avaliação do desempenho obtida na carreira de vigilante da natureza não seja inferior a adequado.
 
-4 - Para o desempenho das funções de coordenação, orientação e superintendência do Corpo de Vigilantes da Natureza poderá ser ainda nomeado um coordenador geral, com remuneração correspondente ao nível remuneratório 25 da tabela remuneratória única.
+4 - Para o desempenho das funções de coordenação, orientação e superintendência do Corpo de Vigilantes da Natureza poderá ser ainda nomeado um coordenador geral, com remuneração correspondente ao nível remuneratório 27 da tabela remuneratória única.
 
 5 - O cargo de coordenador geral é provido por livre nomeação, em regime de comissão de serviço, pelo período de três anos, através de despacho do membro do Governo Regional que tutela os setores do ambiente e conservação da natureza, na sequência de proposta apresentada pelo presidente do conselho diretivo do Instituto das Florestas e Conservação da Natureza, IP-RAM, de entre:
 
@@ -22,4 +22,6 @@ c) Trabalhadores em funções públicas com vínculo de emprego público por tem
 
 8 - O provimento no cargo de vigilante da natureza coordenador ou de coordenador geral não prejudica o direito de os trabalhadores que exercem tais cargos, na pendência do exercício dos mesmos, se candidatarem a procedimentos concursais e ou de serem nomeados em categoria superior à detida na respetiva carreira de origem.
 
-9 - Os trabalhadores providos no cargo de vigilante da natureza coordenador ou de coordenador geral podem, mediante autorização expressa no despacho de designação, optar pelo vencimento ou remuneração base da categoria de origem, não podendo, todavia, exceder, em caso algum, o vencimento-base do Presidente do Governo Regional, sem prejuízo de outro limite legalmente aplicável.
+9 - Os trabalhadores providos no cargo de vigilante da natureza coordenador ou de coordenador geral têm o direito de optar, a todo o tempo, pela remuneração base devida na categoria de origem, não podendo, todavia, exceder, em caso algum, o vencimento-base do Presidente do Governo Regional, sem prejuízo de outro limite legalmente aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 36/2023/M - Diário da República n.º 149/2023, Série I de 2023-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2023-216598404), em vigor a partir de 2023-08-03
