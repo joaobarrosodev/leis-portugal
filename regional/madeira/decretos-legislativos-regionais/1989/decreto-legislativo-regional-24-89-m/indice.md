@@ -258,12 +258,14 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Carreira de consultor parlamentar](anexo-i/anexo.md)
+[Organograma a que se refere o artigo 1.º, n.º 2 — Órgãos e serviços da Assembleia Legislativa Regional](organograma-a-que-se-refere-o-artigo-1-o-n-o-2/anexo.md)
 
-[Anexo II — Cartão de identidade](anexo-ii/anexo.md)
+[Anexo I — Carreira de consultor parlamentar](anexo-i/anexo.md)
 
 [Anexo III — Cartão de identificação](anexo-iii/anexo.md)
 
 [Anexo IV — Cartão de identificação](anexo-iv/anexo.md)
+
+[Anexo II — Cartão de identidade](anexo-ii/anexo.md)
 
 [Anexo V — Cartão de identificação](anexo-v/anexo.md)
