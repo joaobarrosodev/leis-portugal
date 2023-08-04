@@ -10,6 +10,8 @@
 
 [Artigo 3.º-A — Regras de transição e de descongelamento](artigo-0003-a.md)
 
+[Artigo 3.º-B — Norma interpretativa](artigo-0003-b.md)
+
 [Artigo 4.º — Notificação](artigo-0004.md)
 
 [Artigo 5.º — Pagamento dos acréscimos remuneratórios](artigo-0005.md)
