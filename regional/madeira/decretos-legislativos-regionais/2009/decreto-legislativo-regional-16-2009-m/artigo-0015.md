@@ -25,3 +25,5 @@ f) A estrutura operacional que há-de garantir a unidade de direcção e o contr
 6 - No caso das áreas de risco homogéneas prolongadas pelo território de mais de um município contíguos, podem ser elaborados planos especiais supramunicipais.
 
 7 - Nos municípios em que tal se justifique, podem ser elaborados planos especiais sobre riscos específicos, designadamente relativos a inundações, incêndios de diferente natureza, acidentes biológicos ou químicos, movimentações em massa ou sismos.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 39/2023/M - Diário da República n.º 150/2023, Série I de 2023-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-216674064), em vigor a partir de 2023-08-04

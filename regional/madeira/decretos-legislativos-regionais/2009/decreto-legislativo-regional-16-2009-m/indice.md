@@ -26,6 +26,8 @@
 
 [Artigo 9.º — Reconhecimento antecipado](artigo-0009.md)
 
+[Artigo 9.º-A — Produção de efeitos](artigo-0009-a.md)
+
 ### Capítulo IV — Estrutura de protecção civil
 
 [Artigo 10.º — Organização](artigo-0010.md)
@@ -40,19 +42,29 @@
 
 [Artigo 15.º — Plano municipal de emergência de protecção civil](artigo-0015.md)
 
+[Artigo 15.º-A — Formação dos trabalhadores dos serviços municipais de proteção civil](artigo-0015-a.md)
+
 [Artigo 16.º — Participação das Forças Armadas](artigo-0016.md)
 
 [Artigo 17.º — Agentes de protecção civil](artigo-0017.md)
 
+[Artigo 17.º-A — Instituições de investigação técnica e científica](artigo-0017-a.md)
+
 ### Capítulo V — Sistema Integrado de Operações de Protecção e Socorro da Região Autónoma da Madeira
 
 #### Secção I — Coordenação institucional
+
+[Artigo 18.º — Conceito](artigo-0018.md)
+
+[Artigo 18.º-A — Espaços sob jurisdição da autoridade marítima nacional](artigo-0018-a.md)
 
 [Artigo 19.º — Centro de Coordenação Operacional Regional](artigo-0019.md)
 
 [Artigo 20.º — Constituição do CCOR](artigo-0020.md)
 
 [Artigo 21.º — Atribuições do CCOR](artigo-0021.md)
+
+[Artigo 21.º-A — Articulação operacional](artigo-0021-a.md)
 
 [Artigo 22.º — Serviços municipais de protecção civil](artigo-0022.md)
 
@@ -88,7 +100,13 @@
 
 ### Capítulo VIII — Articulação
 
-[Artigo 35.º — Articulação com o serviço de busca e salvamento marítimo](artigo-0035.md)
+[Artigo 35.º — Articulação com os serviços de busca e salvamento marítimo e aéreo](artigo-0035.md)
+
+[Artigo 35.º-A — Auxílio externo](artigo-0035-a.md)
+
+[Artigo 35.º-B — Avaliação de risco](artigo-0035-b.md)
+
+[Artigo 35.º-C — Avaliações de danos](artigo-0035-c.md)
 
 [Artigo 36.º — Revogação](artigo-0036.md)
 
