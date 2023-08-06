@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-12-17 | leis-portugal (ato por identificar) |
 | 2023-05-28 | REGULAMENTO (UE) 2023/923 DA COMISSÃO de 3 de maio de 2023 |
 | 2023-06-29 | REGULAMENTO (UE) 2023/1132 DA COMISSÃO de 8 de junho de 2023 |
+| 2023-08-06 | REGULAMENTO (UE) 2023/1464 |
