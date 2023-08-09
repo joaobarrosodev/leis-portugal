@@ -15,3 +15,5 @@ a) Fornecer aconselhamento ou recomendações quanto aos investimentos a realiza
 b) Compensar os seus dirigentes ou trabalhadores pela oferta ou volume de vendas de produtos disponibilizados ou referências nos respetivos portais;
 
 c) Gerir fundos de investimento ou deter valores mobiliários.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 66/2023 - Diário da República n.º 153/2023, Série I de 2023-08-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2023-216771968), em vigor a partir de 2023-08-09

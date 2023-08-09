@@ -11,3 +11,5 @@ b) Especificar os procedimentos a seguir e as medidas a tomar, a fim de gerir es
 c) Manter e atualizar regularmente registos das atividades que geraram conflitos de interesses com risco de afetação dos interesses de um ou mais entidades que mantenham relações de financiamento colaborativo com a plataforma.
 
 3 - As plataformas referidas no n.º 1 não podem deter fundos ou instrumentos financeiros dos clientes e estão sujeitas aos demais deveres de prevenção de conflito de interesses definido em regulamento da CMVM.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 66/2023 - Diário da República n.º 153/2023, Série I de 2023-08-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2023-216771968), em vigor a partir de 2023-08-09

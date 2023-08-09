@@ -13,3 +13,5 @@ b) A existência de um limite máximo global anual por investidor, em relação 
 4 - Para efeitos do cumprimento do limite referido no n.º 3, cada investidor deve declarar, no ato de subscrição, qual o montante global já investido na aquisição de produtos financeiros através da oferta em plataformas de financiamento colaborativo, bem como do seu escalão de rendimento.
 
 5 - Os termos da realização do investimento, nomeadamente no que respeita ao registo das transferências e às relações com instituições bancárias, são objeto de regulamentação pela CMVM.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 66/2023 - Diário da República n.º 153/2023, Série I de 2023-08-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2023-216771968), em vigor a partir de 2023-08-09

@@ -13,3 +13,5 @@ d) Outros elementos definidos em regulamento da CMVM em relação ao financiamen
 2 - A CMVM define por regulamento a extensão da informação a prestar ao abrigo da alínea b) do n.º 1, devendo atender ao montante a angariar na definição dos elementos a solicitar aos beneficiários do financiamento colaborativo.
 
 3 - A informação prestada aos investidores, pelo beneficiário do financiamento colaborativo, deve ser completa, verdadeira, atual, clara, objetiva e lícita, permitindo aos seus destinatários formar juízos fundados sobre a oferta e sobre o beneficiário do investimento.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 66/2023 - Diário da República n.º 153/2023, Série I de 2023-08-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2023-216771968), em vigor a partir de 2023-08-09
