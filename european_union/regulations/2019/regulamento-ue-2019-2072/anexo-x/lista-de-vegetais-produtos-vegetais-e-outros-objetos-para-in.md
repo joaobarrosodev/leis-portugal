@@ -2,7 +2,7 @@
 
 As zonas protegidas enumeradas na quarta coluna do quadro seguinte abrangem, respetivamente, um dos elementos seguintes:
 
-a) Todo o território do Estado-Membro ([^2^](http://publications.europa.eu/resource/cellar/7dd84810-2ad9-11ee-839d-01aa75ed71a1.0019.02/DOC_1#E0006)) indicado;
+a) Todo o território do Estado-Membro ([^2^](http://publications.europa.eu/resource/cellar/1d64a256-4bf1-11ee-9220-01aa75ed71a1.0019.02/DOC_1#E0006)) indicado;
 
 b) O território do Estado-Membro indicado com as exceções especificadas entre parênteses;
 
