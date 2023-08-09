@@ -2,13 +2,9 @@
 
 1 - Nos termos das disposições conjugadas dos pontos 8 e 13 do artigo 2.º do Regulamento EMIR e da alínea a) do n.º 1 do artigo 16.º do Regulamento OFVM, as autoridades competentes para a supervisão do cumprimento dos deveres impostos por estes Regulamentos às contrapartes financeiras, bem como para a averiguação das respetivas infrações, a instrução processual e a aplicação de coimas e sanções acessórias, são:
 
-a) O Banco de Portugal, no que respeita a entidades que estejam sujeitas à sua supervisão, designadamente:
+a) O Banco de Portugal, relativamente a instituições de crédito;
 
-i) Instituições de crédito, empresas de investimento, com exceção das entidades previstas nas alíneas e) e f) do n.º 1 do artigo 4.º-A do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, e;
-
-ii) Sociedades gestoras de fundos de investimento mobiliário, na aceção do ponto 6.º do artigo 199.º-A do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro;
-
-b) A Comissão do Mercado de Valores Mobiliários (CMVM), no que respeita a organismos de investimento coletivo e às empresas de investimento sujeitos à sua exclusiva supervisão e, enquanto contrapartes financeiras no âmbito do Regulamento OFVM, no que respeita às contrapartes centrais e centrais de valores mobiliários;
+b) A Comissão do Mercado de Valores Mobiliários (CMVM), relativamente a organismos de investimento coletivo e respetivas sociedades gestoras, a empresas de investimento, a centrais de valores mobiliários e, enquanto contrapartes financeiras no âmbito do Regulamento OFVM, a contrapartes centrais;
 
 c) A Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF), no que respeita a empresas de seguros e de resseguros, fundos de pensões profissionais e respetivas entidades gestoras.
 
@@ -16,15 +12,17 @@ c) A Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF), no que res
 
 a) O Banco de Portugal, no que respeita a entidades que estejam sujeitas à sua supervisão, designadamente:
 
-i) Instituições financeiras, na aceção da alínea z) do artigo 2.º-A do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, com exceção das sociedades gestoras de fundos de investimento mobiliário; e
+i) Instituições financeiras, na aceção da alínea ee) do n.º 1 do artigo 2.º-A do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado em anexo ao Decreto-Lei n.º 298/92, de 31 de dezembro;
 
-ii) Instituições de moeda eletrónica, conforme o previsto no regime jurídico dos serviços de pagamento e da moeda eletrónica aprovado pelo Decreto-Lei n.º 317/2009, de 30 de outubro;
+ii) Instituições de moeda eletrónica;
 
 b) A ASF, no que respeita a entidades que estejam sujeitas à sua supervisão, designadamente, fundos de pensões distintos dos referidos na alínea c) do número anterior e respetivas entidades gestoras e mediadores de seguros ou de resseguros desde que não sujeitos à supervisão de outra autoridade nos termos do número anterior;
 
 c) A CMVM, no que respeita às contrapartes não financeiras não incluídas nas alíneas anteriores.
 
-3 - A CMVM é a autoridade competente para a supervisão do cumprimento dos deveres referidos nas alíneas c) e d) do n.º 1 do artigo 16.º do Regulamento OFVM, incluindo os decorrentes da respetiva regulamentação, pelas entidades responsáveis pela gestão de organismos de investimento coletivo, sendo o incumprimento dos mesmos deveres sancionado nos termos previstos no Regime Geral dos Organismos de Investimento Coletivo, aprovado pela Lei n.º 16/2015, de 24 de fevereiro e no Regime Jurídico do Capital de Risco, do Empreendedorismo Social e do Investimento Especializado, aprovado pela Lei n.º 18/2015, de 4 de março.
+3 - A CMVM é a autoridade competente para a supervisão do cumprimento dos deveres referidos nas alíneas c) e d) do n.º 1 do artigo 16.º do Regulamento OFVM, incluindo os decorrentes da respetiva regulamentação, pelas entidades responsáveis pela gestão de organismos de investimento coletivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66/2023 - Diário da República n.º 153/2023, Série I de 2023-08-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2023-216771968), em vigor a partir de 2023-08-09
 
 > Alterado pelo/a Artigo 13.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
