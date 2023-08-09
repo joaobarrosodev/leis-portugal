@@ -4,8 +4,12 @@
 
 2 - O presente Regime Jurídico estabelece ainda as medidas necessárias à aplicação, na ordem jurídica interna, dos seguintes Regulamentos da União Europeia:
 
-a) Regulamento (CE) n.º 924/2009, do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo aos pagamentos transfronteiriços na Comunidade e que revoga o Regulamento (CE) n.º 2560/2001, alterado pelo Regulamento (UE) n.º 260/2012;
+a) (Revogada.)
 
 b) Regulamento (UE) n.º 260/2012, do Parlamento Europeu e do Conselho, de 14 de março de 2012, que estabelece requisitos técnicos e de negócio para as transferências a crédito e os débitos diretos em euros e que altera o Regulamento (CE) n.º 924/2009, do Parlamento Europeu e do Conselho, de 16 de setembro de 2009;
 
 c) Regulamento (UE) n.º 2015/751, do Parlamento Europeu e do Conselho, de 29 de abril de 2015, relativo às taxas de intercâmbio aplicáveis a operações de pagamento baseadas em cartões.
+
+d) Regulamento (UE) 2021/1230 do Parlamento Europeu e do Conselho, de 14 de julho de 2021, relativo aos pagamentos transfronteiriços na União.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 66/2023 - Diário da República n.º 153/2023, Série I de 2023-08-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2023-216771968), em vigor a partir de 2023-08-09

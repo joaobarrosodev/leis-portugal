@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGIME JURÍDICO DOS SERVIÇOS DE PAGAMENTO E DA MOEDA ELETRÓNICA
 
 ## Título I — Disposições gerais e introdutórias
@@ -381,6 +383,8 @@
 [Artigo 145.º — Obrigação de informar os consumidores sobre os seus direitos](anexo/artigo-0145.md)
 
 ## Título VI — Medidas de aplicação do Regulamento (CE) n.º 924/2009, do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, do Regulamento (UE) n.º 260/2012, do Parlamento Europeu e do Conselho, de 14 de março de 2012, e do Regulamento (UE) n.º 2015/751, do Parlamento Europeu e do Conselho, de 29 de abril de 2015
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 66/2023 - Diário da República n.º 153/2023, Série I de 2023-08-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2023-216771968), em vigor a partir de 2023-08-09
 
 [Artigo 146.º — Reclamação para os prestadores de serviços de pagamento](anexo/artigo-0146.md)
 
