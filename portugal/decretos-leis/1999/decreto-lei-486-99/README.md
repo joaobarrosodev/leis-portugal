@@ -55,3 +55,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-07-01 | Decreto-Lei n.º 31/2022 |
 | 2022-12-10 | Lei n.º 23-A/2022 |
 | 2023-05-29 | Decreto-Lei n.º 27/2023 |
+| 2023-08-09 | Decreto-Lei n.º 66/2023 |
