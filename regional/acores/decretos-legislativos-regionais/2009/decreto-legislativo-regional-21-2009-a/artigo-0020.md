@@ -18,7 +18,7 @@ e) Manter um número mínimo de atletas em formação e competição regular, fi
 
 4 - As candidaturas a apoiar são apresentadas ao departamento da administração regional autónoma competente em matéria de desporto no prazo que estiver fixado no documento orientador.
 
-5 - O apoio mínimo anual a conceder a cada equipa é determinado multiplicando o valor base unitário fixado por resolução do Conselho do Governo Regional pelos seguintes índices:
+5 - O apoio mínimo anual a conceder a cada equipa é determinado multiplicando o valor base unitário fixado por portaria do membro do Governo Regional competente em matéria de desporto, pelos seguintes índices:
 
 a) Até ao escalão de infantis ou similar - 20;
 
@@ -39,6 +39,8 @@ a) Número mínimo de horas de treino definidas para os escalões de formação 
 b) Duração da actividade formativa durante o tempo previsto na alínea b) do n.º 2 do presente artigo;
 
 c) Valor das taxas de referência definidas para o protocolo de utilização das instalações desportivas escolares, previsto no n.º 5 do artigo 80.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 31/2023/A - Diário da República n.º 154/2023, Série I de 2023-08-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/31-2023-216846234), em vigor a partir de 2023-08-10
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 21/2015/A - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/21-2015-70179163), em vigor a partir de 2015-09-04
 
