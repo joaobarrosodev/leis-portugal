@@ -28,4 +28,8 @@ d) Para outros efeitos, desde que exista acordo dos Estados que criaram a equipa
 
 8 - Pode ser permitida, por acordo, a participação nas equipas de investigação conjuntas de pessoas que não sejam representantes dos Estados que as criaram, de acordo com a legislação nacional ou outro instrumento jurídico aplicável, não gozando estas pessoas dos direitos conferidos aos membros destacados pelos Estados, salvo acordo expresso em contrário.
 
+9 - As informações utilizadas para os fins referidos nas alíneas b), c) e d) do n.º 7 que incluam dados pessoais só podem ser tratadas nos termos da Diretiva (UE) 2016/680 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, transposta para a ordem jurídica interna pela Lei n.º 59/2019, de 8 de agosto.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 42/2023 - Diário da República n.º 155/2023, Série I de 2023-08-10](https://diariodarepublica.pt/dr/detalhe/lei/42-2023-217571942), em vigor a partir de 2023-08-11
+
 > Aditado pelo/a Artigo Único do/a [Lei n.º 48/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/48-2003-656099), em vigor a partir de 2003-08-27

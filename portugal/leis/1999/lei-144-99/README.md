@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-09-15 | Lei n.º 48/2007 |
 | 2010-04-10 | Lei n.º 115/2009 |
 | 2021-12-16 | Lei n.º 87/2021 |
+| 2023-08-11 | Lei n.º 42/2023 |
