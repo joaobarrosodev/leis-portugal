@@ -24,7 +24,7 @@ e) Beneficiar de aconselhamento jurídico gratuito em todas as fases do procedim
 
 f) Beneficiar de apoio judiciário nos termos da lei.
 
-2 - Sem prejuízo do disposto na alínea a) do número anterior, o SEF fornece ao requerente de asilo ou de proteção subsidiária um folheto informativo numa língua que este possa entender, sem prejuízo de a mesma informação poder ser também prestada oralmente.
+2 - Sem prejuízo do disposto na alínea a) do número anterior, a AIMA, I. P., fornece ao requerente de asilo ou de proteção subsidiária um folheto informativo numa língua que este possa entender, sem prejuízo de a mesma informação poder ser também prestada oralmente.
 
 3 - (Revogado.)
 
@@ -35,5 +35,7 @@ f) Beneficiar de apoio judiciário nos termos da lei.
 6 - Os advogados do requerente, os representantes do ACNUR, o CPR enquanto organização não governamental que atue em seu nome e os representantes de outras organizações não governamentais que desenvolvam atividades nesta área têm ainda direito de acesso a zonas vedadas, como locais de detenção ou de trânsito, para poderem prestar àquele o devido aconselhamento.
 
 7 - Na prestação de declarações a que se refere o artigo 16.º, os requerentes de asilo ou de proteção subsidiária podem fazer-se acompanhar de advogado, sem prejuízo de a respetiva ausência não obstar à realização desse ato processual.
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

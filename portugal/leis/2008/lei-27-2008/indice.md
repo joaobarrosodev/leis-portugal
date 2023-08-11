@@ -20,6 +20,10 @@
 
 [Artigo 7.º — Protecção subsidiária](artigo-0007.md)
 
+[Artigo 7.º-A — Reconhecimento do estatuto de apátrida](artigo-0007-a.md)
+
+[Artigo 7.º-B — Extinção do estatuto de apátrida](artigo-0007-b.md)
+
 [Artigo 8.º — Protecção sur place](artigo-0008.md)
 
 [Artigo 9.º — Exclusão do asilo e proteção subsidiária](artigo-0009.md)
@@ -233,6 +237,8 @@
 [Artigo 84.º — Gratuitidade e urgência dos processos](artigo-0084.md)
 
 [Artigo 85.º — Simplificação, desmaterialização e identificação](artigo-0085.md)
+
+[Artigo 85.º-A — Plataforma de Interoperabilidade da Administração Pública](artigo-0085-a.md)
 
 [Artigo 86.º — Interpretação e integração](artigo-0086.md)
 

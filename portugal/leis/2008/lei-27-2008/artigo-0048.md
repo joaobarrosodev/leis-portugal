@@ -4,4 +4,6 @@
 
 2 - A decisão final sobre qualquer processo de extradição do requerente que esteja pendente fica suspensa enquanto o pedido de protecção internacional se encontre em apreciação, quer na fase administrativa, quer na fase jurisdicional.
 
-3 - Para efeito do cumprimento do disposto no número anterior, a apresentação do pedido de protecção internacional é comunicado pelo Serviço de Estrangeiros e Fronteiras à entidade onde corre o respectivo processo no prazo de dois dias úteis.
+3 - Para efeitos do cumprimento do disposto no número anterior, a apresentação do pedido de proteção internacional é comunicado pela AIMA, I. P., à entidade onde corre o respetivo processo no prazo de dois dias úteis.
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

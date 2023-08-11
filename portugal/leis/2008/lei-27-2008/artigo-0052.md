@@ -1,6 +1,6 @@
 ###### Artigo 52.º — Assistência médica e medicamentosa
 
-1 - É reconhecido aos requerentes de asilo ou de protecção subsidiária e respectivos membros da família o acesso ao Serviço Nacional de Saúde, nos termos a definir por portaria conjunta dos membros do Governo responsáveis pelas áreas da administração interna e da saúde.
+1 - É reconhecido aos requerentes de asilo ou de proteção subsidiária e respetivos membros da família o acesso ao Serviço Nacional de Saúde, nos termos a definir por portaria dos membros do Governo responsáveis pelas áreas das migrações e da saúde.
 
 2 - O documento comprovativo da apresentação do pedido de asilo ou de protecção subsidiária, emitido nos termos do artigo 14.º, considera-se bastante para comprovar a qualidade de requerente, para efeitos do disposto no número anterior.
 
@@ -9,3 +9,5 @@
 4 - Os exames médicos e as medidas a que se refere o número anterior não devem ter carácter sistemático.
 
 5 - Aos requerentes particularmente vulneráveis é prestada assistência médica ou outra que se revele necessária.
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

@@ -100,6 +100,10 @@ ag) «Requerente com necessidades de acolhimento especiais», uma pessoa vulner�
 
 ah) «Retirada do estatuto de proteção internacional», a decisão proferida por autoridade competente que revoga, suprime ou recusa a renovação do estatuto de refugiado ou de proteção subsidiária a uma pessoa.
 
+ai) 'Apátrida' toda a pessoa que não seja considerada por qualquer Estado, segundo a sua legislação ou por efeito de aplicação da lei, como seu nacional.
+
 2 - Para efeitos do disposto na subalínea iv) da alínea n) do número anterior, dependendo das circunstâncias no país de origem, um grupo social específico pode incluir um grupo baseado na identidade de género ou numa característica comum de orientação sexual, não podendo esta ser entendida como incluindo atos tipificados como crime, de acordo com a lei, bem como considerar os aspetos relacionados com o género, embora este por si só não deva criar uma presunção para a qualificação como grupo.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 41/2023 - Diário da República n.º 155/2023, Série I de 2023-08-10](https://diariodarepublica.pt/dr/detalhe/lei/41-2023-217571941), em vigor a partir de 2023-08-11
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

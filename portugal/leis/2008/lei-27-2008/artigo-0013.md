@@ -1,10 +1,10 @@
 ###### Artigo 13.º — Apresentação do pedido
 
-1 - O estrangeiro ou apátrida que entre em território nacional a fim de obter proteção internacional deve apresentar sem demora o seu pedido ao SEF ou a qualquer outra autoridade policial, podendo fazê-lo por escrito ou oralmente, sendo neste caso lavrado auto.
+1 - O estrangeiro ou apátrida que entre em território nacional a fim de obter proteção internacional deve apresentar sem demora o seu pedido à AIMA, I. P., ou a qualquer outra autoridade policial, podendo fazê-lo por escrito ou oralmente, sendo neste caso lavrado auto.
 
-2 - Qualquer autoridade policial que receba o pedido referido no n.º 1 remete-o ao SEF no prazo de quarenta e oito horas.
+2 - Qualquer autoridade policial que receba o pedido referido no número anterior remete-o à AIMA, I. P., no prazo de 48 horas.
 
-3 - O SEF informa imediatamente o representante do ACNUR e o Conselho Português para os Refugiados (CPR) enquanto organização não governamental que atue em seu nome da apresentação do pedido de proteção internacional, podendo estes contactar o requerente logo após a receção de tal comunicação com o objetivo de o informar sobre o respetivo procedimento, bem como sobre a sua possível intervenção no mesmo, a qual depende de consentimento do requerente.
+3 - A AIMA, I. P., informa imediatamente o representante do ACNUR e o Conselho Português para os Refugiados (CPR) enquanto organização não governamental que atue em seu nome da apresentação do pedido de proteção internacional, podendo estes contactar o requerente logo após a receção de tal comunicação com o objetivo de o informar sobre o respetivo procedimento, bem como sobre a sua possível intervenção no mesmo, a qual depende de consentimento do requerente.
 
 4 - O requerente pode solicitar, até à decisão do pedido de proteção internacional, a sua extensão aos membros da família que o acompanhem, quer sejam menores ou maiores, devendo, neste caso, o pedido ser precedido de consentimento prévio expresso das pessoas a cargo, sob pena de inadmissibilidade.
 
@@ -12,6 +12,8 @@
 
 6 - O requerente menor pode apresentar um pedido em seu nome.
 
-7 - O SEF procede ao registo do pedido de proteção internacional no prazo de três dias úteis após a apresentação do mesmo.
+7 - A AIMA, I. P., procede ao registo do pedido de proteção internacional no prazo de três dias úteis após a apresentação do mesmo.
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

@@ -14,12 +14,14 @@ c) No decurso do procedimento especial de determinação do Estado responsável 
 
 4 - Para efeitos da aplicação do número anterior, consideram-se medidas alternativas menos gravosas as seguintes:
 
-a) Apresentação periódica no SEF;
+a) Apresentação periódica na AIMA, I. P.;
 
 b) Obrigação de permanência na habitação com utilização de meios de vigilância eletrónica, nos termos da lei.
 
 5 - A colocação efetuada ao abrigo do presente artigo, bem como as medidas alternativas, são determinadas pelo juízo de pequena instância criminal na respetiva área de jurisdição ou pelo tribunal de comarca nas restantes áreas do país.
 
 6 - No caso de pedidos de proteção internacional apresentados nos postos de fronteira, a permanência em centro de instalação temporária ou espaço equiparado é comunicada no prazo máximo de 48 horas ao juiz de pequena instância criminal da respetiva área de jurisdição, ou ao tribunal de comarca nas restantes áreas do país, para apreciação nos termos do presente artigo.
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

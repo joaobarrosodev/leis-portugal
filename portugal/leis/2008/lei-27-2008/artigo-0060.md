@@ -6,7 +6,7 @@
 
 3 - As condições de acolhimento podem ser total ou parcialmente retiradas se o requerente de asilo ou de proteção subsidiária, injustificadamente:
 
-a) Abandonar o local de residência estabelecido pela autoridade competente sem informar o SEF ou sem a autorização exigível;
+a) Abandonar o local de residência estabelecido pela autoridade competente sem informar a AIMA, I. P., ou sem a autorização exigível;
 
 b) Abandonar o seu local de residência sem informar a entidade competente pelo alojamento;
 
@@ -27,5 +27,7 @@ f) Apresentar um pedido subsequente.
 7 - A redução ou cessação dos benefícios não prejudica o acesso aos cuidados de saúde urgentes, ao tratamento básico de doenças e de perturbações mentais graves e aos cuidados médicos ou outro tipo de assistência necessária aos requerentes com necessidades de acolhimento especiais, incluindo assistência psicológica adequada, se necessário.
 
 8 - Das decisões referidas no n.º 3 cabe impugnação nos termos do n.º 1 do artigo 63.º
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04
