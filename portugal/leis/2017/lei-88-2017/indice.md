@@ -128,6 +128,8 @@
 
 [Artigo 50.º — Entrada em vigor](artigo-0050.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Decisão Europeia de Investigação (DEI)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o n.º 1 do artigo 25.º)](anexo-ii/anexo.md)
