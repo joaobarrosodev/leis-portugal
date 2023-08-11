@@ -6,7 +6,7 @@ a) Contrato de trabalho ou promessa de contrato de trabalho ou contrato de prest
 
 b) Carta convite emitida por instituição de ensino ou de formação profissional; ou
 
-c) Termo de responsabilidade de empresa certificada nos termos definidos por portaria dos membros do Governo responsáveis pelas áreas da administração interna e da economia; ou
+c) Termo de responsabilidade de empresa certificada nos termos definidos por portaria dos membros do Governo responsáveis pelas áreas das migrações e da economia;
 
 d) Carta convite emitida por empresa ou entidade que realize, em território nacional, uma atividade cultural reconhecida pelo membro do Governo responsável pela área da cultura como de interesse para o país ou como tal definida na lei; ou
 
@@ -17,6 +17,8 @@ e) Carta convite emitida por centro de investigação.
 3 - O prazo para a decisão do pedido de visto a que se refere o presente artigo é de 30 dias.
 
 4 - Aos nacionais de Estados terceiros abrangidos pelo presente artigo não é aplicável o regime previsto no artigo 59.º
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064)
 

@@ -22,7 +22,7 @@ c) A publicidade da decisão condenatória.
 
 4 - A sanção acessória referida na alínea c) do n.º 2 do presente artigo pressupõe:
 
-a) A publicação, a expensas do infrator, de um extrato com a identificação do infrator, da infração, da norma violada e da sanção aplicada, no portal do SEF na Internet, num jornal de âmbito nacional e em publicação periódica regional ou local da área da sede do infrator;
+a) A publicação, a expensas do infrator, de um extrato com a identificação do infrator, da infração, da norma violada e da sanção aplicada, no portal da AIMA, I. P., na Internet, num jornal de âmbito nacional e em publicação periódica regional ou local da área da sede do infrator;
 
 b) O envio do extrato referido na alínea anterior à autoridade administrativa competente, sempre que o exercício ou acesso à atividade de serviço prestada pelo infrator careça de permissões administrativas, designadamente alvarás, licenças, autorizações, validações, autenticações, certificações e atos emitidos na sequência de comunicações prévias e registos.
 
@@ -49,5 +49,7 @@ e) Pelo pagamento de quaisquer despesas decorrentes do envio de verbas decorrent
 10 - Em caso de não pagamento das quantias em dívida respeitantes a créditos salariais decorrentes de trabalho efetivamente prestado, bem como pelo pagamento das despesas necessárias à estada e ao afastamento dos cidadãos estrangeiros envolvidos, a nota de liquidação efetuada no respetivo processo constitui título executivo, aplicando-se as normas do processo comum de execução para pagamento de quantia certa.
 
 11 - Se o infrator for pessoa coletiva ou equiparada, respondem pelo pagamento da coima, solidariamente com aquela, os respetivos administradores, gerentes ou diretores.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

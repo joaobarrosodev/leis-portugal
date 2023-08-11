@@ -66,6 +66,8 @@
 
 [Artigo 25.º — Utilização indevida do título de viagem para refugiados](artigo-0025.md)
 
+[Artigo 25.º-A — Título de viagem para apátridas](artigo-0025-a.md)
+
 [Artigo 26.º — Salvo-conduto](artigo-0026.md)
 
 [Artigo 27.º — Documento de viagem para afastamento ou expulsão de cidadãos nacionais de Estados terceiros](artigo-0027.md)
@@ -202,7 +204,7 @@
 
 [Artigo 64.º — Visto de residência para efeitos de reagrupamento familiar](artigo-0064.md)
 
-[Artigo 65.º — Comunicação e notificação do deferimento de pedido de agrupamento e reagrupamento familiar](artigo-0065.md)
+[Artigo 65.º — Comunicação e notificação do deferimento de pedido de reagrupamento familiar](artigo-0065.md)
 
 #### Secção II — Vistos concedidos em postos de fronteira
 
@@ -250,7 +252,9 @@
 
 [Artigo 81.º — Pedido de autorização de residência](artigo-0081-a.md)
 
-[Artigo 82.º — Decisão e notificação](artigo-0082.md)
+[Artigo 82.º — Instrução, decisão e notificação](artigo-0082.md)
+
+[Artigo 81.º-A — Pedido de renovação de autorização de residência](artigo-0081.md)
 
 [Artigo 83.º — Direitos do titular de autorização de residência](artigo-0083.md)
 
@@ -667,6 +671,10 @@
 [Artigo 215.º — Dever de comunicação](artigo-0215.md)
 
 [Artigo 216.º — Regulação](artigo-0216.md)
+
+[Artigo 215.º-A — Portal de dados abertos](artigo-0215-a.md)
+
+[Artigo 215.º-B — Plataforma de Interoperabilidade da Administração Pública](artigo-0215-b.md)
 
 [Artigo 217.º — Disposições transitórias](artigo-0217.md)
 

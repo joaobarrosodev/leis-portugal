@@ -118,11 +118,21 @@ tt) «Convenção de acolhimento» o contrato ou outro documento outorgado pelo 
 
 uu) «Estabelecimento de formação profissional» um estabelecimento público ou privado reconhecido oficialmente e cujos programas de formação sejam reconhecidos.
 
+vv) 'Sistema Integrado de Informação UCFE': sistema de informação de dados pessoais e dados relativos a bens jurídicos que integra informação de natureza policial e de cooperação policial internacional em matéria de fronteiras e estrangeiros, de utilização comum às forças e serviços de segurança, acessível por estas, e demais entidades, de acordo com as suas necessidades e competências legais (SII UCFE);
+
+ww) 'Sistema Integrado de Informação AIMA': sistema de informação de dados pessoais e dados relativos a bens jurídicos que integra informação de natureza não policial e de cooperação internacional em matéria de estrangeiros (SII AIMA).
+
+xx) 'Apátrida' toda a pessoa que não seja considerada por qualquer Estado, segundo a sua legislação ou por efeito de aplicação da lei, como seu nacional.
+
 2 - O montante ou requisito quantitativo mínimo das atividades de investimento previstas nas subalíneas ii) a vi) da alínea d) do número anterior podem ser inferiores em 20 %, quando as atividades sejam efetuadas em territórios de baixa densidade.
 
 3 - Para efeitos do disposto no número anterior, consideram-se territórios de baixa densidade os de nível iii da Nomenclatura de Unidades Territoriais para Fins Estatísticos (NUTS III) com menos de 100 habitantes por Km2 ou um produto interno bruto (PIB) per capita inferior a 75 % da média nacional.
 
 4 - Os imóveis adquiridos nos termos previstos nas subalíneas iii) e iv) da alínea d) do n.º 1 que se destinem a habitação, apenas permitem o acesso ao presente regime caso se situem nas Regiões Autónomas dos Açores e da Madeira ou nos territórios do interior, identificados no anexo à Portaria n.º 208/2017, de 13 de julho.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 41/2023 - Diário da República n.º 155/2023, Série I de 2023-08-10](https://diariodarepublica.pt/dr/detalhe/lei/41-2023-217571941), em vigor a partir de 2023-08-11
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14/2021 - Diário da República n.º 30/2021, Série I de 2021-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2021-157236756), em vigor a partir de 2022-01-01
 

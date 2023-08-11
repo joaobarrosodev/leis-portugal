@@ -1,6 +1,6 @@
 ###### Artigo 129.º — Procedimento de aquisição do estatuto de residente de longa duração
 
-1 - É competente para receber o pedido de concessão do estatuto de residente de longa duração a delegação do SEF da área da residência do requerente.
+1 - É competente para receber o pedido de concessão do estatuto de residente de longa duração a delegação da AIMA, I. P., da área da residência do requerente.
 
 2 - O pedido é acompanhado dos documentos comprovativos de que o nacional de um Estado terceiro preenche as condições enunciadas no artigo 126.º, bem como de um documento de viagem válido ou de cópia autenticada do mesmo.
 
@@ -18,6 +18,8 @@
 
 9 - O estatuto de residente de longa duração tem carácter permanente com base num título renovável.
 
-10 - A concessão do estatuto de residente de longa duração a nacional de Estado terceiro com autorização de residência concedida ao abrigo do artigo 116.º é comunicada pelo SEF ao Estado membro que lhe concedeu pela primeira vez o estatuto de residente de longa duração.
+10 - A concessão do estatuto de residente de longa duração a nacional de Estado terceiro com autorização de residência concedida ao abrigo do artigo 116.º é comunicada pela AIMA, I. P., ao Estado membro que lhe concedeu pela primeira vez o estatuto de residente de longa duração.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

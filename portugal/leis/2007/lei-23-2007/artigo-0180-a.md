@@ -1,6 +1,6 @@
 ###### Artigo 180.º-A — Implementação de decisões de afastamento
 
-1 - A decisão de organização ou participação do Estado Português em voos comuns para afastamento do território de dois ou mais Estados membros de cidadãos nacionais de países terceiros objeto de decisão de afastamento coercivo ou de expulsão judicial é da competência do diretor nacional do SEF.
+1 - A decisão de organização ou participação do Estado Português em voos comuns para afastamento do território de dois ou mais Estados membros de cidadãos nacionais de países terceiros objeto de decisão de afastamento coercivo ou de expulsão judicial é da competência do diretor nacional da PSP.
 
 2 - A referida decisão pauta-se por princípios de eficácia através da partilha dos recursos existentes e, em especial, pela observância das convenções ou acordos internacionais em matéria de direitos humanos que vinculam os Estados membros.
 
@@ -21,5 +21,7 @@ c) Monitorizar cada operação conjunta de afastamento, mediante acompanhamento 
 d) Elaborar relatório interno e confidencial da operação conjunta de afastamento integrando, preferencialmente e caso existam, declarações de incidentes ou de aplicação de medidas coercivas ou médicas e os relatórios parciais dos outros Estados membros participantes.
 
 5 - Sem prejuízo da observância da Decisão do Conselho n.º 2004/573/CE e respetivo anexo, à participação do Estado Português nas operações conjuntas organizadas por outros Estados membros aplica-se, com as necessárias adaptações, o regime constante do presente artigo.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

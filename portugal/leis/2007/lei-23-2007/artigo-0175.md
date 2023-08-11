@@ -18,4 +18,6 @@ e) A presença do nacional de um Estado terceiro em território nacional constit
 
 4 - As autorizações de trânsito aeroportuário já concedidas podem ser revogadas se posteriormente se tornarem conhecidos factos que, nos termos do n.º 2, justifiquem a recusa de trânsito.
 
-5 - O SEF comunica às autoridades competentes do Estado membro requerente, sem demora, a recusa ou revogação da autorização de trânsito aeroportuário, nos termos do n.º 2 ou do número anterior, ou a impossibilidade da sua realização por qualquer outro motivo, fundamentando a decisão.
+5 - A PSP comunica às autoridades competentes do Estado membro requerente, sem demora, a recusa ou revogação da autorização de trânsito aeroportuário, nos termos do n.º 2 ou do número anterior, ou a impossibilidade da sua realização por qualquer outro motivo, fundamentando a decisão.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

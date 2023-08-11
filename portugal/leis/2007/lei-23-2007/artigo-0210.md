@@ -1,6 +1,6 @@
 ###### Artigo 210.º — Isenção ou redução de taxas
 
-1 - Sem prejuízo do disposto no artigo anterior, o director-geral do SEF pode, excepcionalmente, conceder a isenção ou redução do montante das taxas devidas pelos procedimentos previstos na presente lei.
+1 - Sem prejuízo do disposto no artigo anterior, o comandante-geral da GNR, o diretor nacional da PSP e o conselho diretivo da AIMA, I. P., no âmbito das suas atribuições, podem, excecionalmente, conceder a isenção ou redução do montante das taxas devidas pelos procedimentos previstos na presente lei.
 
 2 - Estão isentos de taxa:
 
@@ -15,5 +15,7 @@ d) Os vistos e autorizações de residência concedidos a cidadãos estrangeiros
 e) Os vistos especiais.
 
 3 - Beneficiam de isenção ou redução de taxas os nacionais de países terceiros quando nesses países seja assegurado idêntico tratamento aos cidadãos portugueses.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

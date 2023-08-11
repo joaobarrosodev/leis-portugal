@@ -20,7 +20,9 @@ e) Até um ano, se o interessado for titular de um visto de estada temporária.
 
 5 - Sem prejuízo das sanções previstas na presente lei e salvo quando ocorram circunstâncias excepcionais, não são deferidos os pedidos de prorrogação de permanência quando sejam apresentados decorridos 30 dias após o termo do período de permanência autorizado.
 
-6 - A prorrogação de permanência é concedida sob a forma de vinheta autocolante de modelo a aprovar por portaria do Ministro da Administração Interna.
+6 - A prorrogação de permanência é concedida sob a forma de vinheta autocolante de modelo a aprovar por portaria do membro do Governo responsável pela área das migrações.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2022-08-26
 

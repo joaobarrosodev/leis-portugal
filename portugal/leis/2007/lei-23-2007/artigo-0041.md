@@ -4,7 +4,7 @@
 
 2 - Enquanto não se efectuar o reembarque, o passageiro fica a cargo da transportadora, sendo da sua responsabilidade o pagamento da taxa correspondente à estada do passageiro no centro de instalação temporária ou espaço equiparado.
 
-3 - Sempre que tal se justifique, o cidadão estrangeiro que não reúna as condições de entrada é afastado do território português sob escolta, a qual é assegurada pelo SEF.
+3 - Sempre que tal se justifique, o cidadão estrangeiro que não reúna as condições de entrada é afastado do território português sob escolta, a qual é assegurada pela força de segurança competente, no âmbito das respetivas atribuições.
 
 4 - São da responsabilidade da transportadora as despesas a que a utilização da escolta der lugar, incluindo o pagamento da respectiva taxa.
 
@@ -13,3 +13,5 @@
 a) A transportadora que o deveria encaminhar para o país de destino se recusar a embarcá-lo;
 
 b) As autoridades do Estado de destino lhe tiverem recusado a entrada e o tiverem reencaminhado para território português.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

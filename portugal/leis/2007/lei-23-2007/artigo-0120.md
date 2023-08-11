@@ -6,6 +6,8 @@ a) Por razões de ordem pública ou de segurança pública, devendo ser tomada e
 
 b) Quando deixarem de estar preenchidas as condições previstas nos artigos 116.º e 118.º
 
-2 - O cancelamento ou a não renovação de autorização de residência do residente de longa duração bem como a dos membros da sua família é comunicação pelo SEF às autoridades competentes do Estado membro que concedeu o estatuto de residente de longa duração.
+2 - O cancelamento ou a não renovação de autorização de residência do residente de longa duração bem como a dos membros da sua família é comunicado pela AIMA, I. P., às autoridades competentes do Estado membro que concedeu o estatuto de residente de longa duração.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

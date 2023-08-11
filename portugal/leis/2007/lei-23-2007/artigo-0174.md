@@ -4,13 +4,13 @@
 
 2 - O pedido de trânsito aeroportuário, com ou sem escolta, e de medidas de apoio com ele relacionadas, designadamente as referidas no n.º 2 do artigo 177.º, é apresentado por escrito e deve ser comunicado ao Estado membro requerido o mais rapidamente possível e nunca menos de dois dias antes do trânsito.
 
-3 - É competente para formular o pedido de trânsito aeroportuário o director-geral do SEF, com faculdade de delegação.
+3 - É competente para formular o pedido de trânsito aeroportuário o diretor nacional da PSP, com faculdade de delegação.
 
 4 - Não pode ser iniciado o trânsito aeroportuário sem autorização do Estado membro requerido, salvo nos casos em que não haja resposta ao pedido referido no n.º 1 dentro dos prazos em que o Estado membro requerido está obrigado, podendo a operação de trânsito ser iniciada mediante mera notificação.
 
 5 - Para efeitos do tratamento do pedido referido no n.º 1, são enviadas ao Estado membro requerido as informações que constam do formulário de pedido e de autorização de trânsito aeroportuário, que figura em anexo à Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0110" title="Link para Directiva da Comunidade Europeia">2003/110/CE</a>, do Conselho, de 25 de Novembro.
 
-6 - O SEF toma as medidas adequadas a assegurar que a operação de trânsito tenha lugar com a máxima brevidade possível, o mais tardar dentro de vinte e quatro horas.
+6 - A PSP toma as medidas adequadas a assegurar que a operação de trânsito tenha lugar com a máxima brevidade possível, o mais tardar dentro de 24 horas.
 
 7 - É readmitido imediatamente em território português o nacional de Estado terceiro se:
 
@@ -22,6 +22,8 @@ c) Não tiver sido possível executar a medida de afastamento do nacional de um 
 
 d) O trânsito aeroportuário não for possível por qualquer outro motivo.
 
-8 - As despesas necessárias à readmissão do nacional de um Estado terceiro são suportadas pelo SEF.
+8 - As despesas necessárias à readmissão do nacional de um Estado terceiro são suportadas pela PSP.
 
-9 - Os encargos com as medidas de apoio ao trânsito aeroportuário referidas no n.º 2 do artigo 177.º, tomadas pelo Estado membro requerido, são suportados pelo SEF.
+9 - Os encargos com as medidas de apoio ao trânsito aeroportuário referidas no n.º 2 do artigo 177.º, tomadas pelo Estado membro requerido, são suportados pela PSP.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

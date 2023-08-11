@@ -28,7 +28,9 @@ f) Se verificar a ocorrência de uma das situações previstas nas alíneas c) e
 
 4 - A decisão de indeferimento de concessão ou de renovação, bem como de cancelamento, tem em consideração as circunstâncias específicas do caso e respeitam o princípio da proporcionalidade.
 
-5 - Sempre que o investigador ou estudante do ensino superior se encontre a residir no território de outro Estado membro ao abrigo das disposições de mobilidade e o SEF tiver conhecimento da situação, notifica as autoridades desse Estado membro do cancelamento da autorização de residência ao abrigo do n.º 3.
+5 - Sempre que o investigador ou estudante do ensino superior se encontre a residir no território de outro Estado membro ao abrigo das disposições de mobilidade e a AIMA, I. P., tiver conhecimento da situação, notifica as autoridades desse Estado membro do cancelamento da autorização de residência ao abrigo do n.º 3.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26
 

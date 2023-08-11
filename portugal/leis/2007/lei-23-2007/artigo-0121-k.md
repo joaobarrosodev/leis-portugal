@@ -12,6 +12,8 @@
 
 6 - Quando o pedido seja indeferido com fundamento na alínea a) do n.º 4 do artigo 121.º-B, a responsabilidade pelas despesas referidas no número anterior é exclusiva da entidade empregadora.
 
-7 - As decisões proferidas sobre os pedidos apresentados nos termos do presente artigo são comunicadas, por escrito, pelo SEF, às autoridades do Estado membro do qual provém o titular do 'cartão azul UE', preferencialmente por via eletrónica.
+7 - As decisões proferidas sobre os pedidos apresentados nos termos do presente artigo são comunicadas, por escrito, pela AIMA, I. P., às autoridades do Estado membro do qual provém o titular do 'cartão azul UE', preferencialmente por via eletrónica.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

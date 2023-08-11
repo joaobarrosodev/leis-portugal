@@ -22,16 +22,18 @@ i) Apresente garantia, por parte da empresa de acolhimento, de cumprimento duran
 
 2 - Ao requerente não é exigido visto de residência nos termos da alínea a) do n.º 1 do artigo 77.º, devendo, no entanto, ter entrado legalmente em território nacional.
 
-3 - Os trabalhadores transferidos dentro de uma empresa para empresa de acolhimento pertencente à mesma empresa ou grupo de empresas certificadas nos termos de portaria dos membros do Governo responsáveis pelas áreas da administração interna e da economia para efeitos de aplicação da presente lei, estão dispensados de apresentar documentos comprovativos das condições estabelecidas nas alíneas b), c), e), h) e i) do n.º 1, sendo facilitada ainda a emissão de visto que possibilite a sua entrada em território nacional.
+3 - Os trabalhadores transferidos dentro de uma empresa para empresa de acolhimento pertencente à mesma empresa ou grupo de empresas certificadas nos termos de portaria dos membros do Governo responsáveis pelas áreas das migrações e da economia para efeitos de aplicação da presente lei estão dispensados de apresentar documentos comprovativos das condições estabelecidas nas alíneas b), c), e), h) e i) do n.º 1, sendo facilitada ainda a emissão de visto que possibilite a sua entrada em território nacional.
 
 4 - A certificação referida no número anterior é válida por um período de 5 anos, podendo ser cancelada caso se verifique uma das situações referidas no n.º 1 ou a empresa de acolhimento não cumpra a legislação em matéria de condições de trabalho e de pagamento de remuneração menos favorável comparativamente à que é paga aos trabalhadores nacionais com idênticas funções.
 
 5 - A empresa de acolhimento comunica ao ministério responsável pela área da economia, no prazo máximo de 30 dias, qualquer alteração das condições de certificação, sob pena da sua revogação.
 
-6 - O ministério responsável pela área da economia mantém junto do SEF e da Direção-Geral dos Assuntos Consulares e das Comunidades Portuguesas uma lista atualizada das empresas certificadas nos termos do n.º 3.
+6 - O membro do Governo responsável pela área da economia mantém junto da AIMA, I. P., e da Direção-Geral dos Assuntos Consulares e das Comunidades Portuguesas uma lista atualizada das empresas certificadas nos termos do n.º 3.
 
 7 - A autorização de residência para trabalhador transferido dentro da empresa tem validade de um ano ou validade corresponde à duração da transferência para o território nacional, podendo ser renovada por iguais períodos, até ao limite de três anos, no caso dos gestores e especialistas, ou de um ano, no caso dos empregados estagiários, desde que se mantenham as condições da sua concessão.
 
 8 - Ao titular de uma autorização de residência para trabalhador transferido dentro da empresa é emitido um título de residência de acordo com o modelo uniforme de título de residência para nacionais de Estados terceiros previsto no Regulamento (CE) n.º 1030/2002, do Conselho, de 13 de junho de 2002, e na legislação nacional, devendo ser inscrita na rubrica 'tipo de título' a designação 'ICT'.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26

@@ -1,6 +1,10 @@
 ###### Artigo 96.º — Procedimento, acesso à informação e garantias processuais
 
-1 - O pedido de concessão ou renovação de autorização de residência ao abrigo da presente subsecção deve ser apresentado pelo nacional de Estado terceiro junto da direção ou da delegação regional do SEF da sua área de residência.
+1 - O pedido de concessão ou renovação de autorização de residência ao abrigo da presente subsecção é apresentado pelo nacional de Estado terceiro:
+
+a) No caso de pedidos de concessão, junto dos serviços descentralizados da AIMA, I. P., da sua área de residência;
+
+b) No caso de pedidos de renovação, junto dos serviços do IRN, I. P., a designar pelo presidente do conselho diretivo, exceto quando o pedido for apresentado na Região Autónoma da Madeira, caso em que é apresentado junto dos serviços regionais competentes para prosseguir as atribuições transferidas pelo Decreto-Lei n.º 247/2003, de 8 de outubro, sem prejuízo das especificidades regionais a introduzir em diploma regional adequado.
 
 2 - O pedido é acompanhado dos documentos comprovativos de que o requerente preenche as condições previstas na presente subsecção.
 
@@ -15,6 +19,8 @@
 7 - Ao titular de autorização de residência concedida ao abrigo da presente subsecção é emitido um título de residência de acordo com o modelo uniforme de título de residência para nacionais de Estados terceiros, previsto no Regulamento (CE) n.º 1030/2002, do Conselho, de 13 de junho de 2002, devendo ser inscrita na rubrica 'tipo de título' a menção 'investigador', 'estudante do ensino superior', 'estudante do ensino secundário', 'estagiário' ou 'voluntário', consoante o caso.
 
 8 - Quando ao investigador seja concedida autorização de residência no quadro de um programa da União Europeia ou multilateral específico que inclua medidas de mobilidade, deve o título de residência incluir a menção 'mobilidade-investigador'.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26
 

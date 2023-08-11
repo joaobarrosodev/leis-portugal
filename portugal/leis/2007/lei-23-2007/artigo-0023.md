@@ -12,4 +12,6 @@ c) Por quem, na falta dos progenitores, exerça, nos termos da lei, o poder pate
 
 3 - Tratando-se de indivíduos declarados interditos ou inabilitados, o pedido é formulado por quem exercer a tutela ou a curatela sobre os mesmos.
 
-4 - O director-geral do SEF pode, em casos justificados, suprir, por despacho, as intervenções previstas nos n.os 2 e 3.
+4 - O conselho diretivo da AIMA, I. P., pode, em casos justificados, suprir, por despacho, as intervenções previstas nos n.os 2 e 3.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

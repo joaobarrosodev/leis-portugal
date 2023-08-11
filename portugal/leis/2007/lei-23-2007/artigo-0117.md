@@ -1,6 +1,6 @@
 ###### Artigo 117.º — Pedido de autorização de residência
 
-1 - No prazo de três meses a contar da sua entrada no território nacional, o residente de longa duração referido no artigo anterior deve apresentar um pedido de autorização de residência junto do SEF.
+1 - No prazo de três meses a contar da sua entrada no território nacional, o residente de longa duração referido no artigo anterior deve apresentar um pedido de autorização de residência junto da AIMA, I. P.
 
 2 - O pedido referido no número anterior é acompanhado de documentos comprovativos de que o requerente preenche as condições de exercício do seu direito de residência referidas no artigo anterior.
 
@@ -10,10 +10,12 @@
 
 5 - Se o pedido não for acompanhado dos documentos indicados nos n.os 2 e 3, ou em circunstâncias excepcionais motivadas pela complexidade da análise do pedido, o prazo previsto no número anterior pode ser prorrogado por um período não superior a três meses, devendo o requerente ser informado desta prorrogação.
 
-6 - É competente para a decisão sobre a concessão de autorização de residência ao abrigo da presente secção o director-geral do SEF, com faculdade de delegação.
+6 - É competente para a decisão sobre a concessão de autorização de residência ao abrigo da presente secção o conselho diretivo da AIMA, I. P., com faculdade de delegação.
 
 7 - A falta de decisão no prazo de seis meses equivale a deferimento do pedido de autorização de residência.
 
-8 - A concessão de autorização de residência ao residente de longa duração bem como aos membros da sua família é comunicada pelo SEF às autoridades competentes do Estado membro que concedeu o estatuto de residente de longa duração.
+8 - A concessão de autorização de residência ao residente de longa duração bem como aos membros da sua família é comunicada pela AIMA, I. P., às autoridades competentes do Estado membro que concedeu o estatuto de residente de longa duração.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

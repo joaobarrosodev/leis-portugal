@@ -22,7 +22,9 @@ d) Não tenham sido condenados em pena ou penas que, isolada ou cumulativamente,
 
 7 - O recibo do pedido de renovação de autorização de residência produz os mesmos efeitos do título de residência durante um prazo de 60 dias, renovável.
 
-8 - O SEF pode celebrar protocolos com as autarquias locais, bem como com os órgãos e serviços das Regiões Autónomas, com vista a facilitar e simplificar os procedimentos de recepção e encaminhamento de pedidos de renovação de autorização de residência e respectivos títulos.
+8 - A AIMA, I. P., e o Instituto dos Registos e do Notariado, I. P. (IRN, I. P.), podem celebrar protocolos com as autarquias locais, bem como os órgãos e serviços das regiões autónomas e outros órgãos da Administração Pública, com vista a facilitar e simplificar os procedimentos de receção e encaminhamento de pedidos de renovação de autorização de residência e respetivos títulos.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2022-08-26
 

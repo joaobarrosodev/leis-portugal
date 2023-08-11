@@ -6,9 +6,9 @@ a) Não tenha sido sujeito a medida de afastamento e se encontre no período sub
 
 b) Não esteja indicado, para efeitos de regresso, acompanhado de uma proibição de entrada e de permanência no SIS por qualquer Estado membro da União Europeia ou onde vigore a Convenção de Aplicação;
 
-c) Não esteja indicado, para efeitos de recusa de entrada e de permanência, nos termos do artigo 33.º no Sistema Integrado de Informação do SEF, ou para efeitos de regresso;
+c) Não esteja indicado, para efeitos de recusa de entrada e de permanência, nos termos do artigo 33.º no SII UCFE, ou para efeitos de regresso;
 
-d) Disponha de meios de subsistência, definidos por portaria dos membros do Governo responsáveis pela área da administração interna e da solidariedade e segurança social;
+d) Disponha de meios de subsistência, definidos por portaria dos membros do Governo responsáveis pelas áreas das migrações e da solidariedade e segurança social;
 
 e) Disponha de documento de viagem válido;
 
@@ -31,6 +31,8 @@ g) Disponha de autorização parental ou documento equivalente, quando o requere
 8 - O visto de residência concedido para estudo, intercâmbio de estudantes, atividade de investigação ou voluntariado contém a menção de «investigador», «estudante de ensino superior», «estudante do ensino secundário», «estagiário» ou «voluntário» na rubrica observações da vinheta.
 
 9 - A decisão de concessão de vistos de residência ou de estada temporária a cidadãos nacionais de países terceiros objeto de indicações de regresso ou para efeitos de recusa de entrada e de permanência, compete ao diretor-geral dos Assuntos Consulares e das Comunidades Portuguesas.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2022-08-26
 

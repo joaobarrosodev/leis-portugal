@@ -24,12 +24,14 @@ e) Ausência do território nacional por um período de seis anos consecutivos.
 
 7 - A perda do estatuto de residente de longa duração implica o cancelamento da autorização de residência e a apreensão do título de residência CE de longa duração.
 
-8 - O cancelamento da autorização de residência do residente de longa duração é da competência do Ministro da Administração Interna, com a faculdade de delegação no director-geral do SEF.
+8 - O cancelamento da autorização de residência do residente de longa duração é da competência do membro do Governo responsável pela área das migrações, com a faculdade de delegação no conselho diretivo da AIMA, I. P.
 
 9 - Se a perda do estatuto de residente de longa duração conduzir ao afastamento de território nacional de cidadão de Estado terceiro que tenha sido titular do título UE de longa duração previsto no n.º 4 do artigo 130.º, esse afastamento só pode ser efetuado para o país identificado nas observações.
 
 10 - Na situação referida no número anterior, se relativamente ao cidadão de Estado terceiro existirem razões sérias para crer que atenta contra a segurança nacional ou ordem pública, se tiver sido condenado por sentença transitada em julgado por crime doloso a que corresponda pena efetiva de mais de um ano de prisão, ainda que, no caso de condenação por crime doloso previsto na presente lei ou com ele conexo ou por crime de terrorismo, por criminalidade violenta ou por criminalidade especialmente violenta ou altamente organizada, a respetiva execução tenha sido suspensa, ou se lhe tiver sido retirada a proteção internacional conferida por outro Estado membro, o afastamento pode ser efetuado para país diferente, observado o princípio da não repulsão.
 
 11 - Se a perda do estatuto de residente de longa duração não conduzir ao afastamento, é concedida à pessoa em causa uma autorização de residência com dispensa de visto.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

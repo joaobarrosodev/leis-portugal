@@ -1,11 +1,13 @@
 ###### Artigo 105.º — Prazo
 
-1 - Logo que possível, e em todo o caso no prazo de três meses, o SEF notifica por escrito a decisão ao requerente.
+1 - Logo que possível, e em todo o caso no prazo de três meses, a AIMA, I. P., notifica por escrito a decisão ao requerente.
 
 2 - Em circunstâncias excepcionais associadas à complexidade da análise do pedido, o prazo a que se refere o número anterior pode ser prorrogado por três meses, sendo o requerente informado desta prorrogação.
 
 3 - Corresponde a deferimento tácito do pedido a ausência de decisão no prazo de seis meses.
 
-4 - Em caso de deferimento tácito, o SEF certifica-o, a pedido do interessado, comunicando-o, no prazo de quarenta e oito horas, à Direcção-Geral dos Assuntos Consulares e Comunidades Portuguesas, para efeitos de emissão do visto de residência nos termos do artigo 64.º
+4 - Em caso de deferimento tácito, a AIMA, I. P., certifica-o, a pedido do interessado, comunicando-o, no prazo de 48 horas, à Direção-Geral dos Assuntos Consulares e Comunidades Portuguesas, para efeitos de emissão do visto de residência nos termos do artigo 64.º
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

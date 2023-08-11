@@ -18,12 +18,14 @@ b) A trabalhar em território nacional até à decisão sobre o seu pedido, desd
 
 7 - A autorização de residência tem validade de um ano ou validade corresponde à duração da transferência para o território nacional, podendo ser renovada por iguais períodos até ao limite de três anos no caso dos gestores e especialistas, ou de um ano no caso dos empregados estagiários, desde que se mantenham as condições da sua concessão.
 
-8 - A empresa de acolhimento comunica ao SEF qualquer alteração que afete as condições com base nas quais a autorização para mobilidade de longo prazo foi concedida.
+8 - A empresa de acolhimento comunica à AIMA, I. P., qualquer alteração que afete as condições com base nas quais a autorização para mobilidade de longo prazo foi concedida.
 
 9 - A concessão de autorização de residência para mobilidade de longa duração é comunicada às autoridades do Estado membro que emitiu a autorização de residência ICT.
 
 10 - Sem prejuízo do disposto no n.º 5, ao indeferimento dos pedidos de concessão ou renovação de autorização de residência para mobilidade de longa duração e ao seu cancelamento é aplicável o disposto no artigo 124.º-C.
 
 11 - É aplicável à autorização de residência para mobilidade de longa duração o disposto no artigo 124.º-D.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26
