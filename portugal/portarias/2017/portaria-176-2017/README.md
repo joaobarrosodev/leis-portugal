@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2017-05-29 | Portaria n.º 176/2017 |
+| 2023-08-12 | Portaria n.º 258/2023 |

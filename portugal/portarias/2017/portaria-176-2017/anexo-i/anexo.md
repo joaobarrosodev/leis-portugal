@@ -3,3 +3,5 @@
 Coordenadas das captações
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 258/2023 - Diário da República n.º 156/2023, Série I de 2023-08-11](https://diariodarepublica.pt/dr/detalhe/portaria/258-2023-219826019), em vigor a partir de 2023-08-12
