@@ -19,3 +19,5 @@ b) Ao pessoal afecto à Escola aplica-se-lhes a convenção colectiva de trabalh
 7 - O pessoal a contratar em regime de contrato individual de trabalho é recrutado através de oferta pública de emprego.
 
 8 - Em casos excepcionais, devidamente fundamentados, podem ser contratados directamente e mediante convite pelo Secretário Regional de Educação, sob proposta do director da EPHTM, profissionais de reconhecida competência, com dispensa da formalidade prevista no número anterior.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2023/M - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2023-219915289), em vigor a partir de 2023-08-15, produz efeitos a partir de 2023-09-01

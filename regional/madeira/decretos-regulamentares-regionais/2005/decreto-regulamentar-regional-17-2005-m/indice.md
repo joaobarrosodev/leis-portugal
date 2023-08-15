@@ -8,9 +8,15 @@
 
 [Artigo 3.º — Revogação](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2023/M - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2023-219915289), em vigor a partir de 2023-08-15, produz efeitos a partir de 2023-09-01
+
 ### Capítulo I — Natureza e atribuições
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2023/M - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2023-219915289), em vigor a partir de 2023-08-15, produz efeitos a partir de 2023-09-01
 
 [Artigo 1.º — Natureza e atribuições](anexo/artigo-0001.md)
 
@@ -18,7 +24,11 @@
 
 ### Capítulo II — Órgãos, serviços, património e competências
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2023/M - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2023-219915289), em vigor a partir de 2023-08-15, produz efeitos a partir de 2023-09-01
+
 #### Secção I — Estrutura e património
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2023/M - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2023-219915289), em vigor a partir de 2023-08-15, produz efeitos a partir de 2023-09-01
 
 [Artigo 3.º — Estrutura](anexo/artigo-0003.md)
 
@@ -26,23 +36,33 @@
 
 #### Secção II — Director
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2023/M - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2023-219915289), em vigor a partir de 2023-08-15, produz efeitos a partir de 2023-09-01
+
 [Artigo 5.º — Director](anexo/artigo-0005.md)
 
 [Artigo 6.º — Competências do director](anexo/artigo-0006.md)
 
 #### Secção III — Conselho consultivo
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2023/M - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2023-219915289), em vigor a partir de 2023-08-15, produz efeitos a partir de 2023-09-01
+
 [Artigo 7.º — Composição e competências](anexo/artigo-0007.md)
 
 #### Secção IV — Conselho pedagógico
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2023/M - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2023-219915289), em vigor a partir de 2023-08-15, produz efeitos a partir de 2023-09-01
 
 [Artigo 8.º — Composição e competências](anexo/artigo-0008.md)
 
 #### Secção V — Conselho administrativo
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2023/M - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2023-219915289), em vigor a partir de 2023-08-15, produz efeitos a partir de 2023-09-01
+
 [Artigo 9.º — Composição e competências](anexo/artigo-0009.md)
 
 #### Secção VI — Serviços de apoio
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2023/M - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2023-219915289), em vigor a partir de 2023-08-15, produz efeitos a partir de 2023-09-01
 
 [Artigo 10.º — Gabinete Técnico e de Estudos](anexo/artigo-0010.md)
 
@@ -53,6 +73,8 @@
 [Artigo 13.º — Núcleo de Projectos Comunitários](anexo/artigo-0013.md)
 
 #### Secção VII — Direcções sectoriais
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2023/M - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2023-219915289), em vigor a partir de 2023-08-15, produz efeitos a partir de 2023-09-01
 
 [Artigo 14.º — Competências dos directores sectoriais](anexo/artigo-0014.md)
 
@@ -80,9 +102,13 @@
 
 #### Secção VIII — Internato de alunos
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2023/M - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2023-219915289), em vigor a partir de 2023-08-15, produz efeitos a partir de 2023-09-01
+
 [Artigo 26.º](anexo/artigo-0026.md)
 
 #### Secção IX — Estabelecimentos de aplicação
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2023/M - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2023-219915289), em vigor a partir de 2023-08-15, produz efeitos a partir de 2023-09-01
 
 [Artigo 27.º — Hotel de Aplicação](anexo/artigo-0027.md)
 
@@ -94,9 +120,13 @@
 
 ### Capítulo III — Regime disciplinar
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2023/M - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2023-219915289), em vigor a partir de 2023-08-15, produz efeitos a partir de 2023-09-01
+
 [Artigo 31.º — Regime](anexo/artigo-0031.md)
 
 ### Capítulo IV — Do pessoal
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2023/M - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2023-219915289), em vigor a partir de 2023-08-15, produz efeitos a partir de 2023-09-01
 
 [Artigo 32.º — Pessoal dirigente](anexo/artigo-0032.md)
 
@@ -109,6 +139,8 @@
 [Artigo 36.º — Actos notariais](anexo/artigo-0036.md)
 
 ### Capítulo V — Disposições transitórias e finais
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2023/M - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2023-219915289), em vigor a partir de 2023-08-15, produz efeitos a partir de 2023-09-01
 
 [Artigo 37.º — Quadro de pessoal](anexo/artigo-0037.md)
 

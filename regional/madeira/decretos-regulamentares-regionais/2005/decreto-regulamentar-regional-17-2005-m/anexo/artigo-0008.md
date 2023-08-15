@@ -29,3 +29,5 @@ g) Propor os planos curriculares para os cursos de formação e de aperfeiçoame
 h) Aprovar os programas das disciplinas referentes aos cursos de formação e de aperfeiçoamento, bem como os respectivos sistemas de classificação do aproveitamento;
 
 i) Emitir parecer sobre outros assuntos de natureza pedagógica que lhe sejam submetidos.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2023/M - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2023-219915289), em vigor a partir de 2023-08-15, produz efeitos a partir de 2023-09-01
