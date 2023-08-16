@@ -6,12 +6,4 @@
 
 3. A presente decisão é revogada em conformidade com os planos aprovados para a cessação da Iniciativa e sem prejuízo dos procedimentos relativos à auditoria e apresentação das contas do pilar militar, estabelecidos na Decisão (PESC) 2021/509.
 
-Feito em Bruxelas, em 3 de agosto de 2023.
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**P. NAVARRO RÍOS**
-
 ---
