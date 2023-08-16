@@ -152,9 +152,9 @@ Sem prejuízo das demais disposições do presente regulamento, um corante inclu
 | 141 | Bis(ortofosfato) de trimanganês | 77745 |  |  | Vermelha |  |  |  |  |
 | 142 | Prata | 77820 |  | 231-131-3 | Branca |  |  | Critérios de pureza tal como estabelecidos na Directiva 95/45/CE da Comissão (E 174) |  |
 | [▼M40](http://publications.europa.eu/resource/celex/32021R0850) |  |  |  |  |  |  |  |  |  |
-| 143 | Dióxido de titânio [(^1^)](http://publications.europa.eu/resource/cellar/3c4acaa1-6a6c-11ed-b14f-01aa75ed71a1.0020.02/DOC_2#E0053) | 77891 |  | 236-675-5 | Branco |  |  | — Critérios de pureza conforme estabelecidos na Diretiva 95/45/CE da Comissão (E171) — Dióxido de titânio na forma de pó contendo 1% ou mais de partículas com diâmetro aerodinâmico ≤ 10 μm, a usar em conformidade com o anexo III, n.º 321 |  |
+| 143 | Dióxido de titânio [(^1^)](http://publications.europa.eu/resource/cellar/ade14bc2-4126-11ee-b2f2-01aa75ed71a1.0020.02/DOC_1#E0059) | 77891 |  | 236-675-5 | Branco |  |  | — Critérios de pureza conforme estabelecidos na Diretiva 95/45/CE da Comissão (E171) — Dióxido de titânio na forma de pó contendo 1% ou mais de partículas com diâmetro aerodinâmico ≤ 10 μm, a usar em conformidade com o anexo III, n.º 321 |  |
 | [▼M24](http://publications.europa.eu/resource/celex/32017R1413) |  |  |  |  |  |  |  |  |  |
-| 144 | Óxido de zinco [(^2^)](http://publications.europa.eu/resource/cellar/3c4acaa1-6a6c-11ed-b14f-01aa75ed71a1.0020.02/DOC_2#E0054) | CI 77947 | 1314-13-2 | 215-222-5 | Branca |  |  | Não utilizar em aplicações que possam conduzir à exposição dos pulmões do utilizador final por inalação. |  |
+| 144 | Óxido de zinco [(^2^)](http://publications.europa.eu/resource/cellar/ade14bc2-4126-11ee-b2f2-01aa75ed71a1.0020.02/DOC_1#E0060) | CI 77947 | 1314-13-2 | 215-222-5 | Branca |  |  | Não utilizar em aplicações que possam conduzir à exposição dos pulmões do utilizador final por inalação. |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009R1223) |  |  |  |  |  |  |  |  |  |
 | 145 | Lactoflavina (riboflavina) | Lactoflavin |  | 201-507-1/204-988-6 | Amarela |  |  | Critérios de pureza tal como estabelecidos na Directiva 95/45/CE da Comissão (E 101) |  |
 | 146 | Caramelo | Caramel |  | 232-435-9 | Castanha |  |  | Critérios de pureza tal como estabelecidos na Directiva 95/45/CE da Comissão (E 150) |  |
