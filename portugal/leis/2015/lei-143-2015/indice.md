@@ -24,6 +24,8 @@
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Regime Jurídico do Processo de Adoção](anexo/anexo.md)
 
 ## Título I — Disposições gerais
@@ -106,6 +108,10 @@
 
 ### Capítulo II — Processo de adoção
 
+[Artigo 31.º — Jurisdição voluntária](anexo/artigo-0031.md)
+
+[Artigo 32.º — Caráter urgente](anexo/artigo-0032.md)
+
 #### Secção I — Preliminares
 
 [Artigo 33.º — Comunicações obrigatórias](anexo/artigo-0033.md)
@@ -123,6 +129,8 @@
 [Artigo 39.º — Iniciativas do tribunal](anexo/artigo-0039.md)
 
 #### Secção II — Tramitação
+
+[Artigo 40.º — Etapas do processo](anexo/artigo-0040.md)
 
 ##### Subsecção I — Fase preparatória
 
@@ -183,6 +191,10 @@
 [Artigo 63.º — Circunstâncias impeditivas da adoção internacional](anexo/artigo-0063.md)
 
 ### Capítulo II — Autoridade Central
+
+[Artigo 64.º — Autoridade Central para a Adoção Internacional](anexo/artigo-0064.md)
+
+[Artigo 65.º — Atribuições da Autoridade Central](anexo/artigo-0065.md)
 
 #### Secção I — Intervenção das entidades mediadoras
 

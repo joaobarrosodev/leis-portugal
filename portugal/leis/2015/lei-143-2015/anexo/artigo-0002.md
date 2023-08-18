@@ -8,7 +8,7 @@ b) «Adoção nacional», processo de adoção no âmbito do qual a criança a a
 
 c) «Adotabilidade», situação jurídica da criança beneficiária de uma decisão judicial ou administrativa de confiança com vista à adoção;
 
-d) «Criança», qualquer pessoa com idade inferior a 15 anos, ou inferior a 18 anos nos casos previstos no n.º 3 do artigo 1980.º do Código Civil;
+d) 'Criança', qualquer pessoa com idade inferior a 18 anos e que não se encontre emancipada;
 
 e) «País de acolhimento», país da residência habitual dos adotantes, no âmbito de um processo de adoção internacional;
 
@@ -19,3 +19,5 @@ g) «Preparação, avaliação e seleção de candidatos», conjunto de procedim
 h) «Processo de adoção», conjunto de procedimentos de natureza administrativa e judicial, integrando designadamente atos de preparação e atos avaliativos, tendo em vista a prolação da decisão judicial constitutiva do vínculo da adoção, a qual ocorre na sequência de uma decisão de adotabilidade ou de avaliação favorável da pretensão de adoção de filho do cônjuge;
 
 i) «Guarda de facto», relação que se estabelece entre a criança e a pessoa que com ela vem assumindo, continuadamente, as funções essenciais próprias de quem tem responsabilidades parentais.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 46/2023 - Diário da República n.º 159/2023, Série I de 2023-08-17](https://diariodarepublica.pt/dr/detalhe/lei/46-2023-219991256), em vigor a partir de 2023-08-18
