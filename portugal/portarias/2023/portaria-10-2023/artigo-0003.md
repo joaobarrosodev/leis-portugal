@@ -4,6 +4,8 @@
 
 2 - O financiamento do equipamento tecnológico previsto no número anterior não abrange os recursos digitais.
 
-3 - O financiamento de material didático no âmbito da educação pré-escolar é efetuado ao abrigo do previsto no n.º 2 do artigo 29.º do Decreto-Lei n.º 147/97, de 11 de junho.
+3 - O financiamento do material didático previsto nos números anteriores não abrange a educação pré-escolar, nem o 1.º ciclo do ensino básico.
 
-4 - O financiamento de material didático no âmbito do 1.º ciclo do ensino básico é efetuado ao abrigo do previsto no artigo 263.º da Lei n.º 75-B/2020, de 31 de dezembro.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 262/2023 - Diário da República n.º 159/2023, Série I de 2023-08-17](https://diariodarepublica.pt/dr/detalhe/portaria/262-2023-219991257), em vigor a partir de 2023-08-18, produz efeitos a partir de 2023-01-05
