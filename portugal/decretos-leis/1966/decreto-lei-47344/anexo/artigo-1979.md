@@ -2,7 +2,7 @@
 
 1 - Podem adotar duas pessoas casadas há mais de quatro anos e não separadas judicialmente de pessoas e bens ou de facto, se ambas tiverem mais de 25 anos.
 
-2 - Pode ainda adotar quem tiver mais de 30 anos ou, se o adotando for filho do cônjuge do adotante, mais de 25 anos.
+2 - Pode ainda adotar quem tiver mais de 25 anos.
 
 3 - Só pode adotar quem não tiver mais de 60 anos à data em que a criança lhe tenha sido confiada, mediante confiança administrativa ou medida de promoção e proteção de confiança com vista a futura adoção, sendo que a partir dos 50 anos a diferença de idades entre o adotante e o adotando não pode ser superior a 50 anos.
 
@@ -11,6 +11,8 @@
 5 - O disposto no n.º 3 não se aplica quando o adoptando for filho do cônjuge do adoptante.
 
 6 - Releva para efeito da contagem do prazo do n.º 1 o tempo de vivência em união de facto imediatamente anterior à celebração do casamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2023 - Diário da República n.º 159/2023, Série I de 2023-08-17](https://diariodarepublica.pt/dr/detalhe/lei/46-2023-219991256), em vigor a partir de 2023-08-18.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 143/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247)
 

@@ -6,9 +6,11 @@ a) Que tenham sido confiadas ao adotante mediante confiança administrativa ou m
 
 b) Filhas do cônjuge do adotante.
 
-2 - O adotando deve ter menos de 15 anos à data do requerimento de adoção.
+2 - O adotando deve ter menos de 18 anos e não se encontrar emancipado à data do requerimento de adoção.
 
-3 - Pode, no entanto, ser adotado quem, à data do requerimento, tenha menos de 18 anos e não se encontre emancipado quando, desde idade não superior a 15 anos, tenha sido confiado aos adotantes ou a um deles ou quando for filho do cônjuge do adotante.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2023 - Diário da República n.º 159/2023, Série I de 2023-08-17](https://diariodarepublica.pt/dr/detalhe/lei/46-2023-219991256), em vigor a partir de 2023-08-18.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 143/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247)
 
