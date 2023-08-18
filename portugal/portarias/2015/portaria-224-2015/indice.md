@@ -30,6 +30,8 @@
 
 [Artigo 13.º — Vigência da prescrição](artigo-0013.md)
 
+[Artigo 13.º-A — Acesso pelo prescritor a prescrições e dispensas anteriores](artigo-0013-a.md)
+
 [Artigo 14.º — Informação ao utente no momento da prescrição](artigo-0014.md)
 
 [Artigo 15.º — Opção do utente](artigo-0015.md)

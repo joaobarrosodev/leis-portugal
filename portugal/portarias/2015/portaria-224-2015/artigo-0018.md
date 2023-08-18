@@ -12,6 +12,10 @@
 
 6 - O utente pode adquirir medicamentos ou produtos prescritos em diferentes linhas de prescrição da mesma receita desmaterializada em farmácias diferentes ou em momentos diferentes, exceto em situações de falência do sistema em que aplica o disposto no artigo 23.º
 
-7 - No momento da dispensa, as farmácias podem, sempre que tal se justifique, remeter através dos respetivos sistemas informáticos, notas terapêuticas relativamente a cada medicamento ou produto de saúde que é dispensado, podendo receber informação de retorno sobre se o médico prescritor viu essas notas.
+7 - No momento da dispensa as farmácias podem, sempre que tal se justifique, remeter através dos respetivos sistemas informáticos notas terapêuticas relativamente a cada medicamento ou produto de saúde prescrito.
+
+8 - Para efeitos do disposto no número anterior, os sistemas informáticos devem ainda permitir a troca de informação entre o médico prescritor e o farmacêutico, que acedeu à prescrição, devendo estar devidamente identificados através do número de cédula profissional.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 263/2023 - Diário da República n.º 159/2023, Série I de 2023-08-17](https://diariodarepublica.pt/dr/detalhe/portaria/263-2023-219991258), em vigor a partir de 2023-08-18
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 284-A/2016 - Diário da República n.º 212/2016, 1º Suplemento, Série I de 2016-11-04](https://diariodarepublica.pt/dr/detalhe/portaria/284-a-2016-75660778), em vigor a partir de 2016-11-05
