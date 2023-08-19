@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1999-02-05 | Decreto-Lei n.º 32/99 |
 | 1999-09-02 | Lei n.º 131/99 |
+| 2023-08-19 | Lei Orgânica n.º 2/2023 |
