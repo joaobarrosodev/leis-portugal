@@ -82,9 +82,9 @@
 
 #### Secção I — Aquisição
 
-##### Subsecção I — Aquisição onerosa
-
 [Artigo 31.º — Formas de aquisição](artigo-0031.md)
+
+##### Subsecção I — Aquisição onerosa
 
 [Artigo 32.º — Competência](artigo-0032.md)
 
