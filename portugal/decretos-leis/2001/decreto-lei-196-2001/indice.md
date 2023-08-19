@@ -4,7 +4,11 @@
 
 ### Capítulo I — Disposições gerais comuns
 
+> Revogado pelo/a Artigo 34.º do/a [Lei Orgânica n.º 2/2023 - Diário da República n.º 160/2023, Série I de 2023-08-18](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2023-220061174), em vigor a partir de 2023-08-19
+
 #### Secção I — Âmbito, objecto e prazos
+
+> Revogado pelo/a Artigo 34.º do/a [Lei Orgânica n.º 2/2023 - Diário da República n.º 160/2023, Série I de 2023-08-18](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2023-220061174), em vigor a partir de 2023-08-19
 
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
@@ -14,11 +18,17 @@
 
 #### Secção II — Princípios
 
+> Revogado pelo/a Artigo 34.º do/a [Lei Orgânica n.º 2/2023 - Diário da República n.º 160/2023, Série I de 2023-08-18](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2023-220061174), em vigor a partir de 2023-08-19
+
 [Artigo 4.º — Princípios aplicáveis](artigo-0004.md)
 
 ### Capítulo II — Alienação
 
+> Revogado pelo/a Artigo 34.º do/a [Lei Orgânica n.º 2/2023 - Diário da República n.º 160/2023, Série I de 2023-08-18](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2023-220061174), em vigor a partir de 2023-08-19
+
 #### Secção I — Requisitos, modalidades e títulos de alienação
+
+> Revogado pelo/a Artigo 34.º do/a [Lei Orgânica n.º 2/2023 - Diário da República n.º 160/2023, Série I de 2023-08-18](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2023-220061174), em vigor a partir de 2023-08-19
 
 [Artigo 5.º — Requisitos prévios à alienação](artigo-0005.md)
 
@@ -28,11 +38,15 @@
 
 #### Secção II — Cessão a título definitivo
 
+> Revogado pelo/a Artigo 34.º do/a [Lei Orgânica n.º 2/2023 - Diário da República n.º 160/2023, Série I de 2023-08-18](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2023-220061174), em vigor a partir de 2023-08-19
+
 [Artigo 8.º — Procedimento de cessão a título definitivo](artigo-0008.md)
 
 [Secção III — Alienação por negócio jurídico oneroso](seccao-iii.md)
 
 ##### Subsecção I — Concurso público
+
+> Revogado pelo/a Artigo 34.º do/a [Lei Orgânica n.º 2/2023 - Diário da República n.º 160/2023, Série I de 2023-08-18](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2023-220061174), em vigor a partir de 2023-08-19
 
 [Artigo 12.º — Concorrentes](artigo-0012.md)
 
@@ -66,19 +80,27 @@
 
 ##### Subsecção II — Modalidade de negociação directa
 
+> Revogado pelo/a Artigo 34.º do/a [Lei Orgânica n.º 2/2023 - Diário da República n.º 160/2023, Série I de 2023-08-18](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2023-220061174), em vigor a partir de 2023-08-19
+
 [Artigo 27.º — Negociação directa](artigo-0027.md)
 
 [Artigo 28.º — Adjudicação por negociação directa](artigo-0028.md)
 
 #### Secção III — Anulação dos procedimentos de alienação
 
+> Revogado pelo/a Artigo 34.º do/a [Lei Orgânica n.º 2/2023 - Diário da República n.º 160/2023, Série I de 2023-08-18](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2023-220061174), em vigor a partir de 2023-08-19
+
 [Artigo 29.º — Causas de anulação](artigo-0029.md)
 
 ### Capítulo III — Sanções
 
+> Revogado pelo/a Artigo 34.º do/a [Lei Orgânica n.º 2/2023 - Diário da República n.º 160/2023, Série I de 2023-08-18](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2023-220061174), em vigor a partir de 2023-08-19
+
 [Artigo 30.º — Sanções por incumprimento dos preceitos aplicáveis aos procedimentos de alienação](artigo-0030.md)
 
 ### Capítulo IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 34.º do/a [Lei Orgânica n.º 2/2023 - Diário da República n.º 160/2023, Série I de 2023-08-18](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2023-220061174), em vigor a partir de 2023-08-19
 
 [Artigo 31.º — Servidões](artigo-0031.md)
 

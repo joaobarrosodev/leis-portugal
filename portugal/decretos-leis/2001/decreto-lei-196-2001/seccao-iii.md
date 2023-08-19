@@ -33,3 +33,5 @@ e) Quando o prédio seja objecto de contrato de arrendamento ou de ocupação n�
 f) No caso de haver interessados com direito de preferência;
 
 g) Quando haja direito legal ou convencional de reversão.
+
+> Revogado pelo/a Artigo 34.º do/a [Lei Orgânica n.º 2/2023 - Diário da República n.º 160/2023, Série I de 2023-08-18](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2023-220061174), em vigor a partir de 2023-08-19

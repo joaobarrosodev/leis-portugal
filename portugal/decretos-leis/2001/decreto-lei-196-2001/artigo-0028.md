@@ -7,3 +7,5 @@
 3 - A adjudicação, tornada definitiva pela ratificação, será notificada ao adjudicatário.
 
 4 - O auto de adjudicação é celebrado entre a Direcção-Geral de Infra-Estruturas e a entidade adjudicatária, no seguimento de notificação para o efeito feita por aquela Direcção-Geral.
+
+> Revogado pelo/a Artigo 34.º do/a [Lei Orgânica n.º 2/2023 - Diário da República n.º 160/2023, Série I de 2023-08-18](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2023-220061174), em vigor a partir de 2023-08-19

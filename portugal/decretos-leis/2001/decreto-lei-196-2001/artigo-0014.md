@@ -9,3 +9,5 @@
 4 - Para comprovação negativa dos impedimentos devem ser apresentadas certidões emitidas pelas autoridades legalmente competentes para o efeito.
 
 5 - A não apresentação pelo concorrente ou adjudicatário dos documentos solicitados ao abrigo do disposto no presente artigo, por motivo que lhe seja imputável, determina a exclusão do procedimento ou a anulação da adjudicação.
+
+> Revogado pelo/a Artigo 34.º do/a [Lei Orgânica n.º 2/2023 - Diário da República n.º 160/2023, Série I de 2023-08-18](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2023-220061174), em vigor a partir de 2023-08-19
