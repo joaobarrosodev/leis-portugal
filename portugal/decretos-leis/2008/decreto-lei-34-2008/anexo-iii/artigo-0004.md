@@ -62,7 +62,7 @@ c) Os processos administrativos urgentes relativos ao pré-contencioso eleitoral
 
 d) Todos os processos que devam correr no Tribunal de Execução de Penas, quando o recluso esteja em situação de insuficiência económica, comprovada pela secretaria do tribunal, nos termos da lei de acesso ao direito e aos tribunais;
 
-e) Os processos de liquidação e partilha de bens de instituições de previdência social e associações sindicais e de classe;
+e) Os processos de tratamento involuntário de pessoas com necessidade de cuidados de saúde mental;
 
 f) Os processos de confiança judicial de menor, tutela, adopção e outros de natureza análoga que visem a entrega do menor a pessoa idónea, em alternativa à institucionalização do mesmo.
 
@@ -83,6 +83,8 @@ h) Os maiores acompanhados ou respetivos acompanhantes nos processos de instaura
 > Nota: [Artigo 10.º, Lei n.º 72/2014 - Diário da República n.º 168/2014, Série I de 2014-09-02](https://diariodarepublica.pt/dr/detalhe/lei/72-2014-56388820) A alteração ao presente artigo, é aplicável aos processos iniciados a partir da 2 de outubro de 2014 e aos processos pendentes nessa data.
 
 > Nota: [Artigo 5.º, Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545) A alteração ao presente artigo é aplicável a todos os processos iniciados após 31 de agosto de 2013 e aos processos pendentes nessa data.
+
+> Alterado pelo/a Artigo 51.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20.
 
 > Alterado pelo/a Artigo 13.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130), em vigor a partir de 2026-02-27.
 
