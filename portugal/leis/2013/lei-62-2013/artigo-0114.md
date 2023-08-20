@@ -28,7 +28,7 @@ j) Decidir sobre a modificação da execução da pena de prisão, bem como da s
 
 k) Decidir sobre a homologação do plano de reinserção social e das respetivas alterações, as autorizações de ausência, a modificação das regras de conduta e a revogação do regime, quando a pena de prisão seja executada em regime de permanência na habitação;
 
-l) Rever e prorrogar a medida de segurança de internamento de inimputáveis;
+l) Rever a medida de segurança de internamento de inimputáveis;
 
 m) Decidir sobre a prestação de trabalho a favor da comunidade e sobre a sua revogação, nos casos de execução sucessiva de medida de segurança e de pena privativas da liberdade;
 
@@ -53,5 +53,9 @@ v) Proferir a declaração de contumácia e decretar o arresto de bens, quanto a
 w) Decidir sobre o cancelamento provisório de factos ou decisões inscritos no registo criminal;
 
 x) Julgar o recurso sobre a legalidade da transcrição nos certificados do registo criminal.
+
+y) Decidir sobre o tratamento involuntário do condenado com necessidade de cuidados de saúde mental, nos termos da lei.
+
+> Alterado pelo/a Artigo 49.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373), em vigor a partir de 2017-11-21
