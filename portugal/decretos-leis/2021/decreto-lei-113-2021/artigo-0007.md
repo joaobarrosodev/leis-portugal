@@ -44,7 +44,7 @@ n) Um representante do Instituto Nacional para a Reabilitação, I. P.;
 
 o) Um representante da Comissão para a Cidadania e a Igualdade de Género (CIG);
 
-p) Um representante do Alto Comissariado para as Migrações, I. P.;
+p) Um representante da Agência para a Integração, Migrações e Asilo, I. P.;
 
 q) Os coordenadores regionais de saúde mental;
 
@@ -66,6 +66,10 @@ y) Dois representantes dos institutos religiosos com intervenção na área da s
 
 z) Dois representantes de associações de utentes dos serviços de saúde mental e dois representantes de associações de familiares, indicados pela Coordenação Nacional das Políticas de Saúde Mental;
 
-aa) O presidente da Comissão para Acompanhamento da Execução do Regime Jurídico do Internamento Compulsivo.
+aa) O presidente da comissão para o acompanhamento da execução do regime jurídico do tratamento involuntário.
 
 3 - O mandato dos membros do CNSM é de três anos.
+
+> Alterado pelo/a Artigo 53.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20
+
+> Alterado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
