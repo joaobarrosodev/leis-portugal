@@ -116,6 +116,8 @@
 
 [Artigo 47.º — Disposição transitória](artigo-0047.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Intervenções elegíveis](anexo-i/anexo.md)
 
 [Anexo II — Condições de elegibilidade, compromissos específicos e condições de pagamento](anexo-ii/anexo.md)
