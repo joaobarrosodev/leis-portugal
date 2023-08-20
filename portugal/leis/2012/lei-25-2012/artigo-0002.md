@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Definição e conteúdo do documento
 
-1 - As diretivas antecipadas de vontade, designadamente sob a forma de testamento vital, são o documento unilateral e livremente revogável a qualquer momento pelo próprio, no qual uma pessoa maior de idade e capaz, que não se encontre interdita ou inabilitada por anomalia psíquica, manifesta antecipadamente a sua vontade consciente, livre e esclarecida, no que concerne aos cuidados de saúde que deseja receber, ou não deseja receber, no caso de, por qualquer razão, se encontrar incapaz de expressar a sua vontade pessoal e autonomamente.
+1 - As diretivas antecipadas de vontade, designadamente sob a forma de testamento vital, são o documento unilateral e livremente revogável a qualquer momento pelo próprio, no qual uma pessoa maior de idade e capaz manifesta antecipadamente a sua vontade consciente, livre e esclarecida no que concerne aos cuidados de saúde que deseja receber ou não deseja receber, no caso de, por qualquer razão, se encontrar incapaz de expressar a sua vontade pessoal e autonomamente.
 
 2 - Podem constar do documento de diretivas antecipadas de vontade as disposições que expressem a vontade clara e inequívoca do outorgante, nomeadamente:
 
@@ -13,3 +13,5 @@ c) Receber os cuidados paliativos adequados ao respeito pelo seu direito a uma i
 d) Não ser submetido a tratamentos que se encontrem em fase experimental;
 
 e) Autorizar ou recusar a participação em programas de investigação científica ou ensaios clínicos.
+
+> Alterado pelo/a Artigo 48.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20

@@ -51,3 +51,5 @@
 [Artigo 19.º — Regulamentação](artigo-0019.md)
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
+
+[Assinatura](assinatura.md)
