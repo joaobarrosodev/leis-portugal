@@ -10,10 +10,12 @@ c) Apreensões, exceto de correspondência ou as que tenham lugar em escritório
 
 d) A detenção fora do flagrante delito, nos termos da lei processual penal;
 
-e) A condução de pessoa com anomalia psíquica a serviço oficial de saúde mental, nos termos previstos na Lei de Saúde Mental, sempre que exista perigo iminente para bens jurídicos, de relevante valor, próprios ou alheios, de natureza pessoal ou patrimonial, nomeadamente por deterioração aguda do seu estado de saúde, sempre que não seja possível, dada a situação de urgência e perigo na demora, aguardar pela decisão judicial; e
+e) [Revogada.]
 
 f) A pesquisa em sistema informático, como definido no artigo 2.º da Lei n.º 109/2009, de 15 de setembro, sempre que não seja possível, dada a situação de urgência e perigo na demora, aguardar pela decisão de autoridade judiciária.
 
 2 - A realização de qualquer dos atos previstos no número anterior obedece à tramitação do Código de Processo Penal e tem de ser de imediato comunicada à autoridade judiciária titular da direção do processo para os efeitos e sob as cominações da lei processual penal.
 
 3 - A todo o tempo, a autoridade judiciária titular da direção do processo criminal pode condicionar o exercício ou avocar as competências previstas no n.º 1, nos termos da Lei de Organização da Investigação Criminal.
+
+> Alterado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20
