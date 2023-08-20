@@ -46,7 +46,7 @@ ii) situados num Estado-Membro, numa zona ou num compartimento abrangidos por um
 
 iii) que apliquem um programa de vigilância da SHV ou da NHI.
 
-| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0031) | Número de visitas sanitárias por ano a cada estabelecimento | Número de peixes na amostra [(^2^)](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0032) |
+| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/eec1837f-4107-11ee-b2f2-01aa75ed71a1.0019.02/DOC_1#E0031) | Número de visitas sanitárias por ano a cada estabelecimento | Número de peixes na amostra [(^2^)](http://publications.europa.eu/resource/cellar/eec1837f-4107-11ee-b2f2-01aa75ed71a1.0019.02/DOC_1#E0032) |
 | --- | --- | --- |
 | Alto | Uma por ano | 30 |
 | Médio | Uma de dois em dois anos | 30 |
@@ -71,10 +71,10 @@ iv) os peixes selecionados devem incluir peixes colhidos de modo a fornecer uma 
 
 2. As amostras colhidas em conformidade com a secção 1 e o quadro 2 devem ser analisadas utilizando os métodos de diagnóstico estabelecidos na parte II, capítulo 2, secção 5, ponto 2, e produzir resultados negativos para o VAIS com supressão da HPR.
 
-| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0033) | Número de visitas sanitárias por ano a cada estabelecimento | Número de exames laboratoriais por ano | Número de peixes na amostra |
+| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/eec1837f-4107-11ee-b2f2-01aa75ed71a1.0019.02/DOC_1#E0033) | Número de visitas sanitárias por ano a cada estabelecimento | Número de exames laboratoriais por ano | Número de peixes na amostra |
 | --- | --- | --- | --- |
-| Alto | Duas | 2 [(^2^)](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0034) | 30 |
-| Médio | Uma | 1 [(^3^)](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0035) | 30 |
+| Alto | Duas | 2 [(^2^)](http://publications.europa.eu/resource/cellar/eec1837f-4107-11ee-b2f2-01aa75ed71a1.0019.02/DOC_1#E0034) | 30 |
+| Médio | Uma | 1 [(^3^)](http://publications.europa.eu/resource/cellar/eec1837f-4107-11ee-b2f2-01aa75ed71a1.0019.02/DOC_1#E0035) | 30 |
 | Baixo | Uma de dois em dois anos | Um de dois em dois anos | 30 |
 | Número máximo de peixes por agregado: 5 |  |  |  |
 | (^1^) Nível de risco atribuído ao estabelecimento pela autoridade competente conforme previsto na parte I, capítulo 2, primeiro parágrafo. (^2^) As amostras devem ser colhidas durante a primavera e o outono quando forem necessárias duas amostras por ano. (^3^) As amostras devem ser colhidas durante a primavera ou o outono quando for necessária apenas uma amostra por ano. |  |  |  |
@@ -97,7 +97,7 @@ a) As visitas sanitárias e a amostragem para exame laboratorial devem efetuar-s
 
 b) Se for necessário amostrar moluscos em conformidade com os requisitos estabelecidos no quadro 3, aplicam-se os seguintes critérios:
 
-i) devem ser amostradas *Ostrea* spp.. Se não estiverem presentes *Ostrea* spp., a amostra deve ser representativa de todas as outras espécies listadas presentes,
+i) devem ser amostradas *Ostrea* spp. Se não estiverem presentes *Ostrea* spp., a amostra deve ser representativa de todas as outras espécies listadas presentes,
 
 ii) se estiverem presentes nas unidades de produção moluscos fracos, mortos recentemente, mas não em decomposição, ou conchas abertas, devem selecionar-se esses moluscos em primeiro lugar. Se não existirem tais moluscos, os moluscos selecionados devem incluir os moluscos saudáveis mais velhos,
 
@@ -109,7 +109,7 @@ iv) ao efetuar a colheita de amostras em estabelecimentos ou grupos de estabelec
 
 2. As amostras colhidas em conformidade com a secção 1 e o quadro 3 devem ser analisadas utilizando os métodos de diagnóstico estabelecidos na parte II, capítulo 3, secção 5, ponto 2, e produzir resultados negativos para a *Marteilia refringens*.
 
-| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0036) | Número de visitas sanitárias a cada estabelecimento/grupo de estabelecimentos | Número de exames laboratoriais | Número de moluscos na amostra |
+| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/eec1837f-4107-11ee-b2f2-01aa75ed71a1.0019.02/DOC_1#E0036) | Número de visitas sanitárias a cada estabelecimento/grupo de estabelecimentos | Número de exames laboratoriais | Número de moluscos na amostra |
 | --- | --- | --- | --- |
 | Alto | Uma por ano | Um de dois em dois anos | 150 |
 | Médio | Uma de dois em dois anos | Um de dois em dois anos | 150 |
@@ -146,7 +146,7 @@ iv) ao efetuar a colheita de amostras em estabelecimentos ou grupos de estabelec
 
 2. As amostras colhidas em conformidade com a secção 1 e o quadro 4 devem ser analisadas utilizando os métodos de diagnóstico referidos na parte II, capítulo 4, secção 5, ponto 2, e produzir resultados negativos no que diz respeito a *Bonamia exitiosa*.
 
-| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0037) | Número de visitas sanitárias a cada estabelecimento/grupo de estabelecimentos | Número de exames laboratoriais | Número de moluscos na amostra |
+| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/eec1837f-4107-11ee-b2f2-01aa75ed71a1.0019.02/DOC_1#E0037) | Número de visitas sanitárias a cada estabelecimento/grupo de estabelecimentos | Número de exames laboratoriais | Número de moluscos na amostra |
 | --- | --- | --- | --- |
 | Alto | Uma por ano | Um de dois em dois anos | 150 |
 | Médio | Uma de dois em dois anos | Um de dois em dois anos | 150 |
@@ -183,7 +183,7 @@ iv) ao efetuar a colheita de amostras em estabelecimentos ou grupos de estabelec
 
 2. As amostras colhidas em conformidade com a secção 1 e o quadro 5 devem ser analisadas utilizando os métodos de diagnóstico referidos na parte II, capítulo 5, secção 5, ponto 2, e produzir resultados negativos no que diz respeito a *Bonamia ostreae*.
 
-| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0038) | Número de visitas sanitárias a cada estabelecimento/grupo de estabelecimentos | Número de exames laboratoriais | Número de moluscos na amostra |
+| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/eec1837f-4107-11ee-b2f2-01aa75ed71a1.0019.02/DOC_1#E0038) | Número de visitas sanitárias a cada estabelecimento/grupo de estabelecimentos | Número de exames laboratoriais | Número de moluscos na amostra |
 | --- | --- | --- | --- |
 | Alto | Uma por ano | Um de dois em dois anos | 150 |
 | Médio | Uma de dois em dois anos | Um de dois em dois anos | 150 |
@@ -216,7 +216,7 @@ ii) se for utilizada mais do que uma fonte hídrica na produção de crustáceos
 
 2. As amostras colhidas em conformidade com a secção 1 e o quadro 6 devem ser analisadas utilizando os métodos de diagnóstico referidos na parte II, capítulo 6, secção 5, ponto 2, e produzir resultados negativos no que diz respeito à infeção pelo VSMB.
 
-| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0039) | Número de visitas sanitárias a cada estabelecimento/grupo de estabelecimentos | Número de exames laboratoriais | Número de crustáceos na amostra |
+| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/eec1837f-4107-11ee-b2f2-01aa75ed71a1.0019.02/DOC_1#E0039) | Número de visitas sanitárias a cada estabelecimento/grupo de estabelecimentos | Número de exames laboratoriais | Número de crustáceos na amostra |
 | --- | --- | --- | --- |
 | Alto | Uma por ano | Um de dois em dois anos | 150 |
 | Médio | Uma de dois em dois anos | Um de dois em dois anos | 150 |

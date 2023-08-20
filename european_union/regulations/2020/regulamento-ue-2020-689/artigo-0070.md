@@ -24,7 +24,7 @@ d) Vigilância da doença que comprove que não há conhecimento de que a doenç
 
 Em derrogação do n.º 1, alínea b), a Comissão pode, durante um período de dois anos a contar da data de aplicação do presente regulamento, conceder o estatuto de indemnidade de doença aos Estados-Membros ou respetivas zonas no que diz respeito:
 
-a) À infeção pelo VRAI, se esta tiver sido notificável em conformidade com o artigo 8.º da Diretiva 64/432/CEE e, quando necessário, se tiver sido efetuada vigilância em conformidade com o artigo 4.º da Diretiva 2003/99/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0003)), não tendo sido comunicado nenhum caso em espécies de animais listadas nos últimos dois anos;
+a) À infeção pelo VRAI, se esta tiver sido notificável em conformidade com o artigo 8.º da Diretiva 64/432/CEE e, quando necessário, se tiver sido efetuada vigilância em conformidade com o artigo 4.º da Diretiva 2003/99/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/eec1837f-4107-11ee-b2f2-01aa75ed71a1.0019.02/DOC_1#E0003)), não tendo sido comunicado nenhum caso em espécies de animais listadas nos últimos dois anos;
 
 b) À infeção pelo VFCO, em caso de levantamento de todas as zonas submetidas a restrições em conformidade com o artigo 6.º do Regulamento (CE) n.º 1266/2007 antes da data de aplicação do presente regulamento.
 
