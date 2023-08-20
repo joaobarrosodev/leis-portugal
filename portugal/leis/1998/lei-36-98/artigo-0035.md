@@ -9,3 +9,5 @@
 4 - Para o efeito do disposto no n.º 2 o estabelecimento envia, até 10 dias antes da data calculada para a revisão, um relatório de avaliação clínico-psiquiátrica elaborado por dois psiquiatras, com a eventual colaboração de outros profissionais de saúde mental.
 
 5 - A revisão obrigatória tem lugar com audição do Ministério Público, do defensor e do internado, excepto se o estado de saúde deste tornar a audição inútil ou inviável.
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20

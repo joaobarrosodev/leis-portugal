@@ -13,3 +13,5 @@ d) Estabelecimento: hospital ou instituição análoga que permita o tratamento 
 e) Autoridades de saúde pública: as como tal qualificadas pela lei;
 
 f) Autoridades de polícia: os directores, oficiais, inspectores e subinspectores de polícia e todos os funcionários policiais a quem as leis respectivas reconhecerem aquela qualificação.
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20

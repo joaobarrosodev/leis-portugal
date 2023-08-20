@@ -24,4 +24,6 @@ i) Receber apoio no exercício dos direitos de reclamação e queixa.
 
 3 - Os direitos referidos nas alíneas c), d) e e) do n.º 1 são exercidos pelos representantes legais quando os doentes sejam menores de 14 anos ou maiores acompanhados e a sentença de acompanhamento não faculte o exercício direto de direitos pessoais.
 
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20
+
 > Alterado pelo/a Artigo 14.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10

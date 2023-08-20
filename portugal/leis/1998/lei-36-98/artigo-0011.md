@@ -19,3 +19,5 @@ f) Enviar e receber correspondência;
 g) Comunicar com a comissão prevista no artigo 38.º
 
 3 - O internado tem o especial dever de se submeter aos tratamentos medicamente indicados, sem prejuízo do disposto no n.º 2 do artigo 5.º
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20

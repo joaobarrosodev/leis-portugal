@@ -13,3 +13,5 @@ d) No caso de doentes que fundamentalmente careçam de reabilitação psicossoci
 2 - Nos casos previstos na alínea d) do número anterior, os encargos com os serviços prestados no âmbito da reabilitação e inserção social, apoio residencial e reinserção profissional são comparticipados em termos a definir pelos membros do Governo responsáveis pelas áreas da saúde, segurança social e emprego.
 
 3 - A prestação de cuidados de saúde mental é assegurada por equipas multidisciplinares habilitadas a responder, de forma coordenada, aos aspectos médicos, psicológicos, sociais, de enfermagem e de reabilitação.
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20

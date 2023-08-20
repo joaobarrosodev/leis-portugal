@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20
+
 [Artigo 1.º — Objectivos](artigo-0001.md)
 
 [Artigo 2.º — Protecção e promoção da saúde mental](artigo-0002.md)
@@ -16,7 +18,11 @@
 
 ### Capítulo II — Do internamento compulsivo
 
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20
 
 [Artigo 6.º — Âmbito de aplicação](artigo-0006.md)
 
@@ -28,11 +34,15 @@
 
 #### Secção II — Dos direitos e deveres
 
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20
+
 [Artigo 10.º — Direitos e deveres processuais do internando](artigo-0010.md)
 
 [Artigo 11.º — Direitos e deveres do internado](artigo-0011.md)
 
 #### Secção III — Internamento
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20
 
 [Artigo 12.º — Pressupostos](artigo-0012.md)
 
@@ -56,6 +66,8 @@
 
 #### Secção IV — Internamento de urgência
 
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20
+
 [Artigo 22.º — Pressupostos](artigo-0022.md)
 
 [Artigo 23.º — Condução do internando](artigo-0023.md)
@@ -70,11 +82,15 @@
 
 #### Secção V — Casos especiais
 
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20
+
 [Artigo 28.º — Pendência de processo penal](artigo-0028.md)
 
 [Artigo 29.º — Internamento compulsivo de inimputável](artigo-0029.md)
 
 #### Secção VI — Disposições comuns
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20
 
 [Artigo 30.º — Regras de competência](artigo-0030.md)
 
@@ -90,11 +106,15 @@
 
 #### Secção VII — Da natureza e das custas do processo
 
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20
+
 [Artigo 36.º — Natureza do processo](artigo-0036.md)
 
 [Artigo 37.º — Custas](artigo-0037.md)
 
 #### Secção VIII — Comissão de acompanhamento
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20
 
 [Artigo 38.º — Criação e atribuições](artigo-0038.md)
 
@@ -112,11 +132,17 @@
 
 ### Capítulo III — Disposições transitórias e finais
 
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20
+
 #### Secção I — Disposições transitórias
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20
 
 [Artigo 45.º — Disposições transitórias](artigo-0045.md)
 
 #### Secção II — Disposições finais
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20
 
 [Artigo 46.º — Gestão do património dos doentes](artigo-0046.md)
 

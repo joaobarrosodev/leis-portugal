@@ -13,3 +13,5 @@ c) Ser a privação da liberdade motivada fora dos casos ou condições prevista
 3 - Juntamente com a ordem referida no número anterior, o juiz manda notificar a entidade que tiver o portador da anomalia psíquica à sua guarda, ou quem puder representá-la, para se apresentar no mesmo acto munida das informações e esclarecimentos necessários à decisão sobre o requerimento.
 
 4 - O juiz decide, ouvidos o Ministério Público e o defensor constituído ou nomeado para o efeito.
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20

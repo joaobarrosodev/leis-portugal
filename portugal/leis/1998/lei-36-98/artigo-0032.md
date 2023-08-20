@@ -5,3 +5,5 @@
 2 - Tem legitimidade para recorrer o internado, o seu defensor, quem requerer o internamento nos termos do artigo 13.º, n.º 1, e o Ministério Público.
 
 3 - Todos os recursos previstos no presente capítulo têm efeito meramente devolutivo.
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20

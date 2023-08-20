@@ -9,3 +9,5 @@
 4 - Na situação descrita no número anterior o agente policial lavra auto em que discrimina os factos, bem como as circunstâncias de tempo e de lugar em que a mesma foi efectuada.
 
 5 - A condução é comunicada de imediato ao Ministério Público com competência na área em que aquela se iniciou.
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20
