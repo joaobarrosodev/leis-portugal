@@ -14,7 +14,7 @@ e) Recusa de prestação dos serviços de águas ou resíduos nos casos em que o
 
 f) Falta de comunicação prévia aos utilizadores sobre interrupções programadas no abastecimento de água ou na recolha de águas residuais nos termos previstos no n.º 5 do artigo 60.º;
 
-g) Incumprimento dos deveres de informação aos utilizadores previstos nos n.os 2 a 4 do artigo 61.º e do dever previsto no n.º 6 do artigo 80.º;
+g) Incumprimento dos deveres de informação previstos no n.º 2, nas alíneas a), b), e e) do n.º 3 e nos n.os 5 a 8 do artigo 61.º;
 
 h) Inexistência do regulamento de serviço exigido pelo artigo 62.º ou manifesta desconformidade com o conteúdo mínimo exigido;
 
@@ -26,7 +26,7 @@ l) Incumprimento da obrigação de envio das listagens mensais de utilizadores n
 
 m) Recusa de celebração de contratos de fornecimento e de recolha com utilizador em violação do disposto no n.º 6 do artigo 63.º;
 
-n) Incumprimento das obrigações decorrentes do sistema de faturação detalhada previstas nos n.os 9 a 20 do artigo 67.º;
+n) Incumprimento das obrigações decorrentes do sistema de faturação detalhada previstas nos artigos 67.º-A, 67.º-B e 67.º-C.
 
 o) Inexistência de mecanismos apropriados para a apresentação de reclamações pelos utilizadores nos termos previstos no n.º 2 do artigo 68.º
 
@@ -43,5 +43,7 @@ d) Uso indevido ou dano a qualquer obra ou equipamento dos sistemas públicos.
 3 - Constitui contraordenação, punível com coima de (euro) 200.000,00 a (euro) 2.500.000,00, a aplicação de tarifas diferentes das fixadas, em caso de incumprimento do regulamento tarifário, pela entidade reguladora.
 
 4 - A negligência é punível, sendo nesse caso reduzidos para metade os limites mínimos e máximos das coimas referidos nos números anteriores.
+
+> Alterado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 69/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533), em vigor a partir de 2023-08-22
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2014 - Diário da República n.º 46/2014, Série I de 2014-03-06](https://diariodarepublica.pt/dr/detalhe/lei/12-2014-572145), em vigor a partir de 2014-03-11

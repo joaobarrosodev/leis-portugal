@@ -154,6 +154,12 @@
 
 [Artigo 67.º — Medição dos níveis de utilização dos serviços e facturação](artigo-0067.md)
 
+[Artigo 67.º-A — Obrigação de faturação detalhada](artigo-0067-a.md)
+
+[Artigo 67.º-B — Informação constante das faturas](artigo-0067-b.md)
+
+[Artigo 67.º-C — Informação constante das faturas caso os sistemas municipais se encontrem vinculados a sistemas multimunicipais ou intermunicipais](artigo-0067-c.md)
+
 [Artigo 68.º — Reclamações](artigo-0068.md)
 
 [Artigo 69.º — Ligação de imóveis edificados aos sistemas de abastecimento público de água e de saneamento de águas residuais](artigo-0069.md)
@@ -176,7 +182,7 @@
 
 [Artigo 76.º — Instituto Regulador das Águas e dos Resíduos](artigo-0076.md)
 
-[Artigo 77.º — Extensão do âmbito de aplicação às empresas do sector empresarial do Estado](artigo-0077.md)
+[Artigo 77.º — Extensão do âmbito de aplicação](artigo-0077.md)
 
 [Artigo 78.º — Regime transitório aplicável à gestão de serviços por freguesias e associações de utilizadores](artigo-0078.md)
 

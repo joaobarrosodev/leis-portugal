@@ -10,4 +10,6 @@
 
 5 - Os sistemas referidos no n.º 5 do artigo 8.º devem ser implementados no prazo de três anos a contar da entrada em vigor do presente decreto-lei no que respeita às entidades gestoras existentes.
 
-6 - O sítio na Internet previsto no n.º 3 do artigo 61.º deve ser implementado no prazo de seis meses a contar da entrada em vigor do presente decreto-lei, no que respeita às entidades gestoras existentes.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 69/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533), em vigor a partir de 2023-08-22
