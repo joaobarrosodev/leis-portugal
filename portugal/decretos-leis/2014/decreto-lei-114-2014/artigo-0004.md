@@ -11,3 +11,5 @@
 5 - Quando os volumes faturados no serviço «em alta» e «em baixa» forem expressos em unidades de medida diversa, a informação referida nos números anteriores é apresentada na unidade adotada na faturação do serviço «em baixa».
 
 6 - Nos casos em que a cobrança dos serviços mencionados seja efetuada por entidade diversa, cabe à entidade que se encontra vinculada ao sistema multimunicipal ou intermunicipal, o apuramento da informação a inscrever na caixa informativa a que se refere o n.º 2 e a sua comunicação à entidade que emite a fatura.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 69/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533), em vigor a partir de 2023-08-22

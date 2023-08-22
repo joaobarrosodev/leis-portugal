@@ -46,4 +46,6 @@ e) Valor da componente variável do serviço de gestão de resíduos, discrimina
 
 f) Tarifas aplicadas a eventuais serviços auxiliares do serviço de gestão de resíduos que tenham sido prestados.
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 69/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533), em vigor a partir de 2023-08-22
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 41/2018 - Diário da República n.º 152/2018, Série I de 2018-08-08](https://diariodarepublica.pt/dr/detalhe/lei/41-2018-115940706), em vigor a partir de 2018-11-06
