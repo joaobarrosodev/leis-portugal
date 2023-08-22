@@ -14,7 +14,7 @@ d) Conselho Regional das Comunidades Portuguesas na América Central e na Améri
 
 e) Conselho Regional das Comunidades Portuguesas na Europa.
 
-3 - As secções regionais aprovam a respetiva organização interna e reúnem ordinariamente uma vez por ano.
+3 - As secções regionais aprovam a respetiva organização interna e reúnem ordinariamente, pelo menos, uma vez por ano, presencialmente ou com recurso a meios telemáticos.
 
 4 - As secções regionais reúnem por iniciativa da respetiva mesa ou do membro do Governo responsável pelas áreas da emigração e das comunidades portuguesas.
 
@@ -30,6 +30,10 @@ c) Eleger os conselheiros para as comissões temáticas nos termos definidos pel
 
 d) Pronunciar-se sobre matérias relacionadas com as comunidades portuguesas situadas na respetiva área geográfica;
 
-e) Organizar, para facultar ao conselho permanente, o inventário completo das potencialidades culturais, artísticas e económicas das comunidades instaladas na sua área.
+e) Organizar, para facultar ao conselho permanente, ao Governo e a outras instituições, o inventário das potencialidades culturais, artísticas e económicas das comunidades residentes na sua área;
+
+f) Elaborar um relatório, por país, com os elementos descritivos da situação da comunidade portuguesa, incluindo a referência ao número de associações, órgãos de comunicação social, situação do ensino e serviços consulares, situação económica e social, entre outros elementos relevantes para o conhecimento da comunidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 47/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/lei/47-2023-220113532), em vigor a partir de 2023-08-22
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 29/2015 - Diário da República n.º 74/2015, Série I de 2015-04-16](https://diariodarepublica.pt/dr/detalhe/lei/29-2015-66997032), em vigor a partir de 2015-04-17

@@ -6,7 +6,7 @@
 
 3 - As listas propostas à eleição devem conter a indicação de candidatos efectivos em número igual ao de mandatos atribuídos ao círculo eleitoral a que se refiram e de candidatos suplentes em número igual ao dos efectivos.
 
-4 - Salvo nos casos em que o número de elegíveis seja inferior a três, as listas propostas à eleição devem garantir, na indicação de candidatos efectivos e suplentes nos termos previstos no número anterior, que, pelo menos, um terço dos eleitos seja de sexo diferente.
+4 - As listas propostas à eleição devem garantir, na indicação de candidatos efetivos e suplentes, nos termos previstos no número anterior, 50 % de candidatos de cada género.
 
 5 - Cada candidato apenas pode constar de uma lista de candidatura.
 
@@ -33,5 +33,7 @@ c) A elegibilidade dos candidatos.
 9 - O representante diplomático ou consular de Portugal ou quem legalmente o substitua, rejeita fundamentadamente os candidatos inelegíveis, os quais devem ser substituídos no prazo de dois dias, sob pena de rejeição de toda a lista.
 
 10 - A não substituição dos candidatos declarados inelegíveis no prazo previsto no número anterior implica a recusa da lista.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 47/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/lei/47-2023-220113532), em vigor a partir de 2023-08-22
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2015 - Diário da República n.º 74/2015, Série I de 2015-04-16](https://diariodarepublica.pt/dr/detalhe/lei/29-2015-66997032), em vigor a partir de 2015-04-17

@@ -8,7 +8,7 @@ b) A ocorrência superveniente de alguma das causas de incompatibilidade previst
 
 c) A ocorrência superveniente de alguma das causas de incapacidade previstas no n.º 2 do artigo 5.º;
 
-d) A perda da condição de emigrante ou de residente no círculo eleitoral pelo qual o membro foi eleito;
+d) A alteração da área de residência do círculo eleitoral pelo qual se foi eleito;
 
 e) A não aceitação ou renúncia ao mandato;
 
@@ -23,5 +23,7 @@ g) O trânsito em julgado de sentença condenatória em processo crime, de qualq
 4 - Da notificação prevista no número anterior cabe recurso, no prazo de 5 dias úteis, para o membro do Governo identificado no número anterior, que o decide no prazo de 10 dias úteis.
 
 5 - A perda de mandato torna-se efetiva desde a sua publicitação no portal do Governo e no sítio na Internet do Ministério dos Negócios Estrangeiros.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 47/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/lei/47-2023-220113532), em vigor a partir de 2023-08-22
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2015 - Diário da República n.º 74/2015, Série I de 2015-04-16](https://diariodarepublica.pt/dr/detalhe/lei/29-2015-66997032), em vigor a partir de 2015-04-17

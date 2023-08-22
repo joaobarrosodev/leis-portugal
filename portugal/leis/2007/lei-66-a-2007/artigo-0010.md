@@ -14,4 +14,10 @@ d) No caso de restar um só mandato para distribuir e de os termos seguintes da 
 
 3 - (Revogado.)
 
+4 - O número de mandatos a eleger por cada círculo eleitoral e os círculos eleitorais são definidos para cada eleição por portaria do membro do Governo responsável pela área das comunidades portuguesas, a publicar até 65 dias antes da eleição.
+
+5 - Da aplicação do critério referido no número anterior não pode resultar o desaparecimento da representação dos círculos existentes à data da entrada em vigor da presente lei, sendo que o número total de mandatos deve assegurar, pelo menos, um conselheiro em cada círculo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 47/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/lei/47-2023-220113532), em vigor a partir de 2023-08-22
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2015 - Diário da República n.º 74/2015, Série I de 2015-04-16](https://diariodarepublica.pt/dr/detalhe/lei/29-2015-66997032), em vigor a partir de 2015-04-17
