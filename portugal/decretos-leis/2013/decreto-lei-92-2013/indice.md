@@ -18,6 +18,8 @@
 
 [Artigo 7.º-A — Regime tarifário](artigo-0007-a.md)
 
+[Artigo 7.º-B — Disponibilização de informação](artigo-0007-b.md)
+
 [Artigo 8.º — Concessão](artigo-0008.md)
 
 [Artigo 9.º — Prazo da concessão](artigo-0009.md)
