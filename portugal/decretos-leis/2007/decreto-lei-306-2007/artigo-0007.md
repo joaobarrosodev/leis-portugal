@@ -9,3 +9,5 @@ b) A água destinada ao consumo humano fornecida no âmbito de sistemas de abast
 2 - Nos casos previstos na alínea b) do número anterior, as entidades licenciadoras informam a respectiva autoridade de saúde dos licenciamentos concedidos, devendo esta assegurar que a população afectada é informada da isenção, bem como das medidas necessárias para proteger a saúde humana dos efeitos nocivos resultantes de qualquer contaminação da água para consumo humano.
 
 3 - Sempre que, no âmbito da alínea b) do n.º 1, seja identificado um perigo potencial para a saúde humana devido à qualidade da água, a autoridade de saúde presta o aconselhamento adequado à população servida.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 69/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533), em vigor a partir de 2023-08-22

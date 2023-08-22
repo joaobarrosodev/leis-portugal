@@ -14,6 +14,8 @@
 
 7 - Sem prejuízo da possibilidade de recurso a outras formas de comunicação, a tramitação dos procedimentos previstos no presente artigo é realizada por via eletrónica, através do Balcão do Empreendedor.
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 69/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533), em vigor a partir de 2023-08-22
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 152/2017 - Diário da República n.º 235/2017, Série I de 2017-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 92/2010 - Diário da República n.º 143/2010, Série I de 2010-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), em vigor a partir de 2010-10-01

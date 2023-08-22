@@ -12,4 +12,6 @@
 
 6 - No caso dos fontanários que não sejam origem única de água para consumo humano e que não tenham sido integrados no PCQA, as entidades gestoras devem providenciar a colocação de placas informativas de água não controlada ou de água imprópria para consumo humano, de acordo com as orientações da autoridade da saúde.
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 69/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533), em vigor a partir de 2023-08-22
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 152/2017 - Diário da República n.º 235/2017, Série I de 2017-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242), em vigor a partir de 2018-01-01

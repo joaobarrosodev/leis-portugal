@@ -43,3 +43,5 @@ Notas
 18 - Sem alteração anormal significa, com base num histórico de análises, resultados dentro dos critérios estabelecidos pelas entidades gestoras. Quando ocorre uma alteração anormal, é desejável que a entidade gestora averigúe as respectivas causas.
 
 19 - Recomenda-se que as concentrações deste parâmetro estejam entre 0,2 e 0,6 mg/l de cloro residual livre. A determinação deste parâmetro não é obrigatória nas situações previstas no n.º 3 do artigo 9.º do presente decreto-lei.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 69/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533), em vigor a partir de 2023-08-22

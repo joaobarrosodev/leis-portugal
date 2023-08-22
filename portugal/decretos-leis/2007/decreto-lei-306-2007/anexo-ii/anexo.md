@@ -152,4 +152,6 @@ v) A frequência de amostragem pode ser reduzida ou um parâmetro pode ser supri
 
 vi) No caso dos parâmetros microbiológicos, a redução da frequência mínima de amostragem, nunca superior a 50 %, depende da verificação, nos três anos anteriores àquele a que se refere o pedido de redução, da percentagem de cumprimento dos valores paramétricos, que deve ser superior a 99,50 % por parâmetro microbiológico.
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 69/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533), em vigor a partir de 2023-08-22
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 152/2017 - Diário da República n.º 235/2017, Série I de 2017-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242), em vigor a partir de 2018-01-01

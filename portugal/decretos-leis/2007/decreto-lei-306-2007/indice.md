@@ -20,6 +20,8 @@
 
 ### Capítulo II — Obrigações de qualidade da água
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 69/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533), em vigor a partir de 2023-08-22
+
 [Artigo 8.º — Obrigações gerais](artigo-0008.md)
 
 [Artigo 8.º-A — Gestão do risco](artigo-0008-a.md)
@@ -68,6 +70,8 @@
 
 ### Capítulo V — Laboratórios de ensaios
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 69/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533), em vigor a partir de 2023-08-22
+
 [Artigo 26.º — Aptidão e acreditação dos laboratórios](artigo-0026.md)
 
 [Artigo 26.º-A — Recusa de realização de ensaios em laboratório](artigo-0026-a.md)
@@ -95,6 +99,8 @@
 [Artigo 34.º-A — Tramitação das comunicações e notificações](artigo-0034-a.md)
 
 ### Capítulo VII — Disposições complementares, transitórias e finais
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 69/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533), em vigor a partir de 2023-08-22
 
 [Artigo 35.º — Elaboração e divulgação de relatórios](artigo-0035.md)
 
