@@ -22,7 +22,7 @@ ii) Pela participação em mecanismos de prestação de garantias de financiamen
 
 iii) Pela participação em instrumentos convertíveis de capital e dívida;
 
-c) No âmbito da investigação científica e tecnológica e da monitorização e proteção do ambiente marinho, através do financiamento total ou parcial, não reembolsável, a atividades e projetos neste domínio.
+c) No âmbito da investigação científica e tecnológica, da monitorização e proteção do ambiente marinho, da segurança marítima e da salvaguarda da vida humana no mar, através do financiamento total ou parcial, não reembolsável, a atividades e projetos neste domínio.
 
 3 - Os apoios a atribuir pelo Fundo podem ser excecionalmente concedidos a título de adiantamento até ao valor de 50 % do apoio, desde que devidamente fundamentadas no aviso de abertura ou no protocolo de colaboração institucional, que pode ser condicionado à prestação de garantia bancária, outras garantias ou forma idónea de caucionamento a favor do Fundo.
 
@@ -31,5 +31,7 @@ c) No âmbito da investigação científica e tecnológica e da monitorização 
 5 - A concessão dos adiantamentos a que se referem os números anteriores fica limitada às disponibilidades financeiras do Fundo.
 
 6 - Os apoios do Fundo podem ser atribuídos no âmbito de apoios prestados por outras entidades.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2023 - Diário da República n.º 162/2023, Série I de 2023-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2023-220172308), em vigor a partir de 2023-08-23
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 123/2021 - Diário da República n.º 252/2021, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2021-176800372), em vigor a partir de 2021-12-31
