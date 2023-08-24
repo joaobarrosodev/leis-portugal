@@ -1,6 +1,6 @@
-###### Artigo 6.º — Obrigatoriedade de elaborar contas consolidadas
+###### Artigo 6.º — Obrigatoriedade de elaborar demonstrações financeiras consolidadas
 
-1 - Qualquer empresa mãe sujeita ao direito nacional é obrigada a elaborar demonstrações financeiras consolidadas do grupo constituído por ela própria e por todas as subsidiárias, sobre as quais:
+1 - Qualquer empresa-mãe sujeita ao direito nacional é obrigada a elaborar demonstrações financeiras consolidadas do grupo constituído por ela própria e por todas as subsidiárias, independentemente do local onde esteja situada a sede estatutária destas, sobre as quais:
 
 a) Independentemente da titularidade do capital, se verifique que, em alternativa:
 
@@ -29,3 +29,11 @@ a) Às partes de capital detidas por conta de uma entidade que não seja a empre
 b) Às partes de capital detidas como garantia, desde que os direitos em causa sejam exercidos em conformidade com as instruções recebidas ou que a posse destas partes seja para a entidade detentora uma operação decorrente das suas actividades normais, em matéria de empréstimos, com a condição de que os direitos de voto sejam exercidos no interesse do prestador da garantia.
 
 4 - Ainda para os efeitos do disposto nas subalíneas i), iv) e v) da alínea b) do n.º 1, à totalidade dos direitos de voto dos titulares do capital da entidade subsidiária devem deduzir-se os direitos de voto relativos às partes de capital detidas por essa entidade, por uma subsidiária desta ou por uma pessoa que actue no seu próprio nome, mas por conta destas entidades.
+
+5 - O disposto na subalínea iv) da alínea b) do n.º 1 não é aplicável caso um terceiro tenha, em relação à mesma entidade, os direitos a que se referem as subalíneas i), ii) e iii) da mesma alínea do mesmo número.
+
+6 - As entidades do setor não lucrativo ficam obrigadas a elaborar demonstrações financeiras consolidadas nos termos do presente artigo, com as necessárias adaptações.
+
+7 - Para efeitos do disposto no número anterior, a existência de controlo entre entidades deve ser analisada casuisticamente, em função das circunstâncias concretas, tomando por referência a condição de poder e a condição de resultado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 98/2015 - Diário da República n.º 106/2015, Série I de 2015-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2015-67356342), produz efeitos a partir de 2016-01-01
