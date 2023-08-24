@@ -6,10 +6,12 @@
 
 3 - Os elementos de identificação das pessoas e agregados que integrem uma candidatura a uma solução habitacional devem ser acompanhados de declaração da Câmara Municipal competente de que verificou a elegibilidade dos mesmos.
 
-4 - No caso previsto no n.º 2 do artigo 7.º, se a entidade beneficiária não entregar a informação relativa aos agregados no período estabelecido, o IHRU, I. P., notifica-a fixando-lhe um prazo, no máximo de 90 dias, para o fazer.
+4 - Nos casos previstos no n.º 2 do artigo 7.º, se a entidade beneficiária não apresentar a informação relativa aos agregados no período por ela indicado e ou não submeter na plataforma eletrónica os dados relativos à atribuição das habitações ou à conclusão das obras, o IHRU, I. P., notifica-a, fixando-lhe um prazo para o fazer.
 
 5 - A não entrega da informação relativa aos agregados nos termos do número anterior constitui fundamento para suspensão da concessão do financiamento pelo IHRU, I. P., até à regularização da situação, sem prejuízo dos demais termos legais e contratuais aplicáveis no caso concreto.
 
-6 - A identificação pelas entidades beneficiárias de pessoas e agregados aos quais se destinam as soluções habitacionais não prejudica a possibilidade de os mesmos serem substituídos por outros agregados igualmente incluídos na estratégia local de habitação do município competente, desde que as soluções habitacionais sejam adequadas aos mesmos, cabendo-lhes, em qualquer caso, dar conhecimento dessas alterações ao IHRU, I. P.»
+6 - A identificação pelas entidades beneficiárias de pessoas e agregados aos quais se destinam as soluções habitacionais não prejudica a possibilidade de os mesmos serem substituídos por outros agregados igualmente incluídos na estratégia local de habitação do município competente, desde que as soluções habitacionais sejam adequadas aos mesmos, cabendo-lhes, em qualquer caso, dar conhecimento dessas alterações ao IHRU, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 268/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/268-2023-220219337), em vigor a partir de 2023-08-24
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 41/2021 - Diário da República n.º 36/2021, Série I de 2021-02-22](https://diariodarepublica.pt/dr/detalhe/portaria/41-2021-158052101), em vigor a partir de 2021-02-23

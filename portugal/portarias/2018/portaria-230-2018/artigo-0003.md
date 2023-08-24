@@ -6,7 +6,7 @@
 
 3 - Cabe ao IHRU, I. P., em função da dotação orçamental existente, em cada momento, nos termos do n.º 3 do artigo 16.º do Decreto-Lei n.º 37/2018, decidir sobre a concessão dos apoios no prazo máximo de 20 dias úteis a contar da receção de toda a informação referida no número anterior, devendo dar prioridade às contratações relativas à elaboração das estratégias locais de habitação quando as verbas disponíveis forem insuficientes para a totalidade dos pedidos de apoio.
 
-4 - O preço total da aquisição de cada prestação de serviços para os fins previstos nos números anteriores não pode exceder o valor correspondente a uma prestação com a duração de 160 horas, considerando um preço por hora de 120 (euro).
+4 - O montante do apoio financeiro à aquisição de cada prestação de serviços não pode exceder o valor correspondente a uma prestação com a duração de 160 horas, considerando um preço por hora de 120 euros.
 
 5 - A contratação referida nos números anteriores está sujeita ao regime constante do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de janeiro, na sua redação atual.
 
@@ -26,6 +26,8 @@ c) Cópia do documento estratégico produzido ou do relatório de execução da 
 
 10 - As entidades que beneficiem de apoio financeiro para qualquer dos fins previstos no presente artigo só podem solicitar a concessão de novo apoio para o mesmo fim decorridos 6 anos a contar da data da última utilização do apoio anterior, exceto no caso de serviços de atualização da estratégia local de habitação ou de serviços destinados a assegurar a preparação e a gestão de novas candidaturas decorrentes de atualização da estratégia local de habitação que determine o acréscimo do número de soluções habitacionais nela enquadradas.
 
-11 - No caso de apoio à elaboração das estratégias locais de habitação, as prestações de serviços a contratar podem ser de âmbito mais amplo, desde que, para efeito do disposto no n.º 4 do presente artigo, a parte do preço relativa à elaboração das estratégias esteja devidamente discriminado.
+11 - No caso de apoio à elaboração das estratégias locais de habitação ou para a preparação e gestão de candidaturas, as prestações de serviços a contratar podem ser de âmbito mais amplo, desde que, para efeitos do disposto no n.º 4, a parte do preço relativa a estas prestações de serviços esteja devidamente discriminado.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 268/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/268-2023-220219337), em vigor a partir de 2023-08-24
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 41/2021 - Diário da República n.º 36/2021, Série I de 2021-02-22](https://diariodarepublica.pt/dr/detalhe/portaria/41-2021-158052101), em vigor a partir de 2021-02-23
