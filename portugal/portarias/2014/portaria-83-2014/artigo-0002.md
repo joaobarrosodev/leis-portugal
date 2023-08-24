@@ -25,3 +25,5 @@ i. Polícia de Segurança Pública - 2,00 (euro);
 ii. Serviço de Estrangeiros e Fronteiras - 3,00 (euro);
 
 iii. Guarda Nacional Republicana - 0,44 (euro).
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 268-A/2023 - Diário da República n.º 163/2023, 1º Suplemento, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/268-a-2023-220280198), em vigor a partir de 2023-08-24
