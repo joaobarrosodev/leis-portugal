@@ -170,7 +170,7 @@ b) A entidade deve assegurar que, sempre que necessário, os equipamentos e, em 
 
 a) Classificação dos componentes. Todos os componentes devem ser classificados de acordo com as seguintes categorias:
 
-i) Componentes que estejam em condições satisfatórias e que tenham sido considerados aptos para serviço através do formulário 1 da AESA ou de outro documento equivalente e marcados em conformidade com o anexo I, subparte Q (parte 21), do Regulamento (UE) n.º 748/2012, salvo indicação em contrário no ponto 21.A.307 do anexo I (parte 21) do mesmo regulamento, no ponto M.A.502 do anexo I (parte M), no ponto M.A.502 do anexo III (parte ML), ou no presente anexo (parte 145).
+i) componentes que estejam em condições satisfatórias, que tenham sido considerados aptos para o serviço através do Formulário 1 da AESA ou de outro documento equivalente e marcados em conformidade com o anexo I, subparte Q (parte 21) ou, se aplicável, com a secção A do anexo I-B (parte 21 - *Light*), do Regulamento (UE) n.º 748/2012, salvo indicação em contrário no ponto 21.A.307 do anexo I (parte 21) ou no ponto 21L.A.193 do anexo I-B (parte 21 - *Light*) do mesmo regulamento, no ponto M.A.502 do anexo I (parte M), no ponto ML.A.502 do anexo III (parte ML), ou no presente anexo (parte 145).
 
 ii) Componentes fora de serviço, que devem ser mantidos em conformidade com o presente regulamento.
 
@@ -188,7 +188,7 @@ ii) A entidade deve estabelecer procedimentos para assegurar que os componentes,
 
 iii) A entidade pode fabricar uma gama restrita de peças, destinada a ser utilizada durante os trabalhos de manutenção dentro das suas próprias instalações, desde que os procedimentos sejam identificados no manual da entidade.
 
-iv) Os componentes a que se refere a alínea b), ponto 2, do ponto 21.A.307, do anexo I (parte 21) do Regulamento (UE) n.º 748/2012, só devem ser instalados numa aeronave se forem considerados elegíveis para instalação pelo proprietário da aeronave.
+iv) os componentes a que se refere a alínea b), ponto 2, do ponto 21.A.307, do anexo I (parte 21) ou na alínea b), ponto 2, do ponto 21L.A.193 do anexo I-B (parte 21 - *Light*) do Regulamento (UE) n.º 748/2012, só devem ser instalados numa aeronave se forem considerados elegíveis para instalação pelo proprietário da aeronave.
 
 c) Separação dos componentes
 
@@ -202,7 +202,7 @@ b) Os dados de manutenção aplicáveis são os dados especificados no ponto M.A
 
 c) A entidade deve estabelecer procedimentos para assegurar que, caso sejam detetados, todos os procedimentos, práticas, informações ou instruções de manutenção imprecisos, incompletos ou ambíguos contidos em dados de manutenção utilizados por pessoal de manutenção são registados no âmbito do sistema interno de comunicação de informações de segurança referido no ponto 145.A.202 e notificados ao autor dos dados de manutenção.
 
-d) A entidade só pode alterar as instruções de manutenção em conformidade com um procedimento especificado no MEM. Quando efetuar tais alterações, a entidade deve demonstrar que as mesmas asseguram um nível de manutenção equivalente ou superior e informar o autor das instruções de manutenção sobre tais alterações.. Para efeitos do presente ponto, entende-se por «instruções de manutenção» as instruções relativas à forma como um trabalho específico de manutenção deve ser executado, com exclusão da componente de projeto de engenharia relativa às operações e modificações.
+d) A entidade só pode alterar as instruções de manutenção em conformidade com um procedimento especificado no MEM. Quando efetuar tais alterações, a entidade deve demonstrar que as mesmas asseguram um nível de manutenção equivalente ou superior e informar o autor das instruções de manutenção sobre tais alterações. Para efeitos do presente ponto, entende-se por «instruções de manutenção» as instruções relativas à forma como um trabalho específico de manutenção deve ser executado, com exclusão da componente de projeto de engenharia relativa às operações e modificações.
 
 e) A entidade deve dispor de um sistema comum de planos ou fichas de trabalho que deve ser utilizado a todos os níveis relevantes da entidade. Deve ainda transcrever de forma precisa nesses planos ou fichas de trabalho os dados de manutenção previstos nas alíneas b) e d) ou fazer uma referência precisa aos trabalhos de manutenção específicos incluídos nos dados de manutenção. Os planos ou fichas de trabalho podem ser elaborados por computador e conservados numa base de dados eletrónica, desde que sejam adotadas as medidas de segurança apropriadas para evitar a sua alteração não autorizada e criado um sistema de cópias de segurança que deve ser atualizado, no máximo, 24 horas após cada nova entrada na base de dados eletrónica principal. Os trabalhos de manutenção complexos ou longos devem ser transcritos nos planos ou fichas de trabalho e divididos em várias etapas distintas, por forma a assegurar a disponibilidade de um registo de realização dos trabalhos de manutenção na sua íntegra.
 
@@ -300,7 +300,11 @@ g) Os registos devem ser conservados de forma a estarem protegidos contra danos,
 
 a) A entidade deve estabelecer e manter um sistema de comunicação de ocorrências, obrigatória ou voluntária, no quadro do seu sistema de gestão. Para as entidades que tenham o seu estabelecimento principal num Estado-Membro, pode ser estabelecido um sistema único para cumprir os requisitos do Regulamento (UE) n.º 376/2014 e dos seus atos de execução, bem como do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução.
 
-b) A entidade deve comunicar à sua autoridade competente e ao titular da certificação de projeto da aeronave ou componente de aeronave qualquer ocorrência ou estado de segurança de uma aeronave ou componente identificado pela entidade que coloque em perigo ou, se não for corrigido, possa colocar em perigo uma aeronave, os seus ocupantes ou qualquer outra pessoa e, em especial, quaisquer acidentes ou incidentes graves.
+b) A entidade deve comunicar à sua autoridade competente e à entidade responsável pelo projeto da aeronave ou componente de aeronave:
+
+i) qualquer incidente ou situação de segurança de uma aeronave ou componente de aeronave, identificado pela entidade, que ponha em perigo ou, se não for corrigido ou resolvido, possa colocar em perigo uma aeronave, os seus ocupantes ou qualquer outra pessoa; bem como
+
+ii) em especial, qualquer acidente ou incidente grave.
 
 c) A entidade deve igualmente comunicar qualquer ocorrência ou estado suscetível de afetar uma aeronave à pessoa ou entidade responsável pela aeronavegabilidade permanente dessa aeronave, em conformidade com o ponto M.A.201 do anexo I (parte M) ou com o ponto ML.A.201 do anexo V-B (parte ML), conforme aplicável. No caso de ocorrências ou estados que afetem componentes de aeronaves, a entidade deve notificá-los à pessoa ou entidade que solicitou a manutenção.
 

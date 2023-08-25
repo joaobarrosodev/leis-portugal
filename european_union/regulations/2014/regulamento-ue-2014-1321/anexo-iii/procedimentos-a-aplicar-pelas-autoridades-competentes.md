@@ -150,7 +150,7 @@ c) Se a licença tiver sido objeto de limitações na sequência do processo de 
 
 a) No caso da formação de tipo de aeronaves que não dirigíveis, a autoridade competente pode aprovar formações de tipo não ministradas por entidades de formação em manutenção certificadas em conformidade com o anexo IV (parte 147), conforme previsto no apêndice III, ponto 1, do presente anexo (parte 66). Nesse caso, a autoridade competente deve dispor de um procedimento para assegurar que a formação de tipo aprovada satisfaz os requisitos do apêndice III do presente anexo (parte 66).
 
-b) No caso da formação de tipo de dirigíveis do grupo 1, os cursos devem ser sempre aprovados diretamente pela autoridade competente. A autoridade competente deve dispor de um procedimento para assegurar que o programa de formação de tipo de dirigíveis abrange a totalidade dos elementos contidos na ficha de manutenção do titular de aprovação de projeto (DAH).
+b) No caso da formação de tipo de dirigíveis do grupo 1, os cursos devem ser sempre aprovados diretamente pela autoridade competente. A autoridade competente deve dispor de um procedimento para assegurar que o programa de formação de tipo de aeronave abrange todos os elementos contidos nos dados de manutenção do titular da aprovação de projeto (DAH) ou do declarante de uma declaração de conformidade do projeto.
 
 A presente subparte define o procedimento relativo aos exames conduzidos pela autoridade competente.
 

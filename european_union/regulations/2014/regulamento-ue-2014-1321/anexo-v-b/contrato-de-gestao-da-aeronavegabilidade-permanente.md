@@ -26,7 +26,7 @@ O presente contrato será considerado nulo, em caso de incumprimento das suas di
 
 e) Se um proprietário celebrar um contrato com uma CAMO ou CAO, nos termos do ponto ML.A.201, as obrigações de cada uma das partes serão repartidas da seguinte forma:
 
-1. **Obrigações da CAMO ou CAO:**
+1) **Obrigações da CAMO ou CAO:**
 
 i) assegurar que o tipo de aeronave visado se encontra especificado no âmbito da sua certificação,
 
@@ -50,9 +50,9 @@ H) informar o proprietário sempre que a aeronave deva ser encaminhada para uma 
 
 I) gerir e arquivar todos os registos técnicos;
 
-iii) gerir o processo de aprovação prévia de qualquer modificação de uma aeronave, em conformidade com o anexo I do Regulamento (UE) n.º 748/2012 (parte 21);
+iii) gerir o processo de aprovação prévia de qualquer modificação de uma aeronave, em conformidade com o anexo I ou, se aplicável, com o anexo I-B (parte 21- *Light*) do Regulamento (UE) n.º 748/2012 (parte 21);
 
-iv) gerir o processo de aprovação prévia de qualquer reparação de uma aeronave, em conformidade com o anexo I do Regulamento (UE) n.º 748/2012 (parte 21);
+iv) gerir o processo de aprovação prévia de qualquer reparação de uma aeronave, em conformidade com o anexo I (parte 21) ou, se aplicável, com o anexo I-B (parte 21 - *Light*) do Regulamento (UE) n.º 748/2012 (parte 21), antes de ser incorporada.
 
 v) informar a autoridade competente do Estado-Membro de matrícula sempre que a aeronave não for apresentada pelo proprietário para manutenção, tal como solicitado pela CAMO ou CAO contratada;
 

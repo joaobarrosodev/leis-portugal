@@ -22,7 +22,7 @@ c) Todas as pessoas ou entidades que executam trabalhos de manutenção são res
 
 d) O piloto-comandante — ou, no caso das transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, o operador — é responsável pela devida execução da inspeção antes do voo. Esta inspeção tem de ser realizada pelo piloto ou por outra pessoa qualificada, mas não necessariamente por uma entidade de manutenção certificada ou pelo pessoal de certificação.
 
-e) No caso de aeronaves utilizadas por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008 ([^8^](http://publications.europa.eu/resource/cellar/e04aa551-1a9d-11ee-806b-01aa75ed71a1.0019.02/DOC_1#E0008)), o operador é responsável pela aeronavegabilidade permanente da aeronave e deve:
+e) No caso de aeronaves utilizadas por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008 ([^8^](http://publications.europa.eu/resource/cellar/30a3854b-413c-11ee-b2f2-01aa75ed71a1.0019.02/DOC_1#E0008)), o operador é responsável pela aeronavegabilidade permanente da aeronave e deve:
 
 1) Assegurar que não é efetuado qualquer voo sem estarem satisfeitas as condições referidas na alínea a);
 
@@ -44,7 +44,7 @@ e-A) Em derrogação da alínea e), ponto 2, pelo menos dois operadores que faç
 
 e-B) Em derrogação da alínea e), ponto 2, se a denúncia ou a revogação de um certificado de operador aéreo resultar numa situação em que uma transportadora aérea certificada em conformidade com o Regulamento (CE) n.º 1008/2008, transportadora aérea essa que faz parte de um grupo empresarial de transportadoras aéreas, deixou de cumprir o disposto no ponto M.A.201, alínea e-A), essa transportadora aérea certificada deverá definir e aplicar um plano de ação que satisfaça a autoridade competente para dar cumprimento ao disposto no ponto M.A.201, alínea e), ponto 2, o mais rapidamente possível.
 
-f) No caso de aeronaves a motor complexas utilizadas para operações comerciais especializadas ou CAT, com exceção das operações a cargo de transportadoras aéreas às quais tenha sido concedida uma licença de exploração em conformidade com o Regulamento (CE) n.º 1008/2008, ou de organizações de formação certificadas para fins comerciais («ATO») e de organizações de formação declaradas («DTO») a que se refere o artigo 10.º-A do Regulamento (UE) n.º 1178/2011 ([^9^](http://publications.europa.eu/resource/cellar/e04aa551-1a9d-11ee-806b-01aa75ed71a1.0019.02/DOC_1#E0009)), o operador deve assegurar que:
+f) No caso de aeronaves a motor complexas utilizadas para operações comerciais especializadas ou CAT, com exceção das operações a cargo de transportadoras aéreas às quais tenha sido concedida uma licença de exploração em conformidade com o Regulamento (CE) n.º 1008/2008, ou de organizações de formação certificadas para fins comerciais («ATO») e de organizações de formação declaradas («DTO») a que se refere o artigo 10.º-A do Regulamento (UE) n.º 1178/2011 ([^9^](http://publications.europa.eu/resource/cellar/30a3854b-413c-11ee-b2f2-01aa75ed71a1.0019.02/DOC_1#E0009)), o operador deve assegurar que:
 
 1) Não é efetuado qualquer voo sem estarem satisfeitas as condições referidas na alínea a);
 
@@ -134,13 +134,11 @@ d) O PMA deve respeitar:
 
 (2) as instruções relacionadas com a aeronavegabilidade permanente:
 
-i) emitidas pelo titular do certificado-tipo, do certificado-tipo restrito, do certificado-tipo suplementar, da aprovação de projeto de grandes reparações ou da autorização ETSO, pelo declarante da conformidade do projeto ou pelo titular de qualquer outra aprovação relevante emitida em conformidade com o anexo I (parte 21) ou, se aplicável, do anexo I-B (parte 21 - Light) do Regulamento (UE) n.º 748/2012;
+i) emitidas pelo titular do certificado-tipo, do certificado-tipo restrito, do certificado-tipo suplementar, da aprovação de projeto de grandes reparações ou da autorização ETSO, pelo declarante da conformidade do projeto ou pelo titular de qualquer outra aprovação relevante emitida em conformidade com o anexo I (parte 21) ou, se aplicável, do anexo I-B (parte 21 - *Light*) do Regulamento (UE) n.º 748/2012;
 
 ii) incluídas nas especificações de certificação referidas nos pontos 21.A.90B ou 21.A.431B do anexo I (parte 21) do Regulamento (UE) n.º 748/2012, se aplicável;
 
-iii) incluídas nas especificações de certificação referidas nos pontos 21L.A.62, 21L.A.102, 21L.A.202 ou 21L.A.222 do anexo I (parte 21 - Light) do Regulamento (UE) n.º 748/2012, se aplicável;
-
-(3) as disposições aplicáveis do anexo I (parte 26) do Regulamento (UE) 2015/640.
+iii) incluídas nas especificações de certificação referidas nos pontos 21L.A.62, 21L.A.102, 21L.A.202 ou 21L.A.222 do anexo I (parte 21 - *Light*) do Regulamento (UE) n.º 748/2012, se aplicável.
 
 e) Em derrogação da alínea d), o proprietário ou a entidade que gere a aeronavegabilidade permanente da aeronave pode desviar-se da instrução referida na alínea d), ponto 2, e propor intervalos no PMA que podem ser aumentados, caso tenham sido realizadas avaliações em número suficiente, em conformidade com a alínea h). A aprovação indireta não é permitida para a intensificação das tarefas relacionadas com a segurança. O proprietário ou a entidade que gere a aeronavegabilidade permanente da aeronave podem também propor instruções adicionais no PMA.
 
@@ -148,17 +146,21 @@ f) O PMA deve incluir informações pormenorizadas sobre a manutenção a execut
 
 g) No caso das aeronaves a motor complexas, quando o PMA é baseado numa lógica de grupo diretor de manutenção ou na monitorização do estado de conservação, o PMA deve incluir um programa de fiabilidade.
 
-h) O PMA deve ser sujeito a avaliações periódicas e alterado sempre que necessário. As avaliações visam garantir que o PMA continua a ser atual e válido face à experiência operacional e às instruções da autoridade competente, tendo igualmente em conta instruções de manutenção novas ou modificadas que tenham sido emitidas pelos titulares do certificado-tipo ou do certificado-tipo suplementar e por qualquer outra entidade que publica tais dados, em conformidade com o anexo I (parte 21) do Regulamento (UE) n.º 748/2012.
+h) O PMA deve ser sujeito a avaliações periódicas e alterado sempre que necessário. As avaliações visam garantir que o PMA continua a ser atual e válido face à experiência operacional e às instruções da autoridade competente, tendo igualmente em conta instruções de manutenção novas ou modificadas que tenham sido emitidas pelo titular do certificado-tipo ou do certificado-tipo suplementar, pelo declarante da conformidade do projeto e por qualquer outra entidade que publique tais dados, em conformidade com o anexo I (parte 21) ou, se aplicável, com o anexo I-B (parte 21 - *Light*) do Regulamento (UE) n.º 748/2012.
 
 Todas as diretivas de aeronavegabilidade aplicáveis devem ser cumpridas, salvo especificação em contrário da Agência.
 
-Uma pessoa ou entidade que efetue a reparação de uma aeronave ou de um componente deve avaliar os eventuais danos. As alterações e reparações devem ser executadas utilizando, consoante o caso:
+Uma pessoa ou entidade que efetue a reparação de uma aeronave ou de um componente deve avaliar os eventuais danos. As modificações e reparações devem ser efetuadas utilizando, como apropriado, os seguintes dados:
 
 a) Os dados aprovados pela Agência;
 
-b) Os dados aprovados por uma entidade de projeto certificada em conformidade com o anexo I (parte 21) do Regulamento (UE) n.º 748/2012;
+b) Os dados aprovados por uma entidade de projeto certificada em conformidade com as disposições do anexo I (parte 21) do Regulamento (UE) n.º 748/2012;
 
-c) Os dados constantes das especificações de certificação referidas no ponto 21A.90B ou no ponto 21A.431B do anexo I (parte 21) do Regulamento (UE) n.º 748/2012.
+c) Os dados constantes das especificações de certificação referidas no ponto 21A.90B ou no ponto 21A.431B do anexo I (parte 21) do Regulamento (UE) n.º 748/2012;
+
+d) Os dados constantes das especificações de certificação referidas nos pontos 21L.A.62, 21L.A.102, 21L.A.202 ou 21L.A.222 do anexo I-B (parte 21 - *Light*) do Regulamento (UE) n.º 748/2012;
+
+e) Os dados declarados pelo declarante de uma declaração de conformidade do projeto em conformidade com o anexo I-B (parte 21 - *Light*) do Regulamento (UE) n.º 748/2012.
 
 a) Após a conclusão de qualquer trabalho de manutenção, o certificado de aptidão para serviço («CRS») previsto no ponto M.A.801 ou no ponto 145.A.50, conforme aplicável, deve ser incluído no sistema de registo da aeronavegabilidade permanente da aeronave o mais cedo possível e nunca mais de 30 dias após a data em que foi executado o respetivo trabalho de manutenção.
 
@@ -198,13 +200,15 @@ ii) que demonstrem a conformidade com os dados aplicáveis, em conformidade com 
 
 iii) relativos a qualquer manutenção programada ou a qualquer outra manutenção necessária para a aeronavegabilidade permanente da aeronave, do(s) motor(es) e da(s) hélice(s), consoante o caso, até às informações neles contidas serem substituídas por novas informações equivalentes em âmbito e pormenor, mas abrangendo um período não inferior a 36 meses.
 
-3. dados específicos relativos a determinados componentes:
+3. Dados específicos relativos a determinados componentes:
 
 i) o registo do tempo em serviço de cada um dos componentes com vida útil limitada, com base no qual é determinado o grau de cumprimento das limitações de aeronavegabilidade;
 
 ii) o CRS e os registos de manutenção pormenorizados relativos à última manutenção de rotina e a qualquer operação subsequente de manutenção não programada de todos os componentes com vida útil limitada sujeitos a controlo do tempo, até que a manutenção de rotina tenha sido substituída por outra manutenção de rotina de âmbito e especificações equivalentes, mas cobrindo um período não inferior a 36 meses;
 
-iii) o CRS e a declaração de aceitação por parte do proprietário de qualquer componente instalado numa aeronave ELA2 sem um formulário 1 da AESA em conformidade com o ponto 21.A.307, alínea b), n.º 2, do anexo I (parte 21) do Regulamento (UE) n.º 748/2012, mas cobrindo um período não inferior a 36 meses.
+iii) o CRS e a declaração de aceitação por parte do proprietário de qualquer componente instalado numa aeronave ELA2 sem um formulário 1 da AESA em conformidade com o ponto 21.A.307, alínea b), n.º 2, do anexo I (parte 21) do Regulamento (UE) n.º 748/2012, mas cobrindo um período não inferior a 36 meses;
+
+iv) o CRS e a declaração de aceitação por parte do proprietário de qualquer componente instalado numa aeronave sem um formulário 1 da AESA em conformidade com o ponto 21L.A.193, alínea b), n.º 2, do anexo I-B (parte 21 - *Light*) do Regulamento (UE) n.º 748/2012, mas cobrindo um período não inferior a 36 meses.
 
 4. os períodos de registo em que a aeronave foi permanentemente retirada de serviço:
 
@@ -242,15 +246,15 @@ a) A pessoa ou entidade que executa trabalhos de manutenção numa aeronave deve
 
 b) Para efeitos das disposições do presente anexo, entende-se por dados de manutenção aplicáveis qualquer uma das seguintes definições:
 
-1. Quaisquer requisitos, procedimentos, normas ou informações aplicáveis, emitidos pela autoridade competente ou pela Agência;
+(1) quaisquer requisitos, procedimentos, normas ou informações aplicáveis, emitidos pela autoridade competente ou pela Agência;
 
-2. Qualquer diretiva de aeronavegabilidade aplicável;
+(2) qualquer diretiva de aeronavegabilidade aplicável;
 
-3. As instruções de aeronavegabilidade permanente aplicáveis e outras instruções de manutenção, emitidas pelo titular de um certificado-tipo ou de um certificado-tipo suplementar e por qualquer entidade que publique tais dados, em conformidade com as disposições do anexo I (parte 21) do Regulamento (UE) n.º 748/2012;
+(3) as instruções de aeronavegabilidade permanente aplicáveis e outras instruções de manutenção, emitidas pelo titular de um certificado-tipo ou de um certificado-tipo suplementar, pelo declarante da conformidade do projeto e por qualquer entidade que publique tais dados, em conformidade com as disposições do anexo I (parte 21) ou, se aplicável, do anexo I-B (parte 21 - *Light*) do Regulamento (UE) n.º 748/2012;
 
-4. Para os componentes aprovados para instalação pelo titular da aprovação do projeto, as instruções de manutenção aplicáveis publicadas pelos fabricantes de componentes e aceitáveis para o titular da aprovação do projeto;
+(4) para os componentes aprovados para instalação pelo titular da aprovação do projeto ou pelo declarante de uma declaração de conformidade do projeto, as instruções de manutenção aplicáveis publicadas pelos fabricantes de componentes e aceites pelo titular da aprovação do projeto ou pelo declarante de uma declaração de conformidade do projeto;
 
-5. Qualquer dado aplicável, emitido em conformidade com o ponto 145.A.45, alínea d).
+(5) qualquer dado aplicável, emitido em conformidade com o ponto 145.A.45, alínea d).
 
 c) A pessoa ou entidade que executa trabalhos de manutenção numa aeronave deve assegurar que todos os dados de manutenção aplicáveis estão atualizados e facilmente disponíveis para utilização quando necessários. A pessoa ou entidade devem criar um sistema de planos ou fichas de trabalho. Devem transcrever de forma precisa nesses planos ou fichas de trabalho os dados de manutenção ou fazer uma referência precisa aos trabalhos de manutenção específicos incluídos nesses dados de manutenção.
 
@@ -284,7 +288,7 @@ d) Todas as deficiências detetadas antes da realização dos voos que não seja
 
 a) Todos os componentes devem ser classificados de acordo com as seguintes categorias:
 
-(1) Componentes que estejam em condições satisfatórias e que tenham sido considerados aptos para serviço através do Formulário 1 da AESA ou de outro documento equivalente e marcados em conformidade com o anexo I, subparte Q (parte 21), do Regulamento (UE) n.º 748/2012, salvo indicação em contrário no ponto 21.A.307 do anexo I (parte 21) do mesmo regulamento, no presente anexo (parte M) ou no anexo V-D (parte CAO).
+(1) Componentes que estejam em condições satisfatórias, que tenham sido considerados aptos para o serviço através do Formulário 1 da AESA ou outro documento equivalente e marcados em conformidade com o anexo I, subparte Q (parte 21) ou, se aplicável, com o anexo I-B (parte 21 - *Light*), do Regulamento (UE) n.º 748/2012, salvo indicação em contrário no ponto 21.A.307 do anexo I (parte 21) ou no ponto 21L.A.193 do anexo I-B (parte 21 - Light) do mesmo regulamento, no presente anexo (parte M) ou no anexo V-D (parte CAO).
 
 (2) Componentes fora de serviço, que devem ser mantidos em conformidade com o presente regulamento.
 
@@ -296,13 +300,13 @@ a) Todos os componentes devem ser classificados de acordo com as seguintes categ
 
 b) Os componentes, peças normalizadas e materiais só devem ser instalados numa aeronave ou componente se estiverem em estado de conservação satisfatório, pertencerem a uma das categorias enumeradas na alínea a) e se a ficha de manutenção aplicável especificar o componente, peça normalizada ou material específico.
 
-a) A manutenção de componentes que não os referidos na alínea b), pontos 2 a 6 do ponto 21.A.307 do anexo I (parte 21) do Regulamento (UE) n.º 748/2012, ou, se aplicável, na alínea b), pontos 2 a 6 do ponto 21L.A.193 do anexo I-B (parte 21 - Light) do Regulamento (UE) n.º 748/2012, deve ser efetuada por entidades de manutenção certificadas em conformidade com a subparte F do presente anexo, com o anexo II (parte 145) ou com o anexo V-D (parte CAO) do presente regulamento, consoante aplicável.
+a) A manutenção de componentes que não os referidos na alínea b), pontos 2 a 6 do ponto 21.A.307 do anexo I (parte 21) ou, se aplicável, na alínea b), pontos 2 a 6 do ponto 21L.A.193 do anexo I-B (parte 21 - *Light*) do Regulamento (UE) n.º 748/2012 deve ser efetuada por entidades de manutenção certificadas em conformidade com a subparte F do presente anexo, com o anexo II (parte 145) ou com o anexo V-D (parte CAO), consoante aplicável.
 
 b) Em derrogação às disposições da alínea a), quando um componente é instalado na aeronave, a manutenção desse componente pode ser efetuada por uma entidade de manutenção aeronáutica certificada em conformidade com a subparte F do presente anexo ou com o anexo II (parte 145) ou com o anexo V-D (parte CAO), bem como pelo pessoal de certificação a que se refere o ponto M.A.801, alínea b), ponto 1, do presente anexo. A manutenção deve ser efetuada em conformidade com os dados de manutenção da aeronave ou, mediante autorização da autoridade competente, em conformidade com os dados de manutenção do componente. Essa entidade de manutenção da aeronave ou esse pessoal de certificação pode desmontar temporariamente o componente para manutenção se necessário, a fim de facilitar o acesso ao componente, salvo se da desmontagem decorrer a necessidade de manutenção adicional. A manutenção de componentes efetuada em conformidade com o presente ponto não é elegível para a emissão de um Formulário 1 da AESA e está sujeita aos requisitos de aptidão da aeronave para serviço previstos no ponto M.A.801 do presente anexo.
 
 c) Em derrogação às disposições da alínea a), quando um componente é instalado num motor ou numa unidade auxiliar de potência (“APU”), a sua manutenção pode ser efetuada por uma entidade de manutenção de motores certificada em conformidade com a subparte F do presente anexo, com o anexo II (parte 145) ou com o anexo V-D (parte CAO). A manutenção deve ser efetuada em conformidade com os dados de manutenção do motor ou da APU ou, mediante autorização da autoridade competente, em conformidade com os dados de manutenção do componente. Essa entidade de manutenção do motor pode desmontar temporariamente o componente para manutenção, se tal for necessário para melhorar o acesso ao componente, exceto nos casos em que seja necessária uma manutenção adicional devido à remoção.
 
-d) A manutenção de componentes a que se refere o ponto 21.A.307, alínea b), ponto 2, do anexo I (parte 21) do Regulamento (UE) n.º 748/2012, ou o ponto 21L.A.193, alínea b), ponto 2, do anexo I-B (parte 21 - Light), do Regulamento (UE) n.º 748/2012, instalados ou temporariamente desmontados de uma aeronave para melhorar o acesso, deve ser efetuada por uma entidade de manutenção aeronáutica certificada em conformidade com a subparte F do presente anexo ou com o anexo II (parte 145) ou com o anexo V-D (parte CAO), do presente regulamento, conforme aplicável, pelo pessoal de certificação a que se refere o ponto M.A.801, alínea b), ponto 1, do presente anexo, ou pelo piloto-proprietário a que se refere o ponto M.A.801, alínea b), ponto 2, do presente anexo. A manutenção de componentes efetuada em conformidade com o presente ponto não é elegível para a emissão de um Formulário 1 da AESA e está sujeita aos requisitos de aptidão da aeronave para serviço previstos no ponto M.A.801 do presente anexo.
+d) A manutenção de componentes a que se refere o ponto 21.A.307, alínea b), ponto 2, do anexo I (parte 21) ou o ponto 21L.A.193, alínea b), ponto 2, do anexo I-B (parte 21 - *Light*), do Regulamento (UE) n.º 748/2012, instalados ou temporariamente desmontados de uma aeronave para melhorar o acesso, deve ser efetuada por uma entidade de manutenção aeronáutica certificada em conformidade com a subparte F do presente anexo ou com o anexo II (parte 145) ou com o anexo V-D (parte CAO), conforme aplicável, pelo pessoal de certificação a que se refere o ponto M.A.801, alínea b), ponto 1, ou pelo piloto-proprietário a que se refere o ponto M.A.801, alínea b), ponto 2. A manutenção de componentes efetuada em conformidade com o presente ponto não é elegível para a emissão de um Formulário 1 da AESA e está sujeita aos requisitos de aptidão da aeronave para serviço previstos no ponto M.A.801.
 
 e) A manutenção dos componentes referidos na alínea b), pontos 3 a 6, do ponto 21.A.307 do anexo I (parte 21) do Regulamento (UE) n.º 748/2012, ou na alínea b), pontos 3 a 6, do ponto 21L.A.193 do anexo I-B (parte 21 - Light), do Regulamento (UE) n.º 748/2012, deve ser efetuada pela entidade referida na alínea a) ou por qualquer pessoa ou entidade. Devem ser considerados aptos para o serviço mediante uma “declaração de realização da manutenção” emitida pela pessoa ou entidade que efetuou essa manutenção. A “declaração de realização da manutenção” deve conter, pelo menos, informações básicas sobre a manutenção efetuada, a data em que a manutenção foi concluída e a identificação da entidade ou pessoa que a emite. Será considerada como um registo de manutenção e equivalente a um formulário 1 da AESA relativamente ao componente em manutenção.
 
@@ -836,7 +840,7 @@ k) A avaliação da aeronavegabilidade da aeronave deve incluir uma análise com
 
 10. a aeronave satisfaz os requisitos da última revisão efetuada ao seu projeto de tipo aprovado pela Agência;
 
-11. se exigido, a aeronave é titular de um certificado de ruído correspondente à versão atualizada da aeronave em conformidade com a subparte I do anexo I (parte 21) do Regulamento (UE) n.º 748/2012.
+11. se exigido, a aeronave é titular de um certificado de ruído correspondente à versão atualizada da aeronave em conformidade com a subparte I do anexo I (parte 21) ou, se aplicável, a subparte I da secção A do anexo I-B (parte 21 - *Light*), do Regulamento (UE) n.º 748/2012.
 
 l) A avaliação da aeronavegabilidade da aeronave deve incluir uma inspeção física da aeronave. Para efeitos de realização dessa inspeção, os membros do pessoal de avaliação da aeronavegabilidade não devidamente qualificados em conformidade com o anexo III (parte 66) devem ser assistidos por pessoal qualificado.
 
@@ -894,15 +898,15 @@ c) Em caso de renúncia ou revogação, o título de certificação deve ser dev
 
 a) Sempre que transferir uma matrícula de uma aeronave dentro da UE, o requerente deve:
 
-1. comunicar ao antigo Estado-Membro de matrícula o nome do Estado-Membro em que a aeronave é matriculada; e
+(1) comunicar ao antigo Estado-Membro de matrícula o nome do Estado-Membro em que a aeronave será matriculada; e
 
-2. apresentar um requerimento ao novo Estado-Membro para a emissão de um novo certificado de aeronavegabilidade, nos termos do disposto no anexo I (parte 21) do Regulamento (UE) n.º 748/2012.
+(2) apresentar um requerimento ao novo Estado-Membro para a emissão de um novo certificado de aeronavegabilidade, nos termos do disposto no anexo I (parte 21) ou, se aplicável, no anexo I-B (parte 21 - *Light*), do Regulamento (UE) n.º 748/2012.
 
 b) Não obstante o disposto no ponto M.A.902, alínea a)3, o anterior certificado de avaliação da aeronavegabilidade deve permanecer válido até à sua data de caducidade.
 
 a) Sempre que importar uma aeronave de um país terceiro, ou de um sistema regulamentar em que não seja aplicável o Regulamento (UE) 2018/1139, para um Estado-Membro de registo, o requerente deve:
 
-1. apresentar à autoridade competente um requerimento ao Estado-Membro de registo para a emissão de um novo certificado de aeronavegabilidade, nos termos do disposto no anexo I (parte 21) do Regulamento (UE) n.º 748/2012;
+1. Solicitar à autoridade competente do Estado-Membro de registo a emissão de um novo certificado de aeronavegabilidade, nos termos do disposto no anexo I (parte 21) ou no anexo I-B (parte 21 - *Light*) do Regulamento (UE) n.º 748/2012;
 
 2. para as aeronaves que não sejam novas, mandar efetuar uma avaliação da aeronavegabilidade, em conformidade com o ponto M.A.901;
 
@@ -912,7 +916,7 @@ b) A entidade que procede à avaliação da aeronavegabilidade permanente, sempr
 
 c) O proprietário da aeronave deve facultar à autoridade competente do Estado-Membro de registo o acesso à aeronave para inspeção.
 
-d) A autoridade competente do Estado-Membro de registo só deve emitir um certificado de aeronavegabilidade quando considerar que a aeronave obedece às disposições do anexo I (parte 21) do Regulamento (UE) n.º 748/2012.
+d) A autoridade competente do Estado-Membro de registo só deve emitir um certificado de aeronavegabilidade quando considerar que a aeronave obedece às disposições do anexo I (parte 21) ou, se aplicável, do anexo I-B (parte 21 - *Light*) do Regulamento (UE) n.º 748/2012.
 
 e) A autoridade competente do Estado-Membro deve igualmente emitir um certificado de avaliação da aeronavegabilidade, que deve ser será válido por um ano, salvo se alegar razões de segurança para limitar a sua validade.
 

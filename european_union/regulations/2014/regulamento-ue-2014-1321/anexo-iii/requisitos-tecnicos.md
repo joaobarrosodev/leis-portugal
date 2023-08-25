@@ -354,9 +354,9 @@ ii) Salvo se o requerente fornecer prova de experiência adequada, as qualifica�
 
 — Que não os balões a gás ELA1 e
 
-3) Caso o requerente só tenha apresentado comprovativo de experiência de um ano, em conformidade com a derrogação prevista no ponto 66.A.30, alínea a)2.b)ii), devem ser averbadas na licença as limitações seguintes:
+3) Caso o requerente só tenha apresentado comprovativo de experiência de 1 ano, em conformidade com a derrogação prevista no ponto 66.A.30, alínea a)2.b)ii), devem ser averbadas na licença as limitações seguintes:
 
-«Os trabalhos de manutenção complexos previstos no apêndice VII do anexo I (parte M), as alterações normalizadas previstas no ponto 21.A.90B do anexo I (parte 21) do Regulamento (UE) n.º 748/2012 e as reparações normalizadas previstas no ponto 21.A.431B do anexo I (parte 21) do Regulamento (UE) n.º 748/2012.»
+«tarefas de manutenção complexas previstas no apêndice VII do anexo I (parte M), alterações normalizadas previstas no ponto 21.A.90B do anexo I (parte 21) e nos pontos 21L.A.62 e 21L.A.102 do anexo I-B (parte 21 - *Light*) do Regulamento (UE) n.º 748/2012 e reparações normalizadas previstas no ponto 21.A.431B do anexo I (parte 21) e no ponto 21L.A.202 ou 21L.A.222 do anexo I-B (parte 21 - *Light*) do Regulamento (UE) n.º 748/2012.»
 
 a) As limitações introduzidas nas licenças de manutenção aeronáutica constituem exclusões das prerrogativas de certificação e, no caso das limitações a que se refere o ponto 66.A.45, respeitam a toda a aeronave.
 
