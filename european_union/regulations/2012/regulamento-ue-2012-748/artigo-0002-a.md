@@ -1,0 +1,5 @@
+###### Artigo 2.º-A — Disposições transitórias aplicáveis aos certificados anteriormente emitidos ao abrigo do anexo I (parte 21)
+
+1. O titular de um certificado-tipo válido ou de um certificado-tipo suplementar emitido, ou considerado emitido, pela Agência nos termos do anexo I (parte 21) pode, até 25 de agosto de 2025, solicitar à Agência que mantenha, a partir de uma determinada data, o projeto de tipo aprovado ao abrigo desse certificado em conformidade com o anexo I-B (parte 21 *Light*), desde que o produto abrangido por esse certificado seja abrangido pelo âmbito de aplicação do artigo 2.º, n.º 2.
+
+2. Se for apresentado um pedido nos termos do n.º 1, esse certificado-tipo ou certificado-tipo suplementar será regido, a partir da data indicada no n.º 1, pelas disposições do anexo I-B (parte 21- Light) relativas aos certificados-tipo ou aos certificados-tipo suplementares, consoante o caso. A Agência deve alterar em conformidade a ficha técnica do certificado-tipo ou a ficha técnica do certificado-tipo suplementar.

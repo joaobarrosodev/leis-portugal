@@ -4,7 +4,7 @@ A presente subparte estabelece os direitos e as obrigações gerais dos requeren
 
 As ações a realizar e as obrigações a assumir pelo titular ou requerente de um certificado para um produto, peça ou equipamento, ao abrigo da presente secção, podem ser realizadas ou assumidas, em seu nome, por toda e qualquer outra pessoa singular ou coletiva, desde que o titular ou requerente do referido certificado possa demonstrar que celebrou um acordo com outra pessoa, com vista a assegurar o cumprimento adequado das obrigações do titular.
 
-a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/2ff97a76-de1d-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0004)) e nos seus atos delegados e de execução, todas as pessoas singulares ou coletivas que tenham solicitado ou sido titulares de um certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, autorização ETSO, aprovação de projeto de grande reparação ou qualquer outra aprovação pertinente considerada como tendo sido emitida nos termos do presente regulamento devem:
+a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/4cea0100-4725-11ee-bbdc-01aa75ed71a1.0019.02/DOC_2#E0004)) e nos seus atos delegados e de execução, todas as pessoas singulares ou coletivas que tenham solicitado ou sido titulares de um certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, autorização ETSO, aprovação de projeto de grande reparação ou qualquer outra aprovação pertinente considerada como tendo sido emitida nos termos do presente regulamento devem:
 
 1. estabelecer e manter um sistema de recolha, investigação e análise dos relatórios de ocorrências, a fim de identificar tendências adversas ou corrigir deficiências e de extrair as ocorrências cuja comunicação é obrigatória em conformidade com o ponto 3 e as que são comunicadas voluntariamente. Para as entidades que tenham o seu estabelecimento principal num Estado-Membro, pode ser estabelecido um sistema único para cumprir os requisitos do Regulamento (UE) n.º 376/2014 e dos seus atos de execução, bem como do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução. O sistema de comunicação deve incluir:
 
@@ -440,7 +440,7 @@ f) Se o requerente optar por cumprir uma especificação de certificação defin
 
 g) Quando o requerimento de alteração de um certificado-tipo para uma aeronave incluir alterações dos dados de adequação operacional, ou for completado após o requerimento inicial de modo a incluí-las, a fundamentação da certificação dos dados de adequação operacional deve ser estabelecida em conformidade com as alíneas a) a f).
 
-h) No caso dos aviões de grande porte abrangidos pelo ponto 26.300 do anexo I do Regulamento (UE) 2015/640 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/2ff97a76-de1d-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0005)), o requerente deve cumprir especificações de certificação que forneçam um nível de segurança equivalente ao dos pontos 26.300 e 26.330 do anexo I do Regulamento (UE) 2015/640, exceto para os requerentes de certificados de tipo suplementares que não são obrigados a ter em conta o ponto 26.303.
+h) No caso dos aviões de grande porte abrangidos pelo ponto 26.300 do anexo I do Regulamento (UE) 2015/640 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/4cea0100-4725-11ee-bbdc-01aa75ed71a1.0019.02/DOC_2#E0005)), o requerente deve cumprir especificações de certificação que forneçam um nível de segurança equivalente ao dos pontos 26.300 e 26.330 do anexo I do Regulamento (UE) 2015/640, exceto para os requerentes de certificados de tipo suplementares que não são obrigados a ter em conta o ponto 26.303.
 
 Em caso de alteração que afete os dados de adequação operacional, o titular da aprovação da pequena alteração deve disponibilizar:
 
@@ -692,13 +692,19 @@ a) Os procedimentos para a emissão de títulos de certificação de entidades d
 
 b) As normas que regem os direitos e as obrigações dos requerentes e titulares dos referidos títulos de certificação.
 
-Toda e qualquer pessoa singular ou coletiva («entidade») é elegível como requerente de uma certificação em conformidade com a presente subparte. O requerente deve:
+Toda e qualquer pessoa singular ou coletiva («entidade») será elegível como requerente de uma certificação em conformidade com a presente subparte. O requerente deve:
 
 a) apresentar uma justificação, em função do âmbito de trabalho específico, da necessidade de obter a aprovação objeto da presente subparte para poder demonstrar a conformidade com um projeto específico; e
 
 b) ser titular de, ou ter requerido, a aprovação do projeto específico em causa; ou
 
-c) ter assegurado, de modo satisfatório, a coordenação entre a produção e o projeto, através da celebração de um acordo apropriado com o requerente ou o titular de uma aprovação do projeto em questão.
+c) ter declarado ou tencionar declarar a conformidade desse projeto específico em conformidade com o anexo I-B, secção A, subparte C (parte 21 - *Light*); ou
+
+d) ter assegurado uma coordenação satisfatória entre a produção e o projeto, por meio de um acordo adequado com:
+
+(1) o requerente ou o titular de uma aprovação desse projeto específico, emitida em conformidade com o presente regulamento; ou
+
+(2) a pessoa singular ou coletiva que fez uma declaração de conformidade do projeto específico em conformidade com o anexo I-B, secção A, subparte C (parte 21 - *Light*).
 
 O requerimento de um título de certificação de uma entidade de produção deve ser efetuado nos moldes estabelecidos pela autoridade competente e incluir uma resenha das informações exigidas pelo ponto 21.A.143, bem como os termos de certificação a emitir de acordo como ponto 21.A.151.
 
@@ -746,9 +752,9 @@ d) No âmbito do elemento de gestão da qualidade do sistema de gestão da produ
 
 2. estabelecer, aplicar e manter, conforme adequado, no âmbito da certificação, procedimentos de controlo para:
 
-i) emissão, aprovação ou alteração de documentos;
+i) a emissão, certificação ou alteração de documentos;
 
-ii) avaliação, auditoria e controlo do vendedor e do subcontratante,
+ii) a auditoria e o controlo do vendedor e do subcontratante;
 
 iii) verificação de que os produtos, peças, materiais e equipamentos recebidos, incluindo artigos novos ou usados fornecidos por compradores de produtos, cumprem os requisitos especificados nos dados do projeto aplicáveis;
 
@@ -762,7 +768,11 @@ vii) calibragem de ferramentas, padrões e equipamentos de ensaio;
 
 viii) controlo de artigos não conformes;
 
-ix) coordenação da aeronavegabilidade com o requerente, ou titular, da aprovação de projeto;
+ix) coordenação da aeronavegabilidade com:
+
+A) o requerente ou o titular da aprovação de projeto;
+
+B) a pessoa singular ou coletiva que fez uma declaração de conformidade do projeto nos termos do anexo I-B, secção A, subparte C (parte 21 - *Light*);
 
 x) preenchimento e conservação de registos;
 
@@ -778,7 +788,7 @@ xv) trabalhos realizados no âmbito dos termos da certificação em qualquer loc
 
 xvi) trabalhos realizados após a conclusão da produção, mas antes do fornecimento, a fim de manter a aeronave apta a funcionar em condições de segurança;
 
-xvii) emissão da licença de voo e aprovação das condições de voo conexas;
+xvii) emissão da licença de voo e aprovação das condições de voo conexas.
 
 3. incluir disposições específicas nos procedimentos de controlo para quaisquer áreas críticas.
 
@@ -836,11 +846,11 @@ a) Os meios, as condições de trabalho, os equipamentos e as ferramentas, os pr
 
 b) No que diz respeito a todos os dados de aeronavegabilidade e ambientais necessários:
 
-1. a entidade de produção detém todos os dados de que necessita para determinar a conformidade com os dados de projeto aplicáveis. Esses dados podem provir da Agência e do titular ou requerente do certificado-tipo, certificado-tipo restrito ou aprovação de projeto, podendo incluir qualquer isenção concedida aos requisitos de proteção ambiental;
+1. a entidade de produção dispõe de todos os dados atrás referidos, fornecidos pela Agência e pelo titular, ou requerente, do certificado-tipo, do certificado-tipo restrito ou da aprovação de projeto, emitido em conformidade com o presente regulamento, ou pela pessoa singular ou coletiva que fez uma declaração de conformidade do projeto nos termos do anexo I-B, secção A, subparte C (parte 21 - *Light*), incluindo qualquer isenção concedida em relação aos requisitos de proteção ambiental, para determinar a sua conformidade com os dados do projeto aplicáveis;
 
-2. A entidade de produção estabeleceu um procedimento para garantir a incorporação correta dos dados de aeronavegabilidade e ambientais nos seus dados de produção;
+2. a entidade de produção estabeleceu um procedimento para garantir a incorporação correta dos dados de aeronavegabilidade e ambientais nos seus dados de produção;
 
-3. Os dados supramencionados são mantidos atualizados e facultados ao pessoal que deles necessite para o exercício das suas funções;
+3. os dados supramencionados são mantidos atualizados e facultados ao pessoal que deles necessite para o exercício das suas funções;
 
 c) No que diz respeito à administração e ao pessoal:
 
@@ -894,17 +904,21 @@ b) Em caso de renúncia ou revogação, a certificação da entidade de produç�
 
 No âmbito dos termos de certificação emitidos ao abrigo do ponto 21.A.135, o titular de uma certificação de entidade de produção pode:
 
-a) exercer as atividades de produção previstas no presente anexo;
+a) exercer as atividades de produção previstas no presente anexo ou no anexo I-B (parte 21 - *Light*);
 
-b) no caso de uma aeronave completa e mediante a apresentação da declaração de conformidade (formulário 52 da AESA) prevista no ponto 21.A.174, obter um certificado de aeronavegabilidade e um certificado de ruído para uma aeronave sem necessitar de apresentar mais comprovativos;
+b) no caso de uma aeronave completa com certificação de tipo e mediante a apresentação da declaração de conformidade (formulário 52 da AESA) emitida em conformidade com os pontos 21.A.174 e 21.A.204 do presente anexo ou com os pontos 21L.A.143, alínea c), e 21L.A.163 do anexo I-B (parte 21 - *Light*), obter um certificado de aeronavegabilidade e um certificado de ruído para uma aeronave sem necessitar de apresentar mais comprovativos;
 
-c) no caso de outros produtos, peças ou equipamentos, emitir certificados de aptidão para voo (formulário 1 da AESA), sem necessitar de apresentar mais comprovativos;
+c) no caso de outros produtos, peças ou equipamentos, emitir certificados de aptidão para voo (formulário 1 da AESA) em conformidade com o presente anexo (parte 21) ou com o anexo I-B (parte 21 - *Light*), sem necessitar de apresentar mais comprovativos;
 
-d) manter uma aeronave nova que tenha fabricado e emitir um certificado de aptidão para serviço (formulário 53 da AESA) respeitante à sua manutenção;
+d) no caso de uma aeronave sujeita a uma declaração de conformidade do projeto nos termos do ponto 21L.A.43 do anexo I-B (parte 21 - *Light*) e mediante a apresentação de uma declaração de conformidade (formulário 52B da AESA), emitida nos termos dos pontos 21L.A.143, alínea d), e 21L.A.163 do anexo I-B (parte 21 - *Light*), obter um certificado de aeronavegabilidade restrito e um certificado de ruído restrito sem necessitar de apresentar mais comprovativos;
 
-e) emitir, para uma aeronave que tenha fabricado, e desde que a entidade de produção controle ela própria a configuração da aeronave, nos termos da sua certificação POA, e ateste a conformidade com as condições de projeto aprovadas para o voo, uma licença de voo em conformidade com o ponto 21.A.711, alínea c), incluindo a aprovação das condições de voo em conformidade com o ponto 21.A.710, alínea b), segundo procedimentos acordados com a autoridade competente para a produção.
+e) no caso de produtos ou peças a instalar numa aeronave que esteja sujeita a uma declaração de conformidade do projeto nos termos do ponto 21L.A.43 do anexo I-B (parte 21 - *Light*), emitir certificados de aptidão para o serviço (formulário 1 da AESA) nos termos do anexo I-B (parte 21 - *Light*), sem necessidade de apresentar mais comprovativos;
 
-O titular de uma certificação de entidade de produção deve:
+f) manter uma aeronave nova que tenha fabricado e emitir um certificado de aptidão para serviço (formulário 53 da AESA) respeitante à sua manutenção;
+
+g) emitir, para uma aeronave que tenha fabricado, e desde que a entidade de produção controle ela própria a configuração da aeronave, nos termos do certificado de aprovação emitido pela entidade de produção, e ateste a conformidade com as condições de projeto aprovadas para o voo, uma licença de voo em conformidade com o ponto 21.A.711, alínea c), incluindo a aprovação das condições de voo em conformidade com o ponto 21.A.710, alínea b), segundo procedimentos acordados com a autoridade competente para a produção.
+
+No âmbito dos termos de certificação emitidos ao abrigo do ponto 21.A.135, o titular de uma certificação de entidade de produção deve:
 
 a) assegurar que a entidade utiliza, como documentos-base de trabalho, o manual da entidade de produção, fornecido em conformidade com o ponto 21.A.143, bem como os documentos nele referidos;
 
@@ -914,27 +928,27 @@ c)
 
 1. certificar-se de que cada aeronave completa respeita as especificações do projeto de tipo e está em condições de funcionar com segurança, antes de apresentar as declarações de conformidade à autoridade competente; ou
 
-2. certificar-se de que os outros produtos, peças ou equipamentos estão completos, são conformes com os dados de projeto aprovados e estão em condições de funcionar com segurança, antes da emissão do formulário 1 da AESA para certificação da conformidade com os dados de projeto aprovados e da condição de funcionamento seguro;
+2. certificar-se de que os outros produtos, peças ou equipamentos estão completos, são conformes com os dados de projeto aprovados ou declarados e estão em condições de funcionar com segurança, antes da emissão do formulário 1 da AESA para certificação da conformidade com os dados de projeto aprovados e da condição de funcionamento seguro;
 
 3. adicionalmente, no caso dos requisitos ambientais, determinar que:
 
-i) o motor completo obedece aos requisitos aplicáveis em matéria de emissões de gases de escape do motor na data de fabrico do motor, e
+i) o motor completo obedece aos requisitos aplicáveis em matéria de emissões de gases de escape do motor na data de fabrico do motor; e
 
 ii) o avião completo obedece aos requisitos aplicáveis em matéria de emissões de CO2 na data da emissão do seu primeiro certificado de aeronavegabilidade;
 
 4. determinar que os outros produtos, peças ou equipamentos estão em conformidade com os dados aplicáveis, antes da emissão do formulário 1 da AESA como certificado de conformidade;
 
-d) prestar assistência ao titular do certificado-tipo ou da aprovação de projeto, em quaisquer ações para a aeronavegabilidade permanente dos produtos, peças ou equipamentos fabricados;
+d) prestar assistência ao titular do certificado-tipo ou de outra aprovação de projeto ou a uma pessoa singular ou coletiva que tenha feito uma declaração de conformidade do projeto nos termos da subparte C da secção A do anexo I-B (parte 21 - *Light*) no tratamento de quaisquer ações de aeronavegabilidade permanente relacionadas com os produtos, peças ou equipamentos produzidos;
 
-e) sempre que, ao abrigo dos seus termos de certificação, o titular de uma certificação de entidade de produção pretender emitir um certificado de aptidão para serviço, certificar-se de que cada aeronave completa foi sujeita às operações de manutenção necessárias e está em condições de funcionar com segurança, antes da emissão do referido certificado;
+e) no caso de emissão de um certificado de aptidão para o serviço, no âmbito dos termos de certificação, certificar-se de que cada aeronave completa foi sujeita às operações de manutenção necessárias e está em condições de funcionar com segurança, antes da emissão do referido certificado;
 
 f) se aplicável, determinar, no exercício da prerrogativa prevista no ponto 21.A.163, alínea e), as condições em que pode ser emitida uma licença de voo;
 
-g) se aplicável, determinar, no exercício da prerrogativa prevista no ponto 21.A.163, alínea e), a conformidade com o ponto 21.A.711, alíneas c) e e), previamente à emissão de uma licença de voo para uma aeronave;
+g) se aplicável, determinar, no exercício da prerrogativa do ponto 21.A.163, alínea e), a conformidade com o ponto 21.A.711, alíneas c) e e), previamente à emissão de uma licença de voo para uma aeronave;
 
-h) Cumprir o disposto na subparte A da presente secção.
+h) cumprir o disposto na subparte A da presente secção.
 
-A presente subparte estabelece o procedimento para a emissão de certificados de aeronavegabilidade.
+A presente subparte estabelece o procedimento para a emissão de certificados de aeronavegabilidade a aeronaves conformes com um certificado-tipo emitido em conformidade com o presente anexo.
 
 Toda e qualquer pessoa singular ou coletiva, em cujo nome uma aeronave esteja registada ou venha a ser registada num Estado-Membro («Estado-Membro de registo»), ou o seu representante, pode requerer a emissão de um certificado de aeronavegabilidade para a aeronave em questão, ao abrigo da presente subparte.
 
@@ -958,19 +972,19 @@ b) O requerimento para a emissão de um certificado de aeronavegabilidade ou cer
 
 i) uma declaração de conformidade:
 
-— emitida ao abrigo do ponto 21.A.163, alínea b), ou
+— emitida ao abrigo do ponto 21.A.163, alínea b); ou
 
-— emitida ao abrigo do ponto 21.A.130 e validada pela autoridade competente, ou
+— emitida ao abrigo do ponto 21.A.130 e validada pela autoridade competente; ou
 
-— uma declaração assinada pela autoridade exportadora a atestar a conformidade da aeronave com um projeto aprovado pela Agência,
+— no caso de uma aeronave importada, uma declaração de conformidade emitida nos termos do ponto 21.A.163, alínea b), ou, no caso de uma aeronave importada em conformidade com o artigo 9.º, n.º 4, do presente regulamento, uma declaração assinada pela autoridade exportadora atestando que a aeronave está conforme com um projeto aprovado pela Agência;
 
 ii) um relatório de massa e centragem, juntamente com uma tabela de carga, e
 
-iii) o manual de voo, sempre que seja exigido pelas especificações de certificação aplicáveis à aeronave em questão;
+iii) o manual de voo, sempre que seja exigido pelas especificações de certificação aplicáveis à aeronave em questão.
 
 3. no caso de uma aeronave usada, oriunda de:
 
-i) um Estado-Membro, um certificado de avaliação da aeronavegabilidade emitido em conformidade com o anexo I (parte M) ou o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/2ff97a76-de1d-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0006));
+i) um Estado-Membro, um certificado de avaliação da aeronavegabilidade emitido em conformidade com o anexo I (parte M) ou o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/4cea0100-4725-11ee-bbdc-01aa75ed71a1.0019.02/DOC_2#E0006));
 
 ii) um país terceiro:
 
@@ -982,9 +996,9 @@ ii) um país terceiro:
 
 — registos históricos da aeronave respeitantes ao seu fabrico, às alterações e às operações de manutenção realizadas, incluindo todas as limitações associadas ao certificado de aeronavegabilidade emitido em conformidade com o ponto 21.B.327;
 
-— uma recomendação para a emissão de um certificado de aeronavegabilidade ou certificado de aeronavegabilidade restrito e para um certificado de avaliação da navegabilidade, após a realização da avaliação da aeronavegabilidade prevista no anexo I (parte M) do Regulamento (UE) n.º 1321/2014 ([^6^](http://publications.europa.eu/resource/cellar/2ff97a76-de1d-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0007)) ou um certificado de aeronavegabilidade permanente em conformidade com o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014;
+— uma recomendação para a emissão de um certificado de aeronavegabilidade ou certificado de aeronavegabilidade restrito e para um certificado de avaliação da navegabilidade, após a realização da avaliação da aeronavegabilidade prevista no anexo I (parte M) ou anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014;
 
-— a data de emissão do primeiro certificado de aeronavegabilidade e, se se aplicarem as normas do anexo 16, volume III, da Convenção de Chicago, os dados do valor métrico de CO2.
+— a data de emissão do primeiro certificado de aeronavegabilidade e, se se aplicarem as normas do anexo 16, volume III, da Convenção sobre a Aviação Civil Internacional, os dados do [**►C2**](http://publications.europa.eu/resource/celex/32022R1358R%2802%29) valor da métrica de CO2 **◄**.
 
 c) Salvo se especificado em contrário, as declarações referidas na alínea b), subalíneas 2) i) e3) ii) devem ser emitidas num prazo máximo de 60 dias antes da apresentação da aeronave à autoridade competente do Estado-Membro de registo.
 
@@ -1018,7 +1032,7 @@ b) Em caso de renúncia ou revogação, o certificado deve ser devolvido à auto
 
 Todo e qualquer requerente do certificado de aeronavegabilidade previsto na presente subparte deve demonstrar que a identificação da aeronave obedece às disposições da subparte Q.
 
-A presente subparte estabelece o procedimento para a emissão de certificados de ruído.
+A presente subparte estabelece o procedimento para a emissão de certificados de ruído a aeronaves conformes com um certificado-tipo emitido nos termos do presente anexo.
 
 Toda e qualquer pessoa singular ou coletiva, em cujo nome uma aeronave esteja registada ou venha a ser registada num Estado-Membro (Estado-Membro de registo), ou o seu representante, pode requerer a emissão de um certificado de ruído para a aeronave em questão, ao abrigo da presente subparte.
 
@@ -1026,21 +1040,21 @@ a) Nos termos do disposto no ponto 21.A.203, o requerimento para a emissão de u
 
 b) Cada requerimento deve incluir os seguintes elementos:
 
-1. No caso de uma aeronave nova:
+1. no caso de uma aeronave nova:
 
 i) uma declaração de conformidade:
 
-— emitida ao abrigo do ponto 21.A.163, alínea b), ou
+— emitida ao abrigo do ponto 21.A.163, alínea b); ou
 
-— emitida ao abrigo do ponto 21.A.130 e validada pela autoridade competente, ou
+— emitida ao abrigo do ponto 21.A.130 e validada pela autoridade competente; ou
 
-— no caso de uma aeronave importada, uma declaração, assinada pela autoridade exportadora, a atestar a conformidade da aeronave com um projeto aprovado pela Agência, e
+— no caso de uma aeronave importada, uma declaração de conformidade emitida nos termos do ponto 21.A.163, alínea b), ou, no caso de uma aeronave importada em conformidade com o artigo 9.º, n.º 4, do presente regulamento, uma declaração assinada pela autoridade exportadora atestando que a aeronave está conforme com um projeto aprovado pela Agência; e
 
 ii) as informações sobre ruído estabelecidas em conformidade com os requisitos aplicáveis em matéria de ruído, e
 
-2. No caso de uma aeronave usada:
+2. no caso de uma aeronave usada:
 
-i) as informações sobre ruído estabelecidas em conformidade com os requisitos aplicáveis em matéria de ruído, e
+i) as informações sobre ruído estabelecidas em conformidade com os requisitos aplicáveis em matéria de ruído, e e
 
 ii) registos históricos da aeronave respeitantes ao seu fabrico, às alterações e às operações de manutenção realizadas.
 
@@ -1070,9 +1084,11 @@ A presente subparte define o procedimento relativo à certificação de entidade
 
 Toda e qualquer pessoa singular ou coletiva («entidade») pode requerer uma aprovação, ao abrigo da presente subparte:
 
-a) nos termos do disposto nos pontos 21.A.14, 21.A.112B, 21.A.432B ou 21.A.602B; ou
+a) a fim de demonstrar a conformidade com os pontos 21.A.14, 21.A.112B, 21.A.432B ou 21.A.602B do presente anexo; ou
 
-b) a emissão da aprovação de projeto de pequenas alterações ou pequenas reparações, quando tal for exigido para a obtenção das prerrogativas previstas no ponto 21.A.263.
+b) a fim de demonstrar a conformidade com os pontos 21L.A.23, 21L.A.83 ou 21L.A.204 do anexo I-B (parte 21 - *Light*); ou
+
+c) para efeitos da obtenção de privilégios ao abrigo do ponto 21.A.263 no que diz respeito à aprovação de pequenas alterações ou pequenos projetos de reparação, ou à emissão de declarações de conformidade no que respeita a pequenas alterações ou pequenos projetos de reparação de aeronaves cuja conformidade tenha sido declarada em conformidade com o anexo I-B, secção A, subparte C (parte 21 - *Light*).
 
 O requerimento para a emissão da certificação de entidade de projeto deve ser efetuado nos moldes estabelecidos pela Agência e incluir uma resenha das informações exigidas pelo ponto 21.A.243, bem como os termos de certificação a emitir nos termos do ponto 21.A.251.
 
@@ -1112,13 +1128,13 @@ ii) comunicação;
 
 d) No âmbito do elemento de garantia de projeto do sistema de gestão de projeto, a entidade de projeto deve:
 
-1. estabelecer, aplicar e manter um sistema de controlo e supervisão do projeto, bem como das alterações e reparações do projeto, dos produtos, peças e equipamentos abrangidos pelos termos de certificação; Esse sistema deve:
+1. estabelecer, aplicar e manter um sistema de controlo e supervisão do projeto, bem como das alterações e reparações do projeto, dos produtos, peças e equipamentos abrangidos pelos termos de certificação; Este sistema deve:
 
-i) Incluir um responsável pela função de aeronavegabilidade para assegurar a conformidade do projeto dos produtos, peças e equipamentos (ou das respetivas alterações e reparações do projeto) com a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional e os requisitos de proteção ambiental aplicáveis;
+i) incluir uma função de aeronavegabilidade, responsável por gerir que o projeto de produtos, peças e equipamentos, ou as alterações e reparações do projeto, cumprem a fundamentação da certificação de tipo aplicável, as especificações técnicas relativas à apresentação de declarações, a fundamentação da certificação dos dados de adequação operacional e os requisitos de proteção ambiental aplicáveis;
 
-ii) Assegurar que a entidade de projeto cumpre devidamente as suas responsabilidades nos termos do presente anexo e dos termos de certificação emitidos nos termos do ponto 21.A.251;
+ii) assegurar que cumpre devidamente as suas responsabilidades, em conformidade com o presente anexo e com os termos de certificação emitidos nos termos do ponto 21.A.251;
 
-2. estabelecer, implementar e manter uma função de verificação independente com base na qual a entidade de projeto demonstre a conformidade com os requisitos de aeronavegabilidade, os dados de adequação operacional e os requisitos de proteção ambiental aplicáveis;
+2. estabelecer, implementar e manter uma função de verificação independente de demonstração da conformidade com base na qual a entidade de projeto demonstre a conformidade com os requisitos de aeronavegabilidade, os dados de adequação operacional e os requisitos de proteção ambiental aplicáveis; e
 
 3. especificar o modo como o sistema de garantia do projeto assegura a aceitação das peças ou dos equipamentos concebidos, ou das tarefas realizadas pelos parceiros ou subcontratantes, em conformidade com os métodos descritos nos procedimentos documentados.
 
@@ -1210,19 +1226,17 @@ a) (Reservado)
 
 b) (Reservado)
 
-c) [▼M9](http://publications.europa.eu/resource/celex/32022R0201)
-
-O titular de um certificado de aprovação como entidade de projeto pode, no âmbito dos termos de certificação da mesma emitidos ao abrigo do ponto 21.A.251 e em conformidade com os procedimentos relevantes do sistema de gestão do projeto:
+c) O titular de um certificado de aprovação como entidade de projeto pode, no âmbito dos termos de certificação da mesma emitidos ao abrigo do ponto 21.A.251 e em conformidade com os procedimentos relevantes do sistema de gestão do projeto:
 
 1. classificar as alterações do certificado-tipo ou do certificado-tipo suplementar e os projetos de reparação como «grandes» ou «pequenos»;
 
-2. aprovar pequenas alterações do certificado-tipo ou do certificado-tipo suplementar e pequenos projetos de reparação;
+2. aprovar pequenas alterações a um certificado-tipo ou a um certificado-tipo suplementar e a projetos de pequenas reparações ao abrigo do presente anexo (parte 21) ou do anexo I-B (parte 21 - *Light*);
 
-3. (Reservado);
+3. declarar a conformidade de uma pequena alteração ou pequena reparação no projeto de uma aeronave cuja conformidade com o projeto tenha sido declarada pelo declarante nos termos do anexo I-B, secção A, subparte C, ponto 21L.A.43 (parte 21 - *Light*);
 
-4. (Reservado);
+4. declarar a conformidade de um projeto de aeronave alterado, em conformidade com o ponto 21L.A.43 do anexo I-B (parte 21 - *Light*), caso a pessoa singular ou coletiva que apresentou originalmente uma declaração de conformidade do projeto relativamente a essa aeronave nos termos do ponto 21L.A.43 do anexo I-B (parte 21 - *Light*) já não esteja ativa ou não responda aos pedidos de declaração de conformidade das alterações do projeto;
 
-5. aprovar determinados projetos de grande reparação ao abrigo da subparte M em produtos ou unidades de potência auxiliares (APU);
+5. aprovar determinados projetos de grande reparação ao abrigo da subparte M do presente anexo em produtos ou unidades de potência auxiliares (APU);
 
 6. aprovar as condições de voo em que pode ser emitida uma licença de voo para determinada aeronave, em conformidade com o ponto 21.A.710, alínea a), subalínea 2, exceto no que se refere às licenças de voo a emitir para efeitos do disposto no ponto 21.A.701, alínea a), subalínea 15;
 
@@ -1232,9 +1246,13 @@ i) controle a configuração da aeronave, e
 
 ii) ateste a conformidade com as condições de projeto aprovadas para o voo;
 
-8. aprove determinadas grandes alterações de um certificado-tipo ao abrigo da subparte D; e
+8. aprovar determinadas alterações importantes de um certificado-tipo ao abrigo da subparte D do presente anexo ou da subparte D da secção A do anexo I-B (parte 21 - *Light*); e
 
-9. emita determinados certificados-tipo suplementares ao abrigo da subparte E e aprove determinadas grandes alterações a esses certificados.
+9. emitir determinados certificados-tipo suplementares ao abrigo da subparte E do presente anexo ou da subparte E da secção A do anexo I-B (parte 21 - *Light*) e aprovar determinadas alterações importantes a esses certificados.
+
+d) No ponto 21.A.265, a alínea c) passa a ter a seguinte redação:
+
+«c) determinar que o projeto dos produtos, ou das suas alterações ou reparações, cumpre a fundamentação da certificação de tipo aplicável, as especificações técnicas relativas à apresentação de declarações, a fundamentação da certificação dos dados de adequação operacional e os requisitos de proteção ambiental, e que os mesmos não apresentam características de insegurança;»;
 
 O titular de uma certificação de entidade de projeto deve, em conformidade com os termos de certificação, tal como definido pela Agência:
 
@@ -1286,9 +1304,11 @@ iii) se destinem a instalação numa aeronave cujo proprietário tenha verificad
 
 4. em caso de incorporação de uma alteração normalizada nos termos do ponto 21.A.90B ou de uma reparação normalizada em conformidade com o ponto 21.A.431B, peças ou equipamentos, cujas consequências de não conformidade com os dados do projeto tenham um efeito de segurança negligenciável no produto, que estejam identificados como tal nas especificações de certificação para as alterações normalizadas e reparações normalizadas em conformidade com a alínea a), ponto 2, do ponto 21.A.90B e a alínea a), ponto 2, do ponto 21.A.431B. A fim de determinar os efeitos de peças ou equipamentos não conforme, as atividades de verificação específicas a realizar pela pessoa que instala a peça ou equipamento podem ser estabelecidas nas especificações de certificação acima referidas;
 
-5. peças ou equipamentos isentos de uma aprovação de aeronavegabilidade em conformidade com o Regulamento (UE) n.º 965/2012 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/2ff97a76-de1d-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0008)); e
+5. peças ou equipamentos isentos de uma aprovação de aeronavegabilidade em conformidade com o Regulamento (UE) n.º 965/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/4cea0100-4725-11ee-bbdc-01aa75ed71a1.0019.02/DOC_2#E0007)); e
 
-6. peças ou equipamentos que constituam parte de um conjunto superior identificado na alínea b), pontos 1 a 5.
+6. peças ou equipamentos que constituam parte de um conjunto superior identificado na alínea b), pontos 1 a 5; e
+
+7. peças ou equipamentos fabricados pela pessoa ou entidade referida no artigo 9.º, n.º 4, do presente regulamento.
 
 c) As peças e equipamentos enumerados na alínea b) são elegíveis para instalação num produto com certificação de tipo sem serem acompanhados de um formulário 1 da AESA, desde que o instalador seja titular de um documento emitido pela pessoa ou organização que fabricou a peça ou equipamento declarando o nome da peça ou do equipamento, o número da peça e a conformidade da peça ou do equipamento com os seus dados de projeto e que ostente a data de emissão.
 

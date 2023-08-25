@@ -1,6 +1,6 @@
 #### Instruções de utilização do formulário 1 da AESA
 
-Estas instruções apenas dizem respeito à utilização do formulário 1 da AESA para fins de produção. Chama-se a atenção para o apêndice II do anexo I (parte M) do Regulamento (CE) n.º 2042/2003, que diz respeito à utilização do formulário 1 da AESA para fins de manutenção.
+Estas instruções apenas dizem respeito à utilização do formulário 1 da AESA para fins de produção. Chama-se a atenção para o apêndice II do anexo I (parte M) do Regulamento (UE) n.º 1321/2014, que diz respeito à utilização do formulário 1 da AESA para fins de manutenção.
 
 1.1. O principal objetivo do certificado é declarar a aeronavegabilidade dos novos produtos, peças e equipamentos para aviação (a seguir denominados «elemento(s)»).
 
@@ -44,70 +44,72 @@ Estas instruções apenas dizem respeito à utilização do formulário 1 da AES
 
 4.3. Os pedidos de emissão de novos certificados podem ser aceites sem nova verificação do estado do(s) elemento(s). O novo certificado não constitui uma declaração sobre o estado em que se encontra o elemento e deve remeter para o certificado anterior, no campo 12, mediante a menção seguinte: «O presente certificado corrige o(s) erro(s) constantes do(s) campo(s) [indicar os n.º do(s) campo(s) corrigido(s)] do certificado [inserir o número de referência do certificado inicial] com data de [inserir a data de emissão inicial] e não cobre a conformidade/estado/aptidão do elemento para o serviço». Ambos os certificados devem ser conservados durante o prazo previsto para o primeiro.
 
-Indicar o nome e o país da autoridade competente sob cuja jurisdição é emitido o certificado. Se a autoridade competente for a Agência, indicar apenas «AESA».
+Campo 1 Entidade de certificação competente/País
+
+Campo 2 Cabeçalho do formulário 1 da AESA
 
 «CERTIFICADO DE APTIDÃO PARA O SERVIÇO FORMULÁRIO 1 DA AESA»
 
-Inserir o número único estabelecido pelo sistema/procedimento de numeração da entidade identificada no campo 4. Este número pode conter carateres alfanuméricos.
+Campo 3 Número de referência do formulário
 
-Inserir o nome e endereço completos da entidade de produção (remeter para o formulário 55 da AESA, folha A) que atesta a aptidão para o serviço do(s) elemento (s) abrangido(s) pelo certificado. É permitido apor os logótipos, etc. da entidade desde que o espaço disponível no campo o permita.
+Campo 4 Nome e endereço da entidade
 
-Para facilitar a rastreabilidade dos elementos pelo cliente, inserir o número da nota de serviço, do contrato, da fatura ou outro número de referência equivalente.
+Campo 5 Nota de serviço/Contrato/Fatura
 
-Numerar os elementos, caso exista mais de um por linha. Este campo permite facilmente referências cruzadas com o campo «Observações» (campo 12).
+Campo 6 Elemento
 
-Inserir o nome ou a descrição do elemento. Deve ser dada preferência ao termo usado nas instruções relativas à aeronavegabilidade permanente ou aos dados da manutenção (por exemplo, catálogo ilustrado de peças, manual de manutenção de aeronaves, boletim de serviço, manual de manutenção de componentes).
+Campo 7 Descrição
 
-Inserir o número da peça conforme consta do elemento ou do rótulo/embalagem. No caso dos motores ou hélices, pode ser utilizada a designação de tipo.
+Campo 8 Número da peça
 
-Indicar a quantidade de elementos.
+Campo 9 Quantidade
 
-Se a regulamentação exigir a identificação do elemento por meio de um número de série, utilizar este campo para o efeito. Adicionalmente, utilizar este campo para inserir qualquer outro número de série não requerido pela regulamentação. Se o elemento não contiver qualquer número de série, inserir a menção «N/A».
+Campo 10 Número de série
 
-Inserir a menção «PROTÓTIPO» ou «NOVO».
+Campo 11 Estado/Trabalhos
 
-Inserir a menção «PROTÓTIPO» nos seguintes casos:
+i) produção de um novo elemento em conformidade com dados de projeto não aprovados;
 
-i) produção de um novo elemento em conformidade com dados de projeto não aprovados,
+ii) produção de um novo elemento em conformidade com os dados de projeto que ainda não tenha sido declarado por um declarante em conformidade com o anexo I-B, secção A, subpartes C, F ou N (parte 21 - *Light*);
 
-ii) recertificação pela entidade indicada no campo 4 do certificado anterior, na sequência da realização de trabalhos de alteração ou da rectificação de um elemento, previamente à sua entrada em serviço (por exemplo, após a introdução de uma alteração ao projeto, da correção de um defeito, da realização de uma inspeção ou de um ensaio, ou da renovação do prazo de validade). Inserir os dados relativos ao certificado original e às alterações ou retificações efetuadas no campo 12.
+iii) recertificação pela entidade indicada no campo 4 do certificado anterior, na sequência da realização de trabalhos de alteração ou da retificação de um elemento, previamente à sua entrada em serviço (por exemplo, após a introdução de uma alteração ao projeto, da correção de um defeito, da realização de uma inspeção ou de um ensaio, ou da renovação do prazo de validade). Inserir os dados relativos ao certificado original e às alterações ou retificações efetuadas no campo 12;
 
-Inserir a menção «NOVO» nos seguintes casos:
+i) produção de um novo elemento em conformidade com dados de projeto aprovados;
 
-i) produção de um novo elemento em conformidade com dados de projeto aprovados,
+ii) produção de um novo elemento em conformidade com os dados de projeto declarado por um declarante em conformidade com o anexo I-B, secção A, subpartes C, F ou N (parte 21 - *Light*);
 
-ii) recertificação pela entidade indicada no campo 4 do certificado anterior, na sequência da realização de trabalhos de alteração ou da retificação de um elemento, previamente à sua entrada em serviço (por exemplo, após a introdução de uma alteração ao projeto, da correção de um defeito, da realização de uma inspeção ou de um ensaio, ou da renovação do prazo de validade). Inserir os dados relativos ao certificado original e às alterações ou retificações efetuadas no campo 12,
+iii) recertificação pela entidade indicada no campo 4 do certificado anterior, na sequência da realização de trabalhos de alteração ou da retificação de um elemento, previamente à sua entrada em serviço (por exemplo, após a introdução de uma alteração ao projeto, da correção de um defeito, da realização de uma inspeção ou de um ensaio, ou da renovação do prazo de validade). Inserir os dados relativos ao certificado original e às alterações ou retificações efetuadas no campo 12;
 
-iii) recertificação de elementos pelo fabricante do produto ou pela entidade indicada no campo 4 do certificado anterior de modo a passarem de «Protótipo» (conformes apenas com dados não aprovados) a «Novo» (conformes com dados aprovados e em condições de funcionamento seguro), na sequência da certificação dos dados de projeto aplicáveis, na condição de os dados do projeto não terem sido alterados. Inserir a menção a seguir no campo 12:
+iv) recertificação de elementos pelo fabricante do produto ou pela entidade indicada no campo 4 do certificado anterior de modo a passarem de «Protótipo» (conformes apenas com dados não aprovados) a «Novo» (conformes com dados aprovados e em condições de funcionamento seguro), na sequência da certificação dos dados de projeto aplicáveis, na condição de os dados do projeto não terem sido alterados.
 
-«RECERTIFICAÇÃO DE UM ELEMENTO, DE "PROTÓTIPO" A "NOVO": O PRESENTE DOCUMENTO CERTIFICA A APROVAÇÃO DOS DADOS DE PROJETO [INSERIR NÚMERO DE CERTIFICADO DE TIPO/CERTIFICADO DE TIPO SUPLEMENTAR, NÍVEL DE REVISÃO], COM DATA DE [INSERIR DATA, SE NECESSÁRIO PARA IDENTIFICAR O ESTADO DO PROCESSO DE REVISÃO], DE ACORDO COM OS QUAIS O(S) PRESENTE(S) ELEMENTO(S) FOI(RAM) FABRICADO(S).»
+v) o exame de um novo elemento, previamente declarado apto para o serviço, antes da sua colocação em serviço em conformidade com uma norma ou especificação estabelecida pelo cliente (cujos dados, bem como os do certificado original, devem constar do campo 12) ou destinado a estabelecer a aeronavegabilidade (a explicação da base para a declaração de aptidão e os dados relativos à certificação inicial devem ser inseridos no campo 12).
 
-iv) o exame de um novo elemento, previamente declarado apto para o serviço, antes da sua colocação em serviço em conformidade com uma norma ou especificação estabelecida pelo cliente (cujos dados, bem como os do certificado original, devem constar do campo 12) ou destinado a estabelecer a aeronavegabilidade (a explicação da base para a declaração de aptidão e os dados relativos à certificação inicial devem ser inseridos no campo 12).
+Campo 12 Observações
 
-Descrever os trabalhos indicados no campo 11, diretamente ou fazendo referência a documentação de apoio, necessários para o utilizador ou instalador determinar a aeronavegabilidade do(s) elemento(s) em relação com os trabalhos que estão a ser objetivos de certificação. Se necessário, utilizar uma folha separada com a referência do formulário 1 da AESA. Cada menção deve indicar claramente os elementos enumerados no campo 6 a que se refere. Na ausência de qualquer menção, inserir «N/A».
+“DECLARAÇÃO PENDENTE DE CONFORMIDADE DE PROJETO EM CONFORMIDADE COM A SUBPARTE C, F OU N DA SECÇÃO A DO ANEXO I-B (parte 21- *Light*)”
 
-No campo 12, indicar os motivos da declaração de aptidão para o serviço relativamente a dados de projeto não aprovados (por exemplo, na pendência da certificação de tipo, apenas para realização de ensaios, na pendência da aprovação dos dados).
+“PRODUZIDO EM CONFORMIDADE COM OS DADOS DE PROJETO QUE CONSTAM DA DECLARAÇÃO DE CONFORMIDADE DO PROJETO EM CONFORMIDADE COM O ANEXO I-B, SECÇÃO A, SUBPARTE C, F OU N (parte 21 - *Light*);”
 
-Se a impressão dos dados for feita a partir de um formulário 1 da AESA em formato eletrónico, os dados que não tenham cabimento noutros campos devem ser inseridos neste campo.
+Campo 13a: Assinalar apenas uma das duas casas:
 
-1. Assinalar a casa «dados de projeto aprovados e que estão em condições de funcionamento seguro» se o(s) elemento(s) tiver(em) sido fabricado(s) com base em dados de projeto aprovados e for(em) considerado(s) em condições de funcionar com segurança.
+1. Assinalar a casa “dados de projeto aprovados e que estão em condições de funcionamento seguro” se o(s) elemento(s) tiver(em) sido fabricado(s) com base em dados de projeto aprovados e for(em) considerado(s) em condições de funcionar com segurança.
 
-2. Assinalar a casa «dados de projeto não aprovados, conforme especificado no campo 12» se o(s) elemento(s) tiver(em) sido fabricado(s) a partir de dados de projeto não aprovados aplicáveis. Identificar os dados constantes do campo 12 (por exemplo, na pendência da certificação de tipo, apenas para realização de ensaios, na pendência da aprovação dos dados).
+2. Assinalar a casa “dados de projeto não aprovados, conforme especificado no campo 12” se o(s) elemento(s) tiver(em) sido fabricado(s) a partir de dados de projeto não aprovados aplicáveis.
 
-Este campo deve ser completado com a assinatura da pessoa autorizada. Apenas as pessoas especificamente autorizadas pelos regulamentos e políticas da autoridade competente podem apor a sua assinatura neste campo. Para facilitar o reconhecimento, pode ser acrescentado um número único que identifica a pessoa autorizada.
+Campo 13b Assinatura autorizada
 
-Inserir o número/referência de certificação/autorização. Este número ou referência é atribuído pela autoridade competente.
+Campo 13c: Número de certificação/autorização
 
-Inserir o nome da pessoa que assina no campo 13b, de forma legível.
+“PRODUZIDO AO ABRIGO DA SUBPARTE R DA SECÇÃO A DO ANEXO I-B (parte 21 - *Light*)”
 
-Inserir a data de aposição da assinatura no campo 13b. A data deve ter o formato seguinte: DD = dia (2 dígitos), mmm = mês (os 3 primeiros carateres), aaaa = ano (4 dígitos).
+Campo 13d Nome
 
-Estes campos não devem ser preenchidos em caso de certificação para fins de produção. Estes campos devem aparecer a sombreado ou conter uma marca, de modo a impedir o preenchimento negligente ou não autorizado.
+Campo 13e Data
 
-O certificado deve incluir uma menção destinada aos utilizadores finais, em que se declara que não estão exonerados das suas responsabilidades no que se refere à instalação e à utilização de qualquer elemento acompanhado do formulário:
+Campo 14a-14e Regras gerais para os campos 14a-14e:
 
-«O PRESENTE CERTIFICADO NÃO CONSTITUI UMA AUTORIZAÇÃO AUTOMÁTICA DE INSTALAÇÃO.
+“O PRESENTE CERTIFICADO NÃO CONSTITUI UMA AUTORIZAÇÃO AUTOMÁTICA DE INSTALAÇÃO.
 
 SE O UTILIZADOR/INSTALADOR REALIZAR OS TRABALHOS DE ACORDO COM A REGULAMENTAÇÃO DE UMA AUTORIDADE DE AERONAVEGABILIDADE DIFERENTE DA AUTORIDADE DE AERONAVEGABILIDADE INDICADA NO CAMPO 1, É ESSENCIAL QUE O UTILIZADOR/INSTALADOR ASSEGURE QUE A RESPETIVA AUTORIDADE DE AERONAVEGABILIDADE ACEITA OS ELEMENTOS DA AUTORIDADE DE AERONAVEGABILIDADE INDICADA NO CAMPO 1.
 
-AS DECLARAÇÕES CONSTANTES DOS CAMPOS 13A E 14A NÃO CONSTITUEM UMA CERTIFICAÇÃO DE INSTALAÇÃO. EM TODO O CASO, OS REGISTOS DE MANUTENÇÃO DA AERONAVE DEVEM TER AVERBADO UM CERTIFICADO DE INSTALAÇÃO EMITIDO PELO UTILIZADOR/INSTALADOR COM BASE NA REGULAMENTAÇÃO NACIONAL, ANTES DE A AERONAVE PODER SER COLOCADA EM SERVIÇO.»
+AS DECLARAÇÕES CONSTANTES DOS CAMPOS 13A E 14A NÃO CONSTITUEM UMA CERTIFICAÇÃO DE INSTALAÇÃO. EM TODO O CASO, OS REGISTOS DE MANUTENÇÃO DA AERONAVE DEVEM TER AVERBADO UM CERTIFICADO DE INSTALAÇÃO EMITIDO PELO UTILIZADOR/INSTALADOR COM BASE NA REGULAMENTAÇÃO NACIONAL, ANTES DE A AERONAVE PODER SER COLOCADA EM SERVIÇO.” »
