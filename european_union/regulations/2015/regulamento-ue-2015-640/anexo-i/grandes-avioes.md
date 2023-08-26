@@ -46,6 +46,12 @@ b) para aviões cujo primeiro certificado individual de aeronavegabilidade tenha
 
 c) para aviões cujo primeiro certificado individual de aeronavegabilidade tenha sido emitido em ou após 18 de fevereiro de 2021 e com uma capacidade de transporte de 20 ou mais passageiros, os materiais de isolamento acústico e térmico (incluindo os meios de fixação dos materiais à fuselagem) instalados na metade inferior do avião, apresentam características de resistência à penetração das chamas que impedem ou reduzem o risco de penetração das chamas no avião após um acidente e que asseguram condições de sobrevivência na cabina durante um período necessário para evacuar o avião.
 
+Os operadores de grandes aviões utilizados no transporte aéreo comercial, certificados em ou após 1 de janeiro de 1958, com exceção dos operadores de um modelo de avião enumerado no quadro A.1 do apêndice 1 do presente anexo, devem assegurar que:
+
+a) No caso dos aviões cujo transporte envolva o transporte de passageiros, cada compartimento de carga ou bagagem de classe D, independentemente do seu volume, cumpra as especificações de certificação aplicáveis a um compartimento da classe C;
+
+b) No caso dos aviões cujo transporte implique o transporte de carga, cada compartimento de carga da classe D, independentemente do seu volume, cumpra as especificações de certificação aplicáveis a um compartimento da classe C ou da classe E.
+
 Os operadores dos grandes aviões utilizados no transporte aéreo comercial com uma configuração operacional máxima superior a 19 lugares de passageiros devem atender ao seguinte:
 
 Os lavabos devem estar equipados com:
@@ -236,7 +242,7 @@ b) O titular de uma certificação de uma alteração deve apresentar à Agênci
 
 c) Em derrogação à alínea b), no caso de alterações que não tenham um requisito de avaliação da tolerância aos danos na base de certificação, o titular da certificação da alteração identificada na alínea a) deve apresentar à Agência os dados sobre tolerância aos danos, resultantes da avaliação da tolerância aos danos efetuada em conformidade com a alínea a), nos seguintes prazos, consoante o que ocorrer mais tarde, para aprovação:
 
-i) antes de um avião com essa alteração incorporada ser operado em conformidade com o anexo IV (parte CAT) do Regulamento (UE) n.º 965/2012 ([^2^](http://publications.europa.eu/resource/cellar/e4adb6e7-2a30-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0002)); ou
+i) antes de um avião com essa alteração incorporada ser operado em conformidade com o anexo IV (parte CAT) do Regulamento (UE) n.º 965/2012 ([^2^](http://publications.europa.eu/resource/cellar/cc1f752d-4140-11ee-b2f2-01aa75ed71a1.0020.02/DOC_1#E0002)); ou
 
 ii) antes de 26 de fevereiro de 2023.
 
@@ -252,7 +258,7 @@ i) no prazo de 24 meses a contar da receção de um pedido de aprovação, para 
 
 ii) antes de 26 de fevereiro de 2025 ou no prazo de 12 meses a contar da receção de um pedido de aprovação, consoante o que ocorrer mais tarde, no caso dos pedidos recebidos em ou após 26 de fevereiro de 2023.
 
-a) Os operadores ou proprietários de grandes aviões de turbina certificados em 1 de janeiro de 1958 ou posteriormente a essa data devem assegurar a aeronavegabilidade permanente das estruturas dos aviões envelhecidas, elaborando o programa de manutenção da aeronave previsto no ponto M.A.302 do anexo I (parte M) do Regulamento (UE) n.º 1321/2014 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/e4adb6e7-2a30-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0003)), o qual deve incluir:
+a) Os operadores ou proprietários de grandes aviões de turbina certificados em 1 de janeiro de 1958 ou posteriormente a essa data devem assegurar a aeronavegabilidade permanente das estruturas dos aviões envelhecidas, elaborando o programa de manutenção da aeronave previsto no ponto M.A.302 do anexo I (parte M) do Regulamento (UE) n.º 1321/2014 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/cc1f752d-4140-11ee-b2f2-01aa75ed71a1.0020.02/DOC_1#E0003)), o qual deve incluir:
 
 i) para os aviões certificados para o transporte de 30 ou mais passageiros, ou com uma capacidade de carga útil superior a 3 402 kg (7 500 lbs), um programa de inspeção com base na tolerância aos danos aprovado;
 

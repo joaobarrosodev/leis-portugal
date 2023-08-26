@@ -1,4 +1,4 @@
-#### SUBPARTE C — GRANDES HELICÓPTEROS
+#### HELICÓPTEROS
 
 Os operadores dos grandes helicópteros devem assegurar que os seguintes extintores não utilizam halon como agente extintor:
 
@@ -25,12 +25,6 @@ b) Os operadores de pequenos helicópteros da categoria A e de grandes helicópt
 a) Os operadores de pequenos helicópteros e de grandes helicópteros obrigados a cumprir os requisitos da secção CAT.IDE.H.300 do anexo IV, da secção NCC.IDE.H.227 do anexo VI ou da secção SPO.IDE.H.199 do anexo VIII do Regulamento (UE) n.º 965/2012 devem assegurar que cada jangada salva-vidas insuflada dispõe de meios para a manter perto do helicóptero, bem como de um meio adicional para manter a jangada salva-vidas insuflada ligada ao helicóptero a uma distância que não constitua um perigo para a própria jangada salva-vidas nem para as pessoas a bordo. No caso de o helicóptero se submergir totalmente, ambos os meios de retenção da jangada salva-vidas devem partir-se antes de o helicóptero se submergir, mesmo quando a jangada salva-vidas estiver vazia.
 
 b) Os operadores de pequenos helicópteros e de grandes helicópteros que, em conformidade com a secção CAT.IDE.H.320, alínea a), do anexo IV do Regulamento (UE) n.º 965/2012, tenham de ser concebidos para amarar ou certificados para amaragem, devem assegurar que estão previstas disposições de estiva que acomodem um meio de conservação da vida para cada ocupante do helicóptero facilmente ao alcance de cada ocupante quando sentado, a menos que os ocupantes sejam sempre obrigados a usá-los enquanto se encontram a bordo do helicóptero.
-
-c) Os operadores de grandes helicópteros que, nos termos da secção SPA.HOFO.165, alínea d), do anexo V do Regulamento (UE) n.º 965/2012, sejam obrigados a dispor de um ou mais jangadas salva-vidas, devem assegurar que esta(s):
-
-(1) é(são) acionável(is) à distância, e que os meios de acionamento da(s) jangada(s) salva-vidas, se encontram facilmente ao alcance da tripulação de voo, dos ocupantes da cabina de passageiros e de quaisquer sobreviventes na água, estando o helicóptero em posição vertical flutuante ou em posição de capotagem;
-
-(2) possam ser acionadas de forma fiável com o helicóptero em qualquer posição flutuante razoavelmente previsível, incluindo a posição de capotagem, e em condições marítimas substanciadas de resistência à capotagem.
 
 a) O titular de um certificado-tipo para um pequeno helicóptero ou um grande helicóptero deve assegurar que as condições substanciadas para resistência à capotagem bem como quaisquer informações associadas relativas à certificação de amaragem ou às disposições relativas à flutuação de emergência, são incluídas no manual de voo da aeronave de asas rotativas (RFM) e fornecidas a todos os operadores.
 
@@ -59,7 +53,3 @@ c) A pessoa referida na alínea b) deve:
 2) Determinar que os efeitos referidos na alínea c), ponto 1), são tidos em conta no projeto do sistema de flutuação de emergência;
 
 3) Fornecer uma avaliação ao operador.
-
-a) Os operadores de pequenos helicópteros que, em conformidade com a secção CAT.IDE.H.320, alínea a), do anexo IV do Regulamento (UE) n.º 965/2012, sejam concebidos para amarar ou certificados para amaragem, devem assegurar que, em caso de se encontrar instalado e estivado durante o voo um sistema de flutuação de emergência, este deve ser automaticamente acionado ao contacto com a água.
-
-b) Os operadores de helicópteros de pequena categoria A e de grandes helicópteros cujo projeto requeira, em conformidade com a secção CAT.IDE.H.320, alínea a), do anexo IV do Regulamento (UE) n.º 965/2012, amarar ou certificação para amaragem, devem assegurar que, se for instalado e estivado um sistema de flutuação de emergência durante o voo, esse sistema seja automaticamente instalado ao contacto com a água e não dependa de nenhuma ação do piloto durante o voo.

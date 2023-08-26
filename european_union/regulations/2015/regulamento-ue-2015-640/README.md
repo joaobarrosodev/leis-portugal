@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-04-24 | Regulamento (UE) 2015/640 da Comissão, de 23 de abril de 2015 |
 | 2021-02-26 | REGULAMENTO DE EXECUÇÃO (UE) 2019/133 e mais 2 atos |
 | 2022-09-09 | REGULAMENTO DE EXECUÇÃO (UE) 2022/1254 |
+| 2023-08-26 | leis-portugal (ato por identificar) |
