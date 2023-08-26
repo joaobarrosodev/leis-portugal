@@ -23,3 +23,5 @@ Manda o Governo, pelos Ministros das Finanças, do Equipamento Social e da Justi
 7.º É revogada a Portaria n.º 896/94, de 4 de Outubro.
 
 Em 17 de Dezembro de 2001.
+
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 230/2023 - Diário da República n.º 145/2023, Série I de 2023-07-27](https://diariodarepublica.pt/dr/detalhe/portaria/230-2023-216253488), em vigor a partir de 2023-08-26
