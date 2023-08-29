@@ -20,7 +20,9 @@ h) Ser informado, pela autoridade judiciária ou pelo órgão de polícia crimin
 
 i) Ser acompanhado, caso seja menor, durante as diligências processuais a que compareça, pelos titulares das responsabilidades parentais, pelo representante legal ou por pessoa que tiver a sua guarda de facto ou, na impossibilidade de contactar estas pessoas, ou quando circunstâncias especiais fundadas no seu interesse ou as necessidades do processo o imponham, e apenas enquanto essas circunstâncias persistirem, por outra pessoa idónea por si indicada e aceite pela autoridade judiciária competente;
 
-j) Recorrer, nos termos da lei, das decisões que lhe forem desfavoráveis.
+j) Tradução e interpretação, nos termos dos artigos 92.º e 93.º;
+
+k) Recorrer, nos termos da lei, das decisões que lhe forem desfavoráveis.
 
 2 - A comunicação em privado referida na alínea f) do número anterior ocorre à vista quando assim o impuserem razões de segurança, mas em condições de não ser ouvida pelo encarregado da vigilância.
 
@@ -41,6 +43,8 @@ c) Prestar termo de identidade e residência logo que assuma a qualidade de argu
 d) Sujeitar-se a diligências de prova e a medidas de coacção e garantia patrimonial especificadas na lei e ordenadas e efectuadas por entidade competente.
 
 7 - Os direitos e os deveres previstos nos números anteriores são exercidos e cumpridos pela pessoa coletiva ou entidade equiparada, através do seu representante.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 52/2023 - Diário da República n.º 166/2023, Série I de 2023-08-28](https://diariodarepublica.pt/dr/detalhe/lei/52-2023-220949539), em vigor a partir de 2023-08-29
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 

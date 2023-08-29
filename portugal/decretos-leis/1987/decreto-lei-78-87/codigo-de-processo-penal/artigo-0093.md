@@ -10,7 +10,9 @@ b) Ao mudo, se souber escrever, formulam-se as perguntas oralmente, respondendo 
 
 3 - O disposto nos números anteriores é aplicável em todas as fases do processo e independentemente da posição do interessado na causa.
 
-4 - É correspondentemente aplicável o disposto nos n.os 3 a 5 do artigo anterior.
+4 - É correspondentemente aplicável o disposto nos n.os 7 a 9 do artigo anterior.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 52/2023 - Diário da República n.º 166/2023, Série I de 2023-08-28](https://diariodarepublica.pt/dr/detalhe/lei/52-2023-220949539), em vigor a partir de 2023-08-29
 
 > Retificado pelo/a [Declaração de Rectificação n.º 100-A/2007 - Diário da República n.º 207/2007, 1º Suplemento, Série I de 2007-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/100-a-2007-243885)
 

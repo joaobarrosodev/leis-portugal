@@ -4,7 +4,7 @@
 
 2 - A qualidade de arguido conserva-se durante todo o decurso do processo.
 
-3 - É correspondentemente aplicável o disposto nos n.os 2 a 6 do artigo seguinte.
+3 - É correspondentemente aplicável o disposto nos n.os 2 a 7 do artigo seguinte.
 
 4 - A pessoa coletiva ou entidade equiparada pode ser constituída arguida.
 
@@ -17,6 +17,8 @@
 8 - No caso de extinção e quando tenha sido declarada a insolvência e até ao encerramento da liquidação, mantém-se o representante à data da extinção ou da declaração de insolvência.
 
 9 - (Revogado.)
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 52/2023 - Diário da República n.º 166/2023, Série I de 2023-08-28](https://diariodarepublica.pt/dr/detalhe/lei/52-2023-220949539), em vigor a partir de 2023-08-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2022 - Diário da República n.º 147/2022, Série I de 2022-08-01](https://diariodarepublica.pt/dr/detalhe/lei/13-2022-186869046), em vigor a partir de 2022-08-02
 
