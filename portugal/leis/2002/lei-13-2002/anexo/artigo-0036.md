@@ -28,7 +28,7 @@ m) Solicitar o suprimento de necessidades de resposta adicional através do recu
 
 n) Estabelecer a forma mais equitativa de intervenção dos juízes-adjuntos;
 
-o) Agregar transitoriamente a uma secção juízes de outra secção, a fim de acorrerem a necessidades temporárias de serviço;
+o) Agregar transitoriamente a uma secção juízes de outra secção ou a uma subsecção juízes de outra subsecção, a fim de acorrerem a necessidades temporárias de serviço;
 
 p) Fixar os turnos de juízes;
 
@@ -45,6 +45,8 @@ u) Exercer as demais funções que lhe sejam atribuídas por lei.
 2 - O Presidente é apoiado administrativamente por um secretário pessoal, nos termos a fixar em diploma complementar.
 
 3 - O Presidente pode delegar nos vice-presidentes a competência para a prática de determinados actos ou sobre certas matérias e no secretário do Tribunal a competência para a correição dos processos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 74-B/2023 - Diário da República n.º 166/2023, 1º Suplemento, Série I de 2023-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-b-2023-220956295), em vigor a partir de 2023-08-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 114/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/lei/114-2019-124642985), em vigor a partir de 2019-11-11
 

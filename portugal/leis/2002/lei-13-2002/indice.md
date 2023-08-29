@@ -202,6 +202,8 @@
 
 [Artigo 61.º — Provimento das vagas](anexo/artigo-0061.md)
 
+[Artigo 61.º-A — Juízes além do quadro](anexo/artigo-0061-a.md)
+
 [Artigo 62.º — Permuta](anexo/artigo-0062.md)
 
 [Artigo 63.º — Quadro complementar de magistrados](anexo/artigo-0063.md)
@@ -235,6 +237,8 @@
 ## Título III — Conselho Superior dos Tribunais Administrativos e Fiscais
 
 [Artigo 74.º — Definição e competência](anexo/artigo-0074.md)
+
+[Artigo 74.º-A — Autonomia administrativa e financeira](anexo/artigo-0074-a.md)
 
 [Artigo 75.º — Composição](anexo/artigo-0075.md)
 

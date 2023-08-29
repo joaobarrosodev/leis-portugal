@@ -46,7 +46,9 @@ v) Um advogado com funções no Conselho Superior da Ordem dos Advogados, cabend
 
 6 - O Conselho Superior dos Tribunais Administrativos e Fiscais solicita, a cada uma das universidades, institutos universitários e outras escolas universitárias, públicos e privados, que ministrem o curso de Direito, a indicação, no prazo de 20 dias úteis, do nome de um professor de Direito, com a categoria de professor catedrático, procedendo, subsequentemente, à escolha do vogal a que se refere a subalínea iv) da alínea b) do n.º 3, por votação, por voto secreto, de entre os indicados.
 
-7 - O concurso é aberto para cada uma das secções e tem a validade de um ano, prorrogável até seis meses.
+7 - O concurso é aberto para cada uma das secções e tem a validade de dois anos, prorrogável até seis meses.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 74-B/2023 - Diário da República n.º 166/2023, 1º Suplemento, Série I de 2023-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-b-2023-220956295), em vigor a partir de 2023-08-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 114/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/lei/114-2019-124642985), em vigor a partir de 2019-11-11
 
