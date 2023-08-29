@@ -50,3 +50,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-02-27 | Lei n.º 7/2021 |
 | 2023-05-01 | Lei n.º 13/2023 |
 | 2023-07-27 | Lei n.º 36/2023 |
+| 2023-08-29 | Decreto-Lei n.º 74-B/2023 |
