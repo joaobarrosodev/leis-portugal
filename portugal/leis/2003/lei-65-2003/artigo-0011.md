@@ -12,7 +12,9 @@ d) (Revogada).
 
 e) (Revogada).
 
-f) O facto que motiva a emissão do mandado de detenção europeu não constituir infração punível de acordo com a lei portuguesa, desde que se trate de infração não incluída no n.º 2 do artigo 2.º
+f) (Revogada.)
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 52/2023 - Diário da República n.º 166/2023, Série I de 2023-08-28](https://diariodarepublica.pt/dr/detalhe/lei/52-2023-220949539), em vigor a partir de 2023-08-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 115/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/lei/115-2019-124642986), em vigor a partir de 2019-10-12
 

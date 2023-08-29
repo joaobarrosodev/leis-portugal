@@ -30,6 +30,8 @@
 
 [Artigo 10.º — Desconto da detenção cumprida no Estado membro de execução](artigo-0010.md)
 
+[Artigo 10.º-A — Informação sobre direito a constituir advogado](artigo-0010-a.md)
+
 ### Capítulo II — Execução de mandado de detenção europeu emitido por Estado membro estrangeiro
 
 #### Secção I — Condições de execução

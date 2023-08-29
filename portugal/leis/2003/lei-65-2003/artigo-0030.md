@@ -5,3 +5,7 @@
 2 - O prazo previsto no número anterior é elevado para 90 dias se for interposto recurso da decisão sobre a execução do mandado de detenção europeu proferida pelo tribunal da relação.
 
 3 - Os prazos previstos nos números anteriores são elevados para 150 dias se for interposto recurso para o Tribunal Constitucional.
+
+5 - A detenção da pessoa procurada cessa ainda quando tiverem decorrido os prazos referidos nos n.os 2, 3 e 5 do artigo anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2023 - Diário da República n.º 166/2023, Série I de 2023-08-28](https://diariodarepublica.pt/dr/detalhe/lei/52-2023-220949539), em vigor a partir de 2023-08-29
