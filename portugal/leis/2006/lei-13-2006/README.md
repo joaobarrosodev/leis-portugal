@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-07-14 | Decreto-Lei n.º 255/2007 |
 | 2013-01-27 | Lei n.º 5/2013 |
 | 2021-11-20 | Decreto-Lei n.º 101/2021 |
+| 2023-08-29 | Decreto-Lei n.º 74-A/2023 |
