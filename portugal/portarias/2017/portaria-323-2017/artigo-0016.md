@@ -40,6 +40,10 @@ b) Se a candidatura perder pontuação, mas ficar na classe de pontuação pro-r
 
 c) Se a candidatura perder pontuação e ficar numa classe que não teve dotação, a candidatura perderá condições de elegibilidade.
 
+13 - O n.º 1 não se aplica aos pedidos de pagamento apresentados entre 1 de julho de 2023 e 30 de setembro de 2023.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 271/2023 - Diário da República n.º 167/2023, Série I de 2023-08-29](https://diariodarepublica.pt/dr/detalhe/portaria/271-2023-221029892), em vigor a partir de 2023-08-30
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 274-A/2020 - Diário da República n.º 234/2020, 1º Suplemento, Série I de 2020-12-02](https://diariodarepublica.pt/dr/detalhe/portaria/274-a-2020-150109609), em vigor a partir de 2020-12-03
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 220/2019 - Diário da República n.º 134/2019, Série I de 2019-07-16](https://diariodarepublica.pt/dr/detalhe/portaria/220-2019-123183041), em vigor a partir de 2019-07-17
