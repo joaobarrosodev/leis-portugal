@@ -8,7 +8,9 @@
 
 [Artigo 2.º — Pronúncia no âmbito de matérias de competência legislativa reservada](artigo-0002.md)
 
-[Artigo 3.º — Pronúncia sobre a conformidade com o princípio da subsidiariedade](artigo-0003.md)
+[Artigo 2.º-A — Aprovação do regime de eleição dos deputados ao Parlamento Europeu](artigo-0002-a.md)
+
+[Artigo 3.º — Pronúncia sobre a conformidade com os princípios da subsidiariedade e da proporcionalidade](artigo-0003.md)
 
 [Artigo 4.º — Meios de acompanhamento e apreciação](artigo-0004.md)
 
@@ -19,6 +21,8 @@
 [Artigo 7.º — Processo de apreciação](artigo-0007.md)
 
 [Artigo 7.º-A — Audição de personalidades nomeadas ou designadas pelo Governo para cargos da União Europeia](artigo-0007-a.md)
+
+[Artigo 7.º-B — Audições do Governo sobre as reuniões ministeriais do Conselho da União Europeia](artigo-0007-b.md)
 
 [Artigo 8.º — Recursos humanos, técnicos e financeiros](artigo-0008.md)
 

@@ -10,7 +10,7 @@ b) Apreciar a atuação do Governo respeitante a tais assuntos, promovendo, desi
 
 c) Apreciar, votar parecer e formular projeto de resolução quando estiverem pendentes de decisão em órgãos da União Europeia matérias que recaiam na esfera da competência legislativa reservada da Assembleia da República;
 
-d) Apreciar, votar parecer e, eventualmente, formular projeto de resolução sobre o cumprimento do princípio da subsidiariedade por projeto de ato legislativo;
+d) Apreciar, votar parecer e, eventualmente, apresentar um projeto de resolução sobre o cumprimento dos princípios da subsidiariedade e da proporcionalidade por projeto de ato legislativo;
 
 e) Incentivar uma maior participação da Assembleia da República na actividade desenvolvida pelas instituições europeias;
 
@@ -32,6 +32,8 @@ n) Proceder à audição das personalidades a designar ou a nomear pelo Governo 
 
 o) Promover audições e debates com representantes da sociedade civil sobre questões europeias, contribuindo para a criação de um espaço público europeu ao nível nacional.
 
-3 - À Comissão de Assuntos Europeus compete ainda aprovar a metodologia que defina o processo para a elaboração de relatórios e pareceres sobre o cumprimento do princípio da subsidiariedade por projeto de ato legislativo da União Europeia tendo em conta os prazos e procedimentos decorrentes do Protocolo Relativo ao Papel dos Parlamentos Nacionais na União Europeia e do Protocolo Relativo à Aplicação dos Princípios da Subsidiariedade e da Proporcionalidade anexos aos tratados que regem a União Europeia e o estipulado no artigo seguinte.
+3 - À Comissão de Assuntos Europeus compete ainda aprovar a metodologia que defina o processo para a elaboração de relatórios e pareceres sobre o cumprimento dos princípios da subsidiariedade e da proporcionalidade por projeto de ato legislativo da União Europeia tendo em conta os prazos e procedimentos decorrentes do Protocolo Relativo ao Papel dos Parlamentos Nacionais na União Europeia e do Protocolo Relativo à Aplicação dos Princípios da Subsidiariedade e da Proporcionalidade, anexos aos tratados que regem a União Europeia e o previsto no artigo seguinte.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 44/2023 - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/lei/44-2023-219915286), em vigor a partir de 2023-09-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 21/2012 - Diário da República n.º 96/2012, Série I de 2012-05-17](https://diariodarepublica.pt/dr/detalhe/lei/21-2012-551986), em vigor a partir de 2012-05-22

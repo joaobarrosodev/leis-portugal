@@ -36,7 +36,9 @@ h) Reuniões conjuntas, entre a Comissão de Assuntos Europeus, a comissão parl
 
 5 - A Assembleia da República ou o Governo podem ainda, sem prejuízo do disposto nos números anteriores, suscitar o debate sobre todos os assuntos e posições em discussão nas instituições europeias que envolvam matéria da sua competência.
 
-6 - Nos termos do Protocolo Relativo à Aplicação dos Princípios da Subsidiariedade e da Proporcionalidade anexo aos tratados que regem a União Europeia, a Assembleia da República pode, através de resolução, instar o Governo a interpor recurso junto do Tribunal de Justiça da União Europeia com fundamento em violação do princípio da subsidiariedade por ato legislativo da União Europeia.
+6 - Nos termos do Protocolo Relativo à Aplicação dos Princípios da Subsidiariedade e da Proporcionalidade anexo aos tratados que regem a União Europeia, a Assembleia da República pode, através de resolução, instar o Governo a interpor recurso junto do Tribunal de Justiça da União Europeia, com fundamento em violação do princípio da subsidiariedade e ou do princípio da proporcionalidade por ato legislativo da União Europeia.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 44/2023 - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/lei/44-2023-219915286), em vigor a partir de 2023-09-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 64/2020 - Diário da República n.º 213/2020, Série I de 2020-11-02](https://diariodarepublica.pt/dr/detalhe/lei/64-2020-147096350), em vigor a partir de 2020-11-03
 

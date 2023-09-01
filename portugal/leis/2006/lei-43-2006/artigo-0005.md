@@ -24,6 +24,8 @@ j) (Revogado.)
 
 l) (Revogado.)
 
+m) Tabelas de correspondência relativas aos procedimentos de transposição de diretiva, após a sua comunicação à Comissão Europeia.
+
 2 - Nos termos do Protocolo Relativo ao Papel dos Parlamentos Nacionais na União Europeia anexo aos tratados que regem a União Europeia, a Assembleia da República recebe, designadamente:
 
 a) Propostas de atos legislativos e não legislativos a adotar pelas instituições da União Europeia;
@@ -46,7 +48,11 @@ h) Relatório anual do Tribunal de Contas Europeu.
 
 4 - O Governo apresenta à Assembleia da República, no 1.º trimestre de cada ano, um relatório sucinto que permita o acompanhamento da participação de Portugal no processo de construção da União Europeia, devendo aquele relatório informar, nomeadamente, sobre as deliberações com maior impacto para Portugal tomadas no ano anterior pelas instituições europeias e as medidas postas em prática pelo Governo em resultado dessas deliberações, com particular incidência na transposição de diretivas.
 
-5 - O relatório previsto no número anterior deve incluir um capítulo específico relativo à participação de Portugal na Cooperação Estruturada Permanente, nos termos do disposto no n.º 6 do artigo 42.º e do artigo 46.º do Tratado da União Europeia.
+5 - O relatório previsto no número anterior, no capítulo relacionado com a transposição de diretivas, deve incluir informação sobre todas as diretivas que foram aprovadas nas instâncias europeias nos dois anos anteriores.
+
+6 - O relatório previsto no n.º 4 deve incluir um capítulo específico relativo à participação de Portugal na Cooperação Estruturada Permanente, nos termos do disposto no n.º 6 do artigo 42.º e do artigo 46.º do Tratado da União Europeia.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 44/2023 - Diário da República n.º 157/2023, Série I de 2023-08-14](https://diariodarepublica.pt/dr/detalhe/lei/44-2023-219915286), em vigor a partir de 2023-09-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2018 - Diário da República n.º 84/2018, Série I de 2018-05-02](https://diariodarepublica.pt/dr/detalhe/lei/18-2018-115203957), em vigor a partir de 2018-05-07
 
