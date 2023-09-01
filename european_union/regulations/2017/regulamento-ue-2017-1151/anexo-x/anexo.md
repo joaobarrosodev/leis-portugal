@@ -1,3 +1,3 @@
-## ANEXO X — Reservado
+## ANEXO X
 
-[▼M3](http://publications.europa.eu/resource/celex/32018R1832)
+**Reservado**

@@ -1,97 +1,81 @@
-## PARTE I
+#### PARTE I
 
 As seguintes informações, se aplicáveis, são os dados mínimos para o ensaio do tipo 1.
 
-Número do relatório
-
 | REQUERENTE |  |  |  |
 | --- | --- | --- | --- |
-| Fabricante |  |  |  |
+| *Fabricante* |  |  |  |
 | OBJETO | … |  |  |
-| Identificador(es) da família de resistência ao avanço em estrada | : |  |  |
+| *Identificador(es) da família de resistência ao avanço em estrada* | : |  |  |
 | Identificador(es) da família de interpolação | : |  |  |
-| Objeto submetido aos ensaios |  |  |  |
+| *Objeto submetido aos ensaios* |  |  |  |
 |  | Marca | : |  |
-|  | Identificador da IP | : |  |
-| CONCLUSÃO | O objeto submetido a ensaios é conforme aos requisitos mencionados em epígrafe. |  |  |
+|  | Identificador da família de interpolação (IP) | : |  |
+| CONCLUSÃO | O objeto submetido a ensaios preenche os requisitos mencionados em epígrafe. |  |  |
 
 LOCAL, DD/MM/AAAA
-
-Aspetos gerais:
 
 Se existirem várias opções (referências), a opção ensaiada deve ser descrita no relatório de ensaio.
 
 Caso contrário, basta uma simples referência à ficha de informações no início do relatório de ensaio.
 
-Cada serviço técnico é livre de incluir informações suplementares:
+Cada serviço técnico é livre de incluir informações suplementares.
 
-Específicas para veículos com motor de ignição comandada
+Os carateres são incluídos nas secções do relatório de ensaio relativas a modelos de veículos específicos, do seguinte modo:
 
-Específicas para veículos com motor de ignição por compressão
+«(a)» Específicas para veículos com motor de ignição comandada.
 
-1. DESCRIÇÃO DO(S) VEÍCULO(S) ENSAIADO(S): ALTO, BAIXO E M (SE APLICÁVEL)
+«(b)» Específicas para veículos com motor de ignição por compressão.
 
-1.1. Generalidades
-
-| Números do veículo | : | Número do protótipo e NIV |
+| Números dos veículos | : | Número do protótipo e VIN |
 | --- | --- | --- |
 | Categoria | : |  |
 | Carroçaria | : |  |
 | Rodas motrizes | : |  |
 
-1.1.1. Arquitetura do grupo motopropulsor
-
-| Arquitetura do grupo motopropulsor | : | MCI puro, híbrido, elétrico ou pilha de combustível |
+| Arquitetura do grupo motopropulsor | : | ICE puro, híbrido, elétrico ou pilha de combustível |
 | --- | --- | --- |
 
-1.1.2. MOTOR DE COMBUSTÃO INTERNA (se aplicável)
+Para mais do que um ICE, repetir o ponto
 
-Para mais do que um motor de combustão interna, repetir o ponto
-
-| Marca | : |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| Tipo | : |  |  |  |  |  |
-| Princípio de funcionamento | : | dois tempos/quatro tempos |  |  |  |  |
-| Número e disposição dos cilindros | : |  |  |  |  |  |
-| Cilindrada (cm3) | : |  |  |  |  |  |
-| Motor em marcha lenta sem carga (min-1) | : |  | + |  |  |  |
-| Velocidade do motor acelerado sem carga (min-1) (a) | : |  | + |  |  |  |
-| Potência nominal do motor | : |  | kW | a |  | rpm |
-| Binário útil máximo | : |  | Nm | a |  | rpm |
-| Lubrificante do motor | : | marca e tipo |  |  |  |  |
-| Sistema de arrefecimento | : | Tipo: ar/água/óleo |  |  |  |  |
-| Isolamento | : | material, quantidade, localização, volume e peso |  |  |  |  |
-
-1.1.3. COMBUSTÍVEL DE ENSAIO para o ensaio de tipo 1 (se aplicável)
+| Marca | : |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Tipo | : |  |  |  |  |  |  |
+| Princípio de funcionamento | : | dois tempos/quatro tempos |  |  |  |  |  |
+| Número e disposição dos cilindros | : |  |  |  |  |  |  |
+| Cilindrada (cm^3^) | : |  |  |  |  |  |  |
+| Velocidade de rotação do motor em vazio (mín.–^1^) | : |  |  | + |  |  |  |
+| Velocidade de rotação máxima do motor em vazio (mín.–^1^) (a) | : |  |  | + |  |  |  |
+| Potência nominal do motor | : |  | kW | a |  | rpm |  |
+| Binário útil máximo | : |  | Nm | a |  | rpm |  |
+| Lubrificante do motor | : | marca e tipo |  |  |  |  |  |
+| Sistema de arrefecimento | : | tipo: ar/água/óleo |  |  |  |  |  |
+| Isolamento | : | material, quantidade, localização, volume nominal e peso nominal [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0036) |  |  |  |  |  |
+| (^1^) É permitida uma tolerância de +/- 10 % para o volume e o peso. |  |  |  |  |  |  |  |
 
 Para mais do que um combustível de ensaio, repetir o ponto
 
 | Marca | : |  |
 | --- | --- | --- |
-| Tipo | : | Gasolina E10 — diesel B7 — GPL – GN —... |
+| Tipo | : | Gasolina E10 — Gásoleo B7 — GPL – GN —... |
 | Densidade a 15 °C | : |  |
-| Teor de enxofre | : | Apenas no que diz respeito aos motores diesel B7 e a gasolina E10 |
-|  | : |  |
+| Teor de enxofre | : | Apenas no que diz respeito aos motores a gasóleo B7 e a gasolina E10 |
 | Número do lote | : |  |
-| Fatores de Willans (para MCI) para emissões de CO2 (gCO2/MJ) | : |  |
-
-1.1.4. SISTEMA DE ALIMENTAÇÃO DE COMBUSTÍVEL (se aplicável)
+| Fatores de Willans (para ICE) para emissões de CO2 (gCO2/MJ) | : |  |
 
 Para mais do que um sistema de alimentação de combustível, repetir o ponto
 
 | Injeção direta | : | sim/não ou descrição |
 | --- | --- | --- |
 | Tipo de combustível do veículo | : | monocombustível/bicombustível/multicombustível |
-| Unidade de controlo |  |  |
+| Unidade de controlo | : |  |
 | Referência da peça | : | a mesma da ficha de informações |
-| Software ensaiado | : | por exemplo, leitura efetuada através de um instrumento genérico de exploração |
-| Medidor de caudais de ar | : |  |
+| *Software* ensaiado | : | por exemplo, leitura efetuada através de um instrumento genérico de exploração |
+| Caudalímetro de ar | : |  |
 | Corpo do acelerador | : |  |
 | Sensor de pressão | : |  |
 | Bomba de injeção | : |  |
 | Injetor(es) | : |  |
-
-1.1.5. SISTEMA DE ADMISSÃO (se for caso disso)
 
 Para mais do que um sistema de admissão, repetir o ponto
 
@@ -101,23 +85,19 @@ Para mais do que um sistema de admissão, repetir o ponto
 | Filtro de ar (elemento) (1) | : | marca e tipo |
 | Silencioso de admissão (1) | : | marca e tipo |
 
-1.1.6. SISTEMA DE ESCAPE E SISTEMA ANTI-EVAPORAÇÃO (se aplicável)
-
 Para mais do que um, repetir o ponto
 
-| Primeiro catalisador | : | marca e referência (1) princípio: de três vias / oxidante / coletor de NOx / sistema de armazenamento de NOx / redução catalítica seletiva... |
+| Primeiro catalisador | : | marca e referência (1) princípio: de três vias/oxidante/coletor de NOx/sistema de armazenamento de NOx/redução catalítica seletiva... |
 | --- | --- | --- |
-| Segundo catalisador | : | marca e referência (1) princípio: de três vias / oxidante / coletor de NOx / sistema de armazenamento de NOx / redução catalítica seletiva... |
+| Segundo catalisador | : | marca e referência (1) princípio: de três vias/oxidante/coletor de NOx/sistema de armazenamento de NOx/redução catalítica seletiva... |
 | Coletor de partículas | : | com/sem/não aplicável catalisado: sim/não marca e referência (1) |
 | Referência e posicionamento do(s) sensor(es) de oxigénio | : | antes do catalisador/depois do catalisador |
 | Injeção de ar | : | com/sem/não aplicável |
 | Injeção de água | : | com/sem/não aplicável |
 | EGR | : | com/sem/não aplicável com arrefecimento/sem arrefecimento HP/LP |
 | Sistema de controlo das emissões por evaporação | : | com/sem/não aplicável |
-| Referência e posicionamento do(s) sensor(es) de NOx | : | Antes / depois |
+| Referência e posicionamento do(s) sensor(es) NOx | : | antes / depois |
 | Descrição geral (1) | : |  |
-
-1.1.7. DISPOSITIVO DE ARMAZENAMENTO TÉRMICO (se aplicável)
 
 Para mais do que um dispositivo de armazenamento térmico, repetir o ponto
 
@@ -126,14 +106,12 @@ Para mais do que um dispositivo de armazenamento térmico, repetir o ponto
 | Capacidade térmica (entalpia armazenada J) | : |  |
 | Tempo de libertação de calor (s) | : |  |
 
-1.1.8. TRANSMISSÃO (se aplicável)
-
 Para mais do que uma transmissão, repetir o ponto
 
-| Caixa de velocidades | : | manual / automática / variação contínua |
+| Caixa de velocidades | : | manual/automática/de variação contínua |
 | --- | --- | --- |
-| Procedimento de mudança de velocidades |  |  |
-| Modo predominante [(*1)](http://publications.europa.eu/resource/cellar/521eb5a6-46c0-11e9-a8ed-01aa75ed71a1.0018.03/DOC_1#E0026) | : | sim/não normal / drive / eco/... |
+| Procedimentos de mudança de velocidades |  |  |
+| Modo predominante [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0037) | : | sim/não normal/drive/eco/... |
 | Modo mais favorável para as emissões de CO2 e o consumo de combustível (se aplicável) | : |  |
 | Modo mais desfavorável para as emissões de CO2 e o consumo de combustível (se aplicável) | : |  |
 | Modo de consumo de energia elétrica mais elevado (se aplicável) | : |  |
@@ -145,20 +123,18 @@ Para mais do que uma transmissão, repetir o ponto
 | Dimensões dos pneus (dianteiros/traseiros) | : |  |
 | Circunferência dinâmica (m) | : |  |
 | Pressão dos pneus (kPa) | : |  |
-| (*1) para OVC-HEV, especificar para condições de funcionamento de conservação de carga e de perda de carga. |  |  |
+| (^1^) Para OVC-HEV, especificar para condições de funcionamento em modo de conservação de carga e em modo de perda de carga. |  |  |
 
-Relações de transmissão (RT), relações primárias (RP) e [velocidade do veículo (km/h)] / (velocidade do motor (1 000 (min–1)) (V1000) para cada uma das relações da caixa de velocidades (RB).
+Relações de transmissão (RT), relações primárias (RP) e [velocidade do veículo (km/h)]/[velocidade do motor (1 000 (mín.–^1^)] (V1 000 ) para cada uma das relações da caixa de velocidades (RB, sigla inglesa).
 
 | RB | RP | RT | V1 000 |
 | --- | --- | --- | --- |
-| 1.a | 1/1 |  |  |
-| 2.a | 1/1 |  |  |
-| 3.a | 1/1 |  |  |
-| 4.a | 1/1 |  |  |
-| 5.a | 1/1 |  |  |
+| 1.ª | 1/1 |  |  |
+| 2.ª | 1/1 |  |  |
+| 3.ª | 1/1 |  |  |
+| 4.ª | 1/1 |  |  |
+| 5.ª | 1/1 |  |  |
 | … |  |  |  |
-
-1.1.9. MÁQUINA ELÉTRICA (se aplicável)
 
 Para mais do que uma máquina elétrica, repetir o ponto
 
@@ -166,8 +142,6 @@ Para mais do que uma máquina elétrica, repetir o ponto
 | --- | --- | --- |
 | Tipo | : |  |
 | Potência de pico (kW) | : |  |
-
-1.1.10. REESS DE TRAÇÃO (se aplicável)
 
 Para mais do que um REESS de tração, repetir o ponto
 
@@ -177,8 +151,6 @@ Para mais do que um REESS de tração, repetir o ponto
 | Capacidade (Ah) | : |  |
 | Tensão nominal (V) | : |  |
 
-1.1.11. PILHA DE COMBUSTÍVEL (se aplicável)
-
 Para mais do que uma pilha de combustível, repetir o ponto
 
 | Marca | : |  |
@@ -187,37 +159,27 @@ Para mais do que uma pilha de combustível, repetir o ponto
 | Potência máxima (kW) | : |  |
 | Tensão nominal (V) | : |  |
 
-1.1.12. ELETRÓNICA DE POTÊNCIA (se for caso disso)
-
-Poderá haver mais do que uma eletrónica de potência, PE (conversor de propulsão, rede de baixa tensão ou carregador)
+Poderá haver mais do que uma eletrónica de potência (PE, sigla inglesa) (conversor de propulsão, sistema de baixa tensão ou carregador)
 
 | Marca | : |  |
 | --- | --- | --- |
 | Tipo | : |  |
 | Potência (kW) | : |  |
 
-1.2. Descrição do veículo alto
-
-1.2.1. MASSA
-
-| Massa de ensaio do veículo alto (VH) (kg) | : |  |
+| Massa de ensaio do VH (kg) | : |  |
 | --- | --- | --- |
-
-1.2.2. PARÂMETROS DA RESISTÊNCIA AO AVANÇO EM ESTRADA
 
 | f0 (N) | : |  |
 | --- | --- | --- |
 | f1 (N/(km/h)) | : |  |
-| f2 (N/(km/h)2) | : |  |
+| f2 (N/(km/h)^2^) | : |  |
 | Procura de energia durante o ciclo (J): | : |  |
 | Referência do relatório de ensaio da resistência ao avanço em estrada | : |  |
 | Identificador da família de resistência ao avanço em estrada | : |  |
 
-1.2.3. PARÂMETROS DE SELEÇÃO DO CICLO
-
-| Ciclo (sem redução) | : | classe 1 / 2 / 3a / 3b |
+| Ciclo (sem redução) | : | classe 1/2/3a/3b |
 | --- | --- | --- |
-| Razão entre a potência nominal e a massa em ordem de marcha (PMR, sigla inglesa) (W/kg) | : | (se aplicável) |
+| Relação entre a potência nominal e a massa em ordem de marcha (PMR, sigla inglesa) (W/kg) | : | (se aplicável) |
 | Processo de limitação da velocidade utilizado durante a medição | : | sim/não |
 | Velocidade máxima do veículo (km/h) | : |  |
 | Redução (se aplicável) | : | sim/não |
@@ -225,85 +187,40 @@ Poderá haver mais do que uma eletrónica de potência, PE (conversor de propuls
 | Distância do ciclo (m) | : |  |
 | Velocidade constante (no caso de procedimento de ensaio simplificado) | : | se aplicável |
 
-1.2.4. PONTO DE MUDANÇA DE VELOCIDADE (SE APLICÁVEL)
-
-| Versão do cálculo de mudança de velocidade |  | (indicar a alteração aplicável ao Regulamento (UE) 2017/1151) |
+| Versão do cálculo de mudança de velocidade |  | [indicar a alteração aplicável ao Regulamento (UE) 2017/1151] |
 | --- | --- | --- |
-| Mudança de velocidade | : | Velocidade média para v ≥ 1 km/h, arredondado à quarta casa decimal |
-| nmin drive |  |  |
-| 1.a velocidade | : | …min-1 |
-| 1.a velocidade para 2.a | : | …min-1 |
-| 2.a velocidade até à imobilização | : | …min-1 |
-| 2.a velocidade | : | …min-1 |
-| 3.a velocidade e acima | : | …min-1 |
+| Mudança de velocidade | : | Velocidade média para v ≥ 1 km/h, x,xxxx |
+| nmín drive |  |  |
+| 1.ª velocidade | : | …mín.–^1^ |
+| 1.ª velocidade para 2.ª | : | …mín.–^1^ |
+| 2.ª velocidade até à imobilização | : | …mín.–^1^ |
+| 2.ª velocidade | : | …mín.–^1^ |
+| 3.ª velocidade e superiores | : | …mín.–^1^ |
 | Velocidade 1 excluída | : | sim/não |
-| n_95_high para cada velocidade | : | …min-1 |
-| n_min_drive_set para fases de aceleração/velocidade constante (n_min_drive_up) | : | …min-1 |
-| n_min_drive_set para fases de desaceleração (nmin_drive_down) | : | …min-1 |
+| n_95_high para cada velocidade | : | …mín.–^1^ |
+| n_min_drive_set para fases de aceleração/velocidade constante (n_min_drive_up) | : | …mín.–^1^ |
+| n_min_drive_set para fases de desaceleração (nmin_drive_down) | : | …mín.–^1^ |
 | t_start_phase | : | …s |
-| n_min_drive_start | : | …min-1 |
-| N_min_drive_up_start | : | …min-1 |
+| n_min_drive_start | : | …mín.–^1^ |
+| n_min_drive_up_start | : | …mín.–^1^ |
 | Utilização de ASM | : | sim/não |
 | Valores ASM | : |  |
-
-1.3. Descrição do veículo baixo (se aplicável)
-
-1.3.1. MASSA
-
-| Massa de ensaio do veículo baixo (VL) (kg) | : |  |
-| --- | --- | --- |
-
-1.3.2. PARÂMETROS DA RESISTÊNCIA AO AVANÇO EM ESTRADA
-
-| f0 (N) | : |  |
-| --- | --- | --- |
-| f1 (N/(km/h)) | : |  |
-| f2 (N/(km/h)2) | : |  |
-| Procura de energia durante o ciclo (J): | : |  |
-| Δ(CD × Af)LH (m2) | : |  |
-| Referência do relatório de ensaio da resistência ao avanço em estrada | : |  |
-| Identificador da família de resistência ao avanço em estrada | : |  |
-
-1.3.3. PARÂMETROS DE SELEÇÃO DO CICLO
-
-| Ciclo (sem redução) | : | classe 1 / 2 / 3a / 3b |
-| --- | --- | --- |
-| Razão entre a potência nominal e a massa em ordem de marcha (PMR) (W/kg) | : | (se aplicável) |
-| Processo de limitação da velocidade utilizado durante a medição | : | sim/não |
-| Velocidade máxima do veículo | : |  |
-| Redução (se aplicável) | : | sim/não |
-| Fator de redução fdsc | : |  |
-| Distância do ciclo (m) | : |  |
-| Velocidade constante (no caso de procedimento de ensaio simplificado) | : | se aplicável |
-
-1.3.4. PONTO DE MUDANÇA DE VELOCIDADE (SE APLICÁVEL)
-
-| Mudança de velocidade | : | Velocidade média para v ≥ 1 km/h, arredondado à quarta casa decimal |
-| --- | --- | --- |
-
-1.4. Descrição do veículo m (se aplicável)
-
-1.4.1. MASSA
 
 | Massa de ensaio do VL (kg) | : |  |
 | --- | --- | --- |
 
-1.4.2. PARÂMETROS DA RESISTÊNCIA AO AVANÇO EM ESTRADA
-
 | f0 (N) | : |  |
 | --- | --- | --- |
 | f1 (N/(km/h)) | : |  |
-| f2 (N/(km/h)2) | : |  |
+| f2 (N/(km/h)^2^) | : |  |
 | Procura de energia durante o ciclo (J): | : |  |
-| Δ(CD × Af)LH (m2) | : |  |
+| Δ(CD × Af)LH (m^2^) | : |  |
 | Referência do relatório de ensaio da resistência ao avanço em estrada | : |  |
 | Identificador da família de resistência ao avanço em estrada | : |  |
 
-1.4.3. PARÂMETROS DE SELEÇÃO DO CICLO
-
-| Ciclo (sem redução) | : | classe 1 / 2 / 3a / 3b |
+| Ciclo (sem redução) | : | classe 1/2/3a/3b |
 | --- | --- | --- |
-| Razão entre a potência nominal e a massa em ordem de marcha (PMR) (W/kg) | : | (se aplicável) |
+| Relação entre a potência nominal e a massa em ordem de marcha – 75 kg (PMR, sigla inglesa) (W/kg) | : | (se aplicável) |
 | Processo de limitação da velocidade utilizado durante a medição | : | sim/não |
 | Velocidade máxima do veículo | : |  |
 | Redução (se aplicável) | : | sim/não |
@@ -311,204 +228,169 @@ Poderá haver mais do que uma eletrónica de potência, PE (conversor de propuls
 | Distância do ciclo (m) | : |  |
 | Velocidade constante (no caso de procedimento de ensaio simplificado) | : | se aplicável |
 
-1.4.4. PONTO DE MUDANÇA DE VELOCIDADE (SE APLICÁVEL)
-
-| Mudança de velocidade | : | Velocidade média para v ≥ 1 km/h, arredondado à quarta casa decimal |
+| Mudança de velocidade | : | Velocidade média para v ≥ 1 km/h, x,xxxx |
 | --- | --- | --- |
 
-2. RESULTADOS DOS ENSAIOS
-
-2.1. Ensaio do tipo 1
-
-| Método de regulação do dinamómetro | : | Percurso fixo/iterativo/alternativo, com o seu próprio ciclo de aquecimento |
+| Massa de ensaio do VL (kg) | : |  |
 | --- | --- | --- |
-| Dinamómetro em funcionamento de tração às duas/tração às quatro rodas | : | Tração às duas/tração às quatro rodas |
+
+| f0 (N) | : |  |
+| --- | --- | --- |
+| f1 (N/(km/h)) | : |  |
+| f2 (N/(km/h)^2^) | : |  |
+| Solicitação de energia durante o ciclo (J): | : |  |
+| Δ(CD × Af)LH (m^2^) | : |  |
+| Referência do relatório de ensaio da resistência ao avanço em estrada | : |  |
+| Identificador da família de resistência ao avanço em estrada | : |  |
+
+| Ciclo (sem redução) | : | classe 1/2/3a/3b |
+| --- | --- | --- |
+| Relação entre a potência nominal e a massa em ordem de marcha – 75 kg (PMR) (W/kg) | : | (se aplicável) |
+| Processo de limitação da velocidade utilizado durante a medição | : | sim/não |
+| Velocidade máxima do veículo | : |  |
+| Redução (se aplicável) | : | sim/não |
+| Fator de redução fdsc | : |  |
+| Distância do ciclo (m) | : |  |
+| Velocidade constante (no caso de procedimento de ensaio simplificado) | : | se aplicável |
+
+| Mudança de velocidade | : | Velocidade média para v ≥ 1 km/h, x,xxxx |
+| --- | --- | --- |
+
+| Método de regulação do banco dinamométrico | : | Percurso fixo/iterativo/alternativo, com o seu próprio ciclo de aquecimento |
+| --- | --- | --- |
+| Dinamómetro em funcionamento em modo de tração às duas/tração às quatro rodas | : | Tração às duas/tração às quatro rodas |
 | Para o funcionamento de tração às duas rodas, o eixo não motriz estava em rotação? | : | sim/não/não aplicável |
 | Modo de funcionamento do dinamómetro |  | sim/não |
-| Modo de desaceleração livre | : | sim/não |
+| Modo de desaceleração em roda livre | : | sim/não |
 | Pré-condicionamento adicional | : | sim/não descrição |
 | Fatores de deterioração | : | atribuído/ensaiado |
 
-2.1.1. Veículo alto
+| Data(s) do(s) ensaio(s) | : | (dia/mês/ano) |  |  |
+| --- | --- | --- | --- | --- |
+| Local do(s) ensaio(s) | : | Banco dinamométrico, localização, país |  |  |
+| Altura da aresta inferior acima do solo da ventoinha de arrefecimento (cm) | : |  |  |  |
+| Posição lateral do centro da ventoinha (se alterada conforme pedido pelo fabricante) | : | no eixo do veículo/... |  |  |
+| Distância a partir da parte da frente do veículo (cm) | : |  |  |  |
+| IWR: Índice de desaceleração em roda livre (%) | : | x,x |  |  |
+| RMSSE: Erro quadrático médio da velocidade (km/h) | : | x,xx |  |  |
+| Descrição do desvio aceite do ciclo de condução | : | PEV antes dos critérios de desconexão automática ou Pedal de aceleração totalmente acionado |  |  |
 
-| Data dos ensaios | : | (dia/mês/ano) |
-| --- | --- | --- |
-| Local do ensaio | : | Banco dinamométrico, localização, país |
-| Altura da aresta inferior acima do solo da ventoinha de arrefecimento (cm) | : |  |
-| Posição lateral do centro da ventoinha (se alterada conforme pedido pelo fabricante) | : | no eixo do veículo/... |
-| Distância a partir da parte da frente do veículo (cm) | : |  |
-| IWR: Índice de desaceleração livre (%) | : | x,x |
-| RMSSE: Erro quadrático médio da velocidade (km/h) | : | x,xx |
-| Descrição do desvio aceite do ciclo de condução | : | PEV antes dos critérios de desconexão automática ou Pedal de aceleração totalmente acionado |
+É necessário repetir os pontos seguintes para cada modo ensaiado selecionável pelo condutor (modo predominante, modo mais favorável ou modo mais desfavorável, se aplicável)
 
-2.1.1.1. Emissões poluentes (se aplicável)
-
-2.1.1.1.1. Emissões poluentes dos veículos com pelo menos um motor de combustão, dos NOVC-HEV e dos OVC-HEV no caso de um ensaio de tipo 1 em conservação de carga
-
-É necessário repetir os pontos seguintes para cada modo ensaiado a selecionar pelo condutor (modo predominante, modo mais favorável ou modo mais desfavorável, se aplicável)
-
-Ensaio 1
-
-| Poluentes | CO | THC (a) | NMHC (a) | NOx | THC+NOx (b) | Partículas | Número de partículas |
+| Poluentes | CO | THC (a) | NMHC (a) | NOx | THC + NOx (b) | Matéria Particulada | Número de partículas |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| (mg/km) | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (#.1011/km) |  |
+| (mg/km) | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (#.10^11^/km) |  |
 | Valores medidos |  |  |  |  |  |  |  |
-| Fatores de regeneração (Ki) (2) aditivo |  |  |  |  |  |  |  |
-| Fatores de regeneração (Ki) (2) multiplicativo |  |  |  |  |  |  |  |
+| Fatores de regeneração (Ki) (2) aditivos |  |  |  |  |  |  |  |
+| Fatores de regeneração (Ki) (2) multiplicativos |  |  |  |  |  |  |  |
 | Fatores de deterioração (DF) aditivo |  |  |  |  |  |  |  |
 | Fatores de deterioração (DF) multiplicativo |  |  |  |  |  |  |  |
 | Valores finais |  |  |  |  |  |  |  |
 | Valores-limite |  |  |  |  |  |  |  |
 
-| 2) Ver relatório(s) da família Ki | : |  |
+| (2) Ver relatório(s) da família Ki | : |  |
 | --- | --- | --- |
-| Tipo 1/I para a determinação de Ki | : | anexo XXI, subanexo 4 ou Regulamento n.o 83 da UNECE [(1)](http://publications.europa.eu/resource/cellar/521eb5a6-46c0-11e9-a8ed-01aa75ed71a1.0018.03/DOC_1#E0027) |
+| Tipo 1/I para a determinação de Ki | : | em conformidade com o anexo B4 do Regulamento n.º 154 da ONU ou Regulamento n.º 83 da UNECE [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0038) |
 | Identificador da família de regeneração | : |  |
-| (1) Indicar, conforme aplicável |  |  |
-
-Ensaio 2 (se aplicável): por motivos ligados ao CO2 (dCO2 1)/por motivos ligados aos poluentes (90 % dos limites)/por ambos os motivos
+| (^1^) Indicar conforme aplicável. |  |  |
 
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-Ensaio 3 (se aplicável): por motivos ligados ao CO2 (dCO2 2)
-
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
-
-2.1.1.1.2. Emissões poluentes dos OVC-HEV no caso de um ensaio de tipo 1 em perda de carga
-
-Ensaio 1
 
 É necessário respeitar os limites das emissões poluentes e repetir as disposições do ponto seguinte para cada ciclo de ensaio executado.
 
-| Poluentes | CO | THC (a) | NMHC (a) | NOx | THC+NOx (b) | Partículas | Número de partículas |
+| Poluentes | CO | THC (a) | NMHC (a) | NOx | THC + NOx (b) | Matéria Particulada | Número de partículas |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| (mg/km) | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (#.1011/km) |  |
-| Valores medidos ciclo único |  |  |  |  |  |  |  |
-| Valores-limite ciclo único |  |  |  |  |  |  |  |
-
-Ensaio 2 (se aplicável): por motivos ligados ao CO2 (dCO2 1)/por motivos ligados aos poluentes (90 % dos limites)/por ambos os motivos
+| (mg/km) | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (#.10^11^/km)ss |  |
+| Valores medidos em ciclo único |  |  |  |  |  |  |  |
+| Valores-limite em ciclo único |  |  |  |  |  |  |  |
 
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-Ensaio 3 (se aplicável): por motivos ligados ao CO2 (dCO2 2)
-
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-2.1.1.1.3. EMISSÕES DE POLUENTES DOS OVC-HEV PONDERADAS PELO FATOR DE UTILIZAÇÃO
-
-| Poluentes | CO | THC (a) | NMHC (a) | NOx | THC+NOx (b) | Partículas | Número de partículas |
+| Poluentes | CO | THC (a) | NMHC (a) | NOx | THC + NOx (b) | Matéria Particulada | Número de partículas |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| (mg/km) | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (#.1011/km) |  |
+| (mg/km) | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (#.10^11^/km) |  |
 | Valores calculados |  |  |  |  |  |  |  |
 
-2.1.1.2. Emissões de CO2 (se aplicável)
+É necessário repetir os pontos seguintes para cada modo ensaiado selecionável pelo condutor (modo predominante, modo mais favorável ou modo mais desfavorável, se aplicável)
 
-2.1.1.2.1. Emissões de CO2 dos veículos com pelo menos um motor de combustão, dos NOVC-HEV e dos OVC-HEV no caso de um ensaio de tipo 1 em conservação de carga
-
-É necessário repetir os pontos seguintes para cada modo ensaiado a selecionar pelo condutor (modo predominante, modo mais favorável ou modo mais desfavorável, se aplicável)
-
-Ensaio 1
-
-| Emissões de CO2 | Baixo | Médio | Alto | Muito alto | Combinados |
+| Emissão de CO2 | Baixa | Média | Alta | Muito alta | Combinada |
 | --- | --- | --- | --- | --- | --- |
-| Valor medido MCO2,p,1 |  |  |  |  | — |
-| Valor corrigido de velocidade e distância MCO2,p,1b / MCO2,c,2 |  |  |  |  |  |
+| Valor medido MCO2,p,1/ MCO2,c,2 |  |  |  |  |  |
+| Valor corrigido de velocidade e distância MCO2,p,2b / MCO2,c,2b |  |  |  |  |  |
 | Coeficiente de correção RCB: (5) |  |  |  |  |  |
 | MCO2,p,3 / MCO2,c,3 |  |  |  |  |  |
 | Fatores de regeneração (Ki) aditivos |  |  |  |  |  |
 | Fatores de regeneração (Ki) multiplicativos |  |  |  |  |  |
 | MCO2,c,4 | — |  |  |  |  |
-| AFKi= MCO2,c,3 / MCO2,c,4 | — |  |  |  |  |
+| AFKi = MCO2,c,3 / MCO2,c,4 | — |  |  |  |  |
 | MCO2,p,4 / MCO2,c,4 |  |  |  |  | — |
 | Correção ATCT (FCF) (4) |  |  |  |  |  |
-| Valores temporários MCO2,p,5 / MCO2,c,5 |  |  |  |  |  |
-| Valor declarado | — | — | — | — |  |
-| Valor declarado dCO2 * | — | — | — | — |  |
+| *Valores temporários* MCO2,p,5 / MCO2,c,5 |  |  |  |  |  |
+| *Valor declarado* | — | — | — | — |  |
+| *Valor declarado dCO2 ^1^ ** | — | — | — | — |  |
 
-| (4) FCF: fator de correção da família para corrigir as condições de temperatura regionais representativas (ATCT) |  |  |
+| (4) FCF: fator de correção da família para corrigir condições de temperatura regionais representativas (ATCT) |  |  |
 | --- | --- | --- |
-| Ver relatório(s) da família FCF | : |  |
+| Ver relatório(s) da família ATCT | : |  |
 | Identificador da família ATCT | : |  |
-| (5) Correção tal como referida no anexo XXI, apêndice 2, subanexo 6, do Regulamento (UE) 2017/1151 para veículos MCI puros e no anexo XXI, apêndice 2, subanexo 8, do Regulamento (UE) 2017/1151 para HEV (KCO2) |  |  |
-
-Ensaio 2 (se aplicável)
+| (5) Correção tal como referida no anexo B6, apêndice 2, do Regulamento n.º 154 da ONU para veículos ICE puros e no anexo B8, apêndice 2, do Regulamento n.º 154 da ONU para veículos HEV (CO2). |  |  |
 
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-Ensaio 3 (se aplicável)
-
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-Conclusão
-
-| Emissões de CO2 (g/km) | Baixo | Médio | Alto | Muito alto | Combinados |
+| Emissão de CO2 (g/km) | Baixa | Média | Alta | Muito alta | Combinada |
 | --- | --- | --- | --- | --- | --- |
-| Determinação das médias MCO2,p,6 / MCO2,c,6 |  |  |  |  |  |
-| Alinhamento MCO2,p,7 / MCO2,c,7 |  |  |  |  |  |
-| Valores finais MCO2,p,H / MCO2,c,H |  |  |  |  |  |
+| Determinação das médias MCO2,p,6/MCO2,c,6 |  |  |  |  |  |
+| Alinhamento MCO2,p,7/MCO2,c,7 |  |  |  |  |  |
+| *Valores finais* MCO2,p,H/MCO2,c,H |  |  |  |  |  |
 
 Informações relativas à conformidade da produção dos veículos OVC-HEV
 
-Combinados
+Combinada
 
-Emissões de CO2 (g/km) MCO2,CS,COP
+Emissão de CO2 (g/km) MCO2,CS,COP
 
 AFCO2,CS
 
-2.1.1.2.2. Emissões mássicas de CO2 dos OVC-HEV no caso de um ensaio de tipo 1 em perda de carga
-
-Ensaio 1:
-
-Emissões mássicas de CO2 (g/km) Combinados
+Emissão de CO2 (g/km) Combinada
 
 Valor calculado MCO2,CD
 
 Valor declarado
 
-dCO2 1
-
-Ensaio 2 (se aplicável)
+dCO2 ^1^
 
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-Ensaio 3 (se aplicável)
-
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-Conclusão
-
-Emissões mássicas de CO2 (g/km) Combinados
+Emissão de CO2 (g/km) Combinada
 
 Determinação das médias MCO2,CD
 
-Valor final MCO2,CD
+*Valor final* MCO2,CD
 
-2.1.1.2.4. EMISSÕES MÁSSICAS DE CO2 dos OVC-HEV ponderadas pelo fator de utilização
-
-Emissões mássicas de CO2 (g/km) Combinados
+Emissão de CO2 (g/km) Combinada
 
 Valor calculado MCO2,weighted
 
-2.1.1.3 CONSUMO DE COMBUSTÍVEL (SE APLICÁVEL)
+É necessário repetir os pontos seguintes para cada modo ensaiado selecionável pelo condutor (modo predominante ou modo mais favorável e modo mais desfavorável, se aplicável)
 
-2.1.1.3.1. Consumo de combustível dos veículos com um só motor de combustão, dos NOVC-HEV e dos OVC-HEV no caso de um ensaio de tipo 1 em conservação de carga
-
-É necessário repetir os pontos seguintes para cada modo ensaiado a selecionar pelo condutor (modo predominante ou modo mais favorável e modo mais desfavorável, se aplicável)
-
-| Consumo de combustível (l/100 km) | Baixo | Médio | Alto | Muito alto | Combinados |
+| Consumo de combustível (l/100 km) | Baixo | Médio | Alto | Muito alto | Combinado |
 | --- | --- | --- | --- | --- | --- |
-| Valores finais FCp,H / FCc,H [(1)](http://publications.europa.eu/resource/cellar/521eb5a6-46c0-11e9-a8ed-01aa75ed71a1.0018.03/DOC_1#E0028) |  |  |  |  |  |
-| (1) Calculado a partir dos valores de CO2 alinhados |  |  |  |  |  |
+| Valores finais FCp,H/FCc,H [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0039) |  |  |  |  |  |
+| (^1^) Calculado a partir dos valores de CO2 alinhados. |  |  |  |  |  |
 
-A-Monitorização do consumo de combustível e/ou de energia a bordo dos veículos referidos no artigo 4.o-A
-
-a. Acesso aos dados
+A - Monitorização do consumo de combustível e/ou de energia a bordo dos veículos referidos no artigo 4.º-A
 
 Estão acessíveis os parâmetros enumerados no anexo XXII, ponto 3: sim/não aplicável
 
-b. Exatidão (se aplicável)
-
-| Fuel_ConsumedWLTP (litros) [(1)](http://publications.europa.eu/resource/cellar/521eb5a6-46c0-11e9-a8ed-01aa75ed71a1.0018.03/DOC_1#E0029) | Veículo ALTO – Ensaio 1 | x,xxx |
+| Fuel_ConsumedWLTP (litres) [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0040) | Veículo ALTO – Ensaio 1 | x,xxx |
 | --- | --- | --- |
 | Veículo ALTO – Ensaio 2 (se aplicável) | x,xxx |  |
 | Veículo ALTO – Ensaio 3 (se aplicável) | x,xxx |  |
@@ -516,51 +398,37 @@ b. Exatidão (se aplicável)
 | Veículo BAIXO – Ensaio 2 (se aplicável) | x,xxx |  |
 | Veículo BAIXO – Ensaio 3 (se aplicável) | x,xxx |  |
 | Total | x,xxx |  |
-| Fuel_ConsumedOBFCM (litros) [(1)](http://publications.europa.eu/resource/cellar/521eb5a6-46c0-11e9-a8ed-01aa75ed71a1.0018.03/DOC_1#E0029) | Veículo ALTO – Ensaio 1 | x,xx |
-| Veículo ALTO – Ensaio 2 (se aplicável) | x,xx |  |
-| Veículo ALTO – Ensaio 3 (se aplicável) | x,xx |  |
-| Veículo BAIXO – Ensaio 1 (se aplicável) | x,xx |  |
-| Veículo BAIXO – Ensaio 2 (se aplicável) | x,xx |  |
-| Veículo BAIXO – Ensaio 3 (se aplicável) | x,xx |  |
-| Total | x,xx |  |
-| Exatidão [(1)](http://publications.europa.eu/resource/cellar/521eb5a6-46c0-11e9-a8ed-01aa75ed71a1.0018.03/DOC_1#E0029) | x,xxx |  |
-| (1) Em conformidade com o anexo XXII. |  |  |
+| Fuel_ConsumedOBFCM (litros) [(^2^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0041) | Veículo ALTO – Ensaio 1 | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0040) |
+| Veículo ALTO – Ensaio 2 (se aplicável) | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0040) |  |
+| Veículo ALTO – Ensaio 3 (se aplicável) | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0040) |  |
+| Veículo BAIXO – Ensaio 1 (se aplicável) | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0040) |  |
+| Veículo BAIXO – Ensaio 2 (se aplicável) | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0040) |  |
+| Veículo BAIXO – Ensaio 3 (se aplicável) | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0040) |  |
+| Total | x,xxx [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0040) |  |
+| Rigor [(^2^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0041) | x,xxx |  |
+| (^1^) No caso de o sinal do sistema OBFCM ser lido apenas até duas casas decimais, a terceira casa decimal deve ser igualada a zero. (^2^) Em conformidade com o anexo XXII. (^3^) Em conformidade com o anexo XXII. (^4^) Em conformidade com o anexo XXII. |  |  |
 
-2.1.1.3.2. Consumo de combustível dos OVC-HEV no caso de um ensaio de tipo 1 em perda de carga
-
-Ensaio 1:
-
-Consumo de combustível (l/100 km) Combinados
+Consumo de combustível (l/100 km ou kg/100 km) Combinado
 
 Valor calculado FCCD
 
-Ensaio 2 (se aplicável)
+Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-Ensaio 3 (se aplicável)
-
-Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
-
-Conclusão
-
-Consumo de combustível (l/100 km) Combinados
+Consumo de combustível (l/100 km ou kg/100 km) Combinado
 
 Determinação das médias FCCD
 
-Valor final FCCD
+*Valor final* FCCD
 
-2.1.1.3.3. Consumo de combustível dos OVC-HEV ponderado pelo fator de utilização
-
-Consumo de combustível (l/100 km) Combinados
+Consumo de combustível (l/100 km ou kg/100 km) Combinado
 
 Valor calculado FCweighted
 
-2.1.1.3.4. Consumo de combustível dos NOVC-FCHV no caso de um ensaio de tipo 1 em conservação de carga
+É necessário repetir os pontos seguintes para cada modo ensaiado selecionáel pelo condutor (modo predominante ou modo mais favorável e modo mais desfavorável, se aplicável)
 
-É necessário repetir os pontos seguintes para cada modo ensaiado a selecionar pelo condutor (modo predominante ou modo mais favorável e modo mais desfavorável, se aplicável)
-
-Consumo de combustível (kg/100 km) Combinados
+Consumo de combustível (kg/100 km) Combinado
 
 Valores medidos
 
@@ -568,245 +436,155 @@ Coeficiente de correção RCB
 
 Valores finais FCc
 
-2.1.1.4. AUTONOMIAS (SE APLICÁVEL)
-
-2.1.1.4.1. Autonomias para os OVC-HEV (se aplicável)
-
-2.1.1.4.1.1. Autonomia em modo elétrico total (AER)
-
-Ensaio 1
-
-| AER (km) | Cidade | Combinados |
+| AER (km) | Em cidade | Combinada |
 | --- | --- | --- |
 | Valores AER medidos/calculados |  |  |
-| Valor declarado | — |  |
-
-Ensaio 2 (se aplicável)
+| *Valor declarado* | — |  |
 
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-Ensaio 3 (se aplicável)
-
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-Conclusão
-
-| AER (km) | Cidade | Combinados |
+| AER (km) | Em cidade | Combinada |
 | --- | --- | --- |
 | Determinação das médias AER (se aplicável) |  |  |
-| Valores finais AER |  |  |
+| *Valores finais* AER |  |  |
 
-2.1.1.4.1.2. Autonomia equivalente em modo elétrico total (EAER)
-
-| EAER (km) | Baixo | Médio | Alto | Muito alto | Cidade | Combinados |
+| EAER (km) | Baixa | Média | Alta | Muito alta | Em cidade | Combinada |
 | --- | --- | --- | --- | --- | --- | --- |
-| Valores finais EAER |  |  |  |  |  |  |
+| *Valores finais* EAER |  |  |  |  |  |  |
 
-2.1.1.4.1.3. Autonomia efetiva EM perda de carga
-
-RCDA (km) Combinados
+RCDA (km) Combinada
 
 Valor final RCDA
 
-2.1.1.4.1.4. Autonomia do ciclo em perda de carga
+RCDC (km) Combinada
 
-Ensaio 1
-
-RCDC (km) Combinados
-
-Valor final RCDC
+*Valor final RCDC*
 
 Número de índice do ciclo de transição
 
 REEC do ciclo de confirmação (%)
 
-Ensaio 2 (se aplicável)
+Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-Ensaio 3 (se aplicável)
-
-Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
-
-2.1.1.4.2. Autonomias para PEV — autonomia em modo elétrico puro (PER) (se aplicável)
-
-Ensaio 1
-
-| PER (km) | Baixo | Médio | Alto | Muito alto | Cidade | Combinados |
+| PER (km) | Baixa | Média | Alta | Muito alta | Em cidade | Combinada |
 | --- | --- | --- | --- | --- | --- | --- |
 | Valores PER calculados |  |  |  |  |  |  |
-| Valor declarado | — | — | — | — | — |  |
-
-Ensaio 2 (se aplicável)
+| *Valor declarado* | — | — | — | — | — |  |
 
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-Ensaio 3 (se aplicável)
-
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-Conclusão
-
-| PER (km) | Cidade | Combinados |
+| PER (km) | Em cidade | Combinada |
 | --- | --- | --- |
 | Determinação das médias PER |  |  |
 | Valores finais PER |  |  |
 
-2.1.1.5. CONSUMO DE ENERGIA ELÉTRICA (SE APLICÁVEL)
+EAC(Wh)
 
-2.1.1.5.1. Consumo de energia elétrica dos OVC-HEV (se aplicável)
-
-2.1.1.5.1.1. Consumo de energia elétrica (CE)
-
-| CE (Wh/km) | Baixo | Médio | Alto | Muito alto | Cidade | Combinados |
+| EC (Wh/km) | Baixa | Média | Alta | Muito alta | Em cidade | Combinada |
 | --- | --- | --- | --- | --- | --- | --- |
-| Valores CE finais |  |  |  |  |  |  |
+| Valores finais EC |  |  |  |  |  |  |
 
-2.1.1.5.1.2. Consumo elétrico em perda de carga, ponderado pelo fator de utilização
+ECAC,CD (Wh/km) Combinado
 
-Ensaio 1
-
-CEAC,CD (Wh/km) Combinados
-
-Valores CEAC,CD calculados
-
-Ensaio 2 (se aplicável)
+Valor calculado ECAC,CD
 
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-Ensaio 3 (se aplicável)
-
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-Conclusão (se aplicável)
+ECAC,CD (Wh/km) Combinado
 
-CEAC,CD (Wh/km) Combinados
-
-Determinação das médias CEAC,CD
+Determinação das médias ECAC,CD
 
 Valor final
 
-2.1.1.5.1.3. Consumo de energia elétrica ponderado pelo fator de utilização
+ECAC,weighted (Wh) Combinada
 
-Ensaio 1
-
-CEAC,weighted (Wh) Combinados
-
-Valores CEAC,weighted calculados
-
-Ensaio 2 (se aplicável)
+Valor calculado ECAC,weighted
 
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-Ensaio 3 (se aplicável)
-
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-Conclusão (se aplicável)
+ECAC,weighted (Wh/km) Combinada
 
-CEAC,weighted (Wh/km) Combinados
+Determinação das médias ECAC,weighted
 
-Determinação das médias CEAC,weighted
+*Valor final*
 
-Valor final
+Combinada
 
-2.1.1.5.1.4. Informações para a conformidade da produção
-
-Combinados
-
-Consumo de energia elétrica (Wh/km) CEDC,CD,COP
+Consumo de energia elétrica (Wh/km) ECDC,CD,COP
 
 AFEC,AC,CD
 
-2.1.1.5.2. Consumo de energia elétrica dos PEV (se aplicável)
-
-Ensaio 1
-
-| CE (Wh/km) | Cidade | Combinados |
+| EC (Wh/km) | Em cidade | Combinada |
 | --- | --- | --- |
-| Valores CE calculados |  |  |
-| Valor declarado | — |  |
-
-Ensaio 2 (se aplicável)
+| Valores calculados EC |  |  |
+| *Valor declarado* | — |  |
 
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-Ensaio 3 (se aplicável)
-
 Registar os resultados do ensaio em conformidade com o quadro do Ensaio 1
 
-| CE (Wh/km) | Baixo | Médio | Alto | Muito alto | Cidade | Combinados |
+| EC (Wh/km) | Baixa | Média | Alta | Muito alta | Em cidade | Combinada |
 | --- | --- | --- | --- | --- | --- | --- |
-| Determinação das médias CE |  |  |  |  |  |  |
-| Valores finais CE |  |  |  |  |  |  |
+| Determinação das médias EC |  |  |  |  |  |  |
+| *Valores finais EC* |  |  |  |  |  |  |
 
-Informações para a conformidade da produção
+Combinado
 
-Combinados
-
-Consumo de energia elétrica (Wh/km) CEDC,COP
+Consumo de energia elétrica (Wh/km) ECDC,COP
 
 AFEC
 
-2.1.2. VEÍCULO BAIXO (SE APLICÁVEL)
+Repetir o ponto 2.1.1
 
-Repetir o ponto 2.1.1.
+Repetir o ponto 2.1.1
 
-2.1.3. VEÍCULO M (SE APLICÁVEL)
-
-Repetir o ponto 2.1.1.
-
-2.1.4. VALORES DE EMISSÕES-CRITÉRIOS FINAIS (SE APLICÁVEL)
-
-| Poluentes | CO | THC (a) | NMHC (a) | NOx | THC+NOx (b) | Partículas sólidas | Número de partículas (PN) |
+| Poluentes | CO | THC (a) | NMHC (a) | NOx | THC + NOx (b) | Matéria Particulada (PM, sigla inglesa) | Número de partículas (PN, sigla inglesa) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| (mg/km) | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (#.1011/km) |  |
-| Valores mais elevados [(1)](http://publications.europa.eu/resource/cellar/521eb5a6-46c0-11e9-a8ed-01aa75ed71a1.0018.03/DOC_1#E0030) |  |  |  |  |  |  |  |
-| (1) Para cada poluente relativamente a todos os resultados dos ensaios de VH, VL (se aplicável) e VM (se aplicável) |  |  |  |  |  |  |  |
-
-2.2. Ensaio do tipo 2 (a)
+| (mg/km) | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (mg/km) | (#.10^11^/km) |  |
+| Valores máximos [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0044) |  |  |  |  |  |  |  |
+| (^1^) Indicar para cada poluente o valor máximo entre os resultados médios dos ensaios dos VH, VL (se aplicável) e VM (se aplicável). |  |  |  |  |  |  |  |
 
 Estão incluídos os dados de emissões necessários à realização dos ensaios relativos à inspeção técnica
 
-| Ensaio | CO (% vol) | Lambda [()](http://publications.europa.eu/resource/cellar/521eb5a6-46c0-11e9-a8ed-01aa75ed71a1.0018.03/DOC_1#E0031) | Velocidade do motor (min–1) | Temperatura do óleo (°C) |
+| Ensaio | CO (% vol) | Lambda [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0045) | Velocidade de rotação do motor (mín.–^1^) | Temperatura do óleo (°C) |
 | --- | --- | --- | --- | --- |
-| Marcha lenta sem carga |  | — |  |  |
-| Velocidade elevada de marcha lenta sem carga |  |  |  |  |
-| (1) Riscar o que não interessa (há casos em que nada precisa de ser suprimido, quando for aplicável mais de uma entrada) |  |  |  |  |
-
-2.3. Ensaio do tipo 3 (a)
+| Em regime de rotação em vazio |  | — |  |  |
+| Em regime de rotação à velocidade máxima em vazio |  |  |  |  |
+| (^1^) Riscar o que não interessa (há casos em que nada precisa de ser suprimido, quando for aplicável mais de uma entrada). |  |  |  |  |
 
 Controlo das emissões de gases do cárter para a atmosfera: nenhum
-
-2.4. Ensaio do tipo 4 (a)
 
 | Identificador da família | : |  |
 | --- | --- | --- |
 | Ver relatório(s) | : |  |
 
-2.5. Ensaio do tipo 5
-
 | Identificador da família | : |  |
 | --- | --- | --- |
 | Ver relatório(s) da família de durabilidade | : |  |
-| Ciclo do tipo 1/I para ensaios das emissões-critérios | : | anexo XXI, subanexo 4 ou Regulamento n.o 83 da UNECE [(1)](http://publications.europa.eu/resource/cellar/521eb5a6-46c0-11e9-a8ed-01aa75ed71a1.0018.03/DOC_1#E0032) |
-| (1) Indicar conforme aplicável |  |  |
-
-2.6. Ensaio RDE
+| Ciclo do tipo 1/I para ensaios das emissões-critérios | : | Em conformidade com o anexo B4 do Regulamento n.º 154 da ONU ou Regulamento n.º 83 da UNECE [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0046) |
+| (^1^) Indicar conforme aplicável. |  |  |
 
 | Número da família RDE | : | MSxxxx |
 | --- | --- | --- |
 | Ver relatório(s) da família | : |  |
 
-2.7. Ensaio do tipo 6 (a)
-
 | Identificador da família |  |  |
 | --- | --- | --- |
 | Data dos ensaios | : | (dia/mês/ano) |
 | Local dos ensaios | : |  |
-| Método de regulação do banco dinamométrico | : | desaceleração em roda livre (referência da resistência ao avanço em estrada) |
+| Método de regulação do banco dinamométrico | : | modo de desaceleração em roda livre (referência da resistência ao avanço em estrada) |
 | Massa de inércia (kg) | : |  |
-| Se houver desvio relativamente ao veículo do ensaio de tipo 1 | : |  |
+| Se houver desvio relativamente ao veículo do ensaio do tipo 1 | : |  |
 | Pneus | : |  |
 | Marca | : |  |
 | Tipo | : |  |
@@ -822,165 +600,32 @@ Controlo das emissões de gases do cárter para a atmosfera: nenhum
 | Média |  |  |  |
 | Limite |  |  |  |
 
-2.8. Sistema de diagnóstico a bordo
-
 | Identificador da família | : |  |
 | --- | --- | --- |
 | Ver relatório(s) da família | : |  |
 
-2.9. Ensaio de opacidade dos fumos (b)
-
-2.9.1. ENSAIO A VELOCIDADES ESTABILIZADAS
-
 | Ver relatório(s) da família | : |  |
 | --- | --- | --- |
 
-2.9.2. ENSAIO DE ACELERAÇÃO LIVRE
-
-| Valor de absorção medido (m–1) | : |  |
+| Valor de absorção medido (m–^1^) | : |  |
 | --- | --- | --- |
-| Valor de absorção corrigido (m–1) | : |  |
-
-2.10. Potência do motor
+| Valor de absorção corrigido (m–^1^) | : |  |
 
 | Ver relatório(s) ou número de homologação | : |  |
 | --- | --- | --- |
 
-2.11. INFORMAÇÕES RELATIVAS À TEMPERATURA DO VEÍCULO ALTO (VH)
-
-| Arrefecimento do veículo na abordagem mais desfavorável | : | sim/não [(1)](http://publications.europa.eu/resource/cellar/521eb5a6-46c0-11e9-a8ed-01aa75ed71a1.0018.03/DOC_1#E0033) |
+| Abordagem mais desfavorável relativamente ao isolamento do veículo | : | sim/não [(^1^)](http://publications.europa.eu/resource/cellar/6fdb9c69-d659-11ed-a05c-01aa75ed71a1.0015.02/DOC_1#E0047) |
 | --- | --- | --- |
-| Família ATCT composta por uma única família de interpolação | : | sim/não [(1)](http://publications.europa.eu/resource/cellar/521eb5a6-46c0-11e9-a8ed-01aa75ed71a1.0018.03/DOC_1#E0033) |
-| Temperatura do líquido de arrefecimento do motor no final do tempo de impregnação (°C) | : |  |
-| Temperatura média da zona de impregnação das últimas três horas (°C) | : |  |
+| Arrefecimento do veículo na abordagem mais desfavorável | : | sim/não (^10^) |
+| Família ATCT composta por uma única família de interpolação | : | sim/não (^10^) |
+| Temperatura do fluido de arrefecimento do motor no final do tempo de impregnação (°C) | : |  |
+| Temperatura média da zona de impregnação das últimas 3 horas (°C) | : |  |
 | Diferença entre a temperatura final do fluido de arrefecimento do motor e a temperatura média da zona de impregnação das últimas 3 horas ΔT_ATCT (°C) | : |  |
 | Tempo mínimo de impregnação tsoak_ATCT (s) | : |  |
 | Localização do sensor de temperatura | : |  |
-| Temperatura do motor medida | : | óleo/fluido de arrefecimento |
-| (1) Se «sim», não se aplicam as seis últimas linhas. |  |  |
+| Temperatura medida do motor | : | óleo/fluido de arrefecimento |
+| (^1^) Se «sim», não se aplicam as seis últimas linhas. |  |  |
 
-Anexos do relatório de ensaio
-
-(não aplicável ao ensaio ATCT e aos PEV),
-
-1. Todos os dados da ferramenta de correlação enumerados no anexo I, ponto 2.4, dos Regulamentos (UE) 2017/1152 e (UE) 2017/1153 (Regulamentos de Correlação);
-
-e
-
-Referência do processo original: …
-
-2. Ficheiro de correlação completo mencionado no anexo I, ponto 3.1.1.2, dos Regulamentos de Execução (UE) 2017/1152 e (UE) 2017/1153:
-
-3. MCI puros e NOVC-HEV
-
-| Resultados da correlação NEDC | Veículo alto | Veículo baixo |  |  |
-| --- | --- | --- | --- | --- |
-| Valor declarado NEDC CO2 | xxx,xx | xxx,xx |  |  |
-| Resultado CO2 de CO2MPAS (incluindo Ki) | xxx,xx | xxx,xx |  |  |
-| Resultado CO2 de ensaio duplo ou ensaio de triagem (incluindo Ki) | xxx,xx | xxx,xx |  |  |
-| Número de identificação (hash code) |  |  |  |  |
-| Decisão da triagem |  |  |  |  |
-| Fator de desvio (valor ou não aplicável) |  |  |  |  |
-| Fator de verificação (0/1/não aplicável) |  |  |  |  |
-| Valor declarado confirmado por (CO2MPAS/ensaio duplo) |  |  |  |  |
-| Resultado CO2 de CO2MPAS (excluindo Ki) | urbano |  |  |  |
-| extraurbano |  |  |  |  |
-| combinado |  |  |  |  |
-| Resultados das medições físicas |  |  |  |  |
-| Data do(s) ensaio(s) | Ensaio 1 | dd/mm/aaaa | dd/mm/aaaa |  |
-| Ensaio 2 |  |  |  |  |
-| Ensaio 3 |  |  |  |  |
-| Emissões mássicas de CO2 combinadas | Ensaio 1 | urbano | xxx,xxx | xxx,xxx |
-| extraurbano | xxx,xxx | xxx,xxx |  |  |
-| combinado | xxx,xxx | xxx,xxx |  |  |
-| Ensaio 2 | urbano |  |  |  |
-| extraurbano |  |  |  |  |
-| combinado |  |  |  |  |
-| Ensaio 3 | urbano |  |  |  |
-| extraurbano |  |  |  |  |
-| combinado |  |  |  |  |
-| Ki CO2 | 1,xxxx |  |  |  |
-| Emissões de CO2 combinadas, incluindo Ki | Média | combinado |  |  |
-| Comparação com o valor declarado (média declarada)/declarado % |  |  |  |  |
-| Valores de resistência ao avanço em estrada para ensaios |  |  |  |  |
-| f0 (N) | x,x | x,x |  |  |
-| f1 (N/(km/h)) | x,xxx | x,xxx |  |  |
-| f2 (N/(km/h)2) | x,xxxxx | x,xxxxx |  |  |
-| classe de inércia (kg) |  |  |  |  |
-| Resultados finais |  |  |  |  |
-| NEDC CO2 [g/km] | urbano | xxx,xx | xxx,xx |  |
-| extraurbano | xxx,xx | xxx,xx |  |  |
-| combinado | xxx,xx | xxx,xx |  |  |
-| NEDC FC [l/100 km] | urbano | x,xxx | x,xxx |  |
-| extraurbano | x,xxx | x,xxx |  |  |
-| combinado | x,xxx | x,xxx |  |  |
-
-4. Resultados do ensaio para OVC-HEV
-
-4.1. Veículo alto
-
-4.1.1. Emissões mássicas de CO2 para OVC-HEV
-
-Emissões de CO2 (g/km) Combinado (incluindo Ki)
-
-Ki CO2 1,xxxx
-
-MCO2,NEDC_H,test,condition A
-
-MCO2,NEDC_H,test,condition B
-
-MCO2,NEDC_H,test,weighted
-
-4.1.2. Consumo de energia elétrica para OVC-HEV
-
-Consumo de energia elétrica (Wh/km) Combinado
-
-CENEDC_H,test,condition A
-
-CENEDC_H,test,condition B
-
-CENEDC_H,test,weighted
-
-4.1.3. Consumo de combustível (l/100 km)
-
-Consumo de combustível (FC) (l/100 km) Combinado
-
-FCNEDC_L,test,condition A
-
-FCNEDC_L,test,condition B
-
-FCNEDC_L,test,weighted
-
-4.2. Veículo baixo (se aplicável)
-
-4.2.1. Emissões mássicas de CO2 para OVC-HEV
-
-Emissões de CO2 (g/km) Combinado (incluindo Ki)
-
-Ki CO2 1,xxxx
-
-MCO2,NEDC_L,test,condition A
-
-MCO2,NEDC_L,test,condition B
-
-MCO2,NEDC_L,test,weighted
-
-4.2.2. Consumo de energia elétrica para OVC-HEV
-
-Consumo de energia elétrica (Wh/km) Combinado
-
-CENEDC_L,test,condition A
-
-CENEDC_L,test,condition B
-
-CENEDC_L,test,weighted
-
-4.2.3. Consumo de combustível (l/100 km)
-
-Consumo de combustível (l/100 km) Combinado
-
-FCNEDC_L,test,condition A
-
-FCNEDC_L,test,condition B
-
-FCNEDC_L,test,weighted
+| Identificador da família | : |  |
+| --- | --- | --- |
+| Ver relatório(s) da família | : |  |

@@ -1,0 +1,9 @@
+#### 3.1. Requisitos de conformidade
+
+No que se refere aos modelos de veículos homologados em conformidade com o presente anexo, os resultados finais das emissões RDE calculados de acordo com o presente anexo em qualquer eventual ensaio RDE realizado em conformidade com os requisitos do presente anexo, não devem ser superiores a nenhum dos limites de emissões Euro 6 pertinentes estabelecidos no quadro 2 do anexo I do Regulamento (CE) n.º 715/2007. O fabricante deve confirmar o cumprimento do presente regulamento, mediante o preenchimento do certificado de conformidade RDE estabelecido no apêndice 12.
+
+O fabricante pode declarar a conformidade com limites de emissões mais baixos ao declarar valores mais baixos chamados «valores máximos RDE», quer para NOx ou para PN ou ambos, no certificado de conformidade RDE do fabricante que se encontra no apêndice 12 e no certificado de conformidade para cada veículo. Estes valores máximos RDE devem ser utilizados para verificar a conformidade dos veículos se aplicável, incluindo nos ensaios realizados durante a conformidade em circulação e a fiscalização de mercado.
+
+O desempenho RDE deve ser demonstrado através da realização dos ensaios de estrada necessários na família de ensaio PEMS que obedeçam aos padrões de condução, às condições e com as cargas úteis normais. Os ensaios necessários devem ser representativos dos veículos em funcionamento nos respetivos percursos em condições reais de circulação e com a sua carga normal. Os requisitos dos limites de emissões devem ser cumpridos na circulação em meio urbano e no percurso PEMS completo.
+
+Os ensaios RDE exigidos pelo presente anexo conferem uma presunção de conformidade. A presunção de conformidade pode ser reavaliada através de outros ensaios RDE. A verificação do cumprimento deve ser feita de acordo com as regras de conformidade em circulação.
