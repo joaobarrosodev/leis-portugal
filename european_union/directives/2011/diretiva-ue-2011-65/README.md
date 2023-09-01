@@ -32,3 +32,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-07-01 | DIRETIVA DELEGADA (UE) 2021/884 |
 | 2022-10-01 | DIRETIVA DELEGADA (UE) 2022/274 e mais 11 atos |
 | 2023-03-01 | DIRETIVA DELEGADA (UE) 2022/1631 e mais 1 ato |
+| 2023-09-01 | DIRETIVA DELEGADA (UE) 2023/171 |
