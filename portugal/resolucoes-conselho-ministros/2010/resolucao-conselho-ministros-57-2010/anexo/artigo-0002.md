@@ -31,3 +31,5 @@ g) Assegurar a informação, sensibilização, formação e participação da so
 h) Garantir a participação activa na gestão do Parque Natural das Serras de Aire e Candeeiros de todas as entidades relevantes, públicas e privadas, em estreita colaboração com as populações locais.
 
 4 - Os objectivos do correcto ordenamento do Parque Natural das Serras de Aire e Candeeiros são alcançados através da concretização das medidas expressas no programa de execução que acompanha o presente Plano de Ordenamento.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02

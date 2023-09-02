@@ -11,3 +11,5 @@ a) A manutenção ou recuperação do estado de conservação favorável dos hab
 b) A conservação do património geológico;
 
 c) A conservação dos traços significativos ou característicos da paisagem, resultante da sua configuração natural e da intervenção humana.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02

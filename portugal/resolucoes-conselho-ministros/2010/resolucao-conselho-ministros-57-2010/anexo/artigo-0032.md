@@ -41,3 +41,5 @@ b) A proibição de escombros com altura superior a 3 m, em relação à cota m�
 c) As pargas resultantes da decapagem dos solos devem ser depositadas nas zonas de defesa, onde não exista vegetação ou em que esta esteja bastante danificada, devendo essas pargas ser alvo de tratamento adequado de forma a manter a qualidade do solo, nomeadamente através de uma sementeira de cobertura.
 
 13 - O encerramento das explorações de massas minerais determina a remoção das instalações de quebra, britagem e classificação de pedra, dos anexos de pedreira e demais infra-estruturas associadas, incluindo as linhas eléctricas aéreas e instalações lava-rodas, excepto se outra solução se encontrar prevista no plano ambiental e de recuperação paisagística aprovado.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02

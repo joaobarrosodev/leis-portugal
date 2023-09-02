@@ -27,3 +27,5 @@ e) São condicionadas todas as actividades agrícolas, bem como todas as situaç
 5 - Nas áreas de protecção parcial tipo ii e nas áreas de protecção complementar tipo i são condicionadas todas as actividades agrícolas, bem como todas as situações que originam alteração do uso do solo ou que conduzam a uma intensificação de culturas em áreas superiores a 1 ha.
 
 6 - Nas áreas de protecção complementar tipo ii são condicionadas todas as actividades agrícolas, bem como todas as situações que originam alteração do uso do solo ou que conduzam a uma intensificação de culturas em áreas superiores a 2 ha.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02

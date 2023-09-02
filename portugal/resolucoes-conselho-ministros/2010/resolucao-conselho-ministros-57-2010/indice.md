@@ -2,7 +2,13 @@
 
 [Diploma](preambulo.md)
 
+## Anexo — Regulamento do Plano de Ordenamento do Parque Natural das Serras de Aire e Candeeiros
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02
 
 [Artigo 1.º — Natureza jurídica e âmbito](anexo/artigo-0001.md)
 
@@ -18,6 +24,8 @@
 
 ### Capítulo II — Disposições comuns
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02
+
 [Artigo 7.º — Acções e actividades a promover](anexo/artigo-0007.md)
 
 [Artigo 8.º — Actos e actividades interditos](anexo/artigo-0008.md)
@@ -26,7 +34,11 @@
 
 ### Capítulo III — Áreas sujeitas a regimes de protecção
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02
+
 #### Secção I — Âmbito e tipologias
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02
 
 [Artigo 10.º — Âmbito](anexo/artigo-0010.md)
 
@@ -34,9 +46,15 @@
 
 #### Secção II — Zonamento
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02
+
 ##### Subsecção I — Áreas de protecção parcial
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02
+
 ##### Divisão I — Áreas de protecção parcial do tipo i
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02
 
 [Artigo 12.º — Âmbito e objectivos](anexo/artigo-0012.md)
 
@@ -44,13 +62,19 @@
 
 ##### Divisão II — Áreas de protecção parcial do tipo ii
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02
+
 [Artigo 14.º — Âmbito e objectivos](anexo/artigo-0014.md)
 
 [Artigo 15.º — Disposições específicas das áreas de protecção parcial do tipo ii](anexo/artigo-0015.md)
 
 ##### Subsecção II — Áreas de protecção complementar
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02
+
 ##### Divisão I — Áreas de protecção complementar do tipo i
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02
 
 [Artigo 16.º — Âmbito e objectivos](anexo/artigo-0016.md)
 
@@ -58,11 +82,15 @@
 
 ##### Divisão II — Áreas de protecção complementar do tipo ii
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02
+
 [Artigo 18.º — Âmbito e objectivos](anexo/artigo-0018.md)
 
 [Artigo 19.º — Disposições específicas das áreas de protecção complementar do tipo ii](anexo/artigo-0019.md)
 
 ### Capítulo IV — Áreas de intervenção específica
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02
 
 [Artigo 20.º — Âmbito e objectivos](anexo/artigo-0020.md)
 
@@ -76,9 +104,13 @@
 
 ### Capítulo V — Áreas não abrangidas por regimes de protecção
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02
+
 [Artigo 25.º — Regime aplicável](anexo/artigo-0025.md)
 
 ### Capítulo VI — Usos e actividades
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02
 
 [Artigo 26.º — Princípios orientadores](anexo/artigo-0026.md)
 
@@ -100,11 +132,15 @@
 
 ### Capítulo VII — Regime sancionatório
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02
+
 [Artigo 35.º — Fiscalização](anexo/artigo-0035.md)
 
 [Artigo 36.º — Contra-ordenações e medidas de tutela](anexo/artigo-0036.md)
 
 ### Capítulo VIII — Disposições finais e transitórias
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02
 
 [Artigo 37.º — Autorizações e pareceres](anexo/artigo-0037.md)
 

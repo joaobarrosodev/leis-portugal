@@ -33,3 +33,5 @@ o) A educação ambiental, divulgação e reconhecimento dos valores naturais e 
 p) As acções de informação e formação com os intervenientes no território, criando condições para o desenvolvimento de uma gestão participada;
 
 q) A investigação científica e a monitorização dos habitats, espécies e processos hidrológicos, geológicos, ecológicos e socioeconómicos mais relevantes no contexto do Parque Natural das Serras de Aire e Candeeiros.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02

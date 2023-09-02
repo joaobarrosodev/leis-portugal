@@ -27,3 +27,5 @@ b) Nas áreas de especial interesse para a fauna.
 11 - Os planos de gestão e planos de ordenamento e exploração cinegética devem estabelecer um contingente limitado de caçadores por jornada de caça, com base na razão de um caçador por cada 30 ha de terreno cinegético.
 
 12 - A instalação de campos de treino de caça carece de autorização do ICNB, I. P., sendo interdita a prática de exercício de tiro nos mesmos.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02

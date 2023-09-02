@@ -49,3 +49,5 @@ x) «Reintrodução», a libertação de exemplares de uma espécie numa área q
 z) «Repovoamento», a disseminação ou libertação num determinado território de um ou mais espécimes de uma espécie indígena ou de uma espécie não indígena aí previamente introduzida;
 
 aa) «Turismo de natureza», o produto turístico integrado e diversificado que promove a descoberta, contemplação e fruição do património natural, arquitectónico, paisagístico e cultural, composto pelos empreendimentos turísticos, actividades de turismo de natureza e actividades de desporto de natureza, reconhecidas como tal pelo ICNB, I. P., no quadro da legislação em vigor e prestado em áreas classificadas.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02

@@ -15,3 +15,5 @@
 7 - As autorizações e pareceres emitidos pelo ICNB, I. P., ao abrigo do presente Regulamento, caducam decorridos dois anos após a data da sua emissão.
 
 8 - São nulos os actos praticados em violação do presente Regulamento.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02

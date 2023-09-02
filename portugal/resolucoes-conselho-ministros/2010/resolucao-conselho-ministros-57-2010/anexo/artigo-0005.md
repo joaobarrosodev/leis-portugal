@@ -43,3 +43,5 @@ r) Sítio de interesse comunitário - serras de Aire e Candeeiros (PTCON0015).
 3 - Nas áreas objecto de servidões administrativas ou restrições de utilidade pública, os usos e construções que venham a ter parecer favorável das entidades competentes, nos termos da legislação aplicável, não dispensam o cumprimento das regras constantes do presente Regulamento.
 
 4 - A representação cartográfica da área abrangida pela alínea n) do n.º 1, relativa à rede ferroviária de alta velocidade, corresponde ao estabelecido pelo Decreto n.º 7/2008, de 27 de Março, prorrogado pela Resolução do Conselho de Ministros n.º 31/2010, de 15 de Abril.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02

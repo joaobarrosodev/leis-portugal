@@ -21,3 +21,5 @@ b) A realização de obras de ampliação, alteração e reconstrução das edif
 3 - A ampliação de explorações de extracção de massas minerais nas áreas de protecção parcial de tipo ii deve obedecer ao disposto no artigo 32.º
 
 4 - A instalação de infra-estruturas de aproveitamento energético, designadamente de parques eólicos, apenas pode ser autorizada pelo ICNB, I. P., em áreas de explorações de extracção de massas minerais não licenciadas, ou numa faixa de 100 m em seu redor, ou que não se encontrem recuperadas.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02

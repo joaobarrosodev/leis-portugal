@@ -13,3 +13,5 @@ a) Construções amovíveis ou ligeiras de apoio à agricultura nos termos defin
 b) A realização de obras de ampliação, alteração e reconstrução das edificações existentes nos termos definidos no n.º 4 do artigo 31.º
 
 3 - A instalação e a ampliação de explorações de extracção de massas minerais nas áreas de protecção complementar do tipo i deve obedecer ao disposto no artigo 32.º
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02

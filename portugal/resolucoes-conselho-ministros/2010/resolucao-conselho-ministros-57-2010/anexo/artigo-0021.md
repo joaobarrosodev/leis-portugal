@@ -47,3 +47,5 @@ a) A actividade cinegética;
 b) A construção de vedações rematadas no topo com arame farpado.
 
 5 - Nos terrenos cinegéticos ordenados incluídos nas áreas de especial interesse para a fauna, o exercício da actividade cinegética pode manter-se até ao final do período de concessão ou transferência de gestão que se encontre previsto à data de entrada em vigor do presente Regulamento.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02

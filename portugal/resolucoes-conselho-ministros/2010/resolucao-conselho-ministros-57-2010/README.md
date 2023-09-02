@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-08-12 | Resolução do Conselho de Ministros n.º 57/2010 |
+| 2023-09-02 | Resolução do Conselho de Ministros n.º 104/2023 |

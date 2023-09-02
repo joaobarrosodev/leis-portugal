@@ -53,3 +53,5 @@ e) Só pode haver um pedido de ampliação durante o período de vigência do Pl
 7 - Nas áreas de protecção parcial do tipo ii e nas áreas de protecção complementar do tipo i a área de implantação das construções amovíveis ou ligeiras de apoio à agricultura não pode exceder 12 m2.
 
 > Nota: [Resolução do Conselho de Ministros n.º 57/2019 - Diário da República n.º 56/2019, Série I de 2019-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/57-2019-121313003) suspende, pelo prazo de dois anos, a partir de 21.03.2019, o n.º 6 do presente artigo, nas áreas delimitadas de forma genérica, nas plantas constantes do anexo deste último diploma.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02

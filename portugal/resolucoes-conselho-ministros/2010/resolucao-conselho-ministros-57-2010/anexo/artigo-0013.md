@@ -35,3 +35,5 @@ a) A construção de redis e vedações com malha inferior à rede ovelheira;
 b) A realização de obras de ampliação, alteração e reconstrução das edificações existentes nos termos definidos no n.º 4 do artigo 31.º
 
 > Nota: [Resolução do Conselho de Ministros n.º 57/2019 - Diário da República n.º 56/2019, Série I de 2019-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/57-2019-121313003) suspende, pelo prazo de dois anos, a partir de 21.03.2019, a h) do n.º 1 do presente artigo, nas áreas delimitadas de forma genérica, nas plantas constantes do anexo deste último diploma.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02

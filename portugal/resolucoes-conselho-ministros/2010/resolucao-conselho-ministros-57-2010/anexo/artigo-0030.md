@@ -21,3 +21,5 @@ c) Parques de campismo e de caravanismo.
 a) A partir de 4 veículos motorizados participantes, até ao máximo de 20;
 
 b) Quando realizada em áreas de protecção parcial i, o período do ano em que as actividades podem ocorrer é de Julho a Janeiro, excepto nas estradas asfaltadas.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02

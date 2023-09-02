@@ -13,3 +13,5 @@ b) Integrar áreas de transição ou amortecimento de impactes necessárias às 
 c) Salvaguardar a diversidade biológica e integridade paisagística das zonas agrícolas pelo carácter específico que as mesmas assumem na paisagem cársica que caracteriza o Parque Natural das Serras de Aire e de Candeeiros;
 
 d) Preservar a qualidade dos recursos hídricos subterrâneos através do condicionamento das actividades agrícolas e agro-pecuárias passíveis de contribuírem, directa ou indirectamente, para a perda de qualidade dos mesmos.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02

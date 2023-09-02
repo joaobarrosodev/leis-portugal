@@ -85,3 +85,5 @@ c) A realização de exercícios militares.
 7 - O ICNB, I. P., pode fazer depender de uma análise de incidências ambientais a emissão de autorização ou parecer para a prática dos actos e actividades indicados nos n.os 1 e 2 do presente artigo, no n.º 2 do artigo 13.º, nos n.os 2 e 3 do artigo 15.º e nos n.os 2 e 3 do artigo 17.º do presente Regulamento.
 
 > Nota: [Resolução do Conselho de Ministros n.º 57/2019 - Diário da República n.º 56/2019, Série I de 2019-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/57-2019-121313003) suspende, pelo prazo de dois anos, a partir de 21.03.2019, a al. d) do n.º 1 do presente artigo, nas áreas delimitadas de forma genérica, nas plantas constantes do anexo deste último diploma.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 104/2023 - Diário da República n.º 170/2023, Série I de 2023-09-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2023-221148610), em vigor a partir de 2023-09-02
