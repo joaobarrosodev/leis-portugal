@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-05-04 | Decreto-Lei n.º 118/79 |
+| 2023-09-02 | Decreto-Lei n.º 76/2023 |
