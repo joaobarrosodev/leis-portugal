@@ -9,3 +9,5 @@ b) Categoria B, as restantes.
 2 - As ações da categoria A só são suscetíveis de apreensão judicial ou oneração a favor de pessoas coletivas de direito público.
 
 3 - As ações são sempre nominativas.
+
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03

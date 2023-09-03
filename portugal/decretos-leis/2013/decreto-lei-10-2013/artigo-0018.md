@@ -9,3 +9,5 @@
 4 - Em segunda convocação, a assembleia pode deliberar seja qual for o número de acionistas presentes ou representados.
 
 5 - As assembleias gerais ou decisões do sócio único cuja autorização é requerida, nos termos e para os efeitos da presente disposição legal, estão sujeitas aos requisitos estabelecidos no respetivo contrato de sociedade e na legislação aplicável.
+
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03

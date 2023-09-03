@@ -5,3 +5,5 @@
 2 - Um clube desportivo que constitua uma sociedade para mais do que uma modalidade desportiva só pode ter uma única sociedade desportiva.
 
 3 - Um clube desportivo só pode dar origem a duas ou mais sociedades desportivas se cada uma delas tiver por objeto uma única modalidade desportiva.
+
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03

@@ -26,4 +26,6 @@ b) Redução, por um titular, da sua participação ou detenção de direitos de
 
 8 - O registo e publicidade das sociedades desportivas regem-se pelas disposições constantes da legislação aplicável às sociedades comerciais, devendo a conservatória do registo comercial, oficiosamente e a expensas daquelas, comunicar à entidade da administração pública com atribuições na área do desporto a sua constituição, os respetivos estatutos e suas alterações.
 
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 101/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/101-2017-108063582), em vigor a partir de 2017-09-02

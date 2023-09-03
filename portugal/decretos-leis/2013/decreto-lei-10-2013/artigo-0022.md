@@ -7,3 +7,5 @@
 3 - A transferência de passivos deve ser acompanhada de transferência de ativos, devidamente avaliados nos termos do número anterior, de valor, pelo menos, equivalente àqueles.
 
 4 - A transferência dos direitos e obrigações do clube fundador não depende de consentimento da contraparte, sendo a sociedade desportiva responsável perante os credores do clube pela diminuição da garantia patrimonial que vier a resultar da transferência, em seu favor, da posição contratual do clube em quaisquer contratos.
+
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03

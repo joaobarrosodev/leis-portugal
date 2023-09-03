@@ -4,6 +4,8 @@
 
 ### Capítulo I — Das sociedades desportivas em geral
 
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Sociedades desportivas](artigo-0002.md)
@@ -16,7 +18,11 @@
 
 ### Capítulo II — Regime jurídico
 
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03
+
 #### Secção I — Menções obrigatórias
+
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03
 
 [Artigo 6.º — Firma](artigo-0006.md)
 
@@ -27,6 +33,8 @@
 [Artigo 9.º — Realização do capital social](artigo-0009.md)
 
 #### Secção II — Participações sociais
+
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03
 
 [Artigo 10.º — Ações](artigo-0010.md)
 
@@ -40,11 +48,15 @@
 
 #### Secção III — Órgãos sociais
 
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03
+
 [Artigo 15.º — Administração da sociedade](artigo-0015.md)
 
 [Artigo 16.º — Incompatibilidades](artigo-0016.md)
 
 #### Secção IV — Funcionamento
+
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03
 
 [Artigo 17.º — Aumento de capital das SAD](artigo-0017.md)
 
@@ -54,6 +66,8 @@
 
 #### Secção V — Participação de entes públicos
 
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03
+
 [Artigo 20.º — Regiões Autónomas e associações de municípios](artigo-0020.md)
 
 [Capítulo III](capitulo-iii.md)
@@ -62,11 +76,17 @@
 
 ### Capítulo IV — Sociedades que resultem da personalização jurídica das equipas
 
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03
+
 #### Secção I — Constituição
+
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03
 
 [Artigo 22.º — Entradas em espécie](artigo-0022.md)
 
 #### Secção II — Direitos especiais e desportivos
+
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03
 
 [Artigo 23.º — Participação do clube fundador](artigo-0023.md)
 
@@ -74,21 +94,29 @@
 
 #### Secção III — Negócios sociais
 
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03
+
 [Artigo 25.º — Instalações desportivas](artigo-0025.md)
 
 [Artigo 26.º — Jogo do bingo e concessão da respetiva exploração](artigo-0026.md)
 
 #### Secção IV — Dissolução e liquidação
 
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03
+
 [Artigo 27.º — Destino do património](artigo-0027.md)
 
 ### Capítulo V — Disposições comuns às sociedades desportivas
+
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03
 
 [Artigo 28.º — Deveres de transparência](artigo-0028.md)
 
 [Artigo 29.º — Regime fiscal](artigo-0029.md)
 
 ### Capítulo VI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03
 
 [Artigo 30.º — Competições desportivas profissionais](artigo-0030.md)
 

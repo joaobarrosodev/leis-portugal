@@ -11,3 +11,5 @@ b) (euro) 200 000 ou (euro) 50 000, para as sociedades desportivas que participe
 3 - O capital social mínimo das sociedades que se constituam para participar noutras competições profissionais é de (euro) 250 000 ou (euro) 50 000, consoante adotem a forma de sociedade anónima desportiva ou de sociedade unipessoal por quotas desportiva.
 
 4 - Caso a sociedade tenha por objeto a prática de diversas modalidades, o seu capital mínimo tem de ser igual ao mínimo exigível para a modalidade praticada que requerer capital social mais elevado.
+
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03

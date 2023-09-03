@@ -7,3 +7,5 @@
 3 - A subscrição pelo público em geral pode ser feita em condições mais onerosas do que as estabelecidas para a subscrição por associados do clube em transformação ou fundador.
 
 4 - Nos aumentos do capital das sociedades desportivas unipessoais por quotas participa exclusivamente o sócio único, sem prejuízo do disposto no n.º 3 do artigo 11.º
+
+> Revogado pelo/a Artigo 51.º do/a [Lei n.º 39/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/lei/39-2023-216714697), em vigor a partir de 2023-09-03
