@@ -20,7 +20,7 @@ Destinatários
 
 A frequência do Centro é facultada, por ordem de prioridades:
 
-a) Aos empresários e trabalhadores das empresas associadas da ANIMEE e da ACIE, e, bem assim, através desta, às empresas associadas da AIP-CE;
+a) Aos empresários e trabalhadores das empresas associadas da ANIMEE;
 
 b) Aos candidatos às profissões que se enquadrem no âmbito do sector de actividade dos segundos outorgantes, nomeadamente aqueles que se encontrem na condição de desempregados com vista ao encaminhamento para formações que lhes permitam o ingresso rápido no mercado de trabalho;
 
@@ -39,5 +39,9 @@ V
 Sede e delegações
 
 O Centro tem a sua sede em Lisboa e pode criar as delegações que se mostrarem comprovadamente necessárias.
+
+> Alterado pelo/a Anexo I do/a [Portaria n.º 273/2023 - Diário da República n.º 171/2023, Série I de 2023-09-04](https://diariodarepublica.pt/dr/detalhe/portaria/273-2023-221225703), em vigor a partir de 2023-09-05, produz efeitos a partir de 2020-12-28
+
+> Retificado pelo/a [Declaração de Rectificação n.º 13/2011 - Diário da República n.º 97/2011, Série I de 2011-05-19](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-2011-287660), produz efeitos a partir de 2011-04-14
 
 > Alterado pelo/a Anexo I do/a [Portaria n.º 157/2011 - Diário da República n.º 73/2011, Série I de 2011-04-13](https://diariodarepublica.pt/dr/detalhe/portaria/157-2011-276803), em vigor a partir de 2011-04-14
