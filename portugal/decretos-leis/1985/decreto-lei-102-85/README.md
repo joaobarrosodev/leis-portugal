@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1985-04-10 | Decreto-Lei n.º 102/85 |
 | 1992-10-07 | Decreto-Lei n.º 203/92 |
+| 2023-09-05 | Decreto-Lei n.º 77/2023 |
