@@ -648,7 +648,25 @@
 
 [Artigo 244.º — Cargos e funções](anexo/artigo-0244.md)
 
-## Título IV — Praças da Marinha
+## Título IV — Praças
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 77/2023 - Diário da República n.º 171/2023, Série I de 2023-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2023-221225698), em vigor a partir de 2023-09-05
+
+### Capítulo I — Parte comum
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 77/2023 - Diário da República n.º 171/2023, Série I de 2023-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2023-221225698), em vigor a partir de 2023-09-05
+
+[Artigo 244.º-A — Alimentação da categoria](anexo/artigo-0244-a.md)
+
+[Artigo 244.º-B — Modalidades de promoção](anexo/artigo-0244-b.md)
+
+[Artigo 244.º-C — Tempos mínimos](anexo/artigo-0244-c.md)
+
+[Artigo 244.º-D — Ingresso em categorias superiores](anexo/artigo-0244-d.md)
+
+### Capítulo II — Da Marinha
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 77/2023 - Diário da República n.º 171/2023, Série I de 2023-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2023-221225698), em vigor a partir de 2023-09-05
 
 [Artigo 245.º — Classes e postos](anexo/artigo-0245.md)
 
@@ -666,11 +684,39 @@
 
 [Artigo 252.º — Formação militar](anexo/artigo-0252.md)
 
-[Artigo 253.º — Ingresso em categorias superiores](anexo/artigo-0253.md)
+### Capítulo III — Do Exército
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 77/2023 - Diário da República n.º 171/2023, Série I de 2023-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2023-221225698), em vigor a partir de 2023-09-05
+
+[Artigo 252.º-A — Ingresso na categoria](anexo/artigo-0252-a.md)
+
+[Artigo 252.º-B — Quadros especiais](anexo/artigo-0252-b.md)
+
+[Artigo 252.º-C — Caracterização funcional dos quadros especiais](anexo/artigo-0252-c.md)
+
+[Artigo 252.º-D — Cargos e funções](anexo/artigo-0252-d.md)
+
+[Artigo 252.º-E — Condições especiais de promoção](anexo/artigo-0252-e.md)
+
+### Capítulo IV — Da Força Aérea
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 77/2023 - Diário da República n.º 171/2023, Série I de 2023-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2023-221225698), em vigor a partir de 2023-09-05
+
+[Artigo 252.º-F — Ingresso na categoria](anexo/artigo-0252-f.md)
+
+[Artigo 252.º-G — Especialidades](anexo/artigo-0252-g.md)
+
+[Artigo 252.º-H — Caracterização funcional das especialidades](anexo/artigo-0252-h.md)
+
+[Artigo 252.º-I — Cargos e funções](anexo/artigo-0252-i.md)
+
+[Artigo 252.º-J — Condições especiais de promoção](anexo/artigo-0252-j.md)
 
 ## Livro III — Dos regimes de contrato e de voluntariado
 
 ## Título I — Parte comum
+
+[Artigo 253.º — Ingresso em categorias superiores](anexo/artigo-0253.md)
 
 [Artigo 254.º — Condições de admissão](anexo/artigo-0254.md)
 
@@ -722,6 +768,6 @@
 
 [Anexo II — (a que se referem os artigos 63.º, 207.º, 237.º e 251.º do Estatuto)](anexo-ii/anexo.md)
 
-[Anexo III — (a que se refere o artigo 63.º do Estatuto)](anexo-iii/anexo.md)
+[Anexo III — (a que se referem os artigos 63.º e 252.º-E do Estatuto)](anexo-iii/anexo.md)
 
-[Anexo IV — (a que se refere o artigo 63.º do Estatuto)](anexo-iv/anexo.md)
+[Anexo IV — (a que se referem os artigos 63.º e 252.º-J do Estatuto)](anexo-iv/anexo.md)

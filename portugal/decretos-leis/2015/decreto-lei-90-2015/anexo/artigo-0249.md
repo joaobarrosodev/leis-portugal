@@ -24,6 +24,8 @@ j) Efetuar as tarefas de arrumação, limpeza e pequenas conservações que lhes
 
 2 - Aos cabos podem ainda ser cometidas funções relativas à condução de pessoal e ao controlo de execução.
 
-3 - Aos militares com o posto de cabo-mor podem ser atribuídas, para além das funções previstas para as restantes praças, com exceção das previstas nas alíneas a), b) e j) do n.º 1, funções relativas à condução e coordenação de pessoal e organização e controlo da execução.
+3 - Aos militares com o posto de Cabo-Mor podem ser atribuídas funções relativas à organização e orientação da execução e desempenho do cargo de assessor do CEMA para a categoria de praças e apoio dos comandos para os assuntos que forem entendidos.
 
 4 - Os cargos e funções de cada posto são os previstos nos regulamentos internos e na estrutura orgânica onde as praças estiverem colocadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 77/2023 - Diário da República n.º 171/2023, Série I de 2023-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2023-221225698), em vigor a partir de 2023-09-05

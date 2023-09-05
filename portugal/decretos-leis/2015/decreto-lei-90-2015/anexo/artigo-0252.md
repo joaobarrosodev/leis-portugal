@@ -6,4 +6,6 @@
 
 3 - Os cursos que habilitam ao ingresso nas classes da categoria de praças são cursos ou estágios de formação ministrados na Escola de Tecnologias Navais, na Escola de Fuzileiros e na Escola de Mergulhadores.
 
-4 - A formação militar e técnica das praças pode ainda ser completada e melhorada de forma contínua através de ações formativas desenvolvidas nas unidades ou serviços onde se encontram colocadas.
+4 - A formação militar e técnica das praças pode ainda ser completada e melhorada de forma contínua através de ações formativas desenvolvidas nas unidades ou serviços onde se encontram colocadas, bem como nas restantes escolas e centros de formação do Sistema de Formação Profissional da Marinha.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 77/2023 - Diário da República n.º 171/2023, Série I de 2023-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2023-221225698), em vigor a partir de 2023-09-05

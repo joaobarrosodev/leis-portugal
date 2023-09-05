@@ -4,7 +4,7 @@ De acordo com a classe a que pertencem, incumbe, genericamente às praças:
 
 a) Da classe de administrativos, exercer funções no âmbito da execução e direção de tarefas integradas de âmbito logístico, financeiro, contabilístico, patrimonial e do secretariado, à exceção das relacionadas com munições, explosivos, pirotécnicos e material de saúde;
 
-b) Da classe de comunicações, exercer funções no âmbito da execução e direção da utilização e operação dos sistemas e equipamentos de comunicações;
+b) Da classe de comunicações, exercer funções no âmbito da execução e direção da utilização e operação dos sistemas e equipamentos de comunicações, incluindo equipamentos de criptografia;
 
 c) Da classe de eletromecânicos, exercer funções no âmbito da execução e direção das operações de utilização, condução e manutenção das instalações propulsoras dos navios e respetivos auxiliares, dos equipamentos respeitantes à produção e distribuição de energia elétrica e de outros sistemas e equipamentos associados;
 
@@ -23,3 +23,5 @@ i) Da classe de manobras, exercer funções no âmbito da execução e direção
 j) Da classe da taifa, exercer funções no âmbito da execução e direção de todas as tarefas relacionadas com o serviço do rancho, designadamente ao nível da preparação das mesas para refeição, serviço de mesa e de bar, culinária de sala, confeção de refeições tipo corrente, confeção de pão e pastelaria;
 
 k) Da classe de técnicos de armamento, exercer funções no âmbito da execução e direção das operações de conservação e manutenção dos sistemas de armas, nas vertentes mecânica, elétrica e hidráulica; execução e direção das operações de manuseamento e conservação de munições, paióis, pólvoras e explosivos e de utilização de equipamentos e sensores que se destinam à condução da navegação e governo do navio.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 77/2023 - Diário da República n.º 171/2023, Série I de 2023-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2023-221225698), em vigor a partir de 2023-09-05
