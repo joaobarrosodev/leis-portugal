@@ -206,7 +206,7 @@
 
 [Artigo 68.º — Efeitos da proibição e da suspensão do exercício de função](codigo-penal/artigo-0068.md)
 
-[Artigo 69.º — Proibição de conduzir veículos com motor](codigo-penal/artigo-0069.md)
+[Artigo 69.º — Proibição de conduzir veículos com motor e de pilotar aeronaves com ou sem motor](codigo-penal/artigo-0069.md)
 
 [Artigo 69.º-A — Declaração de indignidade sucessória](codigo-penal/artigo-0069-a.md)
 
@@ -332,7 +332,7 @@
 
 [Artigo 100.º — Interdição de actividades](codigo-penal/artigo-0100.md)
 
-[Artigo 101.º — Cassação do título e interdição da concessão do título de condução de veículo com motor](codigo-penal/artigo-0101.md)
+[Artigo 101.º — Cassação do título ou da licença e interdição da concessão do título de condução de veículo com motor ou do título ou licença de pilotagem de aeronaves com ou sem motor](codigo-penal/artigo-0101.md)
 
 [Artigo 102.º — Aplicação de regras de conduta](codigo-penal/artigo-0102.md)
 
@@ -492,11 +492,11 @@
 
 [Artigo 158.º — Sequestro](codigo-penal/artigo-0158.md)
 
+[Artigo 161.º — Rapto](codigo-penal/artigo-0161.md)
+
 [Artigo 159.º — Escravidão](codigo-penal/artigo-0159.md)
 
 [Artigo 160.º — Tráfico de pessoas](codigo-penal/artigo-0160.md)
-
-[Artigo 161.º — Rapto](codigo-penal/artigo-0161.md)
 
 [Artigo 162.º — Tomada de reféns](codigo-penal/artigo-0162.md)
 
@@ -833,6 +833,8 @@
 [Artigo 291.º — Condução perigosa de veículo rodoviário](codigo-penal/artigo-0291.md)
 
 [Artigo 292.º — Condução de veículo em estado de embriaguez ou sob a influência de estupefacientes ou substâncias psicotrópicas](codigo-penal/artigo-0292.md)
+
+[Artigo 292.º-A — Exercício de funções por pessoal crítico para a segurança da aviação civil em estado de embriaguez ou sob a influência de estupefacientes ou substâncias psicotrópicas](codigo-penal/artigo-0292-a.md)
 
 [Artigo 293.º — Lançamento de projéctil contra veículo](codigo-penal/artigo-0293.md)
 
