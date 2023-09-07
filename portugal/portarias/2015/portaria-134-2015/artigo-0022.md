@@ -14,9 +14,7 @@ iv) Detenham reconhecimento formal por parte do ICNF, I. P., ou comprovativo da 
 
 v) Abranjam as espécies florestais previstas nos PROF, bem como outras espécies florestais quando as características edafoclimáticas locais assim o justifiquem;
 
-vi) Apresentem PGF aprovado, em conformidade com os programas regionais de ordenamento florestal em vigor, ou comprovativo da sua entrega no ICNF, I. P., quando obrigatório por força do Decreto-Lei n.º 16/2009, de 14 de janeiro, na sua redação atual;
-
-vii) As ações de arborização e rearborização estejam autorizadas ou com comprovativo da apresentação do pedido de autorização, ou com comunicação prévia válida no âmbito do regime jurídico das ações de arborização e rearborização (RJAAR), estabelecido pelo Decreto-Lei n.º 96/2013, de 19 de julho, na sua redação atual;
+vi) Apresentem PGF aprovado, em conformidade com os Programas Regionais de Ordenamento Florestal em vigor, ou comprovativo da sua entrega no ICNF, I. P., quando obrigatório por força do Decreto-Lei n.º 16/2009, de 14 de janeiro, na sua redação atual, sem prejuízo do disposto no número seguinte;
 
 b) Agentes abióticos:
 
@@ -30,15 +28,21 @@ iv) Detenham reconhecimento formal por parte do ICNF, I. P., ou comprovativo da 
 
 v) Abranjam as espécies florestais previstas nos PROF, bem como outras espécies florestais quando as características edafoclimáticas locais assim o justifiquem;
 
-vi) Apresentem PGF aprovado, em conformidade com os programas regionais de ordenamento florestal em vigor, ou comprovativo da sua entrega no ICNF, I. P., quando obrigatório por força do Decreto-Lei n.º 16/2009, de 14 de janeiro, na sua redação atual;
+vi) Apresentem PGF aprovado, em conformidade com os Programas Regionais de Ordenamento Florestal em vigor, ou comprovativo da sua entrega no ICNF, I. P., quando obrigatório por força do Decreto-Lei n.º 16/2009, de 14 de janeiro, na sua redação atual, sem prejuízo do disposto no número seguinte;
 
 vii) As ações de arborização e rearborização estejam autorizadas ou com comprovativo da apresentação do pedido de autorização, ou com comunicação prévia válida no âmbito do regime jurídico das ações de arborização e rearborização (RJAAR), estabelecido pelo Decreto-Lei n.º 96/2013, de 19 de julho, na sua redação atual.
 
-2 - (Revogado.)
+2 - O critério de elegibilidade previsto na subalínea vi) da alínea a) e na subalínea vi) da alínea b) do número anterior pode ser cumprido por apresentação do comprovativo da entrega do PGF no ICNF, I. P., ou com análise da consonância das ações com os instrumentos de planeamento e gestão para espaços florestais, requerida nos termos de formulário próprio, disponível no sítio na Internet do ICNF, I. P.
 
-3 - (Revogado.)
+3 - Na situação prevista no número anterior, observa-se o seguinte:
+
+a) À data da submissão da candidatura, deve ser comprovada a apresentação do comprovativo da entrega do PGF no ICNF, I. P., ou a apresentação, em formulário próprio, do requerimento de análise da consonância das ações com os instrumentos de planeamento e gestão para espaços florestais, realizada pelo ICNF, I. P.;
+
+b) O PGF integra todos os elementos técnicos resultantes da análise realizada, devendo ser entregue o PGF aprovado até à data da apresentação do último pedido de pagamento.
 
 4 - Não são elegíveis os investimentos que sejam incompatíveis com os compromissos existentes, anuais ou plurianuais, no âmbito das MAA, MZD, RPB, RPA, ou outros a definir em OTE, incluindo pastagens em rede primária de faixas de gestão de combustível, localizados em superfícies que beneficiem de apoio agroambiental.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 277/2023 - Diário da República n.º 173/2023, Série I de 2023-09-06](https://diariodarepublica.pt/dr/detalhe/portaria/277-2023-221327587), em vigor a partir de 2023-09-07, produz efeitos a partir de 2023-05-31
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 156/2023 - Diário da República n.º 110/2023, Série I de 2023-06-07](https://diariodarepublica.pt/dr/detalhe/portaria/156-2023-214100365), em vigor a partir de 2023-06-08, produz efeitos a partir de 2023-05-31
 
