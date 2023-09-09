@@ -4,21 +4,21 @@
 
 2 - Os exames finais nacionais são realizados no ano terminal da respetiva disciplina nos termos seguintes:
 
-a) Disciplina de Português da componente de formação geral;
+a) Na disciplina de Português da componente de formação geral;
 
-b) Disciplina trienal da componente de formação específica do curso;
-
-c) Duas disciplinas bienais, podendo optar por uma das seguintes situações:
+b) Em duas disciplinas da componente de formação específica, podendo optar por uma das seguintes situações:
 
 i) Nas duas disciplinas bienais da componente de formação específica do curso;
 
-ii) Numa das disciplinas bienais da componente de formação específica do curso e na disciplina de Filosofia da componente de formação geral;
+ii) Na disciplina trienal e numa das disciplinas bienais da componente de formação específica do curso;
 
-iii) Na disciplina bienal da componente de formação específica do curso e na disciplina bienal da componente de formação específica objeto de permuta.
+iii) Numa das disciplinas, bienal ou trienal, da componente de formação específica do curso e na disciplina bienal da componente de formação específica objeto de permuta;
 
-3 - No ato de inscrição para a realização dos exames finais nacionais o aluno opta e regista as duas disciplinas bienais para efeitos de conclusão do curso, considerando as situações previstas no número anterior.
+iv) Numa das disciplinas, bienal ou trienal, da componente de formação específica do curso e na disciplina de Filosofia, da componente de formação geral.
 
-4 - As opções previstas na alínea c) do n.º 2 e no n.º 3 podem ser alteradas no próprio ano em que o aluno se inscreveu para a realização dos exames, mediante autorização do diretor da escola, e nos anos letivos seguintes, desde que o aluno ainda não tenha concluído nenhuma das disciplinas relativamente às quais pretende alterar a decisão de realização de exame final nacional.
+3 - No ato de inscrição para a realização dos exames finais nacionais o aluno opta e regista as disciplinas para efeitos de conclusão do curso, considerando as situações previstas na alínea b) do número anterior.
+
+4 - A opção prevista no número anterior pode ser alterada no próprio ano em que o aluno se inscreveu para a realização dos exames, mediante autorização do diretor da escola, e nos anos letivos seguintes, desde que o aluno ainda não tenha concluído nenhuma das disciplinas relativamente às quais pretende alterar a decisão de realização de exame final nacional.
 
 5 - Podem realizar exames finais nacionais os alunos autopropostos nos termos definidos no n.º 4 do artigo 26.º e os alunos internos nos termos definidos no número seguinte.
 
@@ -51,3 +51,5 @@ b) No ano letivo seguinte ao previsto na alínea anterior, na 1.ª e 2.ª fases.
 17 - As normas e os procedimentos a observar relativos à realização das provas de equivalência à frequência, incluindo a sua duração, são objeto do regulamento de provas e exames aprovado por despacho do membro do Governo responsável pela área da educação.
 
 > Nota: [Artigo 3.º, Portaria n.º 278/2023 - Diário da República n.º 175/2023, Série I de 2023-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/278-2023-221432123) A alteração ao presente artigo, aplica-se a partir do ano letivo de: a) 2023-2024, aos alunos que ingressaram no 10.º ano de escolaridade no ano letivo de 2022-2023 e que realizam exames finais nacionais no 11.º ano de escolaridade; b) 2024-2025, aos alunos que realizam exames finais nacionais no 12.º ano de escolaridade.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 278/2023 - Diário da República n.º 175/2023, Série I de 2023-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/278-2023-221432123), em vigor a partir de 2023-09-09

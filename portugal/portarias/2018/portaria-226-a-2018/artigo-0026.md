@@ -52,7 +52,7 @@ b) No ano escolar seguinte ao previsto na alínea anterior, na 1.ª e 2.ª fases
 
 14 - Não é permitida a realização de provas de equivalência à frequência para melhoria de classificação em disciplinas cuja aprovação foi obtida em sistemas de ensino estrangeiros.
 
-15 - Na disciplina bienal de Filosofia da componente de formação geral e nas disciplinas bienais da componente de formação específica, havendo oferta de exame final nacional, não há provas de equivalência à frequência, sendo estas substituídas pelos exames finais nacionais correspondentes.
+15 - Nas disciplinas bienais de Filosofia e de Inglês da componente de formação geral e nas disciplinas bienais da componente de formação específica, havendo oferta de exame final nacional, não há provas de equivalência à frequência, sendo estas substituídas pelos exames finais nacionais correspondentes.
 
 16 - A identificação das disciplinas em que existem provas de equivalência à frequência e as componentes que as constituem são as constantes do anexo VIII à presente portaria, da qual faz parte integrante.
 
@@ -61,3 +61,5 @@ b) No ano escolar seguinte ao previsto na alínea anterior, na 1.ª e 2.ª fases
 18 - As provas de equivalência à frequência realizam-se no período de tempo fixado no calendário de provas e exames.
 
 > Nota: [Artigo 3.º, Portaria n.º 278/2023 - Diário da República n.º 175/2023, Série I de 2023-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/278-2023-221432123) A alteração ao presente artigo, produz efeitos a partir do ano letivo de 2023-2024.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 278/2023 - Diário da República n.º 175/2023, Série I de 2023-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/278-2023-221432123), em vigor a partir de 2023-09-09

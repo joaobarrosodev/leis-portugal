@@ -30,7 +30,7 @@
 
 [Artigo 11.º — Português Língua Não Materna](artigo-0011.md)
 
-[Artigo 12.º — Língua materna de alunos de sistemas de ensino estrangeiros](artigo-0012.md)
+[Artigo 12.º — Língua materna e ou de escolarização de alunos de sistemas de ensino estrangeiros](artigo-0012.md)
 
 [Artigo 13.º — Educação bilingue](artigo-0013.md)
 
@@ -103,6 +103,8 @@
 [Artigo 40.º — Norma revogatória](artigo-0040.md)
 
 [Artigo 41.º — Produção de efeitos](artigo-0041.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — [a que se refere a alínea a) do n.º 1 do artigo 6.º]](anexo-i/anexo.md)
 
