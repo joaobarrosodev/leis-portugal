@@ -22,6 +22,8 @@
 
 [Artigo 7.º — Regulamentos de segurança e de utilização dos espaços de acesso público](artigo-0007.md)
 
+[Artigo 7.º-A — Regulamentos de funcionamento dos recintos desportivos de acesso público](artigo-0007-a.md)
+
 [Artigo 8.º — Deveres dos promotores, organizadores e proprietários](artigo-0008.md)
 
 [Artigo 9.º — Ações de prevenção socioeducativa](artigo-0009.md)
@@ -38,13 +40,13 @@
 
 [Artigo 12.º — Qualificação dos espectáculos](artigo-0012.md)
 
-[Artigo 13.º — Forças de segurança](artigo-0013.md)
+[Artigo 13.º — Segurança do espetáculo desportivo](artigo-0013.md)
 
 #### Secção III — Grupos organizados de adeptos
 
-[Artigo 14.º — Apoio a grupos organizados de adeptos](artigo-0014.md)
+[Artigo 14.º — Apoio a grupos organizados de adeptos e registo junto da Autoridade para a Prevenção e o Combate à Violência no Desporto](artigo-0014.md)
 
-[Artigo 15.º — Registo dos grupos organizados de adeptos](artigo-0015.md)
+[Artigo 15.º — Registo interno dos grupos organizados de adeptos](artigo-0015.md)
 
 [Artigo 16.º — Deslocação e acesso a recintos](artigo-0016.md)
 
@@ -72,6 +74,8 @@
 
 [Artigo 26.º — Emissão e venda de títulos de ingresso](artigo-0026.md)
 
+[Artigo 26.º-A — Tramitação desmaterializada](artigo-0026-a.md)
+
 ### Capítulo III — Regime sancionatório
 
 #### Secção I — Crimes
@@ -80,19 +84,25 @@
 
 [Artigo 28.º — Distribuição e venda irregulares de títulos de ingresso](artigo-0028.md)
 
+[Artigo 28.º-A — Outros crimes contra o património no âmbito de espetáculo desportivo ou de acontecimento relacionado com o fenómeno desportivo](artigo-0028-a.md)
+
 [Artigo 29.º — Dano qualificado no âmbito de espetáculo desportivo ou de acontecimento relacionado com o fenómeno desportivo](artigo-0029.md)
 
-[Artigo 30.º — Participação em rixa na deslocação para ou de espetáculo desportivo ou em acontecimento relacionado com o fenómeno desportivo](artigo-0030.md)
+[Artigo 30.º — Participação em rixa no âmbito de espetáculo desportivo ou em acontecimento relacionado com o fenómeno desportivo](artigo-0030.md)
 
 [Artigo 31.º — Arremesso de objectos ou de produtos líquidos](artigo-0031.md)
 
 [Artigo 32.º — Invasão da área do espectáculo desportivo](artigo-0032.md)
 
-[Artigo 33.º — Ofensas à integridade física](artigo-0033.md)
+[Artigo 33.º — Ofensas à integridade física no âmbito de espetáculo desportivo ou em acontecimento relacionado com o fenómeno desportivo](artigo-0033.md)
 
 [Artigo 34.º — Crimes contra agentes desportivos, responsáveis pela segurança e membros dos órgãos da comunicação social](artigo-0034.md)
 
-[Artigo 35.º — Pena acessória de interdição de acesso a recintos desportivos](artigo-0035.md)
+[Artigo 34.º-A — Apoio ilícito a grupos organizados de adeptos](artigo-0034-a.md)
+
+[Artigo 34.º-B — Responsabilidade penal das pessoas coletivas e entidades equiparadas](artigo-0034-b.md)
+
+[Artigo 35.º — Penas acessórias](artigo-0035.md)
 
 [Artigo 35.º-A — Contenção de adeptos considerados violentos](artigo-0035-a.md)
 
