@@ -1,14 +1,18 @@
 ###### Artigo 30.º — Suspensão do acesso a contas
 
-1. Um administrador pode suspender o acesso de um representante autorizado a qualquer conta ou verificador constante do registo ou a processos aos quais esse representante autorizado poderia normalmente ter acesso se tiver motivos razoáveis para crer que o representante autorizado:
+1.
+
+Um administrador pode suspender o acesso de um representante autorizado a qualquer conta ou verificador constante do registo ou a processos aos quais esse representante autorizado poderia normalmente ter acesso se tiver motivos razoáveis para crer que o representante autorizado:
 
 a) Tentou aceder a contas ou processos para os quais não está autorizado;
 
 b) Tentou repetidamente aceder a uma conta ou a um processo utilizando um nome de utilizador e uma senha incorretos; ou
 
-c) Tentou pôr em risco a segurança, a disponibilidade, a integridade ou a confidencialidade do Registo da União ou do DOUE, ou dos dados neles tratados ou armazenados.
+c) Tentou pôr em risco a segurança, a disponibilidade, a integridade ou a confidencialidade do Registo da União [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) —————**◄**, ou dos dados neles tratados ou armazenados.
 
-2. Um administrador pode suspender o acesso dos representantes autorizados a uma conta específica ou a um verificador se estiver preenchida uma das seguintes condições:
+2.
+
+Um administrador pode suspender o acesso dos representantes autorizados a uma conta específica ou a um verificador se estiver preenchida uma das seguintes condições:
 
 a) O titular da conta faleceu ou deixou de existir enquanto pessoa coletiva;
 
@@ -24,7 +28,9 @@ f) O titular da conta não manteve a conformidade com os requisitos fixados pelo
 
 g) O titular da conta não manteve a conformidade com os requisitos fixados pelo Estado-Membro de o titular da conta ter uma residência permanente ou estar registado no Estado-Membro do administrador da conta.
 
-3. Um administrador pode suspender o acesso de todos os representantes autorizados a uma conta específica ou a um verificador em qualquer um dos seguintes casos:
+3.
+
+Um administrador pode suspender o acesso de todos os representantes autorizados a uma conta específica ou a um verificador em qualquer um dos seguintes casos:
 
 a) Durante um período máximo de quatro semanas se o administrador tiver motivos razoáveis para crer que a conta foi ou irá ser utilizada para fins de fraude, branqueamento de capitais, financiamento do terrorismo, corrupção ou outros crimes graves. Nesse caso, as disposições do artigo 67.º serão aplicadas em conformidade. Mediante instruções da Unidade de Informação Financeira, o período pode ser prorrogado;
 

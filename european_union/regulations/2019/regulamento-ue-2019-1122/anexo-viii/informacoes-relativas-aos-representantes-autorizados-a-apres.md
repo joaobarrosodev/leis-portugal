@@ -4,7 +4,7 @@
 
 |  | A | B | C | D | E | F |
 | --- | --- | --- | --- | --- | --- | --- |
-| N.º | Dado da conta | Obrigatório ou facultativo? | Tipo de preenchimento | Pode ser atualizado? | A atualização requer aprovação pelo administrador? | Apresentado no sítio Web público do DOUE? |
+| N.º | Dado da conta | Obrigatório ou facultativo? | Tipo de preenchimento | Pode ser atualizado? | A atualização requer aprovação pelo administrador? | [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) Apresentado no sítio Web público?**◄** |
 | 1 | Nome próprio | O | Texto livre | Sim | Sim | Não |
 | 2 | Apelido | O | Texto livre | Sim | Sim | Não |
 | 3 | Título | F | Texto livre | Sim | Não | Não |

@@ -1,8 +1,8 @@
 #### I. Informações sobre o Registo da União relacionadas com o CELE
 
-1. O DOUE apresenta no seu sítio Web público as seguintes informações relativas a cada conta:
+1. [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) O Registo da União apresenta no seu sítio Web público as seguintes informações relativas a cada conta:**◄**
 
-a) Todas as informações indicadas como devendo ser «apresentadas no sítio Web público do DOUE» nos quadro III-I do anexo III, no quadro VI-I do anexo VI e no quadro VII-I do anexo VII;
+a) Todas as informações indicadas como devendo ser « [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) apresentadas no sítio Web públicoþ**◄**» nos quadro III-I do anexo III, no quadro VI-I do anexo VI e no quadro VII-I do anexo VII;
 
 b) As licenças de emissão atribuídas a titulares de contas individuais ao abrigo dos artigos 48.º e 50.º;
 
@@ -18,14 +18,14 @@ g) Um símbolo e uma declaração indicando se a instalação ou o operador de a
 
 | Linha n.º | Valor do estado de conformidade determinado de acordo com o artigo 33.º | As emissões verificadas relativas a todo o último ano estão registadas? | Símbolo | Declaração |
 | --- | --- | --- | --- | --- |
-| a apresentar no sítio Web público do DOUE |  |  |  |  |
+| [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) a apresentar no sítio Web público**◄** |  |  |  |  |
 | 1 | 0 ou qualquer número positivo | Sim | A | «O número de licenças de emissão devolvidas até 30 de abril é igual ou superior às emissões verificadas» |
 | 2 | Qualquer número negativo | Sim | B | «O número de licenças de emissão devolvidas até 30 de abril é inferior às emissões verificadas» |
 | 3 | Qualquer número | Não | C | «Até 30 de abril, não foram registadas as emissões verificadas relativas ao ano precedente» |
 | 4 | Qualquer número | Não (devido à suspensão do processo de devolução de licenças de emissão e/ou de atualização de emissões verificadas no registo do Estado-Membro) | X | «Não foi possível introduzir até 30 de abril as emissões verificadas e/ou a devolução de licenças, devido à suspensão do processo de devolução de licenças de emissão e/ou de atualização de emissões verificadas no registo do Estado-Membro» |
 | 5 | Qualquer número | Sim ou Não (mas subsequentemente atualizado pela autoridade competente) | * *[acrescentado ao símbolo inicial]* | «As emissões verificadas foram estimadas ou corrigidas pela autoridade competente» |
 
-2. O DOUE apresenta no seu sítio Web público as seguintes informações de caráter geral e atualiza-as todas as 24 horas:
+2. [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) O Registo da União apresenta no seu sítio Web público as seguintes informações de caráter geral e atualiza-as todas as 24 horas:**◄**
 
 a) A tabela nacional de atribuição de cada Estado-Membro, incluindo a indicação das eventuais alterações introduzidas na tabela em conformidade com o artigo 47.º;
 
@@ -35,7 +35,7 @@ c) O número total de licenças de emissão depositadas em todas as contas de ut
 
 d) As taxas cobradas pelos administradores nacionais ao abrigo do artigo 81.º.
 
-3. Em 30 de abril de cada ano, o DOUE apresenta no seu sítio Web público as seguintes informações de caráter geral:
+3. [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) Em 30 de abril de cada ano, o Registo da União apresenta no seu sítio Web público as seguintes informações de caráter geral:**◄**
 
 a) A soma das emissões verificadas registadas por cada Estado-Membro para o ano civil precedente como percentagem da soma das emissões verificadas do ano anterior a esse ano;
 
@@ -43,7 +43,7 @@ b) A percentagem respeitante a contas administradas por um determinado Estado-Me
 
 c) A percentagem respeitante a contas administradas por um determinado Estado-Membro, em número e volume, de todas as transferências de licenças de emissão e unidades de Quioto no ano civil precedente entre contas administradas por diferentes Estados-Membros.
 
-4. O DOUE apresenta no seu sítio Web público as seguintes informações sobre cada transação completada registada pelo DOUE até 30 de abril de determinado ano, no dia 1 de maio do terceiro ano subsequente:
+4. [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) O Registo da União apresenta no seu sítio Web público as seguintes informações sobre cada transação completada registada pelo Registo da União até 30 de abril de determinado ano, no dia 1 de maio do terceiro ano subsequente:**◄**
 
 a) Nome do titular e identificador da conta de origem da transferência;
 
@@ -57,7 +57,7 @@ e) Data e hora (Hora da Europa Central) em que a transação foi completada;
 
 f) Tipo de transação.
 
-5. Em 1 de maio de cada ano, são publicadas as seguintes informações relativas a acordos em vigor celebrados ao abrigo do artigo 25.º da Diretiva 2003/87/CE, registados pelo DOUE até 30 de abril:
+5. [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) Em 1 de maio de cada ano, são publicadas as seguintes informações relativas a acordos em vigor celebrados ao abrigo do artigo 25.º da Diretiva 2003/87/CE, registados pelo Registo da União até 30 de abril:**◄**
 
 a) Os depósitos de licenças emitidas no sistema de comércio de licenças de emissão associado existentes em todas as contas no Registo da União;
 
@@ -81,7 +81,7 @@ iii) a data e hora (Hora da Europa Central) em que a transação foi proposta,
 
 iv) o estado atual da transação proposta,
 
-v) os códigos de resposta enviados na sequência dos controlos efetuados pelo Registo da União e pelo DOUE;
+v) os códigos de resposta enviados na sequência dos controlos efetuados pelo Registo da União [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) —————**◄**;
 
 c) Uma lista das licenças de emissão ou das unidades de Quioto transferidas ou recebidas por essa conta em resultado de transações completadas, discriminando para cada transação:
 

@@ -26,7 +26,7 @@ f) Cópia do relatório anual ou das demonstrações financeiras auditadas mais 
 
 |  | A | B | C | D | E | F |
 | --- | --- | --- | --- | --- | --- | --- |
-| N.º | Dado da conta | Obrigatório ou facultativo? | Tipo de preenchimento | Pode ser atualizado? | A atualização requer aprovação pelo administrador? | Apresentado no sítio Web público do DOUE? |
+| N.º | Dado da conta | Obrigatório ou facultativo? | Tipo de preenchimento | Pode ser atualizado? | A atualização requer aprovação pelo administrador? | [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) Apresentado no sítio Web público?**◄** |
 | 1 | Identificador do título de emissão | O | Texto livre | Sim | Sim | Sim |
 | 2 | Data de entrada em vigor do título | O | Texto livre | Sim | - | Sim |
 | 3 | Nome da instalação | O | Texto livre | Sim | Sim | Sim |
@@ -50,7 +50,7 @@ f) Cópia do relatório anual ou das demonstrações financeiras auditadas mais 
 
 |  | A | B | C | D | E | F |
 | --- | --- | --- | --- | --- | --- | --- |
-| N.º | Dado da conta | Obrigatório ou facultativo? | Tipo de preenchimento | Pode ser atualizado? | A atualização requer aprovação pelo administrador? | Apresentado no sítio Web público do DOUE? |
+| N.º | Dado da conta | Obrigatório ou facultativo? | Tipo de preenchimento | Pode ser atualizado? | A atualização requer aprovação pelo administrador? | [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) Apresentado no sítio Web público?**◄** |
 | 1 | Nome próprio da pessoa de contacto no Estado-Membro | F | Texto livre | Sim | Não | Não |
 | 2 | Apelido da pessoa de contacto no Estado-Membro | F | Texto livre | Sim | Não | Não |
 | 3 | Endereço da pessoa de contacto — país | F | Predefinido | Sim | Não | Não |

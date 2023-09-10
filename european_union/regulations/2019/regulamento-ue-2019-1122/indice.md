@@ -24,7 +24,7 @@
 
 [Artigo 5.º — Diário de Operações da União Europeia](artigo-0005.md)
 
-[Artigo 6.º — Ligações de comunicação entre os registos e o DOUE](artigo-0006.md)
+[Artigo 6.º — Ligações de comunicação entre os registos ►M2 —————◄](artigo-0006.md)
 
 [Artigo 7.º — Administradores nacionais](artigo-0007.md)
 
@@ -174,7 +174,7 @@
 
 ### Leilões
 
-[Artigo 52.º — Introdução das tabelas de leilões no DOUE](artigo-0052.md)
+[Artigo 52.º — Introdução das tabelas de leilões no ►M2 Registo da União◄](artigo-0052.md)
 
 [Artigo 53.º — Alterações das tabelas de leilões](artigo-0053.md)
 
@@ -262,13 +262,13 @@
 
 ## CAPÍTULO 1
 
-### Requisitos técnicos do Registo da União e do DOUE
+### Requisitos Técnicos Do Registo Da União
 
 ## Secção 1
 
 ### Disponibilidade
 
-[Artigo 60.º — Disponibilidade e fiabilidade do Registo da União e do DOUE](artigo-0060.md)
+[Artigo 60.º — Disponibilidade e fiabilidade do Registo da União ►M2 —————◄](artigo-0060.md)
 
 [Artigo 61.º — Serviços de assistência](artigo-0061.md)
 
@@ -302,7 +302,7 @@
 
 [Artigo 72.º — Deteção de discrepâncias no Registo da União](artigo-0072.md)
 
-[Artigo 73.º — Reconciliação — deteção de inconsistências pelo DOUE](artigo-0073.md)
+[Artigo 73.º — Reconciliação — deteção de inconsistências pelo Registo da União](artigo-0073.md)
 
 [Artigo 74.º — Finalização de processos](artigo-0074.md)
 
@@ -408,26 +408,26 @@
 
 [I. Informações sobre o Registo da União relacionadas com o CELE](anexo-xiii/i-informacoes-sobre-o-registo-da-uniao-relacionadas-com-o-ce.md)
 
-### II. Informações relacionadas com a contabilização de transações no âmbito do título II-A
+[II. Informações relacionadas com a contabilização de transações no âmbito do título II-A](anexo-xiii/ii-informacoes-relacionadas-com-a-contabilizacao-de-transaco.md)
 
-[Informações disponíveis ao público](anexo-xiii/informacoes-disponiveis-ao-publico.md)
-
-[Informações ao dispor dos titulares de contas](anexo-xiii/informacoes-ao-dispor-dos-titulares-de-contas.md)
+[ANEXO XIV](anexo-xiv/anexo.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e8143948-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento Delegado (UE) 2019/331 da Comissão, de 19 de dezembro de 2018, sobre a determinação das regras transitórias da União relativas à atribuição harmonizada de licenças de emissão a título gratuito nos termos do artigo 10.º-A da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho (JO L 59 de 27.2.2019, p. 8).
+> ([^1^](http://publications.europa.eu/resource/cellar/011ebc6d-5ca3-11ee-9220-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento Delegado (UE) 2019/331 da Comissão, de 19 de dezembro de 2018, sobre a determinação das regras transitórias da União relativas à atribuição harmonizada de licenças de emissão a título gratuito nos termos do artigo 10.º-A da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho (JO L 59 de 27.2.2019, p. 8).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e8143948-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento de Execução (UE) 2018/2067, de 19 de dezembro de 2018, relativo à verificação de dados e à acreditação de verificadores, nos termos da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho (JO L 334 de 31.12.2018, p. 94).
+> ([^2^](http://publications.europa.eu/resource/cellar/011ebc6d-5ca3-11ee-9220-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento de Execução (UE) 2018/2067, de 19 de dezembro de 2018, relativo à verificação de dados e à acreditação de verificadores, nos termos da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho (JO L 334 de 31.12.2018, p. 94).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e8143948-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+> ([^3^](http://publications.europa.eu/resource/cellar/011ebc6d-5ca3-11ee-9220-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e8143948-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativo aos derivados do mercado de balcão, às contrapartes centrais e aos repositórios de transações (JO L 201 de 27.7.2012, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/011ebc6d-5ca3-11ee-9220-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativo aos derivados do mercado de balcão, às contrapartes centrais e aos repositórios de transações (JO L 201 de 27.7.2012, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/e8143948-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Decisão (UE, Euratom) 2017/46 da Comissão, de 10 de janeiro de 2017, relativa à segurança dos sistemas de comunicação e de informação na Comissão Europeia (JO L 6 de 11.1.2017, p. 40).
+> ([^5^](http://publications.europa.eu/resource/cellar/011ebc6d-5ca3-11ee-9220-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Decisão (UE, Euratom) 2017/46 da Comissão, de 10 de janeiro de 2017, relativa à segurança dos sistemas de comunicação e de informação na Comissão Europeia (JO L 6 de 11.1.2017, p. 40).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/e8143948-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/77/CE da Comissão (JO L 331 de 15.12.2010, p. 84).
+> ([^6^](http://publications.europa.eu/resource/cellar/011ebc6d-5ca3-11ee-9220-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/77/CE da Comissão (JO L 331 de 15.12.2010, p. 84).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/e8143948-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que institui a Agência de Cooperação dos Reguladores da Energia (JO L 211 de 14.8.2009, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/011ebc6d-5ca3-11ee-9220-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que institui a Agência de Cooperação dos Reguladores da Energia (JO L 211 de 14.8.2009, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/e8143948-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (UE) 2016/794 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, que cria a Agência da União Europeia para a Cooperação Policial (Europol) e que substitui e revoga as Decisões 2009/371/JAI, 2009/934/JAI, 2009/935/JAI, 2009/936/JAI e 2009/968/JAI do Conselho (JO L 135 de 24.5.2016, p. 53).
+> ([^8^](http://publications.europa.eu/resource/cellar/011ebc6d-5ca3-11ee-9220-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento (UE) 2016/794 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, que cria a Agência da União Europeia para a Cooperação Policial (Europol) e que substitui e revoga as Decisões 2009/371/JAI, 2009/934/JAI, 2009/935/JAI, 2009/936/JAI e 2009/968/JAI do Conselho (JO L 135 de 24.5.2016, p. 53).
+
+> ([^9^](http://publications.europa.eu/resource/cellar/011ebc6d-5ca3-11ee-9220-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Regulamento Delegado (UE) 2019/1122 da Comissão, de 12 de março de 2019, que complementa a Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante ao funcionamento do Registo da União (JO L 177 de 2.7.2019, p. 3).»

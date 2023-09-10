@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Definições
 
-Para efeitos do presente regulamento, são aplicáveis as definições constantes do artigo 3.º do Regulamento (UE) n.º 1031/2010 e do artigo 3.º do Regulamento Delegado (UE) 2019/331 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/e8143948-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0001)). Além dessas, são igualmente aplicáveis as seguintes definições:
+Para efeitos do presente regulamento, são aplicáveis as definições constantes do artigo 3.º do Regulamento (UE) n.º 1031/2010 e do artigo 3.º do Regulamento Delegado (UE) 2019/331 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/011ebc6d-5ca3-11ee-9220-01aa75ed71a1.0019.02/DOC_1#E0001)). Além dessas, são igualmente aplicáveis as seguintes definições:
 
 1) «Administrador central», a pessoa designada pela Comissão nos termos do artigo 20.º da Diretiva 2003/87/CE;
 
@@ -12,7 +12,7 @@ Para efeitos do presente regulamento, são aplicáveis as definições constante
 
 5) «Autoridade competente», a autoridade ou autoridades designadas por um Estado-Membro nos termos do artigo 18.º da Diretiva 2003/87/CE;
 
-6) «Verificador», um verificador na aceção do artigo 3.º, ponto 3, do Regulamento de Execução (UE) 2018/2067 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/e8143948-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0002));
+6) «Verificador», um verificador na aceção do artigo 3.º, ponto 3, do Regulamento de Execução (UE) 2018/2067 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/011ebc6d-5ca3-11ee-9220-01aa75ed71a1.0019.02/DOC_1#E0002));
 
 7) «Licenças de emissão da aviação», as licenças de emissão criadas ao abrigo do artigo 3.º-C, n.º 2, da Diretiva 2003/87/CE, incluindo as licenças criadas para o mesmo fim provenientes de sistemas de comércio de licenças de emissão ligados ao CELE nos termos do artigo 25.º da referida diretiva;
 
@@ -38,13 +38,13 @@ Para efeitos do presente regulamento, são aplicáveis as definições constante
 
 18) «Diretores», os dirigentes na aceção do artigo 3.º, n.º 1, ponto 25, do Regulamento (UE) n.º 596/2014;
 
-19) «Empresa-mãe», uma empresa-mãe na aceção do artigo 2.º, ponto 9, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/e8143948-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0003));
+19) «Empresa-mãe», uma empresa-mãe na aceção do artigo 2.º, ponto 9, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/011ebc6d-5ca3-11ee-9220-01aa75ed71a1.0019.02/DOC_1#E0003));
 
 20) «Empresa filial», uma empresa filial na aceção do artigo 2.º, ponto 10, da Diretiva 2013/34/UE;
 
 21) «Grupo», um grupo na aceção do artigo 2.º, ponto 11, da Diretiva 2013/34/UE;
 
-22) «Contraparte central», uma contraparte central na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/e8143948-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0004));
+22) «Contraparte central», uma contraparte central na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/011ebc6d-5ca3-11ee-9220-01aa75ed71a1.0019.02/DOC_1#E0004));
 
 23) «Período de conformidade RPE», o período de 1 de janeiro de 2021 a 31 de dezembro de 2030 durante o qual os Estados-Membros devem limitar as suas emissões de gases com efeito de estufa em cumprimento do disposto no Regulamento (UE) 2018/842;
 

@@ -1,4 +1,4 @@
-#### Informações disponíveis ao público
+#### II. Informações relacionadas com a contabilização de transações no âmbito do título II-A
 
 7. O administrador central faculta ao público as seguintes informações relativas a cada conta de conformidade RPE e, se relevante, atualiza-as no prazo de 24 horas:
 
@@ -31,3 +31,21 @@ iv) código de identificação da transação,
 v) data e hora (Hora da Europa Central) em que a transação foi completada,
 
 vi) tipo de transação.
+
+8. O Registo da União apresenta, na parte do seu sítio Web apenas acessível ao titular da conta de conformidade RPE, as informações a seguir indicadas, atualizadas em tempo real:
+
+a) Depósitos atuais de DAE, sem o código de identificação de unidade único das DAE;
+
+b) Lista das transações propostas iniciadas por esse titular de conta, discriminando para cada transação proposta:
+
+i) os elementos que constam do subponto 7, alínea g),
+
+ii) a data e hora (Hora da Europa Central) em que a transação foi proposta,
+
+iii) o estado atual da transação proposta,
+
+iv) os códigos de resposta enviados na sequência dos controlos efetuados pelo registo [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) —————**◄**;
+
+c) Lista das DAE adquiridas por essa conta em resultado de transações completadas, especificando para cada transação os elementos que constam do subponto 7, alínea g);
+
+d) Lista das DAE transferidas dessa conta em resultado de transações completadas, especificando para cada transação os elementos que constam do subponto 7, alínea g).

@@ -26,7 +26,7 @@ f) Cópia do relatório anual ou das demonstrações financeiras auditadas mais 
 
 |  | A | B | C | D | E | F |
 | --- | --- | --- | --- | --- | --- | --- |
-| N.º | Dado da conta | Obrigatório ou facultativo? | Tipo de preenchimento | Pode ser atualizado? | A atualização requer aprovação pelo administrador? | Apresentado no sítio Web público do DOUE? |
+| N.º | Dado da conta | Obrigatório ou facultativo? | Tipo de preenchimento | Pode ser atualizado? | A atualização requer aprovação pelo administrador? | [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) Apresentado no sítio Web público?**◄** |
 | 1 | Código único atribuído nos termos do Regulamento (CE) n.º 748/2009 da Comissão | O | Texto livre | Sim | Sim | Sim |
 | 2 | Indicativo de chamada (designador OACI) | F | Texto livre | Sim | Sim | Sim |
 | 3 | Identificador do plano de monitorização | O | Texto livre | Sim | Sim | Sim |

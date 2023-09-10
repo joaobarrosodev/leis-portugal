@@ -32,7 +32,9 @@ c) Confirmação do registo para efeitos de IVA;
 
 d) Nome, data de nascimento e nacionalidade do beneficiário efetivo da entidade jurídica, na aceção do artigo 3.º, ponto 6, da Diretiva (UE) 2015/849, incluindo o tipo de propriedade ou de controlo que exerce;
 
-e) Lista de diretores.
+e) Lista de diretores;
+
+f) Os titulares de contas que pertençam a um grupo devem apresentar um documento que descreva claramente a estrutura do grupo.
 
 6. Se uma pessoa coletiva solicitar a abertura de uma conta, os administradores nacionais podem solicitar a apresentação dos seguintes documentos adicionais:
 
