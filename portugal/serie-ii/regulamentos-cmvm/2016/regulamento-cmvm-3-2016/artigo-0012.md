@@ -47,3 +47,5 @@ u) O n.º 4, quanto aos meios alternativos, e os n.os 5 a 7 da Instrução n.º 
 v) O n.º 4, quanto aos meios alternativos, e os n.os 5 a 7 da Instrução n.º 3/2013, de 21 de junho;
 
 w) O n.º 2, quanto aos meios alternativos, e os n.os 3 a 5 da Instrução n.º 4/2013, de 14 de novembro.
+
+> Revogado pelo/a Artigo 21.º do/a [Regulamento da CMVM n.º 6/2023 - Diário da República n.º 165/2023, Série II de 2023-08-25](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2023-220340963), em vigor a partir de 2023-09-11
