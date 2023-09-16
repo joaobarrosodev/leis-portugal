@@ -28,7 +28,7 @@ l) Coordenar e acompanhar a implementação das estratégias, programas e planos
 
 m) Promover sistemas de monitorização e prevenção de riscos tecnológicos e ambientais graves;
 
-n) Promover a adequada gestão dos resíduos, visando a redução da respetiva produção e o incremento da valorização material, associada a uma gestão dos recursos e dos negócios, assente num modelo circular de produção de bens e serviços;
+n) Promover a adequada gestão dos resíduos, visando a redução da respetiva produção e o incremento da valorização material, associada a uma gestão dos recursos e dos negócios, assente num modelo circular de produção de bens e serviços, bem como promover a economia circular;
 
 o) Promover a investigação científica e a inovação e desenvolvimento tecnológico, nos domínios da sua missão, em articulação com os demais organismos competentes;
 
@@ -49,3 +49,5 @@ c) Dirigir, coordenar e orientar os serviços que integram DRAAC, bem como aprov
 d) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
 3 - O diretor regional pode delegar ou subdelegar competências nos dirigentes das unidades orgânicas sob a sua dependência hierárquica.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 27/2023/A - Diário da República n.º 180/2023, Série I de 2023-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/27-2023-221691584), em vigor a partir de 2023-09-16

@@ -22,12 +22,14 @@ i) Promover e garantir a atualização do registo das infraestruturas hidráulic
 
 j) Emitir pareceres sobre projetos de infraestruturas hidráulicas, incluindo as destinadas a aproveitamento energético e, quando aplicável, colaborar na elaboração dos respetivos programas preliminares;
 
-k) Identificar as zonas de captação destinadas a água para uso humano, incluindo as águas de nascente e as águas mineromedicinais e termais;
+k) (Revogada.)
 
 l) Emitir pareceres e acompanhar a implementação de programas de prevenção e combate a acidentes graves de poluição em áreas com incidência nos recursos hídricos;
 
 m) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
 2 - A DPRH é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 27/2023/A - Diário da República n.º 180/2023, Série I de 2023-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/27-2023-221691584), em vigor a partir de 2023-09-16
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 20/2022/A - Diário da República n.º 192/2022, Série I de 2022-10-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2022-201838713), em vigor a partir de 2022-10-05

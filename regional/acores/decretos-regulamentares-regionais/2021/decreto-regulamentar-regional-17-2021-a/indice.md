@@ -66,6 +66,8 @@
 
 [Artigo 14.º — Estrutura](anexo-i/artigo-0014.md)
 
+[Artigo 14.º-A — Centro de Cooperação para o Acompanhamento das Alterações Climáticas](anexo-i/artigo-0014-a.md)
+
 [Artigo 15.º — Divisão de Ação Climática e Avaliação Ambiental](anexo-i/artigo-0015.md)
 
 [Artigo 16.º — Divisão de Gestão de Resíduos](anexo-i/artigo-0016.md)
@@ -93,6 +95,10 @@
 [Artigo 25.º — Divisão de Prevenção de Riscos Hidrológicos](anexo-i/artigo-0025.md)
 
 #### Secção IV — Serviços executivos periféricos
+
+[Artigo 26.º — Serviços de Ambiente e Alterações Climáticas de ilha](anexo-i/artigo-0026.md)
+
+[Artigo 27.º — Parques Naturais de Ilha](anexo-i/artigo-0027.md)
 
 ##### Subsecção I — Gabinete Técnico da Paisagem da Cultura da Vinha da Ilha do Pico
 

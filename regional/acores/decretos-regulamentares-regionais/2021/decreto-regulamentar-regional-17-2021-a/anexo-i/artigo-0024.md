@@ -10,15 +10,15 @@ c) Gerir a utilização do domínio público marítimo na Região Autónoma dos 
 
 d) Promover, em articulação com os demais departamentos do Governo Regional, as ações atinentes à conservação dos recursos hídricos, nas perspetivas da quantidade, da qualidade e do uso eficiente da água;
 
-e) Definir os sistemas de classificação do estado das massas de água interiores e de transição, bem como a definição dos sistemas de classificação do potencial ecológico das massas de água fortemente modificadas ou artificiais;
+e)Definir os sistemas de classificação do estado das massas de água interiores, de transição e costeiras, bem como a definição dos sistemas de classificação do potencial ecológico das massas de água fortemente modificadas ou artificiais;
 
-f) Desenvolver os procedimentos e as metodologias a observar na monitorização dos recursos hídricos e estabelecer e implementar os programas de monitorização, quantitativa e qualitativa, incluindo a avaliação do respetivo estado químico e ecológico, bem como assegurar o funcionamento de um laboratório de recursos hídricos;
+f) Desenvolver os procedimentos e as metodologias a observar na monitorização dos recursos hídricos e estabelecer e implementar os programas de monitorização qualitativa, incluindo a avaliação do respetivo estado químico e ecológico, bem como assegurar o funcionamento de um laboratório de recursos hídricos;
 
 g) Proceder à identificação das águas balneares e definir e implementar programas de monitorização da sua qualidade, bem como exercer as demais funções que, nessa matéria, estejam cometidas à administração regional;
 
 h) Gerir o sistema regional de informação sobre a água, incluindo dados sobre a quantidade e qualidade da água, garantindo a sua integração com os sistemas nacionais e comunitários, designadamente o Water Information System for Europe;
 
-i) Executar, no âmbito da gestão dos recursos hídricos, os procedimentos relativos às autorizações, licenciamento e emissão de títulos de utilização dos recursos hídricos, incluindo o domínio público marítimo, bem como coordenar as ações de fiscalização dos recursos hídricos;
+i) Executar, no âmbito da gestão dos recursos hídricos, os procedimentos relativos à emissão de títulos de utilização dos recursos hídricos, incluindo o domínio público marítimo, bem como coordenar as ações de fiscalização dos recursos hídricos;
 
 j) (Revogada.)
 
@@ -40,12 +40,14 @@ r) (Revogada.)
 
 s) (Revogada.)
 
-t) Executar os procedimentos relativos à autorização e ao licenciamento de sistema de drenagem e de tratamento de águas residuais, bem como coordenar as correspondentes ações de fiscalização;
+t)  (Revogada.)
 
 u) Colaborar com outros serviços na preparação e realização de ações de sensibilização, formação e divulgação técnica em matéria de recursos hídricos;
 
 v) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
 2 - A DGA é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Retificado pelo/a [Declaração de Retificação n.º 7/2022/A - Diário da República n.º 232/2022, Série I de 2022-12-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2022-204234881), produz efeitos a partir de 2022-10-05
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 20/2022/A - Diário da República n.º 192/2022, Série I de 2022-10-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2022-201838713), em vigor a partir de 2022-10-05

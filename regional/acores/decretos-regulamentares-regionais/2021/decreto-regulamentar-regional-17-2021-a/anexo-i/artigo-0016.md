@@ -10,12 +10,20 @@ c) Assegurar a gestão do Sistema Regional de Informação de Resíduos, abrange
 
 d) Promover a elaboração de normas técnicas, metodologias e procedimentos relacionados com a prevenção da produção e a gestão de resíduos;
 
-e) Coordenar os procedimentos de licenciamento e de concessão de operações de gestão de resíduos e proceder ao acompanhamento da gestão e exploração das respetivas estruturas e equipamentos;
+e) Assegurar o acompanhamento e a implementação das políticas europeias que visam a transição para uma economia assente nos princípios de circularidade;
 
-f) Acompanhar, monitorizar e auditar a atividade das entidades gestoras de fluxos específicos de resíduos e dos operadores de gestão de resíduos;
+f) Incentivar a mobilização e reorganização do setor empresarial no que respeita à produção, consumo e fecho do ciclo dos materiais, adotando melhores práticas e soluções inovadoras, assentes nos princípios de circularidade, nomeadamente através do estabelecimento de acordos voluntários e simbioses industriais;
 
-g) Proceder ao controlo administrativo e operacional das transferências de resíduos de e para o território regional;
+g) Propor a criação de um sistema de depósito de embalagens;
 
-h) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+h) Coordenar os procedimentos de licenciamento e de concessão de operações de gestão de resíduos e proceder ao acompanhamento da gestão e exploração das respetivas estruturas e equipamentos;
+
+i) Acompanhar, monitorizar e auditar a atividade das entidades gestoras de fluxos específicos de resíduos e dos operadores de gestão de resíduos;
+
+j) Proceder ao controlo administrativo e operacional das transferências de resíduos de e para o território regional;
+
+k) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
 2 - A DGR é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 27/2023/A - Diário da República n.º 180/2023, Série I de 2023-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/27-2023-221691584), em vigor a partir de 2023-09-16

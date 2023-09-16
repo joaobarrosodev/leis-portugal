@@ -28,6 +28,10 @@ l) Coordenar a elaboração e monitorizar a implementação de uma estratégia r
 
 m) Gerir a informação de referência e coordenar a elaboração dos relatórios técnicos de comunicação às instâncias nacionais, comunitárias e internacionais, em matéria de conservação de habitats e espécies e relacionadas com o controlo da introdução de espécies exóticas, bem como dos livros e listas vermelhas e de outros documentos estruturantes, assegurando a validação e gestão dos dados;
 
-n) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+n) Promover medidas para a criação de locais com interesse para a observação de aves, os quais constituem a Rede de Observação de Aves, a qual pretende fomentar a atividade de forma responsável, minimizando os impactos negativos;
+
+o) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
 2 - A DFFS é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 27/2023/A - Diário da República n.º 180/2023, Série I de 2023-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/27-2023-221691584), em vigor a partir de 2023-09-16
