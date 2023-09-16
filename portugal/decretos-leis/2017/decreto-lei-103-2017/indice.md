@@ -32,6 +32,8 @@
 
 [Artigo 12.º — Programa de apoio em parceria](artigo-0012.md)
 
+[Artigo 12.º-A — Apoio no âmbito da Rede Portuguesa de Arte Contemporânea](artigo-0012-a.md)
+
 ### Capítulo III — Atribuição dos apoios
 
 [Artigo 13.º — Forma de atribuição](artigo-0013.md)
