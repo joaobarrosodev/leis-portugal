@@ -2,7 +2,7 @@
 
 O conselho dos membros privados:
 
-a) Elabora e atualiza periodicamente a agenda estratégica de investigação e inovação tendo em vista a consecução dos objetivos da Empresa Comum das Tecnologias Digitais Essenciais enunciados nos artigos 4.º e 126.°, tendo em conta o contributo do conselho das autoridades públicas;
+a) Elabora e atualiza periodicamente a agenda estratégica de investigação e inovação tendo em vista a consecução dos objetivos da [**►M1**](http://publications.europa.eu/resource/celex/32023R1782) Empresa Comum dos Circuitos Integrados**◄** enunciados nos artigos 4.º e 126.°, tendo em conta o contributo do conselho das autoridades públicas;
 
 b) Apresenta ao diretor executivo, nos prazos fixados pelo conselho diretivo, o projeto de agenda estratégica de investigação e inovação;
 

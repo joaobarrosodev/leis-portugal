@@ -1,3 +1,7 @@
-###### Artigo 134.º — Limitação da participação em ações específicas
+###### Artigo 134.º — Limitação e condições da participação em ações específicas
 
-Em derrogação do artigo 17.º, n.º 2, alínea l), sempre que a Comissão o exija, após aprovação pelo conselho das autoridades públicas, é limitada a participação em ações específicas em conformidade com o artigo 22.º, n.º 5, do Regulamento do Horizonte Europa.
+1. Em derrogação do artigo 17.º, n.º 2, alínea l), do presente Regulamento, no caso das ações financiadas pelo Horizonte Europa, sempre que a Comissão o solicite e após aprovação pelo conselho das autoridades públicas, é limitada a participação em ações específicas em conformidade com o artigo 22.º, n.º 5, do Regulamento do Horizonte Europa.
+
+2. No caso das ações financiadas pelo Programa Europa Digital, sempre que a Comissão o solicite e após aprovação pelo conselho das autoridades públicas, é limitada a participação em ações específicas em conformidade com o artigo 12.º, n.º 6, e o artigo 18.º do Regulamento (UE) 2021/694.
+
+3. Os convites à apresentação de propostas previstos na parte específica do programa de trabalho dedicada à Iniciativa Circuitos Integrados para a Europa estão abertos a diferentes formas jurídicas de cooperação e a outros participantes. A seleção das propostas para financiamento não se baseia numa forma jurídica específica de cooperação. As ações podem também ser realizadas por entidades jurídicas que cooperem no âmbito de um consórcio estruturado sob a forma de consórcio para uma infraestrutura europeia de circuitos integrados (ECIC), criado nos termos do artigo 7.º do Regulamento (UE) 2023/1781. A parte específica do programa de trabalho dedicada à Iniciativa Circuitos Integrados para a Europa especifica que, nos casos em que um ECIC solicite financiamento para uma ação específica, o requerente é o próprio ECIC, e não as entidades individuais que o constituem.

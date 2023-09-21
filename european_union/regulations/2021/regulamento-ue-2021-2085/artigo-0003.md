@@ -1,6 +1,8 @@
 ###### Artigo 3.º — Constituição
 
-1. São constituídas as seguintes empresas comuns, enquanto organismos da União, por um período que termina em 31 de dezembro de 2031, e financiadas ao abrigo do quadro financeiro plurianual 2021-2027:
+1.
+
+São constituídas as seguintes empresas comuns, enquanto organismos da União, por um período que termina em 31 de dezembro de 2031, e financiadas ao abrigo do quadro financeiro plurianual 2021-2027:
 
 a) Empresa Comum para uma Europa Circular de Base Biológica;
 
@@ -14,7 +16,7 @@ e) Empresa Comum da Saúde Mundial EDCTP3;
 
 f) Empresa Comum da Iniciativa Saúde Inovadora;
 
-g) Empresa Comum das Tecnologias Digitais Essenciais;
+g) [**►M1**](http://publications.europa.eu/resource/celex/32023R1782) Empresa Comum dos Circuitos Integrados**◄**;
 
 h) Empresa Comum de Investigação sobre a Gestão do Tráfego Aéreo no Céu Único Europeu 3;
 
@@ -22,7 +24,7 @@ i) Empresa Comum de Redes e Serviços Inteligentes.
 
 2. Os organismos da União referidos no n.º 1 são a seguir designados coletivamente por «empresas comuns».
 
-3. A fim de ter em conta a duração do Horizonte Europa, os convites à apresentação de propostas no âmbito das empresas comuns são lançados, o mais tardar, até 31 de dezembro de 2027. Em casos devidamente justificados, os convites à apresentação de propostas podem ser lançados, o mais tardar, até 31 de dezembro de 2028.
+3. A fim de ter em conta a duração do Horizonte Europa e, se for caso disso, do Programa Europa Digital, os convites à apresentação de propostas no âmbito das empresas comuns são lançados, o mais tardar, até 31 de dezembro de 2027. Em casos devidamente justificados, os convites à apresentação de propostas podem ser lançados, o mais tardar, até 31 de dezembro de 2028.
 
 4. As empresas comuns têm personalidade jurídica. Em cada um dos Estados-Membros, gozam da mais ampla capacidade jurídica reconhecida às pessoas coletivas pela legislação desses Estados. Podem, designadamente, adquirir ou alienar bens móveis e imóveis e estar em juízo.
 

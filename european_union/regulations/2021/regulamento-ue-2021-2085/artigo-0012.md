@@ -2,9 +2,9 @@
 
 1. Cada Estado participante assume um compromisso indicativo do montante das suas contribuições financeiras nacionais para a empresa comum. Esse compromisso é assumido antes da adoção do programa de trabalho.
 
-Além dos critérios estabelecidos no artigo 22.º do Regulamento do Horizonte Europa, o programa de trabalho pode incluir, em anexo, critérios de elegibilidade aplicáveis às entidades jurídicas nacionais.
+Além dos critérios estabelecidos no artigo 22.º do Regulamento do Horizonte Europa ou, no caso da Empresa Comum dos Circuitos Integrados, no artigo 18.º do Regulamento (UE) 2021/694, o programa de trabalho pode incluir, em anexo, critérios de elegibilidade aplicáveis às entidades jurídicas nacionais.
 
-Cada Estado participante confia à empresa comum a avaliação das propostas em conformidade com o Regulamento do Horizonte Europa.
+Cada Estado participante confia à empresa comum a avaliação das propostas em conformidade com o Regulamento do Horizonte Europa e, se for caso disso, com o Regulamento (UE) 2021/694.
 
 A seleção das propostas baseia-se na lista de classificação disponibilizada pelo comité de avaliação. Em casos devidamente justificados conforme estabelecido no programa de trabalho e a fim de assegurar a coerência global da abordagem de carteira, o organismo responsável pela seleção pode divergir dessa lista.
 

@@ -1,6 +1,6 @@
-###### Artigo 131.º — Órgãos da Empresa Comum das Tecnologias Digitais Essenciais
+###### Artigo 131.º — Órgãos da [►M1](http://publications.europa.eu/resource/celex/32023R1782) Empresa Comum dos Circuitos Integrados◄
 
-Os órgãos da Empresa Comum das Tecnologias Digitais Essenciais são:
+Os órgãos da [**►M1**](http://publications.europa.eu/resource/celex/32023R1782) Empresa Comum dos Circuitos Integrados**◄** são:
 
 a) O conselho diretivo;
 

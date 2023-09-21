@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-11-30 | Regulamento (UE) 2021/2085 do Conselho de 19 de novembro de 2021 |
+| 2023-09-21 | REGULAMENTO (UE) 2023/1782 |

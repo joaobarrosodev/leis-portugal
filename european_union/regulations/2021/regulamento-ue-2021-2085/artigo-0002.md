@@ -4,11 +4,11 @@ Para efeitos do presente regulamento, entende-se por:
 
 1) «Membro que não a União», qualquer Estado participante, membro privado ou organização internacional que seja membro de uma empresa comum;
 
-2) «Membro fundador», qualquer entidade jurídica estabelecida num Estado-Membro, país associado ao Horizonte Europa ou organização internacional que sejam identificados como membro de uma empresa comum no presente regulamento ou num dos seus anexos;
+2) «Membro fundador», qualquer entidade jurídica estabelecida num Estado-Membro, país associado ao Horizonte Europa — ou, se for caso disso, ao Programa Europa Digital — ou organização internacional que sejam identificados como membro de uma empresa comum no presente regulamento ou num dos seus anexos;
 
-3) «Membro associado», qualquer entidade jurídica estabelecida num Estado-Membro, país associado ao Horizonte Europa ou organização internacional que adira a uma empresa comum mediante assinatura de uma carta de compromisso em conformidade com o artigo 6.º, n.º 3, e sujeita a aprovação em conformidade com o artigo 7.º;
+3) «Membro associado», qualquer entidade jurídica estabelecida num Estado-Membro, país associado ao Horizonte Europa — ou, se for caso disso, ao Programa Europa Digital — ou organização internacional que adira a uma empresa comum mediante assinatura de uma carta de compromisso em conformidade com o artigo 6.º, n.º 3, e sujeita a aprovação em conformidade com o artigo 7.º;
 
-4) «Estado participante», qualquer Estado-Membro ou país associado ao Horizonte Europa após notificação da sua participação nas atividades da empresa comum pertinente mediante uma carta de compromisso;
+4) «Estado participante», qualquer Estado-Membro ou país associado ao Horizonte Europa — ou, se for caso disso, ao Programa Europa Digital —, após notificação da sua participação nas atividades da empresa comum pertinente mediante uma carta de compromisso;
 
 5) «Membro privado», qualquer entidade jurídica estabelecida ao abrigo do direito público ou privado que seja membro de uma empresa comum que não a União, os Estados participantes ou organizações internacionais;
 

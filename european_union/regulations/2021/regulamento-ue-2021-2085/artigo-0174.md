@@ -14,7 +14,7 @@
 
 7. A Empresa Comum da Iniciativa Saúde Inovadora é a sucessora legal e universal da Empresa Comum «Iniciativa sobre Medicamentos Inovadores 2» estabelecida pelo Regulamento (UE) n.º 557/2014, que substitui e à qual sucede, no que respeita a todos os contratos, incluindo contratos de trabalho e convenções de subvenção, passivo e bens adquiridos.
 
-8. A Empresa Comum das Tecnologias Digitais Essenciais é a sucessora legal e universal da Empresa Comum ECSEL estabelecida pelo Regulamento (UE) n.º 561/2014, que substitui e à qual sucede, no que respeita a todos os contratos, incluindo contratos de trabalho e convenções de subvenção, passivo e bens adquiridos.
+8. A [**►M1**](http://publications.europa.eu/resource/celex/32023R1782) Empresa Comum dos Circuitos Integrados**◄** é a sucessora legal e universal da Empresa Comum ECSEL estabelecida pelo Regulamento (UE) n.º 561/2014, que substitui e à qual sucede, no que respeita a todos os contratos, incluindo contratos de trabalho e convenções de subvenção, passivo e bens adquiridos.
 
 9. A Empresa Comum de Investigação sobre a Gestão do Tráfego Aéreo no Céu Único Europeu 3 é a sucessora legal e universal da Empresa Comum SESAR estabelecida pelo Regulamento (CE) n.º 219/2007, que substitui e à qual sucede, no que respeita a todos os contratos, incluindo contratos de trabalho e convenções de subvenção, passivo e bens adquiridos.
 

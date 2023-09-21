@@ -354,9 +354,9 @@
 
 ## TÍTULO VII
 
-### EMPRESA COMUM DAS TECNOLOGIAS DIGITAIS ESSENCIAIS
+### EMPRESA COMUM DOS CIRCUITOS INTEGRADOS
 
-[Artigo 126.º — Objetivos adicionais da Empresa Comum das Tecnologias Digitais Essenciais](artigo-0126.md)
+[Artigo 126.º — Objetivos adicionais da ►M1 Empresa Comum dos Circuitos Integrados◄](artigo-0126.md)
 
 [Artigo 127.º — Membros](artigo-0127.md)
 
@@ -366,13 +366,17 @@
 
 [Artigo 130.º — Âmbito das atividades adicionais](artigo-0130.md)
 
-[Artigo 131.º — Órgãos da Empresa Comum das Tecnologias Digitais Essenciais](artigo-0131.md)
+[Artigo 131.º — Órgãos da ►M1 Empresa Comum dos Circuitos Integrados◄](artigo-0131.md)
 
 [Artigo 132.º — Composição do conselho diretivo](artigo-0132.md)
 
 [Artigo 133.º — Funcionamento do conselho diretivo](artigo-0133.md)
 
-[Artigo 134.º — Limitação da participação em ações específicas](artigo-0134.md)
+[Artigo 133.º-A — Regras aplicáveis às atividades financiadas ao abrigo do Programa Europa Digital](artigo-0133-a.md)
+
+[Artigo 134.º — Limitação e condições da participação em ações específicas](artigo-0134.md)
+
+[Artigo 134.º-A — Funções adicionais do diretor executivo](artigo-0134-a.md)
 
 [Artigo 135.º — Composição do conselho das autoridades públicas](artigo-0135.md)
 
@@ -386,7 +390,7 @@
 
 [Artigo 140.º — Funções do conselho dos membros privados](artigo-0140.md)
 
-[Artigo 141.º — Taxas de financiamento](artigo-0141.md)
+[Artigo 141.º — Taxas de financiamento e regras de participação](artigo-0141.md)
 
 ## TÍTULO VIII
 
@@ -468,92 +472,48 @@
 
 [Artigo 175.º — Entrada em vigor](artigo-0175.md)
 
+## ANEXO I
+
+[Membros fundadores da Empresa Comum de Aviação Limpa](anexo-i/membros-fundadores-da-empresa-comum-de-aviacao-limpa.md)
+
+## ANEXO II
+
+[Membros fundadores da Empresa Comum do Sector Ferroviário Europeu](anexo-ii/membros-fundadores-da-empresa-comum-do-sector-ferroviario-eu.md)
+
+## ANEXO III
+
+[Membros fundadores da Empresa Comum de Investigação sobre a Gestão do Tráfego Aéreo no Céu Único Europeu 3](anexo-iii/membros-fundadores-da-empresa-comum-de-investigacao-sobre-a.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc1-L_2021427PT.01001701-E0001) Parecer de 21 de outubro de 2021 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/10fdd4c3-7d75-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#src.E0001)) Regulamento (UE) 2023/1781 do Parlamento Europeu e do Conselho, de 13 de setembro de 2023, que estabelece um regime de medidas para reforçar o ecossistema europeu dos semicondutores e que altera o Regulamento (UE) 2021/694 (Regulamento dos Circuitos Integrados) (JO L 229 de 18.9.2023, p. 1).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc2-L_2021427PT.01001701-E0002) [JO C 341 de 24.8.2021, p. 29](http://publications.europa.eu/resource/oj/JOC_2021_341_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/10fdd4c3-7d75-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#src.E0002)) JO L 56 de 4.3.1968, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc3-L_2021427PT.01001701-E0003) Regulamento (UE) 2021/695 do Parlamento Europeu e do Conselho, de 28 de abril de 2021, que estabelece o Horizonte Europa — Programa-Quadro de Investigação e Inovação, que define as suas regras de participação e difusão, e que revoga os Regulamentos (UE) n.º 1290/2013 e (UE) n.º 1291/2013 ([JO L 170 de 12.5.2021, p. 1](http://publications.europa.eu/resource/oj/JOL_2021_170_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/10fdd4c3-7d75-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#src.E0003)) Decisão (UE, Euratom) 2015/443 da Comissão, de 13 de março de 2015, relativa à segurança na Comissão (JO L 72 de 17.3.2015, p. 41).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc4-L_2021427PT.01001701-E0004) Regulamento (UE) n.º 1291/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, que cria o Horizonte 2020 — Programa-Quadro de Investigação e Inovação (2014-2020) e que revoga a Decisão n.º 1982/2006/CE ([JO L 347 de 20.12.2013, p. 104](http://publications.europa.eu/resource/oj/JOL_2013_347_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/10fdd4c3-7d75-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#src.E0004)) Decisão (UE, Euratom) 2015/444 da Comissão, de 13 de março de 2015, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 72 de 17.3.2015, p. 53).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc5-L_2021427PT.01001701-E0005) Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho, de 18 de junho de 2020, relativo ao estabelecimento de um regime para a promoção do investimento sustentável, e que altera o Regulamento (UE) 2019/2088 ([JO L 198 de 22.6.2020, p. 13](http://publications.europa.eu/resource/oj/JOL_2020_198_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/10fdd4c3-7d75-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#src.E0005)) Regulamento (Euratom, CE) n.º 2185/96 do Conselho, de 11 de novembro de 1996, relativo às inspeções e verificações no local efetuadas pela Comissão para proteger os interesses financeiros das Comunidades Europeias contra a fraude e outras irregularidades (JO L 292 de 15.11.1996, p. 2).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc6-L_2021427PT.01001701-E0006) Decisão (UE) 2021/764 do Conselho de 10 de maio de 2021 que estabelece o Programa Específico de execução do Horizonte Europa — Programa-Quadro de Investigação e Inovação, e que revoga a Decisão 2013/743/UE ([JO L 167 I de 12.5.2021, p. 1](http://publications.europa.eu/resource/oj/JOL_2021_167_I_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/10fdd4c3-7d75-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#src.E0006)) Regulamento (UE, Euratom) n.º 883/2013 do Parlamento Europeu e do Conselho, de 11 de setembro de 2013, relativo aos inquéritos efetuados pelo Organismo Europeu de Luta Antifraude (OLAF) e que revoga o Regulamento (CE) n.º 1073/1999 do Parlamento Europeu e do Conselho e o Regulamento (Euratom) n.º 1074/1999 do Conselho (JO L 248 de 18.9.2013, p. 1).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc7-L_2021427PT.01001701-E0007) Regulamento (UE) 2021/1058 do Parlamento Europeu e do Conselho de 24 de junho de 2021 relativo ao Fundo Europeu de Desenvolvimento Regional e ao Fundo de Coesão ([JO L 231 de 30.6.2021, p. 60](http://publications.europa.eu/resource/oj/JOL_2021_231_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/10fdd4c3-7d75-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#src.E0007)) Regulamento (UE) 2017/1939 do Conselho, de 12 de outubro de 2017, que dá execução a uma cooperação reforçada para a instituição da Procuradoria Europeia (JO L 283 de 31.10.2017, p. 1).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc8-L_2021427PT.01001701-E0008) Regulamento (UE) 2021/1057 do Parlamento Europeu e do Conselho de 24 de junho de 2021 que cria o Fundo Social Europeu Mais (FSE+) e que revoga o Regulamento (UE) n.º 1296/2013 ([JO L 231 de 30.6.2021, p. 21](http://publications.europa.eu/resource/oj/JOL_2021_231_R_TOC)).
+> ([^8^](http://publications.europa.eu/resource/cellar/10fdd4c3-7d75-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#src.E0008)) JO L 136 de 31.5.1999, p. 15.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc9-L_2021427PT.01001701-E0009) Regulamento (UE) 2021/1139 do Parlamento Europeu e do Conselho de 7 de julho de 2021 que cria o Fundo Europeu dos Assuntos Marítimos, das Pescas e da Aquicultura e que altera o Regulamento (UE) 2017/1004 ([JO L 247 de 13.7.2021, p. 1](http://publications.europa.eu/resource/oj/JOL_2021_247_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/10fdd4c3-7d75-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#src.E0009)) Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão (JO L 145 de 31.5.2001, p. 43).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc10-L_2021427PT.01001701-E0010) Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao financiamento, à gestão e ao acompanhamento da Política Agrícola Comum e que revoga os Regulamentos (CEE) n.º 352/78, (CE) n.º 165/94, (CE) n.º 2799/98, (CE) n.º 814/2000, (CE) n.º 1290/2005 e (CE) n.º 485/2008 do Conselho ([JO L 347 de 20.12.2013, p. 549](http://publications.europa.eu/resource/oj/JOL_2013_347_R_TOC)).
+> ([^10^](http://publications.europa.eu/resource/cellar/10fdd4c3-7d75-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#src.E0010)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc11-L_2021427PT.01001701-E0011) Regulamento (UE) 2021/1060 do Parlamento Europeu e do Conselho de 24 de junho de 2021 que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu Mais, ao Fundo de Coesão, ao Fundo para uma Transição Justa e ao Fundo Europeu dos Assuntos Marítimos, das Pescas e da Aquicultura e regras financeiras aplicáveis a esses fundos e ao Fundo para o Asilo, a Migração e a Integração, ao Fundo para a Segurança Interna e ao Instrumento de Apoio Financeiro à Gestão das Fronteiras e à Política de Vistos ([JO L 231 de 30.6.2021, p. 159](http://publications.europa.eu/resource/oj/JOL_2021_231_R_TOC)).
+> ([^11^](http://publications.europa.eu/resource/cellar/10fdd4c3-7d75-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#src.E0011)) Diretiva (UE) 2016/797 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, relativa à interoperabilidade do sistema ferroviário na União Europeia (JO L 138 de 26.5.2016, p. 44).
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc12-L_2021427PT.01001701-E0012) Regulamento (UE) 2021/241 do Parlamento Europeu e do Conselho de 12 de fevereiro de 2021 que cria o Mecanismo de Recuperação e Resiliência ([JO L 57 de 18.2.2021, p. 17](http://publications.europa.eu/resource/oj/JOL_2021_057_R_TOC)).
+> ([^12^](http://publications.europa.eu/resource/cellar/10fdd4c3-7d75-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#src.E0012)) Diretiva 2012/34/UE do Parlamento Europeu e do Conselho, de 21 de novembro de 2012, que estabelece um espaço ferroviário europeu único (JO L 343 de 14.12.2012, p. 32).
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc13-L_2021427PT.01001701-E0013) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os Regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, (UE) n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014 e (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE, e revoga o Regulamento (UE, Euratom) n.º 966/2012 ([JO L 193 de 30.7.2018, p. 1](http://publications.europa.eu/resource/oj/JOL_2018_193_R_TOC)).
+> ([^13^](http://publications.europa.eu/resource/cellar/10fdd4c3-7d75-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#src.E0013)) Regulamento (UE) 2016/796 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, relativo à Agência Ferroviária da União Europeia e que revoga o Regulamento (CE) n.º 881/2004 (JO L 138 de 26.5.2016, p. 1).
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc14-L_2021427PT.01001701-E0014) Regulamento (UE) 2021/1119 do Parlamento Europeu e do Conselho de 30 de junho de 2021 que cria o regime para alcançar a neutralidade climática e que altera os Regulamentos (CE) n.º 401/2009 e (UE) 2018/1999 («Lei europeia em matéria de clima») ([JO L 243 de 9.7.2021, p. 1](http://publications.europa.eu/resource/oj/JOL_2021_243_R_TOC)).
+> ([^14^](http://publications.europa.eu/resource/cellar/10fdd4c3-7d75-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#src.E0014)) Regulamento (UE) 2021/947 do Parlamento Europeu e do Conselho, de 9 de junho de 2021, que cria o Instrumento de Vizinhança, de Cooperação para o Desenvolvimento e de Cooperação Internacional — Europa Global, e que altera e revoga a Decisão n.º 466/2014/UE e revoga o Regulamento (UE) 2017/1601 e o Regulamento (CE, Euratom) n.º 480/2009 do Conselho (JO L 209 de 14.6.2021, p. 1).
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc15-L_2021427PT.01001701-E0015) [JO L 282 de 19.10.2016, p. 4](http://publications.europa.eu/resource/oj/JOL_2016_282_R_TOC).
+> ([^15^](http://publications.europa.eu/resource/cellar/10fdd4c3-7d75-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#src.E0015)) Regulamento de Execução (UE) n.º 409/2013 da Comissão, de 3 de maio de 2013, relativo à definição de projetos comuns, ao estabelecimento de um mecanismo de governação e à identificação de medidas de incentivo para apoiar a execução do Plano Diretor Europeu de Gestão do Tráfego Aéreo (JO L 123 de 4.5.2013, p. 1).
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc16-L_2021427PT.01001701-E0016) Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, de 4 de julho de 2018, relativo a regras comuns no domínio da aviação civil que cria a Agência da União Europeia para a Segurança da Aviação, altera os Regulamentos (CE) n.º 2111/2005, (CE) n.º 1008/2008, (UE) n.º 996/2010 e (UE) n.º 376/2014 e as Diretivas 2014/30/UE e 2014/53/UE do Parlamento Europeu e do Conselho, e revoga os Regulamentos (CE) n.º 552/2004 e (CE) n.º 216/2008 do Parlamento Europeu e do Conselho e o Regulamento (CEE) n.º 3922/91 do Conselho ([JO L 212 de 22.8.2018, p. 1](http://publications.europa.eu/resource/oj/JOL_2018_212_R_TOC)).
-
-> [(^17^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc17-L_2021427PT.01001701-E0017) Decisão n.º 1982/2006/CE do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativa ao Sétimo Programa-Quadro da Comunidade Europeia de atividades em matéria de investigação, desenvolvimento tecnológico e demonstração (2007 a 2013) Declarações da Comissão ([JO L 412 de 30.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_412_R_TOC)).
-
-> [(^18^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc18-L_2021427PT.01001701-E0018) Regulamento (CE) n.º 549/2004 do Parlamento Europeu e do Conselho, de 10 de março de 2004, que estabelece o quadro para a realização do céu único europeu ([JO L 96 de 31.3.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC)).
-
-> [(^19^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc19-L_2021427PT.01001701-E0019) Regulamento (CE) n.º 219/2007 do Conselho, de 27 de fevereiro de 2007, relativo à constituição de uma empresa comum para a realização do sistema europeu de gestão do tráfego aéreo de nova geração (SESAR) ([JO L 64 de 2.3.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_064_R_TOC)).
-
-> [(^20^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc20-L_2021427PT.01001701-E0020) Decisão 2009/320/CE do Conselho, de 30 de março de 2009, que aprova o Plano Diretor Europeu de Gestão do Tráfego Aéreo do Projeto de Investigação e Gestão do Tráfego Aéreo no Céu Único Europeu (SESAR) ([JO L 95 de 9.4.2009, p. 41](http://publications.europa.eu/resource/oj/JOL_2009_095_R_TOC)).
-
-> [(^21^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc21-L_2021427PT.01001701-E0021) Regulamento (UE) 2021/1153 do Parlamento Europeu e do Conselho, de 7 de julho de 2021, que cria o Mecanismo Interligar a Europa e revoga os Regulamentos (UE) n.º 1316/2013 e (UE) n.º 283/2014 ([JO L 249 de 14.7.2021, p. 38](http://publications.europa.eu/resource/oj/JOL_2021_249_R_TOC)).
-
-> [(^22^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc22-L_2021427PT.01001701-E0022) Regulamento (UE) 2021/694 do Parlamento Europeu e do Conselho de 29 de abril de 2021 que cria o Programa Europa Digital e revoga a Decisão (UE) 2015/2240 ([JO L 166 de 11.5.2021, p. 1](http://publications.europa.eu/resource/oj/JOL_2021_166_R_TOC)).
-
-> [(^23^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc23-L_2021427PT.01001701-E0023) Regulamento (UE) 2021/523 do Parlamento Europeu e do Conselho de 24 de março de 2021 que cria o Programa InvestEU e que altera o Regulamento (UE) 2015/1017 ([JO L 107 de 26.3.2021, p. 30](http://publications.europa.eu/resource/oj/JOL_2021_107_R_TOC)).
-
-> [(^24^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc24-L_2021427PT.01001701-E0024) Regulamento (UE) n.º 557/2014 do Conselho, de 6 de maio de 2014, que cria a Empresa Comum «Iniciativa sobre Medicamentos Inovadores 2» ([JO L 169 de 7.6.2014, p. 54](http://publications.europa.eu/resource/oj/JOL_2014_169_R_TOC)).
-
-> [(^25^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc25-L_2021427PT.01001701-E0025) Regulamento (UE) n.º 558/2014 do Conselho, de 6 de maio de 2014, que estabelece a Empresa Comum Clean Sky 2 ([JO L 169 de 7.6.2014, p. 77](http://publications.europa.eu/resource/oj/JOL_2014_169_R_TOC)).
-
-> [(^26^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc26-L_2021427PT.01001701-E0026) Regulamento (UE) n.º 559/2014 do Conselho, de 6 de maio de 2014, que cria a Empresa Comum «Pilhas de Combustível e Hidrogénio 2» ([JO L 169 de 7.6.2014, p. 108](http://publications.europa.eu/resource/oj/JOL_2014_169_R_TOC)).
-
-> [(^27^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc27-L_2021427PT.01001701-E0027) Regulamento (UE) n.º 560/2014 do Conselho, de 6 de maio de 2014, que estabelece a Empresa Comum Bioindústrias ([JO L 169 de 7.6.2014, p. 130](http://publications.europa.eu/resource/oj/JOL_2014_169_R_TOC)).
-
-> [(^28^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc28-L_2021427PT.01001701-E0028) Regulamento (UE) n.º 561/2014 do Conselho, de 6 de maio de 2014, que cria a Empresa Comum ECSEL ([JO L 169 de 7.6.2014, p. 152](http://publications.europa.eu/resource/oj/JOL_2014_169_R_TOC)).
-
-> [(^29^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc29-L_2021427PT.01001701-E0029) Regulamento (UE) n.º 642/2014 do Conselho, de 16 de junho de 2014, que cria a empresa comum Shift2Rail ([JO L 177 de 17.6.2014, p. 9](http://publications.europa.eu/resource/oj/JOL_2014_177_R_TOC)).
-
-> [(^30^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc30-L_2021427PT.01001701-E0030) [JO L 56 de 4.3.1968, p. 1](http://publications.europa.eu/resource/oj/JOL_1968_056_R_TOC).
-
-> [(^31^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc31-L_2021427PT.01001701-E0031) Decisão (UE, Euratom) 2015/443 da Comissão, de 13 de março de 2015, relativa à segurança na Comissão ([JO L 72 de 17.3.2015, p. 41](http://publications.europa.eu/resource/oj/JOL_2015_072_R_TOC)).
-
-> [(^32^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc32-L_2021427PT.01001701-E0032) Decisão (UE, Euratom) 2015/444 da Comissão, de 13 de março de 2015, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE ([JO L 72 de 17.3.2015, p. 53](http://publications.europa.eu/resource/oj/JOL_2015_072_R_TOC)).
-
-> [(^33^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc33-L_2021427PT.01001701-E0033) Regulamento (Euratom, CE) n.º 2185/96 do Conselho, de 11 de novembro de 1996, relativo às inspeções e verificações no local efetuadas pela Comissão para proteger os interesses financeiros das Comunidades Europeias contra a fraude e outras irregularidades ([JO L 292 de 15.11.1996, p. 2](http://publications.europa.eu/resource/oj/JOL_1996_292_R_TOC)).
-
-> [(^34^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc34-L_2021427PT.01001701-E0034) Regulamento (UE, Euratom) n.º 883/2013 do Parlamento Europeu e do Conselho, de 11 de setembro de 2013, relativo aos inquéritos efetuados pelo Organismo Europeu de Luta Antifraude (OLAF) e que revoga o Regulamento (CE) n.º 1073/1999 do Parlamento Europeu e do Conselho e o Regulamento (Euratom) n.º 1074/1999 do Conselho ([JO L 248 de 18.9.2013, p. 1](http://publications.europa.eu/resource/oj/JOL_2013_248_R_TOC)).
-
-> [(^35^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc35-L_2021427PT.01001701-E0035) Regulamento (UE) 2017/1939 do Conselho, de 12 de outubro de 2017, que dá execução a uma cooperação reforçada para a instituição da Procuradoria Europeia ([JO L 283 de 31.10.2017, p. 1](http://publications.europa.eu/resource/oj/JOL_2017_283_R_TOC)).
-
-> [(^36^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc36-L_2021427PT.01001701-E0036) [JO L 136 de 31.5.1999, p. 15](http://publications.europa.eu/resource/oj/JOL_1999_136_R_TOC).
-
-> [(^37^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc37-L_2021427PT.01001701-E0037) Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão ([JO L 145 de 31.5.2001, p. 43](http://publications.europa.eu/resource/oj/JOL_2001_145_R_TOC)).
-
-> [(^38^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc38-L_2021427PT.01001701-E0038) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE ([JO L 295 de 21.11.2018, p. 39](http://publications.europa.eu/resource/oj/JOL_2018_295_R_TOC)).
-
-> [(^39^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc39-L_2021427PT.01001701-E0039) Diretiva (UE) 2016/797 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, relativa à interoperabilidade do sistema ferroviário na União Europeia ([JO L 138 de 26.5.2016, p. 44](http://publications.europa.eu/resource/oj/JOL_2016_138_R_TOC)).
-
-> [(^40^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc40-L_2021427PT.01001701-E0040) Diretiva 2012/34/UE do Parlamento Europeu e do Conselho, de 21 de novembro de 2012, que estabelece um espaço ferroviário europeu único ([JO L 343 de 14.12.2012, p. 32](http://publications.europa.eu/resource/oj/JOL_2012_343_R_TOC)).
-
-> [(^41^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc41-L_2021427PT.01001701-E0041) Regulamento (UE) 2016/796 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, relativo à Agência Ferroviária da União Europeia e que revoga o Regulamento (CE) n.º 881/2004 ([JO L 138 de 26.5.2016, p. 1](http://publications.europa.eu/resource/oj/JOL_2016_138_R_TOC)).
-
-> [(^42^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc42-L_2021427PT.01001701-E0042) Regulamento (UE) 2021/947 do Parlamento Europeu e do Conselho, de 9 de junho de 2021, que cria o Instrumento de Vizinhança, de Cooperação para o Desenvolvimento e de Cooperação Internacional — Europa Global, e que altera e revoga a Decisão n.º 466/2014/UE e revoga o Regulamento (UE) 2017/1601 e o Regulamento (CE, Euratom) n.º 480/2009 do Conselho ([JO L 209 de 14.6.2021, p. 1](http://publications.europa.eu/resource/oj/JOL_2021_209_R_TOC)).
-
-> [(^43^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc43-L_2021427PT.01001701-E0043) Regulamento de Execução (UE) n.º 409/2013 da Comissão, de 3 de maio de 2013, relativo à definição de projetos comuns, ao estabelecimento de um mecanismo de governação e à identificação de medidas de incentivo para apoiar a execução do Plano Diretor Europeu de Gestão do Tráfego Aéreo ([JO L 123 de 4.5.2013, p. 1](http://publications.europa.eu/resource/oj/JOL_2013_123_R_TOC)).
-
-> [(^44^)](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntc44-L_2021427PT.01001701-E0044) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão ([JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC)).
+> ([^16^](http://publications.europa.eu/resource/cellar/10fdd4c3-7d75-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#src.E0016)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).

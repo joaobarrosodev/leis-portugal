@@ -10,4 +10,4 @@ c) Contribuir para facilitar o alinhamento das estratégias de saúde mundial da
 
 d) Atrair investimento adicional mediante o envolvimento de parceiros dos sectores privado, público e caritativo;
 
-e) Promover sinergias, a colaboração e ações conjuntas com o Instrumento de Vizinhança, de Cooperação para o Desenvolvimento e de Cooperação Internacional criado pelo Regulamento (UE) 2021/947 do Parlamento Europeu e do Conselho [([^42])](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntr42-L_2021427PT.01001701-E0042), em especial para o reforço das capacidades e a partilha de instalações e infraestruturas.
+e) Promover sinergias, a colaboração e ações conjuntas com o Instrumento de Vizinhança, de Cooperação para o Desenvolvimento e de Cooperação Internacional criado pelo Regulamento (UE) 2021/947 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/10fdd4c3-7d75-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#E0014)), em especial para o reforço das capacidades e a partilha de instalações e infraestruturas.

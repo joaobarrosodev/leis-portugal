@@ -1,6 +1,6 @@
 ###### Artigo 98.º — Colaboração com a Agência Ferroviária da União Europeia
 
-A Empresa Comum do Sector Ferroviário Europeu assegura uma estreita colaboração com a Agência Ferroviária da União Europeia, em especial no que respeita à execução do plano diretor. Nos termos do artigo 40.º do Regulamento (UE) 2016/796 do Parlamento Europeu e do Conselho [([^41])](http://publications.europa.eu/resource/cellar/16bfbcb0-5184-11ec-91ac-01aa75ed71a1.0019.03/DOC_1#ntr41-L_2021427PT.01001701-E0041), esta colaboração consiste nas seguintes funções consultivas:
+A Empresa Comum do Sector Ferroviário Europeu assegura uma estreita colaboração com a Agência Ferroviária da União Europeia, em especial no que respeita à execução do plano diretor. Nos termos do artigo 40.º do Regulamento (UE) 2016/796 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/10fdd4c3-7d75-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#E0013)), esta colaboração consiste nas seguintes funções consultivas:
 
 a) Contribuir para as necessidades de investigação relativas à realização do espaço ferroviário europeu único, para consideração por parte da Empresa Comum do Sector Ferroviário Europeu no quadro do plano diretor e suas alterações, bem como nos programas de trabalho;
 
