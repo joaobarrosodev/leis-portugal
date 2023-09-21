@@ -1,0 +1,7 @@
+###### Artigo 13.º — Sinergias com outros programas da União
+
+1. O Programa deve permitir sinergias com outros programas da União, conforme descrito no anexo III, em especial através de mecanismos de financiamento complementar com programas da União cujas formas de gestão o permitam. O financiamento de outros programas pode ser efetuado de forma sequencial, de forma alternativa ou através da combinação de fundos, inclusive o financiamento de ações conjuntas. A Comissão assegura que a consecução dos objetivos específicos não é posta em causa pelos esforços destinados a tirar proveito do caráter complementar do Programa com outros programas da União.
+
+2. A Comissão, em cooperação com os Estados-Membros, garante a consonância global e a complementaridade do Programa com as políticas e os programas pertinentes da União. Para o efeito, a Comissão facilita a criação de mecanismos adequados de coordenação entre as autoridades competentes e entre estas autoridades e a Comissão e estabelece os instrumentos de acompanhamento adequados para garantir de forma sistemática sinergias entre o Programa e os instrumentos de financiamento pertinentes da União. Os mecanismos a que se refere o n.º 1 devem contribuir para evitar duplicações e maximizar o impacto positivo das despesas.
+
+3. As sinergias do objetivo específico n.º 6 com outros programas da União são descritas no artigo 6.º e no anexo III do Regulamento (UE) 2023/1781.

@@ -1,0 +1,15 @@
+###### Artigo 12.º — Segurança
+
+1. As ações realizadas no âmbito do Programa devem cumprir as regras de segurança aplicáveis inclusive o direito da União e o direito nacional, em especial, em matéria de proteção das informações classificadas contra a divulgação não autorizada. As ações realizadas fora da União que utilizam ou geram informações classificadas estão sujeitas, para além do cumprimento dos requisitos acima referidos, ao acordo em matéria de segurança celebrado entre a União e o país terceiro no qual a atividade é realizada.
+
+2. Se for caso disso, as propostas e os concursos apresentados pelos candidatos devem incluir uma autoavaliação da segurança, que identifique quaisquer problemas de segurança e especifique a forma como estas questões serão tratadas a fim de respeitar o direito da União e o direito nacional.
+
+3. Se for caso disso, a Comissão ou o organismo encarregado da execução do Programa procede a um controlo de segurança das propostas de financiamento apresentadas pelos candidatos que apresentem problemas de segurança.
+
+4. Se for caso disso, as ações levadas a cabo no âmbito do programa devem cumprir a Decisão (UE, Euratom) 2015/444/da Comissão ([^4^](http://publications.europa.eu/resource/cellar/756f32f3-88af-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0004)) e as regras de execução dessa decisão.
+
+5. O programa de trabalho pode igualmente prever que as entidades jurídicas estabelecidas em países associados e as entidades jurídicas estabelecidas na União, mas controladas a partir de países terceiros não sejam elegíveis para participar em todas ou em algumas das ações no quadro do objetivo específico n.º 3, por razões de segurança devidamente justificadas. Nesses casos, os convites à apresentação de propostas e os concursos devem ser limitados às entidades jurídicas estabelecidas ou consideradas como estando estabelecidas nos Estados-Membros e controladas pelos Estados-Membros ou por cidadãos dos Estados-Membros.
+
+6. Se devidamente justificado por razões de segurança, o programa de trabalho pode igualmente prever que as entidades jurídicas estabelecidas em países associados e as entidades jurídicas estabelecidas na União, mas controladas a partir de países terceiros, sejam elegíveis para participação em todas ou em algumas das ações no âmbito dos objetivos específicos n.^os^ 1, 2 e 6, mas apenas se cumprirem os requisitos que devem ser respeitados por essas entidades jurídicas a fim de garantir a proteção dos interesses essenciais de segurança da União e dos Estados-Membros e de garantir a proteção das informações dos documentos classificados. Esses requisitos devem constar do programa de trabalho.
+
+7. Se for caso disso, a Comissão ou o organismo encarregado da execução do Programa realizam verificações de segurança. O financiamento das ações que não cumprem os requisitos em matéria de segurança a que se refere o presente artigo pode ser suspenso, cancelado ou reduzido a qualquer momento, em conformidade com o Regulamento Financeiro.

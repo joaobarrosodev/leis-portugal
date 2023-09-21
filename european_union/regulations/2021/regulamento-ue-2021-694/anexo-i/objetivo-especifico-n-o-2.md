@@ -1,0 +1,11 @@
+### Objetivo específico n.º 2 — Inteligência artificial
+
+O Programa desenvolve e reforça capacidades essenciais de IA na Europa, nomeadamente recursos de dados e repositórios de algoritmos, e disponibiliza essas capacidades a todas as administrações públicas e empresas, e reforça e fomenta ligações em rede entre as instalações existentes e as recentemente criadas nos Estados-Membros para ensaios e experimentação no domínio da IA.
+
+As ações iniciais e, se for caso disso, posteriores, ao abrigo do presente objetivo incluem:
+
+1. A criação a nível europeu de espaços comuns de dados que tornarão acessíveis informações públicas de toda a Europa, inclusive as provenientes da reutilização de informações do setor público, e passarão a constituir uma fonte de dados para soluções de IA. Esses espaços estarão abertos aos setores público e privado. Para promover uma maior utilização, os dados existentes num espaço deverão ser interoperáveis, em especial através de formatos de dados que sejam abertos, legíveis por máquina, normalizados e documentados, tanto no quadro das interações entre os setores público e privado como dentro de cada setor e entre setores (interoperabilidade semântica).
+
+2. Desenvolvimento de bibliotecas ou interfaces para repositórios europeus comuns de algoritmos, facilmente acessíveis a todos os potenciais utilizadores europeus com base em termos equitativos, razoáveis e não discriminatórios. As empresas e o setor público podem identificar e adquirir a solução mais indicada para dar resposta às suas necessidades.
+
+3. O coinvestimento com os Estados-Membros em instalações de referência mundial para ensaios e experimentação em contexto real centrados nas aplicações da IA em setores essenciais como a saúde, a monitorização da Terra ou do ambiente, os transportes e a mobilidade, a segurança, a produção industrial ou as finanças, bem como noutros domínios de interesse público. Essas instalações estarão abertas a todos os intervenientes europeus e ligados à rede de Polos Europeus de Inovação Digital. Essas instalações devem estar equipadas com importantes recursos de computação e tratamento de dados, bem como com as mais recentes tecnologias de inteligência artificial, incluindo novos domínios, tais como os sistemas informáticos neuromórficos, a aprendizagem profunda e a robótica, ou devem estar ligados a esses recursos.
