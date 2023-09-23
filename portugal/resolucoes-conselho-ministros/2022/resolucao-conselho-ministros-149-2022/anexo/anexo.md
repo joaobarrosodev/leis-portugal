@@ -1,0 +1,7 @@
+## Anexo — Nota curricular
+
+(a que se refere o n.º 3)
+
+Joana Gomes Cardoso (1975), foi doutoranda do programa de Doutoramento em Antropologia do Instituto de Ciências Sociais (2015); é mestre em Culturas e Desenvolvimento pela Universidade Católica de Lovaina (2009); licenciada em Relações Internacionais pela Universidade Lusíada (1997); jornalista do canal CNN em Nova Iorque e Nova Deli (1998-2000); trabalhou na fundação da Sic-Notícias, da qual foi pivot e correspondente em Bruxelas (2001-2005); diretora de Comunicação do European Institutions Office da Amnistia Internacional (2006-2009); diretora-geral do Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais do Ministério da Cultura (2010); vice-presidente do Conselho Nacional para a Cultura. De 2012 a 2015, vice-presidente da Amnistia Internacional Portugal. De 2015 a 2022, presidente do conselho de administração da Empresa de Gestão de Equipamentos e Animação Cultural, E. M., S. A. (EGEAC E..M.), responsável pela gestão dos espaços culturais de Lisboa e pela programação de eventos de espaço público. Em 2018 eleita presidente do Conselho da Faculdade de Ciências Sociais (FCSH) da Universidade Nova. Em 2021 recebeu a ordem de Chevalier des Arts et des Lettres do governo francês.
+
+> Aditado pelo/a Anexo do/a [Resolução do Conselho de Ministros n.º 114/2023 - Diário da República n.º 185/2023, Série I de 2023-09-22](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/114-2023-221937434), em vigor a partir de 2023-09-23, produz efeitos a partir de 2023-09-08
