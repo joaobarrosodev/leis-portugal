@@ -73,3 +73,7 @@
 [Anexo I — Tipos de aposta](anexo-i/anexo.md)
 
 ## Anexo II — (a que se referem o n.º 3 do artigo 7.º, o n.º 2 do artigo 10.º, o n.º 1 do artigo 17.º e o n.º 2 do artigo 30.º)
+
+[Tabela 1 — Modalidades de aposta nos Terminais](anexo-ii/tabela-1.md)
+
+[Tabela 2 — Montante Total a pagar](anexo-ii/tabela-2.md)

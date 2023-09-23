@@ -28,4 +28,8 @@ l) «Prognóstico», uma das respostas possíveis à pergunta que é colocada ao
 
 m) «Tempo regulamentar», o período de tempo de duração total de um evento desportivo, de acordo com as normas regulamentares aplicáveis a cada modalidade e evento desportivo, incluindo as eventuais paragens de jogo ou os tempos adicionais concedidos por decisão da arbitragem no decurso do evento desportivo, sem incluir os eventuais e posteriores prolongamentos ou sessões de marcação de grandes penalidades;
 
-n) «Tipo de Aposta», a pergunta colocada ao apostador, sobre factos que ocorrem no decurso de determinado período de jogo de um ou vários eventos desportivos, nos termos previstos no artigo 6.º
+n) «Jogo» o período de tempo de duração total de um evento desportivo que compreende o 'tempo regulamentar' e os prolongamentos ou outro método de desempate;
+
+o) «Tipo de Aposta», a pergunta colocada ao apostador, sobre factos que ocorrem no decurso de determinado período de jogo de um ou vários eventos desportivos, nos termos previstos no artigo 6.º
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 288/2023 - Diário da República n.º 185/2023, Série I de 2023-09-22](https://diariodarepublica.pt/dr/detalhe/portaria/288-2023-221937436), em vigor a partir de 2023-09-23

@@ -8,4 +8,8 @@
 
 4 - As cotas podem ser alteradas pelo Departamento de Jogos durante o período de aceitação das apostas sem necessidade de aviso prévio.
 
-5 - Na oferta de apostas desportivas à cota não constam eventos desportivos especialmente destinados a menores ou nos quais estes participem enquanto intervenientes principais.
+5 - A desvantagem e o total de golos, pontos, cantos, remates ou ensaios podem ser alterados pelo Departamento de Jogos durante o período de aceitação das apostas sem necessidade de aviso prévio.
+
+6 - Na oferta de apostas desportivas à cota não constam eventos desportivos especialmente destinados a menores ou nos quais estes participem enquanto intervenientes principais.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 288/2023 - Diário da República n.º 185/2023, Série I de 2023-09-22](https://diariodarepublica.pt/dr/detalhe/portaria/288-2023-221937436), em vigor a partir de 2023-09-23

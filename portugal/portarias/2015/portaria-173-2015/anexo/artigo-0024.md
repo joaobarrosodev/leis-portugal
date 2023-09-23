@@ -1,6 +1,6 @@
 ###### Artigo 24.º — Júri dos concursos
 
-1 - Ao júri dos concursos, com a constituição fixada no artigo 30.º dos Estatutos da Santa Casa da Misericórdia de Lisboa, aprovados pelo artigo 1.º do Decreto-Lei n.º 235/2008, de 3 de dezembro, e alterados pelos Decretos-Leis n.os 114/2011, de 30 de novembro e 67/2015, de 29 de abril, compete também:
+1 - Ao júri dos concursos, com a constituição fixada no artigo 30.º dos Estatutos da Santa Casa da Misericórdia de Lisboa, aprovados pelo artigo 1.º do Decreto-Lei n.º 235/2008, de 3 de dezembro, na sua redação atual, compete também:
 
 a) A receção e a guarda em segurança dos certificados diários dos registos selados das apostas efetuadas através do sistema de registo e validação informático, previstas no n.º 1 do artigo 15.º
 
@@ -15,3 +15,5 @@ a) Por amostragem, quando os respetivos valores forem inferiores a (euro)2.500;
 b) Diretamente pelo júri dos concursos, quando iguais ou superiores a (euro)2.500.
 
 3 - Das operações previstas no n.º 1 é lavrada ata.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 288/2023 - Diário da República n.º 185/2023, Série I de 2023-09-22](https://diariodarepublica.pt/dr/detalhe/portaria/288-2023-221937436), em vigor a partir de 2023-09-23
