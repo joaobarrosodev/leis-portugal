@@ -8,7 +8,7 @@
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
 
-[Artigo 3.º — Balcão do Empreendedor](artigo-0003.md)
+[Artigo 3.º — Sistemas de informação](artigo-0003.md)
 
 [Artigo 4.º — Entidade coordenadora](artigo-0004.md)
 
@@ -28,6 +28,8 @@
 
 #### Secção II — Atividade em domínio público do Estado
 
+[Artigo 10.º — Procedimentos](artigo-0010.md)
+
 ##### Subsecção I — Licenciamento azul
 
 [Artigo 11.º — Âmbito](artigo-0011.md)
@@ -37,6 +39,18 @@
 ##### Subsecção II — Licenciamento geral
 
 [Artigo 13.º — Âmbito](artigo-0013.md)
+
+##### Subsecção iii — Atribuição de título de atividade aquícola nos procedimentos sujeitos à concorrência
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 83/2023 - Diário da República n.º 186/2023, Série I de 2023-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2023-221990535), em vigor a partir de 2023-09-26
+
+[Artigo 13.º-A — Fase preliminar do procedimento sujeito à concorrência](artigo-0013-a.md)
+
+[Artigo 13.º-B — Fase de avaliação do procedimento sujeito à concorrência](artigo-0013-b.md)
+
+[Artigo 13.º-C — Fase final do procedimento sujeito à concorrência](artigo-0013-c.md)
+
+[Artigo 13.º-D — Direito de preferência no procedimento sujeito à concorrência](artigo-0013-d.md)
 
 #### Secção III — Licenciamento simultâneo de estabelecimentos
 
@@ -62,13 +76,15 @@
 
 [Artigo 23.º — Alteração do estabelecimento ou das condições de exploração](artigo-0023.md)
 
-[Artigo 24.º — Taxa Aquícola](artigo-0024.md)
+[Artigo 24.º — Taxa Aquícola Única](artigo-0024.md)
 
 ### Capítulo IV — Do exercício da atividade aquícola
 
 #### Secção I — Instalação e exploração do estabelecimento
 
 [Artigo 25.º — Instalação e exploração](artigo-0025.md)
+
+[Artigo 25.º-A — Instalações de apoio](artigo-0025-a.md)
 
 [Artigo 26.º — Prazos](artigo-0026.md)
 
@@ -77,6 +93,8 @@
 [Artigo 27.º — Introdução e apanha de espécimes](artigo-0027.md)
 
 [Artigo 28.º — Tamanho dos espécimes](artigo-0028.md)
+
+[Artigo 28.º-A — Repovoamento](artigo-0028-a.md)
 
 [Artigo 29.º — Embarcações auxiliares](artigo-0029.md)
 
@@ -124,8 +142,14 @@
 
 [Artigo 46.º — Norma transitória](artigo-0046.md)
 
+[Artigo 46.º-A — Procedimento de verificação das autorizações e licenças](artigo-0046-a.md)
+
+[Artigo 46.º-B — Relocalização de estabelecimentos](artigo-0046-b.md)
+
 [Artigo 47.º — Norma revogatória](artigo-0047.md)
 
 [Artigo 48.º — Entrada em vigor](artigo-0048.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — [a que se refere a alínea c) do n.º 3 do artigo 8.º]](anexo/anexo.md)

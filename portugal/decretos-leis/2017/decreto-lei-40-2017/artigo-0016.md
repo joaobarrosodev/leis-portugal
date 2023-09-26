@@ -10,8 +10,10 @@
 
 5 - Caso o interessado pretenda instalar uma unidade de maneio para estabelecimento de culturas originário para o qual já foi emitido TAA, deve seguir um dos seguintes procedimentos:
 
-a) Comunicação prévia com prazo ou autorização, nos casos de a unidade de maneio se localizar em propriedade privada ou em domínio privado do Estado;
+a) Comunicação prévia com prazo nos casos de a unidade de maneio se localizar em propriedade privada ou em domínio privado do Estado;
 
 b) Licenciamento geral, nos restantes casos.
 
 6 - O título atribuído nos termos do número anterior é averbado ao TAA do estabelecimento de culturas originário.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83/2023 - Diário da República n.º 186/2023, Série I de 2023-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2023-221990535), em vigor a partir de 2023-09-26

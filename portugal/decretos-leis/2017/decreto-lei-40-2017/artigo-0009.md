@@ -14,7 +14,7 @@
 
 7 - No prazo de dois dias após a instrução completa do pedido, a entidade coordenadora disponibiliza o processo às entidades públicas que devam obrigatoriamente pronunciar-se sobre o pedido, tendo em conta as respetivas atribuições e competências.
 
-8 - Caso alguma das entidades competentes em razão da matéria se pronuncie desfavoravelmente, cabe à entidade coordenadora notificar o interessado, no prazo de dois dias, para, querendo, pronunciar-se e reformular o pedido, no prazo de 10 dias.
+8 - Caso alguma das entidades competentes em razão da matéria se pronuncie desfavoravelmente, cabe à entidade coordenadora notificar o interessado, no prazo de dois dias, para, querendo, pronunciar-se ou reformular o pedido, no prazo de 10 dias.
 
 9 - Findo o prazo previsto no número anterior, a entidade coordenadora remete o processo à entidade que tenha emitido parecer desfavorável, para pronúncia final, no prazo de cinco dias.
 
@@ -24,8 +24,12 @@
 
 12 - No caso de o estabelecimento de culturas em águas marinhas, em águas interiores ou estabelecimento conexo localizado em propriedade privada ou em domínio privado do Estado carecer de NCV para iniciar a exploração, este número é emitido de imediato após emissão do parecer favorável da DGAV.
 
-13 - No prazo de 10 dias contados do termo dos prazos referidos no n.º 2 do artigo 6.º, ou no n.º 9 do presente artigo, consoante o caso, a entidade coordenadora profere decisão e, no caso de a mesma ser favorável, emite o título e notifica o interessado, no prazo de dois dias, dando-se início à contagem do prazo para a instalação do estabelecimento.
+13 - No prazo de 10 dias contados do termo dos prazos referidos no n.º 3 do artigo 6.º ou no n.º 9 do presente artigo, consoante o caso, a entidade coordenadora profere decisão e, no caso de a mesma ser favorável, emite o título e notifica o interessado, no prazo de dois dias, dando-se início à contagem do prazo para a instalação do estabelecimento.
 
 14 - Os títulos dos estabelecimentos de culturas em águas marinhas, em águas interiores e estabelecimentos conexos sujeitos a autorização são válidos pelo prazo máximo de 25 anos, podendo a entidade coordenadora fixar um prazo inferior, mediante decisão fundamentada.
 
 15 - Quando, nos casos referidos no número anterior, exista rejeição de águas residuais em domínio hídrico, a autorização é válida pelo prazo máximo de 10 anos.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 83/2023 - Diário da República n.º 186/2023, Série I de 2023-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2023-221990535), em vigor a partir de 2023-09-26
+
+> Retificado pelo/a [Declaração de Retificação n.º 15-A/2017 - Diário da República n.º 107/2017, 1º Suplemento, Série I de 2017-06-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/15-a-2017-107463658), em vigor a partir de 2017-04-05

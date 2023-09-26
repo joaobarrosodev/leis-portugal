@@ -8,4 +8,6 @@
 
 4 - A caução pode ser prestada por depósito em dinheiro, mediante garantia bancária, seguro-caução, garantia financeira ou instrumento financeiro equivalente.
 
-5 - Caso o titular do TAA cumpra e faça prova do cumprimento do disposto no n.º 3 do artigo 17.º, a entidade coordenadora procede ao levantamento da caução no prazo máximo de 10 dias após a data de caducidade do TAA.
+5 - Caso o titular do TAA cumpra e faça prova do cumprimento do disposto no n.º 4 do artigo 17.º, a entidade coordenadora procede ao levantamento da caução no prazo máximo de 10 dias após a data de caducidade do TAA.
+
+> Retificado pelo/a [Declaração de Retificação n.º 15-A/2017 - Diário da República n.º 107/2017, 1º Suplemento, Série I de 2017-06-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/15-a-2017-107463658), em vigor a partir de 2017-04-05

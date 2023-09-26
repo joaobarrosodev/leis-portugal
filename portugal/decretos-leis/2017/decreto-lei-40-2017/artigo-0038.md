@@ -18,6 +18,8 @@ b) Até ao início do cumprimento de sanção acessória de efeito equivalente �
 
 c) Até à superveniência de decisão administrativa ou judicial que não condene o arguido às sanções acessórias previstas no artigo anterior, quando tenha sido decretada medida cautelar de efeito equivalente;
 
-d) Até à ultrapassagem do prazo de instrução estabelecido pelo artigo 48.º
+d) Até à ultrapassagem do prazo de instrução.
 
-3 - Quando, nos termos da alínea c) do n.º 1, seja determinada a suspensão total das atividades exercidas pelo arguido e este venha a ser condenado, no mesmo processo, em sanção acessória que consista em interdição ou inibição do exercício das mesmas atividades ou funções, é descontado por inteiro no cumprimento da sanção acessória o tempo de duração da suspensão preventiva.
+3 - Quando, nos termos da alínea b) do n.º 1, seja determinada a suspensão total das atividades exercidas pelo arguido e este venha a ser condenado, no mesmo processo, em sanção acessória que consista em interdição do exercício das mesmas atividades ou funções, é descontado por inteiro no cumprimento da sanção acessória o tempo de duração da suspensão preventiva.
+
+> Retificado pelo/a [Declaração de Retificação n.º 15-A/2017 - Diário da República n.º 107/2017, 1º Suplemento, Série I de 2017-06-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/15-a-2017-107463658), em vigor a partir de 2017-04-05

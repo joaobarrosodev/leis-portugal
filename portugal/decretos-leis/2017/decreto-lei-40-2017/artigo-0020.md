@@ -1,3 +1,11 @@
 ###### Artigo 20.º — Renovação de Título de Atividade Aquícola
 
-Salvo o disposto quanto ao licenciamento azul, o TAA é suscetível de renovação, por uma única vez, por um igual período, mediante pedido fundamentado à entidade coordenadora competente, a qual profere decisão no prazo de 10 dias.
+1 - Sem prejuízo do disposto nos artigos 11.º e 12.º, referentes ao licenciamento azul, os TAA emitidos para estabelecimentos localizados em domínio privado são suscetíveis de renovação por iguais períodos, tendo em conta a natureza e a dimensão dos investimentos associados, bem como a sua relevância económica e ambiental para a região onde se insere o estabelecimento e desde que sejam cumpridas as condições de exploração para as quais estão autorizados.
+
+2 - Sem prejuízo do disposto nos artigos 11.º e 12.º, os TAA emitidos para estabelecimentos localizados em domínio público são suscetíveis de renovação por igual período, cumpridas as condições previstas no número anterior.
+
+3 - O pedido de renovação é efetuado no BMar, disponível no Portal Único de Serviços, consoante o caso, com a antecedência de seis meses relativamente à verificação do termo de validade do TAA.
+
+4 - A entidade coordenadora profere decisão no prazo de 10 dias, consultando previamente a entidade competente dos recursos hídricos, a APA, I. P., e o ICNF, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83/2023 - Diário da República n.º 186/2023, Série I de 2023-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2023-221990535), em vigor a partir de 2023-09-26
