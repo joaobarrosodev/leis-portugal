@@ -1,3 +1,0 @@
-## ANEXO C
-
-Suprimido intencionalmente.

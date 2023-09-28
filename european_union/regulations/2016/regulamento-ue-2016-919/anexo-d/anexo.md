@@ -1,3 +1,0 @@
-## ANEXO D
-
-Suprimido intencionalmente.

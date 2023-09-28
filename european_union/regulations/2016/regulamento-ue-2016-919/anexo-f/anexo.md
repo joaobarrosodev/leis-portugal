@@ -1,3 +1,0 @@
-## ANEXO F
-
-Suprimido intencionalmente.

@@ -1,3 +1,0 @@
-###### Artigo 10.º — Correções de erros
-
-Se forem detetados erros que impeçam o sistema de fornecer um serviço normal, a Agência deve, por sua própria iniciativa ou a pedido da Comissão, identificar o mais rapidamente possível as soluções necessárias para os corrigir, bem como uma avaliação do seu impacto sobre a compatibilidade e a estabilidade da implantação do ERTMS existente. Nesses casos, a Agência envia à Comissão um parecer sobre as referidas soluções e uma avaliação. A Comissão analisa o parecer da Agência, assistida pelo comité referido no artigo 51.º, n.º 1, da Diretiva (UE) 2016/797, e pode recomendar que as soluções especificadas no parecer da Agência sejam aplicáveis até à próxima revisão da ETI.
