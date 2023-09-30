@@ -1,6 +1,6 @@
 ### Estados-Membros ou respetivas zonas com o estatuto de indemnidade de infeção pelo VFCO
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/ea989ba9-1554-11ee-806b-01aa75ed71a1.0015.02/DOC_1#E0008) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/8a4856e7-6d4d-11ee-9220-01aa75ed71a1.0003.02/DOC_1#E0008) | Território |
 | --- | --- |
 | [▼M6](http://publications.europa.eu/resource/celex/32023R1071) |  |
 | Bélgica | Todo o território |
@@ -20,6 +20,8 @@
 | Letónia | Todo o território |
 | [▼M1](http://publications.europa.eu/resource/celex/32021R1008) |  |
 | Lituânia | Todo o território |
+| [▼M7](http://publications.europa.eu/resource/celex/32023R2057) |  |
+| Luxemburgo | Todo o território |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Hungria | Todo o território |
 | Países Baixos | Todo o território |
