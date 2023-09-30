@@ -72,9 +72,9 @@ f) O contributo de um aquecedor de apoio (se aplicável) para o cálculo da efic
 | --- | --- | --- | --- |
 | Aparelhos de ar condicionado, com excepção dos de conduta simples | arrefecimento | 27 (19) | 35 (24) |
 | aquecimento | 20 (máx. 15) | 7(6) |  |
-| Aparelhos de ar condicionado de conduta simples | arrefecimento | 35 (24) | 35 (24) [(^*1^)](http://publications.europa.eu/resource/cellar/22e243ac-e192-11ea-ad25-01aa75ed71a1.0019.02/DOC_1#E0007) |
-| aquecimento | 20 (12) | 20 (12) [(^*1^)](http://publications.europa.eu/resource/cellar/22e243ac-e192-11ea-ad25-01aa75ed71a1.0019.02/DOC_1#E0007) |  |
-| (^*1^)No caso dos aparelhos de ar condicionado de conduta simples, o condensador (evaporador), quando do arrefecimento (aquecimento), não recebe ar exterior, mas sim interior. |  |  |  |
+| Aparelhos de ar condicionado de conduta simples | arrefecimento | 35 (24) | 35 (24) [(^*1^)](http://publications.europa.eu/resource/cellar/41707c35-8305-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0007) |
+| aquecimento | 20 (12) | 20 (12) [(^*1^)](http://publications.europa.eu/resource/cellar/41707c35-8305-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0007) |  |
+| (^*1^) No caso dos aparelhos de ar condicionado de conduta simples, o condensador (evaporador), quando do arrefecimento (aquecimento), não recebe ar exterior, mas sim interior. |  |  |  |
 
 | Função / estação | Temperatura do ar interior (°C) | Temperatura do ar exterior (°C) | Temperatura bivalente (°C) | Temperatura-limite de funcionamento (°C) |
 | --- | --- | --- | --- | --- |

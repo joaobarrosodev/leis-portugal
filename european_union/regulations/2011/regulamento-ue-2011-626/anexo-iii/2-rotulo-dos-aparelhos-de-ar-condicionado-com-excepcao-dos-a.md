@@ -1,0 +1,101 @@
+#### 2 RÓTULO DOS APARELHOS DE AR CONDICIONADO, COM EXCEPÇÃO DOS APARELHOS DE AR CONDICIONADO DE CONDUTA SIMPLES E DE CONDUTA DUPLA
+
+a) O rótulo deve conter as seguintes informações:
+
+I. O nome do fornecedor ou marca registada;
+
+II. O identificador de modelo do fornecedor;
+
+III. O texto «SEER», com o desenho em cor azul de um ventilador e do fluxo de ar;
+
+IV. A eficiência energética; a ponta da seta que contém a classe de eficiência energética do aparelho de ar condicionado deve ficar ao mesmo nível que a ponta da seta correspondente à classe de eficiência energética;
+
+V. A carga de projeto para arrefecimento em kW, [**►M4**](http://publications.europa.eu/resource/celex/32023R2048) arredondada**◄** às décimas;
+
+VI. O rácio de eficiência energética sazonal (valor SEER), [**►M4**](http://publications.europa.eu/resource/celex/32023R2048) arredondado**◄** às décimas;
+
+VII. O consumo energético anual em kWh por ano, [**►M4**](http://publications.europa.eu/resource/celex/32023R2048) arredondado**◄** às unidades;
+
+VIII. O nível de potência sonora para as unidades interiores e exteriores, expresso em dB(A) re1 pW, arredondado às unidades.
+
+b) O formato do rótulo deve ser conforme com o ponto 2.5. Todavia, quando um modelo tenha recebido um rótulo ecológico da UE ao abrigo do Regulamento (CE) n.º 66/2010, pode acrescentar-se uma cópia do rótulo ecológico da UE.
+
+a) As informações enumeradas no ponto 2.1 devem ser incluídas no rótulo.
+
+b) Os pormenores de formato do rótulo devem ser conformes com o ponto 2.5.
+
+a) As informações enumeradas no ponto 2.1 devem ser incluídas no rótulo.
+
+b) Os pormenores de formato do rótulo devem ser conformes com o ponto 2.5.
+
+a) As informações enumeradas no ponto 2.1 devem ser incluídas no rótulo.
+
+b) Os pormenores de formato do rótulo devem ser conformes com o ponto 2.5.
+
+Especificações:
+
+i) O rótulo deve ter, pelo menos, uma largura de 100 mm e uma altura de 200 mm. Se o rótulo for impresso num formato maior, o seu conteúdo deve, contudo, manter-se proporcionado relativamente às especificações supra.
+
+ii) O fundo deve ser branco.
+
+iii) As cores têm os códigos CMAP – ciano, magenta, amarelo e preto, de acordo com o seguinte exemplo: 00-70-X-00: 0 % ciano, 70 % magenta, 100 % amarelo, 0 % preto.
+
+iv) O rótulo deve respeitar os requisitos que se seguem (os números referem-se à figura anterior):
+
+**Rebordo do rótulo UE:** traço: 5 pt – cor: ciano 100 % – cantos redondos: 3,5 mm.
+
+**Logótipo da UE:** Cores: X-80-00-00 e 00-00-X-00.
+
+**Logótipo de energia:**
+
+**Rebordo dos sublogótipos:** 1 pt – cor: ciano 100 % – comprimento: 93,7 mm.
+
+**Indicação SEER:**
+
+**Escala de A-G:**
+
+— **Seta:** altura: 7 mm, intervalo: 1,3 mm – cores:
+
+— **Texto:** Calibri bold 18 pt, maiúsculas, branco.
+
+**Classe de eficiência energética:**
+
+— **Seta:** Largura: 23 mm, altura: 15 mm, 100 % preto;
+
+— **Texto:** Calibri bold 29 pt, maiúsculas, branco.
+
+**Energia:**
+
+— **Texto:** Calibri normal 8 pt, maiúsculas, 100 % preto.
+
+**Capacidade nominal em kW:**
+
+**Valor SEER [**►M4**](http://publications.europa.eu/resource/celex/32023R2048) arredondado**◄** às décimas:**
+
+— **Rebordo:** 3 pt — cor: ciano 100% — cantos redondos: 3,5 mm.
+
+— **Texto «SEER»:** Calibri normal 14 pt, maiúsculas, 100% preto.
+
+— **Valor «X,Y»:** Calibri bold 22 pt, 100% preto.
+
+**Consumo energético anual em kWh/ano:**
+
+— **Texto «kWh/annum»:** Calibri normal 14 pt, 100 % preto.
+
+— **Valor «XY»:** Calibri bold 22 pt, 100 % preto.
+
+**Emissão de ruído:**
+
+— **Rebordo:** 2 pt – cor: ciano 100 % – cantos redondos: 3,5 mm.
+
+— **Valor:** Calibri bold 22 pt, 100 % preto.
+
+— **Texto:** Calibri normal 14 pt, 100 % preto.
+
+**Nome do fornecedor ou marca registada.**
+
+**Identificador de modelo do fornecedor:**
+
+**Período de referência:**
+
+— **Texto:** Calibri bold 10 pt.
