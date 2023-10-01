@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — ESTATUTO DA VÍTIMA](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais
