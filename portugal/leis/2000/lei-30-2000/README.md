@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2000-11-29 | Lei n.º 30/2000 |
 | 2011-12-01 | Decreto-Lei n.º 114/2011 |
+| 2023-10-01 | Lei n.º 55/2023 |
