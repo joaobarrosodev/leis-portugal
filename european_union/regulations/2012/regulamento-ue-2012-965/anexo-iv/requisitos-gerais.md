@@ -302,7 +302,7 @@ d) O operador deve conservar e manter atualizada a documentação de que consta 
 
 e) Mediante decisão da autoridade competente, o operador deve disponibilizar todos os registos do equipamento de registo de voo que tenham sido conservados;
 
-f) Sem prejuízo do disposto no Regulamento (UE) n.º 996/2010 e no Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/cc65d82b-045d-11ee-87ec-01aa75ed71a1.0018.02/DOC_1#E0077)):
+f) Sem prejuízo do disposto no Regulamento (UE) n.º 996/2010 e no Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/e94d6a34-5c5e-11ee-9220-01aa75ed71a1.0014.02/DOC_1#E0077)):
 
 1) Os registos sonoros de um equipamento de registo de voo não devem ser divulgados nem utilizados, exceto para garantir o bom funcionamento do equipamento, salvo se preenchidas todas as seguintes condições:
 

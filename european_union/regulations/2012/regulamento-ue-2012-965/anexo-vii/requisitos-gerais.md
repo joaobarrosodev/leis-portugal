@@ -54,7 +54,7 @@ iii) Os instrumentos e equipamento necessários para a realização do voo estã
 
 iv) A massa da aeronave e a localização do centro de gravidade permitem realizar o voo dentro dos limites prescritos nos documentos de aeronavegabilidade;
 
-v) o equipamento, a bagagem e a carga estão adequadamente carregados e acondicionados e continua a ser possível realizar uma evacuação de emergência; [**►M9**](http://publications.europa.eu/resource/celex/32016R1199) —————**◄**
+v) o equipamento, a bagagem e a carga estão adequadamente carregados e acondicionados e continua a ser possível realizar uma evacuação de emergência; [**►M9**](http://publications.europa.eu/resource/celex/32016R1199) e**◄**
 
 vi) as limitações operacionais da aeronave especificadas no manual de voo (AFM) não serão excedidas em momento algum durante o voo; [**►M9**](http://publications.europa.eu/resource/celex/32016R1199) e**◄**
 
@@ -178,6 +178,6 @@ a) Pode ser estabelecida uma lista de equipamento mínimo (MEL), tendo em conta 
 
 2) Deve ser elaborado um documento para cada aeronave, tendo em conta as condições operacionais e de manutenção pertinentes estabelecidas pelo operador; e
 
-3) A MEL deve basear-se na lista de equipamento mínimo de referência (MMEL), conforme definido nos dados estabelecidos em conformidade com o Regulamento (CE) n.º 748/2012 da Comissão ([^21^](http://publications.europa.eu/resource/cellar/cc65d82b-045d-11ee-87ec-01aa75ed71a1.0018.02/DOC_1#E0091)), e não deve ser menos restritiva do que a MMEL;
+3) A MEL deve basear-se na lista de equipamento mínimo de referência (MMEL), conforme definido nos dados estabelecidos em conformidade com o Regulamento (CE) n.º 748/2012 da Comissão ([^21^](http://publications.europa.eu/resource/cellar/e94d6a34-5c5e-11ee-9220-01aa75ed71a1.0014.02/DOC_1#E0091)), e não deve ser menos restritiva do que a MMEL;
 
 b) A MEL e as suas alterações devem ser notificadas à autoridade competente.
