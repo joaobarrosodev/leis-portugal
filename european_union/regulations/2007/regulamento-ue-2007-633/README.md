@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-06-08 | Regulamento (CE) n. o 633/2007 da Comissão, de 7 de Junho de 2007 |
 | 2011-04-12 | Regulamento (UE) n. o 283/2011 |
+| 2023-10-05 | leis-portugal (ato por identificar) |
