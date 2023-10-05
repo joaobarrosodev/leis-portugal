@@ -38,6 +38,8 @@ Para efeitos do presente regulamento, entende-se por:
 
 19. «Endereço de aeronave», combinação única de 24 bits disponível para atribuição a uma aeronave para efeitos de comunicação ar-solo, navegação e vigilância;
 
+19-A. «Identificação da aeronave», grupo de letras, algarismos ou combinação destes, idêntico ao indicativo de chamada da aeronave a utilizar nas comunicações ar-terra ou que constitui o seu equivalente em código, e que é usado para identificar a aeronave nas comunicações terra-terra dos serviços de tráfego aéreo;
+
 20. «Observação de aeronave», avaliação de um ou mais elementos meteorológicos a partir de uma aeronave em voo;
 
 21. «Informação Airmet», informação publicada por um centro de observação meteorológica relativamente à ocorrência ou possibilidade de ocorrência de fenómenos meteorológicos específicos em rota que possam afetar a segurança das operações de aeronaves realizadas a baixa altitude e que não estava incluída nas previsões publicadas para os voos a altitude baixa na região de informação de voo ou subárea em questão;
@@ -160,6 +162,8 @@ b) «Serviço automático de informação terminal por voz (Voice-ATIS)», prest
 
 69. «Duração estimada», estimativa do tempo necessário para seguir de um ponto significativo para outro;
 
+69-A. «Data estimada de saída dos calços», data estimada em que a aeronave iniciará o movimento associado à partida;
+
 70. «Hora estimada de saída da placa de estacionamento», hora em que se prevê que a aeronave inicie o movimento associado à partida;
 
 71. «Hora estimada de chegada (ETA)», no caso dos voos IFR, a hora a que se prevê que a aeronave chegue à vertical do ponto designado, definido por referência a ajudas à navegação, a partir do qual se prevê dar início a um procedimento de aproximação por instrumentos ou, se o aeródromo não tiver associada qualquer ajuda à navegação, a hora a que a aeronave chegue à vertical do aeródromo. No caso dos voos de acordo com as regras do voo visual (VFR), a hora a que está previsto a aeronave chegar à vertical do aeródromo;
@@ -206,6 +210,8 @@ a) uma operação de aproximação por instrumentos bidimensional (2D), que util
 
 b) uma operação de aproximação por instrumentos tridimensional (3D), que utiliza o guiamento de navegação lateral e vertical;
 
+89-B. «Sistema Integrado de Processamento do Plano de Voo Inicial (IFPS)», sistema integrado na rede europeia de gestão do tráfego aéreo através do qual é prestado um serviço centralizado de processamento e de distribuição de planos de voo, que procede à receção, validação e distribuição dos planos de voo, no espaço aéreo abrangido pelo presente regulamento;
+
 90. «Procedimento de aproximação por instrumentos (IAP)», conjunto de manobras predefinidas por referência a instrumentos de voo, com uma margem especificada de proteção contra obstáculos desde a posição de aproximação inicial ou, quando aplicável, desde o início de uma rota de chegada definida até um ponto a partir do qual pode ser completada uma aterragem e, se a aterragem não for completada, até uma posição em que são aplicáveis os critérios de espera ou em rota livre de obstáculos. Os procedimentos de aproximação por instrumentos são classificados do seguinte modo:
 
 a) *Procedimento de aproximação de não precisão (NPA)*. Um procedimento de aproximação por instrumentos concebido para operações de aproximação por instrumentos 2D de tipo A;
@@ -228,11 +234,15 @@ c) *Procedimento de aproximação de precisão (PA)*. Um procedimento de aproxim
 
 95-A. «Aeromodelo», uma aeronave não tripulada, que não uma aeronave-brinquedo, com um massa operacional não superior aos limites estabelecidos pela autoridade competente, capaz de voo sustentado na atmosfera e utilizada exclusivamente para exibição ou atividades recreativas;
 
-95-B. «Área montanhosa»: área em que o perfil do terreno sofre modificações, em que as mudanças da elevação do terreno excedem 900 m (3 000 pés) numa distância de 18,5 km (10,0 NM);
+95-B. «Área montanhosa», área em que o perfil do terreno sofre modificações, em que as mudanças da elevação do terreno excedem 900 m (3 000 pés) numa distância de 18,5 km (10,0 NM);
 
 96. «Área de movimento», parte do aeródromo destinada à descolagem, à aterragem e à rolagem de aeronaves, composta pela área de manobra e pela(s) placa(s) de estacionamento;
 
+96-A. «Gestor da rede», o organismo ao qual são confiadas as tarefas necessárias para o desempenho das funções referidas no artigo 6.º do Regulamento (CE) n.º 551/2004;
+
 97. «Noite», as horas compreendidas entre o fim do crepúsculo civil vespertino e o início do crepúsculo civil matutino. O crepúsculo civil termina ao fim da tarde, quando o centro do disco solar se situa 6 graus abaixo da linha do horizonte e começa de manhã quando o centro do disco solar se situa 6 graus abaixo da linha do horizonte;
+
+97-A. «NOTAM», um aviso distribuído por meios de telecomunicações com informações sobre a localização, condição ou alteração de qualquer instalação aeronáutica, serviço, procedimento ou perigo, cujo conhecimento atempado é essencial para o pessoal implicado nas operações de voo;
 
 98. «Obstáculo», todos os objetos fixos (temporários ou permanentes) e móveis ou partes dos mesmos:
 
@@ -244,7 +254,11 @@ c) Situados fora dessas superfícies definidas e que tenham sido avaliados como 
 
 99. «Local de operação», local escolhido pelo operador ou pelo piloto-comandante para efetuar uma aterragem, descolagem e/ou operação com guincho;
 
+99-A. «Originador de um plano de voo», pessoa ou organização que apresenta para aprovação planos de voo e quaisquer mensagens de atualização associadas ao Sistema Integrado de Processamento do Plano de Voo Inicial (IFPS), incluindo pilotos, operadores e agentes que operam em seu nome e órgãos ATS;
+
 100. «Piloto-comandante», o piloto designado pelo operador ou, no caso da aviação geral, o proprietário, que assume o comando e é responsável pela realização segura do voo;
+
+100-A. «Fase anterior ao voo», período compreendido entre a primeira apresentação de um plano de voo e o momento em que é comunicada a primeira autorização do controlo de tráfego aéreo;
 
 101. «Altitude-pressão», pressão atmosférica expressa em termos da altitude correspondente a essa pressão na atmosfera-padrão, conforme definido no anexo 8, parte 1, à Convenção de Chicago;
 
@@ -356,6 +370,6 @@ b) A maior distância a que luzes com uma intensidade próxima de 1 000 candelas
 
 145. «Área sensível», área situada além da área crítica onde o estacionamento ou a circulação, ou ambos, de aeronaves ou de veículos afetará o sinal de orientação ao ponto de poder causar perturbações inaceitáveis às aeronaves que utilizam o sinal;
 
-146. «Espaço aéreo “U”», uma zona geográfica dos UAS designada pelos Estados-Membros na qual as operações dos UAS só podem realizar-se com o apoio de serviços do «espaço U»;
+146. «Espaço aéreo «U»», uma zona geográfica dos UAS designada pelos Estados-Membros na qual as operações dos UAS só podem realizar-se com o apoio de serviços do «espaço U»;
 
-147. «Serviço do espaço “U”», um serviço que assenta em serviços digitais e na automatização de funções concebidas para apoiar o acesso seguro, eficiente e protegido ao espaço aéreo «U» para um grande número de UAS.
+147. «Serviço do espaço «U»», um serviço que assenta em serviços digitais e na automatização de funções concebidas para apoiar o acesso seguro, eficiente e protegido ao espaço aéreo «U» para um grande número de UAS.

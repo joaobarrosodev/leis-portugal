@@ -1,6 +1,6 @@
 ### «Disposições referidas no artigo 3.º, n.º 1,
 
-1. Secção 4 do Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/2d831e02-8b52-11ed-999b-01aa75ed71a1.0019.02/DOC_1#E0002))
+1. Secção 4 do Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/5a0234c8-6cf7-11ee-9220-01aa75ed71a1.0023.02/DOC_1#E0002))
 
 3.
 
@@ -8,9 +8,9 @@ O Regulamento (CE) n.º 1794/2006 é alterado do seguinte modo:
 
 a) No artigo 2.º, as alíneas c) e d) passam a ter a seguinte redação:
 
-«c) “IFR”, sigla usada para designar as regras de voo por instrumentos;
+«c) «IFR», sigla usada para designar as regras de voo por instrumentos;
 
-d) “VFR”, sigla usada para designar as regras de voo visual».
+d) «VFR», sigla usada para designar as regras de voo visual».
 
 4.
 
@@ -18,7 +18,7 @@ O Regulamento (CE) n.º 1265/2007 é alterado do seguinte modo:
 
 a) No artigo 2.º, o n.º 5 passa a ter a seguinte redação:
 
-«5. “Voo operado segundo as regras de voo visual” (a seguir “voo VFR”), voo operado segundo as regras de voo visual.».
+«5. «Voo operado segundo as regras de voo visual» (a seguir «voo VFR»), voo operado segundo as regras de voo visual.».
 
 5.
 
@@ -26,7 +26,7 @@ O n.º 255/2010 é alterado do seguinte modo:
 
 a) No artigo 2.º, o n.º 3 passa a ter a seguinte redação:
 
-«3. “IFR”, sigla usada para designar as regras de voo por instrumentos».
+«3. «IFR», sigla usada para designar as regras de voo por instrumentos».
 
 6.
 
