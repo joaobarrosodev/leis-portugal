@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-12-07 | REGULAMENTO DE EXECUÇÃO (UE) N. o 657/2013 |
 | 2016-12-21 | REGULAMENTO DE EXECUÇÃO (UE) 2016/2345 |
 | 2017-12-11 | REGULAMENTO DE EXECUÇÃO (UE) 2017/2160 |
+| 2023-10-05 | leis-portugal (ato por identificar) |
