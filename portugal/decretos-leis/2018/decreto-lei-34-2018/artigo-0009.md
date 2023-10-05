@@ -13,3 +13,15 @@
 6 - O montante anual do suplemento remuneratório é pago em 12 meses por ano e é devido pelo exercício efetivo das funções que deram origem à sua integração.
 
 7 - Perdem o direito ao suplemento remuneratório os trabalhadores que, a qualquer título, deixem de exercer as funções referidas no número anterior, sem prejuízo de regimes especiais que o salvaguardem.
+
+8 - Mantêm o direito ao suplemento remuneratório previsto no presente artigo os trabalhadores que exerçam funções em regime de mobilidade prevista na LTFP:
+
+a) Na Agência, I. P.;
+
+b) Nos programas referidos no n.º 1 do artigo 6.º-A;
+
+c) Nas CCDR desde que afetos exclusivamente aos programas regionais dos fundos europeus.
+
+9 - Os trabalhadores que consolidem a mobilidade prevista no número anterior mantêm o direito ao suplemento remuneratório enquanto exercerem as funções que deram origem à respetiva atribuição, e até à integração do mesmo nos termos previstos no n.º 4.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 84/2023 - Diário da República n.º 193/2023, Série I de 2023-10-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2023-222421857), em vigor a partir de 2023-10-05
