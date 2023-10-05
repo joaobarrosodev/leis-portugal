@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2011-11-23 | Regulamento de Execução (UE) n. o 1206/2011 da Comissão, de 22 de Novembro de 2011 |
 | 2020-05-20 | REGULAMENTO DE EXECUÇÃO (UE) 2020/587 |
+| 2023-10-05 | leis-portugal (ato por identificar) |
