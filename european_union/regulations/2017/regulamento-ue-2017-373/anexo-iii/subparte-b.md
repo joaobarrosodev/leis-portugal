@@ -16,7 +16,9 @@ a) O prestador de serviços deve aplicar e manter um sistema de gestão que incl
 
 6) Um processo para garantir que o pessoal do prestador de serviços tem a formação e as competências necessárias para desempenhar as suas funções de modo seguro, eficiente, contínuo e sustentável. Neste contexto, o prestador de serviços deve estabelecer políticas para o recrutamento e formação do seu pessoal;
 
-7) Meios de comunicação formal que assegurem que todo o pessoal do prestador de serviços está sensibilizado para o sistema de gestão que permite a transmissão da informação crítica, e que torna possível explicar porque são tomadas medidas específicas e introduzidos ou alterados determinados procedimentos.
+7) Meios de comunicação formal que assegurem que todo o pessoal do prestador de serviços está sensibilizado para o sistema de gestão que permite a transmissão da informação crítica, e que torna possível explicar porque são tomadas medidas específicas e introduzidos ou alterados determinados procedimentos;
+
+8) Um processo para garantir que o projeto do equipamento ATM/ANS, ou as alterações no projeto do mesmo, sob reserva do artigo 6.º do Regulamento Delegado (UE) 2023/1768 cumpre as especificações aplicáveis, incluindo a função de verificação independente da demonstração da conformidade com base na qual o prestador ATM/ANS emite uma declaração de conformidade e a documentação de conformidade associada à mesma.
 
 b) O prestador de serviços deve documentar todos os processos fundamentais do sistema de gestão, incluindo um processo de sensibilização do pessoal para as respetivas responsabilidades e o procedimento de alteração dos referidos processos.
 

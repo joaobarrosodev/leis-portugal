@@ -62,6 +62,8 @@ Para efeitos dos anexos II a XIII, são aplicáveis as seguintes definições, e
 
 30) «Funções da rede ATM», as funções desempenhadas pelo gestor da rede, em conformidade com o Regulamento (UE) n.º 677/2011;
 
+30-A) «Equipamento ATM/ANS», componentes ATM/ANS na aceção do artigo 3.º, n.º 6, do Regulamento (UE) 2018/1139, e sistemas ATM/ANS na aceção do artigo 3.º, n.º 7, do mesmo regulamento, excluindo os componentes de bordo sujeitos ao Regulamento (UE) n.º 748/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/850bf46b-72c9-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0002));
+
 31) «Auditoria», um processo sistemático, independente e documentado para obter provas e avaliá-las objetivamente, a fim de determinar em que medida os requisitos estão a ser cumpridos;
 
 32) «Fonte qualificada»,
@@ -73,6 +75,8 @@ b) uma organização formalmente reconhecida pela autoridade pública para produ
 33) «Sistema de observação automático», um sistema de observação que procede à medição, derivação e reporte de todos os elementos necessários sem interação humana;
 
 34) «Empresa de aviação», uma entidade, pessoa ou organização, exceto os prestadores de serviços regulados pelo presente regulamento, afetada ou que afeta um serviço fornecido por um prestador de serviços;
+
+34-A) «Fronteira», plano lateral ou vertical que delimita o espaço aéreo dentro do qual um órgão ATC presta serviços de tráfego aéreo;
 
 35) «Pausa», um período de tempo durante um período de serviço em que o controlador de tráfego aéreo não é obrigado a exercer funções, para efeitos de recuperação;
 
@@ -86,7 +90,13 @@ b) uma organização formalmente reconhecida pela autoridade pública para produ
 
 39) «Área de controlo», espaço aéreo controlado que se prolonga no sentido ascendente até um limite especificado, a partir do solo;
 
+39-A) «Dados de coordenação», dados com interesse para o pessoal operacional relacionados com o processo de comunicação, coordenação e transferência de voos e com o processo de coordenação civil-militar;
+
+39-B) «Ponto de coordenação» (COP), um ponto situado na fronteira ou adjacente a esta, utilizado pelos órgãos ATC nos processos de coordenação;
+
 40) «Stresse provocado por incidentes críticos», a manifestação de reações emocionais, físicas e/ou comportamentais anormais e/ou extremas de um indivíduo na sequência de um acontecimento ou incidente;
+
+40-A) «Serviço de ligações de dados», um conjunto de operações de gestão do tráfego aéreo conexas, assentes em comunicações ar-terra através de ligações de dados, com um objetivo operacional claramente definido, e que têm início e fim com um evento operacional;
 
 41) «Qualidade dos dados», o grau ou nível de confiança de que os dados apresentados cumprem os requisitos aplicáveis em matéria de dados do utilizador em termos de exatidão, resolução, integridade (ou garantia equivalente), rastreabilidade, atualidade, exaustividade e formato;
 
@@ -100,7 +110,15 @@ b) uma organização formalmente reconhecida pela autoridade pública para produ
 
 46) «Elevação», a distância vertical medida entre um ponto ou um nível, sobre ou fixo à superfície terrestre, e o nível médio do mar;
 
+46-A) «Código de interrogador elegível», qualquer código de entre os códigos II e SI, exceto:
+
+a) O código II 0;
+
+b) O(s) código(s) de interrogador cuja gestão e atribuição estão reservadas a entidades militares, incluindo organizações interestatais, em particular a Organização do Tratado do Atlântico Norte;
+
 47) «Alternante em rota», aeródromo alternante no qual uma aeronave pode aterrar caso seja necessário divergir quando em rota;
+
+47-A) «Dados estimados», o ponto de coordenação, hora estimada de uma aeronave e nível de voo previsto da mesma no ponto de coordenação;
 
 48) «Fadiga», um estado fisiológico de reduzida capacidade de desempenho mental ou físico resultante da falta de sono ou de uma vigília, ciclo circadiano ou carga laboral prolongados (atividade física ou mental, ou ambas) que pode afetar o estado de alerta e a capacidade de um indivíduo para desempenhar as suas funções em segurança;
 
@@ -132,6 +150,8 @@ b) uma organização formalmente reconhecida pela autoridade pública para produ
 
 62) «Altura», a distância vertical entre um nível, um ponto ou um objeto equiparado a um ponto e um dado especificado;
 
+62-A) «Sequência de implementação», a sequência temporal de implementação das atribuições de códigos de interrogador que os operadores de Modo S têm de cumprir para evitarem conflitos temporários de códigos de interrogador;
+
 63) «Nível», um termo genérico relativo à posição vertical de uma aeronave em voo, significando, consoante o caso, a altura, a altitude ou o nível de voo;
 
 64) «Comunicado local de rotina», um comunicado meteorológico emitido a intervalos fixos, destinado apenas a difusão no aeródromo de origem onde as observações foram feitas;
@@ -152,7 +172,9 @@ b) uma organização formalmente reconhecida pela autoridade pública para produ
 
 72) «Altitude mínima de setor (MSA)», a mais baixa altitude que pode ser utilizada, que constituirá uma distância mínima de 300 m (1 000 pés) acima de todos os objetos situados numa área incluída num setor de um círculo com um raio de 46 km (25 milhas náuticas) centrado num ponto significativo, o ponto de referência do aeroporto (ARP) ou o ponto de referência do heliporto (HRP);
 
-73) «NOTAM», um aviso distribuído por meios de telecomunicações que contém informações sobre a localização, condição ou alteração de qualquer instalação aeronáutica, serviço, procedimento ou perigo, cujo conhecimento atempado é essencial para o pessoal implicado nas operações de voo.
+73) «NOTAM», um aviso distribuído por meios de telecomunicações que contém informações sobre a localização, condição ou alteração de qualquer instalação aeronáutica, serviço, procedimento ou perigo, cujo conhecimento atempado é essencial para o pessoal implicado nas operações de voo;
+
+73-A) «Órgão notificado», o órgão ATC que recebeu a comunicação;
 
 74) «Obstáculo», todos os objetos fixos (temporários ou permanentes) e móveis, ou partes dos mesmos:
 
@@ -180,6 +202,8 @@ b) Causa ou agrava um problema ou distúrbio profissional, social, mental ou fí
 
 81) «Substâncias psicoativas», álcool, opiáceos, canabinóides, sedativos e hipnóticos, cocaína, outros psicoestimulantes, alucinogénios e solventes voláteis, com exceção da cafeína e do tabaco;
 
+81-A) «Órgão recetor», o órgão de controlo do tráfego aéreo que recebe dados;
+
 82) «Centro de coordenação de operações de salvamento (RCC)», um órgão responsável por promover a organização eficiente dos serviços de busca e salvamento e coordenaras operações de busca e salvamento numa região;
 
 83) «Período de repouso», um período de tempo definido e contínuo, anterior e/ou posterior a um período de serviço, durante o qual um controlador de tráfego aéreo fica desobrigado de todo e qualquer serviço;
@@ -192,7 +216,11 @@ b) Causa ou agrava um problema ou distúrbio profissional, social, mental ou fí
 
 87) «Alcance visual da pista» (RVR), a distância ao longo da qual, no eixo de uma pista, o piloto de uma aeronave pode ver a sinalização de superfície da pista ou as luzes que a delimitam ou identificam o seu eixo;
 
-88) «Diretiva de segurança», um documento emitido ou adotado por uma autoridade nacional competente, que estabelece as ações a executar num sistema funcional ou impõe restrições à sua utilização operacional com vista a repor a segurança quando se provar que, de outra forma, a segurança da aviação é suscetível de ficar comprometida;
+88) «Diretiva de segurança», um documento emitido ou adotado por uma autoridade nacional competente que:
+
+1) Estabelece as ações a executar num sistema funcional ou impõe restrições à sua utilização operacional com vista a restabelecer a segurança sempre que existam elementos de prova de que a segurança da aviação pode, de outro modo, ficar comprometida; ou
+
+2) Estabelece as ações a executar em equipamento ATM/ANS sujeito à declaração de conformidade emitida em conformidade com o artigo 6.º do Regulamento Delegado (UE) 2023/1768 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/850bf46b-72c9-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0003)) para fazer face a uma situação insegura que tenha sido identificada e restabelecer o desempenho e a interoperabilidade desse equipamento ATM/ANS sempre que existam elementos de prova de que a segurança, o desempenho ou a interoperabilidade desse equipamento específico podem, de outro modo, ficar comprometidos;
 
 89) «Sistema de gestão da segurança (SMS)», a abordagem sistemática da gestão da segurança incluindo as estruturas organizativas, as responsabilidades, as políticas e os procedimentos necessários;
 
@@ -231,6 +259,10 @@ a) A maior distância a que um objeto de cor negra de dimensões adequadas, loca
 b) A maior distância a que luzes com uma intensidade próxima de 1 000 candelas podem ser avistadas e identificadas contra um fundo não iluminado;
 
 107) «Centro de Aviso de Cinzas Vulcânicas (VAAC)», um centro meteorológico que presta aconselhamento aos centros de observação meteorológica, aos centros de controlo de área, centros de informação de voo, centros mundiais de previsão de área e aos bancos internacionais de dados OPMET, respeitante à extensão lateral e vertical de cinzas vulcânicas na atmosfera e respetiva previsão do seu movimento;
+
+107-A) «Posição de trabalho», o mobiliário e equipamento técnico por intermédio dos quais um membro do pessoal dos serviços de tráfego aéreo executa as tarefas associadas às suas funções;
+
+107-B) «Alerta», uma mensagem visualizada numa posição de trabalho, no caso de falha do processo de coordenação automatizado;
 
 108) «Centro Mundial de Previsão de Área (WAFC)», um centro meteorológico designado para preparar e emitir previsões de tempo significativo (SIGWX) e de vento e temperatura em altitude em formato digital numa base global e dirigida aos Estados-Membros (AFS) como parte do serviço fixo aeronáutico através da Internet;
 
@@ -582,11 +614,11 @@ f) Fly-by waypoint (ponto de referência na proximidade) — um ponto de referê
 
 g) Fly-over waypoint (ponto de referência de sobrevoo) — um ponto de referência, no qual se inicia uma volta para alcançar o segmento seguinte de uma rota ou procedimento;
 
-260) «Espaço aéreo ‘U’», uma área geográfica de UAS designada pelos Estados-Membros, na qual as operações de UAS só podem realizar-se com o apoio de serviços no “espaço U”;
+260) «Espaço aéreo ‘U’», uma área geográfica de UAS designada pelos Estados-Membros, na qual as operações de UAS só podem realizar-se com o apoio de serviços no «espaço U»;
 
-261) «Serviço no espaço ‘U’», um serviço que assenta em serviços digitais e na automatização de funções concebidas para apoiar o acesso seguro, protegido e eficiente ao espaço aéreo “U” para um grande número de UAS;
+261) «Serviço no espaço ‘U’», um serviço que assenta em serviços digitais e na automatização de funções concebidas para apoiar o acesso seguro, protegido e eficiente ao espaço aéreo «U» para um grande número de UAS;
 
-262) “Serviço de informação comum», um serviço que consiste na divulgação de dados estáticos e dinâmicos, a fim de permitir a prestação de serviços no «espaço U» para a gestão do tráfego de aeronaves não tripuladas;
+262) «Serviço de informação comum», um serviço que consiste na divulgação de dados estáticos e dinâmicos, a fim de permitir a prestação de serviços no «espaço U» para a gestão do tráfego de aeronaves não tripuladas;
 
 263) «Reconfiguração dinâmica do espaço aéreo», a modificação temporária do espaço aéreo «U», a fim de ter em conta as alterações de curto prazo na procura por parte do tráfego tripulado, ajustando os limites geográficos desse espaço aéreo «U»;
 

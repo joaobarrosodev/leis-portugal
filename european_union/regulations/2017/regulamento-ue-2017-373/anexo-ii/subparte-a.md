@@ -36,9 +36,9 @@ e) Sempre que a própria autoridade competente utilizar AltMOC para garantir a c
 
 2) Notificar imediatamente a Agência.
 
-a) A autoridade competente notifica a Agência em caso de problemas importantes relacionados com a aplicação do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução, no prazo de 30 dias a contar da data em que a autoridade tomou conhecimento dos problemas.
+a) A autoridade competente deve notificar a Agência, sem demora injustificada, em caso de problemas importantes relacionados com a aplicação das disposições pertinentes do Regulamento (UE) 2018/1139 e respetivos atos delegados e de execução e dos Regulamentos (CE) n.º 549/2004, (CE) n.º 550/2004 e (CE) n.º 551/2004 aplicáveis aos prestadores de serviços.
 
-b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/56c313af-9648-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0001)) e nos respetivos atos delegados e de execução, a autoridade competente deve fornecer à Agência, o mais rapidamente possível, informações importantes do ponto de vista da segurança, decorrentes dos relatórios de ocorrências carregados na base de dados nacional em conformidade com o artigo 6.º, n.º 6, do Regulamento (UE) n.º 376/2014.
+b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/850bf46b-72c9-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0004)) e nos respetivos atos delegados e de execução, a autoridade competente deve fornecer à Agência, o mais rapidamente possível, informações importantes do ponto de vista da segurança, decorrentes dos relatórios de ocorrências carregados na base de dados nacional em conformidade com o artigo 6.º, n.º 6, do Regulamento (UE) n.º 376/2014.
 
 a) Sem prejuízo do Regulamento (UE) n.º 376/2014, a autoridade competente deve implementar um sistema para recolher, analisar e divulgar adequadamente a informação de segurança.
 
@@ -48,11 +48,15 @@ c) Ao receber as informações referidas nas alíneas a) e b), a autoridade comp
 
 d) As medidas tomadas ao abrigo da alínea c) são imediatamente notificadas aos prestadores de serviços em causa para que lhes dêem cumprimento, em conformidade com a secção ATM/ANS.OR.A.060. A autoridade competente notifica também a Agência dessas medidas e, caso seja necessário adotar medidas concertadas, as outras autoridades competentes às quais essas medidas digam respeito.
 
-a) A autoridade competente deve emitir uma diretriz de segurança quando tiver determinado a existência, num sistema funcional, de uma situação de falta de segurança que exige atuação imediata.
+a) A autoridade competente deve emitir uma diretriz de segurança quando tiver determinado a existência de qualquer das seguintes situações:
 
-b) A diretriz de segurança deve ser transmitida às organizações em causa e conter, pelo menos, as seguintes informações:
+1) Uma condição de insegura num sistema funcional que exige atuação imediata;
 
-1) A identificação da situação de falta de segurança;
+2) Uma condição insegura, de desempenho insuficiente ou de não interoperabilidade no equipamento sujeito à declaração de conformidade nos termos do artigo 6.º do Regulamento Delegado (UE) 2023/1768 e a referida situação for suscetível de existir ou ocorrer noutro equipamento ATM/ANS.
+
+b) A diretriz de segurança deve ser transmitida prestadores de serviços ATM/ANS e conter, pelo menos, as seguintes informações:
+
+1) A identificação da condição insegura;
 
 2) A identificação do sistema funcional afetado;
 
@@ -64,4 +68,4 @@ b) A diretriz de segurança deve ser transmitida às organizações em causa e c
 
 c) A autoridade competente deve enviar uma cópia da diretriz de segurança à Agência e às outras autoridades competentes em causa no prazo de um mês a contar da data da sua emissão.
 
-d) A autoridade competente deve verificar a conformidade dos prestadores de serviços com as diretrizes de segurança aplicáveis.
+d) A autoridade competente deve verificar a conformidade dos prestadores de serviços ATM/ANS com as diretrizes de segurança e com as diretivas relativas ao equipamento ATM/ANS, consoante o caso.

@@ -22,6 +22,8 @@ b) os dados e informações aeronáuticos devem ter origem em, ser tratados e tr
 
 6. Sempre que se determine que devem ser prestados serviços de tráfego aéreo em determinadas partes do espaço aéreo ou em aeródromos específicos, os Estados-Membros asseguram que essas partes do espaço aéreo ou esses aeródromos sejam especificados em relação aos serviços de tráfego aéreo que devem ser prestados.
 
+6-A. Os Estados-Membros devem garantir que a utilização de um emissor terrestre a operar no seu território não gera interferências prejudiciais para os outros sistemas de vigilância.
+
 7. Os Estados-Membros devem assegurar que sejam estabelecidos os acordos apropriados entre os prestadores de serviços ATM/ANS e os operadores de aeronaves competentes para a coordenação adequada das atividades e dos serviços prestados, assim como para o intercâmbio dos dados e informações pertinentes.
 
 8. Os Estados-Membros identificam as pessoas ou organizações responsáveis pela conceção das estruturas do espaço aéreo e asseguram que essas pessoas ou organizações cumpram os requisitos estabelecidos no apêndice 1 do anexo XI (parte FPD).

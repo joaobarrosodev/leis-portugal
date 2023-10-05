@@ -12,7 +12,7 @@ a) No âmbito da secção ATM/ANS.AR.B.001, alínea a), ponto 1), as autoridades
 
 3) A conformidade permanente com os requisitos aplicáveis aos prestadores de serviços sob a sua supervisão;
 
-4) A realização dos objetivos de segurança e o cumprimento dos requisitos de segurança e outras condições de segurança identificadas nas declarações de verificação de sistemas, incluindo eventuais declarações de conformidade ou de aptidão para utilização de componentes dos sistemas, emitidas em conformidade com o Regulamento (CE) n.º 552/2004;
+4) O cumprimento dos objetivos de proteção, segurança e interoperabilidade, dos requisitos aplicáveis e de outras condições identificadas na declaração de conformidade para o equipamento ATM/ANS; das limitações e condições técnicas e de desempenho identificadas nos certificados de equipamento ATM/ANS e/ou nas declarações de equipamento ATM/ANS; e das medidas de segurança, incluindo as diretivas relativas ao equipamento ATM/ANS, impostas pela Agência em conformidade com a secção ATM/ANS.EQMT.AR.A.030 do anexo I do Regulamento Delegado (UE) 2023/1768;
 
 5) A aplicação das diretrizes de segurança, das medidas corretivas e das medidas de repressão.
 
@@ -144,28 +144,30 @@ a) A autoridade competente deve dispor de um sistema para analisar as constataç
 
 b) Em circunstâncias em que não há nenhum ou muito pouco risco adicional em termos de segurança, e em que estão previstas medidas de atenuação adequadas de aplicação imediata, a autoridade competente pode aceitar a prestação de serviços a fim de garantir a continuidade do serviço enquanto são tomadas medidas corretivas.
 
-c) A autoridade competente emite uma constatação de nível 1 sempre que seja detetada qualquer não conformidade grave em relação aos requisitos aplicáveis do Regulamento (CE) n.º 216/2008 e respetivas regras de execução, bem como dos Regulamentos (CE) n.º 549/2004, (CE) n.º 550/2004, (CE) n.º 551/2004 e (CE) n.º 552/2004 e respetivas regras de execução, aos procedimentos e manuais do prestador de serviços, aos termos e condições de certificação ou aos certificados, ao ato de designação, se aplicável, ou ao conteúdo de uma declaração, que constitui um risco significativo para a segurança do voo, ou que põe em causa a capacidade do prestador de serviços para prosseguir as suas atividades.
+c) A autoridade competente emite uma constatação de nível 1 sempre que seja detetada qualquer não conformidade grave em relação aos requisitos aplicáveis do Regulamento (UE) 2018/1139 e dos atos delegados e de execução adotados com base nele, bem como dos Regulamentos (CE) n.º 549/2004, (CE) n.º 550/2004 e (CE) n.º 551/2004 e respetivas regras de execução, aos procedimentos e manuais do prestador ATM/ANS, aos termos e condições do certificado, ao ato de designação, se aplicável, ou ao conteúdo de uma declaração, que constitui um risco significativo para a segurança do voo, ou que põe em causa a capacidade do prestador de serviços para prosseguir as suas atividades.
 
 1) A promulgação de procedimentos operacionais e/ou a prestação de serviços de uma forma que introduza um risco significativo para a segurança do voo;
 
-2) A falsificação de provas documentais apresentadas para obtenção ou revalidação do certificado do prestador de serviços;
+2) A obtenção ou a manutenção da validade do certificado do prestador de serviços mediante a apresentação de provas documentais falsificadas;
 
 3) A comprovação de negligência profissional ou de utilização fraudulenta do certificado do prestador de serviços;
 
 4) A inexistência de um administrador responsável.
 
-d) A autoridade competente emite uma constatação de nível 2 sempre que seja detetada qualquer outra não conformidade em relação aos requisitos aplicáveis do Regulamento (CE) n.º 216/2008 e respetivas regras de execução, bem como aos Regulamentos (CE) n.º 549/2004, (CE) n.º 550/2004, (CE) n.º 551/2004 e (CE) n.º 552/2004 e respetivas regras de execução, aos procedimentos e manuais do prestador de serviços, aos termos e condições de certificação ou aos certificados, ou ao conteúdo de uma declaração.
+d) A autoridade competente emite uma constatação de nível 2 sempre que seja detetada qualquer outra não conformidade em relação aos requisitos aplicáveis do Regulamento (UE) 2018/1139 e dos atos delegados e de execução adotados com base nele, bem como dos Regulamentos (CE) n.º 549/2004, (CE) n.º 550/2004 e (CE) n.º 551/2004 e respetivas regras de execução, aos procedimentos e manuais do prestador ATM/ANS, aos termos e condições do certificado, ou ao conteúdo da declaração.
 
-e) Quando a constatação é feita no quadro da supervisão ou por qualquer outro meio, a autoridade competente deve, sem prejuízo de qualquer medida adicional exigida pelo Regulamento (CE) n.º 216/2008 e pelo presente regulamento, assim como pelos Regulamentos (CE) n.º 549/2004, (CE) n.º 550/2004, (CE) n.º 551/2004 e (CE) n.º 552/2004 e respetivas regras de execução, comunicar a constatação, por escrito, ao prestador de serviços e exigir a tomada de medidas corretivas para resolver os casos de não conformidade detetados.
+e) Quando a constatação é feita no quadro da supervisão ou por qualquer outro meio, a autoridade competente deve, sem prejuízo de qualquer medida adicional exigida pelo Regulamento (UE) 2018/1139 e atos delegados e de execução adotados com base nele, assim como pelos Regulamentos (CE) n.º 549/2004, (CE) n.º 550/2004 e (CE) n.º 551/2004 e respetivas regras de execução, comunicar a constatação, por escrito, ao prestador de serviços e exigir a tomada de medidas corretivas para resolver os casos de não conformidade detetados.
 
-1) No caso das constatações de nível 1, a autoridade competente deve tomar medidas imediatas e adequadas, e pode, se for caso disso, limitar, suspender ou revogar, total ou parcialmente, o certificado, assegurando simultaneamente a continuidade dos serviços, desde que a segurança não fique comprometida e, no caso do gestor da rede, deve informar do facto a Comissão. A medida adotada deve depender da gravidade da constatação e deve manter-se até serem tomadas, com êxito, medidas corretivas pelo prestador de serviços.
+1) No caso das constatações de nível 1, a autoridade competente deve tomar medidas imediatas e adequadas, e pode, se for caso disso, limitar, suspender ou revogar, total ou parcialmente, o certificado, assegurando simultaneamente a continuidade dos serviços, desde que a segurança não fique comprometida e, no caso do gestor da rede, deve informar do facto a Comissão. As medidas adotadas devem depender da gravidade da constatação e devem manter-se até serem tomadas, com êxito, medidas corretivas pelo prestador de serviços.
 
 2) No caso das constatações de nível 2, a autoridade competente deve:
 
 i) conceder ao prestador de serviços um prazo para a execução de medidas corretivas, incluídas num plano de ação adequado à natureza da constatação;
 
-ii) avaliar as medidas corretivas e o plano de execução propostos pelo prestador de serviços e, caso a avaliação conclua que estes são suficientes para resolver os casos de não conformidade, aprová-los.
+ii) avaliar as medidas corretivas e o plano de execução propostos pelo prestador de serviços e, caso a avaliação conclua que são suficientes para resolver os casos de não conformidade, aprová-los.
 
-3) No caso das constatações de nível 2, quando o prestador de serviços não apresentar um plano de medidas corretivas aceitável para a autoridade competente à luz da constatação, ou quando o prestador de serviços não tomar medidas corretivas no prazo acordado ou alargado pela autoridade competente, o nível da constatação pode ser agravado para 1, devendo ser tomadas as medidas previstas no ponto 1).
+3) No caso das constatações de nível 2, quando o prestador de serviços não apresentar um plano de medidas corretivas aceitável para a autoridade competente à luz da constatação, ou quando o prestador de serviços não tomar medidas corretivas no prazo acordado ou alargado pela autoridade competente, o nível da constatação pode ser agravado para 1 e serão tomadas as medidas previstas no ponto 1).
 
-f) Nos casos que não obrigam a constatações de nível 1 ou 2, a autoridade competente poderá fazer observações.
+f) Caso detete que o prestador ATM/ANS integra equipamento ATM/ANS no seu sistema funcional sem assegurar a conformidade com a secção ATM/ANS.OR.A.045, alínea g), a autoridade competente deve, tendo devidamente em conta a necessidade de garantir a segurança e a continuidade das operações, tomar todas as medidas necessárias para restringir a área de aplicação do equipamento ATM/ANS em causa ou proibir a sua utilização pelos prestadores ATM/ANS sob a sua supervisão.
+
+g) Nos casos que não obrigam a constatações de nível 1 ou 2, a autoridade competente poderá fazer observações.

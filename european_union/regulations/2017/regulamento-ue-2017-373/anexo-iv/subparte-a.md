@@ -48,9 +48,9 @@ d) Os prestadores de serviços de tráfego aéreo devem respeitar as datas efeti
 
 Os prestadores de serviços de tráfego aéreo devem:
 
-a) fornecer, numa base não discriminatória, as informações de tráfego pertinentes relativas às aeronaves tripuladas que sejam necessárias no contexto dos serviços de informação comum referidos no Regulamento de Execução (UE) 2021/664 ([^3^](http://publications.europa.eu/resource/cellar/56c313af-9648-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0008)) da Comissão para um espaço aéreo “U” estabelecido no espaço aéreo controlado em que o prestador de serviços de tráfego aéreo se encontra designado para prestar os seus serviços;
+a) fornecer, numa base não discriminatória, as informações de tráfego pertinentes relativas às aeronaves tripuladas que sejam necessárias no contexto dos serviços de informação comum referidos no Regulamento de Execução (UE) 2021/664 ([^7^](http://publications.europa.eu/resource/cellar/850bf46b-72c9-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0012)) da Comissão para um espaço aéreo «U» estabelecido no espaço aéreo controlado em que o prestador de serviços de tráfego aéreo se encontra designado para prestar os seus serviços;
 
-b) estabelecer os procedimentos de coordenação e os meios de comunicação entre os órgãos dos serviços de tráfego aéreo adequados, os prestadores de serviços no “espaço U” e, se for caso disso, os prestadores únicos de serviços de informação comum que permitem o fornecimento desses dados.
+b) estabelecer os procedimentos de coordenação e os meios de comunicação entre os órgãos dos serviços de tráfego aéreo adequados, os prestadores de serviços no «espaço U» e, se for caso disso, os prestadores únicos de serviços de informação comum que permitem o fornecimento desses dados.
 
 a) Os prestadores de serviços de tráfego aéreo devem assegurar que os órgãos dos serviços de tráfego aéreo dispõem de relógios que indicam o tempo, em horas, minutos e segundos, claramente visíveis em cada posição operacional do órgão em causa.
 
@@ -166,7 +166,7 @@ c) Prevenir e atenuar os efeitos negativos da fadiga sobre os controladores de t
 
 a) O prestador de serviços de controlo de tráfego aéreo deve desenvolver e aplicar uma política e procedimentos conexos, a fim de garantir que a utilização problemática de substâncias psicoativas não afeta a prestação do serviço de controlo de tráfego aéreo.
 
-b) Sem prejuízo das disposições estabelecidas na Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/56c313af-9648-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0009)), e da legislação nacional aplicável em matéria de controlos de pessoas, o prestador de serviços de controlo de tráfego aéreo deve desenvolver e aplicar um procedimento objetivo, transparente e não discriminatório para deteção de casos de utilização problemática de substâncias psicoativas pelos controladores de tráfego aéreo. Este procedimento deve ter em conta as disposições estabelecidas na secção ATCO.A.015, do Regulamento (UE) 2015/340.
+b) Sem prejuízo das disposições estabelecidas na Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/850bf46b-72c9-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0013)), e da legislação nacional aplicável em matéria de controlos de pessoas, o prestador de serviços de controlo de tráfego aéreo deve desenvolver e aplicar um procedimento objetivo, transparente e não discriminatório para deteção de casos de utilização problemática de substâncias psicoativas pelos controladores de tráfego aéreo. Este procedimento deve ter em conta as disposições estabelecidas na secção ATCO.A.015, do Regulamento (UE) 2015/340.
 
 c) O procedimento a que se refere a alínea b) deve ser aprovado pela autoridade competente.
 
@@ -204,9 +204,21 @@ b) O prestador de serviços de controlo de tráfego aéreo deve consultar os con
 
 a) Os prestadores de serviços de tráfego aéreo devem utilizar a comunicação vocal ou de dados, ou ambas, nas suas comunicações ar-terra no quadro da prestação de serviços de tráfego aéreo.
 
-b) Se, no quadro da prestação de serviços de controlo de tráfego aéreo, forem utilizados meios de comunicação bidirecional vocal ou por ligação de dados entre o piloto e o controlador, o prestador de serviços de tráfego aéreo deverá fornecer aos prestadores de serviços de tráfego aéreo meios de gravação relativamente a todos os canais de comunicação ar-terra.
+b) Quando as comunicações de voz ar-terra se baseiam no espaçamento de canais de 8,33 kHz, o prestador de serviços de tráfego aéreo deve assegurar que:
 
-c) Se, no quadro da prestação de serviços de informação de voo, incluindo serviços de informação de voo de aeródromo (AFIS), forem utilizadas comunicações bidirecionais diretas ar-terra, vocais ou por ligação de dados, o prestador de serviços de tráfego aéreo deverá disponibilizar meios de gravação para todos esses canais de comunicação ar-terra, salvo disposição em contrário da autoridade competente.
+1) Todos os equipamentos para comunicações de voz ar-terra incluem a capacidade de espaçamento de canais de 8,33 kHz e podem ser sintonizados para canais com espaçamento de 25 kHz;
+
+2) Todas as atribuições de frequências de voz dispõem de capacidade de espaçamento de canais de 8,33 kHz;
+
+3) Os procedimentos aplicáveis às aeronaves que dispõem de equipamentos de radiocomunicações com capacidade de espaçamento de canais de 8,33 kHz e às aeronaves que não dispõem desse equipamento, sob reserva de transferência entre órgãos dos serviços de tráfego aéreo, são especificados nas cartas de acordo entre esses órgãos ATS;
+
+4) Podem ser instaladas aeronaves que dispõem de equipamentos de radiocomunicações com capacidade de espaçamento de canais de 8,33 kHz, desde que possam ser manobradas em segurança dentro dos limites de capacidade do sistema de gestão do tráfego aéreo nas atribuições de frequências UHF ou de 25 kHz; e
+
+5) Comunica anualmente ao Estado-Membro que o designou os seus planos para o tratamento das aeronaves do Estado que não dispõem de equipamentos de radiocomunicações com capacidade de espaçamento de canais de 8,33 kHz, tendo em conta os limites de capacidade associados aos procedimentos publicados pelos Estados-Membros nas suas publicações de informação aeronáutica (AIP) nacionais.
+
+c) Se, no quadro da prestação de serviços de controlo de tráfego aéreo, forem utilizados meios de comunicação bidirecional vocal ou por ligação de dados entre o piloto e o controlador, o prestador de serviços de tráfego aéreo deverá fornecer aos prestadores de serviços de tráfego aéreo meios de gravação relativamente a todos os canais de comunicação ar-terra.
+
+d) Se, no quadro da prestação de serviços de informação de voo, incluindo serviços de informações de voo de aeródromo (AFIS), forem utilizadas comunicações bidirecionais diretas ar-terra, vocais ou por ligação de dados, o prestador de serviços de tráfego aéreo deverá disponibilizar meios de gravação para todos esses canais de comunicação ar-terra, salvo disposição em contrário da autoridade competente.
 
 a) Tal como previsto no artigo 3.º-D, a frequência VHF de emergência (121,500 MHz) deve ser utilizada para efeitos de emergência genuínos, incluindo os seguintes:
 
@@ -234,7 +246,11 @@ a) Os prestadores de serviços de tráfego aéreo devem assegurar, na medida do 
 
 b) Os prestadores de serviços de tráfego aéreo devem assegurar que os meios de comunicação ar-terra permitem comunicações bidirecionais diretas, rápidas, contínuas e livres de estática entre os órgãos AFIS e as aeronaves adequadamente equipadas que operam no espaço aéreo a que se refere a secção ATS.TR.110, alínea a), ponto 3.
 
-Os prestadores de serviços de tráfego aéreo devem assegurar que os meios de comunicação ar-terra permitem comunicações bidirecionais entre os serviços de controlo de área que prestam serviços e as aeronaves com o equipamento adequado que efetuam voos em qualquer ponto da área ou das áreas de controlo.
+Os prestadores de serviços de tráfego aéreo devem assegurar que:
+
+a) os meios de comunicação ar-terra permitem comunicações vocais bidirecionais entre os serviços de controlo de área que prestam serviços e as aeronaves com o equipamento adequado que efetuam voos em qualquer ponto da área ou das áreas de controlo. e
+
+b) os meios de comunicação ar-terra permitem comunicações de dados bidirecionais entre um órgão que presta serviços de controlo de área e as aeronaves devidamente equipadas que efetuam voos no espaço aéreo referido na secção AUR.COM.2001 do Regulamento de Execução (UE) 2023/1770 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/850bf46b-72c9-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0014)), para utilizar os serviços de ligações de dados a que se refere a secção AUR.COM.2005, ponto 1, alínea a), do referido regulamento de execução.
 
 a) Os prestadores de serviços de tráfego aéreo devem assegurar que os meios de comunicação ar-terra permitem comunicações bidirecionais diretas, rápidas, contínuas e livres de estática entre o serviço de controlo de aproximação e as aeronaves adequadamente equipadas sob o seu controlo.
 
@@ -244,11 +260,21 @@ a) Os prestadores de serviços de tráfego aéreo devem assegurar que os meios d
 
 b) Quando as condições o justificam, o prestador de serviços de tráfego aéreo deve disponibilizar canais de comunicação separados para o controlo do tráfego na área de manobra.
 
-a) Os prestadores de serviços de tráfego aéreo devem utilizar a comunicação vocal ou a ligação de dados, ou ambas, nas suas comunicações terra-terra no quadro da prestação de serviços de tráfego aéreo.
+a) Os prestadores de serviços de tráfego aéreo devem utilizar comunicações de voz direta ou ligações de dados, ou ambas, nas suas comunicações terra-terra no quadro da prestação de serviços de tráfego aéreo.
 
-b) Se a comunicação para efeitos de coordenação do ATC for apoiada por automatização, o prestador de serviços de tráfego aéreo deve assegurar que qualquer falha dessa coordenação automatizada seja claramente notificada ao controlador ou aos controladores de tráfego aéreo responsáveis pela coordenação dos voos numa unidade de transferência.
+b) Se a comunicação para efeitos de coordenação do ATC for apoiada por automatização, o prestador de serviços de tráfego aéreo deve assegurar que:
 
-a) Comunicações entre os órgãos dos serviços de tráfego aéreo
+1) Sejam implementados os meios adequados para receber, armazenar, processar, extrair e visualizar automaticamente e transmitir as informações de voo pertinentes;
+
+2) As falhas ou anomalias dessa coordenação automatizada sejam claramente notificadas ao controlador ou aos controladores de tráfego aéreo responsáveis pela coordenação dos voos num órgão de transferência;
+
+3) Sejam apresentados às posições de trabalho pertinentes os alertas relacionados com o intercâmbio de informações do sistema;
+
+4) Sejam fornecidas aos controladores de tráfego aéreo as informações sobre os processos pertinentes de intercâmbio de informações do sistema;
+
+5) Os controladores de tráfego aéreo disponham dos meios necessários para modificar as informações de voo trocadas.
+
+(a) Comunicações entre os órgãos dos serviços de tráfego aéreo
 
 (1) Os prestadores de serviços de tráfego aéreo devem assegurar que os centros de informação de voo dispõem de meios de comunicação com os seguintes órgãos que prestam um serviço na sua área de competência:
 
@@ -359,6 +385,12 @@ g) Os prestadores de serviços de tráfego aéreo devem disponibilizar meios ade
 (b) A necessidade de canais de comunicação separados para o controlo ou para a gestão dos veículos na área de manobra deve ser determinada sujeita a uma avaliação da segurança.
 
 (c) Devem ser fornecidas instalações de registo automático em todos os canais referidos na alínea b).
+
+a) Os prestadores de serviços de tráfego aéreo não podem utilizar os dados dos interrogadores Modo S que operam sob a responsabilidade de um país terceiro se a atribuição dos códigos de interrogador não tiver sido coordenada.
+
+b) Os prestadores de serviços de tráfego aéreo devem assegurar a implementação das capacidades necessárias para permitir que os controladores de tráfego aéreo estabeleçam a identificação individual das aeronaves utilizando a funcionalidade de identificação de aeronaves por ligação descendente, conforme descrito no apêndice 1.
+
+c) Os prestadores de serviços de tráfego aéreo devem garantir a continuidade das operações no espaço aéreo sob sua responsabilidade e na fronteira com os espaços aéreos adjacentes, aplicando requisitos mínimos apropriados de separação entre aeronaves.
 
 Os prestadores de serviços de tráfego aéreo devem assegurar que os dados de vigilância do equipamento de radar primário e secundário ou de outros sistemas (por exemplo, ADS-B, ADS-C) utilizados como ajuda aos serviços de tráfego aéreo sejam automaticamente registados para utilização em investigações de acidentes e incidentes, busca e salvamento, serviços de tráfego aéreo e avaliação e formação dos sistemas de vigilância.
 

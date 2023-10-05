@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-08-30 | REGULAMENTO DE EXECUÇÃO (UE) 2022/938 |
 | 2022-12-22 | M5 |
 | 2023-01-26 | REGULAMENTO DE EXECUÇÃO (UE) 2021/665 |
+| 2023-10-05 | REGULAMENTO DE EXECUÇÃO (UE) 2023/1771 |

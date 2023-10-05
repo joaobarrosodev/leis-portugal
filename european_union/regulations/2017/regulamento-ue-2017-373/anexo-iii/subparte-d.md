@@ -6,7 +6,7 @@ A presente subparte estabelece os requisitos a cumprir pelos prestadores de serv
 
 i) estabelecer os objetivos e metas globais dos serviços de navegação aérea e de gestão do fluxo de tráfego aéreo, bem como a sua estratégia para os atingir de forma coerente com qualquer eventual plano geral a mais longo prazo do prestador de serviços de navegação aérea ou de gestão do fluxo de tráfego aéreo e com as disposições aplicáveis do direito da União relativas ao desenvolvimento da infraestrutura ou de outra tecnologia;
 
-ii) incluir objetivos de desempenho em termos de segurança, capacidade, ambiente e custo-eficiência, conforme aplicável nos termos do Regulamento de Execução (UE) n.º 390/2013 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/56c313af-9648-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0007)).
+ii) incluir objetivos de desempenho em termos de segurança, capacidade, ambiente e custo-eficiência, conforme aplicável nos termos do Regulamento de Execução (UE) n.º 390/2013 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/850bf46b-72c9-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0011)).
 
 2) As informações enumeradas no ponto 1), subalíneas i) e ii), devem ser coerentes com o plano de desempenho a que se refere o artigo 11.º do Regulamento (CE) n.º 549/2004 e, no que diz respeito aos dados de segurança, deve ser coerente com o Programa de Segurança do Estado a que se refere a norma 3.1.1 do anexo 19 da Convenção de Chicago, na sua primeira edição de julho de 2013.
 
@@ -56,7 +56,7 @@ a) Os prestadores de serviços de navegação aérea e de gestão do fluxo de tr
 
 b) Relativamente aos prestadores de serviços de navegação aérea e de gestão do fluxo de tráfego aéreo, o relatório anual deve abranger os seus resultados financeiros, sem prejuízo do artigo 12.º do Regulamento (CE) n.º 550/2004, bem como o seu desempenho operacional e quaisquer outras atividades e desenvolvimentos significativos, nomeadamente no domínio da segurança.
 
-c) O gestor da rede deve, em conformidade com o artigo 20.º do Regulamento (UE) n.º 677/2011, apresentar um relatório anual das suas atividades à Comissão e à Agência. Esse relatório deve abranger o seu desempenho operacional, assim como as atividades e desenvolvimentos significativos, em particular no domínio da segurança.
+c) O gestor da rede deve apresentar à Comissão e à Agência um relatório anual das suas atividades. Esse relatório deve abranger o seu desempenho operacional, assim como as atividades e os desenvolvimentos significativos, em particular no domínio da segurança.
 
 d) Os relatórios anuais a que se referem as alíneas a) e c) devem incluir, no mínimo, o seguinte:
 
@@ -64,7 +64,7 @@ d) Os relatórios anuais a que se referem as alíneas a) e c) devem incluir, no 
 
 2) Para os prestadores de serviços de navegação aérea e de gestão do fluxo de tráfego aéreo, o seu desempenho relativamente aos objetivos de desempenho estabelecidos no plano de atividades a que se refere o ponto ATM/ANS.OR.D.005, alínea a), comparando o desempenho efetivo com o desempenho previsto no plano anual através da utilização de indicadores de desempenho estabelecidos no plano anual;
 
-3) Para o gestor da rede, o seu desempenho comparado com os objetivos de desempenho estabelecidos no plano estratégico da rede a que se refere o artigo 2.º, n.º 24, do Regulamento (UE) n.º 677/2011, comparando o desempenho efetivo com o desempenho da rede previsto no plano de operações da rede a que se refere o artigo 2.º, n.º 23, do referido regulamento, através da utilização de indicadores de desempenho estabelecidos no plano de operações da rede;
+3) Para o gestor da rede, o seu desempenho comparado com os objetivos de desempenho estabelecidos no plano estratégico da rede, comparando o desempenho efetivo com o desempenho da rede previsto no plano de operações da rede através da utilização de indicadores de desempenho estabelecidos no plano de operações da rede;
 
 4) Uma explicação das eventuais diferenças em relação às metas e objetivos pertinentes e a identificação das medidas necessárias para corrigir eventuais disparidades entre os planos e a execução efetiva, durante o período de referência mencionado no artigo 11.º do Regulamento (CE) n.º 549/2004;
 

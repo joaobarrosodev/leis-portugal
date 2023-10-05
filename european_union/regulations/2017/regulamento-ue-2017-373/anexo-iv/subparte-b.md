@@ -336,6 +336,8 @@ ii) especificar quaisquer outras informações ou autorizações relativas à pa
 
 (7) Deve ser utilizada a fraseologia-padrão na coordenação entre órgãos e/ou setores dos serviços de tráfego aéreo. Só deverá ser utilizada uma linguagem corrente se a fraseologia-padrão não se coadunar com uma determinada transmissão.
 
+(c) A coordenação da transferência de controlo entre órgãos que prestam serviços de controlo de área na região EUR da OACI ou, quando acordado com ou entre outros órgãos de controlo do tráfego aéreo, deve ser apoiada por processos automatizados, conforme definidos no apêndice 2.
+
 (a) As autorizações ATC devem basear-se exclusivamente no cumprimento dos requisitos para a prestação de serviços de controlo de tráfego aéreo;
 
 (1) As autorizações devem ser concedidas unicamente para expeditar e separar o tráfego aéreo e basear-se em condições de tráfego conhecidas que afetem a segurança das operações de aeronaves. Essas condições de tráfego compreendem não só as aeronaves em voo e na área de manobra sobre as quais é exercido o controlo, mas também todo o tráfego de veículos ou outros obstáculos instalados de forma não permanente na área de manobra em uso.
@@ -382,7 +384,7 @@ ii) a expressão «autorizado via rota de voo planeada» («cleared via flight p
 
 (2) Quando as condições de tráfego não permitam autorizar uma modificação solicitada, deve ser utilizada a palavra «UNABLE» (IMPOSSÍVEL). Se as circunstâncias assim o justificarem, deve ser proposta uma rota ou um nível alternativo.
 
-f) Autorizações condicionais
+(f) Autorizações condicionais
 
 (1) O indicativo de chamada;
 
@@ -424,7 +426,7 @@ Os órgãos de controlo do tráfego aéreo devem:
 
 a) limitar temporariamente a área dentro do espaço aéreo «U» designado onde as operações dos UAS se podem realizar, a fim de ter em conta alterações de curto prazo na procura por parte do tráfego tripulado, ajustando os limites laterais e verticais do espaço aéreo «U»;
 
-b) assegurar que os prestadores de serviços no espaço “U” pertinentes e, se for caso disso, os prestadores únicos de serviços de informação comum são notificados, em tempo útil e de forma eficaz, da ativação, desativação e limitações temporárias do espaço aéreo “U” designado.
+b) assegurar que os prestadores de serviços no espaço «U» pertinentes e, se for caso disso, os prestadores únicos de serviços de informação comum são notificados, em tempo útil e de forma eficaz, da ativação, desativação e limitações temporárias do espaço aéreo «U» designado.
 
 (a) O movimento de pessoas e veículos na área de manobra de um aeródromo, incluindo o reboque de aeronaves, deve ser controlado por uma torre de controlo do aeródromo, a fim de evitar riscos para os mesmos ou para as aeronaves na aterragem, rolagem ou descolagem.
 
@@ -704,7 +706,7 @@ Os órgãos dos serviços de tráfego aéreo devem, se necessário, utilizar tod
 
 Quando se considerar que existe um estado de emergência, o órgão ou os órgãos de serviços de tráfego aéreo cientes da emergência devem marcar as posições do voo da aeronave em causa numa carta ou noutra ferramenta adequada, a fim de determinar a posição futura provável da aeronave e o seu raio de ação máximo desde a sua última posição conhecida.
 
-a) Se um centro de controlo de área ou um centro de informação de voo decidir que uma aeronave está na fase de incerteza ou na fase de alerta, deverá, sempre que possível, informar o operador da aeronave antes de notificar o centro de coordenação de salvamento.
+(a) Se um centro de controlo de área ou um centro de informação de voo decidir que uma aeronave está na fase de incerteza ou na fase de alerta, deverá, sempre que possível, informar o operador da aeronave antes de notificar o centro de coordenação de salvamento.
 
 (b) Sempre que possível, o centro de controlo de área ou o centro de informação de voo deve, sem demora, comunicar ao operador da aeronave todas as informações notificadas ao centro de coordenação de salvamento.
 

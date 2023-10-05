@@ -148,6 +148,22 @@ e) Quando uma alteração afetar outros prestadores de serviços e/ou empresas d
 
 f) Os prestadores de serviços afetados pelos pressupostos e pelas medidas de redução dos riscos a que se refere a alínea e), ponto 2), só devem utilizar, na sua argumentação de apoio à alteração, pressupostos e medidas de redução dos riscos acordadas e concertadas entre si, bem como, sempre que possível, com as empresas de aviação.
 
+g) Antes de integrar o equipamento ATM/ANS no sistema funcional, o prestador ATM/ANS deve assegurar que:
+
+1) O equipamento ATM/ANS novo ou modificado foi certificado pela Agência em conformidade com o Regulamento Delegado (UE) 2023/1768 e fabricado por uma entidade de projeto ou produção certificada nos termos do Regulamento de Execução (UE) 2023/1769 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/850bf46b-72c9-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0010)); ou
+
+2) O equipamento ATM/ANS novo ou modificado foi declarado por uma entidade de projeto certificada nos termos do Regulamento Delegado (UE) 2023/1768 e fabricado por uma entidade de projeto ou produção certificada nos termos do Regulamento de Execução (UE) 2023/1769; ou
+
+3) Foi emitida uma declaração de conformidade para o equipamento ATM/ANS novo ou modificado em conformidade com o artigo 6.º, n.º 1, do Regulamento Delegado (UE) 2023/1768; ou
+
+4) Caso o equipamento ATM/ANS não esteja sujeito à avaliação da conformidade ao abrigo do Regulamento Delegado (UE) 2023/1768, o equipamento ATM/ANS específico foi verificado quanto ao cumprimento das especificações e qualificações aplicáveis.
+
+h) O prestador ATM/ANS deve assegurar que o equipamento ATM/ANS foi verificado quanto ao cumprimento das especificações do fabricante do equipamento, incluindo a instalação e os ensaios no local.
+
+i) Antes de colocar o equipamento ATM/ANS em serviço, o prestador ATM/ANS deve assegurar que o sistema funcional modificado que integra esse equipamento ATM/ANS cumpre todos os requisitos aplicáveis e identificar todos os desvios e limitações.
+
+j) Ao colocar o equipamento ATM/ANS em serviço, o prestador ATM/ANS deve assegurar que o equipamento ATM/ANS, ou o equipamento modificado, é implantado de acordo com as condições de utilização, bem como com quaisquer limitações aplicáveis, e cumpre todos os requisitos aplicáveis.
+
 O prestador de serviços deve facilitar a realização de inspeções e auditorias pela autoridade competente ou por uma entidade qualificada que atue em seu nome e cooperar, na medida do necessário, para assegurar a eficiência e eficácia do exercício dos poderes das autoridades competentes a que se refere o artigo 5.º.
 
 Após receção da notificação de constatações da parte da autoridade competente, o prestador de serviços deve:
@@ -158,7 +174,11 @@ b) Definir um plano de medidas corretivas que recolha a aprovação da autoridad
 
 c) Demonstrar que as medidas corretivas foram implementadas a contento da autoridade competente e no prazo proposto pelo prestador de serviços e acordado com a mesma autoridade, conforme definido no ponto ATM/ANS.AR.C.050, alínea e).
 
-O prestador de serviços deve aplicar todas as medidas de segurança, incluindo diretrizes de segurança, exigidas pela autoridade competente, em conformidade com o disposto no ponto ATM/ANS.AR.A.025, alínea c).
+a) O prestador de serviços deve aplicar todas as medidas de segurança, incluindo diretrizes de segurança, exigidas pela autoridade competente, em conformidade com o disposto no ponto ATM/ANS.AR.A.025, alínea c).
+
+1) Propor as medidas corretivas adequadas e apresentar à autoridade competente informações pormenorizadas sobre a referida proposta com vista à sua aprovação;
+
+2) Após aprovação pela autoridade competente, executá-las.
 
 a) O prestador de serviços de ATM/ANS deve estabelecer e manter um sistema de comunicação de ocorrências, obrigatória ou voluntária, no quadro dos seus sistemas de gestão. Os prestadores de serviços ATM/ANS estabelecidos num Estado-Membro devem assegurar que o sistema cumpre os requisitos do Regulamento (UE) n.º 376/2014 e do Regulamento (UE) 2018/1139, bem como os atos delegados e de execução adotados com base nesses regulamentos.
 
