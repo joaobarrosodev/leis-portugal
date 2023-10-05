@@ -1,6 +1,6 @@
 ###### Artigo 16.º — Poderes de autoridade
 
-1 - No exercício de funções de auditoria e de controlo, os trabalhadores da Agência, I.P., gozam dos seguintes direitos e prerrogativas:
+1 - No exercício de funções de auditoria e de controlo, os trabalhadores e respetivos dirigentes da Agência, I. P., gozam dos seguintes direitos e prerrogativas:
 
 a) Direito de acesso e livre trânsito nos termos da lei, pelo tempo e horário necessários ao desempenho das suas funções, em todos os serviços e instalações das entidades públicas e privadas, que estejam sujeitas ao exercício das suas atribuições de auditoria e controlo;
 
@@ -13,3 +13,5 @@ d) Requisitar para exame, consulta e junção aos autos, livros, documentos, reg
 e) Realizar ações de controlo cruzado junto de outras entidades envolvidas, a fim de ter acesso às informações consideradas necessárias ao esclarecimento dos factos objeto de auditoria.
 
 2 - Os trabalhadores da Agência, I.P., quando no exercício das funções referidas no número anterior, são titulares de um cartão de livre-trânsito, de modelo a aprovar por portaria do membro do Governo responsável pela área do desenvolvimento regional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 84/2023 - Diário da República n.º 193/2023, Série I de 2023-10-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2023-222421857), em vigor a partir de 2023-10-05

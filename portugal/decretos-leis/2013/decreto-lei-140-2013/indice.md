@@ -30,7 +30,9 @@
 
 [Artigo 14.º — Cobrança coerciva](artigo-0014.md)
 
-[Artigo 15.º — Cargos dirigentes intermédios](artigo-0015.md)
+[Artigo 15.º — Cargos dirigentes intermédios e chefes de equipas de projetos](artigo-0015.md)
+
+[Artigo 15.º-A — Consultores](artigo-0015-a.md)
 
 [Artigo 16.º — Poderes de autoridade](artigo-0016.md)
 

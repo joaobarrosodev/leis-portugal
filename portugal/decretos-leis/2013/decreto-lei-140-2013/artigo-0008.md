@@ -12,7 +12,7 @@ b) Um representante das instituições da economia social a designar pelo Consel
 
 c) Um representante da Associação Nacional de Municípios Portugueses;
 
-d) Até seis personalidades de reconhecido mérito, designadas pelo membro do Governo responsável pela área do desenvolvimento regional;
+d) Até seis personalidades de reconhecido mérito na área de atribuições da Agência, I. P., designadas, sob proposta da Agência I. P., pelo membro do Governo responsável pela gestão global dos programas financiados pelos fundos europeus;
 
 e) O presidente do conselho diretivo da Agência, I.P.;
 
@@ -31,3 +31,5 @@ i) Um representante de cada programa operacional regional das Regiões Autónoma
 6 - O mandato dos membros do conselho consultivo a que se refere a alínea d) do n.º 2 tem a duração de três anos.
 
 7 - Os membros do conselho consultivo não são remunerados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 84/2023 - Diário da República n.º 193/2023, Série I de 2023-10-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2023-222421857), em vigor a partir de 2023-10-05
