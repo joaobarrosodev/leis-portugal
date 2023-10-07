@@ -116,7 +116,7 @@
 
 [Artigo 46.º — Incidência da fiscalização prévia](artigo-0046.md)
 
-[Artigo 47.º — Fiscalização prévia: isenções](artigo-0047.md)
+[Artigo 47.º — Isenções de fiscalização prévia](artigo-0047.md)
 
 [Artigo 48.º — Dispensa da fiscalização prévia](artigo-0048.md)
 

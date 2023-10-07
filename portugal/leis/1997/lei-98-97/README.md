@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-04-01 | Lei n.º 2/2020 |
 | 2020-07-25 | Lei n.º 27-A/2020 |
 | 2022-06-28 | Lei n.º 12/2022 |
+| 2023-10-07 | Lei n.º 56/2023 |
