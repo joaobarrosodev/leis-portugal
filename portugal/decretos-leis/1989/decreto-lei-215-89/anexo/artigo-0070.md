@@ -20,6 +20,8 @@ c) Veículos afectos ao transporte em táxi, registados como elementos do activo
 
 7 - O benefício fiscal previsto no presente artigo não é aplicável, nos períodos de tributação que se iniciem em ou após 1 de janeiro de 2017, aos gastos suportados com a aquisição de combustíveis que tenham beneficiado do regime de reembolso parcial para gasóleo profissional.
 
+> Nota: [Artigo 3.º, Lei n.º 84/2021 - Diário da República n.º 235/2021, Série I de 2021-12-06](https://diariodarepublica.pt/dr/detalhe/lei/84-2021-175397115) A vigência do artigo 70.º do Estatuto dos Benefícios Fiscais é prorrogada até 31 de dezembro de 2026.
+
 > Alterado pelo/a Artigo 224.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 38/2016 - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2016-74953317), em vigor a partir de 2016-07-16

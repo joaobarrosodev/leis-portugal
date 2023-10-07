@@ -8,7 +8,7 @@
 
 4 - Tratando-se de prédios ampliados ou melhorados nos casos previstos nos n.os 1 e 3, a isenção aproveita apenas ao valor patrimonial tributário correspondente ao acréscimo resultante das ampliações ou melhoramentos efectuados, tendo em conta, para a determinação dos respectivos limite e período de isenção, a totalidade do valor patrimonial tributário do prédio após o aumento derivado de tais ampliações ou melhoramentos.
 
-5 - 5 - Para efeitos do disposto nos n.os 1 e 3, o período de isenção a conceder é de três anos, aplicável a prédios urbanos cujo valor patrimonial tributário não exceda (euro) 125 000.
+5 - Para efeitos do disposto nos n.os 1 e 3, o período de isenção a conceder é de três anos, aplicável a prédios urbanos cujo valor patrimonial tributário não exceda 125 000 (euro), prorrogáveis por mais dois, mediante deliberação da assembleia municipal, que deve ser comunicada à Autoridade Tributária e Aduaneira, por transmissão eletrónica de dados, até 31 de dezembro, para vigorar no ano seguinte.
 
 6 - Nos casos previstos no presente artigo, a isenção é:
 
@@ -29,6 +29,10 @@ b) Reconhecida, nos demais casos, pelo chefe do serviço de finanças da área d
 12 - A isenção prevista no n.º 3 pode ser reconhecida ao mesmo sujeito passivo por cada prédio ou fracção autónoma destinada ao fim nele prevista.
 
 13 - Podem beneficiar da isenção prevista neste artigo os emigrantes, na definição que lhes é dada pelo artigo 3.º do Decreto-Lei n.º 323/95, de 29 de Novembro, desde que verificados os condicionalismos previstos, salvo quanto ao prazo para a respectiva afectação do imóvel a sua habitação própria e permanente ou do respectivo agregado familiar.
+
+> Nota: [Artigo 51.º, Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692) O disposto no n.º 5 do presente artigo, na redação dada pela presente Lei n.º 56/2023, de 6 de outubro, aplica-se aos prédios ou parte de prédios urbanos habitacionais cuja construção, ampliação, melhoramento ou aquisição a título oneroso tenha ocorrido no ano de 2022 ou que, tendo ocorrido em momento anterior, tenham beneficiado da isenção prevista no n.º 1 em 2022, sendo nesses casos deduzido ao período de duração da isenção os anos já transcorridos.
+
+> Alterado pelo/a Artigo 28.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07
 
 > Alterado pelo/a Artigo 305.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 

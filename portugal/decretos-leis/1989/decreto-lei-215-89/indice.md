@@ -212,6 +212,8 @@
 
 [Artigo 45.º — Prédios urbanos objecto de reabilitação](anexo/artigo-0045.md)
 
+[Artigo 45.º-A — Prédios urbanos destinados ao Programa de Apoio ao Arrendamento](anexo/artigo-0045-a.md)
+
 [Artigo 46.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso, destinados a habitação](anexo/artigo-0046.md)
 
 [Artigo 47.º — Prédios integrados em empreendimentos a que tenha sido atribuída a utilidade turística](anexo/artigo-0047.md)
@@ -344,12 +346,16 @@
 
 [Artigo 70.º — Medidas de apoio ao transporte rodoviário de passageiros e de mercadorias](anexo/artigo-0070.md)
 
-[Artigo 71.º — Incentivos à reabilitação urbana e ao arrendamento habitacional a custos acessíveis](anexo/artigo-0071.md)
+[Artigo 71.º — Incentivos à reabilitação urbana](anexo/artigo-0071.md)
+
+[Artigo 71.º-A — Incentivos ao arrendamento habitacional a custos acessíveis e à venda de imóveis ao Estado](anexo/artigo-0071-a.md)
 
 [Artigo 72.º — Pequenos investidores](anexo/artigo-0072.md)
 
 [Artigo 73.º — Equipamentos de energias renováveis](anexo/artigo-0073.md)
 
 [Artigo 74.º — Seguros de saúde](anexo/artigo-0074.md)
+
+[Artigo 74.º-A — Transferência de imóveis de alojamento local para arrendamento](anexo/artigo-0074-a.md)
 
 [Anexo — Tabelas a que se refere a alínea e) do artigo 2.º do decreto-lei que aprova o Estatuto dos Benefícios Fiscais](anexo-2/anexo.md)
