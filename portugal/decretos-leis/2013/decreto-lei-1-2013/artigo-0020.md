@@ -4,7 +4,7 @@ São definidas por portaria do membro do Governo responsável pela área da just
 
 a) Designação do agente de execução ou notário pelo requerente;
 
-b) Designação do agente de execução ou notário pelo BNA;
+b) Designação do agente de execução ou notário pelo BAS;
 
 c) Regime da lista de agentes de execução e de notários participantes no procedimento especial de despejo;
 
@@ -13,3 +13,5 @@ d) Regime de substituição do agente de execução ou notário;
 e) Regime de honorários e reembolso de despesas;
 
 f) Mecanismo de revisão da nota de honorários e despesas.
+
+> Alterado pelo/a Artigo 38.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07

@@ -15,3 +15,5 @@ b) O receptáculo postal encontrar-se cheio;
 c) O imóvel encontrar-se devoluto, sendo tal situação confirmada por pessoa residente na área do locado e com conhecimento direto.
 
 5 - Para além das situações previstas no n.º 3 do artigo 15.º-J da Lei n.º 6/2006, de 27 de fevereiro, o agente de execução, o notário ou o oficial de justiça podem solicitar diretamente o auxílio das autoridades policiais sempre que seja oposta alguma resistência ou haja justificado receio de oposição de resistência, aplicando-se, com as necessárias adaptações, o disposto no n.º 5 do artigo 840.º do Código de Processo Civil.
+
+> Revogado pelo/a Artigo 53.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07, produz efeitos a partir de 2024-02-04

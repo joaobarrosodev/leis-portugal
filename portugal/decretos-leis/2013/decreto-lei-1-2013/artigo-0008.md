@@ -10,4 +10,6 @@ a) O requerente deve identificar no seu requerimento de despejo apenas o bem pri
 
 b) A renda indicada no requerimento de despejo deve corresponder à soma das rendas dos diversos imóveis.
 
-4 - A omissão do número de identificação civil do requerido, quando este seja pessoa singular, não constitui motivo de recusa do requerimento sempre que o requerente declare que desconhece aquele número.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 53.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07, produz efeitos a partir de 2024-02-04

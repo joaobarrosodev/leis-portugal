@@ -6,9 +6,11 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
-### Capítulo II — Balcão Nacional do Arrendamento
+### Capítulo II — Balcão do Arrendatário e do Senhorio
 
-[Artigo 2.º — Balcão Nacional do Arrendamento](artigo-0002.md)
+> Alterado pelo/a Artigo 40.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07
+
+[Artigo 2.º — Balcão do Arrendatário e do Senhorio](artigo-0002.md)
 
 [Artigo 3.º — Mapa de pessoal](artigo-0003.md)
 
@@ -32,7 +34,9 @@
 
 [Artigo 10.º — Outras peças processuais](artigo-0010.md)
 
-#### Secção III — Título para desocupação do locado e pedido de pagamento de rendas, encargos ou despesas
+#### Secção III — Decisão de desocupação do locado e pedido de pagamento de rendas, encargos ou despesas
+
+> Alterado pelo/a Artigo 40.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07
 
 [Artigo 11.º — Conversão nos casos de pedido de diferimento da desocupação de imóvel arrendado para habitação](artigo-0011.md)
 
@@ -75,3 +79,5 @@
 [Artigo 26.º — Valor do procedimento](artigo-0026.md)
 
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
+
+[Assinatura](assinatura.md)
