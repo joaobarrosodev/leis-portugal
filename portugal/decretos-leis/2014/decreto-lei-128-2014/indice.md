@@ -18,6 +18,8 @@
 
 [Artigo 6.º — Comunicação prévia com prazo](artigo-0006.md)
 
+[Artigo 6.º-A — Renovação do registo de estabelecimento de alojamento local](artigo-0006-a.md)
+
 [Artigo 7.º — Título de abertura ao público](artigo-0007.md)
 
 [Artigo 8.º — Vistoria](artigo-0008.md)

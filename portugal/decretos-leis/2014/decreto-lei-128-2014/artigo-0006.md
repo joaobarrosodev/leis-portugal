@@ -16,6 +16,8 @@ f) A data pretendida de abertura ao público;
 
 g) Nome, morada e número de telefone de pessoa a contactar em caso de emergência.
 
+h) Período de sazonalidade, sempre que se trate de habitação própria e permanente utilizada para este fim por período não superior a 120 dias.
+
 2 - A comunicação prévia com prazo deve obrigatoriamente ser instruída com os seguintes documentos:
 
 a) Cópia simples do documento de identificação do titular da exploração do estabelecimento, no caso de este ser pessoa singular, ou indicação do código de acesso à certidão permanente do registo comercial, no caso de este ser pessoa coletiva;
@@ -28,7 +30,7 @@ d) Cópia simples do contrato de arrendamento ou doutro título que legitime o t
 
 e) Cópia simples da declaração de início ou alteração de atividade do titular da exploração do estabelecimento para o exercício da atividade de prestação de serviços de alojamento correspondente à secção I, subclasses 55201 ou 55204 da Classificação Portuguesa de Atividades Económicas, Revisão 3, aprovada pelo Decreto-Lei n.º 381/2007, de 14 de novembro, apresentada junto da Autoridade Tributária e Aduaneira (AT);
 
-f) Ata da assembleia de condóminos autorizando a instalação, no caso dos 'hostels';
+f) Ata da assembleia de condóminos autorizando a instalação, no caso dos hostels, e dos alojamentos locais aprovados nos termos dos n.os 4 e 5 do artigo anterior;
 
 g) A modalidade de estabelecimento prevista no n.º 1 do artigo 3.º em que se vai desenvolver a atividade de alojamento local.
 
@@ -53,6 +55,10 @@ b) Vigência do prazo resultante de cancelamento de registo, nos termos do artig
 c) Violação das restrições à instalação decididas pelo município, nos termos do artigo 15.º-A, ou falta de autorização de utilização adequada do edifício.
 
 10 - A oposição prevista no número anterior obsta à atribuição do número de registo.
+
+> Nota: [Artigo 52.º, Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692) O disposto na parte final da alínea f) do n.º 2 do presente artigo, aplica-se apenas aos registos efetuados após 11.10.2023.
+
+> Alterado pelo/a Artigo 17.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 62/2018 - Diário da República n.º 161/2018, Série I de 2018-08-22](https://diariodarepublica.pt/dr/detalhe/lei/62-2018-116152179), em vigor a partir de 2018-10-21
 
