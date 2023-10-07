@@ -14,6 +14,8 @@
 
 7 - As decisões proferidas sobre os pedidos apresentados nos termos do presente artigo são comunicadas, por escrito, pela AIMA, I. P., às autoridades do Estado membro do qual provém o titular do 'cartão azul UE', preferencialmente por via eletrónica.
 
+> Revogado pelo/a Artigo 9.º do/a [Lei n.º 53/2023 - Diário da República n.º 169/2023, Série I de 2023-08-31](https://diariodarepublica.pt/dr/detalhe/lei/53-2023-221100276), em vigor a partir de 2023-10-29
+
 > Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

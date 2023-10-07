@@ -10,6 +10,8 @@ c) Em relação ao seu titular existam razões sérias para crer que cometeu act
 
 d) Por razões de ordem ou segurança públicas.
 
+e) Se concluir que o seu titular está sujeito a uma medida restritiva da União Europeia.
+
 2 - Sem prejuízo da aplicação de disposições especiais, a autorização de residência pode igualmente ser cancelada quando o interessado, sem razões atendíveis, se ausente do País:
 
 a) Sendo titular de uma autorização de residência temporária, seis meses consecutivos ou oito meses interpolados, no período total de validade da autorização;
@@ -25,6 +27,8 @@ b) Sendo titular de uma autorização de residência permanente, 24 meses seguid
 6 - É competente para o cancelamento da autorização de residência o membro do Governo responsável pela área das migrações, com faculdade de delegação no conselho diretivo da AIMA, I. P.
 
 7 - A decisão de cancelamento é susceptível de impugnação judicial, com efeito meramente devolutivo, perante os tribunais administrativos.
+
+> Alterado pelo/a Artigo 44.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26
 

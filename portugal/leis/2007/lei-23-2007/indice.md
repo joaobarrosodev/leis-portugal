@@ -252,9 +252,9 @@
 
 [Artigo 81.º — Pedido de autorização de residência](artigo-0081-a.md)
 
-[Artigo 82.º — Instrução, decisão e notificação](artigo-0082.md)
-
 [Artigo 81.º-A — Pedido de renovação de autorização de residência](artigo-0081.md)
+
+[Artigo 82.º — Instrução, decisão e notificação](artigo-0082.md)
 
 [Artigo 83.º — Direitos do titular de autorização de residência](artigo-0083.md)
 
@@ -390,7 +390,7 @@
 
 [Artigo 121.º-C — Competência](artigo-0121-c.md)
 
-[Artigo 121.º-D — Procedimento](artigo-0121-d.md)
+[Artigo 121.º-D — Procedimentos, garantias processuais e acesso à informação](artigo-0121-d.md)
 
 [Artigo 121.º-E — Validade, renovação e emissão de 'cartão azul UE'](artigo-0121-e.md)
 
@@ -405,6 +405,18 @@
 [Artigo 121.º-J — Autorização de residência de longa duração](artigo-0121-j.md)
 
 [Artigo 121.º-K — Autorização de residência para titulares de 'cartão azul UE' noutro Estado membro](artigo-0121-k.md)
+
+[Artigo 121.º-L — Mobilidade de curto prazo dos titulares de 'cartão azul UE'](artigo-0121-l.md)
+
+[Artigo 121.º-M — Mobilidade de longo prazo dos titulares de 'cartão azul UE'](artigo-0121-m.md)
+
+[Artigo 121.º-N — Indeferimento da mobilidade dos titulares de 'cartão azul UE' e garantias](artigo-0121-n.md)
+
+[Artigo 121.º-O — Sanções](artigo-0121-o.md)
+
+[Artigo 121.º-P — Ponto de contacto nacional](artigo-0121-p.md)
+
+[Artigo 121.º-Q — Estatísticas](artigo-0121-q.md)
 
 ##### Subsecção VIII — Autorização de residência em situações especiais
 
@@ -670,11 +682,11 @@
 
 [Artigo 215.º — Dever de comunicação](artigo-0215.md)
 
-[Artigo 216.º — Regulação](artigo-0216.md)
-
 [Artigo 215.º-A — Portal de dados abertos](artigo-0215-a.md)
 
 [Artigo 215.º-B — Plataforma de Interoperabilidade da Administração Pública](artigo-0215-b.md)
+
+[Artigo 216.º — Regulação](artigo-0216.md)
 
 [Artigo 217.º — Disposições transitórias](artigo-0217.md)
 
