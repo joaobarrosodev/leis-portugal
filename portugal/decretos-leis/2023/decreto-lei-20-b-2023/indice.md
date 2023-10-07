@@ -14,6 +14,8 @@
 
 [Artigo 5.º — Rendimento anual e rendimento médio mensal](artigo-0005.md)
 
+[Artigo 5.º-A — Impenhorabilidade dos apoios extraordinários](artigo-0005-a.md)
+
 ### Capítulo II — Apoio extraordinário à renda
 
 [Artigo 6.º — Modelo do apoio](artigo-0006.md)
@@ -61,3 +63,5 @@
 [Artigo 25.º — Entrada em vigor e vigência](artigo-0025.md)
 
 [Artigo 26.º — Produção de efeitos](artigo-0026.md)
+
+[Assinatura](assinatura.md)
