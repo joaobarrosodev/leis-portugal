@@ -40,6 +40,8 @@ b) Se no ato não se transmitir a totalidade do prédio ou se se transmitirem fi
 
 9 - Para efeitos do disposto nas alíneas a) e b) do n.º 1, nas permutas de imóveis é aplicável, com as devidas adaptações, o disposto na alínea b) do n.º 6.
 
+> Retificado pelo/a [Declaração de Retificação n.º 7/2023 - Diário da República n.º 33/2023, Série I de 2023-02-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2023-207485802), produz efeitos a partir de 2023-01-01
+
 > Alterado pelo/a Artigo 247.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Retificado pelo/a [Declaração de Retificação n.º 19/2022 - Diário da República n.º 143/2022, Série I de 2022-07-26](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/19-2022-186663180), em vigor a partir de 2022-06-28

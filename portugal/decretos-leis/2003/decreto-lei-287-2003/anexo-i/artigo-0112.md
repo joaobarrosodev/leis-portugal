@@ -30,7 +30,7 @@ b) Sejam, nos termos previstos no n.º 8 do artigo 17.º do Código do IMT, uma 
 
 8 - Os municípios, mediante deliberação da assembleia municipal, podem majorar até 30 % a taxa aplicável a prédios urbanos degradados, considerando-se como tais os que, face ao seu estado de conservação, não cumpram satisfatoriamente a sua função ou façam perigar a segurança de pessoas e bens, exceto quando tal seja motivado por desastre natural ou calamidade.
 
-9 - Os municípios, mediante deliberação da assembleia municipal, podem majorar até ao dobro a taxa aplicável aos prédios rústicos com áreas florestais que se encontrem em situação de abandono, não podendo da aplicação desta majoração resultar uma colecta de imposto inferior a (euro) 20 por cada prédio abrangido.
+9 - Os municípios, mediante deliberação da assembleia municipal, podem majorar até ao triplo a taxa aplicável aos prédios rústicos com áreas florestais que se encontrem em situação de abandono, não podendo da aplicação desta majoração resultar uma coleta de imposto inferior a 20 (euro) por cada prédio abrangido.
 
 10 - Consideram-se prédios rústicos com áreas florestais em situação de abandono aqueles que integrem terrenos ocupados com arvoredos florestais, com uso silvo-pastoril ou incultos de longa duração, e em que se verifiquem, cumulativamente, as seguintes condições:
 
@@ -63,6 +63,8 @@ a) Até 100 % nos casos em que estejam afetos a alojamento local;
 b) Até 25 % nos casos em que, tendo por destino a habitação, não se encontrem arrendados para habitação ou afetos a habitação própria e permanente do sujeito passivo.
 
 20 - A majoração prevista no número anterior é elevada a 50 % sempre que o sujeito passivo do imposto seja uma pessoa coletiva ou outra entidade fiscalmente equiparada.
+
+> Alterado pelo/a Artigo 31.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07
 
 > Alterado pelo/a Artigo 248.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 

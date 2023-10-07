@@ -136,6 +136,8 @@
 
 [Artigo 11.º-A — Prédios de reduzido valor patrimonial de sujeitos passivos de baixos rendimentos](anexo-i/artigo-0011-a.md)
 
+[Artigo 11.º-B — Isenção aplicável a terrenos para construção de habitações e prédios destinados a uso habitacional](anexo-i/artigo-0011-b.md)
+
 ### Capítulo III — Matrizes prediais
 
 [Artigo 12.º — Conceito de matrizes prediais](anexo-i/artigo-0012.md)
@@ -438,7 +440,7 @@
 
 [Artigo 124.º — Entidades públicas](anexo-i/artigo-0124.md)
 
-[Artigo 125.º — Entidades fornecedoras de água, energia e telecomunicações](anexo-i/artigo-0125.md)
+[Artigo 125.º — Entidades distribuidoras de água, energia e telecomunicações](anexo-i/artigo-0125.md)
 
 [Artigo 126.º — Alteração de mapas parcelares](anexo-i/artigo-0126.md)
 

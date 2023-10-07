@@ -43,3 +43,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-01-01 | Lei n.º 75-B/2020 |
 | 2022-06-28 | Declaração de Retificação n.º 19/2022 e mais 1 ato |
 | 2023-01-01 | Lei n.º 24-D/2022 |
+| 2023-10-07 | Lei n.º 56/2023 |

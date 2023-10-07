@@ -18,6 +18,10 @@ c) O valor dos prédios ou partes de prédios urbanos cujos titulares sejam cond
 
 d) O valor dos prédios ou partes de prédios urbanos cujos titulares sejam cooperativas de habitação e construção e associações de moradores.
 
+4 - Não é aplicável a dedução prevista no n.º 2 à soma dos valores patrimoniais tributários dos prédios previstos nas alíneas a) e b) do n.º 3 do artigo 112.
+
+> Alterado pelo/a Artigo 31.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07
+
 > Alterado pelo/a Artigo 257.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Aditado pelo/a Artigo 219.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
