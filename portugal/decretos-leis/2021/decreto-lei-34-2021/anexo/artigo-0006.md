@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Notificação do requerimento
 
-1 - Recebido o requerimento, o SIMA expede imediatamente notificação para o requerido, por carta registada com aviso de receção, para, em 15 dias, este:
+1 - Recebido o requerimento, o BAS expede imediatamente notificação para o requerido, por carta registada com aviso de receção, para, em 15 dias, este:
 
 a) Demonstrar a execução da intimação que constitui objeto do requerimento, acrescida da taxa de justiça paga pela respetiva dedução; ou
 
@@ -8,7 +8,7 @@ b) Deduzir oposição à pretensão.
 
 2 - Havendo vários requeridos, a notificação é expedida para todos eles, nos termos e para os efeitos previstos no número anterior.
 
-3 - A notificação é expedida para o local indicado no requerimento, aplicando-se, com as necessárias adaptações, o disposto no artigo 228.º, nos n.os 3 a 5 do artigo 229.º e no n.º 2 do artigo 230.º, não havendo lugar à advertência prevista no artigo 233.º, bem como o disposto no artigo 246.º, todos do Código de Processo Civil.
+3 - A notificação é expedida para o local indicado no requerimento, aplicando-se, com as necessárias adaptações, o disposto no artigo 228.º, nos n.os 3 a 5 do artigo 229.º, no n.º 2 do artigo 230.º e nos artigos 231.º, 232.º, 237.º, 238.º e 246.º, não havendo lugar à advertência prevista no artigo 233.º, todos do Código de Processo Civil.
 
 4 - O ato de notificação deve conter:
 
@@ -23,3 +23,5 @@ d) A indicação de que, na falta de pagamento da quantia pedida e da taxa de ju
 5 - As notificações efetuadas nos termos do presente artigo interrompem a prescrição, nos termos do disposto no artigo 323.º do Código Civil, aprovado pelo Decreto-Lei n.º 47 344, de 25 de novembro de 1966, na sua redação atual.
 
 6 - Nos casos previstos no n.º 4 do artigo 4.º, o requerimento deve ser igualmente notificado ao administrador do condomínio, o qual pode apresentar oposição na parte respeitante à intervenção nas partes comuns do edifício.
+
+> Alterado pelo/a Artigo 39.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07

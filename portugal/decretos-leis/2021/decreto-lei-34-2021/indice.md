@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Regime dos procedimentos especiais em matéria de arrendamento](anexo/anexo.md)
 
 ### Capítulo I — Injunção em matéria de arrendamento

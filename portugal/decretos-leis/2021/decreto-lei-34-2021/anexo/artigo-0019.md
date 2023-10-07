@@ -8,4 +8,8 @@ b) O prazo identificado na alínea anterior não pode ser prorrogado;
 
 c) Sendo requerido apoio judiciário na modalidade de dispensa de pagamento ou pagamento faseado da taxa de justiça e demais encargos, equivale ao pagamento da taxa de justiça aplicável a junção do documento comprovativo da apresentação do respetivo pedido.
 
+d) O requerimento de apoio judiciário é processado com caráter de urgência.
+
 2 - Em caso de indeferimento do pedido de apoio judiciário na modalidade de dispensa ou pagamento faseado de taxa de justiça e demais encargos com o processo, o requerente deve efetuar o pagamento da taxa de justiça devida no prazo de cinco dias a contar da data da notificação da decisão definitiva de indeferimento, sob pena de extinção do procedimento.
+
+> Alterado pelo/a Artigo 39.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07
