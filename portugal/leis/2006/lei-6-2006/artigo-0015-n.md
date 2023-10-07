@@ -10,6 +10,8 @@ b) Que o arrendatário tem deficiência com grau comprovado de incapacidade igua
 
 3 - No caso de diferimento decidido com base na alínea a) do número anterior, cabe ao Fundo de Socorro Social do Instituto de Gestão Financeira da Segurança Social pagar ao senhorio as rendas correspondentes ao período de diferimento, ficando aquele sub-rogado nos direitos deste.
 
+> Revogado pelo/a Artigo 53.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07, produz efeitos a partir de 2024-02-04
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 79/2014 - Diário da República n.º 245/2014, Série I de 2014-12-19](https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851), em vigor a partir de 2015-01-18
 
 > Aditado pelo/a Artigo 5.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12

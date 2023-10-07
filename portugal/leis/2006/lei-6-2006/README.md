@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-06-15 | Lei n.º 43/2017 |
 | 2019-02-13 | Declaração de Retificação n.º 11/2019 e mais 3 atos |
 | 2020-04-01 | Lei n.º 2/2020 |
+| 2023-10-07 | Lei n.º 56/2023 |

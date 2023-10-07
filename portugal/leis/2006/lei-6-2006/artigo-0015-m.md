@@ -1,15 +1,15 @@
 ###### Artigo 15.º-M — Suspensão da desocupação do locado
 
-1 - O agente de execução, o notário ou o oficial de justiça suspende as diligências para desocupação do locado sempre que o detentor da coisa, ao qual não tenha sido dada a oportunidade de intervir no procedimento especial de despejo, exibir algum dos seguintes títulos, com data anterior ao início daquele procedimento:
+1 - À suspensão e diferimento da desocupação do locado aplicam-se, com as devidas adaptações, o regime previsto nos artigos 863.º a 865.º do Código de Processo Civil.
 
-a) Título de arrendamento ou de outro gozo legítimo do prédio, emanado do senhorio;
+2 - (Revogado.)
 
-b) Título de subarrendamento ou de cessão da posição contratual, emanado do arrendatário, e documento comprovativo de haver sido requerida no prazo de 15 dias a respetiva notificação ao senhorio ou de este ter especialmente autorizado o subarrendamento ou a cessão ou, ainda, de ter reconhecido o subarrendatário ou cessionário como tal.
+3 - (Revogado.)
 
-2 - Tratando-se de arrendamento para habitação, o agente de execução, o notário ou o oficial de justiça suspende as diligências executórias quando se mostre, por atestado médico que indique fundamentadamente o prazo durante o qual se deve suspender a execução, que a diligência põe em risco de vida a pessoa que se encontra no local, por razões de doença aguda.
+4 - (Revogado.)
 
-3 - Nos casos referidos nos números anteriores, o agente de execução, o notário ou o oficial de justiça lavra certidão das ocorrências, junta os documentos exibidos e adverte o detentor, ou a pessoa que se encontra no local, de que as diligências para a desocupação do locado prosseguem, salvo se, no prazo de 10 dias, requerer ao juiz do tribunal judicial da situação do locado a confirmação da suspensão, juntando ao requerimento os documentos disponíveis, dando do facto imediato conhecimento ao senhorio ou ao seu representante.
+> Nota: [Artigo 54.º, Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692) As alterações produzidas nos n.ºs 2, 3 e 4 do presente artigo, produzem efeitos no dia 3.2.2024.
 
-4 - Ouvido o senhorio, o juiz do tribunal judicial da situação do locado, no prazo de cinco dias, decide manter suspensas as diligências para a desocupação ou ordena o levantamento da suspensão e a imediata prossecução daquelas.
+> Alterado pelo/a Artigo 36.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07, produz efeitos a partir de 2024-02-04
 
 > Aditado pelo/a Artigo 5.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12

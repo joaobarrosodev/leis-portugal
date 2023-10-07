@@ -58,13 +58,15 @@
 
 [Artigo 14.º-A — Título para pagamento de rendas, encargos ou despesas](artigo-0014-a.md)
 
+[Artigo 14.º-B — Apoio e proteção nas situações do procedimento de despejo](artigo-0014-b.md)
+
 ##### Subsecção II — Procedimento especial de despejo
 
 > Aditado pelo/a Artigo 6.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12
 
 [Artigo 15.º — Procedimento especial de despejo](artigo-0015.md)
 
-[Artigo 15.º-A — Balcão Nacional do Arrendamento](artigo-0015-a.md)
+[Artigo 15.º-A — Balcão do Arrendatário e do Senhorio](artigo-0015-a.md)
 
 [Artigo 15.º-B — Apresentação, forma e conteúdo do requerimento de despejo](artigo-0015-b.md)
 
@@ -73,6 +75,8 @@
 [Artigo 15.º-D — Finalidade, conteúdo e efeito da notificação](artigo-0015-d.md)
 
 [Artigo 15.º-E — Constituição de título para desocupação do locado](artigo-0015-e.md)
+
+[Artigo 15.º-EA — Não oposição ao procedimento](artigo-0015-ea.md)
 
 [Artigo 15.º-F — Oposição](artigo-0015-f.md)
 
@@ -87,6 +91,8 @@
 [Artigo 15.º-K — Destino dos bens](artigo-0015-k.md)
 
 [Artigo 15.º-L — Autorização judicial para entrada imediata no domicílio](artigo-0015-l.md)
+
+[Artigo 15.º-LA — Garantia de pagamento](artigo-0015-la.md)
 
 [Artigo 15.º-M — Suspensão da desocupação do locado](artigo-0015-m.md)
 

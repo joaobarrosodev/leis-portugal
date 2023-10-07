@@ -12,4 +12,6 @@ b) A parte requerida é notificada para, em 10 dias, se opor à impugnação e o
 
 c) A impugnação tem sempre efeito meramente devolutivo, seguindo, com as necessárias adaptações, a tramitação do recurso de apelação, nos termos do Código de Processo Civil.
 
+> Revogado pelo/a Artigo 53.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07, produz efeitos a partir de 2024-02-04
+
 > Aditado pelo/a Artigo 5.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12

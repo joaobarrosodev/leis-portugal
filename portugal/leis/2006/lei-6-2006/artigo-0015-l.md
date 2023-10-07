@@ -22,4 +22,6 @@ c) A violação do disposto nos artigos 9.º, 10.º e 15.º-D.
 
 6 - O disposto nos números anteriores é aplicável, com as necessárias adaptações, aos casos em que a entrada no locado dependa de autorização judicial nos termos da lei.
 
+> Revogado pelo/a Artigo 53.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07, produz efeitos a partir de 2024-02-04
+
 > Aditado pelo/a Artigo 5.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12
