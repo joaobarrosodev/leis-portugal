@@ -48,6 +48,8 @@ w) As garantias das obrigações, sob a forma de garantias bancárias na ordem e
 
 x) As garantias prestadas pelo Estado, direta ou indiretamente, no âmbito de instrumentos de direito internacional ou no âmbito das apólices de seguros referidas nas alíneas v) e w), emitidas, no caso das apólices de seguros, nos termos do artigo 15.º e seguintes do Decreto-Lei n.º 183/88, de 24 de maio, na sua redação atual.
 
+y) Os contratos de arrendamento habitacional enquadrados no Programa de Apoio ao Arrendamento, nos termos do Decreto-Lei n.º 68/2019, de 22 de maio, e os contratos celebrados no âmbito de programas públicos de habitação promovidos pelas entidades competentes na área da habitação nas Regiões Autónomas.
+
 2 - O disposto nas alíneas g) e h) do n.º 1 não se aplica quando qualquer dos intervenientes não tenha sede ou direção efetiva no território nacional, com exceção das situações em que o credor ou o devedor tenha sede ou direção efetiva noutro Estado-Membro da União Europeia ou num Estado em relação ao qual vigore uma convenção para evitar a dupla tributação sobre o rendimento e o capital acordada com Portugal, caso em que subsiste o direito à isenção, salvo se o credor tiver previamente realizado os financiamentos previstos nas alíneas g) e h) do n.º 1 através de operações realizadas com instituições de crédito ou sociedades financeiras sediadas no estrangeiro ou com filiais ou sucursais no estrangeiro de instituições de crédito ou sociedades financeiras sediadas no território nacional.
 
 3 - O disposto nas alíneas g), h) e i) do n.º 1 não se aplica quando qualquer das sociedades intervenientes ou o sócio, respetivamente, seja entidade domiciliada em território sujeito a regime fiscal privilegiado, a definir por portaria do membro do Governo responsável pela área das finanças.
@@ -61,6 +63,8 @@ x) As garantias prestadas pelo Estado, direta ou indiretamente, no âmbito de in
 7 - O disposto na alínea e) do n.º 1 apenas se aplica às garantias e operações financeiras diretamente destinadas à concessão de crédito, no âmbito da atividade exercida pelas instituições e entidades referidas naquela alínea.
 
 8 - Sem prejuízo do estabelecido nos n.os 2 e 3, para efeitos do disposto na alínea h) do n.º 1, existe relação de domínio ou grupo, quando uma sociedade, dita dominante, detém, há mais de um ano, direta ou indiretamente, pelo menos, 75 % do capital de outra ou outras sociedades ditas dominadas, desde que tal participação lhe confira mais de 50 % dos direitos de voto.
+
+> Alterado pelo/a Artigo 30.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07
 
 > Alterado pelo/a Artigo 292.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
