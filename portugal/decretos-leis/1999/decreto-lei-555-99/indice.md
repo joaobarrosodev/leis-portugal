@@ -250,6 +250,8 @@
 
 [Artigo 88.º — Obras inacabadas](artigo-0088.md)
 
+[Artigo 88.º-A — Dever de utilização](artigo-0088-a.md)
+
 #### Secção IV — Utilização e conservação do edificado
 
 [Artigo 89.º — Dever de conservação](artigo-0089.md)
@@ -300,9 +302,9 @@
 
 [Artigo 102.º-B — Embargo](artigo-0102-b.md)
 
-[Artigo 103.º — Efeitos do embargo](artigo-0103.md)
-
 [Artigo 104.º — Caducidade do embargo](artigo-0104.md)
+
+[Artigo 103.º — Efeitos do embargo](artigo-0103.md)
 
 [Artigo 105.º — Trabalhos de correcção ou alteração](artigo-0105.md)
 
@@ -314,9 +316,11 @@
 
 [Artigo 108.º-A — Intervenção da CCDR](artigo-0108-a.md)
 
-[Artigo 109.º — Cessação da utilização](artigo-0109.md)
-
 [Artigo 108.º-B — Arrendamento forçado](artigo-0108-b.md)
+
+[Artigo 108.º-C — Arrendamento forçado de habitações devolutas](artigo-0108-c.md)
+
+[Artigo 109.º — Cessação da utilização](artigo-0109.md)
 
 ### Capítulo IV — Garantias dos particulares
 
