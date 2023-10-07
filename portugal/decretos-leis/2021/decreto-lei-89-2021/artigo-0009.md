@@ -1,7 +1,15 @@
 ###### Artigo 9.º — Verificação das condições de habitabilidade dos fogos arrendados ou subarrendados
 
-1 - O IHRU, I. P., quando tenha conhecimento, por denúncia ou através de documentos que lhe sejam remetidos, de factos que possam consubstanciar a existência de deficiências nas condições de habitabilidade de fogos arrendados ou subarrendados, pode solicitar, ao abrigo da alínea c) do n.º 1 do artigo 2.º do Decreto-Lei n.º 266-B/2012, de 31 de dezembro, à câmara municipal do sítio do imóvel, a determinação do nível de conservação do respetivo locado.
+1 - O IHRU, I. P., quando tenha conhecimento, por denúncia ou através de documentos que lhe sejam remetidos, de factos que possam consubstanciar a existência de deficiências nos fogos arrendados ou subarrendados, pode solicitar à câmara municipal:
 
-2 - Quando da determinação a que se refere o número anterior resulte um nível de conservação mau ou péssimo, a câmara municipal ou a entidade a que se refere o n.º 2 do artigo 2.º do Decreto-Lei n.º 266-B/2012, de 31 de dezembro, consoante os casos, deve aplicar o disposto no artigo 89.º e seguintes do RJUE.
+a) A determinação do nível de conservação do respetivo locado, ao abrigo da alínea c) do n.º 1 do artigo 2.º do Decreto-Lei n.º 266-B/2012, de 31 de dezembro;
 
-3 - A câmara municipal territorialmente competente remete ao IHRU, I. P., para conhecimento cópia do auto de vistoria e respetiva ficha de avaliação do imóvel, bem como, nos casos previstos no número anterior, da notificação subsequente e demais diligências efetuadas no âmbito do respetivo processo.
+b) A verificação das condições de habitabilidade.
+
+2 - Quando da determinação a que se refere a alínea a) do número anterior resulte um nível de conservação mau ou péssimo, a câmara municipal ou a entidade a que se refere o n.º 2 do artigo 2.º do Decreto-Lei n.º 266-B/2012, de 31 de dezembro, consoante os casos, deve aplicar o disposto nos artigos 89.º e seguintes do RJUE.
+
+3 - A verificação das condições de habitabilidade segue os termos previstos no artigo 88.º-A do RJUE.
+
+4 - A câmara municipal territorialmente competente remete ao IHRU, I. P., para conhecimento, cópia do auto de vistoria e respetiva ficha de avaliação do imóvel, bem como, nos casos previstos nos números anteriores, da notificação subsequente e demais diligências efetuadas no âmbito do respetivo processo.
+
+> Alterado pelo/a Artigo 25.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07
