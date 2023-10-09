@@ -2,7 +2,7 @@
 
 1. [**►M9**](http://publications.europa.eu/resource/celex/32021R2285) Vegetais de *Abies* Mill., *Larix* Mill., *Picea* A. Dietr., *Pinus* L. e *Pseudotsuga* Carr., com exceção das sementes.**◄**
 
-2. Vegetais para plantação, com exceção de sementes, de *Ajuga* L., *Beta vulgaris* L., *Cedrus* Trew, *Crossandra* Salisb., *Dipladenia* A.DC., *Euphorbia pulcherrima* Willd., [**►M9**](http://publications.europa.eu/resource/celex/32021R2285) L.**◄**, *Hibiscus* L., *Mandevilla* Lindl., *Nerium oleander* L., [**►M9**](http://publications.europa.eu/resource/celex/32021R2285) L.**◄**, *Populus* L., *Prunus* L., *Quercus* spp., exceto *Quercus suber*, *Ulmus* L. e vegetais para plantação de *Begonia* L., exceto cormos, sementes e tubérculos.
+2. Vegetais para plantação, com exceção de sementes, de *Ajuga* L., *Beta vulgaris* L., *Cedrus* Trew, *Crossandra* Salisb., *Dipladenia* A.DC., *Euphorbia pulcherrima* Willd., [**►M9**](http://publications.europa.eu/resource/celex/32021R2285) —————**◄**, *Hibiscus* L., *Mandevilla* Lindl., *Nerium oleander* L., [**►M9**](http://publications.europa.eu/resource/celex/32021R2285) —————**◄**, *Populus* L., *Prunus* L., *Quercus* spp., exceto *Quercus suber*, *Ulmus* L. e vegetais para plantação de *Begonia* L., exceto cormos, sementes e tubérculos.
 
 3. Vegetais, com exceção dos frutos e das sementes, de *Amelanchier* Med., *Castanea* Mill., *Chaenomeles* Lindl., *Cotoneaster* Ehrh., *Crataegus* L., *Cydonia* Mill., *Eriobotrya* Lindl., *Eucalyptus* L'Herit., *Malus* Mill., *Mespilus* L., *Photinia davidiana* (Dcne.) Cardot, *Pyracantha* Roem., *Pyrus* L., *Sorbus* L. e *Vitis* L.
 
