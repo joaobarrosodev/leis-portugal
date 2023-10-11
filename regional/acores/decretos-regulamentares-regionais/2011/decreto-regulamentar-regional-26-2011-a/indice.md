@@ -8,6 +8,8 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Orgânica da Unidade de Saúde da Ilha de São Miguel
 
 ### Capítulo I — Natureza e atribuições
