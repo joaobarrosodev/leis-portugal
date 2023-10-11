@@ -21,3 +21,5 @@ Para assegurar a deteção precoce de uma doença emergente em espécies que nã
 a) Esses animais são transportados para estabelecimentos situados noutro Estado-Membro, zona ou compartimento; e
 
 b) Devido ao número de animais ou à frequência das deslocações, a autoridade competente considera que os animais constituem um risco suscetível de comprometer o estatuto sanitário de outros animais detidos noutro Estado-Membro, zona ou compartimento, caso surja uma doença nessa espécie.
+
+3. A autoridade competente deve incluir, na população animal visada, animais detidos ou selvagens de espécies não listadas para efeitos da doença listada relevante quando a autoridade competente considerar que constituem um risco para a saúde animal e humana.

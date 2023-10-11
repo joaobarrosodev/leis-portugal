@@ -18,12 +18,12 @@ e) Não tiver sido confirmado qualquer caso de infeção pelo VDN em aves de cap
 
 1. O estatuto de indemne de infeção pelo VDN sem vacinação concedido a um Estado-Membro ou a uma zona só pode ser mantido se continuarem a ser cumpridos os requisitos da secção 1, alíneas a) a e).
 
-2. Em derrogação do disposto no n.º 1, o estatuto de indemne de infeção pelo VDN sem vacinação concedido a um Estado-Membro ou a uma zona pode ser mantido em caso de confirmação de um caso de infeção pelo VDN se:
+2. Em derrogação do disposto no ponto 1, o estatuto de indemnidade de infeção pelo VDN sem vacinação concedido a um Estado-Membro ou a uma zona pode ser mantido em caso de confirmação de um foco de infeção pelo VDN se:
 
-a) As medidas relevantes de controlo de doenças tiverem sido imediatamente aplicadas em cada estabelecimento com casos suspeitos ou confirmados até que o incidente tenha sido resolvido;
+a) A autoridade competente tiver notificado apenas um número limitado de focos primários durante um ano civil;
 
-b) A autoridade competente tiver concluído que apenas foi infetado um número limitado de estabelecimentos, epidemiologicamente ligados ao primeiro foco detetado; e
+b) A autoridade competente tiver concluído que apenas ocorreu um número limitado de focos secundários epidemiologicamente ligados a cada foco primário; e
 
-c) Durante um período de 12 meses, as medidas de controlo de doenças referidas na alínea a) não tiverem sido aplicadas por um período superior a três meses.
+c) As medidas de controlo de doenças tiverem sido aplicadas por um período não superior a três meses para cada foco primário e focos secundários conexos.
 
 3. O estatuto de indemne de infeção pelo VDN sem vacinação concedido a um Estado-Membro ou a uma zona não é afetado pela confirmação da infeção numa outra população de aves, desde que a autoridade competente tenha concluído, tendo em conta a aplicação de todas as medidas necessárias para impedir a transmissão da infeção pelo VDN às aves de capoeira e às aves em cativeiro de espécies de Galliformes, que o estatuto não foi comprometido.

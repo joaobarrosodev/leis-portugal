@@ -24,46 +24,6 @@ d) Vigilância da doença que comprove que não há conhecimento de que a doenç
 
 Em derrogação do n.º 1, alínea b), a Comissão pode, durante um período de dois anos a contar da data de aplicação do presente regulamento, conceder o estatuto de indemnidade de doença aos Estados-Membros ou respetivas zonas no que diz respeito:
 
-a) À infeção pelo VRAI, se esta tiver sido notificável em conformidade com o artigo 8.º da Diretiva 64/432/CEE e, quando necessário, se tiver sido efetuada vigilância em conformidade com o artigo 4.º da Diretiva 2003/99/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/eec1837f-4107-11ee-b2f2-01aa75ed71a1.0019.02/DOC_1#E0003)), não tendo sido comunicado nenhum caso em espécies de animais listadas nos últimos dois anos;
+a) À infeção pelo VRAI, se esta tiver sido notificável em conformidade com o artigo 8.º da Diretiva 64/432/CEE e, quando necessário, se tiver sido efetuada vigilância em conformidade com o artigo 4.º da Diretiva 2003/99/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0003)), não tendo sido comunicado nenhum caso em espécies de animais listadas nos últimos dois anos;
 
 b) À infeção pelo VFCO, em caso de levantamento de todas as zonas submetidas a restrições em conformidade com o artigo 6.º do Regulamento (CE) n.º 1266/2007 antes da data de aplicação do presente regulamento.
-
-4.
-
-Os critérios previstos no n.º 1 para a obtenção do estatuto de indemnidade de doença só são aplicáveis:
-
-a) Num novo Estado-Membro, durante um período máximo de dois anos após a sua adesão à União; ou
-
-b) Durante um período máximo de dois anos a contar da data de aplicação dos atos de execução adotados em conformidade com o artigo 9.º, n.º 2, do Regulamento (UE) 2016/429 que classificam pela primeira vez a doença relevante como doença de categoria B ou C.
-
-5.
-
-Em derrogação do n.º 4, a concessão do estatuto de indemnidade de doença com base em dados históricos e de vigilância não fica sujeita ao prazo máximo de dois anos no caso dos estatutos de:
-
-a) Indemne de infestação por *Varroa* spp.;
-
-b) Indemne de infeção pelo vírus da doença de Newcastle sem vacinação.
-
-6.
-
-Em derrogação do n.º 4, alínea b), a concessão do estatuto de indemnidade de doença com base em dados históricos e de vigilância não se aplica às seguintes doenças:
-
-a) Infeção por *Brucella abortus, B. melitensis* e *B. suis*;
-
-b) Infeção pelo CMTB;
-
-c) LEB;
-
-d) RIB/VPI;
-
-e) Infeção pelo VDA;
-
-f) SHV;
-
-g) NHI;
-
-h) Infeção pelo VAIS com supressão da HPR;
-
-i) Infeção por *Bonamia ostreae*;
-
-j) Infeção por *Marteilia refringens*.

@@ -1,6 +1,6 @@
-#### VIGILÂNCIA DA GRIPE AVIÁRIA EM AVES DE CAPOEIRA E AVES SELVAGENS
+#### VIGILÂNCIA DA GRIPE AVIÁRIA EM ANIMAIS
 
-A vigilância nas aves de capoeira e nas aves selvagens deve ser implementada em todos os Estados-Membros.
+A vigilância deve ser implementada em todos os Estados-Membros.
 
 Até à revogação.
 
@@ -157,3 +157,5 @@ iv) seguimento dos resultados de seropositividade referidos no ponto 4, alínea 
 a) Vigilância complementar da GAAP em espécies de aves de capoeira que geralmente não apresentam sinais clínicos significativos da GAAP, referida na secção 5, em complemento dos testes virológicos, conforme adequado;
 
 b) Deteção de agregados de estabelecimentos infetados pelos VGABP referidos na secção 6. Sempre que, por razões técnicas ou outras razões devidamente justificadas, a amostragem para efeitos de serologia não seja adequada, devem ser efetuados testes virológicos.
+
+A vigilância da GAAP deve incluir atividades de vigilância em animais detidos e selvagens de espécies não listadas quando a situação epidemiológica indicar que essas espécies podem constituir um risco para a saúde animal e humana.
