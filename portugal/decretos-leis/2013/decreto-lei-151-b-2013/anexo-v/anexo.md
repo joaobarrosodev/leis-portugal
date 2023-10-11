@@ -26,7 +26,7 @@ c) Da emissão de poluentes, ruído, vibrações, luz, calor e radiação, da cr
 
 d) Dos riscos para a saúde humana, para o património cultural ou para o ambiente (por exemplo, devido a acidentes ou catástrofes);
 
-e) Da acumulação de efeitos com outros projetos existentes e/ou aprovados;
+e) Da acumulação de efeitos com outros projetos existentes e/ou aprovados, tendo em conta os problemas ambientais relacionados com as zonas de especial importância ambiental suscetíveis de serem afetadas ou a utilização dos recursos naturais;
 
 f) Do impacto do projeto sobre o clima e da vulnerabilidade do projeto às alterações climáticas;
 
@@ -49,5 +49,7 @@ g) Das tecnologias e das substâncias utilizadas.
 13 - Resumo não técnico de todos os itens anteriores, se possível acompanhado de meios de apresentação visual.
 
 14 - Lista de referência com uma discriminação das fontes utilizadas para as descrições e avaliações efetuadas.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 87/2023 - Diário da República n.º 196/2023, Série I de 2023-10-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2023-222583133), em vigor a partir de 2023-10-11
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 152-B/2017 - Diário da República n.º 236/2017, 1º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-b-2017-114337013), em vigor a partir de 2018-01-01

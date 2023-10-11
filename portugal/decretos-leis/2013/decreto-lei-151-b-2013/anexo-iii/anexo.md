@@ -22,7 +22,7 @@ g) Riscos para a saúde humana.
 
 a) O território, tendo em conta os seus usos existentes e comprometidos e a afetação do uso do solo;
 
-b) A riqueza relativa, a qualidade e a capacidade de regeneração dos recursos naturais da área de estudo (incluindo o solo e subsolo, o território, a água e a biodiversidade);
+b) A riqueza relativa, a disponibilidade, a qualidade e a capacidade de regeneração dos recursos naturais da área de estudo (incluindo o solo e subsolo, o território, a água e a biodiversidade);
 
 c) A capacidade de absorção do ambiente natural, com especial atenção para as seguintes zonas:
 
@@ -38,7 +38,7 @@ v) Reservas e parques naturais;
 
 vi) Zonas classificadas ou protegidas, zonas de proteção especial, nos termos da legislação;
 
-vii) Zonas nas quais as normas de qualidade ambiental fixadas pela legislação nacional já foram ultrapassadas;
+vii) Zonas nas quais se verificou um desrespeito das normas de qualidade ambiental, estabelecidas pela legislação nacional ou da União e pertinentes para o projeto, ou em que se considere que se verifica esse desrespeito;
 
 viii) Zonas de forte densidade demográfica;
 
@@ -61,5 +61,7 @@ f) A ocorrência esperada, duração, frequência e reversibilidade do impacte;
 g) Acumulação dos impactes com os de outros projetos existentes e/ou aprovados;
 
 h) Possibilidade de redução do impacte de maneira eficaz.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 87/2023 - Diário da República n.º 196/2023, Série I de 2023-10-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2023-222583133), em vigor a partir de 2023-10-11
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 152-B/2017 - Diário da República n.º 236/2017, 1º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-b-2017-114337013), em vigor a partir de 2018-01-01

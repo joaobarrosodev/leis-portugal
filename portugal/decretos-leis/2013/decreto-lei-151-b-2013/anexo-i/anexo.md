@@ -100,7 +100,7 @@ b) Fabrico de papel e cartão com uma capacidade de produção superior a 200 t/
 
 21. Locais de armazenamento conformes com o regime jurídico relativo ao armazenamento geológico de dióxido de carbono.
 
-22. Instalações destinadas à captura para efeitos de armazenamento geológico de fluxos de CO(índice 2) destinados aos locais de armazenamento abrangidos pelo presente anexo ou nas quais a captura anual total de CO(índice 2) é igual ou superior a 1,5 megatoneladas.
+22. Instalações destinadas à captura para efeitos de armazenamento geológico de fluxos de CO(índice 2) provenientes de instalações abrangidas pelo presente anexo ou nas quais a captura anual total de CO(índice 2) é igual ou superior a 1,5 Mt.
 
 23. Instalações para criação intensiva de aves de capoeira ou de suínos, com espaço para mais de:
 
@@ -111,3 +111,5 @@ b) 60 000 galinhas;
 c) 3 000 porcos de produção (+30 kg);
 
 d) 900 porcas reprodutoras.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 87/2023 - Diário da República n.º 196/2023, Série I de 2023-10-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2023-222583133), em vigor a partir de 2023-10-11

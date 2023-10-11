@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Dispensa do procedimento de AIA
 
-1 - Em circunstâncias excecionais e devidamente fundamentadas, o licenciamento ou a autorização de um projeto pode, por iniciativa do proponente e mediante despacho dos membros do Governo responsáveis pela área do ambiente e da tutela do projeto, ser concedido com dispensa, total ou parcial, do procedimento de AIA.
+1 - Em circunstâncias excecionais e devidamente fundamentadas, o licenciamento ou a autorização de um projeto pode, por iniciativa do proponente e mediante despacho dos membros do Governo responsáveis pela área do ambiente e da tutela do projeto, ser concedido com dispensa, total ou parcial, do procedimento de AIA, caso a aplicação do mesmo contrarie o objetivo do projeto e desde que sejam cumpridos os objetivos do presente regime jurídico.
 
 2 - Para efeitos do disposto no número anterior, o proponente apresenta à entidade competente para licenciar ou autorizar o projeto um requerimento de dispensa do procedimento de AIA, devidamente fundamentado, do qual conste a descrição do projeto e a indicação dos principais efeitos no ambiente, bem como, os elementos fixados em portaria do membro do Governo responsável pela área do ambiente, ouvidos os responsáveis pelas áreas de tutela dos projetos abrangidos pelo presente decreto-lei.
 
@@ -25,5 +25,7 @@ b) Necessidade de proceder a outra forma de avaliação ambiental, quando tal se
 10 - Quando haja lugar a outra forma de avaliação, nos termos da alínea b) do n.º 4, a autoridade de AIA coloca à disposição do público a informação recolhida através dessa avaliação.
 
 11 - Perante a ausência de decisão de dispensa do procedimento de AIA no prazo de 95 ou 50 dias contados da apresentação do requerimento, consoante haja ou não lugar a consulta de outros Estados-Membros da União Europeia, pode o requerente apresentar pedido de condenação à prática de ato devido, nos termos do disposto no Código de Processo nos Tribunais Administrativos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 87/2023 - Diário da República n.º 196/2023, Série I de 2023-10-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2023-222583133), em vigor a partir de 2023-10-11
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2014 - Diário da República n.º 58/2014, Série I de 2014-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2014-572123), em vigor a partir de 2014-03-29

@@ -106,7 +106,7 @@
 
 [Artigo 32.º — Consulta recíproca](artigo-0032.md)
 
-[Artigo 33.º — Projetos com impactes em outros Estados-Membros da União Europeia](artigo-0033.md)
+[Artigo 33.º — Projetos com impactes em outros Estados](artigo-0033.md)
 
 [Artigo 34.º — Procedimento](artigo-0034.md)
 

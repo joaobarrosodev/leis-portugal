@@ -38,6 +38,10 @@ p) Prazo para a emissão da DIA, no caso da consulta pública prevista no artigo
 
 q) Prazo para a emissão da decisão sobre a conformidade ambiental do projeto de execução, no caso da consulta pública prevista no n.º 6 do artigo 20.º;
 
-r) Indicação da possibilidade de impugnação administrativa, através de reclamação ou recurso hierárquico facultativo, nos termos do Código do Procedimento Administrativo, e contenciosamente, nos termos do Código de Processo dos Tribunais Administrativos, de qualquer decisão, ato ou omissão ao disposto no presente decreto-lei.
+r) A natureza de possíveis decisões ou o projeto de decisão, caso exista;
+
+s) Indicação da possibilidade de impugnação administrativa, através de reclamação ou recurso hierárquico facultativo, nos termos do Código do Procedimento Administrativo, e contenciosamente, nos termos do Código de Processo dos Tribunais Administrativos, de qualquer decisão, ato ou omissão ao disposto no presente decreto-lei.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 87/2023 - Diário da República n.º 196/2023, Série I de 2023-10-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2023-222583133), em vigor a partir de 2023-10-11
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 152-B/2017 - Diário da República n.º 236/2017, 1º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-b-2017-114337013), em vigor a partir de 2018-01-01
