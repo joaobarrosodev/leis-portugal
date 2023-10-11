@@ -14,7 +14,7 @@
 
 [Artigo 4.º — Tipos de reconhecimento](artigo-0004.md)
 
-[Artigo 5.º — Acordos internacionais](artigo-0005.md)
+[Artigo 5.º — Acordos internacionais e reconhecimentos por Estado-Membro](artigo-0005.md)
 
 [Artigo 6.º — Classificação final](artigo-0006.md)
 
@@ -54,6 +54,8 @@
 
 [Artigo 21.º — Constituição e nomeação do júri de reconhecimento específico](artigo-0021.md)
 
+[Artigo 21.º-A — Reconhecimento específico por júris de recrutamento](artigo-0021-a.md)
+
 [Artigo 22.º — Regras aplicáveis às deliberações dos júris](artigo-0022.md)
 
 ### Capítulo VI — Informação, acompanhamento e controlo
@@ -73,3 +75,5 @@
 [Artigo 28.º — Norma revogatória](artigo-0028.md)
 
 [Artigo 29.º — Entrada em vigor e produção de efeitos](artigo-0029.md)
+
+[Assinatura](assinatura.md)
