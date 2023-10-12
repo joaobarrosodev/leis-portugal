@@ -12,4 +12,6 @@
 
 6 - Compete à Presidência do Governo Regional dos Açores, através da Secretaria-Geral, assegurar o apoio logístico, administrativo e financeiro necessário ao funcionamento da Comissão Coordenadora.
 
+> Revogado pelo/a Artigo 10.º do/a [Decreto Regulamentar Regional n.º 29/2023/A - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/29-2023-222645058), em vigor a partir de 2023-10-12
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 10/2014/A - Diário da República n.º 134/2014, Série I de 2014-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2014-55020994), em vigor a partir de 2014-07-16

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2008-04-30 | Decreto Regulamentar Regional n.º 7/2008/A |
 | 2014-07-16 | Decreto Regulamentar Regional n.º 10/2014/A |
+| 2023-10-12 | Decreto Regulamentar Regional n.º 29/2023/A |

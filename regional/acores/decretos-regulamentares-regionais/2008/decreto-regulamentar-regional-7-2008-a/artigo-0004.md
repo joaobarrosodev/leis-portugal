@@ -25,3 +25,5 @@ j) Emitir parecer vinculativo sobre a eventual remessa de documentos dos serviç
 k) Exercer as demais funções que lhe sejam superiormente determinadas.
 
 2 - A portaria a que se refere a alínea e) do n.º 1 é sujeita a parecer prévio da Associação de Municípios da Região Autónoma dos Açores (AMRAA).
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto Regulamentar Regional n.º 29/2023/A - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/29-2023-222645058), em vigor a partir de 2023-10-12
