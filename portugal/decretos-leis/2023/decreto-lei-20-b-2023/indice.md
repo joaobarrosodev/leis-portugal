@@ -38,6 +38,8 @@
 
 [Artigo 14.º — Requisitos de acesso](artigo-0014.md)
 
+[Artigo 14.º-A — Dever de diligência reforçado](artigo-0014-a.md)
+
 [Artigo 15.º — Pedido de acesso](artigo-0015.md)
 
 [Artigo 16.º — Bonificação](artigo-0016.md)
@@ -51,6 +53,8 @@
 [Artigo 20.º — Dever de informação](artigo-0020.md)
 
 [Artigo 21.º — Supervisão](artigo-0021.md)
+
+[Artigo 21.º-A — Fiscalização](artigo-0021-a.md)
 
 [Artigo 22.º — Alteração ao Decreto-Lei n.º 74-A/2017, de 23 de junho](artigo-0022.md)
 
