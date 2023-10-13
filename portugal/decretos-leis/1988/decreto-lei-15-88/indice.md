@@ -4,6 +4,8 @@
 
 ### Capítulo I — Do exercício da indústria de aluguer de veículos automóveis de mercadorias sem condutor
 
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2023 - Diário da República n.º 198/2023, Série I de 2023-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2023-222695020), em vigor a partir de 2023-10-13, produz efeitos a partir de 2023-01-10
+
 [Artigo 1.º — Título](artigo-0001.md)
 
 [Artigo 2.º — Requisitos de acesso à actividade](artigo-0002.md)
@@ -26,6 +28,8 @@
 
 ### Capítulo II — Dos veículos
 
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2023 - Diário da República n.º 198/2023, Série I de 2023-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2023-222695020), em vigor a partir de 2023-10-13, produz efeitos a partir de 2023-01-10
+
 [Artigo 11.º — Licenciamento](artigo-0011.md)
 
 [Artigo 12.º — Conteúdo dos requerimentos para a concessão de licenças](artigo-0012.md)
@@ -42,6 +46,8 @@
 
 ### Capítulo III — Dos contratos de aluguer
 
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2023 - Diário da República n.º 198/2023, Série I de 2023-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2023-222695020), em vigor a partir de 2023-10-13, produz efeitos a partir de 2023-01-10
+
 [Artigo 18.º — Forma e conteúdo](artigo-0018.md)
 
 [Artigo 19.º — Contrato adicional](artigo-0019.md)
@@ -56,6 +62,8 @@
 
 ### Capítulo IV — Das infracções
 
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2023 - Diário da República n.º 198/2023, Série I de 2023-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2023-222695020), em vigor a partir de 2023-10-13, produz efeitos a partir de 2023-01-10
+
 [Artigo 24.º — Contra-ordenações](artigo-0024.md)
 
 [Artigo 25.º — Sanções acessórias](artigo-0025.md)
@@ -69,6 +77,8 @@
 [Artigo 29.º — Direito subsidiário](artigo-0029.md)
 
 ### Capítulo V — Disposições finais
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2023 - Diário da República n.º 198/2023, Série I de 2023-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2023-222695020), em vigor a partir de 2023-10-13, produz efeitos a partir de 2023-01-10
 
 [Artigo 30.º — Sublocação](artigo-0030.md)
 

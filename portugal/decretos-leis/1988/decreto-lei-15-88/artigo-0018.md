@@ -17,3 +17,5 @@ d) A data e o lugar do início de aluguer e da entrega do veículo, no seu termo
 4 - É lícito à empresa recusar o aluguer desde que o cliente não ofereça garantias de idoneidade.
 
 5 - É igualmente lícito à empresa retirar ao locatário o veículo alugado no termo do contrato, bem como rescindir o contrato nos termos da lei, com fundamento no seu incumprimento.
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2023 - Diário da República n.º 198/2023, Série I de 2023-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2023-222695020), em vigor a partir de 2023-10-13, produz efeitos a partir de 2023-01-10

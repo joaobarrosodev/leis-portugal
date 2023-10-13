@@ -23,3 +23,5 @@ b) Não se apresentem, sem motivo justificado, às inspecções a que estão obr
 c) Não tenham sido objecto da renovação do seguro previsto no n.º 3 do artigo 11.º;
 
 d) Tenham sido apreendidos.
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2023 - Diário da República n.º 198/2023, Série I de 2023-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2023-222695020), em vigor a partir de 2023-10-13, produz efeitos a partir de 2023-01-10
