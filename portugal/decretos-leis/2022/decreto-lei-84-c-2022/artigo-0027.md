@@ -1,6 +1,6 @@
-###### Artigo 27.º — Veículos de aluguer sem condutor
+###### Artigo 27.º — Veículos de aluguer sem condutor em regime de rent-a-car e rent-a-cargo
 
-1 - As empresas de aluguer de veículos sem condutor têm de equipar cada um dos veículos integrados na sua frota com um equipamento de bordo, aderindo a um sistema de pagamento, nos termos do n.º 1 do artigo 24.º.
+1 - As empresas de aluguer de veículos sem condutor em regime de rent-a-car e rent-a-cargo têm de equipar cada um dos veículos integrados na sua frota com um equipamento de bordo, aderindo a um sistema de pagamento, nos termos do n.º 1 do artigo 24.º
 
 2 - A adesão pela empresa de aluguer de veículos sem condutor ao sistema de pagamento automático previsto no número anterior faz-se ao abrigo de contrato a celebrar pela empresa com um fornecedor do SEEP ou do SENP, para efeitos da cobrança de portagens em todas as infraestruturas rodoviárias em território nacional nos termos do regime previsto no presente decreto-lei.
 
@@ -10,6 +10,14 @@
 
 5 - Sem prejuízo do disposto número seguinte, é apenas debitado aos clientes das empresas de aluguer de veículos sem condutor o montante das portagens correspondente à utilização efetiva pelos mesmos de infraestruturas que disponham de um sistema eletrónico de portagens, acrescido dos eventuais custos incorridos de acordo com o disposto no número anterior.
 
-6 - O pagamento das portagens é devido pelas empresas de aluguer de veículos sem condutor sempre que, relativamente a um determinado veículo, não esteja em vigor um contrato de aluguer e se verifique a utilização por esse veículo de infraestruturas rodoviárias que disponham de um sistema eletrónico eletrónica de portagens, bem como estando em vigor um contrato de aluguer, não tenha sido possível obter o pagamento através desse contrato.
+6 - O pagamento das portagens é devido pelas empresas de aluguer de veículos de rent-a-car e rent-a-cargo sempre que, relativamente a um determinado veículo:
+
+a) Não esteja em vigor um contrato de aluguer e se verifique a utilização por esse veículo de infraestruturas rodoviárias que disponham de um sistema eletrónico de portagens;
+
+b) Esteja em vigor um contrato de aluguer, mas não tenha sido possível, comprovadamente, obter o pagamento através deste contrato e, subsequentemente não tenha havido identificação do condutor junto do fornecedor do SEEP ou do SENP.
+
+7 - Nos casos previstos na alínea b) do número anterior, as empresas de aluguer de veículos de rent-a-car e rent-a-cargo enviam o comprovativo da impossibilidade de obter o pagamento através do contrato de aluguer, ao fornecedor do SEEP ou do SENP, sem o qual a identificação do condutor não pode ser aceite.
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 92/2023 - Diário da República n.º 198/2023, Série I de 2023-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2023-222695020), em vigor a partir de 2023-10-13, produz efeitos a partir de 2023-09-01
 
 > Retificado pelo/a [Declaração de Retificação n.º 1-B/2023 - Diário da República n.º 5/2023, 1º Suplemento, Série I de 2023-01-06](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1-b-2023-205870274), em vigor a partir de 2023-01-08

@@ -70,7 +70,7 @@
 
 [Artigo 26.º — Publicitação das portagens em dívida e das vias portajadas](artigo-0026.md)
 
-[Artigo 27.º — Veículos de aluguer sem condutor](artigo-0027.md)
+[Artigo 27.º — Veículos de aluguer sem condutor em regime de rent-a-car e rent-a-cargo](artigo-0027.md)
 
 ### Capítulo IX — Sistemas eletrónicos de portagem
 
