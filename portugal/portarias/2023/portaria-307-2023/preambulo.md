@@ -1,0 +1,15 @@
+Portaria n.º 307/2023
+
+de 13 de outubro
+
+Sumário: Aprova a tabela das taxas e dos demais encargos devidos pelos procedimentos administrativos inerentes à concessão de vistos em postos de fronteira, à prorrogação de permanência em território nacional, à emissão de documentos de viagem, à concessão e renovação de autorizações de residência e à prática dos demais atos relacionados com a entrada e permanência de estrangeiros em território nacional.
+
+A Portaria n.º 1334-E/2010, de 31 de dezembro, fixou, em consonância com o disposto nos n.os 2 e 3 do artigo 209.º da Lei n.º 23/2007, de 4 de julho, na sua redação atual, as taxas e os demais encargos devidos pelos procedimentos administrativos inerentes à concessão de vistos em postos de fronteira, à prorrogação de permanência em território nacional, à emissão de documentos de viagem, à concessão e renovação de autorizações de residência, à disponibilização de escoltas, à colocação de estrangeiros não admitidos em centros de instalação temporária e à prática dos demais atos relacionados com a entrada e permanência de estrangeiros em Portugal previstos na Lei n.º 23/2007, de 4 de julho, na sua redação atual. No âmbito do processo de reestruturação do sistema português de controlo de fronteiras, aprovado pela Lei n.º 73/2021, de 12 de novembro, na sua redação atual, e concretizado pelo Decreto-Lei n.º 41/2023, de 2 de junho, foram transferidas para a Agência para a Integração, Migrações e Asilo, I. P., as atuais atribuições em matéria administrativa do Serviço de Estrangeiros e Fronteiras relativamente a cidadãos estrangeiros, com a missão de concretizar as políticas públicas em matéria migratória e de asilo, nomeadamente a de regularização da entrada e permanência de cidadãos estrangeiros em território nacional, e a de emissão de pareceres sobre os pedidos de vistos de asilo e de instalação de refugiados.
+
+A referida lei transferiu, também, para o Instituto dos Registos e do Notariado, I. P., a atribuição da receção dos pedidos de renovação de autorização de residência dos cidadãos estrangeiros, nos termos da Lei n.º 23/2007, de 4 de julho, na sua redação atual.
+
+A Lei n.º 73/2021, de 12 de novembro, atribui, igualmente, à Guarda Nacional Republicana e à Polícia de Segurança Pública a vigilância, fiscalização e controlo das fronteiras, a atribuição de vistos na fronteira, nos termos da lei, nas áreas da sua jurisdição, e a realização de controlos móveis e de operações conjuntas com serviços ou forças de segurança congéneres, nacionais ou estrangeiros, nas suas áreas de jurisdição.
+
+Face ao exposto, impõe-se proceder à revisão da Portaria n.º 1334-E/2010, de 31 de dezembro, a fim de se adaptar o regime aplicável às taxas e demais encargos a cobrar pelos procedimentos administrativos previstos no n.º 2 do artigo 209.º da Lei n.º 23/2007, de 4 de julho, na sua redação atual.
+
+Assim, ao abrigo do disposto nos n.os 2, 4 e 5 do artigo 209.º da Lei n.º 23/2007, de 4 de julho, na sua redação atual, manda o Governo, pelo Ministro da Administração Interna, pela Ministra da Justiça e pela Ministra Adjunta e dos Assuntos Parlamentares, o seguinte:
