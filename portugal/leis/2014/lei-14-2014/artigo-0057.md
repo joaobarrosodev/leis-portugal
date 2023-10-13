@@ -4,7 +4,7 @@
 
 a) A entidade competente para a certificação é o IMT, I. P.;
 
-b) Não podem ser certificadas como entidades formadoras de instrutores de condução e de diretores de escolas de condução as entidades que desenvolvam atividades associadas aos exames de condução;
+b) [Revogada.]
 
 c) Os formadores devem possuir, como habilitações literárias mínimas, o 12.º ano de escolaridade e as competências para o exercício da profissão de instrutor ou, em alternativa, licenciatura em área adequada às matérias a ministrar, sem prejuízo do reconhecimento de qualificações obtidas fora de Portugal por formadores cidadãos de Estado membro da União Europeia ou do Espaço Económico Europeu, nos termos da Lei n.º 9/2009, de 4 de março, alterada pela Lei n.º 41/2012, de 28 de agosto;
 
@@ -17,3 +17,5 @@ d) Os demais requisitos específicos, em complemento ou derrogação dos requisi
 4 - O decurso do prazo previsto no número anterior, sem que a falta seja suprida, determina a revogação da certificação e a cassação do certificado pelo IMT, I. P.
 
 5 - Não é reconhecida validade aos cursos ministrados em território nacional por entidade formadora não certificada.
+
+> Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2023 - Diário da República n.º 198/2023, Série I de 2023-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2023-222695020), em vigor a partir de 2023-10-13, produz efeitos a partir de 2023-09-01

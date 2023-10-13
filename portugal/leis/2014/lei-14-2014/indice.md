@@ -193,3 +193,5 @@
 [Artigo 76.º — Norma revogatória](artigo-0076.md)
 
 [Artigo 77.º — Entrada em vigor](artigo-0077.md)
+
+[Assinatura](assinatura.md)
