@@ -105,3 +105,5 @@
 [Artigo 45.º — Norma revogatória](artigo-0045.md)
 
 [Artigo 46.º — Entrada em vigor e produção de efeitos](artigo-0046.md)
+
+[Assinatura](assinatura.md)

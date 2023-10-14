@@ -10,7 +10,7 @@ c) Um docente representante de cada ciclo de ensino;
 
 d) Um psicólogo;
 
-e) Um representante dos pais e encarregados de educação.
+e) Os pais ou encarregados de educação, nos termos do disposto na alínea a) do n.º 2 do artigo 5.º do presente diploma, podendo fazer-se acompanhar de uma outra pessoa que considere que contribua para a elaboração do relatório técnico-pedagógico previsto no artigo 31.º e, se aplicável, do programa educativo individual previsto no artigo 33.º
 
 2 - O número de elementos referido no número anterior pode ser objeto de reforço, de acordo com as necessidades de cada escola, mediante requerimento apresentado pelo presidente do conselho executivo à direção regional com competência em matéria de administração educativa.
 
@@ -32,4 +32,8 @@ f) Acompanhar, do ponto de vista técnico e científico, os recursos específico
 
 g) Prescrever os produtos de apoio necessários, nos termos do disposto no artigo 6.º do Decreto Regulamentar Regional n.º 13/2015/A, de 12 de agosto, que cria o Sistema de Atribuição de Produtos de Apoio da Região Autónoma dos Açores.
 
+5 - Quando esteja em causa o exercício de competências da comissão permanente quanto a um educando em particular, o respetivo encarregado de educação substitui o elemento referido na alínea e) do n.º 1.
+
 > Nota: [Artigo 4.º, Decreto Legislativo Regional n.º 34/2023/A - Diário da República n.º 199/2023, Série I de 2023-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/34-2023-222779385) As alterações introduzidas à alínea e) do n.º 1 e ao n.º 5 do presente artigo produzem efeitos a partir do ano escolar 2023-2024.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 34/2023/A - Diário da República n.º 199/2023, Série I de 2023-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/34-2023-222779385), em vigor a partir de 2023-10-14
