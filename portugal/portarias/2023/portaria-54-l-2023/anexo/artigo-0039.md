@@ -22,7 +22,7 @@ i) 5 % de todos os beneficiários que apresentem pedidos de pagamento no âmbito
 
 j) 5 % de todos os beneficiários que apresentem pedidos de pagamento no âmbito do Pagamento Rede Natura, em conformidade com o artigo 72.º do Regulamento (UE) 2021/2115, do Parlamento Europeu e do Conselho, de 2 de dezembro de 2021;
 
-k) 100 % de todos os beneficiários que apresentem pedidos de pagamento no âmbito do Apoio à Reestruturação e conversão de vinhas, em conformidade com a alínea a) do artigo 58.º do Regulamento (UE) 2021/2115, do Parlamento Europeu e do Conselho, de 2 de dezembro de 2021 sendo que pelo menos 5 % dos candidatos a este apoio são objeto de um controlo prévio à execução do investimento;
+k) 100 % de todos os beneficiários que apresentem pedidos de pagamento no âmbito do Apoio à Reestruturação e conversão de vinhas, em conformidade com a alínea a) do artigo 58.º do Regulamento (UE) 2021/2115, do Parlamento Europeu e do Conselho, de 2 de dezembro de 2021 sendo que pelo menos 5 % das candidaturas a este apoio são objeto de um controlo prévio à execução do investimento;
 
 l) 30 % do montante total da ajuda pedida por ano de todos os beneficiários que apresentem pedidos no âmbito do apoio aos programas operacionais, sectores das frutas e produtos hortícolas e das frutas e produtos hortícolas transformados, em conformidade com os artigos 47.º, 49.º e 50.º do Regulamento (UE) 2021/2115, do Parlamento Europeu e do Conselho, de 2 de dezembro de 2021, sendo que:
 
@@ -43,3 +43,5 @@ o) 5 % dos montantes pedidos no âmbito de intervenções do desenvolvimento rur
 p) 1 % dos montantes pagos para intervenções não relacionadas com superfícies, nem com animais, sujeitas a compromissos de durabilidade após pagamento final;
 
 q) 5 % da ajuda pedida e 5 % dos requerentes da ajuda abrangidos pelo fornecimento e pela distribuição dos produtos no âmbito do regime de distribuição de frutas, produtos hortícolas, bananas e leite nos estabelecimentos de ensino, assim como pelas medidas educativas de acompanhamento em cada ano letivo, sendo que, caso o requerente não for um estabelecimento de ensino e apresentar um pedido de ajuda para o fornecimento e a distribuição de produtos, a verificação no local efetuada nas instalações do requerente deve ser complementada por verificações no local às instalações de, pelo menos, dois estabelecimentos de ensino ou de, pelo menos, 1 % dos estabelecimentos de ensino registados pelo requerente, consoante o número que for maior.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 308/2023 - Diário da República n.º 199/2023, Série I de 2023-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/308-2023-222779384), em vigor a partir de 2023-10-14, produz efeitos a partir de 2023-01-01

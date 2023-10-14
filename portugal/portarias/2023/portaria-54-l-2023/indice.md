@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor e produção de efeitos](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Regulamento dos pedidos de ajuda e de pagamento a apresentar ao Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.)](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais

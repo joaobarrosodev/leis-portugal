@@ -4,9 +4,9 @@
 
 2 - A seleção da amostra deve assegurar que:
 
-a) Entre 1 % e 1,25 % da população de controlo a que é feita referência nas alíneas a) a n) e p) a q) e entre 1,5 % e 2 % da população de controlo a que é feita referência na alínea o) do n.º 1 do artigo anterior, são selecionados aleatoriamente;
+a) Entre 1 % e 1,25 % da população de controlo a que é feita referência nas alíneas a) a n) e p) a q) e entre 1,5 % e 2 % da população de controlo a que é feita referência na alínea o) do artigo anterior, são selecionados aleatoriamente;
 
-b) A restante amostra de controlo a que se refere a alínea anterior é selecionada com base numa análise de risco.
+b) A restante amostra de controlo a que é feita referência nas alíneas d) e f) a q) do artigo anterior é selecionada com base numa análise de risco.
 
 3 - A eficácia da análise de risco deve ser avaliada e atualizada anualmente, do seguinte modo:
 
@@ -23,3 +23,5 @@ d) Tendo em conta a natureza do incumprimento que determina um aumento da taxa d
 5 - Se for caso disso, antes da data limite para a entrega do PU pode ser efetuada uma seleção parcial da amostra de controlo com base na informação disponível, devendo essa amostra provisória ser completada quando estiverem disponíveis todos os pedidos de ajuda ou de pagamento pertinentes.
 
 6 - Se as verificações no local revelarem um incumprimento significativo no contexto de um determinado regime de ajuda, a autoridade competente em razão da matéria deve aumentar adequadamente a percentagem de beneficiários a controlar no local no ano seguinte.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 308/2023 - Diário da República n.º 199/2023, Série I de 2023-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/308-2023-222779384), em vigor a partir de 2023-10-14, produz efeitos a partir de 2023-01-01
