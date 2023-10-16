@@ -36,4 +36,4 @@
 
 [ANEXO I — Definições e exigências técnicas](anexo-i/anexo.md)
 
-[ANEXO II — Controle efectuado pelas contrastarias oficiais](anexo-ii/anexo.md)
+[ANEXO II — Controlo efetuado pelas contrastarias oficiais](anexo-ii/anexo.md)

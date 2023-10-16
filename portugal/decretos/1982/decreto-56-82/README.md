@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1982-04-29 | Decreto n.º 56/82 |
+| 2023-10-16 | Decreto n.º 42/92 e mais 2 atos |

@@ -26,7 +26,9 @@ I - Scope and operation
 
 ARTICLE 1
 
-1 - Legal provisions of a Contracting State which require articles of precious metals to be assayed by an authorized body and to be marked with official stamps so as to indicate that they have been satisfactorily assayed, or require such articles to be marked so as to indicate the sponsor, the nature of the metal or the standard of fineness, shall be deemed to be satisfied in respect of articles of precious metals imported from the territory of another Contracting State if such articles have been controlled and marked in accordance with the provisions of this Convention.
+1 - Legal provisions of a Contracting State which require articles of precious metals to be assayed by an authorized body and to be marked with official stamps so as to indicate that they have been satisfactorily assayed, or require such articles to be marked so as to indicate the sponsor, the nature of the metal or the standard of fineness, shall be deemed to be satisfied in respect of imported articles of precious metals if such articles have been controlled and marked in accordance with the provisions of this Convention in one of the Contracting State.
+
+> Alterado pelo/a [Decreto n.º 39/99](https://diariodarepublica.pt/dr/detalhe/decreto/39-1999-667276), publicado em 1999-10-19.
 
 2 - For articles controlled and marked in accordance with the provisions of this Convention an importing Contracting State shall not require further assayng or marking of a king referred to in paragraph 1, except for the purpose of check tests as provided in article 6.
 
@@ -102,6 +104,10 @@ To encourage the adequate protection of the marks against forgery and misuse;
 
 To make recommendations in the case of any matter referred to it under the provisions of paragraph 2 of article 9, or for the settlement of any dispute arising out of the operation of this Convention which is presented to the Standing Committee.
 
+To examine whether the arrangements of a State interested in acceding to this Convention comply with the conditions of the Convention and its annexes and to make a report in that respect for consideration by the Contracting States.
+
+> Aditado pelo/a [Decreto n.º 42/92](https://diariodarepublica.pt/dr/detalhe/decreto/42-1992-225810), publicado em 1992-10-13.
+
 3 - The Standing Committee shall adopt rules of procedure for its meeting, including rules for the convening of such meetings. This Committee shall meet at least once a year. The first meeting shall be convened by the depositary not later than six months after the coming into force of this Convention.
 
 4 - The Standing Committee may make recommendations on any question relating to the implementation of this Convention or make proposals for the amendment of this Convention or its Annexes. Such recommendations or proposals shall be transmitted to the depositary who shall notify all Contracting States.
@@ -122,15 +128,13 @@ IV - Final provisions
 
 ARTICLE 12
 
-1 - This Convention is open to accession by any State being a Member of the United Nations or of any of the specialized agencies or of the International Atomic Energy Agency or a Party to the Statute of the International Court of Justice and having arrangements for the assay and marking of articles of precious metals necessary to comply with the requirements of this Convention.
+1 - Any State being a member of the United Nations or of any of the specialized agencies or of the International Atomic Energy Agency or a Party to the Statute of the International Court of Justice and having arrangements for the assay and marking of articles of precious metals necessary to comply with the requirements of the Convention and its annexes may, upon invitation of the Contracting States to be transmitted by the depositary Government, accede to this Convention.
 
-2 - Requests for accession expressing willingness to accept the obligations under this Convention, together with a description of the assay offices which the requesting State proposes to appoint in accordance with article 5, shall be addressed to the depositary, who shall notify the Governments of all Contracting States and ask them to consent to the accession.
+2 - The Governments of the Contracting States shall base their decision whether to invite a State to accede primarily on the report refferred to in article 10, paragraph 2.
 
-3 - The Governments of the Contracting States shall base their decision whether to consent to the accession solely on the technical competence and the reliability of the assay office described in the request for accession and on the existence of arrangements necessary to comply with the provisions of article 8.
+3 - The invited State may accede to this Convention by depositing an instrument of accession with the depositary which shall notify all other Contracting States. The accession shall become effective three months after deposit of that instrument.
 
-4 - The Governments shall notify their reply to the depositary within four months after receipt of the notification of a request for accession. Any Government not replying within that period shall be deemed to have consented to the accession. The depositary shall inform the Governments of the requesting State and of the Contracting States whether the request for accession has received general consent.
-
-5 - Provided that the Governments of all Contracting States have consented to the acession, the requesting State may accede to this Convention by depositing an instrument of accession with the depositary, which shall notify all other Contracting States. The accession shall become effective three months after deposit of that instrument.
+> Alterado pelo/a [Decreto n.º 42/92](https://diariodarepublica.pt/dr/detalhe/decreto/42-1992-225810), publicado em 1992-10-13.
 
 ARTICLE 13
 
@@ -164,135 +168,194 @@ ANNEX I
 
 Definitions and technical requirements
 
-1 - For the purposes of this Convention, articles of precious metals means articles consisting of or containing gold, silver, platinum or their alloys and complete as to all their metalic parts, but excluding the following:
+1 - Definitions - for the purpose of this Convention the following definitions apply:
 
-a) Articles consisting of alloys of a fineness less than 375 for gold, 800 for silver or 950 for platinum;
+1.1 - Precious metals - precious metals are platinum, gold, palladium and silver. Platinum is the most precious metal followed by gold, palladium and silver.
 
-b) Parts or incomplete semimanufactures;
+1.2 - Precious metal alloy - a precious metal alloy is a solid solution containing at least one precious metal.
 
-c) Raw materials including bars, plates, sheets, foils, rods, wire, strips and tubes.
+1.3 - Precious metal article - a precious metal article is any item of jewellery, goldsmith's, silversmith's or watchmaker's ware or any other object made entirely or in part from precious metals or their alloys. "In part" means that a precious metal article may contain:
 
-Standards of fineness
+i) Non-metallic parts;
 
-2 - The following standards of fineness shall be recognized for the purpose of this Convention:
+ii) Base metal parts for technical reasons and/or decoration (see paragraph 1.5 below).
 
-a) For gold, 750, 585 and 375;
+1.4 - Mixed precious metal article - a mixed precious metal article is an article consisting of two or more precious metal alloys.
 
-b) For silver, 925, 830 and 800;
+1.5 - Multimetal article - a multimetal article is composed of parts of precious metal and parts of non-precious metal.
 
-c) For platinum, 950.
+1.6 - Fineness - the fineness is the content of the named precious metal measured in terms of parts per thousand by weight of alloy.
 
-3 - «Fineness» means the number of parts by weight of fine gold or silver or platinum in 1,000 parts by weight of alloy.
+1.7 - Standard of fineness - the standard of fineness is the minimum content of the named precious metals measured in terms of parts per thousand by weight of alloy.
 
-4 - The standard of fineness of any article of precious metal, which is of a fineness higher than a standard for that metal mentioned in paragraph 2, shall for the purposes of this Convention be regarded as being of the nearest lower standard as defined in that paragraph.
+1.8 - Coating/plating - coating or plating is one or more layers of a material, permitted by the Standing Committee, applied to all, or part, of a precious metal article e. g. by a chemical, electrochemical, mechanical or physical process.
 
-5 - The fineness of all parts of the article, excluding solder and such parts as are permitted under paragraphs 7 to 14, shall be not less than the standard of fineness for the article concerned.
+1.9 - Base metals - base metals are all metals, except platinum, gold, palladium, and silver.
 
-The use of solder
+1.10 - Assay - an assay is a quantitative analysis of a precious metal alloy by a method defined in paragraph 3.2 of Annex II.
 
-6 - Standards of fineness of solder shall be as follows:
+1.11 - Other definitions and further details - the Standing Committee may decide on other definitions as well as further details.
 
-a) Gold. - The solder for gold articles shall be of the same standard of fineness as the article concerned, subject to the following exceptions:
+2 - Technical requirements:
 
-In the case of gold articles of filigree work and watch cases of the 750 standard, the solder shall contain not less than 740 parts of gold per 1,000. For white gold articles of the 750 standard the solder shall contain not less than 585 parts of gold per 1,000;
+2.1 - Articles not covered by the Convention - the Convention does not apply to:
 
-b) Silver. - Solder for silver articles of the 925 standard shall contain not less than 650 parts of silver per 1,000. Solder for silver articles of the 800 and 830 standards shall contain not less than 550 parts of silver per 1,000;
+a) Articles made of alloys of a fineness not defined by the Standing Committee;
 
-c) Platinum. - Solder for platinum shall contain at least 995 parts per 1,000 of gold, silver, platinum or palladium.
+b) Any article which is intended to be used for medical, dental, veterinary, scientific or technical purpose;
 
-Solder which below the standard of fineness of the article shall be used only in the quantities necessary for joining. Such solder shall not be used for strengthening, weighting or filling.
+c) Coins which are legal tender;
 
-The use of base metal parts
+d) Parts or incomplete semimanufactures (e. g. metal parts or surface layer);
 
-7 - Base metal parts in precious metal articles shall be prohibited, except as follows;
+e) Raw materials such as bars, plates, wire and tubes;
 
-a) Movements of propelling pencils, clocks and watches, the internal mechanism of lighters and similar mechanisms where precious metals are unsuitable for technical reasons;
+f) Base metal articles coated with precious metal;
 
-b) Blades of knives and such parts of bottle openers and corkscrews and similar articles which for technical reasons cannot be made of precious metals;
+g) Any other object decided by the Standing Committee.
 
-c) Springs;
+Consequently, the articles referred to in a) to g) above cannot be marked with the Common Control Mark.
 
-d) Wire for joints of silver binges;
+2.2 - Standards of fineness applied under the Convention - subject to article 1, paragraph 2 of the Convention, the standards of fineness applied under the Convention shall be those defined by the Standing Committee.
 
-e) Pins for silver brooches.
+2.3 - Tolerance - no negative tolerance is permitted in relation to the standard of fineness indicated on the article.
 
-8 - Base metal parts permitted under paragraph 7, a), c), d) and e), shall not be soldered to the precious metal.
+2.4 - Use of solder:
 
-9 - Base metal parts where practicable shall be stamped or engraved «METAL» or with a specific designation of the metal; where this is impracticable these shall be readily distinguishable by colour from the precious metal. This requirement shall not apply to clock or watch movements. Base metal shall not be used merely for strengthening, weighting or filling purposes.
+2.4.1 - The principles are:
 
-The use of non-metallic substances
+a) Solder may be used only for joining purposes;
 
-10 - The use of non-metallic parts shall be permitted provided these are clearly distinguishable from the precious metal, they are not plated or coloured to resemble precious metals and their extent is clearly visible.
+b) The standard of fineness of the solder shall be the same as the standard of fineness of the article;
 
-Non-metallic fillings for handles for knives, forks and spoons shall also be permitted provided such fillings are used only in the quantities that are necessary for joining.
+c) If a solder of a lower standard of fineness is used, the whole article must be to a permitted standard of fineness.
 
-The use of more than one precious metal in the same article
+2.4.2 - Practical exceptions from these principles and other methods of joining are defined by the Standing Committee.
 
-11 - The use of more than one precious metal in the same article shall be prohibited, except in the following cases:
+2.5 - Use of base metal parts and non-metallic parts in precious metal articles:
 
-a) The use of platinum parts on articles which contain gold parts exceeding 50 per cent by weiht of the total metallic parts, provided that the article is marked as gold on the gold part with the marks specified in paragraph 5 of Annex II;
+2.5.1 - Base metal parts and non-metallic parts are permitted in precious metal articles as a mechanical function for which precious metals are unsuitable either for strength or durability, subject to the following conditions:
 
-b) The use of gold and/or platinum parts on articles which contain silver parts exceeding 50 per cent by weight of the total metallic parts, provided that the article is marked as silver on the silver part with the marks specified in paragraph 5 of Annex II;
+a) When visible, base metal parts and non-metallic parts shall be clearly distinguishable by colour from the precious metal;
 
-c) The use of small working parts of a less precious metal, such as tongues for clasps, which for technical reasons cannot be made of the more precious metal, provided that the less precious part is stamped or engraved with a specific designation of the metal.
+b) They shall be neither coated nor treated to give the appearance of a precious metal;
 
-12 - The coating of silver articles with gold is permitted provided that the whole article is marked as silver. The coating of white gold, silver or platinum articles with rhodium is permitted provided that the whole article is marked as gold, silver or platinum respectively.
+c) They shall not be used for the purpose of strengthening, weighting or filling;
 
-13 - Undercoats or final coatings of metals, other than those permitted under paragraph 12, on precious metal articles shall be prohibited.
+d) Where practical, base metal parts shall be marked "METAL".
 
-14 - The parts of platinum referred to in paragraph 11, a), the parts of gold or platinum referred to in paragraph 11, b), the parts of less precious metal referred to in paragraph 11, c), and the gold coating referred to in paragraph 12 shall be of a fineness not less than the minimum standard of fineness for these metals as laid down in paragraph 2.
+2.5.2 - The Standing Committee may decide on further details or exceptions on base metal parts as well as non-metallic parts and substances.
+
+2.6 - Multimetal articles:
+
+2.6.1 - It is permitted to use base metal parts and non-metallic parts in precious metal articles for decoration, subject to the following conditions:
+
+a) Base metal parts and non-metallic parts shall be clearly visible by their extent;
+
+b) They shall be distinguishable by colour from the precious metal (i. e. they shall be neither coated nor treated to give the appearance of a precious metal);
+
+c) Base metal parts shall be marked "METAL".
+
+2.6.2 - The Standing Committee may decide on further details or exceptions.
+
+2.7 - Coating of precious metal articles - the Standing Committee decides on permitted coatings and exceptions for technical reasons.
 
 ANNEX II
 
-Control by the authorized assay offices
+Control by the authorised assay office(s)
 
-1 - An authorized assay office shall examine whether articles of precious metals which are presented to it in order to be marked with the Common Control Mark will fulfil the conditions of Annex I to this Convention.
+1 - General:
 
-Methods of analysis
+1.1 - The authorised assay office (thereafter referred to as "assay office") must comply with the conditions and requirements, as stated in paragraph 2 of article 5 of the Convention, not only at the moment of the notification to the Depositary but at any time of operation thereafter.
 
-2 - The authorized assay office shall use one of the following methods of analysis in assaying articles of precious metals:
+1.2 - The assay office shall examine whether articles of precious metals, which are presented to it in order to be marked with the Common Control Mark, fulfil the conditions of Annex I to the Convention.
 
-Gold - cupellation;
+1.3 - To examine articles of precious metals, the assay office shall in principle have a competent testing laboratory. The laboratory shall in principle be able to analyse those articles of precious metals, which are to be marked with the Common Control Mark, in line with approved testing methods (see paragraph 3.2 below). An assay office may subcontract testing. The Standing Committee shall define the conditions for the subcontracting of testing. It shall also issue guidelines for the assessment requirements of a testing laboratory.
 
-Silver - Gay-Lussac, or Volhard, or potentiometric;
+1.4 - To demonstrate its competence, the laboratory shall either be accredited according to ISO standard 17025 or demonstrate an equivalent level of competence.
 
-Platinum - gravimetric (ammonium chloroplatinate), or atomic absorption, or spectrographic, or spectrophotometric.
+1.5 - An equivalent level of competence is achieved when the assay office operates a management system, which fulfils the main requirements of ISO standard 17025, and successfully participates in the international proficiency testing scheme on precious metals called "Round Robin". The Round Robin is run by the Standing Committee or another body designated by the Standing Committee. The Standing Committee shall define how an equivalent level of competence shall be achieved and verified. It shall also issue guidelines on Round Robin, including the level of participation and the performance criteria.
 
-3 - The number of samples taken and analysed shall be sufficient to enable the assay office to be satisfied that all parts of all articles controlled are up to the required standards of fineness.
+1.6 - The Standing Committee shall provide further guidance on the requirements mentioned in paragraph 2 of article 5 of the Convention, notably on the independence of the assay office staff.
 
-4 - No minus tolerance shall be permitted. The authorized assay office may, however, accept assay results showing a small deviation below standard falling within the margins of recognized inaccuracies in the approved assay methods.
+2 - Testing:
 
-Marking
+2.1 - If an article is found by the assay office to be complete as to all its metallic parts and if it complies with the provisions of Annex I to this Convention, the assay office shall, on request, mark the article with its assay office mark and the Common Control Mark. In cases where the Common Control Mark is applied the assay office shall, before the article leaves its custody, ensure that the article is fully marked in accordance with the provisions of paragraphs below.
 
-5 - The following marks shall be applied:
+2.2 - The testing of articles of precious metals submitted for marking with the Common Control Mark consists of the two following steps:
 
-a) A registered responsibility mark as described in paragraph 7;
+a) The evaluation of the homogeneity of the batch; and
 
-b) A number in arabic numerals showing the standard of fineness of the article in parts per thousand;
+b) The determination of the fineness of the alloy (assay).
 
-c) The mark of the authorized assay office;
+2.3 - The purpose of an assay is to assess the conformity of an alloy or a precious metal article.
 
-d) The Common Control Mark as described in paragraph 8.
+3 - Test methods and methods of analysis:
 
-Marks a) and b) shall be punched or cast on the article.
+3.1 - The assay office may use any of the test methods to evaluate the homogeneity of a batch as defined by the Standing Committee.
 
-Marks c) and d) shall be punched on the article.
+3.2 - The assay office shall use any of the approved methods of analysis in assaying articles of precious metals as defined by the Standing Committee.
 
-6 - If an article consists of parts, one or more of which are hinged or readily separable from the main part of the article, the above marks shall be applied only to the main part. In such case the assay office shall where practicable apply the Common Control Mark to the other parts.
+4 - Sampling - the number of items taken from a batch and the number of samples taken from these items for testing and analysis shall be sufficient to establish the homogeneity of the batch and ensure that all parts of all articles controlled in the batch are up to the required standard of fineness. Sampling guidelines are established by the Standing Committee.
 
-7 - The responsibility mark referred to in paragraph 5, a), shall consist of the name of the sponsor, an abbreviation thereof or a symbol, which has been entered into an official register of the Contracting State, or one of its authorized assay offices, in whose territory the article in question is controlled.
+5 - Marking:
 
-8 - The Common Control Mark shall consist of the representation of a balance together with the number in arabic numerals showing the standard of fineness of the article in parts per thousand in relief on a lined background surrounded by a shield indicating the nature of the precious metal as follows:
+5.1 - Principle:
 
-For gold articles: [(ver documento original)](https://files.diariodarepublica.pt/1s/1982/04/09900/10741089.pdf)
+5.1.1 - Articles, which satisfy the criteria in Annex I, shall be marked with the Common Control Mark (CCM), as described in paragraph 5.5, in line with the requirements set out in the present Annex.
 
-For silver articles: [(ver documento original)](https://files.diariodarepublica.pt/1s/1982/04/09900/10741089.pdf)
+5.1.2 - The CCM is applied together with other marks (some of which can be combined), which together provide the following minimum information on:
 
-For platinum articles: [(ver documento original)](https://files.diariodarepublica.pt/1s/1982/04/09900/10741089.pdf)
+a) Who has produced (or imported) the article: this is indicated by a registered responsibility mark as described in paragraph 5.4;
 
-Examples of the design of the Common Control Mark are reproduced at Appendix.
+b) Who has controlled the article: this is shown by the mark of the assay office;
 
-9 - If the article is found by the authorized assay office to comply with the provisions of Annex I to this Convention, the authorized assay office may mark the article with its appointed assay office mark and the Common Control Mark. In cases where the Common Control Mark is applied the authorized assay office shall, before the article leaves its custody, ensure that the article is fully marked in accordance with the provisions of paragraphs 5 and 6. Whenever possible all marks shall be placed in immediate proximity to each other.
+c) What the precious metal content of the article is: this is indicated by a fineness mark in arabic numerals; and
+
+d) What precious metal the article is made of: this is shown by a mark, symbol or shape indicating the nature of the precious metal.
+
+5.1.3 - The Standing Committee determines which of these marks must be applied on articles and which can be combined.
+
+5.2 - Methods - the following are accepted methods of marking: punching and laser. The Standing Committee can decide on other methods of marking articles.
+
+5.3 - Display - whenever possible, all marks shall be placed in immediate proximity to each other. Other marks (e. g. year mark), which are not to be confused with the marks mentioned above, are allowed as additional marks.
+
+5.4 - Register for responsibility marks - the responsibility mark referred to in letter a) of paragraph 5.1.2 shall be registered in an official register of the Contracting State and/or one of its assay offices, which controls the article in question.
+
+5.5 - The Common Control Mark (CCM):
+
+5.5.1 - Description:
+
+5.5.1.1 - The CCM is a conformity mark indicating that the article of precious metals has been controlled in accordance with the Convention's requirements, as contained in the present Annexes and the Compilation of Technical Decisions. It shall consist of the representation of a balance in relief on a lined background surrounded by a geometrically variable shield.
+
+5.5.1.2 - The CCM can be combined with a fineness and precious metal mark: in this case, it is surrounded by a shield indicating the nature of the precious metal and contains a number in arabic numerals showing in relief the standard of fineness of the article in parts per thousand, as described below (type 1).
+
+5.5.1.3 - The CCM can be a conformity mark only: in this case, it is surrounded by a standardised octagonal shield, as described below (type 2).
+
+| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/222645052/222662775.png) |
+| --- |
+
+5.5.2 - Approved sizes - the approved sizes of the CCM and other compulsory marks are defined by the Standing Committee.
+
+5.6 - Articles consisting of more than one alloy of the same precious metal - where an article consists of different alloys of the same precious metal, the fineness mark and the CCM applied shall be that of the lowest fineness present in the article. Exceptions can be decided on by the Standing Committee.
+
+5.7 - Articles consisting of parts - if an article consists of parts which are hinged or readily separable, the above marks shall, when possible, be applied to the main part. Where practicable the CCM shall be applied also to the lesser parts.
+
+5.8 - Mixed precious metal articles:
+
+5.8.1 - If an article consists of different precious metal alloys, and if the colour and extent of each alloy are clearly visible, the marks referred to in paragraph 5.1.2 shall be applied on one precious metal alloy and the appropriate CCM (type 1) on the other(s).
+
+5.8.2 - If an article consists of different precious metal alloys and if the colour and extent of each alloy is not visible, the marks referred to in paragraph 5.1.2 and the corresponding CCM shall be applied on the least precious metal. The CCM relating to the more precious metals may not be applied.
+
+5.8.3 - Additional rules as well as exceptions justified by technical reasons are decided on by the Standing Committee.
+
+5.9 - Multimetal articles:
+
+5.9.1 - The marks referred to in paragraph 5.1.2 shall be applied on the precious metal part of a multimetal article. The mark (or equivalent) shall be applied on the metallic part in line with paragraph 2.6 of Annex I to the Convention.
+
+5.9.2 - The Standing Committee may decide on further details or exceptions.
+
+> Alterado pelo/a [Decreto n.º 26/2023](https://diariodarepublica.pt/dr/detalhe/decreto/26-2023-222645052), publicado em 2023-10-11.
 
 APPENDIX - APPENDICE
 

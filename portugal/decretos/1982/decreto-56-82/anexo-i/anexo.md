@@ -1,79 +1,93 @@
 ## ANEXO I — Definições e exigências técnicas
 
-1 - São considerados artefactos de metal precioso, para os fins da presente Convenção, os artefactos inteiramente ou parcialmente feitos de ouro, prata ou platina, ou qualquer liga destes metais, e que possuam todas as suas partes metálicas, com excepção de:
+1 - Definições - para os fins da presente Convenção, são adotadas as seguintes definições:
 
-a) Artigos feitos de uma liga cujo toque seja inferior a 375 milésimos para o ouro, 800 milésimos para a prata e 950 milésimos para a platina;
+1.1 - Metais preciosos - os metais preciosos são a platina, o ouro, o paládio e a prata. A platina é o metal mais precioso, seguida pelo ouro, paládio e prata.
 
-b) Partes de artefactos ou de produtos semi-acabados ou incompletos;
+1.2 - Liga de metal precioso - uma liga de metal precioso é uma solução sólida que contém pelo menos um metal precioso.
 
-c) Matérias-primas, incluindo barras, lâminas, folhas, chapas, fios, tiras e tubos.
+1.3 - Artigo de metal precioso - um artigo de metal precioso é qualquer artigo de joalharia, ourivesaria ou relojoaria ou qualquer outro objeto fabricado inteiramente ou em parte a partir de metais preciosos ou ligas de metais preciosos. «Em parte» significa que um artigo de metal precioso poderá conter:
 
-Toques
+i) Partes não metálicas;
 
-2 - Para os fins da presente Convenção, serão reconhecidos os seguintes toques:
+ii) Partes em metal comum por razões técnicas e/ou decorativas (v. ponto 1.5 adiante).
 
-a) 750(por mil), 585(por mil) e 375(por mil) para o ouro;
+1.4 - Artigo misto de metais preciosos - um artigo misto de metais preciosos é um artigo composto por duas ou mais ligas de metais preciosos.
 
-b) 925(por mil), 830(por mil) e 800(por mil) para a prata;
+1.5 - Artigo multimetal - um artigo multimetal é composto por partes de metal precioso e partes de metal não precioso.
 
-c) 950(por mil) para platina.
+1.6 - Toque - o toque é a proporção do metal precioso designado, expressa em milésimos do peso da liga.
 
-3 - O «toque» indica a quantidade, em peso, de ouro fino, prata fina ou platina contida em 1000 partes de uma liga.
+1.7 - Toque legal - o toque legal é o teor mínimo dos metais preciosos designados, expresso em milésimos do peso da liga.
 
-4 - Se o toque de um artefacto de metal precioso for superior a um dos toques mencionados no parágrafo 2, o artefacto será considerado, para os fins da presente Convenção, como sendo do toque imediatamente inferior, entre os indicados no parágrafo acima.
+1.8 - Revestimento/chapeamento - o revestimento ou chapeamento consiste numa ou mais camadas de um material, permitidas pelo Comité Permanente, aplicadas na totalidade ou em parte de um artigo de metal precioso, por exemplo através de um processo químico, eletroquímico, mecânico ou físico.
 
-5 - Nenhuma parte de um artefacto de metal precioso será de toque inferior ao do próprio artefacto, com excepção da soldadura e das partes autorizadas ao abrigo dos parágrafos 7 a 14.
+1.9 - Metais comuns - o termo «metais comuns» designa todos os metais, exceto a platina, o ouro, o paládio e a prata.
 
-Uso da soldadura
+1.10 - Ensaio - um ensaio é uma análise quantitativa de uma liga de metal precioso segundo um método definido no ponto 3.2 do Anexo II.
 
-6 - Os toques admitidos para as soldaduras são os seguintes:
+1.11 - Outras definições e pormenores - o Comité Permanente pode decidir optar por outras definições e pormenores adicionais.
 
-a) Ouro. - A soldadura de artefactos de ouro será do mesmo toque que aqueles, apenas com as seguintes excepções:
+2 - Exigências técnicas:
 
-Para os artefactos de filigrana de ouro e caixas de relógios, com o toque de 750(por mil), a soldadura conterá, pelo menos, 740 milésimos de ouro;
+2.1 - Artigos não abrangidos pela Convenção - a Convenção não se aplica:
 
-Para os artefactos de ouro branco, com com o toque de 750(por mil), a soldadura conterá, pelo menos, 585 milésimos de ouro;
+a) A artigos feitos de ligas de toque não definido pelo Comité Permanente;
 
-b) Prata. - A solda para os artigos de prata com o toque de 925 não deve conter menos de 650 partes de prata em cada 1000. A solda para artigos de prata com o toque de 800 e 830 não deve conter menos de 550 partes de prata em cada 1000.
+b) Aos artigos destinados a utilização para fins médicos, odontológicos, veterinários, científicos ou técnicos;
 
-c) Platina. - A soldadura para a platina conterá, no mínimo, 995 milésimos de ouro, prata, platina ou paládio.
+c) Às moedas com curso legal;
 
-A soldadura cujo toque seja inferior ao dos artefactos não será utilizada senão em quantidades necessárias à soldagem, não devendo ser usada para reforçar, tornar mais pesado ou encher um artefacto.
+d) Às partes ou produtos semifabricados incompletos (por exemplo, partes metálicas ou revestimentos superficiais);
 
-Uso de partes em metal comum
+e) A matérias-primas como barras, placas, fios e tubos;
 
-7 - Os artefactos de metal precioso não devem conter partes em metal comum, salvo nos seguintes casos:
+f) A artigos de metal comum revestidos com metal precioso;
 
-a) Mecanismos de lapiseiras, peças de relógios, mecanismos interiores de isqueiros e similares, onde o uso de metais preciosos não seria apropriado por razões de ordem técnica;
+g) A qualquer outro objeto abrangido por uma decisão do Comité Permanente.
 
-b) Lâminas de facas e peças de abrir garrafas, saca-rolhas e artigos similares que, por razões técnicas, não possam ser feitos de metal precioso;
+Consequentemente, os artigos referidos nas alíneas a) a g) acima não podem ser marcados com a Marca Comum de Controlo.
 
-c) Grampos para canetas e lapiseiras;
+2.2 - Toques legais admitidos pela Convenção - sem prejuízo do disposto no n.º 2 do artigo 1.º da Convenção, os toques legais admitidos pela Convenção serão os definidos pelo Comité Permanente.
 
-d) Eixos de dobradiças de prata;
+2.3 - Tolerância - não é permitida qualquer tolerância negativa em relação ao toque legal indicado no artigo.
 
-e) Alfinetes para broches de prata.
+2.4 - Utilização da soldadura:
 
-8 - As partes de metal comum previstas no parágrafo 7, a), c), d) e e), não devem ser soldadas ao metal precioso.
+2.4.1 - Os princípios aplicáveis são os seguintes:
 
-9 - As partes de metal comum devem ser sempre marcadas com a palavra «METAL» ou uma designação específica do metal incorporado, gravada ou esculpida; se não for possível tal indicação, as partes deverão distinguir-se facilmente do metal precioso pela sua cor. Esta medida não se aplica aos mecanismos de relógios. O metal comum não deve ser usado simplesmente para reforçar, dar mais peso ou encher um artefacto.
+a) A solda pode ser usada apenas para fins de junção;
 
-Uso de substâncias não metálicas
+b) O toque legal da solda deve ser o mesmo que figura no artigo;
 
-10 - O uso de partes não metálicas é autorizado desde que tais partes se distingam claramente do metal precioso; essas substâncias não devem ser douradas ou coloridas de forma a confundirem-se com os metais preciosos e deverão ser nitidamente visíveis. Enchimentos não metálicos para cabos de facas, garfos ou colheres podem ser igualmente autorizados, desde que essas substâncias sejam apenas utilizadas nas quantidades necessárias para fixar os cabos.
+c) Se for utilizada uma solda com toque legal inferior, todo o artigo deve ter um toque legal admitido.
 
-Uso de vários metais preciosos no mesmo artefacto
+2.4.2 - As exceções práticas a estes princípios e os restantes métodos de junção são definidos pelo Comité Permanente.
 
-11 - É proibido o uso de vários metais preciosos no mesmo artefacto, excepto nos seguintes casos:
+2.5 - Utilização de partes em metal comum e de partes não metálicas em artigos de metais preciosos
 
-a) O uso de partes de platina em artefactos que contenham partes de ouro excedendo 50% do peso total das partes metálicas, desde que o artefacto seja marcado como ouro, na parte do ouro, com os punções indicados no parágrafo 5 do Anexo II;
+2.5.1 - São admitidas partes em metal comum e partes não metálicas em artigos de metais preciosos como função mecânica para a qual os metais preciosos sejam inadequados em termos de resistência ou durabilidade, sujeito às seguintes condições:
 
-b) O uso de partes de ouro e ou platina é admitido em artefactos nos quais o peso da prata represente, pelo menos, 50% do peso de todas as partes metálicas, desde que tais artefactos sejam marcados como prata, na parte da prata, com os punções específicos indicados no parágrafo 5 do Anexo II;
+a) Quando visíveis, as partes de metal comum e as partes não metálicas devem distinguir-se claramente do metal precioso pela cor;
 
-c) Se, por razões técnicas, as pequenas partes móveis, tais como alfinetes de fivelas, não puderem ser confeccionadas com o mesmo metal do artigo, será admitido o uso de metal precioso menos nobre, desde que seja gravada ou estampada na parte de metal precioso a designação específica do metal.
+b) Não devem ser revestidas nem tratadas para dar a aparência de um metal precioso;
 
-12 - É permitido o revestimento de artefactos de prata com ouro, desde que todo o artefacto seja marcado como prata. O revestimento com ródio de artefactos de ouro branco, prata ou platina é permitido desde que todo o artefacto seja marcado, respectivamente, como ouro, prata ou platina.
+c) Não devem ser utilizadas a fim de reforçar, tornar mais pesado ou preencher um artigo;
 
-13 - Serão proibidos quaisquer revestimentos finais ou sub-revestimentos de metais em artefactos de metais preciosos, excepto os mencionados no parágrafo 12.
+d) Sempre que possível, as partes de metal comum devem ser marcadas com a menção «METAL».
 
-14 - As partes de platina a que se refere o parágrafo 11, a), as partes de ouro ou platina a que se refere o parágrafo 11, b), as partes em metais preciosos menos nobres a que se refere o parágrafo 11, c), e o revestimento com ouro ou platina, conforme o parágrafo 12, não serão de toque inferior aos toques mínimos fixados no parágrafo 2.
+2.5.2 - O Comité Permanente pode decidir outros pormenores ou exceções no que se refere às partes de metal comum, bem como às partes e substâncias não metálicas.
+
+2.6 - Artigos multimetais:
+
+2.6.1 - É autorizada a utilização de partes de metal comum e de partes não metálicas em artigos de metais preciosos para fins de decoração, sujeito às seguintes condições:
+
+a) As partes de metal comum e as partes não metálicas devem ser claramente visíveis pela sua extensão;
+
+b) Devem poder distinguir-se dos metais preciosos pela cor (ou seja, não devem ser revestidas nem tratadas para lhes dar a aparência de metais preciosos);
+
+c) As partes de metal comum devem ser marcadas como «METAL».
+
+2.6.2 - O Comité Permanente pode decidir de outros pormenores ou exceções.
+
+2.7 - Revestimento de artigos de metais preciosos - o Comité Permanente decide sobre os revestimentos autorizados e as exceções por razões técnicas.
