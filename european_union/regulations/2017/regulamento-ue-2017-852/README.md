@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2017-05-24 | Regulamento (UE) 2017/852 do Parlamento Europeu e do Conselho, de 17 de maio de 2017 |
 | 2022-12-25 | REGULAMENTO DELEGADO (UE) 2022/2526 |
+| 2023-10-16 | REGULAMENTO DELEGADO (UE) 2023/2049 |

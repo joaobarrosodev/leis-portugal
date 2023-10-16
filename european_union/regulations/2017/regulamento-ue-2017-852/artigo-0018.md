@@ -18,7 +18,7 @@ ii) uma lista dos locais onde estão acumuladas mais de 50 toneladas métricas d
 
 e) Uma lista das fontes de aprovisionamento que fornecem mais de 10 toneladas métricas de mercúrio por ano, caso os Estados-Membros tenham conhecimento dessas fontes.
 
-Os Estados-Membros podem decidir não disponibilizar ao público qualquer das informações a que se refere o primeiro parágrafo por qualquer dos motivos referidos no artigo 4.º, n.^os^ 1 e 2, da Diretiva 2003/4/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/73f405b9-a78e-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0004)), sem prejuízo do artigo 4.º, n.º 2, segundo parágrafo, dessa diretiva.
+Os Estados-Membros podem decidir não disponibilizar ao público qualquer das informações a que se refere o primeiro parágrafo por qualquer dos motivos referidos no artigo 4.º, n.^os^ 1 e 2, da Diretiva 2003/4/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/2219c5a5-6d66-11ee-9220-01aa75ed71a1.0016.02/DOC_1#E0004)), sem prejuízo do artigo 4.º, n.º 2, segundo parágrafo, dessa diretiva.
 
 2. Para efeitos da apresentação de relatórios a que se refere o n.º 1, a Comissão faculta aos Estados-Membros uma ferramenta eletrónica para elaboração dos mesmos.
 

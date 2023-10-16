@@ -16,6 +16,6 @@ e) Uma cópia do certificado fornecido pelo operador da instalação que procede
 
 f) Uma cópia do certificado fornecido pelo operador da instalação que procede à armazenagem permanente dos resíduos de mercúrio submetidos à conversão e, se for caso disso, à solidificação, nos termos do artigo 14.º, n.º 3.
 
-2. Os dados a que se refere o n.º 1, alíneas a) e b), são apresentados por recurso aos códigos previstos no Regulamento (CE) n.º 2150/2002 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/73f405b9-a78e-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0003)).
+2. Os dados a que se refere o n.º 1, alíneas a) e b), são apresentados por recurso aos códigos previstos no Regulamento (CE) n.º 2150/2002 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/2219c5a5-6d66-11ee-9220-01aa75ed71a1.0016.02/DOC_1#E0003)).
 
 3. As obrigações previstas nos n.^os^ 1 e 2 deixam de ser aplicáveis aos operadores económicos de instalações de cloro-álcalis a partir de um ano após a data de desmantelamento de todas as células de mercúrio por ele operadas, nos termos da Decisão de Execução 2013/732/UE, e do envio de todo o mercúrio para instalações de gestão de resíduos.
