@@ -2,9 +2,9 @@
 
 1 - O Conselho Consultivo da Juventude (adiante designado por CCJ) é um organismo integrado na Presidência do Conselho de Ministros, presidido pelo membro do Governo responsável pela área da juventude, que compreende os seguintes membros:
 
-a) Cinco representantes designados pelo Conselho Nacional da Juventude, os quais não podem representar outras organizações integrantes do CCJ;
+a) Três representantes designados pelo Conselho Nacional da Juventude, os quais não podem representar outras organizações integrantes do CCJ;
 
-b) Cinco representantes designados pela Federação Nacional das Associações Juvenis, os quais não podem representar outras organizações integrantes do CCJ;
+b) Três representantes designados pela Federação Nacional das Associações Juvenis, os quais não podem representar outras organizações integrantes do CCJ;
 
 c) Um representante da Comissão de Juventude da UGT;
 
@@ -28,7 +28,7 @@ m) Um representante da Associação Nacional de Municípios Portugueses;
 
 n) Um representante da Associação Nacional de Freguesias;
 
-o) Um representante do Departamento de Juventude da Confederação Nacional das Associações de Família;
+o) (Revogada.)
 
 p) Um representante do Corpo Nacional de Escutas;
 
@@ -46,6 +46,24 @@ v) [Revogada];
 
 x) [Revogada].
 
+z) Um representante designado pela Fundação da Juventude, o qual não pode representar outras organizações integrantes do CCJ;
+
+aa) Um representante da Rede Ex Aequo - Associação de Jovens LGBTI e Apoiantes;
+
+bb) Um representante da REDE - Rede Portuguesa de Jovens para a Igualdade de Oportunidades entre Mulheres e Homens;
+
+cc) Um representante jovem das comunidades de pessoas imigrantes em Portugal, a designar pelo Conselho para as Migrações;
+
+dd) Um representante jovem das associações de defesa do ambiente, a designar pelo Conselho Nacional do Ambiente e Desenvolvimento Sustentável;
+
+ee) Um representante das pessoas jovens com deficiência, a designar pelo Instituto Nacional para a Reabilitação, I. P.;
+
+ff) Um representante jovem das associações de jovens das comunidades ciganas, a designar pelo Conselho Consultivo para a Integração das Comunidades Ciganas;
+
+gg) Um representante jovem a designar pela Comissão para a Igualdade e Contra a Discriminação Racial;
+
+hh) Três elementos de reconhecido mérito, afirmação pública ou institucional, com idade até 30 anos à data da designação, a indicar pelo membro do Governo responsável pela área da juventude ao CCJ, sendo eleito por este através de maioria simples.
+
 2 - Sempre que da ordem de trabalhos constarem matérias que digam respeito à área específica da sua competência ou actividade, poderão ainda participar nas reuniões do CCJ e a convite do seu presidente:
 
 a) Os membros do Governo;
@@ -56,12 +74,14 @@ c) O Instituto Português do Desporto e Juventude, I. P.;
 
 d) A Movijovem - Mobilidade Juvenil, C.I.P.R.L.;
 
-e) A Agência Erasmus+ Juventude em Ação;
+e) A Agência Nacional Erasmus+ Juventude/Desporto - Corpo Europeu de Solidariedade;
 
 f) As organizações juvenis de âmbito nacional, regional e local;
 
 g) Outras entidades que desenvolvam uma acção relevante na área da juventude.
 
 3 - Os membros do Governo, convidados nos termos do número anterior, poder-se-ão fazer representar nas referidas reuniões.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 96/2023 - Diário da República n.º 201/2023, Série I de 2023-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2023-222877160), em vigor a partir de 2023-10-18
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 129/2015 - Diário da República n.º 132/2015, Série I de 2015-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2015-69773245), em vigor a partir de 2015-07-14

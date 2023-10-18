@@ -4,4 +4,10 @@
 
 2 - O CCJ poderá criar comissões especializadas, destinadas a apreciar questões específicas.
 
+3 - As comissões especializadas apresentam um relatório quando for dada por finalizada a sua atividade.
+
+4 - Sempre que devidamente expresso na convocatória das reuniões plenárias previstas no n.º 1, a participação dos membros pode decorrer por via telemática.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 96/2023 - Diário da República n.º 201/2023, Série I de 2023-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2023-222877160), em vigor a partir de 2023-10-18
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 129/2015 - Diário da República n.º 132/2015, Série I de 2015-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2015-69773245), em vigor a partir de 2015-07-14
