@@ -40,7 +40,7 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo — Regime de Seleção e Recrutamento de Docentes do Ensino Artístico Especializado da Música e da Dança](anexo/anexo.md)
+[Anexo — Regime de seleção e recrutamento de docentes do ensino artístico especializado da música, da dança e das artes visuais e dos audiovisuais](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais
 
@@ -78,6 +78,6 @@
 
 [Artigo 15.º — Concurso de contratação de escola](anexo/artigo-0015.md)
 
-[Artigo 16.º — Contrato a termo resolutivo](anexo/artigo-0016.md)
+[Artigo 16.º — Contrato de trabalho em funções públicas a termo resolutivo](anexo/artigo-0016.md)
 
 [Artigo 17.º — Período experimental](anexo/artigo-0017.md)

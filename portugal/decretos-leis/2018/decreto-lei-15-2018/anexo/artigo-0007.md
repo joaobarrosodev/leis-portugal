@@ -10,8 +10,10 @@ c) A formação profissional: 30 %.
 
 2 - A classificação final, obtida na escala de 0 a 100 pontos, resulta da soma das classificações atribuídas em cada um dos critérios gerais de seleção.
 
-3 - Para cada um dos critérios gerais, o júri fixa critérios específicos e a respetiva pontuação, tendo em conta o limite estipulado para cada critério geral.
+3 - Para cada um dos critérios gerais o júri fixa, em ata, em momento prévio à data da abertura do concurso, os parâmetros específicos e a respetiva pontuação, tendo em conta o limite estipulado para cada critério geral.
 
-4 - Na experiência profissional é considerado, sem prejuízo de outros critérios específicos, o tempo de serviço prestado em estabelecimentos de ensino artístico especializado da música e da dança.
+4 - Na experiência profissional é considerado, sem prejuízo de outros parâmetros específicos, o tempo de serviço prestado em estabelecimentos de ensino artístico especializado da música, da dança e das artes visuais e dos audiovisuais.
 
 5 - A candidatura pode ser ponderada através da realização de uma entrevista profissional de seleção, a realizar pelo júri e obedecendo ao disposto no artigo seguinte.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 94/2023 - Diário da República n.º 201/2023, Série I de 2023-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2023-222877158), em vigor a partir de 2023-10-18

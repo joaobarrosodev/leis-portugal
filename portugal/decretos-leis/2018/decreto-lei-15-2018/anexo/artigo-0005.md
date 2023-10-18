@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Júri
 
-1 - Em cada estabelecimento público de ensino artístico especializado da música e da dança é constituído um júri presidido pelo respetivo diretor, por dois vogais efetivos e dois suplentes designados pelo conselho pedagógico.
+1 - Em cada estabelecimento público de ensino artístico especializado da música, da dança e das artes visuais e dos audiovisuais é constituído um júri presidido pelo respetivo diretor, por dois vogais efetivos e dois suplentes designados pelo conselho pedagógico.
 
 2 - Em caso de falta ou impedimento, o presidente é substituído pelo subdiretor ou por um dos seus adjuntos, por si designado para aquele efeito.
 
@@ -12,14 +12,16 @@
 
 6 - É, nomeadamente, da competência do júri a prática dos seguintes atos:
 
-a) Definir critérios específicos de seleção e as respetivas ponderações;
+a) Definir os parâmetros específicos que densificam os critérios gerais de seleção e a respetiva pontuação;
 
-b) Admitir e excluir candidatos ao concurso, fundamentando em ata as respetivas deliberações;
+b) Admitir e excluir candidatos ao concurso, nos termos legalmente previstos, fundamentando em ata as respetivas deliberações;
 
 c) Notificar por via eletrónica os candidatos, sempre que tal seja exigido;
 
 d) Garantir aos candidatos o acesso ao conteúdo das atas e dos documentos que as fundamentam e proceder à emissão de certidões ou reproduções autenticadas, no prazo de três dias úteis contados da data da entrada do respetivo requerimento.
 
-7 - O registo dos diferentes procedimentos do concurso é efetuado pelo júri no suporte eletrónico disponibilizado pela DGAE.
+7 - O registo dos diferentes procedimentos do concurso é efetuado pelo júri no suporte eletrónico disponibilizado pela DGAE, acessível através do Portal Único de Serviços e do sítio na Internet da DGAE.
 
 8 - As deliberações tomadas pelo júri devem ser registadas em ata.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 94/2023 - Diário da República n.º 201/2023, Série I de 2023-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2023-222877158), em vigor a partir de 2023-10-18

@@ -1,7 +1,9 @@
 ###### Artigo 13.º — Apresentação
 
-1 - Os candidatos colocados em resultado dos concursos interno e externo devem apresentar-se no 1.º dia útil do mês de setembro.
+1 - Os candidatos colocados em resultado dos concursos interno e externo devem apresentar-se no primeiro dia útil do mês de setembro.
 
-2 - Nos casos em que a apresentação, por motivo de férias, parentalidade, doença ou outro motivo previsto na lei, não puder ser presencial, deve o candidato colocado comunicar o facto à escola, por si ou por interposta pessoa, no 1.º dia útil do mês de setembro, devendo apresentar até ao 5.º dia útil seguinte documento justificativo da sua não comparência naquele dia.
+2 - Nos casos em que a apresentação, por motivo de férias, parentalidade, doença ou outro motivo previsto na lei, não puder ser presencial, deve o candidato colocado comunicar o facto à escola, por si ou por interposta pessoa, no primeiro dia útil do mês de setembro, devendo apresentar até ao quinto dia útil seguinte documento justificativo da sua não comparência naquele dia.
 
 3 - O não cumprimento do dever de apresentação determina a anulação da colocação obtida.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 94/2023 - Diário da República n.º 201/2023, Série I de 2023-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2023-222877158), em vigor a partir de 2023-10-18
