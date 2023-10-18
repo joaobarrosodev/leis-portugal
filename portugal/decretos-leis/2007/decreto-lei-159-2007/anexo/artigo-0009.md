@@ -2,7 +2,7 @@
 
 1 - O conselho de administração reúne, pelo menos, quinzenalmente e extraordinariamente sempre que convocado pelo presidente ou por solicitação de dois membros do conselho de administração ou do fiscal único, sem prejuízo de fixação pelo conselho de calendário de reuniões com maior frequência.
 
-2 - Nos casos em que as funções de director artístico não sejam exercidas por um dos membros do conselho de administração, nos termos do n.º 4 do artigo 6.º, o director artístico pode participar nas reuniões do conselho de administração relativas a matérias das suas competências, sem direito de voto.
+2 - O diretor artístico pode participar nas reuniões do conselho de administração relativas a matérias das suas competências, sem direito de voto.
 
 3 - As regras de funcionamento do conselho de administração são fixadas pelo próprio conselho na sua primeira reunião e constam do regulamento interno do TNSJ, E. P. E.
 
@@ -11,6 +11,8 @@
 5 - O presidente do conselho de administração tem voto de qualidade.
 
 6 - Devem ser lavradas actas de todas as reuniões, em livro próprio, assinadas por todos os membros do conselho presentes.
+
+> Alterado pelo/a Anexo II do/a [Decreto-Lei n.º 95/2023 - Diário da República n.º 201/2023, Série I de 2023-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2023-222877159), em vigor a partir de 2023-10-18
 
 > Reposto em Vigor pelo/a Artigo 78.º do/a [Decreto-Lei n.º 36/2013 - Diário da República n.º 49/2013, Série I de 2013-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2013-258755), em vigor a partir de 2013-03-12, produz efeitos a partir de 2013-01-01
 
