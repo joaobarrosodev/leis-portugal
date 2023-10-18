@@ -76,6 +76,8 @@
 
 [Artigo 5.º — Órgãos sociais](anexo/artigo-0005.md)
 
+[Artigo 6.º — Estrutura orgânica](anexo/artigo-0006.md)
+
 #### Secção I — Conselho de administração
 
 > Reposto em Vigor pelo/a Artigo 78.º do/a [Decreto-Lei n.º 36/2013 - Diário da República n.º 49/2013, Série I de 2013-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2013-258755), em vigor a partir de 2013-03-12, produz efeitos a partir de 2013-01-01
@@ -115,6 +117,8 @@
 [Artigo 16.º — Directores artísticos](anexo/artigo-0016.md)
 
 [Artigo 17.º — Competências dos directores artísticos](anexo/artigo-0017.md)
+
+[Artigo 17.º-A — Competências do diretor dos Estúdios Victor Córdon](anexo/artigo-0017-a.md)
 
 ### Capítulo III — Avaliação, controlo e prestação de contas
 
