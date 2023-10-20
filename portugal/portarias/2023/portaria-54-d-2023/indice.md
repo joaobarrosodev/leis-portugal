@@ -16,6 +16,8 @@
 
 [Artigo 6.º — Requisitos mínimos para a concessão de pagamento diretos](artigo-0006.md)
 
+[Artigo 6.º-A — Exclusão de critério de elegibilidade](artigo-0006-a.md)
+
 ### Capítulo II — Apoio ao rendimento base
 
 #### Secção I — Elegibilidade e valor dos direitos
