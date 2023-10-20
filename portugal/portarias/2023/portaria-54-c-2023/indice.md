@@ -14,6 +14,8 @@
 
 [Artigo 5.º — Requisitos mínimos](artigo-0005.md)
 
+[Artigo 5.º-A — Exclusão de critério de elegibilidade](artigo-0005-a.md)
+
 [Artigo 6.º — Duração dos compromissos](artigo-0006.md)
 
 [Artigo 7.º — Partilha de dados entre beneficiários e a administração](artigo-0007.md)
