@@ -14,6 +14,8 @@
 
 [Artigo 5.º — Requisitos mínimos](artigo-0005.md)
 
+[Artigo 5.º-A — Exclusão de critério de elegibilidade](artigo-0005-a.md)
+
 [Artigo 6.º — Duração dos compromissos](artigo-0006.md)
 
 [Artigo 7.º — Partilha de dados entre beneficiários e a administração](artigo-0007.md)
@@ -176,38 +178,38 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Tabela de conversão em cabeças normais (CN)*](anexo-i/anexo.md)
+[Anexo I — (a que se refere a alínea d) do artigo 3.º)](anexo-i/anexo.md)
 
-[Anexo II — Requisitos mínimos obrigatórios aplicáveis às Intervenções do Eixo D.2](anexo-ii/anexo.md)
+[Anexo II — (a que se refere o artigo 5.º)](anexo-ii/anexo.md)
 
-[Anexo III — Âmbito geográfico de aplicação das tipologias da intervenção «Planos Zonais Agroambientais»](anexo-iii/anexo.md)
+[Anexo III — (a que se refere o artigo 11.º)](anexo-iii/anexo.md)
 
-[Anexo IV — Montantes e limites de apoio a conceder à intervenção «Planos Zonais Agroambientais»](anexo-iv/anexo.md)
+[Anexo IV — (a que se refere o n.º 1 do artigo 12.º)](anexo-iv/anexo.md)
 
-[Anexo V — Âmbito geográfico da intervenção «Gestão do Montado por Resultados»](anexo-v/anexo.md)
+[Anexo V — (a que se refere o artigo 24.º)](anexo-v/anexo.md)
 
-[Anexo VI — Lista de Resultados da intervenção «Gestão do Montado por resultados»](anexo-vi/anexo.md)
+[Anexo VI — (a que se refere a alínea c) do artigo 26.º)](anexo-vi/anexo.md)
 
-[Anexo VII — Montantes de apoio a conceder à intervenção «Gestão do Montado por resultados» (euros)](anexo-vii/anexo.md)
+[Anexo VII — (a que se refere o n.º 1 do artigo 27.º)](anexo-vii/anexo.md)
 
-[Anexo VIII — Montantes e limites de apoio a conceder à intervenção «Gestão Integrada de Zonas Críticas»](anexo-viii/anexo.md)
+[Anexo VIII — (a que se refere o n.º 1 do artigo 32.º)](anexo-viii/anexo.md)
 
-[Anexo IX — Âmbito geográfico da intervenção «Proteção das espécies com estatuto em superfície agrícola - Proteção do Lobo-ibérico»](anexo-ix/anexo.md)
+[Anexo IX — (a que se refere o artigo 34.º)](anexo-ix/anexo.md)
 
-[Anexo X — Montantes e limites dos apoios da tipologia «Proteção do Lobo-ibérico»](anexo-x/anexo.md)
+[Anexo X — (a que se refere o n.º 1 do artigo 37.º)](anexo-x/anexo.md)
 
-[Anexo XI — Âmbito geográfico da tipologia «Proteção das aves dos arrozais e outras zonas húmidas»](anexo-xi/anexo.md)
+[Anexo XI — (a que se refere o artigo 38.º)](anexo-xi/anexo.md)
 
-[Anexo XII — Montantes e limites dos apoios da tipologia «Proteção das aves dos arrozais e outras zonas húmidas»](anexo-xii/anexo.md)
+[Anexo XII — (a que se refere o n.º 1 do artigo 41.º)](anexo-xii/anexo.md)
 
-[Anexo XIII — Âmbito geográfico da tipologia «Proteção da Águia-Caçadeira»](anexo-xiii/anexo.md)
+[Anexo XIII — (a que se refere o artigo 42.º)](anexo-xiii/anexo.md)
 
-[Anexo XIV — Âmbito geográfico da tipologia «Manutenção de habitats do Lince-ibérico»](anexo-xiv/anexo.md)
+[Anexo XIV — (a que se refere o artigo 47.º)](anexo-xiv/anexo.md)
 
-[Anexo XV — Montantes e limites dos apoios da tipologia «Manutenção de habitats do Lince-ibérico»](anexo-xv/anexo.md)
+[Anexo XV — (a que se refere o n.º 1 do artigo 50.º)](anexo-xv/anexo.md)
 
-[Anexo XVI — Âmbito geográfico da tipologia «Conservação de locais de nidificação de grandes aves de rapina e abutres»](anexo-xvi/anexo.md)
+[Anexo XVI — (a que se refere o artigo 51.º)](anexo-xvi/anexo.md)
 
-[Anexo XVII — Período de reprodução para efeitos da tipologia «Conservação de locais de nidificação de grandes aves de rapina e abutres»](anexo-xvii/anexo.md)
+[Anexo XVII — (a que se refere alínea e) do artigo 53.º)](anexo-xvii/anexo.md)
 
-[Anexo XVIII — Tabela de ligação entre intervenções e os objetivos específicos e os indicadores de resultado estabelecidos, respetivamente, no artigo 6.º e o anexo I do Regulamento 2021/2115](anexo-xviii/anexo.md)
+[Anexo XVIII — (a que se refere o artigo 64.º)](anexo-xviii/anexo.md)

@@ -1,6 +1,6 @@
-## Anexo IV — Montantes e limites de apoio a conceder à intervenção «Planos Zonais Agroambientais»
+## Anexo IV — (a que se refere o n.º 1 do artigo 12.º)
 
-(a que se refere o n.º 1 do artigo 12.º)
+Montantes e limites de apoio a conceder à intervenção «Planos Zonais Agroambientais»
 
 1. «Apoio Zonal Peneda -Gerês»
 

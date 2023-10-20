@@ -1,5 +1,5 @@
-## Anexo XI — Âmbito geográfico da tipologia «Proteção das aves dos arrozais e outras zonas húmidas»
+## Anexo XI — (a que se refere o artigo 38.º)
 
-(a que se refere o artigo 38.º)
+Âmbito geográfico da tipologia «Proteção das aves dos arrozais e outras zonas húmidas»
 
 (ver documento original)

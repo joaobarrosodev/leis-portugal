@@ -1,6 +1,6 @@
-## Anexo VI — Lista de Resultados da intervenção «Gestão do Montado por resultados»
+## Anexo VI — (a que se refere a alínea c) do artigo 26.º)
 
-(a que se refere a alínea c) do artigo 26.º)
+Lista de Resultados da intervenção «Gestão do Montado por resultados»
 
 Resultado A - RECURSO SOLO - Solo saudável e funcional - manutenção de um solo saudável e funcional até um ótimo de minimização de toxicidade e solo descoberto:
 

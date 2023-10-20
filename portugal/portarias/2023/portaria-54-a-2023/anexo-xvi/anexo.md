@@ -1,6 +1,6 @@
-## Anexo XVI — Âmbito geográfico da tipologia «Conservação de locais de nidificação de grandes aves de rapina e abutres»
+## Anexo XVI — (a que se refere o artigo 51.º)
 
-(a que se refere o artigo 51.º)
+Âmbito geográfico da tipologia «Conservação de locais de nidificação de grandes aves de rapina e abutres»
 
 Área geográfica delimitada pelo polígono resultante da sobreposição:
 
