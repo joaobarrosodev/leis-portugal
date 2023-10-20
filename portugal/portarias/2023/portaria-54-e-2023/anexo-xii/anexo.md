@@ -1,6 +1,6 @@
-## Anexo XII — Procedimento para classificação em escalões, por anos de implementação, espécies e categorias elegíveis.
+## Anexo XII — (a que se referem os artigos 43.º e 45.º)
 
-(a que se referem os artigos 43.º e 45.º)
+Procedimento para classificação em escalões, por anos de implementação, espécies e categorias elegíveis.
 
 (ver documento original)
 

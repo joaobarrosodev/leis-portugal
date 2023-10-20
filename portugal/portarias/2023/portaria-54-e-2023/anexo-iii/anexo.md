@@ -1,6 +1,6 @@
-## Anexo III — Montantes indicativos e Limites de apoio Conversão em Agricultura biológica
+## Anexo III — (a que se refere o artigo 15.º)
 
-(a que se refere o artigo 15.º)
+Montantes indicativos e Limites de apoio Conversão em Agricultura biológica
 
 (ver documento original)
 

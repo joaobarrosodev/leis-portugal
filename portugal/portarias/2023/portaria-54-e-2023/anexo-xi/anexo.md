@@ -1,6 +1,6 @@
-## Anexo XI — Regime de Controlo em Bem-Estar Animal
+## Anexo XI — (a que se refere o artigo 43.º)
 
-(a que se refere o artigo 43.º)
+Regime de Controlo em Bem-Estar Animal
 
 Bovinos de Leite (regime intensivo)
 

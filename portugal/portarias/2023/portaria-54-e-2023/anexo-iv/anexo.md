@@ -1,6 +1,6 @@
-## Anexo IV — Montantes indicativos e Limites de apoio Manutenção em Agricultura biológica
+## Anexo IV — (a que se refere o artigo 15.º)
 
-(a que se refere o artigo 15.º)
+Montantes indicativos e Limites de apoio Manutenção em Agricultura biológica
 
 (ver documento original)
 

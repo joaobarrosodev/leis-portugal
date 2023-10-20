@@ -1,6 +1,6 @@
-## Anexo XIII — Instruções/Orientações para Avaliação dos Requisitos - Suínos
+## Anexo XIII — (a que se refere o artigo 43.º)
 
-(a que se refere o artigo 43.º)
+Instruções/Orientações para Avaliação dos Requisitos - Suínos
 
 1 - MATERIAIS MANIPULÁVEIS
 
