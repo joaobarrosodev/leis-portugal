@@ -4,17 +4,17 @@
 
 2 - O montante efectivo a abonar é determinado de acordo com as seguintes regras:
 
-a) 143 % para aqueles cujos rendimentos mensais sejam inferiores ou iguais a metade do Indexante de Apoios Sociais (IAS);
+a) 153 % para aqueles cujos rendimentos mensais sejam inferiores ou iguais a metade do Indexante de Apoios Sociais (IAS);
 
-b) 124 % para aqueles cujos rendimentos mensais sejam superiores a metade do IAS e inferiores ou iguais a dois terços do IAS;
+b) 134 % para aqueles cujos rendimentos mensais sejam superiores a metade do IAS e inferiores ou iguais a dois terços do IAS;
 
-c) 114 % para aqueles cujos rendimentos mensais sejam superiores a dois terços do IAS e inferiores ou iguais ao IAS;
+c) 119 % para aqueles cujos rendimentos mensais sejam superiores a dois terços do IAS e inferiores ou iguais ao IAS;
 
 d) (Revogada);
 
-e) 100 % para aqueles cujos rendimentos mensais sejam superiores ao IAS e inferiores ou iguais a 1,446 do IAS;
+e) 105 % para aqueles cujos rendimentos mensais sejam superiores ao IAS e inferiores ou iguais a 1,446 do IAS;
 
-f) 90 % para aqueles cujos rendimentos mensais sejam superiores a 1,446 do IAS e inferiores ou iguais a 1,51 do IAS;
+f) 95 % para aqueles cujos rendimentos mensais sejam superiores a 1,446 do IAS e inferiores ou iguais a 1,51 do IAS;
 
 g) 70 % para aqueles cujos rendimentos mensais sejam superiores a 1,51 do IAS e inferiores ou iguais a 1,598 do IAS;
 
@@ -27,6 +27,8 @@ h) 50 % para aqueles cujos rendimentos mensais sejam superiores a 1,598 do IAS e
 5- Para efeitos de apuramento de rendimentos são excluídos os montantes auferidos a título de complemento por dependência, complemento por cônjuge a cargo, complemento solidário para idoso e outros de natureza análoga.
 
 6 - Sempre que da aplicação do disposto nos números anteriores resultar, face ao ano anterior, uma redução do valor do complemento regional de pensão superior ao aumento do rendimento será garantida, mediante requerimento do interessado, a manutenção no escalão em que se encontrava.
+
+> Alterado pelo/a Artigo 70.º do/a [Decreto Legislativo Regional n.º 1/2023/A - Diário da República n.º 4/2023, Série I de 2023-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2023-205758501), produz efeitos a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 79.º do/a [Decreto Legislativo Regional n.º 15-A/2021/A - Diário da República n.º 105/2021, 1º Suplemento, Série I de 2021-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-a-2021-164454929)
 
