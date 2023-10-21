@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2023-04-29 | leis-portugal (ato por identificar) |
+| 2023-10-21 | REGULAMENTO DE EXECUÇÃO (UE) 2023/2155 e mais 1 ato |

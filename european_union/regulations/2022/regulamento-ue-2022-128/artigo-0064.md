@@ -4,9 +4,7 @@ O Regulamento de Execução (UE) n.º 908/2014 é revogado, com efeitos a partir
 
 Contudo:
 
-(a) [▼C1](http://publications.europa.eu/resource/celex/32023R0860R%2801%29)
-
-O artigo 2.º, o artigo 3.º, n.º 1, primeiro parágrafo, o artigo 3.º, n.º 2, o artigo 4.º, n.º 1, alínea b), o artigo 5.º, o artigo 6.º, o artigo 7.º, os artigos 21.º a 25.°, o artigo 27.º, o artigo 28.º, o artigo 29.º, o artigo 30.º, n.º 1, alíneas a), b) e c), o artigo 30.º, n.^os^ 2, 3 e 4, os artigos 31.º a 40.° e os artigos 42.º a 47.° desse regulamento de execução continuam a ser aplicáveis:
+(a) [**►M3**](http://publications.europa.eu/resource/celex/32023R2773) O artigo 2.º, o artigo 3.º, n.º 1, primeiro parágrafo, o artigo 3.º, n.º 2, o artigo 4.º, n.º 1, alínea b), os artigos 5.º, 6.º e 7.º, os artigos 21.º a 25.º, os artigos 27.º, 28.º e 29.º, o artigo 30.º, n.º 1, alíneas a), b) e c), o artigo 30.º, n.^os^ 2, 3 e 4, e os artigos 31.º a 40.º deste regulamento de execução continuam a ser aplicáveis:**◄**
 
 i) às despesas incorridas e aos pagamentos efetuados no âmbito de regimes de apoio ao abrigo do Regulamento (UE) n.º 1307/2013 a título do ano civil de 2022 e anteriores,
 
