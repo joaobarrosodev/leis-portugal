@@ -1,4 +1,4 @@
-## ANEXO IV
+### Quantidades máximas anuais de produtos transformados que podem ser objeto de exportação ou despacho no âmbito de exportações e expedições tradicionais, a partir das ilhas Canárias
 
 | [Quantidades em quilogramas (ou em litros*)] |  |  |
 | --- | --- | --- |
@@ -46,7 +46,9 @@
 | 1604 31 | 2 000 | — |
 | 1702 90 | 156 000 | — |
 | 1704 10 | 14 500 | 4 000 |
-| 1704 90 | 432 500 | 214 000 |
+| [▼M3](http://publications.europa.eu/resource/celex/32019R0260) |  |  |
+| 1704 90 | 417 500 | 229 000 |
+| [▼B](http://publications.europa.eu/resource/celex/32014R0180) |  |  |
 | 1803 10 | 7 500 | — |
 | 1803 20 | 30 000 | 2 000 |
 | [▼M1](http://publications.europa.eu/resource/celex/32014R1282) |  |  |

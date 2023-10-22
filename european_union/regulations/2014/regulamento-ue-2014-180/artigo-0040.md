@@ -1,6 +1,8 @@
 ###### Artigo 40.º — Alteração dos programas
 
-1. As alterações de cada programa POSEI devem ser apresentadas à Comissão pelos Estados-Membros uma vez por ano civil e por programa, salvo em casos de força maior ou em circunstâncias excecionais. Devem ser enviadas à Comissão até 31 de julho do ano anterior à sua aplicação. As alterações devem ser devidamente fundamentadas, particularmente pelas seguintes informações:
+1.
+
+As alterações de cada programa POSEI devem ser apresentadas à Comissão pelos Estados-Membros uma vez por ano civil e por programa, salvo em casos de força maior ou em circunstâncias excecionais. Devem ser enviadas à Comissão até 31 de julho do ano anterior à sua aplicação. As alterações devem ser devidamente fundamentadas, particularmente pelas seguintes informações:
 
 a) Motivos dos problemas de execução que justificam a alteração do programa;
 
@@ -12,7 +14,9 @@ Caso considere que as alterações não estão conformes coma legislação da Un
 
 As alterações são aplicáveis a partir de 1 de janeiro do ano seguinte ao da sua notificação. Podem aplicar-se antes, se necessário, salvo objeção da Comissão.
 
-2. Em derrogação ao n.º 1, a Comissão avalia separadamente as alterações *infra* propostas pelos Estados-Membros e decide da sua aprovação no prazo de cinco meses, no máximo, a contar da sua apresentação, de acordo com o procedimento previsto no artigo 34.º, n.º 2, do Regulamento (UE) n.º 228/2013:
+2.
+
+Em derrogação ao n.º 1, a Comissão avalia separadamente as alterações *infra* propostas pelos Estados-Membros e decide da sua aprovação no prazo de cinco meses, no máximo, a contar da sua apresentação, de acordo com o procedimento previsto no artigo 34.º, n.º 2, do Regulamento (UE) n.º 228/2013:
 
 a) admissão de nova região ultraperiférica;
 
@@ -20,15 +24,19 @@ b) introdução no programa geral de novos grupos de produtos, a apoiar ao abrig
 
 As alterações assim aprovadas aplicam-se a partir de 1 de janeiro do ano seguinte ao da apresentação da proposta ou a partir da data explicitamente indicada na decisão de aprovação.
 
-3. Os Estados-Membros podem proceder às alterações *infra* sem recurso ao disposto no n.º 1, desde que as notifiquem à Comissão:
+3.
+
+Os Estados-Membros podem proceder às alterações *infra* sem recurso ao disposto no n.º 1, desde que as notifiquem à Comissão:
 
 a) Alterações até 20 % do nível individual da ajuda ou alterações nas quantidades dos produtos abrangidos pela estimativa e, consequentemente, do montante global de ajuda atribuído a cada linha de produtos, tratando-se de estimativas de abastecimento;
 
-b) Ajustamentos até 20 % das autorização financeiras por medida individual, sem prejuízo dos limites financeiros previstos no artigo 30.º do Regulamento (UE) n.º 228/2013, desde que esses ajustamentos sejam notificados até 31 de maio do ano seguinte ao ano civil a que diz respeito a autorização financeira alterada, relativamente a todas as medidas;
+b) No que respeita ao conjunto das medidas, ajustamentos até 20 % da dotação financeira prevista para cada medida específica, sem prejuízo dos limites financeiros máximos fixados no artigo 30.º do Regulamento (UE) n.º 228/2013, desde que esses ajustamentos sejam notificados até 31 de maio do ano seguinte ao ano civil a que diz respeito a dotação financeira alterada. No entanto, se o ajustamento consistir no aumento do montante de uma medida através de financiamento nacional complementar, pode ir até 50 % da dotação financeira para cada medida específica, em circunstâncias devidamente justificadas, comunicadas à Comissão em cumprimento do requisito estabelecido no n.º 4 do presente artigo;
 
-c) Modificações na sequência de alterações a códigos e designações estabelecidos pelo Regulamento (CEE) n.º 2658/87 ([^12^](http://publications.europa.eu/resource/cellar/0d6cb978-76bb-4029-83e9-ffb0a4791106.0015.02/DOC_1#E0012)) do Conselho, utilizados para identificar os produtos que beneficiam de ajuda, desde que as alterações não impliquem uma alteração dos produtos em si.
+c) Modificações na sequência de alterações a códigos e designações estabelecidos pelo Regulamento (CEE) n.º 2658/87 ([^12^](http://publications.europa.eu/resource/cellar/8ff3244d-7d61-11ee-99ba-01aa75ed71a1.0008.02/DOC_1#E0012)) do Conselho, utilizados para identificar os produtos que beneficiam de ajuda, desde que as alterações não impliquem uma alteração dos produtos em si.
 
-4. As alterações referidas no n.º 3 não são aplicáveis antes da data da sua receção pela Comissão. Devem ser devidamente explicadas e justificadas e só podem ser implementadas uma vez por ano, exceto nos seguintes casos:
+4.
+
+As alterações referidas no n.º 3 não são aplicáveis antes da data da sua receção pela Comissão. Devem ser devidamente explicadas e justificadas e só podem ser implementadas uma vez por ano, exceto nos seguintes casos:
 
 a) Força maior e circunstâncias excecionais;
 
@@ -36,7 +44,9 @@ b) Alteração das quantidades dos produtos abrangidos pelo regime de abastecime
 
 c) Modificações na sequência de alterações dos códigos e designações estabelecidos pelo Regulamento (CEE) n.º 2658/87.
 
-5. Para efeitos do presente artigo, aplicam-se as seguintes definições:
+5.
+
+Para efeitos do presente artigo, aplicam-se as seguintes definições:
 
 a) «Medida» designa o agrupamento das ações necessárias para a realização de um ou mais objetivos do programa, que constituem uma rubrica para a qual se define uma autorização financeira no quadro financeiro a que se refere o artigo 5.º, alínea a), do Regulamento (UE) n.º 228/2013;
 
