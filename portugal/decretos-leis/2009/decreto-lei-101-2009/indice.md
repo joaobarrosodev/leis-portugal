@@ -16,7 +16,9 @@
 
 [Artigo 5.º — Jardins e hortas familiares](artigo-0005.md)
 
-[Artigo 6.º — Venda](artigo-0006.md)
+[Artigo 5.º-A — Produtos de baixo risco](artigo-0005-a.md)
+
+[Artigo 6.º — Venda e registos](artigo-0006.md)
 
 [Artigo 7.º — Classificação, embalagem e rotulagem](artigo-0007.md)
 
@@ -30,7 +32,7 @@
 
 [Artigo 11.º — Sanções acessórias](artigo-0011.md)
 
-[Artigo 12.º — Levantamento, instrução e decisão das contra-ordenações](artigo-0012.md)
+[Artigo 12.º — Fiscalização e instrução e decisão dos processos de contraordenação](artigo-0012.md)
 
 ### Capítulo IV — Disposições finais
 

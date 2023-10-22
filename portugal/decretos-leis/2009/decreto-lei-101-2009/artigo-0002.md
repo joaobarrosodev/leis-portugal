@@ -10,8 +10,12 @@ c) «Jardim familiar», o espaço interior ou exterior da habitação, incluindo
 
 d) «Plantas de interior», as plantas envasadas, normalmente ornamentais, de interior existentes em espaço fechado ou coberto no interior da habitação, incluindo varandas e marquises, ao qual, pela própria natureza do espaço, é possível impedir o acesso a pessoas estranhas ao tratamento, nomeadamente crianças;
 
-e) «Resíduos de embalagens», os definidos nos termos do Decreto-Lei n.º 366-A/97, de 20 de Dezembro, que estabelece os princípios e as normas aplicáveis à gestão de embalagens e resíduos de embalagens;
+e) (Revogada.)
 
-f) «Uso não profissional», o uso de produtos fitofarmacêuticos com venda autorizada para utilização não profissional;
+f) 'Produto de baixo risco', produto fitofarmacêutico como tal designado nos termos do n.º 1 do artigo 47.º do Regulamento (CE) n.º 1107/2009, do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, relativo à colocação dos produtos fitofarmacêuticos no mercado e que revoga as Diretivas 79/117/CEE e 91/414/CEE do Conselho [Regulamento (CE) n.º 1107/2009];
 
 g) «Utilizador não profissional», o público em geral a quem é permitido manusear e aplicar produtos fitofarmacêuticos em ambiente doméstico.
+
+h) 'Equipamento de proteção individual (EPI)', o equipamento de proteção, definido como tal no n.º 1 do artigo 3.º do Regulamento (UE) n.º 2016/425, do Parlamento Europeu e do Conselho, de 9 de março de 2016, relativo aos equipamentos de proteção individual e que revoga a Diretiva 89/686/CEE do Conselho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 82/2023 - Diário da República n.º 185/2023, Série I de 2023-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2023-221937427), em vigor a partir de 2023-10-22
