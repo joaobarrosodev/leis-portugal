@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-12-22 | Regulamento de Execução (UE) 2021/2290 da Comissão de 21 de dezembro de 2021 |
+| 2023-10-23 | REGULAMENTO DE EXECUÇÃO (UE) 2023/2141 |
