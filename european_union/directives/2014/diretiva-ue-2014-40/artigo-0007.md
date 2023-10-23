@@ -16,7 +16,9 @@ Esses atos de execução são adotados pelo procedimento de exame referido no ar
 
 5. Quando o nível de teor ou concentração de certos aditivos ou a sua combinação tiverem como resultado proibições, em aplicação do n.º 1 do presente artigo, em pelo menos três Estados-Membros, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 27.º, para estabelecer níveis máximos de teor para aqueles aditivos ou combinação de aditivos que resultem no aroma distintivo.
 
-6. Os Estados-Membros proíbem a comercialização de produtos do tabaco que contêm os seguintes aditivos:
+6.
+
+Os Estados-Membros proíbem a comercialização de produtos do tabaco que contêm os seguintes aditivos:
 
 a) Vitaminas ou outros aditivos que criem a impressão de que um produto do tabaco possui benefícios para a saúde ou apresenta riscos reduzidos para a saúde;
 
@@ -40,7 +42,9 @@ Os Estados-Membros notificam à Comissão as medidas que tomarem em aplicação 
 
 11. Caso se demonstre que um aditivo ou uma quantidade do mesmo amplificam o efeito tóxico ou de dependência de um produto do tabaco, e caso daí resultem proibições, em aplicação do n.º 9 do presente artigo, em pelo menos três Estados-Membros, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 27.º, para estabelecer níveis máximos de teor para aqueles aditivos. Nesse caso, o nível máximo de teor é fixado no nível máximo menos elevado que conduziu a uma das proibições nacionais referidas no presente número.
 
-12. Os produtos do tabaco que não sejam cigarros e tabaco de enrolar são isentos das proibições previstas nos n.ºs 1 e 7. A Comissão adota atos delegados, nos termos do artigo 27.º, para retirar essa isenção numa determinada categoria de produtos caso se verifique uma alteração substancial das circunstâncias, tal como estabelecido num relatório da Comissão.
+12. Os produtos do tabaco que não sejam cigarros, tabaco de enrolar e produtos de tabaco aquecido são isentos das proibições previstas nos n.^os^ 1 e 7. A Comissão adota atos delegados, nos termos do artigo 27.º, para retirar essa isenção para uma determinada categoria de produtos caso se verifique uma alteração substancial das circunstâncias, tal como estabelecido num relatório da Comissão.
+
+Para efeitos do primeiro parágrafo, entende-se por «produto de tabaco aquecido» um novo produto do tabaco que é aquecido para produzir uma emissão contendo nicotina e outros produtos químicos, a qual é em seguida inalada pelo(s) utilizador(es), e que, em função das suas características, é um produto do tabaco sem combustão ou um produto do tabaco para fumar.
 
 13. Os Estados-Membros e a Comissão podem cobrar taxas proporcionadas aos fabricantes e importadores de produtos do tabaco por avaliarem se um produto do tabaco tem um aroma distintivo, se são usados aditivos ou aromas proibidos e se um produto do tabaco contém aditivos em quantidades que aumentem em grau significativo e mensurável o efeito tóxico ou de dependência do produto do tabaco em causa ou as suas propriedades CMR.
 

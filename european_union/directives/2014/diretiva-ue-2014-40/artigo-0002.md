@@ -20,11 +20,11 @@ Para efeitos da presente diretiva, entende-se por:
 
 9) «Produtos do tabaco para fumar», um produto do tabaco exceto os produtos do tabaco sem combustão;
 
-10) «Cigarro», um rolo de tabaco que pode ser consumido através de um processo de combustão e definido em mais pormenor no artigo 3.º, n.º 1, da Diretiva 2011/64/UE ([^14^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#E0014));
+10) «Cigarro», um rolo de tabaco que pode ser consumido através de um processo de combustão e definido em mais pormenor no artigo 3.º, n.º 1, da Diretiva 2011/64/UE ([^1^](http://publications.europa.eu/resource/cellar/8e7e9bd4-51d5-11ee-9220-01aa75ed71a1.0019.02/DOC_1#E0001));
 
 11) «Charuto», um rolo de tabaco que pode ser consumido através de um processo de combustão e definido em mais pormenor no artigo 4.º, n.º 1, da Diretiva 2011/64/UE;
 
-12) «Cigarrilha», um tipo de charuto pequeno definido em mais pormenor no artigo 8.º, n.º 1, da Diretiva 2007/74/CE do Conselho ([^15^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#E0015));
+12) «Cigarrilha», um tipo de charuto pequeno definido em mais pormenor no artigo 8.º, n.º 1, da Diretiva 2007/74/CE do Conselho ([^2^](http://publications.europa.eu/resource/cellar/8e7e9bd4-51d5-11ee-9220-01aa75ed71a1.0019.02/DOC_1#E0002));
 
 13) «Tabaco para cachimbo de água», um produto do tabaco que pode ser consumido através de cachimbo de água (narguilé). Para efeitos da presente diretiva, considera-se que o tabaco para cachimbo de água é um produto do tabaco para fumar. Se um produto for utilizável tanto em cachimbos de água como tabaco de enrolar, considera-se que é tabaco de enrolar;
 

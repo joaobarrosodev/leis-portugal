@@ -88,7 +88,7 @@ c) Seja proibida qualquer forma de contributo público ou privado para programas
 
 d) Seja proibida qualquer forma de contributo público ou privado para qualquer evento, atividade ou indivíduo, que vise ou tenha por efeito direto ou indireto a promoção de cigarros eletrónicos e recargas, e que implique ou ocorra em vários Estados-Membros ou tenha qualquer outro efeito transfronteiriço;
 
-e) Seja proibida para os cigarros eletrónicos e recargas a comunicação comercial audiovisual a que a Diretiva 2010/13/UE do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#E0019)) se aplique.
+e) Seja proibida para os cigarros eletrónicos e recargas a comunicação comercial audiovisual a que a Diretiva 2010/13/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/8e7e9bd4-51d5-11ee-9220-01aa75ed71a1.0019.02/DOC_1#E0006)) se aplique.
 
 6. O artigo 18.º da presente diretiva aplica-se às vendas à distância transfronteiriças de cigarros eletrónicos e recargas.
 
