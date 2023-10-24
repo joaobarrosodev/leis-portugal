@@ -11,3 +11,5 @@ b) A transmissão total ou parcial da gestão, temporária ou definitiva, não a
 c) A falta de pagamento de retribuições devidas à entidade pública contratante estabelecidas no contrato;
 
 d) O incumprimento das obrigações de serviço público nos termos contratualmente fixados.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 99/2023 - Diário da República n.º 205/2023, Série I de 2023-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2023-223154119), em vigor a partir de 2023-10-24

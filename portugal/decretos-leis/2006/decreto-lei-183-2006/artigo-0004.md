@@ -6,14 +6,18 @@ a) A integração de alunos portugueses e a sua frequência por jovens angolanos
 
 b) O funcionamento de todos os níveis de educação e ensino, desde a educação pré-escolar até ao final do ensino secundário;
 
-c) A obediência à orientação científica e pedagógica da responsabilidade do Estado Português;
+c) A adoção das orientações científica e pedagógica da responsabilidade do Estado Português;
 
 d) A possibilidade de adaptações curriculares em algumas disciplinas de forma a contemplar a realidade local e promover o conhecimento sobre Angola;
 
 e) A prestação de apoio à formação de pessoal docente e não docente e à comunidade;
 
-f) O funcionamento como centro de apoio à cooperação portuguesa na área da educação e formação;
+f) O funcionamento como centro de apoio à cooperação portuguesa nas áreas da educação e formação e da cultura;
 
-g) A articulação de funcionamento com o Centro Cultural Português em Luanda;
+g) (Revogada.)
 
 h) A racionalização de custos de molde a viabilizar a continuidade da actividade no futuro, conjugada com uma gestão que assegure o auto-financiamento da Escola.
+
+i) A autonomia, a administração e a gestão da Escola funcionam sob o princípio da responsabilidade e da prestação de contas do Estado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 99/2023 - Diário da República n.º 205/2023, Série I de 2023-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2023-223154119), em vigor a partir de 2023-10-24

@@ -1,15 +1,5 @@
 ###### Artigo 13.º — Competências
 
-O conselho pedagógico é o órgão responsável nos domínios pedagógico-didáctico, da orientação e acompanhamento dos alunos, competindo-lhe, em especial:
+Sem prejuízo das competências atribuídas por lei ou pelo regulamento interno, cabe ao conselho pedagógico exercer as competências definidas no regime de autonomia, administração e gestão dos estabelecimentos públicos da educação pré-escolar e dos ensinos básico e secundário, aprovado pelo Decreto-Lei n.º 75/2008, de 22 de abril, na sua redação atual.
 
-a) Eleger o respectivo presidente de entre os seus membros docentes;
-
-b) Aprovar o seu regulamento interno;
-
-c) Definir critérios gerais nos domínios da informação e da orientação escolar e vocacional, do acompanhamento pedagógico e da avaliação dos alunos;
-
-d) Definir princípios gerais nos domínios da articulação e diversificação curricular, dos apoios e complementos educativos e das modalidades especiais de educação escolar;
-
-e) Adoptar os manuais escolares, ouvidas as estruturas de orientação educativa;
-
-f) Definir os critérios gerais a que deve obedecer a elaboração dos horários.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 99/2023 - Diário da República n.º 205/2023, Série I de 2023-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2023-223154119), em vigor a partir de 2023-10-24

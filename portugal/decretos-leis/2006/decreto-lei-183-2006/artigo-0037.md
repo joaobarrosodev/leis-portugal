@@ -5,3 +5,5 @@
 2 - A reversão efectua-se nos termos estabelecidos no respectivo contrato, o qual pode prever o pagamento de uma compensação à entidade gestora pelos investimentos por si efectuados e não amortizados, com excepção dos investimentos expressamente previstos no contrato de gestão.
 
 3 - Os bens afectos à gestão devem ser entregues à entidade pública contratante livres de quaisquer ónus ou encargos, sendo nulos os actos jurídicos que estabeleçam ou imponham qualquer oneração ou encargo para além do período da gestão.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 99/2023 - Diário da República n.º 205/2023, Série I de 2023-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2023-223154119), em vigor a partir de 2023-10-24

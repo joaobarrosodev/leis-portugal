@@ -11,3 +11,5 @@ b) Tenham no seu objecto a gestão de estabelecimentos de ensino;
 c) Demonstrem a inexistência de dívidas ao Estado Português;
 
 d) Demonstrem que as pessoas indigitadas por si para a gestão da Escola possuem idoneidade civil bem como a competência e experiência necessárias ao exercício do cargo.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 99/2023 - Diário da República n.º 205/2023, Série I de 2023-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2023-223154119), em vigor a partir de 2023-10-24

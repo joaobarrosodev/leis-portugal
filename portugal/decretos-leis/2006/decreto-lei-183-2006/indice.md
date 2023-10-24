@@ -16,6 +16,8 @@
 
 ### Capítulo II — Estrutura orgânica
 
+[Artigo 6.º — Órgãos](artigo-0006.md)
+
 #### Secção I — Conselho de patronos
 
 [Artigo 7.º — Composição](artigo-0007.md)
@@ -24,7 +26,9 @@
 
 [Artigo 9.º — Funcionamento e mandato](artigo-0009.md)
 
-#### Secção II — Conselho directivo
+#### Secção II — Direção
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 99/2023 - Diário da República n.º 205/2023, Série I de 2023-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2023-223154119), em vigor a partir de 2023-10-24
 
 [Artigo 10.º — Composição e nomeação](artigo-0010.md)
 
@@ -38,13 +42,29 @@
 
 [Artigo 14.º — Estruturas de orientação educativa](artigo-0014.md)
 
-### Capítulo III — Pessoal
+### Capítulo III — Gestão financeira e patrimonial
 
-### Capítulo IV — Contrato de gestão
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 99/2023 - Diário da República n.º 205/2023, Série I de 2023-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2023-223154119), em vigor a partir de 2023-10-24
+
+[Artigo 14.º-A — Instrumentos de gestão](artigo-0014-a.md)
+
+[Artigo 14.º-B — Património](artigo-0014-b.md)
+
+[Artigo 14.º-C — Receitas](artigo-0014-c.md)
+
+### Capítulo IV — Pessoal
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 99/2023 - Diário da República n.º 205/2023, Série I de 2023-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2023-223154119), em vigor a partir de 2023-10-24
 
 [Artigo 15.º — Pessoal docente](artigo-0015.md)
 
 [Artigo 16.º — Pessoal não docente](artigo-0016.md)
+
+[Artigo 16.º-A — Garantias](artigo-0016-a.md)
+
+[Artigo 16.º-B — Proteção social](artigo-0016-b.md)
+
+[Artigo 16.º-C — Mapa de pessoal](artigo-0016-c.md)
 
 [Artigo 17.º — Objecto](artigo-0017.md)
 
@@ -96,10 +116,16 @@
 
 [Artigo 40.º — Propinas](artigo-0040.md)
 
+[Artigo 40.º-A — Avaliação](artigo-0040-a.md)
+
 [Artigo 41.º — Nome da Escola](artigo-0041.md)
 
 [Artigo 42.º — Início de actividades](artigo-0042.md)
 
+[Artigo 42.º-A — Contrato de autonomia](artigo-0042-a.md)
+
 [Artigo 43.º — Regime transitório para o pessoal docente](artigo-0043.md)
 
 [Artigo 44.º — Entrada em vigor](artigo-0044.md)
+
+[Assinatura](assinatura.md)

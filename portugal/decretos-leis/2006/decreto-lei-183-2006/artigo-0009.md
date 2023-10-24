@@ -10,4 +10,10 @@ b) Extraordinariamente, por iniciativa do seu presidente ou da maioria dos seus 
 
 3 - Sempre que o presidente considere que as deliberações do conselho de patronos podem pôr em causa o interesse público e a prossecução dos objectivos da Escola, deve submetê-las a homologação do membro do Governo responsável pelas escolas portuguesas no estrangeiro, suspendendo-se a sua execução.
 
-4 - Os membros do conselho de patronos que tenham de se deslocar de Portugal a Angola para participar nas suas reuniões são dispensados das suas actividades, públicas ou privadas, considerando-se, para todos os efeitos, a deslocação como realizada em serviço.
+4 - (Revogado.)
+
+5 - As deliberações do conselho de patronos são adotadas por maioria dos votos expressos dos membros presentes.
+
+6 - A duração do mandato de cada membro do conselho de patronos, com exceção do presidente, é de três anos, podendo ser renovado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 99/2023 - Diário da República n.º 205/2023, Série I de 2023-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2023-223154119), em vigor a partir de 2023-10-24

@@ -11,3 +11,5 @@ c) Aprovar e autorizar quaisquer modificações ao contrato de gestão ou acordo
 d) Decidir sobre a aplicação de multas, o sequestro, o resgate e a extinção do contrato de gestão.
 
 2 - O acompanhamento e a fiscalização da execução do contrato de gestão nas matérias económicas e financeiras são exercidos por entidade ou serviço a indicar pelo ministro responsável pela área das finanças.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 99/2023 - Diário da República n.º 205/2023, Série I de 2023-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2023-223154119), em vigor a partir de 2023-10-24
