@@ -4,7 +4,7 @@
 
 a) Em derrogação do disposto no artigo 3.º, o ano apícola de 2023, inicia-se a 1 de janeiro de 2023 e termina a 31 de julho de 2023;
 
-b) Em derrogação do disposto no n.º 3 do artigo 57.º, o período de apresentação das candidaturas inicia-se no dia seguinte à entrada em vigor da presente portaria e tem a duração de 15 dias úteis.
+b) Em derrogação do disposto no n.º 3 do artigo 57.º, o período de apresentação das candidaturas inicia-se no dia seguinte à entrada em vigor da presente portaria e tem a duração de 25 dias úteis;
 
 c) Em derrogação do disposto no artigo 62.º, são admitidas as execuções e despesas elegíveis realizadas a partir de 1 de janeiro de 2023;
 
@@ -37,3 +37,5 @@ i) Quando o apicultor seja associado de mais do que uma das entidades beneficiá
 ii) Se o mesmo apicultor estiver incluído em candidaturas de duas ou mais entidades distintas, prevalece a candidatura para a qual exista a autorização referida na alínea anterior;
 
 iii) Caso existam comprovativos de autorização relativos a mais do que uma entidade para o mesmo apicultor, este fica automaticamente excluído de todas as candidaturas para o ano em causa.
+
+> Alterado pelo/a [Declaração de Retificação n.º 10/2023 - Diário da República n.º 65/2023, Série I de 2023-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-2023-211241818), produz efeitos a partir de 2023-02-28

@@ -1,6 +1,6 @@
 ###### Artigo 57.º — Apresentação das candidaturas
 
-1 - As candidaturas são submetidas eletronicamente através de formulário próprio disponível na plataforma iDigital, no sítio da Internet da DGADR, acompanhado dos documentos nele indicados.
+1 - As candidaturas são submetidas através de formulário próprio disponível no sítio da Internet da DGADR, acompanhado dos documentos nele indicados.
 
 2 - As candidaturas são apresentadas anualmente e por intervenção.
 
@@ -10,4 +10,4 @@
 
 5 - Os beneficiários devem apresentar em conjunto com o formulário referido no n.º 1, os documentos respetivos de cada intervenção referidos em OTE.
 
-> Nota: [Artigo 4.º, Portaria n.º 36-A/2025/1 - Diário da República n.º 31/2025, Suplemento, Série I de 2025-02-13](https://diariodarepublica.pt/dr/detalhe/portaria/36-a-2025-907406886) Em derrogação do disposto no n.º 3 do presente artigo, o período de apresentação das candidaturas, para o ano apícola 2026, decorre até dia 3 de março de 2025.
+> Alterado pelo/a [Declaração de Retificação n.º 10/2023 - Diário da República n.º 65/2023, Série I de 2023-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-2023-211241818), produz efeitos a partir de 2023-02-28

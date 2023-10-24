@@ -110,13 +110,13 @@
 
 [Artigo 45.º — Critérios de elegibilidade](artigo-0045.md)
 
-[Artigo 46.º — Despesas elegíveis](artigo-0046.md)
+[Artigo 46.º — Atividades elegíveis](artigo-0046.md)
 
 [Artigo 47.º — Obrigações específicas dos beneficiários](artigo-0047.md)
 
 [Artigo 48.º — Hierarquização das candidaturas](artigo-0048.md)
 
-[Artigo 49.º — Forma, nível e limites do apoio](artigo-0049.md)
+[Artigo 49.º — Forma, montante, nível e limites do apoio](artigo-0049.md)
 
 #### Secção VIII — Melhoria da qualidade dos produtos apícolas
 
@@ -171,6 +171,8 @@
 [Artigo 71.º — Disposições transitórias](artigo-0071.md)
 
 [Artigo 72.º — Entrada em vigor e produção de efeitos](artigo-0072.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Dotação orçamental global para as intervenções setoriais dos produtos da apicultura do PEPAC relativa aos anos apícolas 2023, 2024, 2025, 2026 e 2027](anexo-i/anexo.md)
 
