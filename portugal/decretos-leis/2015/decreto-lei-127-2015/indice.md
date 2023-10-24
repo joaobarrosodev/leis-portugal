@@ -85,3 +85,5 @@
 [Artigo 34.º — Produção de efeitos](artigo-0034.md)
 
 [Artigo 35.º — Norma revogatória](artigo-0035.md)
+
+[Assinatura](assinatura.md)
