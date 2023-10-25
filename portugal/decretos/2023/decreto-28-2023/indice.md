@@ -1,0 +1,3 @@
+# Decreto n.º 28/2023
+
+[Diploma](preambulo.md)
