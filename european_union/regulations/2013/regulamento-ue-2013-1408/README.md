@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-12-24 | Regulamento (UE) n. ° 1408/2013 da Comissão, de 18 de dezembro de 2013 |
 | 2019-03-14 | REGULAMENTO (UE) 2019/316 |
 | 2022-11-14 | REGULAMENTO (UE) 2022/2046 |
+| 2023-10-25 | REGULAMENTO (UE) 2023/2391 |
