@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2013-12-24 | Regulamento (UE) n. ° 1407/2013 da Comissão, de 18 de dezembro de 2013 |
 | 2020-07-27 | REGULAMENTO (UE) 2020/972 DA COMISSÃO de 2 de julho de 2020 |
+| 2023-10-25 | REGULAMENTO (UE) 2023/2391 |

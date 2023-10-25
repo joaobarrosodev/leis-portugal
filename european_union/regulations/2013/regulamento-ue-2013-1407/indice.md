@@ -20,6 +20,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/f1b4ec5b-c5e5-11ea-b3a4-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Regulamento (CE) n.º 104/2000 do Conselho, de 17 de dezembro de 1999, que estabelece a organização comum de mercado no setor dos produtos da pesca e da aquicultura (JO L 17 de 21.1.2000, p. 22).
+> ([^1^](http://publications.europa.eu/resource/cellar/d72cc9c5-77fa-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, que estabelece a organização comum dos mercados dos produtos da pesca e da aquicultura, altera os Regulamentos (CE) n.º 1184/2006 e (CE) n.º 1224/2009 do Conselho e revoga o Regulamento (CE) n.º 104/2000 do Conselho (JO L 354 de 28.12.2013, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/f1b4ec5b-c5e5-11ea-b3a4-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (UE) n.º 360/2012 da Comissão, de 25 de abril de 2012, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia aos auxílios *de minimis* concedidos a empresas que prestam serviços de interesse económico geral (JO L 114 de 26.4.2012, p. 8).
+> ([^2^](http://publications.europa.eu/resource/cellar/d72cc9c5-77fa-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) n.º 360/2012 da Comissão, de 25 de abril de 2012, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia aos auxílios *de minimis* concedidos a empresas que prestam serviços de interesse económico geral (JO L 114 de 26.4.2012, p. 8).
