@@ -56,6 +56,8 @@
 
 [Artigo 23.º-A — Ponto Único de Contacto para a Cooperação Policial Internacional](artigo-0023-a.md)
 
+[Artigo 23.º-B — Unidade de Coordenação de Fronteiras e Estrangeiros](artigo-0023-b.md)
+
 [Artigo 24.º — Gabinetes coordenadores de segurança regionais e distritais](artigo-0024.md)
 
 ### Capítulo IV — Forças e serviços de segurança
@@ -92,6 +94,8 @@
 
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
 
-[ANEXO — (a que se refere o n.º 12 do artigo 23.º-A)](anexo-i/anexo.md)
+[Anexo I — (a que se refere o n.º 12 do artigo 23.º-A)](anexo-i/anexo.md)
+
+[Anexo II — (a que se refere o n.º 9 artigo 23.º-B)](anexo-ii/anexo.md)
 
 [Assinatura](anexo-ii/assinatura.md)
