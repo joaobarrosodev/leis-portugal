@@ -1,7 +1,9 @@
 ###### Artigo 9.º — Instrução do processo
 
-1 - No acto de recepção do requerimento verificar-se-á se este contém as indicações necessárias e se está devidamente instruído, devendo ser enviado aos serviços centrais do Serviço de Estrangeiros e Fronteiras, se não tiver sido aí directamente apresentado.
+1 - No ato de receção do requerimento verificar-se-á se este contém as indicações necessárias e se está devidamente instruído, devendo ser enviado aos serviços centrais da AIMA, I. P., se não tiver sido aí diretamente apresentado.
 
 2 - Em caso de omissão de indicações ou de falta dos documentos necessários, o requerente é notificado para, no prazo de 30 dias, prestar os esclarecimentos necessários ou juntar os documentos solicitados, sob pena de arquivamento do processo.
 
 3 - No final da instrução, o órgão instrutor elabora relatório e proposta de decisão fundamentada que, se não for favorável ao requerente, lhe deverá ser notificada, nos termos e para os efeitos da lei processual administrativa.
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

@@ -108,7 +108,9 @@
 
 [Artigo 40.º — Bilhete de identidade](artigo-0040.md)
 
-[Artigo 41.º — Comunicação ao Ministério da Administração Interna](artigo-0041.md)
+[Artigo 41.º — Comunicação ao membro do Governo responsável pela área das migrações](artigo-0041.md)
+
+[Artigo 41.º-A — Plataforma de Interoperabilidade da Administração Pública](artigo-0041-a.md)
 
 [Artigo 42.º — Comprovação dos requisitos](artigo-0042.md)
 
@@ -117,3 +119,5 @@
 [Artigo 44.º — Modelos](artigo-0044.md)
 
 [Artigo 45.º — Norma revogatória](artigo-0045.md)
+
+[Assinatura](assinatura.md)
