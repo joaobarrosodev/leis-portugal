@@ -14,11 +14,11 @@ c) Quando a apresentação por via eletrónica ao abrigo do n.º 2 do artigo 18.
 
 4 - Após a receção da pronúncia do interessado ou o decurso do prazo previsto no número anterior é proferida decisão fundamentada pelo conservador de registos ou pelo oficial de registos.
 
-5 - Não ocorrendo indeferimento liminar, a Conservatória dos Registos Centrais solicita as informações necessárias à Polícia Judiciária, bem como ao Serviço de Estrangeiros e Fronteiras, que, para o efeito, pode consultar outras entidades, serviços e forças de segurança.
+5 - Não ocorrendo indeferimento liminar, a Conservatória dos Registos Centrais solicita as informações necessárias à Polícia Judiciária, à Unidade de Coordenação de Fronteiras e Estrangeiros, que se articula com as demais entidades, serviços e forças de segurança para verificação da inexistência de razões de segurança nacional, de segurança interna ou de ordem pública que obstem à naturalização e à AIMA, I. P.
 
-6 - As informações referidas no número anterior devem ser prestadas pela Polícia Judiciária e pelo Serviço de Estrangeiros e Fronteiras no prazo de 30 dias, exceto se existirem razões que justifiquem a sua prorrogação, por prazo não superior a 60 dias, facto que deve ser comunicado à Conservatória dos Registos Centrais.
+6 - As informações referidas no número anterior devem ser prestadas pelas entidades a que se refere o número anterior, no prazo de 30 dias, exceto se existirem razões que justifiquem a sua prorrogação, por prazo não superior a 60 dias, facto que deve ser comunicado à Conservatória dos Registos Centrais.
 
-7 - A informação sobre a existência de perigo ou ameaça para a segurança ou a defesa nacional, pelo envolvimento em atividades relacionadas com a prática do terrorismo, nos termos da respetiva lei, é prestada pelas entidades referidas no n.º 5.
+7 - A informação sobre a existência de perigo ou ameaça para a segurança ou a defesa nacional, pelo envolvimento em atividades relacionadas com a prática do terrorismo, nos termos da respetiva lei, é prestada pela Polícia Judiciária e pela Unidade de Coordenação de Fronteiras e Estrangeiros.
 
 8 - As entidades referidas no n.º 5 actualizam a informação prestada, sempre que se verifiquem alterações que devam ser comunicadas à Conservatória dos Registos Centrais.
 
@@ -37,6 +37,8 @@ c) Quando a apresentação por via eletrónica ao abrigo do n.º 2 do artigo 18.
 15 - As notificações, quando sejam efetuadas por carta registada, são remetidas para o domicílio escolhido pelo interessado, e presumem-se efetuadas no terceiro dia útil posterior ao do registo ou no primeiro dia útil seguinte a esse, quando esse dia não seja útil.
 
 16 - As notificações referidas no número anterior não deixam de produzir efeito pelo facto de o expediente ser devolvido, desde que a remessa tenha sido feita para o domicílio escolhido pelo interessado; nesse caso, ou no de a carta não ter sido entregue por ausência do destinatário, juntar-se-á ao procedimento o sobrescrito, presumindo-se a notificação feita no dia a que se refere a parte final do número anterior.
+
+> Alterado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2022 - Diário da República n.º 55/2022, Série I de 2022-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2022-180657814), em vigor a partir de 2022-04-15
 

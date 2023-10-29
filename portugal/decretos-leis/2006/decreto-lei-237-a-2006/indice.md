@@ -162,6 +162,8 @@
 
 [Artigo 43.º-B — Tratamento de dados pessoais](anexo/artigo-0043-b.md)
 
+[Artigo 43.º-C — Plataforma de Interoperabilidade da Administração Pública](anexo/artigo-0043-c.md)
+
 #### Secção III — Encargos dos actos e certificados de nacionalidade
 
 [Artigo 44.º — Emolumentos](anexo/artigo-0044.md)

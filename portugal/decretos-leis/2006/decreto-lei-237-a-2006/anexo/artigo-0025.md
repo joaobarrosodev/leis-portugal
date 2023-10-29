@@ -1,12 +1,12 @@
 ###### Artigo 25.º — Prova da residência e do conhecimento da língua portuguesa
 
-1 - O Serviço de Estrangeiros e Fronteiras pode emitir o documento comprovativo da residência legal no território português com base nos elementos nele arquivados ou em averiguações realizadas para o efeito.
+1 - A AIMA, I. P., pode emitir o documento comprovativo da residência legal em território português com base nos elementos nele arquivados ou em averiguações realizadas para o efeito.
 
 2 - O conhecimento da língua portuguesa pode ser comprovado por uma das seguintes formas:
 
 a) Certificado de habilitação ou certidão emitidos por estabelecimento de ensino público, particular ou cooperativo reconhecido nos termos legais, desde que o seu detentor tenha frequentado com aproveitamento a unidade curricular/disciplina de Português ou de Português Língua Não Materna, pelo menos em dois anos letivos;
 
-b) Certificado de aprovação em prova de língua portuguesa realizada em estabelecimentos de ensino da rede pública, quando efetuada em território nacional, ou em locais acreditados pelo Camões - Instituto da Cooperação e da Língua, I.P., quando realizada no estrangeiro, devendo a regulamentação desta prova, bem como o respetivo controlo, constar de portaria dos membros do Governo responsáveis pelas áreas dos negócios estrangeiros, da administração interna, da justiça e da educação;
+b) Certificado de aprovação em prova de língua portuguesa realizada em estabelecimentos de ensino da rede pública, quando efetuada em território português, ou em locais acreditados pelo Camões - Instituto da Cooperação e da Língua, I. P., quando realizada no estrangeiro, devendo a regulamentação desta prova, bem como o respetivo controlo, constar de portaria dos membros do Governo responsáveis pelas áreas dos negócios estrangeiros, da justiça, das migrações e da educação;
 
 c) Certificado em língua portuguesa como língua estrangeira, emitido mediante a realização de teste em centro de avaliação de português, como língua estrangeira, reconhecido pelo Ministério da Ciência, Tecnologia e Ensino Superior, mediante protocolo;
 
@@ -45,6 +45,8 @@ e) IEFP, I. P., relativamente aos certificados emitidos nos termos das alíneas 
 a) Mediante transmissão de informação pelo Serviço de Estrangeiros e Fronteiras, nos termos do n.º 1, relativamente à realização do registo a que se refere o artigo 14.º da Lei n.º 37/2006, de 9 de agosto; ou
 
 b) Mediante a apresentação de documentos que comprovem o preenchimento das condições do direito de residência estabelecidas nos artigos 7.º e 9.º da Lei n.º 37/2006, de 9 de agosto, ou do direito de residência permanente estabelecidas nos artigos 10.º e 11.º da mesma lei.
+
+> Alterado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2022 - Diário da República n.º 55/2022, Série I de 2022-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2022-180657814), em vigor a partir de 2022-04-15
 

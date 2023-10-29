@@ -16,13 +16,15 @@
 
 a) Certificado do registo criminal português;
 
-b) Documentos emitidos pelo Serviço de Estrangeiros e Fronteiras, destinados a comprovar a residência legal em território português.
+b) Documentos emitidos pela AIMA, I. P., destinados a comprovar a residência legal em território português.
 
 8 - É dispensada a apresentação do certificado do registo criminal do país da naturalidade e ou do país da nacionalidade sempre que o interessado comprove que, após ter completado a idade de imputabilidade penal, residiu noutro país.
 
 9 - Sem prejuízo do que se encontre estabelecido em convenções internacionais e leis especiais, as certidões de actos de registo civil emitidas no estrangeiro são legalizadas nos termos previstos no Código de Processo Civil.
 
 10 - Em caso de dúvida sobre a autenticidade do conteúdo de documentos emitidos no estrangeiro, pode ser solicitada às autoridades emitentes a confirmação da sua autenticidade, sendo os encargos daí resultantes suportados pelos interessados.
+
+> Alterado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2022 - Diário da República n.º 55/2022, Série I de 2022-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2022-180657814), em vigor a partir de 2022-04-15
 
