@@ -21,3 +21,5 @@ g) Garantir a actualização da informação relevante sobre cidadãos estrangei
 3 - A organização e funcionamento do SEF, bem como o estatuto do seu pessoal, são regulados por legislação própria.
 
 4 - O SEF é dirigido por um director nacional, coadjuvado por dois directores nacionais adjuntos, cargos de direcção superior de 1.º e 2.º graus, respectivamente.
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
