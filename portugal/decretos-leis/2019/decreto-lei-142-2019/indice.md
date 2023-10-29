@@ -149,3 +149,5 @@
 [Artigo 60.º — Norma revogatória](artigo-0060.md)
 
 [Artigo 61.º — Entrada em vigor](artigo-0061.md)
+
+[Assinatura](assinatura.md)

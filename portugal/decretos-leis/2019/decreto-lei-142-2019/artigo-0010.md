@@ -16,7 +16,7 @@ f) Um representante da Polícia de Segurança Pública;
 
 g) Um representante da Polícia Judiciária;
 
-h) Um representante do Serviço de Estrangeiros e Fronteiras;
+h) Revogada;
 
 i) Um representante do Serviço de Informações de Segurança;
 
@@ -55,3 +55,5 @@ x) Um representante das empresas de assistência em escala.
 3 - As subcomissões permanentes de facilitação e segurança são presididas pela ANSAC, sendo constituídas pelas entidades referidas no n.º 1.
 
 4 - A ANSAC pode fazer-se representar na presidência da comissão e das subcomissões pelo dirigente do respetivo serviço executivo.
+
+> Alterado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

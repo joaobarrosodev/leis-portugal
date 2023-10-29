@@ -10,7 +10,7 @@ c) Um responsável da Guarda Nacional Republicana ou Polícia de Segurança Púb
 
 d) Um representante da Polícia Judiciária;
 
-e) Um representante do Serviço de Estrangeiros e Fronteiras;
+e) Revogada;
 
 f) Um representante do Serviço de Informações de Segurança;
 
@@ -37,3 +37,5 @@ m) Um representante permanente eleito pelas companhias aéreas estrangeiras a op
 5 - O diretor do aeródromo designa um funcionário para exercer as funções de secretário.
 
 6 - Por decisão do diretor do aeródromo, sob proposta de qualquer membro da CAFALSEC, podem participar nas reuniões desta, outras entidades públicas ou privadas, sempre que se mostre necessária e conveniente a sua participação.
+
+> Alterado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

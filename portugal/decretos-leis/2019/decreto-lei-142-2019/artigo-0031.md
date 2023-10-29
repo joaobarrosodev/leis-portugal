@@ -21,3 +21,9 @@ g) Assegurar a busca, deteção, remoção e desativação de engenhos explosivo
 h) Efetuar a tomada de aeronave, objeto de intervenção ilegal, nas situações em que tal seja determinado;
 
 i) Prevenir e investigar, em articulação com a Autoridade Tributária e Aduaneira, as infrações tributárias, fiscais e aduaneiras, bem como fiscalizar e controlar a circulação de mercadorias sujeitas à ação tributária, fiscal ou aduaneira.
+
+j) Impedir o desembarque de passageiros e tripulantes de aeronaves que provenham de aeroportos de risco sob o aspeto sanitário, sem prévio assentimento das competentes autoridades sanitárias;
+
+k) Autorizar e verificar a entrada de pessoas a bordo de aeronaves.
+
+> Alterado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

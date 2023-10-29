@@ -4,6 +4,8 @@
 
 2 - Compete à Guarda Nacional Republicana e à Polícia de Segurança Pública, nas correspondentes áreas de jurisdição proceder a ações de fiscalização no âmbito dos planos previstos nas alíneas b) dos n.os 2 dos artigos 31.º e 32.º
 
-3 - As forças de segurança mencionadas no número anterior e o Serviço de Estrangeiros e Fronteiras têm o especial dever de comunicar à ANSAC qualquer infração ao presente decreto-lei de que tenham conhecimento, no exercício das suas competências.
+3 - As forças de segurança mencionadas no número anterior têm o especial dever de comunicar à ANSAC qualquer infração ao presente decreto-lei de que tenham conhecimento, no exercício das suas competências.
 
 4 - A entidade gestora aeroportuária, o diretor de aeródromo e as companhias aéreas devem comunicar à ANSAC qualquer infração ao presente decreto-lei de que tenham conhecimento.
+
+> Alterado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
