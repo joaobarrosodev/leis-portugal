@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-11-12 | Lei n.º 73/2021 |
 | 2021-12-17 | Lei n.º 89/2021 |
 | 2022-05-07 | Lei n.º 11/2022 |
+| 2023-10-29 | Lei n.º 53/2023 e mais 1 ato |
