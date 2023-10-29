@@ -48,7 +48,7 @@
 
 [Artigo 16.º — Declarações](artigo-0016.md)
 
-[Artigo 17.º — Relatório](artigo-0017.md)
+[Artigo 17.º — Transcrição ou relatório de declarações](artigo-0017.md)
 
 [Artigo 17.º-A — Garantias processuais especiais](artigo-0017-a.md)
 
@@ -94,11 +94,11 @@
 
 [Artigo 33.º — Apresentação de um pedido subsequente](artigo-0033.md)
 
-[Artigo 34.º — Aplicação extensiva](artigo-0034.md)
-
 #### Secção V — Reinstalação de refugiados
 
 [Artigo 33.º-A — Apresentação de um pedido na sequência de uma decisão de afastamento](artigo-0033-a.md)
+
+[Artigo 34.º — Aplicação extensiva](artigo-0034.md)
 
 #### Secção VI — Reinstalação de refugiados
 
