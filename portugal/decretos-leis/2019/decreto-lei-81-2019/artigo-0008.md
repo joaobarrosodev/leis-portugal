@@ -8,8 +8,10 @@
 
 4 - A comunicação ou a revelação dos dados pessoais tratados no sistema do CID só pode ser efetuada nos termos previstos no presente decreto-lei, e de acordo com o regime geral de proteção de dados pessoais.
 
-5 - O MNE e o SEF são as entidades responsáveis, nos termos e para os efeitos do regime geral de proteção de dados pessoais, pelo tratamento e proteção de dados pessoais nas operações em que intervenham para a emissão e concessão do CID.
+5 - O MNE e a AIMA, I. P., são as entidades responsáveis, nos termos e para os efeitos do regime geral de proteção de dados pessoais, pelo tratamento e proteção de dados pessoais nas operações em que intervenham para a emissão e concessão do CID.
 
 6 - Os serviços a que se refere o número anterior devem colocar em prática as medidas técnicas e organizativas adequadas para proteger os dados pessoais contra a consulta, a modificação, a destruição e a comunicação de dados pessoais não consentidos pelo presente decreto-lei.
 
 7 - Ficam obrigadas a sigilo profissional, nos termos do regime geral de proteção de dados pessoais, as pessoas que tenham conhecimento, no exercício das suas funções, de dados pessoais constantes de ficheiros dos sistemas do CID.
+
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

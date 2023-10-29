@@ -2,4 +2,6 @@
 
 1 - O CID constitui título bastante para provar a identidade do seu titular perante quaisquer autoridades e entidades públicas ou privadas, sendo válido em todo o território nacional, sem prejuízo da eficácia extraterritorial reconhecida por normas da União Europeia, por convenções internacionais, por normas emanadas dos órgãos competentes das organizações internacionais de que Portugal seja parte, quando tal se encontre estabelecido nos respetivos tratados constitutivos, e ainda nos termos dos respetivos acordos de sede ou de representação dos quais a República Portuguesa seja signatária.
 
-2 - Compete ao Serviço de Estrangeiros e Fronteiras (SEF) difundir o novo modelo do CID junto das autoridades de fronteira congéneres.
+2 - A Agência para Integração, Migrações e Asilo, I. P. (AIMA, I. P.), comunica o modelo do CID à Unidade de Coordenação de Fronteiras e Estrangeiros (UCFE), ficando esta unidade encarregada da sua difusão junto das autoridades de fronteira congéneres.
+
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
