@@ -252,6 +252,10 @@ a) Normal, com emissão até ao 5.º dia útil a contar da data da decisão de d
 
 b) Urgente, com emissão até ao 2.º dia útil a contar da data da decisão de deferimento da concessão ou renovação de autorização de residência - acrescem (euro) 40 aos montantes previstos.
 
+> Nota: [Artigo 4.º, Portaria n.º 464/2023 - Diário da República n.º 166/2023, Série II de 2023-08-28](https://diariodarepublica.pt/dr/detalhe/portaria/464-2023-220341139) Revogados, a partir de 29 de outubro de 2023, os pontos II, XV e XVI do presente anexo.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 307/2023 - Diário da República n.º 199/2023, Série I de 2023-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/307-2023-222779383), em vigor a partir de 2023-10-29
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 204/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/portaria/204-2020-140950565), em vigor a partir de 2020-09-23
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 305-A/2012 - Diário da República n.º 193/2012, 1º Suplemento, Série I de 2012-10-04](https://diariodarepublica.pt/dr/detalhe/portaria/305-a-2012-197346), em vigor a partir de 2012-10-08

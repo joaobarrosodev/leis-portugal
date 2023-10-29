@@ -4,4 +4,6 @@
 
 2 - A atualização do montante previsto no número anterior obedece ao disposto na tabela de emolumentos consulares.
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 307/2023 - Diário da República n.º 199/2023, Série I de 2023-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/307-2023-222779383), em vigor a partir de 2023-10-29
+
 > Aditado pelo/a Artigo 4.º do/a [Portaria n.º 204/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/portaria/204-2020-140950565), em vigor a partir de 2020-09-23
