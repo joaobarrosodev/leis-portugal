@@ -20,7 +20,9 @@ d) Nos casos de alteração dos elementos constantes do passaporte referentes à
 
 6 - O passaporte pedido online tem a validade do passaporte substituído e só pode ser levantado pelo titular no posto consular indicado no pedido.
 
-7 - O procedimento aplicável aos pedidos previstos no n.º 5 é regulamentado por portaria, a aprovar pelos membros do Governo responsáveis pelas áreas dos negócios estrangeiros, da presidência e da modernização administrativa e da administração interna.
+7 - O procedimento aplicável aos pedidos previstos no n.º 5 é regulamentado por portaria dos membros do Governo responsáveis pelas áreas dos negócios estrangeiros, da justiça e da modernização administrativa.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 19/2018 - Diário da República n.º 52/2018, Série I de 2018-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2018-114857711), em vigor a partir de 2018-03-15
 

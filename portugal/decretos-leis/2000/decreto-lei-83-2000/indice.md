@@ -138,6 +138,8 @@
 
 [Artigo 49.º — Comunicação de perda da nacionalidade](artigo-0049.md)
 
+[Artigo 49.º-A — Plataforma de Interoperabilidade da Administração Pública](artigo-0049-a.md)
+
 [Artigo 50.º — Regime transitório](artigo-0050.md)
 
 [Artigo 51.º — Legislação revogada](artigo-0051.md)

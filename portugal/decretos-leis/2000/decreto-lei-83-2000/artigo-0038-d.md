@@ -2,7 +2,7 @@
 
 1 - São competentes para a concessão e emissão do passaporte temporário, com a possibilidade de delegação e subdelegação:
 
-a) O director nacional do SEF;
+a) O presidente do conselho diretivo do IRN, I. P.;
 
 b) Os governos regionais, através do secretário regional competente, nos termos das respectivas leis orgânicas;
 
@@ -17,6 +17,8 @@ e) (Revogada.)
 a) Uma indisponibilidade momentânea do sistema de concessão dos passaportes;
 
 b) A circunstância de a entidade competente não se encontrar acreditada como centro emissor de passaportes.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 19/2018 - Diário da República n.º 52/2018, Série I de 2018-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2018-114857711), em vigor a partir de 2018-03-15
 
