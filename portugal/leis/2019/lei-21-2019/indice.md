@@ -50,6 +50,8 @@
 
 [Artigo 24.º — Entrada em vigor e produção de efeitos](artigo-0024.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II — Lista de infrações a que se refere a alínea k) do artigo 2.º](anexo-ii/anexo.md)

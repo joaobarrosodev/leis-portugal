@@ -10,9 +10,9 @@ b) O intercâmbio de dados PNR e dos resultados do tratamento desses dados com a
 
 3 - O Coordenador do GIP integra o Gabinete de Gestão do PUC-CPI e é nomeado pelos membros do Governo responsáveis pelas áreas da administração interna e da justiça de entre elementos dos órgãos de polícia criminal e dos serviços de segurança sob as respetivas tutelas com competência para a deteção, prevenção e investigação das infrações terroristas e da criminalidade grave, nos termos e pelo período de tempo previsto no n.º 5 do artigo 23.º-A da Lei n.º 53/2008, de 29 de agosto, na sua redação atual.
 
-4 - O funcionamento do GIP é assegurado por elementos da Guarda Nacional Republicana, da Polícia de Segurança Pública, da Polícia Judiciária e do Serviço de Estrangeiros e Fronteiras e da Autoridade Tributária e Aduaneira, podendo integrar ainda um elemento de ligação da Polícia Marítima, nos termos do n.º 9 do artigo 23.º-A da Lei n.º 53/2008, de 29 de agosto, na sua redação atual.
+4 - O funcionamento do GIP é assegurado por elementos da Guarda Nacional Republicana, da Polícia de Segurança Pública, da Polícia Judiciária e da Autoridade Tributária e Aduaneira, podendo integrar ainda um elemento de ligação da Polícia Marítima, nos termos do n.º 9 do artigo 23.º-A da Lei n.º 53/2008, de 29 de agosto, na sua redação atual.
 
-5 - O GIP é instalado no PUC-CPI, que garante o seu apoio jurídico, técnico e administrativo através dos respetivos serviços de apoio, nos termos dos artigos 4.º e 5.º do Decreto Regulamentar n.º 7/2017, de 7 de agosto, que estabelece a organização e o funcionamento do Ponto Único de Contacto para a Cooperação Policial Internacional.
+5 - O produto das coimas reverte em 60 % para o Estado e em 40 % para a Polícia de Segurança Pública.
 
 6 - À composição e à orgânica do GIP aplica-se o artigo 23.º-A da Lei n.º 53/2008, de 29 de agosto, na sua redação atual, e o Decreto Regulamentar n.º 7/2017, de 7 de agosto.
 
@@ -21,3 +21,5 @@ b) O intercâmbio de dados PNR e dos resultados do tratamento desses dados com a
 8 - A designação dos trabalhadores autorizados a proceder ao tratamento de dados é efetuada por despacho do Secretário-Geral do Sistema de Segurança Interna ou, se necessário, mediante despacho deste e dos membros do Governo de cujas áreas da governação provenham os funcionários a designar.
 
 9 - A formação e a credenciação dos trabalhadores autorizados a efetuar o tratamento de dados são da competência do Coordenador do GIP.
+
+> Alterado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

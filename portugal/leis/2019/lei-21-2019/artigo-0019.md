@@ -6,10 +6,12 @@
 
 3 - A negligência é punível.
 
-4 - A aplicação das coimas é da competência do Serviço de Estrangeiros e Fronteiras.
+4 - A aplicação das coimas é da competência da Polícia de Segurança Pública.
 
-5 - O produto das coimas reverte em 60 % para o Estado e em 40 % para o Serviço de Estrangeiros e Fronteiras.
+5 - O produto das coimas reverte em 60 % para o Estado e em 40 % para a Polícia de Segurança Pública.
 
 6 - É subsidiariamente aplicável o disposto no regime geral do ilícito de mera ordenação social.
 
 7 - O não cumprimento da obrigação de transferência de dados API indicados no n.º 18 do anexo I, a efetuar conjuntamente com os restantes dados PNR, é sancionado somente nos termos dos artigos 42.º a 44.º e 196.º da Lei n.º 23/2007, de 4 de julho.
+
+> Alterado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
