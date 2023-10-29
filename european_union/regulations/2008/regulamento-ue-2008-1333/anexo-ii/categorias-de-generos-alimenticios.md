@@ -82,10 +82,13 @@
 | 08.3.1 | Produtos à base de carne não tratados termicamente |
 | 08.3.2 | Produtos à base carne submetidos a tratamento térmico |
 | 08.3.3 | Invólucros, revestimentos e elementos decorativos para carne |
-| 08.3.4 | Produtos à base de carne curados tradicionalmente que beneficiam de disposições específicas no que se refere aos nitritos e nitratos |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |
+| 08.3.4 | Produtos à base de carne tradicionais e curados tradicionalmente, que beneficiam de disposições específicas no que se refere aos nitritos e nitratos |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |
 | 08.3.4.1 | Produtos tradicionais curados por imersão (produtos à base de carne curados por imersão numa solução de cura que contém nitritos e/ou nitratos, sal e outros componentes) |
 | 08.3.4.2 | Produtos tradicionais curados a seco (processo de cura a seco que consiste na aplicação a seco de uma mistura de cura que contém nitritos e/ou nitratos, sal e outros componentes na superfície da carne, seguida de um período de estabilização/maturação) |
-| 08.3.4.3 | Outros produtos tradicionais curados (processos de cura por imersão e cura a seco utilizados em combinação ou quando esteja incluído nitrito e/ou nitrato num produto composto, ou quando a solução de cura for injetada no produto antes da cozedura) |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |
+| 08.3.4.3 | Outros produtos tradicionais e curados tradicionalmente (incluindo processos de cura por imersão e cura a seco utilizados em combinação ou quando esteja incluído nitrito e/ou nitrato num produto composto, ou quando a solução de cura for injetada no produto antes da cozedura) |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | **09.** | **Peixe e produtos da pesca** |
 | 09.1 | Peixe e produtos da pesca não transformados |
@@ -122,16 +125,16 @@
 | 12.9 | Produtos proteicos, excepto os produtos abrangidos pela categoria 1.8 |
 | **13.** | **Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Directiva 2009/39/CE** |
 | 13.1 | Alimentos destinados a lactentes e crianças jovens |
-| 13.1.1 | Fórmulas para lactentes, tal como definidas na Directiva 2006/141/CE da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/47dd9e29-5ee2-11ee-9220-01aa75ed71a1.0011.02/DOC_1#E0033) |
+| 13.1.1 | Fórmulas para lactentes, tal como definidas na Directiva 2006/141/CE da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/96f71a4d-82fc-11ee-99ba-01aa75ed71a1.0022.02/DOC_1#E0033) |
 | 13.1.2 | Fórmulas de transição, tal como definidas na Directiva 2006/141/CE |
-| 13.1.3 | Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Directiva 2006/125/CE da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/47dd9e29-5ee2-11ee-9220-01aa75ed71a1.0011.02/DOC_1#E0034) |
+| 13.1.3 | Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Directiva 2006/125/CE da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/96f71a4d-82fc-11ee-99ba-01aa75ed71a1.0022.02/DOC_1#E0034) |
 | 13.1.4 | Outros alimentos destinados a crianças jovens |
-| 13.1.5 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE da Comissão [(^3^)](http://publications.europa.eu/resource/cellar/47dd9e29-5ee2-11ee-9220-01aa75ed71a1.0011.02/DOC_1#E0035), e fórmulas especiais para lactentes |
+| 13.1.5 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE da Comissão [(^3^)](http://publications.europa.eu/resource/cellar/96f71a4d-82fc-11ee-99ba-01aa75ed71a1.0022.02/DOC_1#E0035), e fórmulas especiais para lactentes |
 | 13.1.5.1 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e fórmulas especiais para lactentes |
 | 13.1.5.2 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE |
 | 13.2 | Alimentos dietéticos destinados a fins medicinais específicos, tal como definidos na Directiva 1999/21/CE (excepto os produtos da categoria 13.1.5) |
 | 13.3 | Alimentos dietéticos para dietas de controlo do peso destinados a substituir a ingestão diária total de alimentos ou uma refeição (a totalidade do regime alimentar diário ou parte dele) |
-| 13.4 | Géneros alimentícios destinados a pessoas com intolerância ao glúten, tal como definidos no Regulamento (CE) n.º 41/2009 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/47dd9e29-5ee2-11ee-9220-01aa75ed71a1.0011.02/DOC_1#E0036) |
+| 13.4 | Géneros alimentícios destinados a pessoas com intolerância ao glúten, tal como definidos no Regulamento (CE) n.º 41/2009 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/96f71a4d-82fc-11ee-99ba-01aa75ed71a1.0022.02/DOC_1#E0036) |
 | **14.** | **Bebidas** |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.1.1 | Água, incluindo águas minerais naturais, tal como definidas na Directiva 2009/54/CE, águas de nascente e todas as outras águas engarrafadas ou embaladas |

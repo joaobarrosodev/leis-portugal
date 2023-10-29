@@ -190,6 +190,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 234 | Nisina | 10 |  | Unicamente Mascarpone |  |
 | E 260 | Ácido acético | *quantum satis* |  | Unicamente Mozzarella |  |
+| [▼M108](http://publications.europa.eu/resource/celex/32023R2086) |  |  |  |  |  |
+| E 267 | Vinagre tamponado | *quantum satis* |  | Unicamente *Mozzarella* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 270 | Ácido láctico | *quantum satis* |  | Unicamente Mozzarella |  |
 | E 330 | Ácido cítrico | *quantum satis* |  | Unicamente Mozzarella |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 2 000 | (1) (4) | Excepto Mozzarella |  |
@@ -228,7 +231,13 @@
 | E 235 | Natamicina | 1 mg/dm^2^ de superfície (ausente a 5 mm de profundidade) |  | Unicamente no tratamento externo de queijos de pasta dura, semidura e semimole não cortados |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 239 | Hexametilenotetramina | 25 mg/kg quantidade residual, expressa em formaldeído |  | Unicamente queijo Provolone |  |
-| E 251-252 | Nitratos | 150 | (30) | Unicamente queijo de pasta dura, semidura e semimole |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| E 251-252 | Nitratos | 150 | (30) | Unicamente queijo de pasta dura, semidura e semimole Período de aplicação: até 9 de outubro de 2026 |  |
+| E 251-252 | Nitratos | 75 | (30) (XA) (XB) | Unicamente queijo de pasta dura, semidura e semimole Período de aplicação: a partir de 9 de outubro de 2026 |  |
+| E 251-252 | Nitratos | 110 | (30) (XA) (XB) | Unicamente queijo tradicional sueco de pasta dura com olhos pequenos, proveniente de Gäsene, curado durante um período mínimo de 11 meses Período de aplicação: até 9 de outubro de 2027 |  |
+| E 251-252 | Nitratos | 110 | (30) (XA) (XB) | Unicamente queijo tradicional Cheddar sueco, proveniente de Kvibille, curado durante um período mínimo de 4 meses Período de aplicação: até 9 de outubro de 2027 |  |
+| E 251-252 | Nitratos | 110 | (30) (XA) (XB) | Unicamente queijo tradicional sueco de pasta dura com olhos pequenos, proveniente de Falköping, curado durante um período mínimo de 12 meses Período de aplicação: até 9 de outubro de 2027 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 280-283 | Ácido propiónico – propionatos | *quantum satis* |  | Unicamente tratamento da superfície |  |
 | E 460 | Celulose em pó | *quantum satis* |  | Unicamente queijo curado em fatias ou ralado |  |
 | E 500(ii) | Hidrogenocarbonato de sódio | *quantum satis* |  | Unicamente queijo de leite coalhado |  |
@@ -249,6 +258,9 @@
 | (83): Teor máximo para o alumínio proveniente de lacas de alumínio de [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 ácido carmínico, carmina**◄**: 3,2 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
 | (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| (XA): quantidade máxima que pode ser adicionada durante o processo de fabrico, expressa em iões NO3. |  |  |  |  |  |
+| (XB): nos casos em que a quantidade residual proveniente de todas as fontes para o produto pronto para comercialização exceder 35 mg/kg expressa em iões NO3 durante todo o prazo de conservação do produto, os operadores das empresas do setor alimentar devem investigar a razão desse excesso. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.7.3** | **Casca de queijo comestível** |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
@@ -276,9 +288,14 @@
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente queijos pré-embalados, em fatias; queijos em camadas e queijos com adição de géneros alimentícios |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| E 251-252 | Nitratos | 150 | (30) | Unicamente leite para queijo de pasta dura, semidura e semimole Período de aplicação: até 9 de outubro de 2026 |  |
+| E 251-252 | Nitratos | 75 | (30) (XA) (XB) | Unicamente leite para queijo de pasta dura, semidura e semimole Período de aplicação: a partir de 9 de outubro de 2026 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 251-252 | Nitratos | 150 | (30) | Unicamente leite para queijo de pasta dura, semidura e semimole |  |
 | E 260 | Ácido acético | *quantum satis* |  |  |  |
+| [▼M108](http://publications.europa.eu/resource/celex/32023R2086) |  |  |  |  |  |
+| E 267 | Vinagre tamponado | *quantum satis* |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 270 | Ácido láctico | *quantum satis* |  |  |  |
 | E 330 | Ácido cítrico | *quantum satis* |  |  |  |
 | E 460(ii) | Celulose em pó | *quantum satis* |  | Unicamente queijo ralado ou em fatias |  |
@@ -286,6 +303,10 @@
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (30): No leite para queijo ou teor equivalente no caso de ser adicionado após a remoção do soro lácteo e a adição de água |  |  |  |  |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| (XA): quantidade máxima que pode ser adicionada durante o processo de fabrico, expressa em iões NO3. |  |  |  |  |  |
+| (XB): nos casos em que a quantidade residual proveniente de todas as fontes para o produto pronto para comercialização exceder 35 mg/kg expressa em iões NO3 durante todo o prazo de conservação do produto, os operadores das empresas do setor alimentar devem investigar a razão desse excesso. |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.7.5** | **Queijos fundidos** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Unicamente queijos fundidos aromatizados |  |
@@ -348,8 +369,10 @@
 | E 234 | Nisina | 12,5 | (29) | Unicamente produtos curados e fundidos |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | E 235 | Natamicina | 1 mg/dm^2^ de superfície (ausente a 5 mm de profundidade) |  | Unicamente no tratamento externo de produtos à base de queijo de pasta dura, semidura e semimole não cortados |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| E 251-252 | Nitratos | 150 | (30) | Unicamente produtos de pasta dura, semidura e semimole Período de aplicação: até 9 de outubro de 2026 |  |
+| E 251-252 | Nitratos | 75 | (30) (XA) (XB) | Unicamente produtos de pasta dura, semidura e semimole Período de aplicação: a partir de até 9 de outubro de 2026 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 251-252 | Nitratos | 150 | (30) | Unicamente produtos de pasta dura, semidura e semimole |  |
 | E 280-283 | Ácido propiónico – propionatos | *quantum satis* |  | Unicamente no tratamento da superfície de produtos curados |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 2 000 | (1) (4) | Unicamente produtos não curados |  |
 | E 460 | Celulose em pó | *quantum satis* |  | Unicamente produtos curados e não curados em fatias ou ralados |  |
@@ -365,14 +388,20 @@
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (29): Esta substância pode encontrar-se naturalmente presente em alguns produtos como resultado dos processos de fermentação |  |  |  |  |  |
 | (30): No leite para queijo ou teor equivalente no caso de ser adicionado após a remoção do soro lácteo e a adição de água |  |  |  |  |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| (XA): quantidade máxima que pode ser adicionada durante o processo de fabrico, expressa em iões NO3. |  |  |  |  |  |
+| (XB): nos casos em que a quantidade residual proveniente de todas as fontes para o produto pronto para comercialização exceder 35 mg/kg expressa em iões NO3 durante todo o prazo de conservação do produto, os operadores das empresas do setor alimentar devem investigar a razão desse excesso. |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.8** | **Sucedâneos de produtos lácteos, incluindo branqueadores para bebidas** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente sucedâneos de queijo à base de proteínas |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | *quantum satis* | (1) (2) | Unicamente sucedâneos de queijo (apenas tratamento da superfície) |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| E 251-252 | Nitratos | 150 | (30) | Unicamente sucedâneos de queijo à base de produtos lácteos Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 75 | (30) (XA) (XB) | Unicamente sucedâneos de queijo à base de produtos lácteos Período de aplicação: a partir de 9 de outubro de 2025 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 251-252 | Nitratos | 150 | (30) | Unicamente sucedâneos de queijo à base de produtos lácteos |  |
 | E 280-283 | Ácido propiónico – propionatos | *quantum satis* |  | Unicamente sucedâneos de queijo (apenas tratamento da superfície) |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Unicamente sucedâneos de natas batidas |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 20 000 | (1) (4) | Unicamente sucedâneos de queijo fundido |  |
@@ -395,6 +424,9 @@
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (30): No leite para queijo ou teor equivalente no caso de ser adicionado após a remoção do soro lácteo e a adição de água |  |  |  |  |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| (XA): quantidade máxima que pode ser adicionada durante o processo de fabrico, expressa em iões NO3. |  |  |  |  |  |
+| (XB): nos casos em que a quantidade residual proveniente de todas as fontes para o produto pronto para comercialização exceder 35 mg/kg expressa em iões NO3 durante todo o prazo de conservação do produto, os operadores das empresas do setor alimentar devem investigar a razão desse excesso. |  |  |  |  |  |
 | [▼M65](http://publications.europa.eu/resource/celex/32016R0691) |  |  |  |  |  |
 | **01.9** | **Caseinatos alimentares** |  |  |  |  |
 | E 170 | Carbonato de cálcio | *quantum satis* |  |  |  |
@@ -477,7 +509,7 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  |  |  |
 | [▼M91](http://publications.europa.eu/resource/celex/32020R0355) |  |  |  |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/47dd9e29-5ee2-11ee-9220-01aa75ed71a1.0011.02/DOC_1#E0038), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/96f71a4d-82fc-11ee-99ba-01aa75ed71a1.0022.02/DOC_1#E0038), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 10 000 |  | Unicamente emulsões gordas para panificação |  |
 | E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos | 5 000 |  | Unicamente emulsões gordas para fritura |  |
@@ -767,6 +799,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 262 | Acetatos de sódio | *quantum satis* |  |  |  |
 | E 263 | Acetato de cálcio | *quantum satis* |  |  |  |
+| [▼M108](http://publications.europa.eu/resource/celex/32023R2086) |  |  |  |  |  |
+| E 267 | Vinagre tamponado | *quantum satis* |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 270 | Ácido láctico | *quantum satis* |  |  |  |
 | E 296 | Ácido málico | *quantum satis* |  |  |  |
 | E 300 | Ácido ascórbico | *quantum satis* |  |  |  |
@@ -1752,6 +1787,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **06.4** | **Massas alimentícias** |  |  |  |  |
 | **06.4.1** | **Massas alimentícias frescas** |  |  |  |  |
+| [▼M108](http://publications.europa.eu/resource/celex/32023R2086) |  |  |  |  |  |
+| E 267 | Vinagre tamponado | *quantum satis* |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 270 | Ácido láctico | *quantum satis* |  |  |  |
 | E 300 | Ácido ascórbico | *quantum satis* |  |  |  |
 | E 301 | Ascorbato de sódio | *quantum satis* |  |  |  |
@@ -1763,6 +1801,9 @@
 | **06.4.2** | **Massas alimentícias secas** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Unicamente massas alimentícias isentas de glúten e/ou destinadas a dietas hipoproteicas, em conformidade com a Directiva 2009/39/CE |  |
 | **06.4.3** | **Massas alimentícias frescas pré-cozinhadas** |  |  |  |  |
+| [▼M108](http://publications.europa.eu/resource/celex/32023R2086) |  |  |  |  |  |
+| E 267 | Vinagre tamponado | *quantum satis* |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 270 | Ácido láctico | *quantum satis* |  |  |  |
 | E 300 | Ácido ascórbico | *quantum satis* |  |  |  |
 | E 301 | Ascorbato de sódio | *quantum satis* |  |  |  |
@@ -1776,6 +1817,8 @@
 | Grupo I | Aditivos |  |  | Exceto *gnocchi* de batata frescos refrigerados |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) |  |  |
+| [▼M108](http://publications.europa.eu/resource/celex/32023R2086) |  |  |  |  |  |
+| E 267 | Vinagre tamponado | *quantum satis* |  | Unicamente *gnocchi* de batata frescos refrigerados |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | E 270 | Ácido láctico | quantum satis |  | Unicamente *gnocchi* de batata frescos refrigerados |  |
 | E 304 | Ésteres de ácidos gordos do ácido ascórbico | quantum satis |  | Unicamente *gnocchi* de batata frescos refrigerados |  |
@@ -1891,6 +1934,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 262 | Acetatos de sódio | *quantum satis* |  |  |  |
 | E 263 | Acetato de cálcio | *quantum satis* |  |  |  |
+| [▼M108](http://publications.europa.eu/resource/celex/32023R2086) |  |  |  |  |  |
+| E 267 | Vinagre tamponado | *quantum satis* |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 270 | Ácido láctico | *quantum satis* |  |  |  |
 | E 300 | Ácido ascórbico | *quantum satis* |  |  |  |
 | E 301 | Ascorbato de sódio | *quantum satis* |  |  |  |
@@ -1912,6 +1958,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 262 | Acetatos de sódio | *quantum satis* |  | Unicamente *friss búzakenyér, fehér és félbarna kenyerek* |  |
 | E 263 | Acetato de cálcio | *quantum satis* |  | Unicamente *friss búzakenyér, fehér és félbarna kenyerek* |  |
+| [▼M108](http://publications.europa.eu/resource/celex/32023R2086) |  |  |  |  |  |
+| E 267 | Vinagre tamponado | *quantum satis* |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 270 | Ácido láctico | *quantum satis* |  | Unicamente *friss búzakenyér, fehér és félbarna kenyerek* |  |
 | E 300 | Ácido ascórbico | *quantum satis* |  |  |  |
 | E 301 | Ascorbato de sódio | *quantum satis* |  | Unicamente *friss búzakenyér, fehér és félbarna kenyerek* |  |
@@ -2039,8 +2088,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 450 | (1) (3) | Unicamente *breakfast sausages; burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 450 | (1) (3) | Unicamente salsicha fresca, *longaniza fresca, butifarra fresca* |  |
-| [▼M68](http://publications.europa.eu/resource/celex/32017R0839) |  |  |  |  |  |
-| E 249-250 | Nitritos | 150 | (7) | Unicamente *lomo de cerdo adobado, pincho moruno, careta de cerdo adobada, costilla de cerdo adobada, Kasseler, Bräte, Surfleisch, toorvorst, šašlõkk, ahjupraad, kiełbasa surowa biała, kiełbasa surowa metka, tatar wołowy (danie tatarskie) and golonka peklowana* |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| E 249-250 | Nitritos | 150 | (7) | Unicamente *lomo de cerdo adobado, pincho moruno, careta de cerdo adobada, costilla de cerdo adobada, Kasseler, Bräte, Surfleisch, toorvorst, šašlõkk, ahjupraad, kiełbasa surowa biała, kiełbasa surowa metka, tatar wołowy (danie tatarskie)* e *golonka peklowana* Período de aplicação: até 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 80 | (XC) (XD) | Unicamente *lomo de cerdo adobado, pincho moruno, careta de cerdo adobada, costilla de cerdo adobada, Kasseler, Bräte, Surfleisch, toorvorst, šašlõkk, ahjupraad, kiełbasa surowa biała, kiełbasa surowa metka, tatar wołowy (danie tatarskie)* e *golonka peklowana* Período de aplicação: a partir de 9 de outubro de 2025 |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | E 260 | Ácido acético | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
@@ -2049,6 +2099,9 @@
 | E 262 | Acetatos de sódio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | E 263 | Acetato de cálcio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| [▼M108](http://publications.europa.eu/resource/celex/32023R2086) |  |  |  |  |  |
+| E 267 | Vinagre tamponado | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | E 270 | Ácido láctico | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | E 300 | Ácido ascórbico | *quantum satis* |  | Unicamente *gehakt*, preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
@@ -2093,6 +2146,9 @@
 | (66): Teor máximo para o alumínio proveniente de lacas de alumínio de [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 ácido carmínico, carmina**◄**: 1,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do presente regulamento, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
 | (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| (XC): quantidade máxima que pode ser adicionada durante o processo de fabrico, expressa em iões NO2. |  |  |  |  |  |
+| (XD): a quantidade residual máxima proveniente de todas as fontes para o produto pronto para comercialização durante todo o prazo de conservação do produto não pode exceder 45 mg/kg, expressa em iões NO2. |  |  |  |  |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | **08.3** | **Produtos à base de carne** |  |  |  |  |
 | **08.3.1** | **Produtos à base de carne não submetidos a tratamento térmico** |  |  |  |  |
@@ -2129,8 +2185,12 @@
 | E 200-219 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos; *p*-hidroxibenzoatos | *quantum satis* | (1) (2) | Unicamente tratamento da superfície de produtos à base de carne secos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 235 | Natamicina | 1 | (8) | Unicamente tratamento da superfície de enchidos curados e secos |  |
-| E 249-250 | Nitritos | 150 | (7) |  |  |
-| E 251-252 | Nitratos | 150 | (7) |  |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| E 249-250 | Nitritos | 150 | (7) | Período de aplicação: até 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 80 | (XC) (XD) | Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 150 | (7) | Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 90 | (XA) (XE) | Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 110 | (XA) (XF) | Unicamente primeiros cortes grandes de toucinho e enchidos secos sem adição de nitritos Período de aplicação: a partir de 9 de outubro de 2025 |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) ————— |  |  |  |  |  |
 | [▼M82](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
 | E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) (13) | Unicamente carne desidratada |  |
@@ -2161,6 +2221,12 @@
 | (66): Teor máximo para o alumínio proveniente de lacas de alumínio de [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 ácido carmínico, carmina**◄**: 1,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do presente regulamento, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
 | (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| (XA): quantidade máxima que pode ser adicionada durante o processo de fabrico, expressa em iões NO3. |  |  |  |  |  |
+| (XC): quantidade máxima que pode ser adicionada durante o processo de fabrico, expressa em iões NO2. |  |  |  |  |  |
+| (XD): a quantidade residual máxima proveniente de todas as fontes para o produto pronto para comercialização durante todo o prazo de conservação do produto não pode exceder 45 mg/kg, expressa em iões NO2. |  |  |  |  |  |
+| (XE): nos casos em que a quantidade residual proveniente de todas as fontes para o produto pronto para comercialização exceder 90 mg/kg expressa em iões NO3 durante todo o prazo de conservação do produto, os operadores das empresas do setor alimentar devem investigar a razão desse excesso. |  |  |  |  |  |
+| (XF): nos casos em que a quantidade residual proveniente de todas as fontes para o produto pronto para comercialização exceder 110 mg/kg expressa em iões NO3 durante todo o prazo de conservação do produto, os operadores das empresas do setor alimentar devem investigar a razão desse excesso. |  |  |  |  |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | **08.3.2** | **Produtos à base carne submetidos a tratamento térmico** |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -2189,9 +2255,12 @@
 | E 235 | Natamicina | 1 | (8) | Unicamente tratamento da superfície de enchidos curados e secos |  |
 | [▼M41](http://publications.europa.eu/resource/celex/32014R0506) |  |  |  |  |  |
 | E 243 | Arginato de etil-lauroílo | 160 |  | Exceto enchidos emulsionados, enchidos fumados e pasta de fígado |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| E 249-250 | Nitritos | 100 | (7) (58) (59) | Unicamente produtos à base de carne esterilizados (Fo > 3,00) Período de aplicação: até 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 55 | (58) (59) (XC) (XG) | Unicamente produtos à base de carne esterilizados (Fo > 3,00) Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 150 | (7) (59) | Exceto produtos à base de carne esterilizados (Fo > 3,00) Período de aplicação: até 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 80 | (59) (XC) (XD) | Exceto produtos à base de carne esterilizados (Fo > 3,00) Período de aplicação: a partir de 9 de outubro de 2025 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 249-250 | Nitritos | 150 | (7) (59) | Excepto produtos à base de carne esterilizados (Fo > 3,00) |  |
-| E 249-250 | Nitritos | 100 | (7) (58) (59) | Unicamente produtos à base de carne esterilizados (Fo > 3,00) |  |
 | E 300 | Ácido ascórbico | *quantum satis* |  | Unicamente *foie gras, foie gras entier, blocs de foie gras, libamáj, libamáj egészben, libamáj tömbben* |  |
 | E 301 | Ascorbato de sódio | *quantum satis* |  | Unicamente *foie gras, foie gras entier, blocs de foie gras, libamáj, libamáj egészben, libamáj tömbben* |  |
 | E 315 | Ácido eritórbico | 500 | (9) | [**►C9**](http://publications.europa.eu/resource/celex/32011R1129R%2809%29) Unicamente produtos de salga e charcutaria e conservas de carne**◄** |  |
@@ -2232,6 +2301,10 @@
 | (66): Teor máximo para o alumínio proveniente de lacas de alumínio de [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 ácido carmínico, carmina**◄**: 1,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do presente regulamento, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
 | (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| (XC): quantidade máxima que pode ser adicionada durante o processo de fabrico, expressa em iões NO2. |  |  |  |  |  |
+| (XD): a quantidade residual máxima proveniente de todas as fontes para o produto pronto para comercialização durante todo o prazo de conservação do produto não pode exceder 45 mg/kg, expressa em iões NO2. |  |  |  |  |  |
+| (XG): a quantidade residual máxima proveniente de todas as fontes para o produto pronto para comercialização durante todo o prazo de conservação do produto não pode exceder 25 mg/kg, expressa em iões NO2. |  |  |  |  |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | **08.3.3** | **Invólucros, revestimentos e elementos decorativos para carne** |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -2281,67 +2354,117 @@
 | (89): A transferência para o produto final não deve exceder 250 mg/kg |  |  |  |  |  |
 | [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
 | (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| **08.3.4** | **Produtos à base de carne tradicionais e curados tradicionalmente, que beneficiam de disposições específicas no que se refere aos nitritos e nitratos** |  |  |  |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
-| **08.3.4** | **Produtos à base de carne curados tradicionalmente que beneficiam de disposições específicas no que se refere aos nitritos e nitratos** |  |  |  |  |
 | **08.3.4.1** | **Produtos tradicionais curados por imersão (produtos à base de carne curados por imersão numa solução de cura que contém nitritos e/ou nitratos, sal e outros componentes)** |  |  |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 249-250 | Nitritos | 175 | (39) | **Unicamente *Wiltshire bacon* e produtos semelhantes**: a carne é injectada com uma solução de cura seguida de cura por imersão durante 3 a 10 dias. A solução de salmoura para a imersão inclui também fermentos microbiológicos. |  |
-| E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *Wiltshire bacon* e produtos semelhantes**: a carne é injectada com uma solução de cura seguida de cura por imersão durante 3 a 10 dias. A solução de salmoura para a imersão inclui também fermentos microbiológicos. |  |
-| E 249-250 | Nitritos | 100 | (39) | **Unicamente *Wiltshire ham* e produtos semelhantes**: a carne é injectada com uma solução de cura seguida de cura por imersão durante 3 a 10 dias. A solução de salmoura para a imersão inclui também fermentos microbiológicos. |  |
-| E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *Wiltshire ham* e produtos semelhantes**: a carne é injectada com uma solução de cura seguida de cura por imersão durante 3 a 10 dias. A solução de salmoura para a imersão inclui também fermentos microbiológicos. |  |
-| E 249-250 | Nitritos | 175 | (39) | **Unicamente entremeada, entrecosto, chispe, orelheira e cabeça (salgados), toucinho fumado e produtos semelhantes**: curados por imersão durante 3 a 5 dias. O produto não é tratado termicamente e tem uma elevada actividade da água. |  |
-| E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente entremeada, entrecosto, chispe, orelheira e cabeça (salgados), toucinho fumado e produtos semelhantes**: curados por imersão durante 3 a 5 dias. O produto não é tratado termicamente e tem uma elevada actividade da água. |  |
-| E 249-250 | Nitritos | 50 | (39) | **Unicamente *cured tongue***: curada por imersão durante um mínimo de 4 dias e pré-cozida. |  |
-| E 251-252 | Nitratos | 10 | (39) (59) | **Unicamente *cured tongue***: curada por imersão durante um mínimo de 4 dias e pré-cozida. |  |
-| E 249-250 | Nitritos | 150 | (7) | **Unicamente *kylmâsavustettu poronliha/kallrökt renkött***: a carne é injectada com uma solução de cura seguida de cura por imersão. A duração da cura é de 14 a 21 dias, seguida de maturação por fumagem a frio durante 4 a 5 semanas. |  |
-| E 251-252 | Nitratos | 300 | (7) | **Unicamente *kylmâsavustettu poronliha/kallrökt renkött***: a carne é injectada com uma solução de cura seguida de cura por imersão. A duração da cura é de 14 a 21 dias, seguida de maturação por fumagem a frio durante 4 a 5 semanas. |  |
-| E 249-250 | Nitritos | 150 | (7) | **Unicamente *bacon, filet de bacon* e produtos semelhantes**: curados por imersão durante 4 a 5 dias a 5-7 °C, com um período de maturação normalmente de 24 a 40 horas a 22 °C, eventualmente fumados durante 24 horas a 20-25 °C e armazenados durante 3 a 6 semanas a 12-14 °C. |  |
-| E 251-252 | Nitratos | 250 | (7) (40) (59) | **Unicamente *bacon, filet de bacon* e produtos semelhantes**: curados por imersão durante 4 a 5 dias a 5-7 °C, com um período de maturação normalmente de 24 a 40 horas a 22 °C, eventualmente fumados durante 24 horas a 20-25 °C e armazenados durante 3 a 6 semanas a 12-14 °C. |  |
-| E 249-250 | Nitritos | 50 | (39) | **Unicamente *rohschinken,*** *nassgepökelt* e produtos semelhantes: tempo de cura de aproximadamente 2 dias/kg, em função da forma e do peso das peças de carne, seguido de estabilização/maturação. |  |
-| E 251-252 | Nitratos | 250 | (39) | **Unicamente *rohschinken, nassgepökelt* e produtos semelhantes**: tempo de cura de aproximadamente 2 dias/kg, em função da forma e do peso das peças de carne, seguido de estabilização/maturação. |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| E 249-250 | Nitritos | 30 | (XH) | Unicamente produtos curados tradicionalmente Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 175 | (39) | **Unicamente *Wiltshire bacon* e produtos semelhantes**: a carne é injetada com uma solução de cura seguida de cura por imersão durante 3 a 10 dias. A solução de salmoura para a imersão inclui também fermentos microbiológicos Período de aplicação: até 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 105 | (XH) | **Unicamente *Wiltshire bacon* e produtos semelhantes**: a carne é injetada com uma solução de cura seguida de cura por imersão durante 3 a 10 dias. A solução de salmoura para a imersão inclui também fermentos microbiológicos Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *Wiltshire bacon* e produtos semelhantes**: a carne é injetada com uma solução de cura seguida de cura por imersão durante 3 a 10 dias. A solução de salmoura para a imersão inclui também fermentos microbiológicos Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 150 | (59) (XI) | **Unicamente *Wiltshire bacon* e produtos semelhantes**: a carne é injetada com uma solução de cura seguida de cura por imersão durante 3 a 10 dias. A solução de salmoura para a imersão inclui também fermentos microbiológicos Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 100 | (39) | **Unicamente *Wiltshire ham* e produtos semelhantes**: a carne é injetada com uma solução de cura seguida de cura por imersão durante 3 a 10 dias. A solução de salmoura para a imersão inclui também fermentos microbiológicos Período de aplicação: até 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 65 | (XH) | **Unicamente *Wiltshire ham* e produtos semelhantes**: a carne é injetada com uma solução de cura seguida de cura por imersão durante 3 a 10 dias. A solução de salmoura para a imersão inclui também fermentos microbiológicos Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *Wiltshire ham* e produtos semelhantes**: a carne é injetada com uma solução de cura seguida de cura por imersão durante 3 a 10 dias. A solução de salmoura para a imersão inclui também fermentos microbiológicos Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 150 | (59) (XI) | **Unicamente *Wiltshire ham* e produtos semelhantes**: a carne é injetada com uma solução de cura seguida de cura por imersão durante 3 a 10 dias. A solução de salmoura para a imersão inclui também fermentos microbiológicos Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 175 | (39) | **Unicamente entremeada, entrecosto, chispe, orelheira e cabeça (salgados), toucinho fumado e produtos semelhantes**: curados por imersão durante 3 a 5 dias. O produto não é tratado termicamente e tem uma elevada atividade da água Período de aplicação: até 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 105 | (XH) | **Unicamente entremeada, entrecosto, chispe, orelheira e cabeça (salgados), toucinho fumado e produtos semelhantes**: curados por imersão durante 3 a 5 dias. O produto não é tratado termicamente e tem uma elevada atividade da água Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente entremeada, entrecosto, chispe, orelheira e cabeça (salgados), toucinho fumado e produtos semelhantes**: curados por imersão durante 3 a 5 dias. O produto não é tratado termicamente e tem uma elevada atividade da água Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 150 | (59) (XI) | **Unicamente entremeada, entrecosto, chispe, orelheira e cabeça (salgados), toucinho fumado e produtos semelhantes**: curados por imersão durante 3 a 5 dias. O produto não é tratado termicamente e tem uma elevada atividade da água Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 50 | (39) | **Unicamente *cured tongue***: curada por imersão durante um mínimo de 4 dias e pré-cozida Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 10 | (39) (59) | **Unicamente *cured tongue***: curada por imersão durante um mínimo de 4 dias e pré-cozida Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 7 | (59) (XI) | **Unicamente *cured tongue***: curada por imersão durante um mínimo de 4 dias e pré-cozida Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 150 | (7) | **Unicamente *kylmâsavustettu poronliha/kallrökt renkött***: A carne é injetada com uma solução de cura seguida de cura por imersão. A duração da cura é de 14 a 21 dias, seguida de maturação por fumagem a frio durante 4 a 5 semanas Período de aplicação: até 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 100 | (XC) (XJ) | **Unicamente *kylmâsavustettu poronliha/kallrökt renkött***: A carne é injetada com uma solução de cura seguida de cura por imersão. A duração da cura é de 14 a 21 dias, seguida de maturação por fumagem a frio durante 4 a 5 semanas Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 300 | (7) | **Unicamente *kylmâsavustettu poronliha/kallrökt renkött***: A carne é injetada com uma solução de cura seguida de cura por imersão. A duração da cura é de 14 a 21 dias, seguida de maturação por fumagem a frio durante 4 a 5 semanas Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 180 | (XA) (XK) | **Unicamente *kylmâsavustettu poronliha/kallrökt renkött***: A carne é injetada com uma solução de cura seguida de cura por imersão. A duração da cura é de 14 a 21 dias, seguida de maturação por fumagem a frio durante 4 a 5 semanas Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 150 | (7) | **Unicamente *bacon, filet de bacon* e produtos semelhantes**: curados por imersão durante 4 a 5 dias a 5-7 °C, com um período de maturação normalmente de 24 a 40 horas a 22 °C, eventualmente fumados durante 24 horas a 20-25 °C e armazenados durante 3 a 6 semanas a 12-14 °C Período de aplicação: até 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 100 | (XC) (XJ) | **Unicamente *bacon, filet de bacon* e produtos semelhantes**: curados por imersão durante 4 a 5 dias a 5-7 °C, com um período de maturação normalmente de 24 a 40 horas a 22 °C, eventualmente fumados durante 24 horas a 20-25 °C e armazenados durante 3 a 6 semanas a 12-14 °C Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 250 | (7) (40) (59) | **Unicamente *bacon, filet de bacon* e produtos semelhantes**: curados por imersão durante 4 a 5 dias a 5-7 °C, com um período de maturação normalmente de 24 a 40 horas a 22 °C, eventualmente fumados durante 24 horas a 20-25 °C e armazenados durante 3 a 6 semanas a 12-14 °C Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 180 | (40) (59) (XA) (XK) | **Unicamente *bacon, filet de bacon* e produtos semelhantes**: curados por imersão durante 4 a 5 dias a 5-7 °C, com um período de maturação normalmente de 24 a 40 horas a 22 °C, eventualmente fumados durante 24 horas a 20-25 °C e armazenados durante 3 a 6 semanas a 12-14 °C Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 50 | (39) | **Unicamente *rohschinken, nassgepökelt* e produtos semelhantes**: tempo de cura de aproximadamente 2 dias/kg, em função da forma e do peso das peças de carne, seguido de estabilização/maturação Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 250 | (39) | **Unicamente *rohschinken, nassgepökelt* e produtos semelhantes**: tempo de cura de aproximadamente 2 dias/kg, em função da forma e do peso das peças de carne, seguido de estabilização/maturação Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 150 | (XI) | **Unicamente *rohschinken, nassgepökelt* e produtos semelhantes**: tempo de cura de aproximadamente 2 dias/kg, em função da forma e do peso das peças de carne, seguido de estabilização/maturação Período de aplicação: a partir de 9 de outubro de 2025 |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | (7): Quantidade máxima adicionada, expressa em NaNO2 ou NaNO3 |  |  |  |  |  |
 | (39): Quantidade residual máxima, teor de resíduos no final do processo de fabrico, expressa em NaNO2 ou NaNO3 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (40): Sem nitritos adicionados |  |  |  |  |  |
 | (59): Alguns produtos à base de carne tratados termicamente podem conter nitratos que resultam da conversão natural dos nitritos em nitratos num ambiente de baixa acidez |  |  |  |  |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| (XA): quantidade máxima que pode ser adicionada durante o processo de fabrico, expressa em iões NO3. |  |  |  |  |  |
+| (XC): quantidade máxima que pode ser adicionada durante o processo de fabrico, expressa em iões NO2. |  |  |  |  |  |
+| (XH): quantidade residual máxima proveniente de todas as fontes para o produto pronto para comercialização expressa em iões NO2, durante todo o prazo de conservação do produto. |  |  |  |  |  |
+| (XI): quantidade residual máxima proveniente de todas as fontes para o produto pronto para comercialização, expressa em iões NO3, durante todo o prazo de conservação do produto. |  |  |  |  |  |
+| (XJ): a quantidade residual máxima proveniente de todas as fontes para o produto pronto para comercialização não pode exceder 50 mg/kg, expressa em iões NO2, durante todo o prazo de conservação do produto. |  |  |  |  |  |
+| (XK): nos casos em que a quantidade residual proveniente de todas as fontes para o produto pronto para comercialização exceder 95 mg/kg expressa em iões NO3 durante todo o prazo de conservação do produto, os operadores das empresas do setor alimentar devem investigar a razão desse excesso. |  |  |  |  |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | **08.3.4.2** | **Produtos tradicionais curados a seco (processo de cura a seco que consiste na aplicação a seco de uma mistura de cura que contém nitritos e/ou nitratos, sal e outros componentes na superfície da carne, seguida de um período de estabilização/maturação)** |  |  |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 249-250 | Nitritos | 175 | (39) | **Unicamente *dry cured bacon* e produtos semelhantes**: cura a seco seguida de maturação durante, pelo menos, 4 dias. |  |
-| E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *dry cured bacon* e produtos semelhantes**: cura a seco seguida de maturação durante, pelo menos, 4 dias. |  |
-| E 249-250 | Nitritos | 100 | (39) | **Unicamente *dry cured ham* e produtos semelhantes**: cura a seco seguida de maturação durante, pelo menos, 4 dias. |  |
-| E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *dry cured ham* e produtos semelhantes**: cura a seco seguida de maturação durante, pelo menos, 4 dias. |  |
-| E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *jamón curado, paleta curada, lomo embuchado, cecina* e produtos semelhantes**: cura a seco seguida de um período de estabilização de, pelo menos, 10 dias e de um período de maturação superior a 45 dias. |  |
-| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
-| E 249-250 | Nitritos | 100 | (39) | **Unicamente presunto, presunto da pá e paio do lombo e produtos semelhantes**: cura a seco durante 10 a 15 dias, seguida de um período de estabilização de 30 a 45 dias e de um período de maturação de, pelo menos, 2 meses; ***jamón curado, paleta curada, lomo embuchado*** **e** ***cecina*** **e produtos semelhantes**: cura a seco seguida de um período de estabilização de, pelo menos, 10 dias e de um período de maturação superior a 45 dias |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente presunto, presunto da pá, paio do lombo e produtos semelhantes**: cura a seco durante 10 a 15 dias, seguida de um período de estabilização de 30 a 45 dias e de um período de maturação de, pelo menos, 2 meses. |  |
-| E 251-252 | Nitratos | 250 | (39) (40) (59) | **Unicamente *jambon sec, jambon sel sec* e outros produtos curados e secos semelhantes**: cura a seco durante 3 dias + 1 dia/kg seguida de um período de uma semana pós-salga e de um período de maturação de 45 dias a 18 meses. |  |
-| E 249-250 | Nitritos | 50 | (39) | **Unicamente *rohschinken, trockengepökelt* e produtos semelhantes**: período de cura de aproximadamente 10 a 14 dias, em função da forma e do peso das peças de carne, seguido de estabilização/maturação. |  |
-| E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *rohschinken, trockengepökelt* e produtos semelhantes**: período de cura de aproximadamente 10 a 14 dias, em função da forma e do peso das peças de carne, seguido de estabilização/maturação. |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| E 249-250 | Nitritos | 30 | (XH) | Unicamente produtos curados tradicionalmente Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 175 | (39) | **Unicamente *dry cured bacon* e produtos semelhantes**: cura a seco seguida de maturação durante, pelo menos, 4 dias Período de aplicação: até 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 105 | (XH) | **Unicamente *dry cured bacon* e produtos semelhantes**: cura a seco seguida de maturação durante, pelo menos, 4 dias Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *dry cured bacon* e produtos semelhantes**: cura a seco seguida de maturação durante, pelo menos, 4 dias Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 150 | (59) (XI) | **Unicamente *dry cured bacon* e produtos semelhantes**: cura a seco seguida de maturação durante, pelo menos, 4 dias Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 100 | (39) | **Unicamente *dry cured ham* e produtos semelhantes**: cura a seco seguida de maturação durante, pelo menos, 4 dias Período de aplicação: até 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 65 | (XH) | **Unicamente *dry cured ham* e produtos semelhantes**: cura a seco seguida de maturação durante, pelo menos, 4 dias Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *dry cured ham* e produtos semelhantes**: cura a seco seguida de maturação durante, pelo menos, 4 dias Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 150 | (59) (XI) | **Unicamente *dry cured ham* e produtos semelhantes**: cura a seco seguida de maturação durante, pelo menos, 4 dias Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 100 | (39) | **Unicamente *jamón curado, paleta curada, lomo embuchado, cecina* e produtos semelhantes**: cura a seco seguida de um período de estabilização de, pelo menos, 10 dias e de um período de maturação superior a 45 dias Período de aplicação: até 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 65 | (XH) | **Unicamente *jamón curado, paleta curada, lomo embuchado, cecina* e produtos semelhantes**: cura a seco seguida de um período de estabilização de, pelo menos, 10 dias e de um período de maturação superior a 45 dias Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *jamón curado, paleta curada, lomo embuchado, cecina* e produtos semelhantes**: cura a seco seguida de um período de estabilização de, pelo menos, 10 dias e de um período de maturação superior a 45 dias Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 150 | (59) (XI) | **Unicamente *jamón curado, paleta curada, lomo embuchado, cecina* e produtos semelhantes**: cura a seco seguida de um período de estabilização de, pelo menos, 10 dias e de um período de maturação superior a 45 dias Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 100 | (39) | **Unicamente presunto, presunto da pá, paio do lombo e produtos semelhantes**: cura a seco durante 10 a 15 dias, seguida de um período de estabilização de 30 a 45 dias e de um período de maturação de, pelo menos, 2 meses Período de aplicação: até 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 65 | (XH) | **Unicamente presunto, presunto da pá, paio do lombo e produtos semelhantes**: cura a seco durante 10 a 15 dias, seguida de um período de estabilização de 30 a 45 dias e de um período de maturação de, pelo menos, 2 meses Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente presunto, presunto da pá, paio do lombo e produtos semelhantes**: cura a seco durante 10 a 15 dias, seguida de um período de estabilização de 30 a 45 dias e de um período de maturação de, pelo menos, 2 meses Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 150 | (59) (XI) | **Unicamente presunto, presunto da pá, paio do lombo e produtos semelhantes**: cura a seco durante 10 a 15 dias, seguida de um período de estabilização de 30 a 45 dias e de um período de maturação de, pelo menos, 2 meses Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 50 | (39) | **Unicamente *rohschinken, trockengepökelt* e produtos semelhantes**: período de cura de aproximadamente 10 a 14 dias, em função da forma e do peso das peças de carne, seguido de estabilização/maturação Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *rohschinken, trockengepökelt* e produtos semelhantes**: período de cura de aproximadamente 10 a 14 dias, em função da forma e do peso das peças de carne, seguido de estabilização/maturação Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 150 | (59) (XI) | **Unicamente *rohschinken, trockengepökelt* e produtos semelhantes**: período de cura de aproximadamente 10 a 14 dias, em função da forma e do peso das peças de carne, seguido de estabilização/maturação Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 250 | (39) (40) (59) | **Unicamente *jambon sec, jambon sel sec* e outros produtos curados e secos semelhantes**: cura a seco durante 3 dias + 1 dia/kg seguida de um período de uma semana pós-salga e de um período de maturação de 45 dias a 18 meses Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 150 | (40) (59) (XI) | **Unicamente *jambon sec, jambon sel sec* e outros produtos curados e secos semelhantes**: cura a seco durante 3 dias + 1 dia/kg seguida de um período de uma semana pós-salga e de um período de maturação de 45 dias a 18 meses Período de aplicação: a partir de 9 de outubro de 2025 |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | (39): Quantidade residual máxima, teor de resíduos no final do processo de fabrico, expressa em NaNO2 ou NaNO3 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (40): Sem nitritos adicionados |  |  |  |  |  |
 | (59): Alguns produtos à base de carne tratados termicamente podem conter nitratos que resultam da conversão natural dos nitritos em nitratos num ambiente de baixa acidez. |  |  |  |  |  |
-| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
-| **08.3.4.3** | **Outros produtos tradicionais curados (processos de cura por imersão e cura a seco utilizados em combinação ou quando esteja incluído nitrito e/ou nitrato num produto composto, ou quando a solução de cura for injetada no produto antes da cozedura)** |  |  |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 249-250 | Nitritos | 50 | (39) | **Unicamente *rohschinken, trocken-/nassgepökelt* e produtos semelhantes**: processos de cura por imersão e cura a seco utilizados em combinação (sem injecção da solução de cura). Período de cura de aproximadamente 14 a 35 dias, em função da forma e do peso das peças de carne, seguido de estabilização/maturação. |  |
-| E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *rohschinken, trocken-/nassgepökelt* e produtos semelhantes**: processos de cura por imersão e cura a seco utilizados em combinação (sem injecção da solução de cura). Período de cura de aproximadamente 14 a 35 dias, em função da forma e do peso das peças de carne, seguido de estabilização/maturação. |  |
-| E 249-250 | Nitritos | 50 | (39) | **Unicamente *jellied veal and brisket***: injecção de solução de cura seguida, após um mínimo de 2 dias, de cozedura em água a ferver durante 3 horas, no máximo. |  |
-| E 251-252 | Nitratos | 10 | (39) (59) | **Unicamente *jellied veal and brisket***: injecção de solução de cura seguida, após um mínimo de 2 dias, de cozedura em água a ferver durante 3 horas, no máximo. |  |
-| E 251-252 | Nitratos | 300 | (40) (7) | **Unicamente *rohwürste (salami* e *kantwurst)***: o produto tem um período mínimo de maturação de 4 semanas e um rácio água/proteínas inferior a 1,7. |  |
-| E 251-252 | Nitratos | 250 | (40) (7) (59) | **Unicamente *salchichón y chorizo tradicionales de larga curación* e produtos semelhantes**: período de maturação de, pelo menos, 30 dias. |  |
-| E 249-250 | Nitritos | 180 | (7) | **Unicamente *vysočina, selský salám, turistický trvanlivý salám, poličan, herkules, lovecký salám, dunjaská klobása, paprikás* e produtos semelhantes**: produto seco cozido a 70 °C e submetido seguidamente a um processo de secagem e fumagem durante 8 a 12 dias. Produto fermentado submetido a um processo de fermentação em três fases durante 14 a 30 dias, seguido de fumagem. |  |
-| E 251-252 | Nitratos | 250 | (40) (7) (59) | **Unicamente *saucissons secs* e produtos semelhantes**: salsichão cru fermentado seco sem adição de nitritos. O produto é fermentado a temperaturas da ordem de 18-22 °C ou inferiores (10-12 °C) e tem depois um período mínimo de maturação de 3 semanas. O produto tem um rácio água/proteínas inferior a 1,7. |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| (XH): quantidade residual máxima proveniente de todas as fontes para o produto pronto para comercialização expressa em iões NO2, durante todo o prazo de conservação do produto. |  |  |  |  |  |
+| (XI): quantidade residual máxima proveniente de todas as fontes para o produto pronto para comercialização, expressa em iões NO3, durante todo o prazo de conservação do produto |  |  |  |  |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| **08.3.4.3** | **Outros produtos tradicionais e curados tradicionalmente (incluindo processos de cura por imersão e cura a seco utilizados em combinação ou quando esteja incluído nitrito e/ou nitrato num produto composto, ou quando a solução de cura for injetada no produto antes da cozedura)** |  |  |  |  |
+| E 249-250 | Nitritos | 30 | (XH) | Unicamente produtos curados tradicionalmente Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 50 | (39) | **Unicamente *rohschinken, trocken-/nassgepökelt* e produtos semelhantes**: processos de cura por imersão e cura a seco utilizados em combinação (sem injeção da solução de cura). Período de cura de aproximadamente 14 a 35 dias, em função da forma e do peso das peças de carne, seguido de estabilização/maturação Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *rohschinken, trocken-/nassgepökelt* e produtos semelhantes**: processos de cura por imersão e cura a seco utilizados em combinação (sem injeção da solução de cura). Período de cura de aproximadamente 14 a 35 dias, em função da forma e do peso das peças de carne, seguido de estabilização/maturação Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 150 | (59) (XI) | **Unicamente *rohschinken, trocken-/nassgepökelt* e produtos semelhantes**: processos de cura por imersão e cura a seco utilizados em combinação (sem injeção da solução de cura). Período de cura de aproximadamente 14 a 35 dias, em função da forma e do peso das peças de carne, seguido de estabilização/maturação Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 50 | (39) | **Unicamente *jellied veal and brisket***: injeção de solução de cura seguida, após um mínimo de 2 dias, de cozedura em água a ferver durante 3 horas, no máximo Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 10 | (39) (59) | **Unicamente *jellied veal and brisket***: injeção de solução de cura seguida, após um mínimo de 2 dias, de cozedura em água a ferver durante 3 horas, no máximo Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 7 | (59) (XI) | **Unicamente *jellied veal and brisket***: injeção de solução de cura seguida, após um mínimo de 2 dias, de cozedura em água a ferver durante 3 horas, no máximo Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 300 | (40) (7) | **Unicamente *rohwürste (salami* e *kantwurst)***: o produto tem um período mínimo de maturação de 4 semanas e um rácio água/proteínas inferior a 1,7 Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 180 | (40) (XA) (XK) | **Unicamente *rohwürste (salami* e *kantwurst)***: o produto tem um período mínimo de maturação de 4 semanas e um rácio água/proteínas inferior a 1,7 Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 250 | (40) (7) (59) | **Unicamente *salchichón y chorizo tradicionales de larga curación* e produtos semelhantes**: período de maturação de, pelo menos, 30 dias Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 180 | (40) (59) (XA) (XK) | **Unicamente *salchichón y chorizo tradicionales de larga curación* e produtos semelhantes**: período de maturação de, pelo menos, 30 dias Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 180 | (7) | **Unicamente *vysočina, selský salám, turistický trvanlivý salám, poličan, herkules, lovecký salám, dunjaská klobása, paprikáš* e produtos semelhantes**: produto seco cozido a 70 °C e submetido seguidamente a um processo de secagem e fumagem durante 8 a 12 dias. Produto fermentado submetido a um processo de fermentação em três fases durante 14 a 30 dias, seguido de fumagem Período de aplicação: até 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 105 | (XC) (XJ) | **Unicamente *vysočina, selský salám, turistický trvanlivý salám, poličan, herkules, lovecký salám, dunjaská klobása, paprikáš* e produtos semelhantes**: produto seco cozido a 70 °C e submetido seguidamente a um processo de secagem e fumagem durante 8 a 12 dias. Produto fermentado submetido a um processo de fermentação em três fases durante 14 a 30 dias, seguido de fumagem Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 100 | (XC) (XJ) | **Unicamente *Svensk julskinka* e *Svensk leverpastej* e produtos semelhantes**: curados/não cozidos ou cozidos na sua embalagem para consumo Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 249-250 | Nitritos | 100 | (XC) (XJ) | **Unicamente *Mettwurst, Teewurst* e produtos semelhantes**: enchidos crus para barrar, macios, de cura de curta duração Período de aplicação: a partir de 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 250 | (40) (7) (59) | **Unicamente *saucissons secs* e produtos semelhantes**: salsichão cru fermentado seco sem adição de nitritos. O produto é fermentado a temperaturas da ordem de 18-22 °C ou inferiores (10-12 °C) e tem depois um período mínimo de maturação de 3 semanas. O produto tem um rácio água/proteínas inferior a 1,7 Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 180 | (40) (59) (XA) (XK) | **Unicamente *saucissons secs* e produtos semelhantes**: salsichão cru fermentado seco sem adição de nitritos. O produto é fermentado a temperaturas da ordem de 18-22 °C ou inferiores (10-12 °C) e tem depois um período mínimo de maturação de 3 semanas. O produto tem um rácio água/proteínas inferior a 1,7 Período de aplicação: a partir de 9 de outubro de 2025 |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | (7): Quantidade máxima adicionada, expressa em NaNO2 ou NaNO3 |  |  |  |  |  |
 | (39): Quantidade residual máxima, teor de resíduos no final do processo de fabrico, expressa em NaNO2 ou NaNO3 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (40): Sem nitritos adicionados |  |  |  |  |  |
 | (59): Alguns produtos à base de carne tratados termicamente podem conter nitratos que resultam da conversão natural dos nitritos em nitratos num ambiente de baixa acidez |  |  |  |  |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| (XA): quantidade máxima que pode ser adicionada durante o processo de fabrico, expressa em iões NO3. |  |  |  |  |  |
+| (XC): quantidade máxima que pode ser adicionada durante o processo de fabrico, expressa em iões NO2. |  |  |  |  |  |
+| (XH): quantidade residual máxima proveniente de todas as fontes para o produto pronto para comercialização expressa em iões NO2, durante todo o prazo de conservação do produto. |  |  |  |  |  |
+| (XI): quantidade residual máxima proveniente de todas as fontes para o produto pronto para comercialização, expressa em iões NO3, durante todo o prazo de conservação do produto. |  |  |  |  |  |
+| (XJ): a quantidade residual máxima proveniente de todas as fontes para o produto pronto para comercialização não pode exceder 50 mg/kg, expressa em iões NO2, durante todo o prazo de conservação do produto. |  |  |  |  |  |
+| (XK): nos casos em que a quantidade residual proveniente de todas as fontes para o produto pronto para comercialização exceder 95 mg/kg expressa em iões NO3 durante todo o prazo de conservação do produto, os operadores das empresas do setor alimentar devem investigar a razão desse excesso. |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **09** | **Peixe e produtos da pesca** |  |  |  |  |
 | **09.1** | **Peixe e produtos da pesca não transformados** |  |  |  |  |
 | **09.1.1** | **Peixe não transformado** |  |  |  |  |
@@ -2515,8 +2638,9 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) | Unicamente peixe seco salgado, da família Gadidae |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre — sulfitos | 270 | (3) (10) | Unicamente crustáceos cozidos das famílias Penaeidae, Solenoceridae e Aristaeidae, acima de 120 unidades por kg |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 251-252 | Nitratos | 500 |  | Unicamente conservas de arenque e espadilha em vinagre |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| E 251-252 | Nitratos | 500 |  | Unicamente conservas de arenque e espadilha em vinagre Período de aplicação: até 9 de outubro de 2025 |  |
+| E 251-252 | Nitratos | 270 | (XA) (XD) | Unicamente conservas de arenque e espadilha em vinagre Período de aplicação: a partir de 9 de outubro de 2025 |  |
 | [▼M103](http://publications.europa.eu/resource/celex/32022R1923) |  |  |  |  |  |
 | E 300 | Ácido ascórbico | 300 mg/kg | (96) | Unicamente atum |  |
 | E 301 | Ascorbato de sódio | 300 mg/kg | (96) | Unicamente atum |  |
@@ -2577,6 +2701,9 @@
 | (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M103](http://publications.europa.eu/resource/celex/32022R1923) |  |  |  |  |  |
 | (96): Os aditivos E 300, E 301 e E 302 são autorizados estremes ou em combinação; o teor máximo aplica-se à soma, expressa em ácido ascórbico |  |  |  |  |  |
+| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |  |  |  |  |
+| (XA): quantidade máxima que pode ser adicionada durante o processo de fabrico, expressa em iões NO3. |  |  |  |  |  |
+| (XD): a quantidade residual máxima proveniente de todas as fontes para o produto pronto para comercialização durante todo o prazo de conservação do produto não pode exceder 45 mg/kg, expressa em iões NO2. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **09.3** | **Ovas de peixe** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Unicamente ovas de peixe transformadas |  |

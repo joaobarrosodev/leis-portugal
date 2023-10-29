@@ -67,3 +67,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-03-22 | REGULAMENTO (UE) 2023/440 e mais 1 ato |
 | 2023-07-20 | REGULAMENTO (UE) 2023/1329 |
 | 2023-10-05 | M107 |
+| 2023-10-29 | REGULAMENTO (UE) 2023/2086 e mais 1 ato |
