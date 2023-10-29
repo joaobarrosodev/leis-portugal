@@ -20,10 +20,12 @@ b) Um representante do Instituto da Segurança Social, I. P. (ISS, I. P.);
 
 c) Um representante da Comissão para a Cidadania e a Igualdade de Género (CIG);
 
-d) Um representante do Alto Comissariado para as Migrações, I. P. (ACM, I. P.);
+d) Um representante da Agência para a Integração, Migrações e Asilo, I. P. (AIMA, I. P.);
 
 e) Um representante da Associação Nacional de Municípios Portugueses (ANMP).
 
 4 - A Comissão é coordenada pelos representantes do ISS, I. P., e do IHRU, I. P.
 
 5 - Para efeitos do disposto no número anterior, deve ser promovida a colaboração das entidades públicas das áreas setoriais consideradas relevantes em função da matéria, nomeadamente da Secretaria-Geral do Ministério da Administração Interna (SGMAI), atentas as situações a incluir nos termos do n.º 2 do artigo 6.º e do capítulo iv.
+
+> Alterado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

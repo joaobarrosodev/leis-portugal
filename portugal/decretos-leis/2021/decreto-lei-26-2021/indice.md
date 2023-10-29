@@ -53,3 +53,5 @@
 [Artigo 17.º — Dotação orçamental](artigo-0017.md)
 
 [Artigo 18.º — Entrada em vigor e vigência](artigo-0018.md)
+
+[Assinatura](assinatura.md)

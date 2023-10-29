@@ -6,7 +6,7 @@
 
 3 - Para efeitos de instrução do procedimento, as entidades beneficiárias são dispensadas de apresentar documentos ou informações que já se encontrem na posse de órgãos, serviços ou entidades da Administração Pública, utilizando-se, sempre que possível, a Plataforma de Interoperabilidade da Administração Pública (iAP).
 
-4 - A análise das candidaturas previstas no n.º 2 é suportada por parecer do ISS, I. P., sobre o respetivo enquadramento no Plano Nacional de Alojamento, a emitir por este no prazo de 30 dias, em articulação prévia com a CIG e o ACM, I. P., consoante a matéria, nos termos a protocolar entre estas entidades.
+4 - A análise das candidaturas previstas no n.º 2 é suportada por parecer do ISS, I. P., sobre o respetivo enquadramento no Plano Nacional de Alojamento, a emitir por este no prazo de 30 dias, em articulação prévia com a CIG e a AIMA, I. P., consoante a matéria, nos termos a protocolar entre estas entidades.
 
 5 - Excetua-se do disposto no número anterior as candidaturas apresentadas nos termos e para os efeitos do n.º 6 do artigo 8.º
 
@@ -21,3 +21,5 @@
 10 - Os alojamentos financiados ao abrigo do presente decreto-lei só podem ser desafetados do fim para que foram financiadas decorrido um período de 20 anos a contar da data da sua disponibilização.
 
 11 - Se, antes de decorrido o período referido no número anterior, o alojamento for desafetado do fim para que foi financiado, fica a entidade obrigada à devolução da totalidade das importâncias recebidas.
+
+> Alterado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
