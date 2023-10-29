@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Missão e atribuições
 
-1 - O IRN, I. P., tem por missão executar e acompanhar as políticas relativas aos serviços de registo, tendo em vista assegurar a prestação de serviços aos cidadãos e às empresas no âmbito da identificação civil e do registo civil, de nacionalidade, predial, comercial, de bens móveis e de pessoas coletivas, bem como assegurar a regulação, controlo e fiscalização da atividade notarial.
+1 - O IRN, I. P., tem por missão executar e acompanhar as políticas relativas aos serviços de identificação e registo, tendo em vista assegurar a prestação de serviços aos cidadãos e às empresas no âmbito da identificação civil, da concessão e emissão de passaportes, da nacionalidade, dos registos civil, predial, comercial, de bens móveis, de pessoas coletivas e do beneficiário efetivo e da emissão de certificado sucessório europeu:
 
 2 - São atribuições do IRN, I. P.:
 
@@ -10,7 +10,7 @@ b) Dirigir, coordenar, apoiar, avaliar e fiscalizar a atividade das conservatór
 
 c) Garantir a emissão, a substituição e o cancelamento do cartão de cidadão, bem como a emissão dos respetivos certificados;
 
-d) Assegurar a receção e confirmação dos elementos necessários para a concessão do passaporte comum e proceder à entrega do mesmo;
+d) Garantir a concessão, a emissão, a substituição e o cancelamento do passaporte comum, especial, de estrangeiros e temporário, bem como gerir e manter as respetivas bases de dados;
 
 e) Participar na execução de estudos tendentes à reorganização e modernização dos serviços de registo e articular com o Instituto de Gestão Financeira e Equipamentos da Justiça, I. P. (IGFEJ, I. P.), o desenvolvimento, funcionamento e evolução dos respetivos sistemas de informação;
 
@@ -31,5 +31,9 @@ l) Cooperar com entidades congéneres ou outras, nacionais ou estrangeiras, desi
 m) Regulamentar, controlar e fiscalizar a atividade notarial e os atos notariais e exercer a ação disciplinar sobre os notários, nos termos previstos na lei.
 
 n) Colaborar com as autoridades competentes na definição e na execução das políticas de prevenção e combate ao branqueamento de capitais e ao financiamento do terrorismo, bem como assegurar a disponibilização de informação sobre a identificação das pessoas singulares que detêm a propriedade e o controlo de pessoas coletivas e de centros de interesses coletivos sem personalidade jurídica, nos termos previstos na lei.
+
+o) Assegurar a receção e confirmação dos elementos necessários para a renovação das autorizações de residências e proceder à entrega das mesmas, com exceção dos pedidos formulados na Região Autónoma da Madeira.
+
+> Alterado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 19.º do/a [Lei n.º 89/2017 - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/lei/89-2017-108028571), em vigor a partir de 2017-11-19

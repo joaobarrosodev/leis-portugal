@@ -4,11 +4,11 @@
 
 2 - O conselho consultivo compreende as seguintes secções:
 
-a) Identificação civil, registo civil e nacionalidade;
+a) Identificação, documentação, registo civil e nacionalidade;
 
-b) Registo predial;
+b) Registo predial, comercial, de pessoas coletivas, de bens móveis e do beneficiário efetivo;
 
-c) Registo comercial e de bens móveis.
+c) (Revogada.)
 
 3 - O conselho consultivo é composto por:
 
@@ -21,3 +21,5 @@ b) Conservadores dos registos, em número não inferior a três por secção.
 5 - Podem, ainda, ser convidados a participar nas reuniões do conselho consultivo, sem direito a voto, inspetores, conservadores ou especialistas de reconhecido mérito.
 
 6 - Compete ao conselho consultivo pronunciar-se sobre todos os assuntos que lhe forem submetidos pelo membro do Governo responsável pela área da justiça ou pelo conselho diretivo do IRN, I. P.
+
+> Alterado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

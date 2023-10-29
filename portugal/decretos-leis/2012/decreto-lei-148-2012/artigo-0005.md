@@ -20,7 +20,7 @@ g) Decidir os processos de composição de nome, de recurso hierárquico de atos
 
 h) Distribuir ou redistribuir os pedidos efetuados num determinado serviço de registo a outros;
 
-i) Praticar atos de delegação de competências relativos à prática de atos e processos de registo;
+i) Praticar atos de delegação de competências relativos à prática de atos e processos de identificação e de registo, bem como de concessão, emissão e cancelamento de passaportes;
 
 j) Emitir instruções gerais com carácter vinculativo para os serviços desconcentrados;
 
@@ -29,3 +29,5 @@ k) Presidir ao Conselho do Notariado, quando para o efeito designado pelo membro
 3 - Consideram-se delegadas no presidente do conselho diretivo do IRN, I. P., as competências previstas nas alíneas a), d), f) e j) do número anterior.
 
 4 - O conselho diretivo pode delegar, com a faculdade de subdelegação, em um ou mais dos seus membros e nos dirigentes dos serviços as competências que lhe estejam atribuídas.
+
+> Alterado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
