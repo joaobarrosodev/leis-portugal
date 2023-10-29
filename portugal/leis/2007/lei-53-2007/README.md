@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-08-31 | Lei n.º 53/2007 |
 | 2022-05-11 | Lei n.º 73/2021 |
+| 2023-10-29 | Lei n.º 53/2023 |
