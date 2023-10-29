@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-03-16 | Portaria n.º 287/2007 |
+| 2023-10-29 | leis-portugal (ato por identificar) |
