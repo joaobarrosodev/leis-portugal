@@ -20,6 +20,8 @@ b) Relativamente às quais existam razões sérias para serem consideradas perig
 
 5 - Para efeitos do disposto na subalínea ii) da alínea a) e na alínea b) do n.º 1, considera-se crime grave de direito comum o crime punível com pena de prisão superior a 3 anos.
 
-6 - Compete ao Ministro da Administração Interna decidir da exclusão da protecção temporária, após parecer fundamentado do Serviço de Estrangeiros e Fronteiras.
+6 - Compete ao membro do governo responsável pela área das migrações decidir da exclusão da proteção temporária, após parecer fundamentado da Agência para a Integração, Migrações e Asilo, I. P. (AIMA, I. P.)
 
 7 - Da decisão proferida nos termos do número anterior cabe recurso nos termos do artigo 28.º
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

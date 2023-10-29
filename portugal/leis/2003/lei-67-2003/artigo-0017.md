@@ -16,10 +16,12 @@ c) Outros parentes próximos que vivessem em economia comum, como elementos da u
 
 5 - O reagrupamento familiar terá em consideração os interesses das crianças envolvidas.
 
-6 - As decisões relativas ao reagrupamento familiar são da competência do Ministro da Administração Interna, sob proposta da comissão interministerial referida no artigo 5.º
+6 - As decisões relativas ao reagrupamento familiar são da competência do membro do Governo responsável pela área das migrações, sob proposta da comissão interministerial referida no artigo 5.º
 
 7 - Aos familiares acolhidos em território nacional ao abrigo da protecção temporária serão concedidos títulos de protecção temporária, nos termos da presente lei.
 
 8 - A transferência de cidadãos protegidos para outro Estado de acolhimento, para efeitos de reagrupamento, determina o cancelamento dos títulos de protecção temporária em território nacional emitidos a seu favor e a extinção dos direitos atribuídos às pessoas em causa no âmbito do regime de protecção temporária em Portugal.
 
 9 - A pedido de um Estado membro serão fornecidas as informações relativas aos beneficiários de protecção temporária mencionadas no anexo II da presente lei que se revelem necessárias para o reagrupamento familiar.
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

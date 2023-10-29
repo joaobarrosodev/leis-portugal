@@ -76,4 +76,8 @@
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo I](anexo-i/anexo.md)
+
 [Anexo II](anexo-ii/anexo.md)
