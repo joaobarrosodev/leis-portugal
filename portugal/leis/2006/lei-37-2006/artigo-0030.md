@@ -8,6 +8,8 @@
 
 4 - Em caso de negligência, os limites mínimos e máximos das coimas previstas nos n.os 1 e 2 são reduzidos a metade.
 
-5 - A aplicação das coimas previstas no presente artigo é da competência do director-geral do Serviço de Estrangeiros e Fronteiras, que a pode delegar, nos termos da lei.
+5 - A aplicação das coimas previstas no presente artigo é da competência do conselho diretivo da AIMA, I. P., que a pode delegar, nos termos da lei.
 
-6 - O produto das coimas reverte em 60% para o Estado e em 40% para o Serviço de Estrangeiros e Fronteiras.
+6 - O produto das coimas reverte em 60 % para o Estado e em 40 % para a AIMA, I. P.
+
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

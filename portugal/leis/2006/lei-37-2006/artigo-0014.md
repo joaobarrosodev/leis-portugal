@@ -4,7 +4,7 @@
 
 2 - O registo a que se refere o número anterior é efectuado junto da câmara municipal da área de residência.
 
-3 - No acto de registo é emitido um certificado de registo, de modelo a aprovar por portaria do membro do Governo responsável pela área da administração interna, com o nome e o endereço do titular do direito de residência e a data do registo.
+3 - No ato de registo é emitido um certificado de registo, de modelo a aprovar por portaria dos membros do Governo responsáveis pelas áreas das migrações e da modernização administrativa, com o nome e o endereço do titular do direito de residência e a data do registo.
 
 4 - O certificado de registo a que se refere o número anterior é válido por cinco anos a contar da data da sua emissão ou para o período previsto de residência do cidadão da União, se este período for inferior a cinco anos.
 
@@ -21,3 +21,5 @@ c) Um certificado de registo do cidadão da União que acompanhem ou ao qual se 
 d) Prova documental de que se encontram a cargo para efeitos do disposto nas subalíneas iii) e iv) da alínea e) do artigo 2.º;
 
 e) Nos casos previstos no n.º 2 do artigo 3.º, um documento emitido pela autoridade competente do país de origem ou de proveniência, certificando que estão a cargo do cidadão da União ou que com ele vivem em comunhão de habitação, ou a prova da existência de motivos de saúde graves que exigem imperativamente a assistência pessoal pelo cidadão da União.
+
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29

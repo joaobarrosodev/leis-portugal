@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-08-09 | Lei n.º 37/2006 |
+| 2023-10-29 | Decreto-Lei n.º 41/2023 |
