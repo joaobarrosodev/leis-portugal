@@ -108,7 +108,7 @@
 
 #### Secção III — Unidades especializadas, de representação e de intervenção e reserva
 
-[Artigo 40.º — Unidade de Controlo Costeiro](artigo-0040.md)
+[Artigo 40.º — Unidade de Controlo Costeiro e de Fronteiras](artigo-0040.md)
 
 [Artigo 41.º — Unidade de Acção Fiscal](artigo-0041.md)
 
@@ -147,3 +147,5 @@
 [Artigo 54.º — Norma revogatória](artigo-0054.md)
 
 [Artigo 55.º — Entrada em vigor](artigo-0055.md)
+
+[Assinatura](assinatura.md)

@@ -28,11 +28,23 @@ m) Prevenir e detectar situações de tráfico e consumo de estupefacientes ou o
 
 n) Participar na fiscalização do uso e transporte de armas, munições e substâncias explosivas e equiparadas que não pertençam às demais forças e serviços de segurança ou às Forças Armadas, sem prejuízo das competências atribuídas a outras entidades;
 
-o) Participar, nos termos da lei e dos compromissos decorrentes de acordos, designadamente em operações internacionais de gestão civil de crises, de paz e humanitárias, no âmbito policial e de protecção civil, bem como em missões de cooperação policial internacional e no âmbito da União Europeia e na representação do País em organismos e instituições internacionais;
+o) Participar, nos termos da lei e dos compromissos decorrentes de acordos, tratados e convenções internacionais, na execução da política externa, designadamente em operações internacionais de gestão civil de crises, de paz e humanitárias, no âmbito policial e de protecção civil, bem como em missões de cooperação policial internacional e no âmbito da União Europeia e na representação do País em organismos e instituições internacionais;
 
 p) Contribuir para a formação e informação em matéria de segurança dos cidadãos;
 
-q) Prosseguir as demais atribuições que lhe forem cometidas por lei.
+q) Vigiar, fiscalizar e controlar as fronteiras marítimas, incluindo os terminais de cruzeiro, e as fronteiras terrestres, assim como a circulação de pessoas nos postos de fronteira autorizados;
+
+r) Atribuir vistos na fronteira, nos termos da lei, nas áreas da sua jurisdição;
+
+s) A execução do cumprimento das decisões prévias da entidade competente de afastamento coercivo e das decisões judiciais de expulsão de cidadãos estrangeiros a concretizar por via terrestre e marítima;
+
+t) Assegurar a execução de processos de readmissão, a concretizar por via terrestre e marítima;
+
+u) Assegurar a realização de controlos móveis e de operações conjuntas com serviços ou forças de segurança congéneres, nacionais ou estrangeiros, nas suas áreas de jurisdição;
+
+v) Gerir os centros de instalação temporária e os espaços equiparados nas suas áreas de jurisdição;
+
+x) Prosseguir as demais atribuições que lhe forem cometidas por lei.
 
 2 - Constituem, ainda, atribuições da Guarda:
 
@@ -57,3 +69,9 @@ i) Cumprir, no âmbito da execução da política de defesa nacional e em cooper
 j) Assegurar o ponto de contacto nacional para intercâmbio internacional de informações relativas aos fenómenos de criminalidade automóvel com repercussões transfronteiriças, sem prejuízo das competências atribuídas a outros órgãos de polícia criminal.
 
 > Nota: [Artigo 6.º, Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808) As alterações introduzidas no presente artigo produzem efeitos a partir da entrada em vigor do decreto-lei a que se refere a alínea a) do n.º 1 do art.º 3.º, da Lei n.º 73/2021, nos termos do art.º 14.º-A do mesmo diploma, aditado pela [Lei n.º 11/2022](https://data.dre.pt/eli/lei/11/2022/05/06/p/dre/pt/html).
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 53/2023 - Diário da República n.º 169/2023, Série I de 2023-08-31](https://diariodarepublica.pt/dr/detalhe/lei/53-2023-221100276), em vigor a partir de 2023-10-29
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808)
+
+> Retificado pelo/a [Declaração de Rectificação n.º 1-A/2008 - Diário da República n.º 3/2008, 1º Suplemento, Série I de 2008-01-04](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-a-2008-462823), em vigor a partir de 2007-12-06
