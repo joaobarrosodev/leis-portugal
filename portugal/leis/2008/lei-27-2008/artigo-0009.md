@@ -14,7 +14,7 @@ ii) Praticou crime doloso de direito comum punível com pena de prisão superior
 
 iii) Praticou atos contrários aos objetivos e princípios das Nações Unidas enunciados no preâmbulo e nos artigos 1.º e 2.º da Carta das Nações Unidas.
 
-d) Represente perigo ou fundada ameaça para a segurança interna ou externa ou para a ordem pública.
+d) Represente um perigo para a segurança do Estado-Membro em que se encontra.
 
 2 - Não pode beneficiar do estatuto de proteção subsidiária o estrangeiro ou apátrida quando:
 
@@ -27,5 +27,7 @@ c) Tiver cometido um ou mais crimes não abrangidos pela alínea c) do n.º 1 qu
 3 - (Revogado.)
 
 4 - São ainda consideradas, para efeitos da aplicação da alínea c) do n.º 1 e das alíneas a) e c) do n.º 2, as pessoas às quais seja aplicável o disposto nos artigos 26.º e 27.º do Código Penal.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 53/2023 - Diário da República n.º 169/2023, Série I de 2023-08-31](https://diariodarepublica.pt/dr/detalhe/lei/53-2023-221100276), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

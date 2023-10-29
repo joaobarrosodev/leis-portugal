@@ -28,11 +28,13 @@ a) Deveria ter sido ou possa ser excluído do direito de beneficiar do direito d
 
 b) Tenha deturpado ou omitido factos, incluindo a utilização de documentos falsos, decisivos para beneficiar do direito de asilo ou de proteção subsidiária;
 
-c) Representa um perigo para a segurança interna;
+c) Representa um perigo para a segurança do Estado-Membro em que se encontra;
 
 d) Tendo sido condenado por sentença transitada em julgado por crime doloso de direito comum punível com pena de prisão superior a três anos, represente um perigo para a segurança interna ou para a ordem pública.
 
 6 - Para efeitos de audiência prévia, a AIMA, I. P., notifica o beneficiário do projeto de decisão, o qual se pode pronunciar no prazo de oito dias.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 53/2023 - Diário da República n.º 169/2023, Série I de 2023-08-31](https://diariodarepublica.pt/dr/detalhe/lei/53-2023-221100276), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 

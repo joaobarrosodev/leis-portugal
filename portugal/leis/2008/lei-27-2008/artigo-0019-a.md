@@ -16,4 +16,8 @@ f) Foi apresentado um pedido por uma pessoa a cargo do requerente, depois de ter
 
 2 - Nos casos previstos no número anterior, prescinde-se da análise das condições a preencher para beneficiar do estatuto de proteção internacional.
 
+3 - A decisão, tomada exclusivamente com base na alínea d) do n.º 1, determina a entrega ao requerente de um documento que informe as autoridades do país terceiro, na língua desse país, que o pedido não foi apreciado quanto à análise das condições a preencher para beneficiar do estatuto de proteção internacional.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 53/2023 - Diário da República n.º 169/2023, Série I de 2023-08-31](https://diariodarepublica.pt/dr/detalhe/lei/53-2023-221100276), em vigor a partir de 2023-10-29
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

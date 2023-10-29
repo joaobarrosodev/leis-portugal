@@ -26,12 +26,16 @@ a) Alojamento e alimentação em espécie com o subsídio complementar para desp
 
 b) Alojamento em espécie ou subsídio complementar para alojamento com a prestação pecuniária de apoio social.
 
-4 - A título excepcional e por um período determinado, podem ser estabelecidas condições materiais de acolhimento diferentes das previstas nos números anteriores, sempre que:
+4 - Em casos devidamente justificados e por um período razoável, que deve ser o mais curto possível, podem ser estabelecidas condições materiais de acolhimento diferentes das previstas nos números anteriores, sempre que:
 
 a) Seja necessária uma avaliação inicial das necessidades específicas dos requerentes;
 
-b) Na área geográfica onde se encontra o requerente não estejam disponíveis condições materiais de acolhimento previstas no n.º 2;
+b) (Revogada.)
 
 c) As capacidades de acolhimento disponíveis se encontrem temporariamente esgotadas; ou
 
-d) Os requerentes de asilo ou de protecção subsidiária se encontrem em regime de retenção em posto de fronteira que não disponha de instalações equiparadas a centros de acolhimento.
+d) (Revogada.)
+
+5 - As condições materiais de acolhimento devem, em todo o caso, prover às necessidades básicas.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 53/2023 - Diário da República n.º 169/2023, Série I de 2023-08-31](https://diariodarepublica.pt/dr/detalhe/lei/53-2023-221100276), em vigor a partir de 2023-10-29

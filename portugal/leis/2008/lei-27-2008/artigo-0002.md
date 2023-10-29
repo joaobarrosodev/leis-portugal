@@ -30,7 +30,7 @@ ii) Filhos menores ou incapazes a cargo do casal ou de um dos cônjuges ou de um
 
 iii) Filhos menores adotados, por decisão da autoridade competente do país de origem, pelo requerente ou pelo seu cônjuge ou membro da união de facto;
 
-iv) Ascendentes na linha reta e em primeiro grau do beneficiário de proteção internacional se este for menor;
+iv) Caso o país terceiro não autorize o requerente a entrar no seu território, é assegurado ao requerente o acesso a um procedimento de acordo com o estabelecido no capítulo III;
 
 v) Adulto responsável por menor não acompanhado;
 
@@ -103,6 +103,8 @@ ah) «Retirada do estatuto de proteção internacional», a decisão proferida p
 ai) 'Apátrida' toda a pessoa que não seja considerada por qualquer Estado, segundo a sua legislação ou por efeito de aplicação da lei, como seu nacional.
 
 2 - Para efeitos do disposto na subalínea iv) da alínea n) do número anterior, dependendo das circunstâncias no país de origem, um grupo social específico pode incluir um grupo baseado na identidade de género ou numa característica comum de orientação sexual, não podendo esta ser entendida como incluindo atos tipificados como crime, de acordo com a lei, bem como considerar os aspetos relacionados com o género, embora este por si só não deva criar uma presunção para a qualificação como grupo.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 53/2023 - Diário da República n.º 169/2023, Série I de 2023-08-31](https://diariodarepublica.pt/dr/detalhe/lei/53-2023-221100276), em vigor a partir de 2023-10-29
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 41/2023 - Diário da República n.º 155/2023, Série I de 2023-08-10](https://diariodarepublica.pt/dr/detalhe/lei/41-2023-217571941), em vigor a partir de 2023-08-11
 
