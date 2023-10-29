@@ -4,7 +4,7 @@ As atribuições de natureza policial do Serviço de Estrangeiros e Fronteiras (
 
 a) Para a Guarda Nacional Republicana (GNR):
 
-i) A vigilância, fiscalização e controlo das fronteiras marítima e terrestre;
+i) A vigilância, fiscalização e controlo das fronteiras marítima, incluindo os terminais de cruzeiro, e das fronteiras terrestres;
 
 ii) A execução do cumprimento das decisões de afastamento coercivo e das decisões judiciais de expulsão de cidadãos estrangeiros nas suas áreas de jurisdição;
 
@@ -14,10 +14,12 @@ b) Para a Polícia de Segurança Pública (PSP):
 
 i) A vigilância, fiscalização e controlo das fronteiras aeroportuárias;
 
-ii) A vigilância, fiscalização e controlo dos terminais de cruzeiro, nas suas áreas de jurisdição;
+ii) (Revogada.)
 
 iii) A execução do cumprimento das decisões de afastamento coercivo e das decisões judiciais de expulsão de cidadãos estrangeiros nas suas áreas de jurisdição;
 
 iv) A realização dos controlos móveis e de operações conjuntas com forças e serviços de segurança nacionais e congéneres estrangeiras, nas suas áreas de jurisdição;
 
 c) Para a Polícia Judiciária (PJ), a investigação dos crimes de auxílio à imigração ilegal, associação de auxílio à imigração ilegal, tráfico de pessoas e de outros com estes conexos.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 53/2023 - Diário da República n.º 169/2023, Série I de 2023-08-31](https://diariodarepublica.pt/dr/detalhe/lei/53-2023-221100276), em vigor a partir de 2023-10-29
