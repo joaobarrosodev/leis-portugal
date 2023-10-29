@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1994-09-14 | Lei n.º 34/94 |
 | 2007-08-03 | Lei n.º 23/2007 |
+| 2023-10-29 | Decreto-Lei n.º 41/2023 |
