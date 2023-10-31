@@ -1,0 +1,9 @@
+###### Artigo 15.º — Mecanismos de flexibilidade
+
+1. Em derrogação do artigo 4.º, n.º 1, entre 1 de janeiro de 2025 e 31 de dezembro de 2034, para cada período de informação, um fornecedor de combustível para aviação pode fornecer as percentagens mínimas de combustível sustentável para aviação definidas no anexo I, como média ponderada do total de combustível para aviação que forneceu em todos os aeroportos da União durante esse período de informação.
+
+2. Até 1 de julho de 2024, a Comissão identifica e avalia a evolução da produção e fornecimento de combustíveis sustentáveis para aviação no mercado de combustível para aviação da União e avalia eventuais melhorias ou medidas adicionais relativas ao atual mecanismo de flexibilidade dos combustíveis sustentáveis para aviação referido no n.º 1, designadamente o estabelecimento ou o reconhecimento de um sistema de negociabilidade dos combustíveis sustentáveis para aviação, por forma a possibilitar o fornecimento de combustível na União sem que este esteja fisicamente ligado a um local de fornecimento, com vista a facilitar ainda mais o fornecimento e a utilização de combustíveis sustentáveis para aviação durante o período de flexibilidade.
+
+Este eventual sistema, que incorporaria elementos de um sistema de «reserva e reivindicação» (*book and claim*), poderia permitir que os operadores de aeronaves ou os fornecedores de combustível, ou ambos, adquirissem combustíveis sustentáveis para aviação através de acordos contratuais com os fornecedores de combustível para aviação e pedissem a utilização de combustíveis sustentáveis para aviação nos aeroportos da União.
+
+A Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório que apresenta as principais conclusões da avaliação efetuada nos termos do presente número, acompanhado, se for caso disso, de uma proposta legislativa.

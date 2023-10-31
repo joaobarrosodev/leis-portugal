@@ -1,0 +1,15 @@
+###### Artigo 2.º — Âmbito de aplicação
+
+1. O presente regulamento aplica-se aos operadores de aeronaves, aos aeroportos da União e às respetivas entidades gestoras dos aeroportos da União, e aos fornecedores de combustível para aviação.
+
+Sem prejuízo do disposto no n.º 3, o presente regulamento aplica-se apenas a voos de transporte aéreo comercial.
+
+2. Os Estados-Membros podem decidir, após consultar a entidade gestora do aeroporto, que um aeroporto não abrangido pelo artigo 3.º, ponto 1, situado no seu território seja tratado como um aeroporto da União para efeitos do presente regulamento, desde que sejam cumpridos os requisitos estabelecidos no artigo 6.º, n.º 1, à data da decisão do Estado-Membro.
+
+Uma entidade gestora de um aeroporto não abrangido pelo artigo 3.º, ponto 1, situado no território de um Estado-Membro, pode apresentar um pedido de que esse aeroporto seja tratado como um aeroporto da União para efeitos do presente regulamento, desde que cumpra os requisitos estabelecidos no artigo 6.º, n.º 1, à data da apresentação do pedido. Esta entidade gestora do aeroporto notifica desse pedido o Estado-Membro cuja autoridade ou autoridades sejam responsáveis pelo aeroporto nos termos do artigo 11.º, n.º 6. A notificação é acompanhada de uma confirmação de que o aeroporto cumpre os requisitos estabelecidos no artigo 6.º, n.º 1.
+
+O Estado-Membro em causa notifica da decisão referida no primeiro parágrafo do presente número a Comissão e a Agência da União Europeia para a Segurança da Aviação («Agência») pelo menos seis meses antes do início do período de informação a partir do qual essa decisão é aplicável. A decisão do Estado-Membro é acompanhada de um parecer fundamentado que demonstre que a mesma se baseia em critérios proporcionados e não discriminatórios em relação a aeroportos com características concorrenciais semelhantes.
+
+3. Uma pessoa que opere voos de transporte aéreo comercial não abrangida pelo artigo 3.º, ponto 3, pode decidir ser tratada como um operador de aeronaves para efeitos do presente regulamento. Uma pessoa que opere voos que não sejam voos de transporte aéreo comercial na aceção do artigo 3.º, ponto 4, pode decidir ser tratada como um operador de aeronaves para efeitos do presente regulamento. Uma pessoa abrangida pelo artigo 3.º, ponto 3, pode decidir que os seus voos de transporte aéreo não comercial sejam igualmente abrangidos pelo presente regulamento. Essa pessoa notifica da sua decisão o Estado-Membro cuja autoridade ou autoridades competentes sejam responsáveis por esse operador de aeronaves nos termos do artigo 11.º, n.º 5. O Estado-Membro em causa notifica da decisão a Comissão e a Agência pelo menos seis meses antes do início do período de informação a partir do qual essa decisão é aplicável.
+
+4. Com base nas informações recebidas nos termos dos n.^os^ 2 e 3, a Comissão fornece uma lista atualizada e consolidada dos aeroportos e dos operadores de aeronaves da União em causa. Esta lista deve ser facilmente acessível.
