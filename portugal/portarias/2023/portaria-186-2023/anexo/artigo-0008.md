@@ -14,10 +14,12 @@ d) Despesas inerentes ao pré-financiamento, constituição de processo de empr�
 
 e) Trespasse e direitos de utilização de espaços com caráter continuado, quando o beneficiário seja uma empresa;
 
-f) Aquisição de bens em estado de uso;
+f) Aquisição de bens em estado de uso, exceto no âmbito das operações enquadráveis na secção vi do presente Regulamento;
 
 g) Investimentos não comprovados documentalmente;
 
 h) Trabalhos da empresa para si própria.
 
 3 - Sem prejuízo do disposto no número anterior, apenas é elegível a despesa declarada pelo beneficiário que seja considerada adequada, tendo em conta a sua razoabilidade, incluindo face às condições de mercado, e que resulte de aquisições a terceiros não relacionados com o adquirente.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 328-A/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-a-2023-223573620), em vigor a partir de 2023-10-31
