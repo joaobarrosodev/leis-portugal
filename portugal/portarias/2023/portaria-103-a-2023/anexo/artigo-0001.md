@@ -2,6 +2,12 @@
 
 O presente Regulamento estabelece, na área temática Inovação e Transição Digital:
 
-a) As disposições comuns aplicáveis aos Sistemas de Incentivos do Portugal 2030, para o período de programação 2021-2027, financiados pelo Fundo Europeu de Desenvolvimento Regional (FEDER) e pelo Fundo Social Europeu Mais (FSE+), para apoio a operações que contribuam para os objetivos associados a uma Europa Mais Competitiva e Inteligente, Mais Verde e Mais Social, e pelo Fundo para uma Transição Justa (FTJ), para apoio a operações que contribuam para os objetivos de transição para a neutralidade carbónica e climática;
+a) As disposições comuns aplicáveis às operações enquadradas na Área Temática Inovação e Transição Digital, para o período de programação 2021-2027, financiadas pelo Fundo Europeu de Desenvolvimento Regional (FEDER) e pelo Fundo Social Europeu Mais (FSE+), para apoio a operações que contribuam para os objetivos associados a uma Europa Mais Competitiva e Inteligente, Mais Verde e Mais Social, e pelo Fundo para uma Transição Justa (FTJ), para apoio a operações que contribuam para os objetivos de transição para a neutralidade carbónica e climática;
 
-b) As disposições específicas aplicáveis ao Sistema de Incentivos à Competitividade Empresarial.
+b) As disposições específicas aplicáveis ao Sistema de Incentivos à Competitividade Empresarial, ao Sistema de Incentivos à Investigação e Desenvolvimento, ao Sistema de Incentivos de Base Territorial, ao Sistema de Incentivos à Transição Climática e Energética e ao Sistema de Incentivos à Qualificação de Recursos Humanos;
+
+c) As disposições específicas aplicáveis ao Sistema de Apoio à Criação de Conhecimento Científico e Tecnológico e ao Sistema de Apoio a Ações Coletivas;
+
+d) As disposições específicas aplicáveis às operações enquadráveis no Regime Contratual de Investimento (RCI), financiadas no âmbito do Sistema de Incentivos à Competitividade Empresarial, do Sistema de Incentivos à Investigação e Desenvolvimento e do Sistema de Incentivos à Transição Climática e Energética.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31

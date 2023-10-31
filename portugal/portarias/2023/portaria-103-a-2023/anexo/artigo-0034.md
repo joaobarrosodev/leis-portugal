@@ -10,4 +10,6 @@ b) Em 10 p.p. se o incentivo for concedido a médias empresas;
 
 c) Em 20 p.p. se for concedido a micro e pequenas empresas.
 
-3 - No caso das candidaturas em conjunto, a taxa de financiamento dos custos elegíveis com o acompanhamento e desenvolvimento da operação pode ser de até 75 %.
+3 - No caso das candidaturas em conjunto ou em parceria, a taxa de financiamento dos custos elegíveis com o acompanhamento e desenvolvimento da operação pode ser de até 75 %.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31

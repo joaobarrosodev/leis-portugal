@@ -12,32 +12,14 @@ d) No caso das operações do setor do turismo, estar alinhadas com as respetiva
 
 2 - No caso dos incentivos concedidos a favor da diversificação de um estabelecimento já existente, os custos elegíveis devem exceder em, pelo menos, 200 % o valor contabilístico dos ativos que são reutilizados, tal como registado no exercício fiscal que precede o início dos trabalhos, conforme previsto no n.º 7 do artigo 14.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual.
 
-3 - No âmbito do cumprimento do princípio «não prejudicar significativamente», e para além de eventuais requisitos específicos estabelecidos em aviso para apresentação de candidaturas, as operações que prevejam obras de construção, remodelação ou expansão de edifícios ou a aquisição de equipamentos devem, quando aplicável:
-
-a) Adotar as melhores tecnologias disponíveis no apetrechamento das infraestruturas empresariais e industriais, assim como instalar equipamentos tecnologicamente avançados e de elevado desempenho ambiental;
-
-b) Cumprir, caso aplicável, o regime jurídico de Avaliação de Impacte Ambiental dos projetos públicos e privados suscetíveis de produzirem efeitos significativos no ambiente, nos termos do Decreto-Lei n.º 151-B/2013, de 31 de outubro, na sua redação atual;
-
-c) Adotar comportamentos e práticas de sustentabilidade ambiental no planeamento e realização de obras de construção, remodelação ou expansão de edificado, designadamente:
-
-i) Cumprir o Decreto-Lei n.º 102-D/2020, de 10 de dezembro, que aprova o novo Regime Geral de Gestão de Resíduos e o novo Regime Jurídico de Deposição de Resíduos em Aterro;
-
-ii) Cumprir as normas EN 16516 e ISO 16000-3, sendo proibida a utilização de materiais que contenham substâncias danosas para o ambiente e as pessoas;
-
-iii) Incluir medidas de supressão de ruído e mitigação de poeiras, provenientes dos trabalhos de construção;
-
-iv) Garantir que das obras efetuadas resultará a redução do uso de energia e o aumento da eficiência energética e térmica do edificado;
-
-v) Garantir que as infraestruturas estão preparadas para riscos climáticos, através de medidas de mitigação ou de adaptação às alterações climáticas;
-
-vi) Garantir que os investimentos asseguram a eficiência no consumo de água nos edifícios a intervencionar, contribuindo para a conservação dos recursos hídricos e para a redução de consumos energéticos associados ao ciclo urbano da água.
+3 - [Revogado.].
 
 4 - No caso das operações financiadas pelo FTJ, as operações devem, adicionalmente, observar os seguintes requisitos:
 
 a) Se os beneficiários forem grandes empresas e os incentivos forem concedidos a favor de uma alteração fundamental no processo de produção, os custos elegíveis devem exceder a amortização e depreciação dos ativos associados à atividade a modernizar no decurso dos três exercícios fiscais precedentes, conforme previsto no n.º 7 do artigo 14.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual;
 
-b) Sempre que seja prestado apoio a investimentos destinados a reduzir as emissões de gases com efeito de estufa (GEE) provenientes das atividades enumeradas no anexo ii do Decreto-Lei n.º 12/2020, de 6 de abril, na sua redação atual, é exigida uma justificação de como as operações contribuem para a transição para uma economia com impacto neutro no clima e conduzem a uma redução substancial das emissões de GEE situada substancialmente abaixo dos parâmetros de referência estabelecidos para a atribuição de licenças a título gratuito, e desde que estas operações sejam necessárias para a proteção de um número significativo de postos de trabalho.
-
-> Nota: [Portaria n.º 181/2024/1 - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/181-2024-875899346) As alterações introduzidas pelo Portaria n.º 181/2024/1 ao presente artigo, produzem efeitos a partir de 4 de março de 2024 desde que as decisões de financiamento de candidaturas ainda não tenham sido adotadas.
+b) Sempre que seja prestado apoio a investimentos destinados a reduzir as emissões de gases com efeito de estufa (GEE) provenientes das atividades enumeradas no anexo II do Decreto-Lei n.º 12/2020, de 6 de abril, que estabelece o regime jurídico aplicável ao comércio de licenças e emissão de gases com efeito de estufa, transpondo a Diretiva (UE) 2018/410, é exigida uma justificação de como as operações contribuem para a transição para uma economia com impacto neutro no clima e conduzem a uma redução substancial das emissões de GEE situada substancialmente abaixo dos parâmetros de referência estabelecidos para a atribuição de licenças a título gratuito ao abrigo da mesma Diretiva, e desde que estas operações sejam necessárias para a proteção de um número significativo de postos de trabalho.
 
 > Nota: [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621) As alterações introduzidas pela Portaria n.º 328-B/2023 ao presente artigo, produzem efeitos a 13 de abril de 2023 desde que as decisões de financiamento de candidaturas ainda não tenham sido adotadas.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31
