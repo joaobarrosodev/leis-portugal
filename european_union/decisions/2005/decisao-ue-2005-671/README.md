@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2005-09-29 | Decisão 2005/671/JAI do Conselho, de 20 de Setembro de 2005 |
 | 2017-04-20 | DIRETIVA (UE) 2017/541 |
+| 2023-10-31 | DIRETIVA (UE) 2023/2123 e mais 1 ato |
