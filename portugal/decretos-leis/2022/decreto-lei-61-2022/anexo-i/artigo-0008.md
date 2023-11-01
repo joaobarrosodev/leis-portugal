@@ -14,10 +14,14 @@ d) Presidente do conselho diretivo do Instituto Nacional de Saúde Doutor Ricard
 
 e) Presidente do conselho diretivo do Instituto Português do Sangue e da Transplantação, I. P.;
 
-f) Presidente do conselho de administração da SPMS, E. P. E.
+f) Presidente do conselho diretivo do Instituto para os Comportamentos Aditivos e as Dependências, I. P.
+
+g) Presidente do conselho de administração da SPMS, E. P. E.
 
 3 - Podem ser convidados a participar nos trabalhos da assembleia de gestores representantes das instituições e organismos do MS, bem como especialistas ou personalidades de reconhecido mérito, convidados pelo diretor executivo em função das matérias que constituam a ordem de trabalhos das reuniões.
 
 4 - A assembleia de gestores reúne, ordinariamente, uma vez por trimestre e, extraordinariamente, sempre que convocada pelo diretor executivo.
 
 5 - A participação nas reuniões da assembleia de gestores não é remunerada, sendo as ajudas de custo a que houver lugar suportadas pelas entidades a que aludem os n.os 2 e 3.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 89/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2023-222645049), em vigor a partir de 2023-11-01

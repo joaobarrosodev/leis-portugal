@@ -46,6 +46,8 @@
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
 
+[Anexo I — Direção Executiva do Serviço Nacional de Saúde, I. P.](anexo-i/anexo.md)
+
 ### Capítulo I — Natureza e atribuições
 
 [Artigo 1.º — Natureza](anexo-i/artigo-0001.md)
