@@ -72,7 +72,7 @@
 
 [Artigo 35.º — Quórum](artigo-0035.md)
 
-[Artigo 36.º — Apoio do IDT, I. P.](artigo-0036.md)
+[Artigo 36.º — Apoio do Instituto para os Comportamentos Aditivos e as Dependências, I. P.](artigo-0036.md)
 
 [Artigo 37.º — Envio de informações](artigo-0037.md)
 
