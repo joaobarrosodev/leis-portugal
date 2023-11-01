@@ -22,6 +22,8 @@ c) Os documentos referidos nas alíneas anteriores, se a infração respeitar ao
 
 8 - Concluindo-se o processo sem condenação do infrator, é devolvido o valor pago a título de pagamento voluntário ou o valor que tenha sido depositado, bem como, sendo caso disso, os documentos provisoriamente apreendidos.
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 101/2023 - Diário da República n.º 211/2023, Série I de 2023-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2023-223575032), em vigor a partir de 2023-11-01
+
 > Alterado pelo/a [Lei n.º 35/2016 - Diário da República n.º 223/2016, Série I de 2016-11-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2016-75774118), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 41/2003 - Diário da República n.º 59/2003, Série I-A de 2003-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2003-221347), em vigor a partir de 2003-03-16

@@ -4,15 +4,19 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 101/2023 - Diário da República n.º 211/2023, Série I de 2023-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2023-223575032), em vigor a partir de 2023-11-01
+
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
 ### Capítulo II — Acesso à actividade
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 101/2023 - Diário da República n.º 211/2023, Série I de 2023-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2023-223575032), em vigor a partir de 2023-11-01
+
 [Artigo 3.º — Licenciamento da actividade](artigo-0003.md)
 
-[Artigo 4.º — Requisito de acesso](artigo-0004.md)
+[Artigo 4.º — Requisitos de acesso](artigo-0004.md)
 
 [Artigo 5.º — Idoneidade](artigo-0005.md)
 
@@ -26,6 +30,8 @@
 
 ### Capítulo III — Acesso ao mercado
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 101/2023 - Diário da República n.º 211/2023, Série I de 2023-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2023-223575032), em vigor a partir de 2023-11-01
+
 [Artigo 10.º — Veículos](artigo-0010.md)
 
 [Artigo 11.º — Taxímetros](artigo-0011.md)
@@ -37,6 +43,8 @@
 [Artigo 14.º — Preenchimento dos lugares no contingente](artigo-0014.md)
 
 ### Capítulo IV — Organização do mercado
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 101/2023 - Diário da República n.º 211/2023, Série I de 2023-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2023-223575032), em vigor a partir de 2023-11-01
 
 [Artigo 15.º — Tipos de serviço](artigo-0015.md)
 
@@ -52,6 +60,8 @@
 
 ### Capítulo V — Regimes especiais
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 101/2023 - Diário da República n.º 211/2023, Série I de 2023-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2023-223575032), em vigor a partir de 2023-11-01
+
 [Artigo 21.º — Regime especial](artigo-0021.md)
 
 [Artigo 22.º — Táxis para pessoas com mobilidade reduzida](artigo-0022.md)
@@ -61,6 +71,8 @@
 [Artigo 24.º — Transportes colectivos em táxi](artigo-0024.md)
 
 ### Capítulo VI — Fiscalização e regime sancionatório
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 101/2023 - Diário da República n.º 211/2023, Série I de 2023-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2023-223575032), em vigor a partir de 2023-11-01
 
 [Artigo 25.º — Entidades fiscalizadoras](artigo-0025.md)
 
@@ -83,6 +95,8 @@
 [Artigo 34.º — Produto das coimas](artigo-0034.md)
 
 ### Capítulo VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 101/2023 - Diário da República n.º 211/2023, Série I de 2023-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2023-223575032), em vigor a partir de 2023-11-01
 
 [Artigo 35.º — Modelos das licenças](artigo-0035.md)
 
