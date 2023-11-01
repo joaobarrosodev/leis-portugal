@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Missão e atribuições
 
-1 - As ARS, I. P., têm por missão assegurar o planeamento regional dos recursos, numa ótica de coordenação intersectorial, promovendo a coesão territorial na área da saúde e desenvolvendo atividades no âmbito da saúde pública e dos comportamentos aditivos e dependências.
+1 - As ARS, I. P., têm por missão assegurar o planeamento regional dos recursos, numa ótica de coordenação intersetorial, promovendo a coesão territorial na área da saúde e desenvolvendo atividades no âmbito da saúde pública.
 
 2 - São atribuições de cada ARS, I. P., no âmbito das circunscrições territoriais respectivas:
 
@@ -12,7 +12,7 @@ c) (Revogada.)
 
 d) Desenvolver e fomentar actividades no âmbito da saúde pública, de modo a garantir a protecção e promoção da saúde das populações;
 
-e) Assegurar a execução dos programas de intervenção local com vista à redução do consumo de substâncias psicoactivas, a prevenção dos comportamentos aditivos e a diminuição das dependências;
+e) (Revogada.)
 
 f) Apoiar a nível regional a coordenação nacional da Rede Nacional de Cuidados Continuados Integrados;
 
@@ -46,7 +46,11 @@ u) Assegurar a prestação centralizada de atividades comuns nas áreas dos recu
 
 3 - Para a prossecução das suas atribuições, as ARS, I. P., podem colaborar entre si e com outras entidades do sector público ou privado, com ou sem fins lucrativos, nos termos da legislação em vigor.
 
+> Nota: [Artigo 20.º, Decreto-Lei n.º 89/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2023-222645049) A alteração ao presente artigo produz efeitos na data de entrada em vigor da Lei do Orçamento do Estado para 2024.
+
 > Nota: [Artigo 17.º, Decreto-Lei n.º 61/2022 - Diário da República n.º 185/2022, Série I de 2022-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2022-201414019) a alteração ao presente artigo, produz efeitos com a entrada em vigor da Lei do Orçamento do Estado para 2023.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 89/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2023-222645049), em vigor a partir de 2023-11-01, produz efeitos a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 61/2022 - Diário da República n.º 185/2022, Série I de 2022-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2022-201414019), em vigor a partir de 2022-10-01, produz efeitos a partir de 2023-01-01
 

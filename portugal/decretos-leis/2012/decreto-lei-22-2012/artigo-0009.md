@@ -16,14 +16,8 @@ e) Os juros de aplicações financeiras junto do Tesouro;
 
 f) Quaisquer outras receitas que por lei, contrato ou outro título lhe sejam atribuídas.
 
-3 - Por força das atribuições no domínio da execução dos programas de intervenção local para a redução do consumo de substâncias psicoactivas, a prevenção dos comportamentos aditivos e a diminuição das dependências, constituem ainda receitas próprias das ARS:
-
-a) As recompensas, objectos, direitos ou vantagens previstos na alínea b) do n.º 1 do artigo 39.º do Decreto-Lei n.º 15/93, de 22 de Janeiro, com as alterações introduzidas pela Lei n.º 45/96, de 9 de Março;
-
-b) 50 % da receita prevista na alínea b) do n.º 3 do artigo 16.º da Lei n.º 30/2000, de 29 de Novembro, alterada pelo Decreto-Lei n.º 114/2011, de 30 de Novembro;
-
-c) A prevista na alínea b) do n.º 2 do artigo 63.º do Decreto-Lei n.º 16/99, de 25 de Janeiro;
-
-d) As provenientes dos valores fixados para as prestações de saúde realizadas, devendo as mesmas continuar a ser cobradas pelas ARS, I. P., aos subsistemas de saúde cujos beneficiários a eles recorram, bem como a quaisquer entidades, públicas ou privadas, responsáveis pelos respectivos encargos, designadamente as Regiões Autónomas.
+3 - (Revogado.)
 
 4 - As receitas próprias referidas nos números anteriores são consignadas à realização de despesas das ARS, I. P., durante a execução do orçamento do ano a que respeitam, podendo os saldos não utilizados transitar para o ano seguinte, nos termos da lei.
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 89/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2023-222645049), em vigor a partir de 2023-11-01, produz efeitos a partir de 2024-01-01
