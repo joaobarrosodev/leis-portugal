@@ -28,10 +28,12 @@ i) Elaborar, propor e acompanhar a aprovação dos turnos de serviço das farmá
 
 j) Realizar a vigilância epidemiológica dos fenómenos de saúde e dos seus determinantes;
 
-k) Participar na instrução dos processos de licenciamento das unidades privadas prestadoras de cuidados de saúde e da área dos comportamentos aditivos e das dependências, nos sectores social e privado, verificando a observância dos respetivos requisitos técnico -terapêuticos e de outros definidos pela Direção -Geral da Saúde ou pelo Serviço de Intervenção nos Comportamentos Aditivos e nas Dependências, e acompanhar o seu funcionamento, no cumprimento da legislação aplicável.
+k) [Revogada.]
 
 2 — Compete ainda ao DSP, no âmbito de intervenção, proceder à difusão das normas e orientações técnicas e
 
 de outros instrumentos de apoio técnico à atividade dos estabelecimentos de saúde, apoiar a sua implementação e monitorizar a sua execução.
 
 3 — O DSP integra o Observatório Regional de Saúde.
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 89/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2023-222645049), em vigor a partir de 2023-11-01, produz efeitos a partir de 2024-01-01
