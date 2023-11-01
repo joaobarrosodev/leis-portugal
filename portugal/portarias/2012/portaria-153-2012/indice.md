@@ -28,4 +28,8 @@
 
 [Artigo 7.º — Departamento de Recursos Humanos](anexo/artigo-0007.md)
 
+[Artigo 8.º — Gabinete de Instalações e Equipamentos](anexo/artigo-0008.md)
+
+[Artigo 9.º — Gabinete Jurídico e do Cidadão](anexo/artigo-0009.md)
+
 [Artigo 10.º — Divisão de Intervenção nos Comportamentos Aditivos e nas Dependências](anexo/artigo-0010.md)
