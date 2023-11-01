@@ -18,7 +18,11 @@ b) As acções, decisões e providências, referidas no artigo 3.º, salvo as ac
 
 c) [Revogada].
 
+d) A identificação dos terrenos baldios e dos bens imóveis do domínio público.
+
 2 - O registo da providência cautelar não é obrigatório se já se encontrar pedido o registo da acção principal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050), em vigor a partir de 2023-11-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 125/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2013-499550), em vigor a partir de 2013-09-01
 

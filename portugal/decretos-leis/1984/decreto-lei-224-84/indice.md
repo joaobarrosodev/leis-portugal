@@ -40,6 +40,8 @@
 
 [Artigo 3.º — (Acções, decisões, procedimentos e providências sujeitos a registo)](codigo-do-registo-predial/artigo-0003.md)
 
+[Artigo 3.º-A — Baldios e bens imóveis do domínio público](codigo-do-registo-predial/artigo-0003-a.md)
+
 [Artigo 4.º — (Eficácia entre as partes)](codigo-do-registo-predial/artigo-0004.md)
 
 [Artigo 5.º — (Oponibilidade a terceiros)](codigo-do-registo-predial/artigo-0005.md)
@@ -137,6 +139,20 @@
 #### Secção II — Alterações toponímicas
 
 [Artigo 33.º — (Denominação das vias públicas e numeração policial)](codigo-do-registo-predial/artigo-0033.md)
+
+### Capítulo IV — Baldios e bens imóveis do domínio público
+
+> Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050), em vigor a partir de 2023-11-01
+
+[Artigo 33.º-A — Identificação de baldios e bens imóveis do domínio público](codigo-do-registo-predial/artigo-0033-a.md)
+
+[Artigo 33.º-B — Abertura da descrição](codigo-do-registo-predial/artigo-0033-b.md)
+
+[Artigo 33.º-C — Legitimidade](codigo-do-registo-predial/artigo-0033-c.md)
+
+[Artigo 33.º-D — Inutilização da descrição](codigo-do-registo-predial/artigo-0033-d.md)
+
+[Artigo 33.º-E — Certidões](codigo-do-registo-predial/artigo-0033-e.md)
 
 ## Título III — Do processo de registo
 
