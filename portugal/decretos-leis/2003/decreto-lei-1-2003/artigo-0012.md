@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Composição
 
-1 - O Conselho Nacional é presidido pelo Primeiro-Ministro, com faculdade de delegação no membro do Governo responsável pela coordenação das políticas relacionadas com a droga, as toxicodependências e o uso nocivo do álcool, e integra, para além do presidente do conselho directivo do IDT, os representantes das seguintes instituições, entidades e organizações:
+1 - O Conselho Nacional é presidido pelo Primeiro-Ministro, com faculdade de delegação no membro do Governo responsável pela área da saúde que pode subdelegar, e integra, para além do coordenador nacional, um representante de cada uma das seguintes instituições, entidades e organizações:
 
 a) Governos das Regiões Autónomas dos Açores e da Madeira;
 
@@ -18,36 +18,54 @@ g) Conselho Coordenador dos Institutos Superiores Politécnicos;
 
 h) Associação Portuguesa do Ensino Superior Privado;
 
-i) Conferência Episcopal;
+i) Conselho de Escolas;
 
-j) Igrejas e comunidades religiosas radicadas no País;
+j) Conferência Episcopal;
 
-l) União das Misericórdias;
+k) Igrejas e comunidades religiosas radicadas no País;
 
-m) União das Instituições Particulares de Solidariedade Social;
+l) União das Misericórdias Portuguesas;
 
-n) Federação Portuguesa das Instituições Ligadas ao Combate à Droga e à Toxicodependência;
+m) Confederação Nacional das Instituições de Solidariedade;
+
+n) Federações portuguesas das instituições ligadas aos comportamentos aditivos e às dependências;
 
 o) União das Mutualidades Portuguesas;
 
-p) Associações de profissionais que intervenham no domínio da droga e da toxicodependência;
+p) Associações de profissionais que intervenham nos domínios dos comportamentos aditivos e das dependências;
 
-q) Associações cívicas que intervenham no domínio da luta contra a sida;
+q) Associações cívicas que intervenham na área do VIH e das hepatites virais;
 
-r) Conselho Nacional da Juventude;
+r) Associações cívicas que intervenham no domínio dos comportamentos aditivos e das dependências;
 
-s) Associações de estudantes do ensino superior e do ensino secundário;
+s) Associações de cidadãos afetados pelos comportamentos aditivos e pelas dependências;
 
-t) Confederação Nacional das Associações de Pais;
+t) Conselho Nacional da Juventude;
 
-u) Confederação Nacional das Associações de Famílias;
+u) Associações de estudantes do ensino secundário;
 
-v) Sindicato dos Jornalistas.
+v) Associações de estudantes do ensino politécnico;
 
-x) Federação Nacional das Associações Juvenis Locais;
+w) Associações de estudantes do ensino universitário;
 
-z) Representantes da indústria e comércio de bebidas contendo álcool.
+x) Confederação Nacional das Associações de Pais;
+
+y) Confederação Nacional das Associações de Famílias;
+
+z) Sindicato dos Jornalistas.
+
+aa) Federação Nacional das Associações Juvenis Locais;
+
+bb) Representantes da indústria e comércio de bebidas contendo álcool.
+
+cc) Representantes dos operadores do jogo;
+
+dd) Representantes das farmácias portuguesas;
+
+ee) Representantes das Ordens Profissionais.
 
 2 - O Conselho Nacional integra ainda cinco personalidades a designar pelo Primeiro-Ministro.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 89/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2023-222645049), em vigor a partir de 2023-11-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 40/2010 - Diário da República n.º 82/2010, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2010-614165), em vigor a partir de 2010-04-29

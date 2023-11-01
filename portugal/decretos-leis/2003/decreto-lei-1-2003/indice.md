@@ -2,11 +2,13 @@
 
 [Diploma](preambulo.md)
 
-### Capítulo I — Conselho Interministerial para os Problemas da Droga, das Toxicodependências e do Uso Nocivo do Álcool
+### Capítulo I — Conselho Interministerial para os Comportamentos Aditivos e as Dependências
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 89/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2023-222645049), em vigor a partir de 2023-11-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 40/2010 - Diário da República n.º 82/2010, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2010-614165), em vigor a partir de 2010-04-29
 
-[Artigo 1.º — Objecto](artigo-0001.md)
+[Artigo 1.º — Objeto e âmbito](artigo-0001.md)
 
 [Artigo 2.º — Composição](artigo-0002.md)
 
@@ -20,11 +22,13 @@
 
 [Artigo 6.º — Competências](artigo-0006.md)
 
-### Capítulo III — Coordenador Nacional para os Problemas da Droga, das Toxicodependências e do Uso Nocivo do Álcool
+### Capítulo III — coordenador nacional para os Comportamentos Aditivos e as Dependências
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 89/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2023-222645049), em vigor a partir de 2023-11-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 40/2010 - Diário da República n.º 82/2010, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2010-614165), em vigor a partir de 2010-04-29
 
-[Artigo 7.º — Objecto](artigo-0007.md)
+[Artigo 7.º — Coordenador nacional para os Comportamentos Aditivos e as Dependências](artigo-0007.md)
 
 [Artigo 8.º — Inerência de funções](artigo-0008.md)
 
@@ -32,7 +36,9 @@
 
 [Artigo 10.º — Funcionamento](artigo-0010.md)
 
-### Capítulo IV — Conselho Nacional para os Problemas da Droga, das Toxicodependências e do Uso Nocivo do Álcool
+### Capítulo IV — Conselho Nacional para os Comportamentos Aditivos e as Dependências
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 89/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2023-222645049), em vigor a partir de 2023-11-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 40/2010 - Diário da República n.º 82/2010, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2010-614165), em vigor a partir de 2010-04-29
 
