@@ -52,6 +52,8 @@
 
 [Artigo 18.º — Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.](artigo-0018.md)
 
+[Artigo 18.º-A — Instituto para os Comportamentos Aditivos e as Dependências, I. P.](artigo-0018-a.md)
+
 [Artigo 19.º — Administrações Regionais de Saúde, I. P.](artigo-0019.md)
 
 #### Secção III — Entidade administrativa independente
