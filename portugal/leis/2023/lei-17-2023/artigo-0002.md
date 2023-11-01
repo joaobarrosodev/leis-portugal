@@ -108,6 +108,8 @@ iii) Manteiga;
 
 k) Bebidas e iogurtes de base vegetal, sem leite e laticínios, produzidos à base de frutos secos, cereais ou preparados à base de cereais, frutas, legumes ou produtos hortícolas;
 
-l) Produtos dietéticos destinados à nutrição entérica e produtos sem glúten para doentes celíacos.
+l) Produtos dietéticos destinados à nutrição entérica e produtos sem glúten para doentes celíacos abrangidos pelas categorias de produtos previstos nas alíneas anteriores.
 
 2 - As operações referidas no número anterior conferem o direito à dedução do imposto que tenha incidido sobre bens ou serviços adquiridos, importados ou utilizados pelo sujeito passivo para a sua realização.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 60-A/2023 - Diário da República n.º 211/2023, 1º Suplemento, Série I de 2023-10-31](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2023-223597515), em vigor a partir de 2023-11-01
