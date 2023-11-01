@@ -28,4 +28,6 @@ l) Assegurar, ao nível da região, a articulação com o SICAD para o desenvolv
 
 2 - Compete ainda à DICAD, no âmbito de intervenção regional, proceder à difusão das normas e orientações técnicas e de outros instrumentos de apoio técnico à atividade dos estabelecimentos de saúde, apoiar a sua implementação e monitorizar a sua execução.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 89/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2023-222645049), em vigor a partir de 2023-11-01, produz efeitos a partir de 2024-01-01
+
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 212/2013 - Diário da República n.º 122/2013, Série I de 2013-06-27](https://diariodarepublica.pt/dr/detalhe/portaria/212-2013-497378)

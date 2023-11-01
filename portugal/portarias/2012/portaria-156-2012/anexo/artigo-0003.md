@@ -42,12 +42,14 @@ s) Planear os recursos materiais, nomeadamente a execução dos necessários pro
 
 t) Analisar e emitir parecer sobre os planos diretores de unidades de saúde;
 
-u) Assegurar a instrução dos processos de licenciamento das unidades privadas prestadoras de cuidados de saúde e da área dos comportamentos aditivos e das dependências, nos sectores social e privado, definindo os respetivos requisitos técnicos a cumprir, e acompanhar o seu funcionamento, articulando com outras unidades orgânicas, bem como com a Administração Central do Sistema de Saúde, I. P., sem prejuízo da competência sancionatória da Entidade Reguladora da Saúde;
+u) (Revogada.)
 
-v) Propor a emissão das licenças de funcionamento das unidades mencionadas na alínea anterior;
+v) (Revogada.)
 
 w) Garantir um sistema de informação atualizado da execução física e material de investimentos públicos.
 
 2 - Compete ainda ao DSPP, no âmbito de intervenção, proceder à difusão das normas e orientações técnicas e de outros instrumentos de apoio técnico à atividade dos estabelecimentos de saúde, apoiar a sua implementação e monitorizar a sua execução.
 
 3 - O DSPP integra o Observatório Regional de Saúde.
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 89/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2023-222645049), em vigor a partir de 2023-11-01, produz efeitos a partir de 2024-01-01
