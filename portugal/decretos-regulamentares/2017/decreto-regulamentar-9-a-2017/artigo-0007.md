@@ -1,19 +1,25 @@
-###### Artigo 7.º — Acertos de estremas e confrontações
+###### Artigo 7.º — Ajustes automáticos e acertos de estremas e confrontações
 
-1 - A representação cartográfica das estremas do prédio não deve sobrepor-se a bens do domínio público, assim definidos no artigo 84.º da Constituição ou como tal classificados por lei, designadamente águas territoriais e os seus leitos, lagoas e cursos de águas navegáveis e seus leitos, linhas férreas nacionais e estradas da rede rodoviária nacional e municipal.
+1 - (Revogado.)
 
 2 - Quando o prédio a georreferenciar confronte com outros prédios submetidos no BUPi ou elementos geográficos naturais ou artificiais, o desenho das respetivas estremas deve, sempre que possível, respeitar essas confrontações acertando as mesmas à representação daqueles confinantes.
 
-3 - Após a submissão da RGG, e quando se verifique a sobreposição de polígonos entre prédios confinantes, são efetuadas as notificações previstas no artigo 9.º
+3 - Sempre que não seja possível acertar as confrontações com a representação dos confinantes, mantendo-se a sobreposição, o conflito é objeto do procedimento previsto no artigo 16.º
 
-4 - Excetuam-se do disposto no número anterior as situações em que o maior intervalo entre as linhas poligonais sobrepostas é inferior a 1 % da área do prédio mais pequeno, caso em que a representação gráfica do limite das estremas de cada prédio apresentada no BUPi é automaticamente ajustada pela demarcação de nova linha poligonal, dividindo a parcela em litígio por partes de igual área.
+4 - Excetuam-se do disposto no número anterior as situações em que a área sobreposta é inferior a 1 %, da RGG de menor área, e a configuração da sobreposição respeita o critério de espessura (ce) inferior a 0.05, segundo a fórmula:
 
-5 - Nos casos de sobreposição referidos no n.º 3, o BUPi produzirá os centroides de forma automática, representados no polígono através de um ponto interior ao mesmo e próximo do seu centro geométrico, com a replicação da estrutura de atributos do respetivo polígono.
+ce = 4.(Pi).área/perímetro(elevado a 2')]0,1[
 
-6 - Sempre que o titular declare que não conhece ou que não lhe é possível determinar algum dos limites do prédio, o técnico classifica o vértice associado a essa declaração como incerto.
+5 - Na situação prevista no número anterior, a representação gráfica do limite das estremas de cada prédio apresentada no BUPi é automaticamente ajustada pela demarcação de nova linha poligonal, no sentido longitudinal, dividindo a parcela em litígio por partes de igual área.
 
-7 - No caso referido no número anterior, as linhas poligonais definidas pelo vértice incerto são representadas de forma distinta.
+6 - Ficam ainda excluídas do disposto no n.º 3 as sobreposições inferiores à unidade mínima georreferenciável, que se constitui como a área mínima que é possível desenhar diretamente no BUPi por fotointerpretação, medida em metros quadrados, cuja área seja igual ou inferior a 0,25 m2.
 
-8 - A classificação do vértice prevista no número anterior pode ser alterada por declaração do interessado.
+7 - O disposto nos n.os 4 e 6 é igualmente aplicável às situações em que existam lacunas entre polígonos.
+
+8 - Sempre que o titular declare que não conhece ou que não lhe é possível determinar algum dos limites do prédio, o técnico habilitado classifica o vértice associado a essa declaração como incerto, sendo as linhas poligonais definidas pelo vértice incerto representadas de forma distinta.
+
+9 - A classificação do vértice prevista no número anterior pode ser alterada por declaração do interessado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 3/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2023-222645053), em vigor a partir de 2023-11-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 4/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2019-124879307), em vigor a partir de 2019-09-25, produz efeitos a partir de 2018-11-01

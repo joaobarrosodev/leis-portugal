@@ -10,4 +10,6 @@ b) Declarar a quem pertence o prédio.
 
 3 - Se o notificado declarar que não é o proprietário do prédio mas indicar a quem o mesmo pertence, nos termos da alínea b) do n.º 1, notifica-se a pessoa identificada.
 
+> Alterado pelo/a Artigo 6.º do/a [Decreto Regulamentar n.º 3/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2023-222645053)
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 4/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2019-124879307), em vigor a partir de 2019-09-25, produz efeitos a partir de 2018-11-01

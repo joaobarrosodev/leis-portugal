@@ -1,31 +1,29 @@
-###### Artigo 9.º — Procedimento
+###### Artigo 9.º — Elaboração da representação gráfica georreferenciada com apoio assistido
 
-1 - O procedimento de RGG, a tramitar no BUPi, obedece às seguintes fases:
+1 - (Revogado.)
 
-a) O técnico habilitado procede à sua autenticação no BUPi;
+2 - O interessado ou promotor pode, mediante indicação do número do cartão de cidadão ou do NIF e identificação do prédio, através do BUPi e com o apoio assistido de um técnico habilitado, declarar a localização e os limites das estremas do prédio.
 
-b) O técnico habilitado elabora o polígono do prédio de acordo com as declarações do promotor e submete a RGG no BUPi com apoio na base cartográfica disponibilizada para o efeito, garantindo por termo de responsabilidade, a subscrever eletronicamente no BUPi, o cumprimento das especificações técnicas, da estrutura de atributos e das regras de acertos e confrontações fixadas;
+3 - O procedimento de RGG elaborado com apoio assistido, a tramitar no BUPi, obedece às seguintes fases:
 
-c) O promotor confirma os dados relativos à delimitação do polígono mediante declaração, conforme modelo de formulário eletrónico, constante do anexo i ao presente decreto regulamentar, disponível no BUPi, que deve preferencialmente ser assinada por via eletrónica, como condição para prosseguimento do procedimento;
+a) O técnico habilitado elabora o polígono do prédio de acordo com as declarações do promotor e com apoio na base cartográfica disponibilizada no BUPi ou procede ao carregamento de ficheiro com as coordenadas geográficas do prédio a georreferenciar, garantindo por termo de responsabilidade, submetido eletronicamente, o cumprimento das especificações técnicas, da estrutura de atributos e das regras de acertos de estremas e confrontações fixadas;
 
-d) Quando não seja o promotor da RGG, a pessoa por ele identificada como proprietária é notificada pelo Centro de Coordenação Técnica previsto na alínea a) do n.º 1 do artigo 5.º da Lei n.º 65/2019, de 23 de agosto, para, querendo, promover a retificação da RGG junto do técnico habilitado, no prazo de 20 dias;
+b) O interessado ou o promotor da RGG confirma os dados relativos à delimitação do polígono e restante informação processual mediante termo de responsabilidade, conforme modelo constante do anexo i ao presente decreto regulamentar, disponível no BUPi, que deve ser assinado preferencialmente por via eletrónica.
 
-e) Não havendo lugar à notificação prevista na alínea anterior, ou, havendo-a, quando esteja efetuada a retificação da RGG ou tenha decorrido o prazo indicado na alínea anterior sem se ter procedido a qualquer retificação, a RGG é, consoante o caso, validada, validada com reserva ou recusada nos termos previstos no artigo 4.º;
+4 - Verificando-se a existência de polígonos sobrepostos ou lacunas entre polígonos não sujeitos a ajuste automático nos termos dos n.os 4 a 7 do artigo 7.º o interessado pode recorrer à conciliação administrativa prevista no artigo 16.º
 
-f) (Revogada.)
+5 - Não sendo requerida pelos interessados a conciliação administrativa, o Centro de Coordenação Técnica pode desencadeá-la, comunicando a existência de polígonos não sujeitos a ajuste automático a todos os interessados e promotores, por correio eletrónico ou, em caso de impossibilidade de utilização deste meio, por correio, sob registo postal, para que, no prazo de 20 dias, procedam às correções necessárias junto de um técnico habilitado, sob pena de se manter a validação com reserva para todos os prédios.
 
-g) (Revogada.)
+6 - A comunicação referida no número anterior é acompanhada da seguinte informação:
 
-h) (Revogada.)
+a) A existência de sobreposição de polígonos não sujeitos a ajuste automático;
 
-i) (Revogada.)
+b) As RGG dos prédios confinantes que conflituem com a RGG em causa;
 
-2 - Verificando-se a existência de sobreposição de polígonos com bens do domínio público ou de polígonos não sujeitos a ajuste automático nos termos do n.º 4 do artigo 7.º, o Centro de Coordenação Técnica comunica esse facto aos respetivos promotores e às pessoas identificadas como proprietárias, quando não sejam promotoras, por correio eletrónico ou, em caso de impossibilidade de utilização deste meio, por correio, sob registo postal, para que, no prazo de 20 dias, procedam às correções necessárias junto de um técnico habilitado, sob pena de, consoante o caso, se manter a recusa da RGG ou a sua validação com reserva, ou de a RGG passar a validada com reserva.
+c) Os dados dos promotores e das pessoas identificadas como proprietárias, quando não sejam promotoras.
 
-3 - A comunicação referida no número anterior é acompanhada de informação sobre a existência de bens do domínio público, e ainda, no caso de sobreposição de polígonos não sujeitos a ajuste automático, das RGG dos prédios confinantes que conflituem com a RGG em causa e dos dados dos promotores e das pessoas identificadas como proprietárias, quando não sejam promotoras.
+7 - Não sendo corrigida a sobreposição de polígonos de prédios confinantes nos termos dos n.os 4 e 5, os proprietários dos prédios com RGG validadas com reserva de geometria em virtude da sobreposição de polígonos não sujeitos a ajuste automático podem recorrer ao julgado de paz territorialmente competente, à arbitragem prevista no artigo 20.º da Lei n.º 78/2017, de 17 de agosto, na sua redação atual, e a outros meios jurisdicionais existentes.
 
-4 - Sem prejuízo do disposto no n.º 2, os proprietários dos prédios com RGG validadas com reserva em virtude da sobreposição de polígonos não sujeitos a ajuste automático, podem recorrer ao mecanismo de composição administrativa de interesses, previsto nos artigos 14.º e seguintes.
-
-5 - No caso de promoção prevista no artigo 12.º, o técnico é dispensado do preenchimento do termo de responsabilidade referido na alínea b) do n.º 1 do presente artigo.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 3/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2023-222645053), em vigor a partir de 2023-11-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 4/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2019-124879307), em vigor a partir de 2019-09-25, produz efeitos a partir de 2018-11-01

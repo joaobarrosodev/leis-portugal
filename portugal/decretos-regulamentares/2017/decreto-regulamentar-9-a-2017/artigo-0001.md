@@ -6,20 +6,26 @@ a) As especificações técnicas a observar na elaboração da representação g
 
 b) Os termos e condições do registo de técnicos habilitados no Balcão Único do Prédio (BUPi);
 
-c) O procedimento administrativo de RGG a realizar por via eletrónica no BUPi;
+c) O procedimento administrativo de RGG;
 
-d) O mecanismo de composição administrativa de interesses;
+d) O procedimento de conciliação administrativa;
 
-e) As diligências, tramitação e meios de impugnação do procedimento especial de registo de prédio rústico e misto omisso;
+e) As diligências, tramitação e meios de impugnação do procedimento especial de registo de prédios rústicos e mistos;
 
-f) As formalidades prévias, a tramitação e os meios de impugnação do procedimento especial de justificação de prédio rústico e misto omisso;
+f) As diligências, tramitação e meios de impugnação do procedimento especial de justificação de prédios rústicos e mistos;
 
-g) A articulação do número de identificação de prédio (NIP) com o sistema de identificação usado para efeitos cadastrais, registais, matriciais, agrícolas e florestais;
+g) A articulação do número de identificação de prédio (NIP) com o sistema de identificação usado para efeitos cadastrais, registais e matriciais;
 
 h) Os modelos de declaração a subscrever pelos técnicos habilitados no BUPi e pelos promotores;
 
-i) O apoio a cidadãos com comprovada insuficiência económica; e
+i) (Revogada.)
 
 j) A instalação, condições de funcionamento, interoperabilidade e funcionalidades do BUPi.
+
+k) A metodologia de identificação do domínio público;
+
+l) Os termos da efetivação da promoção oficiosa da RGG.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 3/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2023-222645053), em vigor a partir de 2023-11-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 4/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2019-124879307), em vigor a partir de 2019-09-25, produz efeitos a partir de 2018-11-01
