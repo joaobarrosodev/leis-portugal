@@ -8,4 +8,6 @@ b) Existência, no BUPi, da totalidade dos polígonos dos prédios confinantes s
 
 2 - No caso de existir conflito quanto aos confinantes pode ser assinada uma declaração de aceitação de todos os proprietários dos prédios confinantes, desde que seja corrigida a sobreposição de polígonos e assinada a declaração presencialmente perante técnico habilitado para o efeito, conforme formulário constante do anexo II ao Decreto Regulamentar n.º 9-A/2017, de 3 de novembro.
 
-3 - Se se mantiver a sobreposição de polígonos de prédios confinantes prevista no número anterior, o conflito deve ser apreciado através do procedimento de composição administrativa de interesses.
+3 - Não sendo corrigida a sobreposição de polígonos de prédios confinantes nos termos do número anterior, o conflito é objeto do procedimento de conciliação administrativa.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050), em vigor a partir de 2023-11-02

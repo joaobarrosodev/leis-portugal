@@ -8,6 +8,16 @@ b) Unificar e permitir uma gestão uniforme e informática dos conteúdos cadast
 
 c) Assegurar o acesso à informação pela Administração Pública, pelos cidadãos e pelas empresas, designadamente por via eletrónica e com a garantia da proteção de dados pessoais envolvidos.
 
-2 - O NIP é atribuído a cada prédio, sempre que seja confirmada a coincidência entre a informação constante das bases de dados das descrições prediais do IRN, I. P., e das bases de dados que contêm as inscrições matriciais da AT.
+2 - O NIP é atribuído a cada prédio sempre que seja confirmada a coincidência entre a informação constante das bases de dados das descrições prediais do IRN, I. P., e das bases de dados que contêm as inscrições matriciais da AT, associando-se a RGG ou a configuração geométrica do prédio (CGP) dependendo da informação constar no BUPi ou na carta cadastral.
 
-3 - O NIP corresponde à descrição do registo predial, podendo incluir uma ou mais matrizes, e associa, além da respetiva RGG, quaisquer outros dados e elementos relativos à caracterização do prédio.
+3 - A informação predial única subjacente ao NIP integra designadamente:
+
+a) A descrição e as inscrições do registo predial;
+
+b) A inscrição matricial, quando aplicável;
+
+c) A RGG do prédio, quando não cadastrado, ou a CGP que consta da carta cadastral;
+
+d) Outros dados e elementos relativos à caracterização do prédio e à identificação dos seus titulares que possam ser partilhados no BUPi.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050), em vigor a partir de 2023-11-02

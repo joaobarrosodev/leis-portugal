@@ -4,16 +4,38 @@
 
 a) O procedimento de representação gráfica georreferenciada (RGG), previsto nos artigos 5.º a 12.º da Lei n.º 78/2017, de 17 de agosto, aplicável aos prédios rústicos e mistos, nos municípios que não dispõem de cadastro geométrico da propriedade rústica (CGPR) ou cadastro predial em vigor;
 
-b) O procedimento especial de registo, previsto nos artigos 13.º a 15.º da Lei n.º 78/2017, de 17 de agosto, aplicável aos prédios rústicos e mistos em todo o território nacional, com as especificidades constantes da presente lei.
+b) O procedimento especial de registo, previsto nos artigos 13.º a 15.º da Lei n.º 78/2017, de 17 de agosto, aplicável, com as especificidades constantes da presente lei:
 
-2 - A presente lei cria ainda, no âmbito do sistema de informação cadastral simplificada, o procedimento especial de justificação de prédio rústico e misto omisso, aplicável em todo o território nacional.
+i) Aos prédios rústicos ou mistos não descritos no registo, em todo o território nacional;
 
-3 - O novo sistema de informação cadastral simplificado concorre para a elaboração do cadastro predial rústico no plano nacional.
+ii) Aos prédios rústicos ou mistos descritos no registo, desde que situados em concelhos que não dispõem de CGPR ou cadastro predial em vigor, cuja inscrição de aquisição se encontre desatualizada e constitua a primeira atualização após a realização da RGG.
 
-4 - A presente lei promove igualmente a universalização do Balcão Único do Prédio (BUPi), criado pela Lei n.º 78/2017, de 17 de agosto, enquanto plataforma nacional de registo e cadastro do território (PNRCT), abrangendo os prédios urbanos, rústicos e mistos de todo o território nacional.
+2 - A presente lei cria ainda, no âmbito do sistema de informação cadastral simplificada:
 
-5 - A operacionalização do regime previsto na presente lei depende da celebração de um acordo de colaboração interinstitucional entre o Centro de Coordenação Técnica previsto na alínea a) do n.º 1 do artigo 5.º e cada município, no prazo de um ano a contar da data de entrada em vigor da presente lei.
+a) O procedimento especial de justificação de prédio rústico e misto;
 
-6 - O acordo de colaboração interinstitucional referido no número anterior é publicitado no BUPi, devendo a sua divulgação ser igualmente promovida durante 60 dias, através das autarquias locais, nomeadamente por divulgação de aviso no sítio na Internet do respetivo município e por afixação de editais.
+b) O procedimento de consulta pública destinado à resolução das situações de validação de RGG com reserva de geometria; e
 
-7 - No quadro do Centro de Coordenação Técnica referido no n.º 5, mediante protocolo a celebrar entre a Autoridade Tributária e Aduaneira (AT) e o Instituto dos Registos e Notariado, I. P. (IRN, I. P.), a AT transmite à plataforma BUPi a informação relativa aos prédios inscritos nas matrizes prediais rústica e urbana, localizados no respetivo município, bem como a identificação dos seus titulares, através do nome e número de identificação fiscal, e respetivo domicílio fiscal.
+c) Os procedimentos de inscrição de prédio rústico omisso na matriz predial não cadastral e de alteração de área de prédio rústico inscrito na matriz predial não cadastral.
+
+3 - O procedimento a que se refere a alínea a) do número anterior aplica-se aos prédios rústicos ou mistos não descritos no registo, em todo o território nacional, e ainda aos prédios rústicos ou mistos descritos no registo cuja inscrição de aquisição se encontre desatualizada e constitua a primeira atualização após a realização da RGG, situados em concelhos que não dispõem de CGPR ou cadastro predial em vigor.
+
+4 - Os procedimentos a que se referem as alíneas b) e c) do n.º 2 aplicam-se na área dos municípios que não dispõem de CGPR ou cadastro predial em vigor identificados no anexo i e no anexo ii à presente lei e da qual fazem parte integrante.
+
+5 - A operacionalização do regime previsto na alínea a) do n.º 1 depende da celebração de um acordo de colaboração interinstitucional entre o Instituto dos Registos e do Notariado, I. P. (IRN, I. P.), o Centro de Coordenação Técnica e cada município, que regula:
+
+a) As ações a desenvolver com vista à expansão do sistema de informação cadastral simplificado e do Balcão Único do Prédio (BUPi);
+
+b) O modo de partilha de informação de caracterização e identificação dos prédios rústicos ou mistos e dos seus titulares e de caracterização do território nacional.
+
+6 - Para a realização das ações a que se refere a alínea a) do número anterior, o Centro de Coordenação Técnica, o IRN, I. P., os municípios e as entidades intermunicipais podem estabelecer protocolos de cooperação com outras entidades públicas e privadas.
+
+7 - No quadro do Centro de Coordenação Técnica referido no n.º 5, mediante protocolo a celebrar entre a Autoridade Tributária e Aduaneira (AT) e o IRN, I. P., a AT transmite à plataforma BUPi a informação relativa aos prédios inscritos nas matrizes prediais rústica e urbana, localizados no respetivo município, bem como a identificação dos seus titulares, através do nome e número de identificação fiscal, e respetivo domicílio fiscal.
+
+8 - O Centro de Coordenação Técnica, os municípios e as entidades intermunicipais colaboram entre si na expansão do sistema de informação cadastral simplificado e do BUPi.
+
+9 - O novo sistema de informação cadastral simplificado concorre para a elaboração do cadastro predial rústico no plano nacional.
+
+10 - A presente lei promove igualmente a universalização do BUPi, criado pela Lei n.º 78/2017, de 17 de agosto, enquanto plataforma nacional de registo e cadastro do território (PNRCT), abrangendo os prédios urbanos, rústicos e mistos de todo o território nacional.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050), em vigor a partir de 2023-11-02

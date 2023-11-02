@@ -1,5 +1,11 @@
-###### Artigo 8.º — Procedimento especial de registo de prédio rústico e misto omisso
+###### Artigo 8.º — Procedimento especial de registo de prédio rústico e misto
 
-1 - O procedimento especial de registo de prédio rústico e misto omisso é aplicável aos prédios não descritos no registo ou descritos sem inscrição de aquisição ou reconhecimento de direito de propriedade ou de mera posse em vigor, com as especificidades previstas na presente lei.
+1 - (Revogado.)
 
-2 - Sem prejuízo do disposto no artigo 14.º da Lei n.º 78/2017, de 17 de agosto, o procedimento referido no número anterior pode ser promovido pelos interessados que disponham de documento comprovativo do seu direito de propriedade, na sequência do procedimento de RGG.
+2 - Sem prejuízo do disposto no artigo 14.º da Lei n.º 78/2017, de 17 de agosto, o procedimento especial de registo de prédio rústico e misto pode ser promovido por iniciativa dos interessados, desde que:
+
+a) Disponham de documento comprovativo do seu direito de propriedade e;
+
+b) Ocorra na sequência de RGG, quando se trate de prédio rústico inscrito na matriz não cadastral, ou seja apresentada a CGP, quando o prédio esteja inscrito na matriz cadastral.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050), em vigor a partir de 2023-11-02
