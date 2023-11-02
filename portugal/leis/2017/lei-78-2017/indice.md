@@ -18,11 +18,17 @@
 
 [Artigo 5.º — Representação gráfica georreferenciada](artigo-0005.md)
 
+[Artigo 5.º-A — Bens do domínio público](artigo-0005-a.md)
+
+[Artigo 5.º-B — Acerto de estremas e confrontações](artigo-0005-b.md)
+
 [Artigo 6.º — Legitimidade e competência para a promoção do procedimento](artigo-0006.md)
 
 [Artigo 7.º — Procedimentos](artigo-0007.md)
 
 [Artigo 8.º — Habilitação técnica](artigo-0008.md)
+
+[Artigo 8.º-A — Conferência de documentos](artigo-0008-a.md)
 
 [Artigo 9.º — Promoção oficiosa](artigo-0009.md)
 
@@ -32,7 +38,9 @@
 
 [Artigo 12.º — Prazos e notificações](artigo-0012.md)
 
-#### Secção II — Procedimento especial de registo de prédio rústico e misto omisso
+#### Secção II — Procedimento especial de registo de prédio rústico e misto
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050), em vigor a partir de 2023-11-02
 
 [Artigo 13.º — Competência](artigo-0013.md)
 
@@ -49,6 +57,8 @@
 [Artigo 18.º — Anotação à descrição](artigo-0018.md)
 
 [Artigo 19.º — Dever de apresentação de representação gráfica georreferenciada](artigo-0019.md)
+
+[Artigo 19.º-A — Representação gráfica georreferenciada que abrange vários prédios](artigo-0019-a.md)
 
 [Artigo 20.º — Arbitragem relativa aos litígios de natureza civil](artigo-0020.md)
 
@@ -70,7 +80,7 @@
 
 [Artigo 26.º — Informação cadastral simplificada e sistema nacional de informação geográfica](artigo-0026.md)
 
-[Artigo 27.º — Interconexão e tratamento de dados pessoais](artigo-0027.md)
+[Artigo 27.º — Interconexão de dados e dados em formato aberto](artigo-0027.md)
 
 [Artigo 28.º — Disposição transitória](artigo-0028.md)
 
@@ -85,3 +95,5 @@
 [Artigo 33.º — Produção de efeitos e vigência](artigo-0033.md)
 
 [Artigo 34.º — Entrada em vigor](artigo-0034.md)
+
+[Assinatura](assinatura.md)

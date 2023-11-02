@@ -10,6 +10,8 @@ b) O Balcão Único do Prédio (BUPi).
 
 a) O procedimento de representação gráfica georreferenciada;
 
-b) O procedimento especial de registo de prédio rústico e misto omisso;
+b) O procedimento especial de registo de prédio rústico e misto;
 
-c) O procedimento de identificação, inscrição e registo de prédio sem dono conhecido.
+c) (Revogada.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050), em vigor a partir de 2023-11-02

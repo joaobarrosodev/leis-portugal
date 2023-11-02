@@ -13,3 +13,5 @@ d) Os atos de registo relativos a prédios rústicos ou mistos não descritos, o
 e) Os processos de justificação para primeira inscrição, nos termos dos artigos 116.º e seguintes do Código do Registo Predial, quando instruídos com a representação gráfica georreferenciada do prédio validada ao abrigo da presente lei.
 
 2 - A inscrição dos prédios rústicos omissos na matriz não dá lugar à aplicação de coimas, à instauração de processo de infração tributária ou à liquidação de impostos e juros devidos à data da regularização.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050), em vigor a partir de 2023-11-02

@@ -8,6 +8,8 @@
 
 4 - No caso de prédios com descrição de aquisição, de reconhecimento de direito de propriedade ou de mera posse, e em que a informação disponível se revele insuficiente, o titular é convidado a apresentar ou a obter a representação gráfica georreferenciada do prédio, nos termos previstos na presente lei.
 
-5 - Para efeitos do disposto no número anterior, as entidades referidas no n.º 2 do artigo 6.º e demais entidades públicas têm o dever especial de colaboração com o interessado.
+5 - Para efeitos do disposto no número anterior, as entidades referidas nos n.os 2 e 7 do artigo 6.º e as demais entidades públicas têm o dever especial de colaboração com o interessado.
 
 6 - O regime previsto nos n.os 4 e 5 não é aplicável aos prédios rústicos e mistos situados nas áreas submetidas a cadastro geométrico da propriedade rústica ou a cadastro predial, referidas no artigo 11.º
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050), em vigor a partir de 2023-11-02
