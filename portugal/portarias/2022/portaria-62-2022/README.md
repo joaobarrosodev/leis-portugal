@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2022-01-31 | Portaria n.º 62/2022 |
 | 2023-01-10 | Portaria n.º 23/2023 |
+| 2023-11-04 | Portaria n.º 332/2023 |
