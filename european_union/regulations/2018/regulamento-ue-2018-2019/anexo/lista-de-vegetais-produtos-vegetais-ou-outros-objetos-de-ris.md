@@ -34,7 +34,7 @@ ex 06 02 [**►M15**](http://publications.europa.eu/resource/celex/32023R1174) *
 
 ex 06 02 *Diospyros* L.
 
-ex 06 02 *Fagus* L.
+ex 06 02 [**►M19**](http://publications.europa.eu/resource/celex/32023R2458) *Fagus* L., com exceção dos vegetais para plantação com um máximo de 15 anos, com um diâmetro máximo de 80 mm na base do caule, de *Fagus sylvatica* originários do Reino Unido**◄**
 
 ex 06 02 [**►M5**](http://publications.europa.eu/resource/celex/32021R1936) *Ficus carica* L., com exceção de vegetais para plantação com um ano, com a raiz nua, em dormência, sem folhas, com um diâmetro máximo de 2 cm na base do caule, de *Ficus carica* L. e estacas enraizadas com um ano, sem folhas, de vegetais para plantação, com meio de cultura e com um diâmetro máximo de 1 cm na base do caule, de *Ficus carica* L., originários de Israel**◄**
 
