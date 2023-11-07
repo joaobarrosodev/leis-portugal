@@ -14,9 +14,9 @@ b) os dados históricos dos testes contínuos efetuados na população suína ab
 
 c) as explorações que aplicam condições de habitação controladas estejam localizadas na Bélgica ou na Dinamarca.
 
-4. Sempre que um Estado-Membro execute a derrogação prevista no n.º 3, o Estado-Membro em questão deve informar a Comissão e os restantes Estados-Membros no âmbito do Comité Permanente dos Vegetais, Animais e Alimentos para Consumo Humano e Animal e apresentar um relatório anual à Comissão contendo as informações mencionadas no anexo IV, capítulo II. A Comissão deve publicar a lista dos Estados-Membros que executam a derrogação no seu sítio *web*.
+4. Sempre que um Estado-Membro execute a derrogação prevista no n.º 3 do presente artigo, o Estado-Membro em questão deve informar a Comissão e os restantes Estados-Membros no âmbito do Comité Permanente dos Vegetais, Animais e Alimentos para Consumo Humano e Animal. A Comissão deve publicar no seu sítio Web a lista dos Estados-Membros que executam essa derrogação.
 
-Se um Estado-Membro não apresentar o relatório anual ou este não for satisfatório para os fins do presente artigo, a derrogação deixa de se aplicar àquele Estado-Membro.
+Se um Estado-Membro não apresentar, em conformidade com o artigo 9.º, n.º 1, segundo parágrafo, da Diretiva 2003/99/CE, os dados relativos ao exame para deteção de triquinas referido no anexo IV, capítulo II, do presente regulamento, a derrogação prevista no n.º 3 do presente artigo deixa de ser aplicável a esse Estado-Membro.
 
 5.
 
