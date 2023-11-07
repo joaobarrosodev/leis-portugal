@@ -76,7 +76,7 @@ a) Em caso de problemas graves com a aplicação do Regulamento (CE) n.º 216/20
 
 b) A autoridade competente deve fornecer à Agência as informações pertinentes do ponto de vista da segurança que constam dos relatórios de ocorrência que tenha recebido.
 
-a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/28206601-2ead-48bb-a6ae-349e83caa746.0017.02/DOC_1#E0001)), a autoridade competente deve implantar um sistema de recolha, análise e divulgação adequadas das informações de segurança.
+a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/3184cda9-85ac-11ee-99ba-01aa75ed71a1.0019.03/DOC_1#E0001)), a autoridade competente deve implantar um sistema de recolha, análise e divulgação adequadas das informações de segurança.
 
 b) A Agência deve implantar um sistema para analisar adequadamente todas as informações pertinentes que tenha recebido em matéria de segurança e fornecer sem demora aos Estados-Membros e à Comissão todas as informações, incluindo as recomendações formuladas ou as medidas corretivas a adotar, que se revelem necessárias para dar resposta atempada a um problema de segurança relacionado com os produtos, peças, dispositivos, pessoas ou organizações abrangidos pelo Regulamento (CE) n.º 216/2008 e pelas suas regras de execução.
 

@@ -42,7 +42,7 @@ c) Durante a formação no posto de trabalho, a organização de formação deve
 
 a) As organizações de formação devem manter registos pormenorizados das pessoas que frequentam ou frequentaram uma formação, a fim de demonstrar que foram cumpridos todos os requisitos aplicáveis aos cursos de formação.
 
-b) As organizações de formação devem estabelecer e manter um sistema de registo das qualificações profissionais e das avaliações das técnicas pedagógicas dos instrutores e avaliadores, bem como dos módulos que estão habilitados a ministrar, conforme adequado.
+b) As organizações de formação devem estabelecer e manter um sistema de registo das qualificações profissionais e das avaliações das técnicas pedagógicas dos instrutores e avaliadores, bem como, se for caso disso, dos módulos que estão habilitados a ministrar.
 
 c) Os registos exigidos pelo disposto nas alíneas a) e b) devem ser conservados durante um prazo mínimo de cinco anos, sem prejuízo da legislação nacional aplicável em matéria de proteção de dados:
 

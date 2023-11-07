@@ -70,7 +70,7 @@ c) demonstrar que foram tomadas as medidas corretivas prescritas pela autoridade
 
 A organização de formação deve aplicar todas as medidas de segurança exigidas pela autoridade competente, nos termos do disposto na secção ATCO.AR.C.001, alínea a), ponto 3, para as atividades da organização de formação.
 
-a) As organizações de formação que ministram formação no posto de trabalho devem comunicar à autoridade competente e a qualquer outra organização que o Estado do operador considere dever ser informada, todos os acidentes, incidentes graves e ocorrências, conforme definidos no Regulamento (UE) n.º 996/2010 ([^3^](http://publications.europa.eu/resource/cellar/28206601-2ead-48bb-a6ae-349e83caa746.0017.02/DOC_1#E0003)) e no Regulamento (UE) n.º 376/2014, que resultem da sua atividade de formação.
+a) As organizações de formação que ministram formação no posto de trabalho devem comunicar à autoridade competente e a qualquer outra organização que o Estado do operador considere dever ser informada, todos os acidentes, incidentes graves e ocorrências, conforme definidos no Regulamento (UE) n.º 996/2010 ([^3^](http://publications.europa.eu/resource/cellar/3184cda9-85ac-11ee-99ba-01aa75ed71a1.0019.03/DOC_1#E0003)) e no Regulamento (UE) n.º 376/2014, que resultem da sua atividade de formação.
 
 b) Os relatórios devem ser elaborados tão rapidamente quanto possível e, em qualquer caso, no prazo de 72 horas após a organização de formação ter identificado o problema a que o relatório se reporta, salvo circunstâncias excecionais que o impeçam.
 
