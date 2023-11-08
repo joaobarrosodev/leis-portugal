@@ -40,6 +40,8 @@
 
 [Artigo 18.º — Procedimento de transição de trabalhadores](artigo-0018.md)
 
+[Artigo 18.º-A — Regime transitório aplicável aos atuais trabalhadores com contrato de trabalho](artigo-0018-a.md)
+
 [Artigo 19.º — Gestão de pessoal](artigo-0019.md)
 
 [Artigo 20.º — Auto de transferência](artigo-0020.md)

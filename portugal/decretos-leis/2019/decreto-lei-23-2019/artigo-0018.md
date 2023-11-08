@@ -34,4 +34,8 @@ c) Aos novos recrutamentos dentro dos rácios definidos.
 
 12 - O disposto nos números anteriores é aplicável, com as necessárias adaptações, ao recrutamento de trabalhador adequado ao preenchimento de posto de trabalho anteriormente ocupado por trabalhador que, reunindo condições para ser abrangido pelo n.º 1, tenha cessado funções a título definitivo nos 12 meses anteriores à data do auto de transferência.
 
+13 - O disposto no presente artigo aplica-se, com as necessárias adaptações, aos assistentes operacionais com contrato de trabalho, celebrado ao abrigo do Código do Trabalho, que exerçam funções nos ACES ou centros de saúde das Unidades Locais de Saúde, E. P. E.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 102/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2023-223906278), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 84-E/2022 - Diário da República n.º 239/2022, 1º Suplemento, Série I de 2022-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-e-2022-204734601), em vigor a partir de 2022-12-15
