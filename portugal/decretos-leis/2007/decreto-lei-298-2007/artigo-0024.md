@@ -24,4 +24,6 @@ c) Para os médicos que integrem USF de modelo B, e na situação referida na al
 
 d) Para os restantes profissionais que integrem USF de modelo B, a compensação devida pela prestação de trabalho extraordinário é calculada nos termos da legislação das respectivas carreiras.
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 103/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2017-107541409), em vigor a partir de 2017-06-22

@@ -18,4 +18,6 @@ c) O número de adultos com idade igual ou superior a 75 anos é multiplicado pe
 
 6 - Sem prejuízo do disposto no número anterior procede-se à atualização nele referida sempre que haja alteração do número de profissionais da USF.
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 103/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2017-107541409), em vigor a partir de 2017-06-22

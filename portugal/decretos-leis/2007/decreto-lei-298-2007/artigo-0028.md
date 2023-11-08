@@ -26,4 +26,6 @@ As componentes previstas na alínea a) do n.º 3 e na alínea a) do n.º 4 são 
 
 8 - A remuneração referida neste artigo implica o pagamento de subsídios de férias e de Natal nos termos da lei.
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 103/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01
+
 > Retificado pelo/a [Declaração de Rectificação n.º 81/2007 - Diário da República n.º 176/2007, Série I de 2007-09-12](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/81-2007-640279), em vigor a partir de 2007-08-27

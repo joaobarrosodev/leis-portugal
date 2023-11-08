@@ -56,4 +56,6 @@ e) Na prestação de outros cuidados que se mostrem pertinentes e previstos no P
 
 9 - A carteira básica de serviços e os princípios da carteira adicional de serviços são fixados por portaria do membro do Governo responsável pela área da saúde, mediante prévia participação das organizações profissionais.
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 103/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2017-107541409), em vigor a partir de 2017-06-22

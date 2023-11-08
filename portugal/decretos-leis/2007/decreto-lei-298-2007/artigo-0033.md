@@ -19,3 +19,5 @@ b) A atribuição de incentivos financeiros previstos no artigo 38.º
 5 - As componentes previstas nas alíneas a) e b) do n.º 3 são devidas ao pessoal administrativo, divididas igualmente por todos, sendo paga, mensalmente, a cada um, a respectiva quota-parte.
 
 6 - A remuneração referida neste artigo implica o pagamento de subsídios de férias e de Natal nos termos da lei.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 103/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01

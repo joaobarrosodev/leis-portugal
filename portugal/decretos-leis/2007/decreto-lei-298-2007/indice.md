@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 103/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
@@ -18,6 +20,8 @@
 
 ### Capítulo II — Constituição, dimensão e organização
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 103/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01
+
 [Artigo 7.º — Constituição das USF](artigo-0007.md)
 
 [Artigo 8.º — População abrangida pelas USF](artigo-0008.md)
@@ -27,6 +31,8 @@
 [Artigo 10.º — Organização e funcionamento da USF](artigo-0010.md)
 
 ### Capítulo III — Estrutura orgânica das USF
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 103/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01
 
 [Artigo 11.º — Estrutura orgânica](artigo-0011.md)
 
@@ -38,6 +44,8 @@
 
 ### Capítulo IV — Recursos físicos, técnicos, humanos e financeiros
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 103/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01
+
 [Artigo 15.º — Disposição geral](artigo-0015.md)
 
 [Artigo 16.º — Recursos físicos, técnicos e humanos](artigo-0016.md)
@@ -48,6 +56,8 @@
 
 ### Capítulo V — Extinção das USF, substituição e integração de elementos da equipa multiprofissional
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 103/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01
+
 [Artigo 19.º — Extinção da USF](artigo-0019.md)
 
 [Artigo 20.º — Substituição e integração de elementos da equipa multiprofissional](artigo-0020.md)
@@ -55,6 +65,8 @@
 ### Capítulo VI — Regime de prestação de trabalho da equipa multiprofissional
 
 > Nota: [Artigo 23.º, Decreto-Lei n.º 103/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279) O presente capítulo mantém-se aplicável, até 31 de dezembro de 2024, nos termos dos números 5 e 6 do artigo 36.º do Regime jurídico da organização e do funcionamento das unidades de saúde familiar.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 103/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01
 
 [Artigo 21.º — Disposição geral](artigo-0021.md)
 
@@ -69,6 +81,8 @@
 [Artigo 26.º — Relações hierárquicas e interprofissionais dos elementos da equipa multiprofissional](artigo-0026.md)
 
 ### Capítulo VII — Regime de carreiras, suplementos e incentivos
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 103/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01
 
 [Artigo 27.º — Regime jurídico da relação de trabalho](artigo-0027.md)
 
@@ -92,6 +106,8 @@
 
 ### Capítulo VIII — Outros incentivos
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 103/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01
+
 [Artigo 37.º — Princípios](artigo-0037.md)
 
 [Artigo 38.º — Modalidades de incentivos](artigo-0038.md)
@@ -99,6 +115,8 @@
 [Artigo 39.º — Condições de atribuição de incentivos](artigo-0039.md)
 
 ### Capítulo IX — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 103/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01
 
 [Artigo 40.º — Monitorização, avaliação e acreditação](artigo-0040.md)
 

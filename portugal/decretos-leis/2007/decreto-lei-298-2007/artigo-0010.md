@@ -39,3 +39,5 @@ b) O alargamento pode ser estabelecido até às 24 horas, nos dias úteis, e ent
 c) Pode ainda ser aprovado outro tipo de alargamento, de acordo com as necessidades da população devidamente fundamentadas e em caso de comprovada ausência de respostas alternativas.
 
 6 - O alargamento e a redução do período de funcionamento referidos no número anterior devem ser avaliados pelas ARS, anualmente, de molde a averiguar da pertinência da sua manutenção.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 103/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01
