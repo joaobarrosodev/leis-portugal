@@ -8,4 +8,4 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo — Estados-Membros](anexo/anexo.md)
+[Anexo — Modelo da declaração recapitulativa e respetivas instruções de preenchimento](anexo/anexo.md)
