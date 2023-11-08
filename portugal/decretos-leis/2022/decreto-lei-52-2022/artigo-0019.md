@@ -10,4 +10,6 @@ a) Nos serviços que não tenham natureza de entidade pública empresarial podem
 
 b) Nos serviços que tenham natureza de entidade pública empresarial podem ser criados postos de trabalho adequados à consolidação de trabalhadores com vínculo de emprego público.
 
-4 - A mobilidade e a consolidação previstas no presente artigo são autorizadas pelo membro do Governo responsável pela área da saúde, com faculdade de delegação na ACSS, I. P.
+4 - A mobilidade e a consolidação previstas no presente artigo são autorizadas pelo diretor executivo da Direção Executiva do SNS, I. P.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 102/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2023-223906278), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01

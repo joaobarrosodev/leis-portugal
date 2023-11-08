@@ -2,7 +2,7 @@
 
 1 - Os CRI são constituídos por equipas multidisciplinares de profissionais de saúde, de acordo com a área ou áreas de especialidade.
 
-2 - O regulamento interno do CRI é aprovado pelo conselho de administração no ato da criação, de acordo com o modelo definido pela ACSS, I. P.
+2 - O regulamento interno do CRI é aprovado pelo conselho de administração no ato da criação, de acordo com o modelo aprovado por despacho do membro do Governo responsável pela área da saúde, sob proposta da ACSS, I. P.
 
 3 - Os CRI orientam a sua atividade de acordo com os seguintes princípios:
 
@@ -25,3 +25,5 @@ h) Definição clara dos objetivos quantificados, programados e calendarizados;
 i) Controlo da utilização dos recursos humanos e materiais que lhe estão afetos;
 
 j) Contratualização através da celebração, entre os diretores do CRI e o conselho de administração, de contratos-programa anuais que fixam os objetivos e os meios necessários para os atingir e definem os mecanismos de avaliação periódica, que incluem, entre outros, o plano de atividades anual do CRI, o projeto de orçamento-programa anual, o plano de investimentos e o plano de formação e investigação, devendo o referido contrato-programa ter em conta os objetivos gerais do hospital e os definidos pela tutela, nomeadamente no que respeita aos indicadores de produção, de serviço e de qualidade assistencial estabelecidos no contrato-programa da entidade.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 102/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2023-223906278), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01

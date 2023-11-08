@@ -25,3 +25,5 @@ b) Regime remuneratório, designadamente prémios de desempenho associados à at
 c) A carga horária semanal de funções assistenciais realizadas em instituições privadas e do setor social de prestação de cuidados de saúde, pelos diretores de serviço ou de departamento a que alude o número anterior, incompatível com o regime de dedicação plena.
 
 10 - O regime de dedicação plena previsto no presente artigo é alargado, gradual e progressivamente, a trabalhadores de outras profissões regulamentadas do setor da saúde, nos termos a definir em legislação especial, nomeadamente em sede de regime legal das correspondentes carreiras.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 102/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2023-223906278), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01

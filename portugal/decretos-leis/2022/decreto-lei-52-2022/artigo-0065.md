@@ -17,3 +17,7 @@ ii) Modelos de capitação ajustada pelo risco, desenvolvidos com base nas carat
 iii) Transferências do Orçamento do Estado no caso dos hospitais integrados no setor público administrativo;
 
 e) Adesão a uma gestão partilhada de recursos no âmbito do SNS e a mecanismos de compras conjuntas.
+
+f) Garantia de livre escolha do utente em relação à unidade do SNS onde pretende ter resposta, independentemente do seu local de inscrição e de residência.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 102/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2023-223906278), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01

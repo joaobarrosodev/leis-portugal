@@ -26,4 +26,8 @@ k) Um representante das Comissões de Proteção de Crianças e Jovens da área 
 
 l) Um representante indicado pelos Núcleos de Planeamento e Intervenção Sem-Abrigo, quando existam na área de atuação do ACES.
 
+m) Um representante das Unidades de Intervenção Local nos Comportamentos Aditivos e nas Dependências, designado pelo conselho diretivo do ICAD, I. P.
+
 2 - Os membros do conselho da comunidade são designados por um período de três anos, renovável por iguais períodos, sem prejuízo da sua substituição, a todo o tempo, pelas entidades que os designaram.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 102/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2023-223906278), em vigor a partir de 2023-11-08, produz efeitos a partir de 2024-01-01

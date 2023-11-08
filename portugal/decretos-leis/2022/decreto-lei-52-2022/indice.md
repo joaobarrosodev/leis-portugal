@@ -44,6 +44,8 @@
 
 [Artigo 16.º — Regime de dedicação plena](artigo-0016.md)
 
+[Artigo 16.º-A — Regime de dedicação plena](artigo-0016-a.md)
+
 [Artigo 17.º — Regime excecional de contratação](artigo-0017.md)
 
 [Artigo 18.º — Regime excecional de trabalho suplementar](artigo-0018.md)
