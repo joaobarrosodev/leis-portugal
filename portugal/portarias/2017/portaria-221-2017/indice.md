@@ -10,4 +10,4 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo](anexo/anexo.md)
+[Anexo — Modelos da declaração periódica, do anexo R e respetivas instruções de preenchimento](anexo/anexo.md)
