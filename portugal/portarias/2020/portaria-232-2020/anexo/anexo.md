@@ -1,6 +1,4 @@
-## Anexo
-
-Quadro das obrigações declarativas fiscais abrangidas pelo regime do justo impedimento de curta duração, previsto no artigo 12.º-A do Estatuto da Ordem dos Contabilistas Certificados
+## Anexo — Quadro das obrigações declarativas fiscais abrangidas pelo regime do justo impedimento de curta duração, previsto no artigo 12.º-A do Estatuto da Ordem dos Contabilistas Certificados
 
 Obrigação declarativa
 
@@ -72,6 +70,8 @@ Declaração Periódica de IVA e todos os anexos.
 
 Declaração Recapitulativa.
 
+Declaração Mensal Global - Importação de bens.
+
 Pedido de restituição do IVA - IPSS, entidades religiosas, outras.
 
 Pedido de compensação forfetária.
@@ -141,3 +141,5 @@ Mod. 01-DJR.
 Mod. 02-DJR.
 
 113590401
+
+> Alterado pelo/a Anexo I do/a [Portaria n.º 337/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/portaria/337-2023-223906281), em vigor a partir de 2023-11-08

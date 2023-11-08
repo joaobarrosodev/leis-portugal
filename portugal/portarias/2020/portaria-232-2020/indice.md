@@ -10,4 +10,4 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo](anexo/anexo.md)
+[Anexo — Quadro das obrigações declarativas fiscais abrangidas pelo regime do justo impedimento de curta duração, previsto no artigo 12.º-A do Estatuto da Ordem dos Contabilistas Certificados](anexo/anexo.md)
