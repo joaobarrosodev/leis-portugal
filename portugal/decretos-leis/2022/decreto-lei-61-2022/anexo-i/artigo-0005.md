@@ -10,7 +10,7 @@
 
 a) Representar a DE-SNS, I. P., e o SNS, vinculando-os;
 
-b) Presidir ao conselho de gestão;
+b) Presidir ao conselho de gestão e ao conselho consultivo;
 
 c) Dirigir os trabalhos da assembleia de gestores e convocar as suas reuniões;
 
@@ -33,3 +33,5 @@ h) Exercer as demais competências que lhe forem conferidas por lei ou que nele 
 8 - O mandato do diretor executivo tem a duração de três anos, renovável, até ao limite máximo de três renovações consecutivas, permanecendo este no exercício de funções até à designação de novo titular, sem prejuízo do direito de renúncia nos termos da lei.
 
 9 - A renovação do mandato do diretor executivo depende dos resultados evidenciados no respetivo exercício e o não cumprimento da carta de missão pode determinar a cessação do mandato.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 102/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2023-223906278), em vigor a partir de 2023-11-08

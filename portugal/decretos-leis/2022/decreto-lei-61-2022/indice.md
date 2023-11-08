@@ -70,6 +70,8 @@
 
 [Artigo 9.º — Fiscal único](anexo-i/artigo-0009.md)
 
+[Artigo 9.º-A — Conselho consultivo](anexo-i/artigo-0009-a.md)
+
 ### Capítulo III — Da organização e do regime financeiro e patrimonial
 
 [Artigo 10.º — Organização interna](anexo-i/artigo-0010.md)
@@ -85,6 +87,8 @@
 [Artigo 15.º — Património](anexo-i/artigo-0015.md)
 
 [Artigo 16.º — Instrumentos de gestão de pessoal](anexo-i/artigo-0016.md)
+
+[Artigo 16.º-A — Cargos de direção intermédia](anexo-i/artigo-0016-a.md)
 
 ## Anexo II — (a que se refere o artigo 7.º)
 
