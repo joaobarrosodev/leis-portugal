@@ -1,7 +1,9 @@
 ###### Artigo 14.º — Remuneração
 
-1 - A remuneração base dos trabalhadores dos centros é fixada por países ou zonas geográficas, com base em índices de comparação de preços e níveis de vida fixados pela Organização para a Cooperação e Desenvolvimento Económico, tendo em conta a retribuição mínima fixada na lei local, bem como os salários em vigor no local de exercício da actividade para funções idênticas.
+1 - (Revogado.)
 
-2 - Os montantes pecuniários da remuneração base dos trabalhadores dos centros são fixados por decreto regulamentar.
+2 - A remuneração base dos trabalhadores dos centros é fixada por países de acordo com as tabelas remuneratórias definidas para os trabalhadores dos serviços periféricos externos do Ministério dos Negócios Estrangeiros, aplicáveis às categorias de técnico superior, assistente técnico e assistente operacional.
 
-3 - O decreto regulamentar a que se refere o número anterior define as condições em que podem ocorrer alterações remuneratórias.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 103-A/2023 - Diário da República n.º 217/2023, 1º Suplemento, Série I de 2023-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-a-2023-224081984), em vigor a partir de 2023-11-10, produz efeitos a partir de 2023-01-01
