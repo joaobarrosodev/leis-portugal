@@ -16,6 +16,8 @@
 
 [Artigo 5.º-A — Impenhorabilidade dos apoios extraordinários](artigo-0005-a.md)
 
+[Artigo 5.º-B — Rendimentos abrangidos](artigo-0005-b.md)
+
 ### Capítulo II — Apoio extraordinário à renda
 
 [Artigo 6.º — Modelo do apoio](artigo-0006.md)
@@ -27,6 +29,8 @@
 [Artigo 9.º — Elementos de informação](artigo-0009.md)
 
 [Artigo 10.º — Comunicação aos agregados elegíveis](artigo-0010.md)
+
+[Artigo 10.º-A — Reclamações e pedidos de esclarecimento](artigo-0010-a.md)
 
 [Artigo 11.º — Cessação do apoio](artigo-0011.md)
 
@@ -63,6 +67,10 @@
 [Artigo 23.º — Imposto sobre o rendimento das pessoas singulares e contribuições para a segurança social](artigo-0023.md)
 
 [Artigo 24.º — Pagamentos indevidos](artigo-0024.md)
+
+[Artigo 24.º-A — Exceção à aplicação da condição de recursos](artigo-0024-a.md)
+
+[Artigo 24.º-B — Exceção ao conceito de rendimento disponível no âmbito do Código da Insolvência e Recuperação de Empresas](artigo-0024-b.md)
 
 [Artigo 25.º — Entrada em vigor e vigência](artigo-0025.md)
 
