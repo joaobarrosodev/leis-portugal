@@ -50,6 +50,8 @@
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — (a que se refere o artigo 15.º)
 
 [Artigo 1.º — Categorias](anexo-i/artigo-0001.md)
