@@ -4,9 +4,13 @@
 
 ### Capítulo I — Do Governo Regional da Madeira
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto Regulamentar Regional n.º 15/2023/M - Diário da República n.º 218/2023, Série I de 2023-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/15-2023-224081980), em vigor a partir de 2023-11-11, produz efeitos a partir de 2023-10-17
+
 [Artigo 1.º — Estrutura do Governo Regional da Madeira](artigo-0001.md)
 
 ### Capítulo II — Da Presidência e Secretarias Regionais
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto Regulamentar Regional n.º 15/2023/M - Diário da República n.º 218/2023, Série I de 2023-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/15-2023-224081980), em vigor a partir de 2023-11-11, produz efeitos a partir de 2023-10-17
 
 [Artigo 2.º — Presidência do Governo](artigo-0002.md)
 
@@ -32,9 +36,13 @@
 
 ### Capítulo III — Gabinetes dos membros do Governo Regional
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto Regulamentar Regional n.º 15/2023/M - Diário da República n.º 218/2023, Série I de 2023-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/15-2023-224081980), em vigor a partir de 2023-11-11, produz efeitos a partir de 2023-10-17
+
 [Artigo 13.º — Composição dos gabinetes](artigo-0013.md)
 
 ### Capítulo IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto Regulamentar Regional n.º 15/2023/M - Diário da República n.º 218/2023, Série I de 2023-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/15-2023-224081980), em vigor a partir de 2023-11-11, produz efeitos a partir de 2023-10-17
 
 [Artigo 14.º — Alterações e reestruturações orgânicas](artigo-0014.md)
 

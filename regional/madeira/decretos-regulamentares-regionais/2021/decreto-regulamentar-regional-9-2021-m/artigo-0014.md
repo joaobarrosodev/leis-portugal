@@ -7,3 +7,5 @@
 3 - A estrutura interna dos departamentos regionais deve contemplar um serviço que assegure o desenvolvimento das atribuições cometidas às Unidades de Gestão, previstas no artigo 71.º do Decreto Legislativo Regional n.º 18/2020/M, de 31 de dezembro.
 
 4 - Os diplomas orgânicos dos departamentos regionais e dos respetivos serviços que se revelem necessários à execução do presente diploma estão sujeitos a parecer prévio favorável do membro do Governo com a tutela das áreas das finanças e da administração pública.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto Regulamentar Regional n.º 15/2023/M - Diário da República n.º 218/2023, Série I de 2023-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/15-2023-224081980), em vigor a partir de 2023-11-11, produz efeitos a partir de 2023-10-17

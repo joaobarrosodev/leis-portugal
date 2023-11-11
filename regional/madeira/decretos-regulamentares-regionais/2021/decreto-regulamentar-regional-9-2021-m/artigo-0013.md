@@ -8,4 +8,6 @@
 
 4 - Enquanto se mantiver em vigor o regime remuneratório transitório previsto no n.º 2 do artigo 55.º do Decreto Legislativo Regional n.º 18/2020/M, de 31 de dezembro, e sem prejuízo do direito de opção estabelecido nos n.os 10 e 11 do artigo 13.º do Decreto-Lei n.º 11/2012, de 20 de janeiro, o motorista que não seja detentor de uma relação jurídica de emprego é remunerado pelo nível 4 da tabela remuneratória única dos trabalhadores que exercem funções públicas, acrescida dos suplementos a que se refere aquele normativo.
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto Regulamentar Regional n.º 15/2023/M - Diário da República n.º 218/2023, Série I de 2023-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/15-2023-224081980), em vigor a partir de 2023-11-11, produz efeitos a partir de 2023-10-17
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 10/2021/M - Diário da República n.º 213/2021, Série I de 2021-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2021-173732862), em vigor a partir de 2021-11-04, produz efeitos a partir de 2021-09-29

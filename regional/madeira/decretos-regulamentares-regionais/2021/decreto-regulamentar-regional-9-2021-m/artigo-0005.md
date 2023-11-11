@@ -64,6 +64,8 @@ b) PATRIRAM - Titularidade e Gestão do Património Público Regional, S. A.
 
 7 - Podem ainda ser cometidas à Secretaria Regional das Finanças atribuições de coordenação e supervisão de atividades comuns ou de funcionamento em rede, intra ou interdepartamental, nos termos e para os efeitos do disposto nos artigos 8.º e 9.º do Decreto Legislativo Regional n.º 17/2007/M, de 12 de novembro, alterado pelo Decreto Legislativo Regional n.º 24/2012/M, de 30 de agosto e pelo Decreto Legislativo Regional n.º 2/2013/M, de 2 de janeiro.
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto Regulamentar Regional n.º 15/2023/M - Diário da República n.º 218/2023, Série I de 2023-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/15-2023-224081980), em vigor a partir de 2023-11-11, produz efeitos a partir de 2023-10-17
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 16/2021/M - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2021-176147944), em vigor a partir de 2021-12-21
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 10/2021/M - Diário da República n.º 213/2021, Série I de 2021-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2021-173732862), em vigor a partir de 2021-11-04, produz efeitos a partir de 2021-09-29

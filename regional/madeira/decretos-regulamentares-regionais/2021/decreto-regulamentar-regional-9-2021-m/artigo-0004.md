@@ -38,4 +38,6 @@ d) StartUp Madeira.
 
 4 - A Secretaria Regional de Economia assegura ainda os meios indispensáveis ao funcionamento do Centro de Arbitragem de Conflitos de Consumo da Região Autónoma da Madeira.
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto Regulamentar Regional n.º 15/2023/M - Diário da República n.º 218/2023, Série I de 2023-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/15-2023-224081980), em vigor a partir de 2023-11-11, produz efeitos a partir de 2023-10-17
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 10/2021/M - Diário da República n.º 213/2021, Série I de 2021-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2021-173732862), em vigor a partir de 2021-11-04, produz efeitos a partir de 2021-09-29
