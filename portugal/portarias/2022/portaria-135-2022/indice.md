@@ -10,6 +10,10 @@
 
 [Artigo 4.º — Conta-corrente de IVA e financiamento](artigo-0004.md)
 
+[Artigo 4.º-A — Operacionalização](artigo-0004-a.md)
+
 [Artigo 5.º — Transmissão eletrónica de dados](artigo-0005.md)
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
+
+[Assinatura](assinatura.md)
