@@ -212,7 +212,10 @@
 | Ceftiofur | Soma de todos os resíduos que conservem a estrutura de beta-lactama expressos em desfuroilceftiofur | Todos os mamíferos destinados à produção de alimentos | 1 000 μg/kg 2 000 μg/kg 2 000 μg/kg 6 000 μg/kg 100 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes anti-infecciosos/antibióticos |
 | *Centellae asiaticae extractum* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | Cetamina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| Cetoprofeno | NÃO SE APLICA | Bovinos, suínos, equídeos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼M89](http://publications.europa.eu/resource/celex/32023R2194) |  |  |  |  |  |  |
+| Cetoprofeno | NÃO SE APLICA | Bovinos, suínos, *equídeos* | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| Cetoprofeno | Aves de capoeira | 10 μg/kg 30 μg/kg 10 μg/kg 10 μg/kg | Músculo Pele e tecido adiposo em proporções naturais Fígado Rim | Não utilizar em animais produtores de ovos para consumo humano | NENHUMA ENTRADA |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Cetrimida | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Chrysanthemi cinerariifolii flos* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | Cialotrina | Cialotrina (soma dos isómeros) | Bovinos | 500 μg/kg 50 μg/kg 50 μg/kg | Tecido adiposo Rim Leite | No tocante ao leite, devem ser respeitadas as disposições suplementares da Directiva 94/29/CE do Conselho | Agentes antiparasitários/Agentes activos contra os ectoparasitas |
@@ -808,10 +811,9 @@
 | Quatresina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso como conservante em concentração máxima até 0,5 % | NENHUMA ENTRADA |
 | *Quercus cortex* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Quimotripsina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| [▼M63](http://publications.europa.eu/resource/celex/32016R0576) |  |  |  |  |  |  |
-| Rafoxanida | Rafoxanida | Bovinos | 30 μg/kg 30 μg/kg 10 μg/kg 40 μg/kg | Músculo Tecido adiposo Fígado Rim | NENHUMA ENTRADA | Agentes antiparasitários/Agentes ativos contra os endoparasitas |
-| Ovinos | 100 μg/kg 250 μg/kg 150 μg/kg 150 μg/kg | Músculo Tecido adiposo Fígado Rim |  |  |  |  |
-| Bovinos, ovinos | 10 μg/kg | Leite | O LMR provisório expira em 31 de dezembro de 2017 |  |  |  |
+| [▼M90](http://publications.europa.eu/resource/celex/32023R2203) |  |  |  |  |  |  |
+| Rafoxanida | Rafoxanida | Todos os ruminantes, exceto ovinos | 30 μg/kg 30 μg/kg 10 μg/kg 40 μg/kg 10 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA | Agentes antiparasitários/Agentes (ativos) contra os endoparasitas |
+| Ovinos | 100 μg/kg 250 μg/kg 150 μg/kg 150 μg/kg 10 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Rhei radix*, extractos padronizados e respectivas preparações | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Ribonucleato de manganês | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso oral | NENHUMA ENTRADA |
