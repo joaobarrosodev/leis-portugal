@@ -29,3 +29,7 @@ v) A Direção de Infraestruturas de Tecnologias de Informação e Comunicação
 3 - Por deliberação do conselho diretivo, a publicar no Diário da República, podem ainda ser criados núcleos, sendo as suas competências definidas naquela deliberação.
 
 4 - O número total de núcleos não pode, em cada momento, exceder o limite máximo de 18.
+
+5 - O limite máximo previsto no número anterior ascende a 19, para efeitos do disposto na Resolução do Conselho de Ministros n.º 13/2023, de 10 de fevereiro, e durante a respetiva vigência.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 348/2023 - Diário da República n.º 219/2023, Série I de 2023-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/348-2023-224139048), em vigor a partir de 2023-11-14
