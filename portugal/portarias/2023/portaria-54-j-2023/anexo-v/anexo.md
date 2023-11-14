@@ -2,4 +2,8 @@
 
 Montantes das ajudas
 
-(ver documento original)
+| Compensação pela perda de receita | Ajuda(euro)/ha) |
+| --- | --- |
+|  |  |
+| Replantação de vinhas instaladas... | 1 500 |
+| Sobreenxertia ou reenxertia... | 1 000 |
