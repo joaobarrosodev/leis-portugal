@@ -12,13 +12,19 @@
 
 [Artigo 5.º — Destinatários](artigo-0005.md)
 
+[Artigo 5.º-A — Direitos e deveres das pessoas residentes](artigo-0005-a.md)
+
+[Artigo 5.º-B — Direitos e deveres dos familiares e pessoas de referência](artigo-0005-b.md)
+
 [Artigo 6.º — Capacidade](artigo-0006.md)
 
 [Artigo 7.º — Modalidades de alojamento](artigo-0007.md)
 
-[Artigo 8.º — Serviços](artigo-0008.md)
+[Artigo 8.º — Serviços, atividades e cuidados](artigo-0008.md)
 
 [Artigo 9.º — Processo individual](artigo-0009.md)
+
+[Artigo 9.º-A — Plano individual de cuidados](artigo-0009-a.md)
 
 [Artigo 10.º — Contrato de prestação de serviços](artigo-0010.md)
 
@@ -26,11 +32,15 @@
 
 [Artigo 12.º — Pessoal](artigo-0012.md)
 
+[Artigo 12.º-A — Formação](artigo-0012-a.md)
+
 [Artigo 13.º — Acesso à informação](artigo-0013.md)
 
 [Artigo 14.º — Regulamento interno](artigo-0014.md)
 
 [Artigo 15.º — Condições de implantação](artigo-0015.md)
+
+[Artigo 15.º-A — Qualidade](artigo-0015-a.md)
 
 [Artigo 16.º — Edifício](artigo-0016.md)
 
@@ -45,6 +55,8 @@
 [Artigo 21.º — Revogação](artigo-0021.md)
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Áreas funcionais](anexo-i/anexo.md)
 

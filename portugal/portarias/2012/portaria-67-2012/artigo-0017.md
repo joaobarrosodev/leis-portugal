@@ -11,3 +11,9 @@
 a) Acesso principal para os residentes, colaboradores e visitantes;
 
 b) Acesso de serviço destinado às áreas de serviços e ao acesso de viaturas para cargas e descargas e recolha de lixo.
+
+5 - Nas estruturas residenciais com capacidade até 20 residentes, inclusive, o acesso principal pode coincidir com o acesso de serviço.
+
+6 - Os n.os 2 e 4 do presente artigo não se aplicam às ERPI com capacidade até 20 residentes, inclusive.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 349/2023 - Diário da República n.º 219/2023, Série I de 2023-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/349-2023-224139049), em vigor a partir de 2023-11-14
