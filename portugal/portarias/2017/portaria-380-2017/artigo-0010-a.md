@@ -38,9 +38,11 @@ iv) A anulação do registo do administrador ou qualquer outro motivo que limite
 
 c) Os atos praticados ao abrigo do presente artigo não carecem de qualquer tipo de assinatura para serem válidos, garantindo o sistema informático de suporte à atividade dos tribunais administrativos e fiscais a integralidade e autenticidade dos mesmos.
 
-3 - Mediante protocolo a celebrar com o Instituto de Gestão Financeira e Equipamentos da Justiça, I. P., as entidades públicas podem realizar as comunicações previstas neste artigo através de serviço de interoperabilidade entre o sistema informático de suporte à atividade dos tribunais administrativos e fiscais e o respetivo sistema de informação.
+3 - Mediante protocolo a celebrar com o Instituto de Gestão Financeira e Equipamentos da Justiça, I. P., podem as entidades públicas realizar as comunicações previstas neste artigo, incluindo o envio de peças processuais e documentos, através de serviço de interoperabilidade entre o respetivo sistema de informação e o sistema informático de suporte à atividade dos tribunais administrativos e fiscais, e fixar as condições desse envio, designadamente a respetiva dimensão.
 
 > Nota: [Artigo 3.º, Portaria n.º 100/2020 - Diário da República n.º 79/2020, Série I de 2020-04-22](https://diariodarepublica.pt/dr/detalhe/portaria/100-2020-132244586) A produção de efeitos do presente artigo é suspensa até dia 26 de janeiro de 2021.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 360-A/2023 - Diário da República n.º 220/2023, 1º Suplemento, Série I de 2023-11-14](https://diariodarepublica.pt/dr/detalhe/portaria/360-a-2023-224227443), em vigor a partir de 2023-11-15
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 100/2020 - Diário da República n.º 79/2020, Série I de 2020-04-22](https://diariodarepublica.pt/dr/detalhe/portaria/100-2020-132244586), em vigor a partir de 2021-01-27
 
