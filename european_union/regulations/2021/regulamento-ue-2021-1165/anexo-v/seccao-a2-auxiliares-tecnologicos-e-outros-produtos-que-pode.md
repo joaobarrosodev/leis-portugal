@@ -4,7 +4,7 @@ As condições e restrições específicas estabelecidas no presente anexo são 
 
 | Designação | Autorizado unicamente na transformação dos seguintes géneros alimentícios biológicos | Condições e limites específicos |
 | --- | --- | --- |
-| Água | Produtos de origem vegetal ou animal | Água potável, na aceção da Diretiva 98/83/CE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/922fa375-ad39-11ed-8912-01aa75ed71a1.0020.02/DOC_1#E0025). |
+| Água | Produtos de origem vegetal ou animal | Água potável, na aceção da Diretiva 98/83/CE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/cf37e4f5-8911-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0028). |
 | Cloreto de cálcio | Produtos de origem vegetal Enchidos à base de carne | Agente de coagulação. |
 | Carbonato de cálcio | Produtos de origem vegetal |  |
 | Hidróxido de cálcio | Produtos de origem vegetal |  |
@@ -21,7 +21,7 @@ As condições e restrições específicas estabelecidas no presente anexo são 
 | Extrato de lúpulo | Produtos de origem vegetal | Unicamente para fins antimicrobianos. De produção biológica, quando disponível. |
 | Extrato de colofónia | Produtos de origem vegetal | Unicamente para fins antimicrobianos. De produção biológica, quando disponível. |
 | [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |
-| Ácido clorídrico | Gelatina Queijos Gouda, Edam e Maasdammer, Boerenkaas, Friese e Leidse Nagelkaas | Produção de gelatina de acordo com o Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/922fa375-ad39-11ed-8912-01aa75ed71a1.0020.02/DOC_1#E0026). Regulação do pH da salmoura na transformação dos queijos. |
+| Ácido clorídrico | Gelatina Queijos Gouda, Edam e Maasdammer, Boerenkaas, Friese e Leidse Nagelkaas | Produção de gelatina de acordo com o Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/cf37e4f5-8911-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0029). Regulação do pH da salmoura na transformação dos queijos. |
 | Hidróxido de amónio | Gelatina | Produção de gelatina de acordo com o Regulamento (CE) n.º 853/2004. |
 | Peróxido de hidrogénio | Gelatina | Produção de gelatina de acordo com o Regulamento (CE) n.º 853/2004. |
 | Dióxido de carbono | Produtos de origem vegetal ou animal |  |

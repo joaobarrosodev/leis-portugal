@@ -20,17 +20,25 @@ Para efeitos de cálculo das percentagens referidas no artigo 30.º, n.º 5, do 
 | E 270 | Ácido láctico | Produtos de origem vegetal ou animal |  |
 | E 290 | Dióxido de carbono | Produtos de origem vegetal ou animal |  |
 | E 296 | Ácido málico | Produtos de origem vegetal |  |
-| E 300 | Ácido ascórbico | Produtos de origem vegetal Produtos à base de carne |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32023R2229) |  |  |  |
+| E 300 | Ácido ascórbico | Produtos de origem vegetal Produtos à base de carne [categoria 08.3 [(^2^)](http://publications.europa.eu/resource/cellar/cf37e4f5-8911-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0027)] e preparados de carne [categoria 08.2 [(^2^)](http://publications.europa.eu/resource/cellar/cf37e4f5-8911-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0027)] aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |  |
 | E 301 | Ascorbato de sódio | Produtos à base de carne | Só pode ser utilizado em associação com nitratos e nitritos. |
 | E 306* | Extrato rico em tocoferóis | Produtos de origem vegetal ou animal | Antioxidante. |
-| E 322* | Lecitinas | Produtos de origem vegetal Produtos lácteos | Unicamente de produção biológica. |
+| [▼M2](http://publications.europa.eu/resource/celex/32023R2229) |  |  |  |
+| E 322* | Lecitinas | Produtos de origem vegetal Produtos de origem animal | Unicamente de produção biológica |
+| [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |  |
 | E 325 | Lactato de sódio | Produtos de origem vegetal Produtos à base de leite e produtos à base de carne |  |
 | E 330 | Ácido cítrico | Produtos de origem vegetal ou animal |  |
 | E 331 | Citratos de sódio | Produtos de origem vegetal ou animal |  |
 | E 333 | Citratos de cálcio | Produtos de origem vegetal |  |
 | E 334 | Ácido tartárico (L(+)-) | Produtos de origem vegetal Hidromel |  |
-| E 335 | Tartaratos de sódio | Produtos de origem vegetal |  |
-| E 336 | Tartaratos de potássio | Produtos de origem vegetal |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32023R2229) |  |  |  |
+| E 335 | Tartaratos de sódio | Produtos de origem vegetal | A partir de 1 de janeiro de 2027, unicamente de produção biológica |
+| E 336 | Tartaratos de potássio | Produtos de origem vegetal | A partir de 1 de janeiro de 2027, unicamente de produção biológica |
+| [▼M2](http://publications.europa.eu/resource/celex/32023R2229) |  |  |  |
+| E 337 | Tartarato de potássio e sódio | Produtos de origem vegetal | A partir de 1 de janeiro de 2027, unicamente de produção biológica |
+| [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |  |
 | E 341(i) | Fosfato monocálcico | Farinha autolevedante | Agente levedante. |
 | E 392* | Extratos de alecrim | Produtos de origem vegetal ou animal | Unicamente de produção biológica. |
 | E 400 | Ácido algínico | Produtos de origem vegetal Produtos lácteos |  |
@@ -62,10 +70,10 @@ Para efeitos de cálculo das percentagens referidas no artigo 30.º, n.º 5, do 
 | E 553b | Talco | Produtos de origem vegetal Enchidos à base de carne | Enchidos à base de carne: unicamente tratamento de superfície. |
 | [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |  |
 | E 901 | Cera de abelhas | Produtos de confeitaria | Agente de revestimento. Unicamente de produção biológica. |
-| E 903 | Cera de carnaúba | Produtos de confeitaria Citrinos | Agente de revestimento. Método de atenuação no caso do tratamento obrigatório dos frutos pelo frio extremo, como medida de quarentena obrigatória contra organismos prejudiciais, de acordo com a Diretiva de Execução (UE) 2017/1279 da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/922fa375-ad39-11ed-8912-01aa75ed71a1.0020.02/DOC_1#E0024). Unicamente de produção biológica. |
+| E 903 | Cera de carnaúba | Produtos de confeitaria Citrinos | Agente de revestimento. Método de atenuação no caso do tratamento obrigatório dos frutos pelo frio extremo, como medida de quarentena obrigatória contra organismos prejudiciais, de acordo com a Diretiva de Execução (UE) 2017/1279 da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/cf37e4f5-8911-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0026). Unicamente de produção biológica. |
 | E 938 | Árgon | Produtos de origem vegetal ou animal |  |
 | E 939 | Hélio | Produtos de origem vegetal ou animal |  |
 | E 941 | Azoto | Produtos de origem vegetal ou animal |  |
 | E 948 | Oxigénio | Produtos de origem vegetal ou animal |  |
 | E 968 | Eritritol | Produtos de origem vegetal ou animal | Unicamente de produção biológica, sem recurso à tecnologia de permuta iónica. |
-| (^1^) Diretiva de Execução (UE) 2017/1279 da Comissão, de 14 de julho de 2017, que altera os anexos I a V da Diretiva 2000/29/CE do Conselho, relativa às medidas de proteção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade (JO L 184 de 15.7.2017, p. 33). |  |  |  |
+| (^1^) Diretiva de Execução (UE) 2017/1279 da Comissão, de 14 de julho de 2017, que altera os anexos I a V da Diretiva 2000/29/CE do Conselho, relativa às medidas de proteção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade (JO L 184 de 15.7.2017, p. 33). (^2^) Categorias de géneros alimentícios constantes do anexo II, parte D, do Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo aos aditivos alimentares (JO L 354 de 31.12.2008, p. 16). |  |  |  |

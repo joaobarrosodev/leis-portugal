@@ -14,6 +14,10 @@
 | 3b101 | Carbonato de ferro(II) (siderite) |  |
 | 3b103 | Sulfato de ferro(II) mono-hidratado |  |
 | 3b104 | Sulfato de ferro(II) hepta-hidratado |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32023R2229) |  |  |
+| 3b107 | Quelato de ferro(II) de hidrolisados de proteína | De soja de produção biológica, quando disponível. |
+| 3b110 | Complexo ferro-dextrano 10 % | Utilização limitada em conformidade com o Regulamento (UE) 2020/354 da Comissão como alimento para animais com objetivos nutricionais específicos: compensação da insuficiência da disponibilidade de ferro após o nascimento. Apenas para leitões não desmamados. O meio de cultura para o processo de fermentação do dextrano não deve ser proveniente de OGM. Utilização limitada a uma aplicação seletiva. Apenas para os leitões necessitados e por um período limitado. |
+| [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |
 | 3b201 | Iodeto de potássio |  |
 | 3b202 | Iodato de cálcio anidro |  |
 | 3b203 | Iodato de cálcio anidro granulado revestido |  |
@@ -25,17 +29,29 @@
 | 3b402 | Carbonato di-hidróxido de cobre(II) mono-hidratado |  |
 | 3b404 | Óxido de cobre (II) |  |
 | 3b405 | Sulfato de cobre(II) penta-hidratado |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32023R2229) |  |  |
+| 3b407 | Quelato de cobre(II) de hidrolisados de proteínas | De soja de produção biológica, quando disponível. |
+| [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |
 | 3b409 | Cloreto tri-hidróxido de dicobre |  |
 | 3b502 | Óxido de manganês(II) |  |
 | 3b503 | Sulfato manganoso mono-hidratado |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32023R2229) |  |  |
+| 3b505 | Quelatos de manganês de hidrolisados de proteínas | De soja de produção biológica, quando disponível. |
+| [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |
 | 3b603 | Óxido de zinco |  |
 | 3b604 | Sulfato de zinco hepta-hidratado |  |
 | 3b605 | Sulfato de zinco mono-hidratado |  |
 | 3b609 | Hidroxicloreto de zinco mono-hidratado |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32023R2229) |  |  |
+| 3b612 | Quelatos de zinco e de hidrolisados de proteínas | De soja de produção biológica, quando disponível. |
+| [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |
 | 3b701 | Molibdato de sódio di-hidratado |  |
 | 3b801 | Selenito de sódio |  |
 | 3b802 3b803 | Selenito de sódio granulado revestido Selenato de sódio |  |
 | 3b810 | Levedura selenizada, *Saccharomyces cerevisiae* CNCM I-3060, inativada |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32023R2229) |  |  |
+| 3b810i | Levedura selenizada *Saccharomyces cerevisiae* CNCM I-3060, inativada |  |
+| [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |
 | 3b811 | Levedura selenizada, *Saccharomyces cerevisiae* NCYC R397, inativada |  |
 | 3b812 | Levedura selenizada, *Saccharomyces cerevisiae* CNCM I-3399, inativada |  |
 | 3b813 | Levedura selenizada, *Saccharomyces cerevisiae* NCYC R646, inativada |  |
