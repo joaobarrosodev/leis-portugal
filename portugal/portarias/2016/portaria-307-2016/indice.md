@@ -7,3 +7,5 @@
 [Artigo 2.º — Alteração à Portaria n.º 90/2014, de 22 de abril](artigo-0002.md)
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
+
+[Assinatura](assinatura.md)
