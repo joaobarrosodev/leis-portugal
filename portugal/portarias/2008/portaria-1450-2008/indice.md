@@ -22,9 +22,9 @@
 
 ##### Subsecção II — Subunidades das unidades especializadas
 
-[Artigo 5.º — Unidade de Controlo Costeiro](artigo-0005.md)
+[Artigo 5.º — Unidade de Controlo Costeiro e de Fronteiras](artigo-0005.md)
 
-[Artigo 6.º — Unidade de Acção Fiscal](artigo-0006.md)
+[Artigo 6.º — Unidade de Ação Fiscal](artigo-0006.md)
 
 [Artigo 7.º — Unidade Nacional de Trânsito](artigo-0007.md)
 
@@ -48,7 +48,7 @@
 
 [Anexo I — Dispositivo dos comandos territoriais](anexo-i/anexo.md)
 
-[Anexo II — Dispositivo da Unidade de Controlo Costeiro](anexo-ii/anexo.md)
+[Anexo II — Dispositivo da Unidade de Controlo Costeiro e de Fronteiras](anexo-ii/anexo.md)
 
 [Anexo III — Dispositivo da Unidade de Acção Fiscal](anexo-iii/anexo.md)
 
