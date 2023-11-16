@@ -18,4 +18,6 @@ g) Aderir ao Programa Wine in Moderation, no âmbito do apoio do Eixo 2.
 
 2 - O não cumprimento do disposto na alínea f) do número anterior condiciona a aceitação de futuras candidaturas a este regime de apoio, até à apresentação do respetivo relatório ao IVV, I. P.
 
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 375/2023 - Diário da República n.º 221/2023, Série I de 2023-11-15](https://diariodarepublica.pt/dr/detalhe/portaria/375-2023-224268569), em vigor a partir de 2023-11-16
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 307/2016 - Diário da República n.º 234/2016, Série I de 2016-12-07](https://diariodarepublica.pt/dr/detalhe/portaria/307-2016-105323791), em vigor a partir de 2016-12-08

@@ -15,3 +15,5 @@
 7 - O financiamento não pode ser utilizado para suportar o imposto sobre o valor acrescentado (IVA), exceto se os beneficiários do apoio estiverem sujeitos ao regime de isenção ou integrados em regime misto.
 
 8 - No financiamento a atribuir no âmbito do Eixo 1 é dada preferência a organizações de âmbito nacional, sem fins lucrativos, com atividade principal no domínio da promoção de vinhos e produtos vínicos, sem prejuízo de outras regras de atribuição de financiamento a definir no aviso para apresentação de programas publicitado pelo IVV, I. P.
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 375/2023 - Diário da República n.º 221/2023, Série I de 2023-11-15](https://diariodarepublica.pt/dr/detalhe/portaria/375-2023-224268569), em vigor a partir de 2023-11-16
