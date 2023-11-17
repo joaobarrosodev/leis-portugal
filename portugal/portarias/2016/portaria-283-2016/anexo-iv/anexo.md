@@ -1,21 +1,85 @@
 ## Anexo IV — (a que se refere o n.º 1 do artigo 4.º)
 
-Zona de proteção alargada
+Zonas de proteção alargada
 
-Poço Principal de Alagoa e Novo Poço de Alagoa
+Poço Principal de Alagoa, Poço Secundário de Alagoa (Alagoa II) e Novo Poço de Alagoa (Alagoa IV)
 
-(ver documento original)
+| Vértice | M (m) | P (m) |
+| --- | --- | --- |
+|  |  |  |
+| 17... | 6339,8 | 62837,3 |
+| 18... | 6660,6 | 62821,8 |
+| 19... | 6866,553 | 63079,2 |
+| 20... | 6952,8 | 63013,3 |
+| 21... | 7063,8 | 62481,1 |
+| 22... | 6772,1 | 62305,2 |
+| 23... | 6658,7 | 62135,3 |
+| 24... | 6743,4 | 61741,3 |
+| 25... | 6634,7 | 61669,6 |
+| 26... | 5973,3 | 62770,0 |
 
-Nota. - As coordenadas das captações e dos vértices que delimitam as zonas de proteção encontram-se no sistema de coordenadas EPSG 3763 (PT - TM06/ETRS89, origem no ponto central).
+Poço de Feijoal
 
-Poço do Feijoal
+| Vértice | M (m) | P (m) |
+| --- | --- | --- |
+|  |  |  |
+| 48 ... | 3138,4 | 64688,7 |
+| 49 ... | 3162,7 | 64663,3 |
+| 50 ... | 3199,8 | 64647,5 |
+| 51 ... | 3232,0 | 64646,4 |
+| 52 ... | 3275,4 | 64641,7 |
+| 53 ... | 3317,8 | 64631,1 |
+| 54 ... | 3363,8 | 64616,8 |
+| 55 ... | 3409,3 | 64610,4 |
+| 56 ... | 3459,1 | 64589,3 |
+| 57 ... | 3482,6 | 64560,7 |
+| 58 ... | 3437,4 | 64559,9 |
+| 59 ... | 3365,1 | 64571,8 |
+| 60 ... | 3302,4 | 64586,9 |
+| 61 ... | 3215,1 | 64592,4 |
+| 62 ... | 3177,8 | 64599,6 |
+| 63 ... | 3150,8 | 64621,8 |
+| 64 ... | 3138,9 | 64648,0 |
+| 65 ... | 3088,6 | 64818,7 |
+| 66 ... | 2951,1 | 64947,8 |
+| 67 ... | 2914,0 | 65174,3 |
+| 68 ... | 2886,5 | 65319,3 |
+| 69 ... | 2821,4 | 65596,0 |
+| 70 ... | 2980,2 | 65633,0 |
+| 71 ... | 3115,1 | 65447,8 |
+| 72 ... | 3273,9 | 65262,6 |
+| 73 ... | 3358,5 | 65103,9 |
+| 74 ... | 3485,5 | 65021,9 |
+| 75 ... | 3620,5 | 64839,3 |
+| 76 ... | 3567,5 | 64561,5 |
+| 77 ... | 3510,9 | 64597,7 |
+| 78 ... | 3441,9 | 64644,6 |
+| 79 ... | 3364,1 | 64669,2 |
+| 80 ... | 3256,9 | 64681,1 |
+| 81 ... | 3210,1 | 64693,0 |
+| 82 ... | 3176,7 | 64712,0 |
+| 83 ... | 3160,1 | 64755,7 |
+| 84 ... | 3133,9 | 64782,7 |
+| 85 ... | 3113,2 | 64797,0 |
 
-(ver documento original)
+Poço de Vila Cova de Alva I e Poço de Vila Cova de Alva II
 
-Poço de Vila Cova de Alva
+| Vértice | M (m) | P (m) |
+| --- | --- | --- |
+|  |  |  |
+| 14 ... | 16615,85 | 69064,04 |
+| 15 ... | 16845,21 | 69164,48 |
+| 16 ... | 17423,24 | 69243,53 |
+| 17 ... | 17762,54 | 69588,55 |
+| 18 ... | 17924,43 | 69444,58 |
+| 19 ... | 17746,45 | 69199,86 |
+| 20 ... | 17670,42 | 68988,71 |
+| 21 ... | 17262,27 | 68987,76 |
+| 22 ... | 16777,78 | 68897,83 |
+| 23 ... | 16641,53 | 68986,36 |
 
-(ver documento original)
+Nota. - As coordenadas dos vértices encontram-se no sistema de coordenadas EPSG 3763 (PT - TM06/ETRS89, origem no ponto central).
 
-Nota. - As coordenadas das captações e dos vértices encontram-se no sistema de coordenadas EPSG 3763 (PT - TM06/ETRS89, origem no ponto central).
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 377/2023 - Diário da República n.º 222/2023, Série I de 2023-11-16](https://diariodarepublica.pt/dr/detalhe/portaria/377-2023-224366840), em vigor a partir de 2023-11-17
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 8/2022 - Diário da República n.º 2/2022, Série I de 2022-01-04](https://diariodarepublica.pt/dr/detalhe/portaria/8-2022-177088818), em vigor a partir de 2022-01-05

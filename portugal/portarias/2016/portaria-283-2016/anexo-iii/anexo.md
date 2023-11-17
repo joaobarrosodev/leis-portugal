@@ -1,17 +1,78 @@
 ## Anexo III — (a que se refere o n.º 1 do artigo 3.º)
 
-Zona de proteção intermédia
+Zonas de proteção intermédia
 
-Poço Principal de Alagoa e Novo Poço de Alagoa
+Poço Principal de Alagoa, Poço Secundário de Alagoa (Alagoa II) e Novo Poço de Alagoa
 
-(ver documento original)
+(Alagoa IV)
 
-Poço do Feijoal
+| Vértice | M (m) | P (m) |
+| --- | --- | --- |
+|  |  |  |
+| 11... | 6215,4 | 62600,0 |
+| 12... | 6535,1 | 62654,9 |
+| 13... | 6700,2 | 62624,1 |
+| 14... | 6770,8 | 62519,0 |
+| 15... | 6697,4 | 62439,7 |
+| 16... | 6389,9 | 62356,4 |
 
-(ver documento original)
+Poço de Feijoal
 
-Poço de Vila Cova de Alva
+| Vértice | M (m) | P (m) |
+| --- | --- | --- |
+|  |  |  |
+| 10... | 3138,4 | 64688,7 |
+| 11... | 3162,7 | 64663,3 |
+| 12... | 3199,8 | 64647,5 |
+| 13... | 3232,0 | 64646,4 |
+| 14... | 3275,4 | 64641,7 |
+| 15... | 3317,8 | 64631,1 |
+| 16... | 3363,8 | 64616,8 |
+| 17... | 3409,3 | 64610,4 |
+| 18... | 3459,1 | 64589,3 |
+| 19... | 3482,6 | 64560,7 |
+| 20... | 3437,4 | 64559,9 |
+| 21... | 3365,1 | 64571,8 |
+| 22... | 3302,4 | 64586,9 |
+| 23... | 3215,1 | 64592,4 |
+| 24... | 3177,8 | 64599,6 |
+| 25... | 3150,8 | 64621,8 |
+| 26... | 3138,9 | 64648,0 |
+| 27... | 3088,6 | 64818,7 |
+| 28... | 2951,1 | 64947,8 |
+| 29... | 2914,0 | 65174,3 |
+| 30... | 2886,5 | 65319,3 |
+| 31... | 2821,4 | 65596,0 |
+| 32... | 2980,2 | 65633,0 |
+| 33... | 3115,1 | 65447,8 |
+| 34... | 3273,9 | 65262,6 |
+| 35... | 3358,5 | 65103,9 |
+| 36... | 3485,5 | 65021,9 |
+| 37... | 3620,5 | 64839,3 |
+| 38... | 3567,5 | 64561,5 |
+| 39... | 3510,9 | 64597,7 |
+| 40... | 3441,9 | 64644,6 |
+| 41... | 3364,1 | 64669,2 |
+| 42... | 3256,9 | 64681,1 |
+| 43... | 3210,1 | 64693,0 |
+| 44... | 3176,7 | 64712,0 |
+| 45... | 3160,1 | 64755,7 |
+| 46... | 3133,9 | 64782,7 |
+| 47... | 3113,2 | 64797,0 |
 
-(ver documento original)
+Poço de Vila Cova de Alva I e Poço de Vila Cova de Alva II
+
+| Vértice | M (m) | P (m) |
+| --- | --- | --- |
+|  |  |  |
+| 9... | 16640,53 | 69052,99 |
+| 10... | 16853,91 | 69075,67 |
+| 11... | 16981,38 | 69109,27 |
+| 12... | 17007,14 | 68998,29 |
+| 13... | 16759,80 | 68953,31 |
+
+Nota. - As coordenadas dos vértices encontram-se no sistema de coordenadas EPSG 3763 (PT - TM06/ETRS89, origem no ponto central).
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 377/2023 - Diário da República n.º 222/2023, Série I de 2023-11-16](https://diariodarepublica.pt/dr/detalhe/portaria/377-2023-224366840), em vigor a partir de 2023-11-17
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 8/2022 - Diário da República n.º 2/2022, Série I de 2022-01-04](https://diariodarepublica.pt/dr/detalhe/portaria/8-2022-177088818), em vigor a partir de 2022-01-05
