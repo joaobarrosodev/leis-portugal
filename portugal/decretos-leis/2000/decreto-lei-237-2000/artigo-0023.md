@@ -8,8 +8,10 @@
 
 4 - A aplicação das coimas e sanções acessórias a que se refere o número anterior compete, respetivamente, ao inspetor-geral da ASAE e ao diretor-geral de Alimentação e Veterinária.
 
-5 - O produto das coimas cobradas pela ASAE reverte em 5 % para a DGAV, 5 % para a DRAP da área da prática da contraordenação, 30 % para a ASAE e o restante para os cofres do Estado.
+5 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente diploma é repartido nos termos do RJCE.
 
-6 - O produto das coimas cobradas pela DGAV reverte em 15 % para a DGAV, 25 % para a DRAP da área da prática da contraordenação e o restante para os cofres do Estado.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 106/2023 - Diário da República n.º 223/2023, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2023-224427488), em vigor a partir de 2023-11-18
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 41/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2018-115487880), em vigor a partir de 2018-06-12, produz efeitos a partir de 2018-10-01

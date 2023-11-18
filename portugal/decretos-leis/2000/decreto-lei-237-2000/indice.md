@@ -62,7 +62,7 @@
 
 [Artigo 20.º — Taxas](artigo-0020.md)
 
-[Artigo 21.º — Regime sancionatório](artigo-0021.md)
+[Artigo 21.º — Contraordenações](artigo-0021.md)
 
 [Artigo 22.º — Sanções acessórias](artigo-0022.md)
 
