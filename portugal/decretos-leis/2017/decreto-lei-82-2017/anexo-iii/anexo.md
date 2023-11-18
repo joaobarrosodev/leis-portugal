@@ -208,4 +208,8 @@ m) A etiqueta deve ter a cor amarela.
 
 2.3 - A etiqueta do fornecedor deve ter características que não permitam a sua confusão com a etiqueta de certificação ou o documento de acompanhamento dos materiais certificados, sendo a sua forma de utilização a aposição ao material a que respeita, nos termos do n.º 6 do artigo 28.º
 
+> Nota: [Artigo 8.º, Decreto-Lei n.º 106/2023 - Diário da República n.º 223/2023, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2023-224427488) O presente anexo mantém-se em vigor até à publicação da portaria que aprove o Regulamento técnico das etiquetas de certificação e dos documentos de acompanhamento para materiais frutícolas e plantas hortícolas» As referências feitas em qualquer diploma legal ao presente anexo, consideram-se feitas aos aspetos correspondentes da referida portaria.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 106/2023 - Diário da República n.º 223/2023, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2023-224427488), em vigor a partir de 2023-11-18
+
 > Alterado pelo/a Anexo III do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

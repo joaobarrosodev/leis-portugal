@@ -1370,4 +1370,8 @@ Categoria base - Uma planta-mãe base, na aceção da alínea a) do n.º 1.2 da 
 
 Categoria base - Uma planta-mãe base, na aceção da alínea a) do n.º 1.2 da parte C, pode ser multiplicada, no máximo, por duas gerações.
 
+> Nota: [Artigo 8.º, Decreto-Lei n.º 106/2023 - Diário da República n.º 223/2023, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2023-224427488) O presente anexo mantém-se em vigor até à publicação da portaria que aprove Regulamento técnico da produção de plantas de materiais frutícolas. As referências feitas em qualquer diploma legal ao presente anexo, consideram-se feitas aos aspetos correspondentes da referida portaria.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 106/2023 - Diário da República n.º 223/2023, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2023-224427488), em vigor a partir de 2023-11-18
+
 > Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30
