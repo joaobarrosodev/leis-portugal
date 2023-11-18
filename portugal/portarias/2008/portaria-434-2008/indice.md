@@ -4,15 +4,15 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Estrutura de comando das unidades territoriais](artigo-0002.md)
+[Artigo 2.º — Estrutura dos comandos territoriais de polícia](artigo-0002.md)
 
-[Artigo 3.º — Comandos territoriais](artigo-0003.md)
+[Artigo 3.º — Subunidades dos comandos territoriais de polícia](artigo-0003.md)
 
 [Artigo 4.º — Serviços partilhados](artigo-0004.md)
 
 [Artigo 5.º — Subunidades operacionais](artigo-0005.md)
 
-[Artigo 6.º — Unidade Especial de Polícia](artigo-0006.md)
+[Artigo 6.º — Estrutura da Unidade Especial de Polícia](artigo-0006.md)
 
 [Assinatura](assinatura.md)
 
