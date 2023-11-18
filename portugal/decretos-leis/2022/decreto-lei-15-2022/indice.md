@@ -26,6 +26,8 @@
 
 ### Capítulo II — Produção e armazenamento de eletricidade
 
+[Artigo 62.º — Procedimento de controlo prévio](artigo-0062.md)
+
 #### Secção I — Controlo prévio
 
 [Artigo 11.º — Âmbito dos procedimentos de controlo prévio](artigo-0011.md)
@@ -506,7 +508,17 @@
 
 [Artigo 198.º — Fixação da tarifa social](artigo-0198.md)
 
-[Artigo 199.º — Financiamento](artigo-0199.md)
+[Artigo 199.º — Incidência subjetiva da tarifa social](artigo-0199.md)
+
+[Artigo 199.º-A — Isenções ao financiamento da tarifa social](artigo-0199-a.md)
+
+[Artigo 199.º-B — Fórmula de determinação do financiamento da tarifa social](artigo-0199-b.md)
+
+[Artigo 199.º-C — Deveres de reporte](artigo-0199-c.md)
+
+[Artigo 199.º-D — Apuramento do financiamento](artigo-0199-d.md)
+
+[Artigo 199.º-E — Cobrança](artigo-0199-e.md)
 
 #### Secção III — Atribuição e aplicação da tarifa social
 
