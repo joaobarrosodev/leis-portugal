@@ -166,6 +166,10 @@ c) 21 de julho de 2024, no respeitante aos instrumentos industriais de monitoriz
 
 Caduca a 31 de março de 2022.
 
+41-A - Chumbo como estabilizador térmico no poli(cloreto de vinilo) (PVC) utilizado como material de base em sensores eletroquímicos amperométricos, potenciométricos e condutimétricos usados em dispositivos médicos de diagnóstico in vitro para análise de creatinina e azoto ureico sanguíneo em amostras de sangue integral.
+
+Aplica-se à categoria 8. Caduca a 31 de dezembro de 2023.
+
 42 - Mercúrio em conectores elétricos rotativos utilizados em sistemas de imagiologia de ultrassom intravascular capazes de funcionar a alta frequência (maior que) 50 MHz). Caduca em 30 de junho de 2026.
 
 43 - Ânodos de Cádmio em células Hersch para sensores de oxigénio utilizados em instrumentos industriais de monitorização e controlo, se for necessária uma sensibilidade inferior a 10 ppm.
@@ -192,7 +196,13 @@ Caduca em 21 de julho de 2028.
 
 Caduca em 30 de junho de 2027.
 
+49 - Mercúrio em transdutores de pressão de fusão para reómetros capilares a temperaturas superiores a 300ºC e pressões superiores a 1000 bar.
+
+Aplica-se à categoria 9 e caduca em 31 de dezembro de 2025.
+
 > Nota: [Artigo 4.º, Decreto-Lei n.º 86/2020 - Diário da República n.º 200/2020, Série I de 2020-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2020-145359680) os n.ºs 37 e 41 do anexo ii do Decreto-Lei n.º 79/2013, de 11 de junho, com a redação introduzida pelo presente decreto-lei, produzem efeitos no dia 31 de março de 2021.
+
+> Alterado pelo/a Anexo II do/a [Decreto-Lei n.º 106/2023 - Diário da República n.º 223/2023, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2023-224427488), em vigor a partir de 2023-11-18
 
 > Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06, produz efeitos a partir de 2023-03-01
 
