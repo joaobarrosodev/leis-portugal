@@ -1,33 +1,35 @@
 ###### Artigo 7.º — Departamento de Armas e Explosivos
 
-Ao DAE compete, no âmbito das competências da PSP em matéria de armas, munições, substâncias explosivas e equiparadas:
+Ao DAE compete:
 
-a) Efectuar vistorias, bem como realizar exames de confrontação de características relativas a materiais transferidos de países da União Europeia ou importados de países terceiros;
+a) Licenciar, controlar e fiscalizar as atividades de fabrico, montagem, reparação, desativação, importação, exportação, transferência, armazenamento, circulação, comércio, aquisição, cedência, detenção, manifesto, guarda, segurança, uso e porte de armas, seus componentes e munições, de uso civil;
 
-b) Promover os estudos relativos aos processos de licenciamento das empresas dos sectores de armas e explosivos, bem como vistoriar os veículos destinados ao transporte de produtos explosivos e substâncias perigosas a eles associados;
+b) Licenciar, controlar e fiscalizar as atividades de fabrico, armazenagem, comércio, importação, exportação, transferência, aquisição, transporte, emprego e eliminação de produtos explosivos, substâncias perigosas e precursores de explosivos;
 
-c) Realizar exames periciais a estabelecimentos, veículos ou outros locais em que tenham ocorrido sinistros ou outras ocorrências;
+c) Realizar vistorias, exames, testes, perícias, perícias e exames forenses, desativação, certificação de desativação, reclassificação e marcação de armas, munições, produtos explosivos, matérias perigosas e precursores de explosivos, bem como exames periciais em estabelecimentos, veículos ou outros locais onde tenham ocorrido sinistros ou outros eventos em consequência das atividades previstas nas alíneas anteriores, sem prejuízo de outras intervenções determinadas por autoridade judiciária;
 
-d) Levantar autos e assegurar a instrução de processos de contra-ordenação;
+d) Planear e realizar operações de prevenção criminal, detetar ilícitos, praticar atos cautelares necessários e urgentes para assegurar os meios de prova e proceder a ações, diligências e atos processuais no âmbito da investigação em matéria relativa ao fabrico, comércio e utilização de armas, munições, produtos explosivos, substâncias perigosas e precursores de explosivos, sem prejuízo da competência específica de outros órgãos de polícia criminal;
 
-e) Instruir as decisões sobre recursos;
+e) Garantir a assessoria técnica e jurídica da PSP em matéria de armas, munições, produtos explosivos, matérias perigosas e precursores de explosivos, nomeadamente através da elaboração de pareceres jurídicos e informações sobre a interpretação e aplicação da legislação, regulamentos, normas técnicas e procedimentos administrativos, instruir processos de contraordenação e impugnações administrativas, bem como emitir normas de natureza funcional dirigidas aos serviços de fiscalização das unidades de polícia;
 
-f) Elaborar estudos, relatórios, informações ou propostas tendo como objectivos a segurança das pessoas e bens, a segurança em termos de ordem pública e o efectivo controlo das armas, munições, produtos explosivos e matérias perigosas;
+f) Recolher, analisar e sistematizar informação relevante e elaborar relatórios ou outros instrumentos de apoio que permitam um efetivo controlo em matéria de armas, munições, produtos explosivos, substâncias perigosas e precursores de explosivos, bem como recolher, tratar e difundir legislação, jurisprudência, doutrina e outra informação de interesse para a atividade das unidades orgânicas flexíveis e das unidades de polícia;
 
-g) Fiscalizar os estabelecimentos de fabrico, armazenagem e comércio, bem como os locais, condições de utilização e emprego e veículos destinados ao seu transporte;
+g) Gerir a utilização do Sistema de Informação e Gestão de Armas e Explosivos (SIGAE) e do Sistema de Gestão de Transporte de Armas, Munições e Explosivos (SIGESTAME), garantir e administrar o funcionamento do ponto focal de armas e explosivos e, no âmbito deste, garantir mecanismos de troca de informação, nacional e internacional, nesta matéria;
 
-h) Fiscalizar as federações, os clubes de tiro, as carreiras e campos de tiro;
+h) Representar a PSP junto de organismos, nacionais ou internacionais, no âmbito da competência relativa a armas e explosivos, bem como participar em eventos subordinados a temáticas de relevante interesse para o serviço;
 
-i) Elaborar, coordenar e aplicar os exames para portadores de armas de fogo, actividade de armeiro e de operadores de explosivos;
+i) Elaborar, coordenar e aplicar os exames para portadores de armas de fogo, atividade de armeiro e de operadores de explosivos;
 
-j) Definir as normas técnicas de actuação das equipas de fiscalização das unidades de polícia;
+j) Organizar e manter permanentemente atualizado o cadastro de armas, bem como gerir e manter o depósito de armas, munições, produtos explosivos, substâncias perigosas e precursores de explosivos ou outros materiais apreendidos ou à ordem de processos administrativos ou judiciais.
 
-l) Instruir os procedimentos de licenciamento e controlar administrativamente as actividades de fabrico, armazenagem, comercialização, importação, exportação, transferência, uso e transporte;
+l) (Revogada.)
 
-m) Calcular as taxas destinadas ao Estado, promovendo a elaboração dos documentos relativos à sua liquidação e efectiva cobrança;
+m) (Revogada.)
 
-n) Assegurar a utilização do sistema de informação e gestão de armas e explosivos;
+n) (Revogada.)
 
-o) Organizar e manter permanentemente actualizado o sistema de cadastro de armas;
+o) (Revogada.)
 
-p) Controlar, arrecadar e manter as armas, munições, produtos explosivos, matérias perigosas ou outros materiais apreendidos ou à ordem dos tribunais.
+p) (Revogada.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 379-B/2023 - Diário da República n.º 223/2023, 1º Suplemento, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/portaria/379-b-2023-224462297), em vigor a partir de 2023-11-18

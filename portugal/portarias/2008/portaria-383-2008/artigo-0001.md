@@ -18,20 +18,30 @@ g) Departamento de Segurança Privada (DSP);
 
 h) Departamento de Sistemas de Informação e Comunicações (DSIC);
 
-i) Departamento de Recursos Humanos (DRH);
+i) Departamento de Segurança Aeroportuária (DSA);
 
-j) Departamento de Formação (DF);
+j) Departamento de Gestão Integrada de Fronteiras (DGIF);
 
-l) Departamento de Saúde e Assistência na Doença (DSAD);
+k) Departamento de Recursos Humanos (DRH);
 
-m) Departamento de Logística (DL);
+l) Departamento de Formação (DF);
 
-n) Departamento de Gestão Financeira (DGF).
+m) Departamento de Saúde e Assistência na Doença (DSAD);
+
+n) Departamento de Logística (DL);
+
+o) Departamento de Infraestruturas (DIE);
+
+p) Departamento de Gestão Financeira (DGF).
 
 2 - As unidades referidas nas alíneas a) e b) do número anterior dependem directamente do director nacional.
 
 3 - As unidades referidas nas alíneas c) a h) do n.º 1 integram a unidade orgânica de operações e segurança.
 
-4 - As unidades referidas nas alíneas i) a l) do n.º 1 integram a unidade orgânica de recursos humanos.
+4 - As unidades referidas nas alíneas i) e j) integram a unidade orgânica de segurança aeroportuária e controlo fronteiriço.
 
-5 - As unidades referidas nas alíneas m) e n) do n.º 1 integram a unidade orgânica de logística e finanças.
+5 - As unidades referidas nas alíneas k) a m) integram a unidade orgânica de recursos humanos.
+
+6 - As unidades referidas nas alíneas n) a p) integram a unidade orgânica de logística e finanças.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 379-B/2023 - Diário da República n.º 223/2023, 1º Suplemento, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/portaria/379-b-2023-224462297), em vigor a partir de 2023-11-18

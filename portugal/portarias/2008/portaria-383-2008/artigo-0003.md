@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Gabinete de Assuntos Jurídicos
 
-Compete ao GAJ:
+Ao GAJ compete:
 
 a) Emitir pareceres, prestar informações e proceder a estudos sobre matérias de natureza jurídica;
 
@@ -8,12 +8,14 @@ b) Assegurar o apoio técnico-jurídico à actividade operacional da PSP;
 
 c) Acompanhar processos e acções de natureza judicial em que a PSP tenha intervenção;
 
-d) Estudar, propor e coordenar as medidas respeitantes à administração da disciplina e os assuntos respeitantes a condecorações e louvores visando a uniformização de procedimentos;
+d) (Revogada.)
 
-e) Organizar e informar os processos relativos a condecorações e louvores nos termos dos respectivos regulamentos;
+e) (Revogada.)
 
-f) Apreciar e submeter a despacho do director nacional os processos relativos a infracções disciplinares ou quaisquer outros processos graciosos que a este compita decidir, bem como os relativos a acidentes de serviço;
+f) (Revogada.)
 
-g) Apoiar e fornecer ao Conselho Superior de Deontologia e Disciplina os elementos indispensáveis ao seu funcionamento;
+g) (Revogada.)
 
 h) Apoiar a inspecção e colaborar com os restantes serviços da PSP, no âmbito das suas competências.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 379-B/2023 - Diário da República n.º 223/2023, 1º Suplemento, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/portaria/379-b-2023-224462297), em vigor a partir de 2023-11-18
