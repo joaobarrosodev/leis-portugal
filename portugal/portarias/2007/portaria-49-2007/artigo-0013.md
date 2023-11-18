@@ -6,13 +6,13 @@
 
 3 - A redução referida nos números anteriores será efetuada quando se verifiquem as seguintes situações:
 
-a) No caso dos cursos profissionais, sempre que o número de alunos nas turmas apoiadas seja inferior a 22;
+a) No caso dos cursos profissionais, sempre que o número de alunos nas turmas apoiadas seja inferior a 20;
 
 b) No caso dos cursos profissionais de Música, de Interpretação e Animação Circenses, de Luz, Som e Efeitos Cénicos, de Cenografia, Figurinos e Adereços e de Intérprete de Dança Contemporânea, da área de educação e formação de Artes do Espetáculo, sempre que o número de alunos nas turmas apoiadas seja inferior a 14;
 
 c) No caso dos cursos de educação e formação de jovens, sempre que o número de alunos nas turmas apoiadas seja inferior a 15;
 
-d) Nos cursos profissionais sempre que no relatório técnico-pedagógico seja identificada como medida de acesso à aprendizagem e à inclusão a necessidade da integração do aluno em turma reduzida, não podendo esta incluir mais de dois alunos nestas condições, o limite mínimo de alunos seja inferior a 19;
+d) Nos cursos profissionais sempre que no relatório técnico-pedagógico seja identificada como medida de acesso à aprendizagem e à inclusão a necessidade da integração do aluno em turma reduzida, não podendo esta incluir mais de dois alunos nestas condições, o limite mínimo de alunos seja inferior a 16;
 
 e) Nos estabelecimentos de ensino integrados nos territórios caracterizados como de baixa densidade populacional para efeitos de financiamento público, nos cursos profissionais, as turmas são constituídas por um número mínimo de 16 alunos e um máximo de 28 alunos, exceto nos cursos profissionais de Música, de Interpretação e Animação Circenses, de Luz, Som e Efeitos Cénicos, de Cenografia, Figurinos e Adereços e de Intérprete de Dança Contemporânea, da área de educação e formação de Artes do Espetáculo, em que o limite mínimo é de 14.
 
@@ -24,7 +24,11 @@ e) Nos estabelecimentos de ensino integrados nos territórios caracterizados com
 
 7 - O disposto no número anterior não é aplicado sempre que a renovação de matrícula se dever a facto comprovadamente não imputável ao aluno, designadamente por motivo de doença prolongada, impeditiva da conclusão do respectivo curso no período fixado para o termo do ciclo de formação, caso em que o aluno deverá ser integrado, com todos os efeitos daí decorrentes, em turma subsidiada de outro ciclo de formação, passando a constar da lista nominal correspondente a que se refere o n.º 5.
 
+> Nota: [Artigo 3.º, Portaria n.º 379/2023 - Diário da República n.º 223/2023, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/portaria/379-2023-224427499) As alterações introduzidas às alíneas a) e d) do n.º 3 do presente artigo aplicam-se aos ciclos de formação a iniciar nos anos letivos de 2012/2013 e seguintes.
+
 > Nota: [Artigo 3.º, Portaria n.º 216-A/2012 - Diário da República n.º 138/2012, 1º Suplemento, Série I de 2012-07-18](https://diariodarepublica.pt/dr/detalhe/portaria/216-a-2012-656132) As alterações introduzidas às alíneas a), b) e c) do n.º 3 e ao n.º 4 do presente artigo aplicam-se aos ciclos de formação a iniciar nos anos letivos de 2012/2013 e seguintes.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 379/2023 - Diário da República n.º 223/2023, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/portaria/379-2023-224427499), em vigor a partir de 2023-11-18
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 281-B/2023 - Diário da República n.º 178/2023, 1º Suplemento, Série I de 2023-09-13](https://diariodarepublica.pt/dr/detalhe/portaria/281-b-2023-221610876), em vigor a partir de 2023-09-14
 
