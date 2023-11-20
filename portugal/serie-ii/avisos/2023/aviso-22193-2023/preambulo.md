@@ -1,0 +1,3 @@
+Sumário: Cessação da comissão de serviço da mestre Sandra Isabel Silva Pereira no cargo de diretora de Serviços da Direção de Serviços de Planeamento, Informação e Recursos Humanos.
+
+Nos termos e para os efeitos previstos na alínea d) do n.º 1 do artigo 4.º da Lei n.º 35/2014, de 20 de junho, torno público que, por meu despacho de 11 de outubro de 2023, foi autorizado o pedido de cessação da comissão de serviço da mestre Sandra Isabel Silva Pereira no cargo de Diretora de Serviços da Direção de Serviços de Planeamento, Informação e Recursos Humanos, com efeitos a 1 de novembro de 2023, nos termos da alínea i) do n.º 1 do artigo 25.º da Lei n.º 2/2004, de 15 de janeiro, na sua atual redação.
