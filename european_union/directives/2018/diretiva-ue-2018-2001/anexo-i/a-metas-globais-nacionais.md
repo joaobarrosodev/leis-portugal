@@ -29,4 +29,4 @@
 | Eslováquia | 6,7 % | 14 % |
 | Finlândia | 28,5 % | 38 % |
 | Suécia | 39,8 % | 49 % |
-| Reino Unido | 1,3 % | 15 % |
+| [▼M2](http://publications.europa.eu/resource/celex/32023L2413) ————— |  |  |

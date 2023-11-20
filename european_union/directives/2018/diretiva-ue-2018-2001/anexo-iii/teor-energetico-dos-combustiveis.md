@@ -27,12 +27,14 @@
 | Gás de petróleo liquefeito Fischer-Tropsch (hidrocarboneto sintético ou mistura de hidrocarbonetos sintéticos para utilização em substituição do gás de petróleo liquefeito) | 46 | 24 |
 | DME (éter dimetílico) | 28 | 19 |
 | Hidrogénio produzido a partir de fontes renováveis | 120 | — |
-| ETBE (éter etílico e terc-butílico produzido a partir de etanol) | 36 (37 % do qual de fontes renováveis) | 27 (37 % do qual de fontes renováveis) |
+| ETBE (éter etílico e terc-butílico produzido a partir de etanol) | 36 (33 % do qual de fontes renováveis) | 27 (33 % do qual de fontes renováveis) |
 | MTBE (éter metílico e terc-butílico produzido a partir de metanol) | 35 (22 % do qual de fontes renováveis) | 26 (22 % do qual de fontes renováveis) |
 | TAEE (éter etílico e terc-amílico produzido a partir de etanol) | 38 (29 % do qual de fontes renováveis) | 29 (29 % do qual de fontes renováveis) |
 | TAME (éter metílico e terc-amílico produzido a partir de metanol) | 36 (18 % do qual de fontes renováveis) | 28 (18 % do qual de fontes renováveis) |
 | THxEE (éter etílico e terc-hexílico produzido a partir de etanol) | 38 (25 % do qual de fontes renováveis) | 30 (25 % do qual de fontes renováveis) |
-| THxEE (éter metílico e terc-hexílico produzido a partir de metanol) | 38 (14 % do qual de fontes renováveis) | 30 (14 % do qual de fontes renováveis) |
-| COMBUSTÍVEIS FÓSSEIS |  |  |
+| THxME (éter metílico e terc-hexílico produzido a partir de metanol) | 38 (14 % do qual de fontes renováveis) | 30 (14 % do qual de fontes renováveis) |
+| COMBUSTÍVEIS NÃO RENOVÁVEIS |  |  |
 | Gasolina | 43 | 32 |
 | Gasóleo | 43 | 36 |
+| Combustível para motores a jato | 43 | 34 |
+| Hidrogénio produzido a partir de fontes não renováveis | 120 | — |

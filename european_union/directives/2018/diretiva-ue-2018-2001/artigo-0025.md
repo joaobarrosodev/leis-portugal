@@ -1,21 +1,47 @@
-###### Artigo 25.º — Integração da energia renovável no setor dos transportes
+###### Artigo 25.º — Aumento de energias renováveis e redução da intensidade dos gases com efeito de estufa no setor dos transportes
 
-1. A fim de integrar a utilização de energia renovável no setor dos transportes, os Estados-Membros impõem uma obrigação aos fornecedores de combustíveis a fim de assegurar que a quota de energia renovável no consumo final de energia no setor dos transportes seja de, pelo menos, 14 % até 2030 (quota mínima), de acordo com uma trajetória indicativa definida pelo Estado-Membro e calculada de acordo com a metodologia estabelecida no presente artigo e nos artigos 26.º e 27.º. A Comissão avalia essa obrigação tendo em vista apresentar até 2023 uma proposta legislativa a fim de rever a obrigação em alta no caso de haver reduções substanciais de custos suplementares na produção de energia renovável, se necessário, para respeitar os compromissos internacionais da União em matéria de descarbonização ou caso justificado por motivos de redução significativa do consumo de energia na União.
+1.
 
-Quando estabelecerem a obrigação a impor aos fornecedores de combustíveis, os Estados-Membros podem prever isenções para os diferentes fornecedores de combustíveis e os diferentes transportadores de energia, ou estabelecer uma distinção entre estes, assegurando que sejam tidas em conta as variações em termos de grau de maturidade e de custo das diferentes tecnologias.
+Os Estados-Membros impõem uma obrigação aos fornecedores de combustíveis a fim de assegurar que:
 
-Para o cálculo da quota mínima referida no primeiro parágrafo, os Estados-Membros:
+a) A quantidade de combustíveis renováveis e eletricidade produzida a partir de fontes renováveis fornecida ao setor dos transportes conduz a:
 
-a) Têm em conta os combustíveis líquidos e gasosos renováveis de origem não biológica para os transportes também quando forem utilizados como produtos intermédios no fabrico de combustíveis fósseis; e
+i) uma quota de energias renováveis no consumo final de energia no setor dos transportes de, pelo menos, 29 % até 2030, ou
 
-b) Podem ter em conta os combustíveis de carbono reciclado.
+ii) uma redução da intensidade dos gases com efeito de estufa de, pelo menos, 14,5 % até 2030, em comparação com o valor de referência estabelecido no artigo 27.º, n.º 1, alínea b), de acordo com uma trajetória indicativa definida pelo Estado-Membro;
 
-Nessa quota mínima referida no primeiro parágrafo, a contribuição dos biocombustíveis avançados e do biogás produzidos a partir de matérias-primas enumeradas no anexo IX, parte A, enquanto quota do consumo final de energia no setor dos transportes, deve ser de, pelo menos, 0,2 % em 2022, de, pelo menos, 1 % em 2025 e de, pelo menos, 3,5 % até 2030.
+b) A quota combinada de biocombustíveis avançados e biogás produzido a partir das matérias-primas enumeradas no anexo IX, parte A, e de combustíveis renováveis de origem não biológica na energia fornecida ao setor dos transportes é de, pelo menos, 1 % em 2025 e 5,5 % em 2030, dos quais uma quota de 1 ponto percentual é de combustíveis renováveis de origem não biológica em 2030.
 
-Os Estados-Membros podem isentar os fornecedores de combustíveis que forneçam combustíveis sob a forma de eletricidade ou de combustíveis líquidos e gasosos renováveis de origem não biológica para os transportes, da obrigação de cumprir a quota mínima de biocombustíveis avançados e biogás produzidos a partir das matérias-primas enumeradas no anexo IX, parte A, no que respeita a esses combustíveis.
+Os Estados-Membros são incentivados a definir objetivos diferenciados para os biocombustíveis e o biogás produzidos a partir das matérias-primas enumeradas no anexo IX, parte A, e para os combustíveis renováveis de origem não biológica a nível nacional, a fim de cumprir a obrigação estabelecida no primeiro parágrafo, alínea b), do presente número, de modo a promover e expandir o desenvolvimento de ambos os combustíveis.
 
-Quando estabelecerem a obrigação referida no primeiro e quarto parágrafos, a fim de assegurar que a quota aí estabelecida é atingida, os Estados-Membros podem fazê-lo, nomeadamente, por meio de medidas relativas a volumes, teor energético ou emissões de gases com efeito de estufa, desde que fique demonstrado que as quotas mínimas referidas no primeiro e no quarto parágrafos são atingidas.
+Os Estados-Membros com portos marítimos devem envidar esforços para assegurar que, a partir de 2030, a quota de combustíveis renováveis de origem não biológica na quantidade total de energia fornecida ao setor dos transportes marítimos seja de, pelo menos, 1,2 %.
 
-2. A redução das emissões de gases com efeito de estufa decorrente da utilização de combustíveis líquidos e gasosos renováveis de origem não biológica para os transportes, deve atingir, no mínimo, os 70 % a partir de 1 de janeiro de 2021.
+Nos seus relatórios nacionais integrados de progresso em matéria de energia e de clima apresentados nos termos do artigo 17.º do Regulamento (UE) 2018/1999, os Estados-Membros comunicam a quota de energias renováveis no consumo final de energia no setor dos transportes, incluindo no setor dos transportes marítimos, bem como a redução da intensidade dos gases com efeito de estufa.
 
-Até 1 de janeiro de 2021, a Comissão adota um ato delegado, nos termos do artigo 35.º, que complete a presente diretiva, no que diz respeito aos limiares mínimos adequados para a redução das emissões de gases com efeito de estufa dos combustíveis de carbono reciclado através de uma avaliação do ciclo de vida das emissões que tenha em conta as especificidades de cada combustível.
+Se a lista de matérias-primas enumeradas no anexo IX, parte A, for alterada em conformidade com o artigo 28.º, n.º 6, os Estados-Membros podem aumentar em conformidade a quota mínima de biocombustíveis avançados e biogases produzidos a partir dessas matérias-primas na energia fornecida ao setor dos transportes.
+
+2.
+
+Para o cálculo das metas referidas no n.º 1, primeiro parágrafo, alínea a), e das quotas referidas no n.º 1, primeiro parágrafo, alínea b), os Estados-Membros:
+
+a) Devem ter em conta os combustíveis renováveis de origem não biológica também quando utilizados como produtos intermédios para a produção de:
+
+i) combustíveis de transporte convencionais, ou
+
+ii) biocombustíveis, desde que a redução das emissões de gases com efeito de estufa alcançada graças à utilização de combustíveis renováveis de origem não biológica não seja considerada no cálculo da redução das emissões de gases com efeito de estufa dos biocombustíveis;
+
+b) Pode ter em conta o biogás injetado na infraestrutura nacional de transporte e distribuição de gás.
+
+3. Para o cálculo das metas referidas no n.º 1, primeiro parágrafo, alínea a), os Estados-Membros podem ter em conta os combustíveis de carbono reciclado.
+
+Ao consagrarem a obrigação dos fornecedores de combustíveis, os Estados-Membros podem:
+
+a) Isentar os fornecedores de combustíveis que forneçam eletricidade ou combustíveis de origem não biológica para os transportes, da obrigação de cumprir a quota mínima de biocombustíveis avançados e biogás produzidos a partir das matérias-primas enumeradas no anexo IX, parte A, no que respeita a esses combustíveis;
+
+b) Determinar a obrigação através de medidas que visem os volumes, o teor energético ou as emissões de gases com efeito de estufa;
+
+c) Fazer a distinção entre diferentes vetores energéticos;
+
+d) Fazer a distinção entre o setor dos transportes marítimos e outros setores.
+
+4. Os Estados-Membros devem estabelecer um mecanismo que permita aos fornecedores de combustíveis no respetivo território trocar créditos para o fornecimento de energia renovável ao setor dos transportes. Os operadores económicos que fornecem eletricidade renovável a veículos elétricos através de pontos de carregamento públicos recebem créditos, independentemente de os operadores económicos estarem sujeitos à obrigação imposta pelo Estado-Membro aos fornecedores de combustível, e podem vender esses créditos aos fornecedores de combustível, que devem ser autorizados a utilizar os créditos para cumprir a obrigação prevista no n.º 1, primeiro parágrafo. Os Estados-Membros podem incluir nesse mecanismo pontos de carregamento privados, desde que se possa demonstrar que a eletricidade renovável fornecida a esses pontos de carregamento privados é fornecida exclusivamente a veículos elétricos.

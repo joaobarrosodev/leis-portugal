@@ -1,6 +1,6 @@
 ## ANEXO IX
 
-Parte A. Matérias-primas para a produção de biogás para transportes e biocombustíveis avançados cuja contribuição para as quotas mínimas referidas no artigo 25.º, n.º 1, primeiro e quarto parágrafos, possa ser considerada como tendo o dobro do seu teor energético:
+Parte A. [**►M2**](http://publications.europa.eu/resource/celex/32023L2413) Matérias-primas para a produção de biogás para transportes e biocombustíveis avançados:**◄**
 
 a) Algas, se cultivadas em terra, em lagos naturais ou fotobiorreatores;
 
@@ -36,7 +36,7 @@ p) Outro material celulósico não alimentar;
 
 q) Outro material lignocelulósico, exceto toros para serrar e madeira para folhear.
 
-Parte B. Matérias-primas para a produção de biocombustíveis e biogás para transporte e biocombustíveis avançados cuja contribuição para a quota mínima, estabelecida no artigo 25.º, n.º 1, primeiro parágrafo, seja limitada e possa ser considerada como tendo o dobro do seu teor energético
+Parte B. [**►M2**](http://publications.europa.eu/resource/celex/32023L2413) Matérias-primas para a produção de biocombustíveis e biogás para os transportes, cuja contribuição para o objetivo a que se refere o artigo 25.º, n.º 1, primeiro parágrafo, alínea a), deve ser limitada a:**◄**
 
 a) Óleos alimentares usados.
 
