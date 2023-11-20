@@ -28,4 +28,4 @@ vi) outras circunstâncias relevantes, em particular os esforços precoces.
 
 No que se refere ao n.º 1, alínea e), cada Estado-Membro deve indicar no seu plano nacional integrado em matéria de energia e de clima quais as circunstâncias pertinentes que afetam a implantação de energia renovável que teve em conta.
 
-2. Os Estados-Membros devem garantir coletivamente que a soma dos seus contributos ascenda a, no mínimo, 32 % de energia de fontes renováveis no consumo final bruto de energia ao nível da União até 2030.
+2. Os Estados-Membros devem garantir coletivamente que a soma dos seus contributos ascenda, pelo menos, ao nível da meta vinculativa da União para energia renovável para 2030 fixada no artigo 3.º, n.º 1, da Diretiva (UE) 2018/2001.

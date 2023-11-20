@@ -66,7 +66,7 @@ i. O nível de interconectividade da eletricidade que o Estado-Membro pretende a
 
 i. Principais projetos de infraestruturas de transporte da eletricidade e de gás e, se for caso disso, projetos de modernização, necessários para o cumprimento de objetivos e metas nas cinco dimensões da Estratégia da União da Energia
 
-ii. Se aplicável, projetos de infraestruturas principais previstos, além dos projetos de interesse comum (PIC) ([^5^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0008))
+ii. Se aplicável, projetos de infraestruturas principais previstos, além dos projetos de interesse comum (PIC) ([^6^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0009))
 
 i. Objetivos nacionais relacionados com outros aspetos do mercado interno da energia, como o aumento da flexibilidade do sistema, em particular no que respeita à promoção da fixação de preços de eletricidade de forma concorrencial, em consonância com o direito setorial aplicável, a integração e a associação de mercados, destinadas a aumentar a capacidade comercializável das interligações existentes, as redes inteligentes, a agregação, a resposta da procura, o armazenamento, a produção distribuída, os mecanismos de despacho, redespacho e deslastre e os sinais de preços em tempo real, incluindo um calendário para o cumprimento dos objetivos
 
@@ -92,7 +92,7 @@ ii. Se pertinente, cooperação regional neste domínio
 
 iii. Se for caso disso, sem prejuízo da aplicabilidade das regras relativas aos auxílios estatais, medidas financeiras, incluindo o apoio da União e a utilização de fundos da União, neste domínio a nível nacional
 
-i. Políticas e medidas para atingir o contributo nacional para a meta vinculativa da União para 2030 relativamente à energia renovável e às trajetórias a que se refere o artigo 4.º, alínea a), ponto 2 e, se aplicáveis ou disponíveis, os elementos apresentados no ponto 2.1.2., incluindo medidas específicas a um setor e a uma tecnologia ([^6^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0009))
+i. Políticas e medidas para atingir o contributo nacional para a meta vinculativa da União para 2030 relativamente à energia renovável e às trajetórias a que se refere o artigo 4.º, alínea a), ponto 2 e, se aplicáveis ou disponíveis, os elementos apresentados no ponto 2.1.2., incluindo medidas específicas a um setor e a uma tecnologia ([^7^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0010))
 
 ii. Se pertinente, medidas específicas para a cooperação regional, bem como, a título facultativo, a produção excedentária estimada de energia de fontes renováveis que pode ser transferida para outros Estados-Membros de modo a atingir o contributo nacional e as trajetórias referidas no ponto 2.1.2.
 
@@ -122,21 +122,21 @@ Políticas, medidas e programas planeados para atingir os contributos indicativo
 
 i. Regimes de obrigação de eficiência energética e medidas políticas alternativas previstos nos artigos 7.º-A e 7.º-B e no artigo 20.º, n.º 6, da Diretiva 2012/27/UE e a preparar de acordo com o anexo III do presente regulamento
 
-ii. Estratégia de renovação a longo prazo para apoiar a renovação do parque nacional de edifícios residenciais e não residenciais (privados e públicos) ([^7^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0010)), incluindo políticas, medidas e ações de estímulo à renovação profunda e custo-eficaz e políticas e ações que visem os segmentos com pior desempenho do parque nacional de edifícios, nos termos do artigo 2.º-A da Diretiva 2010/31/UE
+ii. Estratégia de renovação a longo prazo para apoiar a renovação do parque nacional de edifícios residenciais e não residenciais (privados e públicos) ([^8^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0011)), incluindo políticas, medidas e ações de estímulo à renovação profunda e custo-eficaz e políticas e ações que visem os segmentos com pior desempenho do parque nacional de edifícios, nos termos do artigo 2.º-A da Diretiva 2010/31/UE
 
-iii. Descrição da política e medidas de promoção dos serviços energéticos no setor público e medidas para eliminar barreiras regulamentares e outros, que impedem a adoção de contratos de desempenho energético e de outros modelos de serviços de eficiência energética ([^8^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0011))
+iii. Descrição da política e medidas de promoção dos serviços energéticos no setor público e medidas para eliminar barreiras regulamentares e outros, que impedem a adoção de contratos de desempenho energético e de outros modelos de serviços de eficiência energética ([^9^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0012))
 
-iv. Outras políticas, medidas e programas planeados para atingir os contributos indicativos nacionais de eficiência energética para 2030, bem como outros objetivos referidos no ponto 2.2. (por exemplo, medidas para promover o papel exemplar dos edifícios dos organismos públicos e contratos públicos que favoreçam a eficiência do ponto de vista energético, medidas para promover auditorias energéticas e sistemas de gestão da energia ([^9^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0012)), medidas de formação e informações para o consumidor ([^10^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0013)) e outras medidas para promover a eficiência energética ([^11^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0014)))
+iv. Outras políticas, medidas e programas planeados para atingir os contributos indicativos nacionais de eficiência energética para 2030, bem como outros objetivos referidos no ponto 2.2. (por exemplo, medidas para promover o papel exemplar dos edifícios dos organismos públicos e contratos públicos que favoreçam a eficiência do ponto de vista energético, medidas para promover auditorias energéticas e sistemas de gestão da energia ([^10^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0013)), medidas de formação e informações para o consumidor ([^11^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0014)) e outras medidas para promover a eficiência energética ([^12^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0015)))
 
 v. Se aplicável, uma descrição das políticas e medidas para promover o papel das comunidades de energia locais na contribuição para a execução das políticas e medidas contempladas nas subalíneas i, ii, iii e iv
 
-vi. Descrição das medidas para desenvolver ações destinadas a utilizar os potenciais da eficiência energética da infraestrutura de gás e eletricidade ([^12^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0015))
+vi. Descrição das medidas para desenvolver ações destinadas a utilizar os potenciais da eficiência energética da infraestrutura de gás e eletricidade ([^13^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0016))
 
 vii. Cooperação regional neste domínio, se aplicável
 
 viii. Medidas financeiras, incluindo o apoio da União e a utilização de fundos da União, neste domínio a nível nacional
 
-i. Políticas e medidas relacionadas com os elementos estabelecidos no ponto 2.3. ([^14^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0017))
+i. Políticas e medidas relacionadas com os elementos estabelecidos no ponto 2.3. ([^15^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0018))
 
 ii. Cooperação regional neste domínio
 
@@ -144,13 +144,13 @@ iii. Medidas de financiamento neste domínio a nível nacional, incluindo o apoi
 
 i. Políticas e medidas para atingir a meta estabelecida para o nível de interconectividade prevista no artigo 4.º, alínea d)
 
-ii. Cooperação regional neste domínio ([^16^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0019))
+ii. Cooperação regional neste domínio ([^17^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0020))
 
 iii. Medidas de financiamento neste domínio a nível nacional, incluindo o apoio da União e a utilização de fundos da União, se aplicáveis
 
 i. Políticas e medidas relacionadas com os elementos estabelecidos no ponto 2.4.2., incluindo, se aplicável, medidas específicas para permitir a realização de projetos de interesse comum (PIC) e de outros projetos de infraestruturas importantes
 
-ii. Cooperação regional neste domínio ([^17^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0020))
+ii. Cooperação regional neste domínio ([^18^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0021))
 
 iii. Medidas de financiamento neste domínio a nível nacional, incluindo o apoio da União e a utilização de fundos da União, se aplicáveis
 
@@ -162,7 +162,7 @@ iii. Se aplicável, medidas para garantir a participação não discriminatória
 
 iv. Políticas e medidas para proteger os consumidores, especialmente os consumidores vulneráveis e, se aplicável, os que se encontram em situação de pobreza energética, e melhorar a competitividade e a disputabilidade do mercado retalhista de energia
 
-v. Descrição de medidas para permitir e desenvolver a resposta da procura, incluindo as que favorecem uma tarifação dinâmica ([^18^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0021))
+v. Descrição de medidas para permitir e desenvolver a resposta da procura, incluindo as que favorecem uma tarifação dinâmica ([^19^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0022))
 
 i. Se aplicável, políticas e medidas para atingir os objetivos estabelecidos no ponto 2.4.4.
 
@@ -190,9 +190,9 @@ ii. Projeções indicativas de evolução com base nas políticas existentes par
 
 i. Consumo atual de energia primária e final na economia e por setor (incluindo a indústria, o setor residencial, os serviços e os transportes)
 
-ii. Potencial atual para a aplicação de cogeração de elevada eficiência e de redes de aquecimento e arrefecimento urbano eficientes ([^22^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0025))
+ii. Potencial atual para a aplicação de cogeração de elevada eficiência e de redes de aquecimento e arrefecimento urbano eficientes ([^23^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0026))
 
-iii. Projeções que têm em consideração as políticas, medidas e programas de eficiência energética existentes, descritos no ponto 1.2., subalínea ii, no respeitante ao consumo de energia primária e final para cada setor, pelo menos até 2040 (incluindo o ano de 2030) ([^23^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0026))
+iii. Projeções que têm em consideração as políticas, medidas e programas de eficiência energética existentes, descritos no ponto 1.2., subalínea ii, no respeitante ao consumo de energia primária e final para cada setor, pelo menos até 2040 (incluindo o ano de 2030) ([^24^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0027))
 
 iv. Níveis ótimos de rentabilidade de requisitos mínimos de desempenho energético a partir de cálculos nacionais, nos termos do artigo 5.º da Diretiva 2010/31/UE
 
@@ -200,13 +200,13 @@ i. Mix energético atual, recursos energéticos domésticos, dependência da imp
 
 ii. Projeções de evolução com base nas políticas e medidas existentes, pelo menos até 2040 (incluindo para o ano de 2030)
 
-i. Nível atual de interligação e principais interligações ([^24^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0027))
+i. Nível atual de interligação e principais interligações ([^25^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0028))
 
-ii. Projeções ligadas aos requisitos da expansão das interligações (incluindo para o ano de 2030) ([^25^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0028))
+ii. Projeções ligadas aos requisitos da expansão das interligações (incluindo para o ano de 2030) ([^26^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0029))
 
-i. Características principais da infraestrutura existente de transporte da eletricidade e do gás ([^26^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0029))
+i. Características principais da infraestrutura existente de transporte da eletricidade e do gás ([^27^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0030))
 
-ii. Projeções ligadas aos requisitos da expansão da rede, pelo menos até 2040 (incluindo para o ano de 2030) ([^27^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0030))
+ii. Projeções ligadas aos requisitos da expansão da rede, pelo menos até 2040 (incluindo para o ano de 2030) ([^28^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0031))
 
 i. Situação atual dos mercados da eletricidade e do gás, incluindo os preços da energia
 

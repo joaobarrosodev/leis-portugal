@@ -8,21 +8,21 @@ b) Um sistema de monitorização das unidades de uso do solo protegidas, definid
 
 — terrenos ricos em biodiversidade, na aceção do artigo 29.º, n.º 3, da Diretiva (UE) 2018/2001,
 
-— sítios de importância comunitária adotados e zonas especiais de conservação designadas nos termos do artigo 4.º da Diretiva 92/43/CEE do Conselho ([^33^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0036)) e outras unidades de solo que se encontrem fora das que estão sujeitas a medidas de proteção e conservação nos termos do artigo 6.º, n.ºs 1 e 2, da referida diretiva, a fim de cumprir os objetivos de conservação dos sítios,
+— sítios de importância comunitária adotados e zonas especiais de conservação designadas nos termos do artigo 4.º da Diretiva 92/43/CEE do Conselho ([^34^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0037)) e outras unidades de solo que se encontrem fora das que estão sujeitas a medidas de proteção e conservação nos termos do artigo 6.º, n.ºs 1 e 2, da referida diretiva, a fim de cumprir os objetivos de conservação dos sítios,
 
 — locais de reprodução e áreas de repouso das espécies enumeradas no anexo IV da Diretiva 92/43/CEE sujeitos a medidas de proteção ao abrigo do artigo 12.º da referida diretiva,
 
-— habitats naturais enumerados no anexo I da Diretiva 92/43/CEE e habitats das espécies enumeradas no anexo II da Diretiva 92/43/CEE que não se encontram em sítios de importância comunitária ou em zonas especiais de conservação e que contribuem para que esses habitats e espécies atinjam um estado de conservação favorável nos termos do artigo 2.º da mesma diretiva ou que podem ser sujeitos a ações de prevenção e de reparação ao abrigo da Diretiva 2004/35/CE ([^34^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0037)),
+— habitats naturais enumerados no anexo I da Diretiva 92/43/CEE e habitats das espécies enumeradas no anexo II da Diretiva 92/43/CEE que não se encontram em sítios de importância comunitária ou em zonas especiais de conservação e que contribuem para que esses habitats e espécies atinjam um estado de conservação favorável nos termos do artigo 2.º da mesma diretiva ou que podem ser sujeitos a ações de prevenção e de reparação ao abrigo da Diretiva 2004/35/CE ([^35^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0038)),
 
-— zonas de proteção especial classificadas nos termos do artigo 4.º da Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^35^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0038)) e outras unidades de solo que se encontrem fora dessas zonas, sujeitas a medidas de proteção e conservação nos termos do artigo 4.º da Diretiva 2009/147/CE e do artigo 6.º, n.º 2, da Diretiva 92/43/CEE, a fim de cumprir os objetivos de conservação dos sítios,
+— zonas de proteção especial classificadas nos termos do artigo 4.º da Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^36^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0039)) e outras unidades de solo que se encontrem fora dessas zonas, sujeitas a medidas de proteção e conservação nos termos do artigo 4.º da Diretiva 2009/147/CE e do artigo 6.º, n.º 2, da Diretiva 92/43/CEE, a fim de cumprir os objetivos de conservação dos sítios,
 
 — unidades de solo sujeitas a medidas de conservação de aves cujo estado é assinalado como não sendo seguro nos termos do artigo 12.º da Diretiva 2009/147/CE, a fim de cumprir o requisito previsto no artigo 4.º, n.º 4, segundo período, da mesma diretiva, de envidar os esforços necessários para evitar a poluição ou a deterioração dos habitats, ou de cumprir o requisito, previsto no artigo 3.º da mesma diretiva, de preservar ou manter a suficiente diversidade e superfície de habitats para as espécies de aves,
 
 — quaisquer outros habitats que o Estado-Membro designe para fins equivalentes aos estabelecidos na Diretiva 92/43/CEE e na Diretiva 2009/147/CE,
 
-— unidades de solo sujeitas às medidas necessárias para proteger e assegurar a não deterioração do estado ecológico das massas de águas de superfície referidas no artigo 4.º, n.º 1, alínea a), subalínea iii), da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^36^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0039)),
+— unidades de solo sujeitas às medidas necessárias para proteger e assegurar a não deterioração do estado ecológico das massas de águas de superfície referidas no artigo 4.º, n.º 1, alínea a), subalínea iii), da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^37^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0040)),
 
-— planícies aluviais naturais ou áreas de retenção das águas das cheias protegidas pelos Estados-Membros para fins de gestão dos riscos de inundações nos termos da Diretiva 2007/60/CE do Parlamento Europeu e do Conselho ([^37^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0040)),
+— planícies aluviais naturais ou áreas de retenção das águas das cheias protegidas pelos Estados-Membros para fins de gestão dos riscos de inundações nos termos da Diretiva 2007/60/CE do Parlamento Europeu e do Conselho ([^38^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0041)),
 
 — as áreas protegidas designadas pelos Estados-Membros de modo a alcançar as metas relativas estas áreas;
 
@@ -40,7 +40,7 @@ c) Um sistema de monitorização das unidades de uso do solo que sejam sujeitas 
 
 — unidades de solo sujeitas a medidas de recriação e recuperação de zonas húmidas, tal como referido no anexo VI, parte B, alínea vii), da Diretiva 2000/60/CE,
 
-— zonas que carecem de medidas de recuperação dos ecossistemas a fim de alcançarem um bom estado do ecossistema, em conformidade com o Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^38^](http://publications.europa.eu/resource/cellar/4d07cf77-eea7-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0041));
+— zonas que carecem de medidas de recuperação dos ecossistemas a fim de alcançarem um bom estado do ecossistema, em conformidade com o Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^39^](http://publications.europa.eu/resource/cellar/ca94ca2b-8a41-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0042));
 
 d) Um sistema de monitorização das seguintes unidades de uso do solo com elevado risco climático:
 

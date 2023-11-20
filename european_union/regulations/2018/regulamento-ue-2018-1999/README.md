@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-01-01 | DECISÃO (UE) 2019/504 |
 | 2021-07-29 | REGULAMENTO (UE) 2021/1119 |
 | 2023-05-16 | REGULAMENTO (UE) 2023/839 e mais 1 ato |
+| 2023-11-20 | DIRETIVA (UE) 2023/2413 |
