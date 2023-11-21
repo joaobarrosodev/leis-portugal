@@ -8,11 +8,9 @@
 
 4. O organismo de execução presta informações à Comissão sobre o ciclo completo de desembolso do apoio e, em especial, sobre a organização dos convites à apresentação de propostas e a assinatura de contratos com os proponentes dos projetos.
 
-5. Após a conclusão de cada convite à apresentação de propostas, a Comissão apresenta aos Estados-Membros um relatório sobre a execução desse convite à apresentação de propostas.
+7.
 
-6. A Comissão apresenta anualmente ao Conselho e ao Parlamento Europeu um relatório sobre os progressos realizados na execução do Fundo de Inovação.
-
-7. Os organismos de execução que não sejam agências de execução e as entidades nas quais tenha sido delegada a gestão das receitas do Fundo de Inovação, de acordo com o artigo 20.º, n.º 3, fornecem à Comissão os seguintes elementos:
+Os organismos de execução que não sejam agências de execução e as entidades nas quais tenha sido delegada a gestão das receitas do Fundo de Inovação, de acordo com o artigo 20.º, n.º 3, fornecem à Comissão os seguintes elementos:
 
 a) Até 15 de fevereiro, as demonstrações financeiras não auditadas relativas ao exercício anterior, com início em 1 de janeiro e termo em 31 de dezembro, no respeitante às atividades delegadas nesses organismos de execução e nessas entidades;
 

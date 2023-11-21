@@ -2,7 +2,7 @@
 
 1. A Comissão determina, após consulta dos Estados-Membros em conformidade com o artigo 21.º, n.º 2, alínea c), o montante máximo de apoio do Fundo de Inovação disponível para assistência ao desenvolvimento de projetos.
 
-2. A assistência ao desenvolvimento de projetos é concedida pela Comissão ou pelo organismo de execução, em conformidade com o artigo 12.º, n.º 2, ou o artigo 12.º-A, n.º 3, sob a forma de subvenção ou de assistência técnica.
+2. A Comissão pode conceder assistência ao desenvolvimento de projetos sob a forma de assistência técnica a qualquer projeto abrangido pelo âmbito do Fundo de Inovação, como estabelecido no artigo 10.º-A, n.º 8, primeiro e sexto parágrafos, da Diretiva 2003/87/CE.
 
 3.
 
@@ -16,4 +16,4 @@ c) Aconselhamento sobre a estrutura financeira e jurídica do projeto;
 
 d) Reforço das capacidades do proponente do projeto.
 
-4. Para efeitos da assistência ao desenvolvimento de projetos, são considerados custos pertinentes todos os custos relacionados com o desenvolvimento do projeto. O Fundo de Inovação pode financiar até 100 % dos custos pertinentes.
+4. Se a assistência ao desenvolvimento de projetos for executada em regime de gestão indireta, a entidade de execução realiza o procedimento de seleção e toma a decisão de conceder assistência ao desenvolvimento de projetos, após consulta da Comissão. Os critérios de concessão têm em conta o grau de inovação em comparação com o estado da técnica, o potencial para reduzir significativamente os impactos climáticos e apoiar a aplicação generalizada, a maturidade e o equilíbrio geográfico e setorial em relação à carteira de projetos financiados.

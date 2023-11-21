@@ -6,11 +6,13 @@
 
 Os Estados-Membros são consultados sobre:
 
-a) a lista dos projetos pré-selecionados, incluindo a lista de reserva, e a lista de projetos propostos para assistência ao desenvolvimento de projetos, em conformidade com o artigo 12.º, n.º 2, segundo parágrafo, ou o artigo 12.º-A, n.º 3, antes da concessão do apoio;
+a) A lista de propostas pré-selecionadas, incluindo a lista de reserva, estabelecida em conformidade com os artigos 12.º, 12.º-A e 13.º-D;
 
-b) Os projetos de decisões da Comissão a que se referem o artigo 9.º, n.º 1, o artigo 14.º, n.º 2, e o artigo 15.º, n.º 1;
+b) Os projetos de decisões da Comissão a que se referem o artigo 9.º, n.º 1, o artigo 13.º-B, o artigo 14.º, n.º 2, e o artigo 15.º, n.º 1;
 
-c) O montante máximo de apoio do Fundo de Inovação disponível para assistência ao desenvolvimento de projetos.
+c) O montante máximo de apoio do Fundo de Inovação a disponibilizar para assistência ao desenvolvimento de projetos em conformidade com o artigo 13.º;
+
+d) O montante máximo de apoio do Fundo de Inovação a disponibilizar para assistência técnica e a lista de Estados-Membros com um baixo nível de participação efetiva, em conformidade com o artigo 13.º-G.
 
 3.
 

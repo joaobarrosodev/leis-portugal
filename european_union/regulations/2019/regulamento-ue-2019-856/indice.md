@@ -16,7 +16,7 @@
 
 ## CAPÍTULO II
 
-### Disposições específicas aplicáveis às subvenções
+### Disposições específicas aplicáveis às subvenções que não sejam concedidas com base nos capítulos II-A, II-B ou II-C
 
 [Artigo 5.º — Custos pertinentes](artigo-0005.md)
 
@@ -30,21 +30,51 @@
 
 [Artigo 10.º — Procedimento de candidatura](artigo-0010.md)
 
-[Artigo 11.º — Critérios de seleção](artigo-0011.md)
+[Artigo 11.º](artigo-0011.md)
+
+[Critérios de concessão](criterios-de-concessao.md)
 
 [Artigo 12.º](artigo-0012.md)
 
-[Procedimento de seleção relativo ao processo de candidatura em duas fases](procedimento-de-selecao-relativo-ao-processo-de-candidatura.md)
+[Procedimento de seleção respeitante ao processo de candidatura em duas fases](procedimento-de-selecao-respeitante-ao-processo-de-candidatu.md)
 
-[Artigo 12.º-A — Procedimento de seleção relativo ao processo de candidatura numa só fase](artigo-0012-a.md)
+[Artigo 12.º-A](artigo-0012-a.md)
+
+[Procedimento de seleção respeitante ao processo de candidatura numa só fase](procedimento-de-selecao-respeitante-ao-processo-de-candidatu-2.md)
 
 [Artigo 12.º-B — Procedimento de seleção para projetos de pequena escala](artigo-0012-b.md)
 
+## Capítulo II-A
+
+### Assistência ao desenvolvimento de projetos
+
 [Artigo 13.º — Assistência ao desenvolvimento de projetos](artigo-0013.md)
+
+## Capítulo II-B
+
+### Disposições específicas aplicáveis aos procedimentos de concurso competitivos
+
+[Artigo 13.º-A — Conceção e princípios do procedimento de concurso competitivo](artigo-0013-a.md)
+
+[Artigo 13.º-B — Convites à apresentação de propostas](artigo-0013-b.md)
+
+[Artigo 13.º-C — Requisitos de qualificação](artigo-0013-c.md)
+
+[Artigo 13.º-D — Procedimento de classificação](artigo-0013-d.md)
+
+[Artigo 13.º-E — Cumulação](artigo-0013-e.md)
+
+[Artigo 13.º-F — Depósitos](artigo-0013-f.md)
+
+## Capítulo II-C
+
+### Disposições específicas aplicáveis à assistência técnica prestada aos Estados-Membros com um baixo nível de participação efetiva
+
+[Artigo 13.º-G — Assistência técnica prestada aos Estados-Membros com um baixo nível de participação efetiva](artigo-0013-g.md)
 
 ## CAPÍTULO III
 
-### Disposições específicas aplicáveis às formas de apoio do Fundo de Inovação que não sejam subvenções
+### Disposições específicas aplicáveis a outras formas de apoio do Fundo de Inovação
 
 [Artigo 14.º — Prestação de apoio do Fundo de Inovação por meio de contribuições para operações de financiamento misto no âmbito do instrumento de apoio ao investimento da União](artigo-0014.md)
 
@@ -94,4 +124,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e5e9a114-fa3b-11eb-b520-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (CE) n.º 58/2003 do Conselho, de 19 de dezembro de 2002, que define o estatuto das agências de execução encarregadas de determinadas funções de gestão de programas comunitários (JO L 11 de 16.1.2003, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/27f6a9fd-990f-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os Regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, (UE) n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014 e (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE, e revoga o Regulamento (UE, Euratom) n.º 966/2012 (JO L 193 de 30.7.2018, p. 1).
+
+> ([^2^](http://publications.europa.eu/resource/cellar/27f6a9fd-990f-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (CE) n.º 58/2003 do Conselho, de 19 de dezembro de 2002, que define o estatuto das agências de execução encarregadas de determinadas funções de gestão de programas comunitários (JO L 11 de 16.1.2003, p. 1).
