@@ -33,3 +33,5 @@
 [Artigo 15.º — Disposição transitória](artigo-0015.md)
 
 [Artigo 16.º — Legislação complementar](artigo-0016.md)
+
+[Assinatura](assinatura.md)
