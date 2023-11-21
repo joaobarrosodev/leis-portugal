@@ -7,3 +7,5 @@
 3 - A apresentação do cartão de identificação é obrigatória em todos os actos notariais e demais actos perante a Administração relativos a prédios localizados em área cadastrada.
 
 4 - Não estão abrangidos pelo disposto no número anterior os actos que tenham interesse público reconhecido pelo ministro competente em função da matéria.
+
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21

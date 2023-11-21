@@ -21,3 +21,5 @@ e) Suporte os custos dos trabalhos.
 5 - Quando a situação referida no número anterior corresponda, simultaneamente, à prevista no n.º 3, não são referenciados, nos mesmos termos e com as mesmas consequências, nem a freguesia nem o município.
 
 6 - O disposto nos n.os 2 a 5 aplica-se, com as devidas adaptações, sempre que se verifique que a delimitação fornecida pela câmara municipal contém erros ou omissões.
+
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21

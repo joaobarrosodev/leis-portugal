@@ -45,3 +45,5 @@ d) Revogada.
 8 - Da recusa de emissão, alteração ou renovação da autorização cabe recurso para o Ministro do Planeamento e da Administração do Território.
 
 9 - A alteração, renovação, suspensão e revogação da autorização implica a entrega ou cassação do alvará respectivo e a sua substituição por outro actualizado, quando a ela haja lugar.
+
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21

@@ -15,3 +15,5 @@ b) O período de tempo pelo qual ficará exposta, o qual não poderá ser inferi
 c) O prazo fixado para reclamações, o qual não poderá ser inferior a 20 dias úteis.
 
 5 - Durante o período de exposição da caracterização, o IPCC manterá no local pessoal apto a prestar informações e esclarecimentos.
+
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21

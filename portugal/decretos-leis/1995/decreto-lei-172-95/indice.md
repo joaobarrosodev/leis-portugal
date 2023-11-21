@@ -18,9 +18,15 @@
 
 [Artigo 8.º](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Regulamento do Cadastro Predial
 
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21
+
 ### Capítulo I — Geral
+
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21
 
 [Artigo 1.º — Conceitos](anexo/artigo-0001.md)
 
@@ -44,9 +50,13 @@
 
 ### Capítulo II — Redes de apoio
 
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21
+
 [Artigo 11.º — Redes de apoio](anexo/artigo-0011.md)
 
 ### Capítulo III — Execução do cadastro
+
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21
 
 [Artigo 12.º — Âmbito territorial](anexo/artigo-0012.md)
 
@@ -82,11 +92,15 @@
 
 ### Capítulo IV — Renovação do cadastro
 
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21
+
 [Artigo 28.º — Oportunidade](anexo/artigo-0028.md)
 
 [Artigo 29.º — Tramitação](anexo/artigo-0029.md)
 
 ### Capítulo V — Conservação do cadastro
+
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21
 
 [Artigo 30.º — Actos notariais envolvendo alterações](anexo/artigo-0030.md)
 
@@ -97,6 +111,8 @@
 [Artigo 33.º — Substituição do NIP](anexo/artigo-0033.md)
 
 ### Capítulo VI — Exercício de actividades cadastrais por outras entidades
+
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21
 
 [Artigo 34.º — Âmbito](anexo/artigo-0034.md)
 
@@ -112,9 +128,13 @@
 
 ### Capítulo VII — Fornecimento de produtos e serviços
 
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21
+
 [Artigo 40.º — Custo de produtos e serviços](anexo/artigo-0040.md)
 
 ### Capítulo VIII — Fiscalização e sanções
+
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21
 
 [Artigo 41.º — Fiscalização](anexo/artigo-0041.md)
 

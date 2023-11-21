@@ -2,7 +2,7 @@
 
 1 - Os proprietários ou usufrutuários dos prédios existentes numa área cadastrada devem informar o IPCC:
 
-a) Da existência de prédios de que sejam proprietários ou usufrutuários e que, não estando abrangidos pelo disposto nos n.os 2 e 5 do artigo 17.º, não estão cadastrados, bem como de quaisquer erros nas caracterizações de prédios cadastrados;
+a) Da existência de prédios de que sejam proprietários ou usufrutuários e que, não estando abrangidos pelo disposto nos n.os 2 e 3 do artigo 17.º, não estão cadastrados, bem como de quaisquer erros nas caracterizações de prédios cadastrados;
 
 b) Das alterações ocorridas em prédios cadastrados que modifiquem o posicionamento de qualquer das respectivas estremas, independentemente da alteração da sua área.
 
@@ -23,3 +23,7 @@ b) Na toponímia dos aglomerados urbanos e das ruas e nos números de polícia a
 7 - É obrigação das conservatórias do registo predial com competência em área abrangida por uma operação de execução do cadastro ou por uma primeira operação de renovação do cadastro informar o IPCC dos pedidos de registo solicitados relativamente a prédios localizados nessa área a partir do momento em que se inicie a operação e até essa mesma área ser considerada cadastrada.
 
 8 - As informações a que aludem os números anteriores devem ser prestadas no prazo de 30 dias a contar da data da verificação do facto.
+
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21
+
+> Retificado pelo/a [Declaração de Rectificação n.º 119/95 - Diário da República n.º 227/1995, 1º Suplemento, Série I-A de 1995-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/119-1995-419791), produz efeitos a partir de 1995-07-23

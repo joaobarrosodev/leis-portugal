@@ -11,3 +11,5 @@
 5 - Decorrido o prazo referido no n.º 3, o IPCC recolhe os cartões não levantados e as folhas com os registos do levantamento e procede à destruição dos primeiros.
 
 6 - A emissão de cartões em substituição dos que tenham sido destruídos nos termos do número anterior é considerada, para efeitos de pagamento, como emissão de 2.as vias.
+
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21

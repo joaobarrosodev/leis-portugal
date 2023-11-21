@@ -11,3 +11,5 @@
 5 - Quando a deliberação referida no n.º 1 for de concordância, o IPCC envia, a requerimento da câmara municipal ou câmaras municipais interessadas, o processo ao Ministro do Planeamento e da Administração do Território, tendo em vista a apresentação de proposta de lei à Assembleia da República, sancionatória da delimitação.
 
 6 - Até à publicação da lei referida no número anterior, a delimitação é provisória, tendo apenas efeitos cadastrais.
+
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21

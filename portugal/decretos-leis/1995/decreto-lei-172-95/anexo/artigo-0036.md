@@ -13,3 +13,5 @@ d) Dispor dos conhecimentos considerados necessários para a actividade a desenv
 2 - Para a realização das provas referidas na alínea d) do número anterior, o IPCC fixará, no início de cada ano, dois períodos, um em cada semestre.
 
 3 - A acreditação é feita por prazo indeterminado.
+
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21

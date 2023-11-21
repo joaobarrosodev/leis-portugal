@@ -13,3 +13,5 @@
 6 - A satisfação da solicitação referida no número anterior ficará condicionada à existência de demarcação adequada e da cobertura antecipada pelos interessados dos encargos da operação.
 
 7 - São da responsabilidade dos proprietários dos prédios referidos no n.º 2 as consequências, para si e para terceiros, da indefinição cadastral dos prédios respectivos.
+
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21

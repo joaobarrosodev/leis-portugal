@@ -19,3 +19,5 @@ g) A acreditação de técnicos para a produção dos documentos a que alude o n
 h) A homologação de trabalhos de natureza cadastral realizados por outras entidades.
 
 2 - O IPCC pode solicitar a colaboração de entidades públicas e privadas para o desempenho referido nas alíneas a), b) e e) do número anterior.
+
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21

@@ -13,3 +13,5 @@ c) Emissão, alteração ou renovação de autorização e respectivo alvará no
 d) Acreditação de técnicos nos termos do artigo 36.º
 
 3 - O preço de produtos e serviços fornecidos pelo IPCC não constantes do número anterior é por ele livremente fixado.
+
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21

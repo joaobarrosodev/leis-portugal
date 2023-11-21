@@ -25,3 +25,5 @@ c) Pelo IPCC, em regime de prestação de serviços.
 3 - O notário que intervenha nos actos previstos no n.º 1 adverte os outorgantes da necessidade de apresentação do documento técnico ao IPCC, no prazo de 30 dias contados a partir da data do acto notarial, nos termos das disposições aplicáveis do artigo 10.º, devendo constar da escritura menção expressa do cumprimento desta formalidade.
 
 4 - Após o acto, o notário aporá no documento técnico indicação autenticada do cumprimento da formalidade descrita no número anterior.
+
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21

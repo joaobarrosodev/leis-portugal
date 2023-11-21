@@ -21,3 +21,5 @@ c) O incumprimento das disposições do presente diploma quanto ao exercício de
 7 - O presidente do IPCC é competente para determinar a instauração dos processos de contra-ordenação, para designar o instrutor e para aplicar as respectivas coimas.
 
 8 - O produto das coimas será repartido nas percentagens de 60%, a distribuir pelo Estado ou pelas Regiões Autónomas, nos termos da lei, e 40% para o IPCC.
+
+> Revogado pelo/a Artigo 89.º do/a [Decreto-Lei n.º 72/2023 - Diário da República n.º 163/2023, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335), em vigor a partir de 2023-11-21
