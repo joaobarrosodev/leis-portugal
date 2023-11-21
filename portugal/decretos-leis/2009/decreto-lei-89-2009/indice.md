@@ -28,7 +28,7 @@
 
 [Artigo 9.º — Subsídio por risco clínico durante a gravidez](artigo-0009.md)
 
-[Artigo 9.º-A — Subsídio por necessidade de deslocação a unidade hospitalar localizada fora da ilha de residência da grávida para realização de parto](artigo-0009-a.md)
+[Artigo 9.º-A — Subsídio por necessidade de deslocação a unidade hospitalar localizada fora da ilha de residência da grávida para realização de parto e para acompanhamento](artigo-0009-a.md)
 
 [Artigo 10.º — Subsídio por interrupção da gravidez](artigo-0010.md)
 

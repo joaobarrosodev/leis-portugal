@@ -1,6 +1,6 @@
 ###### Artigo 23.º — Montante dos subsídios
 
-1 - O montante diário dos subsídios por risco clínico durante a gravidez, por riscos específicos, por necessidade de deslocação a unidade hospitalar fora da ilha de residência da grávida para realização de parto e por interrupção da gravidez corresponde a 100 % da remuneração de referência da beneficiária.
+1 - O montante diário dos subsídios por risco clínico durante a gravidez, por riscos específicos, por necessidade de deslocação a unidade hospitalar fora da ilha de residência da grávida para realização de parto, para acompanhamento, e por interrupção da gravidez corresponde a 100 % da remuneração de referência dos beneficiários.
 
 2 - O montante diário do subsídio parental inicial corresponde às seguintes percentagens da remuneração de referência do beneficiário:
 
@@ -40,7 +40,11 @@ g) Subsídio parental alargado caso os progenitores gozem, cada um, a totalidade
 
 h) Nas situações em que o progenitor goze a licença parental complementar nos termos previstos na alínea c) do n.º 1 do artigo 51.º do Código do Trabalho, o montante diário do subsídio corresponde a 20 %.
 
+> Nota: [Artigo 5.º, Lei n.º 65/2023 - Diário da República n.º 224/2023, Série I de 2023-11-20](https://diariodarepublica.pt/dr/detalhe/lei/65-2023-224461524) As alterações introduzidas ao presente artigo produzem efeitos com a entrada em vigor do Orçamento do Estado posterior a 20-11-2023.
+
 > Nota: [Artigo 4.º, Lei n.º 90/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/90-2019-124417103) Entra em vigor com o Orçamento do Estado posterior à sua publicação.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 65/2023 - Diário da República n.º 224/2023, Série I de 2023-11-20](https://diariodarepublica.pt/dr/detalhe/lei/65-2023-224461524), em vigor a partir de 2023-11-21
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 53/2023 - Diário da República n.º 129/2023, Série I de 2023-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2023-215210816), em vigor a partir de 2023-07-06, produz efeitos a partir de 2023-05-01
 
