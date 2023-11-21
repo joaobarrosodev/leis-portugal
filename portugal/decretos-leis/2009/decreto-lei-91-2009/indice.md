@@ -30,7 +30,7 @@
 
 [Artigo 9.º — Subsídio por risco clínico durante a gravidez](artigo-0009.md)
 
-[Artigo 9.º-A — Subsídio por necessidade de deslocação a unidade hospitalar localizada fora da ilha de residência da grávida para realização de parto](artigo-0009-a.md)
+[Artigo 9.º-A — Subsídio por necessidade de deslocação a unidade hospitalar localizada fora da ilha de residência da grávida para realização de parto e para acompanhamento](artigo-0009-a.md)
 
 [Artigo 10.º — Subsídio por interrupção da gravidez](artigo-0010.md)
 
@@ -78,7 +78,7 @@
 
 [Artigo 28.º — Remuneração de referência](artigo-0028.md)
 
-[Artigo 29.º — Montante dos subsídios por risco clínico durante a gravidez, por deslocação a unidade hospitalar fora da ilha de residência da grávida e por interrupção da gravidez](artigo-0029.md)
+[Artigo 29.º — Montante dos subsídios por risco clínico durante a gravidez, por deslocação a unidade hospitalar fora da ilha de residência da grávida para realização de parto, para acompanhamento e por interrupção da gravidez](artigo-0029.md)
 
 [Artigo 30.º — Montante do subsídio parental inicial](artigo-0030.md)
 
@@ -152,7 +152,7 @@
 
 #### Secção III — Montantes dos subsídios sociais
 
-[Artigo 56.º — Montante dos subsídios sociais por risco clínico em caso de gravidez, por interrupção da gravidez e por riscos específicos](artigo-0056.md)
+[Artigo 56 — Montante dos subsídios sociais por risco clínico em caso de gravidez, por deslocação a unidade hospitalar fora da ilha de residência da grávida para realização de parto, para acompanhamento, por interrupção da gravidez e por riscos específicos](artigo-0056.md)
 
 [Artigo 57.º — Montante do subsídio social parental inicial](artigo-0057.md)
 

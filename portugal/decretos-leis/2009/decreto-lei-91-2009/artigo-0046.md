@@ -12,4 +12,8 @@ d) Subsídio social por adopção;
 
 e) Subsídio social por riscos específicos.
 
+f) Subsídio social por necessidade de deslocação a unidade hospitalar localizada fora da ilha de residência da grávida para realização de parto e para acompanhamento.
+
 > Nota: [Artigo 5.º, Lei n.º 65/2023 - Diário da República n.º 224/2023, Série I de 2023-11-20](https://diariodarepublica.pt/dr/detalhe/lei/65-2023-224461524) As alterações introduzidas ao presente artigo produzem efeitos com a entrada em vigor do Orçamento do Estado posterior a 20-11-2023.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 65/2023 - Diário da República n.º 224/2023, Série I de 2023-11-20](https://diariodarepublica.pt/dr/detalhe/lei/65-2023-224461524), em vigor a partir de 2023-11-21
