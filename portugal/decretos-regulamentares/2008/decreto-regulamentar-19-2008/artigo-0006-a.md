@@ -32,7 +32,7 @@ vii) Prevenção criminal, policiamento comunitário e programas especiais, nome
 
 viii) Acção tributária, fiscal e aduaneira;
 
-ix) Vigilância marítima e controlo costeiro, em coordenação com a Autoridade Marítima Nacional;
+ix) [Revogada.]
 
 x) Missões, cerimónias e honras militares;
 
@@ -50,8 +50,10 @@ j) Elaborar os relatórios e os dados estatísticos relativos à atividade opera
 
 k) Proceder aos estudos técnicos relevantes para a actuação policial e militar;
 
-l) Planear, coordenar e supervisionar a execução de missões de controlos móveis e outras acções operacionais de cooperação transfronteiriça;
+l) [Revogada.]
 
 m) Assegurar o desenvolvimento de outras atribuições que, no âmbito das suas competências, lhe forem superiormente cometidas.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar n.º 4/2023 - Diário da República n.º 225/2023, Série I de 2023-11-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2023-224576580), em vigor a partir de 2023-11-22, produz efeitos a partir de 2023-10-29
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 7/2021 - Diário da República n.º 11/2021, Série I de 2021-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2021-154356478), em vigor a partir de 2021-01-19

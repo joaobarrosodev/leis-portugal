@@ -34,6 +34,8 @@
 
 [Artigo 10.º — Direcção de Comunicações e Sistemas de Informação](artigo-0010.md)
 
+[Artigo 10.º-A — Direção de Fronteiras e de Controlo Costeiro](artigo-0010-a.md)
+
 ##### Subsecção II — Comando da Administração dos Recursos Internos
 
 [Artigo 11.º — Direcção de Recursos Humanos](artigo-0011.md)
