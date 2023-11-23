@@ -18,13 +18,9 @@ Seja, nas espécies Lolium multiflorum e Lolium x hybridum, realizada uma segund
 
 4 - Antecedente cultural:
 
-Não é permitido que as parcelas de terreno admitidas à produção tenham sido cultivadas, quer em cultura extreme quer consociada, com variedades de espécies cujas sementes sejam difíceis de eliminar na semente a produzir, para gramíneas nos dois últimos anos e para leguminosas nos três últimos anos, de acordo com o disposto no quadro seguinte:
+Não é permitido que as parcelas de terreno admitidas à produção de semente tenham sido cultivadas para produção de semente ou outra finalidade, em cultura extreme ou consociada, com espécies cujas sementes sejam difíceis de eliminar na semente a produzir, para gramíneas nos dois últimos anos e para leguminosas nos três últimos anos.
 
-QUADRO I
-
-Espécies antecedentes interditas
-
-(ver documento original)
+É permitido que as parcelas admitidas à produção de semente sejam cultivadas em anos sucessivos, para a produção de semente, desde que com a mesma variedade, a mesma categoria ou categorias cujas exigências sejam iguais ou inferiores, sendo que a pureza varietal deverá ser mantida em níveis satisfatórios.
 
 5 - Isolamento:
 
@@ -125,3 +121,5 @@ Produção de semente pré-base e base: 1 por 50 m2;
 Produção de semente certificada: 1 por 10 m2.
 
 11 - Tendo em conta as verificações previstas nos n.os 8 a 10, caso persistam dúvidas sobre a identidade varietal da semente, pode ainda ser decidido utilizar técnicas bioquímicas ou moleculares, em conformidade com métodos internacionalmente aceites.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 385/2023 - Diário da República n.º 226/2023, Série I de 2023-11-22](https://diariodarepublica.pt/dr/detalhe/portaria/385-2023-224615908), em vigor a partir de 2023-11-23

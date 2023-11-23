@@ -42,4 +42,6 @@ Peso mínimo das amostras
 
 7.1 - Para as variedades híbridas das espécies acima citadas, o peso mínimo da amostra pode ser reduzido até um quarto do peso fixo, contudo, a amostra deve ter, pelo menos, 5 g de peso e conter, no mínimo, 400 sementes.
 
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 385/2023 - Diário da República n.º 226/2023, Série I de 2023-11-22](https://diariodarepublica.pt/dr/detalhe/portaria/385-2023-224615908), em vigor a partir de 2023-11-23
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 67/2023 - Diário da República n.º 46/2023, Série I de 2023-03-06](https://diariodarepublica.pt/dr/detalhe/portaria/67-2023-208204021), em vigor a partir de 2023-03-07

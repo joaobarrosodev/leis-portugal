@@ -20,4 +20,6 @@ Semente certificada;
 
 Semente standard: a esta categoria não são admitidos lotes de sementes de chicória industrial.
 
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 385/2023 - Diário da República n.º 226/2023, Série I de 2023-11-22](https://diariodarepublica.pt/dr/detalhe/portaria/385-2023-224615908), em vigor a partir de 2023-11-23
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 67/2023 - Diário da República n.º 46/2023, Série I de 2023-03-06](https://diariodarepublica.pt/dr/detalhe/portaria/67-2023-208204021), em vigor a partir de 2023-03-07

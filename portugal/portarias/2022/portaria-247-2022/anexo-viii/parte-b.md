@@ -142,7 +142,9 @@ Para as sementes standard, número de referência do lote atribuído pelo respon
 
 Para as sementes certificadas, número de referência do lote atribuído oficialmente;
 
-Para as sementes certificadas, nome e endereço do organismo de certificação;
+Para as sementes certificadas, o serviço que tenha atribuído o número de ordem e o nome do
+
+Estado-Membro, ou a sua sigla, bem como o número de ordem atribuído oficialmente em PT;
 
 Espécie indicada em carateres latinos pela sua denominação botânica, pelo seu nome comum ou ambos;
 
@@ -251,3 +253,5 @@ Se for caso disso, os resultados de análises preliminares das sementes;
 Número de ordem atribuído oficialmente.
 
 9 - As etiquetas de certificação nacionais devem possuir as características e conter todas as informações referidas nos números anteriores, à exceção da menção «Regras e normas UE», e devem conter a menção «Comercialização autorizada exclusivamente em Portugal».
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 385/2023 - Diário da República n.º 226/2023, Série I de 2023-11-22](https://diariodarepublica.pt/dr/detalhe/portaria/385-2023-224615908), em vigor a partir de 2023-11-23

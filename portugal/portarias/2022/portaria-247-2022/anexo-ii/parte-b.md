@@ -1,3 +1,5 @@
 ## Parte B — Lista de espécies que devem obedecer aos princípios diretores da União Internacional para a Proteção das Variedades Vegetais
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 385/2023 - Diário da República n.º 226/2023, Série I de 2023-11-22](https://diariodarepublica.pt/dr/detalhe/portaria/385-2023-224615908), em vigor a partir de 2023-11-23
