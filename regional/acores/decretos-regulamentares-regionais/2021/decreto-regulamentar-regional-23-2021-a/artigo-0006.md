@@ -14,33 +14,47 @@ e) Responder às necessidades de informação dos órgãos de coordenação pol�
 
 f) Implementar, em articulação com as diversas áreas governativas, um sistema de gestão e de controlo interno, suportado em modelos adequados de monitorização e informação, que previna e detete irregularidades e permita a adoção das medidas corretivas atempadas, oportunas e adequadas;
 
-g) Adotar medidas antifraude eficazes e proporcionais, em sinergia com os planos de prevenção de riscos de corrupção e infrações conexas dos vários departamentos do Governo Regional, e em articulação com a Inspeção Regional Administrativa e da Transparência.
+g) Adotar medidas antifraude eficazes e proporcionais, em sinergia com os planos de prevenção de riscos de corrupção e infrações conexas dos vários departamentos do Governo Regional e em articulação com a Inspeção Administrativa Regional, da Transparência e do Combate à Corrupção.
 
-2 - Para operacionalização das competências que lhe são atribuídas no número anterior, o órgão de coordenação técnica e de monitorização - DRPFE é apoiado por um máximo de 11 gestores de investimento.
+2 - Para operacionalização das competências que lhe são atribuídas no número anterior, o órgão de coordenação técnica e de monitorização - DRPFE é apoiado por um máximo de 13 gestores de investimento.
 
-3 - Os gestores de investimento referidos no número anterior devem ser trabalhadores com vínculo de emprego público com a administração pública regional e indicados pelos membros do Governo Regional com competência nas matérias objeto dos investimentos seguintes:
+3 - Os gestores de investimento referidos no número anterior são indicados pelos membros do Governo Regional com competências nas matérias objeto dos investimentos seguintes:
 
 a) Hospital Digital da Região Autónoma dos Açores;
 
 b) Aumentar as condições habitacionais do parque habitacional da Região Autónoma dos Açores;
 
-c) Implementar a estratégia regional de combate à pobreza e exclusão social - redes de apoio social (Região Autónoma dos Açores);
+c) Infraestruturas para parcelas de terreno destinadas à habitação;
 
-d) Recapitalizar o sistema empresarial dos Açores;
+d) Reforço do parque habitacional social;
 
-e) Recuperação económica da agricultura dos Açores;
+e) Implementar a estratégia regional de combate à pobreza e exclusão social - redes de apoio social (Região Autónoma dos Açores);
 
-f) Qualificação de adultos e aprendizagem ao longo da vida (Região Autónoma dos Açores);
+f) Modernização e expansão da rede de estruturas residenciais para pessoas idosas (ERPI);
 
-g) Circuitos logísticos - Rede Regional dos Açores;
+g) Recapitalizar o sistema empresarial dos Açores;
 
-h) Desenvolvimento do «Cluster do Mar dos Açores»;
+h) Recuperação económica da agricultura dos Açores;
 
-i) Transição energética nos Açores;
+i) Qualificação de adultos e aprendizagem ao longo da vida (Região Autónoma dos Açores);
 
-j) Transição digital da Administração Pública dos Açores;
+j) Circuitos logísticos - Rede Viária Regional dos Açores;
 
-k) Educação digital (Açores).
+k) Desenvolvimento do «Cluster do Mar dos Açores»;
+
+l) Transição energética, digitalização e redução do impacto ambiental no setor da pesca e da aquicultura;
+
+m) Transição energética nos Açores;
+
+n) Capacitação e transformação digital das empresas dos Açores;
+
+o) Transição digital da Administração Pública dos Açores;
+
+p) Educação digital (Açores).
+
+q) Sistema de incentivos à aquisição e instalação de sistemas de armazenamento de energias renováveis nos Açores;
+
+r) Aquisição de 2 ferries elétricos.
 
 4 - Não são devidas quaisquer remunerações adicionais pelo exercício da função de gestor de investimento prevista nos n.os 2 e 3 anteriores.
 
@@ -51,3 +65,5 @@ a) À contratualização que se revelar necessária com a Estrutura de Missão �
 b) À contratualização que se revelar necessária com os beneficiários finais dos investimentos previstos nas várias alíneas do n.º 3;
 
 c) Ao estabelecimento, com a Estrutura de Missão «Recuperar Portugal», dos procedimentos de tesouraria necessários à execução do PRR-Açores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 32/2023/A - Diário da República n.º 227/2023, Série I de 2023-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/32-2023-224661318), em vigor a partir de 2023-11-24
