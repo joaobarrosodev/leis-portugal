@@ -12,6 +12,12 @@ b) Zona B (Faial e Pico) - 40 %;
 
 c) Zona C (Santa Maria, Graciosa, São Jorge, Flores e Corvo) - 45 %.
 
-4 - O incentivo pecuniário referido no número anterior é atribuído pelo período de três anos após a celebração do contrato de trabalho com os serviços e estabelecimentos de saúde do Serviço Regional de Saúde, ou do início da mobilidade, e cessa decorrido esse prazo.
+4 - Nas situações de exercício de funções em regime de mobilidade temporária, nos termos do n.º 3 do artigo 1.º, as percentagens estabelecidas nas alíneas a) a c), do número anterior, são reduzidas em 10 %.
 
-> Nota: [Artigo 4.º, Decreto Regulamentar Regional n.º 9/2024/A - Diário da República n.º 128/2024, Série I de 2024-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2024-870891839) Aos trabalhadores médicos que requeiram a prorrogação prevista no n.º 1 do artigo 4.º do Decreto Regulamentar Regional n.º 9/2024/A, aplica-se o disposto no presente artigo, deduzindo-se os montantes percebidos nos anos anteriores, referentes a acréscimos remuneratórios pagos a título de incentivo à fixação. A prorrogação do incentivo pecuniário é acompanhada da prorrogação do respetivo do compromisso, nos termos do n.º 1 do artigo 7.º do presente diploma.
+5 - O incentivo pecuniário previsto no presente artigo tem a duração máxima de três anos após a celebração do contrato de trabalho com os serviços e estabelecimentos de saúde do Serviço Regional de Saúde, ou do início da mobilidade, não sendo passível de prorrogação ou de renovação.
+
+6 - Sempre que ocorra a consolidação da mobilidade ou a passagem da mesma a definitiva, aos incentivos pecuniários devidos ao trabalhador médico, nos termos do previsto no n.º 3, é acrescido um montante correspondente a 10 % da percentagem em específico aplicável.
+
+7 - O acréscimo a que se refere o número anterior é atribuído mensalmente, por um período igual ao da duração da mobilidade temporária, não podendo, contudo, ultrapassar o limite de três anos previsto no n.º 5.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 33/2023/A - Diário da República n.º 227/2023, Série I de 2023-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/33-2023-224661319), em vigor a partir de 2023-11-24, produz efeitos a partir de 2023-01-01
