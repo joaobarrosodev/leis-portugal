@@ -8,8 +8,10 @@ b) Cumpram os requisitos mínimos definidos para o efeito pela entidade regulado
 
 c) Evidenciem a inexistência de dívidas reconhecidas por sentença judicial transitada em julgado, relativas ao serviço em alta, através de documento emitido para o efeito pela entidade gestora em alta, ou a celebração de um plano de pagamentos acordado.
 
-2 - Em casos excecionais, podem ser elegíveis entidades que não evidenciem o cumprimento do requisito mínimo em matéria de grau de recuperação de custos, previsto na alínea b) do número anterior, desde que se comprometam a evidenciar o seu cumprimento no prazo máximo definido para o efeito.
+2 - Em casos excecionais, podem ser elegíveis entidades que não evidenciem o cumprimento do requisito mínimo em matéria de grau de recuperação de custos, previsto na alínea b) do número anterior, desde que evidenciem o cumprimento no prazo máximo ou nos termos definidos para o efeito.
 
 3 - No caso de apoios a investimentos com vista ao aumento de recolha seletiva de resíduos urbanos biodegradáveis (RUB), previstos na subalínea v), da alínea a) do artigo 88.º, não é aplicável o critério definido na alínea b) do n.º 1 deste artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 392/2023 - Diário da República n.º 228/2023, Série I de 2023-11-24](https://diariodarepublica.pt/dr/detalhe/portaria/392-2023-224728396), em vigor a partir de 2023-11-25
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 247/2020 - Diário da República n.º 203/2020, Série I de 2020-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/247-2020-145714401), em vigor a partir de 2020-10-20

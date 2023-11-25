@@ -4,7 +4,9 @@
 
 2 - (Revogado.)
 
-3 - Caso se verifique o não cumprimento das condições de elegibilidade previstos nos n.os 3 e 4 do artigo 98.º, é revogado o apoio.
+3 - Caso se verifique o não cumprimento das condições de elegibilidade previstas nos n.os 3 a 5 do artigo 98.º, é revogado o apoio.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 392/2023 - Diário da República n.º 228/2023, Série I de 2023-11-24](https://diariodarepublica.pt/dr/detalhe/portaria/392-2023-224728396), em vigor a partir de 2023-11-25
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 247/2020 - Diário da República n.º 203/2020, Série I de 2020-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/247-2020-145714401), em vigor a partir de 2020-10-20
 

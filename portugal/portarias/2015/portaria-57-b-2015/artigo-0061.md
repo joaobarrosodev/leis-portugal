@@ -22,9 +22,11 @@ iv) (Revogado.)
 
 c) No que respeita às intervenções identificadas na alínea c) do artigo anterior:
 
-i) Empresas do Setor Empresarial do Estado responsáveis pela realização dos investimentos previstos;
+i) Empresas do Setor Empresarial do Estado responsáveis pela realização dos investimentos previstos, bem como as empresas, entidades e concessionárias de transportes públicos coletivos de passageiros;
 
 ii) As entidades previstas na alínea anterior podem submeter operações em parceria devendo, neste caso, designar um líder que assumirá perante a Autoridade de Gestão o estatuto de beneficiário, independentemente das relações que o mesmo estabelecer com os outros parceiros na operação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 392/2023 - Diário da República n.º 228/2023, Série I de 2023-11-24](https://diariodarepublica.pt/dr/detalhe/portaria/392-2023-224728396), em vigor a partir de 2023-11-25
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 247/2020 - Diário da República n.º 203/2020, Série I de 2020-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/247-2020-145714401), em vigor a partir de 2020-10-20
 
