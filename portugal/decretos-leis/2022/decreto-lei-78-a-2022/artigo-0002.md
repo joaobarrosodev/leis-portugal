@@ -4,10 +4,12 @@
 
 2 - O IGFSS, I. P., concede as garantias referidas no número anterior até ao montante máximo global de (euro) 15 000 000 e dentro do limite previsto no n.º 6 do artigo 106.º da Lei n.º 24-D/2022, de 30 de dezembro, na sua redação atual.
 
-3 - As linhas de crédito referidas no n.º 1 destinam-se a suprir necessidades de financiamento e de investimento, quer no âmbito da transição ambiental, quer no âmbito da concretização de novos projetos ou de requalificação de equipamentos sociais, mediante empréstimos a conceder até 31 de dezembro de 2023.
+3 - As linhas de crédito referidas no n.º 1 destinam-se a suprir necessidades de financiamento e de investimento, quer no âmbito da transição ambiental, quer no âmbito da concretização de novos projetos ou de requalificação de equipamentos sociais, mediante empréstimos a conceder até 31 de dezembro de 2024.
 
-4 - Para efeitos do disposto no n.º 1, as garantias concedidas, até 31 de dezembro de 2023, pelas sociedades de garantia mútua ficam excecionadas, no que respeita à qualidade acionista dos beneficiários, do disposto na alínea a) do n.º 1 e no n.º 5 do artigo 2.º do Decreto-Lei n.º 211/98, de 16 de julho, na sua redação atual.
+4 - Para efeitos do disposto no n.º 1, as garantias concedidas, até 31 de dezembro de 2024, pelas sociedades de garantia mútua ficam excecionadas, no que respeita à qualidade acionista dos beneficiários, do disposto na alínea a) do n.º 1 e no n.º 5 do artigo 2.º do Decreto-Lei n.º 211/98, de 16 de julho, na sua redação atual.
 
 5 - O Fundo de Contragarantia Mútuo pode garantir o cumprimento das obrigações assumidas pelas sociedades de garantia mútua ao abrigo do número anterior.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 109/2023 - Diário da República n.º 228/2023, Série I de 2023-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2023-224728395), em vigor a partir de 2023-11-25
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2023 - Diário da República n.º 58/2023, Série I de 2023-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2023-210531717), em vigor a partir de 2023-03-23
