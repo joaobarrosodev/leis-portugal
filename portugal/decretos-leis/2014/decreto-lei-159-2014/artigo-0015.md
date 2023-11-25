@@ -8,7 +8,7 @@
 
 4 - São elegíveis as despesas que tenham sido realizadas e efetivamente pagas pelos beneficiários entre 1 de janeiro de 2014 e 31 de dezembro de 2023, sem prejuízo das demais regras de elegibilidade de despesas, designadamente as constantes da legislação europeia e nacional aplicável.
 
-5 - No âmbito dos sistemas de incentivos, a despesa só é elegível se, para além do disposto no número anterior, tiver sido reembolsada ao beneficiário, pelo organismo pagador, neste mesmo período de tempo.
+5 - No âmbito dos sistemas de incentivos, a despesa só é elegível se, para além do disposto no número anterior, tiver sido reembolsada ao beneficiário, pelo organismo pagador, entre 1 de janeiro de 2014 e 29 de fevereiro de 2024.
 
 6 - No caso de operações aprovadas no âmbito da Iniciativa para o Emprego dos Jovens, são elegíveis as despesas que tenham sido realizadas e efetivamente pagas pelos beneficiários entre 1 de setembro de 2013 e 31 de dezembro de 2023.
 
@@ -41,5 +41,7 @@ g) Se o termo do contrato de locação financeira ou de aluguer for posterior à
 13 - Não são elegíveis as despesas pagas no âmbito de contratos efetuados através de intermediários ou consultores, em que o montante a pagar é expresso em percentagem do montante cofinanciado ou das despesas elegíveis da operação.
 
 14 - Sem prejuízo da regulamentação europeia aplicável, não são elegíveis os pagamentos em numerário, exceto nas situações em que se revele ser este o meio de pagamento mais frequente, em função da natureza das despesas, e desde que num quantitativo unitário inferior a 250 euros.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109/2023 - Diário da República n.º 228/2023, Série I de 2023-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2023-224728395), em vigor a partir de 2023-11-25, produz efeitos a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 88/2018 - Diário da República n.º 213/2018, Série I de 2018-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2018-116895169), em vigor a partir de 2018-11-11, produz efeitos a partir de 2017-06-17
