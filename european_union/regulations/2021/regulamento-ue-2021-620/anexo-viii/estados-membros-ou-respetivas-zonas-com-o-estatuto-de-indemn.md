@@ -1,19 +1,18 @@
 ### Estados-Membros ou respetivas zonas com o estatuto de indemnidade de infeção pelo VFCO
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/8a4856e7-6d4d-11ee-9220-01aa75ed71a1.0003.02/DOC_1#E0008) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/afddb013-9ff1-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0008) | Território |
 | --- | --- |
-| [▼M6](http://publications.europa.eu/resource/celex/32023R1071) |  |
-| Bélgica | Todo o território |
+| [▼M8](http://publications.europa.eu/resource/celex/32023R2618) ————— |  |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Chéquia | Todo o território |
 | Dinamarca | Todo o território |
-| [▼M6](http://publications.europa.eu/resource/celex/32023R1071) |  |
-| Alemanha | Todo o território |
+| [▼M8](http://publications.europa.eu/resource/celex/32023R2618) |  |
+| Alemanha | Todo o território, exceto o Bundesland Nordrhein-Westfalen |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Estónia | Todo o território |
 | Irlanda | Todo o território |
-| [▼M6](http://publications.europa.eu/resource/celex/32023R1071) |  |
-| Espanha | Comunidad Autónoma de Andalucía: Province of Almería Province of Granada, the following districts: Alhama de Granada (Alhama/Temple), Baza (Altiplanicie Sur), Guadix (Hoya-Altiplanicie de Guadix), Huescar (Altiplanicie Norte), Iznalloz (Montes Orientales), Loja (Vega/Montes Occ.), Orgiva (Alpujarra/Valle de Lecrin), Santa Fe (Vega de Granada) Comunidad Autónoma de Aragón Comunidad Autónoma de Asturias Comunidad Autónoma de Canarias Comunidad Autónoma de Cantabria Comunidad Autónoma de Castilla-La Mancha, except the following districts: Almadén, Almodóvar del Campo, Piedrabuena in the Province of Ciudad Real Belvis de la Jara, Gálvez, Los Navalmorales, Oropesa, Talavera de la Reina, Toledo, Torrijos in the Province of Toledo Comunidad Autónoma de Castilla y León, except the following areas: Province of Salamanca Ávila, Arenas de San Pedro, Candeleda, Cebrero, El Barco de Ávila, El Barraco, Navaluenga, Navarredonda de Gredos, Piedrahíta, San Pedro del Arroyo, Sotillo de la Adrada in the Province of Ávila Alcañices, Bermillo de Sayago, Puebla de Sanabria in the Province of Zamora Comunidad Autónoma de Cataluña Comunidad Autónoma de Galicia except the following areas: Province of Orense Province of Pontevedra Sarria, Chantada and Terra de Lemos-Quiroga in the Province of Lugo Comunidad Autónoma de La Rioja Comunidad Autónoma de Madrid, except the following districts: Navalcarnero, San Martín de Valdeiglesias Comunidad Autónoma de Murcia Comunidad Autónoma de Navarra Comunidad Autónoma de País Vasco Comunidad Autónoma de Valencia |
+| [▼M8](http://publications.europa.eu/resource/celex/32023R2618) |  |
+| Espanha | Comunidad Autónoma de Andalucía: Província de Almería Província de Granada, os seguintes distritos: Alhama de Granada (Alhama/Temple), Baza (Altiplanicie Sur), Guadix (Hoya-Altiplanicie de Guadix), Huescar (Altiplanicie Norte), Iznalloz (Montes Orientales), Loja (Vega/Montes Occ.), Orgiva (Alpujarra/Valle de Lecrin), Santa Fe (Vega de Granada) Comunidad Autónoma de Aragón Comunidad Autónoma de Asturias Comunidad Autónoma de Canarias Comunidad Autónoma de Cantabria Comunidad Autónoma de Castilla-La Mancha: Província de Guadalajara Comunidad Autónoma de Castilla y León, exceto as seguintes zonas: Província de Salamanca Ávila, Arenas de San Pedro, Candeleda, Cebreros, El Barco de Ávila, El Barraco, Navaluenga, Navarredonda de Gredos, Piedrahíta, San Pedro del Arroyo, Sotillo de la Adrada, na província de Ávila Alcañices, Bermillo de Sayago, Puebla de Sanabria, na província de Zamora Comunidad Autónoma de Cataluña Comunidad Autónoma de Galicia, exceto as seguintes zonas: Província de Orense Província de Pontevedra Sarria, Chantada e Terra de Lemos-Quiroga, na província de Lugo Comunidad Autónoma de La Rioja Comunidad Autónoma de Madrid, exceto os seguintes distritos: Navalcarnero, San Martín de Valdeiglesias Comunidad Autónoma de Murcia Comunidad Autónoma de Navarra Comunidad Autónoma de País Vasco Comunidad Autónoma de Valencia |
 | [▼M1](http://publications.europa.eu/resource/celex/32021R1008) |  |
 | Itália | Provincia Autonoma di Bolzano - Alto Adige Regione Valle d’Aosta Regione Friuli Venezia Giulia |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
@@ -24,7 +23,8 @@
 | Luxemburgo | Todo o território |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Hungria | Todo o território |
-| Países Baixos | Todo o território |
+| [▼M8](http://publications.europa.eu/resource/celex/32023R2618) ————— |  |
+| [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Áustria | Todo o território |
 | Polónia | Todo o território |
 | [▼M5](http://publications.europa.eu/resource/celex/32023R0150) |  |
