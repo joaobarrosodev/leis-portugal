@@ -30,6 +30,8 @@
 
 [Artigo 14.º — Prazo de candidaturas e elegibilidade dos veículos elétricos](artigo-0014.md)
 
+[Artigo 14.º-A — Submissão das candidaturas](artigo-0014-a.md)
+
 [Artigo 15.º — Atribuição do incentivo](artigo-0015.md)
 
 [Artigo 16.º — Acumulação de incentivos](artigo-0016.md)
@@ -45,3 +47,5 @@
 [Artigo 21.º — Norma revogatória](artigo-0021.md)
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
+
+[Assinatura](assinatura.md)

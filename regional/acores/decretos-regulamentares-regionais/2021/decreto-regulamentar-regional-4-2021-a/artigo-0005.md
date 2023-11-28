@@ -7,3 +7,5 @@ a) Pessoas singulares ou coletivas que exerçam a sua atividade na área dos tra
 b) Pessoas singulares ou coletivas que exerçam a sua atividade na área do aluguer de veículos automóveis de passageiros sem condutor (rent-a-car), com domicílio fiscal na Ilha Graciosa.
 
 2 - As pessoas singulares e coletivas que exerçam as suas atividades nas áreas referidas no número anterior, juntamente com os documentos referidos no artigo 7.º, devem apresentar comprovativo da autorização legal para exercício dessas atividades.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Regulamentar Regional n.º 35/2023/A - Diário da República n.º 229/2023, Série I de 2023-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/35-2023-224797146), em vigor a partir de 2023-11-28
