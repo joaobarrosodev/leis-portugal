@@ -16,4 +16,6 @@ c) Impacto do projeto na competitividade das empresas.
 
 5 - No âmbito da medida de investimento Digital Innovation Hubs, os projetos que tenham atribuição de um Selo de Excelência pela Comissão Europeia no âmbito do Programa Europa Digital nos termos do artigo 23.º do Regulamento (UE) 2021/694 de 29 de abril, podem vir a ser considerados selecionados para cofinanciamento do PRR nos termos a definir nos respetivos AAC.
 
-6 - No âmbito das medidas de investimento Aceleradoras do Comércio Digital, Internacionalização Via E-Commerce, Coaching 4.0, Vouchers para Startups, Vales para Incubadoras e Selos de Certificações, em substituição do referido nos n.os 1, 2 e 3, a atribuição de incentivos às empresas pode seguir um processo de avaliação tendo por base critérios de seleção simplificados, nos termos a definir nos respetivos AAC.
+6 - No âmbito das medidas de investimento Aceleradoras do Comércio Digital, Internacionalização Via E-Commerce, Coaching 4.0, Vouchers para Startups, Vales para Incubadoras, Selos de Certificações e Indústria 4.0, em substituição do referido nos n.os 1, 2 e 3, a atribuição de incentivos às empresas pode seguir um processo de avaliação tendo por base critérios de seleção simplificados, nos termos a definir nos respetivos AAC.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 396-B/2023 - Diário da República n.º 229/2023, 2º Suplemento, Série I de 2023-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/396-b-2023-224892468), em vigor a partir de 2023-11-28

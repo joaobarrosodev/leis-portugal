@@ -31,3 +31,7 @@ iv) Atuação como facilitador, juntando indústria, empresas e entidades da Adm
 v) Prestação de apoio a startups para fomentar o ecossistema de empreendedorismo, através de serviços de incubação/aceleração;
 
 h) Selos de Certificações de Cibersegurança, Privacidade, Usabilidade e Sustentabilidade - investimento em quatro novas plataformas de certificação em cibersegurança, privacidade, usabilidade e sustentabilidade, visando contribuir para uma mudança estrutural no modo como se desenvolvem os negócios digitais e criar um impacto positivo e de longo prazo no modo como são tratados e partilhados dados, aspeto fundamental no reforço da resiliência, confiança e segurança dos sistemas das empresas.
+
+i) Indústria 4.0 - apoiar investimentos na implementação integrada de soluções tecnológicas de indústria 4.0, em processos industriais, com incorporação de tecnologias digitais avançadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 396-B/2023 - Diário da República n.º 229/2023, 2º Suplemento, Série I de 2023-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/396-b-2023-224892468), em vigor a partir de 2023-11-28
