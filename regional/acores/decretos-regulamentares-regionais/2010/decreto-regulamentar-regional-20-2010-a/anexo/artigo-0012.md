@@ -20,7 +20,7 @@ h) Assegurar a articulação entre os diversos serviços da USICorvo;
 
 i) Planear e coordenar as actividades de prestação de cuidados de saúde;
 
-j) Celebrar contratos-programa com a SAUDAÇOR, S. A., protocolos de colaboração ou de apoio e contratos de prestação de serviços com outras instituições, públicas e privadas, no âmbito das suas actividades e visando atingir os seus objectivos;
+j) Celebrar contratos-programa, protocolos de colaboração ou de apoio e contratos de prestação de serviços com outras instituições, públicas e privadas, no âmbito das suas atividades e visando atingir os seus objetivos;
 
 k) Promover a formação do pessoal;
 
@@ -42,6 +42,8 @@ e) Contratar a prestação de serviços com terceiros.
 
 3- O conselho de administração pode delegar no vogal a designar, na direção clínica e na de enfermagem, as competências para orientar e coordenar projetos, programas e setores de atividade específicos, tendo em conta as respetivas áreas de recrutamento.
 
-4- Em situação de ausência ou impedimento de ambos os membros do conselho de administração pode o membro do Governo Regional com competência em matéria de saúde exercer as competências previstas no n.º 1 ao abrigo de competência tutelar substitutiva.
+4 - Em situação de ausência ou impedimento da maioria dos membros do conselho de administração, pode o membro do Governo Regional com competência em matéria de saúde exercer as competências previstas no n.º 1 ao abrigo de competência tutelar substitutiva.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 34/2023/A - Diário da República n.º 229/2023, Série I de 2023-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/34-2023-224797145), em vigor a partir de 2023-11-28
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 2/2013/A - Diário da República n.º 93/2013, Série I de 2013-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2013-261099), em vigor a partir de 2013-05-16

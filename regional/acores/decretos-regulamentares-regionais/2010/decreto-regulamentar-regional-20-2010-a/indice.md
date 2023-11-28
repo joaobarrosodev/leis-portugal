@@ -40,7 +40,7 @@
 
 [Artigo 10.º — Presidente](anexo/artigo-0010.md)
 
-[Artigo 11.º — Vogais executivos e não executivos](anexo/artigo-0011.md)
+[Artigo 11.º — Vogais executivos](anexo/artigo-0011.md)
 
 [Artigo 12.º — Competências do conselho de administração](anexo/artigo-0012.md)
 
