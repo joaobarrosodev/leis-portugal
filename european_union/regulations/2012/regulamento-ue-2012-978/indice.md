@@ -136,25 +136,25 @@
 
 ## ANEXO I
 
-[Países elegíveis (^6^)para o sistema a que se refere o artigo 3.º](anexo-i/paises-elegiveis-6-para-o-sistema-a-que-se-refere-o-artigo-3.md)
+[Países elegíveis (^6^) para o sistema a que se refere o artigo 3.º](anexo-i/paises-elegiveis-6-para-o-sistema-a-que-se-refere-o-artigo-3.md)
 
 [Países elegíveis para o sistema a que se refere o artigo 3.º que tenham sido temporariamente retirados do sistema, relativamente a todos ou a alguns produtos originários desses países](anexo-i/paises-elegiveis-para-o-sistema-a-que-se-refere-o-artigo-3-o.md)
 
 ## ANEXO II
 
-[Países beneficiários (^7^)do regime geral a que se refere o artigo 1.º, n.º 2, alínea a)](anexo-ii/paises-beneficiarios-7-do-regime-geral-a-que-se-refere-o-art.md)
+[Países beneficiários (^7^) do regime geral a que se refere o artigo 1.º, n.º 2, alínea a)](anexo-ii/paises-beneficiarios-7-do-regime-geral-a-que-se-refere-o-art.md)
 
 [Países beneficiários do regime geral a que se refere o artigo 1.º, n.º 2, alínea a), que tenham sido temporariamente retirados desse regime, relativamente a todos ou a alguns produtos originários destes países](anexo-ii/paises-beneficiarios-do-regime-geral-a-que-se-refere-o-artig.md)
 
 ## ANEXO III
 
-[Países beneficiários (^8^)do regime especial de incentivo ao desenvolvimento sustentável e à boa governação a que se refere o artigo 1.º, n.º 2, alínea b)](anexo-iii/paises-beneficiarios-8-do-regime-especial-de-incentivo-ao-de.md)
+[Países beneficiários (^8^) do regime especial de incentivo ao desenvolvimento sustentável e à boa governação a que se refere o artigo 1.º, n.º 2, alínea b)](anexo-iii/paises-beneficiarios-8-do-regime-especial-de-incentivo-ao-de.md)
 
 [Países beneficiários do regime especial de incentivo ao desenvolvimento sustentável e à boa governação a que se refere o artigo 1.º, n.º 2, alínea b), que tenham sido temporariamente retirados desse regime, relativamente a todos ou a alguns produtos originários desses países](anexo-iii/paises-beneficiarios-do-regime-especial-de-incentivo-ao-dese.md)
 
 ## ANEXO IV
 
-[Países beneficiários (^9^)do regime especial para os países menos avançados a que se refere o artigo 1.º, n.º 2, alínea c)](anexo-iv/paises-beneficiarios-9-do-regime-especial-para-os-paises-men.md)
+[Países beneficiários (^9^) do regime especial para os países menos avançados a que se refere o artigo 1.º, n.º 2, alínea c)](anexo-iv/paises-beneficiarios-9-do-regime-especial-para-os-paises-men.md)
 
 [Países beneficiários do regime especial para os países menos avançados a que se refere o artigo 1.º, n.º 2, alínea c), que tenham sido temporariamente retirados desse regime, relativamente a todos ou a alguns produtos originários destes países](anexo-iv/paises-beneficiarios-do-regime-especial-para-os-paises-menos.md)
 
@@ -190,20 +190,20 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/7fa812cb-8119-11ed-9887-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 256 de 7.9.1987, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/448735a6-a030-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 256 de 7.9.1987, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/7fa812cb-8119-11ed-9887-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 299 de 16.11.2007, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/448735a6-a030-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 299 de 16.11.2007, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/7fa812cb-8119-11ed-9887-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 188 de 18.7.2009, p. 93.
+> ([^3^](http://publications.europa.eu/resource/cellar/448735a6-a030-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 188 de 18.7.2009, p. 93.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/7fa812cb-8119-11ed-9887-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 343 de 22.12.2009, p. 51.
+> ([^4^](http://publications.europa.eu/resource/cellar/448735a6-a030-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 343 de 22.12.2009, p. 51.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/7fa812cb-8119-11ed-9887-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 152 de 16.6.2009, p. 23.
+> ([^5^](http://publications.europa.eu/resource/cellar/448735a6-a030-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 152 de 16.6.2009, p. 23.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/7fa812cb-8119-11ed-9887-01aa75ed71a1.0020.02/DOC_1#src.E0006)) A presente lista inclui países para os quais as preferências podem ter sido temporariamente retiradas ou suspensas. A Comissão ou as autoridades competentes do país em causa poderão facultar uma lista atualizada.
+> ([^6^](http://publications.europa.eu/resource/cellar/448735a6-a030-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0006)) A presente lista inclui países para os quais as preferências podem ter sido temporariamente retiradas ou suspensas. A Comissão ou as autoridades competentes do país em causa poderão facultar uma lista atualizada.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/7fa812cb-8119-11ed-9887-01aa75ed71a1.0020.02/DOC_1#src.E0008)) A presente lista inclui países para os quais as preferências podem ter sido temporariamente retiradas ou suspensas. A Comissão ou as autoridades competentes do país em causa poderão facultar uma lista atualizada.
+> ([^7^](http://publications.europa.eu/resource/cellar/448735a6-a030-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0008)) A presente lista inclui países para os quais as preferências podem ter sido temporariamente retiradas ou suspensas. A Comissão ou as autoridades competentes do país em causa poderão facultar uma lista atualizada.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/7fa812cb-8119-11ed-9887-01aa75ed71a1.0020.02/DOC_1#src.E0010)) A presente lista inclui países para os quais as preferências podem ter sido temporariamente retiradas ou suspensas. A Comissão ou as autoridades competentes do país em causa poderão facultar uma lista atualizada.
+> ([^8^](http://publications.europa.eu/resource/cellar/448735a6-a030-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0010)) A presente lista inclui países para os quais as preferências podem ter sido temporariamente retiradas ou suspensas. A Comissão ou as autoridades competentes do país em causa poderão facultar uma lista atualizada.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/7fa812cb-8119-11ed-9887-01aa75ed71a1.0020.02/DOC_1#src.E0011)) A presente lista inclui países para os quais as preferências podem ter sido temporariamente retiradas ou suspensas. A Comissão ou as autoridades competentes do país em causa poderão facultar uma lista atualizada.
+> ([^9^](http://publications.europa.eu/resource/cellar/448735a6-a030-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0011)) A presente lista inclui países para os quais as preferências podem ter sido temporariamente retiradas ou suspensas. A Comissão ou as autoridades competentes do país em causa poderão facultar uma lista atualizada.
