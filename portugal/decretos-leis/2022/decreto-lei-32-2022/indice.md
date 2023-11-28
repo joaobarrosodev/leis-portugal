@@ -222,7 +222,7 @@
 
 [Artigo 85.º — Atos de incidência orçamental](artigo-0085.md)
 
-[Artigo 86.º — Gabinetes do Secretário de Estado da Digitalização e da Modernização Administrativa, do Secretário de Estado dos Assuntos Europeus e do Secretário de Estado da Presidência do Conselho de Ministros](artigo-0086.md)
+[Artigo 86.º — Gabinetes do Secretário de Estado da Digitalização e da Modernização Administrativa, do Secretário de Estado dos Assuntos Europeus, do Secretário de Estado Adjunto e das Infraestruturas e do Secretário de Estado da Presidência do Conselho de Ministros](artigo-0086.md)
 
 [Artigo 87.º — Normas transitórias](artigo-0087.md)
 

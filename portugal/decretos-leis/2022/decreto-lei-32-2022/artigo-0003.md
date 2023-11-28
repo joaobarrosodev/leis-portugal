@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Secretárias/os de Estado
 
-1 - O Primeiro-Ministro é coadjuvado no exercício das suas funções pelo Secretário de Estado Adjunto do Primeiro-Ministro, pelo Secretário de Estado da Digitalização e da Modernização Administrativa e pelo Secretário de Estado dos Assuntos Europeus.
+1 - O Primeiro-Ministro é coadjuvado no exercício das suas funções pelo Secretário de Estado Adjunto do Primeiro-Ministro, pelo Secretário de Estado da Digitalização e da Modernização Administrativa, pelo Secretário de Estado dos Assuntos Europeus e pelo Secretário de Estado Adjunto e das Infraestruturas.
 
 2 - A Ministra da Presidência é coadjuvada no exercício das suas funções pelo Secretário de Estado da Presidência do Conselho de Ministros, pelo Secretário de Estado do Planeamento e pela Secretária de Estado da Administração Pública.
 
@@ -16,7 +16,7 @@
 
 8 - A Ministra Adjunta e dos Assuntos Parlamentares é coadjuvada no exercício das suas funções pela Secretária de Estado da Igualdade e Migrações e pelo Secretário de Estado da Juventude e do Desporto.
 
-9 - O Ministro da Economia e do Mar é coadjuvado no exercício das suas funções pelo Secretário de Estado da Economia, pelo Secretário de Estado do Turismo, Comércio e Serviços e pelo Secretário de Estado do Mar.
+9 - O Ministro da Economia e do Mar é coadjuvado no exercício das suas funções pelo Secretário de Estado do Turismo, Comércio e Serviços e pelo Secretário de Estado do Mar.
 
 10 - O Ministro da Cultura é coadjuvado no exercício das suas funções pela Secretária de Estado da Cultura.
 
@@ -38,9 +38,13 @@
 
 19 - A Ministra da Agricultura e da Alimentação é coadjuvada no exercício das suas funções pelo Secretário de Estado da Agricultura e pela Secretária de Estado das Pescas.
 
+> Nota: [Artigo 3.º, Decreto-Lei n.º 108-A/2023 - Diário da República n.º 227/2023, 1º Suplemento, Série I de 2023-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-a-2023-224661323) A alteração ao presente artigo produz efeitos, nas partes relativas aos membros do Governo a que digam respeito, a partir da data da respetiva nomeação, considerando-se ratificados todos os atos entretanto praticados.
+
 > Nota: [Artigo 4.º, Decreto-Lei n.º 7/2023 - Diário da República n.º 20/2023, Série I de 2023-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2023-206618939) A redação dada pelo presente decreto-lei produz efeitos, nas partes relativas aos membros do Governo a que digam respeito, a partir da data da respetiva nomeação, considerando-se ratificados todos os atos entretanto praticados e cuja regularidade dependa da sua conformidade com o presente decreto-lei.
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 65/2022 - Diário da República n.º 188/2022, Série I de 2022-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2022-201509739) As alterações introduzidas ao presente artigo produzem efeitos, na parte relativa aos membros do Governo a que diga respeito, a partir de 16 de setembro, considerando-se ratificados todos os atos entretanto praticados e cuja regularidade dependa da sua conformidade com o Decreto-Lei n.º 65/2022.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 108-A/2023 - Diário da República n.º 227/2023, 1º Suplemento, Série I de 2023-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-a-2023-224661323), em vigor a partir de 2023-11-28
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 17/2023 - Diário da República n.º 41/2023, Série I de 2023-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2023-207881790), em vigor a partir de 2023-03-04
 
