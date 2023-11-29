@@ -24,6 +24,8 @@
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Estrutura da carreira de técnico superior especialista em orçamento e finanças públicas do Ministério das Finanças](anexo-i/anexo.md)
 
 [Anexo II — Conteúdo funcional da carreira de técnico superior especialista em orçamento e finanças públicas do Ministério das Finanças](anexo-ii/anexo.md)
