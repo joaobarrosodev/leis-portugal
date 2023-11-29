@@ -34,7 +34,9 @@
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
-[Anexo I — Estrutura da carreira de técnico superior especialista em estatística do Instituto Nacional de Estatística, I. P.](anexo-i/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo I — Categoria de carreira de técnico superior especialista em estatística do Instituto Nacional de Estatística, I. P.](anexo-i/anexo.md)
 
 [Anexo II — Conteúdo funcional da carreira de técnico superior especialista em estatística do Instituto Nacional de Estatística, I. P.](anexo-ii/anexo.md)
 

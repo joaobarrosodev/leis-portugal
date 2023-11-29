@@ -46,7 +46,7 @@ Rececionista (categoria profissional do grupo de qualificação do pessoal de ap
 
 Telefonista (categoria profissional do grupo de qualificação do pessoal de apoio geral prevista no Regulamento das Carreiras Profissionais e Grupos de Qualificação do Instituto Nacional de Estatística, aprovado pelo Despacho Conjunto A-215/89 XI, de 3 de novembro, publicado no Diário da República, 2.ª série, n.º 270, de 23 de novembro).
 
-Mapa 3: Categorias cujos titulares transitam para a carreira geral/categoria de assistente técnico
+Mapa 3: ategorias cujos titulares transitam para a carreira geral/categoria de assistente técnico
 
 Técnico auxiliar de BAD
 
@@ -56,12 +56,16 @@ Técnico de informação
 
 Técnico de documentação
 
-Operador de informática (categoria profissional do grupo de qualificação do pessoal técnico profissional, prevista no Regulamento das Carreiras Profissionais e Grupos de Qualificação do Instituto Nacional de Estatística, aprovado pelo Despacho Conjunto A-215/89 XI, de 3 de novembro, publicado no Diário da República, 2.ª série, n.º 270, de 23 de novembro).
+Operador de computador
 
-Programador de informática (categoria profissional do grupo de qualificação do pessoal técnico profissional, prevista no Regulamento das Carreiras Profissionais e Grupos de Qualificação do Instituto Nacional de Estatística, aprovado pelo Despacho Conjunto A-215/89 XI, de 3 de novembro, publicado no Diário da República, 2.ª série, n.º 270, de 23 de novembro).
+Operador de informática (categoria profissional do grupo de qualificação do pessoal técnico profissional, prevista no Regulamento das Carreiras Profissionais e Grupos de Qualificação do Instituto Nacional de Estatística, aprovado pelo despacho conjunto A-215/89 XI, de 3 de novembro, publicado no Diário da República, 2.ª série, n.º 270, de 23 de novembro).
 
-Técnico de informática (categoria profissional do grupo de qualificação do pessoal técnico profissional, prevista no Regulamento das Carreiras Profissionais e Grupos de Qualificação do Instituto Nacional de Estatística, aprovado pelo Despacho Conjunto A-215/89 XI, de 3 de novembro, publicado no Diário da República, 2.ª série, n.º 270, de 23 de novembro).
+Programador de informática (categoria profissional do grupo de qualificação do pessoal técnico profissional, prevista no Regulamento das Carreiras Profissionais e Grupos de Qualificação do Instituto Nacional de Estatística, aprovado pelo despacho conjunto A-215/89 XI, de 3 de novembro, publicado no Diário da República, 2.ª série, n.º 270, de 23 de novembro).
+
+Técnico de informática (categoria profissional do grupo de qualificação do pessoal técnico profissional, prevista no Regulamento das Carreiras Profissionais e Grupos de Qualificação do Instituto Nacional de Estatística, aprovado pelo despacho conjunto A-215/89 XI, de 3 de novembro, publicado no Diário da República, 2.ª série, n.º 270, de 23 de novembro).
 
 Mapa 4: Categorias cujos titulares transitam para a carreira geral/categoria de assistente operacional
 
 Empregado de refeitório
+
+> Retificado pelo/a Anexo MAPA 3 do/a [Declaração de Retificação n.º 43/2015 - Diário da República n.º 188/2015, Série I de 2015-09-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/43-2015-70386133), produz efeitos a partir de 2015-10-01
