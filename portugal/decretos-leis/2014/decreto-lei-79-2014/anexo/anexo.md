@@ -6,6 +6,8 @@
 
 Os créditos são indicados segundo o sistema europeu de transferência e acumulação de créditos previsto no Decreto-Lei n.º 42/2005, de 22 de fevereiro, alterado pelo Decreto-Lei n.º 107/2008, de 25 de junho.
 
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 112/2023 - Diário da República n.º 231/2023, Série I de 2023-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2023-224870952), em vigor a partir de 2023-11-30
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 16/2018 - Diário da República n.º 47/2018, Série I de 2018-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2018-114825662), em vigor a partir de 2018-03-08
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 176/2014 - Diário da República n.º 240/2014, Série I de 2014-12-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2014-64297587), em vigor a partir de 2014-12-17

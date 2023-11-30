@@ -48,6 +48,8 @@
 
 [Artigo 18.º — Condições específicas de ingresso nos ciclos de estudos conducentes ao grau de mestre](artigo-0018.md)
 
+[Artigo 18.º-A — Condições específicas de reingresso](artigo-0018-a.md)
+
 [Artigo 19.º — Vagas](artigo-0019.md)
 
 ### Capítulo VI — Concessão do grau de mestre
@@ -61,6 +63,8 @@
 [Artigo 22.º — Escolas cooperantes](artigo-0022.md)
 
 [Artigo 23.º — Orientadores cooperantes](artigo-0023.md)
+
+[Artigo 23.º-A — Organização da prática de ensino supervisionada](artigo-0023-a.md)
 
 [Artigo 24.º — Princípios orientadores da avaliação da prática de ensino supervisionada](artigo-0024.md)
 
