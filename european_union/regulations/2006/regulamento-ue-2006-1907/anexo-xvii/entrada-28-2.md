@@ -34,6 +34,9 @@
 | Sulfato de dietilo | 016-027-00-6 | 200-589-6 | 64-67-5 |  |
 | 1,3-Propanossultona | 016-032-00-3 | 214-317-9 | 1120-71-4 |  |
 | Cloreto de dimetilssulfamoilo | 016-033-00-9 | 236-412-4 | 13360-57-1 |  |
+| [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
+| Pentóxido de divanádio; pentóxido de vanádio | 023-001-00-8 | 215-239-8 | 1314-62-1 |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Dicromato de potássio | 024-002-00-6 | 231-906-6 | 7778-50-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Dicromato de amónio | 024-003-00-1 | 232-143-1 | 7789-09-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
@@ -76,6 +79,9 @@
 | Vermelho de cromato molibdato sulfato de chumbo; Pigmento vermelho 104 do *Colour Index* (CI); [Esta substância é identificada no *Colour Index* pelo *Colour Index Constitution Number* CI 77605.] | 082-010-00-5 | 235-759-9 | 12656-85-8 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Isopreno (estabilizado) 2-metil-1,3-butadieno | 601-014-00-5 | 201-143-3 | 78-79-5 | D |
+| [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
+| Cumeno | 601-024-00-X | 202-704-5 | 98-82-8 |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Benzo[a]pireno; benzo[d, e, f]criseno | 601-032-00-3 | 200-028-5 | 50-32-8 |  |
 | Benzo[a]antraceno | 601-033-00-9 | 200-280-6 | 56-55-3 |  |
 | Benzo[b]fluoranteno; benzo[e]acefenantrileno | 601-034-00-4 | 205-911-9 | 205-99-2 |  |
@@ -132,6 +138,8 @@
 | Cloridrato de 1-(2-amino-5-clorofenil)-2,2,2-trifluoro-1,1-etanodiol; [contendo < 0,1 % de 4-cloroanilina (n.º CE 203-401-0)] | 603-221-01-3 | 433-580-2 | 214353-17-0 |  |
 | [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
 | 2,2-bis(bromometil)propano-1,3-diol | 603-240-00-X | 221-967-7 | 3296-90-0 |  |
+| [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
+| 2,2-dimetilpropano-1-ol, derivado tribromado; 3-bromo-2,2-bis(bromometil)propano-1-ol | 603-243-00-6 | 253-057-0 | 36483-57-5; 1522-92-5 |  |
 | [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
 | 1,2-di-hidroxibenzeno; pirocatecol | 604-016-00-4 | 204-427-5 | 120-80-9 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
@@ -148,6 +156,9 @@
 | 4,4'-Bis(dimetilamino)benzofenona cetona de Michler | 606-073-00-0 | 202-027-5 | 90-94-8 |  |
 | [▼M49](http://publications.europa.eu/resource/celex/32018R0675) |  |  |  |  |
 | Antraquinona | 606-151-00-4 | 201-549-0 | 84-65-1 |  |
+| [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
+| Benzofenona | 606-153-00-5 | 204-337-6 | 119-61-9 |  |
+| [▼M49](http://publications.europa.eu/resource/celex/32018R0675) |  |  |  |  |
 | Metacrilato de 2,3-epoxipropilo; metacrilato de glicidilo | 607-123-00-4 | 203-441-9 | 106-91-2 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Uretano (DCI); carbamato de etilo | 607-149-00-6 | 200-123-1 | 51-79-6 |  |

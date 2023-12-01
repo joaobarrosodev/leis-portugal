@@ -145,6 +145,8 @@
 | Ácido 2,7-naftalenodissulfónico, sal de níquel (II); [31] | – [31] | 72319-19-8 [31] |  |  |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
 | Arsenieto de gálio | 031-001-00-4 | 215-114-8 | 1303-00-0 |  |
+| [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
+| Brometo de amónio | 035-005-00-7 | 235-183-8 | 12124-97-9 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Fluoreto de cádmio | 048-006-00-2 | 232-222-0 | 7790-79-6 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Cloreto de cádmio | 048-008-00-3 | 233-296-7 | 10108-64-2 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
@@ -161,6 +163,12 @@
 | Dilaurato de dibutilestanho; dibutil[bis(dodecanoíloxi)]estanano | 050-030-00-3 | 201-039-8 | 77-58-7 |  |
 | [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
 | Dilaurato de dioctilestanho; [1] estanano, dioctil-, derivados bis(aciloxílicos, de coco) [2] | 050-031-00-9 | 222-883-3 [1] 293-901-5 [2] | 3648-18-8 [1] 91648-39-4 [2] |  |
+| [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
+| Bis(2-etil-hexanoato) de dibutilestanho | 050-032-00-4 | 220-481-2 | 2781-10-4 |  |
+| Di(acetato) de dibutilestanho | 050-033-00-X | 213-928-8 | 1067-33-0 |  |
+| Telúrio | 052-001-00-0 | 236-813-4 | 13494-80-9 |  |
+| Dióxido de telúrio | 052-002-00-6 | 231-193-1 | 7446-07-3 |  |
+| Tetróxido de bário e diboro | 056-005-00-3 | 237-222-4 | 13701-59-2 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Mercúrio | 080-001-00-0 | 231-106-7 | 7439-97-6 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
@@ -182,6 +190,9 @@
 | 7-Oxa-3-oxiranilbiciclo[4.1.0]heptano; 1,2-epoxi-4-epoxietilciclo-hexano; diepóxido de 4-vinilciclo-hexeno | 603-066-00-4 | 203-437-7 | 106-87-6 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | 2-Metoxipropanol | 603-106-00-0 | 216-455-5 | 1589-47-5 |  |
+| [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
+| 2-(2-metoxietoxi)etanol; éter monometílico de dietilenoglicol | 603-107-00-6 | 203-906-6 | 111-77-3 |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Éter bis(2-metoxietílico) | 603-139-00-0 | 203-924-4 | 111-96-6 |  |
 | R-2,3-epoxi-1-propanol | 603-143-002 | 404-660-4 | 57044-25-4 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 1,2-Bis(2-metoxietoxi)etano TEGDME; Éter dimetílico de trietilenoglicol; Triglime | 603-176-00-2 | 203-977-3 | 112-49-2 |  |
@@ -203,6 +214,10 @@
 | Fenol, dodecil-, ramificado; [1] Fenol, 2-dodecil-, ramificado; [2] Fenol, 3-dodecil-, ramificado; [3] Fenol, 4-dodecil-, ramificado; [4] Fenol, derivados tetrapropenílicos [5] | 604-092-00-9 | 310-154-3 [1] - [2] - [3] - [4] - [5] | 121158-58-5 [1] - [2] - [3] 210555-94-5 [4] 74499-35-7 [5] |  |
 | [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
 | 6,6’-Di-*terc*-butil-2,2’-metilenodi-*p*-cresol; [DBMC] | 604-095-00-5 | 204-327-1 | 119-47-1 |  |
+| [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
+| 2,4,6-tri-terc-butilfenol | 604-097-00-6 | 211-989-5 | 732-26-3 |  |
+| 4,4’-sulfonildifenol; bisfenol S | 604-098-00-1 | 201-250-5 | 80-09-1 |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
 | 2-(4-*terc*-butilbenzil)propionaldeído | 605-041-00-3 | 201-289-8 | 80-54-6 |  |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
 | Clorfacinona (ISO); 2-[(4-clorofenil)(fenil)acetil]-1H-inden-1,3(2H)-diona | 606-014-00-9 | 223-003-0 | 3691-35-8 |  |
@@ -229,6 +244,9 @@
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | 3,5-Bis(1,1-dimetiletil)-4-hidroxifenil metil tio acetato de 2-etilhexilo | 607-203-00-9 | 279-452-8 | 80387-97-9 |  |
 | Ftalato de bis(2-metoxietilo) | 607-228-00-5 | 204-212-6 | 117-82-8 |  |
+| [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
+| ácido 2-etil-hexanoico e seus sais, com exceção dos expressamente referidos no anexo VI do Regulamento (CE) n.º 1272/2008 | 607-230-00-6 | — | — |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Acetato de 2-metoxipropilo | 607-251-00-0 | 274-724-2 | 70657-70-4 |  |
 | Fluazifope-butilo (ISO); (RS)-2-[4-[[5-(trifluorometil)-2-piridil]oxi]fenoxi]propionato de butilo | 607-304-00-8 | 274-125-6 | 69806-50-4 |  |
 | Vinclozolina (ISO); N-3,5-diclorofenil-5-metil-5-vinil-1,3-oxazolidina-2,4-diona | 607-307-00-4 | 256-599-6 | 50471-44-8 |  |
@@ -276,11 +294,20 @@
 | Ftalato de diciclo-hexilo | 607-719-00-4 | 201-545-9 | 84-61-7 |  |
 | [▼M49](http://publications.europa.eu/resource/celex/32018R0675) |  |  |  |  |
 | Ácido nonadecafluorodecanoico; [1] nonadecafluorodecanoato de amónio; [2] nonadecafluorodecanoato de sódio [3] | 607-720-00-X | 206-400-3 [1] 221-470-5 [2] [3] | 335-76-2 [1] 3108-42-7 [2] 3830-45-3 [3] |  |
+| [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
+| 2,2’,2”,2”’,2””-(Etano-1,2-di-ilnitrilo)penta-acetato de pentapotássio | 607-734-00-6 | 404-290-3 | 7216-95-7 |  |
+| Ácido *N*-carboximetiliminobis(etilenonitrilo)tetra-acético | 607-735-00-1 | 200-652-8 | 67-43-6 |  |
+| (Carboxilatometil)iminobis(etilenonitrilo)tetracetato de pentassódio | 607-736-00-7 | 205-391-3 | 140-01-2 |  |
 | [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
 | Ftalato de di-iso-hexilo | 607-737-00-2 | 276-090-2 | 71850-09-4 |  |
 | [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
 | Ftalato de di-isooctilo | 607-740-00-9 | 248-523-5 | 27554-26-3 |  |
 | Acrilato de 2-metoxietilo | 607-744-00-0 | 221-499-3 | 3121-61-7 |  |
+| [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
+| Ácido perfluoro-heptanoico; ácido tridecafluoro-heptanoico | 607-761-00-3 | 206-798-9 | 375-85-9 |  |
+| Sais de sódio e de tris(2-hidroxietil)amónio do ácido 6-[C12-18-alquil-(ramificado, insaturado)-2,5-dioxopirrolidin-1-il]hexanoico | 607-763-00-4 | — | — |  |
+| Ácido 6-[(C10-C13)-alquil-(ramificado, insaturado)-2,5-dioxopirrolidin-1-il]hexanoico | 607-764-00-X | — | 2156592-54-8 |  |
+| Ácido 6-[C12-18-alquil-(ramificado, insaturado)-2,5-dioxopirrolidin-1-il]hexanoico | 607-765-00-5 | — | — |  |
 | [▼M26](http://publications.europa.eu/resource/celex/32014R0317) |  |  |  |  |
 | Nitrobenzeno | 609-003-00-7 | 202-716-0 | 98-95-3 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
@@ -289,7 +316,7 @@
 | Binapacrilo (ISO); 3-metilcrotonato de 2-sec-butil-4,6-dinitrofenilo | 609-024-00-1 | 207-612-9 | 485-31-4 |  |
 | Dinosebe; 2-(1-metilpropil)-4,6-dinitrofenol | 609-025-00-7 | 201-861-7 | 88-85-7 |  |
 | [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
-| Sais e ésteres de dinosebe, com exceção dos expressamente referidos no anexo VI do Regulamento (CE) n.º 1272/2008 | 609-026-00-2 | - | - |  |
+| Sais e ésteres de dinosebe, com exceção dos expressamente referidos no anexo VI do Regulamento (CE) n.º 1272/2008 | 609-026-00-2 | — | — |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Dinoterbe; 2-terc-butil-4,6-dinitrofenol | 609-030-00-4 | 215-813-8 | 1420-07-1 |  |
 | Sais e ésteres de dinoterbe | 609-031-00-X |  |  |  |
@@ -340,6 +367,8 @@
 | Piritiona-zinco; (*T*-4)-bis[1-(hidroxi-.kappa.*O*)piridina-2(1*H*)-tionato-.kappa.*S*]zinco | 613-333-00-7 | 236-671-3 | 13463-41-7 |  |
 | Flurocloridona (ISO); 3-cloro-4-(clorometil)-1-[3-(trifluorometil)fenil]pirrolidin-2-ona | 613-334-00-2 | 262-661-3 | 61213-25-0 |  |
 | 3-Metilpirazole | 613-339-00-X | 215-925-7 | 1453-58-3 |  |
+| [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
+| Teofilina; 1,3-dimetil-3,7-di-hidro-1*H*-purina-2,6-diona | 613-342-00-6 | 200-385-7 | 58-55-9 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | N, N-dimetilformamida | 616-001-00-X | 200-679-5 | 68-12-2 |  |
 | N, N-dimetilacetamida | 616-011-00-4 | 204-826-4 | 127-19-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
@@ -353,6 +382,9 @@
 | N-etil-2-pirrolidona; 1-etilpirrolidin-2-ona | 616-208-00-5 | 220-250-6 | 2687-91-4 |  |
 | [▼M49](http://publications.europa.eu/resource/celex/32018R0675) |  |  |  |  |
 | Carbetamida (ISO); carbanilato de (R)-1-(etilcarbamoíl)etilo; fenilcarbamato de (2R)-1-(etilamino)-1-oxopropan- 2-ilo | 616-223-00-7 | 240-286-6 | 16118-49-3 |  |
+| [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
+| Triamida *N*-(2-nitrofenil)fosfórica | 616-238-00-9 | 477-690-9 | 874819-71-3 |  |
+| Mistura reacional de 3-(difluorometil)-1-metil-*N*-[(1*RS*,4*SR*,9*RS*)-1,2,3,4-tetra-hidro-9-isopropil-1,4-metanonaftalen-5-il]pirazole-4-carboxamida e de 3-(difluorometil)-1-metil-*N*-[(1*RS*,4*SR*,9*SR*)-1,2,3,4-tetra-hidro-9-isopropil-1,4-metanonaftalen-5-il]pirazole-4-carboxamida [teor relativo > 78 % de isómeros sin e < 15 % de isómeros anti]; isopirasame | 616-240-00-X | — | 881685-58-1 |  |
 | [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
 | Peróxido de bis(α,α-dimetilbenzilo) | 617-006-00-X | 201-279-3 | 80-43-3 |  |
 | [▼M26](http://publications.europa.eu/resource/celex/32014R0317) |  |  |  |  |
