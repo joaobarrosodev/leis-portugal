@@ -12,7 +12,7 @@
 
 [Artigo 5.º — Processo de candidatura e seleção](artigo-0005.md)
 
-[Artigo 6.º — Estrutura e duração das edições do INOV Contacto](artigo-0006.md)
+[Artigo 6.º — Estrutura e duração do estágio](artigo-0006.md)
 
 [Artigo 7.º — Programa do estágio](artigo-0007.md)
 
