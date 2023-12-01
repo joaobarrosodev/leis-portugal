@@ -14,4 +14,8 @@ e) Inscrição no centro de emprego da área de residência, para efeitos de emp
 
 2 - Na situação prevista na alínea a) do n.º 1 do artigo anterior, os membros dos órgãos estatutários devem ainda comprovar a cessação do respetivo enquadramento, nos termos e para os efeitos do n.º 2 do artigo 70.º do Código dos Regimes Contributivos.
 
-3 - Não é reconhecido o direito aos subsídios aos beneficiários que à data do encerramento da empresa ou cessação da atividade profissional de forma involuntária tenham idade legal de acesso à pensão de velhice, desde que se encontre cumprido o respetivo prazo de garantia.
+3 - Considera-se 'cessação involuntária da atividade profissional' a cessação da atividade profissional por iniciativa dos beneficiários previstos no artigo 3.º, com o estatuto de vítima de violência doméstica.
+
+4 - Não é reconhecido o direito aos subsídios aos beneficiários que à data do encerramento da empresa ou cessação da atividade profissional de forma involuntária tenham idade legal de acesso à pensão de velhice, desde que se encontre cumprido o respetivo prazo de garantia.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 113/2023 - Diário da República n.º 232/2023, Série I de 2023-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2023-225044391), em vigor a partir de 2023-12-01

@@ -5,3 +5,7 @@
 2 - Nas situações em que o requerimento seja apresentado no sítio da segurança social na Internet, os respetivos meios de prova podem ser apresentados pela mesma via desde que corretamente digitalizados e integralmente apreensíveis.
 
 3 - Os beneficiários têm o dever de conservar os originais dos meios de prova, pelo prazo de cinco anos, bem como o dever de os apresentar sempre que solicitados pelos serviços competentes.
+
+4 - Na situação prevista no n.º 3 do artigo 7.º, o requerimento é ainda instruído com a declaração do estatuto de violência doméstica.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 113/2023 - Diário da República n.º 232/2023, Série I de 2023-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2023-225044391), em vigor a partir de 2023-12-01
