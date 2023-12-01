@@ -24,4 +24,8 @@ b) O empregador efetue despedimento sem cumprimento das formalidades previstas n
 
 6 - Não são consideradas como desemprego involuntário as situações em que o trabalhador não solicite a renovação do contrato quando esta, nos termos de legislação própria, dependa de requerimento.
 
+7 - É ainda considerada como desemprego involuntário a denúncia do contrato de trabalho por parte do trabalhador com o estatuto de vítima de violência doméstica.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 113/2023 - Diário da República n.º 232/2023, Série I de 2023-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2023-225044391), em vigor a partir de 2023-12-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 64/2012 - Diário da República n.º 54/2012, Série I de 2012-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2012-553468), em vigor a partir de 2012-04-01

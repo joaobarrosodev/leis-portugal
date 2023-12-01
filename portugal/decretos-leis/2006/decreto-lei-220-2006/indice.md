@@ -110,7 +110,7 @@
 
 [Artigo 42.º — Comunicações obrigatórias](artigo-0042.md)
 
-[Artigo 43.º — Deveres do empregador para com os beneficiários](artigo-0043.md)
+[Artigo 43.º — Deveres do empregador e da entidade gestora](artigo-0043.md)
 
 #### Secção II — Faltas
 
@@ -204,7 +204,7 @@
 
 [Artigo 74.º — Declaração em caso de cessação do contrato de trabalho por acordo](artigo-0074.md)
 
-[Artigo 75.º — Intervenção supletiva da Inspecção-Geral do Trabalho](artigo-0075.md)
+[Artigo 75.º — Intervenção supletiva da Autoridade para as Condições do Trabalho](artigo-0075.md)
 
 [Artigo 76.º — Meios de prova específicos do subsídio social de desemprego e do subsídio de desemprego parcial](artigo-0076.md)
 
