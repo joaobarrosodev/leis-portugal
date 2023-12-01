@@ -298,7 +298,7 @@
 | 290 | Coniína | 458-88-8 | 207-282-6 |
 | 291 | *Prunus laurocerasus* L. (água destilada de louro-cereja) | 89997-54-6 | 289-689-9 |
 | 292 | Metirapona (DCI) | 54-36-4 | 200-206-2 |
-| 293 | Substâncias radioactivas, definidas na Directiva 96/29/Euratom que fixa as normas de segurança de base relativas à protecção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes [(^1^)](http://publications.europa.eu/resource/cellar/ade14bc2-4126-11ee-b2f2-01aa75ed71a1.0020.02/DOC_1#E0006) |  |  |
+| 293 | Substâncias radioactivas, definidas na Directiva 96/29/Euratom que fixa as normas de segurança de base relativas à protecção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes [(^1^)](http://publications.europa.eu/resource/cellar/109a421b-9912-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0006) |  |  |
 | 294 | *Juniperus sabina* L. (folhas, óleo essencial e preparações galénicas) | 90046-04-1 | 289-971-1 |
 | 295 | Hioscina (escopolamina), seus sais e seus derivados | 51-34-3 | 200-090-3 |
 | 296 | Sais de ouro |  |  |
@@ -374,7 +374,7 @@
 | 366 | Clorofórmio | 67-66-3 | 200-663-8 |
 | 367 | 2,3,7,8-Tetraclorodibenzo-*p*-dioxina (TCDD) | 1746-01-6 | 217-122-7 |
 | 368 | 6-Acetoxi-2,4-dimetil-1,3-dioxano (dimetoxano) | 828-00-2 | 212-579-9 |
-| 369 | *N*-Óxido de 2-mercaptopiridina: sal de sódio (piritiona sódica) (DCIM) [(^2^)](http://publications.europa.eu/resource/cellar/ade14bc2-4126-11ee-b2f2-01aa75ed71a1.0020.02/DOC_1#E0007) | 3811-73-2 | 223-296-5 |
+| 369 | *N*-Óxido de 2-mercaptopiridina: sal de sódio (piritiona sódica) (DCIM) [(^2^)](http://publications.europa.eu/resource/cellar/109a421b-9912-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0007) | 3811-73-2 | 223-296-5 |
 | 370 | *N*-(Triclorometiltio)-4-ciclo-hexano-1,2-dicarboximida (captana – ISO) | 133-06-2 | 205-087-0 |
 | 371 | 2,2′-Di-hidroxi-3,3′,5,5′,6,6′-hexaclorodifenilmetano (hexaclorofeno (DCI)) | 70-30-4 | 200-733-8 |
 | 372 | 3-Óxido de 6-(piperidinil)-2,4-pirimidinodiamina (minoxidil (DCI)) e seus sais | 38304-91-5 | 253-874-2 |
@@ -425,7 +425,7 @@
 | 416 | Células, tecidos ou produtos de origem humana |  |  |
 | 417 | 3,3-Bis(4-hidroxifenil)ftalida [fenolftaleína (DCI)] | 77-09-8 | 201-004-7 |
 | 418 | Ácido 3-imidazol-4-il-acrílico (ácido urocânico) e respectivo éster etílico | 104-98-3/27538-35-8 | 203-258-4/248-515-1 |
-| 419 | Matérias das categorias 1 e 2, tal como definidas, respectivamente, nos artigos 4.º e 5.º do Regulamento (CE) n.º 1774/2002 do Parlamento Europeu e do Conselho [(^3^)](http://publications.europa.eu/resource/cellar/ade14bc2-4126-11ee-b2f2-01aa75ed71a1.0020.02/DOC_1#E0008), e os ingredientes delas derivados |  |  |
+| 419 | Matérias das categorias 1 e 2, tal como definidas, respectivamente, nos artigos 4.º e 5.º do Regulamento (CE) n.º 1774/2002 do Parlamento Europeu e do Conselho [(^3^)](http://publications.europa.eu/resource/cellar/109a421b-9912-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0008), e os ingredientes delas derivados |  |  |
 | 420 | Alcatrões de hulha brutos e refinados | 8007-45-2 | 232-361-7 |
 | 421 | 1,1,3,3,5-Pentametil-4,6-dinitroindano (*moskene*) | 116-66-5 | 204-149-4 |
 | 422 | 5-*terc*-Butil-1,2,3-trimetil-4,6-dinitrobenzeno (*musk tibetene*) | 145-39-1 | 205-651-6 |
@@ -1032,7 +1032,9 @@
 | 1021 | Cresoxime-metilo | 143390-89-0 | 607-310-00-0 |
 | 1022 | Clordecona | 143-50-0 | 205-601-3 |
 | 1023 | 9-Vinilcarbazole | 1484-13-5 | 216-055-0 |
-| 1024 | Ácido 2-etilhexanóico | 149-57-5 | 205-743-6 |
+| [▼M48](http://publications.europa.eu/resource/celex/32023R1490) |  |  |  |
+| 1024 | Ácido 2-etil-hexanoico e seus sais, com exceção dos expressamente referidos no anexo VI do Regulamento (CE) n.º 1272/2008 | 149-57-5/- | 205-743-6/- |
+| [▼B](http://publications.europa.eu/resource/celex/32009R1223) |  |  |  |
 | 1025 | Monurão | 150-68-5 | 205-766-1 |
 | 1026 | Cloreto de morfolina-4-carbonilo | 15159-40-7 | 239-213-0 |
 | 1027 | Daminozida | 1596-84-5 | 216-485-9 |
@@ -1154,7 +1156,7 @@
 | 1141 | 1,2,3-Tricloropropano | 96-18-4 | 202-486-1 |
 | 1142 | Éter dimetílico de etilenoglicol (EGDME) | 110-71-4 | 203-794-9 |
 | 1143 | Dinocape (ISO) | 39300-45-3 | 254-408-0 |
-| 1144 | Diaminotolueno, produto técnico — mistura de [4-metil-*m*-fenilenodiamina] [(^4^)](http://publications.europa.eu/resource/cellar/ade14bc2-4126-11ee-b2f2-01aa75ed71a1.0020.02/DOC_1#E0009) e [2-metil-*m*-fenilenodiamina] [(^5^)](http://publications.europa.eu/resource/cellar/ade14bc2-4126-11ee-b2f2-01aa75ed71a1.0020.02/DOC_1#E0010) Metilfenilenodiamina | 25376-45-8 | 246-910-3 |
+| 1144 | Diaminotolueno, produto técnico — mistura de [4-metil-*m*-fenilenodiamina] [(^4^)](http://publications.europa.eu/resource/cellar/109a421b-9912-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0009) e [2-metil-*m*-fenilenodiamina] [(^5^)](http://publications.europa.eu/resource/cellar/109a421b-9912-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0010) Metilfenilenodiamina | 25376-45-8 | 246-910-3 |
 | 1145 | Tricloreto de *p*-clorobenzilo | 5216-25-1 | 226-009-1 |
 | 1146 | Éter difenílico, derivado octabromado | 32536-52-0 | 251-087-9 |
 | 1147 | 1,2-Bis(2-metoxietoxi)etano, éter dimetílico de trietilenoglicol (TEGDME) | 112-49-2 | 203-977-3 |
@@ -1403,14 +1405,14 @@
 | [▼M10](http://publications.europa.eu/resource/celex/32015R1298) |  |  |  |
 | 1379 | 3-Benzilideno cânfora | 15087-24-8 | 239-139-9 |
 | [▼M23](http://publications.europa.eu/resource/celex/32017R1410) |  |  |  |
-| 1380 | 3- e 4-(4-Hidroxi-4-metilpentil)ciclo-hex-3-eno-1-carbaldeído (HICC) [(^6^)](http://publications.europa.eu/resource/cellar/ade14bc2-4126-11ee-b2f2-01aa75ed71a1.0020.02/DOC_1#E0011) | 51414-25-6/ 31906-04-4/ | 257-187-9/ 250-863-4/ |
-| 1381 | 2,6-Di-hidroxi-4-metil-benzaldeído (atranol) [(^6^)](http://publications.europa.eu/resource/cellar/ade14bc2-4126-11ee-b2f2-01aa75ed71a1.0020.02/DOC_1#E0011) | 526-37-4 | — |
-| 1382 | 3-Cloro-2,6-di-hidroxi-4-metil-benzaldeído (cloroatranol) [(^6^)](http://publications.europa.eu/resource/cellar/ade14bc2-4126-11ee-b2f2-01aa75ed71a1.0020.02/DOC_1#E0011) | 57074-21-2 | — |
+| 1380 | 3- e 4-(4-Hidroxi-4-metilpentil)ciclo-hex-3-eno-1-carbaldeído (HICC) [(^6^)](http://publications.europa.eu/resource/cellar/109a421b-9912-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0011) | 51414-25-6/ 31906-04-4/ | 257-187-9/ 250-863-4/ |
+| 1381 | 2,6-Di-hidroxi-4-metil-benzaldeído (atranol) [(^6^)](http://publications.europa.eu/resource/cellar/109a421b-9912-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0011) | 526-37-4 | — |
+| 1382 | 3-Cloro-2,6-di-hidroxi-4-metil-benzaldeído (cloroatranol) [(^6^)](http://publications.europa.eu/resource/cellar/109a421b-9912-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0011) | 57074-21-2 | — |
 | [▼C5](http://publications.europa.eu/resource/celex/32018R0978R%2801%29) |  |  |  |
-| 1383 | Extrato da flor de *Tagetes erecta* [(^7^)](http://publications.europa.eu/resource/cellar/ade14bc2-4126-11ee-b2f2-01aa75ed71a1.0020.02/DOC_1#E0012) | 90131-43-4 | 290-353-9 |
-| Óleo da flor de *Tagetes erecta* [(^8^)](http://publications.europa.eu/resource/cellar/ade14bc2-4126-11ee-b2f2-01aa75ed71a1.0020.02/DOC_1#E0013) | 90131-43-4 | 290-353-9/- |  |
+| 1383 | Extrato da flor de *Tagetes erecta* [(^7^)](http://publications.europa.eu/resource/cellar/109a421b-9912-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0012) | 90131-43-4 | 290-353-9 |
+| Óleo da flor de *Tagetes erecta* [(^8^)](http://publications.europa.eu/resource/cellar/109a421b-9912-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0013) | 90131-43-4 | 290-353-9/- |  |
 | [▼M30](http://publications.europa.eu/resource/celex/32019R0681) |  |  |  |
-| 1384 | 2-Clorobenzeno-1,4-diamina (2-Chloro-p-Phenylenediamine), seu sulfato e seus sais de dicloridrato [(^9^)](http://publications.europa.eu/resource/cellar/ade14bc2-4126-11ee-b2f2-01aa75ed71a1.0020.02/DOC_1#E0014) quando usado como substância que entra na composição de corantes capilares, incluindo produtos para a coloração de sobrancelhas e produtos para a coloração de pestanas | 615-66-7 61702-44-1 (sulfato) 615-46-3 (dicloridrato) | 210-441-2 262-915-3 210-427-6 |
+| 1384 | 2-Clorobenzeno-1,4-diamina (2-Chloro-p-Phenylenediamine), seu sulfato e seus sais de dicloridrato [(^9^)](http://publications.europa.eu/resource/cellar/109a421b-9912-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0014) quando usado como substância que entra na composição de corantes capilares, incluindo produtos para a coloração de sobrancelhas e produtos para a coloração de pestanas | 615-66-7 61702-44-1 (sulfato) 615-46-3 (dicloridrato) | 210-441-2 262-915-3 210-427-6 |
 | [▼M32](http://publications.europa.eu/resource/celex/32019R0831) |  |  |  |
 | 1385 | Cloreto de *cis*-1-(3-cloroalil)-3,5,7-triaza-1-azoniaadamantano (*cis*-CTAC) | 51229-78-8 | 426-020-3 |
 | 1386 | Cloreto de *cis*-1-(3-cloralil)-3,5,7-triaza-1-azoniaadamantano (*cis*-CTAC), quaternium-15 | 51229-78-8 | 426-020-3 |
@@ -1794,9 +1796,9 @@
 | 1640 | Triflumizol (ISO); (1*E*)-*N*-[4-cloro-2-(trifluorometil)fenil]-1-(1*H*-imidazol-1-il)-2-propoxietanimina | 68694-11-1 | 604-708-8 |
 | 1641 | Hidroperóxido de *terc*-butilo | 75-91-2 | 200-915-7 |
 | [▼M38](http://publications.europa.eu/resource/celex/32020R1683) |  |  |  |
-| 1642 | 1,2,4-Tri-hidroxibenzeno [(^10^)](http://publications.europa.eu/resource/cellar/ade14bc2-4126-11ee-b2f2-01aa75ed71a1.0020.02/DOC_1#E0015), quando usado como substância que entra na composição de produtos de coloração capilar e de pestanas | 533-73-3 | 208-575-1 |
-| 1643 | 4-Amino-3-hidroxitolueno [(^10^)](http://publications.europa.eu/resource/cellar/ade14bc2-4126-11ee-b2f2-01aa75ed71a1.0020.02/DOC_1#E0015), quando usado como substância que entra na composição de produtos de coloração capilar e de pestanas | 2835 -98-5 | 220-620-7 |
-| 1644 | Ácido 2-[(4-Amino-2-nitrofenil)-amino] benzóico [(^10^)](http://publications.europa.eu/resource/cellar/ade14bc2-4126-11ee-b2f2-01aa75ed71a1.0020.02/DOC_1#E0015), quando usado como substância que entra na composição de produtos de coloração capilar e de pestanas | 117907-43-4 | 411-260-3 |
+| 1642 | 1,2,4-Tri-hidroxibenzeno [(^10^)](http://publications.europa.eu/resource/cellar/109a421b-9912-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0015), quando usado como substância que entra na composição de produtos de coloração capilar e de pestanas | 533-73-3 | 208-575-1 |
+| 1643 | 4-Amino-3-hidroxitolueno [(^10^)](http://publications.europa.eu/resource/cellar/109a421b-9912-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0015), quando usado como substância que entra na composição de produtos de coloração capilar e de pestanas | 2835 -98-5 | 220-620-7 |
+| 1644 | Ácido 2-[(4-Amino-2-nitrofenil)-amino] benzóico [(^10^)](http://publications.europa.eu/resource/cellar/109a421b-9912-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0015), quando usado como substância que entra na composição de produtos de coloração capilar e de pestanas | 117907-43-4 | 411-260-3 |
 | [▼C10](http://publications.europa.eu/resource/celex/32021R0850R%2801%29) |  |  |  |
 | 1645 | Cobalto | 7440-48-4 | 231-158-0 |
 | 1646 | Metaldeído (ISO); 2,4,6,8-tetrametil-1,3,5,7-tetraoxaciclo-octano | 108-62-3 | 203-600-2 |
@@ -1851,6 +1853,37 @@
 | 1691 | Imazamox (ISO); ácido (RS)-2-(4-isopropil-4-metil-5-oxo-2-imidazolin-2-il)-5-metoximetilnicotínico | 114311-32-9 | 601-305-7 |
 | 1692 | Tiametoxame (ISO); 3-(2-cloro-tiazol-5-ilmetil)-5-metil[1,3,5]oxadiazinan-4-ilideno-N-nitroamina | 153719-23-4 | 428-650-4 |
 | 1693 | Triticonazol (ISO); (RS)-(E)-5-(4-clorobenzilideno)-2,2-dimetil-1-(1H-1,2,4-triazol-1-metil)ciclopentanol | 138182-18-0 | — |
-| 1694 | Desmedifame (ISO); 3-fenilcarbamoiloxifenilcarbamato de etilo | 13684-56-5 | 237-198-5. |
+| 1694 | Desmedifame (ISO); 3-fenilcarbamoiloxifenilcarbamato de etilo | 13684-56-5 | 237-198-5 |
+| [▼M48](http://publications.europa.eu/resource/celex/32023R1490) |  |  |  |
+| 1695 | Brometo de amónio | 12124-97-9 | 235-183-8 |
+| 1696 | bis(2-etil-hexanoato) de dibutilestanho | 2781-10-4 | 220-481-2 |
+| 1697 | Di(acetato) de dibutilestanho | 1067-33-0 | 213-928-8 |
+| 1698 | Dióxido de telúrio | 7446-07-3 | 231-193-1 |
+| 1699 | Tetróxido de bário e diboro | 13701-59-2 | 237-222-4 |
+| 1700 | 2,2-dimetilpropano-1-ol, derivado tribromado; 3-bromo-2,2-bis(bromometil)propano-1-ol | 36483-57-5/1522-92-5 | 253-057-0/- |
+| 1701 | 2,4,6-tri-terc-butilfenol | 732-26-3 | 211-989-5 |
+| 1702 | 4,4’-sulfonildifenol; bisfenol S | 80-09-1 | 201-250-5 |
+| 1703 | Benzofenona | 119-61-9 | 204-337-6 |
+| 1704 | Quinoclamina (ISO); 2-amino-3-cloro-1,4-naftoquinona | 2797-51-5 | 220-529-2 |
+| 1705 | Ácido perfluoro- heptanoico; ácido tridecafluoro-heptanoico | 375-85-9 | 206-798-9 |
+| 1706 | *N*-(isopropoxicarbonil)-L-valil-(3RS)-3-(4-clorofenil)-β-alaninato de metilo; valifenalato | 283159-90-0 | 608-192-3 |
+| 1707 | Sais de sódio e de tris(2-hidroxietil)amónio do ácido 6-[C12-18-alquil-(ramificado, insaturado)-2,5-dioxopirrolidin-1-il]hexanoico | — | 701-271-4 |
+| 1708 | Ácido 6-[(C10-C13)-alquil-(ramificado, insaturado)-2,5-dioxopirrolidin-1-il]hexanoico | 2156592-54-8 | 701-118-1 |
+| 1709 | Ácido 6-[C12-18-alquil-(ramificado, insaturado)-2,5-dioxopirrolidin-1-il]hexanoico | — | 701-162-1 |
+| 1710 | Teofilina; 1,3-dimetil-3,7-di-hidro-1*H*-purina-2,6-diona | 58-55-9 | 200-385-7 |
+| 1711 | 1,3,5-triazina-2,4,6-triamina; melamina | 108-78-1 | 203-615-4 |
+| 1712 | Fluopicolida (ISO); 2,6-dicloro-N-[3-cloro-5-(trifluorometil)-2-piridilmetil]benzamida | 607-285-6 | 239110-15-7 |
+| 1713 | Triamida *N*-(2-nitrofenil)fosfórica | 874819-71-3 | 477-690-9 |
+| 1714 | *N*-(5-cloro-2-isopropilbenzil)-*N*-(ciclopropil)-3-(difluorometil)-5-fluoro-1-metil-1*H*-pirazolo-4-carboxamida; isofluciprame | 1255734-28-1 | 811-438-4 |
+| 1715 | Mistura reacional de 3-(difluorometil)-1-metil-N-[(1*RS*,4*SR*,9*RS*)-1,2,3,4-tetra-hidro-9-isopropil-1,4-metanonaftalen-5-il]pirazole-4-carboxamida e de 3-(difluorometil)-1-metil-N-[(1*RS*,4*SR*,9*SR*)-1,2,3,4-tetra-hidro-9-isopropil-1,4-metanonaftalen-5-il]pirazole-4-carboxamida [teor relativo ≥ 78 % de isómeros sin e ≤ 15 % de isómeros anti]; isopirasame | 881685-58-1 | 632-619-2 |
+| 1716 | Amargosa, extrato [dos grãos de *Azadirachta indica* por extração com água, seguida de tratamento com solventes orgânicos] | 84696-25-3 | 283-644-7 |
+| 1717 | Cumeno | 98-82-8 | 202-704-5 |
+| 1718 | Diacrilato de 2-etil-2-[[(1-oxoalil)oxi]metil]-1,3-propanodi-ilo; acrilato de 2,2-bis(acriloiloximetil)butilo; triacrilato de trimetilolpropano; | 15625-89-5 | 239-701-3 |
+| 1719 | 2,2’,2’’,2’’’,2’’’’-(etano-1,2-di-ilnitrilo)penta-acetato de pentapotássio | 7216-95-7 | 404-290-3 |
+| 1720 | Ácido N-carboximetiliminobis(etilenonitrilo)tetra-acético; Pentetic Acid (INCI) | 67-43-6 | 200-652-8 |
+| 1721 | (Carboxilatometil)iminobis(etilenonitrilo)tetracetato de pentassódio; Pentasodium Pentetate (INCI) | 140-01-2 | 205-391-3 |
+| 1722 | Acetamiprida (ISO); (1*E*)-*N*-[(6-cloropiridin-3-il)metil]-*N*’-ciano-*N*-metiletanimidamida; (E)-*N*1-[(6-cloro-3-piridil)metil]-*N*2-ciano-*N*1-metilacetamidina | 135410-20-7/ 160430-64-8 | 603-921-1/ 682-791-8 |
+| 1723 | Pendimetalina (ISO); N-(1-etilpropil)-2,6-dinitro-3,4-xilideno | 40487-42-1 | 254-938-2 |
+| 1724 | Bentazona (ISO); 2,2-dióxido de 3-isopropil-2,1,3-benzotiadiazin-4-ona | 25057-89-0 | 246-585-8 |
 | [▼B](http://publications.europa.eu/resource/celex/32009R1223) |  |  |  |
 | (^1^) JO L 159 de 29.6.1996, p. 1. (^2^) Designação DCIM alterada. (^3^) JO L 273 de 10.10.2002, p. 1. (^4^) Para o ingrediente específico, ver o número de ordem 364 no anexo II. (^5^) Para o ingrediente específico, ver o número de ordem 413 no anexo II. [**►M23**](http://publications.europa.eu/resource/celex/32017R1410) (^6^) A partir de 23 de agosto de 2019, não podem ser colocados no mercado da União os produtos cosméticos que contenham essa substância. A partir de 23 de agosto de 2021, não podem ser disponibilizados no mercado da União os produtos cosméticos que contenham essa substância. **◄** [**►C5**](http://publications.europa.eu/resource/celex/32018R0978R%2801%29) (^7^) A partir de 1 de maio de 2019, não podem ser colocados no mercado da União os produtos cosméticos que contenham esta substância. A partir de 1 de agosto de 2019, não podem ser disponibilizados no mercado da União os produtos cosméticos que contenham esta substância. (^8^) A partir de 1 de maio de 2019, não podem ser colocados no mercado da União os produtos cosméticos que contenham esta substância. A partir de 1 de agosto de 2019, não podem ser disponibilizados no mercado da União os produtos cosméticos que contenham esta substância. **◄** [**►M30**](http://publications.europa.eu/resource/celex/32019R0681) (^9^) A partir de 22 de novembro de 2019, não podem ser colocados no mercado da União produtos de coloração capilar, incluindo os produtos para a coloração de sobrancelhas e os produtos para a coloração de pestanas que contenham estas substâncias. A partir de 22 de fevereiro de 2020, não podem ser disponibilizados no mercado da União produtos de coloração capilar, incluindo os produtos para a coloração de sobrancelhas e os produtos para a coloração de pestanas que contenham estas substâncias. **◄** [**►M38**](http://publications.europa.eu/resource/celex/32020R1683) (^10^) A partir de 3 de setembro de 2021, não podem ser colocados no mercado da União produtos de coloração capilar e de pestanas que contenham estas substâncias. A partir de 3 de junho de 2022, não podem ser disponibilizados no mercado da União produtos de coloração capilar e de pestanas que contenham estas substâncias. **◄** |  |  |  |
