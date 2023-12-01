@@ -12,7 +12,11 @@ d) O trabalhador independente ser considerado economicamente dependente à data 
 
 e) Inscrição no centro de emprego da área de residência, para efeitos de emprego.
 
-2 - Não é reconhecido o direito à proteção aos beneficiários que à data da cessação involuntária do contrato de prestação de serviços tenham idade legal de acesso à pensão de velhice, desde que se encontre cumprido o respetivo prazo de garantia.
+2 - Para efeitos do disposto na alínea a) do número anterior, considera-se a cessação do contrato de prestação de serviços por iniciativa do trabalhador independente economicamente dependente com o estatuto de vítima de violência doméstica.
+
+3 - Não é reconhecido o direito à proteção aos beneficiários que à data da cessação involuntária do contrato de prestação de serviços tenham idade legal de acesso à pensão de velhice, desde que se encontre cumprido o respetivo prazo de garantia.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 113/2023 - Diário da República n.º 232/2023, Série I de 2023-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2023-225044391), em vigor a partir de 2023-12-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 53/2018 - Diário da República n.º 125/2018, Série I de 2018-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2018-115620691), em vigor a partir de 2018-07-01
 

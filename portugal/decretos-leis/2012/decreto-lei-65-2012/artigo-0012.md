@@ -1,7 +1,11 @@
 ###### Artigo 12.º — Elementos instrutórios do requerimento
 
-1 - O requerimento do subsídio por cessação de atividade é instruído com informação comprovativa da situação de cessação involuntária do contrato de prestação de serviços e da data a que se reporta, em modelo próprio.
+1 - O requerimento do subsídio por cessação de atividade é instruído com informação comprovativa da situação de cessação involuntária do contrato de prestação de serviços e da data a que se reporta, em modelo próprio, bem como com a declaração comprovativa do estatuto de violência doméstica do beneficiário, na situação prevista no n.º 2 do artigo 6.º
 
-2 - Nas situações em que o requerimento seja apresentado online no sítio da Internet da segurança social, os respetivos meios de prova podem ser apresentados pela mesma via desde que corretamente digitalizados e integralmente apreensíveis.
+2 - A informação da situação de cessação involuntária do contrato de prestação de serviços é emitida, em modelo próprio, pela entidade contratante no sítio da Internet da segurança social, no prazo de cinco dias úteis a contar da data da cessação do contrato de prestação de serviços.
 
-3 - Os beneficiários têm o dever de conservar os originais dos meios de prova, pelo prazo de cinco anos, bem como o dever de os apresentar sempre que solicitados pelos serviços competentes.
+3 - A declaração prevista no n.º 1 é apresentada pelo beneficiário no sítio da Internet da segurança social, devendo ser corretamente digitalizada e integralmente apreensível.
+
+4 - Os beneficiários têm o dever de conservar os originais dos meios de prova, pelo prazo de cinco anos, bem como o dever de os apresentar sempre que solicitados pelos serviços competentes.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 113/2023 - Diário da República n.º 232/2023, Série I de 2023-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2023-225044391), em vigor a partir de 2023-12-01
