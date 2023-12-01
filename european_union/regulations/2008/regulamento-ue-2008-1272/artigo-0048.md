@@ -8,4 +8,4 @@ Publicidade
 
 Toda a publicidade em relação a misturas classificadas como perigosas ou abrangidas pelo n.º 6 do artigo 25.º que permita à população em geral celebrar um contrato de compra sem que antes tenha visto o rótulo deve mencionar o tipo ou os tipos de perigos indicados no rótulo.
 
-O primeiro parágrafo não prejudica as disposições da Directiva 97/7/CE do Parlamento Europeu e do Conselho, de 20 de Maio de 1997, relativa à protecção dos consumidores em matéria de contratos à distância ([^4^](http://publications.europa.eu/resource/cellar/3ebb37ee-2bd1-11ee-95a2-01aa75ed71a1.0019.02/DOC_1#E0005)).
+O primeiro parágrafo não prejudica as disposições da Directiva 97/7/CE do Parlamento Europeu e do Conselho, de 20 de Maio de 1997, relativa à protecção dos consumidores em matéria de contratos à distância ([^4^](http://publications.europa.eu/resource/cellar/c6b6a31d-8359-11ee-99ba-01aa75ed71a1.0017.02/DOC_2#E0005)).

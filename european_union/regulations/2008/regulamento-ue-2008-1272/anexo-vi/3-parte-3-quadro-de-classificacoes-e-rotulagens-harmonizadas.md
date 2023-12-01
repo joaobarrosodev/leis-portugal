@@ -1,6 +1,6 @@
 ### 3. PARTE 3: QUADRO DE CLASSIFICAÇÕES E ROTULAGENS HARMONIZADAS
 
-| Número de índice | [**►M18**](http://publications.europa.eu/resource/celex/32018R1480) Denominação do produto químico**◄** | Números CE | Números CAS | Classificação | Rotulagem | [**►M18**](http://publications.europa.eu/resource/celex/32018R1480) Limites de concentração específicos, fatores M e valores ATE [(^*1^)](http://publications.europa.eu/resource/cellar/3ebb37ee-2bd1-11ee-95a2-01aa75ed71a1.0019.02/DOC_1#E0049) **◄** | Notas |  |  |  |
+| Número de índice | [**►M18**](http://publications.europa.eu/resource/celex/32018R1480) Denominação do produto químico**◄** | Números CE | Números CAS | Classificação | Rotulagem | [**►M18**](http://publications.europa.eu/resource/celex/32018R1480) Limites de concentração específicos, fatores M e valores ATE [(^*1^)](http://publications.europa.eu/resource/cellar/c6b6a31d-8359-11ee-99ba-01aa75ed71a1.0017.02/DOC_2#E0049) **◄** | Notas |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Código(s) das classes e categorias de perigo | Código(s) das advertências de perigo | Código(s) dos pictogramas, palavras-sinal | Código(s) das advertências de perigo | Código(s) das advertências de perigo adicionais |  |  |  |  |  |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
@@ -231,7 +231,9 @@
 | 013-008-00-4 | iodeto de di-*n*-octilalumínio | 408-190-0 | 7585-14-0 | Pyr. Liq. 1 Skin Corr. 1B Aquatic Acute 1 Aquatic Chronic 1 | H250 H314 H400 H410 | GHS02 GHS05 GHS09 Dgr | H250 H314 H410 | EUH014 |  |  |
 | 013-009-00-X | ((n-butil)x(etil)y-1,5-di-hidro)aluminato de sódio (x=0,5; y=1,5) | 418-720-2 | — | Flam. Sol. 1 Water-react. 1 Pyr. Sol. 1 Acute Tox. 4 * Skin Corr. 1A | H228 H260 H250 H332 H314 | GHS02 GHS05 GHS07 Dgr | H228 H260 H250 H332 H314 | EUH014 |  | T |
 | 013-010-00-5 | hidroxibis(2,4,8,10-tetra-*terc*-butil-6-hidroxi-12*H*-dibenzo[*d*,*g*][1,3,2]dioxafosfocin-6-óxido) de alumínio | 430-650-4 | 151841-65-5 | Aquatic Chronic 2 | H411 | GHS09 | H411 |  |  |  |
-| 014-001-00-9 | triclorossilano | 233-042-5 | 10025-78-2 | Flam. Liq. 1 Pyr. Liq. 1 Acute Tox. 4 * Acute Tox. 4 * Skin Corr. 1A | H224 H250 H332 H302 H314 | GHS02 GHS05 GHS07 Dgr | H224 H250 H332 H302 H314 | EUH014 EUH029 | * STOT SE 3; H335: C ≥ 1% | T |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 014-001-00-9 | triclorossilano | 233-042-5 | 10025-78-2 | Flam. Liq. 1 Water-react. 1 Acute Tox. 3 Acute Tox. 4 Skin Corr. 1A Eye Dam. 1 | H224 H260 H331 H302 H314 H318 | GHS02 GHS06 GHS05 Dgr | H224 H260 H331 H302 H314 | EUH014 EUH029 EUH071 | Por inalação: ATE = 7,6 mg/l (vapor) Por via oral: ATE = 1 000 mg/kg pc |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 014-002-00-4 | tetracloreto de silício | 233-054-0 | 10026-04-7 | Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 | H319 H335 H315 | GHS07 Wng | H319 H335 H315 | EUH014 |  |  |
 | 014-003-00-X | dimetildiclorossilano | 200-901-0 | 75-78-5 | Flam. Liq. 2 Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 | H225 H319 H335 H315 | GHS02 GHS07 Dgr | H225 H319 H335 H315 |  |  |  |
 | 014-004-00-5 | tricloro(metil)silano; metiltriclorossilano | 200-902-6 | 75-79-6 | Flam. Liq. 2 Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 | H225 H319 H335 H315 | GHS02 GHS07 Dgr | H225 H319 H335 H315 | EUH014 | Skin Irrit.2; H315: C ≥ 1% Eye Irrit. 2; H319: C ≥ 1% STOT SE 3; H335: C ≥ 1% |  |
@@ -284,6 +286,8 @@
 | 014-048-00-5 | fibras de carboneto de silício (diâmetro < 3 μm, comprimento > 5 μm e fator de forma ≥ 3:1) | 206-991-8 | 409-21-2 308076-74-6 | Carc. 1B | H350i | GHS08 Dgr | H350i |  |  |  |
 | 014-049-00-0 | trimetoxivinilsilano; trimetoxi(vinil)silano | 220-449-8 | 2768-02-7 | Skin Sens. 1B | H317 | GHS07 Wng | H317 |  |  |  |
 | 014-050-00-6 | tris(2-metoxietoxi)vinilsilano; 6-(2-metoxietoxi)-6-vinil-2,5,7,10-tetraoxa-6-silaundecano | 213-934-0 | 1067-53-4 | Repr. 1B | H360FD | GHS08 Dgr | H360FD |  |  |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 014-052-00-7 | produtos de hidrólise com sílica da 1,1,1-trimetil-*N*-(trimetilsilil)silanamina; dióxido de silício amorfo sintético, pirogénico, nano, com tratamento de superfície | 272-697-1 | 68909-20-6 | STOT RE 2 | H373 (pulmões) (inalação) | GHS08 Wng | H373 (pulmões) (inalação) | EUH066 |  |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 015-001-00-1 | fósforo branco | 231-768-7 | 12185-10-3 | Pyr. Sol. 1 Acute Tox. 2 * Acute Tox. 2 * Skin Corr. 1A Aquatic Acute 1 | H250 H330 H300 H314 H400 | GHS02 GHS06 GHS05 GHS09 Dgr | H250 H330 H300 H314 H400 |  |  |  |
 | 015-002-00-7 | fósforo vermelho | 231-768-7 | 7723-14-0 | Flam. Sol. 1 Aquatic Chronic 3 | H228 H412 | GHS02 Dgr | H228 H412 |  |  |  |
@@ -642,8 +646,9 @@
 | 022-005-00-7 | [*N*-(1,1-dimetiletil)-1,1-dimetil-1-[(1,2,3,4,5-η)-2,3,4,5-tetrametil-2,4-ciclopentadien-1-il]silanaminato(2-)-κ*N*][(1,2,3,4-η)-1,3-pentadieno]titânio | 419-840-8 | 169104-71-6 | Flam. Sol. 1**** Skin Corr. 1B Skin Sens. 1 Aquatic Chronic 4 | H228 H314 H317 H413 | GHS02 GHS05 GHS07 Dgr | H228 H314 H317 H413 |  |  |  |
 | [▼M22](http://publications.europa.eu/resource/celex/32020R0217) |  |  |  |  |  |  |  |  |  |  |
 | [**►C5**](http://publications.europa.eu/resource/celex/32020R0217R%2804%29) 022-006-00-2**◄** | dióxido de titânio; [em pó, contendo 1% ou mais de partículas com diâmetro aerodinâmico ≤ 10 μm] | 236-675-5 | 13463-67-7 | Carc. 2 | H351 (inalação) | GHS08 Wng | H351 (inalação) |  |  | V, W, 10 |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 023-001-00-8 | pentóxido de divanádio; pentóxido de vanádio | 215-239-8 | 1314-62-1 | Muta. 2 Carc. 1B Repr. 2 Lact. Acute Tox. 3 Acute Tox. 2 STOT SE 3 STOT RE 1 Aquatic Chronic 2 | H341 H350 H361fd H362 H301 H330 H335 H372 (trato respiratório, inalação) H411 | GHS06 GHS08 GHS09 Dgr | H341 H350 H361fd H362 H301 H330 H335 H372 (trato respiratório, inalação) H411 |  | Por inalação: ATE = 0,05 mg/l (poeiras ou névoas) Por via oral: ATE = 220 mg/kg pc |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
-| 023-001-00-8 | pentóxido de divanádio; pentóxido de vanádio | 215-239-8 | 1314-62-1 | Muta. 2 Repr. 2 STOT RE 1 Acute Tox. 4 * Acute Tox. 4 * STOT SE 3 Aquatic Chronic 2 | H341 H361d *** H372 ** H332 H302 H335 H411 | GHS08 GHS07 GHS09 Dgr | H341 H361d *** H372 ** H332 H302 H335 H411 |  |  |  |
 | 024-001-00-0 | trióxido de crómio(VI) | 215-607-8 | 1333-82-0 | Ox. Sol. 1 Carc. 1A Muta. 1B Repr. 2 Acute Tox. 2 * Acute Tox. 3 * Acute Tox. 3 * STOT RE 1 Skin Corr. 1A Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H271 H350 H340 H361f *** H330 H311 H301 H372 ** H314 H334 H317 H400 H410 | GHS03 GHS06 GHS08 GHS05 GHS09 Dgr | H271 H350 H340 H361f *** H330 H311 H301 H372 ** H314 H334 H317 H410 |  | STOT SE 3; H335: C ≥ 1% |  |
 | 024-002-00-6 | dicromato de potássio | 231-906-6 | 7778-50-9 | Ox. Sol. 2 Carc. 1B Muta. 1B Repr. 1B Acute Tox. 2 * Acute Tox. 3 * STOT RE 1 Acute Tox. 4 * Skin Corr. 1B Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H272 H350 H340 H360FD H330 H301 H372 ** H312 H314 H334 H317 H400 H410 | GHS03 GHS06 GHS08 GHS05 GHS09 Dgr | H272 H350 H340 H360FD H330 H301 H372 ** H312 H314 H334 H317 H410 |  | STOT SE 3; H335: C ≥ 5% | 3 |
 | 024-003-00-1 | dicromato de amónio | 232-143-1 | 7789-09-5 | Ox. Sol. 2 **** Carc. 1B Muta. 1B Repr. 1B Acute Tox. 2 * Acute Tox. 3 * STOT RE 1 Acute Tox. 4 * Skin Corr. 1B Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H272 H350 H340 H360FD H330 H301 H372 ** H312 H314 H334 H317 H400 H410 | GHS03 GHS06 GHS08 GHS05 GHS09 Dgr | H272 H350 H340 H360FD H330 H301 H372 ** H312 H314 H334 H317 H410 |  | STOT SE 3; H335: C ≥ 5% Resp. Sens.; H334: C ≥0,2 % Skin Sens.; H317:C ≥0,2 % | G3 |
@@ -814,6 +819,9 @@
 | 035-002-01-8 | ácido bromídrico a... % | — | — | Skin Corr. 1B STOT SE 3 | H314 H335 | GHS05 GHS07 Dgr | H314 H335 |  | Skin Corr. 1B; H314: C ≥ 40 % Skin Irrit. 2; H315: 10% ≤ C < 40 % Eye Irrit. 2; H319: 10 % ≤ C < 40% STOT SE 3; H335: C ≥ 10% | B |
 | 035-003-00-6 | bromato de potássio | 231-829-8 | 7758-01-2 | Ox. Sol. 1 Carc. 1B Acute Tox. 3 * | H271 H350 H301 | GHS03 GHS06 GHS08 Dgr | H271 H350 H301 |  |  |  |
 | 035-004-00-1 | perbrometo de 2-hidroxietilamónio | 407-440-6 | — | Ox. Sol. 2 **** Acute Tox. 4 * Skin Corr. 1A Skin Sens. 1 Aquatic Acute 1 | H272 H302 H314 H317 H400 | GHS03 GHS05 GHS07 GHS09 Dgr | H272 H302 H314 H317 H400 |  |  |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 035-005-00-7 | brometo de amónio | 235-183-8 | 12124-97-9 | Repr. 1B Lact. STOT SE 3 STOT RE 1 Eye Irrit. 2 | H360FD H362 H336 H372 (sistema nervoso) H319 | GHS08 GHS07 Dgr | H360FD H362 H336 H372 (sistema nervoso) H319 |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 040-001-00-3 | zircónio em pó (pirofórico) | 231-176-9 | 7440-67-7 | Water-react. 1 Pyr. Sol. 1 | H260 H250 | GHS02 Dgr | H260 H250 |  |  | T |
 | 040-002-00-9 | zircónio em pó, seco (não-pirofórico) | — | — | Self-heat. 1 | H251 | GHS02 Dgr | H251 |  |  | T |
 | 040-003-00-4 | produto da reação de ácido 3,5-di-*terc*-butilsalicílico com oxicloreto de zircónio, desidratado, Zr básico:DTBS = 1,0:1,0 a 1,0:1,5 | 430-610-6 | 226996-19-6 | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  |  |  |
@@ -880,6 +888,9 @@
 | 050-030-00-3 | Dilaurato de dibutilestanho; dibutil[bis(dodecanoiloxi)]estanano | 201-039-8 | 77-58-7 | Muta. 2 Repr. 1B STOT RE 1 | H341 H360FD H372 (sistema imunitário) | GHS08 Dgr | H341 H360FD H372 (sistema imunitário) |  |  |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32020R1182) |  |  |  |  |  |  |  |  |  |  |
 | 050-031-00-9 | dilaurato de dioctilestanho; [1] estanano, dioctil-, derivados bis(aciloxílicos, de coco) [2] | 222-883-3 [1] 293-901-5 [2] | 3648-18-8 [1] 91648-39-4 [2] | Repr. 1B STOT RE 1 | H360D H372 (sistema imunitário) | GHS08 Dgr | H360D H372 (sistema imunitário) |  |  |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 050-032-00-4 | bis(2-etil-hexanoato) de dibutilestanho | 220-481-2 | 2781-10-4 | Muta. 2 Repr. 1B STOT RE 1 | H341 H360FD H372 (sistema imunitário) | GHS08 Dgr | H341 H360FD H372 (sistema imunitário) |  |  |  |
+| 050-033-00-X | di(acetato) de dibutilestanho | 213-928-8 | 1067-33-0 | Muta. 2 Repr. 1B STOT RE 1 | H341 H360FD H372 (sistema imunitário) | GHS08 Dgr | H341 H360FD H372 (sistema imunitário) |  |  |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 051-001-00-8 | tricloreto de antimónio | 233-047-2 | 10025-91-9 | Skin Corr. 1B Aquatic Chronic 2 | H314 H411 | GHS05 GHS09 Dgr | H314 H411 |  | STOT SE3; H335: C ≥ 5 % |  |
 | 051-002-00-3 | pentacloreto de antimónio | 231-601-8 | 7647-18-9 | Skin Corr. 1B Aquatic Chronic 2 | H314 H411 | GHS05 GHS09 Dgr | H314 H411 |  | STOT SE 3; H335: C ≥ 5% |  |
@@ -888,6 +899,10 @@
 | 051-005-00-X | trióxido de antimónio | 215-175-0 | 1309-64-4 | Carc. 2 | H351 | GHS08 Wng | H351 |  |  |  |
 | 051-006-00-5 | hexafluoroantimoniato de difenil(4-feniltiofenil)sulfónio | 403-500-0 | — | Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H317 H400 H410 | GHS07 GHS09 Wng | H317 H410 |  |  |  |
 | 051-007-00-0 | hexafluoroantimoniato de bis(4-dodecilfenil)iodónio | 404-420-9 | 71786-70-4 | Skin Sens. 1 Aquatic Chronic 3 | H317 H412 | GHS07 Wng | H317 H412 |  |  |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 052-001-00-0 | telúrio | 236-813-4 | 13494-80-9 | Repr. 1B Lact. | H360Df H362 | GHS08 Dgr | H360Df H362 |  |  |  |
+| 052-002-00-6 | dióxido de telúrio | 231-193-1 | 7446-07-3 | Repr. 1B Lact. | H360Df H362 | GHS08 Dgr | H360Df H362 |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 053-001-00-3 | iodo | 231-442-4 | 7553-56-2 | Acute Tox. 4 * Acute Tox. 4 * Aquatic Acute 1 | H332 H312 H400 | GHS07 GHS09 Wng | H332 H312 H400 |  |  |  |
 | 053-002-00-9 | iodeto de hidrogénio | 233-109-9 | 10034-85-2 | Press. Gas Skin Corr. 1A | H314 | GHS04 GHS05 Dgr | H314 |  | Skin Corr. 1A; H314: C ≥ 10 % Skin Corr. 1B; H314: 0,2 % ≤ C < 10 % Skin Irrit. 2; H315: 0,02 % ≤ C < 0,2 % Eye Irrit. 2; H319: 0,02 % ≤ C < 0,2 % STOT SE 3; H335: C ≥0,02 % | U5 |
 | 053-002-01-6 | ácido iodídrico a... % | — | — | Skin Corr. 1B | H314 | GHS05 Dgr |  |  | Skin Corr. 1B; H314: C ≥ 25 % Skin Irrit. 2; H315: 10% ≤ C < 25% Eye Irrit. 2; H319: 10% ≤ C < 25% | B |
@@ -898,6 +913,9 @@
 | 056-002-00-7 | sais de bário, com exceção do sulfato de bário, dos sais de ácido 1-azo-2-hidroxinaftalenil(aril)sulfónico e dos sais expressamente referidos no presente anexo | — | — | Acute Tox. 4 * Acute Tox. 4 * | H332 H302 | GHS07 Wng | H332 H302 |  | * | A1 |
 | 056-003-00-2 | carbonato de bário | 208-167-3 | 513-77-9 | Acute Tox. 4 * | H302 | GHS07 Wng | H302 |  |  |  |
 | 056-004-00-8 | cloreto de bário | 233-788-1 | 10361-37-2 | Acute Tox. 3 * Acute Tox. 4 * | H301 H332 | GHS06 Dgr | H301 H332 |  |  |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 056-005-00-3 | tetróxido de bário e diboro | 237-222-4 | 13701-59-2 | Repr. 1B Acute Tox. 4 Acute Tox. 3 | H360FD H332 H301 | GHS08 GHS06 Dgr | H360FD H332 H301 |  | Por inalação: ATE = 1,5 mg/l (poeiras ou névoas) Por via oral: ATE = 100 mg/kg pc |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 064-001-00-8 | sulfito de gadolínio(III) tri-hidratado | 456-900-2 | 51285-81-5 | Aquatic Chronic 2 | H411 | GHS09 | H411 |  |  |  |
 | 072-001-00-4 | tetra-*n*-butóxido de háfnio | 411-740-2 | 22411-22-9 | Eye Dam. 1 Skin Sens. 1 | H318 H317 | GHS05 GHS07 Dgr | H318 H317 |  |  |  |
 | 074-001-00-X | volframato de hexassódio hidratado | 412-770-9 | 12141-67-2 | Acute Tox. 4 * Eye Dam. 1 Aquatic Chronic 3 | H302 H318 H412 | GHS05 GHS07 Dgr | H302 H318 H412 |  |  |  |
@@ -979,7 +997,9 @@
 | 601-021-00-3 | tolueno | 203-625-9 | 108-88-3 | Flam. Liq. 2 Repr. 2 Asp. Tox. 1 STOT RE 2 * Skin Irrit. 2 STOT SE 3 | H225 H361d *** H304 H373 ** H315 H336 | GHS02 GHS08 GHS07 Dgr | H225 H361d *** H304 H373 ** H315 H336 |  |  |  |
 | 601-022-00-9 | *o*-xileneo; [1] *p*-xileno; [2] *m*-xileno; [3] xileno [4] | 202-422-2 [1] 203-396-5 [2] 203-576-3 [3] 215-535-7 [4] | 95-47-6 [1] 106-42-3 [2] 108-38-3 [3] 1330-20-7 [4] | Flam. Liq. 3 Acute Tox. 4 * Acute Tox. 4 * Skin Irrit. 2 | H226 H332 H312 H315 | GHS02 GHS07 Wng | H226 H332 H312 H315 |  | * | C |
 | 601-023-00-4 | etilbenzeno | 202-849-4 | 100-41-4 | Flam. Liq. 2 Acute Tox. 4* STOT RE 2 Asp. Tox. 1 | H225 H332 H373 (órgãos auditivos) H304 | GHS02 GHS07 GHS08 Dgr | H225 H332 H373 (órgãos auditivos) H304 |  |  |  |
-| 601-024-00-X | cumeno; [1] propilbenzeno [2] | 202-704-5 [1] 203-132-9 [2] | 98-82-8 [1] 103-65-1 [2] | Flam. Liq. 3 Asp. Tox. 1 STOT SE 3 Aquatic Chronic 2 | H226 H304 H335 H411 | GHS02 GHS08 GHS07 GHS09 Dgr | H226 H304 H335 H411 |  |  | C |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 601-024-00-X | cumeno | 202-704-5 | 98-82-8 | Flam. Liq. 3 Carc. 1B Asp. Tox. 1 STOT SE 3 Aquatic Chronic 2 | H226 H350 H304 H335 H411 | GHS02 GHS08 GHS07 GHS09 Dgr | H226 H350 H304 H335 H411 |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 601-025-00-5 | mesitileno; 1,3,5-trimetilbenzeno | 203-604-4 | 108-67-8 | Flam. Liq. 3 STOT SE 3 Aquatic Chronic 2 | H226 H335 H411 | GHS02 GHS07 GHS09 Wng | H226 H335 H411 |  | STOT SE 3; H335: C ≥ 25% |  |
 | 601-026-00-0 | estireno | 202-851-5 | 100-42-5 | Flam. Liq. 3 Repr. 2 Acute Tox. 4* STOT RE 1 Skin Irrit. 2 Eye Irrit. 2 | H226 H361d H332 H372 (órgãos auditivos) H315 H319 | GHS02 GHS08 GHS07 Dgr | H226 H361d H332 H372 (órgãos auditivos) H315 H319 |  | * | D |
 | 601-027-00-6 | 2-fenilpropeno; α-metilestireno | 202-705-0 | 98-83-9 | Flam. Liq. 3 Eye Irrit. 2 STOT SE 3 Aquatic Chronic 2 | H226 H319 H335 H411 | GHS02 GHS07 GHS09 Wng | H226 H319 H335 H411 |  | STOT SE 3; H335: C ≥ 25% |  |
@@ -1054,6 +1074,8 @@
 | 601-095-00-7 | *p*-menta-1,3-dieno; 1-isopropil-4-metilciclo-hexa-1,3-dieno; alfa-terpineno | 202-795-1 | 99-86-5 | Flam. Liq. 3 Acute Tox. 4 Skin Sens. 1 Asp. Tox. 1 Aquatic Chronic 2 | H226 H302 H317 H304 H411 | GHS02 GHS07 GHS08 GHS09 Dgr | H226 H302 H317 H304 H411 |  | Por via oral: ATE = 1 680 mg/kg pc |  |
 | [▼M29](http://publications.europa.eu/resource/celex/32021R0849) |  |  |  |  |  |  |  |  |  |  |
 | 601-096-00-2 | (*R*)-*p*-menta-1,8-dieno; D-limoneno | 227-813-5 | 5989-27-5 | Flam. Liq. 3 Skin Irrit. 2 Skin Sens. 1B Asp. Tox. 1 Aquatic Acute 1 Aquatic Chronic 3 | H226 H315 H317 H304 H400 H412 | GHS02 GHS07 GHS08 GHS09 Dgr | H226 H315 H317 H304 H410 |  | M = 1 |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 601-097-00-8 | propilbenzeno | 203-132-9 | 103-65-1 | Flam. Liq. 3 Asp. Tox. 1 STOT SE 3 Aquatic Chronic 2 | H226 H304 H335 H411 | GHS02 GHS08 GHS07 GHS09 Dgr | H226 H304 H335 H411 |  |  |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 602-001-00-7 | clorometano; cloreto de metilo | 200-817-4 | 74-87-3 | Flam. Gas 1 Press. Gas Carc. 2 STOT RE 2 * | H220 H351 H373 ** | GHS02 GHS04 GHS08 Dgr | H220 H351 H373 ** |  |  | U |
 | 602-002-00-2 | bromometano; brometo de metilo | 200-813-2 | 74-83-9 | Press. Gas Muta. 2 Acute Tox. 3 * Acute Tox. 3 * STOT RE 2 * Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 Aquatic Acute 1 Ozone 1 | H341 H331 H301 H373** H319 H335 H315 H400 H420 | GHS04 GHS06 GHS08 GHS09 Dgr | H341 H331 H301 H373 ** H319 H335 H315 H400 H420 |  |  | U |
@@ -1184,8 +1206,8 @@
 | 603-011-00-4 | 2-metoxietanol; éter monometílico de etilenoglicol | 203-713-7 | 109-86-4 | Flam. Liq. 3 Repr. 1B Acute Tox. 4 * Acute Tox. 4 * Acute Tox. 4 * | H226 H360FD H332 H312 H302 | GHS02 GHS08 GHS07 Dgr | H226 H360FD H332 H312 H302 |  |  |  |
 | 603-012-00-X | 2-etoxietanol; éter monoetílico de etilenoglicol | 203-804-1 | 110-80-5 | Flam. Liq. 3 Repr. 1B Acute Tox. 3 Acute Tox. 4 | H226 H360FD H331 H302 | GHS02 GHS08 GHS06 Dgr | H226 H360FD H331 H302 |  |  |  |
 | 603-013-00-5 | 2-isopropoxietanol; éter monoisopropílico de etilenoglicol | 203-685-6 | 109-59-1 | Acute Tox. 4 * Acute Tox. 4 * Eye Irrit. 2 | H332 H312 H319 | GHS07 Wng | H332 H312 H319 |  |  |  |
-| [▼M23](http://publications.europa.eu/resource/celex/32020R1182) |  |  |  |  |  |  |  |  |  |  |
-| 603-014-00-0 | 2-butoxietanol; éter monobutílico de etilenoglicol | 203-905-0 | 111-76-2 | Acute Tox. 4* Acute Tox. 4 Skin Irrit. 2 Eye Irrit. 2 | H332 H302 H315 H319 | GHS07 Wng | H332 H302 H315 H319 |  | Por via oral: ATE = 1200 mg/kg pc |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 603-014-00-0 | 2-butoxietanol; éter monobutílico de etilenoglicol | 203-905-0 | 111-76-2 | Acute Tox. 3 Acute Tox. 4 Skin Irrit. 2 Eye Irrit. 2 | H331 H302 H315 H319 | GHS06 Dgr | H331 H302 H315 H319 |  | Por inalação: ATE = 3 mg/l (vapores) Por via oral: ATE = 1 200 mg/kg pc |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 603-015-00-6 | álcool alílico | 203-470-7 | 107-18-6 | Flam. Liq. 2 Acute Tox. 3 * Acute Tox. 3 * Acute Tox. 3 * Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 Aquatic Acute 1 | H225 H331 H311 H301 H319 H335 H315 H400 | GHS02 GHS06 GHS09 Dgr | H225 H331 H311 H301 H319 H335 H315 H400 |  |  |  |
 | 603-016-00-1 | 4-hidroxi-4-metil-2-pentanona; álcool de diacetona | 204-626-7 | 123-42-2 | Eye Irrit. 2 | H319 | GHS07 Wng | H319 |  | Eye Irrit. 2; H319: C≥ 10% |  |
@@ -1294,7 +1316,9 @@
 | 603-104-00-X | fenarimol (ISO); álcool 2,4'-dicloro-α-(pirimidin-5-il)benzidrílico | 262-095-7 | 60168-88-9 | Repr. 2 Lact. Aquatic Chronic 2 | H361fd H362 H411 | GHS08 GHS09 Wng | H361fd H362 H411 |  |  |  |
 | 603-105-00-5 | furano | 203-727-3 | 110-00-9 | Flam. Liq. 1 Carc. 1B Muta. 2 Acute Tox. 4 * Acute Tox. 4 * STOT RE 2 * Skin Irrit. 2 Aquatic Chronic 3 | H224 H350 H341 H332 H302 H373 ** H315 H412 | GHS02 GHS08 GHS07 Dgr | H224 H350 H341 H332 H302 H373 ** H315 H412 | EUH019 |  |  |
 | 603-106-00-0 | 2-metoxipropanol | 216-455-5 | 1589-47-5 | Flam. Liq. 3 Repr. 1B STOT SE 3 Skin Irrit. 2 Eye Dam. 1 | H226 H360D *** H335 H315 H318 | GHS02 GHS08 GHS05 GHS07 Dgr | H226 H360D *** H335 H315 H318 |  |  |  |
-| 603-107-00-6 | 2-(2-metoxietoxi)etanol; éter monometílico de dietilenoglicol | 203-906-6 | 111-77-3 | Repr. 2 | H361d *** | GHS08 Wng | H361d *** |  |  |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 603-107-00-6 | 2-(2-metoxietoxi)etanol; éter monometílico de dietilenoglicol | 203-906-6 | 111-77-3 | Repr. 1B | H360D | GHS08 Dgr | H360D |  | Repr. 1B; H360D: C ≥ 3 % |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 603-108-00-1 | 2-metilpropan-1-ol; isobutanol | 201-148-0 | 78-83-1 | Flam. Liq. 3 STOT SE 3 Skin Irrit. 2 Eye Dam. 1 STOT SE 3 | H226 H335 H315 H318 H336 | GHS02 GHS05 GHS07 Dgr | H226 H335 H315 H318 H336 |  |  |  |
 | 603-109-00-7 | mistura reacional de: 1-etoxi-1,1,2,3,3,3-hexafluoro-2-(trifluorometil)propano; e 1-etoxi-1,1,2,2,3,3,4,4,4-nonafluorobutano | 425-340-0 | — | Aquatic Chronic 4 | H413 | — | H413 |  |  |  |
 | 603-110-00-2 | mistura reacional de: *cis-*2-isobutil-5-metil-1,3-dioxano; e *trans*-2-isobutil-5-metil-1,3-dioxano | 426-130-1 | 166301-21-9 | Skin Irrit. 2 Aquatic Chronic 3 | H315 H412 | GHS07 Wng | H315 H412 |  |  |  |
@@ -1435,6 +1459,8 @@
 | 603-239-00-4 | paclobutrazol (ISO); (2*RS*,3*RS*)-1-(4-clorofenil)-4,4-dimetil-2-(1*H*-1,2,4-triazol-1-il)pentan-3-ol | — | 76738-62-0 | Repr. 2 Acute Tox. 4 Acute Tox. 4 Eye Irrit. 2 Aquatic Acute 1 Aquatic Chronic 1 | H361d H332 H302 H319 H400 H410 | GHS08 GHS07 GHS09 Wng | H361d H332 H302 H319 H410 |  | Por inalação: ATE = 3,13 mg/l (poeiras ou névoas) Por via oral: ATE = 490 mg/kg pc M = 10 M = 10 |  |
 | 603-240-00-X | 2,2-bis(bromometil)propano-1,3-diol | 221-967-7 | 3296-90-0 | Carc. 1B Muta. 1B | H350 H340 | GHS08 Dgr | H350 H340 |  |  |  |
 | 603-241-00-5 | geraniol; (2*E*)-3,7-dimetilocta-2,6-dien-1-ol | 203-377-1 | 106-24-1 | Skin Sens. 1 | H317 | GHS07 Wng | H317 |  |  |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 603-243-00-6 | 2,2-dimetilpropano-1-ol, derivado tribromado; 3-bromo-2,2-bis(bromometil)propano-1-ol | 253-057-0 | 36483-57-5; 1522-92-5 | Carc. 1B Muta. 2 | H350 H341 | GHS08 Dgr | H350 H341 |  |  |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 604-001-00-2 | fenol; ácido carbólico; mono-hidroxibenzeno; álcool fenílico | 203-632-7 | 108-95-2 | Muta. 2 Acute Tox. 3 * Acute Tox. 3 * Acute Tox. 3 * STOT RE 2 * Skin Corr. 1B | H341 H331 H311 H301 H373 ** H314 | GHS06 GHS08 GHS05 Dgr | H341 H331 H311 H301 H373 ** H314 |  | * Skin Corr. 1B; H314: C ≥ 3 % Skin Irrit. 2; H315 1% ≤ C<3% Eye Irrit. 2; H319:1% ≤C<3% |  |
 | 604-002-00-8 | pentaclorofenol | 201-778-6 | 87-86-5 | Carc. 2 Acute Tox. 2 * Acute Tox. 3 * Acute Tox. 3 * Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 Aquatic Acute 1 Aquatic Chronic 1 | H351 H330 H311 H301 H319 H335 H315 H400 H410 | GHS06 GHS08 GHS09 Dgr | H351 H330 H311 H301 H319 H335 H315 H410 |  |  |  |
@@ -1469,8 +1495,8 @@
 | 604-027-00-4 | 2-metil-5-(1,1,3,3-tetrametilbutil)hidroquinona | 400-530-6 | — | Eye Dam. 1 Skin Sens. 1 Aquatic Chronic 2 | H318 H317 H411 | GHS05 GHS07 GHS09 Dgr | H318 H317 H411 |  |  |  |
 | 604-028-00-X | 4-amino-3-fluorofenol | 402-230-0 | 399-95-1 | Carc. 1B Acute Tox. 4 * Skin Sens. 1 Aquatic Chronic 2 | H350 H302 H317 H411 | GHS08 GHS07 GHS09 Dgr | H350 H302 H317 H411 |  |  |  |
 | 604-029-00-5 | 1-naftol | 201-969-4 | 90-15-3 | Acute Tox. 4 * Acute Tox. 4 * STOT SE 3 Skin Irrit. 2 Eye Dam. 1 | H312 H302 H335 H315 H318 | GHS05 GHS07 Dgr | H312 H302 H335 H315 H318 |  |  |  |
-| [▼M13](http://publications.europa.eu/resource/celex/32016R1179) |  |  |  |  |  |  |  |  |  |  |
-| 604-030-00-0 | bisfenol-A; 4,4′-isopropilidenodifenol | 201-245-8 | 80-05-7 | Repr. 1B STOT SE 3 Les. oc. 1 Sens. cut. 1 | H360F H335 H318 H317 | GHS08 GHS05 GHS07 Perigo | H360F H335 H318 H317 |  |  |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 604-030-00-0 | 4,4’-isopropilidenodifenol; bisfenol A | 201-245-8 | 80-05-7 | Repr. 1B STOT SE 3 Eye Dam. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H360F H335 H318 H317 H400 H410 | GHS08 GHS07 GHS05 GHS09 Dgr | H360F H335 H318 H317 H410 |  | M = 1 M = 10 |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 604-031-00-6 | guaiacol | 201-964-7 | 90-05-1 | Acute Tox. 4 * Eye Irrit. 2 Skin Irrit. 2 | H302 H319 H315 | GHS07 Wng | H302 H319 H315 |  |  |  |
 | 604-032-00-1 | timol | 201-944-8 | 89-83-8 | Acute Tox. 4 * Skin Corr. 1B Aquatic Chronic 2 | H302 H314 H411 | GHS05 GHS07 GHS09 Dgr | H302 H314 H411 |  |  |  |
@@ -1541,6 +1567,10 @@
 | 604-094-00-X | isoeugenol; [1] (E)-2-metoxi-4-(prop-1-enil)fenol; [2] (Z)-2-metoxi-4-(prop-1-enil)fenol [3] | 202-590-7 [1] 227-678-2 [2] 227-633-7 [3] | 97-54-1 [1] 5932-68-3 [2] 5912-86-7 [3] | Skin Sens. 1A | H317 | GHS07 Wng | H317 |  | Skin Sens. 1A; H317: C ≥ 0,01 % |  |
 | [▼M29](http://publications.europa.eu/resource/celex/32021R0849) |  |  |  |  |  |  |  |  |  |  |
 | 604-095-00-5 | 6,6’-di-*terc*-butil-2,2’-metilenodi-*p*-cresol; [DBMC] | 204-327-1 | 119-47-1 | Repr. 1B | H360F | GHS08 Dgr | H360F |  |  |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 604-096-00-0 | butóxido de piperonilo (ISO); éter 2-(2-butoxietoxi)etil-6-propilpiperonílico | 200-076-7 | 51-03-6 | STOT SE 3 Eye Irrit. 2 Aquatic Acute 1 Aquatic Chronic 1 | H335 H319 H400 H410 | GHS07 GHS09 Wng | H335 H319 H410 | EUH066 | M = 1 M = 1 |  |
+| 604-097-00-6 | 2,4,6-tri-*terc*-butilfenol | 211-989-5 | 732-26-3 | Repr. 1B Acute Tox. 4 STOT RE 2 Skin Sens. 1B | H360D H302 H373 (fígado) H317 | GHS08 GHS07 Dgr | H360D H302 H373 (fígado) H317 |  | Por via oral: ATE = 500 mg/kg pc |  |
+| 604-098-00-1 | 4,4’-sulfonildifenol; bisfenol S | 201-250-5 | 80-09-1 | Repr. 1B | H360FD | GHS08 Dgr | H360FD |  |  |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 605-001-00-5 | formaldeído a …% | 200-001-8 | 50-00-0 | Carc. 1B Muta. 2 Acute Tox. 3* Acute Tox. 3* Acute Tox. 3* Skin Corr. 1B Skin Sens. 1 | H350 H341 H301 H311 H331 H314 H317 | GHS08 GHS06 GHS05 Dgr | H350 H341 H301 H311 H331 H314 H317 |  | * Skin Corr. 1B; H314: C ≥25% Skin Irrit. 2; H315: 5% ≤C < 25% Eye Irrit. 2; H319: 5% ≤ C <25 % STOT SE 3; H335: C ≥ 5% SkinSens.; H317: C ≥ 0,2 % | B, D |
 | 605-002-00-0 | 1,3,5-trioxano; trioximetileno | 203-812-5 | 110-88-3 | Flam. Sol. 1 Repr. 2 STOT SE 3 | H228 H361d *** H335 | GHS02 GHS08 GHS07 Dgr | H228 H361d *** H335 |  |  | T |
@@ -1759,6 +1789,9 @@
 | 606-151-00-4 | Antraquinona | 201-549-0 | 84-65-1 | Carc. 1B | H350 | GHS08 Dgr | H350 |  |  |  |
 | [▼M29](http://publications.europa.eu/resource/celex/32021R0849) |  |  |  |  |  |  |  |  |  |  |
 | 606-152-00-X | (5-cloro-2-metoxi-4-metil-3-piridil)(4,5,6-trimetoxi-*o*-tolil)metanona; piriofenona | — | 688046-61-9 | Carc. 2 Aquatic Chronic 1 | H351 H410 | GHS08 GHS09 Wng | H351 H410 |  | M = 1 |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 606-153-00-5 | benzofenona | 204-337-6 | 119-61-9 | Carc. 1B | H350 | GHS08 Dgr | H350 |  |  |  |
+| 606-154-00-0 | quinoclamina (ISO); 2-amino-3-cloro-1,4-naftoquinona | 220-529-2 | 2797-51-5 | Carc. 2 Repr. 2 Acute Tox. 4 STOT RE 2 Eye Irrit. 2 Skin Sens. 1A Aquatic Acute 1 Aquatic Chronic 1 | H351 H361d H302 H373 (sistema circulatório, rins) H319 H317 H400 H410 | GHS08 GHS07 GHS09 Wng | H351 H361d H302 H373 (sistema circulatório, rins) H319 H317 H410 |  | Por via oral: ATE = 500 mg/kg pc M = 10 M = 10 |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 607-001-00-0 | ácido fórmico a... % | 200-579-1 | 64-18-6 | Skin Corr. 1A | H314 | GHS05 Dgr | H314 |  | Skin Corr. 1A; H314: C ≥ 90% Skin Corr. 1B; H314: 10% ≤ C < 90% Skin Irrit. 2; H315: 2% ≤C < 10 % Eye Irrit. 2; H319: 2%≤ <10 % | B |
 | 607-002-00-6 | ácido acético a... % | 200-580-7 | 64-19-7 | Flam. Liq. 3 Skin Corr. 1A | H226 H314 | GHS02 GHS05 Dgr | H226 H314 |  | Skin Corr. 1A; H314: C ≥90 % Skin Corr. 1B; H314: 25%≤ C <90 % Skin Irrit. 2; H315: 10% ≤C <25 % Eye Irrit. 2; H319: 10% ≤ C < 25 % | B |
@@ -1877,7 +1910,9 @@
 | 607-108-00-2 | acrilato de 2-hidroxi-1-metiletilo; [1] acrilato de 2-hidroxipropilo; [2] monoéster de ácido acrílico de propano-1,2-diol [3] | 220-852-9 [1] 213-663-8 [2] 247-118-0 [3] | 2918-23-2 [1] 999-61-1 [2] 25584-83-2 [3] | Acute Tox. 3 * Acute Tox. 3 * Acute Tox. 3 * Skin Corr. 1B Skin Sens. 1 | H331 H311 H301 H314 H317 | GHS06 GHS05 Dgr | H331 H311 H301 H314 H317 |  | * Skin Sens. 1; H317:C ≥0,2 % | C D |
 | 607-109-00-8 | diacrilato de hexametileno; diacrilato de 1,6-hexanodiol | 235-921-9 | 13048-33-4 | Eye Irrit. 2 Skin Irrit. 2 Skin Sens. 1 | H319 H315 H317 | GHS07 Wng | H319 H315 H317 |  |  | D |
 | 607-110-00-3 | triacrilato de pentaeritritol | 222-540-8 | 3524-68-3 | Eye Irrit. 2 Skin Irrit. 2 Skin Sens. 1 | H319 H315 H317 | GHS07 Wng | H319 H315 H317 |  |  | D |
-| 607-111-00-9 | acrilato de 2,2-bis(acriloiloximetil)butilo; triacrilato de trimetilolpropano | 239-701-3 | 15625-89-5 | Eye Irrit. 2 Skin Irrit. 2 Skin Sens. 1 | H319 H315 H317 | GHS07 Wng | H319 H315 H317 |  |  | D |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 607-111-00-9 | diacrilato de 2-etil-2-[[(1-oxoalil)oxi]metil]-1,3-propanodi-ilo; acrilato de 2,2-bis(acriloiloximetil)butilo; triacrilato de trimetilolpropano | 239-701-3 | 15625-89-5 | Carc. 2 Skin Irrit. 2 Eye Irrit. 2 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H351 H315 H319 H317 H400 H410 | GHS08 GHS07 GHS09 Wng | H351 H315 H319 H317 H410 |  | M = 1 M = 1 | D |
+| [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 607-112-00-4 | diacrilato de 2,2-dimetiltrimetileno; diacrilato de neopentilglicol | 218-741-5 | 2223-82-7 | Acute Tox. 3 * Eye Irrit. 2 Skin Irrit. 2 Skin Sens. 1 | H311 H319 H315 H317 | GHS06 Dgr | H311 H319 H315 H317 |  | * | D |
 | [▼M18](http://publications.europa.eu/resource/celex/32018R1480) |  |  |  |  |  |  |  |  |  |  |
 | 607-113-00-X | metacrilato de isobutilo | 202-613-0 | 97-86-9 | Flam. Liq. 3 STOT SE 3 Skin Irrit. 2 Skin Sens. 1B | H226 H335 H315 H317 | GHS02 GHS07 Wng | H226 H335 H315 H317 |  |  | D |
@@ -2004,7 +2039,9 @@
 | 607-227-00-X | 2-amino-2-metilpropionato de potássio, octa-hidratado | 405-560-3 | 120447-91-8 | Acute Tox. 4 * Skin Corr. 1A | H302 H314 | GHS05 GHS07 Dgr | H302 H314 |  |  |  |
 | 607-228-00-5 | ftalato de bis(2-metoxietilo) | 204-212-6 | 117-82-8 | Repr. 1B | H360Df | GHS08 Dgr | H360Df |  |  |  |
 | 607-229-00-0 | cloreto de dietilcarbamoílo | 201-798-5 | 88-10-8 | Carc. 2 Acute Tox. 4 * Acute Tox. 4 * Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 | H351 H332 H302 H319 H335 H315 | GHS08 GHS07 Wng | H351 H332 H302 H319 H335 H315 |  |  |  |
-| 607-230-00-6 | ácido 2-etil-hexanóico | 205-743-6 | 149-57-5 | Repr. 2 | H361d *** | GHS08 Wng | H361d *** |  |  |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 607-230-00-6 | ácido 2-etil-hexanoico e seus sais, com exceção dos expressamente referidos no presente anexo | — | — | Repr. 1B | H360D | GHS08 Dgr | H360D |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 607-231-00-1 | clopiralide (ISO); ácido 3,6-dicloropiridina-2-carboxílico | 216-935-4 | 1702-17-6 | Eye Dam. 1 | H318 | GHS05 Dgr | H318 |  |  |  |
 | [▼M22](http://publications.europa.eu/resource/celex/32020R0217) |  |  |  |  |  |  |  |  |  |  |
 | 607-232-00-7 | piridato (ISO); tiocarbonato de O-(6-cloro-3-fenilpiridazin-4-ilo) e de S-octilo | 259-686-7 | 55512-33-9 | Acute Tox. 4 Skin Irrit. 2 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H302 H315 H317 H400 H410 | GHS07 GHS09 Wng | H302 H315 H317 H410 |  | Por via oral: ATE = 500 mg/kg de peso corporal M = 1 M = 10 |  |
@@ -2031,8 +2068,10 @@
 | 607-250-00-5 | 4*H*-3,1-benzoxazina-2,4(1*H*)-diona | 204-255-0 | 118-48-9 | Eye Irrit. 2 Skin Sens. 1 | H319 H317 | GHS07 Wng | H319 H317 |  |  |  |
 | 607-251-00-0 | acetato de 2-metoxipropilo | 274-724-2 | 70657-70-4 | Flam. Liq. 3 Repr. 1B STOT SE 3 | H226 H360D *** H335 | GHS02 GHS08 GHS07 Dgr | H226 H360D *** H335 |  |  |  |
 | 607-252-00-6 | lambda-cialotrina (ISO); mistura reacional (1:1) de (*Z*)-(1*R*)-*cis*-3-(2-cloro-3,3,3-trifluoropropenil)-2,2-dimetilciclopropanocarboxilato de (*S*)-α-ciano-3-fenoxibenzilo e de (*Z*)-(1*S*)-*cis*-3-(2-cloro-3,3,3-trifluoropropenil)-2,2-dimetilciclopropanocarboxilato de (*R*)-α-ciano-3-fenoxibenzilo | 415-130-7 | 91465-08-6 | Acute Tox. 2 * Acute Tox. 3 * Acute Tox. 4 * Aquatic Acute 1 Aquatic Chronic 1 | H330 H301 H312 H400 H410 | GHS06 GHS09 Dgr | H330 H301 H312 H410 |  | M=10000 |  |
-| 607-253-00-1 | ciflutrina (ISO); 3-(2,2-diclorovinil)-2,2-dimetilciclopropanocarboxilato de α-ciano-3-fenoxi-4-fluorobenzilo | 269-855-7 | 68359-37-5 | Acute Tox. 2 * Acute Tox. 3 * Aquatic Acute 1 Aquatic Chronic 1 | H300 H331 H400 H410 | GHS06 GHS09 Dgr | H300 H331 H410 |  | M=1000 |  |
-| 607-254-00-7 | 3-(2,2-diclorovinil)-2,2-dimetilciclopropanocarboxilato de α-ciano-3-fenoxi-4-fluorobenzilo; beta-ciflutrina | 269-855-7 | 68359-37-5 | Acute Tox. 2 * Acute Tox. 2 * Aquatic Acute 1 Aquatic Chronic 1 | H330 H300 H400 H410 | GHS06 GHS09 Dgr | H330 H300 H410 |  |  |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 607-253-00-1 | ciflutrina (ISO); 3-(2,2-diclorovinil)-2,2-dimetilciclopropanocarboxilato de *α*-ciano-4-fluoro-3-fenoxibenzilo | 269-855-7 | 68359-37-5 | Lact. Acute Tox. 2 Acute Tox. 2 STOT SE 1 Aquatic Acute 1 Aquatic Chronic 1 | H362 H330 H300 H370 (sistema nervoso) H400 H410 | GHS06 GHS08 GHS09 Dgr | H362 H330 H300 H370 (sistema nervoso) H410 |  | Por inalação: ATE = 0,14 mg/l (poeiras ou névoas) Por via oral: ATE = 14 mg/kg pc M = 1 000 000 M = 1 000 000 |  |
+| 607-254-00-7 | beta-ciflutrina (ISO); mistura reacional de (1*S*,3*S*)-3-(2,2-dicloroetenil)-2,2-dimetilciclopropano-1-carboxilato de *rel*-(*R*)-ciano(4-fluoro-3-fenoxifenil)metilo e de (1*S*,3*R*)-3-(2,2-dicloroetenil)-2,2-dimetilciclopropano-1-carboxilato de *rel*-(*R*)-ciano(4-fluoro-3-fenoxifenil)metilo | - | 1820573-27-0 | Lact. Acute Tox. 2 Acute Tox. 2 STOT SE 1 Aquatic Acute 1 Aquatic Chronic 1 | H362 H330 H300 H370 (sistema nervoso) H400 H410 | GHS06 GHS08 GHS09 Dgr | H362 H330 H300 H370 (sistema nervoso) H410 |  | Por inalação: ATE = 0,081 mg/l (poeiras ou névoas) Por via oral: ATE = 11 mg/kg pc M = 1 000 000 M = 1 000 000 |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 607-255-00-2 | fluroxipir (ISO); ácido 4-amino-3,5-dicloro-6-fluoro-2-piridiloxiacético | — | 69377-81-7 | Aquatic Chronic 3 | H412 | — | H412 |  |  |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32020R1182) |  |  |  |  |  |  |  |  |  |  |
 | 607-256-00-8 | azoxistrobina (ISO); (*E*)-2-{2-[6-(2-cianofenoxi)pirimidin-4-iloxi]fenil}-3-metoxiacrilato de metilo | — | 131860-33-8 | Acute Tox. 3 Aquatic Acute 1 Aquatic Chronic 1 | H331 H400 H410 | GHS06 GHS09 Dgr | H331 H410 |  | Por inalação: ATE = 0,7 mg/l (poeiras ou névoas) M = 10 M = 10 |  |
@@ -2530,9 +2569,11 @@
 | 607-732-00-5 | ácido salicílico | 200-712-3 | 69-72-7 | Repr. 2 Acute Tox. 4 Eye Dam. 1 | H361d H302 H318 | GHS08 GHS07 GHS05 Dgr | H361d H302 H318 |  |  |  |
 | [▼M22](http://publications.europa.eu/resource/celex/32020R0217) |  |  |  |  |  |  |  |  |  |  |
 | 607-733-00-0 | ciflumetofena (ISO); (RS)-2-(4-terc-butilfenil)-2-ciano-3-oxo-3-(α,α,α-trifluoro-o-tolil)propionato de 2-metoxietilo | — | 400882-07-7 | Carc. 2 Skin Sens. 1A | H351 H317 | GHS08 GHS07 Wng | H351 H317 |  |  |  |
-| 607-734-00-6 | 2,2’,2’’,2’’’,2’’’’-(etano-1,2-di-ilnitrilo)penta-acetato de pentapotássio | 404-290-3 | 7216-95-7 | Acute Tox. 4 STOT RE 2 Eye Irrit. 2 | H332 H373 (inalação) H319 | GHS08 GHS07 [**►M30**](http://publications.europa.eu/resource/celex/32021R1962) Wng**◄** | H332 H373 (inalação) H319 |  | Por inalação: ATE = 1,5 mg/l (poeiras ou névoas) |  |
-| 607-735-00-1 | ácido N-carboximetiliminobis(etilenonitrilo)tetra-acético | 200-652-8 | 67-43-6 | Acute Tox. 4 STOT RE 2 Eye Irrit. 2 | H332 H373 (inalação) H319 | GHS08 GHS07 [**►M30**](http://publications.europa.eu/resource/celex/32021R1962) Wng**◄** | H332 H373 (inalação) H319 |  | Por inalação: ATE = 1,5 mg/l (poeiras ou névoas) |  |
-| 607-736-00-7 | (carboxilatometil)iminobis(etilenonitrilo)tetra-acetato de pentassódio | 205-391-3 | 140-01-2 | Acute Tox. 4 STOT RE 2 | H332 H373 (inalação) | GHS08 GHS07 [**►M30**](http://publications.europa.eu/resource/celex/32021R1962) Wng**◄** | H332 H373 (inalação) |  | Por inalação: ATE = 1,5 mg/l (poeiras ou névoas) |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 607-734-00-6 | 2,2’,2’’,2’’’,2’’’’-(etano-1,2-di-ilnitrilo)penta-acetato de pentapotássio | 404-290-3 | 7216-95-7 | Repr. 1B Acute Tox. 4 STOT RE 2 Eye Irrit. 2 | H360D H332 H373 (inalação) H319 | GHS08 GHS07 Dgr | H360D H332 H373 (inalação) H319 |  | Repr. 1B; H360D: C ≥ 3 % Por inalação: ATE = 1,5 mg/l (poeiras ou névoas) |  |
+| 607-735-00-1 | ácido *N*-carboximetiliminobis(etilenonitrilo)tetra-acético | 200-652-8 | 67-43-6 | Repr. 1B Acute Tox. 4 STOT RE 2 Eye Irrit. 2 | H360D H332 H373 (inalação) H319 | GHS08 GHS07 Dgr | H360D H332 H373 (inalação) H319 |  | Repr. 1B; H360D: C ≥ 3 % Por inalação: ATE = 1,5 mg/l (poeiras ou névoas) |  |
+| 607-736-00-7 | (carboxilatometil)iminobis(etilenonitrilo)tetra-acetato de pentassódio | 205-391-3 | 140-01-2 | Repr. 1B Acute Tox. 4 STOT RE 2 | H360D H332 H373 (inalação) | GHS08 GHS07 Dgr | H360D H332 H373 (inalação) |  | Repr. 1B; H360D: C ≥ 3 % Por inalação: ATE = 1,5 mg/l (poeiras ou névoas) |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32020R0217) |  |  |  |  |  |  |  |  |  |  |
 | 607-737-00-2 | ftalato de di-iso-hexilo | 276-090-2 | 71850-09-4 | Repr. 1B | H360FD | GHS08 Dgr | H360FD |  |  |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32020R1182) |  |  |  |  |  |  |  |  |  |  |
 | 607-738-00-8 | MCPA-tioetilo (ISO); (4-cloro-2-metilfenoxi)etanotioato de *S*-etilo; 4-cloro-*o*-toliloxitioacetato de *S*-etilo | 246-831-4 | 25319-90-8 | Acute Tox. 4 STOT RE. 2 Aquatic Acute 1 Aquatic Chronic 1 | H302 H373 (fígado) H400 H410 | GHS07 GHS08 GHS09 Wng | H302 H373 (fígado) H410 |  | Por via oral: ATE = 450 mg/kg pc M = 10 M = 10 |  |
@@ -2553,6 +2594,17 @@
 | 607-753-00-X | (3a*S*,5*S*,6*R*,7a*R*,7b*S*,9a*S*,10*R*,12a*S*,12b*S*)-10-[(2*S*,3*R*,4*R*,5*R*)-3,4-di-hidroxi-5,6-dimetil-heptan-2-il]-5,6-di-hidroxi-7a,9a-dimetil-hexadeca-hidro-3*H*-benzo[*c*]indeno[5,4-*e*]oxepin-3-ona; 24-epibrassinolida | — | 78821-43-9 | Aquatic Chronic 4 | H413 |  | H413 |  |  |  |
 | 607-754-00-5 | salicilato de benzilo | 204-262-9 | 118-58-1 | Skin Sens. 1B | H317 | GHS07 Wng | H317 |  |  |  |
 | 607-755-00-0 | carbonato de metilo e de (*RS*)-1-{1-etil-4-[4-mesil-3-(2-metoxietoxi)-*o*-toluoil]pirazol-5-iloxi}etilo; tolpiralato | — | 1101132-67-5 | Carc. 2 Repr. 2 STOT RE 2 Aquatic Acute 1 Aquatic Chronic 1 | H351 H361fd H373 (olhos) H400 H410 | GHS08 GHS09 Wng | H351 H361fd H373 (olhos) H410 |  | M = 10 M = 100 |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 607-756-00-6 | acrilato de *exo*-1,7,7-trimetilbiciclo[2.2.1]hept-2-ilo; acrilato de isobornilo | 227-561-6 | 5888-33-5 | Skin Sens. 1A | H317 | GHS07 Wng | H317 |  |  |  |
+| 607-757-00-1 | daminozida (ISO); ácido 4-(2,2-dimetil-hidrazino)-4-oxobutanoico; ácido *N*-dimetilaminossuccinâmico | 216-485-9 | 1596-84-5 | Carc. 2 | H351 | GHS08 Wng | H351 |  |  |  |
+| 607-758-00-7 | 4,4’-oxidi(benzenossulfono-hidrazida) | 201-286-1 | 80-51-3 | Self-react. D Aquatic Acute 1 Aquatic Chronic 1 | H242 H400 H410 | GHS02 GHS09 Dgr | H242 H410 |  | M = 1 M = 1 |  |
+| 607-759-00-2 | tolueno-4-sulfono-hidrazida | 216-407-3 | 1576-35-8 | Self-react. D | H242 | GHS02 Dgr | H242 |  |  |  |
+| 607-760-00-8 | acetato de 2-[*N*-etil-4-[(5-nitrotiazol-2-il)azo]-*m*-toluidino]etilo; C.I. Disperse Blue 124 | 239-203-6 | 15141-18-1 | Skin Sens. 1A | H317 | GHS07 Wng | H317 |  | Skin Sens. 1A; H317: C ≥ 0,001 % |  |
+| 607-761-00-3 | ácido perfluoro-heptanoico; ácido tridecafluoro-heptanoico | 206-798-9 | 375-85-9 | Repr. 1B STOT RE 1 | H360D H372 (fígado) | GHS08 Dgr | H360D H372 (fígado) |  |  |  |
+| 607-762-00-9 | *N*-(isopropoxicarbonil)-*L*-valil-(3*RS*)-3-(4-clorofenil)-*β*-alaninato de metilo; valifenalato | — | 283159-90-0 | Carc. 2 Aquatic Chronic 2 | H351 H411 | GHS08 GHS09 Wng | H351 H411 |  |  |  |
+| 607-763-00-4 | sais de sódio e de tris(2-hidroxietil)amónio do ácido 6-[C12-18-alquil-(ramificado, insaturado)-2,5-dioxopirrolidin-1-il]hexanoico | — | — | Repr. 1B Eye Irrit. 2 | H360FD H319 | GHS08 GHS07 Dgr | H360FD H319 |  |  |  |
+| 607-764-00-X | ácido 6-[(C10-C13)-alquil-(ramificado, insaturado)-2,5-dioxopirrolidin-1-il]hexanoico | — | 2156592-54-8 | Repr. 1B Eye Irrit. 2 | H360FD H319 | GHS08 GHS07 Dgr | H360FD H319 |  |  |  |
+| 607-765-00-5 | ácido 6-[C12-18-alquil-(ramificado, insaturado)-2,5-dioxopirrolidin-1-il]hexanoico | — | — | Repr. 1B | H360FD | GHS08 Dgr | H360FD |  |  |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 608-001-00-3 | acetonitrilo; cianometano | 200-835-2 | 75-05-8 | Flam. Liq. 2 Acute Tox. 4 * Acute Tox. 4 * Acute Tox. 4 * Eye Irrit. 2 | H225 H332 H312 H302 H319 | GHS02 GHS07 Dgr | H225 H332 H312 H302 H319 |  |  |  |
 | 608-002-00-9 | tricloroacetonitrilo | 208-885-7 | 545-06-2 | Acute Tox. 3 * Acute Tox. 3 * Acute Tox. 3 * Aquatic Chronic 2 | H331 H311 H301 H411 | GHS06 GHS09 Dgr | H331 H311 H301 H411 |  |  |  |
@@ -2585,7 +2637,9 @@
 | 608-029-00-6 | 1,2-di-hidro-6-hidroxi-4-metil-1-[3-(1-metiletoxi)propil]-2-oxo-3-piridinacarbonitrilo | 411-990-2 | 68612-94-2 | Skin Sens. 1 | H317 | GHS07 Wng | H317 |  |  |  |
 | 608-030-00-1 | *N*-acetil-*N*-[5-ciano-3-(2-dibutilamino-4-feniltiazol-5-ilmetileno)-4-metil-2,6-dioxo-1,2,3,6-tetra-hidropiridin-1-il]benzamida | 412-340-0 | 147741-93-3 | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  |  |  |
 | 608-031-00-7 | 2-benzil-2-metil-3-butenonitrilo | 407-870-4 | 97384-48-0 | Acute Tox. 4 * Aquatic Chronic 3 | H302 H412 | GHS07 Wng | H302 H412 |  |  |  |
-| 608-032-00-2 | acetamiprida (ISO); (*E*)-*N* ^1^-[(6-cloro-3-piridil)metil]-*N* ^2^-ciano-*N* ^1^-metilacetamidina | — | 135410-20-7 | Acute Tox. 4 * Aquatic Chronic 3 | H302 H412 | GHS07 Wng | H302 H412 |  |  |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 608-032-00-2 | acetamiprida (ISO); (1*E*)-*N*-[(6-cloropiridin-3-il)metil]-*N’*-ciano-*N*-metiletanimidamida; (*E*)-*N*1-[(6-cloro-3-piridil)metil]-*N*2-ciano-*N*1-metilacetamidina | — | 135410-20-7 160430-64-8 | Repr. 2 Acute Tox. 3 Aquatic Chronic 1 Aquatic Acute 1 | H361d H301 H410 H400 | GHS08 GHS06 GHS09 Dgr | H361d H301 H410 |  | Por via oral: ATE = 140 mg/kg pc M = 10 M = 10 |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 608-033-00-8 | *N*-butil-3-(2-cloro-4-nitrofenil-hidrazono)-1-ciano-2-metilprop-1-eno-1,3-dicarboximida | 407-970-8 | 75511-91-0 | Skin Sens. 1 Aquatic Chronic 3 | H317 H412 | GHS07 Wng | H317 H412 |  |  |  |
 | 608-034-00-3 | clorfenapir (ISO); 4-bromo-2-(4-clorofenil)-1-etoximetil-5-trifluorometilpirrolo-3-carbonitrilo | — | 122453-73-0 | Acute Tox. 3 * Acute Tox. 4 * Aquatic Acute 1 Aquatic Chronic 1 | H331 H302 H400 H410 | GHS06 GHS09 Dgr | H331 H302 H410 |  | M=100 |  |
 | 608-035-00-9 | (±)-α-[(2-acetil-5-metilfenil)amino]-2,6-diclorobenzenoacetonitrilo | 419-290-9 | — | Skin Sens. 1 Aquatic Chronic 4 | H317 H413 | GHS07 Wng | H317 H413 |  |  |  |
@@ -2672,8 +2726,9 @@
 | 609-040-00-9 | nitrofena (ISO); éter 2,4-diclorofenílico e 4-nitrofenílico | 217-406-0 | 1836-75-5 | Carc. 1B Repr. 1B Acute Tox. 4 * Aquatic Acute 1 Aquatic Chronic 1 | H350 H360D *** H302 H400 H410 | GHS08 GHS07 GHS09 Dgr | H350 H360D *** H302 H410 |  |  |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32020R1182) |  |  |  |  |  |  |  |  |  |  |
 | 609-041-00-4 | 2,4-dinitrofenol | 200-087-7 | 51-28-5 | Acute Tox. 3 * Acute Tox. 3 Acute Tox. 2 STOT RE 1 Aquatic Acute 1 | H331 H311 H300 H372 H400 | GHS06 GHS08 GHS09 Dgr | H331 H311 H300 H372 H400 |  | Por via cutânea: ATE = 300 mg/kg pc Por via oral: ATE = 30 mg/kg pc |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 609-042-00-X | pendimetalina (ISO); *N*-(1-etilpropil)-2,6-dinitro-3,4-xilideno | 254-938-2 | 40487-42-1 | Repr. 2 Aquatic Acute 1 Aquatic Chronic 1 | H361d H400 H410 | GHS08 GSH09 Wng | H361d H410 |  | M = 100 M = 10 |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
-| 609-042-00-X | pendimetalina (ISO); *N*-(1-etilpropil)-2,6-dinitro-3,4-xilidina | 254-938-2 | 40487-42-1 | Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H317 H400 H410 | GHS07 GHS09 Wng | H317 H410 |  |  |  |
 | 609-043-00-5 | quintozeno (ISO); pentacloronitrobenzeno | 201-435-0 | 82-68-8 | Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H317 H400 H410 | GHS07 GHS09 Wng | H317 H410 |  |  |  |
 | 609-044-00-0 | tecnazeno (ISO); 1,2,4,5-tetracloro-3-nitrobenzeno | 204-178-2 | 117-18-0 | Acute Tox. 4 * Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H302 H317 H400 H410 | GHS07 GHS09 Wng | H302 H317 H410 |  |  |  |
 | 609-045-00-6 | mistura reacional de: carbonato de 4,6-dinitro-2-(3-octil)fenilo e de metilo; e carbonato de 4,6-dinitro-2-(4-octil)fenilo e de metilo; dinoctão-6 | — | 8069-76-9 | Acute Tox. 4 * Aquatic Acute 1 Aquatic Chronic 1 | H302 H400 H410 | GHS07 GHS09 Wng | H302 H410 |  |  |  |
@@ -3207,7 +3262,9 @@
 | 613-009-00-5 | 2,4,6-tricloro-1,3,5-triazina; cloreto cianúrico | 203-614-9 | 108-77-0 | Acute Tox. 2 * Acute Tox. 4 * Skin Corr. 1B Skin Sens. 1 | H330 H302 H314 H317 | GHS06 GHS05 Dgr | H330 H302 H314 H317 | EUH014 | STOT SE 3; H335: C ≥ 5% |  |
 | 613-010-00-0 | ametrina (ISO); *N*-etil-*N*'-isopropil-6-(metiltio)-1,3,5-triazina-2,4-diamina | 212-634-7 | 834-12-8 | Acute Tox. 4 * Aquatic Acute 1 Aquatic Chronic 1 | H302 H400 H410 | GHS07 GHS09 Wng | H302 H410 |  | M = 100 |  |
 | 613-011-00-6 | amitrole (ISO); 1,2,4-triazol-3-ilamina | 200-521-5 | 61-82-5 | Repr. 2 STOT RE 2 * Aquatic Chronic 2 | H361d *** H373 ** H411 | GHS08 GHS09 Wng | H361d *** H373 ** H411 |  |  |  |
-| 613-012-00-1 | bentazona (ISO); 2,2-dióxido de 3-isopropil-2,1,3-benzotiadiazin-4-ona | 246-585-8 | 25057-89-0 | Acute Tox. 4 * Eye Irrit. 2 Skin Sens. 1 Aquatic Chronic 3 | H302 H319 H317 H412 | GHS07 Wng | H302 H319 H317 H412 |  |  |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 613-012-00-1 | bentazona (ISO); 2,2-dióxido de 3-isopropil-2,1,3-benzotiadiazin-4-ona | 246-585-8 | 25057-89-0 | Repr. 2 Acute Tox. 4 Eye Irrit. 2 Skin Sens. 1 | H361d H302 H319 H317 | GHS08 GHS07 Wng | H361d H302 H319 H317 |  | Por via oral: ATE = 1 600 mg/kg pc |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 613-013-00-7 | cianazina (ISO); 2-(4-cloro-6-etilamino-1,3,5-triazin-2-ilamino)-2-metilpropionitrilo | 244-544-9 | 21725-46-2 | Acute Tox. 4 * Aquatic Acute 1 Aquatic Chronic 1 | H302 H400 H410 | GHS07 GHS09 Wng | H302 H410 |  |  |  |
 | 613-014-00-2 | etoxiquina (ISO); 6-etoxi-1,2-di-hidro-2,2,4-trimetilquinolina | 202-075-7 | 91-53-2 | Acute Tox. 4* | H302 | GHS07 Wng | H302 |  |  |  |
 | 613-015-00-8 | fenazaflor (ISO); 5,6-dicloro-2-trifluorometilbenzimidazole-1-carboxilato de fenilo | 238-134-9 | 14255-88-0 | Acute Tox. 4* Acute Tox. 4* Aquatic Acute 1 Aquatic Chronic 1 | H312 H302 H400 H410 | GHS07 GHS09 Wng | H312 H302 H410 |  |  |  |
@@ -3578,6 +3635,12 @@
 | 613-338-00-4 | azametifos (ISO); tiofosfato de *S*-[(6-cloro-2-oxo-oxazolo[4,5-*b*]piridin-3(2*H*)-il)metilo] e de *O*,*O*-dimetilo | 252-626-0 | 35575-96-3 | Carc. 2 Acute Tox. 3 Acute Tox. 4 STOT SE 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H351 H331 H302 H370 (sistema nervoso) H317 H400 H410 | GHS06 GHS08 GHS09 Dgr | H351 H331 H302 H370 (sistema nervoso) H317 H410 |  | Por inalação: ATE = 0,5 mg/l (poeiras ou névoas); Por via oral: ATE = 500 mg/kg pc; M = 1 000 M = 1 000 |  |
 | 613-339-00-X | 3-metilpirazole | 215-925-7 | 1453-58-3 | Repr. 1B Acute Tox. 4 STOT RE 2 Skin Corr. 1 Eye Dam. 1 | H360D H302 H373 (pulmões) H314 H318 | GHS08 GHS07 GHS05 Dgr | H360D H302 H373 (pulmões) H314 |  | Por via oral: ATE = 500 mg/kg pc |  |
 | 613-340-00-5 | clomazona (ISO); 2-(2-clorobenzil)-4,4-dimetil-1,2-oxazolidin-3-ona | — | 81777-89-1 | Acute Tox. 4 Acute Tox. 4 Aquatic Acute 1 Aquatic Chronic 1 | H332 H302 H400 H410 | GHS07 GHS09 Wng | H332 H302 H410 |  | Por inalação: ATE = 4,85 mg/l (poeiras ou névoas); Por via oral: ATE = 768 mg/kg pc; M = 1 M = 1 |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 613-341-00-0 | clofentezina (ISO); 3,6-bis(*o*-clorofenil)-1,2,4,5-tetrazina | 277-728-2 | 74115-24-5 | Aquatic Chronic 1 | H410 | GHS09 Wng | H410 |  | M = 1 |  |
+| 613-342-00-6 | teofilina; 1,3-dimetil-3,7-di-hidro-1*H*-purina-2,6-diona | 200-385-7 | 58-55-9 | Repr. 1B | H360D | GHS08 Dgr | H360D |  |  |  |
+| 613-343-00-1 | piridalil (ISO); éter 2,6-dicloro-4-(3,3-dicloroaliloxi)fenil-3-[5-(trifluorometil)-2-piridiloxi]propílico | - | 179101-81-6 | Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H317 H400 H410 | GHS07 GHS09 Wng | H317 H410 |  | M = 1 000 M = 100 |  |
+| 613-344-00-7 | 1-óxido de piridina-2-tiol, sal de sódio; piritiona-sódio; piritiona sódica | 223-296-5; 240-062-8 | 3811-73-2; 15922-78-8 | Acute Tox. 3 Acute Tox. 3 Acute Tox. 4 STOT RE 1 Skin Irrit. 2 Eye Irrit. 2 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 2 | H331 H311 H302 H372 (sistema nervoso) H315 H319 H317 H400 H411 | GHS06 GHS08 GHS09 Dgr | H331 H311 H302 H372 (sistema nervoso) H315 H319 H317 H410 | EUH070 | Por inalação: ATE = 0,5 mg/l (poeiras ou névoas) Por via cutânea: ATE = 790 mg/kg pc Por via oral: ATE = 500 mg/kg pc M = 100 |  |
+| 613-345-00-2 | 1,3,5-triazina-2,4,6-triamina; melamina | 203-615-4 | 108-78-1 | Carc. 2 STOT RE 2 | H351 H373 (trato urinário) | GHS08 Wng | H351 H373 (trato urinário) |  |  |  |
 | [▼M18](http://publications.europa.eu/resource/celex/32018R1480) |  |  |  |  |  |  |  |  |  |  |
 | 614-001-00-4 | nicotina (ISO); 3-[(2S)-1-metilpirrolidin-2-il]piridina | 200-193-3 | 54-11-5 | Acute Tox. 2 Acute Tox. 2 Acute Tox. 2 Aquatic Chronic 2 | H330 H310 H300 H411 | GHS06 GHS09 Dgr | H330 H310 H300 H411 |  | Por via inalatória: ATE = 0,19 mg/l (poeiras ou névoas) Por via cutânea: ATE = 70 mg/kg pc Por via oral: ATE = 5 mg/kg pc |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
@@ -3618,7 +3681,8 @@
 | 615-004-00-3 | sais de ácido tiociânico, com exceção dos expressamente referidos no presente anexo | — | — | Acute Tox. 4 * Acute Tox. 4 * Acute Tox. 4 * Aquatic Chronic 3 | H332 H312 H302 H412 | GHS07 Wng | H332 H312 H302 H412 | EUH032 |  | A |
 | 615-005-00-9 | diisocianato de 4,4'-metilenodifenilo; 4,4'-diisocianato de difenilmetano; [1] diisocianato de 2,2'-metilenodifenilo; 2,2'-diisocianato de difenilmetano; [2] isocianato de *o*-(*p*-isocianatobenzil)fenilo; 2,4'-diisocianato de difenilmetano; [3] diisocianato de metilenodifenilo [4] | 202-966-0 [1] 219-799-4 [2] 227-534-9 [3] 247-714-0 [4] | 101-68-8 [1] 2536-05-2 [2] 5873-54-1 [3] 26447-40-5 [4] | Carc. 2 Acute Tox. 4 * STOT RE 2 * Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 Resp. Sens. 1 Skin Sens. 1 | H351 H332 H373** H319 H335 H315 H334 H317 | GHS08 GHS07 Dgr | H351 H332 H373** H319 H335 H315 H334 H317 |  | Eye Irrit. 2; H319: C ≥ 5 % Skin Irrit. 2; H315: C ≥ 5 % Resp. Sens. 1; H334: C ≥ 0,1 % STOT SE 3; H335: C ≥ 5 % | C2 |
 | 615-006-00-4 | diisocianato de 2-metil-*m*-fenileno; 2,4-diisocianato de tolueno; [1] diisocianato de 4-metil-*m*-fenileno; 2,6-diisocianato de tolueno; [2] diisocianato de *m*-tolilideno; diisocianato de tolueno [3] | 202-039-0 [1] 209-544-5 [2] 247-722-4 [3] | 91-08-7 [1] 584-84-9 [2] 26471-62-5 [3] | Carc. 2 Acute Tox. 2 * Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 Resp. Sens. 1 Skin Sens. 1 Aquatic Chronic 3 | H351 H330 H319 H335 H315 H334 H317 H412 | GHS06 GHS08 Dgr | H351 H330 H319 H335 H315 H334 H317 H412 |  | Resp. Sens. 1; H334: C ≥ 0,1 % | C |
-| 615-007-00-X | diisocianato de 1,5-naftileno | 221-641-4 | 3173-72-6 | Acute Tox. 4 * Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 Resp. Sens. 1 Aquatic Chronic 3 | H332 H319 H335 H315 H334 H412 | GHS08 GHS07 Dgr | H332 H319 H335 H315 H334 H412 |  |  |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) ————— |  |  |  |  |  |  |  |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 615-008-00-5 | isocianato de 3-isocianatometil-3,5,5-trimetilciclo-hexilo; diisocianato de isoforona | 223-861-6 | 4098-71-9 | Acute Tox. 3 * Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 Resp. Sens. 1 Skin Sens. 1 Aquatic Chronic 2 | H331 H319 H335 H315 H334 H317 H411 | GHS06 GHS08 GHS09 Dgr | H331 H319 H335 H315 H334 H317 H411 |  | * Resp. Sens. 1; H334: C ≥0,5 % Skin Sens.1; H317: C ≥0,5 % | 2 |
 | 615-009-00-0 | bis(ciclo-hexilisocianato) de 4,4'-metileno; 4,4'-diisocianato de diciclo-hexilmetano | 225-863-2 | 5124-30-1 | Acute Tox. 3 * Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 Resp. Sens. 1 Skin Sens. 1 | H331 H319 H335 H315 H334 H317 | GHS06 GHS08 Dgr | H331 H319 H335 H315 H334 H317 |  | * Resp. Sens. 1; H334: C ≥0,5 % Skin Sens. 1; H317: C ≥0,5 % | 2 |
 | 615-010-00-6 | 1,6-diisocianato de 2,2,4-trimetil-hexametileno; [1] 1,6-diisocianato de 2,4,4-trimetil-hexametileno [2] | 241-001-8 [1] 239-714-4 [2] | 16938-22-0 [1] 15646-96-5 [2] | Acute Tox. 3 * Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 Resp. Sens. 1 | H331 H319 H335 H315 H334 | GHS06 GHS08 Dgr | H331 H319 H335 H315 H334 |  | * Resp. Sens. 1; H334: C ≥0,5 % Skin Sens. 1; H317: C ≥0,5 % | C2 |
@@ -3654,6 +3718,13 @@
 | 615-039-00-4 | produto da reação de diisocianato de difenilmetano, diisocianato de tolueno (mistura de isómeros constituída por 65 % de 2,4-diisocianato e 35 % de 2,6-diisocianato), octilamina, oleilamina e 4-etoxianilina (relação molar: 3,88:1:6,38:0,47:2,91) | 430-970-4 | — | Aquatic Chronic 4 | H413 | — | H413 |  |  |  |
 | 615-044-00-1 | isocianato de 4-clorofenilo | 203-176-9 | 104-12-1 | Acute Tox. 2 * Acute Tox. 4 * STOT SE 3 Skin Irrit. 2 Eye Dam. 1 Resp. Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H330 H302 H335 H315 H318 H334 H400 H410 | GHS06 GHS05 GHS08 GHS09 Dgr | H330 H302 H335 H315 H318 H334 H410 |  |  |  |
 | 615-045-00-7 | 4,4'-metilenobis(isocianato de 3-cloro-2,6-dietilfenilo) | 420-530-1 | — | Resp. Sens. 1 Skin Sens. 1 Aquatic Chronic 4 | H334 H317 H413 | GHS08 Dgr | H334 H317 H413 |  |  |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 615-046-00-2 | 1,3-bis(1-isocianato-1-metiletil)benzeno; [*m*-TMXDI] | 220-474-4 | 2778-42-9 | Resp. Sens. 1 Skin Sens. 1A | H334 H317 | GHS08 Dgr | H334 H317 |  |  |  |
+| 615-047-00-8 | 1,3-bis(isocianatometil)benzeno; [*m*-XDI] | 222-852-4 | 3634-83-1 | Resp. Sens. 1 Skin Sens. 1A | H334 H317 | GHS08 Dgr | H334 H317 |  | Skin Sens. 1A; H317: C ≥ 0,001 % |  |
+| 615-048-00-3 | di-isocianato de 2,4,6-tri-isopropil-*m*-fenileno | 218-485-4 | 2162-73-4 | Resp. Sens. 1 Skin Sens. 1 | H334 H317 | GHS08 Dgr | H334 H317 |  |  |  |
+| 615-049-00-9 | di-isocianato de 1,5-naftileno [contendo < 0,1 % (m/m) de partículas de diâmetro aerodinâmico inferior a 50 μm] | 221-641-4 | 3173-72-6 | STOT SE 3 Skin Irrit. 2 Eye Irrit. 2 Resp. Sens. 1 Skin Sens. 1A Aquatic Chronic 3 | H335 H315 H319 H334 H317 H412 | GHS07 GHS08 Dgr | H335 H315 H319 H334 H317 H412 |  |  |  |
+| 615-050-00-4 | di-isocianato de 1,5-naftileno [contendo ≥ 0,1 % (m/m) de partículas de diâmetro aerodinâmico inferior a 50 μm] | 221-641-4 | 3173-72-6 | Acute Tox. 2 STOT SE 3 Skin Irrit. 2 Eye Irrit. 2 Resp. Sens. 1 Skin Sens. 1A Aquatic Chronic 3 | H330 H335 H315 H319 H334 H317 H412 | GHS06 GHS08 Dgr | H330 H335 H315 H319 H334 H317 H412 |  | Por inalação: ATE = 0,27 mg/l (poeiras ou névoas) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 616-001-00-X | *N*,*N*-dimetilformamida; dimetilformamida | 200-679-5 | 68-12-2 | Repr. 1B Acute Tox. 4 * Acute Tox. 4 * Eye Irrit. 2 | H360D *** H332 H312 H319 | GHS08 GHS07 Dgr | H360D *** H332 H312 H319 |  |  |  |
 | 616-002-00-5 | 2-fluoroacetamida | 211-363-1 | 640-19-7 | Acute Tox. 2 * Acute Tox. 3 * | H300 H311 | GHS06 Dgr | H300 H311 |  |  |  |
 | 616-003-00-0 | acrilamida; prop-2-enamida | 201-173-7 | 79-06-1 | Carc. 1B Muta. 1B Repr. 2 Acute Tox. 3 * STOT RE 1 Acute Tox. 4 * Acute Tox. 4 * Eye Irrit. 2 Skin Irrit. 2 Skin Sens. 1 | H350 H340 H361f *** H301 H372 ** H332 H312 H319 H315 H317 | GHS06 GHS08 Dgr | H350 H340 H361f *** H301 H372 ** H332 H312 H319 H315 H317 |  |  | D |
@@ -3833,7 +3904,9 @@
 | 616-161-00-0 | 2,4-dicloro-5-hidroxiacetanilida | 429-110-0 | 67669-19-6 | Aquatic Chronic 3 | H412 | — | H412 |  |  |  |
 | 616-162-00-6 | monoisopropanolamida do ácido isoesteárico | 431-540-9 | — | Skin Irrit. 2 Aquatic Chronic 2 | H315 H411 | GHS07 GHS09 Wng | H315 H411 |  |  |  |
 | 616-163-00-1 | 4,4'-metilenobis[*N*-(4-clorofenil)-3-hidroxinaftaleno-2-carboxamida] | 430-350-3 | 192463-88-0 | Aquatic Chronic 4 | H413 | — | H413 |  |  |  |
-| 616-164-00-7 | dimoxistrobina (ISO); (*E*)-2-(metoxiimino)-*N*-metil-2-[α-(2,5-xililoxi)-*o*-tolil]acetamida | — | 149961-52-4 | Carc. 2 Repr. 2 Acute Tox. 4 * Aquatic Acute 1 Aquatic Chronic 1 | H351 H361d*** H332 H400 H410 | GHS08 GHS07 GHS09 Wng | H351 H361d*** H332 H410 |  | M=10 |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 616-164-00-7 | dimoxistrobina (ISO); (2*E*)-2-{2-[(2,5-dimetilfenoxi)metil]fenil}-2-(metoxi-imino)-*N*-metilacetamida; (*E*)-2-(metoxi-imino)-*N*-metil-2-[*α*-(2,5-xililoxi)-*o*-tolil]acetamida |  | 149961-52-4 | Carc. 2 Repr. 2 Acute Tox. 4 Aquatic Acute 1 Aquatic Chronic 1 | H351 H361d H332 H400 H410 | GHS08 GHS07 GHS09 Wng | H351 H361d H332 H410 |  | Por inalação: ATE = 1,3 mg/l (poeiras ou névoas) M = 100 M = 100 |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 616-165-00-2 | beflubutamida (ISO); (*RS*)-*N*-benzil-2-(α, α,α,4-tetrafluoro-*m*-toliloxi)butiramida | — | 113614-08-7 | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  | M=100 |  |
 | 616-166-00-8 | ciazofamida (ISO); 4-cloro-2-ciano-*N*,*N*-dimetil-5-*p*-tolilimidazol-1-sulfonamida | — | 120116-88-3 | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  | M=10 |  |
 | 616-167-00-3 | *N*,*N*-dibutil(2,5-di-hidro-5-tioxo-1*H*-tetrazol-1-il)acetamida | 418-290-6 | 168612-06-4 | Eye Irrit. 2 Skin Sens. 1 | H319 H317 | GHS07 Wng | H319 H317 |  |  |  |
@@ -3908,6 +3981,11 @@
 | [▼M29](http://publications.europa.eu/resource/celex/32021R0849) |  |  |  |  |  |  |  |  |  |  |
 | 616-234-00-7 | *N*-metoxi-*N*-[1-metil-2-(2,4,6-triclorofenil)-etil]-3-(difluorometil)-1-metilpirazolo-4-carboxamida; pidiflumetofena | — | 1228284-64-7 | Carc. 2 Repr. 2 Aquatic Acute 1 Aquatic Chronic 1 | H351 H361f H400 H410 | GHS08 GHS09 Wng | H351 H361f H410 |  | M = 1 M = 1 |  |
 | 616-235-00-2 | *N*-{2-[[1,1’-bi(ciclopropil)]-2-il]fenil}-3-(difluorometil)-1-metil-1*H*-pirazolo-4-carboxamida; sedaxano | — | 874967-67-6 | Carc. 2 Aquatic Acute 1 Aquatic Chronic 2 | H351 H400 H411 | GHS08 GHS09 Wng | H351 H410 |  | M = 1 |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 616-237-00-3 | fluopicolida (ISO); 2,6-dicloro-*N*-[3-cloro-5-(trifluorometil)-2-piridilmetil]benzamida | — | 239110-15-7 | Repr. 2 | H361d | GHS08 Wng | H361d |  |  |  |
+| 616-238-00-9 | triamida *N*-(2-nitrofenil)fosfórica | 477-690-9 | 874819-71-3 | Repr. 1B STOT RE 2 | H360Fd H373 (rins) | GHS08 Dgr | H360Fd H373 (rins) |  |  |  |
+| 616-239-00-4 | *N*-(5-cloro-2-isopropilbenzil)-*N*-(ciclopropil)-3-(difluorometil)-5-fluoro-1-metil-1*H*-pirazolo-4-carboxamida; isofluciprame | - | 1255734-28-1 | Repr. 2 Acute Tox. 4 Skin Sens. 1B Aquatic Acute 1 Aquatic Chronic 1 | H361f H332 H317 H400 H410 | GHS08 GHS07 GHS09 Wng | H361f H332 H317 H410 |  | Por inalação: ATE = 2,2 mg/l (poeiras ou névoas) M = 10 M = 1 |  |
+| 616-240-00-X | mistura reacional de 3-(difluorometil)-1-metil-*N*-[(1*RS*,4*SR*,9*RS*)-1,2,3,4-tetra-hidro-9-isopropil-1,4-metanonaftalen-5-il]pirazole-4-carboxamida e de 3-(difluorometil)-1-metil-*N*-[(1*RS*,4*SR*,9*SR*)-1,2,3,4-tetra-hidro-9-isopropil-1,4-metanonaftalen-5-il]pirazole-4-carboxamida [teor relativo ≥ 78 % de isómeros *sin* e ≤ 15 % de isómeros *anti*]; isopirasame | - | 881685-58-1 | Carc. 2 Repr. 1B Skin Sens. 1B Aquatic Acute 1 Aquatic Chronic 1 | H351 H360D H317 H400 H410 | GHS08 GHS07 GHS09 Dgr | H351 H360D H317 H410 |  | Repr. 1B; H360D: C ≥ 3 % M = 10 M = 10 |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 617-001-00-2 | peróxido de di-*terc*-butilo | 203-733-6 | 110-05-4 | Org. Perox. E Flam. Liq. 2 Muta. 2 | H242 H225 H341 | GHS02 GHS08 Dgr | H242 H225 H341 |  |  |  |
 | 617-002-00-8 | hidroperóxido de α, α-dimetilbenzilo; hidroperóxido de cumeno | 201-254-7 | 80-15-9 | Org. Perox. E Acute Tox. 3 * Acute Tox. 4 * Acute Tox. 4 * STOT RE 2 * Skin Corr. 1B Aquatic Chronic 2 | H242 H331 H312 H302 H373 ** H314 H411 | GHS02 GHS06 GHS08 GHS05 GHS09 Dgr | H242 H331 H312 H302 H373 ** H314 H411 |  | Skin Corr. 1B; H314: C ≥ 10% Skin Irrit. 2; H315: 3% ≤ C < 10% Eye Dam. 1; H318: 3% ≤ C < 10% Eye Irrit. 2; H319: 1% ≤ C < 3% STOT SE 3; H335: C < 10% |  |
@@ -4692,4 +4770,6 @@
 | 650-056-00-0 | dibutilbis(pentano-2,4-dionato-O,O’)estanho | 245-152-0 | 22673-19-4 | Repr. 1B STOT RE 1 | H360FD H372 (sistema imunitário) | GHS08 Dgr | H360FD H372 (sistema imunitário). |  |  |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32020R1182) |  |  |  |  |  |  |  |  |  |  |
 | 650-057-00-6 | extrato de amargoseira [óleo de sementes sem casca de *Azadirachta indica* prensadas a frio, obtido por extração com dióxido de carbono supercrítico] | 283-644-7 | 84696-25-3 | Aquatic Chronic 3 | H412 |  | H412 |  |  |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
+| 650-058-00-1 | amargosa, extrato [dos grãos de *Azadirachta indica* por extração com água, seguida de tratamento com solventes orgânicos] | 283-644-7 | 84696-25-3 | Repr. 2 Skin Sens. 1 Aquatic Chronic 1 | H361d H317 H410 | GHS08 GHS07 GHS09 Wng | H361d H317 H410 |  | M = 10 |  |
 | (^*1^) Os valores ATE da exposição pelas vias dérmica e oral são expressos em mg/kg pc, que significa miligramas por quilograma de peso corporal. [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |

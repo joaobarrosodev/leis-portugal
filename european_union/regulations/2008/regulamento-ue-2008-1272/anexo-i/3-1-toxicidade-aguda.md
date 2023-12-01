@@ -18,7 +18,7 @@
 | Ver: | Nota a) Nota b) |  |  |  |
 | Cutânea (mg/kg de peso corporal) | ATE ≤ 50 | 50 < ATE ≤ 200 | 200 < ATE ≤ 1 000 | 1 000 < ATE ≤ 2 000 |
 | Ver: | Nota a) Nota b) |  |  |  |
-| Gás (ppmV [(^1^)](http://publications.europa.eu/resource/cellar/3ebb37ee-2bd1-11ee-95a2-01aa75ed71a1.0019.02/DOC_1#E0026)) | ATE ≤ 100 | 100 < ATE ≤ 500 | 500 < ATE ≤ 2 500 | 2 500 < ATE ≤ 20 000 |
+| Gás (ppmV [(^1^)](http://publications.europa.eu/resource/cellar/c6b6a31d-8359-11ee-99ba-01aa75ed71a1.0017.02/DOC_2#E0026)) | ATE ≤ 100 | 100 < ATE ≤ 500 | 500 < ATE ≤ 2 500 | 2 500 < ATE ≤ 20 000 |
 | Ver: | Nota a) Nota b) Nota c) |  |  |  |
 | Vapor (mg/l) | ATE ≤ 0,5 | 0,5 < ATE ≤ 2,0 | 2,0 < ATE ≤ 10,0 | 10,0 < ATE ≤ 20,0 |
 | Ver: | Nota a) Nota b) Nota c) Nota d) |  |  |  |
@@ -104,7 +104,7 @@ em que:
 
 3.1.3.6.2.1 Quando não existir uma ATE para um dado ingrediente da mistura, mas estiverem disponíveis informações, como as enumeradas abaixo, que permitam obter um valor de conversão derivado conforme estabelecido, nomeadamente, no Quadro 3.1.2, deve aplicar-se a fórmula indicada no ponto 3.1.3.6.1.
 
-a) Fazer uma extrapolação entre as estimativas da toxicidade aguda por vira oral, cutânea e inalatória ([^12^](http://publications.europa.eu/resource/cellar/3ebb37ee-2bd1-11ee-95a2-01aa75ed71a1.0019.02/DOC_1#E0027)). Essa avaliação poderia exigir dados farmacodinâmicos e farmacocinéticos adequados;
+a) Fazer uma extrapolação entre as estimativas da toxicidade aguda por vira oral, cutânea e inalatória ([^12^](http://publications.europa.eu/resource/cellar/c6b6a31d-8359-11ee-99ba-01aa75ed71a1.0017.02/DOC_2#E0027)). Essa avaliação poderia exigir dados farmacodinâmicos e farmacocinéticos adequados;
 
 b) Avaliar os dados da exposição humana que indiquem efeitos tóxicos mas não forneçam dados sobre a dose letal;
 
@@ -150,6 +150,6 @@ Estes valores foram concebidos para serem utilizados no cálculo da ATE para efe
 
 Se, para além da classificação da toxicidade por via inalatória, existirem dados que indiquem que o mecanismo de toxicidade é a corrosividade, a substância ou mistura deve também ser rotulada como EUH071: *«corrosiva para as vias respiratórias»* — ver conselhos em 3.1.2.3.3. Para além do pictograma próprio da toxicidade aguda, pode adicionar-se um pictograma da corrosividade (utilizado para a corrosividade cutânea e ocular), juntamente com a advertência «corrosivo para as vias respiratórias».
 
-Caso se utilize numa mistura um ingrediente para o qual não existam informações utilizáveis, com uma concentração de, no mínimo, 1 %, a mistura deverá ser rotulada com a seguinte frase suplementar «*x por cento da mistura consiste em ingrediente(s) de toxicidade desconhecida»* — ver conselho em 3.1.3.6.2.2.
+Caso se utilize numa mistura um ingrediente para o qual não existam informações utilizáveis, com uma concentração de, no mínimo, 1 %, a mistura deverá ser rotulada com a seguinte frase suplementar « *x por cento da mistura consiste em ingrediente(s) de toxicidade desconhecida»* — ver conselho em 3.1.3.6.2.2.
 
 3.1.4.2 As advertências de perigo de toxicidade aguda diferenciam o perigo com base na via de exposição. A comunicação da classificação da toxicidade aguda deveria refletir igualmente esta diferenciação. Se uma substância ou mistura for classificada em mais do que uma via de exposição, então todas as classificações pertinentes devem ser comunicadas na ficha de dados de segurança especificada no anexo II do Regulamento (CE) N.º 1907/2006, assim como os elementos pertinentes de comunicação dos perigos incluídos no rótulo, tal como definido no ponto 3.1.3.2. Se a menção «x por cento da mistura consiste em ingrediente(s) de toxicidade aguda desconhecida» for comunicada, tal como estabelecido no ponto 3.1.3.6.2.2, então, nas informações prestadas na ficha de dados de segurança também pode ser diferenciada com base na via de exposição. Por exemplo, «x por cento da mistura consiste em ingrediente(s) de toxicidade oral aguda desconhecida» e «x por cento da mistura consiste em ingrediente(s) de toxicidade cutânea aguda desconhecida.»

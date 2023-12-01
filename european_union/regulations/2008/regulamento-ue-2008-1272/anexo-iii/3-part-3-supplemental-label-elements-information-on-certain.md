@@ -1,4 +1,4 @@
-### 3. Part 3: supplemental label elements/information on certain [►M2](http://publications.europa.eu/resource/celex/32011R0286) —————◄ mixtures
+### 3. Part 3: supplemental label elements/information on certain [►M2](http://publications.europa.eu/resource/celex/32011R0286) substances and ◄ mixtures
 
 | EUH 201/ 201A | Língua |  |
 | --- | --- | --- |
@@ -293,7 +293,7 @@
 | EUH211 | Língua |  |
 | --- | --- | --- |
 |  | BG | Внимание! При пулверизация могат да се образуват опасни респирабилни капки. Не вдишвайте пулверизираната струя или мъгла. |
-|  | ES | ¡Atención! Al rociar pueden formarse gotas respirables peligrosas. No respirar el aerosol. |
+|  | ES | [**►C7**](http://publications.europa.eu/resource/celex/32020R0217R%2806%29) ¡Atención! Al rociar pueden formarse gotas respirables peligrosas. No respirar el aerosol o la niebla.**◄** |
 |  | CS | Pozor! Při postřiku se mohou vytvářet nebezpečné respirabilní kapičky. Nevdechujte aerosoly nebo mlhu. |
 |  | DA | Advarsel! Der kan danne sig farlige respirable dråber, når der sprayes. Undgå indånding af spray eller tåge. |
 |  | DE | Achtung! Beim Sprühen können gefährliche lungengängige Tröpfchen entstehen. Aerosol oder Nebel nicht einatmen. |
@@ -311,7 +311,7 @@
 |  | NL | Let op! Bij verneveling kunnen gevaarlijke inhaleerbare druppels worden gevormd. Spuitnevel niet inademen. |
 |  | PL | Uwaga! W przypadku rozpylania mogą się tworzyć niebezpieczne respirabilne kropelki. Nie wdychać rozpylonej cieczy lub mgły. |
 |  | PT | Atenção! Podem formar-se gotículas inaláveis perigosas ao pulverizar. Não respirar a pulverização ou névoas. |
-|  | RO | Avertizare! Se pot forma picături respirabile periculoase la pulverizare. Nu respirați prin pulverizare sau ceață. |
+|  | RO | [**►C7**](http://publications.europa.eu/resource/celex/32020R0217R%2806%29) Atenție! La pulverizare, se pot forma picături respirabile periculoase. Nu inspirați vaporii, ceața sau aerosolii.**◄** |
 |  | SK | Pozor! Pri rozprašovaní sa môžu vytvárať nebezpečné respirabilné kvapôčky. Nevdychujte aerosóly ani hmlu. |
 |  | SL | Pozor! Pri razprševanju lahko nastanejo nevarne vdihljive kapljice. Ne vdihavajte razpršila ali meglic. |
 |  | FI | Varoitus! Vaarallisia keuhkorakkuloihin kulkeutuvia pisaroita saattaa muodostua suihkutuksen yhteydessä. Älä hengitä suihketta tai sumua. |
