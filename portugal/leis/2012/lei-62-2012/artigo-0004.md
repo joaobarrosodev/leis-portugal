@@ -29,3 +29,5 @@ a) A promoção e o acompanhamento do procedimento a que se refere o n.º 1 do a
 b) A gestão do sistema de informação a que se refere o n.º 4 do artigo anterior.
 
 7 - A autorização para a prática de atos de gestão operacional a que se referem os n.os 4 e 5 é conferida por despacho dos membros do Governo responsáveis pelas áreas da agricultura e das florestas.
+
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 49/2023 - Diário da República n.º 164/2023, Série I de 2023-08-24](https://diariodarepublica.pt/dr/detalhe/lei/49-2023-220280193), em vigor a partir de 2023-12-01

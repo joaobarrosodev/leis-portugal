@@ -11,3 +11,5 @@ b) Pertencentes a entidades privadas.
 3 - A bolsa de terras assenta nos princípios da universalidade e da voluntariedade.
 
 4 - Para efeitos do disposto nos n.os 1 e 2, a bolsa de terras dispõe de um sistema de informação, em suporte informático e com acesso para consulta no sítio da Internet da Direção-Geral de Agricultura e Desenvolvimento Rural (DGADR) e ou em sítio a definir no regulamento da entidade gestora da bolsa de terras, com informação sobre os prédios disponibilizados, nomeadamente área, aptidão agrícola, florestal ou silvopastoril, principais características do solo e eventuais restrições à sua utilização, designadamente restrições de utilidade pública e servidões administrativas.
+
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 49/2023 - Diário da República n.º 164/2023, Série I de 2023-08-24](https://diariodarepublica.pt/dr/detalhe/lei/49-2023-220280193), em vigor a partir de 2023-12-01

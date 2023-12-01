@@ -24,4 +24,6 @@ b) Que não estejam a ser utilizados para fins agrícolas, florestais ou silvopa
 
 10 - O disposto nos n.os 8 e 9 é aplicável, com as necessárias adaptações, aos titulares de outros direitos reais ou de arrendamento atendíveis sobre o prédio que façam prova dos respetivos direitos.
 
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 49/2023 - Diário da República n.º 164/2023, Série I de 2023-08-24](https://diariodarepublica.pt/dr/detalhe/lei/49-2023-220280193), em vigor a partir de 2023-12-01
+
 > Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 15/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2019-118051708), em vigor a partir de 2019-01-22

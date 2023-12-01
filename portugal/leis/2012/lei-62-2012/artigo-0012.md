@@ -25,3 +25,5 @@ b) Projeto que envolva produção em modo de produção biológico ou produção
 6 - Gozam do direito de preferência na venda de prédio expropriado ou nacionalizado ao abrigo do disposto nos Decretos-Leis n.os 406-A/75, de 29 de julho, e 407-A/75, de 30 de julho, e na Lei n.º 77/77, de 29 de setembro, as pessoas singulares que, à data da expropriação ou da nacionalização, eram proprietários dos mesmos prédios ou, por morte destes, os seus descendentes em primeiro grau, aplicando-se, com as necessárias adaptações, o disposto nos artigos 416.º a 419.º e 1410.º do Código Civil.
 
 7 - As receitas provenientes da cedência de prédios do Estado são distribuídas de acordo com as regras constantes no Orçamento do Estado, sem prejuízo da retenção, pela entidade gestora, do montante correspondente à taxa prevista no artigo 17.º
+
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 49/2023 - Diário da República n.º 164/2023, Série I de 2023-08-24](https://diariodarepublica.pt/dr/detalhe/lei/49-2023-220280193), em vigor a partir de 2023-12-01

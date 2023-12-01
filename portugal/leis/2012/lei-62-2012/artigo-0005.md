@@ -13,3 +13,5 @@
 6 - A disponibilização de prédios na bolsa de terras não desobriga os seus proprietários do cumprimento das obrigações legalmente previstas e decorrentes da propriedade, designadamente as que resultem de ónus ou encargos relativos aos prédios ou de eventual responsabilidade civil e criminal, e, bem assim, a manutenção e limpeza dos prédios.
 
 7 - O modelo do contrato a que se referem os n.os 4 e 5 é aprovado por portaria dos membros do Governo responsáveis pelas áreas da agricultura e das florestas.
+
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 49/2023 - Diário da República n.º 164/2023, Série I de 2023-08-24](https://diariodarepublica.pt/dr/detalhe/lei/49-2023-220280193), em vigor a partir de 2023-12-01
