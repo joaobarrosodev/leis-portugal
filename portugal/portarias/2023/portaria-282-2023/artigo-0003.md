@@ -8,7 +8,7 @@ b) Ser micro, pequena e média empresa (PME), certificada nos termos do disposto
 
 c) Ter, comprovadamente, à data da candidatura, as situações contributiva e tributária regularizadas perante a segurança social (SS) e a Autoridade Tributária e Aduaneira (AT);
 
-d) Registar um decréscimo extraordinário do número de encomendas e, subsequentemente, uma quebra de faturação igual ou superior a 25 %, num só trimestre, entre o terceiro mês anterior e o terceiro mês posterior ao da apresentação da candidatura ou ao início da ação de formação, quando comparado com o período homólogo do ano anterior.
+d) Registar um decréscimo extraordinário do número de encomendas e, subsequentemente, uma quebra de faturação igual ou superior a 20 %, num só trimestre, entre o terceiro mês anterior e o terceiro mês posterior ao da apresentação da candidatura ou ao início da ação de formação, quando comparado com o período homólogo do ano anterior.
 
 e) Não se encontrar em situação de incumprimento no que respeita a apoios financeiros concedidos pelo IEFP, I. P.;
 
@@ -22,4 +22,6 @@ i) Não ter procedido a despedimentos, exceto por facto imputável ao trabalhado
 
 j) Não proceder à contratação de novos trabalhadores ou prestadores de serviços, nem recorrer a trabalho suplementar nem a trabalho temporário para as funções desempenhadas pelos trabalhadores que estejam abrangidos pelo Programa.
 
-2 - Sem prejuízo do disposto na alínea b) do número anterior, poderão excecionalmente aceder ao Programa Grandes Empresas desde que dentro dos limites de dotação definidos para estas empresas em sede de aviso.
+2 - Sem prejuízo do disposto na alínea b) do número anterior, poderão aceder ao Programa Grandes Empresas desde que a respetiva candidatura não exceda o limite de 100 trabalhadores.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 399/2023 - Diário da República n.º 232/2023, Série I de 2023-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/399-2023-225044394), em vigor a partir de 2023-12-01
