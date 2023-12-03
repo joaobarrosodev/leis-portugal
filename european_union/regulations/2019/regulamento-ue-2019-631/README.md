@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-12-02 | REGULAMENTO DELEGADO (UE) 2021/1961 |
 | 2023-05-15 | REGULAMENTO (UE) 2023/851 |
 | 2023-09-05 | REGULAMENTO DELEGADO (UE) 2023/1634 |
+| 2023-12-03 | REGULAMENTO DELEGADO (UE) 2023/2502 |
