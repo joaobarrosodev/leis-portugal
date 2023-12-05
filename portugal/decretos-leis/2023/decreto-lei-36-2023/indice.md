@@ -28,6 +28,8 @@
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Orgânica das Comissões de Coordenação e Desenvolvimento Regional (CCDR)](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais
@@ -127,5 +129,7 @@
 [Artigo 38.º — Patrocínio judiciário](anexo/artigo-0038.md)
 
 [Artigo 39.º — Mapas de pessoal](anexo/artigo-0039.md)
+
+[Artigo 40.º — Cargos de direção intermédia](anexo/artigo-0040.md)
 
 [Anexo I — Âmbito territorial de atuação das Comissões de Coordenação e Desenvolvimento Regional, I. P.](anexo-i/anexo.md)

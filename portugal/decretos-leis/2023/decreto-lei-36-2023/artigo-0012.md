@@ -14,7 +14,7 @@ e) A alínea k) do n.º 2 do artigo 3.º do Decreto-Lei n.º 266-F/2012, de 31 d
 
 f) O n.º 2 do artigo 4.º e o artigo 13.º do Decreto-Lei n.º 18/2014, de 4 de fevereiro, na sua redação atual, que aprova a Lei Orgânica do Ministério da Agricultura e do Mar;
 
-g) As alíneas a), c), d), e), f), h), i), j), l), n), o) e p) do n.º 2 do artigo 2.º do Decreto Regulamentar n.º 30/2012, de 13 de março, na sua redação atual, que aprova a orgânica da Direção-Geral do Território;
+g) As alíneas a), c), e), f), h), i), l) e o) do n.º 2 do artigo 2.º do Decreto Regulamentar n.º 30/2012, de 13 de março, na sua redação atual, que aprova a orgânica da Direção-Geral do Território;
 
 h) O Decreto Regulamentar n.º 39/2012, de 11 de abril, que aprova a orgânica das Direções Regionais de Agricultura e Pescas;
 
@@ -23,3 +23,5 @@ i) A Portaria n.º 305/2012, de 4 de outubro, que fixa a estrutura nuclear das D
 j) As alíneas g) e i) do artigo 3.º da Portaria n.º 29/2013, de 29 de janeiro, na sua redação atual, que fixa a estrutura nuclear da Direção-Geral dos Estabelecimentos Escolares.
 
 2 - O disposto no número anterior não prejudica o exercício das competências legalmente previstas até à conclusão dos processos de restruturação e integração previstos no presente decreto-lei.
+
+> Retificado pelo/a [Declaração de Retificação n.º 15-A/2023 - Diário da República n.º 143/2023, 1º Suplemento, Série I de 2023-07-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/15-a-2023-216187412), produz efeitos a partir de 2023-06-01
