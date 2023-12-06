@@ -190,6 +190,10 @@
 
 [Artigo 67.º-B — Sociedades comerciais com representações permanentes sediadas noutro Estado-Membro](anexo/artigo-0067-b.md)
 
+[Artigo 67.º-C — Registo da cisão](anexo/artigo-0067-c.md)
+
+[Artigo 67.º-D — Registo de transformação transfronteiriça](anexo/artigo-0067-d.md)
+
 [Artigo 68.º — Alteração das inscrições](anexo/artigo-0068.md)
 
 [Artigo 69.º — Factos a averbar](anexo/artigo-0069.md)
@@ -215,6 +219,10 @@
 [Artigo 74.º — Cópias não certificadas](anexo/artigo-0074.md)
 
 [Artigo 74.º-A — Certificado prévio à fusão transfronteiriça](anexo/artigo-0074-a.md)
+
+[Artigo 74.º-B — Certificado prévio à cisão transfronteiriça](anexo/artigo-0074-b.md)
+
+[Artigo 74.º-C — Certificado prévio à transformação transfronteiriça](anexo/artigo-0074-c.md)
 
 #### Secção II — Meios de prova
 
