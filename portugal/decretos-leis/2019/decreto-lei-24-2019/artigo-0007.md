@@ -1,5 +1,13 @@
-###### Artigo 7.º — Fusões transfronteiriças
+###### Artigo 7.º — Fusões, cisões e transformações transfronteiriças
 
-1 - O registo comercial nacional, quando inscreva a fusão transfronteiriça na sociedade incorporante, notifica, através do Sistema de Interconexão, ao registo competente do Estado-Membro de cada uma das sociedades participantes da fusão com sede na União Europeia, o início da produção de efeitos.
+1 - O registo comercial nacional notifica, através do Sistema de Interconexão, o registo competente do Estado-Membro de cada uma das sociedades participantes na fusão, na cisão ou na transformação transfronteiriça, com sede na União Europeia:
 
-2 - O registo comercial nacional, após receção da notificação feita pelo registo competente do Estado-Membro, nos termos previstos no número anterior, procede oficiosamente ao registo da fusão transfronteiriça na sociedade incorporada com sede em Portugal e ao subsequente cancelamento oficioso da matrícula.
+a) Do registo do projeto de fusão, de cisão ou de transformação transfronteiriça, consoante os casos;
+
+b) Da emissão do certificado prévio de fusão, de cisão ou de transformação transfronteiriça, consoante os casos.
+
+2 - O registo comercial nacional notifica, através do Sistema de Interconexão, o registo competente do Estado-Membro do início da produção de efeitos de cada uma das sociedades, com sede na União Europeia, participantes na fusão, na cisão ou na transformação, respetivamente.
+
+3 - O registo comercial nacional, após a receção da notificação feita pelo registo competente do Estado-Membro, nos termos previstos no número anterior, procede oficiosamente ao registo da fusão, da cisão ou da transformação transfronteiriça na sociedade incorporada, cindida ou objeto da transformação, respetivamente, com sede em Portugal e, quando seja o caso, ao subsequente cancelamento oficioso da matrícula.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-d-2023-225283593), em vigor a partir de 2024-01-04

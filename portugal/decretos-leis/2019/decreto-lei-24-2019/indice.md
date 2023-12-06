@@ -20,7 +20,9 @@
 
 [Artigo 6.º — Sociedades comerciais e representações permanentes](artigo-0006.md)
 
-[Artigo 7.º — Fusões transfronteiriças](artigo-0007.md)
+[Artigo 6.º-A — Inibições de pessoas singulares](artigo-0006-a.md)
+
+[Artigo 7.º — Fusões, cisões e transformações transfronteiriças](artigo-0007.md)
 
 [Artigo 8.º — Acesso à informação constante do registo comercial](artigo-0008.md)
 

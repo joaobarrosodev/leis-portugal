@@ -29,3 +29,17 @@ c) Nome do cônjuge e regime de bens;
 d) Residência habitual ou domicílio profissional;
 
 e) Número de identificação fiscal.
+
+7 - Para efeitos do intercâmbio de informação relativa a pessoas singulares que se encontrem inibidas para o exercício do comércio, para o exercício do cargo de gerente, de administrador ou de outro membro de órgão social sujeito a registo e para a administração de patrimónios alheios, constante da base de dados de inibições e destituições, podem ser comunicados os seguintes dados pessoais:
+
+a) Nome;
+
+b) Número de identificação civil ou elemento equivalente quando se trate de pessoa singular estrangeira;
+
+c) Número de identificação fiscal ou elemento equivalente quando se trate de pessoa singular estrangeira;
+
+d) Nacionalidade;
+
+e) Data e local de nascimento.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 114-C/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-c-2023-225283592), em vigor a partir de 2023-12-06
