@@ -26,16 +26,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b62e3805-09ca-41cd-828a-b89d08d6989f.0015.02/DOC_1#src.E0001)) JO L 194 de 25.7.1975, p. 47.
+> ([^1^](http://publications.europa.eu/resource/cellar/70b97b53-9520-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Directiva 96/59/CE do Conselho, de 16 de setembro de 1996, relativa à eliminação dos policlorobifenilos e dos policlorotrifenilos (PCB/PCT) (JO L 243 de 24.9.1996, p. 31).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b62e3805-09ca-41cd-828a-b89d08d6989f.0015.02/DOC_1#src.E0002)) JO L 78 de 26.3.1991, p. 32.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/b62e3805-09ca-41cd-828a-b89d08d6989f.0015.02/DOC_1#src.E0003)) JO L 377 de 31.12.1991, p. 20.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/b62e3805-09ca-41cd-828a-b89d08d6989f.0015.02/DOC_1#src.E0004)) JO L 356 de 31.12.1994, p. 14.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/b62e3805-09ca-41cd-828a-b89d08d6989f.0015.02/DOC_1#src.E0005)) JO L 5 de 7.1.1994, p. 15.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/b62e3805-09ca-41cd-828a-b89d08d6989f.0015.02/DOC_1#src.E0008)) Directiva 96/59/CE do Conselho, de 16 de setembro de 1996, relativa à eliminação dos policlorobifenilos e dos policlorotrifenilos (PCB/PCT) (JO L 243 de 24.9.1996, p. 31).
-
-> ([^7^](http://publications.europa.eu/resource/cellar/b62e3805-09ca-41cd-828a-b89d08d6989f.0015.02/DOC_1#src.E0009)) Regulamento (CE) n.º 850/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo a poluentes orgânicos persistentes e que altera a Diretiva 79/117/CEE ( JO L 158 de 30.4.2004, p. 7).
+> ([^2^](http://publications.europa.eu/resource/cellar/70b97b53-9520-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (CE) n.º 850/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo a poluentes orgânicos persistentes e que altera a Diretiva 79/117/CEE ( JO L 158 de 30.4.2004, p. 7).

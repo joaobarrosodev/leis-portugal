@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-09-06 | eu:celex:32000D0532:por |
 | 2002-01-01 | leis-portugal (ato por identificar) |
 | 2015-06-01 | M1 e mais 3 atos |
+| 2023-12-06 | M5 |

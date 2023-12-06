@@ -6,7 +6,7 @@ Para efeitos do presente anexo, entende-se por:
 
 2. «Metal pesado», qualquer composto de antimónio, arsénio, cádmio, crómio (VI), cobre, chumbo, mercúrio, níquel, selénio, telúrio, tálio ou estanho, ou estes elementos na forma metálica, desde que classificados de substâncias perigosas;
 
-3. «Bifenilos policlorados e trifenilos policlorados» («PCB»), os PCB definidos no artigo 2.º, alínea a), da Diretiva 96/59/CE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/b62e3805-09ca-41cd-828a-b89d08d6989f.0015.02/DOC_1#E0008));
+3. «Bifenilos policlorados e trifenilos policlorados» («PCB»), os PCB definidos no artigo 2.º, alínea a), da Diretiva 96/59/CE do Conselho ([^1^](http://publications.europa.eu/resource/cellar/70b97b53-9520-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0003));
 
 4. «Metais de transição», qualquer composto de escândio, vanádio, manganês, cobalto, cobre, ítrio, nióbio, háfnio, tungsténio, titânio, crómio, ferro, níquel, zinco, zircónio, molibdénio ou tântalo, ou estes elementos na forma metálica, desde que classificados de substâncias perigosas;
 

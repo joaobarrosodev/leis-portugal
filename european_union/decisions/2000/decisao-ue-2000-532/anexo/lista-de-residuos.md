@@ -744,7 +744,7 @@ Os diferentes tipos de resíduos incluídos na lista são completamente definido
 | 16 02 10* | equipamento fora de uso contendo ou contaminado por PCB, não abrangido em 16 02 09 |
 | 16 02 11* | equipamento fora de uso contendo clorofluorocarbonetos, HCFC, HFC |
 | 16 02 12* | equipamento fora de uso contendo amianto livre |
-| 16 02 13* | equipamento fora de uso, contendo componentes perigosos [(^1^)](http://publications.europa.eu/resource/cellar/b62e3805-09ca-41cd-828a-b89d08d6989f.0015.02/DOC_1#E0010) não abrangidos em 16 02 09 a 16 02 12 |
+| 16 02 13* | equipamento fora de uso, contendo componentes perigosos [(^1^)](http://publications.europa.eu/resource/cellar/70b97b53-9520-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0005) não abrangidos em 16 02 09 a 16 02 12 |
 | 16 02 14 | equipamento fora de uso não abrangido em 16 02 09 a 16 02 13 |
 | 16 02 15* | componentes perigosos retirados de equipamento fora de uso |
 | 16 02 16 | componentes retirados de equipamento fora de uso não abrangidos em 16 02 15 |
@@ -1004,7 +1004,7 @@ Os diferentes tipos de resíduos incluídos na lista são completamente definido
 | 20 01 32 | medicamentos não abrangidos em 20 01 31 |
 | 20 01 33* | pilhas e acumuladores abrangidos em 16 06 01, 16 06 02 ou 16 06 03 e pilhas e acumuladores, não triados, contendo desses acumuladores ou pilhas |
 | 20 01 34 | pilhas e acumuladores, não abrangidos em 20 01 33 |
-| 20 01 35* | equipamento elétrico e eletrónico fora de uso, não abrangido em 20 01 21 ou 20 01 23, contendo componentes perigosos [(^1^)](http://publications.europa.eu/resource/cellar/b62e3805-09ca-41cd-828a-b89d08d6989f.0015.02/DOC_1#E0010) |
+| 20 01 35* | equipamento elétrico e eletrónico fora de uso, não abrangido em 20 01 21 ou 20 01 23, contendo componentes perigosos [(^1^)](http://publications.europa.eu/resource/cellar/70b97b53-9520-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0005) |
 | 20 01 36 | equipamento elétrico e eletrónico fora de uso, não abrangido em 20 01 21, 20 01 23 ou 20 01 35 |
 | 20 01 37* | madeira contendo substâncias perigosas |
 | 20 01 38 | madeira não abrangida em 20 01 37 |
@@ -1024,6 +1024,6 @@ Os diferentes tipos de resíduos incluídos na lista são completamente definido
 | 20 03 06 | resíduos da limpeza de esgotos |
 | 20 03 07 | monstros |
 | 20 03 99 | resíduos urbanos e equiparados, sem outras especificações |
-| (^1^)Os componentes perigosos de equipamento elétrico e eletrónico podem incluir acumuladores e pilhas abrangidos em 16 06 e assinalados como perigosos, interruptores de mercúrio, vidro de tubos de raios catódicos e outro vidro ativado, etc. |  |
+| (^1^) Os componentes perigosos de equipamento elétrico e eletrónico podem incluir acumuladores e pilhas abrangidos em 16 06 e assinalados como perigosos, interruptores de mercúrio, vidro de tubos de raios catódicos e outro vidro ativado, etc. |  |
 
 ---
