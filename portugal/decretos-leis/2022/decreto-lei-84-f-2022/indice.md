@@ -63,3 +63,33 @@
 [Artigo 23.º — Norma revogatória](artigo-0023.md)
 
 [Artigo 24.º — Produção de efeitos](artigo-0024.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo I — (a que se refere o artigo 7.º)](anexo-i/anexo.md)
+
+[Anexo II — (a que se refere o artigo 8.º)](anexo-ii/anexo.md)
+
+[Anexo III — (a que se refere o artigo 8.º)](anexo-iii/anexo.md)
+
+[Anexo IV — (a que se refere o n.º 1 do artigo 9.º)](anexo-iv/anexo.md)
+
+[Anexo V — (a que se refere o artigo 10.º)](anexo-v/anexo.md)
+
+[Anexo VI — (a que se refere o n.º 1 do artigo 12.º)](anexo-vi/anexo.md)
+
+[Anexo VII — (a que se refere o n.º 2 do artigo 12.º)](anexo-vii/anexo.md)
+
+[Anexo VIII — (a que se refere o artigo 13.º)](anexo-viii/anexo.md)
+
+[Anexo IX — (a que se refere o artigo 14.º)](anexo-ix/anexo.md)
+
+[Anexo X — (a que se refere artigo 15.º)](anexo-x/anexo.md)
+
+[Anexo XI — (a que se refere artigo 16.º)](anexo-xi/anexo.md)
+
+[Anexo XII — (a que se refere o n.º 1 do artigo 17.º)](anexo-xii/anexo.md)
+
+[Anexo XIII — (a que se refere o n.º 2 do artigo 17.º)](anexo-xiii/anexo.md)
+
+[Anexo XIV — (a que se refere o artigo 18.º)](anexo-xiv/anexo.md)
