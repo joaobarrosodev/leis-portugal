@@ -7,7 +7,7 @@ O setor das frutas e produtos hortícolas abrange os produtos constantes do quad
 | 0702 00 00 | Tomates, frescos ou refrigerados |
 | 0703 | Cebolas, chalotas, alhos, alhos-porros e outros produtos hortícolas aliáceos, frescos ou refrigerados |
 | 0704 | Couves, couve-flor, repolho ou couve frisada, couve-rábano e produtos comestíveis semelhantes do género Brassica, frescos ou refrigerados |
-| 0705 | [**►M7**](http://publications.europa.eu/resource/celex/32021R2117) Cenouras, nabos, beterrabas para salada, cercefi, aipo-rábano, rabanetes e raízes comestíveis semelhantes [(^1^)](http://publications.europa.eu/resource/cellar/48a7e8ca-8100-11ed-9887-01aa75ed71a1.0020.02/DOC_1#E0030), frescos ou refrigerados,**◄** |
+| 0705 | [**►M7**](http://publications.europa.eu/resource/celex/32021R2117) Cenouras, nabos, beterrabas para salada, cercefi, aipo-rábano, rabanetes e raízes comestíveis semelhantes [(^1^)](http://publications.europa.eu/resource/cellar/99165c0e-84aa-11ee-99ba-01aa75ed71a1.0023.02/DOC_1#E0030), frescos ou refrigerados,**◄** |
 | 0706 | Cenouras, nabos, beterrabas para salada, cercefi, aipo-rábano, rabanetes e raízes comestíveis semelhantes, frescos ou refrigerados |
 | 0707 00 | Pepinos e pepininhos (cornichons), frescos ou refrigerados |
 | 0708 | Legumes de vagem, com ou sem vagem, frescos ou refrigerados |

@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros tomam as medidas necessárias para impedir a utilização ilegal das denominações de origem, das indicações geográficas e das menções tradicionais protegidas a que se refere o presente regulamento.
 
-2. Os Estados-Membros designam a autoridade competente responsável pelos controlos do cumprimento das obrigações estabelecidas na presente secção. Para o efeito, aplicam-se o artigo 4.º, n.ºs 2 e 4, e o artigo 5.º, n.ºs 1, 4 e 5, do Regulamento (UE) 2017/625 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/48a7e8ca-8100-11ed-9887-01aa75ed71a1.0020.02/DOC_1#E0019)).
+2. Os Estados-Membros designam a autoridade competente responsável pelos controlos do cumprimento das obrigações estabelecidas na presente secção. Para o efeito, aplicam-se o artigo 4.º, n.ºs 2 e 4, e o artigo 5.º, n.ºs 1, 4 e 5, do Regulamento (UE) 2017/625 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/99165c0e-84aa-11ee-99ba-01aa75ed71a1.0023.02/DOC_1#E0019)).
 
 3. Na União, a autoridade competente referida no n.º 2 do presente artigo ou um ou mais organismos delegados na aceção do artigo 3.º, n.º 5, do Regulamento (UE) 2017/625 que atuem como organismos de certificação de produtos em conformidade com os critérios estabelecidos no título II, capítulo III, do mesmo regulamento, verificam anualmente a conformidade com o caderno de especificações do vinho, durante a sua produção e durante ou após o seu condicionamento.
 
