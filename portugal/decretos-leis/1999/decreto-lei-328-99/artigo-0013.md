@@ -17,3 +17,5 @@ b) Três anos, nos restantes.
 6 - Aos militares que sejam graduados no posto a que já tenham ascendido em regime de contrato, quando por ingresso nos QP lhes corresponda posto inferior, aplica-se o regime previsto nos n.os 1, 2 e 3, excepto durante o período de frequência dos cursos para ingresso naqueles quadros, o qual não conta para efeitos de progressão.
 
 7 - O disposto nos n.os 1, 2 e 3 é aplicável aos militares na reserva que, nos termos estatutários e regulamentares, sejam chamados à efectividade de serviço, enquanto se mantiverem nesta situação.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 114-E/2023 - Diário da República n.º 236/2023, 1º Suplemento, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716), em vigor a partir de 2023-12-08

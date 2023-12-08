@@ -6,6 +6,8 @@
 
 #### Secção I — Princípios comuns
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 114-E/2023 - Diário da República n.º 236/2023, 1º Suplemento, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716), em vigor a partir de 2023-12-08
+
 [Artigo 1.º — Objecto e âmbito](artigo-0001.md)
 
 [Artigo 2.º — Direito à remuneração](artigo-0002.md)
@@ -16,15 +18,21 @@
 
 #### Secção II — Prestações familiares, alimentação e fardamento
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 114-E/2023 - Diário da República n.º 236/2023, 1º Suplemento, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716), em vigor a partir de 2023-12-08
+
 [Artigo 5.º — Prestações familiares e outras prestações sociais](artigo-0005.md)
 
 [Artigo 6.º — Alimentação e fardamento](artigo-0006.md)
 
 #### Secção III — Suplementos
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 114-E/2023 - Diário da República n.º 236/2023, 1º Suplemento, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716), em vigor a partir de 2023-12-08
+
 [Artigo 7.º — Suplementos](artigo-0007.md)
 
 #### Secção IV — Descontos
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 114-E/2023 - Diário da República n.º 236/2023, 1º Suplemento, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716), em vigor a partir de 2023-12-08
 
 [Artigo 8.º — Descontos](artigo-0008.md)
 

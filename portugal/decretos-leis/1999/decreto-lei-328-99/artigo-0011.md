@@ -13,3 +13,5 @@
 6 - Os almirantes e generais, quando exonerados dos cargos, mantêm a remuneração base mensal do cargo em que se encontravam investidos.
 
 7 - A situação prevista no número anterior mantém-se até que, nos termos estatutariamente aplicáveis, passem à reserva ou sejam nomeados para cargo para o qual a lei exija o posto de almirante ou general ou para o exercício de funções que, por diploma legal, sejam consideradas compatíveis com esses postos.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 114-E/2023 - Diário da República n.º 236/2023, 1º Suplemento, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716), em vigor a partir de 2023-12-08

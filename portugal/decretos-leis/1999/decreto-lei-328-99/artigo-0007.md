@@ -1,24 +1,16 @@
 ###### Artigo 7.º — Suplementos
 
-1 - Consideram-se suplementos os acréscimos remuneratórios decorrentes de particularidades específicas das funções militares e da forma de prestação de serviço em que aquelas se materializam, cujos fundamentos obedeçam ao estabelecido nos n.os 1 e 2 do artigo 19.º do Decreto-Lei n.º 184/89, de 2 de Junho.
+1 - (Revogado.)
 
-2 - Nos termos da alínea a) do n.º 1 do artigo 19.º do Decreto-Lei n.º 184/89, de 2 de Junho, e com fundamento no regime especial de prestação de trabalho, designadamente nos ónus e restrições específicas da função militar, é atribuído um suplemento de condição militar.
+2 - Com fundamento no regime especial de prestação de trabalho, na permanente disponibilidade e nos ónus e restrições específicos da condição militar, é atribuído aos militares um suplemento, designado por suplemento de condição militar.
 
-3 - O suplemento de condição militar é remunerado por inteiro e em prestação única a todos os militares, nos termos previstos no número seguinte, e composto da seguinte forma:
+3 - O suplemento de condição militar é remunerado por inteiro e em prestação mensal única a todos os militares e corresponde aos valores constantes do anexo v ao presente decreto-lei, do qual faz parte integrante.
 
-a) Uma componente fixa, no valor de 5150$00, actualizável na mesma percentagem em que o sejam os vencimentos das Forças Armadas;
-
-b) Uma componente variável, fixada em 14,5% sobre a remuneração base mensal auferida por cada militar, com arredondamento para a centena de escudos imediatamente superior.
-
-4 - O suplemento referido no número anterior é abonado:
-
-a) Aos militares do QP dos três ramos das Forças Armadas em efectividade de serviço;
-
-b) Aos militares em RC e, transitoriamente, aos postos militares em extinção, nos termos estatutários.
+4 - (Revogado.)
 
 5 - O suplemento de condição militar é considerado para efeitos de cálculo dos subsídios de férias e de Natal.
 
-6 - Para efeitos de remuneração na reserva e pensões de reforma, o suplemento de condição militar tem características de remuneração principal, nos termos da alínea a) do n.º 1 do artigo 47.º do Estatuto da Aposentação.
+6 - Para efeitos de cálculo da remuneração de reserva e pensão de reforma, o suplemento de condição militar tem características de remuneração principal.
 
 7 - Aos titulares dos cargos ou postos abaixo identificados são abonadas despesas de representação, nos seguintes termos:
 
@@ -27,3 +19,9 @@ a) Chefe do Estado-Maior-General das Forças Armadas, Chefes dos Estados-Maiores
 b) Almirantes da Armada e marechais, no montante equivalente a 10% da respectiva remuneração base;
 
 c) Almirantes e generais, no montante equivalente a 10% da respectiva remuneração base.
+
+8 - Os valores do suplemento de condição militar são anualmente actualizados na percentagem em que o sejam os níveis da tabela remuneratória única.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 114-E/2023 - Diário da República n.º 236/2023, 1º Suplemento, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716), em vigor a partir de 2023-12-08
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 50/2009 - Diário da República n.º 41/2009, Série I de 2009-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2009-604622), em vigor a partir de 2008-02-28

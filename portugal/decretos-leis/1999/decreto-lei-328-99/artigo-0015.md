@@ -13,3 +13,5 @@ b) À remuneração do escalão a que corresponder o índice superior mais aprox
 4 - O direito à remuneração referido nas alíneas a) e b) do n.º 1 do presente artigo só se constitui quando não haja titular nomeado para o cargo militar a desempenhar e esteja fixado na estrutura orgânica do comando, unidade, estabelecimento ou órgão das Forças Armadas devidamente aprovada e em qualquer departamento do Estado ou em organismos internacionais a que correspondam funções de natureza militar.
 
 5 - Para efeitos de progressão nos escalões, o tempo em que o militar desempenhou o cargo de posto superior apenas é considerado no seu próprio posto.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 114-E/2023 - Diário da República n.º 236/2023, 1º Suplemento, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716), em vigor a partir de 2023-12-08

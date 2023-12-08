@@ -15,3 +15,5 @@
 7 - Os militares dos QP que no quadro de origem tenham posto superior ao do ingresso em novo quadro especial são graduados no posto que detêm e percebem a remuneração do posto em que foram graduados, sendo o escalão no posto de graduação fixado de acordo com o critério previsto no n.º 1.
 
 8 - Os militares graduados a que se refere o n.º 6 retomam a remuneração do posto em que se encontram promovidos quando cessar a graduação, sendo-lhes levado em conta o tempo de permanência no posto em que estiverem graduados para efeitos de integração em escalão.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 114-E/2023 - Diário da República n.º 236/2023, 1º Suplemento, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716), em vigor a partir de 2023-12-08
