@@ -65,3 +65,5 @@ e) As empresas a que pertencem, no caso de veículos com licença ou cópia cert
 10 - A decisão sobre os pedidos de habilitação, aos quais se refere o disposto no n.º 7, deve ser comunicada pelas ECP aos utilizadores dos veículos num prazo máximo de 15 dias a contar da data da submissão do pedido.
 
 11 - A habilitação ao regime de descontos previsto no n.º 1 é válida por um período igual ao menor dos prazos de validade dos documentos que acompanharam o respetivo pedido, podendo ser renovada mediante submissão de novo pedido de habilitação.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 418/2023 - Diário da República n.º 237/2023, Série I de 2023-12-11](https://diariodarepublica.pt/dr/detalhe/portaria/418-2023-229857694), em vigor a partir de 2023-12-12, produz efeitos a partir de 2024-01-01

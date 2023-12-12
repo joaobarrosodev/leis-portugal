@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Concessão do Norte Litoral](anexo-i/anexo.md)
 
 [Anexo II — Concessão do Interior Norte](anexo-ii/anexo.md)

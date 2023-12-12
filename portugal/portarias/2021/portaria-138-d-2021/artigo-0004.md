@@ -15,3 +15,5 @@ b) A partir do 8.º dia, inclusive, de circulação em cada autoestrada e até a
 5 - No caso dos veículos da classe 2 afetos ao transporte de mercadorias e de passageiros, por conta de outrem ou público, os descontos previstos no n.º 1 não acumulam com os benefícios referidos no artigo 5.º da presente portaria, prevalecendo estes últimos no caso de existir uma habilitação em vigor.
 
 6 - Sem prejuízo do disposto no número anterior, cabe ao utilizador a decisão sobre o regime de que pretende beneficiar, seja através de um pedido de habilitação conforme previsto no n.º 7 do artigo 5.º, junto das Entidades de Cobrança de Portagens (ECP), seja através da desistência de uma habilitação em vigor, se aplicável.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 418/2023 - Diário da República n.º 237/2023, Série I de 2023-12-11](https://diariodarepublica.pt/dr/detalhe/portaria/418-2023-229857694), em vigor a partir de 2023-12-12, produz efeitos a partir de 2024-01-01
