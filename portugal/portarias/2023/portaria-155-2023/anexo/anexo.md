@@ -4,6 +4,8 @@ REGULAMENTO DO PROGRAMA DE ALARGAMENTO DA REDE DE EQUIPAMENTOS SOCIAIS
 
 Norma única
 
-Os projetos aprovados no âmbito dos avisos de abertura do Programa de Alargamento da Rede de Equipamentos Sociais (PARES), aprovados em anexo às Portarias n.os 426/2006, de 2 de maio, 290/2019, de 5 de setembro, e 201-A/2020, de 19 de agosto, cuja obra tenha sido consignada ou o seja até 31 de outubro de 2023 beneficiam de um adicional ao financiamento público, de valor igual a 20 % do montante elegível comparticipado, que consta do contrato de comparticipação financeira celebrado com a entidade promotora.
+Os projetos aprovados no âmbito dos avisos de abertura do Programa de Alargamento da Rede de Equipamentos Sociais (PARES), aprovados em anexo às Portarias n.os 290/2019, de 5 de setembro, na sua redação atual, e 201-A/2020, de 19 de agosto, na sua redação atual, cuja obra tenha sido consignada ou venha a ser até 31 de janeiro de 2024, beneficiam de um adicional ao financiamento público, de valor igual a 20 % do montante elegível comparticipado, que consta do contrato de comparticipação financeira celebrado com a entidade promotora.
 
-116542082
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 427/2023 - Diário da República n.º 237/2023, Série I de 2023-12-11](https://diariodarepublica.pt/dr/detalhe/portaria/427-2023-229857703), em vigor a partir de 2023-12-12, produz efeitos a partir de 2024-01-01
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 334/2023 - Diário da República n.º 213/2023, Série I de 2023-11-03](https://diariodarepublica.pt/dr/detalhe/portaria/334-2023-223700469), em vigor a partir de 2023-11-01
