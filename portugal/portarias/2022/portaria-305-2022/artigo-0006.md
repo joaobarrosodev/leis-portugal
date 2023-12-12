@@ -2,10 +2,14 @@
 
 1 - O apoio pecuniário da segurança social devido à família pela frequência da criança na creche aderente é pago diretamente ao estabelecimento que desenvolve a resposta social pelos serviços competentes do ISS, I. P., em nome da criança beneficiária.
 
-2 - Para assegurar o pagamento das atividades e serviços constantes do n.º 1 do artigo anterior, deve a família requerer junto dos serviços competentes do ISS, I. P., através da plataforma informática da segurança social, o apoio referenciado no número anterior, de acordo com os procedimentos e elementos instrutórios elencados no artigo 7.º
+2 - Para assegurar o pagamento das atividades e serviços constantes do n.º 1 do artigo 4.º, deve a família requerer junto dos serviços competentes do ISS, I. P., através da plataforma informática da segurança social, o apoio referenciado no número anterior, de acordo com os procedimentos e elementos instrutórios elencados no artigo 7.º
 
-3 - Para a frequência das crianças abrangidas pela medida da gratuitidade, o valor da mensalidade para o ano de 2022-2023 é de (euro) 460 por criança, não podendo ser cobrado à família mais nenhum valor, com exceção das situações mencionadas no n.º 2 do artigo 4.º da presente portaria.
+3 - Sem prejuízo do disposto no número seguinte, o valor do apoio pecuniário para pagamento da mensalidade, bem como os valores correspondentes a majorações e complementos, corresponde aos valores e nos termos definidos no compromisso de cooperação com o setor social e solidário e respetivos memorandos e adendas.
 
-4 - O valor referido no número anterior, bem como respetivas majorações e complementos, acompanha a atualização anual prevista no compromisso de cooperação com o setor social e solidário e respetivas adendas.
+4 - Não são aplicáveis às creches aderentes as comparticipações complementares previstas no artigo 6.º da Portaria n.º 198/2022, de 27 de julho, na sua redação atual.
+
+5 - Sem prejuízo do disposto no n.º 3, apenas pode ser cobrado à família o valor adicional respeitante às situações previstas nos n.os 2 e 3 do artigo 4.º
 
 > Nota: [Artigo 6.º, Portaria n.º 426/2023 - Diário da República n.º 237/2023, Série I de 2023-12-11](https://diariodarepublica.pt/dr/detalhe/portaria/426-2023-229857702) O disposto no n.º 3 do presente artigo é igualmente aplicável para o ano de 2023, nos termos previstos no Memorando de Entendimento assinado entre o Ministério do Trabalho, Solidariedade e Segurança Social e o Setor Social e Solidário 2023-2024 para a resposta social creche.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 426/2023 - Diário da República n.º 237/2023, Série I de 2023-12-11](https://diariodarepublica.pt/dr/detalhe/portaria/426-2023-229857702), em vigor a partir de 2023-12-12

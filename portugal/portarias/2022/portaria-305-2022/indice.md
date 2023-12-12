@@ -4,7 +4,7 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
-[Artigo 2.º — Âmbito pessoal](artigo-0002.md)
+[Artigo 2.º — Âmbito](artigo-0002.md)
 
 [Artigo 3.º — Creche aderente](artigo-0003.md)
 
@@ -27,3 +27,5 @@
 [Artigo 12.º — Produção de efeitos](artigo-0012.md)
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
+
+[Assinatura](assinatura.md)

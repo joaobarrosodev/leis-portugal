@@ -13,3 +13,11 @@
 6 - Findo o procedimento e consequente deferimento do requerimento, a partir do mês seguinte, o ISS, I. P., efetua pagamento à creche aderente, em nome da criança, do valor do apoio pecuniário nos termos previstos no n.º 3. do artigo 6.º da presente portaria, por referência à frequência do mês anterior.
 
 7 - Sem prejuízo do referido anteriormente, o pagamento a efetuar pelo ISS, I. P., retroage à data da formalização do pedido efetuado pelos pais ou a quem exerça as responsabilidades parentais.
+
+8 - Às creches da rede pública referidas na alínea b) do artigo 1.º, é concedido um prazo de três meses para a celebração de protocolo de colaboração técnica, no âmbito do qual são firmados os termos do apoio previsto no artigo 6.º, a definir por despacho do membro do Governo responsável pela área da Solidariedade e Segurança Social.
+
+9 - Sempre que se verifique a admissão ou a saída de uma criança abrangida pela gratuitidade, fica a creche aderente obrigada a comunicar, com caráter de celeridade e tendo como limite temporal máximo a comunicação de frequência seguinte à referida data, na plataforma informática da segurança social.
+
+10 - Sempre que a criança beneficiária da gratuitidade mude de creche aderente, a comunicação de admissão na nova creche apenas é possível caso se verifique a respetiva comunicação de saída pela creche aderente anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 426/2023 - Diário da República n.º 237/2023, Série I de 2023-12-11](https://diariodarepublica.pt/dr/detalhe/portaria/426-2023-229857702), em vigor a partir de 2023-12-12
