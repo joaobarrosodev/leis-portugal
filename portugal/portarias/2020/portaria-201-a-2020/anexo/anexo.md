@@ -570,7 +570,7 @@ Para o efeito, a entidade promotora do projeto deve remeter ao ISS, I. P., para 
 
 27.1 - Os pagamentos à entidade promotora do financiamento público são efetuados mediante apresentação ao ISS, I. P., de um pedido de adiantamento e de pedido de reembolso nos seguintes termos:
 
-27.1.1 - Pedido de adiantamento - pode ser concedido um adiantamento correspondente a 20 % do valor do financiamento público aprovado, com a apresentação do alvará de licença de construção, quando aplicável, e do auto de consignação da empreitada ou de aprovação municipal do projeto, no caso de aquisição de edifício ou fração;
+27.1.1 - Pedido de adiantamento - pode ser concedido um adiantamento correspondente a 30 % do valor do financiamento público aprovado, com a apresentação do alvará de licença de construção, quando aplicável, e do auto de consignação da empreitada ou de aprovação municipal do projeto, no caso de aquisição de edifício ou fração;
 
 27.1.2 - Pedidos de Reembolso - serão concedidos pagamentos com a apresentação de listagens das despesas realizadas e pagas, por rubrica, na qual constem número de conta e lançamento na contabilidade geral, a descrição da despesa, o tipo de documento e o documento justificativo do pagamento, o número do documento, o valor do documento, o valor imputado ao projeto, a data de emissão, a identificação do fornecedor e o seu NIF
 
@@ -681,5 +681,13 @@ Constituem deveres da entidade promotora:
 32.1 - As infraestruturas e os equipamentos financiados pelo PARES 3.0, no caso das Tipologia 1, 2 e 3, são obrigatoriamente afetos, em regime de permanência e exclusividade, aos fins para que foram financiados, durante o período mínimo de 20 anos.
 
 32.2 - A entidade promotora não pode ceder, locar ou alienar, no todo ou em parte, sem autorização prévia do conselho diretivo do ISS, I. P., as infraestruturas e o equipamento financiado pelo PARES 3.0. A entidade promotora pode, contudo, constituir garantias reais a favor de instituição de crédito que tenha concedido financiamento ao projeto ou venha a conceder financiamento complementar, mediante autorização prévia do conselho diretivo do ISS, I. P.
+
+> Nota: [Artigo 4.º, Portaria n.º 427/2023 - Diário da República n.º 237/2023, Série I de 2023-12-11](https://diariodarepublica.pt/dr/detalhe/portaria/427-2023-229857703) Os projetos aprovados no âmbito dos avisos de abertura do Programa de Alargamento da Rede de Equipamentos Sociais (PARES), cuja obra tenha sido consignada ou venha a ser até 31 de janeiro de 2024, beneficiam de um adicional ao financiamento público, de valor igual a 20 % do montante elegível comparticipado, que consta do contrato de comparticipação financeira celebrado com a entidade promotora.
+
+> Nota: [Artigo 2.º, Portaria n.º 334/2023 - Diário da República n.º 213/2023, Série I de 2023-11-03](https://diariodarepublica.pt/dr/detalhe/portaria/334-2023-223700469) Os projetos aprovados no âmbito dos avisos de abertura do Programa de Alargamento da Rede de Equipamentos Sociais (PARES), cuja obra tenha sido consignada ou venha a ser até 31 de dezembro de 2023, beneficiam de um adicional ao financiamento público, de valor igual a 20 % do montante elegível comparticipado, que consta do contrato de comparticipação financeira celebrado com a entidade promotora.
+
+> Nota: [Anexo, Portaria n.º 155/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/portaria/155-2023-214042399) Os projetos aprovados no âmbito dos avisos de abertura do Programa de Alargamento da Rede de Equipamentos Sociais (PARES), cuja obra tenha sido consignada ou o seja até 31 de outubro de 2023 beneficiam de um adicional ao financiamento público, de valor igual a 20 % do montante elegível comparticipado, que consta do contrato de comparticipação financeira celebrado com a entidade promotora.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 427/2023 - Diário da República n.º 237/2023, Série I de 2023-12-11](https://diariodarepublica.pt/dr/detalhe/portaria/427-2023-229857703), em vigor a partir de 2023-12-12
 
 > Alterado pelo/a [Portaria n.º 29/2023 - Diário da República n.º 9/2023, Série I de 2023-01-12](https://diariodarepublica.pt/dr/detalhe/portaria/29-2023-206056781), em vigor a partir de 2023-01-13
