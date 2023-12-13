@@ -1,0 +1,3 @@
+## Anexo — REGULAMENTO ESPECÍFICO DO SISTEMA DE INCENTIVOS PORTUGAL EVENTS
+
+(a que se refere o artigo 1.º)

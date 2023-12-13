@@ -10,10 +10,16 @@ c) Dinamização das economias locais, ponderada pelo valor e impacto gerado nas
 
 d) Inovação e sustentabilidade, ponderada pelo grau de novidade do evento, pela diferenciação que demonstra, assim como pelo grau de soluções e iniciativas associadas à sustentabilidade económica, ambiental e social que apresenta.
 
-2 - Os critérios referidos nos números anteriores são classificados com as pontuações de 1 a 5, em função do grau de preenchimento de cada um, sendo que os graus de relevância de cada evento são determinados da seguinte forma:
+2 - Os critérios referidos nas alíneas do número anterior são classificados com as pontuações de 1 a 5, em função do grau de cumprimento de cada um, sendo que os graus de relevância de cada evento correspondem às seguintes pontuações:
 
-a) Grau de relevância Médio: pontuação global entre 12 e 14;
+a) Grau de relevância 1: pontuação global entre 11 e 12;
 
-b) Grau de relevância Elevado: pontuação global entre 15 e 17;
+b) Grau de relevância 2: pontuação global entre 13 e 14;
 
-c) Grau de relevância Muito Elevado: pontuação global entre 18 e 20.
+c) Grau de relevância 3: pontuação global entre 15 e 16;
+
+d) Grau de relevância 4: pontuação global entre 17 e 18;
+
+e) Grau de relevância 5: pontuação global de 19 e 20.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 429/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/portaria/429-2023-229915933), em vigor a partir de 2023-12-13

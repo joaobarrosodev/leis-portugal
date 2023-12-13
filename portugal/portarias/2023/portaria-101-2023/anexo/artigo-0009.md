@@ -32,4 +32,6 @@ f) Material de divulgação, incluindo meios digitais como websites ou apps.
 
 3 - No caso dos festivais de música localizados fora dos territórios de baixa densidade, são apenas elegíveis os custos a que se refere o número anterior.
 
-4 - Os apoios financeiros aos eventos corporativos e associativos, a que se refere a alínea b) do n.º 1 do artigo 6.º, são apurados em função do número de dormidas geradas, a que acrescem as respetivas majorações, nos termos do n.º 5 do artigo 11.º
+4 - Os apoios financeiros aos eventos associativos e corporativos, são apurados em função do número de dormidas geradas, a que acrescem as respetivas majorações, nos termos do n.º 5 do artigo 11.º
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 429/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/portaria/429-2023-229915933), em vigor a partir de 2023-12-13

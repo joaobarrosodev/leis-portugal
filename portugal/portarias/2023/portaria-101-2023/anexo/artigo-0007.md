@@ -18,4 +18,8 @@ g) Não terem sido objeto de aplicação, nos dois anos anteriores à data da ca
 
 h) Não terem sido condenadas nos dois anos anteriores à data da candidatura, por sentença transitada em julgado, por despedimento ilegal de grávidas, puérperas ou lactantes.
 
+i) Não se encontrarem impedidas de acesso aos apoios financeiros com a natureza que decorre do presente diploma.
+
 2 - Com exceção da condição prevista na alínea c) do número anterior, que pode ser verificada até à data da assinatura do Termo de Aceitação, as demais condições de elegibilidade são aferidas à data da candidatura.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 429/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/portaria/429-2023-229915933), em vigor a partir de 2023-12-13
