@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | Estado-Membro |  |  |  |
 | Número de referência do Estado-Membro |  |  |  |
-| Região | Designação da região [*NUTS* [(^1^)](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0029)] ……………………… | Regiões ultraperiféricas Ilhas remotas da Grécia Ilhas croatas de Dugi Otok, Vis, Mljet e Lastovo Outra |  |
+| Região | Designação da região [*NUTS* [(^1^)](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0029)] ……………………… | Regiões ultraperiféricas Ilhas remotas da Grécia Ilhas croatas de Dugi Otok, Vis, Mljet e Lastovo Outra |  |
 | Autoridade que concede o auxílio | Nome |  |  |
 | Endereço postal |  |  |  |
 | Endereço Web |  |  |  |
@@ -12,23 +12,23 @@
 | Base jurídica nacional (referência à publicação oficial nacional) |  |  |  |
 | Ligação Web ao texto integral da medida de auxílio |  |  |  |
 | Tipo de medida | Regime |  |  |
-| Auxílio *ad hoc* | Nome do beneficiário e do grupo [(^2^)](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0030) a que pertence |  |  |
+| Auxílio *ad hoc* | Nome do beneficiário e do grupo [(^2^)](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0030) a que pertence |  |  |
 | Alteração de um regime de auxílio ou de um auxílio *ad hoc* |  | Referência da Comissão relativa ao auxílio |  |
 | Prorrogação |  |  |  |
 | Modificação |  |  |  |
-| Duração [(^3^)](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0031) | Regime | dd/mm/aaaa a dd/mm/aaaa |  |
+| Duração [(^3^)](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0031) | Regime | dd/mm/aaaa a dd/mm/aaaa |  |
 | Data da concessão | Auxílio *ad hoc* | dd/mm/aaaa |  |
 | Setores económicos abrangidos | Todos os setores económicos elegíveis para auxílios |  |  |
-| Limitado a certos setores: especificar a nível do grupo NACE [(^4^)](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0032) |  |  |  |
+| Limitado a certos setores: especificar a nível do grupo NACE [(^4^)](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0032) |  |  |  |
 | Tipo de beneficiário | PME |  |  |
 | Grandes empresas |  |  |  |
-| Orçamento | Montante total anual do orçamento previsto ao abrigo do regime [(^5^)](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0033) | Moeda nacional ………………….. (montantes totais) |  |
-| Montante global do auxílio *ad hoc* concedido à empresa [(^6^)](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0034) | Moeda nacional ………………….. (montantes totais) |  |  |
-| Para garantias [(^7^)](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0035) | Moeda nacional ………………….. (montantes totais) |  |  |
+| Orçamento | Montante total anual do orçamento previsto ao abrigo do regime [(^5^)](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0033) | Moeda nacional ………………….. (montantes totais) |  |
+| Montante global do auxílio *ad hoc* concedido à empresa [(^6^)](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0034) | Moeda nacional ………………….. (montantes totais) |  |  |
+| Para garantias [(^7^)](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0035) | Moeda nacional ………………….. (montantes totais) |  |  |
 | Instrumento de auxílio | Subvenção/Bonificação de juros |  |  |
 | Serviços subvencionados |  |  |  |
 | Empréstimo/Adiantamentos reembolsáveis |  |  |  |
-| Garantia [se adequado, com uma referência à decisão da Comissão [(^8^)](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0036)] |  |  |  |
+| Garantia [se adequado, com uma referência à decisão da Comissão [(^8^)](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0036)] |  |  |  |
 | Benefício fiscal ou isenção fiscal |  |  |  |
 | Outros (especificar) Indicar em que categoria geral *infra* melhor se enquadra em termos de efeito/função: Subvenção Serviços subvencionadosEmpréstimo Garantia Benefício fiscal |  |  |  |
 | Se cofinanciado por fundo(s) da UE | Designação do(s) fundo(s) da UE: | Montante do financiamento (por fundo da UE) | Moeda nacional. (montantes totais) |

@@ -64,11 +64,11 @@ xiii) destinadas à substituição ou modernização de um motor principal ou au
 
 f) Auxílios concedidos a empresas que:
 
-i) tenham cometido uma infração grave, nos termos do artigo 42.º do Regulamento (CE) n.º 1005/2008 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0001)) ou do artigo 90.º do Regulamento (CE) n.º 1224/2009 ([^2^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0002)),
+i) tenham cometido uma infração grave, nos termos do artigo 42.º do Regulamento (CE) n.º 1005/2008 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0001)) ou do artigo 90.º do Regulamento (CE) n.º 1224/2009 ([^2^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0002)),
 
 ii) tenham estado associadas à exploração, gestão ou propriedade de navios de pesca incluídos na lista de navios de pesca ilegal, não declarada e não regulamentada da União, referida no artigo 40.º, n.º 3, do Regulamento (CE) n.º 1005/2008, ou de navios que arvoram pavilhão de países identificados como países terceiros não cooperantes, nos termos do artigo 33.º desse regulamento, ou
 
-iii) tenham cometido alguma das infrações ambientais enunciadas nos artigos 3.º e 4.º da Diretiva 2008/99/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0003)), no caso de pedidos ao abrigo dos artigos 32.º a 39.º do presente regulamento.
+iii) tenham cometido alguma das infrações ambientais enunciadas nos artigos 3.º e 4.º da Diretiva 2008/99/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0003)), no caso de pedidos ao abrigo dos artigos 32.º a 39.º do presente regulamento.
 
 4.
 
@@ -110,8 +110,6 @@ d) Diretiva Habitats, Diretiva Aves, Diretiva Poluição por Navios e disposiç�
 
 O presente regulamento não é aplicável a:
 
-a) Auxílios previstos em regimes de auxílios estatais ao abrigo dos artigos 20.º, 21.º, 24.º, 26.º a 30.º, 33.º, 43.º, 46.º, 48.º, 50.º e 52.º, se preencherem as condições estabelecidas no artigo 12.º, a partir de 1 de julho de 2023;
+a) Regimes de auxílio a que se referem os artigos 20.º, 21.º, 24.º, 26.º a 30.º, 33.º, 43.º, 46.º, 48.º, 50.º e 52.º, se satisfizerem as condições previstas no artigo 12.º, decorridos seis meses a contar da sua entrada em vigor. No entanto, a Comissão pode decidir que o presente regulamento continuará a ser aplicável a um regime de auxílio por um período superior a seis meses após a sua entrada em vigor, após ter apreciado o plano de avaliação pertinente notificado pelos Estados-Membros à Comissão. Quando apresentarem os planos de avaliação, os Estados-Membros devem apresentar igualmente todas as informações necessárias para que a Comissão possa proceder à apreciação dos planos de avaliação e tomar uma decisão;
 
-b) Quaisquer alterações aos regimes referidos na alínea a), que não sejam alterações que não podem afetar a compatibilidade do regime de auxílio ao abrigo do presente regulamento ou que não podem afetar significativamente o conteúdo do plano de avaliação aprovado.
-
-A Comissão pode decidir que o presente regulamento deve continuar a ser aplicável a qualquer dos tipos de auxílio referidos na alínea a) do presente número durante um período mais longo, após ter apreciado o plano de avaliação pertinente notificado pelo Estado-Membro à Comissão.
+b) Quaisquer alterações dos regimes referidos na alínea a), que não sejam alterações que não possam afetar a compatibilidade do regime de auxílio no âmbito do presente regulamento ou que não possam afetar significativamente o conteúdo do plano de avaliação aprovado.

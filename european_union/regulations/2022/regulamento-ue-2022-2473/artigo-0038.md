@@ -8,9 +8,9 @@ a) Os auxílios promovam o desenvolvimento de uma aquicultura biológica ou efic
 
 b) Os auxílios apoiem uma das seguintes medidas:
 
-i) a conversão dos métodos de produção aquícola convencionais para a aquicultura biológica, na aceção do Regulamento (UE) 2018/848 ([^19^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0019)) e nos termos do Regulamento de Execução (UE) 2021/1165 da Comissão ([^20^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0020)),
+i) a conversão dos métodos de produção aquícola convencionais para a aquicultura biológica, na aceção do Regulamento (UE) 2018/848 ([^19^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0019)) e nos termos do Regulamento de Execução (UE) 2021/1165 da Comissão ([^20^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0020)),
 
-ii) a participação nos sistemas de ecogestão e auditoria da União (EMAS) em conformidade com o Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0021)).
+ii) a participação nos sistemas de ecogestão e auditoria da União (EMAS) em conformidade com o Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0021)).
 
 2. Os auxílios só podem ser concedidos para a conversão de empresas beneficiárias que se comprometam a participar no EMAS durante um período mínimo de três anos ou a cumprir os requisitos da produção biológica durante um período mínimo de cinco anos. Deve prever-se uma cláusula de revisão aplicável aos compromissos assumidos por força do presente número, com vista a assegurar a sua adaptação em caso de alteração das normas, das condições e dos requisitos obrigatórios pertinentes referidos no presente artigo.
 

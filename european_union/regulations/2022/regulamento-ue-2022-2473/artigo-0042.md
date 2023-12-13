@@ -8,7 +8,7 @@ a) Das doenças na aquicultura enumeradas no artigo 5.º, n.º 1, do Regulamento
 
 b) Das doenças emergentes que satisfaçam os critérios estabelecidos no artigo 6.º, n.º 2, do Regulamento (UE) 2016/429;
 
-c) Das zoonoses de animais aquáticos enumeradas no anexo III, ponto 2, do Regulamento (UE) 2021/690 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0024)); ou
+c) Das zoonoses de animais aquáticos enumeradas no anexo III, ponto 2, do Regulamento (UE) 2021/690 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0024)); ou
 
 d) De outras doenças que não as enumeradas no artigo 9.º, n.º 1, alínea d), do Regulamento (UE) 2016/429 que preencham os critérios previstos no artigo 226.º do referido regulamento.
 

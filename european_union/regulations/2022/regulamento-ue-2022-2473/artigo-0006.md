@@ -40,13 +40,13 @@ b) A medida foi adotada e entrou em vigor antes do início dos trabalhos relativ
 
 Em derrogação do disposto nos n.^os^ 1 e 2 do presente artigo, não se exige que tenham efeito de incentivo, ou considera-se que o têm, os auxílios das seguintes categorias:
 
-a) Auxílios destinados a compensar os custos de prevenção, controlo e erradicação de doenças dos animais, se estiverem preenchidas as condições previstas nos artigos 42.º, 49.º, 51.º e 53.º;
+a) Auxílios destinados a compensar os custos de prevenção, controlo e erradicação de doenças dos animais, se estiverem preenchidas as condições previstas no artigo 42.º;
 
-b) Auxílios destinados a remediar os danos causados por calamidades naturais, se estiverem preenchidas as condições previstas nos artigos 42.º, 49.º, 51.º e 53.º;
+b) Auxílios destinados a remediar os danos causados por calamidades naturais, se estiverem preenchidas as condições previstas no artigo 49.º;
 
-c) Auxílios destinados a remediar os danos causados por acontecimentos climáticos adversos equiparáveis a calamidades naturais;
+c) Auxílios destinados a remediar os danos causados por acontecimentos climáticos adversos equiparáveis a calamidades naturais, se estiverem preenchidas as condições previstas no artigo 51.º;
 
-d) Auxílios destinados a remediar os danos causados por animais protegidos, se estiverem preenchidas as condições previstas nos artigos 42.º, 49.º, 51.º e 53.º;
+d) Auxílios destinados a remediar os danos causados por animais protegidos, se estiverem preenchidas as condições previstas no artigo 53.º;
 
 e) Auxílios sob a forma de reduções ou isenções fiscais adotados pelos Estados-Membros ao abrigo do artigo 15.º, n.º 1, alínea f), e do artigo 15.º, n.º 3, da Diretiva 2003/96/CE, se estiverem preenchidas as condições previstas no artigo 56.º do presente regulamento;
 

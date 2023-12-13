@@ -32,11 +32,11 @@ b) A média de três dos cinco anos anteriores, excluindo os valores mais alto e
 
 12) «Pescador», uma pessoa singular que exerce atividades de pesca comercial reconhecidas pelo Estado-Membro em causa;
 
-13) «Produtos da pesca e da aquicultura», os produtos enumerados no anexo I do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0004));
+13) «Produtos da pesca e da aquicultura», os produtos enumerados no anexo I do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0004));
 
 14) «Setor das pescas e da aquicultura», o setor da economia que inclui todas as atividades de produção, transformação e comercialização dos produtos da pesca ou da aquicultura;
 
-15) «Capacidade de pesca», a arqueação de um navio em GT (arqueação bruta) e a sua potência em kW (quilowatts), como definidas nos artigos 4.º e 5.º do Regulamento (UE) 2017/1130 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0005));
+15) «Capacidade de pesca», a arqueação de um navio em GT (arqueação bruta) e a sua potência em kW (quilowatts), como definidas nos artigos 4.º e 5.º do Regulamento (UE) 2017/1130 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0005));
 
 16) «Porto de pesca», uma zona marítima ou terrestre oficialmente reconhecida por um Estado-Membro e constituída por infraestruturas e equipamentos que permitam, principalmente, a receção de navios de pesca, a carga e descarga das suas capturas, o armazenamento, receção e entrega dessas capturas e o embarque e desembarque de pescadores;
 
@@ -46,7 +46,7 @@ b) A média de três dos cinco anos anteriores, excluindo os valores mais alto e
 
 19) «Pesca interior», atividades de pesca efetuadas com fins comerciais em águas interiores por navios ou por outros engenhos, incluindo os utilizados para a pesca no gelo;
 
-20) «Espécies exóticas invasoras», as espécies exóticas invasoras que suscitam preocupação na União e as espécies exóticas invasoras que suscitam preocupação nos Estados-Membros, na aceção do artigo 3.º, n.^os^ 3 e 4, do Regulamento (UE) n.º 1143/2014 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0006)) («Regulamento (UE) n.º 1143/2014»);
+20) «Espécies exóticas invasoras», as espécies exóticas invasoras que suscitam preocupação na União e as espécies exóticas invasoras que suscitam preocupação nos Estados-Membros, na aceção do artigo 3.º, n.^os^ 3 e 4, do Regulamento (UE) n.º 1143/2014 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0006)) («Regulamento (UE) n.º 1143/2014»);
 
 21) «Calamidades naturais», terramotos, avalanches, deslizamentos de terras, inundações, tornados, furacões, erupções vulcânicas e incêndios florestais de origem natural;
 
@@ -58,12 +58,12 @@ b) A média de três dos cinco anos anteriores, excluindo os valores mais alto e
 
 25) «PME» ou «micro, pequenas e médias empresas», empresas que preenchem os critérios enunciados no anexo I;
 
-26) «Pequena pesca costeira», as atividades de pesca exercidas por: a) Navios de pesca de águas marinhas e interiores com um comprimento de fora a fora inferior a 12 metros e que não utilizam artes de pesca rebocadas, na aceção do artigo 2.º, ponto 1, do Regulamento (CE) n.º 1967/2006 do Conselho ([^7^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0007)); ou b) Pescadores apeados, nomeadamente mariscadores;
+26) «Pequena pesca costeira», as atividades de pesca exercidas por: a) Navios de pesca de águas marinhas e interiores com um comprimento de fora a fora inferior a 12 metros e que não utilizam artes de pesca rebocadas, na aceção do artigo 2.º, ponto 1, do Regulamento (CE) n.º 1967/2006 do Conselho ([^7^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0007)); ou b) Pescadores apeados, nomeadamente mariscadores;
 
 27) «Início dos trabalhos», o início dos trabalhos de construção relacionados com o investimento ou o primeiro compromisso firme de encomenda de equipamentos ou qualquer outro compromisso que torne o investimento irreversível, consoante o que acontecer primeiro. A compra de terrenos e os trabalhos preparatórios como a obtenção de autorizações e a realização de estudos de viabilidade não são considerados início dos trabalhos. No caso de aquisições, entende-se por «início dos trabalhos» o momento em que se adquirem os ativos diretamente ligados ao estabelecimento adquirido;
 
 28) «Serviços subvencionados», uma forma de auxílio em que o auxílio é concedido à empresa beneficiária final indiretamente, em espécie, e é pago ao prestador do serviço ou atividade em causa;
 
-29) «Empresa em dificuldade», uma empresa que preenche os critérios estabelecidos no artigo 2.º, ponto 18, do Regulamento (UE) n.º 651/2014 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0008));
+29) «Empresa em dificuldade», uma empresa que preenche os critérios estabelecidos no artigo 2.º, ponto 18, do Regulamento (UE) n.º 651/2014 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0008));
 
 2. Para além das definições constantes do n.º 1, são aplicáveis as definições previstas no artigo 4.º do Regulamento (UE) n.º 1380/2013, no artigo 2.º do Regulamento (UE) 2021/1139 e no artigo 5.º do Regulamento (UE) n.º 1379/2013.

@@ -18,4 +18,4 @@ a) À construção, aquisição, incluindo locação financeira, ou melhoramento
 
 b) À compra ou locação-compra de máquinas e equipamentos até ao valor de mercado do bem.
 
-4. O montante do auxílio concedido ao abrigo do presente artigo não pode exceder, em equivalente-subvenção bruto, uma taxa de intensidade máxima de auxílio de 100 % dos custos elegíveis. As taxas específicas de intensidade máxima de auxílio são as fixadas no anexo IV. Sempre que uma operação seja abrangida por várias das linhas 1 a 11 do anexo IV, aplica-se a taxa de intensidade máxima de auxílio mais alta.
+4. O montante do auxílio concedido nos termos do presente artigo não pode exceder, em equivalente-subvenção bruto, uma taxa de intensidade máxima de auxílio de 100 % dos custos elegíveis.

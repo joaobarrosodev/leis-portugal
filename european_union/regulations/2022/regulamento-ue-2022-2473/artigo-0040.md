@@ -4,7 +4,7 @@
 
 2.
 
-Os auxílios a que se refere o n.º 1 só podem ser concedidos se o encerramento da zona de produção ou de afinação classificada, em conformidade com o artigo 62.º do Regulamento de Execução (UE) 2019/627 da Comissão ([^22^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0022)), resultar da proliferação de plâncton produtor de toxinas ou da presença de plâncton que contenha biotoxinas que excedam os limites estabelecidos no anexo III, secção VII, capítulo V, do Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0023)), e desde que:
+Os auxílios a que se refere o n.º 1 só podem ser concedidos se o encerramento da zona de produção ou de afinação classificada, em conformidade com o artigo 62.º do Regulamento de Execução (UE) 2019/627 da Comissão ([^22^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0022)), resultar da proliferação de plâncton produtor de toxinas ou da presença de plâncton que contenha biotoxinas que excedam os limites estabelecidos no anexo III, secção VII, capítulo V, do Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0023)), e desde que:
 
 a) A contaminação dure mais de quatro meses consecutivos; ou
 

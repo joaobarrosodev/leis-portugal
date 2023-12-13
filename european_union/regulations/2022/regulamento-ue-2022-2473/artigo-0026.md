@@ -66,7 +66,7 @@ iii) medidas de redução da poluição física e química,
 
 iv) medidas que reduzam outras pressões físicas, incluindo o ruído submarino antropogénico, que afetem negativamente a biodiversidade,
 
-v) medidas positivas de conservação para proteger e conservar a fauna e a flora, incluindo a reintrodução ou o povoamento com espécies nativas ou a aplicação dos princípios da Infraestrutura Verde referidos na Comunicação da Comissão sobre a Infraestrutura Verde ([^14^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0014)), ou
+v) medidas positivas de conservação para proteger e conservar a fauna e a flora, incluindo a reintrodução ou o povoamento com espécies nativas ou a aplicação dos princípios da Infraestrutura Verde referidos na Comunicação da Comissão sobre a Infraestrutura Verde ([^14^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0014)), ou
 
 vi) medidas destinadas a prevenir, controlar ou eliminar as IAS.
 

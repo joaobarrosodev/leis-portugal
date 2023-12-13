@@ -12,7 +12,7 @@ b) investimentos a bordo ou em equipamentos que eliminem as devoluções evitand
 
 c) investimentos em equipamentos que limitem e, quando possível, eliminem os impactos físicos e biológicos da pesca no ecossistema ou no fundo do mar, ou
 
-d) investimentos em equipamentos que protejam as artes de pesca e as capturas contra os mamíferos e aves protegidos pela Diretiva 92/43/CEE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0012)) e pela Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0013)), desde que tal não comprometa a seletividade das artes de pesca e desde que sejam introduzidas todas as medidas adequadas para evitar danos físicos aos predadores.
+d) investimentos em equipamentos que protejam as artes de pesca e as capturas contra os mamíferos e aves protegidos pela Diretiva 92/43/CEE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0012)) e pela Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0013)), desde que tal não comprometa a seletividade das artes de pesca e desde que sejam introduzidas todas as medidas adequadas para evitar danos físicos aos predadores.
 
 3. O auxílio não pode ser concedido mais do que uma vez no período entre 1 de janeiro de 2023 e 31 de dezembro de 2029 para o mesmo tipo de equipamento no mesmo navio de pesca da União.
 

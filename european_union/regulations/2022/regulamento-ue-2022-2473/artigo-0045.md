@@ -20,7 +20,7 @@ ii) encontrar novos mercados e melhorar as condições de colocação no mercado
 
 iii) promover a qualidade e o valor acrescentado, facilitando:
 
-— o pedido de registo de um dado produto e a adaptação dos operadores em causa aos requisitos aplicáveis em matéria de conformidade e de certificação nos termos do Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0025)),
+— o pedido de registo de um dado produto e a adaptação dos operadores em causa aos requisitos aplicáveis em matéria de conformidade e de certificação nos termos do Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0025)),
 
 — a certificação e a promoção de produtos da pesca e da aquicultura sustentáveis, incluindo de produtos provenientes da pequena pesca costeira, e de métodos de transformação respeitadores do ambiente,
 

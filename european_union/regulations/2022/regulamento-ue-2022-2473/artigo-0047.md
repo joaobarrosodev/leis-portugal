@@ -1,6 +1,6 @@
 ###### Artigo 47.º — Auxílios à recolha, gestão, utilização e tratamento de dados no setor das pescas
 
-1. Os auxílios à recolha, gestão, utilização e tratamento de dados biológicos, ambientais, técnicos e socioeconómicos no setor das pescas que preencham as condições estabelecidas no capítulo I do presente regulamento são compatíveis com o mercado interno, na aceção do artigo 107.º, n.º 3, alínea c), do TFUE, e estão isentos da obrigação de notificação imposta pelo artigo 108.º, n.º 3, do TFUE, desde que apoiem a recolha, gestão e utilização de dados, tal como previsto no artigo 25.º, n.^os^ 1 e 2, do Regulamento (UE) n.º 1380/2013 e especificado no Regulamento (UE) 2017/1004 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0026)).
+1. Os auxílios à recolha, gestão, utilização e tratamento de dados biológicos, ambientais, técnicos e socioeconómicos no setor das pescas que preencham as condições estabelecidas no capítulo I do presente regulamento são compatíveis com o mercado interno, na aceção do artigo 107.º, n.º 3, alínea c), do TFUE, e estão isentos da obrigação de notificação imposta pelo artigo 108.º, n.º 3, do TFUE, desde que apoiem a recolha, gestão e utilização de dados, tal como previsto no artigo 25.º, n.^os^ 1 e 2, do Regulamento (UE) n.º 1380/2013 e especificado no Regulamento (UE) 2017/1004 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0026)).
 
 2.
 

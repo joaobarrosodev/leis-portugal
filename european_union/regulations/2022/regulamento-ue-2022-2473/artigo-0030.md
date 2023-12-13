@@ -48,7 +48,7 @@ c) As condições previstas nos artigos 21.º, 24.º e 27.º que sejam específi
 
 A fim de proteger e desenvolver a fauna e a flora aquáticas, os auxílios só podem apoiar:
 
-a) A gestão, restauração e monitorização de sítios NATURA 2000 afetados por atividades de pesca, e a recuperação de águas interiores nos termos da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/45f770c3-305d-11ee-9e98-01aa75ed71a1.0020.02/DOC_1#E0015)), incluindo zonas de reprodução e rotas de migração das espécies migradoras, sem prejuízo do artigo 26.º, n.º 2, alínea d), do presente regulamento, e, quando pertinente, com a participação dos pescadores em águas interiores;
+a) A gestão, restauração e monitorização de sítios NATURA 2000 afetados por atividades de pesca, e a recuperação de águas interiores nos termos da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/0d70c812-a040-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0015)), incluindo zonas de reprodução e rotas de migração das espécies migradoras, sem prejuízo do artigo 26.º, n.º 2, alínea d), do presente regulamento, e, quando pertinente, com a participação dos pescadores em águas interiores;
 
 b) A construção, modernização ou instalação de dispositivos fixos ou móveis destinados a proteger e revitalizar a fauna e a flora aquáticas, incluindo a sua preparação, monitorização e avaliação científicas.
 
