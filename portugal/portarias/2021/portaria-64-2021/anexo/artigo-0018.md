@@ -6,6 +6,6 @@
 
 3 - A seleção dos técnicos a afetar às ações deve ser efetuada pela ELEA e pelo coordenador técnico do CLDS.
 
-4 - As ELEA podem reafetar técnicos com quem têm contratos de trabalho, desde que cumpram os critérios estabelecidos no n.º 2 e fiquem afetos às ações a desenvolver a tempo completo.
+4 - As ELEA podem reafetar técnicos com quem têm contratos de trabalho sem termo, desde que cumpram os critérios estabelecidos no n.º 2 e fiquem afetos às ações a desenvolver a tempo completo.
 
-114065694
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 428/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/portaria/428-2023-229915932), em vigor a partir de 2023-12-13

@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor e produção de efeitos](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — REGULAMENTO DO «PROGRAMA DE CONTRATOS LOCAIS DE DESENVOLVIMENTO SOCIAL»](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais
@@ -42,7 +44,7 @@
 
 [Artigo 12.º — Entidade local executora das ações](anexo/artigo-0012.md)
 
-[Artigo 13.º — Coordenador técnico do CLDS](anexo/artigo-0013.md)
+[Artigo 13.º — Constituição de Equipas Técnicas do CLDS](anexo/artigo-0013.md)
 
 ### Capítulo III — Normas procedimentais
 

@@ -22,7 +22,7 @@ f) Demonstrar capacidade de coordenação técnica, administrativa e financeira.
 
 a) Dinamizar e coordenar a execução do plano de ação, previsto no artigo 6.º, e correspondente orçamento;
 
-b) Desenvolver a totalidade ou parte das ações previstas no n.º 4 do artigo 6.º;
+b) Desenvolver as ações previstas no n.º 4 do artigo 6.º;
 
 c) Receber e gerir o financiamento e transferi-lo para as restantes entidades da parceria, quando existam;
 
@@ -35,3 +35,5 @@ f) Garantir, através do coordenador técnico, a recolha dos comprovativos do cu
 g) Garantir a organização e a produção documental necessária à elaboração de relatórios de execução e final do CLDS;
 
 h) Garantir o cumprimento das disposições nacionais e comunitárias decorrentes do financiamento comunitário, quando aplicável.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 428/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/portaria/428-2023-229915932), em vigor a partir de 2023-12-13
