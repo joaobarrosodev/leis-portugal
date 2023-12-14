@@ -60,7 +60,7 @@ ex 06 02 *Populus* L.
 
 ex 06 02 [**►M13**](http://publications.europa.eu/resource/celex/32023R0158) *Prunus* L., com exceção de vegetais para plantação com a raiz nua, em dormência, sem folhas, de *Prunus domestica* enxertados em porta-enxertos de *Prunus cerasifera* originários da Ucrânia**◄**
 
-ex 06 02 *Quercus* L.
+ex 06 02 [**►M20**](http://publications.europa.eu/resource/celex/32023R2743) *Quercus* L., com exceção de: — vegetais para plantação com um máximo de 15 anos, com um diâmetro máximo de 80 mm na base do caule, de *Quercus petraea*, originários do Reino Unido, e — vegetais para plantação com um máximo de 15 anos, com um diâmetro máximo de 80 mm na base do caule, de *Quercus robur*, originários do Reino Unido. **◄**
 
 ex 06 02 [**►M7**](http://publications.europa.eu/resource/celex/32022R0490) *Robinia* L., com exceção de vegetais para plantação em dormência enxertados com a raiz nua, com um diâmetro máximo de 2,5 cm, de *Robinia pseudoacacia* L. originários de Israel e de vegetais para plantação com um máximo de sete anos, com um diâmetro máximo de 25 cm, de *Robinia pseudoacacia* L. originários da Turquia**◄**
 
