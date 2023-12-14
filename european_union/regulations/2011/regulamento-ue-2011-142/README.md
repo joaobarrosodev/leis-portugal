@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-12-05 | REGULAMENTO (UE) 2021/1925 e mais 2 atos |
 | 2022-03-28 | REGULAMENTO (UE) 2022/384 DA COMISSÃO de 4 de março de 2022 |
 | 2022-04-17 | M33 |
+| 2023-12-14 | REGULAMENTO (UE) 2023/2613 |
