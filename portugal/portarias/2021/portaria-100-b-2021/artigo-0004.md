@@ -1,14 +1,14 @@
-###### Artigo 4.º — Direção de Serviços de Desenvolvimento de Modelos Organizacionais e Promoção da Inovação
+###### Artigo 4.º — Conhecimento
 
-À Direção de Serviços de Desenvolvimento de Modelos Organizacionais e Promoção da Inovação, abreviadamente designada por DSMOPI, compete:
+À Conhecimento compete:
 
-a) Estimular a inovação na Administração Pública, como estratégia e capacidade para promover a concretização das missões das entidades públicas que permitam respostas rápidas e antecipem necessidades;
+a) (Revogada.)
 
-b) Estimular as práticas inovadoras de gestão em particular, a inovação no trabalho, nomeadamente nos domínios da valorização dos recursos humanos, dos ambientes de trabalho e dos modelos de gestão pública;
+b) (Revogada.)
 
 c) Conceber, desenvolver e disseminar modelos pedagógicos e recursos didáticos inovadores;
 
-d) Promover sistemas de capacitação que permitam compreender a necessidade de inovar e induzam novos comportamentos e atitudes nos trabalhadores e dirigentes da Administração Pública, desenvolvendo uma cultura de inovação;
+d) (Revogada.)
 
 e) Promover a experimentação, apoiando os serviços no desenvolvimento, implementação, avaliação e partilha de novas soluções de gestão;
 
@@ -18,30 +18,50 @@ g) Estimular a adoção de modelos de gestão da inovação adequados às necess
 
 h) Monitorizar e divulgar as práticas de inovação na Administração Pública, desenvolvendo o conhecimento sobre a matéria;
 
-i) Apresentar propostas de novos incentivos à inovação na gestão pública;
+i) (Revogada.)
 
-j) Colaborar com as demais entidades do ecossistema nacional de inovação para a Administração Pública;
+j) (Revogada.)
 
-k) Desenvolver parcerias com entidades de outros países e organizações multilaterais em matéria de inovação;
+k) (Revogada.)
 
-l) Desenvolver projetos de investigação e estudos aplicados no domínio das políticas públicas na área da administração e gestão públicas;
+l) Estimular e desenvolver a investigação e estudos aplicados no domínio das políticas públicas de formação e qualificação na área da administração e gestão públicas, em articulação com o sistema científico e tecnológico;
 
-m) Manter um dispositivo de análise organizacional sistemática da administração central do Estado que assegure uma visão global das estruturas e processos de gestão e respetivos regimes jurídicos;
+m) (Revogada.)
 
-n) Emitir parecer sobre as propostas relativas ao regime jurídico da criação, fusão, reestruturação e extinção de serviços públicos;
+n) (Revogada.)
 
-o) Identificar, ativamente, oportunidades de racionalização de estruturas orgânicas, eliminando concorrências estruturais;
+o) (Revogada.)
 
-p) Incentivar a definição de modelos organizacionais com capacidade adaptativa;
+p) (Revogada.)
 
-q) Apoiar o desenvolvimento de novos instrumentos e metodologias de trabalho e de gestão que promovam a eficiência, a valorização dos trabalhadores e as boas condições de trabalho nos serviços públicos, dinamizando a sua aplicação;
+q) (Revogada.)
 
 r) Implementar planos de ação para o desenvolvimento organizacional da Administração Pública, estimulando a inovação e a implementação de práticas de gestão de referência;
 
-s) Promover a cocriação e implementação de processos de valor acrescentado sustentáveis focalizados no cliente e no cidadão;
+s) (Revogada.)
 
 t) Estimular a identificação e reconhecimento de boas práticas através da divulgação e acompanhamento e candidaturas a prémios, nacionais e internacionais, no âmbito da gestão pública;
 
 u) Colaborar com outros organismos públicos, nacionais ou, em articulação com a DGAEP, com organismos estrangeiros, através da realização de estudos e da prestação de assistência técnica especialmente adaptados às necessidades que decorrem da implementação das reformas da Administração Pública;
 
 v) Realizar trabalhos de consultoria para melhoria das organizações e dos serviços prestados na Administração Pública.
+
+w) Propor a definição de áreas estratégicas para a formação e desenvolvimento profissional dos dirigentes e dos trabalhadores da Administração Pública, em colaboração com a Formação;
+
+x) Contribuir para a atualização da oferta formativa do INA, I. P., identificando prioridades de formação e capacitação para a Administração Pública em articulação com linhas de orientação estratégica e critérios de prioridade da implementação das políticas públicas;
+
+y) Elaborar candidaturas a programas de financiamento no âmbito das áreas de intervenção do INA, I. P.;
+
+z) Promover o desenvolvimento e aprofundamento da oferta formativa e de protocolos de cooperação e soluções de aprendizagem inovadoras, em colaboração com instituições públicas e privadas;
+
+aa) Identificar problemas de investigação e enquadramento conceptual geral, com enfoque na investigação transversal e longitudinal e nas abordagens que antecipam e preparam para as transformações futuras necessárias face às tendências registadas nas políticas e na gestão públicas;
+
+bb) Assegurar os instrumentos de planeamento, monitorização, reporte e avaliação da atividade do INA, I. P.;
+
+cc) Assegurar a gestão dos recursos documentais, mantendo atualizado o acervo bibliográfico, as bases bibliográficas, de sumários e arquivo digital e tratando, disponibilizando e difundindo a informação e legislação nacional e comunitária junto dos utilizadores;
+
+dd) Participar em redes de informação bibliográfica em áreas de interesse para a Administração Pública e estabelecer parcerias com instituições nacionais e estrangeiras nas áreas da documentação, informação e editorial;
+
+ee) Assegurar a gestão, funcionamento e desenvolvimento da INA Editora e respetiva loja online, planeando e promovendo a edição de publicações, em suporte papel ou digital, com interesse para o INA, I. P., e para a Administração Pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 433/2023 - Diário da República n.º 239/2023, Série I de 2023-12-13](https://diariodarepublica.pt/dr/detalhe/portaria/433-2023-230006496), em vigor a partir de 2023-12-14

@@ -1,12 +1,12 @@
-###### Artigo 6.º — Direção de Serviços de Gestão de Recursos Humanos, Financeiros e Patrimoniais
+###### Artigo 6.º — Recursos
 
-À Direção de Serviços de Gestão de Recursos Humanos, Financeiros e Patrimoniais, abreviadamente designada por DSRHFP, compete:
+À Recursos compete:
 
 a) O planeamento, coordenação e gestão dos recursos humanos, financeiros e patrimoniais, de acordo com os objetivos estratégicos e operacionais do INA, I. P.;
 
 b) Promover os processos de diagnóstico de necessidades de recrutamento e de formação, de gestão da formação, de gestão e avaliação do desempenho individual e o balanço social dos trabalhadores no INA, I. P.;
 
-c) Assegurar os instrumentos de planeamento, monitorização, controlo, reporte e avaliação da atividade do INA, I. P.;
+c) (Revogada.)
 
 d) Assegurar a elaboração e execução do orçamento do INA, I. P., analisando em permanência a evolução do mesmo e prestando informações periódicas que permitam o seu controlo;
 
@@ -30,6 +30,8 @@ m) Gerir a infraestrutura tecnológica das páginas Internet e intranet, o data 
 
 n) Assegurar a receção, classificação, registo e distribuição interna de correspondência entrada, assim como todo o serviço de expedição de correspondência;
 
-o) Assegurar a gestão dos serviços de reprografia do INA, I. P.;
+o) (Revogada.)
 
 p) Assegurar a organização e gestão do arquivo corrente e intermédio do INA, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 433/2023 - Diário da República n.º 239/2023, Série I de 2023-12-13](https://diariodarepublica.pt/dr/detalhe/portaria/433-2023-230006496), em vigor a partir de 2023-12-14
