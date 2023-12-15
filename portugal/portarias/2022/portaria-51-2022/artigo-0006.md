@@ -24,7 +24,7 @@ j) Não é permitido o exercício da pesca em áreas consideradas como abrigos, 
 
 k) As redes não podem permanecer caladas por mais de 24 horas consecutivas em cada período de 36 horas;
 
-l) A apanha de animais marinhos apenas é permitida do nascer ao pôr do sol.
+l) A apanha de animais marinhos sem auxílio de embarcação apenas é permitida do nascer ao pôr do sol.
 
 2 - O exercício da pesca comercial nas zonas definidas no artigo 1.º está ainda sujeito, por razões de segurança, aos seguintes condicionamentos:
 
@@ -37,3 +37,5 @@ c) Proibição de pesca em frente do cais industrial, na área interior do porto
 d) Proibição de pesca nas zonas balneares, durante a respetiva época, a menos de 100 m da linha da praia ou de local como tal demarcado.
 
 3 - Em caso de avaria, sinistro ou qualquer outra razão de força maior que impeça o cumprimento do disposto na alínea k) do n.º 1, bem como no caso de abandono de artes na água, deverá ser dado conhecimento imediato à capitania do respetivo porto.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 437/2023 - Diário da República n.º 240/2023, Série I de 2023-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/437-2023-230090188), em vigor a partir de 2023-12-15

@@ -38,4 +38,8 @@ o) Sacho, constituído por uma peça metálica de pequena dimensão, fixado a um
 
 p) Ancinho de mão, constituído por uma travessa de comprimento máximo de 30 cm, com 8 a 10 dentes, sendo o comprimento máximo dos dentes de 10 cm, o espaçamento mínimo entre dentes de 15 mm e o comprimento máximo do cabo de 25 cm.
 
-2 - Podem ainda ser usados como auxiliares de pesca o bicheiro e o camaroeiro ou xalavar de rede simples, com uma malhagem mínima de 20 mm.
+q) Camaroeiro - arte de pesca de levantar dirigida à pesca do caranguejo, constituída por um saco de rede de forma cónica, entralhado num aro circular, do qual saem pernadas que se reúnem formando uma alça, onde amarra o cabo de alagem, tendo as seguintes características: diâmetro máximo do aro 60 cm, altura máxima do saco 40 cm, malhagem mínima do saco 20 mm, com um número máximo de 20 por embarcação.
+
+2 - Podem ainda ser usados como auxiliares de pesca o bicheiro, para recolha ou elevação de exemplares capturados de grandes dimensões e o xalavar, também designado por camaroeiro, constituído por uma rede simples, com uma malhagem mínima de 20 mm, sendo, em ambos os casos, permitido o uso de duas unidades por embarcação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 437/2023 - Diário da República n.º 240/2023, Série I de 2023-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/437-2023-230090188), em vigor a partir de 2023-12-15

@@ -28,4 +28,6 @@
 
 [Artigo 13.º — Revogação](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — [a que se refere a alínea l) do n.º 1 do artigo 3.º]](anexo-i/anexo.md)
