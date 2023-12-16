@@ -8,6 +8,8 @@ b) O plano anual de atividades e orçamento;
 
 c) O relatório anual de execução de atividades;
 
-d) Outros instrumentos consensualizados pela comissão de cogestão da área protegida que obtenham parecer prévio do respetivo conselho estratégico.
+d) Outros instrumentos consensualizados pela comissão de cogestão da área protegida que obtenham parecer prévio favorável do respetivo conselho estratégico.
 
 2 - Os instrumentos referidos no número anterior devem ter por referência o plano ou programa especial da área protegida, os respetivos regulamentos e demais elementos aprovados ao abrigo do Decreto-Lei n.º 80/2015, de 14 de maio, e a legislação aplicável na área da conservação da natureza e da biodiversidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2023 - Diário da República n.º 222/2023, Série I de 2023-11-16](https://diariodarepublica.pt/dr/detalhe/lei/63-2023-224366836), em vigor a partir de 2023-12-16

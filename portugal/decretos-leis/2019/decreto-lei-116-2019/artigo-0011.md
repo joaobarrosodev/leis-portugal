@@ -14,4 +14,8 @@ e) Identificar e analisar problemas que revelam natureza sistémica e que afetam
 
 f) Apoiar a execução de medidas e ações do Plano de Cogestão da área protegida, nomeadamente através do disposto no número seguinte.
 
+g) Apreciar e emitir parecer nos casos em que, pelo menos, 50 % dos municípios abrangidos por uma área protegida de âmbito nacional proponham junto do ICNF, I. P., a adoção do modelo de cogestão.
+
 2 - O regulamento interno do Conselho Estratégico pode prever secções especializadas em função dos setores de atividades relevantes para o desenvolvimento sustentável da área protegida.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2023 - Diário da República n.º 222/2023, Série I de 2023-11-16](https://diariodarepublica.pt/dr/detalhe/lei/63-2023-224366836), em vigor a partir de 2023-12-16

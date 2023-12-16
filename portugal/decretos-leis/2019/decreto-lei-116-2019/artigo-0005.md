@@ -8,8 +8,14 @@ b) Estabelecer procedimentos concertados que visem um melhor desempenho na salva
 
 c) Gerar uma relação de maior proximidade aos cidadãos e às entidades relevantes para a promoção do desenvolvimento sustentável da área protegida.
 
+d) Contribuir, ao nível da devida articulação entre entidades presentes na área protegida, para os objetivos de conservação da natureza, de proteção da biodiversidade e de restauro ecológico;
+
+e) Contribuir para a resiliência do território onde se insere a área protegida e para a gestão efetiva dos seus riscos naturais, reforçando a coordenação e a articulação institucional.
+
 2 - O modelo de cogestão a adotar pressupõe:
 
 a) A participação dos municípios e dos representantes das entidades relevantes para a promoção do desenvolvimento sustentável da respetiva área protegida;
 
 b) O cumprimento dos princípios e das normas legais e regulamentares aplicáveis às áreas protegidas, em especial as previstas no RJCNB e na ENCNB 2030.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2023 - Diário da República n.º 222/2023, Série I de 2023-11-16](https://diariodarepublica.pt/dr/detalhe/lei/63-2023-224366836), em vigor a partir de 2023-12-16

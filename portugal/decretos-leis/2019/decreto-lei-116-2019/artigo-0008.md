@@ -6,7 +6,7 @@ a) Garantir que a cogestão da área protegida é desenvolvida no respeito pelo 
 
 b) Contribuir para o desenvolvimento das atividades locais em harmonia com os valores presentes, incorporando inovação e criatividade;
 
-c) Viabilizar ações de promoção ambiental, económica e social, de sensibilização e comunicação, através da elaboração e execução dos instrumentos de cogestão na área protegida;
+c) Viabilizar ações de promoção ambiental, económica e social, de sensibilização e comunicação, através da elaboração e execução dos instrumentos de gestão na área protegida;
 
 d) Dinamizar ações, em articulação com os diferentes agentes regionais e das Administrações central e local, para o desenvolvimento integrado da área protegida, bem como estimular a participação e a iniciativa da sociedade civil, designadamente através de ações de sensibilização e de projetos educativos;
 
@@ -31,3 +31,5 @@ m) Acompanhar a elaboração, alteração ou revisão do programa especial da á
 n) Elaborar e aprovar o regulamento interno necessário ao seu bom desempenho.
 
 2 - Para efeitos do acompanhamento previsto na alínea m) do número anterior, deve ser prevista a participação, nos termos adequados para o efeito, da comissão de cogestão na comissão consultiva do programa especial, a constituir nos termos previstos na alínea h) do n.º 1 do artigo 46.º do Decreto-Lei n.º 80/2015, de 14 de maio.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2023 - Diário da República n.º 222/2023, Série I de 2023-11-16](https://diariodarepublica.pt/dr/detalhe/lei/63-2023-224366836), em vigor a partir de 2023-12-16

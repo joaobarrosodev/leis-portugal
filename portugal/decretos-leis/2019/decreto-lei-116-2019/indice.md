@@ -53,3 +53,5 @@
 [Artigo 22.º — Integração nos instrumentos de planeamento do Instituto da Conservação da Natureza e das Florestas, I. P.](artigo-0022.md)
 
 [Artigo 23.º — Produção de efeitos](artigo-0023.md)
+
+[Assinatura](assinatura.md)
