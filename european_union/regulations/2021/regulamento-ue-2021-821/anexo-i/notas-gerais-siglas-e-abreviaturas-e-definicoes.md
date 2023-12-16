@@ -1,6 +1,6 @@
 #### Notas gerais, siglas e abreviaturas e definições
 
-1. Para o controlo dos produtos concebidos ou modificados para uso militar, consultar a(s) lista(s) correspondente(s) de controlo do material de guerra mantida(s) por cada um dos Estados-Membros da UE. As referências "VER TAMBÉM A LISTA DE MATERIAL DE GUERRA" contidas no presente anexo remetem para essas listas.
+1. Para o controlo dos produtos concebidos ou modificados para uso militar, consultar a Lista Militar Comum da União Europeia ([^9^](http://publications.europa.eu/resource/cellar/f1294542-b46e-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0009)) e a(s) lista(s) correspondente(s) de controlo do material de guerra mantida(s) por cada um dos Estados-Membros da UE. As referências "VER TAMBÉM A LISTA DE MATERIAL DE GUERRA" contidas no presente anexo remetem para essas listas.
 
 2. O objetivo dos controlos referidos no presente anexo não deve ser contrariado pela exportação de produtos não sujeitos a controlo (incluindo instalações) que contenham um ou mais componentes sujeitos a controlo, nos casos em que o ou os componentes sujeitos a controlo sejam o elemento principal desses produtos e possam ser removidos ou utilizados para outros fins.
 
@@ -8,9 +8,7 @@
 
 3. Os produtos especificados no presente anexo incluem tanto os produtos novos como os usados.
 
-4. Nalguns casos, os produtos químicos estão indicados na lista pelo nome e pelo número CAS. A lista aplica-se aos produtos químicos com a mesma fórmula estrutural (p. ex., os hidratos, as formas marcadas isotopicamente ou todos os estereoisómeros possíveis), seja qual for o seu nome ou número CAS. A apresentação dos números CAS destina-se a ajudar a identificar determinado produto químico ou mistura química, independentemente da nomenclatura. Os números CAS não podem ser utilizados como identificadores únicos, uma vez que algumas formas de um produto químico enumerado na lista têm números CAS diferentes e que as misturas que contêm determinado produto químico enumerado também podem ter números CAS diferentes.
-
-(Ler em conjugação com a Secção E da Categoria 0.)
+4. Nalguns casos, os produtos químicos estão indicados na lista pelo nome e pelo número CAS. A lista aplica-se aos produtos químicos com a mesma fórmula estrutural (incluindo os hidratos, as formas marcadas isotopicamente ou todos os estereoisómeros possíveis), seja qual for o seu nome ou número CAS. A apresentação dos números CAS destina-se a ajudar a identificar determinado produto químico ou mistura química, independentemente da nomenclatura. Os números CAS não podem ser utilizados como identificadores únicos, uma vez que algumas formas de um produto químico enumerado na lista têm números CAS diferentes e que as misturas que contêm determinado produto químico enumerado também podem ter números CAS diferentes.
 
 A "tecnologia" diretamente associada a qualquer dos produtos incluídos na categoria 0 está sujeita a controlo em conformidade com o disposto para a categoria 0.
 
@@ -20,27 +18,23 @@ A aprovação de produtos para exportação autoriza também a exportação para
 
 O controlo da transferência de "tecnologia" não se aplica às informações "do domínio público" nem à "investigação científica fundamental".
 
-(Ler em conjugação com a secção E das categorias 1 a 9.)
-
 A exportação da "tecnologia" "necessária" para o "desenvolvimento", a "produção" ou a "utilização" de produtos incluídos nas categorias 1 a 9 está sujeita a controlo em conformidade com o disposto para as categorias 1 a 9.
 
 A "tecnologia" "necessária" para o "desenvolvimento", a "produção" ou a "utilização" de produtos sujeitos a controlo mantém-se sujeita a controlo mesmo quando aplicável a produtos não sujeitos a controlo.
 
 Os controlos não se aplicam à "tecnologia" mínima necessária para a instalação, exploração, manutenção (verificação) ou reparação de produtos não sujeitos a controlo ou cuja exportação tenha sido autorizada.
 
-*Nota*: *Isto não isenta a "tecnologia" especificada em 1E002.e., 1E002.f., 8E002.a. e 8E002.b.*
+*Nota:* *Isto não isenta a "tecnologia" especificada em 1E002.e., 1E002.f., 8E002.a. e 8E002.b.*
 
 O controlo das transferências de "tecnologia" não se aplica às informações "do domínio público", à "investigação científica fundamental", nem à informação mínima necessária para os pedidos de patente.
 
-(A presente nota revoga todo e qualquer controlo no âmbito da Secção D da categoria 0)
-
-A secção D da categoria 0 da presente lista não abrange o "software" que é o "código-objeto" mínimo necessário para a instalação, exploração, manutenção (verificação) ou reparação dos produtos cuja exportação tenha sido autorizada.
+A secção D da categoria 0 da presente lista não abrange o "*software*" que é o "código-objeto" mínimo necessário para a instalação, exploração, manutenção (verificação) ou reparação dos produtos cuja exportação tenha sido autorizada.
 
 A aprovação de produtos para exportação autoriza também a exportação para o mesmo utilizador final do "código-objeto" mínimo necessário para a instalação, exploração, manutenção (verificação) ou reparação desses produtos.
 
-*Nota*: *A Nota sobre o Software Nuclear não isenta o "software" especificado na categoria 5 — parte 2 ("Segurança da informação").*
+*Nota:* *A Nota sobre o Software Nuclear não isenta o "software" especificado na categoria 5 — parte 2 ("Segurança da informação").*
 
-As categorias 1 a 9 da presente lista não abrangem o "software" que:
+As categorias 1 a 9 da presente lista não abrangem o "*software*" que:
 
 a. Esteja geralmente à disposição do público em virtude de ser:
 
@@ -56,15 +50,15 @@ d. Encomenda por telefone; e
 
 2. Serem concebidos para serem instalados pelo utilizador sem necessidade de assistência técnica importante por parte do fornecedor;
 
-*Nota*: *O ponto a. da Nota Geral sobre o Software não isenta o "software" especificado na categoria 5, parte 2 ("Segurança da informação").*
+*Nota:* *O ponto a. da Nota Geral sobre o Software não isenta o "software" especificado na categoria 5, parte 2 ("Segurança da informação").*
 
 b. "Do domínio público"; ou
 
 c. O "código-objeto" mínimo necessário para a instalação, exploração, manutenção (verificação) ou reparação dos produtos cuja exportação tenha sido autorizada.
 
-*Nota*: *O ponto c. da Nota Geral sobre o Software não isenta o "software" especificado na categoria 5, parte 2 ("Segurança da informação").*
+*Nota:* *O ponto c. da Nota Geral sobre o Software não isenta o "software" especificado na categoria 5, parte 2 ("Segurança da informação").*
 
-Elementos ou funções de "segurança da informação" devem ser considerados em relação ao disposto na categoria 5, parte 2, ainda que se trate de componentes, "software" ou funções de outros elementos.
+Elementos ou funções de "segurança da informação" devem ser considerados em relação ao disposto na categoria 5, parte 2, ainda que se trate de componentes, "*software*" ou funções de outros elementos.
 
 Em conformidade com as regras estabelecidas no Código de Redação Interinstitucional, para os textos em língua portuguesa publicados no *Jornal Oficial da União Europeia*:
 
@@ -72,165 +66,165 @@ Em conformidade com as regras estabelecidas no Código de Redação Interinstitu
 
 — Os números inteiros são apresentados em séries de três algarismos separadas por um espaço protegido.
 
-O texto reproduzido no presente anexo segue a prática descrita *supra*.
+O texto reproduzido no presente anexo segue a prática descrita *supra.*
 
-Para siglas ou acrónimos utilizados como termos definidos, ver "Definições dos termos utilizados no presente anexo".
+Para siglas e abreviaturas utilizadas como termos definidos, ver 'Definições dos termos utilizados no presente anexo'.
 
 | **SIGLAS E ABREVIATURAS** |  |
 | --- | --- |
-| ABEC | Annular Bearing Engineers Committee (Comité de Engenharia de Rolamentos Anulares) |
-| ABMA | American Bearing Manufacturers Association (Associação Americana de Fabricantes de Rolamentos) |
-| ADC | Conversor analógico-digital |
-| AGMA | American Gear Manufacturers' Association (Associação Americana de Fabricantes de Engrenagens) |
-| AHRS | Attitude and Heading Reference Systems (Sistemas de Referência de Atitude e de Rumo) |
-| AISI | American Iron and Steel Institute (Instituto Americano do Ferro e do Aço) |
-| ALE | Atomic Layer Epitaxy (Epitaxia por Camadas Atómicas) |
-| ALU | Arithmetic Logic Unit (Unidade Lógica Aritmética) |
-| ANSI | American National Standards Institute (Instituto Nacional Americano de Normas) |
-| APP | Adjusted Peak Performance (Pico de Desempenho Ajustado (PDA)) |
-| APU | Unidade auxiliar de potência |
-| ASTM | American Society for Testing and Materials (Sociedade Americana de Ensaios e Materiais) |
-| ATC | Controlo do tráfego aéreo |
-| BJT | Transístores bipolares de junção |
-| BPP | Beam Parameter Product (Produto dos parâmetros do feixe) |
-| BSC | Base Station Controller (Controlador de estação de base) |
-| CAD | Computer-Aided-Design (Conceção assistida por computador) |
-| CAS | Chemical Abstracts Service (Serviço de Resumos de Química) |
-| CCD | Charge Coupled Device (Dispositivos de acoplamento por carga) |
-| CDU | Control and Display Unit (Unidade de controlo e visualização) |
-| CEP | Circular Error Probable (Erro circular provável) |
-| CMM | Coordinate Measuring Machine (Máquina de Medição por Coordenadas) |
-| CMOS | Complementary Metal Oxide Semiconductor (Semicondutor de Óxido Metálico Complementar) |
-| CNTD | Controlled Nucleation Thermal Deposition (Deposição Térmica com Nucleação Controlada) |
-| CPLD | Complex Programmable Logic Device (Dispositivo Lógico Programável Complexo); |
-| CPU | Central Processing Unit (Unidade Central de Processamento) |
-| CVD | Chemical Vapour Deposition (Deposição Química em Fase Vapor) |
-| CW | Chemical Warfare (Guerra Química) |
-| CW (lasers) | Continuous Wave (Onda Contínua) |
-| DAC | Digital-to-Analogue Converter (Conversor Digital-Analógico) |
-| DANL | Displayed Average Noise Level (Nível de Ruído Médio Apresentado) |
-| DBRN | Data-Base Referenced Navigation (Navegação Referenciada com Recurso a Bases de Dados). |
-| DDS | Direct Digital Synthesizer (Sintetizador Digital Direto) |
-| DMA | Dynamic Mechanical Analysis (Análise Mecânica Dinâmica) |
-| DME | Distance Measuring Equipment (Equipamento de Medição de Distâncias) |
-| DMOSFET | Diffused Metal Oxide Semiconductor Field Effect Transistor (Transístores de Efeito de Campo em Tecnologia MOS com difusão) |
-| DS | Directionally Solidified (Solidificação Dirigida) |
-| EB | Exploding Bridge (Ponte Explosiva) |
-| EB-PVD | Electron Beam Physical Vapour Deposition (Deposição em Fase Vapor por Processo Físico com Feixe de Eletrões) |
-| EBW | Exploding Bridge Wire (Fio de Ponte Explosiva) |
-| ECAD | Electronic Computer-Aided Design (Desenho de Eletrónica Assistido por Computador) |
-| ECM | Electro-Chemical Machining (Maquinagem Eletroquímica) |
-| EDM | Electrical Discharge Machines (Máquinas de Eletroerosão) |
-| EFI | Exploding Foil Initiators (Desencadeadores de Folha Fina Explosiva) |
-| EIRP | Effective Isotropic Radiated Power (Potência Efetiva de Radiação Isotrópica) |
-| EMP | Electromagnetic Pulse (Impulso Eletromagnético) |
-| ENOB | Número Efetivo de Bits |
-| ERF | Electrorheological Finishing (Acabamento Eletrorreológico) |
-| ERP | Effective Radiated Power (Potência Efetiva Radiada) |
-| ESD | Electrostatic Discharge (Descarga Eletrostática) |
-| ETO | Emitter Turn-Off Thyristor (Tirístor de Bloqueio por Emissor) |
-| ETT | Electrical Triggering Thyristor (Tirístor Ativado pela Eletricidade) |
+| ABEC | *Annular Bearing Engineers Committee* (Comité de Engenharia de Rolamentos Anulares) |
+| ABMA | *American Bearing Manufacturers Association* (Associação Americana de Fabricantes de Rolamentos) |
+| ADC | *Analogue-to-Digital Converter* (Conversor Analógico-Digital) |
+| AGMA | *American Gear Manufacturers' Association* (Associação Americana de Fabricantes de Engrenagens) |
+| AHRS | *Attitude ansd Heading Reference Systems* (Sistemas de Referência de Atitude e de Rumo) |
+| AISI | *American Iron and Steel Institute* (Instituto Americano do Ferro e do Aço) |
+| ALE | *Atomic Layer Epitaxy* (Epitaxia por Camadas Atómicas) |
+| ALU | *Arithmetic Logic Unit* (Unidade Lógica Aritmética) |
+| ANSI | *American National Standards Institute* (Instituto Nacional Americano de Normas) |
+| APP | *Adjusted Peak Performance* (Pico de Desempenho Ajustado (PDA)) |
+| APU | *Auxiliary Power Unit* (Unidade auxiliar de potência) |
+| ASTM | *American Society for Testing and Materials* (Sociedade Americana de Ensaios e Materiais) |
+| ATC | *Air Traffic Control* (Controlo do tráfego aéreo) |
+| BJT | *Bipolar Junction Transistors* (Transístores bipolares de junção) |
+| BPP | *Beam Parameter Product* (Produto dos parâmetros do feixe) |
+| BSC | *Base Station Controller* (Controlador de estação de base) |
+| CAD | *Computer-Aided-Design* (Conceção assistida por computador) |
+| CAS | *Chemical Abstracts Service* (Serviço de Resumos de Química) |
+| CCD | *Charge Coupled Device* (Dispositivos de acoplamento por carga) |
+| CDU | *Control and Display Unit* (Unidade de controlo e visualização) |
+| CEP | *Circular Error Probable* (Erro circular provável) |
+| CMM | *Coordinate Measuring Machine* (Máquina de Medição por Coordenadas) |
+| CMOS | *Complementary Metal Oxide Semiconductor* (Semicondutor de Óxido Metálico Complementar) |
+| CNTD | *Controlled Nucleation Thermal Deposition* (Deposição Térmica com Nucleação Controlada) |
+| CPLD | *Complex Programmable Logic Device* (Dispositivo Lógico Programável Complexo); |
+| CPU | *Central Processing Unit* (Unidade Central de Processamento) |
+| CVD | *Chemical Vapour Deposition* (Deposição Química em Fase Vapor) |
+| CW | *Chemical Warfare* (Guerra Química) |
+| CW (*lasers*) | *Continuous Wave* (Onda Contínua) |
+| DAC | *Digital-to-Analogue Converter* (Conversor Digital-Analógico) |
+| DANL | *Displayed Average Noise Level* (Nível de Ruído Médio Apresentado) |
+| DBRN | *Data-Base Referenced Navigation* (Navegação Referenciada com Recurso a Bases de Dados). |
+| DDS | *Direct Digital Synthesizer* (Sintetizador Digital Direto) |
+| DMA | *Dynamic Mechanical Analysis* (Análise Mecânica Dinâmica) |
+| DME | *Distance Measuring Equipment* (Equipamento de Medição de Distâncias) |
+| DMOSFET | *Diffused Metal Oxide Semiconductor Field Effect Transistor* (Transístores de Efeito de Campo em Tecnologia MOS com difusão) |
+| DS | *Directionally Solidified* (Solidificação Dirigida) |
+| EB | *Exploding Bridge* (Ponte Explosiva) |
+| EB-PVD | *Electron Beam Physical Vapour Deposition* (Deposição em Fase Vapor por Processo Físico com Feixe de Eletrões) |
+| EBW | *Exploding Bridge Wire* (Fio de Ponte Explosiva) |
+| ECAD | *Electronic Computer-Aided Design* (Desenho de Eletrónica Assistido por Computador) |
+| ECM | *Electro-Chemical Machining* (Maquinagem Eletroquímica) |
+| EDM | *Electrical Discharge Machines* (Máquinas de Eletroerosão) |
+| EFI | *Exploding Foil Initiators* (Desencadeadores de Folha Fina Explosiva) |
+| EIRP | *Effective Isotropic Radiated Power* (Potência Efetiva de Radiação Isotrópica) |
+| EMP | *Electromagnetic Pulse* (Impulso Eletromagnético) |
+| ENOB | *Effective Number of Bits* (Número Efetivo de Bits) |
+| ERF | *Electrorheological Finishing* (Acabamento Eletrorreológico) |
+| ERP | *Effective Radiated Power* (Potência Efetiva Radiada) |
+| ESD | *Electrostatic Discharge* (Descarga Eletrostática) |
+| ETO | *Emitter Turn-Off Thyristor* (Tirístor de Bloqueio por Emissor) |
+| ETT | *Electrical Triggering Thyristor* (Tirístor Ativado pela Eletricidade) |
 | UE | União Europeia |
-| EUV | Extreme UltraViolet (Ultravioleta Extremo) |
-| FADEC | Full Authority Digital Engine Control (Comando Digital de Motor com Controlo Total) |
-| FFT | Fast Fourier Transform (Transformada Rápida de Fourier) |
-| FPGA | Field Programmable Gate Array (Matrizes de Portas de Campo Programáveis) |
-| FPIC | Field Programmable Interconnect (Interligações de Campo Programáveis) |
-| FPLA | Field Programmable Logic Array (Matrizes Lógicas de Campo Programáveis) |
-| FPO | Floating Point Operation (Operação de Vírgula Flutuante) |
-| FWHM | Full-Width Half-Maximum (Largura Total a Meia Altura) |
-| GAAFET | Gate-All-Around Field-Effect Transistor (Transístor de efeito de campo com porta em redor do canal ) |
-| GLONASS | Global Navigation Satellite System (Sistema Global de Navegação por Satélite) |
-| GNSS | Global Navigation Satellite System (Sistema Global de Navegação por Satélite) |
-| GPS | Global Positioning System (Sistema de Posicionamento Global) |
-| GSM | Global System for Mobile Communications (Sistema Global de Comunicações Móveis) |
-| GTO | Gate Turn-Off Thyristor (Tirístor de Bloqueio por Porta) |
-| HBT | Hetero-Bipolar Transistors (Transístores Heterobipolares) |
-| HDMI | High-Definition Multimedia Interface (Interface Multimédia de Alta Definição) |
-| HEMT | High Electron Mobility Transistor (Transístor de Elevada Mobilidade Eletrónica) |
-| OACI | International Civil Aviation Organisation (Organização da Aviação Civil Internacional) |
-| IEC | International Electro-technical Commission (Comissão Eletrotécnica Internacional) |
-| IED | Improvised Explosive Device (Engenho Explosivo Improvisado) |
-| IEEE | Institute of Electrical and Electronic Engineers (Instituto de Engenharia Elétrica e Eletrónica) |
-| IFOV | Instantaneous-Field-Of-View (Campo de Visão Instantâneo) |
-| IGBT | Insulated Gate Bipolar Transistor (Transístores Bipolares de Porta Isolada) |
-| IGCT | Integrated Gate Commutated Thyristor (Tirístor Comutado com Porta Integrada) |
+| EUV | *Extreme UltraViolet* (Ultravioleta Extremo) |
+| FADEC | *Full Authority Digital Engine Control* (Comando Digital de Motor com Controlo Total) |
+| FFT | *Fast Fourier Transform* (Transformada Rápida de Fourier) |
+| FPGA | *Field Programmable Gate Array* (Matrizes de Portas de Campo Programáveis) |
+| FPIC | *Field Programmable Interconnect* (Interligações de Campo Programáveis) |
+| FPLA | *Field Programmable Logic Array* (Matrizes Lógicas de Campo Programáveis) |
+| FPO | *Floating Point Operation* (Operação de Vírgula Flutuante) |
+| FWHM | *Full-Width Half-Maximum* (Largura Total a Meia Altura) |
+| GAAFET | *Gate-All-Around Field-Effect Transistor* (Transístor de efeito de campo com porta em redor do canal) |
+| GLONASS | *Global Navigation Satellite System* (Sistema Global de Navegação por Satélite) |
+| GNSS | *Global Navigation Satellite System* (Sistema Global de Navegação por Satélite) |
+| GPS | *Global Positioning System* (Sistema de Posicionamento Global) |
+| GSM | *Global System for Mobile Communications* (Sistema Global de Comunicações Móveis) |
+| GTO | *Gate Turn-Off Thyristor* (Tirístor de Bloqueio por Porta) |
+| HBT | *Hetero-Bipolar Transistors* (Transístores Heterobipolares) |
+| HDMI | *High-Definition Multimedia Interface* (Interface Multimédia de Alta Definição) |
+| HEMT | *High Electron Mobility Transistor* (Transístor de Elevada Mobilidade Eletrónica) |
+| OACI | *International Civil Aviation Organisation* (Organização da Aviação Civil Internacional) |
+| IEC | *International Electro-technical Commission* (Comissão Eletrotécnica Internacional) |
+| IED | *Improvised Explosive Device* (Engenho Explosivo Improvisado) |
+| IEEE | *Institute of Electrical and Electronic Engineers* (Instituto de Engenharia Elétrica e Eletrónica) |
+| IFOV | *Instantaneous-Field-Of-View* (Campo de Visão Instantâneo) |
+| IGBT | *Insulated Gate Bipolar Transistor* (Transístor Bipolar de Porta Isolada) |
+| IGCT | *Integrated Gate Commutated Thyristor* (Tirístor Comutado com Porta Integrada) |
 | OHI | Organização Hidrográfica Internacional |
-| ILS | Instrument Landing System (Sistema de Aterragem por Instrumentos) |
-| IMU | Inertial Measurement Unit (Unidade de Medição Inercial) |
-| INS | Inertial Navigation System (Sistema de Navegação Inercial) |
-| IP | Internet Protocol (Protocolo Internet) |
-| IRS | Inertial Reference System (Sistema de Referência Inercial) |
-| IRU | Inertial Reference Unit (Unidade de Referência Inercial) |
-| ISA | International Standard Atmosphere (Atmosfera Padrão Internacional) |
-| ISAR | Inverse Synthetic Aperture Radar (Radar de Abertura Sintética Inversa) |
-| ISO | International Organization for Standardization (Organização Internacional de Normalização) |
-| UIT | International Telecommunication Union (União Internacional das Telecomunicações) |
+| ILS | *Instrument Landing System* (Sistema de Aterragem por Instrumentos) |
+| IMU | I*nertial Measurement Unit* (Unidade de Medição Inercial) |
+| INS | *Inertial Navigation System* (Sistema de Navegação Inercial) |
+| IP | *Internet Protocol* (Protocolo Internet) |
+| IRS | *Inertial Reference System* (Sistema de Referência Inercial) |
+| IRU | *Inertial Reference Unit* (Unidade de Referência Inercial) |
+| ISA | *International Standard Atmosphere* (Atmosfera Padrão Internacional) |
+| ISAR | *Inverse Synthetic Aperture Radar* (Radar de Abertura Sintética Inversa) |
+| ISO | *International Organization for Standardization* (Organização Internacional de Normalização) |
+| UIT | União Internacional das Telecomunicações |
 | JT | Joule-Thomson |
-| LIDAR | Light Detection and Ranging (Deteção e Telemetria por Luz) |
-| LIDT | Laser Induced Damage Threshold (Limiar de Danos Induzidos por Laser) |
-| LOA | Length Overall (Comprimento Fora a Fora) |
-| LRU | Line Replaceable Unit (Unidade Substituível na Linha da Frente) |
-| LTT | Light Triggering Thyristor (Tirístor Ativado pela Luz) |
-| MLS | Microwave Landing Systems (Sistemas de Aterragem por Micro-ondas) |
-| MMIC | Monolithic Microwave Integrated Circuit (Circuito Integrado Monolítico de Micro-Ondas) |
-| MOCVD | Metal Organic Chemical Vapour Deposition (Deposição de Organometálicos em Fase Vapor por Processo Químico) |
-| MOSFET | Metal-Oxide-Semiconductor Field Effect Transistor (Transístor de Efeito de Campo em Tecnologia MOS) |
-| MPM | Microwave Power Module (Módulo de Potência de Micro-ondas) |
-| MRF | Magnetorheological Finishing (Acabamento Magnetorreológico) |
-| TMR | Minimum Resolvable Feature size (Dimensão do Traço Mínimo Resolúvel) |
-| MRI | Magnetic Resonance Imaging (Imagem por Ressonância Magnética) |
-| MTBF | Mean-Time-Between-Failures (Tempo Médio entre Falhas) |
-| MTTF | Mean-Time-To-Failure (Tempo Médio sem Falhas) |
-| NA | Numerical Aperture (Abertura Numérica) |
-| NDT | Non-Destructive Test (Ensaio Não Destrutivo) |
-| NEQ | Net Explosive Quantity (Peso Líquido de Explosivo) |
-| NIJ | National Institute of Justice (Instituto Nacional de Justiça) |
-| OAM | Operations, Administration or Maintenance (Exploração, Administração ou Manutenção) |
-| OSI | Open Systems Interconnection (Interconexão de Sistemas Abertos) |
+| LIDAR | *Light Detection and Ranging* (Deteção e Telemetria por Luz) |
+| LIDT | *Laser Induced Damage Threshold* (Limiar de Danos Induzidos por *Laser*) |
+| LOA | *Length Overall* (Comprimento Fora a Fora) |
+| LRU | *Line Replaceable Unit* (Unidade Substituível na Linha da Frente) |
+| LTT | *Light Triggering Thyristor* (Tirístor Ativado pela Luz) |
+| MLS | *Microwave Landing Systems* (Sistemas de Aterragem por Micro-ondas) |
+| MMIC | *Monolithic Microwave Integrated Circuit* (Circuito Integrado Monolítico de Micro-Ondas) |
+| MOCVD | *Metal Organic Chemical Vapour Deposition* (Deposição de Organometálicos em Fase Vapor por Processo Químico) |
+| MOSFET | *Metal-Oxide-Semiconductor Field Effect Transistor* (Transístor de Efeito de Campo em Tecnologia MOS) |
+| MPM | *Microwave Power Module* (Módulo de Potência de Micro-ondas) |
+| MRF | *Magnetorheological Finishing* (Acabamento Magnetorreológico) |
+| TMR | *Minimum Resolvable Feature size* (Dimensão do Traço Mínimo Resolúvel) |
+| MRI | *Magnetic Resonance Imaging* (Imagem por Ressonância Magnética) |
+| MTBF | *Mean-Time-Between-Failures* (Tempo Médio entre Falhas) |
+| MTTF | *Mean-Time-To-Failure* (Tempo Médio sem Falhas) |
+| NA | *Numerical Aperture* (Abertura Numérica) |
+| NDT | *Non-Destructive Test* (Ensaio Não Destrutivo) |
+| NEQ | *Net Explosive Quantity* (Peso Líquido de Explosivo) |
+| NIJ | *National Institute of Justice* (Instituto Nacional de Justiça) |
+| OAM | *Operations, Administration or Maintenanc*e (Exploração, Administração ou Manutenção) |
+| OSI | *Open Systems Interconnection* (Interconexão de Sistemas Abertos) |
 | PAI | Poliamidimidas |
-| PAR | Precision Approach Radar (Radar de Aproximação de Precisão) |
-| PCL | Passive Coherent Location (Localização Coerente Passiva) |
-| PDK | Process Design Kit (Pacote de Projeto de Processos) |
-| PIN | Personal Identification Number (Número de Identificação Pessoal) |
-| PMR | Private Mobile Radio (Radiocomunicações Móveis Privadas) |
-| PVD | Physical Vapour Deposition (Deposição em Fase Vapor por Processo Físico) |
+| PAR | *Precision Approach Radar* (Radar de Aproximação de Precisão) |
+| PCL | *Passive Coherent Location* (Localização Coerente Passiva) |
+| PDK | *Process Design Kit* (Pacote de Projeto de Processos) |
+| PIN | *Personal Identification Number* (Número de Identificação Pessoal) |
+| PMR | *Private Mobile Radio* (Radiocomunicações Móveis Privadas) |
+| PVD | *Physical Vapour Deposition* (Deposição em Fase Vapor por Processo Físico) |
 | ppm | partes por milhão |
-| QAM | Quadrature-Amplitude-Modulation (Modulação de Amplitude em Quadratura) |
-| QE | Quantum Efficiency (Eficiência Quântica) |
-| RAP | Reactive Atom Plasmas (Plasmas de Átomos Reativos) |
+| QAM | *Quadrature-Amplitude-Modulation* (Modulação de Amplitude em Quadratura) |
+| QE | *Quantum Efficiency* (Eficiência Quântica) |
+| RAP | *Reactive Atom Plasmas* (Plasmas de Átomos Reativos) |
 | RF | Radiofrequência |
-| rms | root mean square (média quadrática) |
-| RNC | Radio Network Controller (Controlador de Rede Radioelétrica) |
-| SRNS | Regional Navigation Satellite System (Sistema Regional de Navegação por Satélite) |
-| ROIC | Read-out Integrated Circuit (Circuito Integrado de Leitura) |
-| S-FIL | Step and Flash Imprint Lithography (Impressão Litográfica Step and Flash) |
-| SAR | Synthetic Aperture Radar (Radar de Abertura Sintética) |
-| SAS | Synthetic Aperture Sonar (Sonar de Abertura Sintética) |
-| SC | Single Crystal (Monocristalino) |
-| SCR | Silicon Controlled Rectifier (Retificadores Controlados de Silício) |
-| SFDR | Spurious Free Dynamic Range (Gama Dinâmica sem Espúrios) |
-| SHPL | Super High Powered Laser (Laser de Superalta Potência) |
-| SLAR | Sidelooking Airborne Radar (Radar a Bordo com Observação Lateral) |
-| SOI | Silicon-on-Insulator (Silício sobre Isolador) |
-| SQUID | Superconducting Quantum Interference Device (Dispositivo Supercondutor de Interferência Quântica) |
-| SRA | Shop Replaceable Assembly (Módulo Substituível em Oficina) |
-| SRAM | Static Random Access Memory (Memória Estática de Acesso Aleatório) |
-| SSB | Single Sideband (Banda Lateral Única) |
-| SSR | Secondary Surveillance Radar (Radar de Vigilância Secundário) |
+| rms | *root mean square* (média quadrática) |
+| RNC | *Radio Network Controller* (Controlador de Rede Radioelétrica) |
+| SRNS | *Regional Navigation Satellite System* (Sistema Regional de Navegação por Satélite) |
+| ROIC | *Read-out Integrated* Circuit (Circuito Integrado de Leitura) |
+| S-FIL | *Step and Flash Imprint Lithography* (Impressão Litográfica *Step and Flash*) |
+| SAR | *Synthetic Aperture Radar* (Radar de Abertura Sintética) |
+| SAS | *Synthetic Aperture Sonar* (Sonar de Abertura Sintética) |
+| SC | *Single Crystal* (Monocristalino) |
+| SCR | *Silicon Controlled Rectifier* (Retificadores Controlados de Silício) |
+| SFDR | *Spurious Free Dynamic Range* (Gama Dinâmica sem Espúrios) |
+| SHPL | *Super High Powered Laser* (*Laser* de Superalta Potência) |
+| SLAR | *Sidelooking Airborne Radar* (Radar a Bordo com Observação Lateral) |
+| SOI | *Silicon-on-Insulator* (Silício sobre Isolador) |
+| SQUID | *Superconducting Quantum Interference Device* (Dispositivo Supercondutor de Interferência Quântica) |
+| SRA | *Shop Replaceable Assembly* (Módulo Substituível em Oficina) |
+| SRAM | *Static Random Access Memory* (Memória Estática de Acesso Aleatório) |
+| SSB | *Single Sideband* (Banda Lateral Única) |
+| SSR | *Secondary Surveillance Radar* (Radar de Vigilância Secundário) |
 | SVL | Sonar de Varrimento Lateral |
-| TIR | Total Indicated Reading (Leitura Total Indicada) |
-| TVR | Transmitting Voltage Response (Resposta da Tensão de Emissão) |
-| u | Atomic Mass Unit (Unidade de Massa Atómica) |
-| UPR | Unidirectional Positioning Repeatability (Repetibilidade do Posicionamento Unidirecional) |
-| UTS | Ultimate Tensile Strength (Tensão de Rotura à Tração) |
+| TIR | *Total Indicated Reading* (Leitura Total Indicada) |
+| TVR | *Transmitting Voltage Response* (Resposta da Tensão de Emissão) |
+| u | *Atomic Mass Unit* (Unidade de Massa Atómica) |
+| UPR | *Unidirectional Positioning Repeatability* (Repetibilidade do Posicionamento Unidirecional) |
+| UTS | *Ultimate Tensile Strength* (Tensão de Rotura à Tração) |
 | UV | Ultravioleta |
-| VJFET | Vertical Junction Field Effect Transistor (Transístor de Efeito de Campo de Junção Vertical) |
-| VOR | Very High Frequency Omni-directional Range (Alinhamento Omnidirecional VHF) |
+| VJFET | *Vertical Junction Field Effect Transistor* (Transístor de Efeito de Campo de Junção Vertical) |
+| VOR | *Very High Frequency Omni-directional Range* (Alinhamento Omnidirecional VHF) |
 | OMS | Organização Mundial da Saúde |
-| WLAN | Wireless Local Area Network (Rede Local Sem Fios) |
+| WLAN | *Wireless Local Area Network* (Rede Local Sem Fios) |
 
-As definições dos termos entre ‘aspas simples’ são dadas em Notas Técnicas nos pontos a que se referem.
+As definições dos termos entre 'aspas simples' são dadas em Notas Técnicas nos pontos a que se referem.
 
 As definições dos termos entre "aspas duplas" são as que a seguir se apresentam.
 
@@ -270,13 +264,13 @@ As definições dos termos entre "aspas duplas" são as que a seguir se apresent
 
 "Autenticação" (5) — Verificação da identidade de um utilizador, de um processo ou de um dispositivo, muitas vezes como pré-requisito para permitir o acesso aos recursos de um sistema informático. Inclui a verificação da origem e do conteúdo de uma mensagem ou de outra informação e de todos os aspetos de controlo do acesso nos casos em que não existe cifragem dos ficheiros ou do texto, exceto no que diz diretamente respeito à proteção de senhas, números de identificação pessoais (PIN) ou dados semelhantes, a fim de impedir o acesso não autorizado.
 
-"Potência de saída média" (6) — Total da energia de saída "laser", em joules, dividida pelo período durante o qual uma série de impulsos consecutivos é emitida, em segundos. Para uma série de impulsos uniformemente espaçados, é igual ao total da energia de saída "laser" num único impulso, em joules, multiplicado pela frequência do impulso "laser", em Hertz.
+"Potência de saída média" (6) — Total da energia de saída "*laser*", em joules, dividida pelo período durante o qual uma série de impulsos consecutivos é emitida, em segundos. Para uma série de impulsos uniformemente espaçados, é igual ao total da energia de saída "*laser*" num único impulso, em joules, multiplicado pela frequência do impulso "*laser*", em Hertz.
 
-"Tempo de propagação por porta lógica elementar" (3) — Valor do atraso de propagação correspondente à porta lógica elementar utilizada num "circuito integrado monolítico". Para uma ‘família’ de "circuitos integrados monolíticos" este valor pode ser especificado quer como o tempo de propagação por porta típica dentro da ‘família’ em causa, quer como o tempo de propagação típico por porta dentro da ‘família’ em causa.
+"Tempo de propagação por porta lógica elementar" (3) — Valor do atraso de propagação correspondente à porta lógica elementar utilizada num "circuito integrado monolítico". Para uma 'família' de "circuitos integrados monolíticos" este valor pode ser especificado quer como o tempo de propagação por porta típica dentro da 'família' em causa, quer como o tempo de propagação típico por porta dentro da 'família' em causa.
 
 *N.B.1.* *O "tempo de propagação por porta lógica elementar" não deve ser confundido com o tempo de entrada/saída de um "circuito integrado monolítico" complexo.*
 
-*N.B.2.* *A ‘família’ é constituída por todos os circuitos integrados aos quais se aplicam todos os requisitos seguintes em termos de metodologia e especificações de fabrico, mas não em termos de funções:*
+*N.B.2.* *A 'família' é constituída por todos os circuitos integrados aos quais se aplicam todos os requisitos seguintes em termos de metodologia e especificações de fabrico, mas não em termos de funções:*
 
 a. *Arquitetura comum do hardware e do software;*
 
@@ -286,7 +280,7 @@ c. *Características básicas comuns.*
 
 "Investigação científica fundamental" (NGT NTN) — Trabalhos experimentais ou teóricos, empreendidos principalmente para adquirir novos conhecimentos sobre os princípios fundamentais de fenómenos ou factos observáveis, e não especialmente orientados para um fim ou objetivo específico.
 
-"Polarização" (acelerómetro) (7) — Média, num período de tempo especificado, da saída de um acelerómetro, medida em condições de funcionamento especificadas, que não tem correlação com a aceleração ou a rotação de entrada. A "polarização" é expressa em g ou metros por segundo ao quadrado (g ou m/s^2^). (IEEE Std 528-2001) (Micro g = 1 × 10-^6^ g).
+"Polarização" (acelerómetro) (7) — Média, num período de tempo especificado, da saída de um acelerómetro, medida em condições de funcionamento especificadas, que não tem correlação com a aceleração ou a rotação de entrada. A "polarização" é expressa em g ou metros por segundo ao quadrado (g ou m/s^2^). (IEEE Std 528-2001) (Micro g = 1 × 10^–6^ g).
 
 "Polarização" (giroscópio) (7) — Média, num período de tempo especificado, da saída de um giroscópio medida em condições de funcionamento especificadas, que não tem correlação com a aceleração ou a rotação de entrada. A "polarização" é geralmente expressa em graus por hora (graus/h). (IEEE Std 528-2001).
 
@@ -296,7 +290,7 @@ c. *Características básicas comuns.*
 
 "CEP" (7) é o "Erro circular provável" — Numa distribuição circular normal, o raio do círculo que contém 50 % das medições em curso ou o raio do círculo dentro do qual existe uma probabilidade de 50 % de um ponto estar situado.
 
-"Laser químico" (6) — "Laser" em que a espécie excitada é produzida pela energia libertada numa reação química.
+"*Laser* químico" (6) — "*Laser*" em que a espécie excitada é produzida pela energia libertada numa reação química.
 
 "Mistura química" (1) — Produto sólido, líquido ou gasoso constituído por dois ou mais componentes que não reagem entre si nas condições em que a mistura é armazenada.
 
@@ -308,7 +302,7 @@ c. *Características básicas comuns.*
 
 "Controlador de canal de comunicações" (4) — Interface física que controla o fluxo de informação digital síncrona ou assíncrona. É um conjunto que pode ser integrado em equipamentos informáticos ou de telecomunicações para assegurar o acesso às comunicações.
 
-"Sistemas de compensação" (6) — Sensor escalar primário e um ou mais sensores de referência (p. ex. "magnetómetros" vetoriais), acompanhados de software que permita a redução do ruído de rotação do corpo rígido da plataforma.
+"Sistemas de compensação" (6) — Sensor escalar primário e um ou mais sensores de referência (p. ex. "magnetómetros" vetoriais), acompanhados de *software* que permita a redução do ruído de rotação do corpo rígido da plataforma.
 
 "Compósito" (1 2 6 8 9) — Conjunto de uma "matriz" e de uma ou mais fases constituintes na forma de partículas, cristais capilares, fibras ou combinações destas fases, cuja presença está ligada a um ou mais fins específicos.
 
@@ -328,17 +322,17 @@ c. *Características básicas comuns.*
 
 *2.* *Os mecanismos de "ativação criptográfica" podem, por exemplo, consistir em chaves de licença baseadas em séries de números ou em instrumentos de autenticação como certificados assinados digitalmente.*
 
-"Criptografia" (5) — Disciplina que engloba os princípios, os meios e os métodos de transformação de dados, com o fim de dissimular o seu conteúdo de informação, impedir a sua modificação não detetada ou impedir a sua utilização não autorizada. A "criptografia" limita-se à transformação da informação utilizando um ou mais ‘parâmetros secretos’ (por exemplo, variáveis criptográficas) ou a gestão de chaves associada.
+"Criptografia" (5) — Disciplina que engloba os princípios, os meios e os métodos de transformação de dados, com o fim de dissimular o seu conteúdo de informação, impedir a sua modificação não detetada ou impedir a sua utilização não autorizada. A "criptografia" limita-se à transformação da informação utilizando um ou mais 'parâmetros secretos' (por exemplo, variáveis criptográficas) ou a gestão de chaves associada.
 
-*1.* *A "criptografia" não inclui as técnicas ‘fixas’ de compressão nem de codificação dos dados.*
+*1.* *A "criptografia" não inclui as técnicas 'fixas' de compressão nem de codificação dos dados.*
 
 *2.* *A "criptografia" inclui a decifragem.*
 
-*1.* *‘Parâmetro secreto’: é uma constante ou chave desconhecida de outras pessoas ou partilhada unicamente no seio de um grupo.*
+*1.* *'Parâmetro secreto': é uma constante ou chave desconhecida de outras pessoas ou partilhada unicamente no seio de um grupo.*
 
-*2.* *‘Fixo’: o algoritmo de codificação ou de compressão não pode aceitar parâmetros fornecidos do exterior (por exemplo, variáveis criptográficas ou de chaves) nem pode ser modificado pelo utilizador.*
+*2.* *'Fixo': o algoritmo de codificação ou de compressão não pode aceitar parâmetros fornecidos do exterior (por exemplo, variáveis criptográficas ou de chaves) nem pode ser modificado pelo utilizador.*
 
-"Laser contínuo" (6) — "Laser" que produz uma energia nominalmente constante durante mais de 0,25 segundos.
+"*Laser* contínuo" (6) — "*Laser*" que produz uma energia nominalmente constante durante mais de 0,25 segundos.
 
 "Resposta a ciberincidentes" (4) — Processo de intercâmbio das informações necessárias sobre um incidente de cibersegurança com pessoas ou organizações responsáveis pela realização ou coordenação da reparação, a fim de dar resposta ao incidente de cibersegurança.
 
@@ -376,17 +370,17 @@ b. No caso do urânio enriquecido em 1 %, ou mais, no isótopo urânio-235 — M
 
 c. No caso de urânio enriquecido em menos de 1 % no isótopo urânio-235 — Massa do elemento, em gramas, multiplicada por 0,0001;
 
-"Conjunto eletrónico" (2 3 4) — Grupo de componentes eletrónicos (‘elementos de circuito’, ‘componentes discretos’, circuitos integrados, etc.), ligados entre si para desempenhar uma ou mais funções específicas, substituíveis conjuntamente e normalmente desmontáveis.
+"Conjunto eletrónico" (2 3 4) — Grupo de componentes eletrónicos ('elementos de circuito', 'componentes discretos', circuitos integrados, etc.), ligados entre si para desempenhar uma ou mais funções específicas, substituíveis conjuntamente e normalmente desmontáveis.
 
-*N.B.1.* *‘Elemento de circuito’: um elemento funcional ativo ou passivo único num circuito eletrónico, como um díodo, um transístor, uma resistência, um condensador, etc.*
+*N.B.1.* *'Elemento de circuito': um elemento funcional ativo ou passivo único num circuito eletrónico, como um díodo, um transístor, uma resistência, um condensador, etc.*
 
-*N.B.2.* *‘Componente discreto’: um ‘elemento de circuito’, encapsulado em separado e que possui as suas próprias ligações exteriores.*
+*N.B.2.* *'Componente discreto': um 'elemento de circuito', encapsulado em separado e que possui as suas próprias ligações exteriores.*
 
 "Materiais energéticos" (1) — Substâncias ou misturas que reagem quimicamente para libertar a energia necessária à aplicação a que se destinam. Os "explosivos", os "produtos pirotécnicos" e os "propelentes" são subclasses dos materiais energéticos.
 
-"Efetores terminais" (2) — Dispositivos, como pinças, ‘ferramentas ativas’ ou qualquer outra ferramenta, ligados à placa de base da extremidade do braço manipulador de um "robô".
+"Efetores terminais" (2) — Dispositivos, como pinças, 'ferramentas ativas' ou qualquer outra ferramenta, ligados à placa de base da extremidade do braço manipulador de um "robô".
 
-*N.B.* *‘Ferramenta ativa’ é um dispositivo destinado a aplicar à peça a trabalhar força motriz, a energia necessária ao processo ou meios de deteção.*
+*N.B.* *'Ferramenta ativa' é um dispositivo destinado a aplicar à peça a trabalhar força motriz, a energia necessária ao processo ou meios de deteção.*
 
 "Densidade equivalente" (6) — Massa de uma ótica por unidade de superfície ótica projetada numa superfície ótica.
 
@@ -410,13 +404,13 @@ e. Cristais capilares monocristalinos ou policristalinos de qualquer comprimento
 
 f. Pasta de poliamidas aromáticas.
 
-"Circuitos integrados do tipo película" (3) — Conjuntos de ‘elementos de circuito’ e de interligações metálicas formados por deposição de uma película fina ou espessa sobre um "substrato" isolante.
+"Circuitos integrados do tipo película" (3) — Conjuntos de 'elementos de circuito' e de interligações metálicas formados por deposição de uma película fina ou espessa sobre um "substrato" isolante.
 
-*N.B.* *‘Elemento de circuito’ é um elemento funcional ativo ou passivo único num circuito eletrónico, como um díodo, um transístor, uma resistência, um condensador, etc.*
+*N.B.* *'Elemento de circuito' é um elemento funcional ativo ou passivo único num circuito eletrónico, como um díodo, um transístor, uma resistência, um condensador, etc.*
 
-"Sistema de controlo de voo por sinais optoeletrónicos (fly-by-light)" (7) — Sistema de controlo primário digital de voo com retroalimentação para controlar a "aeronave" durante o voo e no qual os comandos para os efetores/atuadores são sinais óticos.
+"Sistema de controlo de voo por sinais optoeletrónicos (*fly-by-light*)" (7) — Sistema de controlo primário digital de voo com retroalimentação para controlar a "aeronave" durante o voo e no qual os comandos para os efetores/atuadores são sinais óticos.
 
-"Sistema de controlo de voo por sinais elétricos (fly-by-wire)" (7) — Sistema de controlo primário digital de voo com retroalimentação para controlar a "aeronave" durante o voo e no qual os comandos para os efetores/atuadores são sinal elétricos.
+"Sistema de controlo de voo por sinais elétricos (*fly-by-wire*)" (7) — Sistema de controlo primário digital de voo com retroalimentação para controlar a "aeronave" durante o voo e no qual os comandos para os efetores/atuadores são sinal elétricos.
 
 "Matriz de plano focal" (6 8) — Uma camada linear ou bidimensional plana, ou uma combinação de camadas planas, de elementos detetores, com ou sem eletrónica de visualização, que funcionam no plano focal.
 
@@ -428,9 +422,9 @@ f. Pasta de poliamidas aromáticas.
 
 "Tempo de comutação de frequência" (3) — Tempo (isto é, demora) utilizado por um sinal, quando se efetua uma comutação a partir de uma frequência de saída inicial especificada, para alcançar um valor ou intervalo como segue:
 
-a. ± 100 Hz de uma frequência de saída final especificada inferior a 1 GHz; ou
+a. ±100 Hz de uma frequência de saída final especificada inferior a 1 GHz; ou
 
-b. ± 0,1 partes por milhão de uma frequência de saída final especificada igual ou superior a 1 GHz.
+b. ±0,1 partes por milhão de uma frequência de saída final especificada igual ou superior a 1 GHz.
 
 "Pilha de combustível" (8) — Dispositivo eletroquímico que converte a energia química diretamente em eletricidade de corrente contínua consumindo combustível proveniente de uma fonte externa.
 
@@ -444,7 +438,7 @@ b. ± 0,1 partes por milhão de uma frequência de saída final especificada igu
 
 "Conjunto de orientação" (7) — Sistemas que integram o processo de medição e cálculo da posição e velocidade de um veículo (ou seja, navegação) com o processo de cálculo e envio de ordens de comando para os sistemas de controlo de voo do veículo, de forma a corrigir a trajetória.
 
-"Circuito integrado híbrido" (3) — Qualquer combinação de circuitos integrados, ou circuito integrado que possui ‘elementos de circuito’ ou ‘componentes discretos’ ligados entre si para executar uma ou mais funções específicas e que possui todas as seguintes características:
+"Circuito integrado híbrido" (3) — Qualquer combinação de circuitos integrados, ou circuito integrado que possui 'elementos de circuito' ou 'componentes discretos' ligados entre si para executar uma ou mais funções específicas e que possui todas as seguintes características:
 
 a. Integra, pelo menos, um dispositivo não encapsulado;
 
@@ -454,19 +448,19 @@ c. É substituível como uma só entidade; e
 
 d. Normalmente, não pode ser desmontado.
 
-*N.B.1.* *‘Elemento de circuito’: um elemento funcional ativo ou passivo único num circuito eletrónico, como um díodo, um transístor, uma resistência, um condensador, etc.*
+*N.B.1.* *'Elemento de circuito': um elemento funcional ativo ou passivo único num circuito eletrónico, como um díodo, um transístor, uma resistência, um condensador, etc.*
 
-*N.B.2.* *‘Componente discreto’: um ‘elemento de circuito’, encapsulado em separado e que possui as suas próprias ligações exteriores.*
+*N.B.2.* *'Componente discreto': um 'elemento de circuito', encapsulado em separado e que possui as suas próprias ligações exteriores.*
 
 "Melhoramento de imagens" (4) — Tratamento de imagens exteriores portadoras de informação, por meio de algoritmos, como compressão de tempo, filtragem, extração, seleção, correlação, convolução, ou transformações entre domínios (por exemplo Transformada Rápida de Fourier ou Transformada de Walsh). Não são incluídos os algoritmos que apenas utilizam a transformação linear ou angular de uma imagem simples, como a translação, a extração de parâmetros, o registo ou a falsa coloração.
 
 "Imunotoxina" (1) — Conjugação de um anticorpo monoclonal específico de uma célula com uma "toxina", ou "subunidade de toxina", que afeta seletivamente células doentes.
 
-"Do domínio público" (NGT NTN NGS) — Designa a "tecnologia" ou o "software" que foram divulgados e sem qualquer restrição quanto à sua utilização posterior (as restrições resultantes do direito de propriedade intelectual não impedem que a "tecnologia" ou o "software" sejam considerados "do domínio público").
+"Do domínio público" (NGT NTN NGS) — Designa a "tecnologia" ou o "*software*" que foram divulgados e sem qualquer restrição quanto à sua utilização posterior (as restrições resultantes do direito de propriedade intelectual não impedem que a "tecnologia" ou o "*software*" sejam considerados "do domínio público").
 
-"Segurança da informação" (NGS NGSI 5) — Todos os meios e funções que asseguram a acessibilidade, a confidencialidade ou a integridade da informação ou das comunicações, com exceção dos previstos para a proteção contra avarias. Compreende, nomeadamente, a "criptografia", a "ativação criptográfica", a ‘criptoanálise’, a proteção contra as emanações comprometedoras e a segurança dos computadores.
+"Segurança da informação" (NGS NGSI 5) — Todos os meios e funções que asseguram a acessibilidade, a confidencialidade ou a integridade da informação ou das comunicações, com exceção dos previstos para a proteção contra avarias. Compreende, nomeadamente, a "criptografia", a "ativação criptográfica", a 'criptoanálise', a proteção contra as emanações comprometedoras e a segurança dos computadores.
 
-*‘Criptoanálise’: análise de um sistema criptográfico ou das suas entradas ou saídas para obter variáveis confidenciais ou dados sensíveis, incluindo texto transparente.*
+*'Criptoanálise':* análise de um sistema criptográfico ou das suas entradas ou saídas para obter variáveis confidenciais ou dados sensíveis, incluindo texto transparente.
 
 "Largura de banda instantânea" (3 5 7) — Largura de banda em que a potência de saída permanece constante com uma tolerância de 3 dB, sem ajustamento de outros parâmetros de funcionamento.
 
@@ -480,7 +474,7 @@ d. Normalmente, não pode ser desmontado.
 
 *N.B.* *Ver também "Gradiómetro Magnético".*
 
-"Software de intrusão" (4 5) — "Software" especialmente concebido ou modificado para evitar a deteção através de ‘ferramentas de monitorização’, ou para ultrapassar ‘contramedidas de proteção’, de um computador ou de um dispositivo suscetível de ligação em rede e que desempenhe qualquer das seguintes ações:
+"*Software* de intrusão" (4 5) — "*Software*" especialmente concebido ou modificado para evitar a deteção através de 'ferramentas de monitorização', ou para ultrapassar 'contramedidas de proteção', de um computador ou de um dispositivo suscetível de ligação em rede e que desempenhe qualquer das seguintes ações:
 
 a. A extração de dados ou informações de um computador ou dispositivo suscetível de ligação em rede, ou a alteração de dados do sistema ou do utilizador; ou
 
@@ -496,23 +490,17 @@ c. *"Software" concebido para ser instalado por fabricantes, administradores ou 
 
 *2.* *Os dispositivos suscetíveis de ligação em rede incluem os dispositivos móveis e os contadores inteligentes.*
 
-*1.* *‘Ferramentas de monitorização’: "software" ou dispositivos de hardware que monitorizam comportamentos de sistemas ou processos que funcionam num dispositivo. Tal inclui produtos antivírus (AV), produtos de segurança de ponto final, produtos de segurança pessoal (PSP), sistemas de deteção de intrusão (IDS), sistemas de prevenção de intrusão (IPS) ou barreiras corta-fogo.*
+*1.* *'Ferramentas de monitorização': "software" ou dispositivos de hardware que monitorizam comportamentos de sistemas ou processos que funcionam num dispositivo. Tal inclui produtos antivírus (AV), produtos de segurança de ponto final, produtos de segurança pessoal (PSP), sistemas de deteção de intrusão (IDS), sistemas de prevenção de intrusão (IPS) ou barreiras corta-fogo.*
 
-*2.* *‘Contramedidas de proteção’: técnicas destinadas a assegurar a execução segura de um código, tais como prevenção de execução de dados (DEP), distribuição aleatória do espaço de endereçamento (ASLR) ou isolamento de processos (sandboxing).*
+*2.* *'Contramedidas de proteção': técnicas destinadas a assegurar a execução segura de um código, tais como prevenção de execução de dados (DEP), distribuição aleatória do espaço de endereçamento (ASLR) ou isolamento de processos (sandboxing).*
 
 "Culturas vivas isoladas" (1) incluem culturas vivas na forma dormente e em preparações secas.
 
 "Prensas isostáticas" (2) — Equipamento que, recorrendo a diversos meios (gases, líquidos, partículas sólidas, etc.), é capaz de pressurizar uma cavidade fechada, criando dentro desta uma pressão igual em todas as direções sobre uma peça ou um material.
 
-"Laser" (0 1 2 3 5 6 7 8 9) — Elemento que produz luz coerente no espaço e no tempo através de amplificação por emissão estimulada de radiação.
+"*Laser*" (0 1 2 3 5 6 7 8 9) — Elemento que produz luz coerente no espaço e no tempo através de amplificação por emissão estimulada de radiação.
 
-*Ver também* *"Laser químico";*
-
-*"Laser contínuo";*
-
-*"Laser pulsado";*
-
-*"Laser de superalta potência".*
+*Ver também* *"Laser químico";* "Laser *contínuo*"; "Laser *pulsado*"; "Laser *de superalta potência".*
 
 "Biblioteca" (1) (base de dados técnicos paramétricos) — Um conjunto de informações técnicas, cuja consulta permite melhorar o desempenho dos sistemas, equipamentos ou componentes pertinentes.
 
@@ -522,11 +510,11 @@ c. *"Software" concebido para ser instalado por fabricantes, administradores ou 
 
 "Rede local" (4 5) — Sistema de comunicação de dados que possui todas as seguintes características:
 
-a. Permite a comunicação direta entre um número arbitrário de ‘dispositivos de dados’ independentes; e
+a. Permite a comunicação direta entre um número arbitrário de 'dispositivos de dados' independentes; e
 
 b. Está confinado a uma área geográfica de dimensão moderada (por exemplo, edifício administrativo, fábrica, campus ou armazém).
 
-*N.B.* *‘Dispositivos de dados’ são equipamentos capazes de emitir ou receber sequências de informações sob a forma digital.*
+*N.B.* *'Dispositivos de dados' são equipamentos capazes de emitir ou receber sequências de informações sob a forma digital.*
 
 "Gradiómetros magnéticos" (6) — Instrumentos concebidos para detetar a variação espacial de campos magnéticos originários de fontes que lhes são exteriores. São constituídos por "magnetómetros" múltiplos e pelos equipamentos eletrónicos associados, que produzem uma medida do gradiente do campo magnético.
 
@@ -556,15 +544,15 @@ b. Está confinado a uma área geográfica de dimensão moderada (por exemplo, e
 
 "Monofilamento" (1) ou filamento — O menor aumento da fibra, geralmente com vários micrómetros de diâmetro.
 
-"Circuito integrado monolítico" (3) — Combinações de vários ‘elementos de circuito’ passivos ou ativos, ou de ambos, que:
+"Circuito integrado monolítico" (3) — Combinações de vários 'elementos de circuito' passivos ou ativos, ou de ambos, que:
 
-a. Sejam fabricados por processos de difusão, de implantação ou de deposição, dentro de ou sobre um elemento semicondutor único isto é, uma ‘pastilha (*chip*)’;
+a. Sejam fabricados por processos de difusão, de implantação ou de deposição, dentro de ou sobre um elemento semicondutor único isto é, uma 'pastilha (chip)';
 
 b. Se considerem associados de forma indivisível; e
 
 c. Realizem a(s) função(ões) de um circuito.
 
-*N.B.* *‘Elemento de circuito’ é um elemento funcional ativo ou passivo único num circuito eletrónico, como um díodo, um transístor, uma resistência, um condensador, etc.*
+*N.B.* *'Elemento de circuito' é um elemento funcional ativo ou passivo único num circuito eletrónico, como um díodo, um transístor, uma resistência, um condensador, etc.*
 
 "Circuito Integrado Monolítico de Micro-Ondas" ("MMIC") (3 5) — um "circuito integrado monolítico" que funciona nas bandas das micro-ondas ou das ondas milimétricas.
 
@@ -600,7 +588,7 @@ b. Monitorização ou gestão da condição de funcionamento ou do desempenho de
 
 c. Gestão dos dados de registos ou de auditoria em apoio de qualquer das tarefas enumeradas em a. ou b.
 
-*Nota*: *"OAM" não inclui nenhuma das seguintes tarefas ou respetivas funções associadas de gestão de chaves:*
+*Nota:* *"OAM" não inclui nenhuma das seguintes tarefas ou respetivas funções associadas de gestão de chaves:*
 
 a. *Fornecimento ou melhoramento de qualquer funcionalidade criptográfica que não esteja diretamente relacionada com a criação ou gestão de dados de autenticação em apoio das tarefas descritas nos pontos a.1 ou a.2. supra; ou*
 
@@ -618,11 +606,11 @@ b. *Execução de qualquer funcionalidade criptográfica no plano de encaminhame
 
 "Rede pessoal" (5) — Sistema de comunicação de dados que possui todas as características seguintes:
 
-a. Permite a comunicação direta entre um número arbitrário de ‘dispositivos de dados’ independentes ou interligados; e
+a. Permite a comunicação direta entre um número arbitrário de 'dispositivos de dados' independentes ou interligados; e
 
 b. Está confinado à comunicação entre dispositivos situados na proximidade física imediata de uma pessoa ou de um dispositivo de controlo (por exemplo, divisão de uma habitação, escritório ou automóvel).
 
-*1.* *‘Dispositivos de dados’ são equipamentos capazes de emitir ou receber sequências de informações sob a forma digital.*
+*1.* *'Dispositivos de dados' são equipamentos capazes de emitir ou receber sequências de informações sob a forma digital.*
 
 *2.* *A "rede local" estende-se para além da área geográfica da "rede pessoal".*
 
@@ -634,15 +622,15 @@ b. Está confinado à comunicação entre dispositivos situados na proximidade f
 
 "Equipamento de produção" (1 7 9) — Ferramentas, escantilhões, calibres, mandris, moldes, matrizes, dispositivos de fixação, mecanismos de alinhamento, equipamento de ensaio, outra maquinaria e componentes a ela destinados, desde que tenham sido especialmente concebidos ou modificados para "desenvolvimento" ou para uma ou mais fases de "produção".
 
-"Instalações de produção" (7 9) — "Equipamento de produção" e software especialmente concebido para esse equipamento, integrado em instalações, para "desenvolvimento" ou para uma ou mais fases de "produção".
+"Instalações de produção" (7 9) — "Equipamento de produção" e *software* especialmente concebido para esse equipamento, integrado em instalações, para "desenvolvimento" ou para uma ou mais fases de "produção".
 
 "Programa" (6) — Sequência de instruções para levar a cabo um processo sob forma executável por um computador eletrónico, ou nela convertível.
 
 "Compressão de impulsos" (6) — Codificação e processamento de um impulso de sinal de radar de longa duração num impulso de curta duração, mantendo as vantagens de uma energia de impulso elevada.
 
-"Duração de impulso" (6) (duração de um impulso "laser") — Intervalo de tempo entre os pontos com metade da potência no bordo de ataque e no bordo de fuga do impulso.
+"Duração de impulso" (6) (duração de um impulso "*laser*") — Intervalo de tempo entre os pontos com metade da potência no bordo de ataque e no bordo de fuga do impulso.
 
-"Laser pulsado" (6) — "Laser" com uma "duração de impulso" inferior ou igual a 0,25 segundos.
+"*Laser* pulsado" (6) — "*Laser*" com uma "duração de impulso" inferior ou igual a 0,25 segundos.
 
 "Criptografia quântica" (5) — Família de técnicas de criação de uma chave partilhada para a "criptografia" através da medição das propriedades quântico-mecânicas de um sistema físico (incluindo as propriedades físicas explicitamente regidas pela ótica quântica, a teoria quântica do campo ou a eletrodinâmica quântica).
 
@@ -658,7 +646,7 @@ b. Está confinado à comunicação entre dispositivos situados na proximidade f
 
 "Repetibilidade" (7) — Frequência do acordo entre medições repetidas da mesma variável nas mesmas condições de funcionamento, quando entre as medições ocorrerem alterações nas condições ou períodos de não funcionamento. (Referência: IEEE STD 528-2001 (desvio-padrão de 1 sigma))
 
-"Necessária" (NGT 3 5 6 7 9) — Quando aplicado a "tecnologia", designa unicamente a parte específica da "tecnologia" que permite alcançar ou exceder os níveis de comportamento funcional, as características ou as funções sujeitos a controlo. Essa "tecnologia" "necessária" pode ser partilhada por diferentes produtos.
+"Necessária" (NGT 3 5 6 7 9) — Quando aplicado a "tecnologia", designa unicamente a parte específica da "tecnologia" que permite alcançar ou exceder os níveis de comportamento funcional, as características ou as funções sujeitos a controlo. Essa "tecnologia""necessária" pode ser partilhada por diferentes produtos.
 
 "Agente antimotim" (1) — Substância que, nas condições de utilização previstas para fins antimotim, provoca rapidamente nos seres humanos uma irritação sensorial ou uma incapacidade física que desaparece pouco depois de ter cessado a exposição.
 
@@ -686,9 +674,9 @@ d. Ser dotado de "programabilidade acessível ao utilizador" pelo método de apr
 
 5. *Empilhadores, definidos como sistemas manipuladores que funcionam em coordenadas cartesianas, fabricados como partes integrantes de um conjunto vertical de células de armazenamento e concebidos para o acesso às referidas células para armazenamento ou recuperação.*
 
-"Mecha" (1) — Feixe (normalmente 12-120) de ‘cordões’ mais ou menos paralelos.
+"Mecha" (1) — Feixe (normalmente 12-120) de 'cordões' mais ou menos paralelos.
 
-*N.B.* *‘Cordão’ — Feixe de "monofilamentos" (normalmente mais de 200) dispostos de forma mais ou menos paralela.*
+*N.B.* *'Cordão' — Feixe de "monofilamentos" (normalmente mais de 200) dispostos de forma mais ou menos paralela.*
 
 "Excentricidade" (2) — Deslocamento radial do fuso principal numa rotação, medido num plano perpendicular ao eixo do fuso, num ponto da superfície rotativa interior ou exterior a examinar (referência: ISO 230-1:1986, ponto 5.61).
 
@@ -702,9 +690,9 @@ d. Ser dotado de "programabilidade acessível ao utilizador" pelo método de apr
 
 "Processamento de sinais" (3 4 5 6) — Processamento de sinais exteriores, portadores de informação, por meio de algoritmos como compressão de tempo, filtragem, extração, seleção, correlação, convolução ou transformações entre domínios (por exemplo, transformada rápida de Fourier ou transformada de Walsh).
 
-"Software" (NGS, Todas as categorias) — Conjunto de um ou mais "programas" ou ‘microprogramas’, fixados em qualquer suporte material.
+"*Software*" (NGS, Todas as categorias) — Conjunto de um ou mais "programas" ou 'microprogramas', fixados em qualquer suporte material.
 
-*N.B.* *‘Microprograma’ — Sequência de instruções elementares, conservadas numa memória especial, cuja execução é iniciada pela introdução da sua instrução de referência num registo de instruções.*
+*N.B.* *'Microprograma' — Sequência de instruções elementares, conservadas numa memória especial, cuja execução é iniciada pela introdução da sua instrução de referência num registo de instruções.*
 
 "Código-fonte" (ou linguagem-fonte) (6 7 9) — Expressão adequada de um ou mais processos que pode ser transformada por um sistema de programação numa outra forma executável pelo equipamento ["código-objeto" (ou linguagem-objeto)].
 
@@ -720,7 +708,7 @@ d. Ser dotado de "programabilidade acessível ao utilizador" pelo método de apr
 
 "Material cindível especial" (0) — Plutónio-239, urânio-233, "urânio enriquecido nos isótopos 235 ou 233" e qualquer material que contenha estes componentes.
 
-"Módulo de elasticidade específico" (0 1 9) — Módulo de Young em pascais (equivalente a N/m^2^) dividido pelo peso específico em N/m^3^, medido a uma temperatura de (296 ± 2) K ((23 ± 2)°C) e com uma humidade relativa de (50 ± 5) %.
+"Módulo de elasticidade específico" (0 1 9) — Módulo de Young em pascais (equivalente a N/m^2^) dividido pelo peso específico em N/m^3^, medido a uma temperatura de (296 ± 2) K ((23 ± 2) °C) e com uma humidade relativa de (50 ± 5) %.
 
 "Resistência específica à tração" (0 1 9) — Tensão de rotura à tração em pascais (equivalente a N/m^2^) dividida pelo peso específico em N/m^3^, medida a uma temperatura de (296 ± 2) K [(23 ± 2) °C] e com uma humidade relativa de (50 ± 5) %.
 
@@ -744,11 +732,11 @@ b. Realizar uma trajetória não orbital; e
 
 c. Voltar a aterrar na Terra com a tripulação ou a carga intactas.
 
-"Substrato" (3) — Lâmina de material de base com ou sem uma estrutura de interligações, sobre a qual ou dentro da qual se posicionam ‘componentes discretos’, circuitos integrados ou ambos.
+"Substrato" (3) — Lâmina de material de base com ou sem uma estrutura de interligações, sobre a qual ou dentro da qual se posicionam 'componentes discretos', circuitos integrados ou ambos.
 
-*N.B.1.* *‘Componente discreto’: um ‘elemento de circuito’, encapsulado em separado e que possui as suas próprias ligações exteriores.*
+*N.B.1.* *'Componente discreto': um 'elemento de circuito', encapsulado em separado e que possui as suas próprias ligações exteriores.*
 
-*N.B.2.* *‘Elemento de circuito’: um elemento funcional ativo ou passivo único num circuito eletrónico, como um díodo, um transístor, uma resistência, um condensador, etc.*
+*N.B.2.* *'Elemento de circuito': um elemento funcional ativo ou passivo único num circuito eletrónico, como um díodo, um transístor, uma resistência, um condensador, etc.*
 
 "Substratos em bruto" (3 6) — Compostos monolíticos de dimensões adequadas para a produção de elementos óticos, como espelhos ou janelas óticas.
 
@@ -760,7 +748,7 @@ c. Voltar a aterrar na Terra com a tripulação ou a carga intactas.
 
 *N.B.* *O estado "supercondutor" de um material é individualmente caracterizado por uma "temperatura crítica", um campo magnético crítico, que é função da temperatura, e uma densidade de corrente crítica, que é função simultaneamente do campo magnético e da temperatura.*
 
-"Laser de superalta potência" ("SHPL") (6) — "Laser" capaz de fornecer a totalidade ou uma parte da energia de saída superior a 1 kJ em 50 ms ou caracterizado por uma potência média ou em ondas contínuas superior a 20 kW.
+"*Laser* de superalta potência" ("SHPL") (6) — "*Laser*" capaz de fornecer a totalidade ou uma parte da energia de saída superior a 1 kJ em 50 ms ou caracterizado por uma potência média ou em ondas contínuas superior a 20 kW.
 
 "Enformação superplástica" (1 2) — Processo térmico de deformação aplicado a metais que se caracterizam, normalmente, por pequenos alongamentos (inferiores a 20 %) no ponto de rotura, determinados à temperatura ambiente através de ensaios clássicos de resistência à tração, de modo a obter, durante o processamento, alongamentos pelo menos duplos daqueles.
 
@@ -768,15 +756,15 @@ c. Voltar a aterrar na Terra com a tripulação ou a carga intactas.
 
 *N.B.* *Uma utilização comum de "algoritmos simétricos" é a confidencialidade dos dados.*
 
-"Banda" (1) — Material constituído por "monofilamentos", ‘cordões’, "mechas", "cabos de fibras", "fios", etc. entrelaçados ou unidirecionais, normalmente pré-impregnados de resina.
+"Banda" (1) — Material constituído por "monofilamentos", 'cordões', "mechas", "cabos de fibras (*tows*)", "fios", etc. entrelaçados ou unidirecionais, normalmente pré-impregnados de resina.
 
-*N.B.* *‘Cordão’ — Feixe de "monofilamentos" (normalmente mais de 200) dispostos de forma mais ou menos paralela.*
+*N.B.* *'Cordão' — Feixe de "monofilamentos" (normalmente mais de 200) dispostos de forma mais ou menos paralela.*
 
-"Tecnologia" (NGT, NTN, Todas as categorias) — Informação específica necessária para o "desenvolvimento", a "produção" ou a "utilização" de produtos. Esta informação pode apresentar-se sob a forma de ‘dados técnicos’ ou de ‘assistência técnica’.
+"Tecnologia" (NGT, NTN, Todas as categorias) — Informação específica necessária para o "desenvolvimento", a "produção" ou a "utilização" de produtos. Esta informação pode apresentar-se sob a forma de 'dados técnicos' ou de 'assistência técnica'.
 
-*N.B.1.* *A ‘assistência técnica’ pode assumir formas como instruções, técnicas, formação, conhecimentos práticos e serviços de consultoria, e pode incluir a transferência de ‘dados técnicos’.*
+*N.B.1.* *A 'assistência técnica' pode assumir formas como instruções, técnicas, formação, conhecimentos práticos e serviços de consultoria, e pode incluir a transferência de 'dados técnicos'.*
 
-*N.B.2.* *Os ‘dados técnicos’ podem assumir formas como esquemas, planos, diagramas, modelos, fórmulas, tabelas, projetos e especificações de engenharia, manuais e instruções, escritos ou gravados noutros suportes ou dispositivos como discos, fitas magnéticas, memórias ROM.*
+*N.B.2.* *Os 'dados técnicos' podem assumir formas como esquemas, planos, diagramas, modelos, fórmulas, tabelas, projetos e especificações de engenharia, manuais e instruções, escritos ou gravados noutros suportes ou dispositivos como discos, fitas magnéticas, memórias ROM.*
 
 "Circuito integrado tridimensional" (3) — Conjunto de pastilhas semicondutoras ou camadas de dispositivos ativos, integrado por meio de vias através do silício, que atravessam completamente um interpositor, um substrato, uma pastilha ou uma camada para estabelecer interligações entre as camadas de dispositivos. Um interpositor é uma interface que possibilita ligações elétricas.
 
@@ -798,7 +786,7 @@ c. Voltar a aterrar na Terra com a tripulação ou a carga intactas.
 
 "Toxinas" (1 2) — Toxinas, na forma de preparações ou misturas deliberadamente isoladas, seja qual for o seu modo de produção, com exceção das toxinas presentes como contaminantes de outros materiais, como espécimes patológicos, culturas, géneros alimentícios ou estirpes de "microrganismos".
 
-"Sintonizável" (6) — Capacidade de um "laser" para produzir uma energia de saída contínua em todos os comprimentos de onda numa gama de várias transições "laser". Um "laser" de seleção de raio produz comprimentos de onda discretos quando de uma transição "laser" e não é considerado "sintonizável".
+"Sintonizável" (6) — Capacidade de um "*laser*" para produzir uma energia de saída contínua em todos os comprimentos de onda numa gama de várias transições "*laser*". Um "*laser*" de seleção de raio produz comprimentos de onda discretos quando de uma transição "*laser*" e não é considerado "sintonizável".
 
 "Repetibilidade do posicionamento unidirecional" (2) — O menor dos valores R↑ e R↓ (para a frente e para trás), na aceção do ponto 3.21 da norma ISO 230-2:2014, ou equivalentes nacionais, de um eixo de uma máquina-ferramenta.
 
@@ -806,7 +794,7 @@ c. Voltar a aterrar na Terra com a tripulação ou a carga intactas.
 
 "Urânio enriquecido nos isótopos 235 ou 233" (0) — Urânio cujo teor de isótopos 235 ou 233, ou de ambos, é tal que a relação entre a soma dos teores isotópicos destes isótopos e o teor do isótopo 238 é superior à relação entre os teores dos isótopos 235 e 238 que ocorre na natureza (relação isotópica de 0,71 %).
 
-"Utilização" (NGT, NTN, Todas as categorias) — Exploração, instalação (incluindo a instalação *in situ*), manutenção (verificação), reparação, revisão geral e renovação.
+"Utilização" (NGT, NTN, Todas as categorias) — Exploração, instalação (incluindo a instalação in situ), manutenção (verificação), reparação, revisão geral e renovação.
 
 "Programabilidade acessível ao utilizador" (6) — Meio que permite ao utilizador inserir, modificar ou substituir "programas" por outros métodos que não os seguintes:
 
@@ -820,6 +808,6 @@ b. Criação de controlos de função, incluindo a introdução de parâmetros.
 
 "Divulgação de vulnerabilidades" (4) — Processo de identificação, notificação ou comunicação de uma vulnerabilidade a pessoas ou organizações responsáveis pela realização ou coordenação de medidas de reparação ou efetuar análise de uma vulnerabilidade com essas pessoas ou organizações com o objetivo de resolver a vulnerabilidade.
 
-"Fio" (1) — Feixe de ‘cordões’ torcidos.
+"Fio" (1) — Feixe de 'cordões' torcidos.
 
-*N.B.* *‘Cordão’ — Feixe de "monofilamentos" (normalmente mais de 200) dispostos de forma mais ou menos paralela.*
+*N.B.* *'Cordão' — Feixe de "monofilamentos" (normalmente mais de 200) dispostos de forma mais ou menos paralela.*
