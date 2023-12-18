@@ -1,6 +1,6 @@
 ###### Artigo 26.º — Complementaridade e coerência da ação da União
 
-1. As intervenções que beneficiem de assistência financeira ao abrigo da presente decisão não podem receber assistência de outros instrumentos financeiros da União. Contudo, em conformidade com o artigo 191.º, n.º 1, do Regulamento (UE, Euratom) 2018/1046 ([^7^](http://publications.europa.eu/resource/cellar/b5730861-d8e4-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0007)), a assistência financeira concedida nos termos dos artigos 21.º, 22.º e 23.º da presente decisão não obsta ao financiamento no âmbito de outros instrumentos da União, de acordo com as condições neles estipuladas.
+1. As intervenções que beneficiem de assistência financeira ao abrigo da presente decisão não podem receber assistência de outros instrumentos financeiros da União. Contudo, em conformidade com o artigo 191.º, n.º 1, do Regulamento (UE, Euratom) 2018/1046 ([^7^](http://publications.europa.eu/resource/cellar/b290da50-b468-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0007)), a assistência financeira concedida nos termos dos artigos 21.º, 22.º e 23.º da presente decisão não obsta ao financiamento no âmbito de outros instrumentos da União, de acordo com as condições neles estipuladas.
 
 A Comissão assegura que os candidatos a assistência financeira ao abrigo da presente decisão, e os beneficiários dessa assistência, lhe facultem informações sobre a assistência financeira que recebam de outras fontes, inclusive do orçamento geral da União, bem como sobre eventuais pedidos de assistência que se encontrem pendentes.
 

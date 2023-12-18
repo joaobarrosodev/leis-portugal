@@ -46,6 +46,6 @@ b) Ser capazes de colaborar com outros organismos da União e instituições int
 
 9. Os Estados-Membros, apoiados pela Comissão, nos termos do artigo 23.º, tomam as medidas adequadas para garantir o transporte atempado da assistência que disponibilizarem.
 
-10. Quando os serviços de emergência forem prestados pelo Galileo, o Copernicus, o GOVSATCOM ou outros componentes do Programa Espacial criado pelo Regulamento (UE) 2021/696 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/b5730861-d8e4-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0002)), cada Estado-Membro pode decidir utilizá-los.
+10. Quando os serviços de emergência forem prestados pelo Galileo, o Copernicus, o GOVSATCOM ou outros componentes do Programa Espacial criado pelo Regulamento (UE) 2021/696 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/b290da50-b468-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0002)), cada Estado-Membro pode decidir utilizá-los.
 
 Sempre que um Estado-Membro decidir utilizar os serviços de emergência prestados pelo Galileo referidos no primeiro parágrafo, deve identificar as autoridades nacionais competentes para utilizar esses serviços de emergência e comunicá-lo à Comissão.
