@@ -10,7 +10,7 @@
 
 2-C. Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar o desbloqueamento de determinados fundos ou recursos económicos congelados, ou a disponibilização de determinados fundos ou recursos económicos, às entidades constantes das entradas 126 e 127 na rubrica «Entidades» do anexo I, nas condições que as autoridades competentes considerem adequadas e após terem determinado que esses fundos ou recursos económicos são necessários para pôr termo, até 17 de junho de 2023, a operações, contratos ou outros acordos, incluindo relações na qualidade de banco correspondente, celebrados com essas entidades antes de 16 de dezembro de 2022.
 
-2-D. Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar o desbloqueamento de determinados fundos ou recursos económicos congelados pertencentes às entidades constantes das entradas 198, 199 e 200 na rubrica "Entidades" do anexo I, ou a disponibilização de determinados fundos ou recursos económicos a essas entidades, nas condições que as autoridades competentes considerem adequadas e após terem determinado que tais fundos ou recursos económicos são necessários para pôr termo até 26 de agosto de 2023 a operações, contratos ou outros acordos, incluindo relações na qualidade de banco correspondente, celebrados com essas entidades antes de 25 de fevereiro de 2023, ou, no que respeita à entidade constante da entrada 198 da rubrica "Entidades" do anexo I, para transações realizadas pela Jewish Claims Conference para o desembolso de fundos a favor de beneficiários na Federação da Rússia até 26 de novembro de 2023, independentemente da data de celebração das operações, contratos ou outros acordos.
+2-D. Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar o desbloqueamento de determinados fundos ou recursos económicos congelados pertencentes às entidades constantes das entradas 198, 199 e 200 na rubrica “Entidades” do anexo I, ou a disponibilização de determinados fundos ou recursos económicos a essas entidades, nas condições que as autoridades competentes considerem adequadas e após terem determinado que tais fundos ou recursos económicos são necessários para pôr termo até 26 de agosto de 2023 a operações, contratos ou outros acordos, incluindo relações na qualidade de banco correspondente, celebrados com essas entidades antes de 25 de fevereiro de 2023, ou, no que respeita à entidade constante da entrada 198 da rubrica “Entidades” do anexo I, para transações realizadas pela Jewish Claims Conference para o desembolso de fundos a favor de beneficiários na Federação da Rússia até 31 de dezembro de 2024, independentemente da data de celebração das operações, contratos ou outros acordos.
 
 3.
 
@@ -59,5 +59,23 @@ Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro p
 a) Elimine o controlo exercido pela pessoa singular ou coletiva, entidade ou organismo constante do anexo I sobre os ativos de uma pessoa singular ou coletiva, entidade ou organismo, registado ou constituído nos termos do direito de um Estado-Membro, que sejam detidos ou controlados pelo primeiro; e
 
 b) Assegure que a pessoa singular ou coletiva, entidade ou organismo constante da lista não retira benefício de quaisquer outros fundos ou recursos económicos.
+
+5-E.
+
+Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar o desbloqueamento de determinados fundos ou recursos económicos congelados pertencentes à entidade constante da entrada 270 na rubrica “Entidades” do anexo I, nas condições que considerem adequadas e após terem determinado que:
+
+a) Tal é necessário para permitir o pagamento devido pela entidade constante da entrada 270 na rubrica “Entidades” do anexo I a uma entidade estabelecida na União, num país membro do Espaço Económico Europeu, na Suíça ou num país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/2af0e4fe-bf90-11ee-b164-01aa75ed71a1.0020.03/DOC_1#E0009)), ou a um nacional ou residente de um Estado-Membro, de um país membro do Espaço Económico Europeu, da Suíça ou de um país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014; e
+
+b) Esse pagamento constitui a indemnização ou prestação concedida na sequência da ocorrência de um risco e não viola o artigo 2.º, n.º 2, do presente regulamento.
+
+5-F.
+
+Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar, nas condições que considerem adequadas, o desbloqueamento de determinados fundos ou recursos económicos congelados, ou a disponibilização de determinados fundos ou recursos económicos, às pessoas constantes das entradas 92, 674, 675, 694, 880, 882, 909 e 920 na rubrica “Pessoas” do anexo I e às entidades constantes das entradas 38 e 39 na rubrica “Entidades” do anexo I, após terem determinado que:
+
+a) Os fundos ou recursos económicos são necessários para a venda e transferência, até 30 de junho de 2024, de direitos de propriedade direta ou indiretamente detidos por uma dessas pessoas ou entidades sobre uma pessoa coletiva, entidade ou organismo estabelecido na União; e
+
+b) O produto dessa venda e transferência é congelado.
+
+5-G. Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar, nas condições que considerem adequadas, o desbloqueamento de determinados fundos ou recursos económicos congelados pertencentes à entidade constante da entrada 333 na rubrica “Entidades” do anexo I, ou a disponibilização de determinados fundos ou recursos económicos a essa entidade, após terem determinado que esses fundos ou recursos económicos são necessários para pôr termo até 20 de junho de 2024 a contratos celebrados com essa entidade antes de 19 de dezembro de 2023.
 
 6. O Estado-Membro em causa informa os outros Estados-Membros e a Comissão de qualquer autorização concedida ao abrigo do presente artigo no prazo de duas semanas a contar da mesma.
