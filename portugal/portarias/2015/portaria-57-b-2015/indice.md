@@ -22,9 +22,9 @@
 
 [Artigo 9.º — Procedimentos de análise e seleção das candidaturas](artigo-0009.md)
 
-[Artigo 10.º — Procedimentos para apresentação, análise e decisão dos pedidos de pagamento](artigo-0010.md)
-
 [Artigo 9.º-A — Pagamentos](artigo-0009-a.md)
+
+[Artigo 10.º — Procedimentos para apresentação, análise e decisão dos pedidos de pagamento](artigo-0010.md)
 
 [Artigo 11.º — Acompanhamento e controlo da execução das operações](artigo-0011.md)
 
@@ -178,7 +178,7 @@
 
 [Artigo 74.º — Forma dos Apoios](artigo-0074.md)
 
-[Secção 11](seccao-11.md)
+[Secção 11 — Proteção do Litoral](seccao-11.md)
 
 [Artigo 75.º — Objetivos específicos](artigo-0075.md)
 
@@ -206,7 +206,7 @@
 
 [Artigo 86.º — Forma dos Apoios](artigo-0086.md)
 
-[Secção 13](seccao-13.md)
+[Secção 13 — Valorização de Resíduos Urbanos](seccao-13.md)
 
 [Artigo 87.º — Objetivos Específicos](artigo-0087.md)
 
