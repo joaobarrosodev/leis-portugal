@@ -1,125 +1,105 @@
-## Anexo V — (a que se refere o n.º 3 do artigo 13.º-A)
+## Anexo II — (a que se refere o n.º 3 do artigo 13.º-A)
 
-REQUISITOS MÍNIMOS RELATIVOS ÀS INSTALAÇÕES E AOS EQUIPAMENTOS PARA REALIZAÇÃO
-
-DA INSPEÇÃO TÉCNICA
+Requisitos mínimos relativos às instalações e aos equipamentos para realização da inspeção técnica
 
 I. Instalações e equipamento
 
-As inspeções técnicas realizadas de acordo com os métodos recomendados e especificados no anexo II
+As inspeções técnicas realizadas de acordo com os métodos recomendados e especificados no anexo ii devem ser efetuadas em instalações e com equipamentos apropriados. Tal poderá incluir, se aplicável, a utilização de unidades de inspeção móveis. O equipamento necessário depende das categorias de veículos inspecionados, conforme descrito no quadro i. As instalações e o equipamento devem satisfazer os seguintes requisitos mínimos:
 
-devem ser efetuadas em instalações e com equipamentos apropriados. Tal poderá incluir, se aplicável, a
+1) As instalações com espaço adequado para a inspeção de veículos e que satisfaçam os requisitos de saúde e de segurança aplicáveis;
 
-utilização de unidades de inspeção móveis. O equipamento necessário depende das categorias de
+2) Linha(s) de inspeção com dimensões suficientes para cada ensaio, com uma fossa ou um elevador, e para veículos com uma massa máxima superior a 3,5 t, com um mecanismo que permita elevar os veículos num dos eixos, bem como de iluminação adequada e de equipamento de ventilação, se necessário;
 
-veículos inspecionados, conforme descrito no Quadro I. As instalações e o equipamento devem
+3) Para a inspeção de qualquer veículo, frenómetro de rolos com capacidade de medição, visualização e registo das forças de travagem, e a pressão de ar no sistema de travagem (no caso dos sistemas pneumáticos), nos termos do anexo A da norma ISO 21069-1, relativa aos requisitos técnicos dos frenómetros ou de outras normas equivalentes;
 
-satisfazer os seguintes requisitos mínimos:
-
-1) As instalações com espaço adequado para a inspeção de veículos e que satisfaçam os requisitos
-
-de saúde e de segurança aplicáveis;
-
-2) Linha(s) de inspeção com dimensões suficientes para cada ensaio, com uma fossa ou um
-
-elevador, e para veículos com uma massa máxima superior a 3,5 toneladas, com um mecanismo
-
-que permita elevar os veículos num dos eixos, bem como de iluminação adequada e de
-
-equipamento de ventilação, se necessário;
-
-3) Para a inspeção de qualquer veículo, frenómetro de rolos com capacidade de medição,
-
-visualização e registo das forças de travagem, e a pressão de ar no sistema de travagem (no caso
-
-dos sistemas pneumáticos), nos termos do anexo A da norma ISO 21069-1, relativa aos requisitos
-
-técnicos dos frenómetros ou de outras normas equivalentes;
-
-4) Para a inspeção de veículos com uma massa máxima não superior a 3,5 toneladas, frenómetro de
-
-rolos de acordo com o referido no ponto 3 que poderá não incluir a possibilidade de registo e
-
-visualização das forças de travagem, da força exercida no pedal e a pressão de ar no sistema de
-
-travagem (no caso dos sistemas pneumáticos);
+4) Para a inspeção de veículos com uma massa máxima não superior a 3,5 t, frenómetro de rolos de acordo com o referido no ponto 3 que poderá não incluir a possibilidade de registo e visualização das forças de travagem, da força exercida no pedal e a pressão de ar no sistema de travagem (no caso dos sistemas pneumáticos);
 
 ou
 
-Frenómetro de placas equivalente ao frenómetro de rolos referido no ponto 3, que poderá não incluir a
+Frenómetro de placas equivalente ao frenómetro de rolos referido no ponto 3, que poderá não incluir a possibilidade de registar e mostrar as forças de travagem e a força exercida no pedal nem de mostrar a pressão de ar no sistema de travagem (no caso dos sistemas pneumáticos);
 
-possibilidade de registar e mostrar as forças de travagem e a força exercida no pedal nem de mostrar a
+5) Desacelerógrafo com registador - enquanto instrumento de medição não contínua deve registar/armazenar pelo menos 10 leituras por segundo;
 
-pressão de ar no sistema de travagem (no caso dos sistemas pneumáticos);
+6) Meios adequados para inspecionar sistemas de travagem pneumáticos como manómetros, conectores e tubagens;
 
-5) Desacelerógrafo com registador – enquanto instrumento de medição não contínua deve
+7) Dispositivo de medição do peso por roda/eixo para determinar os pesos por eixo (e, facultativamente, meios para medir o peso em cada uma das duas rodas, como básculas para rodas e básculas para eixos);
 
-registar/armazenar pelo menos 10 leituras por segundo;
+8) Dispositivo para ensaiar a suspensão das rodas/eixos (detetor de folgas) sem levantar o eixo, com as seguintes características:
 
-6) Meios adequados para inspecionar sistemas de travagem pneumáticos como manómetros,
-
-conectores e tubagens;
-
-7) Dispositivo de medição do peso por roda/eixo para determinar os pesos por eixo (e,facultativamente, meios para medir o peso em cada uma das duas rodas, como básculas para
-
-rodas e básculas para eixos);
-
-8) Dispositivo para ensaiar a suspensão das rodas/ eixos (detetor de folgas) sem levantar o eixo,
-
-com as seguintes características:
-
-a) Equipado com, pelo menos, duas placas acionadas eletricamente, que podem ser
-
-movimentadas em sentidos opostos, nas direções longitudinal e transversal;
+a) Equipado com, pelo menos, duas placas acionadas eletricamente, que podem ser movimentadas em sentidos opostos, nas direções longitudinal e transversal;
 
 b) O operador pode comandar o movimento das placas do local onde realiza a inspeção;
 
-c) Para veículos com uma massa máxima superior a 3,5 toneladas, as placas satisfazem os
+c) Para veículos com uma massa máxima superior a 3,5 t, as placas satisfazem os seguintes requisitos técnicos:
 
-seguintes requisitos técnicos:
+Movimento longitudinal e transversal mínimo: 95 mm;
 
-– movimento longitudinal e transversal mínimo: 95 mm,
+Velocidade de movimento longitudinal e transversal: entre 5 cm/s e 15 cm/s;
 
-– velocidade de movimento longitudinal e transversal: entre 5 cm/s e 15 cm/s.
+9) Sonómetro de classe ii, se o nível sonoro for medido;
 
-9) Sonómetro de classe II, se o nível sonoro for medido;
-
-10) Analisador de quatro gases conforme com a Diretiva 2004/22/CE do Parlamento Europeu e do
-
-Conselho;
+10) Analisador de quatro gases conforme com a Diretiva 2004/22/CE do Parlamento Europeu e do Conselho;
 
 11) Opacímetro com exatidão suficiente;
 
-12) Regloscópio que permita inspecionar a regulação dos faróis de acordo com as disposições
-
-relativas à regulação de faróis de veículos a motor (Diretiva 76/756/CEE); a fronteira luz/sombra
-
-deve ser facilmente identificável à luz do dia (sem luz solar direta);
+12) Regloscópio que permita inspecionar a regulação dos faróis de acordo com as disposições relativas à regulação de faróis de veículos a motor (Diretiva 76/756/CEE); a fronteira luz/sombra deve ser facilmente identificável à luz do dia (sem luz solar direta);
 
 13) Dispositivo para medir a profundidade do piso dos pneus;
 
-14) Um dispositivo de ligação ao interface eletrónico do veículo, como um instrumento de
-
-diagnóstico OBD.
+14) Um dispositivo de ligação ao interface eletrónico do veículo, como um instrumento de diagnóstico OBD;
 
 15) Dispositivo para detetar fugas de GPL/GNC/GNL se esses veículos forem inspecionados.
 
-Os dispositivos acima referidos podem ser combinados num só dispositivo composto, desde que tal não
-
-interfira com a exatidão de cada dispositivo.
+Os dispositivos acima referidos podem ser combinados num só dispositivo composto, desde que tal não interfira com a exatidão de cada dispositivo.
 
 II. Calibração do equipamento de medição
 
-Período máximo entre duas calibrações sucessivas, salvo especificação em contrário na legislação da
-
-União aplicável:
+Período máximo entre duas calibrações sucessivas, salvo especificação em contrário na legislação da União aplicável:
 
 i) Pesagens e medições de pressão ou de nível sonoro: 24 meses;
 
 ii) Medição de forças: 24 meses;
 
-i) Medição de emissões gasosas: 12 meses.
+iii) Medição de emissões gasosas: 12 meses.
 
-(ver documento original)
+QUADRO I
+
+Equipamento mínimo necessário para as inspeções técnicas
+
+| Veículos | Categoria | Equipamento necessário dos itens referidos no ponto i |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Massa máxima |  |  | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1. Motociclos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | L3e, L4e | G | x |  |  |  |  |  |  |  | x | x |  | x | x | x |  |
+|  |  | L3e, L4e | D | x |  |  |  |  |  |  |  | x |  | x | x | x | x |  |
+|  |  | L5e | G | x | x |  |  |  |  |  |  | x | x |  | x | x | x |  |
+|  |  | L5e | D | x | x |  |  |  |  |  |  | x |  | x | x | x | x |  |
+|  |  | L6e | G | x | x |  |  |  |  |  |  | x | x |  | x | x | x |  |
+|  |  | L6e | D | x | x |  |  |  |  |  |  | x |  | x | x | x | x |  |
+|  |  | L7e | G | x | x |  |  |  |  |  |  | x | x |  | x | x | x |  |
+|  |  | L7e | D | x | x |  |  |  |  |  |  | x |  | x | x | x | x |  |
+| 2. Veículos de transporte de pessoas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Até 3500 kg, inclusive | M1, M2 | G | x | x |  | x |  |  |  |  | x | x |  | x | x | x | x |
+|  | Até 3500 kg, inclusive | M1, M2 | D | x | x |  | x |  |  |  |  | x |  | x | x | x | x |  |
+|  | (maior que) 3500 kg | M2, M3 | G | x | x | x |  | x | x | x | x | x | x |  | x | x | x | x |
+|  | (maior que) 3500 kg | M2, M3 | D | x | x | x |  | x | x | x | x | x |  | x | x | x | x |  |
+| 3. Veículos de transporte de mercadorias |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Até 3500 kg, inclusive | N1 | G | x | x |  | x |  |  |  |  | x | x |  | x | x | x | x |
+|  | Até 3500 kg, inclusive | N1 | D | x | x |  | x |  |  |  |  | x |  | x | x | x | x |  |
+|  | (maior que) 3500 kg | N2, N3 | G | x | x | x |  | x | x | x | x | x | x |  | x | x | x | x |
+|  | (maior que) 3500 kg | N2, N3 | D | x | x | x |  | x | x | x | x | x |  | x | x | x | x |  |
+| 4. Veículos especiais derivados de veículos da categoria N, T1b, T2b, T3b, T4.1b, T4.2b e T4.3b |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Até 3500 kg, inclusive | N1 | G | x | x |  | x |  |  |  |  | x | x |  | x | x | x | x |
+|  | Até 3500 kg, inclusive | N1 | D | x | x |  | x |  |  |  |  | x |  | x | x | x | x |  |
+|  | (maior que) 3500 kg | N2, N3, T1b, T2b, T3b, T4.1b,<br>T4.2b e T4.3b | G | x | x | x |  | x | x | x | x | x | x |  | x | x | x | x |
+|  | (maior que) 3500 kg | N2, N3, T1b, T2b, T3b, T4.1b,<br>T4.2b e T4.3b | D | x | x | x |  | x | x | x | x | x |  | x | x | x | x |  |
+| 5. Reboques |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 750 kg e (igual ou menor que) 3500 kg | O2 |  | x | x |  | x |  |  |  |  |  |  |  |  | x |  |  |
+|  | (maior que) 3500 kg | O3, O4 |  | x | x | x |  |  | x | x | x |  |  |  |  | x |  |  |
+
+(1) G: motor a gasolina (ignição comandada); D: motor diesel (ignição por compressão).
+
+> Alterado pelo/a Anexo II do/a [Portaria n.º 380/2023 - Diário da República n.º 224/2023, Série I de 2023-11-20](https://diariodarepublica.pt/dr/detalhe/portaria/380-2023-224461529), em vigor a partir de 2023-12-20
 
 > Aditado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 144/2017 - Diário da República n.º 230/2017, Série I de 2017-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2017-114276584), em vigor a partir de 2018-01-01

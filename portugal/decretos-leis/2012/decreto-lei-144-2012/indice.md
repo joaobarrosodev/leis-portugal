@@ -58,7 +58,7 @@
 
 [Anexo IV — Inspeções para atribuição de nova matrícula](anexo-iv/anexo.md)
 
-[Anexo V — (a que se refere o n.º 3 do artigo 13.º-A)](anexo-ii-2/anexo.md)
+[Anexo II — (a que se refere o n.º 3 do artigo 13.º-A)](anexo-ii-2/anexo.md)
 
 [Anexo VI — (a que se refere o n.º 1 do artigo 13.º-C)](anexo-vi/anexo.md)
 
