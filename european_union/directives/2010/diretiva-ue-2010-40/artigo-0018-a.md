@@ -1,0 +1,3 @@
+###### Artigo 18.º-A — Reexame
+
+Até 31 de dezembro de 2028, com base no último relatório da Comissão elaborado nos termos do artigo 17.º, n.º 4, a Comissão reexamina o artigo 6.º-A, o artigo 7.º e os anexos III e IV e pode, se for caso disso, apresentar uma proposta de alteração. Em especial, a Comissão pode, com base nos progressos realizados no que diz respeito à disponibilidade e acessibilidade dos dados e na implantação de serviços, e tendo em conta a sua maior utilização através de aplicações STI, propor a adaptação do âmbito geográfico de determinados tipos de dados e serviços e acrescentar tipos de dados e serviços considerados cruciais para a continuação da implantação dos STI.

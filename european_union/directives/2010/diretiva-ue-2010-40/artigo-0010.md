@@ -1,13 +1,9 @@
-###### Artigo 10.º — Regras relativas à privacidade, à segurança e à reutilização das informações
+###### Artigo 10. — Regras em matéria de proteção de dados e privacidade
 
-1. Os Estados-Membros garantem que o tratamento dos dados pessoais no quadro da exploração das aplicações e dos serviços STI obedeça às regras da União em matéria de protecção das liberdades e dos direitos fundamentais das pessoas, nomeadamente as Directivas 95/46/CE e 2002/58/CE.
+1. Os dados que constituam dados pessoais na aceção do artigo 4.º, ponto 1, do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/1fc5c911-c0ea-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0006)) só são tratados nos termos da presente diretiva na medida em que tal tratamento seja necessário para o desempenho das aplicações, serviços e ações STI identificados no anexo I da presente diretiva com vista a garantir a segurança rodoviária e uma melhor gestão do tráfego, da mobilidade ou dos incidentes.
 
-2. Os Estados-Membros garantem, em particular, a protecção dos dados pessoais contra qualquer utilização abusiva, incluindo o acesso ilegal, a alteração ou a perda dos mesmos.
+2. Sempre que as especificações aprovadas nos termos do artigo 6.º digam respeito ao tratamento de dados que sejam dados pessoais na aceção do artigo 4.º, ponto 1, do Regulamento (UE) 2016/679, estabelecem as categorias desses dados e preveem garantias adequadas em matéria de proteção de dados pessoais nos termos do Regulamento (UE) 2016/679 e da Diretiva 2002/58/CE. Nesses casos, a avaliação de impacto a que se refere o artigo 6.º, n.º 7, da presente diretiva incluem uma análise do impacto desse tratamento na proteção de pessoas singulares no respeitante ao tratamento dos dados pessoais.
 
-3. Sem prejuízo do n.º 1, e a fim de salvaguardar a privacidade, deve ser incentivada, se necessário, a utilização de dados anónimos no quadro das aplicações e serviços STI.
+3. Sempre que a anonimização seja tecnicamente viável e as finalidades do tratamento de dados possam ser alcançadas com dados anonimizados, são utilizados dados anonimizados.
 
-Sem prejuízo da Directiva 95/46/CE, os dados pessoais só podem ser tratados na medida em que tal seja necessário para a execução das aplicações e serviços STI.
-
-4. No que se refere à aplicação da Directiva 95/46/CE, e especialmente quando estiverem em causa categorias específicas de dados pessoais, os Estados-Membros asseguram também que sejam respeitadas as disposições relativas ao consentimento para o tratamento desses dados pessoais.
-
-5. É aplicável a Directiva 2003/98/CE.
+4. Sempre que a anonimização não seja tecnicamente viável ou as finalidades do tratamento de dados não possam ser alcançadas com dados anonimizados, os dados são pseudonimizados, desde que a pseudonimização seja tecnicamente viável e as finalidades do tratamento de dados possam ser alcançadas mediante a utilização de dados pseudonimizados.

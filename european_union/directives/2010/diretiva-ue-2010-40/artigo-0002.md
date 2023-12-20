@@ -1,13 +1,15 @@
 ###### Artigo 2.º — Domínios prioritários
 
-1. Para efeitos da presente directiva, são prioritários para a elaboração e utilização de especificações e normas os seguintes domínios:
+1.
 
-— I. Utilização optimizada dos dados relativos às vias, ao tráfego e às viagens;
+Para efeitos da presente diretiva, são prioritários para a elaboração e utilização de especificações e normas os seguintes domínios:
 
-— II. Continuidade dos serviços STI de gestão do tráfego e do transporte de mercadorias;
+a) Domínio prioritário I: serviços STI de informação e mobilidade;
 
-— III. Aplicações STI no domínio da segurança rodoviária;
+b) Domínio prioritário II: serviços STI de viagens, transportes e gestão do tráfego;
 
-— IV. Ligação entre os veículos e as infra-estruturas de transportes.
+c) Domínio prioritário III: serviços STI de segurança rodoviária;
+
+d) Domínio prioritário IV: serviços STI para uma mobilidade cooperativa, conectada e automatizada.
 
 2. O âmbito dos domínios prioritários está especificado no anexo I.

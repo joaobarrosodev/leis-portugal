@@ -1,15 +1,9 @@
-###### Artigo 17.º — Apresentação de relatórios
+###### Artigo 17. — Apresentação de relatórios
 
-1. Os Estados-Membros apresentam à Comissão, até 27 de Agosto de 2011, um relatório sobre as suas actividades e os seus projectos nacionais relativos aos domínios prioritários.
+1. Os Estados-Membros apresentam à Comissão, até 21 de março de 2025, um relatório sobre a aplicação da presente diretiva e dos atos delegados adotados com base na mesma, bem como sobre as principais atividades e projetos nacionais relativos aos domínios prioritários e à disponibilidade dos dados e serviços enumerados nos anexos III e IV.
 
-2. Os Estados Membros apresentam à Comissão, até 27 de Agosto de 2012, informações sobre as acções nacionais em matéria de STI previstas para os cinco anos subsequentes.
+2. A Comissão adota atos de execução que estabelecem o modelo para os relatórios iniciais e os relatórios intercalares, incluindo uma lista dos indicadores-chave de desempenho para avaliar a aplicação da presente diretiva e dos atos delegados e de execução adotados com base na mesma. À luz do princípio da proporcionalidade e com base nas boas práticas, esses atos de execução estabelecem uma distinção entre os indicadores-chave de desempenho obrigatórios a incluir nos relatórios e os indicadores adicionais que podem ser incluídos nesses relatórios, se for caso disso. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 15.º, n.º 4.
 
-As orientações para a apresentação de relatórios pelos Estados-Membros são aprovadas pelo procedimento consultivo a que se refere o n.º 2 do artigo 15.º
+3. Após o primeiro relatório, os Estados-Membros apresentam, de três em três anos, um relatório sobre os progressos realizados na aplicação da presente diretiva e dos atos delegados e de execução adotados com base na mesma. A Comissão assegura que os prazos para a apresentação dos relatórios estabelecidos nos atos delegados adotados com base no artigo 6.º sejam alinhados com essa frequência.
 
-3. Após o primeiro relatório, os Estados-Membros apresentam, de três em três anos, relatórios sobre os progressos realizados na execução das acções a que se refere o n.º 1.
-
-4. A Comissão apresenta de três em três anos ao Parlamento Europeu e ao Conselho um relatório sobre os progressos realizados na aplicação da presente directiva. O relatório é acompanhado de uma análise sobre o funcionamento e a aplicação dos artigos 5.º a 11.º e do artigo 16.º, inclusive no que se refere aos recursos financeiros utilizados e necessários, e avalia a necessidade de alterar a presente directiva, se for caso disso.
-
-5. A Comissão aprova um programa de trabalho até 27 de fevereiro de 2011, nos termos do procedimento consultivo a que se refere o n.º 2 do artigo 15.º. O programa de trabalho compreende objetivos e datas para a sua execução anual e propõe, se for caso disso, as adaptações necessárias.
-
-A Comissão atualiza o programa de trabalho nos aspetos relacionados com as ações previstas no artigo 6.º, n.º 3 até 10 de janeiro 2019 e antes de cada subsequente prorrogação por cinco anos do poder de adotar atos delegados nos termos do artigo 12.º, n.º 2.
+4. A Comissão apresenta, o mais tardar 12 meses após o termo de cada prazo para a apresentação dos relatórios dos Estados-Membros, ao Parlamento Europeu e ao Conselho um relatório sobre os progressos realizados na aplicação da presente diretiva e dos atos delegados e de execução adotados com base na mesma. O relatório é acompanhado de uma análise do funcionamento e da aplicação dos artigos 5.º a 11.° e do artigo 16.º, inclusive no que se refere aos recursos financeiros utilizados e necessários. O relatório avalia igualmente a necessidade de alterar a presente diretiva, se for caso disso.
