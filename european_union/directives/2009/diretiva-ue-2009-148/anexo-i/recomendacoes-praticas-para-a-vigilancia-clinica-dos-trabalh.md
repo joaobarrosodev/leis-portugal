@@ -1,6 +1,6 @@
 ### Recomendações práticas para a vigilância clínica dos trabalhadores referidos no segundo parágrafo do n.º 2 do artigo 18.º
 
-1. De acordo com os conhecimentos actuais, a exposição às fibras de amianto pode provocar as seguintes afecções:
+1. De acordo com os conhecimentos atuais, a exposição às fibras de amianto pode provocar, pelo menos, as seguintes afeções:
 
 — asbestose,
 
@@ -8,7 +8,13 @@
 
 — cancro do pulmão,
 
-— cancro gastrintestinal.
+— cancro gastrintestinal,
+
+— cancro da laringe,
+
+— cancro do ovário,
+
+— doenças pleurais não malignas.
 
 2. O médico e/ou a autoridade responsável pela vigilância médica dos trabalhadores expostos ao amianto devem conhecer as condições ou as circunstâncias em que cada trabalhador foi sujeito à exposição.
 

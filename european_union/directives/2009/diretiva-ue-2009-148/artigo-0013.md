@@ -10,7 +10,7 @@ a) O amianto e/ou os materiais que contenham amianto sejam removidos antes da ap
 
 b) O equipamento de protecção individual referido na alínea a) do primeiro parágrafo do artigo 12.º seja fornecido, sempre que necessário;
 
-c) Quando os trabalhos de demolição ou de remoção do amianto forem dados por concluídos, a ausência de riscos derivados da exposição ao amianto no local de trabalho seja verificada em conformidade com a legislação e/ou práticas nacionais.
+c) Quando os trabalhos de demolição ou remoção do amianto forem dados por concluídos, a ausência de riscos de exposição ao amianto no local de trabalho é verificada em conformidade com o direito e as práticas nacionais, antes do início de outras atividades.
 
 A pedido das autoridades competentes, o plano deve incluir informações sobre os seguintes pontos:
 

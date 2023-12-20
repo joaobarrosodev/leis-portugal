@@ -1,7 +1,5 @@
 ###### Artigo 18.º
 
-1. Sem prejuízo do n.º 3 do artigo 3.º, são adoptadas as medidas previstas nos n.^os^ 2 a 5.
-
 2. Deve ser dada a todos os trabalhadores a possibilidade de obter um relatório sobre o seu estado de saúde anterior à exposição às poeiras do amianto ou dos materiais que contenham amianto.
 
 Esta avaliação inclui um exame específico do tórax. O anexo I contém recomendações práticas a que os Estados-Membros se podem referir para a vigilância clínica dos trabalhadores. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 18.º-A no que diz respeito a alterar o anexo I, a fim de adaptá-lo ao progresso técnico.

@@ -1,15 +1,15 @@
 ###### Artigo 2.º
 
-Para efeitos da presente directiva, o termo «amianto» designa os seguintes silicatos fibrosos:
+Para efeitos da presente diretiva, entende-se por «amianto» os seguintes silicatos fibrosos, classificados como cancerígenos da categoria 1A nos termos do anexo VI, parte 3, do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/def8568c-b47e-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0002)):
 
-a) Amianto actinolite, número 77536-66-4 do CAS ([^1^](http://publications.europa.eu/resource/cellar/91b8451a-e62d-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0001));
+a) amianto, actinolite, n.º CAS ([^3^](http://publications.europa.eu/resource/cellar/def8568c-b47e-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0003)) 77536-66-4;
 
-b) Amianto grunerite (amosite), número 12172-73-5 do CAS [(1)](http://publications.europa.eu/resource/cellar/91b8451a-e62d-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0001);
+b) amianto, amosite (grunerite), n.º CAS 12172-73-5;
 
-c) Amianto antofilite, número 77536-67-5 do CAS [(1)](http://publications.europa.eu/resource/cellar/91b8451a-e62d-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0001);
+c) amianto, antofilite, n.º CAS 77536-67-5;
 
-d) Crisólito, número 12001-29-5 do CAS [(1)](http://publications.europa.eu/resource/cellar/91b8451a-e62d-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0001);
+d) amianto, crisótilo, n.º CAS 12001-29-5;
 
-e) Crocidolite, número 12001-28-4 do CAS [(1)](http://publications.europa.eu/resource/cellar/91b8451a-e62d-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0001);
+e) amianto, crocidolite, n.º CAS 12001-28-4;
 
-f) Amianto tremolite, número 77536-68-6 do CAS [(1)](http://publications.europa.eu/resource/cellar/91b8451a-e62d-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0001).
+f) amianto, tremolite, n.º CAS 77536-68-6.
