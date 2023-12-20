@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+## Anexo ESTATUTO DA LIGA DOS COMBATENTES
+
 ### Capítulo I — Natureza, objectivos e âmbito de acção
 
 [Artigo 1.º — Natureza jurídica e tutela](anexo-estatuto-da-liga-dos-combatentes/artigo-0001.md)

@@ -26,7 +26,7 @@ d) Os cidadãos que, em território nacional, tenham participado em missões de 
 
 e) Os estrangeiros nas condições referidas nas alíneas anteriores.
 
-3 - São sócios efectivos os cidadãos que prestem ou tenham prestado serviço nas Forças Armadas Portuguesas, mas que não preencham as condições referidas no número anterior.
+3 - São sócios efetivos os cidadãos que prestam ou tenham prestado serviço nas Forças Armadas e Forças de Segurança, que não preencham as condições referidas no número anterior.
 
 4 - São sócios extraordinários os cônjuges, os cônjuges sobrevivos e os ascendentes e descendentes até ao 2.º grau dos sócios combatentes e dos sócios efectivos.
 
@@ -35,3 +35,5 @@ e) Os estrangeiros nas condições referidas nas alíneas anteriores.
 6 - São sócios beneméritos as pessoas singulares ou colectivas, nacionais ou estrangeiras, a quem, por actos praticados em benefício da Liga dos Combatentes ou dos seus associados, a direcção central atribua essa qualidade.
 
 7 - São sócios apoiantes as pessoas singulares ou colectivas, nacionais ou estrangeiras, que apoiem de forma regular com donativos ou quotização os núcleos em que estejam filiados.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 443/2023 - Diário da República n.º 243/2023, Série I de 2023-12-19](https://diariodarepublica.pt/dr/detalhe/portaria/443-2023-799214996), em vigor a partir de 2023-12-20
