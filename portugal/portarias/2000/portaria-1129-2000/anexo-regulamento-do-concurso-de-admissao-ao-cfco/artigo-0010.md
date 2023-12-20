@@ -50,4 +50,6 @@ E - entrevista - a classificação deste método de selecção é atribuída num
 
 4 - As classificações finais dos concursos são homologadas pelo superintendente dos Serviços do Pessoal.
 
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 442/2023 - Diário da República n.º 243/2023, Série I de 2023-12-19](https://diariodarepublica.pt/dr/detalhe/portaria/442-2023-799214995), em vigor a partir de 2023-12-20.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 853/2009 - Diário da República n.º 154/2009, Série I de 2009-08-11](https://diariodarepublica.pt/dr/detalhe/portaria/853-2009-493482), em vigor a partir de 2009-08-12.

@@ -32,6 +32,8 @@
 
 ## Anexo Regulamento do concurso de admissão ao CFCO
 
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 442/2023 - Diário da República n.º 243/2023, Série I de 2023-12-19](https://diariodarepublica.pt/dr/detalhe/portaria/442-2023-799214995), em vigor a partir de 2023-12-20.
+
 [Artigo 1.º](anexo-regulamento-do-concurso-de-admissao-ao-cfco/artigo-0001.md)
 
 [Artigo 2.º](anexo-regulamento-do-concurso-de-admissao-ao-cfco/artigo-0002.md)
