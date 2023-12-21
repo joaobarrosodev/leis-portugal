@@ -1,6 +1,6 @@
-###### Artigo 4.º — Entidades de monitorização, fiscalização e credenciação
+###### Artigo 4.º — Fiscalização e credenciação
 
-1 - A entidade credenciadora das plataformas eletrónicas e dos respetivos auditores de segurança é o CNCS.
+1 - A entidade credenciadora e fiscalizadora das plataformas eletrónicas e dos respetivos auditores de segurança é o CNCS.
 
 2 - Ao CNCS compete:
 
@@ -10,12 +10,10 @@ b) Credenciar as plataformas eletrónicas;
 
 c) Elaborar normas técnicas.
 
-3 - A entidade de monitorização e fiscalização das plataformas é a AMA, I. P.
+d) Assegurar a fiscalização da atividade das plataformas eletrónicas.
 
-4 - À AMA, I. P., compete:
+3 - (Revogado.)
 
-a) Coadjuvar o membro do Governo da tutela na definição das linhas estratégicas relacionadas com o sistema eletrónico de compensação de créditos;
+4 - (Revogado.)
 
-b) Assegurar a monitorização e o acompanhamento da atividade das plataformas eletrónicas, nomeadamente através da elaboração de relatórios estatísticos;
-
-c) Assegurar a fiscalização da atividade das plataformas eletrónicas.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2023-808125337), em vigor a partir de 2023-12-21

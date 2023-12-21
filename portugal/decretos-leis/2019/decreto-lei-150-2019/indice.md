@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Finalidades das plataformas eletrónicas de compensação](artigo-0003.md)
 
-[Artigo 4.º — Entidades de monitorização, fiscalização e credenciação](artigo-0004.md)
+[Artigo 4.º — Fiscalização e credenciação](artigo-0004.md)
 
 [Artigo 5.º — Âmbito pessoal](artigo-0005.md)
 
@@ -49,3 +49,5 @@
 [Artigo 23.º — Avaliação do regime do Sistema Eletrónico de Compensação](artigo-0023.md)
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
+
+[Assinatura](assinatura.md)

@@ -1,5 +1,7 @@
 ###### Artigo 16.º — Competências de fiscalização
 
-1 - A AMA, I. P., e o CNCS, no âmbito das suas competências, fiscalizam a atividade de gestão das plataformas eletrónicas, podendo solicitar às entidades gestoras, às entidades participantes e a quaisquer serviços públicos ou autoridades a colaboração ou auxílio que sejam necessários.
+1 - O CNCS, no âmbito das suas competências, fiscaliza a atividade de gestão das plataformas eletrónicas, podendo solicitar às entidades gestoras, às entidades participantes e a quaisquer serviços públicos ou autoridades a colaboração ou auxílio que sejam necessários.
 
-2 - Todas as entidades participantes e agentes utilizadores das plataformas eletrónicas devem participar à AMA, I. P., e ao CNCS quaisquer indícios de violação do presente decreto-lei de que tenham conhecimento.
+2 - Todas as entidades participantes e agentes utilizadores das plataformas eletrónicas devem participar ao CNCS quaisquer indícios de violação do presente decreto-lei de que tenham conhecimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2023-808125337), em vigor a partir de 2023-12-21
