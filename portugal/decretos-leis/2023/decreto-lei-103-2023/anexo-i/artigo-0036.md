@@ -8,6 +8,10 @@
 
 4 - O disposto no n.º 2 aplica-se também às unidades de cuidados de saúde personalizados que, à data de entrada em vigor do presente regime jurídico, tenham apresentado candidatura a USF e preencham os pressupostos ali estabelecidos.
 
-5 - Sem prejuízo do disposto no n.º 1, e de modo a garantir que os profissionais da equipa multiprofissional que integrem uma USF modelo B, existente à data de entrada em vigor do presente decreto-lei, dispõem do tempo necessário para adequar o seu desempenho ao IDE, é aplicável, até 31 de dezembro de 2024, o regime remuneratório definido no capítulo vii do Decreto-Lei n.º 298/2007, de 22 de agosto, na sua redação atual, com exceção da remuneração base dos trabalhadores médicos que segue o regime previsto para o período normal de trabalho estabelecido no n.º 1 do artigo 15.º-A do Decreto-Lei n.º 176/2009, de 4 de agosto, na sua redação atual, ou no n.º 1 do artigo 20.º do Decreto-Lei n.º 177/2009, de 4 de agosto na sua redação atual, consoante o caso.
+5 - Sem prejuízo do disposto no n.º 1, e de modo a garantir que os profissionais da equipa multiprofissional que integrem uma USF modelo B, existente à data de entrada em vigor do presente decreto-lei, dispõem do tempo necessário para adequar o seu desempenho ao IDE, é aplicável, até 31 de dezembro de 2024, o regime remuneratório definido no capítulo vii do Decreto-Lei n.º 298/2007, de 22 de agosto, na sua redação atual, com exceção da remuneração base dos trabalhadores médicos que segue o regime previsto no n.º 2 do artigo 4.º do presente decreto-lei.
 
 6 - Sem prejuízo do disposto no número anterior, aos profissionais da equipa multiprofissional que integrem uma USF modelo B, existente à data de entrada em vigor do presente decreto-lei, aplica-se automaticamente o previsto no n.º 1 quando atinjam um IDE igual ou superior a 76,5 %.
+
+7 - Para efeitos do disposto na parte final do n.º 5, a transição para o regime de dedicação plena tem em consideração o regime jurídico de origem.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 118/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2023-808125339), em vigor a partir de 2023-12-21, produz efeitos a partir de 2024-01-01

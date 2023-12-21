@@ -74,6 +74,8 @@
 
 [Artigo 24.º — Entrada em vigor e produção de efeitos](artigo-0024.md)
 
+[Anexo I — Regime jurídico da organização e do funcionamento das unidades de saúde familiar](anexo-i/anexo.md)
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Objeto](anexo-i/artigo-0001.md)
@@ -172,4 +174,12 @@
 
 [Artigo 41.º — Regulamentação](anexo-i/artigo-0041.md)
 
-[Anexo II — Dedicação plena](anexo-iii/anexo.md)
+[TABELA I — [a que se referem a alínea b) do n.º 7 do artigo 29.º, a alínea b) do n.º 4 do artigo 31.º e a alínea b) do n.º 4 do artigo 33.º]](tabela-i/anexo.md)
+
+[TABELA II — (a que se refere o n.º 2 do artigo 34.º)](tabela-ii/anexo.md)
+
+[Anexo II — Regime jurídico da organização e funcionamento dos centros de responsabilidade integrados](anexo-ii/anexo.md)
+
+[Anexo III — (a que se refere o n.º 2 do artigo 4.º)](anexo-iii/anexo.md)
+
+[Anexo IV — (a que se refere o n.º 5 do artigo 4.º)](anexo-iv/anexo.md)
