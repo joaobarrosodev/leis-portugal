@@ -1,0 +1,9 @@
+#### PARTE C
+
+Os requisitos seguintes são aplicáveis em complemento aos processos de seleção mencionados nas partes A e B:
+
+1. Caso a relação contratual entre um fabricante ou um importador e o fornecedor de um repositório primário seja rescindida, ou se preveja a sua rescisão, por qualquer das partes no contrato, por qualquer razão, incluindo o não cumprimento dos critérios de independência estabelecidos no artigo 35.º, o fabricante ou o importador deve informar imediatamente a Comissão dessa rescisão, ou da prevista rescisão, e da data da notificação dessa rescisão ao fornecedor, bem como da data em que a rescisão produz efeitos. O fabricante ou importador deve propor e notificar à Comissão um fornecedor de substituição o mais tardar três meses antes da data da rescisão do contrato existente. A nomeação do fornecedor de substituição deve ser efetuada em conformidade com a parte A.
+
+2. No caso de o operador do repositório secundário dar a conhecer a sua intenção de deixar de ser responsável pelo funcionamento desse repositório em conformidade com o contrato de concessão referido no ponto 2 da parte B, disso deve informar imediatamente a Comissão, bem como da data em que a rescisão produz efeitos. O período de pré-aviso não pode ser inferior a nove meses. O contrato deve prever que a Comissão possa prorrogá-lo unilateralmente por um período máximo de seis meses, se tal for necessário para nomear um operador de substituição do repositório secundário e para que este fique operacional. A Comissão deve informar as autoridades competentes dos Estados-Membros sobre o período de pré-aviso e a sua eventual prorrogação.
+
+3. Se for aplicável o ponto 1, o contrato referido no ponto 4 da parte B deve, por sua vez, ser rescindido pelas partes imediatamente após o encerramento do repositório primário afetado.

@@ -114,22 +114,40 @@
 
 [Artigo 36.º — Segurança e interoperabilidade das comunicações e dos dados](artigo-0036.md)
 
+[Artigo 36.º-A — Qualidade dos dados](artigo-0036-a.md)
+
 [Artigo 37.º — Disposição transitória](artigo-0037.md)
 
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
 
+## ANEXO I
+
+### PROCESSO DE SELEÇÃO DE TERCEIROS INDEPENDENTES FORNECEDORES DE SISTEMAS DE REPOSITÓRIOS
+
+[PARTE A](anexo-i/parte-a.md)
+
+[PARTE B](anexo-i/parte-b.md)
+
+[PARTE C](anexo-i/parte-c.md)
+
+## ANEXO II
+
+[Principais mensagens a transmitir pelos operadores económicos](anexo-ii/principais-mensagens-a-transmitir-pelos-operadores-economico.md)
+
+#### CAPÍTULO I
+
+[DESCRIÇÃO DOS CAMPOS](anexo-ii/descricao-dos-campos.md)
+
+#### CAPÍTULO II
+
+[MENSAGENS](anexo-ii/mensagens.md)
+
+## ANEXO III
+
+[Estrutura de um identificador único unitário](anexo-iii/estrutura-de-um-identificador-unico-unitario.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/0327d8e3-4142-11e8-b5fe-01aa75ed71a1.0018.03/DOC_1#ntc1-L_2018096PT.01000701-E0001) [JO L 127 de 29.4.2014, p. 1](http://publications.europa.eu/resource/oj/JOL_2014_127_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/dadd5630-9e68-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Recomendação da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas (JO L 124 de 20.5.2003, p. 36).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/0327d8e3-4142-11e8-b5fe-01aa75ed71a1.0018.03/DOC_1#ntc2-L_2018096PT.01000701-E0002) Protocolo para a Eliminação do Comércio Ilícito de Produtos do Tabaco à Convenção-Quadro da Organização Mundial de Saúde para o Controlo do Tabaco ([JO L 268 de 1.10.2016, p. 10](http://publications.europa.eu/resource/oj/JOL_2016_268_R_TOC)).
-
-> [(^3^)](http://publications.europa.eu/resource/cellar/0327d8e3-4142-11e8-b5fe-01aa75ed71a1.0018.03/DOC_1#ntc3-L_2018096PT.01000701-E0003) Decisão (UE) 2016/1749 do Conselho, de 17 de junho de 2016, relativa à celebração, em nome da União Europeia, do Protocolo para a Eliminação do Comércio Ilícito de Produtos do Tabaco à Convenção-Quadro da Organização Mundial de Saúde para o Controlo do Tabaco, exceto no que se refere às disposições do Protocolo abrangidas pelo âmbito de aplicação da Parte III, Título V, do Tratado sobre o Funcionamento da União Europeia ([JO L 268 de 1.10.2016, p. 1](http://publications.europa.eu/resource/oj/JOL_2016_268_R_TOC)). Decisão (UE) 2016/1750 do Conselho, de 17 de junho de 2016, relativa à celebração, em nome da União Europeia, do Protocolo para a Eliminação do Comércio Ilícito de Produtos do Tabaco à Convenção-Quadro da Organização Mundial de Saúde para o Controlo do Tabaco, no que se refere às disposições do Protocolo relativas às obrigações relacionadas com a cooperação judiciária em matéria penal e à definição de infrações penais ([JO L 268 de 1.10.2016, p. 6](http://publications.europa.eu/resource/oj/JOL_2016_268_R_TOC)).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/0327d8e3-4142-11e8-b5fe-01aa75ed71a1.0018.03/DOC_1#ntc4-L_2018096PT.01000701-E0004) Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativo à identificação eletrónica e aos serviços de confiança para as transações eletrónicas no mercado interno e que revoga a Diretiva 1999/93/CE ([JO L 257 de 28.8.2014, p. 73](http://publications.europa.eu/resource/oj/JOL_2014_257_R_TOC)).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/0327d8e3-4142-11e8-b5fe-01aa75ed71a1.0018.03/DOC_1#ntc5-L_2018096PT.01000701-E0005) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados ([JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC)).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/0327d8e3-4142-11e8-b5fe-01aa75ed71a1.0018.03/DOC_1#ntc6-L_2018096PT.01000701-E0006) Recomendação da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas ([JO L 124 de 20.5.2003, p. 36](http://publications.europa.eu/resource/oj/JOL_2003_124_R_TOC)).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/0327d8e3-4142-11e8-b5fe-01aa75ed71a1.0018.03/DOC_1#ntc7-L_2018096PT.01000701-E0007) Regulamento Delegado (UE) 2018/573 da Comissão, de 15 de dezembro de 2017, sobre os elementos essenciais dos contratos de conservação de dados a celebrar no âmbito de um sistema de rastreabilidade dos produtos do tabaco (ver página 1 do presente Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/dadd5630-9e68-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento Delegado (UE) 2018/573 da Comissão, de 15 de dezembro de 2017, sobre os elementos essenciais dos contratos de conservação de dados a celebrar no âmbito de um sistema de rastreabilidade dos produtos do tabaco (ver página 1 do presente Jornal Oficial).

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2018-04-16 | Regulamento de Execução (UE) 2018/574 da Comissão, de 15 de dezembro de 2017 |
+| 2023-12-21 | REGULAMENTO DE EXECUÇÃO (UE) 2023/448 |

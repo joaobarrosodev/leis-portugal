@@ -2,13 +2,15 @@
 
 1. Os emitentes de ID, os fornecedores de serviços de repositório e de dispositivos antialteração, bem como, se for caso disso, os seus subcontratantes, devem ser independentes e exercer as suas funções com imparcialidade.
 
-2. Para efeitos do n.º 1, devem ser utilizados os seguintes critérios para avaliar a independência:
+2.
+
+Para efeitos do n.º 1, devem ser utilizados os seguintes critérios para avaliar a independência:
 
 a) Independência da indústria do tabaco em termos de forma jurídica, organização e tomada de decisões. Em especial, deve ser avaliado se a empresa ou o grupo de empresas não está sob o controlo direto ou indireto da indústria do tabaco, incluindo uma participação minoritária;
 
 b) Independência da indústria do tabaco em termos financeiros, que será presumida se, antes de assumir as suas funções, a empresa ou o grupo de empresas em causa gerar menos de 10 % do seu volume de negócios mundial anual, excluindo IVA e quaisquer outros impostos indiretos, a partir de bens e serviços fornecidos ao setor do tabaco nos últimos dois anos civis, como pode ser determinado com base nas mais recentes contas aprovadas. Para cada ano civil subsequente, o volume de negócios mundial anual, excluindo o IVA e quaisquer outros impostos indiretos, proveniente de bens e serviços fornecidos ao setor do tabaco não deve exceder 20 %;
 
-c) Ausência de conflitos de interesses com a indústria do tabaco por parte das pessoas responsáveis pela gestão da empresa ou do grupo de empresas, incluindo os membros do conselho de administração ou de qualquer outro tipo de órgão de gestão. Em especial, essas pessoas: 1) não podem ter participado em estruturas empresariais da indústria do tabaco nos últimos cinco anos; 2) devem agir de forma independente de qualquer interesse pecuniário ou não pecuniário relacionado com a indústria do tabaco, incluindo a posse de ações, a participação em programas de pensões privados ou interesses detidos pelos seus parceiros, cônjuges ou familiares diretos na linha ascendente ou descendente.
+c) Ausência de conflitos de interesses com a indústria do tabaco por parte das pessoas responsáveis pela gestão da empresa ou do grupo de empresas, incluindo os membros do conselho de administração ou de qualquer outro tipo de órgão de gestão. Em especial, essas pessoas:
 
 1) não podem ter participado em estruturas empresariais da indústria do tabaco nos últimos cinco anos;
 

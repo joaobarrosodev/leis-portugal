@@ -14,10 +14,12 @@
 
 7. Os Estados-Membros devem assegurar que as informações relativas à identidade do emitente de ID nomeado e o seu código de identificação sejam tornados públicos e estejam acessíveis em linha.
 
-8. Cada Estado-Membro deve estabelecer medidas adequadas a fim de assegurar:
+8.
+
+Cada Estado-Membro deve estabelecer medidas adequadas a fim de assegurar:
 
 a) Que o emitente de ID que nomeou continua a cumprir o requisito de independência em conformidade com o artigo 35.º; e
 
 b) O funcionamento contínuo dos serviços prestados pelos sucessivos emitentes de ID, no caso de um novo emitente de ID ser nomeado para assumir os serviços do anterior emitente de ID. Para este efeito, os Estados-Membros devem exigir que o emitente de ID elabore um plano de saída que estabeleça o procedimento a seguir para garantir a continuidade das operações até que o novo emitente de ID seja nomeado.
 
-9. O emitente de ID pode fixar e cobrar taxas aos operadores económicos exclusivamente para a geração e emissão de identificadores únicos. As taxas devem ser não discriminatórias e proporcionais ao número de identificadores únicos gerados e emitidos para os operadores económicos, tendo em conta o modo de entrega.
+9. O emitente de ID pode fixar e cobrar taxas aos operadores económicos para a geração e emissão de identificadores únicos. As taxas devem ser não discriminatórias, baseadas nos custos e proporcionais ao número de identificadores únicos gerados e emitidos para os operadores económicos, tendo em conta o modo de entrega. As taxas podem refletir todos os custos fixos e variáveis nos quais incorre o emitente de ID para cumprir as suas obrigações nos termos do presente regulamento.

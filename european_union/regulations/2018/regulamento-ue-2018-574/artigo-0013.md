@@ -4,7 +4,9 @@
 
 2. Os operadores económicos que introduzam um pedido desse tipo devem fornecer as informações enumeradas no anexo II, capítulo II, secção 2, ponto 2.2, no formato aí indicado.
 
-3. No que respeita aos fabricantes e importadores, o emitente de ID deve, no prazo de dois dias úteis a contar da receção do pedido, e pela ordem indicada:
+3.
+
+No que respeita aos fabricantes e importadores, o emitente de ID deve, no prazo de dois dias úteis a contar da receção do pedido, e pela ordem indicada:
 
 a) Gerar o código referido no artigo 11.º, n.º 2;
 
@@ -12,11 +14,13 @@ b) Transmitir os códigos, juntamente com as informações referidas no n.º 2, 
 
 c) Transmitir os códigos por via eletrónica ao fabricante ou importador requerente.
 
-4. No que respeita aos operadores económicos que não fabricantes e importadores, o emitente de ID deve, no prazo de dois dias úteis a contar da receção do pedido, e pela ordem indicada:
+4.
+
+No que respeita aos operadores económicos que não fabricantes e importadores, o emitente de ID deve, no prazo de dois dias úteis a contar da receção do pedido, e pela ordem indicada:
 
 a) Gerar o código referido no artigo 11.º, n.º 2;
 
-b) Transmitir os códigos, juntamente com as informações referidas no n.º 2, através do encaminhador ao repositório secundário, como previsto no artigo 26.º; e
+b) Transmitir os códigos, juntamente com as informações referidas no n.º 2, através do encaminhador ao repositório secundário estabelecido nos termos do artigo 27.º; e
 
 c) Transmitir os códigos por via eletrónica aos operadores económicos requerentes.
 
