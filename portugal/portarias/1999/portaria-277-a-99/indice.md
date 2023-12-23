@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[1.º — Características dos táxis](artigo-0001.md)
+[Artigo 1.º — Características dos táxis](artigo-0001.md)
 
 [2.º — Dispositivo luminoso](2.md)
 

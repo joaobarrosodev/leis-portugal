@@ -16,4 +16,6 @@ O modelo do dispositivo luminoso deve obedecer ao seguinte:
 
 (ver modelo no documento original)
 
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 451/2023 - Diário da República n.º 246/2023, Série I de 2023-12-22](https://diariodarepublica.pt/dr/detalhe/portaria/451-2023-812826260), em vigor a partir de 2023-12-23
+
 > Alterado pelo/a 3.º do/a [Portaria n.º 1318/2001 - Diário da República n.º 277/2001, Série I-B de 2001-11-29](https://diariodarepublica.pt/dr/detalhe/portaria/1318-2001-568092), em vigor a partir de 2001-11-29
