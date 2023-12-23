@@ -1,7 +1,9 @@
 ###### Artigo 3.º — Gestão financeira do Fundo
 
-1 - Compete à DGTF proceder à gestão de tesouraria e de outros eventuais activos financeiros do Fundo, centralizando as receitas, processando as despesas e aplicando as disponibilidades respectivas, maximizando a sua capitalização, de acordo com a programação financeira aprovada pela comissão directiva.
+1 - Compete à ESTAMO - Participações Imobiliárias, S. A. proceder à gestão de tesouraria e de outros eventuais activos financeiros do Fundo, centralizando as receitas, processando as despesas e aplicando as disponibilidades respectivas, maximizando a sua capitalização, de acordo com a programação financeira aprovada pela comissão directiva.
 
-2 - A aplicação das disponibilidades do Fundo é efectuada pela DGTF, através de uma conta aberta especificamente para o efeito junto do Instituto de Gestão da Tesouraria do Crédito Público.
+2 - A aplicação das disponibilidades do Fundo é efectuada pela ESTAMO - Participações Imobiliárias, S. A., através de uma conta aberta especificamente para o efeito junto do Instituto de Gestão da Tesouraria do Crédito Público.
 
-3 - A DGTF elabora, até 31 de Janeiro de cada ano, as demonstrações financeiras do Fundo, as quais são remetidas à comissão directiva tendo em vista a sua integração no relatório de gestão e contas a que se refere a alínea c) do n.º 1 do artigo anterior.
+3 - A ESTAMO - Participações Imobiliárias, S. A. elabora, até 31 de Janeiro de cada ano, as demonstrações financeiras do Fundo, as quais são remetidas à comissão directiva tendo em vista a sua integração no relatório de gestão e contas a que se refere a alínea c) do n.º 1 do artigo anterior.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 120-A/2023 - Diário da República n.º 246/2023, 1º Suplemento, Série I de 2023-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-a-2023-835638817), em vigor a partir de 2023-12-23

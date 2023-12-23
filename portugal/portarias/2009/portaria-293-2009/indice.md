@@ -6,6 +6,14 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — REGULAMENTO DE GESTÃO DO FUNDO DE REABILITAÇÃO E CONSERVAÇÃO PATRIMONIAL
+
+[Artigo 2.º — Comissão directiva](anexo/artigo-0002.md)
+
+[Artigo 1.º — Objecto](anexo/artigo-0001.md)
+
 [Artigo 3.º — Gestão financeira do Fundo](anexo/artigo-0003.md)
 
 [Artigo 4.º — Beneficiários e âmbito](anexo/artigo-0004.md)
