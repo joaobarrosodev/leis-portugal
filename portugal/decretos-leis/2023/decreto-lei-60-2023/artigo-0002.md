@@ -2,7 +2,7 @@
 
 1 - São conferidos à ESTAMO, S. A., todos os poderes e competências anteriormente cometidos à DGTF em matéria de gestão integrada do património imobiliário do Estado e dos institutos públicos.
 
-2 - Para os efeitos previstos no presente decreto-lei, são conferidos à ESTAMO, S. A., os poderes e as competências para, atuando em nome e por conta do Estado:
+2 - Para os efeitos previstos no presente decreto-lei, são conferidos à ESTAMO, S. A., poderes e competências para, atuando em nome e por conta do Estado designadamente:
 
 a) Assegurar a administração e gestão dos imóveis do domínio privado do Estado, procedendo à sua conservação, valorização e melhor rentabilização, tendo em vista a prossecução do interesse público e a racionalização dos recursos disponíveis, de acordo com o princípio da boa administração e os demais princípios gerais da atividade administrativa;
 
@@ -20,7 +20,7 @@ g) Praticar todos os atos necessários à conservação e valorização do patri
 
 h) Praticar todos os atos necessários à cedência para fins de interesse público do património imobiliário do Estado;
 
-i) Representar o Estado na celebração dos contratos de aquisição de bens imóveis, bem como nos atos de aceitação de heranças, legados ou doações, ainda que sujeitos a encargos, quando estes se refiram apenas a bens imóveis;
+i) Representar o Estado na celebração dos contratos de aquisição e alienação, arrendamento, bem como nos demais atos de constituição de quaisquer direitos reais ou obrigacionais sobre bens imóveis, e ainda nos atos de aceitação de heranças, legados ou doações, ainda que sujeitos a encargos, quando estes se refiram apenas a bens imóveis;
 
 j) Zelar pelo cumprimento integral dos fins que condicionaram as heranças, legados ou doações de bens imóveis a favor do Estado;
 
@@ -68,8 +68,10 @@ ee) Participar em fundos imobiliários e patrimónios autónomos, subscrevendo a
 
 ff) Praticar todos os atos necessários ao exercício das competências que lhe sejam cometidas por lei ou por despacho do membro do Governo responsável pela área das finanças, no âmbito do processo de descentralização de competências para os municípios, designadamente no que respeita ao património imobiliário público sem utilização, às áreas portuário-marítimas e áreas urbanas de desenvolvimento turístico e económico não afetas à atividade portuária.
 
-3 - Para os efeitos previstos no presente decreto-lei, o membro do Governo responsável pela área das finanças pode delegar na ESTAMO, S. A., as competências previstas no n.º 1 do artigo 38.º e nos artigos 53.º, 59.º, 61.º, 64.º, 66.º, 68.º e 76.º do Regime Jurídico do Património Imobiliário Público.
+3 - Para os efeitos previstos no presente decreto-lei, o membro do Governo responsável pela área das finanças pode delegar na ESTAMO, S. A., as competências previstas no n.º 1 do artigo 38.º, no n.º 1 do artigo 47.º e nos artigos 53.º, 59.º, 61.º, 64.º, 66.º, 68.º e 76.º do Regime Jurídico do Património Imobiliário Público.
 
 4 - Compete ainda à ESTAMO, S. A., assegurar o apoio técnico aos membros do Governo na administração e gestão dos imóveis do domínio público do Estado, sem prejuízo da afetação de bens do domínio público do Estado a quaisquer entidades públicas, bem como dos poderes e competências conferidos por lei a essas entidades.
 
 5 - As competências e os poderes a que se referem os números anteriores são exercidas pelo conselho de administração da ESTAMO, S. A., nos termos previstos nos respetivos estatutos.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 120-A/2023 - Diário da República n.º 246/2023, 1º Suplemento, Série I de 2023-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-a-2023-835638817), em vigor a partir de 2023-12-23, produz efeitos a partir de 2023-07-25

@@ -58,8 +58,12 @@
 
 [Artigo 22.º — Remuneração da ESTAMO - Participações Imobiliárias, S. A., no ano de 2023](artigo-0022.md)
 
+[Artigo 22.º-A — Registo das operações contabilísticas](artigo-0022-a.md)
+
 [Artigo 23.º — Norma revogatória](artigo-0023.md)
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se referem os n.os 1, 3, 4 e 5 do artigo 14.º)](anexo-i/anexo.md)
