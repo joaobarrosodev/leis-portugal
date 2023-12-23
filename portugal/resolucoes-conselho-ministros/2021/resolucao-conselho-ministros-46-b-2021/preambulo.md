@@ -107,3 +107,5 @@ b) Têm direito a ajudas de custo e de deslocação, nos termos previstos nas di
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 169/2021 - Diário da República n.º 239/2021, Série I de 2021-12-13](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/169-2021-175780028), em vigor a partir de 2021-12-14
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 93/2022 - Diário da República n.º 201/2022, Série I de 2022-10-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/93-2022-202345718), em vigor a partir de 2022-10-19
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 183/2023 - Diário da República n.º 246/2023, Série I de 2023-12-22](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/183-2023-812826249), em vigor a partir de 2023-12-23
