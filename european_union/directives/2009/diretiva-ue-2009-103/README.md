@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-10-07 | Directiva 2009/103/CE do Parlamento Europeu e do Conselho, de 16 de Setembro de 2009 |
+| 2023-12-23 | DIRETIVA (UE) 2021/2118 |

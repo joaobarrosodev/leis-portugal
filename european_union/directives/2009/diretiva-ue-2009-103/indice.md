@@ -34,17 +34,21 @@
 
 ## CAPÍTULO 4
 
-### INDEMNIZAÇÃO DOS DANOS CAUSADOS POR UM VEÍCULO NÃO IDENTIFICADO OU RELATIVAMENTE AO QUAL NÃO TIVER SIDO SATISFEITA A OBRIGAÇÃO DE SEGURO REFERIDA NO ARTIGO 3.º
+### INDEMNIZAÇÃO POR DANOS CAUSADOS POR UM VEÍCULO NÃO IDENTIFICADO OU POR UM VEÍCULO RELATIVAMENTE AO QUAL NÃO TENHA SIDO CUMPRIDA A OBRIGAÇÃO DE SEGURO REFERIDA NO ARTIGO 3.º-E INDEMNIZAÇÃO EM CASO DE INSOLVÊNCIA
 
 [Artigo 10.º — Organismo responsável pela indemnização](artigo-0010.md)
+
+[Artigo 10.º-A — Proteção das pessoas lesadas relativamente a danos resultantes de acidentes que ocorreram no seu Estado-Membro de residência em caso de insolvência de uma empresa de seguros](artigo-0010-a.md)
 
 [Artigo 11.º — Litígio](artigo-0011.md)
 
 ## CAPÍTULO 5
 
-### CATEGORIAS ESPECÍFICAS DE VÍTIMAS, CLÁUSULAS DE EXCLUSÃO, PRÉMIO ÚNICO, VEÍCULOS ENVIADOS DE UM ESTADO-MEMBRO PARA OUTRO
+### CATEGORIAS ESPECÍFICAS DE PESSOAS LESADAS, CLÁUSULAS DE EXCLUSÃO, PRÉMIO ÚNICO, VEÍCULOS ENVIADOS DE UM ESTADO-MEMBRO PARA OUTRO
 
-[Artigo 12.º — Categorias específicas de vítimas](artigo-0012.md)
+[Artigo 12.º](artigo-0012.md)
+
+[Categorias especiais de pessoas lesadas](categorias-especiais-de-pessoas-lesadas.md)
 
 [Artigo 13.º — Cláusulas de exclusão](artigo-0013.md)
 
@@ -52,11 +56,15 @@
 
 [Artigo 15.º — Veículos enviados de um Estado-Membro para outro](artigo-0015.md)
 
+[Artigo 15.º-A — Proteção de pessoas lesadas em acidentes que envolvam um reboque rebocado por um veículo](artigo-0015-a.md)
+
 ## CAPÍTULO 6
 
 ### DECLARAÇÃO, FRANQUIA, ACÇÃO DIRECTA
 
 [Artigo 16.º — Declaração relativa aos sinistros que envolvam responsabilidade civil](artigo-0016.md)
+
+[Artigo 16.º-A — Ferramentas de comparação de preços do seguro automóvel](artigo-0016-a.md)
 
 [Artigo 17.º — Franquias](artigo-0017.md)
 
@@ -80,7 +88,11 @@
 
 [Artigo 25.º — Indemnização](artigo-0025.md)
 
+[Artigo 25.º-A — Proteção das pessoas lesadas relativamente a danos resultantes de acidentes que ocorreram num Estado-Membro que não o seu Estado-Membro de residência, em caso de insolvência de uma empresa de seguros](artigo-0025-a.md)
+
 [Artigo 26.º — Organismo central](artigo-0026.md)
+
+[Artigo 26.º-A — Informação das pessoas lesadas](artigo-0026-a.md)
 
 [Artigo 27.º — Sanções](artigo-0027.md)
 
@@ -90,38 +102,34 @@
 
 [Artigo 28.º — Disposições nacionais](artigo-0028.md)
 
+[Artigo 28.º-A — Procedimento de comité](artigo-0028-a.md)
+
+[Artigo 28.º-B — Exercício de poderes delegados](artigo-0028-b.md)
+
+[Artigo 28.º-C — Avaliação e revisão](artigo-0028-c.md)
+
 [Artigo 29.º — Revogações](artigo-0029.md)
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
 
 [Artigo 31.º — Destinatários](artigo-0031.md)
 
+[ANEXO I](anexo-i/anexo.md)
+
+[ANEXO II](anexo-ii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/510d4015-9752-4295-8a7f-774575a1396d.0018.02/DOC_1#ntc1-L_2009263PT.01001101-E0001) [JO C 224 de 30.8.2008, p. 39](http://publications.europa.eu/resource/oj/JOC_2008_224_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/3336dbac-9e66-11ee-b164-01aa75ed71a1.0019.02/DOC_2#src.E0001)) JO L 172 de 4.7.1988, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/510d4015-9752-4295-8a7f-774575a1396d.0018.02/DOC_1#ntc2-L_2009263PT.01001101-E0002) Parecer do Parlamento Europeu de 21 de Outubro de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 13 de Julho de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/3336dbac-9e66-11ee-b164-01aa75ed71a1.0019.02/DOC_2#src.E0002)) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1)
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/510d4015-9752-4295-8a7f-774575a1396d.0018.02/DOC_1#ntc3-L_2009263PT.01001101-E0003) [JO L 103 de 2.5.1972, p. 1](http://publications.europa.eu/resource/oj/JOL_1972_103_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/3336dbac-9e66-11ee-b164-01aa75ed71a1.0019.02/DOC_2#src.E0003)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/510d4015-9752-4295-8a7f-774575a1396d.0018.02/DOC_1#ntc4-L_2009263PT.01001101-E0004) [JO L 8 de 11.1.1984, p. 17](http://publications.europa.eu/resource/oj/JOL_1984_008_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/3336dbac-9e66-11ee-b164-01aa75ed71a1.0019.02/DOC_2#src.E0004)) Regulamento (UE) 2016/792 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, relativo aos índices harmonizados de preços no consumidor e ao índice de preços da habitação, e que revoga o Regulamento (CE) n.º 2494/95 do Conselho (JO L 135 de 24.5.2016, p. 11).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/510d4015-9752-4295-8a7f-774575a1396d.0018.02/DOC_1#ntc5-L_2009263PT.01001101-E0005) [JO L 129 de 19.5.1990, p. 33](http://publications.europa.eu/resource/oj/JOL_1990_129_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/3336dbac-9e66-11ee-b164-01aa75ed71a1.0019.02/DOC_2#src.E0005)) Decisão 2004/9/CE da Comissão, de 5 de novembro de 2003, que institui o Comité Europeu dos Seguros e Pensões Complementares de Reforma (JO L 3 de 7.1.2004, p. 34).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/510d4015-9752-4295-8a7f-774575a1396d.0018.02/DOC_1#ntc6-L_2009263PT.01001101-E0006) [JO L 181 de 20.7.2000, p. 65](http://publications.europa.eu/resource/oj/JOL_2000_181_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/3336dbac-9e66-11ee-b164-01aa75ed71a1.0019.02/DOC_2#src.E0006)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/510d4015-9752-4295-8a7f-774575a1396d.0018.02/DOC_1#ntc7-L_2009263PT.01001101-E0007) Ver parte A do anexo I.
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/510d4015-9752-4295-8a7f-774575a1396d.0018.02/DOC_1#ntc8-L_2009263PT.01001101-E0008) [JO L 149 de 11.6.2005, p. 14](http://publications.europa.eu/resource/oj/JOL_2005_149_R_TOC).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/510d4015-9752-4295-8a7f-774575a1396d.0018.02/DOC_1#ntc9-L_2009263PT.01001101-E0009) [JO L 257 de 27.10.1995, p. 1](http://publications.europa.eu/resource/oj/JOL_1995_257_R_TOC).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/510d4015-9752-4295-8a7f-774575a1396d.0018.02/DOC_1#ntc10-L_2009263PT.01001101-E0010) [JO L 12 de 16.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_012_R_TOC).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/510d4015-9752-4295-8a7f-774575a1396d.0018.02/DOC_1#ntc11-L_2009263PT.01001101-E0011) [JO L 228 de 16.8.1973, p. 3](http://publications.europa.eu/resource/oj/JOL_1973_228_R_TOC).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/510d4015-9752-4295-8a7f-774575a1396d.0018.02/DOC_1#ntc12-L_2009263PT.01001101-E0012) [JO L 228 de 11.8.1992, p. 1](http://publications.europa.eu/resource/oj/JOL_1992_228_R_TOC).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/510d4015-9752-4295-8a7f-774575a1396d.0018.02/DOC_1#ntc13-L_2009263PT.01001101-E0013) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC).
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/510d4015-9752-4295-8a7f-774575a1396d.0018.02/DOC_1#ntc14-L_2009263PT.01001101-E0014) [JO L 172 de 4.7.1988, p. 1](http://publications.europa.eu/resource/oj/JOL_1988_172_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/3336dbac-9e66-11ee-b164-01aa75ed71a1.0019.02/DOC_2#src.E0007)) JO L 123 de 12.5.2016, p. 1.

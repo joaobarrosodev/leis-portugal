@@ -1,19 +1,15 @@
 ###### Artigo 9.º — Montantes mínimos
 
-1. Sem prejuízo de montantes de garantia superiores eventualmente estabelecidos pelos Estados-Membros, cada Estado-Membro deve exigir que o seguro referido no artigo 3.º seja obrigatório pelo menos no que se refere aos seguintes montantes:
+1.
 
-a) Relativamente a danos pessoais, um montante mínimo de 1 000 000 EUR por vítima ou de 5 000 000 EUR por sinistro, independentemente do número de vítimas;
+Sem prejuízo de montantes de garantia superiores eventualmente estabelecidos pelos Estados-Membros, cada Estado-Membro deve exigir que o seguro referido no artigo 3.º seja obrigatório no que se refere aos seguintes montantes mínimos:
 
-b) Relativamente a danos materiais, 1 000 000 EUR por sinistro, independentemente do número de vítimas.
+a) Relativamente a danos pessoais: 6 450 000 euros por sinistro, independentemente do número de pessoas lesadas, ou 1 300 000 euros por pessoa lesada;
 
-Se necessário, os Estados-Membros podem estabelecer um período transitório, até 11 de Junho de 2012, para adaptar os respectivos montantes mínimos de cobertura aos montantes previstos no presente número.
+b) Relativamente a danos materiais, 1 300 000 euros por sinistro, independentemente do número de pessoas lesadas.
 
-Os Estados-Membros que estabelecerem esse período de transição devem informar a Comissão do facto e indicar a duração desse período.
+2. De cinco em cinco anos, a contar de 22 de dezembro de 2021, a Comissão revê os montantes a que se refere o n.º 1, em consonância com o índice harmonizado de preços no consumidor (IHPC) estabelecido nos termos do Regulamento (UE) 2016/792 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/3336dbac-9e66-11ee-b164-01aa75ed71a1.0019.02/DOC_2#E0004)).
 
-Todavia, até 11 de Dezembro de 2009, os Estados-Membros devem elevar os montantes de garantia para pelo menos metade dos níveis previstos no primeiro parágrafo.
+A Comissão adota atos delegados nos termos do artigo 28.º-B no que diz respeito à adaptação destes montantes em função do IHPC no prazo de seis meses após o termo de cada período de cinco anos.
 
-2. De cinco em cinco anos a contar de 11 de Junho de 2005 ou do termo de qualquer dos períodos de transição previstos no segundo parágrafo do n.º 1, os montantes referidos no citado número serão revistos, em função do índice europeu de preços no consumidor (IEPC), nos termos do Regulamento (CE) n.º 2494/95.
-
-Os montantes são automaticamente ajustados. Devem ser aumentados em função da taxa de variação percentual indicada pelo IEPC para o período de referência, ou seja, o período de cinco anos imediatamente anterior à revisão referida no primeiro parágrafo, e arredondados para um valor múltiplo de 10 000 EUR.
-
-A Comissão comunica os montantes ajustados ao Parlamento Europeu e ao Conselho, e garante a respectiva publicação no *Jornal Oficial da União Europeia*.
+Para os Estados-Membros que não adotaram o euro, os montantes serão convertidos para a respetiva moeda nacional através da aplicação da taxa de câmbio à data do cálculo dos novos montantes mínimos, publicada no *Jornal Oficial da União Europeia*.
