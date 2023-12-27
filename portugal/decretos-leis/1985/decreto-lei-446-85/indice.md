@@ -104,9 +104,35 @@
 
 [Artigo 34.º-C — Fiscalização, instrução e aplicação de coimas](artigo-0034-c.md)
 
-### Capítulo VIII — Disposições finais e transitórias
+### Capítulo VIII — Sistema administrativo de controlo de cláusulas contratuais abusivas
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 123/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2023-835674288), em vigor a partir de 2023-12-27
 
 > Aditado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 109-G/2021 - Diário da República n.º 238/2021, 1º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207), em vigor a partir de 2022-05-28
+
+[Artigo 34.º-D — Sistema administrativo de controlo e prevenção de cláusulas abusivas](artigo-0034-d.md)
+
+[Artigo 34.º-E — Comissão das Cláusulas Contratuais Gerais](artigo-0034-e.md)
+
+[Artigo 34.º-F — Atribuições da Comissão das Cláusulas Contratuais Gerais](artigo-0034-f.md)
+
+[Artigo 34.º-G — Composição e funcionamento da Comissão das Cláusulas Contratuais Gerais](artigo-0034-g.md)
+
+[Artigo 34.º-H — Funcionamento da Comissão das Cláusulas Contratuais Gerais](artigo-0034-h.md)
+
+[Artigo 34.º-I — Cooperação entre a Comissão das Cláusulas Contratuais Gerais e as entidades reguladoras ou de controlo do mercado](artigo-0034-i.md)
+
+[Artigo 34.º-J — Portal das Cláusulas Contratuais Gerais](artigo-0034-j.md)
+
+[Artigo 34.º-L — Depósito de modelos de cláusulas contratuais gerais](artigo-0034-l.md)
+
+[Artigo 34.º-M — Registo](artigo-0034-m.md)
+
+### Capítulo IX — Disposições finais e transitórias
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 123/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2023-835674288), em vigor a partir de 2023-12-27
+
+[Artigo 34.º-N — Organização e funcionamento da Comissão](artigo-0034-n.md)
 
 [Artigo 35.º — Serviço de registo](artigo-0035.md)
 
