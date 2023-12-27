@@ -40,9 +40,9 @@
 
 [Artigo 19.º — Secção dos arquivos](artigo-0019.md)
 
-[Artigo 20.º — Secção dos museus, da conservação e restauro e do património imaterial](artigo-0020.md)
+[Artigo 20.º — Secção dos museus, da conservação e restauro e do património cultural móvel](artigo-0020.md)
 
-[Artigo 21.º — Secção do património arquitetónico e arqueológico](artigo-0021.md)
+[Artigo 21.º — Secção do património arquitetónico, arqueológico e imaterial](artigo-0021.md)
 
 [Artigo 22.º — Secção do cinema e do audiovisual](artigo-0022.md)
 

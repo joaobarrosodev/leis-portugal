@@ -1,14 +1,14 @@
-###### Artigo 20.º — Secção dos museus, da conservação e restauro e do património imaterial
+###### Artigo 20.º — Secção dos museus, da conservação e restauro e do património cultural móvel
 
-1 - A secção especializada permanente dos museus, da conservação e restauro e do património imaterial é integrada:
+1 - A secção especializada permanente dos museus, da conservação e restauro e do património cultural móvel é integrada:
 
-a) Pelo diretor-geral do Património Cultural, que preside;
+a) Pelo presidente do conselho de administração da Museus e Monumentos de Portugal, E. P. E., que preside;
 
-b) Por dois subdiretores-gerais do Património Cultural;
+b) (Revogada.)
 
-c) Pelo diretor-geral da Biblioteca Nacional de Portugal;
+c) (Revogada.)
 
-d) Pelos diretores regionais de cultura;
+d) (Revogada.)
 
 e) Por um representante do Ministério da Defesa Nacional;
 
@@ -32,11 +32,11 @@ n) Por um representante da Associação Profissional de Conservadores Restaurado
 
 o) Por um representante da Federação dos Amigos dos Museus de Portugal.
 
-2 - Compete à secção especializada permanente dos museus, da conservação e restauro e do património imaterial:
+2 - Compete à secção especializada permanente dos museus, da conservação e restauro e do património cultural móvel:
 
-a) Prestar apoio ao membro do Governo responsável pela área da cultura, nas questões relativas à definição e ao desenvolvimento das políticas nacionais no âmbito dos museus, da conservação e restauro e do património imaterial;
+a) Prestar apoio ao membro do Governo responsável pela área da cultura, nas questões relativas à definição e ao desenvolvimento das políticas nacionais no âmbito dos museus, da conservação e restauro e do património móvel;
 
-b) Emitir pareceres e recomendações sobre a realização dos objetivos das políticas museológica e de conservação e restauro, por solicitação do membro do Governo responsável pela área da cultura ou do diretor-geral do Património Cultural;
+b) Emitir pareceres ou recomendações sobre a realização dos objetivos das políticas museológica, de conservação e restauro e do património móvel, por solicitação do membro do Governo responsável pela área da cultura ou do presidente do conselho de administração da Museus e Monumentos de Portugal, E. P. E.;
 
 c) Pronunciar-se sobre a desafetação de bens culturais do domínio público, nos termos da lei;
 
@@ -44,14 +44,20 @@ d) Pronunciar-se sobre a expropriação de bens culturais móveis, nos termos da
 
 e) Pronunciar-se sobre a atribuição da denominação «museu nacional», nos termos da lei;
 
-f) Emitir parecer sobre a criação ou fusão de museus, nos termos da lei;
+f) (Revogada.)
 
-g) Emitir pareceres sobre os relatórios técnicos preliminares à credenciação de museus e sobre o respetivo cancelamento, nos termos da lei;
+g) (Revogada.)
 
 h) Pronunciar-se sobre medidas destinadas a estimular a adoção de uma ética de rigor e de boas práticas na conservação e restauro de bens culturais móveis e integrados;
 
-i) Pronunciar-se sobre a creditação de profissionais de conservação e restauro em Portugal;
+i) (Revogada.)
 
-j) Emitir pareceres e recomendações sobre as componentes específicas da política de salvaguarda do património cultural imaterial, por solicitação do membro do Governo responsável pela área da cultura ou do diretor-geral do Património Cultural;
+j) (Revogada.)
 
-k) Emitir parecer, por solicitação do membro do Governo responsável pela área da cultura ou do diretor-geral do Património Cultural, sobre as candidaturas a apresentar à Lista Representativa do Património Cultural Imaterial da Humanidade e à Lista do Património Cultural Imaterial que necessita de Salvaguarda Urgente, instituídas pela Convenção para a Salvaguarda do Património Cultural Imaterial.
+k) (Revogada.)
+
+l) Emitir parecer sobre a desclassificação como arquivo de interesse nacional e outros registos de inventários museológicos.
+
+3 - Os demais membros do conselho de administração da Museus e Monumentos de Portugal, E. P. E., têm assento na secção especializada dos museus, da conservação e restauro e do património cultural móvel, sem direito de voto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 129/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2023-835674294), em vigor a partir de 2023-12-27, produz efeitos a partir de 2024-01-01
