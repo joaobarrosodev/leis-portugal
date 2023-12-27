@@ -262,9 +262,11 @@
 
 ##### Subsecção I — Declaração de nascimento
 
-[Artigo 96.º — Prazo e lugar](anexo/artigo-0096.md)
+[Artigo 96.º — A quem compete, prazo e lugar](anexo/artigo-0096.md)
 
 [Artigo 96.º-A — Declarações de nascimento em unidades de saúde](anexo/artigo-0096-a.md)
+
+[Artigo 96.º-B — Valor das cópias eletrónicas](anexo/artigo-0096-b.md)
 
 [Artigo 97.º — A quem compete](anexo/artigo-0097.md)
 
