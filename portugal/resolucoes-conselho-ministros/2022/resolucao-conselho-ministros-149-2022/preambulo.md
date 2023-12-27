@@ -90,8 +90,10 @@ d) 2026 - (euro) 1 811 520,00.
 
 a) A/o comissária/o-geral de Portugal para a Expo 2025 Osaka Kansai não aufere qualquer remuneração pelo exercício das suas funções;
 
-b) As despesas inerentes às deslocações e estadas em território nacional ou no estrangeiro relativas ao alojamento, alimentação e transportes, independentemente do meio utilizado, necessárias para o desempenho das funções de comissária/o-geral, são autorizadas e suportadas pelo orçamento da AICEP, E. P. E.
+b) As despesas inerentes às deslocações e estadas em território nacional ou no estrangeiro relativas ao alojamento, alimentação e transportes, independentemente do meio utilizado, necessárias para o desempenho das funções de comissária/o-geral, de acordo com o regime jurídico das ajudas de custo atribuídas aos cargos de direção superior de 1.º grau da Administração Pública, são autorizadas e suportadas pelo orçamento da AICEP, E. P. E., afeto à Expo 2025 Osaka Kansai previsto nos n.os 13 e 14.
 
 21 - Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 114/2023 - Diário da República n.º 185/2023, Série I de 2023-09-22](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/114-2023-221937434), em vigor a partir de 2023-09-23, produz efeitos a partir de 2023-09-08
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 194/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/194-2023-835674299), em vigor a partir de 2023-12-27, produz efeitos a partir de 2023-12-08
