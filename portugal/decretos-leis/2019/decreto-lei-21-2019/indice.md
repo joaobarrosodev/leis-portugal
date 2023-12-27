@@ -110,6 +110,8 @@
 
 [Artigo 38.º — Alojamento](artigo-0038.md)
 
+[Artigo 38.º-A — Apoios ao transporte e ao alojamento](artigo-0038-a.md)
+
 [Artigo 39.º — Escola a tempo inteiro](artigo-0039.md)
 
 [Artigo 40.º — Organização e funcionamento](artigo-0040.md)

@@ -10,4 +10,6 @@ c) Pagar as faturas emitidas mensalmente pelas entidades concessionárias dos se
 
 d) Contratar, gerir e pagar os circuitos especiais.
 
-> Nota: [Declaração de Retificação n.º 11/2024 - Diário da República n.º 34/2024, Série I de 2024-02-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2024-852857951) As alterações ao presente artigo, introduzidas pelo Decreto-Lei n.º 125/2023, de 26 de dezembro, produzem efeitos a partir de 01-01-2023.
+e) Atribuir apoios ao transporte para a frequência do ensino secundário, no âmbito da escolaridade obrigatória, aos alunos cujo agregado familiar resida em concelho sem oferta de ensino secundário.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 125/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2023-835674290), em vigor a partir de 2023-12-27, produz efeitos a partir de 2024-01-01

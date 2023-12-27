@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-04-01 | Lei n.º 2/2020 |
 | 2020-08-13 | Decreto-Lei n.º 56/2020 |
 | 2023-02-28 | Decreto-Lei n.º 16/2023 |
+| 2023-12-27 | Decreto-Lei n.º 125/2023 |
