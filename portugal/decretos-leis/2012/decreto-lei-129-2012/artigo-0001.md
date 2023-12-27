@@ -11,3 +11,7 @@ a) Realização de despesas públicas, incluindo a delimitação da competência
 b) Contratação pública, abrangendo a não sujeição ao regime das entidades compradoras vinculadas ao sistema nacional de compras públicas;
 
 c) Ações informativas, de publicidade e promoção.
+
+d) Contratação das equipas de turismo no estrangeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2023-835674292), em vigor a partir de 2023-12-27
