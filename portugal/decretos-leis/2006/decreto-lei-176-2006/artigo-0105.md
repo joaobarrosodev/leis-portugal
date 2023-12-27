@@ -30,7 +30,7 @@ m) Precauções particulares de conservação, quando for caso disso;
 
 n) Precauções especiais para a eliminação dos medicamentos não utilizados ou dos resíduos ou detritos deles provenientes, fazendo referência ao sistema apropriado de eliminação;
 
-o) Preço de venda ao público através de impressão, etiqueta ou carimbo;
+o) (Revogada.)
 
 p) Nome ou firma e domicílio ou sede do titular da autorização de introdução no mercado e, quando for caso disso, do representante local;
 
@@ -79,6 +79,8 @@ d) Conteúdo em peso, volume ou unidade.
 9 - Além do disposto nos números anteriores, os medicamentos comparticipados podem incluir outros elementos que se justifiquem, atendendo à sua natureza ou ao disposto em regulamentação especial.
 
 10 - O medicamento genérico deve ser identificado pelo seu nome, seguido da dosagem, da forma farmacêutica e da sigla "MG", que devem constar do seu acondicionamento secundário.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 128/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2023-835674293), em vigor a partir de 2023-12-27, produz efeitos a partir de 2024-01-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06
 

@@ -270,6 +270,8 @@
 
 [Artigo 103.º — Regime](artigo-0103.md)
 
+[Artigo 103.º-A — Disponibilização pública de informação sobre o preço dos medicamentos](artigo-0103-a.md)
+
 ### Capítulo V — Rotulagem e folheto informativo
 
 [Artigo 104.º — Princípios gerais](artigo-0104.md)
