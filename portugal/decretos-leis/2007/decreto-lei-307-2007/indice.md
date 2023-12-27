@@ -68,6 +68,8 @@
 
 [Artigo 26.º — Transferência](artigo-0026.md)
 
+[Artigo 26.º-A — Transferência para concelhos limítrofes](artigo-0026-a.md)
+
 ### Capítulo VI — Funcionamento da farmácia
 
 [Artigo 27.º — Designação da farmácia](artigo-0027.md)
