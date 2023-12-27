@@ -16,8 +16,10 @@ f) Relativamente à moeda «Unicórnio», o limite é 175 000 (euro) (cento e se
 
 g) Relativamente à moeda «José Afonso», o limite é 175 000 (euro) (cento e setenta e cinco mil euros) e a INCM, S. A., dentro deste limite, é autorizada a cunhar até 3000 moedas em prata com acabamento especial do tipo «Prova numismática» (proof) e 2000 moedas em ouro com acabamento especial do tipo «Prova numismática» (proof);
 
-h) Relativamente à moeda «Pac-Man», o limite é de 20 000 (euro) (vinte mil euros) e a INCM, S. A., é autorizada a cunhar até 4000 moedas em prata com acabamento especial do tipo «Prova numismática» (proof);
+h) (Revogada.)
 
 i) Relativamente à moeda «Bordalo II», o limite é de 40 000 (euro) (quarenta mil euros) e a INCM, S. A., é autorizada a cunhar até 4000 moedas em prata com acabamento especial do tipo «Prova numismática» (proof);
 
 j) Relativamente à moeda «Mundo Digital», o limite é de 40 000 (euro) (quarenta mil euros) e a INCM, S. A., é autorizada a cunhar até 4000 moedas em prata com acabamento especial do tipo «Prova numismática» (proof).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 452/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/portaria/452-2023-835674304), em vigor a partir de 2023-12-27

@@ -16,8 +16,10 @@ f) Uma moeda designada «Unicórnio», integrada na série «Heróis e Criaturas
 
 g) Uma moeda designada «José Afonso», integrada na série «Músicos Portugueses»;
 
-h) Uma moeda designada «Pac-Man», integrada na série «Jogos de Infância»;
+h) (Revogada.)
 
 i) Uma moeda designada «Bordalo II», integrada na série «Arte Contemporânea Urbana»;
 
 j) Uma moeda designada «Mundo Digital».
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 452/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/portaria/452-2023-835674304), em vigor a partir de 2023-12-27

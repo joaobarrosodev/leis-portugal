@@ -30,8 +30,10 @@ b) As moedas de prata com acabamento especial do tipo «Prova numismática» (pr
 
 c) As moedas de ouro com acabamento especial do tipo «Prova numismática» (proof) são cunhadas em ouro com teor mínimo de 99,9 %, têm 15,55 g de massa com uma tolerância de mais ou menos 2 %, o diâmetro de 30 mm e o bordo serrilhado.
 
-6 - As moedas de coleção indicadas na alínea h) do artigo 1.º, com o valor facial de 5 (euro), do tipo «Prova numismática» (proof) são cunhadas em prata com um teor de 92,5 % com uma tolerância de mais ou menos 5 %, têm 12,6 g de massa com uma tolerância de mais ou menos 5 %, o diâmetro de 30 mm e o bordo serrilhado.
+6 - (Revogado.)
 
 7 - As moedas de coleção indicadas na alínea i) do artigo 1.º, com o valor facial de 10 (euro), do tipo «Provas numismáticas» (proof) são cunhadas em prata com um teor de 92,5 % com uma tolerância de mais ou menos 1 %, têm 19,3 g de massa com uma tolerância de mais ou menos 5 %, o diâmetro de 40 mm e o bordo serrilhado.
 
 8 - As moedas de coleção indicadas na alínea j) do artigo 1.º, com o valor facial de 10 (euro), do tipo «Provas numismáticas» (proof) são cunhadas em prata com um teor de 92,5 % com uma tolerância de mais ou menos 1 %, têm 27 g de massa com uma tolerância de mais ou menos 1,5 %, o diâmetro de 40 mm e o bordo serrilhado.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 452/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/portaria/452-2023-835674304), em vigor a partir de 2023-12-27

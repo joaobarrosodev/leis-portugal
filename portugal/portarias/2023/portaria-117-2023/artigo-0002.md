@@ -16,7 +16,7 @@ f) A moeda designada «Unicórnio» apresenta na parte inferior do anverso a fig
 
 g) A moeda designada «José Afonso» apresenta na metade superior do anverso a representação de uma mão a tocar guitarra, e na orla inferior à esquerda as legendas «2023» e «José Afonso», um escudete do escudo nacional ao centro, e à direita a legenda «Portugal» e o valor facial; o reverso apresenta uma representação do perfil do cantautor José Afonso e na orla, sobre o pescoço, a legenda «Casa da Moeda» e a identificação do autor;
 
-h) A moeda designada «Pac-Man» apresenta no campo central do anverso as figuras de dois fantasmas e, recortado no metal da moeda a silhueta da personagem Pac-Man, bem como alguns pixels na sua frente, aparecem igualmente recortados alguns pixels no lugar dos olhos e em frente dos fantasmas, na orla esquerda a legenda «Portugal», em que um escudete do escudo nacional ocupa a posição da letra «U», na orla do quadrante superior direito a legenda «2023» e o valor facial; o reverso apresenta a imagem invertida do anverso, os mesmo recortes, na orla do quadrante superior esquerdo a legenda «Casa da Moeda» e a identificação do autor, e na orla direita a legenda «Pac-Man». A moeda apresenta apontamentos de cor;
+h) (Revogada.)
 
 i) A moeda designada «Bordalo II» apresenta um recorte em forma semicircular, preenchido por um polímero de cor; no anverso ao centro três setas representando o símbolo internacional de reciclagem, o valor facial, a legenda «2023» e outra simbologia avulsa, na orla, a representação do escudo nacional e a legenda «Portugal» em baixo a legenda «dez paus», na orla que envolve a porção em polímero, a legenda «Casa da Moeda» alternando as letras com asteriscos; no reverso a figura esboçada de uma coruja, na orla em cima a identificação do autor, e na orla que circunda a porção polimérica em baixo a legenda «Artivist». A moeda apresenta apontamentos de cor;
 
@@ -26,12 +26,14 @@ j) A moeda designada «Mundo Digital» apresenta no anverso, desenhado por human
 
 3 - O valor facial para a moeda de coleção indicada na alínea b) do artigo 1.º é de 7,50 (euro).
 
-4 - O valor facial para as moedas de coleção indicadas nas alíneas c) a h), do artigo 1.º é de 5 (euro).
+4 - O valor facial para as moedas de coleção indicadas nas alíneas c), d), e), f) e g) do artigo 1.º é de 5 (euro).
 
 5 - O valor facial para as moedas de coleção indicadas nas alíneas i) e j) do artigo 1.º é de 10 (euro).
 
 6 - As moedas indicadas nas alíneas b) a g) do artigo 1.º, produzidas ao abrigo da presente portaria, são cunhadas com acabamento normal e com acabamento especial do tipo «Provas numismáticas» (proof), de acordo com o disposto no artigo 4.º do Decreto-Lei n.º 246/2007, de 26 de junho, na sua redação atual.
 
-7 - As moedas referidas nas alíneas a), h), i) e j) do artigo 1.º, produzidas ao abrigo da presente portaria, são cunhadas apenas com acabamento especial do tipo «Provas numismáticas» (proof), de acordo com o disposto no artigo 4.º do Decreto-Lei n.º 246/2007, de 26 de junho, na sua redação atual.
+7 - As moedas referidas nas alíneas a), i) e j), do artigo 1.º, produzidas ao abrigo da presente portaria, são cunhadas apenas com acabamento especial do tipo «Provas numismáticas» (proof), de acordo com o disposto no artigo 4.º do Decreto-Lei n.º 246/2007, de 26 de junho, na sua redação atual.
 
 8 - As moedas com acabamento especial são devidamente protegidas e apresentadas em embalagens próprias.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 452/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/portaria/452-2023-835674304), em vigor a partir de 2023-12-27
