@@ -12,11 +12,15 @@
 
 ### Capítulo II — Acesso aos apoios
 
-[Artigo 4.º — Candidaturas](artigo-0004.md)
+[Artigo 4.º — Credenciação e candidaturas](artigo-0004.md)
 
 [Artigo 5.º — Apresentação de candidaturas](artigo-0005.md)
 
-[Artigo 6.º — Parecer](artigo-0006.md)
+[Artigo 5.º-A — Admissão de candidaturas](artigo-0005-a.md)
+
+[Artigo 6.º — Parecer consular](artigo-0006.md)
+
+[Artigo 6.º-A — Júri](artigo-0006-a.md)
 
 [Artigo 7.º — Critérios de apreciação do mérito das candidaturas](artigo-0007.md)
 
@@ -30,9 +34,13 @@
 
 [Artigo 11.º — Circunstâncias imprevistas](artigo-0011.md)
 
+[Artigo 11.º-A — Prorrogação excecional](artigo-0011-a.md)
+
 [Artigo 12.º — Controlo, acompanhamento e avaliação](artigo-0012.md)
 
 [Artigo 13.º — Incumprimento](artigo-0013.md)
+
+[Artigo 13.º-A — Ações informativas e divulgação](artigo-0013-a.md)
 
 ### Capítulo IV — Disposições complementares e finais
 
@@ -41,3 +49,5 @@
 [Artigo 15.º — Norma revogatória](artigo-0015.md)
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
+
+[Assinatura](assinatura.md)

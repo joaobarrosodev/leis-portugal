@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Elegibilidade das despesas
 
-1 - São consideradas elegíveis as despesas realizadas pelas entidades candidatas para execução da ação ou projeto apoiado, desde que previstas no orçamento global referido no n.º 3 do artigo 5.º, e na medida em que se demonstrem adequadas e necessárias.
+1 - São consideradas elegíveis as despesas previstas no orçamento apresentado com a candidatura, desde que adequadas, proporcionais e necessárias à execução da ação ou projeto.
 
 2 - Não são por regra consideradas as despesas relativas, nomeadamente:
 
@@ -13,3 +13,5 @@ c) À aquisição e aluguer de veículos automóveis;
 d) À aquisição de instrumentos, equipamentos científicos, técnicos e de software;
 
 e) Às viagens, alojamento, alimentação e ajudas de custo de qualquer espécie de colaboradores permanentes da entidade candidata ao apoio.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 122/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2023-835674287), em vigor a partir de 2023-12-27

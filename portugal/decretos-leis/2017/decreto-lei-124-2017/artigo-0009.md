@@ -1,11 +1,13 @@
 ###### Artigo 9.º — Decisão
 
-1 - Tendo em conta os critérios indicados no artigo 7.º, a DGACCP procede à análise das candidaturas e elabora uma proposta de distribuição da dotação orçamental disponível para o efeito, até 15 de março de cada ano.
+1 - Até ao dia 15 de março de cada ano, o júri procede à análise das candidaturas e elabora uma lista provisória de decisão, devidamente fundamentada, com a distribuição da dotação orçamental disponível que é notificada às candidaturas, deferidas e indeferidas, para pronúncia no prazo de 10 dias úteis, em sede de audiência prévia.
 
-2 - A proposta da DGACCP é publicada no Portal das Comunidades Portuguesas, podendo qualquer interessado pronunciar-se sobre a mesma, no prazo de 10 dias.
+2 - A lista provisória de decisão é, igualmente, publicada no sítio na Internet do MNE.
 
-3 - A DGACCP elabora uma proposta final de distribuição da dotação orçamental disponível, tendo em conta os contributos apresentados nos termos do número anterior, competindo ao membro do Governo responsável pela área dos assuntos consulares a aprovação da referida proposta.
+3 - Após aquele prazo e analisadas as eventuais pronúncias, o júri envia a lista final de distribuição da dotação orçamental disponível para homologação do membro do Governo responsável pela área das comunidades portuguesas.
 
-4 - A lista das entidades cujos pedidos foram aprovados é divulgada pela DGACCP no Portal das Comunidades Portuguesas, até 15 de maio de cada ano.
+4 - A lista das candidaturas a quem foi atribuído financiamento é divulgada no sítio na Internet do MNE, até ao dia 30 de abril de cada ano e as candidaturas notificadas.
 
-5 - As candidaturas a que não seja atribuído financiamento são indeferidas, sendo as entidades em causa notificadas da decisão, nos termos dos artigos 110.º e seguintes do Código do Procedimento Administrativo.
+5 - As candidaturas que não foram objeto de atribuição de financiamento são notificadas da decisão, nos termos dos artigos 110.º e seguintes do Código do Procedimento Administrativo, aprovado em anexo ao Decreto-Lei n.º 4/2015, de 7 de janeiro, na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 122/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2023-835674287), em vigor a partir de 2023-12-27

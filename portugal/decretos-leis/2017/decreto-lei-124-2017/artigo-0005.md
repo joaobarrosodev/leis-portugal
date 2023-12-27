@@ -1,27 +1,25 @@
 ###### Artigo 5.º — Apresentação de candidaturas
 
-1 - As candidaturas ao apoio são apresentadas junto do posto consular ou da secção consular da embaixada territorialmente competente, em razão da área de execução da ação ou projeto, preferencialmente por via eletrónica.
+1 - As candidaturas são apresentadas por via eletrónica, pela entidade credenciada, junto do posto consular ou secção consular da embaixada territorialmente competente, em razão da área de execução da ação ou projeto.
 
-2 - As candidaturas são apresentadas mediante entrega de formulário disponível no Portal das Comunidades Portuguesas.
+2 - O prazo para apresentação de candidaturas decorre, anualmente, entre 1 de outubro e 31 de dezembro.
 
-3 - As candidaturas devem ser acompanhadas de um orçamento global, do qual conste a estimativa de custos e receitas, incluindo os apoios de outras entidades, nacionais ou estrangeiras, quando existam, de modo a permitir a avaliação da viabilidade do projeto.
+3 - As candidaturas são acompanhadas pelos seguintes documentos:
 
-4 - Para além dos elementos referidos no número anterior, as candidaturas devem ser acompanhadas:
+a) Formulário disponível no sítio na Internet do MNE;
 
-a) Do plano de atividades calendarizado e do orçamento do ano para o qual se solicita o apoio, aprovados e assinados pelos órgãos sociais;
+b) Plano de atividades calendarizado e do orçamento do ano para o qual se solicita o apoio, aprovados e assinados pelos órgãos sociais;
 
-b) Do relatório de atividades e contas relativas ao ano anterior ao da apresentação da candidatura, aprovados e assinados pelos órgãos sociais;
+c) Certidões comprovativas de situação contributiva e tributária regularizadas, quando aplicável, ou de consentimento para consulta da situação tributária ou contributiva regularizada;
 
-c) Das certidões comprovativas de situação contributiva e tributária regularizadas, quando aplicável, ou de consentimento para consulta da situação tributária ou contributiva regularizada;
+d) Programa do projeto, com orçamento e cronograma.
 
-d) De declaração, sob compromisso de honra, de não condenação da pessoa coletiva ou dos titulares dos seus órgãos sociais por factos relativos à prossecução do seu objeto, por sentença transitada em julgado, nos cinco anos que precedem a candidatura, nos termos constantes do formulário de candidatura;
+4 - (Revogado.)
 
-e) De declaração, sob compromisso de honra, da veracidade das informações prestadas, nos termos constantes do formulário de candidatura;
+5 - (Revogado.)
 
-f) Do programa do projeto, com cronograma.
+6 - (Revogado.)
 
-5 - O prazo para apresentação de candidaturas decorre entre 1 de outubro e 31 de dezembro de cada ano para ação ou projeto a realizar no ano civil seguinte, ou que tenha conclusão até ao final do primeiro trimestre do segundo ano civil seguinte, de modo a permitir uma análise sobre a planificação de prioridades, enquadramento orçamental e respetiva execução.
+7 - (Revogado.)
 
-6 - A não apresentação dos documentos exigidos nos n.os 3 e 4 determina o indeferimento liminar da candidatura pelo posto consular ou secção consular da embaixada.
-
-7 - O modelo de formulário previsto no n.º 2 é aprovado por portaria do membro do Governo responsável pela área dos assuntos consulares.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 122/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2023-835674287), em vigor a partir de 2023-12-27
