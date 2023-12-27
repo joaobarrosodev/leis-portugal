@@ -14,4 +14,6 @@ d) Corresponder-se com quaisquer entidades, excluindo titulares de órgãos de s
 
 3 - Nas suas faltas e impedimentos, o director-geral é substituído pelo subdirector-geral para o efeito designado, nos termos da lei.
 
-4 - O director-geral pode delegar poderes nos dirigentes dele imediatamente dependentes e nos chefes de equipas de projecto e de auditoria, quando funcionários.
+4 - O diretor-geral pode delegar poderes nos dirigentes dele imediatamente dependentes e nos chefes de equipa de projeto e de auditoria.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 121/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2023-835674286), em vigor a partir de 2023-12-27, produz efeitos a partir de 2024-01-01

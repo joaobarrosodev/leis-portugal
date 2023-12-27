@@ -1,11 +1,17 @@
-###### Artigo 21.º — Regime de estágio
+###### Artigo 21.º — Regime de período experimental na carreira especial de auditor
 
-1 - O estágio de ingresso na carreira de técnico verificador superior tem a duração mínima de um ano e pode cessar a qualquer momento, mediante cessação da comissão de serviço ou rescisão unilateral do contrato de provimento, conforme os casos, sempre que o estagiário revele inadequação para o exercício da função.
+1 - O período experimental na categoria de auditor verificador da carreira especial de auditor tem a duração mínima de um ano e integra a frequência e aprovação de um curso de formação específico.
 
-2 - A cessação da comissão de serviço e a rescisão são da competência do director-geral do Tribunal de Contas, mediante proposta fundamentada do director do estágio.
+2 - O período experimental na categoria de auditor da carreira especial de auditor tem a duração mínima de seis meses.
 
-3 - Do acto que decida a cessação da comissão de serviço ou a rescisão do contrato de provimento cabe recurso hierárquico necessário para o Presidente, com efeito suspensivo.
+3 - O período experimental pode cessar a qualquer momento, sempre que o trabalhador revele manifesta inadequação para o exercício da função.
 
-4 - O regulamento dos estágios relativos à carreira de técnico verificador superior e às carreiras gerais e especiais, incluindo, designadamente, o conteúdo programático dos cursos de formação profissional, é aprovado por despacho do Presidente.
+4 - A decisão sobre a cessação do período experimental é da competência do diretor-geral do Tribunal de Contas, mediante proposta fundamentada do júri designado para acompanhar o período experimental.
 
-5 - O tempo de estágio conta, para todos os efeitos legais, como prestado na respectiva carreira.
+5 - Do ato que decida a cessação do período experimental cabe recurso hierárquico necessário para o Presidente, com efeito suspensivo.
+
+6 - O regulamento do período experimental, incluindo, designadamente, o conteúdo programático do curso de formação específico, é aprovado por despacho do Presidente.
+
+7 - O tempo do período experimental conta, para todos os efeitos legais, como prestado na respetiva carreira.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 121/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2023-835674286), em vigor a partir de 2023-12-27, produz efeitos a partir de 2024-01-01

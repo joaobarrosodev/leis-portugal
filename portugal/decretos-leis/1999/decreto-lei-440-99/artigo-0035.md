@@ -5,3 +5,5 @@
 2 - Os funcionários que à data do início da respectiva comissão de serviço como dirigente ainda não se encontrassem providos em lugares dos quadros dos serviços de apoio transitam em função da subunidade orgânica que coordenem à data da entrada em vigor do presente diploma.
 
 3 - A opção referida no n.º 1 depende de declaração do interessado a apresentar ao director-geral no prazo de cinco dias a contar da data da entrada em vigor do presente diploma.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 121/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2023-835674286), em vigor a partir de 2023-12-27, produz efeitos a partir de 2024-01-01

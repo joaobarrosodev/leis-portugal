@@ -14,12 +14,16 @@ d) Coordenar o planeamento e a realização de auditorias e outras acções de c
 
 a) Auditores-chefes com, pelo menos, três anos de serviço no cargo;
 
-b) Indivíduos vinculados à função pública, habilitados com licenciatura, que tenham exercido funções dirigentes no âmbito de serviços operativos de inspecção ou auditoria e de gestão financeira e patrimonial durante, pelo menos, três anos;
+a) Auditores-chefes;
 
-c) Auditores ou consultores do Tribunal de Contas;
+b) Trabalhadores com vínculo de emprego público, habilitados com licenciatura, que tenham exercido funções dirigentes no âmbito de serviços operativos de inspeção ou auditoria e de gestão financeira e patrimonial ou de tecnologias de informação e comunicação durante, pelo menos, três anos;
 
-d) Técnicos verificadores superiores do Tribunal de Contas e indivíduos providos nas carreiras de inspector ou auditor da Administração Pública, todos eles habilitados com licenciatura e com, pelo menos, seis anos de serviço em funções de auditoria ou consultadoria, com classificação de Muito bom;
+c) Auditores ou consultores do Tribunal de Contas, ou auditores verificadores, estes com, pelo menos, três anos de serviço;
+
+d) Trabalhadores integrados nas carreiras de inspeção, habilitados com licenciatura e com, pelo menos, seis anos de serviço em funções de auditoria ou consultoria.
 
 e) Indivíduos não vinculados à função pública, habilitados com licenciatura, que contem, pelo menos, 10 anos de serviço de reconhecido mérito em funções de auditoria em empresas do sector público ou de auditoria.
 
 3 - Para efeitos do disposto no artigo 19.º, n.º 1, alínea d), da Lei n.º 98/97, de 26 de Agosto, o tempo de serviço prestado na categoria de contador-geral considera-se equiparado ao exercício de funções como auditor-coordenador.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 121/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2023-835674286), em vigor a partir de 2023-12-27, produz efeitos a partir de 2024-01-01

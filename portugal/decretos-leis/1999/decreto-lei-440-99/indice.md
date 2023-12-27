@@ -32,7 +32,7 @@
 
 ### Capítulo II — Do pessoal da DGTC e dos serviços de apoio regionais
 
-[Artigo 10.º — Quadros de pessoal](artigo-0010.md)
+[Artigo 10.º — Mapas de pessoal](artigo-0010.md)
 
 [Artigo 11.º — Pessoal dirigente](artigo-0011.md)
 
@@ -40,7 +40,9 @@
 
 [Artigo 13.º — Auditor-chefe](artigo-0013.md)
 
-[Artigo 14.º — Carreira de auditor](artigo-0014.md)
+[Artigo 13.º-A — Modalidade de vínculo](artigo-0013-a.md)
+
+[Artigo 14.º — Carreira especial de auditor](artigo-0014.md)
 
 [Artigo 15.º — Carreira de consultor](artigo-0015.md)
 
@@ -48,25 +50,31 @@
 
 [Artigo 17.º — Carreira de técnico verificador](artigo-0017.md)
 
-[Artigo 18.º — Progressão nas carreiras integradas no corpo especial](artigo-0018.md)
+[Artigo 18.º — Alteração da posição remuneratória dos trabalhadores da área de fiscalização e controlo](artigo-0018.md)
+
+[Artigo 18.º-A — Avaliação do desempenho](artigo-0018-a.md)
 
 [Artigo 19.º — Recrutamento e selecção](artigo-0019.md)
 
 [Artigo 20.º — Métodos de selecção](artigo-0020.md)
 
-[Artigo 21.º — Regime de estágio](artigo-0021.md)
+[Artigo 21.º — Regime de período experimental na carreira especial de auditor](artigo-0021.md)
 
-[Artigo 22.º — Conteúdos funcionais](artigo-0022.md)
+[Artigo 22.º — Dever de disponibilidade permanente](artigo-0022.md)
 
 [Artigo 23.º — Pessoal oficial de justiça](artigo-0023.md)
 
 [Artigo 24.º — Estatuto remuneratório](artigo-0024.md)
+
+[Artigo 24.º-A — Conteúdo funcional](artigo-0024-a.md)
 
 [Artigo 25.º — Ajudas de custo e abono para despesas de transporte](artigo-0025.md)
 
 [Artigo 26.º — Reclassificação profissional](artigo-0026.md)
 
 [Artigo 27.º — Direitos e prerrogativas](artigo-0027.md)
+
+[Artigo 27.º-A — Deveres especiais](artigo-0027-a.md)
 
 [Artigo 28.º — Acumulação e incompatibilidades](artigo-0028.md)
 
@@ -117,3 +125,5 @@
 [Anexo I — Estrutura remuneratória do pessoal dirigente do corpo especial de fiscalização e controlo](anexo-i/anexo.md)
 
 [Anexo II — Transição dos técnicos superiores não abrangidos pelos n.os 1 e 2 do artigo 32.º (auditores/consultores)](anexo-ii/anexo.md)
+
+[Anexo III — Conteúdo funcional das categorias da carreira especial de auditor do Tribunal de Contas](anexo-iii/anexo.md)

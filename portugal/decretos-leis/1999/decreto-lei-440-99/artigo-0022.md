@@ -1,5 +1,7 @@
-###### Artigo 22.º — Conteúdos funcionais
+###### Artigo 22.º — Dever de disponibilidade permanente
 
-1 - Os conteúdos funcionais das carreiras integrantes do corpo especial de fiscalização e controlo são os constantes dos quadros de pessoal anexos ao presente diploma, e que dele fazem parte integrante.
+1 - (Revogado.)
 
-2 - O pessoal dos serviços de apoio está sujeito ao dever de disponibilidade permanente.
+2 - Os trabalhadores dos serviços de apoio estão sujeitos ao dever de disponibilidade permanente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 121/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2023-835674286), em vigor a partir de 2023-12-27, produz efeitos a partir de 2024-01-01

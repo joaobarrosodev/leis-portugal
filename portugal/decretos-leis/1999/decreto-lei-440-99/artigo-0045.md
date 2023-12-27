@@ -15,3 +15,5 @@
 7 - O pessoal das empresas do sector privado pode igualmente desempenhar funções nos serviços de apoio do Tribunal de Contas mediante requisição nos termos da lei geral.
 
 8 - O pessoal dos serviços de apoio do Tribunal de Contas pode, a seu pedido, ser transferido para os quadros da administração pública, central, regional e local, bem como de serviços de apoio aos órgãos de soberania e aos órgãos independentes previstos na Constituição, para categoria à qual corresponda igual remuneração e exigência habilitacional.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 121/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2023-835674286), em vigor a partir de 2023-12-27, produz efeitos a partir de 2024-01-01

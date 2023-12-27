@@ -20,7 +20,7 @@ e) Consultadoria e planeamento.
 
 a) O Departamento de Gestão Financeira e Patrimonial (DGFP);
 
-b) O Departamento de Gestão e Formação de Pessoal (DGP);
+b) O Departamento de Gestão, Capacitação e Desenvolvimento de Recursos Humanos (DRH);
 
 c) O Departamento de Sistemas e Tecnologias de Informação (DSTI);
 
@@ -28,14 +28,16 @@ d) O Departamento de Arquivo, Documentação e Informação (DADI);
 
 e) A Secretaria do Tribunal;
 
-f) O Departamento de Relações Externas.
+f) (Revogada.)
 
 5 - Os DAT e as respectivas unidades (UAT) são constituídos segundo as competências de cada secção do Tribunal, segundo áreas de especialização ou em função das áreas de responsabilidade dos juízes.
 
 6 - A competência material, a organização e o funcionamento dos departamentos são definidos por regulamento interno, aprovado por despacho do Presidente, sob proposta do director-geral, e, no que respeita aos DAT, com observância dos programas de fiscalização e controlo e das linhas gerais de organização e funcionamento aprovadas pelo plenário geral.
 
-7 - Os departamentos de apoio técnico-operativo e os departamentos de apoio instrumental são dirigidos, respectivamente, por auditores-coordenadores e por directores de serviços, coadjuvados, conforme os casos, por auditores-chefes e por chefes de divisão.
+7 - Os departamentos de apoio técnico-operativo e os departamentos de apoio instrumental são dirigidos, respetivamente, por auditores-coordenadores e por diretores de departamento, coadjuvados, conforme os casos, por auditores-chefes e por chefes de departamento.
 
 8 - A solicitação do Ministério Público, o director-geral destacará pessoal para assegurar o apoio técnico e administrativo à preparação e instrução dos processos de efectivação de responsabilidade.
 
 9 - Por despacho do Presidente, sob proposta do director-geral, sempre que o volume do serviço ou o carácter especializado das matérias o justifique, podem ser criados, mediante restruturação ou reconversão dos existentes, outros departamentos de apoio instrumental.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 121/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2023-835674286), em vigor a partir de 2023-12-27, produz efeitos a partir de 2024-01-01

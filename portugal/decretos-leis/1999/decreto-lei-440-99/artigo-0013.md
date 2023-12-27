@@ -2,7 +2,7 @@
 
 1 - Cada auditor-chefe, na directa dependência de um auditor-coordenador, dirige uma unidade especializada de um DAT, organizando e coordenando as respectivas actividades de acordo com os programas de fiscalização e os planos de actividades, e tendo em conta a orientação superior, competindo-lhe especialmente:
 
-a) Chefiar equipas de auditoria;
+a) Definir as orientações para a coordenação das equipas de auditoria no terreno;
 
 b) Elaborar os planos de auditoria de acordo com os objectivos e orientações superiormente estabelecidos e submetê-los à apreciação do auditor-coordenador;
 
@@ -10,10 +10,12 @@ c) Acompanhar e coordenar a execução dos trabalhos de auditoria, assegurar a e
 
 2 - Os auditores-chefes são recrutados de entre:
 
-a) Indivíduos vinculados à função pública, habilitados com licenciatura, que tenham exercido funções dirigentes no âmbito de serviços operativos de inspecção ou auditoria e de gestão financeira e patrimonial;
+a) Trabalhadores com vínculo de emprego público, habilitados com licenciatura, que tenham exercido funções dirigentes no âmbito de serviços operativos de inspeção ou auditoria e de gestão financeira e patrimonial ou de tecnologias de informação e comunicação;
 
-b) Auditores ou consultores do Tribunal de Contas;
+b) Trabalhadores integrados na carreira especial de auditor e na carreira subsistente de consultor do Tribunal de Contas;
 
-c) Técnicos verificadores superiores do Tribunal de Contas e indivíduos providos nas carreiras de inspector ou auditor da Administração Pública, todos eles habilitados com licenciatura e com, pelo menos, seis anos de serviço em funções de auditoria ou consultadoria, com classificação de Muito bom;
+c) Trabalhadores integrados nas carreiras de inspeção, habilitados com licenciatura, com, pelo menos, três anos de serviço em funções de auditoria ou consultoria.
 
 d) Indivíduos não vinculados à função pública, habilitados com licenciatura, que contem, pelo menos, oito anos de serviço de reconhecido mérito em funções de auditoria em empresas do sector público ou de auditoria.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 121/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2023-835674286), em vigor a partir de 2023-12-27, produz efeitos a partir de 2024-01-01

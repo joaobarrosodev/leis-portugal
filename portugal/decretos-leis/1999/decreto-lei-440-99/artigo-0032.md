@@ -15,3 +15,5 @@
 7 - A transição referida nos números anteriores depende de confirmação do interessado, a apresentar, em declaração escrita, ao director-geral no prazo de cinco dias a contar da data da entrada em vigor do presente diploma.
 
 8 - Os técnicos superiores não abrangidos pelas regras de transição dos números anteriores, bem como aqueles que não hajam confirmado o seu interesse na transição nos termos do n.º 6, transitam de acordo com o disposto no artigo 31.º
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 121/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2023-835674286), em vigor a partir de 2023-12-27, produz efeitos a partir de 2024-01-01
