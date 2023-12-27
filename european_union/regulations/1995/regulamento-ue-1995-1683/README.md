@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-07-14 | Regulamento (CE) nº 1683/95 do Conselho, de 29 de Maio de 1995 |
+| 2023-12-27 | REGULAMENTO (CE) N. o 334/2002 e mais 7 atos |
