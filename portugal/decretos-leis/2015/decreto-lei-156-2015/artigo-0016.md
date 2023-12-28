@@ -5,3 +5,5 @@
 2 - Para efeito do disposto no número anterior, o transmissário deve comunicar a ocorrência e requerer a manutenção do subsídio de renda aos serviços de segurança social da área da habitação arrendada, no prazo máximo de 60 dias a contar da data do óbito do arrendatário, sob pena de caducidade do direito ao subsídio.
 
 3 - A decisão sobre o pedido de manutenção do subsídio produz efeitos a partir do mês seguinte ao da data do óbito do arrendatário.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 132/2023 - Diário da República n.º 248/2023, Série I de 2023-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2023-835712411), em vigor a partir de 2023-12-28, produz efeitos a partir de 2024-07-01

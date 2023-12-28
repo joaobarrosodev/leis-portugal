@@ -8,13 +8,19 @@
 
 ### Capítulo I — Rendimento anual bruto corrigido
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 132/2023 - Diário da República n.º 248/2023, Série I de 2023-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2023-835712411), em vigor a partir de 2023-12-28, produz efeitos a partir de 2024-07-01
+
 [Artigo 3.º — Rendimento anual bruto](artigo-0003.md)
 
 [Artigo 4.º — Rendimento anual bruto corrigido](artigo-0004.md)
 
 ### Capítulo II — Subsídio de renda
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 132/2023 - Diário da República n.º 248/2023, Série I de 2023-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2023-835712411), em vigor a partir de 2023-12-28, produz efeitos a partir de 2024-07-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 132/2023 - Diário da República n.º 248/2023, Série I de 2023-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2023-835712411), em vigor a partir de 2023-12-28, produz efeitos a partir de 2024-07-01
 
 [Artigo 5.º — Condições de acesso](artigo-0005.md)
 
@@ -29,6 +35,8 @@
 [Artigo 10.º — Modalidades do subsídio de renda](artigo-0010.md)
 
 #### Secção II — Subsídio para arrendamento em vigor
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 132/2023 - Diário da República n.º 248/2023, Série I de 2023-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2023-835712411), em vigor a partir de 2023-12-28, produz efeitos a partir de 2024-07-01
 
 [Artigo 11.º — Subsídio para arrendamento em vigor](artigo-0011.md)
 
@@ -46,6 +54,8 @@
 
 #### Secção III — Subsídio para novo arrendamento
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 132/2023 - Diário da República n.º 248/2023, Série I de 2023-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2023-835712411), em vigor a partir de 2023-12-28, produz efeitos a partir de 2024-07-01
+
 [Artigo 18.º — Subsídio para novo arrendamento](artigo-0018.md)
 
 [Artigo 19.º — Pressupostos da opção](artigo-0019.md)
@@ -56,6 +66,8 @@
 
 #### Secção IV — Regime de arrendamento apoiado
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 132/2023 - Diário da República n.º 248/2023, Série I de 2023-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2023-835712411), em vigor a partir de 2023-12-28, produz efeitos a partir de 2024-07-01
+
 [Artigo 22.º — Condições do pedido de arrendamento apoiado](artigo-0022.md)
 
 [Artigo 23.º — Requerimento](artigo-0023.md)
@@ -63,6 +75,8 @@
 [Artigo 24.º — Contrato de arrendamento apoiado](artigo-0024.md)
 
 #### Secção V — Incumprimento e fiscalização
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 132/2023 - Diário da República n.º 248/2023, Série I de 2023-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2023-835712411), em vigor a partir de 2023-12-28, produz efeitos a partir de 2024-07-01
 
 [Artigo 25.º — Incumprimento](artigo-0025.md)
 
@@ -74,6 +88,8 @@
 
 ### Capítulo III — Disposições finais e transitórias
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 132/2023 - Diário da República n.º 248/2023, Série I de 2023-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2023-835712411), em vigor a partir de 2023-12-28, produz efeitos a partir de 2024-07-01
+
 [Artigo 29.º — Encargos](artigo-0029.md)
 
 [Artigo 30.º — Acesso aos dados](artigo-0030.md)
@@ -83,3 +99,5 @@
 [Artigo 32.º — Produção de efeitos](artigo-0032.md)
 
 ## Anexo
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 132/2023 - Diário da República n.º 248/2023, Série I de 2023-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2023-835712411), em vigor a partir de 2023-12-28, produz efeitos a partir de 2024-07-01

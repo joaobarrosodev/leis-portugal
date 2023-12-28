@@ -26,16 +26,20 @@ iv) Os ascendentes cujo rendimento mensal seja inferior a uma retribuição mín
 
 d) «Renda», o valor mensal da retribuição devida pelo arrendatário ao senhorio pelo gozo da habitação;
 
-e) «Nova renda», a renda devida após:
+e) 'Nova renda', a renda devida após:
 
-i) O fim dos períodos transitórios de 10 e 8 anos previstos nos artigos 35.º e 36.º da Lei n.º 6/2006, de 27 de fevereiro, com a redação dada pela presente lei.
+i) O período de 10 anos estabelecido no n.º 3 do artigo 38.º da Lei n.º 6/2006, de 27 de fevereiro, na sua redação originária;
 
-ii) O período de 10 anos estabelecido no n.º 3 do artigo 38.º da Lei n.º 6/2006, de 27 de fevereiro, na sua redação originária;
+ii) O fim dos períodos transitórios de 8 e 10 anos previstos nos artigos 35.º e 36.º da Lei n.º 6/2006, de 27 de fevereiro, com a redação dada pela Lei n.º 43/2017, de 14 de junho;
 
-iii) A atualização extraordinária de renda aplicada nos termos do n.º 11 do artigo 36.º da Lei n.º 6/2006, de 27 de fevereiro, com a redação dada pela presente lei.
+iii) A atualização extraordinária de renda aplicada nos termos do n.º 11 do artigo 36.º da Lei n.º 6/2006, de 27 de fevereiro, na redação atual.
 
 2 - Para efeitos da alínea b) do número anterior, quando o arrendatário não resida no locado, temporária ou permanentemente, por motivos de doença ou internamento em estabelecimentos de apoio social ou equiparados, considera-se agregado familiar do arrendatário o conjunto de pessoas referidas nos números anteriores que residam em permanência no local arrendado.
 
 3 - O agregado familiar, a RMNA e os demais elementos relevantes para efeitos de determinação do RABC, são relativos ao ano civil anterior ao ato a cuja instrução a declaração de RABC se destina, sem prejuízo de, no caso de esta ser necessária para fazer prova do RABC em momento anterior, a informação se possa reportar a ano civil diferente.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 132/2023 - Diário da República n.º 248/2023, Série I de 2023-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2023-835712411), em vigor a partir de 2023-12-28, produz efeitos a partir de 2024-07-01
+
+> Retificado pelo/a [Declaração de Retificação n.º 11/2019 - Diário da República n.º 67/2019, Série I de 2019-04-04](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2019-121987030), em vigor a partir de 2019-02-13
 
 > Alterado pelo/a Artigo 10.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13

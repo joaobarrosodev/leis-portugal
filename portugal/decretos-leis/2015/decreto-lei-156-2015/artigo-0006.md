@@ -13,3 +13,5 @@ d) O próprio arrendatário ou algum dos elementos do respetivo agregado familia
 e) Aufira qualquer outro apoio para fins habitacionais.
 
 2 - No caso da alínea d) do número anterior, o arrendatário deve demonstrar que o imóvel não é adequado a satisfazer o fim habitacional do agregado familiar ou não está em condições mínimas de habitabilidade, preferencialmente através de documento emitido pelos serviços públicos competentes em função do território e da matéria, nomeadamente os serviços municipais.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 132/2023 - Diário da República n.º 248/2023, Série I de 2023-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2023-835712411), em vigor a partir de 2023-12-28, produz efeitos a partir de 2024-07-01
