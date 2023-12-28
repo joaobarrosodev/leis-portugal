@@ -1,8 +1,10 @@
 ###### Artigo 18.º — Entrada em vigor e produção de efeitos
 
-1 - O presente decreto-lei entra em vigor no dia seguinte ao da sua publicação e vigora até 31 de dezembro de 2023.
+1 - O presente decreto-lei entra em vigor no dia seguinte ao da sua publicação e vigora até 31 de julho de 2024.
 
 2 - É ressalvada a validade de todos os atos praticados antes da entrada em vigor do presente decreto-lei e que sejam conformes com o regime transitório neste estabelecido.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 131/2023 - Diário da República n.º 248/2023, Série I de 2023-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2023-835712410), em vigor a partir de 2023-12-28
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79-A/2023 - Diário da República n.º 171/2023, 1º Suplemento, Série I de 2023-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-a-2023-221278508), em vigor a partir de 2023-09-05, produz efeitos a partir de 2023-07-01
 
