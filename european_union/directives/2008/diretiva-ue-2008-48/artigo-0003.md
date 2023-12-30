@@ -12,7 +12,7 @@ d) «Facilidade de descoberto»: o contrato de crédito explícito nos termos do
 
 e) «Ultrapassagem de crédito»: saque a descoberto tacitamente aceite nos termos do qual um mutuante permite a um consumidor dispor de fundos que excedem o saldo da conta corrente do consumidor ou da facilidade de descoberto acordada;
 
-f) «Intermediário de crédito»: uma pessoa singular ou colectiva que não actue como mutuante e que, no exercício das suas actividades comerciais ou profissionais, contra uma remuneração que pode ser de carácter pecuniário ou assumir qualquer outra forma de retribuição financeira que tenha sido acordada: i) apresenta ou propõe contratos de crédito aos consumidores; ii) presta assistência aos consumidores mediante a realização de trabalhos preparatórios relativos a contratos de crédito diferentes dos referidos na subalínea i); ou iii) celebra contratos de crédito com os consumidores em nome do mutuante;
+f) «Intermediário de crédito»: uma pessoa singular ou colectiva que não actue como mutuante e que, no exercício das suas actividades comerciais ou profissionais, contra uma remuneração que pode ser de carácter pecuniário ou assumir qualquer outra forma de retribuição financeira que tenha sido acordada:
 
 i) apresenta ou propõe contratos de crédito aos consumidores;
 
@@ -34,7 +34,7 @@ l) «Montante total do crédito»: o limite máximo ou total dos montantes dispo
 
 m) «Suporte duradouro»: qualquer instrumento que permita ao consumidor armazenar informações que lhe sejam pessoalmente dirigidas, de um modo que, no futuro, lhe permita um acesso fácil às mesmas durante um período de tempo adequado aos fins a que as informações se destinam e que permita a reprodução inalterada das informações armazenadas;
 
-n) «Contrato de crédito ligado»: um contrato de crédito nos termos do qual: i) o crédito em questão serve exclusivamente para financiar um contrato de fornecimento de bens ou de prestação de um serviço específico e ii) estes dois contratos constituem uma unidade comercial de um ponto de vista objectivo; considera-se que existe uma unidade comercial quando o crédito ao consumidor for financiado pelo próprio fornecedor ou prestador de serviços ou, no caso de financiamento por terceiros, quando o mutuante recorrer aos serviços do fornecedor ou prestador de serviços para preparar ou celebrar o contrato de crédito ou caso os bens específicos ou a prestação de um serviço específico estejam expressamente previstos no contrato de crédito.
+n) «Contrato de crédito ligado»: um contrato de crédito nos termos do qual:
 
 i) o crédito em questão serve exclusivamente para financiar um contrato de fornecimento de bens ou de prestação de um serviço específico e
 

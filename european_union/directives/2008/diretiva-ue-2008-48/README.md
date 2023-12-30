@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-05-22 | Directiva 2008/48/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2008 |
+| 2023-12-30 | DIRECTIVA 2011/90/UE DA COMISSÃO de 14 de Novembro de 2011 e mais 4 atos |

@@ -6,4 +6,4 @@
 
 3. A informação referida nos números anteriores deve ser fornecida, salvo se a prestação destas informações for proibida por outras disposições da legislação comunitária ou for contrária a objectivos de ordem pública ou de segurança pública.
 
-4. Este artigo aplica-se sem prejuízo da Directiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de Outubro de 1995, relativa à protecção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados [([^10])](http://publications.europa.eu/resource/cellar/e4945793-f1f9-4527-8a2e-9060378fc302.0018.04/DOC_1#ntr10-L_2008133PT.01006601-E0010).
+4. Este artigo aplica-se sem prejuízo da Directiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de Outubro de 1995, relativa à protecção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados ([^3^](http://publications.europa.eu/resource/cellar/cd1e9db6-a5c5-11ee-b164-01aa75ed71a1.0019.03/DOC_1#E0003)).

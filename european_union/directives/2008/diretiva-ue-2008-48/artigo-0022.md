@@ -1,6 +1,6 @@
 ###### Artigo 22.º — Harmonização e carácter imperativo da presente directiva
 
-1. Na medida em que a presente directiva prevê disposições harmonizadas, os Estados-Membros não podem manter ou introduzir no respectivo direito interno disposições divergentes daquelas que vêm previstas na presente directiva para além das nela estabelecidas.
+1. Na medida em que a presente diretiva prevê disposições harmonizadas, os Estados-Membros não podem manter ou introduzir no respetivo direito nacional disposições divergentes daquelas que estão previstas na presente diretiva. Todavia, o artigo 16.º-A, n.^os^ 3 e 4, não obsta a que os Estados-Membros mantenham ou introduzam disposições mais rigorosas para defesa dos consumidores.
 
 2. Os Estados-Membros devem assegurar que o consumidor não possa renunciar aos direitos que lhe são conferidos por força das disposições da legislação nacional que dão cumprimento ou correspondem à presente directiva.
 

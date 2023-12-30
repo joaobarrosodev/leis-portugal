@@ -1,6 +1,8 @@
 ###### Artigo 5.º — Informações pré-contratuais
 
-1. Em tempo útil, antes de o consumidor se encontrar obrigado por um contrato de crédito ou uma oferta, o mutuante e, se for caso disso, o intermediário de crédito devem, com base nos termos e nas condições do crédito oferecidas pelo mutuante e, se for caso disso, nas preferências expressas pelo consumidor e nas informações por este fornecidas, dar ao consumidor as informações necessárias para comparar diferentes ofertas, a fim de tomar uma decisão com conhecimento de causa quanto à celebração de um contrato de crédito. Tais informações, em papel ou noutro suporte duradouro, devem ser prestadas através do formulário sobre «Informação Normalizada Europeia em matéria de Crédito aos Consumidores» constante do anexo II. Considera-se que o mutuante cumpriu os requisitos de informação previstos no presente número e nos n.^os^ 1 e 2 do artigo 3.º da Directiva 2002/65/CE se tiver fornecido a «Informação Normalizada Europeia em matéria de Crédito aos Consumidores».
+1.
+
+Em tempo útil, antes de o consumidor se encontrar obrigado por um contrato de crédito ou uma oferta, o mutuante e, se for caso disso, o intermediário de crédito devem, com base nos termos e nas condições do crédito oferecidas pelo mutuante e, se for caso disso, nas preferências expressas pelo consumidor e nas informações por este fornecidas, dar ao consumidor as informações necessárias para comparar diferentes ofertas, a fim de tomar uma decisão com conhecimento de causa quanto à celebração de um contrato de crédito. Tais informações, em papel ou noutro suporte duradouro, devem ser prestadas através do formulário sobre «Informação Normalizada Europeia em matéria de Crédito aos Consumidores» constante do anexo II. Considera-se que o mutuante cumpriu os requisitos de informação previstos no presente número e nos n.^os^ 1 e 2 do artigo 3.º da Directiva 2002/65/CE se tiver fornecido a «Informação Normalizada Europeia em matéria de Crédito aos Consumidores».
 
 As informações em causa devem especificar:
 
@@ -41,6 +43,8 @@ q) O direito de o consumidor ser informado imediata e gratuitamente, nos termos 
 r) O direito de o consumidor obter, mediante pedido e gratuitamente, uma cópia do projecto de contrato de crédito. Esta disposição não é aplicável se, no momento em que é feito o pedido, o mutuante não estiver disposto a proceder à celebração do contrato de crédito com o consumidor; e
 
 s) Se for caso disso, o período durante o qual o mutuante se encontra vinculado pelas informações pré-contratuais.
+
+Caso o contrato de crédito referencie um índice de referência na aceção do artigo 3.º, n.º 1, ponto 3, do Regulamento (UE) 2016/1011 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/cd1e9db6-a5c5-11ee-b164-01aa75ed71a1.0019.03/DOC_1#E0002)), o nome do índice de referência e do seu administrador e as potenciais implicações para o consumidor devem ser fornecidos pelo mutuante ou, se for caso disso, pelo intermediário de crédito ao consumidor num documento separado, que pode ser anexado à ficha sobre Informação normalizada europeia em matéria de crédito a consumidores.
 
 Todas as informações adicionais que o mutuante queira prestar ao consumidor devem ser dadas num documento separado, que pode ser junto ao formulário sobre «Informação Normalizada Europeia em matéria de Crédito aos Consumidores».
 

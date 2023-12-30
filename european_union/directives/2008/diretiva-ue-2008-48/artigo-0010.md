@@ -1,10 +1,14 @@
 ###### Artigo 10.º — Informação a mencionar nos contratos de crédito
 
-1. Os contratos de crédito são estabelecidos em papel ou noutro suporte duradouro.
+1.
+
+Os contratos de crédito são estabelecidos em papel ou noutro suporte duradouro.
 
 Todas as partes contratantes devem receber um exemplar do contrato de crédito. O presente artigo não prejudica as normas nacionais relativas à validade da celebração dos contratos, que sejam conformes com o direito comunitário.
 
-2. O contrato de crédito deve especificar de forma clara e concisa:
+2.
+
+O contrato de crédito deve especificar de forma clara e concisa:
 
 a) O tipo de crédito;
 
@@ -22,7 +26,7 @@ g) A taxa anual de encargos efectiva global e o montante total imputado ao consu
 
 h) O montante, o número e a periodicidade dos pagamentos a efectuar pelo consumidor e, se for caso disso, a ordem pela qual os pagamentos devem ser imputados aos diferentes saldos devedores a que se aplicam taxas devedoras diferenciadas para efeitos de reembolso;
 
-i) No caso de amortização do capital de um contrato de crédito com duração fixa, o direito do consumidor receber, a pedido e sem qualquer encargo, em qualquer momento durante a vigência completa do contrato de crédito, um extracto, sob a forma de um quadro de amortização. O quadro de amortização deve indicar os pagamentos devidos, bem como as datas de vencimento e condições de pagamento dos montantes; o quadro deve incluir a composição de cada reembolso periódico em capital amortizado, os juros calculados com base na taxa devedora e, se for caso disso, os custos adicionais; se a taxa de juros não for fixa ou se os custos adicionais puderem ser alterados nos termos do contrato de crédito, o quadro de amortização deve incluir uma indicar de forma clara e concisa de que os dados constantes do quadro apenas são válidos até à alteração seguinte da taxa devedora ou dos custos adicionais nos termos do contrato de crédito;
+i) No caso de amortização do capital de um contrato de crédito com duração fixa, o direito do consumidor receber, a pedido e sem qualquer encargo, em qualquer momento durante a vigência completa do contrato de crédito, um extracto, sob a forma de um quadro de amortização.
 
 j) Se houver lugar ao pagamento de despesas e juros sem amortização do capital, um extracto dos períodos e das condições de pagamento dos juros devedores e dos despesas recorrentes e não recorrentes associados;
 
@@ -54,7 +58,9 @@ v) Se for caso disso, o nome e endereço da autoridade de supervisão competente
 
 4. No caso de contratos de crédito nos quais os pagamentos efectuados pelo consumidor não dêem lugar imediatamente a uma amortização correspondente do montante total do crédito, mas sirvam para reconstituir o capital nos períodos e nas condições previstas pelo contrato de crédito ou por um contrato adicional, as informações exigidas nos termos do n.º 2 incluem uma declaração clara e concisa de que não é exigida uma garantia por parte de terceiros no âmbito do contrato de crédito para assegurar o reembolso do montante total do crédito levantado ao abrigo desse contrato de crédito, salvo se tal garantia for dada.
 
-5. Os contratos de crédito sob a forma de facilidades de descoberto do tipo referido no n.º 3 do artigo 2.º devem especificar de forma clara e concisa:
+5.
+
+Os contratos de crédito sob a forma de facilidades de descoberto do tipo referido no n.º 3 do artigo 2.º devem especificar de forma clara e concisa:
 
 a) O tipo de crédito;
 
