@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Objeto
 
-O presente despacho define as competências e composição da Comissão Nacional de Farmácia e Terapêutica (CNFT) e respetiva articulação com as Comissões de Farmácia e Terapêutica (CFT), no contexto da aquisição e utilização de medicamentos em estabelecimentos e serviços hospitalares do Serviço Nacional de Saúde (SNS).
+(Revogado.)
+
+> Revogado pelo/a [Despacho n.º 13266/2023](https://diariodarepublica.pt/dr/detalhe/despacho/13266-2023-835862925), publicado em 2023-12-29, com efeitos a partir de 2023-12-30.
