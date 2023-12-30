@@ -268,6 +268,8 @@
 
 [Artigo 106.º — Entrada em vigor](artigo-0106.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se referem o n.º 2 do artigo 35.º, o n.º 4 do artigo 36.º e os n.os 1 e 2 do artigo 94.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o n.º 6 do artigo 45.º)](anexo-ii/anexo.md)
