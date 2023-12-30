@@ -12,7 +12,7 @@ d) Secretário;
 
 e) Motorista.
 
-2 - Os trabalhadores do CNCSeg devem possuir competência técnica, aptidão, experiência profissional e formação adequadas ao exercício daquelas funções e podem ou não ter vínculo à Administração Pública, mas o número dos que não sejam trabalhadores em funções públicas não pode exceder, em cada momento, 50 % do número total de trabalhadores em funções no CNCSeg.
+2 - Os trabalhadores do CNCS devem possuir competência técnica, aptidão, experiência profissional e formação adequadas ao exercício daquelas funções e podem ou não ter vínculo à Administração Pública, mas o número dos que não sejam trabalhadores em funções públicas não pode exceder, em cada momento, 70 % do número total de trabalhadores em funções no CNCS.
 
 3 - Os trabalhadores do CNCSeg referidos nas alíneas a) a c) do n.º 1 são recrutados nos termos seguintes:
 
@@ -43,6 +43,8 @@ c) Técnicos de grau 1, 2, 3, 4 e 5, respetivamente, níveis 27, 30, 33, 36 e 39
 11 - A cessação da comissão de serviço, nos termos do número anterior, não dá lugar ao pagamento de indemnização por nenhuma das partes, sem prejuízo do disposto no n.º 7 do artigo anterior.
 
 12 - Aos trabalhadores do CNCSeg é aplicável o disposto no n.º 6 do artigo 6.º e nos n.os 1 a 3 do artigo 7.º
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 139-A/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-a-2023-835994077), em vigor a partir de 2023-12-30, produz efeitos a partir de 2023-12-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2017 - Diário da República n.º 213/2017, Série I de 2017-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2017-114152775), em vigor a partir de 2017-11-07
 
