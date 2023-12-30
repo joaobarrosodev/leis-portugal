@@ -66,7 +66,7 @@
 
 [Artigo 19.º — Autorização provisória de funcionamento](artigo-0019.md)
 
-[Artigo 19.º-A — Alteração da autorização](artigo-0019-a.md)
+[Artigo 19.º-A — Alterações](artigo-0019-a.md)
 
 [Artigo 20.º — Suspensão da autorização](artigo-0020.md)
 
