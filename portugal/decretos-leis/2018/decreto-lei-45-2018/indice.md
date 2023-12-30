@@ -28,7 +28,7 @@
 
 [Artigo 13.º — Plano de contas](artigo-0013.md)
 
-[Artigo 14.º — Fiscal único](artigo-0014.md)
+[Artigo 14.º — Revisor oficial de contas](artigo-0014.md)
 
 [Artigo 15.º — Extinção do Fundo](artigo-0015.md)
 

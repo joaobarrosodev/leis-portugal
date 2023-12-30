@@ -6,13 +6,13 @@
 
 a) Autorizar a concessão de empréstimos e subvenções pelo Fundo no âmbito da prossecução das suas finalidades;
 
-b) Autorizar a utilização dos saldos do Fundo com origem em reembolsos de beneficiários de fundos europeus, nos seguintes termos:
+b) Autorizar a utilização dos saldos do Fundo, nos seguintes termos:
 
-i) O saldo transitado referido no n.º 4 do artigo 5.º, até ao máximo anual de 12 milhões de euros, para aplicação na despesa prevista na alínea a) do n.º 1 do artigo 3.º;
+i) O saldo transitado referido na alínea a) do n.º 4 do artigo 5.º, para aplicação na despesa prevista na alínea a) do n.º 1 do artigo 3.º;
 
 ii) O saldo transitado do montante previsto na alínea b) do n.º 2 do artigo 4.º, até ao máximo anual de 10 milhões de euros, para aplicação na despesa prevista na alínea b) do n.º 1 do artigo 3.º;
 
-c) Autorizar as despesas a assumir pelo Fundo na celebração de contratos, desde que enquadradas nas dotações previstas até 2023, equiparando o Fundo ao mesmo regime de que beneficia o Turismo de Portugal, I.
+c) Autorizar as despesas a assumir pelo Fundo na celebração de contratos, desde que enquadradas nas dotações previstas até 2026, equiparando o Fundo ao mesmo regime de que beneficia o Turismo de Portugal, I. P.;
 
 d) Aprovar a distribuição de recursos a diferentes instrumentos de financiamento;
 
@@ -27,5 +27,7 @@ h) Estabelecer um sistema de controlo interno para a prevenção, deteção e co
 3 - Para efeitos do disposto na subalínea ii) da alínea b) do número anterior, fica autorizada a aplicação em despesa dos saldos até que a execução acumulada de despesa na referida subalínea entre 2018 e anos seguintes atinja 10 milhões de euros.
 
 4 - O conselho diretivo do Turismo de Portugal, I. P., pode delegar poderes de gestão do Fundo em dirigentes de unidades orgânicas daquele instituto, não implicando tal delegação um aumento de despesa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 139/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2023-835864047), em vigor a partir de 2023-12-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2021 - Diário da República n.º 109/2021, Série I de 2021-06-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2021-164712111), em vigor a partir de 2021-06-08

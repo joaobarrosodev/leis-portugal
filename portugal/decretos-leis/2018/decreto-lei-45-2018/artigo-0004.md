@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Capital
 
-1 - O capital inicial do Fundo é fixado em 30 milhões de euros, integralmente realizado pelo Turismo de Portugal, I. P., sem prejuízo dos reforços a que se refere o n.º 3 do presente artigo e o n.º 4 do artigo seguinte.
+1 - O capital inicial do Fundo é fixado em 30 milhões de euros, integralmente realizado pelo Turismo de Portugal, I. P., sem prejuízo dos reforços a que se refere o n.º 3 do presente artigo e dos reforços anuais previstos no n.º 4 do artigo seguinte.
 
 2 - O capital inicial do Fundo é afetado nos termos seguintes:
 
@@ -15,5 +15,7 @@ c) 10 milhões de euros são aplicados exclusivamente ao instrumento previsto na
 4 - O reforço previsto no número anterior é autorizado no prazo de 30 dias úteis após a receção do pedido de aplicação de saldos de gerência.
 
 5 - Os saldos de gerência transitam para o ano económico subsequente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 139/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2023-835864047), em vigor a partir de 2023-12-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2021 - Diário da República n.º 109/2021, Série I de 2021-06-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2021-164712111), em vigor a partir de 2021-06-08
