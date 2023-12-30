@@ -24,6 +24,10 @@ i) Promover a realização de estudos, análises estatísticas e prospetivas e e
 
 j) Propor a criação e dirigir equipas de projeto, de natureza transitória e interministerial ou interdepartamental, para concretização, desenvolvimento e avaliação de ações de modernização e da simplificação administrativa e regulatória, designadamente através de avaliação de encargos administrativos da legislação, na vertente da sua simplificação corretiva, bem como para desenvolvimento e operação de serviços de tecnologias de informação e comunicação.
 
+k) Assegurar a gestão e operacionalização das estratégias integradas para o desenvolvimento de competências digitais, no âmbito da transição digital da sociedade e do Estado, bem como assegurar a ação articulada no âmbito da transição digital da economia.
+
 3 - A AMA, I. P., é equiparada a entidade pública empresarial, para efeitos de desenvolvimento e gestão de redes de lojas para os cidadãos e para empresas, bem como para o desenvolvimento e operação de serviços de tecnologias de informação e comunicação.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 139-A/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-a-2023-835994077), em vigor a partir de 2023-12-30, produz efeitos a partir de 2023-12-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2018 - Diário da República n.º 59/2018, Série I de 2018-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2018-114908238), em vigor a partir de 2018-03-24
