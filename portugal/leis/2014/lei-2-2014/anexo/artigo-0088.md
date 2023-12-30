@@ -6,11 +6,11 @@
 
 3 - São tributados autonomamente os encargos efetuados ou suportados por sujeitos passivos que não beneficiem de isenções subjetivas e que exerçam, a título principal, atividade de natureza comercial, industrial ou agrícola, relacionados com viaturas ligeiras de passageiros, viaturas ligeiras de mercadorias referidas na alínea b) do n.º 1 do artigo 7.º do Código do Imposto sobre Veículos, motos ou motociclos, às seguintes taxas:
 
-a) 10 % no caso de viaturas com um custo de aquisição inferior a 27 500 (euro);
+a) 8,5 % no caso de viaturas com um custo de aquisição inferior a 27 500 (euro);
 
-b) 27,5 % no caso de viaturas com um custo de aquisição igual ou superior a 27 500 (euro) e inferior a 35 000 (euro);
+b) 25,5 % no caso de viaturas com um custo de aquisição igual ou superior a 27 500 (euro) e inferior a 35 000 (euro);
 
-c) 35 % no caso de viaturas com um custo de aquisição igual ou superior a (euro) 35 000.
+c) 32,5 % no caso de viaturas com um custo de aquisição igual ou superior a 35 000 (euro).
 
 4 - (Revogado.)
 
@@ -52,7 +52,7 @@ b) Os gastos ou encargos relativos a bónus e outras remunerações variáveis p
 
 19 - (Revogado.)
 
-20 - Os encargos relacionados com veículos movidos exclusivamente a energia elétrica apenas são sujeitos a tributação, à taxa autónoma de 10 %, caso o custo de aquisição destes veículos exceda o definido na portaria a que se refere a alínea e) do n.º 1 do artigo 34.º
+20 - Os encargos relacionados com veículos movidos exclusivamente a energia elétrica apenas são sujeitos a tributação, à taxa autónoma de 10 %, caso o custo de aquisição destes veículos exceda o definido na portaria a que se refere a alínea e) do n.º 1 do artigo 34.º e não se encontrem excluídos de tributação pelo n.º 6.
 
 21 - No caso de se verificar o incumprimento de qualquer das condições previstas na parte final da alínea b) do n.º 13, o montante correspondente à tributação autónoma que deveria ter sido liquidada é adicionado ao valor do IRC liquidado relativo ao período de tributação em que se verifique aquele incumprimento.
 
@@ -61,6 +61,8 @@ b) Os gastos ou encargos relativos a bónus e outras remunerações variáveis p
 23 - A liquidação das tributações autónomas em IRC é efetuada nos termos previstos no artigo 89.º e tem por base os valores e as taxas que resultem do disposto nos números anteriores, não sendo efetuadas quaisquer deduções ao montante global apurado, ainda que essas deduções resultem de legislação especial.
 
 > Nota: [Artigo 5.º, Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083) O disposto no n.º 3 do artigo 88.º, com a redação dada pela presente lei, aplica-se aos períodos de tributação que se iniciem em ou após 1 de janeiro de 2015.
+
+> Alterado pelo/a Artigo 237.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 227.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 

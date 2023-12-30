@@ -12,7 +12,7 @@ d) A entidade que distribui os lucros ou reservas esteja sujeita e não isenta d
 
 e) A entidade que distribui os lucros ou reservas não tenha residência ou domicílio em país, território ou região sujeito a um regime fiscal claramente mais favorável constante de lista aprovada por portaria do membro do Governo responsável pela área das finanças.
 
-2 - O requisito previsto na alínea d) do número anterior é dispensado quando se verifique o cumprimento cumulativo das condições previstas no n.º 6 do artigo 66.º
+2 - O requisito previsto na alínea d) do número anterior é dispensado quando se verifique o cumprimento das condições previstas no n.º 7 do artigo 66.º
 
 3 - O disposto no presente artigo é igualmente aplicável à matéria coletável imputada, ao abrigo do artigo 6.º, ao sujeito passivo com sede ou direção efetiva em território português que cumpra o requisito previsto na alínea c) do n.º 1, na parte correspondente a lucros e reservas distribuídos a uma sociedade sua participada que esteja sujeita ao regime da transparência fiscal, desde que a participação desta última na entidade que distribui os lucros ou reservas cumpra os requisitos estabelecidos nos números anteriores.
 
@@ -20,13 +20,7 @@ e) A entidade que distribui os lucros ou reservas não tenha residência ou domi
 
 5 - O disposto nos n.os 1 e 2 é ainda aplicável ao reembolso efetuado aos sócios em consequência da amortização de participações sociais sem redução de capital.
 
-6 - O disposto nos n.os 1 e 2 é aplicável, independentemente da percentagem de participação e do prazo em que esta tenha permanecido na sua titularidade, à parte dos rendimentos de participações sociais que, estando afetas às provisões técnicas das sociedades de seguros e das mútuas de seguros, não sejam, direta ou indiretamente, imputáveis aos tomadores de seguros e, bem assim, aos rendimentos das seguintes sociedades:
-
-a) Sociedades de desenvolvimento regional;
-
-b) Sociedades de investimento;
-
-c) Sociedades financeiras de corretagem.
+6 - O disposto nos n.os 1 e 2 é aplicável, independentemente da percentagem de participação e do prazo em que esta tenha permanecido na sua titularidade, à parte dos rendimentos de participações sociais que, estando afetas aos passivos de contratos de seguros e de contratos de investimento das sociedades de seguros e das mútuas de seguros, não sejam, direta ou indiretamente, imputáveis aos tomadores de seguros e, bem assim, aos rendimentos das seguintes sociedades:
 
 7 - Não obstante o disposto nos n.os 1 e 2, o regime aí consagrado é aplicável, nos termos descritos no número anterior, às agências gerais de seguradoras estrangeiras, bem como aos estabelecimentos estáveis de sociedades residentes noutro Estado membro da União Europeia e do Espaço Económico Europeu que sejam equiparáveis às referidas no número anterior.
 
@@ -47,6 +41,8 @@ b) Não obstante o disposto no n.º 2, sejam distribuídos por entidades não su
 13 - O disposto no n.º 1 não é aplicável aos lucros e reservas distribuídos quando exista uma construção ou série de construções que, tendo sido realizada com a finalidade principal ou uma das finalidades principais de obter uma vantagem fiscal que fruste o objeto e finalidade de eliminar a dupla tributação sobre tais rendimentos, não seja considerada genuína, tendo em conta todos os factos e circunstâncias relevantes.
 
 14 - Para efeitos do número anterior, considera-se que uma construção ou série de construções não é genuína na medida em que não seja realizada por razões económicas válidas e não reflita substância económica.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 82-A/2023 - Diário da República n.º 250/2023, 2º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-a-2023-835959021), em vigor a partir de 2023-12-30, produz efeitos a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 133.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
