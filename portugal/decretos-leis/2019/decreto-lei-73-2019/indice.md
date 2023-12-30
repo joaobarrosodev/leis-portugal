@@ -16,6 +16,8 @@
 
 ### Capítulo II — Estrutura orgânica e gestão
 
+[Artigo 6.º — Órgãos](artigo-0006.md)
+
 #### Secção I — Conselho de patronos
 
 [Artigo 7.º — Composição](artigo-0007.md)
@@ -79,3 +81,5 @@
 [Artigo 28.º — Contratação transitória de pessoal não docente](artigo-0028.md)
 
 [Artigo 29.º — Entrada em vigor](artigo-0029.md)
+
+[Assinatura](assinatura.md)
