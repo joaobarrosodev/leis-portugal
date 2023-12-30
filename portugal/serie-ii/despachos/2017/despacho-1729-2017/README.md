@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2017-02-23 | Despacho n.º 1729/2017 |
+| 2023-12-30 | Despacho n.º 7056/2020 e mais 1 ato |
