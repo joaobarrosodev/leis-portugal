@@ -18,6 +18,8 @@
 
 #### Secção I — Conselho de patronos
 
+[Artigo 6.º — Estrutura orgânica](artigo-0006.md)
+
 [Artigo 7.º — Composição](artigo-0007.md)
 
 [Artigo 8.º — Competências](artigo-0008.md)
@@ -81,3 +83,5 @@
 [Artigo 29.º — Contratação transitória de pessoal não docente](artigo-0029.md)
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
+
+[Assinatura](assinatura.md)
