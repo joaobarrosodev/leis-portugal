@@ -48,9 +48,47 @@
 
 [Artigo 18.º — Inspectores](artigo-0018.md)
 
+[Artigo 18.º-A — Licença de inspeção técnica de veículos](artigo-0018-a.md)
+
+[Artigo 18.º-B — Requisitos gerais de acesso à profissão de inspetor](artigo-0018-b.md)
+
+[Artigo 18.º-C — Idoneidade](artigo-0018-c.md)
+
+[Artigo 18.º-D — Requisitos especiais](artigo-0018-d.md)
+
+[Artigo 18.º-E — Formação e exames](artigo-0018-e.md)
+
+[Artigo 18.º-F — Validade e renovação](artigo-0018-f.md)
+
+[Artigo 18.º-G — Suspensão e cancelamento da licença de ITV](artigo-0018-g.md)
+
+[Artigo 18.º-H — Imparcialidade e independência dos inspetores no exercício da atividade](artigo-0018-h.md)
+
 [Artigo 19.º — Deveres dos inspectores](artigo-0019.md)
 
 [Artigo 20.º — Responsáveis pela actividade de inspecção de veículos](artigo-0020.md)
+
+[Artigo 20.º-A — Certificação de entidades formadoras](artigo-0020-a.md)
+
+[Artigo 20.º-B — Publicitação e registo das entidades formadoras](artigo-0020-b.md)
+
+[Artigo 20.º-C — Entidades formadoras provenientes de outros Estados-Membros](artigo-0020-c.md)
+
+[Artigo 20.º-D — Dispensa de verificação das condições de acesso](artigo-0020-d.md)
+
+[Artigo 20.º-E — Manutenção dos requisitos de certificação](artigo-0020-e.md)
+
+[Artigo 20.º-F — Falta superveniente dos requisitos de certificação](artigo-0020-f.md)
+
+[Artigo 20.º-G — Deveres das entidades formadoras](artigo-0020-g.md)
+
+[Artigo 20.º-H — Centros de formação](artigo-0020-h.md)
+
+[Artigo 20.º-I — Cursos de formação e comunicação de ações](artigo-0020-i.md)
+
+[Artigo 20.º-J — Desmaterialização de atos e procedimentos da formação](artigo-0020-j.md)
+
+[Artigo 20.º-K — Integração no Sistema Nacional de Qualificações e regulamentação](artigo-0020-k.md)
 
 ### Capítulo VI — Inspecção de veículos
 
@@ -63,6 +101,8 @@
 ### Capítulo VII — Fiscalização e regime contra-ordenacional
 
 [Artigo 24.º — Fiscalização](artigo-0024.md)
+
+[Artigo 24.º-A — Medidas administrativas aplicáveis às entidades formadoras](artigo-0024-a.md)
 
 [Artigo 25.º — Suspensão cautelar](artigo-0025.md)
 

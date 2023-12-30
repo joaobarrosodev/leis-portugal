@@ -10,6 +10,8 @@
 
 5 - Cada inspector só pode realizar diariamente, no seu período normal de trabalho, um número máximo de inspecções a definir pela portaria a que se refere a alínea b) do n.º 2 artigo 4.º
 
-6 - As condições de acesso, de formação e de avaliação dos inspectores e emissão de certificado de inspector são as definidas no Decreto-Lei n.º 258/2003, de 21 de Outubro.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 139-E/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-e-2023-835994081), em vigor a partir de 2023-12-30, produz efeitos a partir de 2024-01-28
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 26/2013 - Diário da República n.º 35/2013, Série I de 2013-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2013-258531), em vigor a partir de 2013-02-24
