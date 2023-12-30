@@ -152,7 +152,7 @@
 
 [Artigo 57.º — Remuneração base](artigo-0057.md)
 
-[Artigo 58.º — Suplemento de risco](artigo-0058.md)
+[Artigo 58.º — Suplemento remuneratório do pessoal dirigente](artigo-0058.md)
 
 [Artigo 59.º — Despesas de representação](artigo-0059.md)
 
