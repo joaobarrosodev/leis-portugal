@@ -74,4 +74,4 @@ b) Têm direito a ajudas de custo e de deslocação, nos termos previstos nas di
 
 20 - Estabelecer que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
 
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 34-B/2023 - Diário da República n.º 78/2023, 1º Suplemento, Série I de 2023-04-20](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/34-b-2023-212137683), em vigor a partir de 2023-04-21
+> Nota: [Artigo 2.º, Decreto-Lei n.º 139-A/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-a-2023-835994077) O Decreto-Lei n.º 139-A/2023, de 29 de dezembro determina, com efeitos a partir de 31 de dezembro de 2023, a extinção da Estrutura de Missão Portugal Digital. Sucedem-lhe nas atribuições e competências, a Agência para a Modernização Administrativa, I. P.

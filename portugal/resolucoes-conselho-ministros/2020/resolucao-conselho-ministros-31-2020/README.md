@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2020-04-21 | Resolução do Conselho de Ministros n.º 31/2020 |
 | 2023-04-21 | Resolução do Conselho de Ministros n.º 34-B/2023 |
+| 2023-12-30 | Decreto-Lei n.º 139-A/2023 |
