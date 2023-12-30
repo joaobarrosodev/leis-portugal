@@ -1,0 +1,3 @@
+###### Artigo 37.º — Resolução de diferendos entre autoridades competentes de diferentes Estados-Membros
+
+As autoridades competentes podem remeter a situação para a EBA caso um pedido de cooperação, nomeadamente de troca de informações, tenha sido rejeitado ou não lhe tenha sido dado seguimento num prazo razoável, e requerer a assistência da EBA nos termos do artigo 19.º do Regulamento (UE) n.º 1093/2010. Nesses casos, a EBA pode agir no exercício das competências que aquele artigo lhe confere, e qualquer decisão vinculativa tomada pela EBA nos termos do mesmo artigo é vinculativa para as autoridades competentes em questão, independentemente de estas serem ou não membros da EBA.

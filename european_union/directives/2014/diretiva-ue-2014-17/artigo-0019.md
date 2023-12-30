@@ -1,0 +1,5 @@
+###### Artigo 19.º — Avaliação dos imóveis
+
+1. Os Estados-Membros asseguram o desenvolvimento no seu território de normas fidedignas para a avaliação de imóveis de habitação para efeitos de crédito hipotecário. Os Estados-Membros exigem que os mutuantes assegurem a utilização dessas normas quando procedam à avaliação de imóveis ou tomem todas as medidas razoáveis para assegurar que essas normas sejam aplicadas quando a avaliação for efetuada por um terceiro. Caso as autoridades nacionais sejam responsáveis pela regulamentação dos avaliadores independentes que efetuam avaliações de imóveis, devem assegurar que os mesmos cumpram as regras nacionais em vigor.
+
+2. Os Estados-Membros asseguram que os avaliadores internos e externos que efetuam avaliações de imóveis tenham competência profissional e sejam suficientemente independentes em relação ao processo de negociação e contratação do crédito, a fim de poderem elaborar avaliações imparciais e objetivas, as quais devem ser documentadas num suporte duradouro e das quais os mutuantes devem conservar registo.

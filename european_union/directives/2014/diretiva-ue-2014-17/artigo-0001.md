@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+A presente diretiva estabelece um quadro comum aplicável a determinados aspetos das disposições legais, regulamentares e administrativas dos Estados-Membros em matéria de contratos de crédito aos consumidores garantido por hipoteca ou outro direito para imóveis de habitação, incluindo a obrigação de efetuar uma avaliação de solvabilidade antes da concessão de um crédito, como base para o desenvolvimento de normas eficazes de celebração de contratos para imóveis de habitação nos Estados-Membros, e a determinados requisitos prudenciais e de supervisão, incluindo para o estabelecimento e supervisão de intermediários de crédito, de representantes nomeados e de instituições que não sejam instituições de crédito.
