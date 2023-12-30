@@ -8,7 +8,7 @@
 
 4. Os termos da cooperação estabelecidos ao abrigo do artigo 7.º, n.º 4, incluem as incumbências dos responsáveis pelo tratamento no que respeita ao cumprimento das respetivas obrigações em matéria de proteção de dados.
 
-5. O administrador central e os Estados-Membros asseguram que o Registo da União [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) —————**◄** armazenam e tratam apenas as informações relativas a contas, titulares de contas e representantes de contas estabelecidas no quadro III-I do anexo III, nos quadros VI-I e VI-II do anexo VI, no quadro VII-I do anexo VII e no quadro VIII-I do anexo VIII. As outras informações a fornecer nos termos do presente regulamento são armazenadas e tratadas fora do Registo da União [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) —————**◄**.
+5. O administrador central e os Estados-Membros asseguram que o Registo da União [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) —————**◄**armazena e trata apenas as informações relativas a contas, titulares de contas e representantes de contas estabelecidas no quadro III-I do anexo III, nos quadros VI-I e VI-II do anexo VI, no quadro VII-I do anexo VII e no quadro VIII-I do anexo VIII. As outras informações a fornecer nos termos do presente regulamento são armazenadas e tratadas fora do Registo da União [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) —————**◄**.
 
 6. Os administradores nacionais asseguram que as informações exigidas ao abrigo do presente regulamento, mas não armazenadas no Registo da União [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) —————**◄**, são tratadas em conformidade com as disposições aplicáveis da legislação nacional e da União.
 

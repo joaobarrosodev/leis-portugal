@@ -1,4 +1,4 @@
-### Informações a apresentar para a abertura de uma conta de depósito de operador
+### Informações a apresentar para a abertura de uma conta de depósito de instalação fixa
 
 1. As informações indicadas no quadro III-I do anexo III.
 
@@ -26,9 +26,9 @@ f) Cópia do relatório anual ou das demonstrações financeiras auditadas mais 
 
 |  | A | B | C | D | E | F |
 | --- | --- | --- | --- | --- | --- | --- |
-| N.º | Dado da conta | Obrigatório ou facultativo? | Tipo de preenchimento | Pode ser atualizado? | A atualização requer aprovação pelo administrador? | [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) Apresentado no sítio Web público?**◄** |
+| **N.º** | Dado da conta | Obrigatório ou Facultativo? | Tipo de preenchimento | Pode ser atualizado? | A atualização requer aprovação pelo administrador? | Apresentado no sítio Web público? |
 | 1 | Identificador do título de emissão | O | Texto livre | Sim | Sim | Sim |
-| 2 | Data de entrada em vigor do título | O | Texto livre | Sim | - | Sim |
+| 2 | Data de entrada em vigor do título | O | Texto livre | Sim | — | Sim |
 | 3 | Nome da instalação | O | Texto livre | Sim | Sim | Sim |
 | 4 | Tipo de atividade da instalação | O | Opção | Sim | Sim | Sim |
 | 5 | Endereço da instalação — país | O | Predefinido | Sim | Sim | Sim |
@@ -40,13 +40,10 @@ f) Cópia do relatório anual ou das demonstrações financeiras auditadas mais 
 | 11 | Telefone principal da instalação | O | Texto livre | Sim | Não | Não |
 | 12 | Telefone secundário da instalação | O | Texto livre | Sim | Não | Não |
 | 13 | Endereço de correio eletrónico da instalação | O | Texto livre | Sim | Não | Não |
-| 14 | Nome da empresa-mãe | O quando atribuído | Texto livre | Sim | Não | Sim |
-| 15 | Nome da empresa filial | O quando atribuído | Texto livre | Sim | Não | Sim |
-| 16 | Identificador do titular da conta da empresa-mãe (atribuído pelo Registo da União) | O quando atribuído | Predefinido | Sim | Não | Não |
-| 17 | Número de identificação no RETP europeu | O quando atribuído | Texto livre | Sim | Não | Sim |
-| 18 | Latitude | F | Texto livre | Sim | Não | Sim |
-| 19 | Longitude | F | Texto livre | Sim | Não | Sim |
-| 20 | Ano da primeira emissão | O | Texto livre |  |  | Sim |
+| 14 | Número de identificação no RETP europeu | O quando atribuído | Texto livre | Sim | Não | Sim |
+| 15 | Latitude | F | Texto livre | Sim | Não | Sim |
+| 16 | Longitude | F | Texto livre | Sim | Não | Sim |
+| 17 | Ano da primeira emissão | O | Texto livre |  |  | Sim |
 
 |  | A | B | C | D | E | F |
 | --- | --- | --- | --- | --- | --- | --- |

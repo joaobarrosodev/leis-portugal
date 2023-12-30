@@ -8,8 +8,10 @@
 
 4. Não podem ser iniciados processos com origem em contas encerradas. Uma conta encerrada não pode ser reaberta e não pode adquirir unidades.
 
-5. Após a exclusão de uma instalação do CELE ao abrigo do artigo 27.º ou 27.º-A da Diretiva 2003/87/CE, o administrador nacional atribui o estado «excluída» à respetiva conta de depósito de operador enquanto durar a exclusão.
+5. Após a exclusão de uma instalação do CELE ao abrigo do artigo 27.º ou 27.°-A da Diretiva 2003/87/CE, o administrador nacional atribui o estado «excluída” à respetiva conta de depósito de instalação fixa enquanto durar a exclusão.
 
 6. Após a notificação pela autoridade competente de que os voos de um operador de aeronave já não estão incluídos no CELE em conformidade com o estabelecido no anexo I da Diretiva 2003/87/CE, o administrador nacional atribui o estado «excluída» à respetiva conta de depósito de operador de aeronave, depois de informar previamente o operador de aeronave em causa e até que a autoridade competente o notifique de que os voos do operador de aeronave estão novamente incluídos no CELE.
 
-7. Não podem ser iniciados processos com origem em contas excluídas, com exceção dos especificados nos artigos 22.º e 57.º e dos especificados nos artigos 31.º e 56 °Correspondentes ao período em que a conta não tinha o estado «excluída».
+6-A. Caso uma entidade regulamentada esteja isenta da obrigação de devolver licenças de emissão ao abrigo do artigo 30.º-E, n.º 3, da Diretiva 2003/87/CE, o administrador nacional atribui o estado «excluída” à respetiva conta de depósito de entidade regulamentada enquanto durar a isenção.
+
+7. Não podem ser iniciados processos com origem em contas excluídas, com exceção dos especificados nos [**►M3**](http://publications.europa.eu/resource/celex/32023R2904) no artigo 22.º, no artigo 48.º, n.º 4, no artigo 50.º, n.^os^ 6 e 8, no artigo 55.º, n.^os^ 2 e 3, e no artigo 57.º **◄** °Correspondentes ao período em que a conta não tinha o estado «excluída».

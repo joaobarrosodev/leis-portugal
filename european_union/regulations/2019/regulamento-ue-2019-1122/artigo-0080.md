@@ -24,9 +24,9 @@ f) As autoridades competentes a que se refere o artigo 67.º da Diretiva (UE) n.
 
 g) As autoridades competentes a que se refere o artigo 22.º do Regulamento (UE) n.º 596/2014;
 
-h) A Autoridade Europeia dos Valores Mobiliários e dos Mercados criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/011ebc6d-5ca3-11ee-9220-01aa75ed71a1.0019.02/DOC_1#E0006));
+h) A Autoridade Europeia dos Valores Mobiliários e dos Mercados criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/4ef59348-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_2#E0010));
 
-i) A Agência de Cooperação dos Reguladores da Energia criada pelo Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/011ebc6d-5ca3-11ee-9220-01aa75ed71a1.0019.02/DOC_1#E0007));
+i) A Agência de Cooperação dos Reguladores da Energia criada pelo Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/4ef59348-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_2#E0011));
 
 j) As autoridades de supervisão nacionais competentes;
 
@@ -44,11 +44,13 @@ As informações confidenciais recebidas, trocadas ou transmitidas ao abrigo do 
 
 O presente artigo não impede o administrador central e os administradores nacionais de trocarem ou transmitirem, nos termos do direito nacional, informações confidenciais que não tenham sido recebidas do administrador central ou de um administrador nacional de outro Estado-Membro.
 
+4-A. As autoridades competentes a que se refere o artigo 22.º do Regulamento (UE) n.º 596/2014 recebem, mediante pedido apresentado ao administrador central, dados armazenados no Registo da União a intervalos regulares determinados em consulta com o administrador central, se e enquanto tais pedidos forem justificados e necessários para os fins referidos no n.º 4, primeiro parágrafo.
+
 5. Uma entidade que receba dados em conformidade com o n.º 4 garante que os dados recebidos apenas são utilizados para os fins declarados no pedido apresentado em conformidade com o n.º 4 e que não serão deliberada ou acidentalmente divulgados a pessoas não envolvidas na utilização desses dados para os fins previstos. A presente disposição em nada impede as referidas entidades de colocar os dados à disposição de outros organismos enumerados no n.º 3, se tal for necessário para os fins declarados no pedido apresentado ao abrigo do n.º 4.
 
 6. As entidades que tenham recebido dados nas condições acima descritas partilham com o administrador central, se considerarem necessário, as suas conclusões gerais sobre as implicações jurídicas ou técnicas das transações que envolvam licenças de emissão, incluindo considerações gerais que permitam compreender melhor as implicações jurídicas dos processos analisados e contribuir para a evolução das políticas, sem fazer referência a dados de contas ou transações individuais.
 
-7. A Europol obtém acesso permanente, só de leitura, aos dados armazenados no Registo da União [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) —————**◄** para efeitos do artigo 18.º do Regulamento (UE) 2016/794 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/011ebc6d-5ca3-11ee-9220-01aa75ed71a1.0019.02/DOC_1#E0008)). A Europol mantém a Comissão informada da utilização que fizer dos dados.
+7. A Europol obtém acesso permanente, só de leitura, aos dados armazenados no Registo da União [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) —————**◄** para efeitos do artigo 18.º do Regulamento (UE) 2016/794 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/4ef59348-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_2#E0012)). A Europol mantém a Comissão informada da utilização que fizer dos dados.
 
 8. Os administradores nacionais disponibilizam, por meios protegidos, a todos os outros administradores nacionais e ao administrador central, o nome, a nacionalidade e a data e local de nascimento das pessoas a quem tenham recusado a abertura de uma conta em conformidade com o artigo 19.º, n.º 2, alíneas a), b) e c), ou cuja nomeação como representante autorizado tenham recusado em conformidade com o artigo 21.º, n.º 5, alíneas a) e b), bem como o nome, a nacionalidade e a data de nascimento dos titulares e dos representantes autorizados das contas às quais tenha sido suspenso o acesso em conformidade com o artigo 30.º, n.º 1, alínea c), n.º 2, alínea a), n.º 3, alíneas a) e b), e n.º 4, ou das contas que tenham sido encerradas em conformidade com o artigo 28.º. Os administradores nacionais asseguram que as informações são atualizadas e deixam de ser partilhadas quando os motivos que dão origem à partilha deixarem de se verificar. As informações não podem ser partilhadas durante mais de cinco anos.
 
@@ -60,6 +62,6 @@ As pessoas em causa podem solicitar ao administrador nacional responsável pela 
 
 9. Os administradores nacionais podem decidir notificar as autoridades nacionais responsáveis pela aplicação da lei e as autoridades fiscais de todas as transações que envolvam um número de unidades superior a um número determinado pelo administrador nacional, bem como de qualquer conta que, num dado período, esteja envolvida num número de transações superior a um número determinado pelo administrador nacional.
 
-10. [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) —————**◄** o Registo da União não podem exigir aos titulares de contas que apresentem informações relativas a preços de licenças de emissão.
+10. [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) —————**◄** O Registo da União não pode exigir aos titulares de contas que apresentem informações relativas a preços de licenças de emissão.
 
 11. O supervisor de leilões designado nos termos do artigo 24.º do Regulamento (UE) n.º 1031/2010 tem acesso a todas as informações relativas à conta de garantia de entrega mediante leilão mantida no Registo da União.

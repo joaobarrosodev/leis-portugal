@@ -1,10 +1,12 @@
 ###### Artigo 56.º — Devolução de licenças
 
-1. Um operador ou um operador de aeronave procede à devolução de licenças de emissão propondo ao Registo da União:
+1.
 
-a) A transferência de um determinado número de licenças de emissão da sua conta de depósito de operador ou conta de depósito de operador de aeronave para a conta de supressão da União;
+[**►M3**](http://publications.europa.eu/resource/celex/32023R2904) Um operador procede à devolução de licenças de emissão propondo ao Registo da União:**◄**
 
-b) O registo do número e tipo de licenças de emissão transferidas como licenças devolvidas para cobrir as emissões da instalação do operador ou as emissões do operador de aeronave no período em curso.
+a) A transferência de um determinado número de licenças de emissão da sua conta de operador para a conta de supressão da União;
+
+b) O registo do número e tipo de licenças de emissão transferidas como licenças devolvidas para cobrir as emissões do operador no período em curso.
 
 2. O administrador central assegura que o Registo da União impede propostas de execução de devolução de licenças de emissão que não devam ser tidas em conta para efeitos do cálculo do valor do estado de conformidade nos termos do artigo 33.º, n.º 1.
 
