@@ -1,10 +1,12 @@
 ###### Artigo 13.º — Armazenamento de modelos biométricos no serviço partilhado de correspondências biométricas
 
-1. O serviço partilhado BMS armazena os modelos biométricos, que obtém dos seguintes dados biométricos:
+1.
+
+O serviço partilhado BMS armazena os modelos biométricos, que obtém dos seguintes dados biométricos:
 
 a) Os dados referidos no artigo 20.º, n.º 3, alíneas w) e y), à exceção dos dados relativos a impressões palmares, do Regulamento (UE) 2018/1862;
 
-b) Os dados referidos no artigo 5.º, n.º 1, alínea b) e no n.º 2 do Regulamento (UE) 2019/816.
+b) Os dados referidos no artigo 5.º, n.º 1, alínea b) e no n.º 3 do Regulamento (UE) 2019/816.
 
 Os modelos biométricos são armazenados no serviço partilhado BMS, separados de forma lógica de acordo com o sistema de informação de onde provêm os dados.
 

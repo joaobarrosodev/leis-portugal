@@ -14,6 +14,10 @@ O ESP só pode consultar as bases de dados da Interpol se as disposições técn
 
 A Comissão fixa a data a que se refere o primeiro parágrafo, que não pode ser posterior a 30 dias após da data de adoção do ato de execução.
 
+1-A.
+
+Sem prejuízo do disposto no n.º 1 do presente artigo, o portal europeu de pesquisa entra em funcionamento, apenas para fins do tratamento automatizado nos termos dos artigos 9.º-A e 22.º-B do Regulamento (CE) n.º 767/2008, a partir da data de entrada em funcionamento do VIS nos termos do artigo 11.º do Regulamento (UE) 2021/1134 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/74434c03-c0f2-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0016)).
+
 1-B. Sem prejuízo do disposto no n.º 1 do presente artigo, o ESP apenas entra em funcionamento, para efeitos das verificações automatizadas nos termos do artigo 20.º, do artigo 23.º, do artigo 24.º, n.º 6, alínea c), subalínea ii), do artigo 41.º e do artigo 54.º, n.º 1, alínea b), do Regulamento (UE) 2018/1240, depois de se encontrarem preenchidas as condições estabelecidas no artigo 88.º desse regulamento.
 
 2.
