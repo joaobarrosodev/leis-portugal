@@ -6,7 +6,7 @@ A Diretiva 2003/87/CE é alterada do seguinte modo:
 
 a) O n.º 1 passa a ter a seguinte redação:
 
-«1. A partir de 2019, os Estados-Membros procedem à venda em leilão de todas as licenças de emissão que não sejam atribuídas a título gratuito nos termos dos artigos 10.º-A e 10.º-C nem sejam inseridas na reserva de estabilização do mercado criada pela Decisão (UE) 2015/1814 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/f2f5de8b-ee7f-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0001)).
+«1. A partir de 2019, os Estados-Membros procedem à venda em leilão de todas as licenças de emissão que não sejam atribuídas a título gratuito nos termos dos artigos 10.º-A e 10.º-C nem sejam inseridas na reserva de estabilização do mercado criada pela Decisão (UE) 2015/1814 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/478f05ef-a5d0-11ee-b164-01aa75ed71a1.0019.03/DOC_1#E0001)).
 
 b) Após o n.º 1, é inserido o seguinte número:
 

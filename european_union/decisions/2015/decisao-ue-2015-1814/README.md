@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-10-09 | Decisão (UE) 2015/1814 do Parlamento Europeu e do Conselho, de 6 de outubro de 2015 |
 | 2018-04-08 | DIRETIVA (UE) 2018/410 |
 | 2023-05-15 | DECISÃO (UE) 2023/852 |
+| 2024-01-01 | DIRETIVA (UE) 2023/959 |
