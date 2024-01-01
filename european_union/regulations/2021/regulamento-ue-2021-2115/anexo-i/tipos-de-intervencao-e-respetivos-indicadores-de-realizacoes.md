@@ -1,6 +1,6 @@
-### Tipos de intervenção e respetivos indicadores de realizações ([^22^](http://publications.europa.eu/resource/cellar/65c1d4b1-0a05-11ee-b12e-01aa75ed71a1.0020.02/DOC_1#E0025))
+### Tipos de intervenção e respetivos indicadores de realizações ([^22^](http://publications.europa.eu/resource/cellar/ff8fed8d-0192-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0025))
 
-| Tipos de intervenção | Indicadores de realizações [(^1^)](http://publications.europa.eu/resource/cellar/65c1d4b1-0a05-11ee-b12e-01aa75ed71a1.0020.02/DOC_1#E0026) |
+| Tipos de intervenção | Indicadores de realizações [(^1^)](http://publications.europa.eu/resource/cellar/ff8fed8d-0192-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0026) |
 | --- | --- |
 | Cooperação (artigo 77.º) | O.1 Número de projetos de grupos operacionais da Parceria Europeia de Inovação (PEI) |
 | Intercâmbio de conhecimentos e divulgação de informação (artigo 78.º) | O.2 Número de ações ou unidades de aconselhamento para prestar apoio à inovação na preparação ou execução de projetos de grupos operacionais da Parceria Europeia de Inovação (PEI) |

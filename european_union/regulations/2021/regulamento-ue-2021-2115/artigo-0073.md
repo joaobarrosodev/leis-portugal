@@ -22,7 +22,7 @@ i) restauração do potencial agrícola ou florestal na sequência de catástrof
 
 ii) proteção dos animais contra os grandes predadores ou utilização de animais na silvicultura em vez de máquinas,
 
-iii) criação de raças ameaçadas, tal como definidas no artigo 2.º, ponto 24, do Regulamento (UE) 2016/1012 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/65c1d4b1-0a05-11ee-b12e-01aa75ed71a1.0020.02/DOC_1#E0012)), no âmbito dos compromissos referidos no artigo 70.º, ou
+iii) criação de raças ameaçadas, tal como definidas no artigo 2.º, ponto 24, do Regulamento (UE) 2016/1012 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/ff8fed8d-0192-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0012)), no âmbito dos compromissos referidos no artigo 70.º, ou
 
 iv) preservação de variedades vegetais ameaçadas de erosão genética, no âmbito dos compromissos referidos no artigo70.º;
 
