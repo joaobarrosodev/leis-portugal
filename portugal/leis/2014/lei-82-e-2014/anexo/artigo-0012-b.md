@@ -12,7 +12,7 @@ b) Em anos seguidos ou interpolados, desde que a idade máxima do sujeito passiv
 
 4 - O disposto no n.º 1 determina o englobamento dos rendimentos isentos, para efeitos do disposto no n.º 4 do artigo 22.º
 
-5 - A isenção a que se refere o n.º 1 é de 50 % no primeiro ano, 40 % no segundo ano, 30 % no terceiro e no quarto ano e de 20 % no último ano, com os limites de 12,5 vezes o valor do IAS, 10 vezes o valor do IAS, 7,5 vezes o valor do IAS e 5 vezes o valor do IAS, respetivamente.
+5 - A isenção a que se refere o n.º 1 é de 100 % no primeiro ano, 75 % no segundo ano, 50 % no terceiro e quarto anos e 25 % no último ano, com os limites de 40 vezes o valor do IAS, 30 vezes o valor do IAS, 20 vezes o valor do IAS e 10 vezes o valor do IAS, respetivamente.
 
 6 - A isenção prevista nos números anteriores só pode ser utilizada uma vez pelo mesmo sujeito passivo.
 
@@ -21,6 +21,8 @@ b) Em anos seguidos ou interpolados, desde que a idade máxima do sujeito passiv
 8 - A Autoridade Tributária e Aduaneira disponibiliza, na declaração automática de rendimentos a que se refere o artigo 58.º-A ou através de pré-preenchimento da declaração de rendimentos a que se refere o artigo 57.º, aos sujeitos passivos que, de acordo com a informação recebida ao abrigo do número anterior, preencham os requisitos para o efeito, informação de que podem beneficiar da isenção prevista no presente artigo.
 
 > Nota: [Artigo 280.º, Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662) determina que o disposto no presente artigo aplica-se apenas aos sujeitos passivos cujo primeiro ano de obtenção de rendimentos, após a conclusão de um ciclo de estudos, seja o ano de 2022 ou posterior.
+
+> Alterado pelo/a Artigo 230.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 218.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 

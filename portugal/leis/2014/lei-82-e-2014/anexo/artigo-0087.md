@@ -16,4 +16,16 @@
 
 8 - As deduções previstas nos n.os 1, 6 e 7 são cumulativas.
 
+9 - Aos sujeitos passivos que tenham beneficiado da dedução à coleta prevista no n.º 1 durante pelo menos cinco anos e que, em resultado de processo de revisão ou reavaliação de incapacidade, deixem de reunir os requisitos estabelecidos no n.º 5, desde que mantendo uma incapacidade igual ou superior a 20 %, é aplicável a seguinte dedução à coleta:
+
+a) 2 IAS no ano subsequente ao processo de revisão ou reavaliação de incapacidade que resulte na atribuição de grau de incapacidade inferior a 60 %;
+
+b) 1,5 IAS no segundo ano subsequente ao processo de revisão ou reavaliação de incapacidade que resulte na atribuição de grau de incapacidade inferior a 60 %;
+
+c) 1 IAS no terceiro ano subsequente ao processo de revisão ou reavaliação de incapacidade que resulte na atribuição de grau de incapacidade inferior a 60 %;
+
+d) 0,5 IAS no quarto ano subsequente ao processo de revisão ou reavaliação de incapacidade que resulte na atribuição de grau de incapacidade inferior a 60 %.
+
+> Alterado pelo/a Artigo 230.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 129.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31

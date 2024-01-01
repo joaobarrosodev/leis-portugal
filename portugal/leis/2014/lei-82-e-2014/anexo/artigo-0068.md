@@ -2,9 +2,23 @@
 
 1 - As taxas do imposto são as constantes da tabela seguinte:
 
-(ver documento original)
+| Rendimento coletável (euro) | Taxas (percentagem) |  |
+| --- | --- | --- |
+| Normal (A) | Média (B) |  |
+|  |  |  |
+| Até 7 703... | 13,25 | 13,250 |
+| De mais de 7 703 até 11 623... | 18,00 | 14,852 |
+| De mais de 11 623 até 16 472... | 23,00 | 17,251 |
+| De mais de 16 472 até 21 321... | 26,00 | 19,240 |
+| De mais de 21 321 até 27 146... | 32,75 | 22,139 |
+| De mais de 27 146 até 39 791... | 37,00 | 26,862 |
+| De mais de 39 791 até 51 997... | 43,50 | 30,768 |
+| De mais de 51 997 até 81 199... | 45,00 | 35,886 |
+| Superior a 81 199... | 48,00 | - |
 
-2 - O quantitativo do rendimento coletável, quando superior a 7479 (euro), é dividido em duas partes, nos seguintes termos: uma, igual ao limite do maior dos escalões que nele couber, à qual se aplica a taxa da coluna B correspondente a esse escalão; outra, igual ao excedente, a que se aplica a taxa da coluna A respeitante ao escalão imediatamente superior.
+2 - O quantitativo do rendimento coletável, quando superior a 7703 (euro), é dividido em duas partes, nos seguintes termos: uma, igual ao limite do maior dos escalões que nele couber, à qual se aplica a taxa da coluna B correspondente a esse escalão; outra, igual ao excedente, a que se aplica a taxa da coluna A respeitante ao escalão imediatamente superior.
+
+> Alterado pelo/a Artigo 230.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 218.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 

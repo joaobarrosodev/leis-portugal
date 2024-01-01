@@ -8,7 +8,7 @@ b) 25 %, tratando-se de rendimentos decorrentes das atividades profissionais esp
 
 c) 11,5 %, tratando-se de rendimentos da categoria B referidos na alínea b) do n.º 1 e nas alíneas g) e i) do n.º 2 do artigo 3.º, não compreendidos na alínea anterior;
 
-d) 20 %, tratando-se de rendimentos da categoria B auferidos em atividades de elevado valor acrescentado, com carácter científico, artístico ou técnico, definidas em portaria do membro do Governo responsável pela área das finanças, por residentes não habituais em território português;
+d) 20 %, tratando-se de rendimentos da categoria B auferidos por sujeitos passivos abrangidos pelo artigo 58.º-A do Estatuto dos Benefícios Fiscais;
 
 e) 25 %, tratando-se de rendimentos da categoria F.
 
@@ -41,6 +41,8 @@ c) Às entidades gestoras de plataformas de financiamento colaborativo que pague
 12 - As sociedades gestoras de património residentes em território português com conta aberta nos termos do n.º 1 do artigo 5.º do Decreto-Lei n.º 163/94, de 4 de junho, alterado pelos Decretos-Leis n.os 17/97, de 21 de janeiro, e 99/98, de 21 de abril, junto de entidades registadoras ou depositárias, estão obrigadas ao cumprimento das obrigações previstas no presente Código para as entidades registadoras ou depositárias, designadamente as de retenção na fonte, de pagamento e declarativas.
 
 13 - Sempre que os rendimentos decorrentes do arrendamento se enquadrem na categoria B, o locador deve comunicar esse facto ao locatário.
+
+> Alterado pelo/a Artigo 230.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 218.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 

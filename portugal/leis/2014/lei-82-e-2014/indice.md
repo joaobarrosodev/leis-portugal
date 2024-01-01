@@ -298,6 +298,8 @@
 
 [Artigo 78.º-G — Declaração de despesas e encargos](anexo/artigo-0078-g.md)
 
+[Artigo 78.º-H — Dedução de encargos com retribuição pela prestação de trabalho doméstico](anexo/artigo-0078-h.md)
+
 [Artigo 79.º — Deduções dos sujeitos passivos, descendentes e ascendentes](anexo/artigo-0079.md)
 
 [Artigo 80.º — Crédito de imposto por dupla tributação económica](anexo/artigo-0080.md)
@@ -488,6 +490,6 @@
 
 [Artigo 151.º — Classificação das atividades](anexo/artigo-0151.md)
 
-[Artigo 152.º — Consignação a favor de instituições culturais com estatuto de utilidade pública](anexo/artigo-0152.md)
+[Artigo 152.º — Consignação a favor de instituições com estatuto de utilidade pública](anexo/artigo-0152.md)
 
 [Artigo 153.º — Consignações em sede de IRS](anexo/artigo-0153.md)

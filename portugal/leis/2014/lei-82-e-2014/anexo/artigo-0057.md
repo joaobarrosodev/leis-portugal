@@ -1,6 +1,6 @@
 ###### Artigo 57.º — Declaração de rendimentos
 
-1 - Os sujeitos passivos devem apresentar, anualmente, uma declaração de modelo oficial, relativa aos rendimentos do ano anterior e a outros elementos informativos relevantes para a sua concreta situação tributária, nomeadamente para os efeitos do artigo 89.º-A da lei geral tributária, devendo ser-lhe juntos, fazendo dela parte integrante os anexos e outros documentos que para o efeito sejam mencionados no referido modelo.
+1 - Os sujeitos passivos devem apresentar, anualmente, uma declaração de modelo oficial, relativa a todas as fontes de rendimentos do ano anterior e a outros elementos informativos relevantes para a sua concreta situação tributária, nomeadamente para os efeitos do artigo 89.º-A da Lei Geral Tributária, devendo ser-lhe juntos, fazendo dela parte integrante, os anexos e outros documentos que para o efeito sejam mencionados no referido modelo.
 
 2 - Sem prejuízo do disposto no artigo 63.º, no caso de falecimento do sujeito passivo, incumbe ao administrador da herança apresentar a declaração de rendimentos em nome daquele, relativa aos rendimentos correspondentes ao período decorrido de 1 de janeiro até à data do óbito.
 
@@ -15,6 +15,10 @@ b) Comprovar, quando solicitado, a afetação do imóvel à sua habitação perm
 5 - Sempre que as declarações não forem consideradas claras ou nelas se verifiquem faltas ou omissões, a Autoridade Tributária e Aduaneira notifica os sujeitos passivos ou os seus representantes para, por escrito, e no prazo que lhes for fixado, não inferior a 5 nem a superior a 15 dias, prestarem os esclarecimentos indispensáveis.
 
 6 - Sempre que, no mesmo ano, o sujeito passivo tenha, em Portugal, dois estatutos de residência, deve proceder à entrega de uma declaração de rendimentos relativa a cada um deles, sem prejuízo da possibilidade de dispensa, nos termos gerais.
+
+7 - Para efeitos do n.º 1, são obrigatoriamente reportados, designadamente, os rendimentos sujeitos a taxas liberatórias não englobados e os rendimentos não sujeitos a IRS, quando superiores a 500 (euro), bem como os ativos detidos em países, territórios ou regiões com regime fiscal claramente mais favorável.
+
+> Alterado pelo/a Artigo 230.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
 

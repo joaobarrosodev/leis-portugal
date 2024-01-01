@@ -6,7 +6,7 @@ a) (euro) 4 104;
 
 b) As indemnizações pagas pelo trabalhador à sua entidade patronal por rescisão unilateral do contrato individual de trabalho sem aviso prévio em resultado de sentença judicial ou de acordo judicialmente homologado ou, nos restantes casos, a indemnização de valor não superior à remuneração de base correspondente ao aviso prévio;
 
-c) As quotizações sindicais, na parte em que não constituam contrapartida de benefícios de saúde, educação, apoio à terceira idade, habitação, seguros ou segurança social e desde que não excedam, em relação a cada sujeito passivo, 1 % do rendimento bruto desta categoria, sendo acrescidas de 50 %.
+c) As quotizações sindicais, na parte em que não constituam contrapartida de benefícios de saúde, educação, apoio à terceira idade, habitação, seguros ou segurança social e desde que não excedam, em relação a cada sujeito passivo, 1 % do rendimento bruto desta categoria, sendo acrescidas de 100 %.
 
 2 - Se, porém, as contribuições obrigatórias para regimes de proteção social e para subsistemas legais de saúde excederem o limite fixado na alínea a) do número anterior, aquela dedução é pelo montante total dessas contribuições.
 
@@ -17,3 +17,5 @@ c) As quotizações sindicais, na parte em que não constituam contrapartida de 
 5 - (Revogado.)
 
 6 - (Revogado.)
+
+> Alterado pelo/a Artigo 230.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
