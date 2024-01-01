@@ -48,4 +48,6 @@ b) 15 % no caso de, por cada mês, o valor médio diário seja inferior ao valor
 
 10 - O disposto no número anterior não é aplicável aos suplementos de missão previstos no artigo 3.º do Decreto-Lei n.º 233/96, de 7 de Dezembro, e no artigo 7.º do Decreto-Lei n.º 238/96, de 13 de Dezembro, os quais estão sujeitos, enquanto suplementos, a outras medidas de redução previstas em lei, considerando-se, para este efeito, suspenso o disposto no n.º 2.º das referidas disposições legais.
 
+> Revogado pelo/a Artigo 317.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 42.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
