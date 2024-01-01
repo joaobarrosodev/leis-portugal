@@ -28,6 +28,8 @@ h) Greves;
 
 i) Prestadores de serviços.
 
-3 - Sem prejuízo do disposto no número seguinte, o conteúdo, a estrutura, a fixação dos prazos e da periodicidade de registo e atualização da informação prevista nos números anteriores são aprovados por portaria dos membros do Governo responsáveis pelas áreas das finanças, da administração pública, das autarquias locais, do trabalho, solidariedade e segurança social e da saúde.
+3 - O conteúdo, a estrutura, a fixação dos prazos e da periodicidade de registo e atualização da informação prevista nos números anteriores são aprovados por portaria dos membros do Governo responsáveis pelas áreas das finanças, da Administração Pública, das autarquias locais, do trabalho, solidariedade e segurança social e da saúde.
 
-4 - A informação prevista nas alíneas b) e i) do n.º 2 é atualizada semestralmente, reportada a 30 de junho e a 31 de dezembro, e a prevista nas alíneas c) e d) é atualizada mensalmente.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 307.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
