@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-10-28 | Portaria n.º 229/2021 |
+| 2024-01-01 | Portaria n.º 434/2023 |

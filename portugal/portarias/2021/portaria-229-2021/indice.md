@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — (a que se refere o n.º 1 do artigo 1.º)
 
 ### Capítulo I — Atos Consulares
