@@ -7,3 +7,5 @@
 3 - O pagamento da contribuição deve ser efetuado até ao dia 15 do segundo mês seguinte ao trimestre do ano civil a que respeite a liquidação.
 
 4 - No caso da importação, quando os sujeitos passivos procedam à introdução no consumo são observadas as regras aplicáveis aos direitos aduaneiros, quer estes sejam ou não devidos, no que respeita aos prazos para a sua liquidação e cobrança, aos limiares mínimos de cobrança e aos prazos e fundamentos da cobrança a posteriori, do reembolso e da dispensa de pagamento.
+
+> Revogado pelo/a Artigo 317.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01

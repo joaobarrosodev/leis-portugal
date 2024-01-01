@@ -13,3 +13,5 @@ d) 3 % para a AT;
 e) 1 % para a Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território (IGAMAOT);
 
 f) 1 % para a Autoridade de Segurança Alimentar e Económica (ASAE).
+
+> Revogado pelo/a Artigo 317.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01

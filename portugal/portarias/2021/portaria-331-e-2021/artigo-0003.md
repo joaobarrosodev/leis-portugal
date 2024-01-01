@@ -16,4 +16,6 @@ e) 'Refeições prontas a consumir, no regime de pronto a comer e levar ou com e
 
 3 - Para efeitos da presente portaria, é ainda aplicável a definição de atividade de restauração constante do artigo 2.º do Decreto-Lei n.º 10/2015, de 16 de janeiro, na sua redação atual, que aprova o regime de acesso e de exercício de diversas atividades de comércio, serviços e restauração e estabelece o regime contraordenacional respetivo.
 
+> Revogado pelo/a Artigo 317.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 312-C/2022 - Diário da República n.º 251/2022, 1º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/312-c-2022-205509978), em vigor a partir de 2022-12-31

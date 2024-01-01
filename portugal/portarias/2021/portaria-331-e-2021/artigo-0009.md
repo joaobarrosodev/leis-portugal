@@ -23,3 +23,5 @@ d) Cumprir os demais procedimentos prescritos pela alfândega competente.
 7 - O incumprimento reiterado das obrigações previstas no n.º 3 constitui fundamento para a revogação do estatuto.
 
 8 - Excetuam-se da obrigação prevista no n.º 1 os importadores que procedam à introdução em livre prática e consumo de embalagens de utilização única.
+
+> Revogado pelo/a Artigo 317.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01

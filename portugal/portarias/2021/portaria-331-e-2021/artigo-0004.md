@@ -11,3 +11,5 @@ b) O número de unidades vendidas ou disponibilizadas;
 c) O valor cobrado a título de preço, incluindo a contribuição devida.
 
 3 - Não é aplicável ao n.º 1 o regime previsto no Decreto-Lei n.º 166/2013, de 27 de dezembro, que aprova o regime aplicável às práticas individuais restritivas do comércio, relativamente à venda com prejuízo.
+
+> Revogado pelo/a Artigo 317.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
