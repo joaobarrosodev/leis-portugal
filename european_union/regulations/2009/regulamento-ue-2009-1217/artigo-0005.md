@@ -1,15 +1,19 @@
 ###### Artigo 5.º
 
-1. O campo de observação referido no artigo 1.º, n.º 2, compreende as explorações agrícolas com uma dimensão económica igual ou superior a um limiar expresso em euros correspondente a um dos limites inferiores das classes de dimensão económica da tipologia da União relativa às explorações agrícolas definidas no artigo 5.º-B.
+1. O campo de observação compreende as explorações com uma dimensão económica igual ou superior a um limiar correspondente a um dos limites inferiores das classes de dimensão económica da tipologia da União relativa às explorações a que se refere o artigo 5.º-B.
 
-A Comissão adota, nos termos do artigo 19.º-A, atos delegados que estabelecem as regras de fixação do limiar referido no primeiro parágrafo do presente número.
+A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 19.º-A, que completem o presente regulamento com as regras de fixação do limiar previsto no primeiro parágrafo do presente número. Essas regras garantem que as explorações de menor dimensão económica estejam adequadamente representadas nos planos de seleção das explorações participantes estabelecidos pelos Estados-Membros em conformidade com o artigo 5.º-A.
 
-Com base nos dados recebidos dos Estados-Membros, a Comissão adota atos de execução que fixam o limiar referido no primeiro parágrafo. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 19.º-B, n.º 2.
+Com base nos dados e contribuições recebidos dos Estados-Membros, a Comissão adota atos de execução que fixam o limiar previsto no primeiro parágrafo do presente número. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 19.º-B, n.º 2.
 
-2. Para se qualificar como exploração contabilística, uma exploração agrícola deve:
+2.
 
-a) Ter uma dimensão económica igual ou superior a um limiar a determinar de acordo com o n.º 1;
+Para se qualificar como exploração participante, uma exploração deve:
 
-b) Ser explorada por uma pessoa que disponha de ou que queira e possa manter uma contabilidade agrícola e que aceite que os dados contabilísticos da sua exploração sejam postos à disposição da Comissão;
+a) Estar abrangida pelo campo de observação a que se refere o n.º 1;
 
-c) Ser representativa, em conjunto com as restantes explorações e a nível de cada circunscrição da RICA, do campo de observação.
+b) Ser representativa, em conjunto com as restantes explorações a nível de cada circunscrição da RISA, do campo de observação.
+
+3. Os Estados-Membros podem adotar regras nacionais para incentivar a participação nos inquéritos.
+
+Em casos excecionais, os Estados-Membros podem também adotar regras para gerir possíveis casos em que seja provável que o número de explorações participantes definido no plano de seleção das explorações participantes não seja atingido. Contudo, essas regras não podem prever sanções para os agricultores.

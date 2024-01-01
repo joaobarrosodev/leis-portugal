@@ -1,5 +1,5 @@
-de 30 de Novembro de 2009
+de 30 de novembro de 2009
 
-que cria uma rede de informação contabilística agrícola sobre os rendimentos e a economia das explorações agrícolas na União Europeia
+que cria a Rede de Informação de Sustentabilidade Agrícola
 
 (versão codificada)

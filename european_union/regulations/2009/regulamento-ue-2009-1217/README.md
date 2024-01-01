@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-01-01 | REGULAMENTO (UE) N. o 1318/2013 |
 | 2018-01-01 | REGULAMENTO DELEGADO (UE) 2017/2278 |
 | 2023-01-01 | REGULAMENTO DELEGADO (UE) 2022/2497 |
+| 2024-01-01 | REGULAMENTO DELEGADO (UE) 2023/2514 e mais 1 ato |

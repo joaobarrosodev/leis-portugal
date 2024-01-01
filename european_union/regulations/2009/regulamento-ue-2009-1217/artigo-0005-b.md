@@ -1,8 +1,8 @@
 ###### Artigo 5.º-B
 
-1. As explorações agrícolas são classificadas de modo uniforme, de acordo com a tipologia da União para as explorações agrícolas («tipologia»), dependendo da sua orientação técnico-económica e dimensão económica e da importância de outras atividades lucrativas que com elas estejam diretamente relacionadas.
+1. As explorações são classificadas de modo uniforme, de acordo com a tipologia da União para as explorações.
 
-A tipologia é utilizada especialmente para a apresentação, por classe de orientação técnico-económica e de dimensão económica, dos dados recolhidos no âmbito dos inquéritos sobre a estrutura das explorações agrícolas da União e da RICA.
+A tipologia das explorações é utilizada especialmente para a apresentação, por classe de orientação técnico-económica e de dimensão económica, dos dados recolhidos no âmbito dos inquéritos sobre a estrutura das explorações agrícolas da União e da RISA.
 
 2. A «orientação técnico-económica» de uma exploração é determinada pela contribuição relativa do valor da produção-padrão das diferentes atividades dessa exploração para o valor da produção-padrão total da exploração.
 
@@ -20,7 +20,9 @@ Deve ser especificada a correspondência entre classes gerais e principais de OT
 
 6. Os valores da produção-padrão e os dados que permitem determiná-la devem ser transmitidos à Comissão (Eurostat) através do órgão de ligação designado por cada Estado-Membro nos termos do artigo 7.º ou do organismo no qual esta função tenha sido delegada.
 
-7. A Comissão adota atos de execução destinados a estabelecer:
+7.
+
+A Comissão adota atos de execução destinados a estabelecer:
 
 — os métodos de cálculo das classes especiais de OTE no que toca às explorações especializadas referidas no n.º 3, bem como de inclusão da exploração numa classe principal,
 

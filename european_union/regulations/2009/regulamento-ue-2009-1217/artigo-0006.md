@@ -1,6 +1,6 @@
 ###### Artigo 6.º
 
-1. Cada Estado-Membro cria um Comité Nacional da Rede de Informação, a seguir designado «Comité Nacional»[**►M2**](http://publications.europa.eu/resource/celex/32013R0517) A Croácia cria um Comité Nacional o mais tardar até ao final do sexto mês subsequente à data da adesão.**◄**
+1. Cada Estado-Membro cria um comité nacional da RISA («Comité Nacional»).
 
 2. O Comité Nacional é responsável pela seleção das explorações contabilísticas. Como tal, cumpre-lhe, nomeadamente, aprovar o plano de seleção das explorações contabilísticas.
 
@@ -8,7 +8,7 @@
 
 O Comité Nacional toma as suas decisões por unanimidade. No caso de a unanimidade não ser conseguida, as decisões são tomadas pela Autoridade designada pelo Estado-Membro.
 
-4. Os Estados-Membros com várias circunscrições da RICA podem criar, a nível de cada circunscrição da RICA, um Comité Regional da Rede de Informação, a seguir designado «Comité Regional».
+4. Os Estados-Membros com várias circunscrições da RISA podem criar, a nível de cada circunscrição da RISA sob a sua jurisdição, um comité regional para a RISA (Comité Regional).
 
 O Comité Regional tem por tarefa, nomeadamente, cooperar com o órgão de ligação referido no artigo 7.º na selecção das explorações contabilísticas.
 
