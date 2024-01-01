@@ -2,7 +2,18 @@
 
 As taxas aplicáveis aos veículos da categoria A são as seguintes:
 
-(ver documento original)
+| Combustível utilizado | Eletricidade<br>Voltagem Total | Imposto anual segundo o ano da matrícula (em euros) |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Gasolina cilindrada (cm3) | Outros produtos cilindrada (cm3) | Posterior a 1995 | De 1990 a 1995 | De 1981 a 1989 |  |
+|  |  |  |  |  |  |
+| Até 1 000... | Até 1 500... | Até 100... | 19,90 | 12,55 | 8,80 |
+| Mais de 1 000 até 1 300... | Mais de 1 500 até 2 000... | Mais de 100... | 39,95 | 22,45 | 12,55 |
+| Mais de 1 300 até 1 750... | Mais de 2 000 até 3 000... |  | 62,40 | 34,87 | 17,49 |
+| Mais de 1750 até 2 600... | Mais de 3 000... |  | 158,31 | 83,49 | 36,09 |
+| Mais de 2 600 até 3 500... |  |  | 287,49 | 156,54 | 79,72 |
+| Mais de 3 500... |  |  | 512,23 | 263,11 | 120,90 |
+
+> Alterado pelo/a Artigo 260.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 249.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 

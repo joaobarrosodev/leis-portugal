@@ -8,6 +8,8 @@ b) Automóveis ligeiros de mercadorias, de caixa aberta ou sem caixa, com lotaç
 
 c) (Revogada.)
 
+d) Automóveis ligeiros de mercadorias, de caixa fechada, que não apresentem cabina integrada na carroçaria, com peso bruto de 3500 kg, lotação superior a três lugares, incluindo o do condutor, sem tração às quatro rodas, permanente ou adaptável.
+
 2 - É aplicável uma taxa reduzida correspondente a 10 % do imposto resultante da aplicação da tabela B, aos automóveis ligeiros de mercadorias, de caixa aberta, fechada ou sem caixa, com lotação máxima de três lugares, incluindo o do condutor, com excepção dos abrangidos pelo n.º 2 do artigo 7.º
 
 3 - É aplicável, a título transitório, uma taxa reduzida às autocaravanas, nos seguintes termos:
@@ -19,6 +21,8 @@ b) No correspondente a 60 % do imposto resultante da aplicação da tabela B a q
 c) No correspondente a 80 % do imposto resultante da aplicação da tabela B a que se refere o n.º 2 do artigo 7.º a partir de 1 de janeiro de 2026;
 
 d) No correspondente a 100 % do imposto resultante da aplicação da tabela B a que se refere o n.º 2 do artigo 7.º a partir de 1 de janeiro de 2027.
+
+> Alterado pelo/a Artigo 256.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2023 - Diário da República n.º 95/2023, Série I de 2023-05-17](https://diariodarepublica.pt/dr/detalhe/lei/20-2023-213132930), em vigor a partir de 2023-05-18, produz efeitos a partir de 2024-01-01
 

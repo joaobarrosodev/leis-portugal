@@ -1,10 +1,18 @@
 ###### Artigo 10.º — Taxas - motociclos, triciclos e quadriciclos
 
 As taxas de imposto aplicáveis aos motociclos, triciclos e quadriciclos são as constantes da tabela seguinte:
-
 TABELA C
 
-(ver documento original)
+| Escalão de cilindrada (em centímetros cúbicos) | Valor (em euros) |
+| --- | --- |
+|  |  |
+| De 120 até 250... | 73,78 |
+| De 251 até 350... | 91,63 |
+| De 351 até 500... | 122,57 |
+| De 501 até 750... | 184,45 |
+| Mais de 750... | 245,14 |
+
+> Alterado pelo/a Artigo 256.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 246.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 

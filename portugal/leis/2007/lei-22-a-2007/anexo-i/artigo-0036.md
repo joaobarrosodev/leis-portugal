@@ -32,11 +32,13 @@ No 3.º ano - 50 %;
 
 No 4.º ano - 25 %.
 
-7 - Os veículos introduzidos no consumo nos termos do presente artigo podem ser substituídos uma única vez por outros veículos a adquirir em suspensão de imposto no mercado nacional ou em mercado de outro Estado membro, num prazo máximo de seis meses, havendo lugar à emissão de novo certificado de matrícula e atribuição de nova matrícula pelos serviços do Protocolo do Ministério dos Negócios Estrangeiros, excepto se respeitarem a missão diplomática ou consular, caso em que não há limites para a respectiva substituição.
+7 - Os veículos objeto de apuramento do regime nos termos definidos no artigo 32.º podem ser substituídos uma única vez por outros veículos a adquirir em suspensão de imposto no mercado nacional ou em mercado de outro Estado-Membro, num prazo máximo de seis meses, havendo lugar à emissão de novo certificado de matrícula e atribuição de nova matrícula pelos serviços do Protocolo do Ministério dos Negócios Estrangeiros, exceto se respeitarem a missão diplomática ou consular, caso em que não há limites para a respetiva substituição.
 
 8 - O regime previsto no presente artigo é aplicável, com as devidas adaptações, às agências europeias especializadas instaladas em Portugal e aos respectivos funcionários cuja equiparação ao corpo diplomático se encontre estabelecida nos protocolos celebrados.
 
 9 - Aos funcionários abrangidos pelo número anterior que residam em Portugal à data do início de funções é aplicável o disposto no n.º 6 do artigo 35.º
+
+> Alterado pelo/a Artigo 256.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 299.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
