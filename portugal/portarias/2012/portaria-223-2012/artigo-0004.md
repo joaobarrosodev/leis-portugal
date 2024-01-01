@@ -32,4 +32,6 @@ n) Aplicar e executar os procedimentos necessários à seleção e contratação
 
 o) Acompanhar, monitorizar e fiscalizar a execução das intervenções realizadas na recuperação, conservação, salvaguarda e requalificação no património imóvel classificado propriedade do Estado, financiadas ao abrigo do Plano de Recuperação e Resiliência (PRR) aprovado pela Comissão Europeia e com contratualização entre a Estrutura de Missão «Recuperar Portugal» propondo recomendações e medidas de proteção que considerem adequadas.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 388/2023 - Diário da República n.º 227/2023, Série I de 2023-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/388-2023-224661313), em vigor a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 201/2022 - Diário da República n.º 149/2022, Série I de 2022-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/201-2022-186995873), em vigor a partir de 2022-08-04

@@ -16,4 +16,6 @@ f) Na área da gestão administrativa, assegurar o desenvolvimento de todos os p
 
 g) Na área da assessoria jurídica, preparar, desenvolver e acompanhar, em articulação e apoio aos restantes departamentos, as matérias de índole jurídica, incluindo procedimentos de aquisição de bens e serviços e de empreitadas decorrentes do cumprimento da missão da DGPC.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 388/2023 - Diário da República n.º 227/2023, Série I de 2023-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/388-2023-224661313), em vigor a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 201/2022 - Diário da República n.º 149/2022, Série I de 2022-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/201-2022-186995873), em vigor a partir de 2022-08-04
