@@ -340,6 +340,12 @@ Parte 2
 
 52. Observações (^165^): …
 
+54. Veículo equipado com: TPMS/ELKS/AEBS/ESS/AIF/ISA/DDAW/ADDW/EDR/DAM/ADS/eCall ^(4) (181)^
+
+55. Veículo certificado em conformidade com o Regulamento n.º 155 da ONU: sim/não ^(4)^
+
+56. Veículo certificado em conformidade com o Regulamento n.º 156 da ONU: sim/não ^(4)^
+
 (Veículos completos e completados)
 
 Parte 2
@@ -586,6 +592,12 @@ Parte 2
 
 52. Observações (^165^): …
 
+54. Veículo equipado com: TPMS/AEBS/ESS/AIF/ISA/DDAW/ADDW/BSIS/EDR/DAM/ADS/Platooning ^(4) (181)^
+
+55. Veículo certificado em conformidade com o Regulamento n.º 155 da ONU: sim/não ^(4)^
+
+56. Veículo certificado em conformidade com o Regulamento n.º 156 da ONU: sim/não ^(4)^
+
 (Veículos completos e completados)
 
 Parte 2
@@ -792,6 +804,12 @@ Parte 2
 
 52. Observações (^165^): …
 
+54. Veículo equipado com: TPMS/ESS/AIF/AEBS/ISA/DDAW/ADDW/BSIS/EDR/DAM/ADS/Platooning ^(4) (181)^
+
+55. Veículo certificado em conformidade com o Regulamento n.º 155 da ONU: sim/não ^(4)^
+
+56. Veículo certificado em conformidade com o Regulamento n.º 156 da ONU: sim/não ^(4)^
+
 (Veículos completos e completados)
 
 Parte 2
@@ -993,6 +1011,12 @@ Parte 2
 51. Para os veículos para fins especiais: designação nos termos do anexo I, parte A, ponto 5, do Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho: …
 
 52. Observações (^165^): …
+
+54. Veículo equipado com: TPMS/ELKS/AEBS/ESS/AIF/ISA/DDAW/ADDW/EDR/DAM/ADS/eCall ^(4) (181)^
+
+55. Veículo certificado em conformidade com o Regulamento n.º 155 da ONU: sim/não ^(4)^
+
+56. Veículo certificado em conformidade com o Regulamento n.º 156 da ONU: sim/não ^(4)^
 
 (Veículos completos e completados)
 
@@ -1238,6 +1262,12 @@ Parte 2
 
 52. Observações (^165^): …
 
+54. Veículo equipado com: TPMS/ESS/AIF/AEBS/ISA/DDAW/ADDW/BSIS/EDR/DAM/ADS/Platooning ^(4) (181)^
+
+55. Veículo certificado em conformidade com o Regulamento n.º 155 da ONU: sim/não ^(4)^
+
+56. Veículo certificado em conformidade com o Regulamento n.º 156 da ONU: sim/não ^(4)^
+
 (Veículos completos e completados)
 
 Parte 2
@@ -1435,6 +1465,12 @@ Parte 2
 51. Para os veículos para fins especiais: designação nos termos do anexo I, parte A, ponto 5, do Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho: …
 
 52. Observações (^165^): …
+
+54. Veículo equipado com: TPMS/ESS/AIF/AEBS/ISA/DDAW/ADDW/BSIS/EDR/DAM/ADS/Platooning ^(4) (181)^
+
+55. Veículo certificado em conformidade com o Regulamento n.º 155 da ONU: sim/não ^(4)^
+
+56. Veículo certificado em conformidade com o Regulamento n.º 156 da ONU: sim/não ^(4)^
 
 (Veículos completos e completados)
 
@@ -1683,3 +1719,9 @@ Parte 2
 51. Para os veículos para fins especiais: designação nos termos do anexo I, parte A, ponto 5, do Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho: …
 
 52. Observações (^165^): …
+
+54. Veículo equipado com: TPMS ^(181)^;
+
+55. Veículo certificado em conformidade com o Regulamento n.º 155 da ONU: sim/não ^(4)^
+
+56. Veículo certificado em conformidade com o Regulamento n.º 156 da ONU: sim/não ^(4)^

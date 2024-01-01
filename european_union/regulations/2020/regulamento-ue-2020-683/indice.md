@@ -204,6 +204,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/cf4e2ee3-9c44-11ed-b508-01aa75ed71a1.0012.02/DOC_1#src.E0001)) Regulamento de Execução (UE) 2022/1362, de 1 de agosto de 2022, que dá execução ao Regulamento (CE) n.º 595/2009 do Parlamento Europeu e do Conselho no respeitante ao desempenho dos reboques pesados no que toca à influência dos mesmos nas emissões de CO2, no consumo de combustível, no consumo de energia e na autonomia de condução com emissões nulas dos veículos a motor, e que altera o Regulamento de Execução (UE) 2020/683 (JO L 205 de 5.8.2022, p. 145).
+> ([^1^](http://publications.europa.eu/resource/cellar/00577410-a597-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento de Execução (UE) 2022/1362, de 1 de agosto de 2022, que dá execução ao Regulamento (CE) n.º 595/2009 do Parlamento Europeu e do Conselho no respeitante ao desempenho dos reboques pesados no que toca à influência dos mesmos nas emissões de CO2, no consumo de combustível, no consumo de energia e na autonomia de condução com emissões nulas dos veículos a motor, e que altera o Regulamento de Execução (UE) 2020/683 (JO L 205 de 5.8.2022, p. 145).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/cf4e2ee3-9c44-11ed-b508-01aa75ed71a1.0012.02/DOC_1#src.E0002)) JO L 107 de 6.4.2022, p. 18.
+> ([^*1^](http://publications.europa.eu/resource/cellar/00577410-a597-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 107 de 6.4.2022, p. 18.

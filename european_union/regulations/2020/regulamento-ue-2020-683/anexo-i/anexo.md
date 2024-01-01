@@ -350,7 +350,7 @@ NOTAS EXPLICATIVAS
 
 (^174^) Sobre o termo «ponto de engate 0», ver o anexo II, parte 2, secção A, ponto 1.3.1.2, do Regulamento de Execução (UE) 2021/535.
 
-(^175^) Regulamento de Execução (UE) 2022/1362 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/cf4e2ee3-9c44-11ed-b508-01aa75ed71a1.0012.02/DOC_1#E0001)).
+(^175^) Regulamento de Execução (UE) 2022/1362 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/00577410-a597-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0001)).
 
 (^176^) Na aceção do anexo I, ponto 6, do Regulamento de Execução (UE) 2022/1362.
 

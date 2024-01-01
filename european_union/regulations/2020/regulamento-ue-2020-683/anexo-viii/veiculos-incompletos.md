@@ -274,6 +274,12 @@ Parte 2
 
 52. Observações (^165^): …
 
+54. Veículo equipado com sistemas avançados para veículos: TPMS/ELKS/AEBS/ESS/AIF/ISA/DDAW/ADDW/EDR/DAM/ADS/eCall ^(4) (181)^
+
+55. Veículo certificado em conformidade com o Regulamento n.º 155 da ONU: sim/não ^(4)^
+
+56. Veículo certificado em conformidade com o Regulamento n.º 156 da ONU: sim/não ^(4)^
+
 (Veículos incompletos)
 
 Parte 2
@@ -514,6 +520,12 @@ Parte 2
 
 52. Observações (^165^): …
 
+54. Veículo equipado com sistemas avançados para veículos: TPMS/ESS/AIF/AEBS/ISA/DDAW/ADDW/BSIS/EDR/DAM/ADS/Platooning ^(4) (181)^
+
+55. Veículo certificado em conformidade com o Regulamento n.º 155 da ONU: sim/não ^(4)^
+
+56. Veículo certificado em conformidade com o Regulamento n.º 156 da ONU: sim/não ^(4)^
+
 (Veículos incompletos)
 
 Parte 2
@@ -705,6 +717,12 @@ Parte 2
 49.8. Valor de dispersão criptográfico do ficheiro de informações do veículo: (^4^) (^180^) …
 
 52. Observações (^165^): …
+
+54. Veículo equipado com sistemas avançados para veículos: TPMS/ESS/AIF/AEBS/ISA/DDAW/ADDW/BSIS/EDR/DAM/ADS/Platooning ^(4) (181)^
+
+55. Veículo certificado em conformidade com o Regulamento n.º 155 da ONU: sim/não ^(4)^
+
+56. Veículo certificado em conformidade com o Regulamento n.º 156 da ONU: sim/não ^(4)^
 
 (Veículos incompletos)
 
@@ -899,6 +917,12 @@ Parte 2
 5. Autonomia elétrica de veículos híbridos elétricos (se aplicável);
 
 52. Observações (^165^): …
+
+54. Veículo equipado com sistemas avançados para veículos: TPMS/ELKS/AEBS/ESS/AIF/ISA/DDAW/ADDW/EDR/DAM/ADS/eCall ^(4) (181)^
+
+55. Veículo certificado em conformidade com o Regulamento n.º 155 da ONU: sim/não ^(4)^
+
+56. Veículo certificado em conformidade com o Regulamento n.º 156 da ONU: sim/não ^(4)^
 
 (Veículos incompletos)
 
@@ -1134,6 +1158,12 @@ Parte 2
 
 52. Observações (^165^): …
 
+54. Veículo equipado com sistemas avançados para veículos: TPMS/ESS/AIF/AEBS/ISA/DDAW/ADDW/BSIS/EDR/DAM/ADS/Platooning ^(4) (181)^
+
+55. Veículo certificado em conformidade com o Regulamento n.º 155 da ONU: sim/não ^(4)^
+
+56. Veículo certificado em conformidade com o Regulamento n.º 156 da ONU: sim/não ^(4)^
+
 (Veículos incompletos)
 
 Parte 2
@@ -1323,6 +1353,12 @@ Parte 2
 49.6. Valor médio da carga útil:................ t’ (^172^)
 
 52. Observações (^165^): …
+
+54. Veículo equipado com sistemas avançados para veículos: TPMS/ESS/AIF/AEBS/ISA/DDAW/ADDW/BSIS/EDR/DAM/ADS/Platooning ^(4) (181)^
+
+55. Veículo certificado em conformidade com o Regulamento n.º 155 da ONU: sim/não ^(4)^
+
+56. Veículo certificado em conformidade com o Regulamento n.º 156 da ONU: sim/não ^(4)^
 
 (Veículos incompletos)
 
@@ -1551,5 +1587,11 @@ Parte 2
 45.1. Valores característicos (^4^): D: …/V: …/S: …/U: …
 
 52. Observações (^165^): …
+
+54. Veículo equipado com: TPMS ^(181)^
+
+55. Veículo certificado em conformidade com o Regulamento n.º 155 da ONU: sim/não ^(4)^
+
+56. Veículo certificado em conformidade com o Regulamento n.º 156 da ONU: sim/não ^(4)^
 
 ---
