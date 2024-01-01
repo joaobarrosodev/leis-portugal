@@ -27,3 +27,5 @@ f) 1 % para a Autoridade de Segurança Alimentar e Económica.
 7 - Durante o ano de 2021, o Governo implementa medidas que fomentem a produção e a introdução de sistemas de embalagens reutilizáveis na restauração a partir de 2022.
 
 8 - A contribuição prevista no presente artigo não se aplica às embalagens utilizadas em contexto social ou humanitário, nomeadamente, na distribuição social de alimentos ou no combate ao desperdício alimentar.
+
+> Revogado pelo/a Artigo 317.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
