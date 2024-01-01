@@ -6,4 +6,6 @@
 
 3 - A autorização prevista nos números anteriores pode abranger o exercício da função prevista no n.º 2 do artigo 6.º e no artigo 9.º dos Estatutos dos hospitais, E. P. E., constantes do anexo ii do Decreto-Lei n.º 233/2005, de 29 de Dezembro, com a redacção dada pelos Decretos-Leis n.os 50-A/2007, de 28 de Fevereiro, e 176/2009, de 4 de Agosto.
 
-4 - A competência do membro do Governo responsável pela área da saúde prevista no n.º 1 pode ser delegada no conselho directivo da administração regional de saúde territorialmente competente.
+4 - A competência do membro do Governo responsável pela área da saúde prevista no n.º 1 pode ser delegada no diretor executivo da Direção Executiva do Serviço Nacional de Saúde, I. P., com faculdade de subdelegação.
+
+> Alterado pelo/a Artigo 296.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
