@@ -34,4 +34,6 @@ d) Verificar se os critérios valorimétricos adotados pelo hospital, E. P. E., 
 
 4 - Com base nos relatórios trimestrais elaborados pelo conselho de administração, o conselho fiscal e o revisor oficial de contas devem emitir um relatório sucinto que reflita os controlos efetuados e as eventuais anomalias detetadas, bem como os eventuais desvios verificados em relação aos orçamentos e a identificação das respetivas causas, o qual deve ser enviado aos membros do Governo responsáveis pelas áreas das finanças e da saúde.
 
-5 - Com base na proposta de plano de atividades e orçamento apresentada pelo conselho de administração, o conselho fiscal e o revisor oficial de contas devem emitir um relatório e parecer, o qual deve ser enviado aos membros do Governo responsáveis pelas áreas das finanças e da saúde.
+5 - Com base na proposta de plano de desenvolvimento organizacional apresentada pelo conselho de administração, o conselho fiscal e o revisor oficial de contas emitem um relatório e parecer, o qual é remetido aos membros do Governo responsáveis pelas áreas das finanças e da saúde.
+
+> Alterado pelo/a Artigo 311.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01

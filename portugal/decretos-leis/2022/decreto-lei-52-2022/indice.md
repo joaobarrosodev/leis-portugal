@@ -184,6 +184,10 @@
 
 [Artigo 67.º — Tutela setorial e financeira](artigo-0067.md)
 
+[Artigo 67.º-A — Quadro global de referência do Serviço Nacional de Saúde](artigo-0067-a.md)
+
+[Artigo 67.º-B — Plano de desenvolvimento organizacional](artigo-0067-b.md)
+
 #### Secção III — Órgãos
 
 [Artigo 68.º — Órgãos](artigo-0068.md)

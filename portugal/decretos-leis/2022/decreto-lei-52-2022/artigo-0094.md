@@ -2,7 +2,7 @@
 
 1 - A gestão financeira e patrimonial do estabelecimento de saúde, E. P. E., rege-se, designadamente, pelos seguintes instrumentos de gestão previsional:
 
-a) Plano de atividades e orçamento anual e plurianual, incluindo o plano de investimento, com um horizonte de três anos;
+a) Plano de desenvolvimento organizacional, anual e plurianual, incluindo o plano de investimento, com um horizonte de três anos;
 
 b) Orçamento anual de investimento;
 
@@ -18,6 +18,8 @@ g) Contratos-programa externos;
 
 h) Contratos-programa internos.
 
-2 - Considera-se tacitamente aprovado o plano de atividades e orçamento que tenha sido instruído em cumprimento do disposto na alínea a) do n.º 4 do artigo 67.º e da demais legislação aplicável em matéria de instrumentos de gestão das entidades públicas empresariais da área da saúde e que não tenha sido objeto de pronúncia pelo membro do Governo responsável pela área das finanças, no prazo de 60 dias, após a sua submissão no Sistema de Recolha de Informação Económico-Financeira.
+2 - (Revogado.)
 
 3 - O estabelecimento de saúde, S. P. A., encontra-se sujeito ao regime orçamental e financeiro dos serviços e fundos autónomos.
+
+> Alterado pelo/a Artigo 311.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
