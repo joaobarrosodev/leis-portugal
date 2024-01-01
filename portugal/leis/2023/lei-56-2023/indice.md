@@ -148,6 +148,10 @@
 
 [Artigo 55.º — Entrada em vigor](artigo-0055.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — (a que se refere o artigo 22.º)
+
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
 
 [Artigo 2.º — Incidência subjetiva](anexo/artigo-0002.md)
