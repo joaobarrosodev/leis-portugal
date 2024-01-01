@@ -84,7 +84,7 @@
 
 ### Capítulo V — Contribuição sobre os sacos de plástico leves
 
-[Artigo 30.º — Contribuição sobre os sacos de plástico leves](artigo-0030.md)
+[Artigo 30.º — Contribuição sobre os sacos de plástico leves e muito leves](artigo-0030.md)
 
 [Artigo 31.º — Incidência objetiva](artigo-0031.md)
 
@@ -124,7 +124,45 @@
 
 [Artigo 49.º — Medidas complementares](artigo-0049.md)
 
-### Capítulo VI — Disposições complementares, transitórias e finais
+### Capítulo VI — Contribuição sobre embalagens de utilização única
+
+> Aditado pelo/a Artigo 279.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
+
+[Artigo 49.º-A — Âmbito de aplicação](artigo-0049-a.md)
+
+[Artigo 49.º-B — Incidência objetiva da contribuição sobre embalagens de utilização única](artigo-0049-b.md)
+
+[Artigo 49.º-C — Incidência subjetiva da contribuição sobre embalagens de utilização única](artigo-0049-c.md)
+
+[Artigo 49.º-D — Produção, receção e armazenagem](artigo-0049-d.md)
+
+[Artigo 49.º-E — Estatuto dos sujeitos passivos da contribuição sobre embalagens de utilização única](artigo-0049-e.md)
+
+[Artigo 49.º-F — Facto gerador e exigibilidade](artigo-0049-f.md)
+
+[Artigo 49.º-G — Introdução no consumo](artigo-0049-g.md)
+
+[Artigo 49.º-H — Unidade de tributação](artigo-0049-h.md)
+
+[Artigo 49.º-I — Isenções da contribuição sobre embalagens de utilização única](artigo-0049-i.md)
+
+[Artigo 49.º-J — Valor, encargo e faturação da contribuição](artigo-0049-j.md)
+
+[Artigo 49.º-K — Liquidação e pagamento da contribuição sobre embalagens de utilização única](artigo-0049-k.md)
+
+[Artigo 49.º-L — Falta de liquidação da contribuição sobre embalagens de utilização única pelo sujeito passivo](artigo-0049-l.md)
+
+[Artigo 49.º-M — Falta de pagamento da contribuição sobre embalagens de utilização única](artigo-0049-m.md)
+
+[Artigo 49.º-N — Afetação da receita da contribuição sobre embalagens de utilização única](artigo-0049-n.md)
+
+[Artigo 49.º-O — Medidas complementares](artigo-0049-o.md)
+
+[Artigo 49.º-P — Regulamentação da contribuição sobre embalagens de utilização única](artigo-0049-p.md)
+
+### Capítulo VIII — Disposições complementares, transitórias e finais
+
+> Alterado pelo/a Artigo 279.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 [Artigo 50.º — Evolução da reforma da fiscalidade verde](artigo-0050.md)
 
@@ -137,5 +175,13 @@
 [Artigo 54.º — Vigência do incentivo fiscal ao abate de veículos em fim de vida](artigo-0054.md)
 
 [Artigo 55.º — Entrada em vigor e produção de efeitos](artigo-0055.md)
+
+### Capítulo VIII — Outros tributos ambientais
+
+> Aditado pelo/a Artigo 279.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
+
+[Artigo 49.º-Q — Taxa de carbono sobre as viagens aéreas, marítimas e fluviais](artigo-0049-q.md)
+
+[Artigo 49.º-R — Taxa de carbono sobre a viagens aéreas em aeronaves](artigo-0049-r.md)
 
 [Assinatura](assinatura.md)

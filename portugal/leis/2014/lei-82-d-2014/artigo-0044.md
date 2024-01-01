@@ -1,6 +1,6 @@
 ###### Artigo 44.º — Afetação da receita
 
-As receitas resultantes da cobrança da contribuição sobre sacos de plástico são afetadas em:
+1 - As receitas resultantes da cobrança da contribuição prevista no n.º 1 do artigo 38.º são afetadas em:
 
 a) 75 % para o Estado;
 
@@ -10,4 +10,22 @@ c) 8,5 % para a Agência Portuguesa do Ambiente;
 
 d) 2 % para a AT;
 
-e) 1 % para a IGAMAOT.
+e) 1 % para a Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território (IGAMAOT).
+
+2 - As receitas resultantes da cobrança da contribuição prevista no n.º 2 do artigo 38.º são afetadas em:
+
+a) 50 % para o Estado;
+
+b) 20 % para o Fundo Ambiental, para aplicação preferencial em medidas no âmbito da economia circular;
+
+c) 20 % para o Fundo de Modernização do Comércio, preferencialmente, para implementação de medidas de sustentabilidade empresarial, designadamente novos modelos de negócio;
+
+d) 5 % para a Agência Portuguesa do Ambiente (APA), I. P.;
+
+e) 3 % para a AT;
+
+f) 1 % para a IGAMAOT;
+
+g) 1 % para a Autoridade de Segurança Alimentar e Económica (ASAE).
+
+> Alterado pelo/a Artigo 277.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01

@@ -1,6 +1,6 @@
 ###### Artigo 37.º — Isenções
 
-Estão isentos da contribuição os sacos de plástico leves que:
+Estão isentos da contribuição os sacos de plástico leves e muito leves que:
 
 a) Sejam objeto de exportação pelo sujeito passivo;
 
@@ -10,4 +10,6 @@ c) Sejam expedidos ou transportados para fora do território de Portugal contine
 
 d) Se destinem a entrar em contacto, ou estejam em contacto, em conformidade com a utilização a que se destinam, com os géneros alimentícios, abrangidos pelo Decreto-Lei n.º 62/2008, de 31 de março, alterado pelos Decretos-Leis n.os 29/2009, de 2 de fevereiro, e 55/2011, de 14 de abril, incluindo o gelo; e
 
-e) Sejam utilizados em donativos a instituições de solidariedade social.
+e) Sejam utilizados em contexto social ou humanitário, nomeadamente, na distribuição social de alimentos ou no combate ao desperdício alimentar.
+
+> Alterado pelo/a Artigo 277.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
