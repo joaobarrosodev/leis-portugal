@@ -4,11 +4,11 @@ Para efeitos do presente regulamento, entende-se por:
 
 a) «Emissões de gases com efeito de estufa», a libertação, por navios, dos gases com efeito de estufa abrangidos pelo presente regulamento nos termos do artigo 2.º, n.º 1-C, primeiro parágrafo;
 
-b) «Porto de escala», um porto onde os navios param para carregar ou descarregar mercadorias ou para embarcar ou desembarcar passageiros; por conseguinte, não são abrangidas pela noção as paragens exclusivamente destinadas a abastecimento de combustível, aprovisionamento, substituição da tripulação, entrada em doca seca ou realização de reparações no navio e/ou no seu equipamento, as paragens num porto devidas à necessidade de assistência do navio ou por este estar em perigo, os transbordos de navio a navio realizados fora dos portos, e as paragens para o fim exclusivo de abrigo em caso de condições meteorológicas adversas, ou que se tornem necessárias devido a atividades de busca e salvamento;
+b) Porto de escala, um porto de escala na aceção do artigo 3.º, alínea z), da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/ad074695-b609-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 c) «Viagem», qualquer circulação de um navio com origem ou destino num porto de escala;
 
-d) «Companhia», o proprietário de um navio ou qualquer outra organização ou pessoa, nomeadamente o gestor do navio ou o afretador em casco nu, que tenha assumido perante o proprietário a responsabilidade pela exploração do navio;
+d) «Companhia», a companhia de transporte marítimo na aceção do artigo 3.º, alínea w), da Diretiva 2003/87/CE;
 
 e) «Arqueação bruta» (GT), a arqueação bruta calculada de acordo com as regras constantes do anexo I da Convenção Internacional sobre a Arqueação dos Navios, adotada pela Organização Marítima Internacional (OMI) em Londres, em 23 de junho de 1969, ou de qualquer convenção posterior;
 
@@ -26,7 +26,7 @@ k) «Incerteza», um parâmetro, associado ao resultado da determinação de uma
 
 l) «Prudente», um conjunto de pressupostos definido por forma a evitar qualquer subestimação das emissões anuais ou sobreestimação das distâncias ou das quantidades de carga transportadas;
 
-m) «Período de informação», o ano civil durante o qual as emissões de [**►M2**](http://publications.europa.eu/resource/celex/32023R0957) gases com efeito de estufa**◄** devem ser monitorizadas e comunicadas. Para as viagens que se iniciam e terminam em dois anos civis diferentes, os dados relativos à monitorização e à comunicação de informações são contabilizados para o primeiro dos dois anos civis em causa;
+m) «Período de informação», o período compreendido entre 1 de janeiro e 31 de dezembro de um determinado ano; para as viagens que se iniciam e terminam em dois anos diferentes, os respetivos dados são contabilizados no ano em causa;
 
 n) «Navio atracado», um navio amarrado com segurança ou fundeado num porto sob jurisdição de um Estado-Membro em operações de carga ou descarga ou em estada, inclusivamente quando não está a efetuar operações de movimentação de carga;
 

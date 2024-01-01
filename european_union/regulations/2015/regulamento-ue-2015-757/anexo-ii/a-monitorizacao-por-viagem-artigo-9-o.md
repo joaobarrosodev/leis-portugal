@@ -1,4 +1,4 @@
-### A. MONITORIZAÇÃO POR VIAGEM (ARTIGO 9.º)
+#### A. MONITORIZAÇÃO POR VIAGEM (ARTIGO 9.º)
 
 1. Para efeitos da monitorização de outras informações pertinentes em termos de clima por viagem (artigo 9.º, n.º 1), as companhias devem respeitar as seguintes regras:
 
@@ -16,6 +16,6 @@ f) Relativamente aos navios porta-contentores, a carga transportada é definida 
 
 g) A determinação da carga transportada por categorias de navios que não os navios de passageiros, navios ro-ro e navios porta-contentores deve permitir ter em conta, sempre que aplicável, o peso, o volume da carga e o número de passageiros transportados. Essas categorias devem incluir, nomeadamente, os navios petroleiros, os navios graneleiros, os navios de carga geral, os navios de carga frigoríficos, os navios de transporte de veículos e os navios de carga combinada.
 
-2. A fim de garantir condições uniformes de aplicação do n.º 1, alínea g), a Comissão adota, através de atos de execução, regras técnicas que especificam os parâmetros aplicáveis a cada uma das outras categorias de navios referidos nessa alínea.
+2. A fim de garantir condições uniformes de aplicação do [**►M3**](http://publications.europa.eu/resource/celex/32023R2776) ponto 1, alínea g)**◄**, a Comissão adota, através de atos de execução, regras técnicas que especificam os parâmetros aplicáveis a cada uma das outras categorias de navios referidos nessa alínea.
 
-3. No cumprimento das regras previstas nos números 1 e 2, as companhias podem igualmente optar por incluir informações específicas relativas à classe de gelo do navio e à navegação no gelo.
+3. No cumprimento das regras previstas nos [**►M3**](http://publications.europa.eu/resource/celex/32023R2776) pontos 1 e 2**◄**, as companhias podem igualmente optar por incluir informações específicas relativas à classe de gelo do navio e à navegação no gelo.
