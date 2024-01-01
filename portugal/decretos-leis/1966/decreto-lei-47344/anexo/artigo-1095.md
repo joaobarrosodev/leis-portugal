@@ -6,6 +6,10 @@
 
 3 - O limite mínimo previsto no número anterior não se aplica aos contratos para habitação não permanente ou para fins especiais transitórios, designadamente por motivos profissionais, de educação e formação ou turísticos, neles exarados.
 
+4 - Por cada ano civil, e relativamente a cada fração ou prédio, apenas pode ser celebrado um contrato para fins especiais transitórios por motivos turísticos.
+
+> Alterado pelo/a Artigo 286.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12
