@@ -38,7 +38,7 @@ Bens e serviços sujeitos a taxa reduzida
 
 1.3.1 – Peixe fresco (vivo ou morto), refrigerado, congelado, seco, salgado ou em salmoura, com exclusão do peixe fumado, do espadarte, do esturjão e do salmão, quando secos, salgados ou em conserva e preparados de ovas (caviar);
 
-1.3.2 - Conservas à base de peixes e moluscos (inteiros, em filetes ou pedaços, em água, azeite, óleo ou outros molhos, em caldeirada, escabeche, recheadas e similares, em qualquer embalagem), com teor de peixe ou molusco superior a 50 %, com exceção do peixe fumado, do espadarte e do esturjão, quando secos, salgados ou em conserva e preparados de ovas (caviar).
+1.3.2 - Conservas à base de peixes e moluscos (inteiros, em filetes, pedaços, em água, azeite, óleo ou outros molhos, em caldeirada, escabeche, recheadas e similares, em qualquer embalagem), com teor de peixe ou molusco superior a 50 %, com exceção do peixe fumado, do espadarte e do esturjão, quando secos, salgados ou em conserva e preparados de ovas (caviar) e pastas de atum, cavala e sardinha.
 
 1.3.3 – Moluscos, ainda que secos ou congelados.
 
@@ -182,7 +182,7 @@ A taxa reduzida não abrange os materiais incorporados, salvo se o respetivo val
 
 2.28 – As prestações de serviços de assistência domiciliária a crianças, idosos, toxicodependentes, doentes ou deficientes, bem como as prestações de serviços de teleassistência a idosos e a doentes crónicos, prestados ao utente final ou a entidades públicas ou privadas.
 
-2.29 – Cadeiras e assentos próprios para o transporte de crianças em veículos automóveis, bem como outros equipamentos de retenção para o mesmo fim.
+2.29 - Cadeiras e assentos próprios para o transporte de crianças em veículos automóveis ou em velocípedes, bem como outros equipamentos de retenção para o mesmo fim.
 
 2.30 – Prestações de serviços de locação, manutenção ou reparação de próteses, equipamentos, aparelhos, artefactos e outros bens referidos nas verbas 2.6, 2.8 e 2.9.
 
@@ -198,7 +198,7 @@ A taxa reduzida não abrange os materiais incorporados, salvo se o respetivo val
 
 2.36 – As prestações de serviços de reparações de aparelhos domésticos.
 
-2.37 – Entrega e instalação de painéis solares térmicos e fotovoltaicos.
+2.37 - Aquisição, entrega e instalação, manutenção e reparação de aparelhos, máquinas e outros equipamentos destinados exclusiva ou principalmente à captação e aproveitamento de energia solar, eólica e geotérmica e de outras formas alternativas de energia.
 
 2.39 - Acesso à transmissão em direto de espetáculos e eventos de teatros, feiras, parques de diversões, concertos, museus, cinemas ou outros similares.
 
@@ -308,6 +308,8 @@ Bens e serviços sujeitos a taxa intermédia
 
 1.3.2 – (Revogado.)
 
+1.3.3 - Alheiras em tripas de animais ou sintéticas, à base de pão, compostas por carne (porco, aves, coelho, lebre, perdiz) ou outro tipo de recheio e conservadas em processo de fumagem.
+
 1.4 – (Revogado.)
 
 1.4.1 – (Revogado.)
@@ -317,6 +319,8 @@ Bens e serviços sujeitos a taxa intermédia
 1.5.1 – (Revogado.)
 
 1.5.2 – (Revogado.)
+
+1.5.3 - Óleos vegetais diretamente comestíveis e suas misturas (óleos alimentares).
 
 1.6 – (Revogado.)
 
@@ -352,9 +356,7 @@ Bens e serviços sujeitos a taxa intermédia
 
 3 - Prestações de serviços:
 
-3.1 - Prestações de serviços de alimentação e bebidas, com exclusão das bebidas alcoólicas, refrigerantes, sumos, néctares e águas gaseificadas ou adicionadas de gás carbónico ou outras substâncias.
-
-Quando o serviço incorpore elementos sujeitos a taxas distintas para o qual é fixado um preço único, o valor tributável deve ser repartido pelas várias taxas, tendo por base a relação proporcional entre o preço de cada elemento da operação e o preço total que seria aplicado de acordo com a tabela de preços ou proporcionalmente ao valor normal dos serviços que compõem a operação. Não sendo efetuada aquela repartição, é aplicável a taxa mais elevada à totalidade do serviço.
+3.1 - Prestações de serviços de alimentação e bebidas, com exclusão das bebidas alcoólicas e refrigerantes.
 
 > Nota: [Artigo 50.º, Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692) A verba 2.23 da lista i, não é aplicável aos seguintes casos: a) Pedidos de licenciamento, de comunicação prévia ou pedido de informação prévia respeitantes a operações urbanísticas submetidos junto da câmara municipal territorialmente competente antes de 7.10.2023; b) Pedidos de licenciamento ou de comunicação prévia submetidas junto da câmara municipal territorialmente competente após a entrada em vigor da presente lei, desde que submetidas ao abrigo de uma informação prévia favorável em vigor.
 
@@ -365,6 +367,8 @@ Quando o serviço incorpore elementos sujeitos a taxas distintas para o qual é 
 > Nota: [Artigo 4.º, Lei n.º 19/2022 - Diário da República n.º 204/2022, Série I de 2022-10-21](https://diariodarepublica.pt/dr/detalhe/lei/19-2022-202455960) adita, com efeitos entre 01/10/2022 e 31/12/2023, a verba 2.38 à presente lista I, com a seguinte redação: «2.38 - Fornecimento de eletricidade para consumo, com exclusão das suas componentes fixas, relativamente a uma potência contratada que não ultrapasse 6,90 kVA, na parte que não exceda: a) 100 kWh por período de 30 dias; b) 150 kWh por período de 30 dias, quando adquirida para consumo de famílias numerosas, considerando-se como tais os agregados familiares constituídos por cinco ou mais pessoas. As regras a que deve obedecer a aplicação da verba, nomeadamente no que respeita à eletricidade adquirida para consumo de famílias numerosas, ao seu apuramento em tarifas multi-horárias ou à definição das regras aplicáveis ao cálculo da proporção dos limites a que se referem as alíneas a) e b) para os casos em que se verifiquem períodos inferiores ou superiores a 30 dias, são determinadas por portaria dos membros do Governo responsáveis pelas áreas das finanças e da energia.»
 
 > Nota: [Artigo 330.º, Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662) determina a seguinte produção de efeitos em matéria fiscal: o aditamento das verbas 1.13, 2.36 e 2.37 à lista I produz efeitos a partir de 1 de julho de 2022; e o aditamento da verba 2.37 cessa a sua vigência em 30 de junho de 2025.
+
+> Alterado pelo/a Artigo 244.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 26.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07
 

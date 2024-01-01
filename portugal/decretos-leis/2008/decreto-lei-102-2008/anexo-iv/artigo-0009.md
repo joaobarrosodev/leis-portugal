@@ -22,7 +22,7 @@ Estão isentas do imposto:
 
 10) As prestações de serviços que tenham por objecto a formação profissional, bem como as transmissões de bens e prestações de serviços conexas, como sejam o fornecimento de alojamento, alimentação e material didáctico, efectuadas por organismos de direito público ou por entidades reconhecidas como tendo competência nos domínios da formação e reabilitação profissionais pelos ministérios competentes;
 
-11) As prestações de serviços que consistam em lições ministradas a título pessoal sobre matérias do ensino escolar ou superior;
+11) As prestações de serviços que consistam em lições ministradas sobre matérias do ensino escolar ou superior;
 
 12) As locações de livros e outras publicações, partituras musicais, discos, bandas magnéticas e outros suportes de cultura e, em geral, as prestações de serviços e transmissões de bens com aquelas estreitamente conexas, desde que efectuadas por organismos sem finalidade lucrativa;
 
@@ -111,6 +111,10 @@ c) Ensino de ballet e de música;
 37) As actividades das empresas públicas de rádio e televisão que não tenham carácter comercial;
 
 38) As prestações de serviços efetuadas por intérprete de língua gestual portuguesa.
+
+39) As prestações de serviços previstas no n.º 13, bem como as previstas na verba 2.32 da lista i anexa ao Código do IVA, quando efetuadas a título gratuito, a pessoas que acompanhem outras com grau de incapacidade permanente, devidamente comprovado mediante atestado médico de incapacidade multiúso emitido nos termos da legislação aplicável, igual ou superior a 60 %, e das quais dependam para a respetiva visita.
+
+> Alterado pelo/a Artigo 243.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 337.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 

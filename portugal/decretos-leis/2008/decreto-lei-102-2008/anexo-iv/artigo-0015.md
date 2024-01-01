@@ -50,11 +50,13 @@ c) Por um sujeito passivo, nos termos previstos nas alíneas l), m) e n) do n.º
 
 10 - Estão isentas de imposto:
 
-a) As transmissões de bens a título gratuito, para posterior distribuição a pessoas carenciadas, efetuadas ao Estado, a instituições particulares de solidariedade social e a organizações não-governamentais sem fins lucrativos;
+a) As transmissões de bens a título gratuito, para posterior distribuição a pessoas carenciadas ou animais abandonados ou em risco, efetuadas ao Estado, a instituições particulares de solidariedade social e a organizações não-governamentais sem fins lucrativos;
 
 b) As transmissões de livros a título gratuito efetuadas aos departamentos governamentais nas áreas da cultura e da educação, a instituições de caráter cultural e educativo, a centros educativos de reinserção social e a estabelecimentos prisionais;
 
 c) As transmissões de bens a título gratuito efetuadas a entidades integradas na Rede Portuguesa de Museus e destinadas a integrar as respetivas coleções.
+
+> Alterado pelo/a Artigo 243.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 36/2016 - Diário da República n.º 223/2016, Série I de 2016-11-21](https://diariodarepublica.pt/dr/detalhe/lei/36-2016-75774119), em vigor a partir de 2017-01-01
 
