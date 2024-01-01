@@ -40,11 +40,15 @@ e) Transmissões a favor de sujeitos passivos de imposto sobre o rendimento das 
 
 f) Bens de uso pessoal ou doméstico.
 
+g) Donativos entre cônjuge ou unido de facto, descendentes e ascendentes, até ao montante de 5000 (euro).
+
 6 - Para efeitos do presente Código, o conceito de prédio é o definido no Código do Imposto Municipal sobre Imóveis (CIMI).
 
 7 - Os valores e dinheiro depositados em contas conjuntas, guardados em cofres de aluguer ou confiados a qualquer pessoa ou entidade, consideram-se pertencentes em partes iguais aos respectivos titulares, salvo prova em contrário, tanto da Fazenda Nacional como dos interessados.
 
 8 - O disposto no n.º 2 não se aplica às situações previstas na verba n.º 11.2 da Tabela Geral.
+
+> Alterado pelo/a Artigo 252.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 239.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 

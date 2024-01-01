@@ -14,6 +14,10 @@ e) O cônjuge ou unido de facto, descendentes e ascendentes, nas transmissões g
 
 2 - A isenção referida no número anterior não é aplicável às instituições de crédito, sociedades financeiras, empresas de seguros e resseguros ou a outras entidades a elas legalmente equiparadas.
 
+3 - O Estado está ainda isento nas operações realizadas através da Direção-Geral de Tesouro e Finanças, independentemente do titular do encargo do imposto.
+
+> Alterado pelo/a Artigo 252.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 292.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01

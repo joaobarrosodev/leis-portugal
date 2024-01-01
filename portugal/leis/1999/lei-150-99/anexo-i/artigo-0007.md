@@ -28,7 +28,7 @@ m) O reporte de valores mobiliários ou direitos equiparados realizado em mercad
 
 n) O crédito concedido por meio de conta poupança-ordenado, na parte em que não exceda, em cada mês, o montante do salário mensalmente creditado na conta;
 
-o) Os actos, contratos e operações em que as instituições comunitárias ou o Banco Europeu de Investimentos sejam intervenientes ou destinatários;
+o) Os atos, contratos e operações em que as instituições comunitárias, o Banco Europeu de Investimentos ou o Banco Português de Fomento sejam intervenientes ou destinatários;
 
 p) O jogo do bingo e os jogos organizados por instituições de solidariedade social, pessoas coletivas legalmente equiparadas ou pessoas coletivas de utilidade pública que desempenhem, única e exclusiva ou predominantemente, fins de caridade, de assistência ou de beneficência, quando a receita se destine aos seus fins estatutários ou, nos termos da lei, reverta obrigatoriamente a favor de outras entidades;
 
@@ -63,6 +63,8 @@ y) Os contratos de arrendamento habitacional enquadrados no Programa de Apoio ao
 7 - O disposto na alínea e) do n.º 1 apenas se aplica às garantias e operações financeiras diretamente destinadas à concessão de crédito, no âmbito da atividade exercida pelas instituições e entidades referidas naquela alínea.
 
 8 - Sem prejuízo do estabelecido nos n.os 2 e 3, para efeitos do disposto na alínea h) do n.º 1, existe relação de domínio ou grupo, quando uma sociedade, dita dominante, detém, há mais de um ano, direta ou indiretamente, pelo menos, 75 % do capital de outra ou outras sociedades ditas dominadas, desde que tal participação lhe confira mais de 50 % dos direitos de voto.
+
+> Alterado pelo/a Artigo 252.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 30.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07
 
