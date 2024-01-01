@@ -2,7 +2,7 @@
 
 O presente decreto-lei aplica-se aos seguintes regimes de antecipação da idade de pensão de velhice:
 
-a) Quanto aos trabalhadores abrangidos por acordos internacionais na Região Autónoma dos Açores, o previsto na Lei n.º 32/96, de 16 de agosto;
+a) (Revogada.)
 
 b) Quanto aos trabalhadores do interior das minas, das lavarias de minério e dos trabalhadores da extração ou transformação primária da pedra, incluindo a serragem e corte da pedra em bruto, o previsto no Decreto-Lei n.º 195/95, de 28 de julho, na sua redação atual;
 
@@ -21,3 +21,5 @@ h) Quanto aos pilotos comandantes e copilotos de aeronaves de transporte públic
 i) Quanto aos trabalhadores inscritos marítimos da marinha do comércio de longo curso, de cabotagem e costeira e das pescas, o previsto na Portaria de 18 de dezembro de 1975, do Ministério dos Assuntos Sociais, publicada no Diário do Governo, 2.ª série, n.º 1, de 2 de janeiro de 1976, na sua redação atual;
 
 j) Quanto aos trabalhadores inscritos marítimos que exercem atividade na pesca, o previsto no Decreto Regulamentar n.º 40/86, de 12 de setembro, na sua redação atual.
+
+> Alterado pelo/a Artigo 317.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
