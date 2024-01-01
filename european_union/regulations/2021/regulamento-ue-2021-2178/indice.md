@@ -42,7 +42,7 @@
 
 [Modelo: Proporção das CapEx de produtos ou serviços associados a atividades económicas alinhadas pela taxonomia — divulgação relativa ao ano N](anexo-ii/modelo-proporcao-das-capex-de-produtos-ou-servicos-associado.md)
 
-[Modelo: Proporção de OpEx de produtos ou serviços associados a atividades económicas alinhadas pela taxonomia — divulgação relativa ao ano N](anexo-ii/modelo-proporcao-de-opex-de-produtos-ou-servicos-associados.md)
+[Modelo: Proporção das OpEx de produtos ou serviços associados a atividades económicas alinhadas pela taxonomia — divulgação relativa ao ano N](anexo-ii/modelo-proporcao-das-opex-de-produtos-ou-servicos-associados.md)
 
 ## ANEXO III
 
@@ -74,13 +74,13 @@
 
 [MODELO PARA OS ICD DAS INSTITUIÇÕES DE CRÉDITO](anexo-vi/modelo-para-os-icd-das-instituicoes-de-credito.md)
 
-### 0. Resumo dos ICD a divulgar pelas instituições de crédito ao abrigo do artigo 8.º do Regulamento Taxonomia
+[0. Resumo dos ICD a divulgar pelas instituições de crédito ao abrigo do artigo 8.º do Regulamento Taxonomia](anexo-vi/0-resumo-dos-icd-a-divulgar-pelas-instituicoes-de-credito-ao.md)
 
 ### 1. Ativos para o cálculo do RAE
 
 ### 2. Informações setoriais do RAE
 
-### 3. ICD RAE dos stocks
+[3. ICD RAE dos stocks](anexo-vi/3-icd-rae-dos-stocks.md)
 
 ### 4. ICD RAE dos fluxos
 
@@ -122,11 +122,11 @@
 
 [MODELO PARA OS ICD DAS EMPRESAS DE INVESTIMENTO](anexo-viii/modelo-para-os-icd-das-empresas-de-investimento.md)
 
-### 0. Resumo dos ICD a divulgar pelas empresas de investimento ao abrigo do artigo 8.º do Regulamento Taxonomia
+[0. Resumo dos ICD a divulgar pelas empresas de investimento ao abrigo do artigo 8.º do Regulamento Taxonomia](anexo-viii/0-resumo-dos-icd-a-divulgar-pelas-empresas-de-investimento-a.md)
 
-### 1. ICD EI – Serviços de negociação por conta própria
+### 1. ICD EI — Serviços de negociação por conta própria
 
-### 2. ICD EI Outros serviços
+### 2. ICD EI — Outros serviços
 
 ## ANEXO IX
 
@@ -138,7 +138,7 @@
 
 ## ANEXO X
 
-### MODELO PARA OS ICD DAS EMPRESAS DE SEGUROS E DE RESSEGUROS
+### MODELOS PARA OS ICD DAS EMPRESAS DE SEGUROS E DE RESSEGUROS
 
 [Modelo: ICD de subscrição para as empresas de seguros e de resseguros não vida](anexo-x/modelo-icd-de-subscricao-para-as-empresas-de-seguros-e-de-re.md)
 
@@ -154,20 +154,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/436b9811-8b81-11ed-999b-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/66759307-b487-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/436b9811-8b81-11ed-999b-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
+> ([^2^](http://publications.europa.eu/resource/cellar/66759307-b487-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/436b9811-8b81-11ed-999b-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/66759307-b487-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/436b9811-8b81-11ed-999b-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/66759307-b487-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/436b9811-8b81-11ed-999b-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (CE) n.o 1126/2008 da Comissão, de 3 de novembro de 2008, que adota determinadas normas internacionais de contabilidade nos termos do Regulamento (CE) n.o 1606/2002 do Parlamento Europeu e do Conselho (JO L 320 de 29.11.2008, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/66759307-b487-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (CE) n.o 1126/2008 da Comissão, de 3 de novembro de 2008, que adota determinadas normas internacionais de contabilidade nos termos do Regulamento (CE) n.o 1606/2002 do Parlamento Europeu e do Conselho (JO L 320 de 29.11.2008, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/436b9811-8b81-11ed-999b-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) n.o 236/2012 do Parlamento Europeu e do Conselho, de 14 de março de 2012, relativo às vendas a descoberto e a certos aspetos dos *swaps* de risco de incumprimento (JO L 86 de 24.3.2012, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/66759307-b487-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0030)) Regulamento (UE) n.o 236/2012 do Parlamento Europeu e do Conselho, de 14 de março de 2012, relativo às vendas a descoberto e a certos aspetos dos *swaps* de risco de incumprimento (JO L 86 de 24.3.2012, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/436b9811-8b81-11ed-999b-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento de Execução (UE) n.o 680/2014 da Comissão, de 16 de abril de 2014, que estabelece normas técnicas de execução no que diz respeito ao relato para fins de supervisão das instituições de acordo com o Regulamento (UE) n.o 575/2013 do Parlamento Europeu e do Conselho (JO L 191 de 28.6.2014, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/66759307-b487-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0031)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/436b9811-8b81-11ed-999b-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
-
-> ([^9^](http://publications.europa.eu/resource/cellar/436b9811-8b81-11ed-999b-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (UE) n.º 236/2012 do Parlamento Europeu e do Conselho, de 14 de março de 2012, relativo às vendas a descoberto e a certos aspetos dos *swaps* de risco de incumprimento (JO L 86 de 24.3.2012, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/66759307-b487-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0037)) Regulamento (UE) n.º 236/2012 do Parlamento Europeu e do Conselho, de 14 de março de 2012, relativo às vendas a descoberto e a certos aspetos dos *swaps* de risco de incumprimento (JO L 86 de 24.3.2012, p. 1).

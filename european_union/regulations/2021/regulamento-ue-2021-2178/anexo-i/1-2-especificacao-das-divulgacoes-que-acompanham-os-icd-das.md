@@ -8,7 +8,7 @@ a) a forma como o volume de negócios, as despesas de capital e as despesas oper
 
 b) a base de cálculo do volume de negócios, das despesas de capital e das despesas operacionais, incluindo qualquer avaliação da afetação de receitas ou despesas a diferentes atividades económicas.
 
-Relativamente ao volume de negócios e às despesas de capital, as empresas não financeiras devem incluir referências às rubricas relacionadas das demonstrações não financeiras;
+Relativamente ao volume de negócios e às despesas de capital, as empresas não financeiras devem incluir referências às rubricas relacionadas das demonstrações financeiras.
 
 Caso a aplicação de qualquer cálculo tenha sido alterada desde o período de relato anterior, as empresas não financeiras devem explicar por que motivo essas alterações resultam em informações mais fiáveis e pertinentes, bem como fornecer valores comparativos reexpressos.
 

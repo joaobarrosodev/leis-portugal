@@ -20,4 +20,6 @@ Para os títulos de dívida emitidos por uma empresa que beneficia do investimen
 
 Em derrogação do segundo e do terceiro parágrafos do presente ponto 2,4, os títulos de dívida com o objetivo de financiar determinadas atividades ou projetos específicos identificados ou as obrigações sustentáveis do ponto de vista ambiental emitidos por uma empresa que beneficia do investimento são incluídos no numerador até ao limite do valor das atividades económicas alinhadas pela taxonomia que as receitas dessas obrigações e títulos de dívida financiam, com base nas informações prestadas pela empresa que beneficia do investimento.
 
+Em derrogação do segundo e do terceiro parágrafos do presente ponto, os investimentos em imóveis devem ser incluídos no numerador na medida e na proporção em que financiem atividades económicas alinhadas pela taxonomia.
+
 Para o denominador, o total dos ativos deve incluir todos os ativos investidos pelas empresas de investimento por conta própria.

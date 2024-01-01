@@ -2,13 +2,13 @@
 
 As empresas de seguros e de resseguros que não sejam empresas de seguros de vida devem calcular o ICD relacionado com as atividades de subscrição e apresentar as receitas de seguros não vida em termos de «prémios brutos emitidos» ou, consoante o caso, as receitas de resseguro correspondentes às atividades de seguros ou de resseguros alinhadas pela taxonomia, em conformidade com o anexo II, pontos 10.1 e 10.2, do ato delegado no domínio climático. O ICD deve ser representado em termos de percentagem de um dos seguintes valores, consoante o caso:
 
-a) total dos prémios brutos emitidos de seguros não vida;
+a) Total dos prémios brutos emitidos de seguros não vida;
 
-b) total dos prémios brutos emitidos de resseguros;
+b) Total dos prémios brutos emitidos de resseguros não vida;
 
-c) total das receitas de seguros não vida;
+c) Total das receitas de seguros não vida;
 
-d) total das receitas de resseguros.
+d) Total das receitas de resseguros não vida.
 
 As divulgações devem ser discriminadas por objetivo ambiental em termos percentuais e por unidades monetárias, quando disponíveis.
 

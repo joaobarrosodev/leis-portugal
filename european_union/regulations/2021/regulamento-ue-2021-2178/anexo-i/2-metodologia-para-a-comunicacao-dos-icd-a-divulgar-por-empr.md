@@ -10,6 +10,6 @@ c) as empresas não financeiras devem divulgar os ICD estabelecidos nos pontos 1
 
 d) as empresas não financeiras devem identificar a proporção das atividades económicas alinhadas pela taxonomia e a proporção das atividades económicas elegíveis para taxonomia que não cumprem os critérios técnicos de avaliação. No âmbito de uma atividade económica elegível para taxonomia, as empresas não financeiras devem identificar a proporção dessa atividade que está alinhada pela taxonomia;
 
-e) as empresas não financeiras devem identificar as atividades económicas não elegíveis para taxonomia e divulgar a proporção do denominador do ICD do volume de negócios dessas atividades económicas ao nível da empresa ou do grupo;
+e) As empresas não financeiras devem identificar as atividades económicas não elegíveis para taxonomia e divulgar a proporção do denominador dos ICD do volume de negócios, das despesas de capital e das despesas operacionais dessas atividades económicas ao nível da empresa ou do grupo;
 
 f) os ICD devem ser fornecidos ao nível da empresa individual, caso essa empresa elabore apenas demonstrações não financeiras individuais, ou ao nível do grupo, caso a empresa elabore demonstrações não financeiras consolidadas.

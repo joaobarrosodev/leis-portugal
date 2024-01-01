@@ -12,8 +12,6 @@ Para efeitos do presente número, o primeiro período de comunicação de inform
 
 As empresas financeiras utilizam os dados e indicadores-chave de desempenho mais recentes disponíveis em relação às suas contrapartes para calcularem os seus próprios indicadores-chave de desempenho.
 
-5. Os indicadores-chave de desempenho só abrangem os objetivos de mitigação das alterações climáticas e de adaptação às alterações climáticas até 12 meses após a data de aplicação dos regulamentos delegados que contêm os critérios técnicos de avaliação para os outros objetivos ambientais e que tenham sido adotados em conformidade com o artigo 12.º, n.º 2, com o artigo 13.º, n.º 2, com o artigo 14.º, n.º 2, e com o artigo 15.º, n.º 2, do Regulamento (UE) 2020/852.
-
 6.
 
 As empresas não financeiras e as empresas financeiras divulgam o montante e a proporção de:

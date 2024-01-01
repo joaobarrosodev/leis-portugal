@@ -1,6 +1,6 @@
 #### 1.1. Especificação dos indicadores-chave de desempenho (ICD)
 
-A proporção do volume de negócios a que se refere o artigo 8.º, n.º 2, alínea a), do Regulamento (UE) 2020/852 é calculada como a parte do volume de negócios líquido resultante de produtos ou serviços, nomeadamente intangíveis, associada a atividades económicas alinhadas pela taxonomia (numerador) dividida pelo volume de negócios líquido (denominador), na aceção do artigo 2.º, ponto 5, da Diretiva 2013/34/UE. O volume de negócios deve cobrir o rendimento reconhecido nos termos da Norma Internacional de Contabilidade (IAS) 1, parágrafo 82, alínea a), tal como adotada pelo Regulamento (CE) n.º 1126/2008 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/436b9811-8b81-11ed-999b-01aa75ed71a1.0020.02/DOC_1#E0005)).
+A proporção do volume de negócios a que se refere o artigo 8.º, n.º 2, alínea a), do Regulamento (UE) 2020/852 é calculada como a parte do volume de negócios líquido resultante de produtos ou serviços, nomeadamente intangíveis, associada a atividades económicas alinhadas pela taxonomia (numerador) dividida pelo volume de negócios líquido (denominador), na aceção do artigo 2.º, ponto 5, da Diretiva 2013/34/UE. O volume de negócios deve cobrir o rendimento reconhecido nos termos da Norma Internacional de Contabilidade (IAS) 1, parágrafo 82, alínea a), tal como adotada pelo Regulamento (CE) n.º 1126/2008 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/66759307-b487-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0005)).
 
 O ICD referido no primeiro parágrafo deve excluir do seu numerador a parte do volume de negócios líquido resultante de produtos e serviços associados a atividades económicas que tenham sido adaptadas às alterações climáticas em conformidade com o artigo 11.º, n.º 1, alínea a), do Regulamento (UE) 2020/852 e em conformidade com o anexo II do Regulamento Delegado (UE) 2021/2139, a menos que essas atividades:
 
@@ -48,7 +48,7 @@ Quando os critérios técnicos de avaliação relevantes forem alterados antes d
 
 Quando o plano CapEx não cumprir as condições referidas no segundo parágrafo do ponto 1.1.2.2, os ICD CapEx anteriormente publicados deverão ser reexpressos.
 
-O numerador deve também incluir a parte das CapEx relativa à adaptação das atividades económicas às alterações climáticas em conformidade com o anexo II do ato delegado no domínio climático. O numerador deve apresentar uma discriminação da parte das CapEx afetada a uma contribuição substancial para a adaptação às alterações climáticas.
+O numerador deve incluir a parte das CapEx referida no primeiro parágrafo do presente ponto que contribui substancialmente para algum dos objetivos ambientais. O numerador deve apresentar uma discriminação da parte das CapEx afetada a uma contribuição substancial para cada objetivo ambiental.
 
 A proporção das OpEx referida no artigo 8.º, n.º 2, alínea b), do Regulamento (UE) 2020/852 é calculada como o quociente entre o numerador e o denominador especificados nos pontos 1.1.3.1 e 1.1.3.2 do presente anexo.
 
@@ -68,7 +68,7 @@ O plano CapEx referido no primeiro parágrafo do presente ponto 1.1.3.2 deve pre
 
 Os custos de investigação e de desenvolvimento já contabilizados no ICD CapEx não devem ser contabilizados como OpEx.
 
-O numerador deve também incluir a parte das OpEx relativa à adaptação das atividades económicas às alterações climáticas em conformidade com o anexo II do ato delegado no domínio climático. O numerador deve conter uma discriminação da parte das OpEx afetada a uma contribuição substancial para a adaptação às alterações climáticas.
+O numerador deve incluir a parte das OpEx referida no primeiro parágrafo do presente ponto que contribui substancialmente para algum dos objetivos ambientais. O numerador deve conter uma discriminação da parte das OpEx afetada a uma contribuição substancial para cada objetivo ambiental.
 
 Quando as despesas operacionais não forem significativas no quadro do modelo de negócios das empresas não financeiras, essas empresas devem:
 

@@ -26,4 +26,18 @@ As empresas de seguros e de resseguros divulgam também a proporção das suas a
 
 Os pontos 1.2.3 e 1.2.4 do anexo são aplicáveis a partir de 1 de janeiro de 2026.
 
+6. De 1 de janeiro de 2024 até 31 de dezembro de 2024, as empresas não financeiras só divulgam a proporção de atividades económicas elegíveis para taxonomia e não elegíveis para taxonomia nos termos do Regulamento Delegado (UE) 2023/2486, do anexo I, secções 3.18 a 3.21 e 6.18 a 6.20, do Regulamento Delegado (UE) 2021/2139 e do anexo II, secções 5.13, 7.8, 8.4, 9.3, 14.1 e 14.2, do Regulamento Delegado (UE) 2021/2139 no total do seu volume de negócios e das suas despesas de capital e despesas operacionais e as informações qualitativas referidas no anexo I, secção 1.2, relevantes para essa divulgação.
+
+Os indicadores-chave de desempenho das empresas não financeiras abrangem as atividades económicas definidas no Regulamento Delegado (UE) 2023/2486, no anexo I, secções 3.18 a 3.21 e 6.18 a 6.20, do Regulamento Delegado (UE) 2021/2139 e no anexo II, secções 5.13, 7.8, 8.4, 9.3, 14.1 e 14.2, do Regulamento Delegado (UE) 2021/2139 a partir de 1 de janeiro de 2025.
+
+7.
+
+De 1 de janeiro de 2024 a 31 de dezembro de 2025, as instituições financeiras só divulgam:
+
+a) A proporção, nos seus ativos cobertos, de exposições a atividades económicas não elegíveis para taxonomia e elegíveis para taxonomia nos termos do Regulamento Delegado (UE) 2023/2486, do anexo I, secções 3.18 a 3.21 e 6.18 a 6.20, do Regulamento Delegado (UE) 2021/2139 e do anexo II, secções 5.13, 7.8, 8.4, 9.3, 14.1 e 14.2, do Regulamento Delegado (UE) 2021/2139;
+
+b) As informações qualitativas referidas no anexo XI relativas às atividades económicas referidas na alínea a).
+
+Os indicadores-chave de desempenho das empresas financeiras abrangem as atividades económicas definidas no Regulamento Delegado (UE) 2023/2486, no anexo I, secções 3.18 a 3.21 e 6.18 a 6.20, do Regulamento Delegado (UE) 2021/2139 e no anexo II, secções 5.13, 7.8, 8.4, 9.3, 14.1 e 14.2, do Regulamento Delegado (UE) 2021/2139 a partir de 1 de janeiro de 2026.
+
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
