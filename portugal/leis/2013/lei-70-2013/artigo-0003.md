@@ -1,15 +1,27 @@
 ###### Artigo 3.º — Natureza e finalidades
 
-1 - O FCT e o FGCT são fundos destinados a assegurar o direito dos trabalhadores ao recebimento efetivo de metade do valor da compensação devida por cessação do contrato de trabalho, calculada nos termos do artigo 366.º do Código do Trabalho.
+1 - O FCT é um fundo destinado a:
 
-2 - O FCT e o FGCT são fundos autónomos, têm personalidade jurídica e não integram o perímetro de consolidação da segurança social nem o orçamento da segurança social.
+a) Apoiar os custos e investimentos com habitação dos trabalhadores;
 
-3 - O FCT e o FGCT são fundos de adesão individual e obrigatória, pelo empregador, podendo este, no entanto, aderir a ME, em alternativa à adesão ao FCT, nos termos do estabelecido no n.º 6 e no artigo 36.º
+b) Apoiar outros investimentos realizados de comum acordo entre entidades empregadoras e estruturas representativas dos trabalhadores;
 
-4 - O FCT é um fundo de capitalização individual, que visa garantir o pagamento até metade do valor da compensação devida por cessação do contrato de trabalho, calculada nos termos do artigo 366.º do Código do Trabalho, e que responde até ao limite dos montantes entregues pelo empregador e eventual valorização positiva.
+c) Financiar a qualificação e a formação certificada dos trabalhadores;
 
-5 - O FGCT é um fundo de natureza mutualista, que visa garantir o valor necessário à cobertura de metade do valor da compensação devida por cessação do contrato de trabalho calculada nos termos do artigo 366.º do Código do Trabalho, subtraído do montante já pago pelo empregador ao trabalhador.
+d) Assegurar o direito dos trabalhadores ao recebimento efetivo de metade do valor da compensação devida por cessação do contrato de trabalho, calculada nos termos do artigo 366.º do Código do Trabalho, para os casos em que os empregadores tenham contribuído para o FCT.
 
-6 - O FGCT não responde por qualquer valor sempre que o empregador já tenha pago ao trabalhador valor igual ou superior a metade da compensação devida por cessação do contrato de trabalho calculada nos termos do artigo 366.º do Código do Trabalho.
+2 - O FGCT é um fundo destinado a assegurar o direito dos trabalhadores ao recebimento efetivo de metade do valor da compensação devida por cessação do contrato de trabalho, calculada nos termos do artigo 366.º do Código do Trabalho.
 
-7 - O ME é um meio alternativo ao FCT, pelo qual o empregador fica vinculado a conceder ao trabalhador garantia igual à que resultaria da vinculação do empregador ao FCT, nos termos definidos no n.º 4.
+3 - O FCT e o FGCT são fundos autónomos, têm personalidade jurídica e não integram o perímetro de consolidação da segurança social nem o orçamento da segurança social.
+
+4 - O FCT é um fundo contabilisticamente fechado constituído pelos saldos das contas globais dos empregadores, correspondendo cada uma ao valor total dos saldos das contas de registo individualizado dos trabalhadores.
+
+5 - O FGCT é um fundo de adesão individual e obrigatória, pelo empregador.
+
+6 - O FGCT é um fundo de natureza mutualista, que visa garantir o valor necessário à cobertura de metade do valor da compensação devida por cessação do contrato de trabalho calculada nos termos do artigo 366.º do Código do Trabalho, subtraído do montante já pago pelo empregador ao trabalhador.
+
+7 - (Revogado.)
+
+8 - O FGCT não responde por qualquer valor sempre que o empregador já tenha pago ao trabalhador valor igual ou superior a metade da compensação devida por cessação do contrato de trabalho calculada nos termos do artigo 366.º do Código do Trabalho.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 115/2023 - Diário da República n.º 241/2023, Série I de 2023-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2023-261867080), em vigor a partir de 2024-01-01

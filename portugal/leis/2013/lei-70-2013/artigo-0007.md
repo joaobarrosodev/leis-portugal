@@ -14,8 +14,10 @@ d) Descrição dos critérios relativos a encargos a suportar;
 
 e) As regras e o método de cálculo do valor dos ativos.
 
-3 - O regulamento de gestão do FGCT deve ainda prever o seu valor global mínimo anual, para efeitos da alínea b) do n.º 1 do artigo 45.º, que nunca deve ser inferior ao custo dos valores pagos no ano anterior, acrescidos de 50 % do valor total remanescente, sem prejuízo do disposto no n.º 2 do artigo 45.º
+3 - (Revogado.)
 
 4 - Os regulamentos de gestão do FCT e do FGCT são publicados no Diário da República.
 
 5 - Os regulamentos internos do FCT e do FGCT são elaborados pelo presidente de cada conselho de gestão e sujeitos à aprovação do respetivo conselho de gestão.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 115/2023 - Diário da República n.º 241/2023, Série I de 2023-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2023-261867080)

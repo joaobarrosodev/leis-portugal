@@ -4,10 +4,12 @@
 
 a) Os valores pagos a título de compensação;
 
-b) As transferências do FGCT para o FCT, e para mecanismos equivalentes, de 50 % dos saldos anuais excedentários do fundo previstos no regulamento de gestão;
+b)  [Revogada.]
 
 c) As despesas de administração e de gestão;
 
 d) Outras despesas relacionadas com o Fundo e previstas no respetivo regulamento de gestão.
 
-2 - As transferências de saldos anuais do FGCT para o FCT, e para mecanismos equivalentes, previstas na alínea b) do número anterior só têm lugar decorridos três anos após a constituição do FGCT, excetuando verificação antecipada de saldos sustentáveis.
+2 -  (Revogado.)
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 115/2023 - Diário da República n.º 241/2023, Série I de 2023-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2023-261867080)

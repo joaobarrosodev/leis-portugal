@@ -4,20 +4,20 @@
 
 2 - O FGCT não responde por qualquer valor sempre que o empregador já tenha pago ao trabalhador valor igual ou superior a metade da compensação devida por cessação do contrato de trabalho calculada nos termos do artigo 366.º do Código do Trabalho.
 
-3 - O FGCT efetua o pagamento referido nos números anteriores mediante requerimento do trabalhador, no qual consta, designadamente, a identificação do requerente, do empregador e, sendo o caso, do ME.
+3 - O FGCT efetua o pagamento referido nos números anteriores mediante requerimento do trabalhador, no qual consta, designadamente, a identificação do requerente e do empregador.
 
-4 - Para pagamento ao trabalhador, o FGCT solicita ao FCT informação relativa:
-
-a) Aos montantes pagos ao empregador;
-
-b) Aos montantes disponíveis na conta de registo individualizado do trabalhador.
+4 - (Revogado.)
 
 5 - Para pagamento ao trabalhador, o FGCT solicita ainda ao empregador informação relativa à cessação do contrato de trabalho, nomeadamente a que título esta operou, bem como relativa aos montantes eventualmente pagos pelo empregador ao trabalhador a título de compensação, devida por cessação do contrato de trabalho, calculada nos termos do artigo 366.º do Código do Trabalho.
 
-6 - O FCT e o empregador devem prestar a informação solicitada nos números anteriores no prazo de quatro dias.
+6 - O empregador deve prestar a informação solicitada no número anterior no prazo de quatro dias.
 
-7 - Os montantes referidos na alínea b) do n.º 4 devem ser remetidos ao FGCT no prazo de 4 dias a contar da data do pedido de transferência dos montantes.
+7 - (Revogado.)
 
-8 - O disposto nos números anteriores é aplicável a ME, com as necessárias adaptações.
+8 - (Revogado.)
 
-9 - Constitui contraordenação grave o incumprimento, por parte do empregador, do disposto no n.º 6.
+9 - O valor do património do FGCT corresponde ao montante máximo disponível para o pagamento das suas obrigações.
+
+10 - Constitui contraordenação grave o incumprimento, por parte do empregador, do disposto no n.º 6.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 115/2023 - Diário da República n.º 241/2023, Série I de 2023-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2023-261867080), em vigor a partir de 2024-01-01

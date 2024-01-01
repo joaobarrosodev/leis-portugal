@@ -9,3 +9,5 @@
 4 - Nos casos referidos nos n.os 2 e 3, tem aplicação o disposto nos n.os 2 a 7 do artigo seguinte, com as necessárias adaptações.
 
 5 - Constitui contraordenação muito grave a violação do disposto na parte final do n.º 1 e nos n.os 2 e 3.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 115/2023 - Diário da República n.º 241/2023, Série I de 2023-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2023-261867080), em vigor a partir de 2024-01-01

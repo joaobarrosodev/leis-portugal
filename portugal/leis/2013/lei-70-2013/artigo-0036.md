@@ -23,3 +23,5 @@
 11 - Constitui contraordenação muito grave a violação do disposto no n.º 2, na parte final do n.º 3, na parte final do n.º 4 e a comunicação prévia prevista no n.º 9.
 
 12 - Constitui contraordenação muito grave a não entrega, total ou parcial, pelo empregador ao trabalhador, em prazo igual ou inferior ao estabelecido no n.º 2 do artigo 56.º, do valor reembolsado por ME, por conta da obrigação de pagamento de compensação calculada nos termos do artigo 366.º do Código do Trabalho.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 115/2023 - Diário da República n.º 241/2023, Série I de 2023-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2023-261867080), em vigor a partir de 2024-01-01

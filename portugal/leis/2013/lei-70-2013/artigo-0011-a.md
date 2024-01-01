@@ -6,4 +6,6 @@
 
 3 - Constitui contraordenação grave a violação da retoma das entregas nos termos previstos na parte final do número anterior.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 115/2023 - Diário da República n.º 241/2023, Série I de 2023-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2023-261867080), em vigor a partir de 2024-01-01
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 210/2015 - Diário da República n.º 188/2015, Série I de 2015-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2015-70386137), em vigor a partir de 2015-11-24, produz efeitos a partir de 2013-10-01

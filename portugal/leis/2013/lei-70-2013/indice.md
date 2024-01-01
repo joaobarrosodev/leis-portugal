@@ -76,6 +76,10 @@
 
 [Artigo 31.º — Saldo](artigo-0031.md)
 
+[Artigo 31.º-A — Modelação do acesso aos saldos das contas globais do empregador](artigo-0031-a.md)
+
+[Artigo 31.º-B — Mobilização do Fundo de Compensação do Trabalho](artigo-0031-b.md)
+
 [Artigo 32.º — Informação](artigo-0032.md)
 
 [Artigo 33.º — Pagamento ao trabalhador](artigo-0033.md)
@@ -108,6 +112,8 @@
 
 [Artigo 45.º — Despesas do fundo de garantia de compensação do trabalho](artigo-0045.md)
 
+[Artigo 45.º-A — Pagamento ao trabalhador](artigo-0045-a.md)
+
 [Artigo 46.º — Procedimento](artigo-0046.md)
 
 [Artigo 47.º — Prazo de apreciação](artigo-0047.md)
@@ -118,7 +124,9 @@
 
 [Artigo 50.º — Regime subsidiário](artigo-0050.md)
 
-### Capítulo VI — Regularização da dívida ao Fundo de Compensação do Trabalho e ao Fundo de Garantia de Compensação do Trabalho
+### Capítulo VI — Regularização da dívida ao Fundo de Garantia de Compensação do Trabalho
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 115/2023 - Diário da República n.º 241/2023, Série I de 2023-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2023-261867080), em vigor a partir de 2024-01-01
 
 [Artigo 51.º — Regularização da dívida](artigo-0051.md)
 

@@ -31,3 +31,7 @@ v) Conservar documentos.
 5 - O IGFSS, I. P., assegura ainda o funcionamento do FGCT, celebrando, para o efeito, protocolos com o ISS, I. P., ou com as instituições de segurança social competentes das regiões autónomas.
 
 6 - A gestão económica e financeira do FCT e do FGCT é disciplinada pelos respetivos planos de atividades, orçamentos, relatórios de contas e balanços anuais.
+
+7 - O IGFSS, I. P., pode, mediante protocolo aprovado pelo conselho de gestão do FGCT, proceder à contratualização da gestão de parte do património do fundo com o IGFCSS, I. P.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 115/2023 - Diário da República n.º 241/2023, Série I de 2023-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2023-261867080), em vigor a partir de 2024-01-01
