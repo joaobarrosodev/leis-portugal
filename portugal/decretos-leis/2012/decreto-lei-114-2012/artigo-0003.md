@@ -17,3 +17,5 @@ e) Autorizar a realização de filmagens e tomada de imagens;
 f) Assegurar, no âmbito das respetivas atribuições, a representação da DRC em sede da elaboração dos planos diretores municipais.
 
 3 - O diretor regional identifica o titular de cargo de direção intermédia que o substitui nas suas faltas e impedimentos.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 78/2023 - Diário da República n.º 171/2023, Série I de 2023-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2023-221225699), em vigor a partir de 2024-01-01
