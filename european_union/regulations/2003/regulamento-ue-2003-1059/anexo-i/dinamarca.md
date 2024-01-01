@@ -1,8 +1,8 @@
-#### DINAMARCA
+### DINAMARCA
 
-| **Code** | NUTS 1 | NUTS 2 | NUTS 3 |
+| Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **DK** |  |  |  |
+| DK |  |  |  |
 | DK0 | Danmark |  |  |
 | DK01 |  | Hovedstaden |  |
 | DK011 |  |  | Byen København |

@@ -76,13 +76,11 @@
 
 [ESLOVÉNIA](anexo-i/eslovenia.md)
 
-[ESLOVÁQUIA](anexo-i/eslovaquia.md)
+[SLOVAKIA](anexo-i/slovakia.md)
 
 [FINLÂNDIA](anexo-i/finlandia.md)
 
 [SUÉCIA](anexo-i/suecia.md)
-
-[REINO UNIDO](anexo-i/reino-unido.md)
 
 ## ANEXO II
 
@@ -94,4 +92,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/623dbad6-3079-11ea-af81-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Regulamento (UE) n.º 1089/2010 da Comissão, de 23 de novembro de 2010, que estabelece as disposições de execução da Diretiva 2007/2/CE do Parlamento Europeu e do Conselho relativamente à interoperabilidade dos conjuntos e serviços de dados geográficos (JO L 323 de 8.12.2010, p. 11).
+> ([^1^](http://publications.europa.eu/resource/cellar/fdba70cd-7d4a-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1089/2010 da Comissão, de 23 de novembro de 2010, que estabelece as disposições de execução da Diretiva 2007/2/CE do Parlamento Europeu e do Conselho relativamente à interoperabilidade dos conjuntos e serviços de dados geográficos (JO L 323 de 8.12.2010, p. 11).

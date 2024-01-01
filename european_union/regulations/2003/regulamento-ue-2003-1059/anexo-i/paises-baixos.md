@@ -1,17 +1,17 @@
-#### PAÍSES BAIXOS
+### PAÍSES BAIXOS
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **NL** |  |  |  |
+| NL |  |  |  |
 | NL1 | Noord-Nederland |  |  |
 | NL11 |  | Groningen |  |
-| NL111 |  |  | Oost-Groningen |
 | NL112 |  |  | Delfzijl en omgeving |
-| NL113 |  |  | Overig Groningen |
+| NL114 |  |  | Oost-Groningen |
+| NL115 |  |  | Overig Groningen |
 | NL12 |  | Friesland (NL) |  |
-| NL124 |  |  | Noord-Friesland |
-| NL125 |  |  | Zuidwest-Friesland |
 | NL126 |  |  | Zuidoost-Friesland |
+| NL127 |  |  | Noord-Friesland |
+| NL128 |  |  | Zuidwest-Friesland |
 | NL13 |  | Drenthe |  |
 | NL131 |  |  | Noord-Drenthe |
 | NL132 |  |  | Zuidoost-Drenthe |
@@ -29,32 +29,32 @@
 | NL23 |  | Flevoland |  |
 | NL230 |  |  | Flevoland |
 | NL3 | West-Nederland |  |  |
-| NL31 |  | Utrecht |  |
-| NL310 |  |  | Utrecht |
 | NL32 |  | Noord-Holland |  |
 | NL321 |  |  | Kop van Noord-Holland |
 | NL323 |  |  | IJmond |
-| NL324 |  |  | Agglomeratie Haarlem |
 | NL325 |  |  | Zaanstreek |
 | NL327 |  |  | Het Gooi en Vechtstreek |
 | NL328 |  |  | Alkmaar en omgeving |
-| NL329 |  |  | Groot-Amsterdam |
-| NL33 |  | Zuid-Holland |  |
-| NL332 |  |  | Agglomeratie ’s-Gravenhage |
-| NL333 |  |  | Delft en Westland |
-| NL337 |  |  | Agglomeratie Leiden en Bollenstreek |
-| NL33A |  |  | Zuidoost-Zuid-Holland |
-| NL33B |  |  | Oost-Zuid-Holland |
-| NL33C |  |  | Groot-Rijnmond |
+| NL32A |  |  | Agglomeratie Haarlem |
+| NL32B |  |  | Groot-Amsterdam |
 | NL34 |  | Zeeland |  |
 | NL341 |  |  | Zeeuwsch-Vlaanderen |
 | NL342 |  |  | Overig Zeeland |
+| NL35 |  | Utrecht |  |
+| NL350 |  |  | Utrecht |
+| NL36 |  | Zuid-Holland |  |
+| NL361 |  |  | Agglomeratie ’s-Gravenhage |
+| NL362 |  |  | Delft en Westland |
+| NL363 |  |  | Agglomeratie Leiden en Bollenstreek |
+| NL364 |  |  | Zuidoost-Zuid-Holland |
+| NL365 |  |  | Oost-Zuid-Holland |
+| NL366 |  |  | Groot-Rijnmond |
 | NL4 | Zuid-Nederland |  |  |
 | NL41 |  | Noord-Brabant |  |
 | NL411 |  |  | West-Noord-Brabant |
-| NL412 |  |  | Midden-Noord-Brabant |
-| NL413 |  |  | Noordoost-Noord-Brabant |
 | NL414 |  |  | Zuidoost-Noord-Brabant |
+| NL415 |  |  | Midden-Noord-Brabant |
+| NL416 |  |  | Noordoost-Noord-Brabant |
 | NL42 |  | Limburg (NL) |  |
 | NL421 |  |  | Noord-Limburg |
 | NL422 |  |  | Midden-Limburg |

@@ -1,13 +1,13 @@
-#### BÉLGICA
+### BÉLGICA
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **BE** |  |  |  |
+| BE |  |  |  |
 | BE1 | Région de Bruxelles-Capitale/Brussels Hoofdstedelijk Gewest |  |  |
 | BE10 |  | Région de Bruxelles-Capitale/Brussels Hoofdstedelijk Gewest |  |
-| BE100 |  |  | Arr. [(^1^)](http://publications.europa.eu/resource/cellar/623dbad6-3079-11ea-af81-01aa75ed71a1.0019.03/DOC_1#E0002) de Bruxelles-Capitale/Arr. Brussel-Hoofdstad |
+| BE100 |  |  | Arr. [(^1^)](http://publications.europa.eu/resource/cellar/fdba70cd-7d4a-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0002) de Bruxelles-Capitale/Arr. Brussel-Hoofdstad |
 | BE2 | Vlaams Gewest |  |  |
-| BE21 |  | Prov. [(^2^)](http://publications.europa.eu/resource/cellar/623dbad6-3079-11ea-af81-01aa75ed71a1.0019.03/DOC_1#E0003) Antwerpen |  |
+| BE21 |  | Prov. [(^2^)](http://publications.europa.eu/resource/cellar/fdba70cd-7d4a-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0003) Antwerpen |  |
 | BE211 |  |  | Arr. Antwerpen |
 | BE212 |  |  | Arr. Mechelen |
 | BE213 |  |  | Arr. Turnhout |
@@ -35,7 +35,7 @@
 | BE257 |  |  | Arr. Tielt |
 | BE258 |  |  | Arr. Veurne |
 | BE3 | Région wallonne |  |  |
-| BE31 |  | Prov. Brabant Wallon |  |
+| BE31 |  | Prov. Brabant wallon |  |
 | BE310 |  |  | Arr. Nivelles |
 | BE32 |  | Prov. Hainaut |  |
 | BE323 |  |  | Arr. Mons |
@@ -64,4 +64,4 @@
 | BEZ | Extra-Regio NUTS 1 |  |  |
 | BEZZ |  | Extra-Regio NUTS 2 |  |
 | BEZZZ |  |  | Extra-Regio NUTS 3 |
-| (^1^)Arr. stands for Arrondissement administratif in French or Administratief arrondissement in Dutch. (^2^)Prov. stands for Province in French or Provincie in Dutch. |  |  |  |
+| (^1^) Arr. corresponde a «Arrondissement administratif» em francês ou «Administratief arrondissement» em neerlandês. (^2^) Prov. corresponde a «Province» em francês ou «Provincie» em neerlandês. |  |  |  |

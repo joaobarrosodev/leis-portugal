@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-12-19 | REGULAMENTO (UE) 2016/2066 |
 | 2018-01-18 | REGULAMENTO (UE) 2017/2391 |
 | 2019-11-13 | REGULAMENTO DELEGADO (UE) 2019/1755 |
+| 2024-01-01 | REGULAMENTO DELEGADO (UE) 2023/674 |

@@ -1,8 +1,8 @@
-#### ALEMANHA
+### ALEMANHA
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **DE** |  |  |  |
+| DE |  |  |  |
 | DE1 | Baden-Württemberg |  |  |
 | DE11 |  | Stuttgart |  |
 | DE111 |  |  | Stuttgart, Stadtkreis |
@@ -438,26 +438,25 @@
 | DEG01 |  |  | Erfurt, Kreisfreie Stadt |
 | DEG02 |  |  | Gera, Kreisfreie Stadt |
 | DEG03 |  |  | Jena, Kreisfreie Stadt |
-| DEG04 |  |  | Suhl, Kreisfreie Stadt |
 | DEG05 |  |  | Weimar, Kreisfreie Stadt |
 | DEG06 |  |  | Eichsfeld |
 | DEG07 |  |  | Nordhausen |
 | DEG09 |  |  | Unstrut-Hainich-Kreis |
 | DEG0A |  |  | Kyffhäuserkreis |
-| DEG0B |  |  | Schmalkalden-Meiningen |
 | DEG0C |  |  | Gotha |
 | DEG0D |  |  | Sömmerda |
 | DEG0E |  |  | Hildburghausen |
-| DEG0F |  |  | Ilm-Kreis |
 | DEG0G |  |  | Weimarer Land |
-| DEG0H |  |  | Sonneberg |
-| DEG0I |  |  | Saalfeld-Rudolstadt |
 | DEG0J |  |  | Saale-Holzland-Kreis |
 | DEG0K |  |  | Saale-Orla-Kreis |
 | DEG0L |  |  | Greiz |
 | DEG0M |  |  | Altenburger Land |
-| DEG0N |  |  | Eisenach, Kreisfreie Stadt |
-| DEG0P |  |  | Wartburgkreis |
+| DEG0Q |  |  | Schmalkalden-Meiningen |
+| DEG0R |  |  | Wartburgkreis |
+| DEG0S |  |  | Suhl, Kreisfreie Stadt |
+| DEG0T |  |  | Ilm-Kreis |
+| DEG0U |  |  | Saalfeld-Rudolstadt |
+| DEG0V |  |  | Sonneberg |
 | DEZ | Extra-Regio NUTS 1 |  |  |
 | DEZZ |  | Extra-Regio NUTS 2 |  |
 | DEZZZ |  |  | Extra-Regio NUTS 3 |

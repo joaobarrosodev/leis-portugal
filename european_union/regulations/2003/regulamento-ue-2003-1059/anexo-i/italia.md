@@ -1,8 +1,8 @@
-#### ITÁLIA
+### ITÁLIA
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **IT** |  |  |  |
+| IT |  |  |  |
 | ITC | Nord-Ovest |  |  |
 | ITC1 |  | Piemonte |  |
 | ITC11 |  |  | Torino |
@@ -63,7 +63,7 @@
 | ITF62 |  |  | Crotone |
 | ITF63 |  |  | Catanzaro |
 | ITF64 |  |  | Vibo Valentia |
-| ITF65 |  |  | Reggio di Calabria |
+| ITF65 |  |  | Reggio Calabria |
 | ITG | Isole |  |  |
 | ITG1 |  | Sicilia |  |
 | ITG11 |  |  | Trapani |
@@ -82,7 +82,7 @@
 | ITG2G |  |  | Oristano |
 | ITG2H |  |  | Sud Sardegna |
 | ITH | Nord-Est |  |  |
-| ITH1 |  | Provincia Autonoma di Bolzano/Bozen [(^1^)](http://publications.europa.eu/resource/cellar/623dbad6-3079-11ea-af81-01aa75ed71a1.0019.03/DOC_1#E0004) |  |
+| ITH1 |  | Provincia Autonoma di Bolzano/Bozen [(^1^)](http://publications.europa.eu/resource/cellar/fdba70cd-7d4a-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0004) |  |
 | ITH10 |  |  | Bolzano-Bozen |
 | ITH2 |  | Provincia Autonoma di Trento |  |
 | ITH20 |  |  | Trento |
@@ -139,4 +139,4 @@
 | ITZ | Extra-Regio NUTS 1 |  |  |
 | ITZZ |  | Extra-Regio NUTS 2 |  |
 | ITZZZ |  |  | Extra-Regio NUTS 3 |
-| (^1^)The Provincia Autonoma di Bolzano/Bozen and the Provincia Autonoma di Trento make up the region Trentino Alto Adige/Südtirol. |  |  |  |
+| (^1^) A Provincia Autonoma di Bolzano/Bozen e a Provincia Autonoma di Trento constituem a região Trentino-Alto Adige/Südtirol. |  |  |  |

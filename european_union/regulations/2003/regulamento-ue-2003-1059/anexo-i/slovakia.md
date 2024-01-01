@@ -1,8 +1,8 @@
-#### ESLOVÁQUIA
+### SLOVAKIA
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **SK** |  |  |  |
+| SK |  |  |  |
 | SK0 | Slovensko |  |  |
 | SK01 |  | Bratislavský kraj |  |
 | SK010 |  |  | Bratislavský kraj |

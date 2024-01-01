@@ -1,8 +1,8 @@
-#### HUNGRIA
+### HUNGRIA
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **HU** |  |  |  |
+| HU |  |  |  |
 | HU1 | Közép-Magyarország |  |  |
 | HU11 |  | Budapest |  |
 | HU110 |  |  | Budapest |
@@ -33,7 +33,7 @@
 | HU33 |  | Dél-Alföld |  |
 | HU331 |  |  | Bács-Kiskun |
 | HU332 |  |  | Békés |
-| HU333 |  |  | Csongrád |
+| HU333 |  |  | Csongrád-Csanád |
 | HUZ | Extra-Regio NUTS 1 |  |  |
 | HUZZ |  | Extra-Regio NUTS 2 |  |
 | HUZZZ |  |  | Extra-Regio NUTS 3 |
