@@ -32,6 +32,8 @@
 
 ### Capítulo IV — Modalidades de apoio
 
+[Artigo 12.º — Modalidades dos apoios no âmbito da acção social escolar](artigo-0012.md)
+
 #### Secção I — Apoios alimentares
 
 [Artigo 13.º — Natureza dos apoios alimentares](artigo-0013.md)
