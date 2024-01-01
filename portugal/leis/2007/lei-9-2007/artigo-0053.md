@@ -12,4 +12,6 @@
 
 6 - As escalas indiciárias aplicáveis nas carreiras que integram os corpos especiais do SIED, do SIS e das estruturas comuns são estabelecidas em diploma complementar.
 
-7 - O valor do índice 100 aplicável às carreiras a que se refere o número anterior é fixado por despacho conjunto do Primeiro-Ministro e dos membros do Governo responsáveis pelas áreas das finanças e da Administração Pública.
+7 - (Revogado.)
+
+> Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 133/2023 - Diário da República n.º 249/2023, Série I de 2023-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2023-835809051), em vigor a partir de 2024-01-01
