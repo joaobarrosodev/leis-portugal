@@ -16,12 +16,14 @@ b) 'Programas municipais de oferta para alojamento estudantil', os programas de 
 
 6 - A isenção prevista no n.º 3 depende de reconhecimento pelo membro do Governo responsável pela área das finanças.
 
-7 - Ficam isentos de tributação em IRS e IRC os ganhos provenientes da alienação onerosa, ao Estado, às Regiões Autónomas, às entidades públicas empresariais na área da habitação ou às autarquias locais, de imóveis para habitação, com exceção:
+7 - Ficam isentos de tributação em IRS e IRC os ganhos provenientes da alienação onerosa, ao Estado, às regiões autónomas, às entidades públicas empresariais na área da habitação ou às autarquias locais, de imóveis para habitação e terrenos para construção, com exceção:
 
 a) Dos ganhos realizados por residentes com domicílio fiscal em país, território ou região sujeito a um regime fiscal mais favorável, constante de lista aprovada por portaria do membro do Governo responsável pela área das finanças;
 
 b) Dos ganhos decorrentes de alienações onerosas através do exercício de direito de preferência.
 
 8 - Os rendimentos isentos nos termos dos números anteriores são englobados, em sede de IRS, para efeitos de determinação da taxa a aplicar aos restantes rendimentos.
+
+> Alterado pelo/a Artigo 262.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Aditado pelo/a Artigo 29.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07

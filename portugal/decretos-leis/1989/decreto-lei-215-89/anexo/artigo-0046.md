@@ -4,7 +4,7 @@
 
 2 - A isenção a que se refere o número anterior abrange os arrumos, despensas e garagens, ainda que fisicamente separados, mas integrando o mesmo edifício ou conjunto habitacional, desde que utilizados exclusivamente pelo proprietário, inquilino ou seu agregado familiar, como complemento da habitação isenta.
 
-3 - Ficam igualmente isentos, nos termos do n.º 5, os prédios ou parte de prédios construídos de novo, ampliados, melhorados ou adquiridos a título oneroso, quando se trate da primeira transmissão, na parte destinada a arrendamento para habitação, desde que reunidas as condições referidas na parte final do n.º 1, iniciando-se o período de isenção a partir da data da celebração do primeiro contrato de arrendamento.
+3 - Ficam igualmente isentos, nos termos do n.º 5, os prédios ou parte de prédios construídos de novo, ampliados, melhorados ou adquiridos a título oneroso, quando se trate da primeira transmissão, na parte destinada a arrendamento para habitação permanente do inquilino, desde que reunidas as condições referidas na parte final do n.º 1, iniciando-se o período de isenção a partir da data da celebração do primeiro contrato de arrendamento.
 
 4 - Tratando-se de prédios ampliados ou melhorados nos casos previstos nos n.os 1 e 3, a isenção aproveita apenas ao valor patrimonial tributário correspondente ao acréscimo resultante das ampliações ou melhoramentos efectuados, tendo em conta, para a determinação dos respectivos limite e período de isenção, a totalidade do valor patrimonial tributário do prédio após o aumento derivado de tais ampliações ou melhoramentos.
 
@@ -31,6 +31,8 @@ b) Reconhecida, nos demais casos, pelo chefe do serviço de finanças da área d
 13 - Podem beneficiar da isenção prevista neste artigo os emigrantes, na definição que lhes é dada pelo artigo 3.º do Decreto-Lei n.º 323/95, de 29 de Novembro, desde que verificados os condicionalismos previstos, salvo quanto ao prazo para a respectiva afectação do imóvel a sua habitação própria e permanente ou do respectivo agregado familiar.
 
 > Nota: [Artigo 51.º, Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692) O disposto no n.º 5 do presente artigo, na redação dada pela presente Lei n.º 56/2023, de 6 de outubro, aplica-se aos prédios ou parte de prédios urbanos habitacionais cuja construção, ampliação, melhoramento ou aquisição a título oneroso tenha ocorrido no ano de 2022 ou que, tendo ocorrido em momento anterior, tenham beneficiado da isenção prevista no n.º 1 em 2022, sendo nesses casos deduzido ao período de duração da isenção os anos já transcorridos.
+
+> Alterado pelo/a Artigo 262.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 28.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07
 

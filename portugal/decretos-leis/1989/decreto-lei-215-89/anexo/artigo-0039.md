@@ -10,6 +10,10 @@
 
 5 - A isenção a que se refere o n.º 3 é extensível, nas mesmas condições, a rendimentos auferidos por pessoas deslocadas no estrangeiro, desde que exerçam a sua actividade no âmbito das profissões constantes da lista referida no artigo 151.º do Código do IRS, líquidos dos encargos dedutíveis nos termos do mesmo Código.
 
+6 - Ficam isentas de IRC as entidades públicas que prossigam fins educativos, culturais ou científicos, no âmbito de acordos de cooperação internacional nesses domínios, quando haja reciprocidade, competindo ao membro do Governo responsável pela área dos negócios estrangeiros a emissão de despacho que ateste a existência dessa reciprocidade.
+
+> Alterado pelo/a Artigo 262.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
 > Alterado pelo/a Artigo 55.º do/a [Lei n.º 60-A/2005 - Diário da República n.º 250/2005, 1º Suplemento, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234), em vigor a partir de 2006-01-01

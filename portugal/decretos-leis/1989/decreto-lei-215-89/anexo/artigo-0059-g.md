@@ -40,6 +40,8 @@ b) Seja revogado o reconhecimento como EGF, nos termos previstos no artigo 12.º
 
 16 - O reconhecimento previsto no artigo 7.º do Decreto-Lei n.º 66/2017, de 12 de junho, bem como a revogação desse reconhecimento, devem ser comunicados à Autoridade Tributária e Aduaneira pelo Instituto da Conservação da Natureza e das Florestas, I. P., por transmissão eletrónica de dados, em termos e condições a estabelecer através de protocolo entre as partes, no prazo de 30 dias a contar da respetiva decisão.
 
+> Nota: [Artigo 319.º, Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042) A vigência do presente artigo é prorrogada até 31 de dezembro de 2024.
+
 > Alterado pelo/a Artigo 291.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 110/2017 - Diário da República n.º 240/2017, Série I de 2017-12-15](https://diariodarepublica.pt/dr/detalhe/lei/110-2017-114358690), em vigor a partir de 2018-01-01

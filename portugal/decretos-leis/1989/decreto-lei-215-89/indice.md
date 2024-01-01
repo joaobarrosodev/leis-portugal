@@ -216,6 +216,8 @@
 
 [Artigo 46.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso, destinados a habitação](anexo/artigo-0046.md)
 
+[Artigo 46.º-A — Arrendamentos para habitação celebrados antes do Regime do Arrendamento Urbano](anexo/artigo-0046-a.md)
+
 [Artigo 47.º — Prédios integrados em empreendimentos a que tenha sido atribuída a utilidade turística](anexo/artigo-0047.md)
 
 [Artigo 48.º — Prédios de reduzido valor patrimonial de sujeitos passivos de baixos rendimentos](anexo/artigo-0048.md)
@@ -246,6 +248,8 @@
 
 [Artigo 58.º — Propriedade intelectual](anexo/artigo-0058.md)
 
+[Artigo 58.º-A — Incentivo fiscal à investigação científica e inovação](anexo/artigo-0058-a.md)
+
 [Artigo 59.º — Baldios](anexo/artigo-0059.md)
 
 [Artigo 59.º-A — Medidas de apoio ao transporte rodoviário de passageiros e de mercadorias](anexo/artigo-0059-a.md)
@@ -254,7 +258,7 @@
 
 [Artigo 59.º-C — Despesas com frotas de velocípedes](anexo/artigo-0059-c.md)
 
-[Artigo 59.º-D — Incentivos fiscais à atividade silvícola](anexo/artigo-0059-d.md)
+[Artigo 59.º-D — Incentivos fiscais à atividade silvícola e agrícola](anexo/artigo-0059-d.md)
 
 [Artigo 59.º-E — Despesas com certificação biológica de explorações](anexo/artigo-0059-e.md)
 

@@ -1,4 +1,4 @@
-###### Artigo 59.º-D — Incentivos fiscais à atividade silvícola
+###### Artigo 59.º-D — Incentivos fiscais à atividade silvícola e agrícola
 
 1 - Para efeitos de determinação da taxa de IRS a aplicar a rendimentos da categoria B decorrentes de explorações silvícolas plurianuais, o respetivo valor é dividido:
 
@@ -37,6 +37,12 @@ b) Pela soma do número de anos ou fração a que respeitem os gastos imputados 
 a) O seu lucro tributável não seja determinado por métodos indiretos;
 
 b) A respetiva produção silvícola ou florestal esteja submetida a um plano de gestão florestal elaborado, aprovado e executado nos termos do Decreto-Lei n.º 16/2009, de 14 de janeiro, alterado pelos Decretos-Leis n.os 114/2010, de 22 de outubro, e 27/2014, de 18 de fevereiro.
+
+16 - Aos prémios de primeira instalação a jovens agricultores é aplicado um coeficiente de 0,1 para efeitos da alínea e) do n.º 1 do artigo 31.º do Código do IRS, sendo estes rendimentos considerados apenas em 50 % quando abrangidos pelo regime da contabilidade organizada.
+
+> Nota: [Artigo 319.º, Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042) A vigência do presente artigo é prorrogada até 31 de dezembro de 2024.
+
+> Alterado pelo/a Artigo 262.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 291.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
