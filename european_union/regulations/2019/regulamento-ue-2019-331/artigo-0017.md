@@ -1,0 +1,15 @@
+###### Artigo 17.º — Nível histórico de atividade dos novos operadores
+
+Os Estados-Membros devem determinar os níveis históricos de atividade de cada novo operador e das suas subinstalações do seguinte modo:
+
+a) O nível histórico de atividade relacionado com cada produto para o qual foi determinado um parâmetro de referência como mencionado no anexo I do presente regulamento, ou nos termos do artigo 24.º da Diretiva 2003/87/CE, corresponde ao nível de atividade relacionado com a produção deste produto da subinstalação em causa, no primeiro ano civil após o ano civil de início do funcionamento normal;
+
+b) O nível histórico de atividade relacionado com o calor corresponde ao nível de atividade relacionado com a importação ou a produção, ou ambas, por parte de uma instalação abrangida pelo CELE, exceto de instalações abrangidas pelo CELE unicamente para efeitos dos artigos 14.º e 15.º da Diretiva 2003/87/CE, de calor mensurável líquido consumido nas fronteiras da instalação com vista à produção de produtos ou de energia mecânica, com exceção da utilizada para a produção de eletricidade, e ao aquecimento ou arrefecimento, com exceção do consumo para a produção de eletricidade, ou exportado para instalações ou outras entidades não abrangidas pelo CELE, com exceção da exportação para fins de produção de eletricidade, no primeiro ano civil após o ano civil de início do funcionamento normal;
+
+c) O nível histórico de atividade relacionado com o aquecimento urbano corresponde ao nível de atividade relacionado com a importação ou a produção, ou ambas, por parte de uma instalação abrangida pelo CELE, exceto de instalações abrangidas pelo CELE unicamente para efeitos dos artigos 14.º e 15.º da Diretiva 2003/87/CE, de calor mensurável exportado para fins de aquecimento urbano, no primeiro ano civil após o ano civil de início do funcionamento normal;
+
+d) O nível histórico de atividade relacionado com os combustíveis corresponde ao nível de atividade relacionado com o consumo de energia utilizada para o fim primário da produção de calor não mensurável consumido com vista à produção de produtos ou de energia mecânica, com exceção da utilizada para a produção de eletricidade, e ao aquecimento ou arrefecimento, com exceção do consumo para a produção de eletricidade, incluindo a queima de segurança em tocha, da instalação em causa, no primeiro ano civil após o ano civil de início do funcionamento normal;
+
+e) O nível histórico de atividade relacionado com as emissões de processo corresponde ao nível de atividade relacionado com a produção de emissões de processo provenientes da unidade de processo, no primeiro ano civil após o ano civil de início do funcionamento normal;
+
+f) Em derrogação da alínea a), o nível histórico de atividade relacionado com os produtos a que são aplicáveis os parâmetros de referência mencionados no anexo III deve corresponder ao nível de atividade relacionado com a produção deste produto da subinstalação em causa, determinado em conformidade com as fórmulas estabelecidas no referido anexo, no primeiro ano civil após o ano civil de início do funcionamento normal.

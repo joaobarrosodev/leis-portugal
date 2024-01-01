@@ -1,0 +1,23 @@
+###### Artigo 15.º — Nível histórico de atividade das instalações existentes
+
+1. Os Estados-Membros devem examinar os relatórios de dados de referência e os relatórios de verificação apresentados em conformidade com o artigo 4.º, n.º 2, para assegurar a conformidade com os requisitos do presente regulamento. Se for caso disso, a autoridade competente deve assegurar que os operadores corrijam quaisquer não conformidades ou erros que afetem a determinação dos níveis históricos de atividade. A autoridade competente pode solicitar aos operadores a apresentação de mais dados além das informações e dos documentos a apresentar em conformidade com o artigo 4.º, n.º 2.
+
+2. Com base nos relatórios de dados de referência e nos relatórios de verificação examinados, os Estados-Membros devem determinar os níveis históricos de atividade de cada instalação e subinstalação durante o respetivo período de referência. Os Estados-Membros apenas podem decidir determinar níveis históricos de atividade se os dados relativos a uma instalação forem considerados satisfatórios ou se considerarem que as lacunas de dados conducentes ao parecer do verificador se devem a circunstâncias excecionais e imprevisíveis, as quais não poderiam ter sido evitadas, apesar de toda a devida diligência.
+
+3. O nível histórico de atividade relacionado com cada produto para o qual foi determinado um parâmetro de referência como mencionado no anexo I corresponde à mediana da produção histórica anual desse produto na instalação em causa, durante o período de referência.
+
+4. O nível histórico de atividade relacionado com o calor corresponde à mediana, calculada para o período de referência, da importação histórica anual ou da produção, ou de ambas, por parte de uma instalação abrangida pelo CELE, exceto de instalações abrangidas pelo CELE unicamente para efeitos dos artigos 14.º e 15.º da Diretiva 2003/87/CE, de calor mensurável líquido consumido nas fronteiras da instalação com vista à produção de produtos ou de energia mecânica, com exceção da utilizada para a produção de eletricidade, e ao aquecimento ou arrefecimento, com exceção do consumo para a produção de eletricidade, ou exportado para instalações ou outras entidades não abrangidas pelo CELE, com exceção da exportação para fins de produção de eletricidade, expressa em terajoules por ano.
+
+O nível histórico de atividade relacionado com o aquecimento urbano corresponde à mediana, calculada para o período de referência, da importação histórica anual ou da produção, ou de ambas, por parte de uma instalação abrangida pelo CELE, exceto de instalações abrangidas pelo CELE unicamente para efeitos dos artigos 14.º e 15.º da Diretiva 2003/87/CE, de calor mensurável exportado para fins de aquecimento urbano, expressa em terajoules por ano.
+
+5. O nível histórico de atividade relacionado com combustíveis corresponde à mediana do consumo histórico anual de energia utilizada para o fim primário da produção de calor não mensurável consumido com vista à produção de produtos ou de energia mecânica, com exceção da utilizada para a produção de eletricidade, e ao aquecimento ou arrefecimento, com exceção do consumo para a produção de eletricidade, e incluindo a queima de segurança em tocha, durante o período de referência, expressa em terajoules por ano.
+
+6. No caso das emissões de processo relacionadas com a produção na instalação em causa durante o período de referência, o nível histórico de atividade relacionado com os processos corresponde à mediana das emissões de processo históricas anuais, expressa em toneladas de equivalente de dióxido de carbono.
+
+7. Para efeitos da determinação dos valores das medianas mencionadas nos n.^os^ 3 a 6, apenas serão tidos em conta os anos civis em que a instalação tenha funcionado durante, pelo menos, um dia.
+
+Caso uma subinstalação tenha estado em funcionamento menos de dois anos civis durante o período de referência em causa, o nível histórico de atividade deve ser o nível de atividade do primeiro ano civil de funcionamento após o ano civil de início do funcionamento normal desta subinstalação.
+
+Caso uma subinstalação tenha estado em funcionamento durante menos de um ano civil após o início do funcionamento normal, durante o período de referência, o nível histórico de atividade deve ser determinado quando for apresentado o relatório do nível de atividade do primeiro ano civil após o ano civil de início do funcionamento normal.
+
+8. Em derrogação do n.º 3, os Estados-Membros devem determinar o nível histórico de atividade relacionado com os produtos a que são aplicáveis os parâmetros de referência mencionados no anexo III com base na mediana da produção histórica anual, de acordo com as fórmulas indicadas no mesmo anexo.
