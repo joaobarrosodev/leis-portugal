@@ -60,7 +60,11 @@
 
 ## CAPÍTULO V
 
-### ARMAZENAGEM E TROCA DE INFORMAÇÕES ESPECÍFICAS
+### RECOLHA, ARMAZENAGEM E TROCA DE INFORMAÇÕES ESPECÍFICAS
+
+## SECÇÃO 1
+
+### Acesso automatizado a informações específicas armazenadas nos sistemas eletrónicos nacionais
 
 [Artigo 17.º](artigo-0017.md)
 
@@ -79,6 +83,22 @@
 [Artigo 23.º](artigo-0023.md)
 
 [Artigo 24.º](artigo-0024.md)
+
+## SECÇÃO 2
+
+### Sistema eletrónico central de informações sobre pagamentos
+
+[Artigo 24.º-A](artigo-0024-a.md)
+
+[Artigo 24.º-B](artigo-0024-b.md)
+
+[Artigo 24.º-C](artigo-0024-c.md)
+
+[Artigo 24.º-D](artigo-0024-d.md)
+
+[Artigo 24.º-E](artigo-0024-e.md)
+
+[Artigo 24.º-F](artigo-0024-f.md)
 
 ## CAPÍTULO VI
 
@@ -262,12 +282,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/dd7e23cd-de85-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 393 de 30.12.2006, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/03b61cbc-a5c9-11ee-b164-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativa aos serviços de pagamento no mercado interno, que altera as Diretivas 2002/65/CE, 2009/110/CE e 2013/36/UE e o Regulamento (UE) n.º 1093/2010, e que revoga a Diretiva 2007/64/CE (JO L 337 de 23.12.2015, p. 35).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/dd7e23cd-de85-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 150 de 10.6.2008, p. 28.
+> ([^2^](http://publications.europa.eu/resource/cellar/03b61cbc-a5c9-11ee-b164-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados (JO L 119 de 4.5.2016, p.1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/dd7e23cd-de85-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/03b61cbc-a5c9-11ee-b164-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/dd7e23cd-de85-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/03b61cbc-a5c9-11ee-b164-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 393 de 30.12.2006, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/dd7e23cd-de85-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^5^](http://publications.europa.eu/resource/cellar/03b61cbc-a5c9-11ee-b164-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 150 de 10.6.2008, p. 28.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/03b61cbc-a5c9-11ee-b164-01aa75ed71a1.0019.03/DOC_1#src.E0006)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/03b61cbc-a5c9-11ee-b164-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
+
+> ([^8^](http://publications.europa.eu/resource/cellar/03b61cbc-a5c9-11ee-b164-01aa75ed71a1.0019.03/DOC_1#src.E0008)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
