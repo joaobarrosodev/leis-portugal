@@ -39,5 +39,3 @@ vi) Fomentar e apoiar a criação líquida de postos de trabalho de jovens quali
 Foram ouvidos os parceiros sociais com assento na Comissão Permanente de Concertação Social.
 
 Assim, ao abrigo do disposto no artigo 9.º do Decreto-Lei n.º 13/2015, de 26 de janeiro, manda o Governo, pelo Secretário de Estado do Trabalho, no uso da competência delegada pelo Despacho n.º 7910/2022, de 21 de junho, publicado no Diário da República, 2.ª série, n.º 113, de 28 de junho de 2022, o seguinte:
-
-> Nota: [Artigo 34.º, Portaria n.º 221/2024/1 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/portaria/221-2024-888585891) As candidaturas apresentadas ao abrigo da presente Portaria, regem-se pelo seu quadro legal e regulamentar até ao final dos respetivos processos.

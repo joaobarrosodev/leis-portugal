@@ -18,6 +18,8 @@ c) Em 3 vezes o valor do IAS, quando a entidade empregadora seja parte de instru
 
 d) Em 3 vezes o valor do IAS, quando esteja em causa a contratação de jovem que esteja em situação de desemprego de longa duração.
 
+e) Em 3 vezes o valor do IAS, quando esteja em causa posto de trabalho numa empresa startup ou scaleup, reconhecida nos termos definidos pela Lei n.º 21/2023, de 25 de maio, na sua redação atual.
+
 3 - As majorações previstas no número anterior não são cumuláveis entre si.
 
 4 - O apoio financeiro previsto no n.º 1 é ainda majorado em 3,6 vezes o valor do IAS quando esteja em causa a contratação de jovem desempregado do sexo sub-representado em determinada profissão.
@@ -27,3 +29,5 @@ d) Em 3 vezes o valor do IAS, quando esteja em causa a contratação de jovem qu
 6 - Nos casos em que ocorra suspensão do contrato de trabalho apoiado, nomeadamente por motivo de doença ou por situação de crise empresarial ou ainda no caso de gozo de licença parental, cuja ausência se verifique por período superior a 1 mês, a entidade empregadora tem direito ao apoio financeiro calculado de forma proporcional ao trabalho prestado e remunerado sempre que no 36.º mês após a data de início do contrato sem termo não se verifiquem 24 meses completos de prestação de trabalho pelo trabalhador apoiado.
 
 7 - O disposto no número anterior não é aplicável no caso em que a entidade empregadora substitua temporariamente o trabalhador ausente por outro jovem desempregado elegível, nos termos do artigo 6.º, no prazo de 30 dias a contar da data em que ocorra o motivo previsto no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 390/2023 - Diário da República n.º 227/2023, Série I de 2023-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/390-2023-224661315), em vigor a partir de 2024-01-01, produz efeitos a partir de 2023-11-24
