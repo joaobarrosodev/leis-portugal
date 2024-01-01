@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-05-20 | Lei n.º 28/2014 |
 | 2015-01-01 | Lei n.º 82-B/2014 |
 | 2021-02-17 | Lei n.º 74/2020 |
+| 2024-01-01 | Lei n.º 82/2023 |

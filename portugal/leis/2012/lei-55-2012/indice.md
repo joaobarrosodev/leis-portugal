@@ -66,9 +66,15 @@
 
 [Artigo 17.º — Investimento dos exibidores](artigo-0017.md)
 
+##### Subsecção III — Incentivo financeiro
+
+> Aditado pelo/a Artigo 300.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
+
+[Artigo 17.º-A — Incentivo financeiro à grande produção cinematográfica e audiovisual](artigo-0017-a.md)
+
 #### Secção III — Da distribuição, exibição e difusão cinematográfica e audiovisual
 
-[Artigo 17.º-A — Fiscalização, liquidação, pagamento e cobrança coerciva](artigo-0017-a.md)
+[Artigo 17.º-B — Fiscalização, liquidação, pagamento e cobrança coerciva](artigo-0017-b.md)
 
 [Artigo 18.º — Acesso aos mercados da distribuição, exibição e difusão](artigo-0018.md)
 
