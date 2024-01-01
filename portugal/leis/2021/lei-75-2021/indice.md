@@ -14,6 +14,10 @@
 
 [Artigo 6.º — Aditamento ao regime jurídico do contrato de seguro](artigo-0006.md)
 
+[Artigo 6.º-A — Deveres de informação](artigo-0006-a.md)
+
 [Artigo 7.º — Regulamentação](artigo-0007.md)
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
+
+[Assinatura](assinatura.md)
