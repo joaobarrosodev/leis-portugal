@@ -1,6 +1,6 @@
 #### 10.2. Resseguros
 
-Cobertura dos riscos associados ao clima enumerados no apêndice A do presente anexo, cedidos pela seguradora à resseguradora. A cobertura é definida num acordo entre a seguradora e a resseguradora, o qual especifica os produtos de seguros («produtos subjacentes») na origem dos riscos cedidos. O mediador de resseguros ([^100^](http://publications.europa.eu/resource/cellar/f8da41fb-806c-11ed-9887-01aa75ed71a1.0024.02/DOC_1#E1018)) pode ser envolvido na preparação ou celebração do acordo contratual entre a seguradora e a resseguradora.
+Cobertura dos riscos associados ao clima enumerados no apêndice A do presente anexo, cedidos pela seguradora à resseguradora. A cobertura é definida num acordo entre a seguradora e a resseguradora, o qual especifica os produtos de seguros («produtos subjacentes») na origem dos riscos cedidos. O mediador de resseguros ([^108^](http://publications.europa.eu/resource/cellar/3c911317-9e8a-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E1081)) pode ser envolvido na preparação ou celebração do acordo contratual entre a seguradora e a resseguradora.
 
 As atividades económicas incluídas nesta categoria poderão estar associadas ao código K.65.20 da NACE – nomenclatura estatística das atividades económicas estabelecida pelo Regulamento (CE) n.º 1893/2006.
 

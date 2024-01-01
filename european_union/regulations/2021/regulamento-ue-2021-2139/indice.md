@@ -64,6 +64,14 @@
 
 [3.17. Produção de plásticos sob formas primárias](anexo-i/3-17-producao-de-plasticos-sob-formas-primarias.md)
 
+[3.18. Fabrico de componentes automóveis e de mobilidade](anexo-i/3-18-fabrico-de-componentes-automoveis-e-de-mobilidade.md)
+
+[3.19. Fabrico de componentes de material circulante](anexo-i/3-19-fabrico-de-componentes-de-material-circulante.md)
+
+[3.20. Fabrico, instalação e prestação de assistência a equipamento elétrico de alta, média e baixa tensão para o transporte e distribuição de eletricidade que ofereça ou permita um contributo substancial para a mitigação das alterações climáticas](anexo-i/3-20-fabrico-instalacao-e-prestacao-de-assistencia-a-equipam.md)
+
+[3.21. Fabrico de aeronaves](anexo-i/3-21-fabrico-de-aeronaves.md)
+
 ### 4. ENERGIA
 
 [4.1. Produção de eletricidade a partir da tecnologia solar fotovoltaica](anexo-i/4-1-producao-de-eletricidade-a-partir-da-tecnologia-solar-fo.md)
@@ -190,6 +198,12 @@
 
 [6.17. Infraestruturas aeroportuárias hipocarbónicas](anexo-i/6-17-infraestruturas-aeroportuarias-hipocarbonicas.md)
 
+[6.18. Locação financeira de aeronaves](anexo-i/6-18-locacao-financeira-de-aeronaves.md)
+
+[6.19. Transporte aéreo de passageiros e mercadorias](anexo-i/6-19-transporte-aereo-de-passageiros-e-mercadorias.md)
+
+[6.20. Operações de assistência em escala no transporte aéreo](anexo-i/6-20-operacoes-de-assistencia-em-escala-no-transporte-aereo.md)
+
 ### 7. ATIVIDADES DE CONSTRUÇÃO E IMOBILIÁRIAS
 
 [7.1. Construção de edifícios novos](anexo-i/7-1-construcao-de-edificios-novos.md)
@@ -226,7 +240,7 @@
 
 [I. Critérios](anexo-i/i-criterios.md)
 
-[II. Classificação dos perigos relacionados com o clima (^44^)](anexo-i/ii-classificacao-dos-perigos-relacionados-com-o-clima-44.md)
+[II. Classificação dos perigos relacionados com o clima (^48^)](anexo-i/ii-classificacao-dos-perigos-relacionados-com-o-clima-48.md)
 
 ## Apêndice B
 
@@ -242,7 +256,7 @@
 
 ## Apêndice E
 
-[ESPECIFICAÇÕES TÉCNICAS (^56^)PARA DISPOSITIVOS DE DISTRIBUIÇÃO DE ÁGUA](anexo-i/especificacoes-tecnicas-56-para-dispositivos-de-distribuicao.md)
+[ESPECIFICAÇÕES TÉCNICAS (^64^) PARA DISPOSITIVOS DE DISTRIBUIÇÃO DE ÁGUA](anexo-i/especificacoes-tecnicas-64-para-dispositivos-de-distribuicao.md)
 
 ## ANEXO II
 
@@ -388,6 +402,8 @@
 
 [5.12. Armazenamento geológico subterrâneo permanente de CO2](anexo-ii/5-12-armazenamento-geologico-subterraneo-permanente-de-co2.md)
 
+[5.13. Dessalinização](anexo-ii/5-13-dessalinizacao.md)
+
 ### 6. TRANSPORTES
 
 [6.1. Transporte ferroviário interurbano de passageiros](anexo-ii/6-1-transporte-ferroviario-interurbano-de-passageiros.md)
@@ -398,7 +414,7 @@
 
 [6.4. Exploração de dispositivos de mobilidade pessoal, logística dos transportes em velocípedes](anexo-ii/6-4-exploracao-de-dispositivos-de-mobilidade-pessoal-logisti.md)
 
-[6.5. Transportes em motociclos, veículos ligeiros de passageiros e veículos comerciais](anexo-ii/6-5-transportes-em-motociclos-veiculos-ligeiros-de-passageir.md)
+[6.5. Transportes em motociclos, veículos ligeiros de passageiros e veículos comerciaisTransporte em motociclos, veículos ligeiros de passageiros e veículos comerciais ligeiros](anexo-ii/6-5-transportes-em-motociclos-veiculos-ligeiros-de-passageir.md)
 
 [6.6. Serviços de transporte rodoviário de mercadorias](anexo-ii/6-6-servicos-de-transporte-rodoviario-de-mercadorias.md)
 
@@ -448,11 +464,15 @@
 
 [8.3. Atividades de programação e de radiodifusão](anexo-ii/8-3-atividades-de-programacao-e-de-radiodifusao.md)
 
+[8.4. Software que permite a gestão de riscos físicos associados ao clima e a adaptação aos mesmos](anexo-ii/8-4-software-que-permite-a-gestao-de-riscos-fisicos-associad.md)
+
 ### 9. ATIVIDADES PROFISSIONAIS, CIENTÍFICAS E TÉCNICAS
 
 [9.1. Atividades de engenharia e consultoria técnica associada no domínio da adaptação às alterações climáticas](anexo-ii/9-1-atividades-de-engenharia-e-consultoria-tecnica-associada.md)
 
 [9.2. Atividades de investigação, desenvolvimento e inovação próximas do mercado](anexo-ii/9-2-atividades-de-investigacao-desenvolvimento-e-inovacao-pr.md)
+
+[9.3. Consultoria para a gestão de riscos físicos associados ao clima e a adaptação aos mesmos](anexo-ii/9-3-consultoria-para-a-gestao-de-riscos-fisicos-associados-a.md)
 
 ### 10. ATIVIDADES FINANCEIRAS E DE SEGUROS
 
@@ -478,9 +498,15 @@
 
 [13.3. Atividades de produção de filmes, vídeos e programas de televisão, gravação de som e edição musical](anexo-ii/13-3-atividades-de-producao-de-filmes-videos-e-programas-de.md)
 
+### 14. Gestão dos riscos de catástrofe
+
+[14.1. Serviços de emergência](anexo-ii/14-1-servicos-de-emergencia.md)
+
+[14.2. Infraestruturas de prevenção e proteção contra os riscos de inundações](anexo-ii/14-2-infraestruturas-de-prevencao-e-protecao-contra-os-risco.md)
+
 ## Apêndice A
 
-[CLASSIFICAÇÃO DOS PERIGOS RELACIONADOS COM O CLIMA (^101^)](anexo-ii/classificacao-dos-perigos-relacionados-com-o-clima-101.md)
+[CLASSIFICAÇÃO DOS PERIGOS RELACIONADOS COM O CLIMA (^118^)](anexo-ii/classificacao-dos-perigos-relacionados-com-o-clima-118.md)
 
 ## Apêndice B
 

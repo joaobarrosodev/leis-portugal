@@ -1,4 +1,4 @@
-### CLASSIFICAÇÃO DOS PERIGOS RELACIONADOS COM O CLIMA ([^101^](http://publications.europa.eu/resource/cellar/f8da41fb-806c-11ed-9887-01aa75ed71a1.0024.02/DOC_1#E1044))
+### CLASSIFICAÇÃO DOS PERIGOS RELACIONADOS COM O CLIMA ([^118^](http://publications.europa.eu/resource/cellar/3c911317-9e8a-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E1141))
 
 |  | Relacionados com a temperatura | Relacionados com o vento | Relacionados com os recursos hídricos | Relacionados com massas sólidas |
 | --- | --- | --- | --- | --- |
