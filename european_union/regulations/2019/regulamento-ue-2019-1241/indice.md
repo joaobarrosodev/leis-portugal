@@ -120,7 +120,7 @@
 
 [Artigo 33.º — Alterações ao Regulamento (CE) n.º % 1224/2009](artigo-0033.md)
 
-## “Secção 4
+## “ Secção 4
 
 [Transformação a bordo e pescarias pelágicas](transformacao-a-bordo-e-pescarias-pelagicas.md)
 
@@ -196,7 +196,7 @@
 
 ## ANEXO V
 
-### MAR DO NORTE ([^7^](http://publications.europa.eu/resource/cellar/f47afcd3-a74b-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0011))
+### MAR DO NORTE ([^7^](http://publications.europa.eu/resource/cellar/d9d53e60-db0e-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#E0011))
 
 #### PARTE A
 

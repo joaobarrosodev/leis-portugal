@@ -8,7 +8,7 @@ a) Garantir a proteção de juvenis das espécies marinhas em conformidade com o
 
 b) Criar zonas de recuperação de unidades populacionais de peixe nos termos do artigo 8.º do Regulamento (UE) n.º % 1380/2013;
 
-c) Estabelecer tamanhos mínimos de comercialização nos termos do artigo 47.º, n.º % 2, do Regulamento (UE) n.º % 1379/2013 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/f47afcd3-a74b-11ed-b508-01aa75ed71a1.0020.02/DOC_1#E0006)).
+c) Estabelecer tamanhos mínimos de comercialização nos termos do artigo 47.º, n.º % 2, do Regulamento (UE) n.º % 1379/2013 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/d9d53e60-db0e-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#E0006)).
 
 2. A medição do tamanho de uma espécie marinha será feita em conformidade com o anexo IV.
 
