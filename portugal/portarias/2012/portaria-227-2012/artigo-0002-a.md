@@ -12,4 +12,6 @@ d) Na área da gestão de recursos humanos, o acompanhamento do recrutamento e s
 
 e) Na área da estatística, a atualização das estatísticas de visitantes das unidades orgânicas previstas no Regime Jurídico de Autonomia de Gestão dos Museus, Monumentos e Palácios, aprovado pelo Decreto-Lei n.º 78/2019, de 5 de junho, bem como a correspondente produção de informação, e colaboração na gestão das bases de dados relativas à realidade museológica portuguesa.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 388/2023 - Diário da República n.º 227/2023, Série I de 2023-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/388-2023-224661313), em vigor a partir de 2024-01-01
+
 > Aditado pelo/a Artigo 3.º do/a [Portaria n.º 262/2019 - Diário da República n.º 162/2019, Série I de 2019-08-26](https://diariodarepublica.pt/dr/detalhe/portaria/262-2019-124171140), em vigor a partir de 2019-08-27

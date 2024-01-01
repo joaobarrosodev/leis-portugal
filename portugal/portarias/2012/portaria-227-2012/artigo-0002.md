@@ -62,4 +62,6 @@ aa) Elaborar parecer sobre o manifesto interesse público de projetos enquadráv
 
 4 - A DSBC da Direção Regional de Cultura do Centro exerce as competências previstas nas alíneas a) a r) do n.º 1.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 388/2023 - Diário da República n.º 227/2023, Série I de 2023-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/388-2023-224661313), em vigor a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 262/2019 - Diário da República n.º 162/2019, Série I de 2019-08-26](https://diariodarepublica.pt/dr/detalhe/portaria/262-2019-124171140), em vigor a partir de 2019-08-27
