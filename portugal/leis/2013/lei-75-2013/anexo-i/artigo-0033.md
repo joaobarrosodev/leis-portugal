@@ -112,7 +112,11 @@ bbb) Assegurar o apoio adequado ao exercício de competências por parte do Esta
 
 ccc) Apresentar propostas à assembleia municipal sobre matérias da competência desta.
 
+ddd) Deliberar sobre as formas de apoio, em complementaridade com o Estado, às instituições de ensino superior, do sistema nacional de ciência, tecnologia e inovação e ao Serviço Nacional de Saúde, para a requalificação dos equipamentos e infraestruturas ou para o desenvolvimento de projetos ou ações, de interesse para o município, nas condições a definir em contrato-programa.
+
 2 - A alienação de bens e valores artísticos do património do município é objeto de legislação especial.
+
+> Alterado pelo/a Artigo 303.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 69/2015 - Diário da República n.º 137/2015, Série I de 2015-07-16](https://diariodarepublica.pt/dr/detalhe/lei/69-2015-69820476), em vigor a partir de 2015-07-17
 
