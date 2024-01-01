@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Decisão do pedido](artigo-0006.md)
 
+[Artigo 6.º-A — Não duplicação de benefício](artigo-0006-a.md)
+
 [Artigo 7.º — Norma revogatória](artigo-0007.md)
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)

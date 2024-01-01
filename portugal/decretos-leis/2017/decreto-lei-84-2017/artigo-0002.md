@@ -20,7 +20,7 @@ i) Instrumentos, equipamentos, reagentes, consumíveis e licenças específicos 
 
 ii) Adaptação de edifícios e instalações quando imprescindível à realização do projeto, nomeadamente por questões ambientais e de segurança, na medida em que sejam considerados custos diretos elegíveis para financiamento por fundos nacionais através da Fundação para a Ciência e a Tecnologia, I. P.
 
-e) As entidades com a classificação portuguesa de atividades económicas principal '82300 - Organização de feiras, congressos e outros eventos similares', quanto às seguintes despesas relativas à organização de congressos, feiras, exposições, seminários, conferências e similares, nos termos da alínea d) do n.º 2 do artigo 21.º do Código do IVA:
+e) As entidades com a classificação portuguesa de atividades económicas principal '82300 - Organização de feiras, congressos e outros eventos similares' e '79110 - Atividades das agências de viagem' quanto às seguintes despesas relativas à organização de congressos, feiras, exposições, seminários, conferências e similares, nos termos da alínea d) do n.º 2 do artigo 21.º do Código do IVA:
 
 i) Despesas de transportes e viagens de negócios e do seu pessoal, incluindo as portagens;
 
@@ -31,6 +31,8 @@ iii) Despesas de receção, incluindo as relativas ao acolhimento de pessoas est
 iv) Despesas relativas a imóveis ou parte de imóveis e seu equipamento, destinados principalmente a tais receções.
 
 2 - Beneficiam ainda da restituição total ou parcial do montante equivalente ao IVA suportado as entidades públicas com competência para aquisições de bens ou serviços destinados exclusivamente às entidades previstas no número anterior que integrem a estrutura orgânica dos respetivos Ministérios, nos termos e com os limites aplicáveis àquelas entidades.
+
+> Alterado pelo/a Artigo 248.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 267.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
