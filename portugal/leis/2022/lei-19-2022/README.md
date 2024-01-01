@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-01-01 | Lei n.º 24-D/2022 |
 | 2023-06-28 | Lei n.º 24/2023 |
 | 2023-10-07 | Lei n.º 56/2023 |
+| 2024-01-01 | Lei n.º 82/2023 |
