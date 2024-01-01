@@ -34,7 +34,7 @@ c) Os endereços eletrónicos, incluindo os sítios Web;
 
 d) Qualquer NIF emitido ao Operador de plataforma reportante;
 
-e) Uma declaração com informações sobre a identificação do Operador de plataforma reportante para efeitos de IVA na União, nos termos da Diretiva 2006/112/CE do Conselho ([^8^](http://publications.europa.eu/resource/cellar/6b77ccde-9665-11ed-b508-01aa75ed71a1.0019.02/DOC_2#E0009)), título XII, capítulo 6, secções 2 e 3;
+e) Uma declaração com informações sobre a identificação do Operador de plataforma reportante para efeitos de IVA na União, nos termos da Diretiva 2006/112/CE do Conselho ([^8^](http://publications.europa.eu/resource/cellar/faae1983-9ffd-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0009)), título XII, capítulo 6, secções 2 e 3;
 
 f) Os Estados-Membros em que os Vendedores sujeitos a comunicação são residentes na aceção da secção II, ponto D.
 

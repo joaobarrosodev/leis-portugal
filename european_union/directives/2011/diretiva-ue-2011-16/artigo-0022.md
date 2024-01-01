@@ -10,6 +10,6 @@ b) Estabelecer a cooperação directa com as autoridades dos outros Estados-Memb
 
 c) Assegurar o bom funcionamento do dispositivo de cooperação administrativa previsto na presente directiva.
 
-1-A. Para efeitos da aplicação e do controlo do cumprimento das legislações dos Estados-Membros adotadas em execução da presente diretiva e para assegurar o funcionamento da cooperação administrativa que a mesma estabelece, os Estados-Membros preveem por lei o acesso das autoridades fiscais aos mecanismos, procedimentos, documentos e informações a que se referem os artigos 13.º, 30.º, 31.º, 32.º-A e 40.º da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/6b77ccde-9665-11ed-b508-01aa75ed71a1.0019.02/DOC_2#E0004)).
+1-A. Para efeitos da aplicação e do controlo do cumprimento das legislações dos Estados-Membros adotadas em execução da presente diretiva e para assegurar o funcionamento da cooperação administrativa que a mesma estabelece, os Estados-Membros preveem por lei o acesso das autoridades fiscais aos mecanismos, procedimentos, documentos e informações a que se referem os artigos 13.º, 30.º, 31.º, 32.º-A e 40.º da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/faae1983-9ffd-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0004)).
 
 2. A Comissão comunica aos Estados-Membros todas as informações de carácter geral relativas à execução e à aplicação da presente directiva que receba e esteja em condições de prestar.
