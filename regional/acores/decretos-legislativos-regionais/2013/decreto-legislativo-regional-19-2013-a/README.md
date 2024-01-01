@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2013-10-17 | Decreto Legislativo Regional n.º 19/2013/A |
 | 2016-02-25 | Decreto Legislativo Regional n.º 5/2016/A |
+| 2024-01-01 | Decreto Legislativo Regional n.º 38/2023/A |

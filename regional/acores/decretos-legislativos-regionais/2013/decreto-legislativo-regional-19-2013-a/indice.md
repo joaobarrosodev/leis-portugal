@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Montante da compensação e período máximo](artigo-0006.md)
 
+[Artigo 6.º-A — Pagamentos à Segurança Social](artigo-0006-a.md)
+
 [Artigo 7.º — Subsidiariedade e acumulação](artigo-0007.md)
 
 [Artigo 7.º-A — Candidaturas](artigo-0007-a.md)
