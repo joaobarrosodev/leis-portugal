@@ -20,6 +20,8 @@
 
 [Artigo 4.º — (Autonomia administrativa e financeira ou equiparada)](artigo-0004.md)
 
+[Artigo 4.º-A — Autarquias locais](artigo-0004-a.md)
+
 ##### Subsecção II — Autarquias locais
 
 [Artigo 5.º — Autarquias](artigo-0005.md)

@@ -4,7 +4,11 @@
 
 2 - Da aplicação do desconto previsto no número anterior não pode resultar pensão de valor inferior a (euro) 635,00.
 
+3 - As dotações equivalentes aos descontos que seriam devidos mensalmente pelos beneficiários titulares isentos, total ou parcialmente, a que se referem os números anteriores são suportados pelo Orçamento do Estado, nos termos a definir por portaria dos membros do Governo responsáveis pelas áreas da Administração Pública e das finanças.
+
 > Nota: [Artigo 5.º, Decreto-Lei n.º 105/2013 - Diário da República n.º 145/2013, Série I de 2013-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2013-498702) As percentagens referidas no n.º 1 do artigo 46.º e no n.º 1 do artigo 47.º do Decreto-Lei n.º 118/83, de 25 de fevereiro, na redação dada pelo presente decreto-lei, são até 31 de dezembro de 2013, de 2,25%.
+
+> Alterado pelo/a Artigo 287.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 4/2021 - Diário da República n.º 5/2021, Série I de 2021-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2021-153341277), em vigor a partir de 2021-01-09
 
