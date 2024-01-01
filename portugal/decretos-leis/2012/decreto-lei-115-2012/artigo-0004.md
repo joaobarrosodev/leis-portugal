@@ -45,3 +45,5 @@ t) Autorizar a cedência temporária de bens móveis classificados ou em vias de
 u) Propor os critérios e correspondentes tabelas devidas pela prestação de serviços, venda de produtos ou cedência temporária de espaços.
 
 2 - Os subdiretores gerais exercem as competências que lhe sejam delegadas ou subdelegadas pelo diretor-geral, devendo este identificar a quem compete substituí-lo nas suas faltas e impedimentos.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 78/2023 - Diário da República n.º 171/2023, Série I de 2023-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2023-221225699), em vigor a partir de 2024-01-01
