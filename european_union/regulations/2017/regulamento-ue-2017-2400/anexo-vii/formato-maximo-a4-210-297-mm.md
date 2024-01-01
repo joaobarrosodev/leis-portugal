@@ -1,6 +1,6 @@
 #### Formato máximo: A4 (210 × 297 mm)
 
-| Carimbo da administração — concessão [(^1^)](http://publications.europa.eu/resource/cellar/8c5b39ee-80b8-11ed-9887-01aa75ed71a1.0012.02/DOC_1#E0040) — extensão [(^1^)](http://publications.europa.eu/resource/cellar/8c5b39ee-80b8-11ed-9887-01aa75ed71a1.0012.02/DOC_1#E0040) — recusa [(^1^)](http://publications.europa.eu/resource/cellar/8c5b39ee-80b8-11ed-9887-01aa75ed71a1.0012.02/DOC_1#E0040) — retirada [(^1^)](http://publications.europa.eu/resource/cellar/8c5b39ee-80b8-11ed-9887-01aa75ed71a1.0012.02/DOC_1#E0040) | Comunicação relativa a: |
+| Carimbo da administração — concessão [(^1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0040) — extensão [(^1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0040) — recusa [(^1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0040) — retirada [(^1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0040) | Comunicação relativa a: |
 | --- | --- |
 | (^1^) Suprimir o que não interessa (há casos em que nada precisa de ser suprimido, quando for aplicável mais de uma entrada) |  |
 

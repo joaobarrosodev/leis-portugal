@@ -7,7 +7,7 @@
 | CertificationNumber | P207 | token | [-] |  |
 | Date | P208 | dateTime | [-] | Data e hora de criação do valor da dispersão do componente |
 | AppVersion | P209 | token | [-] |  |
-| TransmissionType | P076 | string | [-] | [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) Valores admitidos [(^1^)](http://publications.europa.eu/resource/cellar/8c5b39ee-80b8-11ed-9887-01aa75ed71a1.0012.02/DOC_1#E0039): «SMT», «AMT», «APT-S», «APT-P», «APT-N», «IHPC Type 1»**◄** |
+| TransmissionType | P076 | string | [-] | [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) Valores admitidos [(^1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0039): «SMT», «AMT», «APT-S», «APT-P», «APT-N», «IHPC Type 1»**◄** |
 | MainCertificationMethod | P254 | string | [-] | Valores admitidos: «Option 1», «Option 2», «Option 3», «Standard values» |
 | [▼M3](http://publications.europa.eu/resource/celex/32022R1379) |  |  |  |  |
 | DifferentialIncluded | P353 | boolean | [-] |  |
