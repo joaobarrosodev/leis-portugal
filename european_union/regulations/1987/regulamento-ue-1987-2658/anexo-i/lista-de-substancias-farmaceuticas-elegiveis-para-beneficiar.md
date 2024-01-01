@@ -2314,7 +2314,6 @@
 |  | 4201-22-3 | tolonidina |
 |  | 4205-90-7 | clonidina |
 |  | 4342-03-4 | dacarbazina |
-|  | 4474-91-3 | angiotensina II |
 |  | 4548-15-6 | flunidazole |
 |  | 4846-91-7 | fenoxazolina |
 |  | 5377-20-8 | metomidato |
@@ -2781,6 +2780,7 @@
 |  | 50679-08-8 | terfenadina |
 |  | 50700-72-6 | brometo de vecurónio |
 |  | 51832-87-2 | picobenzida |
+|  | 51876-98-3 | gliamilida |
 |  | 52157-83-2 | mindoperona |
 |  | 53179-10-5 | fluperamida |
 |  | 53179-11-6 | loperamida |
@@ -6004,7 +6004,6 @@
 |  | 42792-26-7 | isosulprida |
 |  | 51264-14-3 | amsacrina |
 |  | 51803-78-2 | nimesulida |
-|  | 51876-98-3 | gliamilida |
 |  | 52157-91-2 | galosemida |
 |  | 52406-01-6 | uredofos |
 |  | 52994-25-9 | glicondamida |
@@ -6216,6 +6215,7 @@
 |  | 113-80-4 | argiprestocina |
 |  | 1393-25-5 | secretina |
 |  | 3397-23-7 | ornipresina |
+|  | 4474-91-3 | angiotensina II |
 |  | 9002-60-2 | corticotropine |
 |  | 9002-61-3 | corionico gonadotrofina |
 |  | 9002-68-0 | folitropina alfa |
@@ -6421,6 +6421,7 @@
 |  | 520-85-4 | medroxiprogesterona |
 |  | 547-81-9 | epiestriol |
 |  | 566-48-3 | formestano |
+|  | 595-77-7 | algestona |
 |  | 630-56-8 | caproato de hidroxiprogesterona |
 |  | 797-63-7 | levonorgestrel |
 |  | 809-01-8 | edogestrona |
@@ -6511,7 +6512,6 @@
 |  | 521-10-8 | metandriol |
 |  | 521-11-9 | mestanolona |
 |  | 521-18-6 | androstanolona |
-|  | 595-77-7 | algestona |
 |  | 599-33-7 | prednilideno |
 |  | 638-94-8 | desonida |
 |  | 797-58-0 | norboletona |
@@ -7999,7 +7999,7 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 | **éster butílico** |  |  |
 | **éster *terc*-butílico** | éster t-butílico, éster de butilo terciário |  |
 | **butilo** |  |  |
-| **terc-butilo** | t-butilo, butilo terciário |  |
+| ***terc***-**butilo** | t-butilo, butilo terciário |  |
 | **butirato** | butilato | butanoato |
 | **cálcio** |  |  |
 | **canforato** |  | 1,2,2-trimetil-1,3-ciclopentanodicarboxilato |
@@ -8048,7 +8048,7 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 | **diftitox (DCIRG)** |  | *N*-*L*-metionil-387-*L*-histidina-388-*L*-alanina-1-388-toxina (estirpe C7 de *Corynebacterium diphtheriae*) proteína (388→2′) (DCINQ) |
 | **digolilo (DCIRG)** |  | 2-(2-hidroxietoxi)etilo (DCINQ) |
 | **di-hidroxibenzoato** |  |  |
-| **N**,**N-dimetil-β-alanina** | *N*,*N*-dimetil-beta-alanina |  |
+| ***N*,*N*-dimetil-β-alanina** | *N*,*N*-dimetil-beta-alanina |  |
 | **dinitrobenzoato** |  |  |
 | **diolamina (DCIRG)** | dietanolamina | 2,2-azanodiildietanol (DCINQ) |
 | **dissulfureto** |  |  |
@@ -8222,7 +8222,7 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 | **tafenatox (DCIRG)** |  | enterotoxina A de *Staphylococcus aureus* (DCINQ) |
 | **tanato** |  |  |
 | **tartarato (DCIRG)** | *L*-tartarato | (2*R*,3*R*)-2,3-di-hidroxibutanodioato (DCINQ), *L*-tartarato |
-| **D-tartarato** |  | (2*S*,3*S*)-2,3-di-hidroxibutanodioato, *D*-tartarato |
+| ***D*-tartarato** |  | (2*S*,3*S*)-2,3-di-hidroxibutanodioato, *D*-tartarato |
 | **tebutato (DCIRG)** | actetato de *terc*-butilo, acetato de t-butilo, acetato de butilo terciário | 3,3-dimetilbutanoato (DCINQ) |
 | **tenoato (DCIRG)** |  | tiofeno-2-carboxilato (DCINQ) |
 | **teoclato (DCIRG)** | 8-cloroteofilinato | 8-cloro-1,3-dimetil-2,6-dioxo-3,6-di-hidro-1*H*-purin-7-(2*H*)-ida (DCINQ) |
@@ -8818,7 +8818,7 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 87392-07-2 | ácido (2*S*)-tetra-hidrofurano-2-carboxílico |
 |  | 97148-39-5 | (Z)-2-(2-furil)-2-metoxi-iminoacetato de amónio |
 |  | 253128-10-8 | (1S)-1,5:7,10-dianidro-12,13-bis-O-[terc-butil(dimetil)silil]-2,3,4,6,8,11-hexadesoxi-1-{2-[(2S,5S)-5-(3-hidroxipropil)-3-metilidenotetra-hidrofuran-2-il]etil}-3-metil-9-O-metil-4-metilideno-8-[(fenilsulfonil)metil]-D-arabino-D-altro-tridecitol |
-|  | 441045-17-6 | metanossulfonato de (1S,3S,6S,9S,12S,14R,16R,18S,20R,21R,22S,26R,29S,31R,32S,33R,35R,36S)-20-[(2S)-3-amino-2-hidroxipropil]-21-metoxi-14-metil-8,15-bis(metileno)-2,19,30,34,37,39,40,41-octaoxanonaciclo[24.9.2.13,32.13,33.16,9.112,16.018,22.029,36.031,35]hentetracontan-24-ona |
+|  | 441045-17-6 | metanossulfonato de (1S,3S,6S,9S,12S,14R,16R,18S,20R,21R,22S,26R,29S,31R,32S,33R,35R,36S)-20-[(2S)-3-amino-2-hidroxipropil]-21-metoxi-14-metil-8,15-bis(metileno)-2,19,30,34,37,39,40,41-octaoxanonaciclo[24.9.2.13,32.13,33.16,9.112,16.018,22.029,36031,35]hentetracontan-24-ona |
 | **2932 20 90** | 79-50-5 | *DL*-alfa-hidroxi-beta,beta-dimetil-gama-butirolactona |
 |  | 298-81-7 | 9-metoxifuro[3,2-*g*]cromeno-7-ona |
 |  | 482-44-0 | 9-(3-metilbut-2-eniloxi)-7*H*-furo[3,2-*g*]cromeno-7-ona |

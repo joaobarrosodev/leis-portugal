@@ -1,4 +1,4 @@
-#### OBJETOS DE ARTE, DE COLEÇÃO OU ANTIGUIDADES
+#### OBJETOS DE ARTE, DE COLEÇÃO E ANTIGUIDADES
 
 1. O presente Capítulo não compreende:
 
@@ -10,7 +10,7 @@ c) As pérolas naturais ou cultivadas e as pedras preciosas ou semipreciosas (po
 
 2. Não se incluem na posição 9701 os mosaicos com carácter comercial (por exemplo, reproduções em série, moldagens e obras artesanais), mesmo quando estas obras tenham sido concebidas ou criadas por artistas.
 
-3. Consideram-se «gravuras, estampas e litografias, originais», na aceção da posição 9702, as provas tiradas diretamente, a preto e branco ou a cores, de uma ou mais chapas executadas inteiramente à mão pelo artista, qualquer que seja a técnica ou matéria utilizada, exceto qualquer processo mecânico ou fotomecânico.
+3. Consideram-se “gravuras, estampas e litografias, originais”, na aceção da posição 9702, as provas tiradas diretamente, a preto e branco ou a cores, de uma ou mais chapas executadas inteiramente à mão pelo artista, qualquer que seja a técnica ou matéria utilizada, exceto qualquer processo mecânico ou fotomecânico.
 
 4. Não se incluem na posição 9703 as esculturas com carácter comercial (por exemplo, reproduções em série, moldagens e obras artesanais), mesmo quando estas obras tenham sido concebidas ou criadas por artistas.
 
@@ -35,36 +35,36 @@ c) *Correspondam a um modelo ou a um tipo que tenha deixado de ser produzido.*
 | Código NC | Designação das mercadorias | Taxas dos direitos convencionais (%) | Unidade suplementar |
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
-| 9701 | **Quadros, pinturas e desenhos, feitos inteiramente à mão, exceto os desenhos da posição 4906 e os artigos manufaturados decorados à mão; colagens, mosaicos e quadros decorativos semelhantes:** |  |  |
+| **9701** | **Quadros, pinturas e desenhos, feitos inteiramente à mão, exceto os desenhos da posição 4906 e os artigos manufaturados decorados à mão; colagens, mosaicos e quadros decorativos semelhantes:** |  |  |
 |  | – **Com mais de 100 anos:** |  |  |
-| 9701 21 00 | – – **Quadros, pinturas e desenhos** | Isenção | — |
-| 9701 22 00 | – – **Mosaicos** | Isenção | — |
-| 9701 29 00 | – – **Outros** | Isenção | — |
+| **9701 21 00** | – – **Quadros, pinturas e desenhos** | Isenção | — |
+| **9701 22 00** | – – **Mosaicos** | Isenção | — |
+| **9701 29 00** | – – **Outros** | Isenção | — |
 |  | – **Outros:** |  |  |
-| 9701 91 00 | – – **Quadros, pinturas e desenhos** | Isenção | — |
-| 9701 92 00 | – – **Mosaicos** | Isenção | — |
-| 9701 99 00 | – – **Outros** | Isenção | — |
-| 9702 | **Gravuras, estampas e litografias, originais:** |  |  |
-| 9702 10 00 | – **Com mais de 100 anos** | Isenção | — |
-| 9702 90 00 | – **Outras** | Isenção | — |
-| 9703 | **Produções originais de arte estatuária ou de escultura, de quaisquer matérias:** |  |  |
-| 9703 10 00 | – **Com mais de 100 anos** | Isenção | — |
-| 9703 90 00 | – **Outras** | Isenção | — |
-| 9704 00 00 | **Selos postais, selos fiscais, marcas postais, envelopes de primeiro dia (*first-day covers*), inteiros postais e semelhantes, obliterados, ou não obliterados, exceto os artigos da posição 4907** | Isenção | — |
-| 9705 | **Coleções e peças de coleção que apresentem um interesse arqueológico, etnográfico, histórico, zoológico, botânico, mineralógico, anatómico, paleontológico ou numismático.:** |  |  |
-| 9705 10 00 | – **Coleções e peças de coleção que apresentem um interesse arqueológico, etnográfico ou histórico** | Isenção | — |
+| **9701 91 00** | – – **Quadros, pinturas e desenhos** | Isenção | — |
+| **9701 92 00** | – – **Mosaicos** | Isenção | — |
+| **9701 99 00** | – – **Outros** | Isenção | — |
+| **9702** | **Gravuras, estampas e litografias, originais:** |  |  |
+| **9702 10 00** | – **Com mais de 100 anos** | Isenção | — |
+| **9702 90 00** | – **Outras** | Isenção | — |
+| **9703** | **Produções originais de arte estatuária ou de escultura, de quaisquer matérias:** |  |  |
+| **9703 10 00** | – **Com mais de 100 anos** | Isenção | — |
+| **9703 90 00** | – **Outras** | Isenção | — |
+| **9704 00 00** | **Selos postais, selos fiscais, marcas postais, envelopes de primeiro dia (*first-day covers*), inteiros postais e semelhantes, obliterados, ou não obliterados, exceto os artigos da posição 4907** | Isenção | — |
+| **9705** | **Coleções e peças de coleção que apresentem um interesse arqueológico, etnográfico, histórico, zoológico, botânico, mineralógico, anatómico, paleontológico ou numismático.:** |  |  |
+| **9705 10 00** | – **Coleções e peças de coleção que apresentem um interesse arqueológico, etnográfico ou histórico** | Isenção | — |
 |  | – **Coleções e peças de coleção que apresentem um interesse zoológico, botânico, mineralógico, anatómico ou paleontológico:** |  |  |
-| 9705 21 00 | – – **Espécimes humanos e suas partes** | Isenção | — |
-| 9705 22 00 | – – **Espécies extintas ou ameaçadas de extinção, e suas partes** | Isenção | — |
-| 9705 29 00 | – – **Outras** | Isenção | — |
+| **9705 21 00** | – – **Espécimes humanos e suas partes** | Isenção | — |
+| **9705 22 00** | – – **Espécies extintas ou ameaçadas de extinção, e suas partes** | Isenção | — |
+| **9705 29 00** | – – **Outras** | Isenção | — |
 |  | – **Coleções e peças de coleção que apresentem um interesse numismático:** |  |  |
-| 9705 31 00 | – – **Com mais de 100 anos** | Isenção | — |
-| 9705 39 00 | – – **Outras** | Isenção | — |
-| 9706 | **Antiguidades com mais de 100 anos:** |  |  |
-| 9706 10 00 | – **Com mais de 250 anos** | Isenção | — |
-| 9706 90 00 | – **Outras** | Isenção | — |
+| **9705 31 00** | – – **Com mais de 100 anos** | Isenção | — |
+| **9705 39 00** | – – **Outras** | Isenção | — |
+| **9706** | **Antiguidades com mais de 100 anos:** |  |  |
+| **9706 10 00** | – **Com mais de 250 anos** | Isenção | — |
+| **9706 90 00** | – **Outras** | Isenção | — |
 
-*O Regulamento de Execução (UE) 2020/1197* ([^24^](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0199))*da Comissão, de 30 de julho de 2020, permite que os Estados-Membros utilizem um procedimento de declaração simplificada para registar as exportações extra-União e as importações ou exportações intra-União de conjuntos industriais nas estatísticas europeias sobre o comércio internacional de mercadorias. Nos casos em que o Estado-Membro aplica a possibilidade de simplificação, há instruções nacionais que definem os critérios e o procedimento para esta simplificação (ver abaixo a lista dos serviços competentes).*
+*O Regulamento de Execução (UE) 2020/1197* ([^25^](http://publications.europa.eu/resource/cellar/e55b858b-c506-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0198)) *da Comissão, de 30 de julho de 2020, permite que os Estados-Membros utilizem um procedimento de declaração simplificada para registar as exportações extra-União e as importações ou exportações intra-União de conjuntos industriais nas estatísticas europeias sobre o comércio internacional de mercadorias. Nos casos em que o Estado-Membro aplica a possibilidade de simplificação, há instruções nacionais que definem os critérios e o procedimento para esta simplificação (ver abaixo a lista dos serviços competentes).*
 
 Estado-Membro Nome e endereço do serviço competente
 
@@ -138,34 +138,34 @@ Componentes de conjuntos industriais no quadro do comércio internacional (Regul
 | --- | --- | --- |
 | 1 | 2 | 3 |
 |  | **Mercadorias, previstas no Regulamento (CE) n.º 1186/2009 do Conselho (importação e exportação):** |  |
-| 9905 00 00 | – **Bens pessoais pertencentes a pessoas singulares que transferem a sua residência habitual** | [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0200) |
-| 9919 00 00 | – **Mercadorias, com exceção das anteriormente mencionadas:** |  |
-|  | – – Enxovais e coisas móveis pertencentes a uma pessoa que transfira a sua residência habitual por ocasião do seu casamento; bens pessoais adquiridos por sucessão | [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0200) |
-|  | – – Enxovais, materiais escolares e outras coisas móveis de alunos ou estudantes | [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0200) |
-|  | – – Caixões que contenham os corpos e as urnas que contenham as cinzas de defuntos e artigos de ornamentação funerária | [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0200) |
-|  | – – Mercadorias enviadas a organismos com fins caritativos e filantrópicos e mercadorias para as vítimas de catástrofes | [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0200) |
+| **9905 00 00** | – **Bens pessoais pertencentes a pessoas singulares que transferem a sua residência habitual** | [(^1^)](http://publications.europa.eu/resource/cellar/e55b858b-c506-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0199) |
+| **9919 00 00** | – **Mercadorias, com exceção das anteriormente mencionadas:** |  |
+|  | – – Enxovais e coisas móveis pertencentes a uma pessoa que transfira a sua residência habitual por ocasião do seu casamento; bens pessoais adquiridos por sucessão | [(^1^)](http://publications.europa.eu/resource/cellar/e55b858b-c506-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0199) |
+|  | – – Enxovais, materiais escolares e outras coisas móveis de alunos ou estudantes | [(^1^)](http://publications.europa.eu/resource/cellar/e55b858b-c506-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0199) |
+|  | – – Caixões que contenham os corpos e as urnas que contenham as cinzas de defuntos e artigos de ornamentação funerária | [(^1^)](http://publications.europa.eu/resource/cellar/e55b858b-c506-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0199) |
+|  | – – Mercadorias enviadas a organismos com fins caritativos e filantrópicos e mercadorias para as vítimas de catástrofes | [(^1^)](http://publications.europa.eu/resource/cellar/e55b858b-c506-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0199) |
 | (^1^) Na importação, a admissão a esta subposição e a isenção dos direitos de importação estão sujeitas às condições estabelecidas no Regulamento (CE) n.º 1186/2009 do Conselho. |  |  |
 
-*1.* *O Regulamento de Execução (UE) 2020/1197* ([^25^](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0201))*da Comissão, de 30 de julho de 2020, permite que os Estados-Membros utilizem um sistema de codificação simplificado para algumas mercadorias nas estatísticas europeias sobre o comércio internacional de mercadorias.*
+*1.* *O Regulamento de Execução (UE) 2020/1197 ([^26^](http://publications.europa.eu/resource/cellar/e55b858b-c506-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0200)) da Comissão, de 30 de julho de 2020, permite que os Estados-Membros utilizem um sistema de codificação simplificado para algumas mercadorias nas estatísticas europeias sobre o comércio internacional de mercadorias.*
 
 *2.* *Os códigos estabelecidos neste Subcapítulo estão sujeitos às condições previstas no Regulamento de Execução (UE) 2020/1197 da Comissão.*
 
 Código NC Designação
 
-9930 **Mercadorias destinadas a provisões de bordo e de paiol**
+**9930** **Mercadorias destinadas a provisões de bordo e de paiol**
 
-9930 24 00 – **Mercadorias dos Capítulos 1 a 24 da NC**
+**9930 24 00** – **Mercadorias dos Capítulos 1 a 24 da NC**
 
-9930 27 00 – **Mercadorias do Capítulo 27 da NC**
+**9930 27 00** – **Mercadorias do Capítulo 27 da NC**
 
-9930 99 00 – **Outras**
+**9930 99 00** – **Outras**
 
-9931 **Mercadorias destinadas às pessoas que exploram instalações de alto mar ou necessárias ao funcionamento dos motores, máquinas e outros aparelhos de tais instalações**
+**9931** **Mercadorias destinadas às pessoas que exploram instalações de alto mar ou necessárias ao funcionamento dos motores, máquinas e outros aparelhos de tais instalações**
 
-9931 24 00 – **Mercadorias dos Capítulos 1 a 24**
+**9931 24 00** – **Mercadorias dos Capítulos 1 a 24**
 
-9931 27 00 – **Mercadorias do Capítulo 27**
+**9931 27 00** – **Mercadorias do Capítulo 27**
 
-9931 99 00 – **Outras**
+**9931 99 00** – **Outras**
 
-9950 00 00 **Código utilizado apenas no comércio intra-União, para todas as transações durante o mês de referência que sejam objeto da mesma fatura cujo valor seja inferior a 1 000 EUR, ou por pequenas e médias empresas**
+**9950 00 00** **Código utilizado apenas no comércio intra-União, para todas as transações durante o mês de referência que sejam objeto da mesma fatura cujo valor seja inferior a 1 000 EUR, ou por pequenas e médias empresas**

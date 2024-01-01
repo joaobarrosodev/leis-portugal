@@ -27,7 +27,7 @@ A desnaturação de mercadorias impróprias para alimentação ou desnaturadas c
 | N.º de ordem | Código NC | Designação das mercadorias | Desnaturante |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | Denominação | Quantidade mínima (em g) a empregar por 100 kg do produto a desnaturar |  |  |
-|  |  |  | Denominação química ou descrição | Denominação usual | CI [(^1^)](http://publications.europa.eu/resource/cellar/8d455d2b-e91d-11ed-a05c-01aa75ed71a1.0006.02/DOC_2#E0245) |  |
+|  |  |  | Denominação química ou descrição | Denominação usual | CI [(^1^)](http://publications.europa.eu/resource/cellar/e55b858b-c506-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0244) |  |
 | (1) | (2) | (3) | (4) | (4) | (4) | (5) |
 | 3 | 2501 00 | Sal (incluindo o sal de mesa e o sal desnaturado) e cloreto de sódio puro, mesmo em solução aquosa ou adicionados de agentes antiaglomerantes ou de agentes que assegurem uma boa fluidez; água do mar | Sal sódico de 4-sulfobenzenoazoresorcinol ou ácido 2,4-di-hidroxiazobenzo-4-sulfónico (cor: amarelo) | Crisoína S | 14270 | 6 |
 |  |  | – Sal (incluindo o sal de mesa e o sal desnaturado) e cloreto de sódio puro, mesmo em solução aquosa ou adicionados de agentes antiaglomerantes ou de agentes que assegurem uma boa fluidez: | Sal dissódico do ácido 1-(4-sulfo-1-fenilazo)-4-aminobenzeno-5-sulfónico (cor: amarelo) | Amarelo sólido | 13015 | 6 |
@@ -91,7 +91,7 @@ A Comissão comunicará estas informações às autoridades aduaneiras dos Estad
 
 O período de validade dos certificados é de 10 meses, exceto no caso dos tabacos, em que é de 24 meses, a contar da data da respetiva emissão.
 
-Em caso de fracionamento da remessa, deve ser feita uma fotocópia do original do certificado para cada lote resultante do fracionamento. As fotocópias e o original do certificado devem ser apresentados na estância aduaneira competente. Todas as fotocópias devem indicar o nome e o endereço do destinatário do lote e conter a vermelho a menção «Extrato válido para … quilogramas» (em algarismos e por extenso), bem como o local e a data do fracionamento. Estas menções devem ser autenticadas pela aposição do carimbo da estância aduaneira e pela assinatura do funcionário aduaneiro responsável. O original do certificado deve conter uma anotação adequada relativa ao fracionamento da remessa e ser conservado pela estância aduaneira em causa.
+Em caso de fracionamento da remessa, deve ser feita uma fotocópia do original do certificado para cada lote resultante do fracionamento. As fotocópias e o original do certificado devem ser apresentados na estância aduaneira competente. Todas as fotocópias devem indicar o nome e o endereço do destinatário do lote e conter a vermelho a menção “Extrato válido para … quilogramas” (em algarismos e por extenso), bem como o local e a data do fracionamento. Estas menções devem ser autenticadas pela aposição do carimbo da estância aduaneira e pela assinatura do funcionário aduaneiro responsável. O original do certificado deve conter uma anotação adequada relativa ao fracionamento da remessa e ser conservado pela estância aduaneira em causa.
 
 | Código NC ex | País exportador | Organismo emissor | Sede |
 | --- | --- | --- | --- |
@@ -159,7 +159,7 @@ Em caso de fracionamento da remessa, deve ser feita uma fotocópia do original d
 |  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Zhanjiang |
 |  |  | General Administration of Customs of China (GACC), ou seus organismos regionais | Harbin |
 |  | Colômbia | Superintendencia de Industria y Comercio, División de Control de Normas y Calidades ou organismos autorizados dela dependentes | Bogotá |
-|  | Cuba | Empresa Cubana del Tabaco «Cubatabaco» ou organismos autorizados dela dependentes | Havana |
+|  | Cuba | Empresa Cubana del Tabaco “Cubatabaco” ou organismos autorizados dela dependentes | Havana |
 |  |  | Corporación Habanos S.A | La Habana |
 |  |  | Internacional Cubana de Tabacos S.A. | La Habana |
 |  | Guatemala | Dirección de Comercio Interior y Exterior del Ministerio de Economía ou organismos autorizados dela dependentes | Cidade da Guatemala |
@@ -193,7 +193,7 @@ Em caso de fracionamento da remessa, deve ser feita uma fotocópia do original d
 | 3102 3105 | Chile | Servicio Nacional de Geología y Minería | Santiago |
 | (^1^) As alterações a introduzir à presente lista ao longo do ano serão publicadas no *Jornal Oficial da União Europeia*, série C. |  |  |  |
 
-Certificado 1: CERTIFICADO DE AUTENTICIDADE (UVAS FRESCAS DE MESA «IMPERADOR»)
+Certificado 1: CERTIFICADO DE AUTENTICIDADE (UVAS FRESCAS DE MESA “IMPERADOR” )
 
 Certificado 2: CERTIFICADO DE AUTENTICIDADE (TABACOS)
 
