@@ -12,6 +12,8 @@ Dados pormenorizados a compilar para cada ano civil por cada Estado-Membro relat
 
 5) Identificador da família de interpolação do veículo;
 
+5-A) Identificador da família de resistência ao avanço em estrada ou identificador da família de matrizes de resistência ao avanço em estrada;
+
 6) Número de identificação do veículo;
 
 7) Categoria de veículo homologada;
@@ -21,6 +23,8 @@ Dados pormenorizados a compilar para cada ano civil por cada Estado-Membro relat
 8) Categoria de veículo matriculada;
 
 9) Data da primeira matrícula;
+
+9-A) Caráter correspondente às disposições utilizadas para homologação;
 
 10) Emissões específicas de CO2;
 

@@ -2,7 +2,7 @@
 
 Modelos a utilizar pelos Estados-Membros na comunicação anual das informações especificadas na parte A, pontos 1 e 3:
 
-| Estado-Membro [(^1^)](http://publications.europa.eu/resource/cellar/286c5b54-935f-11ee-8aa6-01aa75ed71a1.0020.02/DOC_1#E0008) |  |
+| Estado-Membro [(^1^)](http://publications.europa.eu/resource/cellar/0001c899-d59e-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#E0008) |  |
 | --- | --- |
 | Ano |  |
 | Número de novas matrículas de automóveis novos de passageiros objeto da homologação CE |  |
@@ -10,7 +10,7 @@ Modelos a utilizar pelos Estados-Membros na comunicação anual das informaçõe
 | Número de novas matrículas de automóveis novos de passageiros objeto da homologação nacional de pequenas séries |  |
 | (^1^) Códigos ISO 3166 alfa-2, com exceção da Grécia e do Reino Unido, cujos códigos são «EL» e «UK», respetivamente. |  |
 
-| [**►M6**](http://publications.europa.eu/resource/celex/32023R1634) **Referência da parte A, ponto 1-A** **◄** | **Dados pormenorizados por veículo matriculado** | **Fontes dos dados** Certificado de conformidade [anexo VIII do Regulamento de Execução (UE) 2020/683 da Comissão [(^*1^)](http://publications.europa.eu/resource/cellar/286c5b54-935f-11ee-8aa6-01aa75ed71a1.0020.02/DOC_1#E0010)], salvo indicação em contrário |
+| [**►M6**](http://publications.europa.eu/resource/celex/32023R1634) **Referência da parte A, ponto 1-A** **◄** | **Dados pormenorizados por veículo matriculado** | **Fontes dos dados** Certificado de conformidade [anexo VIII do Regulamento de Execução (UE) 2020/683 da Comissão [(^*1^)](http://publications.europa.eu/resource/cellar/0001c899-d59e-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#E0010)], salvo indicação em contrário |
 | --- | --- | --- |
 | 1) | Nome do fabricante (denominação normalizada na UE)^(1)^ | Nome atribuído pela Comissão |
 | Nome do fabricante^(2)^ | 0.5 ou, no caso de mais do que um nome de fabricante, o nome registado na entrada 0.5.1 |  |
@@ -20,10 +20,16 @@ Modelos a utilizar pelos Estados-Membros na comunicação anual das informaçõe
 | Versão |  |  |
 | 4) | Marca e designação comercial | 0.1 e 0.2.1 |
 | 5) | Identificador da família de interpolação do veículo | 0.2.3.1. |
+| [▼M6](http://publications.europa.eu/resource/celex/32023R1634) |  |  |
+| 5-A) | Identificador da família de resistência ao avanço em estrada ou identificador da família de matrizes de resistência ao avanço em estrada | 0.2.3.4 0.2.3.5 |
+| [▼M3](http://publications.europa.eu/resource/celex/32020R2173) |  |  |
 | 6) | Número de identificação do veículo | 0.10 |
 | 7) | Categoria de veículo homologada | 0.4 |
 | 8) | Categoria de veículo matriculada | Certificado de matrícula |
 | 9) | Data da primeira matrícula | Certificado de matrícula |
+| [▼M6](http://publications.europa.eu/resource/celex/32023R1634) |  |  |
+| 9-A) | Caráter correspondente às disposições utilizadas para homologação | 47 |
+| [▼M3](http://publications.europa.eu/resource/celex/32020R2173) |  |  |
 | 10) | Emissões específicas de CO2 (g/km) | 49.4, combinadas ou, se for caso disso, combinadas com fatores de ponderação |
 | 11) | Consumo de combustível (l/100 km ou m^3^/100 km ou kg/100 km) | 49.4, combinado ou, se for caso disso, combinado com fatores de ponderação |
 | 12) | Massa em ordem de marcha (kg) | 13 |
