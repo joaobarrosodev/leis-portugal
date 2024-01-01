@@ -36,7 +36,7 @@ relativa ao sistema comum do imposto sobre o valor acrescentado
 | Subsecção 10 - | Prevenção da dupla tributação ou da não tributação |
 | Capítulo 3a - | Limiar aplicável aos sujeitos passivos que efetuam entregas de bens abrangidas pelo artigo 33.º, alínea a), e prestações de serviços abrangidas pelo artigo 58.º |
 | Capítulo 4 - | Lugar das importações de bens |
-| TÍTULO - | VI FACTO GERADOR E EXIGIBILIDADE DO IMPOSTO |
+| TÍTULO VI- | FACTO GERADOR E EXIGIBILIDADE DO IMPOSTO |
 | Capítulo 1 - | Disposições gerais |
 | Capítulo 2 - | Entregas de bens e prestações de serviços |
 | Capítulo 3 - | Aquisições intracomunitárias de bens |
@@ -47,7 +47,7 @@ relativa ao sistema comum do imposto sobre o valor acrescentado
 | Capítulo 3 - | Aquisições intracomunitárias de bens |
 | Capítulo 4 - | Importações de bens |
 | Capítulo 5 - | Disposições diversas |
-| TÍTULO - | VIII TAXAS |
+| TÍTULO VIII - | TAXAS |
 | Capítulo 1 - | Aplicação das taxas |
 | Capítulo 2 - | Estrutura e níveis das taxas |
 | Secção 1 - | Taxa normal |
@@ -55,7 +55,7 @@ relativa ao sistema comum do imposto sobre o valor acrescentado
 | Secção 2-A - | Situações excecionais |
 | Secção 3 - | Disposições específicas |
 | Capítulo 5 - | Disposições temporárias |
-| TÍTULO - | IX ISENÇÕES |
+| TÍTULO IX- | ISENÇÕES |
 | Capítulo 1 - | Disposições gerais |
 | Capítulo 2 - | Isenções em benefício de certas actividades de interesse geral |
 | Capítulo 3 - | Isenções em benefício de outras actividades |
@@ -93,6 +93,7 @@ relativa ao sistema comum do imposto sobre o valor acrescentado
 | Capítulo 4 - | Contabilidade |
 | Secção 1 - | Definição |
 | Secção 2 - | Obrigações gerais |
+| Secção 2-A - | Obrigações gerais dos prestadores de serviços de pagamento |
 | Secção 3 - | Obrigações específicas relativas à armazenagem de todas as facturas |
 | Secção 4 - | Direito de acesso às facturas armazenadas por via electrónica noutro Estado-Membro |
 | Capítulo 5 - | Declarações |
