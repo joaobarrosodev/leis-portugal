@@ -46,6 +46,8 @@
 
 [Artigo 19.º — Impedimentos profissionais](artigo-0019.md)
 
+[Artigo 19.º-A — Regime especial de trabalho suplementar](artigo-0019-a.md)
+
 [Artigo 20.º — Legislação aplicável](artigo-0020.md)
 
 [Artigo 21.º — Norma revogatória](artigo-0021.md)
