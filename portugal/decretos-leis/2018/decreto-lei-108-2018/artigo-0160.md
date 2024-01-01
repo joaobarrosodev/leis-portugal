@@ -1,6 +1,6 @@
 ###### Artigo 160.º — Especialista em física médica
 
-1 - O especialista em física médica atua ou presta aconselhamento especializado sobre questões relacionadas com a física das radiações com vista à aplicação dos requisitos estabelecidos na subsecção iv da secção ii e na secção viii do capítulo vii.
+1 - O especialista em física médica atua ou presta aconselhamento especializado sobre questões relacionadas com a física das radiações com vista à aplicação dos requisitos estabelecidos na subsecção IV da secção II e na secção VIII do capítulo IV.
 
 2 - O especialista em física médica é responsável pela dosimetria, incluindo as medições físicas para a avaliação da dose administrada ao paciente e a outros indivíduos sujeitos a exposição médica, presta aconselhamento sobre o equipamento radiológico médico e contribui, em especial, para:
 
@@ -23,3 +23,5 @@ h) A formação dos profissionais habilitados e outro pessoal quanto aos aspetos
 3 - O especialista em física médica atua em práticas de radioterapia e de medicina nuclear e presta aconselhamento nas práticas de radiologia.
 
 4 - Sempre que necessário, o especialista em física médica articula com o especialista em proteção radiológica.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 139-D/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-d-2023-835994080), em vigor a partir de 2024-01-01, produz efeitos a partir de 2024-07-01

@@ -132,13 +132,13 @@ aj) A violação dos deveres de proteção dos trabalhadores externos previstos 
 
 ak) O incumprimento das disposições relativas às exposições sujeitas a autorização especial previstas nos n.os 1 e 2 do artigo 91.º;
 
-al) Falta de comunicação à APA, I. P., da monitorização das descargas radioativas por parte do titular responsável por um reator nuclear ou por instalações de reprocessamento, nos termos do n.º 2 do artigo 95.º
+al) Falta de comunicação à autoridade competente da monitorização das descargas radioativas por parte do titular responsável por um reator nuclear ou por instalações de reprocessamento, nos termos do n.º 2 do artigo 95.º
 
 4 - Constitui contraordenação ambiental leve:
 
 a) A violação do n.º 1 do artigo 10.º;
 
-b) A falta de comunicação pelo titular de uma fonte de radiação de qualquer alteração relevante para a proteção radiológica à APA, I. P., nos termos do disposto no n.º 3 do artigo 10.º;
+b) A falta de comunicação pelo titular de uma fonte de radiação de qualquer alteração relevante para a proteção radiológica à autoridade competente, nos termos do disposto no n.º 3 do artigo 10.º;
 
 c) A falta da prestação de comunicação prévia pelo titular das práticas previstas no artigo 21.º;
 
@@ -194,11 +194,11 @@ bb) A violação do dever de comunicação previsto no n.º 4 do artigo 45.º;
 
 cc) Falta de apresentação de prestação de caução por parte do titular de uma prática que envolva fontes radioativas nos termos do n.º 1 do artigo 46.º;
 
-dd) A falta da comunicação prévia à APA, I. P., pelo transmissário nos termos do n.º 1 do artigo 47.º;
+dd) A falta da comunicação prévia à autoridade competente pelo transmissário nos termos do n.º 1 do artigo 47.º;
 
 ee) A violação do dever de comunicação da situação de insolvência ou a violação pelo administrador de insolvência nomeado de salvaguardar a aplicação do presente decreto-lei no que se refere à gestão segura, da fonte, previstos no n.º 1 do artigo 52.º;
 
-ff) Não comunicação à APA, I. P., dos resultados da monitorização ou avaliação das descargas de efluentes gasosos ou líquidos radioativos para o ambiente, nos termos do n.º 1 do artigo 95.º;
+ff) Não comunicação à autoridade competente dos resultados da monitorização ou avaliação das descargas de efluentes gasosos ou líquidos radioativos para o ambiente, nos termos do n.º 1 do artigo 95.º;
 
 gg) A violação dos procedimentos de elaboração dos planos de emergência internos previstos nos n.os 7 e 8 do artigo 123.º;
 
@@ -219,6 +219,8 @@ ll) A violação da obrigação de constituição de seguro de responsabilidade 
 7 - As infrações ao presente decreto-lei são comunicadas ao Ministério Público quando existam indícios de as mesmas poderem ser alvo de procedimento criminal.
 
 8 - Relativamente às infrações muito graves e graves previstas no artigo anterior, pode a IGAMAOT, simultaneamente com a coima, determinar a aplicação das sanções acessórias que se mostrem adequadas, nos termos previstos na Lei n.º 50/2006, de 29 de agosto, na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 139-D/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-d-2023-835994080), em vigor a partir de 2024-01-01, produz efeitos a partir de 2024-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 81/2022 - Diário da República n.º 234/2022, Série I de 2022-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2022-204379871), em vigor a partir de 2023-01-01
 

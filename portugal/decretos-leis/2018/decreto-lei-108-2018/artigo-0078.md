@@ -10,7 +10,7 @@ b) Zona vigiada - área em que, por virtude das condições de trabalho existent
 
 3 - A autoridade competente estabelece orientações para a classificação das zonas vigiadas e controladas, atendendo a cada situação específica.
 
-4 - O titular deve manter sob monitorização as condições de trabalho nas zonas vigiadas e controladas, sendo responsável pelo cumprimento dos requisitos de segurança previstos nos artigos seguintes, devendo consultar o especialista em proteção contra radiações, ou os serviços de saúde do trabalho, no que diz respeito ao exame e ensaio dos dispositivos de proteção e dos instrumentos de medição, os quais incluem:
+4 - O titular deve manter sob monitorização as condições de trabalho nas zonas vigiadas e controladas, sendo responsável pelo cumprimento dos requisitos de segurança previstos nos artigos seguintes, devendo consultar o especialista em proteção radiológica, ou os serviços de saúde do trabalho, no que diz respeito ao exame e ensaio dos dispositivos de proteção e dos instrumentos de medição, os quais incluem:
 
 a) Um exame crítico prévio dos projetos de instalações, do ponto de vista da proteção contra radiações;
 
@@ -23,3 +23,5 @@ d) Uma calibragem periódica dos instrumentos de medição e a verificação per
 5 - O titular deve promover, anualmente, uma revisão da classificação das áreas.
 
 6 - Para efeitos de visita ou de realização de tarefas não associadas à prática por pessoas que não sejam trabalhadores expostos, o titular pode permitir o acesso pontual a zonas classificadas, garantindo a essas pessoas uma proteção equivalente à dos membros do público, e devendo manter os respetivos registos de permanência.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 139-D/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-d-2023-835994080), em vigor a partir de 2024-01-01, produz efeitos a partir de 2024-07-01

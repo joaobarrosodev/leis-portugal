@@ -1,4 +1,4 @@
-## Anexo VI — (a que se refere o n.º 3 do artigo 122.º)
+## Anexo IV — (a que se refere o n.º 3 do artigo 122.º)
 
 Informação mínima a constar dos planos de emergência internos e dos planos de emergência externos
 
@@ -73,3 +73,5 @@ p) Disposições para a verificação e revisão do plano de resposta a emergên
 q) Disposições para a revisão dos elementos relevantes constantes no plano de emergência, se necessário, durante uma situação de exposição de emergência, por forma a ter em conta a evolução das condições ao longo da resposta.
 
 111860063
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 139-D/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-d-2023-835994080), em vigor a partir de 2024-01-01, produz efeitos a partir de 2024-07-01

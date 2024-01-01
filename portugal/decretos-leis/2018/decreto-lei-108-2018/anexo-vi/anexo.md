@@ -1,4 +1,4 @@
-## Anexo V — (a que se referem o n.º 3 do artigo 130.º e o n.º 2 do artigo 131.º)
+## Anexo VI — (a que se referem o n.º 3 do artigo 130.º e o n.º 2 do artigo 131.º)
 
 Informação à população sobre as medidas de proteção da saúde aplicáveis e sobre o comportamento a adotar em caso de emergência
 
@@ -35,3 +35,5 @@ b) Instruções preparatórias aos estabelecimentos que tenham responsabilidades
 c) Recomendações às profissões especialmente afetadas.
 
 Essas informações e instruções devem ser completadas, em função do tempo disponível, por uma recapitulação das noções básicas sobre a radioatividade e os seus efeitos no ser humano e no ambiente.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 139-D/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-d-2023-835994080), em vigor a partir de 2024-01-01, produz efeitos a partir de 2024-07-01

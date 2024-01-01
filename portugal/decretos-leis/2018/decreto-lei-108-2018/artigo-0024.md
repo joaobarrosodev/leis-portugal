@@ -1,6 +1,6 @@
 ###### Artigo 24.º — Deveres dos titulares
 
-Cada titular garante o cumprimento, designadamente, do seguinte:
+1 - Sem prejuízo do disposto no número seguinte, cada titular garante o cumprimento, designadamente, do seguinte:
 
 a) Manutenção de um nível ótimo de proteção dos trabalhadores, dos membros do público e do ambiente;
 
@@ -23,3 +23,7 @@ i) Aprovação, para entrada em serviço, de equipamentos e processos adequados 
 j) Verificação da eficácia e manutenção dos equipamentos referidos na alínea anterior e controlo metrológico legal regular dos instrumentos de medição;
 
 k) Consulta de especialistas em proteção radiológica para as tarefas referidas nas alíneas anteriores.
+
+2 - Os deveres dos titulares de equipamentos de radiografia intraoral em medicina dentária e de fontes equivalentes no âmbito da medicina veterinária são regulamentados por portaria dos membros do Governo responsáveis, respetivamente, pela área da saúde e pelas áreas do ambiente e da agricultura.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 139-D/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-d-2023-835994080), em vigor a partir de 2024-01-01, produz efeitos a partir de 2024-07-01

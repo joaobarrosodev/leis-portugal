@@ -1,4 +1,4 @@
-## Anexo III — (a que se refere o n.º 1 do artigo 155.º)
+## Anexo VII — (a que se refere o n.º 1 do artigo 155.º)
 
 Definição e utilização do índice de concentração de atividade para a radiação gama emitida por materiais de construção
 
@@ -19,3 +19,5 @@ No que diz respeito à aplicação do índice a tais constituintes, em especial 
 O valor 1 do índice de concentração de atividade pode ser utilizado como uma ferramenta de rastreio restritiva para a identificação de materiais que possam fazer com que o nível de referência estabelecido no artigo 151.º seja excedido.
 
 O cálculo da dose deve ter em conta outros fatores como a densidade, a espessura do material, bem como fatores relacionados com o tipo de edifício e a utilização prevista do material (a granel ou superficial).
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 139-D/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-d-2023-835994080), em vigor a partir de 2024-01-01, produz efeitos a partir de 2024-07-01

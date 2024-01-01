@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Definições
 
-Para efeitos do disposto no presente decreto-lei, entende-se por:
+1- Para efeitos do disposto no presente decreto-lei, entende-se por:
 
 a) «Abordagem graduada», o processo ou método, aplicado ao sistema regulador ou sistema de segurança, proporcional, tanto quanto possível, à probabilidade de ocorrência de um evento, suas possíveis consequências, e ao nível de risco associado, em caso de perda de controlo;
 
@@ -186,7 +186,7 @@ cd) «Resíduos radioativos», os materiais radioativos sob forma gasosa, líqui
 
 ce) «Responsabilidade clínica», a responsabilidade de um profissional habilitado em matérias de exposições médicas individuais, nomeadamente justificação, otimização, avaliação clínica dos resultados, colaboração com outros especialistas e outros trabalhadores, quando necessário, relativamente aos aspetos práticos dos procedimentos radiológicos médicos, obtenção de informações, se necessário, sobre exames anteriores, fornecimento das informações radiológicas existentes ou de registos a outros médicos ou prescritores, se tal for pedido, prestação de informações, quando necessário, sobre os riscos das radiações ionizantes para os pacientes e outras pessoas implicadas;
 
-cf) «Responsável pela proteção contra radiações», um indivíduo com competências técnicas no domínio da proteção contra radiações reconhecidas pela autoridade competente, que sejam pertinentes para supervisionar ou proceder à aplicação das medidas de proteção contra radiações num determinado tipo de prática;
+cf) "Delegado de proteção radiológica", um indivíduo com competências técnicas no domínio da proteção contra radiações, que sejam pertinentes para supervisionar ou proceder à aplicação das medidas de proteção contra radiações num determinado tipo de prática;
 
 cg) «Responsável pela realização da exposição médica», um médico, médico dentista ou qualquer outro profissional de saúde habilitado a assumir a responsabilidade clínica por uma exposição médica individual;
 
@@ -225,5 +225,9 @@ cw) «Veículo espacial», um veículo tripulado concebido para funcionar a uma 
 cx) «Zona controlada», uma área submetida a regulamentação especial para efeitos de proteção contra radiações ionizantes ou para evitar a disseminação da contaminação radioativa e cujo acesso é controlado;
 
 cy) «Zona vigiada», área em que, por virtude das condições de trabalho existentes, seja provável que a exposição a que os trabalhadores estão sujeitos durante um ano possa ultrapassar uma décima dos limites de dose fixados no presente decreto-lei, mas que não ultrapasse as três décimas dos limites de dose fixados no presente decreto-lei.
+
+2 - Para efeitos do presente decreto-lei, as práticas de medicina veterinária não são consideradas exposições médicas nem exposições imagiológicas não médicas, sendo-lhes aplicável, com as necessárias adaptações, o disposto no n.º 2 do artigo 101.º a respeito dos cuidadores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 139-D/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-d-2023-835994080), em vigor a partir de 2024-01-01, produz efeitos a partir de 2024-07-01
 
 > Retificado pelo/a [Declaração de Retificação n.º 4/2019 - Diário da República n.º 22/2019, Série I de 2019-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2019-118885996), em vigor a partir de 2019-04-02

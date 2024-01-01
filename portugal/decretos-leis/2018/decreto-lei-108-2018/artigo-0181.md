@@ -1,6 +1,12 @@
 ###### Artigo 181.º — Inspeção e fiscalização
 
-1 - Sem prejuízo das competências legalmente atribuídas a outras entidades em razão da matéria, e do disposto nos n.os 2 e 3, compete à Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território (IGAMAOT), enquanto autoridade inspetiva, a inspeção do cumprimento do presente decreto-lei, de forma independente, nomeadamente através do planeamento e realização de ações de inspeção ordinárias ou extraordinárias, para o que deve:
+1 - Compete à Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território (IGAMAOT), enquanto autoridade inspetiva, a inspeção do cumprimento do presente decreto-lei, de forma independente, nomeadamente através do planeamento e realização de ações de inspeção ordinárias ou extraordinárias, exceto nas situações em que a competência de fiscalização cabe a outra entidade.
+
+2 - Compete à Inspeção-Geral de Atividades de Saúde (IGAS) a fiscalização do cumprimento de todas obrigações impostas pelo presente decreto-lei à atividade e prestação de cuidados de saúde, no setor público, privado e social.
+
+3 - Compete à Autoridade para as Condições do Trabalho (ACT) a fiscalização do cumprimento das obrigações impostas pelo presente decreto-lei no âmbito das relações laborais.
+
+4 - Para efeitos do disposto nos números anteriores, as autoridades inspetivas devem:
 
 a) Inspecionar todas as práticas abrangidas pelo presente decreto-lei, o funcionamento de instalações e equipamentos que prossigam essas práticas e atividades, bem como a aplicação de regulamentos e os termos e condições de autorizações emitidas, e exigir a demonstração do seu cumprimento;
 
@@ -10,16 +16,12 @@ c) Aplicar as contraordenações necessárias em caso de incumprimento do presen
 
 d) Verificar que são tomadas ações corretivas caso sejam detetadas condições inseguras ou potencialmente inseguras em instalações onde são levadas a cabo práticas autorizadas.
 
-2 - Compete à Inspeção-Geral de Atividades de Saúde (IGAS) a fiscalização do cumprimento das obrigações impostas pelo presente decreto-lei nos domínios da atividade e da prestação dos cuidados de saúde, no setor público e privado.
+5 - Sem prejuízo do disposto no n.º 2, compete à Autoridade de Segurança Alimentar e Económica (ASAE) a fiscalização do cumprimento das obrigações impostas pelo presente decreto-lei nos domínios da atividade económica.
 
-3 - Compete à Autoridade para as Condições do Trabalho (ACT) a fiscalização do cumprimento das obrigações impostas pelo presente decreto-lei no âmbito das relações laborais.
+6 - As autoridades policiais prestam toda a colaboração necessária às autoridades inspetivas.
 
-4 - Sem prejuízo do disposto no n.º 2, compete à Autoridade de Segurança Alimentar e Económica (ASAE) a fiscalização do cumprimento das obrigações impostas pelo presente decreto-lei nos domínios da atividade económica.
+7 - As autoridades inspetivas devem ser dotadas dos recursos humanos, técnicos e financeiros próprios necessários à inspeção do presente decreto-lei.
 
-5 - As autoridades policiais prestam toda a colaboração necessária às autoridades inspetivas.
-
-6 - Os ensinamentos significativos retirados das inspeções, das comunicações de incidentes e acidentes, bem como dados conexos, são divulgados às partes interessadas, incluindo os fabricantes e os fornecedores de fontes de radiação e, quando pertinente, às organizações internacionais.
-
-7 - A autoridade inspetiva deve ser dotada dos recursos humanos, técnicos e financeiros próprios necessários à inspeção do presente decreto-lei.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 139-D/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-d-2023-835994080), em vigor a partir de 2024-01-01, produz efeitos a partir de 2024-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 81/2022 - Diário da República n.º 234/2022, Série I de 2022-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2022-204379871), em vigor a partir de 2023-01-01

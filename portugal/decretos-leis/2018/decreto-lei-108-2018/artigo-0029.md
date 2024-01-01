@@ -12,7 +12,7 @@ c) Justificação da prática;
 
 d) Condições de funcionamento durante todo o seu ciclo de vida;
 
-e) Identificação do responsável pela proteção contra radiações;
+e) Identificação do delegado de proteção radiológica;
 
 f) Características de conceção da instalação e das fontes de radiação, caso aplicável.
 
@@ -21,3 +21,5 @@ f) Características de conceção da instalação e das fontes de radiação, ca
 4 - As atividades humanas que envolvam materiais contaminados por radioatividade resultantes de descargas autorizadas ou de materiais liberados nos termos do artigo anterior não necessitam de ser comunicadas.
 
 5 - A prática ou atividade sujeita a comunicação prévia é registada no inventário nacional de titulares pela autoridade competente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 139-D/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-d-2023-835994080), em vigor a partir de 2024-01-01, produz efeitos a partir de 2024-07-01

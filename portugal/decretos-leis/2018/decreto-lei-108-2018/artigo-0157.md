@@ -34,4 +34,8 @@ o) A preparação dos documentos pertinentes, como sejam as avaliações prévia
 
 2 - Sempre que necessário, o especialista em proteção radiológica articula-se com o especialista em física médica.
 
-3 - O especialista em proteção radiológica é reconhecido através da obtenção do nível 1 de qualificação profissional em proteção radiológica previsto no Decreto-Lei n.º 227/2008, de 25 de novembro.
+3 - (Revogado.)
+
+4 - O especialista em proteção radiológica deve atualizar continuamente os seus conhecimentos de forma a garantir a necessária competência em matéria de proteção radiológica.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 139-D/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-d-2023-835994080), em vigor a partir de 2024-01-01, produz efeitos a partir de 2025-01-01

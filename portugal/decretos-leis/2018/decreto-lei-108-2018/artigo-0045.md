@@ -1,6 +1,6 @@
 ###### Artigo 45.º — Requisitos especiais para detenção de fontes radioativas seladas
 
-1 - A detenção de fontes radioativas seladas cuja atividade se encontre acima dos níveis de isenção em vigor, ou de equipamento que as incorpore, está sujeita à apresentação prévia da Folha de Registo Normalizada preenchida pelo titular da prática associada nos termos do anexo iv ao presente decreto-lei, do qual faz parte integrante.
+1 - A detenção de fontes radioativas seladas cuja atividade se encontre acima dos níveis de isenção em vigor, ou de equipamento que as incorpore, está sujeita à apresentação prévia da Folha de Registo Normalizada preenchida pelo titular da prática associada nos termos do anexo III ao presente decreto-lei e do qual faz parte integrante.
 
 2 - A apresentação da Folha de Registo Normalizada é acompanhada dos seguintes elementos:
 
@@ -17,3 +17,5 @@ e) Cópia da apólice do seguro de responsabilidade civil, quando aplicável.
 3 - Excetua-se do disposto nos números anteriores a detenção de fontes radioativas seladas destinadas a implantes permanentes em técnicas de braquiterapia.
 
 4 - O titular comunica à autoridade competente a data da receção das fontes radioativas seladas no prazo de 10 dias após a sua receção.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 139-D/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-d-2023-835994080), em vigor a partir de 2024-01-01, produz efeitos a partir de 2024-07-01

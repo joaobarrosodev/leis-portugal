@@ -1,12 +1,12 @@
 ###### Artigo 26.º — Programa de Proteção Radiológica
 
-1 - O titular deve implementar um Programa de Proteção Radiológica adequado à prática e às características da instalação e garantir o seu cumprimento.
+1 - O titular deve implementar e garantir o cumprimento de um Programa de Proteção Radiológica adequado à prática e às características da instalação, de acordo com modelo aprovado por portaria dos membros do Governo responsáveis pelas áreas da saúde e do ambiente.
 
-2 - O Programa de Proteção Radiológica deve ser um documento autónomo escrito sob a forma de um regulamento e ser do conhecimento dos trabalhadores.
+2 - O Programa de Proteção Radiológica deve ser disponibilizado pelo titular aos trabalhadores.
 
 3 - O Programa de Proteção Radiológica abrange, designadamente e quando aplicável, os seguintes tópicos:
 
-a) Identificação expressa do titular, do responsável pela proteção radiológica e demais intervenientes relevantes para a proteção radiológica;
+a) Identificação expressa do titular, do delegado de proteção radiológica e demais intervenientes relevantes para a proteção radiológica;
 
 b) Descrição orgânica da hierarquia de responsabilidades;
 
@@ -41,3 +41,5 @@ p) Disposições para a revisão e avaliação periódica do Programa de Proteç
 q) Efeitos previsíveis que as alterações no meio ambiente podem ter sobre a proteção radiológica e a segurança;
 
 r) Interação do Plano de Proteção Radiológica com os Planos de Emergência Interna e Externa da instalação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 139-D/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-d-2023-835994080), em vigor a partir de 2024-01-01, produz efeitos a partir de 2024-07-01

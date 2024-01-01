@@ -32,7 +32,7 @@
 
 ### Capítulo III — Quadro regulador
 
-[Artigo 12.º — Autoridade competente](artigo-0012.md)
+[Artigo 12.º — Autoridades competentes](artigo-0012.md)
 
 [Artigo 13.º — Atribuições](artigo-0013.md)
 
@@ -392,13 +392,21 @@
 
 ### Capítulo VII — Reconhecimento de serviços e especialistas
 
-#### Secção I — Especialista em proteção contra radiações
+#### Secção I — Especialista em proteção radiológica
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 139-D/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-d-2023-835994080), em vigor a partir de 2024-01-01, produz efeitos a partir de 2024-07-01
 
 [Artigo 157.º — Especialista em proteção radiológica](artigo-0157.md)
 
+[Artigo 157.º-A — Reconhecimento do especialista em proteção radiológica](artigo-0157-a.md)
+
 [Artigo 158.º — Consulta de especialistas em proteção radiológica](artigo-0158.md)
 
-[Artigo 159.º — Responsável pela proteção radiológica](artigo-0159.md)
+[Artigo 159.º — Delegado de proteção radiológica](artigo-0159.md)
+
+[Artigo 159.º-A — Entidades formadoras em proteção radiológica](artigo-0159-a.md)
+
+[Artigo 159.º-B — Inibição do exercício de funções em proteção radiológica](artigo-0159-b.md)
 
 #### Secção II — Especialista em física médica
 
@@ -526,12 +534,14 @@
 
 [Anexo I — [a que se refere a alínea as) do artigo 4.º]](anexo-i/anexo.md)
 
-[Anexo II — (a que se refere o n.º 4 do artigo 123.º)](anexo-v/anexo.md)
+[Anexo II — [a que se referem as alíneas a) e b) do n.º 1, as alíneas a) e b) do n.º 5 o n.º 8 do artigo 23.º e a alínea a) do n.º 2 do artigo 28.º]](anexo-ii/anexo.md)
 
-[Anexo III — (a que se refere o n.º 1 do artigo 155.º)](anexo-vii/anexo.md)
+[Anexo III — (a que se refere o n.º 1 do artigo 45.º)](anexo-iii/anexo.md)
 
-[Anexo IV — (a que se refere o n.º 1 do artigo 45.º)](anexo-iii/anexo.md)
+[Anexo IV — (a que se refere o n.º 3 do artigo 122.º)](anexo-iv/anexo.md)
 
-[Anexo V — (a que se referem o n.º 3 do artigo 130.º e o n.º 2 do artigo 131.º)](anexo-vi/anexo.md)
+[Anexo V — (a que se refere o n.º 4 do artigo 123.º)](anexo-v/anexo.md)
 
-[Anexo VI — (a que se refere o n.º 3 do artigo 122.º)](anexo-iv/anexo.md)
+[Anexo VII — (a que se refere o n.º 1 do artigo 155.º)](anexo-vii/anexo.md)
+
+[Anexo VI — (a que se referem o n.º 3 do artigo 130.º e o n.º 2 do artigo 131.º)](anexo-vi/anexo.md)

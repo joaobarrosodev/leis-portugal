@@ -6,7 +6,7 @@ a) Peças desenhadas, quando aplicável, e descrição das instalações radiol�
 
 b) Listagem dos trabalhadores com a respetiva classificação de acordo com o artigo 73.º, respetiva qualificação profissional, competências, incluindo informação e formação e data da última consulta de saúde ocupacional;
 
-c) Identificação do responsável pela proteção radiológica, nos termos do artigo 159.º;
+c) Identificação do delegado de proteção radiológica, nos termos do artigo 159.º;
 
 d) Projeto de Regulamento Interno, do qual conste a organização do pessoal e normas de funcionamento, bem como as responsabilidades e modalidades de organização em matéria de proteção e segurança;
 
@@ -43,3 +43,5 @@ k) Programa de garantia de qualidade;
 l) Plano de recursos financeiros adequados ao cumprimento das suas obrigações;
 
 m) Previsão do tipo de resíduos radioativos que potencialmente produzirá, e disposições para a eliminação de tais resíduos, em conformidade com o disposto no Decreto-Lei n.º 156/2013, de 5 de novembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 139-D/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-d-2023-835994080), em vigor a partir de 2024-01-01, produz efeitos a partir de 2024-07-01

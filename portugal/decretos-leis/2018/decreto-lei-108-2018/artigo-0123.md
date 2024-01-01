@@ -6,7 +6,7 @@
 
 3 - O titular assegura que os trabalhadores associados à prática são informados das disposições do plano de emergência interno e das medidas a serem tomadas.
 
-4 - O titular assegura igualmente que é elaborado e implementado um programa de formação e treino adequado para os trabalhadores de emergência, nos termos do anexo ii ao presente decreto-lei, do qual faz parte integrante.
+4 - O titular assegura igualmente que é elaborado e implementado um programa de formação e treino adequado para os trabalhadores de emergência, nos termos do anexo V ao presente decreto-lei e do qual faz parte integrante.
 
 5 - Para as práticas sujeitas a licença, o plano de emergência interno é aprovado pela autoridade competente e é condição prévia para o licenciamento da prática.
 
@@ -15,3 +15,5 @@
 7 - O plano de emergência interno deve ser testado anualmente, na extensão e modalidade que seja considerada pertinente, parcialmente em cada ano, devendo o titular notificar com 10 dias de antecedência a autoridade competente e, no caso de existir plano de emergência externo aprovado, a autoridade de proteção civil territorialmente competente e a ANPC.
 
 8 - Sem prejuízo da periodicidade definida no número anterior, o titular deve assegurar que uma vez a cada três anos, no mínimo, o plano de emergência interno é testado na sua totalidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 139-D/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-d-2023-835994080), em vigor a partir de 2024-01-01, produz efeitos a partir de 2024-07-01
