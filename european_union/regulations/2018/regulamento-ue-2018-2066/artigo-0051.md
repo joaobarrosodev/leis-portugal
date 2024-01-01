@@ -4,8 +4,6 @@
 
 Para tal, todos os voos devem ser atribuídos pelo operador de aeronave ao ano civil de acordo com a hora da partida medida em termos de Tempo Universal Coordenado.
 
-2. O operador de aeronave que tencione solicitar a atribuição de licenças de emissão a título gratuito nos termos dos artigos 3.º-E ou 3.º-F da Diretiva 2003/87/CE deve também monitorizar os dados relativos às toneladas-quilómetro para os mesmos voos durante os anos de monitorização mencionados nesses artigos.
-
 3.
 
 Para efeitos da identificação do operador de aeronave único, definido no artigo 3.º, alínea o), da Diretiva 2003/87/CE, responsável por um voo, é utilizado o indicativo de chamada que serve para efeitos de controlo do tráfego aéreo. O indicativo de chamada deve ser um dos seguintes:

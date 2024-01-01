@@ -8,7 +8,11 @@ Se, tendo em conta o nível exigido, o operador tiver de realizar análises para
 
 A Comissão pode fornecer orientações sobre outros métodos de estimativa aplicáveis.
 
-3. Em derrogação dos n.^os^ 1 e 2 e do artigo 30.º, o operador não pode utilizar análises ou métodos de estimativa em conformidade com o n.º 2 para determinar a fração de biomassa do gás natural recebido de uma rede de gás a que é adicionado biogás.
+2-A. Caso o operador utilize um balanço de massas em conformidade com o artigo 25.º, e se utilizar biomassa que cumpre os critérios do artigo 38.º, n.º 5, como matéria-prima ou combustível e os materiais de saída contiverem carbono, deve fornecer à autoridade competente dados sobre a fração de biomassa do teor de carbono dos fluxos de saída. Assim, o operador deve comprovar que as emissões totais da instalação não são sistematicamente subestimadas pela metodologia de monitorização aplicada e que a massa total de carbono correspondente às frações de biomassa do carbono presente em todas as matérias de saída pertinentes não excede a massa total das frações de biomassa do carbono presente nas matérias e nos combustíveis de entrada.
+
+Para efeitos do presente número, os n.^os^ 3 e 4 do presente artigo são aplicáveis à fração de biogás do gás natural utilizado como entrada em processos.
+
+3. Em derrogação dos n.^os^ 1 e 2 do presente artigo e do artigo 30.º, salvo para efeitos do artigo 43.º, n.º 4, o operador não pode utilizar análises ou métodos de estimativa em conformidade com o n.º 2 do presente artigo para determinar a fração de biomassa do gás natural recebido de uma rede de gás a que é adicionado biogás.
 
 O operador pode determinar que uma certa quantidade de gás natural da rede de gás é biogás aplicando a metodologia indicada no n.º 4.
 

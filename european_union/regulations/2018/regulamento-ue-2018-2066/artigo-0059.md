@@ -1,6 +1,6 @@
 ###### Artigo 59.º — Sistema de controlo
 
-1. O operador de instalação ou de aeronave deve estabelecer, documentar, aplicar e manter um sistema de controlo eficaz para garantir que o relatório anual sobre as emissões e, se aplicável, o relatório relativo às toneladas-quilómetro resultantes das atividades de fluxo de dados não contêm declarações inexatas e são conformes com o plano de monitorização aprovado e o presente regulamento.
+1. O operador de instalação ou de aeronave deve estabelecer, documentar, aplicar e manter um sistema de controlo eficaz para garantir que o relatório anual sobre as emissões resultantes das atividades de fluxo de dados não contém declarações inexatas e é conforme com o plano de monitorização aprovado e o presente regulamento.
 
 2.
 
@@ -28,6 +28,6 @@ f) O controlo dos processos externalizados;
 
 g) A conservação de registos e de documentação, incluindo a gestão das versões dos documentos.
 
-4. O operador de instalação ou de aeronave deve monitorizar a eficácia do sistema de controlo, procedendo, nomeadamente, a revisões internas e tomando em conta as conclusões do verificador durante a verificação dos relatórios anuais sobre as emissões e, se aplicável, dos relatórios relativos às toneladas-quilómetro, efetuada nos termos do Regulamento de Execução (UE) 2018/2067.
+4. O operador de instalação ou de aeronave deve monitorizar a eficácia do sistema de controlo, procedendo, nomeadamente, a revisões internas e tomando em conta as conclusões do verificador durante a verificação dos relatórios anuais sobre as emissões efetuada nos termos do Regulamento de Execução (UE) 2018/2067.
 
 Sempre que se constate que o sistema de controlo é ineficaz ou desfasado dos riscos identificados, o operador de instalação ou de aeronave deve procurar melhorar o sistema de controlo e atualizar o plano de monitorização ou os procedimentos escritos subjacentes às atividades de fluxo de dados, às avaliações dos riscos e às atividades de controlo, consoante os casos.

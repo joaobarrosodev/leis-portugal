@@ -12,7 +12,7 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
-[Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
+[Artigo 2.º](artigo-0002.md)
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
@@ -168,7 +168,7 @@
 
 ## CAPÍTULO IV
 
-### MONITORIZAÇÃO DOS DADOS RELATIVOS ÀS EMISSÕES E ÀS TONELADAS-QUILÓMETRO DA AVIAÇÃO
+### MONITORIZAÇÃO DAS EMISSÕES DA AVIAÇÃO
 
 [Artigo 51.º — Disposições gerais](artigo-0051.md)
 
@@ -178,11 +178,11 @@
 
 [Artigo 54.º — Disposições específicas relativas aos biocombustíveis](artigo-0054.md)
 
+[Artigo 54.º-A — Disposições específicas para os combustíveis de aviação elegíveis](artigo-0054-a.md)
+
 [Artigo 55.º — Pequenos emissores](artigo-0055.md)
 
 [Artigo 56.º — Fontes de incerteza](artigo-0056.md)
-
-[Artigo 57.º — Determinação dos dados relativos às toneladas-quilómetro](artigo-0057.md)
 
 ## CAPÍTULO V
 
@@ -248,9 +248,7 @@
 
 [1. CONTEÚDO MÍNIMO DO PLANO DE MONITORIZAÇÃO DAS INSTALAÇÕES](anexo-i/1-conteudo-minimo-do-plano-de-monitorizacao-das-instalacoes.md)
 
-[2. CONTEÚDO MÍNIMO DOS PLANOS DE MONITORIZAÇÃO DAS EMISSÕES DA AVIAÇÃO](anexo-i/2-conteudo-minimo-dos-planos-de-monitorizacao-das-emissoes-d.md)
-
-[3. CONTEÚDO MÍNIMO DOS PLANOS DE MONITORIZAÇÃO DOS DADOS RELATIVOS ÀS TONELADAS-QUILÓMETRO](anexo-i/3-conteudo-minimo-dos-planos-de-monitorizacao-dos-dados-rela.md)
+[2. ►M4 CONTEÚDO MÍNIMO DOS PLANOS DE MONITORIZAÇÃO DO SETOR DA AVIAÇÃO◄](anexo-i/2-m4-conteudo-minimo-dos-planos-de-monitorizacao-do-setor-da.md)
 
 ## ANEXO II
 
@@ -266,7 +264,7 @@
 
 ## ANEXO III
 
-### Metodologias de monitorização para a aviação (artigo 53.º e artigo 57.º)
+### Metodologias de monitorização para a aviação (artigo 53.º)
 
 [1. METODOLOGIAS DE CÁLCULO PARA A DETERMINAÇÃO DOS GASES COM EFEITO DE ESTUFA NO SETOR DA AVIAÇÃO](anexo-iii/1-metodologias-de-calculo-para-a-determinacao-dos-gases-com.md)
 
@@ -374,28 +372,36 @@
 
 [2. RELATÓRIOS ANUAIS SOBRE AS EMISSÕES DOS OPERADORES DE AERONAVE](anexo-x/2-relatorios-anuais-sobre-as-emissoes-dos-operadores-de-aero.md)
 
-[3. RELATÓRIOS ANUAIS RELATIVOS ÀS TONELADAS-QUILÓMETRO DOS OPERADORES DE AERONAVE](anexo-x/3-relatorios-anuais-relativos-as-toneladas-quilometro-dos-op.md)
-
 ## ANEXO XI
 
 [Quadro de correspondência](anexo-xi/quadro-de-correspondencia.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#src.E0001)) Diretiva 2014/32/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à harmonização da legislação dos Estados-Membros respeitante à disponibilização no mercado de instrumentos de medição (JO L 96 de 29.3.2014, p. 149).
+> ([^1^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Diretiva 2014/32/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à harmonização da legislação dos Estados-Membros respeitante à disponibilização no mercado de instrumentos de medição (JO L 96 de 29.3.2014, p. 149).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#src.E0002)) Regulamento (UE) n.º 965/2012 da Comissão que estabelece os requisitos técnicos e os procedimentos administrativos para as operações aéreas, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 296 de 25.10.2012, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) n.º 965/2012 da Comissão que estabelece os requisitos técnicos e os procedimentos administrativos para as operações aéreas, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 296 de 25.10.2012, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#src.E0003)) Regulamento de Execução (UE) 2018/2067, de 19 de dezembro de 2018, relativo à verificação de dados e à acreditação de verificadores, nos termos da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho (ver página 94 do presente Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Diretiva (UE) 2020/262 do Conselho, de 19 de dezembro de 2019, que estabelece o regime geral dos impostos especiais de consumo (JO L 58 de 27.2.2020, p. 4).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#src.E0004)) Diretiva 2014/31/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à harmonização da legislação dos Estados-Membros respeitante à disponibilização de instrumentos de pesagem não automáticos no mercado (JO L 96 de 29.3.2014, p. 107).
+> ([^4^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Diretiva 2003/96/CE do Conselho, de 27 de outubro de 2003, que reestrutura o quadro comunitário de tributação dos produtos energéticos e da eletricidade (JO L 283 de 31.10.2003, p. 51).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#src.E0005)) Diretiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao acesso do público às informações sobre ambiente e que revoga a Diretiva 90/313/CEE do Conselho (JO L 41 de 14.2.2003, p. 26).
+> ([^5^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento de Execução (UE) 2018/2067, de 19 de dezembro de 2018, relativo à verificação de dados e à acreditação de verificadores, nos termos da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho (ver página 94 do presente Jornal Oficial).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#src.E0006)) Regulamento (CE) n.º 166/2006 do Parlamento Europeu e do Conselho, de 18 de janeiro de 2006, relativo à criação do Registo Europeu das Emissões e Transferências de Poluentes e que altera as Diretivas 91/689/CEE e 96/61/CE do Conselho (JO L 33 de 4.2.2006, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva 2014/31/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à harmonização da legislação dos Estados-Membros respeitante à disponibilização de instrumentos de pesagem não automáticos no mercado (JO L 96 de 29.3.2014, p. 107).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#src.E0007)) Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, que estabelece a nomenclatura estatística das atividades económicas NACE Revisão 2 e que altera o Regulamento (CEE) n.º 3037/90 do Conselho, assim como certos regulamentos CE relativos a domínios estatísticos específicos (JO L 393 de 30.12.2006, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento Delegado (UE) 2019/1603 da Comissão, de 18 de julho de 2019, que complementa a Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no que diz respeito às medidas adotadas pela Organização da Aviação Civil Internacional para a monitorização, a comunicação e a verificação das emissões da aviação para efeitos da aplicação de uma medida baseada no mercado global (JO L 250 de 30.9.2019, p. 10).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#src.E0008)) JO L 342 de 22.12.2009, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Diretiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao acesso do público às informações sobre ambiente e que revoga a Diretiva 90/313/CEE do Conselho (JO L 41 de 14.2.2003, p. 26).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#src.E0011)) Instituto Internacional do Alumínio; *The Aluminium Setor Greenhouse Gas Protocol*; outubro de 2006; Agência de Proteção do Ambiente dos EUA e Instituto Internacional do Alumínio; *Protocol for Measurement of Tetrafluoromethane (CF4) and Hexafluoroethane (C2F6) Emissions from Primary Aluminum Production*; abril de 2008.
+> ([^9^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Regulamento (CE) n.º 166/2006 do Parlamento Europeu e do Conselho, de 18 de janeiro de 2006, relativo à criação do Registo Europeu das Emissões e Transferências de Poluentes e que altera as Diretivas 91/689/CEE e 96/61/CE do Conselho (JO L 33 de 4.2.2006, p. 1).
+
+> ([^10^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, que estabelece a nomenclatura estatística das atividades económicas NACE Revisão 2 e que altera o Regulamento (CEE) n.º 3037/90 do Conselho, assim como certos regulamentos CE relativos a domínios estatísticos específicos (JO L 393 de 30.12.2006, p. 1).
+
+> ([^11^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0011)) JO L 342 de 22.12.2009, p. 1.
+
+> [**►M4**](http://publications.europa.eu/resource/celex/32023R2122) ([^12^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Regulamento Delegado (UE) 2019/1122 da Comissão, de 12 de março de 2019, que complementa a Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante ao funcionamento do Registo da União (JO L 177 de 2.7.2019, p. 3).**◄**
+
+> ([^13^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Instituto Internacional do Alumínio; *The Aluminium Setor Greenhouse Gas Protocol*; outubro de 2006; Agência de Proteção do Ambiente dos EUA e Instituto Internacional do Alumínio; *Protocol for Measurement of Tetrafluoromethane (CF4) and Hexafluoroethane (C2F6) Emissions from Primary Aluminum Production*; abril de 2008.
+
+> ([^14^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0022)) Decisão 2014/955/UE da Comissão, de 18 de dezembro de 2014, que altera a Decisão 2000/532/CE relativa à lista de resíduos em conformidade com a Diretiva 2008/98/CE do Parlamento Europeu e do Conselho (JO L 370 de 30.12.2014, p. 44).

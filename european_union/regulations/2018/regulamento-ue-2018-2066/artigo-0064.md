@@ -10,6 +10,6 @@ a) Apreciar a validade dos resultados dos passos aplicáveis nas atividades de f
 
 b) Determinar a origem do mau funcionamento ou erro em causa;
 
-c) Tomar a medida corretiva adequada, corrigindo, nomeadamente, os dados afetados no relatório sobre as emissões ou no relatório relativo às toneladas-quilómetro, consoante os casos.
+c) Tomar a medida corretiva adequada, corrigindo, nomeadamente, os dados afetados no relatório sobre as emissões, se for caso disso.
 
 3. O operador de instalação ou de aeronave deve efetuar as correções e adotar as medidas corretivas nos termos do n.º 1 do presente artigo de modo a responderem aos riscos inerentes e aos riscos de controlo identificados na avaliação dos riscos referida no artigo 59.º.

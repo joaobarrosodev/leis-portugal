@@ -1,4 +1,4 @@
-#### 2. CONTEÚDO MÍNIMO DOS PLANOS DE MONITORIZAÇÃO DAS EMISSÕES DA AVIAÇÃO
+#### 2. [►M4](http://publications.europa.eu/resource/celex/32023R2122) CONTEÚDO MÍNIMO DOS PLANOS DE MONITORIZAÇÃO DO SETOR DA AVIAÇÃO◄
 
 1. O plano de monitorização deve conter as seguintes informações para todos os operadores de aeronave:
 
@@ -18,11 +18,19 @@ g) Uma descrição dos procedimentos escritos relativos às atividades de fluxo 
 
 h) Descrição dos procedimentos escritos relativos às atividades de controlo estabelecidas em conformidade com o artigo 59.º;
 
-i) Quando aplicável, informação sobre ligações significativas a atividades realizadas no âmbito do EMAS, de sistemas abrangidos pela norma harmonizada ISO 14001:2004 e de outros sistemas de gestão ambiental, nomeadamente sobre procedimentos e controlos pertinentes para efeitos de monitorização e comunicação das emissões de gases com efeito de estufa;
+i) Quando aplicável, informação sobre ligações significativas a atividades realizadas no âmbito do EMAS, de sistemas abrangidos pela norma harmonizada [**►M4**](http://publications.europa.eu/resource/celex/32023R2122) ISO 14001:2015**◄** e de outros sistemas de gestão ambiental, nomeadamente sobre procedimentos e controlos pertinentes para efeitos de monitorização e comunicação das emissões de gases com efeito de estufa;
 
 j) O número de versão do plano de monitorização e a data a partir da qual essa versão é aplicável;
 
-k) Confirmação de que o operador de aeronave tenciona aplicar o instrumento simplificado, em conformidade com o artigo 28.º-A, n.º 6, da Diretiva 2003/87/CE.
+k) Confirmação de que o operador de aeronave tenciona aplicar o instrumento simplificado, em conformidade com o artigo 28.º-A, n.º 6, da Diretiva 2003/87/CE;
+
+l) Quando aplicável, uma descrição do procedimento seguido para avaliar se o biocombustível cumpre o disposto no artigo 38.º, n.º 5;
+
+m) Quando aplicável, uma descrição do procedimento seguido para determinar as quantidades de biocombustível e evitar a dupla contagem, em conformidade com o artigo 54.º;
+
+n) Quando aplicável, uma descrição do procedimento seguido para avaliar se o combustível de aviação elegível cumpre o disposto no artigo 54.º-A, n.º 2;
+
+o) Quando aplicável, uma descrição do procedimento seguido para determinar as quantidades de combustível de aviação elegível e evitar a dupla contagem, em conformidade com o artigo 54.º-A.
 
 2. O plano de monitorização deve conter as seguintes informações relativas aos operadores de aeronave que não sejam pequenos emissores na aceção do artigo 55.º, n.º 1, ou que não tencionem utilizar um instrumento para pequenos emissores nos termos do artigo 55.º, n.º 2:
 
@@ -42,8 +50,4 @@ c) Uma lista de desvios da metodologia de monitorização geral descrita na alí
 
 d) Os fatores de emissão utilizados para cada tipo de combustível, ou, em caso de combustíveis alternativos, as metodologias utilizadas para determinar os fatores de emissão, incluindo a metodologia aplicada à amostragem, métodos de análise, uma descrição dos laboratórios usados e da sua acreditação e/ou dos respetivos procedimentos de garantia da qualidade;
 
-e) Uma descrição dos procedimentos e sistemas utilizados para identificar, avaliar e lidar com as lacunas de dados, em conformidade com o artigo 66.º, n.º 2;
-
-f) Quando aplicável, uma descrição do procedimento utilizado para avaliar se os biocombustíveis cumprem o disposto no artigo 38.º, n.º 5;
-
-g) Quando aplicável, uma descrição do procedimento utilizado para determinar as quantidades de biocombustível com base nos registos de aquisição, em conformidade com o artigo 54.º, n.º 3.
+e) Uma descrição dos procedimentos e sistemas utilizados para identificar, avaliar e lidar com as lacunas de dados, em conformidade com o artigo 66.º, n.º 2.

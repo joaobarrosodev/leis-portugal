@@ -2,7 +2,7 @@
 
 1. Sempre que um operador de instalação ou de aeronave alegue que a aplicação de uma dada metodologia de monitorização implicaria custos excessivos, a autoridade competente deve determinar se os custos são excessivos, tendo em conta a justificação apresentada pelo operador em causa.
 
-A autoridade competente deve considerar que os custos são excessivos se a estimativa dos custos for superior ao benefício. Para o efeito, o benefício é calculado multiplicando um fator de melhoria por um preço de referência de 20 EUR por licença e os custos devem incluir um período de amortização adequado, baseado na duração da vida útil do equipamento.
+A autoridade competente deve considerar que os custos são excessivos se a estimativa dos custos for superior ao benefício. Para o efeito, o benefício é calculado multiplicando um fator de melhoria por um preço de referência de 80 EUR por licença de emissão e os custos devem incluir um período de amortização adequado, baseado na duração da vida útil do equipamento.
 
 2. Ao apreciar a natureza excessiva dos custos no que respeita à escolha do operador dos níveis para os dados da atividade, a autoridade competente deve utilizar como fator de melhoria referido no n.º 1 a diferença entre a incerteza atualmente obtida e o limiar de incerteza do nível que seria obtido por essa melhoria, multiplicada pelas emissões médias anuais causadas por esse fluxo-fonte nos três anos mais recentes.
 
@@ -18,10 +18,10 @@ a) A substituição de valores por defeito por valores baseados em análises, pa
 
 b) Um aumento do número de análises por fluxo-fonte;
 
-c) Caso a função de medição específica não esteja abrangida pelo controlo metrológico legal nacional, a substituição dos instrumentos de medição por outros que cumpram os requisitos aplicáveis do controlo metrológico legal do Estado-Membro em utilizações semelhantes, ou por instrumentos de medição conformes com as regras nacionais adotadas nos termos da Diretiva 2014/31/UE ([^4^](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#E0004)) ou da Diretiva 2014/32/UE do Parlamento Europeu e do Conselho;
+c) Caso a função de medição específica não esteja abrangida pelo controlo metrológico legal nacional, a substituição dos instrumentos de medição por outros que cumpram os requisitos aplicáveis do controlo metrológico legal do Estado-Membro em utilizações semelhantes, ou por instrumentos de medição conformes com as regras nacionais adotadas nos termos da Diretiva 2014/31/UE ([^6^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0006)) ou da Diretiva 2014/32/UE do Parlamento Europeu e do Conselho;
 
 d) A redução dos intervalos de calibração e de manutenção dos instrumentos de medição;
 
 e) Melhorias das atividades de fluxo de dados e de controlo que reduzam significativamente o risco inerente ou o risco de controlo.
 
-4. As medidas relativas à melhoria da metodologia de monitorização de uma instalação não devem ser consideradas como implicando custos excessivos até um montante acumulado de 2 000 EUR por período de informação. No caso das instalações com um baixo nível de emissões, este limiar é de 500 EUR por período de informação.
+4. As medidas relativas à melhoria da metodologia de monitorização de uma instalação não podem ser consideradas como implicando custos excessivos até um montante acumulado de 4 000 EUR por período de informação. No caso das instalações com um baixo nível de emissões, este limiar é de 1 000 EUR por período de informação.

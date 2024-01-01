@@ -30,6 +30,8 @@ Se o método proposto pelo operador envolver a recolha contínua de amostras do 
 
 Para efeitos do presente número, aplica-se o artigo 38.º, n.º 5.
 
+Se o método proposto pelo operador envolver a recolha contínua de amostras do fluxo de gases de combustão e a instalação consumir gás natural da rede, o operador deve subtrair o CO2 proveniente de qualquer biogás presente no gás natural do total das emissões de CO2 medidas. A fração de biomassa do gás natural é determinada de acordo com os artigos 32.º a 35.
+
 5.
 
 O operador deve determinar o fluxo de gás de combustão para o cálculo, em conformidade com o n.º 1, por um dos métodos seguintes:

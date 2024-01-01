@@ -2,7 +2,7 @@
 
 O relatório anual sobre as emissões de uma instalação deve incluir, pelo menos, as seguintes informações:
 
-1) Dados de identificação da instalação, em conformidade com o anexo IV da Diretiva 2003/87/CE, e o número do respetivo título;
+1) Dados de identificação da instalação, em conformidade com o anexo IV da Diretiva 2003/87/CE, e o número do respetivo título, exceto para as instalações de incineração de resíduos urbanos;
 
 2) Nome e endereço do verificador do relatório;
 
@@ -31,6 +31,8 @@ ii) para todos os outros fluxos-fonte, a quantidade expressa em toneladas ou Nm^
 f) Fatores de emissão, expressos em conformidade com os requisitos previstos no artigo 36.º, n.º 2; fração de biomassa, fatores de oxidação e de conversão, expressos como frações adimensionais;
 
 g) Caso os fatores de emissão relativos aos combustíveis estejam relacionados com a massa e não com a energia, valores determinados de acordo com o artigo 26.º, n.º 5, relativos ao poder calorífico inferior do respetivo fluxo-fonte;
+
+h) Se um fluxo-fonte for um tipo de resíduo, os códigos de resíduos pertinentes em conformidade com a Decisão 2014/955/UE da Comissão ([^14^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0022));
 
 7) Sempre que seja aplicada uma metodologia de balanço de massas, o fluxo de massa e o teor de carbono de cada fluxo-fonte que entra e sai da instalação; a fração de biomassa e o poder calorífico inferior, quando pertinente;
 
@@ -61,6 +63,8 @@ h) O CO2 transferido proveniente de biomassa, expresso em t CO2;
 a) Se o CO2 for medido, as emissões anuais de CO2 fóssil e as emissões anuais de CO2 provenientes da utilização da biomassa;
 
 b) O período de funcionamento do sistema de medição contínua das emissões (CEMS), as concentrações medidas de gases com efeito de estufa e o fluxo dos gases de combustão, expressos como média anual das emissões horárias e como valor total anual;
+
+c) Quando aplicável, um valor de substituição do teor energético das matérias e combustíveis fósseis e das matérias e combustíveis de biomassa.
 
 10) Caso seja utilizada uma metodologia como a referida no artigo 22.º, todos os dados necessários para determinar as emissões das fontes de emissões e dos fluxos-fonte a que essa metodologia é aplicada, bem como os valores de substituição dos dados da atividade, fatores de cálculo e outros parâmetros que seriam comunicados no âmbito de uma metodologia de níveis;
 

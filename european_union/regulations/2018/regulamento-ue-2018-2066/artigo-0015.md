@@ -45,9 +45,3 @@ ii) uma mudança entre métodos de cálculo estabelecidos no anexo III, ou a pas
 iii) a introdução de novos fluxos-fonte,
 
 iv) alterações do estatuto do operador de aeronave enquanto pequeno emissor na aceção do artigo 55.º, n.º 1, ou em relação a um dos limiares previstos no artigo 28.º-A, n.º 6, da Diretiva 2003/87/CE;
-
-b) No que respeita ao plano de monitorização dos dados relativos às toneladas-quilómetro:
-
-i) uma mudança de estatuto entre não comercial e comercial, do serviço de transporte aéreo prestado,
-
-ii) uma alteração do objeto dos serviços de transporte aéreo entre passageiros, carga ou correio.

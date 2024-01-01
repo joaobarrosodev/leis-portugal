@@ -4,11 +4,11 @@
 
 Um operador de instalação deve apresentar à autoridade competente, para aprovação, um relatório que contenha as informações referidas no n.º 2 ou 3, quando pertinente, nos seguintes prazos:
 
-a) Para uma instalação de categoria A, até 30 de junho de quatro em quatro anos;
+a) Para uma instalação de categoria A, até 30 de junho de cinco em cinco anos;
 
-b) Para uma instalação de categoria B, até 30 de junho de dois em dois anos;
+b) Para uma instalação de categoria B, até 30 de junho de três em três anos;
 
-c) Para uma instalação de categoria C, até 30 de junho de cada ano.
+c) Para uma instalação de categoria C, até 30 de junho de dois em dois anos.
 
 Contudo, a autoridade competente pode fixar uma data alternativa para a apresentação do relatório, mas nunca após 30 de setembro do mesmo ano.
 

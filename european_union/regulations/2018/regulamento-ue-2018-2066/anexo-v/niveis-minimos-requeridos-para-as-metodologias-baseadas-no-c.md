@@ -1,12 +1,16 @@
 ### Níveis mínimos requeridos para as metodologias baseadas no cálculo envolvendo instalações da categoria A e fatores de cálculo para combustíveis comerciais normalizados utilizados nas instalações das categorias B e C (artigo 26.º, n.º 1)
 
-| Tipo de atividade/fluxo-fonte | Dados da atividade | Fator de emissão [(^*1^)](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#E0012) | Dados relativos à composição (teor de carbono) [(^*1^)](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#E0012) | Fator de oxidação | Fator de conversão |  |
+| Tipo de atividade/fluxo-fonte | Dados da atividade | Fator de emissão [(^*1^)](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0016) | Dados relativos à composição (teor de carbono) [(^*1^)](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0016) | Fator de oxidação | Fator de conversão |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Quantidade de combustível ou matéria | Poder calorífico inferior |  |  |  |  |  |
 | **Queima de combustíveis** |  |  |  |  |  |  |
 | Combustíveis comerciais normalizados | 2 | 2a/2b | 2a/2b | n.a. | 1 | n.a. |
 | Outros combustíveis gasosos e líquidos | 2 | 2a/2b | 2a/2b | n.a. | 1 | n.a. |
-| Combustíveis sólidos | 1 | 2a/2b | 2a/2b | n.a. | 1 | n.a. |
+| [▼M4](http://publications.europa.eu/resource/celex/32023R2122) |  |  |  |  |  |  |
+| Combustíveis sólidos, exceto resíduos | 1 | 2a/2b | 2a/2b | n.a. | 1 | n.a. |
+| [▼M4](http://publications.europa.eu/resource/celex/32023R2122) |  |  |  |  |  |  |
+| Resíduos | 1 | 2a/2b | 2a/2b | n.a. | 1 | n.a. |
+| [▼B](http://publications.europa.eu/resource/celex/32018R2066) |  |  |  |  |  |  |
 | Metodologia de balanço de massas para terminais de tratamento de gases | 1 | n.a. | n.a. | 1 | n.a. | n.a. |
 | Queima em tocha | 1 | n.a. | 1 | n.a. | 1 | n.a. |
 | Depuração (carbonatos) | 1 | n.a. | 1 | n.a. | n.a. | 1 |
