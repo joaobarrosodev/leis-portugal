@@ -1,6 +1,6 @@
 #### CAPÍTULO 1
 
-| Ems | Da linha que une o antigo farol de Greetsiel ao molhe oeste da entrada do porto em Eemshaven em direção ao largo até à latitude 53° 30′ N e à longitude 6° 45′ E, ou seja, ligeiramente ao largo da zona de transbordo para os navios de carga seca no Alte Ems [(^1^)](http://publications.europa.eu/resource/cellar/acba3985-8dfa-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#E0007) |
+| Ems | Da linha que une o antigo farol de Greetsiel ao molhe oeste da entrada do porto em Eemshaven em direção ao largo até à latitude 53° 30′ N e à longitude 6° 45′ E, ou seja, ligeiramente ao largo da zona de transbordo para os navios de carga seca no Alte Ems [(^1^)](http://publications.europa.eu/resource/cellar/b340475c-a03c-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0007) |
 | --- | --- |
 | (^1^) No caso das embarcações registadas noutro Estado, devem aplicar-se as disposições do artigo 32.º do Tratado Ems-Dollart de 8 de Abril de 1960 (BGBl. 1963 II p. 602). |  |
 
@@ -42,14 +42,14 @@ A área entre o continente e Öland, delimitada a norte por uma linha que vai da
 
 Represa de Lipno
 
-| Ems | Da linha que atravessa o Ems junto à entrada do porto de Papenburg entre a antiga estação de bombagem de Diemen e a abertura do dique em Halte até à linha que une o antigo farol de Greetsiel e o molhe oeste da entrada do porto em Eemshaven [(^1^)](http://publications.europa.eu/resource/cellar/acba3985-8dfa-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#E0008) |
+| Ems | Da linha que atravessa o Ems junto à entrada do porto de Papenburg entre a antiga estação de bombagem de Diemen e a abertura do dique em Halte até à linha que une o antigo farol de Greetsiel e o molhe oeste da entrada do porto em Eemshaven [(^1^)](http://publications.europa.eu/resource/cellar/b340475c-a03c-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0008) |
 | --- | --- |
 | Leda | Da entrada do anteporto da eclusa marítima de Leer à foz no Ems |
 | Jade | Em direção a terra a partir da linha que une o antigo farol superior de Schillig e o campanário de Langwarden |
 | Weser | Da aresta noroeste da ponte ferroviária de Bremen até à linha que une os campanários de Langwarden e Cappel, incluindo os braços secundários do Weser, conhecidos como Rekumer Loch, Rechter Nebenarm e Schweiburg |
 | Hunte | Da linha 140 m a jusante da ponte Amalienbrücke em Oldenburg até à foz no Weser |
 | Lesum | Da confluência do Hamme e do Wümme (km 0,00) até à foz do Weser |
-| Elba | Do limite inferior do porto de Hamburgo à linha que une a baliza (“Kugelbake”) de Döse e a aresta oeste do dique de Friedrichskoog (Dieksand), incluindo: — Mühlenberger Loch — Ruthenstrom (desde o km 3,75 até à foz no Elba) — Nebenelben: — — Hahnöfer Nebenelbe (entre o prolongamento da sinalização do Elba do km 635,00 ao km 644,00) — Lühesander Süderelbe (entre o prolongamento da sinalização do Elba do km 646,50 ao km 650,50) — Bütztflether Süderelbe (desde o km 0,69 até à foz no Elba) — Haseldorfer Binnenelbe (entre o prolongamento da sinalização do Elba do km 653,00 ao km 658,00) — Pagensander Nebenelbe (entre o prolongamento da sinalização do Elba do km 659,00 ao km 664,00) — Schwarztonnensander Nebenelbe (entre o prolongamento da sinalização do Elba do km 661,00 ao km 664,00) — Wischhafener Süderelbe (desde o km 8,03 até à foz no Elba) — Glückstädter Nebenelbe (entre o prolongamento da sinalização do Elba do km 672,00 ao km 676,00) |
+| Elba | Do limite inferior do porto de Hamburgo à linha que une a baliza («Kugelbake») de Döse e a aresta oeste do dique de Friedrichskoog (Dieksand), incluindo: — Mühlenberger Loch — Ruthenstrom (desde o km 3,75 até à foz no Elba) — Nebenelben: — — Hahnöfer Nebenelbe (entre o prolongamento da sinalização do Elba do km 635,00 ao km 644,00) — Lühesander Süderelbe (entre o prolongamento da sinalização do Elba do km 646,50 ao km 650,50) — Bütztflether Süderelbe (desde o km 0,69 até à foz no Elba) — Haseldorfer Binnenelbe (entre o prolongamento da sinalização do Elba do km 653,00 ao km 658,00) — Pagensander Nebenelbe (entre o prolongamento da sinalização do Elba do km 659,00 ao km 664,00) — Schwarztonnensander Nebenelbe (entre o prolongamento da sinalização do Elba do km 661,00 ao km 664,00) — Wischhafener Süderelbe (desde o km 8,03 até à foz no Elba) — Glückstädter Nebenelbe (entre o prolongamento da sinalização do Elba do km 672,00 ao km 676,00) |
 | Este | Da comporta de Buxtehude (km 0,25) até à foz no Elba |
 | Lühe | Da comporta de Au-Mühle em Horneburg (km 0,00) até à foz no Elba |
 | Schwinge | Da aresta norte da comporta de Salztor em Stade até à foz no Elba |
