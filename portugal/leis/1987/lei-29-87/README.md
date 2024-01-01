@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-01 | Lei n.º 53-F/2006 |
 | 2020-04-01 | Lei n.º 2/2020 |
 | 2023-01-01 | Lei n.º 24-D/2022 |
+| 2024-01-01 | Lei n.º 82/2023 |
