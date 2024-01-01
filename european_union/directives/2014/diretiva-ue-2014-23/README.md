@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-01-01 | REGULAMENTO DELEGADO (UE) 2015/2172 |
 | 2020-01-01 | M2 e mais 1 ato |
 | 2022-01-01 | REGULAMENTO DELEGADO (UE) 2021/1951 |
+| 2024-01-01 | REGULAMENTO DELEGADO (UE) 2023/2497 |

@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Limiar e métodos de cálculo do valor estimado das concessões
 
-1. A presente diretiva aplica-se às concessões cujo valor seja igual ou superior a [**►M4**](http://publications.europa.eu/resource/celex/32021R1951) 5 382 000 EUR**◄**.
+1. A presente diretiva aplica-se às concessões cujo valor seja igual ou superior a [**►M5**](http://publications.europa.eu/resource/celex/32023R2497) 5 538 000 EUR**◄**.
 
 2. O valor de uma concessão é o total do volume de negócios do concessionário gerado ao longo da duração do contrato, sem IVA, conforme estimado pela autoridade ou entidade contratante, em contrapartida das obras e dos serviços que foram objeto da concessão, bem como dos fornecimentos relacionados com tais obras e serviços.
 
