@@ -1,17 +1,11 @@
-###### Artigo 6.º — Observatório da Habitação, do Arrendamento e da Reabilitação Urbana
+###### Artigo 6.º — Direção de Reabilitação do Património
 
-Compete ao Observatório da Habitação, do Arrendamento e da Reabilitação Urbana:
+Compete à Direção de Reabilitação do Património, abreviadamente designada por DRP:
 
-a) Assegurar o estudo e a análise prospetiva nos domínios da habitação, do arrendamento habitacional e da reabilitação urbana;
+a) Promover o planeamento, a execução e respetiva monitorização da reabilitação do património edificado de que o IHRU, I. P., seja proprietário ou que esteja sob a sua gestão;
 
-b) Acompanhar a evolução do mercado do arrendamento urbano nacional;
+b) Elaborar, anualmente, um relatório de execução da reabilitação do património referido na alínea anterior, bem como apresentar o planeamento referente ao ano seguinte;
 
-c) Elaborar o relatório anual de habitação no âmbito da monitorização do Programa Nacional de Habitação;
+c) Assegurar a gestão e coordenação das equipas de gestão local que lhe sejam afetas por deliberação do conselho diretivo.
 
-d) Elaborar relatórios nos domínios da reabilitação e conservação do edificado, da dinamização do mercado do arrendamento e dos programas de financiamento à habitação;
-
-e) Assegurar a produção e divulgação de informação nos domínios da habitação, do arrendamento habitacional e da reabilitação urbana;
-
-f) Estabelecer formas de articulação com outras entidades e serviços da administração direta e indireta do Estado, em especial o Instituto Nacional de Estatística, I. P., a Autoridade Tributária e Aduaneira e o Instituto dos Registos e do Notariado, I. P., no sentido de obter os dados necessários ao cumprimento das suas competências de reporte e divulgação de informação;
-
-g) Propor e prestar apoio técnico na formulação de políticas nacionais e de medidas legislativas para o setor da habitação.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 436/2023 - Diário da República n.º 240/2023, Série I de 2023-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/436-2023-230090187), em vigor a partir de 2024-01-01
