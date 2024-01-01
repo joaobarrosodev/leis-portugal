@@ -11,3 +11,5 @@
 [Artigo 4.º — Tributação de bens para produção agrícola](artigo-0004.md)
 
 [Artigo 5.º — Vigência](artigo-0005.md)
+
+[Assinatura](assinatura.md)
