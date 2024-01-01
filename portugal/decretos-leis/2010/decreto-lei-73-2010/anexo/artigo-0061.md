@@ -30,7 +30,7 @@ f) Tabaco de mascar, 250 g;
 
 g) Tabaco aquecido, 20 g;
 
-h) Líquidos contendo nicotina, em recipientes utilizados para carga e recarga de cigarros eletrónicos, 30 ml.
+h) Líquido para cigarros eletrónicos em recipientes utilizados para carga e recarga de cigarros eletrónicos, 30 ml.
 
 4 - Para efeitos de aplicação da alínea e) do n.º 2, presume-se que a detenção de bebidas alcoólicas e de bebidas não alcoólicas tem fins comerciais quando forem ultrapassados os seguintes limites quantitativos:
 
@@ -49,6 +49,8 @@ e) Bebidas não alcoólicas, 20 l.
 6 - Para efeitos do número anterior, considera-se forma de transporte atípica o transporte de combustível que não se encontre no reservatório de um veículo, ou num recipiente de reserva apropriado, até ao limite de 10 l, bem como o transporte de produtos líquidos para aquecimento que não seja efectuado em camiões-cisterna utilizados por operadores profissionais.
 
 7 - Os produtos adquiridos em território nacional por particulares de outros Estados membros, para seu uso pessoal e transportados pelos próprios, estão sujeitos a imposto.
+
+> Alterado pelo/a Artigo 253.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 

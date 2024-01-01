@@ -48,9 +48,11 @@ b) A estância aduaneira de exportação seja a estância aduaneira de saída do
 
 9 - Sem prejuízo do disposto no número anterior, estão isentos na importação, os seguintes produtos contidos na bagagem pessoal dos viajantes provenientes de países ou territórios terceiros:
 
-a) O rapé, o tabaco de mascar, o tabaco aquecido e os líquidos, contendo nicotina em recipientes utilizados para carga e recarga de cigarros eletrónicos, nas quantidades previstas nas alíneas e) a h) do n.º 3 do artigo 61.º;
+a) O rapé, o tabaco de mascar, o tabaco aquecido e os líquidos para cigarros eletrónicos, em recipientes utilizados para carga e recarga de cigarros eletrónicos, nas quantidades previstas nas alíneas e) a h) do n.º 3 do artigo 61.º;
 
 b) As bebidas não alcoólicas, na quantidade prevista na alínea e) do n.º 4 do artigo 61.º
+
+> Alterado pelo/a Artigo 253.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-02-13
 

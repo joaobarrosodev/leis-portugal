@@ -18,7 +18,9 @@ b) Volume de vendas anual: (euro) 50 000 000.
 
 7 - Os resíduos e desperdícios de tabaco que não sejam reintroduzidos no processo produtivo devem ser inutilizados sob controlo da estância aduaneira competente.
 
-8 - O disposto no presente artigo não é aplicável aos entrepostos fiscais de produção de tabaco para cachimbo de água, de rapé, de tabaco de mascar e de líquido contendo nicotina em recipientes utilizados para carga e recarga de cigarros eletrónicos, salvo o previsto no número anterior.
+8 - O disposto no presente artigo não é aplicável aos entrepostos fiscais de produção de tabaco para cachimbo de água, de rapé, de tabaco de mascar e de líquido em recipientes utilizados para carga e recarga de cigarros eletrónicos, salvo o previsto no número anterior.
+
+> Alterado pelo/a Artigo 253.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01
 

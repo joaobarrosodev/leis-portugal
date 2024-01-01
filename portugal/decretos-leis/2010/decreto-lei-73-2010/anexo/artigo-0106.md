@@ -28,7 +28,9 @@ b) No caso das cigarrilhas, de acordo com o previsto no n.º 2 do artigo 104.º;
 
 c) No caso do tabaco de corte fino destinado a cigarros de enrolar e dos restantes tabacos de fumar, de acordo com o previsto no n.º 5 do artigo 104.º-A;
 
-12 - As regras de condicionamento previstas no presente artigo não são aplicáveis aos charutos, ao tabaco para cachimbo de água, ao rapé, ao tabaco de mascar, ao tabaco aquecido e ao líquido contendo nicotina, em recipientes utilizados para carga e recarga de cigarros eletrónicos.
+12 - As regras de condicionamento previstas no presente artigo não são aplicáveis aos charutos, ao tabaco para cachimbo de água, ao rapé, ao tabaco de mascar, ao tabaco aquecido e ao líquido em recipientes utilizados para carga e recarga de cigarros eletrónicos.
+
+> Alterado pelo/a Artigo 253.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01
 

@@ -16,7 +16,7 @@ f) O tabaco de mascar;
 
 g) O tabaco aquecido;
 
-h) O líquido contendo nicotina, em recipientes utilizados para carga e recarga de cigarros eletrónicos.
+h) O líquido, com ou sem nicotina, em recipientes utilizados para carga e recarga de cigarros eletrónicos, reutilizáveis ou não.
 
 2 - Para efeitos de aplicação da alínea a) do número anterior, são considerados charutos e cigarrilhas, se puderem ser fumados tal como se apresentam e se, tendo em conta as suas características e as expectativas normais dos consumidores, se destinarem exclusivamente a sê-lo:
 
@@ -63,6 +63,8 @@ d) As folhas de tabaco destinadas a venda ao público.
 11 - Para efeitos de aplicação da alínea h) do n.º 1, é considerado cigarro eletrónico o produto que pode ser utilizado para consumir vapor que contém nicotina, por meio de boquilha, ou qualquer componente desse produto, incluindo um cartucho, um reservatório e o dispositivo sem cartucho ou reservatório, podendo ser descartável ou recarregável através de uma recarga e de um reservatório, ou recarregado por cartucho não reutilizável.
 
 12 - São equiparados aos cigarros, aos tabacos de fumar, ao tabaco para cachimbo de água, ao rapé, ao tabaco de mascar e ao tabaco aquecido os produtos constituídos, total ou parcialmente, por substâncias que, não sendo tabaco, obedeçam aos outros critérios definidos nos n.os 4 a 9, excetuando os produtos que tenham uma função exclusivamente medicinal.
+
+> Alterado pelo/a Artigo 253.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 157.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

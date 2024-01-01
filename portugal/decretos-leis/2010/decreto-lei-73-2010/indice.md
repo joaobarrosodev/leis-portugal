@@ -308,7 +308,7 @@
 
 [Artigo 104.º-B — Tabaco para cachimbo de água](anexo/artigo-0104-b.md)
 
-[Artigo 104.º-C — Líquido contendo nicotina](anexo/artigo-0104-c.md)
+[Artigo 104.º-C — Líquido para cigarros eletrónicos](anexo/artigo-0104-c.md)
 
 [Artigo 105.º — Taxas na Região Autónoma dos Açores](anexo/artigo-0105.md)
 
@@ -332,7 +332,7 @@
 
 [Artigo 114.º — Entrepostos fiscais](anexo/artigo-0114.md)
 
-[Artigo 115.º — Regras especiais aplicáveis às folhas de tabaco destinadas a venda ao público, ao rapé, ao tabaco de mascar, ao tabaco aquecido e ao líquido contendo nicotina](anexo/artigo-0115.md)
+[Artigo 115.º — Regras especiais aplicáveis às folhas de tabaco destinadas a venda ao público, ao rapé, ao tabaco de mascar, ao tabaco aquecido e ao líquido para cigarros eletrónicos](anexo/artigo-0115.md)
 
 ### Capítulo IV — Disposições finais
 

@@ -8,17 +8,19 @@
 
 4 - As taxas dos elementos específico e ad valorem são as seguintes:
 
-a) Elemento específico - 0,087 (euro)/g;
+a) Elemento específico - 0,091 (euro)/g;
 
 b) Elemento ad valorem - 15 %.
 
-5 - O imposto relativo ao tabaco de corte fino destinado a cigarros de enrolar, e restantes tabacos de fumar, ao rapé e ao tabaco de mascar, resultante da aplicação do número anterior, não pode ser inferior a 0,188 (euro)/g.
+5 - O imposto relativo ao tabaco de corte fino destinado a cigarros de enrolar, e restantes tabacos de fumar, ao rapé e ao tabaco de mascar, resultante da aplicação do número anterior não pode ser inferior a dois terços do imposto mínimo sobre os cigarros, aplicável aos cigarros vendidos ao preço médio ponderado dos mesmos, conforme previsto no n.º 5 do artigo 103.º, ponderado pelo fator de equivalência de 0,5 g daqueles produtos de tabaco por unidade de cigarro.
 
 6 - Para efeitos de determinação do imposto aplicável, caso o peso das embalagens individuais, expresso em gramas, constitua um número decimal, esse peso é arredondado:
 
 a) Por excesso, para o número inteiro imediatamente superior, quando o algarismo da primeira casa decimal for igual ou superior a cinco;
 
 b) Por defeito, para o número inteiro imediatamente inferior, nos restantes casos.
+
+> Alterado pelo/a Artigo 253.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 243.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
