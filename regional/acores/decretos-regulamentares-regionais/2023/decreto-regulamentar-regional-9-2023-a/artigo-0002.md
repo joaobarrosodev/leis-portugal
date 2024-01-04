@@ -18,6 +18,8 @@ f) Designar o representante da Região Autónoma dos Açores na Comissão Interm
 
 g) Pronunciar-se sobre questões que, pela sua relevância, lhe sejam presentes pelo membro do Governo Regional responsável pela gestão global de fundos europeus na RAA, bem como pela Autoridade de Gestão, através deste.
 
+h) Homologar as metodologias de opções de custos simplificados, definidas ao abrigo das alíneas a), c) e d) do n.º 3 do artigo 53.º do Regulamento (UE) 2021/1060, do Parlamento Europeu e do Conselho, de 24 de junho de 2021, propostas pelas autoridades de gestão, após parecer do órgão de coordenação técnica e avaliação ex ante da autoridade de auditoria.
+
 3 - Compete ao membro do Governo Regional responsável pela gestão global de fundos europeus na RAA, sob proposta da Autoridade de Gestão:
 
 a) Homologar o relatório final de desempenho do programa aprovado pelo Comité de Acompanhamento;
@@ -33,3 +35,5 @@ e) Aprovar a composição do Comité de Acompanhamento;
 f) Aprovar mecanismos que permitam ultrapassar, em termos de aprovação de apoios, a dotação orçamental afeta aos programas, com o objetivo de compensar quebras dos valores aprovados;
 
 g) Aprovar a abertura de avisos para apresentação de candidaturas que não se encontrem previstos no plano anual referido na alínea c).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 2/2024/A - Diário da República n.º 2/2024, Série I de 2024-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2024-836079151), em vigor a partir de 2024-01-04
