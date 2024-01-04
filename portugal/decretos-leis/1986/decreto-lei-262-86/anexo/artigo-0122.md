@@ -5,3 +5,5 @@
 2 - As sociedades beneficiárias das entradas resultantes da cisão respondem solidariamente, até ao valor dessas entradas, pelas dívidas da sociedade cindida anteriores à inscrição da cisão no registo comercial; pode, todavia, convencionar-se que a responsabilidade é meramente conjunta.
 
 3 - A sociedade que, por motivo de solidariedade prescrita nos números anteriores, pague dívidas que não lhe hajam sido atribuídas tem direito de regresso contra a devedora principal.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-d-2023-225283593).

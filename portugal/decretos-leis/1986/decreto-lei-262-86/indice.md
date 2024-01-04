@@ -88,7 +88,7 @@
 
 [Artigo 27.º — (Cumprimento da obrigação de entrada)](anexo/artigo-0027.md)
 
-[Artigo 28.º — (Verificação das entradas em espécie)](anexo/artigo-0028.md)
+[Artigo 28.º — Verificação das entradas em espécie](anexo/artigo-0028.md)
 
 [Artigo 29.º — (Aquisição de bens a accionistas)](anexo/artigo-0029.md)
 
@@ -258,17 +258,21 @@
 
 ### Capítulo IX — Fusão de sociedades
 
-#### Secção I
+#### Secção I — Fusão interna
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-d-2023-225283593), em vigor a partir de 2024-01-04 00:00:00.
 
 > Aditado pelo/a Artigo 28.º do/a [Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12](https://diariodarepublica.pt/dr/detalhe/lei/19-2009-608246), em vigor a partir de 2009-06-11
 
+[Artigo 96.º-A — Instrumentos, poderes e mecanismos de resolução](anexo/artigo-0096-a.md)
+
 [Artigo 97.º — (Noção. Modalidades)](anexo/artigo-0097.md)
 
-[Artigo 98.º — (Projecto de fusão)](anexo/artigo-0098.md)
+[Artigo 98.º — Projeto de fusão](anexo/artigo-0098.md)
 
-[Artigo 99.º — (Fiscalização do projecto)](anexo/artigo-0099.md)
+[Artigo 99.º — Fiscalização do projeto](anexo/artigo-0099.md)
 
-[Artigo 100.º — Registo e publicação do projecto e convocação da assembleia](anexo/artigo-0100.md)
+[Artigo 100.º — Registo e publicação do projeto e convocação da assembleia](anexo/artigo-0100.md)
 
 [Artigo 101.º — (Consulta de documentos)](anexo/artigo-0101.md)
 
@@ -312,7 +316,9 @@
 
 [Artigo 117.º — (Nulidade da fusão)](anexo/artigo-0117.md)
 
-#### Secção II — Fusões transfronteiriças
+#### Secção II — Fusão transfronteiriça
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-d-2023-225283593), em vigor a partir de 2024-01-04 00:00:00.
 
 > Aditado pelo/a Artigo 28.º do/a [Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12](https://diariodarepublica.pt/dr/detalhe/lei/19-2009-608246), em vigor a partir de 2009-06-11
 
@@ -320,25 +326,29 @@
 
 [Artigo 117.º-B — Direito aplicável](anexo/artigo-0117-b.md)
 
-[Artigo 117.º-C — Projectos comuns de fusões transfronteiriças](anexo/artigo-0117-c.md)
+[Artigo 117-C — Projeto comum e relatório de fusão transfronteiriça](anexo/artigo-0117-c.md)
 
-[Artigo 117.º-D — Designação de peritos](anexo/artigo-0117-d.md)
+[Artigo 117.º-D — Fiscalização pericial do projeto comum de fusão transfronteiriça](anexo/artigo-0117-d.md)
 
 [Artigo 117.º-E — Forma e publicidade](anexo/artigo-0117-e.md)
 
-[Artigo 117.º-F — Aprovação do projecto de fusão](anexo/artigo-0117-f.md)
+[Artigo 117-F — Aprovação do projeto de fusão - Proteção dos sócios](anexo/artigo-0117-f.md)
 
-[Artigo 117.º-G — Certificado prévio e registo da fusão](anexo/artigo-0117-g.md)
+[Artigo 117-G — Certificado prévio e registo da fusão](anexo/artigo-0117-g.md)
 
 [Artigo 117.º-H — Efeitos do registo da fusão transfronteiriça](anexo/artigo-0117-h.md)
 
-[Artigo 117.º-I — Incorporação de sociedade totalmente pertencente a outra](anexo/artigo-0117-i.md)
+[Artigo 117-I — Incorporação de sociedade totalmente pertencente a outra](anexo/artigo-0117-i.md)
 
 [Artigo 117.º-J — Fusão por aquisição tendente ao domínio total](anexo/artigo-0117-j.md)
 
 [Artigo 117.º-L — Validade da fusão](anexo/artigo-0117-l.md)
 
 ### Capítulo X — Cisão de sociedades
+
+#### Secção I — Cisão interna
+
+> Alterado pelo/a [Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-d-2023-225283593).
 
 [Artigo 118.º — (Noção. Modalidades)](anexo/artigo-0118.md)
 
@@ -349,6 +359,8 @@
 [Artigo 121.º — (Exclusão de novação)](anexo/artigo-0121.md)
 
 [Artigo 122.º — (Responsabilidade por dívidas)](anexo/artigo-0122.md)
+
+[Artigo 122.º-A — Responsabilidade emergente da cisão](anexo/artigo-0122-a.md)
 
 [Artigo 123.º — (Requisitos da cisão simples)](anexo/artigo-0123.md)
 
@@ -366,7 +378,39 @@
 
 [Artigo 129.º — (Constituição de novas sociedades)](anexo/artigo-0129.md)
 
+#### Secção II — Cisão transfronteiriça
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-d-2023-225283593).
+
+[Artigo 129.º-A — Noção e âmbito](anexo/artigo-0129-a.md)
+
+[Artigo 129.º-B — Direito aplicável](anexo/artigo-0129-b.md)
+
+[Artigo 129.º-C — Projeto de cisão transfronteiriça](anexo/artigo-0129-c.md)
+
+[Artigo 129.º-D — Relatório do órgão de administração destinado aos sócios e aos trabalhadores](anexo/artigo-0129-d.md)
+
+[Artigo 129.º-E — Fiscalização pericial do projeto de cisão transfronteiriça](anexo/artigo-0129-e.md)
+
+[Artigo 129.º-F — Aprovação do projeto de cisão transfronteiriça](anexo/artigo-0129-f.md)
+
+[Artigo 129.º-G — Proteção dos sócios](anexo/artigo-0129-g.md)
+
+[Artigo 129.º-H — Proteção dos credores](anexo/artigo-0129-h.md)
+
+[Artigo 129.º-I — Certificado prévio à cisão transfronteiriça](anexo/artigo-0129-i.md)
+
+[Artigo 129.º-J — Efeitos do registo da cisão transfronteiriça](anexo/artigo-0129-j.md)
+
+[Artigo 129.º-K — Fiscalização da legalidade da cisão transfronteiriça](anexo/artigo-0129-k.md)
+
+[Artigo 129.º-L — Validade da cisão transfronteiriça](anexo/artigo-0129-l.md)
+
 ### Capítulo XI — Transformação de sociedades
+
+#### Secção I — Transformação interna
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-d-2023-225283593).
 
 [Artigo 130.º — (Noção e modalidades)](anexo/artigo-0130.md)
 
@@ -388,9 +432,39 @@
 
 [Artigo 139.º — (Responsabilidade ilimitada de sócios)](anexo/artigo-0139.md)
 
+[Artigo 139.º-A — Responsabilidade emergente da transformação](anexo/artigo-0139-a.md)
+
 [Artigo 140.º — (Direitos incidentes sobre as participações)](anexo/artigo-0140.md)
 
 [Artigo 140.º-A — Registo da transformação](anexo/artigo-0140-a.md)
+
+#### Secção II — Transformação transfronteiriça
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-d-2023-225283593).
+
+[Artigo 140.º-B — Noção e âmbito](anexo/artigo-0140-b.md)
+
+[Artigo 140.º-C — Direito aplicável](anexo/artigo-0140-c.md)
+
+[Artigo 140.º-D — Projeto de transformação transfronteiriça](anexo/artigo-0140-d.md)
+
+[Artigo 140.º-E — Relatório do órgão de administração destinado aos sócios e aos trabalhadores](anexo/artigo-0140-e.md)
+
+[Artigo 140.º-F — Fiscalização pericial do projeto de transformação transfronteiriça](anexo/artigo-0140-f.md)
+
+[Artigo 140.º-G — Registo, publicação e consulta do projeto e convocação da assembleia](anexo/artigo-0140-g.md)
+
+[Artigo 140.º-H — Aprovação do projeto de transformação](anexo/artigo-0140-h.md)
+
+[Artigo 140.º-I — Proteção dos sócios](anexo/artigo-0140-i.md)
+
+[Artigo 140.º-J — Proteção dos credores](anexo/artigo-0140-j.md)
+
+[Artigo 140.º-K — Certificado prévio e registo da transformação](anexo/artigo-0140-k.md)
+
+[Artigo 140.º-L — Efeitos do registo da transformação transfronteiriça](anexo/artigo-0140-l.md)
+
+[Artigo 140.º-M — Validade da transformação transfronteiriça](anexo/artigo-0140-m.md)
 
 ### Capítulo XII — Dissolução da sociedade
 
@@ -954,7 +1028,7 @@
 
 [Artigo 346.º — (Amortização de acções sem redução de capital)](anexo/artigo-0346.md)
 
-[Artigo 347.º — (Amortização de acções com redução do capital)](anexo/artigo-0347.md)
+[Artigo 347.º — Amortização de ações com redução do capital](anexo/artigo-0347.md)
 
 ### Capítulo IV — Obrigações
 
@@ -1146,6 +1220,8 @@
 
 #### Secção III — Comissão de auditoria
 
+> Alterado pelo/a [Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-d-2023-225283593).
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 [Artigo 423.º-B — Composição da comissão de auditoria](anexo/artigo-0423-b.md)
@@ -1163,6 +1239,8 @@
 [Artigo 423.º-H — Remissões](anexo/artigo-0423-h.md)
 
 #### Secção IV — Conselho de administração executivo
+
+> Alterado pelo/a [Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-d-2023-225283593).
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
@@ -1281,6 +1359,8 @@
 [Artigo 462.º — (Aumento de capital e direito de usufruto)](anexo/artigo-0462.md)
 
 [Artigo 463.º — (Redução do capital por extinção de acções próprias)](anexo/artigo-0463.md)
+
+[Artigo 463.º-A — Instrumentos, poderes e mecanismos de resolução](anexo/artigo-0463-a.md)
 
 ### Capítulo X — Dissolução da sociedade
 

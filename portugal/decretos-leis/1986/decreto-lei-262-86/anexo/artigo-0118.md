@@ -9,3 +9,5 @@ b) Dissolver-se e dividir o seu património, sendo cada uma das partes resultant
 c) Destacar partes do seu património, ou dissolver-se, dividindo o seu património em duas ou mais partes, para as fundir com sociedades já existentes ou com partes do património de outras sociedades, separadas por idênticos processos e com igual finalidade.
 
 2 - As sociedades resultantes da cisão podem ser de tipo diferente do da sociedade cindida.
+
+> Alterado pelo/a [Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-d-2023-225283593).

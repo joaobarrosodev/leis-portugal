@@ -55,3 +55,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-02-10 | Lei n.º 49/2018 |
 | 2021-12-10 | Decreto-Lei n.º 109-D/2021 |
 | 2022-01-30 | Lei n.º 99-A/2021 |
+| 2024-01-04 | Decreto-Lei n.º 114-D/2023 |
