@@ -14,7 +14,7 @@ e) Averbamento de declaração de perda do direito ao uso de firma ou denominaç
 
 f) Averbamentos de actualização da sede, de situação de estabelecimento principal e de outras inscrições, quanto à residência ou sede dos sujeitos que nelas figuram, quando a actualização respeite a alterações toponímicas não dependentes da vontade dos interessados;
 
-g) Os registos realizados oficiosamente nos termos do artigo 67.º-A do Código do Registo Comercial;
+g) Os registos realizados oficiosamente nos termos dos n.os 1, 2 e 4 do artigo 67.º-A, dos n.os 1, 2, 4 e 5 do artigo 67.º-C e do n.º 2 do artigo 67.º-D do Código do Registo Comercial;
 
 h) (Revogada.)
 
@@ -37,6 +37,8 @@ f) (Revogada.)
 g) (Revogada.)
 
 h) (Revogada.)
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-d-2023-225283593), em vigor a partir de 2024-01-04
 
 > Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 24/2019 - Diário da República n.º 23/2019, Série I de 2019-02-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2019-118950630), em vigor a partir de 2019-07-01
 
