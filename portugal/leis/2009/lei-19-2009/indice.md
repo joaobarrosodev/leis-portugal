@@ -74,6 +74,14 @@
 
 [Artigo 26.º — Contra-ordenações em especial](artigo-0026.md)
 
+#### Secção VI — Disposições complementares
+
+> Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-d-2023-225283593), em vigor a partir de 2024-01-04
+
+[Artigo 26.º-A — Participação dos trabalhadores na cisão e na transformação transfronteiriças](artigo-0026-a.md)
+
+[Artigo 26.º-B — Informação e consulta dos trabalhadores](artigo-0026-b.md)
+
 ### Capítulo III — Alterações legislativas
 
 [Artigo 27.º — Alteração ao Código das Sociedades Comerciais](artigo-0027.md)
@@ -85,3 +93,5 @@
 [Artigo 30.º — Aditamento ao Código do Registo Comercial](artigo-0030.md)
 
 [Artigo 31.º — Entrada em vigor](artigo-0031.md)
+
+[Assinatura](assinatura.md)
