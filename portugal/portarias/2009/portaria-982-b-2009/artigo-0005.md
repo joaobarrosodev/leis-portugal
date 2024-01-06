@@ -20,6 +20,8 @@ b) 25 % para os restantes estudantes do ensino superior não abrangidos pelo dis
 
 6 - (Revogado.)
 
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 7-A/2024 - Diário da República n.º 4/2024, 1º Suplemento, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/portaria/7-a-2024-836205473), em vigor a partir de 2024-01-06, produz efeitos a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 261/2017 - Diário da República n.º 169/2017, Série I de 2017-09-01](https://diariodarepublica.pt/dr/detalhe/portaria/261-2017-108086610), em vigor a partir de 2017-09-02
 
 > Retificado pelo/a [Declaração de Retificação n.º 52/2012 - Diário da República n.º 185/2012, Série I de 2012-09-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/52-2012-176040), em vigor a partir de 2012-09-01

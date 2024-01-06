@@ -22,4 +22,6 @@
 
 11 - É reconhecido ao titular dos dados constantes dos documentos de suporte referidos no n.º 9 o direito de acesso aos mesmos, nos termos da legislação aplicável à protecção de dados pessoais, bem como o direito de exigir a rectificação de quaisquer informações inexactas ou a inclusão de informações total ou parcialmente omissas.
 
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 7-A/2024 - Diário da República n.º 4/2024, 1º Suplemento, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/portaria/7-a-2024-836205473), em vigor a partir de 2024-01-06, produz efeitos a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 353/2019 - Diário da República n.º 192/2019, Série I de 2019-10-07](https://diariodarepublica.pt/dr/detalhe/portaria/353-2019-125074535), em vigor a partir de 2019-10-08

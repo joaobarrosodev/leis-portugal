@@ -4,6 +4,8 @@
 
 2 - O «passe sub23@superior.tp» é aplicável aos serviços de transporte público colectivo de passageiros, designadamente carreiras rodoviárias urbanas e interurbanas, serviços ferroviários urbanos e suburbanos, regionais e inter-regionais, transportes em metropolitano, em metropolitano ligeiro de superfície, noutros sistemas guiados e transportes fluviais.
 
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 7-A/2024 - Diário da República n.º 4/2024, 1º Suplemento, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/portaria/7-a-2024-836205473), em vigor a partir de 2024-01-06, produz efeitos a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 249-A/2018 - Diário da República n.º 172/2018, 1º Suplemento, Série I de 2018-09-06](https://diariodarepublica.pt/dr/detalhe/portaria/249-a-2018-116345870), em vigor a partir de 2018-09-07
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 261/2017 - Diário da República n.º 169/2017, Série I de 2017-09-01](https://diariodarepublica.pt/dr/detalhe/portaria/261-2017-108086610), em vigor a partir de 2017-09-02
