@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se referem os n.os 1 e 5 do artigo 2.º, o n.º 1 do artigo 3.º e o artigo 5.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se referem o n.º 1 do artigo 2.º e o artigo 5.º)](anexo-ii/anexo.md)
