@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-09-01 | Portaria n.º 268-A/2012 |
 | 2018-09-07 | Portaria n.º 249-A/2018 |
 | 2019-10-08 | Portaria n.º 353/2019 |
+| 2024-01-06 | Portaria n.º 7-A/2024 |
