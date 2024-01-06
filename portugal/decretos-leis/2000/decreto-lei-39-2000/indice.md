@@ -28,7 +28,7 @@
 
 ### Capítulo IV — Das carreiras de pessoal de polícia municipal
 
-[Artigo 7.º — Carreiras de polícia municipal](artigo-0007.md)
+[Artigo 7.º — Carreira de polícia municipal](artigo-0007.md)
 
 [Artigo 8.º — Conteúdo funcional](artigo-0008.md)
 
