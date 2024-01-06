@@ -62,4 +62,6 @@
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o n.º 1 do artigo 15.º)](anexo/anexo.md)
