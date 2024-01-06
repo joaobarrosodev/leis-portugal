@@ -32,8 +32,10 @@ c) O Instituto Português do Desporto e Juventude, I. P.
 
 10 - A Ministra Adjunta e dos Assuntos Parlamentares coordena a política de acolhimento e integração de requerentes e beneficiários de proteção internacional, em articulação com o Ministro dos Negócios Estrangeiros, com o Ministro da Administração Interna e com a Ministra do Trabalho, Solidariedade e Segurança Social.
 
-11 - Encontra-se na dependência da Ministra Adjunta e dos Assuntos Parlamentares o grupo de projeto para a Jornada Mundial da Juventude 2023.
+11 - Encontra-se na dependência da Ministra Adjunta e dos Assuntos Parlamentares o grupo de projeto para a Jornada Mundial da Juventude 2023, sem prejuízo das competências da Ministra da Presidência.
 
 12 - A Ministra Adjunta e dos Assuntos Parlamentares exerce ainda os poderes que lhe são conferidos pelo artigo 47.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2024 - Diário da República n.º 4/2024, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2024-836117869), em vigor a partir de 2024-01-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2023 - Diário da República n.º 126/2023, Série I de 2023-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2023-215034449), em vigor a partir de 2023-10-29

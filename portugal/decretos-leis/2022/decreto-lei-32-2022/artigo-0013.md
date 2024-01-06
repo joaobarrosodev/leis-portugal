@@ -38,6 +38,8 @@ b) O Instituto Nacional de Administração, I. P.
 
 13 - A Ministra da Presidência exerce as competências previstas nos n.os 4 e 5 do artigo 24.º do Decreto-Lei n.º 137/2014, de 12 de setembro, na sua redação atual, conjuntamente com a Ministra da Coesão Territorial.
 
-14 - Encontra-se na dependência da Ministra da Presidência a Estrutura de Missão «Recuperar Portugal».
+14 - Encontra-se na dependência da Ministra da Presidência a Estrutura de Missão 'Recuperar Portugal' e o grupo de projeto para a Jornada Mundial da Juventude 2023 no que respeita ao projeto de recuperação de edificado da área da Manutenção Militar Norte.
 
 15 - A Ministra da Presidência exerce ainda os poderes que lhe são conferidos pelo n.º 3 do artigo 18.º e pelo n.º 8 do artigo 29.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2024 - Diário da República n.º 4/2024, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2024-836117869), em vigor a partir de 2024-01-06
