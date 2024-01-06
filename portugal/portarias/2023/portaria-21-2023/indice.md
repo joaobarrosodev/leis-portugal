@@ -43,3 +43,5 @@
 [Artigo 20.º — Regulamentação subsidiária e complementar](artigo-0020.md)
 
 [Artigo 21.º — Entrada em vigor e produção de efeitos](artigo-0021.md)
+
+[Assinatura](assinatura.md)
