@@ -2,7 +2,7 @@
 
 Para efeitos da presente diretiva, entende-se por:
 
-1) «Instituição de realização de planos de pensões profissionais», ou «IRPPP», uma instituição, independentemente da sua forma jurídica, que funcione em regime de capitalização, distinta de qualquer associado ou de um ramo de atividade, e que tenha por objeto assegurar benefícios de reforma no contexto de uma atividade profissional, com base num acordo ou num contrato estabelecido: a) individual ou coletivamente entre a entidade ou entidades patronais e o trabalhador ou trabalhadores assalariados, ou entre os seus representantes, ou b) com trabalhadores por conta própria, individual ou coletivamente, de acordo com o direito dos Estados-Membros de origem e de acolhimento, e que realize atividades que daí decorram diretamente;
+1) «Instituição de realização de planos de pensões profissionais», ou «IRPPP», uma instituição, independentemente da sua forma jurídica, que funcione em regime de capitalização, distinta de qualquer associado ou de um ramo de atividade, e que tenha por objeto assegurar benefícios de reforma no contexto de uma atividade profissional, com base num acordo ou num contrato estabelecido:
 
 a) individual ou coletivamente entre a entidade ou entidades patronais e o trabalhador ou trabalhadores assalariados, ou entre os seus representantes, ou
 

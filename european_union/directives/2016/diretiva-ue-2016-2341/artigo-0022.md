@@ -1,8 +1,10 @@
 ###### Artigo 22.º — Requisitos de qualificação e idoneidade da gestão
 
-1. Os Estados-Membros exigem que as IRPPP assegurem que as pessoas que dirigem efetivamente a instituição, as pessoas que nela exercem funções-chave e, se for caso disso, as pessoas ou entidades às quais tenham sido subcontratadas funções-chave nos termos do artigo 31.º, preencham os seguintes requisitos no exercício das suas funções:
+1.
 
-a) Requisito de qualificação: i) em relação às pessoas que dirigem efetivamente a IRPPP, este requisito significa que essas pessoas devem possuir qualificações, conhecimentos e experiência coletivamente adequados que lhes permitam assegurar uma gestão sã e prudente da IRPPP, ii) em relação às pessoas que exercem as funções-chave atuarial ou de auditoria interna, este requisito significa que essas pessoas devem possuir qualificações, conhecimentos e experiência profissionais adequados que lhes permitam exercer devidamente as suas funções-chave, iii) em relação às pessoas que exercem outras funções-chave, este requisito significa que essas pessoas devem possuir qualificações, conhecimentos e experiência adequados que lhes permitam exercer devidamente as suas funções-chave; e
+Os Estados-Membros exigem que as IRPPP assegurem que as pessoas que dirigem efetivamente a instituição, as pessoas que nela exercem funções-chave e, se for caso disso, as pessoas ou entidades às quais tenham sido subcontratadas funções-chave nos termos do artigo 31.º, preencham os seguintes requisitos no exercício das suas funções:
+
+a) Requisito de qualificação:
 
 i) em relação às pessoas que dirigem efetivamente a IRPPP, este requisito significa que essas pessoas devem possuir qualificações, conhecimentos e experiência coletivamente adequados que lhes permitam assegurar uma gestão sã e prudente da IRPPP,
 

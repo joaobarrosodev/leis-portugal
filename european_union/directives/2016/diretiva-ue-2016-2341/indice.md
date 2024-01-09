@@ -196,6 +196,8 @@
 
 [Artigo 63.º — Alteração da Diretiva 2009/138/CE](artigo-0063.md)
 
+[Artigo 63.º-A — Acessibilidade da informação no ponto de acesso único europeu](artigo-0063-a.md)
+
 [Artigo 64.º — Transposição](artigo-0064.md)
 
 [Artigo 65.º — Revogação](artigo-0065.md)
@@ -204,38 +206,44 @@
 
 [Artigo 67.º — Destinatários](artigo-0067.md)
 
+## ANEXO I
+
+### PARTE A
+
+### Diretiva revogada com a lista das sucessivas alterações
+
+[(referidas no artigo 65.º)](anexo-i/referidas-no-artigo-65-o.md)
+
+### PARTE B
+
+### Lista dos prazos de transposição para o direito nacional e de aplicação
+
+[(referidos no artigo 65.º)](anexo-i/referidos-no-artigo-65-o.md)
+
+## ANEXO II
+
+[Tabela de correspondência](anexo-ii/tabela-de-correspondencia.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/3dbea47a-c8a2-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntc1-L_2016354PT.01003701-E0001) [JO C 451 de 16.12.2014, p. 109](http://publications.europa.eu/resource/oj/JOC_2014_451_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (CE) n.º 883/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo à coordenação dos sistemas de segurança social (JO L 166 de 30.4.2004, p. 1).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/3dbea47a-c8a2-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntc2-L_2016354PT.01003701-E0002) Posição do Parlamento Europeu de 24 de novembro de 2016 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 8 de dezembro de 2016.
+> ([^2^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (CE) n.º 987/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, que estabelece as modalidades de aplicação do Regulamento (CE) n.º 883/2004 relativo à coordenação dos sistemas de segurança social (JO L 284 de 30.10.2009, p. 1).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/3dbea47a-c8a2-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntc3-L_2016354PT.01003701-E0003) Diretiva 2003/41/CE do Parlamento Europeu e do Conselho, de 3 de junho de 2003, relativa às atividades e à supervisão das instituições de realização de planos de pensões profissionais ([JO L 235 de 23.9.2003, p. 10](http://publications.europa.eu/resource/oj/JOL_2003_235_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/3dbea47a-c8a2-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntc4-L_2016354PT.01003701-E0004) Ver anexo I, parte A.
+> ([^4^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/3dbea47a-c8a2-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntc5-L_2016354PT.01003701-E0005) Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/79/CE da Comissão ([JO L 331 de 15.12.2010, p. 48](http://publications.europa.eu/resource/oj/JOL_2010_331_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/3dbea47a-c8a2-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntc6-L_2016354PT.01003701-E0006) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade das instituições de crédito e ao seu exercício (Solvência II) ([JO L 335 de 17.12.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_335_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/3dbea47a-c8a2-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntc7-L_2016354PT.01003701-E0007) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) ([JO L 119 de 4.5.2016, p. 1](http://publications.europa.eu/resource/oj/JOL_2016_119_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às agências de notação de risco (JO L 302 de 17.11.2009, p. 1).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/3dbea47a-c8a2-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntc8-L_2016354PT.01003701-E0008) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados ([JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC)).
+> ([^8^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/78/CE da Comissão (JO L 331 de 15.12.2010, p. 12).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/3dbea47a-c8a2-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntc9-L_2016354PT.01003701-E0009) Regulamento (CE) n.º 883/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo à coordenação dos sistemas de segurança social ([JO L 166 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_166_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/77/CE da Comissão (JO L 331 de 15.12.2010, p. 84).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/3dbea47a-c8a2-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntc10-L_2016354PT.01003701-E0010) Regulamento (CE) n.º 987/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, que estabelece as modalidades de aplicação do Regulamento (CE) n.º 883/2004 relativo à coordenação dos sistemas de segurança social ([JO L 284 de 30.10.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_284_R_TOC)).
+> ([^*1^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Diretiva (UE) 2016/2341 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2016, relativa às atividades e à supervisão das instituições de realização de planos de pensões profissionais (IRPPP) (JO L 354 de 23.12.2016, p. 37).».
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/3dbea47a-c8a2-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntc11-L_2016354PT.01003701-E0011) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) ([JO L 302 de 17.11.2009, p. 32](http://publications.europa.eu/resource/oj/JOL_2009_302_R_TOC)).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/3dbea47a-c8a2-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntc12-L_2016354PT.01003701-E0012) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 ([JO L 174 de 1.7.2011, p. 1](http://publications.europa.eu/resource/oj/JOL_2011_174_R_TOC)).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/3dbea47a-c8a2-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntc13-L_2016354PT.01003701-E0013) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE ([JO L 176 de 27.6.2013, p. 338](http://publications.europa.eu/resource/oj/JOL_2013_176_R_TOC)).
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/3dbea47a-c8a2-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntc14-L_2016354PT.01003701-E0014) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE ([JO L 173 de 12.6.2014, p. 349](http://publications.europa.eu/resource/oj/JOL_2014_173_R_TOC)).
-
-> [(^15^)](http://publications.europa.eu/resource/cellar/3dbea47a-c8a2-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntc15-L_2016354PT.01003701-E0015) Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às agências de notação de risco ([JO L 302 de 17.11.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_302_R_TOC)).
-
-> [(^16^)](http://publications.europa.eu/resource/cellar/3dbea47a-c8a2-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntc16-L_2016354PT.01003701-E0016) Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/78/CE da Comissão ([JO L 331 de 15.12.2010, p. 12](http://publications.europa.eu/resource/oj/JOL_2010_331_R_TOC)).
-
-> [(^17^)](http://publications.europa.eu/resource/cellar/3dbea47a-c8a2-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntc17-L_2016354PT.01003701-E0017) Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/77/CE da Comissão ([JO L 331 de 15.12.2010, p. 84](http://publications.europa.eu/resource/oj/JOL_2010_331_R_TOC)).
+> ([^10^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, que cria um ponto de acesso único europeu destinado a permitir um acesso centralizado a informações publicamente disponíveis com relevância para os serviços financeiros, os mercados de capitais e a sustentabilidade (JO L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj).

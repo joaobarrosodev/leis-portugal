@@ -6,11 +6,13 @@
 
 3. O cálculo das provisões técnicas é realizado todos os anos. No entanto, o Estado-Membro de origem pode autorizar que o cálculo seja realizado de três em três anos, se a IRPPP fornecer aos participantes ou à autoridade competente um certificado ou um relatório dos ajustamentos efetuados no período intercalar. O certificado, ou o relatório, deve refletir a evolução das provisões técnicas corrigidas e as alterações a nível dos riscos cobertos.
 
-4. O cálculo das provisões técnicas é executado e certificado por um atuário ou por outro especialista nesse domínio, incluindo um auditor, caso o direito nacional o permita, com base em métodos atuariais reconhecidos pelas autoridades competentes do Estado-Membro de origem, de acordo com os princípios seguintes:
+4.
+
+O cálculo das provisões técnicas é executado e certificado por um atuário ou por outro especialista nesse domínio, incluindo um auditor, caso o direito nacional o permita, com base em métodos atuariais reconhecidos pelas autoridades competentes do Estado-Membro de origem, de acordo com os princípios seguintes:
 
 a) O montante mínimo das provisões técnicas é calculado segundo um método atuarial suficientemente prudente, que tenha em conta todos os compromissos relativos a benefícios e contribuições de acordo com os planos de pensões da IRPPP. Esse montante deve ser suficiente para prosseguir o pagamento das pensões e dos benefícios já em pagamento aos beneficiários e para refletir os compromissos que derivam dos direitos a pensão acumulados dos participantes. Os pressupostos económicos e atuariais de avaliação das responsabilidades devem ser igualmente escolhidos de modo prudente, tendo em conta, se for caso disso, uma margem razoável para variações desfavoráveis;
 
-b) As taxas máximas de juro utilizadas são escolhidas de forma prudente e fixadas de acordo com as regras aplicáveis do Estado-Membro de origem. Essas taxas de juro prudentes são fixadas tendo em conta: i) o rendimento dos ativos correspondentes detidos pela IRPPP e os rendimentos projetados do investimento futuro, ii) a rendibilidade de mercado das obrigações de elevada qualidade, das obrigações do Estado, das obrigações do Mecanismo Europeu de Estabilidade, das obrigações do Banco Europeu de Investimento (BEI) ou das obrigações do Fundo Europeu de Estabilidade Financeira, ou iii) uma combinação das subalíneas i) e ii);
+b) As taxas máximas de juro utilizadas são escolhidas de forma prudente e fixadas de acordo com as regras aplicáveis do Estado-Membro de origem. Essas taxas de juro prudentes são fixadas tendo em conta:
 
 i) o rendimento dos ativos correspondentes detidos pela IRPPP e os rendimentos projetados do investimento futuro,
 

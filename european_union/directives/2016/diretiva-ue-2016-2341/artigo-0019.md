@@ -1,6 +1,8 @@
 ###### Artigo 19.º — Regras de investimento
 
-1. Os Estados-Membros exigem que as IRPPP registadas ou autorizadas no seu território invistam os seus ativos de acordo com o princípio do «gestor prudente», e em especial de acordo com as seguintes regras:
+1.
+
+Os Estados-Membros exigem que as IRPPP registadas ou autorizadas no seu território invistam os seus ativos de acordo com o princípio do «gestor prudente», e em especial de acordo com as seguintes regras:
 
 a) Os ativos devem ser investidos no melhor interesse a longo prazo do conjunto dos participantes e dos beneficiários. Em caso de potencial conflito de interesses, a IRPPP ou a entidade que gere a carteira garante que o investimento seja efetuado no interesse exclusivo dos participantes e dos beneficiários;
 
@@ -12,13 +14,13 @@ d) Os ativos devem ser predominantemente investidos em mercados regulamentados. 
 
 e) Deve ser possível o investimento em instrumentos derivados na medida em que esses instrumentos contribuam para a redução dos riscos de investimento ou facilitem a gestão eficiente da carteira. Esses produtos devem ser avaliados numa base prudencial, tendo em conta os ativos subjacentes, e incluídos na avaliação do ativo da IRPPP. As IRPPP devem também evitar uma excessiva exposição ao risco numa única contraparte e noutras operações com derivados;
 
-f) Os ativos devem ser devidamente diversificados de modo a evitar a dependência excessiva de qualquer ativo, emitente ou grupo de empresas e a acumulação de riscos na carteira como um todo. Os investimentos em ativos emitidos pelo mesmo emitente ou por emitentes pertencentes ao mesmo grupo não devem expor uma IRPPP a uma concentração excessiva de risco;
+f) Os ativos devem ser devidamente diversificados de modo a evitar a dependência excessiva de qualquer ativo, emitente ou grupo de empresas e a acumulação de riscos na carteira como um todo.
 
-g) Os investimentos efetuados no associado não devem ser superiores a 5 % da carteira no seu todo ou, quando este fizer parte de um grupo, os investimentos nas empresas pertencentes ao mesmo grupo não devem ser superiores a 10 % da carteira. Caso uma IRPPP receba contribuições de várias empresas, o investimento nesses associados deve ser realizado de forma prudente, atendendo à necessidade de uma diversificação adequada.
+g) Os investimentos efetuados no associado não devem ser superiores a 5 % da carteira no seu todo ou, quando este fizer parte de um grupo, os investimentos nas empresas pertencentes ao mesmo grupo não devem ser superiores a 10 % da carteira.
 
 Os Estados-Membros podem decidir não aplicar os requisitos referidos nas alíneas f) e g) aos investimentos em obrigações do Estado.
 
-2. Tendo em conta a dimensão, a natureza, a escala e a complexidade das atividades das IRPPP sob supervisão, os Estados-Membros asseguram que as autoridades competentes verifiquem a adequação dos processos de avaliação de crédito dessas IRPPP, avaliem a utilização de referências a notações de risco emitidas por agências de notação de risco na aceção do artigo 3.º, n.º 1, alínea b), do Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho [([^15])](http://publications.europa.eu/resource/cellar/3dbea47a-c8a2-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntr15-L_2016354PT.01003701-E0015), nas suas políticas de investimento e, se for caso disso, incentivem a atenuação do impacto dessas referências, a fim de reduzir a sua dependência exclusiva e automática das referidas notações de risco.
+2. Tendo em conta a dimensão, a natureza, a escala e a complexidade das atividades das IRPPP sob supervisão, os Estados-Membros asseguram que as autoridades competentes verifiquem a adequação dos processos de avaliação de crédito dessas IRPPP, avaliem a utilização de referências a notações de risco emitidas por agências de notação de risco na aceção do artigo 3.º, n.º 1, alínea b), do Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0007)), nas suas políticas de investimento e, se for caso disso, incentivem a atenuação do impacto dessas referências, a fim de reduzir a sua dependência exclusiva e automática das referidas notações de risco.
 
 3. O Estado-Membro de origem deve proibir as IRPPP de contrair empréstimos ou de atuar como avalistas em nome de terceiros. No entanto, os Estados-Membros podem autorizar as IRPPP a contrair alguns empréstimos exclusivamente com fins de liquidez, e numa base temporária.
 

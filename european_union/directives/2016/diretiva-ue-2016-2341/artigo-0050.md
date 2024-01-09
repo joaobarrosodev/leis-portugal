@@ -8,7 +8,7 @@ b) Assegurar a supervisão das relações entre a IRPPP e outras empresas ou ent
 
 c) Obter os seguintes documentos: a autoavaliação do risco, a declaração de princípios da política de investimento, os relatórios e as contas anuais e todos os restantes documentos necessários para efeitos de supervisão;
 
-d) Definir os documentos que são necessários para efeitos de supervisão, nomeadamente: i) relatórios intercalares internos, ii) avaliações atuariais e pressupostos detalhados, iii) estudos ativo — passivo, iv) elementos comprovativos da coerência com os princípios da política de investimento, v) elementos comprovativos de que as contribuições foram pagas como previsto; vi) relatórios das pessoas responsáveis pela revisão das contas anuais referidas no artigo 29.º;
+d) Definir os documentos que são necessários para efeitos de supervisão, nomeadamente:
 
 i) relatórios intercalares internos,
 

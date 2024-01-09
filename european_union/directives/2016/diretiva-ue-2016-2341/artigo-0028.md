@@ -4,7 +4,9 @@
 
 A avaliação do risco é efetuada pelo menos de três em três anos ou de forma imediata após qualquer alteração importante do perfil de risco da IRPPP ou dos planos de pensões geridos pela IRPPP. Caso se verifique uma alteração importante no perfil de risco de um plano de pensões específico, a avaliação do risco pode ser limitada a esse plano de pensões.
 
-2. Os Estados-Membros asseguram que a avaliação do risco a que se refere o n.º 1, tendo em conta a dimensão e a organização interna da IRPPP, bem como a dimensão, a natureza, a escala e a complexidade das suas atividades, inclua o seguinte:
+2.
+
+Os Estados-Membros asseguram que a avaliação do risco a que se refere o n.º 1, tendo em conta a dimensão e a organização interna da IRPPP, bem como a dimensão, a natureza, a escala e a complexidade das suas atividades, inclua o seguinte:
 
 a) Uma descrição do modo como a autoavaliação do risco está integrada no processo de gestão e nos processos decisórios da IRPPP;
 
@@ -14,7 +16,7 @@ c) Uma descrição do modo como a IRPPP previne conflitos de interesses com o as
 
 d) Uma avaliação das necessidades gerais de financiamento da IRPPP, incluindo, se for caso disso, uma descrição do plano de recuperação;
 
-e) Uma avaliação do risco para os participantes e para os beneficiários no que respeita ao pagamento dos seus benefícios de reforma e à eficácia das medidas corretivas, tendo em conta, se for caso disso: i) mecanismos de indexação, ii) mecanismos de redução de benefícios, incluindo em que medida os direitos a pensão acumulados podem ser reduzidos, em que condições e por quem;
+e) Uma avaliação do risco para os participantes e para os beneficiários no que respeita ao pagamento dos seus benefícios de reforma e à eficácia das medidas corretivas, tendo em conta, se for caso disso:
 
 i) mecanismos de indexação,
 
