@@ -1,8 +1,10 @@
 ###### Artigo 11.º — Titularizações e ABCP elegíveis
 
-1. A titularização e o ABCP são considerados elegíveis para investimento pelos FMM desde que a titularização ou o ABCP seja suficientemente líquido, tenha recebido uma avaliação favorável, nos termos dos artigos 19.º a 22.º, e pertença a qualquer uma das seguintes categorias:
+1.
 
-a) Uma titularização a que se refere o artigo 13.º do Regulamento Delegado (UE) 2015/61 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/1d2b60c9-292d-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0002));
+A titularização e o ABCP são considerados elegíveis para investimento pelos FMM desde que a titularização ou o ABCP seja suficientemente líquido, tenha recebido uma avaliação favorável, nos termos dos artigos 19.º a 22.º, e pertença a qualquer uma das seguintes categorias:
+
+a) Uma titularização a que se refere o artigo 13.º do Regulamento Delegado (UE) 2015/61 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/37da602e-b46c-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 b) Um ABCP emitido por um programa ABCP que:
 
@@ -12,9 +14,11 @@ ii) não seja uma retitularização e as exposições subjacentes à titulariza�
 
 iii) não inclua nenhuma titularização sintética na aceção do artigo 242.º, ponto 11, do Regulamento (UE) n.º 575/2013;
 
-c) Uma titularização simples, transparente e padronizada (STS), definida em conformidade com os critérios e as condições estabelecidos nos artigos 20.º, 21.º e 22.º do Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/1d2b60c9-292d-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0003)), ou um ABCP simples, transparente e padronizado (STS), definido em conformidade com os critérios e as condições estabelecidos nos artigos 24.º, 25.º e 26.º do referido regulamento.
+c) Uma titularização simples, transparente e padronizada (STS), definida em conformidade com os critérios e as condições estabelecidos nos artigos 20.º, 21.º e 22.º do Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/37da602e-b46c-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0003)), ou um ABCP simples, transparente e padronizado (STS), definido em conformidade com os critérios e as condições estabelecidos nos artigos 24.º, 25.º e 26.º do referido regulamento.
 
-2. Os FMM de curto prazo podem investir nas titularizações ou nos ABCP a que se refere o n.º 1, desde que esteja preenchida uma das seguintes condições, consoante o caso:
+2.
+
+Os FMM de curto prazo podem investir nas titularizações ou nos ABCP a que se refere o n.º 1, desde que esteja preenchida uma das seguintes condições, consoante o caso:
 
 a) O vencimento legal aquando da emissão das titularizações a que se refere o n.º 1, alínea a), é igual ou inferior a dois anos e o prazo remanescente até à data de revisão seguinte da taxa de juro é igual ou inferior a 397 dias;
 
@@ -22,7 +26,9 @@ b) O vencimento legal aquando da emissão ou a maturidade residual das titulariz
 
 c) As titularizações a que se refere o n.º 1, alíneas a) e c), são instrumentos de crédito amortizável e a sua DMP é igual ou inferior a dois anos.
 
-3. Um FMM normal pode investir nas titularizações ou nos ABCP a que se refere o n.º 1, desde que esteja preenchida uma das seguintes condições, consoante o caso:
+3.
+
+Um FMM normal pode investir nas titularizações ou nos ABCP a que se refere o n.º 1, desde que esteja preenchida uma das seguintes condições, consoante o caso:
 
 a) O vencimento legal aquando da emissão ou a maturidade residual das titularizações e dos ABCP a que se refere o n.º 1, alíneas a), b) e c), é igual ou inferior a dois anos e o prazo remanescente até à data de revisão seguinte da taxa de juro é igual ou inferior a 397 dias;
 

@@ -1,6 +1,8 @@
 ###### Artigo 17.º — Diversificação
 
-1. Os FMM não podem investir mais de:
+1.
+
+Os FMM não podem investir mais de:
 
 a) 5 % dos seus ativos em instrumentos do mercado monetário, titularizações e ABCP emitidos pela mesma entidade;
 
@@ -16,7 +18,9 @@ A partir da data de aplicação do ato delegado a que se refere o artigo 11.º, 
 
 5. O montante agregado de dinheiro entregue a uma mesma contraparte do FMM no âmbito de acordos de revenda não pode exceder 15 % dos ativos do FMM.
 
-6. Não obstante os limites individuais fixados nos n.^os^ 1 e 4, o FMM não pode cumular, caso daí resulte um investimento superior a 15 % dos seus ativos numa única entidade, nenhum dos seguintes elementos.
+6.
+
+Não obstante os limites individuais fixados nos n.^os^ 1 e 4, o FMM não pode cumular, caso daí resulte um investimento superior a 15 % dos seus ativos numa única entidade, nenhum dos seguintes elementos.
 
 a) Investimentos em instrumentos do mercado monetário, titularizações e ABCP emitidos por essa entidade;
 
@@ -46,4 +50,4 @@ Caso o FMM invista mais de 5 % dos seus ativos em obrigações a que se refere o
 
 Caso o FMM invista mais de 5 % dos seus ativos em obrigações a que se refere o primeiro parágrafo emitidas por um único emitente, o valor total desses investimentos não pode ser superior a 60 % do valor dos ativos do FMM, incluindo os eventuais investimentos em ativos referidos no n.º 8, dentro dos limites estabelecidos no mesmo artigo.
 
-10. As empresas incluídas no mesmo grupo para efeitos de consolidação de contas, ao abrigo da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/1d2b60c9-292d-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0005)), ou nos termos das regras contabilísticas internacionalmente reconhecidas, são consideradas como uma única entidade para efeitos de cálculo dos limites previstos nos n.^os^ 1 a 6 do presente artigo.
+10. As empresas incluídas no mesmo grupo para efeitos de consolidação de contas, ao abrigo da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/37da602e-b46c-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0005)), ou nos termos das regras contabilísticas internacionalmente reconhecidas, são consideradas como uma única entidade para efeitos de cálculo dos limites previstos nos n.^os^ 1 a 6 do presente artigo.

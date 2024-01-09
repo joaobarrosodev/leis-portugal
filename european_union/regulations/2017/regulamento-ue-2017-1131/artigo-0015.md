@@ -1,6 +1,8 @@
 ###### Artigo 15.º — Acordos de revenda elegíveis
 
-1. Os FMM podem celebrar acordos de revenda se estiverem preenchidas cumulativamente as seguintes condições:
+1.
+
+Os FMM podem celebrar acordos de revenda se estiverem preenchidas cumulativamente as seguintes condições:
 
 a) O FMM tem o direito de resolução do acordo a qualquer momento, mediante pré-aviso não superior a dois dias úteis;
 
@@ -16,13 +18,15 @@ Os ativos recebidos pelo FMM no âmbito de um acordo de revenda não podem ser v
 
 5. O FMM que celebre um acordo de revenda garante que tem a capacidade para recuperar o montante integral de dinheiro a qualquer momento, seja o valor acrescido dos juros vencidos, seja o valor correspondente ao preço do mercado. Caso o dinheiro seja recuperável a qualquer momento pelo valor correspondente ao preço do mercado, o valor ao preço do mercado do acordo de revenda é utilizado para o cálculo do VL do FMM.
 
-6. Em derrogação do disposto no n.º 2 do presente artigo, o FMM pode receber, no âmbito de um acordo de revenda, valores mobiliários líquidos ou instrumentos do mercado monetário que não cumpram os requisitos estabelecidos no artigo 10.º, desde que esses ativos preencham uma das seguintes condições:
+6.
+
+Em derrogação do disposto no n.º 2 do presente artigo, o FMM pode receber, no âmbito de um acordo de revenda, valores mobiliários líquidos ou instrumentos do mercado monetário que não cumpram os requisitos estabelecidos no artigo 10.º, desde que esses ativos preencham uma das seguintes condições:
 
 a) São emitidos ou garantidos pela União, por uma autoridade central ou pelo banco central de um Estado-Membro, pelo Banco Central Europeu, pelo Banco Europeu de Investimento, pelo Mecanismo Europeu de Estabilidade ou pelo Fundo Europeu de Estabilidade Financeira, desde que tenha sido recebida uma avaliação favorável nos termos dos artigos 19.º a 22.º;
 
 b) São emitidos ou garantidos por uma autoridade central ou pelo banco central de um país terceiro, desde que tenha sido recebida uma avaliação favorável nos termos dos artigos 19.º a 22.º.
 
-Os ativos recebidos no âmbito de um acordo de revenda, nos termos do primeiro parágrafo do presente número, são divulgados aos investidores do FMM, nos termos do artigo 13.º do Regulamento (UE) 2015/2365 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/1d2b60c9-292d-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0004)).
+Os ativos recebidos no âmbito de um acordo de revenda, nos termos do primeiro parágrafo do presente número, são divulgados aos investidores do FMM, nos termos do artigo 13.º do Regulamento (UE) 2015/2365 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/37da602e-b46c-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0004)).
 
 Os ativos recebidos no âmbito de um acordo de revenda nos termos do primeiro parágrafo do presente número preenchem os requisitos previstos no artigo 17.º, n.º 7.
 

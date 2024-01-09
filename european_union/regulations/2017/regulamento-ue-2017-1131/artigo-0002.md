@@ -4,7 +4,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 1) «Ativos de curto prazo», ativos financeiros cuja maturidade residual não exceda dois anos;
 
-2) «Instrumentos do mercado monetário», instrumentos do mercado monetário na aceção do artigo 2.º, n.º 1, alínea o), da Diretiva 2009/65/CE e os instrumentos a que se refere o artigo 3.º da Diretiva 2007/16/CE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/1d2b60c9-292d-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0001));
+2) «Instrumentos do mercado monetário», instrumentos do mercado monetário na aceção do artigo 2.º, n.º 1, alínea o), da Diretiva 2009/65/CE e os instrumentos a que se refere o artigo 3.º da Diretiva 2007/16/CE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/37da602e-b46c-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 3) «Valores mobiliários», valores mobiliários na aceção do artigo 2.º, n.º 1, alínea n), da Diretiva 2009/65/CE e os instrumentos a que se refere o artigo 2.º, n.º 1, da Diretiva 2007/16/CE;
 
