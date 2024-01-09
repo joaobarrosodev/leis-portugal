@@ -12,7 +12,7 @@ c) Encerra a pesca de camarão-ártico na divisão 3M quando seja atingido o nú
 
 d) Encerra a pesca dirigida ao cantarilho na divisão 3M entre as 24:00 UTC do dia em que se estime que as capturas acumuladas declaradas atingiram 50 % do TAC de cantarilho na divisão 3M, nos termos da notificação a que se refere o n.º 3, e o dia 1 de julho;
 
-e) Encerra a pesca dirigida ao cantarilho na divisão 3M às 24:00 UTC do dia em que se estime que as capturas acumuladas declaradas atingiram 100 % do TAC de cantarilho na divisão 3M, nos termos da notificação a que se refere o n.º 3;
+e) Encerra a pesca de cantarilho na divisão 3M às 24:00 UTC do dia em que se estime que as capturas acumuladas declaradas atingiram 100 % do TAC de cantarilho na divisão 3M, nos termos da notificação a que se refere o n.º 3;
 
 f) Notifica imediatamente a Comissão da data de encerramento a que se referem as alíneas a) a e);
 

@@ -28,6 +28,10 @@ j) Às especificações técnicas para as grelhas ou grades separadoras e bichan
 
 k) Às restrições geográficas ou temporais às atividades de pesca de fundo previstas no artigo 18.º;
 
-l) Às medidas de controlo do bacalhau na divisão 3M previstas no artigo 9.º-A.
+l) Às medidas de controlo do bacalhau na divisão 3M previstas no artigo 9.º-A;
+
+m) Às obrigações do Estado-Membro de pavilhão em relação aos planos de investigação a que se refere o artigo 4.º, n.º 2;
+
+n) Aos requisitos aplicáveis aos navios que participam na investigação a que se refere o artigo 4.º, n.^os^ 3, 4 e 5.
 
 3. As alterações nos termos do n.º 1 devem limitar-se estritamente à execução de alterações das MCE para o direito da União.

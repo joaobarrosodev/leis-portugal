@@ -28,6 +28,6 @@ b) Realizar investigações sobre os principais parâmetros biológicos e ecoló
 
 8. Os Estados-Membros devem apresentar os resultados dessa investigação à Comissão, para transmissão ao secretário executivo da NAFO.
 
-9. É proibido exercer a pesca dirigida ao tubarão-da-gronelândia (*Somniosus microcephalus*) na Área de Regulamentação.
+9. É proibido exercer a pesca dirigida ao tubarão-da-gronelândia (*Somniosus microcephalus*) e manter, transbordar ou desembarcar parte ou a totalidade de exemplares desta espécie na Área de Regulamentação.
 
 10. Os navios de pesca que arvoram o pavilhão de um Estado-Membro devem envidar todos os esforços razoáveis para reduzir ao mínimo as capturas ocasionais e a mortalidade dos tubarões-da-gronelândia e, se estes estiverem vivos, libertá-los de forma a causar-lhes o mínimo de danos.
