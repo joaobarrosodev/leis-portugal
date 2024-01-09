@@ -1,6 +1,8 @@
 ###### Artigo 6. — Ativos de cobertura elegíveis
 
-1. Os Estados-Membros exigem que as obrigações cobertas sejam a todo o momento garantidas por:
+1.
+
+Os Estados-Membros exigem que as obrigações cobertas sejam a todo o momento garantidas por:
 
 a) ativos que são elegíveis nos termos do artigo 129.º, n.º 1, do Regulamento (UE) n.º 575/2013, desde que a instituição de crédito emitente das obrigações cobertas cumpra os requisitos estabelecidos pelo artigo 129.º, n.^os^ 1-A a 3, desse regulamento;
 
@@ -8,7 +10,9 @@ b) ativos de cobertura de elevada qualidade que garantam que a instituição de 
 
 c) ativos sob a forma de empréstimos concedidos ou garantidos por empresas públicas, sob reserva do n.º 4 do presente artigo.
 
-2. O direito de crédito a que se refere o n.º 1, alínea b), deve cumprir os seguintes requisitos legais:
+2.
+
+O direito de crédito a que se refere o n.º 1, alínea b), deve cumprir os seguintes requisitos legais:
 
 a) o ativo representa um direito de crédito relativo a montantes que apresentam um valor mínimo determinável a todo o momento, legalmente admissível e executório, que não está sujeito a outras condições para além da condição de que o crédito se vença numa data futura e que esteja garantido por hipoteca, ónus, penhor ou outra garantia;
 
@@ -20,7 +24,9 @@ d) a hipoteca, ónus, penhor ou garantia sobre o direito de crédito permite à 
 
 Os Estados-Membros exigem que as instituições de crédito emitentes de obrigações cobertas avaliem a força executória dos direitos de crédito e a capacidade de realização dos ativos de garantia antes de os incluírem na garantia global.
 
-3. Os ativos de garantia a que se refere o n.º 1, alínea b), devem cumprir um dos requisitos que se seguem:
+3.
+
+Os ativos de garantia a que se refere o n.º 1, alínea b), devem cumprir um dos requisitos que se seguem:
 
 a) para os ativos de garantia físicos, existem normas de avaliação geralmente reconhecidas pelos peritos e que se adequam ao ativo de garantia físico em questão e existe um registo público que regista a propriedade e os créditos sobre esses ativos de garantia físicos; ou
 
@@ -30,13 +36,15 @@ Os ativos de garantia físicos a que se refere o primeiro parágrafo, alínea a)
 
 Sempre que, para efeitos do primeiro parágrafo, alínea a), do presente número, não exista registo público para um determinado ativo de garantia físico, os Estados-Membros podem prever uma forma alternativa de certificação da propriedade e dos direitos sobre esse ativo de garantia físico, na medida em que essa forma de certificação preveja uma proteção comparável à proteção assegurada por um registo público no sentido de que permite que terceiros interessados, nos termos do direito do Estado-Membro em causa, acedam a informações relativas à identificação dos ativos de garantia físicos onerados, à atribuição da propriedade, à documentação e atribuição de encargos e ao caráter executório dos direitos na garantia.
 
-4. Para efeitos do n.º 1, alínea c), as obrigações cobertas garantidas por empréstimos a empresas públicas ou garantidas por empresas públicas a título de ativos primários encontram-se sujeitas a um nível mínimo de 10% de garantia excedentária e a todas as seguintes condições:
+4.
+
+Para efeitos do n.º 1, alínea c), as obrigações cobertas garantidas por empréstimos a empresas públicas ou garantidas por empresas públicas a título de ativos primários encontram-se sujeitas a um nível mínimo de 10% de garantia excedentária e a todas as seguintes condições:
 
 a) as empresas públicas prestam serviços públicos essenciais com base numa licença, contrato de concessão ou outra forma de atribuição concedida por uma autoridade pública;
 
 b) as empresas públicas estão sujeitas a supervisão pública;
 
-c) as empresas públicas dispõem de poderes suficientes para gerar receitas que estão garantidos pelo facto de essas empresas públicas: i) disporem de flexibilidade suficiente para recolher e aumentar as taxas, os encargos e valores a receber pelo serviço prestado, a fim de assegurar a sua solidez financeira e solvabilidade, ii) receberem, com base em disposições legais, subvenções suficientes para assegurar a sua solidez financeira e solvabilidade em troca da prestação de serviços públicos essenciais, ou iii) terem celebrado um acordo de transferência de lucros e perdas com uma autoridade pública.
+c) as empresas públicas dispõem de poderes suficientes para gerar receitas que estão garantidos pelo facto de essas empresas públicas:
 
 i) disporem de flexibilidade suficiente para recolher e aumentar as taxas, os encargos e valores a receber pelo serviço prestado, a fim de assegurar a sua solidez financeira e solvabilidade,
 
@@ -44,7 +52,9 @@ ii) receberem, com base em disposições legais, subvenções suficientes para a
 
 iii) terem celebrado um acordo de transferência de lucros e perdas com uma autoridade pública.
 
-5. Os Estados-Membros estabelecem as regras relativas à metodologia e ao processo de avaliação dos ativos de garantia físicos que garantem ativos referidos no n.º 1, alíneas a) e b). Essas regras asseguram, pelo menos, o seguinte:
+5.
+
+Os Estados-Membros estabelecem as regras relativas à metodologia e ao processo de avaliação dos ativos de garantia físicos que garantem ativos referidos no n.º 1, alíneas a) e b). Essas regras asseguram, pelo menos, o seguinte:
 
 a) para cada ativo de garantia físico, a existência, no momento da inclusão do ativo de cobertura na garantia global, de uma avaliação corrente igual ou inferior ao valor de mercado ou ao valor do empréstimo hipotecário;
 

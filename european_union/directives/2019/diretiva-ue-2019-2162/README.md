@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-12-18 | Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho de 27 de novembro de 2019 |
+| 2024-01-09 | DIRETIVA (UE) 2023/2864 |

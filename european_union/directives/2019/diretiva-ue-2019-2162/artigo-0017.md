@@ -1,12 +1,14 @@
 ###### Artigo 17. — Condições para as estruturas de prazos de vencimento prorrogáveis
 
-1. Os Estados-Membros podem autorizar a emissão de obrigações cobertas com estruturas de prazos de vencimento prorrogáveis desde que a proteção dos investidores seja garantida pelo menos pelos seguintes elementos:
+1.
+
+Os Estados-Membros podem autorizar a emissão de obrigações cobertas com estruturas de prazos de vencimento prorrogáveis desde que a proteção dos investidores seja garantida pelo menos pelos seguintes elementos:
 
 a) o prazo de vencimento só pode ser prorrogado na condição de existirem fatores de desencadeamento objetivos especificados no direito nacional que não sejam deixados à discrição da instituição de crédito emitente das obrigações cobertas;
 
 b) os fatores de desencadeamento da prorrogação do prazo de vencimento são especificados nas cláusulas e condições contratuais aplicáveis à obrigação coberta;
 
-c) as informações fornecidas aos investidores sobre a estrutura de prazos de vencimento são suficientes para lhes permitir determinar o risco da obrigação coberta e incluem uma descrição detalhada: i) dos fatores de desencadeamento das prorrogações dos prazos de vencimento, ii) das consequências, para a prorrogação do prazo de vencimento, da insolvência ou resolução da instituição de crédito emitente das obrigações cobertas, iii) das funções das autoridades competentes designadas nos termos do artigo 18.º, n.º 2, e, se for caso disso, do administrador especial, no que respeita à prorrogação do prazo de vencimento;
+c) as informações fornecidas aos investidores sobre a estrutura de prazos de vencimento são suficientes para lhes permitir determinar o risco da obrigação coberta e incluem uma descrição detalhada:
 
 i) dos fatores de desencadeamento das prorrogações dos prazos de vencimento,
 
