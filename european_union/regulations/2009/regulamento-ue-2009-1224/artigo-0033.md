@@ -2,7 +2,9 @@
 
 1. Os Estados-Membros de pavilhão registam todos os dados pertinentes, nomeadamente os referidos nos artigos 14.º, 21.º, 23.º, 28.º e 62.º, relativos às possibilidades de pesca referidas no presente capítulo, expressos em termos de desembarques e, consoante o caso, de esforço de pesca, e conservam os originais desses dados durante três anos ou mais, de acordo com as regras nacionais.
 
-2. Sem prejuízo das regras específicas estabelecidas na legislação [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄**, os Estados-Membros de pavilhão notificam à Comissão ou ao organismo por ela designado, por via informática, antes do dia 15 de cada mês:
+2.
+
+Sem prejuízo das regras específicas estabelecidas na legislação [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄**, os Estados-Membros de pavilhão notificam à Comissão ou ao organismo por ela designado, por via informática, antes do dia 15 de cada mês:
 
 a) Os dados agregados referentes às quantidades de cada unidade populacional ou grupo de unidades populacionais sujeitas a TAC ou a quotas desembarcadas no mês anterior, incluindo, em rubrica separada, as de tamanho inferior ao tamanho mínimo de referência de conservação aplicável; e
 
@@ -14,7 +16,7 @@ b) Os dados agregados referentes ao esforço de pesca exercido durante o mês an
 
 5. Todas as capturas de uma população ou de um grupo de populações sujeitas a quotas e efectuadas por navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** são imputadas às quotas aplicáveis ao Estado-Membro de pavilhão para a população ou grupo de populações em causa, independentemente do local de desembarque.
 
-6. As capturas feitas no âmbito de investigações científicas que sejam comercializadas e vendidas, incluindo, se apropriado, as de tamanho inferior ao tamanho mínimo de referência de conservação aplicável, são imputadas à quota aplicável ao Estado-Membro de pavilhão se excederem 2 % das quotas em causa. O artigo 12.º, n.º 2, do Regulamento (CE) n.º 199/2008 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/338e026d-e472-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0003)) não se aplica às viagens de investigação científica em que essas capturas sejam feitas.
+6. As capturas feitas no âmbito de investigações científicas que sejam comercializadas e vendidas, incluindo, se apropriado, as de tamanho inferior ao tamanho mínimo de referência de conservação aplicável, são imputadas à quota aplicável ao Estado-Membro de pavilhão se excederem 2 % das quotas em causa. O artigo 12.º, n.º 2, do Regulamento (CE) n.º 199/2008 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/c37598cc-d5a8-11ee-b9d9-01aa75ed71a1.0001.02/DOC_1#E0003)) não se aplica às viagens de investigação científica em que essas capturas sejam feitas.
 
 7. Sem prejuízo do título XII, os Estados-Membros podem, até 30 de Junho de 2011, realizar projectos-piloto com a Comissão ou o organismo por ela designado sobre o acesso remoto em tempo real aos dados dos Estados-Membros registados e validados em conformidade com o presente regulamento. O formato e os procedimentos de acesso aos dados devem ser estudados e testados. Os Estados-Membros que tencionem desenvolver projectos-piloto informam do facto a Comissão antes de 1 de Janeiro de 2011. Após 1 de Janeiro de 2012, o Conselho pode decidir modos e frequências diferentes de transmissão dos dados pelos Estados-Membros à Comissão.
 

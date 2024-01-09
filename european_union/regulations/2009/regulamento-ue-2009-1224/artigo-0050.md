@@ -1,15 +1,17 @@
 ###### Artigo 50.º — Controlo das zonas de pesca restringida
 
-1. As actividades de pesca exercidas pelos navios de pesca quer [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** quer de países terceiros em zonas de pesca onde o Conselho tenha estabelecido uma zona de pesca restringida são controladas pelo centro de monitorização da pesca do Estado-Membro costeiro, que deve possuir um sistema de detecção e registo de entrada, trânsito e saída dos navios da zona de pesca restringida.
+1. As atividades de pesca exercidas em zonas de pesca restringida situadas nas águas da União são controladas pelo Estado-Membro costeiro. O Estado-Membro costeiro deve possuir um sistema de deteção e registo de entrada, trânsito e saída dos navios de pesca das zonas de pesca restringida sob a sua soberania ou jurisdição.
 
-2. Para além do disposto no n.º 1, o Conselho fixa uma data a partir da qual os navios de pesca devem ter a bordo um sistema operacional que advirta o capitão da entrada ou saída de zonas de pesca restringida.
+2. As atividades de pesca exercidas por navios de pesca da União em zonas de pesca restringida situadas em águas de países terceiros ou no alto-mar são controladas pelos Estados-Membros de pavilhão.
 
-3. A transmissão dos dados é efectuada pelo menos uma vez de 30 em 30 minutos quando o navio entra em zonas de pesca restringida.
+3.
 
-4. O trânsito por uma zona de pesca restringida é autorizado a todos os navios de pesca que não disponham de autorização para aí pescar, desde que:
+Os navios de captura da União e de países terceiros que não disponham de autorização para exercer atividades de pesca em zonas de pesca restringida apenas podem transitar por essas zonas, se:
 
-a) Todas as artes presentes a bordo estejam amarradas e arrumadas durante o trânsito; e
+a) Todas as artes de pesca a bordo estiverem amarradas e estivadas durante o trânsito;
 
-b) A velocidade durante o trânsito não seja inferior a 6 nós, excepto em caso de força maior ou de condições desfavoráveis. Nesses casos, o capitão informa imediatamente o centro de monitorização da pesca do Estado-Membro de pavilhão que, por sua vez, informa a autoridade competente do Estado-Membro costeiro.
+b) O trânsito for contínuo e expedito e a velocidade durante o trânsito não for inferior a seis nós, exceto em casos de força maior. Nesses casos, o capitão de um navio de captura da União informa imediatamente o centro de monitorização da pesca do Estado-Membro de pavilhão, que informa as autoridades competentes do Estado-Membro costeiro, e o capitão de um navio de captura de um país terceiro informa imediatamente as autoridades competentes do Estado-Membro costeiro; e
 
-5. As disposições do presente artigo são aplicáveis aos navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** e de países terceiros de comprimento de fora a fora igual ou superior a 12 metros.
+c) O dispositivo de monitorização dos navios a que se refere o artigo 9.º estiver em funcionamento.
+
+4. O n.º 3 só é aplicável enquanto estiver em vigor a restrição ou proibição pertinente de todas ou algumas atividades de pesca em zonas de pesca restringidas.

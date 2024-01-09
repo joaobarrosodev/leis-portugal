@@ -8,7 +8,9 @@
 
 4. Os Estados-Membros garantem que os operadores disponham de sistemas e procedimentos para identificar o operador que lhes tenha fornecido lotes de produtos da pesca e da aquicultura e a que esses produtos tenham sido fornecidos. Essa informação é disponibilizada às autoridades competentes, a seu pedido.
 
-5. Os requisitos mínimos de rotulagem e informações para cada lote de produtos da pesca e da aquicultura devem incluir, no mínimo, os seguintes elementos:
+5.
+
+Os requisitos mínimos de rotulagem e informações para cada lote de produtos da pesca e da aquicultura devem incluir, no mínimo, os seguintes elementos:
 
 a) Número de identificação de cada lote;
 
@@ -24,7 +26,7 @@ e-A) Caso as quantidades referidas na alínea e) incluam peixe de tamanho inferi
 
 f) Nome e endereço dos fornecedores;
 
-g) As informações aos consumidores previstas no artigo 35.º do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/338e026d-e472-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0004));
+g) As informações aos consumidores previstas no artigo 35.º do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/c37598cc-d5a8-11ee-b9d9-01aa75ed71a1.0001.02/DOC_1#E0004));
 
 [**►C1**](http://publications.europa.eu/resource/celex/32009R1224R%2803%29) 6. Os Estados-Membros garantem que as informações enumeradas no n.º 5, alínea g)**◄** se encontrem à disposição do consumidor na fase de venda a retalho.
 

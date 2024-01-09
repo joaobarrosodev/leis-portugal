@@ -2,6 +2,8 @@
 
 1. Os Estados-Membros garantem que a pesca recreativa seja praticada no seu território e nas águas [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de forma compatível com os objectivos e regras da Política Comum das Pescas.
 
+Os Estados-Membros costeiros podem utilizar um sistema eletrónico, referido no segundo parágrafo, desenvolvido a nível nacional ou da União. Se um ou mais Estados-Membros o solicitarem até 10 de maio de 2024, a Comissão desenvolve um tal sistema. Um Estado-Membro requerente aplica o sistema desenvolvido pela Comissão.
+
 2. É proibida a comercialização de capturas provenientes da pesca recreativa.
 
 3. Sem prejuízo do Regulamento (CE) n.º 199/2008, os Estados-Membros monitorizam, com base num plano de amostragem, as capturas de populações sujeitas a planos de recuperação efectuadas através da pesca recreativa praticada nas águas sob a sua soberania ou jurisdição por navios que arvorem o seu pavilhão e por navios de países terceiros. A pesca a partir de terra não é abrangida.

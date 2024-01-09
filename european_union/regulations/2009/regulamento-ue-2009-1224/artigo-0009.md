@@ -6,9 +6,13 @@
 
 3. Se o navio de pesca se encontrar em águas de outro Estado-Membro, o Estado-Membro de pavilhão disponibiliza os dados do sistema de monitorização dos navios relativos ao navio em causa, por transmissão automática, ao centro de monitorização da pesca dos Estados-Membros costeiros. Os dados do sistema de monitorização dos navios são igualmente disponibilizados, a pedido, ao Estado-Membro em cujos portos o navio de pesca é susceptível de desembarcar as suas capturas ou em cujas águas é susceptível de prosseguir as suas actividades de pesca.
 
+O sistema de monitorização dos navios permite ao centro de monitorização da pesca do Estado-Membro de pavilhão a que se refere o artigo 9.º-A requerer informações sobre a posição do navio de pesca através de uma ligação por satélite ou, se possível, qualquer outra rede. Caso o dispositivo referido no presente número não esteja ao alcance de uma rede, os dados de posição do navio são registados durante o período em causa e são transmitidos automaticamente logo que o navio se encontre ao alcance dessa rede. A ligação à rede é restabelecida o mais tardar antes de entrar num porto ou local de desembarque.
+
 4. Se o navio de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da Uniãò**◄** operar em águas de um país terceiro ou em zonas do alto mar onde os recursos haliêuticos são geridos por uma organização internacional e se o acordo com esse país terceiro ou as regras aplicáveis dessa organização internacional assim o estabelecerem, os referidos dados são igualmente disponibilizados a esse país ou organização.
 
-5. Os Estados-Membros podem isentar os navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de comprimento de fora a fora inferior a 15 metros que arvorem o seu pavilhão do requisito de estarem equipados com de um sistema de localização por satélite se:
+5.
+
+Os Estados-Membros podem isentar os navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de comprimento de fora a fora inferior a 15 metros que arvorem o seu pavilhão do requisito de estarem equipados com de um sistema de localização por satélite se:
 
 a) Operarem exclusivamente em águas territoriais do Estado-Membro de pavilhão; ou
 
