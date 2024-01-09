@@ -1,0 +1,3 @@
+###### Artigo 54.º-A — Anexos e documentos
+
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 54.º-B que alterem o anexo I, o anexo II, incluindo o respetivo apêndice, e o anexo IV, e que completem o presente regulamento mediante a adoção e a atualização de um modelo do documento a que se refere o artigo 14.º, n.º 1, alínea b), subalínea ii), para ter em conta a evolução internacional dos regimes de documentação das capturas, a evolução científica e o progresso técnico, incluindo adaptações para efeitos da execução do sistema CATCH. A Comissão fica igualmente habilitada a adotar atos delegados nos termos do artigo 54.º-B que alterem anualmente o anexo I com base nas informações recolhidas no âmbito dos capítulos II, III, IV, V, VIII, X e XII.

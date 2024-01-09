@@ -32,7 +32,7 @@ b) exercidas por navios de pesca em zonas ou relativamente a unidades populacion
 
 7. Por «autorização de pesca» entende-se o direito de exercer actividades de pesca durante um período determinado, numa dada zona ou para uma pescaria específica.
 
-8. Por «produtos da pesca» entendem-se quaisquer produtos classificáveis no capítulo 03 e nas posições pautais 1604 e 1605 da Nomenclatura Combinada estabelecida pelo Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de Julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum ([^1^](http://publications.europa.eu/resource/cellar/237cf5f9-3e6e-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0001)), com excepção dos produtos indicados no anexo I do presente regulamento.
+8. Por «produtos da pesca» entendem-se quaisquer produtos classificáveis no capítulo 03 e nas posições pautais 1604 e 1605 da Nomenclatura Combinada estabelecida pelo Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de Julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum ([^1^](http://publications.europa.eu/resource/cellar/2f3a19d4-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0001)), com excepção dos produtos indicados no anexo I do presente regulamento.
 
 9. Por «medidas de conservação e de gestão» entendem-se as medidas destinadas a preservar e a gerir uma ou várias espécies de recursos marinhos vivos, adoptadas e em vigor, em consonância com as regras pertinentes do direito internacional e/ou do direito comunitário.
 

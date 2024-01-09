@@ -164,7 +164,11 @@
 
 [Artigo 53.º](artigo-0053.md)
 
-[Artigo 54.º](artigo-0054.md)
+[Artigo 54.º — Procedimento de comité](artigo-0054.md)
+
+[Artigo 54.º-A — Anexos e documentos](artigo-0054-a.md)
+
+[Artigo 54.º-B — Exercício da delegação](artigo-0054-b.md)
 
 [Artigo 55.º](artigo-0055.md)
 
@@ -195,3 +199,9 @@
 ## Notas
 
 > () JO L 256 de 7.9.1987, p. 1.
+
+> ([^1^](http://publications.europa.eu/resource/cellar/2f3a19d4-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
+
+> ([^2^](http://publications.europa.eu/resource/cellar/2f3a19d4-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+
+> ([^3^](http://publications.europa.eu/resource/cellar/2f3a19d4-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 123 de 12.5.2016, p. 1.

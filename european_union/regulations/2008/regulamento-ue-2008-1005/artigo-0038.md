@@ -20,4 +20,8 @@ Aos países terceiros não cooperantes são aplicáveis as seguintes medidas:
 
 8. A Comissão propõe a denúncia de qualquer acordo de pesca bilateral ou Acordo de Parceria no domínio das Pescas com esses países que preveja a caducidade do acordo em caso de incumprimento de compromissos por eles assumidos no tocante ao combate à pesca INN;
 
-9. A Comissão não enceta negociações a fim de celebrar um acordo de pesca bilateral ou acordo de parceria no domínio das pescas com esses países.
+9. A Comissão não enceta negociações a fim de celebrar um acordo de pesca bilateral ou acordo de parceria no domínio das pescas com esses países;
+
+10. É proibida a propriedade, incluindo na qualidade de beneficiário efetivo na aceção do artigo 3.º, ponto 6, da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/2f3a19d4-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0002)), a exploração ou a gestão, por operadores da União, de navios de pesca que arvorem o pavilhão desses países. Os proprietários de navios de pesca da União que arvoram o pavilhão desses países, incluindo os beneficiários efetivos, devem solicitar que esses navios sejam retirados do registo desses países no prazo de dois meses a contar da publicação da lista de países terceiros não cooperantes, nos termos do artigo 33.º do presente regulamento. Caso esse pedido não possa ser apresentado diretamente pelos proprietários, incluindo os beneficiários efetivos, estes devem mandatar uma pessoa singular ou coletiva pertinente habilitada a atuar em seu nome para solicitar essa remoção no prazo previsto;
+
+11. É proibido o acesso aos serviços portuários e a realização de operações de desembarque ou transbordo nos portos da União por navios de pesca que arvoram o pavilhão desses países.
