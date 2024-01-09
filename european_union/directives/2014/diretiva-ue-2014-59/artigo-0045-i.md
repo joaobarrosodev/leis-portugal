@@ -1,6 +1,8 @@
 ###### Artigo 45.º-I — Reporte de supervisão e divulgação pública do requisito
 
-1. As entidades referidas no artigo 1.º, n.º 1, sujeitas ao requisito referido no artigo 45.º, n.º 1, reportam às suas autoridades competentes e autoridades de resolução as seguintes informações:
+1.
+
+As entidades referidas no artigo 1.º, n.º 1, sujeitas ao requisito referido no artigo 45.º, n.º 1, reportam às suas autoridades competentes e autoridades de resolução as seguintes informações:
 
 a) Os montantes dos fundos próprios que, se aplicável, preenchem as condições estabelecidas no artigo 45.º-F, n.º 2, alínea b), da presente diretiva, e os montantes dos passivos elegíveis, e a expressão desses montantes em conformidade com o artigo 45.º, n.º 2, da presente diretiva, após as deduções aplicáveis efetuadas em conformidade com os artigos 72.º-E a 72.º-J do Regulamento (UE) n.º 575/2013;
 
@@ -16,13 +18,25 @@ iii) se se regem pelo direito de um país terceiro e, se for esse o caso, que pa
 
 A obrigação de reportar os montantes de outros passivos incluídos no âmbito da recapitalização interna a que se refere o primeiro parágrafo, alínea b), do presente número não se aplica a entidades que na data de reporte dessa informação detenham montantes de fundos próprios e passivos elegíveis correspondentes a pelo menos 150 % do requisito a que se refere o artigo 45.º, n.º 1, calculados nos termos do primeiro parágrafo, alínea a), do presente número.
 
-2. As entidades referidas no n.º 1 reportam:
+2.
+
+As entidades referidas no n.º 1 reportam:
 
 a) Pelo menos semestralmente, as informações referidas no n.º 1, alínea a), e
 
 b) Pelo menos anualmente, as informações referidas no n.º 1, alíneas b) e c).
 
 Contudo, a pedido da autoridade competente ou da autoridade de resolução, as entidades referidas no n.º 1 reportam as informações referidas no n.º 1 mais frequentemente.
+
+3.
+
+As entidades referidas no n.º 1 divulgam publicamente as seguintes informações, pelo menos anualmente:
+
+a) Os montantes dos fundos próprios que, se aplicável, preenchem as condições estabelecidas no artigo 45.º-F, n.º 2, alínea b), e dos passivos elegíveis;
+
+b) A composição dos elementos referidos na alínea a), incluindo o seu perfil de vencimento e a sua posição de prioridade nos processos normais de insolvência.
+
+c) O requisito aplicável a que se refere o artigo 45.º-E ou o artigo 45.º-F expresso em conformidade com o artigo 45.º, n.º 2.
 
 4. Os n.^os^ 1 e 3 do presente artigo não se aplicam a entidades cujo plano de resolução preveja a liquidação da entidade ao abrigo de processos normais de insolvência.
 
