@@ -1,3 +1,5 @@
 ###### Artigo 18.º — Apoio Administrativo
 
-O Serviço de Apoio da respectiva Secção Regional assegura o apoio administrativo ao representante do Ministério Público junto desta.
+(Revogado.)
+
+> Revogado pelo/a [Resolução n.º 3/2023-PG](https://diariodarepublica.pt/dr/detalhe/resolucao/3-2024-836161933), publicado em 2024-01-08.

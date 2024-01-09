@@ -1,3 +1,5 @@
 ###### Artigo 43.º — Processo Autónomo de Multa
 
-Nos processos autónomos de multa, previamente à decisão o juiz ouve o responsável pela infracção, a quem são notificados os factos, a sua qualificação jurídica e respectivo regime legal, devendo, ainda, ser indicada a possibilidade de poder ser posto termo ao procedimento, através do pagamento voluntário da multa, pelo mínimo legal.
+(Revogado.)
+
+> Revogado pelo/a [Resolução n.º 3/2023-PG](https://diariodarepublica.pt/dr/detalhe/resolucao/3-2024-836161933), publicado em 2024-01-08.

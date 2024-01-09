@@ -1,7 +1,5 @@
 ###### Artigo 26.º — Conclusão e Publicação
 
-1 - O texto final do relatório e parecer é rubricado pelo relator, em todas as folhas, e assinado por todos os membros do colectivo e pelo Ministério Público.
+(Revogado.)
 
-2 - O parecer sobre a Conta da Região, uma vez aprovado, é entregue à Assembleia Legislativa da Região Autónoma.
-
-3 - Posteriormente, o parecer deverá ser enviado para publicação na 2.ª série do Diário da República e na 2.ª série do Jornal Oficial da respectiva Região Autónoma.
+> Revogado pelo/a [Resolução n.º 3/2023-PG](https://diariodarepublica.pt/dr/detalhe/resolucao/3-2024-836161933), publicado em 2024-01-08.

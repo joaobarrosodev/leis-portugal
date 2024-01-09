@@ -1,5 +1,5 @@
 ###### Artigo 36.º — Projecto de Relatório
 
-1 - O juiz fixa o texto dos projectos de relatório a apresentar em sessão.
+(Revogado.)
 
-2 - Sempre que possível, as respostas dadas em contraditório constam de anexo ao relatório.
+> Revogado pelo/a [Resolução n.º 3/2023-PG](https://diariodarepublica.pt/dr/detalhe/resolucao/3-2024-836161933), publicado em 2024-01-08.

@@ -1,11 +1,5 @@
 ###### Artigo 3.º — Sessões
 
-As Secções Regionais reúnem em:
+(Revogado.)
 
-a) Colectivo especial para aprovação do relatório e parecer sobre as contas da respectiva Região Autónoma e da correspondente Assembleia Legislativa;
-
-b) Sessão ordinária semanal ou sessão extraordinária;
-
-c) Sessão diária de visto;
-
-d) Audiência de discussão e julgamento nos processos de efectivação de responsabilidade financeira.
+> Revogado pelo/a [Resolução n.º 3/2023-PG](https://diariodarepublica.pt/dr/detalhe/resolucao/3-2024-836161933), publicado em 2024-01-08.

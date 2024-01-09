@@ -1,15 +1,5 @@
 ###### Artigo 13.º — Competência Regulamentar e de Programação
 
-1 - Em matéria regulamentar, compete ao juiz:
+(Revogado.)
 
-a) Emitir instruções e despachos regulamentares;
-
-b) Elaborar os projectos de regulamento interno e das suas alterações.
-
-2 - Em matéria de programação, compete ao juiz:
-
-a) Elaborar os projectos dos planos trienal e anual de fiscalização;
-
-b) Elaborar os projectos de relatório anual de actividades;
-
-c) Velar pela boa execução do programa anual de controlo.
+> Revogado pelo/a [Resolução n.º 3/2023-PG](https://diariodarepublica.pt/dr/detalhe/resolucao/3-2024-836161933), publicado em 2024-01-08.

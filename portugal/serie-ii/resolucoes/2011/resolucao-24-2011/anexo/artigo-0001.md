@@ -1,5 +1,5 @@
 ###### Artigo 1.º — Âmbito
 
-1 - O presente Regulamento Interno rege o funcionamento das Secções Regionais dos Açores e da Madeira do Tribunal de Contas em tudo o que não estiver previsto na lei e no Regulamento Geral do Tribunal de Contas.
+(Revogado.)
 
-2 - Ao funcionamento das Secções Regionais aplicam-se, subsidiariamente, os regulamentos das Secções especializadas do Tribunal de Contas.
+> Revogado pelo/a [Resolução n.º 3/2023-PG](https://diariodarepublica.pt/dr/detalhe/resolucao/3-2024-836161933), publicado em 2024-01-08.

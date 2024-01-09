@@ -1,5 +1,5 @@
 ###### Artigo 28.º — Instrução dos Processos
 
-1 - A organização dos processos para efeitos do exercício da actividade de fiscalização prévia rege-se pela Lei de Organização e Processo do Tribunal de Contas e demais legislação aplicável, bem como pelas instruções aprovadas pelo Tribunal de Contas.
+(Revogado.)
 
-2 - O auditor-chefe da respectiva unidade de apoio técnico-operativo pode promover a devolução dos processos de fiscalização prévia aos serviços ou organismos para qualquer diligência instrutória, suspendendo-se o prazo do visto tácito.
+> Revogado pelo/a [Resolução n.º 3/2023-PG](https://diariodarepublica.pt/dr/detalhe/resolucao/3-2024-836161933), publicado em 2024-01-08.
