@@ -14,7 +14,7 @@ d) O formato comum para a comunicação de informações regulamentares pelos me
 
 e) A classificação comum das informações regulamentares pelos mecanismos a que se refere o artigo 21.º, n.º 2 e a lista comum de tipos de informações regulamentares.
 
-2. Na elaboração dos projetos de normas técnicas de regulamentação, a ESMA deve ter em conta os requisitos técnicos relativos ao sistema de interconexão dos registos de empresas estabelecido pela Diretiva 2012/17/UE do Parlamento Europeu e do Conselho, de 13 de junho de 2012 ([^16^](http://publications.europa.eu/resource/cellar/5a7e9324-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_1#E0016)).
+2. Na elaboração dos projetos de normas técnicas de regulamentação, a ESMA deve ter em conta os requisitos técnicos relativos ao sistema de interconexão dos registos de empresas estabelecido pela Diretiva 2012/17/UE do Parlamento Europeu e do Conselho, de 13 de junho de 2012 ([^16^](http://publications.europa.eu/resource/cellar/aa467f94-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0016)).
 
 A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 27 de novembro de 2015.
 

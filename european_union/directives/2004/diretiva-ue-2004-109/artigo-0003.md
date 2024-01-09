@@ -20,7 +20,7 @@ i) Fixar limiares de notificação adicionais ou mais baixos do que os previstos
 
 ii) Aplicar requisitos mais rigorosos do que os previstos no artigo 12.º; ou
 
-iii) Aplicar disposições legais, regulamentares ou administrativas aprovadas relativamente a ofertas públicas de aquisição, operações de fusão e outras operações que afetem a propriedade ou o controlo das sociedades sujeitas à supervisão das autoridades designadas pelos Estados-Membros nos termos do artigo 4.º da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa às ofertas públicas de aquisição ([^7^](http://publications.europa.eu/resource/cellar/5a7e9324-91c6-11ed-b508-01aa75ed71a1.0019.03/DOC_1#E0007)).
+iii) Aplicar disposições legais, regulamentares ou administrativas aprovadas relativamente a ofertas públicas de aquisição, operações de fusão e outras operações que afetem a propriedade ou o controlo das sociedades sujeitas à supervisão das autoridades designadas pelos Estados-Membros nos termos do artigo 4.º da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa às ofertas públicas de aquisição ([^7^](http://publications.europa.eu/resource/cellar/aa467f94-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0007)).
 
 2.
 
