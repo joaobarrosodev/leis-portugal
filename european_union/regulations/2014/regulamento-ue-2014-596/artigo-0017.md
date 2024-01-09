@@ -2,7 +2,7 @@
 
 1. Um emitente informa o público, o mais rapidamente possível, da informação privilegiada que diga diretamente respeito a esse emitente.
 
-O emitente assegura que a informação privilegiada é divulgada ao público de forma a permitir um acesso rápido e uma avaliação completa, correta e oportuna da informação pelo público e, se for caso disso, no mecanismo oficialmente nomeado, referido no artigo 21.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/1e681b82-3ef9-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0009)). O emitente não deve combinar a divulgação de informação privilegiada ao público com a promoção das suas atividades. O emitente publica e mantém no seu sítio *web* durante um período de, pelo menos, cinco anos, todas as informações privilegiadas que devem ser tornadas públicas.
+O emitente assegura que a informação privilegiada é divulgada ao público de forma a permitir um acesso rápido e uma avaliação completa, correta e oportuna da informação pelo público e, se for caso disso, no mecanismo oficialmente nomeado, referido no artigo 21.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/0b641913-b465-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0009)). O emitente não deve combinar a divulgação de informação privilegiada ao público com a promoção das suas atividades. O emitente publica e mantém no seu sítio *web* durante um período de, pelo menos, cinco anos, todas as informações privilegiadas que devem ser tornadas públicas.
 
 [**►C1**](http://publications.europa.eu/resource/celex/32014R0596R%2801%29) O presente artigo aplica-se aos emitentes que solicitaram ou aprovaram a admissão dos seus instrumentos financeiros**◄** à negociação num mercado regulamentado de um Estado-Membro ou, caso se trate de instrumentos negociados exclusivamente num MTF ou OTF [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29), aos emitentes que aprovaram a negociação dos seus instrumentos financeiros num MTF ou num OTF, ou que solicitaram a admissão dos seus instrumentos financeiros à negociação num MTF num Estado-Membro.**◄**
 
@@ -46,7 +46,7 @@ d) A autoridade competente especificada ao abrigo do n.º 3 consentiu no diferim
 
 Para efeitos das alíneas a) a d) do n.º 5, o emitente deve notificar a autoridade competente, especificada ao abrigo do n.º 3, da sua intenção de diferir a divulgação da informação privilegiada e deve facultar elementos que demonstrem a verificação das condições previstas nas alíneas a), b) e c) do n.º 5. A autoridade competente, especificada ao abrigo do n.º 3, deve consultar, consoante o caso, o banco central nacional, a autoridade macroprudencial, se existir, ou, em alternativa, as seguintes autoridades:
 
-a) Se o emitente for uma instituição de crédito ou uma empresa de investimento, a autoridade designada nos termos do artigo 133.º, n.º 1, da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/1e681b82-3ef9-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0010));
+a) Se o emitente for uma instituição de crédito ou uma empresa de investimento, a autoridade designada nos termos do artigo 133.º, n.º 1, da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/0b641913-b465-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0010));
 
 b) Nos restantes casos, qualquer outra autoridade nacional responsável pela supervisão do emitente.
 

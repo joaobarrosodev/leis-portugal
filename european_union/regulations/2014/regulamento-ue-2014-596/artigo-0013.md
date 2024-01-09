@@ -52,7 +52,7 @@ As práticas de mercado aceites a que se refere o primeiro parágrafo do present
 
 Sem prejuízo das práticas de mercado aceites estabelecidas nos termos dos n.º ^s^ 1 a 11 do presente artigo, um emitente de instrumentos financeiros admitidos à negociação num mercado de PME em crescimento pode celebrar um contrato de liquidez para as suas ações, desde que sejam satisfeitas todas as seguintes condições:
 
-a) os termos e as condições do contrato de liquidez cumprem os critérios estabelecidos no n.º 2 do presente artigo e no Regulamento Delegado (UE) 2016/908 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/1e681b82-3ef9-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0008));
+a) os termos e as condições do contrato de liquidez cumprem os critérios estabelecidos no n.º 2 do presente artigo e no Regulamento Delegado (UE) 2016/908 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/0b641913-b465-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0008));
 
 b) o contrato de liquidez é elaborado de acordo com o modelo da União referido no n.º 13 do presente artigo;
 
