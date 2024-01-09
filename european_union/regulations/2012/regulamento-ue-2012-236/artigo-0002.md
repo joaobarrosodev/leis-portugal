@@ -42,7 +42,7 @@ i) «Estado-Membro de origem»:
 
 i) em relação a uma empresa de investimento, na aceção do artigo 4.º, n.º 1, ponto 1, da Diretiva 2004/39/CE, ou a um mercado regulamentado, na aceção do artigo 4.º, n.º 1, ponto 14, da Diretiva 2004/39/CE, o Estado-Membro de origem na aceção do artigo 4.º, n.º 1, ponto 20, da Diretiva 2004/39/CE,
 
-ii) em relação a uma instituição de crédito, o Estado-Membro de origem na aceção do artigo 4.º, ponto 7, da Diretiva 2006/48/CE do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativa ao acesso à atividade das instituições de crédito e ao seu exercício ([^1^](http://publications.europa.eu/resource/cellar/96337e53-8918-11ec-8c40-01aa75ed71a1.0021.02/DOC_1#E0001)),
+ii) em relação a uma instituição de crédito, o Estado-Membro de origem na aceção do artigo 4.º, ponto 7, da Diretiva 2006/48/CE do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativa ao acesso à atividade das instituições de crédito e ao seu exercício ([^1^](http://publications.europa.eu/resource/cellar/a310a483-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0001)),
 
 iii) em relação a pessoas coletivas não referidas nas subalíneas i) e ii), o Estado-Membro em que está situada a sede estatutária ou, na falta de sede estatutária, o Estado-Membro em que está situada a sede,
 
@@ -58,7 +58,7 @@ iii) relativamente à dívida soberana de vários Estados-Membros que ajam por i
 
 iv) relativamente à dívida soberana de uma instituição financeira internacional constituída por dois ou mais Estados-Membros, cuja finalidade seja a mobilização de recursos financeiros e a prestação de assistência financeira aos respetivos membros que tenham problemas graves de financiamento ou estejam ameaçados por tais problemas, a autoridade competente da jurisdição na qual está estabelecida a instituição financeira internacional,
 
-v) relativamente a um instrumento financeiro distinto dos referidos nas subalíneas i) a iv), a autoridade competente para esse instrumento financeiro nos termos do artigo 2.º, ponto 7, do Regulamento (CE) n.º 1287/2006 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/96337e53-8918-11ec-8c40-01aa75ed71a1.0021.02/DOC_1#E0002)) e determinada nos termos do capítulo III desse regulamento,
+v) relativamente a um instrumento financeiro distinto dos referidos nas subalíneas i) a iv), a autoridade competente para esse instrumento financeiro nos termos do artigo 2.º, ponto 7, do Regulamento (CE) n.º 1287/2006 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/a310a483-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0002)) e determinada nos termos do capítulo III desse regulamento,
 
 vi) relativamente a um instrumento financeiro não abrangido pelas subalíneas i) a v), a autoridade competente do Estado-Membro no qual o instrumento financeiro foi admitido pela primeira vez à negociação numa plataforma de negociação,
 
