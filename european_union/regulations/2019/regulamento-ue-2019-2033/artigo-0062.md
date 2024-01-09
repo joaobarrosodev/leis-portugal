@@ -8,7 +8,7 @@ O Regulamento (UE) n.º 575/2013 é alterado do seguinte modo:
 
 2) Ao artigo 2.º, é aditado o seguinte parágrafo:
 
-«5. Ao darem execução ao disposto no artigo 1.º, n.^os^ 2 e 5, do Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho ([^*3^](http://publications.europa.eu/resource/cellar/d15524e9-ac0a-11ea-bb7a-01aa75ed71a1.0020.03/DOC_6#E0014)), as autoridades competentes na aceção do artigo 3.º, n.º 1, ponto 5, da Diretiva (UE) 2019/2034 do Parlamento Europeu e do Conselho ([^*4^](http://publications.europa.eu/resource/cellar/d15524e9-ac0a-11ea-bb7a-01aa75ed71a1.0020.03/DOC_6#E0015)) tratam as empresas de investimento como se fossem «instituições» nos termos do presente regulamento.
+«5. Ao darem execução ao disposto no artigo 1.º, n.^os^ 2 e 5, do Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho ([^*3^](http://publications.europa.eu/resource/cellar/043303c6-b9e7-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0015)), as autoridades competentes na aceção do artigo 3.º, n.º 1, ponto 5, da Diretiva (UE) 2019/2034 do Parlamento Europeu e do Conselho ([^*4^](http://publications.europa.eu/resource/cellar/043303c6-b9e7-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0016)) tratam as empresas de investimento como se fossem «instituições» nos termos do presente regulamento.
 
 3) O artigo 4.º, n.º 1, é alterado do seguinte modo:
 
@@ -18,7 +18,7 @@ a) O ponto 1 passa a ter a seguinte redação:
 
 a) Aceitar do público depósitos ou outros fundos reembolsáveis e conceder crédito por conta própria;
 
-b) Exercer qualquer das atividades referidas no anexo I, secção A, pontos 3) e 6), da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^*5^](http://publications.europa.eu/resource/cellar/d15524e9-ac0a-11ea-bb7a-01aa75ed71a1.0020.03/DOC_6#E0016)), caso se verifique uma das seguintes condições, não sendo a empresa um operador em mercadorias e licenças de emissão, nem um organismo de investimento coletivo ou uma empresa de seguros:
+b) Exercer qualquer das atividades referidas no anexo I, secção A, pontos 3) e 6), da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^*5^](http://publications.europa.eu/resource/cellar/043303c6-b9e7-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0017)), caso se verifique uma das seguintes condições, não sendo a empresa um operador em mercadorias e licenças de emissão, nem um organismo de investimento coletivo ou uma empresa de seguros:
 
 i) o valor total dos ativos consolidados da empresa é igual ou superior a 30 mil milhões de EUR;
 
@@ -38,7 +38,7 @@ d) É suprimido o ponto 4;
 
 e) O ponto 26 passa a ter a seguinte redação:
 
-«26) “Instituição financeira”: uma empresa que não seja uma instituição nem uma sociedade gestora de participações no setor puramente industrial, cuja atividade principal seja a aquisição de participações ou o exercício de uma ou mais das atividades enumeradas no anexo I, pontos 2 a 12 e 15, da Diretiva 2013/36/UE, incluindo uma empresa de investimento, uma companhia financeira, uma companhia financeira mista, uma companhia financeira de investimento, uma instituição de pagamento, na aceção da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^*6^](http://publications.europa.eu/resource/cellar/d15524e9-ac0a-11ea-bb7a-01aa75ed71a1.0020.03/DOC_6#E0017)), e uma sociedade de gestão de ativos, mas com exclusão das sociedades gestoras de participações no setor dos seguros e das sociedades gestoras de participações de seguros mistas, na aceção do artigo 212.º, n.º 1, alíneas f) e g), da Diretiva 2009/138/CE;
+«26) “Instituição financeira”: uma empresa que não seja uma instituição nem uma sociedade gestora de participações no setor puramente industrial, cuja atividade principal seja a aquisição de participações ou o exercício de uma ou mais das atividades enumeradas no anexo I, pontos 2 a 12 e 15, da Diretiva 2013/36/UE, incluindo uma empresa de investimento, uma companhia financeira, uma companhia financeira mista, uma companhia financeira de investimento, uma instituição de pagamento, na aceção da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^*6^](http://publications.europa.eu/resource/cellar/043303c6-b9e7-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0018)), e uma sociedade de gestão de ativos, mas com exclusão das sociedades gestoras de participações no setor dos seguros e das sociedades gestoras de participações de seguros mistas, na aceção do artigo 212.º, n.º 1, alíneas f) e g), da Diretiva 2009/138/CE;
 
 f) O ponto 29‐A passa a ter a seguinte redação:
 
@@ -76,7 +76,7 @@ As seguintes instituições podem não cumprir o disposto no artigo 413.º, n.º
 
 a) As instituições que estejam também autorizadas nos termos do artigo 14.º do Regulamento (UE) n.º 648/2012;
 
-b) As instituições que estejam também autorizadas nos termos do artigo 16.º e do artigo 54.º, n.º 2, alínea a), do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^*7^](http://publications.europa.eu/resource/cellar/d15524e9-ac0a-11ea-bb7a-01aa75ed71a1.0020.03/DOC_6#E0018)), desde que não efetuem alterações significativas dos prazos de vencimento; e
+b) As instituições que estejam também autorizadas nos termos do artigo 16.º e do artigo 54.º, n.º 2, alínea a), do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^*7^](http://publications.europa.eu/resource/cellar/043303c6-b9e7-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0019)), desde que não efetuem alterações significativas dos prazos de vencimento; e
 
 c) As instituições que sejam designadas nos termos do artigo 54.º, n.º 2, alínea b), do Regulamento (UE) n.º 909/2014, desde que:
 
@@ -298,7 +298,7 @@ b) A alínea e) passa a ter a seguinte redação:
 
 a) O n.º 1 passa a ter a seguinte redação:
 
-«Até 26 de junho de 2021, as disposições relativas aos grandes riscos estabelecidas nos artigos 387.º a 403.º do presente regulamento não se aplicam às empresas de investimento cuja atividade principal consista exclusivamente na prestação de serviços ou atividades de investimento relacionados com os instrumentos financeiros indicados no anexo I, secção C, pontos 5), 6), 7), 9), 10) e 11), da Diretiva 2014/65/UE, e aos quais a Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^*8^](http://publications.europa.eu/resource/cellar/d15524e9-ac0a-11ea-bb7a-01aa75ed71a1.0020.03/DOC_6#E0019)) não se aplicava em 31 de dezembro de 2006.
+«Até 26 de junho de 2021, as disposições relativas aos grandes riscos estabelecidas nos artigos 387.º a 403.º do presente regulamento não se aplicam às empresas de investimento cuja atividade principal consista exclusivamente na prestação de serviços ou atividades de investimento relacionados com os instrumentos financeiros indicados no anexo I, secção C, pontos 5), 6), 7), 9), 10) e 11), da Diretiva 2014/65/UE, e aos quais a Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^*8^](http://publications.europa.eu/resource/cellar/043303c6-b9e7-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0020)) não se aplicava em 31 de dezembro de 2006.
 
 b) É suprimido o n.º 2;
 

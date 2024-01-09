@@ -37,7 +37,7 @@ a) Especificar os métodos de cálculo dos fatores K previstos na parte III, tí
 
 b) Especificar a noção de contas segregadas para efeitos do presente regulamento, no que se refere às condições que asseguram a proteção dos fundos de clientes em caso de incumprimento de uma empresa de investimento;
 
-c) Especificar os ajustamentos dos coeficientes aplicáveis a K‐DTF a que se refere o quadro 1 do n.º 2, do presente artigo, caso, em situação de tensão no mercado, tal como referido no Regulamento Delegado (UE) 2017/578 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/d15524e9-ac0a-11ea-bb7a-01aa75ed71a1.0020.03/DOC_6#E0009)), os requisitos associados a K‐DTF se afigurem demasiado restritivos e prejudiciais para a estabilidade financeira.
+c) Especificar os ajustamentos dos coeficientes aplicáveis a K‐DTF a que se refere o quadro 1 do n.º 2, do presente artigo, caso, em situação de tensão no mercado, tal como referido no Regulamento Delegado (UE) 2017/578 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/043303c6-b9e7-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0009)), os requisitos associados a K‐DTF se afigurem demasiado restritivos e prejudiciais para a estabilidade financeira.
 
 A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 26 de dezembro de 2020.
 

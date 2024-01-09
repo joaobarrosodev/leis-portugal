@@ -26,4 +26,4 @@ d) Informação que indique se a empresa de investimento beneficia da derrogaç�
 
 Para efeitos do primeiro parágrafo, alínea d), as empresas de investimento que beneficiem de tal derrogação indicam se essa derrogação foi concedida com base na alínea a) ou na alínea b) do artigo 32.º, n.º 4, da Diretiva (UE) 2019/2034, ou em ambas. Indicam também os princípios de remuneração aos quais aplicam a derrogação ou derrogações, o número de membros do pessoal que beneficiam da derrogação ou derrogações e a respetiva remuneração total, dividida em remuneração fixa e variável.
 
-O presente artigo aplica‐se sem prejuízo do disposto no Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/d15524e9-ac0a-11ea-bb7a-01aa75ed71a1.0020.03/DOC_6#E0011)).
+O presente artigo aplica‐se sem prejuízo do disposto no Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/043303c6-b9e7-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0012)).

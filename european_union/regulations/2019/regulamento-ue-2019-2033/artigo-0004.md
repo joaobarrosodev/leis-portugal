@@ -8,7 +8,7 @@ Para efeitos do presente regulamento, aplicam‐se as seguintes definições:
 
 2) «Sociedade de gestão de ativos»: uma sociedade de gestão de ativos na aceção do artigo 4.º, n.º 1, ponto 19, do Regulamento (UE) n.º 575/2013;
 
-3) «Membro compensador»: uma empresa estabelecida num Estado‐Membro que corresponde à definição do artigo 2.º, ponto 14, do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/d15524e9-ac0a-11ea-bb7a-01aa75ed71a1.0020.03/DOC_6#E0001));
+3) «Membro compensador»: uma empresa estabelecida num Estado‐Membro que corresponde à definição do artigo 2.º, ponto 14, do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/043303c6-b9e7-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 4) «Cliente»: um cliente na aceção do artigo 4.º, n.º 1, ponto 9, da Diretiva 2014/65/UE; exceto para efeitos da parte IV do presente regulamento, entende‐se por «cliente» qualquer contraparte da empresa de investimento;
 
@@ -30,7 +30,7 @@ Para efeitos do presente regulamento, aplicam‐se as seguintes definições:
 
 13) «Execução de ordens por conta de clientes»: a execução de ordens em nome de clientes na aceção do artigo 4.º, n.º 1, ponto 5, da Diretiva 2014/65/UE;
 
-14) «Instituição financeira»: uma empresa que não seja uma instituição de crédito ou uma empresa de investimento e que não seja uma sociedade gestora de participações no setor puramente industrial, cuja atividade principal seja a aquisição de participações ou o exercício de uma ou mais das atividades enumeradas no anexo I, pontos 2) a 12) e ponto 15), da Diretiva 2013/36/UE, incluindo as companhias financeiras, as companhias financeiras mistas, as companhias financeiras de investimento, as instituições de pagamento na aceção da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/d15524e9-ac0a-11ea-bb7a-01aa75ed71a1.0020.03/DOC_6#E0002)), e as sociedades de gestão de ativos, mas excluindo as sociedades gestoras de participações no setor dos seguros e as sociedades gestoras de participações de seguros mistas na aceção do artigo 212.º, n.º 1, alínea g), da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/d15524e9-ac0a-11ea-bb7a-01aa75ed71a1.0020.03/DOC_6#E0003));
+14) «Instituição financeira»: uma empresa que não seja uma instituição de crédito ou uma empresa de investimento e que não seja uma sociedade gestora de participações no setor puramente industrial, cuja atividade principal seja a aquisição de participações ou o exercício de uma ou mais das atividades enumeradas no anexo I, pontos 2) a 12) e ponto 15), da Diretiva 2013/36/UE, incluindo as companhias financeiras, as companhias financeiras mistas, as companhias financeiras de investimento, as instituições de pagamento na aceção da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/043303c6-b9e7-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0002)), e as sociedades de gestão de ativos, mas excluindo as sociedades gestoras de participações no setor dos seguros e as sociedades gestoras de participações de seguros mistas na aceção do artigo 212.º, n.º 1, alínea g), da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/043303c6-b9e7-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0003));
 
 15) «Instrumento financeiro»: um instrumento financeiro na aceção do artigo 4.º, n.º 1, ponto 15, da Diretiva 2014/65/UE;
 
@@ -52,7 +52,7 @@ Para efeitos do presente regulamento, aplicam‐se as seguintes definições:
 
 24) «Serviços e atividades de investimento»: os serviços e atividades de investimento na aceção do artigo 4.º, n.º 1, ponto 2, da Diretiva 2014/65/UE;
 
-25) «Grupo de empresas de investimento»: um grupo de empresas que seja composto por uma empresa‐mãe e respetivas filiais ou por empresas que reúnam as condições estabelecidas no artigo 22.º da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/d15524e9-ac0a-11ea-bb7a-01aa75ed71a1.0020.03/DOC_6#E0004)), sendo pelo menos uma delas uma empresa de investimento, e que não inclua uma instituição de crédito;
+25) «Grupo de empresas de investimento»: um grupo de empresas que seja composto por uma empresa‐mãe e respetivas filiais ou por empresas que reúnam as condições estabelecidas no artigo 22.º da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/043303c6-b9e7-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0004)), sendo pelo menos uma delas uma empresa de investimento, e que não inclua uma instituição de crédito;
 
 26) «Fatores K»: os requisitos de fundo próprios estabelecidos na parte III, título II, para os riscos que uma empresa de investimento representa para os clientes, para os mercados e para si própria;
 
@@ -78,11 +78,11 @@ Para efeitos do presente regulamento, aplicam‐se as seguintes definições:
 
 37) «Operações de liquidação longa»: as operações de liquidação longa na aceção do artigo 272.º, ponto 2), do Regulamento (UE) n.º 575/2013;
 
-38) «Operações de empréstimo com imposição de margem»: as operações de empréstimo com imposição de margem na aceção do artigo 3.º, ponto 10, do Regulamento (UE) 2015/2365 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/d15524e9-ac0a-11ea-bb7a-01aa75ed71a1.0020.03/DOC_6#E0005));
+38) «Operações de empréstimo com imposição de margem»: as operações de empréstimo com imposição de margem na aceção do artigo 3.º, ponto 10, do Regulamento (UE) 2015/2365 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/043303c6-b9e7-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0005));
 
 39) «Órgão de administração»: um órgão de administração na aceção do artigo 4.º, n.º 1, ponto 36, da Diretiva 2014/65/UE;
 
-40) «Companhia financeira mista»: uma companhia financeira mista na aceção do artigo 2.º, ponto 15, da Diretiva 2002/87/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/d15524e9-ac0a-11ea-bb7a-01aa75ed71a1.0020.03/DOC_6#E0006));
+40) «Companhia financeira mista»: uma companhia financeira mista na aceção do artigo 2.º, ponto 15, da Diretiva 2002/87/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/043303c6-b9e7-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0006));
 
 41) «Elemento extrapatrimonial»: qualquer dos elementos a que se refere o anexo I do Regulamento (UE) n.º 575/2013;
 
@@ -100,7 +100,7 @@ Para efeitos do presente regulamento, aplicam‐se as seguintes definições:
 
 48) «Operação de financiamento através de valores mobiliários» ou «OFVM»: uma operação de financiamento através de valores mobiliários na aceção do artigo 3.º, ponto 11, do Regulamento (UE) 2015/2365;
 
-49) «Contas segregadas» para efeitos do quadro 1 do artigo 15.º, n.º 2: as contas junto de entidades nas quais os fundos de clientes detidos por uma empresa de investimento são depositados nos termos do artigo 4.º da Diretiva Delegada (UE) 2017/593 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/d15524e9-ac0a-11ea-bb7a-01aa75ed71a1.0020.03/DOC_6#E0007)), caso o direito interno aplicável estabeleça que, em caso de insolvência ou desencadeamento da resolução ou administração da empresa de investimento, os fundos de clientes não podem ser utilizados para satisfazer créditos da empresa de investimento que não sejam créditos do cliente;
+49) «Contas segregadas» para efeitos do quadro 1 do artigo 15.º, n.º 2: as contas junto de entidades nas quais os fundos de clientes detidos por uma empresa de investimento são depositados nos termos do artigo 4.º da Diretiva Delegada (UE) 2017/593 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/043303c6-b9e7-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0007)), caso o direito interno aplicável estabeleça que, em caso de insolvência ou desencadeamento da resolução ou administração da empresa de investimento, os fundos de clientes não podem ser utilizados para satisfazer créditos da empresa de investimento que não sejam créditos do cliente;
 
 50) «Operação de recompra»: uma operação de recompra na aceção do artigo 3.º, ponto 9, do Regulamento (UE) 2015/2365;
 

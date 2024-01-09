@@ -10,7 +10,7 @@ a) Ativos referidos nos artigos 10.º a 13.º do Regulamento Delegado (UE) 2015/
 
 b) Ativos referidos no artigo 15.º do Regulamento Delegado (UE) 2015/61, até ao montante, em valor absoluto, de 50 milhões de EUR (ou montante equivalente em moeda nacional), sujeitos às mesmas condições relativas aos critérios de elegibilidade, com exceção do limiar de 500 milhões de EUR referido no artigo 15.º, n.º 1, desse regulamento, e às mesmas margens de avaliação previstas nesse artigo;
 
-c) Instrumentos financeiros não abrangidos pelas alíneas a) e b) do presente parágrafo, negociados numa plataforma de negociação e para os quais exista um mercado líquido, na aceção do artigo 2.º, n.º 1, ponto 17), do Regulamento (UE) n.º 600/2014 e dos artigos 1.º a 5.º do Regulamento Delegado (UE) 2017/567 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/d15524e9-ac0a-11ea-bb7a-01aa75ed71a1.0020.03/DOC_6#E0010)), sujeitos a uma margem de avaliação de 55%;
+c) Instrumentos financeiros não abrangidos pelas alíneas a) e b) do presente parágrafo, negociados numa plataforma de negociação e para os quais exista um mercado líquido, na aceção do artigo 2.º, n.º 1, ponto 17), do Regulamento (UE) n.º 600/2014 e dos artigos 1.º a 5.º do Regulamento Delegado (UE) 2017/567 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/043303c6-b9e7-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0010)), sujeitos a uma margem de avaliação de 55%;
 
 d) Depósitos de curto prazo não onerados numa instituição de crédito.
 
