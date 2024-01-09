@@ -4,9 +4,9 @@
 
 Apenas as seguintes instituições financeiras autorizadas ou registadas nos termos do direito da União podem apresentar um pedido de registo de um PEPP:
 
-a) Instituições de crédito autorizadas nos termos da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/38019fb5-7ad3-11ea-aea8-01aa75ed71a1.0003.02/DOC_1#E0003));
+a) Instituições de crédito autorizadas nos termos da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/53478b0b-b9e9-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0003));
 
-b) Empresas de seguros autorizadas nos termos da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/38019fb5-7ad3-11ea-aea8-01aa75ed71a1.0003.02/DOC_1#E0004)), que exercem atividades de seguro direto de vida nos termos do artigo 2.º, n.º 3, da Diretiva 2009/138/CE e do anexo II dessa diretiva;
+b) Empresas de seguros autorizadas nos termos da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/53478b0b-b9e9-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0004)), que exercem atividades de seguro direto de vida nos termos do artigo 2.º, n.º 3, da Diretiva 2009/138/CE e do anexo II dessa diretiva;
 
 c) Instituições de realização de planos de pensões profissionais (IRPPP) autorizadas ou registadas nos termos da Diretiva (UE) 2016/2341, que, nos termos do direito nacional, estejam também autorizadas a fornecer produtos individuais de reforma e sujeitas a supervisão relativamente a esta atividade. Nesse caso, todos os ativos e passivos correspondentes às atividades de prestação de PEPP devem ser autonomizados, estando excluída a possibilidade de os transferir para as demais atividades atividade de realização de planos de pensões da instituição;
 

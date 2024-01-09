@@ -38,7 +38,7 @@ c) não é um produto de reforma legal ou profissional;
 
 15) «Prestador de PEPP», uma instituição financeira a que se refere o artigo 6.º, n.º 1, autorizada a conceber um PEPP e a distribuir esse PEPP;
 
-16) «Distribuidor de PEPP», uma instituição financeira a que se refere o artigo 6.º, n.º 1, autorizada a distribuir PEPP que não tenham sido por ela criados, uma empresa de investimento que presta aconselhamento em matéria de investimento ou um mediador de seguros, tal como definido no artigo 2.º, n.º 1, ponto 3), da Diretiva (UE) 2016/97 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/38019fb5-7ad3-11ea-aea8-01aa75ed71a1.0003.02/DOC_1#E0001));
+16) «Distribuidor de PEPP», uma instituição financeira a que se refere o artigo 6.º, n.º 1, autorizada a distribuir PEPP que não tenham sido por ela criados, uma empresa de investimento que presta aconselhamento em matéria de investimento ou um mediador de seguros, tal como definido no artigo 2.º, n.º 1, ponto 3), da Diretiva (UE) 2016/97 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/53478b0b-b9e9-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 17) «Suporte duradouro», um instrumento que:
 
@@ -64,7 +64,7 @@ b) caso o distribuidor seja uma pessoa coletiva, o Estado-Membro em que se situa
 
 24) «Capital», a soma das contribuições de capital, calculadas com base nos montantes passíveis de ser investidos após dedução de todas as comissões, encargos e despesas direta ou indiretamente suportados pelos aforradores em PEPP;
 
-25) «Instrumentos financeiros», um dos instrumentos especificados na secção C do anexo I da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/38019fb5-7ad3-11ea-aea8-01aa75ed71a1.0003.02/DOC_1#E0002));
+25) «Instrumentos financeiros», um dos instrumentos especificados na secção C do anexo I da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/53478b0b-b9e9-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 26) «Depositário», uma instituição responsável pela guarda dos ativos e pela supervisão do cumprimento do regulamento do fundo e do direito aplicável;
 

@@ -2,7 +2,7 @@
 
 1. Cada autoridade competente contribui para a aplicação coerente do presente regulamento em toda a União.
 
-2. As autoridades competentes cooperam entre si nos termos do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/38019fb5-7ad3-11ea-aea8-01aa75ed71a1.0003.02/DOC_1#E0006)), as Diretivas 2009/65/CE, 2009/138/CE, 2011/61/UE, 2014/65/UE, (UE) 2016/97 e (UE) 2016/2341.
+2. As autoridades competentes cooperam entre si nos termos do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/53478b0b-b9e9-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0006)), as Diretivas 2009/65/CE, 2009/138/CE, 2011/61/UE, 2014/65/UE, (UE) 2016/97 e (UE) 2016/2341.
 
 3. As autoridades competentes e a EIOPA cooperam entre si para o exercício das atribuições que lhes são conferidas pelo presente regulamento nos termos do Regulamento (UE) n.º 1094/2010.
 

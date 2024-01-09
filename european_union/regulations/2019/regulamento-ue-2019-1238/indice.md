@@ -222,6 +222,8 @@
 
 [Artigo 70.º — Dever de comunicar à EIOPA informações sobre as sanções administrativas e outras medidas](artigo-0070.md)
 
+[Artigo 70.º-A — Acessibilidade da informação no ponto de acesso único europeu](artigo-0070-a.md)
+
 ## CAPÍTULO XI
 
 ### DISPOSIÇÕES FINAIS
@@ -236,16 +238,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/38019fb5-7ad3-11ea-aea8-01aa75ed71a1.0003.02/DOC_1#src.E0001)) Diretiva (UE) 2016/97 do Parlamento Europeu e do Conselho, de 20 de janeiro de 2016, sobre a distribuição de seguros (JO L 26 de 2.2.2016, p. 19).
+> ([^1^](http://publications.europa.eu/resource/cellar/53478b0b-b9e9-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva (UE) 2016/97 do Parlamento Europeu e do Conselho, de 20 de janeiro de 2016, sobre a distribuição de seguros (JO L 26 de 2.2.2016, p. 19).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/38019fb5-7ad3-11ea-aea8-01aa75ed71a1.0003.02/DOC_1#src.E0002)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
+> ([^2^](http://publications.europa.eu/resource/cellar/53478b0b-b9e9-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/38019fb5-7ad3-11ea-aea8-01aa75ed71a1.0003.02/DOC_1#src.E0003)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
+> ([^3^](http://publications.europa.eu/resource/cellar/53478b0b-b9e9-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/38019fb5-7ad3-11ea-aea8-01aa75ed71a1.0003.02/DOC_1#src.E0004)) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/53478b0b-b9e9-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/38019fb5-7ad3-11ea-aea8-01aa75ed71a1.0003.02/DOC_1#src.E0005)) Diretiva 2013/11/UE do Parlamento Europeu e do Conselho, de 21 de maio de 2013, sobre a resolução alternativa de litígios de consumo, que altera o Regulamento (CE) n.º 2006/2004 e a Diretiva 2009/22/CE (JO L 165 de 18.6.2013, p. 63).
+> ([^5^](http://publications.europa.eu/resource/cellar/53478b0b-b9e9-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Diretiva 2013/11/UE do Parlamento Europeu e do Conselho, de 21 de maio de 2013, sobre a resolução alternativa de litígios de consumo, que altera o Regulamento (CE) n.º 2006/2004 e a Diretiva 2009/22/CE (JO L 165 de 18.6.2013, p. 63).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/38019fb5-7ad3-11ea-aea8-01aa75ed71a1.0003.02/DOC_1#src.E0006)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/53478b0b-b9e9-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/38019fb5-7ad3-11ea-aea8-01aa75ed71a1.0003.02/DOC_1#src.E0007)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+> ([^7^](http://publications.europa.eu/resource/cellar/53478b0b-b9e9-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+
+> ([^8^](http://publications.europa.eu/resource/cellar/53478b0b-b9e9-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, que cria um ponto de acesso único europeu destinado a permitir um acesso centralizado a informações publicamente disponíveis com relevância para os serviços financeiros, os mercados de capitais e a sustentabilidade (JO L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj).
