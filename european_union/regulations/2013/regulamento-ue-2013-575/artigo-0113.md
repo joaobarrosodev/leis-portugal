@@ -1,6 +1,6 @@
 ###### Artigo 113.º — Cálculo dos montantes das posições ponderadas pelo risco
 
-1. Para calcular os montantes das posições ponderadas pelo risco são aplicados ponderadores de risco a todas as posições em risco, salvo se deduzidas aos fundos próprios, nos termos do disposto na Secção 2. A aplicação de ponderadores de risco baseia-se na classe de risco a que a posição em risco seja afetada e, na medida do especificado na Secção 2, na sua qualidade de crédito. A qualidade de crédito pode ser determinada por referência às avaliações de crédito das ECAI ou às avaliações de crédito das Agências de Crédito à Exportação, nos termos da Secção 3.
+1. Para calcular os montantes das posições ponderadas pelo risco são aplicados ponderadores de risco a todas as posições em risco, salvo se essas posições em risco forem deduzidas aos fundos próprios ou forem sujeitas ao tratamento previsto no artigo 72.º-E, n.º 5, primeiro parágrafo, nos termos do disposto na secção 2. A aplicação de ponderadores de risco baseia-se na classe de risco a que a posição em risco seja afetada e, na medida do especificado na secção 2, na sua qualidade de crédito. A qualidade de crédito pode ser determinada por referência às avaliações de crédito das ECAI ou às avaliações de crédito das Agências de Crédito à Exportação, nos termos da secção 3.
 
 2. Para efeitos da aplicação dos ponderadores de risco a que se refere o n.º 1, o valor da posição em risco é multiplicado pelo ponderador de risco especificado ou determinado nos termos da Secção 2.
 

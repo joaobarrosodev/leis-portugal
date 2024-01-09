@@ -1,6 +1,6 @@
 ###### Artigo 151.º — Tratamento por classe de risco
 
-1. Os montantes das posições ponderadas pelo risco para as posições em risco que pertençam a uma das classes de risco referidas no artigo 147.º, n.º 2, alíneas a) a e) e g) são calculados, a menos que sejam deduzidos aos fundos próprios, nos termos da Subsecção 2, exceto quando essas posições em risco forem deduzidas aos elementos de fundos próprios principais de níve1 1, de fundos próprios adicionais de nível 1 ou de fundos próprios de nível 2.
+1. Os montantes das posições ponderadas pelo risco para as posições em risco que pertençam a uma das classes de risco referidas no artigo 147.º, n.º 2, alíneas a) a e) e g), são calculados nos termos da subsecção 2, salvo se essas posições em risco forem deduzidas aos fundos próprios ou forem sujeitas ao tratamento previsto no artigo 72.º-E, n.º 5, primeiro parágrafo.
 
 2. Os montantes das posições ponderadas pelo risco para efeitos do risco de redução dos montantes a receber adquiridos são calculados nos termos do artigo 157.º. Caso uma instituição tenha pleno acesso ao cedente dos montantes a receber adquiridos para efeitos do risco de incumprimento e do risco de redução dos montantes a receber, as disposições do presente artigo, do artigo 152.º e do artigo 158.º, n.^os^ 1 a 4, respeitantes aos montantes a receber adquiridos, não são aplicáveis e a posição em risco é equiparada a risco garantido.
 

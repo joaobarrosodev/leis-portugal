@@ -56,7 +56,9 @@ ii) ativos representativos de créditos sobre o banco central, incluindo reserva
 
 o) Caso a instituição esteja autorizada nos termos do artigo 16.º e do artigo 54.º, n.º 2, alínea a), do Regulamento (UE) n.º 909/2014, as posições em risco da instituição devidas a serviços bancários auxiliares enumerados na secção C, alínea a), do anexo desse regulamento que estejam diretamente relacionados com os outros serviços principais ou auxiliares mencionados nas secções A e B desse anexo;
 
-p) Caso a instituição seja designada nos termos do artigo 54.º, n.º 2, alínea b), do Regulamento (UE) n.º 909/2014, as posições em risco da instituição devidas a serviços bancários auxiliares enumerados na secção C, alínea a), do anexo desse regulamento que estejam diretamente relacionados com os outros serviços principais ou auxiliares de uma central de valores mobiliários, autorizada nos termos do artigo 16.º daquele regulamento, mencionados nas secções A e B desse anexo.
+p) Caso a instituição seja designada nos termos do artigo 54.º, n.º 2, alínea b), do Regulamento (UE) n.º 909/2014, as posições em risco da instituição devidas a serviços bancários auxiliares enumerados na secção C, alínea a), do anexo desse regulamento que estejam diretamente relacionados com os outros serviços principais ou auxiliares de uma central de valores mobiliários, autorizada nos termos do artigo 16.º daquele regulamento, mencionados nas secções A e B desse anexo;
+
+q) As posições em risco sujeitas ao tratamento previsto no artigo 72.º-E, n.º 5, primeiro parágrafo.
 
 Para efeitos do primeiro parágrafo, alínea m), as instituições incluem na medida da exposição total qualquer posição em risco retida.
 
@@ -72,7 +74,7 @@ c) O seu objetivo não é maximizar o lucro ou a quota de mercado;
 
 d) Sob reserva das regras da União em matéria de auxílios estatais, a administração central, a administração regional ou a autoridade local têm a obrigação de proteger a viabilidade da instituição de crédito ou garantem, direta ou indiretamente, pelo menos 90 % dos seus requisitos de fundos próprios, requisitos de financiamento ou empréstimos de fomento concedidos;
 
-e) Não aceita depósitos cobertos na aceção do artigo 2.º, n.º 1, ponto 5, da Diretiva 2014/49/UE ou do direito nacional que transpõe aquela diretiva que possam ser classificados como depósitos a prazo fixo ou depósitos de poupança dos consumidores na aceção do artigo 3.º, alínea a), da Diretiva 2008/48/CE do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/c88b3ad2-8b55-11ea-812f-01aa75ed71a1.0020.03/DOC_261#E0024)).
+e) Não aceita depósitos cobertos na aceção do artigo 2.º, n.º 1, ponto 5, da Diretiva 2014/49/UE ou do direito nacional que transpõe aquela diretiva que possam ser classificados como depósitos a prazo fixo ou depósitos de poupança dos consumidores na aceção do artigo 3.º, alínea a), da Diretiva 2008/48/CE do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/80a23b0c-e1e5-11ee-8b2b-01aa75ed71a1.0020.02/DOC_1#E0024)).
 
 Para efeitos do primeiro parágrafo, alínea b), os objetivos das políticas públicas podem incluir a concessão de financiamento para fins de fomento ou de desenvolvimento a setores económicos ou áreas geográficas específicas do Estado-Membro em questão.
 
