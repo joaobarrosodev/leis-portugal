@@ -90,6 +90,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6ebcb3fd-62b3-11ea-b735-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 169 de 10.7.2000, p. 1. Directiva com última redacção que lhe foi dada pela Directiva 2002/28/CE da Comissão (JO L 77 de 20.3.2002, p. 23).
+> ([^1^](http://publications.europa.eu/resource/cellar/3a08febd-ca7b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 169 de 10.7.2000, p. 1. Directiva com última redacção que lhe foi dada pela Directiva 2002/28/CE da Comissão (JO L 77 de 20.3.2002, p. 23).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6ebcb3fd-62b3-11ea-b735-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO 125 de 11.7.1966, p. 2289/66.
+> ([^2^](http://publications.europa.eu/resource/cellar/3a08febd-ca7b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO 125 de 11.7.1966, p. 2289/66.

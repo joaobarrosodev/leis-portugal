@@ -55,7 +55,7 @@
 | Artigo 20.ºA, n.º 2, alínea i) | Artigo 27.º, n.º 2, alínea a) |
 | Artigo 20.ºA, n.º 2, alínea ii) | Artigo 27.º, n.º 2, alínea b) |
 | Artigo 21.º | — |
-| — | Artigo 28.º [(^1^)](http://publications.europa.eu/resource/cellar/6ebcb3fd-62b3-11ea-b735-01aa75ed71a1.0019.02/DOC_1#E0007) |
+| — | Artigo 28.º [(^1^)](http://publications.europa.eu/resource/cellar/3a08febd-ca7b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0007) |
 | — | Artigo 29.º |
 | — | Artigo 30.º |
 | — | Artigo 31.º |
@@ -73,6 +73,6 @@
 | Anexo III, parte B | Anexo III, parte B |
 | — | Anexo IV |
 | — | Anexo IV |
-| (^1^)98/95/CE artigo 9.º, n.º 2, e 98/96/CE, artigo 8.º, n.º 2. |  |
+| (^1^) 98/95/CE artigo 9.º, n.º 2, e 98/96/CE, artigo 8.º, n.º 2. |  |
 
 ---
