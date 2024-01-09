@@ -56,4 +56,4 @@ e) As transações propostas a todos os acionistas nos mesmos termos em que a ig
 
 8. Os Estados-Membros devem assegurar que as transações com a mesma parte relacionada celebradas durante qualquer período de 12 meses ou durante o mesmo exercício, e que não tenham sido sujeitas às obrigações previstas nos n.^os^ 2, 3 e 4, sejam agregadas para efeitos desses números.
 
-9. O presente artigo é aplicável sem prejuízo das regras relativas à divulgação pública de informação privilegiada referidas no artigo 17.º do Regulamento (UE) n.º 596/2014 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/e9f02a39-1d85-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0016)).
+9. O presente artigo é aplicável sem prejuízo das regras relativas à divulgação pública de informação privilegiada referidas no artigo 17.º do Regulamento (UE) n.º 596/2014 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/d52030d7-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0016)).

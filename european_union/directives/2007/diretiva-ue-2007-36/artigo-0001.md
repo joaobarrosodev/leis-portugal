@@ -14,15 +14,15 @@ b) No caso dos consultores em matéria de votação, o Estado-Membro em que o co
 
 Os Estados-Membros podem isentar da aplicação da presente directiva os seguintes tipos de sociedades:
 
-a) Organismos de investimento coletivo em valores mobiliários (OICVM) na aceção do artigo 1.º, n.º 2, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e9f02a39-1d85-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0001));
+a) Organismos de investimento coletivo em valores mobiliários (OICVM) na aceção do artigo 1.º, n.º 2, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/d52030d7-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0001));
 
-b) Organismos de investimento coletivo na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/e9f02a39-1d85-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0002));
+b) Organismos de investimento coletivo na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/d52030d7-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 c) Sociedades cooperativas.
 
 3-A. As sociedades referidas no n.º 3 não podem ser isentas do disposto no capítulo I-B.
 
-4. Os Estados-Membros asseguram que a presente diretiva não seja aplicável em caso de aplicação dos instrumentos, poderes e mecanismos de resolução previstos no título IV da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/e9f02a39-1d85-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0003)) ou no título V do Regulamento (UE) 2021/23 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/e9f02a39-1d85-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0004)).
+4. Os Estados-Membros asseguram que a presente diretiva não seja aplicável em caso de aplicação dos instrumentos, poderes e mecanismos de resolução previstos no título IV da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/d52030d7-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0003)) ou no título V do Regulamento (UE) 2021/23 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/d52030d7-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0004)).
 
 5. O capítulo I-A é aplicável aos intermediários, na medida em que prestem serviços aos acionistas ou a outros intermediários em relação às ações de sociedades que têm a sua sede social num Estado-Membro e cujas ações estão admitidas à negociação num mercado regulamentado situado ou em funcionamento num Estado-Membro.
 
