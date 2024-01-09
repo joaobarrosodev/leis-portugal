@@ -44,7 +44,7 @@ m) Uma descrição dos procedimentos pelos quais o fundo de empreendedorismo soc
 
 2. As informações referidas no n.º 1 devem ser corretas, claras e não suscetíveis de induzir em erro. Devem, se for caso disso, ser atualizadas e revistas periodicamente.
 
-3. Caso o gestor de fundos de empreendedorismo social qualificados deva publicar um prospeto nos termos da Diretiva 2003/71/CE do Parlamento Europeu e do Conselho, de 4 de novembro de 2003, relativa ao prospeto a publicar em caso de oferta pública de valores mobiliários ou da sua admissão à negociação ([^4^](http://publications.europa.eu/resource/cellar/e9e7ef56-f47e-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#E0004)), ou por força de legislação nacional aplicável aos fundos de empreendedorismo social qualificados, as informações referidas no n.º 1 do presente artigo poderão ser prestadas separadamente ou como parte do prospeto.
+3. Caso o gestor de fundos de empreendedorismo social qualificados deva publicar um prospeto nos termos da Diretiva 2003/71/CE do Parlamento Europeu e do Conselho, de 4 de novembro de 2003, relativa ao prospeto a publicar em caso de oferta pública de valores mobiliários ou da sua admissão à negociação ([^4^](http://publications.europa.eu/resource/cellar/bf77268e-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0004)), ou por força de legislação nacional aplicável aos fundos de empreendedorismo social qualificados, as informações referidas no n.º 1 do presente artigo poderão ser prestadas separadamente ou como parte do prospeto.
 
 4.
 
