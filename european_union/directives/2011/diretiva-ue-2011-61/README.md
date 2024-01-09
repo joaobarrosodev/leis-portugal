@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-07-02 | DIRETIVA 2014/65/UE |
 | 2021-06-26 | DIRETIVA (UE) 2016/2341 e mais 2 atos |
 | 2021-08-02 | DIRETIVA (UE) 2019/1160 |
+| 2024-01-09 | DIRETIVA (UE) 2023/2864 |
