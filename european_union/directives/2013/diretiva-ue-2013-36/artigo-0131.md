@@ -34,7 +34,7 @@ Uma metodologia de identificação adicional para as G-SII baseia-se nas seguint
 
 a) As categorias referidas no n.º 2, alíneas a) a d), do presente artigo;
 
-b) A atividade transfronteiriça do grupo, excluindo as atividades do grupo nos Estados-Membros participantes, conforme referidas no artigo 4.º do Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/31fd7a91-4ce5-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0022)).
+b) A atividade transfronteiriça do grupo, excluindo as atividades do grupo nos Estados-Membros participantes, conforme referidas no artigo 4.º do Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/0f63a9e1-b0ab-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0023)).
 
 Cada categoria recebe uma ponderação igual e consiste em indicadores quantificáveis. Para as categorias a que se refere o primeiro parágrafo, alínea a), do presente número, os indicadores são os mesmos que os indicadores correspondentes determinados nos termos do n.º 2.
 
