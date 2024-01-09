@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2024-836222485), em vigor a partir de 2024-01-09
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Fins e objetivos](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Artigo 3.º — Âmbito territorial](artigo-0003.md)
 
 ### Capítulo II — Natureza jurídica, organização e gestão
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2024-836222485), em vigor a partir de 2024-01-09
 
 [Artigo 4.º — Entidades promotoras](artigo-0004.md)
 
@@ -21,6 +25,8 @@
 [Artigo 7.º — Princípios de gestão](artigo-0007.md)
 
 ### Capítulo III — Apoio do Estado
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2024-836222485), em vigor a partir de 2024-01-09
 
 [Artigo 8.º — Princípios de atuação](artigo-0008.md)
 
@@ -36,6 +42,8 @@
 
 ### Capítulo IV — Acompanhamento e avaliação
 
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2024-836222485), em vigor a partir de 2024-01-09
+
 [Artigo 14.º — Comissão de acompanhamento](artigo-0014.md)
 
 [Artigo 15.º — Deveres dos membros da comissão de acompanhamento](artigo-0015.md)
@@ -50,6 +58,8 @@
 
 ### Capítulo V — Incumprimento
 
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2024-836222485), em vigor a partir de 2024-01-09
+
 [Artigo 20.º — Incumprimento](artigo-0020.md)
 
 [Artigo 21.º — Sanção pecuniária](artigo-0021.md)
@@ -59,6 +69,8 @@
 [Artigo 23.º — Resolução](artigo-0023.md)
 
 ### Capítulo VI — Disposições transitórias e finais
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2024-836222485), em vigor a partir de 2024-01-09
 
 [Artigo 24.º — Orquestras regionais em atividade](artigo-0024.md)
 

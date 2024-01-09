@@ -12,4 +12,6 @@
 
 6 - A proposta da DGARTES referida no número anterior, uma vez homologada pelo membro do Governo responsável pela área da cultura, implica quer a renovação da carta de missão, com as necessárias adaptações, quer a renovação do apoio pelo prazo máximo de um ano.
 
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2024-836222485), em vigor a partir de 2024-01-09
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90-B/2022 - Diário da República n.º 251/2022, 4º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-b-2022-205557209), em vigor a partir de 2022-12-31

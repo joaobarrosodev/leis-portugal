@@ -11,3 +11,5 @@ b) Incumprimento da obrigação de liquidação do montante a que se refere o n.
 3 - A resolução do contrato depende de proposta fundamentada da DGARTES homologada pelo membro do Governo responsável pela área da cultura.
 
 4 - O direito de resolução é exercido mediante declaração da DGARTES, enviada à entidade promotora, e produz efeitos no prazo de 10 dias úteis a contar da data de expedição da respetiva declaração.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2024-836222485), em vigor a partir de 2024-01-09

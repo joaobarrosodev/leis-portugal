@@ -15,3 +15,5 @@ e) Desenvolver uma gestão por objetivos devidamente identificados e proceder à
 f) Assegurar a suficiência, a veracidade e a fiabilidade das informações relativas à entidade em geral e à atividade da orquestra em particular;
 
 g) Garantir que as informações de gestão evidenciem de forma clara e autónoma os gastos incorridos, os ganhos obtidos e os resultados alcançados pela atividade da orquestra regional.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2024-836222485), em vigor a partir de 2024-01-09

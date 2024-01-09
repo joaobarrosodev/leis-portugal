@@ -11,3 +11,5 @@
 5 - Compete à DGARTES promover o concurso e submeter a decisão final, devidamente instruída e fundamentada, a homologação do membro do Governo responsável pela área da cultura.
 
 6 - O termo do contrato de financiamento, independentemente da causa, determina a cessação do estatuto de orquestra regional.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2024-836222485), em vigor a partir de 2024-01-09

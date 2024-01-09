@@ -21,3 +21,5 @@ e) Um especialista na área de gestão financeira e administrativa.
 5 - Os membros da comissão que não detenham vínculo de trabalho em funções públicas, ou que não sejam trabalhadores de pessoas coletivas de direito público ou de empresas do setor público empresarial, têm direito a uma remuneração fixada por despacho dos membros do Governo responsáveis pelas áreas das finanças, da Administração Pública e da cultura.
 
 6 - A comissão de acompanhamento funciona junto da DGARTES, que assegura o apoio técnico, logístico e administrativo necessário ao seu funcionamento.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2024-836222485), em vigor a partir de 2024-01-09

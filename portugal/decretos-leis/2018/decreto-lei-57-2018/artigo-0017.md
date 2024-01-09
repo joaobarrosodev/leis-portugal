@@ -15,3 +15,5 @@ c) O calendário de reuniões da comissão.
 4 - O acompanhamento presencial inclui a assistência a ensaios ou concertos das orquestras regionais e a realização de reuniões com as entidades promotoras, que são reportadas em relatório de modelo previamente definido.
 
 5 - O acompanhamento documental implica a análise dos planos de atividade e orçamentos das entidades promotoras, dos relatórios de atividades e contas, assim como de outros documentos que os membros da comissão considerem relevantes no âmbito das suas funções.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2024-836222485), em vigor a partir de 2024-01-09

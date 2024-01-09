@@ -11,3 +11,5 @@ c) Atraso na entrega dos relatórios de atividades e contas nos termos contratua
 2 - A sanção pecuniária prevista no número anterior efetiva-se mediante declaração da DGARTES, enviada à entidade promotora, e produz efeitos na data da expedição da declaração, sendo o valor correspondente deduzido no pagamento seguinte a realizar.
 
 3 - Caso não existam pagamentos por realizar, não sendo por isso possível a execução do procedimento previsto no número anterior, a DGARTES procede à emissão de uma guia de reposição, ficando ainda impedida a renovação do contrato com a entidade promotora até que esta proceda à liquidação do montante em causa.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 11/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2024-836222485), em vigor a partir de 2024-01-09
