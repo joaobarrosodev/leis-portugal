@@ -1,6 +1,8 @@
 ###### Artigo 5.º — Proibição da prestação de serviços distintos da auditoria
 
-1. O revisor oficial de contas ou a sociedade de revisores oficiais de contas que realize a revisão legal de contas de uma entidade de interesse público, ou qualquer membro da rede a que esse revisor ou essa sociedade pertença, não prestam direta ou indiretamente à entidade auditada, à sua empresa-mãe ou às entidades sob o seu controlo na União quaisquer serviços distintos da auditoria proibidos:
+1.
+
+O revisor oficial de contas ou a sociedade de revisores oficiais de contas que realize a revisão legal de contas de uma entidade de interesse público, ou qualquer membro da rede a que esse revisor ou essa sociedade pertença, não prestam direta ou indiretamente à entidade auditada, à sua empresa-mãe ou às entidades sob o seu controlo na União quaisquer serviços distintos da auditoria proibidos:
 
 a) Durante o período compreendido entre o início do período auditado e a emissão do relatório de auditoria ou certificação legal das contas; e
 
@@ -26,7 +28,7 @@ vii) à prestação de aconselhamento fiscal;
 
 b) Os serviços que envolvam qualquer participação na gestão ou na tomada de decisões da entidade auditada;
 
-c) A elaboração e lançamento de registos contabilísticos e de demonstrações financeiras;
+c) A elaboração e lançamento de registos contabilísticos e de demonstrações financeiras, bem como a elaboração do relato de sustentabilidade;
 
 d) Os serviços de processamento de salários;
 
@@ -62,7 +64,9 @@ iii) ao controlo dos custos.
 
 2. Os Estados-Membros podem proibir outros serviços, para além dos referidos no n.º 1, quando considerem que estes serviços representam uma ameaça à independência. Os Estados-Membros comunicam à Comissão quaisquer aditamentos à lista prevista no n.º 1.
 
-3. Em derrogação do n.º 1, segundo parágrafo, os Estados-Membros podem autorizar a prestação dos serviços referidos na alínea a), subalínea i), subalíneas iv) a vii), e na alínea f), desde que os seguintes requisitos sejam preenchidos:
+3.
+
+Em derrogação do n.º 1, segundo parágrafo, os Estados-Membros podem autorizar a prestação dos serviços referidos na alínea a), subalínea i), subalíneas iv) a vii), e na alínea f), desde que os seguintes requisitos sejam preenchidos:
 
 a) Os serviços em questão não têm efeito direto ou têm um efeito imaterial, de forma separada ou agregada, nas demonstrações financeiras auditadas;
 
@@ -71,6 +75,8 @@ b) A estimativa do efeito nas demonstrações financeiras auditadas está devida
 c) O revisor oficial de contas ou a sociedade de revisores oficiais de contas respeita os princípios da independência estabelecidos na Diretiva 2006/43/CE.
 
 4. O revisor oficial de contas ou a sociedade de revisores oficiais de contas que realizem a revisão legal de contas de entidades de interesse público e, quando o revisor ou a sociedade de revisores oficiais de contas pertença a uma rede, qualquer membro dessa rede, podem prestar à entidade auditada, à sua empresa-mãe ou às entidades sob o seu controlo, serviços distintos da auditoria que não os serviços distintos da auditoria proibidos a que se referem os n.^os^ 1 e 2, sob reserva de aprovação pelo comité de auditoria, depois de este ter procedido a uma avaliação adequada das ameaças à independência e das salvaguardas aplicadas, em conformidade com o artigo 22.º-B da Diretiva 2006/43/CE. Se aplicável, o comité de auditoria emite orientações em relação aos serviços referidos no n.º 3.
+
+A aprovação pelo comité de auditoria referida no primeiro parágrafo não é necessária para a execução de trabalhos de garantia de fiabilidade do relato de sustentabilidade.
 
 Os Estados-Membros podem estabelecer regras mais estritas que definam as condições em que um revisor oficial de contas, uma sociedade de revisores oficiais de contas, ou um membro de uma rede à qual os mesmos pertençam, podem fornecer à entidade auditada, à sua empresa-mãe ou às entidades sob o seu controlo serviços distintos da auditoria que não os serviços distintos da auditoria proibidos a que se refere o n.º 1.
 

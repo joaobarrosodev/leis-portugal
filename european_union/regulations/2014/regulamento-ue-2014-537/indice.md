@@ -36,6 +36,8 @@
 
 [Artigo 13.º — Relatório de transparência](artigo-0013.md)
 
+[Artigo 13.º-A — Acessibilidade da informação no ponto de acesso único europeu](artigo-0013-a.md)
+
 [Artigo 14.º — Informação às autoridades competentes](artigo-0014.md)
 
 [Artigo 15.º — Conservação de dados](artigo-0015.md)
@@ -124,14 +126,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/75d01ffe-62ff-4081-a680-d967f553c803.0013.03/DOC_2#src.E0001)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
+> ([^1^](http://publications.europa.eu/resource/cellar/d55e2438-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/75d01ffe-62ff-4081-a680-d967f553c803.0013.03/DOC_2#src.E0002)) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/d55e2438-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/75d01ffe-62ff-4081-a680-d967f553c803.0013.03/DOC_2#src.E0003)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/d55e2438-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/75d01ffe-62ff-4081-a680-d967f553c803.0013.03/DOC_2#src.E0004)) Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/78/CE da Comissão (JO L 331 de 15.12.2010, p. 12).
+> ([^4^](http://publications.europa.eu/resource/cellar/d55e2438-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/78/CE da Comissão (JO L 331 de 15.12.2010, p. 12).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/75d01ffe-62ff-4081-a680-d967f553c803.0013.03/DOC_2#src.E0005)) Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/79/CE da Comissão (JO L 331 de 15.12.2010, p. 48).
+> ([^5^](http://publications.europa.eu/resource/cellar/d55e2438-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/79/CE da Comissão (JO L 331 de 15.12.2010, p. 48).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/75d01ffe-62ff-4081-a680-d967f553c803.0013.03/DOC_2#src.E0006)) Diretiva 2003/71/CE do Parlamento Europeu e do Conselho, de 4 de novembro de 2003, relativa ao prospeto a publicar em caso de oferta pública de valores mobiliários ou da sua admissão à negociação e que altera a Diretiva 2001/34/CE (JO L 345 de 31.12.2003, p. 64).
+> ([^6^](http://publications.europa.eu/resource/cellar/d55e2438-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, que cria um ponto de acesso único europeu destinado a permitir um acesso centralizado a informações publicamente disponíveis com relevância para os serviços financeiros, os mercados de capitais e a sustentabilidade (JO L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/d55e2438-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Diretiva 2003/71/CE do Parlamento Europeu e do Conselho, de 4 de novembro de 2003, relativa ao prospeto a publicar em caso de oferta pública de valores mobiliários ou da sua admissão à negociação e que altera a Diretiva 2001/34/CE (JO L 345 de 31.12.2003, p. 64).

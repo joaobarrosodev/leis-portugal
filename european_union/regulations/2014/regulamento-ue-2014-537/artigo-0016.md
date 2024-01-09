@@ -10,7 +10,9 @@ Salvo se disser respeito à renovação de um mandato de auditoria nos termos do
 
 Na sua recomendação, o comité de auditoria declara que a mesma está isenta da influência de terceiros e que não lhe foi imposta nenhuma cláusula do tipo mencionado no n.º 6.
 
-3. Salvo se disser respeito à renovação de um mandato de auditoria nos termos do artigo 17.º, n.º 2, a recomendação do comité de auditoria referida no n.º 2 é elaborada na sequência de um processo de seleção organizado pela entidade auditada e que respeite os seguintes critérios:
+3.
+
+Salvo se disser respeito à renovação de um mandato de auditoria nos termos do artigo 17.º, n.º 2, a recomendação do comité de auditoria referida no n.º 2 é elaborada na sequência de um processo de seleção organizado pela entidade auditada e que respeite os seguintes critérios:
 
 a) A entidade auditada pode convidar quaisquer revisores oficiais de contas ou sociedades de revisores oficiais de contas a apresentarem propostas para a prestação do serviço de revisão legal de contas, desde que o artigo 17.º, n.º 3, seja respeitado e que a organização do processo de concurso não impeça de modo algum a participação no processo de seleção de sociedades que, no ano civil anterior, tenham recebido menos de 15 % do total de honorários de auditoria de entidades de interesse público no Estado-Membro em causa;
 
@@ -28,7 +30,7 @@ O comité de auditoria é responsável pelo processo de seleção referido no pr
 
 Para efeitos da alínea a) do primeiro parágrafo, a autoridade competente referida no artigo 20.º, n.º 1, publica uma lista dos revisores oficiais de contas e das sociedades de revisores oficiais de contas em causa, a qual é atualizada anualmente. A autoridade competente utiliza as informações fornecidas pelos revisores oficiais de contas e sociedades de revisores oficiais de contas nos termos do artigo 14.º para efetuar os cálculos relevantes.
 
-4. As entidades de interesse público que satisfaçam os critérios estabelecidos no artigo 2.º, n.º 1, alíneas f) e t), da Diretiva 2003/71/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/75d01ffe-62ff-4081-a680-d967f553c803.0013.03/DOC_2#E0006)) não são obrigadas a aplicar o processo de seleção referido no n.º 3.
+4. As entidades de interesse público que satisfaçam os critérios estabelecidos no artigo 2.º, n.º 1, alíneas f) e t), da Diretiva 2003/71/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/d55e2438-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0007)) não são obrigadas a aplicar o processo de seleção referido no n.º 3.
 
 5. A proposta de nomeação dos revisores oficiais de contas ou sociedades de revisores oficiais de contas apresentada à assembleia-geral de acionistas, sócios ou equivalentes da entidade auditada inclui a recomendação feita pelo comité de auditoria ou pelo órgão que desempenhe funções equivalentes e indica a preferência referida no n.º 2.
 

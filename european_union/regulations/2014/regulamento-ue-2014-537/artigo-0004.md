@@ -6,7 +6,7 @@ Sem prejuízo do artigo 25.º da Diretiva 2006/43/CE, para efeitos do primeiro p
 
 2. Quando o revisor oficial de contas ou a sociedade de revisores oficiais de contas prestar à entidade auditada, à sua empresa-mãe ou às entidades sob o seu controlo, durante um período de três ou mais exercícios consecutivos, serviços distintos da auditoria que não os referidos no artigo 5.º, n.º 1, do presente regulamento, a totalidade dos honorários devidos relativos a esses serviços não podem ser superiores a 70 % da média dos honorários pagos, nos últimos três exercícios consecutivos, pela revisão legal ou revisões legais de contas da entidade auditada e, se aplicável, da sua empresa-mãe, das entidades sob o seu controlo e das demonstrações financeiras consolidadas desse grupo de entidades.
 
-Para efeitos dos limites especificados no primeiro parágrafo, são excluídos os serviços distintos da auditoria que não os referidos no artigo 5.º, n.º 1, exigidos pela legislação da União ou pela legislação nacional.
+Para efeitos dos limites especificados no primeiro parágrafo do presente número, são excluídos as garantias de fiabilidade do relato de sustentabilidade e os serviços distintos da auditoria que não os referidos no artigo 5.º, n.º 1, exigidos pela legislação da União ou pela legislação nacional.
 
 Os Estados-Membros podem determinar que a autoridade competente possa, a título excecional, a pedido do revisor oficial de contas ou da sociedade de revisores oficiais de contas, autorizar que estes fiquem dispensados dos requisitos previstos no primeiro parágrafo em relação a uma entidade auditada por um período que não exceda dois exercícios.
 
