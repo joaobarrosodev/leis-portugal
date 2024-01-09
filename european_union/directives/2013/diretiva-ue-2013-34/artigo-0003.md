@@ -4,9 +4,9 @@
 
 Ao fazerem uso de uma ou várias opções previstas no artigo 36.º, os Estados-Membros definem as microempresas como empresas que, à data do balanço, não excedam os limites de pelo menos dois dos três critérios seguintes:
 
-a) Total do balanço: 350 000 EUR;
+a) Total do balanço: 450 000 EUR;
 
-b) Volume de negócios líquido: 700 000 EUR;
+b) Volume de negócios líquido: 900 000 EUR;
 
 c) Número médio de empregados durante o período: 10.
 
@@ -14,21 +14,21 @@ c) Número médio de empregados durante o período: 10.
 
 Pequenas empresas são empresas que, à data do balanço, não excedam os limites de pelo menos dois dos três critérios seguintes:
 
-a) Total do balanço: 4 000 000 EUR;
+a) Total do balanço: 5 000 000 EUR;
 
-b) Volume de negócios líquido: 8 000 000 EUR;
+b) Volume de negócios líquido: 10 000 000 EUR;
 
 c) Número médio de empregados durante o período: 50.
 
-Os Estados-Membros podem definir limiares que excedam os limiares indicados nas alíneas a) e b) do primeiro parágrafo. No entanto, esses limiares não podem exceder os montantes de 6 000 000 EUR para o total do balanço e de 12 000 000 EUR para o volume de negócios líquido.
+Os Estados-Membros podem definir limiares superiores aos previstos nas alíneas a) e b) do primeiro parágrafo, mas tais limiares não poderão exceder 7 500 000 EUR em termos de total do balanço nem 15 000 000 EUR em termos de volume de negócios líquido.
 
 3.
 
 Médias empresas são empresas que não sejam microempresas nem pequenas empresas e que, à data do balanço, não excedam os limites de pelo menos dois dos três critérios seguintes:
 
-a) Total do balanço: 20 000 000 EUR;
+a) Total do balanço: 25 000 000 EUR;
 
-b) Volume de negócios líquido: 40 000 000 EUR;
+b) Volume de negócios líquido: 50 000 000 EUR;
 
 c) Número médio de empregados durante o período: 250.
 
@@ -36,9 +36,9 @@ c) Número médio de empregados durante o período: 250.
 
 Grandes empresas são empresas que, à data do balanço, excedam pelo menos dois dos três critérios seguintes:
 
-a) Total do balanço: 20 000 000 EUR;
+a) Total do balanço: 25 000 000 EUR;
 
-b) Volume de negócios líquido: 40 000 000 EUR;
+b) Volume de negócios líquido: 50 000 000 EUR;
 
 c) Número médio de empregados durante o período: 250.
 
@@ -46,21 +46,21 @@ c) Número médio de empregados durante o período: 250.
 
 Pequenos grupos são grupos constituídos pela empresa-mãe e pelas empresas filiais a incluir na consolidação e que, em base consolidada, não excedam os limites de pelo menos dois dos três critérios seguintes, à data do balanço da empresa-mãe:
 
-a) Total do balanço: 4 000 000 EUR;
+a) Total do balanço: 5 000 000 EUR;
 
-b) Volume de negócios líquido: 8 000 000 EUR;
+b) Volume de negócios líquido: 10 000 000 EUR;
 
 c) Número médio de empregados durante o período: 50.
 
-Os Estados-Membros podem definir limiares que excedam os limiares indicados nas alíneas a) e b) do primeiro parágrafo. No entanto, esses limiares não podem exceder os montantes de 6 000 000 EUR para o total do balanço e de 12 000 000 EUR para o volume de negócios líquido.
+Os Estados-Membros podem definir limiares superiores aos previstos nas alíneas a) e b) do primeiro parágrafo, mas tais limiares não poderão exceder 7 500 000 EUR em termos de total do balanço nem 15 000 000 EUR em termos de volume de negócios líquido.
 
 6.
 
 Grupos médios são grupos que não sejam pequenos grupos e que são constituídos pela empresa-mãe e pelas empresas filiais a incluir na consolidação e que, em base consolidada, não excedam os limites de pelo menos dois dos três critérios seguintes, à data do balanço da empresa-mãe:
 
-a) Total do balanço: 20 000 000 EUR;
+a) Total do balanço: 25 000 000 EUR;
 
-b) Volume de negócios líquido: 40 000 000 EUR;
+b) Volume de negócios líquido: 50 000 000 EUR;
 
 c) Número médio de empregados durante o período: 250.
 
@@ -68,9 +68,9 @@ c) Número médio de empregados durante o período: 250.
 
 Grandes grupos são grupos constituídos pela empresa-mãe e pelas empresas filiais a incluir na consolidação e que, em base consolidada, excedam os limites de pelo menos dois dos três critérios seguintes à data do balanço da empresa-mãe:
 
-a) Total do balanço: 20 000 000 EUR;
+a) Total do balanço: 25 000 000 EUR;
 
-b) Volume de negócios líquido: 40 000 000 EUR;
+b) Volume de negócios líquido: 50 000 000 EUR;
 
 c) Número médio de empregados durante o período: 250.
 
