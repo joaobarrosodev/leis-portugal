@@ -1,0 +1,3 @@
+###### Artigo 28.º — Publicação do livrete do criptoativo
+
+Um emitente de uma criptoficha referenciada a ativos deve publicar no seu sítio Web o livrete do criptoativo aprovado a que se refere o artigo 17.º, n.º 1, o artigo 21.º, n.º 1, e, se for caso disso, o livrete do criptoativo modificado a que se refere o artigo 25.º. O livrete do criptoativo aprovado deve estar acessível ao público à data de início da oferta pública da criptoficha referenciada a ativos ou da admissão à negociação dessa criptoficha. O livrete do criptoativo aprovado e, se for caso disso, o livrete do criptoativo modificado devem permanecer disponíveis no sítio Web do emitente enquanto a criptoficha referenciada a ativos for detida pelo público.

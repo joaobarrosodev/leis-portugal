@@ -1,0 +1,21 @@
+###### Artigo 41.º — Avaliação das aquisições potenciais de emitentes de criptofichas referenciadas a ativos
+
+1. Qualquer pessoa singular ou coletiva que, individualmente ou em concertação, pretenda adquirir, direta ou indiretamente (os «potenciais adquirentes»), uma participação qualificada num emitente de uma criptoficha referenciada a ativos, ou aumentar, direta ou indiretamente, uma tal participação qualificada, de modo que a sua percentagem de direitos de voto ou de participação no capital atinja ou ultrapasse os limiares de 20 %, 30 % ou 50 % ou que o emitente da criptoficha referenciada a ativos passe a ser sua filial, devem notificar desse facto, por escrito, a autoridade competente do emitente, indicando a dimensão da participação pretendida e as informações exigidas pelas normas técnicas de regulamentação adotadas pela Comissão em conformidade com o artigo 42.º, n.º 4.
+
+2. As pessoas singulares ou coletivas que tenham tomado a decisão de alienar, direta ou indiretamente, uma participação qualificada num emitente de uma criptoficha referenciada a ativos devem, antes da alienação dessa participação, notificar por escrito a autoridade competente dessa decisão e indicar a dimensão da participação em causa. Essas pessoas devem também notificar a autoridade competente se decidirem diminuir a sua participação qualificada de tal modo que a sua percentagem dos direitos de voto ou da participação no capital passe a ser inferior aos limiares de 10 %, 20 %, 30 % ou 50 %, ou que o emitente da criptoficha referenciada a ativos deixe de ser sua filial.
+
+3. A autoridade competente deve acusar por escrito a receção de uma notificação nos termos do n.º 1, com a maior brevidade e em qualquer caso no prazo de dois dias úteis a contar da data de receção.
+
+4. A autoridade competente avalia a aquisição potencial a que se refere o n.º 1 do presente artigo e as informações exigidas pelas normas técnicas de regulamentação adotadas pela Comissão nos termos do artigo 42.º, n.º 4, no prazo de 60 dias úteis a contar da data do aviso de receção a que se refere o n.º 3 do presente artigo. Ao acusar a receção da notificação, a autoridade competente informa o potencial adquirente da data em que termina o prazo de avaliação.
+
+5. Ao efetuar a avaliação a que se refere o n.º 4, a autoridade competente pode solicitar ao potencial adquirente quaisquer informações adicionais que sejam necessárias para a conclusão dessa avaliação. Esse pedido é efetuado antes da finalização da avaliação e, em qualquer caso, no prazo máximo de 50 dias úteis a contar da data do aviso de receção a que se refere o n.º 3. Estes pedidos devem ser apresentados por escrito e especificar as informações adicionais necessárias.
+
+A autoridade competente suspende o prazo de avaliação a que se refere o n.º 4 até ter recebido as informações adicionais mencionadas no primeiro parágrafo do presente número. A suspensão não pode ser superior a 20 dias úteis. Quaisquer outros eventuais pedidos de informações adicionais ou de esclarecimento das informações recebidas por parte da autoridade competente não podem dar lugar a uma suspensão adicional do prazo de avaliação.
+
+A autoridade competente pode prorrogar a suspensão a que se refere o segundo parágrafo do presente número por um máximo de 30 dias úteis se o potencial adquirente estiver estabelecido fora da União ou se for regulado pelo direito de um país terceiro.
+
+6. A autoridade competente que, após a conclusão da avaliação a que se refere o n.º 4, decida opor-se à aquisição potencial a que se refere o n.º 1 notifica o potencial adquirente dessa oposição no prazo de dois dias úteis e em qualquer caso antes da data mencionada no n.º 4 prorrogada, se aplicável, nos termos do n.º 5, segundo e terceiro parágrafos. A notificação deve apresentar os motivos de tal decisão.
+
+7. Caso a autoridade competente não se oponha à aquisição potencial a que se refere o n.º 1 antes da data mencionada no n.º 4, prorrogada, se aplicável, nos termos do n.º 5, segundo e terceiro parágrafos, a aquisição potencial será considerada aprovada.
+
+8. A autoridade competente pode fixar um prazo máximo para a conclusão da aquisição potencial a que se refere o n.º 1 e prorrogar esse prazo máximo, se for caso disso.

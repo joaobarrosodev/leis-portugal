@@ -1,0 +1,3 @@
+###### Artigo 128.º — Cooperação com outras autoridades
+
+Nos casos em que um emitente de uma criptoficha referenciada a ativos significativa ou um emitente de uma criptoficha de moeda eletrónica significativa exerça atividades diferentes das abrangidas pelo presente regulamento, a EBA coopera com as autoridades responsáveis pela supervisão dessas outras atividades nos termos previstos no direito nacional ou no direito da União aplicável, nomeadamente com as autoridades fiscais e as autoridades de supervisão relevantes dos países terceiros que não sejam membros do colégio a que se refere o artigo 119.º, n.º 2, alínea m).

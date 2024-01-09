@@ -1,0 +1,5 @@
+###### Artigo 11.º — Direitos dos oferentes e das pessoas que solicitam a admissão à negociação de criptoativos que não sejam criptofichas referenciadas a ativos nem criptofichas de moeda eletrónica
+
+1. Após a publicação do livrete do criptoativo nos termos do artigo 9.º e, se aplicável, do livrete do criptoativo modificado em conformidade com o artigo 12.º, os oferentes podem oferecer em toda a União criptoativos que não sejam criptofichas referenciadas a ativos nem criptofichas de moeda eletrónica, e esses criptoativos podem ser admitidos à negociação numa plataforma de negociação de criptoativos da União.
+
+2. Os oferentes e as pessoas que solicitam a admissão à negociação de um criptoativo que não seja uma criptoficha referenciada a ativos nem uma criptoficha de moeda eletrónica que tenham publicado um livrete do criptoativo nos termos do artigo 9.º e, se aplicável, um livrete do criptoativo modificado em conformidade com o artigo 12.º não estão sujeitos a quaisquer requisitos de informação adicionais em relação à oferta pública ou à admissão à negociação desse criptoativo.

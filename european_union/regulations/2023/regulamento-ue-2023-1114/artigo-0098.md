@@ -1,0 +1,3 @@
+###### Artigo 98.º — Cooperação com as demais autoridades
+
+Caso um oferente, uma pessoa que solicita a admissão à negociação, um emitente de uma criptoficha referenciada a ativos ou de uma criptoficha de moeda eletrónica ou um prestador de serviços de criptoativos exerça atividades distintas das atividades abrangidas pelo presente regulamento, as autoridades competentes cooperam com as autoridades responsáveis pela supervisão ou fiscalização dessas outras atividades nos termos do direito nacional ou do direito da União aplicável, inclusive com as autoridades fiscais e as autoridades de supervisão pertinentes de países terceiros.

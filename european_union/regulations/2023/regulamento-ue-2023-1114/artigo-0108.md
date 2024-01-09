@@ -1,0 +1,5 @@
+###### Artigo 108.º — Tratamento das reclamações pelas autoridades competentes
+
+1. As autoridades competentes estabelecem procedimentos que permitam aos clientes e a outras partes interessadas, incluindo associações de consumidores, apresentar-lhes reclamações respeitantes a alegadas infrações ao presente regulamento cometidas por oferentes, pessoas que solicitam a admissão à negociação, emitentes de criptofichas referenciadas a ativos ou criptofichas de moeda eletrónica, ou prestadores de serviços de criptoativos. As reclamações são aceites por escrito, incluindo por via eletrónica, e numa língua oficial do Estado-Membro onde a reclamação é apresentada ou numa língua aceite pelas autoridades competentes desse Estado-Membro.
+
+2. As informações sobre os procedimentos de tratamento de reclamações a que se refere o n.º 1 do presente artigo são disponibilizadas no sítio Web de cada autoridade competente e comunicadas à EBA e à ESMA. A ESMA publica hiperligações para as secções dos sítios Web das autoridades competentes relacionadas com os procedimentos de tratamento de reclamações no seu registo de criptoativos a que se refere o artigo 109.º.

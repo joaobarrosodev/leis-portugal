@@ -1,0 +1,5 @@
+###### Artigo 9.º — Publicação do livrete do criptoativo e das comunicações comerciais
+
+1. Os oferentes e as pessoas que solicitam a admissão à negociação de criptoativos que não sejam criptofichas referenciadas a ativos nem criptofichas de moeda eletrónica publicam os seus livretes do criptoativo e, se for caso disso, as suas comunicações comerciais no seu sítio Web – o qual deve estar acessível ao público –, com uma antecedência razoável relativamente à oferta pública ou à admissão à negociação desses criptoativos e, em qualquer caso, antes da respetiva data de início. Os livretes do criptoativo e, se for caso disso, as comunicações comerciais permanecem disponíveis no sítio Web dos oferentes ou das pessoas que solicitam a admissão à negociação enquanto os criptoativos forem detidos pelo público.
+
+2. Os livretes do criptoativo publicados e, se for caso disso, as comunicações comerciais devem ser idênticos à versão que foi notificada à autoridade competente relevante nos termos do artigo 8.º ou, quando aplicável, à versão modificada em conformidade com o artigo 12.º.

@@ -1,0 +1,3 @@
+###### Artigo 74.º — Liquidação ordenada dos prestadores de serviços de criptoativos
+
+Os prestadores de serviços de criptoativos que prestem os serviços referidos nos artigos 75.º a 79.º devem dispor de um plano adequado para apoiar uma liquidação ordenada das suas atividades nos termos do direito nacional aplicável, incluindo a continuidade ou a recuperação de quaisquer atividades críticas por eles realizadas. Este plano deve demonstrar a capacidade dos prestadores de serviços de criptoativos para procederem a uma liquidação ordenada sem causarem prejuízo económico indevido aos seus clientes.

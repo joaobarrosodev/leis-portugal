@@ -1,0 +1,9 @@
+###### Artigo 137.º — Taxas de supervisão
+
+1. A EBA cobra taxas aos emitentes de criptofichas referenciadas a ativos significativas e aos emitentes de criptofichas de moeda eletrónica significativas. Essas taxas cobrem as despesas suportadas pela EBA na execução das suas atribuições de supervisão relacionadas com os emitentes de criptofichas referenciadas a ativos significativas e de emitentes de criptofichas de moeda eletrónica significativas em conformidade com os artigos 117.º e 119.º, e o reembolso dos custos em que as autoridades competentes possam incorrer no exercício de atividades prosseguidas nos termos do presente regulamento, nomeadamente em resultado de uma delegação de atribuições em conformidade com o artigo 138.º.
+
+2. O montante da taxa cobrada a um emitente individual da criptoficha referenciada a ativos significativa deve ser proporcional ao volume dos seus ativos de reserva e cobrir todos os custos suportados pela EBA na execução das suas atribuições de supervisão previstas no presente regulamento.
+
+O montante da taxa cobrada a um emitente individual de uma criptoficha de moeda eletrónica significativa deve ser proporcional ao volume de emissão da criptofichas de moeda eletrónica em troca de fundos e cobrir todos os custos decorrentes da execução das atribuições de supervisão da EBA ao abrigo do presente regulamento, nomeadamente o reembolso de quaisquer custos suportados em resultado da execução dessas atribuições.
+
+3. A Comissão adota um ato delegado nos termos do artigo 139.º até 30 de junho de 2024, a fim de completar presente regulamento especificando mais pormenorizadamente o tipo de taxas, os atos sujeitos a taxas, o montante das taxas e a forma como estas devem ser pagas, bem como a metodologia para o cálculo do montante máximo por entidade a que se refere o n.º 2 do presente artigo que a EBA pode cobrar.

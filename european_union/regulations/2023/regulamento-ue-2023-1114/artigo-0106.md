@@ -1,0 +1,7 @@
+###### Artigo 106.º — Coordenação com a ESMA ou a EBA
+
+1. A ESMA ou, no caso de criptofichas referenciadas a ativos e criptofichas de moeda eletrónica, a EBA desempenha um papel de facilitação e coordenação relativamente às medidas tomadas pelas autoridades competentes nos termos do artigo 105.º. A ESMA ou, no caso de criptofichas referenciadas a ativos e criptofichas de moeda eletrónica, a EBA, assegura que as medidas tomadas por uma autoridade competente sejam justificadas e proporcionadas e que as autoridades competentes adotem uma abordagem coerente, se for caso disso.
+
+2. Após receber a notificação nos termos do artigo 105.º, n.º 3, de qualquer medida a tomar nos termos desse artigo, a ESMA ou, no caso das criptofichas referenciadas a ativos e criptofichas de moeda eletrónica, a EBA, emite um parecer sobre se a proibição ou restrição é justificada e proporcionada. Se a ESMA ou, no caso de criptofichas referenciadas a ativos e criptofichas de moeda eletrónica, a EBA, considerar que a adoção de uma medida por outras autoridades competentes é necessária para enfrentar o risco, declara este facto no seu parecer. O parecer é publicado no sítio Web da ESMA ou, no caso de criptofichas referenciadas a ativos e criptofichas de moeda eletrónica, da EBA.
+
+3. Caso uma autoridade competente se proponha tomar, tome ou se recuse a tomar medidas, contrariando um parecer emitido pela ESMA ou pela EBA nos termos do n.º 2, publica imediatamente no seu sítio Web um comunicado que explique cabalmente as suas razões para tal.
