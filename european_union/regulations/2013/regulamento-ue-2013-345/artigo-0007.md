@@ -12,6 +12,6 @@ d) Fazer uso de um elevado nível de diligência na seleção e no acompanhament
 
 e) Dispor dos conhecimentos e da compreensão adequados das empresas em carteira elegíveis em que invistam;
 
-f) Tratar os seus investidores de forma equitativa; isto não obsta a que seja dado um tratamento mais favorável a investidores privados do que a um investidor público, desde que tal tratamento seja compatível com as regras em matéria de auxílios estatais, em especial, com o artigo 21.º do Regulamento (UE) n.º 651/2014 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/7d79a9f4-e951-11eb-93a8-01aa75ed71a1.0020.02/DOC_1#E0006)), e seja divulgado no regulamento interno do fundo ou nos seus documentos constitutivos;
+f) Tratar os seus investidores de forma equitativa; isto não obsta a que seja dado um tratamento mais favorável a investidores privados do que a um investidor público, desde que tal tratamento seja compatível com as regras em matéria de auxílios estatais, em especial, com o artigo 21.º do Regulamento (UE) n.º 651/2014 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/d271c099-b469-11ee-b164-01aa75ed71a1.0021.02/DOC_1#E0006)), e seja divulgado no regulamento interno do fundo ou nos seus documentos constitutivos;
 
 g) Assegurar que nenhum investidor beneficie de tratamento preferencial, salvo se tal facto for divulgado no regulamento interno ou nos documentos constitutivos do fundo de capital de risco qualificado.
