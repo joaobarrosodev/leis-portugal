@@ -114,6 +114,8 @@
 
 [Artigo 40.º — Período transitório](artigo-0040.md)
 
+[Artigo 40.º-A — Acessibilidade da informação no ponto de acesso único europeu](artigo-0040-a.md)
+
 [Artigo 41.º — Revisão e avaliação](artigo-0041.md)
 
 [Artigo 42.º — Transposição](artigo-0042.md)
@@ -159,3 +161,5 @@
 > () Diretiva 2014/92/UE do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativa à comparabilidade das comissões relacionadas com as contas de pagamento, à mudança de conta de pagamento e ao acesso a contas de pagamento com características básicas (JO L 257 de 28.8.2014, p. 214).
 
 > () Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+
+> ([^1^](http://publications.europa.eu/resource/cellar/08a63187-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, que cria um ponto de acesso único europeu destinado a permitir um acesso centralizado a informações publicamente disponíveis em relação a serviços financeiros, mercados de capitais e sustentabilidade (JO L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj).

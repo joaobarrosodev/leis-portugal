@@ -12,7 +12,7 @@ Para efeitos da presente diretiva, entende-se por:
 
 3) «Mediador de seguros», uma pessoa singular ou coletiva, com exceção de empresas de seguros ou resseguros e dos seus empregados e de mediadores de seguros a título acessório, que inicie ou exerça, mediante remuneração, a atividade de distribuição de seguros;
 
-4) «Mediador de seguros a título acessório», uma pessoa singular ou coletiva, com exceção das instituições de crédito ou de empresas de investimento definidas no artigo 4.º, n.º 1, pontos 1 e 2, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/754114ab-69f3-11ea-b735-01aa75ed71a1.0019.03/DOC_2#E0001)), que inicie ou exerça, mediante remuneração, a atividade de distribuição de seguros numa base acessória, desde que estejam reunidas as seguintes condições:
+4) «Mediador de seguros a título acessório», uma pessoa singular ou coletiva, com exceção das instituições de crédito ou de empresas de investimento definidas no artigo 4.º, n.º 1, pontos 1 e 2, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/08a63187-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0001)), que inicie ou exerça, mediante remuneração, a atividade de distribuição de seguros numa base acessória, desde que estejam reunidas as seguintes condições:
 
 a) a atividade profissional principal dessa pessoa singular ou coletiva não consiste na distribuição de seguros;
 
@@ -22,7 +22,7 @@ c) os produtos de seguros em causa não incluem seguros de vida nem cobrem risco
 
 5) «Mediador de resseguros», uma pessoa singular ou coletiva, com exceção das empresas de resseguros ou dos seus empregados, que inicie ou exerça, mediante remuneração, a atividade de distribuição de resseguros;
 
-6) «Empresa de seguros», uma empresa na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/754114ab-69f3-11ea-b735-01aa75ed71a1.0019.03/DOC_2#E0002));
+6) «Empresa de seguros», uma empresa na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/08a63187-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0002));
 
 7) «Empresa de resseguros», uma empresa na aceção do artigo 13.º, ponto 4, da Diretiva 2009/138/CE;
 
