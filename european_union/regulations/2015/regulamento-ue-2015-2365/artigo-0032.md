@@ -34,19 +34,19 @@ e) As autoridades competentes que supervisionam as CCP com acesso aos repositór
 
 f) As autoridades competentes que supervisionam as plataformas de negociação dos contratos comunicados;
 
-g) Os membros relevantes do SEBC, incluindo o BCE no exercício das suas atribuições no âmbito de um mecanismo único de supervisão ao abrigo do Regulamento (UE) n.º 1024/2013 do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/bf2d867b-22da-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0015));
+g) Os membros relevantes do SEBC, incluindo o BCE no exercício das suas atribuições no âmbito de um mecanismo único de supervisão ao abrigo do Regulamento (UE) n.º 1024/2013 do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/087de906-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0015));
 
 h) As autoridades competentes de países terceiros que tenham celebrado acordos internacionais com a União nos termos do artigo 75.º;
 
-i) As autoridades de supervisão designadas ao abrigo do artigo 4.º da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/bf2d867b-22da-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0016));
+i) As autoridades de supervisão designadas ao abrigo do artigo 4.º da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/087de906-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0016));
 
 j) As autoridades relevantes dos valores mobiliários e dos mercados da União com responsabilidades e mandatos no domínio da supervisão dos contratos, dos mercados, dos participantes e dos subjacentes abrangidos pelo âmbito de aplicação do presente regulamento;
 
 k) As autoridades competentes de países terceiros que tenham celebrado acordos de cooperação com a ESMA nos termos do artigo 76.º;
 
-l) A Agência de Cooperação dos Reguladores da Energia, criada pelo Regulamento (UE) n.º 713/2009 do Parlamento Europeu e do Conselho ([^*3^](http://publications.europa.eu/resource/cellar/bf2d867b-22da-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0017))
+l) A Agência de Cooperação dos Reguladores da Energia, criada pelo Regulamento (UE) n.º 713/2009 do Parlamento Europeu e do Conselho ([^*3^](http://publications.europa.eu/resource/cellar/087de906-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0017))
 
-m) As autoridades de resolução designadas ao abrigo do artigo 3.º da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^*4^](http://publications.europa.eu/resource/cellar/bf2d867b-22da-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0018));
+m) As autoridades de resolução designadas ao abrigo do artigo 3.º da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^*4^](http://publications.europa.eu/resource/cellar/087de906-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0018));
 
 n) O Conselho Único de Resolução criado pelo Regulamento (UE) n.º 806/2014;
 

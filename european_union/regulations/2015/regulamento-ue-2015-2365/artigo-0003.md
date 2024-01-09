@@ -8,21 +8,21 @@ Para efeitos do presente regulamento, entende-se por:
 
 3) «Contraparte financeira»:
 
-a) Uma empresa de investimento autorizada nos termos da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/bf2d867b-22da-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0001));
+a) Uma empresa de investimento autorizada nos termos da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/087de906-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0001));
 
-b) Uma instituição de crédito autorizada nos termos da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/bf2d867b-22da-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0002)) ou do Regulamento (UE) n.º 1024/2013;
+b) Uma instituição de crédito autorizada nos termos da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/087de906-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0002)) ou do Regulamento (UE) n.º 1024/2013;
 
-c) Uma empresa de seguros ou uma empresa de resseguros autorizadas nos termos da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/bf2d867b-22da-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0003));
+c) Uma empresa de seguros ou uma empresa de resseguros autorizadas nos termos da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/087de906-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0003));
 
 d) Um OICVM e, se necessário, a respetiva sociedade gestora, autorizados nos termos da Diretiva 2009/65/CE;
 
 e) Um FIA gerido por GFIA autorizados ou registados nos termos da Diretiva 2011/61/UE;
 
-f) Uma instituição de realização de planos de pensões profissionais autorizada ou registada nos termos da Diretiva 2003/41/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/bf2d867b-22da-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0004));
+f) Uma instituição de realização de planos de pensões profissionais autorizada ou registada nos termos da Diretiva 2003/41/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/087de906-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0004));
 
 g) Uma contraparte central autorizada nos termos do Regulamento (UE) n.º 648/2012;
 
-h) Uma central de valores mobiliários autorizada nos termos do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/bf2d867b-22da-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0005));
+h) Uma central de valores mobiliários autorizada nos termos do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/087de906-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0005));
 
 i) Uma entidade de um país terceiro que teria de ser autorizada ou registada nos termos dos atos legislativos referidos nas alíneas a) a h) se estivesse estabelecida na União;
 
@@ -66,6 +66,6 @@ d) Uma operação de empréstimo com imposição de margem;
 
 16) «Instrumento financeiro», um instrumento financeiro na aceção do artigo 4.º, n.º 1, ponto 15, da Diretiva 2014/65/UE;
 
-17) «Mercadoria», uma mercadoria na aceção do artigo 2.º, ponto 1, do Regulamento (CE) n.º 1287/2006 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/bf2d867b-22da-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0006));
+17) «Mercadoria», uma mercadoria na aceção do artigo 2.º, ponto 1, do Regulamento (CE) n.º 1287/2006 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/087de906-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0006));
 
 18) «*Swap* de retorno total», um contrato de derivados na aceção do artigo 2.º, ponto 7, do Regulamento (UE) n.º 648/2012, em que uma contraparte paga um montante equivalente ao desempenho económico total, incluindo rendimentos de juros e remunerações, ganhos e perdas decorrentes de movimentos de preços e perdas de crédito, de uma obrigação de referência à outra contraparte.

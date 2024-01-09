@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2015-12-23 | Regulamento (UE) 2015/2365 do Parlamento Europeu e do Conselho de 25 de novembro de 2015 |
 | 2022-08-12 | REGULAMENTO DELEGADO (UE) 2019/463 e mais 1 ato |
+| 2024-01-09 | REGULAMENTO (UE) 2023/2869 |

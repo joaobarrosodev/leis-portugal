@@ -20,19 +20,19 @@ f) Os membros relevantes do SEBC, incluindo o Banco Central Europeu (BCE) no exe
 
 g) As autoridades relevantes de um país terceiro em relação ao qual tenha sido adotado um ato de execução por força do artigo 19.º, n.º 1;
 
-h) As autoridades de supervisão designadas ao abrigo do artigo 4.º da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/bf2d867b-22da-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0008));
+h) As autoridades de supervisão designadas ao abrigo do artigo 4.º da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/087de906-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0008));
 
 i) As autoridades relevantes dos valores mobiliários e dos mercados da União com responsabilidades e mandatos no domínio da supervisão das operações, dos mercados, dos participantes e dos ativos abrangidos pelo âmbito de aplicação do presente regulamento;
 
-j) A Agência de Cooperação dos Reguladores da Energia criada pelo Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/bf2d867b-22da-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0009));
+j) A Agência de Cooperação dos Reguladores da Energia criada pelo Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/087de906-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0009));
 
-k) As autoridades de resolução designadas ao abrigo do artigo 3.º da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/bf2d867b-22da-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0010));
+k) As autoridades de resolução designadas ao abrigo do artigo 3.º da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/087de906-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0010));
 
-l) O Conselho Único de Resolução criado pelo Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/bf2d867b-22da-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0011));
+l) O Conselho Único de Resolução criado pelo Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/087de906-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0011));
 
 m) As autoridades a que se refere o artigo 16.º, n.º 1;
 
-n) As autoridades de resolução designadas nos termos do artigo 3.º do Regulamento (UE) 2021/23 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/bf2d867b-22da-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0012)).
+n) As autoridades de resolução designadas nos termos do artigo 3.º do Regulamento (UE) 2021/23 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/087de906-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0012)).
 
 3.
 

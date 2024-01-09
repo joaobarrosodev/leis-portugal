@@ -16,7 +16,7 @@ As OFVM a que se refere a alínea a) do segundo parágrafo são notificadas 190 
 
 2. As contrapartes sujeitas à obrigação de notificação podem delegar a notificação dos elementos das OFVM.
 
-3. Caso uma contraparte financeira realize uma OFVM com uma contraparte não financeira que, à data do balanço, não exceda os limites de pelo menos dois dos três critérios definidos no artigo 3.º, n.º 3, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/bf2d867b-22da-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0007)), a contraparte financeira é responsável pela notificação em nome de ambas as contrapartes.
+3. Caso uma contraparte financeira realize uma OFVM com uma contraparte não financeira que, à data do balanço, não exceda os limites de pelo menos dois dos três critérios definidos no artigo 3.º, n.º 3, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/087de906-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0007)), a contraparte financeira é responsável pela notificação em nome de ambas as contrapartes.
 
 Caso a contraparte das OFVM seja um OICVM gerido por uma sociedade gestora, a sociedade gestora é responsável pela notificação, em nome desse OICVM.
 
