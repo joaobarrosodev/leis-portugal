@@ -20,7 +20,7 @@ g) Dificuldades enfrentadas pelas entidades regulamentadas, ou por outras entida
 
 h) Sanções importantes e outras medidas excepcionais tomadas pelas autoridades competentes ao abrigo das regras sectoriais ou das disposições da presente directiva.
 
-As autoridades competentes podem trocar aquelas informações com as seguintes autoridades, sempre que tal seja necessário para o exercício das respectivas funções relativas a entidades regulamentadas de um conglomerado financeiro, de acordo com as regras sectoriais: bancos centrais, Sistema Europeu de Bancos Centrais, Banco Central Europeu e Comité Europeu do Risco Sistémico, nos termos do artigo 15.º do Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010, relativo à supervisão macroprudencial do sistema financeiro da União Europeia e que cria o Comité Europeu do Risco Sistémico ([^20^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#E0020)).
+As autoridades competentes podem trocar aquelas informações com as seguintes autoridades, sempre que tal seja necessário para o exercício das respectivas funções relativas a entidades regulamentadas de um conglomerado financeiro, de acordo com as regras sectoriais: bancos centrais, Sistema Europeu de Bancos Centrais, Banco Central Europeu e Comité Europeu do Risco Sistémico, nos termos do artigo 15.º do Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010, relativo à supervisão macroprudencial do sistema financeiro da União Europeia e que cria o Comité Europeu do Risco Sistémico ([^20^](http://publications.europa.eu/resource/cellar/2a9c4f7a-b47e-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0020)).
 
 2.
 
