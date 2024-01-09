@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-12-21 | Resolução n.º 24/2011 |
+| 2024-01-09 | Resolução n.º 3/2023-PG e mais 1 ato |

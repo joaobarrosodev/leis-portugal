@@ -92,7 +92,7 @@
 
 [Artigo 33.º — Acções](anexo/artigo-0033.md)
 
-[Artigo 34.º — Relato de Relatório](anexo/artigo-0034.md)
+[Artigo 34.º — Relato de Auditoria](anexo/artigo-0034.md)
 
 [Artigo 35.º — Contraditório](anexo/artigo-0035.md)
 
