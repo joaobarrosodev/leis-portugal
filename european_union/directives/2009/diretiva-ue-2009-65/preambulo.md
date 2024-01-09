@@ -35,6 +35,7 @@ que coordena as disposições legislativas, regulamentares e administrativas res
 | SECÇÃO 1 | Publicação de um prospecto e de relatórios periódicos |
 | SECÇÃO 2 | Publicação de outras informações |
 | SECÇÃO 3 | Informações fundamentais destinadas aos investidores |
+| SECÇÃO 4 | Acessibilidade da informação no ponto de acesso único europeu |
 | CAPÍTULO X | OBRIGAÇÕES GERAIS DO OICVM |
 | CAPÍTULO XI | DISPOSIÇÕES ESPECIAIS APLICÁVEIS AOS OICVM QUE COMERCIALIZEM AS SUAS UNIDADES DE PARTICIPAÇÃO EM ESTADOS-MEMBROS DIVERSOS DAQUELES EM QUE ESTÃO ESTABELECIDOS |
 | CAPÍTULO XII | DISPOSIÇÕES RELATIVAS ÀS AUTORIDADES ENCARREGADAS DA AUTORIZAÇÃO E DA SUPERVISÃO |
