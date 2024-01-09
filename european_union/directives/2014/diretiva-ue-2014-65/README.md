@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-01-01 | DIRECTIVA (UE) 2019/2177 |
 | 2022-02-28 | DIRETIVA (UE) 2021/338 |
 | 2023-03-23 | REGULAMENTO (UE) 2022/858 |
+| 2024-01-09 | DIRETIVA (UE) 2023/2864 |
