@@ -1,6 +1,8 @@
 ###### Artigo 8. — Transparência da promoção de características ambientais ou sociais na divulgação de informações pré‐contratuais
 
-1. Sempre que um produto financeiro promova, entre outras, características ambientais ou sociais, ou uma combinação destas características, desde que as empresas em que são efetuados os investimentos respeitem as práticas de boa governação, as informações a divulgar nos termos do artigo 6.º, n.^os^ 1 e 3, devem incluir o seguinte:
+1.
+
+Sempre que um produto financeiro promova, entre outras, características ambientais ou sociais, ou uma combinação destas características, desde que as empresas em que são efetuados os investimentos respeitem as práticas de boa governação, as informações a divulgar nos termos do artigo 6.º, n.^os^ 1 e 3, devem incluir o seguinte:
 
 a) Informações sobre o modo como essas características são alcançadas;
 
@@ -8,7 +10,7 @@ b) Se tiver sido designado um índice de referência, informações sobre se e d
 
 2. Os intervenientes no mercado financeiro incluem, nas informações a divulgar nos termos do artigo 6.º, n.^os^ 1 e 3, uma indicação do local onde é possível consultar a metodologia utilizada para o cálculo do índice referido no n.º 1 do presente artigo.
 
-2-A. Sempre que os intervenientes no mercado financeiro disponibilizarem um produto financeiro a que se refere o artigo 6.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/55b6a4d3-c5ef-11ea-b3a4-01aa75ed71a1.0020.02/DOC_1#E0002)), incluem nas informações a divulgar nos termos do artigo 6.º, n.^os^ 1 e 3, do presente regulamento, as informações exigidas por força do artigo 6.º do Regulamento (UE) 2020/852.
+2-A. Sempre que os intervenientes no mercado financeiro disponibilizarem um produto financeiro a que se refere o artigo 6.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/f17a3a6b-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0002)), incluem nas informações a divulgar nos termos do artigo 6.º, n.^os^ 1 e 3, do presente regulamento, as informações exigidas por força do artigo 6.º do Regulamento (UE) 2020/852.
 
 3. As ESA elaboram, através do Comité Conjunto, projetos de normas técnicas de regulamentação que especifiquem em pormenor o teor e a apresentação das informações a divulgar nos termos dos n.^os^ 1 e 2 do presente artigo.
 
