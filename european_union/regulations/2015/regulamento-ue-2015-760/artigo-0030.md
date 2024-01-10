@@ -1,19 +1,35 @@
-###### Artigo 30.º — Requisitos adicionais para a comercialização de ELTIF junto de investidores não profissionais
+###### Artigo 30.º — Requisitos específicos para a distribuição e comercialização de ELTIF junto de investidores não profissionais
 
-1. As unidades de participação ou as ações de um ELTIF podem ser comercializadas junto de investidores não profissionais desde que o gestor do ELTIF ou o distribuidor lhes preste o aconselhamento de investimento adequado.
+1. As unidades de participação ou ações de um ELTIF só podem ser comercializadas junto de um investidor não profissional se tiver sido efetuada uma avaliação da adequação nos termos do artigo 25.º, n.º 2, da Diretiva 2014/65/UE e se tiver sido facultado a esse investidor não profissional um documento relativo à adequação, nos termos do artigo 25.º, n.º 6, segundo e terceiro parágrafos dessa diretiva.
 
-2. O gestor de um ELTIF só pode propor ou colocar diretamente unidades de participação ou ações do ELTIF junto de investidores não profissionais se estiver autorizado a prestar os serviços referidos no artigo 6.º, n.º 4, alínea a), e alínea b), subalínea i), da Diretiva 2011/61/UE, e após ter realizado o teste de adequação a que se refere o artigo 28.º, n.º 1, do presente regulamento.
+A avaliação da adequação a que se refere o primeiro parágrafo do presente número é efetuada quer no caso de os investidores não profissionais adquirirem as unidades de participação ou ações dos ELTIF a um distribuidor ou a um gestor de ELTIF, quer no caso de as adquirirem no mercado secundário, nos termos do artigo 19.º do presente regulamento.
 
-3. Caso a carteira de instrumentos financeiros de um potencial investidor não profissional não seja superior a 500 000 EUR, o gestor do ELTIF ou os distribuidores, após terem realizado o teste de adequação referido no artigo 28.º, n.º 1, e prestado o aconselhamento de investimento adequado, devem assegurar, com base nas informações fornecidas pelo potencial investidor não profissional, que este não invista um montante agregado superior a 10 % da sua carteira de instrumentos financeiros em ELTIF e que o montante mínimo inicial investido num ou mais ELTIF seja 10 000 EUR.
+O consentimento explícito do investidor não profissional, indicando que o investidor compreende os riscos de investir num ELTIF, é obtido se estiverem preenchidas todas as seguintes condições:
 
-O potencial investidor não profissional é responsável por prestar informações exatas sobre a sua carteira de instrumentos financeiros e sobre os seus investimentos em ELTIF ao gestor do ELTIF ou ao distribuidor, tal como referido no primeiro parágrafo.
+a) A avaliação da adequação não é fornecida no contexto de um aconselhamento de investimento;
 
-Para efeitos do presente número, entende-se que uma carteira de instrumentos financeiros inclui depósitos em numerário e instrumentos financeiros, mas não instrumentos financeiros dados a título de garantia.
+b) O ELTIF não é considerado adequado para o investidor não profissional com base na avaliação da adequação efetuada nos termos do primeiro parágrafo;
 
-4. O regulamento ou os documentos constitutivos de um ELTIF comercializado junto de investidores não profissionais devem prever que todos os investidores beneficiem de igualdade de tratamento, e que não sejam concedidos tratamentos preferenciais ou benefícios económicos específicos a investidores individuais ou a grupos de investidores.
+c) O investidor não profissional deseja avançar com a transação, apesar de o ELTIF não ser considerado adequado para esse investidor.
 
-5. A forma jurídica de um ELTIF comercializado junto de investidores não profissionais não acarreta mais nenhum encargo para o investidor não profissional nem exige compromissos adicionais em nome desse investidor para além do compromisso de capital inicial.
+O distribuidor ou, no caso de serem propostas ou colocadas diretamente unidades de participação ou ações do ELTIF junto de um investidor não profissional, o gestor do ELTIF cria um registo, tal como referido no artigo 25.º, n.º 5, da Diretiva 2014/65/UE.
 
-6. Os investidores não profissionais podem cancelar a sua subscrição e ser reembolsados sem penalização durante o período de subscrição e, pelo menos, duas semanas a contar da data de subscrição de unidades de participação ou de ações do ELTIF.
+2.
 
-7. O gestor de um ELTIF comercializado junto de investidores não profissionais estabelece procedimentos e mecanismos adequados para o tratamento das queixas dos investidores não profissionais, que permitam que estes apresentem queixas na língua oficial ou numa das línguas oficiais do seu Estado-Membro.
+O distribuidor ou, no caso de serem propostas ou colocadas diretamente unidades de participação ou ações do ELTIF junto de um investidor não profissional, o gestor do ELTIF emite um alerta claro, por escrito, informando o investidor não profissional do seguinte:
+
+a) Caso a duração de um ELTIF proposto ou colocado junto de investidores não profissionais seja superior a 10 anos, que o produto ELTIF pode não ser adequado para investidores não profissionais incapazes de manter um compromisso tão prolongado e ilíquido;
+
+b) Se o regulamento ou os documentos constitutivos de um ELTIF previrem a possibilidade de correspondência de unidades de participação ou ações do ELTIF, nos termos do artigo 19.º, n.º 2-A, indicando ao investidor não profissional que a disponibilidade de uma tal possibilidade não lhe garante nem lhe confere um direito de saída ou de resgate das suas unidades de participação ou ações do ELTIF em questão.
+
+3. Os n.^os^ 1 e 2 não são aplicáveis se o investidor não profissional for membro de quadros superiores ou um gestor de carteiras, administrador, diretor ou um agente ou trabalhador do gestor do ELTIF, ou de uma filial do gestor do ELTIF, e tiver conhecimentos suficientes sobre o ELTIF.
+
+4. Os ELTIF de alimentação divulgam em todas as comunicações promocionais que investem permanentemente 85 % ou mais dos seus ativos em unidades de participação ou ações do ELTIF principal.
+
+5. O regulamento ou os documentos constitutivos de um ELTIF comercializado junto de investidores não profissionais nas pertinentes categorias de ações e unidades de participação devem prever que todos os investidores beneficiem de igualdade de tratamento, e que não sejam concedidos tratamentos preferenciais ou benefícios económicos específicos a investidores individuais ou a grupos de investidores na pertinente categoria ou pertinentes categorias.
+
+6. A forma jurídica de um ELTIF comercializado junto de investidores não profissionais não acarreta mais nenhum encargo para o investidor não profissional nem exige compromissos adicionais em nome desse investidor para além do compromisso de capital inicial.
+
+7. Os investidores não profissionais podem cancelar a sua subscrição e ser reembolsados sem penalização durante o período de subscrição e durante um período de duas semanas a contar da assinatura do compromisso ou do acordo de subscrição inicial das unidades de participação ou ações do ELTIF.
+
+8. O gestor de um ELTIF comercializado junto de investidores não profissionais deve estabelecer procedimentos e mecanismos adequados para o tratamento das queixas dos investidores não profissionais, que permitam que estes apresentem queixas na língua oficial ou numa das línguas oficiais do seu Estado-Membro.

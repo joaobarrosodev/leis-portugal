@@ -1,6 +1,8 @@
 ###### Artigo 25.º — Divulgação dos custos
 
-1. O prospeto deve informar os investidores de forma bem visível sobre o nível dos diferentes custos por eles direta ou indiretamente suportados. Esses custos devem ser agrupados nas seguintes rubricas:
+1.
+
+O prospeto deve informar os investidores de forma bem visível sobre o nível dos diferentes custos por eles direta ou indiretamente suportados. Esses custos devem ser agrupados nas seguintes rubricas:
 
 a) Custos de criação do ELTIF;
 
@@ -12,7 +14,7 @@ d) Custos de distribuição;
 
 e) Outros custos, incluindo custos administrativos, regulamentares, depositários, de custódia, de serviços profissionais e de auditoria.
 
-2. O prospeto deve divulgar uma relação global entre os custos e o capital do ELTIF.
+2. O prospeto deve divulgar uma relação global entre os custos do ELTIF.
 
 3. A ESMA elabora projetos de normas técnicas de regulamentação que especifiquem as definições comuns, os métodos de cálculo e os formatos de apresentação dos custos referidos no n.º 1 e da relação global referida no n.º 2.
 

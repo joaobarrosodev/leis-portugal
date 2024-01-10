@@ -6,13 +6,13 @@
 
 3. O gestor de um ELTIF deve especificar às autoridades competentes, em relação a cada ELTIF que gere, se tenciona comercializá-lo, ou não, junto de investidores não profissionais.
 
-4. Além da documentação e das informações exigidas nos termos dos artigos 31.º e 32.º da Diretiva 2011/61/UE, o gestor do ELTIF deve fornecer às autoridades competentes:
+4.
 
-a) O prospeto do ELTIF;
+Além da documentação e das informações exigidas nos termos dos artigos 31.º e 32.º da Diretiva 2011/61/UE, o gestor do ELTIF deve fornecer às autoridades competentes:
 
-b) O documento de informação fundamental do ELTIF, em caso de comercialização junto de investidores não profissionais; e
+a) O prospeto do ELTIF; e
 
-c) Informações sobre os mecanismos referidos no artigo 26.º.
+b) O documento de informação fundamental do ELTIF, em caso de comercialização junto de investidores não profissionais.
 
 5. A competência e os poderes das autoridades competentes, nos termos dos artigos 31.º e 32.º da Diretiva 2011/61/UE, devem ser entendidos como referindo-se também à comercialização de ELTIF junto de investidores não profissionais e como abrangendo os requisitos adicionais estabelecidos no presente regulamento.
 

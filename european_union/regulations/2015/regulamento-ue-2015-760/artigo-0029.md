@@ -21,3 +21,13 @@ c) A reutilização reverta em benefício do ELTIF e seja do interesse dos deten
 d) A transação esteja coberta por garantias líquidas de elevada qualidade recebidas pelo ELTIF no âmbito de um acordo com transferência de titularidade.
 
 O valor de mercado da garantia referida no segundo parágrafo, alínea d), deve corresponder, permanentemente, pelo menos ao valor de mercado dos ativos reutilizados acrescido de um prémio.
+
+6. No caso de uma estrutura do tipo fundo principal/fundo de alimentação, o ELTIF principal deve fornecer ao ELTIF de alimentação todos os documentos e informações necessários para que este último cumpra os requisitos do presente regulamento. Para esse efeito, o ELTIF de alimentação deve celebrar um acordo com o ELTIF principal.
+
+O acordo referido no primeiro parágrafo deve ser disponibilizado, mediante pedido e gratuitamente, a todos os detentores de unidades de participação ou ações. Caso o ELTIF principal e o ELTIF de alimentação sejam geridos pelo mesmo gestor do ELTIF, o acordo pode ser substituído por normas internas de conduta no exercício da atividade que garantam o cumprimento dos requisitos do presente número.
+
+7. Caso os depositários do ELTIF principal e do ELTIF de alimentação sejam diferentes, esses depositários devem celebrar um acordo de troca de informações destinado a assegurar o cumprimento dos deveres de ambos os depositários. Até à entrada em vigor do referido acordo, é vedado ao ELTIF de alimentação o investimento em unidades de participação do ELTIF principal.
+
+Caso cumpram os requisitos do presente número, nem o depositário do ELTIF principal nem o depositário do ELTIF de alimentação podem ser considerados como estando a infringir quaisquer regras que restrinjam a divulgação de informações ou relativas à proteção de dados impostas por contrato ou disposição legal, regulamentar ou administrativa. O referido cumprimento não acarreta para aqueles depositários ou para qualquer pessoa que aja por conta dos mesmos qualquer tipo de responsabilidade.
+
+O ELTIF de alimentação ou, se for caso disso, o respetivo gestor é responsável por comunicar ao respetivo depositário todas as informações sobre o ELTIF principal que sejam necessárias para o cumprimento dos deveres do depositário do ELTIF de alimentação. O depositário do ELTIF principal informa de imediato as autoridades competentes do Estado-Membro de origem do ELTIF principal, do ELTIF de alimentação ou, se for caso disso, do gestor e do depositário do ELTIF de alimentação de quaisquer irregularidades detetadas no respeitante ao ELTIF principal que se considere terem repercussões negativas no ELTIF de alimentação.

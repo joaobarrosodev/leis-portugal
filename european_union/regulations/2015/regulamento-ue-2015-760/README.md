@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2015-05-19 | Regulamento (UE) 2015/760 do Parlamento Europeu e do Conselho, de 29 de abril de 2015 |
+| 2024-01-10 | REGULAMENTO (UE) 2023/606 e mais 1 ato |

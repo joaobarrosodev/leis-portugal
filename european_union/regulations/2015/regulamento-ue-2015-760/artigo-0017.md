@@ -1,12 +1,14 @@
 ###### Artigo 17.º — Aplicação das regras de composição e diversificação de carteiras
 
-1. O limite de investimento fixado no artigo 13.º, n.º 1:
+1.
 
-a) Aplica-se à data especificada no regulamento ou nos documentos constitutivos do ELTIF;
+Os requisitos de composição e diversificação da carteira estabelecidos no artigo 13.º devem:
 
-b) Deixa de se aplicar assim que o ELTIF começar a vender ativos para resgatar as unidades de participação ou as ações dos investidores após o fim da vida do ELTIF;
+a) Aplicar-se à data especificada no regulamento ou nos documentos constitutivos do ELTIF;
 
-c) É suspenso temporariamente caso o ELTIF reúna capital adicional ou reduza o capital existente, desde que essa suspensão não se prolongue por mais de 12 meses.
+b) Deixar de se aplicar assim que o ELTIF comece a vender ativos para resgatar as unidades de participação ou as ações dos investidores após o fim da vida do ELTIF;
+
+c) Ser suspensos temporariamente caso o ELTIF reúna capital adicional ou reduza o capital existente, desde que essa suspensão não se prolongue por mais de 12 meses.
 
 A data a que se refere o primeiro parágrafo, alínea a), deve ter em conta as especificidades e as características dos ativos nos quais o ELTIF invista, e não pode ser posterior a cinco anos a contar da data de autorização do ELTIF ou à data em que o ELTIF cumpra metade da sua vida, determinada nos termos do artigo 18.º, n.º 3, consoante o que ocorrer primeiro. Em circunstâncias excecionais, a autoridade competente do ELTIF pode autorizar, mediante a apresentação de um plano de investimento devidamente justificado, uma prorrogação desse prazo por mais um ano, no máximo.
 

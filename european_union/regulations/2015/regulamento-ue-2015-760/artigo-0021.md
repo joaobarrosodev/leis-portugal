@@ -1,8 +1,10 @@
 ###### Artigo 21.º — Alienação de ativos dos ELTIF
 
-1. Os ELTIF devem estabelecer um programa detalhado para a alienação ordenada dos seus ativos, a fim de resgatar as unidades de participação ou as ações dos investidores após o fim da vida do ELTIF, e devem divulgá-lo à autoridade competente do ELTIF no prazo máximo de um ano antes da data do fim da vida do ELTIF.
+1. Os ELTIF devem informar a respetiva autoridade competente da alienação ordenada dos seus ativos, a fim de resgatar as unidades de participação ou as ações dos investidores após o fim da vida do ELTIF, no prazo máximo de um ano antes da data do fim da vida do ELTIF. Mediante o pedido por parte da autoridade competente do ELTIF, este deve apresentar à autoridade competente do ELTIF um programa detalhado para a alienação ordenada dos seus ativos.
 
-2. O programa referido no n.º 1 inclui, nomeadamente:
+2.
+
+O programa referido no n.º 1 inclui, nomeadamente:
 
 a) Uma avaliação do mercado dos potenciais compradores;
 
