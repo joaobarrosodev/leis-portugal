@@ -1,6 +1,6 @@
-###### Artigo 11.º-C — Rotulagem dos produtos do tabaco para fumar, com exceção dos cigarros, do tabaco de enrolar e do tabaco para cachimbo de água
+###### Artigo 11.º-C — Rotulagem dos produtos do tabaco para fumar, com exceção dos cigarros, do tabaco de enrolar, do tabaco para cachimbo de água e dos produtos de tabaco aquecido
 
-1 - Ficam isentos da obrigação de ostentar a mensagem informativa prevista no n.º 2 do artigo 11.º-A e as advertências de saúde combinadas previstas no artigo 11.º-B, os produtos do tabaco para fumar, com exceção dos cigarros, do tabaco de enrolar e do tabaco para cachimbo de água.
+1 - Ficam isentos da obrigação de ostentar a mensagem informativa prevista no n.º 2 do artigo 11.º-A e as advertências de saúde combinadas previstas no artigo anterior os produtos do tabaco para fumar, com exceção dos cigarros, do tabaco de enrolar, do tabaco para cachimbo de água e dos produtos de tabaco aquecido, na medida em que sejam produtos de tabaco para fumar, conforme definidos na alínea nn) do artigo 2.º
 
 2 - Nos casos previstos no número anterior, e para além da advertência geral prevista no n.º 1 do artigo 11.º-A, cada embalagem individual e cada embalagem exterior desses produtos deve ostentar uma das advertências em texto enumeradas no anexo II à presente lei.
 
@@ -23,6 +23,8 @@
 11 - O texto das advertências de saúde deve ser paralelo ao texto principal da superfície reservada para essas advertências.
 
 12 - As advertências de saúde devem ser rodeadas de uma moldura negra de largura não inferior a 3 mm e não superior a 4 mm, sendo que essa moldura deve figurar fora da superfície reservada às advertências de saúde.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 5/2024 - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/lei/5-2024-836604894), em vigor a partir de 2024-01-16
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2017 - Diário da República n.º 149/2017, Série I de 2017-08-03](https://diariodarepublica.pt/dr/detalhe/lei/63-2017-107805893), em vigor a partir de 2018-01-01
 

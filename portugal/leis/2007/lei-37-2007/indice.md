@@ -42,9 +42,9 @@
 
 [Artigo 11.º-A — Advertências gerais e mensagens informativas nos produtos do tabaco para fumar](artigo-0011-a.md)
 
-[Artigo 11.º-B — Advertências de saúde combinadas para produtos do tabaco para fumar, incluindo cigarros, tabaco de enrolar e tabaco para cachimbo de água](artigo-0011-b.md)
+[Artigo 11.º-B — Advertências de saúde combinadas para produtos do tabaco para fumar, incluindo cigarros, tabaco de enrolar, tabaco para cachimbo de água e produtos de tabaco aquecido](artigo-0011-b.md)
 
-[Artigo 11.º-C — Rotulagem dos produtos do tabaco para fumar, com exceção dos cigarros, do tabaco de enrolar e do tabaco para cachimbo de água](artigo-0011-c.md)
+[Artigo 11.º-C — Rotulagem dos produtos do tabaco para fumar, com exceção dos cigarros, do tabaco de enrolar, do tabaco para cachimbo de água e dos produtos de tabaco aquecido](artigo-0011-c.md)
 
 [Artigo 11.º-D — Rotulagem de produtos do tabaco sem combustão](artigo-0011-d.md)
 

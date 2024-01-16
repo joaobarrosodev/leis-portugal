@@ -1,6 +1,6 @@
-###### Artigo 11.º-B — Advertências de saúde combinadas para produtos do tabaco para fumar, incluindo cigarros, tabaco de enrolar e tabaco para cachimbo de água
+###### Artigo 11.º-B — Advertências de saúde combinadas para produtos do tabaco para fumar, incluindo cigarros, tabaco de enrolar, tabaco para cachimbo de água e produtos de tabaco aquecido
 
-1 - Cada embalagem individual e cada embalagem exterior de produtos do tabaco para fumar, incluindo cigarros, tabaco de enrolar e tabaco para cachimbo de água, deve apresentar advertências de saúde combinadas, que incluem uma das advertências de texto e uma correspondente fotografia a cores, constantes do anexo II à presente lei, da qual faz parte integrante.
+1 - Cada embalagem individual e cada embalagem exterior de produtos do tabaco para fumar, incluindo cigarros, tabaco de enrolar, tabaco para cachimbo de água e produtos de tabaco aquecido, na medida em que sejam produtos de tabaco para fumar, deve apresentar advertências de saúde combinadas, que incluem uma das advertências de texto e uma correspondente fotografia a cores, constantes do anexo ii da presente lei, da qual faz parte integrante.
 
 2 - As advertências de saúde combinadas devem incluir informações para deixar de fumar, tais como números de telefone, endereços de correio eletrónico e/ou sítios web destinados a informar os consumidores sobre os programas de apoio disponíveis para as pessoas que pretendam deixar de fumar, a regulamentar por portaria a aprovar pelos membros do Governo responsáveis pela área da saúde.
 
@@ -13,5 +13,7 @@
 6 - No caso dos maços de cigarros, as advertências de saúde combinadas não podem ter uma altura inferior a 44 mm e uma largura inferior a 52 mm.
 
 7 - As especificações técnicas para a configuração, conceção e formato das advertências de saúde combinadas, tendo em conta as diferentes formas das embalagens são estabelecidas de acordo com os procedimentos definidos nos termos do n.º 4 do artigo 10.º e do artigo 25.º da Diretiva 2014/40/UE, do Parlamento Europeu e do Conselho, de 3 de abril de 2014.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 5/2024 - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/lei/5-2024-836604894), em vigor a partir de 2024-01-16
 
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01
