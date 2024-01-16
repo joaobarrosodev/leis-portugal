@@ -1,6 +1,6 @@
 ###### Artigo 11.º-A — Acessibilidade da informação no ponto de acesso único europeu
 
-1. A partir de 10 de julho de 2026, sempre que tornem públicas quaisquer informações referidas no artigo 6.º, n.º 1, do presente regulamento, as pessoas singulares ou coletivas devem transmitir simultaneamente essas informações ao organismo de recolha a que se refere o n.º 3 do presente artigo, para efeitos de tornar essas informações acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/a310a483-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0004)).
+1. A partir de 10 de julho de 2026, sempre que tornem públicas quaisquer informações referidas no artigo 6.º, n.º 1, do presente regulamento, as pessoas singulares ou coletivas devem transmitir simultaneamente essas informações ao organismo de recolha a que se refere o n.º 3 do presente artigo, para efeitos de tornar essas informações acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/ad53bbbf-db26-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#E0004)).
 
 As referidas informações devem cumprir os seguintes requisitos:
 

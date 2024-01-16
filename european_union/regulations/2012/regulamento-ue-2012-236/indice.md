@@ -44,6 +44,8 @@
 
 [Artigo 14.º — Restrições aos swaps de risco de incumprimento soberano não cobertos](artigo-0014.md)
 
+[Artigo 15.º — Procedimentos de recompra](artigo-0015.md)
+
 ## CAPÍTULO IV
 
 ### ISENÇÕES
@@ -144,18 +146,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a310a483-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 177 de 30.6.2006, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/ad53bbbf-db26-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 177 de 30.6.2006, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a310a483-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1287/2006 da Comissão, de 10 de agosto de 2006, que aplica a Diretiva 2004/39/CE do Parlamento Europeu e do Conselho no que diz respeito às obrigações de manutenção de registos das empresas de investimento, à informação sobre transações, à transparência dos mercados, à admissão à negociação dos instrumentos financeiros e aos conceitos definidos para efeitos da referida diretiva (JO L 241 de 2.9.2006, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/ad53bbbf-db26-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1287/2006 da Comissão, de 10 de agosto de 2006, que aplica a Diretiva 2004/39/CE do Parlamento Europeu e do Conselho no que diz respeito às obrigações de manutenção de registos das empresas de investimento, à informação sobre transações, à transparência dos mercados, à admissão à negociação dos instrumentos financeiros e aos conceitos definidos para efeitos da referida diretiva (JO L 241 de 2.9.2006, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a310a483-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 142 de 30.4.2004, p. 12.
+> ([^3^](http://publications.europa.eu/resource/cellar/ad53bbbf-db26-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 142 de 30.4.2004, p. 12.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a310a483-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, que cria um ponto de acesso único europeu destinado a permitir um acesso centralizado a informações publicamente disponíveis com relevância para os serviços financeiros, os mercados de capitais e a sustentabilidade (JO L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj).
+> ([^4^](http://publications.europa.eu/resource/cellar/ad53bbbf-db26-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, que cria um ponto de acesso único europeu destinado a permitir um acesso centralizado a informações publicamente disponíveis com relevância para os serviços financeiros, os mercados de capitais e a sustentabilidade (JO L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a310a483-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 96 de 12.4.2003, p. 16.
+> ([^5^](http://publications.europa.eu/resource/cellar/ad53bbbf-db26-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 96 de 12.4.2003, p. 16.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/a310a483-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 390 de 31.12.2004, p. 38.
+> ([^6^](http://publications.europa.eu/resource/cellar/ad53bbbf-db26-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 390 de 31.12.2004, p. 38.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/a310a483-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 336 de 23.12.2003, p. 33.
+> ([^7^](http://publications.europa.eu/resource/cellar/ad53bbbf-db26-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 336 de 23.12.2003, p. 33.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/a310a483-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#src.E0008)) JO L 191 de 13.7.2001, p. 45.
+> ([^8^](http://publications.europa.eu/resource/cellar/ad53bbbf-db26-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#src.E0008)) JO L 191 de 13.7.2001, p. 45.

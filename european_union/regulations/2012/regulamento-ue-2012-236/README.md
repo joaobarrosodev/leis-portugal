@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-09-17 | REGULAMENTO (UE) N. o 909/2014 |
 | 2022-01-31 | REGULAMENTO DELEGADO (UE) 2022/27 |
 | 2024-01-09 | REGULAMENTO (UE) 2023/2869 |
+| 2024-01-16 | REGULAMENTO (UE) 2023/2845 |
