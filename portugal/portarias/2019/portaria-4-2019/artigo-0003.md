@@ -8,6 +8,8 @@
 
 4 - O procedimento de atribuição das autorizações de pesca deve estar concluído até ao dia 15 de fevereiro.
 
-5 - As descargas diárias de raia curva são limitadas a 30 kg de peso vivo para as embarcações autorizadas nos termos do n.º 1.
+5 - As descargas diárias de raia curva podem ser limitadas às quantidades que forem fixadas no despacho a que se refere o n.º 2, que pode igualmente prever uma repartição da quota disponível por zona para assegurar uma recolha de dados uniforme ao longo da costa.
 
-6 - As embarcações que não detenham autorização para a captura de raia curva, nos termos da presente portaria, só podem descarregar, em cada maré, um exemplar, sendo, nesse caso, obrigados ao preenchimento do documento de acompanhamento a que se refere o n.º 1 do artigo 4.º
+6 - As embarcações que não detenham autorização para a captura de raia curva, nos termos da presente portaria, só podem descarregar, em cada maré, um exemplar, podendo o despacho a que se refere o n.º 2 estabelecer outra quantidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 9/2024 - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/portaria/9-2024-836604896), em vigor a partir de 2024-01-16
