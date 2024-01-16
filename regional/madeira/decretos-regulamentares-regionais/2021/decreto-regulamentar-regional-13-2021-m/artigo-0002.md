@@ -27,3 +27,5 @@ k) Coordenar a aplicação dos Fundos Europeus Estruturais e de Investimento (FE
 l) Coordenar a aplicação do modelo de desenvolvimento estratégico da Região e promover a necessária articulação com as várias políticas públicas setoriais;
 
 m) Promover a regulação e fiscalização dos setores tutelados.
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto Regulamentar Regional n.º 2/2024/M - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2024-836604897), em vigor a partir de 2024-01-16

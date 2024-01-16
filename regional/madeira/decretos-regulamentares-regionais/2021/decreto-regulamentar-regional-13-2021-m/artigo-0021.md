@@ -15,3 +15,5 @@ a) A afetação determina a competência do dirigente máximo do respetivo servi
 b) Por despacho do Secretário Regional, e sem prejuízo dos direitos e garantias dos trabalhadores, pode ser revista a afetação, sempre que se verifique a alteração de circunstâncias ou quando o plano de atividades dos serviços o justificar;
 
 c) O recrutamento de trabalhadores para postos de trabalho que se encontrem abrangidos pelo sistema centralizado de gestão é feito para a SRF, sem prejuízo de ser determinado no aviso de abertura do procedimento concursal ou no pedido de utilização de reservas de recrutamento o órgão ou serviço ao qual o trabalhador ficará afeto, através de referência ao respetivo mapa de pessoal onde o posto de trabalho se encontra previsto.
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto Regulamentar Regional n.º 2/2024/M - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2024-836604897), em vigor a partir de 2024-01-16

@@ -4,6 +4,8 @@
 
 ### Capítulo I — Natureza, missão, atribuições e competências
 
+> Revogado pelo/a Artigo 29.º do/a [Decreto Regulamentar Regional n.º 2/2024/M - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2024-836604897), em vigor a partir de 2024-01-16
+
 [Artigo 1.º — Natureza e missão](artigo-0001.md)
 
 [Artigo 2.º — Atribuições](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Artigo 3.º — Competências](artigo-0003.md)
 
 ### Capítulo II — Estrutura Orgânica
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto Regulamentar Regional n.º 2/2024/M - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2024-836604897), em vigor a partir de 2024-01-16
 
 [Artigo 4.º — Estrutura geral](artigo-0004.md)
 
@@ -22,15 +26,23 @@
 
 ### Capítulo III — Dos serviços
 
+> Revogado pelo/a Artigo 29.º do/a [Decreto Regulamentar Regional n.º 2/2024/M - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2024-836604897), em vigor a partir de 2024-01-16
+
 #### Secção I — Dos serviços da administração direta
 
+> Revogado pelo/a Artigo 29.º do/a [Decreto Regulamentar Regional n.º 2/2024/M - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2024-836604897), em vigor a partir de 2024-01-16
+
 ##### Subsecção I — Missão, atribuições e organização do Gabinete do Secretário Regional das Finanças
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto Regulamentar Regional n.º 2/2024/M - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2024-836604897), em vigor a partir de 2024-01-16
 
 [Artigo 8.º — Gabinete do Secretário Regional das Finanças](artigo-0008.md)
 
 [Artigo 9.º — Organização interna do Gabinete do Secretário Regional das Finanças](artigo-0009.md)
 
 ##### Subsecção II — Missão dos serviços executivos e de controlo, auditoria e de fiscalização
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto Regulamentar Regional n.º 2/2024/M - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2024-836604897), em vigor a partir de 2024-01-16
 
 [Artigo 10.º — Autoridade Tributária e Assuntos Fiscais da Região Autónoma da Madeira](artigo-0010.md)
 
@@ -50,6 +62,8 @@
 
 #### Secção II — Missão dos serviços da administração indireta e Fundos
 
+> Revogado pelo/a Artigo 29.º do/a [Decreto Regulamentar Regional n.º 2/2024/M - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2024-836604897), em vigor a partir de 2024-01-16
+
 [Artigo 18.º — Agência de Inovação e Modernização da Região Autónoma da Madeira, IP-RAM](artigo-0018.md)
 
 [Artigo 19.º — Instituto de Desenvolvimento Regional](artigo-0019.md)
@@ -58,6 +72,8 @@
 
 ### Capítulo IV — Pessoal
 
+> Revogado pelo/a Artigo 29.º do/a [Decreto Regulamentar Regional n.º 2/2024/M - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2024-836604897), em vigor a partir de 2024-01-16
+
 [Artigo 21.º — Sistema de gestão de pessoal](artigo-0021.md)
 
 [Artigo 22.º — Regime de pessoal](artigo-0022.md)
@@ -65,6 +81,8 @@
 [Artigo 23.º — Carreiras subsistentes](artigo-0023.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto Regulamentar Regional n.º 2/2024/M - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2024-836604897), em vigor a partir de 2024-01-16
 
 [Artigo 24.º — Dotação de cargos de direção](artigo-0024.md)
 

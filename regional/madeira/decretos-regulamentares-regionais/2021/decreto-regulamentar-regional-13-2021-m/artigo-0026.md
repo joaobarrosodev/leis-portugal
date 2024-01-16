@@ -10,4 +10,6 @@
 
 5 - Sem prejuízo do disposto nos números anteriores, os diplomas orgânicos do serviço que é objeto de reestruturação nos termos do n.º 2 do artigo anterior são aprovados no prazo de 45 dias a contar da entrada em vigor do presente diploma.
 
+> Revogado pelo/a Artigo 29.º do/a [Decreto Regulamentar Regional n.º 2/2024/M - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2024-836604897), em vigor a partir de 2024-01-16
+
 > Revogado pelo/a Artigo 4.º do/a [Decreto Regulamentar Regional n.º 2/2023/M - Diário da República n.º 7/2023, Série I de 2023-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2023-205928639), em vigor a partir de 2023-01-11

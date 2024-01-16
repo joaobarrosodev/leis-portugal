@@ -75,3 +75,5 @@ d) Contribuir para a melhoria da eficácia dos serviços dependentes do Governo 
 e) Efetuar estudos, propor medidas e definir formas de atuação adequadas à realização dos seus objetivos.
 
 4 - O Secretário Regional das Finanças pode, nos termos da lei, delegar as suas competências, com faculdade de subdelegação, no Chefe do Gabinete, nos Adjuntos do Gabinete e nos titulares dos cargos de direção dos órgãos e serviços que integram a estrutura da SRF.
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto Regulamentar Regional n.º 2/2024/M - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2024-836604897), em vigor a partir de 2024-01-16

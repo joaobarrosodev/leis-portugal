@@ -29,3 +29,5 @@ j) Exercer as demais funções que lhe forem cometidas e ou delegadas pelo Secre
 4 - O GSRF é coordenado e dirigido pelo Chefe do Gabinete, que representa o Secretário Regional das Finanças, exceto nos atos de caráter pessoal, e que exerce ainda as competências delegadas por despacho do Secretário Regional das Finanças.
 
 5 - Nas suas ausências e impedimentos, o Chefe do Gabinete é substituído pelo Adjunto ou membro do Gabinete para o efeito designado pelo Secretário Regional das Finanças.
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto Regulamentar Regional n.º 2/2024/M - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2024-836604897), em vigor a partir de 2024-01-16
