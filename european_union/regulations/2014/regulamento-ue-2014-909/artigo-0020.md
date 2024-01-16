@@ -1,6 +1,8 @@
 ###### Artigo 20.º — Revogação da autorização
 
-1. Sem prejuízo de eventuais medidas corretivas por força do Título V, a autoridade competente do seu Estado-Membro de origem revoga a autorização numa das seguintes circunstâncias:
+1.
+
+Sem prejuízo de eventuais medidas corretivas por força do Título V, a autoridade competente do seu Estado-Membro de origem revoga a autorização numa das seguintes circunstâncias:
 
 a) Se a CSD não tiver utilizado a autorização durante 12 meses, renunciar expressamente à autorização ou não tiver prestado quaisquer serviços nem exercido quaisquer atividades durante os seis meses anteriores;
 
@@ -16,4 +18,4 @@ d) Se a CSD tiver infringido de forma grave ou sistemática os requisitos do pre
 
 4. A autoridade competente pode limitar a revogação da autorização a um determinado serviço, atividade ou instrumento financeiro.
 
-5. As CSDs estabelecem, aplicam e mantêm um procedimento adequado que assegure a liquidação atempada e ordenada ou a transferência dos ativos dos clientes e dos participantes para outra CSD em caso de revogação da autorização a que se refere o n.º 1.
+5. As CSDs estabelecem, aplicam e mantêm um procedimento adequado que assegure a liquidação atempada e ordenada ou a transferência dos ativos dos clientes e dos participantes para outra CSD em caso de revogação da autorização a que se refere o n.º 1. Esse procedimento inclui a transferência das contas de emissão ou de registos semelhantes que demonstrem a emissão de valores mobiliários e dos registos associados à prestação dos serviços principais a que se refere a secção A, pontos 1 e 2, do anexo.

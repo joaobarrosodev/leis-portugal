@@ -4,7 +4,7 @@
 
 2. As CSDs definem de forma não discriminatória o mandato de cada comité de utilizadores estabelecido, os mecanismos de governo necessários para garantir a sua independência e os seus procedimentos operacionais, bem como os critérios de admissão e o método de eleição dos membros do comité de utilizadores. Os mecanismos de governo são divulgados publicamente e asseguram que o comité de utilizadores reporta diretamente ao órgão de administração e se reúne a intervalos regulares.
 
-3. Os comités de utilizadores aconselham o órgão de administração sobre os principais mecanismos com incidência nos seus membros, nomeadamente os critérios de aceitação de emitentes ou participantes nos respetivos sistemas de liquidação de valores mobiliários, e no nível dos serviços.
+3. Os comités de utilizadores aconselham o órgão de administração sobre as principais disposições que afetem os seus membros, incluindo os critérios de aceitação de emitentes ou participantes nos respetivos sistemas de liquidação de valores mobiliários, e no nível dos serviços. O nível de serviços inclui a escolha do acordo de compensação e liquidação, a estrutura operacional da CSD, o âmbito dos produtos liquidados ou registados, a utilização de tecnologia para as atividades da CSD e procedimentos pertinentes.
 
 4. Os comités de utilizadores podem apresentar um parecer não vinculativo ao órgão de administração com a fundamentação detalhada da estrutura de preços da CSD.
 

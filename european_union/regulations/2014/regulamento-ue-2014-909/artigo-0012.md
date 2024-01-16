@@ -1,12 +1,14 @@
 ###### Artigo 12.º — Autoridades relevantes
 
-1. As autoridades a seguir enumeradas são envolvidas na autorização e na supervisão das CSDs, sempre que tal esteja expressamente previsto no presente regulamento:
+1.
+
+As autoridades a seguir enumeradas são envolvidas na autorização e na supervisão das CSDs, sempre que tal esteja expressamente previsto no presente regulamento:
 
 a) A autoridade responsável pela superintendência do sistema de liquidação de valores mobiliários gerido pela CSD no Estado-Membro cujo direito é aplicável a esse sistema de liquidação de valores mobiliários;
 
-b) Os bancos centrais da União que emitem as moedas mais relevantes em que a liquidação é efetuada;
+b) Os bancos centrais na União que emitem as moedas mais relevantes em que a liquidação é efetuada ou será efetuada;
 
-c) Se relevante, o banco central da União em cujos registos é liquidada a componente de fundos *(«cash leg»)* do sistema de liquidação de valores mobiliários gerido pela CSD.
+c) Se relevante, o banco central na União em cujos registos os pagamentos em fundos de um sistema de liquidação de valores mobiliários gerido pela CSDs são, ou virão a ser, liquidados.
 
 2. A ESMA publica no seu sítio *web* a lista das autoridades relevantes a que se refere o n.º 1.
 

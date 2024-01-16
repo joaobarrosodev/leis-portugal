@@ -4,7 +4,25 @@
 
 2. As CSDs adotam políticas e procedimentos suficientemente eficazes para garantir a conformidade com o presente regulamento, incluindo a conformidade dos respetivos gestores e trabalhadores com todas as disposições do presente regulamento.
 
-3. As CSDs mantêm e aplicam regras organizativas e administrativas escritas eficazes para identificar e gerir os potenciais conflitos de interesses entre a própria CSD, incluindo gestores, empregados, membros do órgão de administração ou pessoas a eles direta ou indiretamente ligadas, e os seus participantes ou os clientes destes últimos. Mantêm e aplicam ainda procedimentos adequados para a resolução de eventuais conflitos de interesses.
+Caso uma CSD tencione prestar serviços bancários auxiliares a outras CSDs nos termos do artigo 54.º, n.º 2-A, primeiro parágrafo, alínea b), essa CSD deve dispor de regras e procedimentos claros para fazer face a potenciais conflitos de interesses e atenuar o risco de tratamento discriminatório em relação a essas outras CSDs e respetivos participantes.
+
+3.
+
+As CSDs mantêm e aplicam regras organizativas e administrativas escritas eficazes, a fim de identificar e gerir eventuais conflitos de interesses entre os seus participantes ou os seus clientes e a própria CSD, incluindo:
+
+a) Os gestores da CSD;
+
+b) Os empregados da CSD;
+
+c) Os membros do órgão de administração da CSD;
+
+d) Qualquer pessoa que exerça direta ou indiretamente controlo sobre a CSD;
+
+e) Qualquer pessoa que tenha relações estreitas com qualquer das pessoas enumeradas nas alíneas a), b) e c); e
+
+f) Qualquer pessoa que tenha relações estreitas com a própria CSD.
+
+As CSDs mantêm e aplicam ainda procedimentos adequados para a resolução de eventuais conflitos de interesses.
 
 4. As CSDs divulgam publicamente os seus mecanismos de governo e as regras que regem a sua atividade.
 
@@ -14,7 +32,9 @@
 
 7. Se uma CSD fizer parte de um grupo de empresas que inclua outras CSDs ou instituições de crédito a que se refere o Título IV, adota políticas e procedimentos pormenorizados que especifiquem o modo como os requisitos estabelecidos no presente artigo são aplicáveis ao grupo e às diferentes entidades do grupo.
 
-8. A ESMA elabora, em estreita cooperação com os membros do SEBC, projetos de normas técnicas de regulamentação que especifiquem, tanto a nível da CSD como a nível do grupo a que se refere o n.º 7:
+8.
+
+A ESMA elabora, em estreita cooperação com os membros do SEBC, projetos de normas técnicas de regulamentação que especifiquem, tanto a nível da CSD como a nível do grupo a que se refere o n.º 7:
 
 a) Os instrumentos de controlo dos riscos das CSDs a que se refere o n.º 1;
 
@@ -29,3 +49,9 @@ e) As circunstâncias em que será adequado, tendo em conta os potenciais confli
 A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 18 de junho de 2015.
 
 A Comissão fica habilitada a adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+9. A EBA, em estreita cooperação com a ESMA e os membros do SEBC, elabora projetos de normas técnicas de regulamentação a fim de especificar os pormenores das regras e procedimentos a que se refere o n.º 2, segundo parágrafo.
+
+A EBA apresenta à Comissão esses projetos de normas técnicas de regulamentação até 17 de janeiro de 2025.
+
+É delegado na Comissão o poder de completar o presente regulamento, através da adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

@@ -1,12 +1,14 @@
 ###### Artigo 55.º — Procedimento de concessão ou recusa de autorização para prestar serviços bancários auxiliares
 
-1. A CSD apresenta o seu pedido de autorização para designar uma instituição de crédito ou para prestar quaisquer serviços bancários auxiliares, conforme exigido no artigo 54.º, à autoridade competente do seu Estado-Membro de origem.
+1. A CSD apresenta o seu pedido de autorização para designar uma instituição de crédito ou uma CSD autorizada a prestar serviços bancários auxiliares ou a prestar ela própria quaisquer serviços bancários auxiliares, conforme exigido no artigo 54.º, à autoridade competente do seu Estado-Membro de origem.
 
-2. O pedido contém todas as informações necessárias para que a autoridade competente se possa certificar de que a CSD e, se aplicável, a instituição de crédito designada tomaram, no momento da autorização, todas as providências necessárias para cumprir as obrigações que lhes incumbem por força do presente regulamento. Contém um programa de atividades que indique a natureza dos serviços bancários auxiliares previstos, a estrutura organizativa das relações entre a CSD e, quando aplicável, as instituições de crédito designadas e o modo como a CSD ou, quando aplicável, a instituição de crédito designada tenciona satisfazer os requisitos prudenciais estabelecidos no artigo 59.º, n.^os^ 1, 3 e 4, e as outras condições estabelecidas no artigo 54.º.
+2. O pedido contém todas as informações necessárias para que a autoridade competente se possa certificar de que a CSD e, se aplicável, a instituição de crédito designada ou a CSD autorizada a prestar serviços bancários auxiliares tomaram, no momento da autorização, todas as providências necessárias para cumprir as obrigações que lhes incumbem por força do presente regulamento. Contém um programa de atividades que indique a natureza dos serviços bancários auxiliares previstos, a estrutura organizativa das relações entre a CSD e, quando aplicável, a instituição de crédito designada ou a CSD autorizada a prestar serviços bancários auxiliares e o modo como essa CSD e, quando aplicável, a instituição de crédito designada ou a CSD autorizada a prestar serviços bancários auxiliares, tencionam satisfazer os requisitos prudenciais estabelecidos no artigo 59.º, n.^os^ 1, 3, 4 e 4-A, e as outras condições estabelecidas no artigo 54.º.
 
 3. A autoridade competente aplica o procedimento previsto no artigo 17.º, n.^os^ 3 e 8.
 
-4. A partir do momento em que considere que o pedido está completo, a autoridade competente transmite todas as informações constantes do pedido às seguintes autoridades:
+4.
+
+A partir do momento em que considere que o pedido está completo, a autoridade competente transmite todas as informações constantes do pedido às seguintes autoridades:
 
 a) As autoridades relevantes;
 
@@ -22,17 +24,19 @@ f) A ESMA; e
 
 g) A EBA.
 
-5. As autoridades a que se refere o n.º 4, alíneas a) a e), emitem um parecer fundamentado sobre a autorização num prazo de 30 dias a contar da receção das informações a que se refere o n.º 4. Se uma autoridade não der parecer dentro desse prazo, considera-se que dá parecer positivo.
+5. As autoridades a que se refere o n.º 4, alíneas a) a e), emitem um parecer fundamentado sobre a autorização num prazo de dois meses a contar da receção das informações referidas nesse número. Se uma autoridade não emitir um parecer dentro desse prazo, considera-se que emitiu um parecer positivo.
 
-Se pelo menos uma das autoridades a que se refere o n.º 4, alíneas a) a e), der um parecer negativo fundamentado, a autoridade competente que pretenda conceder autorização envia no prazo de 30 dias às autoridades a que se refere o n.º 4, alíneas a) a e), uma decisão fundamentada sobre o parecer negativo.
+Se uma autoridade a que se refere o n.º 4, alíneas a) a e), emitir um parecer negativo fundamentado, a autoridade competente que pretenda conceder a autorização comunica, no prazo de um mês a contar da receção desse parecer negativo, às autoridades a que se refere o n.º 4, alíneas a) a e), os argumentos em resposta ao parecer negativo.
 
-Se nos 30 dias subsequentes à apresentação dessa decisão uma das autoridades a que se refere o n.º 4, alíneas a) a e), der um parecer negativo e a autoridade competente mantiver o propósito de conceder autorização, uma das autoridades que tiver dado parecer negativo pode remeter a questão para a ESMA, para assistência ao abrigo do artigo 31.º, alínea c), do Regulamento (UE) n.º 1095/2010.
+Se, no prazo de um mês após a apresentação dessas razões, qualquer das autoridades a que se refere o n.º 4, alíneas a) a e), der parecer negativo e a autoridade competente, ainda assim, pretenda conceder autorização, qualquer das autoridades que tiver dado parecer negativo pode remeter a questão para a ESMA, para assistência ao abrigo do artigo 31.º, n.º 2, alínea c), do Regulamento (UE) n.º 1095/2010.
 
 Se nos 30 dias subsequentes à remissão para a ESMA a questão não estiver resolvida, a autoridade competente que pretenda conceder autorização toma a decisão definitiva e fornece por escrito às autoridades a que se refere o n.º 4, alíneas a) a e), uma explicação detalhada da sua decisão.
 
 Se a autoridade competente pretender recusar a autorização, a questão não é remetida para a ESMA.
 
 Os pareceres negativos apresentam por escrito, de forma cabal e circunstanciada, os motivos pelos quais não se encontram satisfeitos os requisitos estabelecidos no presente regulamento ou noutros diplomas legais da União.
+
+A autoridade competente informa, sem demora injustificada, as autoridades a que se refere o n.º 4, alíneas a) a e), dos resultados do processo de autorização, incluindo eventuais medidas corretivas.
 
 6. Se a ESMA considerar que a autoridade competente a que se refere o n.º 1 concedeu uma autorização que possa não estar em conformidade com o direito da União, atua nos termos do artigo 17.º do Regulamento (UE) n.º 1095/2010.
 

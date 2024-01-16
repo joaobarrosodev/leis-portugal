@@ -1,6 +1,8 @@
 ###### Artigo 19.º — Extensão e subcontratação de atividades e serviços
 
-1. As CSDs autorizadas apresentam um pedido de autorização à autoridade competente do seu Estado-Membro de origem sempre que pretendam subcontratar a terceiros um serviço principal nos termos do artigo 30.º, ou alargar as suas atividades a uma ou mais das seguintes áreas:
+1.
+
+As CSDs autorizadas apresentam um pedido de autorização à autoridade competente do seu Estado-Membro de origem sempre que pretendam subcontratar a terceiros um serviço principal nos termos do artigo 30.º, ou alargar as suas atividades a uma ou mais das seguintes áreas:
 
 a) Serviços principais suplementares enumerados no Anexo, Secção A, não abrangidos pela autorização inicial;
 
@@ -12,9 +14,13 @@ d) Liquidação da totalidade ou de parte da componente de fundos do seu sistema
 
 e) Estabelecimento de ligações interoperáveis, incluindo as ligações com CSDs de países terceiros.
 
-2. A concessão da autorização nos termos do n.º 1 é feita nos termos do artigo 17.º.
+2. A concessão de uma autorização para subcontratar um serviço essencial a terceiros nos termos do n.º 1 ou para alargar as atividades nos termos do n.º 1, alíneas a), c) e d), obedece ao procedimento previsto no artigo 17.º.
 
-A autoridade competente informa a CSD requerente, no prazo de três meses a contar da data de apresentação do pedido completo, da concessão ou da recusa da autorização.
+A concessão de uma autorização nos termos do n.º 1, alínea b), obedece ao procedimento previsto no artigo 17.º, n.^os^ 1, 2, 3, 5 e 8-A.
+
+A concessão de uma autorização nos termos do n.º 1, alínea e), obedece ao procedimento previsto no artigo 17.º, n.^os^ 1, 2 e 3.
+
+A autoridade competente informa a CSD requerente da concessão ou da recusa da autorização, no prazo de três meses a contar da data de apresentação do pedido completo.
 
 3. As CSDs estabelecidas na União que pretendam estabelecer ligações interoperáveis apresentam um pedido de autorização nos termos do n.º 1, alínea e), às autoridades competentes respetivas. Essas autoridades consultam-se mutuamente sobre a aprovação da ligação entre CSDs. Em caso de decisões divergentes e se acordado por ambas as autoridades competentes, a questão pode ser remetida para a ESMA, que pode agir no exercício das competências que lhe são conferidas pelo artigo 19.º do Regulamento (UE) n.º 1095/2010.
 

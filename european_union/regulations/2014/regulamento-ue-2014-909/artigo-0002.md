@@ -1,6 +1,8 @@
 ###### Artigo 2.º — Definições
 
-1. Para efeitos do presente regulamento, entende-se por:
+1.
+
+Para efeitos do presente regulamento, entende-se por:
 
 1) «Central de Valores Mobiliários» ou «CSD», uma pessoa coletiva que efetua a gestão de um sistema de liquidação de valores mobiliários referido no Anexo, Secção A, ponto 3, e que presta pelo menos um dos serviços principais enumerados no Anexo, Secção A;
 
@@ -52,7 +54,7 @@
 
 25) «Sucursal», um estabelecimento sem personalidade jurídica, distinto da sede social, que faz parte de uma CSD e que presta os serviços de CSD para os quais a CSD foi autorizada;
 
-26) «Incumprimento» em relação a um participante, a situação em que é aberto um processo de insolvência, na aceção do artigo 2.º, alínea j), da Diretiva 98/26/CE, contra um participante;
+26) «Incumprimento», em relação a um participante, a situação em que é aberto um processo de insolvência, na aceção do artigo 2.º, alínea j), da Diretiva 98/26/CE, contra um participante ou um evento definido no regulamento interno da CSD como constituindo um incumprimento;
 
 27) «Entrega contra pagamento» ou «DVP», um mecanismo de liquidação de valores mobiliários que associa uma transferência de valores mobiliários a uma transferência de fundos, de forma a que a entrega dos valores mobiliários só se verifica se ocorrer a correspondente transferência de fundos e vice-versa;
 
@@ -92,6 +94,14 @@
 
 45) «Órgão de administração», o órgão ou órgãos de uma CSD, designados nos termos do direito nacional, com poderes para definir a estratégia, os objetivos e a direção global da CSD, que fiscalizam e monitorizam o processo decisório de gestão e que incluem as pessoas que dirigem efetivamente as atividades da CSD.
 
-46) «Quadros superiores», as pessoas singulares que exercem funções executivas numa CSD e que são responsáveis perante o órgão de administração pela gestão corrente dessa CSD.
+46) «Quadros superiores», as pessoas singulares que exercem funções executivas numa CSD e que são responsáveis perante o órgão de administração pela gestão corrente dessa CSD;
+
+47) «Grupo», um grupo na aceção do artigo 2.º, ponto 11, da Diretiva 2013/34/UE;
+
+48) «Relação estreita», uma relação estreita na aceção do artigo 4.º, n.º 1, ponto 35, da Diretiva 2014/65/UE;
+
+49) «Participação qualificada», uma participação direta ou indireta numa CSD que represente, pelo menos, 10 % do capital ou dos direitos de voto, nos termos dos artigos 9.º, 10.º e 11.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/b38e1904-f6bd-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0001)), ou que permita exercer uma influência significativa sobre a gestão da CSD;
+
+50) «Liquidação diferida pelo valor líquido», um mecanismo de liquidação ao abrigo do qual as ordens de transferência de fundos ou de valores mobiliários relativas a transações de valores mobiliários dos participantes no sistema de liquidação de valores mobiliários são sujeitas à compensação e, ao abrigo do qual a liquidação dos créditos e obrigações líquidos dos participantes tem lugar no termo de ciclos de liquidação predefinidos, ao longo ou no final do dia útil.
 
 2. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 67.º, no que diz respeito às medidas destinadas a especificar melhor os serviços auxiliares de tipo não bancário constantes do Anexo, Secção B, pontos 1 a 4, e os serviços bancários auxiliares constantes do Anexo, Secção C.

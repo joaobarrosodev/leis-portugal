@@ -12,8 +12,16 @@ A ESMA emite, estreita cooperação com os membros do SEBC, orientações nos te
 
 4. Para cada sistema de liquidação de valores mobiliários que gerem, as CSDs tomam medidas destinadas a fomentar e incentivar a liquidação atempada das transações pelos seus participantes. As CSDs exigem que os participantes liquidem as suas transações na data de liquidação prevista.
 
-5. A ESMA elabora, em estreita cooperação com os membros do SEBC, projetos de normas técnicas de regulamentação que especifiquem as medidas a tomar pelas empresas de investimento nos termos do n.º 2, primeiro parágrafo, os pormenores dos procedimentos que facilitam a liquidação a que se refere o n.º 3 e os pormenores das medidas destinadas a fomentar e incentivar a liquidação atempada das transações a que se refere o n.º 4.
+5.
 
-A ESMA apresenta à Comissão esses projetos de normas técnicas de regulamentação até 18 de junho de 2015.
+A ESMA elabora, em estreita cooperação com os membros do SEBC, projetos de normas técnicas de regulamentação que especifiquem as medidas destinadas a prevenir a ocorrência de falhas de liquidação, a fim de aumentar a eficiência da liquidação, e, em especial:
+
+a) As medidas a adotar pelas empresas de investimento nos termos do n.º 2, primeiro parágrafo;
+
+b) Os pormenores dos procedimentos que facilitam a liquidação a que se refere o n.º 3, que podem incluir a determinação da dimensão das transações, a liquidação parcial de transações falhadas e o recurso a programas automáticos de contração/concessão de empréstimos, disponibilizados por determinadas CSDs; e
+
+c) Os pormenores das medidas destinadas a encorajar e a incentivar a liquidação atempada das transações a que se refere o n.º 4.
+
+A ESMA apresenta à Comissão esses projetos de normas técnicas de regulamentação até 17 de julho de 2025.
 
 A Comissão fica habilitada a adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.

@@ -2,9 +2,13 @@
 
 1. Os emitentes têm o direito de tomar medidas para que os seus valores mobiliários admitidos à negociação em mercados regulamentados ou em MTF ou negociados em plataformas de negociação sejam registados numa CSD estabelecida em qualquer Estado-Membro, sob reserva do cumprimento das condições a que se refere o artigo 23.º por essa CSD.
 
-Sem prejuízo do direito do emitente a que se refere o primeiro parágrafo, continua a ser aplicável o direito das sociedades ou um ramo de direito similar do Estado-Membro ao abrigo do qual estão constituídos os valores mobiliários.
+Sem prejuízo do direito do emitente a que se refere o primeiro parágrafo, continua a ser aplicável o direito das sociedades ou um ramo de direito similar do Estado-Membro ao abrigo do qual estão constituídos os valores mobiliários. Entende-se por direito das sociedades ou um ramo de direito similar do Estado-Membro ao abrigo do qual estão constituídos os valores mobiliários:
 
-Os Estados-Membros asseguram a compilação de uma lista das principais disposições do direito nacional aplicável a que se refere o segundo parágrafo. As autoridades competentes comunicam essa lista à ESMA até 18 de dezembro de 2014. A ESMA publica a lista até 18 de janeiro de 2015.
+a) O direito das sociedades ou um ramo de direito similar do Estado-Membro no qual o emitente foi constituído; e
+
+b) O direito das sociedades ou um ramo de direito similar aplicável do Estado-Membro ao abrigo do qual são emitidos os valores mobiliários.
+
+Os Estados-Membros compilam uma lista das principais disposições do direito das sociedades ou ramo de direito similar nacional aplicável a que se refere o segundo parágrafo. As autoridades competentes comunicam essa lista à ESMA até 17 de janeiro de 2025. A ESMA publica essa lista até 17 de fevereiro de 2025. Os Estados-Membros atualizam essa lista periodicamente e, pelo menos, de dois em dois anos. Os Estados-Membros comunicam a lista atualizada à ESMA, com a mesma periodicidade. A ESMA publica essa lista atualizada.
 
 As CSDs podem cobrar uma comissão comercial razoável pela prestação dos seus serviços aos emitentes numa base custo mais margem, salvo acordo em contrário entre as partes.
 
@@ -12,7 +16,7 @@ As CSDs podem cobrar uma comissão comercial razoável pela prestação dos seus
 
 3. As CSDs podem recusar-se a prestar serviços a um emitente. Essa recusa só pode basear-se numa avaliação exaustiva do risco ou no facto de a CSD em causa não prestar os serviços a que se refere o Anexo, Secção A, ponto 1), em relação a valores mobiliários constituídos ao abrigo do direito das sociedades ou de ramo de direito similar do Estado-Membro em causa.
 
-4. Sem prejuízo da Diretiva 2005/60/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/fe31df99-f748-11ec-b94a-01aa75ed71a1.0020.02/DOC_1#E0003)) e da Diretiva 2006/70/CE da Comissão ([^4^](http://publications.europa.eu/resource/cellar/fe31df99-f748-11ec-b94a-01aa75ed71a1.0020.02/DOC_1#E0004)), caso uma CSD recuse a prestação de serviços a um emitente, apresenta por escrito ao emitente requerente a fundamentação dessa recusa.
+4. Sem prejuízo da Diretiva 2005/60/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/b38e1904-f6bd-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0009)) e da Diretiva 2006/70/CE da Comissão ([^10^](http://publications.europa.eu/resource/cellar/b38e1904-f6bd-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0010)), caso uma CSD recuse a prestação de serviços a um emitente, apresenta por escrito ao emitente requerente a fundamentação dessa recusa.
 
 Em caso de recusa, o emitente requerente tem direito a apresentar queixa junto da autoridade competente da CSD que lhe recusou o acesso.
 

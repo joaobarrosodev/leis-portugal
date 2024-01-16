@@ -1,6 +1,6 @@
 ###### Artigo 52.º — Procedimento aplicável às ligações entre CSDs
 
-1. Quando uma CSD apresentar um pedido de acesso a outra CSD nos termos dos artigos 50.º e 51.º, esta última trata prontamente o pedido e dá resposta à CSD requerente no prazo de três meses.
+1. Quando uma CSD apresentar um pedido de acesso a outra CSD nos termos dos artigos 50.º e 51.º, a CSD requerida trata prontamente o pedido e dá resposta à CSD requerente no prazo de três meses. Se a CSD requerida diferir o pedido, a ligação à CSD é estabelecida dentro de um prazo razoável, que não pode exceder 12 meses.
 
 2. Uma CSD só pode recusar o acesso a uma CSD requerente se tal acesso ameaçar o funcionamento correto e ordenado dos mercados financeiros ou originar um risco sistémico. Essa recusa só pode basear-se numa avaliação exaustiva do risco.
 

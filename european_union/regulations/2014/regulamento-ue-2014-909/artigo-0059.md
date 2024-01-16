@@ -4,7 +4,9 @@
 
 2. As instituições de crédito designadas nos termos do artigo 54.º, n.º 2, alínea b), ou as CSDs autorizadas nos termos do artigo 54.º, n.º 2, alínea a), para a prestação de serviços bancários auxiliares cumprem a legislação, atual ou futura, aplicável às instituições de crédito.
 
-3. As instituições de crédito designadas nos termos do artigo 54.º, n.º 2, alínea b), ou as CSDs autorizadas nos termos do artigo 54.º, n.º 2, alínea a), para a prestação de serviços bancários auxiliares cumprem, relativamente a cada um dos sistemas de liquidação de valores mobiliários, os seguintes requisitos prudenciais específicos para os riscos de crédito associados a esses serviços:
+3.
+
+As instituições de crédito designadas nos termos do artigo 54.º, n.º 2, alínea b), ou as CSDs autorizadas nos termos do artigo 54.º, n.º 2, alínea a), para a prestação de serviços bancários auxiliares cumprem, relativamente a cada um dos sistemas de liquidação de valores mobiliários, os seguintes requisitos prudenciais específicos para os riscos de crédito associados a esses serviços:
 
 a) Estabelecem um sólido enquadramento para a gestão dos riscos de crédito correspondentes;
 
@@ -24,7 +26,9 @@ h) Só concedem crédito aos participantes que nelas possuam contas em fundos;
 
 i) Preveem procedimentos de reembolso efetivo do crédito intradiário e desincentivam o crédito overnight através da aplicação de taxas sancionatórias que produzam um efeito dissuasivo eficaz.
 
-4. As instituições de crédito designadas nos termos do artigo 54.º, n.º 2, alínea b), ou as CSDs autorizadas nos termos do artigo 54.º, n.º 2, alínea a), para a prestação de serviços bancários auxiliares cumprem, relativamente a cada um dos sistemas de liquidação de valores mobiliários, os seguintes requisitos prudenciais específicos para os riscos de liquidez associados a esses serviços:
+4.
+
+As instituições de crédito designadas nos termos do artigo 54.º, n.º 2, alínea b), ou as CSDs autorizadas nos termos do artigo 54.º, n.º 2, alínea a), para a prestação de serviços bancários auxiliares cumprem, relativamente a cada um dos sistemas de liquidação de valores mobiliários, os seguintes requisitos prudenciais específicos para os riscos de liquidez associados a esses serviços:
 
 a) Dispõem de um enquadramento e de ferramentas sólidas para avaliar, controlar e gerir os seus riscos de liquidez, incluindo os riscos de liquidez intradiária, para cada uma das moedas do sistema de liquidação de valores mobiliários para o qual atuem como agente de liquidação;
 
@@ -46,8 +50,10 @@ i) Têm condições altamente fiáveis e previamente acordadas para assegurar qu
 
 j) Apresentam relatórios periódicos às autoridades a que se refere o artigo 60.º, n.º 1, sobre a forma como efetuam a avaliação, o controlo e a gestão dos seus riscos de liquidez, incluindo os riscos de liquidez intradiária, e põem essas informações à disposição do público.
 
-5. A EBA elabora, em estreita cooperação com a ESMA e os membros do SEBC, projetos de normas técnicas de regulamentação que especifiquem melhor os detalhes dos enquadramentos e ferramentas para o controlo, a avaliação, a gestão. o reporte e a disponibilização ao público dos riscos de crédito e de liquidez, incluindo os de incidência intradiária, a que se referem os n.^os^ 3 e 4. Esses projetos de normas técnicas de regulamentação são alinhados, se adequado, pelas normas técnicas de regulamentação adotadas nos termos do artigo 46.º, n.º 3, do Regulamento n.º 648/2012.
+4-A. Caso uma CSD tencione prestar serviços bancários auxiliares a outras CSDs nos termos do artigo 54.º, n.º 2-A, primeiro parágrafo, alínea b), a CSD deve dispor de regras e procedimentos claros para fazer face a qualquer risco potencial de crédito, liquidez e de concentração que resulte da prestação desses serviços.
 
-A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 18 de junho de 2015.
+5. A EBA elabora, em estreita cooperação com a ESMA e os membros do SEBC, projetos de normas técnicas de regulamentação que especifiquem mais aprofundadamente os pormenores dos regimes e ferramentas para o controlo, a avaliação, a gestão, a comunicação e a disponibilização ao público dos riscos de crédito e de liquidez, incluindo os de incidência intradiária, a que se referem os n.^os^ 3 e 4, bem como as regras e procedimentos a que se refere o n.º 4-A. Esses projetos de normas técnicas de regulamentação são alinhados, se for caso disso, pelas normas técnicas de regulamentação adotadas nos termos do artigo 46.º, n.º 3, do Regulamento (UE) n.º 648/2012.
+
+A EBA apresenta à Comissão esses projetos de normas técnicas de regulamentação até 17 de janeiro de 2025.
 
 A Comissão fica habilitada a adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
