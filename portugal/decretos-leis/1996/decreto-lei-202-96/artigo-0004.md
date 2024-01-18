@@ -22,6 +22,14 @@ b) Não se aplicam, no âmbito desta avaliação de incapacidade, as instruçõe
 
 9 - No processo de revisão ou reavaliação, o grau de incapacidade resultante da aplicação da Tabela Nacional de Incapacidades por Acidentes de Trabalho e Doenças Profissionais mantém-se inalterado sempre que resulte num grau de incapacidade inferior ao grau determinado à data da avaliação ou última reavaliação.
 
+10 - Sem prejuízo do disposto no n.º 3, todos os AMIM, quando sujeitos a renovação ou reavaliação, incluindo os emitidos ao abrigo do n.º 10 do artigo 2.º ou de outros regimes previstos na lei, mantêm-se válidos para efeitos da atribuição e manutenção de benefícios sociais, económicos e fiscais, desde que sejam acompanhados do comprovativo da apresentação, até à data do seu termo, do requerimento da JMAI.
+
+11 - O disposto no número anterior cessa logo que se realize uma JMAI, bem como se o interessado faltar à mesma injustificadamente.
+
+12 - O regime previsto no n.º 10 cessa igualmente quando o prazo médio, registado a nível nacional, para a realização das JMAI, for o indicado no n.º 5 do artigo 3.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2024 - Diário da República n.º 12/2024, Série I de 2024-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2024-837022978), em vigor a partir de 2024-01-18, produz efeitos a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 1/2022 - Diário da República n.º 1/2022, Série I de 2022-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2022-176907537), em vigor a partir de 2022-02-28
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 291/2009 - Diário da República n.º 197/2009, Série I de 2009-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/291-2009-491686), em vigor a partir de 2009-10-17
