@@ -6,6 +6,8 @@
 
 3 - Os menores nacionais ou estrangeiros residentes no país que desejem sair por uma fronteira externa desacompanhados de quem exerce as responsabilidades parentais devem apresentar autorização subscrita por um dos progenitores ou por quem, no caso, seja responsável pelo mesmo, certificada por qualquer das formas legalmente previstas.
 
-4 - Sempre que existam dúvidas relativamente à situação do menor, o SEF realiza todas as diligências necessárias à sua identificação, com vista a garantir a sua protecção e adequado encaminhamento.
+4 - Sempre que existam dúvidas relativamente à situação do menor, a força de segurança competente realiza todas as diligências necessárias à sua identificação, com vista a garantir a sua proteção e adequado encaminhamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 1/2024 - Diário da República n.º 12/2024, Série I de 2024-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2024-837022979), em vigor a partir de 2024-01-18
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 4/2022 - Diário da República n.º 190/2022, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2022-201699171), em vigor a partir de 2022-10-30

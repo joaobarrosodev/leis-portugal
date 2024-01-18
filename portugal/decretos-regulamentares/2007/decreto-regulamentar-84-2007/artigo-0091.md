@@ -31,3 +31,5 @@
 15 - Até ao limite das ofertas de emprego a que se refere o número anterior, e desde que cumpridas as demais condições legais, podem ser concedidos vistos de residência para obtenção de autorização de residência para exercício de actividade profissional subordinada, nos termos do artigo 30.º do presente decreto regulamentar.
 
 16 - Os cidadãos estrangeiros que se registaram para os efeitos do disposto no artigo 71.º do Decreto Regulamentar n.º 6/2004, de 26 de Abril, e que, reunindo as condições nele previstas, não tenham visto decidido o seu processo até à data da entrada em vigor do presente decreto regulamentar continuam a poder beneficiar, dentro do limite temporal fixado pelo n.º 4 do artigo 217.º da Lei n.º 23/2007, de 4 de Julho, dos direitos anteriormente assegurados, aplicando-se, com as devidas adaptações, o previsto no presente decreto regulamentar.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar n.º 1/2024 - Diário da República n.º 12/2024, Série I de 2024-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2024-837022979)

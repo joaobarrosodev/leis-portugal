@@ -4,7 +4,7 @@
 
 2 - O termo de responsabilidade constitui prova da posse de meios de subsistência suficientes, sem prejuízo da possibilidade de apresentação de outros meios válidos de prova.
 
-3 - O SEF pode fazer depender a aceitação dos termos de responsabilidade de prova da capacidade financeira do seu subscritor, atestada, designadamente, através de um dos seguintes documentos:
+3 - A força de segurança competente para a decisão de entrada pode fazer depender a aceitação dos termos de responsabilidade de prova da capacidade financeira do seu subscritor, atestada, designadamente, através de um dos seguintes documentos:
 
 a) Declaração de liquidação do Imposto sobre o Rendimento das Pessoas Singulares (IRS) do ano anterior;
 
@@ -19,5 +19,7 @@ d) Os três últimos recibos de quitação dos valores auferidos pela prestaçã
 5 - [Revogado].
 
 6 - [Revogado].
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 1/2024 - Diário da República n.º 12/2024, Série I de 2024-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2024-837022979), em vigor a partir de 2024-01-18
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 2/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2013-259899), em vigor a partir de 2013-03-19

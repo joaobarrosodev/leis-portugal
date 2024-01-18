@@ -1,5 +1,7 @@
 ###### Artigo 78.º — Comunicação
 
-A concessão do estatuto de residente de longa duração a cidadão titular de autorização de residência ou de cartão azul UE emitidos, respetivamente, ao abrigo dos artigos 116.º e 118.º ou 121.º-I da Lei n.º 23/2007, de 4 de julho, republicada em anexo à Lei n.º 29/2012, de 9 de agosto, é comunicada pelo SEF, preferencialmente por via eletrónica, às autoridades do Estado membro da União Europeia que concedeu o estatuto de residente de longa duração ou o cartão azul UE.
+A concessão do estatuto de residente de longa duração a cidadão titular de autorização de residência ou de cartão azul UE emitidos, respetivamente, ao abrigo dos artigos 116.º e 118.º ou 121.º-I da Lei n.º 23/2007, de 4 de julho, na sua redação atual, é comunicada pela AIMA, I. P., preferencialmente por via eletrónica, às autoridades do Estado-Membro da União Europeia que concedeu o estatuto de residente de longa duração ou o cartão azul UE.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 1/2024 - Diário da República n.º 12/2024, Série I de 2024-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2024-837022979), em vigor a partir de 2024-01-18
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 2/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2013-259899), em vigor a partir de 2013-03-19

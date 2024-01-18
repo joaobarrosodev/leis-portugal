@@ -4,7 +4,9 @@
 
 2 - Através das suas redes diplomáticas, consular e comercial o Ministério dos Negócios Estrangeiros e a AICEP, E. P. E., promovem, fora do território nacional, a divulgação do regime de autorização de residência para atividade de investimento, nas respetivas áreas de competência.
 
-3 - Mediante protocolo entre o Ministério da Economia, o Ministério dos Negócios Estrangeiros e o SEF, podem ser abertos postos de atendimento para informação a investidores, nas instalações da AICEP, E. P. E., ou do Turismo de Portugal, I. P.
+3 - Mediante protocolo entre o Ministério da Economia, o Ministério dos Negócios Estrangeiros e a AIMA, I. P., podem ser abertos postos de atendimento para informação a investidores, nas instalações da AICEP, E. P. E., ou do Turismo de Portugal, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 1/2024 - Diário da República n.º 12/2024, Série I de 2024-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2024-837022979), em vigor a partir de 2024-01-18
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 9/2018 - Diário da República n.º 175/2018, Série I de 2018-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-2018-116382281), em vigor a partir de 2018-10-01
 

@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-10-01 | Decreto Regulamentar n.º 9/2018 |
 | 2019-01-01 | Lei n.º 71/2018 |
 | 2022-10-30 | Decreto Regulamentar n.º 4/2022 |
+| 2024-01-18 | Decreto Regulamentar n.º 1/2024 |

@@ -1,8 +1,14 @@
-###### Artigo 56.º — Pedido de concessão de autorização de residência para actividade de investigação ou altamente qualificada
+###### Artigo 56.º — Pedido de concessão de autorização de residência para atividade de docência, altamente qualificada e cultural
 
-1 - O pedido de concessão de autorização de residência previsto no artigo 90.º da Lei n.º 23/2007, de 4 de Julho, é acompanhado dos documentos que atestem o cumprimento dos requisitos previstos no n.º 1 do mesmo artigo.
+1 - Sem prejuízo do disposto no artigo 42.º-A, o pedido de concessão de autorização de residência nos termos do presente artigo pode ser apresentado pelos centros de investigação, os estabelecimentos de ensino superior ou outras entidades públicas ou privadas, nomeadamente empresas, que acolham atividade de docência, altamente qualificada e cultural.
 
-2 - Os centros de investigação, os estabelecimentos de ensino superior ou outras entidades, públicas ou privadas, nomeadamente empresas, que acolham actividade altamente qualificada, podem remeter os documentos referidos no número anterior ao Ministério da Ciência, Tecnologia e Ensino Superior que os envia, ou a correspondente informação, de preferência por via electrónica, ao SEF tendo em vista a celeridade e facilitação na tramitação do pedido de autorização de residência.
+2 - (Revogado.)
+
+3 - (Revogado.)
+
+4 - O pedido de concessão de autorização de residência temporária ou de cartão azul UE previstos, respetivamente, nos artigos 90.º e 121.º-B da Lei n.º 23/2007, de 4 de julho, na sua redação atual, são acompanhados da informação comprovativa de qualquer dos requisitos previstos nos n.os 1 daqueles artigos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 1/2024 - Diário da República n.º 12/2024, Série I de 2024-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2024-837022979), em vigor a partir de 2024-01-18
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 9/2018 - Diário da República n.º 175/2018, Série I de 2018-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-2018-116382281), em vigor a partir de 2018-10-01
 

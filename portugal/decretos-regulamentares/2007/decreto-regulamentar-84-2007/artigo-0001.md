@@ -6,4 +6,6 @@
 
 3 - Compete às empresas transportadoras informar os passageiros que utilizem um troço interno de um voo com origem ou destino em países não signatários da Convenção de Aplicação do Acordo de Schengen de que estão sujeitos a controlo fronteiriço e que devem ser portadores de documento de viagem.
 
+> Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar n.º 1/2024 - Diário da República n.º 12/2024, Série I de 2024-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2024-837022979)
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 9/2018 - Diário da República n.º 175/2018, Série I de 2018-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-2018-116382281), em vigor a partir de 2018-10-01

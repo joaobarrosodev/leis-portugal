@@ -14,7 +14,9 @@
 
 7 - (Revogado.)
 
-8 - A autoridade consular comunica imediatamente ao SEF a concessão de visto de residência para frequência de programa de estudos de ensino superior, nos termos do n.º 8 do artigo 53.º da Lei n.º 23/2007, de 4 de julho, na sua redação atual.
+8 - A autoridade consular comunica imediatamente à AIMA, I. P., e à UCFE a concessão de visto de residência para frequência de programa de estudos de ensino superior, nos termos do n.º 11 do artigo 53.º da Lei n.º 23/2007, de 4 de julho, na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 1/2024 - Diário da República n.º 12/2024, Série I de 2024-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2024-837022979), em vigor a partir de 2024-01-18
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 4/2022 - Diário da República n.º 190/2022, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2022-201699171), em vigor a partir de 2022-10-30
 
