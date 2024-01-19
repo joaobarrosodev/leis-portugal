@@ -23,3 +23,5 @@
 [Artigo 10.º — Norma transitória](artigo-0010.md)
 
 [Artigo 11.º — Norma revogatória](artigo-0011.md)
+
+[Assinatura](assinatura.md)
