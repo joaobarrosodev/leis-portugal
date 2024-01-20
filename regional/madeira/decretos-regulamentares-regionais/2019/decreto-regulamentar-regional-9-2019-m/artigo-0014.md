@@ -11,3 +11,5 @@
 5 - O recrutamento de trabalhadores para postos de trabalho que se encontrem abrangidos pelo regime centralizado é feito para a SREM, sem prejuízo de ser determinado no aviso de abertura do procedimento concursal ou no pedido de utilização de reservas de recrutamento, o órgão ou serviço ao qual o trabalhador ficará afeto através de referência ao respetivo mapa de pessoal onde o posto de trabalho se encontra previsto.
 
 6 - Em tudo aquilo que o presente diploma seja omisso, relativamente ao sistema centralizado de gestão adotado pela SREM, aplica-se o disposto nos artigos 5.º a 9.º do Decreto Legislativo Regional n.º 11/2018/M, de 3 de agosto.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto Regulamentar Regional n.º 3/2024/M - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2024-837135338), em vigor a partir de 2024-01-20

@@ -7,3 +7,5 @@
 3 - Todas as referências, legais ou regulamentares, feitas à Direção Regional da Economia e Transportes devem ter-se por feitas à Direção Regional de Economia e Transportes Terrestres.
 
 4 - O diploma orgânico referido no n.º 2 é aprovado no prazo de 45 dias a contar da entrada em vigor do presente diploma.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto Regulamentar Regional n.º 3/2024/M - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2024-837135338), em vigor a partir de 2024-01-20

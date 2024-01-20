@@ -4,6 +4,8 @@
 
 ### Capítulo I — Natureza, Missão, Atribuições e Competências
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto Regulamentar Regional n.º 3/2024/M - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2024-837135338), em vigor a partir de 2024-01-20
+
 [Artigo 1.º — Natureza](artigo-0001.md)
 
 [Artigo 2.º — Missão](artigo-0002.md)
@@ -13,6 +15,8 @@
 [Artigo 4.º — Competências do Secretário Regional](artigo-0004.md)
 
 ### Capítulo II — Estrutura Orgânica
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto Regulamentar Regional n.º 3/2024/M - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2024-837135338), em vigor a partir de 2024-01-20
 
 [Artigo 5.º — Estrutura Geral](artigo-0005.md)
 
@@ -26,7 +30,11 @@
 
 ### Capítulo III — Dos Serviços da Administração Direta
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto Regulamentar Regional n.º 3/2024/M - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2024-837135338), em vigor a partir de 2024-01-20
+
 #### Secção I — Missão, atribuições e organização do Gabinete do Secretário Regional
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto Regulamentar Regional n.º 3/2024/M - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2024-837135338), em vigor a partir de 2024-01-20
 
 [Artigo 10.º — Gabinete do Secretário Regional](artigo-0010.md)
 
@@ -34,11 +42,15 @@
 
 #### Secção II — Missão dos Serviços Executivos e de Controlo, Auditoria e de Fiscalização
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto Regulamentar Regional n.º 3/2024/M - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2024-837135338), em vigor a partir de 2024-01-20
+
 [Artigo 12.º — Direção Regional de Economia e Transportes Terrestres](artigo-0012.md)
 
 [Artigo 13.º — Autoridade Regional das Atividades Económicas](artigo-0013.md)
 
 ### Capítulo IV — Pessoal
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto Regulamentar Regional n.º 3/2024/M - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2024-837135338), em vigor a partir de 2024-01-20
 
 [Artigo 14.º — Sistema Centralizado de Gestão](artigo-0014.md)
 
@@ -47,6 +59,8 @@
 [Artigo 16.º — Carreiras subsistentes](artigo-0016.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto Regulamentar Regional n.º 3/2024/M - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2024-837135338), em vigor a partir de 2024-01-20
 
 [Artigo 17.º — Dotação de cargos de direção](artigo-0017.md)
 

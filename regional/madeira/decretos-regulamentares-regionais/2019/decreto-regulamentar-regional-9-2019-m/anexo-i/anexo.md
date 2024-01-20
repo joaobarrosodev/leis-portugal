@@ -3,3 +3,5 @@
 Cargos de direção superior da administração direta
 
 (ver documento original)
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto Regulamentar Regional n.º 3/2024/M - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2024-837135338), em vigor a partir de 2024-01-20
