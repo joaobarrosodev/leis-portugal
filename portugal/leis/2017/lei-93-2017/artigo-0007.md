@@ -43,3 +43,5 @@ r) Dois representantes das associações patronais;
 s) Três personalidades de reconhecido mérito, cooptadas pelos restantes membros.
 
 3 - Na sua formação restrita, a Comissão dispõe de uma comissão permanente, composta pelo presidente e por dois membros eleitos pela Comissão.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 3/2024 - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/lei/3-2024-836604892), em vigor a partir de 2024-01-20

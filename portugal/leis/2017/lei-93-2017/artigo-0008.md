@@ -39,3 +39,5 @@ o) Promover a criação de códigos de boas práticas na luta contra a discrimin
 4 - Compete ainda à Comissão elaborar um relatório anual sobre a situação da igualdade e da não discriminação em razão dos fatores indicados no artigo 1.º, incluindo informação recolhida sobre práticas discriminatórias e sanções aplicadas, bem como a avaliação do impacto de medidas tomadas sobre homens e mulheres, para este efeito articulando com a Comissão para a Cidadania e a Igualdade de Género e a Comissão para a Igualdade no Trabalho e no Emprego.
 
 5 - O relatório referido no número anterior deve ser remetido à Assembleia da República e ao membro do Governo responsável pela área da cidadania e da igualdade até ao final do primeiro trimestre de cada ano, e, em seguida, publicado no sítio na Internet do ACM, I. P..
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 3/2024 - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/lei/3-2024-836604892), em vigor a partir de 2024-01-20
