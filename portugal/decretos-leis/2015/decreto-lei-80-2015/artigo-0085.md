@@ -4,10 +4,12 @@
 
 2 - O parecer referido no número anterior é acompanhado pela ata da comissão consultiva, contendo as posições finais das entidades nela representadas e deve pronunciar-se sobre os seguintes aspetos:
 
-a) Cumprimento das normas legais e regulamentares aplicáveis;
+a) (Revogada.)
 
 b) Conformidade ou compatibilidade da proposta de plano com os programas territoriais existentes.
 
 3 - O parecer final acompanha a proposta de plano apresentada pela câmara municipal à assembleia municipal.
 
 4 - Para efeitos de avaliação ambiental, o parecer final integra a análise sobre o relatório ambiental.
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04

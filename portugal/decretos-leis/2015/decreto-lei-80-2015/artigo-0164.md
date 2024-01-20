@@ -8,4 +8,6 @@ a) Ajustar às disposições do plano intermunicipal ou do plano municipal, a co
 
 b) Distribuir equitativamente os benefícios e encargos resultantes do plano;
 
-c) Localizar as áreas a ceder obrigatoriamente pelos proprietários destinadas à implantação de infraestruturas, de espaços verdes e de equipamentos públicos.
+c) Localizar as áreas a ceder obrigatoriamente pelos proprietários destinadas à implantação de infraestruturas, de espaços verdes e de equipamentos públicos, bem como para habitação pública, a custos controlados ou para arrendamento acessível.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04

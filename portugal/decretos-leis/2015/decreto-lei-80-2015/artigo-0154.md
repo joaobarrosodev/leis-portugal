@@ -1,6 +1,6 @@
 ###### Artigo 154.º — Reserva de solo
 
-1 - Os planos territoriais podem estabelecer reservas de solo para a execução de infraestruturas urbanísticas, de equipamentos e de espaços verdes e outros espaços de utilização coletiva.
+1 - Os planos territoriais podem estabelecer reservas de solo para a execução de infraestruturas urbanísticas, de equipamentos e de espaços verdes e outros espaços de utilização coletiva, bem como de habitação pública, a custos controlados ou para arrendamento acessível.
 
 2 - A reserva de solo que incida sobre prédios de particulares determina a obrigatoriedade da sua aquisição, no prazo estabelecido no plano territorial ou no respetivo instrumento de programação.
 
@@ -13,3 +13,5 @@
 6 - O disposto no número anterior não se aplica quando a ausência de transmissão do prédio resulte da falta de execução do plano ou do incumprimento dos deveres urbanísticos, por parte do proprietário, designadamente dos deveres de realização de cedências, no âmbito de mecanismos de perequação ou da execução de operações urbanísticas previstas no plano.
 
 7 - Os municípios são obrigados a declarar a caducidade da reserva de solo e a proceder à redefinição do uso do solo, salvo se o plano territorial vigente tiver previsto o regime de uso do solo supletivamente aplicável.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04

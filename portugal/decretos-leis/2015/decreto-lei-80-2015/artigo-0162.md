@@ -16,7 +16,7 @@ d) Ajustar a dimensão e a configuração do solo à estrutura fundiária defini
 
 e) Distribuir equitativamente, entre os proprietários, os benefícios e encargos resultantes do plano intermunicipal ou plano municipal;
 
-f) Localizar as áreas a ceder obrigatoriamente pelos proprietários destinadas à implantação de infraestruturas, de espaços verdes ou de outros espaços e equipamentos de utilização coletiva.
+f) Localizar as áreas a ceder obrigatoriamente pelos proprietários destinadas à implantação de infraestruturas, de espaços verdes ou de outros espaços e equipamentos de utilização coletiva, bem como para habitação pública, a custos controlados ou para arrendamento acessível.
 
 4 - As operações de reestruturação em solo urbano são promovidas pela câmara municipal, por associação de municípios ou pelos proprietários dos solos urbanos.
 
@@ -31,3 +31,5 @@ b) Se os mesmos não derem início às obras ou não as concluírem nos prazos f
 7 - Nos casos previstos no número anterior, os edifícios ou prédios devem ser alienados pela câmara municipal em hasta pública, tendo os anteriores proprietários direito de preferência, a exercer na referida hasta pública, cuja realização lhes é notificada pessoalmente ou, quando tal não seja possível, através de edital.
 
 8 - As operações de reestruturação respeitam o uso do solo estabelecido nos planos intermunicipais e municipais e adequam-se à localização, configuração, função predominante e utilização da propriedade.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04

@@ -176,6 +176,10 @@
 
 [Artigo 72.º — Reclassificação para solo urbano](artigo-0072.md)
 
+[Artigo 72.º-A — Procedimento simplificado de reclassificação dos solos](artigo-0072-a.md)
+
+[Artigo 72.º-B — Reclassificação do solo rústico para solo urbano com uso habitacional](artigo-0072-b.md)
+
 [Artigo 73.º — Reclassificação para solo rústico](artigo-0073.md)
 
 [Artigo 74.º — Qualificação do solo](artigo-0074.md)

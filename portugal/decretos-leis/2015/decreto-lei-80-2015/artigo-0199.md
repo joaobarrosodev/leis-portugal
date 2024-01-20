@@ -2,9 +2,9 @@
 
 1 - As regras relativas à classificação dos solos são aplicáveis nos termos do artigo 82.º da lei bases de política pública de solos, do ordenamento do território e urbanismo.
 
-2 - Sem prejuízo do disposto no número anterior, os planos municipais ou intermunicipais devem, até 31 de dezembro de 2023, incluir as regras de classificação e qualificação previstas no presente decreto-lei, abrangendo a totalidade do território do município.
+2 - Sem prejuízo do disposto no número anterior, os planos municipais ou intermunicipais devem, até 31 de dezembro de 2024, incluir as regras de classificação e qualificação previstas no presente decreto-lei, abrangendo a totalidade do território do município, sob pena de suspensão das normas dos planos territoriais em vigor na área em causa.
 
-3 - Se, até 31 de outubro de 2022, não tiver lugar a primeira reunião da comissão consultiva, nos termos da alínea a) do n.º 1 do artigo 13.º da Portaria n.º 277/2015, de 10 de setembro, ou a conferência procedimental a que se refere o n.º 3 do artigo 86.º, por facto imputável ao município ou à associação de municípios em questão, é suspenso o respetivo direito de candidatura a apoios financeiros comunitários e nacionais que não sejam relativos à saúde, educação, habitação ou apoio social.
+3 - Se, até 31 de maio de 2024, não tiver lugar a primeira reunião da comissão consultiva, nos termos da alínea a) do n.º 1 do artigo 13.º da Portaria n.º 277/2015, de 10 de setembro, ou a conferência procedimental a que se refere o n.º 3 do artigo 86.º, por facto imputável ao município ou à associação de municípios em questão, é suspenso o respetivo direito de candidatura a apoios financeiros comunitários e nacionais que não sejam relativos à saúde, educação, habitação ou apoio social.
 
 4 - A suspensão prevista no número anterior cessa com a disponibilização dos documentos previstos na alínea a) do n.º 1 e no n.º 3 do artigo 12.º da Portaria n.º 277/2015, de 10 de setembro, ou no n.º 3 do artigo 86.º, consoante o caso e nos respetivos termos, e apresentação de pedido, à entidade competente, de convocação da primeira reunião da comissão consultiva ou da conferência procedimental.
 
@@ -19,6 +19,8 @@
 > Nota: [Artigo 4.º, Decreto-Lei n.º 25/2021 - Diário da República n.º 61/2021, Série I de 2021-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2021-160422285) Sem prejuízo do disposto no número anterior, o n.º 2 do artigo 199.º do Decreto-Lei n.º 80/2015, de 14 de maio, na redação dada pelo presente decreto-lei, produz efeitos a 9 de janeiro de 2021.
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 20/2020 - Diário da República n.º 85-A/2020, Série I de 2020-05-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356) O prazo previsto no n.º 2 deste artigo fica suspenso até 180 dias após a cessação do estado de emergência, decretado pelo Decreto do Presidente da República n.º 20-A/2020, de 17 de abril.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 16/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2024-837135336), em vigor a partir de 2024-01-20, produz efeitos a partir de 2023-12-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 45/2022 - Diário da República n.º 131/2022, Série I de 2022-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2022-185838982), em vigor a partir de 2022-07-09
 

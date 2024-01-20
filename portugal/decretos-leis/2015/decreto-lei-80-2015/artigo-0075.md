@@ -12,7 +12,7 @@ d) A base de uma gestão programada do território municipal;
 
 e) A definição da estrutura ecológica para efeitos de proteção e de valorização ambiental municipal;
 
-f) Os princípios e as regras de garantia da qualidade ambiental, da integridade paisagística e da preservação do património cultural;
+f) Os princípios e as regras de garantia da qualidade ambiental, da integridade paisagística, da preservação do património cultural e de transição energética;
 
 g) Os princípios e os critérios subjacentes a opções de localização de infraestruturas, de equipamentos, de serviços e de funções;
 
@@ -23,3 +23,5 @@ i) Os parâmetros de uso do solo;
 j) Os parâmetros de uso e fruição do espaço público;
 
 k) Outros indicadores relevantes para a elaboração dos demais programas e planos territoriais.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04
