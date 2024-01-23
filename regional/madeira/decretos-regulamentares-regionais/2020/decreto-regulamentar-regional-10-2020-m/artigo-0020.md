@@ -5,3 +5,5 @@
 2 - Até à entrada em vigor dos diplomas que aprovam a organização interna dos serviços do GSRIC, os serviços referidos no número anterior mantêm a mesma natureza jurídica, mantendo-se as comissões de serviço dos respetivos titulares de cargos dirigentes das unidades orgânicas nucleares.
 
 3 - A transição de serviços a que se refere o n.º 1 será acompanhada pela correspondente transição de pessoal afeto aos mesmos.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23

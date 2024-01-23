@@ -1,3 +1,9 @@
+Decreto Regulamentar Regional n.º 10/2020/M
+
+Sumário: Aprova a orgânica da Secretaria Regional de Inclusão Social e Cidadania.
+
+Aprova a orgânica da Secretaria Regional de Inclusão Social e Cidadania
+
 O Decreto Regulamentar Regional n.º 8-A/2019/M, de 19 de novembro, que aprova a organização e funcionamento do XIII Governo Regional da Madeira, integra na sua composição a Secretaria Regional de Inclusão Social e Cidadania.
 
 A esta Secretaria Regional são cometidas atribuições nos setores da segurança social, emprego, habitação, trabalho, inspeção do trabalho, defesa do consumidor e concertação social, que estavam atribuídas à extinta Secretaria Regional da Inclusão e Assuntos Sociais, bem como a cidadania e responsabilidade social, solidariedade, relações com as instituições da economia social, promoção e proteção social da família, crianças e jovens em risco, pessoas com deficiência e idosos, políticas de inclusão social, igualdade de género, igualdade perante o trabalho e combate às discriminações, natalidade e voluntariado.
