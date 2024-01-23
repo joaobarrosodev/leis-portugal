@@ -29,3 +29,5 @@ j) Assegurar as medidas necessárias à aplicação, na SRE, do Regime Geral de 
 k) Coordenar e desenvolver, em articulação com os organismos tutelados pela SRE e as entidades parceiras, a segurança e a prevenção de riscos, numa perspetiva educativa e de intervenção fundamentada;
 
 l) Assegurar o normal funcionamento da SRE nas áreas que não sejam da competência específica de outros departamentos.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2024-838326050), em vigor a partir de 2024-01-23

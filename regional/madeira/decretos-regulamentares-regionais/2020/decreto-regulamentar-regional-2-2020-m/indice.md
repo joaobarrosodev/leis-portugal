@@ -12,6 +12,8 @@
 
 ### Capítulo I — Natureza, missão, atribuições e competências
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2024-838326050), em vigor a partir de 2024-01-23
+
 [Artigo 1.º — Natureza](anexo/artigo-0001.md)
 
 [Artigo 2.º — Missão](anexo/artigo-0002.md)
@@ -32,11 +34,19 @@
 
 ### Capítulo II — Estrutura orgânica
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2024-838326050), em vigor a partir de 2024-01-23
+
 ### Capítulo III — Dos serviços
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2024-838326050), em vigor a partir de 2024-01-23
 
 #### Secção I — Serviços da administração direta
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2024-838326050), em vigor a partir de 2024-01-23
+
 ##### Subsecção I — Gabinete do Secretário Regional
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2024-838326050), em vigor a partir de 2024-01-23
 
 [Artigo 10.º — Missão e competências](anexo/artigo-0010.md)
 
@@ -49,6 +59,8 @@
 [Artigo 14.º — Competências do diretor](anexo/artigo-0014.md)
 
 ##### Subsecção II — Missão dos serviços
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2024-838326050), em vigor a partir de 2024-01-23
 
 [Artigo 15.º — Direção Regional de Educação](anexo/artigo-0015.md)
 
@@ -66,6 +78,8 @@
 
 ### Capítulo IV — Regime do Pessoal
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2024-838326050), em vigor a partir de 2024-01-23
+
 [Artigo 21.º — Carreiras e categorias](anexo/artigo-0021.md)
 
 [Artigo 22.º — Sistema Centralizado de Gestão](anexo/artigo-0022.md)
@@ -75,6 +89,8 @@
 [Artigo 24.º — Criação e extinção de serviços](anexo/artigo-0024.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2024-838326050), em vigor a partir de 2024-01-23
 
 [Artigo 25.º — Produção de efeitos](anexo/artigo-0025.md)
 

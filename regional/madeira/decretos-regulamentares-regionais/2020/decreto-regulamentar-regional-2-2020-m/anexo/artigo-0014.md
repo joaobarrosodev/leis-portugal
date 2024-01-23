@@ -19,3 +19,5 @@ g) Superintender na utilização racional das instalações e equipamentos afeto
 h) Representar o GUG em quaisquer atos para que seja designado e praticar todos os atos preparatórios das decisões finais, cuja competência seja do Secretário Regional;
 
 i) Exercer as demais competências que lhe forem atribuídas por lei ou determinadas superiormente.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2024-838326050), em vigor a partir de 2024-01-23
