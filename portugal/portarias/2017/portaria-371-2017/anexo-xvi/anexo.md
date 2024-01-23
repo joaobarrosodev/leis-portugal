@@ -1,6 +1,8 @@
-## Anexo XVI — Modelo de anúncio do concurso limitado por prévia qualificação simplificado
+## Anexo XVI
 
 [a que se refere a alínea p) do n.º 1 do artigo 1.º]
+
+Modelo de anúncio do concurso limitado por prévia qualificação simplificado
 
 Anúncio de procedimento
 
@@ -359,5 +361,7 @@ Nota. - As normas do programa do concurso e do convite prevalecem sobre quaisque
 (*) Preenchimento obrigatório.
 
 (1) Vocabulário Comum para os Contratos Públicos (Common Procurement Vocabulary - CPV) instituído pelo Regulamento (CE) n.º 2195/2002, do Parlamento Europeu e do Conselho, de 5 de novembro de 2002, alterado pelo Regulamento (CE) n.º 2151/2003, da Comissão, de 16 de dezembro de 2003, e pelo Regulamento (CE) n.º 213/2008, da Comissão, de 28 de novembro de 2007.
+
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 318-A/2023 - Diário da República n.º 207/2023, 1º Suplemento, Série I de 2023-10-25](https://diariodarepublica.pt/dr/detalhe/portaria/318-a-2023-223338606), em vigor a partir de 2024-01-23
 
 > Aditado pelo/a Artigo 4.º do/a [Portaria n.º 30/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/portaria/30-2022-177634021), em vigor a partir de 2022-01-15

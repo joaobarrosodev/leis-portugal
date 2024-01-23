@@ -38,4 +38,6 @@ q) O modelo de anúncio para anulação de anúncio de procedimento, constante d
 
 2 - A presente portaria estabelece, ainda, as condições de preenchimento dos formulários dos anúncios referidos no número anterior, bem como os mecanismos do respetivo envio para publicação no Diário da República e no Jornal Oficial da União Europeia.
 
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 318-A/2023 - Diário da República n.º 207/2023, 1º Suplemento, Série I de 2023-10-25](https://diariodarepublica.pt/dr/detalhe/portaria/318-a-2023-223338606), em vigor a partir de 2024-01-23
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 30/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/portaria/30-2022-177634021), em vigor a partir de 2022-01-15

@@ -228,4 +228,6 @@ Nota. - As normas do programa do concurso e do convite prevalecem sobre quaisque
 
 (2) A participação no concurso está reservada a organizações que prossigam uma missão de serviço público e que satisfaçam as condições estabelecidas no n.º 2 do artigo 77.º da Diretiva n.º 2014/24/UE.
 
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 318-A/2023 - Diário da República n.º 207/2023, 1º Suplemento, Série I de 2023-10-25](https://diariodarepublica.pt/dr/detalhe/portaria/318-a-2023-223338606), em vigor a partir de 2024-01-23
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 30/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/portaria/30-2022-177634021), em vigor a partir de 2022-01-15

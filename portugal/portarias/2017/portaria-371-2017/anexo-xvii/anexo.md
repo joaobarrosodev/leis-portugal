@@ -1,6 +1,8 @@
-## Anexo XVII — Modelo de anúncio de anulação
+## Anexo XVII
 
 [a que se refere a alínea q) do n.º 1 do artigo 1.º]
+
+Modelo de anúncio de anulação
 
 1 - Identificação e contactos da entidade adjudicante
 
@@ -107,5 +109,7 @@ Anulação do Anúncio de procedimento n.º aaaa/S XXX-XXXXXXX, publicado no Jor
 Nome
 
 Cargo
+
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 318-A/2023 - Diário da República n.º 207/2023, 1º Suplemento, Série I de 2023-10-25](https://diariodarepublica.pt/dr/detalhe/portaria/318-a-2023-223338606), em vigor a partir de 2024-01-23
 
 > Aditado pelo/a Artigo 4.º do/a [Portaria n.º 30/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/portaria/30-2022-177634021), em vigor a partir de 2022-01-15

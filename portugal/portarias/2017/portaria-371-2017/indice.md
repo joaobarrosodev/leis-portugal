@@ -48,8 +48,8 @@
 
 [Anexo XIV — Modelo de anúncio da intenção de celebração de contratos de empreitadas de obras públicas por parte de concessionários de obras públicas que não sejam entidades adjudicantes](anexo-xiv/anexo.md)
 
-[Anexo XV — Modelo de anúncio do concurso público simplificado](anexo-xv/anexo.md)
+[Anexo XV](anexo-xv/anexo.md)
 
-[Anexo XVI — Modelo de anúncio do concurso limitado por prévia qualificação simplificado](anexo-xvi/anexo.md)
+[Anexo XVI](anexo-xvi/anexo.md)
 
-[Anexo XVII — Modelo de anúncio de anulação](anexo-xvii/anexo.md)
+[Anexo XVII](anexo-xvii/anexo.md)
