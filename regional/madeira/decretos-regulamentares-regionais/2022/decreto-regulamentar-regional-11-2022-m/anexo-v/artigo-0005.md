@@ -7,3 +7,5 @@ a) Nas áreas de suporte e operativa, segue o modelo de estrutura hierarquizada;
 b) Nas áreas de governação integrada e trabalho em rede, segue o modelo de estrutura matricial, assente em equipas multidisciplinares.
 
 2 - A DRPPIL integra ainda na sua estrutura o Conselho Consultivo para a Governação Integrada da Política de Longevidade, órgão de natureza consultiva a regular por portaria.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23

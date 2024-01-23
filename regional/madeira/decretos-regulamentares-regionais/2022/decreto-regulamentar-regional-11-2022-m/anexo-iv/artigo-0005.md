@@ -23,3 +23,5 @@ h) Executar o mais que lhe for expressamente cometido por diploma regional ou qu
 3 - O diretor regional pode, nos termos da lei, delegar ou subdelegar competências, em titulares de cargos de direção intermédia de 1.º grau e 2.º grau.
 
 4 - O diretor regional é substituído, nas suas ausências, faltas e impedimentos, pelo titular de cargo de direção intermédia de 1.º grau.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23

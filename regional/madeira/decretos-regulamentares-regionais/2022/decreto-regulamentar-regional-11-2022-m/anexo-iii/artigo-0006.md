@@ -15,3 +15,5 @@ d) Direção Regional para as Políticas Públicas Integradas e Longevidade.
 3 - A estrutura referida na alínea a) do n.º 1 assegura o apoio técnico e administrativo necessário ao exercício das competências do Secretário Regional.
 
 4 - Os serviços referidos nas alíneas b), c) e d) do n.º 1 são serviços executivos, que garantem a prossecução da política referida no artigo 2.º do presente diploma.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23

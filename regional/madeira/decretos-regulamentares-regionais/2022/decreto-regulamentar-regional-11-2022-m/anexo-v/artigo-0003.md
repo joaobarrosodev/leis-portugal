@@ -39,3 +39,5 @@ q) Formalizar acordos, protocolos e compromissos no âmbito do desenvolvimento e
 r) Promover o intercâmbio de boas práticas e aprendizagem mútua, que permita recolher e divulgar informações sobre medidas eficazes e prestar aconselhamento no quadro da política regional para a longevidade e bem-estar;
 
 s) Fomentar as redes colaborativas e cooperantes entre entidades do setor público, social e privado para a reflexão e ação no âmbito das respostas aos desafios da longevidade, através de modelos de governação integrada, que permitam maior eficácia e eficiência das mesmas.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23

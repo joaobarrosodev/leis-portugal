@@ -23,3 +23,5 @@ i) Elaborar, difundir e apoiar a criação de estudos e documentos de planeament
 j) Promover formas de cooperação, no âmbito das suas atribuições, em matérias de interesse comum, com entidades públicas e privadas, de âmbito regional, nacional e internacional;
 
 k) Prosseguir as demais atribuições que lhe forem conferidas por lei ou regulamento.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23

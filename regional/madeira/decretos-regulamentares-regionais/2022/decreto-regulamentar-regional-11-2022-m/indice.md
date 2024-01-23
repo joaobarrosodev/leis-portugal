@@ -28,9 +28,17 @@
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo I — Cargos de direção superior da administração direta](anexo-i/anexo.md)
+
+[Anexo II — Dotação de lugares dos dirigentes intermédios dos serviços dependentes do Gabinete do Secretário Regional](anexo-ii/anexo.md)
+
 [Anexo III — Republicação do Decreto Regulamentar Regional n.º 10/2020/M, de 21 de janeiro](anexo-iii/anexo.md)
 
 ### Capítulo I — Natureza, missão, atribuições e competências
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
 
 [Artigo 1.º — Natureza](anexo-iii/artigo-0001.md)
 
@@ -42,6 +50,8 @@
 
 ### Capítulo II — Estrutura orgânica
 
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
+
 [Artigo 5.º — Estrutura geral](anexo-iii/artigo-0005.md)
 
 [Artigo 6.º — Serviços da administração direta](anexo-iii/artigo-0006.md)
@@ -52,15 +62,23 @@
 
 ### Capítulo III — Dos serviços
 
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
+
 #### Secção I — Dos serviços da administração direta
 
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
+
 ##### Subsecção I — Missão, atribuições e estrutura do Gabinete do Secretário Regional
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
 
 [Artigo 9.º — Gabinete do Secretário Regional](anexo-iii/artigo-0009.md)
 
 [Artigo 10.º — Organização interna do Gabinete do Secretário Regional](anexo-iii/artigo-0010.md)
 
 ##### Subsecção II — Missão dos serviços executivos
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
 
 [Artigo 11.º — Direção Regional do Trabalho e da Ação Inspetiva](anexo-iii/artigo-0011.md)
 
@@ -70,15 +88,21 @@
 
 ##### Subsecção III — Órgão consultivo
 
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
+
 [Artigo 13.º — Conselho Regional de Inclusão Social e Cidadania](anexo-iii/artigo-0013.md)
 
 #### Secção II — Missão dos serviços da administração indireta
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
 
 [Artigo 14.º — Instituto de Emprego da Madeira, IP-RAM](anexo-iii/artigo-0014.md)
 
 [Artigo 15.º — Instituto de Segurança Social da Madeira, IP-RAM](anexo-iii/artigo-0015.md)
 
 ### Capítulo IV — Pessoal
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
 
 [Artigo 16.º — Sistema de gestão de pessoal](anexo-iii/artigo-0016.md)
 
@@ -87,6 +111,8 @@
 [Artigo 18.º — Carreiras subsistentes](anexo-iii/artigo-0018.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
 
 [Artigo 19.º — Dotação de cargos de direção](anexo-iii/artigo-0019.md)
 
@@ -104,7 +130,17 @@
 
 [Artigo 26.º — Entrada em vigor](anexo-iii/artigo-0026.md)
 
+[Anexo I — Cargos de direção superior da administração direta](anexo-i-2/anexo.md)
+
+[Anexo II — Dirigentes dos organismos da administração indireta](anexo-ii-2/anexo.md)
+
+[Anexo III — Dotação de lugares dos dirigentes intermédios dos serviços dependentes do Gabinete do Secretário Regional](anexo-iii-2/anexo.md)
+
+[Anexo IV — Republicação do Decreto Regulamentar Regional n.º 23/2020/M, de 18 de março](anexo-iv/anexo.md)
+
 ### Capítulo I — Natureza, missão, atribuições e órgãos
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
 
 [Artigo 1.º — Objeto](anexo-iv/artigo-0001.md)
 
@@ -118,11 +154,15 @@
 
 ### Capítulo II — Estrutura orgânica
 
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
+
 [Artigo 6.º — Organização interna](anexo-iv/artigo-0006.md)
 
 [Artigo 7.º — Dotação de cargos de direção](anexo-iv/artigo-0007.md)
 
 ### Capítulo III — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
 
 [Artigo 8.º — Norma transitória](anexo-iv/artigo-0008.md)
 
@@ -130,7 +170,13 @@
 
 [Artigo 10.º — Entrada em vigor](anexo-iv/artigo-0010.md)
 
+[Anexo — Mapa de cargos dirigentes a que se refere o artigo 7.º](anexo/anexo.md)
+
+[Anexo V — Republicação do Decreto Regulamentar Regional n.º 8/2021/M, de 4 de agosto](anexo-v/anexo.md)
+
 ### Capítulo I — Natureza, missão, atribuições e órgãos
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
 
 [Artigo 1.º — Natureza](anexo-v/artigo-0001.md)
 
@@ -141,6 +187,8 @@
 [Artigo 4.º — Diretor regional](anexo-v/artigo-0004.md)
 
 ### Capítulo II — Estrutura e funcionamento geral
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
 
 [Artigo 5.º — Organização interna](anexo-v/artigo-0005.md)
 
@@ -153,6 +201,8 @@
 [Artigo 8.º — Despesas](anexo-v/artigo-0008.md)
 
 ### Capítulo III — Disposições finais
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
 
 [Artigo 9.º — Entrada em vigor](anexo-v/artigo-0009.md)
 
