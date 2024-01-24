@@ -10,6 +10,18 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo — REGULAMENTO GERAL DE ATRIBUIÇÃO DE CASAS DE HABITAÇÃO SOCIAL DOS SERVIÇOS SOCIAIS DA GUARDA NACIONAL REPUBLICANA](anexo/anexo.md)
+
+[Artigo 1.º — Objeto](anexo/artigo-0001.md)
+
+[Artigo 2.º — Âmbito](anexo/artigo-0002.md)
+
+[Artigo 3.º — Definição de conceitos](anexo/artigo-0003.md)
+
+[Artigo 4.º — Procedimento para atribuição de habitações](anexo/artigo-0004.md)
+
 [Artigo 5.º — Exceções ao regime de atribuição](anexo/artigo-0005.md)
 
 [Artigo 6.º — Condições de acesso](anexo/artigo-0006.md)
