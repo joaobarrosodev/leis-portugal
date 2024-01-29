@@ -32,3 +32,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-07-29 | M16 e mais 2 atos |
 | 2023-11-06 | REGULAMENTO DE EXECUÇÃO (UE) 2023/2458 |
 | 2023-12-14 | REGULAMENTO DE EXECUÇÃO (UE) 2023/2743 |
+| 2024-01-29 | REGULAMENTO DE EXECUÇÃO (UE) 2024/377 |
