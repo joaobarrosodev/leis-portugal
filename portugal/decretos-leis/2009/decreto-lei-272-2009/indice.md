@@ -96,6 +96,8 @@
 
 ### Capítulo IX — Medidas de apoio ao pós-carreira
 
+> Revogado pelo/a Artigo 18.º do/a [Lei n.º 13/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/13-2024-837135333), em vigor a partir de 2024-01-29
+
 [Artigo 39.º — Subvenção temporária de reintegração](artigo-0039.md)
 
 [Artigo 40.º — Seguro social voluntário](artigo-0040.md)
@@ -115,3 +117,5 @@
 [Artigo 46.º — Alteração ao Decreto-Lei n.º 393-A/99, de 2 de Outubro](artigo-0046.md)
 
 [Artigo 47.º — Norma revogatória](artigo-0047.md)
+
+[Assinatura](assinatura.md)
