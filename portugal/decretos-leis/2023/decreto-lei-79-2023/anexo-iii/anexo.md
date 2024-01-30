@@ -50,7 +50,7 @@ w) Igreja de Santa Engrácia, onde está instalado o Panteão Nacional;
 
 x) Igreja de São Miguel do Castelo;
 
-y) Laboratório José de Figueiredo.
+y) Laboratório José de Figueiredo;
 
 z) Loja dos Museus e Monumentos no Palácio Foz e armazém em Xabregas;
 
@@ -72,7 +72,9 @@ hh) Palácio Nacional da Ajuda;
 
 ii) Palácio Nacional de Mafra;
 
-jj) Torre de Belém.
+jj) Torre de Belém;
+
+kk) Palácio Burnay.
 
 2 - Outros imóveis:
 
@@ -81,3 +83,5 @@ a) Instalações do Laboratório José de Figueiredo, em Lisboa;
 b) Instalações dos serviços do Arquivo de Documentação Fotográfica e da CACE, no Forte de Sacavém.
 
 116787505
+
+> Alterado pelo/a Anexo IV do/a [Decreto-Lei n.º 17/2024 - Diário da República n.º 20/2024, Série I de 2024-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2024-839477381), em vigor a partir de 2024-01-30, produz efeitos a partir de 2024-01-01

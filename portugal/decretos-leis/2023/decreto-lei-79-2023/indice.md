@@ -36,6 +36,8 @@
 
 [Artigo 17.º — Entrada em vigor e produção de efeitos](artigo-0017.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — ESTATUTOS DA MUSEUS E MONUMENTOS DE PORTUGAL, E. P. E.](anexo-i/anexo.md)
 
 ### Capítulo I — Disposições gerais
