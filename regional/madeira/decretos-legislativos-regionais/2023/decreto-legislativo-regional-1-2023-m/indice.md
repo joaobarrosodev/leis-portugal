@@ -43,3 +43,5 @@
 [Artigo 16.º — Regulamentação](artigo-0016.md)
 
 [Artigo 17.º — Entrada em vigor e vigência](artigo-0017.md)
+
+[Assinatura](assinatura.md)

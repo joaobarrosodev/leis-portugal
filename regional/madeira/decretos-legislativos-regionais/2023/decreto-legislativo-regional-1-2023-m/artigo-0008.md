@@ -14,8 +14,12 @@ a) Com rendimentos anuais brutos inferiores ou superiores aos fixados na portari
 
 b) Integrados por elementos que sejam titulares de direitos sobre outros bens imóveis em condições de constituir habitação permanente;
 
-c) Com taxa de esforço, antes da concessão do apoio, inferior a 30 %;
+c) Que apresentem uma TE, antes da concessão do apoio, inferior a 25 %;
 
 d) Que não tenham, nos seis meses anteriores à candidatura, diligenciado por uma renegociação bancária do crédito à habitação.
 
+6 - A TE a que se refere a alínea c) do número anterior pode ser atualizada por portaria conjunta dos membros do Governo Regional responsáveis pelas áreas da habitação e das finanças.
+
 > Nota: [Artigo 3.º, Decreto Legislativo Regional n.º 1/2024/M - Diário da República n.º 20/2024, Série I de 2024-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2024-839477390) As alterações introduzidas ao presente artigo pelo Decreto Legislativo Regional n.º 1/2024/M produzem efeitos à data definida pela portaria referida no artigo 16.º .
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 1/2024/M - Diário da República n.º 20/2024, Série I de 2024-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2024-839477390), em vigor a partir de 2024-01-30

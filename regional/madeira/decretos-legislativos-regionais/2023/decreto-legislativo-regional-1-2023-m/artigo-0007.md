@@ -16,6 +16,8 @@ b) Um valor de apoio mensal inferior a 25,00 (euro) (vinte e cinco euros).
 
 6 - O apoio a atribuir ao abrigo do presente artigo é cumulável com qualquer outro apoio público de âmbito nacional, sem prejuízo da dedução dos valores recebidos, por forma a impedir a abonação de apoios em valor superior ao dos encargos exigidos ao beneficiário.
 
-7 - O apoio é sujeito a monitorizações semestrais contadas da data da sua concessão, nos termos do artigo 10.º
+7 - A TE a que se refere a alínea a) do n.º 4 pode ser atualizada por portaria conjunta dos membros do Governo Regional responsáveis pelas áreas da habitação e das finanças.
 
 > Nota: [Artigo 3.º, Decreto Legislativo Regional n.º 1/2024/M - Diário da República n.º 20/2024, Série I de 2024-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2024-839477390) As alterações introduzidas ao presente artigo pelo Decreto Legislativo Regional n.º 1/2024/M produzem efeitos à data definida pela portaria referida no artigo 16.º .
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 1/2024/M - Diário da República n.º 20/2024, Série I de 2024-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2024-839477390), em vigor a partir de 2024-01-30
