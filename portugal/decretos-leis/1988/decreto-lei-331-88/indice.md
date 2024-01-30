@@ -12,4 +12,6 @@
 
 [Artigo 5.º](artigo-0005.md)
 
+[Artigo 5.º-A](artigo-0005-a.md)
+
 [Assinatura](assinatura.md)
