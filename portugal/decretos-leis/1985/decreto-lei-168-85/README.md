@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1991-08-15 | Decreto-Lei n.º 288/91 |
 | 1994-04-12 | Decreto-Lei n.º 90/94 |
 | 2013-08-05 | Decreto-Lei n.º 107/2013 |
+| 2024-01-30 | Decreto-Lei n.º 17/2024 |
