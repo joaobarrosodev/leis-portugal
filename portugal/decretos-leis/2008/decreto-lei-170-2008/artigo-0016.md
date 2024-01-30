@@ -5,3 +5,7 @@
 2 - O processo de abate e destruição a que se refere o número anterior pode ser levado a cargo directamente pelos serviços ou entidades utilizadores, sendo comunicado à ANCP.
 
 3 - Os veículos que se encontrem em situação de operacionalidade mas cuja reafectação não seja necessária ou possível são entregues à ANCP para serem abatidos ao PVE, procedendo-se à sua alienação nos termos dos artigos seguintes.
+
+4 - No seguimento do reporte ou atualização da informação no Sistema de Gestão do Parque de Veículos do Estado (SGPVE) pelas entidades vinculadas ao regime jurídico do PVE, nos termos do n.º 2 do artigo 9.º do Regulamento n.º 329/2009, de 30 de julho, as entidades proprietárias de veículos com mais de 20 anos de data de registo inicial de matrícula e com uma quilometragem média inferior a 6000 km/ano devem proceder ao seu abate junto da ESPAP, I. P., exceto se comprovarem a capacidade operacional dos mesmos mediante obtenção do respetivo despacho favorável pela ESPAP, I. P.
+
+> Alterado pelo/a Artigo 147.º do/a [Decreto-Lei n.º 17/2024 - Diário da República n.º 20/2024, Série I de 2024-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2024-839477381), em vigor a partir de 2024-01-30, produz efeitos a partir de 2024-01-01

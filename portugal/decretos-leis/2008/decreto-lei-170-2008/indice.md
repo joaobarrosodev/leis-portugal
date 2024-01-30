@@ -20,6 +20,8 @@
 
 [Artigo 7.º — Excepções](artigo-0007.md)
 
+[Artigo 7.º-A — Aquisição, permuta, aluguer e locação operacional de veículos por prazo superior a 60 dias seguidos ou interpolados](artigo-0007-a.md)
+
 ### Capítulo III — Organização e utilização do PVE
 
 [Artigo 8.º — Classificação de veículos](artigo-0008.md)
@@ -51,6 +53,8 @@
 [Artigo 19.º — Controlo, fiscalização e responsabilidade](artigo-0019.md)
 
 [Artigo 20.º — Dever geral de colaboração e informação](artigo-0020.md)
+
+[Artigo 20.º-A — Incumprimento das obrigações de informação e reporte](artigo-0020-a.md)
 
 ### Capítulo VI — Disposições finais e transitórias
 
