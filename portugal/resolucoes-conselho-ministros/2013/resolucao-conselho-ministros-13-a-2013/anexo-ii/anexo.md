@@ -203,3 +203,5 @@ xcviii) Universidade do Porto ***.
 ** Os apoios financeiros públicos destinaram-se, essencialmente, a programas de investigação.
 
 *** Instituição de Ensino Superior Pública de natureza fundacional com autonomia reforçada.
+
+> Revogado pelo/a Artigo 161.º do/a [Decreto-Lei n.º 17/2024 - Diário da República n.º 20/2024, Série I de 2024-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2024-839477381), em vigor a partir de 2024-01-30, produz efeitos a partir de 2024-01-01

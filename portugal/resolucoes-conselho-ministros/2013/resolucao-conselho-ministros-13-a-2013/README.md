@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2013-03-08 | Resolução do Conselho de Ministros n.º 13-A/2013 |
 | 2021-06-17 | leis-portugal (ato por identificar) |
+| 2024-01-30 | Decreto-Lei n.º 17/2024 |
