@@ -117,5 +117,3 @@ g) Assegurar a definição, gestão e administração de bases de dados do Minis
 h) Prestar outros serviços que venham a ser determinados pelos membros do Governo com poderes de tutela ou superintendência ou solicitados por serviços e organismos do Ministério das Finanças ou de outros ministérios e outras entidades.
 
 7 - Pode ainda ser determinada à ESPAP, I. P., por despacho do membro do Governo da tutela, a atribuição de prestação de serviços partilhados noutros domínios nos quais se considere existir oportunidade de reutilização e partilha de dados, recursos ou soluções comuns à Administração Pública.
-
-> Nota: [Artigo 6.º, Decreto-Lei n.º 95/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2024-898201692) O disposto no n.º 7 do presente artigo, produz efeitos a 1 de junho de 2025.

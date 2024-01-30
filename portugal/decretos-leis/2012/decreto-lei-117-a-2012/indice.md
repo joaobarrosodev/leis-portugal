@@ -6,6 +6,8 @@
 
 [Artigo 1.º — Natureza](artigo-0001.md)
 
+[Artigo 1.º-A — Norma interpretativa](artigo-0001-a.md)
+
 [Artigo 2.º — Jurisdição territorial e sede](artigo-0002.md)
 
 [Artigo 3.º — Missão e atribuições](artigo-0003.md)
@@ -65,3 +67,5 @@
 [Artigo 27.º — Norma revogatória](artigo-0027.md)
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
+
+[Assinatura](assinatura.md)
