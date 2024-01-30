@@ -63,3 +63,7 @@ x) À terceira alteração à Lei n.º 73/2021, de 12 de novembro, alterada pela
 y) À primeira alteração ao Decreto-Lei n.º 113/2021, de 14 de dezembro, que estabelece os princípios gerais e as regras da organização e funcionamento dos serviços de saúde mental;
 
 z) À primeira alteração ao Decreto-Lei n.º 122/2021, de 30 de dezembro, que aprova a orgânica do Gabinete Nacional SIRENE.
+
+4 - A equiparação da AIMA, I. P., a entidade pública empresarial prevista no n.º 2 traduz-se, no que respeita ao regime laboral, no exercício de funções em equipas multidisciplinares criadas nas áreas dos sistemas de informação e infraestruturas tecnológicas, nos termos a definir nos respetivos estatutos.
+
+> Alterado pelo/a Artigo 152.º do/a [Decreto-Lei n.º 17/2024 - Diário da República n.º 20/2024, Série I de 2024-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2024-839477381), em vigor a partir de 2024-01-30, produz efeitos a partir de 2024-01-01

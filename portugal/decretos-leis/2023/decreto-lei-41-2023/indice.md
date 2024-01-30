@@ -116,6 +116,10 @@
 
 [Artigo 50.º — Produção de efeitos](artigo-0050.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo — Orgânica da Agência para a Integração, Migrações e Asilo, I. P.](anexo/anexo.md)
+
 [Artigo 1.º — Natureza](anexo/artigo-0001.md)
 
 [Artigo 2.º — Jurisdição territorial e sede](anexo/artigo-0002.md)
