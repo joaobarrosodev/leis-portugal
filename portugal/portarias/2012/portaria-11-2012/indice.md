@@ -20,15 +20,19 @@
 
 [Artigo 4.º — Departamento de Recursos Humanos, Financeiros e Patrimoniais](anexo/artigo-0004.md)
 
-[Artigo 5.º — Departamento Jurídico e de Auditoria](anexo/artigo-0005.md)
+[Artigo 5.º — Departamento Jurídico](anexo/artigo-0005.md)
 
 [Artigo 6.º — Departamento de Desporto](anexo/artigo-0006.md)
 
-[Artigo 7.º — Departamento de Juventude](anexo/artigo-0007.md)
+[Artigo 7.º — Departamento de Políticas de Juventude e Associativismo](anexo/artigo-0007.md)
+
+[Artigo 7.º-A — Departamento de Programas de Juventude](anexo/artigo-0007-a.md)
 
 [Artigo 8.º — Departamento de Infra-estruturas](anexo/artigo-0008.md)
 
 [Artigo 9.º — Departamento de Formação e Qualificação](anexo/artigo-0009.md)
+
+[Artigo 9.º-A — Departamento de Fiscalização e Auditoria](anexo/artigo-0009-a.md)
 
 [Artigo 10.º — Departamento de Medicina Desportiva](anexo/artigo-0010.md)
 
@@ -42,6 +46,8 @@
 
 [Artigo 15.º — Divisão de Aprovisionamento e Património](anexo/artigo-0015.md)
 
+[Artigo 15.º-A — Divisão de Contraordenações e Contencioso](anexo/artigo-0015-a.md)
+
 [Artigo 16.º — Divisão de Desporto Federado](anexo/artigo-0016.md)
 
 [Artigo 17.º — Divisão de Programas](anexo/artigo-0017.md)
@@ -53,6 +59,10 @@
 [Artigo 20.º — Divisão de Modernização Administrativa e Desenvolvimento Organizacional](anexo/artigo-0020.md)
 
 [Artigo 21.º — Direções Regionais](anexo/artigo-0021.md)
+
+[Artigo 21.º-A — Divisão de Programas Sociais Norte e Centro](anexo/artigo-0021-a.md)
+
+[Artigo 21.º-B — Divisão de Programas Sociais da Região de Lisboa e Vale do Tejo, Sul e Regiões Autónomas](anexo/artigo-0021-b.md)
 
 [Artigo 22.º — Conselhos Consultivos Regionais](anexo/artigo-0022.md)
 
