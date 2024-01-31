@@ -6,7 +6,7 @@ a) O não preenchimento das condições previstas no artigo 5.º;
 
 b) A maioridade do beneficiário titular, por subscrição voluntária, previsto na alínea b) do n.º 3 do artigo 37.º do Estatuto dos SSGNR;
 
-c) O termo do prazo de duração previsto no contrato, o qual não poderá exceder os 10 anos;
+c) O termo do prazo de duração previsto no contrato, o qual não poderá exceder os 15 anos;
 
 d) A violação reiterada e grave das regras de utilização previstas na alínea c) do artigo 16.º;
 
@@ -35,3 +35,5 @@ l) A cessão, total ou parcial, temporária ou permanente e onerosa ou gratuita,
 5 - A desocupação e entrega da habitação pelo arrendatário torna-se exigível, nos termos da lei, decorridos 90 dias a contar da data da receção da notificação.
 
 6 - O valor a pagar a título de indemnização, pela ocupação não titulada do bem imóvel, desde a data da resolução do contrato até à entrega efetiva do locado, é o valor real da renda, sem a dedução, acrescido de juros de mora à taxa legal.
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 29/2024 - Diário da República n.º 21/2024, Série I de 2024-01-30](https://diariodarepublica.pt/dr/detalhe/portaria/29-2024-839655450), em vigor a partir de 2024-01-31

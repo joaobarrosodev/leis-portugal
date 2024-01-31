@@ -8,6 +8,16 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — PROGRAMA «ARRENDAMENTO COM PROJETO DE REABILITAÇÃO»
+
+[Artigo 1.º — Objeto](anexo/artigo-0001.md)
+
+[Artigo 2.º — Âmbito](anexo/artigo-0002.md)
+
+[Artigo 3.º — Definições](anexo/artigo-0003.md)
+
 [Artigo 4.º — Regime de atribuição](anexo/artigo-0004.md)
 
 [Artigo 5.º — Condições de acesso](anexo/artigo-0005.md)
