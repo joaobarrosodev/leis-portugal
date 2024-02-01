@@ -16,4 +16,10 @@ c) Proceder à interpelação dos responsáveis para efetuarem a restituição d
 
 5 - O reconhecimento da extinção prevista no número anterior é feito por decisão do dirigente máximo do organismo que atribui a prestação.
 
+6 - Sem prejuízo dos números anteriores, a interpelação aos responsáveis pela restituição prevista na alínea c) do n.º 1 é suspensa enquanto se verifique que o devedor tem rendimentos mensais inferiores ao valor da retribuição mínima mensal garantida (RMMG).
+
+7 - A suspensão não é aplicada caso o devedor pretenda proceder aos pagamentos ou caso o devedor tenha património superior ao que a segurança social tenha conhecimento, com exclusão da casa de morada de família.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 3/2024 - Diário da República n.º 4/2024, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2024-836117865), em vigor a partir de 2024-02-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 79/2019 - Diário da República n.º 113/2019, Série I de 2019-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2019-122572388), em vigor a partir de 2019-06-15

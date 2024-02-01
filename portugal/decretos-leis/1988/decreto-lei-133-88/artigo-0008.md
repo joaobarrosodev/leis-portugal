@@ -6,9 +6,9 @@
 
 3 - A compensação com prestações em curso deve garantir ao devedor:
 
-a) Um montante mensal igual ao do valor do Indexante dos Apoios Sociais (IAS), ou o valor da respetiva prestação se inferior àquele, quando a compensação for efetuada com prestações compensatórias da perda ou redução de rendimentos de trabalho por ocorrência das eventualidades;
+a) Um montante mensal igual ao do valor da RMMG, ou o valor da respetiva prestação se inferior àquela, quando a compensação for efetuada com prestações compensatórias da perda ou redução de rendimentos de trabalho por ocorrência das eventualidades;
 
-b) Um montante mensal igual ao valor da pensão social, ou o valor da respetiva prestação se inferior àquele, para as restantes prestações do sistema.
+b) Um montante mensal igual ao valor do Indexante dos Apoios Sociais (IAS), ou o valor da respetiva prestação se inferior àquele, para as restantes prestações do sistema.
 
 4 - Não podem ser objeto de compensação as prestações destinadas a assegurar mínimos de subsistência a pessoas em situação de carência económica, exceto se a compensação tiver origem em pagamento indevido da própria prestação, à qual se aplica o disposto no número anterior.
 
@@ -16,10 +16,12 @@ b) Um montante mensal igual ao valor da pensão social, ou o valor da respetiva 
 
 6 - Não pode ser feita compensação de prestações indevidamente recebidas pelo beneficiário com prestações de familiares cujo direito resulte da morte do próprio beneficiário.
 
-7 - Os limites referidos nos números anteriores são afastados no caso de o pagamento indevido de prestações resultar de falsas declarações do responsável, salvaguardado o limite mínimo do valor da pensão social.
+7 - Os limites referidos nos números anteriores são afastados no caso de o pagamento indevido de prestações resultar de falsas declarações do responsável, salvaguardado o limite mínimo do valor do IAS.
 
 8 - Nos casos em que, durante o período de concessão de prestações, ocorram pagamentos que se venham a revelar indevidos, da mesma ou de outras prestações, haverá lugar a compensação dos mesmos nos valores das prestações que o beneficiário esteja a receber, comunicando-se-lhe esse facto.
 
-9 - A compensação efetua-se nas prestações devidas no mês ou meses seguintes, pela totalidade do montante indevidamente pago, salvo se o remanescente da prestação a pagar for inferior ao valor da pensão social, garantindo-se, nestes casos, este valor.
+9 - A compensação efetua-se nas prestações devidas no mês ou meses seguintes, pela totalidade do montante indevidamente pago, salvo se o remanescente da prestação a pagar for inferior aos montantes previstos nas alíneas a) e b) do n.º 3, consoante os casos, garantindo-se, nessa situação, aqueles montantes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 3/2024 - Diário da República n.º 4/2024, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2024-836117865), em vigor a partir de 2024-02-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 79/2019 - Diário da República n.º 113/2019, Série I de 2019-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2019-122572388), em vigor a partir de 2019-06-15

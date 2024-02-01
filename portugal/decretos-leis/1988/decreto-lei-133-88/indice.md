@@ -38,11 +38,11 @@
 
 ### Capítulo II — Da revogação dos actos de atribuição das prestações
 
-[Artigo 15.º — Revogabilidade dos actos de atribuição das prestações](artigo-0015.md)
+[Artigo 15.º — Anulabilidade dos atos de atribuição das prestações](artigo-0015.md)
 
 [Artigo 16.º — Contagem dos prazos de revogação](artigo-0016.md)
 
-[Artigo 17.º — Efeitos da revogação](artigo-0017.md)
+[Artigo 17.º — Efeitos da anulação](artigo-0017.md)
 
 [Artigo 18.º — Erro de cálculo ou de escrita](artigo-0018.md)
 
