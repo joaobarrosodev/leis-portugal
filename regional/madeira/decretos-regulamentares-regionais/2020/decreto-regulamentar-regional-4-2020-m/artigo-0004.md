@@ -31,3 +31,5 @@ l) Promover boas práticas de gestão de documentação nos serviços e organism
 m) Estudar, programar e coordenar a aplicação de medidas tendentes a promover, de forma permanente e sistemática, a inovação, a modernização e a política de qualidade no âmbito da Presidência do Governo Regional e assegurar a articulação com os serviços com competências nestas áreas;
 
 n) Desenvolver e coordenar toda a atividade relacionada com a informação que envolva a presença ou o contacto com os órgãos de comunicação social.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto Regulamentar Regional n.º 6/2024/M - Diário da República n.º 22/2024, Série I de 2024-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2024-839799725)

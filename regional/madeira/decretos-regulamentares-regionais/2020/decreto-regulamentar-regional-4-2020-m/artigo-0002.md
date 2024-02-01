@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Atribuições e competências
 
-1 - Na prossecução da sua missão, são atribuições da Presidência do Governo Regional definir e controlar a execução da condução geral da política regional e das relações do Governo Regional com as comunidades e cooperação externa.
+1 - Na prossecução da sua missão, são atribuições da Presidência do Governo Regional definir e controlar a execução da condução geral da política regional, e definir e estudar a política regional no domínio dos assuntos parlamentares.
 
 2 - A Presidência do Governo Regional é superiormente dirigida pelo Presidente do Governo Regional, que tem competências próprias e competências delegadas nos termos da lei.
 
@@ -21,3 +21,5 @@ e) Comunicação institucional.
 5 - O Presidente do Governo Regional pode delegar em qualquer membro do Governo Regional, com faculdade de subdelegação, a competência relativa aos organismos e serviços dele dependentes.
 
 6 - O Presidente do Governo Regional é substituído, na sua ausência e impedimento, pelo membro do Governo Regional a indicar por resolução do Conselho do Governo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 6/2024/M - Diário da República n.º 22/2024, Série I de 2024-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2024-839799725), em vigor a partir de 2024-02-01
