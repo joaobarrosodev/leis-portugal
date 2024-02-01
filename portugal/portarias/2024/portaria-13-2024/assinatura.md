@@ -1,0 +1,1 @@
+A Ministra Adjunta e dos Assuntos Parlamentares, Ana Catarina Veiga dos Santos Mendonça Mendes, em 14 de dezembro de 2023. - O Secretário de Estado da Digitalização e da Modernização Administrativa, Mário Filipe Campolargo, em 20 de dezembro de 2023.

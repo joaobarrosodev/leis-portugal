@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Produção de efeitos](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 1.º)](anexo-i/anexo.md)
 
 [Anexo II — [a que refere da alínea a) do artigo 2.º]](anexo-ii/anexo.md)
