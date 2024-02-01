@@ -1,0 +1,3 @@
+###### Artigo 10.º — Reexame
+
+A Comissão pode, se adequado, propor uma alteração do presente regulamento a fim de incluir os derivados negociados no mercado de balcão no âmbito de aplicação do presente regulamento, ou rever os elementos tidos em conta para o preço de referência, nomeadamente considerando a possibilidade de atribuir a esses elementos uma ponderação diferente, as condições para a ativação do MCM estabelecidas no artigo 4.º, n.º 1, alíneas a) e b), e o limite de licitação dinâmico. Antes de apresentar a referida proposta, a Comissão consulta o BCE, a ESMA, a ACER, a REORTG e o Grupo de Coordenação do Gás e, se adequado, outras partes interessadas.
