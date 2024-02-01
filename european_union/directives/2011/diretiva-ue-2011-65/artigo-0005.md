@@ -1,6 +1,8 @@
 ###### Artigo 5.º — Adaptação dos anexos ao progresso científico e técnico
 
-1. Para efeitos de adaptação dos anexos III e IV ao progresso científico e técnico, a fim de alcançar os objectivos enunciados no artigo 1.º, a Comissão adopta, através de actos delegados individuais, nos termos do artigo 20.º e nas condições previstas nos artigos 21.º e 22.º, as seguintes medidas:
+1.
+
+Para efeitos de adaptação dos anexos III e IV ao progresso científico e técnico, a fim de alcançar os objectivos enunciados no artigo 1.º, a Comissão adopta, através de actos delegados individuais, nos termos do artigo 20.º e nas condições previstas nos artigos 21.º e 22.º, as seguintes medidas:
 
 a) Inclusão de materiais e componentes de EEE, para aplicações específicas, nas listas dos anexos III e IV, desde que essa inclusão não fragilize a protecção do ambiente e da saúde proporcionada pelo Regulamento (CE) n.º 1907/2006 e se estiver preenchida uma das seguintes condições:
 
@@ -26,7 +28,9 @@ Para as isenções constantes do anexo IV em 21 de Julho de 2011, o período de 
 
 3. Nos termos do anexo V, deve ser apresentado à Comissão um pedido de concessão, renovação ou revogação de uma isenção.
 
-4. A Comissão deve:
+4.
+
+A Comissão deve:
 
 a) Acusar por escrito a recepção de um pedido no prazo de 15 dias após a sua recepção. Essa confirmação deve indicar a data da recepção do pedido;
 
@@ -40,7 +44,7 @@ d) Avaliar o pedido e a respectiva justificação.
 
 5. Um pedido de renovação de uma isenção deve ser apresentado até 18 meses antes da data de caducidade da isenção.
 
-[**►M37**](http://publications.europa.eu/resource/celex/32017L2102) —————**◄** A isenção existente permanece válida até a Comissão ter tomado uma decisão sobre a renovação do pedido.
+[**►M37**](http://publications.europa.eu/resource/celex/32017L2102) A Comissão deve decidir sobre um pedido de renovação de uma isenção no prazo máximo de 6 meses antes da data de caducidade da isenção existente, a menos que circunstâncias específicas justifiquem outros prazos.**◄** A isenção existente permanece válida até a Comissão ter tomado uma decisão sobre a renovação do pedido.
 
 6. No caso de o pedido de renovação de uma isenção ser indeferido ou de uma isenção ser revogada, a isenção expira num prazo mínimo de 12 meses e num prazo máximo de 18 meses a contar da data da decisão.
 

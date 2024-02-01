@@ -128,6 +128,8 @@ c) 21 de julho de 2024, no respeitante aos instrumentos industriais de monitoriz
 
 41. Chumbo como estabilizador térmico no poli(cloreto de vinilo) (PVC) utilizado como material de base em sensores eletroquímicos amperométricos, potenciométricos e condutimétricos usados em dispositivos médicos de diagnóstico *in vitro* para análise de amostras de sangue e de outros fluidos e gases corporais.
 
+41-A. Chumbo como estabilizador térmico no poli(cloreto de vinilo) (PVC) utilizado como material de base em sensores eletroquímicos amperométricos, potenciométricos e condutimétricos usados em dispositivos médicos de diagnóstico *in vitr*o para análise de creatinina e azoto ureico sanguíneo em amostras de sangue integral.
+
 42. Mercúrio em conectores elétricos rotativos utilizados em sistemas de imagiologia de ultrassom intravascular capazes de funcionar a alta frequência (> 50 MHz).
 
 43. Ânodos de cádmio em células Hersch para sensores de oxigénio utilizados em instrumentos industriais de monitorização e controlo, se for necessária uma sensibilidade inferior a 10 ppm.
@@ -141,3 +143,5 @@ c) 21 de julho de 2024, no respeitante aos instrumentos industriais de monitoriz
 47. Ftalato de bis(2-etil-hexilo) (DEHP), ftalato de benzilo e butilo (BBP), ftalato de dibutilo (DBP) e ftalato de di-isobutilo (DIBP) em peças sobresselentes recuperadas de dispositivos médicos, incluindo dispositivos médicos de diagnóstico *in vitro*, e de acessórios destes, e utilizadas para a reparação ou renovação desses equipamentos, desde que a reutilização ocorra em sistemas fechados de retorno interempresas, passíveis de controlo, e que o cliente seja informado de cada reutilização de peças.
 
 48. Chumbo em cabos e fios supercondutores de óxido de bismuto, estrôncio, cálcio e cobre (BSCCO) e nas ligações elétricas a esses cabos e fios
+
+49. Mercúrio em transdutores de pressão de fusão para reómetros capilares a temperaturas superiores a 300 °C e pressões superiores a 1 000 bar.
