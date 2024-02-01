@@ -20,7 +20,7 @@
 
 [7.º — Importação e exportação](anexo/7.md)
 
-[7.º-A — Banco Nacional de Provas da PSP](anexo/artigo-0007-a.md)
+[Artigo 7.º-A — Banco Nacional de Provas da PSP](anexo/artigo-0007-a.md)
 
 [8.º — Transferência](anexo/8.md)
 
