@@ -30,6 +30,8 @@ h) Cumprir os normativos legais em matéria de contratação pública relativame
 
 7 - Excecionalmente, para o ano letivo 2022/2023, a data-limite prevista no n.º 4 do presente artigo é prorrogada até 15 de março de 2023.
 
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 37/2024 - Diário da República n.º 23/2024, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/37-2024-839900710), em vigor a partir de 2024-02-02, produz efeitos a partir de 2023-08-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 40/2023 - Diário da República n.º 26/2023, Série I de 2023-02-06](https://diariodarepublica.pt/dr/detalhe/portaria/40-2023-207062784), em vigor a partir de 2023-02-07, produz efeitos a partir de 2022-08-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 94/2019 - Diário da República n.º 62/2019, Série I de 2019-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/94-2019-121665683), em vigor a partir de 2019-03-29, produz efeitos a partir de 2018-05-01

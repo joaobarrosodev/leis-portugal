@@ -13,3 +13,5 @@ a) 100 gramas, para os produtos referidos na alínea a) do número anterior;
 b) 1 embalagem com capacidade entre 0,2 e 0,25 l, para os produtos referidos na alínea b) do número anterior.
 
 3 - Apenas são elegíveis os produtos que se encontrem em conformidade com a legislação aplicável.
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 37/2024 - Diário da República n.º 23/2024, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/37-2024-839900710), em vigor a partir de 2024-02-02, produz efeitos a partir de 2023-08-01

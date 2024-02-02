@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 37/2024 - Diário da República n.º 23/2024, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/37-2024-839900710), em vigor a partir de 2024-02-02, produz efeitos a partir de 2023-08-01
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
@@ -16,6 +18,8 @@
 
 ### Capítulo II — Distribuição de produtos
 
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 37/2024 - Diário da República n.º 23/2024, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/37-2024-839900710), em vigor a partir de 2024-02-02, produz efeitos a partir de 2023-08-01
+
 [Artigo 6.º — Produtos elegíveis](artigo-0006.md)
 
 [Artigo 7.º — Montantes e limites da ajuda](artigo-0007.md)
@@ -26,6 +30,8 @@
 
 ### Capítulo III — Medidas educativas de acompanhamento
 
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 37/2024 - Diário da República n.º 23/2024, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/37-2024-839900710), em vigor a partir de 2024-02-02, produz efeitos a partir de 2023-08-01
+
 [Artigo 10.º — Objetivos e âmbito](artigo-0010.md)
 
 [Artigo 11.º — Entidades requerentes](artigo-0011.md)
@@ -34,6 +40,8 @@
 
 ### Capítulo IV — Monitorização, avaliação e publicidade
 
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 37/2024 - Diário da República n.º 23/2024, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/37-2024-839900710), em vigor a partir de 2024-02-02, produz efeitos a partir de 2023-08-01
+
 [Artigo 13.º — Monitorização e avaliação](artigo-0013.md)
 
 [Artigo 14.º — Comissão de Acompanhamento](artigo-0014.md)
@@ -41,6 +49,8 @@
 [Artigo 15.º — Publicidade](artigo-0015.md)
 
 ### Capítulo V — Procedimentos
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 37/2024 - Diário da República n.º 23/2024, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/37-2024-839900710), em vigor a partir de 2024-02-02, produz efeitos a partir de 2023-08-01
 
 [Artigo 16.º — Aprovação das entidades requerentes](artigo-0016.md)
 
@@ -56,6 +66,8 @@
 
 ### Capítulo VI — Disposições finais e transitórias
 
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 37/2024 - Diário da República n.º 23/2024, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/37-2024-839900710), em vigor a partir de 2024-02-02, produz efeitos a partir de 2023-08-01
+
 [Artigo 22.º — Comunicações](artigo-0022.md)
 
 [Artigo 23.º — Disposição transitória](artigo-0023.md)
@@ -67,6 +79,8 @@
 [Assinatura](assinatura.md)
 
 ## Anexo S
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 37/2024 - Diário da República n.º 23/2024, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/37-2024-839900710), em vigor a partir de 2024-02-02, produz efeitos a partir de 2023-08-01
 
 [Anexo I — Lista de produtos elegíveis no âmbito da ajuda à distribuição de fruta e produtos hortícolas e bananas](anexo-i/anexo.md)
 

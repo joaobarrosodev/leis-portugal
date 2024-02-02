@@ -12,6 +12,8 @@
 
 6 - Os pedidos de pagamento previstos nos n.os 4 e 5 são acompanhados dos comprovativos de despesa e do relatório de execução das respetivas ações, em modelo a definir pelo IFAP, I. P., e a divulgar no respetivo sítio da Internet, em portal.ifap.pt, bem como de cópias do material produzido, quando aplicável.
 
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 37/2024 - Diário da República n.º 23/2024, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/37-2024-839900710), em vigor a partir de 2024-02-02, produz efeitos a partir de 2023-08-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 40/2023 - Diário da República n.º 26/2023, Série I de 2023-02-06](https://diariodarepublica.pt/dr/detalhe/portaria/40-2023-207062784), em vigor a partir de 2023-02-07, produz efeitos a partir de 2022-08-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 94/2019 - Diário da República n.º 62/2019, Série I de 2019-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/94-2019-121665683), em vigor a partir de 2019-03-29, produz efeitos a partir de 2018-05-01
