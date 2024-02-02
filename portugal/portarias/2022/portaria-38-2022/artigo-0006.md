@@ -8,9 +8,9 @@
 
 4 - O prazo mínimo de inscrição estabelecido no n.º 2 é dispensado quando se trate de:
 
-a) Pessoa com idade igual ou inferior a 35 anos;
+a) (Revogada.)
 
-b) Pessoa com idade igual ou superior a 45 anos;
+b) (Revogada.)
 
 c) Beneficiário de prestação de desemprego;
 
@@ -48,7 +48,11 @@ r) Pessoa que seja beneficiária da Medida Emprego Interior Mais.
 
 6 - Para efeitos da presente portaria, o tempo de inscrição não é prejudicado pela frequência de estágio profissional, formação profissional ou outra medida ativa de emprego, com exceção das medidas de apoio direto à contratação e das que visem a criação do próprio emprego.
 
+7 - Os contratos de trabalho celebrados com jovens com idade igual ou inferior a 35 anos, com qualificação de nível 5, 6, 7 ou 8 do Quadro Nacional de Qualificações, nos termos da Portaria n.º 782/2009, de 23 de julho, apenas poderão ser objeto de apoio através do Programa AVANÇAR, nos termos da Portaria n.º 187/2023, de 3 de julho, na sua redação atual.
+
 > Nota: [Artigo 5.º, Portaria n.º 109/2023 - Diário da República n.º 77/2023, Série I de 2023-04-19](https://diariodarepublica.pt/dr/detalhe/portaria/109-2023-211996392) As alterações ao n.º 2 e às alíneas a) e b) do n.º 4 do presente artigo aplicam-se às candidaturas decididas após a respetiva entrada em vigor (20-04-2023), bem como às candidaturas em execução nessa data.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 39-A/2024 - Diário da República n.º 23/2024, 1º Suplemento, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/39-a-2024-839926119), em vigor a partir de 2024-02-02
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 109/2023 - Diário da República n.º 77/2023, Série I de 2023-04-19](https://diariodarepublica.pt/dr/detalhe/portaria/109-2023-211996392), em vigor a partir de 2023-04-20
 

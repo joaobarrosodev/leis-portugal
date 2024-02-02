@@ -22,7 +22,7 @@ c) Ter a situação tributária e contributiva regularizada perante, respetivame
 
 d) Não se encontrar em situação de incumprimento no que respeita a apoios financeiros concedidos pelo IEFP, I. P.;
 
-e) Ter a situação regularizada em matéria de restituições no âmbito dos financiamentos dos Fundos Europeus Estruturais e de Investimento;
+e) Ter a situação regularizada em matéria de restituições no âmbito dos financiamentos dos fundos europeus;
 
 f) Dispor de contabilidade organizada de acordo com o previsto na lei;
 
@@ -31,5 +31,7 @@ g) Não ter pagamentos de salários em atraso, com exceção das situações pre
 h) Não ter sido condenada em processo-crime ou contraordenacional grave ou muito grave por violação de legislação de trabalho, nomeadamente sobre discriminação no trabalho e no acesso ao emprego, nos últimos três anos, salvo se da sanção aplicada no âmbito desse processo resultar prazo superior, caso em que se aplica este último.
 
 4 - A observância dos requisitos previstos no número anterior é exigida a partir da data da aprovação da candidatura ou, no caso das alíneas a), b) e f) a h), da celebração do contrato de trabalho apoiado, quando esta ocorrer antes daquela data, e durante o período de duração das obrigações decorrentes da concessão do apoio financeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 39-A/2024 - Diário da República n.º 23/2024, 1º Suplemento, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/39-a-2024-839926119), em vigor a partir de 2024-02-02
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 109/2023 - Diário da República n.º 77/2023, Série I de 2023-04-19](https://diariodarepublica.pt/dr/detalhe/portaria/109-2023-211996392), em vigor a partir de 2023-04-20

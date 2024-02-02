@@ -8,7 +8,7 @@ a) Em 25 %, quando esteja em causa a contratação de jovens com idade até aos 
 
 b) Em 35 %, quando esteja em causa a contratação de pessoas com deficiência e incapacidade;
 
-c) Em 25 % quando a retribuição base associada ao contrato apoiado seja igual ou superior a (euro) 1330;
+c) Em 25 %, quando a retribuição base associada ao contrato apoiado seja igual ou superior a três vezes o valor do IAS;
 
 d) Em 25 %, quando esteja em causa posto de trabalho localizado em território do interior, nos termos definidos pela Portaria n.º 208/2017, de 13 de julho, na sua redação atual;
 
@@ -27,5 +27,7 @@ f) Em 25 % quando esteja em causa a contratação de desempregado de longa dura�
 7 - O disposto no número anterior não é aplicável no caso em que a entidade empregadora substitua temporariamente o trabalhador ausente por outro desempregado inscrito no IEFP, I. P., que se encontre nas mesmas condições, no prazo de 30 dias a contar da data em que ocorra o motivo previsto no número anterior.
 
 > Nota: [Artigo 5.º, Portaria n.º 109/2023 - Diário da República n.º 77/2023, Série I de 2023-04-19](https://diariodarepublica.pt/dr/detalhe/portaria/109-2023-211996392) As alterações às alíneas c) e f) do n.º 2 do presente artigo aplicam-se às candidaturas decididas ou em execução após a respetiva entrada em vigor (20-04-2023), desde que, no primeiro caso, a retribuição contemplada estivesse prevista desde o início de vigência do contrato.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 39-A/2024 - Diário da República n.º 23/2024, 1º Suplemento, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/39-a-2024-839926119), em vigor a partir de 2024-02-02
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 109/2023 - Diário da República n.º 77/2023, Série I de 2023-04-19](https://diariodarepublica.pt/dr/detalhe/portaria/109-2023-211996392), em vigor a partir de 2023-04-20

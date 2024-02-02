@@ -10,6 +10,8 @@ c) A criação líquida de emprego e a manutenção do nível de emprego atingid
 
 d) A provisão de formação profissional durante o período de duração do apoio;
 
-e) A observância do previsto em termos de retribuição mínima mensal garantida e, quando aplicável, do respetivo instrumento de regulamentação coletiva de trabalho, nomeadamente na determinação da remuneração oferecida no contrato.
+e) A observância do previsto em termos de retribuição no respetivo instrumento de regulamentação coletiva de trabalho, quando aplicável, sem prejuízo do disposto no n.º 1 do artigo 7.º
 
 2 - Para efeitos do disposto na alínea b) do número anterior, o contrato de trabalho pode ser celebrado antes da apresentação da candidatura, desde que em data posterior ao registo da oferta de emprego prevista na alínea a) do número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 39-A/2024 - Diário da República n.º 23/2024, 1º Suplemento, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/39-a-2024-839926119), em vigor a partir de 2024-02-02
