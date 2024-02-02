@@ -16,6 +16,24 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — (a que se refere o artigo 6.º)
+
+[Artigo 1.º — Objeto](anexo/artigo-0001.md)
+
+[Artigo 2.º — Objetivos](anexo/artigo-0002.md)
+
+[Artigo 3.º — Requisitos da entidade empregadora](anexo/artigo-0003.md)
+
+[Artigo 4.º — Requisitos de concessão dos apoios financeiros](anexo/artigo-0004.md)
+
+[Artigo 5.º — Critérios de análise](anexo/artigo-0005.md)
+
+[Artigo 6.º — Destinatários elegíveis](anexo/artigo-0006.md)
+
+[Artigo 7.º — Requisitos dos contratos de trabalho](anexo/artigo-0007.md)
+
 [Artigo 8.º — Criação líquida de emprego](anexo/artigo-0008.md)
 
 [Artigo 9.º — Manutenção do contrato e do nível de emprego](anexo/artigo-0009.md)
