@@ -22,10 +22,14 @@ c) Despedimento por facto imputável ao trabalhador.
 
 6 - O pedido de concessão do prémio de conversão é formalizado nos termos a definir no regulamento previsto no n.º 2 do artigo 19.º
 
-7 - A entidade empregadora deve efetuar o pedido de concessão do prémio no período de candidatura em curso ou no período imediatamente subsequente à conversão do contrato de trabalho, com exceção do previsto no n.º 2 do artigo 12.º, através da apresentação de cópia do respetivo aditamento, do qual conste a data da conversão do contrato ou do contrato de trabalho sem termo.
+7 - A entidade empregadora deve efetuar o pedido de concessão do prémio no período de candidatura em curso ou no período imediatamente subsequente à conversão do contrato de trabalho, com exceção do previsto no n.º 2 do artigo 13.º, através da apresentação de cópia do respetivo aditamento, do qual conste a data da conversão do contrato ou do contrato de trabalho sem termo.
 
 8 - O IEFP, I. P., decide a concessão do prémio de conversão no prazo máximo de 20 dias úteis, a contar da data de entrada do pedido.
 
 9 - A entidade empregadora deve devolver o termo de aceitação no prazo de 10 dias úteis, sob pena de caducidade da decisão de concessão do prémio de conversão.
 
 10 - O prémio de conversão previsto no n.º 1 é majorado em 30 %, em conformidade com o princípio estabelecido na Portaria n.º 84/2015, de 20 de março, que regulamenta a medida de Promoção de Igualdade de Género no Mercado de Trabalho.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 39-A/2024 - Diário da República n.º 23/2024, 1º Suplemento, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/39-a-2024-839926119), em vigor a partir de 2024-02-02
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 122-A/2021 - Diário da República n.º 113/2021, 1º Suplemento, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/portaria/122-a-2021-164955365), em vigor a partir de 2020-06-15

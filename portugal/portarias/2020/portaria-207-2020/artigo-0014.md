@@ -10,7 +10,7 @@
 
 5 - O tratamento das ofertas de emprego, bem como a seleção dos candidatos, de acordo com as regras dispostas nos artigos 6.º e 7.º, são definidos no regulamento previsto no n.º 2 do artigo 19.º
 
-6 - A entidade empregadora que celebre contrato de trabalho em data anterior à decisão de concessão do apoio financeiro, nos termos do disposto no n.º 3 do artigo 4.º, assume os efeitos decorrentes do eventual indeferimento da candidatura.
+6 - A entidade empregadora que celebre contrato de trabalho em data anterior à decisão de concessão do apoio financeiro, nos termos do disposto no n.º 2 do artigo 4.º, assume os efeitos decorrentes do eventual indeferimento da candidatura.
 
 7 - O IEFP, I. P., decide a candidatura no prazo máximo de 20 dias úteis, contados a partir da data da sua apresentação, após verificação dos requisitos de concessão do apoio e aplicação da matriz referida no n.º 3 do artigo 5.º e dentro da dotação orçamental existente.
 
@@ -31,3 +31,7 @@ d) Cópia dos restantes contratos apoiados, no prazo de 30 dias úteis.
 11 - Para efeitos do disposto no n.º 1, cada oferta de emprego é sinalizada apenas para uma candidatura, mediante manifestação expressa da entidade empregadora.
 
 12 - As candidaturas que reúnam os requisitos previstos na presente portaria e que não tenham sido aprovadas num dado período de candidatura podem ser aceites em períodos de candidatura subsequentes, em termos a definir por deliberação do conselho diretivo do IEFP, I. P.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 39-A/2024 - Diário da República n.º 23/2024, 1º Suplemento, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/39-a-2024-839926119), em vigor a partir de 2024-02-02
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 122-A/2021 - Diário da República n.º 113/2021, 1º Suplemento, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/portaria/122-a-2021-164955365), em vigor a partir de 2020-06-15

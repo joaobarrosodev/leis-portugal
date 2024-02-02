@@ -45,3 +45,5 @@ n) Pessoa que tenha concluído há menos de 12 meses estágio financiado pelo IE
 6 - Sem prejuízo do disposto nos números anteriores, é equiparada a desempregado a pessoa inscrita no IEFP, I. P., na qualidade de trabalhador com contrato de trabalho suspenso com fundamento no não pagamento pontual da retribuição.
 
 7 - Para efeitos da presente portaria, o tempo de inscrição não é prejudicado pela frequência de estágio profissional, formação profissional ou outra medida ativa de emprego, com exceção das medidas de apoio direto à contratação e das que visem a criação do próprio emprego.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 39-A/2024 - Diário da República n.º 23/2024, 1º Suplemento, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/39-a-2024-839926119), em vigor a partir de 2024-02-02

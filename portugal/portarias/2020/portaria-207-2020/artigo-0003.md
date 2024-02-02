@@ -4,7 +4,7 @@
 
 2 - Pode ainda candidatar-se à medida a entidade que iniciou:
 
-a) Processo especial de revitalização previsto no Código da Insolvência e da Recuperação de Empresas (CIRE), aprovado pelo Decreto-Lei n.º 53/2004, de 18 de março, na sua atual redação, devendo entregar ao IEFP, I. P., prova bastante da decisão a que se refere a alínea a) do n.º 3 do artigo 17.º-C do CIRE;
+a) Processo especial de revitalização previsto no Código da Insolvência e da Recuperação de Empresas (CIRE), aprovado pelo Decreto-Lei n.º 53/2004, de 18 de março, na sua atual redação, devendo entregar ao IEFP, I. P., prova bastante da decisão a que se refere o n.º 4 do artigo 17.º-C do CIRE;
 
 b) Regime Extrajudicial de Recuperação de Empresas (RERE), aprovado pela Lei n.º 8/2018, de 2 de março, ou processo no Sistema de Recuperação de Empresas por Via Extrajudicial, criado pelo Decreto-Lei n.º 178/2012, de 3 de agosto, alterado pelo Decreto-Lei n.º 26/2015, de 6 de fevereiro, em curso antes da entrada em vigor do RERE, devendo entregar ao IEFP, I. P., respetivamente:
 
@@ -30,4 +30,8 @@ g) Não ter pagamentos de salários em atraso, com exceção das situações pre
 
 h) Não ter sido condenada em processo-crime ou contraordenacional por violação de legislação de trabalho, nomeadamente sobre discriminação no trabalho e no acesso ao emprego, nos últimos três anos, salvo se da sanção aplicada no âmbito desse processo resultar prazo superior, caso em que se aplica este último.
 
-4 - A observância dos requisitos previstos no número anterior é exigida a partir da data da aprovação da candidatura ou da celebração do contrato de trabalho apoiado, quando esta ocorrer antes daquela data, e durante o período de duração das obrigações decorrentes da concessão do apoio financeiro.
+4 - A observância dos requisitos previstos no número anterior é exigida a partir da data da aprovação da candidatura ou, no caso das alíneas a), b) e d) a h), da celebração do contrato de trabalho apoiado, quando esta ocorrer antes daquela data, e durante o período de duração das obrigações decorrentes da concessão do apoio financeiro.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 39-A/2024 - Diário da República n.º 23/2024, 1º Suplemento, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/39-a-2024-839926119), em vigor a partir de 2024-02-02
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 122-A/2021 - Diário da República n.º 113/2021, 1º Suplemento, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/portaria/122-a-2021-164955365), em vigor a partir de 2020-06-15

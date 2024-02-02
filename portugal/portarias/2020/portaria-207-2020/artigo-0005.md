@@ -9,3 +9,5 @@ a) Abrangência de públicos desfavorecidos, com maior dificuldade de integraç�
 b) Localização do posto de trabalho em território do interior, nos termos definidos pela Portaria n.º 208/2017, de 13 de julho.
 
 3 - Os critérios de análise, que podem ser de âmbito nacional e regional, constam da matriz definida no regulamento previsto no n.º 2 do artigo 19.º
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 39-A/2024 - Diário da República n.º 23/2024, 1º Suplemento, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/39-a-2024-839926119), em vigor a partir de 2024-02-02

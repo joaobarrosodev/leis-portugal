@@ -9,3 +9,5 @@
 4 - As candidaturas são avaliadas com base em critérios de análise, nos termos do artigo 5.º
 
 5 - Para efeitos de aprovação das candidaturas é estabelecida uma pontuação mínima.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 39-A/2024 - Diário da República n.º 23/2024, 1º Suplemento, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/39-a-2024-839926119), em vigor a partir de 2024-02-02

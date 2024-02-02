@@ -29,3 +29,5 @@ ii) No caso de contrato com duração superior a 12 meses, o respetivo acerto de
 a) A primeira prestação é paga no prazo máximo de 20 dias úteis a contar da receção do termo de aceitação;
 
 b) A segunda prestação é paga no décimo terceiro mês após o início de vigência do último contrato de trabalho sem termo iniciado, verificada a manutenção do contrato de trabalho e a manutenção do nível de emprego observado à data da celebração do contrato, sem prejuízo do disposto nos n.os 2 e 3 do artigo 12.º
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 39-A/2024 - Diário da República n.º 23/2024, 1º Suplemento, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/39-a-2024-839926119), em vigor a partir de 2024-02-02

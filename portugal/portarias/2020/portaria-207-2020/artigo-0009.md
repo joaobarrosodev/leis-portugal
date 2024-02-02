@@ -19,3 +19,5 @@ b) Semestralmente e no final do período de duração do contrato, no caso de co
 5 - Caso se verifique a descida do nível de emprego aprovado durante o prazo estabelecido no n.º 1, o mesmo deve ser reposto no prazo de 30 dias consecutivos a contar da data em que tenha ocorrido a descida.
 
 6 - A entidade empregadora deve comunicar ao IEFP, I. P., a ocorrência das situações previstas no n.º 3 no prazo de 10 dias úteis.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 39-A/2024 - Diário da República n.º 23/2024, 1º Suplemento, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/39-a-2024-839926119), em vigor a partir de 2024-02-02

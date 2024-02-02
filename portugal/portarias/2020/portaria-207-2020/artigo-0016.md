@@ -49,3 +49,5 @@ b) Nos casos previstos no n.º 4, o apoio financeiro cessa na totalidade, efetua
 9 - A entidade empregadora fica impedida, durante dois anos a contar da notificação referida no n.º 7, de beneficiar de qualquer apoio ou comparticipação do Estado com a mesma natureza e finalidade, exceto quando se verifique uma das situações previstas nas alíneas a), b) e d) do n.º 2.
 
 10 - Não é devido qualquer apoio à entidade empregadora quando o contrato de trabalho apoiado cesse antes de decorrido um mês completo de vigência, independentemente da causa.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 39-A/2024 - Diário da República n.º 23/2024, 1º Suplemento, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/39-a-2024-839926119), em vigor a partir de 2024-02-02
