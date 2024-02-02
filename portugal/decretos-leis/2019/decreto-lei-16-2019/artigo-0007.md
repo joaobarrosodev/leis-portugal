@@ -8,7 +8,7 @@ b) A operação espacial acautela devidamente danos na superfície da Terra, no 
 
 c) A operação espacial garante a minimização, na máxima extensão possível, de detritos espaciais, de acordo com os princípios e obrigações internacionais;
 
-d) A operação espacial é compatível com as normas de segurança pública aplicáveis, incluindo as relativas à saúde pública e segurança física dos cidadãos;
+d) A operação espacial é compatível com as normas de segurança pública, incluindo as relativas à saúde pública e segurança de pessoas e bens;
 
 e) A operação espacial não coloca em risco a segurança interna e os interesses estratégicos da República Portuguesa nem viola as suas obrigações internacionais;
 
@@ -16,6 +16,8 @@ f) Todas as outras autorizações e títulos necessários para efeitos da opera�
 
 g) O requerente contratou o seguro obrigatório de responsabilidade civil previsto no artigo 19.º
 
-2 - Os critérios utilizados para a avaliação das condições previstas no número anterior podem ser densificados em regulamento a emitir pela Autoridade Espacial.
+2 - Os critérios utilizados para a avaliação do cumprimento das condições previstas no número anterior são densificados em regulamento a emitir pela Autoridade Espacial.
 
 3 - A licença pode prever o cumprimento de condições adicionais às previstas no n.º 1, incluindo em matéria ambiental, as quais carecem de aceitação expressa do operador, sem a qual a licença não é concedida.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2024 - Diário da República n.º 24/2024, Série I de 2024-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2024-840060196), em vigor a partir de 2024-02-03

@@ -6,6 +6,10 @@
 
 3 - O montante das coimas reverte para o Estado em 60 % e para a Autoridade Espacial em 40 %.
 
-4 - No caso de contraordenações praticadas em espaço marítimo nacional ou a bordo de embarcações, o montante das coimas reverte para o Estado em 60 %, para a Autoridade Espacial em 30 % e para o Fundo Azul em 10 %.
+4 - No caso de contraordenações praticadas no território terrestre ou marítimo das Regiões Autónomas, incluindo as zonas marítimas adjacentes, o montante das coimas reverte para o Estado em 60 %, para a respetiva Região Autónoma em 30 % e para a Autoridade Espacial em 10 %.
 
-5 - A Autoridade Espacial pode dar adequada publicidade às contraordenações e sanções acessórias aplicadas ao abrigo do presente decreto-lei, nos termos do regime geral do ilícito de mera ordenação social.
+5 - No caso de contraordenações praticadas em espaço marítimo nacional ou a bordo de embarcações, o montante das coimas reverte para o Estado em 60 %, para a Autoridade Espacial em 30 % e para o Fundo Azul em 10 %.
+
+6 - A Autoridade Espacial pode dar adequada publicidade às coimas e às sanções acessórias aplicadas ao abrigo do presente decreto-lei, nos termos do regime geral do ilícito de mera ordenação social.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2024 - Diário da República n.º 24/2024, Série I de 2024-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2024-840060196), em vigor a partir de 2024-02-03

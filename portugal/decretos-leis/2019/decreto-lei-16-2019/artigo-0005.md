@@ -2,15 +2,15 @@
 
 1 - Os operadores podem solicitar a qualificação prévia de qualquer dos elementos indicados no número seguinte junto da Autoridade Espacial, a qual aprova, por regulamento, o procedimento da respetiva atribuição.
 
-2 - A qualificação prévia dispensa a submissão de informação constante do certificado de qualificação prévia no procedimento de licenciamento previsto nos artigos seguintes, destinando-se a atestar:
+2 - A qualificação prévia dispensa a submissão de informação constante do certificado de qualificação prévia no procedimento de licenciamento das operações espaciais previsto nos artigos seguintes, destinando-se a atestar:
 
-a) Que o operador de centro de lançamento, o operador de lançamento e/ou retorno e o operador de comando e controlo têm a capacidade técnica, económica e financeira para as operações espaciais que pretendem realizar;
+a) Que o operador de centro de lançamento, o operador de lançamento e/ou retorno e o operador de comando e controlo têm a capacidade técnica, económica e financeira para as atividades espaciais que pretendem realizar;
 
-b) Para o operador de centro de lançamento, que os sistemas e processos implementados respeitam a lei aplicável e cumprem os requisitos constantes de regulamento técnico aprovado pela Autoridade Espacial;
+b) (Revogada.)
 
 c) Para o operador de lançamento e/ou retorno e para o operador de comando e controlo, as características e especificações do respetivo objeto espacial;
 
-d) Para o operador de comando e controlo, os sistemas e processos implementados no centro de comando e controlo.
+d) Para o operador de comando e controlo, os sistemas e processos implementados nas operações de comando e controlo.
 
 3 - Os operadores que tenham obtido um certificado de qualificação prévia devem proceder à atualização regular da informação submetida, nos termos a definir pelo regulamento a que se refere o n.º 1.
 
@@ -22,12 +22,14 @@ a) Cessação de atividade do operador;
 
 b) Renúncia ao certificado de qualificação prévia, mediante declaração escrita dirigida à Autoridade Espacial, com uma antecedência não inferior a 90 dias relativamente à data pretendida para a cessação produzir efeitos, salvo se aquela entidade consentir expressamente em prazo menor;
 
-c) Alteração das condições determinantes para a concessão da qualificação prévia, nos termos do número anterior, designadamente quando as mesmas afetem a capacidade técnica, económica ou financeira do operador ou o funcionamento regular e adequado dos elementos verificados;
+c) Alteração das condições determinantes para a atribuição da qualificação prévia, nos termos do número anterior, designadamente quando as mesmas afetem a capacidade técnica, económica ou financeira do operador ou o funcionamento regular e adequado dos elementos verificados;
 
 d) Incumprimento das determinações impostas pela Autoridade Espacial, designadamente na sequência de ações de fiscalização;
 
 e) Imperativos relacionados com a segurança de pessoas ou bens, determinados pelas autoridades competentes.
 
-6 - A qualificação prévia pode também extinguir-se por decisão da Autoridade Espacial nos casos em que tenha sido atribuída a um operador licenciado e a respetiva licença se extinguir, desde que a titularidade dessa licença tenha tido um impacto relevante nas condições de atribuição da qualificação prévia.
+6 - A qualificação prévia pode também extinguir-se por decisão da Autoridade Espacial nos casos em que tenha sido atribuída a um operador titular de licença e a respetiva licença se extinguir, desde que a titularidade dessa licença tenha tido um impacto relevante nas condições de atribuição da qualificação prévia.
 
 7 - A extinção da qualificação prévia ao abrigo das alíneas c), d) e e) do n.º 5 e do número anterior está sujeita a prévia notificação ao operador, podendo este pronunciar-se, por escrito, no prazo fixado pela Autoridade Espacial, o qual não pode ser inferior a 10 dias.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2024 - Diário da República n.º 24/2024, Série I de 2024-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2024-840060196), em vigor a partir de 2024-02-03

@@ -28,6 +28,20 @@
 
 [Artigo 9.º — Direitos e deveres do titular da licença](artigo-0009.md)
 
+##### Subsecção — Licenciamento da operação de centro de lançamento
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 20/2024 - Diário da República n.º 24/2024, Série I de 2024-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2024-840060196), em vigor a partir de 2024-02-02
+
+[Artigo 9.º-A — Licença de centro de lançamento](artigo-0009-a.md)
+
+[Artigo 9.º-B — Condições para atribuição de licença](artigo-0009-b.md)
+
+[Artigo 9.º-C — Procedimento de atribuição de licença](artigo-0009-c.md)
+
+[Artigo 9.º-D — Aprovação prévia do centro de lançamento](artigo-0009-d.md)
+
+[Artigo 9.º-E — Direitos e deveres do titular da licença](artigo-0009-e.md)
+
 [Artigo 10.º — Duração da licença](artigo-0010.md)
 
 [Artigo 11.º — Transmissão da licença](artigo-0011.md)
@@ -62,6 +76,8 @@
 
 [Artigo 22.º — Atribuições da Autoridade Espacial](artigo-0022.md)
 
+[Artigo 22.º-A — Agência Espacial Portuguesa](artigo-0022-a.md)
+
 [Artigo 23.º — Obrigações dos operadores em matéria de supervisão e fiscalização](artigo-0023.md)
 
 #### Secção II — Regime sancionatório
@@ -76,10 +92,14 @@
 
 [Artigo 27.º — Regiões Autónomas](artigo-0027.md)
 
-[Artigo 28.º — Regime económico e financeiro](artigo-0028.md)
+[Artigo 28.º — Taxas e emolumentos](artigo-0028.md)
 
 [Artigo 29.º — Regulamentação](artigo-0029.md)
+
+[Artigo 29.º-A — Digitalização e simplificação administrativa](artigo-0029-a.md)
 
 [Artigo 30.º — Norma transitória](artigo-0030.md)
 
 [Artigo 31.º — Entrada em vigor](artigo-0031.md)
+
+[Assinatura](assinatura.md)

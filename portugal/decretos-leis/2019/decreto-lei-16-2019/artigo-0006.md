@@ -1,15 +1,29 @@
 ###### Artigo 6.º — Tipos de licenças
 
-1 - A licença para o exercício de cada tipo de operação espacial é obtida junto da Autoridade Espacial, podendo ser de dois tipos:
+1 - A licença para o exercício de cada tipo de operação espacial é obtida junto da Autoridade Espacial, podendo ser de três tipos:
 
-a) Licença unitária, aplicável a cada tipo de operação espacial e atribuída ao respetivo operador;
+a) Licença unitária, aplicável a uma única operação espacial;
 
-b) Licença global, aplicável a uma série de operações espaciais do mesmo tipo e atribuída ao respetivo operador.
+b) Licença global, aplicável a uma série de operações espaciais do mesmo tipo ou a uma série de operações espaciais de tipo diferente, conduzidas pelo mesmo operador;
 
-2 - Podem também ser licenciadas conjuntamente operações espaciais do mesmo tipo ou de tipo diferente que englobem uma ou mais operações de lançamento e/ou retorno e as correspondentes operações de comando e controlo dos objetos espaciais lançados, ainda que conduzidas por mais do que um operador.
+c) Licença conjunta, aplicável a operações espaciais do mesmo tipo ou de tipo diferente, que sejam conduzidas por mais do que um operador, caso em que a licença é atribuída apenas a um dos operadores envolvidos nas operações em causa.
 
-3 - A licença prevista no número anterior pode ser unitária ou global consoante o caso e é atribuída a um dos operadores envolvidos por conta dos restantes.
+2 - A licença conjunta pode ser:
 
-4 - O operador titular de uma licença global deve proceder à notificação prévia das operações espaciais licenciadas, junto da Autoridade Espacial, com a antecedência mínima de três dias da data prevista para realização das mesmas.
+a) Integrada, quando a licença engloba uma operação de lançamento e/ou retorno do lançador e uma ou mais operações de lançamento de objetos espaciais lançados por esse lançador, podendo igualmente englobar as operações de comando e controlo destes objetos;
+
+b) Múltipla, quando a licença engloba uma série de operações de lançamento e/ou retorno do(s) lançador(es) e uma ou mais operações de lançamento de objetos espaciais lançados por esse(s) lançador(es), podendo igualmente englobar as operações de comando e controlo destes objetos.
+
+3 - O operador titular de uma licença global ou de uma licença conjunta múltipla deve proceder à notificação prévia das operações espaciais licenciadas, junto da Autoridade Espacial, com a antecedência mínima de sete dias da data prevista para realização das mesmas.
+
+4 - A Autoridade Espacial deve comunicar de imediato a notificação prévia recebida nos termos do número anterior:
+
+a) À Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos (DGRM), no caso de operações espaciais que envolvam operações de lançamento e/ou retorno que se desenvolvam no espaço marítimo nacional;
+
+b) Às Regiões Autónomas dos Açores e da Madeira, no caso de operações espaciais que envolvam operações de lançamento e/ou retorno que se desenvolvam a partir do seu território terrestre ou marítimo, incluindo, neste caso, as zonas marítimas adjacentes aos respetivos arquipélagos;
+
+c) À Agência Espacial Portuguesa.
 
 5 - No caso de operações espaciais que se desenvolvam no espaço marítimo nacional, a Autoridade Espacial deve comunicar de imediato a notificação prévia recebida nos termos do número anterior à Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos (DGRM).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2024 - Diário da República n.º 24/2024, Série I de 2024-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2024-840060196), em vigor a partir de 2024-02-03

@@ -6,10 +6,12 @@
 
 a) Cumprir e respeitar os princípios internacionais de utilização do espaço, nomeadamente nos termos dos tratados espaciais aos quais a República Portuguesa está vinculada, incluindo em matéria de utilização pacífica, segurança e minimização de detritos espaciais;
 
-b) Proceder ao registo dos objetos espaciais por si lançados ou controlados, identificando o titular dos mesmos, nos termos do artigo 16.º;
+b) Proceder ao registo dos objetos espaciais, nos termos do artigo 16.º;
 
 c) Constituir e manter válido o seguro obrigatório de responsabilidade civil exigido nos termos do artigo 19.º;
 
 d) Prever e acautelar devidamente quaisquer danos na Terra e no espaço, direta ou indiretamente, de acordo com as obrigações nacionais e internacionais aplicáveis;
 
 e) Cumprir todas as disposições legais e regulamentares em vigor, bem como as condições previstas na licença atribuída, nos termos do n.º 3 do artigo 7.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2024 - Diário da República n.º 24/2024, Série I de 2024-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2024-840060196), em vigor a partir de 2024-02-03

@@ -9,3 +9,5 @@
 4 - Até à entrada em vigor do decreto legislativo regional a que se refere o n.º 2, os procedimentos aí previstos relativos a atividades a desenvolver nas Regiões Autónomas requerem parecer vinculativo do respetivo Governo Regional.
 
 5 - Consideram-se atividades a desenvolver nas Regiões Autónomas aquelas que tenham por base centros de lançamentos no respetivo território terrestre ou marítimo, incluindo, neste caso, as zonas marítimas adjacentes ao respetivo arquipélago.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 20/2024 - Diário da República n.º 24/2024, Série I de 2024-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2024-840060196), em vigor a partir de 2024-02-03
