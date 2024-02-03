@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/14-2024-837135334), em vigor a partir de 2024-02-03
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
@@ -21,6 +23,8 @@
 [Artigo 7.º — Direito subsidiário](artigo-0007.md)
 
 ### Capítulo II — Crimes
+
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/14-2024-837135334), em vigor a partir de 2024-02-03
 
 [Artigo 8.º — Corrupção passiva](artigo-0008.md)
 
@@ -41,6 +45,8 @@
 [Artigo 13.º-A — Apreensão e perda a favor do Estado](artigo-0013-a.md)
 
 ### Capítulo III — Disposições finais
+
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/14-2024-837135334), em vigor a partir de 2024-02-03
 
 [Artigo 14.º — Prevenção](artigo-0014.md)
 

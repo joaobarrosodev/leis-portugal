@@ -26,6 +26,8 @@ b) A pena é especialmente atenuada se o agente se esforçar seriamente para evi
 
 7 - A dispensa e a atenuação da pena não são excluídas nas hipóteses de agravação previstas no artigo 12.º.
 
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/14-2024-837135334), em vigor a partir de 2024-02-03
+
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 30/2015 - Diário da República n.º 78/2015, Série I de 2015-04-22](https://diariodarepublica.pt/dr/detalhe/lei/30-2015-67051302), em vigor a partir de 2015-04-27
