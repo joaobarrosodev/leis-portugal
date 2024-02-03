@@ -10,6 +10,8 @@ b) Taxa anual de funcionamento.
 
 3 - A concessionária não poderá cobrar taxas diversas das aprovadas.
 
-4 - As licenças emitidas estipularão o coeficiente de actualização das taxas devidas até ao fim do prazo inicialmente concedido, caso se justifique a sua previsão.
+4 - As taxas anuais de funcionamento relativas às entidades instaladas na Zona Franca Industrial têm como coeficiente de atualização, a aplicar anualmente pela concessionária, a taxa de inflação média dos últimos doze meses em Portugal, calculada por referência ao mês de novembro do ano imediatamente anterior ao da aplicação da taxa atualizada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 7/2024/M - Diário da República n.º 24/2024, Série I de 2024-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2024-840060201), em vigor a partir de 2024-02-03
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 23/2016/M - Diário da República n.º 225/2016, Série I de 2016-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2016-75784269), em vigor a partir de 2016-11-24

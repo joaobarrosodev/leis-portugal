@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-03-10 | Decreto Regulamentar Regional n.º 6/2004/M |
 | 2016-03-27 | Decreto Regulamentar Regional n.º 10/2016/M |
 | 2016-11-24 | Decreto Regulamentar Regional n.º 23/2016/M |
+| 2024-02-03 | Decreto Regulamentar Regional n.º 7/2024/M |
