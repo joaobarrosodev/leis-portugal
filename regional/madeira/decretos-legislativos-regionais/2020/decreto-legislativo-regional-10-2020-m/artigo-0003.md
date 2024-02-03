@@ -18,10 +18,12 @@ a) Com rendimentos anuais brutos inferiores ou superiores aos fixados na portari
 
 b) Integrados por elementos que sejam titulares de direitos sobre bens imóveis em condições de constituir residência permanente;
 
-c) Referentes à compra de fogo por valores ou com tipologia superiores às fixadas na portaria a que se refere o artigo 28.º
+c) Referentes à compra de fogo por valores superiores aos fixados na portaria a que se refere o artigo 28.º
 
 4 - Em qualquer momento, pode a IHM, EPERAM, solicitar documentação adicional, para efeitos de integral esclarecimento dos termos da candidatura.
 
 5 - Não serão aceites contratos-promessa que constituam renegociações de outros com identidade de objeto e de partes outorgantes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 2/2024/M - Diário da República n.º 24/2024, Série I de 2024-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2024-840060200), em vigor a partir de 2024-02-03
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 20/2022/M - Diário da República n.º 154/2022, Série I de 2022-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2022-187245595), em vigor a partir de 2022-08-15
