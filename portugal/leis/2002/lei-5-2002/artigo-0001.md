@@ -10,7 +10,7 @@ c) Tráfico de armas;
 
 d) Tráfico de influência;
 
-e) Recebimento indevido de vantagem;
+e) Recebimento ou oferta indevidos de vantagem;
 
 f) Corrupção ativa e passiva, incluindo a praticada nos setores público e privado e no comércio internacional, bem como na atividade desportiva;
 
@@ -21,6 +21,8 @@ h) Participação económica em negócio;
 i) Branqueamento de capitais;
 
 j) Associação criminosa;
+
+k) Coação desportiva, apostas desportivas fraudulentas e aposta antidesportiva;
 
 l) Pornografia infantil e lenocínio de menores;
 
@@ -41,6 +43,8 @@ r) Tráfico e viciação de veículos furtados;
 3 - O disposto nos capítulos II e III é ainda aplicável aos demais crimes referidos no n.º 1 do artigo 1.º da Lei n.º 36/94, de 29 de Setembro.
 
 4 - O disposto na secção ii do capítulo iv é ainda aplicável aos crimes previstos na Lei n.º 109/2009, de 15 de setembro, quando não abrangidos pela alínea m) do n.º 1 do presente artigo.
+
+> Alterado pelo/a Artigo 35.º do/a [Lei n.º 14/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/14-2024-837135334), em vigor a partir de 2024-02-03
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 2/2023 - Diário da República n.º 11/2023, Série I de 2023-01-16](https://diariodarepublica.pt/dr/detalhe/lei/2-2023-206158533), em vigor a partir de 2023-02-15
 
