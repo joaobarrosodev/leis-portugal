@@ -30,6 +30,10 @@
 
 [Artigo 13.º — Pessoal da AT](artigo-0013.md)
 
+[Artigo 13.º-A — Unidade Técnica de Avaliação de Políticas Tributárias e Aduaneiras](artigo-0013-a.md)
+
+[Artigo 13.º-B — Consultores especializados](artigo-0013-b.md)
+
 [Artigo 14.º — Estrutura e competência territorial dos serviços desconcentrados](artigo-0014.md)
 
 [Artigo 15.º — Efeitos revogatórios](artigo-0015.md)

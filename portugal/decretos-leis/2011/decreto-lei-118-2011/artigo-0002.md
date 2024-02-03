@@ -24,4 +24,14 @@ i) Assegurar o licenciamento do comércio externo dos produtos tipificados em le
 
 j) Colaborar com as autoridades competentes na definição e na execução das políticas de prevenção e combate ao branqueamento de capitais e ao financiamento do terrorismo, bem como assegurar a disponibilização de informação sobre a identificação das pessoas singulares que detêm a propriedade e o controlo de pessoas coletivas e de centros de interesses coletivos sem personalidade jurídica, nos termos previstos na lei.
 
+k) Acompanhar a evolução e participar na elaboração de estimativas e previsões da receita fiscal;
+
+l) Preparar o relatório previsto no n.º 1 do artigo 15.º-A do Estatuto dos Benefícios Fiscais, aprovado pelo Decreto-Lei n.º 215/89, de 1 de julho, na sua redação atual, e avaliar os benefícios fiscais, designadamente nos domínios orçamental, social e económico;
+
+m) Emitir pareceres e realizar estudos, por iniciativa própria ou mediante solicitação do membro do Governo responsável pela área das finanças, no âmbito das suas funções, para definição e estruturação das políticas públicas em matérias tributária e aduaneira;
+
+n) Realizar, promover e difundir a investigação técnica e científica no domínio tributário e aduaneiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 19/2024 - Diário da República n.º 24/2024, Série I de 2024-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2024-840060195), em vigor a partir de 2024-02-03
+
 > Alterado pelo/a Artigo 17.º do/a [Lei n.º 89/2017 - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/lei/89-2017-108028571), em vigor a partir de 2017-11-19
