@@ -102,7 +102,7 @@
 
 #### PARTE E
 
-[Outros aromas](anexo-i/outros-aromas.md)
+#### Outros aromas
 
 #### PARTE F
 
@@ -138,6 +138,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a551ced9-cd6b-11ed-a05c-01aa75ed71a1.0014.02/DOC_1#src.E0001)) JO L 186 de 30.6.1989, p. 21.
+> ([^1^](http://publications.europa.eu/resource/cellar/a23f0aa0-ca7c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 186 de 30.6.1989, p. 21.
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/a551ced9-cd6b-11ed-a05c-01aa75ed71a1.0014.02/DOC_1#src.E0003)) JO L 354 de 31.12.2008, p. 34.»;
+> ([^*1^](http://publications.europa.eu/resource/cellar/a23f0aa0-ca7c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 354 de 31.12.2008, p. 34.»;

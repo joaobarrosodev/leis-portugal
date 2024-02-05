@@ -4,27 +4,160 @@ O quadro 1 contém as seguintes informações:
 
 | Categoria n.º | Categorias de géneros alimentícios |
 | --- | --- |
-| 1 | Produtos lácteos e seus sucedâneos |
-| 2 | Gorduras, óleos e emulsões de gorduras e óleos |
-| 3 | Sorvetes |
-| 4.2 | Frutas e produtos hortícolas transformados |
-| 5 | Produtos de confeitaria |
-| 5.3 | Gomas de mascar |
-| 6 | Cereais e produtos à base de cereais |
-| 7 | Produtos de panificação e pastelaria |
-| 8 | Carne |
-| 9 | Peixe e produtos da pesca |
-| 10 | Ovos e ovoprodutos |
-| 11 | Açúcares, xaropes, mel e edulcorantes de mesa |
-| 12 | Sais, especiarias, sopas, molhos, saladas e produtos proteicos |
-| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/a551ced9-cd6b-11ed-a05c-01aa75ed71a1.0014.02/DOC_1#E0005) |
+| **0.** | **Todas as categorias de géneros alimentícios** |
+| **01.** | **Produtos lácteos e seus sucedâneos** |
+| 01.1 | Leite pasteurizado e esterilizado (incluindo o leite ultrapasteurizado - UHT) não aromatizado |
+| 01.2 | Produtos lácteos fermentados, não aromatizados, incluindo leitelho natural não aromatizado (exceto leitelho esterilizado), não tratados termicamente após a fermentação |
+| 01.3 | Produtos lácteos fermentados, não aromatizados, tratados termicamente após a fermentação |
+| 01.4 | Produtos lácteos fermentados, aromatizados, incluindo os produtos tratados termicamente |
+| 01.5 | Leite desidratado, tal como definido na Diretiva 2001/114/CE |
+| 01.6 | Natas e natas em pó |
+| 01.6.1 | Natas pasteurizadas não aromatizadas (exceto natas com teor reduzido de matéria gorda) |
+| 01.6.2 | Produtos à base de natas não aromatizados, fermentados com fermentos vivos, e seus sucedâneos com um teor de matéria gorda inferior a 20 % |
+| 01.6.3 | Outras natas |
+| 01.7 | Queijo e produtos à base de queijo |
+| 01.7.1 | Queijos não curados, exceto produtos abrangidos pela categoria 16 |
+| 01.7.2 | Queijos curados |
+| 01.7.3 | Casca de queijo comestível |
+| 01.7.4 | Queijos de soro de leite |
+| 01.7.5 | Queijos fundidos |
+| 01.7.6 | Produtos à base de queijo, exceto produtos abrangidos pela categoria 16 |
+| 01.8 | Sucedâneos de produtos lácteos, incluindo branqueadores para bebidas |
+| 01.9 | Caseinatos alimentares |
+| 02. | Gorduras, óleos e emulsões de gorduras e óleos |
+| 02.1 | Gorduras e óleos essencialmente isentos de água (exceto a matéria gorda láctea anidra) |
+| 02.2 | Emulsões de gorduras e óleos, principalmente do tipo «água em óleo» |
+| 02.2.1 | Manteiga, manteiga concentrada, *butteroil* e matéria gorda láctea anidra |
+| 02.2.2 | Outras emulsões de gorduras e óleos, incluindo pastas de barrar, tal como definidas no Regulamento (CE) n.º 1234/2007, e emulsões líquidas |
+| 02.3 | Óleos vegetais para pulverização em utilizações culinárias |
+| 03. | Gelados alimentares |
+| 04. | Frutas e produtos hortícolas |
+| 04.1 | Frutas e produtos hortícolas não transformados |
+| 04.1.1 | Frutas e produtos hortícolas frescos e inteiros |
+| 04.1.2 | Frutas e produtos hortícolas, descascados, cortados e ralados |
+| 04.1.3 | Frutas e produtos hortícolas congelados |
+| 04.2 | Frutas e produtos hortícolas transformados |
+| 04.2.1 | Frutas e produtos hortícolas secos |
+| 04.2.2 | Frutas e produtos hortícolas em vinagre, óleo ou salmoura |
+| 04.2.3 | Frutas e produtos hortícolas em lata ou em frasco |
+| 04.2.4 | Preparações de frutas e produtos hortícolas, exceto produtos abrangidos pela categoria 5.4 |
+| 04.2.4.1 | Preparações de frutas e produtos hortícolas, exceto compotas |
+| 04.2.4.2 | Compotas, exceto os produtos abrangidos pela categoria 16 |
+| 04.2.5 | Doces, geleias, citrinadas e produtos semelhantes |
+| 04.2.5.1 | Doces extra e geleias extra, tal como definidos na Diretiva 2001/113/CE |
+| 04.2.5.2 | Doces, geleias, citrinadas e creme de castanha, tal como definidos na Diretiva 2001/113/CE |
+| 04.2.5.3 | Outras pastas de barrar semelhantes de frutas e produtos hortícolas |
+| 04.2.5.4 | Manteigas de frutos de casca rija e pastas de barrar à base de frutos de casca rija |
+| 04.2.6 | Produtos transformados à base de batata |
+| 05. | Produtos de confeitaria |
+| 05.1 | Produtos de cacau e de chocolate abrangidos pela Diretiva 2000/36/CE |
+| 05.2 | Outros produtos de confeitaria, incluindo mini-rebuçados para refrescar o hálito |
+| 05.3 | Gomas de mascar |
+| 05.4 | Produtos para decoração, revestimento e recheio, exceto os recheios à base de fruta abrangidos pela categoria 4.2.4 |
+| 06. | Cereais e produtos à base de cereais |
+| 06.1 | Grãos inteiros, partidos ou em flocos |
+| 06.2 | Farinhas e outros produtos moídos, amidos e féculas |
+| 06.2.1 | Farinhas |
+| 06.2.2 | Amidos e féculas |
+| 06.3 | Cereais para pequeno-almoço |
+| 06.4 | Massas alimentícias |
+| 06.4.1 | Massas alimentícias frescas |
+| 06.4.2 | Massas alimentícias secas |
+| 06.4.3 | Massas alimentícias secas pré-cozinhadas |
+| 06.4.4 | *Gnocchi* de batata |
+| 06.4.5 | Recheios para massas alimentícias (raviole e produtos semelhantes) |
+| 06.5 | Massas de tipo chinês (*noodles*) |
+| 06.6 | Polmes |
+| 06.7 | Cereais pré-cozinhados ou transformados |
+| 07. | Produtos de panificação e pastelaria |
+| 07.1 | Pão |
+| 07.1.1 | Pão preparado exclusivamente com os seguintes ingredientes: farinha de trigo, água, fermento ou massa levedada, sal |
+| 07.1.2 | Pain courant français; Friss búzakenyér, fehér és félbarna kenyerek |
+| 07.2 | Produtos de padaria e pastelaria fina |
+| **08.** | **Carne** |
+| 08.1 | Carne fresca, exceto preparados de carne tal como definidos no Regulamento (CE) n.º 853/2004 |
+| 08.2 | Preparados de carne tal como definidos no Regulamento (CE) n.º 853/2004 |
+| 08.3 | Produtos à base de carne |
+| 08.3.1 | Produtos à base de carne não tratados termicamente |
+| 08.3.2 | Produtos à base de carne submetidos a tratamento térmico |
+| 08.3.3 | Invólucros, revestimentos e elementos decorativos para carne |
+| 08.3.4 | Produtos à base de carne curados tradicionalmente que beneficiam de disposições específicas no que se refere aos nitritos e nitratos |
+| 08.3.4.1 | Produtos tradicionais curados por imersão (produtos à base de carne curados por imersão numa solução de cura que contém nitritos e/ou nitratos, sal e outros componentes) |
+| 08.3.4.2 | Produtos tradicionais curados a seco (processo de cura a seco que consiste na aplicação a seco de uma mistura de cura que contém nitritos e/ou nitratos, sal e outros componentes na superfície da carne, seguida de um período de estabilização/maturação) |
+| 08.3.4.3 | Outros produtos tradicionais curados (processos de cura por imersão e cura a seco utilizados em combinação ou quando esteja incluído nitrito e/ou nitrato num produto composto, ou quando a solução de cura for injetada no produto antes da cozedura) |
+| 09. | Peixe e produtos da pesca |
+| 09.1 | Peixe e produtos da pesca não transformados |
+| 09.1.1 | Peixe não transformado |
+| 09.1.2 | Moluscos e crustáceos não transformados |
+| 09.2 | Peixe e produtos da pesca transformados, incluindo moluscos e crustáceos |
+| 09.3 | Ovas de peixe |
+| 10. | Ovos e ovoprodutos |
+| 10.1 | Ovos não transformados |
+| 10.2 | Ovos e ovoprodutos transformados |
+| 11. | Açúcares, xaropes, mel e edulcorantes de mesa |
+| 11.1 | Açúcares e xaropes, tal como definidos na Diretiva 2001/111/CE |
+| 11.2 | Outros açúcares e xaropes |
+| 11.3 | Mel, tal como definido na Diretiva 2001/110/CE |
+| 11.4 | Edulcorantes de mesa |
+| 11.4.1 | Edulcorantes de mesa em forma líquida |
+| 11.4.2 | Edulcorantes de mesa em forma de pó |
+| 11.4.3 | Edulcorantes de mesa em pastilhas |
+| 12. | Sais, especiarias, sopas, molhos, saladas e produtos proteicos |
+| 12.1 | Sal e sucedâneos de sal |
+| 12.1.1 | Sal |
+| 12.1.2 | Sucedâneos de sal |
+| 12.2 | Plantas aromáticas, especiarias e temperos |
+| 12.2.1 | Plantas aromáticas e especiarias |
+| 12.2.2 | Temperos e condimentos |
+| 12.3 | Vinagres e ácido acético diluído (diluído com água a 4-30 %, em volume) |
+| 12.4 | Mostarda |
+| 12.5 | Sopas e caldos |
+| 12.6 | Molhos |
+| 12.7 | Saladas e pastas de barrar salgadas |
+| 12.8 | Leveduras e produtos à base de leveduras |
+| 12.9 | Produtos proteicos, exceto produtos abrangidos pela categoria 1.8 |
+| **13.** | **Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE** |
+| 13.1 | Alimentos destinados a lactentes e crianças jovens |
+| 13.1.1 | Fórmulas para lactentes, tal como definidas na Diretiva 2006/141/CE da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/a23f0aa0-ca7c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0005) |
+| 13.1.2 | Fórmulas de transição, tal como definidas na Diretiva 2006/141/CE |
+| 13.1.3 | Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Diretiva 2006/125/CE da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/a23f0aa0-ca7c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0006) |
+| 13.1.4 | Outros alimentos destinados a crianças jovens |
+| 13.1.5 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Diretiva 1999/21/CE da Comissão [(^3^)](http://publications.europa.eu/resource/cellar/a23f0aa0-ca7c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0007), e fórmulas especiais para lactentes |
+| 13.1.5.1 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e fórmulas especiais para lactentes |
+| 13.1.5.2 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Diretiva 1999/21/CE |
+| 13.2 | Alimentos dietéticos destinados a fins medicinais específicos, tal como definidos na Diretiva 1999/21/CE (exceto os produtos da categoria 13.1.5) |
+| 13.3 | Alimentos dietéticos para dietas de controlo do peso destinados a substituir a ingestão diária total de alimentos ou uma refeição (a totalidade do regime alimentar diário ou parte dele) |
+| 13.4 | Géneros alimentícios destinados a pessoas com intolerância ao glúten, tal como definidos no Regulamento (CE) n.º 41/2009 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/a23f0aa0-ca7c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0008) |
+| **14.** | **Bebidas** |
 | 14.1 | Bebidas não-alcoólicas |
+| 14.1.1 | Água, incluindo águas minerais naturais, tal como definidas na Diretiva 2009/54/CE, águas de nascente e todas as outras águas engarrafadas ou embaladas |
+| 14.1.2 | Sumos de frutos, tal como definidos na Diretiva 2001/112/CE, e sumos de produtos hortícolas |
+| 14.1.3 | Néctares de frutos, tal como definidos na Diretiva 2001/112/CE, néctares de produtos hortícolas e produtos semelhantes |
+| 14.1.4 | Bebidas aromatizadas |
+| 14.1.5 | Café, chá, infusões de plantas e de frutos, chicória; extratos de chá, de infusões de plantas e de frutos e de chicória; preparações à base de chá, plantas, frutos e cereais para infusões, bem como misturas e misturas instantâneas destes produtos |
+| 14.1.5.1 | Café, extratos de café |
+| 14.1.5.2 | Outros |
 | 14.2 | Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico |
-| 15 | Aperitivos e salgadinhos prontos a comer |
-| 16 | Sobremesas, exceto produtos abrangidos pelas categorias 1, 3 e 4 |
-| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/a551ced9-cd6b-11ed-a05c-01aa75ed71a1.0014.02/DOC_1#E0006), exceto suplementos alimentares destinados a lactentes e crianças jovens |
-| 18 | Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, exceto géneros alimentícios destinados a lactentes e crianças jovens |
-| (^1^) JO L 124 de 20.5.2009, p. 21. (^2^) JO L 183 de 12.7.2002, p. 51. |  |
+| 14.2.1 | Cerveja e bebidas à base de malte |
+| 14.2.2 | Vinho e outros produtos definidos no anexo VII, parte II, do Regulamento (UE) n.º 1308/2013 |
+| 14.2.3 | Sidra e perada |
+| 14.2.4 | Vinho de fruta e vinho artesanal |
+| 14.2.5 | Hidromel |
+| 14.2.6 | Bebidas espirituosas, tal como definidas no Regulamento (UE) 2019/787 |
+| 14.2.7 | Produtos aromatizados à base de vinho, tal como definidos no Regulamento (UE) n.º 251/2014 |
+| 14.2.7.1 | Vinho aromatizado |
+| 14.2.7.2 | Bebidas aromatizadas à base de vinho |
+| 14.2.7.3 | Cocktails aromatizados de produtos vitivinícolas |
+| 14.2.8 | Outras bebidas alcoólicas, incluindo misturas de bebidas alcoólicas com bebidas não alcoólicas e outras bebidas alcoólicas à base de álcool destilado contendo menos de 15 % de teor alcoólico em volume |
+| **15.** | **Aperitivos e salgadinhos prontos a comer** |
+| 15.1 | Aperitivos à base de batata, cereais, farinha ou amido |
+| 15.2 | Frutos de casca rija transformados |
+| **16.** | **Sobremesas, exceto produtos abrangidos pelas categorias 1, 3 e 4** |
+| **17.** | **Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE** |
+| 17.1 | Suplementos alimentares que se apresentam em forma sólida, exceto suplementos alimentares destinados a lactentes e crianças jovens |
+| 17.2 | Suplementos alimentares que se apresentam em forma líquida, exceto suplementos alimentares destinados a lactentes e crianças jovens |
+| **18.** | **Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, exceto géneros alimentícios destinados a lactentes e crianças jovens** |
+| (^1^) JO L 401 de 30.12.2006, p. 1. (^2^) JO L 339 de 6.12.2006, p. 16. (^3^) JO L 91 de 7.4.1999, p. 29. (^4^) JO L 16 de 21.1.2009, p. 3. |  |
 
 ( 1 ) Avaliação a completar pela Autoridade.
 
@@ -33,6 +166,8 @@ O quadro 1 contém as seguintes informações:
 ( 3 ) Dados científicos adicionais a apresentar até 30 de junho de 2013.
 
 ( 4 ) Dados científicos adicionais a apresentar até 31 de dezembro de 2013.
+
+( 5 ) Dados científicos adicionais a apresentar no prazo acordado com os serviços da Comissão, para a avaliação a completar pela Autoridade.
 
 *Observação 1*: Os sais de amónio, sódio, potássio e cálcio assim como os cloretos, carbonatos e sulfatos estão abrangidos pelas substâncias genéricas, desde que apresentem propriedades aromatizantes.
 
@@ -486,7 +621,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 05.059 | Non-6(cis)-enal | 2277-19-2 | 325 | 661 | No mínimo 90 %; componente secundário: 6-9 % de trans-6-nonenal |  |  | CMPAA |
 | 05.060 | Oct-2-enal | 2363-89-5 | 1363 | 663 | No mínimo 92 %; componentes secundários: 3-4 % de ácido 2-octenóico e de octanoato de etilo |  | 2 | AESA |
 | 05.061 | Oct-6-enal | 63826-25-5 |  | 664 |  |  |  | AESA |
-| 05.062 | 2-Fenilcrotonaldeído | 4411-89-6 | 1474 | 670 |  |  | 2 | AESA |
+| [▼M33](http://publications.europa.eu/resource/celex/32024R0238) |  |  |  |  |  |  |  |  |
+| 05.062 | 2-Fenilcrotonaldeído | 4411-89-6 | 1474 | 670 |  | Na categoria 1.4 — não mais de 0,50 mg/kg Na categoria 1.7 — não mais de 1,40 mg/kg Na categoria 1.8 — não mais de 1,30 mg/kg Nas categorias 2.1, 2.2 e 2.3 — não mais de 1,60 mg/kg Na categoria 3.0 — não mais de 1,15 mg/kg Na categoria 4.2 — não mais de 0,05 mg/kg Na categoria 4.2.2 — não mais de 0,20 mg/kg Na categoria 04.2.5 — não mais de 0,30 mg/kg Na categoria 5.1 — não mais de 2,00 mg/kg Na categoria 5.2 — não mais de 2,00 mg/kg Na categoria 5.3 — não mais de 2,00 mg/kg Na categoria 5.4 — não mais de 1,10 mg/kg Na categoria 6.3 — não mais de 2,00 mg/kg Na categoria 6.4 — não mais de 0,04 mg/kg Na categoria 6.6 — não mais de 0,30 mg/kg Na categoria 6.7 — não mais de 0,60 mg/kg Na categoria 7.1 — não mais de 2,00 mg/kg Na categoria 7.2 — não mais de 2,00 mg/kg Nas categorias 8.2 e 8.3 — não mais de 0,80 mg/kg Nas categorias 9.2 e 9.3 — não mais de 0,50 mg/kg Na categoria 10.2 — não mais de 0,20 mg/kg Na categoria 11.2 — não mais de 1,5 mg/kg Na categoria 12.2 — não mais de 0,60 mg/kg Na categoria 12.3 — não mais de 1,80 mg/kg Na categoria 12.4 — não mais de 0,20 mg/kg Na categoria 12.5 — não mais de 0,40 mg/kg Na categoria 12.6 — não mais de 1,90 mg/kg Na categoria 12.7 — não mais de 0,20 mg/kg Na categoria 12.9 — não mais de 2,00 mg/kg Nas categorias 13.2, 13.3 e 13.4 — não mais de 2,00 mg/kg Na categoria 14.1 — não mais de 2,00 mg/kg Na categoria 14.2.1 — não mais de 0,20 mg/kg Na categoria 14.2.2 — não mais de 0,30 mg/kg Na categoria 14.2.5 — não mais de 0,50 mg/kg Na categoria 14.2.6 — não mais de 1,50 mg/kg Na categoria 15.0 — não mais de 2,00 mg/kg Na categoria 16 — não mais de 2,00 mg/kg Na categoria 18.0 — não mais de 0,40 mg/kg | 5 | EFSA |
 | [▼M29](http://publications.europa.eu/resource/celex/32022R1465) |  |  |  |  |  |  |  |  |
 | 05.064 | Trideca-2(trans),4(cis),7(cis)-trienal | 13552-96-0 | 1198 | 685 | No mínimo 71 %; componentes secundários: 14 % de 4-cis-7-cis-Tridecadienol; 6 % de 3-cis-7-cis-Tridecadienol; 5 % de 2-trans-7-cis-Tridecadienal; 3 % de 2-trans-4-trans-7-cis-Tridecatrienal. |  |  | EFSA |
 | [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
@@ -522,8 +658,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 05.096 | 4-Decenal | 30390-50-2 | 326 | 2297 |  |  |  | CMPAA |
 | 05.097 | 3-Metil-2-fenilbutiraldeído | 2439-44-3 | 1463 | 135 |  |  |  | AESA |
 | 05.098 | p-Ment-1-en-9-al | 29548-14-9 | 971 | 10347 |  |  |  | AESA |
-| 05.099 | 5-Metil-2-fenil-hex-2-enal | 21834-92-4 | 1472 | 10365 |  |  | 2 | AESA |
-| 05.100 | 4-Metil-2-fenilpent-2-enal | 26643-91-4 | 1473 | 10366 |  |  | 2 | AESA |
+| [▼M33](http://publications.europa.eu/resource/celex/32024R0238) |  |  |  |  |  |  |  |  |
+| 05.099 | 5-Metil-2-fenil-hex-2-enal | 21834-92-4 | 1472 | 10365 |  | Na categoria 1.4 — não mais de 5,00 mg/kg Na categoria 1.7 — não mais de 3,20 mg/kg Na categoria 1.8 — não mais de 5,00 mg/kg Nas categorias 2.1, 2.2 e 2.3 — não mais de 5,00 mg/kg Na categoria 3.0 — não mais de 5,00 mg/kg Na categoria 4.2 — não mais de 1,10 mg/kg Na categoria 4.2.2 — não mais de 0,50 mg/kg Na categoria 4.2.5 — não mais de 2,70 mg/kg Na categoria 5.1 — não mais de 5,00 mg/kg Na categoria 5.2 — não mais de 5,00 mg/kg Na categoria 5.3 — não mais de 5,00 mg/kg Na categoria 5.4 — não mais de 5,00 mg/kg Na categoria 6.3 — não mais de 2,10 mg/kg Na categoria 6.4 — não mais de 0,30 mg/kg Na categoria 6.6 — não mais de 3,00 mg/kg Na categoria 6.7 — não mais de 0,06 mg/kg Na categoria 7.1 — não mais de 5,00 mg/kg Na categoria 7.2 — não mais de 5,00 mg/kg Nas categorias 8.2 e 8.3 — não mais de 0,20 mg/kg Nas categorias 9.2 e 9.3 — não mais de 5,00 mg/kg Na categoria 10.2 — não mais de 0,50 mg/kg Na categoria 11.1 — não mais de 2,40 mg/kg Na categoria 11.2 — não mais de 5 mg/kg Na categoria 11.4 — não mais de 0,02 mg/kg Na categoria 12.2 — não mais de 5,00 mg/kg Na categoria 12.3 — não mais de 3,00 mg/kg Na categoria 12.4 — não mais de 5,00 mg/kg Na categoria 12.5 — não mais de 0,20 mg/kg Na categoria 12.6 — não mais de 1,60 mg/kg Na categoria 12.7 — não mais de 0,60 mg/kg Na categoria 12.9 — não mais de 5,00 mg/kg Nas categorias 13.2, 13.3 e 13.4 — não mais de 1,10 mg/kg Na categoria 14.1 — não mais de 5,00 mg/kg Na categoria 14.2.1 — não mais de 1,25 mg/kg Na categoria 14.2.2 — não mais de 5,00 mg/kg Na categoria 14.2.5 — não mais de 5,00 mg/kg Na categoria 14.2.6 — não mais de 5,00 mg/kg Na categoria 15.0 — não mais de 5,00 mg/kg Na categoria 16 — não mais de 5,00 mg/kg Na categoria 17 — não mais de 5,00 mg/kg Na categoria 18.0 — não mais de 2,30 mg/kg | 5 | EFSA |
+| 05.100 | 4-Metil-2-fenilpent-2-enal | 26643-91-4 | 1473 | 10366 |  | Na categoria 1.4 — não mais de 0,60 mg/kg Na categoria 1.7 — não mais de 5,00 mg/kg Na categoria 1.8 — não mais de 0,50 mg/kg Nas categorias 2.1, 2.2 e 2.3 — não mais de 5,00 mg/kg Na categoria 3.0 — não mais de 0,60 mg/kg Na categoria 4.2 — não mais de 0,09 mg/kg Na categoria 4.2.2 — não mais de 1,50 mg/kg Na categoria 4.2.5 — não mais de 0,20 mg/kg Na categoria 5.1 — não mais de 2,00 mg/kg Na categoria 5.2 — não mais de 5,00 mg/kg Na categoria 5.3 — não mais de 5,00 mg/kg Na categoria 5.4 — não mais de 5,00 mg/kg Na categoria 6.3 — não mais de 5,00 mg/kg Na categoria 6.4 — não mais de 1,50 mg/kg Na categoria 6.6 — não mais de 3,00 mg/kg Na categoria 6.7 — não mais de 0,20 mg/kg Na categoria 7.1 — não mais de 5,00 mg/kg Na categoria 7.2 — não mais de 5,00 mg/kg Nas categorias 8.2 e 8.3 — não mais de 1,50 mg/kg Nas categorias 9.2 e 9.3 — não mais de 1,50 mg/kg Na categoria 10.2 — não mais de 1,50 mg/kg Na categoria 11.2 — não mais de 0,10 mg/kg Na categoria 12.2 — não mais de 0,90 mg/kg Na categoria 12.3 — não mais de 1,50 mg/kg Na categoria 12.4 — não mais de 1,50 mg/kg Na categoria 12.5 — não mais de 0,80 mg/kg Na categoria 12.6 — não mais de 1,50 mg/kg Na categoria 12.7 — não mais de 1,50 mg/kg Na categoria 12.9 — não mais de 5,00 mg/kg Nas categorias 13.2, 13.3 e 13.4 — não mais de 5,00 mg/kg Na categoria 14.2.1 — não mais de 0,08 mg/kg Na categoria 14.2.2 — não mais de 0,08 mg/kg Na categoria 14.2.5 — não mais de 0,08 mg/kg Na categoria 14.2.6 — não mais de 0,08 mg/kg Na categoria 15.0 — não mais de 1,8 mg/kg Na categoria 16 — não mais de 4,00 mg/kg Na categoria 17 — não mais de 0,60 mg/kg | 5 | EFSA |
 | [▼M29](http://publications.europa.eu/resource/celex/32022R1465) |  |  |  |  |  |  |  |  |
 | 05.101 | Penta-2,4-dienal | 764-40-9 | 1173 | 11695 |  |  |  | EFSA |
 | [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
@@ -601,7 +738,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 05.173 | Nona-(2*E*,4*E*,6*E*)-trienal | 57018-53-8 | 1785 |  |  |  |  | EFSA |
 | [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.174 | Pent-4-enal | 2100-17-6 | 1619 |  |  |  |  | AESA |
-| 05.175 | 2-Fenilpent-2-enal | 3491-63-2 |  |  |  |  | 2 | AESA |
+| [▼M32](http://publications.europa.eu/resource/celex/32024R0234) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.179 | (E)-Tetradec-2-enal | 51534-36-2 | 1803 |  |  |  | 2 | AESA |
 | [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 05.182 | 2,6,6-Trimetilciclo-hex-2-eno-1-carboxaldeído | 432-24-6 |  |  |  |  |  | EFSA |
@@ -632,7 +770,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 05.219 | 3-Metil-hexanal | 19269-28-4 |  |  |  |  |  | AESA |
 | 05.220 | 4Z-Dodecenal | 21944-98-9 | 1636 |  | No mínimo 94 % de (4Z)-dodecenal; componente secundário: 3-4 % de dodecanal |  |  | AESA |
 | 05.221 | 6,6'-Di-hidroxi-5,5'-dimetoxi-bifenil-3,3'-dicarbaldeído | 2092-49-1 | 1881 |  |  |  |  | AESA |
-| 05.222 | 2-Fenil-4-metil-2-hexenal | 26643-92-5 |  |  |  |  | 2 | AESA |
+| [▼M32](http://publications.europa.eu/resource/celex/32024R0234) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.223 | 4-Etiloctanal | 58475-04-0 | 1819 |  |  |  |  | AESA |
 | 05.224 | (4E)-Hexenal | 25166-87-4 | 1622 |  |  |  |  | AESA |
 | 05.225 | 6-Metil-heptanal | 63885-09-6 |  |  |  |  |  | AESA |
@@ -2608,8 +2747,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 15.025 | 3,5-Dimetil-1,2,4-tritiolano | 23654-92-4 | 573 | 11883 |  |  |  | CMPAA |
 | 15.026 | 2-Isopropil-4-metiltiazole | 15679-13-7 | 1037 |  |  |  |  | AESA |
 | 15.027 | 2-Propioniltiazole | 43039-98-1 | 1042 |  |  |  |  | AESA |
-| 15.029 | 2-(sec-Butil)-4,5-dimetil-3-tiazolina | 65894-82-8 | 1059 |  |  |  | 2 | AESA |
-| 15.030 | 4,5-Dimetil-2-etil-3-tiazolina | 76788-46-0 | 1058 |  |  |  | 2 | AESA |
+| [▼M32](http://publications.europa.eu/resource/celex/32024R0234) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.032 | 4,5-Dimetil-2-isobutil-3-tiazolina | 65894-83-9 | 1045 |  |  |  | 2 | AESA |
 | 15.033 | 2-Etil-4-metiltiazole | 15679-12-6 | 1044 | 11612 |  |  |  | AESA |
 | 15.034 | 2-Metil-1,3-ditiolano | 5616-51-3 | 534 |  |  |  |  | CMPAA |
@@ -2639,7 +2778,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 15.057 | 4,6-Dimetil-2-(1-metiletil)di-hidro-1,3,5-ditiazina | 104691-40-9 |  |  | No mínimo 44 % de isopropil-4,6-dimetil- e 27 % de 4-isopropil-2,6-dimetil-; componentes secundários: pelo menos 24 % de 2,4,6-trimetildi-hidro-1,3,5-ditiazina; 6-metil-2,4-diisopropil-1,3,5-ditiazina; 4-metil-2,6-diisopropil-1,3,5-ditiazina; 2,4,6-triisopropil-di-hidro-1,3,5- ditiazina |  |  | EFSA |
 | [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.058 | 4,5-Dimetil-2-etiltiazole | 873-64-3 |  |  |  |  |  | AESA |
-| 15.060 | 2,4-Dimetil-3-tiazolina | 60755-05-7 |  |  |  |  | 2 | AESA |
+| [▼M32](http://publications.europa.eu/resource/celex/32024R0234) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.061 | 2,5-Dimetil-4-etiltiazole | 32272-57-4 |  |  |  |  |  | AESA |
 | 15.062 | 2,4-Dimetiltiazole | 541-58-2 |  | 11605 |  |  |  | AESA |
 | 15.063 | 2,5-Dimetiltiazole | 4175-66-0 | 1758 |  |  |  |  | AESA |
@@ -2690,13 +2830,12 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 15.115 | 2-Isobutil-4-metiltiazole | 61323-24-8 |  |  |  |  |  | AESA |
 | 15.116 | 2-Acetil-4-etiltiazole | 233665-91-3 |  |  |  |  |  | AESA |
 | 15.118 | 4-Butiltiazole | 53833-33-3 |  |  |  |  |  | AESA |
-| 15.119 | 2-Isobutil-3-tiazolina | 39800-92-5 |  |  |  |  | 2 | AESA |
+| [▼M32](http://publications.europa.eu/resource/celex/32024R0234) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.126 | 3-(Metiltio)-metiltiofeno | 61675-72-7 | 1765 |  |  |  |  | AESA |
 | [▼M7](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
 | 15.128 | 2-Propionil-2-tiazolina | 29926-42-9 | 1760 |  |  |  |  | EFSA |
-| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
-| 15.130 | 5-Etil-4-metil-2-(2-metilpropil)-tiazolina | 83418-53-5 | 1761 |  |  |  | 2 | AESA |
-| 15.131 | 5-Etil-4-metil-2-(2-butil)-tiazolina | 83418-54-6 | 1762 |  |  |  | 2 | AESA |
+| [▼M32](http://publications.europa.eu/resource/celex/32024R0234) ————— |  |  |  |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 15.134 | 2,5-Di-hidroxi-1,4-ditiano | 40018-26-6 | 550 |  | Mistura de diastereómeros: 25-30 % de (2S,5S e 2R,5R) e 70-75 % de (2S,5R e 2R,5S) |  |  | EFSA |
 | [▼M7](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
