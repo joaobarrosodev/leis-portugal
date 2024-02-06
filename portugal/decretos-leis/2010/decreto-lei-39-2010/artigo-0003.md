@@ -12,8 +12,10 @@ b) A unidade de carregamento deve ser compatível com os sistemas de abastecimen
 
 c) A adaptação da propulsão ao modo elétrico deve assegurar o correto funcionamento de todos os demais sistemas com os quais o veículo foi inicialmente aprovado.
 
-4 - Os veículos elétricos devem afixar, para efeitos de circulação nas vias públicas ou equiparadas, o dístico identificativo que consta do anexo I ao presente decreto-lei, que dele faz parte integrante, sendo este o elemento identificativo a nível nacional para efeitos de identificação e usufruto de mecanismos de discriminação positiva de veículos elétricos, designadamente para efeitos de estacionamento.
+4 - (Revogado);
 
-5 - Compete ao IMT, I. P., a emissão do dístico referido no número anterior.
+5 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2024 - Diário da República n.º 25/2024, Série I de 2024-02-05](https://diariodarepublica.pt/dr/detalhe/lei/19-2024-840278735), em vigor a partir de 2024-02-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2014 - Diário da República n.º 111/2014, Série I de 2014-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2014-25676885), em vigor a partir de 2014-06-12

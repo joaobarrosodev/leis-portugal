@@ -18,9 +18,11 @@ g) A violação do disposto nos n.os 1 e 4 do artigo 22.º;
 
 h) A violação do disposto nas alíneas a) a h) do artigo 23.º
 
-2 - A aposição do dístico a que se refere o n.º 5 do artigo 3.º em veículos que não cumpram os requisitos definidos no n.º 1 do artigo 3.º constitui contraordenação punível com coima de (euro) 50 a (euro) 250.
+2 - (Revogado)
 
 3 - A violação do disposto nos n.os 6 e 7 do artigo 17.º é punida nos termos previstos para a violação da obrigatoriedade de existência e disponibilização do livro de reclamações, nos termos do Decreto-Lei n.º 156/2005, de 15 de setembro, alterado pelos Decretos-Leis n.os 371/2007, de 6 de novembro, 118/2009, de 19 de maio, e 317/2009, de 30 de outubro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2024 - Diário da República n.º 25/2024, Série I de 2024-02-05](https://diariodarepublica.pt/dr/detalhe/lei/19-2024-840278735), em vigor a partir de 2024-02-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2014 - Diário da República n.º 111/2014, Série I de 2014-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2014-25676885), em vigor a partir de 2014-06-12
 
