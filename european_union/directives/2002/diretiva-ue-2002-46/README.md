@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-07-26 | REGULAMENTO (UE) 2017/1203 DA COMISSÃO de 5 de julho de 2017 |
 | 2021-03-30 | REGULAMENTO (UE) 2021/418 DA COMISSÃO de 9 de março de 2021 |
 | 2022-09-30 | leis-portugal (ato por identificar) |
+| 2024-02-06 | REGULAMENTO (UE) 2024/248 |
