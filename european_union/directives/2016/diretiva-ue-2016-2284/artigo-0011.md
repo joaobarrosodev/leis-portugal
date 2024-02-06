@@ -1,8 +1,10 @@
 ###### Artigo 11.º — Relatórios a apresentar pela Comissão
 
-1. A Comissão comunica ao Parlamento Europeu e ao Conselho, até 1 de abril de 2020 e posteriormente de quatro em quatro anos, os progressos realizados na aplicação da presente diretiva, incluindo uma avaliação do seu contributo para a concretização dos objetivos referidos no artigo 1.º, incluindo:
+1.
 
-a) Os progressos conducentes: i) aos níveis indicativos de emissões e aos compromissos de redução das emissões a que se refere o artigo 4.º e, se for caso disso, à fundamentação de eventuais incumprimentos, ii) a níveis de qualidade do ar ambiente consentâneos com as orientações para a qualidade do ar publicadas pela Organização Mundial da Saúde, iii) aos objetivos da União em matéria de biodiversidade e de ecossistemas consentâneos com o Sétimo Programa de Ação em matéria de Ambiente;
+A Comissão comunica ao Parlamento Europeu e ao Conselho, até 1 de abril de 2020 e posteriormente de quatro em quatro anos, os progressos realizados na aplicação da presente diretiva, incluindo uma avaliação do seu contributo para a concretização dos objetivos referidos no artigo 1.º, incluindo:
+
+a) Os progressos conducentes:
 
 i) aos níveis indicativos de emissões e aos compromissos de redução das emissões a que se refere o artigo 4.º e, se for caso disso, à fundamentação de eventuais incumprimentos,
 

@@ -8,7 +8,7 @@ Para efeitos da presente diretiva, entende-se por:
 
 3) «Substâncias precursoras de ozono», óxidos de azoto, compostos orgânicos voláteis não metânicos, metano e monóxido de carbono;
 
-4) «Objetivos de qualidade do ar», os valores-limite, os valores-alvo e as obrigações em matéria de concentrações de exposição para a qualidade do ar estabelecidos na Diretiva 2008/50/CE e na Diretiva 2004/107/CE do Parlamento Europeu e do Conselho [([^12])](http://publications.europa.eu/resource/cellar/f002acef-c425-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntr12-L_2016344PT.01000101-E0012);
+4) «Objetivos de qualidade do ar», os valores-limite, os valores-alvo e as obrigações em matéria de concentrações de exposição para a qualidade do ar estabelecidos na Diretiva 2008/50/CE e na Diretiva 2004/107/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/a497de10-d019-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0001));
 
 5) «Dióxido de enxofre» ou «SO2», todos os compostos sulfurados expressos em dióxido de enxofre, nomeadamente o trióxido de enxofre (SO3), o ácido sulfúrico (H2SO4) e os compostos de enxofre reduzido como, por exemplo, os sulfuretos de hidrogénio (H2S), os mercaptanos e os sulfuretos de dimetilo;
 

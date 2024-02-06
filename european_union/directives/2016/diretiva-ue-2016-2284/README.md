@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-12-17 | Diretiva (UE) 2016/2284 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2016 |
+| 2024-02-06 | DIRETIVA DELEGADA (UE) 2024/299 |

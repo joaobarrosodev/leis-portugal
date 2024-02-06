@@ -4,13 +4,15 @@
 
 Se for caso disso, a Comissão apresenta propostas legislativas sobre compromissos de redução das emissões para o período após 2030.
 
-2. No que diz respeito ao amoníaco, a Comissão, na sua avaliação, deve examinar, nomeadamente:
+2.
+
+No que diz respeito ao amoníaco, a Comissão, na sua avaliação, deve examinar, nomeadamente:
 
 a) As provas científicas mais recentes;
 
-b) As atualizações do documento de orientação da UNECE para prevenir e reduzir as emissões de amoníaco de origem agrícola de 2014 (a seguir designado «documento de orientação relativo ao amoníaco») [([^15])](http://publications.europa.eu/resource/cellar/f002acef-c425-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntr15-L_2016344PT.01000101-E0015) e do código-quadro de boas práticas agrícolas da UNECE para a redução das emissões de amoníaco [([^16])](http://publications.europa.eu/resource/cellar/f002acef-c425-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntr16-L_2016344PT.01000101-E0016), revistos pela última vez em 2014;
+b) As atualizações do documento de orientação da UNECE para prevenir e reduzir as emissões de amoníaco de origem agrícola de 2014 (a seguir designado «documento de orientação relativo ao amoníaco») ([^4^](http://publications.europa.eu/resource/cellar/a497de10-d019-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0004)) e do código-quadro de boas práticas agrícolas da UNECE para a redução das emissões de amoníaco ([^5^](http://publications.europa.eu/resource/cellar/a497de10-d019-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0005)), revistos pela última vez em 2014;
 
-c) As atualizações das melhores técnicas disponíveis na aceção do artigo 3.º, pontoº 10, da Diretiva 2010/75/UE do Parlamento Europeu e do Conselho [([^17])](http://publications.europa.eu/resource/cellar/f002acef-c425-11e6-a6db-01aa75ed71a1.0018.03/DOC_1#ntr17-L_2016344PT.01000101-E0017);
+c) As atualizações das melhores técnicas disponíveis na aceção do artigo 3.º, pontoº 10, da Diretiva 2010/75/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/a497de10-d019-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0006));
 
 d) As medidas agroambientais no âmbito da política agrícola comum.
 
