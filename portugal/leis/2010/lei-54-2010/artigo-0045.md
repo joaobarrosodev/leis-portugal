@@ -1,5 +1,11 @@
 ###### Artigo 45.º — Excepções
 
-1 - O regime estabelecido na presente secção não é aplicável aos serviços de programas temáticos musicais cujo modelo específico de programação se baseie na difusão de géneros musicais insuficientemente produzidos em Portugal.
+1 - A ERC pode, mediante requerimento fundamentado, reconhecer a isenção, total ou parcial, da obrigação do cumprimento das quotas de música portuguesa previstas na presente secção quando verifique que o modelo de programação de um determinado serviço de programas temático assenta inequivocamente em género com insuficiente representação no panorama da produção musical portuguesa.
 
-2 - A determinação dos serviços de programas abrangidos pelo número anterior compete à ERC, que torna públicos os critérios a seguir para efeitos da respectiva qualificação.
+2 - As associações fonográficas e as entidades de gestão coletiva de direitos de autor e conexos comunicam à ERC, até 31 de janeiro de cada ano, os dados relativos às composições musicais, classificadas por género, editadas em Portugal no ano anterior.
+
+3 - A ERC decide sobre o pedido a que se refere o n.º 1 no prazo de 30 dias a contar da data da sua notificação aos serviços.
+
+4 - A isenção a que se refere o n.º 1 é válida pelo prazo de três anos a contar do seu reconhecimento pela ERC, sendo sucessivamente renovável, por iguais períodos, mediante requerimento fundamentado dos interessados, com a antecedência mínima de três meses em relação ao termo do prazo respetivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2024 - Diário da República n.º 25/2024, Série I de 2024-02-05](https://diariodarepublica.pt/dr/detalhe/lei/16-2024-840278732), em vigor a partir de 2024-02-06

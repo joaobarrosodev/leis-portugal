@@ -2,7 +2,7 @@
 
 1 - O serviço público de rádio é prosseguido através dos meios de difusão e das tecnologias que melhor assegurem a cobertura integral do território e a satisfação das necessidades informativas, formativas, culturais e lúdicas dos cidadãos.
 
-2 - A concessão do serviço público de rádio é atribuída à Rádio e Televisão de Portugal, S. A., por períodos de 15 anos, nos termos de contrato a celebrar entre o Estado e a concessionária.
+2 - A concessão do serviço público de rádio é atribuída à Rádio e Televisão de Portugal, SA, por períodos de 16 anos, nos termos de contrato a celebrar entre o Estado e a concessionária.
 
 3 - O contrato de concessão estabelece, de acordo com o disposto no presente capítulo, os direitos e obrigações de cada uma das partes, devendo definir os objectivos a alcançar e os critérios qualitativos e quantitativos que assegurem a sua concretização, bem como as respectivas formas de avaliação.
 
@@ -19,3 +19,5 @@
 9 - O contrato de concessão deve ser revisto no final de cada período de quatro anos, sem prejuízo das alterações que entretanto ocorra fazer.
 
 10 - O processo de revisão referido no número anterior deve considerar a avaliação do cumprimento do serviço público e contemplar uma consulta pública sobre os objectivos e critérios de referência para o quadriénio seguinte.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 38/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/38-2014-25345891)

@@ -4,4 +4,6 @@
 
 2 - O disposto no número anterior não se aplica aos serviços de programas dedicados exclusivamente à difusão de fonogramas publicados há mais de um ano.
 
-3 - Para efeitos de fiscalização do cumprimento do n.º 1, os autores, as editoras, ou demais entidades devem, na data de disponibilização pública de obras de música portuguesa, definida nos termos da presente lei, comunicar esse facto à ERC.
+3 - Para efeitos de fiscalização do cumprimento do n.º 1, a pessoa ou a entidade que proceda à edição fonográfica ou à sua disponibilização para fins de comunicação pública deve, diretamente ou através de entidade que as represente, no prazo de 30 dias a contar da data de disponibilização pública de obras de música portuguesa definida nos termos da presente lei, comunicar esse facto à ERC.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2024 - Diário da República n.º 25/2024, Série I de 2024-02-05](https://diariodarepublica.pt/dr/detalhe/lei/16-2024-840278732), em vigor a partir de 2024-02-06

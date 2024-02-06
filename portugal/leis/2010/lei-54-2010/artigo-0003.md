@@ -23,3 +23,5 @@ c) A indicação das participações daqueles titulares e detentores noutros ór
 4 - Na ausência de sítio electrónico, a informação e as actualizações referidas nos n.os 2 e 3 são supletivamente comunicadas pelo operador de rádio responsável à Entidade Reguladora para a Comunicação Social (ERC), que as disponibilizam no seu sítio de acesso público.
 
 5 - O disposto nos n.os 2, 3 e 4 é aplicável, com as necessárias adaptações, às pessoas colectivas de forma não societária que prosseguem a actividade de rádio, designadamente associações, cooperativas ou fundações.
+
+> Revogado pelo/a Artigo 20.º do/a [Lei n.º 78/2015 - Diário da República n.º 146/2015, Série I de 2015-07-29](https://diariodarepublica.pt/dr/detalhe/lei/78-2015-69889523)

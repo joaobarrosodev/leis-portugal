@@ -108,6 +108,10 @@
 
 [Artigo 47.º — Cálculo das percentagens](artigo-0047.md)
 
+[Artigo 47.º-A — Dever de cooperação](artigo-0047-a.md)
+
+[Artigo 47.º-B — Dever de informação](artigo-0047-b.md)
+
 ### Capítulo IV — Serviço público
 
 [Artigo 48.º — Princípios](artigo-0048.md)
@@ -211,3 +215,5 @@
 [Artigo 87.º — Situações validamente constituídas](artigo-0087.md)
 
 [Artigo 88.º — Norma revogatória](artigo-0088.md)
+
+[Assinatura](assinatura.md)

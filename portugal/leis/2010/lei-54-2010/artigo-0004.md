@@ -2,7 +2,7 @@
 
 1 - É aplicável aos operadores de rádio o regime geral de defesa e promoção da concorrência.
 
-2 - As operações de concentração entre operadores de rádio sujeitas a intervenção da autoridade reguladora da concorrência são submetidas a parecer prévio da ERC, o qual é vinculativo quando fundamentado na existência de risco para a livre expressão e confronto das diversas correntes de opinião.
+2 - As operações de concentração entre operadores de rádio sujeitas a intervenção da autoridade reguladora da concorrência são submetidas a parecer prévio da Entidade Reguladora para a Comunicação Social (ERC), o qual é vinculativo quando fundamentado na existência de risco para a livre expressão e confronto das diversas correntes de opinião.
 
 3 - Nenhuma pessoa singular ou colectiva pode deter, directa ou indirectamente, designadamente através de uma relação de domínio, um número de licenças de serviços de programas radiofónicos de âmbito local superior a 10 % do número total das licenças atribuídas no território nacional.
 
@@ -19,3 +19,5 @@
 9 - É permitida, nos termos previstos para a alteração de domínio dos operadores, a cessão de serviços de programas de âmbito local e das respectivas licenças ou autorizações, quando comprovadamente útil para a salvaguarda do projecto licenciado ou autorizado e desde que seja transmitida a universalidade dos bens, dos direitos e das obrigações, incluindo as de natureza laboral, exclusivamente afectos ao serviço de programas em causa.
 
 10 - Sem prejuízo das competências da autoridade reguladora nacional das comunicações previstas no regime aplicável às redes e serviços de comunicações electrónicas e às radiocomunicações, a cessão referida no número anterior depende de autorização da ERC, que decide no prazo de 60 dias a contar do pedido.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2024 - Diário da República n.º 25/2024, Série I de 2024-02-05](https://diariodarepublica.pt/dr/detalhe/lei/16-2024-840278732), em vigor a partir de 2024-02-06
