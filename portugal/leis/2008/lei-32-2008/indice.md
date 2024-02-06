@@ -12,7 +12,7 @@
 
 [Artigo 5.º — Âmbito da obrigação de conservação dos dados](artigo-0005.md)
 
-[Artigo 6.º — Período de conservação](artigo-0006.md)
+[Artigo 6.º — Período e regras de conservação](artigo-0006.md)
 
 [Artigo 7.º — Protecção e segurança dos dados](artigo-0007.md)
 
@@ -30,9 +30,9 @@
 
 [Artigo 14.º — Processos de contra-ordenação e aplicação das coimas](artigo-0014.md)
 
-[Artigo 15.º — Aplicabilidade dos regimes sancionatórios previstos nas Leis n.os 67/98, de 26 de Outubro, e 41/2004, de 18 de Agosto](artigo-0015.md)
+[Artigo 15.º — Aplicabilidade dos regimes sancionatórios previstos nas Leis n.os 58/2019, de 8 de agosto, e 41/2004, de 18 de agosto](artigo-0015.md)
 
-[Artigo 16.º — Estatísticas para informação anual à Comissão das Comunidades Europeias](artigo-0016.md)
+[Artigo 16.º — Estatísticas](artigo-0016.md)
 
 [Artigo 17.º — Avaliação](artigo-0017.md)
 

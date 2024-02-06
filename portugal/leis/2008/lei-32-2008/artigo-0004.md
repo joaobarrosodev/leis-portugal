@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Categorias de dados a conservar
 
-1 - Os fornecedores de serviços de comunicações electrónicas publicamente disponíveis ou de uma rede pública de comunicações devem conservar as seguintes categorias de dados:
+1 - Os fornecedores de serviços de comunicações eletrónicas publicamente disponíveis ou de uma rede pública de comunicações devem conservar, nos termos previstos na presente lei, em Portugal ou no território de outro Estado-Membro da União Europeia, as seguintes categorias de dados:
 
 a) Dados necessários para encontrar e identificar a fonte de uma comunicação;
 
@@ -91,3 +91,7 @@ a) O identificador da célula no início da comunicação;
 b) Os dados que identifiquem a situação geográfica das células, tomando como referência os respectivos identificadores de célula durante o período em que se procede à conservação de dados.
 
 > Nota: [Acórdão do Tribunal Constitucional n.º 268/2022 - Diário da República n.º 108/2022, Série I de 2022-06-03](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/268-2022-184356510) Declara a inconstitucionalidade, com força obrigatória geral, da norma constante do presente artigo, conjugada com o artigo 6.º, por violação do disposto nos n.os 1 e 4 do artigo 35.º e do n.º 1 do artigo 26.º, em conjugação com o n.º 2 do artigo 18.º, todos da Constituição.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2024 - Diário da República n.º 25/2024, Série I de 2024-02-05](https://diariodarepublica.pt/dr/detalhe/lei/18-2024-840278734), em vigor a partir de 2024-02-06
+
+> Declarada Inconstitucionalidade pelo/a [Acórdão do Tribunal Constitucional n.º 268/2022 - Diário da República n.º 108/2022, Série I de 2022-06-03](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/268-2022-184356510), produz efeitos a partir de 2009-08-04
