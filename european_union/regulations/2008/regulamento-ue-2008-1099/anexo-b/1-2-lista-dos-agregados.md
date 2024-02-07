@@ -2,6 +2,8 @@
 
 Deve ser declarada a seguinte lista de agregados para todos os produtos energéticos incluídos no parágrafo precedente, salvo especificação em contrário.
 
+1.2.1. ABASTECIMENTO
+
 1.2.1.1. Produção
 
 1.2.1.1.1. Produção subterrânea
@@ -26,19 +28,21 @@ Deve ser declarada a seguinte lista de agregados para todos os produtos energét
 
 1.2.1.8. Bancas marítimas internacionais
 
-1.2.1.9. Variações de stocks
+1.2.1.9. Variações de *stocks*
 
-1.2.2.1. Centrais apenas de produção de eletricidade de produtores que têm nisso a sua atividade principal
+1.2.2. SETOR DA TRANSFORMAÇÃO
+
+1.2.2.1. Centrais de produção de eletricidade de produtores que têm nisso a sua atividade principal
 
 1.2.2.2. Unidades de produção combinada de calor e eletricidade (PCCE) de produtores que têm nisso a sua atividade principal
 
-1.2.2.3. Centrais apenas de produção de calor de produtores que têm nisso a sua atividade principal
+1.2.2.3. Centrais de produção de calor de produtores que têm nisso a sua atividade principal
 
-1.2.2.4. Centrais apenas de produção de eletricidade de autoprodutores
+1.2.2.4. Centrais de produção de eletricidade de autoprodutores
 
-1.2.2.5. Centrais de produção combinada de calor e eletricidade (PCCE) de autoprodutores
+1.2.2.5. Unidades de produção combinada de calor e eletricidade (PCCE) de autoprodutores
 
-1.2.2.6. Centrais apenas de produção de calor de autoprodutores
+1.2.2.6. Centrais de produção de calor de autoprodutores
 
 1.2.2.7. Fábricas de aglomerados de hulha
 
@@ -54,7 +58,11 @@ Deve ser declarada a seguinte lista de agregados para todos os produtos energét
 
 1.2.2.13. Para mistura com gás natural
 
-1.2.2.14. Não especificado noutras posições — Transformação
+1.2.2.14. Produção de hidrogénio
+
+1.2.2.15. Não especificado – Transformação
+
+1.2.3. SETOR DA ENERGIA
 
 1.2.3.1. Centrais de produção de eletricidade, de PCCE e de produção de calor
 
@@ -74,7 +82,13 @@ Deve ser declarada a seguinte lista de agregados para todos os produtos energét
 
 1.2.3.9. Liquefação de carvão
 
-1.2.3.10. Não especificado noutras posições — Energia
+1.2.3.10. Produção, liquefação e gaseificação de hidrogénio
+
+1.2.3.11. Não especificado – Energia
+
+1.2.4. PERDAS NO TRANSPORTE E NA DISTRIBUIÇÃO
+
+1.2.5. UTILIZAÇÃO NÃO ENERGÉTICA
 
 1.2.5.1. Setores da indústria, transformação e energia
 
@@ -83,6 +97,8 @@ Deve ser declarada a seguinte lista de agregados para todos os produtos energét
 1.2.5.2. Setor dos transportes
 
 1.2.5.3. Outros setores
+
+1.2.6. CONSUMO DE ENERGIA FINAL – SETOR DA INDÚSTRIA
 
 1.2.6.1. Ferro e aço
 
@@ -108,13 +124,17 @@ Deve ser declarada a seguinte lista de agregados para todos os produtos energét
 
 1.2.6.12. Têxteis e couro
 
-1.2.6.13. Não especificado noutras posições — Indústria
+1.2.6.13. Não especificado – Indústria
+
+1.2.7. CONSUMO DE ENERGIA FINAL — SETOR DOS TRANSPORTES
 
 1.2.7.1. Transporte ferroviário
 
-1.2.7.2. Navegação interna
+1.2.7.2. Navegação doméstica
 
-1.2.7.3. Não especificado noutras posições — Transportes
+1.2.7.3. Não especificado — Transportes
+
+1.2.8. CONSUMO DE ENERGIA FINAL — OUTROS SETORES
 
 1.2.8.1. Serviços comerciais e públicos
 
@@ -126,13 +146,11 @@ Deve ser declarada a seguinte lista de agregados para todos os produtos energét
 
 1.2.8.5. Pesca
 
-1.2.8.6. Não especificado noutras posições — Outro
+1.2.8.6. Não especificado – Outro
 
-As importações por país de origem e as exportações por país de destino devem ser comunicadas. Aplicável à antracite, carvão de coque, outra hulha betuminosa, hulha sub-betuminosa, lenhite, agregados de hulha, coque de forno de coque, alcatrão de carvão, BKB, turfa, produtos derivados da turfa, xisto betuminoso e areias asfálticas.
+1.2.9. IMPORTAÇÕES POR PAÍS DE ORIGEM E EXPORTAÇÕES POR PAÍS DE DESTINO
 
-Aplicável à antracite, carvão de coque, outra hulha betuminosa, hulha sub-betuminosa, lenhite, aglomerados de hulha, coque de forno de coque, coque para gás, alcatrão de hulha, K, turfa, produtos derivados da turfa, xisto betuminoso e areias asfálticas.
-
-Devem ser declarados os poderes caloríficos superior e inferior para os seguintes agregados:
+1.2.10. PODERES CALORÍFICOS
 
 1.2.10.1. Produção
 
@@ -144,7 +162,7 @@ Devem ser declarados os poderes caloríficos superior e inferior para os seguint
 
 1.2.10.5. Utilização em altos-fornos
 
-1.2.10.6. Utilização em centrais apenas de produção de eletricidade, centrais apenas de produção de calor e unidades de PCCE de produtores que têm nisso a sua atividade principal
+1.2.10.6. Utilização em centrais de produção de eletricidade, centrais de produção de calor e unidades de PCCE de produtores que têm nisso a sua atividade principal
 
 1.2.10.7. Utilização na indústria
 

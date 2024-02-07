@@ -8,7 +8,7 @@ Os agregados seguintes devem ser declarados para o petróleo bruto, LGN, matéri
 
 4.2.1.2. Produtos provenientes de outras fontes.
 
-4.2.1.2.1. Produtos provenientes de outras fontes: de hulha
+4.2.1.2.1. Produtos provenientes de outras fontes: de carvão
 
 4.2.1.2.2. Produtos provenientes de outras fontes: de gás natural
 
@@ -26,15 +26,15 @@ Os agregados seguintes devem ser declarados para o petróleo bruto, LGN, matéri
 
 4.2.1.7. Utilização direta
 
-4.2.1.8. Variações de stocks
+4.2.1.8. Variações de *stocks*
 
 4.2.1.9. Entradas observadas nas refinarias
 
 4.2.1.10. Perdas nas refinarias
 
-4.2.1.11. Stocks iniciais totais no território nacional
+4.2.1.11. *Stocks* iniciais totais no território nacional
 
-4.2.1.12. Stocks finais totais no território nacional
+4.2.1.12. *Stocks* finais totais no território nacional
 
 4.2.1.13. Poder calorífico inferior
 
@@ -46,7 +46,7 @@ Os agregados seguintes devem ser declarados para o petróleo bruto, LGN, matéri
 
 4.2.1.13.4. Média global
 
-Os agregados seguintes aplicam-se aos produtos acabados (gás de refinaria, etano, GPL, nafta, gasolina para motores, bem como a respetiva parte de biogasolina, gasolina de aviação, gasolina tipo jet fuel, querosene tipo jet fuel, outro querosene, gasóleo/óleo diesel, fuelóleo de baixo e de alto teor de enxofre, white spirit e SBP, lubrificantes, betume, ceras parafínicas, coque de petróleo e outros produtos). O petróleo bruto e os LGN utilizados para queima direta devem ser incluídos nos fornecimentos de produtos acabados e transferências entre produtos.
+Os agregados seguintes aplicam-se aos produtos acabados (gás de refinaria, etano, GPL, nafta, gasolina para motores, bem como a respetiva parte de biogasolina, gasolina de aviação, gasolina tipo *jet fuel*, querosene tipo *jet fuel*, outro querosene, gasóleo/óleo diesel, fuelóleo de baixo e de alto teor de enxofre, *white spirit* e SBP, lubrificantes, betume, ceras parafínicas, coque de petróleo e outros produtos). O petróleo bruto e os LGN utilizados para queima direta devem ser incluídos nos fornecimentos de produtos acabados e transferências entre produtos.
 
 4.2.2.1. Produtos primários recebidos
 
@@ -56,11 +56,11 @@ Os agregados seguintes aplicam-se aos produtos acabados (gás de refinaria, etan
 
 4.2.2.4. Combustível de refinaria (refinarias de petróleo)
 
-4.2.2.4.1. Utilizados em unidades/centrais apenas de produção de eletricidade
+4.2.2.4.1. Utilizados em unidades/centrais de produção de eletricidade
 
 4.2.2.4.2. Utilizados em unidades de PCCE
 
-4.2.2.4.3. Utilizados em unidades/centrais apenas de produção de calor
+4.2.2.4.3. Utilizados em unidades/centrais de produção de calor
 
 4.2.2.5. Importações
 
@@ -72,13 +72,13 @@ Os agregados seguintes aplicam-se aos produtos acabados (gás de refinaria, etan
 
 4.2.2.9. Produtos transferidos
 
-4.2.2.10. Variações de stocks
+4.2.2.10. Variações de *stocks*
 
-4.2.2.11. Níveis de stocks iniciais
+4.2.2.11. Níveis de *stocks* iniciais
 
-4.2.2.12. Níveis de stocks finais
+4.2.2.12. Níveis de *stocks* finais
 
-4.2.2.13. Variações de stocks nos produtores que têm nisso a sua atividade principal
+4.2.2.13. Variações de *stocks* nos produtores que têm nisso a sua atividade principal
 
 4.2.2.14. Poderes caloríficos inferiores médios
 
@@ -94,17 +94,17 @@ Fornecimentos observados de produtos petrolíferos acabados provenientes de font
 
 As quantidades envolvidas na utilização energética e não energética devem ser declaradas.
 
-4.2.4.1. Centrais apenas de produção de eletricidade de produtores que têm nisso a sua atividade principal
+4.2.4.1. Centrais de produção de eletricidade de produtores que têm nisso a sua atividade principal
 
-4.2.4.2. Centrais apenas de produção de eletricidade de autoprodutores
+4.2.4.2. Centrais de produção de eletricidade de autoprodutores
 
 4.2.4.3. Unidades de PCCE de produtores que têm nisso a sua atividade principal
 
 4.2.4.4. Unidades de PCCE de autoprodutores
 
-4.2.4.5. Centrais APENAS de produção de calor de produtores que têm nisso a sua atividade principal
+4.2.4.5. Centrais de produção de calor de produtores que têm nisso a sua atividade principal
 
-4.2.4.6. Centrais apenas de produção de calor de autoprodutores
+4.2.4.6. Centrais de produção de calor de autoprodutores
 
 4.2.4.7. Fábricas de gás/instalações de gaseificação
 
@@ -118,7 +118,9 @@ As quantidades envolvidas na utilização energética e não energética devem s
 
 4.2.4.12. Fábricas de aglomerados de hulha
 
-4.2.4.13. Não especificado noutras posições — Transformação
+4.2.4.13. Produção de hidrogénio
+
+4.2.4.14. Não especificado – Transformação
 
 As quantidades envolvidas na utilização energética e não energética devem ser declaradas.
 
@@ -134,7 +136,9 @@ As quantidades envolvidas na utilização energética e não energética devem s
 
 4.2.5.6. Centrais de produção de eletricidade para consumo próprio, de PCCE e de produção de calor
 
-4.2.5.7. Não especificado noutras posições — Energia
+4.2.5.7. Produção, liquefação e gaseificação de hidrogénio.
+
+4.2.5.8. Não especificado – Energia
 
 As quantidades envolvidas na utilização energética e não energética devem ser declaradas.
 
@@ -164,7 +168,7 @@ As quantidades envolvidas na utilização energética e não energética devem s
 
 4.2.7.12. Têxteis e couro
 
-4.2.7.13. Não especificado noutras posições — Indústria
+4.2.7.13. Não especificado – Indústria
 
 As quantidades envolvidas na utilização energética e não energética devem ser declaradas.
 
@@ -176,11 +180,11 @@ As quantidades envolvidas na utilização energética e não energética devem s
 
 4.2.8.4. Transporte ferroviário
 
-4.2.8.5. Navegação interna
+4.2.8.5. Navegação doméstica
 
 4.2.8.6. Transporte por condutas
 
-4.2.8.7. Não especificado noutras posições — Transportes
+4.2.8.7. Não especificado – Transportes
 
 As quantidades envolvidas na utilização energética e não energética devem ser declaradas.
 
@@ -194,7 +198,7 @@ As quantidades envolvidas na utilização energética e não energética devem s
 
 4.2.9.5. Pesca
 
-4.2.9.6. Não especificado noutras posições — Outro
+4.2.9.6. Não especificado – Outro
 
 As importações por país de origem e as exportações por país de destino devem ser declaradas. A nota sobre as importações da secção 4.2.1.5 também se aplica aqui.
 

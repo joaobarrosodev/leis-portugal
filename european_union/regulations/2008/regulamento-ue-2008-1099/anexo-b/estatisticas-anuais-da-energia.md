@@ -12,6 +12,6 @@ c) Prazo para a transmissão dos dados: os dados devem ser enviados até 31 de o
 
 d) Formato de transmissão: o formato de transmissão deve respeitar a norma de intercâmbio apropriada especificada pelo Eurostat.
 
-e) Método de transmissão: os dados devem ser enviados ou carregados por meios eletrónicos para o ponto único de entrada de dados no Eurostat.
+e) Método de transmissão: os dados devem ser transmitidos ou carregados por meios eletrónicos para o ponto único de entrada de dados no Eurostat.
 
 O anexo A clarifica os termos para os quais o presente anexo não fornece explicação.

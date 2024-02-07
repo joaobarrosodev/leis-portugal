@@ -30,7 +30,7 @@ A comunicar segundo as definições constantes da secção 2.6.1 do anexo A.
 
 8.1.1.5.1.2. Outra pasta, papel, cartão e seus artigos
 
-8.1.1.5.2. Impressão e reprodução de suportes gravados
+8.1.1.5.2 Impressão e reprodução de suportes gravados
 
 8.1.1.6. Química e petroquímica
 
@@ -66,7 +66,7 @@ A comunicar segundo as definições constantes da secção 2.6.1 do anexo A.
 
 8.1.1.11. Equipamento de transporte
 
-8.1.1.12. Não especificado noutras posições — Indústria
+8.1.1.12. Não especificado – Indústria
 
 8.1.1.12.1. Fabricação de artigos de borracha e de matérias plásticas
 
@@ -84,7 +84,7 @@ A comunicar segundo as definições constantes da secção 2.6.2 do anexo A.
 
 8.1.2.1.2.1. Transporte de passageiros por comboio convencional
 
-8.1.2.1.2.1. Transporte de mercadorias por comboio convencional
+8.1.2.1.2.2. Transporte de mercadorias por comboio convencional
 
 8.1.2.1.3. Metro e elétrico
 
@@ -110,7 +110,7 @@ A comunicar segundo as definições constantes da secção 2.6.3.1 do anexo A.
 
 8.1.3.3.2. Comércio a retalho
 
-8.1.3.4. Armazenagem e atividades auxiliares dos transportes
+8.1.3.4 Armazenagem e atividades auxiliares dos transportes
 
 8.1.3.5. Atividades postais e de correios
 
@@ -142,7 +142,7 @@ A comunicar segundo as definições constantes da secção 2.6.3.1 do anexo A.
 
 8.1.3.15. Atividades de consultoria, científicas, técnicas e similares e outros serviços
 
-8.1.3.16. Centros de dados. Apenas têm de ser declarados os centros de dados alojados por unidades declarantes (independentemente do seu código NACE) com uma potência nominal total de 1 MW ou mais. O primeiro ano de referência para a comunicação obrigatória desta rubrica é o ano de 2024.
+8.1.3.16. Centros de dados
 
 A comunicar segundo as definições constantes da secção 2.6.3.2 do anexo A.
 

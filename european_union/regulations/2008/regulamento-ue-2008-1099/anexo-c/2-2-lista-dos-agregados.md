@@ -20,9 +20,9 @@ Os agregados seguintes devem ser declarados para a eletricidade:
 
 2.2.9. Produção líquida de eletricidade a partir de centrais hidroelétricas de acumulação por bombagem
 
-2.2.10. Produção líquida de eletricidade a partir de instalações de energia eólica *on-shore*
+2.2.10. Produção líquida de eletricidade a partir de instalações de energia eólica terrestre
 
-2.2.11. Produção líquida de eletricidade a partir de instalações de energia eólica *offshore*
+2.2.11. Produção líquida de eletricidade a partir de instalações de energia eólica marítima
 
 2.2.12. Produção líquida de eletricidade a partir de instalações solares fotovoltaicas
 

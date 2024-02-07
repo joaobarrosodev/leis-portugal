@@ -56,9 +56,9 @@
 
 [3.4. PETRÓLEO (petróleo bruto e produtos petrolíferos)](anexo-a/3-4-petroleo-petroleo-bruto-e-produtos-petroliferos.md)
 
-[3.5. Fontes de energia renováveis e resíduos](anexo-a/3-5-fontes-de-energia-renovaveis-e-residuos.md)
+[3.5. FONTES DE ENERGIA RENOVÁVEIS E RESÍDUOS](anexo-a/3-5-fontes-de-energia-renovaveis-e-residuos.md)
 
-[3.6. Hidrogénio](anexo-a/3-6-hidrogenio.md)
+[3.6. HIDROGÉNIO](anexo-a/3-6-hidrogenio.md)
 
 ## ANEXO B
 
@@ -112,7 +112,7 @@
 
 [6.1. Lista dos agregados](anexo-b/6-1-lista-dos-agregados.md)
 
-[6.2 Unidades de medida](anexo-b/6-2-unidades-de-medida.md)
+#### 6.2. Unidades de medida
 
 [7. HIDROGÉNIO](anexo-b/7-hidrogenio.md)
 
@@ -130,7 +130,7 @@
 
 [8.3. Unidades de medida](anexo-b/8-3-unidades-de-medida.md)
 
-[8.4. Prazo para a transmissão dos dados:](anexo-b/8-4-prazo-para-a-transmissao-dos-dados.md)
+[8.4. Prazo para a transmissão dos dados](anexo-b/8-4-prazo-para-a-transmissao-dos-dados.md)
 
 [8.5. Isenções](anexo-b/8-5-isencoes.md)
 
@@ -194,7 +194,7 @@
 
 [ESTATÍSTICAS MENSAIS DE CURTO PRAZO](anexo-d/estatisticas-mensais-de-curto-prazo.md)
 
-### 1. Importações e aprovisionamento em petróleo bruto
+### 1. IMPORTAÇÕES E APROVISIONAMENTO EM PETRÓLEO BRUTO
 
 [1.1. Produtos energéticos aplicáveis](anexo-d/1-1-produtos-energeticos-aplicaveis.md)
 
@@ -210,8 +210,6 @@
 
 > () JO L 55 de 1.3.2005, p. 57.
 
-> ([^1^](http://publications.europa.eu/resource/cellar/155aadc1-9f5a-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#src.E0002)) NACE Rev. 2 — Nomenclatura Estatística das Atividades Económicas na Comunidade Europeia, Rev. 2 (2008).
+> ([^1^](http://publications.europa.eu/resource/cellar/b49a7231-d598-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, que estabelece a nomenclatura estatística das atividades económicas NACE Revisão 2 e que altera o Regulamento (CEE) n.º 3037/90 do Conselho, assim como certos regulamentos CE relativos a domínios estatísticos específicos (JO L 393 de 30.12.2006, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/155aadc1-9f5a-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Líquidos de gás natural.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/155aadc1-9f5a-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva (UE) 2018/2001 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativa à promoção da utilização de energia de fontes renováveis (JO L 328 de 21.12.2018, p. 82).
+> ([^2^](http://publications.europa.eu/resource/cellar/b49a7231-d598-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Líquidos de gás natural.

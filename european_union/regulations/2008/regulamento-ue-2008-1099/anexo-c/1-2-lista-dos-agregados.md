@@ -18,13 +18,13 @@
 
 1.2.1.8. Entregas a produtores que têm nisso a sua atividade principal
 
-1.2.1.9. Fornecimentos a fábricas de coque
+1.2.1.9. Fornecimentos a fornos de coque
 
 1.2.1.10. Fornecimentos ao total da indústria
 
-1.2.1.11. Fornecimentos à indústria siderúrgica
+1.2.1.10.1 Fornecimentos à indústria siderúrgica
 
-1.2.1.12. Outros fornecimentos (serviços, agregados familiares, etc.). A quantidade de hulha fornecida aos setores não especificamente mencionados ou não pertencentes aos setores da transformação, energia, indústria ou transportes.
+1.2.1.11. Outros fornecimentos (serviços, agregados familiares, etc.).
 
 1.2.2. Os agregados seguintes devem ser declarados para a lenhite, turfa, xisto betuminoso e areias asfálticas:
 
@@ -46,14 +46,14 @@
 
 1.2.3.1. Produção
 
-1.2.3.3. Importações
+1.2.3.2. Importações
 
-1.2.3.4. Importações de fora da UE
+1.2.3.3. Importações de fora da UE
 
-1.2.3.5. Exportações
+1.2.3.4. Exportações
 
-1.2.3.6. Stocks iniciais totais no território nacional
+1.2.3.5. Stocks iniciais totais no território nacional
 
-1.2.3.7. Stocks finais totais no território nacional
+1.2.3.6. Stocks finais totais no território nacional
 
-1.2.3.8. Fornecimentos à indústria siderúrgica
+1.2.3.7. Fornecimentos à indústria siderúrgica

@@ -1,18 +1,18 @@
 #### 3.1. CARVÃO (combustíveis fósseis sólidos e gases manufaturados)
 
-A hulha é um agregado de produto igual à soma da antracite, carvão de coque e outra hulha betuminosa.
+A hulha engloba a antracite, carvão de coque e outra hulha betuminosa.
 
-Hulha de alta qualidade utilizada para aplicações industriais e domésticas. Tem, em geral, menos de 10% de matéria volátil e um conteúdo de carbono elevado (cerca de 90% de carbono fixo). O seu poder calorífico superior ultrapassa 24 000 kJ/kg, medido sem cinzas, mas com humidade.
+Hulha de alta qualidade utilizada para aplicações industriais e domésticas. Tem, em geral, menos de 10 % de matéria volátil e um conteúdo de carbono elevado (cerca de 90 % de carbono fixo). O seu poder calorífico superior ultrapassa 24 000 kJ/kg, medido sem cinzas, mas com humidade.
 
 Hulha betuminosa com uma qualidade que permite a produção de um coque (coque de forno de coque) suscetível de utilização em altos-fornos. O seu poder calorífico superior ultrapassa 24 000 kJ/kg, medido sem cinzas, mas com humidade.
 
-Hulha utilizada para a produção de vapor, incluindo toda a hulha betuminosa não classificada em carvão de coque nem em antracite. Caracteriza-se por um teor de matéria volátil mais elevado que o da antracite (mais de 10%) e um teor de carbono inferior (menos de 90% de carbono fixo). O seu poder calorífico superior ultrapassa 24 000 kJ/kg, medido sem cinzas, mas com humidade.
+Hulha utilizada para a produção de vapor, incluindo toda a hulha betuminosa não classificada em carvão de coque nem em antracite. Caracteriza-se por um teor de matéria volátil mais elevado que o da antracite (mais de 10 %) e um teor de carbono inferior (menos de 90 % de carbono fixo). O seu poder calorífico superior ultrapassa 24 000 kJ/kg, medido sem cinzas, mas com humidade.
 
-A linhite é um agregado de produto igual à soma de hulha sub-betuminosa e lenhite.
+A linhite engloba a hulha sub-betuminosa e lenhite.
 
-Refere-se à hulha não aglutinante com um poder calorífico superior entre 20 000 kJ/kg e 24 000 kJ/kg, com um teor de mais de 31% de matéria volátil para um produto seco sem matérias minerais.
+Refere-se à hulha não aglutinante com um poder calorífico superior entre 20 000 kJ/kg e 24 000 kJ/kg, com um teor de mais de 31 % de matéria volátil para um produto seco sem matérias minerais.
 
-Hulha não aglutinante com um poder calorífico superior de menos de 20 000 kJ/kg e mais de 31% de matéria volátil para um produto seco sem matérias minerais.
+Hulha não aglutinante com um poder calorífico superior de menos de 20 000 kJ/kg e mais de 31 % de matéria volátil para um produto seco sem matérias minerais.
 
 Combustível composto manufaturado a partir de finos de hulha com adição de um aglomerante. A quantidade de aglomerados de hulha produzida pode, assim, ser ligeiramente mais elevada que a quantidade efetiva de hulha consumida no processo de transformação.
 
@@ -30,7 +30,7 @@ Produto resultante da destilação destrutiva da hulha betuminosa. O alcatrão d
 
 Os BKB são um combustível composto manufaturado a partir da lenhite, sendo moldado na forma de briquetes sob pressão elevada, sem adição de um aglomerante, incluindo finos de lenhite secos e o pó.
 
-Os gases manufaturados são um agregado de produto igual à soma do gás produzido em fábricas de gás, do gás de forno de coque, do gás de alto-forno e de outros gases recuperados.
+Os gases manufaturados englobam o gás produzido em fábricas de gás, o gás de forno de coque, o gás de alto-forno e outros gases recuperados.
 
 Abrange todos os tipos de gases produzidos em instalações de serviços públicos ou em empresas privadas cuja atividade principal seja a produção, o transporte e a distribuição de gás. Inclui o gás produzido por carbonização (incluindo o gás produzido por fornos de coque e transferido para o gás produzido em fábricas de gás), por gaseificação total com ou sem enriquecimento com produtos petrolíferos (GPL, fuelóleo residual, etc.) e por reforma e simples mistura de gases e/ou ar, incluindo de mistura com gás natural, que serão distribuídos e consumidos através da rede de gás natural. A quantidade de gás resultante de transferências de outros gases de hulha para o gás produzido em fábricas de gás deve ser comunicada como a produção do gás produzido em fábricas de gás.
 
@@ -38,9 +38,9 @@ O gás de forno de coque é o gás obtido como subproduto da fabricação de coq
 
 O gás de alto-forno é produzido durante a combustão de coque em altos-fornos na indústria siderúrgica. É recuperado e utilizado como combustível em parte na fábrica e em parte em outros processos da indústria siderúrgica ou em centrais de produção de eletricidade equipadas para queimá-lo.
 
-Subproduto da produção de aço numa fornalha de oxigénio, recuperado à saída da fornalha. Os gases são igualmente conhecidos como gás de conversor, gás LD ou gás BOS. A quantidade de combustível deve ser declarada na base do poder calorífico superior. Inclui também gases manufaturados não especificados, não mencionados acima, como gases combustíveis de origem carbonada recuperados dos processos de manufaturação e químicos não definidos noutra secção.
+Subproduto da produção de aço numa fornalha de oxigénio, recuperado à saída da fornalha. Os gases são igualmente conhecidos como gás de conversor, gás LD ou gás BOS. A quantidade de combustível deve ser declarada na base do poder calorífico superior. Inclui também gases manufaturados não especificados, não mencionados supra, como gases combustíveis de origem carbonada recuperados dos processos de manufaturação e químicos não definidos noutra secção.
 
-A turfa é um sedimento macio, poroso ou comprimido, combustível, de origem vegetal, com teor de água elevado (até 90% no estado bruto), fácil de cortar, de cor castanha clara a escura. Inclui a turfa prensada e a turfa combustível. Não se inclui a turfa utilizada para fins não energéticos.
+A turfa é um sedimento macio, poroso ou comprimido, combustível, de origem vegetal, com teor de água elevado (até 90 % no estado bruto), fácil de cortar, de cor castanha clara a escura. Inclui a turfa prensada e a turfa combustível. Não se inclui a turfa utilizada para fins não energéticos.
 
 Produtos como os briquetes de turfa, derivados direta ou indiretamente da turfa prensada e da turfa combustível.
 

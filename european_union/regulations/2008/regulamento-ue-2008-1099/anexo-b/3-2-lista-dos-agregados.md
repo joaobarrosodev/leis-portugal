@@ -2,7 +2,7 @@
 
 Deve ser declarada a seguinte lista de agregados para o calor e a eletricidade, salvo especificação em contrário.
 
-Aos agregados relativos à eletricidade e ao calor deste capítulo aplicam-se as definições específicas seguintes:
+3.2.1. PRODUÇÃO DE ELETRICIDADE E DE CALOR
 
 — Produção bruta de eletricidade: soma da produção de energia elétrica por todos os grupos geradores em questão (incluindo a acumulação por bombagem) medida nos terminais de saída dos geradores principais.
 
@@ -11,8 +11,6 @@ Aos agregados relativos à eletricidade e ao calor deste capítulo aplicam-se as
 — Produção líquida de eletricidade: produção bruta de eletricidade menos a energia elétrica absorvida pelos equipamentos auxiliares de produção e as perdas nos transformadores dos geradores principais.
 
 — Produção líquida de calor: calor fornecido ao sistema de distribuição, determinado pela medição dos fluxos de saída e de entrada.
-
-Os agregados 3.2.1.1 a 3.2.1.11 devem ser declarados separadamente para os produtores que têm nisso a sua atividade principal e para os autoprodutores. Nestes dois tipos de centrais, tanto a produção bruta como a produção líquida de eletricidade e de calor devem ser declaradas separadamente para as centrais apenas de produção de eletricidade, para as unidades de PCCE e para as centrais apenas de produção de calor, sempre que aplicável. Para a eletricidade bruta produzida em unidades de PCCE, deve ser declarada a subcategoria em modo de PCCE integral. Para o calor líquido produzido em unidades de PCCE, deve ser declarado um elemento separado sobre o calor autoconsumido.
 
 3.2.1.1. Energia nuclear
 
@@ -36,7 +34,7 @@ Os agregados 3.2.1.1 a 3.2.1.11 devem ser declarados separadamente para os produ
 
 3.2.1.11. Outras fontes
 
-Para os agregados 3.2.2.1 e 3.2.2.2, as quantidades declaradas devem ser coerentes com os valores declarados para os agregados 3.2.1.1 a 3.2.1.11.
+3.2.2. ABASTECIMENTO
 
 3.2.2.1. Produção bruta total
 
@@ -58,7 +56,13 @@ Para os agregados 3.2.2.1 e 3.2.2.2, as quantidades declaradas devem ser coerent
 
 3.2.2.10. Consumo na produção de eletricidade (aplicável apenas para o calor)
 
-O consumo de energia final e o consumo de energia não final devem ser declarados separadamente para os agregados seguintes.
+3.2.2.11. Consumo na produção de hidrogénio (transformação)
+
+3.2.3. PERDAS NO TRANSPORTE
+
+3.2.4. PERDAS NA DISTRIBUIÇÃO
+
+3.2.5. CONSUMO DE ENERGIA FINAL - SETOR DOS TRANSPORTES
 
 3.2.5.1. Transporte ferroviário
 
@@ -66,9 +70,11 @@ O consumo de energia final e o consumo de energia não final devem ser declarado
 
 3.2.5.3. Transporte rodoviário
 
-3.2.5.4. Navegação interna
+3.2.5.4. Navegação doméstica
 
-3.2.5.5. Não especificado noutras posições — Transportes
+3.2.5.5. Não especificado – Transportes
+
+3.2.6. CONSUMO DE ENERGIA FINAL – OUTROS SETORES
 
 3.2.6.1. Serviços comerciais e públicos
 
@@ -80,9 +86,9 @@ O consumo de energia final e o consumo de energia não final devem ser declarado
 
 3.2.6.5. Pesca
 
-3.2.6.6. Não especificado noutras posições — Outro
+3.2.6.6. Não especificado – Outro
 
-Exclui os consumos próprios da central destinados à acumulação por bombagem, às bombas de calor e às caldeiras elétricas.
+3.2.7. SETOR DA ENERGIA
 
 3.2.7.1. Minas de carvão
 
@@ -104,15 +110,19 @@ Exclui os consumos próprios da central destinados à acumulação por bombagem,
 
 3.2.7.10. Instalações de liquefação de carvão
 
-3.2.7.11. Instalações de liquefação (GNL)/de regaseificação
+3.2.7.11. Instalações de liquefação (GNL)/de regaseificação (GNG)
 
 3.2.7.12. Instalações de gaseificação (biogás)
 
 3.2.7.13. Gás para líquidos
 
-3.2.7.14. Instalações de produção de carvão vegetal
+3.2.7.14. Produção de hidrogénio, liquefação e gaseificação de hidrogénio.
 
-3.2.7.15. Não especificado noutras posições — Energia
+3.2.7.16. Instalações de produção de carvão vegetal
+
+3.2.7.17. Não especificado – Energia
+
+3.2.8. SETOR DA INDÚSTRIA
 
 3.2.8.1. Ferro e aço
 
@@ -138,11 +148,11 @@ Exclui os consumos próprios da central destinados à acumulação por bombagem,
 
 3.2.8.12. Têxteis e couro
 
-3.2.8.13. Não especificado noutras posições — Indústria
+3.2.8.13. Não especificado – Indústria
 
-Devem ser comunicadas as importações e as exportações de eletricidade e de calor por país de origem e de destino, respetivamente. Ver explicação em 3.2.2.3. «Importações».
+3.2.9. IMPORTAÇÕES E EXPORTAÇÕES
 
-A produção líquida de energia elétrica e a produção líquida de calor dos autoprodutores devem ser declaradas separadamente para as centrais apenas de produção de eletricidade, para as centrais apenas de produção de calor e para as unidades de PCCE, nas seguintes centrais ou atividades:
+3.2.10. PRODUÇÃO LÍQUIDA DOS AUTOPRODUTORES
 
 3.2.10.1. Setor da energia: Minas de carvão
 
@@ -170,53 +180,55 @@ A produção líquida de energia elétrica e a produção líquida de calor dos 
 
 3.2.10.13. Setor da energia: Instalações de produção de carvão vegetal
 
-3.2.10.14. Setor da energia: Não especificado noutras posições — Energia
+3.2.10.14. Setor da energia: Produção, liquefação, gaseificação de hidrogénio.
 
-3.2.10.15. Setor da indústria: Ferro e aço
+3.2.10.15. Setor da energia: Não especificado – Energia
 
-3.2.10.16. Setor da indústria: Química e petroquímica
+3.2.10.16. Setor da indústria: Ferro e aço
 
-3.2.10.17. Setor da indústria: Metais não ferrosos
+3.2.10.17. Setor da indústria: Química e petroquímica
 
-3.2.10.18. Setor da indústria: Minerais não metálicos
+3.2.10.18. Setor da indústria: Metais não ferrosos
 
-3.2.10.19. Setor da indústria: Equipamento de transporte
+3.2.10.19. Setor da indústria: Minerais não metálicos
 
-3.2.10.20. Setor da indústria: Máquinas e aparelhos
+3.2.10.20. Setor da indústria: Equipamento de transporte
 
-3.2.10.21. Setor da indústria: Indústrias extrativas
+3.2.10.21. Setor da indústria: Máquinas e aparelhos
 
-3.2.10.22. Setor da indústria: Produtos alimentares, bebidas e tabaco
+3.2.10.22. Setor da indústria: Indústrias extrativas
 
-3.2.10.23. Setor da indústria: Pasta de papel, papel e indústria gráfica
+3.2.10.23. Setor da indústria: Produtos alimentares, bebidas e tabaco
 
-3.2.10.24. Setor da indústria: Madeira e produtos de madeira
+3.2.10.24. Setor da indústria: Pasta de papel, papel e indústria gráfica
 
-3.2.10.25. Setor da indústria: Construção
+3.2.10.25. Setor da indústria: Madeira e produtos de madeira
 
-3.2.10.26. Setor da indústria: Têxteis e couro
+3.2.10.26. Setor da indústria: Construção
 
-3.2.10.27. Setor da indústria: Não especificado noutras posições — Indústria
+3.2.10.27. Setor da indústria: Têxteis e couro
 
-3.2.10.28. Setor dos transportes: Transporte ferroviário
+3.2.10.28. Setor da indústria: Não especificado – Indústria
 
-3.2.10.29. Setor dos transportes: Transporte por condutas
+3.2.10.29. Setor dos transportes: Transporte ferroviário
 
-3.2.10.30. Setor dos transportes: Transporte rodoviário
+3.2.10.30. Setor dos transportes: Transporte por condutas
 
-3.2.10.31. Setor dos transportes: Não especificado noutras posições — Transportes
+3.2.10.31. Setor dos transportes: Transporte rodoviário
 
-3.2.10.32. Outros setores: Residencial
+3.2.10.32. Setor dos transportes: Não especificado – Transportes
 
-3.2.10.33. Outros setores: Serviços comerciais e públicos
+3.2.10.33. Outros setores: Residencial
 
-3.2.10.34. Outros setores: Agricultura/silvicultura
+3.2.10.34. Outros setores: Serviços comerciais e públicos
 
-3.2.10.35. Outros setores: Pesca
+3.2.10.35. Outros setores: Agricultura/silvicultura
 
-3.2.10.36. Outros setores: Não especificado noutras posições — Outro
+3.2.10.36. Outros setores: Pesca
 
-A produção líquida total de eletricidade e a parte que é autoconsumida (sem distinção entre produtor que tem nisso a sua atividade principal e autoprodutor) deve ser declarada separadamente para os setores residencial, serviços comerciais e públicos, energia, indústria e outros setores, para cada um dos seguintes grupos de combustíveis:
+3.2.10.37. Outros setores: Não especificado – Outro
+
+3.2.11. PRODUÇÃO LÍQUIDA DE ELETRICIDADE POR SETOR
 
 3.2.11.1. Energia solar fotovoltaica
 
@@ -228,7 +240,7 @@ A produção líquida total de eletricidade e a parte que é autoconsumida (sem 
 
 3.2.11.5. Outros (não renováveis)
 
-A eletricidade bruta produzida, o calor vendido e as quantidades de combustível utilizadas, incluindo a energia total correspondente dos combustíveis enumerados a seguir, devem ser declarados separadamente para os produtores que têm nisso a sua atividade principal e para os autoprodutores. Para estes dois tipos de produtores, a produção de eletricidade e de calor devem ser declaradas separadamente para as centrais apenas de produção de eletricidade, para as unidades de PCCE e para as centrais apenas de produção de calor, sempre que aplicável.
+3.2.12. PRODUÇÃO BRUTA DE ELETRICIDADE E DE CALOR A PARTIR DE COMBUSTÍVEIS LÍQUIDOS
 
 3.2.12.1. Antracite
 
@@ -274,7 +286,7 @@ A eletricidade bruta produzida, o calor vendido e as quantidades de combustível
 
 3.2.12.22. Nafta
 
-3.2.12.23. Querosene tipo jet fuel
+3.2.12.23. Querosene tipo *jet fuel*
 
 3.2.12.24. Outro querosene
 
@@ -300,13 +312,15 @@ A eletricidade bruta produzida, o calor vendido e as quantidades de combustível
 
 3.2.12.35. Biogases
 
-3.2.12.36. Biogasóleos
+3.2.12.36. Biodiesel
 
 3.2.12.37. Biogasolinas
 
 3.2.12.38. Outros biocombustíveis líquidos
 
-A capacidade deve ser declarada em 31 de dezembro do ano de referência relevante e para os combustíveis indicados a seguir. Inclui a capacidade elétrica tanto das centrais apenas de produção de eletricidade como das unidades de PCCE. A capacidade elétrica máxima líquida deve ser declarada tanto para os produtores que têm nisso a sua atividade principal como para os autoprodutores. É a soma das capacidades máximas líquidas de todas as centrais consideradas individualmente ao longo de um dado período de operação. Para efeitos da presente recolha, supõe-se que o equipamento tem um funcionamento contínuo: na prática, 15 horas ou mais por dia. A capacidade máxima líquida é a potência máxima, considerando unicamente a potência ativa, que pode ser fornecida no ponto de saída para a rede, de forma contínua, com todas as centrais em funcionamento.
+3.2.12.39. Hidrogénio
+
+3.2.13. CAPACIDADE ELÉTRICA MÁXIMA LÍQUIDA
 
 3.2.13.1. Energia nuclear
 
@@ -338,9 +352,11 @@ A capacidade deve ser declarada em 31 de dezembro do ano de referência relevant
 
 3.2.13.10.5. Tipo de geração: Outro
 
-3.2.13.11. Outras fontes
+3.2.13.11. Pilhas de combustível a hidrogénio
 
-A capacidade elétrica máxima líquida dos combustíveis líquidos tem de ser declarada tanto para os produtores que têm nisso a sua atividade principal como para os autoprodutores, e separadamente para cada tipo de central monocombustível ou multicombustível mencionada no quadro seguinte. Os sistemas multicombustíveis incluem apenas as unidades suscetíveis de queimar mais de um tipo de combustível de modo contínuo. As instalações com unidades separadas utilizando combustíveis diferentes devem ser divididas nas categorias monocombustíveis apropriadas. Devem ser acrescentadas indicações sobre o tipo de combustível utilizado como combustível primário e como combustível alternativo para todos os casos de centrais multicombustíveis.
+3.2.13.12. Outras fontes
+
+3.2.14. CAPACIDADE ELÉTRICA MÁXIMA LÍQUIDA DOS COMBUSTÍVEIS LÍQUIDOS
 
 3.2.14.1. Monocombustíveis (para todas as categorias de combustíveis primários)
 
@@ -352,11 +368,9 @@ A capacidade elétrica máxima líquida dos combustíveis líquidos tem de ser d
 
 3.2.14.5. Multicombustíveis, sólidos, líquidos e gás natural
 
-A capacidade recentemente instalada é a capacidade elétrica máxima líquida das unidades de produção que passam a estar operacionais no ano de referência. A capacidade desativada é a capacidade elétrica máxima líquida que deixa de estar operacional durante o ano de referência.
+3.2.15. CAPACIDADE ELÉTRICA RECENTEMENTE INSTALADA E CAPACIDADE ELÉTRICA DESATIVADA
 
-Para todos os combustíveis indicados em 3.2.13 e 3.2.14, a capacidade recentemente instalada e a capacidade desativada devem ser comunicadas para o ano de referência.
-
-A capacidade de armazenamento ou a capacidade de energia de uma bateria é a quantidade total de energia que a bateria pode armazenar. A potência nominal é a taxa de descarga máxima que a bateria pode atingir, a partir de um estado de carga completa. As informações indicadas a seguir devem ser declaradas para as baterias ligadas à rede e utilizadas como elemento de armazenamento/equilíbrio. Apenas as baterias com uma capacidade de armazenamento igual ou superior a 1 MWh e as trocas com a rede têm de ser declaradas.
+3.2.16. BATERIAS
 
 3.2.16.1. Capacidade de armazenamento das baterias
 

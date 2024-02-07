@@ -16,19 +16,21 @@ Quantidades de combustíveis cuja produção é abrangida por outras comunicaç�
 
 — Produtos provenientes de outras fontes: Energias renováveis
 
+— Produtos provenientes de outras fontes: Hidrogénio
+
 Salvo especificação em contrário, as «importações» referem-se à origem última (o país no qual o produto energético foi produzido) para utilização no país e as «exportações» ao último país de consumo do produto energético produzido. As quantidades são consideradas como importadas ou exportadas depois de cruzarem as fronteiras políticas do país, quer tenha ou não havido desalfandegamento.
 
 Se não for possível indicar qualquer origem ou destino, pode utilizar-se «Não especificado/Outro».
 
 Quantidades de combustíveis fornecidas a navios de todos os pavilhões envolvidos na navegação internacional. A navegação internacional pode ter lugar no mar, em lagos e vias navegáveis interiores, e em águas costeiras. Excluem-se:
 
-— o consumo de navios dedicados à navegação nacional. A distinção nacional/internacional deve ser determinada com base no porto de partida e no porto de chegada e não pelo pavilhão ou nacionalidade do navio;
+— o consumo de navios dedicados à navegação doméstica. A distinção doméstica/internacional deve ser determinada com base no porto de partida e no porto de chegada e não pelo pavilhão ou nacionalidade do navio;
 
 — o consumo de embarcações de pesca;
 
 — o consumo de forças militares.
 
-Quantidades de combustível fornecidas a aeronaves para a aviação internacional. A distinção interna/internacional deve ser determinada com base nos lugares de partida e aterragem e não pela nacionalidade da linha aérea. Exclui os combustíveis utilizados por linhas aéreas para os seus veículos rodoviários (a incluir em «Não especificado noutras posições – Transportes») e a utilização militar de carburantes para aviões (a incluir em «Não especificado noutras posições – Outro»).
+Quantidades de combustível fornecidas a aeronaves para a aviação internacional. A distinção doméstica/internacional deve ser determinada com base nos lugares de partida e aterragem e não pela nacionalidade da linha aérea. Exclui os combustíveis utilizados por linhas aéreas para os seus veículos rodoviários (a incluir em «Não especificado – Transportes») e a utilização militar de carburantes para aviões (a incluir em «Não especificado – Outro»).
 
 Diferença entre o nível de *stocks* inicial e o nível de *stocks* final para os *stocks* detidos no território nacional. Salvo especificação em contrário, um aumento dos *stocks* é apresentado como um número negativo e uma diminuição dos *stocks* é apresentada como um número positivo.
 
@@ -36,9 +38,9 @@ Todos os *stocks* no território nacional, incluindo os *stocks* detidos pelos p
 
 Petróleo (petróleo bruto e produtos petrolíferos) utilizado diretamente sem tratamento em refinarias de petróleo. Inclui o petróleo bruto queimado para a produção de eletricidade.
 
-Inclui as quantidades de petróleo bruto nacional ou importado (incluindo os condensados) e os LGN ([^3^](http://publications.europa.eu/resource/cellar/155aadc1-9f5a-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#E0003)) nacionais utilizados diretamente sem serem tratados numa refinaria de petróleo e as quantidades de retornos da indústria petroquímica que, embora não sendo combustíveis primários, sejam utilizados diretamente.
+Inclui as quantidades de petróleo bruto nacional ou importado (incluindo os condensados) e os LGN ([^3^](http://publications.europa.eu/resource/cellar/b49a7231-d598-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#E0003)) nacionais utilizados diretamente sem serem tratados numa refinaria de petróleo e as quantidades de retornos da indústria petroquímica que, embora não sendo combustíveis primários, sejam utilizados diretamente.
 
-Produção de produtos acabados numa refinaria ou instalação de mistura. Exclui as perdas nas refinarias, mas inclui o combustível das refinarias.
+Produção de produtos acabados numa refinaria ou instalação de mistura. Exclui as perdas nas refinarias, mas inclui o combustível consumido nas refinarias.
 
 Produtos acabados que passam uma segunda vez através da rede de comercialização, após terem sido entregues a consumidores finais (por exemplo, lubrificantes utilizados que são reprocessados). Estas quantidades devem ser distinguidas dos retornos petroquímicos.
 
@@ -48,4 +50,4 @@ Quantidades reclassificadas porque a sua especificação se alterou ou porque s�
 
 Produtos petrolíferos importados que são reclassificados como matérias-primas para transformação ulterior na refinaria, sem fornecimento a consumidores finais.
 
-Valor calculado, definido como a diferença entre o cálculo na perspetiva do abastecimento (abordagem descendente) e o cálculo na perspetiva do consumo (abordagem ascendente). Devem ser indicadas as razões para diferenças estatísticas significativas.
+Valor calculado, definido como a diferença entre o cálculo na perspetiva da disponibilidade (abordagem descendente) e o cálculo na perspetiva do consumo (abordagem ascendente). Os países declarantes devem indicar as razões para diferenças estatísticas significativas.

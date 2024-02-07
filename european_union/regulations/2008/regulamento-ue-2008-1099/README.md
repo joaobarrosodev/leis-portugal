@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-11-30 | M2 e mais 2 atos |
 | 2020-01-05 | REGULAMENTO (UE) 2019/2146 |
 | 2022-02-20 | REGULAMENTO (UE) 2022/132 |
+| 2024-02-07 | REGULAMENTO (UE) 2024/264 |
