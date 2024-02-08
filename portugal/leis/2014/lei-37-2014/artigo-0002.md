@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Chave Móvel Digital
 
-1 - A todo o cidadão é permitida a associação do seu número de identificação civil a um único número de telemóvel, podendo também associar o seu endereço de correio eletrónico.
+1 - A todo o cidadão é permitida a associação do seu número de identificação civil a um número de telemóvel e endereço de correio eletrónico de uso pessoal e a outro número de telemóvel e endereço de correio eletrónico para fins profissionais.
 
 2 - No caso de cidadão estrangeiro que não tenha número de identificação civil, a associação referida no número anterior é efetuada através do número de identificação fiscal constante dos títulos de residência ou de outros documentos previstos na Lei n.º 23/2007, de 4 de julho, dos cartões de residência concedidos nos termos da Lei n.º 37/2006, de 9 de agosto, ou do respetivo número de passaporte.
 
@@ -53,6 +53,8 @@ f) Solicitar, por videoconferência, nos termos a definir na portaria prevista n
 18 - Sem prejuízo do número seguinte, as imagens do rosto recolhidas em tempo real a que se refere a alínea e) do n.º 6, são eliminadas após a conclusão do procedimento de obtenção da CMD.
 
 19 - Para efeitos de desenvolvimento evolutivo da CMD, é permitido à AMA, I. P., mediante consentimento prévio do cidadão, a recolha da imagem da frente e do verso do cartão de cidadão disponibilizada para efeitos do procedimento de registo previsto na alínea e) do n.º 6 e o seu armazenamento e tratamento pelo período de 10 dias, garantindo que os dados armazenados são cifrados e não ficam associados ao cidadão, nos termos da política de retenção de dados da AMA, I. P.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 19-A/2024 - Diário da República n.º 27/2024, 2º Suplemento, Série I de 2024-02-07](https://diariodarepublica.pt/dr/detalhe/lei/19-a-2024-840716420), em vigor a partir de 2024-02-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 88/2021 - Diário da República n.º 213/2021, Série I de 2021-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2021-173732850), em vigor a partir de 2021-12-01
 

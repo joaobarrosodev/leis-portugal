@@ -18,6 +18,12 @@ d) Utilização das funcionalidades de identificação segura biométrica do dis
 
 5 - Pode ser associado um certificado digital à CMD, em moldes a definir por diploma próprio.
 
+6 - Pode ser disponibilizado aos cidadãos detentores de CMD mecanismo de autenticação em sistemas eletrónicos e sítios da Internet, nos termos previstos nos números anteriores, para efeitos do exercício de responsabilidades parentais ou representação de maior acompanhado.
+
+7 - Nos casos em que a disponibilização prevista no número anterior se faça para efeitos do exercício de responsabilidades parentais, o acesso ao mecanismo de autenticação deve ser assegurado a ambos os titulares de responsabilidade parental, nos termos a definir na portaria referida no n.º 14 do artigo anterior.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 19-A/2024 - Diário da República n.º 27/2024, 2º Suplemento, Série I de 2024-02-07](https://diariodarepublica.pt/dr/detalhe/lei/19-a-2024-840716420), em vigor a partir de 2024-02-08
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 88/2021 - Diário da República n.º 213/2021, Série I de 2021-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2021-173732850), em vigor a partir de 2021-12-01
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 32/2017 - Diário da República n.º 106/2017, Série I de 2017-06-01](https://diariodarepublica.pt/dr/detalhe/lei/32-2017-107114304), em vigor a partir de 2017-10-01
