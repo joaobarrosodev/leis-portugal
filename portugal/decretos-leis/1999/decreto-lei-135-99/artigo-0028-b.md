@@ -52,4 +52,6 @@ e) Todas as notificações e comunicações entre a entidade designada por despa
 
 12 - O disposto no presente artigo não prejudica a possibilidade de declarar a nulidade, anular ou revogar o ato resultante de deferimento tácito, nos termos da lei.
 
+> Nota: [Declaração de Retificação n.º 7-A/2023 - Diário da República n.º 42/2023, 2º Suplemento, Série I de 2023-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-a-2023-208013507) retifica a data de produção de efeitos do presente artigo, aditado pelo Decreto-Lei n.º 11/2023, de 10 de fevereiro, de 2023-03-01 para 2024-01-01.
+
 > Aditado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01

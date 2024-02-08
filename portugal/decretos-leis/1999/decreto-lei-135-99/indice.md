@@ -68,6 +68,8 @@
 
 [Artigo 27.º — Delegação e subdelegação de competências](artigo-0027.md)
 
+[Artigo 27.º-A — Sistema Informático para a Emissão de Pareceres](artigo-0027-a.md)
+
 [Artigo 28.º — Certificação multiuso](artigo-0028.md)
 
 [Artigo 28.º-A — Dispensa de apresentação de documentos](artigo-0028-a.md)
