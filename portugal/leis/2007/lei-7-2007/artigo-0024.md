@@ -8,15 +8,17 @@
 
 4 - O cidadão pode:
 
-a) Autorizar expressamente que os dados recolhidos sejam transmitidos a entidades que deles careçam, para efeitos do disposto no n.º 1 do artigo 28.º-A do Decreto-Lei n.º 135/99, de 22 de abril;
+a) Autorizar expressamente que os dados recolhidos sejam transmitidos a entidades que deles careçam para efeitos do disposto no n.º 1 do artigo 28.º-A do Decreto-Lei n.º 135/99, de 22 de abril, e nos n.os 2 e 3 do artigo 4.º-A da Lei n.º 37/2014, de 26 de junho;
 
 b) Solicitar a emissão dos documentos que careçam dos dados transmitidos para a emissão do cartão de cidadão;
 
-c) Autorizar expressamente a obtenção de documentos ou informação em posse de qualquer serviço e organismo da Administração Pública, para efeitos do disposto no n.º 1 do artigo 28.º-A do Decreto-Lei n.º 135/99, de 22 de abril.
+c) Autorizar expressamente a obtenção de documentos ou informação em posse de qualquer serviço e organismo da Administração Pública, para efeitos do disposto no n.º 1 do artigo 28.º-A do Decreto-Lei n.º 135/99, de 22 de abril, e nos n.os 2 e 3 do artigo 4.º-A da Lei n.º 37/2014, de 26 de junho.
 
 5 - A transmissão dos dados e a emissão dos documentos previstos no número anterior depende de protocolo celebrado entre as entidades públicas visadas, o IRN, I. P., e a AMA, I. P.
 
-6 - Os protocolos celebrados no âmbito do presente artigo são comunicados à Comissão Nacional de Proteção de Dados.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 19-A/2024 - Diário da República n.º 27/2024, 2º Suplemento, Série I de 2024-02-07](https://diariodarepublica.pt/dr/detalhe/lei/19-a-2024-840716420), em vigor a partir de 2024-02-08
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2021 - Diário da República n.º 161/2021, Série I de 2021-08-19](https://diariodarepublica.pt/dr/detalhe/lei/61-2021-169832468), em vigor a partir de 2021-09-18
 

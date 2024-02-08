@@ -16,7 +16,7 @@ a) Os mecanismos técnicos de acesso e leitura dos dados constantes de circuito 
 
 b) O prazo de validade, referido no artigo 19.º;
 
-c) Os casos e termos de apresentação por via eletrónica dos pedidos relativos ao cartão de cidadão referidos no n.º 3 do artigo 20.º;
+c) Os casos e termos de submissão à distância dos pedidos relativos ao cartão de cidadão referidos no n.º 3 do artigo 20.º;
 
 d) Os casos e termos da recolha e a verificação de dados relativos à imagem facial e às impressões digitais realizadas de forma automatizada com recurso a sistema biométrico de comparação das imagens do rosto, recolhidas eletronicamente em tempo real, com a imagem facial constante do sistema de informação responsável pelo sistema de ciclo de vida do cartão de cidadão, referidas no n.º 4 do artigo 25.º;
 
@@ -39,6 +39,8 @@ a) O montante das taxas previstas no n.º 1 do artigo 34.º;
 b) As taxas devidas pela emissão do cartão de cidadão provisório e as situações de redução, isenção e gratuitidade, previstas no n.º 9 do artigo 61.º-A.
 
 5 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 19-A/2024 - Diário da República n.º 27/2024, 2º Suplemento, Série I de 2024-02-07](https://diariodarepublica.pt/dr/detalhe/lei/19-a-2024-840716420), em vigor a partir de 2024-02-08
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2021 - Diário da República n.º 161/2021, Série I de 2021-08-19](https://diariodarepublica.pt/dr/detalhe/lei/61-2021-169832468), em vigor a partir de 2021-09-18
 

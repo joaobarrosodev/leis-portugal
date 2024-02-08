@@ -34,6 +34,8 @@
 
 [Artigo 13.º — Morada](artigo-0013.md)
 
+[Artigo 13.º-A — Indicação de morada pelos cidadãos nacionais sem endereço postal físico](artigo-0013-a.md)
+
 [Artigo 14.º — Impressões digitais](artigo-0014.md)
 
 [Artigo 15.º — Indicações eventuais](artigo-0015.md)

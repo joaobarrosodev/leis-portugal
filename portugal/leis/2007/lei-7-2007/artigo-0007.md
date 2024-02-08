@@ -46,6 +46,10 @@ e) Número de versão do cartão de cidadão;
 
 f) Tratado de Porto Seguro de 22 de Abril de 2000, se for emitido nos termos previstos no n.º 2 do artigo 3.º
 
+g) Código de país, composto por duas letras, de acordo com o n.º 4 do artigo 3.º do Regulamento (UE) 2019/1157, do Parlamento Europeu e do Conselho, de 20 de junho de 2019;
+
+h) Número de acesso ao cartão.
+
 5 - A zona específica destinada a leitura óptica do cartão de cidadão contém os seguintes elementos e menções:
 
 a) Apelidos;
@@ -65,6 +69,8 @@ g) Tipo de documento;
 h) Número de documento;
 
 i) Data de validade.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 19-A/2024 - Diário da República n.º 27/2024, 2º Suplemento, Série I de 2024-02-07](https://diariodarepublica.pt/dr/detalhe/lei/19-a-2024-840716420), em vigor a partir de 2024-02-08
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2017 - Diário da República n.º 106/2017, Série I de 2017-06-01](https://diariodarepublica.pt/dr/detalhe/lei/32-2017-107114304), em vigor a partir de 2017-10-01
 

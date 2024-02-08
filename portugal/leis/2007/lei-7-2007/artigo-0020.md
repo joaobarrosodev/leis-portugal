@@ -18,7 +18,7 @@ b) Os serviços de registo designados por despacho do presidente do conselho dir
 
 c) Outros serviços da Administração Pública, nomeadamente as lojas do cidadão ou serviços equivalentes, mediante protocolo celebrado com a DGRN.
 
-3 - Os pedidos relativos ao cartão de cidadão podem ainda ser apresentados por via eletrónica, designadamente no portal ePortugal, nos casos e nos termos definidos por portaria dos membros do Governo responsáveis pelas áreas da justiça e da modernização administrativa.
+3 - Os pedidos relativos ao cartão de cidadão podem ainda ser submetidos e tramitados à distância através de outros canais de atendimento disponibilizados pelo IRN, I. P., ou pela AMA, I. P., tais como o portal único de serviços públicos, postos de atendimento automático, telefone, videochamada ou aplicação móvel, nos casos e nos termos definidos por portaria dos membros do Governo responsáveis pelas áreas da modernização administrativa e da justiça.
 
 4 - O IRN, I. P., assegura um serviço de receção e entrega móvel, que se desloca ao local onde se encontra o interessado, nos casos de justificada dificuldade de deslocação deste ao serviço fixo de receção ou entrega.
 
@@ -29,6 +29,8 @@ c) Outros serviços da Administração Pública, nomeadamente as lojas do cidad�
 7 - No estrangeiro, funcionam como serviços de receção dos pedidos de emissão, renovação e cancelamento do cartão de cidadão e de alteração de morada e como serviços de entrega do cartão de cidadão os postos e secções consulares designados por despacho do membro do Governo responsável pela área dos negócios estrangeiros.
 
 8 - As operações associadas à emissão e à entrega do cartão de cidadão provisório previsto no artigo 61.º-A, requerido no estrangeiro por nacionais portugueses, cabem ao Centro Emissor para a Rede Consular da Direção-Geral dos Assuntos Consulares e das Comunidades Portuguesas e aos postos e secções consulares, designados por despacho dos membros do Governo responsáveis pelas áreas da justiça e dos negócios estrangeiros.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 19-A/2024 - Diário da República n.º 27/2024, 2º Suplemento, Série I de 2024-02-07](https://diariodarepublica.pt/dr/detalhe/lei/19-a-2024-840716420), em vigor a partir de 2024-02-08
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2021 - Diário da República n.º 161/2021, Série I de 2021-08-19](https://diariodarepublica.pt/dr/detalhe/lei/61-2021-169832468), em vigor a partir de 2021-09-18
 
