@@ -74,11 +74,7 @@ n) 2037 - 175 436,10 EUR;
 
 o) 2038 - 175 436,10 EUR.
 
-6 - O montante fixado no número anterior para cada ano económico pode ser acrescido do saldo apurado no ano antecedente.
-
-7 - Os encargos financeiros decorrentes da presente portaria são satisfeitos pelas verbas adequadas inscritas e a inscrever no orçamento do IFAP, I. P.
-
-8 - A Autoridade de Gestão assegura o acompanhamento da execução das linhas de crédito previstas ao abrigo do Instrumento Financeiro (IF), com reporte ao Organismo de Certificação, garantindo que:
+6 - A Autoridade de Gestão assegura o acompanhamento da execução das linhas de crédito previstas ao abrigo do Instrumento Financeiro (IF), com reporte ao Organismo de Certificação, garantindo que:
 
 a) A execução do IF alcança anualmente o efeito de alavancagem previsto;
 
@@ -86,4 +82,8 @@ b) O valor global alocado ao instrumento financeiro e ainda não utilizado se ma
 
 c) As comissões de gestão não ultrapassam o limite máximo definido no Acordo de Financiamento durante o período de elegibilidade em função dos valores estimados das contribuições do Estado Membro.
 
+7 - Os encargos financeiros decorrentes da presente portaria são satisfeitos pelas verbas adequadas inscritas e a inscrever no orçamento do IFAP, I. P.
+
 8 - A presente portaria produz efeitos a partir da data da sua aprovação.
+
+> Alterado pelo/a [Portaria n.º 41/2024 - Diário da República n.º 27/2024, Série I de 2024-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/41-2024-840584995), em vigor a partir de 2024-02-08, produz efeitos a partir de 2024-01-01
