@@ -12,8 +12,6 @@
 
 [Artigo 5.º — Destinatários](artigo-0005.md)
 
-## Notas
+## ANEXO
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/c7d97c7b-1a22-11e9-8d04-01aa75ed71a1.0018.03/DOC_1#ntc1-L_2019015PT.01001801-E0001) [JO L 256 de 13.9.1991, p. 51](http://publications.europa.eu/resource/oj/JOL_1991_256_R_TOC).
-
-> [(^2^)](http://publications.europa.eu/resource/cellar/c7d97c7b-1a22-11e9-8d04-01aa75ed71a1.0018.03/DOC_1#ntc2-L_2019015PT.01001801-E0002) [JO C 369 de 17.12.2011, p. 14](http://publications.europa.eu/resource/oj/JOC_2011_369_R_TOC).
+[Especificações técnicas para marcação de armas de fogo e seus componentes essenciais](anexo/especificacoes-tecnicas-para-marcacao-de-armas-de-fogo-e-seu.md)

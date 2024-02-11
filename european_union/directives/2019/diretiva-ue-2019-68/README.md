@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-01-17 | Diretiva de Execução (UE) 2019/68 da Comissão, de 16 de janeiro de 2019 |
+| 2024-02-11 | DIRETIVA DE EXECUÇÃO (UE) 2024/325 |
