@@ -2,7 +2,7 @@
 
 1.
 
-Relativamente a qualquer pessoa relevante envolvida em atividades que possam dar origem a um conflito de interesses, ou que tenha acesso a informação privilegiada na aceção do artigo 1.º, n.º 1, da Diretiva 2003/6/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao abuso de informação privilegiada e à manipulação de mercado (abuso de mercado) ([^3^](http://publications.europa.eu/resource/cellar/54b76ddc-073d-11ed-acce-01aa75ed71a1.0020.02/DOC_1#E0003)), ou a outras informações confidenciais relativas a um FIA ou a transações que envolvem ou são efetuadas em nome de um FIA, os GFIA devem estabelecer, aplicar e manter mecanismos adequados para evitar que essas pessoas relevantes:
+Relativamente a qualquer pessoa relevante envolvida em atividades que possam dar origem a um conflito de interesses, ou que tenha acesso a informação privilegiada na aceção do artigo 1.º, n.º 1, da Diretiva 2003/6/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao abuso de informação privilegiada e à manipulação de mercado (abuso de mercado) ([^3^](http://publications.europa.eu/resource/cellar/454c172c-d011-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0003)), ou a outras informações confidenciais relativas a um FIA ou a transações que envolvem ou são efetuadas em nome de um FIA, os GFIA devem estabelecer, aplicar e manter mecanismos adequados para evitar que essas pessoas relevantes:
 
 a) Realizem uma transação pessoal em instrumentos financeiros ou outros ativos que preencha um dos seguintes critérios:
 

@@ -18,6 +18,6 @@ c) Uma pessoa singular ou coletiva que esteja diretamente envolvida na prestaç�
 
 5) «Mecanismo especial», um mecanismo que surge como consequência direta da natureza ilíquida dos ativos de um FIA, com impacto nos direitos específicos de resgate dos investidores em relação a um tipo de ações ou unidades de participação do FIA e que consiste num mecanismo adaptado a partir de ou separado dos direitos gerais de resgate dos investidores;
 
-6) «Risco de sustentabilidade», um risco em matéria de sustentabilidade na aceção do artigo 2.º, ponto 22, do Regulamento (UE) 2019/2088 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/54b76ddc-073d-11ed-acce-01aa75ed71a1.0020.02/DOC_1#E0001));
+6) «Risco de sustentabilidade», um risco em matéria de sustentabilidade na aceção do artigo 2.º, ponto 22, do Regulamento (UE) 2019/2088 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/454c172c-d011-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0001));
 
 7) «Fatores de sustentabilidade», fatores de sustentabilidade na aceção do artigo 2.º, ponto 24, do Regulamento (UE) 2019/2088.

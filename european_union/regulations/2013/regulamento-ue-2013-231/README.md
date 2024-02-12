@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2013-03-22 | Regulamento Delegado (UE) n. ° 231/2013 da Comissão, de 19 de Dezembro de 2012 |
 | 2022-08-01 | REGULAMENTO DELEGADO (UE) 2018/1618 e mais 1 ato |
+| 2024-02-12 | M3 |

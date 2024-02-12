@@ -400,10 +400,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/54b76ddc-073d-11ed-acce-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2019/2088 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo à divulgação de informações relacionadas com a sustentabilidade no setor dos serviços financeiros (JO L 317 de 9.12.2019, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/454c172c-d011-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) 2019/2088 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo à divulgação de informações relacionadas com a sustentabilidade no setor dos serviços financeiros (JO L 317 de 9.12.2019, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/54b76ddc-073d-11ed-acce-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Comité das Autoridades Europeias de Supervisão Bancária, Orientações relativas ao artigo 122.º-A da Diretiva Requisitos de Fundos Próprios, de 31 de dezembro de 2010, http://www.eba.europa.eu/cebs/media/Publications/Standards%20and%20Guidelines/2010/Application%20of%20Art.%20122a%20of%20the%20CRD/Guidelines.pdf
+> ([^2^](http://publications.europa.eu/resource/cellar/454c172c-d011-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Comité das Autoridades Europeias de Supervisão Bancária, Orientações relativas ao artigo 122.º-A da Diretiva Requisitos de Fundos Próprios, de 31 de dezembro de 2010, http://www.eba.europa.eu/cebs/media/Publications/Standards%20and%20Guidelines/2010/Application%20of%20Art.%20122a%20of%20the%20CRD/Guidelines.pdf
 
-> ([^3^](http://publications.europa.eu/resource/cellar/54b76ddc-073d-11ed-acce-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 96 de 12.4.2003, p. 16.
+> ([^3^](http://publications.europa.eu/resource/cellar/454c172c-d011-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 96 de 12.4.2003, p. 16.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/54b76ddc-073d-11ed-acce-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 79 de 20.3.2007, p. 11.
+> ([^4^](http://publications.europa.eu/resource/cellar/454c172c-d011-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 79 de 20.3.2007, p. 11.

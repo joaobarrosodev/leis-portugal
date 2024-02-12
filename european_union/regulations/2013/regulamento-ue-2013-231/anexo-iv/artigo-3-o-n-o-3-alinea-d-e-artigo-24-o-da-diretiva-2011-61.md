@@ -7,7 +7,7 @@
 | 3 | **Valores dos ativos sob gestão para todos os FIA geridos, calculados nos termos do artigo 2.º** | **Na moeda de base (se for a mesma para todos os FIA)** | **Em EUR** |  |  |  |
 |  | Indicar a designação oficial, a localização e a jurisdição dos mercados |  |  |  |  |  |
 
-| Designação do FIA | Código de identificação do fundo | Data de início | Tipo de FIA (Fundo especulativo (*hedge fund*), fundo de capitais de investimento, fundo imobiliário, fundo de fundos, outros [(^*1^)](http://publications.europa.eu/resource/cellar/54b76ddc-073d-11ed-acce-01aa75ed71a1.0020.02/DOC_1#E0005)) | Valor líquido dos ativos (VLA) | FIA da UE: Sim/Não |
+| Designação do FIA | Código de identificação do fundo | Data de início | Tipo de FIA (Fundo especulativo (*hedge fund*), fundo de capitais de investimento, fundo imobiliário, fundo de fundos, outros [(^*1^)](http://publications.europa.eu/resource/cellar/454c172c-d011-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0005)) | Valor líquido dos ativos (VLA) | FIA da UE: Sim/Não |
 | --- | --- | --- | --- | --- | --- |
 | (^*1^) Se outros, queira indicar a estratégia que melhor descreve o tipo de FIA. |  |  |  |  |  |
 
