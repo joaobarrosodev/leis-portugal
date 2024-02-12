@@ -2,7 +2,7 @@
 
 1.
 
-Sem prejuízo do disposto na Directiva 2000/13/CE e na Directiva n.º 89/396/CEE, do Conselho de 14 de Junho de 1989, relativa às menções ou marcas que permitem identificar o lote ao qual pertence um género alimentício ([^5^](http://publications.europa.eu/resource/cellar/96f71a4d-82fc-11ee-99ba-01aa75ed71a1.0022.02/DOC_1#E0005)), e no Regulamento (CE) n.º 1829/2003, os aditivos alimentares comercializados separadamente ou misturados com outros aditivos e/ou com outros ingredientes alimentares destinados à venda ao consumidor final só podem ser comercializados se as suas embalagens contiverem as seguintes informações:
+Sem prejuízo do disposto na Directiva 2000/13/CE e na Directiva n.º 89/396/CEE, do Conselho de 14 de Junho de 1989, relativa às menções ou marcas que permitem identificar o lote ao qual pertence um género alimentício ([^5^](http://publications.europa.eu/resource/cellar/2e15ccef-f6b8-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0005)), e no Regulamento (CE) n.º 1829/2003, os aditivos alimentares comercializados separadamente ou misturados com outros aditivos e/ou com outros ingredientes alimentares destinados à venda ao consumidor final só podem ser comercializados se as suas embalagens contiverem as seguintes informações:
 
 a) O nome e o número E estabelecidos no presente regulamento para cada aditivo alimentar ou uma denominação de venda que inclua o nome e o número E de cada aditivo alimentar;
 
