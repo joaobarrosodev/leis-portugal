@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2024-02-07 | Lei n.º 19-A/2024 |
+| 2024-02-13 | Decreto-Lei n.º 20-A/2024 |
