@@ -20,7 +20,7 @@ h) Quem desempenhe ou participe no desempenho de funções públicas em associa�
 
 2 - Ao funcionário são equiparados os membros de órgão de gestão ou administração ou órgão fiscal e os trabalhadores de empresas públicas, nacionalizadas, de capitais públicos ou com participação maioritária de capital público e ainda de empresas concessionárias de serviços públicos, sendo que no caso das empresas com participação igual ou minoritária de capitais públicos, são equiparados a funcionários os titulares de órgão de gestão ou administração designados pelo Estado ou por outro ente público.
 
-3 - São ainda equiparados ao funcionário, para efeitos do disposto nos artigos 335.º e 372.º a 374.º:
+3 - São ainda equiparados ao funcionário, para efeitos do disposto nos artigos 335.º e 372.º a 375.º:
 
 a) Os magistrados, funcionários, agentes e equiparados de organizações de direito internacional público, independentemente da nacionalidade e residência;
 
@@ -35,6 +35,8 @@ e) Todos os que exerçam funções no âmbito de procedimentos de resolução ex
 f) Os jurados e árbitros nacionais de outros Estados.
 
 4 - A equiparação a funcionário, para efeito da lei penal, de quem desempenhe funções políticas é regulada por lei especial.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2024 - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2024-836604893), em vigor a partir de 2024-02-14
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 

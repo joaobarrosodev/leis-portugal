@@ -20,7 +20,7 @@ h) Tráfico de pessoas, auxílio à imigração ilegal ou tráfico de órgãos o
 
 i) Danos contra a natureza, poluição, atividades perigosas para o ambiente, ou perigo relativo a animais ou vegetais;
 
-j) Fraude fiscal ou fraude contra a segurança social;
+j) Contrabando, contrabando de circulação, contrabando de mercadorias de circulação condicionada em embarcações, fraude fiscal ou fraude contra a segurança social;
 
 k) Tráfico de influência, recebimento indevido de vantagem, corrupção, peculato, participação económica em negócio, administração danosa em unidade económica do setor público, fraude na obtenção ou desvio de subsídio, subvenção ou crédito, ou corrupção com prejuízo do comércio internacional ou no setor privado;
 
@@ -49,6 +49,8 @@ m) Violação do exclusivo da patente, do modelo de utilidade ou da topografia d
 11 - A pena pode ser especialmente atenuada se o agente auxiliar concretamente na recolha das provas decisivas para a identificação ou a captura dos responsáveis pela prática dos factos ilícitos típicos de onde provêm as vantagens.
 
 12 - A pena aplicada nos termos dos números anteriores não pode ser superior ao limite máximo da pena mais elevada de entre as previstas para os factos ilícitos típicos de onde provêm as vantagens.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2024 - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2024-836604893), em vigor a partir de 2024-02-14
 
 > Alterado pelo/a Artigo 8.º do/a [Lei n.º 2/2023 - Diário da República n.º 11/2023, Série I de 2023-01-16](https://diariodarepublica.pt/dr/detalhe/lei/2-2023-206158533), em vigor a partir de 2023-02-15
 

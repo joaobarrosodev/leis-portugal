@@ -538,6 +538,8 @@
 
 [Artigo 176.º-B — Organização de viagens para fins de turismo sexual com menores](codigo-penal/artigo-0176-b.md)
 
+[Artigo 176.º-C — Atos contrários à orientação sexual, identidade ou expressão de género](codigo-penal/artigo-0176-c.md)
+
 #### Secção III — Disposições comuns
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 101/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/101-2019-124500715), em vigor a partir de 2019-10-01
