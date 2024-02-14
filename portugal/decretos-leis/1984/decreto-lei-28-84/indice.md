@@ -88,6 +88,8 @@
 
 [Artigo 37.º — (Desvio de subvenção, subsídio ou crédito bonificado)](artigo-0037.md)
 
+[Artigo 37.º-A — Utilização indevida de receitas da União Europeia](artigo-0037-a.md)
+
 [Artigo 38.º — (Fraude na obtenção de crédito)](artigo-0038.md)
 
 [Artigo 39.º — (Restituição de quantias)](artigo-0039.md)
@@ -171,6 +173,8 @@
 [Artigo 71.º — (Recomendação de preços não permitidos)](artigo-0071.md)
 
 [Artigo 72.º — (Violação da confiança em matéria de saldos e práticas semelhantes)](artigo-0072.md)
+
+[Artigo 72.º-A — Utilização indevida de receitas da União Europeia de menor montante](artigo-0072-a.md)
 
 #### Secção III — Do processo
 

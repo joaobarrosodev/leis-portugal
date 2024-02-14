@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-04-25 | Decreto-Lei n.º 70/2007 |
 | 2008-04-26 | Lei n.º 20/2008 |
 | 2021-07-28 | Decreto-Lei n.º 9/2021 |
+| 2024-02-14 | Lei n.º 4/2024 |
