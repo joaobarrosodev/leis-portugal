@@ -36,8 +36,10 @@ o) Assegurar as condições técnicas de apoio aos serviços de saúde pública 
 
 3 - No desenvolvimento da sua missão, a DRS prossegue ainda as seguintes atribuições, a nível regional, para além das que lhe sejam conferidas por legislação própria:
 
-a) Apoiar o Diretor Regional da Saúde no exercício das competências de Autoridade de Saúde Regional, nos termos previstos na lei;
+a) Revogada;
 
 b) Colaborar com o Serviço Regional de Proteção Civil, IP-RAM, no âmbito do planeamento e da resposta a emergências de saúde pública e outros eventos e catástrofes, nos termos da lei.
 
 4 - Para efeitos do disposto no presente artigo, os serviços e os organismos da Secretaria Regional de Saúde e Proteção Civil, bem como os serviços e estabelecimentos prestadores de cuidados de saúde, ainda que não integrados no Serviço Regional de Saúde, devem prestar à DRS toda a colaboração necessária.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 12/2024/M - Diário da República n.º 32/2024, Série I de 2024-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2024-848804213), em vigor a partir de 2024-02-15, produz efeitos a partir de 2023-10-17
