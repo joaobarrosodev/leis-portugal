@@ -25,3 +25,5 @@ h) Exercer as demais funções que lhe forem cometidas e ou delegadas pelo Secre
 4 - O GSRA é coordenado e dirigido pelo chefe do Gabinete, que representa o Secretário Regional, exceto nos atos de caráter pessoal, e que exerce ainda as competências delegadas por despacho do Secretário Regional.
 
 5 - Nas suas ausências e impedimentos, o chefe do Gabinete é substituído pelo adjunto ou membro do Gabinete para o efeito designado pelo Secretário Regional.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto Regulamentar Regional n.º 9/2024/M - Diário da República n.º 32/2024, Série I de 2024-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2024-848804210), em vigor a partir de 2024-02-15
