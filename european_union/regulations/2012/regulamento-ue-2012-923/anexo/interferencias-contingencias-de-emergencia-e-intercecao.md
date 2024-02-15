@@ -96,7 +96,7 @@ i) quando uma previsão meteorológica prevê turbulência severa no espaço aé
 
 ii) em caso de suspensão das operações RVSM, o ACC em causa deve coordenar com os ACC adjacentes no que respeita aos níveis de voo adequados para a transferência de tráfego, salvo se tiver sido estabelecido um sistema de atribuição de níveis de voo de contingência por carta de acordo. O ACC que suspende as operações RVSM deve também coordenar com os ACC adjacentes no que respeita às capacidades dos setores aplicáveis, conforme adequado.
 
-a) Durante o voo, deve ser usado o ACAS II, exceto se previsto na lista de equipamento mínimo estabelecida no Regulamento (UE) n.º 965/2012 da Comissão [(4)](http://publications.europa.eu/resource/cellar/5a0234c8-6cf7-11ee-9220-01aa75ed71a1.0023.02/DOC_1#E0007) num modo que permita dar indicações RA para a tripulação de voo caso seja detetada uma proximidade indevida de outra aeronave. A presente disposição não se aplica se for inibido o modo de indicação de RA [usando apenas a indicação de aviso de tráfego (TA) ou equivalente] devido a um procedimento anormal ou a condições que limitem o desempenho.
+a) Durante o voo, deve ser usado o ACAS II, exceto se previsto na lista de equipamento mínimo estabelecida no Regulamento (UE) n.º 965/2012 da Comissão [(4)](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0007) num modo que permita dar indicações RA para a tripulação de voo caso seja detetada uma proximidade indevida de outra aeronave. A presente disposição não se aplica se for inibido o modo de indicação de RA [usando apenas a indicação de aviso de tráfego (TA) ou equivalente] devido a um procedimento anormal ou a condições que limitem o desempenho.
 
 b) Em caso de ACAS RA, os pilotos devem:
 
@@ -158,8 +158,8 @@ e) Durante a interceção, se for estabelecido o contacto rádio mas não for po
 
 | Expressões a utilizar pela aeronave intercetora | Expressões a utilizar pela aeronave intercetada |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
-| Expressão | Pronúncia [(^1^)](http://publications.europa.eu/resource/cellar/5a0234c8-6cf7-11ee-9220-01aa75ed71a1.0023.02/DOC_1#E0009) | Significado | Expressão | Pronúncia [(^1^)](http://publications.europa.eu/resource/cellar/5a0234c8-6cf7-11ee-9220-01aa75ed71a1.0023.02/DOC_1#E0009) | Significado |
-| CALL SIGN | KOL SA-IN | Qual é o seu indicativo de chamada? | CALL SIGN (indicativo) [(^2^)](http://publications.europa.eu/resource/cellar/5a0234c8-6cf7-11ee-9220-01aa75ed71a1.0023.02/DOC_1#E0010) | KOL SA-IN (indicativo) | O meu indicativo de chamada é (indicativo): |
+| Expressão | Pronúncia [(^1^)](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0009) | Significado | Expressão | Pronúncia [(^1^)](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0009) | Significado |
+| CALL SIGN | KOL SA-IN | Qual é o seu indicativo de chamada? | CALL SIGN (indicativo) [(^2^)](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0010) | KOL SA-IN (indicativo) | O meu indicativo de chamada é (indicativo): |
 | FOLLOW | FOL-LO | Siga-me. | WILCO | VILL-KO | [**►M2**](http://publications.europa.eu/resource/celex/32016R1185) Mensagem bem recebida. Instrução vai ser cumprida**◄** |
 | DESCEND | DEE-SEND | Desça para aterragem. | [**►M2**](http://publications.europa.eu/resource/celex/32016R1185) —**◄** |  |  |
 |  |  |  | CAN NOT | KANN NOTT | A ordem não pode ser cumprida. |
@@ -167,7 +167,7 @@ e) Durante a interceção, se for estabelecido o contacto rádio mas não for po
 |  |  |  | AM LOST | AM LOSST | Posição desconhecida. |
 | PROCEED | PRO-SEED | Pode continuar o voo. |  |  |  |
 |  |  |  | MAYDAY | MAYDAY | Socorro. |
-|  |  |  | HIJACK [(^3^)](http://publications.europa.eu/resource/cellar/5a0234c8-6cf7-11ee-9220-01aa75ed71a1.0023.02/DOC_1#E0011) | HI-JACK | Fui objeto de interferência ilícita. |
+|  |  |  | HIJACK [(^3^)](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0011) | HI-JACK | Fui objeto de interferência ilícita. |
 |  |  |  | LAND (nome do local) | LAAND (nome do local) | Peço autorização para aterrar em (nome do local). |
 |  |  |  | DESCEND | DEE-SEND | Peço autorização para descer. |
 | (^1^) Na segunda coluna, as sílabas tónicas acentuadas aparecem a sublinhado. (^2^) O indicativo de chamada é o utilizado nas comunicações radiotelefónicas com os órgãos dos serviços de tráfego aéreo e correspondente à identificação da aeronave constante do plano de voo. (^3^) Dependendo das circunstâncias, nem sempre será possível ou conveniente usar a expressão «HIJACK» (interferência ilícita). |  |  |  |  |  |

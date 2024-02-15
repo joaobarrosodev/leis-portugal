@@ -130,7 +130,7 @@ b) Sem prejuízo do disposto na alínea e), de noite:
 
 1) Todas as aeronaves na área de movimento de um aeródromo devem levar as luzes de navegação acesas, de modo a indicar a um observador a trajetória relativa da aeronave, não devendo ostentar quaisquer outras luzes que possam confundir-se com as primeiras;
 
-2) A menos que se encontrem imobilizadas e devidamente sinalizadas por outros meios, todas as aeronaves na área de movimento de um aeródromo devem, na medida do possível, ostentar luzes de sinalização nas extremidades da sua estrutura;
+2) A menos que se encontrem imobilizadas e devidamente sinalizadas por outros meios, todas as aeronaves na área de movimento de um aeródromo devem, tanto quanto seja praticável, ostentar luzes de sinalização nas extremidades da sua estrutura;
 
 3) Todas as aeronaves a rolar ou a ser rebocadas na área de movimento de um aeródromo devem ostentar luzes de sinalização de presença; e
 

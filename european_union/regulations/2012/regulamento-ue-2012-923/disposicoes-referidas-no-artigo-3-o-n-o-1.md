@@ -1,6 +1,6 @@
 ### «Disposições referidas no artigo 3.º, n.º 1,
 
-1. Secção 4 do Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/5a0234c8-6cf7-11ee-9220-01aa75ed71a1.0023.02/DOC_1#E0002))
+1. Secção 4 do Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0002))
 
 3.
 

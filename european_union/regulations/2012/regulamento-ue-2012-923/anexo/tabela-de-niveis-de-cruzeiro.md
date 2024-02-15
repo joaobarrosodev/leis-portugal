@@ -2,7 +2,7 @@
 
 1.1. Os níveis de cruzeiro a observar são os seguintes:
 
-| ROTA [(^*1^)](http://publications.europa.eu/resource/cellar/5a0234c8-6cf7-11ee-9220-01aa75ed71a1.0023.02/DOC_1#E0017) |  |  |  |  |  |  |  |  |  |  |  |
+| ROTA [(^*1^)](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0017) |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | De 000 graus a 179 graus | De 180 graus a 359 graus |  |  |  |  |  |  |  |  |  |  |
 | Voos IFR | Voos VFR | Voos IFR | Voos VFR |  |  |  |  |  |  |  |  |

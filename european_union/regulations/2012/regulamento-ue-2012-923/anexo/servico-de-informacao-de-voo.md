@@ -88,11 +88,11 @@ As mensagens ATIS que contenham informações sobre chegadas ou partidas de aero
 
 12) Direção (em graus magnéticos) e velocidade do vento à superfície, incluindo variações significativas e, caso existam sensores de vento à superfície associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores das aeronaves, indicação da pista e da secção de pista a que a informação diz respeito;
 
-13) Visibilidade e, quando aplicável, RVR ([^5^](http://publications.europa.eu/resource/cellar/5a0234c8-6cf7-11ee-9220-01aa75ed71a1.0023.02/DOC_1#E0008)) e, caso existam sensores de visibilidade/RVR associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores, a indicação da pista e da secção de pista a que a informação diz respeito;
+13) Visibilidade e, quando aplicável, RVR ([^5^](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0008)) e, caso existam sensores de visibilidade/RVR associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores, a indicação da pista e da secção de pista a que a informação diz respeito;
 
-14) Condições meteorológicas atuais [(5)](http://publications.europa.eu/resource/cellar/5a0234c8-6cf7-11ee-9220-01aa75ed71a1.0023.02/DOC_1#E0008);
+14) Condições meteorológicas atuais [(5)](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0008);
 
-15) Nuvens abaixo dos 1 500 metros (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior; cumulonimbos e, se o céu estiver obscurecido, visibilidade vertical, se disponível [(5)](http://publications.europa.eu/resource/cellar/5a0234c8-6cf7-11ee-9220-01aa75ed71a1.0023.02/DOC_1#E0008);
+15) Nuvens abaixo dos 1 500 metros (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior; cumulonimbos e, se o céu estiver obscurecido, visibilidade vertical, se disponível [(5)](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0008);
 
 16) Temperatura do ar;
 
@@ -132,11 +132,11 @@ As mensagens ATIS que apenas contenham informações de chegada devem incluir os
 
 12) Direção (em graus magnéticos) e velocidade do vento à superfície, incluindo variações significativas e, caso existam sensores de vento à superfície associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores das aeronaves, indicação da pista e da secção de pista a que a informação diz respeito;
 
-13) Visibilidade e, quando aplicável, RVR [(5)](http://publications.europa.eu/resource/cellar/5a0234c8-6cf7-11ee-9220-01aa75ed71a1.0023.02/DOC_1#E0008) e, caso existam sensores de visibilidade/RVR associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores, a indicação da pista e da secção de pista a que a informação diz respeito;
+13) Visibilidade e, quando aplicável, RVR [(5)](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0008) e, caso existam sensores de visibilidade/RVR associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores, a indicação da pista e da secção de pista a que a informação diz respeito;
 
-14) Condições meteorológicas atuais [(5)](http://publications.europa.eu/resource/cellar/5a0234c8-6cf7-11ee-9220-01aa75ed71a1.0023.02/DOC_1#E0008);
+14) Condições meteorológicas atuais [(5)](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0008);
 
-15) Nuvens abaixo dos 1 500 metros (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior; cumulonimbos e, se o céu estiver obscurecido, visibilidade vertical, quando disponível [(5)](http://publications.europa.eu/resource/cellar/5a0234c8-6cf7-11ee-9220-01aa75ed71a1.0023.02/DOC_1#E0008);
+15) Nuvens abaixo dos 1 500 metros (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior; cumulonimbos e, se o céu estiver obscurecido, visibilidade vertical, quando disponível [(5)](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0008);
 
 16) Temperatura do ar;
 
@@ -174,11 +174,11 @@ As mensagens ATIS que contenham apenas informações de partida devem incluir os
 
 11) Direção (em graus magnéticos) e velocidade do vento à superfície, incluindo variações significativas e, caso existam sensores de vento à superfície associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores das aeronaves, indicação da pista e da secção de pista a que a informação diz respeito;
 
-12) Visibilidade e, quando aplicável, RVR [(5)](http://publications.europa.eu/resource/cellar/5a0234c8-6cf7-11ee-9220-01aa75ed71a1.0023.02/DOC_1#E0008) e, caso existam sensores de vento à superfície associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores, indicação da pista e da secção de pista a que a informação diz respeito;
+12) Visibilidade e, quando aplicável, RVR [(5)](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0008) e, caso existam sensores de vento à superfície associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores, indicação da pista e da secção de pista a que a informação diz respeito;
 
-13) Condições meteorológicas atuais [(5)](http://publications.europa.eu/resource/cellar/5a0234c8-6cf7-11ee-9220-01aa75ed71a1.0023.02/DOC_1#E0008);
+13) Condições meteorológicas atuais [(5)](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0008);
 
-14) Nuvens abaixo dos 1 500 metros (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior; cumulonimbos e, se o céu estiver obscurecido, visibilidade vertical, se disponível [(5)](http://publications.europa.eu/resource/cellar/5a0234c8-6cf7-11ee-9220-01aa75ed71a1.0023.02/DOC_1#E0008);
+14) Nuvens abaixo dos 1 500 metros (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior; cumulonimbos e, se o céu estiver obscurecido, visibilidade vertical, se disponível [(5)](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0008);
 
 15) Temperatura do ar;
 
