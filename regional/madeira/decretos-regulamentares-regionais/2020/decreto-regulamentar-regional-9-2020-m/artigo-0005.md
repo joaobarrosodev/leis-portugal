@@ -21,3 +21,5 @@ f) Unidade de Acompanhamento da Construção do Hospital Central da Madeira.
 4 - Os serviços referidos nas alíneas b) a d) são dirigidos por um diretor regional, cargo de direção superior de 1.º grau.
 
 5 - Os serviços referidos nas alíneas e) e f) são dirigidos por um diretor, equiparado para todos os efeitos legais a cargo de direção superior de 1.º grau.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto Regulamentar Regional n.º 11/2024/M - Diário da República n.º 32/2024, Série I de 2024-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2024-848804212), em vigor a partir de 2024-02-15

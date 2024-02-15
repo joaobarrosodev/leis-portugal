@@ -15,3 +15,5 @@ b) Por despacho do Secretário Regional, e sem prejuízo dos direitos e garantia
 c) O recrutamento de trabalhadores para postos de trabalho que se encontrem abrangidos pelo sistema centralizado de gestão é feito para a SREI, sem prejuízo de ser determinado no aviso de abertura do procedimento concursal ou no pedido de utilização de reservas de recrutamento o órgão ou serviço ao qual o trabalhador ficará afeto, através de referência ao respetivo mapa de pessoal onde o posto de trabalho se encontra previsto;
 
 d) A lista nominativa referida no n.º 3 será atualizada de acordo com o disposto no artigo 9.º do Decreto Legislativo Regional n.º 11/2018/M, de 3 de agosto, bem como sempre que haja saída definitiva de trabalhadores abrangidos no regime centralizado da SREI, procedendo-se, neste caso, à sua eliminação da referida lista.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto Regulamentar Regional n.º 11/2024/M - Diário da República n.º 32/2024, Série I de 2024-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2024-848804212), em vigor a partir de 2024-02-15
