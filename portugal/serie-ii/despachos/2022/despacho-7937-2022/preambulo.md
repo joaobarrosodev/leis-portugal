@@ -6,6 +6,10 @@ b) O poder de superintendência e tutela sobre a atividade da Imprensa Nacional-
 
 c) O poder de superintendência e tutela sobre a Entidade de Serviços Partilhados da Administração Pública, I. P., nos termos do disposto no n.º 9 do artigo 13.º do [Decreto-Lei n.º 32/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2022-183159328), de 9 de maio, com exceção das competências especificamente delegadas na Secretária de Estado Administração Pública.
 
+d) O poder de direção sobre o grupo de projeto para a Jornada Mundial da Juventude 2023 no que respeita ao projeto de recuperação de edificado da área da Manutenção Militar Norte.
+
+> Aditado pelo/a [Despacho n.º 1771/2024](https://diariodarepublica.pt/dr/detalhe/despacho/1771-2024-852861836), publicado em 2024-02-16.
+
 2 - Nos termos do despacho do Primeiro-Ministro n.º 6732/2022, de 22 de maio, publicado no Diário da República, 2.ª série, n.º 103, de 27 de maio de 2022, e dos artigos 44.º a 50.º do Código do Procedimento Administrativo, subdelego, com faculdade de subdelegação, no Secretário de Estado da Presidência do Conselho de Ministros, os poderes que me foram delegados relativamente ao Centro de Competências Jurídicas do Estado (JurisAPP).
 
 3 - A delegação e a subdelegação de competências referidas nos números anteriores do presente despacho abrangem:

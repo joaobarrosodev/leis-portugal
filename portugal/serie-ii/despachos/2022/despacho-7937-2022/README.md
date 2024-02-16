@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2022-06-29 | Despacho n.º 7937/2022 |
+| 2024-02-16 | Despacho n.º 1771/2024 |
