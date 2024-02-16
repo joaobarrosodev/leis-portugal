@@ -19,3 +19,5 @@ g) Formas de pagamento da taxa de justiça devida pela apresentação do requeri
 h) Formas de consulta do procedimento.
 
 2 - São aprovados em anexo à presente portaria os modelos do requerimento de IMA e do requerimento de oposição à injunção, que se encontram disponíveis na Área de Serviços Digitais dos Tribunais, acessível no endereço eletrónico https://tribunais.org.pt.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16

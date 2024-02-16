@@ -7,3 +7,5 @@
 3 - Os requerimentos a que se refere o número anterior são assinados com recurso a assinatura eletrónica qualificada.
 
 4 - Nos casos de entrega presencial dos requerimentos, o SIMA procede nos termos previstos no n.º 13 do artigo 144.º do Código de Processo Civil, aprovado pela Lei n.º 41/2013, de 26 de junho.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16

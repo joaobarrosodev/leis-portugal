@@ -19,3 +19,5 @@ g) As decisões sobre as reclamações referidas na alínea anterior;
 h) A decisão que altere o efeito do recurso, nos termos do artigo 654.º do Código de Processo Civil.
 
 2 - Nos casos em que os autos são apresentados à distribuição para a prática de ato judicial, o tribunal comunica ao SIMA, nos termos do artigo 7.º, sempre que possível de forma automática, o despacho proferido.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16

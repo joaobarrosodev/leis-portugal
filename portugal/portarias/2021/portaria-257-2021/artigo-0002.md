@@ -9,3 +9,5 @@
 4 - Quando as partes apresentem requerimentos e documentos em suporte físico, o Serviço de Injunção em Matéria de Arrendamento (SIMA) procede à sua digitalização e inserção no sistema de informação e ao registo da informação necessária nesse sistema.
 
 5 - Aos aspetos relacionados com a tramitação eletrónica que não estejam expressamente previstos na presente portaria aplica-se, com as necessárias adaptações, e desde que não contrarie o disposto no Decreto-Lei n.º 34/2021, de 14 de maio, a Portaria n.º 280/2013, de 26 de agosto.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16

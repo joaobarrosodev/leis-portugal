@@ -23,3 +23,5 @@ c) Envio através de telecópia.
 8 - Nos casos previstos nas alíneas a) e b) do n.º 1 do artigo 15.º-T do NRAU, o título executivo ao qual foi aposta fórmula executória é disponibilizado pelo SIMA, em suporte eletrónico, ao requerente e ao tribunal competente para a execução.
 
 9 - O SIMA notifica o requerente ou o seu mandatário judicial para pagamento da taxa de justiça devida pela apresentação do requerimento de IMA.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16
