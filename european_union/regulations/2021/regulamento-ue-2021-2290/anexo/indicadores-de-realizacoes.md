@@ -20,7 +20,7 @@ d) Sempre que uma intervenção inclua apoio sob a forma de subvenções e de in
 
 e) O valor da realização comunicado corresponde à proporção das despesas efetivamente pagas para essa realização no exercício financeiro agrícola em causa. No caso das intervenções parcialmente concluídas no exercício financeiro agrícola em causa, são comunicadas as realizações parciais.
 
-2. As intervenções para as quais tenham sido efetuados pagamentos sob a forma de adiantamentos, como referido no artigo 32.º, n.º 4, alínea a), e n.º 5, e no artigo 44.º, n.^os^ 3 e 3-A, do Regulamento (UE) 2021/2116 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e01fe690-84c3-11ee-99ba-01aa75ed71a1.0020.03/DOC_1#E0001)), antes da consecução da realização completa correspondente, não são incluídas no relatório anual de desempenho, em conformidade com o artigo 128.º do Regulamento (UE) 2021/2115, do exercício financeiro agrícola em que o adiantamento foi pago. Esses adiantamentos devem ser comunicados relativamente ao exercício financeiro agrícola em que a realização é integralmente paga.
+2. As intervenções para as quais tenham sido efetuados pagamentos sob a forma de adiantamentos, como referido no artigo 32.º, n.º 4, alínea a), e n.º 5, e no artigo 44.º, n.^os^ 3 e 3-A, do Regulamento (UE) 2021/2116 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/3ce0b2c4-c4fe-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0001)), antes da consecução da realização completa correspondente, não são incluídas no relatório anual de desempenho, em conformidade com o artigo 128.º do Regulamento (UE) 2021/2115, do exercício financeiro agrícola em que o adiantamento foi pago. Esses adiantamentos devem ser comunicados relativamente ao exercício financeiro agrícola em que a realização é integralmente paga.
 
 3. Na comunicação dos valores agregados dos indicadores de realizações e de outros valores de realizações, aplica-se o seguinte:
 
@@ -55,6 +55,8 @@ b) Os Estados-Membros devem fornecer anualmente valores para os seguintes indica
 i) indicador de realizações O.3:
 
 — o valor deste indicador é fornecido por intervenção, por indicador de realizações utilizado para apuramento do desempenho e por tipo de intervenção,
+
+— o valor deste indicador deve ser fornecido por cada categoria referida no ponto 3, alínea a), subalínea iii), por intervenção e por indicador de realizações utilizado para o apuramento do desempenho, caso as intervenções ou os indicadores de realizações incluam as categorias referidas no ponto 3, alínea a), subalínea iii),
 
 — é apresentado o número total de beneficiários de apoio da PAC que sejam agricultores e o número total de agricultores que recebem pagamentos diretos,
 
