@@ -13,3 +13,5 @@ c) Remessa pelo correio, sob registo, para o BNA, juntamente com a versão em pa
 3 - Recebida a oposição, o BNA procede, caso seja necessário, à sua digitalização e introdução no sistema informático, remete o processo por via eletrónica ao tribunal designado pelo requerente para efeitos de apresentação à distribuição e remete ao requerente cópia da oposição, com a indicação de que o processo foi enviado para tribunal.
 
 4 - Correndo o procedimento especial de despejo contra mais do que um requerido, o BNA só remete o processo para tribunal após recebida a última oposição ou após o termo do prazo para a sua dedução.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16

@@ -6,4 +6,6 @@
 
 3 - A Câmara dos Solicitadores e a Ordem dos Notários disponibilizam ao BNA, com vista à sua publicitação e disponibilização ao requerente, o valor fixado nos termos do número anterior relativamente a cada agente de execução ou notário.
 
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16
+
 > Revogado pelo/a Artigo 3.º do/a [Portaria n.º 225/2013 - Diário da República n.º 131/2013, Série I de 2013-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/225-2013-497862), em vigor a partir de 2013-09-01, produz efeitos a partir de 2013-09-01

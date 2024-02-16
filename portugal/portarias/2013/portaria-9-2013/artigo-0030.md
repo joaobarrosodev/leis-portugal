@@ -15,3 +15,5 @@ b) A segunda prestação é devida após a efetivação do despejo e imediatamen
 5 - Nos casos previstos no número anterior, o agente de execução ou notário substituto tem ainda direito ao pagamento, pelo requerente, da segunda prestação, nos termos da alínea b) do n.º 1.
 
 6 - Nos casos previstos no n.º 2 do artigo 27.º, compete ao órgão disciplinar determinar se o agente de execução ou notário substituído tem direito ao montante previsto no n.º 4 ou se deverá entregar a totalidade dos montantes recebidos ao agente de execução ou notário que o substitua.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16

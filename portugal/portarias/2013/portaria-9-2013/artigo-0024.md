@@ -11,3 +11,5 @@
 5 - Não sendo possível proceder à designação nos termos dos números anteriores, nomeadamente por não existir notário que possa exercer as suas competências no concelho do imóvel a desocupar ou agente de execução com domicílio profissional no concelho do imóvel ou nos concelhos confinantes ao do imóvel, o BNA designa, para proceder à desocupação, oficial de justiça do tribunal da situação do locado.
 
 6 - A designação prevista no número anterior é notificada pelo BNA ao requerente, no momento em que o título de desocupação ou a decisão judicial sejam disponibilizados ao oficial de justiça designado, juntamente com a informação sobre o modo de pagamento e comprovação da taxa de justiça devida por essa designação.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16

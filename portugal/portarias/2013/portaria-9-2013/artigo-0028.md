@@ -31,3 +31,5 @@ onde D corresponde à distância mais curta entre o domicílio profissional do a
 9 - O agente de execução só tem direito à compensação de uma deslocação por cada diligência.
 
 10 - A compensação referida nos n.os 6 a 9 pode igualmente ser devida aos notários, pela caixa de compensação da Câmara dos Solicitadores, nos termos definidos por protocolo entra a Câmara dos Solicitadores e a Ordem dos Notários, que determina igualmente o regime das contribuições dos notários para a caixa de compensação.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16

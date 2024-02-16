@@ -4,11 +4,17 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 ### Capítulo II — Procedimento especial de despejo
 
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16
+
 #### Secção I — Requerimento de despejo
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16
 
 [Artigo 2.º — Modelo](artigo-0002.md)
 
@@ -26,15 +32,21 @@
 
 #### Secção II — Oposição
 
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16
+
 [Artigo 9.º — Apresentação da oposição](artigo-0009.md)
 
 [Artigo 10.º — Caução](artigo-0010.md)
 
 #### Secção III — Outras peças processuais
 
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16
+
 [Artigo 11.º — Apresentação de outras peças processuais](artigo-0011.md)
 
 #### Secção IV — Requerimento de autorização judicial para entrada imediata em domicílio
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16
 
 [Artigo 12.º — Modelo de requerimento](artigo-0012.md)
 
@@ -44,6 +56,8 @@
 
 #### Secção V — Notificações, comunicações e tramitação eletrónica
 
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16
+
 [Artigo 15.º — Notificações](artigo-0015.md)
 
 [Artigo 16.º — Comunicações e tramitação](artigo-0016.md)
@@ -51,6 +65,8 @@
 [Artigo 17.º — Disponibilização da decisão judicial](artigo-0017.md)
 
 #### Secção VI — Consulta eletrónica do processo e disponibilização do título para desocupação do locado
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16
 
 [Artigo 18.º — Consulta eletrónica do processo](artigo-0018.md)
 
@@ -62,7 +78,11 @@
 
 #### Secção VII — Agente de execução e notário
 
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16
+
 ##### Subsecção I — Designação, substituição e destituição
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16
 
 [Artigo 22.º — Designação do agente de execução ou notário competente para proceder à desocupação do locado](artigo-0022.md)
 
@@ -78,6 +98,8 @@
 
 ##### Subsecção II — Remuneração
 
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16
+
 [Artigo 28.º — Honorários e despesas](artigo-0028.md)
 
 [Artigo 29.º — Honorários](artigo-0029.md)
@@ -90,6 +112,8 @@
 
 ### Capítulo III — Ação de despejo
 
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16
+
 [Artigo 33.º — Designação de agente de execução ou notário nas ações de despejo](artigo-0033.md)
 
 [Artigo 34.º — Desocupação do locado e autorização para entrada imediata no domicílio](artigo-0034.md)
@@ -99,6 +123,8 @@
 [Artigo 36.º — Comunicações e registo de atos](artigo-0036.md)
 
 ### Capítulo IV — Disposições finais
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16
 
 [Artigo 37.º — Acesso à informação e prática de atos](artigo-0037.md)
 

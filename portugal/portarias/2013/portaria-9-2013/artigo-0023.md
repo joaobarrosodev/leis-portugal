@@ -11,3 +11,5 @@ b) Tendo sido designado agente de execução para proceder à desocupação do l
 c) Tendo o requerente solicitado que a designação de agente de execução ou notário competente para proceder à desocupação do locado seja realizada de modo automático pelo BNA, não pode designar agente de execução para proceder à execução para pagamento das rendas, encargos ou despesas.
 
 2 - Nos casos previstos na alínea c) do número anterior em que o BNA designe, de acordo com as regras do artigo seguinte, notário para proceder à desocupação do locado, a designação de agente de execução para proceder à execução para pagamento das rendas, encargos ou despesas é feita, pela BNA, de entre todos os agentes de execução, nos termos previstos no Código de Processo Civil e respetiva regulamentação.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16

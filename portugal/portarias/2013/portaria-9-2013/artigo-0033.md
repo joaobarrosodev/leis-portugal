@@ -13,3 +13,5 @@
 6 - Não sendo possível proceder à designação nos termos dos números anteriores, nomeadamente por não existir notário que possa exercer as suas competências no concelho do imóvel a desocupar ou agente de execução com domicílio profissional no concelho do imóvel ou nos concelhos confinantes ao do imóvel, a secretaria judicial designa oficial de justiça para proceder à desocupação.
 
 7 - A designação prevista no número anterior é notificada pela secretaria judicial ao senhorio, no momento em que a decisão judicial é disponibilizada ao oficial de justiça designado, juntamente com a informação sobre o modo de pagamento e comprovação da taxa de justiça devida por essa designação nos termos das alíneas a) e b) do n.º 1 do artigo 25.º do Decreto-Lei n.º 1/2013, de 7 de janeiro.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16

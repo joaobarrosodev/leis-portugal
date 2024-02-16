@@ -9,3 +9,5 @@
 4 - O juiz, apreciadas as circunstâncias do caso concreto, pode condenar em multa, nos termos gerais, o reclamante, quando a reclamação seja julgada improcedente, ou o agente de execução ou notário, quando a reclamação seja julgada procedente.
 
 5 - A reclamação referida no n.º 1 é apresentado no BNA, nos termos do artigo 11.º, não havendo lugar ao pagamento da taxa de justiça caso a mesma seja remetida a tribunal pelo agente de execução ou notário.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 49/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/49-2024-852762917), em vigor a partir de 2024-02-16
