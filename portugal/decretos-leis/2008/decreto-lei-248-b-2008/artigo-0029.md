@@ -3,3 +3,9 @@
 1 - Compete à liga profissional elaborar e aprovar o respectivo regulamento das competições.
 
 2 - A liga profissional elabora e aprova igualmente os respectivos regulamentos de arbitragem e disciplina, que submete a ratificação da assembleia geral da federação desportiva na qual se insere.
+
+3 - O regulamento disciplinar da liga profissional obedece ao disposto no artigo 52.º e seguintes.
+
+4 - A liga profissional cria um canal de denúncia interna destinado a factos suscetíveis de configurarem infração de normas de defesa da ética desportiva, nos termos e para os efeitos da Lei n.º 93/2021, de 20 de dezembro, que estabelece o regime geral de proteção de denunciantes de infrações.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/lei/23-2024-852762916), em vigor a partir de 2024-02-16

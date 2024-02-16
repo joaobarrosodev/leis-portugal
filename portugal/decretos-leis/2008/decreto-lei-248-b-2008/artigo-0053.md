@@ -16,4 +16,8 @@ f) Consagração das garantias de defesa do arguido, designadamente exigindo que
 
 g) Garantia de recurso para o conselho de justiça, seja ou não obrigatória a instauração de processo disciplinar, quando estejam em causa decisões disciplinares relativas a questões emergentes da aplicação das normas técnicas e disciplinares diretamente respeitantes à prática da própria competição desportiva.
 
+h) Existência de um canal de denúncia interna destinado a factos suscetíveis de configurarem infração de normas de defesa da ética desportiva, nos termos e para os efeitos da Lei n.º 93/2021, de 20 de dezembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/lei/23-2024-852762916), em vigor a partir de 2024-02-16
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 93/2014 - Diário da República n.º 118/2014, Série I de 2014-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2014-25676922), em vigor a partir de 2014-06-28

@@ -18,4 +18,12 @@ d) Definir os pressupostos desportivos, financeiros e de organização de acesso
 
 5 - A liga profissional pode, ainda, nos termos definidos nos seus estatutos, integrar representantes de outros agentes desportivos.
 
+6 - A proporção de pessoas de cada sexo designadas para cada órgão de administração e de fiscalização da liga profissional não pode ser inferior a 33,3 %.
+
+7 - Ao incumprimento dos limiares mínimos a que se refere o número anterior aplica-se o regime sancionatório previsto no artigo 6.º da Lei n.º 62/2017, de 1 de agosto, que aprova o regime da representação equilibrada entre mulheres e homens nos órgãos de administração e de fiscalização das entidades do setor público empresarial e das empresas cotadas em bolsa.
+
+> Nota: [Artigo 4.º, Lei n.º 23/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/lei/23-2024-852762916) A proporção de pessoas de cada sexo a designar para cada órgão das federações desportivas não pode ser inferior a 20 %, a partir da primeira assembleia geral eletiva após a entrada em vigor da presente lei, e a 33,3 %, a partir da primeira assembleia geral eletiva após 1 de janeiro de 2026.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2024 - Diário da República n.º 33/2024, Série I de 2024-02-15](https://diariodarepublica.pt/dr/detalhe/lei/23-2024-852762916), em vigor a partir de 2024-02-16
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 93/2014 - Diário da República n.º 118/2014, Série I de 2014-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2014-25676922), em vigor a partir de 2014-06-27
