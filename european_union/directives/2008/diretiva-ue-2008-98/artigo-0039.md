@@ -1,6 +1,6 @@
 ###### Artigo 39.º — Procedimento de comité
 
-1. A Comissão é assistida por um comité. Este comité é um comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/41878b46-eefa-4e88-a001-438b74dfac82.0015.02/DOC_2#E0012)).
+1. A Comissão é assistida por um comité. Este comité é um comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/280c8bff-d598-11ee-b9d9-01aa75ed71a1.0019.02/DOC_2#E0013)).
 
 2. Caso se remeta para o presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011.
 

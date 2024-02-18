@@ -20,7 +20,7 @@ b) Resíduos de recolha indiferenciada e resíduos de recolha seletiva de outras
 
 4. «Biorresíduos», os resíduos biodegradáveis de jardins e parques, os resíduos alimentares e de cozinha das habitações, dos escritórios, dos restaurantes, dos grossistas, das cantinas, das unidades de *catering* e retalho, e os resíduos similares das unidades de transformação de alimentos;
 
-4-A. «Resíduos alimentares», todos os géneros alimentícios na aceção do artigo 2.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/41878b46-eefa-4e88-a001-438b74dfac82.0015.02/DOC_2#E0003)) que se tornaram resíduos;
+4-A. «Resíduos alimentares», todos os géneros alimentícios na aceção do artigo 2.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/280c8bff-d598-11ee-b9d9-01aa75ed71a1.0019.02/DOC_2#E0003)) que se tornaram resíduos;
 
 5. «Produtor de resíduos», qualquer pessoa cuja actividade produza resíduos (produtor inicial dos resíduos) ou qualquer pessoa que efectue operações de pré-processamento, de mistura ou outras, que conduzam a uma alteração da natureza ou da composição desses resíduos;
 

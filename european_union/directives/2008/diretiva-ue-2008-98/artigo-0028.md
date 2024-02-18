@@ -6,7 +6,9 @@ Esses planos, isoladamente ou articulados entre si, devem abranger todo o territ
 
 2. Os planos de gestão de resíduos devem incluir uma análise da situação actual da gestão de resíduos na entidade geográfica em questão, as medidas a tomar para melhorar de modo ambientalmente correcto a preparação para a reutilização, a reciclagem, a valorização e a eliminação de resíduos e uma avaliação do modo como o plano irá apoiar a execução dos objectivos e das disposições da presente directiva.
 
-3. O plano de gestão de resíduos deve conter, consoante seja adequado e tendo em conta o nível geográfico e a cobertura da zona de planeamento, pelo menos os seguintes elementos:
+3.
+
+O plano de gestão de resíduos deve conter, consoante seja adequado e tendo em conta o nível geográfico e a cobertura da zona de planeamento, pelo menos os seguintes elementos:
 
 a) Tipo, quantidade e origem dos resíduos gerados no território, dos resíduos que podem ser transferidos para o território nacional ou a partir deste, e avaliação prospectiva da evolução dos fluxos de resíduos;
 
@@ -26,7 +28,9 @@ f) Medidas para combater e evitar todas as formas de deposição de lixo em espa
 
 g) Indicadores e metas qualitativos ou quantitativos adequados, inclusive quanto à quantidade de resíduos produzidos e o seu tratamento, e quanto à quantidade de resíduos urbanos eliminados ou sujeitos a valorização energética.
 
-4. O plano de gestão de resíduos pode conter, tendo em conta o nível geográfico e a cobertura da zona de planeamento, os seguintes elementos:
+4.
+
+O plano de gestão de resíduos pode conter, tendo em conta o nível geográfico e a cobertura da zona de planeamento, os seguintes elementos:
 
 a) Aspectos organizacionais relacionados com a gestão de resíduos, designadamente uma descrição da repartição de responsabilidades entre os intervenientes públicos e privados que efectuam a gestão de resíduos;
 
@@ -36,4 +40,4 @@ c) A realização de campanhas de sensibilização e de informação dirigidas a
 
 d) Uma indicação dos locais de eliminação de resíduos historicamente contaminados e medidas para a sua reabilitação.
 
-5. Os planos de gestão de resíduos devem cumprir os requisitos de planeamento de resíduos estabelecidos no artigo 14.º da Diretiva 94/62/CE, as metas estabelecidas no artigo 11.º, n.^os^ 2 e 3, da presente diretiva e os requisitos do artigo 5.º da Diretiva 1999/31/CE, e para efeitos de prevenção de deposição de lixo, os requisitos estabelecidos no artigo 13.º da Diretiva 2008/56/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/41878b46-eefa-4e88-a001-438b74dfac82.0015.02/DOC_2#E0007)) e no artigo 11.º da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/41878b46-eefa-4e88-a001-438b74dfac82.0015.02/DOC_2#E0008)).
+5. Os planos de gestão de resíduos devem cumprir os requisitos de planeamento de resíduos estabelecidos no artigo 14.º da Diretiva 94/62/CE, as metas estabelecidas no artigo 11.º, n.^os^ 2 e 3, da presente diretiva e os requisitos do artigo 5.º da Diretiva 1999/31/CE, e para efeitos de prevenção de deposição de lixo, os requisitos estabelecidos no artigo 13.º da Diretiva 2008/56/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/280c8bff-d598-11ee-b9d9-01aa75ed71a1.0019.02/DOC_2#E0008)) e no artigo 11.º da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/280c8bff-d598-11ee-b9d9-01aa75ed71a1.0019.02/DOC_2#E0009)).

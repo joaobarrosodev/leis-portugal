@@ -1,6 +1,8 @@
 ###### Artigo 9.º — Prevenção de resíduos
 
-1. Os Estados-Membros tomam medidas para evitar a produção de resíduos. Essas medidas devem, pelo menos:
+1.
+
+Os Estados-Membros tomam medidas para evitar a produção de resíduos. Essas medidas devem, pelo menos:
 
 a) Fomentar e apoiar modelos de produção e consumo sustentáveis;
 
@@ -18,7 +20,7 @@ g) Reduzir a produção de resíduos alimentares na produção primária, na tra
 
 h) Incentivar a doação de alimentos e outras formas de redistribuição para consumo humano, dando prioridade à alimentação humana em detrimento da alimentação animal e do reprocessamento em produtos não alimentares;
 
-i) Promover a redução do teor de substâncias perigosas em materiais e produtos, sem prejuízo dos requisitos legais harmonizados relativos a esses materiais e produtos estabelecidos a nível da União, e assegurar que qualquer fornecedor de um artigo, na aceção do artigo 3.º, ponto 33), do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/41878b46-eefa-4e88-a001-438b74dfac82.0015.02/DOC_2#E0006)), fornece a informação prevista no artigo 33.º, n.º 1, do mesmo regulamento à Agência Europeia dos Produtos Químicos a partir de 5 de janeiro de 2021;
+i) Promover a redução do teor de substâncias perigosas em materiais e produtos, sem prejuízo dos requisitos legais harmonizados relativos a esses materiais e produtos estabelecidos a nível da União, e assegurar que qualquer fornecedor de um artigo, na aceção do artigo 3.º, ponto 33), do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/280c8bff-d598-11ee-b9d9-01aa75ed71a1.0019.02/DOC_2#E0007)), fornece a informação prevista no artigo 33.º, n.º 1, do mesmo regulamento à Agência Europeia dos Produtos Químicos a partir de 5 de janeiro de 2021;
 
 j) Reduzir a produção de resíduos, em especial dos resíduos que não são adequados à preparação para a reutilização ou à reciclagem;
 

@@ -1,10 +1,12 @@
 ###### Artigo 8.º-A — Requisitos gerais mínimos aplicáveis aos regimes de responsabilidade alargada do produtor
 
-1. Caso sejam criados regimes de responsabilidade alargada do produtor nos termos do artigo 8.º, n.º 1, inclusive por força de outros atos legislativos da União, os Estados-Membros devem:
+1.
+
+Caso sejam criados regimes de responsabilidade alargada do produtor nos termos do artigo 8.º, n.º 1, inclusive por força de outros atos legislativos da União, os Estados-Membros devem:
 
 a) Definir de forma clara as funções e responsabilidades de todos os agentes envolvidos, incluindo os produtores de produtos que colocam produtos no mercado do Estado-Membro, as organizações que aplicam as obrigações decorrentes da responsabilidade alargada do produtor em seu nome, os operadores públicos ou privados de resíduos, as autoridades locais e, se for o caso, os operadores da reutilização e da preparação para a reutilização e as empresas da economia social;
 
-b) Em consonância com a hierarquia dos resíduos, fixar metas de gestão de resíduos, a fim de atingir, pelo menos, as metas quantitativas relevantes para o regime de responsabilidade alargada do produtor estabelecidas na presente diretiva, na Diretiva 94/62/CE, na Diretiva 2000/53/CE, na Diretiva 2006/66/CE e na Diretiva 2012/19/UE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/41878b46-eefa-4e88-a001-438b74dfac82.0015.02/DOC_2#E0005)), e fixam outras metas quantitativas e/ou objetivos qualitativos que sejam considerados relevantes para o regime de responsabilidade alargada do produtor;
+b) Em consonância com a hierarquia dos resíduos, fixar metas de gestão de resíduos, a fim de atingir, pelo menos, as metas quantitativas relevantes para o regime de responsabilidade alargada do produtor estabelecidas na presente diretiva, na Diretiva 94/62/CE, na Diretiva 2000/53/CE, na Diretiva 2006/66/CE e na Diretiva 2012/19/UE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/280c8bff-d598-11ee-b9d9-01aa75ed71a1.0019.02/DOC_2#E0005)), e fixam outras metas quantitativas e/ou objetivos qualitativos que sejam considerados relevantes para o regime de responsabilidade alargada do produtor;
 
 c) Assegurar a existência de um sistema de comunicação de informações para recolha de dados sobre os produtos colocados no mercado do Estado-Membro por produtores de produtos sujeitos a regimes de responsabilidade alargada e dados sobre recolha e tratamento dos resíduos resultantes desses produtos, especificando, sempre que necessário, os fluxos de resíduos, bem como outros dados pertinentes para alínea b);
 
@@ -12,7 +14,9 @@ d) Assegurar a igualdade de tratamento dos produtores de produtos, independentem
 
 2. Os Estados-Membros tomam as medidas necessárias para garantir que os detentores de resíduos visados pelos regimes de responsabilidade alargada do produtor criados nos termos do artigo 8.º, n.º 1, são informados acerca das medidas de prevenção de resíduos, dos centros de reutilização e de preparação para a reutilização, dos sistemas de retoma e de recolha e da prevenção da deposição de lixo em espaços públicos. Os Estados-Membros tomam igualmente medidas para criar incentivos para os detentores de resíduos assumirem a responsabilidade de entregar os seus resíduos nos sistemas de recolha seletiva existentes, nomeadamente, se for caso disso, através de normas ou incentivos económicos.
 
-3. Os Estados-Membros tomam as medidas necessárias para garantir que os produtores de produtos ou as organizações que aplicam as obrigações decorrentes da responsabilidade alargada do produtor em nome dos produtores de produtos:
+3.
+
+Os Estados-Membros tomam as medidas necessárias para garantir que os produtores de produtos ou as organizações que aplicam as obrigações decorrentes da responsabilidade alargada do produtor em nome dos produtores de produtos:
 
 a) Têm um âmbito geográfico, de produtos e material claramente definidos, sem que esses domínios se encontrem limitados àqueles em que a recolha e a gestão de resíduos são as mais rentáveis;
 
@@ -34,7 +38,9 @@ ii) as contribuições financeiras pagas pelos produtores por unidade vendida ou
 
 iii) o processo de seleção dos operadores de gestão de resíduos.
 
-4. Os Estados-Membros tomam as medidas necessárias para garantir que as contribuições financeiras pagas pelos produtores de produtos para cumprir as obrigações decorrentes da responsabilidade alargada:
+4.
+
+Os Estados-Membros tomam as medidas necessárias para garantir que as contribuições financeiras pagas pelos produtores de produtos para cumprir as obrigações decorrentes da responsabilidade alargada:
 
 a) Cobrem os seguintes custos para os produtos que o produtor coloca no mercado no Estado-Membro em causa:
 
@@ -71,5 +77,7 @@ Para efeitos de monitorização e verificação do cumprimento das obrigações 
 6. Os Estados-Membros asseguram um diálogo periódico entre as partes interessadas pertinentes envolvidas na aplicação dos regimes de responsabilidade alargada do produtor, incluindo produtores e distribuidores, operadores públicos ou privados de resíduos, autoridades locais, organizações da sociedade civil e, se for o caso, agentes da economia social, redes de reutilização e reparação e operadores de preparação para a reutilização.
 
 7. Os Estados-Membros tomam medidas para assegurar que os regimes de responsabilidade alargada do produtor criados antes de 4 de julho de 2018 cumprem o disposto no presente artigo até 5 de janeiro de 2023.
+
+[**►C3**](http://publications.europa.eu/resource/celex/32023R1542R%2805%29) Relativamente às baterias na aceção do artigo 3.º, n.º 1, ponto 1, do Regulamento (UE) 2023/1542 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/280c8bff-d598-11ee-b9d9-01aa75ed71a1.0019.02/DOC_2#E0006)),**◄** os Estados-Membros tomam medidas para assegurar que os regimes de responsabilidade alargada do produtor estabelecidos antes de 4 de julho de 2018 estejam em conformidade com o presente artigo até 18 de agosto de 2025.
 
 8. A disponibilização de informações ao público ao abrigo do presente artigo é realizada sem prejuízo da preservação da confidencialidade das informações comercialmente sensíveis em conformidade com o direito nacional e da União aplicável.

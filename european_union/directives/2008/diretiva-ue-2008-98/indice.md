@@ -150,7 +150,7 @@
 
 ## ANEXO IV-A
 
-[EXEMPLOS DE INSTRUMENTOS ECONÓMICOS E OUTRAS MEDIDAS PARA INCENTIVAR A APLICAÇÃO DA HIERARQUIA DOS RESÍDUOS REFERIDA NO ARTIGO 4.º, N.º 3 (^16^)](anexo-iv-a/exemplos-de-instrumentos-economicos-e-outras-medidas-para-in.md)
+[EXEMPLOS DE INSTRUMENTOS ECONÓMICOS E OUTRAS MEDIDAS PARA INCENTIVAR A APLICAÇÃO DA HIERARQUIA DOS RESÍDUOS REFERIDA NO ARTIGO 4.º, N.º 3 (^17^)](anexo-iv-a/exemplos-de-instrumentos-economicos-e-outras-medidas-para-in.md)
 
 ## ANEXO IV-B
 

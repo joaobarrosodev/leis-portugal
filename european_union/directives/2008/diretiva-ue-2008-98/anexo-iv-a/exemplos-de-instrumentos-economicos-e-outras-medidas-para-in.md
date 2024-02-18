@@ -1,4 +1,4 @@
-### EXEMPLOS DE INSTRUMENTOS ECONÓMICOS E OUTRAS MEDIDAS PARA INCENTIVAR A APLICAÇÃO DA HIERARQUIA DOS RESÍDUOS REFERIDA NO ARTIGO 4.º, N.º 3 ([^16^](http://publications.europa.eu/resource/cellar/41878b46-eefa-4e88-a001-438b74dfac82.0015.02/DOC_2#E0029))
+### EXEMPLOS DE INSTRUMENTOS ECONÓMICOS E OUTRAS MEDIDAS PARA INCENTIVAR A APLICAÇÃO DA HIERARQUIA DOS RESÍDUOS REFERIDA NO ARTIGO 4.º, N.º 3 ([^17^](http://publications.europa.eu/resource/cellar/280c8bff-d598-11ee-b9d9-01aa75ed71a1.0019.02/DOC_2#E0030))
 
 1. Taxas e restrições aplicáveis à deposição em aterros e à incineração de resíduos que incentivem a prevenção de resíduos e a reciclagem, mantendo a deposição em aterros como a opção de gestão de resíduos menos desejável.
 
