@@ -1,6 +1,6 @@
-###### Artigo 5.º — Certificado de registo da candidatura
+###### Artigo 5.º — Certificado de registo de candidatura
 
-1 - O certificado de registo da candidatura, previsto no n.º 5 do artigo 16.º do Decreto-Lei n.º 68/2019, de 22 de maio, é emitido pela plataforma eletrónica do Programa de Arrendamento Acessível com base nas informações prestadas pelos candidatos no registo da candidatura, contendo os seguintes elementos:
+1 - O certificado de registo de candidatura, previsto no n.º 5 do artigo 16.º do Decreto-Lei n.º 68/2019, de 22 de maio, na sua redação atual, é emitido pela plataforma eletrónica, com base nos elementos de informação previstos no artigo anterior, contendo o seguinte:
 
 a) O número de registo da candidatura, atribuído automaticamente;
 
@@ -8,30 +8,32 @@ b) A identificação de todos os elementos do agregado habitacional;
 
 c) A finalidade de arrendamento pretendida;
 
-d) As modalidades de alojamento pretendidas;
+d) A modalidade de alojamento pretendida;
 
-e) A tipologia máxima admissível nos termos da alínea b) do n.º 1 do artigo 15.º do Decreto-Lei n.º 68/2019, de 22 de maio, quando se trate da modalidade «habitação»;
+e) A tipologia adequada apurada nos termos do artigo 3.º, quando se trate da modalidade 'habitação';
 
-f) O intervalo de preço de renda mensal admissível nos termos da alínea a) do n.º 1 do artigo 15.º do Decreto-Lei n.º 68/2019, de 22 de maio;
+f) O preço máximo de renda mensal admissível nos termos da alínea a) do n.º 1 do artigo 15.º do Decreto-Lei n.º 68/2019, de 22 de maio, na sua redação atual;
 
 g) A data de emissão e validade do certificado;
 
-h) Declaração a assinar por todos os candidatos, incluindo os previstos no artigo 13.º do Decreto-Lei n.º 68/2019, de 22 de maio, que:
+h) (Revogada.)
 
-i) Confirme expressamente a veracidade e atualidade das informações e dos documentos constantes no registo da candidatura, designadamente dos respeitantes à sua pessoa e aos dependentes a seu cargo;
-
-ii) Autorize a entidade gestora a proceder ao tratamento dos dados pessoais próprios e dos respeitantes aos dependentes a seu cargo (menores e maiores acompanhados), para os fins estritamente necessários à gestão do registo da candidatura e à fiscalização do cumprimento dos deveres assumidos no âmbito do Programa de Arrendamento Acessível, incluindo a confirmação, junto das entidades emitentes dos documentos comprovativos apresentados, dos dados indicados nesses documentos e no registo da candidatura;
-
-iii) Ateste ter sido informado de que pode retirar a autorização prevista na subalínea anterior, a todo o tempo, e que, nessa situação, deixa de poder beneficiar do Programa de Arrendamento Acessível.
-
-2 - Nos casos previstos no artigo 13.º do Decreto-Lei n.º 68/2019, de 22 de maio, ou quando existam no agregado habitacional maiores que não possuam a condição de candidatos, o certificado de registo de candidatura deve também incluir declaração nos termos das subalíneas i) e ii) da alínea h) do número anterior, assinada pelo fiador ou pelos restantes membros maiores do agregado habitacional, consoante o caso, com as devidas adaptações.
+2 - (Revogado.)
 
 3 - Cada certificado de registo de candidatura é válido por sete dias corridos a contar da data da sua emissão, sem prejuízo da possibilidade de renovação do mesmo enquanto o registo de candidatura se mantiver eficaz.
 
-4 - O modelo de certificado de registo de candidatura é definido pelo IHRU, I. P.
+3 - Cada certificado de registo de candidatura é válido por 120 dias corridos a contar da data da sua emissão, sem prejuízo do disposto nos números seguintes.
 
-5 - O registo de candidatura pode ser retificado, ainda que decorrido o prazo de validade previsto no n.º 3 do presente artigo, para correção de erros materiais, lapsos gramaticais, ortográficos, de mero cálculo ou de natureza análoga, desde que validada pelo IHRU, I. P., considerando-se o registo efetuado nos termos dos certificados emitidos, sem prejuízo de os efeitos da referida retificação se reportarem à data de emissão do certificado inicial.
+4 - No decurso do prazo previsto no número anterior, o registo de candidatura pode ser alterado por iniciativa do candidato, sendo emitido novo certificado, sempre que se alterem quaisquer dos elementos previstos no n.º 1.
 
-6 - A validação das retificações previstas no número anterior é notificada ao candidato e ao prestador.
+5 - O certificado de registo de candidatura pode ser renovado por iniciativa do candidato, mantendo-se o respetivo número de registo, nos casos em que não se verifiquem quaisquer alterações aos elementos previstos no n.º 1, ou sendo emitido um novo certificado, nos casos em que esses elementos se alterem.
+
+6  - O modelo de certificado de registo de candidatura é definido pelo IHRU, I. P.
+
+7 - A documentação relativa aos candidatos é destruída quando a sua restituição não seja solicitada no prazo máximo de um ano após a caducidade do certificado de registo de candidatura.
+
+8 - Em caso de impugnação jurisdicional, a documentação relativa aos candidatos só pode ser destruída ou restituída após a execução de decisão jurisdicional não suscetível de recurso.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 52/2024 - Diário da República n.º 35/2024, Série I de 2024-02-19](https://diariodarepublica.pt/dr/detalhe/portaria/52-2024-852994096), em vigor a partir de 2024-02-20
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 40/2021 - Diário da República n.º 36/2021, Série I de 2021-02-22](https://diariodarepublica.pt/dr/detalhe/portaria/40-2021-158052100), em vigor a partir de 2021-02-23

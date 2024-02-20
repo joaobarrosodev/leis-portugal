@@ -6,11 +6,11 @@
 
 [Artigo 2.º — Valor máximo de rendimentos](artigo-0002.md)
 
-[Artigo 3.º — Ocupação mínima dos alojamentos](artigo-0003.md)
+[Artigo 3.º — Tipologia adequada dos alojamentos](artigo-0003.md)
 
-[Artigo 4.º — Elementos a apresentar para registo de candidatura](artigo-0004.md)
+[Artigo 4.º — Elementos necessários ao registo de candidatura](artigo-0004.md)
 
-[Artigo 5.º — Certificado de registo da candidatura](artigo-0005.md)
+[Artigo 5.º — Certificado de registo de candidatura](artigo-0005.md)
 
 [Artigo 6.º — Comunicações e notificações](artigo-0006.md)
 

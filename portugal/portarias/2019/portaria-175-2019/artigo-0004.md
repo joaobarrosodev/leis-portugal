@@ -1,45 +1,49 @@
-###### Artigo 4.º — Elementos a apresentar para registo de candidatura
+###### Artigo 4.º — Elementos necessários ao registo de candidatura
 
-1 - O registo de candidaturas no âmbito do Programa de Arrendamento Acessível é feito na respetiva plataforma eletrónica mediante a apresentação dos seguintes elementos:
+1 - Para efeitos do registo de candidatura a alojamento no âmbito do Programa de Apoio ao Arrendamento na plataforma eletrónica, são necessários os seguintes elementos de informação:
 
-a) Definição do âmbito da procura:
+a) Identificação completa de todos os elementos do agregado habitacional, nomeadamente, o nome completo, a data de nascimento, o número e validade do bilhete de identidade, do cartão de cidadão ou da autorização de residência ou de permanência, o número de identificação fiscal (NIF) e o endereço de correio eletrónico adotado para efeitos de comunicação no âmbito do referido Programa;
 
-i) Finalidade de arrendamento pretendida, nos termos do n.º 1 do artigo 6.º do Decreto-Lei n.º 68/2019, de 22 de maio;
+b) Indicação dos elementos do agregado habitacional que possuem a condição de candidatos, distinguindo, entre estes, os que adquirem essa condição nos termos do artigo 13.º do Decreto-Lei n.º 68/2019, de 22 de maio, na sua redação atual;
 
-ii) Modalidade de alojamento pretendida, nos termos do artigo 9.º do Decreto-Lei n.º 68/2019, de 22 de maio;
+c) Finalidade de arrendamento pretendida, nos termos do n.º 1 do artigo 6.º do Decreto-Lei n.º 68/2019, de 22 de maio, na sua redação atual;
 
-b) Identificação completa dos elementos do agregado habitacional e dos seus rendimentos, designadamente, pela apresentação das seguintes informações:
+d) Modalidade de alojamento pretendida, nos termos do artigo 9.º do Decreto-Lei n.º 68/2019, de 22 de maio, na sua redação atual;
 
-i) Identificação de todos os elementos do agregado habitacional, contendo para cada um deles o nome completo, a data de nascimento, o número e validade do bilhete de identidade, do cartão de cidadão ou da autorização de residência ou de permanência, o número de identificação fiscal (NIF) e o endereço de correio eletrónico adotado para efeito de comunicação no âmbito do Programa de Arrendamento Acessível;
+e) Rendimentos de cada um dos candidatos relevantes para a determinação do rendimento anual, nos termos do artigo 14.º do Decreto-Lei n.º 68/2019, de 22 de maio, na sua redação atual.
 
-ii) Indicação dos membros do agregado habitacional que possuem a condição de candidatos, distinguindo entre estes os que adquirem essa condição nos termos do artigo 13.º do Decreto-Lei n.º 68/2019, de 22 de maio;
+2 - Quando a finalidade de arrendamento pretendida for 'residência temporária para estudantes e formandos, bem como para formadores, técnicos especializados e pessoal docente e não docente de todos os níveis de educação ou formação escolar e profissional', nos termos do n.º 2 do artigo 6.º do Decreto-Lei n.º 68/2019, de 22 de maio, na sua redação atual, são necessários, adicionalmente, os seguintes elementos de informação:
 
-iii) Rendimentos de cada um dos candidatos relevantes para a determinação do rendimento anual do agregado habitacional, nos termos do artigo 14.º do Decreto-Lei n.º 68/2019, de 22 de maio;
+a) Identificação do concelho do domicílio fiscal;
 
-iv) Nos casos previstos no artigo 13.º do Decreto-Lei n.º 68/2019, de 22 de maio:
+b) Documentação que ateste a finalidade de residência temporária, designadamente:
 
-Quantia mensal fixa destinada ao pagamento da renda a que se refere o n.º 2 do mesmo artigo;
+i) Comprovativo do vínculo laboral, vigente no ano da candidatura, no caso dos formadores, técnicos especializados e pessoal docente e não docente;
 
-Identificação do fiador, incluindo o nome completo, o número e validade do bilhete de identidade ou cartão de cidadão e o NIF;
+ii) Comprovativo de inscrição ou matrícula em qualquer nível de educação ou formação escolar e profissional, vigente no ano da candidatura, no caso dos estudantes ou formandos.
 
-Quando a finalidade for «residência temporária de estudantes do ensino superior», concelho do domicílio fiscal dos candidatos à data da candidatura;
+3 - Quando o agregado habitacional for composto por estudantes ou formandos dependentes que pretendam adquirir a condição de candidatos, nos termos do artigo 13.º do Decreto-Lei n.º 68/2019, de 22 de maio, na sua redação atual, são necessários, ainda, os seguintes elementos de informação:
 
-c) Documentos:
+a) Identificação do fiador, incluindo o nome completo, o número e validade do bilhete de identidade ou cartão de cidadão e o NIF;
 
-i) Nos casos previstos no artigo 13.º do Decreto-Lei n.º 68/2019, de 22 de maio:
+b) Quantia mensal fixa destinada ao pagamento da renda;
 
-Comprovativo de inscrição, vigente no ano da candidatura, como aluno no ensino secundário ou num ciclo de estudos conferente de grau ou diploma de ensino superior, ou como formando num curso de formação profissional de dupla certificação desenvolvido no âmbito do sistema nacional de qualificações;
+c) Declaração de fiança.
 
-Declaração de fiança em conformidade com o disposto no n.º 2 do mesmo artigo;
+4 - Os elementos de informação previstos nos números anteriores são facultados pelo candidato, sem prejuízo do disposto no número seguinte.
 
-ii) Documentos comprovativos dos rendimentos indicados na subalínea iii) da alínea anterior, designadamente:
+5 - O candidato fica dispensado de facultar os elementos de informação previstos nos n.os 1 a 3 sempre que o IHRU, I. P., os obtenha com recurso aos mecanismos de interoperabilidade estabelecidos com as entidades das áreas das finanças e da segurança social e com as demais entidades públicas competentes na matéria.
 
-No caso previsto no n.º 1 do artigo 14.º do Decreto-Lei n.º 68/2019, de 22 de maio, o comprovativo da última declaração do Imposto sobre o Rendimento das Pessoas Singulares cuja liquidação se encontre disponível;
+6 - Os elementos de informação obtidos pelo IHRU, I. P., com recurso aos mecanismos de interoperabilidade estabelecidos com as entidades das áreas das finanças e da segurança social e com as demais entidades públicas competentes na matéria prevalecem sobre quaisquer outros facultados pelo candidato, sem prejuízo do disposto no número seguinte.
 
-No caso previsto na alínea a) do n.º 2 do artigo 14.º do Decreto-Lei n.º 68/2019, de 22 de maio, os documentos comprovativos dos rendimentos efetivamente auferidos no ano fiscal anterior à data de registo da candidatura;
+7 - Caso o candidato detete alguma desconformidade ou incompletude nos elementos de informação obtidos pelo IHRU, I. P., com recurso aos mecanismos de interoperabilidade estabelecidos com as entidades das áreas das finanças e da segurança social e com as demais entidades públicas competentes na matéria, deve proceder à sua regularização junto das próprias entidades públicas.
 
-No caso previsto na alínea b) do n.º 2 do artigo 14.º do Decreto-Lei n.º 68/2019, de 22 de maio, declaração justificativa da modificação relevante na fonte de rendimento regular ali prevista, acompanhada dos documentos comprovativos dos rendimentos efetivamente auferidos desde a data de ocorrência dessa modificação.
+8 - O modelo de formulário de registo de candidatura é definido pelo IHRU, I. P., e deve prever:
 
-2 - O modelo de formulário de inscrição é definido pelo Instituto da Habitação e da Reabilitação Urbana, I. P. (IHRU, I. P.).
+a) Confirmação expressa, por parte dos candidatos, da veracidade e atualidade dos elementos de informação previstos nos n.os 1 a 3;
+
+b) Autorização dos candidatos à entidade gestora para confirmar, junto das entidades emitentes dos documentos comprovativos apresentados, os dados indicados nesses documentos e no registo da candidatura respeitantes aos próprios ou aos dependentes a seu cargo (menores e maiores acompanhados).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 52/2024 - Diário da República n.º 35/2024, Série I de 2024-02-19](https://diariodarepublica.pt/dr/detalhe/portaria/52-2024-852994096), em vigor a partir de 2024-02-20
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 40/2021 - Diário da República n.º 36/2021, Série I de 2021-02-22](https://diariodarepublica.pt/dr/detalhe/portaria/40-2021-158052100), em vigor a partir de 2021-02-23
