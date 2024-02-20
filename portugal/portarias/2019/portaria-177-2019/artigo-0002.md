@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Condições mínimas de segurança, salubridade e conforto
 
-As condições mínimas de segurança, salubridade e conforto exigíveis aos alojamentos a disponibilizar no âmbito de Programa de Arrendamento Acessível, previstas na alínea a) do artigo 8.º do Decreto-Lei n.º 68/2019, de 22 de maio, são, cumulativamente, as seguintes:
+As condições mínimas de segurança, salubridade e conforto exigíveis aos alojamentos a disponibilizar no âmbito do Programa de Apoio ao Arrendamento, previstas na alínea a) do artigo 8.º do Decreto-Lei n.º 68/2019, de 22 de maio, na sua redação atual, são, cumulativamente, as seguintes:
 
 a) Nas partes comuns do edifício onde se localiza o alojamento, nomeadamente, na estrutura, cobertura, paredes, pavimentos, escadas, janelas, portas e instalações técnicas, não devem existir anomalias aparentes que constituam risco para a segurança ou para a saúde dos moradores, ou que prejudiquem a normal utilização desses espaços;
 
@@ -17,3 +17,5 @@ iv) Devem existir instalações adequadas e funcionais de eletricidade, de distr
 v) Não devem existir anomalias aparentes que constituam risco para a segurança, a saúde ou a normal utilização da habitação, nomeadamente nas paredes, pavimentos, tetos, escadas, portas, janelas e nas instalações de água, eletricidade ou gás.
 
 c) Quando se trate de «parte de habitação», além dos requisitos definidos na subalínea ii) da alínea anterior, o quarto deve ter acesso através de espaço de circulação, sala ou cozinha.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 59/2024 - Diário da República n.º 35/2024, Série I de 2024-02-19](https://diariodarepublica.pt/dr/detalhe/portaria/59-2024-852994103), em vigor a partir de 2024-02-20

@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Ficha do alojamento](artigo-0003.md)
 
-[Artigo 4.º — Elementos instrutórios](artigo-0004.md)
+[Artigo 4.º — Elementos necessários à inscrição de alojamentos](artigo-0004.md)
 
 [Artigo 5.º — Certificado de inscrição do alojamento](artigo-0005.md)
 
