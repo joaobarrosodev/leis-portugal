@@ -10,8 +10,10 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
-[Anexo I — (a que se refere o artigo 2.º)](anexo-i/anexo.md)
+[Assinatura](assinatura.md)
 
-[Anexo II — (a que se refere o artigo 3.º)](anexo-ii/anexo.md)
+[Anexo I — Limites gerais de preço de renda por tipologia](anexo-i/anexo.md)
 
-[Anexo III — (a que se refere o artigo 3.º)](anexo-iii/anexo.md)
+[Anexo II — Fórmula de cálculo do valor de referência do preço de renda da habitação](anexo-ii/anexo.md)
+
+[Anexo III — Fórmula de cálculo do valor de referência do preço de renda de partes de habitação](anexo-iii/anexo.md)

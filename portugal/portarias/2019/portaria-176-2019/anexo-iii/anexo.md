@@ -1,8 +1,8 @@
-## Anexo III — (a que se refere o artigo 3.º)
+## Anexo III — Fórmula de cálculo do valor de referência do preço de renda de partes de habitação
 
-Fórmula de cálculo do valor de referência do preço de renda de partes de habitação
+(a que se refere o artigo 3.º)
 
-O valor de referência do preço de renda mensal de uma parte de habitação, aplicável no âmbito do Programa de Arrendamento Acessível, resulta da seguinte expressão:
+O valor de referência do preço de renda mensal de uma parte de habitação, aplicável no âmbito do Programa de Apoio ao Arrendamento, resulta da seguinte expressão:
 
 Vref(índice ph) = Vref(índice h) x Auq/Aut
 
@@ -16,4 +16,4 @@ Auq - Área útil do quarto integrante da parte de habitação em causa, majorad
 
 Aut - Área útil do total dos quartos da habitação.
 
-112357428
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 53/2024 - Diário da República n.º 35/2024, Série I de 2024-02-19](https://diariodarepublica.pt/dr/detalhe/portaria/53-2024-852994097), em vigor a partir de 2024-02-20.

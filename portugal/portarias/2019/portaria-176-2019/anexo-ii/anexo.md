@@ -1,8 +1,8 @@
-## Anexo II — (a que se refere o artigo 3.º)
+## Anexo II — Fórmula de cálculo do valor de referência do preço de renda da habitação
 
-Fórmula de cálculo do valor de referência do preço de renda da habitação
+(a que se refere o artigo 3.º)
 
-1 - O valor de referência do preço de renda mensal aplicável a uma habitação no âmbito do Programa de Arrendamento Acessível resulta da seguinte expressão:
+1 - O valor de referência do preço de renda mensal aplicável a uma habitação no âmbito do Programa de Apoio ao Arrendamento resulta da seguinte expressão:
 
 Vref(índice h) = A x Ce x Cq x Varr
 
@@ -50,17 +50,11 @@ Tipo de edifício:
 
 Apartamento - 0,00
 
-Moradia em banda - +0,05
-
-Moradia geminada - +0,07
-
-Moradia isolada - +0,09
+Moradia unifamiliar - +0,09
 
 Piso (no caso de apartamento):
 
-Sótão - 0,01
-
-Piso elevado - 0,02
+Piso elevado - +0,02
 
 Rés-do-chão - 0,00
 
@@ -82,15 +76,15 @@ Estacionamento:
 
 Sem estacionamento - 0,00
 
-Um lugar - +0,03
+Coletivo - +0,03
 
-Dois lugares ou mais - +0,04
+Individual - +0,04
 
 Equipamentos de cozinha:
 
-Habitação não equipada - 0,00
+Habitação sem cozinha equipada - 0,00
 
-Habitação equipada - +0,03
+Habitação com cozinha equipada - +0,03
 
 Mobiliário:
 
@@ -108,26 +102,18 @@ Satisfatório - 0,00
 
 7 - Para efeitos de aplicação da tabela referida no número anterior considera-se:
 
-a) «Apartamento», uma habitação que ocupa parte de um edifício, sendo o acesso direto ou através de espaços comuns;
+a) «Habitação com cozinha equipada», uma habitação com, pelo menos, fogão, frigorífico e esquentador/cilindro;
 
-b) «Moradia», uma habitação que ocupa a totalidade do edifício, sendo designada de: «isolada», quando o edifício está completamente separado de qualquer outro edifício (com exceção dos seus anexos); «geminada», quando o edifício está justaposto a outro através de uma empena; ou «em banda», quando o edifício está justaposto a outros através de duas empenas;
+b) «Habitação mobilada», uma habitação com, pelo menos, camas, colchões, roupeiros, mesa de refeições e cadeiras para o número mínimo de ocupantes, bem como um sofá ou cadeirão;
 
-c) «Sótão», o piso situado no desvão da cobertura inclinada de um edifício;
+c) «Primeira utilização», habitação nova ou que vai ser objeto da primeira utilização após uma reabilitação da qual resulta a ausência de anomalias aparentes;
 
-d) «Rés-do-chão», o piso que se encontra junto à cota da soleira da entrada principal do edifício;
+d) Estado de conservação «Bom», habitação sem anomalias ou com anomalias pontuais que apenas prejudicam o aspeto;
 
-e) «Cave», um piso abaixo do rés-do-chão;
+e) Estado de conservação «Satisfatório», habitação com anomalias extensas que apenas prejudicam o aspeto ou anomalias pontuais que prejudicam o uso.
 
-f) «Estacionamento», um ou mais lugares de estacionamento privativos afetos à habitação;
-
-g) «Habitação equipada», uma habitação com, pelo menos, fogão, frigorífico e esquentador/cilindro;
-
-h) «Habitação mobilada», uma habitação com, pelo menos, camas, colchões, roupeiros, mesa de refeições e cadeiras para o número mínimo de ocupantes, bem como um sofá ou cadeirão;
-
-i) «Primeira utilização», habitação nova ou que vai ser objeto da primeira utilização após uma reabilitação da qual resulta a ausência de anomalias aparentes;
-
-j) Estado de conservação «Bom», habitação sem anomalias ou com anomalias pontuais que apenas prejudicam o aspeto;
-
-k) Estado de conservação «Satisfatório», habitação com anomalias extensas que apenas prejudicam o aspeto ou anomalias pontuais que prejudicam o uso.
+f) Aos demais conceitos dos coeficientes de qualidade e conforto (Cq) previstos no número anterior aplica-se o disposto no Decreto-Lei n.º 287/2003, de 12 de novembro, na sua redação atual, que aprova o Código do Imposto Municipal sobre Imóveis.
 
 8 - O valor mediano das rendas por metro quadrado corresponde ao último valor divulgado pelo Instituto Nacional de Estatística, I. P., para a unidade territorial de menor escala disponível em que se localiza o alojamento (freguesia, concelho ou NUTS III).
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 53/2024 - Diário da República n.º 35/2024, Série I de 2024-02-19](https://diariodarepublica.pt/dr/detalhe/portaria/53-2024-852994097), em vigor a partir de 2024-02-20.
