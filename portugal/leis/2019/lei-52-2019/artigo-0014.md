@@ -14,4 +14,8 @@ b) Ocorram factos ou circunstâncias que obriguem a novas inscrições nos termo
 
 5 - Para efeitos do cumprimento do dever de apresentação referido no número anterior, as entidades em que os titulares exerciam funções procedem à notificação prévia destes, com a antecedência mínima de 30 dias em relação ao termo do prazo de três anos.
 
+6 - As declarações previstas no presente artigo devem indicar os factos que originaram o aumento do ativo patrimonial, a redução do passivo ou o aumento de vantagens patrimoniais futuras, quando de valor superior a 50 vezes o salário mínimo nacional em vigor à data da declaração.
+
 > Nota: [Artigo 8.º, Lei n.º 4/2022 - Diário da República n.º 4/2022, Série I de 2022-01-06](https://diariodarepublica.pt/dr/detalhe/lei/4-2022-177160321) A presente lei entra em vigor no primeiro dia da XV Legislatura.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2022 - Diário da República n.º 4/2022, Série I de 2022-01-06](https://diariodarepublica.pt/dr/detalhe/lei/4-2022-177160321)

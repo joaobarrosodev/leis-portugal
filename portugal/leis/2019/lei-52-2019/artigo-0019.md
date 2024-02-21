@@ -18,4 +18,8 @@ d) Pelos órgãos dirigentes das entidades autónomas e entidades reguladoras.
 
 5 - Nenhuma disposição de qualquer código de conduta pode restringir as normas constitucionais e derrogar as normas legais atinentes aos estatutos próprios dos titulares de cargos públicos ou equiparados ou condicionar as condições de exercício do respetivo cargo ou função.
 
+6 - Em caso de ausência de identificação do organismo designado no n.º 1 do artigo 16.º são subsidiariamente responsáveis pelo cumprimento da norma as entidades hierárquicas do competente serviço ou organismo ou os serviços técnicos de apoio aos órgãos eletivos, conforme os casos.
+
 > Nota: [Artigo 8.º, Lei n.º 4/2022 - Diário da República n.º 4/2022, Série I de 2022-01-06](https://diariodarepublica.pt/dr/detalhe/lei/4-2022-177160321) A presente lei entra em vigor no primeiro dia da XV Legislatura.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2022 - Diário da República n.º 4/2022, Série I de 2022-01-06](https://diariodarepublica.pt/dr/detalhe/lei/4-2022-177160321)

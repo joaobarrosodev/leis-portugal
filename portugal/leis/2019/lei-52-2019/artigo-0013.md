@@ -8,11 +8,13 @@ a) A indicação total dos rendimentos brutos, com indicação da sua fonte, con
 
 b) A descrição dos elementos do seu ativo patrimonial, de que sejam titulares ou cotitulares, nomeadamente através de herança indivisa, bem como dos elementos patrimoniais de que seja possuidor, detentor, gestor, comodatário ou arrendatário, por si ou por interposta pessoa coletiva ou singular, existentes no País ou no estrangeiro, ordenados por grandes rubricas, designadamente do património imobiliário, de quotas, ações ou outras partes sociais do capital de sociedades civis ou comerciais, de direitos sobre barcos, aeronaves ou veículos automóveis, bem como de carteiras de títulos, contas bancárias a prazo, aplicações financeiras equivalentes e desde que superior a 50 salários mínimos, contas bancárias à ordem e direitos de crédito;
 
-c) A descrição do seu passivo, designadamente em relação ao Estado ou quaisquer pessoas singulares ou coletivas, nomeadamente a instituições de crédito e a quaisquer empresas, públicas ou privadas, no País ou no estrangeiro;
+c) A descrição do seu passivo, designadamente em relação ao Estado ou quaisquer pessoas singulares ou coletivas, nomeadamente a instituições de crédito e a quaisquer empresas, públicas ou privadas, no País ou no estrangeiro, incluindo garantias patrimoniais de que seja beneficiário;
 
-d) A menção de cargos sociais que exerçam ou tenham exercido nos três anos que precederam a declaração, no País ou no estrangeiro, em empresas, fundações ou associações.
+d) A promessa de vantagem patrimonial, efetivamente contratualizada ou aceite durante o exercício de funções ou nos três anos após o seu termo, ainda que implique concretização futura;
 
-e) A menção da filiação, participação ou desempenho de quaisquer funções em quaisquer entidades de natureza associativa, exercidas nos últimos três anos ou a exercer cumulativamente com o mandato, desde que essa menção não seja suscetível de revelar dados constitucionalmente protegidos como sejam os relativos à saúde, orientação sexual, filiação sindical ou convicções religiosas ou políticas, casos em que tal menção é meramente facultativa.
+e) A menção de cargos sociais que exerçam ou tenham exercido nos três anos que precederam a declaração, no País ou no estrangeiro, em empresas, fundações ou associações.
+
+f) A menção da filiação, participação ou desempenho de quaisquer funções em quaisquer entidades de natureza associativa, exercidas nos últimos três anos ou a exercer cumulativamente com o mandato, desde que essa menção não seja suscetível de revelar dados constitucionalmente protegidos como sejam os relativos à saúde, orientação sexual, filiação sindical ou convicções religiosas ou políticas, casos em que tal menção é meramente facultativa.
 
 3 - A declaração referida também deve incluir os atos e atividades suscetíveis de gerar incompatibilidades e impedimentos, designadamente:
 
@@ -47,6 +49,10 @@ iii) Participação em associações profissionais ou representativas de interes
 5 - Os serviços administrativos das entidades em que se integrem os titulares de cargos a que se aplica a presente lei comunicam à entidade responsável pela análise e fiscalização das declarações apresentadas a data do início e da cessação das correspondentes funções.
 
 6 - A publicitação, nos termos do artigo 17.º, dos elementos constantes do campo do registo de interesses integrado na declaração única deve permitir visualizar autonomamente os cargos, as funções e as atividades exercidos em acumulação com o mandato e aqueles exercidos nos três anos anteriores.
+
+> Nota: [Artigo 8.º, Lei n.º 4/2022 - Diário da República n.º 4/2022, Série I de 2022-01-06](https://diariodarepublica.pt/dr/detalhe/lei/4-2022-177160321) A presente lei entra em vigor no primeiro dia da XV Legislatura.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2022 - Diário da República n.º 4/2022, Série I de 2022-01-06](https://diariodarepublica.pt/dr/detalhe/lei/4-2022-177160321)
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 58/2021 - Diário da República n.º 160/2021, Série I de 2021-08-18](https://diariodarepublica.pt/dr/detalhe/lei/58-2021-169780049), em vigor a partir de 2021-08-23
 

@@ -6,14 +6,16 @@
 
 3 - O antigo titular de cargo abrangido pelas obrigações declarativas previstas nos artigos 13.º e 14.º, que após a notificação prevista no n.º 1, não apresentar as respetivas declarações, incorre em inibição por período de um a cinco anos para o exercício de cargo que obrigue à referida declaração e que não corresponda ao exercício de funções como magistrado de carreira.
 
-4 - Sem prejuízo do disposto nos números anteriores, a não apresentação intencional das declarações previstas nos artigos 13.º e 14.º, após notificação, é punida por crime de desobediência qualificada, com pena de prisão até 3 anos.
+4 - Para efeitos do disposto nos números anteriores, as entidades em que se integrem os titulares de cargos a que se aplica a presente lei comunicam à entidade responsável pela análise e fiscalização das declarações apresentadas a data do início e da cessação de funções.
 
-5 - Quando a não apresentação intencional das declarações referidas no número anterior não tenha sido acompanhada de qualquer omissão de declaração de rendimentos ou elementos patrimoniais perante a autoridade tributária durante o período do exercício de funções, a conduta é punida com pena de multa até 360 dias.
+5 - (Revogado.)
 
-6 - Quem, mesmo após a notificação prevista no n.º 1, omitir da declaração apresentada, com intenção de os ocultar, elementos patrimoniais ou rendimentos que estava obrigado a declarar em valor superior a 50 salários mínimos mensais, é punido com pena de prisão até 3 anos.
+6 - (Revogado.)
 
-7 - Os acréscimos patrimoniais não justificados apurados ao abrigo do regime fiscal tributário, de valor superior a 50 salários mínimos mensais, são tributados, para efeitos de IRS, à taxa especial de 80 %.
+7 - (Reinserido como n.º 4 do artigo 18.º -A.)
 
-8 - Para efeitos do disposto nos n.os 1, 2 e 3, as entidades em que se integrem os titulares de cargos a que se aplica a presente lei comunicam à entidade responsável pela análise e fiscalização das declarações apresentadas a data do início e da cessação de funções.
+8 - (Revogado.)
 
 > Nota: [Artigo 8.º, Lei n.º 4/2022 - Diário da República n.º 4/2022, Série I de 2022-01-06](https://diariodarepublica.pt/dr/detalhe/lei/4-2022-177160321) A presente lei entra em vigor no primeiro dia da XV Legislatura.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2022 - Diário da República n.º 4/2022, Série I de 2022-01-06](https://diariodarepublica.pt/dr/detalhe/lei/4-2022-177160321)

@@ -18,6 +18,10 @@
 
 [Artigo 6.º — Exclusividade](artigo-0006.md)
 
+[Artigo 6.º-A — Garantias de trabalho e benefícios sociais dos membros do Governo](artigo-0006-a.md)
+
+[Artigo 6.º-B — Garantias de outros titulares de cargos políticos](artigo-0006-b.md)
+
 [Artigo 7.º — Autarcas](artigo-0007.md)
 
 [Artigo 8.º — Atividades anteriores](artigo-0008.md)
@@ -43,6 +47,8 @@
 [Artigo 17.º — Acesso e publicidade](artigo-0017.md)
 
 [Artigo 18.º — Incumprimento das obrigações declarativas](artigo-0018.md)
+
+[Artigo 18.º-A — Desobediência qualificada e ocultação intencional de património](artigo-0018-a.md)
 
 [Artigo 19.º — Códigos de Conduta](artigo-0019.md)
 

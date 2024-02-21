@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-07-31 | Lei n.º 52/2019 |
 | 2020-11-14 | Lei n.º 69/2020 |
 | 2021-08-23 | Lei n.º 58/2021 |
+| 2024-02-21 | Lei n.º 26/2024 e mais 1 ato |

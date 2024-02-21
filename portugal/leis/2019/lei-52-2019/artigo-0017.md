@@ -26,7 +26,7 @@ f) Relativamente ao passivo, apenas é disponibilizado para consulta a identific
 
 4 - Salvo o disposto no número seguinte, os campos da declaração relativos ao registo de interesses são publicados nas páginas eletrónicas da entidade responsável pela análise e fiscalização das declarações apresentadas e da entidade de cujos órgãos o declarante seja titular, podendo esta última fazê-lo em página própria ou mediante remissão para o sítio da Internet da primeira, com observância do disposto no n.º 2.
 
-5 - Com observância do disposto nos n.os 2 e 3, os campos relativos a rendimento e património constantes da declaração, bem como os elementos da declaração referidos na alínea e) do n.º 2 do artigo 13.º, podem ser consultados, sem faculdade de cópia, mediante requerimento fundamentado com identificação do requerente, que fica registado na entidade responsável pela análise e fiscalização das declarações apresentadas:
+5 - Com observância do disposto nos n.os 2 e 3, os campos relativos a rendimentos e património constantes da declaração, bem como os elementos da declaração referidos na alínea f) do n.º 2 do artigo 13.º, podem ser consultados, sem faculdade de reprodução, mediante requerimento fundamentado com identificação do requerente, que fica registado na entidade responsável pela análise e fiscalização das declarações apresentadas:
 
 a) Presencialmente, junto da entidade;
 
@@ -49,5 +49,9 @@ b) Remotamente, mediante atribuição ao requerente de uma credencial de acesso 
 13 - A Comissão parlamentar competente em matéria de aplicação do Estatuto dos Deputados tem acesso eletrónico em tempo real à declaração de interesses apresentadas pelos Deputados à Assembleia da República e pelos membros do Governo, para efeitos de cumprimento das suas atribuições e competências previstas no Estatuto dos Deputados.
 
 14 - Com exceção do disposto no n.º 4, a declaração única não pode ser objeto de divulgação, designadamente em sítio da Internet ou nas redes sociais.
+
+> Nota: [Artigo 8.º, Lei n.º 4/2022 - Diário da República n.º 4/2022, Série I de 2022-01-06](https://diariodarepublica.pt/dr/detalhe/lei/4-2022-177160321) A presente lei entra em vigor no primeiro dia da XV Legislatura.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2022 - Diário da República n.º 4/2022, Série I de 2022-01-06](https://diariodarepublica.pt/dr/detalhe/lei/4-2022-177160321)
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 58/2021 - Diário da República n.º 160/2021, Série I de 2021-08-18](https://diariodarepublica.pt/dr/detalhe/lei/58-2021-169780049), em vigor a partir de 2021-08-23

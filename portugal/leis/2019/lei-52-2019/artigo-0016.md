@@ -20,4 +20,8 @@ b) Que configurem uma conduta socialmente adequada e conforme aos usos e costume
 
 8 - O disposto na presente lei não se aplica às ofertas de bens e serviços, à aceitação de convites e à hospitalidade que tenha como destinatários os partidos políticos, incluindo os respetivos grupos parlamentares, através dos seus órgãos, delegações ou representações suas, sem prejuízo das regras decorrentes do regime jurídico do financiamento dos partidos políticos e das campanhas eleitorais.
 
+9 - O incumprimento do disposto nos n.os 1, 2 e 6 com intenção de apropriação de vantagem indevida é suscetível de responsabilidade, nos termos do crime de recebimento ou oferta indevidos de vantagem, nos termos da lei que determina os crimes de responsabilidade dos titulares de cargos políticos.
+
 > Nota: [Artigo 8.º, Lei n.º 4/2022 - Diário da República n.º 4/2022, Série I de 2022-01-06](https://diariodarepublica.pt/dr/detalhe/lei/4-2022-177160321) A presente lei entra em vigor no primeiro dia da XV Legislatura.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2022 - Diário da República n.º 4/2022, Série I de 2022-01-06](https://diariodarepublica.pt/dr/detalhe/lei/4-2022-177160321)
