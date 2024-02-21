@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Regime aplicável após cessação de funções
 
-1 - Os titulares de cargos políticos de natureza executiva não podem exercer, pelo período de três anos contado a partir da data da cessação do respetivo mandato, funções em empresas privadas que prossigam atividades no setor por eles diretamente tutelado e que, no período daquele mandato, tenham sido objeto de operações de privatização, tenham beneficiado de incentivos financeiros ou de sistemas de incentivos e benefícios fiscais de natureza contratual, ou relativamente às quais se tenha verificado uma intervenção direta do titular de cargo político.
+1 - Os titulares de cargos políticos de natureza executiva não podem exercer, pelo período de três anos contado a partir da data da cessação do respetivo mandato, por si ou através de entidade em que detenham participação, funções em empresas privadas que prossigam atividades no setor por eles diretamente tutelado e que, no período daquele mandato, tenham sido objeto de operações de privatização, tenham beneficiado de incentivos financeiros ou de sistemas de incentivos e benefícios fiscais de natureza contratual, ou relativamente às quais se tenha verificado uma intervenção direta do titular de cargo político.
 
 2 - Excetua-se do disposto no número anterior o regresso à empresa ou atividade exercida à data da investidura no cargo.
 
@@ -19,3 +19,5 @@ c) Decorrentes de regresso a carreira anterior;
 d) Em caso de ingresso por concurso;
 
 e) Em caso de indicação pelo Estado Português ou em sua representação.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 25/2024 - Diário da República n.º 36/2024, Série I de 2024-02-20](https://diariodarepublica.pt/dr/detalhe/lei/25-2024-853137719), em vigor a partir de 2024-02-21
