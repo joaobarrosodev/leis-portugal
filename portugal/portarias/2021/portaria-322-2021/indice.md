@@ -34,7 +34,7 @@
 
 [Artigo 16.º — Responsabilidade técnica e operacional](artigo-0016.md)
 
-[Artigo 17.º — Encargos com remunerações](artigo-0017.md)
+[Artigo 17.º — Encargos](artigo-0017.md)
 
 [Artigo 18.º — Suspensão de transferências](artigo-0018.md)
 
