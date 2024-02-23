@@ -1,0 +1,3 @@
+# Resolução do Conselho de Ministros n.º 27/2024
+
+[Diploma](preambulo.md)
