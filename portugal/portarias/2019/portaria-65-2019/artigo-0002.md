@@ -16,20 +16,22 @@ ii) Aos demais custos necessários à construção, nomeadamente o estaleiro e a
 
 iii) Ao terreno, infraestruturas, projeto, certificações, coordenação e segurança de obra, assistência técnica e fiscalização, administração e financiamento, impostos e taxas (incluindo IVA).
 
-e) «Edifício habitacional de custos controlados», o edifício ou imóvel unifamiliar ou multifamiliar em que a área bruta destinada às habitações de custos controlados e respetivas partes acessórias corresponde a, pelo menos, 75 % da sua área bruta total, sendo a área restante destinada a equipamentos complementares ou espaços de comércio e serviços;
+e) 'Edifício habitacional de custos controlados', o edifício ou imóvel unifamiliar ou multifamiliar em que a área bruta destinada às habitações de custos controlados e respetivas partes acessórias corresponde a, pelo menos, 70 % da sua área bruta total;
 
-f) «Equipamento complementar», os espaços construídos integrados no empreendimento habitacional, destinados, nomeadamente, a fins culturais, sociais, desportivos ou recreativos, que são funcionalmente complementares do empreendimento e prioritariamente afetos à utilização coletiva dos moradores;
+f) 'Equipamento complementar', os espaços construídos integrados no empreendimento habitacional, destinados, nomeadamente, a fins culturais, sociais, desportivos ou recreativos, que são funcionalmente complementares do empreendimento;
 
-g) «Empreendimento habitacional de custos controlados», o conjunto edificado em que a soma das áreas brutas das habitações de custos controlados e respetivas partes acessórias corresponde a, pelo menos, 75 % da sua área bruta total, sendo a área restante destinada a equipamentos complementares ou espaços de comércio e serviços;
+g) 'Empreendimento habitacional de custos controlados', o conjunto edificado em que a soma das áreas brutas das habitações de custos controlados e respetivas partes acessórias corresponde a, pelo menos, 70 % da sua área bruta total;
 
 h) «Espaço de comércio e serviços», o espaço construído integrado no empreendimento habitacional destinado, nomeadamente, ao comércio, restauração, serviços, logística e pequena indústria, prioritariamente orientado para servir os moradores;
 
-i) «Parte acessória», o espaço construído destinado a garagem individual, boxe de estacionamento, lugar de estacionamento, ou arrecadação afeto ao uso exclusivo de uma habitação;
+i) 'Parte acessória', o espaço construído destinado a garagem individual, boxe de estacionamento, lugar de estacionamento, ou arrecadação afeto ao uso exclusivo de uma habitação ou o espaço complementar de utilização comum afeto à socialização e à assistência aos moradores;
 
 j) «Unidade residencial», o edifício ou a parte de um edifício constituído por espaços independentes destinados a habitação ou a coabitação, e por espaços complementares de utilização comum afetos a socialização e a assistência aos moradores.
 
 k) «Reabilitação», a intervenção destinada a conferir adequadas características funcionais e de desempenho ambiental a edificado existente, tal como definidas no artigo 2.º do regime jurídico da reabilitação urbana, criado pelo Decreto-Lei n.º 307/2009, de 28 de outubro, e que desta resulte um nível de conservação no mínimo «bom», determinado nos termos do disposto no Decreto-Lei n.º 266-B/2012, de 31 de dezembro, na sua redação atual;
 
 l) 'Intervenções de grande reabilitação', as intervenções num edifício consideradas como 'intervenção média' ou 'intervenção profunda', nos termos do n.º 2 do anexo da Portaria n.º 301/2019, de 12 de setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 69-B/2024 - Diário da República n.º 39/2024, 1º Suplemento, Série I de 2024-02-23](https://diariodarepublica.pt/dr/detalhe/portaria/69-b-2024-853692258), em vigor a partir de 2024-02-24
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 281/2021 - Diário da República n.º 234/2021, Série I de 2021-12-03](https://diariodarepublica.pt/dr/detalhe/portaria/281-2021-175336202), em vigor a partir de 2021-12-04

@@ -26,6 +26,8 @@
 
 [Artigo 12.º](artigo-0012.md)
 
+[Artigo 12.º-A](artigo-0012-a.md)
+
 [Artigo 13.º](artigo-0013.md)
 
 [Artigo 14.º](artigo-0014.md)
@@ -52,6 +54,6 @@
 
 [Artigo 23.º](artigo-0023.md)
 
-[Anexo — Regras Técnicas da Habitação de Custos Controlados](anexo/anexo.md)
+[Anexo — Recomendações Técnicas para Habitação de Custos Controlados](anexo/anexo.md)
 
 [Assinatura](anexo/assinatura.md)
