@@ -56,7 +56,7 @@ c) Elaboram um relatório sobre as medidas de seguimento e submetem o mesmo à C
 
 Os Estados-Membros fornecem:
 
-b) No prazo de 20 dias após a chegada do navio ao porto, o relatório de viagem do observador a que se refere o n.º 11;
+b) O mais rapidamente possível, o relatório de viagem do observador a que se refere o n.º 11;
 
 c) Até 15 de fevereiro de cada ano, relativamente ao ano anterior, um relatório sobre o cumprimento das suas obrigações previstas no presente artigo.
 
@@ -70,63 +70,39 @@ c) Até 15 de fevereiro de cada ano, relativamente ao ano anterior, um relatóri
 
 Os observadores destacados a bordo dos navios exercem, pelo menos, as seguintes funções:
 
-a) Usando o modelo indicado no anexo II.M das MCE a que se refere o ponto 35 do anexo do presente Regulamento («relatório de viagem do observador»), registar para cada lanço/rede:
+a) Preencher o relatório de viagem do observador como estabelecido no anexo II.M das MCE a que se refere o ponto 35 do anexo, tendo em conta que a recolha de dados sobre os tubarões-da-gronelândia deve ser efetuada de modo a que os danos causados aos indivíduos amostrados sejam reduzidos ao mínimo;
 
-i) a quantidade de todas as capturas, por espécie, incluindo as devoluções e os indicadores de espécies de EMV, como referidos na parte VI do anexo I.E. das MCE a que se refere o ponto 3 do anexo do presente regulamento:
+b) Transmitir diariamente, antes das 12:00 UTC, ao CVP do Estado-Membro de pavilhão, em conformidade com o anexo II.G das MCE a que se refere o ponto 36 do anexo do presente regulamento, o relatório referente ao dia anterior, por divisão, mesmo que o navio não tenha pescado;
 
-— conforme consta dos diários de pesca e de produção do navio,
+c) Noticiar sem demora ao CVP qualquer discrepância em relação ao presente regulamento e quaisquer casos de obstrução, intimidação, interferência ou qualquer outra forma de impedir o observador de exercer as suas funções;
 
-— conforme estimada de forma independente pelo observador.
+d) Controlar a rotulagem dos produtos, o diário de produção e o plano de estiva do navio à luz dos requisitos estabelecidos nos artigos 24.º e 25.°, e registar no relatório de viagem do observador as eventuais discrepâncias detetadas;
 
-ii) quaisquer discrepâncias identificadas entre as diferentes fontes dos dados relativos às capturas;
+e) Registar qualquer interrupção ou interferência observada que afete o VMS;
 
-iii) tipo de arte de pesca, malhagem, dispositivos fixados à arte;
+f) Apresentar as informações constantes do anexo II.M das MCE a que se refere o ponto 35 do anexo, por via eletrónica, ao CVP e ao Estado do porto o mais rapidamente possível após a saída da Área de Regulamentação e, o mais tardar, aquando da chegada do navio ao porto para desembarque;
 
-iv) dados relativos ao esforço de pesca;
+g) Estar à disposição dos inspetores no mar ou no porto após a chegada do navio, a fim de prestar informações sobre as atividades de pesca do navio;
 
-v) latitude e longitude, profundidade de pesca;
-
-vi) no caso da pesca de arrasto, o tempo decorrido entre o final da fixação e o início da recuperação das artes de pesca. Em todos os outros casos, o tempo decorrido entre o início da operação de imersão e o final da recuperação das artes de pesca;
-
-b) Monitorizar o plano de estiva do navio referido no artigo 25.º e registar no relatório do observador as eventuais discrepâncias identificadas;
-
-c) Registar qualquer interrupção ou interferência que afete o VMS;
-
-d) Apenas regular os instrumentos do navio com o acordo do capitão do navio;
-
-e) Transmitir diariamente, quer o navio esteja a pescar ou não, antes das 12h00 UTC, ao CVP do Estado-Membro de pavilhão, em conformidade com o anexo II.G das MCE a que se refere o ponto 36 do anexo do presente regulamento, o relatório do observador por divisão de pesca;
-
-f) Efetuar as tarefas, nomeadamente para fins científicos, que lhe possam ser solicitadas pela NAFO;
-
-g) Transmitir o relatório do observador, em suporte informático, sempre que possível anexando-lhe as imagens conexas captadas pelo observador:
-
-i) o mais rapidamente possível após a saída da Área de Regulamentação e, o mais tardar, aquando da chegada do navio ao porto no Estado-Membro de pavilhão;
-
-ii) imediatamente após a chegada ao porto à autoridade local de inspeção no porto, em caso de inspeção no porto;
-
-h) Estar à disposição dos inspetores no mar ou no porto após a chegada do navio, para efeitos da investigação das atividades de pesca do navio;
-
-i) noticiar casos de incumprimento ao presente regulamento:
-
-i) utilizando o dispositivo de comunicação bidirecional independente, comunicar sem demora à autoridade competente do Estado-Membro de pavilhão do navio qualquer discrepância em relação ao presente regulamento, incluindo quaisquer casos de obstrução, intimidação, interferência ou qualquer outra forma de impedir o observador de exercer as suas funções, e
-
-ii) manter registos pormenorizados, incluindo imagens e vídeos pertinentes, de todas as circunstâncias e informações relativas a quaisquer casos de discrepâncias em relação ao presente regulamento, com vista à sua transmissão ao CVP do Estado-Membro de pavilhão, o mais rapidamente possível e, o mais tardar, aquando da chegada do navio ao porto.
+h) Manter registos pormenorizados, incluindo imagens e vídeos pertinentes, de todas as circunstâncias e informações relativas a quaisquer casos de discrepâncias em relação ao presente regulamento, com vista à sua transmissão ao CVP, o mais rapidamente possível e, o mais tardar, aquando da chegada do navio ao porto para desembarque.
 
 12.
 
 O capitão do navio que arvore o pavilhão de um Estado-Membro:
 
-a) Alarga a cooperação e assistência na medida do necessário para que o observador possa desempenhar as suas funções. No quadro dessa cooperação, é dado ao observador o acesso necessário às capturas, incluindo as suscetíveis de serem devolvidas ao mar;
+a) Alarga a cooperação e assistência na medida do necessário para que o observador possa desempenhar as suas funções, nomeadamente dando-lhe o acesso necessário às capturas mantidas a bordo e às devoluções, bem como aos documentos de registo das capturas (por exemplo, diário de pesca, diário de produção, plano de estiva);
 
 b) Proporciona alojamento e alimentação ao observador, em condições não inferiores às dos oficiais do navio. Se os alojamentos dos oficiais não estiverem disponíveis, o observador deve dispor de alojamento em condições tão próximas quanto possível das dos oficiais, mas não inferiores às proporcionadas à tripulação;
 
 c) Faculta aos observadores acesso a todas as áreas operacionais do navio necessárias para o cumprimento das suas funções, incluindo o porão do navio, as áreas de produção, a ponte, o equipamento de tratamento de lixo e o equipamento de comunicação e de navegação;
 
-d) Não obsta ao cumprimento das funções dos observadores, não os intimidam, perturbam nem influenciam, não os subornam nem tentam suborná-los;
+d) Não obsta, pessoalmente ou por intermédio dos seus agentes, empregados ou membros da tripulação, ao cumprimento das funções dos observadores, não os intimida, perturba nem influencia, não os suborna nem tenta suborná-los, nem compromete a sua segurança;
 
 e) Inclui o observador em todos os exercícios de emergência realizados a bordo; e
 
-f) Notifica o observador quando uma equipa de inspeção assinala a sua intenção de embarcar no navio.
+f) Notifica o observador quando uma equipa de inspeção assinala a sua intenção de embarcar no navio; e
+
+g) Fornece ao observador a bordo, em qualquer momento, um acesso independente e sem restrições à Internet, a menos que o observador disponha de um dispositivo de comunicação por satélite bidirecional plenamente operacional.
 
 13. Salvo acordo em contrário com outra parte contratante na NAFO ou com outro Estado-Membro de pavilhão, cabe a cada Estado-Membro remunerar os observadores por si destacados a bordo de um navio. O Estado-Membro de pavilhão pode autorizar os operadores de pesca a contribuir para os custos de remuneração dos observadores, sem prejuízo do disposto no n.º 14.
 
