@@ -4,4 +4,6 @@
 
 2 - Quando se conclua que a participação é infundada, dela se dá conhecimento ao membro visado e são emitidas as certidões que o mesmo entenda necessárias para a tutela dos seus direitos e interesses legítimos.
 
-3 - O procedimento disciplinar contra o bastonário ou contra qualquer membro do conselho deontológico em efetividade de funções só pode ser instaurado por deliberação da assembleia representativa, aprovada por maioria absoluta.
+3 - O procedimento disciplinar contra o bastonário ou contra qualquer membro em efetividade de funções do conselho deontológico ou do conselho de supervisão só pode ser instaurado por deliberação da assembleia representativa, aprovada por maioria absoluta.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/67-2023-225397113), em vigor a partir de 2024-03-01

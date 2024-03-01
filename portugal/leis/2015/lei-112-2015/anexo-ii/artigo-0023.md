@@ -4,7 +4,7 @@
 
 a) Zelar pelos direitos e interesses legítimos dos despachantes oficiais em tudo o que respeite ao exercício da sua profissão;
 
-b) Elaborar e emitir as diretivas, os formulários e as informações necessárias ao cumprimento do presente Estatuto e demais legislação e regulamentos aplicáveis;
+b) Elaborar e emitir as diretivas, os formulários e as informações necessárias ao cumprimento do presente Estatuto e demais legislação e regulamentos aplicáveis, contribuindo para a sua qualidade, reconhecimento e confiança pública;
 
 c) Elaborar os orçamentos ordinários, suplementares e plano de atividades e submetê-los à assembleia representativa para aprovação com o respetivo parecer do conselho fiscal;
 
@@ -16,7 +16,7 @@ f) Para efeitos do disposto nas alíneas a) e b) do artigo 29.º, deve o conselh
 
 g) Constituir grupos de trabalho técnicos, consultivos ou outros;
 
-h) Propor à assembleia representativa a fixação do valor das contribuições estatutárias;
+h) Propor à assembleia representativa a fixação do valor das contribuições estatutárias, sem prejuízo das competências do conselho de supervisão;
 
 i) Gerir o orçamento da Ordem;
 
@@ -26,11 +26,11 @@ k) Ocupar-se de tudo o que respeite à negociação e contratação de benefíci
 
 l) Organizar os referendos internos;
 
-m) Organizar os estágios e exames de acesso à profissão de despachante oficial, previstos na lei e no presente Estatuto;
+m) Organizar os cursos e exames de acesso à profissão de despachante oficial, previstos na lei e no presente Estatuto;
 
 n) Atribuir o título profissional;
 
-o) Elaborar e manter atualizado o registo oficial dos membros da Ordem;
+o) Elaborar e atualizar o registo dos seus membros, que, sem prejuízo do RGPD, deve ser público;
 
 p) Participar na elaboração de legislação relativa à Ordem e à profissão de despachante oficial;
 
@@ -38,7 +38,7 @@ q) Promover a solidariedade entre os despachantes oficiais e entre os titulares 
 
 r) Estabelecer e desenvolver as relações internacionais e as relações com os órgãos da Administração Pública central, regional e local;
 
-s) Executar as deliberações do conselho deontológico;
+s) Executar as deliberações do conselho deontológico e do conselho de supervisão;
 
 t) Contratar o diretor executivo;
 
@@ -51,3 +51,11 @@ w) Elaborar anualmente o regulamento de execução financeira;
 x) Elaborar e remeter às entidades competentes, nos prazos previstos na lei, o relatório sobre o desempenho das atribuições da Ordem;
 
 y) Elaborar e aprovar os seus regulamentos internos.
+
+z) Reconhecer qualificações profissionais obtidas fora de Portugal, nos termos da lei, do direito da União Europeia ou de convenção internacional, cujos processos, sem prejuízo do RGPD, devem ser públicos;
+
+aa) Propor à assembleia representativa a criação de novas especialidades e colégios de especialidades e, consultado o respetivo colégio de especialidade, propor a sua extinção;
+
+bb) Garantir que o exercício da profissão observa o princípio da livre concorrência, bem como as regras de defesa da concorrência e de proteção contra a concorrência desleal.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/67-2023-225397113), em vigor a partir de 2024-03-01

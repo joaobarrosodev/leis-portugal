@@ -1,17 +1,21 @@
-###### Artigo 66.º — Atos próprios dos despachantes
+###### Artigo 66.º — Atos da profissão de despachante oficial
 
-1 - São atos próprios do despachante oficial:
+1 - Os despachantes oficiais têm competência para:
 
 a) A representação dos operadores económicos junto da Autoridade Tributária e Aduaneira e demais entidades públicas ou privadas com intervenção, direta ou indireta, no cumprimento das formalidades aduaneiras subjacentes às mercadorias e respetivos meios de transporte;
 
 b) A prática dos atos e demais formalidades previstos na legislação aduaneira, incluindo a apresentação de declarações para atribuição de destinos aduaneiros, declarações com implicações aduaneiras para mercadorias e respetivos meios de transporte e declarações respeitantes a mercadorias sujeitas a impostos especiais sobre o consumo.
 
-2 - São ainda atos próprios do despachante oficial, os seguintes:
+2 - Os despachantes oficiais têm, ainda, competência para:
 
 a) A elaboração, em nome e mediante solicitação dos operadores económicos, de requerimentos, petições e exposições tendentes a obter regimes simplificados, económicos ou outros, previstos na legislação aduaneira;
 
 b) A apresentação, junto da Autoridade Tributária e Aduaneira e sob qualquer forma permitida por lei, das garantias da dívida aduaneira ou fiscal gerada pelas declarações que submete.
 
-3 - Consideram-se ainda atos próprios dos despachantes oficiais, os que, nos termos dos números anteriores, forem exercidos no interesse de terceiros e no âmbito de atividade profissional.
+3 - Os atos previstos na alínea a) do n.º 1 e na alínea a) do número anterior podem, ainda, ser praticados no interesse de terceiros.
 
-4 - Para efeitos do disposto no número anterior, não se consideram praticados no interesse de terceiros os atos praticados pelos representantes legais de pessoas singulares ou coletivas, públicas ou privadas, nessa qualidade.
+4 - (Revogado.)
+
+5 - Os atos referidos nos números anteriores não são atos expressamente reservados pela lei aos despachantes oficiais para efeitos do artigo 30.º da Lei n.º 2/2013, de 10 de janeiro, que estabelece o regime jurídico de criação, organização e funcionamento das associações públicas profissionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/67-2023-225397113), em vigor a partir de 2024-03-01

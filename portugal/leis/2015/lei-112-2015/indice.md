@@ -16,7 +16,17 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
+
+[Anexo II — Republicação do Decreto-Lei n.º 173/98, de 26 de junho](anexo-ii/anexo.md)
+
+[Artigo 1.º — Objeto](anexo-ii/artigo-0001.md)
+
+[Artigo 2.º — Disposições transitórias](anexo-ii/artigo-0002.md)
+
+[Artigo 3.º — Revogação](anexo-ii/artigo-0003.md)
 
 ### Capítulo I — Disposições gerais
 
@@ -70,7 +80,7 @@
 
 [Artigo 20.º — Bastonário](anexo-ii/artigo-0020.md)
 
-[Artigo 21.º — Competências](anexo-ii/artigo-0021.md)
+[Artigo 21.º — Competências e obrigações do bastonário](anexo-ii/artigo-0021.md)
 
 #### Secção V — Conselho diretivo
 
@@ -96,7 +106,27 @@
 
 [Artigo 30.º — Reuniões](anexo-ii/artigo-0030.md)
 
-#### Secção VIII — Eleições
+#### Secção VIII — Conselho de supervisão
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 67/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/67-2023-225397113), em vigor a partir de 2024-03-01
+
+[Artigo 30.º-A — Conselho de supervisão](anexo-ii/artigo-0030-a.md)
+
+[Artigo 30.º-B — Composição do conselho de supervisão](anexo-ii/artigo-0030-b.md)
+
+[Artigo 30.º-C — Competências do conselho de supervisão](anexo-ii/artigo-0030-c.md)
+
+#### Secção IX — Provedor dos destinatários dos serviços
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 67/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/67-2023-225397113), em vigor a partir de 2024-03-01
+
+[Artigo 30.º-D — Provedor dos destinatários dos serviços](anexo-ii/artigo-0030-d.md)
+
+[Artigo 30.º-E — Competência do provedor dos destinatários dos serviços](anexo-ii/artigo-0030-e.md)
+
+#### Secção X — Eleições
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 67/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/67-2023-225397113), em vigor a partir de 2024-03-01
 
 [Artigo 31.º — Escrutínio](anexo-ii/artigo-0031.md)
 
@@ -176,9 +206,9 @@
 
 #### Secção I — Inscrição na Ordem
 
-[Artigo 60.º — Inscrição obrigatória](anexo-ii/artigo-0060.md)
+[Artigo 60.º — Inscrição](anexo-ii/artigo-0060.md)
 
-[Artigo 61.º — Estágio de formação](anexo-ii/artigo-0061.md)
+[Artigo 61.º — Curso de acesso](anexo-ii/artigo-0061.md)
 
 [Artigo 62.º — Exame](anexo-ii/artigo-0062.md)
 
@@ -190,11 +220,13 @@
 
 [Artigo 65.º — Pleno exercício de direitos](anexo-ii/artigo-0065.md)
 
-[Artigo 66.º — Atos próprios dos despachantes](anexo-ii/artigo-0066.md)
+[Artigo 66.º — Atos da profissão de despachante oficial](anexo-ii/artigo-0066.md)
 
-#### Secção III — Caução e seguro de responsabilidade civil profissional
+#### Secção III — Seguro de responsabilidade civil profissional
 
-[Artigo 67.º — Caução e seguro](anexo-ii/artigo-0067.md)
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 67/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/67-2023-225397113), em vigor a partir de 2024-03-01
+
+[Artigo 67.º — Seguro](anexo-ii/artigo-0067.md)
 
 #### Secção IV — Incompatibilidades e impedimentos
 
@@ -208,7 +240,7 @@
 
 [Artigo 71.º — Responsabilidade disciplinar](anexo-ii/artigo-0071.md)
 
-[Artigo 72.º — Responsabilidade disciplinar das sociedades profissionais](anexo-ii/artigo-0072.md)
+[Artigo 72.º — Responsabilidade disciplinar das sociedades de profissionais e das sociedades multidisciplinares](anexo-ii/artigo-0072.md)
 
 [Artigo 73.º — Exercício da ação disciplinar](anexo-ii/artigo-0073.md)
 
@@ -254,7 +286,7 @@
 
 ### Capítulo VIII — Sociedades
 
-[Artigo 94.º — Objeto social](anexo-ii/artigo-0094.md)
+[Artigo 94.º — Sociedades de profissionais e sociedades multidisciplinares](anexo-ii/artigo-0094.md)
 
 [Artigo 95.º — Forma](anexo-ii/artigo-0095.md)
 
@@ -266,13 +298,15 @@
 
 [Artigo 99.º — Registo](anexo-ii/artigo-0099.md)
 
-[Artigo 100.º — Regime das sociedades profissionais](anexo-ii/artigo-0100.md)
+[Artigo 100.º — Regime das sociedades profissionais e das sociedades multidisciplinares](anexo-ii/artigo-0100.md)
 
 ### Capítulo IX — Normas do mercado interno
 
 [Artigo 101.º — Direito de estabelecimento](anexo-ii/artigo-0101.md)
 
 [Artigo 102.º — Livre prestação de serviços](anexo-ii/artigo-0102.md)
+
+[Artigo 102.º-A — Organizações associativas de profissionais de outros Estados-Membros](anexo-ii/artigo-0102-a.md)
 
 ### Capítulo X — Informação e cooperação
 

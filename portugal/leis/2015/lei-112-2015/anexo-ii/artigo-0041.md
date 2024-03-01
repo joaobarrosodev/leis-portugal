@@ -33,3 +33,5 @@ a) A menção à qualidade do escritório e serviço;
 b) A promessa ou indução de produção de resultados.
 
 4 - As disposições previstas nos números anteriores são aplicáveis ao exercício da profissão, quer a título individual quer a título societário.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 67/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/67-2023-225397113), em vigor a partir de 2024-03-01

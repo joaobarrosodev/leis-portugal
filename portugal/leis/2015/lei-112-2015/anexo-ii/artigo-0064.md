@@ -24,12 +24,16 @@ j) Comunicar à Ordem, para efeitos de participação ao Ministério Público, q
 
 k) Participar ao conselho deontológico os atos lesivos dos direitos estatutários;
 
-l) Utilizar em todas as suas contas o modelo aprovado de acordo com a legislação em vigor;
+l) (Revogada.)
 
-m) Adquirir, para cada declaração aduaneira de exportação e importação, uma vinheta de controlo e garantia, a qual deve ser aposta na respetiva fatura ou em qualquer outro documento que a acompanhe;
+m) (Revogada.)
 
-n) Outros deveres previstos na lei, no presente Estatuto e nos demais regulamentos da Ordem.
+n) Efetuar, nos termos previstos no respetivo regulamento, formação contínua a realizar pela Ordem ou por quem esta contratar para o efeito;
 
-2 - Todas as contribuições devidas à Ordem, designadamente a título de quotas, vinhetas de controlo e garantia, taxas ou pela prestação de quaisquer serviços, são pagas nos prazos concedidos para o efeito, devendo o tesoureiro, na falta de pagamento voluntário, notificar o despachante oficial, por carta registada, para proceder ao seu pagamento no prazo de 15 dias, acrescido de juros à taxa legal, majorados de 3 %.
+o) Outros deveres previstos na lei, no presente Estatuto e nos demais regulamentos da Ordem.
 
-3 - Para efeito de cobrança coerciva e sem prejuízo do respetivo processo disciplinar, na falta de pagamento voluntário no prazo previsto no número anterior, deve o tesoureiro extrair a respetiva certidão de dívida, a qual constitui título executivo.
+2 - Todas as contribuições devidas à Ordem, designadamente a título de quotas, taxas ou pela prestação de quaisquer serviços, são pagas nos prazos concedidos para o efeito, devendo o tesoureiro, na falta de pagamento voluntário, notificar o despachante oficial, por carta registada, para proceder ao seu pagamento no prazo de 15 dias, acrescido de juros à taxa legal, majorados de 3 %.
+
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/67-2023-225397113), em vigor a partir de 2024-03-01

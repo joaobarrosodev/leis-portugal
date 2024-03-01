@@ -6,4 +6,8 @@
 
 3 - As listas a apresentar incluem obrigatoriamente o nome dos candidatos, com a indicação dos órgãos a que se candidatam, bem com as respetivas declarações de aceitação.
 
-4 - As listas admitidas devem apresentar cinco suplentes para a assembleia representativa, dois para o conselho diretivo e para o conselho deontológico e um suplente para o conselho fiscal, os quais podem ser chamados a exercer funções em caso de ausência ou impedimento dos membros efetivos.
+4 - As listas admitidas devem apresentar cinco suplentes para a assembleia representativa, dois para o conselho diretivo, dois para o conselho deontológico, entre os quais uma personalidade independente, nos termos do n.º 4 do artigo 25.º, dois para o conselho de supervisão, entre os quais um docente não inscrito na Ordem, nos termos da alínea b) do n.º 1 do artigo 30.º-B, e um suplente para o conselho fiscal, os quais podem ser chamados a exercer funções em caso de ausência ou impedimento dos membros efetivos.
+
+5 - As listas de candidatos aos órgãos da Ordem devem promover a igualdade entre homens e mulheres, assegurando que a proporção de pessoas de cada sexo não seja inferior a 40 %, salvo se no universo eleitoral existir uma percentagem de pessoas do sexo menos representado inferior a 20 %.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/67-2023-225397113), em vigor a partir de 2024-03-01

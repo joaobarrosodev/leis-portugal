@@ -1,7 +1,13 @@
 ###### Artigo 68.º — Incompatibilidade para o exercício de cargos em órgãos sociais
 
-1 - O exercício de funções executivas, disciplinares e de fiscalização na Ordem é incompatível entre si.
+1 - O exercício de funções executivas, disciplinares, de fiscalização e de supervisão na Ordem é incompatível entre si.
 
-2 - O exercício do cargo de titular de órgãos da Ordem é incompatível com o exercício de quaisquer funções dirigentes na Administração Pública central, regional e local e com qualquer outra função com a qual se verifique um manifesto conflito de interesses, designadamente, com o exercício de funções na Autoridade Tributária e Aduaneira.
+2 - O exercício de funções nos órgãos da Ordem pelos respetivos membros é incompatível com o exercício de quaisquer funções dirigentes na função pública, com a titularidade de órgãos sociais das associações sindicais ou patronais do setor, com o exercício de quaisquer funções dirigentes superiores em estabelecimentos de ensino superior público e privado, bem como com qualquer outra função com a qual se verifique um manifesto conflito de interesses, designadamente com o exercício de funções na Autoridade Tributária e Aduaneira.
 
-3 - No caso previsto na primeira parte do número anterior, pode a assembleia representativa autorizar expressamente a acumulação do exercício das funções dirigentes com o exercício dos cargos de titular de órgão da Ordem, desde que, fundamentadamente, demonstre não existir efetivo conflito de interesses.
+3 - (Revogado.)
+
+4 - O exercício de funções nos órgãos da Ordem é incompatível com a titularidade de órgãos sociais de associações de representação de interesses suscetíveis de gerar conflitos de interesses.
+
+5 - Compete ao conselho de supervisão verificar a existência dos conflitos de interesses previstos na parte final do n.º 2 e no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/67-2023-225397113), em vigor a partir de 2024-03-01

@@ -8,7 +8,7 @@
 
 4 - O despachante oficial deve dar cumprimento às normas, diretivas e deliberações emanadas dos órgãos competentes da Ordem.
 
-5 - O despachante oficial deve obrigatoriamente utilizar a vinheta de controlo e garantia prevista no presente Estatuto, de acordo com a respetiva regulamentação.
+5 - (Revogado.)
 
 6 - O despachante oficial deve proceder ao pagamento atempado de todas as contribuições estatutárias ou resultantes dos regulamentos da Ordem.
 
@@ -17,3 +17,5 @@
 8 - O despachante oficial deve comunicar à Ordem, para efeitos de participação ao Ministério Público, quaisquer factos detetados no exercício das suas funções que constituam crime público.
 
 9 - Os membros da Ordem ou os titulares dos seus órgãos, que tenham sido eleitos para titulares de órgãos sociais de quaisquer organizações ou associações nacionais, internacionais ou comunitárias que a Ordem integre, transmitem ao conselho diretivo o conteúdo da sua atividade.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 67/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/67-2023-225397113), em vigor a partir de 2024-03-01

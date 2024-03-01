@@ -1,5 +1,7 @@
 ###### Artigo 50.º — Efeitos
 
-1 - Sem prejuízo do disposto no número seguinte, o referendo interno tem efeito vinculativo, se o número de votantes for superior a metade dos membros em pleno gozo dos seus direitos.
+1 - O referendo é vinculativo se nele participar mais de metade dos membros da Ordem, ou se a proposta submetida a referendo obtiver mais de 66 % dos votos e a participação for superior a 40 % dos membros.
 
-2 - Quando o referendo interno incida sobre a dissolução da Ordem, a sua aprovação carece do voto expresso de dois terços dos membros em pleno gozo dos seus direitos.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/67-2023-225397113), em vigor a partir de 2024-03-01

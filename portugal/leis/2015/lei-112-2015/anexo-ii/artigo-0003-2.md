@@ -4,9 +4,9 @@ São atribuições da Ordem:
 
 a) Defender os interesses gerais dos destinatários dos serviços;
 
-b) Defender os direitos e interesses legítimos dos seus membros, no que respeita ao exercício da atividade profissional;
+b) Representar e defender os interesses gerais da profissão;
 
-c) Regular o acesso e o exercício da atividade profissional em território nacional;
+c) Regular o acesso à profissão pelo reconhecimento de qualificações profissionais e pela realização de curso de acesso, bem como o acesso e o exercício da profissão em matéria deontológica;
 
 d) Organizar os cursos e exames de acesso à atividade profissional, previstos na lei e no presente Estatuto;
 
@@ -14,11 +14,11 @@ e) Atribuir, em exclusivo, o título profissional de despachante oficial;
 
 f) Atribuir, quando existam, prémios ou títulos honoríficos;
 
-g) Elaborar e manter atualizado o registo oficial dos despachantes oficiais;
+g) Elaborar e atualizar o registo profissional que, sem prejuízo do Regulamento Geral sobre a Proteção de Dados (RGPD), aprovado pelo Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, deve ser público;
 
-h) Exercer o poder disciplinar sobre os seus membros;
+h) Exercer o poder disciplinar sobre os seus membros, realizando as necessárias ações de fiscalização sobre a sua atuação;
 
-i) Promover o aperfeiçoamento profissional, designadamente a informação e a formação;
+i) Prestar serviços aos seus membros no respeitante ao exercício profissional, designadamente em relação à informação e à formação profissional;
 
 j) Promover o apoio e a solidariedade entre os seus membros;
 
@@ -26,10 +26,14 @@ k) Colaborar com a Administração Pública na prossecução de fins de interess
 
 l) Zelar pela dignidade e pelo prestígio da atividade profissional;
 
-m) Participar na elaboração da legislação que diga respeito ao acesso e exercício da atividade de despachante oficial;
+m) Participar na elaboração da legislação que diga respeito ao acesso e ao exercício da profissão, mediante pedido dos órgãos com competência legislativa;
 
 n) Participar nos processos oficiais de acreditação e na avaliação dos cursos que dão acesso à profissão;
 
-o) Reconhecer as qualificações profissionais obtidas fora de Portugal, nos termos da lei, do direito da União Europeia ou de convenção internacional;
+o) Reconhecer as qualificações profissionais obtidas fora do território nacional, nos termos da lei, do direito da União Europeia ou de convenção internacional, cujos processos, sem prejuízo do RGPD, devem ser públicos;
 
-p) Quaisquer outras que lhes sejam cometidas por lei.
+p) Garantir que o exercício da profissão observa o princípio da livre concorrência, bem como as regras de defesa da concorrência e de proteção contra a concorrência desleal;
+
+q) Quaisquer outras que lhes sejam cometidas por lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/67-2023-225397113), em vigor a partir de 2024-03-01

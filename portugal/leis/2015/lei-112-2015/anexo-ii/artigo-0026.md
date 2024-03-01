@@ -2,7 +2,7 @@
 
 1 - Compete ao conselho deontológico:
 
-a) Velar pela legalidade e controlo da atividade exercida pelos órgãos da Ordem;
+a) (Revogada.)
 
 b) Fiscalizar o respeito pelas regras deontológicas e exercer o poder disciplinar;
 
@@ -16,10 +16,14 @@ f) Proceder à instauração dos inquéritos que entenda por convenientes;
 
 g) Apreciar e decidir pedidos de levantamento do sigilo profissional;
 
-h) Verificar a conformidade legal ou estatutária da proposta de referendo interno;
+h) (Revogada.)
 
 i) Dirimir os conflitos existentes entre membros da Ordem;
 
 j) Elaborar e aprovar os seus regulamentos internos.
 
+k) Elaborar um relatório anual de atividades, a submeter ao conselho de supervisão.
+
 2 - O conselho deontológico pode contratar profissionais para o auxiliarem no exercício das suas funções, não podendo a vigência dos respetivos contratos exceder o prazo restante do mandato dos seus membros.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/67-2023-225397113), em vigor a partir de 2024-03-01

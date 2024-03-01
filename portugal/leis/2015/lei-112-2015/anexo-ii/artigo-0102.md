@@ -8,6 +8,8 @@
 
 4 - A Ordem inscreve automaticamente os profissionais em livre prestação de serviços no registo referido na alínea f) do artigo 104.º, no seguimento da declaração prévia à deslocação do prestador de serviços ao território nacional, após verificação das qualificações profissionais, nos termos e condições previstas, respetivamente, nos artigos 5.º e 6.º da Lei n.º 9/2009, de 4 de março, alterada pelas Leis n.os 41/2012, de 28 de agosto, e 25/2014, de 2 de maio.
 
-5 - O exercício da profissão de despachante oficial, por cidadãos de países não pertencentes à União Europeia ou ao Espaço Económico Europeu, que se encontrem domiciliados em Portugal, depende da reciprocidade estabelecida em acordo ou convenção internacional e da respetiva inscrição na Ordem.
+5 - (Revogado.)
 
-6 - Aos candidatos a que se refere o número anterior pode ser exigida, pela Ordem, para efeitos de inscrição, prova de conhecimentos da língua portuguesa e a realização de exame de avaliação para o exercício da profissão.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 67/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/67-2023-225397113), em vigor a partir de 2024-03-01
