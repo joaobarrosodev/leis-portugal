@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 2.º)](anexo-i/anexo.md)
 
 ### Capítulo I — Disposições gerais
@@ -276,6 +278,18 @@
 
 [Artigo 106.º — Controlo jurisdicional](anexo-i/artigo-0106.md)
 
+[Anexo II — Republicação do Decreto-Lei n.º 183/98, de 4 de julho](anexo-ii/anexo.md)
+
+[Artigo 1.º — Objeto](anexo-ii/artigo-0001.md)
+
+[Artigo 2.º — Instalação](anexo-ii/artigo-0002.md)
+
+[Artigo 3.º — Eleições](anexo-ii/artigo-0003.md)
+
+[Artigo 4.º — Regime de transição](anexo-ii/artigo-0004.md)
+
+## Anexo — ESTATUTO DA ORDEM DOS BIÓLOGOS
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Natureza jurídica](anexo/artigo-0001.md)
@@ -292,7 +306,7 @@
 
 ### Capítulo II — Membros
 
-[Artigo 7.º — Espécies de membros](anexo/artigo-0007.md)
+[Artigo 7.º — Categorias de membros](anexo/artigo-0007.md)
 
 [Artigo 8.º — Membros efetivos](anexo/artigo-0008.md)
 
@@ -334,6 +348,8 @@
 
 [Artigo 24.º — Condições de elegibilidade](anexo/artigo-0024.md)
 
+[Artigo 24.º-A — Condições de exercício dos membros dos órgãos da Ordem](anexo/artigo-0024-a.md)
+
 [Artigo 25.º — Duração dos mandatos](anexo/artigo-0025.md)
 
 [Artigo 26.º — Apresentação das candidaturas](anexo/artigo-0026.md)
@@ -372,7 +388,9 @@
 
 [Artigo 41.º — Competência](anexo/artigo-0041.md)
 
-#### Secção IV — Conselho profissional e deontológico
+#### Secção IV — Conselho deontológico
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 76/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/76-2023-378285212), em vigor a partir de 2024-03-01
 
 [Artigo 42.º — Composição](anexo/artigo-0042.md)
 
@@ -386,15 +404,37 @@
 
 #### Secção VI — Bastonário
 
-[Artigo 46.º — Definição e competência](anexo/artigo-0046.md)
+[Artigo 46.º — Competências e obrigações](anexo/artigo-0046.md)
 
-#### Secção VII — Conselho fiscal
+#### Secção VII — Provedor dos destinatários dos serviços
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 76/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/76-2023-378285212), em vigor a partir de 2024-03-01
+
+[Artigo 46.º-A — Designação e competências](anexo/artigo-0046-a.md)
+
+#### Secção VIII — Conselho de supervisão
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 76/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/76-2023-378285212), em vigor a partir de 2024-03-01
+
+[Artigo 46.º-B — Composição](anexo/artigo-0046-b.md)
+
+[Artigo 46.º-C — Eleição](anexo/artigo-0046-c.md)
+
+[Artigo 46.º-D — Funcionamento](anexo/artigo-0046-d.md)
+
+[Artigo 46.º-E — Competências](anexo/artigo-0046-e.md)
+
+#### Secção IX — Conselho fiscal
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 76/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/76-2023-378285212), em vigor a partir de 2024-03-01
 
 [Artigo 47.º — Composição e competência](anexo/artigo-0047.md)
 
 [Artigo 48.º — Reuniões](anexo/artigo-0048.md)
 
-#### Secção VIII — Assembleias regionais
+#### Secção X — Assembleias regionais
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 76/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/76-2023-378285212), em vigor a partir de 2024-03-01
 
 [Artigo 49.º — Composição e competência](anexo/artigo-0049.md)
 
@@ -402,13 +442,17 @@
 
 [Artigo 51.º — Funcionamento](anexo/artigo-0051.md)
 
-#### Secção IX — Conselhos regionais
+#### Secção XI — Conselhos regionais
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 76/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/76-2023-378285212), em vigor a partir de 2024-03-01
 
 [Artigo 52.º — Composição e funcionamento](anexo/artigo-0052.md)
 
 [Artigo 53.º — Reuniões](anexo/artigo-0053.md)
 
-#### Secção X — Dos colégios de especialidade
+#### Secção XII — Dos colégios de especialidade
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 76/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/76-2023-378285212), em vigor a partir de 2024-03-01
 
 [Artigo 54.º — Definição, estrutura e títulos](anexo/artigo-0054.md)
 
@@ -428,15 +472,15 @@
 
 ### Capítulo VI — Exercício da profissão
 
-[Artigo 61.º — Profissão de biólogo](anexo/artigo-0061.md)
+[Artigo 61.º — Atos da profissão de biólogo](anexo/artigo-0061.md)
 
 [Artigo 62.º — Do exercício da profissão](anexo/artigo-0062.md)
 
 [Artigo 63.º — Identificação](anexo/artigo-0063.md)
 
-[Artigo 64.º — Sociedades de profissionais](anexo/artigo-0064.md)
+[Artigo 64.º — Sociedades de profissionais e multidisciplinares](anexo/artigo-0064.md)
 
-[Artigo 65.º — Organizações associativas de profissionais de outros Estados membros](anexo/artigo-0065.md)
+[Artigo 65.º — Organizações associativas de profissionais de outros Estados-Membros](anexo/artigo-0065.md)
 
 [Artigo 66.º — Outros prestadores de serviços de biólogo](anexo/artigo-0066.md)
 
@@ -454,7 +498,7 @@
 
 [Artigo 71.º — Responsabilidade disciplinar dos profissionais em livre prestação de serviços](anexo/artigo-0071.md)
 
-[Artigo 72.º — Responsabilidade disciplinar das sociedades profissionais](anexo/artigo-0072.md)
+[Artigo 72.º — Responsabilidade disciplinar das sociedades de profissionais e multidisciplinares](anexo/artigo-0072.md)
 
 [Artigo 73.º — Prescrição do procedimento disciplinar](anexo/artigo-0073.md)
 
@@ -520,7 +564,9 @@
 
 [Artigo 99.º — Despesas](anexo/artigo-0099.md)
 
-### Capítulo IX — Disposições complementares, finais e transitórias
+### Capítulo IX — Disposições complementares
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 76/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/76-2023-378285212), em vigor a partir de 2024-03-01
 
 [Artigo 100.º — Comércio eletrónico](anexo/artigo-0100.md)
 

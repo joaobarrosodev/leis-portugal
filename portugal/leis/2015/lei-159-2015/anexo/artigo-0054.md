@@ -1,13 +1,15 @@
 ###### Artigo 54.º — Definição, estrutura e títulos
 
-1 - Considera-se «especialidade em biologia», a área da atividade em biologia que tenha características técnicas e científicas próprias, desenvolva e empregue metodologias específicas e seja científica, social e economicamente relevante.
+1 - (Revogado.)
 
-2 - As áreas de atividade referidas no número anterior organizam-se por afinidade nos colégios de especialidade de biologia humana e saúde, ambiente, biotecnologia e educação, os quais têm como objetivo a valorização do conhecimento e do exercício profissional, na área da biologia correspondente, procurando atingir os mais elevados níveis de prestação de serviço pelos seus membros, promovendo a função social, a dignidade e o prestígio da profissão.
+2 - (Revogado.)
 
-3 - A atribuição dos títulos de «especialista» cabe à Ordem e obriga o biólogo ao cumprimento das condições previstas no respetivo regulamento.
+3 - (Revogado.)
 
-4 - A atribuição do título de especialista depende de requerimento do biólogo inscrito no colégio, estando sujeita à comprovação da experiência profissional na respetiva área e à aprovação em exame realizado pela Ordem, ou avaliação curricular, nos termos do presente Estatuto e do regulamento relativo à atribuição de cada título.
+4 - (Revogado.)
 
-5 - A qualidade de membro do colégio não diferencia o biólogo dos demais biólogos não inscritos em cada colégio, nomeadamente quanto à possibilidade de, em exclusivo, praticar qualquer ato da profissão, ainda que lhe seja outorgada a qualificação de especialista.
+5 - (Revogado.)
 
-6 - O modo de constituição e funcionamento dos colégios de especialidade é definido por regulamento interno.
+6 - A criação, composição, competências e modo de funcionamento dos colégios de especialidade são definidos em regulamento aprovado pela assembleia geral, mediante proposta do conselho diretivo e parecer vinculativo do conselho de supervisão, o qual apenas produz efeitos após homologação pelo membro do Governo responsável pela área do ambiente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/76-2023-378285212), em vigor a partir de 2024-03-01

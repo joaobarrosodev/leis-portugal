@@ -24,11 +24,11 @@ i) Cobrar e arrecadar as receitas da Ordem e autorizar as despesas;
 
 j) Admitir ou dispensar funcionários da Ordem, fixando o quadro, o vencimento e funções destes;
 
-k) Propor à assembleia geral o valor das quotas, taxas ou encargos a pagar e suportar pelos membros da Ordem;
+k) Propor à assembleia geral o valor das quotas, taxas, emolumentos ou encargos a pagar e suportar pelos membros da Ordem, que não sejam da competência exclusiva de outros órgãos;
 
 l) Propor à assembleia geral a atribuição do título de membro honorário;
 
-m) Homologar as normas e os requisitos necessários para obtenção dos títulos de especialidade e a composição dos júris nacionais de exames de especialidade, sob proposta dos colégios de especialidade;
+m) Propor à assembleia geral os regulamentos necessários para atribuição dos títulos de especialidade;
 
 n) Assegurar a publicação regular do órgão informativo da Ordem, bem como nomear e exonerar o respetivo diretor;
 
@@ -41,3 +41,5 @@ q) Organizar os referendos internos;
 r) Realizar todos os restantes atos normais de administração da Ordem e exercer as demais competências que a lei lhe atribua;
 
 s) Aprovar o respetivo regimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/76-2023-378285212), em vigor a partir de 2024-03-01

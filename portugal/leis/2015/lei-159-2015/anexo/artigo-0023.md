@@ -6,16 +6,22 @@ a) A assembleia geral;
 
 b) O conselho nacional;
 
-c) O conselho profissional e deontológico;
+c) O conselho deontológico;
 
 d) O conselho diretivo;
 
 e) O bastonário;
 
-f) O conselho fiscal;
+f) O provedor dos destinatários dos serviços;
 
-g) As assembleias regionais;
+g) O conselho de supervisão;
 
-h) Os conselhos regionais;
+h) O conselho fiscal;
 
-i) Os colégios de especialidade de biologia humana e saúde, ambiente, biotecnologia e educação e as respetivas direções.
+i) Os colégios de especialidade, quando existam;
+
+j) As assembleias regionais;
+
+k) Os conselhos regionais;
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/76-2023-378285212), em vigor a partir de 2024-03-01

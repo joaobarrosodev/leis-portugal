@@ -4,4 +4,6 @@
 
 2 - Quando se conclua que a participação é infundada, dela se dá conhecimento ao membro da Ordem visado e são emitidas as certidões que o mesmo entenda necessárias para a tutela dos seus direitos e interesses legítimos.
 
-3 - O processo disciplinar contra o bastonário ou contra qualquer membro do conselho jurisdicional em efetividade de funções só pode ser instaurado por deliberação da assembleia geral, aprovada por maioria absoluta.
+3 - O processo disciplinar contra o bastonário ou contra qualquer membro do conselho deontológico em efetividade de funções só pode ser instaurado por deliberação da assembleia geral, aprovada por maioria absoluta.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/76-2023-378285212), em vigor a partir de 2024-03-01

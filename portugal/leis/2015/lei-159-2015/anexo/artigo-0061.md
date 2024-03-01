@@ -1,41 +1,43 @@
-###### Artigo 61.º — Profissão de biólogo
+###### Artigo 61.º — Atos da profissão de biólogo
 
-1 - O exercício da profissão de biólogo depende de licenciatura no domínio das ciências biológicas ou outras que lhes sejam legalmente equiparadas.
+1 - (Revogado.)
 
-2 - Para efeitos do presente Estatuto, consideram-se atividades profissionais no domínio das ciências biológicas as que versam sobre:
+2 - Os biólogos têm competência para praticar as seguintes atividades profissionais no domínio das ciências biológicas:
 
-a) O estudo, identificação e classificação dos seres vivos e seus vestígios;
+a) Conceber, coordenar e participar em projetos de biologia molecular, genética populacional, fisiologia, comportamento animal, bem como mapeamento de comunidades biológicas e distribuição e funcionamento dos ecossistemas;
 
-b) Os estudos ecológicos, de conservação da natureza, de aspetos biológicos do ambiente, do ordenamento do território e de impacte ambiental;
+b) Realizar estudos, identificar e classificar os seres vivos e seus vestígios atuais ou fósseis, incluindo a investigação científica fundamental ou aplicada, em qualquer área da Biologia;
 
-c) A gestão e planificação da exploração racional de recursos vivos;
+c) Realizar estudos e aplicar técnicas de edição genómica e de terapia génica e celular em qualquer área da Biologia, e gerir biobancos de todos os tipos de material biológico;
 
-d) Os estudos, análises biológicas e tratamento de poluição de origem industrial, agrícola ou urbana;
+d) Conceber, coordenar e participar em planos e projetos de ecologia, de avaliação de impacto ambiental, de avaliação ambiental estratégica, de monitorização ambiental, de adaptação às alterações climáticas, de conservação e restauro da natureza e da biodiversidade, e de ordenamento do território em meio terrestre e marinho, incluindo a recuperação da diversidade genética de espécies e de ecossistemas;
 
-e) Os estudos e análises biológicas e de controlo da qualidade de águas, solos e alimentos;
+e) Definir os requisitos para a colheita, manutenção e transporte de amostras de origem biológica, ambientais, bromatológicas e de animais vivos;
 
-f) A organização, gestão e conservação de áreas protegidas, parques naturais e reservas, jardins zoológicos e botânicos e museus cujos conteúdos são dedicados fundamentalmente à Biologia ou similares;
+f) Conceber, coordenar e participar na gestão de recursos naturais com vista à sua exploração sustentada, incluindo a conceção de novas metodologias de exploração;
 
-g) Os estudos, testes e análises de amostras e materiais de origem biológica com aplicação no ambiente, na tecnologia e na saúde humana, animal e vegetal;
+g) Gerir, planificar, executar e controlar todas as fases do processo analítico, como a implementação, execução, interpretação, validação analítica e biopatológica de análises clínicas, de testes genéticos e de técnicas de procriação medicamente assistida, e diagnósticos de infertilidade;
 
-h) O estudo, identificação e controlo de agentes biológicos patogénicos, de parasitas e de pragas;
+h) Conceber, coordenar e executar a produção, cultivo e preservação in vitro, para fins de propagação, melhoramento, termoterapia e produção de biomassa, entre outros, de plantas, tecidos e células vegetais, e de algas;
 
-i) O estudo, desenvolvimento e controlo de processos e técnicas biológicas de aplicação industrial;
+i) Conceber, coordenar e executar a produção, cultivo e exploração para fins experimentais, farmacêuticos e médicos, alimentares, de biorremediação e de biomineração, entre outros, de culturas in vitro de células ou tecidos, animais e humanos;
 
-j) O estudo, identificação, produção e controlo de produtos e materiais de ordem biológica, bem como de agentes biológicos que interferem na conservação e qualidade de quaisquer produtos e materiais;
+j) Conceber e implementar o ensino da biologia e das ciências da vida em todos os níveis de escolaridade, tal como ações e projetos de educação ambiental;
 
-k) Os estudos, testes e aplicações de processos e técnicas de genética humana, animal, vegetal e microbiana;
+k) (Revogada.)
 
-l) Os estudos, testes e aplicações de processos e técnicas em biologia humana e saúde;
+l) (Revogada.)
 
-m) Os estudos, análises e técnicas laboratoriais de embriologia humana e animal;
+m) (Revogada.)
 
-n) O ensino da Biologia a todos os níveis, bem como da educação ambiental e para a saúde;
+n) (Revogada.)
 
-o) A investigação científica fundamental ou aplicada em qualquer área da Biologia;
+o) (Revogada.)
 
-p) A consultadoria, peritagem, gestão e assessoria técnica e científica em assuntos e atividades do âmbito da Biologia;
+p) (Revogada.)
 
-q) Quaisquer outras atividades que, atentas as circunstâncias, devam ser realizadas por pessoas com habilitações científicas, técnicas e profissionais especializadas no âmbito da Biologia.
+q) (Revogada.)
 
-3 - O disposto no número anterior não prejudica as disposições legais aplicáveis ao exercício de outras profissões.
+3 - Os atos referidos no número anterior não são atos expressamente reservados pela lei aos biólogos, para efeitos do artigo 30.º da Lei n.º 2/2013, de 10 de janeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/76-2023-378285212), em vigor a partir de 2024-03-01
