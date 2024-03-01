@@ -2,7 +2,7 @@
 
 Para adquirir a qualidade de notário em Portugal, são requisitos indispensáveis os seguintes:
 
-a) Ser português ou nacional de um Estado membro da União Europeia ou de outro Estado signatário de acordo com Portugal visando o reconhecimento mútuo de qualificações profissionais para o exercício da função notarial em regime de reciprocidade;
+a) (Revogada.)
 
 b) Ser maior de idade;
 
@@ -16,7 +16,9 @@ ii) Grau académico superior estrangeiro em Direito a que tenha sido conferida e
 
 e) Ter frequentado o estágio notarial;
 
-f) Ter obtido aprovação em concurso promovido nos termos dos artigos 31.º e 32.º do presente Estatuto.
+f) Ter obtido aprovação no exame final de estágio, nos termos do presente Estatuto.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115), em vigor a partir de 2024-03-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 155/2015 - Diário da República n.º 180/2015, Série I de 2015-09-15](https://diariodarepublica.pt/dr/detalhe/lei/155-2015-70297420), em vigor a partir de 2015-10-15
 

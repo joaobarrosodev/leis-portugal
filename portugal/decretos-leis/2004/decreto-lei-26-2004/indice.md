@@ -14,13 +14,15 @@
 
 [Artigo 3.º — Dependência](artigo-0003.md)
 
-[Artigo 4.º — Função notarial](artigo-0004.md)
+[Artigo 4.º — Atos da profissão de notário](artigo-0004.md)
 
 [Artigo 5.º — Cartórios notariais](artigo-0005.md)
 
 [Artigo 6.º — Numerus clausus](artigo-0006.md)
 
 [Artigo 7.º — Competência territorial](artigo-0007.md)
+
+[Artigo 7.º-A — Prática de atos por notário associado](artigo-0007-a.md)
 
 [Artigo 8.º — Prática de actos por trabalhadores](artigo-0008.md)
 
@@ -82,7 +84,7 @@
 
 [Artigo 27.º-C — Deveres dos estagiários](artigo-0027-c.md)
 
-[Artigo 28.º — Organização do estágio](artigo-0028.md)
+[Artigo 28.º — Organização do estágio e remuneração](artigo-0028.md)
 
 [Artigo 28.º-A — Suspensão e prorrogação do estágio](artigo-0028-a.md)
 
@@ -90,11 +92,15 @@
 
 [Artigo 30.º — Regulamentação do estágio](artigo-0030.md)
 
-#### Secção III — Concurso
+[Artigo 30.º-A — Taxas](artigo-0030-a.md)
 
-[Artigo 31.º — Abertura do concurso](artigo-0031.md)
+#### Secção III — Exame final
 
-[Artigo 32.º — Prestação de provas](artigo-0032.md)
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 69/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115), em vigor a partir de 2024-03-01
+
+[Artigo 31.º — Exame final de estágio](artigo-0031.md)
+
+[Artigo 32.º — Júri do exame](artigo-0032.md)
 
 #### Secção IV — Atribuição do título de notário
 
@@ -129,6 +135,8 @@
 [Artigo 40.º-C — Uso de título profissional](artigo-0040-c.md)
 
 [Artigo 40.º-D — Responsabilidade disciplinar](artigo-0040-d.md)
+
+[Artigo 40.º-E — Organizações associativas de profissionais de outros Estados-Membros](artigo-0040-e.md)
 
 ### Capítulo VII — Cessação da actividade notarial e seus efeitos
 
@@ -347,6 +355,8 @@
 [Artigo 120.º — Das instalações](artigo-0120.md)
 
 [Artigo 121.º — Arquivo e equipamentos](artigo-0121.md)
+
+[Artigo 121.º-A — Acervo documental público](artigo-0121-a.md)
 
 #### Secção VII — Posse
 

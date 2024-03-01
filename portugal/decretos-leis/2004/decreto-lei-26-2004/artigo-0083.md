@@ -14,12 +14,14 @@
 
 7 - Recebida a comunicação prevista no n.º 5 e com vista a informar a tomada de decisão a que alude o número anterior, o Conselho do Notariado pode solicitar ao instrutor nomeado pela Ordem dos Notários a realização de qualquer diligência instrutória.
 
-8 - Concluída a instrução do processo por instrutor nomeado pela Ordem dos Notários, e caso este proponha, no relatório final, a aplicação de sanção que, nos termos do n.º 3 do artigo 70.º, só possa ser aplicada pelo membro do Governo responsável pela área da justiça, é o processo remetido ao Conselho do Notariado.
+8 - Concluída a instrução do processo por instrutor nomeado pela Ordem dos Notários, e caso este proponha, no relatório final, a aplicação de sanção que, nos termos do n.º 3 do artigo 70.º, só possa ser aplicada pelo Conselho do Notariado, é o processo remetido a esta entidade.
 
 9 - Nos casos em que o instrutor proponha, no relatório final, a aplicação de alguma das sanções previstas nas alíneas a) a c) do n.º 1 do artigo 70.º ou o arquivamento dos autos, é o processo remetido à entidade que o instaurou, para que seja proferida decisão.
 
 10 - O disposto nos números anteriores não é aplicável aos processos disciplinares na parte em que estejam em causa a violação de deveres dos notários exclusivamente para com a Ordem dos Notários, nos termos do respetivo Estatuto, competindo nesses casos exclusivamente à Ordem dos Notários a instauração, instrução e decisão do processo disciplinar.
 
 11 - Nos casos previstos no número anterior, a Ordem dos Notários pode proceder à aplicação das sanções previstas nas alíneas d) e e) do n.º 1 do artigo 70.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115), em vigor a partir de 2024-03-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 155/2015 - Diário da República n.º 180/2015, Série I de 2015-09-15](https://diariodarepublica.pt/dr/detalhe/lei/155-2015-70297420), em vigor a partir de 2015-10-15

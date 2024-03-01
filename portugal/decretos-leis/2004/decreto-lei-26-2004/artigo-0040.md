@@ -4,7 +4,11 @@
 
 2 - (Revogado.)
 
-3 - No caso referido nos números anteriores, a vaga correspondente é preenchida pelo candidato graduado imediatamente a seguir, de harmonia com o disposto no n.º 3 do artigo 34.º
+3 - (Revogado.)
+
+4 - A perda da licença nos termos do n.º 1 impede o notário, no ano subsequente, de se apresentar novamente a concurso.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115), em vigor a partir de 2024-03-01
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 155/2015 - Diário da República n.º 180/2015, Série I de 2015-09-15](https://diariodarepublica.pt/dr/detalhe/lei/155-2015-70297420), em vigor a partir de 2015-10-15
 
