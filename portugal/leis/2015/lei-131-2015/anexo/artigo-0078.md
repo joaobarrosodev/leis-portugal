@@ -4,7 +4,7 @@
 
 2 - No exercício da sua profissão, o farmacêutico deve ter sempre presente o elevado grau de responsabilidade que a mesma encerra, o dever ético de a exercer com a maior diligência, zelo e competência e deve contribuir para a realização dos objetivos da política de saúde.
 
-3 - A primeira e principal responsabilidade do farmacêutico é para com a saúde e o bem-estar do doente e do cidadão em geral, devendo privilegiar o bem-estar destes em detrimento dos seus interesses pessoais ou comerciais e promover o direito de acesso a um tratamento com qualidade, eficácia e segurança.
+3 - A primeira e principal responsabilidade do farmacêutico é para com a saúde e o bem-estar do doente e da pessoa em geral, devendo privilegiar o bem-estar destes em detrimento dos seus interesses pessoais ou comerciais e promover o direito de acesso a um tratamento com qualidade, eficácia e segurança.
 
 4 - No exercício da sua profissão, o farmacêutico deve pautar-se pelo estrito respeito das normas deontológicas, sendo-lhe vedado:
 
@@ -21,3 +21,5 @@ e) Dispensar produtos que não estejam científica e tecnicamente comprovados ou
 f) Praticar atos contrários à ética profissional que possam influenciar a livre escolha do utente.
 
 5 - Os farmacêuticos devem promover a atualização permanente dos seus conhecimentos, designadamente através da frequência de ações de qualificação profissional.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210), em vigor a partir de 2024-03-01

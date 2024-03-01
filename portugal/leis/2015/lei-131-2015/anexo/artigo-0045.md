@@ -25,3 +25,7 @@ j) Dar apoio aos membros dos colégios inscritos na respetiva secção regional 
 k) Exercer as atividades e praticar os atos necessários à prossecução dos fins da Ordem, de harmonia com o disposto no presente Estatuto, com as deliberações das assembleias geral e regional e com as instruções e diretivas da direção nacional;
 
 l) Aprovar o seu regimento.
+
+m) Propor à direção nacional os representantes distritais da Ordem.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210), em vigor a partir de 2024-03-01

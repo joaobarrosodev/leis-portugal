@@ -10,7 +10,7 @@ c) Deliberar sobre a alienação ou oneração de bens imóveis que integrem o p
 
 d) Aprovar regulamentos internos respeitantes ao procedimento disciplinar e aos atos eleitoral e referendário, nos termos do presente Estatuto;
 
-e) Aprovar, por maioria absoluta dos membros presentes, sob proposta da direção nacional, o regulamento que fixa a quota mensal, bem como as demais taxas a cobrar pela prestação de serviços, podendo estabelecer diferenciações no que respeita ao valor da quota mensal, tendo em conta critérios objetivos, designadamente no que respeita aos anos de exercício da profissão ou se estiver em causa membro individual ou coletivo;
+e) Aprovar as deliberações sobre a fixação das quotas e das taxas, por maioria absoluta, sob proposta da direção nacional, sem prejuízo das competências do conselho de supervisão;
 
 f) Aprovar propostas de alteração do presente Estatuto;
 
@@ -18,6 +18,12 @@ g) Decidir quaisquer questões que não caibam nas competências de outros órg�
 
 h) Aprovar o seu regimento.
 
+i) Decidir sobre a criação, composição, competências e modo de funcionamento dos colégios de especialidade;
+
+j) Estabelecer, através de regulamento próprio, a forma de funcionamento, a duração do mandato e os meios do provedor dos destinatários dos serviços.
+
 2 - A elaboração dos regulamentos segue o regime previsto no Código do Procedimento Administrativo.
 
 3 - Os regulamentos com eficácia externa são sujeitos a homologação pelo membro do Governo que exerce poderes de tutela sobre a Ordem e são publicados na 2.ª série do Diário da República, sem prejuízo da sua divulgação interna na revista da Ordem ou no seu sítio eletrónico.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210), em vigor a partir de 2024-03-01

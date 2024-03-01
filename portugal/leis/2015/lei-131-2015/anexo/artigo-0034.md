@@ -1,11 +1,13 @@
 ###### Artigo 34.º — Definição
 
-1 - Os colégios de especialidade congregam os farmacêuticos qualificados nas diferentes especialidades.
+1 - A criação, composição, competências e modo de funcionamento dos colégios da especialidade são definidos em regulamento aprovado pela assembleia geral, mediante proposta da direção nacional e parecer vinculativo do conselho de supervisão, o qual apenas produz efeitos após homologação pelo membro do Governo responsável pela área da saúde.
 
-2 - São reconhecidas as especialidades de indústria farmacêutica, de análises clínicas, de farmácia hospitalar, de assuntos regulamentares, de farmácia comunitária, de genética humana, de farmacologia clínica, de distribuição farmacêutica, de radiofarmácia e de marketing farmacêutico.
+2 - (Revogado.)
 
-3 - Há tantos colégios quantas as especialidades ou grupos de especialidades afins.
+3 - (Revogado.)
 
-4 - Cada colégio de especialidade é dirigido por um conselho de especialidade.
+4 - (Revogado.)
 
-5 - No âmbito dos colégios de especialidades podem ser criadas secções de subespecialidades.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210), em vigor a partir de 2024-03-01

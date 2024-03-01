@@ -4,14 +4,18 @@
 
 a) Velar pelo cumprimento da lei, do presente Estatuto e dos regulamentos internos por parte dos órgãos da Ordem e respetivos titulares;
 
-b) Instruir e julgar os processos disciplinares em que sejam arguidos os membros que exercem ou exerceram cargos nos órgãos nacionais ou regionais previstos nas alíneas a) a e) do n.º 2 e no n.º 3 do artigo 15.º;
+b) Instruir e julgar os processos disciplinares em que sejam arguidos os membros que exercem ou exerceram cargos nos órgãos nacionais ou regionais previstos nos n.os 2 e 3 do artigo 15.º;
 
 c) Instruir e julgar os processos de revisão e de reabilitação;
 
 d) Apreciar e decidir os recursos interpostos das decisões dos conselhos jurisdicionais regionais, bem como emitir os pareceres que lhe forem solicitados pelos órgãos nacionais;
 
-e) Pronunciar-se previamente sobre a conformidade legal ou estatutária dos referendos.
+e) (Revogada.)
+
+f) Elaborar um relatório anual de atividades a submeter à apreciação do conselho de supervisão.
 
 2 - A competência prevista na alínea b) do número anterior, relativamente às assembleias gerais e regionais, apenas abrange os membros das respetivas mesas.
 
 3 - O conselho jurisdicional nacional deve comunicar à direção nacional as deliberações tomadas, para os devidos efeitos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210), em vigor a partir de 2024-03-01

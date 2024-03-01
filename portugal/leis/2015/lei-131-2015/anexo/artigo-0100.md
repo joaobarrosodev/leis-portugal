@@ -6,7 +6,7 @@ a) Advertência;
 
 b) Repreensão registada;
 
-c) Multa variável entre os limites mínimo e máximo previstos no regime geral das contraordenações, aprovado pelo Decreto-Lei n.º 433/82, de 27 de outubro, alterado pelos Decretos-Leis n.os 356/89, de 17 de outubro, 244/95, de 14 de setembro, e 323/2001, de 17 de dezembro, e pela Lei n.º 109/2001, de 24 de dezembro;
+c) Multa variável entre os limites mínimo e máximo previstos no regime geral das contraordenações, aprovado pelo Decreto-Lei n.º 433/82, de 27 de outubro;
 
 d) Suspensão até 15 anos;
 
@@ -31,3 +31,5 @@ e) Expulsão.
 10 - A aplicação de sanção mais grave do que a de repreensão registada a associado que exerça algum cargo nos órgãos da Ordem determina a imediata destituição desse cargo, sem dependência de deliberação da assembleia representativa nesse sentido.
 
 11 - Sempre que a infração resulte da violação de um dever por omissão, o cumprimento das sanções aplicadas não dispensa o arguido do cumprimento daquele, se tal ainda for possível.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210), em vigor a partir de 2024-03-01

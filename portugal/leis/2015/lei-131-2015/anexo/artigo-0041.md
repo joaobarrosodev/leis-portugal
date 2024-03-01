@@ -8,10 +8,12 @@ b) Deliberar sobre assuntos de âmbito regional;
 
 c) Discutir e votar moções sobre quaisquer assuntos respeitantes ao exercício da profissão farmacêutica e à atuação da Ordem e dos seus órgãos dirigentes;
 
-d) Organizar o procedimento eleitoral e proceder à eleição da direção regional, bem como dos membros da sua própria mesa;
+d) Organizar, sob a supervisão e coordenação da comissão eleitoral, o procedimento eleitoral e proceder à eleição dos órgãos regionais, com exceção dos órgãos regionais previstos nas alíneas e) e f) do n.º 3 do artigo 15.º;
 
 e) Proceder à eleição dos delegados à assembleia geral;
 
-f) Organizar o procedimento eleitoral para os membros da Ordem, a nível nacional;
+f) Organizar, sob a supervisão e coordenação da comissão eleitoral, o procedimento eleitoral para os membros da Ordem, a nível nacional;
 
 g) Aprovar o seu regimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210), em vigor a partir de 2024-03-01

@@ -7,3 +7,7 @@
 3 - A eleição para os delegados da assembleia geral é efetuada de acordo com o sistema proporcional segundo o método de Hondt.
 
 4 - Nenhum candidato pode integrar mais de uma lista.
+
+5 - Nenhum candidato pode ser membro dos órgãos sociais da Ordem.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210), em vigor a partir de 2024-03-01

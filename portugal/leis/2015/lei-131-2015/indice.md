@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 2.º)](anexo-i/anexo.md)
 
 [Capítulo I — Disposições gerais](anexo-i/capitulo-i.md)
@@ -334,7 +336,17 @@
 
 [Anexo II — Republicação do Decreto-Lei n.º 288/2001, de 10 de novembro](anexo-ii/anexo.md)
 
+[Artigo 1.º — Objeto](anexo-ii/artigo-0001.md)
+
+[Artigo 2.º — Disposições transitórias](anexo-ii/artigo-0002.md)
+
+[Artigo 3.º — Norma revogatória](anexo-ii/artigo-0003.md)
+
+## Anexo — ESTATUTO DA ORDEM DOS FARMACÊUTICOS
+
 ### Capítulo I — Disposições gerais
+
+#### SECÇÃO ÚNICA — Natureza, sede e atribuições
 
 [Artigo 1.º — Natureza](anexo/artigo-0001.md)
 
@@ -364,9 +376,9 @@
 
 [Artigo 11.º — Livre prestação de serviços](anexo/artigo-0011.md)
 
-[Artigo 12.º — Sociedades de profissionais](anexo/artigo-0012.md)
+[Artigo 12.º — Sociedades de profissionais e sociedades multidisciplinares](anexo/artigo-0012.md)
 
-[Artigo 13.º — Organizações associativas de profissionais de outros Estados membros](anexo/artigo-0013.md)
+[Artigo 13.º — Organizações associativas de profissionais de outros Estados-Membros](anexo/artigo-0013.md)
 
 [Artigo 14.º — Outros prestadores](anexo/artigo-0014.md)
 
@@ -383,6 +395,8 @@
 [Artigo 17.º — Títulos honoríficos](anexo/artigo-0017.md)
 
 [Artigo 18.º — Acumulação e incompatibilidade de cargos](anexo/artigo-0018.md)
+
+[Artigo 18.º-A — Remuneração dos órgãos sociais](anexo/artigo-0018-a.md)
 
 #### Secção II — Assembleia geral
 
@@ -410,7 +424,25 @@
 
 [Artigo 28.º — Competência](anexo/artigo-0028.md)
 
-#### Secção V — Conselho jurisdicional nacional
+#### Secção V — Conselho de supervisão
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210)
+
+[Artigo 28.º-A — Composição do conselho de supervisão](anexo/artigo-0028-a.md)
+
+[Artigo 28.º-B — Competência do conselho de supervisão](anexo/artigo-0028-b.md)
+
+#### Secção VI — Provedor do destinatário dos serviços
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210)
+
+[Artigo 28.º-C — Provedor dos destinatários dos serviços](anexo/artigo-0028-c.md)
+
+[Artigo 28.º-D — Competência do provedor dos destinatários dos serviços](anexo/artigo-0028-d.md)
+
+#### Secção VII — Conselho jurisdicional nacional
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210)
 
 [Artigo 29.º — Composição](anexo/artigo-0029.md)
 
@@ -418,13 +450,17 @@
 
 [Artigo 31.º — Recurso](anexo/artigo-0031.md)
 
-#### Secção VI — Conselho fiscal nacional
+#### Secção VIII — Conselho fiscal nacional
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210)
 
 [Artigo 32.º — Composição](anexo/artigo-0032.md)
 
 [Artigo 33.º — Competência](anexo/artigo-0033.md)
 
-#### Secção VII — Colégios de especialidade
+#### Secção IX — Colégios de especialidade
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210)
 
 [Artigo 34.º — Definição](anexo/artigo-0034.md)
 
@@ -436,7 +472,9 @@
 
 [Artigo 38.º — Competência](anexo/artigo-0038.md)
 
-#### Secção VIII — Assembleia regional
+#### Secção X — Assembleia regional
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210)
 
 [Artigo 39.º — Composição](anexo/artigo-0039.md)
 
@@ -446,7 +484,9 @@
 
 [Artigo 42.º — Funcionamento](anexo/artigo-0042.md)
 
-#### Secção IX — Direção regional
+#### Secção XI — Direção regional
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210)
 
 [Artigo 43.º — Composição](anexo/artigo-0043.md)
 
@@ -454,19 +494,25 @@
 
 [Artigo 45.º — Competência](anexo/artigo-0045.md)
 
-#### Secção X — Conselho jurisdicional regional
+#### Secção XII — Conselho jurisdicional regional
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210)
 
 [Artigo 46.º — Composição](anexo/artigo-0046.md)
 
 [Artigo 47.º — Competência](anexo/artigo-0047.md)
 
-#### Secção XI — Conselho fiscal regional
+#### Secção XIII — Conselho fiscal regional
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210)
 
 [Artigo 48.º — Composição](anexo/artigo-0048.md)
 
 [Artigo 49.º — Competência](anexo/artigo-0049.md)
 
-#### Secção XII — Delegações regionais
+#### Secção XIV — Delegações regionais
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210)
 
 [Artigo 50.º — Composição](anexo/artigo-0050.md)
 
@@ -516,6 +562,8 @@
 
 [Artigo 67.º — Tutela](anexo/artigo-0067.md)
 
+[Artigo 67.º-A — Regulamentos](anexo/artigo-0067-a.md)
+
 #### Secção II — Controlo jurisdicional
 
 [Artigo 68.º — Contencioso administrativo](anexo/artigo-0068.md)
@@ -536,7 +584,7 @@
 
 [Artigo 73.º — Natureza da profissão](anexo/artigo-0073.md)
 
-[Artigo 74.º — Do ato farmacêutico](anexo/artigo-0074.md)
+[Artigo 74.º — Atos da profissão de farmacêutico](anexo/artigo-0074.md)
 
 [Artigo 75.º — Conteúdo](anexo/artigo-0075.md)
 
@@ -550,13 +598,13 @@
 
 [Artigo 79.º — Direitos](anexo/artigo-0079.md)
 
-[Artigo 80.º — Dever geral](anexo/artigo-0080.md)
+[Artigo 80.º — Deveres gerais](anexo/artigo-0080.md)
 
 [Artigo 81.º — Deveres especiais para com a Ordem](anexo/artigo-0081.md)
 
 [Artigo 82.º — Relação com os colegas e outros profissionais da saúde](anexo/artigo-0082.md)
 
-[Artigo 83.º — Dever de colaboração no ensino](anexo/artigo-0083.md)
+[Artigo 83.º — Dever de colaboração no ensino e na formação](anexo/artigo-0083.md)
 
 [Artigo 84.º — Objeção de consciência](anexo/artigo-0084.md)
 
@@ -582,7 +630,7 @@
 
 [Artigo 92.º — Independência da responsabilidade disciplinar dos membros da Ordem](anexo/artigo-0092.md)
 
-[Artigo 93.º](anexo/artigo-0093.md)
+[Artigo 93.º — Responsabilidade disciplinar das sociedades de profissionais, das sociedades multidisciplinares e dos profissionais em livre prestação de serviços](anexo/artigo-0093.md)
 
 [Artigo 94.º — Prescrição](anexo/artigo-0094.md)
 

@@ -3,3 +3,9 @@
 1 - O mandato dos órgãos é de três anos e é renovável apenas por uma vez.
 
 2 - As eleições para os órgãos podem ser realizadas presencialmente, por correspondência ou via eletrónica, de acordo com o regulamento eleitoral e referendário.
+
+3 - As eleições para os órgãos de base eletiva direta são realizadas por sufrágio universal, direto, secreto e periódico.
+
+4 - As listas de candidatos devem promover a igualdade entre homens e mulheres, assegurando que a proporção de pessoas eleitas de cada sexo não seja inferior a 40 %, salvo se no universo eleitoral existir uma percentagem de pessoas do sexo menos representado inferior a 20 %.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 74/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/74-2023-378285210), em vigor a partir de 2024-03-01
