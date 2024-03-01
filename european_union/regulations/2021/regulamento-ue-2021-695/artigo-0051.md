@@ -1,0 +1,9 @@
+###### Artigo 51.º — Informação, comunicação, publicidade, difusão e exploração
+
+1. Os destinatários do financiamento da União evidenciam a origem dos fundos e asseguram a notoriedade do financiamento da União, em especial ao promoverem as ações e os respetivos resultados (inclusive no caso dos prémios), mediante a prestação de informação coerente, eficaz e proporcionada, dirigida a diversos públicos, incluindo meios de comunicação social e público em geral.
+
+2. A Comissão realiza ações de informação e de comunicação sobre o Programa, sobre as ações levadas a cabo ao abrigo do Programa e sobre os resultados obtidos. A Comissão faculta ainda aos Estados-Membros e aos beneficiários informações atempadas e circunstanciadas. São prestados às entidades interessadas serviços de relacionamento baseados em dados factuais, análises de dados e afinidades de rede, a fim de formar consórcios para projetos colaborativos, dando especial atenção à identificação de oportunidades para a colocação em rede das entidades jurídicas dos países com baixo desempenho em matéria de I&I. Com base nessas análises, podem ser organizadas atividades de relacionamento direcionadas em função de convites à apresentação de propostas específicos.
+
+3. A Comissão define igualmente uma estratégia em matéria de difusão e exploração destinada a melhorar a disponibilidade e a divulgação dos conhecimentos e resultados da I&I do Programa, a fim de acelerar a exploração no sentido da sua aceitação pelo mercado e de impulsionar o impacto do Programa.
+
+4. Os recursos financeiros afetados ao Programa contribuem igualmente para a comunicação institucional das prioridades políticas da União, bem como das atividades de informação, comunicação, publicidade, difusão e exploração, na medida em que estas estejam relacionadas com os objetivos a que se refere o artigo 3.º.
