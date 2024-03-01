@@ -1,4 +1,4 @@
-#### 3.2. FTJ: dotação para o programa e transferências ([^38^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0113))
+#### 3.2. FTJ: dotação para o programa e transferências ([^39^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0114))
 
 Referência: artigo 27.º do RDC
 
@@ -14,7 +14,7 @@ Total
 
 | Transferência de | Transferência para | Repartição por ano |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fundo | Categoria de região | Prioridade do FTJ [(^*1^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0116) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+| Fundo | Categoria de região | Prioridade do FTJ [(^*1^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0117) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 | FEDER | Mais desenvolvidas | Prioridade 1 do FTJ |  |  |  |  |  |  |  |  |
 | Em transição |  |  |  |  |  |  |  |  |  |  |
 | Menos desenvolvidas |  |  |  |  |  |  |  |  |  |  |
@@ -23,10 +23,10 @@ Total
 | Menos desenvolvidas |  |  |  |  |  |  |  |  |  |  |
 | (^*1^) Os recursos do FTJ deverão ser complementados com recursos do FEDER ou do FSE+ da categoria de região em que o território em causa está situado. |  |  |  |  |  |  |  |  |  |  |
 
-|  | Dotação do FTJ para o programa [(^*1^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0117), repartida por categoria de região em que o território está situado [(^*2^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0118) (por prioridade do FTJ) |  |  |
+|  | Dotação do FTJ para o programa [(^*1^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0118), repartida por categoria de região em que o território está situado [(^*2^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0119) (por prioridade do FTJ) |  |  |
 | --- | --- | --- | --- |
 | Prioridade do FTJ (para cada prioridade do FTJ) | Montante |  |  |
-| Transferência dentro do programa [(^*1^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0117) (apoio complementar) por categoria de região |  |  |  |
+| Transferência dentro do programa [(^*1^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0118) (apoio complementar) por categoria de região |  |  |  |
 | FEDER | Mais desenvolvidas |  |  |
 | Em transição |  |  |  |
 | Menos desenvolvidas |  |  |  |
@@ -40,7 +40,7 @@ Total
 
 | Transferência de | Transferência para | Repartição por ano |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fundo | Categoria de região | Prioridade do FTJ [(^*1^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0119) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+| Fundo | Categoria de região | Prioridade do FTJ [(^*1^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0120) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 | FEDER | Mais desenvolvidas | Prioridade 1 do FTJ |  |  |  |  |  |  |  |  |
 | Em transição |  |  |  |  |  |  |  |  |  |  |
 | Menos desenvolvidas |  |  |  |  |  |  |  |  |  |  |
@@ -49,10 +49,10 @@ Total
 | Menos desenvolvidas |  |  |  |  |  |  |  |  |  |  |
 | (^*1^) Os recursos do FTJ deverão ser complementados com recursos do FEDER ou do FSE+ da categoria de região em que o território em causa está situado. |  |  |  |  |  |  |  |  |  |  |
 
-|  | Apoio complementar para o FTJ neste programa [(^*1^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0120) para o território situado [(^*3^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0122) numa determinada categoria de região (por prioridade): |  |  |
+|  | Apoio complementar para o FTJ neste programa [(^*1^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0121) para o território situado [(^*3^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0123) numa determinada categoria de região (por prioridade): |  |  |
 | --- | --- | --- | --- |
 | Prioridade do FTJ | Montante |  |  |
-| Transferência(s) de outro(s) programa(s) [(^*2^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0121) por categoria de região |  |  |  |
+| Transferência(s) de outro(s) programa(s) [(^*2^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0122) por categoria de região |  |  |  |
 | FEDER | Mais desenvolvidas |  |  |
 | Em transição |  |  |  |
 | Menos desenvolvidas |  |  |  |

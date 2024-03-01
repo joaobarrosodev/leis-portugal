@@ -2,7 +2,7 @@
 
 | Transferência de | Transferência para | Repartição por ano |  |  |  |
 | --- | --- | --- | --- | --- | --- |
-| Categoria de região [(^*1^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0123) | Categoria de região [(^*1^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0123) | 2025 | 2026 | 2027 | Total |
+| Categoria de região [(^*1^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0124) | Categoria de região [(^*1^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0124) | 2025 | 2026 | 2027 | Total |
 | Mais desenvolvidas | Mais desenvolvidas/ Em transição/ Menos desenvolvidas |  |  |  |  |
 | Em transição |  |  |  |  |  |
 | Menos desenvolvidas |  |  |  |  |  |
@@ -10,7 +10,7 @@
 
 | Transferência de | Transferência para | Repartição por ano |  |  |  |
 | --- | --- | --- | --- | --- | --- |
-| Categoria de região [(^*1^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0124) | Categoria de região [(^*1^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0124) | 2025 | 2026 | 2027 | Total |
+| Categoria de região [(^*1^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0125) | Categoria de região [(^*1^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0125) | 2025 | 2026 | 2027 | Total |
 | Mais desenvolvidas | Mais desenvolvidas/ Em transição/ Menos desenvolvidas |  |  |  |  |
 | Em transição |  |  |  |  |  |
 | Menos desenvolvidas |  |  |  |  |  |

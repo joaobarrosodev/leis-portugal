@@ -16,5 +16,5 @@ Referência: artigo 22.º, n.º 3, do RDC
 
 | Organismo 1 | p.p. |
 | --- | --- |
-| Organismo 2 [(^*1^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0133) | p.p. |
+| Organismo 2 [(^*1^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0134) | p.p. |
 | (^*1^) Número de organismos designados por um Estado-Membro. |  |

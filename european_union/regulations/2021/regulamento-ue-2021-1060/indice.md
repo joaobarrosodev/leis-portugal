@@ -378,21 +378,21 @@
 
 ## ANEXO II
 
-[Modelo de Acordo de Parceria – Artigo 10.º, n.º 6 (^28^)](anexo-ii/modelo-de-acordo-de-parceria-artigo-10-o-n-o-6-28.md)
+[Modelo de Acordo de Parceria – Artigo 10.º, n.º 6 (^29^)](anexo-ii/modelo-de-acordo-de-parceria-artigo-10-o-n-o-6-29.md)
 
 ### 1. Seleção dos objetivos estratégicos e do objetivo específico do FTJ
 
 [Referência: artigo 11.º, n.º 1, alínea a), do RDC](anexo-ii/referencia-artigo-11-o-n-o-1-alinea-a-do-rdc.md)
 
-### 2. Opções políticas, coordenação e complementaridade ([^29^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0059))
+### 2. Opções políticas, coordenação e complementaridade ([^30^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0060))
 
 [Referência: artigo 11.º, n.º 1, alínea b), subalíneas i), ii) e iii), do RDC](anexo-ii/referencia-artigo-11-o-n-o-1-alinea-b-subalineas-i-ii-e-iii.md)
 
-### 3. Contribuição para a garantia orçamental no âmbito do InvestEU, com justificação ([^30^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0060))
+### 3. Contribuição para a garantia orçamental no âmbito do InvestEU, com justificação ([^31^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0061))
 
 [Referência: artigo 11.º, n.º 1, alínea g) e artigo 14.º do RDC](anexo-ii/referencia-artigo-11-o-n-o-1-alinea-g-e-artigo-14-o-do-rdc.md)
 
-[4. Transferências (^31^)](anexo-ii/4-transferencias-31.md)
+[4. Transferências (^32^)](anexo-ii/4-transferencias-32.md)
 
 [4.1. Transferência entre categorias de região](anexo-ii/4-1-transferencia-entre-categorias-de-regiao.md)
 
@@ -400,7 +400,7 @@
 
 [4.3. Transferências entre o FEDER, o FSE+ e o Fundo de Coesão ou para outro Fundo ou Fundos](anexo-ii/4-3-transferencias-entre-o-feder-o-fse-e-o-fundo-de-coesao-o.md)
 
-[4.4. Transferência dos recursos do FEDER e do FSE+ como apoio complementar para o FTJ, com justificação (^32^)](anexo-ii/4-4-transferencia-dos-recursos-do-feder-e-do-fse-como-apoio.md)
+[4.4. Transferência dos recursos do FEDER e do FSE+ como apoio complementar para o FTJ, com justificação (^33^)](anexo-ii/4-4-transferencia-dos-recursos-do-feder-e-do-fse-como-apoio.md)
 
 [4.5. Transferências do objetivo de Cooperação Territorial Europeia (Interreg) para o objetivo de Investimento no Emprego e no Crescimento](anexo-ii/4-5-transferencias-do-objetivo-de-cooperacao-territorial-eur.md)
 
@@ -452,7 +452,7 @@
 
 [MODELO PARA OS PROGRAMAS APOIADOS PELO FEDER (OBJETIVO DE INVESTIMENTO NO EMPREGO E NO CRESCIMENTO), PELO FSE+, PELO FUNDO DE COESÃO, PELO FTJ E PELO FEAMPA – ARTIGO 21.º, N.º 3](anexo-v/modelo-para-os-programas-apoiados-pelo-feder-objetivo-de-inv.md)
 
-[1. Estratégia do programa: principais desafios em matéria de desenvolvimento e linhas de ação (^33^)](anexo-v/1-estrategia-do-programa-principais-desafios-em-materia-de-d.md)
+[1. Estratégia do programa: principais desafios em matéria de desenvolvimento e linhas de ação (^34^)](anexo-v/1-estrategia-do-programa-principais-desafios-em-materia-de-d.md)
 
 [2. Prioridades](anexo-v/2-prioridades.md)
 
@@ -462,13 +462,13 @@
 
 [3. Plano de financiamento](anexo-v/3-plano-de-financiamento.md)
 
-[3.1. Transferências e contribuições (^37^)](anexo-v/3-1-transferencias-e-contribuicoes-37.md)
+[3.1. Transferências e contribuições (^38^)](anexo-v/3-1-transferencias-e-contribuicoes-38.md)
 
-[3.2. FTJ: dotação para o programa e transferências (^38^)](anexo-v/3-2-ftj-dotacao-para-o-programa-e-transferencias-38.md)
+[3.2. FTJ: dotação para o programa e transferências (^39^)](anexo-v/3-2-ftj-dotacao-para-o-programa-e-transferencias-39.md)
 
 [3.3. Transferências entre categorias de região resultantes da revisão intercalar](anexo-v/3-3-transferencias-entre-categorias-de-regiao-resultantes-da.md)
 
-[3.4. Devoluções (^41^)](anexo-v/3-4-devolucoes-41.md)
+[3.4. Devoluções (^42^)](anexo-v/3-4-devolucoes-42.md)
 
 [3.5. Dotações financeiras por ano](anexo-v/3-5-dotacoes-financeiras-por-ano.md)
 
@@ -588,7 +588,7 @@
 
 ## ANEXO VII
 
-[Modelo para a Transmissão de dados – Artigo 42.º (^42^)](anexo-vii/modelo-para-a-transmissao-de-dados-artigo-42-o-42.md)
+[Modelo para a Transmissão de dados – Artigo 42.º (^43^)](anexo-vii/modelo-para-a-transmissao-de-dados-artigo-42-o-43.md)
 
 ## ANEXO VIII
 
@@ -690,7 +690,7 @@
 
 [3. Alterações da estratégia de auditoria](anexo-xx/3-alteracoes-da-estrategia-de-auditoria.md)
 
-[4. Auditorias aos sistemas (quando aplicável (^57^)](anexo-xx/4-auditorias-aos-sistemas-quando-aplicavel-57.md)
+[4. Auditorias aos sistemas (quando aplicável (^58^)](anexo-xx/4-auditorias-aos-sistemas-quando-aplicavel-58.md)
 
 [5. Auditorias às operações](anexo-xx/5-auditorias-as-operacoes.md)
 
@@ -842,126 +842,128 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0001)) Regulamento (UE) 2021/1060 (JO L 231 de 30.6.2021, p. 159).
+> ([^1^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Regulamento (UE) 2021/1060 (JO L 231 de 30.6.2021, p. 159).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0002)) Regulamento (UE) 2021/1060 (JO L 231 de 30.6.2021, p. 159).
+> ([^2^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Regulamento (UE) 2021/1060 (JO L 231 de 30.6.2021, p. 159).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0003)) Regulamento (UE) 2021/1060 (JO L 231 de 30.6.2021, p. 159).
+> ([^3^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0003)) Regulamento (UE) 2021/1060 (JO L 231 de 30.6.2021, p. 159).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0004)) Regulamento (UE) 2021/1060 (JO L 231 de 30.6.2021, p. 159).
+> ([^4^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0004)) Regulamento (UE) 2021/1060 (JO L 231 de 30.6.2021, p. 159).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0005)) Regulamento (UE) n.º 1407/2013 da Comissão, de 18 de dezembro de 2013, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia aos auxílios de minimis (JO L 352 de 24.12.2013, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0005)) Regulamento (UE) n.º 1407/2013 da Comissão, de 18 de dezembro de 2013, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia aos auxílios de minimis (JO L 352 de 24.12.2013, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0006)) Regulamento (UE) n.º 717/2014 da Comissão, de 27 de junho de 2014, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia aos auxílios de minimis no setor das pescas e da aquicultura (JO L 190 de 28.6.2014, p. 45).
+> ([^6^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0006)) Regulamento (UE) n.º 717/2014 da Comissão, de 27 de junho de 2014, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia aos auxílios de minimis no setor das pescas e da aquicultura (JO L 190 de 28.6.2014, p. 45).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0007)) Regulamento (CE) n.º 1082/2006 do Parlamento Europeu e do Conselho, de 5 de julho de 2006, relativo aos agrupamentos europeus de cooperação territorial (AECT) (JO L 210 de 31.7.2006, p. 19).
+> ([^7^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0007)) Regulamento (CE) n.º 1082/2006 do Parlamento Europeu e do Conselho, de 5 de julho de 2006, relativo aos agrupamentos europeus de cooperação territorial (AECT) (JO L 210 de 31.7.2006, p. 19).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0008)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
+> ([^8^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0008)) Regulamento (UE) 2024/795 do Parlamento Europeu e do Conselho, de 29 de fevereiro de 2024, que cria a Plataforma de Tecnologias Estratégicas para a Europa (STEP), e que altera a Diretiva 2003/87/CE e os Regulamentos (UE) 2021/1058, (UE) 2021/1056, (UE) 2021/1057, (UE) n.º 1303/2013, (UE) n.º 223/2014, (UE) 2021/1060, (UE) 2021/523, (UE) 2021/695, (UE) 2021/697 e (UE) 2021/241 (JO L, 2024/795, 29.2.2024, ELI: http://data.europa.eu/eli/reg/2024/795/oj).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0009)) Regulamento (UE) n.º 1176/2011 do Parlamento Europeu e do Conselho, de 16 de novembro de 2011, sobre prevenção e correção dos desequilíbrios macroeconómicos (JO L 306 de 23.11.2011, p. 25).
+> ([^9^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0009)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0010)) Regulamento (CE) n.º 1467/97 do Conselho, de 7 de julho de 1997, relativo à aceleração e clarificação da aplicação do procedimento relativo aos défices excessivos (JO L 209 de 2.8.1997, p. 6).
+> ([^10^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0010)) Regulamento (UE) n.º 1176/2011 do Parlamento Europeu e do Conselho, de 16 de novembro de 2011, sobre prevenção e correção dos desequilíbrios macroeconómicos (JO L 306 de 23.11.2011, p. 25).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0011)) Regulamento (CE) n.º 332/2002 do Conselho, de 18 de fevereiro de 2002, que estabelece um mecanismo de apoio financeiro a médio prazo às balanças de pagamentos dos Estados-Membros (JO L 53 de 23.2.2002, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0011)) Regulamento (CE) n.º 1467/97 do Conselho, de 7 de julho de 1997, relativo à aceleração e clarificação da aplicação do procedimento relativo aos défices excessivos (JO L 209 de 2.8.1997, p. 6).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0012)) Regulamento (UE) n.º 472/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, relativo ao reforço da supervisão económica e orçamental dos Estados-Membros da área do euro afetados ou ameaçados por graves dificuldades no que diz respeito à sua estabilidade financeira (JO L 140 de 27.5.2013, p. 1).
+> ([^12^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0012)) Regulamento (CE) n.º 332/2002 do Conselho, de 18 de fevereiro de 2002, que estabelece um mecanismo de apoio financeiro a médio prazo às balanças de pagamentos dos Estados-Membros (JO L 53 de 23.2.2002, p. 1).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0013)) Regulamento (CE) n.º 1466/97 do Conselho, de 7 de julho de 1997, relativo ao reforço da supervisão das situações orçamentais e à supervisão e coordenação das políticas económicas (JO L 209 de 2.8.1997, p. 1).
+> ([^13^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0013)) Regulamento (UE) n.º 472/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, relativo ao reforço da supervisão económica e orçamental dos Estados-Membros da área do euro afetados ou ameaçados por graves dificuldades no que diz respeito à sua estabilidade financeira (JO L 140 de 27.5.2013, p. 1).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0014)) Diretiva 2001/42/CE do Parlamento Europeu e do Conselho, de 27 de junho de 2001, relativa à avaliação dos efeitos de determinados planos e programas no ambiente (JO L 197 de 21.7.2001, p. 30).
+> ([^14^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0014)) Regulamento (CE) n.º 1466/97 do Conselho, de 7 de julho de 1997, relativo ao reforço da supervisão das situações orçamentais e à supervisão e coordenação das políticas económicas (JO L 209 de 2.8.1997, p. 1).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0015)) Regulamento (UE) 2021/241 do Parlamento Europeu e do Conselho, de 12 de fevereiro de 2021, que cria o Mecanismo de Recuperação e Resiliência (JO L 57 de 18.2.2021, p. 17).
+> ([^15^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0015)) Diretiva 2001/42/CE do Parlamento Europeu e do Conselho, de 27 de junho de 2001, relativa à avaliação dos efeitos de determinados planos e programas no ambiente (JO L 197 de 21.7.2001, p. 30).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0016)) Regulamento de Execução (UE) 2017/218 da Comissão, de 6 de fevereiro de 2017, relativo ao ficheiro da frota de pesca da União (JO L 34 de 9.2.2017, p. 9).
+> ([^16^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0016)) Regulamento (UE) 2021/241 do Parlamento Europeu e do Conselho, de 12 de fevereiro de 2021, que cria o Mecanismo de Recuperação e Resiliência (JO L 57 de 18.2.2021, p. 17).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0017)) Diretiva (UE) 2019/1024 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, relativa aos dados abertos e à reutilização de informações do setor público (JO L 172 de 26.6.2019, p. 56).
+> ([^17^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0017)) Regulamento de Execução (UE) 2017/218 da Comissão, de 6 de fevereiro de 2017, relativo ao ficheiro da frota de pesca da União (JO L 34 de 9.2.2017, p. 9).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0018)) Diretiva 2014/24/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos e que revoga a Diretiva 2004/18/CE (JO L 94 de 28.3.2014, p. 65).
+> ([^18^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0018)) Diretiva (UE) 2019/1024 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, relativa aos dados abertos e à reutilização de informações do setor público (JO L 172 de 26.6.2019, p. 56).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0019)) Diretiva 2014/25/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos celebrados pelas entidades que operam nos setores da água, da energia, dos transportes e dos serviços postais e que revoga a Diretiva 2004/17/CE (JO L 94 de 28.3.2014, p. 243).
+> ([^19^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0019)) Diretiva 2014/24/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos e que revoga a Diretiva 2004/18/CE (JO L 94 de 28.3.2014, p. 65).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0020)) Diretiva 2011/92/UE do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, relativa à avaliação dos efeitos de determinados projetos públicos e privados no ambiente (JO L 26 de 28.1.2012, p. 1).
+> ([^20^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0020)) Diretiva 2014/25/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos celebrados pelas entidades que operam nos setores da água, da energia, dos transportes e dos serviços postais e que revoga a Diretiva 2004/17/CE (JO L 94 de 28.3.2014, p. 243).
 
-> ([^21^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0021)) Regulamento (UE) n.º 407/2010 do Conselho, de 11 de maio de 2010, que cria um mecanismo europeu de estabilização financeira (JO L 118 de 12.5.2010, p. 1).
+> ([^21^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0021)) Diretiva 2011/92/UE do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, relativa à avaliação dos efeitos de determinados projetos públicos e privados no ambiente (JO L 26 de 28.1.2012, p. 1).
 
-> ([^22^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0022)) Regulamento (UE) 2020/2094 do Conselho, de 14 de dezembro de 2020, que cria um Instrumento de Recuperação da União Europeia para apoiar a recuperação na sequência da crise da COVID-19 (JO L 433I de 22.12.2020, p. 23).
+> ([^22^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0022)) Regulamento (UE) n.º 407/2010 do Conselho, de 11 de maio de 2010, que cria um mecanismo europeu de estabilização financeira (JO L 118 de 12.5.2010, p. 1).
 
-> ([^23^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0023)) Regulamento (UE) n.º 1301/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao Fundo Europeu de Desenvolvimento Regional e que estabelece disposições específicas relativas ao objetivo de investimento no crescimento e no emprego, e que revoga o Regulamento (CE) n.º 1080/2006 (JO L 347 de 20.12.2013, p. 289).
+> ([^23^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0023)) Regulamento (UE) 2020/2094 do Conselho, de 14 de dezembro de 2020, que cria um Instrumento de Recuperação da União Europeia para apoiar a recuperação na sequência da crise da COVID-19 (JO L 433I de 22.12.2020, p. 23).
 
-> ([^24^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0024)) Regulamento (UE) n.º 1304/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao Fundo Social Europeu e que revoga o Regulamento (CE) n.º 1081/2006 do Conselho (JO L 347 de 20.12.2013, p. 470).
+> ([^24^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0024)) Regulamento (UE) n.º 1301/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao Fundo Europeu de Desenvolvimento Regional e que estabelece disposições específicas relativas ao objetivo de investimento no crescimento e no emprego, e que revoga o Regulamento (CE) n.º 1080/2006 (JO L 347 de 20.12.2013, p. 289).
 
-> ([^25^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0025)) Regulamento (UE) n.º 1300/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao Fundo de Coesão e que revoga o Regulamento (CE) n.º 1084/2006 do Conselho (JO L 347 de 20.12.2013, p. 281).
+> ([^25^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0025)) Regulamento (UE) n.º 1304/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao Fundo Social Europeu e que revoga o Regulamento (CE) n.º 1081/2006 do Conselho (JO L 347 de 20.12.2013, p. 470).
 
-> ([^26^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0026)) Regulamento (UE) n.º 1299/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo às disposições específicas aplicáveis ao apoio prestado pelo Fundo Europeu de Desenvolvimento Regional ao objetivo da Cooperação Territorial Europeia (JO L 347 de 20.12.2013, p. 259).
+> ([^26^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0026)) Regulamento (UE) n.º 1300/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao Fundo de Coesão e que revoga o Regulamento (CE) n.º 1084/2006 do Conselho (JO L 347 de 20.12.2013, p. 281).
 
-> ([^27^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0027)) Regulamento (UE) n.º 508/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo ao Fundo Europeu dos Assuntos Marítimos e das Pescas e que revoga os Regulamentos (CE) n.º 2328/2003, (CE) n.º 861/2006, (CE) n.º 1198/2006 e (CE) n.º 791/2007 do Conselho e o Regulamento (UE) n.º 1255/2011 do Parlamento Europeu e do Conselho (JO L 149 de 20.5.2014, p. 1).
+> ([^27^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0027)) Regulamento (UE) n.º 1299/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo às disposições específicas aplicáveis ao apoio prestado pelo Fundo Europeu de Desenvolvimento Regional ao objetivo da Cooperação Territorial Europeia (JO L 347 de 20.12.2013, p. 259).
 
-> ([^28^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0057)) No que diz respeito ao FEDER, apenas o quadro 2 da secção 8 é pertinente para o objetivo de Cooperação Territorial Europeia (Interreg), enquanto toda a informação nas demais secções e quadros apenas diz respeito ao objetivo de Investimento no Emprego e no Crescimento.
+> ([^28^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0028)) Regulamento (UE) n.º 508/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo ao Fundo Europeu dos Assuntos Marítimos e das Pescas e que revoga os Regulamentos (CE) n.º 2328/2003, (CE) n.º 861/2006, (CE) n.º 1198/2006 e (CE) n.º 791/2007 do Conselho e o Regulamento (UE) n.º 1255/2011 do Parlamento Europeu e do Conselho (JO L 149 de 20.5.2014, p. 1).
 
-> ([^29^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0059)) O texto inserido nos três campos de texto acima deve conter, no total, entre 10 000 e 30 000 carateres.
+> ([^29^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0058)) No que diz respeito ao FEDER, apenas o quadro 2 da secção 8 é pertinente para o objetivo de Cooperação Territorial Europeia (Interreg), enquanto toda a informação nas demais secções e quadros apenas diz respeito ao objetivo de Investimento no Emprego e no Crescimento.
 
-> ([^30^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0060)) As contribuições não afetam a repartição anual das dotações financeiras a nível do QFP para um Estado-Membro.
+> ([^30^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0060)) O texto inserido nos três campos de texto acima deve conter, no total, entre 10 000 e 30 000 carateres.
 
-> ([^31^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0061)) As transferências não afetam a repartição anual das dotações financeiras a nível do QFP para um Estado-Membro.
+> ([^31^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0061)) As contribuições não afetam a repartição anual das dotações financeiras a nível do QFP para um Estado-Membro.
 
-> ([^32^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0066)) Esta transferência é preliminar. Deverá ser confirmada ou corrigida quando for(em) aprovado(s) pela primeira vez o(s) programa(s) com dotações do FTJ, como indicado no anexo V.
+> ([^32^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0062)) As transferências não afetam a repartição anual das dotações financeiras a nível do QFP para um Estado-Membro.
 
-> ([^33^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0095)) No que se refere aos programas que se limitam a apoiar o objetivo específico definido no artigo 4.º, n.º 1, alínea m), do Regulamento FSE+, não é necessário que a descrição da estratégia do programa se refira aos desafios enunciados no artigo 22.º, n.º 3, alínea a), subalíneas i), ii) e vi), do RDC.
+> ([^33^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0067)) Esta transferência é preliminar. Deverá ser confirmada ou corrigida quando for(em) aprovado(s) pela primeira vez o(s) programa(s) com dotações do FTJ, como indicado no anexo V.
 
-> ([^34^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0099)) Exceto para o objetivo específico definido no artigo 4.º, n.º 1, alínea m), do Regulamento FSE+.
+> ([^34^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0096)) No que se refere aos programas que se limitam a apoiar o objetivo específico definido no artigo 4.º, n.º 1, alínea m), do Regulamento FSE+, não é necessário que a descrição da estratégia do programa se refira aos desafios enunciados no artigo 22.º, n.º 3, alínea a), subalíneas i), ii) e vi), do RDC.
 
-> ([^35^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0101)) O artigo 22.º, n.º 3, alínea d), do RDC não se aplica ao objetivo específico definido no artigo 4.º, n.º 1, alínea m), do Regulamento FSE+.
+> ([^35^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0100)) Exceto para o objetivo específico definido no artigo 4.º, n.º 1, alínea m), do Regulamento FSE+.
 
-> ([^36^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0102)) Apenas para os programas limitados ao objetivo específico definido no artigo 4.º, n.º 1, alínea m), do Regulamento FSE+.
+> ([^36^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0102)) O artigo 22.º, n.º 3, alínea d), do RDC não se aplica ao objetivo específico definido no artigo 4.º, n.º 1, alínea m), do Regulamento FSE+.
 
-> ([^37^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0105)) Aplicável apenas às alterações do programa nos termos dos artigos 14.º, 26.º e 26.º-A do RDC, à exceção das transferências complementares para o FTJ nos termos do artigo 27.º. As transferências não afetam a repartição anual das dotações financeiras a nível do QFP para um Estado-Membro.
+> ([^37^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0103)) Apenas para os programas limitados ao objetivo específico definido no artigo 4.º, n.º 1, alínea m), do Regulamento FSE+.
 
-> ([^38^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0113)) As transferências não afetam a repartição anual das dotações financeiras a nível do QFP para um Estado-Membro.
+> ([^38^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0106)) Aplicável apenas às alterações do programa nos termos dos artigos 14.º, 26.º e 26.º-A do RDC, à exceção das transferências complementares para o FTJ nos termos do artigo 27.º. As transferências não afetam a repartição anual das dotações financeiras a nível do QFP para um Estado-Membro.
 
-> ([^39^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0114)) Aplicável à primeira adoção dos programas com dotação do FTJ.
+> ([^39^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0114)) As transferências não afetam a repartição anual das dotações financeiras a nível do QFP para um Estado-Membro.
 
-> ([^40^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0115)) Secção a preencher por programa que recebe a transferência. Quando um programa apoiado pelo FTJ receba apoio complementar (cf. artigo 27.º) dentro do programa e a partir de outros programas, devem ser preenchidos todos os quadros da presente secção. Aquando da primeira adoção com dotação do FTJ, a presente secção destina-se a confirmar ou corrigir as transferências preliminares propostas no Acordo de Parceria.
+> ([^40^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0115)) Aplicável à primeira adoção dos programas com dotação do FTJ.
 
-> ([^41^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0125)) Aplicável apenas às alterações ao programa relativas a recursos transferidos de volta a partir de outros instrumentos da União, incluindo elementos do FAMI, do FSI e do IGFV, em regime de gestão direta ou indireta, ou a partir do InvestEU.
+> ([^41^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0116)) Secção a preencher por programa que recebe a transferência. Quando um programa apoiado pelo FTJ receba apoio complementar (cf. artigo 27.º) dentro do programa e a partir de outros programas, devem ser preenchidos todos os quadros da presente secção. Aquando da primeira adoção com dotação do FTJ, a presente secção destina-se a confirmar ou corrigir as transferências preliminares propostas no Acordo de Parceria.
 
-> ([^42^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0162)) Legenda das características dos campos:
+> ([^42^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0126)) Aplicável apenas às alterações ao programa relativas a recursos transferidos de volta a partir de outros instrumentos da União, incluindo elementos do FAMI, do FSI e do IGFV, em regime de gestão direta ou indireta, ou a partir do InvestEU.
+
+> ([^43^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0163)) Legenda das características dos campos:
 
 > "type" (tipo): N = Número, D = Data, S = Sequência, C = Caixa de verificação, P = Percentagem, B = Booleano, Cu = Divisa; "input" (inserção): M = Manual, S = Seleção, G = Gerado pelo sistema.
 
-> ([^43^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0188)) JO C 271 de 8.9.2012, p. 5.
+> ([^44^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0189)) JO C 271 de 8.9.2012, p. 5.
 
-> ([^44^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0190)) JO C 316 de 27.11.1995, p. 49.
+> ([^45^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0191)) JO C 316 de 27.11.1995, p. 49.
 
-> ([^45^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0192)) Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativo à identificação eletrónica e aos serviços de confiança para as transações eletrónicas no mercado interno e que revoga a Diretiva 1999/93/CE (JO L 257 de 28.8.2014, p. 73).
+> ([^46^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0193)) Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativo à identificação eletrónica e aos serviços de confiança para as transações eletrónicas no mercado interno e que revoga a Diretiva 1999/93/CE (JO L 257 de 28.8.2014, p. 73).
 
-> ([^46^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0193)) Diretiva 2002/58/CE do Parlamento Europeu e do Conselho, de 12 de julho de 2002, relativa ao tratamento de dados pessoais e à proteção da privacidade no setor das comunicações eletrónicas (Diretiva relativa à privacidade e às comunicações eletrónicas) (JO L 201 de 31.7.2002, p. 37).
+> ([^47^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0194)) Diretiva 2002/58/CE do Parlamento Europeu e do Conselho, de 12 de julho de 2002, relativa ao tratamento de dados pessoais e à proteção da privacidade no setor das comunicações eletrónicas (Diretiva relativa à privacidade e às comunicações eletrónicas) (JO L 201 de 31.7.2002, p. 37).
 
-> ([^47^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0194)) Decisão (UE, Euratom) 2017/46 da Comissão, de 10 de janeiro de 2017, relativa à segurança dos sistemas de comunicação e de informação na Comissão Europeia (JO L 6 de 11.1.2017, p. 40).
+> ([^48^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0195)) Decisão (UE, Euratom) 2017/46 da Comissão, de 10 de janeiro de 2017, relativa à segurança dos sistemas de comunicação e de informação na Comissão Europeia (JO L 6 de 11.1.2017, p. 40).
 
-> ([^48^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0203)) Regulamento (UE) 2021/1060 do Parlamento Europeu e do Conselho de 24 de junho de 2021 que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu Mais, ao Fundo de Coesão, ao Fundo para uma Transição Justa e ao Fundo Europeu dos Assuntos Marítimos, das Pescas e da Aquicultura e regras financeiras aplicáveis a esses fundos e ao Fundo para o Asilo, a Migração e a Integração, ao Fundo para a Segurança Interna e ao Instrumento de Apoio Financeiro à Gestão das Fronteiras e da Política de Vistos (JO L 231 de 30.6.2021, p. 159).
+> ([^49^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0204)) Regulamento (UE) 2021/1060 do Parlamento Europeu e do Conselho de 24 de junho de 2021 que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu Mais, ao Fundo de Coesão, ao Fundo para uma Transição Justa e ao Fundo Europeu dos Assuntos Marítimos, das Pescas e da Aquicultura e regras financeiras aplicáveis a esses fundos e ao Fundo para o Asilo, a Migração e a Integração, ao Fundo para a Segurança Interna e ao Instrumento de Apoio Financeiro à Gestão das Fronteiras e da Política de Vistos (JO L 231 de 30.6.2021, p. 159).
 
-> ([^49^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0204)) Regulamento (UE) 2021/1060 do Parlamento Europeu e do Conselho de 24 de junho de 2021 que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu Mais, ao Fundo de Coesão, ao Fundo para uma Transição Justa e ao Fundo Europeu dos Assuntos Marítimos, das Pescas e da Aquicultura e regras financeiras aplicáveis a esses fundos e ao Fundo para o Asilo, a Migração e a Integração, ao Fundo para a Segurança Interna e ao Instrumento de Apoio Financeiro à Gestão das Fronteiras e da Política de Vistos(JO L 231 de 30.6.2021, p. 159).
+> ([^50^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0205)) Regulamento (UE) 2021/1060 do Parlamento Europeu e do Conselho de 24 de junho de 2021 que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu Mais, ao Fundo de Coesão, ao Fundo para uma Transição Justa e ao Fundo Europeu dos Assuntos Marítimos, das Pescas e da Aquicultura e regras financeiras aplicáveis a esses fundos e ao Fundo para o Asilo, a Migração e a Integração, ao Fundo para a Segurança Interna e ao Instrumento de Apoio Financeiro à Gestão das Fronteiras e da Política de Vistos(JO L 231 de 30.6.2021, p. 159).
 
-> ([^50^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0205)) Regulamento (UE) 2021/1059 de 24 de junho de 2021 que estabelece disposições específicas relativas ao objetivo de Cooperação Territorial Europeia (Interreg), apoiado pelo Fundo Europeu de Desenvolvimento Regional e pelos instrumentos de financiamento externo (JO L 231 de 30.6.2021, p. 94).
+> ([^51^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0206)) Regulamento (UE) 2021/1059 de 24 de junho de 2021 que estabelece disposições específicas relativas ao objetivo de Cooperação Territorial Europeia (Interreg), apoiado pelo Fundo Europeu de Desenvolvimento Regional e pelos instrumentos de financiamento externo (JO L 231 de 30.6.2021, p. 94).
 
-> ([^51^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0206)) Aplicável aos programas Interreg.
+> ([^52^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0207)) Aplicável aos programas Interreg.
 
-> ([^52^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0207)) Exceto no caso dos programas Interreg abrangidos pela amostra anual para as auditorias às operações que será selecionada pela Comissão conforme previsto no artigo 48.º do Regulamento Interreg.
+> ([^53^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0208)) Exceto no caso dos programas Interreg abrangidos pela amostra anual para as auditorias às operações que será selecionada pela Comissão conforme previsto no artigo 48.º do Regulamento Interreg.
 
-> ([^53^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0208)) No caso de o sistema de gestão e de controlo ser afetado, devem ser indicados no parecer o ou os organismos e o ou os aspetos dos seus sistemas que não respeitaram os requisitos e/ou não funcionaram adequadamente, exceto se esta informação já constar claramente do relatório anual de controlo e o parágrafo do parecer remeter para a ou as secções específicas desse relatório que contêm essa informação.
+> ([^54^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0209)) No caso de o sistema de gestão e de controlo ser afetado, devem ser indicados no parecer o ou os organismos e o ou os aspetos dos seus sistemas que não respeitaram os requisitos e/ou não funcionaram adequadamente, exceto se esta informação já constar claramente do relatório anual de controlo e o parágrafo do parecer remeter para a ou as secções específicas desse relatório que contêm essa informação.
 
-> ([^54^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0209)) No caso de o sistema de gestão e de controlo ser afetado, devem ser indicados no parecer o ou os organismos e o ou os aspetos dos seus sistemas que não respeitaram os requisitos e/ou não funcionaram adequadamente, exceto se esta informação já constar claramente do relatório anual de controlo e o parágrafo do parecer remeter para a ou as secções específicas desse relatório que contêm essa informação.
+> ([^55^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0210)) No caso de o sistema de gestão e de controlo ser afetado, devem ser indicados no parecer o ou os organismos e o ou os aspetos dos seus sistemas que não respeitaram os requisitos e/ou não funcionaram adequadamente, exceto se esta informação já constar claramente do relatório anual de controlo e o parágrafo do parecer remeter para a ou as secções específicas desse relatório que contêm essa informação.
 
-> ([^55^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0210)) Esses casos excecionais devem estar relacionados com fatores externos imprevisíveis e fora do âmbito das competências da autoridade de auditoria.
+> ([^56^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0211)) Esses casos excecionais devem estar relacionados com fatores externos imprevisíveis e fora do âmbito das competências da autoridade de auditoria.
 
-> ([^56^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0211)) Regulamento (UE) 2021/1059 de 24 de junho de 2021 que estabelece disposições específicas relativas ao objetivo de Cooperação Territorial Europeia (Interreg), apoiado pelo Fundo Europeu de Desenvolvimento Regional e pelos instrumentos de financiamento externo (JO L 231 de 30.6.2021, p. 94).
+> ([^57^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0212)) Regulamento (UE) 2021/1059 de 24 de junho de 2021 que estabelece disposições específicas relativas ao objetivo de Cooperação Territorial Europeia (Interreg), apoiado pelo Fundo Europeu de Desenvolvimento Regional e pelos instrumentos de financiamento externo (JO L 231 de 30.6.2021, p. 94).
 
-> ([^57^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0212)) A presente secção é facultativa para os programas abrangidos pelas "disposições proporcionadas reforçadas" para o exercício contabilístico em causa.
+> ([^58^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0213)) A presente secção é facultativa para os programas abrangidos pelas "disposições proporcionadas reforçadas" para o exercício contabilístico em causa.
 
-> ([^58^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0213)) Aleatório, sistémico, anómalo.
+> ([^59^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0214)) Aleatório, sistémico, anómalo.
 
-> ([^59^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0214)) Por exemplo: elegibilidade, contratação pública, auxílios estatais.
+> ([^60^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0215)) Por exemplo: elegibilidade, contratação pública, auxílios estatais.
 
-> ([^60^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0215)) A taxa de erro por estrato deve ser indicada quando tiver sido aplicada uma estratificação que cubra subpopulações com características similares, tais como operações que consistam em contribuições financeiras de um programa para instrumentos financeiros, elementos de elevado valor, Fundos (em caso de programas multifundos).
+> ([^61^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0216)) A taxa de erro por estrato deve ser indicada quando tiver sido aplicada uma estratificação que cubra subpopulações com características similares, tais como operações que consistam em contribuições financeiras de um programa para instrumentos financeiros, elementos de elevado valor, Fundos (em caso de programas multifundos).
 
-> ([^61^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#src.E0221)) No caso de ser elaborada uma estratégia de auditoria única para vários programas, indicar os programas abrangidos por um sistema comum de gestão e de controlo.
+> ([^62^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#src.E0222)) No caso de ser elaborada uma estratégia de auditoria única para vários programas, indicar os programas abrangidos por um sistema comum de gestão e de controlo.

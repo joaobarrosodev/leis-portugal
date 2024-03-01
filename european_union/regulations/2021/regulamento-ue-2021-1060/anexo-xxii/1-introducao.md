@@ -1,6 +1,6 @@
 ### 1. INTRODUÇÃO
 
-a) Identificação do(s) programa(s) (título(s) e número(s) CCI ([^61^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0221)), dos Fundos e do período abrangidos pela estratégia de auditoria.
+a) Identificação do(s) programa(s) (título(s) e número(s) CCI ([^62^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0222)), dos Fundos e do período abrangidos pela estratégia de auditoria.
 
 b) Identificação da autoridade de auditoria responsável pela elaboração, acompanhamento e atualização da estratégia de auditoria, bem como de quaisquer outros organismos que tenham contribuído para o presente documento.
 

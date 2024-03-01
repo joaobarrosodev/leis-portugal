@@ -2,7 +2,7 @@
 
 | Título [255] | Fundo | Categoria de região | Contributo da União | Contributo nacional | Total |
 | --- | --- | --- | --- | --- | --- |
-| Programa [(^*2^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0074) 1 | FEDER | Mais desenvolvidas |  |  |  |
+| Programa [(^*2^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0075) 1 | FEDER | Mais desenvolvidas |  |  |  |
 | Em transição |  |  |  |  |  |
 | Menos desenvolvidas |  |  |  |  |  |
 | Ultraperiféricas e setentrionais de baixa densidade populacional |  |  |  |  |  |
@@ -20,7 +20,7 @@
 | Título [255] | Fundo | Categoria de região | Contributo da União | Contributo nacional | Total |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Contribuição da União sem assistência técnica nos termos do artigo 36.º, n.º 5, do RDC | Contribuição da União para a assistência técnica nos termos do artigo 36.º, n.º 5, do RDC |  |  |  |  |  |
-| Programa [(^*2^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0077) 1 | FEDER | Mais desenvolvidas |  |  |  |  |
+| Programa [(^*2^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0078) 1 | FEDER | Mais desenvolvidas |  |  |  |  |
 | Em transição |  |  |  |  |  |  |
 | Menos desenvolvidas |  |  |  |  |  |  |
 | Ultraperiféricas e setentrionais de baixa densidade populacional |  |  |  |  |  |  |

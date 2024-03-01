@@ -1,4 +1,4 @@
-### 4. Auditorias aos sistemas (quando aplicável ([^57^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0212))
+### 4. Auditorias aos sistemas (quando aplicável ([^58^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0213))
 
 4.1. Informações pormenorizadas sobre os organismos (incluindo a autoridade de auditoria) que realizaram auditorias ao adequado funcionamento do sistema de gestão e de controlo do programa ("auditorias aos sistemas").
 

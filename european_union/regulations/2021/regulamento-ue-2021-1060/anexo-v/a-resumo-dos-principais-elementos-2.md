@@ -2,5 +2,5 @@
 
 | Prioridade | Fundo | Objetivo específico | Categoria de região | Montante coberto pelo financiamento não associado aos custos | Tipo(s) de operação abrangido(s) | Condições a cumprir/resultados a atingir que desencadeiam o reembolso pela Comissão | Indicador | Unidade de medida para as condições a preencher/resultados a atingir que desencadeiam o reembolso pela Comissão | Tipo de reembolso previsto e método usado para reembolsar o beneficiário ou os beneficiários |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  | Código [(^1^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0140) | Descrição |  | Código [(^2^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0141) | Descrição |  |  |
+|  |  |  |  |  | Código [(^1^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0141) | Descrição |  | Código [(^2^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0142) | Descrição |  |  |
 | (^1^) Refere-se ao código da dimensão "Domínio de intervenção" que figura no quadro 1 do anexo I do RDC e no anexo IV do Regulamento FEAMPA. (^2^) Refere-se ao código de um indicador comum, se aplicável. |  |  |  |  |  |  |  |  |  |  |  |

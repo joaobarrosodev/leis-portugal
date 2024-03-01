@@ -8,4 +8,4 @@
 
 Para o FAMI, o FSI e o IGFV, os Estados-Membros elaboram os programas em conformidade com o modelo estabelecido no anexo VI.
 
-4. Sempre que for elaborado um relatório ambiental nos termos da Diretiva 2001/42/CE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0014)), esse relatório é publicado no sítio Web do programa a que se refere o artigo 49.º, n.º 1, do presente regulamento.
+4. Sempre que for elaborado um relatório ambiental nos termos da Diretiva 2001/42/CE do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0015)), esse relatório é publicado no sítio Web do programa a que se refere o artigo 49.º, n.º 1, do presente regulamento.

@@ -1,8 +1,8 @@
-#### 4.4. Transferência dos recursos do FEDER e do FSE+ como apoio complementar para o FTJ, com justificação ([^32^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0066))
+#### 4.4. Transferência dos recursos do FEDER e do FSE+ como apoio complementar para o FTJ, com justificação ([^33^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0067))
 
 | Fundo | Categoria de região | Fundo | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FEDER | Mais desenvolvidas | FTJ [(^*1^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0067) |  |  |  |  |  |  |  |  |
+| FEDER | Mais desenvolvidas | FTJ [(^*1^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0068) |  |  |  |  |  |  |  |  |
 | Em transição |  |  |  |  |  |  |  |  |  |  |
 | Menos desenvolvidas |  |  |  |  |  |  |  |  |  |  |
 | FSE+ | Mais desenvolvidas | FTJ |  |  |  |  |  |  |  |  |
@@ -12,7 +12,7 @@
 
 |  | Dotação ao abrigo do artigo 3.º do Regulamento FTJ antes das transferências |  |
 | --- | --- | --- |
-| Transferências para o FTJ para o território situado em [(^*1^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0068): |  |  |
+| Transferências para o FTJ para o território situado em [(^*1^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0069): |  |  |
 | Transferência (apoio complementar), por categoria de região, de: |  |  |
 | FEDER | Mais desenvolvidas |  |
 | Em transição |  |  |

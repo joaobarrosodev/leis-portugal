@@ -24,7 +24,7 @@ a) No caso de entidades jurídicas, o nome do beneficiário e, no caso de contra
 
 b) Caso o beneficiário seja uma pessoa singular, o nome próprio e o apelido;
 
-c) Para as operações do FEAMPA ligadas a um navio de pesca, o número de identificação no ficheiro da frota de pesca da União, como referido no Regulamento de Execução (UE) 2017/218 da Comissão ([^16^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0016));
+c) Para as operações do FEAMPA ligadas a um navio de pesca, o número de identificação no ficheiro da frota de pesca da União, como referido no Regulamento de Execução (UE) 2017/218 da Comissão ([^17^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0017));
 
 d) O nome da operação;
 
@@ -50,8 +50,10 @@ n) O tipo de intervenção para a operação nos termos do artigo 73.º, n.º 2,
 
 Os dados referidos no primeiro parágrafo, alíneas b) e c), são suprimidos decorridos dois anos a contar da data da sua publicação inicial no sítio Web.
 
-4. Os dados referidos nos n.^os^ 2 e 3 do presente artigo são publicados no sítio Web a que se refere o n.º 1 do presente artigo, ou no portal Web único a que se refere o artigo 46.º, alínea b), do presente regulamento, utilizando um formato aberto e legível por máquina, tal como estabelecido no artigo 5.º, n.º 1, da Diretiva (UE) 2019/1024 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0017)), que permita que os dados sejam classificados, pesquisados, extraídos, comparados e reutilizados.
+4. Os dados referidos nos n.^os^ 2 e 3 do presente artigo são publicados no sítio Web a que se refere o n.º 1 do presente artigo, ou no portal Web único a que se refere o artigo 46.º, alínea b), do presente regulamento, utilizando um formato aberto e legível por máquina, tal como estabelecido no artigo 5.º, n.º 1, da Diretiva (UE) 2019/1024 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0018)), que permita que os dados sejam classificados, pesquisados, extraídos, comparados e reutilizados.
 
 5. A autoridade de gestão informa os beneficiários de que os dados serão tornados públicos antes da sua publicação nos termos do presente artigo.
 
 6. A autoridade de gestão garante que os materiais de comunicação e de promoção da notoriedade, incluindo ao nível dos beneficiários, sejam disponibilizados, mediante pedido, às instituições, órgãos ou organismos da União, e que seja concedida à União uma licença isenta de *royalties*, não exclusiva e irrevogável, para a utilização desses materiais e de quaisquer direitos preexistentes a eles associados nos termos do anexo IX. Tal não pode implicar custos adicionais significativos nem encargos administrativos significativos para os beneficiários ou para a autoridade de gestão.
+
+7. Nos casos em que seja programado apoio para os objetivos da STEP a que se refere o artigo 2.º do Regulamento (UE) 2024/795, a autoridade de gestão assegura que todas as informações a publicar nos termos do n.º 2 do presente artigo são também enviadas à Comissão no formato estabelecido no n.º 4 do presente artigo para publicação no Portal de Soberania criado nos termos do artigo 6.º do Regulamento (UE) 2024/795, incluindo um calendário dos convites à apresentação de propostas previstos, que deverá ser atualizado pelo menos três vezes por ano, bem como uma hiperligação para os convites à apresentação de propostas no dia da sua publicação.

@@ -2,7 +2,7 @@
 
 1. Os recursos para a coesão económica, social e territorial disponíveis para autorizações orçamentais para o período 2021-2027 ao abrigo do QFP ascendem a 330 234 776 621 EUR, a preços de 2018, para o FEDER, o FSE+ e o Fundo de Coesão, e a 7 500 000 000 EUR, a preços de 2018, para o FTJ.
 
-Os recursos referidos no primeiro parágrafo são complementados com um montante de 10 000 000 000 EUR, a preços de 2018, para as medidas referidas no artigo 1.º, n.º 2, do Regulamento do Conselho (UE) 2020/2094 ([^22^](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0022)), para efeitos do Regulamento FTJ. Este montante constitui uma receita afetada externa nos termos do artigo 21.º, n.º 5, do Regulamento Financeiro.
+Os recursos referidos no primeiro parágrafo são complementados com um montante de 10 000 000 000 EUR, a preços de 2018, para as medidas referidas no artigo 1.º, n.º 2, do Regulamento do Conselho (UE) 2020/2094 ([^23^](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0023)), para efeitos do Regulamento FTJ. Este montante constitui uma receita afetada externa nos termos do artigo 21.º, n.º 5, do Regulamento Financeiro.
 
 Para efeitos de programação e subsequente inclusão no orçamento da União, os montantes referidos no primeiro e no segundo parágrafos são indexados a uma taxa anual de 2 %.
 

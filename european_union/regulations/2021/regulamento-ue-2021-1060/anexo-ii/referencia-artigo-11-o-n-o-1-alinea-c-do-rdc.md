@@ -1,6 +1,6 @@
 #### Referência: artigo 11.º, n.º 1, alínea c), do RDC
 
-| Objetivos estratégicos, objetivo específico do FTJ ou assistência técnica | FEDER | Dotação do Fundo de Coesão a nível nacional | FTJ [(^*2^)](http://publications.europa.eu/resource/cellar/cf20470f-d31b-11ed-a05c-01aa75ed71a1.0021.02/DOC_1#E0072) | FSE+ | Dotação do FEAMP a nível nacional | Total |  |  |  |  |  |  |
+| Objetivos estratégicos, objetivo específico do FTJ ou assistência técnica | FEDER | Dotação do Fundo de Coesão a nível nacional | FTJ [(^*2^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0073) | FSE+ | Dotação do FEAMP a nível nacional | Total |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dotação a nível nacional | Categoria de região | Dotação por categoria de região | Dotação a nível nacional | Recursos do FTJ ao abrigo do artigo 3.º do Regulamento FTJ | Recursos do FTJ ao abrigo do artigo 4.º do Regulamento FTJ | Dotação a nível nacional | Categoria de região | Dotação por categoria de região |  |  |  |  |
 | Objetivo estratégico 1 |  | Mais desenvolvidas |  |  |  |  |  |  | Mais desenvolvidas |  |  |  |
