@@ -8,7 +8,7 @@ b) Advertência registada;
 
 c) Multa de (euro) 1000 a (euro) 10 000;
 
-d) Censura;
+d) (Revogada.)
 
 e) Suspensão de 30 dias até 5 anos, sem prejuízo do disposto no n.º 7;
 
@@ -24,7 +24,7 @@ f) Expulsão, quando a infração disciplinar tenha posto em causa a vida, a int
 
 6 - A sanção a aplicar pela violação do disposto no n.º 5 do artigo 61.º tem em conta o benefício económico indevidamente auferido.
 
-7 - Aos factos que importarem a violação dos n.os 1 a 4 do artigo 87.º é aplicada a sanção de suspensão pelo período mínimo de um ano e, em caso de reincidência, a pena aplicável será a de suspensão pelo período mínimo de três anos e sempre até à comunicação da celebração do contrato de seguro.
+7 - Aos factos que importarem a violação dos n.os 1 a 3 do artigo 87.º é aplicada a sanção de suspensão pelo período mínimo de um ano e, em caso de reincidência, a pena aplicável é a de suspensão pelo período mínimo de três anos e sempre até à comunicação da celebração do contrato de seguro.
 
 8 - Cumulativamente com qualquer das sanções mencionadas nos números anteriores, podem ser aplicadas ao responsável por qualquer das infrações disciplinares as seguintes sanções acessórias em função da gravidade da infração e da culpa do agente:
 
@@ -33,3 +33,5 @@ a) A restituição de quantias, documentos ou objetos relacionados com a infraç
 b) Publicação da punição definitiva no sítio na Internet da Ordem.
 
 9 - A Ordem comunica às autoridades competentes dos Estados membros da União Europeia ou do Espaço Económico Europeu, nos quais os revisores oficiais de contas ou sociedades de revisores oficiais de contas se encontrem autorizados a exercer funções, a aplicação de uma punição definitiva de expulsão ou de cancelamento compulsivo da inscrição, bem como de reabilitação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 79/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/79-2023-808125336), em vigor a partir de 2024-03-01

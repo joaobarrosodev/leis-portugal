@@ -1,17 +1,23 @@
 ###### Artigo 99.º — Exercício da ação disciplinar
 
-1 - Têm legitimidade para participar à Ordem factos suscetíveis de constituir infração disciplinar:
+1 - Têm legitimidade para participar ao conselho disciplinar factos suscetíveis de constituir infração disciplinar:
 
 a) O bastonário;
 
 b) O presidente de outro órgão da Ordem;
 
-c) A CMVM;
+c) Os membros do conselho de supervisão;
 
-d) O Ministério Público, nos termos do n.º 3;
+d) O provedor dos destinatários dos serviços;
 
-e) Qualquer pessoa direta ou indiretamente afetada pela atuação dos revisores oficiais de contas e das sociedades de revisores oficiais de contas.
+e) A CMVM;
+
+f) O Ministério Público, nos termos do n.º 3;
+
+g) Qualquer pessoa direta ou indiretamente afetada pela atuação dos revisores oficiais de contas e das sociedades de revisores oficiais de contas.
 
 2 - Os tribunais e quaisquer autoridades devem dar conhecimento à Ordem da prática, por membros, de factos suscetíveis de constituírem infração disciplinar.
 
 3 - Sem prejuízo do disposto na lei de processo penal acerca do segredo de justiça, o Ministério Público e os órgãos de polícia criminal remetem à Ordem certidão das denúncias, participações ou queixas apresentadas contra membros e que possam consubstanciar factos suscetíveis de constituir infração disciplinar.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 79/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/79-2023-808125336), em vigor a partir de 2024-03-01

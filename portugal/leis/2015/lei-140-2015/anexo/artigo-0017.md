@@ -1,6 +1,6 @@
 ###### Artigo 17.º — Disposições comuns a todas as sessões da assembleia representativa
 
-1 - A assembleia representativa é convocada pelo seu presidente, mediante comunicação escrita dirigida aos seus membros, com a antecedência mínima de 15 dias seguidos, devendo a ordem do dia e o local constar do aviso da convocação.
+1 - A assembleia representativa é convocada pelo seu presidente, mediante comunicação escrita dirigida aos seus membros, com a antecedência mínima de 15 dias consecutivos, devendo a ordem de trabalhos e o local constar da respetiva convocatória.
 
 2 - Sem prejuízo do disposto no número seguinte, as reuniões da assembleia representativa têm início à hora marcada na convocatória, com a presença de mais de metade dos seus membros.
 
@@ -23,5 +23,7 @@
 11 - As deliberações da assembleia representativa são dadas a conhecer a todos os revisores oficiais de contas.
 
 12 - A quaisquer sessões da assembleia representativa assistem, sem direito de voto, o bastonário, o conselho fiscal e os presidentes dos restantes órgãos da Ordem.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 79/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/79-2023-808125336), em vigor a partir de 2024-03-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

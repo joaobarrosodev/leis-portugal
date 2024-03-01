@@ -2,7 +2,7 @@
 
 1 - Apenas podem ser registadas como sociedades de revisores oficiais de contas as entidades que satisfaçam os seguintes requisitos:
 
-a) A maioria do capital e dos direitos de voto deve pertencer sempre a revisores oficiais de contas, sociedades de revisores oficiais de contas, auditores ou entidades de auditoria de Estados-Membros, com a inscrição ativa na respetiva lista, podendo as demais participações de capital e demais direitos de voto ser detidos por qualquer pessoa singular ou coletiva;
+a) A maioria dos direitos de voto deve pertencer sempre a revisores oficiais de contas, sociedades de revisores oficiais de contas, auditores ou entidades de auditoria de Estados-Membros, com a inscrição ativa na respetiva lista, podendo os demais direitos de voto ser detidos por qualquer pessoa singular ou coletiva;
 
 b) A maioria dos membros dos órgãos de gestão devem ser revisores oficiais de contas, sociedades de revisores oficiais de contas, auditores ou entidades de auditoria de Estados-Membros, com a inscrição ativa na respetiva lista;
 
@@ -25,5 +25,7 @@ c) A sociedade de revisores oficiais de contas deve cumprir o requisito de idone
 9 - (Revogado.)
 
 10 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 79/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/79-2023-808125336), em vigor a partir de 2024-03-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

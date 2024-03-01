@@ -8,6 +8,8 @@ b) Sejam aprovados nos módulos de direito e fiscalidade, tal como definidos na 
 
 c) Disponham de domicílio ou estabelecimento profissional permanente em Portugal ou de representante com domicílio em Portugal.
 
-2 - Pode ainda ser admitida a inscrição dos membros registados em organismos congéneres nos respetivos Estados, desde que por estes seja admitido o exercício da profissão a revisores oficiais de contas portugueses em igualdade de condições com os seus nacionais, de harmonia com o legalmente estabelecido.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 79/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/79-2023-808125336), em vigor a partir de 2024-03-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

@@ -78,13 +78,19 @@
 
 [Artigo 22.º — Eleições dos membros dos órgãos](anexo/artigo-0022.md)
 
+[Artigo 22.º-A — Remuneração dos órgãos sociais](anexo/artigo-0022-a.md)
+
 [Artigo 23.º — Continuação do desempenho dos cargos sociais](anexo/artigo-0023.md)
 
 [Artigo 24.º — Regulamento eleitoral](anexo/artigo-0024.md)
 
-##### Subsecção IV — Conselho superior
+##### Subsecção IV — Conselho de supervisão
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 79/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/79-2023-808125336), em vigor a partir de 2024-03-01
 
 [Artigo 25.º — Conselho superior](anexo/artigo-0025.md)
+
+[Artigo 25.º-A — Composição do conselho de supervisão](anexo/artigo-0025-a.md)
 
 [Artigo 26.º — Competência](anexo/artigo-0026.md)
 
@@ -94,7 +100,7 @@
 
 [Artigo 28.º — Bastonário](anexo/artigo-0028.md)
 
-[Artigo 29.º — Competência](anexo/artigo-0029.md)
+[Artigo 29.º — Competências e obrigações](anexo/artigo-0029.md)
 
 ##### Subsecção VI — Conselho diretivo
 
@@ -117,6 +123,10 @@
 [Artigo 36.º — Conselho fiscal](anexo/artigo-0036.md)
 
 [Artigo 37.º — Competência](anexo/artigo-0037.md)
+
+[Artigo 37.º-A — Provedor dos destinatários dos serviços](anexo/artigo-0037-a.md)
+
+[Artigo 37.º-B — Competência](anexo/artigo-0037-b.md)
 
 ### Capítulo II — Referendos internos
 
@@ -157,6 +167,8 @@
 [Artigo 50.º — Designação](anexo/artigo-0050.md)
 
 [Artigo 51.º — Área de atuação](anexo/artigo-0051.md)
+
+[Artigo 51.º-A — Especialidades](anexo/artigo-0051-a.md)
 
 ## Título II — Estatuto profissional
 
@@ -342,6 +354,8 @@
 
 [Artigo 128.º — Assinatura dos documentos](anexo/artigo-0128.md)
 
+[Artigo 128.º-A — Sociedades multidisciplinares](anexo/artigo-0128-a.md)
+
 ### Capítulo II — Relação entre sócios
 
 [Artigo 129.º — Capital e partes de capital](anexo/artigo-0129.md)
@@ -423,6 +437,8 @@
 [Artigo 158.º — Desistência, exclusão e interrupção do estágio](anexo/artigo-0158.md)
 
 [Artigo 159.º — Regime de estágio](anexo/artigo-0159.md)
+
+[Artigo 159.º-A — Avaliação final do estágio](anexo/artigo-0159-a.md)
 
 [Artigo 160.º — Regulamento de estágio](anexo/artigo-0160.md)
 
