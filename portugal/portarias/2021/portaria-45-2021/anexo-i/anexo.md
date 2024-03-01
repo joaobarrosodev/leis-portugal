@@ -8,10 +8,12 @@ Unidades
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |
 | I - Unidades de internamento: |  |  |  |  |  |
-| I.1 - Unidade de convalescença ... | 98,87 (euro) | 16,40 (euro) | - | - | 115,27 (euro) |
-| I.2 - Unidade de média duração e reabilitação | 64,30 (euro) | 13,20 (euro) | 22,85 (euro) | - | 100,34 (euro) |
-| I.3 - Unidade de longa duração e manutenção | 26,16 (euro) | 11,34 (euro) | 42,62 (euro) | 1,40 (euro) | 81,52 (euro) |
-| II - Unidade de cuidados paliativos ... | 98,87 (euro) | 16,40 (euro) | - | - | 115,27 (euro) |
+| I.1 - Unidade de Convalescença... | 101,25 (euro) | 16,79 (euro) | - | - | 118,04 (euro) |
+| I.2 - Unidade de Média Duração e Reabilitação... | 65,84 (euro) | 13,52 (euro) | 23,39 (euro) | - | 102,75 (euro) |
+| I.3 - Unidade de Longa Duração e Manutenção... | 26,79 (euro) | 11,61 (euro) | 43,64 (euro) | 1,44 (euro) | 83,47 (euro) |
+| II - Unidade de Cuidados Paliativos... | 101,25 (euro) | 16,79 (euro) | - | - | 118,04 (euro) |
+
+> Alterado pelo/a Anexo I do/a [Portaria n.º 74/2024 - Diário da República n.º 43/2024, Série I de 2024-02-29](https://diariodarepublica.pt/dr/detalhe/portaria/74-2024-853918464), em vigor a partir de 2024-03-01, produz efeitos a partir de 2024-01-01
 
 > Alterado pelo/a Anexo I do/a [Portaria n.º 47/2024 - Diário da República n.º 29/2024, Série I de 2024-02-09](https://diariodarepublica.pt/dr/detalhe/portaria/47-2024-840849894), em vigor a partir de 2024-02-10, produz efeitos a partir de 2024-01-01
 
