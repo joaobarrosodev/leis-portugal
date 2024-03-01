@@ -6,9 +6,9 @@ a) Dirigir a atividade nacional da Ordem;
 
 b) Aprovar a inscrição de novos membros da Ordem ou mandar suspendê-la ou cancelá-la, nos termos da lei;
 
-c) Elaborar e manter atualizado o registo profissional de todos os membros da Ordem;
+c) Elaborar, manter atualizado e publicitar o registo profissional de todos os membros da Ordem;
 
-d) Dar execução às deliberações do conselho geral e do conselho jurisdicional;
+d) Dar execução às deliberações do conselho geral, do conselho jurisdicional e do conselho de supervisão;
 
 e) Aprovar diretrizes e quaisquer normas de gestão relativas aos serviços e instalações da Ordem;
 
@@ -35,3 +35,5 @@ o) Aprovar o estabelecimento de formas de cooperação com outras entidades, pú
 p) Aprovar os subsídios de deslocação para os membros dos órgãos da Ordem, para efeito das reuniões ou de outras atividades da Ordem;
 
 q) Aprovar o seu regimento.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 66/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/66-2023-225397112), em vigor a partir de 2024-03-01

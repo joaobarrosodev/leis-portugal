@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Entrada em vigor e produção de efeitos](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DA ORDEM DOS ASSISTENTES SOCIAIS
 
 ### Capítulo I — Natureza, âmbito e fins
@@ -48,7 +50,7 @@
 
 [Artigo 10.º — Colégios de especialidade profissional](anexo/artigo-0010.md)
 
-[Artigo 11.º — Exercício de cargos](anexo/artigo-0011.md)
+[Artigo 11.º — Remuneração dos cargos](anexo/artigo-0011.md)
 
 [Artigo 12.º — Condições de exercício dos membros dos órgãos da Ordem](anexo/artigo-0012.md)
 
@@ -76,7 +78,7 @@
 
 [Artigo 23.º — Eleição](anexo/artigo-0023.md)
 
-[Artigo 24.º — Competências do bastonário](anexo/artigo-0024.md)
+[Artigo 24.º — Competências e obrigações](anexo/artigo-0024.md)
 
 [Artigo 25.º — Direção](anexo/artigo-0025.md)
 
@@ -93,6 +95,10 @@
 [Artigo 31.º — Conselho fiscal](anexo/artigo-0031.md)
 
 [Artigo 32.º — Competências do conselho fiscal](anexo/artigo-0032.md)
+
+[Artigo 32.º-A — Conselho de supervisão](anexo/artigo-0032-a.md)
+
+[Artigo 32.º-B — Provedor dos destinatários dos serviços](anexo/artigo-0032-b.md)
 
 #### Secção III — Dos órgãos regionais
 
@@ -174,6 +180,8 @@
 
 [Artigo 64.º — Cédula profissional](anexo/artigo-0064.md)
 
+[Artigo 64.º-A — Atos da profissão de assistente social](anexo/artigo-0064-a.md)
+
 [Artigo 65.º — Suspensão e cancelamento](anexo/artigo-0065.md)
 
 #### Secção II — Profissionais da União Europeia e do Espaço Económico Europeu
@@ -182,13 +190,15 @@
 
 [Artigo 67.º — Livre prestação de serviços](anexo/artigo-0067.md)
 
-#### Secção III — Sociedades de profissionais
+#### Secção III — Sociedades de profissionais e sociedades multidisciplinares
 
-[Artigo 68.º — Sociedades de profissionais](anexo/artigo-0068.md)
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 66/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/66-2023-225397112), em vigor a partir de 2024-03-01
+
+[Artigo 68.º — Sociedades de profissionais e multidisciplinares](anexo/artigo-0068.md)
 
 #### Secção IV — Outras organizações de prestadores
 
-[Artigo 69.º — Organizações associativas de profissionais de outros Estados membros](anexo/artigo-0069.md)
+[Artigo 69.º — Organizações associativas de profissionais de outros Estados-Membros](anexo/artigo-0069.md)
 
 [Artigo 70.º — Outros prestadores](anexo/artigo-0070.md)
 
@@ -208,7 +218,7 @@
 
 [Artigo 75.º — Independência da responsabilidade disciplinar dos membros da Ordem](anexo/artigo-0075.md)
 
-[Artigo 76.º — Responsabilidade disciplinar das sociedades de profissionais e dos profissionais em livre prestação de serviços](anexo/artigo-0076.md)
+[Artigo 76.º — Responsabilidade disciplinar das sociedades de profissionais, das sociedades multidisciplinares e dos profissionais em livre prestação de serviços](anexo/artigo-0076.md)
 
 [Artigo 77.º — Prescrição](anexo/artigo-0077.md)
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-09-25 | Lei n.º 121/2019 |
+| 2024-03-01 | Lei n.º 66/2023 |

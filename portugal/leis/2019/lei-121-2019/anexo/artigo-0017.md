@@ -16,8 +16,10 @@ f) Aprovar os regulamentos previstos na lei e no presente Estatuto, que não sej
 
 g) Aprovar os regulamentos de quotas e taxas, sob proposta da direção;
 
-h) Propor a criação de colégios de especialidade, bem como de títulos de especialidade;
+h) Deliberar sobre as propostas de criação de colégios de especialidade, bem como de títulos de especialidade;
 
 i) Ratificar a celebração de protocolos com associações congéneres, nacionais ou estrangeiras, sob proposta da direção;
 
 j) Aprovar a convocação de referendos, sob proposta do bastonário, por maioria absoluta.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 66/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/66-2023-225397112), em vigor a partir de 2024-03-01

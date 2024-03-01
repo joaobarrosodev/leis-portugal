@@ -6,6 +6,10 @@
 
 3 - A realização de qualquer referendo é precedida obrigatoriamente pela verificação da sua conformidade legal e regulamentar pelo conselho jurisdicional, sob pena de nulidade e responsabilidade disciplinar de quem tenha permitido a sua realização.
 
-4 - A organização dos referendos obedece ao regime previsto para as eleições, com as necessárias adaptações, nos termos do competente regulamento.
+4 - A organização dos referendos obedece ao regime previsto para as eleições, com as necessárias adaptações, nos termos do competente regulamento, com as exceções previstas no presente artigo.
 
-5 - Nos casos omissos, são aplicáveis os princípios gerais do regime dos referendos políticos e legislativos, estabelecidos na Constituição e na lei.
+5 - O referendo é vinculativo se nele participar mais de metade dos membros da Ordem, ou se a proposta submetida a referendo obtiver mais de 66 % dos votos e a participação for superior a 40 % dos membros.
+
+6 - Nos casos omissos, são aplicáveis os princípios gerais do regime dos referendos políticos e legislativos, estabelecidos na Constituição e na lei.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 66/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/66-2023-225397112), em vigor a partir de 2024-03-01
