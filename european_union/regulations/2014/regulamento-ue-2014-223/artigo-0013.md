@@ -14,13 +14,7 @@ Os Estados-Membros consultam as partes interessadas, evitando conflitos de inter
 
 Se a Comissão não comunicar quaisquer observações ao Estado-Membro no prazo fixado, os relatórios são considerados aceites.
 
-5. Os Estados-Membros apresentam um relatório final sobre a execução do programa operacional até 30 de setembro de 2024.
-
-Os Estados-Membros elaboram o relatório final sobre a execução do programa operacional de acordo com os atos delegados referidos no n.º 6.
-
-A Comissão analisa o relatório final de execução e comunica as suas observações aos Estados-Membros no prazo de cinco meses a contar da receção do relatório final.
-
-Se a Comissão não comunicar quaisquer observações ao Estado-Membro no prazo fixado, os relatórios são considerados aceites.
+5. Os Estados-Membros devem apresentar um relatório final sobre a execução do programa operacional, juntamente com os documentos de encerramento estabelecidos no artigo 52.º, até o mais tardar 15 de fevereiro de 2026.
 
 6. Em conformidade com o artigo 62.º, são conferidos à Comissão poderes para adotar atos delegados que estabelecem o conteúdo dos relatórios anuais e finais de execução, incluindo a lista dos indicadores comuns, até 17 de julho de 2014.
 
