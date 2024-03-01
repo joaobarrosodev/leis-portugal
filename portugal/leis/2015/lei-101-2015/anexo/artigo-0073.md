@@ -4,7 +4,7 @@
 
 2 - A responsabilidade disciplinar perante a Ordem coexiste com qualquer outra prevista por lei.
 
-3 - Quando, com fundamento nos mesmos factos, tiver sido instaurado processo penal contra associado e, para se conhecer da existência de uma infração disciplinar, for necessário julgar qualquer questão que não possa ser convenientemente resolvida no processo disciplinar, pode ser ordenada a suspensão do processo disciplinar pelo período máximo de um ano.
+3 - Quando, com fundamento nos mesmos factos, tiver sido instaurado processo penal contra associado e, para se conhecer da existência de uma infração disciplinar, for necessário julgar qualquer questão que não possa ser convenientemente resolvida no processo disciplinar, pode ser ordenada a suspensão do processo disciplinar pelo período máximo de 18 meses.
 
 4 - A suspensão do processo disciplinar, nos termos do número anterior, é comunicada pela Ordem à autoridade judiciária competente, a qual deve ordenar a remessa à Ordem de cópia do despacho de acusação e, se a ele houver lugar, do despacho de pronúncia.
 
@@ -15,3 +15,5 @@
 7 - Os factos considerados provados em processo penal contra associado consideram-se também provados em processo disciplinar.
 
 8 - A responsabilidade disciplinar dos membros perante a Ordem decorrente da prática de infrações é independente da responsabilidade disciplinar perante os respetivos empregadores, por infração dos deveres emergentes de relações de trabalho.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 75/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/75-2023-378285211), em vigor a partir de 2024-03-01

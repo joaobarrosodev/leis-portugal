@@ -10,4 +10,6 @@ ii) A designação dos títulos profissionais e honoríficos de que são titular
 
 iii) A situação de suspensão do exercício da atividade, se for caso disso.
 
-b) Das sociedades de economistas e de outras formas de organização associativa inscritas e de onde conste, nomeadamente, a respetiva designação, sede, número de inscrição e número de identificação fiscal ou equivalente e ainda indicação dos colégios de especialidade em que se encontram inscritas.
+b) [Revogada.]
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 75/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/75-2023-378285211), em vigor a partir de 2024-03-01

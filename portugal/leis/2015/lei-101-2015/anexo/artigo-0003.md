@@ -8,22 +8,32 @@ a) Representar e defender os interesses gerais da profissão de economista e de 
 
 b) Reforçar a solidariedade entre os seus membros e defender os respetivos direitos e interesses legítimos;
 
-c) Promover a regulação do acesso e do exercício da profissão de economista nas suas diferentes especialidades profissionais;
+c) Regular o acesso à profissão pelo reconhecimento de qualificações profissionais e pela realização de estágio profissional, bem como o acesso e o exercício da profissão em matéria deontológica;
 
 d) Atribuir o título profissional de economista, os respetivos títulos de especialidade profissional, prémios e títulos honoríficos;
 
-e) Elaborar e atualizar o registo profissional;
+e) Elaborar e atualizar o registo dos seus membros, que sem prejuízo do Regulamento Geral sobre a Proteção de Dados (RGPD), aprovado pelo Regulamento (UE) 2016/679, do Parlamento Europeu e do Conselho, de 27 de abril de 2016, deve ser público;
 
 f) Regulamentar, com observância da lei, e do presente Estatuto, as condições substanciais e deontológicas do exercício da profissão de economista nas suas diferentes especialidades profissionais;
 
 g) Exercer o poder disciplinar sobre os economistas;
 
-h) Participar na elaboração da legislação que diga respeito ao acesso e exercício da profissão de economista;
+h) Participar na elaboração da legislação que diga respeito ao acesso e ao exercício da profissão, mediante pedido dos órgãos com competência legislativa;
 
 i) Participar nos processos oficiais de acreditação e na avaliação dos cursos que dão acesso à profissão;
 
-j) Reconhecer as qualificações profissionais obtidas fora de Portugal, nos termos da lei, do direito da União Europeia ou de convenção internacional;
+j) Reconhecer qualificações profissionais obtidas fora de Portugal, nos termos da lei, do direito da União Europeia ou de convenção internacional, cujos processos, sem prejuízo do RGPD, devem ser públicos;
 
 k) Promover o estreitamento das ligações com instituições congéneres estrangeiras;
 
 l) Contribuir para o desenvolvimento das ciências económicas, do seu ensino e investigação, bem como da sua divulgação.
+
+m) Garantir que o exercício da profissão observa o princípio da livre concorrência, bem como as regras de defesa da concorrência e de proteção contra a concorrência desleal.
+
+3 - A Ordem não pode, por qualquer meio, seja ato ou regulamento, estabelecer restrições à liberdade de acesso e exercício da profissão em violação da lei e da Constituição, nem infringir as regras da concorrência na prestação de serviços profissionais, nos termos dos direitos nacional e da União Europeia.
+
+4 - A Ordem não pode recusar o reconhecimento de habilitações académicas e profissionais obtidas no estrangeiro que estejam devidamente reconhecidas em Portugal ao abrigo da lei, do direito da União Europeia ou de convenção internacional, nem sujeitar os detentores dessas habilitações a provas, exames ou outro tipo de condições de acesso que não resultem expressamente das regras em vigor no momento do pedido.
+
+5 - A Ordem está impedida de exercer ou de participar em atividades de natureza sindical ou que se relacionem com a regulação das relações económicas ou profissionais dos seus membros.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 75/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/75-2023-378285211), em vigor a partir de 2024-03-01

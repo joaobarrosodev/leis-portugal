@@ -1,29 +1,7 @@
-###### Artigo 24.º — Especialidades profissionais
+###### Artigo 24.º — Colégios de especialidade
 
-1 - A profissão de economista integra as seguintes especialidades profissionais:
+1 - (Revogado.)
 
-a) Economia política;
+2 - A criação, composição, competências e modo de funcionamento dos colégios de especialidade são definidos em regulamento aprovado pela assembleia representativa, mediante proposta da direção e parecer vinculativo do conselho de supervisão, o qual apenas produz efeitos após homologação pelo membro do Governo responsável pela área da economia.
 
-b) Economia e gestão empresariais;
-
-c) Auditoria;
-
-d) Análise financeira;
-
-e) Gestão financeira;
-
-f) Marketing;
-
-g) Estratégia empresarial;
-
-h) Gestão de recursos humanos;
-
-i) Gestão e consultoria fiscal;
-
-j) Gestão pública;
-
-k) Gestão de insolvências e recuperação de empresas;
-
-l) Peritagem e arbitragem comercial e tributária.
-
-2 - A cada uma das especialidades profissionais identificadas no número anterior corresponde, na organização profissional da Ordem, um colégio de especialidade profissional, de âmbito nacional.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 75/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/75-2023-378285211), em vigor a partir de 2024-03-01

@@ -1,14 +1,14 @@
-###### Artigo 9.º — Inscrição na Ordem e nos colégios de especialidade
+###### Artigo 9.º — Inscrição na Ordem
 
-1 - A inscrição na Ordem e nos colégios de especialidade faz-se nos termos do presente Estatuto e de regulamento a aprovar pela Ordem, que deve obedecer aos seguintes princípios:
+1 - A inscrição na Ordem faz-se nos termos do presente Estatuto e de regulamento a aprovar pela Ordem, que deve obedecer aos seguintes princípios:
 
 a) Desmaterialização do procedimento de candidatura, sem prejuízo de, sendo esta aceite, ser exigida a certificação de alguns dos documentos que a instruam;
 
 b) Pagamento de taxa de inscrição e da primeira quota, que são devolvidas em caso de rejeição da candidatura;
 
-c) O candidato deve identificar os colégios de especialidade profissional em que se pretende inscrever, atendendo à natureza da formação académica do candidato e à sua experiência profissional, com observância do disposto no n.º 4 e, quanto às pessoas coletivas, no n.º 5.
+c) (Revogada.)
 
-2 - Sem prejuízo do disposto no artigo seguinte, a inscrição de um profissional como membro efetivo da Ordem e de um dos seus colégios de especialidade profissional depende cumulativamente:
+2 - Sem prejuízo do disposto no artigo seguinte, a inscrição de um profissional como membro efetivo da Ordem depende cumulativamente:
 
 a) Da titularidade de uma licenciatura, mestrado ou doutoramento na área das ciências económicas, ou de um grau académico superior estrangeiro na mesma área a que tenha sido conferida equivalência a um daqueles graus, ou que tenha sido reconhecido com o nível de um deles;
 
@@ -24,10 +24,12 @@ c) Marketing e publicidade;
 
 d) Matemática e estatística.
 
-4 - Para efeitos de identificação dos requisitos habilitacionais exigidos para a inscrição nos colégios de especialidade de gestão de recursos humanos e de gestão pública poderão ser considerados cursos inseridos na área da ciência económica, de acordo com o estatuído no número anterior, cujo plano curricular contenha também unidades curriculares relacionadas com a gestão de recursos humanos e a gestão pública, respetivamente.
+4 - (Revogado.)
 
-5 - A inscrição no colégio de especialidade de gestão de insolvências e recuperação de empresas depende ainda do exercício legal em território nacional da atividade de administrador judicial, não sendo exigida a realização de estágio.
+5 - (Revogado.)
 
-6 - Uma sociedade de economistas ou organização associativa referida no artigo 13.º pode inscrever-se como membro de determinado colégio de especialidade profissional quando, pelo menos, um dos seus sócios, gerentes, administradores ou colaboradores a tempo inteiro for membro efetivo desse mesmo colégio.
+6 - (Revogado.)
 
-7 - Sem prejuízo do disposto no número anterior, o regime jurídico de inscrição das organizações associativas de profissionais de outros Estados membros consta do diploma que estabelece o regime jurídico da constituição e funcionamento das sociedades de profissionais que estejam sujeitas a associações públicas profissionais.
+7 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 75/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/75-2023-378285211), em vigor a partir de 2024-03-01

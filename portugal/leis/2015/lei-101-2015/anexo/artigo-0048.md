@@ -21,3 +21,5 @@ h) Emitir, em conjunto com o conselho da profissão, orientações objetivas e g
 i) Decidir sobre as matérias relativas à especialidade profissional que lhe sejam apresentadas pelo presidente e pelo bastonário.
 
 2 - O conselho de especialidade pode delegar as suas competências no seu presidente, com possibilidade de subdelegação num vice-presidente, por ele escolhido.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 75/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/75-2023-378285211), em vigor a partir de 2024-03-01

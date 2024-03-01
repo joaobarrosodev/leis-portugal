@@ -22,6 +22,8 @@ d) Expulsão da Ordem.
 
 7 - A tentativa é punível com a sanção aplicável à infração consumada, especialmente atenuada.
 
-8 - Sempre que a infração resulte da violação de um dever por omissão, o cumprimento das sanções aplicadas não dispensam o arguido do cumprimento daquele, se tal ainda for possível.
+8 - Sempre que a infração resulte da violação de um dever por omissão, o cumprimento das sanções aplicadas não dispensa o arguido do cumprimento daquele, se tal ainda for possível.
 
 9 - A prática de infração é considerada reincidente quando repita o comportamento ilícito antes de decorrido o prazo de cinco anos após o dia em que se tornar definitiva a condenação por cometimento da infração anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 75/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/75-2023-378285211), em vigor a partir de 2024-03-01

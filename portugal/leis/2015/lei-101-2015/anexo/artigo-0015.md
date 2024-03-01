@@ -1,12 +1,12 @@
 ###### Artigo 15.º — Estágios profissionais
 
-1 - O estágio profissional obedece às seguintes regras:
+1 - O estágio profissional rege-se pelo disposto no presente Estatuto e por regulamento próprio, elaborado pela direção e aprovado pelo conselho de supervisão, o qual apenas produz efeitos após homologação pelo membro do Governo responsável pela área da economia, e obedece às seguintes regras:
 
-a) A duração do estágio não pode ser superior a 18 meses ou, caso o candidato seja titular de um diploma de pós-licenciatura com relevância para a área científica da especialidade profissional a que é candidato, a 12 meses, contados durante o período em que o estagiário tenha patrono escolhido ou indicado pela Ordem;
+a) A duração do estágio não pode ser superior a 12 meses, contados a partir da data de inscrição, que pode ocorrer a todo o tempo, e até à sua integração como membro efetivo da Ordem;
 
-b) Tem em consideração, na orientação do estágio, a prévia experiência profissional do candidato;
+b) (Revogada.)
 
-c) O estágio profissional é orientado por um patrono, escolhido pelo candidato de entre membros efetivos da Ordem com mais de cinco anos de experiência profissional, ou indicado pela Ordem a pedido do candidato;
+c) O estágio profissional é orientado por um patrono, escolhido pelo candidato de entre membros efetivos da Ordem com mais de cinco anos de experiência profissional, ou indicado pela Ordem, no prazo de 30 dias, contados da data de inscrição;
 
 d) Compete ao patrono a realização de um relatório de estágio e acompanhar, tutelar e avaliar a atividade profissional exercida pelo estagiário;
 
@@ -22,20 +22,34 @@ h) O estagiário está dispensado de realizar seguro de acidentes pessoais, nos 
 
 a) Tenha concluído uma licenciatura na área das ciências económicas antes de 26 de abril de 1999; ou
 
-b) Seja titular de mestrado ou doutoramento com relevância para a área científica da especialidade profissional a que é candidato.
+b) Seja titular de mestrado ou doutoramento com relevância para a área científica da especialidade profissional a que é candidato; ou
+
+c) Quando o estágio profissional faça parte integrante do curso conferente da necessária habilitação académica.
 
 3 - Os profissionais nacionais de Estados membros da União Europeia ou do Espaço Económico Europeu cujas qualificações tenham sido obtidas fora de Portugal e pretendam realizar o estágio em território nacional podem inscrever-se como membros estagiários da Ordem.
 
 4 - O estágio cessa:
 
-a) Por inscrição no colégio de especialidade a que o estágio respeita;
+a) Com a integração como membro efetivo da Ordem;
 
 b) Por incumprimento do período limite previsto na alínea a) do n.º 1, sem prejuízo do disposto na alínea f) do mesmo número;
 
 c) Por morte ou interdição do estagiário.
 
-5 - A realização de estágio profissional para inscrição nas várias especialidades profissionais nos termos do presente Estatuto é objeto de regulamento, a aprovar pela assembleia representativa, sob proposta dos respetivos colégios da especialidade profissional.
+5 - A avaliação final do estágio é da responsabilidade de um júri independente, que deve integrar personalidades de reconhecido mérito, que não sejam membros da Ordem.
 
 6 - O estágio profissional da Ordem não se confunde com o estágio profissional promovido pelo serviço público de emprego.
 
-7 - Os estágios profissionais de adaptação enquanto medida de compensação são regidos pela Lei n.º 9/2009, de 4 de março, alterada pelas Leis n.os 41/2012, de 28 de agosto, e 25/2014, de 2 de maio.
+7 - Os estágios profissionais de adaptação enquanto medida de compensação são regidos pela Lei n.º 9/2009, de 4 de março.
+
+8 - Sempre que a realização do estágio implique a prestação de trabalho, deve ser garantida ao estagiário a remuneração correspondente às funções desempenhadas, em valor não inferior à remuneração mínima mensal garantida acrescida de 25 % do seu montante.
+
+9 - Para efeitos do disposto no número anterior, presume-se que o estágio implica prestação de trabalho.
+
+10 - As taxas cobradas durante o estágio profissional ou eventual período de formação obedecem aos critérios da adequação, necessidade e proporcionalidade.
+
+11 - Em caso de carência económica comprovada, fica o estagiário isento do pagamento de quaisquer taxas relativas ao acesso à profissão, mediante requerimento ao conselho de supervisão.
+
+12 - O estagiário pode solicitar o diferimento do pagamento das taxas relativas ao acesso à profissão, mediante requerimento devidamente fundamentado ao conselho de supervisão.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 75/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/75-2023-378285211), em vigor a partir de 2024-03-01

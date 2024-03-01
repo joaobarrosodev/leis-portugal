@@ -9,3 +9,5 @@ b) O conselho de especialidade profissional reúne extraordinariamente por inici
 c) O requerimento para a realização de reunião extraordinária referido no final da alínea anterior deve vir acompanhado da ordem de trabalhos da reunião, que deve ter lugar no prazo máximo de 15 dias, após receção daquele requerimento;
 
 d) As deliberações são tomadas por maioria de votos dos membros presentes, salvo no que respeita à aprovação de propostas sobre a matéria referida na alínea d) do n.º 1 do artigo anterior, que carecem do voto favorável da maioria dos membros do conselho de especialidade profissional.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 75/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/75-2023-378285211), em vigor a partir de 2024-03-01

@@ -8,7 +8,7 @@ b) Elaborar e apresentar à assembleia representativa, ao conselho geral e ao co
 
 c) Aprovar os protocolos de colaboração a celebrar com instituições de ensino superior e com associações profissionais que se pretendam fazer representar no conselho da profissão;
 
-d) Propor à assembleia representativa a atribuição de título honorífico de membro conselheiro e membro sénior;
+d) Propor à assembleia representativa a atribuição de título honorífico;
 
 e) Aceitar ou rejeitar candidaturas à inscrição na Ordem e nos seus colégios de especialidade profissional, bem como autorizar a passagem de um estagiário a membro efetivo;
 
@@ -22,7 +22,7 @@ i) Nomear e destituir os membros de direções provisórias de colégios de espe
 
 j) Nomear os membros efetivos da Ordem para o conselho da profissão;
 
-k) Recorrer para o conselho de supervisão e disciplina das deliberações tomadas por órgãos da Ordem.
+k) Recorrer para o conselho de disciplina e jurisdição das deliberações tomadas por órgãos da Ordem.
 
 2 - A direção pode delegar:
 
@@ -31,3 +31,5 @@ a) No bastonário, com possibilidade de subdelegação, as competências referid
 b) Nas direções regionais a competência referida na alínea e) do número anterior, relativamente a candidatos com domicílio profissional na respetiva delegação regional.
 
 3 - Com exceção dos casos previstos no artigo 36.º, a Ordem vincula-se com a assinatura do bastonário e de um vogal da direção em efetividade de funções.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 75/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/75-2023-378285211), em vigor a partir de 2024-03-01

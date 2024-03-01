@@ -24,4 +24,10 @@ j) Autorizar a realização de despesas;
 
 k) Autorizar a alienação e oneração de bens móveis e a celebração de contratos de arrendamentos.
 
+l) Determinar a realização de ações de fiscalização sobre a atuação dos membros da Ordem, podendo estabelecer protocolos com as entidades públicas dotadas de competências de fiscalização e regulação conexas com a atividade.
+
 2 - O bastonário pode delegar as suas competências referidas nas alíneas f), g), j) e k) do número anterior nos vogais da direção, nos presidentes das direções regionais e dos conselhos de especialidade profissional e as competências referidas nas alíneas e) e i) do número anterior em quem exerça as funções de secretário-geral, com possibilidade de subdelegação.
+
+3 - O bastonário está sujeito ao cumprimento das obrigações declarativas previstas na Lei n.º 52/2019, de 31 de julho, que aprova o regime do exercício de funções por titulares de cargos políticos e altos cargos públicos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 75/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/75-2023-378285211), em vigor a partir de 2024-03-01

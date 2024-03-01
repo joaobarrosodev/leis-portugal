@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 2.º)](anexo-i/anexo.md)
 
 ### Capítulo I — Disposições gerais
@@ -256,6 +258,18 @@
 
 [Anexo II — Republicação do Decreto-Lei n.º 174/98, de 27 de junho](anexo-ii/anexo.md)
 
+[Artigo 1.º — Objeto](anexo-ii/artigo-0001.md)
+
+[Artigo 2.º — Instalação](anexo-ii/artigo-0002.md)
+
+[Artigo 3.º — Inscrições na Ordem](anexo-ii/artigo-0003.md)
+
+[Artigo 4.º — Eleições](anexo-ii/artigo-0004.md)
+
+[Artigo 5.º — Regime de transição](anexo-ii/artigo-0005.md)
+
+## Anexo — ESTATUTO DA ORDEM DOS ECONOMISTAS
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Natureza e regime jurídico](anexo/artigo-0001.md)
@@ -266,7 +280,7 @@
 
 [Artigo 4.º — Títulos profissionais e designação de sociedade de economista](anexo/artigo-0004.md)
 
-[Artigo 5.º — Exercício da profissão de economista](anexo/artigo-0005.md)
+[Artigo 5.º — Atos da profissão de economista](anexo/artigo-0005.md)
 
 [Artigo 6.º — Modalidades de exercício da profissão](anexo/artigo-0006.md)
 
@@ -276,15 +290,15 @@
 
 [Artigo 8.º — Categorias de membros](anexo/artigo-0008.md)
 
-[Artigo 9.º — Inscrição na Ordem e nos colégios de especialidade](anexo/artigo-0009.md)
+[Artigo 9.º — Inscrição na Ordem](anexo/artigo-0009.md)
 
 [Artigo 10.º — Direito de estabelecimento](anexo/artigo-0010.md)
 
 [Artigo 11.º — Livre prestação de serviços](anexo/artigo-0011.md)
 
-[Artigo 12.º — Sociedades de economistas](anexo/artigo-0012.md)
+[Artigo 12.º — Sociedades de profissionais e multidisciplinares](anexo/artigo-0012.md)
 
-[Artigo 13.º — Organizações associativas de profissionais de outros Estados membros](anexo/artigo-0013.md)
+[Artigo 13.º — Organizações associativas de profissionais de outros Estados-Membros](anexo/artigo-0013.md)
 
 [Artigo 14.º — Títulos honoríficos](anexo/artigo-0014.md)
 
@@ -306,7 +320,7 @@
 
 [Artigo 23.º — Carteira profissional e certificados conjuntos](anexo/artigo-0023.md)
 
-[Artigo 24.º — Especialidades profissionais](anexo/artigo-0024.md)
+[Artigo 24.º — Colégios de especialidade](anexo/artigo-0024.md)
 
 ### Capítulo III — Organização da Ordem
 
@@ -340,11 +354,13 @@
 
 [Artigo 39.º — Funcionamento do conselho fiscal](anexo/artigo-0039.md)
 
-[Artigo 40.º — Composição do conselho de supervisão e disciplina](anexo/artigo-0040.md)
+[Artigo 40.º — Composição e funcionamento do conselho de supervisão](anexo/artigo-0040.md)
 
-[Artigo 41.º — Competências do conselho de supervisão e disciplina](anexo/artigo-0041.md)
+[Artigo 40.º-A — Competências do conselho de supervisão](anexo/artigo-0040-a.md)
 
-[Artigo 42.º — Funcionamento do conselho de supervisão e disciplina](anexo/artigo-0042.md)
+[Artigo 41.º — Competências do conselho de disciplina e jurisdição](anexo/artigo-0041.md)
+
+[Artigo 42.º — Composição e funcionamento do conselho de disciplina e jurisdição](anexo/artigo-0042.md)
 
 [Artigo 43.º — Composição do conselho da profissão](anexo/artigo-0043.md)
 
@@ -360,6 +376,8 @@
 
 [Artigo 49.º — Funcionamento do conselho de especialidade profissional](anexo/artigo-0049.md)
 
+[Artigo 49.º-A — Provedor dos destinatários dos serviços](anexo/artigo-0049-a.md)
+
 [Artigo 50.º — Composição da assembleia regional](anexo/artigo-0050.md)
 
 [Artigo 51.º — Competências da assembleia regional](anexo/artigo-0051.md)
@@ -371,6 +389,8 @@
 [Artigo 54.º — Competências da direção regional](anexo/artigo-0054.md)
 
 [Artigo 55.º — Reuniões da direção regional](anexo/artigo-0055.md)
+
+[Artigo 55.º-A — Remuneração dos órgãos sociais](anexo/artigo-0055-a.md)
 
 ### Capítulo IV — Eleições
 
@@ -390,6 +410,8 @@
 
 [Artigo 63.º — Regulamento eleitoral](anexo/artigo-0063.md)
 
+[Artigo 63.º-A — Efeitos dos referendos](anexo/artigo-0063-a.md)
+
 ### Capítulo V — Regime financeiro
 
 [Artigo 64.º — Receitas da Ordem](anexo/artigo-0064.md)
@@ -397,6 +419,8 @@
 [Artigo 65.º — Receitas da Ordem consignadas aos colégios de especialidade e delegações regionais](anexo/artigo-0065.md)
 
 [Artigo 66.º — Taxa de inscrição e quotas](anexo/artigo-0066.md)
+
+[Artigo 66.º-A — Regulamento de taxas](anexo/artigo-0066-a.md)
 
 ### Capítulo VI — Normas deontológicas e códigos de boas práticas
 
@@ -488,4 +512,4 @@
 
 [Artigo 102.º — Informação na Internet](anexo/artigo-0102.md)
 
-[Artigo 103.º — Cooperação administrativa](anexo/artigo-0103.md)
+[Artigo 103.º — Cooperação com outras entidades](anexo/artigo-0103.md)

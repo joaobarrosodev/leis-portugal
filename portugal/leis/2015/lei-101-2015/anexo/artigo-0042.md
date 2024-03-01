@@ -1,9 +1,13 @@
-###### Artigo 42.º — Funcionamento do conselho de supervisão e disciplina
+###### Artigo 42.º — Composição e funcionamento do conselho de disciplina e jurisdição
 
-Sem prejuízo do disposto no seu regimento, o funcionamento do conselho de supervisão e disciplina observa as seguintes regras:
+1 - O conselho de disciplina e jurisdição é independente no exercício das suas funções.
 
-a) As reuniões do conselho de supervisão e disciplina são convocadas pelo seu presidente, por sua iniciativa ou a pedido de, pelo menos, um terço dos membros do conselho, só se podendo realizar estando presentes, pelo menos, seis membros;
+2 - O conselho de disciplina e jurisdição é composto por cinco membros, dos quais no mínimo dois são personalidades de reconhecido mérito, com conhecimentos e experiência relevantes, que não sejam membros da Ordem.
 
-b) É exigida uma maioria qualificada de dois terços dos votos dos membros presentes numa reunião para nela se aprovarem propostas de anulação ou de declaração de nulidade de decisões ou deliberações, de conformidade legal ou estatutária de referendos internos, ou de aplicação da sanção disciplinar de suspensão por período superior a dois anos ou de expulsão;
+3 - Os membros do conselho de disciplina e jurisdição são eleitos por sufrágio universal, direto, secreto e periódico e por método de representação proporcional ao número de votos obtido pelas listas candidatas.
 
-c) As restantes deliberações só são tomadas se obtiverem o voto favorável de cinco membros.
+4 - O processo eleitoral previsto no número anterior deve garantir a eleição de membros inscritos e membros não inscritos, nos termos do n.º 2.
+
+5 - As reuniões do conselho de disciplina e jurisdição são convocadas pelo seu presidente, por sua iniciativa ou a pedido de, pelo menos, um terço dos membros do conselho, só se podendo realizar estando presentes, pelo menos, quatro membros.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 75/2023 - Diário da República n.º 242/2023, Série I de 2023-12-18](https://diariodarepublica.pt/dr/detalhe/lei/75-2023-378285211), em vigor a partir de 2024-03-01
