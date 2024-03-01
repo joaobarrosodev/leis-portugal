@@ -1,6 +1,6 @@
 ###### Artigo 39.º — Constituição
 
-1 - A assembleia representativa é constituída por membros eleitos por listas, de acordo com o sistema de representação proporcional segundo o método de Hondt, nos círculos eleitorais definidos para as eleições de deputados à Assembleia da República e, por cada círculo eleitoral, é eleito um contabilista certificado por cada 1000 ou fração de 1000, de contabilistas certificados nele inscritos.
+1 - A assembleia representativa é constituída por membros eleitos por listas, através de sufrágio universal, direto, secreto e periódico, de acordo com o método de Hondt, nos círculos eleitorais definidos para as eleições de deputados à Assembleia da República e, por cada círculo eleitoral, é eleito um contabilista certificado por cada 1000, ou fração de 1000, contabilistas certificados nele inscritos, com um mínimo de dois eleitos por círculo eleitoral.
 
 2 - Cada lista à assembleia representativa deve ter pelo menos um número de suplentes que deve ser igual ao número de membros a eleger dividido por três e arredondado ao número seguinte, mas com o mínimo de dois.
 
@@ -13,3 +13,7 @@
 6 - O membro da Ordem nomeado como representante só pode representar um outro membro.
 
 7 - Nas assembleias gerais eleitorais não é permitida a representação voluntária.
+
+8 - A reunião da assembleia representativa pode ser realizada por recurso a meios telemáticos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01

@@ -1,5 +1,17 @@
-###### Artigo 55.º — Composição
+###### Artigo 55.º — Composição do conselho jurisdicional
 
-1 - O conselho jurisdicional é composto por um presidente e quatro vogais, eleitos em assembleia geral eleitoral.
+1 - O conselho jurisdicional é constituído por:
 
-2 - À data da eleição dos membros efetivos são igualmente eleitos dois suplentes.
+a) Um presidente;
+
+b) Quatro vogais, sendo, pelo menos, dois deles personalidades de reconhecido mérito, com conhecimento e experiência relevantes para a respetiva atividade, que não sejam membros da Ordem.
+
+2 - À data da eleição dos membros efetivos são igualmente eleitos dois suplentes, sendo um inscrito e um não inscrito na Ordem.
+
+3 - Os membros do conselho jurisdicional são eleitos por sufrágio universal, direto, secreto e periódico e por método de representação proporcional ao número de votos obtido pelas listas candidatas.
+
+4 - As listas de candidatura têm de incluir personalidades de reconhecido mérito, com conhecimentos e experiência relevante, que não sejam membros da Ordem.
+
+5 - O processo eleitoral previsto no n.º 3 deve garantir a eleição de membros inscritos e membros não inscritos nos termos do n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01

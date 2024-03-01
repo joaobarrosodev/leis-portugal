@@ -8,6 +8,8 @@ a) Deixe de se verificar qualquer das condições referidas no n.º 1 do artigo 
 
 b) Seja aplicada a sanção de expulsão.
 
-3 - À suspensão e cancelamento referidos nos números anteriores são aplicáveis o disposto no n.º 3 do artigo 22.º
+3 - À suspensão referida no n.º 1 é aplicável o disposto no n.º 3 do artigo 22.º
 
-4 - O disposto na alínea a) do n.º 2 não prejudica os direitos adquiridos ao abrigo da legislação aplicável na data da inscrição do membro em causa.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01

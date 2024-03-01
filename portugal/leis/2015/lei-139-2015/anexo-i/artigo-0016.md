@@ -10,7 +10,7 @@ c) Não ter sido declarado incapaz de administrar as suas pessoas e bens por sen
 
 d) Possuir as habilitações académicas exigidas no artigo seguinte;
 
-e) Frequentar, estágio curricular ou profissional e obter aprovação em exame, a organizar e realizar pela Ordem, nos termos definidos no presente Estatuto e no regulamento de estágio.
+e) Frequentar estágio profissional ou curricular ou formação, consoante os casos, e obter aprovação em exame final de estágio ou formação, a organizar e realizar pela Ordem, nos termos definidos no presente Estatuto e no regulamento de estágio.
 
 2 - Para os efeitos do disposto na alínea a) do número anterior, presumem-se não idóneos para o exercício da profissão:
 
@@ -22,6 +22,12 @@ c) Os declarados contumazes.
 
 3 - A verificação da falta de idoneidade compete ao conselho jurisdicional e é sempre objeto de processo disciplinar.
 
-4 - É admitida a inscrição aos cidadãos não pertencentes à União Europeia que estejam domiciliados em Portugal e que satisfaçam as restantes condições exigidas no n.º 1, desde que haja tratamento recíproco, por parte do seu país de origem, podendo ser exigidos os requisitos do número seguinte.
+4 - (Revogado.)
 
-5 - Aos candidatos nacionais de Estados membros da União Europeia pode ser exigida a realização de estágio ou prova de aptidão, enquanto medida de compensação nos termos previstos na Lei n.º 9/2009, de 4 de março, alterada pelas Leis n.os 41/2012, de 28 de agosto, e 25/2014, de 2 de maio e no regulamento de estágio.
+5 - (Revogado.)
+
+6 - Em casos excecionais, e por despacho do membro do Governo responsável pela área das finanças, pode ser atribuído de forma transitória o título profissional de contabilista certificado a contabilistas certificados cuja formação tenha sido obtida num Estado terceiro, desde que reconhecida por um Estado-Membro da União Europeia.
+
+7 - O membro que tenha, voluntariamente, cancelado a inscrição, pode reinscrever-se desde que respeite as condições elencadas no presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01

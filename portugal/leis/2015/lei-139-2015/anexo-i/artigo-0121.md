@@ -1,7 +1,11 @@
-###### Artigo 121.º — Responsabilidade civil das sociedades profissionais de contabilistas certificados
+###### Artigo 121.º — Responsabilidade civil das sociedades profissionais de contabilistas certificados e das sociedades multidisciplinares
 
-1 - As sociedades de profissionais que adotem um tipo de sociedade de responsabilidade limitada devem, obrigatoriamente, contratar um seguro de responsabilidade civil para cobrir os riscos inerentes ao exercício da atividade profissional dos seus sócios, gerentes ou administradores e demais colaboradores.
+1 - As sociedades profissionais de contabilistas certificados e sociedades multidisciplinares que adotem um tipo de sociedade de responsabilidade limitada devem, obrigatoriamente, contratar um seguro de responsabilidade civil para cobrir os riscos inerentes ao exercício da atividade profissional dos seus sócios, gerentes, administradores, contabilistas certificados ao seu serviço e trabalhadores.
 
-2 - O capital mínimo obrigatoriamente seguro não pode ser inferior a (euro) 150 000.
+2 - As condições mínimas do seguro são fixadas por portaria do membro do Governo responsável pela área das finanças.
 
 3 - O não cumprimento do disposto no presente artigo implica a responsabilidade ilimitada dos sócios pelas dívidas sociais geradas durante o período de incumprimento do dever de celebração do seguro.
+
+4 - As sociedades que não subscrevam o seguro de responsabilidade civil ficam impedidas de prestar os serviços previstos no n.º 1 do artigo 10.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01

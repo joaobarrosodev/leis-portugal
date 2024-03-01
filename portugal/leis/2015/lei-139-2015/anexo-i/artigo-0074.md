@@ -4,6 +4,8 @@
 
 2 - Os contabilistas certificados, quando sejam contactados para assumir a responsabilidade por contabilidades que estivessem, anteriormente, a cargo de outro contabilista certificado, devem, previamente à assunção da responsabilidade, contactar, por escrito, o contabilista certificado cessante e certificar-se de que os honorários, despesas e salários inerentes à sua execução se encontram pagos.
 
-3 - A inobservância dos deveres referidos no número anterior constitui o contabilista certificado, a sociedade profissional de contabilistas certificados e ou o diretor técnico da sociedade de contabilidade na obrigação de pagamento dos valores em falta, desde que líquidos e exigíveis.
+3 - A inobservância dos deveres referidos no número anterior constitui o contabilista certificado, a sociedade profissional de contabilistas certificados, a sociedade multidisciplinar e ou o diretor técnico da sociedade de contabilidade na obrigação de pagamento dos valores em falta, desde que líquidos e exigíveis.
 
 4 - Sempre que um contabilista certificado tenha conhecimento da existência de dívidas ao contabilista certificado anterior, ou de situação de reiterado incumprimento, pela entidade que o contratou, das normas legais aplicáveis, não deve assumir a responsabilidade pela contabilidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01

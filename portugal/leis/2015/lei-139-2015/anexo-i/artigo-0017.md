@@ -2,6 +2,8 @@
 
 Constitui habilitação académica para requerer a inscrição como contabilista certificado:
 
-a) O grau académico de licenciado, mestre ou doutor na área de contabilidade, gestão, economia, ciências empresariais ou fiscalidade conferido por uma instituição de ensino superior portuguesa;
+a) O grau académico de licenciado, mestre ou doutor na área de ciências empresariais, contabilidade, gestão, economia, finanças, fiscalidade ou outras áreas conexas, conferido por uma instituição de ensino superior portuguesa;
 
 b) Um grau académico superior estrangeiro numa das áreas referidas na alínea anterior, que tenha sido declarado equivalente ao grau de licenciado, mestre ou doutor, ou reconhecido como produzindo os efeitos de um desses graus.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01

@@ -4,7 +4,7 @@
 
 a) O produto das taxas de inscrição e quotas dos seus membros;
 
-b) As taxas cobradas pela prestação de serviços;
+b) As taxas e valores cobrados pela prestação de serviços;
 
 c) Os rendimentos do respetivo património;
 
@@ -19,3 +19,5 @@ g) Quaisquer outras receitas previstas na lei.
 2 - Compete à Ordem proceder à liquidação e cobrança das suas receitas, incluindo as quotas e taxas, assim como as multas e demais receitas.
 
 3 - Em caso de não pagamento dentro dos prazos devidos dos montantes resultantes das cobranças das receitas previstas no n.º 1, é expedido aviso mediante carta registada com aviso de receção ou por transmissão eletrónica de dados.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01

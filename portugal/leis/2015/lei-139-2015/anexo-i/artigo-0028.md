@@ -8,9 +8,9 @@ b) Defender os fins e prestígio da Ordem e da profissão de contabilista certif
 
 c) Identificar-se na qualidade de membro estagiário sempre que intervenha em qualquer ato de natureza profissional;
 
-d) Não assumir durante o período de estágio funções que, por lei ou regulamento aplicável, sejam exclusivas dos membros efetivos da Ordem;
+d) Não assumir durante o período de estágio ou formação funções que, por lei, sejam exclusivas dos membros efetivos da Ordem;
 
-e) Inteirar-se, desde o início do estágio, das alterações legislativas relacionadas com o desempenho da profissão e acompanhar a evolução das técnicas e métodos de trabalho próprios da profissão.
+e) (Revogada.)
 
 2 - Constituem deveres específicos do membro estagiário para com a Ordem:
 
@@ -29,3 +29,9 @@ b) Cumprir escrupulosamente as regras, condições e limitações de utilizaçã
 c) Guardar respeito e lealdade para com o patrono;
 
 d) Manter o sigilo profissional nos termos definidos no presente Estatuto e no Código Deontológico.
+
+4 - Em caso de carência económica comprovada, o estagiário fica isento do pagamento de quaisquer taxas relativas ao acesso à profissão, mediante requerimento ao conselho de supervisão.
+
+5 - O estagiário pode, ainda, solicitar o diferimento do pagamento das taxas relativas ao acesso à profissão, mediante requerimento devidamente fundamentado ao conselho de supervisão.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01

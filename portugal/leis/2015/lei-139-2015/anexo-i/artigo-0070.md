@@ -6,10 +6,14 @@
 
 3 - Os contabilistas certificados apenas podem subscrever as declarações fiscais, as demonstrações financeiras e os seus anexos que resultem do exercício direto das suas funções, devendo fazer prova da sua qualidade, nos termos e condições definidos pela Ordem.
 
-4 - Os contabilistas certificados com inscrição em vigor, por si ou através da Ordem, devem subscrever um contrato de seguro de responsabilidade civil profissional de valor nunca inferior a (euro) 50 000,00.
+4 - Os contabilistas certificados com inscrição em vigor, por si ou através da Ordem, devem subscrever um contrato de seguro de responsabilidade civil profissional cujas condições mínimas são fixadas por portaria do membro do Governo responsável pela área das finanças.
 
-5 - Sem prejuízo do disposto na legislação laboral aplicável, os contabilistas certificados, devem celebrar, por escrito, um contrato de prestação de serviços.
+5 - A não subscrição do seguro de responsabilidade civil e o incumprimento das obrigações relativas à formação profissional e sistemas de verificação de qualidade nos termos definidos pela Ordem impedem o contabilista certificado de exercer a atividade.
 
-6 - No exercício das suas funções, os contabilistas certificados devem cobrar honorários adequados à complexidade, ao volume de trabalho, à amplitude da informação a prestar e à responsabilidade assumida pelo trabalho executado.
+6 - Sem prejuízo do disposto na legislação laboral aplicável, os contabilistas certificados, devem celebrar, por escrito, um contrato de prestação de serviços.
 
-7 - A fixação de honorários desadequados aos serviços prestados constitui violação do dever de lealdade profissional.
+7 - No exercício das suas funções, os contabilistas certificados devem cobrar honorários adequados à complexidade, ao volume de trabalho, à amplitude da informação a prestar e à responsabilidade assumida pelo trabalho executado.
+
+8 - A fixação de honorários desadequados aos serviços prestados constitui violação do dever de lealdade profissional.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01

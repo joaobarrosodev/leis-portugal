@@ -16,7 +16,7 @@ a) Solicitar a emissão da respetiva cédula profissional, podendo esta, a pedid
 
 b) Recorrer à proteção da Ordem sempre que sejam cerceados os seus direitos ou que sejam criados obstáculos ao regular exercício das suas funções;
 
-c) Beneficiar da assistência técnica e jurídica prestada pelos gabinetes especializados da Ordem;
+c) Beneficiar dos serviços e ferramentas profissionais disponibilizados pela Ordem e da assistência técnica e jurídica prestadas pelos gabinetes especializados da Ordem;
 
 d) Eleger e ser eleito para os órgãos da Ordem;
 
@@ -28,12 +28,14 @@ f) Apresentar à Ordem propostas, sugestões ou reclamações sobre assuntos que
 
 4 - No cumprimento das suas funções, os contabilistas certificados gozam de atendimento preferencial em todos os serviços da AT e da segurança social, mediante exibição da respetiva cédula profissional.
 
-5 - A execução de contabilidades sob a responsabilidade de contabilistas certificados apenas pode ser outorgada por estes, por sociedades profissionais de contabilistas certificados e por sociedades de contabilidade, nos termos previstos no presente Estatuto.
+5 - A execução de contabilidades sob a responsabilidade de contabilistas certificados apenas pode ser outorgada por estes, por sociedades profissionais de contabilistas certificados, por sociedades de contabilidade, e por sociedades multidisciplinares cujo objeto social abranja as atividades previstas no artigo 10.º
 
-6 - No exercício de serviços previamente contratados, os contabilistas certificados ficam dispensados do cumprimento do disposto no n.º 1 do artigo 10.º do Decreto-Lei n.º 138/90, de 6 de abril, alterado pelo Decreto-Lei n.º 162/99, de 13 de maio.
+6 - No exercício de serviços previamente contratados, os contabilistas certificados ficam dispensados do cumprimento do disposto no n.º 1 do artigo 10.º do Decreto-Lei n.º 138/90, de 6 de abril.
 
 7 - Quando o julguem necessário para a construção da imagem fiel e verdadeira da contabilidade, os contabilistas certificados podem solicitar a entidades públicas ou privadas competentes as informações necessárias à verificação da sua conformidade com a realidade patrimonial expressa nas demonstrações financeiras das contabilidades pelas quais são responsáveis.
 
 8 - Na execução de serviços que não sejam previamente contratados ou que, pela sua natureza, revelem carácter de eventualidade, os contabilistas certificados dão indicações aos seus clientes ou potenciais clientes dos honorários previsíveis, tendo em consideração os serviços a executar e identificando expressamente, além do valor final previsível, o valor máximo e mínimo da sua hora de trabalho, obedecendo às regras previstas no n.º 6 do artigo seguinte.
 
 9 - No exercício das suas funções, pode o contabilista certificado exigir, a título de provisão, quantias por conta dos honorários, o que, não sendo satisfeito, lhe confere o direito de não assumir a responsabilidade inerente ao exercício da profissão.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01

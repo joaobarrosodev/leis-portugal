@@ -12,21 +12,21 @@ d) Aprovar a estrutura organizativa da Ordem;
 
 e) Deliberar sobre a criação de comissões permanentes ou eventuais;
 
-f) Propor à assembleia representativa o elenco dos colégios da especialidade a criar e designar os membros dos conselhos de especialidade;
+f) Apresentar à assembleia representativa proposta de regulamento para a criação de especialidades e a composição, competências e modo de funcionamento dos colégios de especialidade;
 
 g) Executar as decisões em matéria disciplinar;
 
-h) Deliberar sobre a lista dos membros inscritos na Ordem e respetivas alterações, a publicitar nos termos do disposto no artigo 21.º;
+h) Deliberar sobre o registo dos membros inscritos na Ordem e respetivas alterações, a publicitar nos termos do disposto no artigo 21.º;
 
 i) Participar às entidades competentes as sanções de suspensão e de expulsão aplicadas aos membros da Ordem;
 
-j) Apreciar e elaborar projetos de regulamentos e submetê-los à assembleia representativa, com o parecer prévio do conselho jurisdicional;
+j) Apreciar e elaborar projetos de regulamentos e respetivas alterações, e submetê-los à assembleia representativa;
 
 k) Proceder à divulgação das condições de acesso previstas no artigo 16.º;
 
-l) Dar o seu laudo indicativo acerca de honorários, quando solicitado por entidades públicas, ou, existindo diferendo, pelas partes intervenientes;
+l) Dar o seu laudo acerca de honorários, quando solicitado por entidades públicas, pelo conselho jurisdicional no exercício das suas competências, ou, existindo diferendo, pelas partes intervenientes;
 
-m) Propor à assembleia representativa a alteração do valor das taxas de inscrição, quotas e taxas;
+m) Propor à assembleia representativa a alteração do valor das quotas e taxas que não sejam da competência exclusiva de outros órgãos;
 
 n) Deliberar sobre a instituição e regulamentação de sistemas de formação profissional;
 
@@ -35,3 +35,7 @@ o) Praticar todos os demais atos conducentes à realização dos fins da Ordem e
 p) Através do vice-presidente, representar a Ordem, em juízo ou fora dele, no caso de impedimento do bastonário;
 
 q) Aprovar o seu regimento.
+
+r) Apresentar à Assembleia da República e ao Governo, até 31 de março de cada ano, um relatório sobre o desempenho das suas atribuições, do qual deve constar informação sobre o exercício do poder regulatório, nomeadamente do registo profissional e do reconhecimento de qualificações, e do poder disciplinar.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01

@@ -12,7 +12,7 @@ d) Situações de parentalidade.
 
 2 - Consideram-se, para os efeitos previstos no número anterior, as ocorrências verificadas nos prazos seguintes:
 
-a) Na data limite de cumprimento das obrigações declarativas ou em qualquer um dos 5 dias consecutivos anteriores, no caso da alínea a) do número anterior;
+a) Na data-limite de cumprimento das obrigações declarativas ou em qualquer um dos 20 dias consecutivos anteriores, no caso da alínea a) do número anterior;
 
 b) Na data limite de cumprimento das obrigações declarativas ou em qualquer um dos 2 dias consecutivos anteriores, no caso da alínea b) do número anterior;
 
@@ -51,6 +51,8 @@ d) (Revogada.)
 9 - O regime do justo impedimento de curta duração abrange ainda as obrigações de pagamento que não possam ser cumpridas sem a entrega das obrigações declarativas a que se referem os números anteriores.
 
 > Nota: [Artigo 275.º, Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192) confere natureza interpretativa à redação dada à alínea b) do n.º 5.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01
 
 > Alterado pelo/a Artigo 275.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 

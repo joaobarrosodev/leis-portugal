@@ -1,6 +1,6 @@
 ###### Artigo 12.º-B — Justo impedimento prolongado
 
-1 - Nas situações de doença prolongada ou de gozo de licença parental por período superior ao previsto nas alíneas c) e d) do n.º 3 do artigo anterior, respetivamente, o contabilista certificado procede, em conjunto com as entidades a quem presta serviços e no prazo de 30 dias contados da data-limite a que se refere o n.º 3 do artigo anterior, à avocação ou à nomeação, caso ainda não tenha sido efetuada, do contabilista certificado suplente previsto no artigo 12.º
+1 - Nas situações de doença prolongada ou de gozo de licença parental por período superior ao previsto nas alíneas c) e d) do n.º 3 do artigo anterior, respetivamente, ou nas situações em que se verifique, durante aquele período, nova ocorrência de doença, o contabilista certificado, em conjunto com as entidades a quem presta serviços e no prazo de 30 dias contados da data-limite a que se refere o n.º 3 do artigo anterior, avoca ou nomeia, caso ainda não tenha sido efetuada, o contabilista certificado suplente previsto no artigo 12.º
 
 2 - Sem prejuízo do prazo previsto no número anterior, sempre que, em resultado de condição médica provocada por doença prolongada, o contabilista certificado se encontre impossibilitado de confirmar a avocação ou a nomeação de contabilista certificado suplente, a entidade a quem o contabilista certificado presta serviços avoca ou nomeia um contabilista certificado suplente provisório, podendo solicitar à Ordem apoio para esse efeito, o qual assume imediatamente as suas funções até que seja comunicado o término do impedimento prolongado nos termos do n.º 5 do presente artigo.
 
@@ -16,9 +16,13 @@
 
 8 - Para efeitos do disposto no n.º 2, aquando da avocação ou nomeação de contabilista certificado suplente, a entidade a quem o contabilista certificado presta serviços deve comunicar à Ordem, no prazo de 30 dias contados da respetiva data-limite e sob o compromisso de honra, que se encontram reunidos os respetivos pressupostos.
 
-9 - Em caso de morte do contabilista certificado, no prazo a que se refere a alínea c) do n.º 2 do artigo anterior, a entidade a quem este prestou serviço deve nomear um contabilista no prazo de 30 dias após a data-limite de cumprimento da obrigação declarativa, aplicando-se o disposto no n.º 4, com as necessárias adaptações.
+9 - Em caso de morte do contabilista certificado, a entidade a quem este prestou serviço deve nomear um contabilista no prazo de 30 dias a contar da data do óbito.
+
+10 - O contabilista nomeado nos termos do número anterior deve, no prazo de 30 dias após a data-limite para a nomeação, apresentar a respetiva certidão de óbito à Autoridade Tributária e Aduaneira, através do Portal das Finanças, e proceder a todas as obrigações declarativas cuja data-limite de cumprimento se verifique durante o período que medeia os 15 dias anteriores até 60 dias posteriores à data da morte.
 
 > Nota: [Artigo 275.º, Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192) determina que as alterações introduzidas no presente artigo produzem efeitos a 1 de janeiro de 2023, relativamente a obrigações cujo prazo legal geral se verifique a partir dessa data.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01
 
 > Alterado pelo/a Artigo 275.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 

@@ -40,9 +40,9 @@
 
 ### Capítulo II — Exercício da profissão
 
-[Artigo 9.º — Título profissional e exercício da profissão](anexo-i/artigo-0009.md)
+[Artigo 9.º — Título profissional e exercício de atos reservados](anexo-i/artigo-0009.md)
 
-[Artigo 10.º — Atividade profissional](anexo-i/artigo-0010.md)
+[Artigo 10.º — Atos da profissão de contabilista certificado](anexo-i/artigo-0010.md)
 
 [Artigo 11.º — Modos de exercício da atividade](anexo-i/artigo-0011.md)
 
@@ -78,15 +78,15 @@
 
 [Artigo 23.º — Suspensão ou cancelamento oficioso da inscrição](anexo-i/artigo-0023.md)
 
-[Artigo 24.º — Levantamento da suspensão e reinscrição após cancelamento voluntário](anexo-i/artigo-0024.md)
+[Artigo 24.º — Levantamento da suspensão](anexo-i/artigo-0024.md)
 
 ### Capítulo V — Acesso à profissão
 
-[Artigo 25.º — Definição, objetivos e duração do estágio profissional](anexo-i/artigo-0025.md)
+[Artigo 25.º — Regime de acesso à profissão](anexo-i/artigo-0025.md)
 
 [Artigo 26.º — Dispensa do estágio profissional](anexo-i/artigo-0026.md)
 
-[Artigo 27.º — Suspensão do estágio](anexo-i/artigo-0027.md)
+[Artigo 27.º — Suspensão do estágio ou formação](anexo-i/artigo-0027.md)
 
 [Artigo 28.º — Deveres gerais e específicos do estagiário](anexo-i/artigo-0028.md)
 
@@ -94,7 +94,7 @@
 
 [Artigo 30.º — Condições gerais, deveres e direitos do patrono](anexo-i/artigo-0030.md)
 
-[Artigo 31.º — Exame de acesso](anexo-i/artigo-0031.md)
+[Artigo 31.º — Exame](anexo-i/artigo-0031.md)
 
 ### Capítulo VI — Colégios da especialidade
 
@@ -102,7 +102,7 @@
 
 [Artigo 33.º — Organização dos colégios de especialidade](anexo-i/artigo-0033.md)
 
-[Artigo 34.º — Regulamento](anexo-i/artigo-0034.md)
+[Artigo 34.º — Colégios da especialidade](anexo-i/artigo-0034.md)
 
 ### Capítulo VII — Organização
 
@@ -112,7 +112,7 @@
 
 [Artigo 36.º — Deliberações](anexo-i/artigo-0036.md)
 
-[Artigo 37.º — Duração dos mandatos](anexo-i/artigo-0037.md)
+[Artigo 37.º — Duração e regras dos mandatos](anexo-i/artigo-0037.md)
 
 [Artigo 38.º — Extinção do mandato](anexo-i/artigo-0038.md)
 
@@ -134,7 +134,7 @@
 
 [Artigo 46.º — Deliberações](anexo-i/artigo-0046.md)
 
-[Artigo 47.º — Assembleia geral eleitoral](anexo-i/artigo-0047.md)
+[Artigo 47 — Assembleia geral eleitoral](anexo-i/artigo-0047.md)
 
 [Artigo 48.º — Competências](anexo-i/artigo-0048.md)
 
@@ -144,7 +144,7 @@
 
 #### Secção III — Bastonário e conselho diretivo
 
-[Artigo 51.º — Competência do Bastonário](anexo-i/artigo-0051.md)
+[Artigo 51.º — Bastonário](anexo-i/artigo-0051.md)
 
 [Artigo 52.º — Composição do conselho diretivo](anexo-i/artigo-0052.md)
 
@@ -152,13 +152,25 @@
 
 [Artigo 54.º — Competência do conselho diretivo](anexo-i/artigo-0054.md)
 
-#### Secção IV — Conselho jurisdicional
+#### Secção IV — Conselho de supervisão
 
-[Artigo 55.º — Composição](anexo-i/artigo-0055.md)
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01
 
-[Artigo 56.º — Competência](anexo-i/artigo-0056.md)
+[Artigo 54.º-A — Composição do conselho de supervisão](anexo-i/artigo-0054-a.md)
 
-[Artigo 57.º — Funcionamento](anexo-i/artigo-0057.md)
+[Artigo 54.º-B — Competência do conselho de supervisão](anexo-i/artigo-0054-b.md)
+
+[Artigo 54.º-C — Funcionamento do conselho de supervisão](anexo-i/artigo-0054-c.md)
+
+#### Secção V — Conselho jurisdicional
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114)
+
+[Artigo 55.º — Composição do conselho jurisdicional](anexo-i/artigo-0055.md)
+
+[Artigo 56.º — Competência do conselho jurisdicional](anexo-i/artigo-0056.md)
+
+[Artigo 57.º — Funcionamento do conselho jurisdicional](anexo-i/artigo-0057.md)
 
 [Artigo 58.º — Supervisão](anexo-i/artigo-0058.md)
 
@@ -166,11 +178,19 @@
 
 [Artigo 60.º — Designação de assessoria técnica](anexo-i/artigo-0060.md)
 
-#### Secção V — Conselho fiscal
+#### Secção VI — Conselho fiscal
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114)
 
 [Artigo 61.º — Composição](anexo-i/artigo-0061.md)
 
 [Artigo 62.º — Competência](anexo-i/artigo-0062.md)
+
+#### Secção VII — Provedor dos destinatários dos serviços
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01
+
+[Artigo 62.º-A — Provedor dos destinatários dos serviços](anexo-i/artigo-0062-a.md)
 
 ### Capítulo VIII — Eleições e referendos
 
@@ -218,7 +238,7 @@
 
 [Artigo 80.º — Responsabilidade disciplinar dos profissionais em livre prestação de serviços](anexo-i/artigo-0080.md)
 
-[Artigo 81.º — Responsabilidade disciplinar das sociedades profissionais](anexo-i/artigo-0081.md)
+[Artigo 81.º — Responsabilidade disciplinar das sociedades de profissionais e multidisciplinares](anexo-i/artigo-0081.md)
 
 [Artigo 82.º — Competência disciplinar](anexo-i/artigo-0082.md)
 
@@ -286,7 +306,9 @@
 
 [Artigo 114.º — Reabilitação](anexo-i/artigo-0114.md)
 
-### Capítulo XI — Sociedades profissionais de contabilistas certificados
+### Capítulo XI — Sociedades profissionais de contabilistas certificados, sociedades de contabilidade e sociedades multidisciplinares
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01
 
 [Artigo 115.º — Objeto social](anexo-i/artigo-0115.md)
 
@@ -298,17 +320,23 @@
 
 [Artigo 119.º — Constituição e alteração](anexo-i/artigo-0119.md)
 
-[Artigo 120.º](anexo-i/artigo-0120.md)
+[Artigo 119.º-A — Sociedades multidisciplinares](anexo-i/artigo-0119-a.md)
 
-[Artigo 121.º — Responsabilidade civil das sociedades profissionais de contabilistas certificados](anexo-i/artigo-0121.md)
+[Artigo 119.º-B — Diretor técnico das sociedades profissionais de contabilistas certificados e sociedades multidisciplinares](anexo-i/artigo-0119-b.md)
 
-[Artigo 122.º — Regime das sociedades profissionais](anexo-i/artigo-0122.md)
+[Artigo 120.º — Responsabilidade disciplinar dos sócios, gerentes, administradores, contabilistas certificados e trabalhadores das sociedades profissionais de contabilistas certificados, das sociedades de contabilidade e das sociedades multidisciplinares](anexo-i/artigo-0120.md)
+
+[Artigo 121.º — Responsabilidade civil das sociedades profissionais de contabilistas certificados e das sociedades multidisciplinares](anexo-i/artigo-0121.md)
+
+[Artigo 122.º — Regime das sociedades profissionais de contabilistas certificados e sociedades multidisciplinares](anexo-i/artigo-0122.md)
 
 ### Capítulo XII — Normas do mercado interno
 
 [Artigo 123.º — Direito de estabelecimento](anexo-i/artigo-0123.md)
 
 [Artigo 124.º — Livre prestação de serviços](anexo-i/artigo-0124.md)
+
+[Artigo 124.º-A — Organizações associativas de profissionais de outros Estados-Membros](anexo-i/artigo-0124-a.md)
 
 [Artigo 125.º — Balcão único](anexo-i/artigo-0125.md)
 

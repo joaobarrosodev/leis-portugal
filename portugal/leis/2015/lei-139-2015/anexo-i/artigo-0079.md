@@ -4,6 +4,12 @@
 
 2 - A responsabilidade disciplinar dos membros perante a Ordem decorrente da prática de infrações é independente da responsabilidade disciplinar perante os respetivos empregadores, por infração dos deveres emergentes de relações de trabalho.
 
-3 - Quando, com fundamento nos mesmos factos, tiver sido instaurado processo penal contra membro, pode ser ordenada a suspensão do processo disciplinar por um período máximo de 12 meses, devendo a autoridade judiciária, em qualquer caso, ordenar a remessa à Ordem de cópia do despacho de acusação ou de pronúncia
+3 - O cancelamento da inscrição não faz cessar a responsabilidade disciplinar por infrações praticadas até essa data, não obstando à instauração, a todo o tempo, de processo de inquérito ou processo disciplinar.
 
-4 - A ação disciplinar é independente de eventual responsabilidade civil ou criminal.
+4 - Quando, com fundamento nos mesmos factos, tiver sido instaurado processo penal contra membro da Ordem e, para se conhecer da existência de uma infração disciplinar, for necessário julgar qualquer questão que não possa ser convenientemente resolvida no processo disciplinar, pode ser ordenada a suspensão do processo disciplinar durante o tempo em que, por força de decisão jurisdicional ou de apreciação jurisdicional de qualquer questão, a marcha do correspondente processo disciplinar não possa começar ou continuar a ter lugar.
+
+5 - Os profissionais que prestam serviços em território nacional em regime de livre prestação de serviços e as sociedades de profissionais de contabilistas certificados, sociedades de contabilidade e sociedades multidisciplinares, são equiparados aos contabilistas certificados para efeitos disciplinares.
+
+6 - A ação disciplinar é independente de eventual responsabilidade civil ou criminal.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01

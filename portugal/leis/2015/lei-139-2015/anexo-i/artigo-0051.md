@@ -1,23 +1,31 @@
-###### Artigo 51.º — Competência do Bastonário
+###### Artigo 51.º — Bastonário
 
 1 - Compete ao bastonário:
 
-a) Executar as deliberações do conselho diretivo;
+a) Nomear e substituir os membros do conselho diretivo;
 
-b) Representar a Ordem, em juízo ou fora dele, sem prejuízo do disposto na alínea p) do artigo 54.º;
+b) Executar as deliberações do conselho diretivo;
 
-c) Dirigir os serviços da Ordem;
+c) Representar a Ordem, em juízo ou fora dele, sem prejuízo do disposto na alínea p) do artigo 54.º;
 
-d) Dirigir as publicações regulares da Ordem;
+d) Aprovar a estrutura organizativa da Ordem e dirigir os seus serviços;
 
-e) Convocar as reuniões do conselho diretivo e elaborar a respetiva ordem de trabalhos;
+e) Dirigir as publicações regulares da Ordem;
 
-f) Dar posse às comissões permanentes ou eventuais;
+f) Convocar as reuniões do conselho diretivo e elaborar a respetiva ordem de trabalhos;
 
-g) Despachar e assinar o expediente da Ordem;
+g) Propor ao conselho diretivo e dar posse às comissões permanentes ou eventuais;
 
-h) Entregar mensalmente, ao conselho diretivo e ao conselho fiscal, os balancetes de exploração e de execução orçamental;
+h) Despachar e assinar o expediente da Ordem;
 
-i) Exercer as demais competências que a lei e os regulamentos lhe confiram.
+i) Entregar trimestralmente os mapas de exploração ao conselho diretivo e ao conselho fiscal;
+
+j) Designar o provedor dos destinatários dos serviços, sob proposta do conselho de supervisão;
+
+k) Praticar todos os demais atos conducentes à realização dos fins da Ordem, em todas as matérias que não sejam da competência exclusiva e específica de outros órgãos, e exercer as demais competências que a lei e os regulamentos lhe confiram.
 
 2 - O bastonário pode delegar, uma ou mais das suas competências, noutros membros do conselho diretivo.
+
+3 - O bastonário está sujeito ao cumprimento das obrigações declarativas previstas na Lei n.º 52/2019, de 31 de julho, que aprova o regime do exercício de funções por titulares de cargos políticos e altos cargos públicos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01

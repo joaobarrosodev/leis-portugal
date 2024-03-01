@@ -23,3 +23,5 @@ h) Segurança social.
 3 - O acesso à categoria de especialistas faz-se mediante a apresentação de candidatura e sua aceitação e sujeição, em regra, a provas de admissão, sob a responsabilidade das direções dos respetivos colégios, tudo nos termos do regulamento dos colégios.
 
 4 - É atribuído, em exclusivo, o título de especialista aos membros inscritos nos colégios a que se refere o n.º 1.
+
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 68/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114), em vigor a partir de 2024-03-01
