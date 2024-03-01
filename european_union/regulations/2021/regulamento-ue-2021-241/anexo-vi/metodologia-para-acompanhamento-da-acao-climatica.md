@@ -6,7 +6,7 @@ Dimensões e códigos relativos aos tipos de intervenção do mecanismo
 | --- | --- | --- | --- |
 | 001 | Investimento em ativos fixos, incluindo infraestruturas de investigação, em microempresas diretamente ligadas a atividades de investigação e de inovação | 0 % | 0 % |
 | 002 | Investimento em ativos fixos, incluindo infraestruturas de investigação, em pequenas e médias empresas (incluindo centros de investigação privados) diretamente ligadas a atividades de investigação e de inovação | 0 % | 0 % |
-| 002bis1 | Investimento em ativos fixos, incluindo infraestruturas de investigação, em empresas de grande dimensão [(^1^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0009) diretamente ligadas a atividades de investigação e de inovação | 0 % | 0 % |
+| 002bis1 | Investimento em ativos fixos, incluindo infraestruturas de investigação, em empresas de grande dimensão [(^1^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0011) diretamente ligadas a atividades de investigação e de inovação | 0 % | 0 % |
 | 003 | Investimento em ativos fixos, incluindo infraestruturas de investigação, em centros de investigação públicos e ensino superior diretamente ligados a atividades de investigação e de inovação | 0 % | 0 % |
 | 004 | Investimento em ativos intangíveis em microempresas diretamente ligadas a atividades de investigação e de inovação | 0 % | 0 % |
 | 005 | Investimento em ativos intangíveis em PME (incluindo centros de investigação privados) diretamente ligadas a atividades de investigação e de inovação | 0 % | 0 % |
@@ -18,9 +18,9 @@ Dimensões e códigos relativos aos tipos de intervenção do mecanismo
 | 009 | Atividades de investigação e de inovação em centros públicos de investigação, no ensino superior e em centros de competências, incluindo o trabalho em rede (investigação industrial, desenvolvimento experimental e estudos de viabilidade) | 0 % | 0 % |
 | 010 | Digitalização de PME (incluindo comércio eletrónico, negócio eletrónico e processos empresariais em rede, polos de inovação digital, laboratórios vivos, empreendedores Web e empresas em fase de arranque no setor das TIC comércio eletrónico entre empresas (B2B) | 0 % | 0 % |
 | 010bis1 | Digitalização das grandes empresas (incluindo comércio eletrónico, negócio eletrónico e processos empresariais em rede, polos de inovação digital, laboratórios vivos, empreendedores Web, empresas em fase de arranque no setor das TIC e comércio eletrónico entre empresas (B2B)) | 0% | 0 % |
-| 010ter | Digitalização de PME e das grandes empresas (incluindo comércio eletrónico, negócio eletrónico e processos empresariais em rede, polos de inovação digital, laboratórios vivos, empreendedores Web, empresas em fase de arranque no setor das TIC e comércio eletrónico entre empresas (B2B) conformes com os critérios de redução das emissões de gases com efeito de estufa e de eficiência energética [(^2^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0010) | 40 % | 0% |
+| 010ter | Digitalização de PME e das grandes empresas (incluindo comércio eletrónico, negócio eletrónico e processos empresariais em rede, polos de inovação digital, laboratórios vivos, empreendedores Web, empresas em fase de arranque no setor das TIC e comércio eletrónico entre empresas (B2B) conformes com os critérios de redução das emissões de gases com efeito de estufa e de eficiência energética [(^2^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0012) | 40 % | 0% |
 | 011 | Soluções governamentais de TIC, serviços eletrónicos e aplicações | 0 % | 0 % |
-| 011bis | Soluções governamentais de TIC, serviços eletrónicos, aplicações conformes com os critérios de redução das emissões de gases com efeito de estufa ou de eficiência energética [(^2^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0010) | 40 % | 0% |
+| 011bis | Soluções governamentais de TIC, serviços eletrónicos, aplicações conformes com os critérios de redução das emissões de gases com efeito de estufa ou de eficiência energética [(^2^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0012) | 40 % | 0% |
 | 012 | Serviços e aplicações informáticos para as competências digitais e a inclusão digital | 0 % | 0 % |
 | 013 | Serviços e aplicações de saúde em linha (incluindo cuidados em linha, a Internet das coisas para a atividade física e a assistência à autonomia no domicílio) | 0 % | 0 % |
 | 014 | Infraestruturas comerciais para PME (incluindo instalações e parques industriais) | 0 % | 0 % |
@@ -36,22 +36,22 @@ Dimensões e códigos relativos aos tipos de intervenção do mecanismo
 | 023 | Processos de investigação e de inovação, transferência de tecnologias e cooperação entre empresas, incidindo na economia circular | 40 % | 100 % |
 | 024 | Projetos de eficiência energética e de demonstração nas PME e medidas de apoio | 40 % | 40 % |
 | 024bis | Eficiência energética e projetos de demonstração nas grandes empresas e medidas de apoio | 40 % | 40 % |
-| 024ter | Projetos de eficiência energética e de demonstração de energia nas PME ou nas grandes empresas e medidas de apoio, conformes com critérios de eficiência energética [(^3^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0011) | 100 % | 40% |
+| 024ter | Projetos de eficiência energética e de demonstração de energia nas PME ou nas grandes empresas e medidas de apoio, conformes com critérios de eficiência energética [(^3^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0013) | 100 % | 40% |
 | 025 | Renovação do parque habitacional existente visando a eficiência energética, projetos de demonstração e medidas de apoio | 40 % | 40 % |
-| 025bis | Renovação do parque habitacional existente visando a eficiência energética, projetos de demonstração e medidas de apoio, conformes com critérios de eficiência energética [(^4^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0012) | 100 % | 40% |
-| 025ter | Construção de novos edifícios energeticamente eficientes [(^5^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0013) | 40 % | 40% |
+| 025bis | Renovação do parque habitacional existente visando a eficiência energética, projetos de demonstração e medidas de apoio, conformes com critérios de eficiência energética [(^4^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0014) | 100 % | 40% |
+| 025ter | Construção de novos edifícios energeticamente eficientes [(^5^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0015) | 40 % | 40% |
 | 026 | Renovação de infraestruturas públicas visando a eficiência energética ou medidas de eficiência energética relativas a tais infraestruturas, projetos de demonstração e medidas de apoio | 40 % | 40 % |
-| 026bis | Renovação de infraestruturas públicas visando a eficiência energética ou medidas de eficiência energética relativas a tais infraestruturas, projetos de demonstração e medidas de apoio, em conformidade com critérios de eficiência energética [(^6^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0014) | 100 % | 40% |
+| 026bis | Renovação de infraestruturas públicas visando a eficiência energética ou medidas de eficiência energética relativas a tais infraestruturas, projetos de demonstração e medidas de apoio, em conformidade com critérios de eficiência energética [(^6^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0016) | 100 % | 40% |
 | 027 | Apoio a empresas que fornecem serviços que contribuem para a economia hipocarbónica e para a resiliência às alterações climáticas, incluindo medidas de sensibilização | 100 % | 40 % |
 | 028 | Energia renovável: eólica | 100 % | 40 % |
 | 029 | Energia renovável: solar | 100 % | 40 % |
-| 030 | Energia renovável: biomassa [(^7^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0015) | 40 % | 40 % |
-| 030bis | Energia renovável: biomassa com grandes poupanças de gases com efeito de estufa [(^8^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0016) | 100 % | 40% |
+| 030 | Energia renovável: biomassa [(^7^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0017) | 40 % | 40 % |
+| 030bis | Energia renovável: biomassa com grandes poupanças de gases com efeito de estufa [(^8^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0018) | 100 % | 40% |
 | 031 | Energia renovável: marinha | 100 % | 40 % |
 | 032 | Outras energias renováveis (incluindo a energia geotérmica) | 100 % | 40 % |
 | 033 | Sistemas energéticos inteligentes (incluindo as redes inteligentes e sistemas de TIC) e respetivo armazenamento. | 100 % | 40 % |
 | 034 | Cogeração de elevada eficiência, aquecimento e arrefecimento urbano | 40 % | 40 % |
-| 034bis0 | Cogeração de elevada eficiência, aquecimento e arrefecimento urbano eficientes com poucas emissões ao longo do ciclo de vida [(^9^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0017) | 100 % | 40% |
+| 034bis0 | Cogeração de elevada eficiência, aquecimento e arrefecimento urbano eficientes com poucas emissões ao longo do ciclo de vida [(^9^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0019) | 100 % | 40% |
 | 034bis1 | Substituição dos sistemas de aquecimento a carvão por sistemas de aquecimento a gás para efeitos de atenuação das alterações climáticas | 0 % | 0 % |
 | 034bis2 | Distribuição e transporte de gás natural em substituição do carvão | 0 % | 0 % |
 | 035 | Medidas de adaptação às alterações climáticas e prevenção e gestão de riscos associados ao clima: inundações (incluindo sensibilização, proteção civil e sistemas e infraestruturas de gestão de catástrofes e abordagens baseadas nos ecossistemas) | 100 % | 100 % |
@@ -59,18 +59,18 @@ Dimensões e códigos relativos aos tipos de intervenção do mecanismo
 | 037 | Medidas de adaptação às alterações climáticas e prevenção e gestão de riscos associados ao clima: outros, por exemplo, tempestades e secas (incluindo sensibilização, proteção civil e sistemas e infraestruturas de gestão de catástrofes, e abordagens baseadas nos ecossistemas) | 100 % | 100 % |
 | 038 | Prevenção e gestão de riscos naturais não relacionados com o clima (por exemplo, sismos) e de riscos ligados à atividade humana (por exemplo, acidentes tecnológicos), incluindo ações de sensibilização, proteção civil e sistemas e infraestruturas de gestão de catástrofes, e abordagens baseadas nos ecossistemas | 0 % | 100 % |
 | 039 | Abastecimento de água para consumo humano (extração, tratamento, infraestruturas de armazenamento e distribuição, medidas de eficiência e fornecimento de água potável) | 0 % | 100 % |
-| 039bis | Abastecimento de água para consumo humano (extração, tratamento, infraestruturas de armazenamento e distribuição, medidas de eficiência e fornecimento de água potável), em conformidade com critérios de eficiência [(^10^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0018) | 40 % | 100 % |
+| 039bis | Abastecimento de água para consumo humano (extração, tratamento, infraestruturas de armazenamento e distribuição, medidas de eficiência e fornecimento de água potável), em conformidade com critérios de eficiência [(^10^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0020) | 40 % | 100 % |
 | 040 | Gestão de água e conservação de recursos hídricos (incluindo gestão de bacias hidrográficas, medidas específicas de adaptação às alterações climáticas, reutilização e redução de fugas) | 40 % | 100 % |
 | 041 | Recolha e tratamento de águas residuais | 0 % | 100 % |
-| 041bis | Recolha e tratamento de águas residuais conformes com critérios de eficiência energética [(^11^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0019) | 40 % | 100 % |
+| 041bis | Recolha e tratamento de águas residuais conformes com critérios de eficiência energética [(^11^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0021) | 40 % | 100 % |
 | 042 | Gestão de resíduos domésticos: medidas de prevenção, minimização, triagem, reutilização e reciclagem | 40 % | 100% |
 | 042bis | Gestão de resíduos domésticos: gestão de resíduos finais | 0 % | 100% |
 | 044 | Gestão de resíduos comerciais e industriais: medidas de prevenção, minimização, triagem, reutilização e reciclagem | 40 % | 100 % |
 | 044bis | Gestão de resíduos comerciais e industriais: resíduos finais e perigosos | 0 % | 100 % |
 | 045 | Promoção da utilização de materiais reciclados como matérias-primas | 0 % | 100 % |
-| 045bis | Utilização de materiais reciclados como matérias-primas de acordo com critérios de eficiência [(^12^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0020) | 100 % | 100 % |
+| 045bis | Utilização de materiais reciclados como matérias-primas de acordo com critérios de eficiência [(^12^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0022) | 100 % | 100 % |
 | 046 | Reabilitação de instalações industriais e terrenos contaminados | 0 % | 100 % |
-| 046bis | Reabilitação de instalações industriais e terrenos contaminados de acordo com critérios de eficiência [(^13^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0021) | 40 % | 100 % |
+| 046bis | Reabilitação de instalações industriais e terrenos contaminados de acordo com critérios de eficiência [(^13^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0023) | 40 % | 100 % |
 | 047 | Apoio a processos de produção amigos do ambiente e a medidas de eficiência dos recursos nas PME | 40 % | 40 % |
 | 047bis | Apoio aos processos de produção respeitadores do ambiente e à utilização eficiente dos recursos nas grandes empresas | 40 % | 40 % |
 | 048 | Medidas relativas à qualidade do ar e à redução do ruído | 40 % | 100 % |
@@ -81,8 +81,8 @@ Dimensões e códigos relativos aos tipos de intervenção do mecanismo
 | 053 | TIC: Rede de banda larga de capacidade muito elevada (acesso/lacete local com desempenho equivalente ao de uma instalação de fibra ótica até ao ponto de distribuição no local de serviço no caso de habitações individuais e instalações empresariais) | 0 % | 0 % |
 | 054 | TIC: Rede de banda larga de capacidade muito elevada (acesso/lacete local com desempenho equivalente ao de uma instalação de fibra ótica até à estação de base no caso dos sistemas avançados de comunicação sem fios) | 0 % | 0 % |
 | 055 | TIC: Outros tipos de infraestruturas de TIC (incluindo equipamentos/recursos informáticos de larga escala, centros de dados, sensores e outro equipamento sem fios) | 0 % | 0 % |
-| 055bis | TIC: Outros tipos de infraestruturas de TIC (incluindo equipamentos/recursos informáticos de larga escala, centros de dados, sensores e outro equipamento sem fios) conformes com os critérios de redução das emissões de carbono e de eficiência energética [(^2^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0010). | 40 % | 0 % |
-| 056 | Autoestradas e estradas recém-construídas ou melhoradas – rede principal da RTE-T [(^14^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0022) | 0 % | 0 % |
+| 055bis | TIC: Outros tipos de infraestruturas de TIC (incluindo equipamentos/recursos informáticos de larga escala, centros de dados, sensores e outro equipamento sem fios) conformes com os critérios de redução das emissões de carbono e de eficiência energética [(^2^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0012). | 40 % | 0 % |
+| 056 | Autoestradas e estradas recém-construídas ou melhoradas – rede principal da RTE-T [(^14^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0024) | 0 % | 0 % |
 | 057 | Autoestradas e estradas recém-construídas ou melhoradas – rede global da RTE-T | 0 % | 0 % |
 | 058 | Ligações rodoviárias secundárias à rede e aos nós rodoviários da RTE-T, recém-construídas ou melhoradas | 0 % | 0 % |
 | 059 | Outras estradas nacionais, regionais e de acesso local, recém-construídas ou melhoradas | 0 % | 0 % |
@@ -94,21 +94,21 @@ Dimensões e códigos relativos aos tipos de intervenção do mecanismo
 | 064 | Caminhos de ferro recém-construídos ou melhorados – rede principal da RTE-T | 100 % | 40 % |
 | 065 | Caminhos de ferro recém-construídos ou melhorados – rede global da RTE-T | 100 % | 40 % |
 | 066 | Outras caminhos de ferro recém-construídos ou melhorados | 40 % | 40 % |
-| 066bis | Outros caminhos de ferro recém-construídos ou melhorados - elétricos/emissões nulas [(^15^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0023) | 100 % | 40% |
+| 066bis | Outros caminhos de ferro recém-construídos ou melhorados - elétricos/emissões nulas [(^15^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0025) | 100 % | 40% |
 | 067 | Caminhos de ferro reconstruídos ou melhorados – rede principal da RTE-T | 100 % | 40 % |
 | 068 | Caminhos de ferro reconstruídos ou melhorados – rede global da RTE-T | 100 % | 40 % |
 | 069 | Outros caminhos de ferro reconstruídos ou melhorados | 40 % | 40 % |
-| 069bis | Outros caminhos de ferro reconstruídos ou melhorados – elétricos/emissões nulas [(^15^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0023) | 100 % | 40% |
+| 069bis | Outros caminhos de ferro reconstruídos ou melhorados – elétricos/emissões nulas [(^15^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0025) | 100 % | 40% |
 | 070 | Digitalização dos transportes: ferroviário | 40 % | 0 % |
 | 071 | Sistema Europeu de Gestão do Tráfego Ferroviário (ERTMS - do inglês "European Rail Traffic Management System") | 40 % | 40 % |
 | 072 | Ativos ferroviários móveis | 0 % | 40 % |
-| 072bis | Ativos móveis para serviços ferroviários com emissões nulas/eletrificação [(^16^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0024) | 100 % | 40% |
-| 073 | Infraestruturas de transportes urbanos limpos [(^17^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0025) | 100 % | 40 % |
-| 074 | Material circulante de transportes urbanos limpos [(^18^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0026) | 100 % | 40 % |
+| 072bis | Ativos móveis para serviços ferroviários com emissões nulas/eletrificação [(^16^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0026) | 100 % | 40% |
+| 073 | Infraestruturas de transportes urbanos limpos [(^17^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0027) | 100 % | 40 % |
+| 074 | Material circulante de transportes urbanos limpos [(^18^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0028) | 100 % | 40 % |
 | 075 | Infraestruturas para bicicletas | 100 % | 100 % |
 | 076 | Digitalização dos transportes urbanos | 0 % | 0 % |
 | 076bis | Digitalização dos transportes cujo objetivo seja, em parte, a redução das emissões de gases com efeito de estufa: transportes urbanos | 40 % | 0% |
-| 077 | Infraestruturas para combustíveis alternativos [(^19^)](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0027) | 100 % | 40 % |
+| 077 | Infraestruturas para combustíveis alternativos [(^19^)](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0029) | 100 % | 40 % |
 | 078 | Transportes multimodais (RTE-T) | 40 % | 40 % |
 | 079 | Transportes multimodais (não urbanos) | 40 % | 40 % |
 | 080 | Portos marítimos (RTE-T) | 0 % | 0 % |

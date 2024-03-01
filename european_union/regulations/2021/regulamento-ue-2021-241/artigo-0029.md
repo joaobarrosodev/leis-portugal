@@ -15,3 +15,19 @@ a) Estabelecer os indicadores comuns a utilizar para dar nota sobre os progresso
 b) Definir uma metodologia para dar nota sobre despesas sociais, incluindo relativas a crianças e jovens, no âmbito do mecanismo.
 
 5. Os Estados-Membros devem dar nota à Comissão sobre os indicadores comuns.
+
+6.
+
+Antes de lançarem quaisquer convites à apresentação de propostas ou concursos relacionados com os objetivos da STEP, previstos no artigo 2.º do Regulamento (UE) 2024/795, os Estados-Membros disponibilizam as seguintes informações no Portal da Soberania a que se refere o artigo 6.º desse regulamento:
+
+a) A zona geográfica abrangida pelo convite à apresentação de propostas;
+
+b) O investimento em causa;
+
+c) O tipo de candidatos elegíveis;
+
+d) O montante total do apoio previsto para o convite à apresentação de propostas;
+
+e) A data de início e de fim do convite à apresentação de propostas;
+
+f) A hiperligação para o sítio *Web* onde o convite à apresentação de propostas será publicado.

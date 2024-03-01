@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Medidas que associam o mecanismo a uma boa governação económica
 
-1. A Comissão apresenta ao Conselho uma proposta de suspensão da totalidade ou de parte das autorizações ou dos pagamentos caso o Conselho decida, nos termos do artigo 126.º, n.º 8 ou n.º 11, do TFUE, que um Estado-Membro não tomou medidas eficazes para corrigir o seu défice excessivo, exceto se tiver determinado a existência de uma recessão económica grave que afete a União no seu conjunto, na aceção dos artigos 3.º, n.º 5, e 5.º, n.º 2, do Regulamento (CE) n.º 1467/97 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0003)).
+1. A Comissão apresenta ao Conselho uma proposta de suspensão da totalidade ou de parte das autorizações ou dos pagamentos caso o Conselho decida, nos termos do artigo 126.º, n.º 8 ou n.º 11, do TFUE, que um Estado-Membro não tomou medidas eficazes para corrigir o seu défice excessivo, exceto se tiver determinado a existência de uma recessão económica grave que afete a União no seu conjunto, na aceção dos artigos 3.º, n.º 5, e 5.º, n.º 2, do Regulamento (CE) n.º 1467/97 do Conselho ([^5^](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0005)).
 
 2.
 

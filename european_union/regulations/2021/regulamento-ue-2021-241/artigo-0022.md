@@ -22,7 +22,7 @@ i) o nome do destinatário final dos fundos,
 
 ii) o nome do contratante e do subcontratante, caso o destinatário final dos fundos seja uma entidade adjudicante nos termos do direito da União ou do direito nacional em matéria de contratação pública,
 
-iii) o(s) nome(s) próprio(s) e apelido(s) e a data de nascimento do(s) beneficiário(s) efetivo(s) do destinatário dos fundos ou do contratante, na aceção do artigo 3.º, ponto 6, da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0006));
+iii) o(s) nome(s) próprio(s) e apelido(s) e a data de nascimento do(s) beneficiário(s) efetivo(s) do destinatário dos fundos ou do contratante, na aceção do artigo 3.º, ponto 6, da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0008));
 
 iv) uma lista de todas as medidas de execução de reformas e de projetos de investimento no âmbito do plano de recuperação e resiliência com o montante total do financiamento público dessas medidas, indicando o montante dos fundos pagos ao abrigo do mecanismo e ao abrigo de outros fundos da União;
 

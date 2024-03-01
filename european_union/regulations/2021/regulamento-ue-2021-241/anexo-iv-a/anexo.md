@@ -24,7 +24,7 @@ A chave de repartição ρi aplicada ao montante referido no artigo 21.º-A, n.�
 
 em que os Estados-Membros i a z são os Estados-Membros que beneficiam de uma quota-parte mínima e os Estados-Membros i a q são os que beneficiam de uma quota-parte máxima.
 
-Definindo ([^8^](http://publications.europa.eu/resource/cellar/b4be094e-d379-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0008)):
+Definindo ([^10^](http://publications.europa.eu/resource/cellar/576c8119-e61e-11ee-8b2b-01aa75ed71a1.0018.02/DOC_1#E0010)):
 
 — popi,2021 como a população total do Estado-Membro i em 2021;
 
