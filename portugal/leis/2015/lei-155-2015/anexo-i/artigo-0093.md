@@ -18,4 +18,8 @@ ii) A designação do título;
 
 iii) A situação de suspensão ou interdição temporária do exercício da atividade, se for caso disso;
 
-f) Registo atualizado de sociedades profissionais inscritas com a respetiva designação, sede, número de inscrição e número de identificação fiscal ou equivalente.
+f) (Revogada.)
+
+g) Registo atualizado dos processos de reconhecimento de qualificações profissionais obtidas fora do território nacional.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 69/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115), em vigor a partir de 2024-03-01

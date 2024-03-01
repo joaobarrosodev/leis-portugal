@@ -59,3 +59,5 @@ e) O uso de publicidade direta não solicitada;
 f) A referência a valores de serviços, gratuitidade ou forma de pagamento.
 
 6 - As disposições constantes dos números anteriores são aplicáveis ao exercício de notariado quer a título individual quer às sociedades de profissionais.
+
+> Revogado pelo/a Artigo 10.º do/a [Lei n.º 69/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115), em vigor a partir de 2024-03-01

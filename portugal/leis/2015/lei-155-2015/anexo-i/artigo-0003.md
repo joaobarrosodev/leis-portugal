@@ -10,9 +10,9 @@ c) Promover a divulgação e o aprofundamento dos princípios deontológicos da 
 
 d) Promover o aperfeiçoamento e a atualização profissionais dos notários e colaborar com as associações representativas dos trabalhadores do notariado na formação e atualização profissionais destes;
 
-e) Colaborar com o Estado nos concursos para atribuição do título de notário e nos concursos para atribuição de licença de instalação de cartório notarial;
+e) Colaborar com o Estado nos concursos para atribuição de licença de instalação de cartório notarial;
 
-f) Elaborar e atualizar o registo profissional dos seus associados;
+f) Elaborar e atualizar o registo profissional dos seus associados, que, sem prejuízo do Regulamento Geral sobre a Proteção de Dados (RGPD), aprovado pelo Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, deve ser público;
 
 g) Defender os interesses e direitos dos seus associados;
 
@@ -22,9 +22,9 @@ i) Elaborar e adotar os regulamentos internos convenientes, nos termos do regime
 
 j) Exercer, em conjunto com o Estado, a fiscalização da atividade notarial;
 
-k) Exercer jurisdição disciplinar sobre os respetivos associados e colaborar com o Estado no exercício dessa jurisdição disciplinar, nos termos previstos no Estatuto do Notariado, aprovado pelo Decreto-Lei n.º 26/2004, de 4 de fevereiro, alterado pela Lei n.º 51/2004, de 29 de outubro, e pelo Decreto-Lei n.º 15/2011, de 25 de janeiro;
+k) Exercer jurisdição disciplinar sobre os respetivos associados e colaborar com o Estado no exercício dessa jurisdição disciplinar, nos termos previstos no Estatuto do Notariado, aprovado em anexo ao Decreto-Lei n.º 26/2004, de 4 de fevereiro;
 
-l) Contribuir para o desenvolvimento da cultura jurídica e aperfeiçoamento da elaboração do direito, devendo ser ouvida sobre os projetos de diploma legislativos e regulamentares que interessam ao exercício da atividade notarial, nomeadamente os que definam as respetivas condições de acesso, as incompatibilidades e os impedimentos dos notários, bem como os que fixam os valores dos atos notariais;
+l) Contribuir para o desenvolvimento da cultura jurídica e aperfeiçoamento da elaboração do direito, participando na elaboração da legislação que diga respeito ao acesso e ao exercício da profissão, mediante pedido dos órgãos com competência legislativa;
 
 m) Representar os respetivos associados junto de entidades nacionais e internacionais e contribuir para o estreitamento das ligações com organismos congéneres estrangeiros;
 
@@ -34,12 +34,20 @@ o) Adotar medidas que promovam a reorganização dos sistemas de arquivo eletró
 
 p) Criar e organizar o registo central de escrituras e testamentos, nos termos definidos por legislação própria;
 
-q) Criar e organizar um registo central dos trabalhadores autorizados a praticar atos, nos termos do artigo 8.º do Estatuto do Notariado, aprovado pelo Decreto-Lei n.º 26/2004, de 4 de fevereiro, alterado pela Lei n.º 51/2004, de 29 de outubro, e pelo Decreto-Lei n.º 15/2011, de 25 de janeiro;
+q) Criar e organizar um registo central dos trabalhadores autorizados a praticar atos, nos termos do artigo 8.º do Estatuto do Notariado;
 
 r) Aprovar e harmonizar as especificações técnicas das aplicações informáticas a utilizar pelos cartórios notariais por forma a assegurar que deem cumprimento a imperativos de segurança e às demais obrigações legais aplicáveis;
 
 s) Desenvolver ou promover o desenvolvimento de plataformas informáticas que confiram maior transparência e simplifiquem o exercício da atividade notarial;
 
-t) Constituir um centro de mediação e arbitragem;
+t) Regular o acesso à profissão pelo reconhecimento de qualificações profissionais e pela realização de estágio profissional, bem como o acesso e o exercício da profissão de notário em matéria deontológica;
 
-u) Exercer as demais funções que resultam das disposições do presente Estatuto ou de outros preceitos legais.
+u) Reconhecer qualificações profissionais obtidas fora do território nacional, nos termos da lei, do direito da União Europeia ou de convenção internacional, cujos processos, sem prejuízo do RGPD, devem ser públicos;
+
+v) Constituir um centro de mediação e arbitragem;
+
+w) Garantir que o exercício da profissão observa o princípio da livre concorrência, bem como as regras de defesa da concorrência e de proteção contra a concorrência desleal;
+
+x) Exercer as demais atribuições que resultem das disposições do presente Estatuto ou de outros diplomas legais.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 69/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115), em vigor a partir de 2024-03-01

@@ -16,7 +16,7 @@ e) Sendo magistrados, conservadores, advogados, trabalhadores em funções públ
 
 3 - Para efeitos do disposto na alínea a) do número anterior, presumem-se não idóneos para o exercício da profissão, designadamente, os condenados por qualquer crime gravemente desonroso para o exercício da profissão, considerando-se como tal os crimes de furto, roubo, burla, burla informática e nas comunicações, extorsão, abuso de confiança, recetação, infidelidade, falsificação, falsas declarações, insolvência dolosa, frustração de créditos, insolvência negligente, favorecimento de credores, emissão de cheques sem provisão, abuso de cartão de garantia ou de cartão, dispositivo ou dados de pagamento, apropriação ilegítima de bens do sector público ou cooperativo, administração danosa em unidade económica do sector público ou cooperativo, usura, suborno, corrupção, tráfico de influência, peculato, receção não autorizada de depósitos ou outros fundos reembolsáveis, prática ilícita de atos ou operações inerentes à atividade seguradora ou dos fundos de pensões, fraude fiscal ou outro crime tributário, branqueamento de capitais, contrafação de cartões ou outros dispositivos de pagamento, uso de cartões ou outros dispositivos de pagamento contrafeitos, aquisição de cartões ou outros dispositivos de pagamento contrafeitos, atos preparatórios da contrafação, aquisição de cartões ou outros dispositivos de pagamento obtidos mediante crime informático, ou crime previsto no Código das Sociedades Comerciais, no Código dos Valores Mobiliários, ou na alínea h) do n.º 1 do artigo 55.º do Código dos Contratos Públicos.
 
-4 - A verificação da falta de idoneidade moral é sempre objeto de processo próprio, da competência do conselho supervisor, que segue os termos do processo disciplinar com as necessárias adaptações, bem como os termos previstos em regulamento aprovado pelo conselho supervisor.
+4 - A verificação da falta de idoneidade moral é sempre objeto de processo próprio, da competência do conselho disciplinar, que segue os termos do processo disciplinar com as necessárias adaptações, bem como os termos previstos no regulamento disciplinar.
 
 5 - A verificação superveniente à inscrição de qualquer das circunstâncias previstas no n.º 2 determina o cancelamento da mesma.
 
@@ -32,7 +32,11 @@ c) Se o interessado for suspenso preventivamente no decurso de processo penal ou
 
 d) Em todas as demais situações previstas no presente Estatuto.
 
-8 - A inscrição é cancelada, pela direção da Ordem:
+8 - Sem prejuízo do disposto no número seguinte, nos casos previstos na alínea a) do número anterior, a suspensão por um período superior a um ano ou, quando se deva a motivos de saúde, por um período superior a cinco anos, implica a perda de licença de instalação de cartório notarial de que o notário seja titular.
+
+9 - Não é aplicável o disposto no número anterior caso o pedido de suspensão de inscrição tenha por finalidade o exercício transitório de funções públicas, por período que não ultrapasse cinco anos.
+
+10 - A inscrição é cancelada, pela direção da Ordem:
 
 a) A pedido do interessado que pretenda abandonar definitivamente o exercício da atividade notarial, desde que não tenha contribuições em dívida ou as liquide;
 
@@ -42,6 +46,8 @@ c) Quando o interessado atinja o limite de idade;
 
 d) Em todas as demais situações previstas no presente Estatuto.
 
-9 - A qualidade de associado pode ser readquirida se, findos os motivos que determinaram o cancelamento, o interessado o requerer.
+11 - A qualidade de associado pode ser readquirida se, findos os motivos que determinaram o cancelamento, o interessado o requerer.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 69/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115), em vigor a partir de 2024-03-01
 
 > Alterado pelo/a Artigo 10.º do/a [Lei n.º 79/2021 - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/lei/79-2021-174824631), em vigor a partir de 2021-12-24

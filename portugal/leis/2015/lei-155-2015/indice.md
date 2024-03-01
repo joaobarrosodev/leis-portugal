@@ -42,6 +42,8 @@
 
 [Artigo 7.º — Princípio de colaboração](anexo-i/artigo-0007.md)
 
+[Artigo 7.º-A — Atos da profissão de notário](anexo-i/artigo-0007-a.md)
+
 ### Capítulo II — Órgãos
 
 #### Secção I — Disposição geral
@@ -52,9 +54,9 @@
 
 [Artigo 9.º — Direito de voto](anexo-i/artigo-0009.md)
 
-[Artigo 10.º — Natureza eletiva e temporária do exercício dos cargos sociais](anexo-i/artigo-0010.md)
+[Artigo 10.º — Natureza temporária do exercício dos cargos sociais](anexo-i/artigo-0010.md)
 
-[Artigo 11.º — Elegibilidade dos titulares](anexo-i/artigo-0011.md)
+[Artigo 11.º — Elegibilidade dos titulares e incompatibilidades no exercício de funções](anexo-i/artigo-0011.md)
 
 [Artigo 12.º — Apresentação de candidatura e data das eleições](anexo-i/artigo-0012.md)
 
@@ -68,6 +70,10 @@
 
 [Artigo 17.º — Membros do conselho supervisor](anexo-i/artigo-0017.md)
 
+[Artigo 17.º-A — Membros do conselho disciplinar](anexo-i/artigo-0017-a.md)
+
+[Artigo 17.º-B — Provedor dos destinatários dos serviços](anexo-i/artigo-0017-b.md)
+
 [Artigo 18.º — Membros das direções regionais](anexo-i/artigo-0018.md)
 
 [Artigo 19.º — Regulamento eleitoral](anexo-i/artigo-0019.md)
@@ -76,7 +82,7 @@
 
 [Artigo 21.º — Obrigatoriedade de exercício de funções](anexo-i/artigo-0021.md)
 
-[Artigo 22.º — Exercício do cargo](anexo-i/artigo-0022.md)
+[Artigo 22.º — Remuneração dos cargos](anexo-i/artigo-0022.md)
 
 [Artigo 23.º — Renúncia ao cargo e suspensão temporária do exercício de funções](anexo-i/artigo-0023.md)
 
@@ -96,7 +102,7 @@
 
 #### Secção IV — Do bastonário
 
-[Artigo 30.º — Competência](anexo-i/artigo-0030.md)
+[Artigo 30.º — Competências e obrigações](anexo-i/artigo-0030.md)
 
 #### Secção V — Da direção
 
@@ -116,7 +122,23 @@
 
 [Artigo 36.º — Reuniões](anexo-i/artigo-0036.md)
 
-#### Secção VIII — Dos órgãos regionais
+#### Secção VIII — Do conselho disciplinar
+
+> Aditado pelo/a Artigo 7.º do/a [Lei n.º 69/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115), em vigor a partir de 2024-03-01
+
+[Artigo 36.º-A — Constituição e competência](anexo-i/artigo-0036-a.md)
+
+[Artigo 36.º-B — Reuniões](anexo-i/artigo-0036-b.md)
+
+#### Secção IX — Do provedor dos destinatários dos serviços
+
+> Aditado pelo/a Artigo 7.º do/a [Lei n.º 69/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115), em vigor a partir de 2024-03-01
+
+[Artigo 36.º-C — Competência](anexo-i/artigo-0036-c.md)
+
+#### Secção x — Dos órgãos regionais
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 69/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115), em vigor a partir de 2024-03-01
 
 ##### Subsecção I — Das assembleias regionais
 
@@ -208,6 +230,8 @@
 
 [Artigo 73.º — Incompatibilidades de notário da bolsa e estagiários a frequentar estágio notarial](anexo-i/artigo-0073.md)
 
+[Artigo 73.º-A — Incompatibilidades para o exercício de cargos](anexo-i/artigo-0073-a.md)
+
 [Artigo 74.º — Verificação da existência de incompatibilidades](anexo-i/artigo-0074.md)
 
 [Artigo 75.º — Casos de impedimento](anexo-i/artigo-0075.md)
@@ -236,7 +260,7 @@
 
 ### Capítulo V — Sociedades de notários
 
-[Artigo 85.º — Inscrição na Ordem](anexo-i/artigo-0085.md)
+[Artigo 85.º — Direitos e deveres](anexo-i/artigo-0085.md)
 
 [Artigo 86.º — Regime](anexo-i/artigo-0086.md)
 
@@ -246,7 +270,7 @@
 
 [Artigo 89.º — Seguro obrigatório de responsabilidade civil](anexo-i/artigo-0089.md)
 
-[Artigo 90.º — Exclusão de sócio](anexo-i/artigo-0090.md)
+[Artigo 90.º — Extinção da sociedade](anexo-i/artigo-0090.md)
 
 [Artigo 91.º — Planos de carreira](anexo-i/artigo-0091.md)
 

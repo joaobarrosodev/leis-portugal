@@ -26,8 +26,10 @@ j) Cumprir as regras de fixação de honorários;
 
 k) Não se servir das suas funções para prosseguir objetivos que não sejam profissionais;
 
-l) Não fazer publicidade fora dos limites previstos no presente Estatuto;
+l) (Revogada.)
 
 m) Não solicitar nem angariar clientes por si ou por interposta pessoa;
 
 n) Manter equidistância relativamente a interesses particulares suscetíveis de conflituar, abstendo-se, designadamente, de assessorar apenas um dos interessados num negócio, bem como abstendo-se de praticar atos tendo em conta os impedimentos definidos no presente Estatuto.
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 69/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115)

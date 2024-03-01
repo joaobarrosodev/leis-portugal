@@ -18,7 +18,7 @@ f) Elaborar e submeter à aprovação da assembleia geral o relatório, as conta
 
 g) Elaborar e apresentar à Assembleia da República e ao Governo o relatório sobre o desempenho das atribuições da Ordem, nos termos do disposto no n.º 1 do artigo 48.º da Lei n.º 2/2013, de 10 de janeiro;
 
-h) Prestar à Assembleia da República e ao Governo toda a informação que seja solicitada à Ordem relativamente ao exercício das suas atribuições, nos termos do disposto no n.º 2 do artigo 48.º da Lei n.º 2/2013, de 10 de janeiro;
+h) Prestar à Assembleia da República e ao Governo toda a informação que seja solicitada à Ordem relativamente ao exercício das suas atribuições;
 
 i) Providenciar pela publicação na 2.ª série do Diário da República dos regulamentos com eficácia externa, sem prejuízo da sua publicação na revista oficial ou no sítio eletrónico respetivo nos termos do disposto nos n.os 2 e 3 do artigo 17.º da Lei n.º 2/2013, de 10 de janeiro;
 
@@ -44,18 +44,22 @@ s) Determinar a cessação da inscrição na Ordem do associado, bem como a sua 
 
 t) Zelar pela boa conservação, atualização e operacionalidade do registo geral das inscrições de associados;
 
-u) Determinar a abertura de estágios, nos termos do Estatuto do Notariado, aprovado pelo Decreto-Lei n.º 26/2004, de 4 de fevereiro, alterado pela Lei n.º 51/2004, de 29 de outubro, e pelo Decreto-Lei n.º 15/2011, de 25 de janeiro;
+u) (Revogada.)
 
-v) Designar o notário depositário do arquivo, nos casos de licenças de instalação de cartório notarial vagas ou extintas, nos termos do disposto nos artigos 9.º e 48.º do Estatuto do Notariado, aprovado pelo Decreto-Lei n.º 26/2004, de 4 de fevereiro, alterado pela Lei n.º 51/2004, de 29 de outubro, e pelo Decreto-Lei n.º 15/2011, de 25 de janeiro;
+v) Designar o notário depositário do arquivo, nos casos de licenças de instalação de cartório notarial vagas ou extintas, nos termos do disposto nos artigos 9.º e 48.º do Estatuto do Notariado;
 
-w) Promover a publicação da transferência do arquivo, nos casos de licenças de instalação de cartório notarial vagas ou extintas, nos termos do disposto nos artigos 9.º e 48.º do Estatuto do Notariado, aprovado pelo Decreto-Lei n.º 26/2004, de 4 de fevereiro, alterado pela Lei n.º 51/2004, de 29 de outubro, e pelo Decreto-Lei n.º 15/2011, de 25 de janeiro, para os cartórios onde podem ser consultados;
+w) Promover a publicação da transferência do arquivo, nos casos de licenças de instalação de cartório notarial vagas ou extintas, nos termos do disposto nos artigos 9.º e 48.º do Estatuto do Notariado, para os cartórios onde podem ser consultados;
 
 x) Deliberar sobre a propositura, a transação, a confissão e a desistência de ações judiciais em que a Ordem seja parte;
 
 y) Aprovar o seu regimento;
 
-z) Exercer as demais funções que as leis, o presente Estatuto e os regulamentos lhe confiram.
+z) Apresentar ao conselho supervisor o regulamento de estágio, ouvido o Conselho do Notariado;
+
+aa) Exercer as demais funções que as leis, o presente Estatuto e os regulamentos lhe confiram.
 
 3 - As competências definidas nas alíneas n), p), q), r), w) e x) do número anterior podem ser delegadas no bastonário.
 
 4 - Em caso de urgência, as competências da direção podem ser exercidas pelo bastonário, devendo os atos praticados nessas condições ser ratificados pela direção na primeira reunião subsequente à prática de tais atos.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 69/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115), em vigor a partir de 2024-03-01

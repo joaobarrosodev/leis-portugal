@@ -22,7 +22,7 @@ i) Colaborar com a Ordem na prossecução e exercício das suas atribuições, n
 
 j) Informar a direção do início de funções incompatíveis com a atividade notarial;
 
-k) Dirigir com empenho o estágio dos estagiários de que seja orientador;
+k) Dirigir com empenho o estágio dos estagiários de que seja orientador e remunerá-los de acordo com o previsto no presente Estatuto;
 
 l) Promover a sua própria formação, com recurso a ações de formação contínua, com obrigatoriedade de frequência de, pelo menos, 30 horas de formação anuais;
 
@@ -31,3 +31,5 @@ m) Declarar no ato de inscrição, para efeito de verificação de incompatibili
 n) Requerer, no prazo, máximo de 30 dias, a suspensão da inscrição na Ordem quando ocorrer incompatibilidade superveniente.
 
 2 - O notário deve ainda assegurar que os sistemas informáticos de suporte à atividade do seu cartório, incluindo o sistema contabilístico, cumprem os requisitos fixados pela direção da Ordem de modo a garantirem o envio eletrónico e automático das informações que, de acordo com o presente Estatuto e demais legislação, devem ser remetidas à Ordem.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 69/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115), em vigor a partir de 2024-03-01

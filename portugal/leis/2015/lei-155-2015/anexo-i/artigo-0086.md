@@ -1,19 +1,17 @@
 ###### Artigo 86.º — Regime
 
-1 - Às sociedades de notários aplica-se o regime jurídico da constituição e funcionamento das sociedades de profissionais que estejam sujeitas a associações públicas profissionais, com as exceções previstas no presente capítulo.
+1 - Os notários estabelecidos em território nacional podem constituir ou ingressar como sócios em sociedades profissionais de notários, nos termos de regime próprio.
 
-2 - As sociedades devem optar, no momento da sua constituição, por um dos dois tipos seguintes, consoante o regime de responsabilidade por dívidas sociais a adotar, devendo a firma conter a menção ao regime adotado:
+2 - (Revogado.)
 
-a) Sociedades de responsabilidade ilimitada, RI;
+3 - (Revogado.)
 
-b) Sociedades de responsabilidade limitada, RL.
+4 - (Revogado.)
 
-3 - A responsabilidade por dívidas sociais inclui as geradas por ações ou omissões imputadas a sócios e estagiários, no exercício da profissão.
+5 - (Revogado.)
 
-4 - Nas sociedades de responsabilidade ilimitada, os sócios respondem pessoal, ilimitada e solidariamente pelas dívidas sociais, sem prejuízo do disposto no número seguinte.
+6 - (Revogado.)
 
-5 - Os credores da sociedade de responsabilidade ilimitada só podem exigir aos sócios o pagamento de dívidas sociais após a prévia excussão dos bens da sociedade.
+7 - (Revogado.)
 
-6 - Nas sociedades de responsabilidade limitada, apenas a sociedade responde pelas dívidas sociais, até ao limite do seguro de responsabilidade civil obrigatório.
-
-7 - Às sociedades de profissionais previstas no n.º 1 aplica-se o regime fiscal previsto para as sociedades constituídas sob a forma comercial.
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 69/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115), em vigor a partir de 2024-03-01

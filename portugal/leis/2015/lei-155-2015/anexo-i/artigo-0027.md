@@ -6,7 +6,7 @@
 
 a) Eleger e destituir a respetiva mesa;
 
-b) Aprovar os projetos de alteração do presente Estatuto e os regulamentos internos propostos pela direção e as normas deontológicas propostas pelo conselho supervisor;
+b) Aprovar os projetos de alteração do presente Estatuto e os regulamentos internos propostos pela direção cuja aprovação não seja da competência de outro órgão da Ordem;
 
 c) Apreciar e votar o relatório, as contas e o orçamento que, para o efeito, lhe são submetidos pela direção, acompanhados pelo parecer do conselho fiscalizador;
 
@@ -20,10 +20,14 @@ g) Transferir para instituição financeira competente, sob proposta da direçã
 
 h) Apreciar e votar o relatório anual e as contas do fundo de compensação, que lhe são submetidos pelo órgão da administração que o gere, acompanhados do parecer do conselho fiscalizador;
 
-i) Fixar o valor das quotas e taxas a pagar pelos notários, nos termos do disposto no n.º 3 do artigo 43.º da Lei n.º 2/2013 de 10 de janeiro;
+i) Fixar o valor das quotas e taxas a pagar pelos notários, nos termos do disposto no n.º 3 do artigo 43.º da Lei n.º 2/2013 de 10 de janeiro, com exceção das taxas devidas para efeitos de inscrição na Ordem;
 
 j) Designar o revisor oficial de contas que integra o conselho fiscalizador;
 
 k) Aprovar o seu regimento;
 
-l) Deliberar sobre todos os assuntos que não estejam compreendidos nas competências específicas dos restantes órgãos da Ordem.
+l) Decidir sobre a criação, composição, competências e modo de funcionamento dos colégios de especialidade;
+
+m) Deliberar sobre todos os assuntos que não estejam compreendidos nas competências específicas dos restantes órgãos da Ordem.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 69/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115), em vigor a partir de 2024-03-01
