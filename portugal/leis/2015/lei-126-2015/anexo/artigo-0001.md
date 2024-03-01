@@ -5,3 +5,7 @@
 2 - A Ordem é uma pessoa coletiva de direito público, que se rege pela respetiva lei de criação, pela Lei n.º 2/2013, de 10 de janeiro, e pelo disposto no presente Estatuto.
 
 3 - A existência da Ordem não prejudica a liberdade de os seus membros criarem associações para a defesa dos seus interesses científicos, culturais ou socioprofissionais.
+
+4 - Todas as referências feitas no presente Estatuto aos nutricionistas consideram-se aplicáveis aos dietistas, exceto se o contrário resultar da própria norma.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 78/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/78-2023-808125335), em vigor a partir de 2024-03-01

@@ -10,8 +10,10 @@ a) Zelar pelo cumprimento do projeto de estágio profissional;
 
 b) Garantir o rigor profissional, ético e deontológico, tanto ao nível da formação concedida ao estagiário, como da exigência que lhe é imposta;
 
-c) Dar parecer quanto ao requerimento de prorrogação do período de estágio apresentado pelo estagiário, nos termos previstos no presente Estatuto;
+c) Dar parecer quanto ao requerimento de suspensão do período de estágio apresentado pelo estagiário, nos termos previstos no presente Estatuto;
 
 d) Elaborar um relatório sobre o estágio do estagiário, no qual conclui pela sua aptidão ou inaptidão para o exercício das suas funções profissionais;
 
 e) Integrar o júri da apreciação oral do relatório do seu estagiário.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 78/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/78-2023-808125335), em vigor a partir de 2024-03-01

@@ -1,13 +1,15 @@
 ###### Artigo 61.º — Obrigatoriedade
 
-1 - A atribuição do título profissional, o seu uso e o exercício da profissão de nutricionista, em qualquer setor de atividade, individualmente ou em sociedade profissional, dependem da inscrição na Ordem como membro efetivo, sem prejuízo do disposto no n.º 5 do artigo seguinte.
+1 - A atribuição do título profissional, o seu uso e o exercício dos atos expressamente reservados pela lei aos nutricionistas, nos termos do artigo 30.º da Lei n.º 2/2013, de 10 de janeiro, dependem da inscrição na Ordem.
 
-2 - Para efeitos do disposto no número anterior, considera-se qualquer setor de atividade, o setor público, privado, cooperativo, social ou outro, independentemente do exercício por conta própria ou por conta de outrem.
+2 - (Revogado.)
 
-3 - A prestação de serviços de nutricionista por empresas empregadoras ou subcontratantes de nutricionistas não depende de registo na Ordem, sem prejuízo do regime das sociedades profissionais e do disposto no artigo 74.º
+3 - A prestação de serviços de nutricionista por empresas empregadoras ou subcontratantes de nutricionistas não depende de registo na Ordem.
 
-4 - O uso ilegal do título profissional ou o exercício da profissão sem título são punidos nos termos da lei penal.
+4 - O uso ilegal do título profissional ou o exercício de atos reservados aos nutricionistas sem título são punidos nos termos da lei penal.
 
-5 - Ninguém pode contratar ou utilizar serviços a profissionais que não estejam inscritos na Ordem.
+5 - (Revogado.)
 
-6 - A infração ao disposto no número anterior constitui contraordenação, punível com coima no montante equivalente entre 3 e 10 Indexante dos Apoios Sociais (IAS), a aplicar pelo Ministro da Saúde, sob proposta da Ordem, à qual compete a instrução do processo e que beneficia de 40 % do montante das coimas aplicadas, cabendo os restantes 60 % ao Estado.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 78/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/78-2023-808125335), em vigor a partir de 2024-03-01

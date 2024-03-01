@@ -1,9 +1,11 @@
 ###### Artigo 98.º — Comunicação e publicidade
 
-1 - A aplicação de qualquer das sanções previstas nas alíneas b) a f) do n.º 1 do artigo 90.º é comunicada pela direção à sociedade de profissionais ou organização associativa por conta da qual o arguido prestava serviços à data dos factos e à autoridade competente noutro Estado membro da União Europeia ou do Espaço Económico Europeu, para o controlo da atividade do arguido estabelecido nesse mesmo Estado membro.
+1 - A aplicação de qualquer das sanções previstas nas alíneas b) a f) do n.º 1 do artigo 90.º é comunicada pela direção à sociedade de profissionais ou multidisciplinar ou à organização associativa por conta da qual o arguido prestava serviços à data dos factos, e à autoridade competente noutro Estado-Membro da União Europeia ou do Espaço Económico Europeu, para o controlo da atividade do arguido estabelecido nesse Estado-Membro.
 
 2 - A aplicação das sanções de suspensão ou de expulsão só pode ter lugar precedendo audiência pública, salvo falta do arguido, nos termos do regulamento disciplinar.
 
 3 - Às sanções previstas nas alíneas e) e f) do n.º 1 do artigo 90.º, é dada publicidade através do sítio oficial da Ordem e em locais considerados idóneos para o cumprimento das finalidades de prevenção geral do sistema jurídico.
 
 4 - As sanções disciplinares previstas nas alíneas b) a d) do n.º 1 do artigo 90.º são sempre tornadas públicas, salvo quando o conselho jurisdicional justificadamente determinar coisa diferente, por razões ligadas à defesa dos interesses da Ordem ou de direitos ou interesses legítimos de terceiros.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 78/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/78-2023-808125335), em vigor a partir de 2024-03-01

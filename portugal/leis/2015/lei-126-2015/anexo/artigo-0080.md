@@ -1,6 +1,6 @@
 ###### Artigo 80.º — Infração disciplinar
 
-1 - Considera-se infração disciplinar toda a ação ou omissão que consista em violação, por qualquer membro da Ordem, dos deveres consignados na lei, no presente Estatuto e nos respetivos regulamentos.
+1 - Considera-se infração disciplinar toda a ação ou omissão que consista em violação dos deveres consignados na lei, no presente Estatuto ou nos respetivos regulamentos.
 
 2 - A infração disciplinar é:
 
@@ -11,3 +11,5 @@ b) Grave, quando o arguido viole de forma séria os deveres profissionais a que 
 c) Muito grave, quando o arguido viole os deveres profissionais a que está adstrito no exercício da profissão, afetando com a sua conduta, de tal forma, a dignidade e o prestígio profissional, que fique definitivamente inviabilizado o exercício da profissão.
 
 3 - As infrações disciplinares previstas no presente Estatuto e nas demais disposições legais e regulamentares aplicáveis, são puníveis a título de dolo ou negligência.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 78/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/78-2023-808125335), em vigor a partir de 2024-03-01

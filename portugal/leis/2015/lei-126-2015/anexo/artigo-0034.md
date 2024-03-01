@@ -11,3 +11,5 @@ c) Nutrição comunitária e saúde pública.
 2 - A obtenção do título de especialista rege-se por regulamento elaborado pela direção e aprovado pelo conselho geral.
 
 3 - O regulamento referido no número anterior só produz efeitos após homologação do membro do Governo responsável pela área da saúde.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 78/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/78-2023-808125335), em vigor a partir de 2024-03-01

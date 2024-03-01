@@ -5,3 +5,5 @@
 2 - Os nutricionistas devem abster-se de qualquer forma de publicidade subjetiva, nomeadamente de natureza comparativa com outros profissionais, identificáveis ou não identificáveis.
 
 3 - Nos anúncios que promovam, os nutricionistas observam a discrição, rigor e reserva que uma profissão da área da saúde exige.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 78/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/78-2023-808125335), em vigor a partir de 2024-03-01

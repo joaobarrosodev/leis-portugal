@@ -1,4 +1,4 @@
-###### Artigo 23.º — Competências
+###### Artigo 23.º — Competências e obrigações
 
 1 - Compete ao bastonário:
 
@@ -16,6 +16,10 @@ f) Assegurar o funcionamento dos serviços da Ordem, no respeito da lei e dos re
 
 g) Solicitar a qualquer órgão da Ordem a elaboração de pareceres relativos a matérias da sua competência;
 
-h) Nomear o provedor dos destinatários dos serviços.
+h) Designar o provedor dos destinatários dos serviços, sob proposta do conselho de supervisão.
 
 2 - O bastonário pode delegar poderes em qualquer membro da direção da Ordem.
+
+3 - O bastonário está sujeito ao cumprimento das obrigações declarativas previstas na Lei n.º 52/2019, de 31 de julho, que aprova o regime do exercício de funções por titulares de cargos políticos e altos cargos públicos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 78/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/78-2023-808125335), em vigor a partir de 2024-03-01

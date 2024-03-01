@@ -1,6 +1,6 @@
 ###### Artigo 28.º — Competência
 
-Compete ao conselho jurisdicional:
+O conselho jurisdicional é independente no exercício das suas funções, competindo-lhe:
 
 a) Instruir e julgar os processos disciplinares contra os membros da Ordem;
 
@@ -12,6 +12,14 @@ d) Decidir os recursos das decisões em matéria eleitoral, nos termos do n.º 3
 
 e) Verificar previamente a conformidade legal e regulamentar dos referendos convocados pelo conselho geral;
 
-f) Emitir parecer sobre as propostas de alterações do presente Estatuto, do regulamento disciplinar e dos regulamentos relativos ao acesso e ao exercício da profissão;
+f) Elaborar a proposta de regulamento disciplinar;
 
-g) Aprovar o seu regimento.
+g) Dar parecer que lhe seja solicitado pelo bastonário ou pela direção sobre o exercício profissional e deontológico;
+
+h) Requerer a qualquer órgão da Ordem os pareceres e as informações que, no âmbito das suas competências disciplinares, se tornem necessários para o desempenho das suas funções;
+
+i) Aprovar o seu regimento.
+
+j) Elaborar um relatório anual de atividades, a submeter ao conselho de supervisão.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 78/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/78-2023-808125335), em vigor a partir de 2024-03-01

@@ -1,6 +1,6 @@
 ###### Artigo 79.º — Deveres
 
-Constituem deveres dos membros efetivos da Ordem:
+1 - Constituem deveres dos membros efetivos da Ordem:
 
 a) Participar na vida institucional da Ordem;
 
@@ -19,3 +19,7 @@ g) Agir solidariamente na defesa dos interesses coletivos dos membros da Ordem;
 h) Manter a Ordem informada quanto a todos os dados pessoais e profissionais constantes do registo profissional, nomeadamente quanto ao domicílio profissional e quanto a impedimentos ao exercício profissional;
 
 i) Contratar seguro de responsabilidade profissional.
+
+2 - As condições mínimas do seguro previsto na alínea i) do número anterior são fixadas por portaria dos membros do Governo responsáveis pelas áreas das finanças e da saúde.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 78/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/78-2023-808125335), em vigor a partir de 2024-03-01

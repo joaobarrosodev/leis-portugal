@@ -2,38 +2,42 @@
 
 São atribuições da Ordem:
 
-a) A regulação do acesso e do exercício da profissão;
+a) A regulação do acesso à profissão pelo reconhecimento de qualificações profissionais e pela realização de estágio e a regulação do exercício da profissão em matéria disciplinar e deontológica;
 
 b) A defesa dos interesses gerais dos clientes dos serviços prestados pelos seus membros, assegurando e fazendo respeitar o direito dos cidadãos a uma nutrição de qualidade;
 
-c) A representação e a defesa dos interesses gerais da profissão de nutricionista, em território nacional, zelando, nomeadamente, pela função social, dignidade e prestígio das mesmas;
+c) A representação e a defesa dos interesses gerais da profissão de nutricionista, em território nacional, zelando, nomeadamente, pela função social, dignidade e prestígio das mesmas, sem prejuízo do disposto no n.º 2 do artigo 5.º da Lei n.º 2/2013, de 10 de janeiro;
 
 d) A atribuição, em exclusivo, dos títulos profissionais de nutricionista e a emissão das cédulas profissionais dos seus membros;
 
 e) A defesa do título profissional, incluindo a denúncia das situações de exercício ilegal da profissão, podendo constituir-se assistente em processo-crime;
 
-f) A proposta de regulamentação e atribuição dos títulos de especialização profissional, quando estatutariamente previstos;
+f) A proposta de regulamentação e concessão dos títulos de especialização profissional;
 
-g) A elaboração e a atualização do registo profissional;
+g) A elaboração e a atualização do registo profissional dos seus membros que, sem prejuízo do Regulamento Geral sobre a Proteção de Dados (RGPD), aprovado pelo Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, deve ser público;
 
 h) A atribuição, quando existam, de prémios ou títulos honoríficos;
 
 i) A defesa da deontologia profissional;
 
-j) O exercício do poder disciplinar sobre os seus membros;
+j) O exercício do poder disciplinar sobre os seus membros, realizando as necessárias ações de fiscalização sobre a sua atuação;
 
-k) A prestação de serviços aos seus membros, no respeitante ao exercício profissional, designadamente em relação à informação, à formação profissional e à assistência técnica e jurídica;
+k) A prestação de serviços aos seus membros, no respeitante ao exercício profissional, designadamente em relação à informação, à formação profissional e à assistência técnica;
 
 l) A colaboração com as demais entidades da Administração Pública na prossecução de fins de interesse público relacionados com a profissão de nutricionista;
 
-m) A participação na elaboração da legislação que diga respeito ao acesso e exercício da profissão de nutricionista;
+m) A participação na elaboração da legislação que diga respeito ao acesso e ao exercício da profissão, mediante pedido dos órgãos com competência legislativa;
 
 n) A participação nos processos oficiais de acreditação e na avaliação dos cursos que dão acesso à profissão de nutricionista;
 
-o) O reconhecimento de qualificações profissionais obtidas fora de Portugal, nos termos da lei, do direito da União Europeia ou de convenção internacional;
+o) O reconhecimento de qualificações profissionais obtidas fora de Portugal, nos termos da lei, do direito da União Europeia ou de convenção internacional, cujos processos, sem prejuízo do RGPD, devem ser públicos;
 
 p) A colaboração na definição e implementação de uma política nacional de saúde alimentar em todos os seus aspetos;
 
 q) A promoção do desenvolvimento das ciências da nutrição e ou dietética e do seu ensino;
 
-r) Quaisquer outras que lhe sejam cometidas por lei.
+r) A garantia de que o exercício da profissão observa o princípio da livre concorrência e as regras de defesa da concorrência e de proteção contra a concorrência desleal;
+
+s) Quaisquer outras que lhe sejam cometidas por lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 78/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/78-2023-808125335), em vigor a partir de 2024-03-01

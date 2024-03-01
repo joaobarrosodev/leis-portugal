@@ -8,4 +8,8 @@
 
 4 - A organização dos referendos obedece ao regime previsto para as eleições, com as necessárias adaptações, nos termos do competente regulamento.
 
-5 - Os casos omissos são resolvidos de acordo com os princípios gerais do regime dos referendos políticos e legislativos, estabelecido na Constituição e na lei.
+5 - O referendo é vinculativo se nele participar mais de metade dos membros da Ordem, ou se a proposta submetida a referendo obtiver mais de 66 % dos votos e a participação for superior a 40 % dos membros.
+
+6 - Os casos omissos são resolvidos de acordo com os princípios gerais do regime dos referendos políticos e legislativos, estabelecido na Constituição e na lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 78/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/78-2023-808125335), em vigor a partir de 2024-03-01

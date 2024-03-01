@@ -8,7 +8,7 @@ b) Aprovar a inscrição de novos membros da Ordem ou mandar suspendê-la ou can
 
 c) Elaborar e manter atualizado o registo profissional de todos os membros da Ordem;
 
-d) Dar execução às deliberações do conselho geral e do conselho jurisdicional;
+d) Dar execução às deliberações do conselho geral, do conselho jurisdicional e do conselho de supervisão;
 
 e) Aprovar diretrizes e quaisquer normas de gestão relativas aos serviços e instalações da Ordem;
 
@@ -30,4 +30,8 @@ m) Aprovar o estabelecimento de formas de cooperação com outras entidades, pú
 
 n) Aprovar os subsídios de deslocação para os membros dos órgãos da Ordem, para efeito das reuniões ou de outras atividades da Ordem;
 
-o) Aprovar o seu regimento.
+o) Propor ao conselho geral a aprovação dos regulamentos necessários à atividade da Ordem;
+
+p) Aprovar o seu regimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 78/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/78-2023-808125335), em vigor a partir de 2024-03-01

@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 3.º)](anexo-i/anexo.md)
 
 ### Capítulo I — Disposições gerais
@@ -194,7 +196,9 @@
 
 [Artigo 74.º — Comércio eletrónico](anexo-i/artigo-0074.md)
 
-#### Secção III — Sociedades de profissionais
+#### Secção III — Sociedades profissionais de nutricionistas e sociedades multidisciplinares
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 78/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/78-2023-808125335), em vigor a partir de 2024-03-01
 
 [Artigo 75.º — Sociedades de profissionais](anexo-i/artigo-0075.md)
 
@@ -308,6 +312,22 @@
 
 [Artigo 120.º — Cooperação administrativa](anexo-i/artigo-0120.md)
 
+[Anexo II — Republicação da Lei n.º 51/2010, de 14 de dezembro](anexo-ii/anexo.md)
+
+[Artigo 1.º — Objeto](anexo-ii/artigo-0001.md)
+
+[Artigo 2.º — Profissionais abrangidos](anexo-ii/artigo-0002.md)
+
+[Artigo 3.º — Modalidades de exercício da profissão](anexo-ii/artigo-0003.md)
+
+[Artigo 4.º — Atribuições](anexo-ii/artigo-0004.md)
+
+[Artigo 5.º — Tutela administrativa](anexo-ii/artigo-0005.md)
+
+[Artigo 6.º — Entrada em vigor](anexo-ii/artigo-0006.md)
+
+## Anexo — ESTATUTO DA ORDEM DOS NUTRICIONISTAS
+
 ### Capítulo I — Disposições gerais
 
 #### Secção I — Natureza, fins, atribuições e princípios de atuação
@@ -364,7 +384,7 @@
 
 [Artigo 22.º — Eleição](anexo/artigo-0022.md)
 
-[Artigo 23.º — Competências](anexo/artigo-0023.md)
+[Artigo 23.º — Competências e obrigações](anexo/artigo-0023.md)
 
 [Artigo 24.º — Composição e nomeação da direção](anexo/artigo-0024.md)
 
@@ -377,6 +397,10 @@
 [Artigo 28.º — Competência](anexo/artigo-0028.md)
 
 [Artigo 29.º — Funcionamento](anexo/artigo-0029.md)
+
+[Artigo 29.º-A — Conselho de supervisão](anexo/artigo-0029-a.md)
+
+[Artigo 29.º-B — Competência do conselho de supervisão](anexo/artigo-0029-b.md)
 
 [Artigo 30.º — Conselho fiscal](anexo/artigo-0030.md)
 
@@ -454,6 +478,8 @@
 
 [Artigo 61.º — Obrigatoriedade](anexo/artigo-0061.md)
 
+[Artigo 61.º-A — Atos da profissão de nutricionista](anexo/artigo-0061-a.md)
+
 [Artigo 62.º — Inscrição](anexo/artigo-0062.md)
 
 [Artigo 63.º — Estagiários](anexo/artigo-0063.md)
@@ -461,6 +487,8 @@
 [Artigo 64.º — Estágio profissional](anexo/artigo-0064.md)
 
 [Artigo 65.º — Direitos e deveres dos membros estagiários](anexo/artigo-0065.md)
+
+[Artigo 65.º-A — Remuneração do estágio](anexo/artigo-0065-a.md)
 
 [Artigo 66.º — Direitos e deveres do orientador](anexo/artigo-0066.md)
 
@@ -484,11 +512,11 @@
 
 #### Secção III — Sociedades de profissionais
 
-[Artigo 75.º — Sociedades de profissionais](anexo/artigo-0075.md)
+[Artigo 75.º — Sociedades profissionais de nutricionistas e sociedades multidisciplinares](anexo/artigo-0075.md)
 
 #### Secção IV — Outras organizações de prestadores
 
-[Artigo 76.º — Organizações associativas de profissionais de outros Estados membros](anexo/artigo-0076.md)
+[Artigo 76.º — Organizações associativas de profissionais de outros Estados-Membros](anexo/artigo-0076.md)
 
 [Artigo 77.º — Outros prestadores](anexo/artigo-0077.md)
 
@@ -508,7 +536,7 @@
 
 [Artigo 82.º — Independência da responsabilidade disciplinar dos membros da Ordem](anexo/artigo-0082.md)
 
-[Artigo 83.º — Responsabilidade disciplinar das sociedades de profissionais e dos profissionais em livre prestação de serviços](anexo/artigo-0083.md)
+[Artigo 83.º — Responsabilidade disciplinar das sociedades profissionais de nutricionistas, das sociedades multidisciplinares e dos profissionais em livre prestação de serviços](anexo/artigo-0083.md)
 
 [Artigo 84.º — Prescrição](anexo/artigo-0084.md)
 
