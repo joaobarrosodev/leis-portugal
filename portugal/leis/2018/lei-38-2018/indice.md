@@ -8,7 +8,7 @@
 
 [Artigo 2.º — Proibição de discriminação](artigo-0002.md)
 
-[Artigo 3.º — Autodeterminação da identidade de género e expressão de género](artigo-0003.md)
+[Artigo 3.º — Autodeterminação da identidade de género, expressão de género e orientação sexual](artigo-0003.md)
 
 [Artigo 4.º — Proteção das características sexuais](artigo-0004.md)
 
@@ -49,3 +49,5 @@
 [Artigo 18.º — Norma revogatória](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
