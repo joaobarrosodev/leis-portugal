@@ -36,6 +36,8 @@
 
 [Artigo 5.º — Profissões abrangidas](anexo/artigo-0005.md)
 
+[Artigo 5.º-A — Atos da profissão de psicólogo](anexo/artigo-0005-a.md)
+
 #### Secção II — Âmbito, sede e delegações e insígnias
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.
@@ -52,7 +54,7 @@
 
 [Artigo 9.º — Órgãos](anexo/artigo-0009.md)
 
-[Artigo 10.º — Desempenho de cargos](anexo/artigo-0010.md)
+[Artigo 10.º — Remuneração dos cargos](anexo/artigo-0010.md)
 
 [Artigo 11.º — Condições de exercício dos membros dos órgãos da Ordem](anexo/artigo-0011.md)
 
@@ -112,7 +114,7 @@
 
 [Artigo 35.º — Bastonário](anexo/artigo-0035.md)
 
-[Artigo 36.º — Competências](anexo/artigo-0036.md)
+[Artigo 36.º — Competências e obrigações](anexo/artigo-0036.md)
 
 [Artigo 37.º — Elegibilidade](anexo/artigo-0037.md)
 
@@ -132,9 +134,15 @@
 
 [Artigo 45.º — Competência](anexo/artigo-0045.md)
 
+[Artigo 45.º-A — Conselho de supervisão](anexo/artigo-0045-a.md)
+
+[Artigo 45.º-B — Competência do conselho de supervisão](anexo/artigo-0045-b.md)
+
 [Artigo 46.º — Órgãos regionais](anexo/artigo-0046.md)
 
 [Artigo 47.º — Competência e funcionamento](anexo/artigo-0047.md)
+
+[Artigo 47.º-A — Provedor dos destinatários dos serviços](anexo/artigo-0047-a.md)
 
 #### Secção IV — Dos colégios
 
@@ -155,6 +163,8 @@
 [Artigo 52.º — Recursos](anexo/artigo-0052.md)
 
 ### Capítulo IV — Membros e demais prestadores de serviços de psicologia
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 72/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/72-2023-229915928).
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.
 
@@ -206,7 +216,13 @@
 
 [Artigo 70.º — Membros beneméritos](anexo/artigo-0070.md)
 
-[Artigo 71.º — Sociedades de profissionais](anexo/artigo-0071.md)
+#### Secção IV — Sociedades e outros prestadores de serviços
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 72/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/72-2023-229915928), em vigor a partir de 2024-03-01.
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.
+
+[Artigo 71.º — Sociedades de profissionais e sociedades multidisciplinares](anexo/artigo-0071.md)
 
 [Artigo 72.º — Organizações associativas de profissionais de outros Estados membros](anexo/artigo-0072.md)
 
@@ -214,9 +230,9 @@
 
 [Artigo 74.º — Deveres dos prestadores de serviços de psicologia](anexo/artigo-0074.md)
 
-#### Secção IV — Direitos e deveres dos membros
+#### Secção V — Direitos e deveres dos membros
 
-> Aditado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 72/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/72-2023-229915928), em vigor a partir de 2024-03-01.
 
 [Artigo 75.º — Direitos dos membros efetivos](anexo/artigo-0075.md)
 
@@ -250,7 +266,7 @@
 
 [Artigo 84.º — Independência da responsabilidade disciplinar dos membros da Ordem](anexo/artigo-0084.md)
 
-[Artigo 85.º — Responsabilidade disciplinar das sociedades de profissionais e dos profissionais em livre prestação de serviços](anexo/artigo-0085.md)
+[Artigo 85.º — Responsabilidade disciplinar das sociedades de profissionais, das sociedades multidisciplinares e dos profissionais em livre prestação de serviços](anexo/artigo-0085.md)
 
 [Artigo 86.º — Prescrição](anexo/artigo-0086.md)
 

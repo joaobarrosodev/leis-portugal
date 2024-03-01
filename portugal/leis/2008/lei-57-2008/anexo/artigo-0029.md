@@ -14,6 +14,8 @@ b) Para a aprovação do orçamento e plano de atividades, bem como do relatóri
 
 5 - A assembleia de representantes destinada à discussão e votação do relatório e contas da direção realiza-se até ao fim do mês de março do ano seguinte ao do exercício respetivo.
 
-6 - A assembleia de representantes destinada à discussão e votação do relatório de atividades a apresentar à Assembleia da República e ao Governo realiza-se até ao dia 20 de março do ano seguinte ao do exercício respetivo.
+6 - A assembleia de representantes destinada à discussão e votação do relatório de atividades a apresentar à Assembleia da República e ao Governo realiza-se em data que permita o cumprimento do prazo previsto no n.º 1 do artigo 51.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 72/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/72-2023-229915928), em vigor a partir de 2024-03-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

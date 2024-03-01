@@ -8,4 +8,16 @@
 
 4 - Caso a cessação do mandato ocorra antes da data prevista para o seu termo, as candidaturas são apresentadas com a antecedência mínima de 30 dias em relação ao ato eleitoral.
 
+5 - As listas de candidatos aos órgãos eletivos da Ordem devem promover a igualdade entre homens e mulheres, assegurando que a proporção de pessoas de cada sexo não seja inferior a 40 %, salvo se no universo eleitoral existir uma percentagem de pessoas do sexo menos representado inferior a 20 %.
+
+6 - Não são elegíveis para os órgãos da Ordem:
+
+a) Os membros que exerçam quaisquer funções dirigentes na função pública;
+
+b) Os membros que integrem os órgãos sociais das associações sindicais ou patronais do setor;
+
+c) Os dirigentes superiores em estabelecimentos de ensino superior público e privado de psicologia ou área equiparada.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 72/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/72-2023-229915928), em vigor a partir de 2024-03-01.
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

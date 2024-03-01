@@ -14,7 +14,7 @@ c) Disponibilizar formação regular ao estagiário;
 
 d) Apreciar e ratificar o registo de horas do estagiário, nos termos previstos no regulamento de estágios;
 
-e) Dar parecer quanto ao requerimento de prorrogação ou de suspensão do período de estágio, apresentado pelo psicólogo estagiário;
+e) Dar parecer quanto ao requerimento de suspensão do período de estágio, apresentado pelo estagiário;
 
 f) Apreciar o relatório final do estagiário, fazendo-o acompanhar de parecer fundamentado que conclua pela aptidão ou inaptidão do estagiário para o exercício das suas funções profissionais, e remetê-lo à direção;
 
@@ -29,5 +29,7 @@ a) Receber, por parte da Ordem, formação necessária para o exercício da fun�
 b) Ver reconhecido pela Ordem, em termos de experiência profissional, o desempenho da função de orientador de estágios profissionais.
 
 5 - Um orientador não pode orientar anualmente mais do que cinco estágios profissionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 72/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/72-2023-229915928), em vigor a partir de 2024-03-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

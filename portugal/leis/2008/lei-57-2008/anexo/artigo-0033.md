@@ -6,7 +6,7 @@ a) Decidir sobre a aceitação de inscrições ou mandar cancelá-las, a pedido 
 
 b) Elaborar e manter atualizado o registo de todos os membros;
 
-c) Dar execução às deliberações da assembleia de representantes;
+c) Dar execução às deliberações da assembleia de representantes e do conselho de supervisão;
 
 d) Elaborar e propor à assembleia de representantes a aprovação de regulamentos;
 
@@ -23,5 +23,7 @@ i) Elaborar e apresentar à assembleia de representantes o plano e o relatório 
 j) Contratar o revisor oficial de contas que integra o conselho fiscal, sob proposta dos membros deste;
 
 k) Aprovar o respetivo regimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 72/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/72-2023-229915928), em vigor a partir de 2024-03-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

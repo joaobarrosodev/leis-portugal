@@ -1,6 +1,6 @@
 ###### Artigo 56.º — Direitos e deveres do membro estagiário
 
-1 - Constituem deveres do membro estagiário, em território nacional e fora dele, designadamente:
+1 - Constituem deveres do membro estagiário, designadamente:
 
 a) Respeitar os princípios definidos no presente Estatuto, no código deontológico e nos demais regulamentos aprovados pelos órgãos da Ordem;
 
@@ -18,7 +18,7 @@ g) Colaborar com diligência, empenho e competência em todas as atividades, tra
 
 h) Elaborar e apresentar um relatório de estágio;
 
-i) Pagar atempadamente as quotas ou suportar os encargos a que possa estar obrigado.
+i) Pagar atempadamente as taxas ou suportar os encargos a que possa estar obrigado.
 
 2 - Constituem direitos do estagiário, designadamente:
 
@@ -34,6 +34,10 @@ e) Receber, em média, uma hora de orientação por semana;
 
 f) Participar nos cursos de formação de estagiários organizados pela Ordem;
 
-g) Inscrever-se na Ordem como membro efetivo após a conclusão do estágio profissional, nos termos do regulamento de estágio.
+g) Inscrever-se na Ordem como membro efetivo após a conclusão do estágio profissional, nos termos do regulamento de estágio;
+
+h) Receber remuneração, nos termos do n.º 12 do artigo anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 72/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/72-2023-229915928), em vigor a partir de 2024-03-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

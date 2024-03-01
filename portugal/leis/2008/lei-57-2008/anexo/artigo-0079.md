@@ -20,6 +20,8 @@ g) Outras receitas de bens próprios ou de demais prestações de serviços.
 
 3 - As taxas pelos serviços prestados devem ser fixadas de acordo com critérios de proporcionalidade.
 
-4 - As deliberações sobre a fixação das quotas e das taxas são aprovadas pela assembleia representativa, por maioria absoluta, sob proposta da direção.
+4 - As deliberações sobre a fixação das quotas e das taxas são aprovadas pela assembleia de representantes, por maioria absoluta, sob proposta da direção, sem prejuízo das competências do conselho de supervisão.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 72/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/72-2023-229915928), em vigor a partir de 2024-03-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.
