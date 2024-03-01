@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-11-05 | Lei n.º 66/2020 |
 | 2022-12-24 | Lei n.º 24-A/2022 |
 | 2024-01-01 | Lei n.º 82/2023 |
+| 2024-03-01 | Decreto-Lei n.º 10/2024 |
