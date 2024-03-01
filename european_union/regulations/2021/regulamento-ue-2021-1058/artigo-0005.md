@@ -28,11 +28,17 @@ a) Quando envolvam a cooperação com PME em atividades de investigação e inov
 
 b) Quando apoiem principalmente medidas de eficiência energética e energias renováveis ao abrigo do artigo 3.º, n.º 1, primeiro parágrafo, alínea b), subalíneas i) e ii);
 
-c) Caso incidam sobre pequenas empresas de média capitalização e empresas de média capitalização, na aceção do artigo 2.º, pontos 6 e 7, do Regulamento (UE) 2015/1017 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/d5e6d010-8913-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#E0001)), através de instrumentos financeiros; ou
+c) Caso incidam sobre pequenas empresas de média capitalização e empresas de média capitalização, na aceção do artigo 2.º, pontos 6 e 7, do Regulamento (UE) 2015/1017 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/9871182b-eb7a-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0003)), através de instrumentos financeiros; ou
 
-d) Caso incidam sobre pequenas empresas de média capitalização no âmbito de atividades de investigação e inovação apoiadas ao abrigo do artigo 3.º, n.º 1, primeiro parágrafo, alínea a), subalínea i).
+d) Caso incidam sobre pequenas empresas de média capitalização no âmbito de atividades de investigação e inovação apoiadas ao abrigo do artigo 3.º, n.º 1, primeiro parágrafo, alínea a), subalínea i);
+
+e) Quando contribuam para o objetivo específico no âmbito do objetivo estratégico 1 estabelecido no artigo 3.º, n.º 1, alínea a), subalínea vi), ou para o objetivo específico no âmbito do objetivo estratégico 2 estabelecido no artigo 3.º, n.º 1, alínea b), subalínea ix), em regiões menos desenvolvidas e em transição, bem como em regiões mais desenvolvidas em Estados-Membros cujo PIB médio per capita seja inferior à média da UE-27 medido em poder de compra padrão e calculado com base nos valores da União para o período 2015-2017, continuando a centrar a atenção nas PME.
+
+A alínea e) é aplicável aos programas Interreg quando a cobertura geográfica do programa dentro da União consista exclusivamente em categoria de regiões estabelecidas nessa alínea.
 
 3. A fim de contribuir para o objetivo específico no âmbito do objetivo estratégico 1 estabelecido no artigo 3.º, n.º 1, primeiro parágrafo, alínea a), subalínea iv), o FEDER apoia igualmente as atividades de formação, aprendizagem ao longo da vida, requalificação e educação.
+
+3-A. A fim de contribuir para os objetivos específicos no âmbito do objetivo estratégico 1 estabelecido no artigo 3.º, n.º 1, alínea a), subalínea vi), e no âmbito do objetivo estratégico 2 estabelecido na alínea b), subalínea ix), desse parágrafo, o FEDER apoia igualmente as atividades de formação, aprendizagem ao longo da vida, requalificação e educação.
 
 4. A fim de contribuir para o objetivo específico no âmbito do objetivo estratégico 2 estabelecido no artigo 3.º, n.º 1, primeiro parágrafo, alínea b), subalínea iv), e para o objetivo específico no âmbito do objetivo estratégico 4 estabelecido na alínea d), subalínea iv), do mesmo parágrafo, o FEDER apoia ainda a aquisição dos bens necessários para reforçar a resiliência dos sistemas de saúde e a resiliência a catástrofes.
 
