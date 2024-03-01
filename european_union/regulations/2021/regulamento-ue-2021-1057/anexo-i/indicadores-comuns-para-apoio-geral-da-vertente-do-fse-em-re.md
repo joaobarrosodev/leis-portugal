@@ -1,6 +1,6 @@
 ### INDICADORES COMUNS PARA APOIO GERAL DA VERTENTE DO FSE+ EM REGIME DE GESTÃO PARTILHADA
 
-Todos os dados pessoais devem ser repartidos por género (feminino, masculino, pessoas não binárias ([^2^](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0002))).
+Todos os dados pessoais devem ser repartidos por género (feminino, masculino, pessoas não binárias ([^3^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0003))).
 
 No caso de certos resultados não serem possíveis, os dados relativos a esses resultados não têm de ser recolhidos nem comunicados.
 
@@ -10,41 +10,41 @@ Se for caso disso, os indicadores comuns de realizações podem ser comunicados 
 
 1.1 São indicadores comuns de realizações relativos aos participantes:
 
-— Desempregados, incluindo desempregados de longa duração ([^*1^](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003)),
+— Desempregados, incluindo desempregados de longa duração ([^*1^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004)),
 
-— Desempregados de longa duração [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003),
+— Desempregados de longa duração [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004),
 
-— Inativos [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003),
+— Inativos [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004),
 
-— Pessoas com emprego, incluindo trabalhadores por conta própria [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003),
+— Pessoas com emprego, incluindo trabalhadores por conta própria [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004),
 
-— Número de menores de 18 anos [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003),
+— Número de menores de 18 anos [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004),
 
-— Jovens entre os 18 e os 29 anos [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003),
+— Jovens entre os 18 e os 29 anos [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004),
 
-— Número de participantes com 55 ou mais anos [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003),
+— Número de participantes com 55 ou mais anos [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004),
 
-— Pessoas com o ensino básico ou menos (CITE 0 a 2) [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003),
+— Pessoas com o ensino básico ou menos (CITE 0 a 2) [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004),
 
-— Pessoas com o ensino secundário (CITE 3) ou o ensino pós-secundário (CITE 4) [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003),
+— Pessoas com o ensino secundário (CITE 3) ou o ensino pós-secundário (CITE 4) [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004),
 
-— Pessoas com ensino superior (CITE 5 a 8) [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003),
+— Pessoas com ensino superior (CITE 5 a 8) [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004),
 
-— Número total de participantes ([^3^](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0004)).
+— Número total de participantes ([^4^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0005)).
 
 1.2 Outros indicadores comuns de realizações relativos a participantes são:
 
-— Participantes com deficiência ([^*2^](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0005)),
+— Participantes com deficiência ([^*2^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0006)),
 
-— Nacionais de países terceiros [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003),
+— Nacionais de países terceiros [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004),
 
-— Participantes de origem estrangeira [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003),
+— Participantes de origem estrangeira [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004),
 
-— Pessoas pertencentes a minorias (incluindo comunidades marginalizadas, como os ciganos) [(*2)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0005),
+— Pessoas pertencentes a minorias (incluindo comunidades marginalizadas, como os ciganos) [(*2)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0006),
 
-— Pessoas sem abrigo ou afetadas por exclusão habitacional [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003),
+— Pessoas sem abrigo ou afetadas por exclusão habitacional [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004),
 
-— Participantes de zonas rurais [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003) ([^4^](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0006)).
+— Participantes de zonas rurais [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004) ([^5^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0007)).
 
 2. Indicadores comuns de realizações relativos a entidades
 
@@ -54,16 +54,16 @@ Se for caso disso, os indicadores comuns de realizações podem ser comunicados 
 
 3) Indicadores comuns de resultados imediatos relativos aos participantes
 
-— Participantes que procuram emprego uma vez terminada a participação [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003),
+— Participantes que procuram emprego uma vez terminada a participação [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004),
 
-— Participantes que prosseguem estudos ou ações de formação uma vez terminada a participação [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003),
+— Participantes que prosseguem estudos ou ações de formação uma vez terminada a participação [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004),
 
-— Participantes que obtêm uma qualificação uma vez terminada a participação [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003),
+— Participantes que obtêm uma qualificação uma vez terminada a participação [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004),
 
-— Participantes com emprego, incluindo uma atividade por conta própria, uma vez terminada a participação [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003).
+— Participantes com emprego, incluindo uma atividade por conta própria, uma vez terminada a participação [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004).
 
 4. Indicadores comuns de resultados a longo prazo relativos aos participantes
 
-— Participantes com emprego, incluindo uma atividade por conta própria, seis meses depois de terminada a participação [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003),
+— Participantes com emprego, incluindo uma atividade por conta própria, seis meses depois de terminada a participação [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004),
 
-— Participantes com uma melhor situação laboral seis meses depois de terminada a participação [(*1)](http://publications.europa.eu/resource/cellar/744a3abe-6275-11ec-a033-01aa75ed71a1.0017.02/DOC_1#E0003).
+— Participantes com uma melhor situação laboral seis meses depois de terminada a participação [(*1)](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004).
