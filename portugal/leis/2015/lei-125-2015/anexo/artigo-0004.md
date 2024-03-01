@@ -8,7 +8,7 @@ b) A representação e a defesa dos interesses gerais da profissão, da sua fun�
 
 c) A contribuição, em geral, para a melhoria e para o progresso nos domínios científico, técnico e profissional do exercício da medicina veterinária;
 
-d) A regulação do acesso e do exercício da profissão de médico veterinário em território nacional;
+d) A regulação do acesso à profissão pelo reconhecimento de qualificações profissionais e a regulação do acesso e do exercício da profissão em matéria deontológica;
 
 e) A concessão, em exclusivo, dos títulos profissionais da profissão de médico veterinário;
 
@@ -16,7 +16,7 @@ f) A concessão de títulos de especialização profissional no âmbito do exerc
 
 g) A atribuição de prémios ou títulos honoríficos;
 
-h) A elaboração e a atualização do registo profissional;
+h) A elaboração e a atualização do registo dos seus membros que, sem prejuízo do Regulamento Geral sobre a Proteção de Dados (RGPD), aprovado pelo Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, deve ser público;
 
 i) O exercício do poder disciplinar;
 
@@ -24,12 +24,16 @@ j) A prestação de serviços aos seus membros, no que respeita ao exercício pr
 
 k) A colaboração com as demais entidades da Administração Pública na prossecução de fins de interesse público relacionados com a profissão de médico veterinário;
 
-l) A participação na elaboração da legislação que diga respeito ao acesso e ao exercício à profissão de médico veterinário;
+l) A participação na elaboração da legislação que diga respeito ao acesso e ao exercício da profissão, mediante pedido dos órgãos com competência legislativa;
 
 m) A participação nos processos oficiais de acreditação e na avaliação dos cursos que dão acesso à profissão de médico veterinário;
 
-n) O reconhecimento de qualificações profissionais obtidas noutro Estado membro da União Europeia, do Espaço Económico Europeu ou, sem prejuízo do disposto em convenção internacional, da Comunidade dos Países de Língua Portuguesa, para o acesso e o exercício da atividade de medicina veterinária em território nacional;
+n) O reconhecimento de qualificações profissionais obtidas fora de Portugal, nos termos da lei, do direito da União Europeia ou de convenção internacional, cujos processos, sem prejuízo do RGPD, devem ser públicos;
 
-o) Quaisquer outras que lhe sejam cometidas por lei.
+o) A garantia de que o exercício da profissão observa o princípio da livre concorrência, bem como as regras de defesa da concorrência e de proteção contra a concorrência desleal;
+
+p) Quaisquer outras que lhe sejam cometidas por lei.
 
 2 - A Ordem está impedida de exercer ou de participar em atividades de natureza sindical, ou que se relacionem com a regulação das relações económicas ou profissionais dos seus membros.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/77-2023-808125334), em vigor a partir de 2024-03-01

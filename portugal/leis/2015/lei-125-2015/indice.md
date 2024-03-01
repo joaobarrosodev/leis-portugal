@@ -14,7 +14,19 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 2.º)](anexo-i/anexo.md)
+
+[Anexo II — Republicação do Decreto-Lei n.º 368/91, de 4 de outubro](anexo-ii/anexo.md)
+
+[Artigo 1.º](anexo-ii/artigo-0001.md)
+
+[Artigo 2.º](anexo-ii/artigo-0002.md)
+
+[Artigo 3.º](anexo-ii/artigo-0003.md)
+
+## Anexo — ESTATUTO DA ORDEM DOS MÉDICOS VETERINÁRIOS
 
 ### Capítulo I — Disposições gerais
 
@@ -68,9 +80,13 @@
 
 [Artigo 21.º — Órgãos da Ordem](anexo/artigo-0021.md)
 
-[Artigo 22.º — Elegibilidade](anexo/artigo-0022.md)
+[Artigo 22.º — Elegibilidade e incompatibilidades](anexo/artigo-0022.md)
+
+[Artigo 22.º-A — Remuneração dos órgãos sociais](anexo/artigo-0022-a.md)
 
 [Artigo 23.º — Duração dos mandatos](anexo/artigo-0023.md)
+
+[Artigo 23.º-A — Cessação do mandato dos membros dos órgãos sociais](anexo/artigo-0023-a.md)
 
 [Artigo 24.º — Apresentação de candidaturas](anexo/artigo-0024.md)
 
@@ -130,7 +146,7 @@
 
 [Artigo 47.º — Definição](anexo/artigo-0047.md)
 
-[Artigo 48.º — Competência](anexo/artigo-0048.md)
+[Artigo 48.º — Competências e obrigações](anexo/artigo-0048.md)
 
 #### Secção VII — Do conselho fiscal
 
@@ -156,11 +172,27 @@
 
 [Artigo 57.º — Reuniões](anexo/artigo-0057.md)
 
+#### Secção X — Conselho de supervisão
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 77/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/77-2023-808125334), em vigor a partir de 2024-03-01
+
+[Artigo 57.º-A — Colégios de especialidade](anexo/artigo-0057-a.md)
+
+[Artigo 57.º-B — Conselho de supervisão](anexo/artigo-0057-b.md)
+
+[Artigo 57.º-C — Competências do conselho de supervisão](anexo/artigo-0057-c.md)
+
+#### Secção XI — Provedor dos destinatários dos serviços
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 77/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/77-2023-808125334), em vigor a partir de 2024-03-01
+
+[Artigo 57.º-D — Provedor dos destinatários dos serviços](anexo/artigo-0057-d.md)
+
 ### Capítulo V — Exercício da medicina veterinária
 
-[Artigo 58.º — Medicina veterinária](anexo/artigo-0058.md)
+[Artigo 58.º — Atos da profissão de médico veterinário](anexo/artigo-0058.md)
 
-[Artigo 59.º — Exercício da profissão](anexo/artigo-0059.md)
+[Artigo 59.º — Título profissional e exercício da profissão](anexo/artigo-0059.md)
 
 [Artigo 60.º — Modos de exercício da profissão](anexo/artigo-0060.md)
 
@@ -169,6 +201,8 @@
 [Artigo 62.º — Profissionais da União Europeia e do Espaço Económico Europeu - Livre prestação de serviços](anexo/artigo-0062.md)
 
 [Artigo 63.º — Sociedades de profissionais](anexo/artigo-0063.md)
+
+[Artigo 63.º-A — Organizações associativas de profissionais de outros Estados-Membros](anexo/artigo-0063-a.md)
 
 [Artigo 64.º — Incompatibilidades](anexo/artigo-0064.md)
 
@@ -190,7 +224,7 @@
 
 [Artigo 71.º — Responsabilidade disciplinar dos profissionais em regime de livre prestação de serviços](anexo/artigo-0071.md)
 
-[Artigo 72.º — Responsabilidade disciplinar das sociedades profissionais](anexo/artigo-0072.md)
+[Artigo 72.º — Responsabilidade disciplinar das sociedades de profissionais e multidisciplinares](anexo/artigo-0072.md)
 
 [Artigo 73.º — Prescrição do procedimento disciplinar](anexo/artigo-0073.md)
 

@@ -12,34 +12,38 @@ d) Executar as deliberações da assembleia geral;
 
 e) Elaborar e submeter à aprovação da assembleia geral o plano de atividades, o orçamento, o relatório e as contas anuais;
 
-f) Deliberar sobre os pedidos de inscrição na Ordem e emitir as respetivas cédulas profissionais;
+f) Propor à assembleia geral a criação de novas especialidades e colégios de especialidades e, consultado o respetivo colégio de especialidade, propor a sua extinção;
 
-g) Cobrar as receitas da Ordem e autorizar as despesas;
+g)Deliberar sobre os pedidos de inscrição na Ordem e emitir as respetivas cédulas profissionais;
 
-h) Desenvolver as relações da Ordem com instituições nacionais ou estrangeiras da mesma natureza;
+h) Cobrar as receitas da Ordem e autorizar as despesas;
 
-i) Propor à assembleia geral o valor das quotas, taxas e outros encargos a pagar pelos membros da Ordem;
+i) Desenvolver as relações da Ordem com instituições nacionais ou estrangeiras da mesma natureza;
 
-j) Elaborar e manter atualizado o ficheiro dos membros da Ordem;
+j) Propor à assembleia geral ou ao conselho de supervisão, consoante o caso, o valor das quotas, taxas e outros encargos a pagar pelos membros da Ordem;
 
-k) Administrar o património da Ordem;
+k)Elaborar e manter atualizado o ficheiro dos membros da Ordem;
 
-l) Aprovar, após audição dos conselhos regionais e parecer do conselho profissional e deontológico, os regulamentos necessários à execução do presente Estatuto e à prossecução das atribuições da Ordem;
+l) Administrar o património da Ordem;
 
-m) Elaborar e aprovar o seu regimento;
+m) Aprovar, após audição dos conselhos regionais e parecer do conselho profissional e deontológico, os regulamentos necessários à execução do presente Estatuto e à prossecução das atribuições da Ordem;
 
-n) Organizar e fazer publicar uma revista de especialidade e um boletim periódico, como órgão informativo da Ordem;
+n) Elaborar e aprovar o seu regimento;
 
-o) Exercer as competências em matéria de cooperação e de reconhecimento das qualificações profissionais;
+o) Organizar e fazer publicar uma revista de especialidade e um boletim periódico, como órgão informativo da Ordem;
 
-p) Fixar a sede das delegações regionais, ouvidos os respetivos órgãos regionais;
+p) Exercer as competências em matéria de cooperação e de reconhecimento das qualificações profissionais;
 
-q) Fixar a percentagem do montante das quotas a atribuir às delegações regionais, ouvidos os respetivos órgãos regionais;
+q) Fixar a sede das delegações regionais, ouvidos os respetivos órgãos regionais;
 
-r) Elaborar e aprovar o seu regimento;
+r) Fixar a percentagem do montante das quotas a atribuir às delegações regionais, ouvidos os respetivos órgãos regionais;
 
-s) Exercer as demais competências que a lei ou os regulamentos lhe atribuam.
+s) Elaborar e aprovar o seu regimento;
 
-2 - Salvo quanto às matérias previstas nas alíneas b), c), e), f), i), l), m), o), p) e r) do número anterior, o conselho diretivo pode delegar em qualquer dos seus membros as suas competências.
+t) Exercer as demais competências que a lei ou os regulamentos lhe atribuam.
+
+2 - Salvo quanto às matérias previstas nas alíneas b), c), e), g), j), m), n), p), q) e s) do número anterior, o conselho diretivo pode delegar em qualquer dos seus membros as suas competências.
 
 3 - Dos atos praticados no exercício da competência delegada, nos termos do número anterior, cabe recurso para o conselho diretivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/77-2023-808125334), em vigor a partir de 2024-03-01

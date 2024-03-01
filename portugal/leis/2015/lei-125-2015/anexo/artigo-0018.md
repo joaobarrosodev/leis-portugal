@@ -20,7 +20,7 @@ h) Abster-se de executar ou de participar em experiências científicas sem util
 
 i) Executar as suas tarefas com competência e zelo, não abandonando, sem justificação, tarefas ou cargos que aceite desempenhar;
 
-j) Abster-se da prática de atos de publicidade da sua atividade que não assentem em informação objetiva e verdadeira ou que violem quaisquer deveres deontológicos ou as normas legais sobre publicidade e concorrência;
+j) (Revogada.)
 
 k) Guardar segredo profissional.
 
@@ -33,3 +33,5 @@ a) A lei o determine ou o interessado o autorize;
 b) A defesa da dignidade, dos direitos e interesses legítimos do médico veterinário ou do cliente o imponha, desde que tal seja reconhecido pelo conselho profissional e deontológico;
 
 c) Estando em causa factos cujo conhecimento adveio da titularidade de cargo na Ordem, tal seja reconhecido pelo respetivo órgão ou, sendo este singular, pelo conselho profissional e deontológico.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 77/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/77-2023-808125334), em vigor a partir de 2024-03-01

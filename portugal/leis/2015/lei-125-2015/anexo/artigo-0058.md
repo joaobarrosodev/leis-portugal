@@ -1,21 +1,33 @@
-###### Artigo 58.º — Medicina veterinária
+###### Artigo 58.º — Atos da profissão de médico veterinário
 
-A medicina veterinária consiste na atividade cujo correto e eficaz desempenho depende de o seu autor reunir os requisitos previstos na lei e traduz-se nas ações que visam o bem-estar e a saúde animal, a higiene pública veterinária, a inspeção de produtos de origem animal e a melhoria zootécnica da produção de espécies animais, nomeadamente:
+1 - São atos próprios do médico veterinário os que correspondam ao exercício em exclusivo das seguintes atividades reservadas:
 
-a) Ações no âmbito da saúde animal, designadamente, na prevenção e na erradicação de zoonoses;
+a) Prevenção e erradicação de zoonoses;
 
 b) Assistência clínica a animais;
 
-c) Inspeção higio-sanitária de animais e seus produtos;
+c) Inspeção higiossanitária de animais;
 
-d) Assistência zootécnica à criação de animais;
+d) Ações no âmbito da higiene pública veterinária;
 
-e) Assistência tecnológica a indústrias de produtos animais;
+e) Peritagem em assuntos que estejam intimamente ligados com a atividade veterinária;
 
-f) Ações no âmbito da higiene pública veterinária, nomeadamente no campo dos alimentos;
+f) Formulação de pareceres técnicos sobre assuntos do âmbito das disciplinas científicas universitárias propedêuticas ou clínicas veterinárias realizadas pelo veterinário;
 
-g) Peritagem em assuntos que estejam intimamente ligados com a atividade veterinária;
+2 - O disposto no número anterior não prejudica o exercício dos atos nele previstos por pessoas não inscritas na Ordem, desde que legalmente autorizadas para o efeito.
 
-h) Formulação de pareceres técnicos sobre assuntos do âmbito das disciplinas científicas universitárias propedêuticas ou clínicas veterinárias realizadas pelo veterinário;
+3 - Os médicos veterinários têm competência para, com vista ao bem-estar e saúde animal, higiene pública veterinária, inspeção de produtos de origem animal e melhoria zootécnica da produção de espécies animais, exercer as seguintes atividades:
 
-i) Quaisquer outras ações que, atentas as circunstâncias, devam ser realizadas por pessoas com a formação científica, técnica e profissional especializada no âmbito das ciências veterinárias.
+a) Ações no âmbito da saúde animal em geral;
+
+b) Inspeção higiossanitária de produtos animais;
+
+c) Assistência zootécnica à criação de animais;
+
+d) Assistência tecnológica a indústrias de produtos animais;
+
+e) Utilização da telemedicina, a regular em regulamento próprio.
+
+4 - Os atos referidos no número anterior não são atos expressamente reservados pela lei aos médicos veterinários para efeitos do artigo 30.º da Lei n.º 2/2013, de 10 de janeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/77-2023-808125334), em vigor a partir de 2024-03-01

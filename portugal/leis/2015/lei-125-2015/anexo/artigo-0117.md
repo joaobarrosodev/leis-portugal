@@ -24,10 +24,12 @@ iii) A situação de suspensão ou interdição temporária do exercício da ati
 
 iv) A informação relativa às sociedades de profissionais ou outras formas de organização associativa de profissionais para que prestem serviços no Estado membro de origem, caso aqui prestem serviços nessa qualidade;
 
-e) Registo atualizado de sociedades de médicos veterinários e de outras formas de organização associativa inscritas que contemple, nomeadamente, a designação, a sede, o número de inscrição e o número de identificação fiscal ou equivalente;
+e) (Revogada.)
 
 f) Registo atualizado dos demais prestadores de serviços profissionais referidos na parte final do n.º 2 do artigo 24.º da Lei n.º 2/2013, de 10 de janeiro, caso exista a obrigação de registo, que contemple o respetivo nome ou designação e o seu domicílio, sede ou estabelecimento principal;
 
 g) Procedimento de apresentação de queixa ou reclamações pelos destinatários relativamente aos serviços prestados pelo profissional no âmbito da sua atividade;
 
 h) Ofertas de emprego na Ordem.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 77/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/77-2023-808125334), em vigor a partir de 2024-03-01

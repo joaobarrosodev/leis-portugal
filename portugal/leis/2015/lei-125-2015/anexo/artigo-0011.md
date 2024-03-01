@@ -10,4 +10,8 @@ c) Titular de grau académico superior estrangeiro em medicina veterinária a qu
 
 d) Profissional nacional de Estado membro da União Europeia ou do Espaço Económico Europeu cujas qualificações profissionais tenham sido obtidas fora de Portugal, nos termos do artigo 61.º
 
-2 - A inscrição de nacionais de Estados terceiros depende igualmente da demonstração de tratamento recíproco.
+2 - (Revogado.)
+
+3 - Em casos excecionais, e por despacho do membro do Governo responsável pela área da agricultura, pode ser atribuído de forma transitória o título profissional de médico veterinário a médicos veterinários cuja formação tenha sido obtida num Estado terceiro, desde que reconhecida por um Estado-Membro da União Europeia.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/77-2023-808125334), em vigor a partir de 2024-03-01

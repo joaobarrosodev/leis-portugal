@@ -14,4 +14,8 @@ e) Emitir os pareceres que lhe sejam solicitados pelos outros órgãos da Ordem;
 
 f) Elaborar e aprovar o seu regimento;
 
-g) Exercer as demais competências que lhe sejam atribuídas por lei, pelo presente Estatuto e pelos seus regulamentos.
+g) Elaborar um relatório anual de atividades a submeter à apreciação do conselho de supervisão;
+
+h) Exercer as demais competências que lhe sejam atribuídas por lei, pelo presente Estatuto e pelos seus regulamentos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2023 - Diário da República n.º 244/2023, Série I de 2023-12-20](https://diariodarepublica.pt/dr/detalhe/lei/77-2023-808125334), em vigor a partir de 2024-03-01
