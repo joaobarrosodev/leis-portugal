@@ -12,4 +12,6 @@
 
 6 - Não é considerada violação do sigilo profissional a divulgação, para fins académicos, científicos e profissionais, de informação referida no n.º 1, desde que o doente não seja identificado ou identificável.
 
-7 - Não podem fazer prova em juízo, ou fora dele, as declarações prestadas pelo médico dentista com violação do sigilo profissional, ressalvadas as situações legitimas quando justificadas face às normas e princípios aplicáveis da lei penal e civil, mormente, quanto aos motivos de descoberta e defesa da verdade ou da defesa da sua dignidade e honra, vertidos no n.º 3 do artigo 135.º do Código de Processo Penal e no n.º 3 do artigo 417.º do Código de Processo Civil, com as necessárias adaptações.
+7 - Não podem fazer prova em juízo, ou fora dele, as declarações prestadas pelo médico dentista em violação do sigilo profissional, ressalvadas as situações legítimas e justificadas face às normas e princípios aplicáveis da lei penal e civil, mormente, quanto aos motivos de descoberta e defesa da verdade ou da defesa da sua dignidade e honra.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01

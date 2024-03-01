@@ -6,9 +6,9 @@
 
 3 - Na atuação da profissão devem ser atendidos prioritariamente os interesses e direitos do doente no respetivo tratamento, assegurando-lhe sempre a prestação dos melhores cuidados de saúde oral ao alcance do prestador, agindo com correção e delicadeza, sem prejuízo da consideração que for devida a outros interesses legítimos resultantes das relações profissionais com colegas, organizações ou empresas.
 
-4 - A multiplicidade de direitos e deveres do médico dentista e dos prestadores da medicina dentária inscritos na OMD, impõem-lhes uma independência absoluta, isenta de qualquer pressão, quer resultante de interesses próprios, quer resultante de influências exteriores.
+4 - A multiplicidade de direitos e deveres do médico dentista impõe-lhe uma independência absoluta, isenta de qualquer pressão, quer resultante de interesses próprios, quer resultante de influências exteriores.
 
-5 - O médico dentista deve assegurar as melhores condições possíveis para a prestação dos atos médico-dentários, de molde a melhor satisfazer todas as necessidades clínicas do doente.
+5 - O médico dentista deve assegurar as melhores condições possíveis para o exercício dos atos de medicina dentária, de molde a melhor satisfazer todas as necessidades clínicas do doente.
 
 6 - O médico dentista tem o direito à liberdade de fazer juízos clínicos e éticos, e à liberdade de diagnóstico e terapêutica, agindo, sempre, de forma independente.
 
@@ -18,4 +18,6 @@
 
 9 - A solidariedade profissional é um dever fundamental dos médicos dentistas nas relações entre si, devendo proceder com a maior correção e urbanidade, mantendo relações de confiança e cooperação, em benefício dos próprios doentes.
 
-10 - À realização pelo prestador do ato médico dentário corresponde uma contraprestação pecuniária do destinatário dos serviços, sem prejuízo da legislação aplicável ao regime de voluntariado e de ação social.
+10 - À realização pelo prestador de atos de medicina dentária corresponde uma contraprestação pecuniária do destinatário dos serviços, sem prejuízo da legislação aplicável ao regime de voluntariado e de ação social.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01

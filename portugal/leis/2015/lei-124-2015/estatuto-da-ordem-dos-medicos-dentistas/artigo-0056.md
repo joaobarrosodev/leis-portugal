@@ -1,4 +1,4 @@
-###### Artigo 56.º — Competências
+###### Artigo 56.º — Competências e obrigações
 
 1 - Compete ao bastonário:
 
@@ -16,7 +16,7 @@ f) Requerer a renúncia ao cargo ou a suspensão temporária de funções;
 
 g) Determinar a sua substituição pelo vice-presidente do conselho diretivo sempre que aplicável estatutariamente;
 
-h) Nomear a assessoria jurídica do conselho deontológico e de disciplina;
+h) Nomear a assessoria jurídica dos órgãos;
 
 i) Convocar a assembleia geral nos termos do presente Estatuto;
 
@@ -24,4 +24,10 @@ j) Propor a data para as eleições nos termos do presente Estatuto;
 
 k) Aceitar legados ou doações feitas à OMD.
 
+l) Designar o provedor dos destinatários dos serviços, sob proposta do conselho de supervisão.
+
 2 - O bastonário pode delegar alguma ou algumas das suas competências em qualquer dos membros do conselho diretivo.
+
+3 - O bastonário está sujeito ao cumprimento das obrigações declarativas previstas na Lei n.º 52/2019, de 31 de julho, que aprova o regime do exercício de funções por titulares de cargos políticos e altos cargos públicos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01

@@ -14,6 +14,12 @@ e) O conselho fiscal;
 
 f) O conselho deontológico e de disciplina;
 
+g) O conselho de supervisão;
+
+h) O provedor dos destinatários dos serviços;
+
+i) Os colégios de especialidade, quando existam.
+
 2 - A assembleia geral constituída por todos os médicos dentistas com inscrição em vigor, é o órgão máximo da OMD quando convocado o seu funcionamento pelo período de tempo necessário ao exercício das funções especiais previstas no presente Estatuto.
 
 3 - O conselho geral é o órgão máximo permanente da OMD.
@@ -24,8 +30,14 @@ a) O bastonário;
 
 b) O presidente da mesa do conselho geral;
 
-c) O presidente do conselho deontológico e de disciplina;
+c) O presidente do conselho de supervisão;
 
-d) O presidente do conselho fiscal;
+d) O presidente do conselho deontológico e de disciplina;
 
-e) Os demais membros dos órgãos colegiais.
+e) O presidente do conselho fiscal;
+
+f) Os demais membros dos órgãos colegiais.
+
+g) O provedor dos destinatários dos serviços.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01

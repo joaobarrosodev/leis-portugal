@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — ESTATUTO DA ORDEM DOS MÉDICOS DENTISTAS](anexo-i/anexo.md)
 
 ### Capítulo I — Natureza, regime jurídico, âmbito e atribuições
@@ -87,6 +89,8 @@
 [Artigo 25.º-A — Condições de exercício dos membros dos órgãos da Ordem dos Médicos Dentistas](anexo-i/artigo-0025-a.md)
 
 [Artigo 26.º — Elegibilidade](anexo-i/artigo-0026.md)
+
+[Artigo 26.º-A — Incompatibilidades para o exercício de funções](anexo-i/artigo-0026-a.md)
 
 [Artigo 27.º — Eleição e mandato](anexo-i/artigo-0027.md)
 
@@ -312,6 +316,18 @@
 
 [Anexo II — Republicação da Lei n.º 110/91, de 29 de agosto](anexo-ii/anexo.md)
 
+[Artigo 1.º](anexo-ii/artigo-0001.md)
+
+[Artigo 2.º](anexo-ii/artigo-0002.md)
+
+[Artigo 3.º](anexo-ii/artigo-0003.md)
+
+[Artigo 4.º](anexo-ii/artigo-0004.md)
+
+[Artigo 5.º](anexo-ii/artigo-0005.md)
+
+## ESTATUTO DA ORDEM DOS MÉDICOS DENTISTAS
+
 ### Capítulo I — Natureza, regime jurídico, âmbito e atribuições
 
 [Artigo 1.º — Natureza e denominação](estatuto-da-ordem-dos-medicos-dentistas/artigo-0001.md)
@@ -330,13 +346,17 @@
 
 [Artigo 8.º — Definições](estatuto-da-ordem-dos-medicos-dentistas/artigo-0008.md)
 
-[Artigo 9.º — Fins e atribuições](estatuto-da-ordem-dos-medicos-dentistas/artigo-0009.md)
+[Artigo 8.º-A — Atos da profissão de médico dentista](estatuto-da-ordem-dos-medicos-dentistas/artigo-0008-a.md)
+
+[Artigo 9.º — Atribuições](estatuto-da-ordem-dos-medicos-dentistas/artigo-0009.md)
 
 ### Capítulo II — Acesso e exercício da profissão
 
 #### Secção I — Acesso e exercício da profissão
 
-[Artigo 10.º — Inscrição](estatuto-da-ordem-dos-medicos-dentistas/artigo-0010.md)
+[Artigo 10.º — Inscrição e exercício da profissão](estatuto-da-ordem-dos-medicos-dentistas/artigo-0010.md)
+
+[Artigo 10.º-A — Capacidade para o exercício da profissão de médico dentista](estatuto-da-ordem-dos-medicos-dentistas/artigo-0010-a.md)
 
 #### Secção II — Profissionais da União Europeia e do Espaço Económico Europeu
 
@@ -356,6 +376,8 @@
 
 [Artigo 16.º — Sociedades de profissionais](estatuto-da-ordem-dos-medicos-dentistas/artigo-0016.md)
 
+[Artigo 16.º-A — Sociedades profissionais ou multidisciplinares](estatuto-da-ordem-dos-medicos-dentistas/artigo-0016-a.md)
+
 [Artigo 17.º — Organizações associativas de profissionais de outros Estados membros](estatuto-da-ordem-dos-medicos-dentistas/artigo-0017.md)
 
 [Artigo 18.º — Outros prestadores](estatuto-da-ordem-dos-medicos-dentistas/artigo-0018.md)
@@ -370,7 +392,7 @@
 
 [Artigo 22.º — Deveres nas comunicações e notificações](estatuto-da-ordem-dos-medicos-dentistas/artigo-0022.md)
 
-[Artigo 23.º — Direitos do médico dentista com a Ordem dos Médicos Dentistas](estatuto-da-ordem-dos-medicos-dentistas/artigo-0023.md)
+[Artigo 23.º — Direitos do médico dentista](estatuto-da-ordem-dos-medicos-dentistas/artigo-0023.md)
 
 [Artigo 24.º — Medalha de ouro](estatuto-da-ordem-dos-medicos-dentistas/artigo-0024.md)
 
@@ -392,7 +414,7 @@
 
 [Artigo 30.º — Voto](estatuto-da-ordem-dos-medicos-dentistas/artigo-0030.md)
 
-[Artigo 31.º — Obrigatoriedade do exercício de funções](estatuto-da-ordem-dos-medicos-dentistas/artigo-0031.md)
+[Artigo 31.º — Dever de exercício de funções](estatuto-da-ordem-dos-medicos-dentistas/artigo-0031.md)
 
 [Artigo 32.º — Suspensão temporária e renúncia de cargos](estatuto-da-ordem-dos-medicos-dentistas/artigo-0032.md)
 
@@ -405,6 +427,10 @@
 [Artigo 36.º — Vacatura dos órgãos](estatuto-da-ordem-dos-medicos-dentistas/artigo-0036.md)
 
 [Artigo 37.º — Especialidades](estatuto-da-ordem-dos-medicos-dentistas/artigo-0037.md)
+
+[Artigo 37.º-A — Procedimento de reconhecimento de qualificações profissionais especializadas](estatuto-da-ordem-dos-medicos-dentistas/artigo-0037-a.md)
+
+[Artigo 37.º-B — Remuneração de órgãos sociais](estatuto-da-ordem-dos-medicos-dentistas/artigo-0037-b.md)
 
 [Artigo 38.º — Provedor](estatuto-da-ordem-dos-medicos-dentistas/artigo-0038.md)
 
@@ -448,7 +474,7 @@
 
 [Artigo 55.º — Eleição](estatuto-da-ordem-dos-medicos-dentistas/artigo-0055.md)
 
-[Artigo 56.º — Competências](estatuto-da-ordem-dos-medicos-dentistas/artigo-0056.md)
+[Artigo 56.º — Competências e obrigações](estatuto-da-ordem-dos-medicos-dentistas/artigo-0056.md)
 
 #### Secção V — Conselho diretivo
 
@@ -474,7 +500,7 @@
 
 #### Secção VII — Conselho deontológico e de disciplina
 
-[Artigo 66.º — Composição, eleição e denominação](estatuto-da-ordem-dos-medicos-dentistas/artigo-0066.md)
+[Artigo 66.º — Composição](estatuto-da-ordem-dos-medicos-dentistas/artigo-0066.md)
 
 [Artigo 67.º — Competências](estatuto-da-ordem-dos-medicos-dentistas/artigo-0067.md)
 
@@ -482,7 +508,23 @@
 
 [Artigo 69.º — Membros do conselho deontológico e de disciplina](estatuto-da-ordem-dos-medicos-dentistas/artigo-0069.md)
 
-#### Secção VIII — Serviços operacionais
+#### Secção VIII — Conselho de supervisão
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01
+
+[Artigo 69.º-A — Conselho de supervisão](estatuto-da-ordem-dos-medicos-dentistas/artigo-0069-a.md)
+
+[Artigo 69.º-B — Competências do conselho de supervisão](estatuto-da-ordem-dos-medicos-dentistas/artigo-0069-b.md)
+
+#### Secção IX — Provedor dos destinatários dos serviços
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01
+
+[Artigo 69.º-C — Provedor dos destinatários dos serviços](estatuto-da-ordem-dos-medicos-dentistas/artigo-0069-c.md)
+
+#### Secção X — Serviços operacionais
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01
 
 [Artigo 70.º — Serviços operacionais e técnicos](estatuto-da-ordem-dos-medicos-dentistas/artigo-0070.md)
 
@@ -498,9 +540,9 @@
 
 [Artigo 74.º — Responsabilidade disciplinar dos profissionais em livre prestação de serviços](estatuto-da-ordem-dos-medicos-dentistas/artigo-0074.md)
 
-[Artigo 75.º — Responsabilidade disciplinar das sociedades de profissionais](estatuto-da-ordem-dos-medicos-dentistas/artigo-0075.md)
+[Artigo 75.º — Responsabilidade disciplinar das pessoas coletivas](estatuto-da-ordem-dos-medicos-dentistas/artigo-0075.md)
 
-[Artigo 76.º — Prescrição do procedimento disciplinar](estatuto-da-ordem-dos-medicos-dentistas/artigo-0076.md)
+[Artigo 76.º — Prescrição](estatuto-da-ordem-dos-medicos-dentistas/artigo-0076.md)
 
 [Artigo 77.º — Cessação da responsabilidade disciplinar](estatuto-da-ordem-dos-medicos-dentistas/artigo-0077.md)
 

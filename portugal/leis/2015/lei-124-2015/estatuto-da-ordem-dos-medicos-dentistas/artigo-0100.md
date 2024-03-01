@@ -2,8 +2,10 @@
 
 1 - As notificações são feitas pessoalmente ou pelo correio, com a entrega da respetiva cópia, sem prejuízo do n.º 4.
 
-2 - A notificação pelo correio é remetida com aviso de receção para o domicílio ou sede de correspondência do notificando, ou para a do seu representante nomeado no processo.
+2 - A notificação pelo correio é remetida com aviso de receção para o domicílio do notificando ou do seu representante nomeado no processo, considerando-se feita no caso em que o notificando não tenha comunicado à OMD a alteração de morada.
 
-3 - Se o arguido estiver ausente em parte incerta, a notificação é feita por edital a afixar na porta do último domicílio ou sede conhecidos e por anúncios publicados em dois números seguidos de um dos jornais, de âmbito nacional ou regional, mais lidos na localidade.
+3 - Se o arguido estiver ausente em parte incerta, a notificação é feita nos termos da lei e, ainda por publicação no portal eletrónico da OMD.
 
 4 - Pode igualmente proceder-se à notificação por telefax, telegrama, telefone ou meios eletrónicos, nos termos regulados no presente Estatuto, se a celeridade processual e a segurança e certeza jurídicas recomendar no primeiro caso e permitirem nos restantes, o uso de tais meios.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01

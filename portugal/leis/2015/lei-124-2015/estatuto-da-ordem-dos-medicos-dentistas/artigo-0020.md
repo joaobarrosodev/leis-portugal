@@ -37,3 +37,5 @@ o) Manter-se deontológica, técnica e cientificamente atualizado, frequentando 
 3 - Incumbe igualmente à OMD denunciar às entidades competentes as infrações cuja natureza da punição em alguma das suas vertentes cíveis, criminais ou contraordenacionais, não caiba na sua competência, designadamente em matéria de divulgação da atividade profissional ou propaganda ou em matéria de criminalidade informática.
 
 4 - Nos casos previstos nos números anteriores, se a infração consistir na omissão do cumprimento de um dever legal ou de uma instrução emanada da OMD, a aplicação da sanção disciplinar ou outra não dispensa o infrator do cumprimento do dever, se este ainda for possível.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01

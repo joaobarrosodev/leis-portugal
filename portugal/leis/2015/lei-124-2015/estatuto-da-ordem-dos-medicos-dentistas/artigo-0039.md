@@ -2,8 +2,12 @@
 
 É da competência da assembleia geral da OMD:
 
-a) A eleição dos vários órgãos da OMD, em assembleia geral ordinária no final de cada mandato;
+a) A eleição dos vários órgãos da OMD, em assembleia geral ordinária no final de cada mandato, com exceção do disposto relativamente ao provedor dos destinatários dos serviços e ao conselho de supervisão;
 
 b) A eleição dos vários órgãos em assembleia geral extraordinária no caso de eleições antecipadas da OMD, respeitado o Estatuto e o regulamento aplicável.
 
-c) Discutir e deliberar em assembleia geral extraordinária sobre a dissolução da OMD, respeitado o n.º 6 do artigo seguinte.
+c) Discutir e deliberar em assembleia geral extraordinária questões de particular relevância para a profissão, sob proposta do bastonário ou do conselho diretivo, após aprovação do conselho geral;
+
+d) Deliberar sobre matérias submetidas a referendo interno.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01

@@ -1,9 +1,15 @@
 ###### Artigo 41.º — Convocatórias
 
-1 - As convocatórias têm de ser enviadas a todos os médicos dentistas com inscrição ativa na OMD, contendo a ordem de trabalhos, a data e o local da reunião, fazendo-se com, pelo menos, 15 dias de antecedência em relação à data designada para a reunião da assembleia.
+1 - As convocatórias têm de ser enviadas a todos os médicos dentistas com inscrição ativa na OMD, contendo a ordem de trabalhos, a data e os respetivos termos de funcionamento com, pelo menos, 15 dias de antecedência em relação à data designada para o funcionamento da assembleia.
 
-2 - As convocatórias fazem-se por meio de carta dirigida para o domicílio de correspondência de todos os médicos dentistas com inscrição em vigor, sendo igualmente legal a convocatória por meio eletrónico desde que utilize canal oficial da OMD, por edital ou na área de membro de cada médico dentista, ressalvadas as condições exigidas no n.º 4.
+2 - Sem prejuízo da sua divulgação através de canal oficial da OMD, na área de membro da OMD, as convocatórias podem fazer-se:
+
+a) Por via postal, para o domicílio de correspondência de todos os médicos dentistas com inscrição em vigor;
+
+b) Por via eletrónica, para o endereço constante do processo individual de cada membro.
 
 3 - O conselho diretivo pode regulamentar a existência de comprovativo eletrónico de receção, obrigatório ou facultativo, prestado pela mesma via pelo médico dentista.
 
-4 - Quando a assembleia geral se destine à votação dos vários órgãos, os boletins de voto têm de ser enviados por meio de cartas dirigidas para o domicílio profissional de todos os médicos dentistas com inscrição em vigor, bem como a respetiva convocatória, dentro do prazo referido no n.º 1.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01

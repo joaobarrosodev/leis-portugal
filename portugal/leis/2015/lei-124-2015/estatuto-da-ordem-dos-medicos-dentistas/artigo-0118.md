@@ -2,7 +2,7 @@
 
 1 - A OMD é representada em juízo e fora dele pelo bastonário da OMD.
 
-2 - Na prática de atos jurídicos, o bastonário pode decidir fazer-se representar por um dos membros, do conselho diretivo ou do conselho geral, ou por mandatário especialmente designado nos termos da procuração forense.
+2 - O bastonário pode decidir fazer-se representar por um dos membros do conselho diretivo ou do conselho geral, ou por mandatário especialmente designado para o efeito.
 
 3 - A OMD pode constituir-se assistente e exercer os correspondentes direitos em todos os processos penais relacionados com o exercício da profissão ou com o desempenho de cargos nos seus órgãos.
 
@@ -10,4 +10,6 @@
 
 5 - Quando intervenha como assistente em processo penal, a OMD pode ser representada por advogado diferente do constituído pelos restantes assistentes.
 
-6 - Para pagamento de despesas a OMD fica obrigada mediante, necessariamente, duas assinaturas, de entre o bastonário, o vice-presidente do conselho diretivo, o tesoureiro ou o presidente da mesa do conselho geral, em efetividade de funções.
+6 - Para pagamento de despesas. a OMD obriga-se através de duas assinaturas, de entre o bastonário, o vice-presidente do conselho diretivo, ou o tesoureiro, em efetividade de funções, ou através da assinatura de mandatário designado para o efeito pelo conselho diretivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01

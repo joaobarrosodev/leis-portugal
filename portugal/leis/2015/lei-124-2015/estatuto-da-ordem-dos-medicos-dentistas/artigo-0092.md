@@ -2,14 +2,16 @@
 
 1 - A aplicação de qualquer das sanções previstas nas alíneas b) a e) do n.º 1 artigo 83.º, adicionalmente à notificação do arguido e do participante, efetuada pelo órgão disciplinar competente é comunicada pelo conselho diretivo:
 
-a) À sociedade de profissionais ou organização associativa por conta da qual o arguido prestava serviços à data dos factos;
+a) À sociedade de profissionais, sociedade multidisciplinar ou organização associativa por conta da qual o arguido prestava serviços à data dos factos;
 
 b) À autoridade competente noutro Estado membro da União Europeia ou do Espaço Económico Europeu para o controlo da atividade do arguido estabelecido nesse Estado membro.
 
-2 - Se for decidida a suspensão preventiva ou aplicada sanção de suspensão ou de expulsão, o conselho diretivo deve inserir a correspondente anotação nas listas permanentes de membros divulgada por meios informáticos.
+2 - Se for decidida a suspensão preventiva ou aplicada sanção de suspensão ou de expulsão, é inserida a correspondente anotação nas listas permanentes de membros divulgada por meios informáticos.
 
 3 - Sem prejuízo do disposto no número anterior, a OMD restitui o montante pago pelo arguido para dar publicidade à sua suspensão preventiva sempre que este não venha a ser condenado no âmbito do respetivo procedimento disciplinar.
 
 4 - Quando a sanção aplicada for de suspensão ou de expulsão é-lhe dada publicidade através do sítio oficial da OMD e em locais considerados idóneos para o cumprimento das finalidades de prevenção geral do sistema jurídico.
 
-5 - A publicidade das sanções disciplinares e das sanções acessórias, promovida pelo órgão disciplinarmente competente, é feita a expensas do arguido.
+5 - A publicidade das sanções disciplinares, promovida pelo órgão disciplinarmente competente, é feita a expensas do arguido.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01

@@ -4,29 +4,29 @@
 
 a) Analisar a proposta de plano de atividades para o ano seguinte, apresentada pelo bastonário da OMD, e definir esse plano enviando-o para aprovação do conselho geral.
 
-b) Analisar a proposta de orçamento apresentada pelo bastonário da OMD, elaborar o projeto de orçamento e apresentá-lo ao conselho geral para discussão e votação;
+b) Elaborar o projeto de orçamento e apresentá-lo ao conselho geral para discussão e votação;
 
 c) Apresentar ao conselho geral, para discussão e votação, o relatório e contas do exercício anterior;
 
-d) Autorizar os vários órgãos colegiais a realizar despesas e promover a abertura de créditos extraordinários, quando necessário;
+d) Autorizar os vários órgãos, serviços técnicos e operacionais e os colégios de especialidade a realizar despesas e promover a abertura de créditos extraordinários, quando necessário;
 
 e) Deliberar sobre a criação de serviços operacionais regionais ou locais bem como outras formas de representação em qualquer ponto do território nacional e elaborar e aprovar os respetivos regulamentos;
 
-f) Elaborar o regulamento eleitoral da OMD, nomeadamente, o processo eleitoral dos colégios de especialidade a submeter à aprovação do conselho geral;
+f) Elaborar o regulamento eleitoral da OMD, a submeter à aprovação do conselho geral;
 
 g) Elaborar o regulamento de comunicações, convocatórias e notificações por meios eletrónicos nos termos do presente Estatuto a submeter à aprovação do conselho geral;
 
-h) Propor ao conselho geral o projeto de regulamento acerca da figura do referendo, a submeter à aprovação do conselho geral;
+h) Elaborar o projeto de regulamento acerca da figura do referendo, a submeter à aprovação do conselho geral;
 
 i) Aprovar regulamentos de comissões, conselhos e gabinetes internos;
 
-j) Elaborar, para aprovação pelo conselho geral, o regulamento de inscrição.
+j) Elaborar, para aprovação pelo conselho de supervisão, o regulamento de inscrição;
 
 k) Deliberar, no prazo de 60 dias, sobre os pedidos de inscrição e admissão, bem como sobre as diversas figuras de reconhecimento, nos termos e condições previstas no presente Estatuto e demais legislação aplicável.
 
-l) Propor a criação de novas especialidades e atribuir os respetivos títulos;
+l) Propor a criação de novas especialidades;
 
-m) Aprovar a criação de competências setoriais;
+m) Propor a criação de competências setoriais para aprovação pelo conselho geral e definir a respetiva implementação;
 
 n) Deliberar sobre os requerimentos de renúncia aos cargos ou de suspensão temporária das funções, do bastonário da OMD ou dos seus membros, ou sobre os membros do conselho fiscal;
 
@@ -36,9 +36,9 @@ p) Deliberar sobre a substituição dos seus membros e do bastonário da OMD de 
 
 q) Elaborar os pareceres e propostas previstos no presente Estatuto e os que lhe forem cometidos pelo bastonário ou pelo conselho deontológico e de disciplina;
 
-r) Propor ao conselho geral os valores das quotas a pagar pelos membros, e das taxas;
+r) Propor ao conselho geral os valores das quotas a pagar pelos membros, e das taxas cuja definição não seja da competência exclusiva de outro órgão da OMD;
 
-s) Elaborar e propor para aprovação do conselho geral o regulamento do regime de cobrança e isenção de quotas e taxas;
+s) Elaborar o regulamento do regime de cobrança e isenção de quotas e taxas cuja definição não seja da competência exclusiva de outro órgão da OMD, para aprovação do conselho geral;
 
 t) Arrecadar e gerir receitas e satisfazer as despesas;
 
@@ -74,4 +74,10 @@ ii) Deliberar sobre os assuntos que respeitem ao exercício da medicina dentári
 
 jj) Aprovar o seu regimento.
 
+kk) Criar e regulamentar o fundo de solidariedade social dos médicos dentistas, sujeito à aprovação do conselho geral;
+
+ll) Elaborar o regulamento de formação contínua para aprovação do conselho geral.
+
 2 - O conselho diretivo pode cometer a algum dos seus membros qualquer das atribuições indicadas no número antecedente que, pela sua natureza, não seja incompatível com o exercício individual.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01

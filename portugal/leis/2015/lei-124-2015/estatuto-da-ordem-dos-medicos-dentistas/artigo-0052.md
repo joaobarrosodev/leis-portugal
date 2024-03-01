@@ -8,12 +8,14 @@
 
 4 - Quando o conselho geral se destine à discussão e aprovação das matérias previstas nos n.os 1 e 2, a mesa do conselho geral envia a todos os seus membros os respetivos documentos.
 
-5 - Podem ser enviadas fotocópias dos documentos previstos nos números anteriores, para a residência ou para o domicílio profissional dos membros, bem como a respetiva convocatória, com pelo menos 10 dias de antecedência em relação à data designada para a reunião do conselho geral.
+5 - Podem ser enviadas fotocópias dos documentos previstos nos números anteriores, para o domicílio profissional dos membros, bem como a respetiva convocatória, com pelo menos 10 dias de antecedência em relação à data designada para a reunião do conselho geral.
 
 6 - São válidos e aceites os procedimentos previstos no número anterior realizados através de meios eletrónicos oficiais que sejam adequados ao efeito.
 
-7 - O conselho diretivo pode regulamentar a existência de comprovativo eletrónico de receção, obrigatório ou facultativo, prestado pela mesma via pelos membros do órgão.
+7 - O conselho geral pode regulamentar a existência de comprovativo eletrónico de receção, obrigatório ou facultativo, prestado pela mesma via pelos membros do órgão.
 
 8 - Nos 10 dias subsequentes à aprovação, quer do orçamento, quer do relatório e contas, o conselho geral disponibiliza-os a todos os médicos dentistas com inscrição em vigor, através da área de membro do sítio eletrónico da OMD.
 
 9 - O conselho diretivo pode regulamentar a gestão em regime de duodécimos, em casos excecionais de não aprovação do orçamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01

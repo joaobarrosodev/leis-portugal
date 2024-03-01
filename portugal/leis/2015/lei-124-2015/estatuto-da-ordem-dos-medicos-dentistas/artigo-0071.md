@@ -1,6 +1,6 @@
 ###### Artigo 71.º — Infração disciplinar
 
-1 - Considera-se infração disciplinar toda a ação ou omissão que consista em violação por qualquer membro da OMD, dos deveres previstos no presente Estatuto e nos respetivos regulamentos.
+1 - Considera-se infração disciplinar toda a ação ou omissão que consista em violação dos deveres consignados na lei, no presente Estatuto ou nos respetivos regulamentos.
 
 2 - A infração disciplinar é:
 
@@ -11,3 +11,5 @@ b) Grave, quando o arguido viole de forma séria os deveres profissionais a que 
 c) Muito grave, quando o arguido viole os deveres profissionais a que está adstrito no exercício da medicina dentária, afetando com a sua conduta, de tal forma, a dignidade e o prestígio profissional, que fique definitivamente inviabilizado o exercício da profissão.
 
 3 - As infrações disciplinares previstas no presente Estatuto e demais disposições legais e regulamentares aplicáveis são puníveis a título de dolo ou negligência.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01

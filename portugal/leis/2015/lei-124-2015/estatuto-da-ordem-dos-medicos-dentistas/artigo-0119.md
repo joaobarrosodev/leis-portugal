@@ -1,15 +1,17 @@
 ###### Artigo 119.º — Recursos, controlo e informação
 
-1 - Os atos praticados pelos órgãos da OMD no exercício das suas funções são passíveis de recurso hierárquico para o conselho deontológico e de disciplina, nos casos previstos no presente Estatuto.
+1 - Os atos praticados pelos órgãos da OMD no exercício das suas funções são passíveis de recurso para o conselho deontológico e de disciplina, cabendo recurso nos termos gerais de direito.
 
-2 - O prazo de interposição do recurso é de oito dias, constando de requerimento escrito fundamentado, dirigido ao órgão competente para o decidir.
+2 - O prazo de interposição do recurso administrativo facultativo é de oito dias, constando de requerimento escrito fundamentado, dirigido ao órgão competente para o decidir.
 
-3 - Os atos e omissões dos órgãos da OMD no exercício de poderes públicos ficam sujeitas à jurisdição administrativa.
+3 - Os atos e omissões dos órgãos da OMD no exercício de poderes públicos estão sujeitos ao contencioso administrativo, nos termos das leis do processo administrativo.
 
-4 - Sem prejuízo do disposto no número anterior, os recursos contenciosos ali referidos não podem ser interpostos antes de serem esgotados os recursos internos previstos no Estatuto, designadamente os recursos para o conselho deontológico e de disciplina.
+4 - (Revogado.)
 
-5 - Até 31 de março de cada ano a OMD apresenta à Assembleia da República e ao Governo o relatório de atividades sobre o ano transato.
+5 - Até 31 de março de cada ano, a OMD apresenta à Assembleia da República e ao Governo um relatório sobre o desempenho das suas atribuições, do qual deve constar, especialmente, informação sobre o exercício do poder regulatório, nomeadamente sobre registo profissional, reconhecimento de qualificações e poder disciplinar.
 
-6 - Quando solicitado, o bastonário envia à Assembleia da República e ao Governo a informação relativa ao exercício transato das atribuições prosseguidas pela OMD.
+6 - (Revogado.)
 
 7 - O bastonário ou os presidentes dos órgãos estatutários da OMD colaboram com as comissões parlamentares, no âmbito das atribuições da OMD, sempre que haja necessidade de apreciação ou de decisão específica no âmbito de cada comissão.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01

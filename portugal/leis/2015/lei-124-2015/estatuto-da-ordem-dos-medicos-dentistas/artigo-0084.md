@@ -10,6 +10,8 @@ b) A colaboração do arguido;
 
 c) A reparação espontânea, pelo arguido, dos danos causados pela infração.
 
+d) O cumprimento de medidas cautelares.
+
 3 - São circunstâncias agravantes:
 
 a) A verificação de dolo;
@@ -24,14 +26,18 @@ e) A acumulação de infrações;
 
 f) A prática de infração disciplinar durante o cumprimento de sanção disciplinar ou de suspensão da respetiva execução.
 
+g) O incumprimento de medidas cautelares.
+
 4 - Verifica-se a alínea d) do número anterior quando o arguido, antes de decorrido o prazo de três anos sobre a última condenação, tiver cometido infração disciplinar semelhante.
 
 5 - Verifica-se a alínea e) do n.º 3 sempre que duas ou mais infrações sejam cometidas simultaneamente ou antes da punição de infração anterior.
 
-6 - Não contando para o efeito as sanções acessórias nos termos do presente Estatuto não pode ser aplicada ao mesmo arguido mais de uma sanção disciplinar:
+6 - Não pode ser aplicada ao mesmo arguido mais de uma sanção disciplinar:
 
 a) Por cada infração cometida;
 
 b) Pelas infrações acumuladas que sejam apreciadas num único processo;
 
 c) Pelas infrações apreciadas em mais de um processo, quando apensados.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01

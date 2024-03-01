@@ -6,7 +6,7 @@ a) Advertência;
 
 b) Censura;
 
-c) Multa entre 3 vezes e 60 vezes o valor anual das quotas à data da decisão de aplicação da sanção;
+c) Multa entre 3 vezes e 60 vezes o valor anual das quotas à data da decisão de aplicação da sanção, sendo os limites mínimos e máximos elevados para o triplo quando o infrator seja pessoa coletiva;
 
 d) Suspensão até ao máximo de 5 anos;
 
@@ -22,10 +22,12 @@ e) Expulsão.
 
 6 - Nos casos previstos no número anterior, o pagamento voluntário das quotas em dívida determina a impossibilidade de aplicação da sanção de suspensão ou a sua extinção, no caso de a mesma já ter sido aplicada.
 
-7 - A sanção prevista na alínea e) do n.º 1 é aplicável quando, tendo em conta a natureza da profissão, a infração disciplinar tenha posto em causa a vida, a integridade física das pessoas ou seja gravemente lesiva da saúde pública, da honra ou do património alheios ou de valores equivalentes, sem prejuízo do direito à reabilitação nos termos do regulamento disciplinar.
+7 - A sanção prevista na alínea e) do n.º 1 é aplicável quando a infração disciplinar tenha posto em causa a vida, a integridade física das pessoas ou seja gravemente lesiva da saúde pública, da honra ou do património alheios ou de valores equivalentes, sem prejuízo do direito à reabilitação nos termos do regulamento disciplinar.
 
-8 - No caso de profissionais em regime de livre prestação de serviços em território nacional, as sanções previstas nos n.os 5 e 7 assumem a forma de interdição temporária ou definitiva do exercício da atividade profissional neste território, consoante os casos, aplicando-se, com as devidas adaptações, o disposto no artigo 103.º
+8 - As sanções de suspensão e expulsão assumem a forma de interdição temporária ou definitiva do exercício da atividade profissional, consoante os casos, quando aplicadas a profissionais em regime de livre prestação de serviços em território nacional e a pessoas coletivas, aplicando-se, com as devidas adaptações, o disposto no artigo 103.º
 
 9 - A aplicação de sanção mais grave do que a de censura a membro que exerça algum cargo nos órgãos da OMD determina a imediata destituição desse cargo, sem dependência de deliberação da assembleia representativa.
 
 10 - Sempre que a infração resulte da violação de um dever por omissão, o cumprimento das sanções aplicadas não dispensa o arguido do cumprimento daquele, se tal ainda for possível.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01

@@ -1,10 +1,10 @@
-###### Artigo 23.º — Direitos do médico dentista com a Ordem dos Médicos Dentistas
+###### Artigo 23.º — Direitos do médico dentista
 
 1 - São direitos do médico dentista:
 
 a) Requerer a sua cédula profissional e demais documentos necessários ao exercício da sua profissão;
 
-b) Eleger e ser eleito para os órgãos da OMD;
+b) Eleger e ser eleito para os órgãos da OMD, sem prejuízo do disposto no n.º 2;
 
 c) Frequentar as instalações da OMD nos termos autorizados;
 
@@ -22,18 +22,14 @@ i) Solicitar a comprovação da sua qualificação profissional;
 
 j) Receber informação da atividade da OMD e as publicações, periódicas ou extraordinárias, editadas pela mesma;
 
-k) Beneficiar da isenção de quotas nos termos a regulamentar;
+k) Beneficiar da isenção de quotas nos termos regulamentares;
 
-l) Passar receitas e atestados médicos nos termos das disposições legais e regulamentares aplicáveis;
+l) Prescrever medicamentos, terapêuticas e exames complementares de diagnóstico e emitir atestados médicos nos termos das disposições legais e regulamentares aplicáveis;
 
 m) Solicitar a suspensão ou a anulação da sua inscrição.
 
 2 - O não pagamento da totalidade da quotização devida, por um período superior a seis meses, após aviso prévio, determina o impedimento de participação na vida institucional da OMD, bem como de usufruir dos seus serviços, enquanto perdurar aquela situação.
 
-3 - As sociedades profissionais de médicos dentistas e outras organizações associativas de profissionais nos termos do artigo 17.º, com as devidas adaptações à natureza coletiva ou à natureza de pessoalidade do representante legal dos mesmos, têm apenas os direitos previstos nas alíneas f), g), j), do n.º 1 e os seguintes:
+3 - (Revogado.)
 
-a) Solicitar ao conselho diretivo a sua inscrição e recorrer da decisão que o indefira;
-
-b) Solicitar os documentos necessários à comprovação da sua inscrição;
-
-c) Solicitar ao conselho diretivo a suspensão da sua inscrição, bem como a anulação da mesma com fundamento em dissolução ou extinção.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929), em vigor a partir de 2024-03-01
