@@ -1,27 +1,23 @@
-###### Artigo 68.º — Sociedades de profissionais
+###### Artigo 68.º — Sociedades profissionais e multidisciplinares
 
-1 - Os fisioterapeutas estabelecidos em território nacional podem exercer em grupo a profissão, desde que constituam ou ingressem como sócios em sociedades profissionais de fisioterapeutas.
+1 - Os fisioterapeutas podem constituir ou ingressar como sócios em sociedades de profissionais fisioterapeutas ou em sociedades multidisciplinares, nos termos de regime jurídico próprio.
 
-2 - Podem ainda ser sócios de sociedades de profissionais de fisioterapeutas:
+2 - (Revogado.)
 
-a) Sociedades de profissionais de fisioterapeutas previamente constituídas e inscritas como membros da Ordem;
+3 - (Revogado.)
 
-b) Organizações associativas de profissionais equiparados a fisioterapeutas constituídas noutro Estado-Membro da União Europeia ou do Espaço Económico Europeu, cujo capital e direitos de voto caibam maioritariamente aos profissionais em causa.
+4 - (Revogado.)
 
-3 - O requisito de capital referido na alínea b) do número anterior não é aplicável caso a organização associativa não disponha de capital social.
+5 - As sociedades de fisioterapeutas e as sociedades multidisciplinares gozam dos direitos e estão sujeitas aos deveres aplicáveis aos profissionais membros da Ordem que sejam compatíveis com a sua natureza, nomeadamente aos princípios e regras deontológicos constantes do presente Estatuto.
 
-4 - O juízo de equiparação a que se refere a alínea b) do n.º 2 é regido:
+6 - (Revogado.)
 
-a) Quanto a nacionais de Estado-Membro da União Europeia ou do Espaço Económico Europeu, pelo n.º 4 do artigo 1.º da Lei n.º 9/2009, de 4 de março;
-
-b) Quanto a nacionais de países terceiros cujas qualificações tenham sido obtidas fora de Portugal, pelo regime de reciprocidade internacionalmente vigente.
-
-5 - As sociedades de fisioterapeutas gozam dos direitos e estão sujeitas aos deveres aplicáveis aos profissionais membros da Ordem que sejam compatíveis com a sua natureza, estando nomeadamente sujeitas aos princípios e regras deontológicos constantes do presente Estatuto.
-
-6 - Às sociedades profissionais de fisioterapeutas não é reconhecida capacidade eleitoral.
-
-7 - Os membros do órgão executivo das sociedades profissionais de fisioterapeutas, independentemente da sua qualidade de membros da Ordem, devem respeitar os princípios e regras deontológicos, a autonomia técnica e científica e as garantias conferidas aos fisioterapeutas pela lei e pelo presente Estatuto.
+7 - Os membros do órgão executivo das sociedades de profissionais fisioterapeutas e das sociedades multidisciplinares devem respeitar os princípios e regras deontológicos, a autonomia técnica e científica e as garantias conferidas aos fisioterapeutas pela lei e pelo presente Estatuto.
 
 8 - As sociedades profissionais de fisioterapeutas podem exercer, a título secundário, qualquer atividade que não seja incompatível com a atividade de fisioterapeuta, em relação à qual não se verifique impedimento, nos termos do presente Estatuto, não estando o exercício daquela sujeito ao controlo da Ordem.
 
-9 - A constituição e o funcionamento das sociedades de profissionais constam de diploma próprio.
+9 - (Revogado.)
+
+10 - As sociedades de profissionais fisioterapeutas e as sociedades multidisciplinares devem subscrever um seguro de responsabilidade civil profissional, cujas condições mínimas são fixadas por portaria dos membros do Governo responsáveis pelas áreas das finanças e da saúde.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 71/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/71-2023-229915927), em vigor a partir de 2024-03-01

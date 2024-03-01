@@ -1,6 +1,6 @@
 ###### Artigo 63.º — Inscrição
 
-1 - Podem inscrever-se na Ordem, para acesso à profissão de fisioterapeuta:
+1 - Podem inscrever-se na Ordem:
 
 a) Os titulares do grau académico superior em fisioterapia, conferido, na sequência de um curso com duração não inferior a quatro anos curriculares, por instituição de ensino superior portuguesa;
 
@@ -8,18 +8,20 @@ b) Os titulares de grau académico superior estrangeiro em fisioterapia, a quem 
 
 c) Os profissionais nacionais de Estados-Membros da União Europeia ou do Espaço Económico Europeu cujas qualificações tenham sido obtidas fora de Portugal, nos termos do artigo 67.º
 
-2 - A inscrição de nacionais de Estados terceiros cujas qualificações tenham sido obtidas fora de Portugal e aos quais se aplique o disposto na alínea c) do número anterior depende igualmente da garantia de reciprocidade de tratamento, nos termos de convenção internacional, incluindo convenção celebrada entre a Ordem e a autoridade congénere do país de origem do interessado.
+2 - (Revogado.)
 
-3 - Inscrevem-se ainda na Ordem, como membros:
-
-a) As sociedades profissionais de fisioterapeutas, incluindo as filiais de organizações associativas de fisioterapeutas constituídas ao abrigo do direito de outro Estado, nos termos do artigo 68.º;
-
-b) As representações permanentes em território nacional de organizações associativas de fisioterapeutas constituídas ao abrigo do direito de outro Estado, nos termos do artigo 69.º
+3 - (Revogado.)
 
 4 - A inscrição na Ordem para o exercício da profissão de fisioterapeuta só pode ser recusada:
 
 a) Por falta de formação académica superior nos termos das alíneas a) a c) do n.º 1;
 
-b) Quando ao interessado tiver sido aplicada pena de interdição ou suspensão do exercício da profissão prevista na lei, ou por motivo de infração criminal, contraordenacional ou disciplinar.
+b) Quando ao interessado tiver sido aplicada a pena disciplinar de expulsão e ainda não tiverem decorrido cinco anos contados do trânsito em julgado da decisão.
 
-5 - A inscrição como membro da Ordem pode ocorrer a todo o tempo.
+5 - A admissão dos candidatos pode ser condicionada à comprovação da competência linguística necessária ao exercício da atividade em Portugal, nos termos da Lei n.º 9/2009, de 4 de março.
+
+6 - A inscrição na Ordem cessa automaticamente em caso de aplicação de pena que tenha como efeito a interdição definitiva do exercício da profissão, sem prejuízo do direito à reabilitação, nos termos dos respetivos estatutos.
+
+7 - A inscrição como membro da Ordem pode ocorrer a todo o tempo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 71/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/71-2023-229915927), em vigor a partir de 2024-03-01

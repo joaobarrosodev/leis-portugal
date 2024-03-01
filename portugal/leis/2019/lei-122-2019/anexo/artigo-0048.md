@@ -9,3 +9,7 @@
 4 - As candidaturas têm de ser individualizadas para cada órgão.
 
 5 - As candidaturas são apresentadas com a antecedência mínima de 60 dias em relação à data marcada para as eleições.
+
+6 - As listas de candidatos aos órgãos eletivos da Ordem devem promover a igualdade entre homens e mulheres, assegurando que a proporção de pessoas de cada sexo não seja inferior a 40 %, salvo se no universo eleitoral existir uma percentagem de pessoas do sexo menos representado inferior a 20 %.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 71/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/71-2023-229915927), em vigor a partir de 2024-03-01

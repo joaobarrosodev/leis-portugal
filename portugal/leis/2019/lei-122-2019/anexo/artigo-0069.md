@@ -1,15 +1,13 @@
 ###### Artigo 69.º — Organizações associativas de profissionais de outros Estados-Membros
 
-1 - As organizações associativas de profissionais equiparados a fisioterapeutas, constituídas noutro Estado-Membro da União Europeia ou do Espaço Económico Europeu, cujo capital com direito de voto caiba maioritariamente aos profissionais em causa e ou a outras organizações associativas, cujo capital e direitos de voto caibam maioritariamente aos profissionais em causa, podem inscrever as respetivas representações permanentes em Portugal, constituídas nos termos da lei comercial, como membros da Ordem, sendo enquanto tal equiparadas a sociedades de fisioterapeutas para efeitos do presente Estatuto.
+1 - As representações permanentes em Portugal de organizações associativas de profissionais equiparados por lei a fisioterapeutas, constituídas noutro Estado-Membro da União Europeia ou do Espaço Económico Europeu, cujo capital com direito de voto caiba maioritariamente aos profissionais em causa e ou a outras organizações associativas, cujo capital e direitos de voto caibam maioritariamente aos profissionais em causa, são equiparadas a sociedades de fisioterapeutas para efeitos do presente Estatuto.
 
 2 - Os requisitos de capital, referidos no número anterior não são aplicáveis caso a organização associativa não disponha de capital social, aplicando-se, em seu lugar, o requisito de atribuição da maioria de direitos de voto aos profissionais ali referidos.
 
-3 - O juízo de equiparação a que se refere o n.º 1 é regido:
+3 - (Revogado.)
 
-a) Quanto a nacionais de Estado-Membro da União Europeia ou do Espaço Económico Europeu, pelo n.º 4 do artigo 1.º da Lei n.º 9/2009, de 4 de março;
+4 - (Revogado.)
 
-b) Quanto a nacionais de países terceiros cujas qualificações tenham sido obtidas fora de Portugal, pelo regime de reciprocidade internacionalmente vigente.
+5 - (Revogado.)
 
-4 - O regime jurídico de inscrição das organizações associativas de profissionais de outros Estados-Membros consta da Lei n.º 53/2015, de 11 de junho, que estabelece o regime jurídico da constituição e funcionamento das sociedades de profissionais que estejam sujeitas a associações públicas profissionais.
-
-5 - Às organizações associativas de profissionais de outros Estados-Membros não é reconhecida capacidade eleitoral.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 71/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/71-2023-229915927), em vigor a partir de 2024-03-01

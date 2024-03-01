@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DA ORDEM DOS FISIOTERAPEUTAS
 
 ### Capítulo I — Natureza, âmbito e fins
@@ -48,7 +50,7 @@
 
 [Artigo 12.º — Condições de exercício dos membros dos órgãos da Ordem](anexo/artigo-0012.md)
 
-[Artigo 13.º — Incompatibilidades](anexo/artigo-0013.md)
+[Artigo 13.º — Incompatibilidades no exercício de funções](anexo/artigo-0013.md)
 
 [Artigo 14.º — Responsabilidade solidária](anexo/artigo-0014.md)
 
@@ -72,7 +74,7 @@
 
 [Artigo 23.º — Eleição](anexo/artigo-0023.md)
 
-[Artigo 24.º — Competências do bastonário](anexo/artigo-0024.md)
+[Artigo 24.º — Competências e obrigações do bastonário](anexo/artigo-0024.md)
 
 [Artigo 25.º — Direção](anexo/artigo-0025.md)
 
@@ -89,6 +91,12 @@
 [Artigo 31.º — Conselho fiscal](anexo/artigo-0031.md)
 
 [Artigo 32.º — Competências do conselho fiscal](anexo/artigo-0032.md)
+
+[Artigo 32.º-A — Conselho de supervisão](anexo/artigo-0032-a.md)
+
+[Artigo 32.º-B — Competências do conselho de supervisão](anexo/artigo-0032-b.md)
+
+[Artigo 32.º-C — Provedor do destinatário da prestação de cuidados de fisioterapia](anexo/artigo-0032-c.md)
 
 #### Secção III — Dos órgãos regionais
 
@@ -168,6 +176,8 @@
 
 [Artigo 63.º — Inscrição](anexo/artigo-0063.md)
 
+[Artigo 63.º-A — Atos da profissão de fisioterapeuta](anexo/artigo-0063-a.md)
+
 [Artigo 64.º — Cédula profissional](anexo/artigo-0064.md)
 
 [Artigo 65.º — Suspensão e cancelamento](anexo/artigo-0065.md)
@@ -178,9 +188,11 @@
 
 [Artigo 67.º — Livre prestação de serviços](anexo/artigo-0067.md)
 
-#### Secção III — Sociedades de profissionais
+#### Secção III — Sociedades de profissionais e sociedades multidisciplinares
 
-[Artigo 68.º — Sociedades de profissionais](anexo/artigo-0068.md)
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 71/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/71-2023-229915927), em vigor a partir de 2024-03-01
+
+[Artigo 68.º — Sociedades profissionais e multidisciplinares](anexo/artigo-0068.md)
 
 #### Secção IV — Outras organizações de prestadores
 
@@ -204,7 +216,7 @@
 
 [Artigo 75.º — Independência da responsabilidade disciplinar dos membros da Ordem](anexo/artigo-0075.md)
 
-[Artigo 76.º — Responsabilidade disciplinar das sociedades de profissionais e dos profissionais em livre prestação de serviços](anexo/artigo-0076.md)
+[Artigo 76.º — Responsabilidade disciplinar das sociedades de profissionais e multidisciplinares e dos profissionais em livre prestação de serviços](anexo/artigo-0076.md)
 
 [Artigo 77.º — Prescrição](anexo/artigo-0077.md)
 

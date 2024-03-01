@@ -6,4 +6,8 @@
 
 3 - O conselho jurisdicional é um órgão independente, não podendo os seus membros ser destituídos por motivo das suas decisões, sem prejuízo do respetivo controlo jurisdicional.
 
-4 - O conselho jurisdicional pode incluir personalidades de reconhecido mérito alheias à profissão até um terço da sua composição.
+4 - O conselho jurisdicional deve integrar, no mínimo, duas personalidades de reconhecido mérito com conhecimentos e experiência relevantes para a respetiva atividade, que não sejam membros da Ordem.
+
+5 - Os membros referidos no número anterior são eleitos através de processo eleitoral autónomo, nos termos do n.º 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 71/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/lei/71-2023-229915927), em vigor a partir de 2024-03-01
