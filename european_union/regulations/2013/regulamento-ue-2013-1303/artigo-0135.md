@@ -9,3 +9,7 @@
 4. Não podem ser feitos pagamentos intermédios para um programa operacional cujo relatório anual de execução não tenha sido enviado à Comissão em conformidade com as regras específicas dos Fundos.
 
 5. Sob reserva de disponibilidades orçamentais, a Comissão procede ao pagamento intercalar, no prazo de 60 dias, a contar data em que um pedido de pagamento é registado na Comissão.
+
+6. Em derrogação ao disposto no n.º 2, o prazo para a apresentação do pedido final de um pagamento intermédio do último exercício contabilístico é 31 de julho de 2025. O último pedido de pagamento intermédio apresentado até 31 de julho de 2025 é considerado o último pedido de um pagamento intermédio do último exercício contabilístico.
+
+Os montantes de recursos que não do REACT-EU reembolsados pela Comissão como pagamentos intermédios em 2025 não devem exceder 1 % do total de dotações financeiras ao programa em causa por fundo, excluídos os recursos do REACT-EU. Os montantes a pagar pela Comissão em 2025 que excedam esta percentagem não devem ser pagos e devem ser usados exclusivamente para o apuramento do pré-financiamento no encerramento.
