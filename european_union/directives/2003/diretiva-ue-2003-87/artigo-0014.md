@@ -24,7 +24,7 @@ Até 31 de dezembro de 2027, com base nos resultados da aplicação do sistema d
 
 6.
 
-A Comissão publica, pelo menos, os seguintes dados anuais agregados relativos às emissões das atividades de aviação comunicados aos Estados-Membros ou transmitidos à Comissão nos termos do Regulamento de Execução (UE) 2018/2066 da Comissão ([^29^](http://publications.europa.eu/resource/cellar/170d81e9-254b-11ee-94cb-01aa75ed71a1.0019.02/DOC_1#E0030)) e o artigo 7.º do Regulamento Delegado (UE) 2019/1603 da Comissão ([^30^](http://publications.europa.eu/resource/cellar/170d81e9-254b-11ee-94cb-01aa75ed71a1.0019.02/DOC_1#E0031)), o mais tardar três meses após o respetivo prazo de comunicação de informações e de modo facilmente acessível:
+A Comissão publica, pelo menos, os seguintes dados anuais agregados relativos às emissões das atividades de aviação comunicados aos Estados-Membros ou transmitidos à Comissão nos termos do Regulamento de Execução (UE) 2018/2066 da Comissão ([^31^](http://publications.europa.eu/resource/cellar/1c8a1afb-f104-11ee-8e14-01aa75ed71a1.0019.02/DOC_3#E0032)) e o artigo 7.º do Regulamento Delegado (UE) 2019/1603 da Comissão ([^32^](http://publications.europa.eu/resource/cellar/1c8a1afb-f104-11ee-8e14-01aa75ed71a1.0019.02/DOC_3#E0033)), o mais tardar três meses após o respetivo prazo de comunicação de informações e de modo facilmente acessível:
 
 a) Por par de aeródromos no EEE:
 
