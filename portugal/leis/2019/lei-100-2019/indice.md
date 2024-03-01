@@ -44,6 +44,8 @@
 
 [Artigo 16.º — Entrada em vigor e produção de efeitos](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — ESTATUTO DO CUIDADOR INFORMAL](anexo/anexo.md)
 
 ### Capítulo I — Objeto e Conceitos
