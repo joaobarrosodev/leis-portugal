@@ -32,6 +32,8 @@ m) Conservar os documentos que por lei devam ficar no arquivo notarial e os que 
 
 4 - A solicitação dos interessados, o notário pode requisitar por qualquer via, a outros serviços públicos, os documentos necessários à instrução dos actos da sua competência.
 
+> Revogado pelo/a Artigo 10.º do/a [Lei n.º 69/2023 - Diário da República n.º 236/2023, Série I de 2023-12-07](https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115), em vigor a partir de 2024-03-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 250/96 - Diário da República n.º 297/1996, Série I-A de 1996-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1996-145862), em vigor a partir de 1996-12-25
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 40/96 - Diário da República n.º 106/1996, Série I-A de 1996-05-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-1996-469654), em vigor a partir de 1996-05-12
