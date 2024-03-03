@@ -26,27 +26,27 @@
 | Magyarország | Okleveles állatorvos doktor oklevél (dr. vet) | Felsőoktatási intézmény |  | 1.5.2004 |
 | Malta | Liċenzja ta’ Kirurgu Veterinarju | Kunsill tal-Kirurġi Veterinarji |  | 1.5.2004 |
 | Nederland | Getuigschrift van met goed gevolg afgelegd diergeneeskundig/veeartsenijkundig examen |  |  | 21.12.1980 |
-|  | Masterdiploma diergeneeskunde/Medicinae Veterinariae/Master’s degree in Veterinary Medicine [(^8^)](http://publications.europa.eu/resource/cellar/7ea5f4a1-77e7-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0205) | Faculteit Diergeneeskunde |  |  |
+|  | Masterdiploma diergeneeskunde/Medicinae Veterinariae/Master’s degree in Veterinary Medicine [(^8^)](http://publications.europa.eu/resource/cellar/f1d5de2d-db22-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0206) | Faculteit Diergeneeskunde |  |  |
 | Österreich | — Diplom-Tierarzt — Magister medicinae veterinariae | Universität |  | 1.1.1994 |
 | Polska | Dyplom lekarza weterynarii | 1. Szkoła Główna Gospodarstwa Wiejskiego w Warszawie |  | 1.5.2004 |
-|  |  | 2. Akademia Rolnicza we Wrocławiu [(^1^)](http://publications.europa.eu/resource/cellar/7ea5f4a1-77e7-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0198) |  |  |
-|  |  | 3. Uniwersytet Przyrodniczy we Wrocławiu [(^2^)](http://publications.europa.eu/resource/cellar/7ea5f4a1-77e7-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0199) |  |  |
-|  |  | 4. Akademia Rolnicza w Lublinie [(^3^)](http://publications.europa.eu/resource/cellar/7ea5f4a1-77e7-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0200) |  |  |
-|  |  | 5. Uniwersytet Przyrodniczy w Lublinie [(^4^)](http://publications.europa.eu/resource/cellar/7ea5f4a1-77e7-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0201) |  |  |
+|  |  | 2. Akademia Rolnicza we Wrocławiu [(^1^)](http://publications.europa.eu/resource/cellar/f1d5de2d-db22-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0199) |  |  |
+|  |  | 3. Uniwersytet Przyrodniczy we Wrocławiu [(^2^)](http://publications.europa.eu/resource/cellar/f1d5de2d-db22-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0200) |  |  |
+|  |  | 4. Akademia Rolnicza w Lublinie [(^3^)](http://publications.europa.eu/resource/cellar/f1d5de2d-db22-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0201) |  |  |
+|  |  | 5. Uniwersytet Przyrodniczy w Lublinie [(^4^)](http://publications.europa.eu/resource/cellar/f1d5de2d-db22-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0202) |  |  |
 |  |  | 6. Uniwersytet Warmińsko-Mazurski w Olsztynie |  |  |
-|  |  | 7. Uniwersytet Przyrodniczy w Poznaniu [(^6^)](http://publications.europa.eu/resource/cellar/7ea5f4a1-77e7-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0203) |  |  |
-|  |  | 8. Uniwersytet Rolniczy im. Hugona Kołłątaja w Krakowie oraz Uniwersytet Jagielloński w Krakowie [(^7^)](http://publications.europa.eu/resource/cellar/7ea5f4a1-77e7-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0204) |  |  |
+|  |  | 7. Uniwersytet Przyrodniczy w Poznaniu [(^6^)](http://publications.europa.eu/resource/cellar/f1d5de2d-db22-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0204) |  |  |
+|  |  | 8. Uniwersytet Rolniczy im. Hugona Kołłątaja w Krakowie oraz Uniwersytet Jagielloński w Krakowie [(^7^)](http://publications.europa.eu/resource/cellar/f1d5de2d-db22-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0205) |  |  |
 | Portugal | — Carta de curso de licenciatura em medicina veterinária — Carta de mestrado integrado em medicina veterinária | Universidade |  | 1.1.1986 |
-| România | Diplomă de licență de doctor medic veterinar Diplomă de licență și master de doctor medic veterinar | Universități Ministerul Educatiei Nationale [(^5^)](http://publications.europa.eu/resource/cellar/7ea5f4a1-77e7-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0202) |  | 1.1.2007 |
+| România | Diplomă de licență de doctor medic veterinar Diplomă de licență și master de doctor medic veterinar | Universități Ministerul Educatiei Nationale [(^5^)](http://publications.europa.eu/resource/cellar/f1d5de2d-db22-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0203) |  | 1.1.2007 |
 | Slovenija | Diploma, s katero se podeljuje strokovni naslov “doktor veterinarske medicine/doktorica veterinarske medicine” | Univerza | Spričevalo o opravljenem državnem izpitu s področja veterinarstva | 1.5.2004 |
 | Slovensko | Vysokoškolský diplom o udelení akademického titulu “doktor veterinárskeho lekárstva” (“MVDr.”) | Univerzita |  | 1.5.2004 |
 | Suomi/Finland | Eläinlääketieteen lisensiaatin tutkinto/Veterinärmedicine licentiatexamen | Yliopisto |  | 1.1.1994 |
 | Sverige | Veterinärexamen | Sveriges Lantbruksuniversitet |  | 1.1.1994 |
-| United Kingdom | 1. Bachelor of Veterinary Science (BVSc) [(^9^)](http://publications.europa.eu/resource/cellar/7ea5f4a1-77e7-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0206) | 1. University of Bristol |  | 21.12.1980 |
-|  | 2. Bachelor of Veterinary Science (BVSc) [(^9^)](http://publications.europa.eu/resource/cellar/7ea5f4a1-77e7-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0206) | 2. University of Liverpool |  |  |
-|  | 3. Bachelor of Veterinary Medicine (Vet MB) [(^9^)](http://publications.europa.eu/resource/cellar/7ea5f4a1-77e7-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0206) | 3. University of Cambridge |  |  |
-|  | 4. Bachelor of Veterinary Medicine and Surgery (BVM&S) [(^9^)](http://publications.europa.eu/resource/cellar/7ea5f4a1-77e7-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0206) | 4. University of Edinburgh |  |  |
-|  | 5. Bachelor of Veterinary Medicine and Surgery (BVMS) [(^9^)](http://publications.europa.eu/resource/cellar/7ea5f4a1-77e7-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0206) | 5. University of Glasgow |  |  |
-|  | 6. Bachelor of Veterinary Medicine (BvetMed) [(^9^)](http://publications.europa.eu/resource/cellar/7ea5f4a1-77e7-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0206) | 6. University of London |  |  |
-|  | 7. Bachelor of Veterinary Medicine and Bachelor of Veterinary Surgery (B.V.M., B.V.S.) [(^9^)](http://publications.europa.eu/resource/cellar/7ea5f4a1-77e7-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0206) | 7. University of Nottingham |  |  |
+| United Kingdom | 1. Bachelor of Veterinary Science (BVSc) [(^9^)](http://publications.europa.eu/resource/cellar/f1d5de2d-db22-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0207) | 1. University of Bristol |  | 21.12.1980 |
+|  | 2. Bachelor of Veterinary Science (BVSc) [(^9^)](http://publications.europa.eu/resource/cellar/f1d5de2d-db22-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0207) | 2. University of Liverpool |  |  |
+|  | 3. Bachelor of Veterinary Medicine (Vet MB) [(^9^)](http://publications.europa.eu/resource/cellar/f1d5de2d-db22-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0207) | 3. University of Cambridge |  |  |
+|  | 4. Bachelor of Veterinary Medicine and Surgery (BVM&S) [(^9^)](http://publications.europa.eu/resource/cellar/f1d5de2d-db22-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0207) | 4. University of Edinburgh |  |  |
+|  | 5. Bachelor of Veterinary Medicine and Surgery (BVMS) [(^9^)](http://publications.europa.eu/resource/cellar/f1d5de2d-db22-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0207) | 5. University of Glasgow |  |  |
+|  | 6. Bachelor of Veterinary Medicine (BvetMed) [(^9^)](http://publications.europa.eu/resource/cellar/f1d5de2d-db22-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0207) | 6. University of London |  |  |
+|  | 7. Bachelor of Veterinary Medicine and Bachelor of Veterinary Surgery (B.V.M., B.V.S.) [(^9^)](http://publications.europa.eu/resource/cellar/f1d5de2d-db22-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0207) | 7. University of Nottingham |  |  |
 | (^1^) Válido até 22 de novembro de 2006. (^2^) Desde 23.11.2006. (^3^) Válido até 10 de abril de 2008. (^4^) Desde 11.4.2008. (^5^) Desde 10.1.2011. (^6^) Desde 1.10.2011. (^7^) Desde 1.10.2012. (^8^) Desde 31.12.2012. (^9^) Emitido antes de 1.1.2021. |  |  |  |  |

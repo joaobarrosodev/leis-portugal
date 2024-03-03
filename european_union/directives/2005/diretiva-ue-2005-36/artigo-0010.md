@@ -4,7 +4,7 @@ O presente capítulo aplicar-se-á a todas as profissões não abrangidas pelos 
 
 a) No caso das actividades enumeradas no anexo IV, sempre que o migrante não satisfaça os requisitos estabelecidos nos artigos 17.º, 18.º e 19.º;
 
-b) No caso dos médicos com formação de base, médicos especialistas, enfermeiros responsáveis por cuidados gerais, dentistas, dentistas especialistas, veterinários, parteiras, farmacêuticos e arquitectos, sempre que o migrante não satisfaça os requisitos de prática profissional efectiva e lícita a que se referem os artigos 23.º, 27.º, 33.º, 37.º, 39.º, 43.º e 49.º;
+b) No caso dos médicos com formação de base, médicos especialistas, enfermeiros responsáveis por cuidados gerais, dentistas, dentistas especialistas, veterinários, parteiras, farmacêuticos e arquitetos, sempre que o migrante não satisfaça os requisitos de prática profissional efetiva e lícita a que se referem os artigos 23.º, 27.º, 33.º, 33.º-A, 37.º, 39.º, 43.º e 49.º;
 
 c) No caso dos arquitectos, sempre que o migrante possua um título de formação não enumerado no ponto 5.7 do anexo V;
 
