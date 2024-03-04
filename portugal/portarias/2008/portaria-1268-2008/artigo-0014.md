@@ -1,0 +1,5 @@
+###### Artigo 14.º
+
+Quando as folhas de registo constantes do livro de obra e autenticadas pela entidade licenciadora, quer para registo de factos e observações, quer para registo das principais características da edificação e das soluções construtivas, sejam insuficientes para a inclusão de todas os factos a registar na execução da obra, o titular do alvará de licença ou do título de admissão de comunicação prévia requer junto daquela a autenticação de folhas adicionais, ou de folhas de livro encadernado adicional, nos termos da alínea d) do n.º 1.º, em número não inferior a 10, para as primeiras, ou a 5, para as segundas, com numeração sequencial à última folha do livro de obra existente, devendo, para este efeito, apresentar o livro de obra junto da entidade licenciadora, que faz menção do aditamento no termo das folhas preenchidas.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 71-C/2024 - Diário da República n.º 41/2024, 1º Suplemento, Série I de 2024-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/71-c-2024-853867973), em vigor a partir de 2024-03-04
