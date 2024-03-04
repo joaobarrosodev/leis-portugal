@@ -2,7 +2,7 @@
 
 1 - A entidade gestora da operação de reabilitação urbana pode exercer, para efeitos de execução da operação de reabilitação urbana e nos termos do disposto nos artigos seguintes, os seguintes poderes:
 
-a) Licenciamento e admissão de comunicação prévia de operações urbanísticas e autorização de utilização;
+a) Licenciamento e admissão de comunicação prévia de operações urbanísticas;
 
 b) Inspecções e vistorias;
 
@@ -17,5 +17,7 @@ e) Recepção das cedências ou compensações devidas.
 3 - No caso da delegação de poderes prevista no número anterior, o órgão executivo da entidade gestora pode subdelegar no seu presidente as competências que, de acordo com o disposto no regime jurídico da urbanização e da edificação, aprovado pelo Decreto-Lei n.º 555/99, de 16 de Dezembro, são directamente cometidas ao presidente da câmara municipal ou neste delegáveis pela câmara municipal.
 
 4 - Os poderes referidos no n.º 1 devem ser exercidos em observância do disposto nos artigos constantes da presente secção, nomeadamente no que concerne a consulta a entidades externas, protecção do existente e responsabilidade e qualidade da construção.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 32/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/32-2012-175306)

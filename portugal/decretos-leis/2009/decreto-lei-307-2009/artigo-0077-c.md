@@ -6,7 +6,7 @@ a) A realização de operação urbanística de reabilitação urbana sujeita a 
 
 b) A realização de quaisquer operações urbanísticas de reabilitação de edifícios em desconformidade com o respetivo projeto ou com as condições da admissão da comunicação prévia;
 
-c) A ocupação de edifícios ou das suas frações autónomas objeto do presente decreto-lei sem autorização de utilização, quando exigida, ou em desacordo com o uso nela fixado;
+c) (Revogada.)
 
 d) As falsas declarações dos autores e coordenadores de projetos no termo de responsabilidade relativamente à observância das normas técnicas gerais e específicas de construção, bem como das disposições legais e regulamentares aplicáveis ao projeto;
 
@@ -33,5 +33,7 @@ h) A subscrição de projeto da autoria de quem, por razões de ordem técnica, 
 6 - A negligência é punível, sendo os limites mínimos e máximos das coimas reduzidos para metade.
 
 7 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 32/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/32-2012-175306), em vigor a partir de 2012-09-13

@@ -178,7 +178,7 @@
 
 [Artigo 53.º-F — Proteção do existente](artigo-0053-f.md)
 
-[Artigo 53.º-G — Autorização de utilização](artigo-0053-g.md)
+[Artigo 53.º-G — Utilização](artigo-0053-g.md)
 
 #### Secção II — Instrumentos de política urbanística
 

@@ -12,7 +12,9 @@ b) Fundamentar a não observância dessas normas.
 
 4 - (Revogado).
 
-5 - O modelo do termo de responsabilidade referido nos n.os 2 e 3 é aprovado por portaria dos membros do Governo responsáveis pelas áreas das autarquias locais, da economia e do ordenamento do território.
+5 - O modelo do termo de responsabilidade referido nos n.os 2 e 3 é aprovado por portaria dos membros do Governo responsáveis pelas áreas da modernização administrativa, da economia, da habitação, das autarquias locais e do ordenamento do território.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07
 

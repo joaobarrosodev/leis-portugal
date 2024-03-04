@@ -14,7 +14,7 @@ b) A preparação dos processos expropriativos que se revelem necessários para 
 
 c) A repartição dos encargos decorrentes das indemnizações devidas pelas expropriações;
 
-d) A obrigação de preparar os projectos de operações urbanísticas a submeter a controlo prévio, de os submeter a controlo prévio, de promover as operações urbanísticas compreendidas nas acções de reabilitação e de requerer as respectivas autorizações de utilização;
+d) A obrigação de preparar os projetos de operações urbanísticas a submeter a controlo prévio, quando aplicável, de os submeter a controlo prévio, de promover as operações urbanísticas compreendidas nas ações de reabilitação.
 
 e) Os prazos em que as obrigações das partes devem ser cumpridas;
 
@@ -31,5 +31,7 @@ i) As garantias de boa execução do contrato a prestar pela entidade contratada
 6 - (Revogado.)
 
 7 - O recurso ao contrato de reabilitação urbana deve ser precedido de negociação prévia, na medida do possível, com todos os interessados envolvidos de modo que estes possam assumir um compromisso com a entidade gestora no sentido da reabilitação dos seus imóveis.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/32-2012-175306), em vigor a partir de 2012-09-13
