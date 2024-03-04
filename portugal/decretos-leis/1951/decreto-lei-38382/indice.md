@@ -14,6 +14,8 @@
 
 [Artigo 1.º](regulamento-geral-das-edificacoes-urbanas/artigo-0001.md)
 
+[Artigo 1.º-A — Construção modular](regulamento-geral-das-edificacoes-urbanas/artigo-0001-a.md)
+
 [Artigo 2.º](regulamento-geral-das-edificacoes-urbanas/artigo-0002.md)
 
 [Artigo 3.º](regulamento-geral-das-edificacoes-urbanas/artigo-0003.md)
@@ -164,7 +166,7 @@
 
 [Artigo 65.º](regulamento-geral-das-edificacoes-urbanas/artigo-0065.md)
 
-[Artigo 66](regulamento-geral-das-edificacoes-urbanas/artigo-0066.md)
+[Artigo 66.º](regulamento-geral-das-edificacoes-urbanas/artigo-0066.md)
 
 [Artigo 67.º](regulamento-geral-das-edificacoes-urbanas/artigo-0067.md)
 

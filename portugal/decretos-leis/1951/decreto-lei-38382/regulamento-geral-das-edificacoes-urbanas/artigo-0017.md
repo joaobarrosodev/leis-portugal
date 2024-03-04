@@ -1,6 +1,6 @@
 ###### Artigo 17.º
 
-1 - As edificações devem ser construídas e intervencionadas de modo a garantir a satisfação das exigências essenciais de resistência mecânica e estabilidade, de segurança na sua utilização e em caso de incêndio, de higiene, saúde e protecção do ambiente, de protecção contra o ruído, de economia de energia, de isolamento térmico e das demais exigências estabelecidas no presente Regulamento ou em legislação específica, nomeadamente de funcionalidade, de durabilidade e outras.
+1 - As edificações devem ser construídas e intervencionadas de modo a garantir a satisfação das exigências essenciais de resistência mecânica e estabilidade, de segurança na sua utilização e em caso de incêndio, de higiene, saúde e proteção do ambiente, de proteção contra o ruído, de economia de energia, de isolamento térmico, em matéria de acessibilidades, de ventilação e das demais exigências estabelecidas no presente Regulamento ou em legislação específica, nomeadamente de funcionalidade, de durabilidade e outras.
 
 2 - A qualidade, a natureza e o modo de aplicação dos materiais utilizados na construção das edificações novas e nas intervenções devem respeitar as regras de construção e da regulamentação aplicável, garantindo que as edificações satisfaçam as condições e exigências referidas no número anterior em conformidade com as especificações técnicas do projecto de execução.
 
@@ -15,6 +15,8 @@
 7 - A necessidade de repetir qualquer dos ensaios e inspecções referidos nos n.os 4 e 6 deve ser devidamente fundamentada pelo Laboratório Nacional de Engenharia Civil.
 
 8 - As homologações são concedidas sempre que os requisitos enunciados no anexo i do Decreto-Lei n.º 113/93, de 10 de Abril, se revelem preenchidos.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 50/2008 - Diário da República n.º 56/2008, Série I de 2008-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2008-246551), em vigor a partir de 2008-03-20
 
