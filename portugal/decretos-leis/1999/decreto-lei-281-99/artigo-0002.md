@@ -15,3 +15,5 @@ b) O transmitente declare que a construção se encontra concluída, que não es
 5 - O disposto no número anterior não é aplicável à transmissão de fracções autónomas de prédios urbanos constituídos em propriedade horizontal nem a moradias unifamiliares.
 
 6 - O notário deve consignar no documento o número e a data de emissão da licença de construção e o respectivo prazo de validade, bem como a advertência aos outorgantes sobre o teor dos n.os 2 e 3 do presente artigo e do artigo seguinte.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04

@@ -8,4 +8,6 @@
 
 4 - A apresentação de autorização de utilização nos termos do n.º 1 é dispensada se a existência desta estiver anotada no registo predial e o prédio não tiver sofrido alterações.
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
