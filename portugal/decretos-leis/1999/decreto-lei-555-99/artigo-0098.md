@@ -2,7 +2,7 @@
 
 1 - Sem prejuízo da responsabilidade civil, criminal ou disciplinar, são puníveis como contra-ordenação:
 
-a) A realização de quaisquer operações urbanísticas sujeitas a prévio licenciamento sem o respectivo alvará de licenciamento, excepto nos casos previstos nos artigos 81.º e 113.º;
+a) (Revogada.)
 
 b) A realização de quaisquer operações urbanísticas em desconformidade com o respetivo projeto ou com as condições do licenciamento ou da comunicação prévia;
 
@@ -67,6 +67,10 @@ t) A deterioração dolosa da edificação pelo proprietário ou por terceiro ou
 12 - Após o decurso dos prazos do recurso de impugnação judicial e de pagamento voluntário da coima, segue-se o regime de execução de obrigações pecuniárias, previsto no artigo 179.º do Código de Procedimento Administrativo.
 
 > Nota: [Artigo 13.º, Lei n.º 118/2019 - Diário da República n.º 178/2019, Série I de 2019-09-17](https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731) A alteração efetuada ao presente artigo aplica-se aos processos que deram entrada a partir de 1 de setembro de 2016 em que não tenha havido penhora.
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 118/2019 - Diário da República n.º 178/2019, Série I de 2019-09-17](https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731), em vigor a partir de 2019-11-16.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
 

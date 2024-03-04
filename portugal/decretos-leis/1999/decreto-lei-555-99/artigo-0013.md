@@ -30,6 +30,12 @@ a) Obter comprovativo eletrónico da promoção ou não promoção da consulta d
 
 b) Promover diretamente a consulta das entidades externas.
 
+14 - Quando as consultas, pareceres ou autorizações tiverem lugar, o procedimento administrativo deve continuar durante o lapso temporal que medeia entre o pedido de parecer, autorização ou consulta e a sua emissão ou o decurso do respetivo prazo.
+
+15 - Quando as consultas, pareceres ou autorizações previstas no presente artigo incidirem sobre áreas geográficas que não sejam abrangidas pelo regime jurídico que motivou o pedido de consulta, de parecer ou autorização, as mesmas devem ser desconsideradas e o procedimento prosseguir, considerando-se haver concordância da entidade consultada.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04.
+
 > Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 97/2017 - Diário da República n.º 154/2017, Série I de 2017-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2017-107987278), em vigor a partir de 2018-01-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.

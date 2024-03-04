@@ -32,6 +32,8 @@ o) «Zona urbana consolidada» a zona caracterizada por uma densidade de ocupaç
 
 p) «Arrendamento forçado», o arrendamento de edifícios ou frações autónomas, assumido por uma entidade administrativa, pelo prazo estritamente necessário para o efeito, com o objetivo de garantir o ressarcimento das despesas incorridas com a realização de obras coercivas, através do recebimento das rendas relativas a contrato previamente existente à intervenção que se mantenha em vigor ou, quando este não exista ou tenha cessado a sua vigência, pela celebração de novo contrato.
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66/2019 - Diário da República n.º 97/2019, Série I de 2019-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2019-122349220), em vigor a partir de 2019-06-20.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.

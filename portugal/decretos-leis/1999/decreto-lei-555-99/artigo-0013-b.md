@@ -10,4 +10,6 @@
 
 5 - A utilização da plataforma eletrónica referida no n.º 1 do artigo 8.º-A pelo interessado para os efeitos previstos no n.º 1 faz-se em termos a regulamentar na portaria a que se refere o mesmo número.
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
+
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.

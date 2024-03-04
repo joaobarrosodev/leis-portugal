@@ -1,8 +1,8 @@
 ###### Artigo 116.º — Taxa pela realização, manutenção e reforço de infra-estruturas urbanísticas
 
-1 - A emissão dos alvarás de licença e autorização de utilização previstas no presente diploma estão sujeitas ao pagamento das taxas a que se refere a alínea b) do artigo 6.º da Lei n.º 53-E/2006, de 29 de dezembro, alterada pelas Leis n.os 64-A/2008, de 31 de dezembro, e 117/2009, de 29 de dezembro.
+1 - (Revogado.)
 
-2 - A emissão do alvará de licença e a comunicação prévia de loteamento estão sujeitas ao pagamento das taxas a que se refere a alínea a) do artigo 6.º da Lei n.º 53-E/2006, de 29 de dezembro, alterada pelas Leis n.os 64-A/2008, de 31 de dezembro, e 117/2009, de 29 de dezembro.
+2 - (Revogado.)
 
 3 - A emissão do alvará de licença e a comunicação prévia de obras de construção ou ampliação em área não abrangida por operação de loteamento estão igualmente sujeitas ao pagamento da taxa referida no número anterior.
 
@@ -15,6 +15,10 @@ a) Programa plurianual de investimentos municipais na execução, manutenção e
 b) Diferenciação das taxas aplicáveis em função dos usos e tipologias das edificações e, eventualmente, da respectiva localização e correspondentes infra-estruturas locais.
 
 6 - (Revogado.)
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2010 - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), em vigor a partir de 2010-06-28.
 

@@ -1,12 +1,20 @@
 ###### Artigo 82.º — Ligação às redes públicas
 
-1 - Os alvarás a que se referem os n.os 1 e 4 do artigo 77.º e a notificação referida no n.º 5 do artigo anterior constituem título bastante para instruir os pedidos de ligação dos sistemas de água, de saneamento, de gás, de eletricidade e de telecomunicações, podendo os requerentes optar, mediante autorização das entidades gestoras, pela realização das obras indispensáveis à sua concretização nas condições regulamentares e técnicas definidas por aquelas entidades.
+1 - Uma vez efetuado o pagamento das taxas, cujo recibo titula a operação urbanística, o requerente solicita às entidades gestoras a ligação dos sistemas de água, de saneamento, de gás, de eletricidade e de telecomunicações, podendo os requerentes optar, mediante autorização das entidades gestoras, pela realização das obras indispensáveis à sua concretização nas condições regulamentares e técnicas definidas por aquelas entidades.
 
 2 - No caso de obras sujeitas a comunicação prévia, constitui título bastante para os efeitos previstos no número anterior a apresentação dos documentos referidos no n.º 2 do artigo 74.º
 
-3 - Até à apresentação do alvará de autorização de utilização, as ligações referidas no número anterior são efetuadas pelo prazo fixado no alvará respetivo ou no título da comunicação prévia, e apenas podem ser prorrogadas pelo período correspondente à prorrogação daquele prazo, salvo nos casos em que aquele alvará não haja sido emitido por razões exclusivamente imputáveis à câmara municipal.
+3 - (Revogado.)
 
 4 - No caso de obras sujeitas a comunicação prévia, se for necessária a compatibilização de projetos com as infraestruturas existentes ou a sua realização no caso de inexistência, estas são promovidas pela entidade prestadora ou pelo requerente, nos termos da parte final do n.º 1.
+
+5 - As ligações à rede de água, eletricidade e gás, telecomunicações e esgotos podem ainda ser efetuadas por empresas certificadas pelas entidades responsáveis por essas redes, casos em que fica o interessado dispensado de qualquer formalidade.
+
+6 - Para efeitos do número anterior, as entidades gestoras de redes de água, esgotos, eletricidade, telecomunicações ou gás, disponibilizam no seu sítio na Internet uma lista, com pelo menos sete empresas habilitadas a proceder à ligação à rede.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2010 - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), em vigor a partir de 2010-06-28.
 

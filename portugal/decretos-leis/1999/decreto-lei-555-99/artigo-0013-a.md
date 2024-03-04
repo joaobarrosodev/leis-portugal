@@ -8,11 +8,7 @@
 
 4 - (Revogado.)
 
-5 - Os prazos referidos nos números anteriores suspendem-se, por uma única vez, nas seguintes situações:
-
-a) Quando as entidades consultadas verificarem que existem omissões ou irregularidades no requerimento e nos elementos instrutórios cuja junção é obrigatória e requererem à CCDR, no prazo de 8 dias, que convide o requerente a supri-las, no prazo de 15 dias, retomando o seu curso com a receção pela entidade consultada dos elementos adicionais solicitados ou com o indeferimento do requerimento de aperfeiçoamento pela CCDR;
-
-b) Quando as entidades consultadas estejam, por força de compromissos assumidos no âmbito de tratados internacionais, ou de obrigação decorrente da legislação comunitária, sujeitas à obtenção de parecer prévio de entidade sediada fora do território nacional, devendo essa circunstância ser comunicada à CCDR e não podendo a suspensão ter uma duração superior a 20 dias.
+5 - (Revogado.)
 
 6 - Caso não existam posições divergentes entre as entidades consultadas, a CCDR toma a decisão final no prazo de cinco dias a contar do fim do prazo previsto no n.º 3.
 
@@ -33,6 +29,8 @@ b) Quando as entidades consultadas estejam, por força de compromissos assumidos
 14 - Caso a CCDR não cumpra o prazo previsto no número anterior, considera-se que as consultas tiveram um sentido favorável.
 
 > Nota: [Artigo 8.º, Decreto-Lei n.º 26/2010 - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626) A alteração introduzida ao n.º 1 do presente artigo entra em vigor a 27 de junho de 2011.
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04.
 
 > Retificado pelo/a [Declaração de Retificação n.º 46-A/2014 - Diário da República n.º 217/2014, 1º Suplemento, Série I de 2014-11-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-a-2014-58815340), em vigor a partir de 2015-01-07.
 

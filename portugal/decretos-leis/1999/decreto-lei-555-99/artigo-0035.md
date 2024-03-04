@@ -6,7 +6,7 @@
 
 3 - (Revogado.)
 
-4 - Os elementos instrutórios da comunicação prévia são regulados por portaria dos membros do Governo responsáveis pelas áreas do ordenamento do território e da administração local, neles se incluindo obrigatoriamente o termo de responsabilidade subscrito por técnico legalmente habilitado que ateste o cumprimento das normas legais e regulamentares aplicáveis.
+4 - Os elementos instrutórios da comunicação prévia constam de portaria dos membros do Governo responsáveis pelas áreas da modernização administrativa, da construção, das autarquias locais e do ordenamento do território.
 
 5 - As operações urbanísticas objeto de comunicação prévia são disponibilizadas diariamente através da plataforma eletrónica referida no n.º 1 do artigo 8.º-A que emite o comprovativo eletrónico da sua apresentação.
 
@@ -17,6 +17,10 @@
 8 - Sem prejuízo do disposto nos números anteriores, a câmara municipal deve, em sede de fiscalização sucessiva, inviabilizar a execução das operações urbanísticas objeto de comunicação prévia e promover as medidas necessárias à reposição da legalidade urbanística, quando verifique que não foram cumpridas as normas e condicionantes legais e regulamentares, ou que estas não tenham sido precedidas de pronúncia, obrigatória nos termos da lei, das entidades externas competentes, ou que com ela não se conformem.
 
 9 - O dever de fiscalização previsto no número anterior caduca 10 anos após a data de emissão do título da comunicação prévia.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2010 - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), em vigor a partir de 2010-06-28.
 

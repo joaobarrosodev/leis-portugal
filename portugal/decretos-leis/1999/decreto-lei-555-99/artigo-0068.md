@@ -6,7 +6,11 @@ a) Violem o disposto em plano municipal ou intermunicipal de ordenamento do terr
 
 b) (Revogada.)
 
-c) Não tenham sido precedidas de consulta das entidades cujos pareceres, autorizações ou aprovações sejam legalmente exigíveis, bem como quando não estejam em conformidade com esses pareceres, autorizações ou aprovações.
+c) Não tenham sido precedidas de consulta das entidades cujos pareceres, autorizações ou aprovações sejam legalmente exigíveis, bem como quando não estejam em conformidade com esses pareceres, autorizações ou aprovações, desde que os pareceres tenham sido emanados dentro do prazo legalmente previsto.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2010 - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), em vigor a partir de 2010-06-28.
 

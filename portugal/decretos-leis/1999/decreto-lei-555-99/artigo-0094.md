@@ -10,4 +10,6 @@
 
 5 - A câmara municipal pode contratar com empresas privadas habilitadas a efectuar fiscalização de obras a realização das inspecções a que se refere o artigo seguinte, bem como as vistorias referidas no artigo 64.º
 
-6 - A celebração dos contratos referidos no número anterior depende da observância das regras constantes de decreto regulamentar, de onde consta o âmbito das obrigações a assumir pelas empresas, o respectivo regime da responsabilidade e as garantias a prestar.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04.

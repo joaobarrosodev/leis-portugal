@@ -6,6 +6,8 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
+[Artigo 1.º-A — Construção modular](artigo-0001-a.md)
+
 [Artigo 2.º — Definições](artigo-0002.md)
 
 [Artigo 3.º — Regulamentos municipais](artigo-0003.md)
@@ -14,7 +16,9 @@
 
 #### Secção I — Âmbito e competência
 
-[Artigo 4.º — Licença, comunicação prévia e autorização de utilização](artigo-0004.md)
+[Artigo 4.º — Licença e comunicação prévia](artigo-0004.md)
+
+[Artigo 4.º-A — Modelos de licença, de resposta à comunicação prévia e de atos](artigo-0004-a.md)
 
 [Artigo 5.º — Competência](artigo-0005.md)
 
@@ -30,7 +34,9 @@
 
 [Artigo 8.º — Procedimento](artigo-0008.md)
 
-[Artigo 8.º-A — Tramitação do procedimento através de sistema eletrónico](artigo-0008-a.md)
+[Artigo 8.º-A — Plataforma Eletrónica dos Procedimentos Urbanísticos](artigo-0008-a.md)
+
+[Artigo 8.º-B — Realização de passos e formalidades procedimentais em simultâneo](artigo-0008-b.md)
 
 [Artigo 9.º — Requerimento e instrução](artigo-0009.md)
 
@@ -47,6 +53,8 @@
 [Artigo 13.º-A — Parecer, aprovação ou autorização em razão da localização](artigo-0013-a.md)
 
 [Artigo 13.º-B — Consultas prévias](artigo-0013-b.md)
+
+[Artigo 13.º-C — Audiência prévia dos interessados](artigo-0013-c.md)
 
 ##### Subsecção II — Informação prévia
 
@@ -70,7 +78,7 @@
 
 [Artigo 22.º — Consulta pública](artigo-0022.md)
 
-[Artigo 23.º — Deliberação final](artigo-0023.md)
+[Artigo 23.º — Deliberação final, prazos e deferimento tácito](artigo-0023.md)
 
 [Artigo 24.º — Indeferimento do pedido de licenciamento](artigo-0024.md)
 
@@ -116,6 +124,8 @@
 
 [Artigo 40.º — Licença ou autorização de funcionamento](artigo-0040.md)
 
+[Artigo 40.º-A — Acompanhamento policial](artigo-0040-a.md)
+
 #### Secção III — Condições especiais de licenciamento ou comunicação prévia
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
@@ -126,7 +136,7 @@
 
 [Artigo 42.º — Parecer da CCDR](artigo-0042.md)
 
-[Artigo 43.º — Áreas para espaços verdes e de utilização colectiva, infra-estruturas e equipamentos](artigo-0043.md)
+[Artigo 43.º — Áreas para espaços verdes e de utilização coletiva, infraestruturas, equipamentos e habitação](artigo-0043.md)
 
 [Artigo 44.º — Cedências](artigo-0044.md)
 
@@ -174,9 +184,15 @@
 
 [Artigo 62.º — Âmbito](artigo-0062.md)
 
-[Artigo 63.º — Instrução do pedido](artigo-0063.md)
+[Artigo 62.º-A — Utilização após operação urbanística sujeita a controlo prévio](artigo-0062-a.md)
 
-[Artigo 64.º — Concessão da autorização de utilização](artigo-0064.md)
+[Artigo 62.º-B — Alteração à utilização de edifícios sem operação urbanística prévia](artigo-0062-b.md)
+
+[Artigo 62.º-C — Utilização de edifícios isentos de controlo prévio urbanístico](artigo-0062-c.md)
+
+[Artigo 63.º — Instrução da comunicação prévia com prazo para utilização sem operação urbanística prévia](artigo-0063.md)
+
+[Artigo 64.º — Tramitação e efeitos da comunicação prévia com prazo](artigo-0064.md)
 
 [Artigo 65.º — Realização da vistoria](artigo-0065.md)
 
@@ -210,7 +226,7 @@
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
 
-[Artigo 74.º — Título da licença, da comunicação prévia e da autorização de utilização](artigo-0074.md)
+[Artigo 74.º — Títulos da licença e da comunicação prévia](artigo-0074.md)
 
 [Artigo 75.º — Competência](artigo-0075.md)
 
@@ -302,9 +318,9 @@
 
 [Artigo 102.º-B — Embargo](artigo-0102-b.md)
 
-[Artigo 104.º — Caducidade do embargo](artigo-0104.md)
-
 [Artigo 103.º — Efeitos do embargo](artigo-0103.md)
+
+[Artigo 104.º — Caducidade do embargo](artigo-0104.md)
 
 [Artigo 105.º — Trabalhos de correcção ou alteração](artigo-0105.md)
 

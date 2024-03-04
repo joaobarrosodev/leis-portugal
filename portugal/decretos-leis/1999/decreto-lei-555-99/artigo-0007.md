@@ -2,17 +2,35 @@
 
 1 - Estão igualmente isentas de controlo prévio:
 
-a) As operações urbanísticas promovidas pelas autarquias locais e suas associações em área abrangida por plano municipal ou intermunicipal de ordenamento do território;
+a) As operações urbanísticas e as operações de loteamento promovidas pelas autarquias locais, suas associações e pelas empresas municipais ou intermunicipais, em área abrangida por plano municipal ou intermunicipal de ordenamento do território;
 
-b) As operações urbanísticas promovidas pelo Estado relativas a equipamentos ou infra-estruturas destinados à instalação de serviços públicos ou afectos ao uso directo e imediato do público, sem prejuízo do disposto no n.º 4;
+b) As operações urbanísticas e as operações de loteamento promovidas pelo Estado, pelos institutos públicos, incluindo fundos de investimento imobiliário públicos e, universidades e politécnicos e pelas empresas públicas, do setor empresarial do Estado e regional destinadas a:
 
-c) As obras de edificação ou demolição promovidas por institutos públicos ou entidades da Administração Pública que tenham por atribuições específicas a salvaguarda do património cultural ou a promoção e gestão do parque habitacional do Estado e que estejam directamente relacionadas com a prossecução destas atribuições;
+i) Equipamentos ou infraestruturas destinados à instalação de serviços públicos;
 
-d) As obras de edificação ou demolição promovidas por entidades públicas que tenham por atribuições específicas a administração das áreas portuárias ou do domínio público ferroviário ou aeroportuário, quando realizadas na respectiva área de jurisdição e directamente relacionadas com a prossecução daquelas atribuições;
+ii) Equipamentos ou infraestruturas afetos ao uso direto e imediato do público, sem prejuízo do disposto no n.º 4;
+
+iii) Equipamentos ou infraestruturas nas áreas portuárias ou do domínio público ferroviário ou aeroportuário na respetiva área de jurisdição e na prossecução das suas atribuições;
+
+iv) Equipamentos ou infraestruturas afetos à habitação ou para pessoas beneficiárias de políticas sociais, incluindo, residências para estudantes deslocados;
+
+v) Parques industriais, empresariais ou de logística, e similares, nomeadamente zonas empresariais responsáveis (ZER), zonas industriais e de logística;
+
+vi) Equipamentos ou infraestruturas para salvaguarda do património cultural;
+
+vii) Equipamentos ou infraestruturas do parque habitacional do Estado;
+
+c) (Revogada.)
+
+d) (Revogada.)
 
 e) As obras de edificação ou de demolição e os trabalhos promovidos por entidades concessionárias de obras ou serviços públicos, quando se reconduzam à prossecução do objecto da concessão;
 
-f) As operações urbanísticas promovidas por empresas públicas relativamente a parques empresariais e similares, nomeadamente zonas empresariais responsáveis (ZER), zonas industriais e de logística.
+f) (Revogada.)
+
+g) As obras de edificação e os trabalhos de remodelação de terrenos promovidos por cooperativas de habitação e outras entidades privadas para fins de habitação, desde que, na sequência de procedimento concursal, tenha sido celebrado acordo para a cedência do terreno por parte de uma entidade prevista na alínea b);
+
+h) As obras de construção e reabilitação respeitantes a estruturas residenciais para pessoas idosas, creches e no âmbito da Bolsa de Alojamento Urgente e Temporário quando as mesmas tenham financiamento público.
 
 2 - A execução das operações urbanísticas previstas no número anterior, com excepção das promovidas pelos municípios, fica sujeita a parecer prévio não vinculativo da câmara municipal, que deve ser emitido no prazo de 20 dias a contar da data da recepção do respectivo pedido.
 
@@ -31,6 +49,10 @@ f) As operações urbanísticas promovidas por empresas públicas relativamente 
 9 - Até cinco dias antes do início das obras que estejam isentas de controlo prévio, nos termos do presente artigo, o interessado deve notificar a câmara municipal dessa intenção, comunicando também a identidade da pessoa, singular ou coletiva, encarregada da execução dos mesmos, para efeitos de eventual fiscalização e de operações de gestão de resíduos de construção e demolição.
 
 > Nota: [Artigo 127.º, Lei n.º 5/2004 - Diário da República n.º 34/2004, Série I-A de 2004-02-10](https://diariodarepublica.pt/dr/detalhe/lei/5-2004-581061) A concessionária do serviço público de telecomunicações é excluída do âmbito de aplicação da alínea e) do n.º 1 do presente artigo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-01-01.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2010 - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), em vigor a partir de 2010-06-28.
 

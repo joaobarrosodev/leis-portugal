@@ -18,7 +18,9 @@ g) A instalação de painéis solares fotovoltaicos ou geradores eólicos associ
 
 h) A substituição dos materiais de revestimento exterior ou de cobertura ou telhado por outros que, conferindo acabamento exterior idêntico ao original, promovam a eficiência energética;
 
-i) Outras obras, como tal qualificadas em regulamento municipal.
+i) Outras obras, como tal qualificadas em regulamento municipal;
+
+j) A substituição dos materiais dos vãos por outros que, conferindo acabamento exterior idêntico ao original, promovam a eficiência energética.
 
 2 - Exceptuam-se do disposto no número anterior as obras e instalações em:
 
@@ -43,6 +45,8 @@ b) A cércea e raio do equipamento;
 c) O nível de ruído produzido pelo equipamento;
 
 d) Termo de responsabilidade onde o apresentante da notificação declare conhecer e cumprir as normas legais e regulamentares aplicáveis à instalação de geradores eólicos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-01-01.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2010 - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), em vigor a partir de 2010-06-28.
 

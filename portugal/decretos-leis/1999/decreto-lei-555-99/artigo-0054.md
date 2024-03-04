@@ -16,4 +16,12 @@ b) Reduzido, nos mesmos termos, em conformidade com o andamento dos trabalhos a 
 
 6 - O reforço ou a redução da caução, nos termos do n.º 4, não dá lugar à emissão de novo alvará ou a nova comunicação.
 
+7 - Quando tiver sido prestada garantia bancária por empreiteiro ao interessado, a câmara municipal e os emitentes da garantia estão obrigados a aceitar a cessão da posição contratual do interessado a favor do município, ficando o mesmo dispensado de prestação de nova caução.
+
+8 - Não existe a obrigação de prestação de caução pelas pessoas coletivas públicas e entidades do setor empresarial do Estado referidas no artigo 7.º
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
