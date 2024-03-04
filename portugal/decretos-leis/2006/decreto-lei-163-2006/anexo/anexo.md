@@ -668,9 +668,9 @@ Secção 3.3 - Edifícios de habitação - habitações:
 
 3.3.4 - Em cada habitação deve existir pelo menos uma instalação sanitária que satisfaça as seguintes condições:
 
-1) Deve ser equipada com, pelo menos, um lavatório, uma sanita, um bidé e uma banheira;
+1) (Revogado.)
 
-2) Em alternativa à banheira, pode ser instalada uma base de duche com 0,8 m por 0,8 m desde que fique garantido o espaço para eventual instalação da banheira;
+2) (Revogado.)
 
 3) A disposição dos aparelhos sanitários e as características das paredes devem permitir a colocação de barras de apoio caso os moradores o pretendam de acordo com o especificado no n.º 3) do n.º 2.9.4 para as sanitas, no n.º 5) do n.º 2.9.7 para a banheira e nos n.os 5) dos n.os 2.9.9 e 2.9.10 para a base de duche;
 
@@ -1005,3 +1005,5 @@ Secção 4.14 - Sinalização e orientação:
 2) Estar colocada centrada a uma altura do piso de 1,5 m, numa parede do patamar das escadas ou, se existir uma porta de acesso às escadas, do lado do puxador a uma distância da ombreira não superior a 0,3 m;
 
 3) Utilizar caracteres com uma altura não inferior a 0,06 m, salientes do suporte entre 0,005 m e 0,007 m, espessos (tipo negrito) e de cor contrastante com o fundo onde são aplicados.
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04, produz efeitos a partir de 2024-03-01
