@@ -18,8 +18,10 @@ e) Ajustar a dimensão e a configuração dos prédios à estrutura fundiária d
 
 f) Distribuir equitativamente, entre os proprietários, os benefícios e encargos resultantes da entrada em vigor do plano territorial;
 
-g) Localizar adequadamente as áreas necessárias à implantação de infraestruturas, equipamentos, espaços verdes ou outros espaços de utilização coletiva, designadamente as áreas de cedência obrigatória.
+g) Localizar adequadamente as áreas necessárias à implantação de infraestruturas, equipamentos, habitação pública, a custos controlados ou para arrendamento acessível, espaços verdes ou outros espaços de utilização coletiva, designadamente as áreas de cedência obrigatória.
 
 4 - Os proprietários do solo rústico podem, individualmente ou em associação, promover a reestruturação da propriedade, nomeadamente para reduzir ou eliminar os inconvenientes socioeconómicos da fragmentação e da dispersão da propriedade.
 
 5 - Os proprietários do solo urbano podem reestruturar a propriedade, nomeadamente promovendo o fracionamento ou reparcelamento de prédios destinados à construção urbana, mediante operações urbanísticas de loteamento que definam a edificabilidade e os prazos da sua concretização.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04

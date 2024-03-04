@@ -34,6 +34,8 @@
 
 [Artigo 10.º — Classificação e qualificação do solo](artigo-0010.md)
 
+[Artigo 10.º-A — Solo urbano](artigo-0010-a.md)
+
 [Artigo 11.º — Restrições de utilidade pública](artigo-0011.md)
 
 [Artigo 12.º — Áreas territoriais a reabilitar e a regenerar](artigo-0012.md)
