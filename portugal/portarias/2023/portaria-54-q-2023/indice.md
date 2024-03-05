@@ -24,7 +24,7 @@
 
 [Anexo II — Elegibilidade para efeitos das subparcelas de culturas permanentes e prados e pastagens permanentes](anexo-ii/anexo.md)
 
-[Anexo III — Requisitos legais de gestão - Lista de indicadores](anexo-iii/anexo.md)
+[Anexo III — (a que se refere o n.º 1 do artigo 6.º)](anexo-iii/anexo.md)
 
 [Anexo IV — (a que se refere o n.º 2 do artigo 6.º)](anexo-iv/anexo.md)
 

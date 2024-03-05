@@ -16,6 +16,8 @@ iii) Plantas da família das gramíneas do género do azevém (Lolium spp.), Fes
 
 iv) Plantas dos géneros identificados na subalínea anterior em mistura com outras plantas da família das gramíneas;
 
+v) Plantas da família das leguminosas, semeadas em estreme, que tradicionalmente são encontradas nas pastagens naturais;
+
 d) «Índice de qualificação fisiográfica da subparcela» (IQFP), o indicador que traduz a relação entre a morfologia da subparcela e o seu risco de erosão e consta da identificação da exploração (IE) do Sistema de Identificação Parcelar (iSIP);
 
 e) «Ocupações culturais», todas as ocupações definidas nos termos constantes do Anexo I à presente portaria, da qual faz parte integrante;
@@ -35,3 +37,5 @@ k) «Socalco ou terraço», plataforma com profundidade até 40 metros e com um 
 l) «Subparcelas isentas de reconversão», os prados e pastagens permanentes criadas no âmbito de compromissos ou obrigações ao abrigo das alíneas a) a e) do n.º 5 do artigo 5.º da Portaria [Pagamentos diretos dissociados] ou das intervenções estabelecidas nas portarias relativa ao domínio «C.1 - Gestão ambiental e climática» do eixo «C - Desenvolvimento rural - continente» e ao domínio «D.2. - Programas de ação em áreas sensíveis» do eixo «D - Abordagem territorial integrada - continente, ambos do PEPAC Portugal;
 
 m) «Terra Arável», a terra cultivada ou disponível para a produção vegetal, incluindo a terra em pousio, desde que num estado adequado para o pastoreio ou o seu cultivo, sem intervenção preparatória especial para além do uso dos métodos e máquinas agrícolas habituais.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 80-C/2024/1 - Diário da República n.º 45/2024, Suplemento, Série I de 2024-03-04](https://diariodarepublica.pt/dr/detalhe/portaria/80-c-2024-854130987), em vigor a partir de 2024-03-05, produz efeitos a partir de 2024-01-01

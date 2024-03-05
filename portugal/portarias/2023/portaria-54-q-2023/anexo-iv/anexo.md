@@ -22,7 +22,7 @@ b) A alteração de uso de subparcelas de prados e pastagens permanentes apenas 
 
 c) As novas subparcelas de prados e pastagens permanentes que tenham sido objeto de reconversão, através de permuta ou em resultado de reconversão nacional, ficam obrigadas a permanecer com essa ocupação, durante os cinco anos seguintes ao facto que lhes deu origem.
 
-6 - "Conversão automática para subparcela de prado e pastagem permanente" - Sempre que seja declarada, durante cinco anos consecutivos, uma subparcela de pousio ou com ervas e outras forrageiras herbáceas, e em que durante o esse período não foi registado qualquer pedido prévio de alteração de uso da subparcela em causa ao IFAP, I. P., a subparcela é convertida, automaticamente, para uma subparcela de prado e pastagem permanente, com exceção das subparcelas de pousio "Superfície de Interesse Ambiental e Ecológico".
+6 - ‘Conversão automática para subparcela de prado e pastagem permanente’ - Sempre que seja declarada, durante cinco anos consecutivos, uma subparcela de pousio ou com ervas e outras forrageiras herbáceas, a subparcela é convertida, automaticamente, para uma subparcela de prado e pastagem permanente, com exceção das subparcelas de pousio ‘Superfície de Interesse Ambiental e Ecológico’.
 
 BCAA 2 - Proteção das zonas húmidas e das turfeiras
 
@@ -86,19 +86,19 @@ b) As subparcelas quando sujeitas a trabalhos de preparação do solo para insta
 
 BCAA 7 - Rotação das culturas em terras aráveis, excluindo culturas sob água
 
-1 - «Rotação de culturas» - Nas subparcelas de terra arável deve observar-se a prática de rotação de culturas, sendo obrigatória uma alternância da cultura principal na mesma subparcela entre anos civis consecutivos, com exceção das subparcelas de prados temporários, semeados ou espontâneos, e pousios.
+1 - ‘Rotação de culturas’ - Nas subparcelas de terra arável deve observar-se a prática de rotação de culturas, sendo obrigatória uma alternância da cultura principal na mesma subparcela entre anos civis consecutivos, em pelo menos 75 % da terra arável da exploração, com exceção das subparcelas de prados temporários, semeados ou espontâneos, e pousios.
 
 2 - O cumprimento da norma «Rotação de culturas» é ainda assegurado por:
 
-a) Culturas secundárias, sendo que no caso de cultura principal ser de primavera-verão, as culturas secundárias devem permanecer na subparcela entre 15 de novembro do ano anterior e 1 de março do ano a que diz respeito o PU, incluindo os períodos de preparação para instalação das culturas secundárias;
+a) Culturas secundárias, sendo que no caso de a cultura principal ser de primavera-verão, a cultura secundária deve permanecer na subparcela, entre 15 de novembro do ano anterior e 31 de maio do ano a que diz respeito o PU, durante um período mínimo de três meses, incluindo os períodos de preparação para instalação das culturas secundárias, de acordo com o ciclo normal das culturas e sua finalidade;
 
-b) Nas subparcelas de terra arável exploradas em regime de sequeiro, ser permitido na mesma subparcela fazer a mesma cultura principal em 2 anos consecutivos desde que na exploração esteja implementado um ciclo de rotação de culturas igual a 3 anos;
+b) Nas subparcelas de terra arável exploradas em regime de sequeiro, ser permitido na mesma subparcela fazer a mesma cultura principal em dois anos consecutivos desde que na exploração esteja implementado um ciclo de rotação de culturas igual ou superior a três anos;
 
-c) «Diversificação de culturas» - Nas explorações com pelo menos 70 % da terra arável com compromissos ativos na intervenção agroambiental «Conservação do solo - sementeira direta» e que não sejam totalmente dedicadas a culturas sob água durante uma parte significativa do ano, ou durante uma parte significativa do ciclo da cultura, é obrigatória a realização de pelo menos três culturas distintas. A cultura principal não deve ocupar mais de 75 % das terras aráveis e as duas culturas principais não devem ocupar, juntas, mais de 95 % das terras aráveis.
+c) ‘Diversificação de culturas’ - Nas explorações com uma superfície de terra arável superior a 10 hectares, em que pelo menos 50 % da terra arável da exploração é semeada com recurso a técnicas de sementeira direta, e que não sejam totalmente dedicadas a culturas sob água durante uma parte significativa do ano, ou durante uma parte significativa do ciclo da cultura, é obrigatória a realização de pelo menos três culturas diferentes nessas terras aráveis. A cultura principal não deve ocupar mais de 75 % das terras aráveis e as duas culturas principais não devem ocupar, juntas, mais de 95 % das terras aráveis.
 
 3 - Para efeitos do número anterior, a opção prevista na alínea c) não pode ser conjugada com as restantes opções.
 
-4 - Entende-se por cultura distinta:
+4 - Entende -se por cultura diferente:
 
 a) A cultura de qualquer tipo de género definido na classificação botânica de culturas;
 
@@ -106,13 +106,13 @@ b) A cultura de inverno e a de primavera mesmo que pertençam ao mesmo género, 
 
 c) A cultura de qualquer tipo de espécie no caso das Brassicaceae, Solanaceae e Cucurbitaceae;
 
-d) O Triticum spelta como cultura distinta das culturas pertencentes ao mesmo género;
+d) O Triticum spelta como cultura diferente das culturas pertencentes ao mesmo género;
 
 e) Terras em pousio;
 
 f) Erva ou outras forrageiras herbáceas.
 
-5 - Para efeitos de cultura secundária as terras em pousio e os prados temporários espontâneos não são considerados cultura distinta.
+5 - Para efeitos de cultura secundária as terras em pousio e os prados temporários espontâneos não são considerados cultura diferente.
 
 6 - Para efeitos da alínea c) a verificação do cumprimento da diversificação de culturas é realizada no período compreendido de 1 de maio a 31 de julho do ano do PU.
 
@@ -125,6 +125,8 @@ b) As explorações em que mais de 75 % das terras aráveis sejam utilizadas par
 c) As explorações em que mais de 75 % da superfície agrícola elegível sejam prados e pastagens permanentes sem predominância de vegetação arbustiva, erva ou de outras forrageiras herbáceas, ou culturas sob água designadamente a cultura do arroz, ou sejam objeto de uma combinação destas ocupações culturais;
 
 d) As superfícies de terra arável certificadas em modo de produção biológico de acordo com o Regulamento (UE) 2018/848.
+
+8 - Para efeitos do n.º 2, as opções previstas nas alíneas a) e b) aplicam-se em pelo menos 75 % da terra arável da exploração, com exceção das subparcelas de prados temporários, semeados ou espontâneos, e pousios.
 
 BCAA 8 - Proteção e qualidade da biodiversidade e da paisagem
 
@@ -201,5 +203,7 @@ BCAA 9 - Proibição de conversão ou lavoura de prados permanentes designados c
 1 - «Manutenção de prados permanentes em Rede Natura 2000» - As subparcelas de prados permanentes, localizadas em zonas abrangidas pelas Diretivas Aves e Habitats, e que estejam classificados e identificados no iSIP como ambientalmente sensíveis, não podem ser convertidas para outros usos ou culturas, nem lavradas.
 
 2 - Sempre que se verifique que foram convertidas ou lavradas subparcelas de prados ambientalmente sensíveis o beneficiário é notificado da obrigação de reconversão das mesmas e do respetivo prazo, o qual não deve ser posterior à data prevista para apresentação do PU para o ano seguinte.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 80-C/2024/1 - Diário da República n.º 45/2024, Suplemento, Série I de 2024-03-04](https://diariodarepublica.pt/dr/detalhe/portaria/80-c-2024-854130987), em vigor a partir de 2024-03-05, produz efeitos a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 194/2023 - Diário da República n.º 131/2023, Série I de 2023-07-07](https://diariodarepublica.pt/dr/detalhe/portaria/194-2023-215338992), em vigor a partir de 2023-07-08, produz efeitos a partir de 2023-01-01

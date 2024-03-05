@@ -1,6 +1,6 @@
-## Anexo III — Requisitos legais de gestão - Lista de indicadores
+## Anexo III — (a que se refere o n.º 1 do artigo 6.º)
 
-(a que se refere o n.º 1 do artigo 6.º)
+Requisitos legais de gestão - Lista de indicadores
 
 Requisitos legais de gestão (RLG) que se aplicam aos beneficiários que recebem pagamentos diretos ao abrigo do Capítulo II ou pagamentos anuais ao abrigo dos artigos 70.º, 71.º e 72.º do Regulamento (UE) 2021/2115:
 
@@ -278,7 +278,7 @@ Regulamento (CE) 396/2005, relativo aos limites máximos de resíduos de pestici
 
 4 - Identificação do inimigo ou efeito a atingir;
 
-5 - Concentração ou dose aplicada do produto fitofarmacêutico;
+5 - Quantidade de produto aplicado (kg ou litros de produto comercial);
 
 6 - Datas de aplicação do produto fitofarmacêutico;
 
@@ -551,3 +551,5 @@ RLG 11 - Diretiva 98/58/CE do Conselho, de 20 de julho de 1998, relativa à prot
 (1) Podem ser utilizados os registos já existentes para outros efeitos.
 
 (2) Caso a exploração agrícola ou pecuária detenha a espécie suína, o cumprimento do requisito no que se refere ao corte de caudas desta espécie é observado no âmbito do RLG 10 relativo às normas mínimas de proteção de suínos.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 80-C/2024/1 - Diário da República n.º 45/2024, Suplemento, Série I de 2024-03-04](https://diariodarepublica.pt/dr/detalhe/portaria/80-c-2024-854130987), em vigor a partir de 2024-03-05, produz efeitos a partir de 2024-01-01
