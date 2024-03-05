@@ -1,6 +1,6 @@
-## Anexo IV — [a que se refere a alínea d) do n.º 6]
+## Anexo IV — Programa «Emparcelar para Ordenar»
 
-Programa «Emparcelar para Ordenar»
+[a que se refere a alínea d) do n.º 6]
 
 A estrutura fundiária em Portugal, marcada pela dispersão, fragmentação e pequena dimensão da propriedade, em particular a norte do Tejo, apresenta deficiências estruturais que comprometem a viabilidade e sustentabilidade económica das explorações, levando ao abandono da agricultura e a áreas de matos e floresta sem gestão. Este quadro de retração das atividades tradicionais, agravado pelo envelhecimento populacional, tem vindo a potenciar a tendência de abandono dos territórios rurais.
 

@@ -1,6 +1,6 @@
-## Anexo I — [a que se refere a alínea a) do n.º 6]
+## Anexo I — Programas de Reordenamento e Gestão da Paisagem
 
-Programas de Reordenamento e Gestão da Paisagem
+[a que se refere a alínea a) do n.º 6]
 
 O Programa de Reordenamento e Gestão da Paisagem (PRGP) é um instrumento que tem o objetivo de promover o ordenamento do território através da paisagem, revitalizar atividades e fomentar novos potenciais a partir dos recursos endógenos presentes e do incremento da multifuncionalidade, impulsionando as atividades económicas diretas e complementares relevantes e com valor na requalificação e gestão dos territórios. Para além da valorização dos produtos da floresta, silvopastorícia, caça e pesca, da agricultura e do fomento das atividades de turismo, lazer e recreio, pretende-se suportar o modelo de transformação da paisagem na valorização dos serviços dos ecossistemas prestados por estes territórios, designadamente a biodiversidade e o solo vivo, a infiltração da água e a salvaguarda da sua quantidade e qualidade, o sumidouro de carbono, e dos valores culturais.
 

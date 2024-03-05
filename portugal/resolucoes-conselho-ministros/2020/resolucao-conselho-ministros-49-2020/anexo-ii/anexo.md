@@ -1,6 +1,6 @@
-## Anexo II — [a que se refere a alínea b) do n.º 6]
+## Anexo II — Áreas integradas de gestão da paisagem
 
-Áreas integradas de gestão da paisagem
+[a que se refere a alínea b) do n.º 6]
 
 Os múltiplos desafios que se colocam aos territórios de floresta e de minifúndio - económicos, ambientais e sociais - a par dos resultados pouco expressivos que as medidas de política lançadas ao longo dos tempos têm tido nestes territórios, evidenciam a necessidade de uma abordagem integrada e territorial, que assegure uma resposta eficaz à necessidade premente de ordenamento da paisagem e de aumento da área florestal gerida, a uma escala que permita a redução da frequência de grandes incêndios.
 

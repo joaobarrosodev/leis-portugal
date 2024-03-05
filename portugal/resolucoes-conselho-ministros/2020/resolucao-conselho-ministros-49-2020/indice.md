@@ -4,12 +4,12 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — [a que se refere a alínea a) do n.º 6]](anexo-i/anexo.md)
+[Anexo I — Programas de Reordenamento e Gestão da Paisagem](anexo-i/anexo.md)
 
-[Anexo II — [a que se refere a alínea b) do n.º 6]](anexo-ii/anexo.md)
+[Anexo II — Áreas integradas de gestão da paisagem](anexo-ii/anexo.md)
 
-[Anexo III — [a que se refere a alínea c) do n.º 6]](anexo-iii/anexo.md)
+[Anexo III — Condomínio de Aldeia - Programa de Apoio às Aldeias Localizadas em Territórios de Floresta](anexo-iii/anexo.md)
 
-[Anexo IV — [a que se refere a alínea d) do n.º 6]](anexo-iv/anexo.md)
+[Anexo IV — Programa «Emparcelar para Ordenar»](anexo-iv/anexo.md)
 
-[Anexo V — (a que se refere o n.º 14)](anexo-v/anexo.md)
+[Anexo V — Modelo de financiamento das Operações Integradas de Gestão da Paisagem](anexo-v/anexo.md)
