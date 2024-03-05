@@ -30,6 +30,8 @@ m) Atividades de apoio à participação e cidadania;
 
 n) Atividades de apoio à tomada de decisão, incluindo a recolha e interpretação de informação necessária à mesma.
 
-2 - As atividades previstas na alínea h) do número anterior só podem ser realizadas no desenvolvimento das atividades letivas, nos termos a regulamentar pelos membros do Governo responsáveis pela área da educação e inclusão.
+2 - As atividades previstas na alínea h) do número anterior só podem ser realizadas no desenvolvimento das atividades letivas, nos termos a regulamentar pelos membros do Governo responsáveis pelas áreas da educação, segurança social e inclusão.
 
 3 - As atividades previstas no n.º 1, e em especial nas alíneas m) e n), não consubstanciam nem prejudicam o exercício da representação legal e respetivo regime jurídico.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 79/2024/1 - Diário da República n.º 45/2024, Série I de 2024-03-04](https://diariodarepublica.pt/dr/detalhe/portaria/79-2024-854054398), em vigor a partir de 2024-03-05, produz efeitos a partir de 2024-01-01

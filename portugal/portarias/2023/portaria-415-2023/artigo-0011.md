@@ -34,10 +34,12 @@ e) Ter conhecimento na área da saúde, nomeadamente ao nível do suporte básic
 
 7 - Os/as assistentes pessoais não podem ter, nem nunca ter tido, qualquer relação jurídica familiar de casamento, união de facto, adoção, parentesco ou afinidade até ao segundo grau da linha reta, ou quarto grau da linha colateral, com a pessoa destinatária da assistência pessoal.
 
-8 - Após o procedimento de seleção previsto no número anterior, cada CAVI procede à contratação dos/das assistentes pessoais.
+8 - Após o procedimento de seleção previsto no presente artigo, cada CAVI procede à contratação dos/das assistentes pessoais.
 
 9 - O CAVI assegura que os/as assistentes pessoais frequentam a formação inicial prevista no Catálogo Nacional de Qualificações, sem prejuízo da formação contínua legalmente obrigatória.
 
 10 - O CAVI assegura os direitos da pessoa destinatária da assistência pessoal a participar na escolha do/a assistente pessoal a contratar, tal como previsto nas alíneas g) e h) do n.º 1 do artigo 9.º
 
-11 - O processo de seleção previsto no artigo anterior não é aplicável quando a pessoa destinatária de assistência pessoal indique desde logo o/a assistente pessoal a contratar, o/a qual deve apenas cumprir o disposto nos n.os 2 e 7.
+11 - O processo de seleção previsto no presente artigo não é aplicável quando a pessoa destinatária de assistência pessoal indique desde logo o/a assistente pessoal a contratar, o/a qual deve apenas cumprir o disposto nos n.os 2 e 7.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 79/2024/1 - Diário da República n.º 45/2024, Série I de 2024-03-04](https://diariodarepublica.pt/dr/detalhe/portaria/79-2024-854054398), em vigor a partir de 2024-03-05, produz efeitos a partir de 2024-01-01

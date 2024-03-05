@@ -4,25 +4,23 @@
 
 2 - O/a assistente pessoal tem direito, nomeadamente, a:
 
-a) Prestar auxílio e assistência à pessoa destinatária da assistência pessoal, sempre que necessário;
+a) Ser tratado/a com respeito e correção pela pessoa destinatária da assistência pessoal ou por qualquer membro do seu agregado familiar;
 
-b) Ser tratado/a com respeito e correção pela pessoa destinatária da assistência pessoal ou por qualquer membro do seu agregado familiar;
+b) Ver salvaguardada a sua segurança e respeitada a sua integridade física e moral;
 
-c) Ver salvaguardada a sua segurança e respeitada a sua integridade física e moral;
+c) Ver garantida a confidencialidade dos elementos e informações constantes do seu processo individual;
 
-d) Ver garantida a confidencialidade dos elementos e informações constantes do seu processo individual;
+d) Apresentar críticas e sugestões relativas ao funcionamento da assistência pessoal;
 
-e) Apresentar críticas e sugestões relativas ao funcionamento da assistência pessoal;
+e) Conhecer de forma acessível e compreensível o regulamento interno do CAVI;
 
-f) Conhecer de forma acessível e compreensível o regulamento interno do CAVI;
+f) Frequentar a formação definida no artigo 14.º;
 
-g) Frequentar a formação definida no artigo 14.º;
+g) Conhecer e compreender a informação constante do plano individualizado de assistência pessoal com relevância para o desempenho das suas funções;
 
-h) Conhecer e compreender a informação constante do plano individualizado de assistência pessoal com relevância para o desempenho das suas funções;
+h) Desempenhar as atividades para as quais foi contratado/a;
 
-i) Desempenhar as atividades para as quais foi contratado/a;
-
-j) Ver assegurado apoio psicossocial por parte do CAVI, no âmbito do cumprimento do regime jurídico da promoção da segurança e saúde no trabalho;
+i) Ver assegurado apoio psicossocial por parte do CAVI, no âmbito do cumprimento do regime jurídico da promoção da segurança e saúde no trabalho.
 
 3 - Constituem deveres do/a assistente pessoal, nomeadamente, os seguintes:
 
@@ -45,3 +43,7 @@ h) Não captar sons ou imagens, ainda que involuntariamente, suscetíveis de col
 i) Respeitar a reserva da vida privada e familiar, o domicílio e as comunicações da pessoa destinatária da assistência pessoal e do seu agregado familiar;
 
 j) Cumprir com as orientações internas, com os procedimentos e prazos estabelecidos pelo CAVI para o bom funcionamento do serviço, desde que não conflituantes com o plano individualizado de assistência pessoal.
+
+k) Prestar auxílio e assistência à pessoa destinatária da assistência pessoal, sempre que necessário.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 79/2024/1 - Diário da República n.º 45/2024, Série I de 2024-03-04](https://diariodarepublica.pt/dr/detalhe/portaria/79-2024-854054398), em vigor a partir de 2024-03-05, produz efeitos a partir de 2024-01-01
