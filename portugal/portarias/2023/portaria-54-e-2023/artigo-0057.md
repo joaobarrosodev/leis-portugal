@@ -8,7 +8,7 @@
 
 4 - Para efeitos do ano de 2023, o compromisso de partilha de dados, previsto na alínea d) do n.º 1 dos artigos 13.º, 19.º, 25.º, e alínea f) do n.º 1 do artigo 31.º, é cumprido através da detenção dos dados em formato eletrónico.
 
-5 - A partir de 1 de janeiro de 2024, a elegibilidade dos apoios previstos na intervenção «Melhorar eficiência alimentar animal para redução das emissões de gases com efeitos de estufa (GEE)», fica sujeita à condição da exploração pecuária estar regularizada ou em processo de regularização, ao abrigo do NREAP.
+5 - (Revogado.)
 
 6 - No PU de 2023, o cumprimento do previsto na alínea b) do n.º 1 do artigo 24.º pode ser efetuado até ao dia 9 de outubro.
 
@@ -19,6 +19,10 @@
 9 - No PU de 2023, a validação da existência de plano aprovado será também assegurada através de listagem de todos os planos aprovados a remeter por cada uma das DRAP ao IFAP, em condições a definir por este, até ao dia 31 de outubro.
 
 10 - No PU de 2023, o plano de alimentação previsto na alínea b) do n.º 1 do artigo 36.º pode ser entregue até ao dia 9 de outubro.
+
+11 - Para o ano de 2024, no caso de explorações com terra arável elegível superior a 10 hectares, o cumprimento da subalínea i) da alínea b) do n.º 1 do artigo 48.º pode ser realizado nos termos do disposto no n.º 4 do artigo 7.º da Portaria n.º 54-Q/2023 até ao máximo de 3 % da terra arável.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 80-C/2024/1 - Diário da República n.º 45/2024, Suplemento, Série I de 2024-03-04](https://diariodarepublica.pt/dr/detalhe/portaria/80-c-2024-854130987), em vigor a partir de 2024-03-05, produz efeitos a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 303-A/2023 - Diário da República n.º 194/2023, 1º Suplemento, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/portaria/303-a-2023-222477732), em vigor a partir de 2023-10-09, produz efeitos a partir de 2023-02-28
 

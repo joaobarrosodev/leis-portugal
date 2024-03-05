@@ -10,10 +10,6 @@ c) Manter registo atualizado das operações culturais efetuadas nas subparcelas
 
 d) Partilhar com a administração os dados não pessoais relativos à atividade e exploração agrícola nos termos do artigo 8.º
 
-2 - Os beneficiários devem ainda manter, durante todo o período de retenção, um nível de encabeçamento na exploração de bovinos, ovinos e caprinos, suínos e equídeos, em pastoreio do próprio ou de outrem, expressos em CN por hectare, igual ou inferior a:
+2 - (Revogado.)
 
-a) 3,000 CN/ha de superfície agrícola, no caso de explorações com dimensão igual ou inferior a dois hectares de superfície agrícola;
-
-b) 2,000 CN/ha de superfície agrícola, no caso de explorações em zona de montanha e com dimensão superior a dois hectares de superfície agrícola;
-
-c) 2,000 CN/ha de superfície forrageira, no caso de explorações nas restantes zonas e com dimensão superior a dois hectares de superfície agrícola.
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 80-C/2024/1 - Diário da República n.º 45/2024, Suplemento, Série I de 2024-03-04](https://diariodarepublica.pt/dr/detalhe/portaria/80-c-2024-854130987), em vigor a partir de 2024-03-05, produz efeitos a partir de 2024-01-01

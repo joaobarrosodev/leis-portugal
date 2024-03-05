@@ -1,6 +1,6 @@
-## Anexo XIII — (a que se refere o artigo 43.º)
+## Anexo XIII — Instruções/Orientações para Avaliação dos Requisitos - Suínos
 
-Instruções/Orientações para Avaliação dos Requisitos - Suínos
+(a que se refere o artigo 43.º e o anexo xi)
 
 1 - MATERIAIS MANIPULÁVEIS
 
@@ -66,7 +66,7 @@ A humidade relativa do ar deve ser (igual ou maior que)60% e inferior a 80%.
 
 (ver documento original)
 
-3 - ESPAÇO DISPONIVEL PARA SUÍNOS DE CRIAÇÃO E LEITÕES DESMAMADOS, PORCAS E MARRÃS CRIADOS EM GRUPO
+3 - ESPAÇO DISPONÍVEL PARA SUÍNOS DE CRIAÇÃO E LEITÕES DESMAMADOS, PORCAS E MARRÃS CRIADOS EM GRUPO
 
 · Calcular parque a parque, dividindo a área livre disponível (descontar o espaço ocupado por comedouros, bebedouros, colunas e outros elementos que não permitam o uso do solo) pelo número de animais e comparar com a tabela abaixo.
 
@@ -74,27 +74,35 @@ A humidade relativa do ar deve ser (igual ou maior que)60% e inferior a 80%.
 
 4 - PAVIMENTO - % de pavimento sólido
 
-Recrias e engordas - (igual ou menor que) 50 % de pavimento ripado
+Recrias e engordas - ≤ 50 % de pavimento ripado (pavimento em grelha de betão)
 
-· Calcular parque a parque, de acordo com anexo X da tabela relativa aos suinos (regime intensivo) requisito "Pavimento sólido continuo", dividindo a área livre disponível pelo número de animais.
+• (Revogado.)
 
-· Seguidamente, para todos os parques, calcular a percentagem pretendida em função da área do parque.
+• (Revogado.)
 
-Porcas e marrãs após cobrição - (igual ou menor que) 50 % de pavimento ripado
+• Para todos os parques, calcular a percentagem pretendida em função da área de cada parque.
 
-· Calcular a superfície de pavimento sólido contínuo de área livre parque a parque, dividindo a área livre disponível pelo número de animais.
+Porcas e marrãs após cobrição - ≤ 50 % de pavimento ripado (pavimento em grelha de betão)
+
+• (Revogado.)
 
 (ver documento original)
 
-O pavimento sólido contínuo não deve ter mais do que 15% de aberturas de drenagem.
+(Revogado.)
 
-· Calcular, para todos os parques, a percentagem pretendida em função da área do parque.
+• (Revogado.)
+
+• Para todos os parques, calcular a percentagem pretendida em função da área de cada parque.
 
 5 - ALIMENTAÇÃO - competição
 
 · Avaliar o espaço por animal em cada parque.
 
+• Para a alimentação restritiva aplicam-se os valores do seguinte quadro:
+
 (ver documento original)
+
+• Para a alimentação ad libitum, devem ser respeitadas as indicações do fabricante do equipamento.
 
 6 - ABEBERAMENTO - competição
 
@@ -111,3 +119,5 @@ O pavimento sólido contínuo não deve ter mais do que 15% de aberturas de dren
 · Se existirem animais com a cauda cortada, na exploração em causa o produtor esteja a testar o não corte de caudas em grupos/lotes/parques de animais, na sequência de não existirem registos que comprovem a existência de lesões de caudofagia e/ou após a adoção de medidas face aos fatores de risco da caudofagia identificados na exploração, ou
 
 · Se possuírem a cauda cortada, tem que ser cumprido o seguinte: não obstante terem sido adotadas as medidas necessárias para a redução dos fatores de risco da mordedura de cauda identificados na exploração, existir a determinação fundamentada pelo Médico Veterinário assistente da exploração para o corte de cauda, face à necessidade de se proceder o corte de cauda em suínos por motivos de saúde e Bem-estar animal. Esta situação está sujeita à existência de registos que comprovem a presença de surtos de caudofagia na exploração e de evidências que o produtor fez uma correta avaliação dos fatores de risco e tomou todas as medidas necessárias para evitar a mordedura de cauda.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 80-C/2024/1 - Diário da República n.º 45/2024, Suplemento, Série I de 2024-03-04](https://diariodarepublica.pt/dr/detalhe/portaria/80-c-2024-854130987), em vigor a partir de 2024-03-05, produz efeitos a partir de 2024-01-01

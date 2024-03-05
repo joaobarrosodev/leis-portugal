@@ -148,15 +148,15 @@
 
 [Anexo I — Tabela de conversão em cabeças normais (CN*)](anexo-i/anexo.md)
 
-[Anexo II — (a que se refere o artigo 6.º)](anexo-ii/anexo.md)
+[Anexo II — Requisitos mínimos obrigatórios aplicáveis às Intervenções da presente Portaria](anexo-ii/anexo.md)
 
-[Anexo III — (a que se refere o artigo 15.º)](anexo-iii/anexo.md)
+[Anexo III — Montantes indicativos e Limites de apoio Conversão em Agricultura biológica](anexo-iii/anexo.md)
 
-[Anexo IV — (a que se refere o artigo 15.º)](anexo-iv/anexo.md)
+[Anexo IV — Montantes indicativos e Limites de apoio Manutenção em Agricultura biológica](anexo-iv/anexo.md)
 
 [Anexo V — Envelopes financeiros indicativos por ano civis (euro)](anexo-v/anexo.md)
 
-[Anexo VI — (a que se refere o artigo 21.º)](anexo-vi/anexo.md)
+[Anexo VI — Montantes indicativos e Limites de apoio Produção integrada (PRODI) - Culturas agrícolas](anexo-vi/anexo.md)
 
 [Anexo VII — Conteúdo mínimo do Plano de Gestão de Pastoreio e Fertilização - Prados e Pastagens permanentes](anexo-vii/anexo.md)
 
@@ -164,13 +164,13 @@
 
 [Anexo IX — Conteúdo mínimo do plano de alimentação para o efetivo dos bovinos de carne](anexo-ix/anexo.md)
 
-[Anexo X — (a que se referem os artigos 36.º e 42.º)](anexo-x/anexo.md)
+[Anexo X — Lista das raças bovinas leiteiras](anexo-x/anexo.md)
 
-[Anexo XI — (a que se refere o artigo 43.º)](anexo-xi/anexo.md)
+[Anexo XI — Regime de controlo em bem-estar animal](anexo-xi/anexo.md)
 
-[Anexo XII — (a que se referem os artigos 43.º e 45.º)](anexo-xii/anexo.md)
+[Anexo XII — Procedimento para classificação em escalões, por anos de implementação, espécies e categorias elegíveis.](anexo-xii/anexo.md)
 
-[Anexo XIII — (a que se refere o artigo 43.º)](anexo-xiii/anexo.md)
+[Anexo XIII — Instruções/Orientações para Avaliação dos Requisitos - Suínos](anexo-xiii/anexo.md)
 
 [Anexo XIV — (a que se refere o artigo 48.º)](anexo-xiv/anexo.md)
 
