@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-12-22 | Decisão da Comissão, de 17 de Dezembro de 2009 |
+| 2024-03-06 | DECISÃO DE EXECUÇÃO (UE) 2024/773 |
