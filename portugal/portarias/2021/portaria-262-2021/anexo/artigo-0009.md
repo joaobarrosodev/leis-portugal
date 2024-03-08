@@ -14,7 +14,7 @@ e) Custos gerais e outras despesas operacionais adicionais, nomeadamente custos 
 
 f) Custos de investimento em ativos incorpóreos e corpóreos;
 
-g) Sobrecustos de investimento necessários para realizar um investimento conducente a atividades de reciclagem ou reutilização melhores ou mais eficientes comparativamente a um processo convencional de atividades de reutilização e reciclagem, com a mesma capacidade que seria construída na ausência do financiamento público;
+g) Custos de investimento adicionais determinados por comparação dos custos totais de investimento do projeto com os de um projeto ou atividade menos respeitador do ambiente;
 
 h) Custos do pessoal relativos a formadores, para as horas em que os formadores participem na formação;
 
@@ -26,8 +26,12 @@ k) Custos do pessoal relativos a formandos e custos indiretos gerais (custos adm
 
 l) Custos incorridos por uma PME com o aluguer, a construção e o funcionamento do pavilhão, aquando da participação de uma empresa numa feira ou exposição determinada.
 
+m) Custos indiretos para as entidades não empresariais não abrangidas pelas regras de auxílios de Estado, bem como para as empresas no âmbito do artigo 25.º e do artigo 31.º, ambos do RGIC, em conformidade com as regras aplicáveis.
+
 2 - No caso em que as infraestruturas de investigação exerçam ou venham a exercer simultaneamente atividades económicas e não económicas, o financiamento, custos e receitas de cada tipo de atividade devem ser contabilizados separadamente, com base em princípios de contabilização dos custos aplicados de forma coerente e objetivamente justificáveis.
 
 3 - Os custos elegíveis apresentados nos pedidos de pagamento pelo beneficiário assentam numa base de custos reais, tendo de ser justificados através de faturas pagas ou outros documentos contabilísticos de valor probatório equivalente.
 
 4 - Os custos elegíveis são sempre cumulativamente determinados ao abrigo das regras que resultam do RGIC e em conformidade com as diferentes categorias de auxílio de Estado em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 85/2024/1 - Diário da República n.º 48/2024, Série I de 2024-03-07](https://diariodarepublica.pt/dr/detalhe/portaria/85-2024-854529503), em vigor a partir de 2024-03-08
