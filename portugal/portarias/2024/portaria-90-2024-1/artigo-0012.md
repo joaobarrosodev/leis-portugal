@@ -1,0 +1,5 @@
+###### Artigo 12.º — Farmacêutico
+
+1 - As unidades com internamento devem dispor da colaboração de um farmacêutico, responsável pelo serviço de farmácia, bem como pela conservação, identificação e distribuição dos medicamentos.
+
+2 - A atividade e o funcionamento do serviço de farmácia das unidades regem-se pela legislação em vigor.
