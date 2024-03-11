@@ -122,4 +122,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/0368afac-e3ed-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2008/52/CE do Parlamento Europeu e do Conselho, de 21 de maio de 2008, relativa a certos aspetos da mediação em matéria civil e comercial (JO L 136 de 24.5.2008, p. 3).
+> ([^1^](http://publications.europa.eu/resource/cellar/91cae93a-e09f-11ee-8b2b-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2008/52/CE do Parlamento Europeu e do Conselho, de 21 de maio de 2008, relativa a certos aspetos da mediação em matéria civil e comercial (JO L 136 de 24.5.2008, p. 3).

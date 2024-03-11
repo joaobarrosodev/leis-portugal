@@ -12,7 +12,9 @@ iii) Diretiva 2012/27/UE do Parlamento Europeu e do Conselho, de 25 de outubro d
 
 iv) Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, relativo à criação de um mecanismo de monitorização e de comunicação de informações sobre emissões de gases com efeito de estufa e de comunicação a nível nacional e da União de outras informações relevantes no que se refere às alterações climáticas, e que revoga a Decisão n.º 280/2004/CE (JO L 165 de 18.6.2013, p. 13);
 
-v) Diretiva 2018/2001 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativa à promoção da utilização de energia proveniente de fontes renováveis (JO L 328 de 21.12.2018, p. 82).
+v) Diretiva 2018/2001 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativa à promoção da utilização de energia proveniente de fontes renováveis (JO L 328 de 21.12.2018, p. 82);
+
+vi) Regulamento (UE) 2024/573 do Parlamento Europeu e do Conselho, de 7 de fevereiro de 2024, relativo aos gases fluorados com efeito de estufa, que altera a Diretiva (UE) 2019/1937 e revoga o Regulamento (UE) n.º 517/2014 (OJ L, 2024/573, 20.2.2024, ELI: http://data.europa.eu/eli/reg/2024/573/oj)
 
 3. Regras sobre o desenvolvimento sustentável e a gestão de resíduos, estabelecidas por:
 
