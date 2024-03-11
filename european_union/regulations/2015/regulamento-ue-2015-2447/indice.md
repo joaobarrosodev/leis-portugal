@@ -636,6 +636,8 @@
 
 [Artigo 200.º](artigo-0200.md)
 
+[Artigo 200.º-A](artigo-0200-a.md)
+
 [Artigo 201.º](artigo-0201.md)
 
 [Artigo 202.º](artigo-0202.md)
@@ -1146,33 +1148,49 @@
 
 ## ANEXO A
 
-### FORMATOS E CÓDIGOS DOS REQUISITOS COMUNS EM MATÉRIA DE DADOS PARA PEDIDOS E DECISÕES
+### FORMATOS E CÓDIGOS DOS REQUISITOS COMUNS EM MATÉRIA DE DADOS PARA PEDIDOS E DECISÕES (ARTIGO 2.º, n.º 1)
+
+#### TÍTULO I
 
 [DISPOSIÇÕES GERAIS](anexo-a/disposicoes-gerais.md)
 
-#### TÍTULO I
-
-[Formatos dos requisitos comuns em matéria de dados para pedidos e decisões](anexo-a/formatos-dos-requisitos-comuns-em-materia-de-dados-para-pedi.md)
-
 #### TÍTULO II
 
-[Códigos relativos aos requisitos comuns em matéria de dados para pedidos e decisões](anexo-a/codigos-relativos-aos-requisitos-comuns-em-materia-de-dados.md)
+[FORMATOS, CARDINALIDADES E REFERÊNCIA ÀS LISTAS DE CÓDIGOS APLICÁVEIS DOS REQUISITOS COMUNS EM MATÉRIA DE DADOS PARA PEDIDOS E DECISÕES](anexo-a/formatos-cardinalidades-e-referencia-as-listas-de-codigos-ap.md)
+
+#### TÍTULO III
+
+[CÓDIGOS RELATIVOS AOS REQUISITOS COMUNS EM MATÉRIA DE DADOS PARA PEDIDOS E DECISÕES](anexo-a/codigos-relativos-aos-requisitos-comuns-em-materia-de-dados.md)
 
 ## ANEXO B
 
-### FORMATOS E CÓDIGOS DOS REQUISITOS COMUNS EM MATÉRIA DE DADOS PARA DECLARAÇÕES, NOTIFICAÇÕES E PROVA DO ESTATUTO ADUANEIRO DE MERCADORIAS UE (ARTIGO 2.º, N.º 2)
+### FORMATOS E CÓDIGOS DOS REQUISITOS COMUNS EM MATÉRIA DE DADOS PARA DECLARAÇÕES, NOTIFICAÇÕES E PROVA DO ESTATUTO ADUANEIRO DE MERCADORIAS UE REFERIDOS NO ARTIGO 2.º, N.º 2
 
 [NOTAS INTRODUTÓRIAS](anexo-b/notas-introdutorias.md)
 
-#### TÍTULO I
+### TÍTULO I
 
-[Formatos e cardinalidade dos requisitos comuns em matéria de dados para declarações e notificações](anexo-b/formatos-e-cardinalidade-dos-requisitos-comuns-em-materia-de.md)
+### FORMATOS E CARDINALIDADE DOS REQUISITOS COMUNS EM MATÉRIA DE DADOS PARA DECLARAÇÕES E NOTIFICAÇÕES
 
-#### TÍTULO II
+#### CAPÍTULO 1
 
-[Códigos relativos aos requisitos comuns em matéria de dados para declarações e notificações](anexo-b/codigos-relativos-aos-requisitos-comuns-em-materia-de-dados.md)
+[FORMATOS](anexo-b/formatos.md)
 
-[TÍTULO III](anexo-b/titulo-iii.md)
+#### CAPÍTULO 2
+
+[CARDINALIDADES](anexo-b/cardinalidades.md)
+
+### TÍTULO II
+
+### CÓDIGOS RELATIVOS AOS REQUISITOS COMUNS EM MATÉRIA DE DADOS PARA DECLARAÇÕES E NOTIFICAÇÕES
+
+[(1) Introdução:](anexo-b/1-introducao.md)
+
+[(2) Códigos:](anexo-b/2-codigos.md)
+
+### TÍTULO III
+
+[REFERÊNCIAS LINGUÍSTICAS E RESPETIVOS CÓDIGOS](anexo-b/referencias-linguisticas-e-respetivos-codigos.md)
 
 ## ANEXO C
 
@@ -1236,7 +1254,7 @@
 
 ### PEDIDO DE OBTENÇÃO DO ESTATUTO DE EXPORTADOR REGISTADO
 
-[para efeitos dos regimes de preferências generalizadas da União Europeia, Noruega, Suíça e Turquia (^32^)](anexo-22-06/para-efeitos-dos-regimes-de-preferencias-generalizadas-da-un.md)
+[para efeitos dos regimes de preferências generalizadas da União Europeia, Noruega, Suíça e Turquia (^29^)](anexo-22-06/para-efeitos-dos-regimes-de-preferencias-generalizadas-da-un.md)
 
 #### Aviso
 

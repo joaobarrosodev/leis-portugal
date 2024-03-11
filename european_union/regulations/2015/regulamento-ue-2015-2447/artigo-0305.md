@@ -20,6 +20,10 @@ e) Se verifique um incidente que pode afetar a capacidade do titular do regime o
 
 f) Qualquer um dos elementos que constituem um meio de transporte único, tal como referido no artigo 296.º, n.º 2, do presente regulamento, foi alterado.
 
+Nos casos referidos no primeiro parágrafo, alíneas c) e f), se as mercadorias forem transportadas numa mesma unidade de transporte intermodal, o modo de transporte for alterado sem manipulação das próprias mercadorias e a unidade de transporte intermodal ostentar um número de identificação único, essa alteração não deve ser considerada um incidente para efeitos do primeiro parágrafo.
+
+Para efeitos do segundo parágrafo, uma unidade de transporte intermodal é, por exemplo, um contentor, uma caixa móvel ou um semirreboque. O segundo parágrafo aplica-se igualmente a um veículo carregado que seja, ele próprio, transportado num meio de transporte ativo.
+
 2. Se a autoridade aduaneira em cujo território se localiza o meio de transporte considerar que a operação de trânsito da União em causa pode prosseguir, adota todas as medidas que considere necessárias para o efeito.
 
 As informações pertinentes relativas aos incidentes referidos no n.º 1 são registadas por essa autoridade aduaneira no sistema de trânsito eletrónico.

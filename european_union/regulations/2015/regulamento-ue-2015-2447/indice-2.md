@@ -3,8 +3,8 @@
 | *TÍTULO I* |  |
 | --- | --- |
 | **DISPOSIÇÕES GERAIS** |  |
-| ANEXO A: | Formatos e códigos dos requisitos comuns em matéria de dados para pedidos e decisões |
-| ANEXO B: | [**►M7**](http://publications.europa.eu/resource/celex/32021R0235) Formatos e códigos dos requisitos comuns em matéria de dados para declarações, notificações e prova do estatuto aduaneiro de mercadorias UE (artigo 2.º, n.º 2)**◄** |
+| ANEXO A: | Formatos e códigos dos requisitos comuns em matéria de dados para pedidos e decisões (artigo 2.º, n.º 1) |
+| ANEXO B: | Formatos e códigos dos requisitos comuns em matéria de dados para declarações, notificações e prova do estatuto aduaneiro de mercadorias ue referidos no artigo 2.º, n.º 2 |
 | [▼M7](http://publications.europa.eu/resource/celex/32021R0235) |  |
 | ANEXO C: | Formatos e códigos dos requisitos comuns em matéria de dados para declarações, notificações e prova do estatuto aduaneiro de mercadorias UE (artigo 2.º, n.º 4-A) |
 | [▼B](http://publications.europa.eu/resource/celex/32015R2447) |  |

@@ -8,6 +8,6 @@ Visto, registo e utilização de determinados meios de prova do estatuto aduanei
 
 2. Um documento que confirme o registo dos meios de prova a que se refere o n.º 1 deve ser disponibilizado, a pedido do interessado, pela estância aduaneira competente. Esse documento é apresentado utilizando o formulário que figura no anexo 51-01.
 
-3. Os meios de prova a que se refere o n.º 1 são apresentados na estância aduaneira competente em que as mercadorias são apresentadas após a reentrada no território aduaneiro da União, mediante indicação do respetivo [**►C2**](http://publications.europa.eu/resource/celex/32015R2447R%2802%29) MRN**◄**.
+3. Os meios de prova a que se refere o n.º 1 são apresentados à estância aduaneira competente em que as mercadorias são apresentadas para determinar o seu estatuto aduaneiro de mercadorias UE após a sua reentrada no território aduaneiro da União, mediante indicação do respetivo MRN.
 
 4. A estância aduaneira competente controla a utilização dos meios de prova referidos no n.º 1, com o intuito de garantir, em particular, que os mesmos não são utilizados para mercadorias diferentes daquelas para as quais foram emitidos.

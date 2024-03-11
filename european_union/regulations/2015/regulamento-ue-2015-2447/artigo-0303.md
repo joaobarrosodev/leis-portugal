@@ -18,6 +18,6 @@ Esses elementos são estabelecidos com base em dados, eventualmente retificados,
 
 3. A estância aduaneira de partida notifica o titular do regime da autorização de saída das mercadorias para o regime de trânsito da União.
 
-4. A pedido do titular do regime, a estância aduaneira de partida entrega-lhe um documento de acompanhamento de trânsito ou, se for caso disso, um documento de acompanhamento de trânsito/segurança.
+4. A pedido do titular do regime ou da pessoa que apresentou as mercadorias na estância aduaneira de partida, a estância aduaneira de partida fornece um documento de acompanhamento de trânsito ou, se for caso disso, um documento de acompanhamento de trânsito/segurança ao titular do regime ou à pessoa que apresentou as mercadorias na estância aduaneira de partida.
 
-O documento de acompanhamento de trânsito é fornecido mediante o formulário que figura no anexo B-02 do Regulamento Delegado (UE) 2015/2446, complementado, se necessário, pela lista de adições no formulário que figura no anexo B-03 do mesmo regulamento delegado. O documento de acompanhamento de trânsito/segurança é fornecido mediante o formulário que figura no anexo B-04 do mesmo regulamento delegado, complementado pela lista de adições trânsito/segurança no formulário que figura no anexo B-05 do mesmo regulamento delegado.
+O documento de acompanhamento de trânsito é fornecido mediante o formulário que figura no anexo B-02 do Regulamento Delegado (UE) 2015/2446, complementado, se necessário, pela lista de adições no formulário que figura no anexo B-03 desse regulamento delegado.

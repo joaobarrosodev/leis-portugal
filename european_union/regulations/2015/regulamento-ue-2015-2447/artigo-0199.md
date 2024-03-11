@@ -20,7 +20,7 @@ e) O diário de pesca, a declaração de desembarque, a declaração de transbor
 
 f) Um dos meios de prova referidos nos artigos 207.º a 210.º do presente regulamento;
 
-g) Os dados da declaração de impostos especiais de consumo a que se referem os artigos 21.º, 26.º e 34.º da Diretiva 2008/118/CE do Conselho ([^18^](http://publications.europa.eu/resource/cellar/5b45db5e-e900-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0020));
+g) Os dados da declaração de impostos especiais de consumo a que se referem os artigos 21.º, 26.º e 34.º da Diretiva 2008/118/CE do Conselho ([^18^](http://publications.europa.eu/resource/cellar/0727f5c5-e14b-11ee-8b2b-01aa75ed71a1.0019.02/DOC_1#E0020));
 
 h) O rótulo referido no artigo 290.º do presente regulamento.
 
@@ -30,14 +30,16 @@ h) O rótulo referido no artigo 290.º do presente regulamento.
 
 4.
 
-Quando os meios de prova a que se refere o n.º 1 são utilizados para mercadorias com o estatuto aduaneiro de [**►C2**](http://publications.europa.eu/resource/celex/32015R2447R%2802%29) mercadorias UE**◄** com embalagens que não possuem o estatuto aduaneiro de [**►C2**](http://publications.europa.eu/resource/celex/32015R2447R%2802%29) mercadorias UE**◄**, esses meios de prova têm de incluir a seguinte menção:
+Quando os meios de prova a que se refere o n.º 1 são utilizados para mercadorias com o estatuto aduaneiro de mercadorias UE com embalagens que não possuem o estatuto aduaneiro de mercadorias UE, esses meios de prova têm de incluir a seguinte menção:
 
-«Embalagem N — [Código 98200]»
+«Embalagem N — 98200»
 
 5.
 
-Quando os meios de prova a que se refere o n.º 1, alíneas b), c) e d), forem emitidos a posteriori, têm de conter a seguinte menção:
+Sempre que, em casos devidamente justificados, os meios de prova referidos no n.º 1, alíneas b), c) e d), forem emitidos *a posteriori*, devem incluir a seguinte indicação:
 
-«Emitido a posteriori — [código 98201]»
+«Emitido *a posteriori* – 99210»
+
+Os meios de prova referidos no primeiro parágrafo só podem ser emitidos *a posteriori* antes do termo dos prazos de notificação da dívida aduaneira previstos no artigo 103.º do Código.
 
 6. O meio de prova referido no n.º 1 não pode ser utilizado para mercadorias relativamente às quais tenham sido cumpridas as formalidades de exportação ou que estejam sujeitas ao regime de aperfeiçoamento passivo.
