@@ -3,15 +3,14 @@
 | *TÍTULO I* |  |
 | --- | --- |
 | **DISPOSIÇÕES GERAIS** |  |
-| ANEXO A | Requisitos comuns em matéria de dados para os pedidos e as decisões |
-| [▼M9](http://publications.europa.eu/resource/celex/32021R0234) |  |
-| ANEXO B | Requisitos comuns em matéria de dados para declarações, notificações e prova do estatuto aduaneiro de mercadorias UE (artigo 2.º, n.º 2) |
+| [▼M12](http://publications.europa.eu/resource/celex/32024R0249) |  |
+| ANEXO A | Requisitos comuns em matéria de dados para os pedidos e as decisões referidos no artigo 2.º, n.º 1 |
+| ANEXO B | Requisitos comuns em matéria de dados para declarações, notificações e prova do estatuto aduaneiro de mercadorias ue referidos no artigo 2.º, n.º 2 |
 | [▼B](http://publications.europa.eu/resource/celex/32015R2446) |  |
 | ANEXO B-01 | Declarações normais em suporte papel — notas e formulários a utilizar |
-| ANEXO B-02 | Documento de acompanhamento de trânsito |
-| ANEXO B-03 | Lista de adições |
-| ANEXO B-04 | Documento de Acompanhamento de Trânsito/Segurança («DATS») |
-| ANEXO B-05 | Lista de Adições — Trânsito/Segurança («LATS») |
+| [▼M12](http://publications.europa.eu/resource/celex/32024R0249) |  |
+| ANEXO B-02 | Documento de acompanhamento de trânsito a que se refere o artigo 185.º |
+| ANEXO B-03 | Lista de artigos a que se refere o artigo 185.º |
 | [▼M9](http://publications.europa.eu/resource/celex/32021R0234) |  |
 | ANEXO C | Declarações, notificações e prova do estatuto aduaneiro de mercadorias UE e projetos conexos do programa de trabalho no âmbito do CAU constante da Decisão de Execução (UE) 2019/2151 |
 | ANEXO D | Requisitos comuns em matéria de dados para as declarações, notificações e estatuto aduaneiro das mercadorias UE (artigo 2.º, n.º 4-A) |

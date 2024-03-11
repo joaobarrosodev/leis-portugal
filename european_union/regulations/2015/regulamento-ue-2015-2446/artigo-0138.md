@@ -10,7 +10,7 @@ a) Mercadorias desprovidas de caráter comercial, contidas na bagagem pessoal do
 
 b) Mercadorias referidas no artigo 135.º, n.º 1, alíneas c) e d);
 
-c) As mercadorias referidas no artigo 136.º, n.º 1, alíneas a) e j), do presente regulamento que beneficiem da franquia de direitos de importação na qualidade de mercadorias de retorno em conformidade com o artigo 203.º do Código;
+c) As mercadorias referidas no artigo 136.º, n.º 1, alíneas a), j) e j-A), do presente regulamento que beneficiem da franquia de direitos de importação na qualidade de mercadorias de retorno em conformidade com o artigo 203.º do Código;
 
 d) Instrumentos musicais portáteis importados por viajantes e que beneficiem de franquia de direitos de importação na qualidade de mercadorias de retorno em conformidade com o artigo 203.º do Código;
 

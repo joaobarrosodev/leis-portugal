@@ -2,7 +2,7 @@
 
 Para efeitos da presente secção, entende-se por:
 
-1) «País beneficiário», um país beneficiário do sistema de preferências generalizadas (SPG) constante do anexo II do Regulamento (UE) n.º 978/2012 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/0eb9f6e6-be9b-11ed-8912-01aa75ed71a1.0023.02/DOC_1#E0009));
+1) «País beneficiário», um país beneficiário do sistema de preferências generalizadas (SPG) constante do anexo II do Regulamento (UE) n.º 978/2012 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/4e0b86d1-e634-11ee-8b2b-01aa75ed71a1.0019.02/DOC_2#E0009));
 
 2) «Fabrico», qualquer tipo de operação de complemento de fabrico ou de transformação, incluindo a montagem;
 

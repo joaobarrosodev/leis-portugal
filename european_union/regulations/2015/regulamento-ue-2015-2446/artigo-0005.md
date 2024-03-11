@@ -14,11 +14,11 @@ i) uma declaração aduaneira na aceção dos artigos 135.º a 144.º;
 
 ii) uma declaração aduaneira para sujeição de mercadorias ao regime de importação temporária ou uma declaração de reexportação para apuramento desse regime;
 
-iii) uma declaração aduaneira efetuada ao abrigo da Convenção relativa a um regime de trânsito comum ([^5^](http://publications.europa.eu/resource/cellar/0eb9f6e6-be9b-11ed-8912-01aa75ed71a1.0023.02/DOC_1#E0006)) por um operador económico estabelecido num país de trânsito comum;
+iii) uma declaração aduaneira efetuada ao abrigo da Convenção relativa a um regime de trânsito comum ([^5^](http://publications.europa.eu/resource/cellar/4e0b86d1-e634-11ee-8b2b-01aa75ed71a1.0019.02/DOC_2#E0006)) por um operador económico estabelecido num país de trânsito comum;
 
 iv) uma declaração aduaneira efetuada ao abrigo do regime de trânsito da União por um operador económico estabelecido em Andorra ou em São Marinho;
 
-b) Apresentar uma declaração sumária de saída ou de entrada no território aduaneiro da União;
+b) Apresentar uma declaração sumária de saída ou de entrada no território aduaneiro da União ou num país terceiro, caso um acordo de segurança aduaneira entre a União e o país terceiro em causa preveja a utilização de um sistema eletrónico da UE;
 
 c) Apresentar uma declaração de depósito temporário no território aduaneiro da União;
 

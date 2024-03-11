@@ -28,6 +28,8 @@ i) Instrumentos de música portáteis importados temporariamente pelos viajantes
 
 j) Embalagens que sejam importadas cheias ou vazias e se destinem à reexportação, cheias ou vazias, e ostentem marcas indeléveis e não amovíveis de identificação de uma pessoa estabelecida dentro ou fora do território aduaneiro da União;
 
+j-A) Dispositivos de segurança e rastreio da carga colocados no interior das embalagens ou a elas ligados;
+
 k) Materiais de produção e de reportagens de radiodifusão e de televisão e equipamento de radiodifusão, bem como os veículos especialmente adaptados para serem utilizados para efeitos de produção e de reportagens de radiodifusão ou televisão e respetivos equipamentos, importados por organismos públicos ou privados, estabelecidos fora do território aduaneiro da União, reconhecidos pelas autoridades aduaneiras que emitem a autorização para a importação temporária desses equipamentos e veículos;
 
 l) Outras mercadorias, quando as autoridades aduaneiras o autorizarem.
