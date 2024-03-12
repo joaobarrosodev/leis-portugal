@@ -43,3 +43,5 @@ c) O estacionamento para pessoas com mobilidade condicionada.
 18 - Nos quartos com mais de uma cama, a distância entre camas deve ser, no mínimo, de 0,90 m. A distância entre uma das camas e a parede lateral deve ser, no mínimo, de 0,60 m. Deve também ser considerada uma área livre na qual se inscreva um círculo de 1,50 m de diâmetro entre a outra cama e a parede lateral.
 
 19 - Em unidades que prestem cuidados de psiquiatria, as portas dos compartimentos que possam ser utilizadas por doentes não podem permitir o encerramento pelo interior do compartimento.
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 90/2024/1 - Diário da República n.º 50/2024, Série I de 2024-03-11](https://diariodarepublica.pt/dr/detalhe/portaria/90-2024-854635720), em vigor a partir de 2024-03-12

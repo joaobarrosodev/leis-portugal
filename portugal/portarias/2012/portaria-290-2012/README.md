@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-09-24 | Portaria n.º 290/2012 |
+| 2024-03-12 | Portaria n.º 90/2024/1 |

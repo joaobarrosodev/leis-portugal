@@ -19,3 +19,5 @@ c) Inibição do exercício da atividade profissional pela respetiva ordem ou as
 3 - O disposto no número anterior deixa de produzir efeitos após reabilitação ou pelo decurso do prazo de interdição fixado pela decisão condenatória.
 
 4 - O requerente deve apresentar junto da ARS competente os documentos comprovativos de que se encontram preenchidas as condições de licenciamento constantes das alíneas a) a c) do n.º 1 do presente artigo, no prazo de 10 dias úteis a contar da notificação da decisão de licença, sob pena de caducidade da mesma.
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 90/2024/1 - Diário da República n.º 50/2024, Série I de 2024-03-11](https://diariodarepublica.pt/dr/detalhe/portaria/90-2024-854635720), em vigor a partir de 2024-03-12

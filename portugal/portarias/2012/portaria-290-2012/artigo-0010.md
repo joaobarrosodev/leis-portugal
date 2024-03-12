@@ -31,3 +31,5 @@ h) Garantir a qualificação técnico-profissional adequada para o desempenho da
 i) Zelar e garantir a idoneidade profissional do pessoal técnico da unidade;
 
 j) Aprovar o relatório anual da avaliação anual dos cuidados prestados na unidade, do qual deve constar o movimento de doentes e de consultas.
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 90/2024/1 - Diário da República n.º 50/2024, Série I de 2024-03-11](https://diariodarepublica.pt/dr/detalhe/portaria/90-2024-854635720), em vigor a partir de 2024-03-12

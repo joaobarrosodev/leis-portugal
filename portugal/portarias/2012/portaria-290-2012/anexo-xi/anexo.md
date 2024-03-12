@@ -29,3 +29,5 @@ c) Triagem, montagem e embalagem;
 d) Esterilizador validado e mantido de acordo com a legislação nacional, adaptado às necessidades do serviço e ao tipo de técnicas utilizadas;
 
 e) Em caso de existência de uma Central de Esterilização para a totalidade dos artigos esterilizados da unidade de saúde, esta deverá estar concebida, organizada e equipada de acordo com os normativos e legislação em vigor, dispor da capacidade adequada às necessidades da unidade de saúde e estar certificada.
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 90/2024/1 - Diário da República n.º 50/2024, Série I de 2024-03-11](https://diariodarepublica.pt/dr/detalhe/portaria/90-2024-854635720), em vigor a partir de 2024-03-12

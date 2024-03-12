@@ -21,3 +21,5 @@ A utilização do tubo de poliamida apenas deverá ser permitida nas calhas téc
 Devem existir tomadas para extração de gases anestésicos em todos os pontos de utilização de N(índice 2)O, associados a sistema de extração próprio.
 
 Caso existam ferramentas pneumáticas, o acionamento será obrigatoriamente assegurado por ar comprimido medicinal.
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 90/2024/1 - Diário da República n.º 50/2024, Série I de 2024-03-11](https://diariodarepublica.pt/dr/detalhe/portaria/90-2024-854635720), em vigor a partir de 2024-03-12

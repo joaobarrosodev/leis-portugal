@@ -4,11 +4,15 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 90/2024/1 - Diário da República n.º 50/2024, Série I de 2024-03-11](https://diariodarepublica.pt/dr/detalhe/portaria/90-2024-854635720), em vigor a partir de 2024-03-12
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
 ### Capítulo II — Organização e funcionamento
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 90/2024/1 - Diário da República n.º 50/2024, Série I de 2024-03-11](https://diariodarepublica.pt/dr/detalhe/portaria/90-2024-854635720), em vigor a partir de 2024-03-12
 
 [Artigo 3.º — Qualidade e segurança](artigo-0003.md)
 
@@ -22,11 +26,15 @@
 
 ### Capítulo III — Instrução do processo
 
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 90/2024/1 - Diário da República n.º 50/2024, Série I de 2024-03-11](https://diariodarepublica.pt/dr/detalhe/portaria/90-2024-854635720), em vigor a partir de 2024-03-12
+
 [Artigo 8.º — Documentação](artigo-0008.md)
 
 [Artigo 9.º — Condições de licenciamento](artigo-0009.md)
 
 ### Capítulo IV — Recursos humanos
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 90/2024/1 - Diário da República n.º 50/2024, Série I de 2024-03-11](https://diariodarepublica.pt/dr/detalhe/portaria/90-2024-854635720), em vigor a partir de 2024-03-12
 
 [Artigo 10.º — Direção clínica](artigo-0010.md)
 
@@ -38,6 +46,8 @@
 
 ### Capítulo V — Requisitos técnicos
 
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 90/2024/1 - Diário da República n.º 50/2024, Série I de 2024-03-11](https://diariodarepublica.pt/dr/detalhe/portaria/90-2024-854635720), em vigor a partir de 2024-03-12
+
 [Artigo 14.º — Meio físico e espaço envolvente](artigo-0014.md)
 
 [Artigo 15.º — Normas genéricas de construção, segurança e privacidade](artigo-0015.md)
@@ -46,11 +56,15 @@
 
 ### Capítulo VI — Disposições finais
 
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 90/2024/1 - Diário da República n.º 50/2024, Série I de 2024-03-11](https://diariodarepublica.pt/dr/detalhe/portaria/90-2024-854635720), em vigor a partir de 2024-03-12
+
 [Artigo 17.º — Outros serviços de ação médica](artigo-0017.md)
 
 [Artigo 18.º — Livro de reclamações](artigo-0018.md)
 
 [Artigo 19.º — Início de vigência](artigo-0019.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (previsto no artigo 16.º)](anexo-i/anexo.md)
 
