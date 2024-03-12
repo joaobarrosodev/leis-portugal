@@ -25,3 +25,5 @@ d) Esterilizador validado e mantido de acordo com a legislação nacional, adapt
 e) Em caso de existência de uma central de esterilização para a totalidade dos artigos esterilizados da unidade de saúde, esta deve estar concebida, organizada e equipada de acordo com os normativos e legislação em vigor, dispor da capacidade adequada às necessidades da unidade de saúde e estar certificada.
 
 4 - Qualquer que seja a origem dos artigos esterilizados, deve existir evidência que valide a eficácia do ciclo de esterilização.
+
+> Revogado pelo/a Artigo 22.º do/a [Portaria n.º 86/2024/1 - Diário da República n.º 50/2024, Série I de 2024-03-11](https://diariodarepublica.pt/dr/detalhe/portaria/86-2024-854635716), em vigor a partir de 2024-03-12

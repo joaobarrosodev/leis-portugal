@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2010-08-23 | Portaria n.º 801/2010 |
 | 2010-10-15 | Portaria n.º 1056-A/2010 |
+| 2024-03-12 | Portaria n.º 86/2024/1 |

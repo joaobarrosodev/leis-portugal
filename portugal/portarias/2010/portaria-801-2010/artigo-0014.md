@@ -17,3 +17,5 @@
 8 - Caso o posto ou centro de enfermagem preste cuidados a doentes acamados deve dispor adicionalmente de, pelo menos, um ascensor com capacidade para o transporte de camas com dimensões interiores não inferiores a 2,40 m, 1,40 m e 2,10 m, respectivamente de comprimento, de largura e de altura.
 
 9 - Os centros de enfermagem devem garantir as condições que permitam o respeito pela privacidade e dignidade dos utentes.
+
+> Revogado pelo/a Artigo 22.º do/a [Portaria n.º 86/2024/1 - Diário da República n.º 50/2024, Série I de 2024-03-11](https://diariodarepublica.pt/dr/detalhe/portaria/86-2024-854635716), em vigor a partir de 2024-03-12
