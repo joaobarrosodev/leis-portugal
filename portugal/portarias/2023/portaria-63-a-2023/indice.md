@@ -42,4 +42,6 @@
 
 [Artigo 15.º — Entrada em vigor e produção de efeitos](artigo-0015.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Modelo de certificado para as explorações agrícolas para aplicação do Regime de certificação «Pastagens Biodiversas»](anexo/anexo.md)

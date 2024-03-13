@@ -20,7 +20,7 @@ h) Estar acreditado pelo IPAC, I. P., em conformidade com a norma NP ISO/IEC 170
 
 2 - Para além do disposto no número anterior, o requerente deve ainda remeter o plano de controlo à DGADR.
 
-3 - O reconhecimento é concedido por despacho do Diretor-Geral da DGADR, e inclui o âmbito e as atividades abrangidas pelo controlo e certificação.
+3 - O reconhecimento é concedido por despacho do Diretor-Geral da DGADR que inclui o âmbito e as atividades abrangidas.
 
 4 - O despacho mencionado no número anterior é notificado ao requerente e publicitado na página eletrónica da DGADR.
 
@@ -32,4 +32,8 @@ a) Controlo, para efeito das intervenções «Melhorar a eficiência alimentar a
 
 b) Controlo e certificação, para efeito da intervenção «Conservação do solo - Pastagens biodiversas».
 
+c) Validação e aprovação do plano de fertilização para efeitos da intervenção «Promoção de Fertilização orgânica».
+
 7 - Compete à DGADR realizar a supervisão anual da atividade dos OC para verificação da conformidade de atuação face aos procedimentos estabelecidos e, em caso de incumprimento das regras estabelecidas para a atividade de controlo e certificação, suspender ou retirar o reconhecimento ao OC em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 98/2024/1 - Diário da República n.º 51/2024, Série I de 2024-03-12](https://diariodarepublica.pt/dr/detalhe/portaria/98-2024-855197515), em vigor a partir de 2024-03-13, produz efeitos a partir de 2024-01-01
