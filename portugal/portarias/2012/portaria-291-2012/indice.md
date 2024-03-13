@@ -4,11 +4,15 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 97/2024/1 - Diário da República n.º 51/2024, Série I de 2024-03-12](https://diariodarepublica.pt/dr/detalhe/portaria/97-2024-855197514), em vigor a partir de 2024-03-13
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
 ### Capítulo II — Organização e funcionamento
+
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 97/2024/1 - Diário da República n.º 51/2024, Série I de 2024-03-12](https://diariodarepublica.pt/dr/detalhe/portaria/97-2024-855197514), em vigor a partir de 2024-03-13
 
 [Artigo 3.º — Qualidade e segurança](artigo-0003.md)
 
@@ -22,11 +26,15 @@
 
 ### Capítulo III — Instrução do processo
 
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 97/2024/1 - Diário da República n.º 51/2024, Série I de 2024-03-12](https://diariodarepublica.pt/dr/detalhe/portaria/97-2024-855197514), em vigor a partir de 2024-03-13
+
 [Artigo 8.º — Documentação](artigo-0008.md)
 
 [Artigo 9.º — Condições de licenciamento](artigo-0009.md)
 
 ### Capítulo IV — Recursos humanos
+
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 97/2024/1 - Diário da República n.º 51/2024, Série I de 2024-03-12](https://diariodarepublica.pt/dr/detalhe/portaria/97-2024-855197514), em vigor a partir de 2024-03-13
 
 [Artigo 10.º — Direção clínica](artigo-0010.md)
 
@@ -38,6 +46,8 @@
 
 ### Capítulo V — Requisitos técnicos
 
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 97/2024/1 - Diário da República n.º 51/2024, Série I de 2024-03-12](https://diariodarepublica.pt/dr/detalhe/portaria/97-2024-855197514), em vigor a partir de 2024-03-13
+
 [Artigo 14.º — Meio físico e espaço envolvente](artigo-0014.md)
 
 [Artigo 15.º — Normas genéricas de construção, segurança e privacidade](artigo-0015.md)
@@ -45,6 +55,8 @@
 [Artigo 16.º — Especificações técnicas](artigo-0016.md)
 
 ### Capítulo VI — Disposições finais
+
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 97/2024/1 - Diário da República n.º 51/2024, Série I de 2024-03-12](https://diariodarepublica.pt/dr/detalhe/portaria/97-2024-855197514), em vigor a partir de 2024-03-13
 
 [Artigo 17.º — Outros serviços de ação médica](artigo-0017.md)
 

@@ -29,3 +29,5 @@ Nos locais de prestação de cuidados ou de realização de exames em ambulatór
 5 - Recomenda-se a alimentação de todos os circuitos de iluminação pelo setor de socorro. Recomenda-se, também, a adoção na iluminação interior das orientações constantes da norma ISO 8995 CIE S 008/E, de 15 de maio de 2003, contendo as especificações da Commission Internationale de L'Éclairage sobre os níveis de iluminação e respetiva uniformidade em estabelecimentos de saúde, bem como sobre a capacidade de restituição de cores das fontes luminosas a utilizar e sobre a prevenção do desconforto visual.
 
 6 - Além das instalações de iluminação de segurança e de vigília prescritas nas Regras Técnicas em vigor, nos locais onde o paciente permaneça acamado deverá prever-se iluminação geral e iluminação de leitura ou observação à cabeceira da cama.
+
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 97/2024/1 - Diário da República n.º 51/2024, Série I de 2024-03-12](https://diariodarepublica.pt/dr/detalhe/portaria/97-2024-855197514), em vigor a partir de 2024-03-13

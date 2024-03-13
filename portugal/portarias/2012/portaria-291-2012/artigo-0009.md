@@ -26,4 +26,6 @@ b) Inibição do exercício da atividade profissional pela respetiva Ordem ou as
 
 5 - O requerente deve apresentar junto da ARS competente os documentos comprovativos de que se encontram preenchidas as condições de licenciamento constantes das alíneas a) a c) do n.º 1 do presente artigo, no prazo de 10 dias úteis a contar da notificação da decisão de licença, sob pena de caducidade da mesma.
 
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 97/2024/1 - Diário da República n.º 51/2024, Série I de 2024-03-12](https://diariodarepublica.pt/dr/detalhe/portaria/97-2024-855197514), em vigor a partir de 2024-03-13
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 111/2014 - Diário da República n.º 99/2014, Série I de 2014-05-23](https://diariodarepublica.pt/dr/detalhe/portaria/111-2014-25345887), em vigor a partir de 2012-09-28
