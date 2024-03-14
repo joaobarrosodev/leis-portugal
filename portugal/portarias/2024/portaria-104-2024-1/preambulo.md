@@ -1,0 +1,13 @@
+O Decreto-Lei n.º 138/2023, de 29 de dezembro, veio proceder à criação do regime de dispensa em proximidade de medicamentos e produtos de saúde prescritos para ambulatório hospitalar, no âmbito dos estabelecimentos e serviços do Serviço Nacional de Saúde (SNS).
+
+A dispensa em proximidade de medicamentos e produtos de saúde caracteriza-se pela cedência desses produtos em localizações mais próximas da residência dos utentes, como alternativa à dispensa presencial nos serviços farmacêuticos hospitalares da unidade hospitalar responsável pela sua prescrição, ou pela sua dispensa, no caso de medicamentos prescritos ao abrigo de regimes excecionais de comparticipação.
+
+Esta dispensa em proximidade tem um significativo valor social e económico. Mais de 200 mil portugueses, que são tratados nos hospitais para patologias diversas, sobretudo nas áreas da oncologia, das doenças autoimunes, de certas doenças infeciosas, da terapêutica pós-transplantação de órgãos e da saúde mental, são forçados a deslocações mensais aos hospitais apenas para obter a medicação nos respetivos serviços farmacêuticos. Muitos desses doentes percorrem distâncias elevadas, por vezes difíceis, em áreas geográficas em que não há disponibilidade adequada de transporte público. Nessas deslocações, os doentes e o SNS incorrem em despesa significativa e, nos muitos casos em que as pessoas mantém atividade laboral, esta é também penalizada. Estima-se que cerca de 150 mil pessoas possam beneficiar do regime de distribuição em proximidade, reservando o recurso aos serviços farmacêuticos hospitalares aos casos mais complexos e às situações de alteração da terapêutica determinada em consulta médica.
+
+A existência de um mecanismo centralizado de armazenamento e distribuição é também suscetível de otimizar a despesa do SNS com estes tratamentos que são, frequentemente, muito dispendiosos.
+
+O regime em causa aplica-se a todas as unidades hospitalares do SNS, independentemente da sua natureza jurídica ou modelo de gestão, devendo os procedimentos para a sua implementação do regime ser concretizados em regulamento, a aprovar pelo órgão de gestão da unidade hospitalar responsável pela prescrição e pelo acompanhamento do utente, a publicar na página oficial da unidade hospitalar e partilhar com os locais de dispensa.
+
+De forma a garantir a harmonização e equidade na implementação do referido regime nas unidades hospitalares do SNS, importa definir os termos do respetivo financiamento.
+
+Assim, ao abrigo do disposto no artigo 8.º e no n.º 2 do artigo 13.º do Decreto-Lei n.º 138/2023, de 29 de dezembro, manda o Governo, pelos Ministros das Finanças e da Saúde, o seguinte:
