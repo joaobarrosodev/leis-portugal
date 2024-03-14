@@ -4,11 +4,15 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 22.º do/a [Portaria n.º 99/2024/1 - Diário da República n.º 52/2024, Série I de 2024-03-13](https://diariodarepublica.pt/dr/detalhe/portaria/99-2024-855215458), em vigor a partir de 2024-03-14
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
 ### Capítulo II — Organização e funcionamento
+
+> Revogado pelo/a Artigo 22.º do/a [Portaria n.º 99/2024/1 - Diário da República n.º 52/2024, Série I de 2024-03-13](https://diariodarepublica.pt/dr/detalhe/portaria/99-2024-855215458), em vigor a partir de 2024-03-14
 
 [Artigo 3.º — Qualidade e segurança](artigo-0003.md)
 
@@ -22,11 +26,15 @@
 
 ### Capítulo III — Instrução do processo
 
+> Revogado pelo/a Artigo 22.º do/a [Portaria n.º 99/2024/1 - Diário da República n.º 52/2024, Série I de 2024-03-13](https://diariodarepublica.pt/dr/detalhe/portaria/99-2024-855215458), em vigor a partir de 2024-03-14
+
 [Artigo 8.º — Documentação](artigo-0008.md)
 
 [Artigo 9.º — Condições de licenciamento](artigo-0009.md)
 
 ### Capítulo IV — Recursos humanos
+
+> Revogado pelo/a Artigo 22.º do/a [Portaria n.º 99/2024/1 - Diário da República n.º 52/2024, Série I de 2024-03-13](https://diariodarepublica.pt/dr/detalhe/portaria/99-2024-855215458), em vigor a partir de 2024-03-14
 
 [Artigo 10.º — Direcção clínica](artigo-0010.md)
 
@@ -35,6 +43,8 @@
 [Artigo 12.º — Recurso a serviços contratados](artigo-0012.md)
 
 ### Capítulo V — Requisitos técnicos
+
+> Revogado pelo/a Artigo 22.º do/a [Portaria n.º 99/2024/1 - Diário da República n.º 52/2024, Série I de 2024-03-13](https://diariodarepublica.pt/dr/detalhe/portaria/99-2024-855215458), em vigor a partir de 2024-03-14
 
 [Artigo 13.º — Meio físico e espaço envolvente](artigo-0013.md)
 
@@ -49,6 +59,8 @@
 [Artigo 18.º — Especificações técnicas](artigo-0018.md)
 
 ### Capítulo VI — Disposições finais
+
+> Revogado pelo/a Artigo 22.º do/a [Portaria n.º 99/2024/1 - Diário da República n.º 52/2024, Série I de 2024-03-13](https://diariodarepublica.pt/dr/detalhe/portaria/99-2024-855215458), em vigor a partir de 2024-03-14
 
 [Artigo 19.º — Outros serviços de acção médica](artigo-0019.md)
 
