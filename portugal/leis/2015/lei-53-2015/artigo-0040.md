@@ -4,7 +4,7 @@
 
 a) A modalidade, os motivos, as condições e os objetivos da fusão, relativamente a todas as sociedades participantes;
 
-b) A firma, a sede, o montante do capital e a data de inscrição na associação pública profissional de cada uma das sociedades;
+b) A firma, a sede e o montante do capital de cada uma das sociedades;
 
 c) A descrição e valor dos elementos do ativo e do passivo a transferir para a sociedade incorporante ou para a nova sociedade;
 
@@ -19,3 +19,5 @@ g) Os direitos assegurados pela sociedade incorporante ou pela nova sociedade a 
 h) As medidas de proteção dos direitos dos credores.
 
 2 - O projeto de fusão deve ser aprovado pela assembleia geral de cada uma das sociedades com maioria de três quartos dos votos expressos pertencentes a sócios profissionais, seja qual for a percentagem de capital profissional nela representada.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 64/2023 - Diário da República n.º 224/2023, Série I de 2023-11-20](https://diariodarepublica.pt/dr/detalhe/lei/64-2023-224461523), em vigor a partir de 2024-03-19

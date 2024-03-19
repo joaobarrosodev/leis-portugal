@@ -8,6 +8,10 @@ a) Se se verificar a continuada violação dos requisitos para a sua constituiç
 
 b) Quando lhe for aplicada pena disciplinar de expulsão da respetiva associação profissional ou interdição definitiva do exercício da atividade profissional.
 
-3 - Em caso de dissolução, a sociedade deve efetuar mera comunicação à respetiva associação pública profissional.
+3 - (Revogado.)
 
-4 - Nos casos previstos no n.º 2, a dissolução é decretada pela associação pública profissional, uma vez observado o princípio do contraditório, a qual promove o respetivo registo.
+4 - (Revogado.)
+
+5 - O disposto na alínea b) do n.º 2 não se aplica às sociedades multidisciplinares de profissionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 64/2023 - Diário da República n.º 224/2023, Série I de 2023-11-20](https://diariodarepublica.pt/dr/detalhe/lei/64-2023-224461523), em vigor a partir de 2024-03-19

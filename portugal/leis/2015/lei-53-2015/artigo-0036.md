@@ -6,9 +6,9 @@ a) Quando ao sócio seja imputável violação grave de obrigações para com a 
 
 b) Quando o sócio esteja impossibilitado, de forma definitiva, de prestar ou deixe de prestar de modo continuado à sociedade, conforme aferido nos termos do respetivo contrato de sociedade, a atividade profissional a que é obrigado nos termos do n.º 3 do artigo 11.º
 
-2 - A exclusão produz efeitos decorridos 30 dias úteis sobre a data do registo da deliberação na respetiva associação pública profissional.
+2 - [Revogado.]
 
-3 - O direito de oposição judicial do sócio excluído caduca decorrido o prazo referido no número anterior.
+3 - [Revogado.]
 
 4 - Na eventualidade de a sociedade ter apenas um sócio profissional, a sua exclusão só pode ser decretada judicialmente.
 
@@ -19,3 +19,5 @@ b) Quando o sócio esteja impossibilitado, de forma definitiva, de prestar ou de
 7 - Na ausência dos critérios referidos no número anterior, a quantia é fixada com recurso à comissão arbitral, aplicando-se o disposto nos n.os 5 a 7 do artigo 31.º
 
 8 - O valor determinado nos termos do disposto no número anterior é acrescido da importância apurada nos termos do n.º 2 do artigo 12.º
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 64/2023 - Diário da República n.º 224/2023, Série I de 2023-11-20](https://diariodarepublica.pt/dr/detalhe/lei/64-2023-224461523), em vigor a partir de 2024-03-19

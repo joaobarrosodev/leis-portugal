@@ -132,7 +132,31 @@
 
 [Artigo 52.º — Exercício da atividade profissional pelos sócios de sociedade dissolvida](artigo-0052.md)
 
-### Capítulo XI — Disposições transitórias e finais
+### Capítulo XI — Sociedades multidisciplinares de profissionais
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 64/2023 - Diário da República n.º 224/2023, Série I de 2023-11-20](https://diariodarepublica.pt/dr/detalhe/lei/64-2023-224461523), em vigor a partir de 2024-03-19
+
+[Artigo 52.º-A — Constituição de sociedades multidisciplinares de profissionais](artigo-0052-a.md)
+
+[Artigo 52.º-B — Composição de sociedades multidisciplinares de profissionais](artigo-0052-b.md)
+
+[Artigo 52.º-C — Sócios e administradores](artigo-0052-c.md)
+
+[Artigo 52.º-D — Estrutura orgânica e funcional](artigo-0052-d.md)
+
+[Artigo 52.º-E — Deveres](artigo-0052-e.md)
+
+[Artigo 52.º-F — Controlo de risco](artigo-0052-f.md)
+
+[Artigo 52.º-G — Responsabilidade solidária](artigo-0052-g.md)
+
+[Artigo 52.º-H — Registo de sociedades multidisciplinares](artigo-0052-h.md)
+
+### Capítulo XII — Disposições transitórias e finais
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 64/2023 - Diário da República n.º 224/2023, Série I de 2023-11-20](https://diariodarepublica.pt/dr/detalhe/lei/64-2023-224461523), em vigor a partir de 2024-03-19
+
+[Artigo 52.º-I — Cooperativas](artigo-0052-i.md)
 
 [Artigo 53.º — Norma transitória](artigo-0053.md)
 

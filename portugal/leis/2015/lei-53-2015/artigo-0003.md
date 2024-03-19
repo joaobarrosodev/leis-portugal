@@ -16,6 +16,10 @@ c) «Organização associativa de profissionais», a entidade constituída ao ab
 
 d) «Sociedade de profissionais», a sociedade constituída nos termos da presente lei ou do direito da União Europeia para o exercício em comum de atividade profissional, responsabilizando-se contratual e disciplinarmente por esse exercício;
 
-e) «Sócio profissional», o sócio de sociedade de profissionais que detenha participações sociais e preste, naquela sociedade, os serviços profissionais incluídos no respetivo objeto principal; e
+e) 'Sociedade multidisciplinar de profissionais', a sociedade de profissionais, constituída nos termos da presente lei, que se estabeleça em território nacional para o exercício de profissões organizadas em associações públicas profissionais, juntamente com outras profissões organizadas ou não em associações públicas profissionais;
 
-f) «Sócio não profissional», o sócio de sociedade de profissionais que detenha participações sociais, mas não preste, naquela sociedade, os serviços profissionais incluídos no respetivo objeto principal, ainda que para tanto se encontre habilitado.
+f) «Sócio profissional», o sócio de sociedade de profissionais que detenha participações sociais e preste, naquela sociedade, os serviços profissionais incluídos no respetivo objeto principal; e
+
+g) «Sócio não profissional», o sócio de sociedade de profissionais que detenha participações sociais, mas não preste, naquela sociedade, os serviços profissionais incluídos no respetivo objeto principal, ainda que para tanto se encontre habilitado.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 64/2023 - Diário da República n.º 224/2023, Série I de 2023-11-20](https://diariodarepublica.pt/dr/detalhe/lei/64-2023-224461523), em vigor a partir de 2024-03-19

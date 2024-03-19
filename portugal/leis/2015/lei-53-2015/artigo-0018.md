@@ -1,6 +1,6 @@
 ###### Artigo 18.º — Responsabilidade disciplinar
 
-1 - As sociedades de profissionais e as organizações associativas referidas no artigo 27.º respondem, enquanto membros, disciplinarmente perante a associação pública profissional em que se encontram inscritas, nos termos da legislação que rege a atividade em causa.
+1 - As sociedades de profissionais e as organizações associativas referidas no artigo 27.º respondem disciplinarmente perante a associação pública profissional em que se encontram inscritas, nos termos da legislação que rege a atividade em causa.
 
 2 - As entidades referidas no número anterior são responsáveis pelas infrações disciplinares quando cometidas:
 
@@ -41,3 +41,5 @@ c) Praticadas anteriormente, quando a decisão definitiva de as aplicar tiver si
 13 - Nos casos em que a sociedade de profissionais desenvolva atividade a título secundário, os seus sócios, administradores, gerentes ou colaboradores que, de facto, prestem os serviços em causa, assumem, de forma exclusivamente individual, a responsabilidade disciplinar pelos mesmos.
 
 14 - Para efeitos do disposto no presente artigo, entende-se que ocupam uma posição de liderança, os órgãos e representantes da entidade e quem nela tiver autoridade para exercer o controlo da sua atividade.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 64/2023 - Diário da República n.º 224/2023, Série I de 2023-11-20](https://diariodarepublica.pt/dr/detalhe/lei/64-2023-224461523), em vigor a partir de 2024-03-19
