@@ -1,17 +1,15 @@
 ###### Artigo 2.º — Apuramento de Despesa
 
-1 - Para apuramento da despesa previsional anual com o transporte dos alunos abrangidos pela presente Portaria, os municípios reportam na plataforma da Direção-Geral das Autarquias Locais (DGAL), até ao dia 15 de julho de cada ano, o custo total previsto para o período correspondente ao ano escolar a iniciar em setembro seguinte.
+1 - (Revogado.)
 
-2 - Para apuramento da despesa anual com o transporte dos alunos abrangidos pela presente Portaria, os municípios reportam na plataforma da DGAL, até ao termo do primeiro mês do ano escolar:
+2 - Para apuramento da despesa anual com o transporte dos alunos abrangidos pela presente Portaria, a partir de 2024 os municípios reportam à DGAL, até final de julho de cada ano:
 
-a) O número de alunos transportados mensalmente;
+a) O número de alunos transportados, abrangidos pela presente portaria;
 
-b) O número de rotas com referência à respetiva quilometragem;
+b)  A despesa realizada no primeiro semestre do ano civil em curso.
 
-c) O número de dias em que o transporte é assegurado;
+3 - (Revogado.)
 
-d) O preço contratual do conjunto de rotas adjudicadas.
+4 - Os montantes a transferir anualmente, através do Fundo de Financiamento da Descentralização, são calculados com base no reporte constante do n.º 2.
 
-3 - Para validação da despesa executada com o transporte dos alunos abrangidos pela presente Portaria, os municípios reportam na plataforma da Direção-Geral das Autarquias Locais, até ao dia 8 de cada mês do ano escolar, os dados de execução financeira relativos ao mês imediatamente anterior:
-
-4 - Os montantes a transferir anualmente, através do Fundo de Financiamento da Descentralização, são calculados com base no reporte constante do número anterior, tendo em conta as estimativas apresentadas aos órgãos municipais, nos termos do artigo 69.º do Decreto-Lei n.º 21/2019, de 30 de janeiro, na sua redação atual.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 110/2024/1 - Diário da República n.º 56/2024, Série I de 2024-03-19](https://diariodarepublica.pt/dr/detalhe/portaria/110-2024-856211141), em vigor a partir de 2024-03-20, produz efeitos a partir de 2023-01-09

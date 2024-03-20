@@ -7,3 +7,5 @@
 [Artigo 2.º — Apuramento de Despesa](artigo-0002.md)
 
 [Artigo 3.º — Produção de efeitos](artigo-0003.md)
+
+[Assinatura](assinatura.md)
