@@ -52,6 +52,10 @@ b) 22 horas letivas nos 2.º e 3.º Ciclos do Ensino Básico e Ensino Secundári
 
 14 - A atribuição de serviço prevista nos n.os 2 a 6 não pode originar insuficiência ou inexistência de componente letiva dos docentes do quadro do agrupamento de escola ou da escola não agrupada.
 
+15 - Para efeitos de realização da prática de ensino supervisionada compete aos estabelecimentos de ensino superior selecionar os estudantes e proceder à sua distribuição pelos respetivos núcleos de estágio.
+
 > Nota: [Artigo 6.º, Decreto-Lei n.º 112/2023 - Diário da República n.º 231/2023, Série I de 2023-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2023-224870952) O presente artigo, na redação conferida pelo decreto-lei n.º 112/2023, de 29 de novembro, é aplicável aos ciclos de estudos conducentes ao grau de mestre iniciados no ano letivo de 2023-2024 quando a prática supervisionada se inicie no segundo ano letivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 23/2024 - Diário da República n.º 56/2024, Série I de 2024-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2024-856211140), em vigor a partir de 2024-03-20
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 112/2023 - Diário da República n.º 231/2023, Série I de 2023-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2023-224870952), em vigor a partir de 2023-11-30

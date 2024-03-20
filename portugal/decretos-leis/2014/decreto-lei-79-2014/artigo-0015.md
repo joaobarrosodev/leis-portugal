@@ -22,6 +22,8 @@ d) Iniciação à prática profissional, incluindo a prática de ensino supervis
 
 3 - Para efeitos do disposto na alínea a) do número anterior, os estabelecimentos de ensino superior consideram os créditos obtidos no ciclo de estudos conducentes aos graus de mestre ou doutor na área científica abrangida pelo respetivo grupo de recrutamento, em função do respetivo plano de estudos.
 
-4 - Sem prejuízo da autonomia dos estabelecimentos de ensino superior, a organização do ciclo de estudos a que se refere o n.º 2 tem a duração de um ano escolar.
+4 - Sem prejuízo da autonomia dos estabelecimentos de ensino superior, a organização do ciclo de estudos a que se refere o n.º 2 pode ter uma duração de três semestres.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 23/2024 - Diário da República n.º 56/2024, Série I de 2024-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2024-856211140), em vigor a partir de 2024-03-20
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 112/2023 - Diário da República n.º 231/2023, Série I de 2023-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2023-224870952), em vigor a partir de 2023-11-30
