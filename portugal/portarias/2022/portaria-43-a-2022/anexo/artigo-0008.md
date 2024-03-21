@@ -49,3 +49,13 @@ i) A capacidade de I&D necessária aos desenvolvimentos técnico-científicos pr
 ii) A presença dos tomadores da tecnologia, ou seja, aquele que a vai colocar no mercado;
 
 iii) Preferencialmente, e se aplicável, o consórcio deve incluir um utilizador final da tecnologia.
+
+4 - No caso dos projetos de investimento com enquadramento no n.º 3 do artigo 1.º, os mesmos devem enquadrar-se no fabrico de equipamentos estratégicos, nomeadamente:
+
+a) Produção de equipamentos pertinentes para a transição para uma economia com emissões líquidas nulas, a saber: baterias, painéis solares, turbinas eólicas, bombas de calor, eletrolisadores e equipamentos para captura, utilização e armazenamento de carbono (CUAC);
+
+b) Produção de componentes essenciais concebidos e utilizados principalmente como insumos diretos para a produção dos equipamentos definidos na alínea a);
+
+c) Produção ou recuperação de matérias-primas críticas conexas necessárias para a produção dos equipamentos e dos componentes essenciais definidos nas alíneas a) e b).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 111/2024/1 - Diário da República n.º 57/2024, Série I de 2024-03-20](https://diariodarepublica.pt/dr/detalhe/portaria/111-2024-856339648), em vigor a partir de 2024-03-21

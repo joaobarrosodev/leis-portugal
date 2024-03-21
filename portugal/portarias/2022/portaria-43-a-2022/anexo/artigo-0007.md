@@ -31,3 +31,7 @@ m) Não ter apresentado os mesmos investimentos em candidatura, no âmbito da qu
 n) Ter sido selecionado no âmbito do convite à apresentação de ideias para a constituição das agendas mobilizadoras para a inovação empresarial, nos termos do respetivo aviso de abertura de concurso.
 
 2 - Os beneficiários devem constituir um consórcio, através da celebração de um contrato nos termos legais, cujo referencial é disponibilizado no aviso de abertura de concurso, explicitando o âmbito da cooperação entre as entidades participantes, a identificação do líder do consórcio, a quem compete assegurar a coordenação geral do projeto e a interlocução com os vários beneficiários e entre estes e o IAPMEI, bem como a responsabilidade conjunta entre as partes, em especial no que respeita às contribuições para os custos do projeto, à partilha de riscos e resultados, à divulgação de resultados, aos direitos de propriedade industrial.
+
+3 - Para os projetos de investimento com enquadramento no n.º 3 do artigo 1.º, o beneficiário deve fornecer as informações exigidas no anexo II do ‘Quadro temporário de crise e transição relativo a medidas de auxílio estatal em apoio da economia na sequência da agressão da Ucrânia pela Rússia’ (COM 2023/C 101/03), tal como previsto na alínea d) do seu n.º 85.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 111/2024/1 - Diário da República n.º 57/2024, Série I de 2024-03-20](https://diariodarepublica.pt/dr/detalhe/portaria/111-2024-856339648), em vigor a partir de 2024-03-21

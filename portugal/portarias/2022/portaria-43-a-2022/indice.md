@@ -8,6 +8,16 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — REGULAMENTO DO SISTEMA DE INCENTIVOS «AGENDAS PARA A INOVAÇÃO EMPRESARIAL»
+
+[Artigo 1.º — Objeto](anexo/artigo-0001.md)
+
+[Artigo 2.º — Definições](anexo/artigo-0002.md)
+
+[Artigo 3.º — Âmbito territorial](anexo/artigo-0003.md)
+
 [Artigo 4.º — Âmbito setorial](anexo/artigo-0004.md)
 
 [Artigo 5.º — Tipologia de investimentos](anexo/artigo-0005.md)
