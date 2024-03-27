@@ -68,6 +68,8 @@
 
 [Artigo 6.º — Princípio da proteção da saúde humana e do ambiente](anexo-i/artigo-0006.md)
 
+[Artigo 6.º-A — Redução de teor de substâncias perigosas](anexo-i/artigo-0006-a.md)
+
 [Artigo 7.º — Princípio da hierarquia dos resíduos](anexo-i/artigo-0007.md)
 
 [Artigo 8.º — Princípios da equivalência, do valor económico, da eficiência e da eficácia](anexo-i/artigo-0008.md)
@@ -268,7 +270,11 @@
 
 [Artigo 86.º — Licenciamento industrial](anexo-i/artigo-0086.md)
 
+[Artigo 86.º-A — Licenciamento de produção de energia](anexo-i/artigo-0086-a.md)
+
 [Artigo 87.º — Licenciamento de instalação pecuária](anexo-i/artigo-0087.md)
+
+[Artigo 87.º-A — Enchimento de vazios de escavação](anexo-i/artigo-0087-a.md)
 
 [Artigo 88.º — Licenciamento de estabelecimentos comerciais](anexo-i/artigo-0088.md)
 
@@ -322,7 +328,7 @@
 
 [Artigo 106.º — Tarifas dos serviços públicos de gestão de resíduos urbanos](anexo-i/artigo-0106.md)
 
-[Artigo 107.º — Tarifa de resíduos urbanos ao utilizador final](anexo-i/artigo-0107.md)
+[Artigo 107.º — Tarifa de resíduos urbanos cobrada pelos sistemas municipais ou multimunicipais](anexo-i/artigo-0107.md)
 
 [Artigo 107.º-A — Tarifa social automatizada nos resíduos urbanos](anexo-i/artigo-0107-a.md)
 
@@ -413,6 +419,8 @@
 ### Capítulo IV — Licenciamento da operação de deposição de resíduos em aterro
 
 [Artigo 17.º — Regime de licenciamento da operação de deposição de resíduos em aterro](anexo-ii-2/artigo-0017.md)
+
+[Artigo 17.º-A — Indeferimento do pedido de licenciamento](anexo-ii-2/artigo-0017-a.md)
 
 [Artigo 18.º — Entidades licenciadoras da operação de deposição de resíduos em aterro](anexo-ii-2/artigo-0018.md)
 

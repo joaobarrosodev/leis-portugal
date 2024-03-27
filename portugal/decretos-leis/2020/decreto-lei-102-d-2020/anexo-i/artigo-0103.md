@@ -12,10 +12,12 @@ d) Acompanhar o funcionamento do mercado de resíduos e auxiliar a ANR a disponi
 
 e) Auxiliar a ANR na disponibilização de informação técnica fiável relacionada com produtos fabricados com materiais reciclados através de uma base de dados online;
 
-f) Assegurar a definição, regulamentação e supervisão dos mecanismos de alocação e compensação entre as entidades gestoras dos fluxos específicos de resíduos.
+f) Assegurar a definição, regulamentação e supervisão dos mecanismos de alocação e compensação entre as entidades gestoras dos fluxos específicos de resíduos, nos termos previstos no regime unificado de fluxos específicos de resíduos, aprovado pelo Decreto-Lei n.º 152-D/2017, de 11 de dezembro, na sua redação atual.
 
 2 - Podem ser constituídos, no âmbito da CAGER, grupos de trabalho e comissões de acompanhamento de gestão em função dos tipos de resíduos e das operações de gestão de resíduos.
 
 3 - A participação na CAGER não é remunerada.
 
 4 - A estrutura, composição e funcionamento da CAGER são fixados em portaria dos membros do Governo responsáveis pelas áreas da economia e do ambiente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

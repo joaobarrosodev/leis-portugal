@@ -13,3 +13,5 @@ d) Óleos alimentares usados;
 e) Resíduos de construção e demolição resultantes de pequenas reparações e obras de bricolage em habitações.
 
 2 - As entidades referidas no número anterior integram os custos de instalação e de gestão desta rede nas tarifas a aplicar aos cidadãos e aos produtores de resíduos urbanos ou aos utilizadores do sistema.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

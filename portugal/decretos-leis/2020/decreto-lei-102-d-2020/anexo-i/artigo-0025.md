@@ -4,7 +4,7 @@
 
 2 - A Administração Pública adota, sempre que possível, as medidas necessárias para incentivar o consumo de água da torneira, nomeadamente disponibilizar apenas água da torneira nas suas instalações e em eventos da sua responsabilidade, em condições que garantam a higiene e segurança alimentar.
 
-3 - A partir de 1 de janeiro de 2024, a menos que o cliente solicite o contrário, é proibida a impressão e distribuição sistemática de:
+3 - A partir de 1 de janeiro de 2025, a menos que o cliente solicite o contrário, é proibida a impressão e distribuição sistemática de:
 
 a) Recibos nas áreas de vendas e em estabelecimentos abertos ao público;
 
@@ -15,3 +15,5 @@ c) Bilhetes por máquinas;
 d) Vouchers e tickets que visam promover ou reduzir os preços de venda de produtos ou serviços.
 
 4 - A ANR estabelece, em articulação com os serviços das áreas governativas respetivas, os procedimentos para obtenção de informação relativa ao cumprimento das obrigações previstas no presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

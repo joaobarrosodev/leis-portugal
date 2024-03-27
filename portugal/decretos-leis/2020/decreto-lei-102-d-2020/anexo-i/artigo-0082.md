@@ -1,6 +1,6 @@
 ###### Artigo 82.º — Suspensão e cessação da atividade pelo operador
 
-1 - A suspensão da atividade e o respetivo reinício, ou a cessação do exercício da atividade de tratamento de resíduos devem ser comunicados pelo operador à entidade licenciadora, no módulo LUA, no prazo de cinco dias a contar dessa data.
+1 - A suspensão da atividade de tratamento de resíduos e o respetivo reinício devem ser comunicados pelo operador à entidade licenciadora, no módulo LUA, no prazo de cinco dias a contar dessa data.
 
 2 - Sempre que o período de inatividade de estabelecimento seja superior a um ano e inferior a três anos, o requerente apresenta, antes de reiniciar a exploração, um pedido de vistoria de conformidade, podendo a entidade licenciadora impor novas condições de exploração através de decisão fundamentada.
 
@@ -21,3 +21,5 @@
 10 - Todos os averbamentos relativos a situações de suspensão e caducidade da licença de exploração do estabelecimento ou instalação são disponibilizados no módulo LUA simultaneamente para o requerente e entidades intervenientes.
 
 11 - O presente artigo não prejudica a manutenção das obrigações do operador referidas no n.º 6 do artigo anterior, não havendo lugar à caducidade da licença nessas situações.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

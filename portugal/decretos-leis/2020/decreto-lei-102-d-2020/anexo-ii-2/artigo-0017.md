@@ -6,7 +6,7 @@
 
 3 - No caso de aterros constituídos por mais de uma célula, a licença de exploração pode abranger a totalidade das células do aterro, devendo nesse caso o operador:
 
-a) Requerer, previamente ao início da exploração de uma nova célula, a realização de uma vistoria prévia;
+a)a) Requerer, previamente ao início da exploração de uma nova célula, a realização de uma vistoria prévia, ao abrigo do artigo 73.º do RGGR;
 
 b) Proceder, previamente à construção de uma nova célula já licenciada, à declaração de início da construção, indicando eventuais alterações face ao projeto aprovado para efeitos de avaliação da existência de alteração à instalação que careça de licenciamento.
 
@@ -17,5 +17,7 @@ b) Proceder, previamente à construção de uma nova célula já licenciada, à 
 6 - O pedido de licenciamento para a operação de deposição de resíduos em aterro deve ser apresentado nos termos do disposto no Decreto-Lei n.º 75/2015, de 11 de maio, na sua redação atual, que aprova o Regime de Licenciamento Único de Ambiente (LUA).
 
 7 - No âmbito do pedido de licenciamento para a operação de deposição em aterro são consultadas as entidades referidas no artigo 70.º do RGGR e a autoridade de saúde regionalmente competente, devendo ser adotado o procedimento descrito no regime referido, e sendo o parecer emitido pela APA, I. P., em matéria de recursos hídricos vinculativo.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27
 
 > Alterado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01

@@ -12,7 +12,9 @@ d) Municípios em cujo território se localize o estabelecimento ou instalação
 
 e) Autoridade de saúde de âmbito regional territorialmente competente;
 
-f) Outras entidades públicas cuja intervenção se revele necessária à instalação, alteração e ou exploração do estabelecimento ou instalação, ou quando tal se encontre previsto em legislação específica.
+f) Direção-Geral da Saúde no âmbito dos processos de tratamento de resíduos hospitalares;
+
+g) Outras entidades públicas cuja intervenção se revele necessária à instalação, alteração e ou exploração do estabelecimento ou instalação, ou quando tal se encontre previsto em legislação específica.
 
 2 - Recebido o pedido de parecer, as entidades referidas no número anterior pronunciam-se no prazo máximo de 30 dias, sem prejuízo do disposto nos números seguintes.
 
@@ -25,3 +27,5 @@ f) Outras entidades públicas cuja intervenção se revele necessária à instal
 6 - A falta de emissão de parecer e respetiva notificação do mesmo à entidade licenciadora no prazo fixado no n.º 2 equivale à emissão de parecer favorável para efeitos de emissão da licença requerida.
 
 7 - Não há lugar à emissão de parecer da entidade pública competente quando o pedido de licença seja acompanhado de parecer, autorização ou outro título legalmente exigido emitido pela mesma entidade, e desde que se mantenham válidos e inalterados os respetivos pressupostos de facto e de direito.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

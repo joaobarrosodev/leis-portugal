@@ -2,4 +2,6 @@
 
 1 - A ANR define especificações técnicas que, após homologação pelos membros do Governo responsáveis pelas áreas do ambiente e das obras públicas, são publicitadas no seu sítio na Internet.
 
-2 - Os RCD valorizados de acordo com as especificações técnicas referidas no número anterior deixam de ser considerados resíduos, nos termos previstos no artigo 92.º
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

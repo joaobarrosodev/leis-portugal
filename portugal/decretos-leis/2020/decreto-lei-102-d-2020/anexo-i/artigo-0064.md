@@ -4,7 +4,7 @@
 
 a) Verificação do cumprimento das condições legais ou constantes da licença de exploração;
 
-b) Instrução e apreciação de alterações ao estabelecimento;
+b) (Revogado.)
 
 c) Análise de reclamações e recursos hierárquicos;
 
@@ -23,3 +23,5 @@ f) Para os efeitos referidos no pedido de vistoria da iniciativa do operador.
 5 - O auto de vistoria é elaborado e assinado pelos intervenientes na vistoria, podendo conter em anexo as respetivas declarações individuais, devidamente assinadas, sendo submetido pela entidade licenciadora no módulo LUA no último dia de realização da vistoria ou nos cinco dias subsequentes à conclusão da mesma e disponibilizado ao requerente e às entidades intervenientes.
 
 6 - Quando aplicável, o Título Único Ambiental (TUA) é objeto de averbamento pela entidade licenciadora, na sequência da realização das vistorias de conformidade.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

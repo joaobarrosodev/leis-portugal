@@ -8,14 +8,16 @@ b) Dados relativos à avaliação da contaminação do local, incluindo análise
 
 c) Descrição detalhada da operação de remediação dos solos, respetivo cronograma e plano de monitorização para avaliação da eficácia da operação.
 
-2 - A ARR pode solicitar parecer sobre as operações de remediação de solos a outras entidades públicas cuja intervenção se revele necessária em razão da matéria.
+2 - A ARR pode solicitar parecer sobre as operações de remediação de solos a outras entidades públicas cuja intervenção se revele necessária em razão da matéria, dispondo estas de um prazo de 15 dias para se pronunciar.
 
-3 - As operações de remediação de solos estão sujeitas à emissão da licença e a vistoria de acompanhamento no final da operação, efetuada pela entidade licenciadora, acompanhada pelas entidades que tenham emitido parecer, quando tal se revele necessário.
+3 - As operações de remediação de solos estão sujeitas à emissão da licença e a, pelo menos, uma vistoria de conformidade efetuada pela entidade licenciadora, podendo ser acompanhada pelas entidades que tenham emitido parecer.
 
 4 - Os valores de referência para o solo, com os quais devem ser confrontados os valores analíticos das amostragens, são disponibilizados no sítio na Internet da ANR.
 
 5 - Os critérios de aceitabilidade do risco, a utilizar numa análise de risco para a saúde humana e/ou para o ambiente efetuada para determinação dos valores objetivo de remediação, são disponibilizados no sítio na Internet da ANR.
 
 6 - O disposto nos números anteriores não se aplica às situações de dano ambiental na aceção do regime jurídico da responsabilidade por danos ambientais, estabelecido pelo Decreto-Lei n.º 147/2008, de 29 de julho, na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), produz efeitos a partir de 2021-07-01

@@ -21,3 +21,5 @@ g) Associações locais ou outras entidades de demonstrada relevância que manif
 3 - A comissão de acompanhamento local deve desenvolver as atividades necessárias ao controlo e verificação das condições de funcionamento dos aterros, devendo promover a publicitação de informação sobre o funcionamento da infraestrutura e a sua importância para a saúde pública e para o ambiente, a visita às instalações, o tratamento das reclamações, entre outras atividades que ajudem a melhorar a perceção dos cidadãos relativamente a estas infraestruturas.
 
 4 - A CAGER elabora um modelo de regulamento de funcionamento das comissões de acompanhamento previstas no n.º 1 e submete-o ao membro do Governo responsável pela área do ambiente para homologação, após consulta das entidades que integram a CAGER com atribuições ou relevância na matéria.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

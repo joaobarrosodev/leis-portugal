@@ -8,7 +8,7 @@ a) A caracterização sumária da obra a efetuar, com descrição dos métodos c
 
 b) A metodologia de prevenção de RCD, se aplicável, com identificação e estimativa dos materiais a reutilizar na própria obra ou noutros destinos;
 
-c) Informação relativa à avaliação da eventual contaminação do solo;
+c) Informação relativa à avaliação da eventual contaminação do solo, em caso de existência de indícios ou evidências de que o solo se encontra contaminado, tendo em consideração, nomeadamente, atividades poluentes preexistentes ou atuais;
 
 d) Informação relativa à incorporação de materiais reciclados ou de produtos que incorporem materiais reciclados;
 
@@ -35,3 +35,5 @@ d) A manutenção dos RCD em obra pelo mínimo tempo possível, de acordo com o 
 7 - A ANR disponibiliza no seu sítio na Internet um modelo de plano de prevenção e gestão de RCD que pode ser adaptado à tipologia de obra.
 
 8 - A correta execução do PPGRCD condiciona os atos administrativos associados à receção da obra nos termos previstos no CCP.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

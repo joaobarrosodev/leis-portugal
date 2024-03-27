@@ -1,5 +1,7 @@
 ###### Artigo 35.º — Instrução de processos e aplicação de sanções
 
-3 - Sem prejuízo do disposto no número seguinte, compete às entidades referidas no artigo 33.º instruir os respetivos processos de contraordenação e decidir da aplicação da coima e sanções acessórias.
+1 - Sem prejuízo do disposto no número seguinte, compete às entidades referidas no artigo 33.º instruir os respetivos processos de contraordenação e decidir da aplicação da coima e sanções acessórias.
 
-4 - Quando a entidade autuante não tenha competência para instruir o processo, o mesmo é instruído e decidido pela IGAMAOT.
+2 - Quando a entidade autuante não tenha competência para a instrução do processo, este é instruído e decidido pela IGAMAOT.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

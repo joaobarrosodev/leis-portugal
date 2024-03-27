@@ -14,4 +14,8 @@ e) Efetuar e manter, conjuntamente com o livro de obra eletrónico, o registo de
 
 f) Anexar ao registo de dados cópia das e-GAR concluídas.
 
-2 - É condição da emissão do alvará de autorização de utilização ou da receção provisória de obras a limpeza da área, a correta gestão dos RCD produzidos e a eventual reparação de estragos ou deteriorações que tenha causado.
+2 - É condição do auto de receção provisória de obras a limpeza da área, a correta gestão dos RCD produzidos e a eventual reparação de estragos ou deteriorações que tenha causado, incluindo a avaliação da contaminação do solo, em caso de existência de indícios ou evidências de que se encontra contaminado.
+
+3 - O registo de dados deve estar disponível no local da obra para efeitos de fiscalização pelas entidades competentes e ser do conhecimento de todos os intervenientes na execução da obra.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

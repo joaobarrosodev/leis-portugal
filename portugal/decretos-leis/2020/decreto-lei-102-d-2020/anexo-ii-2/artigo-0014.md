@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Critérios de admissão de resíduos por classes de aterros
 
-1 - Nos aterros para resíduos inertes só podem ser depositados resíduos inertes que satisfaçam os critérios de admissão estabelecidos no n.º 2 da parte B do anexo ii ao presente regime, sendo, contudo, interdita a deposição de solos provenientes de locais contaminados.
+1 -Nos aterros para resíduos inertes só podem ser depositados resíduos inertes que satisfaçam os critérios de admissão estabelecidos no n.º 2 da parte B do anexo II ao presente regime, sendo ­interdita a deposição de solo contaminado.
 
 2 - Nos aterros para resíduos não perigosos só podem ser depositados:
 
@@ -13,3 +13,5 @@ c) Resíduos perigosos estáveis, não reativos, nomeadamente os solidificados o
 3 - Nos aterros para resíduos perigosos só podem ser depositados resíduos perigosos que satisfaçam os critérios de admissão estabelecidos no n.º 4 da parte B do anexo ii ao presente regime.
 
 4 - No que diz respeito à armazenagem subterrânea de resíduos, assim como à armazenagem de resíduos de mercúrio, devem ser cumpridos os requisitos estabelecidos no anexo iii ao presente regime, do qual faz parte integrante.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

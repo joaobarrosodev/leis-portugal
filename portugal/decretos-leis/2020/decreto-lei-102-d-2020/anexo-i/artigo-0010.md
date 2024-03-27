@@ -32,4 +32,6 @@ c) Outras categorias de resíduos, a definir por despacho do membro do Governo r
 
 10 - Os resíduos abrangidos por capítulos da LER 1501 e 20 que não se encontrem no âmbito do n.º 3 não são abrangidos pelo âmbito da gestão dos resíduos urbanos para efeitos do presente regime.
 
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27
+
 > Retificado pelo/a [Declaração de Retificação n.º 3/2021 - Diário da República n.º 14/2021, Série I de 2021-01-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-154820684), produz efeitos a partir de 2020-12-15
