@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1968-12-18 | Decreto n.º 48770 |
 | 2006-08-10 | Lei n.º 30/2006 |
+| 2024-03-27 | Decreto-Lei n.º 24/2024 |
