@@ -24,6 +24,16 @@
 
 [Artigo 8.º — Acordos setoriais](artigo-0008.md)
 
+### Capítulo V — Requisitos aplicáveis aos produtos de plástico de utilização única
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 83/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2022-204502327), em vigor a partir de 2022-12-10
+
+[Artigo 9.º — Requisitos de conceção de recipientes para bebidas](artigo-0009.md)
+
+[Artigo 10.º — Objetivos de incorporação de plástico reciclado nas garrafas para bebidas](artigo-0010.md)
+
+[Artigo 11.º — Requisitos de marcação](artigo-0011.md)
+
 ### Capítulo IV — Regime de Responsabilidade Alargada do Produtor
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 83/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2022-204502327), em vigor a partir de 2022-10-10
@@ -35,16 +45,6 @@
 [Artigo 8.º-C — Limpeza urbana](artigo-0008-c.md)
 
 [Artigo 8.º-D — Rede de recolha própria para produtos do tabaco](artigo-0008-d.md)
-
-### Capítulo V — Requisitos aplicáveis aos produtos de plástico de utilização única
-
-> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 83/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2022-204502327), em vigor a partir de 2022-12-10
-
-[Artigo 9.º — Requisitos de conceção de recipientes para bebidas](artigo-0009.md)
-
-[Artigo 10.º — Objetivos de incorporação de plástico reciclado nas garrafas para bebidas](artigo-0010.md)
-
-[Artigo 11.º — Requisitos de marcação](artigo-0011.md)
 
 ### Capítulo VI — Recolha seletiva
 
@@ -135,3 +135,27 @@
 [Artigo 11.º — Relatório de avaliação](anexo-i/artigo-0011.md)
 
 [Artigo 12.º — Entrada em vigor](anexo-i/artigo-0012.md)
+
+[Anexo II — Republicação da Lei n.º 77/2019, de 2 de setembro](anexo-ii/anexo.md)
+
+[Artigo 1.º — Objeto](anexo-ii/artigo-0001.md)
+
+[Artigo 2.º — Definições](anexo-ii/artigo-0002.md)
+
+[Artigo 3.º — Âmbito](anexo-ii/artigo-0003.md)
+
+[Artigo 4.º — Impedimento de disponibilização de plástico](anexo-ii/artigo-0004.md)
+
+[Artigo 5.º — Disponibilização de alternativa](anexo-ii/artigo-0005.md)
+
+[Artigo 6.º — Contraordenações](anexo-ii/artigo-0006.md)
+
+[Artigo 7.º — Fiscalização, instrução e decisão](anexo-ii/artigo-0007.md)
+
+[Artigo 7.º-A — Produto das coimas](anexo-ii/artigo-0007-a.md)
+
+[Artigo 8.º — Sensibilização dos consumidores](anexo-ii/artigo-0008.md)
+
+[Artigo 9.º — Regulamentação](anexo-ii/artigo-0009.md)
+
+[Artigo 10.º — Entrada em vigor](anexo-ii/artigo-0010.md)

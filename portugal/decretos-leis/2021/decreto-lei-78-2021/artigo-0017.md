@@ -4,10 +4,12 @@
 
 a) O incumprimento do disposto nos n.os 1 e 2 do artigo 4.º e no n.º 1 do artigo 7.º;
 
-b) O incumprimento das medidas estabelecidas nos n.os 1, 2, 3, 4, 5 e 7 do artigo 6.º;
+b) O incumprimento das medidas estabelecidas nos n.os 1, 2, 3, 4 e 5 do artigo 6.º;
 
 c) O incumprimento por parte do produtor do produto da obrigação de nomeação de representante autorizado, nos termos dos n.os 1 e 3 do artigo 15.º
 
 2 - A tentativa e a negligência são puníveis, nos termos do disposto no RJCE.
 
 3 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas no artigo anterior é repartido nos termos do RJCE.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27
