@@ -14,8 +14,12 @@
 
 [Artigo 6.º — Departamento de Gestão de Recursos Internos](artigo-0006.md)
 
+[Artigo 6.º-A — Departamento de Relações Coletivas de Trabalho](artigo-0006-a.md)
+
 [Artigo 7.º — Unidades orgânicas flexíveis](artigo-0007.md)
 
 [Artigo 8.º — Norma revogatória](artigo-0008.md)
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
+
+[Assinatura](assinatura.md)
