@@ -1,6 +1,6 @@
-## Anexo XVIII — (a que se referem os n.os 5 e 9 do artigo 85.º)
+## Anexo XVIII — Certificado de destruição de VFV
 
-Certificado de destruição de VFV
+(a que se referem os n.os 5 e 10 do artigo 85.º)
 
 1 - Entidade que emite o certificado de destruição:
 
@@ -45,3 +45,5 @@ Ano do veículo:...
 5 - Data em que é emitido o certificado:...
 
 6 - Assinatura e carimbo do emissor do certificado e do proprietário/detentor do veículo entregue:...
+
+> Alterado pelo/a Anexo IX do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

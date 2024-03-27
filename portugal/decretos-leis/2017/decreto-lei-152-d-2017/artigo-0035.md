@@ -1,6 +1,6 @@
 ###### Artigo 35.º — Circulação
 
-1 - A circulação de sacos de plástico leves efetua-se sem que seja exigível a contribuição:
+1 - A circulação de sacos de plástico leves e muito leves efetua-se sem que seja exigível a contribuição:
 
 a) Entre um entreposto fiscal e um local de exportação;
 
@@ -15,3 +15,5 @@ e) Entre entrepostos fiscais, nos casos previstos no n.º 2 do artigo 31.º
 2 - À circulação de sacos de plástico leves é aplicável o regime de bens em circulação.
 
 3 - Os sacos de plástico leves em circulação nos termos da alínea e) do n.º 1 devem ser acompanhados de cópia do documento previsto no artigo seguinte, com a menção do entreposto fiscal de destino.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

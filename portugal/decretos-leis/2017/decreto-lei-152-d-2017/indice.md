@@ -36,11 +36,11 @@
 
 [Artigo 12.º — Obrigações da entidade gestora](artigo-0012.md)
 
-[Artigo 13.º — Rede de receção e recolha seletiva de resíduos](artigo-0013.md)
+[Artigo 13.º — Rede de receção, recolha seletiva e tratamento de resíduos das entidades gestoras de fluxos específicos de resíduos](artigo-0013.md)
 
 [Artigo 14.º — Financiamento da entidade gestora](artigo-0014.md)
 
-[Artigo 15.º — Modelo de financiamento](artigo-0015.md)
+[Artigo 15.º — Modelo de determinação dos valores de prestações financeiras](artigo-0015.md)
 
 [Artigo 16.º — Licenciamento da entidade gestora](artigo-0016.md)
 
@@ -68,7 +68,9 @@
 
 [Artigo 23.º-B — Áreas dedicadas a bebidas em embalagens reutilizáveis e a produtos a granel](artigo-0023-b.md)
 
-[Artigo 23.º-C — Sistema de depósito de embalagens não reutilizáveis de bebidas em plástico, vidro, metais ferrosos e alumínio](artigo-0023-c.md)
+[Artigo 23.º-C — Sistema de depósito e reembolso de embalagens de bebidas em plástico, metais ferrosos e alumínio não reutilizáveis](artigo-0023-c.md)
+
+[Artigo 23.º-D — Sistema de reutilização de embalagens reutilizáveis em regime de aluguer](artigo-0023-d.md)
 
 [Artigo 24.º — Rede de recolha própria das entidades gestoras de sistemas integrados de gestão de embalagens e resíduos de embalagens](artigo-0024.md)
 
@@ -78,11 +80,13 @@
 
 [Artigo 25.º-B — Reutilização de embalagens no regime de pronto a comer](artigo-0025-b.md)
 
+[Artigo 25.º-C — Embalagens reutilizáveis](artigo-0025-c.md)
+
 [Artigo 26.º — Requisitos essenciais das embalagens](artigo-0026.md)
 
 [Artigo 27.º — Normas relativas aos requisitos técnicos das embalagens](artigo-0027.md)
 
-[Artigo 28.º — Símbolo](artigo-0028.md)
+[Artigo 28.º — Marcação de embalagens](artigo-0028.md)
 
 [Artigo 29.º — Objetivos de valorização](artigo-0029.md)
 
@@ -90,7 +94,65 @@
 
 [Artigo 30.º — Normas de execução e especificações técnicas](artigo-0030.md)
 
-##### Subsecção I — Embalagens e resíduos de embalagens - sacos de plástico leves
+##### Subsecção I — Sistema de Depósito e Reembolso
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27
+
+[Artigo 30.º-A — Sistema de depósito e reembolso](artigo-0030-a.md)
+
+[Artigo 30.º-B — Âmbito objetivo](artigo-0030-b.md)
+
+[Artigo 30.º-C — Âmbito subjetivo](artigo-0030-c.md)
+
+[Artigo 30.º-D — Metas de gestão](artigo-0030-d.md)
+
+[Artigo 30.º-E — Determinação e cobrança do valor de depósito](artigo-0030-e.md)
+
+[Artigo 30.º-F — Reembolso do valor de depósito](artigo-0030-f.md)
+
+[Artigo 30.º-G — Rede de pontos de recolha](artigo-0030-g.md)
+
+[Artigo 30.º-H — Pontos de recolha nos estabelecimentos de comércio a retalho](artigo-0030-h.md)
+
+[Artigo 30.º-I — Estabelecimentos do setor HORECA](artigo-0030-i.md)
+
+[Artigo 30.º-J — Recolha, transporte e tratamento dos resíduos de embalagens](artigo-0030-j.md)
+
+[Artigo 30.º-K — Destino final dos resíduos de embalagens](artigo-0030-k.md)
+
+[Artigo 30.º-L — Especificações técnicas das embalagens e dos resíduos de embalagens](artigo-0030-l.md)
+
+[Artigo 30.º-M — Articulação e financiamento dos sistemas municipais e multimunicipais de gestão de resíduos urbanos](artigo-0030-m.md)
+
+[Artigo 30.º-N — Articulação com as entidades gestoras do SIGRE](artigo-0030-n.md)
+
+[Artigo 30.º-O — Financiamento da entidade gestora do sistema de depósito e reembolso](artigo-0030-o.md)
+
+[Artigo 30.º-P — Financiamento dos pontos de recolha](artigo-0030-p.md)
+
+[Artigo 30.º-Q — Entidade gestora do sistema de depósito e reembolso](artigo-0030-q.md)
+
+[Artigo 30.º-R — Licenciamento](artigo-0030-r.md)
+
+[Artigo 30.º-S — Obrigações](artigo-0030-s.md)
+
+[Artigo 30.º-T — Sensibilização, comunicação e educação](artigo-0030-t.md)
+
+[Artigo 30.º-U — Marcação das embalagens](artigo-0030-u.md)
+
+[Artigo 30.º-V — Obrigações dos embaladores](artigo-0030-v.md)
+
+[Artigo 30.º-W — Adesão ao sistema de depósito e reembolso e registo de embalagens](artigo-0030-w.md)
+
+[Artigo 30.º-X — Obrigações dos responsáveis dos pontos de recolha](artigo-0030-x.md)
+
+[Artigo 30.º-Y — Indicadores de acompanhamento e monitorização](artigo-0030-y.md)
+
+[Artigo 30.º-Z — Proibições de colocação e disponibilização no mercado](artigo-0030-z.md)
+
+##### Subsecção I-A — Embalagens e resíduos de embalagens - Sacos de plástico
+
+> Aditado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27
 
 [Artigo 31.º — Isenções](artigo-0031.md)
 
@@ -222,6 +284,20 @@
 
 [Artigo 87.º — Operadores de gestão de VFV](artigo-0087.md)
 
+#### Secção VII — Gestão de mobílias, colchões e ­respetivos resíduo
+
+> Aditado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27
+
+[Artigo 87.º-A — Objetivos de gestão e metas anuais do fluxo de mobílias, colchões e respetivos resíduos](artigo-0087-a.md)
+
+#### Secção VIII — Gestão de resíduos de autocuidados de saúde no domicílio
+
+> Aditado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27
+
+[Artigo 87.º-B — Objetivos de gestão para os resíduos de autocuidados de saúde no domicílio](artigo-0087-b.md)
+
+[Artigo 87.º-C — Obrigações intrínsecas ao ato de venda de produtos utilizados em autocuidados de saúde no domicílio](artigo-0087-c.md)
+
 ### Capítulo IV — Colocação no mercado, fiscalização e regime contraordenacional
 
 [Artigo 88.º — Proibições de colocação e disponibilização no mercado](artigo-0088.md)
@@ -239,6 +315,8 @@
 ### Capítulo V — Disposições complementares, transitórias e finais
 
 [Artigo 94.º — Aplicação subsidiária do RGGR](artigo-0094.md)
+
+[Artigo 94.º-A — Interoperabilidade e partilha de dados](artigo-0094-a.md)
 
 [Artigo 95.º — Outros fluxos específicos](artigo-0095.md)
 
@@ -266,17 +344,17 @@
 
 [Anexo I — (a que se refere o n.º 2 do artigo 2.º)](anexo-i/anexo.md)
 
-[Anexo II — [a que se refere a alínea r) do n.º 1 do artigo 3.º]](anexo-ii/anexo.md)
+[Anexo II — Critérios auxiliares para a definição de embalagem e exemplos ilustrativos](anexo-ii/anexo.md)
 
-[Anexo III — (a que se refere o n.º 5 do artigo 6.º e o n.º 2 do artigo 61.º)](anexo-iii/anexo.md)
+[Anexo III — Requisitos técnicos dos locais de armazenagem e tratamento](anexo-iii/anexo.md)
 
 [Anexo IV — (a que se refere o n.º 8 do artigo 6.º)](anexo-iv/anexo.md)
 
-[Anexo V — [a que se refere a alínea b) do n.º 6 do artigo 19.º]](anexo-v/anexo.md)
+[Anexo V — Informações para o registo de REEE](anexo-v/anexo.md)
 
-[Anexo VI — (a que se refere o n.º 5 do artigo 19.º)](anexo-vi/anexo.md)
+[Anexo VI — Informações para o registo de pilhas e acumuladores](anexo-vi/anexo.md)
 
-[Anexo VII — (a que se refere o n.º 5 do artigo 20.º)](anexo-vii/anexo.md)
+[Anexo VII — Modelo de mandato](anexo-vii/anexo.md)
 
 [Anexo VIII — (a que se referem os n.os 2 e 3 do artigo 26.º, o artigo 27.º e o n.º 1 do artigo 88.º)](anexo-viii/anexo.md)
 
@@ -302,6 +380,6 @@
 
 [Parte 2 — Cargas e materiais de reforço](anexo-xvii/parte-2.md)
 
-[Anexo XVIII — (a que se referem os n.os 5 e 9 do artigo 85.º)](anexo-xviii/anexo.md)
+[Anexo XVIII — Certificado de destruição de VFV](anexo-xviii/anexo.md)
 
-[Anexo XIX — [a que se referem os n.os 1, 2, 5, 7 e 8 e as alíneas a) e c) do n.º 9 do artigo 87.º]](anexo-xix/anexo.md)
+[Anexo XIX — Requisitos mínimos para a armazenagem e tratamento de VFV](anexo-xix/anexo.md)

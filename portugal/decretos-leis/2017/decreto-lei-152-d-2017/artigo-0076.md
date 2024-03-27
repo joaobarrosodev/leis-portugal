@@ -16,7 +16,9 @@ iii) Reciclagem de 50 %, em massa, de outros resíduos de pilhas e de acumulador
 
 a) A receção de resíduos de pilhas e acumuladores classificados como perigosos por operadores de gestão de resíduos que não atuem ao abrigo de um contrato com os respetivos sistemas individuais ou integrados de gestão previstos no n.º 1 do artigo 7.º;
 
-b) A eliminação por deposição em aterro ou por incineração de resíduos de baterias e acumuladores industriais e para veículos automóveis.
+b) A eliminação por deposição em aterro ou por incineração de resíduos de baterias e acumuladores industriais e para veículos automóveis;
+
+c) O encaminhamento de pilhas e acumuladores para o sistema integrado de gestão de embalagens.
 
 3 - A eliminação em aterro ou armazenamento subterrâneo de resíduos de pilhas e de acumuladores portáteis que contenham mercúrio, cádmio ou chumbo só é admissível nos seguintes casos:
 
@@ -27,5 +29,7 @@ b) Quando resulte de um plano de gestão de resíduos aprovado nos termos do RGG
 4 - Compete à APA, I. P., publicitar, no seu sítio na Internet, a avaliação ambiental referida no número anterior, bem como notificar a Comissão Europeia das medidas adotadas nos termos do Decreto-Lei n.º 58/2000, de 18 de abril, relativas aos procedimentos de informação no domínio das normas e regulamentação técnicas e às regras relativas aos serviços da sociedade de informação.
 
 5 - Os operadores de reciclagem devem calcular o rendimento dos seus processos de acordo com o método definido no Regulamento (UE) n.º 493/2012, da Comissão, de 11 de junho de 2012, e enviar à APA, I. P., o respetivo relatório nos prazos e nos termos aí previstos.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

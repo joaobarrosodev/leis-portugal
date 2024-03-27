@@ -1,6 +1,6 @@
-## Anexo II — [a que se refere a alínea r) do n.º 1 do artigo 3.º]
+## Anexo II — Critérios auxiliares para a definição de embalagem e exemplos ilustrativos
 
-Critérios auxiliares para a definição de embalagem e exemplos ilustrativos
+[a que se refere a alínea u) do n.º 1 do artigo 3.º]
 
 1 - Critérios auxiliares para a definição de embalagem:
 
@@ -133,3 +133,5 @@ Utensílios de dosagem integrados nos recipientes para detergentes
 Não se consideram embalagens:
 
 Etiquetas de identificação por radiofrequências (RFID)
+
+> Alterado pelo/a Anexo IV do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

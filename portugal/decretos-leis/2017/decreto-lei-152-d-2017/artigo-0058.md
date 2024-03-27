@@ -10,7 +10,9 @@
 
 5 - Para efeitos do previsto nos números anteriores, a APA, I. P., e a DGAE elaboram especificações técnicas que devem ser publicitadas nos respetivos sítios na Internet.
 
-6 - As entidades gestoras de sistemas integrados devem, em conjunto, apresentar à APA, I. P., e à DGAE, até 30 de setembro de 2021, um estudo de viabilidade de implementação de um sistema de incentivo ou de depósito para o fluxo de REEE, coordenado pelo presidente da CAGER, acompanhado, se for o caso, de propostas de medidas.
+6 - As entidades gestoras de sistemas integrados devem, em conjunto, apresentar à APA, I. P., e à DGAE, até 30 de junho de 2024, um estudo de viabilidade de implementação de um sistema de incentivo ou de depósito para o fluxo de REEE, acompanhado, se tecnicamente viável, de propostas de medidas.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), em vigor a partir de 2021-08-15
 
