@@ -1,12 +1,14 @@
 ###### Artigo 4.º — Dispensas para instrumentos de capital
 
-1. As autoridades competentes podem dispensar os operadores de mercado e as empresas de investimento que operam uma plataforma de negociação da obrigação de tornarem públicas as informações a que se refere o artigo 3.º, n.º 1, em caso de:
+1.
+
+As autoridades competentes podem dispensar os operadores de mercado e as empresas de investimento que operam uma plataforma de negociação da obrigação de tornarem públicas as informações a que se refere o artigo 3.º, n.º 1, em caso de:
 
 a) Sistemas que efetuem o encontro de ordens com base num método de negociação através do qual o preço do instrumento financeiro a que se refere o artigo 3.º, n.º 1, é obtido junto da plataforma de negociação em que esse instrumento financeiro foi admitido à negociação em primeiro lugar ou do mercado mais relevante em termos de liquidez, caso esse preço de referência seja objeto de divulgação generalizada e seja considerado pelos participantes no mercado como um preço de referência fiável. O recurso continuado a esta dispensa fica sujeito às condições estabelecidas no artigo 5.º;
 
 b) Sistemas que formalizem transações negociadas que:
 
-i) sejam efetuadas dentro do intervalo corrente ponderado pelo volume refletido na carteira de ordens ou nas ofertas de preço dos criadores de mercado da plataforma de negociação que operam esse sistema, sujeitas às condições estabelecidas no artigo 5.º; ou
+i) sejam efetuadas dentro do intervalo corrente ponderado pelo volume refletido na carteira de ordens ou nas ofertas de preço dos criadores de mercado da plataforma de negociação que operam esse sistema;
 
 ii) sejam constituídas por ações, certificados de depósito, ETF, certificados ou outros instrumentos financeiros similares ilíquidos não abrangidos pela aceção de mercado líquido, e sejam negociadas dentro de uma percentagem correspondente a um preço de referência adequado, sendo essa percentagem e esse preço de referência previamente fixados pelo operador do sistema, ou
 
@@ -16,7 +18,9 @@ c) A ordens que tenham um volume elevado relativamente ao volume normal de merca
 
 d) A ordens detidas num sistema de gestão de ordens da plataforma de negociação na pendência de divulgação.
 
-2. O preço de referência a que se refere o n.º 1, alínea a), é fixado mediante a obtenção:
+2.
+
+O preço de referência a que se refere o n.º 1, alínea a), é fixado mediante a obtenção:
 
 a) Do ponto médio dos preços correntes de compra e venda da plataforma de negociação em que esse instrumento financeiro foi admitido à negociação em primeiro lugar ou do mercado mais relevante em termos de liquidez; ou
 
@@ -24,7 +28,9 @@ b) Quando o preço referido na alínea a) não estiver disponível, o preço de 
 
 As ordens só podem ter por referência os preços referidos na alínea b) fora da fase de negociação contínua da sessão de negociação relevante.
 
-3. Caso as plataformas de negociação operem sistemas que formalizam transações negociadas nos termos do n.º 1, alínea b), subalínea i):
+3.
+
+Caso as plataformas de negociação operem sistemas que formalizam transações negociadas nos termos do n.º 1, alínea b), subalínea i):
 
 a) Essas transações são efetuadas de acordo com as regras da plataforma de negociação;
 
@@ -40,9 +46,11 @@ Caso conceda uma dispensa ao abrigo do n.º 1, alínea b), subalínea i) ou iii)
 
 As autoridades competentes notificam a ESMA e as outras autoridades competentes dessa revogação e dos fundamentos da sua decisão.
 
-6. A ESMA elabora projetos de normas técnicas de regulamentação a fim de especificar o seguinte:
+6.
 
-a) O intervalo dos preços de compra e venda ou das ofertas de preço do criador de mercado designado, bem como a profundidade dos interesses de negociação a esses preços, a divulgar para cada categoria de instrumento financeiro em causa, nos termos do artigo 3.º, n.º 1, tendo em conta os necessários ajustamentos aos vários tipos de sistemas de negociação a que se refere o artigo 3.º, n.º 2;
+A ESMA elabora projetos de normas técnicas de regulamentação a fim de especificar o seguinte:
+
+a) As características dos dados pré-negociação e o intervalo dos preços de compra e venda ou das ofertas de preço do criador de mercado designado, bem como a profundidade dos interesses de negociação a esses preços, a divulgar para cada categoria de instrumento financeiro em causa, nos termos do artigo 3.º, n.º 1, tendo em conta os necessários ajustamentos aos vários tipos de sistemas de negociação a que se refere o artigo 3.º, n.º 2;
 
 b) O mercado mais relevante em termos de liquidez de um instrumento financeiro nos termos do artigo 1.º, alínea a);
 

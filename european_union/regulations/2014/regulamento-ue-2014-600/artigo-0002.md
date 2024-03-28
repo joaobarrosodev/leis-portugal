@@ -20,11 +20,13 @@ Para efeitos do presente regulamento, entende-se por:
 
 8) «Cliente profissional»: um cliente profissional tal como definido no artigo 4.º, n.º 1, ponto 10, da Diretiva 2014/65/UE;
 
+8-A) «Mercado de PME em crescimento»: um mercado de PME em crescimento na aceção do artigo 4.º, n.º 1, ponto 12, da Diretiva 2014/65/UE;
+
 9) «Instrumento financeiro»: um instrumento financeiro tal como definido no artigo 4.º, n.º 1, ponto 15, da Diretiva 2014/65/UE;
 
 10) «Operador de mercado»: um operador de mercado tal como definido no artigo 4.º, n.º 1, ponto 18, da Diretiva 2014/65/UE;
 
-11) «Sistema multilateral»: um sistema multilateral tal como definido no artigo 4.º, n.º 1, ponto 19, da Diretiva 2014/65/UE;
+11) «Sistema multilateral»: qualquer sistema ou dispositivo no qual múltiplos interesses de negociação de compra e venda de instrumentos financeiros manifestados por terceiros podem interagir;
 
 12) «Internalizador sistemático»: um internalizador sistemático tal como definido no artigo 4.º, n.^os^ 1 e ponto 20, da Diretiva 2014/65/UE;
 
@@ -36,27 +38,35 @@ Para efeitos do presente regulamento, entende-se por:
 
 16) «Plataforma de negociação»: uma plataforma de negociação tal como definida no artigo 4.º, n.º 1, ponto 24, da Diretiva 2014/65/UE;
 
+16-A) «Entidade de publicação designada»: uma empresa de investimento responsável por tornar públicas as transações, através de um APA, nos termos do artigo 20.º, n.º 1, e do artigo 21.º, n.º 1;
+
 17) «Mercado líquido»:
 
-a) Para efeitos dos artigos 9.º, 11.º e 18.º, um mercado de instrumentos financeiros ou de uma categoria de instrumentos financeiros, com compradores e vendedores disponíveis e dispostos, de forma contínua, e o mercado é avaliado segundo os critérios a seguir enunciados, tendo em conta as estruturas de mercado específicas do instrumento financeiro em causa ou da categoria de instrumentos financeiros em causa:
+a) Para efeitos dos artigos 9.º, 11.º e 11.º-A:
 
-i) frequência e volume médios das transações em diversas condições de mercado, tendo em conta a natureza e o ciclo de vida dos produtos da categoria de instrumentos financeiros;
+i) no caso de obrigações, um mercado que tem compradores e vendedores disponíveis e dispostos, de forma contínua, e que é avaliado segundo o volume de emissão da obrigação,
 
-ii) número e tipo de participantes no mercado, incluindo o rácio entre os participantes no mercado e os instrumentos financeiros negociados para um dado produto;
+ii) no caso de um instrumento financeiro ou uma categoria de instrumento financeiro que não os referidos na subalínea i), um mercado que tem compradores e vendedores disponíveis e dispostos, de forma contínua, e que é avaliado segundo os critérios a seguir enunciados e tendo em conta as estruturas de mercado específicas do instrumento financeiro em causa ou da categoria de instrumento financeiro em causa:
 
-iii) valor médio dos intervalos de preço («*spreads*»), quando disponível;
+— frequência e volume médios das transações em diversas condições de mercado, tendo em conta a natureza e o ciclo de vida dos produtos da categoria de instrumento financeiro,
 
-b) Para efeitos dos artigos 4.º, 5.º e 14.º, um mercado de um instrumento financeiro que é negociado diariamente e o mercado é avaliado segundo os critérios a seguir enunciados:
+— número e tipo de participantes no mercado, incluindo o rácio entre os participantes no mercado e os instrumentos financeiros negociados para um dado produto,
 
-i) volume de ações em circulação (*free-float*);
+— valor médio dos intervalos de preço («spreads»), quando disponível,
 
-ii) número diário médio das transações nesses instrumentos financeiros;
+— volume da emissão, se for caso disso;
 
-iii) volume de negócios diário médio desses instrumentos financeiros;
+b) Para efeitos dos artigos 4.º, 5.º e 14.º, um mercado de um instrumento financeiro que é negociado diariamente, e o mercado é avaliado segundo os critérios a seguir enunciados:
+
+i) capitalização bolsista desse instrumento financeiro,
+
+ii) número diário médio das transações nesse instrumento financeiro,
+
+iii) volume de negócios diário médio desse instrumento financeiro;
 
 18) «Autoridade competente»: uma autoridade competente tal como definida no artigo 4.º, n.º 1, ponto 26, da Diretiva 2014/65/UE e, para a autorização e supervisão dos prestadores de serviços de comunicação de dados, a ESMA, com exceção dos sistemas de reporte autorizados (ARM) e dos sistemas de publicação autorizados (APA) que beneficiem de uma derrogação nos termos n.º 3 do presente artigo;
 
-19) «Instituição de crédito»: uma instituição de crédito tal como definida no artigo 4.º, n.º 1, ponto 1 do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/edcbbf2c-b46a-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0003));
+19) «Instituição de crédito»: uma instituição de crédito tal como definida no artigo 4.º, n.º 1, ponto 1 do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/34e952c1-018c-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0003));
 
 20) «Sucursal»: uma sucursal tal como definida no artigo 4.º, n.º 1, ponto 30, da Diretiva 2014/65/UE;
 
@@ -86,15 +96,67 @@ iii) volume de negócios diário médio desses instrumentos financeiros;
 
 32) «Derivado negociado em mercado regulamentado»: um derivado negociado num mercado regulamentado ou num mercado de um país terceiro considerado equivalente a um mercado regulamentado nos termos do artigo 28.º do presente regulamento, e que não seja abrangido nessa qualidade pela definição de derivado OTC nos termos do artigo 2.º, ponto 7, do Regulamento (UE) n.º 648/2012;
 
+32-A) «Derivado OTC»: um derivado OTC na aceção do artigo 2.º, ponto 7, do Regulamento (UE) n.º 648/2012;
+
 33) «Indicação de interesse executável»: mensagem de um membro ou participante para outro num sistema de negociação sobre a existência de interesses de negociação, contendo todas as informações necessárias para a conclusão da negociação;
 
 34) «Sistema de publicação autorizado» ou «APA»: uma pessoa autorizada ao abrigo do presente regulamento para fornecer o serviço de publicação de informações sobre transações em nome de empresas de investimento nos termos dos artigos 20.º e 21.º;
 
-35) «Prestador de informação consolidada» ou «CTP»: uma pessoa autorizada ao abrigo do presente regulamento para prestar o serviço de recolha de informações sobre transações dos instrumentos financeiros enumerados nos artigos 6.º, 7.º, 10.º, 12.º e 13.º, 20.º e 21.º, junto de mercados regulamentados, MTF, OTF e APA, e de consolidação dessas informações num fluxo eletrónico contínuo de dados em tempo real sobre os preços e volumes relativos a cada instrumento financeiro;
+35) «Prestador de informação consolidada» ou «CTP»: uma pessoa autorizada, nos termos do título IV-A, capítulo 1, do presente regulamento, a prestar o serviço de recolha de dados junto de plataformas de negociação e de APA, e de consolidação desses dados num fluxo eletrónico contínuo de dados em tempo real que forneça dados de base do mercado e dados regulamentares;
 
 36) «Sistema de reporte autorizado» ou «ARM»: uma pessoa autorizada ao abrigo do presente regulamento para prestar o serviço de comunicação de dados sobre as transações às autoridades competentes ou à ESMA em nome de empresas de investimento;
 
 36-A) «Prestador de serviços de comunicação de dados», uma pessoa referida nos pontos 34 a 36 e uma pessoa referida no artigo 27.º-B, n.º 2;
+
+36-B) «Dados de base do mercado»:
+
+a) Todos os seguintes dados sobre uma determinada ação ou ETF num determinado carimbo temporal:
+
+i) no caso das carteiras de ordens contínuas, o melhor preço de compra e venda europeu, com o volume correspondente,
+
+ii) no caso dos sistemas de negociação por leilão, o preço a que seria estabelecida a melhor correspondência com o algoritmo de negociação e o volume potencialmente executado, a esse preço, pelos participantes nesse sistema,
+
+iii) o preço da transação e o volume executado a esse preço,
+
+iv) no caso das transações, o tipo de sistema de negociação e as dispensas e os diferimentos aplicáveis,
+
+v) com exceção das informações referidas nas subalíneas i) e ii), o código identificador de mercado que identifica de forma única a plataforma de negociação, e, no caso de outras plataformas de execução, o código identificador de mercado que identifica o tipo de plataforma de execução,
+
+vi) o identificador normalizado do instrumento que é utilizado em todas as plataformas de execução,
+
+vii) as informações relativas ao carimbo temporal para os seguintes elementos, consoante aplicável:
+
+— a execução da transação e as eventuais alterações à mesma,
+
+— a inscrição das melhores ofertas de compra e venda na carteira de ordens,
+
+— a indicação, num sistema de negociação por leilão, dos preços ou volumes,
+
+— a publicação, pelas plataformas de negociação, dos elementos enumerados nos primeiro, segundo e terceiro travessões,
+
+— a divulgação dos dados de base do mercado;
+
+b) Todos os seguintes dados sobre uma determinada obrigação ou derivado OTC num determinado carimbo temporal:
+
+i) o preço da transação e a quantidade ou o volume executado a esse preço,
+
+ii) o código identificador de mercado que identifica de forma única a plataforma de negociação, e, no caso de outras plataformas de execução, o código identificador que identifica o tipo de plataforma de execução,
+
+iii) no caso das obrigações, o identificador normalizado do instrumento que é utilizado em todas as plataformas de execução,
+
+iv) no caso dos derivados OTC, os dados de referência de identificação a que se refere o artigo 27.º, n.º 1, segundo parágrafo,
+
+v) as informações relativas ao carimbo temporal para os seguintes elementos:
+
+— a execução da transação e as eventuais alterações à mesma,
+
+— a publicação da transação, pelas plataformas de negociação,
+
+— a divulgação dos dados de base do mercado,
+
+vi) o tipo de sistema de negociação e as dispensas e os diferimentos aplicáveis;
+
+36-C) «Dados regulamentares»: os dados relacionados com o estado dos sistemas de encontro de ordens sobre instrumentos financeiros e os dados relacionados com o estado de negociação dos instrumentos financeiros individuais;
 
 37) «Estado-Membro de origem»: um Estado-Membro de origem tal como definido no artigo 4.º, n.º 1, ponto 55, da Diretiva 2014/65/UE;
 
@@ -104,13 +166,13 @@ iii) volume de negócios diário médio desses instrumentos financeiros;
 
 40) «Acordo de interoperabilidade»: um acordo de interoperabilidade tal como definido no artigo 2.º, n.º 12, do Regulamento (UE) n.º 648/2012;
 
-41) «Instituição financeira de um país terceiro»: uma entidade cuja sede está estabelecida num país terceiro e que está autorizada ou licenciada nos termos da lei desse país terceiro para prestar os serviços ou exercer as atividades enumerados na Diretiva 2013/36/UE, na Diretiva 2014/65/UE, na Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/edcbbf2c-b46a-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0004)), na Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/edcbbf2c-b46a-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0005)), na Diretiva 2003/41/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/edcbbf2c-b46a-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0006)) ou na Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/edcbbf2c-b46a-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0007));
+41) «Instituição financeira de um país terceiro»: uma entidade cuja sede está estabelecida num país terceiro e que está autorizada ou licenciada nos termos da lei desse país terceiro para prestar os serviços ou exercer as atividades enumerados na Diretiva 2013/36/UE, na Diretiva 2014/65/UE, na Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/34e952c1-018c-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0004)), na Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/34e952c1-018c-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0005)), na Diretiva 2003/41/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/34e952c1-018c-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0006)) ou na Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/34e952c1-018c-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0007));
 
 42) «Empresa de um país terceiro»: uma empresa de um país terceiro tal como definida no artigo 4.º, n.º 1, ponto 57, da Diretiva 2014/65/UE;
 
-43) «Produto energético grossista»: produto energético grossista tal como definido no artigo 2.º, n.º 4, do Regulamento (UE) n.º 1227/2011 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/edcbbf2c-b46a-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0008));
+43) «Produto energético grossista»: produto energético grossista tal como definido no artigo 2.º, n.º 4, do Regulamento (UE) n.º 1227/2011 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/34e952c1-018c-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0008));
 
-44) «Derivados de mercadorias agrícolas»: contratos de derivados referentes a produtos enumerados no artigo 1.º e no Anexo I, Partes I a XX e XXIV/1, do Regulamento (EU) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/edcbbf2c-b46a-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0009));
+44) «Derivados de mercadorias agrícolas»: contratos de derivados referentes a produtos enumerados no artigo 1.º e no Anexo I, Partes I a XX e XXIV/1, do Regulamento (EU) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/34e952c1-018c-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0009));
 
 45) «Fragmentação da liquidez»: uma situação em que:
 

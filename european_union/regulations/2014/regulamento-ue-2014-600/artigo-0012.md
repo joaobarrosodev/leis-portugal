@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Obrigação de disponibilizar separadamente dados pré-negociação e pós-negociação
 
-1. Os operadores de mercado e as empresas de investimento que operem uma plataforma de negociação disponibilizam as informações publicadas nos termos dos artigos 3.º, 4.º e 6.º a 11.º, fornecendo separadamente as informações relativas à transparência pré-negociação e pós-negociação.
+1. Os operadores de mercado e as empresas de investimento que operam uma plataforma de negociação disponibilizam as informações publicadas nos termos dos artigos 3.º, 4.º e 6.º a 11.º-A, fornecendo separadamente as informações relativas à transparência pré-negociação e pós-negociação.
 
 2. A ESMA elabora projetos de normas técnicas de regulamentação destinadas a especificar quais as informações relativas à transparência pré-negociação e pós-negociação, incluindo o grau de desagregação dessas informações, a disponibilizar nos termos do n.º 1.
 

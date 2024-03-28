@@ -1,77 +1,87 @@
 ###### Artigo 27.º-H — Requisitos em matéria de organização aplicáveis aos CTP
 
-1. Os CTP aplicam políticas e disposições adequadas no sentido de recolher as informações divulgadas ao público, em conformidade com os artigos 6.º e 20.º, consolidando-as num fluxo contínuo de dados eletrónicos e disponibilizando as informações ao público de forma tão próxima do tempo real quanto tecnicamente possível, numa base comercial razoável.
+1.
 
-Essas informações incluem, pelo menos, os seguintes elementos:
+Um CTP deve, em conformidade com as condições de autorização referidas no artigo 27.º-DB:
 
-a) O identificador do instrumento financeiro;
+a) Recolher todos os dados transmitidos por fornecedores de dados no que respeita à categoria de ativos para a qual estão autorizados a recolher informações;
 
-b) O preço a que a transação foi concluída;
+b) Cobrar comissões aos utilizadores, proporcionando simultaneamente acesso gratuito ao sistema de informação consolidada aos pequenos investidores, académicos, organizações da sociedade civil e autoridades competentes;
 
-c) O volume da transação;
+c) No caso de um sistema de informação consolidada para ações e ETF, redistribuir parte das suas receitas, nos termos do n.º 6;
 
-d) A hora da transação;
+d) Divulgar dados de base do mercado e dados regulamentares aos utilizadores enquanto fluxo eletrónico contínuo de dados, em condições não discriminatórias e tão próximo do tempo real quanto tecnicamente possível;
 
-e) A hora em que a transação foi comunicada;
+e) Assegurar que os dados de base do mercado e os dados regulamentares sejam facilmente acessíveis, legíveis por máquina e utilizáveis por todos os utilizadores, incluindo os investidores não profissionais;
 
-f) A unidade de preço da transação;
+f) Dispor de sistemas que possam verificar, de forma eficaz, a exaustividade dos dados transmitidos pelos fornecedores de dados, identificar erros manifestos e solicitar que os dados sejam novamente apresentados;
 
-g) O código da plataforma de negociação em que a transação foi executada ou, se tiver sido executada através dum internalizador sistemático, o código «SI» ou, em alternativa, o código «OTC»;
+g) Caso o CTP seja controlado por um grupo de operadores económicos, dispor de um sistema de conformidade para assegurar que o funcionamento do sistema de informação consolidada não provoque uma distorção da concorrência.
 
-h) Se aplicável, o facto de que foi um algoritmo da empresa de investimento o responsável pela decisão de investimento e pela execução da transação;
-
-i) Se aplicável, uma indicação de que a transação estava sujeita a condições específicas;
-
-j) Se a obrigação de tornar públicas as informações a que se refere o artigo 3.º, n.º 1, tiver sido objeto de derrogação nos termos do artigo 4.º, n.º 1, alíneas a) ou b), a indicação da derrogação de que foi objeto a transação.
-
-As informações são disponibilizadas gratuitamente 15 minutos após a sua publicação pelo CTP. Os CTP devem estar em condições de difundir essas informações de forma eficiente e coerente, de modo a garantir um acesso rápido às informações, numa base não discriminatória e em formatos facilmente acessíveis e utilizáveis pelos participantes no mercado.
+Para efeitos do primeiro parágrafo, alínea d), um CTP para ações e ETF não pode publicar o código identificador de mercado aquando da divulgação ao público da melhor oferta de compra e venda europeia da forma mais próxima do tempo real quanto tecnicamente possível.
 
 2.
 
-Os CTP aplicam políticas e dispositivos adequados no sentido de recolher as informações divulgadas ao público em conformidade com os artigos 10.º e 21.º, de as consolidar num fluxo eletrónico e contínuo de dados atualizados e de as disponibilizar ao público de forma tão próxima do tempo real quanto tecnicamente possível, numa base comercial razoável, incluindo pelo menos os seguintes elementos:
+Um CTP adota, publica trimestralmente no seu sítio Web e atualiza regularmente normas relativas ao nível de serviço que abranjam todos os aspetos seguintes:
 
-a) O identificador ou as características de identificação do instrumento financeiro;
+a) Um inventário dos fornecedores de dados que deram a sua contribuição;
 
-b) O preço a que a transação foi concluída;
+b) Os modos e velocidade de transmissão dos dados de base de mercado e dos dados regulamentares aos utilizadores;
 
-c) O volume da transação;
+c) As medidas adotadas para assegurar a continuidade operacional do fornecimento de dados de base de mercado e dos dados regulamentares.
 
-d) A hora da transação;
+3. Um CTP aplica disposições sólidas em matéria de segurança destinadas a garantir a segurança dos meios de transferência dos dados entre os fornecedores de dados e o CTP e entre o CTP e os utilizadores, assim como a minimizar o risco de corrupção de dados e de acesso não autorizado. O CTP conserva recursos suficientes e dispõe de mecanismos de salvaguarda para oferecer e assegurar os seus serviços em qualquer momento.
 
-e) A hora em que a transação foi comunicada;
+4. Para cada uma das categorias de ativos referidas no artigo 27.º-DA, n.º 1, um CTP publica uma lista dos instrumentos financeiros abrangidos pela informação consolidada, indicando os respetivos dados de referência.
 
-f) A unidade de preço da transação;
+O CTP oferece acesso gratuito à respetiva lista e assegura que esta seja revista e atualizada com regularidade, a fim de oferecer uma panorâmica completa de todos os instrumentos financeiros abrangidos pela informação consolidada.
 
-g) O código da plataforma de negociação em que a transação foi executada ou, se tiver sido executada através dum internalizador sistemático, o código «SI» ou, em alternativa, o código «OTC»;
+5. Um CTP para instrumentos financeiros que não ações e ETF pode redistribuir aos fornecedores de dados parte das receitas geradas pelo sistema de informação consolidada.
 
-h) Se aplicável, uma indicação de que a transação estava sujeita a condições específicas;
+6.
 
-As informações são disponibilizadas gratuitamente 15 minutos após a sua publicação pelo CTP. Os CTP devem estar em condições de difundir essas informações de forma eficiente e coerente de modo a garantir um acesso rápido às informações, numa base não discriminatória e em formatos geralmente aceites que sejam interoperáveis e facilmente acessíveis e utilizáveis pelos participantes no mercado.
+Um CTP para ações e ETF redistribui parte das receitas geradas pelo sistema de informação consolidada, como indicado na decisão fundamentada a que se refere o artigo 27.º-B, n.º 3, aos fornecedores de dados que cumpram pelo menos um dos seguintes critérios («regime de redistribuição de receitas»):
 
-3. Os CTP asseguram que sejam consolidados, pelo menos, os dados fornecidos por todos os mercados regulamentados, MTF, OTF e APA e relativamente aos instrumentos financeiros especificados nas normas técnicas de regulamentação ao abrigo do n.º 8, alínea c).
+a) O fornecedor de dados é um mercado regulamentado ou um mercado de PME em crescimento cujo volume anual de negociação de ações representa 1 % ou menos do volume anual de negociação de ações na União («pequena plataforma de negociação»);
 
-4. Os CTP operam e mantêm mecanismos administrativos eficazes, destinados a evitar conflitos de interesses. Em especial, um operador de mercado ou um APA que também gere um sistema de prestação de informações consolidadas, trata todas as informações recolhidas de forma não discriminatória e aplica e mantém os mecanismos necessários para separar as diferentes áreas de atividade.
+b) O fornecedor de dados é uma plataforma de negociação que admitiu inicialmente a negociação de ações ou ETF em 27 de março de 2019 ou posteriormente;
 
-5. Os CTP aplicam mecanismos de segurança sólidos destinados a garantir a segurança dos meios de transferência das informações e a minimizar o risco de corrupção dos dados e de acesso não autorizado. Os CTP mantêm recursos suficientes e dispõem de mecanismos de salvaguarda para oferecer e assegurar os seus serviços em qualquer momento.
+c) Os dados são transmitidos por uma plataforma de negociação e dizem respeito a transações em ações e ETF que tenham sido concluídas num sistema de negociação que proporcione transparência pré-negociação, caso essas transações não resultem de ordens que tenham sido objeto de uma dispensa da obrigação de transparência pré-negociação nos termos do artigo 4.º, n.º 1, alínea c).
 
-6. A ESMA elabora projetos de normas técnicas de regulamentação que determinem as normas e os formatos dos dados para as informações a publicar nos termos dos artigos 6.º, 10.º, 20.º e 21.º, incluindo o identificador do instrumento financeiro, o preço, a quantidade, a hora, a unidade de preço, o identificador da plataforma de negociação e as indicações das condições específicas a que as transações foram sujeitas, bem como os mecanismos técnicos que promovem a divulgação eficiente e coerente de informações por forma a assegurar que sejam facilmente acessíveis e utilizáveis pelos participantes no mercado, tal como referido nos n.^os^ 1 e 2 do presente artigo, incluindo a identificação de serviços adicionais que os CTP possam prestar com vista a reforçar a eficiência do mercado.
+7.
 
-É delegado na Comissão o poder de completar o presente regulamento através da adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+Para efeitos do regime de redistribuição de receitas, o CTP tem em conta o seguinte volume de negociação («volume de negociação relevante»):
 
-7. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 50.º a fim de completar o presente regulamento, esclarecendo aquilo que constitui uma base comercial razoável para a prestação de acesso aos fluxos de dados a que se referem os n.^os^ 1 e 2 do presente artigo.
+a) Para efeitos do n.º 6, alínea a), o volume total anual de negociação gerado por essa plataforma de negociação;
+
+b) Para efeitos do n.º 6, alínea b):
+
+i) no caso das pequenas plataformas de negociação, o respetivo volume total anual de negociação,
+
+ii) no caso de plataformas de negociação que não sejam pequenas plataformas de negociação, o volume de negociação relativo às ações e aos ETF a que se refere essa alínea;
+
+c) Para efeitos do n.º 6, alínea c), o volume relativo às ações e aos ETF a que se refere essa alínea.
+
+O CTP determina o montante das receitas a redistribuir aos fornecedores de dados ao abrigo do regime de redistribuição de receitas multiplicando o volume de negociação relevante pela ponderação atribuída a cada critério estabelecido no n.º 6, conforme especificado nas normas técnicas de regulamentação adotadas nos termos do n.º 8.
+
+Se as plataformas de negociação preencherem mais do que um dos critérios estabelecidos no n.º 6, os montantes resultantes do cálculo a que se refere o segundo parágrafo do presente número são adicionados, cumulativamente.
 
 8.
 
-A ESMA elabora projetos de normas técnicas de regulamentação que especifiquem:
+A ESMA elabora projetos de normas técnicas de regulamentação destinadas a:
 
-a) Os meios com base nos quais os CTP podem cumprir a obrigação de apresentação de informação referida nos n.^os^ 1 e 2;
+a) Especificar a ponderação atribuída a cada critério estabelecido no n.º 6;
 
-b) O teor das informações publicadas ao abrigo dos n.^os^ 1 e 2;
+b) Especificar mais detalhadamente o método de cálculo do montante das receitas a redistribuir aos fornecedores de dados a que se refere o n.º 7, segundo parágrafo;
 
-c) Os dados dos instrumentos financeiros que devem constar do fluxo de dados e, no caso dos instrumentos não representativos de capital, as plataformas de negociação e os APA que devem ser incluídos;
+c) Especificar os critérios ao abrigo dos quais o CTP pode, caso prove que um fornecedor de dados infringiu grave e repetidamente os requisitos em matéria de dados referidos nos artigos 22.º-A, 22.º-B e 22.º-C, suspender temporariamente a participação desse fornecedor de dados no regime de redistribuição de receitas e especificar as condições em que o CTP deve:
 
-d) Outros meios para assegurar que os dados publicados por diferentes CTP são coerentes e permitem uma concordância abrangente e o estabelecimento de referências cruzadas com dados análogos de outras fontes, bem como a agregação a nível da União;
+i) retomar a redistribuição das receitas, e
 
-e) Os requisitos concretos em matéria de organização estabelecidos nos n.^os^ 4 e 5.
+ii) caso não tenha havido violação dos referidos requisitos, prever que o fornecedor de dados obtenha as receitas retidas, acrescidas de juros.
+
+Para efeitos do primeiro parágrafo, alínea a), do presente número, o critério estabelecido no n.º 6, alínea a), tem uma ponderação mais elevada do que o critério estabelecido na alínea b) do referido número, e o critério estabelecido na alínea b) desse número tem uma ponderação mais elevada do que o critério estabelecido na alínea c) desse número.
+
+A ESMA apresenta à Comissão os projetos de normas técnicas de regulamentação referidos no primeiro parágrafo até 29 de dezembro de 2024.
 
 É delegado na Comissão o poder de completar o presente regulamento através da adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.

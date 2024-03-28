@@ -38,40 +38,42 @@ Até [**►M1**](http://publications.europa.eu/resource/celex/32016R1033) 3 de j
 
 Sob reserva das conclusões desse relatório, a Comissão pode adotar um ato delegado nos termos do artigo 50.º a fim de prorrogar o período transitório nos termos do artigo 35.º, n.º 5, por um período máximo de 30 meses.
 
-11. Até [**►M1**](http://publications.europa.eu/resource/celex/32016R1033) 3 de julho de 2020**◄**, a Comissão, depois de consultar a ESMA, apresenta ao Parlamento Europeu e ao Conselho um relatório sobre a adequação do limiar previsto no artigo 36.º, n.º 5, e sobre a conveniência em manter a disponibilidade do mecanismo de autoexclusão no que diz respeito aos derivados negociados em mercado regulamentado.
+14. Até 30 de junho de 2026, a ESMA, em estreita cooperação com o grupo de peritos de partes interessadas criado nos termos do artigo 22.º-B, n.º 2, avalia a procura de mercado do sistema de informação consolidada para ações e ETF, o impacto desse sistema de informação consolidada no funcionamento, na atratividade e na competitividade internacional dos mercados e empresas da União, e se o sistema de informação consolidada cumpriu o seu objetivo de reduzir as assimetrias em termos de informação entre os participantes no mercado e de tornar a União um local mais atrativo para o investimento. A ESMA apresenta à Comissão um relatório sobre a conveniência de acrescentar características adicionais ao sistema de informação consolidada, tais como a divulgação do código identificador de mercado para os dados pré-negociação. Com base nesse relatório, a Comissão apresenta, se for caso disso, uma proposta legislativa ao Parlamento Europeu e ao Conselho.
 
-12. Até 3 de julho de 2016, a Comissão, com base na avaliação de risco efetuada pela ESMA em consulta com o ESRB, apresenta ao Parlamento Europeu e ao Conselho um relatório em que avalie a necessidade de excluir temporariamente os derivados negociados em mercado regulamentado do âmbito de aplicação dos artigos 35.º e 36.º. Esse relatório tem em conta os eventuais riscos resultantes das disposições em matéria de livre acesso no que diz respeito aos derivados negociados em mercado regulamentado para a estabilidade global e o funcionamento ordenado dos mercados financeiros em toda a União.
+14-A.
 
-Sob reserva das conclusões desse relatório, a Comissão pode adotar um ato delegado nos termos do artigo 50.º a fim de excluir os derivados negociados em mercado regulamentado do âmbito de aplicação dos artigos 35.º e 36.º durante um período máximo de trinta meses a partir de [**►M1**](http://publications.europa.eu/resource/celex/32016R1033) 3 de janeiro de 2018**◄**.
+Três anos após a primeira autorização de um sistema de informação consolidada, a Comissão, depois de consultar a ESMA e o grupo de peritos de partes interessadas criado nos termos do artigo 22.º-B, n.º 2, apresenta ao Parlamento Europeu e ao Conselho um relatório sobre:
 
-13. Até 31 de dezembro de 2020, a ESMA avalia as suas necessidades em termos de pessoal e de recursos decorrentes da assunção das atribuições e competências que lhe são conferidas nos termos do artigo 64.º do Regulamento (UE) 2019/2033 e apresenta um relatório ao Parlamento Europeu, ao Conselho e à Comissão.
+a) As categorias de ativos abrangidas por um sistema de informação consolidada;
 
-14. A Comissão, após consulta à ESMA, apresenta ao Parlamento Europeu e ao Conselho relatórios sobre o funcionamento do sistema de prestação de informações consolidadas estabelecido nos termos do título IV-A. O relatório respeitante ao artigo 27.º-H, n.º 1, é apresentado até 3 de setembro de 2019. O relatório respeitante ao artigo 27.º-H, n.º 2, é apresentado até 3 de setembro de 2021.
+b) A atualidade e a qualidade dos dados transmitidos ao CTP;
 
-Os relatórios referidos no primeiro parágrafo avaliam o funcionamento do sistema de prestação de informações consolidadas em função dos seguintes critérios:
+c) a atualidade da divulgação e a qualidade dos dados de base do mercado e dos dados regulamentares;
 
-a) Disponibilidade e atualidade das informações pós-negociação em formato consolidado que abranjam todas as transações, independentemente de estas serem ou não efetuadas em plataformas de negociação;
+d) O papel dos dados de base do mercado e dos dados regulamentares na redução dos défices de execução;
 
-b) Disponibilidade e atualidade das informações pós-negociação totais ou parciais de alta qualidade, em formatos facilmente acessíveis e utilizáveis pelos participantes no mercado e numa base comercial razoável.
+e) O número de utilizadores de informação consolidada por categoria de ativos;
 
-Caso a Comissão conclua que os CTP não prestaram informações que respeitem os critérios estabelecidos no segundo parágrafo, faz acompanhar o seu relatório de um pedido à ESMA no sentido do lançamento de um procedimento negociado tendo em vista a nomeação, através de um processo de adjudicação de contratos públicos conduzido pela ESMA, de uma entidade comercial que explore um sistema de prestação de informações consolidadas. A ESMA lança o procedimento após receção do pedido da Comissão, nas condições especificadas no referido pedido e em conformidade com o Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/edcbbf2c-b46a-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0018)).
+f) O efeito dos dados de base do mercado e dos dados regulamentares na correção de assimetrias de informação entre os diferentes participantes no mercado de capitais;
+
+g) A adequação dos protocolos de transmissão utilizados para a transmissão de dados ao CTP;
+
+h) A adequação e o funcionamento do regime de redistribuição das receitas, em especial no que diz respeito aos fornecedores de dados que sejam plataformas de negociação de pequena dimensão;
+
+i) Os efeitos dos dados de base do mercado e dos dados regulamentares sobre os investimentos nas PME.
+
+14-B. Até 29 de março de 2025, a Comissão, em estreita cooperação com a ESMA, avalia a possibilidade de alargar os requisitos do artigo 26.º do presente regulamento a gestores de fundos de investimento alternativos (GFIA), conforme definidos no artigo 4.º, n.º 1, alínea b), da Diretiva 2011/61/UE, e a sociedades gestoras, que disponibilizam serviços e atividades de investimento, conforme definidos no artigo 4.º, n.º 1, ponto 2, da Diretiva 2009/65/CE e que efetuam transações em instrumentos financeiros. Nomeadamente, a Comissão inclui nessa avaliação uma análise custo-benefício e uma ponderação do âmbito de aplicação desse alargamento.
+
+Com base nessa avaliação e tendo em devida conta os objetivos da União dos Mercados de Capitais, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 50.º, a fim de alterar o presente regulamento através do alargamento dos requisitos do artigo 26.º, nos termos do primeiro parágrafo do presente número.
+
+14-C. Até 29 de março de 2028, a ESMA apresenta à Comissão um relatório que avalia a adequação do limite máximo de volume estabelecido no artigo 5.º, n.º 1, e a necessidade de o suprimir ou de o alargar a outros sistemas de negociação ou plataformas de execução que obtenham os seus preços a partir de um preço de referência, tendo em conta as melhores práticas internacionais, a competitividade dos mercados financeiros da União e os efeitos desse limite de volume na negociação equitativa e ordenada nos mercados e na eficiência da formação dos preços.
 
 15.
 
-Caso seja iniciado o procedimento referido no n.º 14 do presente artigo, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 50.º a fim de completar o presente regulamento, especificando medidas destinadas a:
+[**►M7**](http://publications.europa.eu/resource/celex/32024R0791) A Comissão fica habilitada a adotar atos delegados nos termos do artigo 50.º, para completar o presente regulamento, especificando as medidas para:**◄**
 
-a) Prever a duração do contrato com a entidade comercial que irá explorar um sistema de prestação de informações consolidadas e o processo e as condições para a renovação do contrato e para o lançamento de um novo concurso público;
+e) Assegurar que os dados de base do mercado e os dados regulamentares sejam fornecidos em condições comerciais razoáveis e satisfaçam as necessidades dos utilizadores desses dados em toda a União;
 
-b) Prever que a entidade comercial que irá explorar um sistema de prestação de informações consolidadas o faça em regime de exclusividade e que nenhuma outra entidade seja autorizada como CTP nos termos do artigo 27.º-B;
+g) Especificar as disposições aplicáveis caso o CTP deixe de preencher os critérios de seleção;
 
-c) Conferir à ESMA poderes para assegurar o respeito do caderno de encargos por parte da entidade comercial que explore um sistema de prestação de informações consolidadas nomeada através de um concurso público;
-
-d) Assegurar que as informações pós-negociação prestadas pela entidade comercial que explore um sistema de prestação de informações consolidadas sejam de elevada qualidade, em formatos facilmente acessíveis e utilizáveis pelos participantes no mercado e num formato consolidado que abranja a totalidade do mercado;
-
-e) Assegurar que as informações pós-negociação sejam prestadas numa base comercial razoável, tanto em base consolidada como não consolidada, e respondem às necessidades dos utilizadores dessas informações em toda a União;
-
-f) Assegurar que as plataformas de negociação e os APA disponibilizam os seus dados de negociação à entidade comercial que explora um sistema de prestação de informações consolidadas nomeada através de um processo de concurso público conduzido pela ESMA com custos razoáveis;
-
-g) Especificar as disposições aplicáveis caso a entidade comercial que explora um sistema de prestação de informações consolidadas nomeada através de um processo de concurso público não respeite o caderno de encargos;
-
-h) Especificar as disposições de acordo com as quais os CTP autorizados ao abrigo do artigo 27.º-B poderão continuar a explorar um sistema de prestação de informações consolidadas quando os poderes previstos na alínea b) do presente número não são utilizados ou, caso não seja nomeada nenhuma entidade através de um concurso público, enquanto não for concluído um novo processo de concurso público e uma entidade comercial seja nomeada para explorar um sistema de prestação de informações consolidadas.
+h) Especificar as disposições ao abrigo das quais um CTP pode continuar a operar um sistema de prestação de informações consolidadas, desde que nenhuma nova entidade seja autorizada através do processo de seleção.

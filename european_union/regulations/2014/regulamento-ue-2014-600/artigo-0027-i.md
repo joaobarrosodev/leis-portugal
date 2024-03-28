@@ -10,6 +10,12 @@
 
 Os ARM dispõem de sistemas que lhes permitam detetar erros ou omissões causados pelo próprio ARM e retificar e transmitir, ou retransmitir, consoante o caso, comunicações de transações corretas e completas à autoridade competente.
 
+4-A. Um ARM apresenta requisitos objetivos, não discriminatórios e publicamente divulgados para o acesso aos seus serviços por parte de empresas sujeitas à obrigação de comunicação prevista no artigo 26.º.
+
+Um ARM divulga publicamente os preços e as comissões aplicáveis aos serviços de comunicação de dados prestados nos termos do presente regulamento. Divulga separadamente os preços e as comissões aplicáveis a cada serviço prestado, incluindo os descontos e abatimentos e as respetivas condições de concessão. Permite que as entidades responsáveis pela comunicação de informações disponham de acesso separado a determinados serviços. Os preços e as comissões cobrados por um ARM baseiam-se nos custos.
+
+4-B. Um ARM mantém os registos relativos à sua atividade à disposição da autoridade competente relevante ou da ESMA por um período de, pelo menos, cinco anos.
+
 5.
 
 A ESMA elabora projetos de normas técnicas de regulamentação que especifiquem:

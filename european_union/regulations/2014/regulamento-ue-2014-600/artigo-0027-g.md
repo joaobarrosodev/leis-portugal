@@ -26,13 +26,17 @@ h) Se aplicável, uma indicação de que a transação estava sujeita a condiç�
 
 4. Os APA aplicam mecanismos de segurança sólidos destinados a garantir a segurança dos meios de transferência das informações, a minimizar o risco de corrupção de dados e de acesso não autorizado e a evitar fugas de informações antes da publicação. Os APA mantêm recursos suficientes e dispõem de mecanismos de salvaguarda para oferecer e assegurar os seus serviços em qualquer momento.
 
+4-A. Os APA devem estabelecer requisitos objetivos, não discriminatórios e publicamente divulgados para o acesso aos seus serviços por parte de empresas sujeitas às obrigações de transparência previstas no artigo 20.º, n.º 1, e no artigo 21.º, n.º 1.
+
+Os APA devem divulgar publicamente os preços e as comissões aplicáveis aos serviços de comunicação de dados prestados ao abrigo do presente regulamento. Devem divulgar separadamente os preços e as comissões aplicáveis a cada serviço prestado, incluindo os descontos e abatimentos e as respetivas condições de concessão. Os APA devem permitir que as entidades responsáveis pela comunicação de informações disponham de acesso separado a determinados serviços.
+
+4-B. Um APA mantém os registos relativos à sua atividade à disposição da autoridade competente relevante ou da ESMA por um período de, pelo menos, cinco anos.
+
 5. Os APA aplicam sistemas que possam verificar, de forma eficaz, as comunicações de transações, identificar as omissões e os erros manifestos e solicitar a retransmissão de quaisquer comunicações erróneas.
 
 6. A ESMA elabora projetos de normas técnicas de regulamentação que determinem formatos, normas relativas aos dados e disposições técnicas comuns para facilitar a consolidação das informações a que se refere o n.º 1.
 
 É delegado na Comissão o poder de completar o presente regulamento através da adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
-
-7. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 50.º a fim de completar o presente regulamento, especificando o que constitui uma base comercial razoável para tornar públicas as informações como referido no n.º 1 do presente artigo.
 
 8.
 

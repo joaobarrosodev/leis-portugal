@@ -1,8 +1,14 @@
 ###### Artigo 38.º — Acesso por parte de CCP e plataformas de negociação de países terceiros
 
-1. Uma plataforma de negociação estabelecida num país terceiro só pode requerer o acesso a uma CCP estabelecida na União se a Comissão tiver adotado uma decisão nos termos do artigo 28.º, n.º 4, relativa a esse país terceiro. Uma CCP estabelecida num país terceiro só pode requerer o acesso a uma plataforma de negociação na União sob reserva de a CCP ter sido reconhecida nos termos do artigo 25.º do Regulamento (UE) n.º 648/2012. As CCP e as plataformas de negociação estabelecidas em países terceiros só podem ser autorizadas a utilizar os direitos de acesso previstos nos artigos 35.º e 36.º, se a Comissão tiver adotado uma decisão ao abrigo do n.º 3 que considere que o quadro legal e de supervisão do país terceiro prevê um sistema efetivamente equivalente para permitir às CCP e às plataformas de negociação autorizadas ao abrigo de regimes estrangeiros o acesso às CCP e às plataformas de negociação estabelecidas nesse país terceiro.
+1. Uma plataforma de negociação estabelecida num país terceiro só pode requerer o acesso a uma CCP estabelecida na União se a Comissão tiver adotado uma decisão nos termos do artigo 28.º, n.º 4, relativa a esse país terceiro.
 
-2. As CCP e as plataformas de negociação estabelecidas em países terceiros só podem requerer uma licença e os direitos de acesso previstos no artigo 37.º, se a Comissão tiver adotado uma decisão ao abrigo do n.º 3 do presente artigo que considere que o quadro legal e de supervisão desse país terceiro prevê um sistema efetivamente equivalente que permite às CCP e às plataformas de negociação autorizadas em jurisdições estrangeiras, em condições justas, razoáveis e não discriminatórias, o acesso a:
+Uma CCP estabelecida num país terceiro pode requerer o acesso a uma plataforma de negociação na União sob reserva de a CCP ter sido reconhecida nos termos do artigo 25.º do Regulamento (UE) n.º 648/2012.
+
+As CCP e as plataformas de negociação estabelecidas em países terceiros só são autorizadas a utilizar os direitos de acesso previstos nos artigos 35.º e 36.º no que respeita aos instrumentos financeiros abrangidos por esses artigos e se a Comissão tiver adotado uma decisão ao abrigo do n.º 3 do presente artigo que determine que o quadro legal e de supervisão do país terceiro prevê um sistema efetivamente equivalente para permitir às CCP e às plataformas de negociação autorizadas ao abrigo de regimes estrangeiros o acesso às CCP e às plataformas de negociação estabelecidas nesse país terceiro.
+
+2.
+
+As CCP e as plataformas de negociação estabelecidas em países terceiros só podem requerer uma licença e os direitos de acesso previstos no artigo 37.º, se a Comissão tiver adotado uma decisão ao abrigo do n.º 3 do presente artigo que considere que o quadro legal e de supervisão desse país terceiro prevê um sistema efetivamente equivalente que permite às CCP e às plataformas de negociação autorizadas em jurisdições estrangeiras, em condições justas, razoáveis e não discriminatórias, o acesso a:
 
 a) Preços e dados relevantes e informações sobre a composição, metodologia e fixação de preços dos índices de referência para fins de compensação e negociação; e
 
