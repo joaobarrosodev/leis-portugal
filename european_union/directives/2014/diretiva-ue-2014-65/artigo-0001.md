@@ -39,9 +39,3 @@ c) Artigos 67.º a 75.º.
 5. O artigo 17.º, n.^os^ 1 a 6, aplica-se igualmente aos membros ou participantes em mercados regulamentados e em MTF que não necessitam de ser autorizados ao abrigo da presente diretiva nos termos do artigo 2.º, n.º 1, alíneas a), e), i) e j).
 
 6. Os artigos 57.º e 58.º aplicam-se igualmente às pessoas isentas ao abrigo do artigo 2.º.
-
-7. Todos os sistemas multilaterais em instrumentos financeiros operam de acordo com as disposições do Título II relativas aos MTF ou aos OTF ou às disposições do Título III relativas aos mercados regulamentados.
-
-As empresas de investimento que, de modo organizado, frequente, sistemático e substancial, negoceiem por conta própria quando executem ordens de clientes fora de um mercado regulamentado, de um MTF ou de um OTF, operam de acordo com o Título III do Regulamento (UE) n.º 600/2014.
-
-Sem prejuízo dos artigos 23.º e 28.º do Regulamento (UE) n.º 600/2014, todas as transações de instrumentos financeiros a que se referem o primeiro e segundo parágrafos que não sejam concluídas em sistemas multilaterais ou internalizadores sistemáticos devem respeitar as disposições pertinentes do Título III do Regulamento (UE) n.º 600/2014.

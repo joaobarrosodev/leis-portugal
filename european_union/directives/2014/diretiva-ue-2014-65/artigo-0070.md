@@ -72,8 +72,6 @@ xxviii) Artigo 48.º, n.^os^ 1 a 11,
 
 xxix) Artigo 49.º, n.º 1,
 
-xxx) Artigo 50.º, n.º 1;
-
 xxxi) Artigo 51.º, n.^os^ 1 a 4 e n.º 5, segundo período,
 
 xxxii) Artigo 52.º, n.º 1 e n.º 2, primeiro, segundo e quinto parágrafos,
@@ -92,33 +90,45 @@ i) Artigo 3.º, n.^os^ 1 e 3,
 
 ii) Artigo 4.º, n.º 3, primeiro parágrafo,
 
+ii-A) artigo 5.º;
+
 iii) Artigo 6.º,
 
 iv) Artigos 7.º, n.º 1, terceiro parágrafo, primeiro período,
 
-v) Artigos 8.º, n.^os^ 1, 3 e 4,
+v) artigo 8.º, n.º 1;
+
+v-A) artigo 8.º-A, n.^os^ 1 e 2;
+
+v-B) artigo 8.º-B;
 
 vi) Artigos 10.º,
 
-vii) Artigos 11.º, n.º 1, terceiro parágrafo, primeiro período, e n.º 3, terceiro parágrafo,
+vii) artigo 11.º, n.º 1, segundo parágrafo, primeiro período, artigo 11.º, n.º 1-A, segundo parágrafo, artigo 11.º, n.º 1-B, e artigo 11.º, n.º 3, quarto parágrafo;
+
+vii-A) artigo 11.º-A, n.º 1, segundo parágrafo, primeiro período, e artigo 11.º-A, n.º 1, quarto parágrafo;
 
 viii) Artigo 12.º, n.º 1,
 
-ix) Artigo 13.º, n.º 1,
+ix) artigo 13.º, n.^os^ 1 e 2;
 
-x) Artigo 14.º, n.º 1, n.º 2, primeiro período, e n.º 3, segundo, terceiro e quarto períodos,
+x) artigo 14.º, n.^os^ 1, 2 e 3;
 
-xi) Artigo 15.º, n.º 1, primeiro parágrafo e segundo parágrafo, primeiro e terceiro períodos, n.º 2 e n.º 4, segundo período,
+xi) artigo 15.º, n.º 1, primeiro parágrafo, segundo parágrafo, primeiro e terceiro períodos, e quarto parágrafo, artigo 15.º, n.º 2, e artigo 15.º, n.º 4, segundo período;
 
 xii) Artigo 17.º, n.º 1, segundo período,
 
-xiii) Artigo 18.º, n.º 1, n.º 2, n.º 4, primeiro período, n.º 5, primeiro período, n.º 6, primeiro parágrafo, n.º 8 e n.º 9,
-
-xiv) Artigo 20.º, n.º 1 e n.º 2, primeiro período,
+xiv) artigo 20.º, n.^os^ 1 e 1.º-A, e artigo 20.º, n.º 2, primeiro período;
 
 xv) Artigo 21.º, n.^os^ 1, 2 e 3,
 
 xvi) Artigo 22.º, n.º 2,
+
+xvi-A) artigo 22.º-A, n.º 1 e n.^os^ 5 a 8;
+
+xvi-B) artigo 22.º-B, n.º 1;
+
+xvi-C) artigo 22.º-C, n.º 1;
 
 xvii) Artigo 23.º, n.^os^ 1 e 2,
 
@@ -130,19 +140,21 @@ xx) Artigo 27.º, n.º 1,
 
 xxa) artigo 27.º-F, n.^os^ 1, 2 e 3, artigo 27.º-G, n.^os^ 1 a 5, e artigo 27.º-I, n.^os^ 1 a 4, sempre que um APA ou um ARM beneficie de uma derrogação em conformidade com o artigo 2.º, n.º 3;
 
-xxi) Artigo 28, n.º 1 e n.º 2, primeiro parágrafo,
+xxi) artigo 28.º, n.º 1;
 
 xxii) Artigo 29.º, n.^os^ 1 e 2,
 
 xxiii) Artigo 30.º, n.º 1,
 
-xxiv) Artigo 31.º, n.^os^ 2 e 3,
+xxiv) artigo 31.º, n.º 3;
 
 xxv) Artigo 35.º, n.^os^ 1, 2 e 3,
 
 xxvi) Artigo 36.º, n.^os^ 1, 2 e 3,
 
 xxvii) Artigo 37.º, n.^os^ 1 e 3,
+
+xxvii-A) artigo 39.º-A;
 
 xxviii) Artigos 40.º, 41.º e 42.º.
 
