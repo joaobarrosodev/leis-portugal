@@ -11,3 +11,5 @@ b) A prestação de serviços técnicos no domínio da produção de cinema e au
 3 - Nos casos previstos no número anterior, antes da data do início da realização das despesas de produção elegíveis, a entidade requerente tem de estabelecer sociedade ou sucursal com personalidade tributária em Portugal, sendo admissíveis as pessoas coletivas de objeto específico e duração limitada à produção e gestão de uma ou mais obras («sociedades-veículo»).
 
 4 - Em caso de coprodução que envolva mais do que um produtor estabelecido em Portugal, cada um dos coprodutores entrega um pedido de admissão ao benefício do Incentivo relativo às despesas elegíveis que suporte.
+
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 124-A/2024/1 - Diário da República n.º 63/2024, Suplemento, Série I de 2024-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/124-a-2024-858196732), em vigor a partir de 2024-03-29

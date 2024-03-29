@@ -16,4 +16,6 @@
 
 8 - O apoio às ações referidas nos números anteriores tem como limite máximo 2,5 % do orçamento do Incentivo.
 
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 124-A/2024/1 - Diário da República n.º 63/2024, Suplemento, Série I de 2024-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/124-a-2024-858196732), em vigor a partir de 2024-03-29
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 198/2019 - Diário da República n.º 121/2019, Série I de 2019-06-27](https://diariodarepublica.pt/dr/detalhe/portaria/198-2019-122728689), em vigor a partir de 2019-06-28

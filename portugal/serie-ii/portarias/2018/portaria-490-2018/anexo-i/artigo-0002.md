@@ -14,4 +14,6 @@ e) 'Territórios de baixa densidade', aqueles que se encontram identificados no 
 
 2 - Os demais termos utilizados no presente regulamento que estejam definidos na Lei n.º 55/2012, de 6 de setembro, alterada pela Lei n.º 28/2014, de 19 de maio, ou no Decreto-Lei n.º 25/2018, de 24 de abril, e respetiva regulamentação são entendidos na aceção expressa nesses diplomas, se o presente regulamento não dispuser noutro sentido.
 
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 124-A/2024/1 - Diário da República n.º 63/2024, Suplemento, Série I de 2024-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/124-a-2024-858196732), em vigor a partir de 2024-03-29
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 159-A/2023 - Diário da República n.º 66/2023, 1º Suplemento, Série II de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/portaria/159-a-2023-211393782), em vigor a partir de 2023-04-04

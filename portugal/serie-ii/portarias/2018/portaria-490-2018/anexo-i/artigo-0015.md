@@ -13,3 +13,5 @@ c) Alterações do guião ou de opções de produção ou vicissitudes desta, no
 d) Variações orçamentais superiores a 10 % do orçamento da obra e quaisquer reduções da previsão de despesas elegíveis suscetíveis de pôr em risco a elegibilidade do projeto.
 
 3 - A revisão da decisão de admissão ao benefício do Incentivo obedece ao procedimento e prazos aplicáveis nos termos dos n.os 1 a 4 do artigo anterior e não tem custos para o requerente.
+
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 124-A/2024/1 - Diário da República n.º 63/2024, Suplemento, Série I de 2024-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/124-a-2024-858196732), em vigor a partir de 2024-03-29

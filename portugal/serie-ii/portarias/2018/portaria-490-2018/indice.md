@@ -24,11 +24,15 @@
 
 ### Capítulo I — Âmbito
 
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 124-A/2024/1 - Diário da República n.º 63/2024, Suplemento, Série I de 2024-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/124-a-2024-858196732), em vigor a partir de 2024-03-29
+
 [Artigo 1.º — Objeto](anexo-i/artigo-0001.md)
 
 [Artigo 2.º — Definições](anexo-i/artigo-0002.md)
 
 ### Capítulo II — Entidades beneficiárias e projetos elegíveis
+
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 124-A/2024/1 - Diário da República n.º 63/2024, Suplemento, Série I de 2024-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/124-a-2024-858196732), em vigor a partir de 2024-03-29
 
 [Artigo 3.º — Entidades beneficiárias](anexo-i/artigo-0003.md)
 
@@ -42,6 +46,8 @@
 
 ### Capítulo III — Apoio financeiro
 
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 124-A/2024/1 - Diário da República n.º 63/2024, Suplemento, Série I de 2024-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/124-a-2024-858196732), em vigor a partir de 2024-03-29
+
 [Artigo 8.º — Taxas, montantes e limites de apoio](anexo-i/artigo-0008.md)
 
 [Artigo 9.º — Taxas, montantes e limites dos apoios](anexo-i/artigo-0009.md)
@@ -51,6 +57,8 @@
 [Artigo 11.º — Acumulação e limites de apoio público](anexo-i/artigo-0011.md)
 
 ### Capítulo IV — Procedimento, execução e fiscalização
+
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 124-A/2024/1 - Diário da República n.º 63/2024, Suplemento, Série I de 2024-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/124-a-2024-858196732), em vigor a partir de 2024-03-29
 
 [Artigo 12.º — Requerimento de admissão ao benefício do Incentivo](anexo-i/artigo-0012.md)
 

@@ -40,4 +40,6 @@ e) Dos atores principais.
 
 8 - O ICA, I. P. pode adotar especificações adicionais em matéria de despesas elegíveis, nos termos do seu regulamento relativo às despesas elegíveis e à prestação de contas.
 
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 124-A/2024/1 - Diário da República n.º 63/2024, Suplemento, Série I de 2024-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/124-a-2024-858196732), em vigor a partir de 2024-03-29
+
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 198/2019 - Diário da República n.º 121/2019, Série I de 2019-06-27](https://diariodarepublica.pt/dr/detalhe/portaria/198-2019-122728689), em vigor a partir de 2019-06-28

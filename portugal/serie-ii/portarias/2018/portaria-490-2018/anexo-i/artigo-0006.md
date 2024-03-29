@@ -28,4 +28,6 @@ b) Quaisquer tipos de obras relativamente às quais não se verifiquem as condi�
 
 5 - Não são admissíveis as candidaturas de projetos de obras televisivas ou multimédia quando uma obra cinematográfica produzida pelo mesmo produtor, com título e/conteúdo-base idêntico, tenha sido admitida ao benefício do Incentivo, ou vice-versa.
 
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 124-A/2024/1 - Diário da República n.º 63/2024, Suplemento, Série I de 2024-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/124-a-2024-858196732), em vigor a partir de 2024-03-29
+
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 198/2019 - Diário da República n.º 121/2019, Série I de 2019-06-27](https://diariodarepublica.pt/dr/detalhe/portaria/198-2019-122728689), em vigor a partir de 2019-06-28

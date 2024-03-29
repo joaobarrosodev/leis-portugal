@@ -14,4 +14,6 @@ c) Obtenha pelo menos 10 pontos no subtotal das secções A1, A2 e C1, dos quais
 
 4 - No caso de projetos cujas atividades de produção em Portugal não incluam filmagens, a elegibilidade atinge-se com um mínimo de 8 pontos na tabela, dos quais pelo menos 4 pontos no subtotal das secções A1 e A2.
 
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 124-A/2024/1 - Diário da República n.º 63/2024, Suplemento, Série I de 2024-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/124-a-2024-858196732), em vigor a partir de 2024-03-29
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 159-A/2023 - Diário da República n.º 66/2023, 1º Suplemento, Série II de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/portaria/159-a-2023-211393782), em vigor a partir de 2023-04-04

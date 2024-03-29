@@ -15,3 +15,5 @@ e) Não se encontrar em situação de incumprimento no que respeita a apoios fin
 f) No caso de coprodução envolvendo requerentes que sejam entidades sujeitas às obrigações de investimento previstas nos artigos 14.º a 17.º da Lei n.º 55/2012, de 6 de setembro, ou empresas produtoras não independentes por aquelas participadas ou com elas relacionadas nos termos previstos na subalínea ii) da alínea r) do artigo 2.º da referida Lei, estas não deterem uma participação maioritária na coprodução, nem na totalidade desta, nem, se se tratar de coprodução internacional, no âmbito da parte portuguesa.
 
 g) Não se encontrar em situação de incumprimento das obrigações previstas nos artigos 14.º a 17.º da Lei n.º 55/2012, de 6 de setembro, sempre que aplicáveis.
+
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 124-A/2024/1 - Diário da República n.º 63/2024, Suplemento, Série I de 2024-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/124-a-2024-858196732), em vigor a partir de 2024-03-29

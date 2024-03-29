@@ -15,3 +15,5 @@ c) Terceira ou quarta prestação com o apuramento definitivo do Incentivo.
 4 - Sempre que haja lugar à apresentação de contas certificadas intercalares, o ICA, I. P., dispõe de 15 dias úteis, a contar da data da respetiva entrega, para validar o pedido de prestação do beneficiário e transmitir o pedido de pagamento à entidade gestora do Fundo, que efetua o pagamento ao beneficiário num prazo de 20 dias úteis.
 
 5 - Quando, havendo diversos financiamentos públicos, estes totalizarem, na estrutura financeira final do projeto, um valor superior à intensidade máxima de auxílio de Estado aplicável, o ICA, I. P., e o Turismo de Portugal, I. P., procedem ao acerto necessário previamente ao pagamento da última prestação de apoio e/ou exige-se a devolução de montantes eventualmente recebidos em excesso, se esta prestação for o último pagamento ao beneficiário de apoio público relativo ao projeto.
+
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 124-A/2024/1 - Diário da República n.º 63/2024, Suplemento, Série I de 2024-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/124-a-2024-858196732), em vigor a partir de 2024-03-29
