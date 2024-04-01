@@ -1,9 +1,15 @@
 ###### Artigo 8.º — Âmbito pessoal
 
-1 - O campo de aplicação pessoal do sistema de verificação de incapacidade temporária é definido em função dos beneficiários abrangidos pelos centros regionais e, no âmbito destes, pelos serviços sub-regionais, sendo extensivo aos beneficiários das caixas de previdência e de outros centros regionais, desde que tenham a sua residência na respectiva área territorial de acção, mediante articulação entre as instituições interessadas.
+1 - O campo de aplicação pessoal do serviço de verificação de incapacidades é definido, prioritariamente, em função da residência dos beneficiários, sem prejuízo de, por motivos devidamente justificados, poder abranger beneficiários fora do âmbito da sua residência.
 
-2 - O campo de aplicação pessoal do sistema de verificação de incapacidade permanente é definido em função dos beneficiários residentes na área territorial dos serviços sub-regionais, incluindo os abrangidos pelas caixas de previdência ainda existentes.
+2 - (Revogado.)
 
-3 - Quando o beneficiário residir fora do território nacional, compete aos médicos relatores e às comissões de verificação e de recurso do serviço sub-regional de Lisboa apreciar a sua incapacidade, salvo quando se tratar de trabalhador fronteiriço, em relação ao qual será competente o serviço sub-regional do centro regional que o abranja.
+3 - Quando o beneficiário residir fora do território nacional, compete aos serviços da segurança social indicar o serviço competente para a verificação, exceto nas situações em que o mesmo seja indicado pelo beneficiário.
 
-4 - Para efeitos deste diploma, designam-se por beneficiários as pessoas que se insiram no âmbito pessoal do sistema de verificação de incapacidades.
+4 - Para efeitos do presente decreto-lei, designam-se por beneficiários as pessoas que se insiram no âmbito pessoal do serviço de verificação de incapacidades.
+
+5 - Os médicos relatores, as comissões de verificação, de reavaliação e de recurso e os assessores técnicos de coordenação exercem a sua ação no âmbito territorial dos serviços da segurança social onde se integram, sem prejuízo do número seguinte.
+
+6 - Os serviços da segurança social podem decidir que a verificação da incapacidade, deficiência e dependência dos beneficiários seja apreciada por médico relator ou comissão de verificação, de recurso ou de reavaliação que não sejam os do serviço que abrange os beneficiários.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2024 - Diário da República n.º 4/2024, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2024-836117870), em vigor a partir de 2024-04-01

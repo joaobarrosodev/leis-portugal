@@ -4,9 +4,9 @@ O processo pericial de verificação é arquivado, com os efeitos previstos nos 
 
 a) Em caso de falta injustificada do beneficiário aos exames médicos;
 
-b) Na sequência do disposto no n.º 2 do artigo 62.º, quando o médico representante do interessado não compareça à segunda convocatória para a constituição de comissão de recurso;
+b) Na sequência da segunda falta, ainda que justificada;
 
-c) Quando tiver ocorrido impossibilidade de deliberação clínica por falta de apresentação de informação médica pedida nas situações previstas neste diploma, sem prejuízo do disposto no n.º 2 do artigo 52.º;
+c) (Revogada.)
 
 d) Quando for diagnosticada doença de causa profissional como fundamento exclusivo da incapacidade;
 
@@ -15,3 +15,7 @@ e) Na sequência do disposto no n.º 7 do artigo 66.º, quando não haja lugar �
 f) Após deliberação definitiva dos meios técnicos de verificação;
 
 g) Quando o médico relator seja de parecer que não existe fundamento para considerar agravamento do estado de saúde.
+
+h) Em caso de regresso antecipado ao trabalho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2024 - Diário da República n.º 4/2024, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2024-836117870), em vigor a partir de 2024-04-01

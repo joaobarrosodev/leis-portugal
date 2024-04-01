@@ -32,6 +32,8 @@
 
 [Artigo 10.º-A — Exame médico domiciliário](artigo-0010-a.md)
 
+[Artigo 10.º-B — Exame médico por videochamada](artigo-0010-b.md)
+
 ### Capítulo II — Meios técnicos de verificação e de assessoria à coordenação e apoio administrativo
 
 #### Secção I — Sistema de verificação de incapacidade temporária
@@ -204,11 +206,11 @@
 
 [Artigo 69.º — Comunicação do arquivamento do processo de verificação](artigo-0069.md)
 
-[Artigo 70.º — Devolução dos elementos auxiliares de diagnóstico](artigo-0070.md)
+[Artigo 70.º — Desmaterialização e devolução dos elementos auxiliares de diagnóstico](artigo-0070.md)
 
 ### Capítulo V — Regime financeiro
 
-[Artigo 71.º — Encargos dos centros regionais](artigo-0071.md)
+[Artigo 71.º — Encargos dos serviços de segurança social](artigo-0071.md)
 
 [Artigo 72.º — Encargos dos serviços de saúde](artigo-0072.md)
 

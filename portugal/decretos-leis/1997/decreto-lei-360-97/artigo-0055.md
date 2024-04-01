@@ -1,9 +1,11 @@
 ###### Artigo 55.º — Prazo para apresentação do relatório
 
-1 - O médico relator deve concluir o relatório no prazo de 30 dias contado a partir da data do exame do interessado.
+1 - O médico relator deve concluir o relatório no prazo de 5 dias úteis contado a partir da data do exame do interessado ou da data do parecer do assessor técnico de coordenação que dispensou a presença do beneficiário a exame clínico do médico relator.
 
-2 - O relatório é remetido ao apoio administrativo, que, por sua vez, o envia, com toda a documentação anexa, à comissão de verificação, mediante protocolo para registo da recepção pelo respectivo presidente.
+2 - (Revogado.)
 
-3 - Nas situações em que a comissão de verificação constate que a conclusão do relatório se não encontra fundamentada, devolve-o de imediato e com a fundamentação do facto ao médico relator, que, no prazo de 10 dias, deve proceder ao seu aperfeiçoamento.
+3 - Nas situações em que a comissão de verificação constate que a conclusão do relatório se não encontra fundamentada, devolve-o de imediato e com a fundamentação do facto ao médico relator, que, no prazo de 5 dias úteis, deve proceder ao seu aperfeiçoamento.
 
-4 - Quando o relatório não puder ser concluído nos prazos previstos nos n.os 1 e 3, o médico relator justifica o impedimento, solicitando a respectiva prorrogação.
+4 - Quando o relatório não puder ser concluído nos prazos previstos nos n.os 1 e 3, o médico relator justifica o impedimento, solicitando a prorrogação por igual período.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2024 - Diário da República n.º 4/2024, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2024-836117870), em vigor a partir de 2024-04-01

@@ -1,7 +1,9 @@
 ###### Artigo 46.º — Requisitos da informação médica
 
-1 - A informação médica deve identificar, de forma legível, o médico que a elaborou e estar actualizada e devidamente instruída com os relatórios de especialistas e elementos auxiliares de diagnóstico que fundamentam o respectivo parecer.
+1 - A informação médica deve identificar, de forma legível, o médico que a elaborou e estar atualizada e devidamente instruída com os relatórios de especialistas e meios elementos auxiliares de diagnóstico que fundamentam o respetivo parecer, efetuados há menos de dois anos relativamente à data do pedido.
 
-2 - Se o médico assistente não possuir os elementos auxiliares de diagnóstico, por estes se encontrarem em outros serviços ou hospitais, deve proceder à respectiva solicitação ou indicar na informação médica qual a entidade que os detém.
+2 - Os peritos médicos devem consultar diretamente, quando disponível, a informação constante do processo do beneficiário no Serviço Nacional de Saúde.
 
-3 - Sempre que a situação do beneficiário exija que o respectivo exame médico seja feito no domicílio, deverá mencionar tal circunstância na informação médica.
+3 - A necessidade de realização de exame domiciliário ou por videochamada, por o beneficiário se encontrar numa das situações previstas nos artigos 10.º-A ou 10.º-B, deve ser referida na informação médica.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2024 - Diário da República n.º 4/2024, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2024-836117870), em vigor a partir de 2024-04-01

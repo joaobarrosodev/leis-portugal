@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-05-18 | Decreto-Lei n.º 165/99 |
 | 2017-10-07 | Decreto-Lei n.º 126-A/2017 |
 | 2020-04-01 | Lei n.º 2/2020 |
+| 2024-04-01 | Decreto-Lei n.º 8/2024 |

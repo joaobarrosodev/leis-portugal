@@ -15,3 +15,5 @@ d) Verificar ou promover a verificação, de acordo com a organização dos serv
 3 - Compete ainda ao apoio administrativo remeter aos serviços competentes do centro regional de segurança social ou do Centro Nacional de Pensões os requerimentos das prestações a atribuir pelos mesmos, acompanhados da deliberação do sistema de verificação de incapacidade permanente ou, se for o caso, de informação relativa à falta de requisito de atribuição que lhe caiba averiguar.
 
 4 - A inexistência de algumas das condições de atribuição das prestações determina que seja sustado o processo de peritagem.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 8/2024 - Diário da República n.º 4/2024, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2024-836117870), em vigor a partir de 2024-04-01

@@ -2,6 +2,8 @@
 
 1 - No caso de requerentes de prestações residentes no estrangeiro que tenham contribuições para a segurança social portuguesa, os requerimentos devem ser acompanhados de relatório médico e dos dados clínicos e outros elementos auxiliares de diagnóstico reunidos pelos serviços de saúde do país da sua residência ou, quando tal não for possível, por médico da escolha do interessado, caso em que a qualidade profissional desse médico deve ser certificada pelos serviços oficiais de saúde ou segurança social desse país ou pelos serviços consulares portugueses ou dos que representem os interesses de Portugal nesse mesmo país, sem prejuízo do disposto em instrumento internacional a que Portugal se encontre vinculado.
 
-2 - A instituição competente deve solicitar a verificação de incapacidade permanente e remeter o requerimento, acompanhado do relatório e dos outros elementos previstos no número anterior, ao centro regional competente no prazo de 10 dias a contar da data da respectiva entrada.
+2 - A instituição competente deve solicitar a verificação de incapacidade permanente e remeter o requerimento, acompanhado do relatório e dos outros elementos previstos no número anterior, aos serviços da segurança social, nos termos dos diplomas legais aplicáveis.
 
-3 - Se, eventualmente, o requerimento não vier acompanhado do relatório médico e dos outros elementos previstos no n.º 1, pode ser aceite pela instituição competente, sob reserva da sua apresentação no prazo de 45 dias.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2024 - Diário da República n.º 4/2024, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2024-836117870), em vigor a partir de 2024-04-01

@@ -1,6 +1,6 @@
 ###### Artigo 30.º — Âmbito material
 
-1 - A verificação da subsistência de incapacidades temporárias tem lugar nas situações legalmente previstas e naquelas em que se presuma a não existência ou cessação de incapacidades, tendo em conta as de duração superior a 30 dias ininterruptos, designadamente:
+1 - A verificação da subsistência de incapacidades temporárias tem lugar a todo o tempo, nas situações legalmente previstas ou naquelas em que se presuma a não existência ou cessação de incapacidades, designadamente:
 
 a) Situações susceptíveis de contribuir para a formação de prazos de garantia de acesso a pensões ou a outras prestações;
 
@@ -16,4 +16,14 @@ f) Situações correspondentes a actividades ou zonas geográficas com maior inc
 
 g) Situações de incapacidade por doença determinantes da recusa de emprego conveniente, trabalho necessário ou formação profissional durante o período de concessão das prestações de desemprego.
 
+h) Situações de incapacidade temporária para o trabalho superiores a três dias;
+
+i) Situações de nova incapacidade temporária após deliberação que considerou a não subsistência de incapacidade temporária;
+
+j) Situações de apresentação de novos elementos clínicos, após uma deliberação de não subsistência de incapacidade temporária, desde que se mantenha a sua certificação por parte dos serviços da área da saúde.
+
 2 - Nas situações previstas na alínea e) do número anterior, revestem natureza prioritária as identificadas pelas entidades empregadoras ou pela Inspecção-Geral do Trabalho.
+
+3 - Nas situações previstas na alínea j) do n.º 1, o beneficiário pode solicitar, no prazo de 10 dias após a deliberação de não subsistência, nova verificação com a apresentação de novos elementos clínicos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2024 - Diário da República n.º 4/2024, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2024-836117870), em vigor a partir de 2024-04-01

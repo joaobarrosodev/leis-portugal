@@ -4,9 +4,9 @@
 
 a) A confirmação da subsistência das condições de incapacidade temporária determinante do direito ao subsídio de doença ou da indemnização por incapacidade temporária;
 
-b) A verificação e revisão de situações de incapacidade permanente determinantes do direito a pensões de invalidez e sobrevivência dos regimes de segurança social;
+b) A verificação e revisão de situações de incapacidade permanente determinantes do direito às respetivas prestações sociais;
 
-c) A verificação das situações de dependência determinantes do direito ao subsídio por assistência de terceira pessoa;
+c) A verificação das situações de dependência determinantes do direito às respetivas prestações sociais;
 
 d) (Revogado);
 
@@ -17,6 +17,8 @@ f) A confirmação das situações de incapacidade temporária dos beneficiário
 2 - Podem constituir objecto do sistema regulado neste diploma a verificação de outras situações de incapacidade ou deficiência de pessoas abrangidas pelos regimes de segurança social, quando tal for especialmente previsto em diploma próprio.
 
 3 - O disposto no n.º 1 não prejudica a competência atribuída, em termos gerais, aos serviços de saúde, pelo regime jurídico de protecção na doença, para a comprovação da situação de incapacidade temporária para o trabalho dos beneficiários do regime geral de segurança social, nem a atribuída aos serviços e entidades competentes para a verificação das situações causadas por riscos profissionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2024 - Diário da República n.º 4/2024, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2024-836117870), em vigor a partir de 2024-04-01
 
 > Alterado pelo/a Artigo 414.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 

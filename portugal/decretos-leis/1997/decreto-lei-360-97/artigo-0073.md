@@ -10,10 +10,14 @@ c) As despesas resultantes de faltas injustificadas do próprio beneficiário ou
 
 d) As despesas de informação médica referidas no n.º 3 do artigo 45.º
 
-2 - As despesas com os transportes não abrangidas pelas alíneas f) e g) do n.º 1 do artigo 71.º constituem encargo do beneficiário e são calculadas em conformidade com as normas regulamentares em vigor.
+2 - As despesas com os transportes não abrangidas pela alínea g) do n.º 1 do artigo 71.º constituem encargo do beneficiário.
 
-3 - Se o beneficiário não satisfizer o pagamento previsto no n.º 1, o centro regional toma as medidas necessárias com vista a cobrança coerciva da dívida.
+3 - Se o beneficiário não satisfizer o pagamento previsto no n.º 1, o serviço de segurança social toma as medidas adequadas com vista a cobrança coerciva da dívida.
 
 4 - Se o beneficiário se encontrar abrangido por instituição de segurança social diferente daquela que promover a verificação das incapacidades, deve a mesma dar conhecimento da dívida à instituição que o abrange, que actuará de harmonia com o disposto no número anterior.
 
-5 - Não são exigíveis aos beneficiários as despesas previstas nos números anteriores quando integradas em processos de revisão da incapacidade permanente solicitada pelas instituições.
+5 - Não são exigíveis aos beneficiários as despesas previstas nos números anteriores quando integradas em processos de revisão da incapacidade permanente promovidos pelo serviço de segurança social.
+
+6 - Os valores relacionados com as despesas a que se refere o n.º 1 são fixados por despacho do membro do Governo que tutela a área da segurança social.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2024 - Diário da República n.º 4/2024, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2024-836117870), em vigor a partir de 2024-04-01

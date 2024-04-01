@@ -2,6 +2,8 @@
 
 1 - O sistema de verificação de incapacidades é um instrumento especializado de peritagem, constituído por meios técnicos de verificação de incapacidades e meios técnicos de assessoria à respectiva coordenação.
 
-2 - Como conjunto de meios humanos e materiais afectos à verificação de incapacidades, integra-se nos centros regionais de segurança social, adiante design dos por centros regionais, sem constituir uma estrutura orgânica autónoma.
+2 - Como conjunto de meios humanos e materiais afetos à verificação de incapacidades, integra-se nos serviços competentes da segurança social, sem constituir uma estrutura orgânica autónoma.
 
-3 - As referências às competências e estruturas dos centros regionais reportam-se aos órgãos e serviços destas instituições, nos termos estabelecidos ou decorrentes da respectiva lei orgânica.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2024 - Diário da República n.º 4/2024, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2024-836117870), em vigor a partir de 2024-04-01
