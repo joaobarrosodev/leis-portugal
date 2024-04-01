@@ -14,7 +14,7 @@ e) Diligenciar pelo respeito e cumprimento do presente Estatuto, dos regulamento
 
 f) Submeter à aprovação da assembleia regional o plano de atividades e o relatório anuais;
 
-g) Adotar os procedimentos administrativos necessários à cobrança regular das quotas dos membros inscritos na respetiva região, acompanhando e promovendo os processos de execução coerciva;
+g) Adotar os procedimentos administrativos necessários à cobrança regular das quotas dos membros inscritos na respetiva região;
 
 h) Cobrar as receitas próprias dos serviços a seu cargo, e autorizar despesas, nos termos do plano geral de atividades e orçamento;
 
@@ -34,8 +34,10 @@ o) Dar execução às decisões disciplinares dos conselhos de disciplina region
 
 p) Certificar a inscrição dos membros;
 
-q) Organizar o estágio profissional, de acordo com o presente Estatuto, o respetivo regulamento e as orientações do conselho diretivo nacional;
+q) Organizar o estágio profissional, de acordo com o presente Estatuto, o respetivo regulamento e as orientações do conselho de supervisão;
 
 r) Aprovar o respetivo regimento interno.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/12-2024-837135332), em vigor a partir de 2015-09-27
 
 > Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

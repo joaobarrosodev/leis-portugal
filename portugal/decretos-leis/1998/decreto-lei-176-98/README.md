@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-07-03 | Decreto-Lei n.º 176/98 |
 | 2015-09-27 | Lei n.º 12/2024 e mais 1 ato |
+| 2024-04-01 | Lei n.º 12/2024 |

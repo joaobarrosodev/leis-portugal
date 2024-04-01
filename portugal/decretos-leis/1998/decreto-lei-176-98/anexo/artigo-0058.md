@@ -10,10 +10,12 @@ c) Informar, no momento da inscrição, sobre o exercício de qualquer cargo ou 
 
 d) Suspender imediatamente o exercício da profissão quando ocorrer incompatibilidade superveniente;
 
-e) Pagar pontualmente as quotas e outros encargos devidos à Ordem, estabelecidos nos termos do presente Estatuto, sem o que não pode participar na vida institucional da Ordem e beneficiar dos serviços prestados por esta;
+e) Pagar pontualmente as quotas e outros encargos devidos à Ordem, estabelecidos nos termos do presente Estatuto;
 
 f) Comunicar, no prazo de 30 dias, qualquer mudança de domicílio profissional;
 
 g) Colaborar e responder às solicitações dos conselhos de disciplina.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/12-2024-837135332), em vigor a partir de 2024-04-01
 
 > Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

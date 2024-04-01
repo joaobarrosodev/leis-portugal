@@ -12,7 +12,7 @@ d) Os presidentes dos conselhos diretivos regionais, por inerência.
 
 2 - O presidente, o vice-presidente e os vogais previstos no n.º 1 são eleitos pela assembleia geral, devendo as listas candidatas à eleição incluir membros da Ordem inscritos em mais do que uma secção regional.
 
-3 - O presidente é o representante da Ordem, em juízo e fora dele, podendo delegar essa representação no vice-presidente do conselho diretivo nacional, nos presidentes dos órgãos nacionais ou nos presidentes dos conselhos diretivos regionais.
+3 - O presidente é o representante da Ordem, em juízo e fora dele, podendo delegar essa representação no vice-presidente ou num dos vogais do conselho diretivo nacional, nos presidentes dos órgãos nacionais ou nos presidentes dos conselhos diretivos regionais.
 
 4 - O presidente pode convocar para as reuniões do conselho diretivo nacional o presidente de outro órgão nacional ou regional, os quais não têm direito de voto.
 
@@ -25,5 +25,7 @@ d) Os presidentes dos conselhos diretivos regionais, por inerência.
 8 - O conselho só pode deliberar com a presença da maioria dos seus membros, incluindo o presidente ou o vice-presidente, e as suas deliberações são tomadas à pluralidade de votos, dispondo o presidente ou o vice-presidente, na ausência do primeiro, de voto de qualidade em caso de empate.
 
 9 - A coordenação da atividade e da gestão corrente da Ordem no intervalo entre as sessões do conselho compete a uma comissão executiva, composta por um número mínimo de três elementos escolhidos pelo conselho diretivo nacional de entre os seus membros eleitos, aplicando-se, com as devidas adaptações, o disposto no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/12-2024-837135332), em vigor a partir de 2015-09-27
 
 > Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

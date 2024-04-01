@@ -2,17 +2,19 @@
 
 1 - A Ordem tem por fim assegurar a salvaguarda do interesse constitucional por um correto ordenamento do território, por um urbanismo de qualidade, pela defesa e promoção da paisagem, do património edificado, do ambiente, da qualidade de vida e pelo direito à arquitetura.
 
-2 - São atribuições da Ordem, em geral, as estabelecidas no artigo 5.º da Lei n.º 2/2013, de 10 de janeiro, incumbindo-lhe, em particular:
+2 - Incumbe à Ordem contribuir para a defesa e promoção da arquitetura, no reconhecimento da sua função social e cultural, e zelar pela dignidade e prestígio da profissão de arquiteto, promovendo a valorização profissional e científica dos seus associados e a defesa dos princípios deontológicos estabelecidos.
 
-a) Contribuir para a defesa e promoção da arquitetura, no reconhecimento da sua função social e cultural, e zelar pela dignidade e prestígio da profissão de arquiteto, promovendo a valorização profissional e científica dos seus associados e a defesa dos princípios deontológicos estabelecidos;
+3 - São atribuições da Ordem, em geral, as estabelecidas no artigo 5.º da Lei n.º 2/2013, de 10 de janeiro, que estabelece o regime jurídico de criação, organização e funcionamento das associações públicas profissionais, incumbindo-lhe, em particular:
+
+a) Regular o acesso à profissão pelo reconhecimento de qualificações profissionais e pela realização de estágio profissional, e regular o acesso e o exercício da profissão em matéria deontológica;
 
 b) Admitir e regulamentar a inscrição dos arquitetos, bem como conceder, em exclusivo, o respetivo título profissional;
 
 c) Participar nos processos oficiais de acreditação e na avaliação dos cursos que permitam o acesso à profissão de arquiteto;
 
-d) Reconhecer as qualificações profissionais obtidas fora do território nacional, nos termos da lei, do direito da União Europeia ou de convenção internacional;
+d) Reconhecer qualificações profissionais obtidas fora de Portugal, nos termos da lei, do direito da União Europeia ou de convenção internacional, cujos processos, sem prejuízo do Regulamento Geral sobre a Proteção de Dados (RGPD), aprovado pelo Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, devem ser públicos;
 
-e) Elaborar e aprovar os regulamentos internos de natureza associativa e profissional e participar na elaboração de legislação ou pronunciar-se sobre os trabalhos preparatórios de atos legislativos e regulamentares com alcance sobre a arquitetura e os atos próprios da profissão;
+e) Elaborar e aprovar os regulamentos internos de natureza associativa e profissional e participar na elaboração de legislação, ou pronunciar-se sobre os trabalhos preparatórios de atos legislativos e regulamentares com alcance sobre a arquitetura e as competências da profissão;
 
 f) Representar os arquitetos perante quaisquer entidades públicas ou privadas;
 
@@ -24,26 +26,32 @@ i) Fazer respeitar os princípios e regras deontológicos e exercer o poder disc
 
 j) Fomentar o intercâmbio de ideias e de experiências entre os membros, entre organismos congéneres estrangeiros e internacionais, nomeadamente por meio de iniciativas de coordenação interdisciplinar, quer ao nível da formação e investigação, quer ao nível da prática profissional;
 
-k) Colaborar, patrocinar e promover a edição de publicações que contribuam para um melhor esclarecimento público das implicações e relevância da arquitetura;
+k) Promover a realização das necessárias ações de fiscalização sobre a atuação dos membros da Ordem, podendo estabelecer protocolos com as entidades públicas dotadas de competências de fiscalização e regulação conexas com a atividade;
 
-l) Colaborar com escolas, faculdades e outras instituições de ensino e cultura em iniciativas que visem a formação do arquiteto;
+l) Colaborar, patrocinar e promover a edição de publicações que contribuam para um melhor esclarecimento público das implicações e relevância da arquitetura;
 
-m) Prestar serviços aos seus membros, no respeitante ao exercício profissional, designadamente em relação à informação e à formação profissional;
+m) Colaborar com escolas, faculdades e outras instituições de ensino e cultura em iniciativas que visem a formação do arquiteto;
 
-n) Regulamentar os estágios profissionais por si organizados e participar na sua avaliação;
+n) Prestar serviços aos seus membros, no respeitante ao exercício profissional, designadamente em relação à informação e à formação profissional;
 
-o) Filiar-se ou estabelecer acordos com organizações nacionais, internacionais e estrangeiras com objetivos afins;
+o) Regulamentar os estágios profissionais por si organizados e participar na sua avaliação;
 
-p) Acompanhar a situação geral do ensino da arquitetura e dar parecer sobre todos os assuntos relacionados com esse ensino;
+p) Filiar-se ou estabelecer acordos com organizações nacionais, internacionais e estrangeiras com objetivos afins;
 
-q) Manter atualizado o registo profissional e registar a autoria dos trabalhos profissionais, nos termos da lei;
+q) Acompanhar a situação geral do ensino da arquitetura e dar parecer sobre todos os assuntos relacionados com esse ensino;
 
-r) Conceder os títulos de especialidade profissional de especialidade em urbanismo, património arquitetónico e gestão, direção e fiscalização de obras;
+r) Elaborar e atualizar o registo dos seus membros, que, sem prejuízo do RGPD, deve ser público, bem como o registo da autoria dos trabalhos profissionais;
 
-s) Atribuir prémios ou títulos honoríficos especificados em regulamento próprio;
+s) Conceder os títulos de especialidade profissional de especialidade em urbanismo, património arquitetónico e gestão, direção e fiscalização de obras;
 
-t) Colaborar na organização e regulamentação de concursos que se enquadrem nos seus objetivos e participar nos seus júris.
+t) Atribuir prémios ou títulos honoríficos especificados em regulamento próprio;
 
-3 - A Ordem pode constituir-se assistente nos processos penais relacionados com o exercício da profissão que representa ou com o desempenho de cargos nos seus órgãos.
+u) Colaborar na organização e regulamentação de concursos que se enquadrem nos seus objetivos e participar nos seus júris.
+
+v) Garantir que o exercício da profissão observa o princípio da livre concorrência, bem como as regras de defesa da concorrência e de proteção contra a concorrência desleal.
+
+4 - A Ordem pode constituir-se assistente nos processos penais relacionados com o exercício da profissão que representa ou com o desempenho de cargos nos seus órgãos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/12-2024-837135332), em vigor a partir de 2024-04-01
 
 > Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

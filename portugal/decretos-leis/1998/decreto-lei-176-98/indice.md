@@ -76,6 +76,10 @@
 
 [Artigo 25.º — Competências do conselho fiscal](anexo/artigo-0025.md)
 
+[Artigo 25.º-A — Conselho de supervisão](anexo/artigo-0025-a.md)
+
+[Artigo 25.º-B — Competências do conselho de supervisão](anexo/artigo-0025-b.md)
+
 #### Secção III — Órgãos Regionais
 
 > Aditado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27
@@ -96,7 +100,7 @@
 
 > Aditado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27
 
-[Artigo 32.º — Provedor da arquitetura](anexo/artigo-0032.md)
+[Artigo 32.º — Provedor dos destinatários dos serviços](anexo/artigo-0032.md)
 
 [Artigo 33.º — Colégios](anexo/artigo-0033.md)
 
@@ -126,15 +130,17 @@
 
 ### Capítulo VI — Exercício da profissão
 
-[Artigo 44.º — Exercício da profissão](anexo/artigo-0044.md)
+[Artigo 44.º — Atos da profissão de arquiteto](anexo/artigo-0044.md)
 
 [Artigo 45.º — Direitos do arquiteto](anexo/artigo-0045.md)
 
 [Artigo 46.º — Modos de exercício da profissão](anexo/artigo-0046.md)
 
-[Artigo 47.º — Sociedades de profissionais](anexo/artigo-0047.md)
+[Artigo 47.º — Sociedades profissionais de arquitetura](anexo/artigo-0047.md)
 
-[Artigo 48.º — Organizações associativas de profissionais de outros Estados membros](anexo/artigo-0048.md)
+[Artigo 48.º — Organizações associativas de profissionais de outros Estados-Membros](anexo/artigo-0048.md)
+
+[Artigo 48.º-A — Sociedades multidisciplinares](anexo/artigo-0048-a.md)
 
 [Artigo 49.º — Outros prestadores de serviços de arquitetura](anexo/artigo-0049.md)
 
@@ -174,7 +180,7 @@
 
 [Artigo 62.º — Responsabilidade disciplinar dos profissionais em livre prestação de serviços](anexo/artigo-0062.md)
 
-[Artigo 63.º — Responsabilidade disciplinar das sociedades profissionais](anexo/artigo-0063.md)
+[Artigo 63.º — Responsabilidade disciplinar das sociedades profissionais de arquitetura e das sociedades multidisciplinares](anexo/artigo-0063.md)
 
 [Artigo 64.º — Prescrição do procedimento disciplinar](anexo/artigo-0064.md)
 
