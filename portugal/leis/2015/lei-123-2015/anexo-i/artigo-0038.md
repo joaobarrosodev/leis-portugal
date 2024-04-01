@@ -1,14 +1,14 @@
-###### Artigo 38.º — Bastonário e vice-presidentes
+###### Artigo 38.º — Competências e obrigações do bastonário e vice-presidentes
 
-1 - O bastonário é o Presidente da Ordem e, por inerência, o presidente do conselho diretivo nacional, sendo coadjuvado pelos dois vice-presidentes, membros do conselho diretivo nacional.
+1 - O bastonário é o presidente da Ordem e, por inerência, o presidente do conselho diretivo nacional, sendo coadjuvado pelos dois vice-presidentes, membros do conselho diretivo nacional.
 
 2 - Compete ao bastonário:
 
 a) Representar a Ordem;
 
-b) Presidir ao conselho diretivo nacional, ao conselho de admissão e qualificação, ao conselho coordenador dos colégios, à comissão executiva do congresso e à convenção dos delegados distritais e insulares;
+b) Presidir ao conselho diretivo nacional, ao conselho de admissão e qualificação, à comissão executiva do congresso e à convenção dos delegados distritais e insulares;
 
-c) Conferir posse aos membros eleitos para os órgãos nacionais e apreciar os seus pedidos de exoneração ou de suspensão do mandato;
+c) Conferir posse aos membros eleitos para os órgãos nacionais ou outros, nos termos do disposto no n.º 2 do artigo 84.º, e apreciar os seus pedidos de renúncia ou de suspensão do mandato;
 
 d) Convocar a assembleia magna;
 
@@ -36,7 +36,9 @@ o) Enviar para homologação da tutela os regulamentos a que se refere o n.º 5 
 
 p) Exercer, em casos urgentes, as competências do conselho diretivo nacional sem prejuízo de poder ser requerida a ratificação pela maioria dos membros que compõem o conselho;
 
-q) Exercer as demais funções que as leis e os regulamentos lhe confiram.
+q) Designar o provedor dos destinatários dos serviços, sob proposta do conselho de supervisão;
+
+r) Exercer as demais funções que as leis e os regulamentos lhe confiram.
 
 3 - O bastonário pode delegar nos vice-presidentes e nos presidentes dos conselhos diretivos regionais qualquer uma das suas competências.
 
@@ -45,3 +47,7 @@ q) Exercer as demais funções que as leis e os regulamentos lhe confiram.
 a) Coadjuvar o bastonário nas suas funções, substituindo-o nas suas ausências ou impedimentos;
 
 b) Executar as atribuições de competência do bastonário que por ele lhes forem delegadas.
+
+5 - O bastonário está sujeito ao cumprimento das obrigações declarativas previstas na Lei n.º 52/2019, de 31 de julho, que estabelece o regime do exercício de funções por titulares de cargos políticos e altos cargos públicos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

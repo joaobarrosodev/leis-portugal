@@ -1,5 +1,9 @@
 ###### Artigo 61.º — Incompatibilidades no exercício de funções
 
-1 - O exercício de funções executivas, disciplinares e de fiscalização em órgãos da Ordem é incompatível entre si.
+1 - O exercício de funções executivas, disciplinares, de fiscalização e de supervisão em órgãos da Ordem é incompatível entre si.
 
-2 - O exercício de cargos nos órgãos da Ordem não é incompatível com o exercício de quaisquer funções dirigentes na função pública ou com qualquer outra função, exceto quando tal incompatibilidade resultar expressamente da lei, ou quando se verifique um manifesto conflito de interesses, como tal declarado pelo conselho jurisdicional.
+2 - O exercício de cargos nos órgãos da Ordem é incompatível com o exercício de altas funções dirigentes na função pública e com qualquer outra função com a qual se verifique um manifesto conflito de interesses, designadamente a titularidade de órgãos sociais em associações sindicais ou patronais do setor da engenharia e com o exercício de quaisquer funções dirigentes superiores em estabelecimentos de ensino superior público e privado de engenharia ou área equiparada.
+
+3 - Sem prejuízo do disposto no n.º 5 do artigo 38.º, os presidentes dos órgãos executivos, desde que remunerados, estão sujeitos ao cumprimento das obrigações declarativas previstas na Lei n.º 52/2019, de 31 de julho.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

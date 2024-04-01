@@ -14,7 +14,7 @@ d) Apreciar os atos de gestão dos respetivos órgãos regionais;
 
 e) Apreciar assuntos que, no âmbito do presente Estatuto, lhe sejam submetidos;
 
-f) Requerer a convocação da assembleia de representantes;
+f) Requerer a convocação da assembleia de representantes, no âmbito de matérias decorrentes das suas atribuições;
 
 g) Aprovar o seu regimento, elaborado pela mesa.
 
@@ -27,3 +27,5 @@ g) Aprovar o seu regimento, elaborado pela mesa.
 6 - As assembleias regionais reúnem extraordinariamente sempre que os conselhos diretivos ou conselhos fiscais da região em causa, por iniciativa própria, o considerem necessário ou sempre que um mínimo de 5 % ou de 100 membros efetivos no pleno gozo dos seus direitos o requeira à mesa.
 
 7 - As assembleias regionais só podem tomar decisões sobre matérias que se enquadrem nos objetivos da Ordem.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

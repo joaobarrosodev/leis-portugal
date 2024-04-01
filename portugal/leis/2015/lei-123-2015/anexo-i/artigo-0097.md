@@ -4,4 +4,6 @@
 
 2 - Quando se conclua que a participação é infundada, dela se dá conhecimento ao membro visado e são emitidas as certidões que o mesmo entenda necessárias para a tutela dos seus direitos e interesses legítimos.
 
-3 - O processo disciplinar contra o bastonário ou contra qualquer membro do conselho jurisdicional em efetividade de funções só pode ser instaurado por deliberação da assembleia de representantes, aprovada por maioria absoluta.
+3 - O processo disciplinar contra o bastonário ou vice-presidentes ou contra qualquer membro do conselho de supervisão ou do conselho jurisdicional em efetividade de funções só pode ser instaurado por deliberação da assembleia de representantes, aprovada por maioria absoluta.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

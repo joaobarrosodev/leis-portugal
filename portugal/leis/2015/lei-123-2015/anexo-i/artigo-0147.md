@@ -12,7 +12,7 @@ d) Ofertas de emprego na Ordem;
 
 e) Registo atualizado dos membros com:
 
-i) O nome, o domicílio profissional e o número de carteira ou cédula profissionais;
+i) O nome e número de cédula profissionais;
 
 ii) A designação do título e das especialidades profissionais;
 
@@ -28,6 +28,8 @@ iii) A situação de suspensão ou interdição temporária do exercício da ati
 
 iv) A informação relativa às sociedades de profissionais ou outras formas de organização associativa de profissionais para que prestem serviços no Estado membro de origem, caso aqui prestem serviços nessa qualidade;
 
-g) Registo atualizado de sociedades de engenheiros e de outras formas de organização associativa inscritas com a respetiva designação, sede, número de inscrição e número de identificação;
+g) (Revogada.)
 
 h) Tabela das correspondências dos cursos de engenharia professados em escolas nacionais e as especialidades e colégios estruturados na Ordem.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

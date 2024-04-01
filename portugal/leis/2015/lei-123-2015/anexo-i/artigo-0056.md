@@ -25,3 +25,5 @@ h) Inscrição em organizações científicas ou técnicas e outras, nacionais o
 4 - As competências atribuídas aos conselhos diretivo nacional, de admissão e qualificação e coordenador de colégios podem ser por estes delegadas nos respetivos presidentes e as atribuídas às comissões de especialização podem ser por estas delegadas nos respetivos coordenadores.
 
 5 - A tramitação na Ordem, os prazos para os respetivos órgãos se pronunciarem, a comunicação dos pareceres e decisões ao requerente, são objeto do regulamento das especializações.
+
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

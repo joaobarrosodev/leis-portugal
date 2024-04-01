@@ -2,18 +2,28 @@
 
 1 - No território do continente, as regiões da Ordem são as seguintes:
 
-a) A região norte, com sede no Porto;
+a) A região Norte, com sede no Porto;
 
-b) A região centro, com sede em Coimbra;
+b) A região Centro, com sede em Coimbra;
 
-c) A região sul, com sede em Lisboa.
+c) A região Sul, com sede em Lisboa;
 
-2 - O domínio territorial de jurisdição dos órgãos próprios das regiões referidas no número anterior integra as áreas dos atuais distritos, da forma seguinte:
+d) A região Madeira, com sede no Funchal;
 
-a) Região norte: Braga, Bragança, Porto, Viana do Castelo e Vila Real;
+e) A região Açores, com sede em Ponta Delgada.
 
-b) Região centro: Aveiro, Castelo Branco, Coimbra, Guarda, Leiria e Viseu;
+2 - O domínio territorial de jurisdição dos órgãos próprios das regiões autónomas referidas no número anterior integra as áreas dos atuais distritos e regiões autónomas, da forma seguinte:
 
-c) Região sul: Beja, Évora, Faro, Lisboa, Portalegre, Santarém e Setúbal.
+a) Região Norte: Braga, Bragança, Porto, Viana do Castelo e Vila Real;
 
-3 - Os territórios das regiões autónomas constituem regiões da Ordem.
+b) Região Centro: Aveiro, Castelo Branco, Coimbra, Guarda, Leiria e Viseu;
+
+c) Região Sul: Beja, Évora, Faro, Lisboa, Portalegre, Santarém e Setúbal;
+
+d) Região Madeira;
+
+e) Região Açores.
+
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

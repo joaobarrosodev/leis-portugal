@@ -16,7 +16,7 @@ e) Submeter à discussão e votação das respetivas assembleias regionais o rel
 
 f) Submeter à apreciação e votação das respetivas assembleias regionais o plano de atividades e orçamento para o ano seguinte e assegurar o seu posterior envio ao conselho diretivo nacional, garantindo o cumprimento dos prazos legais a que a Ordem está obrigada;
 
-g) Arrecadar receitas, transferir verbas arrecadadas por conta de outrem e satisfazer despesas;
+g) Arrecadar receitas, nomeadamente as quotas cobradas aos membros de cada região, transferir verbas arrecadadas por conta de outrem e satisfazer despesas;
 
 h) Organizar os meios para a realização dos atos eleitorais na região e fixar as comparticipações para as listas concorrentes aos órgãos da região e das delegações;
 
@@ -24,7 +24,7 @@ i) Colaborar com o conselho diretivo nacional na organização e realização de
 
 j) Convocar reuniões de esclarecimento e debate relativas a referendos a realizar;
 
-k) Receber e instruir os pedidos de inscrição, bem como inscrever os membros efetivos e estagiários, enviando-os ao conselho diretivo nacional para confirmação da inscrição;
+k) Receber e instruir os pedidos de inscrição, bem como inscrever os membros efetivos, enviando-os ao conselho diretivo nacional para confirmação da inscrição;
 
 l) Propor ao conselho diretivo nacional a admissão de membros honorários e ao conselho de admissão e qualificação a admissão de membros correspondentes;
 
@@ -36,17 +36,19 @@ o) Admitir e despedir o respetivo pessoal administrativo, dando conhecimento ao 
 
 p) Inscrever os membros estudantes;
 
-q) Promover o registo no quadro geral da Ordem dos membros inscritos na região;
+q) Promover o registo no quadro geral da Ordem dos membros inscritos na região que, sem prejuízo do RGPD, deve ser público;
 
-r) Escolher a região cujo respetivo conselho regional de colégio exerce a competência prevista na alínea a) do n.º 4 do artigo 51.º, nos casos das especialidades em que, na sua região, não esteja ainda estruturado o correspondente conselho regional de colégio;
+r) (Revogada.)
 
 s) Aprovar os acordos, convénios e protocolos de âmbito regional, de acordo com as atribuições da Ordem e as competências que lhes estão atribuídas;
 
-t) Elaborar e aprovar o seu regimento.
+t) Coordenar as respetivas delegações distritais ou insulares;
+
+s) Elaborar e aprovar o seu regimento.
 
 3 - As regiões são representadas, em juízo e fora dele, pelos respetivos presidentes dos conselhos diretivos, que têm também a designação de presidente da região.
 
-4 - O conselho diretivo pode delegar no seu presidente as competências previstas nas alíneas k) a l), o) a q) e s) do n.º 2, com faculdade de subdelegação.
+4 - O conselho diretivo pode delegar no seu presidente as competências previstas nas alíneas k), l), o) a q) e s) do n.º 2, com faculdade de subdelegação.
 
 5 - O conselho diretivo pode ainda delegar em qualquer dos seus membros competências para tratar de assuntos específicos.
 
@@ -57,3 +59,5 @@ t) Elaborar e aprovar o seu regimento.
 8 - O presidente do conselho diretivo goza de voto de qualidade, em caso de empate nas votações do conselho diretivo.
 
 9 - O conselho diretivo reúne quando convocado pelo respetivo presidente por iniciativa deste ou mediante solicitação da maioria absoluta dos seus membros, pelo menos uma vez por mês.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

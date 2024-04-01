@@ -2,26 +2,32 @@
 
 1 - As eleições para os órgãos da Ordem são de âmbito nacional e regional.
 
-2 - As eleições de âmbito nacional destinam-se à escolha:
+2 - As eleições de âmbito nacional destinam-se à escolha dos membros elegíveis para:
 
-a) Do bastonário e dos vice-presidentes;
+a) Bastonário e vice-presidentes;
 
-b) Dos membros elegíveis da assembleia de representantes;
+b) A assembleia de representantes;
 
-c) Dos membros elegíveis dos conselhos nacionais de colégio, das comissões de especialização e do conselho de admissão e qualificação;
+c) O conselho de admissão e qualificação;
 
-d) Dos membros do conselho fiscal nacional;
+d) O conselho fiscal nacional;
 
-e) Dos membros do conselho jurisdicional.
+e) O conselho jurisdicional;
 
-3 - As eleições de âmbito regional, em assembleia regional, visam a escolha de membros dos:
+f) O conselho de supervisão;
+
+3 - As eleições de âmbito regional, em assembleia regional, visam a escolha de membros elegíveis dos:
 
 a) Conselhos diretivos das regiões;
 
-b) Conselhos fiscais das regiões;
+b) Mesa da assembleia regional;
 
-c) Conselhos disciplinares;
+c) Conselhos fiscais das regiões;
 
-d) Conselhos regionais de colégio.
+d) (Revogada.)
 
-4 - As eleições de âmbito local, em assembleia distrital ou insular, visam a escolha de membros da delegação distrital ou insular.
+e) Conselhos disciplinares das regiões.
+
+4 - As eleições de âmbito local, em assembleia distrital ou insular, visam a escolha de membros elegíveis da delegação distrital ou insular.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

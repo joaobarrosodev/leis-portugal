@@ -1,7 +1,11 @@
-###### Artigo 58.º — Atividade editorial
+###### Artigo 58.º — Atividade editorial e comunicacional
 
-1 - A atividade editorial da Ordem constitui um dos meios de projeção da sua vida associativa e das suas atividades técnicas, científicas e profissionais e deve obedecer a diretivas do conselho diretivo nacional, a integrar num regulamento editorial.
+1 - A atividade editorial e comunicacional da Ordem constitui um dos meios de projeção da sua vida associativa e das suas atividades técnicas, científicas e profissionais e deve obedecer a diretivas do conselho diretivo nacional, a integrar num regulamento editorial e comunicacional.
 
-2 - Cabe ao conselho diretivo nacional, aos conselhos diretivos das regiões e aos conselhos dos colégios promover a produção de textos técnicos, científicos e profissionais.
+2 - Cabe ao conselho diretivo nacional e aos conselhos diretivos das regiões promover a produção de textos técnicos, científicos e profissionais.
 
-3 - As regiões e as secções podem realizar a edição das publicações, periódicas ou não, que os seus conselhos diretivos considerem convenientes para a prossecução dos objetivos da Ordem nos respetivos âmbitos regionais.
+3 - Cabe ao conselho diretivo nacional a comunicação social da Ordem.
+
+4 - Sem prejuízo do número anterior, as regiões podem ter atividade comunicacional e editar as publicações, periódicas ou não, que os seus conselhos diretivos considerem convenientes para a prossecução dos objetivos da Ordem nos respetivos âmbitos regionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

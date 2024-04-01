@@ -1,4 +1,4 @@
-## Anexo — [A que se refere a alínea a) do n.º 2 do artigo 16.º do Estatuto da Ordem dos Engenheiros]
+## Anexo — [a que se refere a alínea a) do n.º 3 do artigo 16.º]
 
 1 - Projeto
 
@@ -18,6 +18,8 @@ b) Direção de obra ou direção de fiscalização de obra em, pelo menos, dez 
 
 Notas:
 
-a) As categorias de obras e as classes de alvará a que se referem os números anteriores são as previstas, respetivamente, na Portaria n.º 701-H/2008, de 29 de julho, e na Portaria n.º 119/2012, de 30 de abril.
+a) As categorias de obras e as classes de alvará a que se referem os números anteriores são as previstas, respetivamente, na Portaria n.º 255/2023, de 7 de agosto, e na Portaria n.º 212/2022, de 23 de agosto.
 
 Para efeitos do disposto no presente anexo, são também elegíveis os trabalhos de idêntica relevância realizados nas outras áreas referidas no n.º 1 do artigo 7.º do Estatuto.
+
+> Alterado pelo/a Anexo do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

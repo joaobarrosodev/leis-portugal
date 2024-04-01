@@ -17,3 +17,5 @@
 8 - O estágio considera-se concluído com a apresentação do relatório do estágio com avaliação positiva e respetiva homologação, nos termos previstos no regulamento dos estágios.
 
 9 - Os estágios profissionais de adaptação enquanto medida de compensação são regidos pela Lei n.º 9/2009, de 4 de março, alterada pelas Leis n.os 41/2012, de 28 de agosto, e 25/2014, de 2 de maio.
+
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

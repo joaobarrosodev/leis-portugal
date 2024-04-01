@@ -1,6 +1,6 @@
 ###### Artigo 41.º — Conselho fiscal nacional
 
-1 - O conselho fiscal nacional é constituído por um presidente e um vogal, eleitos por sufrágio universal, direto e secreto, em lista.
+1 - O conselho fiscal nacional é constituído por um presidente e um vogal, eleitos por sufrágio universal, direto e secreto, em lista fechada.
 
 2 - O conselho fiscal nacional integra ainda um revisor oficial de contas, após prévio processo público de contratação promovido pelo conselho diretivo nacional.
 
@@ -14,8 +14,10 @@ c) Dar parecer sobre o orçamento e as contas anuais da Ordem, que incluem os or
 
 d) Assistir às reuniões do conselho diretivo nacional, sempre que o julgue conveniente ou este o solicite, sem direito a voto;
 
-e) Requerer a convocação da assembleia de representantes;
+e) Requerer a convocação da assembleia de representantes, no âmbito de matérias decorrentes das suas atribuições;
 
 f) Elaborar e aprovar o seu regimento.
 
 4 - O conselho fiscal nacional reúne quando convocado pelo seu presidente, por iniciativa deste ou mediante solicitação da maioria absoluta dos seus membros, pelo menos uma vez por trimestre.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

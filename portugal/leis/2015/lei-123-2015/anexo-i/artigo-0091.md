@@ -10,8 +10,10 @@
 
 5 - Decorrido o prazo fixado nos termos do n.º 3 sem que a questão tenha sido resolvida, a questão é decidida no processo disciplinar.
 
-6 - Sempre que, em processo penal contra membro, for designado dia para a audiência de julgamento, o tribunal deve ordenar a remessa à Ordem, preferencialmente por via eletrónica, do despacho de acusação, do despacho de pronúncia e da contestação, se tiver sido apresentada, bem como quaisquer outros elementos solicitados pelo conselho diretivo nacional ou pelo bastonário.
+6 - Sempre que, em processo penal contra membro, for designado dia para a audiência de julgamento, o tribunal deve ordenar a remessa à Ordem, preferencialmente por via eletrónica, do despacho de acusação, do despacho de pronúncia e da contestação, se tiver sido apresentada, bem como quaisquer outros elementos solicitados pelo conselho diretivo nacional, pelo bastonário ou pelo conselho jurisdicional.
 
 7 - Os factos considerados provados em processo penal contra membro consideram-se também provados em processo disciplinar.
 
 8 - A responsabilidade disciplinar dos membros perante a Ordem decorrente da prática de infrações é independente da responsabilidade disciplinar perante os respetivos empregadores, por infração dos deveres emergentes de relações de trabalho.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

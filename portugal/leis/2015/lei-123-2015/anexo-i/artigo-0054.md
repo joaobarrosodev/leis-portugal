@@ -1,35 +1,13 @@
 ###### Artigo 54.º — Definição e enumeração
 
-1 - Entende-se por especialidade um domínio da atividade da engenharia com características técnicas e científicas próprias que assuma no país relevância económica e social.
+1 - A criação, composição, competências e modo de funcionamento dos colégios de especialidade são definidos em regulamento aprovado pela assembleia de representantes, mediante proposta do conselho diretivo nacional e parecer vinculativo do conselho de supervisão, o qual apenas produz efeitos após homologação pelo membro do Governo responsável pela área da tutela.
 
-2 - A Ordem é estruturada de acordo com as seguintes especialidades:
+2 - (Revogado.)
 
-a) Engenharia civil;
+3 - (Revogado.)
 
-b) Engenharia eletrotécnica;
+4 - (Revogado.)
 
-c) Engenharia mecânica;
+5 - (Revogado.)
 
-d) Engenharia geológica e de minas;
-
-e) Engenharia química e biológica;
-
-f) Engenharia naval;
-
-g) Engenharia geográfica;
-
-h) Engenharia agronómica;
-
-i) Engenharia florestal;
-
-j) Engenharia de materiais;
-
-k) Engenharia informática;
-
-l) Engenharia do ambiente.
-
-3 - Os titulares de curso de engenharia que permita o acesso à Ordem que não tenha correspondência direta com as especialidades e colégios nela estruturados são inscritos naquele que, através de proposta do conselho de admissão e qualificação, o conselho diretivo nacional considere o mais adequado.
-
-4 - A estruturação organizativa de novos domínios técnicos e científicos da atividade de engenharia dentro dos colégios compete à assembleia de representantes, sob proposta do conselho diretivo nacional, ouvidos o conselho de admissão e qualificação e o conselho coordenador dos colégios.
-
-5 - Sob proposta do conselho de admissão e qualificação, o conselho diretivo nacional aprova e torna público através do portal da Ordem, uma tabela e respetivas atualizações, das correspondências dos cursos de engenharia professados em escolas nacionais e as especialidades e colégios estruturadas na Ordem.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

@@ -16,4 +16,6 @@ f) Satisfazer pontualmente o pagamento das quotas e de outros encargos estabelec
 
 g) Responder a inquéritos dos conselhos disciplinares.
 
-2 - Podem ser isentos do pagamento dos encargos referidos na alínea f) do número anterior os membros efetivos que não se encontrem no exercício efetivo da profissão em território nacional, nos termos do regulamento referido no artigo 131.º
+2 - Os membros efetivos podem ser isentos do pagamento dos encargos referidos na alínea f) do número anterior, nos termos do regulamento referido no artigo 131.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

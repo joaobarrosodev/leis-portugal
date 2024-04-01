@@ -18,25 +18,25 @@ b) Definir as grandes linhas de atuação comum a serem seguidas pelas regiões;
 
 c) Desenvolver as relações internacionais da Ordem;
 
-d) Arrecadar receitas e satisfazer despesas, adquirir e alienar imóveis e administrar os bens nacionais da Ordem e orientar superiormente os serviços da Ordem de âmbito nacional cuja direção compete ao bastonário, incluindo a contratação e demissão do pessoal de apoio aos órgãos nacionais;
+d) Arrecadar receitas e satisfazer despesas, adquirir e alienar imóveis, podendo delegar no respetivo conselho diretivo regional da área do imóvel a representação para efeito de aquisição, administrar os bens nacionais da Ordem e orientar superiormente os serviços da Ordem de âmbito nacional cuja direção compete ao bastonário, incluindo, designadamente, a contratação e demissão do pessoal de apoio aos órgãos nacionais;
 
-e) Fixar os subsídios de deslocação dos membros das mesas das assembleias e dos órgãos da Ordem, bem como das comissões e grupos de trabalho criados no âmbito da Ordem, e dos membros que forem nomeados para representarem a Ordem, tendo em conta os valores abonados na Administração Pública para deslocações e ajudas de custo;
+e) (Revogada.)
 
 f) Elaborar anualmente o orçamento e o plano de atividades do conselho diretivo nacional e submetê-lo à aprovação da assembleia de representantes, acompanhado do respetivo parecer do conselho fiscal nacional;
 
-g) Elaborar anualmente o relatório e contas do conselho diretivo nacional e submetê-lo à aprovação da assembleia de representantes, acompanhado do respetivo parecer do conselho fiscal nacional;
+g) Elaborar anualmente o relatório e contas do conselho diretivo nacional e submetê-lo à aprovação da assembleia de representantes, acompanhado do respetivo parecer do conselho fiscal nacional, apresentando-o, após a respetiva aprovação, nos termos previstos no artigo 48.º da Lei n.º 2/2013, de 10 de janeiro;
 
 h) Elaborar o orçamento e as contas anuais da Ordem, que incluem os orçamentos e as contas do conselho diretivo nacional e das regiões, para efeitos de cumprimento de obrigações legais, acompanhados do parecer do conselho fiscal nacional, e dar conhecimento à assembleia de representantes;
 
 i) Organizar os congressos;
 
-j) Aprovar as linhas gerais dos programas de ação dos colégios;
+j) (Revogada.)
 
-k) Aprovar, sob proposta do conselho de admissão e qualificação, tabelas e respetivas atualizações das correspondências dos cursos de engenharia professados em escolas nacionais e as especialidades estruturadas na Ordem;
+k) (Revogada.)
 
-l) Decidir da dispensa de estágio, nos termos do n.º 7 do artigo 20.º;
+l) (Revogada.)
 
-m) Confirmar a inscrição dos membros efetivos e estagiários, registar os prestadores de serviços e zelar pela boa conservação, atualização e operacionalidade do registo geral de inscrições de membros e profissionais em livre prestação de serviços;
+m) Confirmar a inscrição dos membros efetivos, registar os prestadores de serviços e zelar pela boa conservação, atualização e operacionalidade do registo geral de inscrições de membros e profissionais em livre prestação de serviços que, sem prejuízo do RGPD, deve ser público;
 
 n) Exercer as competências definidas na lei relativamente aos nacionais de Estados membros da União Europeia e do Espaço Económico Europeu que pretendam exercer em Portugal a atividade profissional de engenheiro, incluindo os prestadores de serviços, sob proposta do conselho de admissão e qualificação;
 
@@ -46,7 +46,7 @@ p) Propor à assembleia de representantes a realização de referendos;
 
 q) Promover e realizar referendos em colaboração com a comissão eleitoral nacional, as mesas das assembleias regionais e os órgãos executivos regionais e locais;
 
-r) Decidir da organização de novas especialidades, bem como decidir a criação de especializações e outorgar os respetivos títulos;
+r) Propor à assembleia de representantes a criação e organização de novas especialidades e colégios de especialidades, e, consultado o respetivo colégio de especialidade, propor a sua extinção, bem como decidir a criação de especializações e outorgar os respetivos títulos;
 
 s) Atribuir aos membros da Ordem os níveis de qualificação profissional e os títulos de especialista e conferir a qualidade de membro honorário;
 
@@ -62,7 +62,7 @@ x) Atribuir as demais medalhas e diplomas de honra de âmbito nacional previstos
 
 y) Constituir comissões e grupos de trabalho com fins específicos;
 
-z) Elaborar, nos termos do disposto no presente Estatuto, os regulamentos de eleições e referendos, de admissão e qualificação, de estágios, das especialidades, das especializações, dos atos de engenharia, das insígnias e galardões da Ordem, das delegações distritais e insulares e o estatuto do membro eleito;
+z) Elaborar, nos termos do disposto no presente Estatuto, os regulamentos de eleições e referendos, de admissão e qualificação, das insígnias e galardões da Ordem, das delegações distritais e insulares e o estatuto do membro eleito;
 
 aa) Pronunciar-se sobre os regulamentos cuja elaboração esteja cometida a outros órgãos nacionais e cuja aprovação seja da competência da assembleia de representantes;
 
@@ -74,10 +74,12 @@ dd) Requerer a convocação da assembleia de representantes;
 
 ee) Elaborar e aprovar o seu regimento.
 
-4 - O conselho diretivo nacional deve ouvir previamente o conselho coordenador dos colégios sobre as matérias referidas nas alíneas c), f), g), n), o) e v) do número anterior.
+4 - (Revogado.)
 
 5 - O conselho diretivo nacional pode delegar no bastonário as competências previstas nas alíneas m), n), o) e t) e na subalínea ee) do n.º 3, podendo também delegar-lhe competências para contrair despesas, efetuar pagamentos e celebrar e alterar contratos, com faculdade de subdelegação.
 
 6 - O conselho diretivo nacional pode ainda delegar em qualquer dos seus membros competências para tratar de assuntos específicos.
 
 7 - O conselho diretivo nacional reúne quando convocado pelo bastonário, por iniciativa deste ou mediante solicitação da maioria absoluta dos seus membros, pelo menos uma vez por mês.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

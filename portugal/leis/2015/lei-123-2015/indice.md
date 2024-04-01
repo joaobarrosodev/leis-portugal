@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — ESTATUTO DA ORDEM DOS ENGENHEIROS](anexo-i/anexo.md)
 
 ## Título I — Da Ordem
@@ -40,15 +42,17 @@
 
 [Artigo 7.º — Título de engenheiro e exercício da profissão](anexo-i/artigo-0007.md)
 
+[Artigo 7.º-A — Atos da profissão de engenheiro](anexo-i/artigo-0007-a.md)
+
 [Artigo 8.º — Direito de estabelecimento](anexo-i/artigo-0008.md)
 
 [Artigo 9.º — Livre prestação de serviços](anexo-i/artigo-0009.md)
 
 [Artigo 10.º — Comércio eletrónico](anexo-i/artigo-0010.md)
 
-[Artigo 11.º — Sociedades de engenheiros](anexo-i/artigo-0011.md)
+[Artigo 11.º — Sociedades de engenheiros e sociedades multidisciplinares](anexo-i/artigo-0011.md)
 
-[Artigo 12.º — Organizações associativas de profissionais de outros Estados membros](anexo-i/artigo-0012.md)
+[Artigo 12.º — Organizações associativas de profissionais de outros Estados-Membros](anexo-i/artigo-0012.md)
 
 [Artigo 13.º — Nacionais de países terceiros](anexo-i/artigo-0013.md)
 
@@ -56,7 +60,7 @@
 
 [Artigo 15.º — Membro efetivo](anexo-i/artigo-0015.md)
 
-[Artigo 16.º — Exercício da profissão após ingresso com licenciatura](anexo-i/artigo-0016.md)
+[Artigo 16.º — Exercício da profissão após ingresso com licenciatura ou mestrado](anexo-i/artigo-0016.md)
 
 [Artigo 17.º — Engenheiros seniores e conselheiros](anexo-i/artigo-0017.md)
 
@@ -70,7 +74,7 @@
 
 [Artigo 22.º — Deveres do estagiário](anexo-i/artigo-0022.md)
 
-[Artigo 23.º — Deveres do orientador de estágio](anexo-i/artigo-0023.md)
+[Artigo 23.º — Deveres do membro sénior que acompanha a integração de membro](anexo-i/artigo-0023.md)
 
 [Artigo 24.º — Seguro profissional](anexo-i/artigo-0024.md)
 
@@ -79,6 +83,8 @@
 [Artigo 26.º — Membros honorários](anexo-i/artigo-0026.md)
 
 [Artigo 27.º — Membros estudantes](anexo-i/artigo-0027.md)
+
+[Artigo 27.º-A — Primeiro ano como membro efetivo](anexo-i/artigo-0027-a.md)
 
 [Artigo 28.º — Membros correspondentes](anexo-i/artigo-0028.md)
 
@@ -104,17 +110,21 @@
 
 [Artigo 37.º — Assembleia magna](anexo-i/artigo-0037.md)
 
-[Artigo 38.º — Bastonário e vice-presidentes](anexo-i/artigo-0038.md)
+[Artigo 38.º — Competências e obrigações do bastonário e vice-presidentes](anexo-i/artigo-0038.md)
 
 [Artigo 39.º — Assembleia de representantes](anexo-i/artigo-0039.md)
 
 [Artigo 40.º — Conselho diretivo nacional](anexo-i/artigo-0040.md)
+
+[Artigo 40.º-A — Conselho de supervisão](anexo-i/artigo-0040-a.md)
 
 [Artigo 41.º — Conselho fiscal nacional](anexo-i/artigo-0041.md)
 
 [Artigo 42.º — Conselho jurisdicional](anexo-i/artigo-0042.md)
 
 [Artigo 43.º — Conselho de admissão e qualificação](anexo-i/artigo-0043.md)
+
+[Artigo 43.º-A — Provedor dos destinatários dos serviços](anexo-i/artigo-0043-a.md)
 
 [Artigo 44.º — Conselhos nacionais de colégio](anexo-i/artigo-0044.md)
 
@@ -128,11 +138,11 @@
 
 [Artigo 49.º — Conselhos fiscais das regiões](anexo-i/artigo-0049.md)
 
-[Artigo 50.º — Conselhos disciplinares](anexo-i/artigo-0050.md)
+[Artigo 50.º — Conselhos disciplinares das regiões](anexo-i/artigo-0050.md)
 
 [Artigo 51.º — Conselhos regionais de colégio](anexo-i/artigo-0051.md)
 
-[Artigo 52.º — Delegações distritais e de ilha](anexo-i/artigo-0052.md)
+[Artigo 52.º — Delegações distritais e insulares](anexo-i/artigo-0052.md)
 
 [Artigo 53.º — Reuniões dos órgãos](anexo-i/artigo-0053.md)
 
@@ -148,7 +158,7 @@
 
 [Artigo 57.º — Congresso](anexo-i/artigo-0057.md)
 
-[Artigo 58.º — Atividade editorial](anexo-i/artigo-0058.md)
+[Artigo 58.º — Atividade editorial e comunicacional](anexo-i/artigo-0058.md)
 
 ### Capítulo VII — Eleições e referendos
 
@@ -224,7 +234,7 @@
 
 [Artigo 92.º — Responsabilidade disciplinar dos profissionais em livre prestação de serviços](anexo-i/artigo-0092.md)
 
-[Artigo 93.º — Responsabilidade disciplinar das sociedades profissionais](anexo-i/artigo-0093.md)
+[Artigo 93.º — Responsabilidade disciplinar das sociedades de profissionais e das sociedades multidisciplinares](anexo-i/artigo-0093.md)
 
 [Artigo 94.º — Prescrição do procedimento disciplinar](anexo-i/artigo-0094.md)
 
@@ -284,6 +294,8 @@
 
 ### Capítulo IX — Receitas e despesas
 
+[Artigo 117.º-A — Quotas dos membros](anexo-i/artigo-0117-a.md)
+
 [Artigo 118.º — Receitas dos órgãos nacionais](anexo-i/artigo-0118.md)
 
 [Artigo 119.º — Receitas dos órgãos regionais](anexo-i/artigo-0119.md)
@@ -300,7 +312,7 @@
 
 [Artigo 124.º — Regulamento dos estágios](anexo-i/artigo-0124.md)
 
-[Artigo 125.º — Regulamento de remunerações](anexo-i/artigo-0125.md)
+[Artigo 125.º — Regulamento de remunerações dos órgãos sociais](anexo-i/artigo-0125.md)
 
 [Artigo 126.º — Regulamento das especialidades](anexo-i/artigo-0126.md)
 
@@ -312,9 +324,9 @@
 
 [Artigo 130.º — Outros regulamentos de funcionamento](anexo-i/artigo-0130.md)
 
-[Artigo 131.º — Regulamento de isenção de quotas](anexo-i/artigo-0131.md)
+[Artigo 131.º — Regulamento de quotas e respetiva isenção](anexo-i/artigo-0131.md)
 
-[Artigo 132.º — Regulamento das delegações distritais](anexo-i/artigo-0132.md)
+[Artigo 132.º — Regulamento das delegações distritais e insulares](anexo-i/artigo-0132.md)
 
 [Artigo 133.º — Outros regulamentos internos](anexo-i/artigo-0133.md)
 
@@ -356,6 +368,6 @@
 
 [Artigo 148.º — Cooperação administrativa](anexo-i/artigo-0148.md)
 
-[Anexo — [A que se refere a alínea a) do n.º 2 do artigo 16.º do Estatuto da Ordem dos Engenheiros]](anexo/anexo.md)
+[Anexo — [a que se refere a alínea a) do n.º 3 do artigo 16.º]](anexo/anexo.md)
 
 [Anexo II — Republicação do Decreto-Lei n.º 119/92, de 30 de junho](anexo-ii/anexo.md)

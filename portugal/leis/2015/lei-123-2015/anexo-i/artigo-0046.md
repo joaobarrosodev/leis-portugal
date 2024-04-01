@@ -23,3 +23,5 @@ c) Prestar o apoio que lhes for solicitado pelos restantes órgãos nacionais da
 8 - As comissões de especialização reúnem quando convocadas pelos seus coordenadores, por iniciativa destes ou mediante solicitação da maioria absoluta dos seus membros, pelo menos uma vez por bimestre.
 
 9 - O coordenador da comissão de especialização goza de voto de qualidade, em caso de empate nas votações do órgão.
+
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

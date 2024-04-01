@@ -2,7 +2,7 @@
 
 Constituem receitas dos órgãos nacionais da Ordem:
 
-a) A percentagem da quotização cobrada pelas regiões que for fixada pela assembleia de representantes;
+a) A percentagem da quotização cobrada pelas regiões;
 
 b) O produto da venda de publicações editadas;
 
@@ -17,3 +17,5 @@ f) Os rendimentos dos bens que lhe estejam afetos e de aplicações financeiras;
 g) As taxas por atos ou serviços específicos;
 
 h) Outras receitas previstas na lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

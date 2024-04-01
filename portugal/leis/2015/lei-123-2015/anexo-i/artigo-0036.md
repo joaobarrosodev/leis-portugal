@@ -6,7 +6,7 @@ a) O carácter nacional da Ordem, enquanto associação que representa aqueles q
 
 b) A necessidade de fomentar a unidade dos engenheiros;
 
-c) O respeito pelas características e interesses próprios dos colégios de especialidades;
+c) O respeito pelas características e interesses próprios dos diversos órgãos da Ordem;
 
 d) O respeito pela individualidade e autonomia das regiões;
 
@@ -24,7 +24,7 @@ d) O acompanhamento da situação geral do ensino da engenharia;
 
 e) A apreciação dos níveis de formação, competência e experiência compatíveis com os níveis de qualificação e os títulos de especialização conferidos pela Ordem, bem como a admissão de associados;
 
-f) A identificação dos problemas nacionais cuja resolução justifique o empenhamento dos engenheiros;
+f) A identificação dos problemas nacionais cuja resolução justifique o envolvimento dos engenheiros;
 
 g) A avaliação das necessidades de valorização da engenharia nacional, quer no plano científico e técnico, quer no plano da sua intervenção social;
 
@@ -38,4 +38,6 @@ j) Todas aquelas que o presente Estatuto expressamente preveja ou que lhes venha
 
 4 - Ao secretário-geral, que é remunerado pelo desempenho das suas funções, cabe a coordenação dos serviços da Ordem e a execução das diretivas do bastonário e do conselho diretivo nacional.
 
-5 - Para apoiar a ação dos colégios existe um secretariado próprio, com uma estrutura por eles proposta e aprovada pelo conselho diretivo nacional.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01

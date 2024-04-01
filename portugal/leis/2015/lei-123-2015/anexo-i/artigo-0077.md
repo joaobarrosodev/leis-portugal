@@ -2,7 +2,7 @@
 
 1 - A comissão eleitoral nacional é constituída pelo presidente da mesa da assembleia de representantes, pelos presidentes das mesas das assembleias regionais, ou pelos seus legais substitutos.
 
-2 - Preside à comissão eleitoral nacional o membro de mais baixo número de inscrição na Ordem, de entre os referidos no número anterior.
+2 - Preside à comissão eleitoral nacional o presidente da mesa da assembleia de representantes, ou quem legalmente o substitua.
 
 3 - As deliberações da comissão eleitoral nacional só são válidas com o voto favorável da maioria dos seus membros.
 
@@ -12,15 +12,17 @@ a) Bastonário e vice-presidentes;
 
 b) Dos membros da assembleia de representantes;
 
-c) Dos membros elegíveis dos conselhos nacionais de colégio;
+c) (Revogada.)
 
 d) Dos membros do conselho fiscal nacional;
 
-e) Dos membros do conselho jurisdicional nacional;
+e) Dos membros do conselho jurisdicional;
 
-f) Dos membros do conselho de admissão e qualificação;
+f) Dos membros do conselho de supervisão;
 
-g) Dos membros das comissões de especialização.
+g) (Revogada.)
+
+h) Dos membros do conselho de admissão e qualificação;
 
 5 - A coordenação referida no número anterior inclui, nomeadamente, a competência para:
 
@@ -35,3 +37,5 @@ d) Elaborar o mapa nacional dos resultados das eleições para os órgãos refer
 e) Proclamar as listas vencedoras para os órgãos nacionais.
 
 6 - A comissão eleitoral nacional entra em funções, para efeitos eleitorais, no dia em que for divulgada pelo bastonário a data marcada para as eleições e cessa-as com a proclamação das listas vencedoras.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/11-2024-837135331), em vigor a partir de 2024-04-01
