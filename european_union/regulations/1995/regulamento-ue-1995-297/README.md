@@ -29,3 +29,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-04-01 | M15 e mais 1 ato |
 | 2022-04-01 | REGULAMENTO (UE) 2022/510 DA COMISSÃO de 29 de março de 2022 |
 | 2023-04-01 | REGULAMENTO (UE) 2023/699 DA COMISSÃO de 29 de março de 2023 |
+| 2024-04-01 | REGULAMENTO (UE) 2024/848 DA COMISSÃO de 14 de março de 2024 |
