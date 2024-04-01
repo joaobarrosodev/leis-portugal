@@ -14,11 +14,15 @@ e) O conselho superior;
 
 f) O conselho geral;
 
-g) O conselho fiscal;
+g) O conselho de supervisão;
 
-h) As assembleias de representantes dos colégios profissionais;
+i) (Revogada.)
 
-i) Os conselhos profissionais.
+j) O provedor dos destinatários dos serviços;
+
+k) Os conselhos profissionais e os colégios de especialidade, quando existam;
+
+l) O conselho fiscal;
 
 2 - São órgãos regionais da Ordem:
 
@@ -42,24 +46,28 @@ b) Presidente do conselho superior;
 
 c) Presidente da mesa da assembleia geral;
 
-d) Provedor;
+d) Presidente do conselho de supervisão;
 
 e) Presidente do conselho fiscal;
 
-f) Presidentes dos conselhos profissionais;
+f) Provedor dos destinatários dos serviços;
 
-g) Presidentes dos conselhos regionais;
+g) Os presidentes dos conselhos profissionais e dos colégios de especialidade, quando existam;
 
-h) Presidente da mesa da assembleia de representantes;
+h) Presidentes dos conselhos regionais;
 
-i) Presidentes das mesas das assembleias de representantes dos colégios profissionais;
+i) Presidente da mesa da assembleia de representantes;
 
-j) Presidentes das mesas das assembleias regionais;
+j) Presidentes das mesas das assembleias de representantes dos colégios profissionais;
 
-k) Presidentes das delegações distritais;
+k) Presidentes das mesas das assembleias regionais;
 
-l) Delegados concelhios.
+l) Presidentes das delegações distritais;
+
+m) Delegados concelhios.
 
 5 - Em todos os órgãos colegiais em que esteja designado um presidente, este, ou o seu substituto, têm voto de qualidade em caso de empate nas votações.
 
-6 - No caso de ser necessária a substituição de membros dos órgãos colegiais são chamados os suplentes pela ordenação das respetivas listas apresentadas.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

@@ -4,7 +4,7 @@
 
 2 - O agente de execução liquidatário é nomeado e compensado nos termos de regulamento a aprovar pela assembleia geral.
 
-3 - Se o agente de execução integrar sociedade, aplica-se o disposto no n.º 4 do artigo 222.º
+3 - (Revogado.)
 
 4 - Ao agente de execução liquidatário são obrigatoriamente entregues:
 
@@ -37,3 +37,5 @@ b) O valor disponível no processo que deu entrada após o bloqueio das contas-c
 c) A qualidade de fiel depositário dos bens entregues ao liquidatário no respetivo processo.
 
 11 - Se o saldo das contas-cliente for insuficiente para garantir o cumprimento das obrigações assumidas pelo agente de execução, tal facto é comunicado à CAAJ.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

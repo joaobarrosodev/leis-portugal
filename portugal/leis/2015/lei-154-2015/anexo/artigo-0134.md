@@ -6,6 +6,8 @@ a) Praticar os atos da sua competência sob a orientação do patrono;
 
 b) Assistir a atos e procedimentos e consultar os respetivos processos.
 
+c) Serem remunerados condignamente, nomeadamente em função da complexidade das tarefas que lhes são cometidas e do respetivo grau de autonomia, e no respeito pelo princípio da igualdade de condições de trabalho, dentro dos limites fixados no n.º 9 do artigo 156.º e no n.º 12 do artigo 163.º
+
 2 - São deveres dos associados estagiários:
 
 a) Guardar respeito e lealdade para com o patrono, preservando as suas relações profissionais e não angariando clientes para si ou para terceiros;
@@ -27,3 +29,5 @@ h) Comunicar à estrutura coordenadora de estágio qualquer facto que possa cond
 i) Cumprir em plenitude todas as demais obrigações legais, deontológicas e regulamentares no exercício da atividade profissional.
 
 3 - Os associados estagiários estão ainda vinculados aos deveres de reserva e de segredo profissional, nos mesmos termos aplicáveis aos seus patronos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

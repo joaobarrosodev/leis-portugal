@@ -43,3 +43,5 @@ r) Participar nos processos oficiais de acreditação e avaliação dos cursos q
 s) Reconhecer as qualificações profissionais obtidas fora de Portugal, nos termos da lei, do direito da União Europeia ou de convenção internacional;
 
 t) Exercer as demais atribuições que resultam das disposições do presente Estatuto e da lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

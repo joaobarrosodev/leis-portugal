@@ -1,7 +1,13 @@
 ###### Artigo 32.º — Composição
 
-1 - O conselho superior é o órgão de supervisão da Ordem, composto por 11 membros eleitos por sufrágio universal, direto, secreto e periódico, tendo o presidente voto de qualidade.
+1 - O conselho superior é o supremo órgão jurisdicional da Ordem, composto por 11 membros, dos quais, no mínimo, um terço são personalidades de reconhecido mérito, com conhecimentos e experiência relevantes na área do Direito e sem inscrição na Ordem.
 
-2 - O conselho superior é independente no exercício das suas funções e a respetiva composição pode incluir até um terço de elementos que não sejam associados.
+2 - Os membros do conselho superior são eleitos por sufrágio universal, direto, secreto e periódico, por método de representação proporcional ao número de voto obtido pelas listas candidatas, tendo o presidente voto de qualidade.
 
-3 - O conselho elege, de entre os seus vogais, um vice-presidente e um secretário.
+3 - O processo eleitoral previsto no número anterior deve garantir a eleição de membros inscritos e membros não inscritos nos termos do n.º 1.
+
+4 - O conselho superior é independente no exercício das suas funções.
+
+5 - O conselho elege, de entre os seus vogais, um vice-presidente e um secretário.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

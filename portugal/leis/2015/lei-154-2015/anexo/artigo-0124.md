@@ -14,9 +14,9 @@ d) Ser rigoroso na gestão dos valores que lhe são confiados ou que administra 
 
 e) Diligenciar no sentido do pagamento dos honorários e de demais quantias devidas aos colegas que o antecederam no mandato ou nas funções que lhe foram confiadas;
 
-f) Não fazer publicidade fora dos limites previstos no presente Estatuto;
+f) Revogada.
 
-g) Não solicitar nem angariar clientes por si ou por interposta pessoa, sem prejuízo do disposto no artigo 128.º;
+g) Revogada.
 
 h) Usar trajo profissional de acordo com o respetivo regulamento;
 
@@ -31,3 +31,5 @@ l) Não agir contra o direito, não usar meios ou expedientes ilegais ou dilató
 m) Cumprir as regras de fixação de honorários, questionando os órgãos competentes da Ordem quanto à aplicação dos mesmos, sempre que tenha dúvidas sobre a sua aplicação;
 
 n) Manter os seus conhecimentos atualizados, designadamente através do acompanhamento das alterações legislativas e regulamentares.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

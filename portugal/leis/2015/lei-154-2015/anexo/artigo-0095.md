@@ -27,3 +27,5 @@ b) Sociedades de responsabilidade limitada, RL.
 11 - Nas sociedades de responsabilidade limitada, apenas a sociedade responde pelas dívidas sociais, até ao limite do seguro de responsabilidade civil obrigatório.
 
 12 - Às sociedades de profissionais previstas no n.º 1 aplica-se o regime fiscal previsto para as sociedades constituídas sob a forma comercial.
+
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

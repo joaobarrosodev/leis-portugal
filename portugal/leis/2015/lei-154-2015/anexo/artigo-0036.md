@@ -15,3 +15,5 @@ d) Requerer a convocação da assembleia geral, quando considere que existem fal
 3 - Sem prejuízo da atuação dos outros membros do conselho fiscal, compete ao revisor oficial de contas proceder à revisão e certificação legal das contas, devendo realizar todos os exames e verificações necessários para o efeito.
 
 4 - O conselho fiscal pode solicitar ao órgão competente cópia das deliberações, das atas das reuniões e dos contratos que considere pertinentes.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327)

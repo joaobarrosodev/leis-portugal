@@ -1,10 +1,10 @@
 ###### Artigo 72.º — Eleições intercalares e antecipadas
 
-1 - Há lugar à realização de eleições intercalares quando:
+1 - Há lugar à realização de eleições intercalares:
 
-a) Se verifique a renúncia ou o impedimento definitivo de mais de metade dos membros eleitos do órgão, após a chamada dos suplentes;
+a) Quando se verifique a renúncia ou o impedimento definitivo de mais de metade dos membros eleitos do órgão;
 
-b) Por deliberação da assembleia geral, da assembleia de representantes dos colégios profissionais e das assembleias regionais, para dissolução, respetivamente, do conselho geral, do conselho superior, do conselho fiscal, dos conselhos profissionais ou dos conselhos regionais;
+b) Por deliberação da assembleia geral, da assembleia de representantes dos colégios profissionais e das assembleias regionais, para dissolução, respetivamente, do conselho geral, do conselho superior, do conselho de supervisão, do conselho fiscal, dos conselhos profissionais ou dos conselhos regionais;
 
 c) Por deliberação da assembleia distrital, para dissolução da respetiva delegação.
 
@@ -13,3 +13,5 @@ c) Por deliberação da assembleia distrital, para dissolução da respetiva del
 3 - As deliberações referidas na alínea b) do n.º 1 são tomadas por maioria qualificada de dois terços dos membros do órgão, em reunião extraordinária expressamente convocada para esse efeito, com a antecedência mínima de 15 dias.
 
 4 - As mesas das assembleias deliberativas podem ser substituídas em reuniões expressamente convocadas para esse fim.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

@@ -1,29 +1,51 @@
 ###### Artigo 163.º — Estágio de agente de execução
 
-1 - O estágio tem por objetivo proporcionar ao agente de execução estagiário o conhecimento dos atos e termos mais usuais da prática de atos próprios de agente de execução, bem como dos seus direitos e deveres.
+1 - O estágio tem por objetivo proporcionar ao agente de execução estagiário o conhecimento dos atos e termos mais usuais da prática da atividade de agente de execução e dos seus direitos e deveres.
 
-2 - A duração do estágio de agente de execução é de 18 meses a contar da data do pedido de inscrição, incluindo as fases de formação e avaliação.
+2 - Além do disposto no presente Estatuto, os estágios profissionais regem-se por regulamento próprio, elaborado pelo conselho geral e aprovado pelo conselho de supervisão, o qual apenas produz efeitos após homologação pelo membro do Governo responsável pela área da justiça.
 
 3 - O estágio efetua-se segundo as disposições do presente Estatuto e do regulamento de estágio.
 
-4 - Podem requerer a inscrição no estágio os titulares de licenciatura em direito ou em solicitadoria.
+4 - O estágio tem início, pelo menos, duas vezes em cada semestre do ano civil, em data a fixar pelo conselho geral, e a duração máxima de 12 meses, a contar da data de inscrição e até à integração como membro efetivo, face à especial complexidade dos conhecimentos técnicos a adquirir, tendo em vista o pleno e autónomo exercício da atividade de agente de execução.
 
-5 - O estagiário deve fazer-se acompanhar de cartão identificativo dessa qualidade, emitido segundo regras e modelo definidos no regulamento de estágio.
+5 - A inscrição no estágio pode ocorrer a todo o tempo, contando-se a sua duração desde dessa data até à realização do exame final referido no n.º 14.
 
-6 - A periodicidade e o número de vagas para acesso ao estágio de agente de execução são determinados pelo conselho geral, tendo em conta a necessidade efetiva de agentes de execução para o funcionamento eficiente do sistema de justiça, ouvidos o conselho profissional e a CAAJ.
+6 - Podem requerer a inscrição no estágio os titulares de licenciatura em direito ou em solicitadoria.
 
-7 - O exame final de estágio para agente de execução versa sobre o processo executivo e sobre os atos de competência específica do agente de execução, sendo a elaboração do exame, a definição dos critérios de avaliação, e a própria avaliação efetuados por entidade externa e independente da Ordem, selecionada por um júri constituído por um representante indicado pelo bastonário, por um representante indicado pelo conselho profissional dos agentes de execução e por um representante da CAAJ.
+7 - (Revogado.)
 
-8 - Compete à Ordem assegurar o pagamento dos serviços da entidade externa referida no número anterior através da cobrança de uma taxa de inscrição no exame e que é fixada em cada exame pelo júri.
+8 - O estagiário deve fazer-se acompanhar de cartão identificativo dessa qualidade, emitido segundo regras e modelo definidos no regulamento de estágio.
 
-9 - Durante a parte prática do estágio e sob a orientação do patrono, o agente de execução estagiário pode praticar os atos de natureza executiva em processos de valor inferior à alçada dos tribunais judiciais de primeira instância, bem como os que lhe sejam expressamente delegados pelo patrono.
+9 - A periodicidade e o número de vagas para acesso ao estágio de agente de execução são determinados pelo conselho geral, tendo em conta a necessidade efetiva de agentes de execução para o funcionamento eficiente do sistema de justiça, ouvidos o conselho profissional e a CAAJ.
 
-10 - Exclusivamente para efeitos de avaliação do estagiário, pode a entidade referida no n.º 7 aceder aos dados dos processos executivos em que o agente de execução estagiário teve intervenção, estando obrigada aos mesmos deveres de sigilo que o agente de execução.
+10 - O regulamento de estágio fixa o número mínimo de intervenções processuais a realizar pelos estagiários, as áreas jurídicas em que devem incidir e os conteúdos formativos a ministrar, garantindo-se a não sobreposição com matérias que integram a licenciatura em Direito ou em Solicitadoria, e assegurando-se o apuramento da consciência deontológica, após parecer vinculativo da Agência de Avaliação e Acreditação do Ensino Superior, devendo prever todas as condições necessárias para que possam praticar os atos que estatutariamente lhes são permitidos.
 
-11 - A entidade externa e independente referida no n.º 7 não pode:
+11 - A formação prevista nos números anteriores é disponibilizada nas modalidades de ensino presencial e à distância, havendo neste último caso diminuição das taxas a cobrar nos termos definidos no regulamento de estágio.
 
-a) Ser designada por mais de três períodos de estágio consecutivos;
+12 - Sempre que a realização do estágio implique a prestação de trabalho, deve ser garantida ao estagiário a remuneração correspondente às funções desempenhadas, em valor não inferior à remuneração mínima mensal garantida acrescida de 25 % do seu montante.
 
-b) Ministrar cursos ou associar-se à organização de cursos de preparação para o exame final, durante o período em que for designada ao abrigo do n.º 7.
+13 - Para efeitos do disposto no número anterior, presume-se que o estágio implica prestação de trabalho.
 
-12 - Ao estágio de agente de execução aplica-se o regime de suspensão e cessação do estágio previsto no artigo 161.º
+14 - O estágio termina com a realização de um exame final, a realizar perante júri independente, no qual são avaliados os conhecimentos adquiridos nas duas fases do estágio, dependendo a atribuição do título de agente de execução de aprovação neste exame, resultante da ponderação das suas várias componentes, nos termos do regulamento de estágios, que define, entre outros aspetos, a estrutura do exame final de estágio.
+
+15 - Compete à Ordem assegurar o pagamento dos serviços da entidade externa referida no número anterior através da cobrança de uma taxa de inscrição no exame e que é fixada em cada exame pelo júri.
+
+16 - O júri independente referido no n.º 14 é designado pelo conselho geral e integra:
+
+a) Um agente de execução inscrito na Ordem, que preside;
+
+b) Um magistrado judicial ou do Ministério Público;
+
+c) Uma personalidade de reconhecido mérito, com conhecimentos e experiência relevantes no Direito, sem inscrição na Ordem.
+
+17 - A designação do júri tem lugar 30 dias antes da realização do exame final.
+
+18 - Durante a parte prática do estágio e sob a orientação do patrono, o agente de execução estagiário pode praticar os atos de natureza executiva em processos de valor inferior à alçada dos tribunais judiciais de primeira instância, bem como os que lhe sejam expressamente delegados pelo patrono.
+
+19 - Exclusivamente para efeitos de avaliação do estagiário pode o júri independente aceder aos dados dos processos executivos em que o agente de execução estagiário teve intervenção, estando obrigado aos mesmos deveres de sigilo que o agente de execução.
+
+20 - Ao estágio de agente de execução aplica-se o regime de suspensão e cessação do estágio previsto no artigo 161.º
+
+21 - A Ordem pode, mediante protocolo celebrado com instituições do ensino superior, estabelecer os termos e condições de realização do estágio no âmbito de ciclos de estudos pós-graduados, observando, em todo o caso, o disposto no n.º 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

@@ -22,8 +22,10 @@ b) Exclusão da lista de agentes de execução, para efeitos de designação par
 
 c) Condicionamento da movimentação das contas-cliente à prévia autorização de um agente de execução gestor da respetiva conta, designado pela CAAJ, a expensas do arguido.
 
-4 - A sanção acessória prevista na alínea e) do n.º 1 só pode ser aplicada mediante parecer favorável do conselho superior.
+4 - A sanção acessória prevista na alínea e) do n.º 1 só pode ser aplicada mediante parecer favorável do conselho de supervisão.
 
 5 - As sanções acessórias podem ser cumuladas entre si.
 
 6 - Na aplicação das sanções acessórias deve atender-se aos critérios previstos no n.º 1 do artigo anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

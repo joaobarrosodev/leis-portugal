@@ -63,3 +63,5 @@ c) A prestação de informações erróneas ou enganosas;
 d) A menção a título académico ou a curso que não seja certificado.
 
 6 - As disposições constantes dos números anteriores são aplicáveis ao exercício de qualquer das atividades profissionais, independentemente de serem exercidas a título individual ou em sociedade, cabendo à assembleia geral concretizar, por regulamento, as normas da publicidade previstas no presente Estatuto.
+
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

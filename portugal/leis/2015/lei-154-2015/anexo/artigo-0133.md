@@ -2,7 +2,7 @@
 
 1 - O patrono acompanha todo o período do estágio, sendo o principal responsável pela orientação e direção do exercício profissional do estagiário.
 
-2 - Os patronos são selecionados pela Ordem, nos termos previstos na alínea a) do n.º 3 do artigo anterior.
+2 - Os patronos são selecionados pela Ordem, nos termos previstos na alínea a) do n.º 3 do artigo 132.º
 
 3 - O patrono tem os seguintes direitos:
 
@@ -20,6 +20,10 @@ c) Permitir ao solicitador estagiário o acesso às suas instalações e a utili
 
 d) Permitir que o solicitador estagiário tenha acesso a atos e peças e assegurar que este acompanhe diligências, quer nos tribunais, quer noutros serviços públicos.
 
+e) Remunerar condignamente os estagiários, nomeadamente em função da complexidade das tarefas que lhes são cometidas e do respetivo grau de autonomia, e no respeito pelo princípio da igualdade de condições de trabalho, dentro dos limites fixados no n.º 9 do artigo 156.º e no n.º 12 do artigo 163.º
+
 5 - Apenas pode aceitar a direção do estágio, como patrono, o solicitador ou agente de execução com um mínimo de cinco anos de inscrição válida no colégio profissional respetivo, sem ter sofrido sanção disciplinar superior à de multa.
 
 6 - O patrono pode pedir escusa, desde que fundamentada, mediante solicitação escrita apresentada no prazo de 10 dias a contar da data em que lhe for comunicada a nomeação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

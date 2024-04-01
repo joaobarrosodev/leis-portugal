@@ -1,11 +1,11 @@
-###### Artigo 96.º
+###### Artigo 96.º — Organizações associativas de profissionais de outros Estados-Membros da União Europeia e do Espaço Económico Europeu
 
-Organizações associativas de profissionais de outros Estados membros da União Europeia e do Espaço Económico Europeu
+1 - As representações permanentes em Portugal de organizações associativas de profissionais equiparadas por lei a solicitadores ou a agentes de execução, cujo capital com direito de voto caiba maioritariamente aos profissionais em causa e ou a outras organizações associativas cujo capital e direitos de voto caibam maioritariamente àqueles profissionais, constituídas noutro Estado-Membro da União Europeia ou do Espaço Económico Europeu, são equiparadas a sociedades de solicitadores ou de agentes de execução, consoante o caso, para efeitos do presente Estatuto.
 
-1 - As organizações associativas de profissionais equiparados a solicitadores constituídas noutro Estado membro da União Europeia e do Espaço Económico Europeu cujo capital e direitos de voto caibam exclusivamente àqueles profissionais, podem inscrever as respetivas representações permanentes em Portugal, como sociedades profissionais, desde que exista um sistema de reciprocidade no respetivo país.
+2 - (Revogado.)
 
-2 - As entidades referidas no número anterior são, enquanto tal, equiparadas a sociedades profissionais de solicitadores para efeitos da presente lei, e aplica-se-lhes, com as devidas adaptações, o disposto no n.º 4 do artigo anterior.
+3 - (Revogado.)
 
-3 - Os requisitos de capital referidos no n.º 1 não são aplicáveis caso, de acordo com a forma jurídica adotada pela organização associativa em causa, esta não disponha de capital social, aplicando-se, em seu lugar, o requisito de atribuição dos direitos de voto aos profissionais ali referidos.
+4 - (Revogado.)
 
-4 - O disposto nos números anteriores não se aplica a organizações associativas constituídas noutro Estado membro da União Europeia ou do Espaço Económico Europeu que reúnam profissionais equiparados a agentes de execução.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

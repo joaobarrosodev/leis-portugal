@@ -1,9 +1,11 @@
 ###### Artigo 59.º — Requisitos de elegibilidade
 
-1 - Só podem ser eleitos para órgãos da Ordem associados no pleno exercício dos seus direitos associativos que não sejam sociedades profissionais.
+1 - Sem prejuízo no disposto na parte final do n.º 1 do artigo 32.º, nas alíneas b) e c) do n.º 2 do artigo 34.º-A e no n.º 1 do artigo 57.º, só podem ser eleitos para órgãos da Ordem associados no pleno exercício dos seus direitos associativos.
 
-2 - Pelo menos 85 % dos membros de cada um dos órgãos colegiais da Ordem com competências executivas ou disciplinares devem ser associados efetivos com a inscrição em vigor e no pleno exercício dos seus direitos, que tenham exercido a respetiva profissão durante um período mínimo de cinco anos.
+2 - Os cargos em órgãos colegiais da Ordem com competências executivas ou disciplinares que devam ser preenchidos por associados efetivos, devem integrar, pelo menos, 85 % de associados que tenham exercido a respetiva profissão durante um período mínimo de cinco anos.
 
 3 - No caso de o número de membros do órgão executivo colegial ser inferior a sete, pode ser sempre incluído na lista um candidato que não tenha exercido a respetiva profissão durante um período mínimo de cinco anos.
 
 4 - A contagem do tempo de inscrição é feita por referência à data limite para apresentação de candidaturas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

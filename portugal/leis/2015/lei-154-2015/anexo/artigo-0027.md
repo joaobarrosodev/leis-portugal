@@ -6,15 +6,17 @@ a) Do bastonário;
 
 b) Do conselho geral;
 
-c) De, pelo menos, um terço dos seus membros;
+c) Do conselho de supervisão;
 
-d) Do conselho fiscal;
+d) De, pelo menos, um terço dos seus membros;
 
-e) Por deliberação das assembleias de representantes de qualquer um dos colégios profissionais ou das assembleias regionais, aprovada por maioria qualificada de dois terços dos seus membros.
+e) Do conselho fiscal;
+
+f) Por deliberação das assembleias de representantes de qualquer um dos colégios profissionais ou das assembleias regionais, aprovada por maioria qualificada de dois terços dos seus membros.
 
 2 - A assembleia de representantes deve ser convocada com um mínimo de oito dias de antecedência.
 
-3 - As assembleias de representantes referidas na alínea e) do n.º 1 devem ser convocadas nos 30 dias subsequentes à receção do pedido de convocação, o qual deve vir acompanhado dos pontos da ordem de trabalhos pretendidos e das propostas a submeter à apreciação da assembleia.
+3 - As assembleias de representantes referidas na alínea f) do n.º 1 devem ser convocadas nos 30 dias subsequentes à receção do pedido de convocação, o qual deve vir acompanhado dos pontos da ordem de trabalhos pretendidos e das propostas a submeter à apreciação da assembleia.
 
 4 - O facto de a assembleia de representantes ter sido convocada nos termos dos números anteriores não impede a inclusão na convocatória de outros pontos na ordem de trabalhos, por deliberação da mesa ou a requerimento do bastonário ou do conselho geral.
 
@@ -39,3 +41,5 @@ b) Mais de metade dos seus membros, no caso de deliberação sobre proposta de a
 12 - A presença nas reuniões da assembleia de representantes é obrigatória, podendo a ausência ser justificada perante o conselho superior nos 10 dias seguintes à realização da reunião.
 
 13 - A assembleia de representantes reúne preferencialmente na sede da Ordem, podendo reunir noutra localidade por decisão do bastonário.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

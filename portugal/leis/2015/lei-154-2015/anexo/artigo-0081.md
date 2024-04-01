@@ -1,9 +1,11 @@
 ###### Artigo 81.º — Efeitos e regulamento do referendo
 
-1 - Os resultados dos referendos só podem ser considerados como vinculativos se neles votarem, pelo menos, 40 % dos associados efetivos.
+1 - O referendo interno é vinculativo se o número de votantes for superior a metade dos associados efetivos inscritos nos cadernos eleitorais, ou se obtiver mais de 66 % dos votos e a participação for superior a 40 %.
 
-2 - Se mais de metade dos votos validamente expressos forem em sentido positivo, considera-se aprovada a questão sujeita a referendo.
+2 - (Revogado.)
 
-3 - Quando se trate de referendos relativos à dissolução da Ordem, a aprovação carece do voto validamente expresso de mais de metade dos associados efetivos.
+3 - (Revogado.)
 
 4 - Compete à assembleia geral aprovar o regulamento do referendo, sob proposta do conselho geral.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

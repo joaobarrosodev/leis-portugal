@@ -1,6 +1,6 @@
 ###### Artigo 69.º — Regras comuns
 
-1 - As listas candidatas a órgãos colegiais devem conter tantos membros quanto o número máximo de candidatos elegíveis, acrescido de metade de suplentes, arredondado para a unidade imediatamente superior.
+1 - As listas candidatas a órgãos colegiais devem conter tantos membros quanto o número máximo de candidatos elegíveis.
 
 2 - No mesmo período eleitoral, os candidatos apenas podem apresentar candidatura a um máximo de dois órgãos diferentes.
 
@@ -12,4 +12,6 @@
 
 6 - As assembleias distritais são presididas pelo delegado da respetiva delegação distrital ou por quem este indique de entre os associados ali inscritos.
 
-7 - As listas para bastonário, mesa da assembleia geral e conselho geral são apresentadas em conjunto e individualizam os respetivos cargos.
+7 - As listas para bastonário, mesa da assembleia geral, conselho geral, conselho de supervisão, mesas das assembleias regionais e conselhos regionais são apresentadas em conjunto e individualizam os respetivos cargos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

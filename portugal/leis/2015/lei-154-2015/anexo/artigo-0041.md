@@ -6,8 +6,10 @@ a) Até ao dia 15 de outubro, para aprovação do plano de atividades e de propo
 
 b) Até ao dia 31 de março, para emitir parecer sobre o respetivo relatório de atividades e contas do ano anterior;
 
-c) Por decisão ou deliberação do conselho profissional, do presidente do conselho profissional, do bastonário, do conselho geral ou por requerimento subscrito, pelo menos, por um terço dos representantes eleitos.
+c) Por decisão ou deliberação do conselho profissional, do presidente do conselho profissional, do bastonário, do conselho geral, do conselho de supervisão, ou por requerimento subscrito, pelo menos, por um terço dos representantes eleitos.
 
 2 - Aplica-se às assembleias de representantes dos colégios profissionais o disposto quanto à organização e funcionamento da assembleia representativa, com as necessárias adaptações.
 
 3 - As reuniões da assembleia de representantes dos colégios profissionais têm lugar, preferencialmente, na sede da Ordem.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

@@ -16,7 +16,7 @@ f) Assessor, administrador, trabalhador com vínculo de emprego público ou cont
 
 g) Notário ou conservador de registos e os trabalhadores ou contratados do respetivo serviço;
 
-h) Gestor público;
+h) Gestor público ou titular de cargo dirigente na função pública;
 
 i) Trabalhador com vínculo de emprego público ou contratado de quaisquer serviços ou entidades que possuam natureza pública ou prossigam finalidades de interesse público, de natureza central, regional ou local;
 
@@ -24,7 +24,7 @@ j) Membro de órgão de administração, executivo ou diretor com poderes de rep
 
 k) Membro das Forças Armadas ou militarizadas;
 
-l) Revisor oficial de contas ou técnico oficial de contas e trabalhadores ou contratados do respetivo serviço;
+l) Revisor oficial de contas ou contabilista certificado e trabalhadores ou contratados do respetivo serviço;
 
 m) Administrador judicial ou liquidatário judicial ou pessoa que exerça idênticas funções;
 
@@ -45,3 +45,5 @@ e) Dos que estejam contratados em regime de prestação de serviços.
 3 - É permitido o exercício da atividade de solicitadoria às pessoas indicadas nas alíneas i) e j) do n.º 1, quando esta seja prestada em regime de subordinação e em exclusividade, ao serviço de quaisquer das entidades previstas nas referidas alíneas.
 
 4 - É ainda permitido o exercício da atividade de solicitadoria às pessoas indicadas nas alíneas i) e j) do n.º 1 quando providas em cargos de entidades ou estruturas com caráter temporário, sem prejuízo do disposto no estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

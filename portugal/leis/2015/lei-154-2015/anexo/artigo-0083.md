@@ -22,8 +22,10 @@ d) Os associados que efetuem o pagamento através de débito direto em conta.
 
 5 - O associado cuja inscrição seja cancelada não tem direito à restituição das quotas liquidadas até à data em que é notificado do cancelamento.
 
-6 - A cobrança das quotas e demais receitas da Ordem é objeto de regulamento a ser aprovado pela assembleia geral.
+6 - A cobrança das quotas e demais receitas da Ordem é objeto de regulamento a ser aprovado pela assembleia geral, com exceção das taxas devidas para efeitos de inscrição na Ordem por parte dos estagiários, nos termos da alínea c) do n.º 1 do artigo 34.º-B.
 
 7 - Os associados correspondentes pagam quotas com o valor correspondente a dois duodécimos das quotas previstas anualmente, salvo dispensa deliberada pelo conselho geral.
 
 8 - O não pagamento das quotas, por prazo superior a 12 meses, deve ser comunicado ao órgão disciplinar competente, para efeitos de instauração de processo disciplinar.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

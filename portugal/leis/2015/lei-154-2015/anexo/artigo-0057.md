@@ -1,10 +1,10 @@
 ###### Artigo 57.º — Designação, exercício do cargo e competências
 
-1 - O provedor é designado por proposta fundamentada do conselho geral e aprovada em assembleia geral, para um mandato coincidente com o previsto para o conselho geral.
+1 - O provedor dos destinatários dos serviços é designado pelo bastonário, sob proposta do conselho de supervisão, de entre personalidades independentes e não inscritas na Ordem, com a missão de defender os interesses dos destinatários dos serviços prestados pelos solicitadores e pelos agentes de execução.
 
-2 - Se o provedor for associado da Ordem, tem de suspender a sua inscrição durante o mandato.
+2 - (Revogado.)
 
-3 - O provedor não pode ser destituído, salvo em caso de ocorrência de falta grave no exercício das suas funções, por deliberação do conselho geral.
+3 - O provedor dos destinatários dos serviços não pode ser destituído, salvo em consequência de decisão do conselho de supervisão, por falta grave e depois de ouvido o conselho geral.
 
 4 - Compete ao provedor:
 
@@ -15,3 +15,7 @@ b) Mediar conflitos entre os destinatários dos serviços prestados pelos associ
 c) Fazer recomendações aos associados e aos órgãos da Ordem, tendo em vista a resolução das queixas referidas nas alíneas anteriores ou o aperfeiçoamento do desempenho da associação;
 
 d) Apresentar um relatório anual ao bastonário e à assembleia geral.
+
+5 - A forma de funcionamento, a duração do mandato e os meios do provedor são determinados em regulamento aprovado em assembleia geral.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

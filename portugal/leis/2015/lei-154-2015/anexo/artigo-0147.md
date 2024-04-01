@@ -8,7 +8,7 @@ b) Tenha sido suspenso por período superior a seis meses, interdito definitivam
 
 c) Tenha requerido a suspensão ou o cancelamento das funções no colégio profissional.
 
-2 - Procede-se à liquidação das contas-cliente das sociedades quando estas tenham sido dissolvidas por qualquer razão.
+2 - Revogado.
 
 3 - A liquidação consiste no apuramento dos valores devidos aos clientes ou terceiros que a eles tenham direito, através de informações destes e do cotejo dos documentos existentes, respeitando os princípios do contraditório.
 
@@ -21,3 +21,5 @@ c) Tenha requerido a suspensão ou o cancelamento das funções no colégio prof
 7 - Se após a liquidação se averiguar que há valores em falta, são retiradas certidões para efeitos disciplinares e penais e efetuados os pagamentos a quem tenha direito, mediante rateio proporcional ao valor dos créditos.
 
 8 - O custo da liquidação incumbe ao associado que lhe deu causa.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

@@ -6,7 +6,7 @@
 
 3 - Sem prejuízo do disposto no n.º 2 do artigo 3.º da Lei n.º 9/2009, de 4 de março, alterada pelas Leis n.os 41/2012, de 28 de agosto, e 25/2014, de 2 de maio, os profissionais referidos nos números anteriores ficam sujeitos, no que se refere ao exercício da profissão em território nacional:
 
-a) Às regras sobre publicidade e angariação de clientela;
+a) Revogada.
 
 b) Às incompatibilidades, impedimentos e normas sobre conflito de interesses e suspeições;
 
@@ -21,3 +21,5 @@ f) À obrigação de indicar um domicílio, próprio ou de outro profissional, e
 g) Às regras referidas nos artigos 149.º a 154.º
 
 4 - Os profissionais referidos nos números anteriores são equiparados a solicitadores para todos os efeitos legais, exceto quando o contrário resulte das disposições em causa.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

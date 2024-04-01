@@ -6,9 +6,9 @@
 
 3 - Sem prejuízo do disposto no n.º 5, considera-se inidóneo para o exercício da atividade profissional quem, nomeadamente, tenha sido:
 
-a) Condenado, por decisão nacional ou estrangeira transitada em julgado, pela prática de crime desonroso para o exercício da profissão;
+a) Condenado, por decisão nacional, de Estado-Membro ou estrangeira transitada em julgado, pela prática de crime desonroso para o exercício da profissão;
 
-b) Declarado, há menos de 15 anos, por decisão nacional ou estrangeira transitada em julgado, insolvente ou responsável por insolvência de empresa por si dominada ou de cujos órgãos de administração ou fiscalização tenha sido membro;
+b) Declarado, há menos de 10 anos, por decisão nacional, de Estado-Membro ou estrangeira transitada em julgado, insolvente ou responsável por insolvência de empresa por si dominada ou de cujos órgãos de administração ou fiscalização tenha sido membro;
 
 c) Sujeito a pena disciplinar superior a pena de multa no exercício das funções de trabalhador em funções públicas ou equiparado, advogado ou associado de diferente colégio profissional ou associação pública profissional.
 
@@ -23,5 +23,7 @@ c) Sujeito a pena disciplinar superior a pena de multa no exercício das funçõ
 8 - Sempre que o órgão competente considere existir uma situação de inidoneidade para o exercício da atividade profissional, deve justificar de forma fundamentada as razões de facto e de direito em que baseia o seu juízo de inidoneidade, comunicando a sua decisão ao conselho geral, para efeitos de atualização do registo da lista de associados.
 
 9 - Da deliberação final cabe recurso, nos termos previstos para as decisões em matéria disciplinar.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01
 
 > Alterado pelo/a Artigo 9.º do/a [Lei n.º 79/2021 - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/lei/79-2021-174824631), em vigor a partir de 2021-12-24

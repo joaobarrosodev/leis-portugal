@@ -68,7 +68,7 @@
 
 [Artigo 19.º — Bastonário](anexo/artigo-0019.md)
 
-[Artigo 20.º — Competências](anexo/artigo-0020.md)
+[Artigo 20.º — Competências e obrigações](anexo/artigo-0020.md)
 
 [Artigo 21.º — Competências dos vice-presidentes](anexo/artigo-0021.md)
 
@@ -106,13 +106,25 @@
 
 [Artigo 34.º — Funcionamento](anexo/artigo-0034.md)
 
-##### Subsecção VI — Conselho fiscal
+##### Subsecção VI — Conselho de supervisão
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01
+
+[Artigo 34.º-A — Composição](anexo/artigo-0034-a.md)
+
+[Artigo 34.º-B — Competência do conselho de supervisão](anexo/artigo-0034-b.md)
+
+##### Subsecção VII — Conselho fiscal
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01
 
 [Artigo 35.º — Composição](anexo/artigo-0035.md)
 
 [Artigo 36.º — Competências](anexo/artigo-0036.md)
 
-##### Subsecção VII — Congresso
+##### Subsecção VIII — Congresso
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01
 
 [Artigo 37.º — Composição](anexo/artigo-0037.md)
 
@@ -120,7 +132,9 @@
 
 [Artigo 39.º — Competências](anexo/artigo-0039.md)
 
-##### Subsecção VIII — Assembleias de representantes dos colégios profissionais
+##### Subsecção IX — Assembleia de representantes dos colégios profissionais
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01
 
 [Artigo 40.º — Composição](anexo/artigo-0040.md)
 
@@ -128,7 +142,9 @@
 
 [Artigo 42.º — Competência](anexo/artigo-0042.md)
 
-##### Subsecção IX — Conselhos profissionais
+##### Subsecção X — Conselhos profissionais
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01
 
 [Artigo 43.º — Composição](anexo/artigo-0043.md)
 
@@ -172,7 +188,9 @@
 
 [Artigo 56.º — Composição e competências](anexo/artigo-0056.md)
 
-#### Secção V — Provedor
+#### Secção V — Provedor dos destinatários dos serviços
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01
 
 [Artigo 57.º — Designação, exercício do cargo e competências](anexo/artigo-0057.md)
 
@@ -212,13 +230,13 @@
 
 [Artigo 72.º — Eleições intercalares e antecipadas](anexo/artigo-0072.md)
 
-[Artigo 73.º — Exercício do cargo](anexo/artigo-0073.md)
+[Artigo 73.º — Remuneração dos órgãos sociais](anexo/artigo-0073.md)
 
 [Artigo 74.º — Escusa e renúncia do exercício do mandato](anexo/artigo-0074.md)
 
-[Artigo 75.º — Substituição por impedimento ou renúncia do bastonário](anexo/artigo-0075.md)
+[Artigo 75.º — Substituição do bastonário](anexo/artigo-0075.md)
 
-[Artigo 76.º — Substituição por impedimento ou renúncia dos restantes órgãos](anexo/artigo-0076.md)
+[Artigo 76.º — Substituição dos membros dos restantes órgãos](anexo/artigo-0076.md)
 
 [Artigo 77.º — Substituição por impedimento temporário](anexo/artigo-0077.md)
 
@@ -266,7 +284,7 @@
 
 [Artigo 95.º — Sociedades de profissionais](anexo/artigo-0095.md)
 
-[Artigo 96.º](anexo/artigo-0096.md)
+[Artigo 96.º — Organizações associativas de profissionais de outros Estados-Membros da União Europeia e do Espaço Económico Europeu](anexo/artigo-0096.md)
 
 [Artigo 97.º — Domicílio profissional](anexo/artigo-0097.md)
 
@@ -356,6 +374,8 @@
 
 [Artigo 132.º — Organização](anexo/artigo-0132.md)
 
+[Artigo 132.º-A — Taxas aplicáveis ao estágio](anexo/artigo-0132-a.md)
+
 [Artigo 133.º — Direitos e deveres dos patronos](anexo/artigo-0133.md)
 
 [Artigo 134.º — Direitos e deveres do estagiário](anexo/artigo-0134.md)
@@ -366,7 +386,7 @@
 
 #### Secção I — Exercício da atividade de solicitador
 
-[Artigo 136.º — Exclusividade do exercício da solicitadoria](anexo/artigo-0136.md)
+[Artigo 136.º — Atos da profissão de solicitador](anexo/artigo-0136.md)
 
 [Artigo 137.º — Requisitos de inscrição de nacionais de outros Estados](anexo/artigo-0137.md)
 
@@ -554,6 +574,8 @@
 
 #### Secção I — Sociedades de solicitadores
 
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01
+
 [Artigo 212.º — Sócios](anexo/artigo-0212.md)
 
 [Artigo 213.º — Associados](anexo/artigo-0213.md)
@@ -572,6 +594,8 @@
 
 #### Secção II — Sociedades de agentes de execução
 
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01
+
 [Artigo 220.º — Regime aplicável](anexo/artigo-0220.md)
 
 [Artigo 221.º — Objeto, capital social, direitos de voto e administração](anexo/artigo-0221.md)
@@ -581,6 +605,8 @@
 #### Secção III — Sociedades de solicitadores e agentes de execução
 
 [Artigo 223.º — Regime aplicável](anexo/artigo-0223.md)
+
+[Artigo 223.º-A — Sociedades profissionais e sociedades multidisciplinares](anexo/artigo-0223-a.md)
 
 ## Título III — Disposições complementares e finais
 

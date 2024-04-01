@@ -1,22 +1,28 @@
 ###### Artigo 105.º — Requisitos de inscrição na Ordem
 
-1 - São requisitos para a inscrição de profissionais na Ordem, além da aprovação no estágio e respetivo exame final:
+1 - A atribuição do título profissional de solicitador e de agente de execução, o seu uso e o exercício dos atos expressamente reservados pela lei aos solicitadores e agentes de execução, nos termos do artigo 30.º da Lei n.º 2/2013, de 10 de janeiro, dependem de inscrição na Ordem.
 
-a) A titularidade do grau de licenciatura em solicitadoria ou em direito ou de um grau académico superior estrangeiro no domínio da solicitadoria ou do direito a que tenha sido conferida equivalência a um daqueles graus;
+2 - São requisitos para a inscrição de profissionais na Ordem a conclusão do estágio nos termos do n.º 11 do artigo 156.º e do n.º 14 do artigo 163.º
 
-b) Não se encontrar em nenhuma situação de incompatibilidade para o exercício da profissão;
+3 - Além do referido no número anterior, são ainda requisitos para a inscrição de profissionais na Ordem:
 
-c) Não se encontrar judicialmente interdito do exercício da atividade profissional nem, sendo pessoa singular, judicialmente interdito ou declarado inabilitado;
+a) A titularidade do grau de licenciatura em solicitadoria ou em direito;
 
-d) Não ser considerado inidóneo para o exercício da atividade profissional, nos termos do artigo seguinte.
+b) A titularidade de um grau académico superior estrangeiro em solicitadoria ou em direito a que tenha sido conferida equivalência ao grau a que se refere a alínea anterior ou que tenha sido reconhecido com o nível deste;
 
-2 - A inscrição no colégio profissional de solicitadores, por parte de profissionais cujas qualificações tenham sido obtidas em Portugal pressupõe ainda:
+c) Não se encontrar em nenhuma situação de incompatibilidade para o exercício da profissão;
+
+d) Não se encontrar judicialmente interdito do exercício da atividade profissional nem, sendo pessoa singular, judicialmente interdito ou declarado inabilitado;
+
+e) Não ser considerado inidóneo para o exercício da atividade profissional, nos termos do artigo seguinte.
+
+4 - A inscrição no colégio profissional de solicitadores, por parte de profissionais cujas qualificações tenham sido obtidas em Portugal pressupõe ainda:
 
 a) Informação favorável de estágio prestada pelo patrono ou pelos centros de estágio;
 
 b) Apresentação de requerimento de inscrição no colégio até cinco anos após a conclusão do estágio com aproveitamento.
 
-3 - São, ainda, requisitos de inscrição no colégio dos agentes de execução:
+5 - São, ainda, requisitos de inscrição no colégio dos agentes de execução:
 
 a) Ter nacionalidade portuguesa;
 
@@ -28,6 +34,8 @@ d) Requerer a inscrição no colégio até três anos após a conclusão do est�
 
 e) Tendo sido agente de execução há mais de três anos, submeter-se ao exame previsto no n.º 3 do artigo 115.º e obter parecer favorável da CAAJ.
 
-4 - A inscrição de profissionais provenientes da União Europeia ou do Espaço Económico Europeu no colégio dos solicitadores efetua-se nos termos da Lei n.º 9/2009, de 4 de março, alterada pelas Leis n.os 41/2012, de 28 de agosto, e 25/2014, de 2 de maio.
+6 - A inscrição de profissionais provenientes da União Europeia e do Espaço Económico Europeu no colégio dos solicitadores efetua-se nos termos da Lei n.º 9/2009, de 4 de março.
 
-5 - A inscrição das sociedades profissionais de solicitadores, e das organizações associativas de solicitadores referidas no artigo 96.º segue os termos prescritos no regime jurídico da constituição e funcionamento das sociedades de profissionais que estejam sujeitas a associações públicas profissionais.
+7 - Em casos excecionais, por despacho do membro do Governo responsável pela área da justiça, podem ser atribuídos de forma transitória os títulos profissionais de solicitador e de agente de execução, a solicitadores e agentes de execução cuja formação tenha sido obtida num Estado terceiro, desde que reconhecida por um Estado-Membro da União Europeia, ouvida a Ordem.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

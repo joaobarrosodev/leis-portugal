@@ -4,4 +4,6 @@
 
 2 - Quando se conclua que a participação é infundada, dela se dá conhecimento ao associado visado e, a requerimento deste, são emitidas as certidões que o mesmo entenda necessárias para a tutela dos seus direitos e interesses legítimos.
 
-3 - O processo disciplinar contra o bastonário ou contra qualquer membro do conselho superior em efetividade de funções só pode ser instaurado por deliberação do conselho superior tomada por maioria de dois terços dos membros presentes.
+3 - O processo disciplinar contra o bastonário ou contra qualquer membro do conselho superior ou do conselho de supervisão em efetividade de funções só pode ser instaurado por deliberação do conselho superior tomada por maioria de dois terços dos membros presentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

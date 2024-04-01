@@ -4,7 +4,7 @@
 
 2 - Compete à assembleia geral:
 
-a) Eleger o bastonário, a mesa da assembleia geral, o conselho superior, o conselho geral e a assembleia de representantes;
+a) Eleger o bastonário, a mesa da assembleia geral, o conselho superior, o conselho geral, os membros eletivos do conselho de supervisão e a assembleia de representantes;
 
 b) Destituir os órgãos que lhe compete eleger, determinando a convocação de eleições;
 
@@ -20,22 +20,24 @@ g) Aprovar o código deontológico;
 
 h) Aprovar os regulamentos eleitorais;
 
-i) Fixar o valor das taxas e quotas, tendo em consideração os limites máximos previstos no presente Estatuto;
+i) Fixar o valor das taxas e quotas, tendo em consideração os limites máximos previstos no presente Estatuto, sem prejuízo do disposto na alínea c) do n.º 1 do artigo 34.º-B;
 
-j) Deliberar sobre a criação de especializações e outorgar os respetivos títulos;
+j) Decidir sobre a criação, composição, competências e modo de funcionamento dos colégios de especialidade;
 
-k) Designar o provedor e o revisor oficial de contas;
+k) Designar o revisor oficial de contas;
 
 l) Atribuir a qualidade de associado honorário da Ordem.
 
 3 - Salvo disposição em contrário, compete ainda à assembleia geral aprovar os regulamentos da Ordem, sob proposta do conselho geral, nos termos e com as exceções seguintes:
 
-a) As propostas de regulamento disciplinar são apresentadas pelo conselho superior, sendo obrigatoriamente ouvidos o conselho geral, os presidentes dos conselhos profissionais e a CAAJ, cujo parecer é vinculativo quanto às normas que respeitem a agentes de execução;
+a) As propostas de regulamento disciplinar são apresentadas pelo conselho superior, sendo ouvidos o conselho geral, o conselho de supervisão, os presidentes dos conselhos profissionais e a CAAJ, cujo parecer é vinculativo quanto às normas que respeitem a agentes de execução;
 
-b) Nas propostas de regulamento que digam respeito a matéria financeira e de gestão interna da Ordem são ouvidos o conselho superior e o conselho fiscal;
+b) Nas propostas de regulamento que digam respeito a matéria financeira e de gestão interna da Ordem são ouvidos o conselho superior, o conselho de supervisão e o conselho fiscal;
 
 c) Nas propostas de regulamento que digam respeito a matérias que afetem exclusivamente determinada atividade profissional, é sempre ouvido o conselho profissional respetivo, podendo este submeter as propostas a apreciação da assembleia de representantes do colégio, sendo igualmente ouvida a CAAJ quando digam respeito a agentes de execução;
 
 d) A assembleia geral pode delegar nas assembleias de representantes dos colégios profissionais a aprovação de regulamentos que afetem exclusivamente determinada atividade profissional, devendo a delegação de competências definir o objeto, o sentido, a extensão, os limites e a duração da delegação.
 
 4 - As competências previstas nas alíneas f) a l) do n.º 2 e no n.º 3 podem ser delegadas na assembleia de representantes, no todo ou em parte.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

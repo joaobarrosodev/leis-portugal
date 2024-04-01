@@ -29,3 +29,5 @@ l) Nomear representantes para, junto das regiões ou das delegações distritais
 m) Submeter o plano de atividades e de proposta de orçamento a integrar o plano de atividades e o orçamento da Ordem para o ano seguinte, bem como os relatórios de atividades e contas, à aprovação da assembleia de representantes do colégio profissional respetivo;
 
 n) Apresentar ao conselho geral, até ao dia 15 de outubro de cada ano, proposta de plano de atividades e de orçamento a serem consideradas no plano de atividades e no orçamento da Ordem para o ano seguinte.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327)

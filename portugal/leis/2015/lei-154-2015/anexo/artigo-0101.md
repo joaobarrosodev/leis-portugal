@@ -8,13 +8,15 @@ a) Os documentos existentes no acervo documental de solicitadores, cuja manuten�
 
 b) No que se refere a agentes de execução, os títulos executivos cujo original não esteja em arquivo público, os títulos de transmissão de bens e os documentos de citação ou notificação avulsa subscritos pelos citandos, notificandos ou por terceiros.
 
+c) Os processos que se encontrem findos na CAAJ, relativos a agentes de execução, e remetidos por esta à Ordem, para efeitos de arquivo.
+
 3 - Compete à assembleia geral regulamentar a organização e transmissão do arquivo, dos associados e da Ordem, definindo:
 
 a) Os documentos que devem ser mantidos em suporte físico e simultaneamente em suporte digital e os que podem constar exclusivamente de suporte digital;
 
 b) O prazo mínimo de arquivo dos suportes físicos;
 
-c) A forma de transmissão do arquivo a favor de solicitadores, agentes de execução ou das respetivas sociedades;
+c) A forma de transmissão do arquivo a favor de solicitadores ou agentes de execução;
 
 d) A forma e as garantias necessárias à eventual contratação de entidades que assegurem a manutenção destes arquivos;
 
@@ -29,3 +31,5 @@ b) Avaliação da massa documental e arquivo dos documentos;
 c) Emissão de certidões e cópias de documentos arquivados em suporte físico ou digital.
 
 5 - Decorridos os prazos obrigatórios de manutenção de arquivos regulados no presente artigo, a Ordem deve promover a destruição dos documentos cujo arquivamento se revele inútil, sem prejuízo da eventual entrega em depósito ou arquivo da responsabilidade do Estado.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

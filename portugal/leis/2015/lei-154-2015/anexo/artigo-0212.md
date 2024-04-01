@@ -15,3 +15,5 @@ b) Organizações associativas de profissionais equiparados a solicitadores cons
 a) Quanto a nacionais de Estados membros da União Europeia, pelo n.º 4 do artigo 1.º da Lei n.º 9/2009, de 4 de março, alterada pelas Leis n.os 41/2012, de 28 de agosto, e 25/2014, de 2 de maio;
 
 b) Quanto a nacionais de países terceiros cujas qualificações tenham sido obtidas fora de Portugal, pelo regime de idade vigente.
+
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01

@@ -6,7 +6,7 @@
 
 a) Exercer funções para pessoa diversa da entidade com a qual tenha vínculo, nos casos previstos na alínea c) do n.º 2 do artigo anterior;
 
-b) Exercer a sua atividade profissional para entidades às quais preste, ou tenha prestado, nos últimos três anos, serviços de juiz de paz, administrador judicial, mediador, leiloeiro, revisor oficial de contas ou técnico oficial de contas;
+b) Exercer a sua atividade profissional para entidades às quais preste, ou tenha prestado, nos últimos três anos, serviços de juiz de paz, administrador judicial, mediador, leiloeiro, revisor oficial de contas ou contabilista certificado;
 
 c) Praticar atos profissionais e mover qualquer influência junto de entidades, públicas ou privadas, onde desempenhe ou tenha desempenhado funções cujo exercício possa suscitar, em concreto, uma incompatibilidade, se aqueles atos ou influências entrarem em conflito com as regras deontológicas contidas no presente Estatuto.
 
@@ -17,3 +17,5 @@ c) Praticar atos profissionais e mover qualquer influência junto de entidades, 
 5 - Os associados a exercer funções de vereador sem tempo atribuído estão impedidos, em qualquer foro, de patrocinar, diretamente ou por intermédio de sociedade de que sejam sócios, ações contra a respetiva autarquia, bem como de intervir em qualquer atividade do executivo a que pertençam sobre assuntos em que tenham interesse profissional diretamente ou por intermédio de sociedade de advogados a que pertençam.
 
 6 - Havendo dúvida sobre a existência de qualquer impedimento, que não haja sido logo assumido pelo associado, compete ao respetivo colégio decidir.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327), em vigor a partir de 2024-04-01
