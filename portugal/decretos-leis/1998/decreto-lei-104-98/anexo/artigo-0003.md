@@ -6,51 +6,59 @@
 
 3 - São atribuições da Ordem:
 
-a) Zelar pela função social, dignidade e prestígio da profissão de enfermeiro, promovendo a valorização profissional e científica dos seus membros;
+a) Defender os interesses gerais dos destinatários dos serviços;
 
-b) Assegurar o cumprimento das regras de deontologia profissional;
+b) Representar e defender os interesses gerais da profissão, sem prejuízo do disposto no n.º 5;
 
-c) Contribuir, através da elaboração de estudos e formulação de propostas, para a definição da política da saúde;
+c) Zelar pela função social, dignidade e prestígio da profissão de enfermeiro, promovendo a valorização profissional e científica dos seus membros;
 
-d) Regular o acesso e o exercício da profissão;
+d) Assegurar o cumprimento das regras de deontologia profissional;
 
-e) Definir o nível de qualificação profissional e regular o exercício profissional;
+e) Contribuir, através da elaboração de estudos e formulação de propostas, para a definição da política da saúde;
 
-f) Acreditar e creditar ações de formação contínua;
+f) Regular o acesso à profissão pelo reconhecimento de qualificações profissionais e o exercício da profissão em matéria disciplinar e deontológica;
 
-g) Regulamentar as condições de inscrição na Ordem e do reingresso ao exercício da profissão, nos termos legalmente aplicáveis;
+g) Definir o nível de qualificação profissional e regular o exercício profissional;
 
-h) Verificar a satisfação das condições de inscrição a que se referem os artigos 6.º e 7.º;
+h) Acreditar e creditar ações de formação contínua;
 
-i) Atribuir o título profissional de enfermeiro e de enfermeiro especialista com emissão da inerente cédula profissional;
+i) Regulamentar as condições de inscrição na Ordem e do reingresso ao exercício da profissão, nos termos legalmente aplicáveis;
 
-j) Efetuar e manter atualizado o registo de todos os enfermeiros;
+j) Verificar a satisfação das condições de inscrição a que se referem os artigos 6.º e 7.º;
 
-k) Proteger o título e a profissão de enfermeiro, promovendo procedimento legal contra quem o use ou exerça a profissão ilegalmente;
+k) Atribuir o título profissional de enfermeiro e de enfermeiro especialista com emissão da inerente cédula profissional;
 
-l) Exercer jurisdição disciplinar sobre os enfermeiros;
+l) Elaborar e atualizar o registo dos seus membros, que sem prejuízo do Regulamento Geral sobre a Proteção de Dados (RGPD), aprovado pelo Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, deve ser público;
 
-m) Participar na elaboração da legislação que diga respeito à profissão de enfermeiro;
+m) Proteger o título e a profissão de enfermeiro, promovendo procedimento legal contra quem o use ou exerça a profissão ilegalmente;
 
-n) Promover a solidariedade entre os seus membros;
+n) Exercer jurisdição disciplinar sobre os enfermeiros, realizando as necessárias ações de fiscalização sobre a sua atuação;
 
-o) Fomentar o desenvolvimento da formação e da investigação em enfermagem e pronunciar-se sobre os modelos de formação e a estrutura geral dos cursos de enfermagem;
+o) Participar na elaboração da legislação que diga respeito à profissão de enfermeiro;
 
-p) Prestar a colaboração científica e técnica solicitada por qualquer entidade nacional ou estrangeira, pública ou privada, quando exista interesse público;
+p) Promover a solidariedade entre os seus membros;
 
-q) Promover o intercâmbio de ideias, experiências e conhecimentos científicos entre os seus membros e entidades congéneres, nacionais ou estrangeiros, que se dediquem às áreas da saúde e da enfermagem;
+q) Fomentar o desenvolvimento da formação e da investigação em enfermagem e pronunciar-se sobre os modelos de formação e a estrutura geral dos cursos de enfermagem;
 
-r) Colaborar com as organizações de classe que representam os enfermeiros em matérias de interesse comum, por iniciativa própria ou por iniciativa daquelas organizações;
+r) Prestar a colaboração científica e técnica solicitada por qualquer entidade nacional ou estrangeira, pública ou privada, quando exista interesse público;
 
-s) Participar nos processos oficiais de acreditação e na avaliação dos cursos que dão acesso à profissão de enfermeiro;
+s) Promover o intercâmbio de ideias, experiências e conhecimentos científicos entre os seus membros e entidades congéneres, nacionais ou estrangeiros, que se dediquem às áreas da saúde e da enfermagem;
 
-t) Reconhecer as qualificações profissionais obtidas fora de Portugal, nos termos da lei, do direito da União Europeia ou de convenção internacional;
+t) Colaborar com as organizações de classe que representam os enfermeiros em matérias de interesse comum, por iniciativa própria ou por iniciativa daquelas organizações;
 
-u) Quaisquer outras que lhe sejam cometidas por lei.
+u) Participar nos processos oficiais de acreditação e na avaliação dos cursos que dão acesso à profissão de enfermeiro;
+
+v) Reconhecer as qualificações profissionais obtidas fora de Portugal, nos termos da lei, do direito da União Europeia ou de convenção internacional, cujos processos, sem prejuízo do RGPD, devem ser públicos;
+
+w) Garantir que o exercício da profissão observa o princípio da livre concorrência, bem como as regras de defesa da concorrência e de proteção contra a concorrência desleal;
+
+x) Quaisquer outras que lhe sejam cometidas por lei.
 
 4 - Incumbe ainda à Ordem representar os enfermeiros junto dos órgãos de soberania e colaborar com o Estado e demais entidades públicas sempre que estejam em causa matérias relacionadas com a prossecução das atribuições da Ordem, designadamente nas ações tendentes ao acesso dos cidadãos aos cuidados de saúde e aos cuidados de enfermagem.
 
 5 - A Ordem está impedida de exercer ou de participar em atividades de natureza sindical ou que se relacionem com a regulação das relações económicas ou profissionais dos seus membros.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 8/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/8-2024-837135328), em vigor a partir de 2024-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16
 

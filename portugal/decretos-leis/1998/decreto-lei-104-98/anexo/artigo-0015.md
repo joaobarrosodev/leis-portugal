@@ -1,17 +1,15 @@
-###### Artigo 15.º — Organizações associativas de profissionais de outros Estados membros
+###### Artigo 15.º — Organizações associativas de profissionais de outros Estados-Membros
 
-1 - As organizações associativas de profissionais equiparados a enfermeiros, constituídas noutro Estado membro da União Europeia ou do Espaço Económico Europeu, cujo capital com direito de voto caiba maioritariamente aos profissionais em causa e ou a outras organizações associativas, cujo capital e direitos de voto caiba maioritariamente àqueles profissionais, podem inscrever as respetivas representações permanentes em Portugal, constituídas nos termos da lei comercial, como membros da Ordem, sendo enquanto tal equiparadas a sociedades de enfermeiros para efeitos do presente Estatuto.
+1 - As representações permanentes em Portugal de sociedades de profissionais equiparados por lei a enfermeiros cujo capital com direito de voto caiba maioritariamente aos profissionais em causa e ou a outras organizações associativas cujo capital e direitos de voto caibam maioritariamente àqueles profissionais, constituídas noutro Estado-Membro da União Europeia ou do Espaço Económico Europeu, são equiparadas a sociedades de enfermeiros para efeitos do presente Estatuto.
 
 2 - Os requisitos de capital referidos no número anterior não são aplicáveis caso a organização associativa não disponha de capital social, aplicando-se, em seu lugar, o requisito de atribuição da maioria de direitos de voto aos profissionais ali referidos.
 
-3 - O juízo de equiparação a que se refere o n.º 1 é regido:
+3 - (Revogado.)
 
-a) Quanto a nacionais de Estado membro da União Europeia ou do Espaço Económico Europeu, pelo n.º 4 do artigo 1.º da Lei n.º 9/2009, de 4 de março, alterada pelas Leis n.os 41/2012, de 28 de agosto, e 25/2014, de 2 de maio;
+4 - (Revogado.)
 
-b) Quanto a nacionais de países terceiros cujas qualificações tenham sido obtidas fora de Portugal, pelo regime de reciprocidade internacionalmente vigente.
+5 - (Revogado.)
 
-4 - O regime jurídico de inscrição das organizações associativas de profissionais de outros Estados membros consta do diploma que estabelece o regime jurídico da constituição e funcionamento das sociedades de profissionais que estejam sujeitas a associações públicas profissionais.
-
-5 - Às organizações associativas de profissionais de outros Estados membros não é reconhecida capacidade eleitoral.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 8/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/8-2024-837135328), em vigor a partir de 2024-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

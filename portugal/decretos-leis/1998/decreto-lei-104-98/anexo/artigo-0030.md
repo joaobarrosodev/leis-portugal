@@ -1,4 +1,4 @@
-###### Artigo 30.º — Competência
+###### Artigo 30.º — Competências e obrigações do bastonário da Ordem
 
 1 - Compete ao bastonário:
 
@@ -16,7 +16,7 @@ f) Exercer as competências de direção da Ordem, em caso de reconhecida urgên
 
 g) Solicitar a qualquer órgão da Ordem a elaboração de pareceres relativos a matérias da sua competência;
 
-h) Assistir, querendo, às reuniões de todos os órgãos colegiais da Ordem, só tendo direito de voto nos órgãos a que preside;
+h) Assistir, querendo, às reuniões de todos os órgãos colegiais da Ordem, exceto as reuniões do conselho jurisdicional e do conselho de supervisão, só tendo direito de voto nos órgãos a que preside;
 
 i) Interpor recurso para o conselho jurisdicional das deliberações de todos os órgãos da Ordem que julgue contrárias às leis, aos regulamentos ou aos interesses da Ordem ou dos seus membros;
 
@@ -27,6 +27,10 @@ k) Presidir à comissão científica e ao conselho editorial das revistas da Ord
 l) Exercer as demais competências que a lei ou os regulamentos lhe conferem.
 
 2 - O bastonário pode delegar competências em qualquer um dos vice-presidentes do conselho diretivo.
+
+3 - O bastonário está sujeito ao cumprimento das obrigações declarativas previstas na Lei n.º 52/2019, de 31 de julho, que aprova o regime do exercício de funções por titulares de cargos políticos e altos cargos públicos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 8/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/8-2024-837135328), em vigor a partir de 2024-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16
 

@@ -1,6 +1,6 @@
 ###### Artigo 122.º — Informação na Internet
 
-Para além da informação prevista no artigo 23.º da Lei n.º 2/2013, de 10 de janeiro, no n.º 3 do artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho, e no n.º 4 do artigo 19.º da Diretiva 2000/31/CE, do Parlamento Europeu e do Conselho, de 8 de junho de 2000, relativa a certos aspetos legais dos serviços da sociedade de informação, em especial do comércio eletrónico, no mercado interno, a Ordem deve disponibilizar ao público em geral, através do seu sítio eletrónico na Internet, as seguintes informações:
+Para além da informação prevista no artigo 23.º da Lei n.º 2/2013, de 10 de janeiro, no n.º 3 do artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho, e no n.º 4 do artigo 19.º da Diretiva 2000/31/CE, do Parlamento Europeu e do Conselho, de 8 de junho de 2000, a Ordem deve disponibilizar ao público em geral, através do seu sítio eletrónico na Internet, as seguintes informações:
 
 a) Regime de acesso e exercício da profissão;
 
@@ -26,6 +26,8 @@ ii) A identificação da associação pública profissional no Estado membro de 
 
 iii) A situação de suspensão ou interdição temporária do exercício da atividade, se for caso disso;
 
-iv) A informação relativa às sociedades de profissionais ou outras formas de organização associativa de profissionais para que prestem serviços no Estado membro de origem, caso aqui prestem serviços nessa qualidade.
+iv) (Revogada.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 8/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/8-2024-837135328), em vigor a partir de 2024-04-01
 
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

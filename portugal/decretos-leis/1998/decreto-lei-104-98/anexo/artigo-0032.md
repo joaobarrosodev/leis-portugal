@@ -28,26 +28,30 @@ h) Elaborar os pareceres que lhe sejam solicitados pelo bastonário, sobre o exe
 
 6 - Compete, em exclusivo, ao conselho jurisdicional, em sessão plenária:
 
-a) Proceder à substituição do bastonário, em caso de impedimento permanente, a ratificar em assembleia geral da Ordem, na sessão ordinária seguinte;
+a) Proceder à substituição do bastonário, em caso de impedimento permanente, a ratificar em conselho nacional de enfermeiros, na sessão ordinária seguinte;
 
 b) Conferir, por proposta do conselho diretivo, o título de membro honorário da Ordem a enfermeiros que tenham exercido a profissão, pelo menos, durante 25 anos com assinalável mérito;
 
 c) Julgar os recursos interpostos;
 
-d) Definir os processos de reabilitação a estabelecer em regulamento para apresentação à assembleia geral, ouvido previamente o conselho de enfermagem;
+d) Definir os processos de reabilitação a estabelecer em regulamento para apresentação ao conselho nacional de enfermeiros, ouvido previamente o conselho de enfermagem;
 
 e) Deliberar sobre os pedidos de reabilitação dos membros da Ordem;
 
 f) Deliberar a abertura de procedimentos disciplinares, a sua instrução e a apreciação final relativamente a todos os membros efetivos dos órgãos da Ordem no exercício das suas funções, bem como em relação a bastonários e presidentes do conselho jurisdicional de mandatos anteriores;
 
-g) Elaborar propostas de alteração ao código deontológico, para apresentação à assembleia geral e posterior proposta de alteração ao presente Estatuto;
+g) Elaborar propostas de alteração ao código deontológico, para apresentação ao conselho nacional de enfermeiros e posterior proposta de alteração ao presente Estatuto;
 
-h) Elaborar e propor alterações ao regulamento disciplinar, para apresentação à assembleia geral;
+h) Elaborar e propor alterações ao regulamento disciplinar, para apresentação ao conselho nacional de enfermeiros;
 
 i) Emitir parecer sobre os regimentos dos órgãos da Ordem;
 
-j) Deliberar sobre os conflitos, positivos ou negativos, de competências dos órgãos;
+j) (Revogada.)
 
-k) Elaborar e aprovar o seu regimento.
+k) Elaborar e aprovar o seu regimento;
+
+l) Elaborar um relatório anual de atividades a submeter à apreciação do conselho de supervisão.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 8/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/8-2024-837135328), em vigor a partir de 2024-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

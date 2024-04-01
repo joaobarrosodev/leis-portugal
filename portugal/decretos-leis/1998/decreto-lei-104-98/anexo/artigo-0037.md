@@ -2,11 +2,11 @@
 
 Compete ao conselho de enfermagem:
 
-a) Definir os critérios e a matriz de validação, para efeitos da individualização das especialidades;
+a) (Revogado.)
 
-b) Elaborar o regulamento de reconhecimento de novas especialidades, a propor ao conselho diretivo;
+b) (Revogado.)
 
-c) Reconhecer especialidades em enfermagem, a propor ao conselho diretivo;
+c) (Revogado.)
 
 d) Elaborar o regulamento da certificação individual de competências, a propor ao conselho diretivo;
 
@@ -39,6 +39,8 @@ q) Definir os procedimentos de revalidação e de reabilitação, determinando a
 r) Organizar uma revista científica;
 
 s) Elaborar e aprovar o seu regimento.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 8/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/8-2024-837135328), em vigor a partir de 2024-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16
 

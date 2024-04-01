@@ -1,20 +1,24 @@
 ###### Artigo 20.º — Funcionamento
 
-1 - A assembleia geral reúne, obrigatoriamente, em sessão ordinária, até 31 de março de cada ano, para exercer as competências previstas, nomeadamente, nas alíneas a) e b) do artigo anterior.
+1 - O conselho nacional de enfermeiros reúne, obrigatoriamente, em sessão ordinária, até 31 de março de cada ano, para exercer as competências previstas, nomeadamente, nas alíneas a) e b) do n.º 1 do artigo anterior.
 
-2 - A assembleia geral reúne, obrigatoriamente, em sessão ordinária, até 30 de maio do 3.º ano do quadriénio, de preferência no dia internacional do enfermeiro, nomeadamente para exercer as competências previstas nas alíneas f), g), j), k) e l) do artigo anterior.
+2 - O conselho nacional de enfermeiros reúne, obrigatoriamente, em sessão ordinária, até 30 de maio do terceiro ano do quadriénio, de preferência no Dia Internacional do Enfermeiro, nomeadamente para exercer as competências previstas nas alíneas e), f), i), j) e k) do n.º 1 do artigo anterior.
 
-3 - A assembleia geral reúne em sessão extraordinária quando os superiores interesses da Ordem o aconselhem, por iniciativa:
+3 - O conselho nacional de enfermeiros reúne em sessão extraordinária quando os superiores interesses da Ordem o justifiquem, por iniciativa:
 
-a) Do presidente da mesa da assembleia geral;
+a) Do presidente da mesa do conselho nacional de enfermeiros;
 
 b) Do conselho diretivo;
 
 c) Do conselho fiscal;
 
-d) De 5 % dos membros efetivos da Ordem, com cédula válida e no pleno exercício dos seus direitos.
+d) De 20 membros efetivos do próprio órgão.
 
-4 - Na reunião da assembleia geral prevista no n.º 2 podem participar os membros honorários e correspondentes da Ordem, através dos seus representantes, sem direito a voto.
+4 - (Revogado.)
+
+5 - Cada elemento do conselho nacional de enfermeiros não pode subscrever mais do que três pedidos de reunião extraordinária do órgão em cada ano civil.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 8/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/8-2024-837135328), em vigor a partir de 2024-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16
 

@@ -12,19 +12,29 @@ d) Proprietário, sócio ou gerente de empresa proprietária de agência funerá
 
 e) Quaisquer outras que, por lei, sejam consideradas incompatíveis com o exercício da enfermagem.
 
-2 - É incompatível com a titularidade de membro dos órgãos da Ordem o exercício de:
+2 - É incompatível com a titularidade de membro dos órgãos da Ordem:
 
-a) Quaisquer funções dirigentes na Administração Pública;
+a) O exercício de funções dirigentes na Administração Pública;
 
-b) Cargos dirigentes em sindicatos ou associações de enfermagem;
+b) A titularidade de cargos em órgãos sociais de sindicatos ou associações de enfermagem;
 
-c) Qualquer outra função relativamente à qual se verifique manifesto conflito de interesses.
+c) A titularidade de cargos em órgãos sociais de associações patronais que interajam com a enfermagem;
+
+d) O exercício de quaisquer funções dirigentes superiores em estabelecimentos de ensino superior público e privado de enfermagem ou área equiparada;
+
+e) Qualquer outra função relativamente à qual se verifique manifesto conflito de interesses, a qual é avaliada pelo conselho de supervisão.
 
 3 - Constituem exceções ao disposto no número anterior, os cargos de gestão e direção de enfermagem e os cargos dirigentes em instituições de ensino superior.
 
 4 - Os membros da Ordem que fiquem em situação de incompatibilidade ou de impedimento, nos termos dos números anteriores, devem requerer a suspensão da sua inscrição no prazo máximo de 30 dias, a contar da data em que se verifique qualquer uma dessas situações.
 
 5 - Não sendo os factos comunicados à Ordem no prazo de 30 dias, pode o conselho jurisdicional regional propor a suspensão da inscrição.
+
+6 - O exercício de funções executivas, disciplinares, de fiscalização e de supervisão em órgãos da Ordem é incompatível entre si.
+
+7 - O exercício de cargo na Ordem é incompatível com o exercício de quaisquer funções dirigentes na função pública e com qualquer outra função com a qual se verifique um manifesto conflito de interesses, designadamente a titularidade de órgãos sociais em associações sindicais ou patronais do setor da saúde.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 8/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/8-2024-837135328), em vigor a partir de 2024-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16
 

@@ -42,9 +42,19 @@
 
 [Artigo 6.º — Exercício da profissão](anexo/artigo-0006.md)
 
+[Artigo 6.º-A — Responsabilidade e autonomia](anexo/artigo-0006-a.md)
+
+[Artigo 6.º-B — Qualificações e competências](anexo/artigo-0006-b.md)
+
+[Artigo 6.º-C — Definição da profissão de enfermagem](anexo/artigo-0006-c.md)
+
+[Artigo 6.º-D — Atos da profissão de enfermeiro](anexo/artigo-0006-d.md)
+
 [Artigo 7.º — Inscrição](anexo/artigo-0007.md)
 
 [Artigo 8.º — Títulos](anexo/artigo-0008.md)
+
+[Artigo 8.º-A — Competências acrescidas](anexo/artigo-0008-a.md)
 
 [Artigo 9.º — Membros](anexo/artigo-0009.md)
 
@@ -64,9 +74,9 @@
 
 #### Secção IV — Outras organizações de prestadores
 
-[Artigo 15.º — Organizações associativas de profissionais de outros Estados membros](anexo/artigo-0015.md)
+[Artigo 15.º — Organizações associativas de profissionais de outros Estados-Membros](anexo/artigo-0015.md)
 
-[Artigo 16.º — Outros prestadores](anexo/artigo-0016.md)
+[Artigo 16.º — Sociedades multidisciplinares e outros prestadores](anexo/artigo-0016.md)
 
 ### Capítulo III — Organização
 
@@ -74,9 +84,13 @@
 
 [Artigo 17.º-A — Condições de exercício dos membros dos órgãos da Ordem](anexo/artigo-0017-a.md)
 
+[Artigo 17.º-B — Remuneração dos órgãos sociais](anexo/artigo-0017-b.md)
+
 #### Secção I — Órgãos nacionais da ordem
 
-##### Subsecção I — A assembleia geral
+##### Subsecção I — Do conselho nacional de enfermeiros
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 8/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/8-2024-837135328), em vigor a partir de 2024-04-01
 
 [Artigo 18.º — Composição](anexo/artigo-0018.md)
 
@@ -90,7 +104,7 @@
 
 [Artigo 23.º — Funcionamento e validade das deliberações](anexo/artigo-0023.md)
 
-[Artigo 24.º — Mesa da assembleia geral](anexo/artigo-0024.md)
+[Artigo 24.º — Mesa do conselho nacional de enfermeiros](anexo/artigo-0024.md)
 
 [Artigo 25.º — Competência dos membros da mesa](anexo/artigo-0025.md)
 
@@ -106,9 +120,19 @@
 
 [Artigo 29.º — Bastonário da Ordem](anexo/artigo-0029.md)
 
-[Artigo 30.º — Competência](anexo/artigo-0030.md)
+[Artigo 30.º — Competências e obrigações do bastonário da Ordem](anexo/artigo-0030.md)
 
-##### Subsecção IV — Conselho jurisdicional
+##### Subsecção iv — Do conselho de supervisão
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 8/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/8-2024-837135328), em vigor a partir de 2024-04-01
+
+[Artigo 30.º-A — Conselho de supervisão](anexo/artigo-0030-a.md)
+
+[Artigo 30.º-B — Competências do conselho de supervisão](anexo/artigo-0030-b.md)
+
+##### Subsecção V — Conselho jurisdicional
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 8/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/8-2024-837135328), em vigor a partir de 2024-04-01
 
 [Artigo 31.º — Composição](anexo/artigo-0031.md)
 
@@ -116,13 +140,17 @@
 
 [Artigo 33.º — Funcionamento](anexo/artigo-0033.md)
 
-##### Subsecção V — Conselho fiscal
+##### Subsecção VI — Conselho fiscal
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 8/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/8-2024-837135328), em vigor a partir de 2024-04-01
 
 [Artigo 34.º — Composição e competência](anexo/artigo-0034.md)
 
 [Artigo 35.º — Competência](anexo/artigo-0035.md)
 
-##### Subsecção VI — Conselho de enfermagem
+##### Subsecção VII — Conselho de enfermagem
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 8/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/8-2024-837135328), em vigor a partir de 2024-04-01
 
 [Artigo 36.º — Composição](anexo/artigo-0036.md)
 
@@ -130,7 +158,9 @@
 
 [Artigo 38.º — Funcionamento](anexo/artigo-0038.md)
 
-##### Subsecção VII — Colégios das especialidades e título de especialidade
+##### Subsecção VIII — Colégios das especialidades e título de especialidade
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 8/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/8-2024-837135328), em vigor a partir de 2024-04-01
 
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16
 
@@ -142,11 +172,13 @@
 
 [Artigo 42.º — Competência](anexo/artigo-0042.md)
 
-##### Subsecção VIII — Comissão de atribuição de títulos
+##### Subsecção X — Do provedor dos destinatários dos serviços de enfermagem
 
-> Aditado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 8/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/8-2024-837135328), em vigor a partir de 2024-04-01
 
-[Artigo 43.º — Composição e competência](anexo/artigo-0043.md)
+[Artigo 43.º-A — Provedor dos destinatários dos serviços de enfermagem](anexo/artigo-0043-a.md)
+
+[Artigo 43.º-B — Competências do provedor dos destinatários dos serviços de enfermagem](anexo/artigo-0043-b.md)
 
 #### Secção II — Órgãos regionais
 
@@ -371,5 +403,7 @@
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16
 
 [Artigo 123.º — Tutela administrativa](anexo/artigo-0123.md)
+
+[Artigo 123.º-A — Poder regulamentar](anexo/artigo-0123-a.md)
 
 [Artigo 124.º — Controlo jurisdicional](anexo/artigo-0124.md)
