@@ -52,6 +52,8 @@
 
 ### Capítulo VI — Disposições gerais
 
+[Artigo 12.º-C — Recolha de dados biométricos](artigo-0012-c.md)
+
 [Artigo 13.º — Suspensão de procedimentos](artigo-0013.md)
 
 [Artigo 14.º — (Efeitos do estabelecimento da filiação)](artigo-0014.md)

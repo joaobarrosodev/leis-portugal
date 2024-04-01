@@ -6,7 +6,11 @@
 
 3 - Para os efeitos de contagem de prazos de residência legal previstos na presente lei, considera-se a soma de todos os períodos de residência legal em território nacional, seguidos ou interpolados, desde que os mesmos tenham decorrido num intervalo máximo de 15 anos.
 
-4 - Consideram-se igualmente como residindo legalmente no território português as crianças e jovens filhos de estrangeiros e acolhidos em instituição pública, cooperativa, social ou privada com acordo de cooperação com o Estado, na sequência de um processo de promoção e proteção.
+4 - Para os efeitos de contagem de prazos de residência legal previstos na presente lei, considera-se igualmente o tempo decorrido desde o momento em que foi requerida a autorização de residência temporária, desde que a mesma venha a ser deferida.
+
+5 - Consideram-se igualmente como residindo legalmente no território português as crianças e jovens filhos de estrangeiros e acolhidos em instituição pública, cooperativa, social ou privada com acordo de cooperação com o Estado, na sequência de um processo de promoção e proteção.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 1/2024 - Diário da República n.º 46/2024, Série I de 2024-03-05](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2024-854130977), em vigor a partir de 2024-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 2/2018 - Diário da República n.º 128/2018, Série I de 2018-07-05](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2018-115643970), em vigor a partir de 2018-07-06
 

@@ -8,13 +8,15 @@ b) A condenação, com trânsito em julgado da sentença, com pena de prisão ig
 
 c) O exercício de funções públicas sem carácter predominantemente técnico ou a prestação de serviço militar não obrigatório a Estado estrangeiro.
 
-d) A existência de perigo ou ameaça para a segurança ou a defesa nacional, pelo seu envolvimento em atividades relacionadas com a prática do terrorismo, nos termos da respetiva lei.
+d) A existência de perigo ou ameaça para a segurança ou a defesa nacional, nomeadamente pelo envolvimento em atividades relacionadas com a prática de terrorismo, criminalidade violenta, especialmente violenta ou altamente organizada.
 
 2 - A oposição à aquisição de nacionalidade com fundamento na alínea a) do número anterior não se aplica às situações de aquisição de nacionalidade em caso de casamento ou união de facto quando existam filhos comuns do casal com nacionalidade portuguesa.
 
 3 - A oposição à aquisição de nacionalidade com fundamento na alínea a) do n.º 1 também não se aplica às situações de aquisição de nacionalidade quando o casamento ou a união de facto decorra há pelo menos seis anos.
 
 4 - À prova da inexistência de condenação referida na alínea b) do n.º 1 é aplicável o disposto no n.º 11 do artigo 6.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 1/2024 - Diário da República n.º 46/2024, Série I de 2024-03-05](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2024-854130977), em vigor a partir de 2024-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 2/2020 - Diário da República n.º 219/2020, Série I de 2020-11-10](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2020-148086464), em vigor a partir de 2020-11-11
 

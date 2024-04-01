@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-06-23 | Lei Orgânica n.º 9/2015 e mais 1 ato |
 | 2018-07-06 | Lei Orgânica n.º 2/2018 |
 | 2020-11-11 | Lei Orgânica n.º 2/2020 |
+| 2024-04-01 | Lei Orgânica n.º 1/2024 |

@@ -2,9 +2,13 @@
 
 1 - O procedimento de aquisição da nacionalidade portuguesa por efeito da vontade, por adopção ou por naturalização suspende-se durante o decurso do prazo de cinco anos a contar da data do trânsito em julgado de sentença que condene o interessado por crime previsto na lei portuguesa e em pena ou penas que, isolada ou cumulativamente, ultrapassem 1 ano de prisão.
 
-2 - Com a suspensão prevista no número anterior, suspende-se também a contagem do prazo previsto no n.º 1 do artigo 10.º
+2 - O procedimento de aquisição da nacionalidade portuguesa por efeito da vontade, por adoção ou por naturalização suspende-se igualmente enquanto o interessado for destinatário de medidas restritivas aprovadas pela Organização das Nações Unidas ou pela União Europeia, na aceção da Lei n.º 97/2017, de 23 de agosto.
 
-3 - São nulos os actos praticados em violação do disposto no n.º 1.
+3 - Com a suspensão prevista nos números anteriores suspende-se também a contagem do prazo previsto no n.º 1 do artigo 10.º
+
+4 - São nulos os atos praticados em violação do disposto nos n.os 1 e 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 1/2024 - Diário da República n.º 46/2024, Série I de 2024-03-05](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2024-854130977), em vigor a partir de 2024-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 2/2006 - Diário da República n.º 75/2006, Série I-A de 2006-04-17](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2006-650954), em vigor a partir de 2006-12-15
 
