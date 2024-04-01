@@ -17,3 +17,5 @@ c) Aprovar votos de desconfiança e propor ao conselho nacional a demissão da d
 5 - A assembleia geral é convocada por aviso publicado no sítio na Internet da Ordem e na revista nacional da Ordem, com antecedência mínima de 30 dias, quando se trate de assembleias gerais eleitorais.
 
 6 - Em casos de manifesta urgência, a assembleia geral pode ser convocada por carta.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

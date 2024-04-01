@@ -7,3 +7,5 @@
 3 - A direção do colégio toma posse perante o conselho nacional e pode ser por este destituída sempre que incorrer em incumprimento grave e reiterado das suas competências, havendo, neste caso, lugar a novas eleições.
 
 4 - Os presidentes dos colégios são assessores técnicos do conselho nacional de ensino e educação médica e do conselho nacional para a formação profissional contínua.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

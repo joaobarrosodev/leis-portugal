@@ -14,7 +14,7 @@ e) Dirigir e coordenar a atividade da Ordem a nível regional, de acordo com os 
 
 f) Elaborar e apresentar anualmente à assembleia regional o relatório de atividades e contas, o plano de atividades e os orçamentos regionais;
 
-g) Administrar os bens e gerir os fundos da Ordem, a nível regional;
+g) Administrar os bens e gerir os fundos da Ordem, a nível regional, bem como realizar as despesas e proceder às contratações necessárias para o regular funcionamento da Ordem a nível regional;
 
 h) Cobrar as quotas dos membros inscritos na respetiva região e as taxas e emolumentos pelos serviços prestados no âmbito regional;
 
@@ -38,4 +38,8 @@ q) Delegar competências nos conselhos sub-regionais e nos conselhos médicos da
 
 r) A prestação de serviços de refeição, alojamento e acolhimento a médicos.
 
+s) Convocar a assembleia da região quando tenha sido ultrapassado o prazo para a respetiva convocação.
+
 2 - No âmbito das suas competências, o conselho regional tem poder vinculativo, sem prejuízo de apreciar e deliberar sobre matéria de âmbito nacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

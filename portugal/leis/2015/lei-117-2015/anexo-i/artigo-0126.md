@@ -2,6 +2,8 @@
 
 1 - Os exames finais de especialidade constam obrigatoriamente de uma prova curricular e de provas teórico-práticas.
 
-2 - A prova curricular consiste na verificação, avaliação e discussão do currículo do candidato.
+2 - (Revogado.)
 
-3 - A duração total da prova curricular não deve exceder duas horas e meia.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

@@ -1,7 +1,9 @@
 ###### Artigo 129.º — Prova teórica
 
-1 - A prova teórica consiste no interrogatório do candidato por, pelo menos, três membros do júri, sobre temas diferentes.
+1 - A prova teórica consiste no interrogatório do candidato por, pelo menos, três membros do júri, sobre temas diferentes ou numa prova escrita, também sobre temas diferentes.
 
-2 - Cada membro do júri dispõe de um máximo de 15 minutos para efetuar questões, dispondo o candidato de igual tempo para resposta.
+2 - (Revogado.)
 
-3 - A duração total da prova não deve exceder duas horas e meia.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

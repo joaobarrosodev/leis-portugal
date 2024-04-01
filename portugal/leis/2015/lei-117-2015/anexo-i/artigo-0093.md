@@ -21,3 +21,5 @@ h) Cooperar, dentro do enquadramento legal aplicável, com organismos responsáv
 i) Zelar pela valorização do internato médico;
 
 j) Propor, de modo fundamentado, ao conselho nacional a revisão das idoneidades e capacidades formativas e programas de internatos de especialidade, nos termos previstos no presente Estatuto.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

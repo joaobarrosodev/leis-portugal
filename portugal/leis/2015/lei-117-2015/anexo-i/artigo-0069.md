@@ -1,13 +1,11 @@
 ###### Artigo 69.º — Colégios de especialidade
 
-1 - Os colégios da especialidade e de competência são órgãos técnicos e consultivos da Ordem e integram os médicos qualificados nas diferentes especialidades.
+1 - Os colégios de especialidade profissionais são compostos pelos membros da Ordem que detenham o título profissional de médico especialista.
 
-2 - Através dos colégios, a Ordem:
+2 - A criação, composição, competências e modo de funcionamento dos colégios de especialidade são definidos em regulamento aprovado pela assembleia de representantes, mediante proposta do conselho nacional e parecer vinculativo do conselho de supervisão, o qual apenas produz efeitos após homologação pelo membro do Governo responsável pela área da saúde.
 
-a) Participa na atividade científico-profissional das sociedades médicas portuguesas existentes ou que venham a criar-se;
+3 - (Revogado.)
 
-b) Formula normas técnicas, de orientação clínica e outras relativas ao exercício profissional.
+4 - (Revogado.)
 
-3 - Existem tantos colégios, quantas as especialidades e competências.
-
-4 - No âmbito dos colégios de especialidades podem ser criadas secções de subespecialidades.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

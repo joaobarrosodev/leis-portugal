@@ -12,7 +12,7 @@ c) Os titulares de graus académicos superiores estrangeiros em Medicina a quem 
 
 d) Os profissionais nacionais de Estados membros da União Europeia ou do Espaço Económico Europeu cujas qualificações tenham sido obtidas fora de Portugal, nos termos do artigo 114.º
 
-3 - A inscrição de nacionais de Estados terceiros cujas qualificações tenham sido obtidas fora de Portugal, e aos quais se aplique o disposto na alínea c) do número anterior, depende igualmente da garantia de reciprocidade de tratamento, nos termos de convenção internacional, incluindo convenção celebrada entre a Ordem e a autoridade congénere do país de origem do interessado.
+3 - Para efeitos da inscrição de nacionais de Estados terceiros cujas qualificações tenham sido obtidas fora de Portugal e ao quais se aplique o disposto na alínea c) do número anterior, a Ordem reconhece as habilitações profissionais obtidas no estrangeiro que estejam devidamente reconhecidas em Portugal ao abrigo da lei, do direito da União Europeia ou de convenção internacional, sem sujeitar os detentores dessas habilitações a provas, exames ou outro tipo de condições de acesso que não resultem expressamente das regras em vigor no momento do pedido.
 
 4 - Podem também inscrever-se na Ordem:
 
@@ -22,4 +22,6 @@ b) As representações permanentes em território nacional de organizações ass
 
 5 - Ao exercício de forma ocasional e esporádica em território nacional da atividade médica, em regime de livre prestação de serviços, por profissionais nacionais de Estados membros da União Europeia e do Espaço Económico Europeu, cujas qualificações tenham sido obtidas fora de Portugal aplica-se o disposto no artigo 115.º
 
-6 - A admissão dos candidatos referidos nas alíneas c) e d) do n.º 2 e no n.º 3 é ainda condicionada à comprovação da competência linguística necessária ao exercício da atividade médica em Portugal, nos termos da Lei n.º 9/2009, de 4 de março, alterada pelas Leis n.os 41/2012, de 28 de agosto, e 25/2014, de 2 de maio.
+6 - A admissão dos candidatos referidos nas alíneas c) e d) do n.º 2 e no n.º 3 é ainda condicionada à comprovação da competência linguística necessária ao exercício da atividade médica em Portugal, nos termos da Lei n.º 9/2009, de 4 de março.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

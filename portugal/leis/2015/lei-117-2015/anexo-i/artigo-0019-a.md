@@ -2,12 +2,14 @@
 
 1 - Os membros dos órgãos da Ordem que sejam trabalhadores por conta de outrem têm direito, para o exercício das suas funções no âmbito dos cargos para que foram eleitos, a:
 
-a) Licença sem vencimento, com a duração máxima do respetivo mandato, a atribuir nos termos da legislação laboral;
+a) Licença sem retribuição ou sem remuneração ou cedência de interesse público, quando aplicável, sem vencimento, com a duração máxima do respetivo mandato, a atribuir nos termos da legislação em vigor;
 
-b) Um crédito de horas correspondente a 24 dias de trabalho por ano, que podem utilizar em períodos de meio-dia, que contam, para todos os efeitos legais, como serviço efetivo.
+b) (Revogada.)
 
-2 - Os membros dos órgãos não executivos da Ordem usufruem do direito a 24 faltas justificadas, que contam para todos os efeitos legais como serviço efetivo, salvo quanto à remuneração ou retribuição.
+2 - (Revogado.)
 
-3 - A Ordem comunica, por meios idóneos e seguros, incluindo o correio eletrónico, às entidades empregadoras das quais dependam os membros dos seus órgãos, as datas e o número de dias de que estes necessitam para o exercício das respetivas funções.
+3 - (Revogado.)
 
-4 - A comunicação prevista no número anterior é feita com uma antecedência mínima de cinco dias, ou, em caso de reuniões ou atividades de natureza extraordinária dos órgãos da Ordem, logo que as mesmas sejam convocadas.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

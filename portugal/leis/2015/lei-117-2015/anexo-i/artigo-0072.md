@@ -25,3 +25,5 @@ j) Indicar peritos, de entre os seus pares;
 k) Propor o programa de formação da respetiva especialidade;
 
 l) Propor a definição e revisão dos critérios para a determinação de idoneidade e capacidade formativa dos estabelecimentos e serviços de saúde.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

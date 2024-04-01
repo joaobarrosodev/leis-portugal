@@ -2,4 +2,6 @@
 
 1 - A Ordem exerce, com respeito, nomeadamente, pelos direitos de audiência e defesa, o poder disciplinar sobre aqueles que exerçam legalmente a profissão de médico em Portugal.
 
-2 - As normas respeitantes aos princípios gerais da jurisdição disciplinar e da atuação dos órgãos, a definição de infração disciplinar, a tipificação e a caracterização das respetivas sanções, bem como todas as demais normas referentes à ação disciplinar e à tramitação do procedimento disciplinar são as previstas no anexo ao presente Estatuto e que dele fazem parte integrante.
+2 - As normas respeitantes aos princípios gerais da jurisdição disciplinar e da atuação dos órgãos, a definição de infração disciplinar, a tipificação e a caracterização das respetivas sanções, bem como todas as demais normas referentes à ação disciplinar e à tramitação do procedimento disciplinar são as previstas no anexo ao presente Estatuto e que dele fazem parte integrante e nas normas regulamentares específicas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

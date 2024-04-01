@@ -15,3 +15,5 @@ e) Boletim preenchido nos termos regulamentares, assinado pelo interessado e aco
 2 - Para a inscrição, como médico habilitado ao exercício autónomo da profissão, é dispensada a apresentação de documento comprovativo de habilitação académica necessária, quando o mesmo já conste dos arquivos da Ordem.
 
 3 - No requerimento, deve o interessado indicar, para uso no exercício da profissão, nome abreviado, que não é admitido se for suscetível de provocar confusão com outro anteriormente requerido ou inscrito, exceto se o possuidor deste com isso tiver concordado e a Ordem aceite.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

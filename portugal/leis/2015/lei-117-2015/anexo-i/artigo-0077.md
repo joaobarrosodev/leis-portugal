@@ -1,7 +1,13 @@
-###### Artigo 77.º — Composição dos conselhos nacionais consultivos
+###### Artigo 77.º — Dos conselhos nacionais consultivos
 
-1 - À exceção do conselho nacional do médico interno, cada conselho nacional consultivo é constituído por um presidente e oito vogais, designados pelo conselho nacional de entre médicos com reconhecida competência no respetivo setor.
+1 - (Revogado.)
 
-2 - O conselho nacional pode, por proposta do respetivo conselho nacional consultivo, designar assessores técnicos.
+2 - (Revogado.)
 
-3 - O conselho nacional do médico interno é eleito, pelos médicos internos, de entre estes, por listas e segundo o sistema da maioria simples, aplicando-se as regras eleitorais previstas para os colégios de especialidades.
+3 - (Revogado.)
+
+4 - Os conselhos nacionais consultivos que forem constituídos são compostos por médicos com reconhecida competência no respetivo setor.
+
+5 - Os conselhos nacionais consultivos têm as competências que lhes forem fixadas pelo conselho nacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

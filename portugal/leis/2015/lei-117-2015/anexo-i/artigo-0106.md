@@ -7,3 +7,5 @@
 3 - É considerada atividade específica da medicina, designadamente, a atividade de médico estagiário junto do estabelecimento ou serviço de saúde recetor do estágio, o trabalho desenvolvido com o orientador de estágio, a frequência de cursos de formação, a assistência de seminários e conferências organizadas ou certificadas pela Ordem e o estudo de matérias relacionadas com atividades desenvolvidas no âmbito do estágio profissional.
 
 4 - O início do período de estágio coincide com o início de funções num estabelecimento ou serviço de saúde.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

@@ -18,7 +18,7 @@ d) Os factos comunicados por outro médico ou profissional de saúde, obrigado, 
 
 5 - É expressamente proibido ao médico enviar doentes para fins de diagnóstico ou terapêutica a qualquer entidade não vinculada ao segredo profissional.
 
-6 - Exclui-se do dever de segredo profissional:
+6 - Excluem-se do dever de segredo profissional:
 
 a) O consentimento do doente ou, em caso de impedimento, do seu representante legal, quando a revelação não prejudique terceiras pessoas com interesse na manutenção do segredo profissional;
 
@@ -26,4 +26,6 @@ b) O que for absolutamente necessário à defesa da dignidade, da honra e dos le
 
 c) O que revele um nascimento ou um óbito;
 
-d) As doenças de declaração obrigatória.
+d) As doenças de declaração obrigatória e sempre que a lei o imponha.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

@@ -4,4 +4,6 @@
 
 2 - A assembleia sub-regional reúne, extraordinariamente, sempre que convocada pelo seu presidente, quando 10 % dos médicos inscritos na respetiva sub-região o requeiram, ou a pedido do presidente do conselho regional da respetiva área.
 
-3 - A convocação da assembleia sub-regional é feita pelo presidente da mesa ou, em caso de impedimento, pelo vice-presidente, através do sítio eletrónico da Ordem, através de aviso convocatório dirigido aos membros e publicado em jornal diário da região, com a antecedência mínima de 15 dias, devendo a convocatória indicar o dia, a hora e o local da reunião, bem como a ordem dos trabalhos.
+3 - A convocação da assembleia sub-regional é feita pelo presidente da mesa ou, em caso de impedimento, pelo vice-presidente, através do sítio eletrónico da Ordem e de aviso convocatório dirigido aos membros, com a antecedência mínima de 15 dias, devendo a convocatória indicar o dia, a hora e o local da reunião, bem como a ordem de trabalhos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

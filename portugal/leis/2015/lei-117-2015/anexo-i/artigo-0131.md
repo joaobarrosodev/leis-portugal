@@ -11,3 +11,5 @@ c) Os estágios a realizar decorram em serviços reconhecidos pela Ordem com ido
 2 - Os pedidos de concessão das licenças temporárias devem ser dirigidos ao conselho regional da área onde os estágios se realizem e são instruídos, nos termos previstos em regulamento a aprovar pela Ordem.
 
 3 - O disposto nos números anteriores pode ser aplicável à realização de estágios profissionais por nacionais de outros Estados com os quais o Estado Português tenha celebrado acordos de cooperação no domínio da saúde, ouvida a Ordem.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — ESTATUTO DA ORDEM DOS MÉDICOS](anexo-i/anexo.md)
 
 [Artigo 1.º — Natureza jurídica](anexo-i/artigo-0001.md)
@@ -40,11 +42,11 @@
 
 [Artigo 12.º — Duração dos mandatos](anexo-i/artigo-0012.md)
 
-[Artigo 13.º — Direito de voto](anexo-i/artigo-0013.md)
+[Artigo 13.º — Eleições](anexo-i/artigo-0013.md)
 
-[Artigo 14.º — Eleições](anexo-i/artigo-0014.md)
+[Artigo 14.º — Regulamento eleitoral](anexo-i/artigo-0014.md)
 
-[Artigo 15.º — Apresentação de candidaturas](anexo-i/artigo-0015.md)
+[Artigo 15.º — Princípios gerais](anexo-i/artigo-0015.md)
 
 [Artigo 16.º — Elegibilidade](anexo-i/artigo-0016.md)
 
@@ -67,6 +69,8 @@
 [Artigo 24.º — Do conselho sub-regional](anexo-i/artigo-0024.md)
 
 [Artigo 25.º — Competências do conselho sub-regional](anexo-i/artigo-0025.md)
+
+[Artigo 25.º-A — Assembleias e mesas das assembleias das Regiões Autónomas](anexo-i/artigo-0025-a.md)
 
 [Artigo 26.º — Conselhos médicos das Regiões Autónomas dos Açores e da Madeira](anexo-i/artigo-0026.md)
 
@@ -104,7 +108,7 @@
 
 [Artigo 43.º — Processo eleitoral do bastonário](anexo-i/artigo-0043.md)
 
-[Artigo 44.º — Competências do bastonário](anexo-i/artigo-0044.md)
+[Artigo 44.º — Competências e obrigações do bastonário](anexo-i/artigo-0044.md)
 
 [Artigo 45.º — Substituição do bastonário](anexo-i/artigo-0045.md)
 
@@ -138,13 +142,19 @@
 
 [Artigo 60.º — Competência do conselho fiscal nacional](anexo-i/artigo-0060.md)
 
-[Artigo 61.º — Do conselho superior](anexo-i/artigo-0061.md)
+[Artigo 61.º — Conselho de supervisão](anexo-i/artigo-0061.md)
 
-[Artigo 62.º — Composição do conselho superior](anexo-i/artigo-0062.md)
+[Artigo 62.º — Composição do conselho de supervisão](anexo-i/artigo-0062.md)
 
-[Artigo 63.º — Competências do conselho superior](anexo-i/artigo-0063.md)
+[Artigo 63.º — Competências do conselho de supervisão](anexo-i/artigo-0063.md)
 
 [Artigo 64.º — Impugnação judicial](anexo-i/artigo-0064.md)
+
+[Artigo 64.º-A — Provedor dos destinatários dos serviços](anexo-i/artigo-0064-a.md)
+
+[Artigo 64.º-B — Conselho nacional de disciplina](anexo-i/artigo-0064-b.md)
+
+[Artigo 64.º-C — Competências do conselho nacional de disciplina](anexo-i/artigo-0064-c.md)
 
 [Artigo 65.º — Do conselho disciplinar regional](anexo-i/artigo-0065.md)
 
@@ -170,7 +180,9 @@
 
 [Artigo 76.º — Competência](anexo-i/artigo-0076.md)
 
-[Artigo 77.º — Composição dos conselhos nacionais consultivos](anexo-i/artigo-0077.md)
+[Artigo 76.º-A — Do conselho nacional do médico interno](anexo-i/artigo-0076-a.md)
+
+[Artigo 77.º — Dos conselhos nacionais consultivos](anexo-i/artigo-0077.md)
 
 [Artigo 78.º — Reuniões](anexo-i/artigo-0078.md)
 
@@ -204,11 +216,17 @@
 
 [Artigo 93.º — Conselho nacional do médico interno](anexo-i/artigo-0093.md)
 
+[Artigo 93.º-A — Controlo jurisdicional](anexo-i/artigo-0093-a.md)
+
 [Artigo 94.º — Fundo de solidariedade](anexo-i/artigo-0094.md)
 
 [Artigo 95.º — Constituição do fundo de solidariedade](anexo-i/artigo-0095.md)
 
 [Artigo 96.º — Incompatibilidade com o exercício da profissão médica](anexo-i/artigo-0096.md)
+
+[Artigo 96.º-A — Atos médicos](anexo-i/artigo-0096-a.md)
+
+[Artigo 96.º-B — Seguro obrigatório de responsabilidade civil profissional](anexo-i/artigo-0096-b.md)
 
 [Artigo 97.º — Títulos de qualificação profissional](anexo-i/artigo-0097.md)
 
@@ -238,6 +256,12 @@
 
 [Artigo 110.º — Exame final e conclusão do estágio](anexo-i/artigo-0110.md)
 
+[Artigo 110.º-A — Condições para a realização de estágios profissionais](anexo-i/artigo-0110-a.md)
+
+[Artigo 110.º-B — Duração máxima](anexo-i/artigo-0110-b.md)
+
+[Artigo 110.º-C — Restrições ao exercício da atividade](anexo-i/artigo-0110-c.md)
+
 [Artigo 111.º — Caducidade da inscrição](anexo-i/artigo-0111.md)
 
 [Artigo 112.º — Exercício autónomo e inscrição como médico](anexo-i/artigo-0112.md)
@@ -248,7 +272,7 @@
 
 [Artigo 115.º — Livre prestação de serviços](anexo-i/artigo-0115.md)
 
-[Artigo 116.º — Sociedades de profissionais](anexo-i/artigo-0116.md)
+[Artigo 116.º — Sociedades de profissionais e multidisciplinares](anexo-i/artigo-0116.md)
 
 [Artigo 117.º — Organizações associativas de profissionais de outros Estados membros](anexo-i/artigo-0117.md)
 
@@ -266,15 +290,21 @@
 
 [Artigo 124.º — Requisitos para inscrição nos colégios de especialidade](anexo-i/artigo-0124.md)
 
+[Artigo 124.º-A — Procedimento de reconhecimento de qualificações profissionais especializadas](anexo-i/artigo-0124-a.md)
+
 [Artigo 125.º — Procedimento de inscrição nos colégios de especialidade](anexo-i/artigo-0125.md)
 
 [Artigo 126.º — Exame de especialidade](anexo-i/artigo-0126.md)
+
+[Artigo 126.º-A — Prova curricular](anexo-i/artigo-0126-a.md)
 
 [Artigo 127.º — Prova prática nas especialidades clínicas](anexo-i/artigo-0127.md)
 
 [Artigo 128.º — Prova prática nas especialidades não clínicas](anexo-i/artigo-0128.md)
 
 [Artigo 129.º — Prova teórica](anexo-i/artigo-0129.md)
+
+[Artigo 129.º-A — Regulamentação das provas](anexo-i/artigo-0129-a.md)
 
 [Artigo 130.º — Taxas](anexo-i/artigo-0130.md)
 

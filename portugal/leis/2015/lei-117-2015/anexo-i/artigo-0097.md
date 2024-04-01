@@ -8,110 +8,14 @@ b) Médico especialista.
 
 2 - A Ordem atribui ainda as qualificações de médico especialista com subespecialidade e de médico com a competência.
 
-3 - O médico é o profissional habilitado a exercer autonomamente a atividade médica.
+3 - Em casos excecionais, o membro do Governo responsável pela área da saúde pode atribuir de forma transitória os títulos profissionais de médicos ou de médicos especialistas, a médicos cuja formação tenha sido obtida no estrangeiro, ouvida a Ordem.
 
-4 - O médico especialista é o profissional habilitado com uma diferenciação a que corresponde um conjunto de saberes específicos, obtidos após a frequência, com aproveitamento, de uma formação especializada numa área do conhecimento médico e inscrito no respetivo colégio da especialidade.
+4 - O médico é o profissional habilitado a exercer autonomamente a atividade médica.
 
-5 - A competência é o título que reconhece habilitações técnico-profissionais comuns a várias especialidades e que pode ser obtido por qualquer médico ou especialista, através da apreciação curricular apropriada, realizada por uma comissão nomeada para o efeito pelo conselho nacional.
+5 - O médico especialista é o profissional habilitado com uma diferenciação a que corresponde um conjunto de saberes específicos, obtidos após a frequência, com aproveitamento, de uma formação especializada numa área do conhecimento médico e inscrito no respetivo colégio da especialidade.
 
-6 - O título de médico especialista é atribuído nas seguintes áreas:
+6 - A competência é o título que reconhece habilitações técnico-profissionais comuns a várias especialidades e que pode ser obtido por qualquer médico ou especialista, através da apreciação curricular apropriada, realizada por uma comissão nomeada para o efeito pelo conselho nacional.
 
-a) Anatomia Patológica;
+7 - O título de médico especialista é atribuído nas áreas previstas em regulamento da Ordem homologado pelo membro do Governo responsável pela área da saúde.
 
-b) Anestesiologia;
-
-c) Angiologia e Cirurgia Vascular;
-
-d) Cardiologia;
-
-e) Cardiologia Pediátrica;
-
-f) Cirurgia Cardíaca;
-
-g) Cirurgia Cardiotorácica;
-
-h) Cirurgia Geral;
-
-i) Cirurgia Maxilo-Facial;
-
-j) Cirurgia Pediátrica;
-
-k) Cirurgia Plástica, Reconstrutiva e Estética;
-
-l) Cirurgia Torácica;
-
-m) Dermatovenereologia;
-
-n) Doenças Infecciosas;
-
-o) Endocrinologia e Nutrição;
-
-p) Estomatologia;
-
-q) Gastrenterologia;
-
-r) Genética Médica;
-
-s) Ginecologia/Obstetrícia;
-
-t) Especialidade de Imunoalergologia;
-
-u) Imuno-hemoterapia;
-
-v) Especialidade de Farmacologia Clínica;
-
-w) Hematologia Clínica;
-
-x) Medicina Desportiva;
-
-y) Medicina do Trabalho;
-
-z) Medicina Física e de Reabilitação;
-
-aa) Medicina Geral e Familiar;
-
-bb) Medicina Intensiva;
-
-cc) Medicina Interna;
-
-dd) Medicina Legal;
-
-ee) Medicina Nuclear;
-
-ff) Medicina Tropical;
-
-gg) Nefrologia;
-
-hh) Neurocirurgia;
-
-ii) Neurologia;
-
-jj) Neurorradiologia;
-
-kk) Oftalmologia;
-
-ll) Oncologia Médica;
-
-mm) Ortopedia;
-
-nn) Otorrinolaringologia;
-
-oo) Patologia Clínica;
-
-pp) Pediatria;
-
-qq) Pneumologia;
-
-rr) Psiquiatria;
-
-ss) Psiquiatria da Infância e da Adolescência;
-
-tt) Radiologia;
-
-uu) Radioncologia;
-
-vv) Reumatologia;
-
-ww) Saúde Pública;
-
-xx) Urologia.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

@@ -1,31 +1,43 @@
-###### Artigo 63.º — Competências do conselho superior
+###### Artigo 63.º — Competências do conselho de supervisão
 
-1 - Compete ao conselho superior:
+1 - Compete ao conselho de supervisão:
 
-a) Velar pela legalidade da atividade exercida pelos órgãos da Ordem e exercer poderes de controlo;
+a) O exercício de poderes de controlo, nomeadamente em matéria de regulação do exercício da profissão;
 
-b) Decidir os recursos interpostos das decisões proferidas por qualquer órgão da Ordem;
+b) Sob proposta do conselho nacional, a fixação de qualquer taxa relativa às condições de acesso à Ordem;
 
-c) Decidir, em matéria disciplinar, os recursos interpostos das decisões proferidas pelos conselhos disciplinares regionais;
+c) Acompanhar regularmente a atividade formativa da Ordem, em especial a atividade de reconhecimento de competências obtidas no estrangeiro, designadamente, através da apreciação anual do respetivo relatório de atividades e da emissão de recomendações genéricas sobre os seus procedimentos;
 
-d) Decidir os processos disciplinares em que sejam arguidos o bastonário e os membros do conselho superior ou do conselho nacional;
+d) Acompanhar regularmente a atividade dos órgãos disciplinares, designadamente através da apreciação anual do respetivo relatório de atividades e da emissão de recomendações genéricas sobre os seus procedimentos;
 
-e) Uniformizar a atuação dos conselhos disciplinares regionais;
+e) A supervisão da legalidade e conformidade estatutária e regulamentar da atividade exercida pelos órgãos da Ordem;
 
-f) Deliberar sobre pedidos de escusa, de manifesto conflito de interesses na atribuição de cargos, de renúncia e de suspensão temporária do cargo, bem como julgar os recursos das decisões dos órgãos da Ordem que determinem a perda de cargo de qualquer dos seus membros ou declararem a verificação de impedimento;
+f) Propor ao bastonário a nomeação do provedor dos destinatários dos serviços;
 
-g) Deliberar sobre impedimentos e perdas do mandato do cargo dos seus membros e suspendê-los preventivamente, em caso de falta disciplinar, no decurso do respetivo processo;
+g) A destituição do provedor dos destinatários dos serviços por falta grave no exercício das suas funções, ouvido o conselho nacional;
 
-h) Convocar as assembleias das sub-regiões, das regiões, e assembleias gerais, quando tenha sido excedido o prazo para a respetiva convocação;
+h) Participar aos conselhos disciplinares factos suscetíveis de constituir infração disciplinar;
 
-i) Decidir sobre a incapacidade, parcial ou total, temporária ou definitiva, para o exercício da profissão de médico, nos termos do presente Estatuto;
+i) Recorrer disciplinarmente das decisões dos conselhos disciplinares na sequência das participações a que se refere a alínea anterior;
 
-j) Verificar a conformidade legal e estatutária da realização de referendos;
+j) Decidir os recursos interpostos das decisões proferidas por qualquer órgão da Ordem, exceto em matéria disciplinar;
 
-k) Apreciar e decidir os casos duvidosos e apreciar os casos omissos do presente Estatuto e dos regulamentos da Ordem.
+k) Verificar a conformidade legal e estatutária da realização de referendos;
 
-2 - Quando o conselho superior delibera nos termos da alínea d) do número anterior, são aplicáveis, com as necessárias adaptações, as regras que regulam os processos que correm termos nos conselhos disciplinares regionais, previstas no anexo ao presente Estatuto que dele fazem parte integrante.
+l) Avaliar e pronunciar-se sobre o exercício de funções nos órgãos da Ordem com a titularidade de órgãos sociais de associações de representação de interesses suscetíveis de gerar conflitos de interesses;
 
-3 - Os recursos a interpor para o conselho superior são restritos às questões de legalidade das decisões recorridas.
+m) Apreciar e decidir os casos controvertidos e apreciar os casos omissos do presente Estatuto e dos regulamentos da Ordem;
 
-4 - Os recursos para o conselho superior são obrigatórios e têm efeito suspensivo, devendo ser decididos no prazo de 45 dias, sob pena de se considerarem indeferidos.
+n) Determinar a remuneração dos membros dos órgãos da Ordem, por regulamento, sob proposta da assembleia de representantes;
+
+o) Emitir parecer vinculativo sobre a criação, composição, competências e modo de funcionamento dos colégios de especialidade;
+
+p) Exercer as demais competências previstas no presente Estatuto e na lei.
+
+2 - (Revogado.)
+
+3 - (Revogado.)
+
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

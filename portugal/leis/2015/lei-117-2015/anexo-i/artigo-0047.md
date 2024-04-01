@@ -1,11 +1,13 @@
 ###### Artigo 47.º — Composição da assembleia de representantes
 
-1 - A assembleia de representantes é composta por membros eleitos por listas, de acordo com o sistema de representação proporcional segundo o método de Hondt, nos círculos eleitorais sub-regionais definidos no artigo 2.º
+1 - A assembleia de representantes é composta por membros eleitos por sufrágio universal, direto e secreto, e por listas, de acordo com o sistema de representação proporcional segundo o método de Hondt, nos círculos eleitorais sub-regionais e das Regiões Autónomas definidos no artigo 2.º
 
 2 - Por cada círculo eleitoral são eleitos dois médicos até 500 médicos nele inscritos, e mais um por cada 500 médicos ou fração superior a 250 médicos.
 
-3 - Integram ainda a assembleia de representantes, os presidentes dos conselhos sub-regionais e dos conselhos médicos dos Açores e da Madeira.
+3 - Integram ainda a assembleia de representantes, os presidentes dos conselhos sub-regionais e dos conselhos médicos das Regiões Autónomas dos Açores e da Madeira.
 
 4 - Os membros do conselho nacional têm direito a participar, sem direito de voto, nas reuniões da assembleia de representantes.
 
 5 - A assembleia de representantes reúne, de forma rotativa nas sedes das três secções regionais, de acordo com a convocatória do seu presidente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

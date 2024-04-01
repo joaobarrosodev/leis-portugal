@@ -4,7 +4,7 @@
 
 a) As quotas dos seus membros;
 
-b) As taxas cobradas pela prestação de serviços, nomeadamente pelas provas de comunicação médica e de autonomia, júris de exames, certificação eletrónica, auditorias, certidões, laudos de honorários, pareceres dos órgãos técnicos e consultivos;
+b) As taxas cobradas pela prestação de serviços, nomeadamente, pelas provas de comunicação médica e de autonomia, júris de exames, certificação eletrónica, auditorias técnicas, científicas ou formativas, certidões, laudos de honorários, atribuição de patrocínio científico, realização de visitas para verificação de idoneidade e capacidade, pareceres dos órgãos técnicos e consultivos;
 
 c) Os rendimentos do respetivo património;
 
@@ -18,4 +18,8 @@ f) Outras receitas previstas na lei e regulamentos.
 
 3 - As deliberações sobre a fixação das quotas e das taxas são aprovadas pela assembleia de representantes, por maioria absoluta, sob proposta do conselho nacional, na base de um estudo que fundamente adequadamente os montantes propostos, e observados os requisitos substantivos previstos na lei geral sobre as taxas e outras contribuições da Administração Pública.
 
-4 - A cobrança dos créditos resultantes das receitas previstas nas alíneas a) e b) do n.º 1 segue o processo de execução tributária.
+4 - (Revogado.)
+
+5 - Exceciona-se do previsto no n.º 3 a aprovação de taxas referentes às condições de acesso à inscrição na Ordem que é da competência do conselho de supervisão.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

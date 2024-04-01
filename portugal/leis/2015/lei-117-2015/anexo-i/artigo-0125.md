@@ -16,4 +16,10 @@ c) O requerente dever realizar exame da especialidade perante júri designado pe
 
 5 - Emitido o parecer a que se refere o número anterior, o processo é presente ao conselho nacional para homologação, sem prejuízo da aplicação do Código do Procedimento Administrativo sempre que se mostre necessário.
 
-6 - Da deliberação do conselho nacional que recuse a inscrição cabe recurso para o conselho superior e para os Tribunais Administrativos, nos termos gerais.
+6 - Da deliberação do conselho nacional que recuse a inscrição cabe recurso para o conselho de supervisão e impugnação para os tribunais administrativos, nos termos gerais.
+
+7 - Em alternativa à interposição de recurso para o conselho de supervisão, o médico pode recorrer para o membro do Governo responsável pela área da saúde, que, ouvida a Ordem, pode emitir decisão favorável ao médico, com caráter vinculativo.
+
+8 - No caso de decisão favorável nos termos do número anterior, a inscrição é obrigatoriamente aceite.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

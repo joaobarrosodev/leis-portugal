@@ -12,8 +12,10 @@ d) Desempenhar as funções para que for eleito ou designado;
 
 e) Defender o bom nome e o prestígio da Ordem;
 
-f) Comunicar à Ordem, no prazo de 30 dias, a mudança de qualquer um dos seus domicílios profissional e ou pessoal, ou qualquer outra situação que influa na sua identificação;
+f) Comunicar à Ordem, no prazo de 30 dias, os seus domicílios profissional, pessoal e endereço eletrónico e as suas alterações, quando as houver, ou qualquer outra situação que influa na sua identificação ou nos seus direitos;
 
 g) Participar na formação e na avaliação médica pré e pós-graduada;
 
 h) Pagar as quotas e as taxas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

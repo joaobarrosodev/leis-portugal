@@ -6,7 +6,7 @@ a) Nomear, de entre os presidentes dos conselhos regionais, o substituto do pres
 
 b) Nomear, de entre os seus membros, o secretário e o tesoureiro e atribuir pelouros aos restantes membros;
 
-c) Nomear o presidente e oito membros dos conselhos nacionais consultivos, incluindo os dois elementos indicados por cada conselho regional;
+c) Constituir e extinguir os conselhos nacionais consultivos que considerar necessários, designar os seus membros e definir a sua finalidade e duração;
 
 d) Contratar, pelo tempo de duração do seu mandato, o revisor oficial de contas para integrar o conselho fiscal nacional;
 
@@ -24,7 +24,7 @@ j) Elaborar os regulamentos de âmbito nacional da Ordem e submetê-los à aprov
 
 k) Manter ligações com instituições médicas ou outras, nacionais e estrangeiras, e credenciar os respetivos delegados;
 
-l) Participar na elaboração da legislação que diga respeito ao acesso e exercício da profissão médica;
+l) Participar na elaboração da legislação que diga respeito ao acesso e exercício da profissão médica, sempre a pedido do órgão de soberania com competência legislativa;
 
 m) Contratar os funcionários e os prestadores de serviços dos órgãos nacionais da Ordem e fixar as suas remunerações;
 
@@ -36,7 +36,7 @@ p) Assegurar a publicação periódica e regular de uma revista nacional de info
 
 q) Assegurar a manutenção do sítio na Internet nacional, nomeando o respetivo responsável;
 
-r) Coordenar as relações da Ordem com os meios de comunicação social, através da comissão permanente;
+r) Coordenar as relações da Ordem com os meios de comunicação social, através do bastonário;
 
 s) Solicitar e ou aprovar pareceres, normas técnicas, normas de orientação clínica, e outros normativos da competência consultiva dos conselhos nacionais consultivos e dos colégios da especialidade e competências;
 
@@ -44,10 +44,16 @@ t) Cumprir e fazer cumprir o presente Estatuto e os regulamentos da Ordem, bem c
 
 u) Organizar, com a colaboração dos conselhos regionais, o congresso nacional da Ordem;
 
-v) Manter um registo nacional atualizado dos médicos inscritos e daqueles a quem seja concedida licença para realização de estágios profissionais, assegurando a sua comunicação às autoridades administrativas competentes, nos termos da lei;
+v) Manter um registo nacional público atualizado dos médicos inscritos, dos médicos em prestação de serviços e daqueles a quem seja concedida licença para realização de estágios profissionais, assegurando a sua comunicação às autoridades administrativas competentes, nos termos da lei e sem prejuízo do previsto no RGPD;
 
 w) Nomear os representantes da Ordem, sempre que necessário, para integrarem, designadamente, comissões, conselhos, grupos de trabalhos e júris;
 
-x) Exercer as demais competências previstas no presente Estatuto e na lei.
+x) Convocar a assembleia de representantes quando tenha sido excedido o prazo para a respetiva convocação;
+
+y) Exercer as demais competências previstas no presente Estatuto e na lei.
 
 2 - Compete à comissão permanente do conselho nacional a execução administrativa das deliberações do conselho nacional, bem como a gestão corrente, política e administrativa da Ordem.
+
+3 - O conselho nacional pode criar e extinguir órgãos que não estejam estatutariamente previstos, definindo a sua composição, competências, que podem ser delegadas, e duração.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01

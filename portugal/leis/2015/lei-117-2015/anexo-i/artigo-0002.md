@@ -2,7 +2,7 @@
 
 1 - A Ordem tem âmbito nacional e sede em Lisboa e está estruturada nas regiões do Norte, do Centro e do Sul, as quais têm sede, respetivamente, no Porto, em Coimbra e em Lisboa.
 
-2 - A Ordem está, ainda, estruturada nas sub-regiões de Braga, Bragança, Porto, Viana do Castelo, Vila Real, Aveiro, Castelo Branco, Coimbra, Guarda, Leiria, Viseu, Beja, Évora, Faro, Lisboa, Oeste, Portalegre, Ribatejo, Setúbal e nos conselhos médicos das Regiões Autónomas dos Açores e da Madeira.
+2 - A Ordem está, ainda, estruturada nas sub-regiões de Braga, Bragança, Porto, Viana do Castelo, Vila Real, Aveiro, Castelo Branco, Coimbra, Guarda, Leiria, Viseu, Beja, Évora, Faro, Lisboa Cidade, Grande Lisboa, Oeste, Portalegre, Ribatejo, Setúbal e nas Regiões Autónomas dos Açores e da Madeira.
 
 3 - A cada uma das regiões correspondem as seguintes áreas geográficas:
 
@@ -61,3 +61,5 @@ x) Regiões Autónomas dos Açores e da Madeira.
 a) Os atos administrativos praticados pelas estruturas regionais e sub-regionais;
 
 b) As formalidades de controlo praticadas pelos profissionais, pelas sociedades de profissionais ou por outras organizações associativas de profissionais a prestar serviços em território nacional, perante estruturas regionais e sub-regionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), em vigor a partir de 2024-04-01
