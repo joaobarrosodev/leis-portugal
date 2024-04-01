@@ -2,7 +2,7 @@
 
 1 - Compete aos conselhos de disciplina regionais:
 
-a) Exercer o poder disciplinar em primeira instância sobre os membros da Ordem com domicílio profissional na área da secção correspondente, sem prejuízo do disposto na alínea e) do artigo 23.º;
+a) Exercer o poder disciplinar em primeira instância sobre os membros da Ordem com domicílio profissional na área da secção correspondente;
 
 b) Arbitrar os conflitos institucionais entre membros ou entre estes e terceiros, sem prejuízo do disposto na alínea d) do artigo 23.º;
 
@@ -11,3 +11,5 @@ c) Verificar a conformidade do funcionamento das delegações e núcleos locais 
 d) Aprovar o respetivo regimento.
 
 2 - No exercício das suas competências o conselho de disciplina regional pode ser apoiado por um jurista designado por aquele.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/12-2024-837135332), em vigor a partir de 2024-04-01

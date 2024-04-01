@@ -6,6 +6,8 @@
 
 3 - Na primeira sessão do triénio, cada conselho diretivo regional elege, de entre os seus membros, um secretário e um tesoureiro.
 
-4 - O presidente do conselho diretivo regional convoca e dirige as reuniões, com voto de qualidade e representa a respetiva secção, designadamente nas reuniões periódicas com o conselho diretivo nacional nos termos da alínea d) do artigo 21.º
+4 - O presidente do conselho diretivo regional convoca e dirige as reuniões, com voto de qualidade e representa a respetiva secção, designadamente nas reuniões periódicas com o conselho diretivo nacional nos termos da alínea d) do n.º 1 do artigo 21.º
 
 5 - O presidente pode convocar, para tomar parte nas reuniões do conselho diretivo regional, sem direito de voto, os presidentes de outros órgãos regionais ou locais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/12-2024-837135332), em vigor a partir de 2024-04-01

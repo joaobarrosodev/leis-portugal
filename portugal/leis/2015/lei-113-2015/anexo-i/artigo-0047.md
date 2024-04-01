@@ -1,27 +1,25 @@
-###### Artigo 47.º — Sociedades de profissionais
+###### Artigo 47.º — Sociedades profissionais de arquitetura
 
-1 - Os arquitetos estabelecidos em território nacional podem exercer em grupo a profissão, desde que constituam ou ingressem como sócios em sociedades profissionais de arquitetos.
+1 - Os arquitetos podem constituir ou ingressar como sócios em sociedades profissionais de arquitetura, nos termos de regime próprio.
 
-2 - Podem ainda ser sócios de sociedades de profissionais de arquitetura:
+2 - (Revogado.)
 
-a) As sociedades de profissionais de arquitetura, previamente constituídas e inscritas como membros da Ordem;
+3 - (Revogado.)
 
-b) As organizações associativas de profissionais equiparadas de arquitetos, constituídas noutro Estado membro da União Europeia ou do Espaço Económico Europeu, cujo capital e direitos de voto caibam maioritariamente aos profissionais em causa.
+4 - (Revogado.)
 
-3 - O requisito de capital referido na alínea b) do número anterior não é aplicável caso a organização associativa não disponha de capital social.
+5 - Um sócio profissional só pode participar em sociedades profissionais de arquitetura caso não esteja impedido de exercer a atividade de arquiteto por decisão judicial ou disciplinar, nem se encontre em situação de incompatibilidade ou impedimento.
 
-4 - O juízo de equiparação referido na alínea b) do n.º 2 é regido:
+6 - (Revogado.)
 
-a) Quanto a nacionais de Estado membro da União Europeia ou do Espaço Económico Europeu, pelo n.º 4 do artigo 1.º da Lei n.º 9/2009, de 4 de março, alterada pelas Leis n.os 41/2012, de 28 de agosto, e 25/2014, de 2 de maio;
+7 - Os membros do órgão executivo das sociedades profissionais de arquitetura devem respeitar os princípios e regras deontológicos, a autonomia técnica e científica e as garantias conferidas aos arquitetos pela lei e pelo presente Estatuto.
 
-b) Quanto a nacionais de países terceiros cujas qualificações tenham sido obtidas fora de Portugal, pelo regime de reciprocidade internacionalmente vigente.
+8 - Sem prejuízo do disposto na Lei n.º 53/2015, de 11 de junho, que estabelece o regime jurídico da constituição e funcionamento das sociedades de profissionais que estejam sujeitas a associações públicas profissionais, podem ser sócios, gerentes ou administradores das sociedades profissionais de arquitetura as pessoas que não possuam as qualificações profissionais exigidas para o exercício da profissão de arquiteto, ficando vinculados aos deveres deontológicos aplicáveis aos arquitetos, designadamente aos deveres de sigilo, quando existam, estando ainda obrigados a respeitar a autonomia técnica e científica e as garantias conferidas aos arquitetos pela lei e pelo presente Estatuto.
 
-5 - As sociedades de arquitetos gozam dos direitos e estão sujeitas aos deveres aplicáveis aos profissionais membros da Ordem que sejam compatíveis com a sua natureza, estando nomeadamente sujeitas aos princípios e regras deontológicos constantes do presente Estatuto.
+9 - As sociedades profissionais de arquitetura podem exercer, a título secundário, quaisquer atividades que não sejam incompatíveis com a atividade de arquitetos, em relação às quais não se verifique impedimento nos termos do presente Estatuto, não estando essas atividades sujeitas ao controlo da Ordem.
 
-6 - Às sociedades de profissionais não é reconhecida capacidade eleitoral.
+10 - As sociedades profissionais de arquitetura constituídas em Portugal podem ser sociedades civis ou assumir qualquer forma jurídica admissível por lei para o exercício de atividades comerciais.
 
-7 - Os membros do órgão executivo das sociedades profissionais de arquitetos, independentemente da sua qualidade de membros da Ordem, devem respeitar os princípios e regras deontológicos, a autonomia técnica e científica e as garantias conferidas aos arquitetos pela lei e pelo presente Estatuto.
+11 - A constituição e o funcionamento das sociedades de profissionais consta de diploma próprio.
 
-8 - As sociedades profissionais de arquitetos podem exercer, a título secundário, quaisquer atividades que não sejam incompatíveis com a atividade de arquitetos, em relação às quais não se verifique impedimento nos termos do presente Estatuto, não estando essas atividades sujeitas ao controlo da Ordem.
-
-9 - A constituição e o funcionamento das sociedades de profissionais consta de diploma próprio.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/12-2024-837135332), em vigor a partir de 2024-04-01

@@ -7,3 +7,9 @@ a) Atuar de forma que o seu trabalho, como criação artística e técnica, cont
 b) Utilizar processos e adotar soluções capazes de assegurar a qualidade da construção, o bem-estar e a segurança das pessoas;
 
 c) Favorecer a integração social, estimulando a participação dos cidadãos no debate arquitetónico e no processo decisório em tudo o que respeita ao ambiente.
+
+d) Observar, cumprir e promover o cumprimento das normas legais e regulamentares aplicáveis, incluindo as normas urbanísticas;
+
+e) Ter em consideração, na elaboração dos projetos, os fatores sociais, ambientais e paisagísticos relevantes.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/12-2024-837135332), em vigor a partir de 2024-04-01

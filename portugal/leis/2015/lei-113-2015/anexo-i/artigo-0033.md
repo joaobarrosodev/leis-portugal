@@ -1,7 +1,9 @@
 ###### Artigo 33.º — Colégios
 
-1 - Podem ser constituídos colégios com funções de estudo, formação e divulgação, no domínio da arquitetura, sempre que estejam em causa áreas com características técnicas e científicas particulares, que assumam importância cultural, social ou económica e impliquem uma especialização do conhecimento ou da prática profissional.
+1 - A criação de especialidades e a composição, competências e modo de funcionamento de colégios são definidos em regulamento aprovado pela assembleia geral, mediante proposta do conselho diretivo nacional e parecer vinculativo do conselho de supervisão, o qual apenas produz efeitos após homologação pelo membro do Governo responsável pela área do ordenamento do território.
 
-2 - A qualidade de membro do colégio não diferencia o arquiteto dos demais arquitetos não inscritos no referido colégio, nomeadamente quanto à possibilidade de, em exclusivo, praticar qualquer ato da profissão, ainda que lhe seja outorgada a qualificação de especialista.
+2 - (Revogado.)
 
-3 - Os colégios referidos nos números anteriores não constituem colégios de especialidade para efeitos do disposto no n.º 2 do artigo 14.º da Lei n.º 2/2013, de 10 de janeiro, sendo a respetiva constituição e modo de funcionamento definidos por regulamento interno.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/12-2024-837135332), em vigor a partir de 2024-04-01

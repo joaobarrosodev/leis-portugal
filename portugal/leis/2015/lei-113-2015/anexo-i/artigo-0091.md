@@ -1,6 +1,6 @@
 ###### Artigo 91.º — Informação na Internet
 
-Para além da informação referida no n.º 3 do artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho, e no n.º 4 do artigo 19.º da Diretiva n.º 2000/31/CE, do Parlamento Europeu e do Conselho, de 8 de junho de 2000, relativa a certos aspetos legais dos serviços da sociedade de informação, em especial do comércio eletrónico, no mercado interno, a Ordem deve disponibilizar ao público em geral, através do seu sítio eletrónico na Internet, informação sobre:
+Para além da informação referida no n.º 3 do artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho, e no n.º 4 do artigo 19.º da Diretiva n.º 2000/31/CE, do Parlamento Europeu e do Conselho, de 8 de junho de 2000, a Ordem deve disponibilizar ao público em geral, através do seu sítio eletrónico na Internet, informação sobre:
 
 a) O regime de acesso e exercício da profissão;
 
@@ -28,6 +28,8 @@ iii) A situação de suspensão ou interdição temporária do exercício da ati
 
 iv) A informação relativa às sociedades de profissionais ou outras formas de organização associativa de profissionais para que prestem serviços no Estado membro de origem, caso prestem serviços nessa qualidade;
 
-g) O registo atualizado das sociedades de arquitetos e de outras formas de organização associativa inscritas com a respetiva designação, sede, número de inscrição e número de identificação fiscal ou equivalente;
+g) (Revogada.)
 
 h) O registo atualizado dos demais prestadores de serviços de arquitetura.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/12-2024-837135332), em vigor a partir de 2024-04-01

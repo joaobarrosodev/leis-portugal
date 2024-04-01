@@ -16,6 +16,12 @@ e) O conselho de disciplina nacional;
 
 f) O conselho fiscal.
 
+g) O conselho de supervisão;
+
+h) O provedor dos destinatários dos serviços;
+
+i) Os colégios de especialidade, quando existam.
+
 3 - São órgãos regionais:
 
 a) As assembleias regionais;
@@ -23,3 +29,5 @@ a) As assembleias regionais;
 b) Os conselhos diretivos regionais;
 
 c) Os conselhos de disciplina regionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/12-2024-837135332), em vigor a partir de 2024-04-01

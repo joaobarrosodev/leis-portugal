@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Estatuto da Ordem dos Arquitetos](anexo-i/anexo.md)
 
 ### Capítulo I — Disposições gerais
@@ -78,6 +80,10 @@
 
 [Artigo 25.º — Competências do conselho fiscal](anexo-i/artigo-0025.md)
 
+[Artigo 25.º-A — Conselho de supervisão](anexo-i/artigo-0025-a.md)
+
+[Artigo 25.º-B — Competências do conselho de supervisão](anexo-i/artigo-0025-b.md)
+
 #### Secção III — Órgãos regionais
 
 [Artigo 26.º — Composição e funcionamento das assembleias regionais](anexo-i/artigo-0026.md)
@@ -94,7 +100,7 @@
 
 #### Secção IV — Outras estruturas
 
-[Artigo 32.º — Provedor da arquitetura](anexo-i/artigo-0032.md)
+[Artigo 32.º — Provedor dos destinatários dos serviços](anexo-i/artigo-0032.md)
 
 [Artigo 33.º — Colégios](anexo-i/artigo-0033.md)
 
@@ -124,15 +130,17 @@
 
 ### Capítulo VI — Exercício da profissão
 
-[Artigo 44.º — Exercício da profissão](anexo-i/artigo-0044.md)
+[Artigo 44.º — Atos da profissão de arquiteto](anexo-i/artigo-0044.md)
 
 [Artigo 45.º — Direitos do arquiteto](anexo-i/artigo-0045.md)
 
 [Artigo 46.º — Modos de exercício da profissão](anexo-i/artigo-0046.md)
 
-[Artigo 47.º — Sociedades de profissionais](anexo-i/artigo-0047.md)
+[Artigo 47.º — Sociedades profissionais de arquitetura](anexo-i/artigo-0047.md)
 
-[Artigo 48.º — Organizações associativas de profissionais de outros Estados membros](anexo-i/artigo-0048.md)
+[Artigo 48.º — Organizações associativas de profissionais de outros Estados-Membros](anexo-i/artigo-0048.md)
+
+[Artigo 48.º-A — Sociedades multidisciplinares](anexo-i/artigo-0048-a.md)
 
 [Artigo 49.º — Outros prestadores de serviços de arquitetura](anexo-i/artigo-0049.md)
 
@@ -168,7 +176,7 @@
 
 [Artigo 62.º — Responsabilidade disciplinar dos profissionais em livre prestação de serviços](anexo-i/artigo-0062.md)
 
-[Artigo 63.º — Responsabilidade disciplinar das sociedades profissionais](anexo-i/artigo-0063.md)
+[Artigo 63.º — Responsabilidade disciplinar das sociedades profissionais de arquitetura e das sociedades multidisciplinares](anexo-i/artigo-0063.md)
 
 [Artigo 64.º — Prescrição do procedimento disciplinar](anexo-i/artigo-0064.md)
 
@@ -243,6 +251,16 @@
 [Artigo 94.º — Tutela](anexo-i/artigo-0094.md)
 
 [Artigo 95.º — Controlo jurisdicional](anexo-i/artigo-0095.md)
+
+[Anexo II — Republicação do Decreto-Lei n.º 176/98, de 3 de julho](anexo-ii/anexo.md)
+
+[Artigo 1.º — Objeto](anexo-ii/artigo-0001.md)
+
+[Artigo 2.º — Disposições transitórias](anexo-ii/artigo-0002.md)
+
+[Artigo 3.º — Revogação](anexo-ii/artigo-0003.md)
+
+## ESTATUTO DA ORDEM DOS ARQUITETOS
 
 ### Capítulo I — Disposições gerais
 

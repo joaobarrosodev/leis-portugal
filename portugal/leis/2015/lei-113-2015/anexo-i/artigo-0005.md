@@ -10,4 +10,8 @@ b) A titularidade do grau de mestre em arquitetura ou no domínio da arquitetura
 
 c) A titularidade de um grau académico superior estrangeiro no domínio da arquitetura a que tenha sido conferida equivalência aos graus a que se referem as alíneas a) ou b) ou que tenham sido reconhecidos com o nível destes.
 
-3 - Podem ainda inscrever-se como membros efetivos as sociedades de profissionais de arquitetura e as organizações associativas de profissionais de outros Estados membros.
+3 - (Revogado.)
+
+4 - Em casos excecionais, e por despacho do membro do Governo responsável pela tutela, podem ser atribuídos de forma transitória os títulos profissionais de arquiteto a arquitetos cuja formação tenha sido obtida num Estado terceiro, desde que reconhecida por um Estado-Membro da União Europeia, ouvida a Ordem.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/12-2024-837135332), em vigor a partir de 2024-04-01
