@@ -13,3 +13,5 @@ c) Elaborar propostas para apreciação e deliberação dos respetivos conselhos
 d) Apresentar os orçamentos e os relatórios de contas e atividades aos conselhos regionais para aprovação, de acordo com as necessidades e prioridades das suas áreas de intervenção, ouvidas as delegações e os delegados das suas circunscrições.
 
 3 - Os agrupamentos de delegações podem promover reuniões a nível dos vários conselhos regionais, ou mesmo a nível nacional, para discussão e aprovação de conclusões e propostas a apresentar aos órgãos da Ordem dos Advogados, através dos conselhos regionais.
+
+> Alterado pelo/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326)

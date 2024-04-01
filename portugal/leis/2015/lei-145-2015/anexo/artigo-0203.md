@@ -2,6 +2,64 @@
 
 1 - São reconhecidas em Portugal, na qualidade de advogados, e como tal autorizadas a exercer a respetiva profissão, nos termos dos artigos subsequentes, as pessoas que, nos respetivos países membros da União Europeia e do Espaço Económico Europeu, estejam autorizadas a exercer as atividades profissionais com um dos títulos profissionais seguintes:
 
-(ver documento original)
+Na Bélgica - Avocat/Advocaat/Rechtsanwalt;
+
+Na Dinamarca - Advokat;
+
+Na Alemanha - Rechtsanwalt;
+
+Na Grécia - dijgcóqoy;
+
+Em Espanha - Abogado/Advocat/Avogado/Abokatu;
+
+Em França - Avocat;
+
+Na Irlanda - Barrister/Solicitor;
+
+Em Itália - Avvocato;
+
+No Luxemburgo - Avocat;
+
+Nos Países Baixos - Advocaat;
+
+Na Áustria - Rechtsanwalt;
+
+Na Finlândia - Asianajaja/Advokat;
+
+Na Suécia - Advokat;
+
+Na Chéquia - Advokát;
+
+Na Estónia - Vandeadvokaat;
+
+No Chipre - dijgcóqoy;
+
+Na Letónia - Zverinats advokáts;
+
+Na Lituânia - Advokatas;
+
+Na Hungria - Ügyvéd;
+
+Em Malta - Avukat/Prokuratur Legali;
+
+Na Polónia - Advwokat/Radca prawny;
+
+Na Eslovénia - Odvetnik/Odvetnica;
+
+Na Eslováquia - Advokát/Komer*y' právnik;
+
+Na Bulgária - [advacat];
+
+Na Roménia - Avocat;
+
+Na Croácia - Odvjetnik, Odvjetnica;
+
+Na Islândia - Lögmaour;
+
+No Liechtenstein - Rechtsanwalt;
+
+Na Noruega - Advokat.
 
 2 - O mesmo regime de reconhecimento vale para os advogados de outros países que gozam de liberdade de prestação de serviços segundo o direito da União Europeia.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01

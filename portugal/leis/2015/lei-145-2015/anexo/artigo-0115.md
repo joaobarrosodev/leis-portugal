@@ -1,6 +1,6 @@
 ###### Artigo 115.º — Infrações disciplinares
 
-1 - Comete infração disciplinar o advogado ou advogado estagiário que, por ação ou omissão, violar dolosa ou culposamente algum dos deveres consagrados no presente Estatuto, nos respetivos regulamentos e nas demais disposições legais aplicáveis.
+1 - Comete infração disciplinar quem, por ação ou omissão, violar dolosa ou culposamente algum dos deveres consagrados no presente Estatuto, nos respetivos regulamentos e nas demais disposições legais aplicáveis.
 
 2 - A tentativa é punível.
 
@@ -13,3 +13,5 @@ b) Grave, quando o arguido viole de forma séria os deveres profissionais a que 
 c) Muito grave, quando o arguido viole os deveres profissionais a que está adstrito no exercício da advocacia, afetando com a sua conduta, de tal forma, a dignidade e o prestígio profissional, que fique definitivamente inviabilizado o exercício da advocacia.
 
 4 - As infrações disciplinares previstas no presente Estatuto e demais disposições legais e regulamentares aplicáveis são puníveis a título de dolo ou negligência.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01

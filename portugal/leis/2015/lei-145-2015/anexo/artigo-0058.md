@@ -8,4 +8,8 @@ b) Velar pelo cumprimento, por parte dos advogados e advogados estagiários com 
 
 c) Submeter à aprovação da assembleia regional o orçamento para o ano civil seguinte e as contas do ano anterior, bem como o respetivo relatório de atividades;
 
-d) Exercer as demais atribuições que a lei e os regulamentos lhes confiram.
+d) Elaborar um relatório anual de atividades, a submeter ao conselho de supervisão;
+
+e) Exercer as demais atribuições que a lei e os regulamentos lhes confiram.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01

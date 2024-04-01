@@ -28,4 +28,6 @@ iii) A situação de suspensão ou interdição temporária do exercício da ati
 
 iv) A informação relativa às sociedades de profissionais ou outras formas de organização associativa de profissionais para que prestem serviços no Estado membro de origem, caso aqui prestem serviços nessa qualidade;
 
-g) Registo atualizado de sociedades de advogados e de outras formas de organização associativa inscritas com a respetiva designação, sede, número de inscrição e número de identificação fiscal ou equivalente.
+g) (Revogada.)
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01

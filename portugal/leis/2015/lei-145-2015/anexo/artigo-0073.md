@@ -11,3 +11,5 @@
 5 - Quando a entidade empregadora seja pessoa de direito privado, qualquer dos contraentes pode solicitar ao conselho geral parecer sobre a validade das cláusulas ou de atos praticados na execução do contrato, o qual tem carácter vinculativo.
 
 6 - Em caso de litígio, o parecer referido no número anterior é obrigatório.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01

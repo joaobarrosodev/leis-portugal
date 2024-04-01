@@ -41,3 +41,5 @@ b) Sociedades de responsabilidade limitada, RL.
 14 - Nas sociedades de responsabilidade limitada, apenas a sociedade responde pelas dívidas sociais, até ao limite do seguro de responsabilidade civil obrigatório.
 
 15 - Às sociedades de advogados é aplicável o regime fiscal previsto para as sociedades constituídas sob a forma comercial.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01

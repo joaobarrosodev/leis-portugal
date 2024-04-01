@@ -12,10 +12,12 @@
 
 6 - Se nenhuma das listas concorrentes a bastonário e conselho geral obtiver o número de votos referidos no número anterior, procede-se a segundo sufrágio, a realizar até ao vigésimo dia subsequente à primeira votação, ao qual concorrem as duas listas mais votadas no primeiro sufrágio.
 
-7 - A eleição para os conselhos de deontologia é efetuada de forma a assegurar a representação proporcional de acordo com o método da média mais alta de Hondt.
+7 - (Revogado.)
 
 8 - Não é impedimento à candidatura:
 
 a) A bastonário, o facto de o candidato ter pertencido em mandatos anteriores ao conselho geral;
 
 b) A um determinado órgão, o facto de o candidato ter sido membro deste em mandatos anteriores por inerência de funções.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01

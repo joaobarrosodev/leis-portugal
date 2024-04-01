@@ -29,3 +29,5 @@ d) Solicitar informações dos resultados das inspeções efetuadas aos tribunai
 e) Proceder à criação de núcleos de apoio à formação de advogados e advogados estagiários;
 
 f) Criar e desenvolver os meios adequados ao combate à procuradoria ilícita, sem prejuízo do disposto na alínea u) do n.º 1 do artigo 54.º
+
+> Alterado pelo/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326)

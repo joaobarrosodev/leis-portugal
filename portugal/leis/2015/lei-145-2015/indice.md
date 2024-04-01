@@ -108,7 +108,7 @@
 
 [Artigo 39.º — Presidente da Ordem dos Advogados](anexo/artigo-0039.md)
 
-[Artigo 40.º — Competência](anexo/artigo-0040.md)
+[Artigo 40.º — Competências e obrigações](anexo/artigo-0040.md)
 
 #### Secção V — Presidente do conselho superior
 
@@ -130,7 +130,19 @@
 
 [Artigo 47.º — Reuniões](anexo/artigo-0047.md)
 
-#### Secção VIII — Conselho fiscal
+#### Secção VIII — Conselho de supervisão
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01
+
+[Artigo 47.º-A — Composição](anexo/artigo-0047-a.md)
+
+[Artigo 47.º-B — Competência](anexo/artigo-0047-b.md)
+
+[Artigo 47.º-C — Independência](anexo/artigo-0047-c.md)
+
+#### Secção IX — Conselho fiscal
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01
 
 [Artigo 48.º — Composição](anexo/artigo-0048.md)
 
@@ -138,23 +150,31 @@
 
 [Artigo 50.º — Reuniões do conselho fiscal](anexo/artigo-0050.md)
 
-#### Secção IX — Assembleias regionais
+#### Secção X — Assembleias regionais
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01
 
 [Artigo 51.º — Constituição e competência](anexo/artigo-0051.md)
 
 [Artigo 52.º — Reuniões](anexo/artigo-0052.md)
 
-#### Secção X — Conselhos regionais
+#### Secção XI — Conselhos regionais
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01
 
 [Artigo 53.º — Constituição](anexo/artigo-0053.md)
 
 [Artigo 54.º — Competência](anexo/artigo-0054.md)
 
-#### Secção XI — Presidentes dos conselhos regionais
+#### Secção XII — Presidentes dos conselhos regionais
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01
 
 [Artigo 55.º — Competência](anexo/artigo-0055.md)
 
-#### Secção XII — Conselhos de deontologia
+#### Secção XIII — Conselhos de deontologia
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01
 
 [Artigo 56.º — Composição](anexo/artigo-0056.md)
 
@@ -162,11 +182,15 @@
 
 [Artigo 58.º — Competência](anexo/artigo-0058.md)
 
-#### Secção XIII — Presidentes dos conselhos de deontologia
+#### Secção XIV — Presidentes dos conselhos de deontologia
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01
 
 [Artigo 59.º — Competência](anexo/artigo-0059.md)
 
-#### Secção XIV — Delegações
+#### Secção XV — Delegações
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01
 
 [Artigo 60.º — Assembleias locais](anexo/artigo-0060.md)
 
@@ -178,7 +202,9 @@
 
 [Artigo 64.º — Competência dos agrupamentos de delegações, das delegações e dos delegados](anexo/artigo-0064.md)
 
-#### Secção XV — Provedor dos clientes
+#### Secção XVI — Provedor dos destinatários dos serviços
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01
 
 [Artigo 65.º — Designação e funções](anexo/artigo-0065.md)
 
@@ -188,11 +214,15 @@
 
 [Artigo 66.º — Exercício da advocacia em território nacional](anexo/artigo-0066.md)
 
+[Artigo 66.º-A — Atos da profissão de advogado](anexo/artigo-0066-a.md)
+
 [Artigo 67.º — Mandato forense](anexo/artigo-0067.md)
 
 [Artigo 68.º — Consulta jurídica](anexo/artigo-0068.md)
 
 [Artigo 69.º — Liberdade de exercício](anexo/artigo-0069.md)
+
+[Artigo 69.º-A — Serviços jurídicos em linha](anexo/artigo-0069-a.md)
 
 [Artigo 70.º — Título profissional de advogado e advogado especialista](anexo/artigo-0070.md)
 
@@ -488,6 +518,8 @@
 
 [Artigo 194.º — Inscrição no estágio](anexo/artigo-0194.md)
 
+[Artigo 194.º-A — Taxas aplicáveis ao estágio](anexo/artigo-0194-a.md)
+
 [Artigo 195.º — Duração do estágio, suas fases e prova de agregação](anexo/artigo-0195.md)
 
 [Artigo 196.º — Competência e deveres dos advogados estagiários](anexo/artigo-0196.md)
@@ -530,7 +562,11 @@
 
 [Artigo 212.º — Outros prestadores de serviços de advocacia](anexo/artigo-0212.md)
 
-### Capítulo VI — Sociedades de advogados
+### Capítulo VI — Advogados e advogados estagiários
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01
+
+[Artigo 212.º-A — Sociedades profissionais e multidisciplinares](anexo/artigo-0212-a.md)
 
 [Artigo 213.º — Sociedades de advogados](anexo/artigo-0213.md)
 

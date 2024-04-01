@@ -9,3 +9,5 @@
 4 - Para efeitos do disposto no n.º 1, presumem-se juristas de reconhecido mérito designadamente os juristas que tenham efetivamente prestado atividade profissional por, pelo menos, 10 anos consecutivos.
 
 5 - Os juristas de reconhecido mérito, mestres e outros doutores em Direito inscritos na Ordem dos Advogados nos termos do presente artigo podem praticar apenas atos de consulta jurídica, sendo-lhes aplicável, com as necessárias adaptações, as disposições do presente Estatuto e demais regulamentos.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01

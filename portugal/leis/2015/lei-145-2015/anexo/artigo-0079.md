@@ -2,4 +2,6 @@
 
 1 - No exercício da sua profissão, o advogado tem o direito de solicitar em qualquer tribunal ou repartição pública o exame de processos, livros ou documentos que não tenham caráter reservado ou secreto, bem como de requerer, oralmente ou por escrito, que lhe sejam fornecidas fotocópias ou passadas certidões, sem necessidade de exibir procuração.
 
-2 - Os advogados, quando no exercício da sua profissão, têm preferência para ser atendidos por quaisquer trabalhadores a quem devam dirigir-se e têm o direito de ingresso nas secretarias, designadamente nas judiciais.
+2 - Os advogados e os advogados estagiários, quando no exercício da sua profissão, têm preferência para ser atendidos por quaisquer trabalhadores a quem devam dirigir-se e têm o direito de ingresso nas secretarias, designadamente nas judiciais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01

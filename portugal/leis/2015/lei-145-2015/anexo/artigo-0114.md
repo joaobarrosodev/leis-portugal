@@ -8,4 +8,8 @@
 
 4 - A punição com a sanção de expulsão não faz cessar a responsabilidade disciplinar do advogado relativamente às infrações por ele cometidas antes da decisão definitiva que tenha aplicado aquela sanção.
 
-5 - Os profissionais que prestem serviços em território nacional em regime de livre prestação de serviços e as sociedades de advogados são equiparados aos advogados para efeitos disciplinares, com as especificidades constantes do n.º 10 do artigo 130.º
+5 - Os profissionais que prestem serviços em território nacional em regime de livre prestação de serviços são equiparados aos advogados para efeitos disciplinares, com as especificidades constantes do n.º 10 do artigo 130.º
+
+6 - As sociedades de advogados e as sociedades multidisciplinares, e os respetivos sócios, estão sujeitas à jurisdição e regime disciplinares da Ordem dos Advogados, nos termos do presente Estatuto e da lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), em vigor a partir de 2024-04-01

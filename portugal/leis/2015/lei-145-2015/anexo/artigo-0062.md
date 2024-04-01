@@ -7,3 +7,5 @@
 3 - As assembleias locais são convocadas e presididas pelo respetivo presidente da delegação ou, na falta desta, pelo delegado da Ordem dos Advogados na comarca.
 
 4 - À convocação e funcionamento das assembleias locais é aplicável, com as necessárias adaptações, o regime estabelecido nos artigos 34.º a 37.º
+
+> Alterado pelo/a [Lei n.º 6/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326)
