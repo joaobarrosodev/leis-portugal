@@ -32,4 +32,10 @@ b) ISO 7811;
 
 c) ISO 10373;
 
-d) ICAO 9303.
+d) ICAO 9303;
+
+e) ISO 14443;
+
+f) Regulamento (UE) 2019/1157 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que visa reforçar a segurança dos bilhetes de identidade dos cidadãos da União e dos títulos de residência emitidos aos cidadãos da União e seus familiares que exercem o direito à livre circulação.
+
+> Alterado pelo/a ANEXO II do/a [Portaria n.º 126/2024/1 - Diário da República n.º 64/2024, Série I de 2024-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/126-2024-858167927), em vigor a partir de 2024-04-02, produz efeitos a partir de 2024-06-10
