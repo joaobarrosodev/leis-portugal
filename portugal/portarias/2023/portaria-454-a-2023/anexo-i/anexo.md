@@ -1,6 +1,4 @@
-## Anexo — (a que se refere o n.º 3 do artigo 17.º)
-
-Lista de USF modelo A e UCSP que transitam a USF modelo B
+## Anexo I — (a que se refere o n.º 3 do artigo 17.º)
 
 |  | Nome da USF modelo B |
 | --- | --- |
@@ -228,4 +226,4 @@ Lista de USF modelo A e UCSP que transitam a USF modelo B
 | 221 | VitaSaurium. |
 | 222 | Viver Saúde. |
 
-117203293
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 127-A/2024/1 - Diário da República n.º 64/2024, Suplemento, Série I de 2024-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/127-a-2024-858522279), em vigor a partir de 2024-04-02, produz efeitos a partir de 2024-01-01

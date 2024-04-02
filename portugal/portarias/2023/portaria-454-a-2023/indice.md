@@ -52,4 +52,8 @@
 
 [Artigo 20.º — Entrada em vigor e produção de efeitos](artigo-0020.md)
 
-[Anexo — (a que se refere o n.º 3 do artigo 17.º)](anexo-i/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo I — (a que se refere o n.º 3 do artigo 17.º)](anexo-i/anexo.md)
+
+[Anexo II — (a que se refere n.º 5 do artigo 17.º)](anexo-ii/anexo.md)
