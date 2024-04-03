@@ -14,4 +14,6 @@ e) «Terrenos gravemente degradados», os terrenos que, durante um período impo
 
 f) «Terrenos agrícolas», os terrenos de cultura tal como definidos pelo Painel Intergovernamental sobre as Alterações Climáticas (PIAC);
 
-g) «Terrenos gravemente degradados», uma estimativa das emissões e da redução das emissões de GEE num determinado modo de produção de biocombustível, biolíquido ou combustível biomássico, que é representativo do consumo da União.
+g) ‘Valor típico’, uma estimativa das emissões e da redução das emissões de GEE num determinado modo de produção de biocombustível, biolíquido ou combustível biomássico, que é representativo do consumo da União.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2024/1 - Diário da República n.º 65/2024, Série I de 2024-04-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2024-858576219), em vigor a partir de 2024-04-03
