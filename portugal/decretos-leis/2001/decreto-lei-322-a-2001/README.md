@@ -47,3 +47,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-12-10 | Decreto-Lei n.º 109-D/2021 |
 | 2023-10-29 | Decreto-Lei n.º 41/2023 |
 | 2024-01-04 | Decreto-Lei n.º 114-D/2023 |
+| 2024-04-04 | Decreto-Lei n.º 28/2024 |

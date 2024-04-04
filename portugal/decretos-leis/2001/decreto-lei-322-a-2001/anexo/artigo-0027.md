@@ -40,7 +40,7 @@
 
 3.7 - Pela prática dos atos compreendidos no regime especial de constituição online de sociedades, com ou sem nomeação de órgãos sociais ou secretário da sociedade e com opção por pacto ou ato constitutivo elaborado pelos interessados - (euro) 360;
 
-3.8 - Os emolumentos previstos nos n.os 3.5 e 3.6 têm um valor único e incluem a verificação da admissibilidade e aprovação de firma e ainda o custo da publicação obrigatória do registo.
+3.8 - Os emolumentos previstos nos n.os 3.6 e 3.7 têm um valor único e incluem o custo da aprovação eletrónica e automática da firma, nos termos do artigo 50.º-A do Decreto-Lei n.º 129/98, de 13 de maio, bem como a publicação obrigatória do registo.
 
 4 - Regime especial de criação imediata de representações permanentes:
 
@@ -119,6 +119,8 @@ previstos para as fotocópias não certificadas;
 registo e procedimento realizados ao abrigo do n.º 5 do artigo 26.º do Decreto-Lei n.º 116/2008, de 4
 
 de Julho, são facturados de forma agrupada no final de cada operação especial de registo.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 28/2024 - Diário da República n.º 66/2024, Série I de 2024-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2024-858631717), em vigor a partir de 2024-04-04, produz efeitos a partir de 2024-03-31
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 54/2017 - Diário da República n.º 107/2017, Série I de 2017-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2017-107458728), em vigor a partir de 2017-07-01
 
