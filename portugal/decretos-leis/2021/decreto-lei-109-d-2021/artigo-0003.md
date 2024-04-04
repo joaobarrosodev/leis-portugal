@@ -1,21 +1,11 @@
-###### Artigo 3.º — Pedido online
+###### Artigo 3.º — Procedimento
 
-1 - Os interessados no registo online de representações permanentes de sociedades com sede no estrangeiro formulam o seu pedido online, efetuando, entre outros atos que se mostrem necessários, o pagamento, através de meios eletrónicos, dos encargos que se mostrem devidos.
+1 - Os interessados no registo online de representações permanentes de sociedades com sede no estrangeiro formulam o seu pedido online, através do sítio na Internet a que se refere o artigo anterior.
 
-2 - Para o registo de criação de representação permanente e para o registo da designação e poderes dos respetivos representantes, os interessados devem enviar, através do sítio na Internet a que se refere o artigo anterior, entre outros que se venham a mostrar necessários, os seguintes documentos:
+2 - (Revogado.)
 
-a) Documentos comprovativos da sua legitimidade para o ato;
+3 - (Revogado.)
 
-b) Documento comprovativo da existência jurídica da sociedade que cria a representação permanente, quando não se trate de sociedade com sede num Estado-Membro;
+4 - (Revogado.)
 
-c) Documento comprovativo da deliberação da sociedade representada que aprova a criação da representação permanente, o seu objeto, a sua denominação, o local da representação, o capital afeto quando exigível e a data de encerramento do exercício social;
-
-d) Documento comprovativo da designação dos representantes da representação permanente e respetivos poderes e, quando deste não constem, declaração da aceitação da designação e declaração da qual conste não terem conhecimento de circunstâncias suscetíveis de os inibir para a ocupação do cargo;
-
-e) Cópia do contrato de sociedade da sociedade representada, completo e atualizado;
-
-f) Documento comprovativo da existência jurídica da sociedade representada.
-
-3 - Os interessados podem formular, através do sítio na Internet a que se refere o artigo anterior, pedidos de registo relativos a factos posteriores à criação da representação permanente, devendo enviar os documentos que comprovem os factos a registar.
-
-4 - Sem prejuízo da competência para certificação de fotocópias atribuída por lei a outras entidades, para efeitos de registo online de representações permanentes de sociedades com sede noutro Estado-Membro da União Europeia os respetivos gerentes, administradores e secretários podem, quando os promovam, certificar a conformidade dos documentos eletrónicos por si entregues, através do sítio na Internet, com os documentos originais em suporte de papel.
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 28/2024 - Diário da República n.º 66/2024, Série I de 2024-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2024-858631717), em vigor a partir de 2024-04-04, produz efeitos a partir de 2024-03-31

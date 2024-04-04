@@ -10,7 +10,7 @@
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
 
-[Artigo 3.º — Pedido online](artigo-0003.md)
+[Artigo 3.º — Procedimento](artigo-0003.md)
 
 [Artigo 4.º — Validação e apreciação do pedido](artigo-0004.md)
 
@@ -41,3 +41,5 @@
 [Artigo 15.º — Norma revogatória](artigo-0015.md)
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
+
+[Assinatura](assinatura.md)
