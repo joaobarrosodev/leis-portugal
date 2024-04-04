@@ -20,7 +20,7 @@
 
 [Artigo 6.º — Da competência em razão do objecto](artigo-0006.md)
 
-[Artigo 7.º — Conhecimento da incompetência](artigo-0007.md)
+[Artigo 7.º — Conhecimento e efeito da incompetência](artigo-0007.md)
 
 #### Secção II — Da competência em razão do valor, da matéria e do território
 
