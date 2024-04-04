@@ -12,7 +12,7 @@
 
 [Artigo 4.º — Interessados](artigo-0004.md)
 
-[Artigo 5.º — Autenticação e assinatura eletrónicas](artigo-0005.md)
+[Artigo 5.º — Procedimento](artigo-0005.md)
 
 [Artigo 6.º — Pedido on-line](artigo-0006.md)
 
@@ -24,7 +24,7 @@
 
 [Artigo 10.º — Validação do pedido](artigo-0010.md)
 
-[Artigo 11.º — Prazo de apreciação do pedido](artigo-0011.md)
+[Artigo 11.º — Prazos do procedimento](artigo-0011.md)
 
 [Artigo 12.º — Diligências subsequentes](artigo-0012.md)
 

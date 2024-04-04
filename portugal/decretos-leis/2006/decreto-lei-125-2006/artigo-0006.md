@@ -34,6 +34,8 @@ d) Declaração de aceitação dos gerentes ou administradores das sociedades po
 
 7 - Os interessados podem formular, através do sítio na Internet, pedidos de registo relativos a factos posteriores à constituição da sociedade, devendo enviar os documentos que comprovem os factos a registar.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 28/2024 - Diário da República n.º 66/2024, Série I de 2024-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2024-858631717), em vigor a partir de 2024-04-04, produz efeitos a partir de 2024-03-31
+
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 109-D/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-d-2021-175659839), em vigor a partir de 2021-12-10
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 33/2011 - Diário da República n.º 46/2011, Série I de 2011-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2011-279421), em vigor a partir de 2011-04-06
