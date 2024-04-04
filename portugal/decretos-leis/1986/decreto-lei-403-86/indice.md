@@ -52,6 +52,8 @@
 
 [Artigo 14.º — Oponibilidade a terceiros](anexo/artigo-0014.md)
 
+[Artigo 14.º-A — Página eletrónica da entidade](anexo/artigo-0014-a.md)
+
 [Artigo 15.º — Factos sujeitos a registo obrigatório](anexo/artigo-0015.md)
 
 [Artigo 16.º — Remessa das relações mensais dos actos notariais e decisões judiciais](anexo/artigo-0016.md)
