@@ -1,6 +1,6 @@
-###### Artigo 35.º — Procedimento aplicável aos equipamentos de rádio que representem riscos a nível nacional
+###### Artigo 35.º — Procedimento aplicável aos equipamentos de rádio que apresentam risco de não cumprir, ou não cumprem, requisitos essenciais
 
-1 - Quando as autoridades de fiscalização do mercado considerarem que um equipamento de rádio representa risco para a saúde ou segurança das pessoas ou para outros aspetos da proteção do interesse público previstos no presente decreto-lei, devem efetuar uma avaliação do equipamento de rádio em causa abrangendo todos os requisitos relevantes previstos no presente decreto-lei.
+1 - Quando as autoridades de fiscalização do mercado considerarem que um equipamento de rádio representa risco para a saúde ou segurança das pessoas ou para outros aspetos da proteção do interesse público previstos no presente decreto-lei, ou não cumpre, pelo menos, um dos requisitos essenciais aplicáveis previstos no artigo 4.º, devem efetuar uma avaliação do equipamento de rádio em causa abrangendo todos os requisitos relevantes previstos no presente decreto-lei.
 
 2 - Os operadores económicos envolvidos devem cooperar com as autoridades de fiscalização do mercado.
 
@@ -45,5 +45,7 @@ c) Das suas objeções, em caso de desacordo com a medida nacional adotada.
 13 - Se, no prazo de três meses a contar da receção das informações referidas no n.º 7, os Estados-Membros ou a Comissão Europeia não tiverem levantado objeções a uma medida provisória tomada por um Estado-Membro, considera-se que essa medida é justificada.
 
 14 - As autoridades de fiscalização do mercado devem assegurar a aplicação imediata de medidas restritivas adequadas, incluindo a retirada do equipamento de rádio do mercado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 30/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2024-859517102), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-10-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 87/2022 - Diário da República n.º 249/2022, Série I de 2022-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2022-205378557), em vigor a partir de 2022-12-29

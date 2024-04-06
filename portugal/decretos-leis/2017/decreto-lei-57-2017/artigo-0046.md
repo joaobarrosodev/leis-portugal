@@ -6,11 +6,19 @@ a) A falta de aviso que indique que o equipamento de rádio apresentado em açã
 
 2 - Constituem contraordenações graves:
 
-a) A disponibilização no mercado de equipamento de rádio sem marcação CE aposta no próprio equipamento, na respetiva placa de identificação ou na embalagem, ou cujas marcações CE não sejam visíveis, legíveis e indeléveis, em violação do disposto na alínea a) do n.º 2 do artigo 14.º;
+a) A disponibilização no mercado de equipamentos de rádio referidos no n.º 4 do artigo 4.º juntamente com um dispositivo de carregamento sem oferecer a possibilidade de os mesmos equipamentos serem adquiridos sem qualquer dispositivo de carregamento, em violação do disposto no artigo 4.º-A;
 
-b) A disponibilização no mercado de equipamento de rádio que não se encontre acompanhado de instruções e de informações de segurança redigidas em português e em linguagem clara, compreensível e inteligível pelos consumidores e por outros utilizadores finais, em violação do disposto na alínea b) do n.º 2 do artigo 14.º;
+b) A disponibilização no mercado de equipamento de rádio sem marcação CE aposta no próprio equipamento, na
 
-c) O incumprimento de qualquer das obrigações previstas na alínea c) do n.º 2 do artigo 14.º, exceto a prevista na alínea b) do número seguinte.
+respetiva placa de identificação ou na embalagem, ou cujas marcações CE não sejam visíveis, legíveis e indeléveis, em violação do disposto na alínea a) do n.º 2 do artigo 14.º;
+
+c) A disponibilização no mercado de equipamento de rádio que não se encontre acompanhado de instruções e de informações de segurança redigidas em português e em linguagem clara, compreensível e inteligível pelos consumidores e por outros utilizadores finais, em violação do disposto na alínea b) do n.º 2 do artigo 14.º;
+
+d) O incumprimento de qualquer das obrigações previstas na alínea c) do n.º 2 do artigo 14.º, exceto a prevista na alínea b) do número seguinte.
+
+e) A disponibilização no mercado de equipamentos de rádio sem as informações previstas na alínea u) do n.º 1 do artigo 11.º exibidas num rótulo nos termos da alínea v) do n.º 1 do artigo 11.º, em violação do disposto na alínea k) do n.º 2 do artigo 14.º;
+
+f) A disponibilização no mercado de equipamentos de rádio que não contenham a informação sobre se o equipamento inclui ou não um dispositivo de carregamento, indicada de forma gráfica, mediante um pictograma nos termos da alínea w) do n.º 1 do artigo 11.º, em violação do disposto na alínea l) do n.º 2 do artigo 14.º
 
 3 - Constituem contraordenações muito graves:
 
@@ -70,6 +78,8 @@ d) Se praticadas por média empresa, de (euro) 5 000 a (euro) 50 000;
 
 e) Se praticadas por grande empresa, de (euro) 12 500 a (euro) 125 000.
 
-7 - Sendo praticadas as contraordenações previstas nas alíneas a), b) e c) do n.º 2 e nas alíneas a), b), c), d), e), h) e j) do n.º 3 pode ser aplicada a sanção acessória de perda a favor do Estado dos equipamentos.
+7 - Sendo praticadas as contraordenações previstas nas alíneas a) a f) do n.º 2 e nas alíneas a), b), c), d), e), h) e j) do n.º 3, pode ser aplicada a sanção acessória de perda a favor do Estado dos equipamentos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 30/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2024-859517102), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-10-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 87/2022 - Diário da República n.º 249/2022, Série I de 2022-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2022-205378557), em vigor a partir de 2022-12-29

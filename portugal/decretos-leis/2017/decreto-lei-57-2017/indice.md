@@ -12,6 +12,8 @@
 
 [Artigo 4.º — Requisitos essenciais](artigo-0004.md)
 
+[Artigo 4.º-A — Possibilidade de aquisição de equipamentos de rádio sem dispositivo de carregamento](artigo-0004-a.md)
+
 [Artigo 5.º — Informações sobre a conformidade das combinações de equipamentos de rádio e software](artigo-0005.md)
 
 [Artigo 6.º — Registo dos tipos de equipamentos de rádio em certas categorias](artigo-0006.md)
@@ -80,7 +82,7 @@
 
 [Artigo 34.º — Fiscalização do mercado da União Europeia e controlo dos equipamentos de rádio que entram no mercado da União Europeia](artigo-0034.md)
 
-[Artigo 35.º — Procedimento aplicável aos equipamentos de rádio que representem riscos a nível nacional](artigo-0035.md)
+[Artigo 35.º — Procedimento aplicável aos equipamentos de rádio que apresentam risco de não cumprir, ou não cumprem, requisitos essenciais](artigo-0035.md)
 
 [Artigo 36.º — Procedimento de salvaguarda da União Europeia](artigo-0036.md)
 
@@ -125,6 +127,8 @@
 [Assinatura](assinatura.md)
 
 [Anexo I — [a que se refere a alínea a) do n.º 1 do artigo 2.º]](anexo-i/anexo.md)
+
+[Anexo I-A — Especificações e informações relativas ao carregamento aplicáveis a determinadas categorias ou classes de equipamentos de rádio](anexo-i-a/anexo.md)
 
 [Anexo II — [a que se referem a alínea a) do n.º 4 e a alínea a) do n.º 5 do artigo 17.º e as alíneas f) e i) do n.º 3 do artigo 44.º]](anexo-ii/anexo.md)
 

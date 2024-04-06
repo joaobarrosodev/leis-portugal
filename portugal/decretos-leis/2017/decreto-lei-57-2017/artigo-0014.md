@@ -24,6 +24,12 @@ i) Facultar, em língua facilmente compreensível pelas autoridades de fiscaliza
 
 j) Cooperar com as autoridades de fiscalização do mercado, a pedido destas, em todas as ações de eliminação dos riscos decorrentes de equipamentos de rádio que tenham disponibilizado no mercado.
 
+k) Assegurar que, quando disponibiliza equipamentos de rádio a que se refere o n.º 4 do artigo 4.º, tais equipamentos contêm as informações previstas na alínea u) do n.º 1 do artigo 11.º exibidas num rótulo nos termos da alínea v) do n.º 1 do artigo 11.º;
+
+l) Assegurar que, quando disponibiliza a consumidores e a outros utilizadores finais equipamentos de rádio referidos no n.º 4 do artigo 4.º, a informação sobre se o equipamento inclui ou não um dispositivo de carregamento é indicada de forma gráfica, mediante um pictograma nos termos da alínea w) do n.º 1 do artigo 11.º
+
 3 - O distribuidor é considerado fabricante para efeitos do presente decreto-lei, ficando sujeito aos deveres previstos no artigo 11.º, sempre que coloque no mercado equipamentos de rádio em seu nome ou ao abrigo de uma marca sua, ou altere os equipamentos de rádio já colocados no mercado de tal modo que a conformidade com o presente decreto-lei possa ser afetada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 30/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2024-859517102), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-10-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 87/2022 - Diário da República n.º 249/2022, Série I de 2022-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2022-205378557), em vigor a partir de 2022-12-29
