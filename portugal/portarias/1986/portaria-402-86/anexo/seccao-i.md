@@ -4,7 +4,7 @@ VI
 
 (Composição)
 
-1 - O conselho de administração é constituído por quatro membros efectivos, todos com direito a voto quando em exercício efectivo de funções, dois dos quais em representação do IEFP e outros dois em representação da CDC.
+1 - O conselho de administração é constituído por quatro membros efetivos, todos com direito a voto quando em exercício efetivo de funções, dois dos quais em representação do IEFP, I. P., e outros dois em representação dos segundos outorgantes.
 
 2 - Além destes, existirá um membro suplente por cada outorgante.
 
@@ -47,3 +47,5 @@ VIII
 3 - De cada reunião será lavrada acta, que será aprovada e assinada na reunião seguinte pelos membros presentes.
 
 > Nota: [Anexo, Portaria n.º 149/2024/1 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/portaria/149-2024-859517113) O adicional ao protocolo entra em vigor depois de assinado pelas entidades outorgantes e homologado pelo membro do Governo responsável pela área do trabalho, solidariedade e segurança social, ou por quem tiver competência por ele delegada.
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 149/2024/1 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/portaria/149-2024-859517113), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-03-21

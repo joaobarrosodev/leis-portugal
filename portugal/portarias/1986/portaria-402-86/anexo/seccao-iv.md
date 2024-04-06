@@ -4,7 +4,7 @@ XIV
 
 (Composição)
 
-1 - A comissão de fiscalização e verificação de contas é constituída por quatro membros, cabendo a cada um dos outorgantes a indicação de dois membros.
+1 - A comissão de fiscalização e verificação de contas é constituída por três membros, um em representação do IEFP, I. P., e os outros dois em representação dos segundos outorgantes.
 
 2 - A presidência da comissão de fiscalização e verificação de contas caberá a um dos membros que actua em representação do primeiro outorgante.
 
@@ -43,3 +43,5 @@ XVI
 6 - Os membros da comissão de fiscalização e verificação de contas poderão assistir, individual ou conjuntamente e sem direito a voto, às reuniões do conselho de administração sempre que o presidente deste o entenda conveniente.
 
 > Nota: [Anexo, Portaria n.º 149/2024/1 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/portaria/149-2024-859517113) O adicional ao protocolo entra em vigor depois de assinado pelas entidades outorgantes e homologado pelo membro do Governo responsável pela área do trabalho, solidariedade e segurança social, ou por quem tiver competência por ele delegada.
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 149/2024/1 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/portaria/149-2024-859517113), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-03-21

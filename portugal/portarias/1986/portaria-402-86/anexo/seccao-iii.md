@@ -4,7 +4,7 @@ XI
 
 (Composição)
 
-1 - O conselho técnico-pedagógico é constituído por cinco membros: o director do Centro e dois representantes de cada outorgante.
+1 - O conselho técnico-pedagógico é constituído por quatro membros, o diretor do Centro e um representante de cada outorgante.
 
 2 - A presidência do conselho técnico-pedagógico cabe ao director do CEARTE, o qual será substituído, nas suas ausências ou impedimentos, por um dos outros membros do conselho, em quem delegará os necessários poderes.
 
@@ -37,3 +37,5 @@ XIII
 3 - As deliberações do conselho técnico-pedagógico tomadas por maioria de votos dos seus membros, cabendo ao presidente, em caso de empate, voto de qualidade.
 
 > Nota: [Anexo, Portaria n.º 149/2024/1 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/portaria/149-2024-859517113) O adicional ao protocolo entra em vigor depois de assinado pelas entidades outorgantes e homologado pelo membro do Governo responsável pela área do trabalho, solidariedade e segurança social, ou por quem tiver competência por ele delegada.
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 149/2024/1 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/portaria/149-2024-859517113), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-03-21

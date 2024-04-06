@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo — Protocolo para a criação do Centro de Formação Profissional de Artesanato](anexo/anexo.md)
+
 [Capítulo I — Disposições gerais](anexo/capitulo-i.md)
 
 [Capítulo II — Estrutura orgânica](anexo/capitulo-ii.md)
