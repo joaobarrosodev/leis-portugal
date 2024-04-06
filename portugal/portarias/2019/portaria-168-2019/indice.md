@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTOS DA AGÊNCIA NACIONAL PARA A QUALIFICAÇÃO E O ENSINO PROFISSIONAL, I. P.
 
 [Artigo 1.º — Unidades orgânicas](anexo/artigo-0001.md)
@@ -19,3 +21,5 @@
 [Artigo 4.º — Departamento de qualificação de adultos](anexo/artigo-0004.md)
 
 [Artigo 5.º — Departamento do catálogo nacional de qualificações](anexo/artigo-0005.md)
+
+[Artigo 6.º — Departamento de Gestão Financeira](anexo/artigo-0006.md)

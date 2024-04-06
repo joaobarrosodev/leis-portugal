@@ -6,8 +6,12 @@ a) O departamento de qualificação de jovens;
 
 b) O departamento de qualificação de adultos;
 
-c) O departamento do catálogo nacional de qualificações.
+c) O departamento do catálogo nacional de qualificações;
 
-2 - Por deliberação do conselho diretivo podem ainda ser criadas, modificadas ou extintas unidades flexíveis, designadas por divisões ou gabinetes, integradas ou não em unidades orgânicas nucleares, cujo número não pode exceder o limite máximo de quatro unidades, sendo as respetivas competências definidas e aprovadas pelo mesmo órgão.
+d) O Departamento de Gestão Financeira.
 
-3 - A gestão financeira, patrimonial, administrativa e de recursos humanos integra uma ou duas unidades orgânicas flexíveis previstas no número anterior.
+2 - Por deliberação do conselho diretivo podem ainda ser criadas, modificadas ou extintas unidades flexíveis, designadas por divisões ou gabinetes, integradas ou não em unidades orgânicas nucleares, cujo número não pode exceder o limite máximo de cinco unidades, sendo as respetivas competências definidas e aprovadas pelo mesmo órgão.
+
+3 - A gestão de recursos humanos integra uma das unidades orgânicas flexíveis previstas no número anterior e a gestão de projetos e de financiamento europeu uma ou duas dessas unidades orgânicas flexíveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 142/2024/1 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/portaria/142-2024-859517106), em vigor a partir de 2024-04-06

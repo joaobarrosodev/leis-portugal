@@ -1,0 +1,1 @@
+O Ministro das Finanças, Mário José Gomes de Freitas Centeno, em 24 de maio de 2019. - O Secretário de Estado da Educação, João Miguel Marques da Costa, em 27 de maio de 2019. - O Secretário de Estado do Emprego, Miguel Filipe Pardal Cabrita, em 28 de maio de 2019.
