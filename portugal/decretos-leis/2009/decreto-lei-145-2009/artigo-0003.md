@@ -109,3 +109,5 @@ oo) «Relatório final de investigação clínica» a descrição, os resultados
 pp) «Relatório sumário periódico» o tipo de relatório, previamente acordado entre o fabricante e a autoridade competente, utilizado para notificar incidentes com o mesmo dispositivo, de uma forma consolidada, quando a causa do incidente já é perfeitamente conhecida ou já foi implementada a acção correctiva de segurança adequada;
 
 qq) «Subcategoria de dispositivos» o conjunto de dispositivos que tenham áreas comuns de utilização prevista ou tecnologia comum.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04

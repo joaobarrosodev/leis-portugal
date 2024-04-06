@@ -53,3 +53,5 @@ b) Procedimento relativo ao exame CE de tipo referido no anexo xii do presente d
 14 - A recusa ou omissão de dados respeitantes à avaliação referida no número anterior é considerada como não cumprimento dos requisitos essenciais.
 
 15 - A autoridade competente pode, mediante pedido devidamente justificado, e sempre que tal utilização contribua para a protecção da saúde, autorizar a colocação no mercado e a entrada em serviço de dispositivos específicos que ainda não tenham sido objecto dos procedimentos de avaliação da conformidade legalmente exigíveis.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04

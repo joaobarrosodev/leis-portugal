@@ -11,3 +11,5 @@ c) Dados obtidos de acordo com o processo de vigilância definido nos artigos 27
 d) Dados relacionados com as investigações clínicas referidos no capítulo v.
 
 2 - Enquanto não estiver implementada a base de dados europeia, a regulamentar por portaria do membro do Governo responsável pela área da saúde, a colocação no mercado ou entrada em serviço de qualquer dispositivo é notificada pelo fabricante ou mandatário à autoridade competente, juntamente com os elementos referidos no n.º 3 do artigo 11.º
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04

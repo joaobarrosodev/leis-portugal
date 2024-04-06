@@ -8,6 +8,8 @@
 
 4 - Caso o volume de negócios a considerar nos termos dos números anteriores respeite a um período inferior ao do ano económico do infrator ou a infração seja praticada no primeiro exercício de atividade, são apenas considerados os limites máximos e mínimos da coima, previstos no n.º 1 do artigo anterior.
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
+
 > Revogado pelo/a Artigo 181.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 
 > Aditado pelo/a Artigo 13.º do/a [Lei n.º 51/2014 - Diário da República n.º 162/2014, Série I de 2014-08-25](https://diariodarepublica.pt/dr/detalhe/lei/51-2014-56346571), em vigor a partir de 2014-08-26

@@ -19,3 +19,5 @@ e) A necessidade de verificar aspectos relacionados com o abastecimento, incluin
 4 - Salvo no caso dos dispositivos médicos que utilizem produtos de base relativamente aos quais tenha sido emitido o certificado relativo à EET, os organismos notificados solicitam, por intermédio da respectiva autoridade competente, o parecer e as conclusões das autoridades nacionais competentes dos restantes Estados membros sobre a avaliação por estas efectuadas, em matéria de análise do risco e de gestão do risco, dos tecidos ou derivados que, segundo o fabricante. se destinem a ser incorporados no dispositivo médico.
 
 5 - Antes da emissão do certificado de exame de concepção ou do certificado de exame CE de tipo, os organismos notificados devem apreciar quaisquer observações recebidas no prazo de 12 semanas a partir da data em que tiver sido solicitado o parecer das autoridades nacionais.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04

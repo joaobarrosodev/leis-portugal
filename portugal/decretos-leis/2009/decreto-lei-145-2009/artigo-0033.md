@@ -9,3 +9,5 @@
 4 - Caso a vistoria não tenha lugar no prazo de 60 dias a contar da data de recepção da notificação, o notificante pode iniciar a actividade, ficando sujeito a vistoria posterior e à decisão sobre essa mesma vistoria.
 
 5 - O prazo referido no número anterior suspende-se sempre que ao requerente sejam solicitados elementos ou esclarecimentos adicionais ou exigida a correcção de deficiências.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04

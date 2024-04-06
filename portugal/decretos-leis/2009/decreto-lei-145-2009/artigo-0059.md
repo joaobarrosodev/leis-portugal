@@ -11,3 +11,5 @@ a) Sobre o registo dos responsáveis pela colocação dos dispositivos no mercad
 b) Destinadas aos utilizadores transmitidas pelo fabricante, pelo mandatário ou pelo distribuidor relacionadas com medidas ao abrigo do n.º 3 do artigo 27.º;
 
 c) Contidas em certificados emitidos, alterados, complementados, suspensos ou retirados.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04

@@ -24,4 +24,6 @@
 
 12 - O disposto nos n.os 9 e 10 aplica-se igualmente nos casos em que a aposição da marcação CE tiver sido efectuada indevidamente, embora de acordo com os procedimentos estabelecidos no presente decreto-lei, mas em produtos por ele não abrangidos.
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
+
 > Rectificado pelo/a [Declaração de Rectificação n.º 60-A/2009 - Diário da República n.º 157/2009, Suplemento n.º 1, Série I de 2009-08-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320), em vigor a partir de 2010-03-21

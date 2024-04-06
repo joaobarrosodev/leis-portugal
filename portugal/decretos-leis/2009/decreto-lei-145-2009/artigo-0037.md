@@ -11,3 +11,5 @@ b) Instalações e equipamentos adequados e com capacidade para assegurar uma bo
 3 - As regras relativas às boas práticas de distribuição por grosso de dispositivos médicos são estabelecidas por portaria do membro do Governo responsável pela área da saúde a emitir no prazo de um ano.
 
 4 - Até à adopção da portaria prevista no número anterior, são aplicáveis, com as devidas adaptações, as disposições da Portaria n.º 348/98, de 15 de Junho, com excepção do disposto no segundo parágrafo do n.º 1.1 do anexo da referida portaria.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04

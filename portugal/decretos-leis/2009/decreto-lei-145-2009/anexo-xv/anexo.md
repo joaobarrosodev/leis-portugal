@@ -71,3 +71,5 @@ f) Os resultados dos cálculos de concepção, dos controlos e dos ensaios técn
 4 - As informações contidas nas declarações referidas no presente anexo devem ser conservadas pelo fabricante ou pelo responsável pela colocação do dispositivo no mercado durante um período mínimo de quinze anos a partir do fabrico do último dispositivo.
 
 5 - Em relação aos dispositivos feitos por medida, o fabricante compromete-se a criar e manter actualizado um processo de análise sistemática da experiência adquirida com os dispositivos na fase de pós-produção, incluindo as disposições referidas no anexo xvi, e de desenvolver meios adequados para a aplicação de quaisquer acções de correcção necessárias, compromisso esse que inclui a obrigação de o fabricante informar as autoridades competentes sobre os incidentes referidos no artigo 27.º do presente decreto-lei, assim que deles tiver conhecimento.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04

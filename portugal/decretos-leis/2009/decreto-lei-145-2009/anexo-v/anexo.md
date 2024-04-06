@@ -123,3 +123,5 @@ Parte V
 Aplicação aos dispositivos que incorporem uma substância derivada do sangue humano na acepção da alínea b) do n.º 2 do artigo 2.º
 
 7 - Uma vez concluído o fabrico de cada lote do dispositivo do tipo referido na alínea b) do n.º 2 do artigo 2.º do decreto-lei de que o presente anexo é parte integrante, o fabricante informa o organismo notificado da validação desse lote, transmitindo-lhe certificado oficial de validação do lote da substância derivada do sangue humano utilizada nesse dispositivo, elaborado e redigido pelo laboratório designado, nos termos do disposto no n.º 2 do artigo 114.º da Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro (artigo 135.º, n.º 4, do Decreto-Lei n.º 176/2006, de 30 de Agosto).
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04

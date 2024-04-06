@@ -27,3 +27,5 @@ i) «Produtos de base» as matérias-primas ou qualquer outro produto de origem 
 4 - O colagénio, gelatina e sebo utilizados no fabrico de dispositivos médicos respeitam, pelo menos, os requisitos necessários para serem considerados próprios para consumo humano.
 
 5 - O presente capítulo não se aplica aos dispositivos referidos no n.º 2 que não se destinem a entrar em contacto com o corpo humano ou que se destinem a entrar em contacto apenas com pele intacta.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04

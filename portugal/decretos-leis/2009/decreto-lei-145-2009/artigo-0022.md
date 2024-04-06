@@ -28,4 +28,6 @@ b) Os outros organismos notificados abrangidos pelas Directivas n.os 90/385/CEE 
 
 12 - O organismo notificado fornece, a pedido, todas as informações e documentação, incluindo os documentos orçamentais, necessárias para permitir à autoridade competente verificar o cumprimento dos requisitos enunciados no anexo xvii do presente decreto-lei, do qual faz parte integrante.
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
+
 > Rectificado pelo/a [Declaração de Rectificação n.º 60-A/2009 - Diário da República n.º 157/2009, Suplemento n.º 1, Série I de 2009-08-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320), em vigor a partir de 2010-03-21

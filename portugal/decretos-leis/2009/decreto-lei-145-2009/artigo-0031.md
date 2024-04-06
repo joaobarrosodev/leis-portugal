@@ -11,3 +11,5 @@ b) Instalações e equipamentos adequados e com capacidade para assegurar o fabr
 3 - Os requisitos mínimos relativos ao fabrico de dispositivos médicos são estabelecidos em portaria do membro do Governo responsável pela área da saúde, a emitir no prazo de um ano.
 
 4 - Até à adopção da portaria referida no número anterior é aplicável a Norma Europeia EN ISO 13485:2003.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04

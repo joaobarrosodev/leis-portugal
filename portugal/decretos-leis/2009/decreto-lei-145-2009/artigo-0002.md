@@ -37,3 +37,5 @@ g) Aos órgãos, tecidos ou células de origem animal, excepto se se tratarem de
 8 - As obrigações que resultam do presente decreto-lei, para os fabricantes, aplicam-se igualmente à pessoa singular ou colectiva que monta, acondiciona, executa, renova, remodela, altera o tipo ou rotula um ou vários produtos prefabricados ou destinados a um dispositivo com vista à sua colocação no mercado em seu próprio nome.
 
 9 - O disposto no número anterior não se aplica às entidades que, não sendo fabricantes, montem ou adaptem a um doente específico dispositivos já colocados no mercado, em conformidade com a respectiva finalidade.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04

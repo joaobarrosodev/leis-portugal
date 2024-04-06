@@ -83,3 +83,5 @@ C - Organismo notificado
 7.1 - Os outros organismos notificados podem obter uma cópia dos certificados de exame CE de tipo ou dos seus aditamentos, sendo os anexos dos certificados colocados à disposição dos outros organismos notificados mediante pedido fundamentado e após informação do fabricante.
 
 7.2 - O fabricante ou o seu mandatário deve conservar, conjuntamente com a documentação técnica, um exemplar dos certificados de exame CE de tipo e dos respectivos aditamentos durante, pelo menos, quinze anos a contar da última data de fabrico do dispositivo.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04

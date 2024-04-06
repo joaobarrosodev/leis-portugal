@@ -37,3 +37,5 @@ c) A aptidão necessária para redigir os certificados, registos e relatórios q
 6 - O organismo notificado deve subscrever um seguro de responsabilidade civil, em termos a regulamentar por portaria conjunta dos membros do Governo responsáveis pela área das finanças e da saúde, a menos que essa responsabilidade seja assumida pelo Estado com base no seu direito interno ou que as inspecções sejam directamente efectuadas pelo Estado membro.
 
 7 - O pessoal do organismo notificado é obrigado a segredo profissional, excepto perante as autoridades administrativas competentes do Estado em que exerce a sua actividade, no que se refere a todas as informações obtidas no exercício das suas funções, no âmbito do presente decreto-lei.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04

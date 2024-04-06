@@ -15,3 +15,5 @@ d) Outras informações que a experiência demonstre deverem ser notificadas.
 3 - Após proceder a uma avaliação, se possível juntamente com o fabricante ou o seu mandatário, a autoridade competente deve, sem prejuízo do disposto no artigo 29.º, informar de imediato a Comissão Europeia e os outros Estados membros sobre as medidas adoptadas para minimizar a recorrência dos incidentes referidos no n.º 1.
 
 4 - A comunicação à Comissão e aos outros Estados membros prevista no número anterior inclui informação sobre os incidentes subjacentes.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04

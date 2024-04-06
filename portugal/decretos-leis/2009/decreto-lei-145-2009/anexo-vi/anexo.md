@@ -117,3 +117,5 @@ Aplicação aos dispositivos da classe iia
 6.3 - Na escolha da amostra ou amostras representativas, o organismo notificado deve ter em consideração a novidade da tecnologia, as semelhanças de concepção, de tecnologia e de métodos de fabrico e de esterilização, a finalidade e os resultados de quaisquer avaliações anteriores relevantes (nomeadamente sobre as propriedades físicas, químicas ou biológicas) que tenham sido realizadas em conformidade com a presente directiva e deve documentar e manter à disposição das entidades com competência de fiscalização a análise das amostras escolhidas.
 
 6.4 - O organismo notificado procede à avaliação de outras amostras no âmbito da fiscalização referida no n.º 4.2.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04

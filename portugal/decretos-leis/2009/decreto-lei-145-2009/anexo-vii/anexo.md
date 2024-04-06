@@ -42,4 +42,6 @@ Declaração CE de conformidade
 
 6.1 - Caso o presente anexo seja aplicado com o procedimento referido nos anexos iv, v ou vi do presente decreto-lei, a declaração CE de conformidade, referida nos citados anexos, deve constituir uma declaração única e, no que respeita à declaração baseada no presente anexo, o fabricante deve assegurar e declarar que a concepção dos produtos obedece às disposições do presente decreto-lei que lhes são aplicáveis.
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
+
 > Rectificado pelo/a [Declaração de Rectificação n.º 60-A/2009 - Diário da República n.º 157/2009, Suplemento n.º 1, Série I de 2009-08-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320), em vigor a partir de 2010-03-21

@@ -15,3 +15,5 @@ e) Portaria n.º 342/97, de 21 de Maio;
 f) Portaria n.º 196/2004, de 1 de Março.
 
 2 - As referências feitas em diplomas legais ou regulamentares em vigor a normas revogadas consideram-se feitas às normas correspondentes do presente decreto-lei.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04

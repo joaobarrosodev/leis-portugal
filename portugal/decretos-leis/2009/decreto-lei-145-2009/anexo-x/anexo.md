@@ -151,3 +151,5 @@ e) A data de fabrico ou a última revisão das instruções de utilização.
 20 - A verificação do cumprimento dos requisitos relativos às características e aos níveis de funcionamento do dispositivo, referidos nos n.os 1 a 6, em condições normais de utilização, bem como a avaliação dos efeitos secundários ou indesejáveis, deve ser efectuada com base nos dados clínicos referidos no anexo xvi.
 
 21 - As indicações que devem ser fornecidas ao utilizador e ao doente, nos termos dos n.os 17, 18 e 19 devem ser redigidas em língua portuguesa, de forma legível e indelével, aquando do seu fornecimento ao utilizador final, independentemente de se destinarem ou não a uma utilização profissional, sem prejuízo de poderem ser igualmente redigidas noutras línguas.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04

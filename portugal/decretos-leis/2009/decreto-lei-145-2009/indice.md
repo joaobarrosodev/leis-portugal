@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
@@ -14,11 +16,15 @@
 
 ### Capítulo II — Requisitos para a colocação no mercado e presunção da conformidade
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
+
 [Artigo 5.º — Requisitos para a colocação no mercado](artigo-0005.md)
 
 [Artigo 6.º — Presunção da conformidade](artigo-0006.md)
 
 ### Capítulo III — Marcação CE e procedimentos de avaliação da conformidade
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
 
 [Artigo 7.º — Marcação CE](artigo-0007.md)
 
@@ -30,9 +36,13 @@
 
 ### Capítulo IV — Colocação no mercado
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
+
 [Artigo 11.º — Deveres inerentes à colocação no mercado](artigo-0011.md)
 
 ### Capítulo V — Investigação clínica
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
 
 > Revogado pelo/a Artigo 54.º do/a [Lei n.º 21/2014 - Diário da República n.º 75/2014, Série I de 2014-04-16](https://diariodarepublica.pt/dr/detalhe/lei/21-2014-25344024), em vigor a partir de 2014-06-15
 
@@ -58,9 +68,13 @@
 
 ### Capítulo VI — Organismo notificado
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
+
 [Artigo 22.º — Designação, fiscalização e deveres](artigo-0022.md)
 
 ### Capítulo VII — Utilização de tecidos de origem animal
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
 
 [Artigo 23.º — Dispositivos fabricados mediante a utilização de tecidos de origem animal](artigo-0023.md)
 
@@ -72,15 +86,21 @@
 
 ### Capítulo VIII — Vigilância
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
+
 [Artigo 27.º — Comunicação à autoridade competente](artigo-0027.md)
 
 [Artigo 28.º — Sistema Nacional de Vigilância de Dispositivos Médicos](artigo-0028.md)
 
 ### Capítulo IX — Salvaguarda
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
+
 [Artigo 29.º — Cláusula de salvaguarda](artigo-0029.md)
 
 ### Capítulo X — Fabrico
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
 
 [Artigo 30.º — Notificação](artigo-0030.md)
 
@@ -96,6 +116,8 @@
 
 ### Capítulo XI — Distribuição
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
+
 [Artigo 36.º — Distribuição por grosso](artigo-0036.md)
 
 [Artigo 37.º — Requisitos para a actividade de distribuição por grosso](artigo-0037.md)
@@ -109,6 +131,8 @@
 [Artigo 41.º — Obrigações do distribuidor](artigo-0041.md)
 
 ### Capítulo XII — Protecção da saúde
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
 
 [Artigo 42.º — Medidas especiais de protecção da saúde](artigo-0042.md)
 
@@ -148,6 +172,8 @@
 
 ### Capítulo XIV — Base de dados e confidencialidade
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
+
 [Artigo 58.º — Base de dados europeia](artigo-0058.md)
 
 [Artigo 59.º — Confidencialidade](artigo-0059.md)
@@ -168,6 +194,8 @@
 
 ### Capítulo XVI — Custo dos actos e idioma
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
+
 [Artigo 64.º — Custo dos actos](artigo-0064.md)
 
 [Artigo 65.º — Idioma dos documentos, elementos e informações](artigo-0065.md)
@@ -181,6 +209,8 @@
 [Artigo 68.º — Dispositivos para diagnóstico in vitro de utilização restrita](artigo-0068.md)
 
 ### Capítulo XVIII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
 
 [Artigo 69.º — Prazos](artigo-0069.md)
 

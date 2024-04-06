@@ -91,3 +91,5 @@ D - Disposições administrativas
 7.2 - O fabricante ou o seu mandatário deve conservar, conjuntamente com a documentação técnica, um exemplar dos certificados de exame CE de tipo e dos respectivos aditamentos durante, pelo menos, cinco anos a contar da última data de fabrico do dispositivo.
 
 7.3 - No caso dos dispositivos implantáveis, o período referido no número anterior é de, no mínimo, 15 anos a contar da última data de fabrico do produto.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101), em vigor a partir de 2024-04-06, produz efeitos a partir de 2024-07-04
