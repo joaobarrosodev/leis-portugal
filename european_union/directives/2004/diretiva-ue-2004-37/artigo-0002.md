@@ -4,11 +4,15 @@ Para efeitos da presente directiva, entende-se por
 
 a) «Agente cancerígeno»:
 
-i) qualquer substância ou mistura que preencha os requisitos para ser classificada como agente cancerígeno das categorias 1A ou 1B, previstos no Anexo I do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/ea141693-bab3-11ec-b6f4-01aa75ed71a1.0019.02/DOC_1#E0002)),
+i) qualquer substância ou mistura que preencha os requisitos para ser classificada como agente cancerígeno das categorias 1A ou 1B, previstos no Anexo I do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/b6405fae-280e-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0002)),
 
 ii) qualquer substância, mistura ou processo referidos no Anexo I da presente diretiva, assim como qualquer substância ou mistura resultante de um processo referido nesse anexo;
 
 b) «Agente mutagénico»:
+
+i) qualquer substância ou mistura que preencha os requisitos para ser classificada como agente mutagénico de células germinativas das categorias 1A ou 1B, previstas no anexo I do Regulamento (CE) n.º 1272/2008,
+
+ii) qualquer substância, mistura ou processo referido no anexo I da presente diretiva, assim como qualquer substância ou mistura resultante de um processo referido nesse anexo;
 
 b-A) «Substância tóxica para a reprodução», qualquer substância ou mistura que preencha os requisitos para ser classificada como substância tóxica para a reprodução das categorias 1A ou 1B, previstos no anexo I do Regulamento (CE) n.º 1272/2008;
 

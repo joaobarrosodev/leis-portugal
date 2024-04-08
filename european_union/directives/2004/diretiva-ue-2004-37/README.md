@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-07-10 | DIRETIVA (UE) 2019/130 e mais 1 ato |
 | 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
 | 2022-04-05 | DIRETIVA (UE) 2022/431 |
+| 2024-04-08 | DIRETIVA (UE) 2024/869 |

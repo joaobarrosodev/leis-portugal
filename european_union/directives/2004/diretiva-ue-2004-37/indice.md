@@ -70,9 +70,7 @@
 
 ## ANEXO I
 
-## Lista de substâncias, [►M1](http://publications.europa.eu/resource/celex/32014L0027) misturas◄ e processos
-
-[[alínea a) iii) do artigo 2.º]](anexo-i/alinea-a-iii-do-artigo-2-o.md)
+[Lista de substâncias, misturas e processos [artigo 2.º, alínea a), subalínea ii), e alínea b), subalínea ii)]](anexo-i/lista-de-substancias-misturas-e-processos-artigo-2-o-alinea.md)
 
 ## ANEXO II
 
@@ -112,10 +110,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ea141693-bab3-11ec-b6f4-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Diretiva 2009/148/CE do Parlamento Europeu e do Conselho, de 30 de novembro de 2009, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho (JO L 330 de 16.12.2009, p. 28).
+> ([^1^](http://publications.europa.eu/resource/cellar/b6405fae-280e-11ef-a195-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2009/148/CE do Parlamento Europeu e do Conselho, de 30 de novembro de 2009, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho (JO L 330 de 16.12.2009, p. 28).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ea141693-bab3-11ec-b6f4-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas, que altera e revoga as Diretivas 67/548/CEE e 1999/45/CE, e altera o Regulamento (CE) n.º 1907/2006 (JO L 353 de 31.12.2008, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/b6405fae-280e-11ef-a195-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas, que altera e revoga as Diretivas 67/548/CEE e 1999/45/CE, e altera o Regulamento (CE) n.º 1907/2006 (JO L 353 de 31.12.2008, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ea141693-bab3-11ec-b6f4-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 123 de 12.5.2016, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/b6405fae-280e-11ef-a195-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ea141693-bab3-11ec-b6f4-01aa75ed71a1.0019.02/DOC_1#src.E0004)) O volume 62 das monografias relativas à avaliação dos riscos de cancro nos seres humanos «Pós de madeira e formaldeído», publicado pelo Centro Internacional de Investigação do Cancro, Lyon, 1995, contém uma lista de algumas folhosas.
+> ([^4^](http://publications.europa.eu/resource/cellar/b6405fae-280e-11ef-a195-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição dos produtos químicos (REACH), que cria a Agência Europeia dos Produtos Químicos, que altera a Diretiva 1999/45/CE e revoga o Regulamento (CEE) n.º 793/93 do Conselho e o Regulamento (CE) n.º 1488/94 da Comissão, bem como a Diretiva 76/769/CEE do Conselho e as Diretivas 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE da Comissão (JO L 396 de 30.12.2006, p. 1).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/b6405fae-280e-11ef-a195-01aa75ed71a1.0020.02/DOC_1#src.E0005)) O volume 62 das monografias relativas à avaliação dos riscos de cancro nos seres humanos «Pós de madeira e formaldeído», publicado pelo Centro Internacional de Investigação do Cancro, Lyon, 1995, contém uma lista de algumas folhosas.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/b6405fae-280e-11ef-a195-01aa75ed71a1.0020.02/DOC_1#src.E0023)) Recomenda-se que o nível de chumbo no sangue das mulheres em idade fértil não exceda os valores de referência da população em geral não exposta profissionalmente ao chumbo no respetivo Estado-Membro da UE. Caso não estejam disponíveis níveis de referência nacionais, recomenda-se que os níveis de chumbo no sangue das mulheres em idade fértil não excedam o valor indicativo biológico de 4,5 μg/100 ml.

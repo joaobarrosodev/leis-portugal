@@ -1,4 +1,4 @@
-### [alínea a) iii) do artigo 2.º]
+### Lista de substâncias, misturas e processos [artigo 2.º, alínea a), subalínea ii), e alínea b), subalínea ii)]
 
 1. Fabrico de auramina.
 
@@ -8,7 +8,7 @@
 
 4. Processo do ácido forte durante o fabrico do álcool isopropílico.
 
-5. Trabalhos susceptíveis de provocar a exposição a pó de madeira de folhosas ([^4^](http://publications.europa.eu/resource/cellar/ea141693-bab3-11ec-b6f4-01aa75ed71a1.0019.02/DOC_1#E0004)).
+5. Trabalhos susceptíveis de provocar a exposição a pó de madeira de folhosas ([^5^](http://publications.europa.eu/resource/cellar/b6405fae-280e-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0005)).
 
 6. Trabalhos que impliquem a [**►C2**](http://publications.europa.eu/resource/celex/32017L2398R%2802%29) exposição a poeira de sílica cristalina respirável resultante**◄** de um processo de trabalho.
 
