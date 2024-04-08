@@ -388,7 +388,8 @@
 | Estearato de sódio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Estearato de zinco | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Estearatos de polietilenoglicol com 8-40 unidades de oxietileno | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | A utilizar como excipiente | NENHUMA ENTRADA |
-| Estradiol-17β | NÃO SE APLICA | Todos os mamíferos destinados à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para fins terapêuticos e zootécnicos | NENHUMA ENTRADA |
+| [▼M92](http://publications.europa.eu/resource/celex/32024R0860) ————— |  |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Estreptomicina | Estreptomicina | Todos os ruminantes, suínos, coelhos | 500 μg/kg 500 μg/kg 500 μg/kg 1 000 μg/kg | Músculo Tecido adiposo Fígado Rim | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes anti-infecciosos/antibióticos |
 | Todos os ruminantes | 200 μg/kg | Leite |  |  |  |  |
 | Estricnina | NÃO SE APLICA | Bovinos | LMR não exigido | NÃO SE APLICA | Exclusivamente para administração por via oral em doses que não excedam 0,1 mg/kg de peso corporal | NENHUMA ENTRADA |
@@ -833,10 +834,11 @@
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Salicilato de hidroxietilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos, à excepção de peixes de barbatana | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | Salicilato de metilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos, à excepção de peixes | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
-| [▼M22](http://publications.europa.eu/resource/celex/32012R1191) |  |  |  |  |  |  |
-| Salicilato de sódio | NÃO APLICÁVEL | Bovinos, suínos | LMR não exigido | NÃO APLICÁVEL | Para uso oral. Não utilizar em animais produtores de leite para consumo humano | NENHUMA ENTRADA |
-| Todas as espécies destinadas à produção de alimentos, à exceção de peixes de barbatana | LMR não exigido | NÃO APLICÁVEL | Exclusivamente para uso tópico |  |  |  |
-| Ácido salicílico | Perus | 400 μg/kg 2 500 μg/kg 200 μg/kg 150 μg/kg | Músculo Pele e tecido adiposo em proporções normais Fígado Rim | Não utilizar em animais produtores de ovos para consumo humano | Agentes anti-inflamatórios/ Agentes anti-inflamatórios não esteroides |  |
+| [▼M91](http://publications.europa.eu/resource/celex/32024R0859) |  |  |  |  |  |  |
+| Salicilato de sódio | NÃO SE APLICA | Bovinos, Suínos | LMR não exigido | NÃO SE APLICA | Para uso oral. Não utilizar em animais produtores de leite para consumo humano. | NENHUMA ENTRADA |
+| Todas as espécies destinadas à produção de alimentos, à exceção de peixes | LMR não exigido | Exclusivamente para uso tópico. |  |  |  |  |
+| Ácido salicílico | Perus | 400 μg/kg 2 500 μg/kg 200 μg/kg 150 μg/kg | Músculo Pele e tecido adiposo em proporções naturais Fígado Rim | Não utilizar em animais produtores de ovos para consumo humano. | Agentes anti-inflamatórios/ Agentes anti-inflamatórios não esteroides |  |
+| Aves de capoeira, exceto perus | 250 μg/kg 250 μg/kg 500 μg/kg 1 000 μg/kg | Músculo Pele e tecido adiposo em proporções naturais Fígado Rim |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Salviae folium* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Sambuci flos* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
