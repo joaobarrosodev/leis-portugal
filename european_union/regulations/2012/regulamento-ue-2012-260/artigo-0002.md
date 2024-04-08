@@ -4,19 +4,31 @@ Para efeitos do presente regulamento, entende-se por:
 
 1) «Transferência a crédito»:um serviço de pagamento nacional ou transfronteiriço que consiste em creditar na conta de pagamento de um beneficiário uma operação de pagamento ou uma série de operações de pagamento a partir da conta de pagamento de um ordenante, sendo o crédito efetuado pelo PSP que detenha a conta de pagamento do ordenante com base em instruções deste;
 
+1-A) «Transferência a crédito imediata»:uma transferência a crédito que é executada imediatamente, a qualquer hora do dia e em qualquer dia de calendário;
+
+1-B) «Canal de iniciação de pagamentos»:qualquer método, dispositivo ou procedimento através do qual os ordenantes podem emitir ordens de pagamento com o seu PSP, com vista a uma transferência a crédito, incluindo banca via Internet, uma aplicação bancária móvel, um caixa automático ou de qualquer outra forma nas instalações do PSP;
+
+1-C) «Prestador do serviço de iniciação do pagamento»:um prestador de serviços de iniciação de pagamento na aceção do artigo 4.º, ponto 18, da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/ff7a3e82-f6bc-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0002));
+
+1-D) «Nome do beneficiário»:no caso de uma pessoa singular, o nome e apelido e, no caso de uma pessoa coletiva, a denominação comercial ou social;
+
+1-E) «Medida restritiva financeira individual»:um congelamento de ativos imposto a uma pessoa, organismo ou entidade ou uma proibição de disponibilização de fundos ou recursos económicos a uma pessoa, organismo ou entidade, ou de afetação desses fundos ou recursos económicos ao seu benefício, quer direta quer indiretamente, em virtude de medidas restritivas adotadas nos termos do artigo 215.º do TFUE;
+
+1-F) «Identificador de entidade jurídica»:ou "LEI": um código de referência alfanumérico único, baseado na norma ISO 17442, atribuído a uma entidade jurídica;
+
 2) «Débito direto»:um serviço de pagamento nacional ou transfronteiriço que consiste em debitar a conta de pagamento de um ordenante, sendo a operação de pagamento iniciada pelo beneficiário com base no consentimento do ordenante;
 
 3) «Ordenante»:uma pessoa singular ou coletiva titular de uma conta de pagamento, que autoriza uma ordem de pagamento a partir dessa conta ou, na falta de conta de pagamento do ordenante, uma pessoa singular ou coletiva que emite uma ordem de pagamento a favor da conta de pagamento de um beneficiário;
 
 4) «Beneficiário»:uma pessoa singular ou coletiva que detém uma conta de pagamento e é a destinatária prevista dos fundos objeto de uma operação de pagamento;
 
-5) «Conta de pagamento»:uma conta detida em nome de um ou mais utilizadores de serviços de pagamento que é utilizada para a execução de operações de pagamento;
+5) «Conta de pagamento»:uma conta de pagamento na aceção do artigo 4.º, ponto 12, da Diretiva (UE) 2015/2366;
 
 6) «Sistema de pagamentos»:um sistema de transferência de fundos que se rege por disposições formais e normalizadas e por regras comuns para processamento, compensação ou liquidação de operações de pagamento;
 
 7) «Modelo de pagamentos»:um conjunto único de regras, práticas, normas e orientações de execução acordadas entre PSP para a execução de operações de pagamento a nível da União e no interior dos Estados-Membros e que é separado da infraestrutura ou sistema de pagamentos que serve de base ao seu funcionamento;
 
-8) «PSP»:um prestador de serviços de pagamento de uma das categorias referidas no artigo 1.º, n.º 1, da Diretiva 2007/64/CE ou as pessoas singulares e coletivas referidas no artigo 26.º da mesma diretiva, mas excluindo os organismos enumerados no artigo 2.º da Diretiva 2006/48/CE do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativa ao acesso à atividade das instituições de crédito e ao seu exercício ([^12^](http://publications.europa.eu/resource/cellar/0087a589-daa7-11e3-8cd4-01aa75ed71a1.0016.02/DOC_1#E0012)) que beneficiem de uma isenção ao abrigo do artigo 2.º, n.º 3, da Diretiva 2007/64/CE;
+8) «PSP»:um prestador de serviços de pagamento de uma das categorias referidas no artigo 1.º, n.º 1, da Diretiva 2007/64/CE ou as pessoas singulares e coletivas referidas no artigo 26.º da mesma diretiva, mas excluindo os organismos enumerados no artigo 2.º da Diretiva 2006/48/CE do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativa ao acesso à atividade das instituições de crédito e ao seu exercício ([^3^](http://publications.europa.eu/resource/cellar/ff7a3e82-f6bc-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0003)) que beneficiem de uma isenção ao abrigo do artigo 2.º, n.º 3, da Diretiva 2007/64/CE;
 
 9) «PSU»:uma pessoa singular ou coletiva que utiliza um serviço de pagamento na qualidade de ordenante ou de beneficiário;
 
@@ -44,9 +56,9 @@ Para efeitos do presente regulamento, entende-se por:
 
 21) «Mandato»:a expressão do consentimento e da autorização dados pelo ordenante ao beneficiário e (diretamente, ou indiretamente, por intermédio do beneficiário) ao PSP do ordenante para permitir ao beneficiário iniciar uma cobrança destinada a debitar a conta de pagamento do ordenante especificada e para permitir ao PSP do ordenante executar essas instruções;
 
-22) «Sistema de pagamentos de retalho»:um sistema de pagamentos que tem por finalidade principal processar, compensar e liquidar transferências a crédito ou débitos diretos que sejam geralmente agrupados para efeitos de transmissão e sejam predominantemente de pequeno montante e baixa prioridade, e que não seja um sistema de pagamento de grandes transações;
+22) «Sistema de pagamentos de retalho»:um sistema de pagamentos que tem por finalidade principal processar, compensar e liquidar transferências a crédito ou débitos diretos que sejam predominantemente de pequeno montante, e que não seja um sistema de pagamento de grandes transações;
 
-23) «Microempresa»:uma empresa que, no momento da celebração do contrato de prestação de serviços de pagamento, seja uma empresa na aceção do artigo 1.º e do artigo 2.º, n.^os^ 1 e 3, do anexo da Recomendação 2003/361/CE da Comissão ([^13^](http://publications.europa.eu/resource/cellar/0087a589-daa7-11e3-8cd4-01aa75ed71a1.0016.02/DOC_1#E0013));
+23) «Microempresa»:uma empresa que, no momento da celebração do contrato de prestação de serviços de pagamento, seja uma empresa na aceção do artigo 1.º e do artigo 2.º, n.^os^ 1 e 3, do anexo da Recomendação 2003/361/CE da Comissão ([^4^](http://publications.europa.eu/resource/cellar/ff7a3e82-f6bc-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0004));
 
 24) «Consumidor»:uma pessoa singular que age sem objetivos comerciais, de negócio ou profissionais em contratos de serviços de pagamento;
 

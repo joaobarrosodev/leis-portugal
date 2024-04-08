@@ -2,7 +2,9 @@
 
 1. O presente regulamento estabelece regras para as operações de transferência a crédito e de débito direto expressas em euros na União nos casos em que o prestador de serviços de pagamento do ordenante e o prestador de serviços de pagamento do beneficiário estejam ambos situados na União, ou em que o único prestador de serviços de pagamento («PSP») envolvido na operação de pagamento esteja situado na União.
 
-2. O presente regulamento não se aplica a:
+2.
+
+O presente regulamento não se aplica a:
 
 a) Operações de pagamento efetuadas por conta própria entre PSP ou dentro de PSP, incluindo os respetivos agentes ou sucursais;
 
@@ -14,6 +16,6 @@ d) Operações de pagamento executadas através de dispositivos de telecomunica�
 
 e) Operações de envio de fundos na aceção do artigo 4.º, ponto 13, da Diretiva 2007/64/CE;
 
-f) Operações de pagamento que transfiram moeda eletrónica na aceção do artigo 2.º, ponto 2, da Diretiva 2009/110/CE do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativa ao acesso à atividade das instituições de moeda eletrónica, ao seu exercício e à sua supervisão prudencial ([^11^](http://publications.europa.eu/resource/cellar/0087a589-daa7-11e3-8cd4-01aa75ed71a1.0016.02/DOC_1#E0011)), a menos que essas operações resultem numa transferência a crédito ou num débito direto de ou para uma conta de pagamento identificada por um BBAN ou IBAN.
+f) Operações de pagamento que transfiram moeda eletrónica na aceção do artigo 2.º, ponto 2, da Diretiva 2009/110/CE do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativa ao acesso à atividade das instituições de moeda eletrónica, ao seu exercício e à sua supervisão prudencial ([^1^](http://publications.europa.eu/resource/cellar/ff7a3e82-f6bc-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0001)), a menos que essas operações resultem numa transferência a crédito ou num débito direto de ou para uma conta de pagamento identificada por um BBAN ou IBAN.
 
 3. Caso os modelos de pagamento se baseiem em operações de pagamento por transferência a crédito ou por débito direto mas possuam características ou serviços opcionais adicionais, o presente regulamento aplica-se apenas às transferências a crédito ou aos débitos diretos subjacentes à operação.
