@@ -1,6 +1,8 @@
 ###### Artigo 5.º — Pedidos de autorização
 
-1. Para serem autorizadas como instituições de pagamento, as instituições requerentes devem apresentar um pedido às autoridades competentes do seu Estado-Membro de origem, acompanhado dos seguintes elementos:
+1.
+
+Para serem autorizadas como instituições de pagamento, as instituições requerentes devem apresentar um pedido às autoridades competentes do seu Estado-Membro de origem, acompanhado dos seguintes elementos:
 
 a) Um programa de atividades que indique, nomeadamente, o tipo de serviços de pagamento previsto;
 
@@ -22,7 +24,7 @@ i) Uma descrição dos princípios aplicados e das definições adotadas para a 
 
 j) Um documento relativo à sua política de segurança, incluindo uma avaliação pormenorizada dos riscos relacionados com os seus serviços de pagamento e uma descrição das medidas de controlo da segurança e de redução dos riscos tomadas para proteger devidamente os utilizadores dos serviços de pagamento contra os riscos identificados, incluindo a fraude e a utilização ilícita de dados sensíveis e pessoais;
 
-k) Para as instituições de pagamento sujeitas às obrigações em matéria de luta contra o branqueamento de capitais e o financiamento do terrorismo previstas na Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/4f1c6ee8-bdb3-4e55-a477-0bb9379bf566.0017.02/DOC_2#E0004)) e no Regulamento (UE) 2015/847 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/4f1c6ee8-bdb3-4e55-a477-0bb9379bf566.0017.02/DOC_2#E0005)), uma descrição dos mecanismos de controlo interno estabelecidos para dar cumprimento a essas obrigações;
+k) Para as instituições de pagamento sujeitas às obrigações em matéria de luta contra o branqueamento de capitais e o financiamento do terrorismo previstas na Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/b912e736-fbff-11ee-a251-01aa75ed71a1.0019.02/DOC_1#E0004)) e no Regulamento (UE) 2015/847 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/b912e736-fbff-11ee-a251-01aa75ed71a1.0019.02/DOC_1#E0005)), uma descrição dos mecanismos de controlo interno estabelecidos para dar cumprimento a essas obrigações;
 
 l) Uma descrição da sua estrutura organizativa, designadamente, se aplicável, da forma prevista para utilizar os seus agentes e as suas sucursais, e dos controlos *in loco* e extra loco que preveem realizar sobre eles, pelo menos anualmente, bem como das medidas de externalização previstas, e da sua participação em sistemas de pagamento nacionais ou internacionais;
 
@@ -30,7 +32,7 @@ m) A identidade das pessoas que detenham, direta ou indiretamente, participaçõ
 
 n) A identidade dos diretores e das pessoas responsáveis pela gestão da instituição de pagamento e, se for caso disso, das pessoas responsáveis pela gestão das atividades de serviços de pagamento da instituição de pagamento, bem como prova de que essas pessoas são idóneas e possuem os conhecimentos e a experiência adequados exigidos pelo Estado-Membro de origem da instituição de pagamento para executar serviços de pagamento;
 
-o) Se aplicável, a identidade dos revisores oficiais de contas e das sociedades de revisores oficiais de contas, na aceção da Diretiva 2006/43/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/4f1c6ee8-bdb3-4e55-a477-0bb9379bf566.0017.02/DOC_2#E0006));
+o) Se aplicável, a identidade dos revisores oficiais de contas e das sociedades de revisores oficiais de contas, na aceção da Diretiva 2006/43/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/b912e736-fbff-11ee-a251-01aa75ed71a1.0019.02/DOC_1#E0006));
 
 p) O seu estatuto jurídico e os seus estatutos;
 

@@ -10,12 +10,8 @@ b) Regras que discriminem entre prestadores de serviços de pagamento autorizado
 
 c) Restrições baseadas na forma societária.
 
-2. O n.º 1 não se aplica a:
+2. O n.º 1 não se aplica a sistemas de pagamento constituídos exclusivamente por prestadores de serviços de pagamento pertencentes a um grupo.
 
-a) Sistemas de pagamento designados ao abrigo da Diretiva 98/26/CE;
-
-b) Sistemas de pagamento constituídos exclusivamente por prestadores de serviços de pagamento pertencentes a um grupo.
-
-Para efeitos do primeiro parágrafo, alínea a), os Estados-Membros asseguram que, caso um participante num sistema designado permita que um prestador de serviços de pagamento autorizado ou registado que não seja participante no sistema transmita ordens de transferência através deste, esse participante, quando tal lhe for solicitado, dê essa mesma oportunidade de forma objetiva, proporcionada e não discriminatória a outros prestadores de serviços de pagamento autorizados ou registados, nos termos do n.º 1.
+3. Os Estados-Membros asseguram que, caso um participante num sistema de pagamentos designado nos termos da Diretiva 98/26/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/b912e736-fbff-11ee-a251-01aa75ed71a1.0019.02/DOC_1#E0008)) permita que um prestador de serviços de pagamento autorizado ou registado que não seja participante no sistema transmita ordens de transferência através deste, esse participante, quando tal lhe for solicitado, dê essa mesma oportunidade de forma objetiva, proporcionada e não discriminatória a outros prestadores de serviços de pagamento autorizados ou registados, nos termos do n.º 1 do presente artigo.
 
 O participante apresenta ao prestador de serviços de pagamento requerente a fundamentação de uma eventual recusa.
