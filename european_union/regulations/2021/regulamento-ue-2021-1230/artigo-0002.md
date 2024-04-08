@@ -10,7 +10,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 4) «beneficiário», a pessoa singular ou coletiva que é a destinatária prevista dos fundos objeto de uma operação de pagamento;
 
-5) «prestador de serviços de pagamento», qualquer das categorias de pessoas coletivas referidas no artigo 1.º, n.º 1, da Diretiva (UE) 2015/2366 e as pessoas singulares ou coletivas referidas no artigo 32.º dessa diretiva, com exceção das instituições enumeradas no artigo 2.º, n.º 5, pontos 2 a 23, da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho [([^8])](http://publications.europa.eu/resource/cellar/2b7c281b-f0d1-11eb-a71c-01aa75ed71a1.0019.03/DOC_1#ntr8-L_2021274PT.01002001-E0008), que beneficiem da renúncia de um Estado-Membro exercida ao abrigo do artigo 2.º, n.º 5, da Diretiva (UE) 2015/2366;
+5) «prestador de serviços de pagamento», qualquer das categorias de pessoas coletivas referidas no artigo 1.º, n.º 1, da Diretiva (UE) 2015/2366 e as pessoas singulares ou coletivas referidas no artigo 32.º dessa diretiva, com exceção das instituições enumeradas no artigo 2.º, n.º 5, pontos 2 a 23, da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/cccea9e5-f695-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0001)), que beneficiem da renúncia de um Estado-Membro exercida ao abrigo do artigo 2.º, n.º 5, da Diretiva (UE) 2015/2366;
 
 6) «utilizador de serviços de pagamento», a pessoa singular ou coletiva que utiliza um serviço de pagamento na qualidade de ordenante ou de beneficiário ou em ambas as qualidades;
 
@@ -20,11 +20,11 @@ Para efeitos do presente regulamento, entende-se por:
 
 9) «encargo», um montante cobrado a um utilizador de serviços de pagamento por um prestador de serviços de pagamento que esteja direta ou indiretamente associado a uma operação de pagamento, um montante cobrado a um utilizador de serviços de pagamento por um prestador de serviços de pagamento ou por uma entidade que preste serviços de conversão cambial nos termos do artigo 59.º, n.º 2, da Diretiva (UE) 2015/2366 por um serviço de conversão cambial, ou uma combinação dos mesmos;
 
-10) «fundos», notas de banco e moedas, moeda escritural e moeda eletrónica, na aceção do artigo 2.º, ponto 2, da Diretiva 2009/110/CE do Parlamento Europeu e do Conselho [([^9])](http://publications.europa.eu/resource/cellar/2b7c281b-f0d1-11eb-a71c-01aa75ed71a1.0019.03/DOC_1#ntr9-L_2021274PT.01002001-E0009);
+10) «fundos», notas de banco e moedas, moeda escritural e moeda eletrónica, na aceção do artigo 2.º, ponto 2, da Diretiva 2009/110/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/cccea9e5-f695-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 11) «consumidor», uma pessoa singular que age com objetivos alheios às suas atividades comerciais ou profissionais;
 
-12) «microempresa», uma empresa que, no momento da celebração do contrato de prestação de serviços de pagamento, seja uma empresa na aceção do artigo 1.º e do artigo 2.º, n.^os^ 1 e 3, do anexo à Recomendação 2003/361/CE da Comissão [([^10])](http://publications.europa.eu/resource/cellar/2b7c281b-f0d1-11eb-a71c-01aa75ed71a1.0019.03/DOC_1#ntr10-L_2021274PT.01002001-E0010);
+12) «microempresa», uma empresa que, no momento da celebração do contrato de prestação de serviços de pagamento, seja uma empresa na aceção do artigo 1.º e do artigo 2.º, n.^os^ 1 e 3, do anexo à Recomendação 2003/361/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/cccea9e5-f695-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0003));
 
 13) «taxa de intercâmbio», uma taxa paga entre os prestadores de serviços de pagamento do ordenante e do beneficiário por cada transação de débito direto;
 

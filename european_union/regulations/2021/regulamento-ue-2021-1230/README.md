@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-07-30 | Regulamento (UE) 2021/1230 do Parlamento Europeu e do Conselho de 14 de julho de 2021 |
+| 2024-04-08 | REGULAMENTO (UE) 2024/886 |

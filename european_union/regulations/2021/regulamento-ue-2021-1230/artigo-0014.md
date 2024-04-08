@@ -1,10 +1,12 @@
 ###### Artigo 14.º — Reexame
 
-1. Até 19 de abril de 2022, a Comissão deve apresentar ao Parlamento Europeu, ao Conselho, ao BCE e ao Comité Económico e Social Europeu um relatório sobre a aplicação e o impacto do presente regulamento, que deve conter, em especial:
+1.
+
+Até 19 de abril de 2022, a Comissão deve apresentar ao Parlamento Europeu, ao Conselho, ao BCE e ao Comité Económico e Social Europeu um relatório sobre a aplicação e o impacto do presente regulamento, que deve conter, em especial:
 
 a) uma avaliação da forma como os prestadores de serviços de pagamento aplicam o artigo 3.º do presente regulamento;
 
-b) uma avaliação da evolução dos volumes e encargos dos pagamentos nacionais e transfronteiriços nas moedas nacionais dos Estados-Membros e em euros desde a data de adoção do Regulamento (UE) 2019/518 do Parlamento Europeu e do Conselho [([^12])](http://publications.europa.eu/resource/cellar/2b7c281b-f0d1-11eb-a71c-01aa75ed71a1.0019.03/DOC_1#ntr12-L_2021274PT.01002001-E0012), isto é, 19 de março de 2019;
+b) uma avaliação da evolução dos volumes e encargos dos pagamentos nacionais e transfronteiriços nas moedas nacionais dos Estados-Membros e em euros desde a data de adoção do Regulamento (UE) 2019/518 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/cccea9e5-f695-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0005)), isto é, 19 de março de 2019;
 
 c) uma avaliação do impacto do artigo 3.º do presente regulamento sobre a evolução dos encargos de conversão cambial e de outros encargos relacionados com serviços de pagamento, tanto para os ordenantes como para os beneficiários;
 
