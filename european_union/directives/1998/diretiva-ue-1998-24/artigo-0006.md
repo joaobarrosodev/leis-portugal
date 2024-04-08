@@ -22,7 +22,9 @@ Serão elaboradas directrizes práticas para a tomada de medidas preventivas ade
 
 Em qualquer caso, sempre que tiver sido excedido um valor-limite de exposição profissional efectivamente estabelecido no território de um Estado-membro, a entidade patronal deverá remediar imediatamente a situação tomando medidas de prevenção e de protecção, atendendo à natureza desse limite.
 
-6. Com base na avaliação global e nos princípios gerais da prevenção de riscos enunciados nos artigos 4.º e 5.º, a entidade patronal tomará medidas técnicas e/ou organizacionais adequadas à natureza da operação, incluindo a armazenagem, o manuseamento e a separação de agentes químicos incompatíveis destinadas a proteger os trabalhadores contra riscos decorrentes das propriedades físico-químicas dos agentes químicos. Concretamente, tomará medidas, por ordem de prioridade, no sentido de:
+6.
+
+Com base na avaliação global e nos princípios gerais da prevenção de riscos enunciados nos artigos 4.º e 5.º, a entidade patronal tomará medidas técnicas e/ou organizacionais adequadas à natureza da operação, incluindo a armazenagem, o manuseamento e a separação de agentes químicos incompatíveis destinadas a proteger os trabalhadores contra riscos decorrentes das propriedades físico-químicas dos agentes químicos. Concretamente, tomará medidas, por ordem de prioridade, no sentido de:
 
 a) Prevenir a presença no local de trabalho de concentrações perigosas de substâncias inflamáveis ou quantidades perigosas de substâncias quimicamente instáveis ou, quando a natureza do trabalho o não permitir;
 
@@ -30,6 +32,6 @@ b) Evitar a presença de fontes de ignição que possam dar origem a incêndios 
 
 c) Atenuar os efeitos nocivos para a saúde e a segurança dos trabalhadores no caso de incêndio ou explosão devidos à ignição de substâncias inflamáveis, ou efeitos físicos nocivos provocados por substâncias ou misturas de substâncias quimicamente instáveis.
 
-O equipamento de trabalho e os sistemas de protecção fornecidos pela entidade patronal para a protecção dos trabalhadores devem satisfazer as correspondentes disposições comunitárias em termos de concepção, fabrico e fornecimento no que diz respeito à saúde e à segurança. As medidas técnicas e/ou organizativas tomadas pela entidade patronal devem ter em conta e ser coerentes com as categorias de grupo de equipamento contidas no anexo I da Directiva 94/9/CE do Parlamento Europeu e do Conselho, de 23 de Março de 1994, relativa à aproximação das legislações dos Estados-membros sobre aparelhos e sistemas de protecção destinados a ser utilizados em atmosferas potencialmente explosivas ([^7^](http://publications.europa.eu/resource/cellar/ac50d7eb-eb9e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0007)).
+O equipamento de trabalho e os sistemas de protecção fornecidos pela entidade patronal para a protecção dos trabalhadores devem satisfazer as correspondentes disposições comunitárias em termos de concepção, fabrico e fornecimento no que diz respeito à saúde e à segurança. As medidas técnicas e/ou organizativas tomadas pela entidade patronal devem ter em conta e ser coerentes com as categorias de grupo de equipamento contidas no anexo I da Directiva 94/9/CE do Parlamento Europeu e do Conselho, de 23 de Março de 1994, relativa à aproximação das legislações dos Estados-membros sobre aparelhos e sistemas de protecção destinados a ser utilizados em atmosferas potencialmente explosivas ([^7^](http://publications.europa.eu/resource/cellar/09b83aca-fbf2-11ee-a251-01aa75ed71a1.0019.02/DOC_1#E0007)).
 
 A entidade patronal tomará medidas para garantir um controlo suficiente das instalações, do equipamento e das máquinas ou equipamento de supressão de explosões ou medidas de redução da pressão de explosão.

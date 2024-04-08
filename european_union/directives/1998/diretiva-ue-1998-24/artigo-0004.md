@@ -1,10 +1,12 @@
 ###### Artigo 4.º — Determinação e avaliação dos riscos resultantes de agentes químicos perigosos
 
-1. No desempenho das obrigações estabelecidas no n.º 3 do artigo 6.º e no n.º 1 do artigo 9.º da Directiva 89/391/CEE, a entidade patronal deve em primeiro lugar determinar se existem agentes químicos perigosos no local de trabalho. Se assim for, deve então avaliar os riscos para a segurança e a saúde dos trabalhadores decorrentes da presença de tais agentes químicos, tendo em conta o seguinte:
+1.
+
+No desempenho das obrigações estabelecidas no n.º 3 do artigo 6.º e no n.º 1 do artigo 9.º da Directiva 89/391/CEE, a entidade patronal deve em primeiro lugar determinar se existem agentes químicos perigosos no local de trabalho. Se assim for, deve então avaliar os riscos para a segurança e a saúde dos trabalhadores decorrentes da presença de tais agentes químicos, tendo em conta o seguinte:
 
 — as suas propriedades perigosas,
 
-— a informação sobre segurança e saúde fornecida pelo fabricante (ou seja, as fichas de dados de segurança pertinentes nos termos do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/ac50d7eb-eb9e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0006))),
+— a informação sobre segurança e saúde fornecida pelo fabricante (ou seja, as fichas de dados de segurança pertinentes nos termos do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/09b83aca-fbf2-11ee-a251-01aa75ed71a1.0019.02/DOC_1#E0006))),
 
 — o nível, o tipo e a duração da exposição,
 
