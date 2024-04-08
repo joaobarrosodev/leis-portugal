@@ -1,0 +1,3 @@
+#### 4. Equipamentos de grandes dimensões
+
+Máquinas de lavar roupa; secadores de roupa; máquinas de lavar loiça; fogões; fornos elétricos; placas de fogão elétricas; aparelhos de iluminação; equipamento para reproduzir sons ou imagens; equipamento musical (excluindo tubos de órgãos instalados em igrejas); aparelhos utilizados no tricô e tecelagem; macrocomputadores (*mainframes*); impressoras de grandes dimensões; copiadoras de grandes dimensões; caça-níqueis (*slot machines*) de grandes dimensões; dispositivos médicos de grandes dimensões; instrumentos de monitorização e controlo de grandes dimensões; aparelhos de grandes dimensões que fornecem automaticamente produtos e dinheiro; painéis fotovoltaicos.

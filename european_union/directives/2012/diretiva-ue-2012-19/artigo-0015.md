@@ -1,0 +1,9 @@
+###### Artigo 15.º — Informação para instalações de tratamento
+
+1. A fim de facilitar a preparação para a reutilização e o tratamento correto dos REEE e em boas condições ambientais, incluindo a manutenção, a atualização, a renovação e a reciclagem, os Estados-Membros devem tomar as medidas necessárias para que os produtores forneçam informações, a título gratuito, sobre a preparação para a reutilização e o tratamento em relação a cada novo tipo de EEE, no prazo de um ano a contar da colocação do equipamento pela primeira vez no mercado da União. Essas informações devem identificar os diversos componentes e materiais dos EEE, bem como a localização das substâncias e misturas perigosas contidas nos EEE, na medida em que tal seja necessário aos centros que efetuam a preparação para a reutilização e às instalações de tratamento e reciclagem para cumprirem o disposto na presente diretiva. Essas informações devem ser disponibilizadas aos centros que efetuam a preparação para a reutilização e às instalações de tratamento e reciclagem pelos produtores de EEE, sob a forma de manuais ou por meios eletrónicos (por exemplo, CD-ROM, acesso por via eletrónica).
+
+2. Para que seja possível determinar inequivocamente a data de colocação dos EEE no mercado, os Estados-Membros asseguram que uma marca aposta nos EEE especifique que este foi colocado no mercado após 13 de agosto de 2005. Nesse sentido, deve ser aplicada, de preferência, a norma europeia EN 50419:2022.
+
+No caso dos painéis fotovoltaicos, a obrigação referida no primeiro parágrafo só é aplicável aos painéis fotovoltaicos colocados no mercado a partir de 13 de agosto de 2012.
+
+No caso dos EEE referidos no artigo 2.º, n.º 1, alínea b), que não sejam abrangidos pelo artigo 2.º, n.º 1, alínea a), a obrigação referida no primeiro parágrafo do presente número só é aplicável aos EEE colocados no mercado a partir de 15 de agosto de 2018.
