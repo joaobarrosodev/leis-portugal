@@ -56,12 +56,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/77da79e6-ad56-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 177 de 30.6.2006, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/fb0b31c2-fbf8-11ee-a251-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/77da79e6-ad56-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 145 de 30.4.2004, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/fb0b31c2-fbf8-11ee-a251-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/77da79e6-ad56-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 168 de 27.6.2002, p. 43.
+> ([^3^](http://publications.europa.eu/resource/cellar/fb0b31c2-fbf8-11ee-a251-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativa aos serviços de pagamento no mercado interno, que altera as Diretivas 2002/65/CE, 2009/110/CE e 2013/36/UE e o Regulamento (UE) n.º 1093/2010, e que revoga a Diretiva 2007/64/CE (JO L 337 de 23.12.2015, p. 35).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/77da79e6-ad56-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 331 de 15.12.2010, p. 84.
+> ([^4^](http://publications.europa.eu/resource/cellar/fb0b31c2-fbf8-11ee-a251-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2009/110/CE do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativa ao acesso à atividade das instituições de moeda eletrónica, ao seu exercício e à sua supervisão prudencial, que altera as Diretivas 2005/60/CE e 2006/48/CE e revoga a Diretiva 2000/46/CE (JO L 267 de 10.10.2009, p. 7).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/77da79e6-ad56-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 146 de 10.6.2009, p 37
+> ([^5^](http://publications.europa.eu/resource/cellar/fb0b31c2-fbf8-11ee-a251-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 168 de 27.6.2002, p. 43.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/fb0b31c2-fbf8-11ee-a251-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 331 de 15.12.2010, p. 84.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/fb0b31c2-fbf8-11ee-a251-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 146 de 10.6.2009, p 37

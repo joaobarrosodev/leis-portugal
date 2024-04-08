@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-08-16 | REGULAMENTO (UE) N. o 648/2012 |
 | 2014-09-17 | REGULAMENTO (UE) N. o 909/2014 |
 | 2019-06-27 | DIRETIVA (UE) 2019/879 |
+| 2024-04-08 | REGULAMENTO (UE) 2024/886 |
