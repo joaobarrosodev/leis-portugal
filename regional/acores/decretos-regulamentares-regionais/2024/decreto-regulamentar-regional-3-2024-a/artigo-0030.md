@@ -1,0 +1,3 @@
+###### Artigo 30.º — Atos de delegação de poderes do Conselho do Governo Regional no XIII Governo Regional
+
+Para efeitos do disposto no artigo 50.º do Código do Procedimento Administrativo, os atos de delegação de poderes efetuados pelo Conselho do Governo Regional nos respetivos membros do Governo Regional, no âmbito do Decreto Regulamentar Regional n.º 6/2022/A, de 29 de abril, retificado pela Declaração de Retificação n.º 3/2022/A, de 28 de junho, que ainda não esgotaram todos os seus efeitos, não se extinguem, considerando-se as delegações efetuadas nos membros do Governo Regional que os sucederem nas suas atribuições e competências nos termos do presente diploma.
