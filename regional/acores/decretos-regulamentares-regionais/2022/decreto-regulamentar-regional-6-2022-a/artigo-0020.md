@@ -11,3 +11,5 @@
 5 - Os trabalhadores em funções públicas que se encontrem na situação de licença mantêm os direitos que detinham à data do seu início, nos termos da legislação aplicável.
 
 6 - A Secretaria Regional das Finanças, Planeamento e Administração Pública procede à publicação na Bolsa de Emprego Público - Açores das listas nominativas atualizadas de afetação de trabalhadores em funções públicas de cada serviço e organismo, dentro de cada quadro regional de ilha, sem prejuízo das regras da mobilidade e da cedência de interesse público previstas na lei.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 3/2024/A - Diário da República n.º 72/2024, Série I de 2024-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2024-860106954), em vigor a partir de 2024-04-12

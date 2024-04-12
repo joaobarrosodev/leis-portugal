@@ -50,4 +50,6 @@ p) (Revogada.)
 
 9 - A delegação de competências prevista no número anterior não prejudica a faculdade que assiste ao Presidente do Governo Regional de supervenientemente vir a delegar no Subsecretário Regional da Presidência, e nos mesmos termos, algumas das competências previstas no n.º 6.
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 3/2024/A - Diário da República n.º 72/2024, Série I de 2024-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2024-860106954), em vigor a partir de 2024-04-12
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 4/2023/A - Diário da República n.º 32/2023, Série I de 2023-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2023-207417313), em vigor a partir de 2023-02-15

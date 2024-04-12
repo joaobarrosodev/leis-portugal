@@ -42,4 +42,6 @@ s) Agência para a Modernização Administrativa e Qualidade do Serviço ao Cida
 
 2 - O Secretário Regional das Finanças, Planeamento e Administração Pública exerce, ainda, competências em matéria de assuntos parlamentares.
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 3/2024/A - Diário da República n.º 72/2024, Série I de 2024-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2024-860106954), em vigor a partir de 2024-04-12
+
 > Retificado pelo/a [Declaração de Retificação n.º 3/2022/A - Diário da República n.º 123/2022, Série I de 2022-06-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2022-185325081), em vigor a partir de 2022-05-01

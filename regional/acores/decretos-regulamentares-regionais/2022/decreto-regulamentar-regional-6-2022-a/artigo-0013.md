@@ -22,4 +22,6 @@ i) Inspeção Regional das Pescas e de Usos Marítimos;
 
 j) Fundo de Compensação Salarial dos Profissionais da Pesca dos Açores (FUNDOPESCA).
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 3/2024/A - Diário da República n.º 72/2024, Série I de 2024-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2024-860106954), em vigor a partir de 2024-04-12
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01

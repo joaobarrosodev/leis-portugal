@@ -166,6 +166,8 @@ e) Fundo Regional do Emprego.
 
 14 - Os diretores regionais e demais cargos equiparados aos cargos de direção superior de 1.º ou 2.º grau ou de direção intermédia de 1.º grau referidos nos n.os 11 a 13 anteriores são nomeados nos termos do Estatuto do Pessoal Dirigente dos Organismos da Administração Regional.
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 3/2024/A - Diário da República n.º 72/2024, Série I de 2024-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2024-860106954), em vigor a partir de 2024-04-12
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 4/2023/A - Diário da República n.º 32/2023, Série I de 2023-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2023-207417313), em vigor a partir de 2023-02-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01
