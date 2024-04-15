@@ -16,7 +16,7 @@ Para além das condições enumeradas nos pontos 1 a 4, o certificado sanitário
 
 a) os ovinos e caprinos importados provêm de uma exploração ou explorações que cumpriram as condições estabelecidas no anexo VIII, capítulo A, secção A, ponto 1.3; ou
 
-b) são ovinos com o genótipo de proteína de prião ARR/ARR, provenientes de uma exploração ou explorações em que não foi imposta qualquer restrição oficial de circulação devida à EEB ou ao tremor epizoótico clássico durante os últimos 2 anos; ou
+b) são ovinos com o genótipo de proteína de prião ARR/ARR ou caprinos portadores de pelo menos um dos alelos K222, D146 ou S146, provenientes de uma exploração ou explorações em que não foi imposta qualquer restrição oficial de circulação devida à BSE ou ao tremor epizoótico clássico durante os últimos dois anos; ou
 
 c) no caso de ovinos e caprinos provenientes da Grã-Bretanha importados para a Irlanda do Norte até 31 de dezembro de 2024, os ovinos e caprinos importados provêm de uma exploração ou explorações:
 
@@ -28,4 +28,4 @@ ii) que aderiram, antes de 1 de janeiro de 2022, ao regime oficial de reconhecim
 
 a) provêm de uma exploração ou explorações que cumpriram as condições do anexo VIII, capítulo A, secção A, ponto 1.2; ou
 
-b) são ovinos com o genótipo de proteína de prião ARR/ARR, provenientes de uma exploração em que não foi imposta qualquer restrição oficial de circulação devida à BSE ou ao tremor epizoótico clássico durante os últimos dois anos.
+b) são ovinos com o genótipo de proteína de prião ARR/ARR ou caprinos portadores de pelo menos um dos alelos K222, D146 ou S146, provenientes de uma exploração ou explorações em que não foi imposta qualquer restrição oficial de circulação devida à BSE ou ao tremor epizoótico clássico durante os últimos dois anos.

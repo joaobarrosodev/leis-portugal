@@ -70,10 +70,8 @@ a) na exploração ou no matadouro, para verificar o seu genótipo;
 
 b) no caso de efetivos de nível I, no matadouro, em animais com mais de 18 meses de idade, para o teste às EET, em conformidade com o anexo III.
 
-Os Estados-Membros que introduzirem programas de criação destinados à seleção de resistência às EET dos respetivos efetivos ovinos devem:
+Os Estados-Membros que introduzirem programas de criação nacionais destinados à seleção de resistência às EET dos respetivos efetivos ovinos devem:
 
-1. notificar a Comissão dos requisitos aplicáveis a esses programas;
+1. Notificar a Comissão dos requisitos aplicáveis a esses programas;
 
-2. apresentar à Comissão um relatório anual sobre os progressos alcançados.
-
-O relatório relativo a cada ano civil é apresentado o mais tardar até 31 de Março do ano seguinte.
+2. Apresentar à Comissão um relatório sempre que sejam introduzidas alterações a esses programas.

@@ -62,10 +62,10 @@ b) o leite e os produtos à base de leite de ovinos ou caprinos provêm de explo
 
 c) o leite e os produtos à base de leite de ovinos ou caprinos provêm de explorações nas quais nenhum caso de tremor epizoótico clássico foi diagnosticado durante pelo menos os últimos sete anos, ou, após a confirmação de um caso de tremor epizoótico clássico:
 
-i) todos os ovinos e caprinos da exploração foram mortos e destruídos ou abatidos, com exceção dos carneiros reprodutores do genótipo ARR/ARR, das fêmeas reprodutoras portadoras de pelo menos um alelo ARR e sem alelo VRQ e outros ovinos portadores de pelo menos um alelo ARR,
+i) todos os ovinos e caprinos da exploração foram mortos e destruídos ou abatidos, com exceção dos carneiros reprodutores do genótipo ARR/ARR, das fêmeas reprodutoras portadoras de pelo menos um alelo ARR e sem alelo VRQ, outros ovinos portadores de pelo menos um alelo ARR e caprinos portadores de pelo menos um dos alelos K222, D146 ou S146,
 
-ii) todos os animais em que o tremor epizoótico clássico foi confirmado foram mortos e destruídos, e a exploração esteve sujeita, pelo menos durante dois anos desde a data de confirmação do último caso de tremor epizoótico clássico, a uma vigilância reforçada das EET, incluindo a realização de testes com resultados negativos para detetar a presença de EET, em conformidade com os métodos laboratoriais enunciados no anexo X, capítulo C, ponto 3.2, em todos os seguintes animais com mais de 18 meses, exceto ovinos com o genótipo ARR/ARR:
+ii) todos os animais em que o tremor epizoótico clássico foi confirmado foram mortos e destruídos, e a exploração esteve sujeita, pelo menos durante dois anos desde a data de confirmação do último caso de tremor epizoótico clássico, a uma vigilância reforçada das EET, incluindo a realização de testes com resultados negativos para detetar a presença de EET, em conformidade com os métodos laboratoriais enunciados no anexo X, capítulo C, ponto 3.2, em todos os seguintes animais com mais de 18 meses, exceto ovinos com o genótipo ARR/ARR e caprinos portadores de pelo menos um dos alelos K222, D146 ou S146:
 
 — animais abatidos para consumo humano, e
 
-— animais que morreram ou foram mortos na exploração, mas que não foram mortos no âmbito de uma campanha de erradicação de uma doença.
+— animais que morreram ou foram mortos na exploração, mas que não foram abatidos no âmbito de uma campanha de erradicação da doença.

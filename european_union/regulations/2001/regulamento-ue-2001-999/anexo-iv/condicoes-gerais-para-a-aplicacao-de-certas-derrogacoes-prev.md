@@ -36,13 +36,7 @@ a) Farinha de peixe;
 
 b) Fosfato dicálcico e fosfato tricálcico de origem animal;
 
-c) Produtos derivados do sangue provenientes de não ruminantes;
-
-d) Proteínas animais transformadas provenientes de insetos de criação;
-
-e) Proteínas animais transformadas provenientes de suínos;
-
-f) Proteínas animais transformadas provenientes de aves de capoeira.
+c) Produtos derivados do sangue provenientes de não ruminantes.
 
 2. Em derrogação ao ponto 1, a produção de alimentos compostos para ruminantes em estabelecimentos que também produzam alimentos compostos para animais de criação não ruminantes que contenham os produtos enumerados no referido ponto pode ser autorizada pela autoridade competente, na sequência da realização, por essa autoridade, de uma inspeção no local e desde que sejam respeitadas as seguintes condições:
 
@@ -50,17 +44,13 @@ a) Os alimentos compostos para ruminantes devem ser fabricados e mantidos, duran
 
 b) Os registos detalhados das compras e das utilizações dos produtos enumerados no ponto 1 e das vendas de alimentos compostos para animais que contenham esses produtos devem ser mantidos à disposição da autoridade competente durante um período de, pelo menos, cinco anos;
 
-c) Há que efetuar regularmente a colheita e análise de amostras dos alimentos compostos para ruminantes a fim de comprovar a ausência de constituintes de origem animal não autorizados, utilizando os métodos de análise para a determinação de constituintes de origem animal no quadro do controlo dos alimentos para animais estabelecido no anexo VI do Regulamento (CE) n.º 152/2009 da Comissão ([^24^](http://publications.europa.eu/resource/cellar/f51b3a97-754c-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0030)); a frequência da colheita e análise de amostras é determinada com base numa avaliação dos riscos levada a cabo pelo operador no âmbito dos seus procedimentos com base nos princípios de análise de riscos e pontos de controlo críticos (princípios HACCP – *Hazard Analysis and Critical Control Points*); os resultados dessa colheita e análise de amostras devem ser mantidos à disposição da autoridade competente durante um período de, pelo menos, cinco anos.
+c) Há que efetuar regularmente a colheita e análise de amostras dos alimentos compostos para ruminantes a fim de comprovar a ausência de constituintes de origem animal não autorizados, utilizando os métodos de análise para a determinação de constituintes de origem animal no quadro do controlo dos alimentos para animais estabelecido no anexo VI do Regulamento (CE) n.º 152/2009 da Comissão ([^24^](http://publications.europa.eu/resource/cellar/87c5492b-0313-11ef-a251-01aa75ed71a1.0019.02/DOC_1#E0030)); a frequência da colheita e análise de amostras é determinada com base numa avaliação dos riscos levada a cabo pelo operador no âmbito dos seus procedimentos com base nos princípios de análise de riscos e pontos de controlo críticos (princípios HACCP – *Hazard Analysis and Critical Control Points*); os resultados dessa colheita e análise de amostras devem ser mantidos à disposição da autoridade competente durante um período de, pelo menos, cinco anos.
 
 3. Em derrogação ao ponto 1, não é necessário atribuir uma autorização específica para a produção de alimentos completos a partir de alimentos compostos que contenham os produtos enumerados nesse ponto aos autoprodutores, desde que respeitem as seguintes condições:
 
 a) Estejam registados pela autoridade competente como produzindo alimentos completos para animais a partir de alimentos compostos para animais que contenham os produtos enumerados no ponto 1;
 
-b) Mantenham unicamente animais não ruminantes e:
-
-i) se detiverem aves de capoeira, não produzam alimentos completos a partir de alimentos compostos para animais que contenham proteínas animais transformadas provenientes de aves de capoeira,
-
-ii) se detiverem suínos, não produzam alimentos completos para animais a partir de alimentos compostos que contenham proteínas animais transformadas provenientes de suínos;
+b) Mantenham unicamente animais não ruminantes;
 
 c) Os alimentos compostos para animais que contenham farinha de peixe utilizados na produção do alimento completo contenham menos de 50 % de proteína bruta;
 

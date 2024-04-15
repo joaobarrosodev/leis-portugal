@@ -14,6 +14,6 @@ d) a alimentação de animais das espécies ovina e caprina com farinhas de carn
 
 2) os animais dadores permaneceram sem interrupção, durante um período de três anos que precedeu a data de colheita do sémen ou dos embriões exportados, numa exploração ou explorações que cumpriram, durante esse período, todos os requisitos estabelecidos no anexo VIII, capítulo A, secção A, ponto 1.3, alíneas a) a f), exceto no caso de a exploração ser um centro de colheita de sémen, desde que este cumpra as condições estabelecidas no ponto 1.3, alínea c), subalínea iv), da mesma secção; ou
 
-a) no caso de sémen de animais da espécie ovina, o sémen foi colhido de machos com o genótipo de proteína de prião ARR/ARR; ou
+a) no caso de sémen de animais da espécie ovina, o sémen foi colhido de machos com o genótipo de proteína de prião ARR/ARR e, no caso de sémen de animais da espécie caprina, o sémen foi colhido de machos portadores de pelo menos um dos alelos K222, D146 ou S146; ou
 
-b) no caso de embriões de animais da espécie ovina, os embriões são portadores de pelo menos um alelo ARR.
+b) no caso de embriões de animais da espécie ovina, os embriões são portadores de pelo menos um alelo ARR e, no caso de embriões de animais da espécie caprina, os embriões são portadores de pelo menos um dos alelos K222, D146 ou S146.
