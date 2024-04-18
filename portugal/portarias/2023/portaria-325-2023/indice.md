@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo — Regulamento Específico da Área Temática Demografia, Qualificações e Inclusão](anexo/anexo.md)
+
 ## Título I — Disposições gerais
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
@@ -110,6 +114,8 @@
 
 [Artigo 43.º — Modalidade de apresentação de candidaturas](anexo/artigo-0043.md)
 
+[Artigo 43.º-A — Enquadramento europeu em matéria de auxílios de Estado](anexo/artigo-0043-a.md)
+
 #### Secção II — Apoios à contratação
 
 [Artigo 44.º — Âmbito e objetivos](anexo/artigo-0044.md)
@@ -143,6 +149,34 @@
 [Artigo 56.º — Beneficiários](anexo/artigo-0056.md)
 
 [Artigo 57.º — Modalidade de apresentação de candidaturas](anexo/artigo-0057.md)
+
+#### Secção V — Estruturas locais de apoio ao emprego
+
+> Aditado pelo/a [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), em vigor a partir de 2024-04-18
+
+[Artigo 57.º-A — Âmbito e objetivos](anexo/artigo-0057-a.md)
+
+[Artigo 57.º-B — Ações](anexo/artigo-0057-b.md)
+
+[Artigo 57.º-C — Destinatários](anexo/artigo-0057-c.md)
+
+[Artigo 57.º-D — Beneficiários](anexo/artigo-0057-d.md)
+
+[Artigo 57.º-E — Modalidades de apresentação de candidaturas](anexo/artigo-0057-e.md)
+
+#### Secção VI — Capacitação de entidades territoriais de suporte à dinamização do emprego e do empreendedorismo
+
+> Aditado pelo/a [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), em vigor a partir de 2024-04-18
+
+[Artigo 57.º-F — Âmbito e objetivos](anexo/artigo-0057-f.md)
+
+[Artigo 57.º-G — Ações](anexo/artigo-0057-g.md)
+
+[Artigo 57.º-H — Destinatários](anexo/artigo-0057-h.md)
+
+[Artigo 57.º-I — Beneficiários](anexo/artigo-0057-i.md)
+
+[Artigo 57.º-J — Modalidades de apresentação de candidaturas](anexo/artigo-0057-j.md)
 
 ### Capítulo III — Qualificação
 
@@ -289,6 +323,68 @@
 [Artigo 117.º — Beneficiários](anexo/artigo-0117.md)
 
 [Artigo 118.º — Modalidade de apresentação de candidaturas](anexo/artigo-0118.md)
+
+#### Secção XII — Cursos de especialização tecnológica
+
+> Aditado pelo/a [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), em vigor a partir de 2024-04-18
+
+[Artigo 118.º-A — Âmbito e objetivos](anexo/artigo-0118-a.md)
+
+[Artigo 118.º-B — Ações](anexo/artigo-0118-b.md)
+
+[Artigo 118.º-C — Destinatários](anexo/artigo-0118-c.md)
+
+[Artigo 118.º-D — Beneficiários](anexo/artigo-0118-d.md)
+
+[Artigo 118.º-E — Modalidade de apresentação de candidaturas](anexo/artigo-0118-e.md)
+
+[Artigo 118.º-F — Receitas](anexo/artigo-0118-f.md)
+
+#### Secção XIII — Cursos de educação e formação de adultos
+
+> Aditado pelo/a [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), em vigor a partir de 2024-04-18
+
+[Artigo 118.º-G — Âmbito e objetivos](anexo/artigo-0118-g.md)
+
+[Artigo 118.º-H — Ações](anexo/artigo-0118-h.md)
+
+[Artigo 118.º-I — Destinatários](anexo/artigo-0118-i.md)
+
+[Artigo 118.º-J — Beneficiários](anexo/artigo-0118-j.md)
+
+[Artigo 118.º-K — Modalidades de apresentação de candidaturas](anexo/artigo-0118-k.md)
+
+[Artigo 118.º-L — Receitas](anexo/artigo-0118-l.md)
+
+#### Secção XIV — Formação contínua de docentes, formadores e outros agentes de educação e profissionais do sistema de educação e formação
+
+> Aditado pelo/a [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), em vigor a partir de 2024-04-18
+
+[Artigo 118.º-M — Âmbito e objetivos](anexo/artigo-0118-m.md)
+
+[Artigo 118.º-N — Ações](anexo/artigo-0118-n.md)
+
+[Artigo 118.º-O — Destinatários](anexo/artigo-0118-o.md)
+
+[Artigo 118.º-P — Beneficiários](anexo/artigo-0118-p.md)
+
+[Artigo 118.º-Q — Modalidades de apresentação de candidaturas](anexo/artigo-0118-q.md)
+
+[Artigo 118.º-R — Receitas](anexo/artigo-0118-r.md)
+
+#### Secção XV — Formação da administração pública regional e local
+
+> Aditado pelo/a [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), em vigor a partir de 2024-04-18
+
+[Artigo 118.º-S — Âmbito e objetivos](anexo/artigo-0118-s.md)
+
+[Artigo 118.º-T — Ações](anexo/artigo-0118-t.md)
+
+[Artigo 118.º-U — Destinatários](anexo/artigo-0118-u.md)
+
+[Artigo 118.º-V — Beneficiários](anexo/artigo-0118-v.md)
+
+[Artigo 118.º-W — Modalidades de apresentação de candidaturas](anexo/artigo-0118-w.md)
 
 ### Capítulo IV — Inclusão Social
 
@@ -560,6 +656,76 @@
 
 [Artigo 230.º — Receitas](anexo/artigo-0230.md)
 
+#### Secção XXIII — Apoio técnico e financeiro a organizações da sociedade civil que atuam na área da igualdade e não discriminação
+
+> Aditado pelo/a [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), em vigor a partir de 2024-04-18
+
+[Artigo 230.º-A — Âmbito e objetivos](anexo/artigo-0230-a.md)
+
+[Artigo 230.º-B — Ações](anexo/artigo-0230-b.md)
+
+[Artigo 230.º-C — Destinatários](anexo/artigo-0230-c.md)
+
+[Artigo 230.º-D — Beneficiários](anexo/artigo-0230-d.md)
+
+[Artigo 230.º-E — Modalidades de apresentação de candidaturas](anexo/artigo-0230-e.md)
+
+#### Secção XXIV — Ações de sensibilização e campanhas
+
+> Aditado pelo/a [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), em vigor a partir de 2024-04-18
+
+[Artigo 230.º-F — Âmbito e objetivos](anexo/artigo-0230-f.md)
+
+[Artigo 230.º-G — Ações](anexo/artigo-0230-g.md)
+
+[Artigo 230.º-H — Destinatários](anexo/artigo-0230-h.md)
+
+[Artigo 230.º-I — Beneficiários](anexo/artigo-0230-i.md)
+
+[Artigo 230.º-J — Modalidades de apresentação de candidaturas](anexo/artigo-0230-j.md)
+
+#### Secção XXV — Capacitação para a inclusão
+
+> Aditado pelo/a [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), em vigor a partir de 2024-04-18
+
+[Artigo 230.º-K — Âmbito e objetivos](anexo/artigo-0230-k.md)
+
+[Artigo 230.º-L — Ações](anexo/artigo-0230-l.md)
+
+[Artigo 230.º-M — Destinatários](anexo/artigo-0230-m.md)
+
+[Artigo 230.º-N — Beneficiários](anexo/artigo-0230-n.md)
+
+[Artigo 230.º-O — Modalidades de apresentação de candidaturas](anexo/artigo-0230-o.md)
+
+#### Secção XXVI — Balcão da Inclusão - Unidades móveis em territórios de baixa densidade
+
+> Aditado pelo/a [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), em vigor a partir de 2024-04-18
+
+[Artigo 230.º-P — Âmbito e objetivos](anexo/artigo-0230-p.md)
+
+[Artigo 230.º-Q — Ações](anexo/artigo-0230-q.md)
+
+[Artigo 230.º-R — Destinatários](anexo/artigo-0230-r.md)
+
+[Artigo 230.º-S — Beneficiários](anexo/artigo-0230-s.md)
+
+[Artigo 230.º-T — Modalidades de apresentação de candidaturas](anexo/artigo-0230-t.md)
+
+#### Secção XXVII — Modelo de Apoio à Vida Independente
+
+> Aditado pelo/a [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), em vigor a partir de 2024-04-18
+
+[Artigo 230.º-U — Âmbito e objetivos](anexo/artigo-0230-u.md)
+
+[Artigo 230.º-V — Ações](anexo/artigo-0230-v.md)
+
+[Artigo 230.º-W — Destinatários](anexo/artigo-0230-w.md)
+
+[Artigo 230.º-X — Beneficiários](anexo/artigo-0230-x.md)
+
+[Artigo 230.º-Y — Modalidade de apresentação de candidaturas](anexo/artigo-0230-y.md)
+
 ### Capítulo V — Privação material
 
 #### Secção I — Aquisição direta de géneros alimentares e/ou de bens de primeira necessidade
@@ -597,6 +763,44 @@
 [Artigo 245.º — Candidaturas em parceria](anexo/artigo-0245.md)
 
 [Artigo 246.º — Fundamentos para alteração da decisão de aprovação](anexo/artigo-0246.md)
+
+#### Secção III — Atribuição de um montante financeiro associado ao cartão eletrónico para a aquisição de géneros alimentares e/ou de bens de primeira necessidade
+
+> Aditado pelo/a [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), em vigor a partir de 2024-04-18
+
+[Artigo 246.º-A — Âmbito e objetivos](anexo/artigo-0246-a.md)
+
+[Artigo 246.º-B — Ações](anexo/artigo-0246-b.md)
+
+[Artigo 246.º-C — Beneficiários](anexo/artigo-0246-c.md)
+
+[Artigo 246.º-D — Obrigações adicionais dos beneficiários](anexo/artigo-0246-d.md)
+
+[Artigo 246.º-E — Modalidade de apresentação de candidaturas](anexo/artigo-0246-e.md)
+
+#### Secção IV — Distribuição indireta de géneros alimentares e/ou de bens de primeira necessidade através da atribuição de cartões eletrónicos para a sua aquisição nos estabelecimentos comerciais aderentes
+
+> Aditado pelo/a [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), em vigor a partir de 2024-04-18
+
+[Artigo 246.º-F — Âmbito e objetivos](anexo/artigo-0246-f.md)
+
+[Artigo 246.º-G — Ações](anexo/artigo-0246-g.md)
+
+[Artigo 246.º-H — Destinatários](anexo/artigo-0246-h.md)
+
+[Artigo 246.º-I — Beneficiários](anexo/artigo-0246-i.md)
+
+[Artigo 246.º-J — Modalidades de apresentação de candidaturas](anexo/artigo-0246-j.md)
+
+[Artigo 246.º-K — Avisos para apresentação de candidaturas](anexo/artigo-0246-k.md)
+
+[Artigo 246.º-L — Requisitos adicionais dos beneficiários](anexo/artigo-0246-l.md)
+
+[Artigo 246.º-M — Fundamentos para alteração da decisão de aprovação](anexo/artigo-0246-m.md)
+
+[Artigo 246.º-N — Obrigações adicionais dos beneficiários](anexo/artigo-0246-n.md)
+
+[Artigo 246.º-O — Simultaneidade na distribuição](anexo/artigo-0246-o.md)
 
 ### Capítulo VI — Transição justa
 

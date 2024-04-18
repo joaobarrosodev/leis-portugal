@@ -12,7 +12,7 @@ iii) Tratando-se de remunerações relativas a horas de trabalho prestadas fora 
 
 iv) Sejam declaradas através de uma taxa de imputação, calculada na devida proporção das horas prestadas no âmbito da operação;
 
-b) Despesas com os honorários dos formadores externos ou decorrentes da aquisição destes serviços a entidades externas, nos termos dos números seguintes;
+b) Despesas com os honorários dos formadores externos ou decorrentes da aquisição destes serviços a entidades externas, nos termos do número seguinte;
 
 c) As despesas com alimentação, transporte e alojamento dos formadores, quando a elas houver lugar e desde que devidamente comprovadas, incluindo as ajudas de custo, desde que obedeçam às regras e aos montantes fixados para atribuição de idênticas despesas aos trabalhadores que exercem funções públicas com remunerações base entre os níveis remuneratórios 18 e 9.
 
@@ -24,7 +24,7 @@ b) Para os níveis de qualificação 4 e 5, o valor padrão é, no máximo, de 3
 
 c) Para os níveis de qualificação 1 a 3, o valor padrão é, no máximo, de 25 euros por hora de monitoria.
 
-3 - São, ainda, elegíveis para efeitos do número anterior, as despesas decorrentes de prestação de serviços a sociedades unipessoais por quotas em que o único titular da pessoa coletiva seja uma pessoa singular que corresponda ao formador ou monitor contratualizado e a entidade não possua uma estrutura ou capacidade instalada, nem apresente requisitos passíveis de certificação a conceder pela Direção-Geral do Emprego e das Relações do Trabalho como entidade formadora.
+3 - São, ainda, elegíveis para efeitos do número anterior, as despesas decorrentes de prestação de serviços de sociedades unipessoais por quotas em que o único titular da pessoa coletiva seja uma pessoa singular que corresponda ao formador ou monitor contratualizado e a entidade não possua uma estrutura ou capacidade instalada, nem apresente requisitos passíveis de certificação a conceder pela Direção-Geral do Emprego e das Relações de Trabalho como entidade formadora.
 
 4 - Para efeitos dos n.os 2 e 3, entende-se por valor padrão o máximo que, em cada operação, pode atingir o valor médio por hora de formação, calculado nos termos da fórmula a seguir identificada, devendo o cumprimento deste limiar ser verificado quer em candidatura quer em saldo:
 
@@ -38,6 +38,6 @@ T2 = total das horas de formação ministradas por formadores externos.
 
 5 - O valor de cada hora ministrada por formador externo para efeitos dos n.os 2 e 3 não pode exceder em mais de 50 %, na operação, os valores constantes do n.º 2
 
-> Nota: [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617) A alteração produzida pela Portaria n.º 268/2025/1, de 15 de julho, produz efeitos a 2023-10-31, data de entrada em vigor da Portaria n.º 325/2023, de 30 de outubro, desde que as decisões de financiamento de candidaturas ainda não tenham sido proferidas pela autoridade de gestão.
-
 > Nota: [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291) As alterações introduzidas pela Portaria n.º 152/2024/1 ao presente artigo, produzem efeitos a partir de 31 de outubro de 2023, desde que as decisões de financiamento de candidaturas ainda não tenham sido proferidas pela autoridade de gestão.
+
+> Alterado pelo/a [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), em vigor a partir de 2024-04-18

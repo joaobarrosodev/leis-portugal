@@ -30,7 +30,7 @@ ii) Em montante equivalente ao custo das viagens realizadas em transporte coleti
 
 iii) Quando o transporte coletivo não exista ou não seja possível a sua utilização, um subsídio de transporte, até ao limite máximo mensal de 30 % do indexante dos apoios sociais e desde que o formando não aufira subsídio de alojamento;
 
-iv) A cumulação das duas formas de apoio previstas nas subalíneas anteriores, em situações devidamente fundamentadas e autorizadas pela autoridade de gestão, nomeadamente para efeitos do custeio total das despesas devidamente comprovadas;
+iv) A cumulação das formas de apoio previstas nas subalíneas anteriores, em situações devidamente fundamentadas e autorizadas pela autoridade de gestão;
 
 v) Em montante equivalente ao custo das viagens realizadas em outros meios de transporte no caso de formandos com deficiência condicionada;
 
@@ -42,7 +42,7 @@ ii) Independentemente da sua situação face ao emprego, em montante igual ao at
 
 iii) Encargos com alimentação de formandos referentes a um segundo subsídio de refeição de valor igual ao estabelecido na subalínea ii), nos casos em que haja lugar à atribuição de subsídio de alojamento, conforme previsto na alínea j), podendo ser este atribuído em espécie, se aplicável.
 
-h) Encargos com despesas com o acolhimento de filhos menores, filhos com deficiência e adultos dependentes a cargo dos formandos, incluindo o transporte e alimentação supletiva, sempre que necessário, ainda que provido por entidade terceira que não a da guarda do descendente, até ao limite máximo mensal de 50 % do IAS, sendo este encargo extensível também a menores que integrem o agregado familiar do formando, designadamente enteados;
+h) Encargos com despesas com o acolhimento de filhos menores, filhos com deficiência e adultos dependentes a cargo dos formandos, incluindo o transporte e alimentação supletiva, sempre que necessário, ainda que provido por entidade terceira que não a da guarda do descendente, até ao limite máximo mensal de 50 % do IAS, sendo este encargo extensível também a menores e pessoas com deficiência que integrem o agregado familiar do formando, designadamente enteados;
 
 i) Encargos com seguros de acidentes pessoais dos formandos inativos, desempregados, bem como dos empregados que frequentem formação por sua iniciativa;
 
@@ -88,8 +88,8 @@ Nhf = número mensal de horas de formação frequentadas pelo formando.
 
 16 - O limite estabelecido na alínea h) do n.º 1 é passível de aumento em 10 p.p. por cada filho para além do segundo filho ou menor que integre o agregado familiar do formando, designadamente enteado, em idade abrangida pelo apoio, quando os formandos necessitem de os confiar a terceiros por motivos de frequência da formação, se aplicável.
 
-17 - Pode ser atribuído apoio ao formando para a frequência da mesma ação se o reingresso permitir a conclusão com sucesso, levando à certificação da mesma e apenas nos casos em que a ação anterior não seja concluída com aproveitamento por motivo atendível ou se a ação for constituída por vários módulos e o reingresso permitir a conclusão com sucesso, levando à certificação da mesma.
-
-> Nota: [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617) A alteração produzida pela Portaria n.º 268/2025/1, de 15 de julho, produz efeitos a 2023-10-31, data de entrada em vigor da Portaria n.º 325/2023, de 30 de outubro, desde que as decisões de financiamento de candidaturas ainda não tenham sido proferidas pela autoridade de gestão. O disposto no n.º 18 do presente artigo produz efeitos a 2023-10-31, data de entrada em vigor da Portaria n.º 325/2023, de 30 de outubro, sem quaisquer limitações.
+17 - Pode ser atribuído apoio ao formando para a frequência da mesma ação e/ou curso apenas nos casos em que a ação e/ou curso anterior não seja concluída com aproveitamento por motivo atendível ou se a ação foi constituída por vários módulos e o reingresso permitir a conclusão com sucesso, levando à certificação da mesma.
 
 > Nota: [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291) As alterações introduzidas pela Portaria n.º 152/2024/1 ao presente artigo, produzem efeitos a partir de 31 de outubro de 2023, desde que as decisões de financiamento de candidaturas ainda não tenham sido proferidas pela autoridade de gestão.
+
+> Alterado pelo/a [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), em vigor a partir de 2024-04-18
