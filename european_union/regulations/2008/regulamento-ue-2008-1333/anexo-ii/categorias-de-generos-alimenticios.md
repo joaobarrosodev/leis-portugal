@@ -30,7 +30,7 @@
 | 02.2.1 | Manteiga, manteiga concentrada, *butteroil* e matéria gorda láctea anidra |
 | 02.2.2 | Outras emulsões de gorduras e óleos, incluindo pastas de barrar, tal como definidas no Regulamento (CE) n.º 1234/2007, e emulsões líquidas |
 | 02.3 | Óleos vegetais para pulverização em utilizações culinárias |
-| **03.** | **Sorvetes** |
+| **03.** | [**►M113**](http://publications.europa.eu/resource/celex/32024R0843) **Gelados alimentares** **◄** |
 | **04.** | **Frutas e produtos hortícolas** |
 | 04.1 | Frutas e produtos hortícolas não transformados |
 | 04.1.1 | Frutas e produtos hortícolas frescos e inteiros |
@@ -82,12 +82,12 @@
 | 08.3.1 | Produtos à base de carne não tratados termicamente |
 | 08.3.2 | Produtos à base carne submetidos a tratamento térmico |
 | 08.3.3 | Invólucros, revestimentos e elementos decorativos para carne |
-| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |
+| [▼M110](http://publications.europa.eu/resource/celex/32023R2108) |  |
 | 08.3.4 | Produtos à base de carne tradicionais e curados tradicionalmente, que beneficiam de disposições específicas no que se refere aos nitritos e nitratos |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |
 | 08.3.4.1 | Produtos tradicionais curados por imersão (produtos à base de carne curados por imersão numa solução de cura que contém nitritos e/ou nitratos, sal e outros componentes) |
 | 08.3.4.2 | Produtos tradicionais curados a seco (processo de cura a seco que consiste na aplicação a seco de uma mistura de cura que contém nitritos e/ou nitratos, sal e outros componentes na superfície da carne, seguida de um período de estabilização/maturação) |
-| [▼M109](http://publications.europa.eu/resource/celex/32023R2108) |  |
+| [▼M110](http://publications.europa.eu/resource/celex/32023R2108) |  |
 | 08.3.4.3 | Outros produtos tradicionais e curados tradicionalmente (incluindo processos de cura por imersão e cura a seco utilizados em combinação ou quando esteja incluído nitrito e/ou nitrato num produto composto, ou quando a solução de cura for injetada no produto antes da cozedura) |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | **09.** | **Peixe e produtos da pesca** |
@@ -125,16 +125,16 @@
 | 12.9 | Produtos proteicos, excepto os produtos abrangidos pela categoria 1.8 |
 | **13.** | **Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Directiva 2009/39/CE** |
 | 13.1 | Alimentos destinados a lactentes e crianças jovens |
-| 13.1.1 | Fórmulas para lactentes, tal como definidas na Directiva 2006/141/CE da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/2e15ccef-f6b8-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0033) |
+| 13.1.1 | Fórmulas para lactentes, tal como definidas na Directiva 2006/141/CE da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/f961e064-0199-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0033) |
 | 13.1.2 | Fórmulas de transição, tal como definidas na Directiva 2006/141/CE |
-| 13.1.3 | Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Directiva 2006/125/CE da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/2e15ccef-f6b8-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0034) |
+| 13.1.3 | Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Directiva 2006/125/CE da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/f961e064-0199-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0034) |
 | 13.1.4 | Outros alimentos destinados a crianças jovens |
-| 13.1.5 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE da Comissão [(^3^)](http://publications.europa.eu/resource/cellar/2e15ccef-f6b8-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0035), e fórmulas especiais para lactentes |
+| 13.1.5 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE da Comissão [(^3^)](http://publications.europa.eu/resource/cellar/f961e064-0199-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0035), e fórmulas especiais para lactentes |
 | 13.1.5.1 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e fórmulas especiais para lactentes |
 | 13.1.5.2 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE |
 | 13.2 | Alimentos dietéticos destinados a fins medicinais específicos, tal como definidos na Directiva 1999/21/CE (excepto os produtos da categoria 13.1.5) |
 | 13.3 | Alimentos dietéticos para dietas de controlo do peso destinados a substituir a ingestão diária total de alimentos ou uma refeição (a totalidade do regime alimentar diário ou parte dele) |
-| 13.4 | Géneros alimentícios destinados a pessoas com intolerância ao glúten, tal como definidos no Regulamento (CE) n.º 41/2009 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/2e15ccef-f6b8-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0036) |
+| 13.4 | Géneros alimentícios destinados a pessoas com intolerância ao glúten, tal como definidos no Regulamento (CE) n.º 41/2009 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/f961e064-0199-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0036) |
 | **14.** | **Bebidas** |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.1.1 | Água, incluindo águas minerais naturais, tal como definidas na Directiva 2009/54/CE, águas de nascente e todas as outras águas engarrafadas ou embaladas |
@@ -146,16 +146,17 @@
 | 14.1.5.2 | Outros |
 | 14.2 | Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico |
 | 14.2.1 | Cerveja e bebidas à base de malte |
-| 14.2.2 | Vinho e outros produtos definidos no Regulamento (CEE) nº 1234/2007, bem como os seus sucedâneos sem álcool |
+| [▼M112](http://publications.europa.eu/resource/celex/32024R0374) |  |
+| 14.2.2 | Vinho e outros produtos definidos no anexo VII, parte II, do Regulamento (UE) n.º 1308/2013 |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | 14.2.3 | Sidra e perada |
 | 14.2.4 | Vinho de fruta e vinho artesanal |
 | 14.2.5 | Hidromel |
-| 14.2.6 | Bebidas espirituosas, tal como definidas no Regulamento (CE) n.º 110/2008 |
-| 14.2.7 | Produtos aromatizados à base de vinho, tal como definidos no Regulamento (CEE) nº 1601/91 |
-| 14.2.7.1 | Vinho aromatizado |
-| 14.2.7.2 | Bebidas aromatizadas à base de vinho |
-| 14.2.7.3 | Cocktails aromatizados de produtos vitivinícolas |
-| 14.2.8 | Outras bebidas alcoólicas, incluindo misturas de bebidas alcoólicas com bebidas não alcoólicas e bebidas espirituosas contendo menos de 15 % de álcool |
+| [▼M112](http://publications.europa.eu/resource/celex/32024R0374) |  |
+| 14.2.6 | Bebidas espirituosas, tal como definidas no Regulamento (UE) 2019/787 |
+| 14.2.7 | Produtos vitivinícolas aromatizados, tal como definidos no Regulamento (UE) n.º 251/2014 |
+| 14.2.8 | Outras bebidas alcoólicas, incluindo misturas de bebidas alcoólicas com bebidas não alcoólicas e outras bebidas alcoólicas à base de álcool destilado bebidas alcoólicas à base de álcool destilado com um título alcoométrico volúmico inferior a 15 % |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | **15.** | **Aperitivos e salgadinhos prontos a comer** |
 | 15.1 | Aperitivos à base de batata, cereais, farinha ou amido |
 | 15.2 | Frutos de casca rija transformados |
