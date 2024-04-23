@@ -1,0 +1,5 @@
+###### Artigo 63.º — Períodos transitórios para a utilização de especialidades tradicionais garantidas
+
+1. Para os produtos cuja denominação consista ou contenha uma denominação que viole o disposto no artigo 68.º, a Comissão pode, por meio de atos de execução, conceder um período transitório máximo de cinco anos durante o qual pode continuar a ser utilizada a denominação ao abrigo da qual esses produtos eram comercializados, desde que uma oposição admissível, declarada nos termos do artigo 56.º, n.º 3, ou do artigo 61.º, ao pedido de registo da especialidade tradicional garantida cuja proteção é violada demonstre que essa denominação foi legalmente utilizada no mercado interno durante pelo menos os cinco anos que antecederam a data da publicação do caderno de especificações a que se refere o artigo 59.º, n.º 4.
+
+2. Os atos de execução a que se refere o n.º 1 do presente artigo são adotados pelo procedimento de exame a que se refere o artigo 88.º, n.º 2, exceto se for declarada uma oposição admissível nos termos do artigo 56.º, n.º 3, caso em que são adotados sem aplicar o referido procedimento.

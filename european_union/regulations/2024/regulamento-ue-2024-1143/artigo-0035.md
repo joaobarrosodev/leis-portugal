@@ -1,0 +1,7 @@
+###### Artigo 35.º — Proteção das indicações geográficas nos nomes de domínio
+
+1. Os registos de nomes de domínio de topo com código de país criados na União garantem que os procedimentos alternativos de resolução de litígios relacionados com os nomes de domínio reconhecem as indicações geográficas registadas como um direito que pode ser invocado no âmbito desses procedimentos.
+
+2. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 87.º, que completem o presente regulamento estabelecendo as disposições destinadas a confiar ao EUIPO a criação e a gestão de um sistema de informação e de alerta relativo aos nomes de domínio, que deverá prestar ao requerente, aquando da apresentação de um pedido de registo de uma indicação geográfica, informações sobre a disponibilidade da indicação geográfica como nome de domínio e, a título facultativo, sobre o registo de um nome de domínio idêntico ao da sua indicação geográfica. Os registos de nomes de domínio de topo com código de país criados na União podem fornecer ao EUIPO as informações e os dados pertinentes, a título voluntário.
+
+3. Até 14 de novembro de 2025, a Comissão procede a uma avaliação da necessidade e viabilidade do sistema de informação e de alerta a que se refere o n.º 2, tendo em conta o funcionamento da prestação voluntária de informações a que se refere esse número, e apresenta um relatório com as suas principais conclusões ao Parlamento Europeu e ao Conselho. Se for caso disso, esse relatório deve ser acompanhado de uma proposta legislativa.

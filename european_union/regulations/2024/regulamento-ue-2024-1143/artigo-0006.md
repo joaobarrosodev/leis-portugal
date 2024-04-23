@@ -1,0 +1,5 @@
+###### Artigo 6.º — Classificação
+
+1. Os produtos designados por indicações geográficas são classificados segundo a Nomenclatura Combinada ao nível dos dois, quatro, seis ou, nos casos em que um Estado-Membro assim o decida, oito algarismos. No caso das indicações geográficas que abrangem produtos de mais do que uma categoria, deve ser criada uma entrada específica para cada uma delas. A classificação dos produtos só pode ser utilizada para fins de inscrição no registo, estatísticos e de manutenção de registos, em particular para as autoridades aduaneiras. Essa classificação não pode ser usada para determinar produtos comparáveis para efeitos de proteção contra as utilizações comerciais diretas e indiretas a que se refere o artigo 26.º, n.º 1, alínea a).
+
+2. A Comissão pode, por meio de atos de execução, estabelecer a apresentação técnica e o acesso em linha à classificação prevista no n.º 1 do presente artigo. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 88.º, n.º 2.

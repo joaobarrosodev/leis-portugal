@@ -1,0 +1,5 @@
+###### Artigo 93.º — Continuidade dos registos
+
+1. Todas as denominações de origem e indicações geográficas de vinhos e produtos agrícolas, e todas as indicações geográficas de bebidas espirituosas, incluindo todos os dados pertinentes e os dados relativos aos pedidos de registo pendentes, alterações ou cancelamentos, inscritas nos respetivos registos das indicações geográficas a que se referem o artigo 11.º do Regulamento (UE) n.º 1151/2012, o artigo 104.º do Regulamento (UE) n.º 1308/2013 e o artigo 33.º do Regulamento (UE) 2019/787, em 12 de maio de 2024, são automaticamente inscritas no registo das indicações geográficas da União.
+
+2. Todas as especialidades tradicionais garantidas inscritas no registo das especialidades tradicionais garantidas a que se refere o artigo 22.º do Regulamento (UE) n.º 1151/2012, incluindo todos os dados pertinentes e os dados relativos a pedidos de registo pendentes, alterações ou cancelamentos, em 12 de maio de 2024, são automaticamente inscritas no registo das especialidades tradicionais garantidas da União.
