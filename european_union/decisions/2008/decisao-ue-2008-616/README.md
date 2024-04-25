@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-08-06 | Decisão 2008/616/JAI do Conselho, de 23 de Junho de 2008 |
+| 2024-04-25 | REGULAMENTO (UE) 2024/982 |

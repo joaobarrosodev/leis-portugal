@@ -6,80 +6,78 @@
 
 ### GENERALIDADES
 
-[Artigo 1.º — Objectivo](artigo-0001.md)
+[Artigo 1.º](artigo-0001.md)
 
-[Artigo 2.º — Definições](artigo-0002.md)
-
-## CAPÍTULO 2
-
-### DISPOSIÇÕES COMUNS EM MATÉRIA DE INTERCÂMBIO DE DADOS
-
-[Artigo 3.º — Especificações técnicas](artigo-0003.md)
-
-[Artigo 4.º — Rede de comunicações](artigo-0004.md)
-
-[Artigo 5.º — Disponibilidade de intercâmbio de dados automatizados](artigo-0005.md)
-
-[Artigo 6.º — Índices de referência dos dados de ADN e dados dactiloscópicos](artigo-0006.md)
-
-## CAPÍTULO 3
-
-### DADOS DE ADN
-
-[Artigo 7.º — Princípios que regem o intercâmbio de dados de ADN](artigo-0007.md)
-
-[Artigo 8.º — Regras aplicáveis aos pedidos e respostas relativos aos dados de ADN](artigo-0008.md)
-
-[Artigo 9.º — Procedimento de transmissão aplicável à consulta automatizada de perfis de ADN não identificados a que se refere o artigo 3.º da Decisão 2008/615/JAI](artigo-0009.md)
-
-[Artigo 10.º — Procedimento de transmissão aplicável à consulta automatizada de perfis ADN de referência a que se refere o artigo 3.º da Decisão 2008/615/JAI](artigo-0010.md)
-
-[Artigo 11.º — Procedimento de transmissão aplicável à comparação automatizada de perfis de ADN não identificados a que se refere o artigo 4.º da Decisão 2008/615/JAI](artigo-0011.md)
-
-## CAPÍTULO 4
-
-### DADOS DACTILOSCÓPICOS
-
-[Artigo 12.º — Princípios que regem o intercâmbio de dados dactiloscópicos](artigo-0012.md)
-
-[Artigo 13.º — Capacidades de consulta para os dados dactiloscópicos](artigo-0013.md)
-
-[Artigo 14.º — Regras aplicáveis aos pedidos e respostas relativos aos dados dactiloscópicos](artigo-0014.md)
-
-## CAPÍTULO 5
-
-### DADOS RELATIVOS AO REGISTO DE VEÍCULOS
-
-[Artigo 15.º — Princípios que regem a consulta automatizada de dados relativos ao registo de veículos](artigo-0015.md)
-
-[Artigo 16.º — Custos](artigo-0016.md)
+[Artigo 2.º](artigo-0002.md)
 
 ## CAPÍTULO 6
 
 ### COOPERAÇÃO POLICIAL
 
-[Artigo 17.º — Patrulhas e outras intervenções conjuntas](artigo-0017.md)
+[Artigo 17.º](artigo-0017.md)
 
 ## CAPÍTULO 7
 
 ### DISPOSIÇÕES FINAIS
 
-[Artigo 18.º — Anexo e manual](artigo-0018.md)
+[Artigo 19.º](artigo-0019.md)
 
-[Artigo 19.º — Autoridades independentes competentes em matéria da protecção de dados](artigo-0019.md)
+[Artigo 22.º](artigo-0022.md)
 
-[Artigo 20.º — Preparação das decisões a que se refere o n.º 2 do artigo 25.º da Decisão 2008/615/JAI](artigo-0020.md)
+[Artigo 23.º](artigo-0023.md)
 
-[Artigo 21.º — Avaliação do intercâmbio de dados](artigo-0021.md)
+[Artigo 24.º](artigo-0024.md)
 
-[Artigo 22.º — Relação com o Acordo de Execução do Tratado de Prüm](artigo-0022.md)
+[ANEXO](anexo/anexo.md)
 
-[Artigo 23.º — Execução](artigo-0023.md)
+### CAPÍTULO 1: Intercâmbio de dados de ADN
 
-[Artigo 24.º — Aplicação](artigo-0024.md)
+[1. Questões forenses relacionadas com o ADN, regras de concordância e algoritmos](anexo/1-questoes-forenses-relacionadas-com-o-adn-regras-de-concord.md)
+
+[2. Tabela de códigos dos Estados-Membros](anexo/2-tabela-de-codigos-dos-estados-membros.md)
+
+[3. Análise funcional](anexo/3-analise-funcional.md)
+
+[4. Documento de controlo da interface ADN](anexo/4-documento-de-controlo-da-interface-adn.md)
+
+[5. Arquitectura da aplicação, da segurança e da comunicação](anexo/5-arquitectura-da-aplicacao-da-seguranca-e-da-comunicacao.md)
+
+[CAPÍTULO 2: Intercâmbio de dados dactiloscópicos (documento de controlo de interface)](anexo/capitulo-2-intercambio-de-dados-dactiloscopicos-documento-de.md)
+
+[1. Síntese do conteúdo do ficheiro](anexo/1-sintese-do-conteudo-do-ficheiro.md)
+
+[2. Formato dos registos](anexo/2-formato-dos-registos.md)
+
+[3. Registo lógico de tipo 1: cabeçalho do ficheiro](anexo/3-registo-logico-de-tipo-1-cabecalho-do-ficheiro.md)
+
+[4. Registo lógico de tipo-2: texto descritivo](anexo/4-registo-logico-de-tipo-2-texto-descritivo.md)
+
+[5. Registo lógico de tipo-4: imagens dactiloscópicas de alta resolução em escala de cinzentos](anexo/5-registo-logico-de-tipo-4-imagens-dactiloscopicas-de-alta-r.md)
+
+[6. Registo lógico de tipo-9: registo de minúcias](anexo/6-registo-logico-de-tipo-9-registo-de-minucias.md)
+
+[7. Registo de tipo 13 de imagens latentes de resolução variável](anexo/7-registo-de-tipo-13-de-imagens-latentes-de-resolucao-variav.md)
+
+[8. Registo de tipo-15 de imagens palmares de resolução variável](anexo/8-registo-de-tipo-15-de-imagens-palmares-de-resolucao-variav.md)
+
+[9. Apêndices do capítulo 2 (intercâmbio de dados dactiloscópicos)](anexo/9-apendices-do-capitulo-2-intercambio-de-dados-dactiloscopic.md)
+
+### CAPÍTULO 3: Intercâmbio de dados relativos ao registo de veículos
+
+[1. Conjunto de dados comum para a busca automática de dados relativos ao registo de veículos](anexo/1-conjunto-de-dados-comum-para-a-busca-automatica-de-dados-r.md)
+
+[2. Segurança da Informação](anexo/2-seguranca-da-informacao.md)
+
+[3. Condições técnicas para o intercâmbio de dados](anexo/3-condicoes-tecnicas-para-o-intercambio-de-dados.md)
+
+### CAPÍTULO 4: Avaliação
+
+[1. Procedimento de avaliação nos termos do artigo 20.º (preparação de decisões a que se refere o n.º 2 do artigo 25.º da Decisão 2008/615/JAI)](anexo/1-procedimento-de-avaliacao-nos-termos-do-artigo-20-o-prepar.md)
+
+[2. Procedimento de avaliação nos termos do artigo 21.º](anexo/2-procedimento-de-avaliacao-nos-termos-do-artigo-21-o.md)
+
+[3. Reuniões de peritos](anexo/3-reunioes-de-peritos.md)
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/8422077c-8b87-4abb-a6f2-7ad785e6a6ea.0018.02/DOC_1#ntc1-L_2008210PT.01001201-E0001) Ver página 1 do presente Jornal Oficial.
-
-> [(^2^)](http://publications.europa.eu/resource/cellar/8422077c-8b87-4abb-a6f2-7ad785e6a6ea.0018.02/DOC_1#ntc2-L_2008210PT.01001201-E0002) Parecer emitido em 21 de Abril de 2008 (ainda não publicado no Jornal Oficial).
+> () «Plenamente designados» significa que está incluída.
