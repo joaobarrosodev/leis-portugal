@@ -12,7 +12,7 @@ A Agência tem sede em Taline, na Estónia.
 
 As atribuições relativas à conceção e à gestão operacional referidas no artigo 1.º, n.^os^ 4 e 5, e nos artigos 3.º, 4.º, 5.º, 6.º, 7.º, 8.º, 9.º e 11.º são desempenhadas nas instalações técnicas em Estrasburgo, França.
 
-As atribuições relacionadas com o desenvolvimento e a gestão operacional do sistema e-CODEX a que se referem o artigo 1.º, n.º 4-A, e o artigo 8.º-B são exercidas em Taline, na Estónia.
+As atribuições relativas ao desenvolvimento e à gestão operacional referidas no artigo 1.º, n.^os^ 4 e 5, nos artigos 3.º a 8.° e nos artigos 8.º-D, 9.° e 11.° são desempenhadas nas instalações técnicas em Estrasburgo, França.
 
 Uma instalação de salvaguarda, capaz de assegurar o funcionamento de um sistema informático de grande escala no caso de uma instalação desse tipo falhar, deve ser estabelecida em Sankt Johann im Pongau, Áustria.
 
