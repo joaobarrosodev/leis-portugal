@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-05-22 | leis-portugal (ato por identificar) |
 | 2021-08-03 | M1 e mais 1 ato |
 | 2023-12-31 | REGULAMENTO (UE) 2021/1133 |
+| 2024-04-25 | REGULAMENTO (UE) 2024/982 |
