@@ -24,7 +24,7 @@ Sempre que os Estados-Membros prevejam, nos seus planos estratégicos da PAC, ap
 
 Os Estados-Membros podem prever, nos seus planos estratégicos da PAC, apoio a investimentos na irrigação, desde que:
 
-a) Sejam estabelecidas percentagens para os objetivos mínimos de poupança de água, tanto em termos de redução potencial como efetiva da utilização da água, a atingir pelo beneficiário do apoio, e sob reserva do plano estratégico da PAC que demonstre que esses objetivos de poupança de água foram definidos tendo em conta as necessidades estabelecidas nos planos de gestão das bacias hidrográficas referidos na Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/ca2e9712-c2ea-11ed-a05c-01aa75ed71a1.0020.02/DOC_2#E0005));
+a) Sejam estabelecidas percentagens para os objetivos mínimos de poupança de água, tanto em termos de redução potencial como efetiva da utilização da água, a atingir pelo beneficiário do apoio, e sob reserva do plano estratégico da PAC que demonstre que esses objetivos de poupança de água foram definidos tendo em conta as necessidades estabelecidas nos planos de gestão das bacias hidrográficas referidos na Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/9b7fdbdf-282a-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0005));
 
 b) Exista ou seja instalado, no âmbito do investimento, um sistema de contadores que permita medir o consumo de água na exploração ou na unidade de produção em causa;
 
@@ -48,7 +48,7 @@ a) Se o estado da massa de água não tiver sido classificado como inferior a bo
 
 b) Se uma análise de impacto ambiental revelar que o investimento não terá um impacto ambiental negativo significativo e a análise de impacto ambiental for realizada ou aprovada pela autoridade competente.
 
-7. Pode ser concedido apoio a investimentos no consumo de águas residuais tratadas como abastecimento de água alternativo, na condição de o fornecimento e o consumo dessa água cumprir o disposto no Regulamento (UE) 2020/741 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/ca2e9712-c2ea-11ed-a05c-01aa75ed71a1.0020.02/DOC_2#E0006)).
+7. Pode ser concedido apoio a investimentos no consumo de águas residuais tratadas como abastecimento de água alternativo, na condição de o fornecimento e o consumo dessa água cumprir o disposto no Regulamento (UE) 2020/741 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/9b7fdbdf-282a-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0006)).
 
 8. Pode ser concedido apoio a investimentos na criação ou ampliação de uma barragem para fins de irrigação, desde que a mesma não produza um impacto ambiental negativo significativo.
 
