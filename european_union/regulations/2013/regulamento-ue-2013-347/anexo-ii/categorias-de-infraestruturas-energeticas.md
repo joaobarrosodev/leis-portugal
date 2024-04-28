@@ -34,7 +34,7 @@ c) Qualquer equipamento ou instalação essencial para o sistema em questão fun
 
 4) Dióxido de carbono:
 
-a) Condutas específicas, distintas da rede de condutas a montante, utilizadas para transportar dióxido de carbono de origem antropogénica proveniente de mais de uma fonte, isto é, instalações industriais (incluindo centrais elétricas) que produzem dióxido de carbono gasoso a partir da combustão ou de outras reações químicas envolvendo compostos que contêm carbono fóssil ou não fóssil, para fins de armazenamento geológico permanente nos termos da Diretiva 2009/31/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/caa5767c-ca18-11ec-b6f4-01aa75ed71a1.0020.02/DOC_1#E0011));
+a) Condutas específicas, distintas da rede de condutas a montante, utilizadas para transportar dióxido de carbono de origem antropogénica proveniente de mais de uma fonte, isto é, instalações industriais (incluindo centrais elétricas) que produzem dióxido de carbono gasoso a partir da combustão ou de outras reações químicas envolvendo compostos que contêm carbono fóssil ou não fóssil, para fins de armazenamento geológico permanente nos termos da Diretiva 2009/31/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/3cbf4a98-0880-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0011));
 
 b) Instalações de liquefação e armazenamento intermédio de dióxido de carbono tendo em vista o seu transporte posterior. Não estão incluídas as infraestruturas integradas numa formação geológica utilizada para o armazenamento geológico permanente de dióxido de carbono nos termos da Diretiva 2009/31/CE e as correspondentes instalações de superfície e de injeção;
 
