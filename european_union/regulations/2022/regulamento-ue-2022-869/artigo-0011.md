@@ -12,7 +12,7 @@ Até 24 de abril de 2023, a REORT para a Eletricidade e a REORT para o Gás deve
 
 No prazo de três meses a contar da publicação dos projetos preliminares de metodologias nos termos do primeiro parágrafo, qualquer parte interessada referida nesse parágrafo pode apresentar uma recomendação.
 
-O Conselho Consultivo Científico Europeu sobre as Alterações Climáticas, criado nos termos do artigo 10.º-A do Regulamento (CE) n.º 401/2009 do Parlamento Europeu e do Conselho [([^31])](http://publications.europa.eu/resource/cellar/dd62a206-e2d6-11ec-a534-01aa75ed71a1.0019.03/DOC_1#ntr31-L_2022152PT.01004501-E0031), pode, por iniciativa própria, apresentar um parecer sobre o projeto de metodologias.
+O Conselho Consultivo Científico Europeu sobre as Alterações Climáticas, criado nos termos do artigo 10.º-A do Regulamento (CE) n.º 401/2009 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/76020c03-1d1c-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0002)), pode, por iniciativa própria, apresentar um parecer sobre o projeto de metodologias.
 
 Se for caso disso, os Estados-Membros e as partes interessadas a que se refere o primeiro parágrafo devem apresentar e disponibilizar ao público as suas recomendações, e o Conselho Consultivo Científico Europeu sobre as Alterações Climáticas deve apresentar e disponibilizar ao público o seu parecer à Agência e, se for caso disso, à REORT para a Eletricidade ou à REORT para o Gás.
 

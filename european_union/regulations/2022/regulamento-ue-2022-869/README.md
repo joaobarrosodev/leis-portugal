@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2022-06-03 | Regulamento (UE) 2022/869 do Parlamento Europeu e do Conselho de 30 de maio de 2022 |
+| 2024-04-28 | REGULAMENTO DELEGADO (UE) 2024/1041 |

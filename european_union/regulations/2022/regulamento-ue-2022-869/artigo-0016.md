@@ -10,7 +10,9 @@ Se um projeto tiver vários promotores, as entidades reguladoras nacionais relev
 
 3. Relativamente a um projeto de interesse comum abrangido pelas disposições do n.º 1, os promotores do projeto devem, pelo menos uma vez por ano e até à colocação em funcionamento do projeto, manter periodicamente todas as entidades reguladoras nacionais relevantes ao corrente dos progressos realizados por esse projeto e da identificação dos custos e do impacto a este associados.
 
-4. Assim que um projeto de interesse comum desta natureza atingir a maturidade suficiente e se estime que esteja pronto para iniciar a fase de construção nos 36 meses seguintes, os promotores do projeto, após consulta dos ORT dos Estados-Membros nos quais o projeto tenha um impacto positivo líquido significativo, devem apresentar um pedido de investimento. Esse pedido de investimento deve incluir um pedido de repartição transfronteiriça dos custos e deve ser submetido a todas as entidades reguladoras nacionais relevantes em causa, acompanhado de todos os seguintes elementos:
+4.
+
+Assim que um projeto de interesse comum desta natureza atingir a maturidade suficiente e se estime que esteja pronto para iniciar a fase de construção nos 36 meses seguintes, os promotores do projeto, após consulta dos ORT dos Estados-Membros nos quais o projeto tenha um impacto positivo líquido significativo, devem apresentar um pedido de investimento. Esse pedido de investimento deve incluir um pedido de repartição transfronteiriça dos custos e deve ser submetido a todas as entidades reguladoras nacionais relevantes em causa, acompanhado de todos os seguintes elementos:
 
 a) Uma análise de custo-benefício específica do projeto atualizada, que seja conforme com a metodologia elaborada nos termos do artigo 11.º e que tenha em consideração os benefícios obtidos fora das fronteiras dos Estados-Membros em cujo território o projeto está situado, tendo em conta, pelo menos, os cenários conjuntos estabelecidos para o planeamento do desenvolvimento da rede a que se refere o artigo 12.º. Caso sejam utilizados cenários adicionais, esses cenários devem ser coerentes com as metas da União para 2030 em matéria de energia e de clima e o seu objetivo de neutralidade climática para 2050 e devem ser sujeitos ao mesmo nível de consulta e controlo do processo previsto no artigo 12.º. A Agência é responsável pela avaliação de quaisquer cenários adicionais e pela garantia da sua conformidade com o presente número;
 
@@ -68,13 +70,15 @@ A decisão sobre o pedido de investimento, incluindo a repartição transfrontei
 
 9. As decisões de repartição dos custos não afetam o direito dos ORT de aplicar taxas de acesso às redes, nem o das entidades reguladoras nacionais de as aprovar, nos termos do artigo 13.º do Regulamento (CE) n.º 715/2009, do artigo 18.º, n.º 1 e n.^os^ 3 a 6, do Regulamento (UE) 2019/943, do artigo 32.º da Diretiva 2009/73/CE e do artigo 6.º da Diretiva (UE) 2019/944.
 
-10. O presente artigo não se aplica aos projetos de interesse comum que beneficiem de uma isenção:
+10.
+
+O presente artigo não se aplica aos projetos de interesse comum que beneficiem de uma isenção:
 
 a) Do disposto nos artigos 32.º, 33.º, 34.º e no artigo 41.º, n.^os^ 6, 8 e 10, da Diretiva 2009/73/CE, nos termos do artigo 36.º dessa diretiva;
 
 b) Do disposto no artigo 19.º, n.^os^ 2 e 3, do Regulamento (UE) 2019/943 ou do disposto no artigo 6.º, no artigo 59.º, n.º 7, e no artigo 60.º, n.º 1, da Diretiva (UE) 2019/944, nos termos do artigo 63.º do Regulamento (UE) 2019/943;
 
-c) Das regras de separação ou de acesso de terceiros nos termos do artigo 17.º do Regulamento (CE) n.º 714/2009 do Parlamento Europeu e do Conselho [([^32])](http://publications.europa.eu/resource/cellar/dd62a206-e2d6-11ec-a534-01aa75ed71a1.0019.03/DOC_1#ntr32-L_2022152PT.01004501-E0032) ou do artigo 64.º do Regulamento (UE) 2019/943 e do artigo 66.º da Diretiva (UE) 2019/944.
+c) Das regras de separação ou de acesso de terceiros nos termos do artigo 17.º do Regulamento (CE) n.º 714/2009 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/76020c03-1d1c-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0003)) ou do artigo 64.º do Regulamento (UE) 2019/943 e do artigo 66.º da Diretiva (UE) 2019/944.
 
 11. Até 24 de junho de 2023, a Agência adota uma recomendação com vista à identificação de boas práticas para o tratamento de pedidos de investimento para projetos de interesse comum. Essa recomendação é regularmente atualizada, na medida do necessário e, em especial, para assegurar a coerência com os princípios relativos às redes ao largo para a energia de fontes renováveis a que se refere o artigo 15.º, n.º 1. Ao aprovar ou alterar a recomendação, a Agência realiza um extenso processo de consulta, envolvendo todas as partes interessadas pertinentes.
 

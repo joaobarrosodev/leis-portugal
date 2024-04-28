@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Definições
 
-Para efeitos do presente regulamento, para além das definições previstas nos Regulamentos (CE) n.º 715/2009, (UE) 2018/1999, (UE) 2019/942 e (UE) 2019/943 e nas Diretivas 2009/73/CE, (UE) 2018/2001 [([^30])](http://publications.europa.eu/resource/cellar/dd62a206-e2d6-11ec-a534-01aa75ed71a1.0019.03/DOC_1#ntr30-L_2022152PT.01004501-E0030) e (UE) 2019/944, entende-se por:
+Para efeitos do presente regulamento, para além das definições previstas nos Regulamentos (CE) n.º 715/2009, (UE) 2018/1999, (UE) 2019/942 e (UE) 2019/943 e nas Diretivas 2009/73/CE, (UE) 2018/2001 ([^1^](http://publications.europa.eu/resource/cellar/76020c03-1d1c-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0001)) e (UE) 2019/944, entende-se por:
 
 1) «Infraestrutura energética», um equipamento físico ou instalação pertencente às categorias de infraestruturas energéticas que esteja localizado na União ou que ligue a União a um ou mais países terceiros;
 
@@ -16,7 +16,7 @@ Para efeitos do presente regulamento, para além das definições previstas nos 
 
 7) «Projetos concorrentes», os projetos que preenchem, no todo ou em parte, a mesma lacuna identificada em matéria de infraestruturas ou necessidade regional em matéria de infraestruturas;
 
-8) «Promotor do projeto», um dos seguintes: a) Um operador da rede de transporte (ORT), um operador da rede de distribuição (ORD) ou outro operador ou investidor que desenvolva um projeto constante da lista da União; b) Se existir mais de um ORT, de um ORD, de outro operador ou investidor, ou de um grupo dos mesmos, a entidade com personalidade jurídica nos termos do direito nacional aplicável que tenha sido designada por meio de um acordo contratual celebrado entre eles e que tenha capacidade para assumir compromissos jurídicos em nome das partes no acordo contratual, bem como assumir a respetiva responsabilidade financeira;
+8) «Promotor do projeto», um dos seguintes:
 
 a) Um operador da rede de transporte (ORT), um operador da rede de distribuição (ORD) ou outro operador ou investidor que desenvolva um projeto constante da lista da União;
 
