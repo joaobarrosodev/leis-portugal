@@ -1,13 +1,11 @@
 ###### Artigo 16.º
 
-1. Até 14 de Dezembro de 2018, a Comissão publica uma avaliação da adequação das disposições da presente directiva.
+1.
 
-2. Esta avaliação incide, nomeadamente, sobre a adequação:
+Até 31 de dezembro de 2025, e posteriormente de cinco em cinco anos, a Comissão apresenta um relatório sobre o ponto da situação da:
 
-a) Dos requisitos estatísticos relativos a todos os subsectores da administração pública;
+a) Contabilidade pública das administrações públicas na União, tendo em conta os progressos realizados desde a sua avaliação de 2013 da adequação das Normas Internacionais de Contabilidade do Setor Público para os Estados-Membros;
 
-b) Da concepção e eficácia das regras orçamentais numéricas nos Estados-Membros;
+b) Capacidade e das atribuições das instituições orçamentais independentes que existem na União, tendo em conta os progressos realizados desde a entrada em vigor da presente diretiva, com base nas conclusões da base de dados relativa à governação orçamental da Comissão e nas consultas com as partes interessadas pertinentes, com vista a explorar normas mínimas.
 
-c) Do nível geral de transparência das finanças públicas nos Estados-Membros.
-
-3. Até final de 2012, a Comissão procede a uma avaliação da adequação das Normas Internacionais de Contabilidade do Sector Público aos Estados-Membros.
+2. Até 31 de dezembro de 2030, e posteriormente de cinco em cinco anos, a Comissão publica uma avaliação da eficácia da presente diretiva.

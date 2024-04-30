@@ -32,11 +32,11 @@
 
 [Artigo 7.º](artigo-0007.md)
 
-[Artigo 8.º](artigo-0008.md)
-
 ## CAPÍTULO V
 
-### QUADROS ORÇAMENTAIS A MÉDIO PRAZO
+### INSTITUIÇÕES ORÇAMENTAIS INDEPENDENTES
+
+[Artigo 8.º-A](artigo-0008-a.md)
 
 [Artigo 9.º](artigo-0009.md)
 
@@ -46,7 +46,7 @@
 
 ## CAPÍTULO VI
 
-### TRANSPARÊNCIA NAS FINANÇAS DA ADMINISTRAÇÃO PÚBLICA E QUADROS ORÇAMENTAIS ABRANGENTES
+### TRANSPARÊNCIA DAS FINANÇAS DAS ADMINISTRAÇÕES PÚBLICAS
 
 [Artigo 12.º](artigo-0012.md)
 
@@ -68,18 +68,8 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/014853a2-4c93-44ee-8245-0a5d67214432.0022.03/DOC_1#ntc1-L_2011306PT.01004101-E0001) Parecer do Parlamento Europeu de 28 de Setembro de 2011 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/bee3f5ce-22cf-11ef-a251-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 549/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, relativo ao sistema europeu de contas nacionais e regionais na União Europeia (JO L 174 de 26.6.2013, p. 1).**◄**
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/014853a2-4c93-44ee-8245-0a5d67214432.0022.03/DOC_1#ntc2-L_2011306PT.01004101-E0002) [JO C 150 de 20.5.2011, p. 1](http://publications.europa.eu/resource/oj/JOC_2011_150_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/bee3f5ce-22cf-11ef-a251-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) 2024/1263 do Parlamento Europeu e do Conselho, de 29 de abril de 2024, relativo à coordenação eficaz das políticas económicas e à supervisão orçamental multilateral e que revoga o Regulamento (CE) n.º 1466/97 do Conselho (JO L, 2024/1263, 30.4.2024, ELI: http://data.europa.eu/eli/reg/2024/1263/oj).;
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/014853a2-4c93-44ee-8245-0a5d67214432.0022.03/DOC_1#ntc3-L_2011306PT.01004101-E0003) [JO L 87 de 31.3.2009, p. 164](http://publications.europa.eu/resource/oj/JOL_2009_087_R_TOC).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/014853a2-4c93-44ee-8245-0a5d67214432.0022.03/DOC_1#ntc4-L_2011306PT.01004101-E0004) [JO L 145 de 10.6.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_145_R_TOC).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/014853a2-4c93-44ee-8245-0a5d67214432.0022.03/DOC_1#ntc5-L_2011306PT.01004101-E0005) [JO L 310 de 30.11.1996, p. 1](http://publications.europa.eu/resource/oj/JOL_1996_310_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/014853a2-4c93-44ee-8245-0a5d67214432.0022.03/DOC_1#ntc6-L_2011306PT.01004101-E0006) [JO L 209 de 2.8.1997, p. 1](http://publications.europa.eu/resource/oj/JOL_1997_209_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/014853a2-4c93-44ee-8245-0a5d67214432.0022.03/DOC_1#ntc7-L_2011306PT.01004101-E0007) [JO L 209 de 2.8.1997, p. 6](http://publications.europa.eu/resource/oj/JOL_1997_209_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/014853a2-4c93-44ee-8245-0a5d67214432.0022.03/DOC_1#ntc8-L_2011306PT.01004101-E0008) [JO C 321 de 31.12.2003, p. 1](http://publications.europa.eu/resource/oj/JOC_2003_321_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/bee3f5ce-22cf-11ef-a251-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1467/97 do Conselho, de 7 de julho de 1997, relativo à aceleração e clarificação da aplicação do procedimento relativo aos défices excessivos (JO L 209 de 2.8.1997, p. 6).

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-11-23 | Directiva 2011/85/UE do Conselho, de 8 de Novembro de 2011 |
+| 2024-04-30 | DIRETIVA (UE) 2024/1265 DO CONSELHO de 29 de abril de 2024 |
