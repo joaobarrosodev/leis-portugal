@@ -60,26 +60,18 @@
 
 ### DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-[Artigo 17.º](artigo-0017.md)
-
 [Artigo 17.º-A](artigo-0017-a.md)
+
+[Artigo 17.º-B](artigo-0017-b.md)
 
 [Artigo 18.º](artigo-0018.md)
 
-## ANEXO
-
-[PRAZOS APLICÁVEIS AO REINO UNIDO](anexo/prazos-aplicaveis-ao-reino-unido.md)
-
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/031c5c6b-14cc-4f10-be6d-055cfd59cb82.0018.03/DOC_1#src.E0001)) JO n.º C 368 de 6.12.1996, p. 12.
+> ([^1^](http://publications.europa.eu/resource/cellar/8fb6cfa8-1d01-11ef-a251-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) 2024/1263 do Parlamento Europeu e do Conselho, de 29 de abril de 2024, relativo à coordenação eficaz das políticas económicas e à supervisão orçamental multilateral e que revoga o Regulamento (CE) n.º 1466/97 do Conselho (JO L, 2024/1263, 30.4.2024, ELI: http://data.europa.eu/eli/reg/2024/1263/oj).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/031c5c6b-14cc-4f10-be6d-055cfd59cb82.0018.03/DOC_1#src.E0002)) JO n.º C 380 de 16.12.1996, p. 29.
+> ([^2^](http://publications.europa.eu/resource/cellar/8fb6cfa8-1d01-11ef-a251-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) 2021/241 do Parlamento Europeu e do Conselho, de 12 de fevereiro de 2021, que cria o Mecanismo de Recuperação e Resiliência (JO L 57 de 18.2.2021, p. 17).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/031c5c6b-14cc-4f10-be6d-055cfd59cb82.0018.03/DOC_1#src.E0003)) Ver página 1 do presente Jornal Oficial.
+> ([^3^](http://publications.europa.eu/resource/cellar/8fb6cfa8-1d01-11ef-a251-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (CE) n.º 479/2009 do Conselho, de 25 de Maio de 2009, relativo à aplicação do Protocolo sobre o procedimento relativo aos défices excessivos anexo ao Tratado que institui a Comunidade Europeia (JO L 145 de 10.6.2009, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/031c5c6b-14cc-4f10-be6d-055cfd59cb82.0018.03/DOC_1#src.E0004)) JO n.º C 236 de 2.8.1997, p. 1.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/031c5c6b-14cc-4f10-be6d-055cfd59cb82.0018.03/DOC_1#src.E0005)) JO n.º L 332 de 31.12.1993, p. 7.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/031c5c6b-14cc-4f10-be6d-055cfd59cb82.0018.03/DOC_1#src.E0006)) JO C 73 de 25.3.2006, p. 21.
+> ([^4^](http://publications.europa.eu/resource/cellar/8fb6cfa8-1d01-11ef-a251-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO C 73 de 25.3.2006, p. 21.

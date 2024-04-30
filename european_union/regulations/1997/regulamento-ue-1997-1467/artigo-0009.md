@@ -1,10 +1,12 @@
 ###### Artigo 9.º
 
-1. O procedimento relativo aos défices excessivos será suspenso:
+1.
 
-— se o Estado-membro em causa cumprir as recomendações feitas nos termos do [**►M2**](http://publications.europa.eu/resource/celex/32011R1177) n.º 7 do artigo 126.º;**◄**
+O procedimento relativo aos défices excessivos é suspenso se:
 
-— se o Estado-membro participante em causa cumprir as notificações efectuadas nos termos do [**►M2**](http://publications.europa.eu/resource/celex/32011R1177) n.º 9 do artigo 126.º **◄**.
+a) O Estado-Membro em causa cumprir as recomendações formuladas nos termos do artigo 126.º, n.º 7, do TFUE;
+
+b) O Estado-Membro participante em causa cumprir as notificações efetuadas nos termos do artigo 126.º, n.º 9, do TFUE.
 
 2. O período de suspensão do procedimento não será tido em conta, nem no período referido no artigo 6.º, nem no período referido no artigo 7.º do presente regulamento.
 

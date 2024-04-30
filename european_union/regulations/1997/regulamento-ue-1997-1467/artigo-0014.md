@@ -1,3 +1,3 @@
 ###### Artigo 14.º
 
-Nos termos do [**►M2**](http://publications.europa.eu/resource/celex/32011R1177) n.º 12 do artigo 126.º **◄**, o Conselho revogará as sanções referidas no primeiro e segundo travessões do [**►M2**](http://publications.europa.eu/resource/celex/32011R1177) n.º 11 do artigo 126.º **◄**, consoante a relevância dos progressos registados pelo Estado-membro participante em causa na correcção do défice excessivo.
+Nos termos do artigo 126.º n.º 12, do TFUE, o Conselho deve revogar as sanções referidas no artigo 126.º, n.º 11, primeiro e segundo travessões, do TFUE consoante a relevância dos progressos registados pelo Estado-Membro participante em causa na correção do défice excessivo.
