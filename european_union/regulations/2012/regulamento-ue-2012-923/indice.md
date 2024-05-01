@@ -140,9 +140,15 @@
 
 ### PREENCHIMENTO DO PLANO DE VOO
 
-#### 1. Modelo de formulário de plano de voo da OACI
+### 1. Modelo de formulário de plano de voo da OACI
 
-[2. Instruções para o preenchimento do formulário de plano de voo](anexo/2-instrucoes-para-o-preenchimento-do-formulario-de-plano-de.md)
+### 2. Instruções para o preenchimento do formulário de plano de voo
+
+[2.1. Generalidades](anexo/2-1-generalidades.md)
+
+[2.2. Instruções para a inserção de dados ATS](anexo/2-2-instrucoes-para-a-insercao-de-dados-ats.md)
+
+[2.3 Apresentado por («Filed by»)](anexo/2-3-apresentado-por-filed-by.md)
 
 [Suplemento ao ANEXO](anexo/suplemento-ao-anexo.md)
 
@@ -156,12 +162,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 965/2012 da Comissão, de 5 de outubro de 2012, que estabelece os requisitos técnicos e os procedimentos administrativos para as operações aéreas, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 296 de 25.10.2012, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#src.E0001)) Regulamento (UE) n.º 965/2012 da Comissão, de 5 de outubro de 2012, que estabelece os requisitos técnicos e os procedimentos administrativos para as operações aéreas, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 296 de 25.10.2012, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 281 de 13.10.2012, p. 1.».
+> ([^2^](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#src.E0002)) JO L 281 de 13.10.2012, p. 1.».
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento de Execução (UE) 2023/1770 da Comissão, de 12 de setembro de 2023, que estabelece disposições relativas ao equipamento das aeronaves necessário para a utilização do espaço aéreo no céu único europeu e às regras de operação relacionadas com a utilização do espaço aéreo no céu único europeu e que revoga o Regulamento (CE) n.º 29/2009 e os Regulamentos de Execução (UE) n.º 1206/2011, (UE) n.º 1207/2011 e (UE) n.º 1079/2012 (JO L 228 de XX.9.2023, p. 39
+> ([^3^](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#src.E0003)) Regulamento de Execução (UE) 2023/1770 da Comissão, de 12 de setembro de 2023, que estabelece disposições relativas ao equipamento das aeronaves necessário para a utilização do espaço aéreo no céu único europeu e às regras de operação relacionadas com a utilização do espaço aéreo no céu único europeu e que revoga o Regulamento (CE) n.º 29/2009 e os Regulamentos de Execução (UE) n.º 1206/2011, (UE) n.º 1207/2011 e (UE) n.º 1079/2012 (JO L 228 de XX.9.2023, p. 39
 
-> [**►M4**](http://publications.europa.eu/resource/celex/32020R0469) ([^4^](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento de Execução (UE) 2017/373 da Comissão, de 1 de março de 2017, que estabelece requisitos comuns para os prestadores de serviços de gestão do tráfego aéreo/de navegação aérea e de outras funções de rede da gestão do tráfego aéreo e respetiva supervisão, que revoga o Regulamento (CE) n.º 482/2008, os Regulamentos de Execução (UE) n.º 1034/2011, (UE) n.º 1035/2011 e (UE) 2016/1377 e que altera o Regulamento (UE) n.º 677/2011 (JO L 62 de 8.3.2017, p. 1).**◄**
+> [**►M4**](http://publications.europa.eu/resource/celex/32020R0469) ([^4^](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#src.E0007)) Regulamento de Execução (UE) 2017/373 da Comissão, de 1 de março de 2017, que estabelece requisitos comuns para os prestadores de serviços de gestão do tráfego aéreo/de navegação aérea e de outras funções de rede da gestão do tráfego aéreo e respetiva supervisão, que revoga o Regulamento (CE) n.º 482/2008, os Regulamentos de Execução (UE) n.º 1034/2011, (UE) n.º 1035/2011 e (UE) 2016/1377 e que altera o Regulamento (UE) n.º 677/2011 (JO L 62 de 8.3.2017, p. 1).**◄**
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b48af68f-d024-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Estes elementos são substituídos pelo termo «CAVOK» quando se observam em simultâneo as condições seguintes: a) visibilidade de 10 km ou superior e visibilidade mais reduzida não reportada; b) céu sem nuvens com importância operacional; e c) condições de tempo sem significado para a aviação.
+> ([^5^](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#src.E0008)) Estes elementos são substituídos pelo termo «CAVOK» quando se observam em simultâneo as condições seguintes: a) visibilidade de 10 km ou superior e visibilidade mais reduzida não reportada; b) céu sem nuvens com importância operacional; e c) condições de tempo sem significado para a aviação.
