@@ -2,13 +2,31 @@
 
 1.
 
-A ESMA apresenta à Comissão, em cooperação com a EBA, com as autoridades competentes e com as autoridades relevantes, relatórios anuais com uma avaliação das tendências, dos riscos potenciais e das vulnerabilidades dos mercados de serviços abrangidos pelo presente regulamento, apresentando sempre que necessário recomendações de medidas preventivas ou corretivas. Esses relatórios incluem, pelo menos, uma avaliação do seguinte:
+[**►M3**](http://publications.europa.eu/resource/celex/32023R2845) A ESMA apresenta à Comissão, em cooperação com a EBA, com as autoridades competentes e com as autoridades relevantes, relatórios com uma avaliação das tendências, dos riscos potenciais e das vulnerabilidades dos mercados de serviços abrangidos pelo presente regulamento, apresentando, sempre que necessário, recomendações de medidas preventivas ou corretivas. Esses relatórios incluem uma avaliação do seguinte:**◄**
 
-a) Eficiência da liquidação no que toca às operações nacionais e transfronteiriças relativamente a cada Estado-Membro, com base no número e no volume das falhas de liquidação, no montante das sanções a que se refere o artigo 7.º, n.º 2, no número e no volume das operações de recompra a que se refere o artigo 7.º, n.^os^ 3 e 4, e noutros critérios relevantes;
+a) Eficiência da liquidação no que toca às operações nacionais e transfronteiriças relativamente a cada Estado-Membro, tendo em conta, pelo menos, os seguintes elementos:
 
-b) Adequação das sanções aplicáveis às falhas de liquidação, em especial da necessidade de maior flexibilidade em matéria de sanções aplicáveis às falhas de liquidação relacionadas com os instrumentos financeiros ilíquidos a que se refere o artigo 7.º, n.º 4;
+i) número e volume das falhas de liquidação e a sua evolução,
 
-c) Mensuração das liquidações não efetuadas em sistemas de liquidação de valores mobiliários geridos por CSDs, com base no número e no volume das transações com base nas informações recebidas ao abrigo do artigo 9.º e noutros critérios relevantes;
+ii) impacto das sanções pecuniárias sobre as falhas de liquidação em todos os instrumentos,
+
+iii) duração e principais fatores subjacentes às falhas de liquidação,
+
+iv) categorias de instrumentos e mercados financeiros em que se observam as taxas de falhas de liquidação mais elevadas,
+
+v) comparação internacional das taxas de falhas de liquidação,
+
+vi) montante das sanções pecuniárias a que se refere o artigo 7.º,
+
+vii) se aplicável, número e volumes de recompras obrigatórias a que se refere o artigo 7.º-A,
+
+viii) quaisquer medidas tomadas pelas autoridades competentes para resolver situações em que a eficiência da liquidação de uma CSD durante um período de seis meses seja significativamente inferior aos níveis médios de eficiência da liquidação registados no mercado da União;
+
+aa) Níveis de eficiência da liquidação em comparação com a situação nos principais mercados de capitais de países terceiros, bem como em termos de instrumentos negociados e tipos de transações executadas nesses mercados;
+
+b) Adequação das sanções pecuniárias aplicáveis às falhas de liquidação, em especial a necessidade de maior flexibilidade em relação a essas sanções aplicáveis às falhas de liquidação relacionadas com instrumentos financeiros ilíquidos;
+
+c) Número e volume de transações liquidadas fora dos sistemas de liquidação de valores mobiliários operados pelas CSDs e a sua evolução ao longo do tempo, incluindo uma comparação com o número e o volume das transações liquidadas nos sistemas de liquidação de valores mobiliários geridos pelas CSDs, com base nas informações recebidas nos termos do artigo 9.º e quaisquer outras informações relevantes, bem como o impacto dessa evolução na concorrência no mercado de liquidação e quaisquer riscos potenciais para a estabilidade financeira decorrentes da liquidação internalizada;
 
 d) Prestação transfronteiriça dos serviços abrangidos pelo presente regulamento, com base no número e tipos de ligações entre CSDs, no número de participantes estrangeiros nos sistemas de liquidação de valores mobiliários geridos por CSDs, no número e volume de transações que envolvam esse tipo de participantes, no número de emitentes estrangeiros que registem os seus valores mobiliários em CSDs nos termos do artigo 49.º e noutros critérios relevantes;
 
@@ -24,9 +42,23 @@ i) Procedimentos e condições em que as CSDs foram autorizadas a designar insti
 
 j) Aplicação das regras a que se refere o artigo 38.º em matéria de proteção dos valores mobiliários dos participantes e dos respetivos clientes, em especial as constantes do artigo 38.º, n.º 5;
 
-k) Aplicação de sanções e, em especial, necessidade de uma maior harmonização das sanções administrativas estabelecidas para violações dos requisitos do presente regulamento.
+k) Aplicação de sanções e, em especial, necessidade de uma maior harmonização das sanções administrativas estabelecidas para violações dos requisitos do presente regulamento;
 
-2. Os relatórios a que se refere o n.º 1 que abranjam um ano civil são transmitidos à Comissão até 30 de abril do ano civil subsequente.
+l) Tratamento das notificações apresentadas nos termos do artigo 25.º, n.º 2-A.
+
+2.
+
+Os relatórios a que se refere o n.º 1 são apresentados à Comissão como se segue:
+
+a) De dois em dois anos no que diz respeito aos relatórios a que se refere o n.º 1, alíneas a), a-A), b), c), i) e l);
+
+b) De três em três anos no que diz respeito aos relatórios a que se refere o n.º 1, alíneas d) e f);
+
+c) Pelo menos de três em três anos, e em qualquer caso no prazo de seis meses de um exercício de análise pelos pares efetuado nos termos do artigo 24.º, no que diz respeito aos relatórios a que se refere o n.º 1, alíneas g);
+
+d) A pedido da Comissão, no que diz respeito aos relatórios a que se refere o n.º 1, alíneas e), h), j) e k);
+
+Os relatórios a que se refere o n.º 1 são comunicados à Comissão até 30 de abril do ano relevante, determinado em conformidade com a periodicidade estabelecida no primeiro parágrafo deste número.
 
 3.
 
