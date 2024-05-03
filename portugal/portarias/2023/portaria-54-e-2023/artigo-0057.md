@@ -22,6 +22,10 @@
 
 11 - Para o ano de 2024, no caso de explorações com terra arável elegível superior a 10 hectares, o cumprimento da subalínea i) da alínea b) do n.º 1 do artigo 48.º pode ser realizado nos termos do disposto no n.º 4 do artigo 7.º da Portaria n.º 54-Q/2023 até ao máximo de 3 % da terra arável.
 
+12 - No PU do ano de 2024, a aprovação do plano previsto na alínea b) do artigo 30.º e a validação do plano previsto na alínea b) do n.º 1 do artigo 36.º podem ser efetuadas até à data limite de submissão do PU.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 153/2024/1 - Diário da República n.º 85/2024, Série I de 2024-05-02](https://diariodarepublica.pt/dr/detalhe/portaria/153-2024-863401418), em vigor a partir de 2024-05-03, produz efeitos a partir de 2024-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 80-C/2024/1 - Diário da República n.º 45/2024, Suplemento, Série I de 2024-03-04](https://diariodarepublica.pt/dr/detalhe/portaria/80-c-2024-854130987), em vigor a partir de 2024-03-05, produz efeitos a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 303-A/2023 - Diário da República n.º 194/2023, 1º Suplemento, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/portaria/303-a-2023-222477732), em vigor a partir de 2023-10-09, produz efeitos a partir de 2023-02-28
