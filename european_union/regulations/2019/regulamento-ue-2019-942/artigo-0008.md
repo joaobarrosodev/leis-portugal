@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Funções da ACER relativas aos operadores nomeados do mercado da eletricidade
 
-Para assegurar que os operadores nomeados do mercado da eletricidade desempenham as suas funções em conformidade com o Regulamento (UE) 2019/943 e com o Regulamento (UE) 2015/1222 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/031be89b-f19e-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0004)), a ACER deve:
+Para assegurar que os operadores nomeados do mercado da eletricidade desempenham as suas funções em conformidade com o Regulamento (UE) 2019/943 e com o Regulamento (UE) 2015/1222 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/ad51471c-0c95-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0004)), a ACER deve:
 
 a) Acompanhar os progressos dos operadores nomeados do mercado da eletricidade no âmbito do estabelecimento das funções ao abrigo do Regulamento (UE) 2015/1222;
 

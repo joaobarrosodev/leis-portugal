@@ -1,12 +1,6 @@
 ###### Artigo 32.º — Taxas
 
-1.
-
-Devem ser pagas taxas à ACER para cada um dos seguintes efeitos:
-
-a) Requerer uma decisão de isenção nos termos do artigo 10.º do presente regulamento e para decisões relativas à imputação de custos transfronteiriços pela ACER nos termos do artigo 12.º do Regulamento (UE) n.º 347/2013;
-
-b) Recolha, tratamento, processamento e análise das informações apresentadas pelos intervenientes nos mercados ou pelas entidades que atuam em seu nome em conformidade com o artigo 8.º do Regulamento (UE) n.º 1227/2011.
+1. Devem ser pagas taxas à ACER pela recolha, tratamento, processamento e análise das informações apresentadas pelos participantes no mercado ou pelas pessoas ou entidades que atuam em seu nome em conformidade com o artigo 8.º do Regulamento (UE) n.º 1227/2011 e pela divulgação de informação privilegiada nos termos dos artigos 4.º e 4.º-A do referido regulamento. As taxas devem ser pagas pelos mecanismos de comunicação registados e pelas plataformas de informação privilegiada. As receitas provenientes dessas taxas podem também cobrir os custos incorridos pela ACER no exercício dos poderes de supervisão e investigação nos termos dos artigos 13.º a 13.º-C e do artigo 16.º do Regulamento (UE) n.º 1227/2011.
 
 2. As taxas a que se refere o n.º 1, e a forma como devem ser pagas, são fixadas pela Comissão após consulta pública e depois de consultados o conselho de administração e o conselho de reguladores. As taxas são proporcionadas aos custos dos respetivos serviços prestados de forma rentável e suficientes para cobrir esses custos. São fixadas a um nível que garanta que não são discriminatórias e que permita evitar aos participantes no mercado ou às entidades que atuam em seu nome um encargo financeiro ou administrativo indevido.
 

@@ -6,4 +6,8 @@ a) Fiscalizar os mercados grossistas, recolher e partilhar dados e criar um regi
 
 b) Emitir recomendações dirigidas à Comissão, em conformidade com o artigo 7.º do Regulamento (UE) n.º 1227/2011;
 
-c) Coordenar investigações nos termos do artigo 16.º, n.º 4, do Regulamento (UE) n.º 1227/2011.
+c) Realizar e coordenar investigações nos termos dos artigos 13.º a 13.º-C e do artigo 16.º do Regulamento (UE) n.º 1227/2011;
+
+d) Autorizar e supervisionar as plataformas de informação privilegiada e os mecanismos de comunicação registados nos termos dos artigos 4.º-A e 9.º-A do Regulamento (UE) n.º 1227/2011;
+
+e) Ter poder para poder impor sanções pecuniárias compulsórias nos casos referidos no artigo 13.º-G do Regulamento (UE) n.º 1227/2011.

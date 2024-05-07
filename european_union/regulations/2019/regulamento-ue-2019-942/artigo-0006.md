@@ -14,8 +14,6 @@
 
 7. Sempre que uma entidade reguladora tiver, num caso específico, dificuldade em aplicar os códigos de rede ou as orientações a que se referem o Regulamento (UE) 2019/943, o Regulamento (CE) n.º 715/2009, a Diretiva (UE) 2019/944 ou a Diretiva 2009/73/CE pode solicitar o parecer da ACER. Após consulta da Comissão, a ACER deve emitir parecer no prazo de três meses após a receção do pedido.
 
-8. A pedido de uma entidade reguladora, a ACER pode prestar assistência operacional a essa entidade reguladora no que respeita aos inquéritos efetuados nos termos do Regulamento (UE) n.º 1227/2011.
-
 9. A ACER transmite o seu parecer à entidade reguladora competente, tal como previsto no artigo 16.º, n.º 3, do Regulamento (UE) 2019/943.
 
 10.
