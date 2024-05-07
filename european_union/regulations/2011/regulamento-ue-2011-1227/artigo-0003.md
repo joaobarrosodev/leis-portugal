@@ -1,6 +1,8 @@
 ###### Artigo 3.º — Proibição do abuso de informação privilegiada
 
-1. As pessoas que detenham informação privilegiada em relação a um produto energético grossista estão proibidas de:
+1.
+
+As pessoas que detenham informação privilegiada em relação a um produto energético grossista estão proibidas de:
 
 a) Utilizar essa informação ao adquirir ou alienar, tentar adquirir ou alienar, por sua conta ou por conta de terceiro, directa ou indirectamente, os produtos energéticos grossistas a que essa informação diz respeito;
 
@@ -8,7 +10,11 @@ b) Comunicar essa informação a outra pessoa, salvo se essa comunicação ocorr
 
 c) Recomendar a outra pessoa que adquira ou aliene, ou induzir outra pessoa a adquirir ou alienar, com base em informação privilegiada, os produtos energéticos grossistas a que se refere essa informação.
 
-2. A proibição prevista no n.º 1 aplica-se às seguintes pessoas que detenham informação privilegiada em relação a um produto energético grossista:
+Considera-se também abuso de informação privilegiada a utilização de informação privilegiada para anular ou alterar uma ordem, ou qualquer outra ação relacionada com uma transação, relativa a um produto energético grossista a que essa informação diz respeito, caso a ordem tenha sido emitida antes de a pessoa em causa dispor da informação privilegiada.
+
+2.
+
+A proibição prevista no n.º 1 aplica-se às seguintes pessoas que detenham informação privilegiada em relação a um produto energético grossista:
 
 a) Membros dos órgãos de administração, de gestão ou de fiscalização de uma empresa;
 
@@ -22,7 +28,9 @@ e) Pessoas que saibam, ou devam saber, que se trata de informação privilegiada
 
 3. O n.º 1, alíneas a) e c), do presente artigo não se aplica aos operadores das redes de transporte ao adquirirem electricidade ou gás natural a fim de assegurar o funcionamento seguro da rede de acordo com as obrigações que sobre eles impendem por força do artigo 12.º, alíneas d) e e), da Directiva 2009/72/CE e do artigo 13.º, n.º 1, alíneas a) e c), da Directiva 2009/73/CE.
 
-4. O presente artigo não se aplica:
+4.
+
+O presente artigo não se aplica:
 
 a) A transacções efectuadas para efeitos do cumprimento de uma obrigação vencida de aquisição ou alienação de produtos energéticos grossistas, caso tal obrigação resulte de um contrato celebrado ou de uma ordem de negociação emitida antes de a pessoa em causa deter a informação privilegiada;
 
@@ -32,7 +40,9 @@ c) Aos participantes no mercado que ajam de acordo com regras nacionais de emerg
 
 5. Caso a pessoa que detém informação privilegiada em relação a um produto energético grossista seja uma pessoa colectiva, as proibições impostas no n.º 1 aplicam-se igualmente às pessoas singulares que participem na decisão de efectuar a transacção por conta da pessoa colectiva em causa.
 
-6. Caso a informação seja divulgada para fins de exercício do jornalismo ou de expressão artística, tal divulgação de informações deve ser avaliada tendo em conta as regras que regem a liberdade de imprensa e a liberdade de expressão noutros meios, a menos que:
+6.
+
+Caso a informação seja divulgada para fins de exercício do jornalismo ou de expressão artística, tal divulgação de informações deve ser avaliada tendo em conta as regras que regem a liberdade de imprensa e a liberdade de expressão noutros meios, a menos que:
 
 a) Essas pessoas obtenham, de forma directa ou indirecta, uma vantagem ou benefício resultante da divulgação da informação em causa; ou
 

@@ -1,0 +1,5 @@
+###### Artigo 13.º-H — Garantias processuais relativas às decisões que impõem sanções pecuniárias compulsórias
+
+1. Não obstante o disposto no artigo 14.º, n.º 6, do Regulamento (UE) 2019/942, antes de tomar qualquer decisão que imponha uma sanção pecuniária compulsória nos termos do artigo 13.º-G do presente regulamento, a Agência dá às pessoas a quem pretende dirigir essa decisão, a oportunidade de se pronunciarem sobre as conclusões da Agência. A Agência baseia as suas decisões apenas nas conclusões sobre as quais as pessoas em causa tiveram a oportunidade de se pronunciar.
+
+2. Os direitos de defesa das pessoas em causa são plenamente acautelados durante a investigação. Essas pessoas têm o direito de aceder aos documentos constantes do processo da Agência que sejam pertinentes para a decisão da Agência de aplicar a sanção pecuniária compulsória, sob reserva do interesse legítimo de outras pessoas relativamente à proteção dos seus segredos comerciais. O direito de consulta do processo não é extensível às informações confidenciais nem aos documentos preparatórios internos da Agência.

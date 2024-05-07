@@ -2,27 +2,39 @@
 
 1. A Agência deve tentar assegurar que as entidades reguladoras nacionais exerçam as atribuições que lhes são cometidas pelo presente regulamento de forma coordenada e coerente.
 
-Se necessário, a Agência pode publicar orientações não vinculativas sobre a aplicação das definições constantes do artigo 2 º.
+A Agência publica, se for caso disso, orientações não vinculativas sobre:
+
+a) A aplicação das definições constantes no artigo 2.º, nomeadamente no que diz respeito à elaboração de uma lista não exaustiva de etapas intermédias pertinentes num processo prolongado, nos casos em que, por si só, a informação cumpre os critérios definidos no artigo 2.º, ponto 1; e
+
+b) Indicadores não exaustivos e exemplos de comportamento de mercado relacionado com manipulação de mercado, bem como o abuso de informação privilegiada referido no artigo 3.º.
 
 As entidades reguladoras nacionais cooperam com a Agência e entre si, inclusive a nível regional, para o exercício das suas funções nos termos do no presente regulamento.
 
-As entidades reguladoras nacionais, as autoridades financeiras competentes e a autoridade nacional da concorrência de um Estado-Membro podem estabelecer formas adequadas de cooperação a fim de assegurar uma investigação e controlo da aplicação eficazes e eficientes e contribuir para uma abordagem coerente e consistente das investigações, dos procedimentos judiciais e do controlo da aplicação do presente regulamento e da legislação financeira e de concorrência aplicável.
+As entidades reguladoras nacionais, as autoridades financeiras competentes dos Estados-Membros, as autoridades nacionais da concorrência e as autoridades fiscais nacionais estabelecem formas adequadas de cooperação a fim de assegurar uma investigação e um controlo da aplicação atempadas, eficazes e eficientes e de contribuir para uma abordagem coerente e consistente das investigações, dos procedimentos judiciais e do controlo da aplicação do presente regulamento e do direito financeiro e da concorrência aplicável.
 
 2. Caso uma entidade reguladora nacional tenha motivos justificados para suspeitar que estão a ser ou foram cometidos, no seu ou noutro Estado-Membro, actos contrários ao presente regulamento, deve sem demora informar desse facto a Agência de forma tão pormenorizada quanto possível.
 
-Caso uma entidade reguladora nacional suspeite que noutro Estado-Membro estão a ser cometidos actos que afectem os mercados grossistas de energia ou o preço dos produtos energéticos grossistas no seu Estado-Membro, pode requerer à Agência que tome medidas ao abrigo do n.º 4 do presente artigo, e, caso os actos afectem instrumentos financeiros abrangidos pelo artigo 9.º da Directiva 2003/6/CE, ao abrigo do n.º 3 do presente artigo.
+Caso uma entidade reguladora nacional suspeite que noutro Estado-Membro estão a ser cometidos actos que afectem os mercados grossistas de energia ou o preço dos produtos energéticos grossistas no seu Estado-Membro, pode requerer à Agência que tome medidas ao abrigo do n.º 4 do presente artigo, e, caso os actos afectem instrumentos financeiros abrangidos pelo [**►M1**](http://publications.europa.eu/resource/celex/32024R1106) artigo 2.º do Regulamento (UE) n.º 596/2014**◄**, ao abrigo do n.º 3 do presente artigo.
 
-3. A fim de assegurar uma abordagem coordenada e coerente do abuso de mercado nos mercados grossistas de energia:
+Antes de adotarem uma decisão constatando uma violação do disposto no presente regulamento, a entidade reguladora nacional pode informar a Agência e fornecer-lhe um resumo do processo e a decisão prevista numa língua oficial do Estado-Membro em causa. Após a adoção de uma decisão sobre uma violação do disposto no presente regulamento, a entidade reguladora nacional comunica essa decisão à Agência, incluindo informações sobre a data da sua adoção, o nome das pessoas sujeitas a sanções, o artigo do presente regulamento que tenha sido violado e a sanção imposta. Ao mesmo tempo, a entidade reguladora nacional deve indicar à Agência quais as informações a que se refere o artigo 18.º, n.º 6, que divulgou ao público, e deve informar imediatamente a Agência de quaisquer alterações subsequentes dessas informações. A Agência mantém uma lista pública das informações a que se refere o artigo 18.º, n.º 6, que as entidades reguladoras nacionais divulgaram ao público.
 
-a) As entidades reguladoras nacionais devem informar a autoridade financeira competente do seu Estado-Membro e a Agência caso tenham motivos razoáveis para suspeitar que estão a ser ou foram cometidos nos mercados grossistas de energia actos que constituem abuso de mercado na acepção da Directiva 2003/6/CE e que afectam instrumentos financeiros abrangidos pelo artigo 9.º dessa directiva; para esse efeito, as entidades reguladoras nacionais podem estabelecer formas adequadas de cooperação com a autoridade financeira competente do respectivo Estado-Membro;
+3.
 
-b) A Agência deve informar a ESMA e a autoridade financeira competente caso tenha motivos razoáveis para suspeitar que estão a ser ou foram cometidos nos mercados grossistas de energia actos que constituem abuso de mercado na acepção da Directiva 2003/6/CE e que afectam instrumentos financeiros abrangidos pelo artigo 9.º dessa directiva;
+A fim de assegurar uma abordagem coordenada e coerente do abuso de mercado nos mercados grossistas de energia:
+
+a) As entidades reguladoras nacionais devem tratar as comunicações de eventuais violações do disposto no presente regulamento sem demora indevida e, se possível, no prazo de um ano a contar da receção dessas comunicações, e informar a autoridade financeira competente do seu Estado-Membro e a Agência caso tenham motivos razoáveis para suspeitar que nos mercados grossistas de energia estão a ser ou foram cometidos atos que constituem um abuso de mercado na aceção do Regulamento (UE) n.º 596/2014 e que afetem os instrumentos financeiros sujeitos ao disposto no artigo 2.º desse regulamento; para esse efeito, as entidades reguladoras nacionais podem estabelecer formas adequadas de cooperação com a autoridade financeira competente do respetivo Estado-Membro;
+
+b) A Agência deve informar a ESMA e a autoridade financeira competente caso tenha motivos razoáveis para suspeitar que estão a ser ou foram cometidos nos mercados grossistas de energia actos que constituem abuso de mercado na acepção da [**►M1**](http://publications.europa.eu/resource/celex/32024R1106) Regulamento (UE) n.º 596/2014**◄** e que afectam instrumentos financeiros abrangidos pelo [**►M1**](http://publications.europa.eu/resource/celex/32024R1106) artigo 2.º desse regulamento**◄**;
 
 c) A autoridade financeira competente de um Estado-Membro deve informar a ESMA e a Agência caso tenha motivos razoáveis para suspeitar que estão a ser ou foram cometidos nos mercados grossistas de energia de outro Estado-Membro actos que violam os artigos 3.º e 5.º;
 
-d) As entidades reguladoras nacionais devem informar a autoridade nacional da concorrência do seu Estado-Membro, a Comissão e a Agência caso tenham motivos razoáveis para suspeitar que estão a ser ou foram cometidos no mercado grossista da energia actos susceptíveis de constituir uma violação do direito da concorrência.
+d) As entidades reguladoras nacionais devem informar a autoridade nacional da concorrência do seu Estado-Membro, a Comissão e a Agência caso tenham motivos razoáveis para suspeitar que estão a ser ou foram cometidos no mercado grossista da energia actos susceptíveis de constituir uma violação do direito da concorrência;
 
-4. A fim de exercer as atribuições que lhe são cometidas pelo n.º 1, caso suspeite, designadamente com base em avaliações ou análises iniciais, que tenha havido uma violação do presente regulamento, a Agência tem poderes para:
+e) A Agência e as entidades reguladoras nacionais devem informar as autoridades fiscais nacionais competentes e o Eurofisc caso tenham motivos razoáveis para suspeitar que estão a ser ou foram cometidos no mercado grossista de energia atos suscetíveis de constituir uma fraude fiscal.
+
+4.
+
+A fim de exercer as atribuições que lhe são cometidas pelo n.º 1, caso suspeite, designadamente com base em avaliações ou análises iniciais, que tenha havido uma violação do presente regulamento, a Agência tem poderes para:
 
 a) Requerer a uma ou mais entidades reguladoras nacionais que prestem informações relativas à alegada violação;
 
@@ -44,4 +56,4 @@ Em qualquer destes casos, a entidade reguladora nacional deve notificar do facto
 
 As entidades reguladoras nacionais devem participar nos grupos de investigação criados nos termos do n.º 4, alínea c), prestando toda a assistência necessária. Os grupos de investigação estão sujeitos à coordenação da Agência.
 
-6. A última frase do artigo 15.º, n.º 1, do Regulamento (CE) n.º 713/2009 não se aplica à Agência quando exerce as atribuições que lhe são cometidas pelo presente regulamento.
+6. A última frase do [**►M1**](http://publications.europa.eu/resource/celex/32024R1106) artigo 22.º, n.º 5, do Regulamento (UE) 2019/942**◄** não se aplica à Agência quando exerce as atribuições que lhe são cometidas pelo presente regulamento.
