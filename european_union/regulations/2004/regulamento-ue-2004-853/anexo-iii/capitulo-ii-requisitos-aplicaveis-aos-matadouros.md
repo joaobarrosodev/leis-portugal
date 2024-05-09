@@ -1,6 +1,6 @@
 #### CAPÍTULO II: REQUISITOS APLICÁVEIS AOS MATADOUROS
 
-Os operadores das empresas do sector alimentar deverão assegurar que a construção, concepção e equipamento dos estabelecimentos nos quais são abatidos ungulados domésticos obedeçam às regras seguidamente enunciadas.
+Os operadores das empresas do setor alimentar devem assegurar que a construção, conceção e equipamento dos matadouros nos quais são abatidos ungulados domésticos satisfazem os requisitos estabelecidos nos seguintes pontos 1 a 9. Os matadouros parciais móveis devem funcionar em conjunto com instalações de abate permanentes complementares para que ambos constituam um matadouro completo que satisfaça os requisitos estabelecidos nos seguintes pontos 1 a 9. Os matadouros parciais móveis podem funcionar com várias instalações de abate complementares, constituindo assim vários matadouros.
 
 1.
 

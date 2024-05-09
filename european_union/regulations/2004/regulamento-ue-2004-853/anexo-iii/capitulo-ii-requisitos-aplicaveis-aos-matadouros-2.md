@@ -1,6 +1,6 @@
 #### CAPÍTULO II: REQUISITOS APLICÁVEIS AOS MATADOUROS
 
-Os operadores das empresas do sector alimentar devem garantir que a construção, a concepção e o equipamento dos matadouros em que sejam abatidas aves de capoeira ou lagomorfos satisfaçam os requisitos seguintes.
+Os operadores das empresas do setor alimentar devem garantir que a construção, a conceção e o equipamento dos matadouros em que sejam abatidas aves de capoeira ou lagomorfos satisfazem os requisitos estabelecidos nos seguintes pontos 1 a 7. Os matadouros parciais móveis devem funcionar em conjunto com instalações de abate permanentes complementares, de modo que ambos constituam um matadouro completo que satisfaça os requisitos estabelecidos nos seguintes pontos 1 a 7. Os matadouros parciais móveis podem funcionar com várias instalações de abate complementares, constituindo assim vários matadouros.
 
 1. Devem dispor de uma sala ou local coberto destinado à recepção dos animais e à sua inspecção *ante mortem*.
 

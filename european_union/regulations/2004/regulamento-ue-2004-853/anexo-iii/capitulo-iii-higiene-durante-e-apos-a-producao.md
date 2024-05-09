@@ -55,3 +55,5 @@ f) A carne separada mecanicamente deve ser acondicionada ou embalada antes de se
 g) A carne separada mecanicamente só pode ser utilizada no fabrico de produtos à base de carne tratados termicamente em estabelecimentos aprovados de acordo com o presente regulamento.
 
 5. A carne picada, os preparados de carne e a carne separada mecanicamente não devem ser recongelados após a descongelação.
+
+6. Os preparados de carne objeto de maturação a seco devem cumprir os requisitos estabelecidos na secção I, capítulo VII, ponto 2-A, do presente anexo III.

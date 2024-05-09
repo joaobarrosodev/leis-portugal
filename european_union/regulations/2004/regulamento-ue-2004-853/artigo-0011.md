@@ -12,6 +12,6 @@ Sem prejuízo da aplicabilidade geral do artigo 9.º e do artigo 10.º, n.º 1, 
 
 10. Permitir a utilização de leite cru que não satisfaça os critérios previstos na secção IX do anexo III, em relação à contagem em placas e à contagem de células somáticas para o fabrico de certos produtos lácteos;
 
-11. Sem prejuízo da Directiva 96/23/CE ([^4^](http://publications.europa.eu/resource/cellar/535d4020-b1f4-11ed-8912-01aa75ed71a1.0001.02/DOC_1#E0004)), fixar um valor máximo permitido para o total combinado dos resíduos de todas as substâncias antibióticas no leite cru;
+11. Sem prejuízo da Directiva 96/23/CE ([^4^](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0004)), fixar um valor máximo permitido para o total combinado dos resíduos de todas as substâncias antibióticas no leite cru;
 
 12. Aprovar processos equivalentes para a produção de gelatina ou de colagénio.

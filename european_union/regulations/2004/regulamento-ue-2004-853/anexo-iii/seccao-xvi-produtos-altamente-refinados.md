@@ -16,9 +16,9 @@ f) Coalho;
 
 g) Ictiocola;
 
-h) Aminoácidos autorizados como aditivos alimentares em conformidade com o Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/535d4020-b1f4-11ed-8912-01aa75ed71a1.0001.02/DOC_1#E0034));
+h) Aminoácidos autorizados como aditivos alimentares em conformidade com o Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0039));
 
-i) Aromas alimentares autorizados em conformidade com o Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/535d4020-b1f4-11ed-8912-01aa75ed71a1.0001.02/DOC_1#E0035));
+i) Aromas alimentares autorizados em conformidade com o Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0040));
 
 j) Derivados de gorduras.
 

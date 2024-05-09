@@ -16,9 +16,9 @@ e) Em relação aos quais, em caso de administração de substâncias ou produto
 
 a) Em especial, no tocante à brucelose, o leite cru e o colostro devem provir de:
 
-i) vacas ou búfalas pertencentes a um efectivo que, na acepção da Directiva 64/432/CEE ([^18^](http://publications.europa.eu/resource/cellar/535d4020-b1f4-11ed-8912-01aa75ed71a1.0001.02/DOC_1#E0023)), esteja indemne ou oficialmente indemne de brucelose,
+i) vacas ou búfalas pertencentes a um efectivo que, na acepção da Directiva 64/432/CEE ([^19^](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0028)), esteja indemne ou oficialmente indemne de brucelose,
 
-ii) ovelhas ou cabras pertencentes a uma exploração oficialmente indemne ou indemne de brucelose, na acepção da Directiva 91/68/CEE ([^19^](http://publications.europa.eu/resource/cellar/535d4020-b1f4-11ed-8912-01aa75ed71a1.0001.02/DOC_1#E0024)), ou
+ii) ovelhas ou cabras pertencentes a uma exploração oficialmente indemne ou indemne de brucelose, na acepção da Directiva 91/68/CEE ([^20^](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0029)), ou
 
 iii) fêmeas de outras espécies pertencentes, no caso de espécies sensíveis à brucelose, a efectivos examinados regularmente para detecção dessa doença ao abrigo de um plano de controlo aprovado pela autoridade competente.
 
@@ -30,17 +30,11 @@ ii) fêmeas de outras espécies pertencentes, no caso de espécies sensíveis à
 
 c) Se forem mantidas juntamente com vacas, as cabras devem ser inspeccionadas e testadas relativamente à tuberculose.
 
-3. Todavia, o leite cru proveniente de animais que não satisfaçam os requisitos do ponto 2 pode ser utilizado com a autorização da autoridade competente:
+3. Todavia, o leite cru ou colostro proveniente de animais que não satisfaçam os requisitos estabelecidos no ponto 2 pode ser utilizado com a autorização da autoridade competente:
 
-a) No caso de vacas ou búfalas que não apresentem uma reacção positiva aos testes da tuberculose ou da brucelose nem quaisquer sintomas dessas doenças, após ter sido submetido a um tratamento térmico na sequência do qual apresente uma reacção negativa ao teste da fosfatase alcalina;
+a) Após ter sido submetido a um tratamento térmico na sequência do qual apresente, se for caso disso, uma reação negativa ao teste da fosfatase alcalina, no caso de vacas, búfalas, ovelhas ou cabras ou fêmeas de outras espécies que não apresentem uma reação positiva aos testes da tuberculose ou da brucelose, nem quaisquer sintomas dessas doenças, e no caso das ovelhas ou cabras vacinadas contra a brucelose no âmbito de um programa de erradicação aprovado e que não apresentem qualquer sintoma dessa doença. Se o teste da fosfatase alcalina não for adequado para demonstrar a eficácia do tratamento térmico aplicado, tal como nas situações em que o leite cru é produzido a partir de espécies não bovinas ou separado em diferentes frações antes de ser tratado termicamente, os operadores das empresas do setor alimentar devem ser autorizados a fornecer à autoridade competente as garantias necessárias e a manter registos associados como parte dos seus procedimentos baseados nos princípios da análise de perigos e pontos críticos de controlo (HACCP), em conformidade com o artigo 5.º do Regulamento (CE) n.º 852/2004;
 
-b) No caso de ovelhas ou cabras que não apresentem uma reacção positiva aos testes da brucelose ou que tenham sido vacinadas contra a brucelose no âmbito de um programa de erradicação aprovado e que não apresentem qualquer sintoma dessa doença, quer:
-
-i) para o fabrico de queijo com um período de maturação de, pelo menos, dois meses, quer
-
-ii) após ter sido submetido a um tratamento térmico na sequência do qual apresente uma reacção negativa ao teste da fosfatase alcalina; e
-
-c) No caso de fêmeas de outras espécies que não apresentem uma reacção positiva aos testes da tuberculose ou da brucelose nem quaisquer sintomas dessas doenças, mas pertencentes a um efectivo no qual a brucelose ou a tuberculose tenha sido detectada em resultado dos exames referidos na alínea a), subalínea iii), ou na alínea b), subalínea ii), do ponto 2, depois de tratado para garantir a sua segurança.
+b) Para o fabrico de queijo com um período de maturação de, pelo menos, dois meses, no caso de ovelhas ou cabras que não apresentem uma reação positiva aos testes da brucelose ou que tenham sido vacinadas contra a brucelose no âmbito de um programa de erradicação aprovado e que não apresentem qualquer sintoma dessa doença.
 
 4. Não podem ser utilizados para consumo humano o leite cru e o colostro provenientes de qualquer animal que não satisfaça os requisitos dos pontos 1 a 3, em especial de um animal que apresente individualmente uma reacção positiva aos testes profiláticos da tuberculose ou da brucelose, em conformidade com a Directiva 64/432/CEE e com a Directiva 91/68/CEE.
 
@@ -64,7 +58,7 @@ c) O leite e o colostro de animais que apresentem sinais clínicos de doença do
 
 d) Sejam identificados os animais submetidos a tratamento médico susceptíveis de provocar a transferência de resíduos para o leite e para o colostro, e que o leite e o colostro obtidos desses animais antes do final do intervalo de segurança prescrito não sejam utilizados para consumo humano;
 
-e) Os líquidos ou aerossóis para as tetas só sejam utilizados após autorização ou registo em conformidade com os procedimentos estabelecidos na Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação de produtos biocidas no mercado ([^20^](http://publications.europa.eu/resource/cellar/535d4020-b1f4-11ed-8912-01aa75ed71a1.0001.02/DOC_1#E0025)); e
+e) Os líquidos ou aerossóis para as tetas só sejam utilizados após autorização ou registo em conformidade com os procedimentos estabelecidos na Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação de produtos biocidas no mercado ([^21^](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0030)); e
 
 f) O colostro seja ordenhado separadamente e não seja misturado com o leite cru.
 
@@ -104,26 +98,26 @@ a) Os operadores de empresas do sector alimentar devem dar início aos procedime
 
 i) no tocante ao leite cru de vaca:
 
-| Contagem em placas a 30 ºC (por ml) | ≤ 100 000 [(^*1^)](http://publications.europa.eu/resource/cellar/535d4020-b1f4-11ed-8912-01aa75ed71a1.0001.02/DOC_1#E0026) |
+| Contagem em placas a 30 ºC (por ml) | ≤ 100 000 [(^*1^)](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0031) |
 | --- | --- |
-| Contagem de células somáticas (por ml) | ≤ 400 000 [(^*2^)](http://publications.europa.eu/resource/cellar/535d4020-b1f4-11ed-8912-01aa75ed71a1.0001.02/DOC_1#E0027) |
+| Contagem de células somáticas (por ml) | ≤ 400 000 [(^*2^)](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0032) |
 | (^*1^) Média geométrica constatada ao longo de um período de dois meses, com, pelo menos, duas colheitas mensais. (^*2^) Média geométrica constatada ao longo de um período de três meses, com, pelo menos, uma colheita mensal, a não ser que a autoridade competente especifique outra metodologia para atender às variações sazonais nos níveis de produção. |  |
 
 ii) no tocante ao leite cru de outras espécies:
 
-| Contagem em placas a 30 ºC (por ml) | ≤ 1 500 000 [(^*1^)](http://publications.europa.eu/resource/cellar/535d4020-b1f4-11ed-8912-01aa75ed71a1.0001.02/DOC_1#E0028) |
+| Contagem em placas a 30 ºC (por ml) | ≤ 1 500 000 [(^*1^)](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0033) |
 | --- | --- |
 | (^*1^) Média geométrica constatada ao longo de um período de dois meses, com, pelo menos, duas colheitas mensais. |  |
 
 b) Todavia, se se pretender utilizar leite cru de espécies diferentes da vaca no fabrico de produtos feitos com leite cru por um processo que não inclua nenhum tratamento térmico, os operadores de empresas do sector alimentar devem tomar as medidas necessárias para assegurar que o leite cru utilizado obedece ao seguinte critério:
 
-| Contagem em placas a 30 ºC (por ml) | ≤ 500 000 [(^*1^)](http://publications.europa.eu/resource/cellar/535d4020-b1f4-11ed-8912-01aa75ed71a1.0001.02/DOC_1#E0029) |
+| Contagem em placas a 30 ºC (por ml) | ≤ 500 000 [(^*1^)](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0034) |
 | --- | --- |
 | (^*1^) Média geométrica constatada ao longo de um período de dois meses, com, pelo menos, duas colheitas mensais. |  |
 
 4. Sem prejuízo da Directiva 96/23/CE, os operadores de empresas do sector alimentar devem dar início aos procedimentos destinados a garantir que não é colocado leite cru no mercado:
 
-a) Cujo teor de resíduos de antibióticos ultrapasse os níveis autorizados para qualquer uma das substâncias referidas nos anexos I e III do Regulamento (CEE) n.º 2377/90 ([^21^](http://publications.europa.eu/resource/cellar/535d4020-b1f4-11ed-8912-01aa75ed71a1.0001.02/DOC_1#E0030)); ou
+a) Cujo teor de resíduos de antibióticos ultrapasse os níveis autorizados para qualquer uma das substâncias referidas nos anexos I e III do Regulamento (CEE) n.º 2377/90 ([^22^](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0035)); ou
 
 b) Quando o total combinado dos resíduos de todas as substâncias antibióticas ultrapasse qualquer valor máximo permitido.
 

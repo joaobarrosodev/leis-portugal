@@ -1,4 +1,4 @@
-### B. FORMA DA MARCA DE IDENTIFICAÇÃO
+#### B. FORMA DA MARCA DE IDENTIFICAÇÃO
 
 5. A marca deve ser legível e indelével e ostentar caracteres facilmente decifráveis; deve ser claramente visível para as autoridades competentes.
 
@@ -6,4 +6,6 @@
 
 7. A marca deve indicar o número de aprovação do estabelecimento. Se um estabelecimento produzir tanto alimentos aos quais se aplique o presente regulamento, como alimentos aos quais o mesmo não seja aplicável, o operador da empresa do sector alimentar poderá aplicar a mesma marca de identificação a ambos os tipos de alimentos.
 
-8. Quando aplicada num estabelecimento situado na Comunidade, a marca deve ser de forma oval e incluir a abreviatura CE, EC, EF, EG, EK, EO, EY, ES, EÜ, EK, EB, EZ ou WE.
+8. Quando aplicada num estabelecimento situado na União, a marca deve ser de forma oval e incluir a abreviatura da União Europeia («EU») numa das línguas oficiais da União, da seguinte forma: EC, EU, EL, UE, EE, AE, ES, EÚ.
+
+8-A. Os requisitos relativos à forma da marca de identificação previstos na presente parte B podem ser substituídos pelos requisitos relativos a uma marca de identificação especial em conformidade com o artigo 65.º, n.º 1, alínea h), do Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0008)), e com as regras adotadas nos termos do artigo 67.º, alínea a), do artigo 71.º, n.º 3 ou 4, ou do artigo 259.º, n.º 1 ou 2, do mesmo regulamento.

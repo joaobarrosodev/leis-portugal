@@ -16,11 +16,11 @@ b) A autoridade competente autorize uma temperatura mais elevada por razões de 
 
 a) A pasteurização é realizada através de um tratamento que implica:
 
-i) uma temperatura elevada durante um período curto (pelo menos 72 ºC durante 15 segundos),
+i) uma temperatura elevada durante um período curto: pelo menos 72 °C durante 15 segundos,
 
-ii) uma temperatura baixa durante um período longo (pelo menos 63 ºC durante 30 minutos), ou
+ii) uma temperatura baixa durante um período longo: pelo menos 63 °C durante 30 minutos, ou
 
-iii) qualquer outra combinação de condições de tempo e temperatura que obtenha um efeito equivalente,
+iii) qualquer outra combinação de condições de tempo e temperatura que obtenha um efeito equivalente.
 
 b) O tratamento a temperatura ultra-elevada (UHT) é realizado por um tratamento:
 
