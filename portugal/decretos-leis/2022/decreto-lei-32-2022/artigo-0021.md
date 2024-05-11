@@ -41,3 +41,5 @@ e) A RTP - Rádio e Televisão de Portugal, S. A.
 8 - O Conselho Nacional de Cultura é o órgão consultivo do Ministro da Cultura.
 
 9 - Encontra-se na dependência do Ministro da Cultura a Estrutura de Missão para as Comemorações do Quinquagésimo Aniversário da Revolução de 25 de Abril de 1974.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02

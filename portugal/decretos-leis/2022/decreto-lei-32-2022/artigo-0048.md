@@ -17,3 +17,5 @@
 8 - A Comissão Interministerial para os Assuntos Europeus analisa, com regularidade, o ponto de situação quanto aos principais atos normativos da União Europeia em negociação.
 
 9 - A Unidade Técnica de Avaliação de Impacto Legislativo, em colaboração com a Representação Permanente de Portugal junto da União Europeia, presta apoio aos gabinetes ministeriais, ao nível técnico, na análise dos estudos de avaliação de impacto regulatório desenvolvidos pela Comissão Europeia relativamente às propostas de diretivas e regulamentos, bem como na análise do impacto das modificações apresentadas ou a apresentar no decurso do respetivo processo de negociação, a fim de evitar encargos excessivos e desproporcionados, podendo desenvolver avaliações quanto às repercussões no território nacional dos atos a adotar, quando tal seja considerado relevante.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02

@@ -9,3 +9,5 @@
 4 - Para os efeitos do n.º 1, deve o membro do Governo proponente facultar a lista de entidades a ser ouvidas no âmbito do procedimento legislativo ao gabinete do Secretário de Estado da Presidência do Conselho de Ministros.
 
 5 - Quando tal seja considerado necessário ou conveniente, pode o Secretário de Estado da Presidência do Conselho de Ministro determinar que seja o membro do Governo proponente a promover as audições, cabendo àquele assegurar, no contexto do procedimento legislativo, o respeito pelos direitos de audição previstos na Constituição e na lei.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02

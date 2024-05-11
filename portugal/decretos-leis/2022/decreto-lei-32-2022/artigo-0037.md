@@ -21,3 +21,5 @@ ii) Tenham sido objeto de agendamento direto para Conselho de Ministros;
 iii) Tenham sido apresentados nos termos do n.º 2 do artigo 36.º
 
 4 - A Ministra da Presidência, com faculdade de delegação no Secretário de Estado da Presidência do Conselho de Ministros, pode determinar o adiamento de projetos, considerando as articulações interministeriais havidas.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02

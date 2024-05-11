@@ -15,3 +15,5 @@
 7 - As alíneas podem, excecionalmente, ser subdivididas em subalíneas, identificadas através de numeração romana, em minúsculas.
 
 8 - A adição de novas matérias a atos normativos vigentes faz-se através da adição de um ou mais artigos do mesmo número do artigo anterior, associados a letra maiúscula do alfabeto português.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02

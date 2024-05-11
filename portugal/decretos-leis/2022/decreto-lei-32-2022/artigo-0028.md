@@ -38,6 +38,8 @@ f) A Comissão de Coordenação e Desenvolvimento Regional do Algarve, I. P.
 
 11 - A Ministra da Coesão Territorial exerce ainda os poderes que lhe são conferidos pelo n.º 13 do artigo 13.º, pelo n.º 7 do artigo 17.º, pelo n.º 4 do artigo 18.º, pelo n.º 6 do artigo 26.º e pelo n.º 12 do artigo 29.º
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2023 - Diário da República n.º 126/2023, Série I de 2023-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2023-215034449), em vigor a partir de 2023-07-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 86/2022 - Diário da República n.º 246/2022, Série I de 2022-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2022-205199886), em vigor a partir de 2022-12-28

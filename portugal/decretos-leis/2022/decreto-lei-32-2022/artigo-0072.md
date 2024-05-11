@@ -27,3 +27,5 @@ h) Remessa para discussão em reunião de Secretárias/os de Estado.
 5 - Os projetos aprovados com reserva de redação final são insuscetíveis de modificação substancial não expressamente salvaguardada pelo Conselho de Ministros, mas podem ser objeto de alterações formais ou legísticas, por parte do Secretário de Estado da Presidência do Conselho de Ministros.
 
 6 - Qualquer projeto pode ser retirado até à sua deliberação ou votação, pelo Primeiro-Ministro ou pelos respetivos membros do Governo proponentes.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02

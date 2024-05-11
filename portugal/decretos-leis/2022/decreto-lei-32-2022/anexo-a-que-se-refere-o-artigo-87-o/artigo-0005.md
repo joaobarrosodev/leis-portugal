@@ -7,3 +7,5 @@
 3 - O sumário dos diplomas de transposição de atos normativos da União Europeia deve conter a identificação do ato normativo a cuja transposição procede.
 
 4 - Os sumários dos diplomas que tenham por objeto outros atos normativos devem referir apenas a alteração substancial introduzida, sem referência ao ato normativo em questão.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02

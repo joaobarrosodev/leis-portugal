@@ -31,3 +31,5 @@ b) Cita-se o ato normativo com a informação de que o ato está «na sua redaç
 13 - Quando a alteração de um artigo implique igualmente uma revogação não substitutiva de um dos seus números ou alíneas, essa revogação é assinalada na norma de alteração entre parêntesis retos e na norma revogatória prevista no número anterior.
 
 14 - É vedada a renumeração dos artigos de um ato normativo em virtude de revogações não substitutivas ou de aditamentos.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02

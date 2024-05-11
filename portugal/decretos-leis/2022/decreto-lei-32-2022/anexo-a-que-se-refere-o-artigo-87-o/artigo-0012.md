@@ -11,3 +11,5 @@ c) Se registem alterações que modifiquem substancialmente o regime jurídico c
 d) O Secretário de Estado da Presidência do Conselho de Ministros assim o determinar, atendendo à natureza do ato.
 
 2 - A indicação da republicação deve constar de artigo autónomo, a inserir nas disposições finais do ato.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02

@@ -27,3 +27,5 @@ e) Exerce a superintendência e tutela sobre a Imprensa Nacional-Casa da Moeda, 
 6 - A competência atribuída por lei ao Conselho de Ministros, no âmbito dos assuntos correntes da Administração Pública, considera-se delegada no Primeiro-Ministro, com faculdade de subdelegação em qualquer membro do Governo.
 
 7 - O Primeiro-Ministro pode delegar em qualquer membro do Governo, com faculdade de subdelegação, a competência relativa aos serviços, organismos, entidades e estruturas dele dependentes, nos termos da lei, bem como a que legalmente lhe seja conferida no domínio dos assuntos correntes da Administração Pública.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02

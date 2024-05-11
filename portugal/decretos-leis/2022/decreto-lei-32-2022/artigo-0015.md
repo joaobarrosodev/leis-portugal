@@ -33,3 +33,5 @@ h) A Polícia Judiciária Militar.
 8 - A Ministra da Defesa Nacional conduz a atividade interministerial de planeamento civil de emergência, em matérias da sua competência e, especificamente, no que respeita às relações com a Organização do Tratado do Atlântico Norte, em coordenação com o Ministro da Administração Interna.
 
 9 - A Ministra da Defesa Nacional exerce ainda os poderes que lhe são conferidos pelo n.º 14 do artigo 20.º e pelo n.º 10 do artigo 22.º
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02

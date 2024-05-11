@@ -47,3 +47,5 @@ m) Nota para a comunicação social.
 5 - Os projetos de transposição de atos normativos da União Europeia devem ser acompanhados de uma tabela de correspondências entre as disposições da diretiva a transpor e a correspondente transposição nacional.
 
 6 - A falta de instrução do projeto com a nota justificativa ou os documentos referidos nos n.os 3 e 4 impede a circulação e o agendamento do mesmo para reunião de Secretárias/os de Estado ou para Conselho de Ministros, devendo o projeto ser devolvido ao gabinete ministerial proponente, sem prejuízo do disposto no n.º 1 do artigo 57.º, no n.º 4 do artigo 58.º, no n.º 2 do artigo 59.º e no n.º 3 do artigo 60.º
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02

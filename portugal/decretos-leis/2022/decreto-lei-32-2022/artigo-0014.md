@@ -37,3 +37,5 @@ b) O Camões - Instituto da Cooperação e da Língua, I. P.
 9 - A Secretaria-Geral do Ministério dos Negócios Estrangeiros assegura o apoio à Direção-Geral dos Assuntos Europeus, à Representação Permanente de Portugal junto da União Europeia, bem como ao Secretário de Estado dos Assuntos Europeus e respetivo gabinete.
 
 10 - O Ministro dos Negócios Estrangeiros exerce ainda os poderes que lhe são conferidos pelos n.os 9 e 10 do artigo 19.º, pelos n.os 14 e 19 do artigo 20.º, pelo n.º 1 do artigo 21.º e pelo n.º 6 do artigo 28.º
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02

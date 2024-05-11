@@ -27,3 +27,5 @@ j) A requisição de pessoal a empresas públicas ou privadas;
 k) A racionalização e eficácia da organização e gestão públicas, designadamente quanto à autonomia de gestão.
 
 3 - Compete ao membro do Governo proponente do projeto solicitar ao Ministro das Finanças a emissão de parecer, dando disso conhecimento ao Secretário de Estado da Presidência do Conselho de Ministros.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02

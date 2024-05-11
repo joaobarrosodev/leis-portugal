@@ -3,3 +3,5 @@
 1 - Todos os projetos de atos normativos que não assumam natureza legislativa e que envolvam aumento de despesas ou diminuição de receitas são obrigatoriamente sujeitos a parecer favorável do Ministro das Finanças.
 
 2 - Em simultâneo ao envio do projeto ao Ministro das Finanças, deve disso ser dado conhecimento ao Secretário de Estado da Presidência do Conselho de Ministros.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02

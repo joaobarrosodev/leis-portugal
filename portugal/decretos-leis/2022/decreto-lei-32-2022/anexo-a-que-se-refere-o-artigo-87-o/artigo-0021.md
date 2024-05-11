@@ -11,3 +11,5 @@ a) Designações cerimoniais ou protocolares de titulares de cargos públicos e 
 b) Abreviaturas que remetam para um número de um artigo, salvo quando se tratar de referência a número anterior ou seguinte;
 
 c) Abreviaturas de uso corrente.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02

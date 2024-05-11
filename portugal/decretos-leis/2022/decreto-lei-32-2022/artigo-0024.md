@@ -45,3 +45,5 @@ f) O Instituto de Informática, I. P.
 10 - A Ministra do Trabalho, Solidariedade e Segurança Social, conjuntamente com a Ministra Adjunta e dos Assuntos Parlamentares, exerce a superintendência e tutela, no que diz respeito às matérias de demografia e desigualdade, sobre o Conselho Nacional para as Políticas de Solidariedade, Voluntariado, Família, Reabilitação e Segurança Social.
 
 11 - A Ministra do Trabalho, Solidariedade e Segurança Social exerce ainda os poderes que lhe são conferidos pela alínea d) do n.º 4 do artigo 7.º, pelos n.os 9 e 10 do artigo 19.º, pelo n.º 8 do artigo 22.º e pelo n.º 3 do artigo 28.º
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02

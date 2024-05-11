@@ -4,7 +4,11 @@
 
 ## Título I — Organização do Governo
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
+
 ### Capítulo I — Estrutura do Governo
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
 
 [Artigo 1.º — Composição](artigo-0001.md)
 
@@ -20,6 +24,8 @@
 
 ### Capítulo II — Competência dos membros do Governo
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
+
 [Artigo 7.º — Competência do Primeiro-Ministro](artigo-0007.md)
 
 [Artigo 8.º — Ausências e impedimentos do Primeiro-Ministro](artigo-0008.md)
@@ -31,6 +37,8 @@
 [Artigo 11.º — Competência das/os secretárias/os de Estado](artigo-0011.md)
 
 ### Capítulo III — Orgânica do Governo
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
 
 [Artigo 12.º — Presidência do Conselho de Ministros](artigo-0012.md)
 
@@ -82,7 +90,11 @@
 
 ## Título II — Funcionamento do Governo
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
+
 ### Capítulo I — Do Conselho de Ministros
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
 
 [Artigo 35.º — Periodicidade](artigo-0035.md)
 
@@ -94,6 +106,8 @@
 
 ### Capítulo II — Reunião de Secretárias/os de Estado
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
+
 [Artigo 39.º — Periodicidade](artigo-0039.md)
 
 [Artigo 40.º — Reuniões de Secretárias/os de Estado especializadas](artigo-0040.md)
@@ -104,7 +118,11 @@
 
 ### Capítulo III — Do procedimento legislativo governamental
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
 
 [Artigo 43.º — Confidencialidade](artigo-0043.md)
 
@@ -113,6 +131,8 @@
 [Artigo 45.º — Fases do procedimento legislativo governamental](artigo-0045.md)
 
 #### Secção II — Fase de planificação legislativa e de monitorização
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
 
 [Artigo 46.º — Calendarização de iniciativas](artigo-0046.md)
 
@@ -128,11 +148,15 @@
 
 #### Secção III — Fase de elaboração e redação normativa
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
+
 [Artigo 52.º — Legística](artigo-0052.md)
 
 [Artigo 53.º — Avaliação do impacto legislativo](artigo-0053.md)
 
 #### Secção IV — Fase de iniciativa
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
 
 [Artigo 54.º — Início do procedimento legislativo](artigo-0054.md)
 
@@ -142,7 +166,11 @@
 
 #### Secção V — Fase de instrução legislativa
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
+
 ##### Subsecção I — Pareceres internos
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
 
 [Artigo 57.º — Parecer do Primeiro-Ministro](artigo-0057.md)
 
@@ -158,6 +186,8 @@
 
 #### Secção VI — Fase de circulação legislativa
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
+
 [Artigo 63.º — Circulação e devolução](artigo-0063.md)
 
 [Artigo 64.º — Prazos de circulação](artigo-0064.md)
@@ -168,7 +198,11 @@
 
 #### Secção VII — Fase de discussão e aprovação
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
+
 ##### Subsecção I — Discussão e aprovação em reunião de Secretárias/os de Estado
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
 
 [Artigo 67.º — Reunião de Secretárias/os de Estado](artigo-0067.md)
 
@@ -178,11 +212,15 @@
 
 ##### Subsecção II — Audições
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
+
 [Artigo 70.º — Audição das regiões autónomas](artigo-0070.md)
 
 [Artigo 71.º — Outras audições](artigo-0071.md)
 
 ##### Subsecção III — Discussão e aprovação em Conselho de Ministros
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
 
 [Artigo 72.º — Conselho de Ministros](artigo-0072.md)
 
@@ -194,19 +232,27 @@
 
 #### Secção VIII — Fase de redação final
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
+
 [Artigo 76.º — Tramitação subsequente](artigo-0076.md)
 
 [Artigo 77.º — Princípio da concentração da vigência de novos atos normativos](artigo-0077.md)
 
 ### Capítulo IV — Dos outros procedimentos
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
+
 #### Secção I — Procedimentos normativos
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
 
 [Artigo 78.º — Aplicação subsidiária](artigo-0078.md)
 
 [Artigo 79.º — Parecer do Ministro das Finanças](artigo-0079.md)
 
 #### Secção II — Outros procedimentos
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
 
 [Artigo 80.º — Atos de delegação de poderes do Conselho de Ministros do XXII Governo Constitucional](artigo-0080.md)
 
@@ -217,6 +263,8 @@
 [Artigo 83.º — Coordenação regional](artigo-0083.md)
 
 ## Título III — Das disposições complementares, transitórias e finais
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
 
 [Artigo 84.º — Disposições orçamentais](artigo-0084.md)
 
@@ -233,6 +281,8 @@
 [Assinatura](assinatura.md)
 
 ## ANEXO (a que se refere o artigo 87.º) — Regras de legística na elaboração de atos normativos do Governo
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
 
 [Artigo 1.º — Objeto](anexo-a-que-se-refere-o-artigo-87-o/artigo-0001.md)
 

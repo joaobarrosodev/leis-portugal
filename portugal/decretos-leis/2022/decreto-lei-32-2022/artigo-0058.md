@@ -15,3 +15,5 @@ c) O reconhecimento de habilitações para ingresso nas carreiras técnico-profi
 d) A fixação ou alteração do regime jurídico da função pública, nomeadamente no que toca à constituição, modificação e extinção da relação jurídica de emprego, aos direitos singulares e coletivos, deveres, responsabilidades e garantias dos trabalhadores da Administração Pública.
 
 4 - A emissão dos pareceres referidos nos números anteriores é solicitada pelo membro do Governo proponente à Ministra da Presidência ou, no caso de delegação relativamente ao parecer referido no número anterior, à Secretária de Estado da Administração Pública, dando disso conhecimento ao Secretário de Estado da Presidência do Conselho de Ministros.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 32/2024 - Diário da República n.º 91/2024, Série I de 2024-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), em vigor a partir de 2024-05-11, produz efeitos a partir de 2024-04-02
