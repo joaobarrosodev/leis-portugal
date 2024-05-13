@@ -1,6 +1,6 @@
 ###### Artigo 166.º-A — Regulação da oferta de produtos agrícolas com uma denominação de origem protegida ou uma indicação geográfica protegida
 
-1. Sem prejuízo dos artigos 167.º e 167.º-A do presente regulamento, a pedido de uma organização de produtores ou de uma associação de organizações de produtores reconhecida ao abrigo do artigo 152.º, n.º 1, ou do artigo 161.º, n.º 1, do presente regulamento, de uma organização interprofissional reconhecida ao abrigo do artigo 157.º, n.º 1, do presente regulamento, de um agrupamento de operadores referido no artigo 3.º, n.º 2, do Regulamento (UE) n.º 1151/2012, ou de um agrupamento de operadores referido no artigo 95.º, n.º 1, do presente regulamento, os Estados-Membros podem estabelecer, por um período limitado, regras vinculativas para a regulação da oferta dos produtos agrícolas a que se refere o artigo 1.º, n.º 2, do presente regulamento que beneficiem de uma denominação de origem protegida ou de uma indicação geográfica protegida nos termos do artigo 5.º, n.ºs 1 e 2, do Regulamento (UE) n.º 1151/2012, ou do artigo 93.º, n.º 1, alíneas a) e b), do presente regulamento.
+1. Sem prejuízo dos artigos 167.º e 167.º-A do presente regulamento, a pedido de uma organização de produtores ou de uma associação de organizações de produtores reconhecida ao abrigo do artigo 152.º, n.º 1, ou do artigo 161.º, n.º 1, do presente regulamento, de uma organização interprofissional reconhecida ao abrigo do artigo 157.º, n.º 1, do presente regulamento, de um agrupamento de produtores a que se refere o artigo 32.º do Regulamento (UE) 2024/1143, de um agrupamento de produtores reconhecido a que se refere o artigo 33.º do Regulamento (UE) 2024/1143, os Estados-Membros podem estabelecer, por um período limitado, regras vinculativas para a regulação da oferta dos produtos agrícolas a que se refere o artigo 1.º, n.º 2, do presente regulamento que beneficiem de uma denominação de origem protegida ou de uma indicação geográfica protegida nos termos do artigo 46.º, n.^os^ 1 e 2, do Regulamento (UE) 2024/1143, ou do artigo 93.º, n.º 1, alíneas a) e b), do presente regulamento. Caso exista um agrupamento de produtores reconhecido a que se refere o artigo 33.º do Regulamento (UE) 2024/1143, o agrupamento de produtores a que se refere o artigo 32.º do mesmo regulamento não tem esse direito.
 
 2.
 
@@ -22,7 +22,7 @@ a) Abrangem apenas a regulação da oferta do produto em causa e, se for o caso,
 
 b) Produzem efeitos apenas sobre o produto e, se for caso disso, a matéria-prima em causa;
 
-c) Podem vigorar por um período não superior a três anos, mas podem ser renovadas após esse período, na sequência de novo pedido, tal como referido no n.º 1;
+c) Podem vigorar por um período não superior a três anos, salvo a pedido de um agrupamento de produtores reconhecido a que se refere o artigo 33.º do Regulamento (UE) 2024/1143, caso em que esse período pode ser de seis anos no máximo, mas podem ser renovadas após esse período, na sequência de novo pedido, tal como referido no n.º 1 do presente artigo;
 
 d) Não prejudicam o comércio de outros produtos que não estejam sujeitos a essas regras;
 

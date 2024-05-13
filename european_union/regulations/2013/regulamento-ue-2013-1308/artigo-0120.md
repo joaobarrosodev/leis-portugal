@@ -1,6 +1,8 @@
 ###### Artigo 120.º — Indicações facultativas
 
-1. A rotulagem e a apresentação dos produtos referidos no Anexo VII, Parte II, pontos 1 a 11, 13, 15 e 16, podem, nomeadamente, ostentar as seguintes indicações facultativas:
+1.
+
+A rotulagem e a apresentação dos produtos referidos no Anexo VII, Parte II, pontos 1 a 11, 13, 15 e 16, podem, nomeadamente, ostentar as seguintes indicações facultativas:
 
 a) Ano de colheita;
 
@@ -14,9 +16,13 @@ e) Símbolo da União que represente a denominação de origem protegida ou a in
 
 f) Menções que se refiram a certos métodos de produção;
 
-g) No caso de vinhos com uma denominação de origem protegida ou uma indicação geográfica protegida, nome de outra unidade geográfica menor ou maior do que a área subjacente à denominação de origem ou indicação geográfica.
+g) No caso de vinhos com uma denominação de origem protegida ou uma indicação geográfica protegida, nome de outra unidade geográfica menor ou maior do que a área subjacente à denominação de origem ou indicação geográfica;
 
-2. Sem prejuízo do artigo 100.º, n.º 3, no que respeita à utilização das indicações referidas no n.º 1, alíneas a) e b), do presente artigo, para vinhos sem denominação de origem protegida ou indicação geográfica protegida:
+h) As abreviaturas «DOP» ou «IGP», correspondentes às indicações «denominação de origem protegida» ou «indicação geográfica protegida».
+
+2.
+
+Sem prejuízo do artigo 100.º, n.º 3, no que respeita à utilização das indicações referidas no n.º 1, alíneas a) e b), do presente artigo, para vinhos sem denominação de origem protegida ou indicação geográfica protegida:
 
 a) Os Estados-Membros adotam disposições legislativas, regulamentares ou administrativas para assegurar os procedimentos de certificação, aprovação e verificação a fim de garantir a veracidade das informações em causa;
 

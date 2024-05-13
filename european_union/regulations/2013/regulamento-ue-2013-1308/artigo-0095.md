@@ -1,7 +1,31 @@
-###### Artigo 95.º — Requerentes
+###### Artigo 95.º
 
-1. Qualquer agrupamento de produtores interessado, ou, em casos excecionais e devidamente justificáveis, um produtor individual pode solicitar a proteção de uma denominação de origem ou de uma indicação geográfica. Podem participar no pedido outras partes interessadas.
+Documento único
 
-2. Os produtores apenas podem apresentar pedidos de proteção relativos aos vinhos que produzem.
+1.
 
-3. No caso de um nome que designe uma zona geográfica transfronteiriça ou de um nome tradicional ligado a uma zona geográfica transfronteiriça, pode ser apresentado um pedido conjunto.
+O documento único deve incluir as seguintes informações:
+
+a) A denominação a proteger como denominação de origem ou indicação geográfica;
+
+b) O Estado-Membro ou país terceiro em que se situa a área delimitada;
+
+c) O tipo de indicação geográfica;
+
+d) Uma descrição do vinho ou dos vinhos;
+
+e) As categorias de produtos vitivinícolas;
+
+f) O rendimento máximo por hectare;
+
+g) A indicação da casta ou castas de uva de vinho a partir das quais o vinho ou vinhos são obtidos;
+
+h) Uma definição sucinta da área geográfica delimitada;
+
+i) Uma descrição da relação a que se refere o artigo 94.º, n.º 1, alínea i);
+
+j) Se for caso disso, as práticas enológicas específicas utilizadas para a produção do vinho ou dos vinhos, bem como as restrições aplicáveis a essa produção;
+
+k) Se for caso disso, as normas específicas aplicáveis à embalagem e rotulagem, bem como todos os outros requisitos essenciais pertinentes.
+
+2. Se o pedido disser respeito a várias categorias de produtos vitivinícolas, os elementos justificativos da relação a que se refere o artigo 94.º, n.º 1, alínea i), carecem de demonstração para cada categoria de produto vitivinícola em causa.

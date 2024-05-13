@@ -4,7 +4,7 @@
 
 Para efeitos da presente secção, entende-se por:
 
-a) “Denominação de origem”, um nome, incluindo um nome utilizado tradicionalmente, que identifique um produto a que se refere o artigo 92.º, n.º 1:
+a) «Denominação de origem», um nome, incluindo um nome utilizado tradicionalmente, que identifique um produto a que se refere o artigo 92.º, n.º 1:
 
 i) cuja qualidade ou características se devam essencial ou exclusivamente a um meio geográfico específico, incluindo os seus fatores naturais e humanos,
 
@@ -16,13 +16,13 @@ iv) cuja produção ocorre nessa zona geográfica, e
 
 v) obtido a partir de castas pertencentes à espécie *Vitis vinifera* ou provenientes de um cruzamento entre a espécie *Vitis vinifera* e outra espécie do género *Vitis*;
 
-b) “Indicação geográfica”, um nome, incluindo um nome utilizado tradicionalmente, que identifique um produto a que se refere o artigo 92.º, n.º 1:
+b) «Indicação geográfica», uma denominação, incluindo uma denominação utilizada tradicionalmente, que identifica um produto a que se refere o artigo 92.º, n.º 1:
 
-i) cuja qualidade, reputação ou outras características podem ser atribuídas à sua origem geográfica,
+i) cuja qualidade, reputação ou outra característica podem ser atribuídas à sua origem geográfica,
 
-ii) como sendo originário de um local, uma região ou, em casos excecionais, um país, determinados,
+ii) como sendo originário de um local, uma região ou um país determinados,
 
-iii) como tendo pelo menos 85 % das uvas utilizadas para a sua produção provêm exclusivamente dessa zona geográfica,
+iii) em que pelo menos 85 % das uvas utilizadas para a sua produção provêm exclusivamente dessa zona geográfica,
 
 iv) cuja produção ocorre nessa zona geográfica, e
 

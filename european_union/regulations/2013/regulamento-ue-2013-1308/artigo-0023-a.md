@@ -20,7 +20,7 @@ c) no que diz respeito ao leite escolar, para além dos critérios referidos nas
 
 As dotações para os Estados-Membros em causa garantem que seja atribuída uma maior ajuda às regiões ultraperiféricas enumeradas no artigo 349.º do TFUE, a fim de ter em conta a situação específica dessas regiões no que diz respeito ao aprovisionamento em produtos e de promover esse aprovisionamento entre as regiões ultraperiféricas próximas entre si.
 
-As dotações para o leite escolar resultantes da aplicação dos critérios previstos no presente número garantem que todos os Estados-Membros tenham direito a receber pelo menos um montante mínimo da ajuda da União por cada criança da faixa etária referida na alínea a) [**►M7**](http://publications.europa.eu/resource/celex/32021R2117) do primeiro parágrafo. Esse montante não pode ser inferior à utilização média da ajuda da União por criança em todos os Estados-Membros ao abrigo do regime de distribuição de leite escolar aplicável antes de.**◄**
+As dotações para o leite escolar resultantes da aplicação dos critérios previstos no presente número garantem que todos os Estados-Membros tenham direito a receber pelo menos um montante mínimo da ajuda da União por cada criança da faixa etária referida na alínea a) [**►M7**](http://publications.europa.eu/resource/celex/32021R2117) —————**◄**
 
 As medidas relativas à fixação das dotações indicativas e definitivas e à reafetação da ajuda da União relativa à fruta e produtos hortícolas nas escolas e ao leite escolar são adotadas pelo Conselho nos termos do artigo 43.º, n.º 3, do TFUE.
 
