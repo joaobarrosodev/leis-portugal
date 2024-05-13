@@ -20,13 +20,13 @@ Para efeitos do presente regulamento, são aplicáveis as seguintes definições
 
 9) «Produtos edulcorantes»:
 
-a) Açúcar semibranco, açúcar branco, açúcar branco extra, dextrose, frutose, xarope de glucose, açúcar líquido, açúcar líquido invertido e xarope de açúcar invertido, na aceção do Anexo, parte A, da Diretiva 2001/111/CE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0003));
+a) Açúcar semibranco, açúcar branco, açúcar branco extra, dextrose, frutose, xarope de glucose, açúcar líquido, açúcar líquido invertido e xarope de açúcar invertido, na aceção do Anexo, parte A, da Diretiva 2001/111/CE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_2#E0003));
 
 b) Mosto de uva concentrado e retificado, mosto de uva concentrado e mosto de uva fresco;
 
 c) Açúcar caramelizado obtido exclusivamente por aquecimento controlado da sacarose, sem adição de bases, ácidos minerais ou qualquer outro aditivo químico;
 
-d) Mel, na aceção do Anexo I, ponto 1, da Diretiva 2001/110/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0004));
+d) Mel, na aceção do Anexo I, ponto 1, da Diretiva 2001/110/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_2#E0004));
 
 e) Xarope de alfarroba;
 
@@ -48,7 +48,7 @@ f) Quaisquer outras substâncias glucídicas naturais com efeito análogo ao dos
 
 17) «Outro aroma», outro aroma na aceção do artigo 3.º, n.º 2, alínea h), do Regulamento (CE) n.º 1334/2008;
 
-18) «Géneros alimentícios sápidos», os géneros alimentícios na aceção do artigo 2.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0005)), utilizados na preparação de bebidas espirituosas com o objetivo principal de as aromatizar;
+18) «Géneros alimentícios sápidos», os géneros alimentícios na aceção do artigo 2.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_2#E0005)), utilizados na preparação de bebidas espirituosas com o objetivo principal de as aromatizar;
 
 19) «Conferir cor», a utilização de um ou de mais corantes na produção de uma bebida espirituosa;
 

@@ -54,13 +54,13 @@ ii) licores de plantas:
 
 — anis (*Pimpinella anisum* L.);
 
-d) A denominação legal «licor» pode ser utilizada em qualquer Estado-Membro, e:
+d) A denominação legal «*liqueur*» pode ser utilizada em qualquer Estado-Membro, e:
 
 — para os licores produzidos por maceração de ginjas ou cerejas (*Prunus cerasus* ou *Prunus avium*) em álcool etílico de origem agrícola, a denominação legal pode ser « *guignolet* » ou « *češnjevec* », com ou sem o termo «licor»,
 
-— para os licores produzidos por maceração das ginjas (*Prunus cerasus*) em álcool etílico de origem agrícola, a designação legal pode ser «ginja» ou «ginjinha» ou « *višnjevec* », com ou sem o termo «licor»,
+— para os licores produzidos por maceração das ginjas (*Prunus cerasus*) em álcool etílico de origem agrícola, a denominação legal pode ser « *ginja»* ou « *ginjinha* » ou « *višnjevec* », com ou sem o termo «licor»,
 
-— para os licores cujo teor alcoólico seja fornecido exclusivamente por rum, a denominação legal pode ser « *punch au rhum* », com ou sem o termo «licor»,
+— para os licores cujo teor alcoólico seja fornecido exclusivamente por rum, a denominação legal pode ser « *punch au rhum»*, com ou sem o termo «licor»,
 
 — sem prejuízo do artigo 3.º, ponto 2, do artigo 10.º, n.º 5, alínea b), e do artigo 11.º, no caso dos licores que contenham leite ou produtos lácteos, a denominação legal pode ser complementada com «nata» acrescida do nome da matéria-prima utilizada que confere ao licor o sabor predominante, com ou sem o termo «licor»;
 

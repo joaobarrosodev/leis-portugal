@@ -1,5 +1,0 @@
-###### Artigo 36.º — Relação entre marcas e indicações geográficas
-
-1. Deve ser recusado ou invalidado o registo de uma marca se a sua utilização corresponder ou puder corresponder a uma ou várias das situações referidas no artigo 21.º, n.º 2.
-
-2. Uma marca cuja utilização configure uma ou várias das situações referidas no artigo 21.º, n.º 2, que tenha sido objeto de um pedido de registo, registada ou, nos casos em que tal seja possibilitado pela legislação aplicável, adquirida pelo uso de boa fé no território da União, antes da data em que o pedido de proteção da indicação geográfica foi apresentado à Comissão, pode continuar a ser utilizada e renovada, não obstante o registo de uma indicação geográfica, desde que não haja motivos para declarar a invalidade ou a extinção da marca como previsto na Diretiva (UE) 2015/2436 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0010)) ou no Regulamento (UE) 2017/1001 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0011)).

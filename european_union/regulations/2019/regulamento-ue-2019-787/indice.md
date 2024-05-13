@@ -40,8 +40,6 @@
 
 [Artigo 15.º — Língua utilizada nas denominações das bebidas espirituosas](artigo-0015.md)
 
-[Artigo 16.º — Utilização de um símbolo da União nas indicações geográficas](artigo-0016.md)
-
 [Artigo 17.º — Proibição de cápsulas e de folhas à base de chumbo](artigo-0017.md)
 
 [Artigo 18.º — Métodos de análise de referência da União](artigo-0018.md)
@@ -54,45 +52,13 @@
 
 ### INDICAÇÕES GEOGRÁFICAS
 
-[Artigo 21.º — Proteção das indicações geográficas](artigo-0021.md)
-
 [Artigo 22.º — Caderno de especificações](artigo-0022.md)
 
-[Artigo 23.º — Conteúdo do pedido de registo de uma indicação geográfica](artigo-0023.md)
-
-[Artigo 24.º — Pedido de registo de uma indicação geográfica](artigo-0024.md)
-
-[Artigo 25.º — Proteção nacional provisória](artigo-0025.md)
-
-[Artigo 26.º — Exame pela Comissão e publicação para fins de oposição](artigo-0026.md)
-
-[Artigo 27.º — Procedimento de oposição](artigo-0027.md)
-
-[Artigo 28.º — Fundamentos de oposição](artigo-0028.md)
-
-[Artigo 29.º — Períodos transitórios para a utilização de indicações geográficas](artigo-0029.md)
-
-[Artigo 30.º — Decisão sobre a inscrição no registo](artigo-0030.md)
-
-[Artigo 31.º — Alteração do caderno de especificações](artigo-0031.md)
-
-[Artigo 32.º — Cancelamento](artigo-0032.md)
-
-[Artigo 33.º — Registo das indicações geográficas de bebidas espirituosas](artigo-0033.md)
+[Artigo 23.º — Documento único](artigo-0023.md)
 
 [Artigo 34.º — Indicações geográficas homónimas](artigo-0034.md)
 
-[Artigo 35.º — Motivos específicos de recusa da proteção](artigo-0035.md)
-
-[Artigo 36.º — Relação entre marcas e indicações geográficas](artigo-0036.md)
-
 [Artigo 37.º — Indicações geográficas registadas existentes](artigo-0037.md)
-
-[Artigo 38.º — Verificação do cumprimento do caderno de especificações](artigo-0038.md)
-
-[Artigo 39.º — Fiscalização da utilização da denominação no mercado](artigo-0039.md)
-
-[Artigo 40.º — Procedimentos e requisitos, e planeamento e comunicação das atividades de controlo](artigo-0040.md)
 
 [Artigo 41.º — Delegação de poderes](artigo-0041.md)
 
@@ -154,6 +120,8 @@
 
 [9. Aguardente de frutos](anexo-i/9-aguardente-de-frutos.md)
 
+[9-A. Aguardente de batata](anexo-i/9-a-aguardente-de-batata.md)
+
 [10. Aguardente de sidra, aguardente de perada e aguardente de sidra e de perada](anexo-i/10-aguardente-de-sidra-aguardente-de-perada-e-aguardente-de.md)
 
 [11. Aguardente de mel](anexo-i/11-aguardente-de-mel.md)
@@ -161,6 +129,10 @@
 [12. Hefebrand ou aguardente de borras](anexo-i/12-hefebrand-ou-aguardente-de-borras.md)
 
 [13. Aguardente de cerveja](anexo-i/13-aguardente-de-cerveja.md)
+
+[13-A. Aguardente de pão](anexo-i/13-a-aguardente-de-pao.md)
+
+[13-B. Aguardente de seiva de bétula, aguardente de seiva de ácer e aguardente de seiva de bétula e de ácer](anexo-i/13-b-aguardente-de-seiva-de-betula-aguardente-de-seiva-de-ac.md)
 
 [14. Topinambur ou aguardente de tupinambu](anexo-i/14-topinambur-ou-aguardente-de-tupinambu.md)
 
@@ -230,7 +202,7 @@
 
 ## ANEXO III
 
-[PROCESSO DE ENVELHECIMENTO DINÂMICO OU «CRIADERAS Y SOLERA» OU «SOLERA Y CRIADERAS»](anexo-iii/processo-de-envelhecimento-dinamico-ou-criaderas-y-solera-ou.md)
+[PROCESSO DE ENVELHECIMENTO DINÂMICO OU « CRIADERAS Y SOLERA » OU « SOLERA Y CRIADERAS »](anexo-iii/processo-de-envelhecimento-dinamico-ou-criaderas-y-solera-ou.md)
 
 ## ANEXO IV
 
@@ -238,28 +210,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 98/83/CE do Conselho, de 3 de novembro de 1998, relativa à qualidade da água destinada ao consumo humano (JO L 330 de 5.12.1998, p. 32).
+> ([^1^](http://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_2#src.E0001)) Diretiva 98/83/CE do Conselho, de 3 de novembro de 1998, relativa à qualidade da água destinada ao consumo humano (JO L 330 de 5.12.1998, p. 32).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 2009/54/CE do Parlamento Europeu e do Conselho, de 18 de junho de 2009, relativa à exploração e à comercialização de águas minerais naturais (JO L 164 de 26.6.2009, p. 45).
+> ([^2^](http://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_2#src.E0002)) Diretiva 2009/54/CE do Parlamento Europeu e do Conselho, de 18 de junho de 2009, relativa à exploração e à comercialização de águas minerais naturais (JO L 164 de 26.6.2009, p. 45).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 2001/111/CE do Conselho, de 20 de dezembro de 2001, relativa a determinados açúcares destinados à alimentação humana (JO L 10 de 12.1.2002, p. 53).
+> ([^3^](http://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_2#src.E0003)) Diretiva 2001/111/CE do Conselho, de 20 de dezembro de 2001, relativa a determinados açúcares destinados à alimentação humana (JO L 10 de 12.1.2002, p. 53).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2001/110/CE do Conselho, de 20 de dezembro de 2001, relativa ao mel (JO L 10 de 12.1.2002, p. 47).
+> ([^4^](http://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_2#src.E0004)) Diretiva 2001/110/CE do Conselho, de 20 de dezembro de 2001, relativa ao mel (JO L 10 de 12.1.2002, p. 47).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_2#src.E0005)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho (JO L 347 de 20.12.2013, p. 671).
+> ([^6^](http://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_2#src.E0006)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho (JO L 347 de 20.12.2013, p. 671).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) n.º 251/2014 do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativo à definição, designação, apresentação, rotulagem e proteção das indicações geográficas das bebidas espirituosas e que revoga o Regulamento (CEE) n.º 1601/91 do Conselho (JO L 84 de 20.3.2014, p. 14).
+> ([^7^](http://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_2#src.E0007)) Regulamento (UE) n.º 251/2014 do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativo à definição, designação, apresentação, rotulagem e proteção das indicações geográficas das bebidas espirituosas e que revoga o Regulamento (CEE) n.º 1601/91 do Conselho (JO L 84 de 20.3.2014, p. 14).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (CE) n.º 684/2009 da Comissão, de 24 de julho de 2009, que aplica a Diretiva 2008/118/CE do Conselho no que diz respeito aos processos informatizados para a circulação de produtos sujeitos a impostos especiais de consumo em regime de suspensão do imposto (JO L 197 de 29.7.2009, p. 24).
+> ([^8^](http://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_2#src.E0008)) Regulamento (CE) n.º 684/2009 da Comissão, de 24 de julho de 2009, que aplica a Diretiva 2008/118/CE do Conselho no que diz respeito aos processos informatizados para a circulação de produtos sujeitos a impostos especiais de consumo em regime de suspensão do imposto (JO L 197 de 29.7.2009, p. 24).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais (JO L 165 de 30.4.2004, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_2#src.E0009)) Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais (JO L 165 de 30.4.2004, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Diretiva (UE) 2015/2436 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2015, que aproxima as legislações dos Estados-Membros em matéria de marcas (JO L 336 de 23.12.2015, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_2#src.E0012)) Regulamento (UE) 2024/1143 do Parlamento Europeu e do Conselho, de 11 de abril de 2024, relativo às indicações geográficas para o vinho, as bebidas espirituosas e os produtos agrícolas, bem como às especialidades tradicionais garantidas e às menções de qualidade facultativas para os produtos agrícolas, que altera os Regulamentos (UE) n.º 1308/2013, (UE) 2019/787 e (UE) 2019/1753 e que revoga o Regulamento (UE) n.º 1151/2012 (JO L, 2024/1143, 23.4.2024, ELI: http://data.europa.eu/eli/reg/2024/1143/oj).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Regulamento (UE) 2017/1001 do Parlamento Europeu e do Conselho, de 14 de junho de 2017, sobre a marca da União Europeia (JO L 154 de 16.6.2017, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_2#src.E0013)) Como referido no anexo 2-D do Acordo entre a União Europeia e o Japão para uma Parceria Económica.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Como referido no anexo 2-D do Acordo entre a União Europeia e o Japão para uma Parceria Económica.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Regulamento de Execução (UE) n.º 716/2013 da Comissão, de 25 de julho de 2013, que estabelece as regras de execução do Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho relativo à definição, designação, apresentação, rotulagem e proteção das indicações geográficas das bebidas espirituosas (JO L 201 de 26.7.2013, p. 21).
+> ([^12^](http://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_2#src.E0014)) Regulamento de Execução (UE) n.º 716/2013 da Comissão, de 25 de julho de 2013, que estabelece as regras de execução do Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho relativo à definição, designação, apresentação, rotulagem e proteção das indicações geográficas das bebidas espirituosas (JO L 201 de 26.7.2013, p. 21).

@@ -4,7 +4,7 @@
 
 2.
 
-Não obstante o disposto no n.º 1 do presente artigo e sem prejuízo dos Regulamentos (UE) n.º 1308/2013 ([^6^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0006)) e (UE) n.º 251/2014 ([^7^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0007)) do Parlamento Europeu e do Conselho, na apresentação e rotulagem de uma bebida alcoólica que não seja uma bebida espirituosa, uma alusão às denominações legais previstas numa ou mais das categorias de bebidas espirituosas constantes do anexo I do presente regulamento ou a uma ou mais indicações geográficas de bebidas espirituosas é autorizada desde que:
+Não obstante o disposto no n.º 1 do presente artigo e sem prejuízo dos Regulamentos (UE) n.º 1308/2013 ([^6^](http://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_2#E0006)) e (UE) n.º 251/2014 ([^7^](http://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_2#E0007)) do Parlamento Europeu e do Conselho, na apresentação e rotulagem de uma bebida alcoólica que não seja uma bebida espirituosa, uma alusão às denominações legais previstas numa ou mais das categorias de bebidas espirituosas constantes do anexo I do presente regulamento ou a uma ou mais indicações geográficas de bebidas espirituosas é autorizada desde que:
 
 a) O álcool adicionado provenha exclusivamente das bebidas espirituosas referidas na alusão; e
 

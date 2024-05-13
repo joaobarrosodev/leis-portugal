@@ -22,4 +22,6 @@ h) As eventuais regras específicas de rotulagem para a indicação geográfica 
 
 Se for caso disso, os requisitos relativos à embalagem devem ser incluídos no caderno de especificações, acompanhados de uma justificação que explique o motivo pelo qual o acondicionamento deve ter lugar na área geográfica delimitada para salvaguardar a qualidade, garantir a origem ou assegurar o controlo, tendo em conta o direito da União, em especial o direito da União no domínio da livre circulação de mercadorias e da livre prestação de serviços.
 
+1-A. O caderno de especificações pode também incluir práticas de sustentabilidade.
+
 2. As fichas técnicas apresentados no âmbito de um pedido antes de 8 de junho de 2019 ao abrigo do Regulamento (CE) n.º 110/2008 devem ser consideradas cadernos de especificações nos termos do presente artigo.

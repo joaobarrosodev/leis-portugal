@@ -8,7 +8,7 @@ São admitidos outros métodos de análise, sob a responsabilidade do diretor do
 
 Caso não estejam previstos métodos de análise da União de deteção e quantificação de substâncias presentes numa determinada bebida espirituosa, são aplicáveis um ou vários dos métodos a seguir indicados:
 
-a) Métodos de análise que tenham sido validados por procedimentos reconhecidos internacionalmente e que satisfaçam, nomeadamente, os critérios estabelecidos no anexo III do Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0009));
+a) Métodos de análise que tenham sido validados por procedimentos reconhecidos internacionalmente e que satisfaçam, nomeadamente, os critérios estabelecidos no anexo III do Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_2#E0009));
 
 b) Métodos de análise conformes com as normas recomendadas pela Organização Internacional de Normalização (ISO);
 

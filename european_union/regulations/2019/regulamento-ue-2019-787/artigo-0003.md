@@ -22,10 +22,6 @@ c) uma bebida espirituosa que cumpra as condições estabelecidas no artigo 12.�
 
 5) «Caderno de especificações», uma ficha anexada ao pedido de proteção de uma indicação geográfica que enumere as especificações a cumprir pela bebida espirituosa e que, no Regulamento (CE) n.º 110/2008, é referida como «ficha técnica»;
 
-6) «Agrupamento», uma associação, independentemente da sua forma jurídica, composta principalmente por produtores ou transformadores das bebidas espirituosas em causa;
-
-7) «Denominação genérica», a denominação de uma bebida espirituosa que passou a ser genérica e que, embora esteja relacionada com o lugar ou a região onde a bebida espirituosa foi originalmente produzida ou colocada no mercado, passou a ser a denominação comum dessa bebida espirituosa na União;
-
 8) «Campo visual», o campo visual na aceção do artigo 2.º, n.º 2, alínea k), do Regulamento (UE) n.º 1169/2011;
 
 9) «Misturar», combinar uma bebida espirituosa que corresponde a uma categoria de bebidas espirituosas constante do anexo I ou a uma indicação geográfica com um ou mais dos seguintes produtos:
