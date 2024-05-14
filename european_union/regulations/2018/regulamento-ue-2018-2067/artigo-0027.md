@@ -2,7 +2,7 @@
 
 1.
 
-[**►M1**](http://publications.europa.eu/resource/celex/32020R2084) Com base nas informações recolhidas durante a verificação, o verificador deve emitir um relatório de verificação para o operador de instalação ou de aeronave, referente a cada relatório sobre as emissões, a cada relatório relativo às toneladas-quilómetro, a cada relatório de dados de referência, a cada relatório de dados de novo operador e a cada relatório anual sobre o nível de atividade que tenha sido objeto de verificação.**◄**
+Com base nas informações recolhidas durante a verificação, o verificador deve emitir um relatório de verificação para o operador de instalação ou de aeronave, referente a cada relatório sobre as emissões, a cada relatório de dados de referência, a cada relatório de dados de novo operador e a cada relatório anual sobre o nível de atividade que tenha sido objeto de verificação, incluindo qualquer uma das seguintes declarações de parecer:
 
 a) O relatório é considerado satisfatório;
 
@@ -10,9 +10,7 @@ b) O relatório do operador de instalação ou de aeronave contém inexatidões 
 
 c) O âmbito da verificação é demasiado limitado, na aceção do artigo 28.º, não tendo o verificador podido obter provas suficientes para emitir um parecer de verificação com uma garantia razoável de que o relatório está isento de inexatidões materiais;
 
-d) Há não conformidades que, isoladamente ou combinadas com outras, não permitem esclarecer suficientemente a situação e impedem o verificador de declarar com garantia razoável que o relatório do operador de instalação ou de aeronave está isento de inexatidões materiais;
-
-e) Se o plano de metodologia de monitorização não estiver sujeito à aprovação da autoridade competente, o incumprimento do disposto no Regulamento Delegado (UE) [**►M1**](http://publications.europa.eu/resource/celex/32020R2084) 2019/331**◄** não permite esclarecer suficientemente a situação e impede o verificador de declarar com garantia razoável que o relatório de dados de referência ou o relatório de dados de novo operador está isento de inexatidões materiais.
+d) Há não conformidades que, isoladamente ou combinadas com outras, não permitem esclarecer suficientemente a situação e impedem o verificador de declarar com garantia razoável que o relatório do operador de instalação ou de aeronave está isento de inexatidões materiais.
 
 Para efeitos do primeiro parágrafo, alínea a), o relatório do operador de instalação ou de aeronave apenas pode ser considerado satisfatório se estiver isento de inexatidões materiais.
 
@@ -32,9 +30,7 @@ d) Uma referência ao relatório do operador de instalação ou de aeronave que 
 
 e) Os critérios utilizados para verificar o relatório do operador de instalação ou de aeronave, incluindo o título, quando aplicável, e as versões do plano de monitorização aprovado pela autoridade competente ou do plano metodológico de monitorização, consoante o caso, bem como o período de validade de cada plano;
 
-f) Caso se trate da verificação do relatório de referência necessário para a atribuição de licenças de emissão para o período 2021-2025, e se a autoridade competente não tiver exigido a aprovação do plano metodológico de monitorização, a confirmação de que o verificador verificou o plano metodológico de monitorização e de que este é conforme com o Regulamento Delegado (UE) [**►M1**](http://publications.europa.eu/resource/celex/32020R2084) 2019/331**◄**;
-
-g) Caso se trate da verificação do relatório sobre as emissões do operador de instalação ou de aeronave, as emissões ou toneladas-quilómetro agregadas por cada atividade referida no anexo I da Diretiva 2003/87/CE e por instalação ou operador de aeronave;
+g) Caso se trate da verificação do relatório sobre as emissões do operador de instalação ou de aeronave, as emissões agregadas por cada atividade referida no anexo I da Diretiva 2003/87/CE e por instalação ou operador de aeronave;
 
 h) Caso se trate da verificação do relatório de dados de referência ou do relatório de dados de novo operador, os dados anuais verificados agregados por cada ano do período de referência relativos a cada subinstalação para o nível de atividade anual e as emissões atribuídas à subinstalação;
 
@@ -48,9 +44,11 @@ k) A declaração do parecer de verificação;
 
 l) Descrição de quaisquer inexatidões e não conformidades identificadas que não tenham sido corrigidas antes da emissão do relatório de verificação;
 
-m) As datas em que foram efetuadas as visitas aos locais e por quem;
+m) As datas em que foram efetuadas as visitas aos locais e por quem, incluindo as datas das visitas virtuais aos locais e, caso sejam aplicados os artigos 34.º-A e 34.º-B do presente regulamento, as datas da última visita física ao local;
 
 n) Informações sobre a eventual dispensa de visitas aos locais e os motivos dessa dispensa;
+
+n-A) Informações sobre a eventual realização de uma visita virtual ao local, bem como as razões para a realização de visitas virtuais ao local e, se for caso disso, a data de aprovação pela autoridade competente;
 
 o) Eventuais situações de incumprimento do Regulamento de Execução (UE) 2018/2066, do Regulamento Delegado (UE) 2019/331 ou do Regulamento de Execução (UE) 2019/1842, que tenham sido detetadas durante a verificação;
 
@@ -58,9 +56,13 @@ p) Se não for possível obter atempadamente a aprovação, por parte da autorid
 
 q) Uma declaração que indique se o método utilizado para suprir eventuais lacunas de dados, nos termos do artigo 12.ºdo Regulamento Delegado (UE) [**►M1**](http://publications.europa.eu/resource/celex/32020R2084) 2019/331**◄**, conduz a inexatidões materiais;
 
-r-A) Se o verificador tiver observado alterações pertinentes dos parâmetros enumerados no artigo 16.º, n.º 5, e nos artigos 19.º, 20.°, 21.° ou 22.° do Regulamento Delegado (UE) 2019/331 ou alterações da eficiência energética em conformidade com o artigo 6.º, n.^os^ 1, 2 e 3, do Regulamento de Execução 2019/1842, uma descrição dessas alterações e as observações conexas;
+r-A) Se o verificador tiver observado alterações pertinentes dos parâmetros enumerados no artigo 16.º, n.º 5, e nos artigos 19.º, 20.º ou 21.º do Regulamento Delegado (UE) 2019/331, ou alterações da eficiência energética em conformidade com o artigo 6.º, n.^os^ 1, 2 e 3 do Regulamento de Execução (UE) 2019/1842, uma descrição dessas alterações e as observações conexas;
 
 r-B) Quando aplicável, a confirmação de que foi verificada a data de início do funcionamento normal a que se refere o artigo 5.º, n.º 2, do Regulamento Delegado (UE) 2019/331;
+
+r-C) Confirmação de que o verificador controlou a aplicação das recomendações no domínio da eficiência energética a que se refere o artigo 17.º-A do presente regulamento e de que a aplicação dessas recomendações foi concluída, incluindo, se for caso disso, uma descrição de quaisquer constatações e observações;
+
+r-D) Confirmação de que o verificador realizou as verificações a que se refere o artigo 17.º-B do presente regulamento e confirmação de que está preenchida uma das condições a que se refere o artigo 22.º-A, n.º 1, do Regulamento Delegado (UE) 2019/331, incluindo, se for caso disso, uma descrição de quaisquer constatações e observações;
 
 s) Recomendações de melhorias, se for caso disso;
 
@@ -80,4 +82,4 @@ c) O elemento do relatório do operador de instalação ou de aeronave a que a i
 
 d) O artigo do Regulamento de Execução (UE) 2018/2066, do Regulamento Delegado (UE) 2019/331 ou do Regulamento de Execução (UE) 2019/1842 a que a situação de incumprimento diz respeito.
 
-5. Para efeitos de verificação de relatórios sobre emissões ou relativos às toneladas-quilómetro, se um Estado-Membro exigir ao verificador que, além dos elementos descritos no n.º 3, apresente informações sobre o processo de verificação que não sejam necessárias para compreender o parecer de verificação, o operador de instalação ou de aeronave pode, por razões de eficiência, apresentar essas informações adicionais à autoridade competente separadamente do relatório de verificação, numa data alternativa, o mais tardar até 15 de maio do mesmo ano.
+5. Para efeitos de verificação de relatórios sobre emissões, se um Estado-Membro exigir ao verificador que, além dos elementos descritos no n.º 3, apresente informações sobre o processo de verificação que não sejam necessárias para compreender o parecer de verificação, o operador de instalação ou de aeronave pode, por razões de eficiência, apresentar essas informações adicionais à autoridade competente separadamente do relatório de verificação, numa data alternativa, o mais tardar até 15 de maio do mesmo ano.

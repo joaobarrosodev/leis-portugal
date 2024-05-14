@@ -12,13 +12,13 @@ b) Para efeitos da verificação do relatório de dados de referência, do relat
 
 c) Para efeitos da verificação do relatório sobre as emissões, do relatório de dados de referência, do relatório de dados de novo operador ou do relatório anual sobre o nível de atividade de um operador, a exaustividade dos fluxos-fonte e das fontes de emissões descritos no plano de monitorização aprovado pela autoridade competente ou no plano metodológico de monitorização, consoante o caso;
 
-d) Para efeitos da verificação do relatório sobre as emissões e do relatório relativo às toneladas-quilómetro de um operador de aeronave, a exaustividade dos voos abrangidos por uma atividade da aviação mencionada no anexo I da Diretiva 2003/87/CE, pela qual o operador de aeronave seja responsável, bem como a exaustividade dos dados relativos às emissões e às toneladas-quilómetro, respetivamente;
+d) Para efeitos da verificação do relatório sobre as emissões de um operador de aeronave, a exaustividade dos voos abrangidos por uma atividade da aviação mencionada no anexo I da Diretiva 2003/87/CE, pela qual o operador de aeronave seja responsável, bem como a exaustividade dos dados relativos às emissões;
 
-e) Para efeitos da verificação do relatório sobre as emissões e do relatório relativo às toneladas-quilómetro de um operador de aeronave, a coerência entre os dados comunicados e a documentação sobre massa e centragem;
+e) Para efeitos da verificação do relatório sobre as emissões de um operador de aeronave, a coerência entre os dados comunicados e a documentação sobre massa e centragem;
 
 f) Para efeitos da verificação do relatório sobre as emissões de um operador de aeronave, a coerência entre os dados agregados relativos ao consumo de combustível e os dados relativos ao combustível adquirido ou fornecido por outro meio à aeronave utilizada na realização da atividade da aviação;
 
-f-A) Para efeitos da verificação de um relatório anual sobre o nível de atividade, a exatidão dos parâmetros enumerados no artigo 16.º, n.º 5, e nos artigos 19.º, 20.°, 21.° ou 22.° do Regulamento Delegado (UE) 2019/331, bem como os dados exigidos nos termos do artigo 6.º, n.^os^ 1, 2 e 4, do Regulamento de Execução (UE) 2019/1842;
+f-A) Para efeitos da verificação de um relatório anual sobre o nível de atividade, a exatidão dos parâmetros enumerados no artigo 16.º, n.º 5, e nos artigos 19.º, 20.º ou 21.º do Regulamento Delegado (UE) 2019/331, bem como os dados exigidos nos termos do artigo 6.º, n.^os^ 1, 2 e 4 do Regulamento de Execução (UE) 2019/1842;
 
 g) A coerência entre os dados agregados contidos no relatório de um operador de instalação ou de um operador de aeronave e os dados das fontes primárias;
 

@@ -8,7 +8,7 @@ a) O seu título de emissão de gases com efeito de estufa, quando estiver em ca
 
 b) A versão mais recente do seu plano de monitorização, bem como quaisquer outras versões pertinentes do plano de monitorização aprovadas pela autoridade competente, incluindo elementos comprovativos da aprovação;
 
-c) A versão mais recente do seu plano metodológico de monitorização, bem como quaisquer outras versões pertinentes do plano metodológico de monitorização, incluindo, se for caso disso, elementos comprovativos da aprovação;
+c) A versão mais recente do seu plano metodológico de monitorização, bem como quaisquer outras versões pertinentes do plano metodológico de monitorização aprovado pela autoridade competente, incluindo elementos comprovativos da aprovação;
 
 d) Uma descrição das suas atividades de fluxo de dados;
 
@@ -16,9 +16,9 @@ e) A avaliação dos riscos por si efetuada, conforme o disposto no artigo 59.º
 
 f) Quando aplicável, a avaliação simplificada da incerteza a que se refere o artigo 7.º, n.º 2, alínea c), do Regulamento Delegado (UE) [**►M1**](http://publications.europa.eu/resource/celex/32020R2084) 2019/331**◄**;
 
-g) Os procedimentos mencionados no plano de monitorização aprovado pela autoridade competente ou no plano metodológico de monitorização, incluindo os relativos às atividades de fluxo de dados e às atividades de controlo;
+g) Os procedimentos mencionados no plano de monitorização aprovado pela autoridade competente ou no plano metodológico de monitorização aprovado pela autoridade competente, incluindo os relativos às atividades de fluxo de dados e às atividades de controlo;
 
-h) O seu relatório anual sobre as emissões, o seu relatório relativo às toneladas-quilómetro, o seu relatório de dados de referência, o seu relatório de dados de novo operador ou o seu relatório anual sobre o nível de atividade, consoante o caso;
+h) O seu relatório anual sobre as emissões, o seu relatório de dados de referência, o seu relatório de dados de novo operador ou o seu relatório anual sobre o nível de atividade, consoante o caso;
 
 i) Quando aplicável, os relatórios de dados de referência de períodos anteriores de atribuição relativos a fases anteriores de atribuição e relatórios sobre o nível de atividade anual dos anos anteriores apresentados à autoridade competente para efeitos do artigo 10.º-A, n.º 21, da Diretiva 2003/87/CE;
 
@@ -31,6 +31,12 @@ k-A) Caso o plano metodológico de monitorização tenha sido alterado, um regis
 l) Quando aplicável, os relatórios a que se refere o artigo 69.º, n.^os^ 1 e 4, do Regulamento de Execução (UE) 2018/2066;
 
 l-A) Quando aplicável, informações sobre a forma como o operador corrigiu não conformidades ou abordou as recomendações de melhorias incluídas no relatório de verificação respeitantes à apresentação de um relatório anual sobre o nível de atividade do ano anterior ou de um relatório de dados de referência pertinente;
+
+l-B) Quando aplicável, os relatórios de auditorias energéticas ou os sistemas de gestão de energia certificados a que se refere o artigo 22.º-A, n.º 1, do Regulamento Delegado (UE) 2019/331 que contêm as recomendações dessas auditorias ou sistemas de gestão;
+
+l-C) Quando aplicável, elementos comprovativos pertinentes que demonstrem a aplicação das recomendações das auditorias energéticas ou dos sistemas de gestão de energia certificados a que se refere o artigo 22.º-A, n.º 1, primeiro parágrafo, do Regulamento Delegado (UE) 2019/331, incluindo o procedimento para a aplicação dessas recomendações a que se refere o artigo 22.º-A, n.º 2, do mesmo regulamento;
+
+l-D) Elementos comprovativos pertinentes que demonstrem que está preenchida uma das condições previstas no artigo 22.º-A, n.º 1, segundo parágrafo, do Regulamento Delegado (UE) 2019/331;
 
 m) O relatório de verificação do ano anterior ou do período de referência anterior, consoante o caso, se o verificador não tiver realizado a verificação do operador de instalação ou de aeronave em causa nesse ano ou período de referência anterior, consoante o caso;
 

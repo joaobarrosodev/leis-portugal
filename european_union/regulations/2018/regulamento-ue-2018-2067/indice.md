@@ -8,7 +8,7 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
-[Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
+[Artigo 2.º — Âmbito](artigo-0002.md)
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
@@ -18,7 +18,7 @@
 
 ## CAPÍTULO II
 
-### VERIFICAÇÃO
+### VERIFICAÇÃO DOS RELATÓRIOS DOS OPERADORES DE INSTALAÇÃO OU DE AERONAVE
 
 [Artigo 6.º — Fiabilidade da verificação](artigo-0006.md)
 
@@ -43,6 +43,10 @@
 [Artigo 16.º — Verificação dos dados](artigo-0016.md)
 
 [Artigo 17.º — Verificação da correta aplicação da metodologia de monitorização](artigo-0017.md)
+
+[Artigo 17.º-A — Verificações referentes às recomendações no domínio da eficiência energética](artigo-0017-a.md)
+
+[Artigo 17.º-B — Verificação da aplicação das derrogações enumeradas no artigo 22.º-A, n.º 1, segundo parágrafo, do Regulamento Delegado (UE) 2019/331](artigo-0017-b.md)
 
 [Artigo 18.º — Verificação dos métodos aplicados em caso de falta de dados](artigo-0018.md)
 
@@ -70,6 +74,8 @@
 
 [Artigo 30.º — Melhoria do processo de monitorização e comunicação de informações](artigo-0030.md)
 
+[Artigo 30.º-A — Seguimento de observações referentes à aplicação de recomendações no domínio da eficiência energética](artigo-0030-a.md)
+
 [Artigo 31.º — Verificação simplificada de instalações](artigo-0031.md)
 
 [Artigo 32.º — Condições para a dispensa de visitas aos locais](artigo-0032.md)
@@ -78,7 +84,9 @@
 
 [Artigo 34.º — Planos de verificação simplificados](artigo-0034.md)
 
-[Artigo 34.º-A — Visitas virtuais aos locais](artigo-0034-a.md)
+[Artigo 34.º-A — Visitas virtuais aos locais para verificação dos relatórios dos operadores de instalação ou de aeronave](artigo-0034-a.md)
+
+[Artigo 34.º-B — Visitas virtuais aos locais para verificação dos relatórios sobre as emissões dos operadores de aeronave](artigo-0034-b.md)
 
 ## CAPÍTULO III
 
@@ -208,4 +216,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/f48677e3-5a62-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento de Execução (UE) 2019/1842 da Comissão, de 31 de outubro de 2019, que estabelece normas de aplicação da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante a novas disposições relativas aos ajustamentos na atribuição de licenças de emissão a título gratuito devido a alterações do nível de atividade (JO L 282 de 4.11.2019, p. 20).
+> ([^1^](http://publications.europa.eu/resource/cellar/c05d284f-22cf-11ef-a251-01aa75ed71a1.0019.02/DOC_2#src.E0001)) Regulamento de Execução (UE) 2019/1842 da Comissão, de 31 de outubro de 2019, que estabelece normas de aplicação da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante a novas disposições relativas aos ajustamentos na atribuição de licenças de emissão a título gratuito devido a alterações do nível de atividade (JO L 282 de 4.11.2019, p. 20).
+
+> ([^2^](http://publications.europa.eu/resource/cellar/c05d284f-22cf-11ef-a251-01aa75ed71a1.0019.02/DOC_2#src.E0002)) Regulamento Delegado (UE) 2019/331 da Comissão, de 19 de dezembro de 2018, sobre a determinação das regras transitórias da União relativas à atribuição harmonizada de licenças de emissão a título gratuito nos termos do artigo 10.º-A da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho (JO L 59 de 27.2.2019, p. 8, ELI: [http://data.europa.eu/eli/reg_del/2019/331/oj](http://data.europa.eu/eli/reg_del/2019/331/oj)).
+
+> ([^3^](http://publications.europa.eu/resource/cellar/c05d284f-22cf-11ef-a251-01aa75ed71a1.0019.02/DOC_2#src.E0004)) Regulamento Delegado (UE) 2019/1122 da Comissão, de 12 de março de 2019, que complementa a Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante ao funcionamento do Registo da União (JO L 177 de 2.7.2019, p. 3, ELI: [http://data.europa.eu/eli/reg_del/2019/1122/oj](http://data.europa.eu/eli/reg_del/2019/1122/oj)).

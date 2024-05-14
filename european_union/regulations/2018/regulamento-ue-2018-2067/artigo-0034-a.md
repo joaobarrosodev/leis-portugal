@@ -1,4 +1,4 @@
-###### Artigo 34.º-A — Visitas virtuais aos locais
+###### Artigo 34.º-A — Visitas virtuais aos locais para verificação dos relatórios dos operadores de instalação ou de aeronave
 
 1. Em derrogação do artigo 21.º, n.º 1, se, devido a circunstâncias graves, excecionais e imprevisíveis não controláveis pelo operador de instalação ou de aeronave, o verificador se vir impedido de realizar uma visita física ao local e se, depois de envidados todos os esforços razoáveis, não tiver sido possível ultrapassar essas circunstâncias, o verificador pode decidir, sob reserva da aprovação da autoridade competente em conformidade com o n.º 3 do presente artigo, realizar uma visita virtual ao local.
 

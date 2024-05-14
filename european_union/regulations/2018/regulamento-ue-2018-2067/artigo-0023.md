@@ -16,8 +16,6 @@ a) As instalações da categoria C a que se refere o artigo 19.º, n.º 2, alín
 
 b) Os operadores de aeronave com emissões anuais superiores a 500 quilotoneladas de CO2de origem fóssil.
 
-3. Para efeitos da verificação de relatórios relativos às toneladas-quilómetro de operadores de aeronave, o nível de materialidade corresponde a 5 % do total de dados relativos às toneladas-quilómetro comunicados no período de informação que é objeto da verificação.
-
 4.
 
 [**►M1**](http://publications.europa.eu/resource/celex/32020R2084) Para efeitos de verificação de relatórios de dados de referência, relatórios de dados de novos operadores ou relatórios anuais sobre o nível de atividade, o nível de materialidade corresponde a 5% do valor total comunicado:**◄**

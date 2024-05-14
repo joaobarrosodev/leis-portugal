@@ -4,7 +4,7 @@
 
 Até 31 de dezembro de cada ano, o organismo nacional de acreditação deve facultar à autoridade competente de cada Estado-Membro um programa de trabalho em matéria de acreditação que contenha a lista dos verificadores acreditados por esse organismo e que o tenham notificado, nos termos do artigo 77.º, da intenção de realizarem verificações nesses Estados-Membros. O referido programa de trabalho deve conter, pelo menos, as seguintes informações relativas a cada verificador:
 
-a) A data e o local previstos para a verificação;
+a) A data e o local previstos para a verificação, incluindo indicação da realização de uma visita física ou virtual ao local;
 
 b) Informações sobre as atividades que o organismo nacional de acreditação planeou para esse verificador, designadamente as atividades de supervisão e de reavaliação;
 

@@ -8,7 +8,7 @@ a) A instalação tem apenas um dos fluxos-fonte a que se refere o artigo 19.º,
 
 b) O gás natural é monitorizado por intermédio de um método de medição fiscal sujeito a um regime jurídico adequado para o controlo dos respetivos contadores e que satisfaz os níveis de incerteza exigidos em relação ao nível aplicável;
 
-c) São utilizados apenas valores por defeito para os fatores de cálculo do gás natural;
+c) São utilizados valores por defeito para os fatores de cálculo do gás natural ou os fatores de cálculo do gás natural são determinados diretamente por um transportador de gás externo, sem qualquer tratamento por parte do operador, utilizando analisadores em linha sujeitos a um regime jurídico adequado para o controlo de analisadores fiscais;
 
 2) [**►M1**](http://publications.europa.eu/resource/celex/32020R2084) A verificação do relatório sobre as emissões de um operador diz respeito a uma instalação da categoria A, na aceção do artigo 19.º, n.º 2, alínea a), do Regulamento de Execução (UE) 2018/2066, ou uma instalação da categoria B, na aceção do artigo 19.º, n.º 2, alínea b), do mesmo regulamento de execução, sendo que:**◄**
 

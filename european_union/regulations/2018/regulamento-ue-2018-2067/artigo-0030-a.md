@@ -1,0 +1,3 @@
+###### Artigo 30.º-A — Seguimento de observações referentes à aplicação de recomendações no domínio da eficiência energética
+
+Caso tenham sido comunicadas observações ou constatações no relatório de verificação a que se refere o artigo 27.º, n.º 3, alínea r-C), o verificador deve averiguar, durante a verificação do relatório anual sobre o nível de atividade no ano seguinte, as medidas tomadas pelo operador na sequência dessas observações e se as mesmas afetam a confirmação, pelo verificador, de que a aplicação das recomendações pendentes para efeitos de aplicação do artigo 22.º-A, n.º 1, do Regulamento Delegado (UE) 2019/331 foi concluída.

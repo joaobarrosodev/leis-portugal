@@ -10,7 +10,7 @@ c) Um processo para tratar os recursos;
 
 d) Um processo para tratar as reclamações (incluindo um calendário indicativo);
 
-e) Um processo para emitir um relatório de verificação revisto, caso seja identificado um erro no relatório de verificação ou no relatório do operador de instalação ou do operador de aeronave, após o verificador lhes ter apresentado o relatório de verificação para posterior apresentação à autoridade competente;
+e) Um processo para emitir um relatório de verificação revisto, caso seja identificado um erro no relatório de verificação, no relatório do operador de instalação ou do operador de aeronave ou no relatório da entidade regulamentada, depois de o verificador ter apresentado à parte em causa o relatório de verificação para posterior apresentação à autoridade competente;
 
 f) Um procedimento ou processo para subcontratar atividades de verificação a outras organizações;
 

@@ -10,7 +10,7 @@ Caso seja identificada uma situação de incumprimento do Regulamento de Execuç
 
 3. Se o operador de instalação ou de aeronave não corrigir as inexatidões ou não conformidades que lhe tenham sido comunicadas pelo verificador em conformidade com o n.º 1 antes de o verificador emitir o relatório de verificação, este último deve solicitar ao operador de instalação ou de aeronave que explique as principais causas dessas não conformidades ou inexatidões, a fim de determinar o respetivo impacto nos dados comunicados.
 
-O verificador deve determinar se as inexatidões não corrigidas, individualmente ou em conjunto com outras, produzem um efeito material nas emissões totais, nos dados relativos às toneladas-quilómetro ou nos dados pertinentes para efeitos da atribuição de licenças de emissão a título gratuito que foram comunicados. Ao determinar a materialidade das inexatidões, o verificador toma em consideração a sua dimensão e natureza, bem como as circunstâncias específicas da sua ocorrência.
+O verificador deve determinar se as inexatidões não corrigidas, individualmente ou em conjunto com outras, produzem um efeito material nas emissões totais ou nos dados pertinentes para efeitos da atribuição de licenças de emissão a título gratuito que foram comunicados. Ao determinar a materialidade das inexatidões, o verificador toma em consideração a sua dimensão e natureza, bem como as circunstâncias específicas da sua ocorrência.
 
 O verificador deve determinar se as não conformidades não corrigidas, individualmente ou em conjunto com outras, têm impacto nos dados comunicados e se tal conduz a inexatidões materiais.
 

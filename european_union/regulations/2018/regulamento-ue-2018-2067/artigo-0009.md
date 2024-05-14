@@ -12,7 +12,7 @@ c) O nível de materialidade exigido;
 
 d) A complexidade e a exaustividade das atividades de fluxo de dados e do sistema de controlo do operador de instalação ou de aeronave;
 
-e) A localização das informações e dos dados relativos às emissões de gases com efeito de estufa ou às toneladas-quilómetro ou dos dados pertinentes para efeito da atribuição de licenças de emissão a título gratuito.
+e) A localização das informações e dos dados relativos às emissões de gases com efeito de estufa ou dos dados pertinentes para efeitos da atribuição de licenças de emissão a título gratuito.
 
 2.
 

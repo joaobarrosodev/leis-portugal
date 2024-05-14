@@ -8,7 +8,7 @@ a) Um programa de verificação que descreva a natureza e o âmbito das atividad
 
 b) Um plano de testes que estabeleça o âmbito e os métodos dos testes de que serão objeto as atividades de controlo, bem como os procedimentos para essas atividades;
 
-c) Um plano de amostragem de dados que defina o âmbito e os métodos de amostragem de dados referentes aos pontos de medição subjacentes às emissões agregadas indicadas no relatório sobre as emissões do operador de instalação ou de aeronave, aos dados agregados relativos às toneladas-quilómetro indicadas no respetivo relatório do operador de aeronave, ou aos dados agregados pertinentes para efeitos da atribuição de licenças de emissão a título gratuito indicados no relatório de dados de referência, no relatório de dados de novo operador ou no relatório anual sobre o nível de atividade do operador.
+c) Um plano de amostragem de dados que defina o âmbito e os métodos de amostragem de dados referentes aos pontos de medição subjacentes às emissões agregadas indicadas no relatório sobre as emissões do operador de instalação ou de aeronave ou aos dados agregados pertinentes para efeitos da atribuição de licenças de emissão a título gratuito indicados no relatório de dados de referência, no relatório de dados de novo operador ou no relatório anual sobre o nível de atividade do operador.
 
 2. O verificador deve estabelecer o plano de testes referido no n.º 1, alínea b), de forma que lhe permita determinar em que medida as atividades de controlo pertinentes podem servir de base para determinar a conformidade com os requisitos mencionados no artigo 7.º, n.º 4, alíneas b), c) e d), ou no segundo parágrafo do mesmo número.
 

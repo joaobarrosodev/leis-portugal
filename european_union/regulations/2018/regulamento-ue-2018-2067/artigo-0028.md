@@ -10,4 +10,4 @@ c) Se o plano de monitorização ou o plano metodológico de monitorização, co
 
 d) Se o operador de instalação ou de aeronave não tiver disponibilizado informações suficientes para permitir que o verificador realize a verificação;
 
-e) Se o Regulamento Delegado (UE) [**►M1**](http://publications.europa.eu/resource/celex/32020R2084) 2019/331**◄** ou o Estado-Membro exigirem a aprovação do plano metodológico de monitorização pela autoridade competente antes da apresentação do relatório de dados de referência e esse plano não tiver sido aprovado antes do início da verificação.
+e) Se o plano metodológico de monitorização não tiver sido aprovado pela autoridade competente.
