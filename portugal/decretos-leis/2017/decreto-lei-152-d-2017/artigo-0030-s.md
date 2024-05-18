@@ -1,6 +1,6 @@
 ###### Artigo 30.º-S — Obrigações
 
-1 - Sem prejuízo do cumprimento do disposto no artigo 12.º, a EG do SDR deve:
+1 - Sem prejuízo do cumprimento do disposto no artigo 12.º, as entidades gestoras do SDR devem:
 
 a) Assegurar a gestão do SDR minimizando a ocorrência de riscos para a saúde humana e para o ambiente;
 
@@ -28,7 +28,7 @@ l) Prestar a informação necessária aos intervenientes no SDR, designadamente 
 
 m) Reportar informação à APA, I. P., à DGAE e à ERSAR, nos termos e prazos definidos, e prestar atempadamente os esclarecimentos que lhe são solicitados.
 
-2 - No âmbito da responsabilidade financeira inerente à gestão do SDR, a EG do SDR deve ainda:
+2 - No âmbito da responsabilidade financeira inerente à gestão do SDR, as entidades gestoras do SDR devem ainda:
 
 a) Suportar os custos necessários à implementação e gestão do SDR, designadamente, os relacionados com a recolha, o transporte, incluindo por logística inversa, bem como, o tratamento dos resíduos de embalagens, incluindo o financiamento dos equipamentos de recolha, dos centros de consolidação e dos centros de contagem e triagem;
 
@@ -41,5 +41,7 @@ d) Pagar o valor de manuseamento e os valores de depósito aos responsáveis dos
 e) Assegurar o reembolso dos valores de depósito aos responsáveis dos estabelecimentos HORECA, nos termos e prazos definidos;
 
 f) Assegurar o pagamento de contribuições financeiras aos sistemas municipais responsáveis pela limpeza urbana, nos termos previstos no artigo 30.º-M.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 34/2024 - Diário da República n.º 96/2024, Série I de 2024-05-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2024-865172007), em vigor a partir de 2024-05-18
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

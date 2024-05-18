@@ -32,17 +32,17 @@
 
 [Artigo 10.º — Sistema integrado de gestão de fluxos específicos de resíduos](artigo-0010.md)
 
-[Artigo 11.º — Entidade gestora](artigo-0011.md)
+[Artigo 11.º — Entidades gestoras](artigo-0011.md)
 
-[Artigo 12.º — Obrigações da entidade gestora](artigo-0012.md)
+[Artigo 12.º — Obrigações das entidades gestoras](artigo-0012.md)
 
 [Artigo 13.º — Rede de receção, recolha seletiva e tratamento de resíduos das entidades gestoras de fluxos específicos de resíduos](artigo-0013.md)
 
-[Artigo 14.º — Financiamento da entidade gestora](artigo-0014.md)
+[Artigo 14.º — Financiamento das entidades gestoras](artigo-0014.md)
 
 [Artigo 15.º — Modelo de determinação dos valores de prestações financeiras](artigo-0015.md)
 
-[Artigo 16.º — Licenciamento da entidade gestora](artigo-0016.md)
+[Artigo 16.º — Licenciamento das entidades gestoras](artigo-0016.md)
 
 [Artigo 17.º — Articulação entre entidades gestoras](artigo-0017.md)
 
@@ -126,11 +126,11 @@
 
 [Artigo 30.º-N — Articulação com as entidades gestoras do SIGRE](artigo-0030-n.md)
 
-[Artigo 30.º-O — Financiamento da entidade gestora do sistema de depósito e reembolso](artigo-0030-o.md)
+[Artigo 30.º-O — Financiamento das entidades gestoras do sistema de depósito e reembolso](artigo-0030-o.md)
 
 [Artigo 30.º-P — Financiamento dos pontos de recolha](artigo-0030-p.md)
 
-[Artigo 30.º-Q — Entidade gestora do sistema de depósito e reembolso](artigo-0030-q.md)
+[Artigo 30.º-Q — Entidades gestoras do sistema de depósito e reembolso](artigo-0030-q.md)
 
 [Artigo 30.º-R — Licenciamento](artigo-0030-r.md)
 

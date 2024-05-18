@@ -1,10 +1,10 @@
-###### Artigo 14.º — Financiamento da entidade gestora
+###### Artigo 14.º — Financiamento das entidades gestoras
 
-1 - A entidade gestora é financiada, nomeadamente, através de uma prestação financeira a suportar pelos produtores do produto, pelos embaladores ou pelos fornecedores de embalagens de serviço.
+1 - As entidades gestoras são financiadas, nomeadamente, através de uma prestação financeira a suportar pelos produtores do produto, pelos embaladores ou pelos fornecedores de embalagens de serviço.
 
 2 - Os valores de prestações financeiras são estabelecidos em função da quantidade de produtos, ou de embalagens no caso do fluxo específico de embalagens e resíduos de embalagens, colocados anualmente no mercado nacional, características dos produtos ou das embalagens e materiais presentes nos resíduos, sendo os valores obtidos por via de aplicação do modelo a que se refere o artigo seguinte.
 
-3 - A entidade gestora pode prever condições específicas a acordar com os produtores, embaladores e fornecedores de embalagens de serviço, face à dimensão da atividade e nas situações pontuais de colocação de produtos no mercado, nos termos a definir na respetiva licença.
+3 - As entidades gestoras podem prever condições específicas a acordar com os produtores, embaladores e fornecedores de embalagens de serviço, face à dimensão da atividade e nas situações pontuais de colocação de produtos no mercado, nos termos a definir na respetiva licença.
 
 4 - As condições referidas no número anterior não devem onerar o produtor, o embalador ou o fornecedor de embalagens de serviço face ao valor que seria devido se a prestação financeira fosse calculada nos termos do n.º 2.
 
@@ -21,6 +21,8 @@
 10 - No caso específico do fluxo de pilhas portáteis, os produtores e os distribuidores não devem discriminar na fatura o valor correspondente à prestação financeira fixada a favor da entidade gestora, ao longo da cadeia entre operadores económicos e nas transações com o consumidor final.
 
 11 - Os produtores de óleos podem ser dispensados do pagamento da prestação financeira, através de despacho dos membros do Governo responsáveis pelas áreas da economia e do ambiente, quando esses óleos sejam totalmente consumidos nos processos a que se destinam.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 34/2024 - Diário da República n.º 96/2024, Série I de 2024-05-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2024-865172007), em vigor a partir de 2024-05-18
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27
 

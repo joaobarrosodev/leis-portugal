@@ -4,8 +4,10 @@
 
 2 - Nas situações de pagamento após o consumo não deve ser cobrado ao consumidor final o valor de depósito pelas embalagens de bebidas adquiridas, exceto se o rótulo ou a embalagem estiverem danificados, impedindo a identificação das marcas a que se refere o n.º 1 do artigo 30.º-U, ou se a embalagem ficar na posse do consumidor.
 
-3 - Nas situações em que o estabelecimento do setor HORECA fique na posse da embalagem, não é possível solicitar o pagamento do montante correspondente ao valor de depósito à EG do SDR.
+3 - Nas situações em que o estabelecimento do setor HORECA fique na posse da embalagem, não é possível solicitar o pagamento do montante correspondente ao valor de depósito às entidades gestoras do SDR.
 
 4 - Nos casos em que o pagamento é efetuado previamente ao consumo, deve ser cobrado ao consumidor final o valor de depósito pelas embalagens de bebidas adquiridas, o qual apenas é devolvido mediante a entrega da embalagem nas devidas condições e a apresentação do respetivo comprovativo de compra, quando solicitado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 34/2024 - Diário da República n.º 96/2024, Série I de 2024-05-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2024-865172007), em vigor a partir de 2024-05-18
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

@@ -1,6 +1,6 @@
 ###### Artigo 30.º-P — Financiamento dos pontos de recolha
 
-1 - A EG do SDR deve pagar aos responsáveis dos pontos de recolha um valor de manuseamento por cada embalagem retornada, cujo montante difere em função do tipo de recolha ser manual, automatizada sem compactação ou automatizada com compactação, devendo a verba refletir o custo otimizado do serviço prestado por estes, designadamente os custos relacionados com:
+1 - As entidades gestoras do SDR devem pagar aos responsáveis dos pontos de recolha um valor de manuseamento por cada embalagem retornada, cujo montante difere em função do tipo de recolha ser manual, automatizada sem compactação ou automatizada com compactação, devendo a verba refletir o custo otimizado do serviço prestado por estes, designadamente os custos relacionados com:
 
 a) O investimento necessário à aquisição dos equipamentos de recolha automática;
 
@@ -14,12 +14,14 @@ e) Os recursos humanos necessários.
 
 2 - O modelo de determinação do valor de manuseamento constitui uma componente do modelo de determinação dos valores de prestação financeira sujeito a aprovação pela DGAE, nos termos previstos no n.º 3 e seguintes do artigo anterior.
 
-3 - O modelo de determinação do valor de manuseamento pode ser revisto mediante proposta da EG do SDR, nos termos a prever na licença, sem prejuízo de a DGAE poder determinar a revisão do modelo caso a evolução das circunstâncias o exija.
+3 - O modelo de determinação do valor de manuseamento pode ser revisto mediante proposta das entidades gestoras do SDR, nos termos a prever na licença, sem prejuízo de a DGAE poder determinar a revisão do modelo caso a evolução das circunstâncias o exija.
 
-4 - As propostas de definição e revisão do modelo de valor de manuseamento, a apresentar pela EG do SDR à DGAE, devem ser acompanhadas de um estudo por entidade independente que avalie os custos associados à prestação do serviço pelos pontos de recolha.
+4 - As propostas de definição e revisão do modelo de valor de manuseamento, a apresentar pelas entidades gestoras do SDR à DGAE, devem ser acompanhadas de um estudo por entidade independente que avalie os custos associados à prestação do serviço pelos pontos de recolha.
 
-5 - Os valores de manuseamento resultantes do modelo aprovado são objeto de atualização anual tendo por base os fatores de atualização definidos no modelo, nos termos a prever na licença.
+5 - Os valores de manuseamento resultantes do modelo aprovado são objeto de atualização anual tendo por base os fatores de atualização definidos no modelo, nos termos a prever nas licenças.
 
-6 - O prazo de pagamento do valor de manuseamento pela EG do SDR aos responsáveis dos pontos de recolha não pode ser superior a 30 dias, a contar da data de recolha das embalagens.
+6 - O prazo de pagamento do valor de manuseamento pelas entidades gestoras do SDR aos responsáveis dos pontos de recolha não pode ser superior a 30 dias a contar da data de recolha das embalagens.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 34/2024 - Diário da República n.º 96/2024, Série I de 2024-05-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2024-865172007), em vigor a partir de 2024-05-18
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

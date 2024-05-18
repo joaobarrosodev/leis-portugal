@@ -6,7 +6,7 @@
 
 3 - A fim de facilitar a recolha, a reutilização e valorização, incluindo a reciclagem, as embalagens podem indicar a natureza do ou dos materiais de embalagem utilizados, para efeitos de identificação e classificação pela respetiva indústria, de acordo com o sistema de identificação estabelecido na Decisão n.º 97/129/CE, da Comissão, de 28 de janeiro, cujo regime consta do anexo IX ao presente decreto-lei, que dele faz parte integrante.
 
-4 - As embalagens geridas no âmbito do SDR a que se refere o artigo 23.º-C devem ser marcadas com o símbolo proposto pela EG do SDR e aprovado pela APA, I. P., e pela DGAE, nos termos do disposto no artigo 30.º-U.
+4 - As embalagens geridas no âmbito do SDR a que se refere o artigo 23.º-C devem ser marcadas com os símbolos propostos pelas entidades gestoras do SDR e aprovados pela APA, I. P., e pela DGAE, nos termos do disposto no artigo 30.º-U.
 
 5 - A fim de promover a correta separação de resíduos e aumentar os níveis e a qualidade da reciclagem, os embaladores cujas embalagens são geridas no âmbito do Sistema de Gestão Integrado de Embalagens e de Resíduos de Embalagens (SIGRE) devem adotar uma das seguintes medidas:
 
@@ -23,5 +23,7 @@ b) A disponibilização por qualquer meio adequado da informação sobre o desti
 9 - A marcação referida no número anterior deve atestar, através de marca ou sinal distintivo do proprietário da embalagem, a sua inclusão no sistema de reutilização.
 
 > Nota: [Artigo 20.º, Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010) O disposto no n.º 6 do artigo 19.º, no n.º 2 do artigo 22.º e na alínea a) do n.º 5 do artigo 28.º do Decreto-Lei n.º 152-D/2017, de 11 de dezembro, com a redação dada pelo Decreto-Lei n.º 24/2024, de 26 de março, produz efeitos a partir de 1 de janeiro de 2025.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 34/2024 - Diário da República n.º 96/2024, Série I de 2024-05-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2024-865172007), em vigor a partir de 2024-05-18
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

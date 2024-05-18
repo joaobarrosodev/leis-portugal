@@ -1,6 +1,6 @@
 ###### Artigo 30.º-Y — Indicadores de acompanhamento e monitorização
 
-O funcionamento e o desempenho da EG do SDR são monitorizados pela APA, I. P., pela DGAE, pela ERSAR e pela Direção-Geral do Consumidor atendendo aos seguintes indicadores:
+O funcionamento e o desempenho das entidades gestoras do SDR são monitorizados pela APA, I. P., pela DGAE, pela ERSAR e pela Direção-Geral do Consumidor atendendo aos seguintes indicadores:
 
 a) Cumprimento das metas de recolha e reciclagem;
 
@@ -22,6 +22,8 @@ i) Níveis de fraude e eficácia das medidas de prevenção de fraude;
 
 j) Reclamações recebidas e teor das mesmas;
 
-k) Articulação da EG do SDR com as entidades gestoras do SIGRE, com os municípios e com os sistemas municipais e multimunicipais de gestão de resíduos urbanos.
+k) Articulação das entidades gestoras do SDR com as entidades gestoras do SIGRE, com os municípios e com os sistemas municipais e multimunicipais de gestão de resíduos urbanos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 34/2024 - Diário da República n.º 96/2024, Série I de 2024-05-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2024-865172007), em vigor a partir de 2024-05-18
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

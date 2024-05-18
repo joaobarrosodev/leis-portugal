@@ -10,8 +10,10 @@ b) Estabelecimentos com área de exposição e venda contínua superior a 50 m2 
 
 3 - Os estabelecimentos a que se refere a alínea b) do n.º 1, que optem por se constituir como ponto de recolha automático estão obrigados a aceitar todas as embalagens de bebidas que integram o SDR, sem prejuízo de poderem optar por receber as embalagens que não comercializem no caso de se constituírem como pontos de recolha manuais.
 
-4 - Os estabelecimentos com área de exposição e venda contínua igual ou inferior a 50 m2 e os que, independentemente da área de exposição e venda contínua, tenham uma atividade de comércio de produtos alimentares que represente menos de 10 % do respetivo volume total de vendas, estão isentos da obrigação de recolha dos resíduos de embalagens, podendo optar por constituir-se como ponto de recolha mediante acordo com a EG do SDR.
+4 - Os estabelecimentos com área de exposição e venda contínua igual ou inferior a 50 m2 e os que, independentemente da área de exposição e venda contínua, tenham uma atividade de comércio de produtos alimentares que represente menos de 10 % do respetivo volume total de vendas, estão isentos da obrigação de recolha dos resíduos de embalagens, podendo optar por constituir-se como ponto de recolha mediante acordo com as entidades gestoras do SDR.
 
-5 - A opção pelo caráter automático ou manual da recolha cabe ao responsável pelo ponto de recolha, cabendo à EG do SDR definir as especificações técnicas a que devem obedecer os equipamentos de recolha automática de modo a assegurar a sua compatibilidade com o SDR.
+5 - A opção pelo caráter automático ou manual da recolha cabe ao responsável pelo ponto de recolha, cabendo às entidades gestoras do SDR definir as especificações técnicas a que devem obedecer os equipamentos de recolha automática de modo a assegurar a sua compatibilidade com o SDR.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 34/2024 - Diário da República n.º 96/2024, Série I de 2024-05-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2024-865172007), em vigor a partir de 2024-05-18
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27
