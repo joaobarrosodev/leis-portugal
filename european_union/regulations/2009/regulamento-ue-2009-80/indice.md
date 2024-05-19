@@ -44,7 +44,7 @@
 
 ### AUDITORIA
 
-[Artigo 12.º — Auditor e relatório do auditor](artigo-0012.md)
+[Artigo 12.º](artigo-0012.md)
 
 ## SECÇÃO 6
 
@@ -68,18 +68,14 @@
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
 
+## ANEXO I
+
+[REGRAS APLICÁVEIS AOS ECRÃS PRINCIPAIS](anexo-i/regras-aplicaveis-aos-ecras-principais.md)
+
+## ANEXO II
+
+[QUADRO DE CORRESPONDÊNCIA](anexo-ii/quadro-de-correspondencia.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/b22ab8f2-e226-4185-b7fb-bf55c6fe8a8f.0019.02/DOC_1#ntc1-L_2009035PT.01004701-E0001) [JO C 224 de 30.8.2008, p. 57](http://publications.europa.eu/resource/oj/JOC_2008_224_R_TOC).
-
-> [(^2^)](http://publications.europa.eu/resource/cellar/b22ab8f2-e226-4185-b7fb-bf55c6fe8a8f.0019.02/DOC_1#ntc2-L_2009035PT.01004701-E0002) [JO C 233 de 11.9.2008, p. 1](http://publications.europa.eu/resource/oj/JOC_2008_233_R_TOC).
-
-> [(^3^)](http://publications.europa.eu/resource/cellar/b22ab8f2-e226-4185-b7fb-bf55c6fe8a8f.0019.02/DOC_1#ntc3-L_2009035PT.01004701-E0003) Parecer do Parlamento Europeu de 4 de Setembro de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 16 de Dezembro de 2008.
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/b22ab8f2-e226-4185-b7fb-bf55c6fe8a8f.0019.02/DOC_1#ntc4-L_2009035PT.01004701-E0004) [JO L 220 de 29.7.1989, p. 1](http://publications.europa.eu/resource/oj/JOL_1989_220_R_TOC).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/b22ab8f2-e226-4185-b7fb-bf55c6fe8a8f.0019.02/DOC_1#ntc5-L_2009035PT.01004701-E0005) [JO L 293 de 31.10.2008, p. 3](http://publications.europa.eu/resource/oj/JOL_2008_293_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/b22ab8f2-e226-4185-b7fb-bf55c6fe8a8f.0019.02/DOC_1#ntc6-L_2009035PT.01004701-E0006) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/b22ab8f2-e226-4185-b7fb-bf55c6fe8a8f.0019.02/DOC_1#ntc7-L_2009035PT.01004701-E0007) [JO L 344 de 27.12.2005, p. 15](http://publications.europa.eu/resource/oj/JOL_2005_344_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/6858cb62-178a-11ef-a251-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 344 de 27.12.2005, p. 15.

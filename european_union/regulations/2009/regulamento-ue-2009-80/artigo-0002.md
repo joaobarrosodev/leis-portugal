@@ -4,11 +4,11 @@ Para efeitos do disposto no presente regulamento, entende-se por:
 
 1. «Produto de transporte», o transporte de um passageiro entre dois aeroportos ou duas estações de caminhos-de-ferro;
 
-2. «Serviço aéreo regular», uma série de voos, todos eles com as seguintes características: a) Em cada voo, existem lugares e/ou capacidade para transporte de carga e/ou de correio disponíveis para compra individual pelo público (quer directamente à transportadora aérea, quer aos seus agentes autorizados); b) Funciona de modo a assegurar o tráfego entre os mesmos dois ou mais aeroportos: — de acordo com um horário publicado, ou — com voos tão regulares ou frequentes que constituam uma série reconhecidamente sistemática;
+2. «Serviço aéreo regular», uma série de voos, todos eles com as seguintes características:
 
 a) Em cada voo, existem lugares e/ou capacidade para transporte de carga e/ou de correio disponíveis para compra individual pelo público (quer directamente à transportadora aérea, quer aos seus agentes autorizados);
 
-b) Funciona de modo a assegurar o tráfego entre os mesmos dois ou mais aeroportos: — de acordo com um horário publicado, ou — com voos tão regulares ou frequentes que constituam uma série reconhecidamente sistemática;
+b) Funciona de modo a assegurar o tráfego entre os mesmos dois ou mais aeroportos:
 
 — de acordo com um horário publicado, ou
 
@@ -26,7 +26,7 @@ b) Funciona de modo a assegurar o tráfego entre os mesmos dois ou mais aeroport
 
 8. «Participação no capital com direitos ou representação no conselho de administração, no conselho fiscal ou em qualquer outro órgão dirigente de um vendedor de sistemas», um investimento que tem associados direitos ou representação no conselho de administração, no conselho fiscal ou em qualquer outro órgão dirigente de um vendedor de sistemas, e que confere a possibilidade de exercer, individual ou conjuntamente, uma influência decisiva sobre as actividades do vendedor de sistemas;
 
-9. «Controlo», uma relação constituída por direitos, contratos ou quaisquer outros meios que, de forma individual ou combinada, e tendo em conta as circunstâncias de facto ou de direito envolvidas, confere a possibilidade de exercer uma influência decisiva sobre uma empresa, em especial mediante: a) A propriedade ou o direito de utilizar a totalidade ou parte dos activos da empresa; b) Direitos ou contratos que conferem uma influência decisiva na composição, votação ou decisões dos órgãos da empresa;
+9. «Controlo», uma relação constituída por direitos, contratos ou quaisquer outros meios que, de forma individual ou combinada, e tendo em conta as circunstâncias de facto ou de direito envolvidas, confere a possibilidade de exercer uma influência decisiva sobre uma empresa, em especial mediante:
 
 a) A propriedade ou o direito de utilizar a totalidade ou parte dos activos da empresa;
 

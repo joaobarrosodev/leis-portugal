@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-02-04 | Regulamento (CE) n. o 80/2009 do Parlamento Europeu e do Conselho, de 14 de Janeiro de 2009 |
+| 2024-05-19 | REGULAMENTO (UE) 2024/1230 |
