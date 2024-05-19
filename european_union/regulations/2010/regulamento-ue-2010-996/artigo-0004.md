@@ -8,9 +8,9 @@
 
 4. As actividades confiadas à autoridade responsável pelas investigações de segurança podem também incluir a recolha e a análise de informações relacionadas com a segurança da aviação, nomeadamente para efeitos de prevenção de acidentes, na medida em que essas actividades não comprometam a sua independência nem impliquem responsabilidades em matéria regulamentar, administrativa ou de normalização.
 
-5. A fim de informar o público acerca do nível geral de segurança da aviação, é publicado anualmente um relatório sobre a segurança a nível nacional. Nessa análise, não devem ser reveladas as fontes de informação de carácter confidencial.
+6.
 
-6. A autoridade responsável pelas investigações de segurança deve ser dotada pelo seu Estado-Membro dos meios necessários para exercer as suas atribuições de forma independente e deverá dispor de recursos suficientes para o efeito. Em particular:
+A autoridade responsável pelas investigações de segurança deve ser dotada pelo seu Estado-Membro dos meios necessários para exercer as suas atribuições de forma independente e deverá dispor de recursos suficientes para o efeito. Em particular:
 
 a) O seu chefe e/ou, tratando-se de uma autoridade multimodal, o chefe do ramo da aviação deve possuir experiência e competências no domínio da segurança da aviação civil que lhe permitam desempenhar as suas funções em conformidade com o presente regulamento e com a legislação nacional;
 

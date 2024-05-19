@@ -58,14 +58,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/35a5e597-8797-4feb-8262-f689ad1c4e32.0016.03/DOC_1#src.E0001)) Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, de 4 de julho de 2018, relativo a regras comuns no domínio da aviação civil, que cria a Agência da União Europeia para a Segurança da Aviação, altera os Regulamentos (CE) n.º 2111/2005, (CE) n.º 1008/2008, (UE) n.º 996/2010, (UE) n.º 376/2014 e Diretivas 2014/30/UE, e 2014/53/UE do Parlamento Europeu e do Conselho, e que revoga os Regulamentos (CE) n.º 552/2004 e (CE) n.º 216/2008 do Parlamento Europeu e do Conselho e o Regulamento do Conselho (CEE) n.º 3922/91 (JO L 212 de 22.8.2018, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/8ab3f8e0-2806-11ef-a195-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, de 4 de julho de 2018, relativo a regras comuns no domínio da aviação civil, que cria a Agência da União Europeia para a Segurança da Aviação, altera os Regulamentos (CE) n.º 2111/2005, (CE) n.º 1008/2008, (UE) n.º 996/2010, (UE) n.º 376/2014 e Diretivas 2014/30/UE, e 2014/53/UE do Parlamento Europeu e do Conselho, e que revoga os Regulamentos (CE) n.º 552/2004 e (CE) n.º 216/2008 do Parlamento Europeu e do Conselho e o Regulamento do Conselho (CEE) n.º 3922/91 (JO L 212 de 22.8.2018, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/35a5e597-8797-4feb-8262-f689ad1c4e32.0016.03/DOC_1#src.E0002)) JO L 294 de 13.11.2007, p. 3.
+> ([^2^](http://publications.europa.eu/resource/cellar/8ab3f8e0-2806-11ef-a195-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 294 de 13.11.2007, p. 3.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/35a5e597-8797-4feb-8262-f689ad1c4e32.0016.03/DOC_1#src.E0003)) JO L 138 de 30.4.2004, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/8ab3f8e0-2806-11ef-a195-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 138 de 30.4.2004, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/35a5e597-8797-4feb-8262-f689ad1c4e32.0016.03/DOC_1#src.E0004)) JO L 145 de 31.5.2001, p. 43.
+> ([^4^](http://publications.europa.eu/resource/cellar/8ab3f8e0-2806-11ef-a195-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 145 de 31.5.2001, p. 43.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/35a5e597-8797-4feb-8262-f689ad1c4e32.0016.03/DOC_1#src.E0005)) JO L 281 de 23.11.1995, p. 31.
+> ([^5^](http://publications.europa.eu/resource/cellar/8ab3f8e0-2806-11ef-a195-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 281 de 23.11.1995, p. 31.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/35a5e597-8797-4feb-8262-f689ad1c4e32.0016.03/DOC_1#src.E0006)) JO L 8 de 12.1.2001, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/8ab3f8e0-2806-11ef-a195-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 8 de 12.1.2001, p. 1.

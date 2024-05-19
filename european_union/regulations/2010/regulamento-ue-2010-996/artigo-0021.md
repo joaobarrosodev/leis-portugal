@@ -6,7 +6,9 @@
 
 3. Em caso de ocorrência de um acidente, o Estado-Membro responsável pela investigação, o Estado-Membro de registo da companhia aérea cuja aeronave sofreu o acidente, ou o Estado-Membro que tenha a bordo da aeronave acidentada um número importante de nacionais, devem prever a designação de uma pessoa de referência incumbida de ser o ponto de contacto e de informação das vítimas e dos seus familiares.
 
-4. Os Estados-Membros ou os países terceiros que, em virtude dos ferimentos graves ou mortais sofridos por nacionais seus, tenham um interesse especial num acidente ocorrido nos territórios dos Estados-Membros aos quais se aplicam os Tratados são autorizados a nomear um perito com direito a:
+4.
+
+Os Estados-Membros ou os países terceiros que, em virtude dos ferimentos graves ou mortais sofridos por nacionais seus, tenham um interesse especial num acidente ocorrido nos territórios dos Estados-Membros aos quais se aplicam os Tratados são autorizados a nomear um perito com direito a:
 
 a) Visitar o local do acidente;
 
@@ -16,4 +18,4 @@ c) Receber uma cópia do relatório final.
 
 5. Os peritos nomeados nos termos do n.º 4 podem participar, nos termos da legislação aplicável, na identificação das vítimas e nas reuniões com os sobreviventes do seu Estado.
 
-6. Em conformidade com o n.º 1 do artigo 2.º do Regulamento (CE) n.º 785/2004 do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativo aos requisitos de seguro para transportadoras aéreas e operadores de aeronaves ([^3^](http://publications.europa.eu/resource/cellar/35a5e597-8797-4feb-8262-f689ad1c4e32.0016.03/DOC_1#E0003)), as companhias aéreas dos países terceiros também devem cumprir as obrigações em matéria de seguro estabelecidas nesse regulamento.
+6. Em conformidade com o n.º 1 do artigo 2.º do Regulamento (CE) n.º 785/2004 do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativo aos requisitos de seguro para transportadoras aéreas e operadores de aeronaves ([^3^](http://publications.europa.eu/resource/cellar/8ab3f8e0-2806-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0003)), as companhias aéreas dos países terceiros também devem cumprir as obrigações em matéria de seguro estabelecidas nesse regulamento.

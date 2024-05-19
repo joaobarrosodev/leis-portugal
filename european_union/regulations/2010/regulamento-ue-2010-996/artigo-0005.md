@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Investigação obrigatória
 
-1. Todos os acidentes ou incidentes graves que envolvam aeronaves a que se aplica o Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/35a5e597-8797-4feb-8262-f689ad1c4e32.0016.03/DOC_1#E0001)) são objeto de uma investigação de segurança no Estado-Membro em que ocorreu o acidente ou incidente grave.
+1. Todos os acidentes ou incidentes graves que envolvam aeronaves a que se aplica o Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/8ab3f8e0-2806-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0001)) são objeto de uma investigação de segurança no Estado-Membro em que ocorreu o acidente ou incidente grave.
 
 2. Caso uma aeronave a que se aplica o Regulamento (UE) 2018/1139, registada num Estado-Membro, esteja envolvida num acidente ou incidente grave e não seja possível determinar de forma conclusiva que o local da ocorrência se situa no território de um certo Estado, a autoridade responsável pelas investigações de segurança do Estado-Membro de registo realiza uma investigação de segurança.
 
