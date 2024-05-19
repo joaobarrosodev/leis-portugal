@@ -1,16 +1,16 @@
-### III. CERTIFICADO DE HOMOLOGAÇÃO PARA TACÓGRAFOS DIGITAIS
+#### III. CERTIFICADO DE HOMOLOGAÇÃO PARA TACÓGRAFOS DIGITAIS
 
 O Estado-Membro que tenha procedido a uma homologação concede ao requerente um certificado de homologação conforme ao modelo a seguir indicado. Para informar os outros Estados-Membros das homologações concedidas ou eventualmente revogadas, cada Estado-Membro utilizará cópias desse certificado.
 
 Nome da autoridade competente …
 
-Comunicação referente a ([^15^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#E0016)):
+Comunicação referente a ([^15^](http://publications.europa.eu/resource/cellar/fb0f22d4-2807-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0016)):
 
 □ homologação de: □ revogação da homologação de
 
 □ modelo de aparelho de controlo
 
-□ componente de aparelho de controlo ([^16^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#E0017))
+□ componente de aparelho de controlo ([^16^](http://publications.europa.eu/resource/cellar/fb0f22d4-2807-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0017))
 
 □ cartão de condutor
 

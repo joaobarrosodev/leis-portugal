@@ -1,4 +1,4 @@
-### I. MARCA DE HOMOLOGAÇÃO
+#### I. MARCA DE HOMOLOGAÇÃO
 
 1. A marca de homologação é composta:
 
@@ -64,4 +64,4 @@ b) pelo número de homologação correspondente ao número do certificado de hom
 
 2. A marca de homologação é aposta na chapa sinalética de cada aparelho, em cada folha de registo e em cada cartão tacográfico. Deve ser indelével e conservar-se sempre bem legível.
 
-3. As dimensões da marca de homologação a seguir desenhada ([^13^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#E0014)) são expressas em milímetros, constituindo dimensões mínimas. A relação de proporcionalidade entre essas dimensões deve ser respeitada.
+3. As dimensões da marca de homologação a seguir desenhada ([^13^](http://publications.europa.eu/resource/cellar/fb0f22d4-2807-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0014)) são expressas em milímetros, constituindo dimensões mínimas. A relação de proporcionalidade entre essas dimensões deve ser respeitada.
