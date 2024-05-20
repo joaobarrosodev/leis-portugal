@@ -52,4 +52,12 @@
 
 [Artigo 25.º — Destinatários](artigo-0025.md)
 
-[ANEXO — LISTA DOS SERVIÇOS DE ASSISTÊNCIA EM ESCALA](anexo/anexo.md)
+## ANEXO
+
+[LISTA DOS SERVIÇOS DE ASSISTÊNCIA EM ESCALA](anexo/lista-dos-servicos-de-assistencia-em-escala.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/591bbb12-3e06-11ef-ab8f-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão (JO L 184 de 17.7.1999, p. 23; rectificação: JO L 269 de 19.10.1999, p. 45).
+
+> ([^*1^](http://publications.europa.eu/resource/cellar/591bbb12-3e06-11ef-ab8f-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Desde que esses serviços não sejam assegurados pelo serviço de circulação aérea.

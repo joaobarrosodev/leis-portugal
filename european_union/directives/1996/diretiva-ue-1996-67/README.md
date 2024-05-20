@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1996-10-25 | Directiva 96/67/CE do Conselho de 15 de Outubro de 1996 |
 | 2003-11-20 | leis-portugal (ato por identificar) |
+| 2024-05-20 | REGULAMENTO (CE) N. o 1882/2003 e mais 1 ato |
