@@ -1,5 +1,3 @@
-###### Artigo 5.º — Tratamento e proteção dos dados
+###### Artigo 5.º — Pseudónimos nas transações eletrónicas
 
-1. O tratamento dos dados pessoais é realizado nos termos da Diretiva 95/46/CE.
-
-2. Sem prejuízo dos efeitos legais conferidos aos pseudónimos nos termos das legislações nacionais, não é proibido utilizar pseudónimos em transações eletrónicas.
+Sem prejuízo das regras específicas do direito da União ou nacional que exijam que os utentes se identifiquem ou dos efeitos legais conferidos aos pseudónimos nos termos das legislações nacionais, não é proibido utilizar pseudónimos escolhidos pelo utente.

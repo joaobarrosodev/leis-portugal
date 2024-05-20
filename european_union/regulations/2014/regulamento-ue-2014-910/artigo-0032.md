@@ -1,6 +1,8 @@
 ###### Artigo 32.º — Requisitos aplicáveis à validade das assinaturas eletrónicas qualificadas
 
-1. O processo de validação de uma assinatura eletrónica qualificada confirma a validade desta na condição de:
+1.
+
+O processo de validação de uma assinatura eletrónica qualificada confirma a validade desta na condição de:
 
 a) No momento da assinatura, o certificado que lhe serve de suporte ser um certificado qualificado de assinatura eletrónica conforme com o disposto no anexo I;
 
@@ -18,6 +20,8 @@ g) A integridade dos dados assinados não ter sido afetada;
 
 h) Os requisitos previstos no artigo 26.º se encontrarem preenchidos no momento da assinatura;
 
+A validação de assinaturas eletrónicas qualificadas que cumpre as normas, especificações e procedimentos referidos no n.º 3 beneficia da presunção de conformidade com os requisitos estabelecidos no primeiro parágrafo do presente número.
+
 2. O sistema utilizado para validar a assinatura eletrónica qualificada fornece ao utilizador o resultado correto do processo de validação e permite-lhe detetar eventuais problemas de segurança.
 
-3. A Comissão pode, por meio de atos de execução, estabelecer os números de referência das normas para a validação de assinaturas eletrónicas qualificadas. A validação de assinaturas eletrónicas qualificadas que seja conforme com as referidas normas beneficia da presunção de conformidade com os requisitos estabelecidos no n.º 1. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 48.º, n.º 2.
+3. Até 21 de maio de 2025, a Comissão estabelece, por meio de atos de execução, uma lista das normas de referência e, se necessário, estabelece especificações e procedimentos para a validação de assinaturas eletrónicas qualificadas. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 48.º, n.º 2.

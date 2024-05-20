@@ -4,4 +4,4 @@
 
 2. Com base nas informações recebidas, a Comissão elabora, publica e mantém atualizada uma lista dos dispositivos qualificados e certificados de criação de assinaturas eletrónicas.
 
-3. A Comissão pode, por meio de atos de execução, definir os formatos e os procedimentos aplicáveis para efeitos do disposto no n.º 1. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 48.º, n.º 2.
+3. Até 21 de maio de 2025, a Comissão estabelece, por meio de atos de execução, formatos e procedimentos aplicáveis para efeitos do disposto no n.º 1 do presente artigo. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 48.º, n.º 2.
