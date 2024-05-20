@@ -1,6 +1,8 @@
 ###### Artigo 3.º — Definições
 
-1. Para efeitos do presente regulamento, entende-se por:
+1.
+
+Para efeitos do presente regulamento, entende-se por:
 
 1) «Navio», uma embarcação de qualquer tipo que opera ou operou no meio marinho, incluindo submersíveis, estruturas flutuantes, plataformas flutuantes, plataformas autoelevadoras, unidades de armazenagem flutuantes (FSU) e unidades flutuantes de produção, armazenagem e transferência (FPSO), bem como uma embarcação desarmada ou sem meios de propulsão;
 
@@ -26,7 +28,7 @@ c) cuja entrega tem lugar trinta meses após a data de aplicação do presente r
 
 9) «Administração», uma entidade governamental designada por um Estado-Membro como responsável pelas funções relacionadas com os navios que arvoram a sua bandeira, ou com os navios que operam sob a autoridade desse Estado;
 
-10) «Organização reconhecida», uma organização reconhecida nos termos do Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/c74a5689-4a98-4e25-8b43-31075da85944.0016.02/DOC_1#E0001));
+10) «Organização reconhecida», uma organização reconhecida nos termos do Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/68196851-1776-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 11) «Autoridade competente», a autoridade ou autoridades governamentais designadas por um Estado-Membro ou país terceiro como responsáveis pelos estaleiros de reciclagem de navios, dentro de uma zona geográfica delimitada ou uma área de competência, para todas as operações realizadas no território sob jurisdição desse Estado;
 
@@ -70,7 +72,9 @@ d) todos os espaços adjacentes foram limpos, tornados inertes ou tratados em gr
 
 24) «Toneladas de deslocamento leve (LDT)», o peso, expresso em toneladas, de um navio sem carga, combustível, óleo lubrificante nos depósitos de armazenagem, água de lastro, água doce, água de alimentação das caldeiras, provisões de bordo, passageiros e tripulantes e respetivas bagagens e que corresponde à soma do peso do casco, estrutura, máquinas, equipamentos e instalações do navio.
 
-2. Para efeitos do artigo 7.º, n.º 2, alínea d), e dos artigos 13.º, 15.º e 16.º:
+2.
+
+[**►M2**](http://publications.europa.eu/resource/celex/32024R1157) Para efeitos do artigo 6.º, n.º 2, alínea a), do artigo 7.º, n.º 2, alínea d), e dos artigos 13.º, 15.º e 16.º:**◄**
 
 a) «Resíduos», «resíduos perigosos», «tratamento» e «gestão de resíduos» têm a mesma aceção que no artigo 3.º da Diretiva 2008/98/CE;
 
@@ -82,4 +86,4 @@ d) por «gestão ambientalmente correta» entende-se todos os passos viáveis a 
 
 3. Para efeitos do n.º 1, ponto 13, uma pessoa competente pode ser um trabalhador qualificado ou um funcionário administrativo capaz de reconhecer e avaliar os perigos e riscos profissionais e a exposição dos trabalhadores a matérias potencialmente perigosas ou a condições inseguras num estaleiro de reciclagem de navios e de determinar as medidas de proteção e as precauções necessárias para eliminar ou reduzir esses perigos, riscos ou essa exposição.
 
-Sem prejuízo da Diretiva 2005/36/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/c74a5689-4a98-4e25-8b43-31075da85944.0016.02/DOC_1#E0002)), a autoridade competente pode definir critérios adequados para a designação dessas pessoas e determinar as funções que lhes serão confiadas.
+Sem prejuízo da Diretiva 2005/36/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/68196851-1776-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0002)), a autoridade competente pode definir critérios adequados para a designação dessas pessoas e determinar as funções que lhes serão confiadas.

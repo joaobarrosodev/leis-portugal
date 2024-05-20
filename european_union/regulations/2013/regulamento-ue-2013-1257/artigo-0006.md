@@ -1,6 +1,8 @@
 ###### Artigo 6.º — Requisitos gerais aplicáveis aos armadores
 
-1. Ao preparar um navio para o enviar para reciclagem, os armadores devem:
+1.
+
+Ao preparar um navio para o enviar para reciclagem, os armadores devem:
 
 a) facultar ao operador do estaleiro de reciclagem de navios todas as informações relativas ao navio necessárias para a elaboração do plano de reciclagem do navio previsto no artigo 7.º;
 
@@ -10,9 +12,11 @@ i) o inventário de matérias perigosas, e
 
 ii) todas as informações relativas ao navio facultadas nos termos da alínea a).
 
-2. Os armadores devem assegurar que os navios destinados a ser reciclados:
+2.
 
-a) são reciclados exclusivamente em estaleiros de reciclagem de navios constantes da Lista Europeia;
+Os armadores devem assegurar que os navios destinados a ser reciclados:
+
+a) são reciclados exclusivamente em estaleiros de reciclagem de navios constantes da Lista Europeia e, no caso de navios que sejam considerados resíduos perigosos, localizados numa área sob a jurisdição de um Estado-Membro e exportados da União, apenas nos estaleiros incluídos na Lista Europeia situados em países enumerados no anexo VII da Convenção de Basileia;
 
 b) levam a cabo as suas operações, no período prévio à sua entrada no estaleiro de reciclagem de navios, de modo a minimizar as quantidades de resíduos da carga, de fuelóleo restante e de resíduos resultantes da operação que permaneçam a bordo;
 

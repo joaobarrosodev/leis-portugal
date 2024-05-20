@@ -2,7 +2,7 @@
 
 1. As pessoas singulares ou coletivas afetadas, ou que possam vir a ser afetadas por uma violação do artigo 13.º, em articulação com o artigo 15.º e o artigo 16.º, n.º 1, alínea b), do presente regulamento, ou que tenham um interesse suficiente no processo de decisão ambiental relativo a uma violação do artigo 13.º, em articulação com o artigo 15.º e o artigo 16.º, n.º 1, alínea b), do presente regulamento têm o direito de solicitar à Comissão que intervenha nos termos do presente regulamento relativamente a tal violação ou risco iminente da mesma.
 
-Considera-se que o interesse de qualquer organização não governamental que promova a proteção do ambiente e cumpra os requisitos estabelecidos no artigo 11.º do Regulamento (CE) n.º 1367/2006 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/c74a5689-4a98-4e25-8b43-31075da85944.0016.02/DOC_1#E0003)) é suficiente para efeitos do primeiro parágrafo.
+Considera-se que o interesse de qualquer organização não governamental que promova a proteção do ambiente e cumpra os requisitos estabelecidos no artigo 11.º do Regulamento (CE) n.º 1367/2006 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/68196851-1776-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0003)) é suficiente para efeitos do primeiro parágrafo.
 
 2. O pedido de intervenção é acompanhado das informações e dados relevantes em apoio desse pedido.
 
