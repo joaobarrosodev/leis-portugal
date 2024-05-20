@@ -31,17 +31,3 @@
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
 
 [Artigo 15.º — Destinatários](artigo-0015.md)
-
-## Notas
-
-> [(^1^)](http://publications.europa.eu/resource/cellar/b3f91d83-d246-449e-888f-4665d194b3f2.0018.02/DOC_1#ntc1-L_2009070PT.01001101-E0001) [JO C 10 de 15.1.2008, p. 35](http://publications.europa.eu/resource/oj/JOC_2008_010_R_TOC).
-
-> [(^2^)](http://publications.europa.eu/resource/cellar/b3f91d83-d246-449e-888f-4665d194b3f2.0018.02/DOC_1#ntc2-L_2009070PT.01001101-E0002) [JO C 305 de 15.12.2007, p. 11](http://publications.europa.eu/resource/oj/JOC_2007_305_R_TOC).
-
-> [(^3^)](http://publications.europa.eu/resource/cellar/b3f91d83-d246-449e-888f-4665d194b3f2.0018.02/DOC_1#ntc3-L_2009070PT.01001101-E0003) Parecer do Parlamento Europeu de 15 de Janeiro de 2008 (ainda não publicado no Jornal Oficial), posição comum do Conselho de 23 de Junho de 2008 ([JO C 254 E de 7.10.2008, p. 18](http://publications.europa.eu/resource/oj/JOC_2008_254_E_TOC)) e posição do Parlamento Europeu de 23 de Outubro de 2008 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 19 de Fevereiro de 2009.
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/b3f91d83-d246-449e-888f-4665d194b3f2.0018.02/DOC_1#ntc4-L_2009070PT.01001101-E0004) [JO L 341 de 7.12.2006, p. 3](http://publications.europa.eu/resource/oj/JOL_2006_341_R_TOC).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/b3f91d83-d246-449e-888f-4665d194b3f2.0018.02/DOC_1#ntc5-L_2009070PT.01001101-E0005) [JO L 272 de 25.10.1996, p. 36](http://publications.europa.eu/resource/oj/JOL_1996_272_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/b3f91d83-d246-449e-888f-4665d194b3f2.0018.02/DOC_1#ntc6-L_2009070PT.01001101-E0006) [JO L 204 de 26.7.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_204_R_TOC).

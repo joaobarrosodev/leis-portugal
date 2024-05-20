@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-03-14 | Directiva 2009/12/CE do Parlamento Europeu e do Conselho, de 11 de Março de 2009 |
+| 2024-05-20 | DECISÃO (UE) 2024/1254 |
