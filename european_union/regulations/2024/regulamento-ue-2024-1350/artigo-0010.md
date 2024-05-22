@@ -1,0 +1,9 @@
+###### Artigo 10.º — Cooperação operacional
+
+1. A fim de facilitar a execução do Plano da União, os Estados-Membros designam pontos de contacto nacionais e podem decidir nomear agentes de ligação em países terceiros.
+
+2. A Agência para o Asilo pode apoiar os Estados-Membros, a pedido destes, em conformidade com o artigo 9.º, n.º 1, do presente regulamento ou, quando tal estiver previsto no Plano da União, nos termos do artigo 8.º, n.º 4, alínea b), do presente regulamento. Esse apoio pode consistir na coordenação da cooperação técnica entre Estados-Membros, ajudando-os na aplicação do Plano da União, formando o pessoal que leva a cabo os procedimentos de admissão, prestando informações aos nacionais de países terceiros ou apátridas nos termos do artigo 9.º, n.^os^ 4, 5 e 25 do presente regulamento, facilitando a partilha de infraestruturas e prestando assistência aos Estados-Membros na cooperação com países terceiros para levar a cabo os procedimentos de admissão nos termos do Regulamento (UE) 2021/2303.
+
+A Agência para o Asilo pode também coordenar o intercâmbio de boas práticas entre os Estados-Membros para efeitos da aplicação do presente regulamento e da integração das pessoas reinstaladas na sociedade de acolhimento.
+
+3. Para efeitos da execução do Plano da União e, em especial, da notificação dos nacionais de países terceiros ou apátridas em causa da decisão tomada pelos Estados-Membros em conformidade com o artigo 9.º, n.^os^ 15 e 17, bem como da execução de programas de orientação anteriores à partida e exames médicos para estabelecer a capacidade para viajar, da organização de viagens e do tratamento de outras questões práticas, os Estados-Membros podem ser assistidos pelos parceiros pertinentes, a seu pedido ou em conformidade com as modalidades de coordenação no terreno e as modalidades práticas de cooperação previstas no Plano da União, estabelecidas nos termos do artigo 8.º, n.º 4, alínea b).
