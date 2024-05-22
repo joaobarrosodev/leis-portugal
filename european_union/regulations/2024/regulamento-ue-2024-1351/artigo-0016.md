@@ -1,0 +1,19 @@
+###### Artigo 16.º
+
+Acesso ao procedimento de apreciação de um pedido de proteção internacional
+
+1. Os Estados-Membros analisam todos os pedidos de proteção internacional apresentados por nacionais de países terceiros ou por apátridas no território de qualquer Estado-Membro, inclusive na fronteira ou nas zonas de trânsito. Os pedidos são analisados por um único Estado-Membro, que será Estado-Membro responsável com base nos critérios enunciados no capítulo II ou nas cláusulas enumeradas no capítulo III da presente parte.
+
+2. Sem prejuízo das regras previstas na parte IV do presente regulamento, caso nenhum Estado-Membro possa ser determinado como responsável pela apreciação do pedido de proteção internacional com base nos critérios enunciados no presente regulamento, é responsável pela apreciação do pedido de proteção internacional o primeiro Estado-Membro em que o pedido tenha sido registado.
+
+3. Caso seja impossível a um Estado-Membro transferir um requerente para o Estado-Membro inicialmente designado responsável por existirem motivos válidos para crer que o requerente, em resultado da transferência para esse Estado-Membro, enfrentaria um risco real de violação dos seus direitos fundamentais que constitua um tratamento desumano ou degradante, na aceção do artigo 4.º da Carta, o Estado-Membro que procede à determinação do Estado-Membro responsável prossegue a análise dos critérios previstos no capítulo II, ou das cláusulas previstas no capítulo III da presente parte, a fim de decidir se algum outro Estado-Membro pode ser designado responsável.
+
+Caso um Estado-Membro não possa efetuar a transferência, ao abrigo do primeiro parágrafo do presente número, para um Estado-Membro designado com base nos critérios determinados no capítulo II, ou nas cláusulas previstas no capítulo III da presente parte, ou para o primeiro Estado-Membro onde foi registado o pedido, e não possa prever se outro Estado-Membro pode ser designado responsável, esse Estado-Membro passa a ser o Estado-Membro responsável por apreciar o pedido de proteção internacional.
+
+4. Caso não tenha sido efetuado um controlo de segurança nos termos do artigo 15.º do Regulamento (UE) 2024/1356, em conformidade com esse regulamento, o primeiro Estado-Membro onde tiver sido registado o pedido de proteção internacional deve avaliar se existem motivos razoáveis para considerar que o requerente representa uma ameaça para a segurança interna, com a maior brevidade possível após o registo do pedido, antes de aplicar os critérios de determinação do Estado-Membro responsável nos termos do capítulo II ou das cláusulas previstas no capítulo III da presente parte.
+
+Caso tenha sido efetuado um controlo de segurança nos termos do artigo 15.º do Regulamento (UE) 2024/1356, mas o primeiro Estado-Membro onde se registou o pedido de proteção internacional tiver razões fundamentadas para avaliar se há motivos razoáveis para considerar que o requerente representa uma ameaça para a segurança interna, o Estado-Membro em questão deve realizar a avaliação com a maior brevidade possível após o registo do pedido, antes de aplicar os critérios de determinação do Estado-Membro responsável nos termos do capítulo II ou das cláusulas previstas no capítulo III da presente parte.
+
+Se o controlo de segurança efetuado em conformidade com o artigo 15.º do Regulamento (UE) 2024/1356 ou com o disposto nos primeiro e segundo parágrafos do presente número demonstrar que há motivos razoáveis para considerar que o requerente representa uma ameaça para a segurança interna, o Estado-Membro que efetuou o referido controlo é o Estado-Membro responsável, não sendo aplicável o artigo 39.º do presente regulamento.
+
+5. Todos os Estados-Membros mantêm o direito de enviar um requerente para um país terceiro seguro, sem prejuízo das regras e garantias previstas no Regulamento (UE) 2024/1348.

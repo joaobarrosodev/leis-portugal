@@ -1,0 +1,13 @@
+###### Artigo 13.º
+
+Fórum de Alto Nível da UE para a Solidariedade
+
+1. A fim de assegurar a aplicação efetiva da parte IV do presente regulamento, é criado um Fórum de Alto Nível da UE para a Solidariedade («Fórum de Alto Nível»), composto por representantes dos Estados-Membros e presidido pelo Estado-Membro que exerce a Presidência do Conselho. Os Estados-Membros são representados ao nível de responsabilidade e poder de decisão adequado ao desempenho das funções conferidas ao Fórum de Alto Nível.
+
+Os países terceiros que tenham celebrado um acordo com a União sobre os critérios e mecanismos de determinação do Estado responsável pela apreciação de um pedido de proteção internacional apresentado num Estado-Membro ou nesse país terceiro podem, a fim de contribuir para a solidariedade numa base ad hoc, ser convidados a participar no Fórum de Alto Nível, se for caso disso.
+
+2. O Conselho convoca o Fórum de Alto Nível no prazo de 15 dias após a adoção do Relatório a que se refere o artigo 9.º, da decisão a que se refere o artigo 11.º e da proposta da Comissão a que se refere o artigo 12.º.
+
+3. Na reunião a que se refere o n.º 2 do presente artigo, o Fórum de Alto Nível analisa o Relatório a que se refere o artigo 9.º, a decisão a que se refere o artigo 11.º e a proposta da Comissão a que se refere o artigo 12.º e avalia a situação global. Deve também chegar a uma conclusão sobre as medidas de solidariedade e o nível de contribuição necessárias nos termos do procedimento previsto no artigo 57.º, se for considerado necessário, sobre outras medidas de resposta migratória nos domínios da responsabilidade, da preparação e da contingência, bem como relativas à dimensão externa da migração. Durante essa reunião do Fórum de Alto Nível, os Estados-Membros comprometem-se a executar as suas contribuições de solidariedade para a criação da reserva anual de solidariedade nos termos do artigo 57.º.
+
+4. Se, por iniciativa de um Estado-Membro ou a convite da Comissão, o Conselho considerar que as contribuições de solidariedade para a reserva anual de solidariedade são insuficientes em relação às necessidades identificadas, nomeadamente se tiverem sido concedidas deduções significativas nos termos dos artigos 61.º e 62.º, ou se um ou mais Estados-Membros sob pressão migratória tiverem necessidades mais elevadas do que o previsto, ou se a situação global exigir um apoio solidário adicional, o Conselho volta a convocar, por maioria simples, o Fórum de Alto Nível a fim de solicitar aos Estados-Membros contribuições de solidariedade adicionais. Qualquer exercício de compromissos segue o procedimento previsto no artigo 57.º.
