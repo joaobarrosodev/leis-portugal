@@ -1,0 +1,7 @@
+###### Artigo 7.º
+
+Autoridade designada da Europol e autoridade de controlo da Europol para fins de aplicação da lei
+
+1. Para fins de aplicação da lei, a Europol designa uma ou mais das suas unidades operacionais como «autoridade designada da Europol». A autoridade designada da Europol está autorizada a pedir comparações com os dados Eurodac através do Ponto de Acesso da Europol para apoiar e reforçar medidas dos Estados-Membros na prevenção, deteção ou investigação de infrações terroristas ou outras infrações penais graves abrangidas pelo mandato da Europol.
+
+2. Para fins de aplicação da lei, a Europol designa uma única unidade especializada composta por funcionários da Europol devidamente habilitados para agir como autoridade de controlo. A autoridade de controlo da Europol está autorizada a transmitir pedidos provenientes da autoridade designada da Europol para efeitos de comparação com os dados Eurodac através do Ponto de Acesso da Europol. No exercício das suas funções ao abrigo do presente regulamento, a autoridade de controlo da Europol é totalmente independente relativamente à autoridade designada da Europol. A autoridade de controlo da Europol é distinta da autoridade designada da Europol e não recebe instruções da mesma quanto ao resultado da verificação. A autoridade de controlo da Europol assegura o cumprimento das condições relativas aos pedidos de comparações de dados biométricos ou alfanuméricos com os dados Eurodac.
