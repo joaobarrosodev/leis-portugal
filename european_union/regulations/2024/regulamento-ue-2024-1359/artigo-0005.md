@@ -1,0 +1,7 @@
+###### Artigo 5.º — Duração
+
+1. Sem prejuízo do n.º 3 do presente artigo, o prazo para a aplicação das derrogações e das medidas de solidariedade estabelecidas na decisão de execução do Conselho a que se refere o artigo 4.º, n.º 3, é de três meses. A menos que a decisão seja revogada nos termos do artigo 6.º, n.º 3, esse prazo pode ser prorrogado uma vez por um período de três meses, após a Comissão ter confirmado que a situação de crise ou de força maior persiste.
+
+2. No final do prazo referido no n.º 1 e a pedido do Estado-Membro em causa, a Comissão pode apresentar uma proposta de nova decisão de execução do Conselho para alterar ou prorrogar as derrogações específicas ou o plano de resposta solidária a que se refere o artigo 4.º, n.º 5, por um prazo não superior a três meses. A menos que a decisão seja revogada nos termos do artigo 6.º, n.º 3, esse prazo pode ser prorrogado uma vez por três meses após a Comissão ter confirmado a persistência da situação de crise ou de força maior. É aplicável o artigo 4.º, n.^os^ 3 e 5.
+
+3. O Estado-Membro confrontado com uma situação de crise ou de força maior aplica os artigos 10.º a 13.º pelo período estritamente necessário para fazer face à situação e, em todo o caso, não superior ao prazo estabelecido na decisão de execução do Conselho a que se refere o artigo 4.º, n.º 3. A duração total da aplicação das medidas não pode exceder a duração de uma situação de crise ou de força maior e será, no máximo, de 12 meses.

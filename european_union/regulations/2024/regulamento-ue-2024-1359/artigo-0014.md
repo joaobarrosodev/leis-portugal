@@ -1,0 +1,7 @@
+###### Artigo 14.º — Procedimento acelerado
+
+1. Se se puder presumir, em virtude de circunstâncias objetivas, que há probabilidade de os pedidos de proteção internacional por parte de grupos de requerentes de um determinado país de origem ou de residência habitual anterior, ou de uma parte desse país, ou com base nos critérios estabelecidos no Regulamento (UE) 2024/1347, estarem bem fundamentados, a Comissão pode, após consulta com o Fórum de Alto Nível da UE para a Solidariedade, adotar uma recomendação para a aplicação de um procedimento acelerado, fornecendo todas as informações pertinentes a fim de facilitar, em especial, a aplicação do artigo 13.º, n.º 11, alínea a), e do artigo 34.º, n.º 5, alínea a), do Regulamento (UE) 2024/1348 pelos órgãos de decisão.
+
+2. Se, na sequência da adoção de uma recomendação a que se refere o n.º 1 do presente artigo, o órgão de decisão aplicar o artigo 13.º, n.º 11, alínea a) do Regulamento (UE) 2024/1348, para omitir a entrevista pessoal, e o artigo 34.º, n.º 5, alínea a), do referido regulamento, para dar prioridade à apreciação do pedido por haver probabilidade de este estar bem fundamentado, deve assegurar, em derrogação do artigo 35.º, n.º 4, do referido regulamento, que a apreciação do mérito do pedido fique concluída o mais tardar no prazo de quatro semanas a contar da apresentação do pedido.
+
+3. Ao ponderar a adoção de uma recomendação a que se refere o n.º 1, a Comissão pode consultar as agências competentes da União, o ACNUR e outras organizações pertinentes.
