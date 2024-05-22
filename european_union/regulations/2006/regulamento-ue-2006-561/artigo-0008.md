@@ -2,9 +2,13 @@
 
 1. O condutor deve gozar períodos de repouso diários e semanais.
 
-2. O condutor deve gozar um novo período de repouso diário dentro de cada período de 24 horas após o final do período de repouso diário ou semanal precedente.
+2.
+
+O condutor deve gozar um novo período de repouso diário dentro de cada período de 24 horas após o final do período de repouso diário ou semanal precedente.
 
 Se a parte do período de repouso diário abrangida pelo período de 24 horas tiver pelo menos 9 horas mas menos de 11 horas, o período de repouso diário em questão será considerado como um período de repouso diário reduzido.
+
+2-A. Desde que tal não comprometa a segurança rodoviária e as condições de trabalho dos condutores, o condutor que efetue um serviço ocasional de passageiros único com uma duração de, pelo menos, seis períodos consecutivos de 24 horas pode derrogar do disposto no n.º 2, primeiro parágrafo, gozando o período de repouso diário uma vez dentro de um período máximo de 25 horas após o final do período de repouso diário ou semanal precedente, contanto que o tempo total de condução acumulado para esse dia não tenha excedido sete horas. Pode recorrer-se duas vezes a essa derrogação num serviço ocasional de passageiros único com uma duração de, pelo menos, 8 períodos consecutivos de 24 horas, desde que sejam respeitadas as mesmas condições. O uso dessa derrogação não prejudica a duração máxima do tempo de trabalho previsto na legislação aplicável.
 
 3. O período de repouso diário pode ser alargado para perfazer um período de repouso semanal regular ou um período de repouso semanal reduzido.
 
@@ -12,7 +16,9 @@ Se a parte do período de repouso diário abrangida pelo período de 24 horas ti
 
 5. Não obstante o disposto no n.º 2, o condutor de um veículo com tripulação múltipla deve gozar um novo período de repouso diário de pelo menos 9 horas nas 30 horas que se sigam ao termo de um período de repouso diário ou semanal.
 
-6. Em cada período de duas semanas consecutivas, o condutor goza pelo menos:
+6.
+
+Em cada período de duas semanas consecutivas, o condutor goza pelo menos:
 
 a) De dois períodos de repouso semanal regular; ou
 
@@ -24,9 +30,9 @@ Não obstante o disposto no primeiro parágrafo, um condutor que efetue operaç�
 
 Para efeitos do presente número, considera-se que um condutor efetua operações de transporte internacional se os dois períodos de repouso semanal reduzido consecutivos do condutor tiverem início fora do Estado-Membro onde o empregador está estabelecido e do país de residência do condutor.
 
-6-A. A título de derrogação ao n.º 6, um condutor que exerça uma actividade de serviço ocasional único de transporte internacional de passageiros, na acepção do Regulamento (CE) n.º 1073/2009 do Parlamento Europeu e do Conselho, de 21 de Outubro de 2009, relativo a regras comuns de acesso ao mercado internacional dos serviços de transporte em autocarro ([^3^](http://publications.europa.eu/resource/cellar/dd7bc0dc-e6dc-11ea-ad25-01aa75ed71a1.0020.02/DOC_1#E0003)), pode adiar o período de descanso semanal por 12 períodos consecutivos de 24 horas após um período anterior regular de repouso semanal, desde que:
+6-A.
 
-a) O referido serviço tenha a duração de pelo menos 24 horas consecutivas num Estado-Membro ou num país terceiro a que o presente regulamento se aplique, diferente daquele em que o serviço teve início;
+[**►M4**](http://publications.europa.eu/resource/celex/32024R1258) Em derrogação do disposto no n.º 6, o condutor que efetue um serviço ocasional de passageiros único pode adiar o período de repouso semanal por um máximo de 12 períodos consecutivos de 24 horas após um período anterior regular de repouso semanal, desde que:**◄**
 
 b) O condutor goze, após a utilização da derrogação:
 
@@ -39,6 +45,8 @@ c) Após 1 de Janeiro de 2014, o veículo esteja equipado com um aparelho de con
 d) Após 1 de Janeiro de 2014, em caso de condução durante o período decorrido entre as 22:00 e as 06:00, se a condução do veículo for assegurada por mais do que um condutor ou o período de condução a que se refere o artigo 7.º for reduzido para três horas.
 
 A Comissão deve acompanhar estreitamente a utilização desta derrogação a fim de assegurar a preservação de condições muito rigorosas de segurança rodoviária, certificando-se, em particular, de que o tempo total de condução acumulado durante o período abrangido pela derrogação não é excessivo. Até 4 de Dezembro de 2012, a Comissão elabora um relatório de avaliação das consequências da derrogação no que se refere à segurança rodoviária e aos aspectos sociais. Caso considere apropriado, a Comissão propõe alterações ao presente regulamento sobre esta questão.
+
+A Comissão examina as opções para a digitalização da folha de itinerário referida no artigo 16.º, n.º 4, no contexto dos esforços de digitalização mais vastos no setor do transporte rodoviário.
 
 6-B. Qualquer diminuição do período de repouso semanal é compensada mediante um período de repouso equivalente, gozado de uma só vez, antes do final da terceira semana a contar da semana em questão.
 

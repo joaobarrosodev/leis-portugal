@@ -1,6 +1,8 @@
 ###### Artigo 13.º
 
-1. Na condição de não prejudicarem os objectivos estabelecidos no artigo 1.º, os Estados-Membros podem conceder isenções aos artigos 5.º a 9.º e submetê-las a condições especiais no seu território ou, com o acordo do Estado interessado, no território de outro Estado-Membro, no caso de transportes efectuados por:
+1.
+
+Na condição de não prejudicarem os objectivos estabelecidos no artigo 1.º, os Estados-Membros podem conceder isenções aos artigos 5.º a 9.º e submetê-las a condições especiais no seu território ou, com o acordo do Estado interessado, no território de outro Estado-Membro, no caso de transportes efectuados por:
 
 a) Veículos propriedade de entidades públicas ou por elas alugados sem condutor, para serviços de transporte rodoviário que não concorram com as empresas transportadoras privadas;
 
@@ -8,7 +10,7 @@ b) Veículos utilizados ou alugados sem condutor por empresas agrícolas, hortí
 
 c) Tractores agrícolas e florestais utilizados em actividades agrícolas e florestais, num raio máximo de 100 quilómetros a partir da base da empresa que detém o veículo em regime de propriedade, aluguer ou locação;
 
-d) Veículos ou conjuntos de veículos com massa máxima autorizada não superior a 7,5 toneladas, utilizados por prestadores de serviços universais na aceção do artigo 2.º, n.º 13, da Diretiva 97/67/CE do Parlamento Europeu e do Conselho, de 15 de dezembro de 1997, relativa às regras comuns para o desenvolvimento do mercado interno dos serviços postais comunitários e a melhoria da qualidade de serviço ([^5^](http://publications.europa.eu/resource/cellar/dd7bc0dc-e6dc-11ea-ad25-01aa75ed71a1.0020.02/DOC_1#E0005)), para distribuir bens como parte do serviço universal.
+d) Veículos ou conjuntos de veículos com massa máxima autorizada não superior a 7,5 toneladas, utilizados por prestadores de serviços universais na aceção do artigo 2.º, n.º 13, da Diretiva 97/67/CE do Parlamento Europeu e do Conselho, de 15 de dezembro de 1997, relativa às regras comuns para o desenvolvimento do mercado interno dos serviços postais comunitários e a melhoria da qualidade de serviço ([^4^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#E0004)), para distribuir bens como parte do serviço universal.
 
 e) Veículos que operem exclusivamente em ilhas ou regiões isoladas do restante território nacional com uma superfície não superior a 2 300 quilómetros quadrados e que não comuniquem com o restante território nacional por ponte, vau ou túnel abertos à circulação automóvel, nem confinem com nenhum outro Estado-Membro;
 
@@ -40,7 +42,9 @@ r) Veículos utilizados para a entrega de betão pronto.
 
 2. Os Estados-Membros informarão a Comissão das isenções que concederem nos termos do n.º 1. A Comissão notificará delas os outros Estados-Membros.
 
-3. Na condição de não prejudicarem os objectivos estabelecidos no artigo 1.º e de que seja prevista uma protecção adequada dos condutores, os Estados-Membros podem, após aprovação da Comissão, conceder, no seu território, isenções de menor alcance ao disposto no presente regulamento para veículos utilizados em zonas pré definidas, com uma densidade populacional inferior a 5 pessoas por quilómetro-quadrado, nos seguintes casos:
+3.
+
+Na condição de não prejudicarem os objectivos estabelecidos no artigo 1.º e de que seja prevista uma protecção adequada dos condutores, os Estados-Membros podem, após aprovação da Comissão, conceder, no seu território, isenções de menor alcance ao disposto no presente regulamento para veículos utilizados em zonas pré definidas, com uma densidade populacional inferior a 5 pessoas por quilómetro-quadrado, nos seguintes casos:
 
 — para serviços nacionais regulares de transporte de passageiros, se o seu horário for confirmado pelas autoridades (em cujo caso apenas podem ser permitidas excepções relativas às pausas), e
 

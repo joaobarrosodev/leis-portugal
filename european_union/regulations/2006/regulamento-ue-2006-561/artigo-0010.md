@@ -4,11 +4,15 @@
 
 2. As empresas de transportes devem organizar o trabalho dos condutores a que se refere o n.º 1 de modo a que estes possam cumprir o disposto no Regulamento (CEE) n.º 3821/85 e no capítulo II do presente regulamento. As empresas transportadoras devem dar instruções adequadas aos condutores e efectuar controlos regulares, para assegurar o cumprimento quer do Regulamento (CEE) n.º 3821/85, quer do capítulo II do presente regulamento.
 
-3. As empresas de transportes são responsáveis por qualquer infracção cometida pelos condutores da empresa, ainda que essa infracção tenha sido cometida no território de outro Estado-Membro ou de um país terceiro.
+3.
+
+As empresas de transportes são responsáveis por qualquer infracção cometida pelos condutores da empresa, ainda que essa infracção tenha sido cometida no território de outro Estado-Membro ou de um país terceiro.
 
 Sem prejuízo do direito que lhes assiste de responsabilizarem plenamente as empresas de transportes, os Estados-Membros podem tornar esta responsabilidade dependente da infracção aos n.^os^ 1 e 2 por parte da empresa de transportes. Os Estados-Membros podem tomar em consideração quaisquer provas susceptíveis de demonstrar que não existem fundados motivos para imputar à empresa de transportes a responsabilidade pela infracção cometida.
 
 4. As empresas de transportes, os expedidores, transitários, operadores turísticos, contratantes principais, subcontratantes e agências de emprego de condutores garantirão que os calendários aprovados contratualmente em matéria de tempo de transporte obedecem ao presente regulamento.
+
+5.
 
 a) Uma empresa de transportes que utilize veículos dotados de aparelhos de controlo conforme com o anexo IB do Regulamento (CEE) n.º 3821/85 e esteja abrangida pelo capítulo II do presente regulamento deve:
 

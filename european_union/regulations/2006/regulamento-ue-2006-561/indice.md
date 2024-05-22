@@ -60,6 +60,8 @@
 
 [Artigo 17.º](artigo-0017.md)
 
+[Artigo 17.º-A](artigo-0017-a.md)
+
 [Artigo 18.º](artigo-0018.md)
 
 [Artigo 19.º](artigo-0019.md)
@@ -92,26 +94,28 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/dd7bc0dc-e6dc-11ea-ad25-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 74 de 20.3.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^1^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Regulamento (CE) n.º 1073/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, que estabelece regras comuns para o acesso ao mercado internacional dos serviços de transportes em autocarro e que altera o Regulamento (CE) n.º 561/2006 (JO L 300 de 14.11.2009, p. 88).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/dd7bc0dc-e6dc-11ea-ad25-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) n.º 165/2014 do Parlamento Europeu e do Conselho, de 4 de fevereiro de 2014, relativo à utilização de tacógrafos nos transportes rodoviários, que revoga o Regulamento (CEE) n.º 3821/85 do Conselho relativo à introdução de um aparelho de controlo no domínio dos transportes rodoviários e que altera o Regulamento (CE) n.º 561/2006 do Parlamento Europeu e do Conselho relativo à harmonização de determinadas disposições em matéria social no domínio dos transportes rodoviários (JO L 60 de 28.2.2014, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Regulamento (UE) n.º 165/2014 do Parlamento Europeu e do Conselho, de 4 de fevereiro de 2014, relativo à utilização de tacógrafos nos transportes rodoviários, que revoga o Regulamento (CEE) n.º 3821/85 do Conselho relativo à introdução de um aparelho de controlo no domínio dos transportes rodoviários e que altera o Regulamento (CE) n.º 561/2006 do Parlamento Europeu e do Conselho relativo à harmonização de determinadas disposições em matéria social no domínio dos transportes rodoviários (JO L 60 de 28.2.2014, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/dd7bc0dc-e6dc-11ea-ad25-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 300 de 14.11.2009, p. 88.
+> ([^3^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#src.E0003)) Regulamento (UE) n.º 1315/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, relativo às orientações da União para o desenvolvimento da rede transeuropeia de transportes e que revoga a Decisão n.º 661/2010/UE (JO L 348 de 20.12.2013, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/dd7bc0dc-e6dc-11ea-ad25-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) n.º 1315/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, relativo às orientações da União para o desenvolvimento da rede transeuropeia de transportes e que revoga a Decisão n.º 661/2010/UE (JO L 348 de 20.12.2013, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#src.E0004)) JO L 15 de 21.1.1998, p. 14.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/dd7bc0dc-e6dc-11ea-ad25-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 15 de 21.1.1998, p. 14.
+> ([^5^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#src.E0005)) Regulamento (UE) n. 1024/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo à cooperação administrativa através do Sistema de Informação do Mercado Interno e que revoga a Decisão 2008/49/CE da Comissão (Regulamento IMI) (JO L 316 de 14.11.2012, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/dd7bc0dc-e6dc-11ea-ad25-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 72 de 25.3.1993, p. 33.
+> ([^6^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#src.E0006)) Regulamento de Execução (UE) 2016/799 da Comissão, de 18 de março de 2016, que dá execução ao Regulamento (UE) n.º 165/2014 do Parlamento Europeu e do Conselho que estabelece os requisitos para construção, ensaio, instalação, funcionamento e reparação de tacógrafos e seus componentes (JO L 139 de 26.5.2016, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/dd7bc0dc-e6dc-11ea-ad25-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Diretiva 2006/22/CE do Parlamento Europeu e do Conselho, de 15 de março de 2006, relativa a exigências mínimas no que respeita à execução dos Regulamentos (CE) n.º 561/2006 e (UE) n.º 165/2014 e da Diretiva 2002/15/CE no que diz respeito às disposições sociais no domínio das atividades de transporte rodoviário e que revoga a Diretiva 88/599/CEE do Conselho (JO L 102 de 11.4.2006, p. 35).
+> ([^7^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#src.E0007)) JO L 72 de 25.3.1993, p. 33.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/dd7bc0dc-e6dc-11ea-ad25-01aa75ed71a1.0020.02/DOC_1#src.E0008)) JO L 123 de 12.5.2016, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#src.E0008)) Diretiva 2006/22/CE do Parlamento Europeu e do Conselho, de 15 de março de 2006, relativa a exigências mínimas no que respeita à execução dos Regulamentos (CE) n.º 561/2006 e (UE) n.º 165/2014 e da Diretiva 2002/15/CE no que diz respeito às disposições sociais no domínio das atividades de transporte rodoviário e que revoga a Diretiva 88/599/CEE do Conselho (JO L 102 de 11.4.2006, p. 35).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/dd7bc0dc-e6dc-11ea-ad25-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^9^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#src.E0009)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/dd7bc0dc-e6dc-11ea-ad25-01aa75ed71a1.0020.02/DOC_1#src.E0010)) JO L 102 de 11.4.2006, p. 1.»;
+> ([^10^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#src.E0010)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/dd7bc0dc-e6dc-11ea-ad25-01aa75ed71a1.0020.02/DOC_1#src.E0011)) JO L 80 de 23.3.2002, p. 35.»;
+> ([^*1^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#src.E0011)) JO L 102 de 11.4.2006, p. 1.»;
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/dd7bc0dc-e6dc-11ea-ad25-01aa75ed71a1.0020.02/DOC_1#src.E0012)) JO L 102 de 11.4.2006, p. 1.»;
+> ([^*2^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#src.E0012)) JO L 80 de 23.3.2002, p. 35.»;
+
+> ([^*3^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#src.E0013)) JO L 102 de 11.4.2006, p. 1.»;
