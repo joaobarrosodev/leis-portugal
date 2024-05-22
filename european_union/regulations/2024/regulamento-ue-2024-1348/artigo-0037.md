@@ -1,0 +1,5 @@
+###### Artigo 37.º
+
+Indeferimento de um pedido e emissão de uma decisão de regresso
+
+Se um pedido de proteção internacional for indeferido por ser considerado inadmissível, infundado ou manifestamente infundado no que respeita tanto ao estatuto de refugiado como ao de proteção subsidiária, ou por ter sido expressa ou tacitamente retirado, os Estados-Membros emitem uma decisão de regresso que respeite o disposto na Diretiva 2008/115/CE e em conformidade com o princípio da não repulsão. Se uma decisão de regresso ou outra decisão que imponha a obrigação de regresso já tiver sido emitida antes de o pedido de proteção internacional ser feito, não é necessária a decisão de regresso prevista com o presente artigo. A decisão de regresso é emitida como parte da decisão de indeferimento do pedido de proteção internacional ou num ato autónomo. Caso a decisão de regresso seja emitida num ato autónomo, é emitida em simultâneo e em conjunto com a decisão de indeferimento do pedido de proteção internacional, ou posteriormente, sem demora injustificada.

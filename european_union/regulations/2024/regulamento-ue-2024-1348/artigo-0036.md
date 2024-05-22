@@ -1,0 +1,13 @@
+###### Artigo 36.º
+
+Decisões sobre os pedidos
+
+1. A decisão sobre o pedido de proteção internacional é emitida por escrito e comunicada ao requerente o mais rapidamente possível, em conformidade com o direito nacional do Estado-Membro em causa. Se o requerente for legalmente representado por um representante ou advogado, a autoridade competente pode comunicar a decisão ao referido representante ou patrocinador forense, em vez do requerente.
+
+2. Se o pedido de proteção internacional for indeferido por ser considerado inadmissível, infundado ou manifestamente infundado no que respeita ao estatuto de refugiado ou de proteção subsidiária, ou por ter sido expressa ou tacitamente retirado, são mencionados na decisão os motivos de facto e de direito do indeferimento.
+
+3. O requerente é informado por escrito do resultado da decisão e das possibilidades de recorrer da decisão de indeferimento do pedido por ser considerado inadmissível, infundado ou manifestamente infundado no que diz respeito ao estatuto de refugiado ou de proteção subsidiária, ou por ter sido tacitamente retirado. Tais informações podem ser facultadas como parte da decisão relativa ao pedido de proteção internacional. Se o requerente não for assistido por um advogado, as informações podem ser facultadas numa língua que o requerente compreenda ou que se possa razoavelmente presumir que compreende.
+
+4. Se o requerente for assistido por um advogado que o represente legalmente, as informações referidas no n.º 3 podem ser facultadas apenas ao advogado, sem serem traduzidas para uma língua que o requerente compreenda ou que se possa razoavelmente presumir que compreende. Nesse caso, o facto de ser ou não concedida proteção internacional é comunicado por escrito, a título de informação, ao requerente numa língua que este compreenda ou seja razoável presumir que compreende, juntamente com informações gerais sobre a forma de contestar a decisão.
+
+5. Nos casos de pedidos de proteção internacional apresentados em nome de menores ou de adultos a cargo e, se os pedidos se basearem todos exatamente nos mesmos fundamentos que o pedido do adulto responsável pelo menor ou adulto a cargo, o órgão de decisão pode, na sequência de uma avaliação individual para cada requerente, tomar uma decisão única que abranja todos os requerentes, a menos que tal conduza à divulgação de circunstâncias específicas de um requerente que possam comprometer os seus interesses, em especial nos casos relacionados com a violência de género, o tráfico de seres humanos e a perseguição com base na orientação sexual, na identidade de género ou na idade. Nesses casos, é proferida uma decisão separada, que é notificada à pessoa em causa nos termos do n.º 1.
