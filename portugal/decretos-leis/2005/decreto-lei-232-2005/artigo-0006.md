@@ -4,6 +4,8 @@
 
 a) Do requerente e do seu cônjuge ou de pessoa que com ele viva em união de facto;
 
-b) Dos filhos do requerente na qualidade de legalmente obrigados à prestação de alimentos nos termos do artigo 2009.º do Código Civil.
+b) (Revogada.)
 
-2 - Na determinação dos rendimentos referidos no número anterior deve atender-se à dimensão e características dos agregados.
+2 - Na determinação dos rendimentos referidos no número anterior deve atender-se à dimensão e características do agregado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2024 - Diário da República n.º 98/2024, Série I de 2024-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2024-865433933), em vigor a partir de 2024-05-22, produz efeitos a partir de 2024-06-01
