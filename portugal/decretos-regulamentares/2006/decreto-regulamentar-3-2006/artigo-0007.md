@@ -38,6 +38,8 @@ Escalão 4 - superior a 5 x VR.
 
 9 - (Revogado).
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 35/2024 - Diário da República n.º 98/2024, Série I de 2024-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2024-865433933), em vigor a partir de 2024-05-22, produz efeitos a partir de 2024-06-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 94/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2020-147432951), em vigor a partir de 2020-11-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 14/2007 - Diário da República n.º 56/2007, Série I de 2007-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/14-2007-518588), em vigor a partir de 2007-03-25, produz efeitos a partir de 2007-01-01

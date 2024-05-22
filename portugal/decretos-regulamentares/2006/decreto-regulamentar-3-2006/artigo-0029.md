@@ -11,3 +11,5 @@
 5 - A concretização da disponibilidade prevista no n.º 3 deve ser realizada no prazo máximo de seis meses após o reconhecimento do direito ao complemento, através da entrega de duplicado da apresentação em juízo da respectiva petição inicial.
 
 6 - No caso de incumprimento do disposto no número anterior, a componente de solidariedade familiar assume automaticamente, para o filho em causa, o valor previsto no n.º 4.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 35/2024 - Diário da República n.º 98/2024, Série I de 2024-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2024-865433933), em vigor a partir de 2024-05-22, produz efeitos a partir de 2024-06-01

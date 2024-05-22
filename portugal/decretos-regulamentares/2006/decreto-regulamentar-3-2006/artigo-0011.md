@@ -10,22 +10,24 @@ b) A diferença entre o valor de referência do complemento previsto no n.º 2 d
 
 3 - Nas situações em que ambos os membros do agregado familiar são requerentes, o complemento atribuído é igual à diferença entre o valor de referência do complemento previsto no n.º 2 do artigo 8.º e o montante dos recursos de um dos requerentes, determinado nos termos previstos no n.º 4 do artigo 9.º, repartida por cada um de forma proporcional às respectivas necessidades, nos termos do número seguinte.
 
-4 - A repartição é efectuada pela aplicação do ponderador W à diferença referida no número anterior, calculado através das fórmulas:
+4 - A repartição é efetuada pela aplicação do ponderador W à diferença referida no número anterior, calculado através das fórmulas:
 
-W(índice 1) = (VR - Y(índice 1))/(2VR - Y(índice 1) - Y(índice 2))
+W1 = (VR – Y1)/(2VR –Y1 – Y2)
 
 e
 
-W(índice 2) = 1 - W(índice 1)
+W2 = 1– W1
 
 em que:
 
-W(índice 1) é o ponderador do primeiro requerente;
+W1 é o ponderador do primeiro requerente;
 
-W(índice 2) é o ponderador do segundo requerente;
+W2 é o ponderador do segundo requerente;
 
 VR é o valor de referência do complemento previsto n.º 1 do artigo 8.º;
 
-Y(índice 1) é o total dos rendimentos individuais do primeiro requerente, acrescidos da respectiva componente de solidariedade familiar;
+Y1 é o total dos rendimentos individuais do primeiro requerente;
 
-Y(índice 2) é o total dos rendimentos individuais do segundo requerente, acrescidos da respectiva componente de solidariedade familiar.
+Y2 é o total dos rendimentos individuais do segundo requerente.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 35/2024 - Diário da República n.º 98/2024, Série I de 2024-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2024-865433933), em vigor a partir de 2024-05-22, produz efeitos a partir de 2024-06-01

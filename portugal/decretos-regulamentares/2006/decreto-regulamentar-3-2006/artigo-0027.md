@@ -24,16 +24,14 @@ a) Documento comprovativo da residência, conforme o artigo 3.º;
 
 b) Declaração em que conste o início da pensão, para os cidadãos referidos no n.º 2 do artigo 4.º do Decreto-Lei n.º 232/2005, de 29 de Dezembro;
 
-c) Declaração de disponibilidade para exercer o direito a alimentos no caso previsto no n.º 3 do artigo 29.º
+c) (Revogada.)
 
-4 - O requerimento é ainda obrigatoriamente instruído com os seguintes elementos relativos aos dos filhos do requerente, nos casos em que estes sejam sujeitos passivos de IRS ou de imposto equivalente no âmbito de sistemas fiscais estrangeiros:
+4 - (Revogado.)
 
-a) Número do documento de identificação da segurança social;
-
-b) Fotocópia da declaração de IRS e respectiva nota de liquidação ou declaração alternativa de rendimentos.
-
-5 - No caso de os filhos do requerente se encontrarem obrigados a apresentar declaração de rendimentos em país estrangeiro, quanto a estes rendimentos, o requerimento é instruído exclusivamente através da declaração alternativa de rendimentos mencionada na alínea b) do número anterior, sendo ainda dispensados da apresentação da informação prevista na alínea a) do mesmo número.
+5 - (Revogado.)
 
 6 - Os requerentes podem ser dispensados da apresentação de alguns dos documentos previstos nos n.os 1, 2 e 3 do presente artigo, caso esteja salvaguardado o acesso à informação em causa por parte da segurança social, designadamente por efeito de processos de interconexão de dados com outros organismos da Administração Pública.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 35/2024 - Diário da República n.º 98/2024, Série I de 2024-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2024-865433933), em vigor a partir de 2024-05-22, produz efeitos a partir de 2024-06-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 14/2007 - Diário da República n.º 56/2007, Série I de 2007-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/14-2007-518588), em vigor a partir de 2007-03-25, produz efeitos a partir de 2007-01-01
