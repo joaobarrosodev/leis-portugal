@@ -1,0 +1,13 @@
+###### Artigo 15.º — Controlo de segurança
+
+1. Os nacionais de países terceiros sujeitos à triagem nos termos do artigo 5.º ou do artigo 7.º são objeto de um controlo de segurança para verificar se poderão constituir uma ameaça para a segurança interna. Esse controlo de segurança pode abranger os nacionais de países terceiros e os objetos que se encontram na sua posse. Às revistas eventualmente efetuadas aplica-se o direito nacional do Estado-Membro em questão.
+
+2. Para efeitos do controlo de segurança a que se refere o n.º 1 do presente artigo, e na medida em que este ainda não tenha sido efetuado nos termos do artigo 8.º, n.º 3, do Regulamento (UE) 2016/399, são consultadas as bases de dados da União pertinentes, em particular o SIS, o Sistema de Entrada/Saída criado pelo Regulamento (UE) 2017/2226 (SES), Sistema Europeu de Informação e Autorização de Viagem criado pelo Regulamento (UE) 2018/1240 (ETIAS), incluindo a lista de vigilância ETIAS referida no artigo 34.º do Regulamento (UE) 2018/1240, o Sistema de Informação sobre Vistos criado pela Decisão 2004/512/CE (VIS), e o sistema centralizado para a determinação dos Estados-Membros que possuem informações sobre condenações de nacionais de países terceiros e de apátridas criado pelo Regulamento (UE) 2019/816 (ECRIS-TCN), os dados da Europol tratados para as finalidades a que se refere o artigo 18.º, n.º 2, alínea a), do Regulamento (UE) 2016/794, e as bases de dados da Interpol, conforme previsto no artigo 16.º do presente regulamento. Para o mesmo efeito, podem também ser consultadas as bases de dados nacionais pertinentes.
+
+3. No que diz respeito à consulta do SES, do ETIAS, exceto a lista de vigilância ETIAS a que se refere o artigo 34.º do Regulamento (UE) 2018/1240, e do VIS nos termos do n.º 2 do presente artigo, os dados extraídos limitam-se a indicar as recusas de entrada, as recusas, anulações ou revogações de uma autorização de viagem, ou as decisões de recusa, de anulação ou de revogação de um visto, um visto de longa duração ou de um título de residência, respetivamente, que tenham por base motivos de segurança.
+
+Em caso de resposta positiva no SIS, as autoridades de triagem que efetuam a pesquisa têm acesso a todos os dados incluídos na indicação.
+
+4. No que se refere à consulta do ECRIS-TCN, os dados extraídos são limitados às condenações relacionadas com infrações terroristas e outras formas de infrações penais graves a que se refere o artigo 5.º, n.º 1, alínea c), do Regulamento (UE) 2019/816.
+
+5. Se necessário, a Comissão adota atos de execução que especificam o procedimento pormenorizado e as especificações para a extração dos dados. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 19.º, n.º 2.

@@ -1,0 +1,3 @@
+###### Artigo 6.º — Autorização de entrada no território de um Estado-Membro
+
+Durante a triagem, as pessoas a que se refere o artigo 5.º, n.^os^ 1 e 2, não são autorizadas a entrar no território de um Estado-Membro. Os Estados-Membros estabelecem, no seu direito nacional, disposições destinadas a assegurar que as pessoas a que se refere o artigo 5.º, n.^os^ 1 e 2, permaneçam à disposição das autoridades responsáveis por realizar a triagem nos locais referidos no artigo 8.º, durante o período da triagem, a fim de evitar qualquer risco de fuga, potenciais ameaças para a segurança interna decorrentes dessa fuga ou potenciais ameaças para a saúde pública decorrentes dessa fuga.
