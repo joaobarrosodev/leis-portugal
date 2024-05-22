@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2023-08-23 | Decreto-Lei n.º 72/2023 |
+| 2024-05-22 | Decreto-Lei n.º 36/2024 |

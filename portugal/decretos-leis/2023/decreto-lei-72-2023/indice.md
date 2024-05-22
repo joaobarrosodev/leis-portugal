@@ -218,4 +218,6 @@
 
 [Artigo 89.º — Norma revogatória](artigo-0089.md)
 
-[Artigo 90.º — Entrada em vigor](artigo-0090.md)
+[Artigo 90.º — Entrada em vigor e produção de efeitos](artigo-0090.md)
+
+[Assinatura](assinatura.md)
