@@ -142,11 +142,11 @@
 
 ## Notas
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/5c0a1539-4be6-11ee-9220-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39)»;
+> ([^*1^](http://publications.europa.eu/resource/cellar/268f754d-1d11-11ef-a251-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39)»;
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/5c0a1539-4be6-11ee-9220-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 119 de 4.5.2016, p. 1.
+> ([^*2^](http://publications.europa.eu/resource/cellar/268f754d-1d11-11ef-a251-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 119 de 4.5.2016, p. 1.
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/5c0a1539-4be6-11ee-9220-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 295 de 21.11.2018, p. 39.».
+> ([^*3^](http://publications.europa.eu/resource/cellar/268f754d-1d11-11ef-a251-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 295 de 21.11.2018, p. 39.».
 
 > () Diretiva 2006/123/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa aos serviços no mercado interno (JO L 376 de 27.12.2006, p. 36).
 
