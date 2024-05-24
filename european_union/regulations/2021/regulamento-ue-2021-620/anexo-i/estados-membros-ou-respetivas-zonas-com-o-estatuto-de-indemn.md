@@ -1,6 +1,6 @@
 #### Estados-Membros ou respetivas zonas com o estatuto de indemnidade de infeção por Brucella abortus, B. melitensis e B. suis em populações de bovinos
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/dfd06079-db17-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#E0002) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/a61b144c-2da9-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0002) | Território |
 | --- | --- |
 | Bélgica | Todo o território |
 | Chéquia | Todo o território |
@@ -14,8 +14,8 @@
 | França | Todo o território |
 | [▼M1](http://publications.europa.eu/resource/celex/32021R1008) |  |
 | Croácia | Todo o território |
-| [▼M6](http://publications.europa.eu/resource/celex/32023R1071) |  |
-| Itália | Regione Abruzzo: Provincia di Pescara, Teramo Regione Basilicata: Provincia di Matera Regione Calabria: Provincia di Vibo Valentia Regione Campania: Provincia di Avellino, Benevento, Napoli Regione Emilia-Romagna Regione Friuli Venezia Giulia Regione Lazio Regione Liguria Regione Lombardia Regione Marche Regione Molise: Provincia di Campobasso Regione Piemonte Regione Puglia: Province di Bari, Barletta-Andria-Trani, Brindisi, Lecce Regione Sardegna Regione Toscana Regione Trentino — Alto Adige Regione Umbria Regione Valle d’Aosta Regione Veneto |
+| [▼M10](http://publications.europa.eu/resource/celex/32024R1332) |  |
+| Itália | Regione Abruzzo: Provincia di Pescara, Teramo Regione Abruzzo: Provincia di Matera Regione Calabria: Provincia di Vibo Valentia Regione Campania: Provincia di Avellino, Benevento, Napoli Regione Emilia-Romagna Regione Friuli Venezia Giulia Regione Lazio Regione Liguria Regione Lombardia Regione Marche Regione Molise: Provincia di Campobasso Regione Piemonte Regione Puglia: Provincia di Bari, Barletta-Andria-Trani, Brindisi, Lecce Regione Sicilia: Provincia de Agrigento Regione Sardegna Regione Toscana Regione Trentino — Alto Adige Regione Umbria Regione Valle d’Aosta Regione Veneto |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Chipre | Todo o território |
 | Letónia | Todo o território |

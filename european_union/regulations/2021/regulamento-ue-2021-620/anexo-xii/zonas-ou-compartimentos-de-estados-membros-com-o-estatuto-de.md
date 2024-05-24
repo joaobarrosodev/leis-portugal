@@ -1,8 +1,12 @@
 ### zonas ou compartimentos de Estados-Membros com o estatuto de indemnidade de SHV em que a bacia hidrográfica que abastece essas zonas ou compartimentos do Estado-Membro é partilhada com outro Estado-Membro ou com um país terceiro
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/dfd06079-db17-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#E0009) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/a61b144c-2da9-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0009) | Território |
 | --- | --- |
-| Dinamarca | Todo o território continental |
+| [▼M10](http://publications.europa.eu/resource/celex/32024R1332) |  |
+| Dinamarca | Todo o território |
+| [▼M10](http://publications.europa.eu/resource/celex/32024R1332) |  |
+| Estónia | Todo o território |
+| [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Irlanda | Todo o território |
 | Chipre | Todo o território continental |
 | [▼M5](http://publications.europa.eu/resource/celex/32023R0150) |  |

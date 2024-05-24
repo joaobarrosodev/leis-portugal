@@ -5,7 +5,8 @@
 | Bulgária | Todo o território |
 | Grécia | Todo o território |
 | Hungria | Todo o território |
+| [▼M10](http://publications.europa.eu/resource/celex/32024R1332) |  |
+| Itália | Regione Abruzzo: Provincia dell’Aquila, di Chieti Regione Basilicata: Provincia di Potenza Regione Calabria: Provincia di Catanzaro, Cosenza, Crotone, Reggio Calabria Regione Campania: Provincia di Caserta, Salerno Regione Molise: Provincia di Isernia Regione Puglia: Provincia di Foggia, Taranto Regione Sicilia, exceto a Provincia de Agrigento |
 | [▼M6](http://publications.europa.eu/resource/celex/32023R1071) |  |
-| Itália | Regione Abruzzo: Provincia dell’Aquila, di Chieti Regione Basilicata: Provincia di Potenza Regione Calabria: Provincia di Catanzaro, Cosenza, Crotone, Reggio Calabria Regione Campania: Provincia di Caserta, Salerno Regione Molise: Provincia di Isernia Regione Puglia: Provincia di Foggia, Taranto Regione Sicilia |
 | Portugal | Distritos Beja, Braga, Braganca, Evora, Lisboa, Portalegre, Porto, Viana do Castelo, Vila Real Região Autónoma da Madeira Região Autónoma dos Açores: Ilha de São Miguel |
 | [▼M3](http://publications.europa.eu/resource/celex/32022R0214) |  |

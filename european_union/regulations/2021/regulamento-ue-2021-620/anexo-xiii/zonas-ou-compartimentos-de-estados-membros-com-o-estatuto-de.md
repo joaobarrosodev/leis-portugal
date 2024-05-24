@@ -1,13 +1,15 @@
 ### zonas ou compartimentos de Estados-Membros com o estatuto de indemnidade de NHI em que a bacia hidrográfica que abastece essas zonas ou compartimentos do Estado-Membro é partilhada com outro Estado-Membro ou com um país terceiro
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/dfd06079-db17-11ee-b9d9-01aa75ed71a1.0020.02/DOC_1#E0010) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/a61b144c-2da9-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0010) | Território |
 | --- | --- |
 | [▼M3](http://publications.europa.eu/resource/celex/32022R0214) ————— |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32024R1332) |  |
+| Estónia | Todo o território |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Irlanda | Todo o território |
 | Chipre | Todo o território continental |
-| [▼M5](http://publications.europa.eu/resource/celex/32023R0150) |  |
-| Finlândia | Todo o território, exceto no que se refere ao seguinte: 1) Compartimento costeiro constituído pelas partes dos municípios de Föglö, Lumparland, Lemland e Vårdö situadas num círculo com um raio de 19,331 quilómetros, centrado nas coordenadas WGS84 lat. 59,975253701°, long. 20,454027317° 2) Compartimento costeiro constituído pelas partes dos municípios de Eckerö e Hammarland, situadas num círculo com um raio de 10 quilómetros, centrado nas coordenadas WGS84 lat. 60,207175390°, long. 19,507907780° |
+| [▼M10](http://publications.europa.eu/resource/celex/32024R1332) |  |
+| Finlândia | Todo o território exceto o compartimento costeiro constituído pelas partes dos municípios de Eckerö e Hammarland, situadas num círculo com um raio de 10 quilómetros, centrado nas coordenadas WGS84 lat. 60,207175390°, long. 19,507907780° |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Suécia | Todo o território |
 | Reino Unido (Irlanda do Norte) | Irlanda do Norte |

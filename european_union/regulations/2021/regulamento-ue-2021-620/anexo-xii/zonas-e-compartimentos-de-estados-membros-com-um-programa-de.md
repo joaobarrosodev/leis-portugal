@@ -2,4 +2,5 @@
 
 | Estado-Membro | Território | Data da aprovação inicial a que se refere o artigo 49.º, n.º 2, do Regulamento Delegado (UE) 2020/689 |
 | --- | --- | --- |
-| Estónia | Todo o território | 21 de abril de 2021 |
+| [▼M10](http://publications.europa.eu/resource/celex/32024R1332) ————— |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |  |
