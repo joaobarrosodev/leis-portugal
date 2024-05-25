@@ -172,6 +172,6 @@
 
 [Anexo XIII — Instruções/Orientações para Avaliação dos Requisitos - Suínos](anexo-xiii/anexo.md)
 
-[Anexo XIV — (a que se refere o artigo 48.º)](anexo-xiv/anexo.md)
+[Anexo XIV — Caracterização das Áreas ou Elementos com interesse ecológico ou ambiental e respetivo equivalente de superfície de interesse ecológico ou ambiental](anexo-xiv/anexo.md)
 
 [Anexo XV — Tabela de ligação entre intervenções e indicadores de resultado](anexo-xv/anexo.md)

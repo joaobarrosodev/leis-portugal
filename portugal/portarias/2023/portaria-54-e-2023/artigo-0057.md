@@ -20,9 +20,13 @@
 
 10 - No PU de 2023, o plano de alimentação previsto na alínea b) do n.º 1 do artigo 36.º pode ser entregue até ao dia 9 de outubro.
 
-11 - Para o ano de 2024, no caso de explorações com terra arável elegível superior a 10 hectares, o cumprimento da subalínea i) da alínea b) do n.º 1 do artigo 48.º pode ser realizado nos termos do disposto no n.º 4 do artigo 7.º da Portaria n.º 54-Q/2023 até ao máximo de 3 % da terra arável.
+11 - (Revogado.)
 
 12 - No PU do ano de 2024, a aprovação do plano previsto na alínea b) do artigo 30.º e a validação do plano previsto na alínea b) do n.º 1 do artigo 36.º podem ser efetuadas até à data limite de submissão do PU.
+
+13 - Para o ano 2024, no caso de explorações com terra arável elegível superior a 10 hectares, a subalínea i) da alínea b) do n.º 1 do artigo 48.º é cumprida através de uma superfície equivalente de interesse ecológico e ambiental igual ou superior a 4 % da área total de terra arável.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 155-A/2024/1 - Diário da República n.º 101/2024, Suplemento, Série I de 2024-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/155-a-2024-865926874), em vigor a partir de 2024-05-25, produz efeitos a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 153/2024/1 - Diário da República n.º 85/2024, Série I de 2024-05-02](https://diariodarepublica.pt/dr/detalhe/portaria/153-2024-863401418), em vigor a partir de 2024-05-03, produz efeitos a partir de 2024-01-01
 
