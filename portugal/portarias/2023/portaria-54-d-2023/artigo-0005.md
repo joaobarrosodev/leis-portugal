@@ -28,7 +28,7 @@ b) A qualquer superfície da exploração que tenha dado direito a pagamentos do
 
 c) Aos elementos lineares e de paisagem, árvore isolada, caminho agrícola, linha de água, muro de pedra posta, sebe, vala de drenagem sem revestimento, vala de rega sem revestimento, conforme definidos no diploma que estabelece a «Nomenclatura das Ocupações Culturais», desde que tais elementos não ocupem mais de 50 % da área útil da parcela, e não prejudiquem significativamente o desempenho da atividade agrícola devido à superfície que ocupam na parcela agrícola;
 
-d) Aos elementos paisagísticos que constam do diploma que estabelece a «Nomenclatura das Ocupações Culturais», desde que sejam utilizados para efeitos do cumprimento do disposto nas BCAA 8.1 - Percentagem mínima de superfície agrícola dedicada a áreas não produtivas ou elementos de paisagem e BCAA 8.2 - Manutenção das características da paisagem;
+d) Aos elementos paisagísticos que constam do diploma que estabelece a ‘Nomenclatura das Ocupações Culturais’, desde que sejam utilizados para efeitos do cumprimento do disposto na BCAA 8.2 - Manutenção das características da paisagem;
 
 e) Às áreas envolventes das subparcelas das culturas permanentes, incluindo as cabeceiras.
 
@@ -43,6 +43,8 @@ b) Estejam associados à marca de exploração do baldio e sejam residentes nos 
 8 - A comunicação referida no número anterior deve ser realizada com uma antecedência mínima de 10 dias úteis, devendo incluir a identificação das subparcelas onde essas atividades são desenvolvidas, a data de início, a duração e a finalidade das mesmas.
 
 9 - A título excecional, no ano de 2023, os agricultores que submetam o PU após o dia 31 de maio de 2023 devem ter as subparcelas candidatas à respetiva ajuda à sua disposição na última data prevista para a submissão do PU.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 155-A/2024/1 - Diário da República n.º 101/2024, Suplemento, Série I de 2024-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/155-a-2024-865926874), em vigor a partir de 2024-05-25, produz efeitos a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 80-C/2024/1 - Diário da República n.º 45/2024, Suplemento, Série I de 2024-03-04](https://diariodarepublica.pt/dr/detalhe/portaria/80-c-2024-854130987), em vigor a partir de 2024-03-05, produz efeitos a partir de 2024-01-01
 
