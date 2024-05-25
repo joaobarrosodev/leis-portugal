@@ -27,3 +27,5 @@ ii) O incumprimento se dever a uma ordem de uma autoridade pública.
 Para efeitos do primeiro parágrafo, alínea a), entende-se por «cedência» qualquer tipo de transação pela qual as terras agrícolas ou uma exploração agrícola ou parte delas, deixam de estar à disposição do cedente.
 
 3. A aplicação de sanções administrativas não afeta a legalidade e a regularidade das despesas às quais se aplicam.
+
+4. No caso das explorações com uma dimensão máxima não superior a 10 ha de superfície agrícola declarada em conformidade com o artigo 69.º, n.º 1, os agricultores ficam isentos das sanções a que se referem os n.^os^ 1, 2 e 3 do presente artigo e o artigo 85.º.
