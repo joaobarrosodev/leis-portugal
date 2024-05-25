@@ -6,7 +6,7 @@
 
 2.
 
-Os operadores [**►M1**](http://publications.europa.eu/resource/celex/32013R0800) de CAT**◄** devem cumprir as disposições pertinentes do anexo V quando operam:
+Os operadores [**►M1**](http://publications.europa.eu/resource/celex/32013R0800) —————**◄** devem cumprir as disposições pertinentes do anexo V quando operam:
 
 a) Aviões e helicópteros usados para realizar:
 
@@ -24,7 +24,7 @@ c) Aviões bimotor usados para realizar operações prolongadas (ETOPS) de trans
 
 d) Helicópteros usados para realizar operações de transporte aéreo comercial com a ajuda de sistemas de visão noturna (NVIS);
 
-e) Helicópteros com guincho usados para realizar operações de transporte aéreo comercial (HHO); [**►M9**](http://publications.europa.eu/resource/celex/32016R1199) e**◄**
+e) Helicópteros com guincho usados para realizar operações de transporte aéreo comercial (HHO); [**►M9**](http://publications.europa.eu/resource/celex/32016R1199) —————**◄**
 
 f) Helicópteros usados para realizar operações de transporte aéreo comercial no contexto de serviços de emergência médica (HEMS); e
 

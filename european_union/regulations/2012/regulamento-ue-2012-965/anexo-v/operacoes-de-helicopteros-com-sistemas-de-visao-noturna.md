@@ -20,7 +20,7 @@ c) *Iluminação da aeronave compatível com os NVIS.* Para atenuar os sinais de
 
 d) *Equipamento complementar NVIS.* Deve ser previsto o seguinte equipamento complementar NVIS: 1) Uma fonte de alimentação de apoio ou secundária para os óculos de visão noturna (NVG); 2) Um capacete com os NVG adequados;
 
-e) Os NVG obrigatórios num voo NVIS devem ser todos do mesmo tipo, geração e modelo.
+e) Todos os NVG exigidos num voo NVIS devem pertencer à mesma classe de filtro e prever uma acuidade visual suficientemente equivalente.
 
 f) *Aeronavegabilidade permanente* 1) Os procedimentos para a aeronavegabilidade permanente devem conter as informações necessárias para a realização de operações de manutenção e inspeções dos equipamentos NVIS instalados no helicóptero e abranger, no mínimo: i) as superfícies transparentes e o pára-brisas do helicóptero, ii) as luzes NVIS, iii) os NVG, e iv) qualquer equipamento suplementar de apoio às operações NVIS. 2) Qualquer modificação ou operação de manutenção subsequente da aeronave deve ser conforme com o certificado de aeronavegabilidade NVIS.
 

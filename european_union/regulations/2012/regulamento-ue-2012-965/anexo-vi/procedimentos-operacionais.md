@@ -276,7 +276,7 @@ b) O local de aterragem previsto for isolado e:
 
 i) um teto de nuvens de pelo menos 120 m (400 pés) acima do mínimo associado ao procedimento de aproximação por instrumentos, e
 
-ii) uma visibilidade mínima de 1 500 m acima do mínimo associado ao procedimento. [**►M9**](http://publications.europa.eu/resource/celex/32016R1199) e**◄**
+ii) uma visibilidade mínima de 1 500 m acima do mínimo associado ao procedimento. [**►M9**](http://publications.europa.eu/resource/celex/32016R1199) —————**◄**
 
 O piloto-comandante deve assegurar a disponibilidade de meios suficientes para navegar e aterrar no aeródromo de destino ou em qualquer aeródromo alternativo de destino em caso de perda de capacidade para a operação de aproximação e de aterragem pretendida.
 

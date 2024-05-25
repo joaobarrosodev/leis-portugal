@@ -60,7 +60,7 @@ v) toda a bagagem de mão e de porão e toda a carga estão adequadamente carreg
 
 vi) as limitações operacionais da aeronave especificadas no seu manual de voo (AFM) não serão excedidas em momento algum durante o voo,
 
-vii) todos os tripulantes de voo são titulares de uma licença válida em conformidade com o Regulamento (UE) n.º 1178/2011, [**►M9**](http://publications.europa.eu/resource/celex/32016R1199) e**◄**
+vii) todos os tripulantes de voo são titulares de uma licença válida em conformidade com o Regulamento (UE) n.º 1178/2011, [**►M9**](http://publications.europa.eu/resource/celex/32016R1199) —————**◄**
 
 viii) os tripulantes de voo estão devidamente qualificados e cumprem os requisitos em matéria de habilitações e de experiência recente, [**►M9**](http://publications.europa.eu/resource/celex/32016R1199) e**◄**
 

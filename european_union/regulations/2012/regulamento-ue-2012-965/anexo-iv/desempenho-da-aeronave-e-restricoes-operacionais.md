@@ -830,13 +830,13 @@ a) A partir da extremidade da TODRH, com uma falha do motor crítico detetada no
 
 b) Ao demonstrar o cumprimento do disposto na alínea a), devem ser tidos em conta os parâmetros adequados definidos na secção CAT.POL.H.105, alínea c), no aeródromo ou local de operação de partida.
 
-a) A massa do helicóptero e a trajetória de voo em qualquer segmento da rota, com o motor crítico inoperacional e as condições meteorológicas previstas para o voo, devem permitir cumprir o disposto nos pontos 1), 2) ou 3):
+a) A massa do helicóptero e a trajetória de voo em qualquer segmento da rota, com o motor crítico inoperacional e as condições meteorológicas previstas para o voo, devem permitir cumprir o disposto nos seguintes pontos:
 
-1) Sempre que se preveja que o voo será realizado em qualquer momento sem contacto visual com a superfície, a massa do helicóptero deve permitir um gradiente mínimo de subida de 50 pés por minuto com o motor crítico inoperacional a uma altitude mínima de 300 m (1 000 pés) ou de 600 m (2 000 pés) nas zonas montanhosas, acima de todo o terreno e de todos os obstáculos ao longo da rota num raio de 9,3 km (5 milhas náuticas) de cada lado da rota programada.
+1) Sempre que se preveja que o voo será realizado em qualquer momento sem contacto visual com a superfície, a massa do helicóptero deve permitir um gradiente mínimo de subida de 50 pés por minuto com o motor crítico inoperacional a uma altitude mínima de 300 m (1 000 pés) ou de 600 m (2 000 pés) nas zonas montanhosas, acima de todo o terreno relevante e de todos os obstáculos ao longo da rota;
 
-2) Sempre que se preveja que o voo será realizado sem contacto visual com a superfície, a trajetória de voo deve permitir que o helicóptero prossiga o voo desde a altitude de cruzeiro até uma altura de 300 m (1 000 pés) acima do local onde pode ser efetuada a aterragem em conformidade com a secção CAT.POL.H.220. A trajetória de voo deve estar livre de obstáculos a uma altura vertical mínima de 300 m (1 000 pés) ou de 600 m (2 000 pés) nas zonas montanhosas, acima de todo o terreno e de quaisquer obstáculos ao longo da rota num raio de 9,3 km (5 milhas náuticas) de cada lado da rota programada. Podem ser utilizadas técnicas de descida gradual.
+2) Sempre que se preveja que o voo será realizado sem contacto visual com a superfície, a trajetória de voo deve permitir que o helicóptero prossiga o voo desde a altitude de cruzeiro até uma altura de 300 m (1 000 pés) acima do local onde pode ser efetuada a aterragem em conformidade com a secção CAT.POL.H.220; a trajetória de voo deve estar livre de obstáculos a uma altura vertical mínima de, pelo menos, 300 m (1 000 pés) ou de 600 m (2 000 pés) nas zonas montanhosas, acima de todo o terreno e de quaisquer obstáculos ao longo da rota; Podem ser utilizadas técnicas de descida gradual;
 
-3) Sempre que se preveja que o voo será realizado em VMC com contacto visual com a superfície, a trajetória de voo deve permitir que o helicóptero prossiga o voo desde a altitude de cruzeiro até uma altura de 300 m (1 000 pés) acima do local onde pode ser efetuada a aterragem em conformidade com a secção CAT.POL.H.220, sem, em nenhum momento, voar abaixo da altitude mínima de voo adequada. Devem ser tidos em conta os obstáculos existentes num raio de 900 m de cada lado da rota;
+3) Sempre que se preveja que o voo será realizado em VMC com contacto visual com a superfície, a trajetória de voo deve permitir que o helicóptero prossiga o voo desde a altitude de cruzeiro até uma altura de 300 m (1 000 pés) acima do local onde pode ser efetuada a aterragem em conformidade com a secção CAT.POL.H.220, sem, em nenhum momento, voar abaixo da altitude mínima de voo adequada; Os obstáculos devem ser considerados a uma distância de ambos os lados da rota, tal como especificado para efeitos de determinação da altitude mínima de voo em VFR.
 
 b) Ao demonstrar o cumprimento do disposto na alínea a), pontos 2) ou 3):
 
@@ -847,8 +847,6 @@ b) Ao demonstrar o cumprimento do disposto na alínea a), pontos 2) ou 3):
 3) O alijamento de combustível é planeado de modo a manter a quantidade necessária para chegar ao aeródromo ou local de operação com as reservas de combustível requeridas e aplicando um procedimento seguro; e
 
 4) Não foi planeado qualquer alijamento de combustível a menos de 1 000 pés acima do solo.
-
-c) As margens de largura previstas na alínea a), pontos 1) e 2), devem ser aumentadas para 18,5 km (10 milhas náuticas) se não for possível manter a precisão de navegação em 95 % do tempo de voo total.
 
 a) A massa do helicóptero na aterragem à hora prevista de aterragem não deve exceder a massa máxima indicada no AFM para o procedimento a aplicar;
 
@@ -866,7 +864,7 @@ e) A parte da aterragem desde o LDP até ao toque na zona de aterragem deve ser 
 
 a) As operações com destino a/partida de um sítio de interesse público (PIS) podem ser realizadas na classe de desempenho 2 sem cumprir o disposto nas secções CAT.POL.H.310, alínea b), ou CAT.POL.H.325, alínea b), desde que sejam satisfeitas as seguintes condições:
 
-1) O PIS era utilizado antes de 1 de julho de 2002;
+1) O sítio foi estabelecido como sítio de interesse público antes de 1 de julho de 2002, ou foi estabelecido como sítio de interesse público antes de 28 de outubro de 2014 e uma derrogação concedida ao abrigo do artigo 6.º, n.º 6, foi notificada à Comissão e à Agência antes de 14 de junho de 2023;
 
 2) A dimensão do PIS ou a envolvente do obstáculo não permitem cumprir os requisitos para as operações da classe de desempenho 1;
 
@@ -880,7 +878,9 @@ a) As operações com destino a/partida de um sítio de interesse público (PIS)
 
 b) O manual de operações deve definir procedimentos específicos para os PIS, de modo a minimizar o período durante o qual existe perigo para os ocupantes do helicóptero e para as pessoas em terra em caso de falha de motor durante a descolagem ou a aterragem;
 
-c) O manual de operações deve incluir, para cada PIS, um diagrama ou fotografia anotada, que mostra os principais aspetos, as dimensões, a não-conformidade com os requisitos para a classe de desempenho 1, os riscos principais e o plano de contingência em caso de incidente.
+c) O manual de operações deve conter, para cada PIS, todos os seguintes elementos: um diagrama ou uma fotografia anotada que mostre os principais aspetos, as dimensões, a não conformidade com os requisitos da classe de desempenho 1, os principais perigos e o plano de contingência em caso de incidente.
+
+d) O operador deve manter atualizadas as informações fornecidas na alínea c) e notificar quaisquer alterações às mesmas à autoridade competente. Quando as operações forem realizadas noutro Estado-Membro, o operador deve igualmente notificar a autoridade desse Estado.
 
 Os helicópteros operados na classe de desempenho 2 devem ser certificados na categoria A, ou equivalente, conforme definido pela Agência.
 
@@ -996,17 +996,17 @@ a) A massa do helicóptero à aterragem na hora prevista de aterragem deve ser o
 
 b) Sem prejuízo do disposto na secção CAT.POL.H.400, alínea b), em caso de falha de motor, o helicóptero deve dispor de capacidade para efetuar uma aterragem forçada em segurança.
 
-a) As operações com helicópteros de turbina e com uma MOPSC igual ou inferior a seis lugares de passageiros, em ambiente hostil não congestionado, sem garantia de capacidade de aterragem forçada em segurança, só podem ser realizadas se o operador for titular de uma aprovação da autoridade competente, após uma avaliação dos riscos para a segurança. Antes de realizar essas operações noutro Estado-Membro, o operador deve obter uma autorização da autoridade competente desse Estado;
+a) As operações com helicópteros de turbina e com uma MOPSC igual ou inferior a seis lugares de passageiros, em ambiente hostil não congestionado, sem garantia de capacidade de aterragem forçada em segurança, só podem ser realizadas se o operador for titular de uma aprovação da autoridade competente, após uma avaliação dos riscos para a segurança. Antes de realizar essas operações noutro Estado-Membro, o operador deve obter uma autorização da autoridade competente desse Estado.
 
 b) Para obter e manter tal aprovação, o operador:
 
-1) Só pode realizar essas operações nas áreas e condições especificadas na aprovação;
+1) Deve realizar apenas as operações referidas na alínea a) nas zonas e nas condições especificadas na aprovação;
 
-2) Deve abster-se de realizar essas operações ao abrigo de uma aprovação HEMS;
+2) INTENCIONALMENTE DEIXADO EM BRANCO
 
-3) Deve demonstrar que as limitações do helicóptero, ou outras considerações justificáveis, impedem o cumprimento dos critérios de desempenho adequados; e
+3) Deve demonstrar que as limitações do helicóptero, ou outras considerações justificáveis, impedem o cumprimento dos critérios de desempenho adequados;
 
-4) Deve ser titular de uma aprovação ao abrigo da secção CAT.POL.H.305, alínea b);
+4) Deve ser titular de uma aprovação ao abrigo da secção CAT.POL.H.305, alínea b).
 
 c) Sem prejuízo do disposto na secção CAT.IDE.H.240, essas operações podem ser realizadas sem recurso a equipamento de oxigénio suplementar, desde que a altitude da cabina não seja superior a 10 000 pés durante um período superior a 30 minutos e nunca exceda os 13 000 pés de altitude de pressão.
 

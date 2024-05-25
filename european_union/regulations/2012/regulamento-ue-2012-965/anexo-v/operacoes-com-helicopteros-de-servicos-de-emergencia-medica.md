@@ -8,25 +8,39 @@ b) Para obter a aprovação da autoridade competente, o operador deve:
 
 2) Demonstrar à autoridade competente o cumprimento dos requisitos constantes da presente subparte.
 
+a) As operações HEMS HEC podem ser realizadas com:
+
+1) Um guincho de helicóptero, nas condições prescritas na subparte I (operações de helicóptero com guincho); ou
+
+2) Uma linga para cargas, nas condições prescritas na alínea b).
+
+b) Para as operações HEMS HEC realizadas com uma linga para cargas, o operador deve:
+
+1) Cumprir os requisitos da secção SPO.SPEC.HEC.105 do anexo VIII;
+
+2) Utilizar um gancho de carga duplo aprovado ou um sistema de gancho de carga aprovado de acordo com uma norma de aeronavegabilidade pertinente;
+
+3) Limitar as operações à fase técnica do voo para socorrer feridos, doentes ou pessoas em perigo, ou para transportar pessoas que sejam necessárias para a missão;
+
+4) Assegurar que os membros da tripulação técnica que operam a linga estejam adequadamente equipados, treinados, controlados e informados;
+
+5) Desenvolver procedimentos operativos normalizados (PON) HEMS HEC específicos, na sequência da avaliação dos riscos referida na secção SPA.HEMS.140;
+
+6) Assegurar que todos os tripulantes de voo envolvidos em operações HEMS HEC têm experiência e formação e foram submetidos a um controlo, estando aptos para efetuar operações HEMS HEC, além de possuírem experiência recente nesse tipo de atividades.
+
 A instalação de equipamento médico específico ao helicóptero e a introdução de quaisquer modificações posteriores, assim como, se pertinente, o funcionamento do mesmo, devem ser aprovados em conformidade com o [**►M4**](http://publications.europa.eu/resource/celex/32014R0379) Regulamento (UE) n.º 748/2012 da Comissão**◄**.
 
 Além dos requisitos previstos na secção CAT.IDE.H, os helicópteros utilizados em voos HEMS devem dispor de equipamento de comunicações que permita estabelecer comunicações bidirecionais com a organização a quem são prestados serviços HEMS e, se possível, comunicar com o pessoal dos serviços de emergência em terra.
 
-a) Os voos HEMS operados nas classes de desempenho 1 e 2 devem cumprir os mínimos meteorológicos indicados no quadro 1 para o despacho e a fase em rota. Durante a fase em rota, se as condições meteorológicas se situarem abaixo do teto de nuvens ou da visibilidade mínima indicada, os helicópteros certificados apenas para voos VMC devem abandonar o voo ou regressar à base. Os helicópteros equipados e certificados para operações em condições meteorológicas de voo por instrumentos (IMC) podem abandonar o voo, regressar à base ou passar, em todos os aspetos, para um voo de acordo com regras de voo por instrumentos (IFR), desde que a tripulação de voo seja devidamente qualificada para o efeito.
+a) Os voos HEMS operados em VFR devem cumprir os mínimos meteorológicos específicos do HEMS para a fase de expedição e de rota do voo HEMS.
 
-| 2 PILOTOS | 1 PILOTO |  |  |
-| --- | --- | --- | --- |
-| DIA |  |  |  |
-| Teto | Visibilidade | Teto | Visibilidade |
-| a partir de 500 pés | Conforme definido nos mínimos VFR aplicáveis no espaço aéreo | a partir de 500 pés | Conforme definido nos mínimos VFR aplicáveis no espaço aéreo |
-| 499-400 pés | 1 000 m [(^*1^)](http://publications.europa.eu/resource/cellar/e94d6a34-5c5e-11ee-9220-01aa75ed71a1.0014.02/DOC_1#E0086) | 499-400 pés | 2 000 m |
-| 399-300 pés | 2 000 m | 399-300 pés | 3 000 m |
-| NOITE |  |  |  |
-| Teto de nuvens | Visibilidade | Teto de nuvens | Visibilidade |
-| 1 200 pés [(^*2^)](http://publications.europa.eu/resource/cellar/e94d6a34-5c5e-11ee-9220-01aa75ed71a1.0014.02/DOC_1#E0087) | 2 500 m | 1 200 pés [(^*2^)](http://publications.europa.eu/resource/cellar/e94d6a34-5c5e-11ee-9220-01aa75ed71a1.0014.02/DOC_1#E0087) | 3 000 m |
-| (^*1^) Durante a fase em rota, a visibilidade pode baixar para 800 m durante períodos curtos e com terra à vista, se o helicóptero for manobrado a uma velocidade que permita avistar eventuais obstáculos e evitar uma colisão. (^*2^) Durante a fase em rota, o teto de nuvens pode baixar para 1 000 pés durante períodos curtos. |  |  |  |
+b) Se, durante a fase em rota, as condições meteorológicas se situarem abaixo do teto de nuvens ou da visibilidade mínima, os helicópteros certificados apenas para voos VMC devem abandonar o voo ou regressar à base. Os helicópteros equipados e certificados para operações em condições meteorológicas de voo por instrumentos (IMC) podem abandonar o voo, regressar à base ou passar, em todos os aspetos, para um voo de acordo com regras de voo por instrumentos (IFR), desde que a tripulação de voo seja devidamente qualificada para o efeito.
 
-b) Os mínimos meteorológicos para o despacho e a fase em rota de um voo HEMS operado na classe de desempenho 3 são um teto de nuvens de 600 pés e uma visibilidade de 1 500 m. A visibilidade pode baixar para 800 m durante períodos curtos e com terra à vista, se o helicóptero for manobrado a uma velocidade que permita avistar eventuais obstáculos e evitar uma colisão.
+c) Os mínimos de operação VFR devem ser os definidos pelos requisitos de espaço aéreo aplicáveis, exceto nos seguintes casos em que podem ser utilizados limites máximos, visibilidade e distâncias verticais reduzidos em relação aos obstáculos:
+
+1) Operações multipiloto;
+
+2) Operações monopiloto com um membro da tripulação técnica sentado num banco da frente virado para a frente, devidamente qualificado e incumbido de atenuar o risco adicional.
 
 a) As operações da classe de desempenho 3 não podem ser realizadas num ambiente hostil;
 
@@ -54,9 +68,13 @@ b) *Pessoal dos serviços de emergência de terra*. O operador deve adotar todas
 
 c) *Pacientes*. Sem prejuízo do disposto na secção CAT.OP.MPA.170, só são fornecidas informações se o seu estado clínico o permitir.
 
-a) O operador deve certificar-se de que, no âmbito do processo de análise e de gestão dos riscos, são atenuados os riscos associados ao ambiente HEMS, especificando no manual de operações: a seleção, composição e formação das tripulações; os níveis de equipamento e critérios de despacho e os procedimentos e mínimos operacionais, de modo a obter uma descrição adequada das operações normais e potencialmente anormais, bem como garantir uma redução dos riscos que lhes estão associados;
+a) O operador deve avaliar, atenuar e minimizar os riscos associados ao ambiente HEMS no âmbito do seu processo de análise e gestão dos riscos. o operador deve descrever, no manual de operações, as medidas de atenuação, incluindo os procedimentos operacionais.
 
-b) A organização a quem são prestados os serviços HEMS deve ter acesso aos excertos relevantes do manual de operações.
+b) O operador deverá assegurar-se de que o comandante do HEMS avalia os riscos inerentes associados à missão HEMS específica.
+
+c) Sem prejuízo do disposto na secção CAT.OP.MPA.175 do anexo IV, o operador não precisa de completar um plano de voo operacional se a missão HEMS incluir um voo a partir de ou com destino a um local de operação HEMS não pré-vigiado.
+
+d) A organização para a qual o operador realiza operações HEMS deve ter acesso aos excertos relevantes do manual de operações.
 
 a) Se a tripulação for obrigada a estar de prevenção com um tempo de reação inferior a 45 minutos, devem ser disponibilizadas instalações adequadas na proximidade da base de operações;
 
@@ -67,5 +85,7 @@ Em alternativa à subsecção CAT.OP.MPA.191, alíneas b), c) e d), quando a mis
 a) Um tempo de voo de 30 minutos à velocidade máxima; ou
 
 b) Um tempo de voo de 20 minutos à velocidade máxima durante o dia, ao operar numa área que proporcione locais de operação contínuos e adequados.
+
+O operador deve estabelecer e manter um sistema de seguimento da aeronave para as operações HEMS ao longo de todo o período da missão HEMS.
 
 Deve ser previsto um procedimento de reabastecimento com os rotores parados ou com os rotores ligados, em conformidade com a subsecção CAT.OP.MPA.200 «Reabastecimento ou extração especial de combustível da aeronave».

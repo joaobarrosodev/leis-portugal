@@ -1,6 +1,10 @@
 #### APROXIMAÇÕES E PARTIDAS POINT-IN-SPACE DE HELICÓPTEROS COM MÍNIMOS VFR REDUZIDOS (PINS-VFR)
 
-a) O operador só pode utilizar mínimos de operação de regras de voo visual reduzidos mediante a aprovação da autoridade competente.
+a) O operador só deverá utilizar mínimos de operação VFR quando estiverem preenchidas ambas as seguintes condições:
+
+1) As operações não são realizadas ao abrigo de uma aprovação HEMS;
+
+2) O operador obteve a aprovação prévia da autoridade competente.
 
 b) Os mínimos de operação VFR reduzidos aplicam-se apenas a um voo de helicóptero que inclua um segmento operado em IFR e apenas num dos seguintes casos:
 

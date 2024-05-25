@@ -20,9 +20,13 @@ b) Antes de atribuir funções aos membros da tripulação técnica que prestam 
 
 a) O operador deve estabelecer um programa de formação em conformidade com os requisitos aplicáveis da presente subparte, que deve abranger as obrigações e as responsabilidades que incumbem à tripulação técnica;
 
-b) Após a conclusão da formação inicial, da formação de conversão do operador, da formação em diferenças e da formação periódica, os tripulantes técnicos devem ainda ser submetidos a controlos para demonstrar a sua proficiência na execução de procedimentos normais e de emergência;
+b) Após a conclusão da formação inicial, da conversão do operador e da formação em diferenças, e na sequência de quaisquer voos de familiarização necessários, cada membro da tripulação técnica deve ser submetido a um controlo para demonstrar a sua competência na execução de procedimentos normais e de emergência;
 
-c) A formação e os controlos relativos a cada curso devem ser conduzidos por pessoal devidamente qualificado e com experiência das matérias a tratar. O operador deve comunicar à autoridade competente o pessoal responsável pela realização dos controlos.
+c) A formação e os controlos relativos a cada curso devem ser conduzidos por pessoal devidamente qualificado e com experiência das matérias a tratar. O operador deve comunicar à autoridade competente o pessoal responsável pela realização dos controlos;
+
+d) Os controlos que acompanham a formação de conversão do operador e quaisquer voos de familiarização necessários devem ter lugar antes de operarem como tripulantes técnicos necessários nas operações HEMS, HHO ou NVIS;
+
+e) A validade do controlo do membro da tripulação técnica para demonstrar a sua competência na execução dos procedimentos normais e de emergência é de 12 meses de calendário.
 
 Antes de frequentar a formação de conversão do operador, os tripulantes técnicos devem completar uma formação inicial, que inclui:
 
@@ -56,7 +60,7 @@ a) Caso o equipamento ou os procedimentos para os tipos ou variantes de aparelho
 
 b) O operador deve indicar no manual de operações em que circunstâncias é necessário efetuar uma formação em diferenças.
 
-Uma vez concluída a formação de conversão do operador, os tripulantes técnicos devem efetuar voos de familiarização previamente à realização de operações HEMS, HHO ou NVIS como membros da tripulação técnica.
+Se a formação de conversão do operador não incluir formação numa aeronave/FSTD, cada membro da tripulação técnica deverá efetuar voos de familiarização.
 
 a) De 12 em 12 meses, a tripulação técnica deve receber formação periódica pertinente para o tipo ou classe da aeronave e do equipamento que opera. Todas as fases adequadas da formação periódica devem incluir módulos de CRM;
 

@@ -60,7 +60,7 @@ iii) os instrumentos e equipamento necessários para a realização do voo estã
 
 iv) A massa da aeronave e a localização do seu centro de gravidade permitem realizar o voo dentro dos limites prescritos nos documentos de aeronavegabilidade,
 
-v) todos os equipamentos e bagagens estão adequadamente carregados e acondicionados, [**►M9**](http://publications.europa.eu/resource/celex/32016R1199) e**◄**
+v) todos os equipamentos e bagagens estão adequadamente carregados e acondicionados, [**►M9**](http://publications.europa.eu/resource/celex/32016R1199) —————**◄**
 
 vi) as limitações operacionais da aeronave especificadas no manual de voo (AFM) não serão excedidas em momento algum durante o voo; [**►M9**](http://publications.europa.eu/resource/celex/32016R1199) e**◄**
 

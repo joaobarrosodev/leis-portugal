@@ -230,17 +230,27 @@ b) para os helicópteros, significa o tempo total desde que as pás do rotor com
 
 ►M1 60. ◄ «Tripulante HEMS», um membro da tripulação técnica destacado para um voo HEMS para prestar assistência a qualquer pessoa que necessite de cuidados médicos a bordo de um helicóptero e que assiste o piloto durante a missão;
 
-►M1 61. ◄ «Voo HEMS», um voo realizado por um helicóptero ao abrigo de uma aprovação HEMS para facilitar a assistência médica de emergência sempre que seja indispensável uma deslocação rápida e imediata, mediante o transporte de:
+61. «Voo HEMS», um voo efetuado por um helicóptero que opera ao abrigo de uma aprovação HEMS, em que o transporte imediato e rápido é essencial e cujo objetivo é:
 
-a) Pessoal médico;
+a) Facilitar a assistência médica de emergência através do transporte de:
 
-b) Artigos médicos (equipamento, sangue, órgãos, medicamentos); ou
+i) Pessoal médico;
 
-c) Pessoas doentes ou feridas e outras pessoas diretamente envolvidas;
+ii) Artigos médicos (equipamento, sangue, órgãos, medicamentos);
 
-►M1 62. ◄ «Base de operação HEMS», um aeródromo no qual os membros da tripulação HEMS e o helicóptero HEMS podem estar de prevenção para operações HEMS;
+iii) Pessoas doentes ou feridas e outras pessoas diretamente envolvidas;
 
-►M1 63. ◄ «Local de operação HEMS», um local selecionado pelo comandante durante um voo HEMS para realizar operações, aterragens e descolagens de helicópteros com guincho;
+b) Realizar uma operação em que uma pessoa enfrenta um risco iminente ou previsto para a saúde decorrente do ambiente desde que se verifique uma das seguintes condições:
+
+i) Essa pessoa deve ser socorrida ou abastecida com aprovisionamentos;
+
+ii) As pessoas, os animais ou o equipamento têm de ser transportados de/para um local de operações HEMS;
+
+61-A «Operação HEMS HEC»: operações aéreas e em terra destinadas ao transporte de uma ou mais pessoas como carga externa humana («HEC») num voo HEMS;
+
+62. «Base de operações HEMS», um aeródromo no qual os membros da tripulação e o helicóptero HEMS podem estar de prevenção para operações HEMS;
+
+63. «Local de operações HEMS», um local selecionado pelo comandante durante um voo HEMS para uma operação HEMS HEC ou para uma aterragem ou descolagem;
 
 ►M1 64. ◄ «Voo HHO», um voo de helicóptero ao abrigo de uma aprovação HHO, cujo objetivo é facilitar a transferência de pessoas e/ou carga com a ajuda de um guincho;
 
@@ -394,7 +404,7 @@ c) A resposta/capacidade dos meios de busca e salvamento é adequada ao grau de 
 
 95-B. «Sistema de dispositivo simples de transporte de pessoal (“PCDS” simples)», um PCDS que cumpre as seguintes condições:
 
-a) Satisfaz uma norma harmonizada ao abrigo do Regulamento (UE) 2016/425 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/e94d6a34-5c5e-11ee-9220-01aa75ed71a1.0014.02/DOC_1#E0004)) ou da Diretiva 2006/42/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/e94d6a34-5c5e-11ee-9220-01aa75ed71a1.0014.02/DOC_1#E0005));
+a) Satisfaz uma norma harmonizada ao abrigo do Regulamento (UE) 2016/425 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/283b9344-1219-11ef-a251-01aa75ed71a1.0019.02/DOC_1#E0004)) ou da Diretiva 2006/42/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/283b9344-1219-11ef-a251-01aa75ed71a1.0019.02/DOC_1#E0005));
 
 b) Foi concebido para alojar uma única pessoa (por exemplo, um operador de guincho ou gancho, um técnico especializado ou um fotógrafo) no interior da cabina, ou duas pessoas, no máximo, no exterior da cabina;
 
@@ -426,7 +436,7 @@ c) Não se trata de uma estrutura rígida, como uma gaiola, uma plataforma ou um
 
 103-A. «Especificação RNP (desempenho de navegação exigido)», especificação de navegação para operações PBN que inclui um requisito de vigilância e alerta a bordo do desempenho de navegação;
 
-103-B. «Regras do ar», as regras estabelecidas no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/e94d6a34-5c5e-11ee-9220-01aa75ed71a1.0014.02/DOC_1#E0006));
+103-B. «Regras do ar», as regras estabelecidas no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/283b9344-1219-11ef-a251-01aa75ed71a1.0019.02/DOC_1#E0006));
 
 103-C. «Relatório sobre o estado da pista (RCR)», um relatório exaustivo normalizado sobre as condições da superfície da pista e o seu efeito sobre o desempenho à aterragem e à descolagem do avião, descritos por meio dos códigos relativos às condições da pista;
 
@@ -470,7 +480,7 @@ c) Não se trata de uma estrutura rígida, como uma gaiola, uma plataforma ou um
 
 117-A. «Técnico especializado», uma pessoa nomeada pelo operador ou por terceiros, ou que atua como uma empresa, que realiza atividades em terra diretamente relacionadas com uma atividade especializada ou realiza atividades especializadas a bordo ou a partir da aeronave;
 
-►M1 118. ◄ «Membro da tripulação técnica», um membro da tripulação envolvido em operações HEMS, HHO ou NVIS de transporte aéreo comercial, que não um membro da tripulação de voo ou de cabina, designado pelo operador para exercer funções na aeronave ou em terra e para prestar assistência ao piloto nas operações HEMS, HHO ou NVIS, que podem exigir a utilização de equipamento de bordo especializado;
+118. «Membro da tripulação técnica», um membro da tripulação envolvido em operações HEMS, HEMS HEC, HHO ou NVIS de transporte aéreo comercial, que não um membro da tripulação de voo ou de cabina, designado pelo operador para exercer funções na aeronave ou em terra e para prestar assistência ao piloto nas operações HEMS, HEMS HEC, HHO ou NVIS, que podem exigir a utilização de equipamento de bordo especializado;
 
 ►M1 119. ◄ «Instruções Técnicas (TI)», a última edição em vigor das Instruções Técnicas para o Transporte Seguro de Mercadorias Perigosas por Via Aérea, incluindo quaisquer suplementos e adendas, aprovada e publicada pela Organização da Aviação Civil Internacional;
 
@@ -520,4 +530,26 @@ b) A maior distância a que luzes com uma intensidade próxima de 1 000 candelas
 
 — no caso das operações comerciais que não as operações CAT, entre operadores nos termos do qual a aeronave é operada sob a responsabilidade do locador;
 
-128. «Pista molhada», uma pista cuja superfície está coberta de humidade visível ou água até 3 mm inclusive na zona que se destina a ser utilizada.
+128. «Pista molhada», uma pista cuja superfície está coberta de humidade visível ou água até 3 mm inclusive na zona que se destina a ser utilizada;
+
+129. «Aeronave a motor complexa»:
+
+a) Um avião:
+
+— Com uma massa máxima à descolagem superior a 5 700 kg, ou
+
+— Certificado para uma configuração máxima superior a dezanove lugares, ou
+
+— Certificado para funcionar com uma tripulação mínima de dois pilotos, ou
+
+— Equipado com (um) motor(es) turbo-jato(s) ou mais do que um motor turbohélice; ou
+
+b) Um helicóptero certificado:
+
+i) Para uma massa máxima à descolagem superior a 3 175 kg, ou
+
+ii) Para uma configuração máxima superior a nove lugares, ou
+
+iii) Para funcionar com uma tripulação mínima de dois pilotos, ou
+
+c) Uma aeronave de rotor orientável.

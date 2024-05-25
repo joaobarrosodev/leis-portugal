@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Entrada em vigor
 
-[**►M14**](http://publications.europa.eu/resource/celex/32018R1975) 1.**◄** O presente regulamento entra em vigor no terceiro dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia*.
+[**►M14**](http://publications.europa.eu/resource/celex/32018R1975) —————**◄** O presente regulamento entra em vigor no terceiro dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia*.
 
 É aplicável desde 28 de outubro de 2012.
 

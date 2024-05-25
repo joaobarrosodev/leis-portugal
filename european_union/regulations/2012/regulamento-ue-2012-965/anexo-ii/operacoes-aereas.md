@@ -26,9 +26,9 @@ b) A aprovação de um acordo de tomada em locação com tripulação é suspens
 
 1) O COA do locador ou do locatário for suspenso ou cancelado;
 
-2) O locador for objeto de uma proibição de operação, nos termos do Regulamento (CE) n.º 2111/2005 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/e94d6a34-5c5e-11ee-9220-01aa75ed71a1.0014.02/DOC_1#E0011));
+2) O locador for objeto de uma proibição de operação, nos termos do Regulamento (CE) n.º 2111/2005 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/283b9344-1219-11ef-a251-01aa75ed71a1.0019.02/DOC_1#E0011));
 
-3) A aprovação emitida em conformidade com o Regulamento (UE) n.º 452/2014 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/e94d6a34-5c5e-11ee-9220-01aa75ed71a1.0014.02/DOC_1#E0012)) foi suspensa, revogada ou devolvida;
+3) A aprovação emitida em conformidade com o Regulamento (UE) n.º 452/2014 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/283b9344-1219-11ef-a251-01aa75ed71a1.0019.02/DOC_1#E0012)) foi suspensa, revogada ou devolvida;
 
 c) A aprovação de um acordo de tomada em locação sem tripulação deve ser suspensa ou cancelada se:
 
@@ -38,7 +38,7 @@ c) A aprovação de um acordo de tomada em locação sem tripulação deve ser s
 
 d) Em caso de pedido de aprovação prévia de um acordo de cedência de locação sem tripulação, em conformidade com a secção ORO.AOC.110, alínea e), a autoridade competente deve assegurar:
 
-1) A coordenação adequada com a autoridade competente responsável pela supervisão contínua da aeronave, em conformidade com o Regulamento (UE) n.º 1321/2014 da Comissão ([^12^](http://publications.europa.eu/resource/cellar/e94d6a34-5c5e-11ee-9220-01aa75ed71a1.0014.02/DOC_1#E0013)), ou pelas operações da aeronave, caso se trate de entidades diferentes;
+1) A coordenação adequada com a autoridade competente responsável pela supervisão contínua da aeronave, em conformidade com o Regulamento (UE) n.º 1321/2014 da Comissão ([^12^](http://publications.europa.eu/resource/cellar/283b9344-1219-11ef-a251-01aa75ed71a1.0019.02/DOC_1#E0013)), ou pelas operações da aeronave, caso se trate de entidades diferentes;
 
 2) A aeronave é retirada em tempo útil do COA do operador, com exceção dos casos especificados na subsecção ORO.GEN.310 do anexo III;
 
@@ -80,7 +80,21 @@ a) O Estado-Membro indica as áreas em que podem ser realizadas operações com 
 
 b) Antes de emitir a aprovação referida na secção CAT.POL.H.420, a autoridade competente tem em conta os motivos apresentados pelo operador, que possam impedir a utilização dos critérios de desempenho adequados.
 
-A aprovação referida na secção CAT.POL.H.225 deve incluir uma lista dos locais de interesse público a que se aplica, conforme indicados pelo operador.
+a) Ao receber um pedido de emissão, ou alteração, de uma aprovação para uma operação com helicóptero com destino/origem num local de interesse público, a autoridade competente deve avaliar o pedido em conformidade com a secção CAT.POL.H.225 do anexo IV e realizar uma eventual avaliação adicional do operador, se necessário.
+
+b) A aprovação referida na secção CAT.POL.H.225 do anexo IV deve incluir uma lista dos locais de interesse público e do tipo, ou dos tipos, de helicópteros especificados pelo operador e aos quais se aplica a aprovação.
+
+c) A aprovação aplica-se apenas aos sítios de interesse público estabelecidos antes de 1 de julho de 2002 ou aos sítios de interesse público estabelecidos antes de 28 de outubro de 2014 e relativamente aos quais tenha sido notificada à Comissão e à Agência uma derrogação à secção CAT.POL.H.225 do anexo IV, concedida ao abrigo do artigo 6.º, n.º 6.
+
+d) Se forem notificadas ou identificadas alterações do ambiente de obstáculos num sítio de interesse público, a autoridade competente deverá avaliar se as aprovações que concedeu para as operações com helicópteros com destino/origem nesse local permanecem válidas. Caso as alterações permanentes ao ambiente de obstáculos tenham um impacto negativo significativo na segurança, aplicam-se as seguintes disposições:
+
+1) A autoridade competente deve limitar as prerrogativas das aprovações relevantes concedidas ao abrigo da secção CAT.POL.H.225 do anexo IV, a fim de excluir as operações com helicópteros com destino/origem nesse local e retirar o local da lista anexa à aprovação em conformidade com a alínea b);
+
+2) O sítio deixa de ser elegível para uma aprovação de sítio de interesse público ao abrigo da secção CAT.POL.H.225 do anexo IV;
+
+3) Se os novos obstáculos forem removidos, os operadores podem solicitar ou solicitar novamente uma aprovação para uma operação de helicóptero nos termos da secção CAT.POL.H.225 do anexo IV para o local em causa.
+
+e) A autoridade competente não deve conceder uma aprovação nos termos da secção CAT.POL.H.225 do anexo IV a um sítio de interesse público anteriormente explorado na classe de desempenho 1 na sequência de uma alteração do ambiente de obstáculos.
 
 a) A autoridade competente deve aprovar o regime de combustível/energia proposto por um operador de CAT que demonstre a conformidade com todos os requisitos aplicáveis estabelecidos no presente regulamento em matéria de combustível/energia para aviões ou helicópteros envolvidos em CAT.
 

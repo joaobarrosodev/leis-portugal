@@ -6,7 +6,7 @@ Um Estado-Membro, que não seja destinatário da Decisão C(2009) 7633, que pret
 
 3.
 
-Em derrogação ao disposto no artigo 5.º do presente regulamento, e sem prejuízo do disposto no artigo 18.º, n.º 2, alínea b), do Regulamento (UE) 2018/1139, e na subparte P do anexo I do Regulamento (UE) n.º 748/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/e94d6a34-5c5e-11ee-9220-01aa75ed71a1.0014.02/DOC_1#E0002)), relativamente à licença de voo, os voos a seguir indicados devem continuar a ser explorados de acordo com os requisitos especificados no direito nacional do Estado-Membro em que o operador tem o seu estabelecimento principal ou, se o operador não tiver estabelecimento principal, do lugar onde o operador está estabelecido ou reside:
+Em derrogação ao disposto no artigo 5.º do presente regulamento, e sem prejuízo do disposto no artigo 18.º, n.º 2, alínea b), do Regulamento (UE) 2018/1139, e na subparte P do anexo I do Regulamento (UE) n.º 748/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/283b9344-1219-11ef-a251-01aa75ed71a1.0019.02/DOC_1#E0002)), relativamente à licença de voo, os voos a seguir indicados devem continuar a ser explorados de acordo com os requisitos especificados no direito nacional do Estado-Membro em que o operador tem o seu estabelecimento principal ou, se o operador não tiver estabelecimento principal, do lugar onde o operador está estabelecido ou reside:
 
 a) Voos relacionados com a introdução ou a modificação dos tipos de aviões ou helicópteros por entidades de projeto ou de produção no quadro das suas prerrogativas;
 
@@ -28,7 +28,9 @@ c) Voos de iniciação, salto em paraquedas, operações de reboque de planadore
 
 Se for prevista uma alteração à operação dessas aeronaves que afete as condições enunciadas nessas isenções entre 22 de março de 2017 e 2 de setembro de 2017, essa alteração prevista deve ser notificada à Comissão e à Agência antes de ser aplicada. A Comissão e a Agência devem avaliar a alteração prevista em conformidade com o artigo 14.º, n.º 5, do Regulamento (CE) n.º 216/2008.
 
-6. As operações de helicópteros com partida de/destino a um local de interesse público (PIS) podem ser realizadas em derrogação ao disposto no anexo IV, secção CAT.POL.H.225, sempre que a dimensão do PIS, os obstáculos presentes ou os helicópteros não permitam cumprir os requisitos para as operações da classe de desempenho 1. Estas operações devem ser realizadas de acordo com as condições fixadas pelos Estados-Membros. Os Estados-Membros devem comunicar à Comissão e à Agência as condições aplicadas.
+6. Em derrogação ao disposto no anexo IV, secção CAT.POL.H.225, e até 25 de maio de 2028, as operações com helicóptero com destino/origem num local de interesse público (PIS) podem ser realizadas sob determinadas condições estipuladas pelos Estados-Membros, sempre que a dimensão do PIS, os obstáculos presentes ou os helicópteros não permitam cumprir os requisitos para as operações da classe de desempenho 1.
+
+Os Estados-Membros devem comunicar à Comissão e à Agência as condições aplicadas.
 
 8. Em derrogação do disposto no artigo 5.º, n.º 3, primeiro período, os operadores de aviões a motor complexos com uma massa máxima à descolagem certificada (MCTOM) igual ou inferior a 5 700 kg, equipados com motores turbopropulsores, que realizam operações de transporte não comercial, apenas devem operar essas aeronaves em conformidade com o anexo VII.
 
