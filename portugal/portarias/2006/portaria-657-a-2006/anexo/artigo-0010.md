@@ -14,7 +14,7 @@ e) Na de contrato de agrupamento complementar de empresas e na de agrupamento eu
 
 f) Na de constituição de estabelecimento individual de responsabilidade limitada, o nome, a residência e a nacionalidade do titular, a sede, a data do início da actividade, o prazo de duração, quando determinado, o objecto e o capital;
 
-g) Na criação de representação permanente, a identificação da pessoa coletiva representada, por referência à firma, nacionalidade, sede, objeto e capital, e número único de identificação (EUID) quando aplicável, e ainda a firma, o local de representação, o capital afeto quando exigível, e a data de encerramento do exercício social;
+g) Na criação de representação permanente, a identificação da pessoa coletiva representada, por referência à firma, país de registo, sede, objeto e capital social, e EUID, número de inscrição da sociedade no registo e natureza jurídica, quando aplicável, e ainda a firma, o local de representação, o capital afeto quando exigível, e a data de encerramento do exercício social;
 
 h) Na de entrada de novos membros do agrupamento complementar de empresas, a data da deliberação;
 
@@ -44,7 +44,7 @@ u) Na de encerramento de representação permanente, a data do encerramento;
 
 v) Na de acção e nas dos procedimentos e providências cautelares, o pedido, o tribunal onde o processo foi instaurado e a respectiva data de entrada;
 
-x) Na de declaração de insolvência, a data e hora de prolação da sentença e a data do respectivo trânsito em julgado e, se for caso disso, a menção adicional da presumível insuficiência do património do devedor para a satisfação das custas do processo e das dívidas previsíveis da massa insolvente;
+x) Na de declaração de insolvência, a data e hora de prolação da sentença e a data do respetivo trânsito em julgado, o tribunal onde foi decretada e o respetivo número de processo e, se for caso disso, a menção adicional da presumível insuficiência do património do devedor para a satisfação das custas do processo e das dívidas previsíveis da massa insolvente;
 
 z) Na de indeferimento do pedido de declaração de insolvência, a data do trânsito em julgado da sentença respectiva;
 
@@ -63,6 +63,8 @@ af) Na de exoneração do passivo restante do comerciante individual, a data do 
 ag) Na de encerramento do processo de insolvência, a data da respectiva decisão judicial e a razão determinante do encerramento e, no caso de encerramento por homologação de plano de insolvência cuja execução fique sujeita a fiscalização, a menção deste último condicionalismo e, se for o caso, dos actos cuja prática depende do consentimento do administrador da insolvência e do limite quantitativo dentro do qual é lícita a concessão de prioridade a novos créditos.
 
 ah) Na de constituição de entidades resultantes de fusão, cisão ou cisão/fusão, a menção desta circunstância, bem como o número de identificação de pessoa colectiva das entidades fundidas ou cindidas.
+
+> Alterado pelo/a Artigo 14.º do/a [Portaria n.º 155/2024/1 - Diário da República n.º 101/2024, Série I de 2024-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/155-2024-865926788), em vigor a partir de 2024-05-25, produz efeitos a partir de 2024-04-05
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 80/2019 - Diário da República n.º 54/2019, Série I de 2019-03-18](https://diariodarepublica.pt/dr/detalhe/portaria/80-2019-121131617), em vigor a partir de 2019-07-01
 

@@ -38,9 +38,13 @@ d) Tratando-se de registo de penhor, para além das menções anteriores, a quan
 
 e) Tratando-se de registo de penhora ou arresto, para além das menções previstas nas alíneas a) a d), o tribunal onde a providência foi decretada e o respectivo número de processo;
 
-f) Tratando-se de registo de amortização de quota, extinção de parte social, exoneração ou exclusão de sócio, para além das menções das alíneas a) e b), a data do facto.
+f) Tratando-se de registo de amortização de quota, extinção de parte social, exoneração ou exclusão de sócio, para além das menções das alíneas a) e b), a data do facto;
+
+g) Tratando-se de registo de declaração de insolvência, para além das menções previstas nas alíneas a) e b), a data e hora de prolação da sentença e a data do respetivo trânsito, o tribunal onde foi decretada e o respetivo número de processo.
 
 3 - O disposto no n.º 2 do artigo anterior é aplicável às menções previstas neste artigo.
+
+> Alterado pelo/a Artigo 14.º do/a [Portaria n.º 155/2024/1 - Diário da República n.º 101/2024, Série I de 2024-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/155-2024-865926788), em vigor a partir de 2024-05-25, produz efeitos a partir de 2024-04-05
 
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 1256/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/1256-2009-491444), em vigor a partir de 2009-10-29
 
