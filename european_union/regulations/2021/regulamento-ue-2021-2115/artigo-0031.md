@@ -2,6 +2,8 @@
 
 1. Os Estados-Membros estabelecem e prestam apoio aos regimes voluntários para o clima, o ambiente e o bem-estar dos animais («regimes ecológicos») nas condições definidas no presente artigo e conforme especificado nos seus planos estratégicos da PAC.
 
+1-A. Enquanto parte dos regimes ecológicos referidos no n.º 1, os Estados-Membros estabelecem e prestam apoio a um ou mais regimes que, nas terras aráveis, abrangem práticas para a manutenção de zonas não produtivas, como terras em pousio, e para a criação de novos elementos paisagísticos. Esses regimes devem ser voluntários para os agricultores ativos e os agrupamentos de agricultores ativos.
+
 2. No âmbito do presente artigo, os Estados-Membros apoiam os agricultores ativos ou os agrupamentos de agricultores ativos que se comprometam a observar práticas agrícolas benéficas para o clima, o ambiente e o bem-estar dos animais e destinadas a combater a resistência antimicrobiana.
 
 3. Os Estados-Membros estabelecem uma lista de práticas agrícolas benéficas para o clima, o ambiente e o bem-estar dos animais e que combatam a resistência antimicrobiana a que se refere o n.º 2. Essas práticas são concebidas por forma a satisfazer um ou mais dos objetivos específicos estabelecidos no artigo 6.º, n.º 1, alíneas d), e) e f) e, em relação à melhoria do bem-estar dos animais e ao combate à resistência antimicrobiana, estabelecidos no artigo 6.º, n.º 1, alínea i).

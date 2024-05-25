@@ -12,7 +12,7 @@
 
 6. A aprovação do pedido de alteração do plano estratégico da PAC tem lugar o mais tardar três meses após a sua apresentação pelo Estado-Membro.
 
-7. Sob reserva de eventuais exceções previstas no presente regulamento ou a determinar pela Comissão nos termos do artigo 122.º, pode ser apresentado, uma vez por ano civil, um pedido de alteração do plano estratégico da PAC. Podem ainda ser apresentados mais três pedidos de alteração do plano estratégico da PAC durante o período de vigência do plano estratégico da PAC. O presente número não se aplica aos pedidos de alteração destinados a submeter os elementos em falta nos termos do artigo 118.º, n.º 5.
+7. [**►M4**](http://publications.europa.eu/resource/celex/32024R1468) Sem prejuízo de eventuais exceções previstas no presente regulamento ou a determinar pela Comissão nos termos do artigo 122.º, podem ser apresentados dois pedidos de alteração do plano estratégico da PAC por ano civil. Podem ainda ser apresentados mais três pedidos de alteração do plano estratégico da PAC durante o período de vigência do plano estratégico da PAC. O presente número não se aplica aos pedidos de alteração para apresentação de elementos em falta nos termos do artigo 118.º, n.º 5.**◄**
 
 Os pedidos de alteração do plano estratégico da PAC relacionados com o artigo 17.º, n.º 5, o artigo 88.º, n.º 7, o artigo 103.º, n.º 5, ou o artigo 120.º não contam para a limitação estabelecida no primeiro parágrafo do presente número.
 
