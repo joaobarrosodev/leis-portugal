@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-06-29 | Portaria n.º 657-C/2006 |
+| 2024-05-25 | Portaria n.º 155/2024/1 |

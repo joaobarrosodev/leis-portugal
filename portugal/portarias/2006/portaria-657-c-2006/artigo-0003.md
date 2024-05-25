@@ -33,3 +33,5 @@ o) A certificação da data e da hora em que o pedido de registo foi concluído;
 p) O acesso ao sítio na Internet onde se encontrem disponibilizadas as publicações legais.
 
 2 - No caso previsto na alínea c), o sítio deve permitir aos interessados completar a composição da firma com os aditamentos legalmente impostos, assim como com qualquer expressão alusiva ao objecto social que os interessados optem por inserir entre a expressão de fantasia escolhida e os referidos aditamentos.
+
+> Revogado pelo/a Artigo 16.º do/a [Portaria n.º 155/2024/1 - Diário da República n.º 101/2024, Série I de 2024-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/155-2024-865926788), em vigor a partir de 2024-05-25, produz efeitos a partir de 2024-04-05
