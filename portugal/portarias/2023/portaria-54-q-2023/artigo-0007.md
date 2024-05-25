@@ -14,19 +14,15 @@ a) No caso da BCAA 7, nas intervenções "Produção Integrada (PRODI) - Cultura
 
 b) No caso da BCAA 8.1, as intervenções "Práticas Promotoras da Biodiversidade", "Planos Zonais Agroambientais" e "Gestão Integrada em Zonas Críticas."
 
-4 - Em derrogação do n.º 2 do artigo anterior, para o PU de 2024, os beneficiários, para efeitos do cumprimento da BCAA 8.1., podem dedicar uma percentagem mínima de, pelo menos, 4 % das terras aráveis a nível da exploração a:
+4 - (Revogado.)
 
-a) Superfícies de interesse ecológico ou ambiental não produtivas, incluindo terras em pousio;
+5 - (Revogado.)
 
-b) Culturas fixadoras de azoto;
+6 - (Revogado.)
 
-c) Culturas secundárias.
+7 - (Revogado.)
 
-5 - Para efeitos da alínea b) do número anterior são consideradas as culturas fixadoras de azoto, designadamente as culturas de tremocilha, fava, feijão, amendoim, grão de bico, ervilha, tremoço, luzerna, serradela, ervilhaca, trevo, soja e feijão frade previstas em cultura estreme ou em mistura com outras culturas, desde que as culturas fixadoras de azoto representem uma percentagem superior a 50 %, não sendo permitida a utilização de produtos fitofarmacêuticos, incluindo sementes tratadas com produtos fitofarmacêuticos, desde o início da sementeira até ao final da colheita.
-
-6 - Para efeitos da alínea c) do n.º 4, as culturas secundárias devem ser cultivadas sem recurso a produtos fitofarmacêuticos, sendo utilizado o fator de ponderação de um.
-
-7 - A derrogação prevista no n.º 4 não é aplicável aos beneficiários com compromissos nos ‘Planos Zonais Agroambientais - Apoio Zonal Castro Verde, Vale do Guadiana, Piçarras e Cuba - Manutenção de rotação de sequeiro cereal-pousio/pastagens temporárias naturais’ e ‘Planos Zonais Agroambientais - Apoio Zonal Alto e Centro Alentejo - Manutenção de rotação de sequeiro cereal-pousio/pastagens temporárias naturais’.
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 155-A/2024/1 - Diário da República n.º 101/2024, Suplemento, Série I de 2024-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/155-a-2024-865926874), em vigor a partir de 2024-05-25, produz efeitos a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 80-C/2024/1 - Diário da República n.º 45/2024, Suplemento, Série I de 2024-03-04](https://diariodarepublica.pt/dr/detalhe/portaria/80-c-2024-854130987), em vigor a partir de 2024-03-05, produz efeitos a partir de 2024-01-01
 

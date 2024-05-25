@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Elementos lineares e de paisagem
 
-1 - Consideram-se os seguintes elementos lineares e de paisagem a integrar na área útil da subparcela agrícola por força das normas da BCAA 8.1. e 8.2. da BCAA 8 - Proteção e qualidade da biodiversidade e da paisagem:
+1 - Consideram-se os seguintes elementos lineares e de paisagem a integrar na área útil da subparcela agrícola por força da norma da BCAA 8.2. da BCAA 8 - Proteção e qualidade da biodiversidade e da paisagem:
 
 a) «Arvoredo de interesse público», as árvores isoladas ou os conjuntos arbóreos classificados ao abrigo da Lei n.º 53/2012, de 5 de setembro, regulamentada pela Portaria n.º 124/2014, de 24 de junho;
 
@@ -47,3 +47,5 @@ e) «Outros muros de pedra posta», estrutura artificial de pedra posta que tem 
 f) «Vala de drenagem sem revestimento», estrutura da rede de drenagem que assegura o escoamento das águas excedentárias que saturam a camada superficial do solo ou estagnam à superfície, tornando a parcela menos apta para o cultivo e que não façam parte dos elementos lineares característicos das parcelas sistematizadas e exploradas para a orizicultura com largura superior a dois metros e inferior a oito metros;
 
 g) «Vala de rega sem revestimento», estrutura permanente da rede de rega que assegura o transporte e a distribuição da água até à parcela a regar e que não faça parte dos elementos lineares característicos das parcelas sistematizadas e exploradas para a orizicultura, com largura superior a dois metros e inferior a oito metros.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 155-A/2024/1 - Diário da República n.º 101/2024, Suplemento, Série I de 2024-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/155-a-2024-865926874), em vigor a partir de 2024-05-25, produz efeitos a partir de 2024-01-01

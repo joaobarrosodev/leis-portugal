@@ -84,6 +84,8 @@ a) As superfícies com culturas protegidas;
 
 b) As subparcelas quando sujeitas a trabalhos de preparação do solo para instalação de culturas.
 
+3 - No caso de aplicação da prática de adubação em verde não permitir cumprir a cobertura da parcela no período previsto no n.º 1, considera-se a norma como cumprida desde que a prática de adubação em verde não seja anterior a 15 de fevereiro.
+
 BCAA 7 - Rotação das culturas em terras aráveis, excluindo culturas sob água
 
 1 - ‘Rotação de culturas’ - Nas subparcelas de terra arável deve observar-se a prática de rotação de culturas, sendo obrigatória uma alternância da cultura principal na mesma subparcela entre anos civis consecutivos, em pelo menos 75 % da terra arável da exploração, com exceção das subparcelas de prados temporários, semeados ou espontâneos, e pousios.
@@ -94,7 +96,11 @@ a) Culturas secundárias, sendo que no caso de a cultura principal ser de primav
 
 b) Nas subparcelas de terra arável exploradas em regime de sequeiro, ser permitido na mesma subparcela fazer a mesma cultura principal em dois anos consecutivos desde que na exploração esteja implementado um ciclo de rotação de culturas igual ou superior a três anos;
 
-c) ‘Diversificação de culturas’ - Nas explorações com uma superfície de terra arável superior a 10 hectares, em que pelo menos 50 % da terra arável da exploração é semeada com recurso a técnicas de sementeira direta, e que não sejam totalmente dedicadas a culturas sob água durante uma parte significativa do ano, ou durante uma parte significativa do ciclo da cultura, é obrigatória a realização de pelo menos três culturas diferentes nessas terras aráveis. A cultura principal não deve ocupar mais de 75 % das terras aráveis e as duas culturas principais não devem ocupar, juntas, mais de 95 % das terras aráveis.
+c) ‘Diversificação de culturas’ - Nas explorações com superfície de terra arável:
+
+i) Entre 10 hectares e 30 hectares deve haver, pelo menos, duas culturas diferentes, devendo a cultura principal cobrir no máximo 75 % do total de terras aráveis da exploração;
+
+ii) Com mais de 30 hectares deve haver, pelo menos, três culturas diferentes, devendo a cultura principal cobrir no máximo 75 % dessas terras aráveis e as duas culturas principais cobrir, em conjunto, no máximo 95 % do total de terras aráveis da exploração.
 
 3 - Para efeitos do número anterior, a opção prevista na alínea c) não pode ser conjugada com as restantes opções.
 
@@ -114,7 +120,7 @@ f) Erva ou outras forrageiras herbáceas.
 
 5 - Para efeitos de cultura secundária as terras em pousio e os prados temporários espontâneos não são considerados cultura diferente.
 
-6 - Para efeitos da alínea c) a verificação do cumprimento da diversificação de culturas é realizada no período compreendido de 1 de maio a 31 de julho do ano do PU.
+6 - Para efeitos da alínea c) do n.º 2, a verificação do cumprimento da diversificação de culturas é realizada no período compreendido de 1 de maio a 31 de julho do ano do PU.
 
 7 - Não estão abrangidas pelo disposto na norma «Rotação de culturas»:
 
@@ -130,35 +136,7 @@ d) As superfícies de terra arável certificadas em modo de produção biológic
 
 BCAA 8 - Proteção e qualidade da biodiversidade e da paisagem
 
-BCAA 8.1 - Percentagem mínima de superfície agrícola consagradas a áreas ou elementos não produtivos.
-
-1 - «Superfícies de interesse ecológico/ambiental não produtivas» - a exploração agrícola que detenha superfície de terra arável deve dedicar superfícies de interesse ecológico/ambiental não produtivas correspondente a pelo menos:
-
-a) 4 % das terras aráveis da exploração que o agricultor declarou no PU;
-
-b) 7 % das terras aráveis da exploração quando for beneficiário do regime ecológico "Práticas promotoras da Biodiversidade", sendo que a percentagem a atribuir ao cumprimento desta norma é reduzida para 3 %;
-
-c) 7 % das terras aráveis da exploração, sendo constituída por 4 % de culturas fixadoras de azoto sem aplicação de produtos fitofarmacêuticos e por 3 % de superfícies de interesse ecológico/ambiental não produtivas.
-
-Para efeitos da opção prevista na alínea c) são consideradas as culturas fixadoras de azoto em cultura estreme ou em mistura com outras culturas desde que as primeiras representem uma percentagem superior a 50 % (tremocilha, fava, feijão, amendoim, grão de bico, ervilha, tremoço, luzerna, serradela, ervilhaca, trevo, soja e feijão frade), não sendo permitida a utilização de produtos fitofarmacêuticos, incluindo sementes tratadas com produtos fitofarmacêuticos, desde o início da sementeira até ao final da colheita.
-
-2 - São consideradas superfícies de interesse ecológico ou ambiental não produtivas as seguintes superfícies e elementos de paisagem, desde que inseridas ou adjacentes a subparcelas de terra arável:
-
-a) Terras em pousio;
-
-b) Elementos de paisagem: bosquetes, galerias ripícolas, árvores em linha, lagoas/charcas e elementos lineares característicos das subparcelas sistematizadas e explorados para a orizicultura.
-
-3 - As subparcelas de pousio não podem ser mobilizadas nem apresentar produção agrícola ou ser pastoreadas no período compreendido entre 1 de fevereiro e 31 de julho, não sendo permitida a utilização de produtos fitofarmacêuticos nesse período.
-
-4 - Não estão abrangidas pelo disposto na norma «Superfícies de interesse ecológico ou ambiental não produtivas» as explorações:
-
-a) Com uma superfície de terra arável inferior ou igual a 10 hectares;
-
-b) Em que mais de 75 % das terras aráveis sejam utilizados para a produção de erva ou de outras forrageiras herbáceas, culturas de leguminosas, terras em pousio ou combinações destas ocupações culturais;
-
-c) Em que mais de 75 % da superfície agrícola elegível sejam prados e pastagens permanentes, sem predominância de vegetação arbustiva, erva ou de outras forrageiras herbáceas, ou culturas sob água designadamente a cultura do arroz, ou sejam objeto de uma combinação destas ocupações culturais.
-
-5 - Para efeitos de cálculo da superfície total de hectares correspondente à superfície mencionada no n.º 1 da presente norma, são considerados os fatores de conversão e de ponderação constantes no Anexo V.
+BCAA 8.1 - (Revogado.)
 
 BCAA 8.2 - Conservação dos elementos paisagísticos
 
@@ -203,6 +181,8 @@ BCAA 9 - Proibição de conversão ou lavoura de prados permanentes designados c
 1 - «Manutenção de prados permanentes em Rede Natura 2000» - As subparcelas de prados permanentes, localizadas em zonas abrangidas pelas Diretivas Aves e Habitats, e que estejam classificados e identificados no iSIP como ambientalmente sensíveis, não podem ser convertidas para outros usos ou culturas, nem lavradas.
 
 2 - Sempre que se verifique que foram convertidas ou lavradas subparcelas de prados ambientalmente sensíveis o beneficiário é notificado da obrigação de reconversão das mesmas e do respetivo prazo, o qual não deve ser posterior à data prevista para apresentação do PU para o ano seguinte.
+
+> Alterado pelo/a Artigo 6.º do/a [Portaria n.º 155-A/2024/1 - Diário da República n.º 101/2024, Suplemento, Série I de 2024-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/155-a-2024-865926874), em vigor a partir de 2024-05-25, produz efeitos a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 80-C/2024/1 - Diário da República n.º 45/2024, Suplemento, Série I de 2024-03-04](https://diariodarepublica.pt/dr/detalhe/portaria/80-c-2024-854130987), em vigor a partir de 2024-03-05, produz efeitos a partir de 2024-01-01
 
