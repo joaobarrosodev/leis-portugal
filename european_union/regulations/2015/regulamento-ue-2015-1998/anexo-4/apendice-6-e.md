@@ -1,6 +1,6 @@
 #### APÊNDICE 6-E
 
-De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho [()](http://publications.europa.eu/resource/cellar/3a9ea3bf-e3a4-11ed-a05c-01aa75ed71a1.0022.02/DOC_1#E0021) e com os respetivos atos de execução,
+De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho [()](http://publications.europa.eu/resource/cellar/34fc9af9-32f9-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0021) e com os respetivos atos de execução,
 
 Confirmo que, na recolha, transporte, armazenamento e entrega de carga/correio aéreos submetidos aos controlos de segurança [por conta de *nome do agente reconhecido/da transportadora aérea que realiza controlos de segurança da carga ou do correio/do expedidor conhecido*], serão aplicados os seguintes procedimentos de segurança:
 
