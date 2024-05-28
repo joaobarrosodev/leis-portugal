@@ -6,7 +6,7 @@
 
 3. A delegação de poderes referida no artigo 1.º, n.º 2, no artigo 3.º, n.º 13, nos artigos 29.º-B, 29.º-C e 40.º-B e no artigo 46.º, n.º 2, pode ser revogada em qualquer momento pelo Parlamento Europeu ou pelo Conselho. A decisão de revogação põe termo à delegação dos poderes nela especificados. A decisão de revogação produz efeitos a partir do dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia* ou de uma data posterior nela especificada. A decisão de revogação não afeta os atos delegados já em vigor.
 
-3-A. Antes de adotar um ato delegado, a Comissão consulta os peritos designados por cada Estado-Membro de acordo com os princípios estabelecidos no Acordo Interinstitucional, de 13 de abril de 2016, sobre legislar melhor ([^34^](http://publications.europa.eu/resource/cellar/565e38b8-ca94-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0036)).
+3-A. Antes de adotar um ato delegado, a Comissão consulta os peritos designados por cada Estado-Membro de acordo com os princípios estabelecidos no Acordo Interinstitucional, de 13 de abril de 2016, sobre legislar melhor ([^34^](http://publications.europa.eu/resource/cellar/d4642632-2807-11ef-a195-01aa75ed71a1.0019.02/DOC_1#E0036)).
 
 3-B.
 

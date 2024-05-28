@@ -20,7 +20,7 @@ b) Indica se, tendo em conta o conhecimento e a apreciação da empresa e do seu
 
 4.
 
-Os Estados-Membros podem autorizar um prestador de serviços de garantia de fiabilidade independente estabelecido no seu território a emitir o parecer a que se refere o n.º 1, segundo parágrafo, alínea a-A), desde que esse prestador de serviços de garantia de fiabilidade independente esteja sujeito a requisitos equivalentes aos previstos na Diretiva 2006/43/CE do Parlamento Europeu e do Conselho ([^27^](http://publications.europa.eu/resource/cellar/565e38b8-ca94-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0029)) no que respeita à garantia de fiabilidade do relato de sustentabilidade, na aceção do artigo 2.º, ponto 22, da referida diretiva, em especial requisitos em matéria de:
+Os Estados-Membros podem autorizar um prestador de serviços de garantia de fiabilidade independente estabelecido no seu território a emitir o parecer a que se refere o n.º 1, segundo parágrafo, alínea a-A), desde que esse prestador de serviços de garantia de fiabilidade independente esteja sujeito a requisitos equivalentes aos previstos na Diretiva 2006/43/CE do Parlamento Europeu e do Conselho ([^27^](http://publications.europa.eu/resource/cellar/d4642632-2807-11ef-a195-01aa75ed71a1.0019.02/DOC_1#E0029)) no que respeita à garantia de fiabilidade do relato de sustentabilidade, na aceção do artigo 2.º, ponto 22, da referida diretiva, em especial requisitos em matéria de:
 
 a) Formação e exame, a fim de assegurar que os prestadores de serviços de garantia de fiabilidade independentes adquiram os conhecimentos especializados necessários em matéria de relato de sustentabilidade e de garantia de fiabilidade do relato de sustentabilidade;
 

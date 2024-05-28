@@ -4,11 +4,13 @@
 
 Nos atos delegados referidos no primeiro parágrafo do presente número, a Comissão especifica, até 30 de junho de 2023, as informações que as empresas devem comunicar nos termos do artigo 19.º-A, n.^os^ 1 e 2, e, se for caso disso, do artigo 29.º-A, n.^os^ 1 e 2, que incluem, pelo menos, as informações que os participantes no mercado financeiro sujeitos às obrigações de divulgação previstas no Regulamento (UE) 2019/2088 necessitam para cumprir as obrigações em causa.
 
-Nos atos delegados referidos no primeiro parágrafo, a Comissão especifica, até 30 de junho de 2024:
+Nos atos delegados referidos no primeiro parágrafo, a Comissão especifica, até [**►M7**](http://publications.europa.eu/resource/celex/32024L1306) 30 de junho de 2026 **◄**:
 
 i) as informações complementares a comunicar pelas empresas no que diz respeito às questões de sustentabilidade e aos domínios de comunicação de informações enumerados no artigo 19.º-A, n.º 2, se for caso disso,
 
 ii) as informações a comunicar pelas empresas que sejam específicas do setor em que operam.
+
+A Comissão esforça-se por adotar atos delegados contendo oito das normas de relato de sustentabilidade a que se refere o terceiro parágrafo, subalínea ii), assim que cada uma delas estiver pronta.
 
 Os requisitos de comunicação de informações previstos nos atos delegados a que se refere o primeiro parágrafo não entram em vigor antes de decorridos quatro meses após a sua adoção pela Comissão.
 
@@ -72,16 +74,16 @@ b) As informações de que os participantes no mercado financeiro necessitam par
 
 c) Os critérios, indicadores e metodologias estabelecidos nos atos delegados adotados nos termos do Regulamento (UE) 2020/852, nomeadamente os critérios técnicos de análise estabelecidos nos termos do artigo 10.º, n.º 3, do artigo 11.º, n.º 3, do artigo 12.º, n.º 2, do artigo 13.º, n.º 2, do artigo 14.º, n.º 2, e do artigo 15.º, n.º 2, do referido regulamento e os requisitos de comunicação de informações estabelecidos no ato delegado adotado nos termos do artigo 8.º desse regulamento;
 
-d) Os requisitos de divulgação aplicáveis aos administradores de índices de referência na declaração relativa aos índices de referência e na metodologia inerente aos índices de referência e as normas mínimas para a construção dos índices de referência da UE para a transição climática e índices de referência da UE alinhados com o Acordo de Paris, em conformidade com os Regulamentos Delegados (UE) 2020/1816 ([^17^](http://publications.europa.eu/resource/cellar/565e38b8-ca94-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0019)), (UE) 2020/1817 ([^18^](http://publications.europa.eu/resource/cellar/565e38b8-ca94-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0020)) e (UE) 2020/1818 da Comissão ([^19^](http://publications.europa.eu/resource/cellar/565e38b8-ca94-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0021));
+d) Os requisitos de divulgação aplicáveis aos administradores de índices de referência na declaração relativa aos índices de referência e na metodologia inerente aos índices de referência e as normas mínimas para a construção dos índices de referência da UE para a transição climática e índices de referência da UE alinhados com o Acordo de Paris, em conformidade com os Regulamentos Delegados (UE) 2020/1816 ([^17^](http://publications.europa.eu/resource/cellar/d4642632-2807-11ef-a195-01aa75ed71a1.0019.02/DOC_1#E0019)), (UE) 2020/1817 ([^18^](http://publications.europa.eu/resource/cellar/d4642632-2807-11ef-a195-01aa75ed71a1.0019.02/DOC_1#E0020)) e (UE) 2020/1818 da Comissão ([^19^](http://publications.europa.eu/resource/cellar/d4642632-2807-11ef-a195-01aa75ed71a1.0019.02/DOC_1#E0021));
 
 e) As divulgações especificadas nos atos de execução adotados nos termos do artigo 434.º-A do Regulamento (UE) n.º 575/2013;
 
-f) A Recomendação 2013/179/UE da Comissão ([^20^](http://publications.europa.eu/resource/cellar/565e38b8-ca94-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0022));
+f) A Recomendação 2013/179/UE da Comissão ([^20^](http://publications.europa.eu/resource/cellar/d4642632-2807-11ef-a195-01aa75ed71a1.0019.02/DOC_1#E0022));
 
-g) A Diretiva 2003/87/CE do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/565e38b8-ca94-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0023));
+g) A Diretiva 2003/87/CE do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/d4642632-2807-11ef-a195-01aa75ed71a1.0019.02/DOC_1#E0023));
 
 h) O Regulamento (UE) 2021/1119;
 
-i) O Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/565e38b8-ca94-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0024));
+i) O Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/d4642632-2807-11ef-a195-01aa75ed71a1.0019.02/DOC_1#E0024));
 
-j) A Diretiva (UE) 2019/1937 do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/565e38b8-ca94-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0025)).
+j) A Diretiva (UE) 2019/1937 do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/d4642632-2807-11ef-a195-01aa75ed71a1.0019.02/DOC_1#E0025)).
