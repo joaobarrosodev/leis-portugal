@@ -32,7 +32,7 @@
 
 2.3.1. Os veículos equipados principalmente com equipamento fixo, como máquinas ou aparelhos, devem considerar-se veículos das categorias N ou O.
 
-2.4.1. Salvo indicação em contrário, as unidades de medição e os símbolos associados devem ser conformes à Diretiva 80/181/CEE do Conselho ([^8^](http://publications.europa.eu/resource/cellar/a4f08b28-2b11-11ee-839d-01aa75ed71a1.0020.02/DOC_1#E0008)).
+2.4.1. Salvo indicação em contrário, as unidades de medição e os símbolos associados devem ser conformes à Diretiva 80/181/CEE do Conselho ([^8^](http://publications.europa.eu/resource/cellar/67c29c68-281b-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0008)).
 
 3.1. O fabricante é responsável pela classificação de um modelo de veículo numa categoria específica. Para esse feito, devem respeitar-se todos os critérios pertinentes descritos no presente anexo.
 
