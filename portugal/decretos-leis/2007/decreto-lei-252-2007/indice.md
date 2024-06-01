@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Pagamento dos benefícios adicionais](artigo-0006.md)
 
+[Artigo 6.º-A — Monitorização](artigo-0006-a.md)
+
 [Artigo 7.º — Regulamentação](artigo-0007.md)
 
 [Artigo 7.º-B — Simplificação de procedimentos](artigo-0007-b.md)
