@@ -46,7 +46,7 @@ ex 06 02 [**►M12**](http://publications.europa.eu/resource/celex/32022R1942) *
 
 ex 06 02 [**►M11**](http://publications.europa.eu/resource/celex/32022R1916) *Juglans* L., com exceção de: — vegetais para plantação, até dois anos, com a raiz nua, sem folhas e com um diâmetro máximo de 2 cm na base do caule, de *Juglans regia* L. originários da Turquia; e — vegetais para plantação enxertados e porta-enxertos, até dois anos, com a raiz nua, em dormência, sem folhas, de *Juglans regia* L. originários da Moldávia **◄**
 
-ex 06 02 [**►M14**](http://publications.europa.eu/resource/celex/32023R0446) *Ligustrum* L., com exceção dos vegetais para plantação de *Ligustrum delavayanum* e *Ligustrum japonicum*, com um máximo de 20 anos, em meio de cultura, com um diâmetro máximo de 18 cm na base do caule, originários do Reino Unido**◄**
+ex 06 02 [**►M24**](http://publications.europa.eu/resource/celex/32024R1436) *Ligustrum* L., com exceção de: — vegetais para plantação com um máximo de 20 anos, em meio de cultura, com um diâmetro máximo de 18 cm na base do caule, de *Ligustrum delavayanum* e *Ligustrum japonicum*, originários do Reino Unido, e — vegetais para plantação com um máximo de sete anos, não enxertados, com um diâmetro máximo de 40 mm na base do caule, de *Ligustrum ovalifolium* e *Ligustrum vulgare*, originários do Reino Unido **◄**
 
 ex 06 02 [**►M10**](http://publications.europa.eu/resource/celex/32022R1404) *Lonicera* L., com exceção de vegetais enraizados para plantação em meio de cultura, até quatro anos, de *Lonicera x bella*, *Lonicera caprifolium*, *Lonicera caucasica*, *Lonicera etrusca*, *Lonicera fragrantissima*, *Lonicera hellenica*, *Lonicera ligustrina*, *Lonicera sempervirens* e *Lonicera tatarica* originários da Turquia**◄**
 
@@ -58,7 +58,7 @@ ex 06 02 [**►M5**](http://publications.europa.eu/resource/celex/32021R1936) *P
 
 ex 06 02 *Populus* L.
 
-ex 06 02 [**►M13**](http://publications.europa.eu/resource/celex/32023R0158) *Prunus* L., com exceção de vegetais para plantação com a raiz nua, em dormência, sem folhas, de *Prunus domestica* enxertados em porta-enxertos de *Prunus cerasifera* originários da Ucrânia**◄**
+ex 06 02 [**►M26**](http://publications.europa.eu/resource/celex/32024R1457) *Prunus* L., com exceção de: — vegetais para plantação com a raiz nua, em dormência, sem folhas, de *Prunus domestica* enxertados em porta-enxertos de *Prunus cerasifera*, originários da Ucrânia, — estacas não enraizadas com um máximo de dois anos, em dormência, sem folhas, de *Prunus persica* e *Prunus dulcis*, originárias da Turquia, e — vegetais para plantação com um máximo de dois anos, com a raiz nua, em dormência, sem folhas, de *Prunus persica*, *Prunus dulcis*, *Prunus armeniaca* e *Prunus davidiana*, originários da Turquia **◄**
 
 ex 06 02 [**►M20**](http://publications.europa.eu/resource/celex/32023R2743) *Quercus* L., com exceção de: — vegetais para plantação com um máximo de 15 anos, com um diâmetro máximo de 80 mm na base do caule, de *Quercus petraea*, originários do Reino Unido, e — vegetais para plantação com um máximo de 15 anos, com um diâmetro máximo de 80 mm na base do caule, de *Quercus robur*, originários do Reino Unido. **◄**
 
