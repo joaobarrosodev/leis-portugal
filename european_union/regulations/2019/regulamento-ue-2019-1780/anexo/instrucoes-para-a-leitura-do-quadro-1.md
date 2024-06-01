@@ -1,6 +1,6 @@
 ### INSTRUÇÕES PARA A LEITURA DO QUADRO 1
 
-Os formulários-tipo da coluna 1 utilizam os campos referidos na coluna 2 (e enumerados no quadro 2), quando são utilizados para a publicação dos anúncios referidos na coluna 3. Para facilitar a leitura, a coluna 4 fornece uma descrição do que consta da coluna 3. Além disso, qualquer formulário-tipo pode incluir campos do Documento Europeu Único de Contratação Pública estabelecido pelo Regulamento de Execução (UE) 2016/7 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/31585c6c-7bb3-11ed-9887-01aa75ed71a1.0016.02/DOC_1#E0001)).
+Os formulários-tipo da coluna 1 utilizam os campos referidos na coluna 2 (e enumerados no quadro 2), quando são utilizados para a publicação dos anúncios referidos na coluna 3. Para facilitar a leitura, a coluna 4 fornece uma descrição do que consta da coluna 3. Além disso, qualquer formulário-tipo pode incluir campos do Documento Europeu Único de Contratação Pública estabelecido pelo Regulamento de Execução (UE) 2016/7 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/00ebc67b-27ff-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0004)).
 
 | 1 | 2 | 3 | 4 |
 | --- | --- | --- | --- |
