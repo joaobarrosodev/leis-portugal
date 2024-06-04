@@ -16,9 +16,11 @@ c) A informação da UCFE prevista na alínea b) do n.º 2 do artigo 82.º concl
 
 5 - O requerente de uma autorização de residência pode solicitar simultaneamente o reagrupamento familiar.
 
-6 - Quando o requerimento simultâneo referido no número anterior ocorrer no âmbito da submissão de manifestação de interesse para concessão de autorização de residência para o exercício de uma atividade profissional, nos termos do disposto nos n.os 2 dos artigos 88.º e 89.º, o requerente pode identificar os membros da família que se encontrem em território nacional, os quais beneficiam da presunção de entrada legal do requerente, se aplicável, nos termos do n.º 6 do artigo 88.º e do n.º 5 do artigo 89.º
+6 - [Revogado.]
 
-7 - Para efeitos do disposto no número anterior, têm preferência na apresentação de pedidos de autorização de residência os requerentes cujo agregado familiar integre menores em idade escolar ou filhos maiores a cargo, em ambos os casos a frequentar estabelecimento de ensino em território nacional.
+7 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37-A/2024 - Diário da República n.º 106/2024, Suplemento, Série I de 2024-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2024-867842979), em vigor a partir de 2024-06-04
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 53/2023 - Diário da República n.º 169/2023, Série I de 2023-08-31](https://diariodarepublica.pt/dr/detalhe/lei/53-2023-221100276), em vigor a partir de 2023-10-29
 
