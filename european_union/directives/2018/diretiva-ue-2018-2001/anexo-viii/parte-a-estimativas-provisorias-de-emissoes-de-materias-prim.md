@@ -1,6 +1,6 @@
-### PARTE A. ESTIMATIVAS PROVISÓRIAS DE EMISSÕES DE MATÉRIAS-PRIMAS PARA BIOCOMBUSTÍVEIS, BIOLÍQUIDOS E COMBUSTÍVEIS BIOMÁSSICOS DECORRENTES DA ALTERAÇÃO INDIRETA DO USO DO SOLO (g CO2eq/MJ) ([^60^](http://publications.europa.eu/resource/cellar/1b2898df-9e7d-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0097))
+### PARTE A. ESTIMATIVAS PROVISÓRIAS DE EMISSÕES DE MATÉRIAS-PRIMAS PARA BIOCOMBUSTÍVEIS, BIOLÍQUIDOS E COMBUSTÍVEIS BIOMÁSSICOS DECORRENTES DA ALTERAÇÃO INDIRETA DO USO DO SOLO (g CO2eq/MJ) ([^60^](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0097))
 
-| Grupo de matérias-primas | Média [(^1^)](http://publications.europa.eu/resource/cellar/1b2898df-9e7d-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0098) | Variância de percentis resultante da análise de sensibilidade [(^2^)](http://publications.europa.eu/resource/cellar/1b2898df-9e7d-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0099) |
+| Grupo de matérias-primas | Média [(^1^)](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0098) | Variância de percentis resultante da análise de sensibilidade [(^2^)](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0099) |
 | --- | --- | --- |
 | Cereais e outras culturas ricas em amido | 12 | 8 a 16 |
 | Açúcares | 13 | 4 a 17 |

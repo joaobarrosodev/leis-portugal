@@ -1,6 +1,6 @@
 ### QUOTAS NACIONAIS DE AQUECIMENTO E ARREFECIMENTO DE ENERGIA DE FONTES RENOVÁVEIS NO CONSUMO FINAL BRUTO DE ENERGIA PARA 2020-2030
 
-|  | Complementos adicionais ao artigo 23.º, n.º 1 (em pontos percentuais), para o período 2021-2025 [(^*1^)](http://publications.europa.eu/resource/cellar/1b2898df-9e7d-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0032) | Complementos adicionais ao artigo 23.º, n.º 1 (em pontos percentuais), para o período 2026-2030 [(^*2^)](http://publications.europa.eu/resource/cellar/1b2898df-9e7d-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0033) | Quotas resultantes, incluindo complementos sem calor e frio residuais (em pontos percentuais) |
+|  | Complementos adicionais ao artigo 23.º, n.º 1 (em pontos percentuais), para o período 2021-2025 [(^*1^)](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0032) | Complementos adicionais ao artigo 23.º, n.º 1 (em pontos percentuais), para o período 2026-2030 [(^*2^)](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0033) | Quotas resultantes, incluindo complementos sem calor e frio residuais (em pontos percentuais) |
 | --- | --- | --- | --- |
 | Bélgica | 1,0 | 0,7 | 1,8 |
 | Bulgária | 0,7 | 0,4 | 1,5 |

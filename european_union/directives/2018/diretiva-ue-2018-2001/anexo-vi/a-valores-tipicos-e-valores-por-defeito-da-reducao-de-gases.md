@@ -26,7 +26,7 @@
 | 2 500 a 10 000 km | 83 % | 75 % | 80 % | 71 % |  |
 | mais de 10 000 km | 69 % | 54 % | 63 % | 44 % |  |
 
-| PÉLETES DE MADEIRA [(^*1^)](http://publications.europa.eu/resource/cellar/1b2898df-9e7d-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0055) |  |  |  |  |  |  |
+| PÉLETES DE MADEIRA [(^*1^)](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0055) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Sistema de produção de combustíveis biomássicos | Distância de transporte | Redução de emissões de gases com efeito de estufa — valor típico | Redução de emissões de gases com efeito de estufa — valor por defeito |  |  |  |
 | Calor | Eletricidade | Calor | Eletricidade |  |  |  |
@@ -93,11 +93,11 @@
 | --- | --- | --- | --- | --- | --- |
 | Sistema de produção de combustíveis biomássicos | Distância de transporte | Redução de emissões de gases com efeito de estufa — valor típico | Redução de emissões de gases com efeito de estufa — valor por defeito |  |  |
 | Calor | Eletricidade | Calor | Eletricidade |  |  |
-| Resíduos agrícolas com densidade < 0,2 t/m^3^ [(^*1^)](http://publications.europa.eu/resource/cellar/1b2898df-9e7d-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0056) | 1 a 500 km | 95 % | 92 % | 93 % | 90 % |
+| Resíduos agrícolas com densidade < 0,2 t/m^3^ [(^*1^)](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0056) | 1 a 500 km | 95 % | 92 % | 93 % | 90 % |
 | 500 a 2 500 km | 89 % | 83 % | 86 % | 80 % |  |
 | 2 500 a 10 000 km | 77 % | 66 % | 73 % | 60 % |  |
 | mais de 10 000 km | 57 % | 36 % | 48 % | 23 % |  |
-| Resíduos agrícolas com densidade > 0,2 t/m^3^ [(^*2^)](http://publications.europa.eu/resource/cellar/1b2898df-9e7d-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0057) | 1 a 500 km | 95 % | 92 % | 93 % | 90 % |
+| Resíduos agrícolas com densidade > 0,2 t/m^3^ [(^*2^)](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0057) | 1 a 500 km | 95 % | 92 % | 93 % | 90 % |
 | 500 a 2 500 km | 93 % | 89 % | 92 % | 87 % |  |
 | 2 500 a 10 000 km | 88 % | 82 % | 85 % | 78 % |  |
 | mais de 10 000 km | 78 % | 68 % | 74 % | 61 % |  |
@@ -110,16 +110,16 @@
 | Bagaço de palmiste extratado (sem emissões de CH4 na produção de óleo) | mais de 10 000 km | 46 % | 20 % | 42 % | 14 % |
 | (^*1^) Este grupo de produtos inclui resíduos agrícolas com baixa densidade aparente e materiais como fardos de palha, cascas de aveia e de arroz e fardos de bagaço de cana de açúcar (lista não exaustiva) (^*2^) O grupo de resíduos agrícolas com maior densidade aparente inclui materiais como maçaroca de milho, cascas de frutos secos, cascas de soja e cascas de palmiste (lista não exaustiva). |  |  |  |  |  |
 
-| BIOGÁS PARA ELETRICIDADE [(^*1^)](http://publications.europa.eu/resource/cellar/1b2898df-9e7d-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0058) |  |  |  |  |
+| BIOGÁS PARA ELETRICIDADE [(^*1^)](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0058) |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Sistema de produção de biogás | Opção tecnológica | Redução de emissões de gases com efeito de estufa — valor típico | Redução de emissões de gases com efeito de estufa — valor por defeito |  |
-| Estrume húmido [(^1^)](http://publications.europa.eu/resource/cellar/1b2898df-9e7d-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0059) | Caso 1 | Digestato aberto [(^2^)](http://publications.europa.eu/resource/cellar/1b2898df-9e7d-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0060) | 146 % | 94 % |
-| Digestato fechado [(^3^)](http://publications.europa.eu/resource/cellar/1b2898df-9e7d-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0061) | 246 % | 240 % |  |  |
+| Estrume húmido [(^1^)](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0059) | Caso 1 | Digestato aberto [(^2^)](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0060) | 146 % | 94 % |
+| Digestato fechado [(^3^)](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0061) | 246 % | 240 % |  |  |
 | Caso 2 | Digestato aberto | 136 % | 85 % |  |
 | Digestato fechado | 227 % | 219 % |  |  |
 | Caso 3 | Digestato aberto | 142 % | 86 % |  |
 | Digestato fechado | 243 % | 235 % |  |  |
-| Toda a planta do milho [(^4^)](http://publications.europa.eu/resource/cellar/1b2898df-9e7d-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0062) | Caso 1 | Digestato aberto | 36 % | 21 % |
+| Toda a planta do milho [(^4^)](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0062) | Caso 1 | Digestato aberto | 36 % | 21 % |
 | Digestato fechado | 59 % | 53 % |  |  |
 | Caso 2 | Digestato aberto | 34 % | 18 % |  |
 | Digestato fechado | 55 % | 47 % |  |  |
@@ -155,7 +155,7 @@
 | Caso 3 | Digestato aberto | 46 % | 22 % |  |
 | Digestato fechado | 81 % | 72 % |  |  |
 
-| BIOMETANO PARA TRANSPORTE [(^*1^)](http://publications.europa.eu/resource/cellar/1b2898df-9e7d-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0063) |  |  |  |
+| BIOMETANO PARA TRANSPORTE [(^*1^)](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0063) |  |  |  |
 | --- | --- | --- | --- |
 | Sistema de produção de biometano | Opções tecnológicas | Redução de emissões de gases com efeito de estufa — valor típico | Redução de emissões de gases com efeito de estufa — valor por defeito |
 | Estrume húmido | Digestato aberto, sem combustão de efluentes gasosos | 117 % | 72 % |
@@ -172,11 +172,11 @@
 | Digestato fechado, com combustão de efluentes gasosos | 86 % | 80 % |  |
 | (^*1^) A redução de emissões de gases com efeito de estufa de biometano refere-se apenas ao biometano comprimido relativo ao combustível fóssil de referência para transporte de 94 g CO2eq/MJ. |  |  |  |
 
-| BIOMETANO — MISTURAS DE ESTRUME E MILHO [(^*1^)](http://publications.europa.eu/resource/cellar/1b2898df-9e7d-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0064) |  |  |  |
+| BIOMETANO — MISTURAS DE ESTRUME E MILHO [(^*1^)](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0064) |  |  |  |
 | --- | --- | --- | --- |
 | Sistema de produção de biometano | Opções tecnológicas | Redução de emissões de gases com efeito de estufa — valor típico | Redução de emissões de gases com efeito de estufa — valor por defeito |
-| Estrume — milho 80 % — 20 % | Digestato aberto, sem combustão de efluentes gasosos [(^1^)](http://publications.europa.eu/resource/cellar/1b2898df-9e7d-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0065) | 62 % | 35 % |
-| Digestato aberto, com combustão de efluentes gasosos [(^2^)](http://publications.europa.eu/resource/cellar/1b2898df-9e7d-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0066) | 78 % | 57 % |  |
+| Estrume — milho 80 % — 20 % | Digestato aberto, sem combustão de efluentes gasosos [(^1^)](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0065) | 62 % | 35 % |
+| Digestato aberto, com combustão de efluentes gasosos [(^2^)](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0066) | 78 % | 57 % |  |
 | Digestato fechado, sem combustão de efluentes gasosos | 97 % | 86 % |  |
 | Digestato fechado, com combustão de efluentes gasosos | 113 % | 108 % |  |
 | Estrume — milho 70 % — 30 % | Digestato aberto, sem combustão de efluentes gasosos | 53 % | 29 % |

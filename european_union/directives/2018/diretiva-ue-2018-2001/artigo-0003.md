@@ -50,7 +50,7 @@ b) A produção de energia renovável a partir da incineração de resíduos, sa
 
 Sem prejuízo do n.º 3, os Estados-Membros não devem conceder nenhum novo apoio nem renovar qualquer apoio à produção de eletricidade a partir de biomassa florestal em instalações exclusivamente elétricas, exceto se essa eletricidade satisfizer pelo menos uma das seguintes condições:
 
-a) Ser produzida numa região identificada num plano territorial de transição justa definido nos termos do artigo 11.º do Regulamento (UE) 2021/1056 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/1b2898df-9e7d-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0011)) devido à sua dependência de combustíveis fósseis sólidos, e cumprir os requisitos pertinentes estabelecidos no artigo 29.º, n.º 11, da presente diretiva;
+a) Ser produzida numa região identificada num plano territorial de transição justa definido nos termos do artigo 11.º do Regulamento (UE) 2021/1056 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0011)) devido à sua dependência de combustíveis fósseis sólidos, e cumprir os requisitos pertinentes estabelecidos no artigo 29.º, n.º 11, da presente diretiva;
 
 b) Ser produzida aplicando a captura e armazenamento de CO2 proveniente da biomassa e satisfazer os requisitos previstos no artigo 29.º, n.º 11, segundo parágrafo.
 
