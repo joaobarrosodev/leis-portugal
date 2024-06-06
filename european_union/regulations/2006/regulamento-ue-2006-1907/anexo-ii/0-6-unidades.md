@@ -1,3 +1,3 @@
 #### 0.6. Unidades
 
-Devem usar-se as unidades de medida referidas na Diretiva 80/181/CEE do Conselho ([^34^](http://publications.europa.eu/resource/cellar/3e15ea37-6d87-11ee-9220-01aa75ed71a1.0008.02/DOC_2#E0034)).
+Devem usar-se as unidades de medida referidas na Diretiva 80/181/CEE do Conselho ([^34^](http://publications.europa.eu/resource/cellar/160a9507-492e-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0034)).

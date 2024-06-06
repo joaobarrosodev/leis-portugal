@@ -6,7 +6,7 @@ a) a temperatura na câmara de ensaio deve ser de (23 ± 0,5) °C;
 
 b) a humidade relativa na câmara de ensaio deve ser de (45 ± 3) %;
 
-c) o fator de carga, expresso como o rácio entre a superfície total do provete e o volume da câmara de ensaio, deve ser de (1 ± 0,02) m^2^/m^3^. Este fator de carga corresponde ao ensaio de painéis derivados da madeira; para outros materiais ou produtos, se esse fator de carga não for claramente realista em condições de utilização previsíveis, podem ser utilizados fatores de carga em conformidade com a secção 4.2.2 da norma EN 16516 ([^*1^](http://publications.europa.eu/resource/cellar/3e15ea37-6d87-11ee-9220-01aa75ed71a1.0008.02/DOC_2#E0104));
+c) o fator de carga, expresso como o rácio entre a superfície total do provete e o volume da câmara de ensaio, deve ser de (1 ± 0,02) m^2^/m^3^. Este fator de carga corresponde ao ensaio de painéis derivados da madeira; para outros materiais ou produtos, se esse fator de carga não for claramente realista em condições de utilização previsíveis, podem ser utilizados fatores de carga em conformidade com a secção 4.2.2 da norma EN 16516 ([^*1^](http://publications.europa.eu/resource/cellar/160a9507-492e-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0105));
 
 d) a taxa de renovação do ar na câmara de ensaio deve ser de (1 ± 0,05) h^-1^;
 
