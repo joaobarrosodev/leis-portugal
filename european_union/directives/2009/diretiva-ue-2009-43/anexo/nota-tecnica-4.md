@@ -1,5 +1,5 @@
-### Nota técnica
+#### Nota técnica
 
-*Para efeitos do ponto ML9.b.3., o termo «não magnético» significa que a permeabilidade relativa é inferior a 2.*
+*«Dirigível»*
 
-4. Sistemas de «propulsão independente do ar atmosférico» (AIP) especialmente concebidos para submarinos;
+*Veículo aéreo autopropulsado que é mantido a flutuar por um depósito de gás (habitualmente hélio, antigamente hidrogénio) que é mais leve do que o ar.*
