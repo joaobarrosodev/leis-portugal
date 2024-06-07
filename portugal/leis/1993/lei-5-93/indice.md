@@ -20,13 +20,17 @@
 
 [Artigo 9.º — Reuniões das comissões](artigo-0009.md)
 
-[Artigo 10.º — Designação de relator e constituição de grupo de trabalho](artigo-0010.md)
+[Artigo 10.º — Designação de relator](artigo-0010.md)
 
 [Artigo 11.º — Duração do inquérito](artigo-0011.md)
 
 [Artigo 12.º — Dos deputados](artigo-0012.md)
 
 [Artigo 13.º — Poderes das comissões](artigo-0013.md)
+
+[Artigo 13.º-A — Incidente para a quebra de segredo](artigo-0013-a.md)
+
+[Artigo 13.º-B — Acesso a documentos confidenciais](artigo-0013-b.md)
 
 [Artigo 14.º — Local de funcionamento e modo de actuação](artigo-0014.md)
 

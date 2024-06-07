@@ -4,4 +4,6 @@
 
 2 - As reuniões, diligências e inquirições realizadas são sempre gravadas, salvo se, por motivo fundado, a comissão deliberar noutro sentido.
 
-3 - Quando não se verifique a gravação prevista no número anterior, as diligências realizadas e os depoimentos ou declarações obtidos constam de acta especialmente elaborada para traduzir, pormenorizadamente, aquelas diligências e ser-lhe-ão anexos os depoimentos e declarações referidos, depois de assinados pelos seus autores.
+3 - Quando não se verifique a gravação prevista no número anterior, as diligências realizadas e os depoimentos ou declarações obtidos constam de ata especialmente elaborada para traduzir, pormenorizadamente, aquelas diligências, sendo anexados os depoimentos e declarações referidos, depois de assinados pelos seus autores, em envelope devidamente lacrado.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2019 - Diário da República n.º 79/2019, Série I de 2019-04-23](https://diariodarepublica.pt/dr/detalhe/lei/29-2019-122151045)
