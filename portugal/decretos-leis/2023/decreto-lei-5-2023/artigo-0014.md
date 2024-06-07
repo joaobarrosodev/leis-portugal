@@ -26,7 +26,7 @@ b) No programa de assistência técnica e nos programas regionais de Lisboa e do
 
 8 - O Conselho de Ministros pode delegar as competências previstas nos n.os 4 a 7 no membro do Governo responsável pela gestão global dos programas financiados pelos fundos europeus e, no caso das autoridades de gestão dos programas temáticos e dos programas regionais do continente, conjuntamente nos membros do Governo responsáveis pela coordenação política específica dos respetivos programas, sendo a designação ou a exoneração efetuadas mediante despacho destes membros do Governo.
 
-9 - O secretariado técnico é criado pela resolução do Conselho de Ministros referida no n.º 1 do artigo 13.º, que define o número máximo de secretários técnicos e de equipas de projeto por programa, bem como o respetivo estatuto.
+9 - O secretariado técnico é criado por resolução do Conselho de Ministros nos termos do n.º 1 do artigo 13.º, que define o número máximo de secretários técnicos e de equipas de projeto por programa, e estabelece a possibilidade de integrar consultores, bem como o respetivo estatuto.
 
 10 - Os secretários técnicos e os coordenadores de equipas de projeto são livremente designados e exonerados pelas comissões diretivas das autoridades de gestão ou, no caso do Programa Mar, pelo gestor deste programa.
 
@@ -35,3 +35,5 @@ b) No programa de assistência técnica e nos programas regionais de Lisboa e do
 12 - O secretariado técnico funciona sob a responsabilidade da comissão diretiva dos programas, ou, no caso do Programa Mar, sob responsabilidade do respetivo gestor.
 
 13 - Na organização e no funcionamento das autoridades de gestão deve ser especialmente assegurada a prevenção de eventuais conflitos de interesse, bem como o respeito pelas regras relativas à acumulação de funções, tendo designadamente em conta as disposições do Código do Procedimento Administrativo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 39/2024 - Diário da República n.º 109/2024, Série I de 2024-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2024-868097436), em vigor a partir de 2024-06-07

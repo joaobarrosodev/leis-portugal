@@ -114,6 +114,8 @@
 
 [Artigo 39.º — Publicitação e transparência](artigo-0039.md)
 
+[Artigo 39.º-A — Divulgação através da imprensa](artigo-0039-a.md)
+
 [Artigo 40.º — Linha dos Fundos](artigo-0040.md)
 
 ### Capítulo VI — Sistemas de informação e dados
@@ -193,3 +195,5 @@
 [Artigo 73.º — Direito subsidiário](artigo-0073.md)
 
 [Artigo 74.º — Entrada em vigor](artigo-0074.md)
+
+[Assinatura](assinatura.md)
