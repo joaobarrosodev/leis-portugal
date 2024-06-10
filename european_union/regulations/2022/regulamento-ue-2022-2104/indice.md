@@ -40,20 +40,16 @@
 
 [Notas:](anexo-i/notas.md)
 
-## Apêndice
-
-[Esquemas de decisão](anexo-i/esquemas-de-decisao.md)
-
 ## ANEXO II
 
 [Definições da terminologia facultativa relativa a características organoléticas para efeitos de rotulagem](anexo-ii/definicoes-da-terminologia-facultativa-relativa-a-caracteris.md)
 
 ## ANEXO III
 
-[Quadro de correspondência](anexo-iii/quadro-de-correspondencia.md)
+[QUADRO DE CORRESPONDÊNCIA](anexo-iii/quadro-de-correspondencia.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/64364aa0-a03e-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (CEE) n.º 2136/89 do Conselho, de 21 de junho de 1989, que fixa normas comuns de comercialização para as conservas de sardinha (JO L 212 de 22.7.1989, p. 79).
+> ([^1^](http://publications.europa.eu/resource/cellar/01330ece-2dad-11ef-a61b-01aa75ed71a1.0020.02/DOC_2#src.E0001)) Regulamento (CEE) n.º 2136/89 do Conselho, de 21 de junho de 1989, que fixa normas comuns de comercialização para as conservas de sardinha (JO L 212 de 22.7.1989, p. 79).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/64364aa0-a03e-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (CEE) n.º 1536/92 do Conselho, de 9 de junho de 1992, que fixa normas comuns de comercialização para as conservas de atum e de bonito (JO L 163 de 17.6.1992, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/01330ece-2dad-11ef-a61b-01aa75ed71a1.0020.02/DOC_2#src.E0002)) Regulamento (CEE) n.º 1536/92 do Conselho, de 9 de junho de 1992, que fixa normas comuns de comercialização para as conservas de atum e de bonito (JO L 163 de 17.6.1992, p. 1).

@@ -2,10 +2,10 @@
 
 | **Categoria** | **Acidez** **(%) ^(*)^** | **Índice de peróxidos** **(mEq O2/kg)** | **K232** | **K268 ou K270** | **ΔΚ** | **Características organoléticas** | **Ésteres etílicos de ácidos gordos** **(mg/kg)** |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Mediana dos defeitos (Md) ^(*)^** [(^1^)](http://publications.europa.eu/resource/cellar/64364aa0-a03e-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0003) | **Mediana do frutado (Mf)** [(^2^)](http://publications.europa.eu/resource/cellar/64364aa0-a03e-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0004) |  |  |  |  |  |  |  |
+| **Mediana dos defeitos (Md) ^(*)^** [(^1^)](http://publications.europa.eu/resource/cellar/01330ece-2dad-11ef-a61b-01aa75ed71a1.0020.02/DOC_2#E0003) | **Mediana do frutado (Mf)** [(^2^)](http://publications.europa.eu/resource/cellar/01330ece-2dad-11ef-a61b-01aa75ed71a1.0020.02/DOC_2#E0004) |  |  |  |  |  |  |  |
 | 1. Azeite virgem extra | ≤ 0,80 | ≤ 20,0 | ≤ 2,50 | ≤ 0,22 | ≤ 0,01 | Md = 0,0 | Mf > 0,0 | ≤ 35 |
 | 2. Azeite virgem | ≤ 2,0 | ≤ 20,0 | ≤ 2,60 | ≤ 0,25 | ≤ 0,01 | Md ≤ 3,5 | Mf > 0,0 | — |
-| 3. Azeite lampante | > 2,0 | — | — | — | — | Md > 3,5 [(^3^)](http://publications.europa.eu/resource/cellar/64364aa0-a03e-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0005) | — | — |
+| 3. Azeite lampante | > 2,0 | — | — | — | — | Md > 3,5 [(^3^)](http://publications.europa.eu/resource/cellar/01330ece-2dad-11ef-a61b-01aa75ed71a1.0020.02/DOC_2#E0005) | — | — |
 | 4. Azeite refinado | ≤ 0,30 | ≤ 5,0 | — | ≤ 1,25 | ≤ 0,16 |  | — | — |
 | 5. Azeite composto por azeite refinado e azeite virgem | ≤ 1,00 | ≤ 15,0 | — | ≤ 1,15 | ≤ 0,15 |  | — | — |
 | 6. Óleo de bagaço de azeitona bruto | — | — | — | — | — |  | — | — |
