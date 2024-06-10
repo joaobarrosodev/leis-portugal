@@ -4,12 +4,4 @@ O presente regulamento entra em vigor no vigésimo dia seguinte ao da sua public
 
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
 
-Feito em Bruxelas, em 10 de fevereiro de 2023.
-
-***Pela Comissão***
-
-***A Presidente***
-
-**Ursula VON DER LEYEN**
-
 ---

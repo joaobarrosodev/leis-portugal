@@ -28,16 +28,12 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/212fcb15-0f04-11ee-b12e-01aa75ed71a1.0019.03/DOC_1#ntc1-L_2023157PT.01001101-E0001) [JO L 328 de 21.12.2018, p. 82](http://publications.europa.eu/resource/oj/JOL_2018_328_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/6bb6c2a9-330f-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2019/943 do Parlamento Europeu e do Conselho, de 5 de junho de 2019, relativo ao mercado interno da eletricidade (JO L 158 de 14.6.2019, p. 54).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/212fcb15-0f04-11ee-b12e-01aa75ed71a1.0019.03/DOC_1#ntc2-L_2023157PT.01001101-E0002) COM(2022) 108 final.
+> ([^2^](http://publications.europa.eu/resource/cellar/6bb6c2a9-330f-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva (UE) 2019/944 do Parlamento Europeu e do Conselho, de 5 de junho de 2019, relativa a regras comuns para o mercado interno da eletricidade e que altera a Diretiva 2012/27/UE (JO L 158 de 14.6.2019, p. 125).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/212fcb15-0f04-11ee-b12e-01aa75ed71a1.0019.03/DOC_1#ntc3-L_2023157PT.01001101-E0003) Regulamento (UE) 2019/943 do Parlamento Europeu e do Conselho, de 5 de junho de 2019, relativo ao mercado interno da eletricidade ([JO L 158 de 14.6.2019, p. 54](http://publications.europa.eu/resource/oj/JOL_2019_158_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/6bb6c2a9-330f-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1099/2008 do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, relativo às estatísticas da energia (JO L 304 de 14.11.2008, p. 1, ELI: [http://data.europa.eu/eli/reg/2008/1099/oj](http://data.europa.eu/eli/reg/2008/1099/oj)).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/212fcb15-0f04-11ee-b12e-01aa75ed71a1.0019.03/DOC_1#ntc4-L_2023157PT.01001101-E0004) Diretiva (UE) 2019/944 do Parlamento Europeu e do Conselho, de 5 de junho de 2019, relativa a regras comuns para o mercado interno da eletricidade e que altera a Diretiva 2012/27/UE ([JO L 158 de 14.6.2019, p. 125](http://publications.europa.eu/resource/oj/JOL_2019_158_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/6bb6c2a9-330f-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) 2015/1222 da Comissão, de 24 de julho de 2015, que estabelece orientações para a atribuição de capacidade e a gestão de congestionamentos (JO L 197 de 25.7.2015, p. 24, ELI: [http://data.europa.eu/eli/reg/2015/1222/oj](http://data.europa.eu/eli/reg/2015/1222/oj)).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/212fcb15-0f04-11ee-b12e-01aa75ed71a1.0019.03/DOC_1#ntc5-L_2023157PT.01001101-E0005) Regulamento (CE) n.º 1099/2008 do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, relativo às estatísticas da energia ([JO L 304 de 14.11.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_304_R_TOC)).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/212fcb15-0f04-11ee-b12e-01aa75ed71a1.0019.03/DOC_1#ntc6-L_2023157PT.01001101-E0006) Regulamento (UE) 2015/1222 da Comissão, de 24 de julho de 2015, que estabelece orientações para a atribuição de capacidade e a gestão de congestionamentos ([JO L 197 de 25.7.2015, p. 24](http://publications.europa.eu/resource/oj/JOL_2015_197_R_TOC)).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/212fcb15-0f04-11ee-b12e-01aa75ed71a1.0019.03/DOC_1#ntc7-L_2023157PT.01001101-E0007) Diretiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade e que altera a Diretiva 96/61/CE do Conselho ([JO L 275 de 25.10.2003, p. 32](http://publications.europa.eu/resource/oj/JOL_2003_275_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/6bb6c2a9-330f-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Diretiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, relativa à criação de um sistema de comércio de licenças de emissão de gases com efeito de estufa na União e que altera a Diretiva 96/61/CE do Conselho (JO L 275 de 25.10.2003, p. 32, ELI: [http://data.europa.eu/eli/dir/2003/87/oj](http://data.europa.eu/eli/dir/2003/87/oj)).
