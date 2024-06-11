@@ -1,0 +1,9 @@
+###### Artigo 4.º — Apresentação do pedido
+
+1. Ao estabelecer a lista das pessoas seleccionadas para participarem nos Jogos Olímpicos e/ou nos Jogos Paraolímpicos, a organização responsável pode apresentar, juntamente com o pedido de emissão do cartão de acreditação olímpica para as pessoas seleccionadas, um pedido colectivo de vistos para as pessoas seleccionadas sujeitas à obrigação de visto por força do Regulamento (CE) n.º 539/2001, salvo se essas pessoas forem titulares de uma autorização de residência emitida pelo Reino Unido ou pela Irlanda, em conformidade com a Directiva 2004/38/CE do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativa ao direito de livre circulação e residência dos cidadãos da União e dos membros das suas famílias no território dos Estados-Membros ([^22^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0027)).
+
+2. Os pedidos colectivos de vistos para as pessoas em questão são transmitidos, simultaneamente com os pedidos de emissão do cartão de acreditação olímpica, ao Comité Organizador do Estado-Membro que acolhe os Jogos Olímpicos e os Jogos Paraolímpicos, em conformidade com o procedimento por ele estabelecido.
+
+3. Deve ser apresentado um pedido individual de visto para cada participante nos Jogos Olímpicos e/ou nos Jogos Paraolímpicos.
+
+4. O Comité Organizador do Estado-Membro que acolhe os Jogos Olímpicos e os Jogos Paraolímpicos transmite aos serviços competentes para a emissão de vistos, o mais rapidamente possível, o pedido colectivo de vistos, acompanhado de cópias dos pedidos de emissão do cartão de acreditação olímpica para as pessoas em questão, em que devem figurar os respectivos nome completo, nacionalidade, sexo e data e local de nascimento, assim como o número, o tipo e a data de caducidade do respectivo documento de viagem.

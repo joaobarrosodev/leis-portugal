@@ -1,20 +1,26 @@
 ###### Artigo 5.º — Estado-Membro competente para a análise e decisão sobre os pedidos
 
-1. O Estado-Membro competente para analisar e decidir sobre pedidos de visto uniforme é:
+1.
+
+O Estado-Membro competente para analisar e decidir sobre pedidos de visto uniforme é:
 
 a) O Estado-Membro cujo território constitui o único destino da(s) visita(s);
 
-b) Se a visita incluir mais de um destino, o Estado-Membro cujo território constitui o principal destino da(s) visita(s), no que diz respeito à duração ou ao objectivo da estada; ou
+b) Se a visita incluir mais de um destino, ou se estiver previsto realizar várias visitas separadas durante um período de dois meses, o Estado-Membro cujo território constitui o destino principal da(s) visita(s) em termos de duração da estada, contada em dias, ou de objetivo da estada; ou
 
 c) Se não puder ser determinado o destino principal, o Estado-Membro cuja fronteira externa o requerente tenciona atravessar para entrar no território dos Estados-Membros.
 
-2. O Estado-Membro competente para a análise e decisão sobre pedidos de visto uniforme para efeitos de trânsito é:
+2.
+
+O Estado-Membro competente para a análise e decisão sobre pedidos de visto uniforme para efeitos de trânsito é:
 
 a) Em caso de trânsito através de um único Estado-Membro, esse Estado-Membro; ou
 
 b) Em caso de trânsito através de vários Estados-Membros, o Estado-Membro cuja fronteira externa o requerente tenciona atravessar para iniciar o trânsito.
 
-3. O Estado-Membro competente para a análise e decisão sobre pedidos de visto de escala aeroportuária é:
+3.
+
+O Estado-Membro competente para a análise e decisão sobre pedidos de visto de escala aeroportuária é:
 
 a) Em caso de uma única escala aeroportuária, o Estado-Membro em cujo território se situa o aeroporto de escala; ou
 

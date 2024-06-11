@@ -8,13 +8,15 @@
 
 4. Se o país terceiro não for transferido para a lista constante do anexo IV, o Estado-Membro em causa pode, desde que estejam preenchidas as condições previstas no n.º 2, manter ou revogar a obrigação de visto de escala aeroportuária.
 
-5. Estão isentas da obrigação de visto de escala aeroportuária prevista nos n.^os^ 1 e 2 as seguintes categorias de pessoas:
+5.
+
+Estão isentas da obrigação de visto de escala aeroportuária prevista nos n.^os^ 1 e 2 as seguintes categorias de pessoas:
 
 a) Titulares de vistos uniformes, de vistos nacionais de longa duração ou de autorizações de residência válidos, emitidos por um Estado-Membro;
 
-b) Nacionais de países terceiros, titulares de autorizações de residência válidas enumeradas no anexo V, emitidas por Andorra, pelo Canadá, pelo Japão, por São Marinho ou pelos Estados Unidos da América, que garantam a readmissão incondicional do seu titular;
+b) Nacionais de países terceiros, titulares de uma autorização de residência válida emitida por um Estado-Membro que não participa na adoção do presente regulamento, ou por um Estado-Membro que ainda não aplica integralmente as disposições do acervo de Schengen, ou nacionais de países terceiros titulares de uma das autorizações de residência válidas enumeradas no anexo V, emitida por Andorra, pelo Canadá, pelo Japão, por São Marinho ou pelos Estados Unidos da América, que garanta a readmissão incondicional do seu titular, ou titulares de uma autorização de residência válida para um ou vários dos países e territórios ultramarinos do Reino dos Países Baixos (Aruba, Curaçau, São Martinho, Bonaire, Santo Eustáquio e Saba);
 
-c) Nacionais de países terceiros titulares de vistos válidos para um Estado-Membro ou para um Estado Parte no Acordo sobre o Espaço Económico Europeu, de 2 de Maio de 1992, para o Canadá, o Japão ou os Estados Unidos da América, ou quando regressem desses países depois de terem utilizado o visto;
+c) Nacionais de países terceiros, titulares de um visto válido para um Estado-Membro que não participa na adoção do presente regulamento, ou para um Estado-Membro que ainda não aplica integralmente as disposições do acervo de Schengen, ou para o Canadá, o Japão ou os Estados Unidos da América, ou titulares de um visto válido para um ou vários dos países e territórios ultramarinos do Reino dos Países Baixos (Aruba, Curaçau, São Martinho, Bonaire, Santo Eustáquio e Saba), quando viajem com destino ao país que emitiu o visto ou com destino a qualquer outro país terceiro, ou quando, após terem utilizado esse visto, regressem do país que o emitiu;
 
 d) Membros da família de cidadãos da União, referidos na alínea a) do n.º 2 do artigo 1.º;
 

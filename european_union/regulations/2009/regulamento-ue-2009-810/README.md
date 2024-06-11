@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-09-15 | Regulamento (CE) n. o 810/2009 do Parlamento Europeu e do Conselho, de 13 de Julho de 2009 |
+| 2024-06-11 | M1 e mais 5 atos |

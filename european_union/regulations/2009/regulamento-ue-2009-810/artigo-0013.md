@@ -2,7 +2,9 @@
 
 1. Os Estados-Membros procedem à recolha de identificadores biométricos do requerente, incluindo a fotografia e as dez impressões digitais, em conformidade com as garantias estabelecidas na Convenção para a Protecção dos Direitos do Homem e das Liberdades Fundamentais do Conselho da Europa, na Carta dos Direitos Fundamentais da União Europeia e na Convenção das Nações Unidas sobre os Direitos da Criança.
 
-2. Ao apresentar o seu primeiro pedido, o requerente deve comparecer pessoalmente. Nessa ocasião, devem ser recolhidos os seguintes identificadores biométricos do requerente:
+2.
+
+Ao apresentar o seu primeiro pedido, o requerente deve comparecer pessoalmente. Nessa ocasião, devem ser recolhidos os seguintes identificadores biométricos do requerente:
 
 — uma fotografia, digitalizada ou tirada aquando da apresentação do pedido, e
 
@@ -18,11 +20,13 @@ Além disso, se no momento da apresentação do pedido não for possível confir
 
 As especificações técnicas relativas à fotografia devem cumprir as normas internacionais estabelecidas no documento 9303, 1.ª Parte, 6.ª edição, da Organização da Aviação Civil Internacional (OACI).
 
-5. As impressões digitais devem ser recolhidas de acordo com as normas da OACI e com a Decisão 2006/648/CE da Comissão, de 22 de Setembro de 2006, que estabelece as especificações técnicas das normas para dispositivos biométricos relacionados com o desenvolvimento do Sistema de Informação sobre Vistos [([^20])](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntr20-L_2009243PT.01000101-E0020).
+5. As impressões digitais devem ser recolhidas de acordo com as normas da OACI e com a Decisão 2006/648/CE da Comissão, de 22 de Setembro de 2006, que estabelece as especificações técnicas das normas para dispositivos biométricos relacionados com o desenvolvimento do Sistema de Informação sobre Vistos ([^6^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0006)).
 
 6. Os identificadores biométricos são recolhidos por funcionários qualificados e devidamente autorizados nos termos dos n.^os^ 1, 2 e 3 do artigo 4.º. Sob a supervisão dos consulados, os identificadores biométricos podem igualmente ser recolhidos por pessoal qualificado e devidamente autorizado do cônsul honorário a que se refere o artigo 42.º ou do prestador de serviços externo a que se refere o artigo 43.º. Caso as impressões digitais tenham sido recolhidas por um prestador de serviços externo, o(s) Estado(s)-Membro(s) em causa deve(m) prever a possibilidade de as verificar junto do consulado, em caso de dúvida.
 
-7. Ficam isentos da obrigação de fornecer impressões digitais os seguintes requerentes:
+7.
+
+Ficam isentos da obrigação de fornecer impressões digitais os seguintes requerentes:
 
 a) Crianças com menos de 12 anos;
 

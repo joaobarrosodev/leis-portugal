@@ -11,19 +11,3 @@
 5. Os n.^os^ 2 e 3 do artigo 32.º, os n.^os^ 6 e 7 do artigo 34.º e o n.º 7 do artigo 35.º são aplicáveis a partir de 5 de Abril de 2011.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável nos Estados-Membros, em conformidade com o Tratado que institui a Comunidade Europeia.
-
-Feito em Bruxelas, em 13 de Julho de 2009.
-
-***Pelo Parlamento Europeu***
-
-***O Presidente***
-
-**H.-G. PÖTTERING**
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**E. ERLANDSSON**
-
----

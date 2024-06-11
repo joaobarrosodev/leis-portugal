@@ -80,6 +80,8 @@
 
 [Artigo 25.º — Emissão de vistos com validade territorial limitada](artigo-0025.md)
 
+[Artigo 25.º-A — Cooperação em matéria de readmissão](artigo-0025-a.md)
+
 [Artigo 26.º — Emissão de vistos de escala aeroportuária](artigo-0026.md)
 
 [Artigo 27.º — Preenchimento da vinheta de visto](artigo-0027.md)
@@ -116,13 +118,13 @@
 
 [Artigo 37.º — Organização dos serviços de vistos](artigo-0037.md)
 
-[Artigo 38.º — Meios para a análise dos pedidos e a monitorização dos consulados](artigo-0038.md)
+[Artigo 38.º](artigo-0038.md)
+
+[Meios de análise dos pedidos e monitorização dos procedimentos relativos aos vistos](meios-de-analise-dos-pedidos-e-monitorizacao-dos-procediment.md)
 
 [Artigo 39.º — Conduta do pessoal](artigo-0039.md)
 
-[Artigo 40.º — Formas de cooperação](artigo-0040.md)
-
-[Artigo 41.º — Cooperação entre Estados-Membros](artigo-0041.md)
+[Artigo 40.º — Organização e cooperação consulares](artigo-0040.md)
 
 [Artigo 42.º — Recurso aos cônsules honorários](artigo-0042.md)
 
@@ -148,9 +150,9 @@
 
 [Artigo 49.º — Disposições excepcionais relativas aos Jogos Olímpicos e aos Jogos Paraolímpicos](artigo-0049.md)
 
-[Artigo 50.º — Alterações aos Anexos](artigo-0050.md)
+[Artigo 51.º — Instruções sobre a aplicação prática do presente regulamento](artigo-0051.md)
 
-[Artigo 51.º — Instruções sobre a aplicação prática do Código de Vistos](artigo-0051.md)
+[Artigo 51.º-A — Exercício da delegação](artigo-0051-a.md)
 
 [Artigo 52.º — Procedimento de comité](artigo-0052.md)
 
@@ -158,64 +160,142 @@
 
 [Artigo 54.º — Alterações ao Regulamento (CE) n.º 767/2008](artigo-0054.md)
 
-[Artigo 55.º — Alterações ao Regulamento (CE) n.º 562/2006](artigo-0055.md)
-
 [Artigo 56.º — Revogações](artigo-0056.md)
 
 [Artigo 57.º — Monitorização e avaliação](artigo-0057.md)
 
 [Artigo 58.º — Entrada em vigor](artigo-0058.md)
 
+## ANEXO I
+
+### Formulário de pedido harmonizado
+
+[PEDIDO DE VISTO SCHENGEN](anexo-i/pedido-de-visto-schengen.md)
+
+## ANEXO II
+
+[Lista não exaustiva de documentos comprovativos](anexo-ii/lista-nao-exaustiva-de-documentos-comprovativos.md)
+
+## ANEXO III
+
+[MODELO UNIFORME E UTILIZAÇÃO DO CARIMBO INDICATIVO DA ADMISSIBILIDADE DE UM PEDIDO](anexo-iii/modelo-uniforme-e-utilizacao-do-carimbo-indicativo-da-admiss.md)
+
+## ANEXO IV
+
+### Lista comum dos países terceiros, enumerados no anexo I do Regulamento (CE) n.º 539/2001, cujos nacionais estão sujeitos à obrigação de visto de escala aeroportuária quando atravessam a zona internacional de trânsito dos aeroportos situados no território dos Estados-Membros
+
+## ANEXO V
+
+### LISTA DAS AUTORIZAÇÕES DE RESIDÊNCIA CUJOS TITULARES ESTÃO ISENTOS DA OBRIGAÇÃO DE VISTO DE ESCALA AEROPORTUÁRIA NOS ESTADOS-MEMBROS
+
+[ANDORRA:](anexo-v/andorra.md)
+
+[CANADÁ:](anexo-v/canada.md)
+
+[JAPÃO:](anexo-v/japao.md)
+
+[SÃO MARINHO:](anexo-v/sao-marinho.md)
+
+[ESTADOS UNIDOS DA AMÉRICA:](anexo-v/estados-unidos-da-america.md)
+
+[ANEXO VI](anexo-vi/anexo.md)
+
+### MODELO DE FORMULÁRIO PARA NOTIFICAR E FUNDAMENTAR A RECUSA, ANULAÇÃO OU REVOGAÇÃO DE UM VISTO
+
+[RECUSA/ANULAÇÃO/REVOGAÇÃO DO VISTO](anexo-vi/recusa-anulacao-revogacao-do-visto.md)
+
+## ANEXO X
+
+[LISTA DE REQUISITOS MÍNIMOS A INCLUIR NO INSTRUMENTO JURÍDICO EM CASO DE COOPERAÇÃO COM PRESTADORES DE SERVIÇOS EXTERNOS](anexo-x/lista-de-requisitos-minimos-a-incluir-no-instrumento-juridic.md)
+
+## ANEXO XI
+
+### PROCEDIMENTOS E CONDIÇÕES ESPECÍFICOS FACILITADORES DA EMISSÃO DE VISTOS PARA OS MEMBROS DA FAMÍLIA OLÍMPICA QUE PARTICIPAM NOS JOGOS OLÍMPICOS E NOS JOGOS PARAOLÍMPICOS
+
+## CAPÍTULO I
+
+### Objectivo e definições
+
+[Artigo 1.º — Objectivo](anexo-xi/artigo-0001.md)
+
+[Artigo 2.º — Definições](anexo-xi/artigo-0002.md)
+
+## CAPÍTULO II
+
+### Emissão de vistos
+
+[Artigo 3.º — Condições](anexo-xi/artigo-0003.md)
+
+[Artigo 4.º — Apresentação do pedido](anexo-xi/artigo-0004.md)
+
+[Artigo 5.º — Análise do pedido colectivo de vistos e tipo de visto emitido](anexo-xi/artigo-0005.md)
+
+[Artigo 6.º — Forma do visto](anexo-xi/artigo-0006.md)
+
+[Artigo 7.º — Carácter gratuito dos vistos](anexo-xi/artigo-0007.md)
+
+## CAPÍTULO III
+
+### Disposições gerais e finais
+
+[Artigo 8.º — Anulação de vistos](anexo-xi/artigo-0008.md)
+
+[Artigo 9.º — Controlos nas fronteiras externas](anexo-xi/artigo-0009.md)
+
+## ANEXO XII
+
+[ESTATÍSTICAS ANUAIS SOBRE VISTOS UNIFORMES, VISTOS COM VALIDADE TERRITORIAL LIMITADA E VISTOS DE ESCALA AEROPORTUÁRIA](anexo-xii/estatisticas-anuais-sobre-vistos-uniformes-vistos-com-valida.md)
+
+[ANEXO XIII](anexo-xiii/anexo.md)
+
+[ANEXOS](anexo-xiii/anexos.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc1-L_2009243PT.01000101-E0001) Parecer do Parlamento Europeu de 2 de Abril de 2009 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 25 de Junho de 2009.
+> ([^1^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 81 de 21.3.2001, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc2-L_2009243PT.01000101-E0002) [JO L 239 de 22.9.2000, p. 19](http://publications.europa.eu/resource/oj/JOL_2000_239_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 164 de 14.7.1995, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc3-L_2009243PT.01000101-E0003) [JO C 326 de 22.12.2005, p. 1](http://publications.europa.eu/resource/oj/JOC_2005_326_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Decisão n.º 1105/2011/UE do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativa à lista dos documentos de viagem que autorizam o respetivo titular a atravessar as fronteiras externas e nos quais podem ser apostos vistos, e à criação de um mecanismo para elaborar essa lista (JO L 287 de 4.11.2011, p. 9).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc4-L_2009243PT.01000101-E0004) [JO C 53 de 3.3.2005, p. 1](http://publications.europa.eu/resource/oj/JOC_2005_053_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 53 de 23.2.2002, p. 4.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc5-L_2009243PT.01000101-E0005) [JO L 218 de 13.8.2008, p. 60](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativo à identificação eletrónica e aos serviços de confiança para as transações eletrónicas no mercado interno e que revoga a Diretiva 1999/93/CE (JO L 257 de 28.8.2014, p. 73).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc6-L_2009243PT.01000101-E0006) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 267 de 27.9.2006, p. 41.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc7-L_2009243PT.01000101-E0007) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho, de 9 de março de 2016, que estabelece o código da União relativo ao regime de passagem de pessoas nas fronteiras (Código das Fronteiras Schengen) (JO L 77 de 23.3.2016, p. 1).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc8-L_2009243PT.01000101-E0008) [JO L 105 de 13.4.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_105_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Diretiva (UE) 2016/801 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, relativa às condições de entrada e de residência de nacionais de países terceiros para efeitos de investigação, de estudos, de formação, de voluntariado, de programas de intercâmbio de estudantes, de projetos educativos e de colocação *au pair* (JO L 132 de 21.5.2016, p. 21).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc9-L_2009243PT.01000101-E0009) [JO L 176 de 10.7.1999, p. 36](http://publications.europa.eu/resource/oj/JOL_1999_176_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc10-L_2009243PT.01000101-E0010) [JO L 176 de 10.7.1999, p. 31](http://publications.europa.eu/resource/oj/JOL_1999_176_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Decisão 2010/427/UE do Conselho, de 26 de julho de 2010, que estabelece a organização e o funcionamento do Serviço Europeu para a Ação Externa (JO L 201 de 3.8.2010, p. 30).
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc11-L_2009243PT.01000101-E0011) [JO L 176 de 10.7.1999, p. 53](http://publications.europa.eu/resource/oj/JOL_1999_176_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0011)) JO L 123 de 12.5.2016, p. 1.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc12-L_2009243PT.01000101-E0012) [JO L 53 de 27.2.2008, p. 52](http://publications.europa.eu/resource/oj/JOL_2008_053_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc13-L_2009243PT.01000101-E0013) [JO L 53 de 27.2.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_053_R_TOC).
+> ([^*1^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0013)) JO L 243 de 15.9.2009, p. 1.»;
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc14-L_2009243PT.01000101-E0014) [JO L 83 de 26.3.2008, p. 3](http://publications.europa.eu/resource/oj/JOL_2008_083_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0015)) JO L 63 de 13.3.1996, p. 8.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc15-L_2009243PT.01000101-E0015) [JO L 131 de 1.6.2000, p. 43](http://publications.europa.eu/resource/oj/JOL_2000_131_R_TOC).
+> ([^14^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0016)) JO L 116 de 26.4.2001, p. 2.
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc16-L_2009243PT.01000101-E0016) [JO L 64 de 7.3.2002, p. 20](http://publications.europa.eu/resource/oj/JOL_2002_064_R_TOC).
+> ([^15^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0017)) JO L 150 de 6.6.2001, p. 4.
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc17-L_2009243PT.01000101-E0017) [JO L 81 de 21.3.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_081_R_TOC).
+> ([^16^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0018)) JO L 64 de 7.3.2003, p. 1.
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc18-L_2009243PT.01000101-E0018) [JO L 164 de 14.7.1995, p. 1](http://publications.europa.eu/resource/oj/JOL_1995_164_R_TOC).
+> ([^17^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0019)) JO L 131 de 28.5.2009, p. 1.
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc19-L_2009243PT.01000101-E0019) [JO L 53 de 23.2.2002, p. 4](http://publications.europa.eu/resource/oj/JOL_2002_053_R_TOC).
+> ([^18^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0020)) Para a Noruega, a Islândia, o Listenstaine e a Suíça não é necessário logótipo.
 
-> [(^20^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc20-L_2009243PT.01000101-E0020) [JO L 267 de 27.9.2006, p. 41](http://publications.europa.eu/resource/oj/JOL_2006_267_R_TOC).
+> ([^19^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0024)) Para a Noruega, a Islândia, o Listenstaine e a Suíça não é necessário logótipo.
 
-> [(^21^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc21-L_2009243PT.01000101-E0021) [JO L 289 de 3.11.2005, p. 23](http://publications.europa.eu/resource/oj/JOL_2005_289_R_TOC).
+> ([^20^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0025)) A revogação de um visto por este motivo não é passível de recurso.
 
-> [(^22^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc22-L_2009243PT.01000101-E0024) [JO L 63 de 13.3.1996, p. 8](http://publications.europa.eu/resource/oj/JOL_1996_063_R_TOC).
+> ([^21^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0026)) Quando exigido pelo direito interno.
 
-> [(^23^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc23-L_2009243PT.01000101-E0025) [JO L 116 de 26.4.2001, p. 2](http://publications.europa.eu/resource/oj/JOL_2001_116_R_TOC).
+> ([^22^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0027)) JO L 158 de 30.4.2004, p. 77.
 
-> [(^24^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc24-L_2009243PT.01000101-E0026) [JO L 150 de 6.6.2001, p. 4](http://publications.europa.eu/resource/oj/JOL_2001_150_R_TOC).
-
-> [(^25^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc25-L_2009243PT.01000101-E0027) [JO L 64 de 7.3.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_064_R_TOC).
-
-> [(^26^)](http://publications.europa.eu/resource/cellar/f4803ee2-054c-42c3-9576-04ca95ffc5de.0019.02/DOC_1#ntc26-L_2009243PT.01000101-E0028) [JO L 131 de 28.5.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_131_R_TOC).
+> ([^23^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0028)) Referência ao código ISO do Estado-Membro organizador.

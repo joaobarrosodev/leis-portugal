@@ -1,10 +1,10 @@
 ###### Artigo 10.º — Regras gerais para a apresentação do pedido
 
-1. Sem prejuízo do disposto nos artigos 13.º, 42.º, 43.º e 45.º, os requerentes comparecem pessoalmente quando da apresentação de um pedido.
+1. Os requerentes comparecem pessoalmente aquando da apresentação de um pedido para fins de recolha das suas impressões digitais, nos termos do artigo 13.º, n^.os^ 2 e 3, e do artigo 13.º, n.º 7, alínea b). Sem prejuízo do disposto na primeira frase do presente número e no artigo 45.º, os requerentes podem apresentar os respetivos pedidos por via eletrónica, caso essa opção esteja disponível.
 
-2. Os consulados podem afastar a aplicação do n.º 1, caso o requerente seja conhecido dos seus serviços pela sua integridade e idoneidade.
+3.
 
-3. Ao apresentar o pedido, o requerente deve:
+Ao apresentar o pedido, o requerente deve:
 
 a) Apresentar um formulário de pedido nos termos do artigo 11.º;
 

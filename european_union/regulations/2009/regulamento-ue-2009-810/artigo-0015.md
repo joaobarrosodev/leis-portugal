@@ -2,7 +2,7 @@
 
 1. Os requerentes de visto uniforme para uma ou duas entradas devem provar que possuem um seguro médico de viagem adequado e válido para cobrir quaisquer despesas decorrentes de um repatriamento por razões médicas, de assistência médica urgente e/ou cuidados hospitalares urgentes ou de falecimento durante a sua estada no território dos Estados-Membros.
 
-2. Os requerentes de visto uniforme para mais de duas entradas («entradas múltiplas») devem provar que possuem um seguro médico de viagem adequado e válido que permita cobrir a duração da primeira visita prevista.
+2. Os requerentes de um visto de entradas múltiplas devem provar que possuem um seguro médico de viagem adequado e válido que permita cobrir a duração da primeira visita prevista.
 
 Além disso, esses requerentes devem assinar a declaração constante do formulário de pedido, pela qual afirmam ter conhecimento da necessidade de possuir um seguro médico de viagem para estadas subsequentes.
 

@@ -1,3 +1,3 @@
-###### Artigo 51.º — Instruções sobre a aplicação prática do Código de Vistos
+###### Artigo 51.º — Instruções sobre a aplicação prática do presente regulamento
 
-As instruções operacionais para a aplicação prática das disposições do presente regulamento são elaboradas nos termos do n.º 2 do artigo 52.º.
+A Comissão adota, por meio de atos de execução, as instruções relativas à aplicação prática das disposições do presente regulamento. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 52, n.º 2.

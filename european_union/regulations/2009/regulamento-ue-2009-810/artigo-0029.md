@@ -1,6 +1,8 @@
 ###### Artigo 29.º — Aposição da vinheta de visto
 
-1. A vinheta de visto impressa que inclui os dados previstos no artigo 27.º e no anexo VII é aposta no documento de viagem nos termos do disposto no anexo VIII.
+1. A vinheta de visto impressa é aposta no documento de viagem.
+
+1-A. A Comissão adota, por meio de atos de execução, as regras aplicáveis à aposição da vinheta de visto. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 52.º, n.º 2.
 
 2. Se o Estado-Membro emitente não reconhecer o documento de viagem do requerente, é utilizado o impresso separado para a aposição do visto.
 
