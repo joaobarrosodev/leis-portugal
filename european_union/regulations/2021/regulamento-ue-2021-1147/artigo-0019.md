@@ -1,18 +1,18 @@
 ###### Artigo 19.º — Recursos destinados à reinstalação e à admissão por motivos humanitários
 
-1. Para além da sua dotação ao abrigo do artigo 13.º, n.º 1, alínea a), os Estados-Membros recebem um montante de 10 000 euros por cada pessoa admitida no âmbito da reinstalação.
+1. Para além da sua dotação calculada nos termos do artigo 13.º, n.º 1, alínea a), do presente regulamento, os Estados-Membros recebem um montante adicional de 10 000 EUR por cada pessoa admitida no âmbito da reinstalação ao abrigo do Regime da União de Reinstalação e de Admissão por Motivos Humanitários criado pelo Regulamento (UE) 2024/1350.
 
-2. Para além da sua dotação ao abrigo do artigo 13.º, n.º 1, alínea a), os Estados-Membros recebem um montante de 6 000 euros por cada pessoa admitida no âmbito da admissão por motivos humanitários.
+2. Para além da sua dotação calculada nos termos do artigo 13.º, n.º 1, alínea a), do presente regulamento, os Estados-Membros recebem um montante adicional de 6 000 EUR por cada pessoa admitida no âmbito da admissão por motivos humanitários ao abrigo do Regime da União de Reinstalação e de Admissão por Motivos Humanitários criado pelo Regulamento (UE) 2024/1350 ou admitida ao abrigo de um regime nacional de reinstalação.
 
 3.
 
-O montante indicado no n.º 2 aumenta para 8 000 euros por cada pessoa admitida no âmbito da admissão por motivos humanitários que pertença a um ou mais dos grupos vulneráveis seguintes:
+O montante a que se refere o n.º 2 aumenta para 8 000 EUR por cada pessoa que tenha sido admitida no âmbito da admissão por motivos humanitários ou admitida ao abrigo de um regime nacional de reinstalação e pertença a um ou mais dos grupos vulneráveis seguintes:
 
 a) Mulheres e crianças em risco;
 
 b) Menores não acompanhados;
 
-c) Pessoas com necessidade de cuidados médicos que apenas possam ser prestados graças à admissão por motivos humanitários;
+c) Pessoas com necessidade de cuidados médicos que apenas possam ser prestados mediante a admissão por motivos humanitários;
 
 d) Pessoas que necessitem da admissão por motivos humanitários por razões jurídicas ou de proteção da integridade física, incluindo as vítimas de violência ou de tortura.
 

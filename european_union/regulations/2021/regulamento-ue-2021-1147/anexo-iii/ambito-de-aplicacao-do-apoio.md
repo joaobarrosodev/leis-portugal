@@ -48,7 +48,7 @@ c) A cooperação entre países terceiros e as agências de emprego, serviços d
 
 d) A avaliação e o reconhecimento das competências e qualificações, incluindo a experiência profissional, adquiridas num país terceiro, bem como a sua transparência e a sua equivalência com as de um Estado-Membro;
 
-e) A assistência no contexto dos pedidos de reagrupamento familiar, a fim de assegurar a aplicação harmonizada da Diretiva 2003/86/CE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/92341cf5-d0a6-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0012));
+e) A assistência no contexto dos pedidos de reagrupamento familiar, a fim de assegurar a aplicação harmonizada da Diretiva 2003/86/CE do Conselho ([^13^](http://publications.europa.eu/resource/cellar/b098b0dd-2d8d-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0013));
 
 f) A assistência, incluindo a assistência e a representação jurídicas, em relação a uma alteração do estatuto para os nacionais de países terceiros que já residem legalmente num Estado-Membro, em especial em relação à aquisição do estatuto de residente legal como definido a nível da União;
 
