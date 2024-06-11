@@ -1,6 +1,6 @@
 ###### Artigo 89.º — Medidas transitórias
 
-1. A Comissão prossegue o programa de trabalho relativo à análise sistemática de todas as substâncias ativas existentes, iniciado nos termos do artigo 16.º, n.º 2, da Diretiva 98/8/CE, no intuito de a concluir até 31 de dezembro de 2024. Para tal, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 83.º para executar o programa de trabalho e para especificar os direitos e obrigações conexos das autoridades competentes e dos participantes no programa.
+1. [**►M16**](http://publications.europa.eu/resource/celex/32024R1398) A Comissão prossegue o programa de trabalho relativo à análise sistemática de todas as substâncias ativas existentes, iniciado nos termos do artigo 16.º, n.º 2, da Diretiva 98/8/CE, no intuito de a concluir até 31 de dezembro de 2030.**◄** Para tal, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 83.º para executar o programa de trabalho e para especificar os direitos e obrigações conexos das autoridades competentes e dos participantes no programa.
 
 Em função dos progressos verificados na execução do programa de trabalho, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 83.º para a extensão da duração desse programa por um período determinado.
 
@@ -12,7 +12,7 @@ Não obstante o disposto nos artigos 17.º, n.º 1, 19.º, n.º 1, e 20.º, n.º
 
 a) substâncias ativas existentes que:
 
-i) foram avaliadas ao abrigo do Regulamento (CE) n.º 1451/2007 ([^38^](http://publications.europa.eu/resource/cellar/23015435-1d0b-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0038)) da Comissão, mas que ainda não foram aprovadas para o tipo de produto em causa; ou
+i) foram avaliadas ao abrigo do Regulamento (CE) n.º 1451/2007 ([^38^](http://publications.europa.eu/resource/cellar/dd11e503-2d6c-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0038)) da Comissão, mas que ainda não foram aprovadas para o tipo de produto em causa; ou
 
 ii) estão a ser avaliadas ao abrigo do Regulamento (CE) n.º 1451/2007, mas que ainda não foram aprovadas para o tipo de produto em causa;
 
