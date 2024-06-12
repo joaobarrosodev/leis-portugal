@@ -2,6 +2,10 @@
 
 Embora a formação de tipo inclua tanto uma componente teórica como uma componente prática, podem ser aprovados cursos para a componente teórica, a componente prática ou uma combinação de ambas.
 
+Deve determinar-se um método de formação adequado, ou uma combinação de métodos, para todo o curso ou para cada uma das suas partes, atendendo ao âmbito e objetivos de cada fase de formação e tendo em conta as vantagens e as limitações dos métodos de formação disponíveis.
+
+Podem ser utilizados métodos de formação com recurso a multimédia (MBT) para alcançar os objetivos de formação num ambiente físico ou num ambiente virtualmente controlado.
+
 a) Objetivo:
 
 b) Nível de formação:
@@ -20,12 +24,12 @@ c) Duração:
 | B1.2 | 100 |
 | B2 | 100 |
 | C | 25 |
-| *Aviões com massa máxima à descolagem igual ou inferior a 5 700 kg* [(^1^)](http://publications.europa.eu/resource/cellar/30a3854b-413c-11ee-b2f2-01aa75ed71a1.0019.02/DOC_1#E0015) |  |
+| *Aviões com massa máxima à descolagem igual ou inferior a 5 700 kg* [(^1^)](http://publications.europa.eu/resource/cellar/aac836c4-387d-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0015) |  |
 | B1.1 | 80 |
 | B1.2 | 60 |
 | B2 | 60 |
 | C | 15 |
-| *Helicópteros* [(^2^)](http://publications.europa.eu/resource/cellar/30a3854b-413c-11ee-b2f2-01aa75ed71a1.0019.02/DOC_1#E0016) |  |
+| *Helicópteros* [(^2^)](http://publications.europa.eu/resource/cellar/aac836c4-387d-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0016) |  |
 | B1.3 | 120 |
 | B1.4 | 100 |
 | B2 | 100 |
@@ -40,9 +44,9 @@ d) Justificação da duração dos cursos:
 
 — uma análise detalhada das competências, demonstrando o cumprimento integral dos objetivos definidos na alínea a).
 
-— a frequência mínima do curso exigida do formando para cumprimento dos objetivos do curso,
+— a frequência mínima do curso, em regime de aula presencial e/ou virtual, exigida do formando para cumprimento dos objetivos do curso,
 
-— o número máximo de horas diárias de formação, tendo em conta os princípios pedagógicos e os fatores humanos.
+— o número máximo de horas diárias de formação, em regime de aula presencial e/ou virtual, tendo em conta os princípios pedagógicos e os fatores humanos.
 
 e) Conteúdo:
 
@@ -81,7 +85,8 @@ e) Conteúdo:
 | 55 Estabilizadores | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
 | 56 Janelas | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
 | 57 Asas | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
-| 27A Superfícies de controlo de voo (todas) | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
+| [▼M15](http://publications.europa.eu/resource/celex/32023R0989) ————— |  |  |  |  |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |  |  |  |  |  |  |  |  |
 | 52 Portas | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
 | Sistemas de identificação de zona e estação | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | Sistemas: |  |  |  |  |  |  |  |  |  |
@@ -118,7 +123,13 @@ e) Conteúdo:
 | 44 Sistemas de cabina | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 3 |
 | 45 Sistema de manutenção a bordo (ou incluído no item 31) | 3 | 1 | 3 | 1 | 3 | 1 | — | — | 3 |
 | 46 Sistemas de informação | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 3 |
+| [▼M15](http://publications.europa.eu/resource/celex/32023R0989) |  |  |  |  |  |  |  |  |  |
+| 47 Sistema de geração de azoto | 3 | 1 | 3 | 1 | — | — | — | — | 2 |
+| [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |  |  |  |  |  |  |  |  |
 | 50 Compartimentos de carga e acessórios | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 1 |
+| [▼M15](http://publications.europa.eu/resource/celex/32023R0989) |  |  |  |  |  |  |  |  |  |
+| 55/57 Superfícies de controlo de voo (todas) | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
+| [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |  |  |  |  |  |  |  |  |
 | Motores de turbina |  |  |  |  |  |  |  |  |  |
 | 70 Práticas normalizadas — motores | 3 | 1 | — | — | 3 | 1 | — | — | 1 |
 | 70A Configuração, construção e funcionamento (instalação, sistema de admissão, compressores, secção de combustão, secção da turbina, rolamentos e vedantes, sistemas de lubrificação) | 3 | 1 | — | — | 3 | 1 | — | — | 1 |
@@ -164,8 +175,6 @@ e) Conteúdo:
 | 61E Proteção da hélice contra o gelo | 3 | 1 | 3 | 1 | — | — | — | — | — |
 | 61F Manutenção da hélice | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
 
-f) Podem utilizar-se na componente teórica métodos de formação com recurso a multimédia (MBT), quer na sala de aula, quer em ambiente virtual controlado, sob reserva de aceitação pela autoridade competente que aprovou o curso de formação.
-
 a) Objetivo:
 
 b) Conteúdo:
@@ -205,7 +214,8 @@ b) Conteúdo:
 | 55 Estabilizadores | X/— | — | — | — | — | — | — | — | — | — | — |
 | 56 Janelas | X/— | — | — | — | — | X | — | — | — | — | — |
 | 57 Asas | X/— | — | — | — | — | — | — | — | — | — | — |
-| 27A Superfícies de controlo de voo | X/— | — | — | — | — | X | — | — | — | — | — |
+| [▼M15](http://publications.europa.eu/resource/celex/32023R0989) ————— |  |  |  |  |  |  |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |  |  |  |  |  |  |  |  |  |  |
 | 52 Portas | X/X | X | X | — | — | — | — | X | — | — | — |
 | Sistemas: |  |  |  |  |  |  |  |  |  |  |  |
 | 21 Ar condicionado | X/X | X | X | — | X | X | X | X | — | X | X |
@@ -241,7 +251,13 @@ b) Conteúdo:
 | 44 Sistemas de cabina | X/X | — | — | — | — | — | X | X | X | X | X |
 | 45 Sistema de manutenção a bordo (ou incluído no item 31) | X/X | X | X | X | X | X | X | X | X | X | X |
 | 46 Sistemas de informação | X/X | — | — | — | — | — | X | — | X | X | X |
+| [▼M15](http://publications.europa.eu/resource/celex/32023R0989) |  |  |  |  |  |  |  |  |  |  |  |
+| 47 Sistema de geração de azoto | X/X | X | X | X | X | X | X | — | — | — | X |
+| [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |  |  |  |  |  |  |  |  |  |  |
 | 50 Compartimentos de carga e acessórios | X/X | — | X | — | — | — | — | — | — | — | — |
+| [▼M15](http://publications.europa.eu/resource/celex/32023R0989) |  |  |  |  |  |  |  |  |  |  |  |
+| 55/57 Superfícies de controlo de voo | X/— | — | — | — | — | X | — | — | — | — | — |
+| [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |  |  |  |  |  |  |  |  |  |  |
 | Módulo de motor de turbina/pistão: |  |  |  |  |  |  |  |  |  |  |  |
 | 70 Práticas normalizadas — motores — apenas em tipo específico | — | — | X | — | — | — | — | X | — | — | — |
 | 70A Configuração, construção e funcionamento (instalação, sistema de admissão, compressores, secção de combustão, secção da turbina, rolamentos e vedantes, sistemas de lubrificação) | X/X | — | — | — | — | — | — | — | — | — | — |

@@ -2,6 +2,12 @@
 
 A presente secção estabelece os procedimentos administrativos a aplicar pelas autoridades competentes responsáveis pela execução e controlo da aplicação das disposições da secção A do presente anexo (parte 66).
 
+a) A Agência elabora os meios de conformidade aceitáveis («AMC») que podem ser utilizados para estabelecer a conformidade com o Regulamento (UE) 2018/1139 e com os seus atos delegados e de execução.
+
+b) Podem ser utilizados meios de conformidade alternativos para estabelecer a conformidade com o presente regulamento.
+
+c) As autoridades competentes informam a Agência de quaisquer meios de conformidade alternativos utilizados pelas pessoas sob a sua supervisão ou por elas próprias para estabelecer a conformidade com o presente regulamento.
+
 O Estado-Membro deve nomear uma autoridade competente responsável pela emissão, revalidação, alteração, suspensão ou revogação das licenças de manutenção aeronáutica.
 
 A autoridade competente deve estabelecer uma estrutura organizacional adequada para assegurar a conformidade com o presente anexo;
@@ -50,7 +56,7 @@ c) Após confirmar a identidade e a data de nascimento do requerente e verificar
 
 d) Caso sejam averbados tipos ou grupos de aeronaves por ocasião da emissão da primeira licença de manutenção aeronáutica, a autoridade competente deve verificar a conformidade com o ponto 66.B.115.
 
-a) As entidades de manutenção certificadas em conformidade com o anexo II (parte 145), que tenham sido autorizadas para esse fim pela autoridade competente, podem i) preparar a licença de manutenção aeronáutica em nome da autoridade competente ou ii) formular recomendações à autoridade competente relativamente ao requerimento de emissão da licença de manutenção aeronáutica apresentado, para que a autoridade competente possa preparar e emitir a licença;
+a) As entidades de manutenção certificadas em conformidade com o anexo II (parte 145), ou com o anexo V-D (parte CAO), que tenham sido autorizadas para esse fim pela autoridade competente, podem i) preparar a licença de manutenção aeronáutica em nome da autoridade competente ou ii) formular recomendações à autoridade competente relativamente ao requerimento de emissão da licença de manutenção aeronáutica apresentado, para que a autoridade competente possa preparar e emitir a licença;
 
 b) As entidades de manutenção a que se refere a alínea a) devem assegurar o cumprimento dos requisitos das alíneas a) e b) do ponto 66.B.100;
 
@@ -66,7 +72,7 @@ i) Através de exame, as diferenças entre os conhecimentos básicos corresponde
 
 ii) A experiência prática exigida no apêndice IV.
 
-d) No caso de o titular de uma licença de manutenção aeronáutica de subcategoria B1.2 averbada com a qualificação do grupo 3, ou de categoria B3 averbada com a qualificação «aviões não pressurizados, com MTOM igual ou inferior a 2 000 kg e equipados com motor de pistão», a autoridade competente deve emitir, mediante pedido, uma licença das subcategorias L1 e L2 com as qualificações integrais e com as mesmas limitações da licença B1.2/B3.
+d) A experiência e os módulos ou módulos parciais de conhecimentos básicos necessários para averbamento de uma nova categoria ou subcategoria de licença numa licença existente emitida nos termos do presente anexo são descritos nos quadros do apêndice IV.
 
 a) Após receção do formulário 19 da AESA, devidamente preenchido, e da documentação de apoio atestando a conformidade com os requisitos de qualificação aplicáveis, acompanhados da licença de manutenção aeronáutica, a autoridade competente deve:
 
@@ -152,6 +158,12 @@ a) No caso da formação de tipo de aeronaves que não dirigíveis, a autoridade
 
 b) No caso da formação de tipo de dirigíveis do grupo 1, os cursos devem ser sempre aprovados diretamente pela autoridade competente. A autoridade competente deve dispor de um procedimento para assegurar que o programa de formação de tipo de aeronave abrange todos os elementos contidos nos dados de manutenção do titular da aprovação de projeto (DAH) ou do declarante de uma declaração de conformidade do projeto.
 
+c) Deve ser utilizado o certificado de reconhecimento (formulário 149b da AESA) do apêndice III do anexo IV (parte 147) para o reconhecimento da conclusão dos elementos teóricos, dos elementos práticos ou de ambos os elementos do curso de formação da qualificação de tipo.
+
+Sempre que aprove um curso, incluindo cursos de formação com recurso a multimédia (MBT), ministrado num ambiente físico ou virtual, ou em ambos os tipos de ambiente, a autoridade competente deve verificar se a formação de base da aeronave e a formação de tipo de aeronave estão em conformidade com os apêndices I e III, respetivamente.
+
+O procedimento de aprovação deve observar os princípios e os critérios do apêndice IX.
+
 A presente subparte define o procedimento relativo aos exames conduzidos pela autoridade competente.
 
 a) Todos os enunciados de exame devem ser guardados em local seguro antes da realização do exame, por forma a assegurar que os examinandos não ficam a conhecer as perguntas específicas que fazem parte do exame;
@@ -162,15 +174,15 @@ b) A autoridade competente deve designar:
 
 2. Os examinadores, que estarão presentes durante a realização dos exames, por forma a assegurar a sua integridade;
 
-c) Os exames de base devem obedecer às normas especificadas nos apêndices I e II ou nos apêndices VII e VIII do presente anexo (parte 66), consoante o caso.
+c) Os exames de base devem obedecer às normas especificadas nos apêndices I e II ou nos apêndices VII e VIII consoante o caso.
 
-d) Os exames da formação de tipo devem obedecer às normas especificadas no apêndice III do presente anexo (parte 66);
+d) Os exames da formação de tipo e as avaliações de tipo devem obedecer às normas especificadas no apêndice III.
 
 e) Devem ser elaboradas, no mínimo, de seis em seis meses, novas perguntas de desenvolvimento e as perguntas já utilizadas devem ser eliminadas ou retiradas de uso. As perguntas já utilizadas devem ser conservadas nos registos para fins de referência;
 
 f) Os enunciados devem ser entregues aos examinandos no início do exame e recolhidos pelo examinador ao terminar o tempo estabelecido para a realização do exame. Nenhum enunciado pode sair da sala de exame enquanto durar o exame;
 
-g) Além da documentação específica necessária para a realização dos exames da formação de tipo, os examinandos apenas devem ter acesso ao enunciado durante o exame;
+g) Além da documentação específica necessária para a realização das avaliações da formação de tipo, os candidatos apenas devem ter acesso ao enunciado durante a avaliação;
 
 h) Os examinandos devem estar distanciados de forma a não poderem ler as provas uns dos outros. Não podem comunicar com ninguém a não ser com o examinador;
 
@@ -206,13 +218,15 @@ b) O relatório de conversão deve indicar, para cada tipo de autorização a qu
 
 3. As condições de levantamento das limitações, especificando os módulos/matérias em que são necessários exames para efeitos do levantamento das limitações e da obtenção de uma licença de manutenção aeronáutica sem limitações ou do averbamento de uma (sub)categoria adicional. Incluem-se os módulos constantes do apêndice III do presente anexo (parte 66) não abrangidos pela qualificação nacional.
 
-A presente subparte define os procedimentos para a atribuição de créditos de exame prevista no ponto 66.A.25, alínea e).
+A presente subparte define os procedimentos para a atribuição de créditos de exame prevista no ponto 66.A.25, alínea d).
 
 a) A autoridade competente só pode atribuir créditos de exame com base num relatório de créditos de exame elaborado conforme previsto no ponto 66.B.405;
 
 b) Os relatórios de créditos de exame devem i) ser elaborados pela autoridade competente ou, não sendo esse o caso, ii) aprovados pela autoridade competente, para garantir a sua conformidade com os requisitos do presente anexo (parte 66);
 
 c) Os relatórios de créditos de exame e as suas eventuais alterações devem ser datados e conservados pela autoridade competente em conformidade com o disposto no ponto 66.B.20.
+
+d) Quando o requerente remeter para um relatório de créditos aprovado por outra autoridade competente, a autoridade de licenciamento deve ter em conta o relatório de créditos e solicitar o parecer da outra autoridade para a utilização do relatório.
 
 a) O relatório de créditos deve incluir uma comparação entre:
 

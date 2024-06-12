@@ -10,30 +10,34 @@ iii) A nota mínima para cada módulo é 75 %;
 
 iv) Não devem ser utilizadas penalizações (pontos negativos por respostas erradas);
 
-v) O nível de conhecimento exigido nas perguntas deve ser proporcional ao nível tecnológico da categoria de aeronave.
+v) O nível de conhecimento exigido nas perguntas deve ser proporcional ao nível tecnológico da categoria de aeronave;
 
-(b) O número de perguntas por módulo é o seguinte:
+vi) Os examinandos que tenham reprovado num exame num determinado módulo não podem repetir o exame antes de decorridos 90 dias;
 
-i) Módulo 1L – Conhecimentos básicos: 12 perguntas. Tempo concedido: 15 minutos;
+vii) No máximo, podem ser realizadas três tentativas para cada exame num período de 12 meses.
 
-ii) Módulo 2L – Fatores humanos: 8 perguntas. Tempo concedido: 10 minutos;
+b) O número de perguntas por módulo é o seguinte:
 
-iii) Módulo 3L – Legislação aeronáutica: 24 perguntas. Tempo concedido: 30 minutos;
+i) Módulo 1L — «CONHECIMENTOS BÁSICOS»: 20 perguntas.
 
-iv) Módulo 4L – Estrutura em madeira/tubular metálica e material têxtil: 32 Perguntas. Tempo concedido: 40 minutos;
+ii) Módulo 2L — «FATORES HUMANOS»: 20 perguntas.
 
-v) Módulo 5L – Estrutura em material compósito: 32 perguntas. Tempo concedido: 40 minutos;
+iii) Módulo 3L — «LEGISLAÇÃO AERONÁUTICA»: 28 perguntas.
 
-vi) Módulo 6L – Estrutura metálica: 32 perguntas. Tempo concedido: 40 minutos;
+iv) Módulo 4L — «ESTRUTURA EM MADEIRA/TUBULAR METÁLICA E MATERIAL TÊXTIL»: 40 perguntas.
 
-vii) Módulo 7L – Estrutura geral: 64 perguntas. Tempo concedido: 80 minutos;
+v) Módulo 5L — «ESTRUTURA EM MATERIAL COMPÓSITO»: 32 perguntas.
 
-viii) Módulo 8L – Grupo motopropulsor: 48 perguntas. Tempo concedido: 60 minutos;
+vi) Módulo 6L — «ESTRUTURA METÁLICA»: 32 perguntas.
 
-ix) Módulo 9L – Balão/dirigível a ar quente: 36 perguntas. Tempo concedido: 45 minutos;
+vii) Módulo 7L — «ESTRUTURA — SISTEMAS GERAIS, MECÂNICOS E ELÉTRICOS»: 60 perguntas.
 
-x) Módulo 10L – Balão/dirigível a gás (livre/cativo): 40 perguntas. Tempo concedido: 50 minutos;
+viii) Módulo 8L — «GRUPO MOTOPROPULSOR»: 64 perguntas.
 
-xi) Módulo 11L – Dirigíveis a ar quente/gás: 36 perguntas. Tempo concedido: 45 minutos;
+ix) Módulo 9L — «BALÕES — BALÕES A AR QUENTE»: 36 perguntas.
 
-xii) Módulo 12L – Rádiocomunicações/ELT/transpônder/instrumentos: 16 perguntas. Tempo concedido: 20 minutos.
+x) Módulo 10L — «BALÕES — BALÕES A GÁS (LIVRES/CATIVOS)»: 44 perguntas.
+
+xi) Módulo 10L — «DIRIGÍVEIS — DIRIGÍVEIS A AR QUENTE/GÁS»: 40 perguntas.
+
+xii) Módulo 12L — «RÁDIOCOMUNICAÇÕES/ELT/TRANSPONDER/INSTRUMENTOS»: 20 perguntas.

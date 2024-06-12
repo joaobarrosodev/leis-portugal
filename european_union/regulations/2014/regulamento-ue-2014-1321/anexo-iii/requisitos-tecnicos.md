@@ -64,7 +64,7 @@ g) Categoria C
 
 Para efeitos das qualificações a averbar nas licenças de manutenção aeronáutica, as aeronaves classificam-se nos grupos seguintes:
 
-1) Grupo 1: Aeronaves a motor complexas, helicópteros multimotor, aviões certificados para uma altitude máxima superior a FL290, aeronaves equipadas com sistemas que utilizem sinais elétricos (*fly-by-wire*), dirigíveis distintos dos ELA2 que exijam qualificações de tipo de aeronave consoante definido pela Agência.
+1) [**►M15**](http://publications.europa.eu/resource/celex/32023R0989) Grupo 1: Aeronaves a motor complexas; helicópteros multimotor; aviões diferentes dos aviões certificados para uma altura máxima superior a FL290 com motor de pistão; aeronaves equipadas com sistemas *fly-by-wire*; dirigíveis distintos dos ELA2.**◄**
 
 2) Grupo 2: Aeronaves não incluídas no grupo 1 pertencentes aos subgrupos seguintes:
 
@@ -72,7 +72,7 @@ i) subgrupo 2a:
 
 — Aviões monomotor turbopropulsores,
 
-— Aviões turbojato e multiturbopropulsores classificados pela Agência neste subgrupo devido à sua menor complexidade.
+— As aeronaves de turbina classificadas pela Agência neste subgrupo devido à sua menor complexidade.
 
 ii) subgrupo 2b:
 
@@ -98,7 +98,7 @@ c) Além dos documentos exigidos nas alíneas a) e b) acima e no ponto 66.B.105,
 
 d) Quando o requerente de uma alteração às categorias básicas obtiver, mediante o procedimento previsto no ponto 66.B.100, qualificação para tal alteração num Estado-Membro que não seja o que emitiu a licença, o requerimento deve ser enviado à autoridade competente a que se refere o ponto 66.1;
 
-e) Quando o requerente de uma alteração às categorias básicas obtiver, mediante o procedimento previsto no ponto 66.B.105, qualificação para tal alteração num Estado-Membro que não seja o que emitiu a licença, a entidade de manutenção certificada em conformidade com o anexo II (parte 145) deve enviar a licença de manutenção aeronáutica, juntamente com o Formulário 19 da AESA, à autoridade competente a que se refere o ponto 66.1, para aposição do carimbo e assinatura na alteração em questão ou reemissão da licença, consoante se justifique;
+e) Quando o requerente de uma alteração às categorias básicas obtiver, mediante o procedimento previsto no ponto 66.B.105, qualificação para tal alteração num Estado-Membro que não seja o que emitiu a licença, a entidade de manutenção certificada em conformidade com o anexo II (parte 145) ou com o anexo V-D (parte CAO) deve enviar a licença de manutenção aeronáutica, juntamente com o Formulário 19 da AESA, à autoridade competente a que se refere o ponto 66.1, para aposição do carimbo e assinatura na alteração em questão ou reemissão da licença, consoante se justifique;
 
 f) Os requerimentos devem ser acompanhados de documentação comprovativa do cumprimento, à data do requerimento, dos requisitos aplicáveis de conhecimento teórico, formação prática e experiência.
 
@@ -158,21 +158,27 @@ b) Os titulares de licenças de manutenção aeronáutica só podem exercer as s
 
 4. Possuam um nível de competências linguísticas satisfatório, que lhes permita ler, escrever e comunicar na(s) língua(s) em que estão redigidos a documentação técnica e os procedimentos necessários para efeitos da emissão dos certificados de aptidão para serviço.
 
-a) [**►M11**](http://publications.europa.eu/resource/celex/32021R0700) No caso de licenças que não as de categoria L, os requerentes de licenças de manutenção aeronáutica, ou de averbamentos de categorias ou subcategorias suplementares nas licenças, devem demonstrar, através de exame, um conhecimento das matérias dos módulos apropriados, constantes do apêndice I do anexo III (parte 66).**◄** O exame deve obedecer às normas estabelecidas no apêndice II do anexo III (parte 66) e ser conduzido por uma entidade de formação devidamente certificada nos termos do anexo IV (parte 147) ou pela autoridade competente.
+a) Os requerentes de licenças de manutenção aeronáutica devem demonstrar, através de exame, um conhecimento das matérias dos módulos pertinentes, constantes do apêndice I (aplicável às licenças das categorias A, B1, B2, B2L, B3 e C) ou do apêndice VII (aplicável às licenças da categoria L).
 
-b) Os requerentes de licenças de manutenção aeronáutica de categoria L, de uma determinada subcategoria, ou de averbamentos de subcategorias diferentes, devem demonstrar, através de exame, um conhecimento das matérias dos módulos apropriados, constantes do apêndice VII do anexo III (parte 66). O exame deve obedecer às normas estabelecidas no apêndice VIII do anexo III (parte 66) e ser conduzido por uma entidade de formação devidamente certificada nos termos do anexo IV (parte 147), pela autoridade competente ou conforme acordado pela autoridade competente.
+b) Os exames de conhecimentos básicos devem obedecer às normas estabelecidas no apêndice II (aplicável às licenças das categorias A, B1, B2, B2L, B3 e C) ou no apêndice VIII (aplicável às licenças da categoria L) do presente anexo e ser conduzidos por uma das seguintes entidades:
 
-c) Os requerentes de licenças de manutenção aeronáutica de categoria B2L, de uma determinada «qualificação de sistema», ou de averbamentos de outras «qualificações de sistema», devem demonstrar, através de exame, um conhecimento das matérias dos módulos apropriados, constantes do apêndice I do anexo III (parte 66). O exame deve obedecer às normas estabelecidas no apêndice II do anexo III (parte 66) e ser conduzido por uma entidade de formação devidamente certificada nos termos do anexo IV (parte 147) ou pela autoridade competente.
+(1) Uma entidade de formação certificada em conformidade com o anexo IV (parte 147);
 
-d) Os cursos de formação e os exames devem ter sido efetuados nos dez anos anteriores ao requerimento da licença de manutenção aeronáutica ou do averbamento de uma categoria ou subcategoria suplementar na licença. Se não for esse o caso, podem obter-se créditos de exame conforme previsto na alínea e).
+(2) A autoridade competente;
 
-e) O interessado pode requerer à autoridade competente créditos de exame para cobrir total ou parcialmente os requisitos relativos aos conhecimentos básicos no que respeita:
+(3) No caso das licenças da categoria L, outra entidade aceite pela autoridade competente.
 
-i) Aos exames de conhecimentos teóricos básicos que não satisfaçam os requisitos da alínea d);
+c) Os exames de conhecimentos básicos devem ter sido efetuados nos dez anos anteriores ao requerimento da licença de manutenção aeronáutica ou do averbamento de uma categoria ou subcategoria suplementar na licença. Se os exames de conhecimentos básicos não tiverem sido efetuados no referido período de dez anos, o requerente pode, em alternativa, obter créditos para exames de conhecimentos básicos nos termos da alínea d).
 
-ii) A qualquer outra qualificação técnica que a autoridade competente considere equivalente ao nível de conhecimentos prescrito no presente anexo (parte 66).
+d) O interessado pode requerer à autoridade competente créditos para cobrir total ou parcialmente os requisitos relativos aos conhecimentos básicos no que respeita:
 
-f) Os créditos perdem a validade dez anos depois de atribuídos pela autoridade competente. O interessado pode requerer novos créditos de exame após a sua caducidade.
+(1) A exames de conhecimentos básicos que tenham sido efetuados mais de dez anos antes da apresentação do pedido de licença de manutenção aeronáutica [ver alínea c)];
+
+(2) A qualquer outro exame e formação técnica nacional considerado pela autoridade competente como equivalente aos correspondentes requisitos de conhecimentos básicos do presente anexo.
+
+e) Um curso de formação de base sem os módulos 1 e 2 do apêndice I do presente anexo só é considerado um curso de formação de base completo, aprovado nos termos do anexo IV (parte 147), quando os conhecimentos desses módulos são posteriormente demonstrados pelo requerente mediante exame e creditados pela autoridade competente.
+
+f) Os titulares de licenças de manutenção aeronáutica que requeiram o averbamento de uma categoria ou subcategoria diferente devem complementar, através de exame, o conhecimento apropriado das matérias dos módulos pertinentes, constantes do apêndice I (para as licenças das categorias A, B1, B2, B2L, B3 e C) ou do apêndice VII (para as licenças da categoria L).
 
 a) Os requerentes de licenças de manutenção aeronáutica devem possuir:
 
@@ -206,15 +212,27 @@ i) 2 anos de experiência prática em manutenção de aeronaves operacionais que
 
 ii) Em derrogação do disposto na subalínea i), 1 ano de experiência prática em manutenção de aeronaves operacionais que abranja um conjunto representativo de atividades de manutenção na subcategoria correspondente, sujeito à introdução das limitações previstas no ponto 66.A.45, alínea h), subalínea ii)3.
 
-3. Para a categoria C, relativamente a aeronaves a motor complexas:
+3. Para a categoria C, relativamente a aeronaves a motor complexas (AMC):
 
-i) três anos de experiência a exercer as prerrogativas das categorias B1.1, B1.3 ou B2 em aeronaves a motor complexas, ou como pessoal de apoio conforme definido no ponto 145.A.35, ou ambas as funções; ou
+i) três anos de experiência a exercer as prerrogativas das categorias B1.1, B1.3 ou B2 como pessoal de apoio ou como pessoal de apoio e pessoal de certificação, em conformidade com o ponto 145.A.35 do anexo II (parte 145), numa entidade de manutenção a trabalhar em AMC, incluindo 12 meses de experiência como pessoal de apoio à manutenção de base, ou
 
-ii) cinco anos de experiência a exercer as prerrogativas das categorias B1.2 ou B1.4 em aeronaves a motor complexas, ou como pessoal de apoio conforme definido no ponto 145.A.35, ou ambas as funções;
+ii) cinco anos de experiência a exercer as prerrogativas das categorias B1.2, B1.4 ou L5 como pessoal de apoio ou como pessoal de apoio e pessoal de certificação, em conformidade com o ponto 145.A.35 do anexo II (parte 145), numa entidade de manutenção a trabalhar em AMC, incluindo 12 meses de experiência como pessoal de apoio à manutenção de base, ou
 
-4. Para a categoria C, relativamente a aeronaves diferentes das aeronaves a motor complexas: três anos de experiência a exercer as prerrogativas das categorias B1 ou B2 em aeronaves diferentes das aeronaves a motor complexas, ou como pessoal de apoio conforme definido no ponto 145.A.35, ou ambas as funções;
+iii) para os requerentes titulares de um diploma académico, três anos de experiência a trabalhar num ambiente de manutenção de aeronaves, em operações representativas diretamente relacionadas com a manutenção de aeronaves, incluindo seis meses de participação nos trabalhos de manutenção de base em AMC operacionais,
 
-5. Para a categoria C, obtida por via académica: caso sejam titulares de um diploma académico numa área técnica, obtido numa universidade ou outra instituição de ensino superior reconhecida pela autoridade competente, três anos de experiência a trabalhar no ambiente de manutenção de aeronaves civis, em operações representativas diretamente relacionadas com a manutenção de aeronaves, incluindo seis meses de observação em trabalhos de manutenção de base;
+iv) para alargar às AMC o âmbito da categoria C averbada no que respeita a aeronaves diferentes das AMC:
+
+a) Dois anos de experiência a exercer as prerrogativas das categorias B1.1, B1.2, B1.3, B1.4, B2 ou L5 como pessoal de apoio ou como pessoal de apoio e pessoal de certificação, em conformidade com o ponto 145.A.35 do anexo II (parte 145), numa entidade de manutenção em AMC operacionais, incluindo seis meses de experiência como pessoal de apoio à manutenção de base; ou
+
+b) Para os requerentes titulares de uma licença de categoria C com base num diploma académico, dois anos de experiência a trabalhar num ambiente de manutenção de aeronaves, em operações representativas diretamente relacionadas com a manutenção de aeronaves, incluindo três meses de participação nos trabalhos de manutenção de base em AMC operacionais;
+
+4. Para a categoria C, no que diz respeito a aeronaves diferentes das AMC:
+
+i) três anos de experiência a exercer as prerrogativas das categorias B1, B2, B2L, B3 ou L como pessoal de apoio ou como pessoal de apoio e pessoal de certificação, conforme definido no ponto 145.A.35 do anexo II (parte 145), numa entidade de manutenção a operar aeronaves operacionais diferentes das AMC, incluindo seis meses de experiência como pessoal de apoio à manutenção de base, ou
+
+ii) para os titulares de um diploma académico, três anos de experiência a trabalhar num ambiente de manutenção de aeronaves, em operações representativas diretamente relacionadas com a manutenção de aeronaves, incluindo seis meses de participação nos trabalhos de manutenção de base em aeronaves operacionais diferentes das AMC;
+
+5. O diploma académico deve ser numa área técnica pertinente, concedido por uma universidade ou por qualquer outro estabelecimento de ensino superior reconhecido pela autoridade competente.
 
 b) Os requerentes que solicitam o alargamento do âmbito de licenças de manutenção aeronáutica devem possuir uma experiência mínima de manutenção de aeronaves civis apropriada à categoria ou subcategoria adicional a que diz respeito o requerimento, conforme especificado no apêndice IV;
 
@@ -222,13 +240,13 @@ c) A experiência deve ser prática e incluir um conjunto representativo de trab
 
 d) Um ano, pelo menos, da experiência exigida deve ser recente e respeitar à manutenção de aeronaves da categoria/subcategoria para que é requerida a licença de manutenção aeronáutica inicial. Para o alargamento do âmbito de uma licença de manutenção aeronáutica existente a outras categorias/subcategorias, a experiência recente adicional pode ser inferior a um ano, mas nunca inferior a três meses. A experiência exigida depende da diferença entre a categoria/subcategoria da licença existente e a categoria/subcategoria solicitada. A experiência adicional deve corresponder à nova categoria/subcategoria;
 
-e) Não obstante os requisitos da alínea a), a experiência em manutenção aeronáutica adquirida fora do ambiente de manutenção de aeronaves civis deve ser aceite se for equivalente à exigida pelo presente anexo (parte 66), no critério da autoridade competente. A experiência adicional de manutenção de aeronaves civis deve ser, no entanto, exigida, para assegurar um bom conhecimento do ambiente de manutenção de aeronaves civis;
+e) Sem prejuízo do disposto na alínea a), a experiência em manutenção aeronáutica adquirida em entidades não certificadas em conformidade com o anexo II (parte 145) ou V-D (parte CAO) pode ser reconhecida se essa manutenção for equivalente à exigida pelo presente anexo, conforme estabelecido pela autoridade competente.
 
 f) A experiência deve ter sido adquirida nos dez anos anteriores ao requerimento da licença de manutenção aeronáutica ou do averbamento de uma categoria ou subcategoria suplementar na licença.
 
 a) A licença de manutenção aeronáutica caduca cinco anos após a sua emissão ou última alteração, salvo se o titular a apresentar à autoridade competente emissora para se verificar se as informações nela contidas correspondem às constantes dos registos da autoridade competente, em conformidade com os requisitos do ponto 66.B.120;
 
-b) O titular de uma licença de manutenção aeronáutica deve preencher os campos aplicáveis do Formulário 19 da AESA (ver apêndice V) e apresentar este formulário, juntamente com uma cópia da licença, à autoridade competente que emitiu a licença original, salvo se trabalhar para uma entidade de manutenção certificada em conformidade com o anexo II (parte 145) que tenha estabelecido no seu manual um procedimento que a autoriza a apresentar a documentação necessária em nome do titular da licença de manutenção aeronáutica;
+b) O titular de uma licença de manutenção aeronáutica deverá preencher os campos aplicáveis do Formulário 19 da AESA (ver apêndice V) e apresentar este formulário, juntamente com uma cópia da licença, à autoridade competente que emitiu a licença original, salvo se trabalhar para uma entidade de manutenção certificada em conformidade com o anexo II (parte 145) ou com o anexo V-D (parte CAO) que tenha estabelecido no seu manual um procedimento que a autoriza a apresentar a documentação necessária em nome do titular da licença de manutenção aeronáutica.
 
 c) As prerrogativas de certificação conferidas ao abrigo de uma licença de manutenção aeronáutica deixam de poder ser exercidas assim que a licença caducar;
 
@@ -288,7 +306,7 @@ c) No caso de licenças que não as de categoria C, além dos requisitos da alí
 
 d) Em derrogação das alíneas b) e c), podem também ser averbadas na licença qualificações de tipo para aeronaves dos grupos 2 e 3, após concluídos os seguintes procedimentos:
 
-— realização com aproveitamento do exame de tipo correspondente à categoria B1, B2 ou C, estabelecido no apêndice III do presente anexo (parte 66);
+— realização com aproveitamento da avaliação de tipo correspondente à categoria B1, B2 ou C, estabelecida no apêndice III do presente anexo (parte 66);
 
 — no caso das categorias B1 e B2, demonstração de experiência prática na manutenção das aeronaves do tipo visado. Em tal caso, a experiência prática deve incluir um conjunto representativo de atividades de manutenção relevantes para a categoria de licença.
 

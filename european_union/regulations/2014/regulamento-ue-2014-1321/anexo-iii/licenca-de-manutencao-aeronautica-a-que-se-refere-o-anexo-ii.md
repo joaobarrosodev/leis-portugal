@@ -27,3 +27,7 @@
 13. A licença de manutenção aeronáutica dever indicar claramente que as limitações averbadas na licença constituem exclusões das prerrogativas de certificação. Caso não haja limitações aplicáveis, a página relativa às LIMITAÇÕES deve incluir a menção «sem limitações».
 
 14. Se for utilizado um formulário pré-impresso para emissão da licença de manutenção aeronáutica, devem ser assinaladas todas as caixas destinadas a assinalar a categoria, subcategoria ou qualificação de tipo que não forem utilizadas, para indicar que o titular da licença não possui a qualificação em causa.
+
+[**►(^1^) M15**](http://publications.europa.eu/resource/celex/32023R0989)
+
+[**►(^1^) M15**](http://publications.europa.eu/resource/celex/32023R0989)

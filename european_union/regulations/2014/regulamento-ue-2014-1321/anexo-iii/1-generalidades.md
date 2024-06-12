@@ -6,7 +6,7 @@
 
 1.3. As perguntas de desenvolvimento devem exigir a elaboração de uma resposta por escrito e os examinandos devem dispor de 20 minutos para responder a cada pergunta.
 
-1.4. As perguntas de desenvolvimento devem ser elaboradas e avaliadas com base no programa dos módulos 7A, 7B, 9A, 9B e 10 do apêndice I.
+1.4. As perguntas de desenvolvimento devem ser elaboradas e avaliadas com base no programa do módulo 7 do apêndice I.
 
 1.5. Deve ser elaborado para cada pergunta um modelo de resposta, que deve incluir também respostas alternativas que possam ser relevantes para outras subdivisões.
 
@@ -20,8 +20,10 @@
 
 1.10. Não devem ser utilizados sistemas de penalizações para determinar se um examinando obteve aprovação.
 
-1.11. Os examinandos que tenham reprovado num módulo só podem repetir o exame nesse módulo decorridos no mínimo 90 dias, exceto no caso de entidades de formação em manutenção certificadas em conformidade com o anexo IV (parte 147) que ministrem cursos de reciclagem especificamente adaptados às matérias falhadas dos módulos em causa, caso em que os examinandos podem repetir o exame no módulo em que reprovaram decorridos 30 dias.
+1.11. Os examinandos que tenham sido reprovados num exame num determinado módulo não podem repetir o exame antes de decorridos 90 dias, exceto no caso de entidades de formação em manutenção certificadas em conformidade com o anexo IV (parte 147) que ministrem cursos de reciclagem especificamente adaptados às matérias falhadas dos módulos em causa; os examinandos podem repetir o exame no módulo em que reprovaram decorridos 30 dias.
 
-1.12. Os limites temporais previstos no ponto 66.A.25 aplicam-se aos exames em cada módulo específico, com exceção dos exames efetuados com aproveitamento no âmbito de outra categoria de licença, e caso a licença já tenha sido emitida.
+1.12. Os exames de conhecimentos básicos com tempo máximo concedido superior a 90 minutos ou a 180 minutos podem ser divididos em dois ou três exames parciais, respetivamente. Cada exame parcial deve: a) Ser complementar do outro exame ou exames parciais realizados pelo candidato, assegurando que a combinação de exames parciais satisfaz os requisitos do módulo temático; b) Ter um tempo concedido semelhante; c) Ser concluído com êxito obtendo respostas corretas em 75 % ou mais das perguntas; d) Conter um número de perguntas múltiplo de quatro; e) Constar do mesmo certificado de reconhecimento emitido após aprovação no último exame parcial. O certificado de reconhecimento deve enumerar as datas e os resultados dos exames parciais — sem calcular a média dos resultados; f) Ser realizado na mesma entidade, de acordo com as modalidades de exame normais para a repetição dos exames em que os examinandos reprovaram.
 
-1.13. O número máximo de tentativas consecutivas é de três por módulo. Admite-se a repetição de séries de três tentativas, com um intervalo de um ano entre séries. O examinando deve confirmar por escrito, à entidade de formação em manutenção ou à autoridade competente a que requer o exame, o número de tentativas efetuadas no ano transcorrido e as respetivas datas, bem como a identidade da entidade ou da autoridade competente com a qual as efetuou. Compete à entidade de formação em manutenção ou à autoridade competente verificar o número de tentativas em relação aos intervalos aplicáveis.
+1.13. No máximo, podem ser realizadas três tentativas para cada exame num período de 12 meses. O examinando deve facultar, por escrito, à entidade de formação em manutenção aprovada ou à autoridade competente a que requer o exame, o número de tentativas efetuadas nos 12 meses que antecederam o exame e as respetivas datas, bem como a identidade da entidade ou da autoridade competente com a qual as efetuou. Compete à entidade de formação em manutenção aprovada ou à autoridade competente verificar o número de tentativas em relação aos intervalos aplicáveis.
+
+1.14. Embora se aceite que a matéria das perguntas possa ser a mesma, as perguntas utilizadas no âmbito do programa de aprendizagem MBT não podem ser utilizadas nos exames.

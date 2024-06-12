@@ -20,11 +20,7 @@ b) Os requerimentos de certificação ou de alteração da certificação devem 
 
 a) As dimensões e a estrutura das instalações devem garantir uma proteção adequada contra as condições meteorológicas prevalecentes e permitir a realização adequada dos cursos de formação e dos exames previstos, independentemente do dia.
 
-b) Para a realização dos cursos teóricos e dos exames devem ser disponibilizados locais fechados e separados das restantes instalações.
-
-1. O número de formandos em cada curso de formação teórica não pode ser superior a vinte e oito.
-
-2. Os locais onde decorrem os exames devem possuir dimensões adequadas, por forma a não permitir que os formandos consigam ler, a partir do respetivo lugar, a folha de exame ou o monitor de computador de qualquer outro formando.
+b) Para a realização da formação teórica e dos exames de conhecimentos devem ser disponibilizados locais fechados adequados e separados das restantes instalações.
 
 c) O ambiente das instalações referidas na alínea b) deve permitir aos formandos concentrarem-se nos seus estudos ou exames, conforme o caso, e estar isento de qualquer fonte de perturbação ou desconforto.
 
@@ -32,7 +28,7 @@ d) No caso dos cursos de formação de base e consoante o curso previsto, a inst
 
 e) No caso do curso de formação em tipos de aeronaves/operações, deve ser concedido acesso a instalações adequadas, que disponham de modelos dos tipos de aeronaves definidos na alínea d) do ponto 147.A.115.
 
-f) O número de formandos a quem é ministrada a formação prática integrada em qualquer curso de formação não pode ser superior a quinze por cada supervisor ou avaliador.
+f) O número de formandos a quem é ministrada a formação prática integrada em qualquer curso de formação não pode ser superior a quinze por cada instrutor ou avaliador.
 
 g) Os instrutores, examinadores de conhecimentos teóricos e avaliadores de conhecimentos práticos devem dispor de salas para poderem preparar os seus trabalhos sem qualquer fonte de distração ou desconforto.
 
@@ -40,11 +36,13 @@ h) Devem existir locais de arquivo para conservar os enunciados e os registos do
 
 i) Deve existir uma biblioteca que disponha de todos os documentos adequados ao âmbito de aplicação e ao nível das ações de formação realizadas.
 
+j) Em derrogação do disposto nas alíneas a) a d) e na alínea f), no caso do ensino à distância realizado num local em que a organização certificada nos termos do presente anexo não tenha nenhum controlo sobre o ambiente em que o formando se encontra, a organização certificada nos termos do presente anexo deve informar o formando e sensibilizá-lo para a adequação do seu local de aprendizagem. Esta derrogação aplica-se apenas ao ensino à distância e não ao exame e/ou à avaliação correspondentes.
+
 a) A entidade deve nomear um administrador responsável com poderes para garantir o financiamento e o cumprimento dos compromissos assumidos em termos de formação segundo as normas da presente parte.
 
 b) Deve ser nomeada uma pessoa ou um grupo de pessoas responsáveis, entre outros aspetos, por garantir que a entidade de formação em manutenção satisfaz os requisitos da presente parte. Essa(s) pessoa(s) deve(em) responder perante o administrador responsável. Qualquer das pessoas pertencentes ao grupo pode assumir a função de administrador responsável, desde que satisfaça os requisitos aplicáveis definidos na alínea a).
 
-c) A entidade de formação em manutenção deve contratar pessoal suficiente para preparar/ministrar cursos de formação teórica e prática, bem como para realizar os exames teóricos e as avaliações práticas previstos na certificação.
+c) A entidade de formação em manutenção deve contratar pessoal suficiente para preparar/ministrar cursos de formação teórica e prática, bem como para realizar os exames de conhecimentos e as avaliações práticas previstos na certificação.
 
 d) Em derrogação do disposto na alínea c), se as atividades de formação e avaliação prática forem subcontratadas a outra entidade, o pessoal afeto à mesma pode ser nomeado para a realização dos referidos cursos e avaliações.
 
@@ -66,7 +64,7 @@ b) As oficinas de formação de base e/ou instalações de manutenção prevista
 
 c) As oficinas de formação de base e/ou instalações de manutenção previstas na alínea d) do ponto 147.A.100 devem possuir uma seleção adequada de aeronaves, motores, peças de aeronaves e equipamento aviónico.
 
-d) A entidade de formação em tipos de aeronaves deve, nos termos do ponto 147.A.100, alínea e), ter acesso ao tipo de aeronave apropriado. Podem ser usados simuladores nas situações em que o uso destes aparelhos garanta um nível de formação adequado.
+d) A entidade de formação em tipos de aeronaves deve, nos termos do ponto 147.A.100, alínea e), ter acesso ao tipo de aeronave apropriado. Podem ser utilizados MSTD quando tais dispositivos assegurem padrões de formação adequados.
 
 a) Os formandos devem receber material de apoio ao curso de formação em manutenção, devendo esse material abranger, conforme o caso:
 
@@ -75,6 +73,8 @@ a) Os formandos devem receber material de apoio ao curso de formação em manute
 2. os conteúdos do curso de tipos de aeronaves exigidos no anexo III (parte66) para a categoria ou subcategoria de licença de manutenção.
 
 b) Os formandos devem ter acesso aos exemplares de documentos de manutenção e de informações técnicas existentes na biblioteca, tal como referido no ponto 147.A.100, alínea i).
+
+c) Pode ser facultado acesso ao material de formação em matéria de manutenção pertinente para os cursos de formação de base ou de tipo por meio de suporte papel ou por via eletrónica, desde que o estudante disponha dos meios adequados para aceder a esse material em qualquer momento durante todo o curso.
 
 A entidade deve conservar todos os registos referentes à formação, exames e avaliações de cada formando *por tempo indeterminado*.
 
@@ -91,6 +91,8 @@ a) Os examinadores devem garantir o sigilo de todas as perguntas.
 b) Todo e qualquer formando que, durante um exame teórico, seja apanhado a copiar ou na posse de documentos relacionados com o conteúdo do exame, à exceção do enunciado e da documentação autorizada, deve ser desclassificado do exame, ficando proibido de efetuar qualquer outro exame durante um período mínimo de 12 meses a contar da data da ocorrência. A autoridade competente deve ser informada do incidente e, havendo lugar à instauração de inquérito, receber, no prazo de um mês, informações pormenorizadas sobre os factos apurados.
 
 c) Todo e qualquer examinador que, durante um exame teórico, seja apanhado a fornecer respostas a qualquer formando em exame deve ser excluído das funções de examinador e o exame deve ser anulado. A autoridade competente deve ser informada da ocorrência em questão no prazo de um mês.
+
+d) O exame deve ser realizado num ambiente controlado por uma entidade de formação certificada nos termos do presente anexo e descrita no seu manual da entidade de formação em manutenção (MTOE).
 
 a) A entidade deve fornecer um manual para uso interno, do qual constem, para além de uma descrição da entidade e dos respetivos procedimentos, as seguintes informações:
 
@@ -144,7 +146,7 @@ v) O exame de formandos que não frequentaram o curso de formação de base na e
 
 vi) A emissão de certificados especificados no apêndice III após a conclusão, com aproveitamento, dos cursos de formação de base ou em tipos de aeronaves aprovados/exames especificados na alínea a), subalíneas i), ii), iii), iv) e v), consoante o caso.
 
-b) Os cursos de formação, os exames teóricos e as avaliações práticas só podem ser realizados nos locais especificados no título de certificação e/ou em qualquer outro local especificado no manual da entidade de formação em manutenção.
+b) A formação teórica, os exames de conhecimentos, a formação prática e as avaliações práticas só podem ser efetuados nos locais identificados no título de certificação ou em qualquer local especificado no MTOE.
 
 c) Em derrogação do disposto na alínea b), a entidade de formação em manutenção só pode realizar cursos de formação, exames teóricos e avaliações práticas fora dos locais a que a alínea b) se refere, em conformidade com o procedimento de controlo especificado no manual da entidade de formação em manutenção. Esses locais não necessitam de figurar no manual.
 
@@ -202,7 +204,9 @@ e) A avaliação prática deve incidir na formação prática e determinar a com
 
 f) A duração dos cursos de formação de base encontra-se definida no apêndice I.
 
-g) A duração dos cursos para conversão entre (sub)categorias deve ser determinada em função da avaliação dos tópicos programáticos do curso de formação de base e das necessidades em termos de formação prática conexa.
+g) Sem prejuízo do disposto na alínea f), a fim de tirar partido das alterações nas tecnologias e métodos de formação (formação teórica) ou dos créditos especificados no ponto 66.A.25, alínea e), do anexo III (parte 66), o número de horas estabelecido no apêndice I (Duração do curso de formação de base) pode ser alterado desde que o conteúdo do programa e o calendário descrevam e justifiquem as alterações propostas. O MTOE deve incluir um procedimento para justificar tais alterações.
+
+h) A duração dos cursos para conversão entre (sub)categorias deve ser determinada em função da avaliação dos tópicos programáticos do curso de formação de base e das necessidades em termos de formação prática conexa.
 
 Os exames de conhecimentos teóricos de base devem:
 
@@ -218,4 +222,4 @@ b) O formando deve obter um resultado satisfatório relativamente aos requisitos
 
 As entidades de formação em manutenção podem ser aprovadas para ministrar a formação em tipos de aeronaves e/ou operações prevista no anexo III (parte66), se satisfizerem os requisitos especificados no ponto 66.A.45.
 
-As entidades de formação em manutenção certificadas em conformidade com o ponto 147.A.300 para ministrar cursos de formação em tipos de aeronaves podem realizar exames sobre tipos de aeronaves ou avaliações sobre operações em aeronaves especificados no anexo III (parte66), se satisfizerem os requisitos do anexo III (parte66), ponto 66.A.45, respeitantes aos tipos de aeronaves e/ou operações.
+As entidades de formação em manutenção certificadas em conformidade com o ponto 147.A.300 para ministrar cursos de formação em tipos de aeronaves podem realizar avaliações sobre tipos de aeronaves ou avaliações sobre operações em aeronaves especificadas no anexo III (parte 66), se satisfizerem os requisitos do anexo III (parte 66), ponto 66.A.45, respeitantes aos tipos de aeronaves e/ou operações.

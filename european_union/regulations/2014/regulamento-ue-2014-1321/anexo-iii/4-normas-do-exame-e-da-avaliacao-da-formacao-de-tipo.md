@@ -8,13 +8,15 @@ b) As opções incorretas devem parecer igualmente plausíveis a qualquer leigo 
 
 c) Nas perguntas que envolvem números, as respostas incorretas correspondem a erros metodológicos, tais como a utilização do sinal errado (+ em vez de -) ou de unidades de medida incorretas. Não pode tratar-se meramente de números aleatórios;
 
-d) O nível do exame relativo a cada capítulo ([^11^](http://publications.europa.eu/resource/cellar/30a3854b-413c-11ee-b2f2-01aa75ed71a1.0019.02/DOC_1#E0017)) deve corresponder ao definido na secção 2 «Níveis da formação de tipo». É admissível, no entanto, um número limitado de perguntas de nível inferior;
+d) O nível do exame relativo a cada capítulo ([^11^](http://publications.europa.eu/resource/cellar/aac836c4-387d-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0017)) deve corresponder ao definido na secção 2 «Níveis da formação de tipo». É admissível, no entanto, um número limitado de perguntas de nível inferior;
 
 e) O exame efetua-se sem consulta. Não é admitido nenhum tipo de material de referência, excetuando nos exames para as categorias B1 e B2, em que os examinandos devem demonstrar a sua capacidade de interpretar documentos técnicos;
 
 f) O exame deve incluir, pelo menos, uma pergunta por cada hora de formação. O número de perguntas por capítulo e nível deve ser proporcional:
 
-— ao número efetivo de horas de formação dedicadas ao capítulo e ao nível em questão,
+— ao número efetivo de horas de formação dedicadas ao capítulo e ao nível em questão; ou
+
+— no caso de métodos centrados no formando, o tempo médio previsto para concluir a formação, e
 
 — aos objetivos de aprendizagem decorrentes da análise das necessidades de formação.
 
@@ -23,6 +25,8 @@ g) A nota mínima de aprovação no exame é 75 %. Se o exame da formação de t
 h) Não devem ser utilizadas penalizações (pontos negativos por respostas erradas);
 
 i) Os testes efetuados após conclusão de um módulo não podem fazer parte do exame final, exceto se contiverem o número e o nível de perguntas exigidos.
+
+j) Embora se aceite que a matéria das perguntas possa ser a mesma, as perguntas utilizadas no âmbito do programa de aprendizagem MBT não podem ser utilizadas nos exames do curso ou da fase.
 
 Após a conclusão da componente prática da formação de tipo, deve ser efetuada uma avaliação, que deve satisfazer os seguintes requisitos:
 

@@ -21,6 +21,9 @@
 | SECÇÃO B — | PROCEDIMENTOS A APLICAR PELAS AUTORIDADES COMPETENTES |
 | SUBPARTE A — | GENERALIDADES |
 | 66.B.1 | Âmbito de aplicação |
+| [▼M15](http://publications.europa.eu/resource/celex/32023R0989) |  |
+| 66.B.2 | Meios de conformidade |
+| [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |
 | 66.B.10 | Autoridade competente |
 | 66.B.20 | Arquivamento de registos |
 | 66.B.25 | Intercâmbio de informações |
@@ -33,6 +36,9 @@
 | 66.B.120 | Procedimento de revalidação de licenças de manutenção aeronáutica |
 | 66.B.125 | Procedimento de conversão de licenças para inclusão de qualificações de grupo |
 | 66.B.130 | Procedimento de aprovação direta da formação de tipo |
+| [▼M15](http://publications.europa.eu/resource/celex/32023R0989) |  |
+| 66.B.135 | Procedimento de aprovação de cursos de formação com recurso a multimédia (MBT) |
+| [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |
 | SUBPARTE C — | EXAMES |
 | 66.B.200 | Exames conduzidos pela autoridade competente |
 | SUBPARTE D — | CONVERSÃO DE QUALIFICAÇÕES DO PESSOAL DE CERTIFICAÇÃO |
@@ -48,11 +54,15 @@
 |  | APÊNDICES |
 | Apêndice I — | Requisitos relativos aos conhecimentos básicos (exceto para a licença de categoria L) |
 | Apêndice II — | Normas de exames de base (exceto para a licença de categoria L) |
-| Apêndice III — | Normas da formação e do exame de tipo. Formação em contexto real de trabalho |
-| Apêndice IV — | Requisitos de experiência para alargamento do âmbito das licenças de manutenção aeronáutica previstas na parte 66 |
+| [▼M15](http://publications.europa.eu/resource/celex/32023R0989) |  |
+| Apêndice III — | Normas de formação de tipo e de avaliação de tipo de aeronave — formação em contexto real de trabalho |
+| Apêndice IV — | Experiência e módulos ou módulos parciais de conhecimentos básicos necessários para alargamento do âmbito da licença de manutenção aeronáutica prevista na parte 66 |
+| [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |
 | Apêndice V — | Formulário de requerimento – formulário 19 da AESA |
 | Apêndice VI — | Licença de Manutenção Aeronáutica a que se refere o anexo III (parte 66) – Formulário 26 da AESA |
 | [▼M5](http://publications.europa.eu/resource/celex/32018R1142) |  |
 | Apêndice VII — | Requisitos relativos aos conhecimentos básicos para a licença de manutenção aeronáutica da categoria L |
 | Apêndice VIII — | Normas de exame de base para a licença de manutenção aeronáutica da categoria L |
+| [▼M15](http://publications.europa.eu/resource/celex/32023R0989) |  |
+| Apêndice IX — | Método de avaliação para a formação com recurso a multimédia (MBT) |
 | [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |

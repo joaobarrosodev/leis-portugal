@@ -1,0 +1,25 @@
+### 2. Exame e avaliação de formação de tipo
+
+O modelo de certificado de formação de tipo deve ser utilizado para o reconhecimento da conclusão do exame da componente teórica (incluindo a formação) ou da componente prática (incluindo a formação), ou ambas, do curso de formação de tipo [anexo III (parte 66), apêndice III, ponto 1, alíneas a) e b)].
+
+O certificado deve indicar a combinação célula/motor para que foi ministrada a formação.
+
+As referências desnecessárias devem ser apagadas e a caixa relativa ao tipo de curso deve especificar se este apenas abrangeu a componente teórica ou a componente prática, ou se considerou ambas.
+
+O certificado de formação deve indicar claramente se se trata de um curso completo ou de um curso parcial (por exemplo, um curso sobre células, sobre o grupo motopropulsor ou sobre os sistemas aviónicos/elétricos), ou de um curso sobre diferenças que se oferece para completar a experiência prévia do requerente [por exemplo, curso sobre A340 (CFM) para técnicos de A320]. Caso não se trate de um curso completo, o certificado deve indicar se o curso abrangeu as áreas de interface.
+
+Deve utilizar-se o mesmo formulário para o reconhecimento da conclusão da avaliação de tipo de aeronave [ponto 66.A.45, alínea d), do anexo III (parte 66) e ponto 5 do apêndice III do mesmo anexo].
+
+Deve utilizar-se o formulário 149a da AESA para a formação ministrada e os exames conduzidos por uma entidade de formação certificada em conformidade com o anexo IV (parte 147).
+
+Deve utilizar-se o formulário 149b da AESA para os exames e avaliações de formação de tipo conduzidos por uma autoridade competente ou em reconhecimento da conclusão de uma formação de tipo de aeronave aprovada por procedimento de aprovação direta previsto no ponto 66.B.130 do anexo III (parte 66).
+
+| Página 1 de 1 CERTIFICADO DE RECONHECIMENTO Referência: [CÓDIGO DO ESTADO-MEMBRO (*)].147.[XXXX].[YYYYY] O presente certificado de reconhecimento é emitido em nome de: [NOME] [DATA DE NASCIMENTO e NATURALIDADE] Por: [NOME E ENDEREÇO DA EMPRESA] Referência: [CÓDIGO DO ESTADO-MEMBRO (*)].147.[XXXX] entidade de formação em manutenção certificada para ministrar formação e realizar exames no âmbito do seu plano de certificação e em conformidade com o anexo IV (parte 147) do Regulamento (UE) n.º 1321/2014 da Comissão. O presente certificado atesta que a pessoa acima indicada obteve aproveitamento na componente teórica (**) e/ou prática (**) do curso de formação de tipo de aeronave aprovado; ou concluiu a avaliação de tipo de aeronave (**) abaixo indicada, em conformidade com o Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho e com o Regulamento (UE) n.º 1321/2014 da Comissão. [CURSO DE FORMAÇÃO DE TIPO DE AERONAVE (**)] [DATAS DE INÍCIO e DE CONCLUSÃO]/[LOCAL] [QUEIRA ESPECIFICAR A COMPONENTE TEÓRICA/PRÁTICA] ou [AVALIAÇÃO DE TIPO DE AERONAVE (**)] [DATA DE CONCLUSÃO]/[LOCAL] |
+| --- |
+| Data: … Assinatura: … Por: [NOME DA EMPRESA] |
+| Formulário 149 a da AESA — Versão 1 (*) Ou «AESA», se esta for a autoridade competente. (**) Suprimir conforme adequado. Casos possíveis: — frequentou na íntegra e obteve aproveitamento na componente teórica e recebeu avaliação positiva na componente prática do curso de formação de tipo, ou — frequentou na íntegra e obteve aproveitamento apenas na componente teórica, ou — recebeu avaliação positiva na componente prática, ou — concluiu com êxito a avaliação de tipo de aeronave. |
+
+| Página 1 de 1 CERTIFICADO DE RECONHECIMENTO Referência: [CÓDIGO DO ESTADO-MEMBRO(*)].CAA.[XXXX].[YYYYY] O presente certificado de reconhecimento é emitido em nome de: [NOME] [DATA DE NASCIMENTO e NATURALIDADE] Por: [NOME DA AUTORIDADE COMPETENTE] [ENDEREÇO DA AUTORIDADE COMPETENTE] na sequência da realização de exame em conformidade com o anexo III (parte 66), secção B, subparte C, do Regulamento (UE) n.º 1321/2014 da Comissão ou segundo o procedimento de aprovação direta da formação de tipo de aeronave do anexo III (parte 66), ponto 66.B.130, do Regulamento (UE) n.º 1321/2014 da Comissão. O presente certificado atesta que a pessoa acima indicada obteve aproveitamento na componente teórica (*) e/ou prática (*) do curso de formação de tipo de aeronave aprovado; ou concluiu a avaliação de tipo de aeronave (*) abaixo indicada, em conformidade com o Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho e com o Regulamento (UE) n.º 1321/2014 da Comissão. [CURSO DE FORMAÇÃO DE TIPO DE AERONAVE (*)] [DATAS DE INÍCIO e DE CONCLUSÃO]/[LOCAL] [QUEIRA ESPECIFICAR A COMPONENTE TEÓRICA/PRÁTICA] ou [AVALIAÇÃO DE TIPO DE AERONAVE (*)] [DATA DE CONCLUSÃO]/[LOCAL] |
+| --- |
+| Data: … Assinatura: … Por: [NOME DA AUTORIDADE COMPETENTE] |
+| Formulário 149b da AESA — Versão 1 (*) Suprimir conforme adequado. Casos possíveis: — frequentou na íntegra e obteve aproveitamento na componente teórica e recebeu avaliação positiva na componente prática do curso de formação de tipo, ou — frequentou na íntegra e obteve aproveitamento apenas na componente teórica, ou — recebeu avaliação positiva na componente prática, ou — concluiu com êxito a avaliação de tipo de aeronave. |
