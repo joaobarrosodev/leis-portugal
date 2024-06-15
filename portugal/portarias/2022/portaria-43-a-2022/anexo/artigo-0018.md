@@ -38,4 +38,8 @@ iii) Alteração substancial do projeto que afete a sua natureza, os seus objeti
 
 o) Os montantes pagos no âmbito de um projeto em que ocorram as alterações previstas na alínea anterior são recuperados de forma proporcional ao período relativamente ao qual as obrigações não foram cumpridas;
 
-p) Iniciar o projeto no prazo máximo de seis meses após a notificação da decisão, salvo motivos não imputáveis ao beneficiário e aceite pelo IAPMEI.
+p) Iniciar o projeto no prazo máximo de seis meses após a notificação da decisão, salvo motivos não imputáveis ao beneficiário e aceite pelo IAPMEI;
+
+q) Concluir o projeto no prazo máximo de 36 meses, salvo se for autorizada a prorrogação do prazo pelo IAPMEI, mediante pedido fundamentado do líder do consórcio, não podendo exceder o limite de 31 de dezembro de 2025.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 164/2024/1 - Diário da República n.º 114/2024, Série I de 2024-06-14](https://diariodarepublica.pt/dr/detalhe/portaria/164-2024-868549333), em vigor a partir de 2024-06-15
