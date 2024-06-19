@@ -8,7 +8,7 @@ a) Coordenar a política e estratégia regional do Açores 2030;
 
 b) Pronunciar-se sobre questões de articulação entre o Açores 2030 e outros programas com aplicação na RAA, ou ainda outras fontes de financiamento europeu a que a Região e beneficiários regionais possam ter acesso;
 
-c) Aprovar a regulamentação geral e específica regional de aplicação dos fundos europeus do Açores 2030, prevista no artigo 13.º;
+c) Aprovar a regulamentação geral regional de aplicação dos fundos europeus do Açores 2030, prevista no n.º 1 do artigo 13.º;
 
 d) Apreciar os relatórios de execução anuais e o relatório de execução final do Açores 2030;
 
@@ -35,5 +35,7 @@ e) Aprovar a composição do Comité de Acompanhamento;
 f) Aprovar mecanismos que permitam ultrapassar, em termos de aprovação de apoios, a dotação orçamental afeta aos programas, com o objetivo de compensar quebras dos valores aprovados;
 
 g) Aprovar a abertura de avisos para apresentação de candidaturas que não se encontrem previstos no plano anual referido na alínea c).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2024/A - Diário da República n.º 116/2024, Série I de 2024-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2024-868787352), em vigor a partir de 2024-06-19
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 2/2024/A - Diário da República n.º 2/2024, Série I de 2024-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2024-836079151), em vigor a partir de 2024-01-04
