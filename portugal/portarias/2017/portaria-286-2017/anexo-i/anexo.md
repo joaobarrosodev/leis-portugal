@@ -12,4 +12,14 @@ Verso do cartão de cidadão
 
 ![A imagem não se encontra disponível.](https://dre.pt/application/file/857845261)
 
+Frente do cartão de cidadão provisório
+
+![A imagem não se encontra disponível.](https://dre.pt/application/file/869204663)
+
+Verso do cartão de cidadão provisório
+
+![A imagem não se encontra disponível.](https://dre.pt/application/file/869204664)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 169/2024/1 - Diário da República n.º 117/2024, Série I de 2024-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/169-2024-869204768), em vigor a partir de 2024-06-20, produz efeitos a partir de 2024-06-10
+
 > Alterado pelo/a ANEXO I do/a [Portaria n.º 126/2024/1 - Diário da República n.º 64/2024, Série I de 2024-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/126-2024-858167927), em vigor a partir de 2024-04-02, produz efeitos a partir de 2024-06-10
