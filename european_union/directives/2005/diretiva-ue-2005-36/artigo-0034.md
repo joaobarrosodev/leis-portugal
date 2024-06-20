@@ -8,16 +8,20 @@ A Comissão fica habilitada a adotar, nos termos do artigo 57.º-C, atos delegad
 
 As alterações referidas no segundo parágrafo não devem implicar a alteração de princípios legislativos essenciais existentes nos Estados-Membros relativamente ao regime das profissões, no que diz respeito à formação e às condições de acesso das pessoas singulares. Essas alterações devem respeitar a responsabilidade dos Estados-Membros relativamente à organização de sistemas de ensino, estabelecida no artigo 165.º, n.º 1, do TFUE.
 
-3. A formação de base de dentista garante que o interessado adquiriu os conhecimentos e as competências seguintes:
+3.
 
-a) Conhecimentos adequados das ciências em que assenta a actividade de dentista, bem como uma boa compreensão dos métodos científicos, incluindo os princípios da medição das funções biológicas, da apreciação de factos cientificamente estabelecidos e da análise de dados;
+A formação de base de dentista garante que o interessado adquiriu os conhecimentos e as competências seguintes:
 
-b) Conhecimentos adequados da constituição, da fisiologia e do comportamento dos indivíduos sãos e doentes, bem como da influência dos meios físico e social sobre o estado de saúde do ser humano, na medida em que tais elementos tenham relação com a actividade de dentista;
+a) Conhecimentos adequados das ciências em que assenta a atividade de dentista, bem como uma boa compreensão dos métodos científicos, incluindo os princípios da medição das funções biológicas, da apreciação de factos cientificamente estabelecidos e da análise de dados;
+
+b) Conhecimentos adequados da constituição, da fisiologia e do comportamento dos indivíduos sãos e doentes, bem como da influência dos meios físico e social sobre o estado de saúde do ser humano, na medida em que tais elementos tenham relação com a atividade de dentista;
 
 c) Conhecimentos adequados da estrutura e da função dos dentes, da boca, dos maxilares e dos tecidos atinentes, sãos e doentes, bem como das suas relações com o estado de saúde geral e o bem-estar físico e social do paciente;
 
-d) Conhecimentos adequados das disciplinas e métodos clínicos que forneçam um quadro coerente das anomalias, lesões e doenças dos dentes, da boca, dos maxilares e dos tecidos atinentes, bem como dos aspectos preventivo, de diagnóstico e terapêutico da odontologia;
+d) Conhecimentos adequados das disciplinas e métodos clínicos que forneçam um quadro coerente das anomalias, lesões e doenças dos dentes, da boca, dos maxilares e dos tecidos atinentes, bem como dos aspetos preventivo, de diagnóstico e terapêutico da odontologia;
 
-e) Experiência clínica adequada sob orientação apropriada.
+e) Experiência clínica adequada sob orientação apropriada;
 
-Esta formação de dentista confere a competência necessária para o conjunto das actividades de prevenção, de diagnóstico e tratamento de anomalias e doenças dos dentes, da boca, dos maxilares e dos tecidos atinentes.
+f) Conhecimento adequado da medicina dentária digital e boa compreensão da sua utilização e aplicação segura na prática;
+
+Esta formação de dentista confere as competências necessárias para o conjunto das atividades de prevenção, diagnóstico e tratamento de anomalias e doenças dos dentes, da boca, dos maxilares e dos tecidos atinentes.

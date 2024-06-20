@@ -1,6 +1,8 @@
 ###### Artigo 31.º — Formação de enfermeiro responsável por cuidados gerais
 
-1. A admissão à formação de enfermeiro responsável por cuidados gerais pressupõe quer:
+1.
+
+A admissão à formação de enfermeiro responsável por cuidados gerais pressupõe quer:
 
 a) Uma formação escolar geral de 12 anos, comprovada por um diploma, certificado ou outro título emitido pelas autoridades ou organismos competentes de um Estado-Membro, ou por um certificado comprovativo da aprovação em exame, de nível equivalente, que dê acesso a universidades ou institutos de ensino superior de um nível reconhecido como equivalente; quer
 
@@ -24,7 +26,9 @@ Este ensino será ministrado em hospitais e outras instituições de saúde e na
 
 Os candidatos a enfermeiro participarão nas actividades dos serviços em causa, desde que tais actividades contribuam para a sua formação e lhes permitam aprender a assumir as responsabilidades que os cuidados de enfermagem implicam.
 
-6. A formação de enfermeiro responsável por cuidados gerais garante que o profissional em causa adquiriu os conhecimentos e as competências seguintes:
+6.
+
+A formação de enfermeiro responsável por cuidados gerais garante que o profissional em causa adquiriu os conhecimentos e as competências seguintes:
 
 a) Conhecimentos globais das ciências em que se baseiam os cuidados gerais de enfermagem, incluindo conhecimentos suficientes do organismo, das funções fisiológicas e do comportamento das pessoas em bom estado de saúde e das pessoas doentes, bem como das relações existentes entre o estado de saúde e o ambiente físico e social do ser humano;
 
@@ -32,11 +36,17 @@ b) Conhecimentos da natureza e da deontologia da profissão, e dos princípios g
 
 c) Experiência clínica adequada que deverá ser escolhida pelo seu valor formativo e ser adquirida sob a orientação de pessoal de enfermagem qualificado e em locais onde a quantidade de pessoal qualificado e o equipamento sejam adequados aos cuidados de enfermagem a dispensar ao doente;
 
-d) Capacidade para participar na formação de pessoal de saúde e experiência de trabalho com esse pessoal;
+d) Capacidade para participar na formação prática do pessoal de saúde e experiência de trabalho com esse pessoal e com membros de outras profissões do setor da saúde;
 
-e) Experiência de colaboração com outros profissionais do setor da saúde.
+e) Capacidade de prestar cuidados de enfermagem individualizados e de capacitar doentes, familiares e outras pessoas pertinentes, no que diz respeito ao autocuidado e à adoção de um estilo de vida saudável;
 
-7. Os títulos de formação de enfermeiro responsável por cuidados gerais comprovam que o profissional em questão é capaz de aplicar, pelo menos, as seguintes competências, independentemente do facto de a formação ter tido lugar numa universidade, numa instituição de ensino superior de nível reconhecido como equivalente ou numa escola profissional ou através de um programa de formação profissional de enfermagem:
+f) Capacidade para desenvolver uma abordagem de liderança eficaz e competências decisórias;
+
+g) Conhecimento das inovações técnicas relacionadas com os cuidados de saúde e os métodos de enfermagem.
+
+7.
+
+Os títulos de formação de enfermeiro responsável por cuidados gerais comprovam que o profissional em questão é capaz de aplicar, pelo menos, as seguintes competências, independentemente do facto de a formação ter tido lugar numa universidade, numa instituição de ensino superior de nível reconhecido como equivalente ou numa escola profissional ou através de um programa de formação profissional de enfermagem:
 
 a) Competência para diagnosticar independentemente os cuidados de enfermagem necessários, usando os conhecimentos teóricos e clínicos atuais, e para planear, organizar e ministrar cuidados de enfermagem, ao tratar de doentes, com base nos conhecimentos e aptidões adquiridos nos termos do n.º 6, alíneas a), b) e c), com vista a melhorar o desempenho profissional;
 

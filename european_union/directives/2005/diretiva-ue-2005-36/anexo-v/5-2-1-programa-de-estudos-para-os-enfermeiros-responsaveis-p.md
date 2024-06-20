@@ -1,22 +1,16 @@
-### 5.2.1. Programa de estudos para os enfermeiros responsáveis por cuidados gerais
+#### 5.2.1. Programa de estudos para os enfermeiros responsáveis por cuidados gerais
 
 O programa de estudos para obtenção do título de enfermeiro responsável por cuidados gerais compreende as duas partes seguintes e, pelo menos, as disciplinas aí indicadas.
 
-A. Ensino teórico
-
-a. Cuidados de enfermagem:
-
-— Orientação e ética da profissão
-
-— Princípios gerais de saúde e de cuidados de enfermagem
+— Orientação, ética e princípios gerais de saúde e de cuidados de enfermagem, incluindo teorias de cuidados centrados na pessoa
 
 — Princípios de cuidados de enfermagem em matéria de:
 
-— medicina geral e especialidades médicas
+— medicina geral e especialidades cirúrgicas
 
 — cirurgia geral e especialidades cirúrgicas
 
-— puericultura e pediatria,
+— puericultura e pediatria
 
 — higiene e cuidados a prestar à mãe e ao recém-nascido
 
@@ -24,7 +18,7 @@ a. Cuidados de enfermagem:
 
 — cuidados a prestar às pessoas idosas e geriatria
 
-b. Ciências fundamentais:
+— Prática de enfermagem e investigação baseadas em dados concretos
 
 — Anatomia e fisiologia
 
@@ -36,7 +30,7 @@ b. Ciências fundamentais:
 
 — Dietética
 
-— Higiene
+— Higiene:
 
 — profilaxia
 
@@ -44,25 +38,23 @@ b. Ciências fundamentais:
 
 — Farmacologia
 
-c. Ciências sociais:
-
 — Sociologia
 
 — Psicologia
 
-— Princípios de administração
+— Princípios de administração e gestão
 
 — Princípios de ensino
 
 — Legislações social e sanitária
 
-— Aspectos jurídicos da profissão
+— Aspetos jurídicos da profissão
 
-B. Ensino clínico
+— Saúde em linha
 
 — Cuidados de enfermagem em matéria de:
 
-— medicina geral e especialidades médicas
+— medicina geral e especialidades cirúrgicas
 
 — cirurgia geral e especialidades cirúrgicas
 
@@ -74,8 +66,14 @@ B. Ensino clínico
 
 — cuidados a prestar às pessoas idosas e geriatria
 
-— cuidados a prestar ao domicílio
+— cuidados de enfermagem em contextos comunitários
 
-O ensino de uma ou várias dessas disciplinas pode ser efectuado no âmbito das outras disciplinas ou em ligação com elas.
+— abordagem centrada nas pessoas
 
-O ensino teórico deve ser ponderado e coordenado com o ensino clínico de forma a que os conhecimentos e as competências referidas neste anexo possam ser adquiridos de modo adequado.
+— Ciência e tecnologia:
+
+— saúde em linha
+
+O ensino de uma ou várias dessas disciplina pode ser efetuado no âmbito de outras disciplinas ou em ligação com elas.
+
+O ensino teórico deve ser ponderado e coordenado com o ensino clínico de forma a que os conhecimentos e as competências referidos no presente anexo possam ser adquiridos de modo adequado.

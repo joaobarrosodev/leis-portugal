@@ -1,16 +1,12 @@
-### 5.3.1. Programa de estudos para os dentistas
+#### 5.3.1. Programa de estudos para os dentistas
 
-O programa de estudos para obtenção do título de dentista inclui, pelo menos, as disciplinas a seguir indicadas. O ensino de uma ou várias dessas disciplina pode ser efectuado no âmbito de outras disciplinas ou em ligação com elas.
-
-A. Disciplinas de base
+O programa de estudos para obtenção do título de dentista inclui, pelo menos, as disciplinas a seguir indicadas. O ensino de uma ou várias dessas disciplina pode ser efetuado no âmbito de outras disciplinas ou em ligação com elas.
 
 — Química
 
 — Física
 
-— Biologia
-
-B. Disciplinas médico-biológicas e disciplinas médicas gerais
+— Biologia, genética e medicina regenerativa
 
 — Anatomia
 
@@ -32,7 +28,7 @@ B. Disciplinas médico-biológicas e disciplinas médicas gerais
 
 — Higiene
 
-— Profilaxia e epidemiologia
+— Medicina preventiva e saúde pública dentária
 
 — Radiologia
 
@@ -44,13 +40,13 @@ B. Disciplinas médico-biológicas e disciplinas médicas gerais
 
 — Otorrinolaringologia
 
-— Dermatovenerealogia
+— Dermatovenereologia
 
 — Psicologia geral — psicopatologia — neuropatologia
 
 — Anestesiologia
 
-C. Disciplinas especificamente odontostomatológicas
+— Imunologia
 
 — Prótese dentária
 
@@ -78,6 +74,14 @@ C. Disciplinas especificamente odontostomatológicas
 
 — Função mastigadora
 
-— Organização profissional, deontologia e legislação
+— Gestão de consultórios, profissionalismo, deontologia e legislação
 
-— Aspectos sociais da prática odontológica
+— Aspetos sociais da prática odontológica
+
+— Gerodontologia
+
+— Implantologia oral
+
+— Cuidados colaborativos interprofissionais
+
+— Tecnologia digital em medicina dentária

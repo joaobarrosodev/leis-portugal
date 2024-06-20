@@ -1,4 +1,4 @@
-### 5.6.1. Programa de estudos para os farmacêuticos
+#### 5.6.1. Programa de estudos para os farmacêuticos
 
 — Biologia vegetal e animal
 
@@ -14,7 +14,7 @@
 
 — Bioquímica geral e aplicada (médica)
 
-— Anatomia e fisiologia; terminologia médica
+— Anatomia, fisiologia, patologia e patofisiologia; terminologia médica
 
 — Microbiologia
 
@@ -22,10 +22,28 @@
 
 — Tecnologia farmacêutica
 
+— Tecnologia biofarmacêutica
+
 — Toxicologia
 
 — Farmacognose
 
 — Legislação e, se for caso disso, deontologia
 
-A repartição entre o ensino teórico e prático deve, para cada disciplina constante do programa mínimo de estudos, dar suficiente importância à teoria, a fim de conservar o carácter universitário do ensino.
+— Genética e farmacogenómica
+
+— Imunologia
+
+— Farmácia clínica
+
+— Cuidados farmacêuticos
+
+— Farmácia social
+
+— Saúde pública, incluindo epidemiologia
+
+— Prática farmacêutica
+
+— Farmacoeconomia
+
+A repartição entre o ensino teórico e prático deve, para cada disciplina constante do programa mínimo de estudos, dar suficiente importância à teoria, a fim de conservar o caráter universitário do ensino.

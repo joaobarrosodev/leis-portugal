@@ -29,3 +29,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-12-10 | DECISÃO DELEGADA (UE) 2021/2183 |
 | 2023-10-09 | DECISÃO DELEGADA (UE) 2023/2383 |
 | 2024-03-03 | DIRETIVA (UE) 2024/505 |
+| 2024-06-20 | DECISÃO DELEGADA (UE) 2024/1395 e mais 1 ato |
