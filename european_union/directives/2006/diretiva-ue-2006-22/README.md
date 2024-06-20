@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-02-20 | DIRECTIVA 2009/4/CE e mais 1 ato |
 | 2017-01-01 | REGULAMENTO (UE) 2016/403 DA COMISSÃO de 18 de março de 2016 |
 | 2022-02-02 | Diretiva (UE) 2020/1057 |
+| 2024-06-20 | DIRETIVA DELEGADA (UE) 2024/846 |
