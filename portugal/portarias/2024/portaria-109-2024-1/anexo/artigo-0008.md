@@ -24,12 +24,14 @@ j) Apresentar declaração em como os ativos associados à operação serão uti
 
 k) Apresentar declaração em que o beneficiário se obriga a disponibilizar ao Fundo Ambiental os dados associados às reduções de GEE resultantes dos autocarros limpos a financiar;
 
-l) Demonstrar que os veículos a adquirir cumprem com categoria europeia M2 ou M3 pertencendo à classe I ou classe A e cumprem com os requisitos para o acesso facilitado para pessoas com mobilidade reduzida, para transporte público coletivo de passageiros com recurso unicamente a autocarros limpos; e
+l) Demonstrar que os veículos a adquirir cumprem com categoria europeia M2 ou M3 e cumprem com os requisitos da legislação nacional e europeia aplicável para o acesso facilitado para pessoas com mobilidade reduzida, para transporte público coletivo de passageiros com recurso unicamente a autocarros limpos; e
 
-m) Apresentar declaração em como se confirma que o acesso à infraestrutura de reabastecimento/recarregamento a instalar no âmbito da operação estará disponível, salvaguardadas as questões operacionais e de funcionamento necessárias do beneficiário, a todos os operadores de transporte público de passageiros no âmbito da sua respetiva missão de serviço de transporte público de passageiros, segundo critérios objetivos, transparentes e não discriminatórios.
+m) Apresentar declaração em como o acesso e utilização da infraestrutura de reabastecimento ou recarregamento a instalar no âmbito da operação estará afeta, em exclusivo, ao beneficiário do financiamento público.
 
 2 - Para efeitos do disposto no presente Regulamento, não são elegíveis as seguintes operações:
 
 a) Operações aprovadas no âmbito dos avisos POSEUR-07-2016-71, POSEUR-07-2018-10 e POSEUR07-2021, lançados pelo Programa Operacional Sustentabilidade e Eficiência no Uso de Recursos (POSEUR), referentes a "Promoção da Eficiência Energética nos Transportes Urbanos Públicos Coletivos de Passageiros Incumbidos de Missões de Serviço Público", e
 
 b) Operações aprovadas ao abrigo da Portaria n.º 2/2022, de 3 de janeiro, e do aviso 01/C15­-i05/2021 do Fundo Ambiental.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 172/2024/1 - Diário da República n.º 122/2024, Série I de 2024-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/172-2024-870033780), em vigor a partir de 2024-06-27

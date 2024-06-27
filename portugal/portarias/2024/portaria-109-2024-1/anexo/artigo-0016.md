@@ -28,12 +28,16 @@ l) Não afetar a outras finalidades, locar, alienar ou por qualquer outro modo o
 
 m) O investimento produtivo ou as infraestruturas financiadas devem ser mantidos e afetos à respetiva atividade e, quando aplicável, na localização geográfica definida na operação, pelo menos durante cinco anos, ou três anos quando estejam em causa investimentos de PME, caso não esteja previsto prazo superior na legislação europeia aplicável ou nas regras dos auxílios de Estado, em ambos os casos, a contar da data do pagamento final ao beneficiário final.
 
+n) Para as infraestruturas de abastecimento de hidrogénio objeto de pedido de financiamento, o beneficiário tem de apresentar com a candidatura uma declaração ao Fundo Ambiental em como, o mais tardar até 31 de dezembro de 2035, a infraestrutura de abastecimento de hidrogénio fornecerá, caso se mantenha ativa naquela data, apenas ‘hidrogénio renovável’, na aceção do disposto no artigo 2.º, alínea 102-C), do RGIC.
+
 2 - Nos prazos previstos na alínea m) do número anterior e quando aplicável, os beneficiários não devem proceder a nenhuma das seguintes situações sem prévia autorização da entidade gestora do Fundo Ambiental:
 
 a) Cessação ou relocalização da sua atividade;
 
 b) Mudança de propriedade de um bem que confira a uma entidade pública ou privada uma vantagem indevida;
 
-c) Alteração substancial da operação que afete a sua natureza, os seus objetivos ou as condições de realização, de forma a comprometer os seus objetivos originais e metas contratualizadas.
+c) Alteração substancial da operação que afete a sua natureza, os seus objetivos ou as condições de realização, de forma a comprometer os seus objetivos originais e metas contratualizadas;
 
 3 - Os montantes pagos indevidamente no âmbito de uma operação em que ocorram as alterações previstas no número anterior são recuperados de forma proporcional ao período relativamente ao qual as obrigações não foram cumpridas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 172/2024/1 - Diário da República n.º 122/2024, Série I de 2024-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/172-2024-870033780), em vigor a partir de 2024-06-27

@@ -6,6 +6,14 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — Regulamento do Sistema de Incentivo às Empresas "Descarbonização dos Transportes Públicos", investimento C21-i12 do PRR
+
+[Artigo 1.º — Objeto](anexo/artigo-0001.md)
+
+[Artigo 2.º — Definições](anexo/artigo-0002.md)
+
 [Artigo 3.º — Âmbito territorial, dotação e taxa de financiamento](anexo/artigo-0003.md)
 
 [Artigo 4.º — Beneficiários](anexo/artigo-0004.md)
