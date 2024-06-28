@@ -1,0 +1,5 @@
+##### Mobilidade militar
+
+1. Ao construírem ou modernizarem infraestruturas nas partes da rede transeuropeia de transportes que se sobreponham à rede de transporte militar identificada nas «Necessidades Militares para a Mobilidade Militar dentro e fora da UE», aprovadas pelo Conselho em 26 de junho de 2023 e 23 de outubro de 2023, e em qualquer documento subsequente que reveja essas necessidades aprovado posteriormente, os Estados-Membros consideram a necessidade, a pertinência e a viabilidade de ir além dos requisitos estabelecidos no capítulo III do presente regulamento, a fim de ter em conta o peso, a dimensão ou a escala do transporte militar de tropas e material.
+
+2. Até 19 de julho de 2025 e tendo em conta os requisitos constitucionais dos Estados-Membros, a Comissão realiza um estudo para identificar as possibilidades de movimentações em grande escala com pouca antecedência em toda a União, incluindo a mobilidade militar. Quando da realização desse estudo, a Comissão consulta os Estados-Membros.

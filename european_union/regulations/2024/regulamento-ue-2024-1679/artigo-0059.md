@@ -1,0 +1,3 @@
+###### Artigo 59.º — Relação com partes interessadas públicas e privadas
+
+Na fase de planeamento e construção de um projeto devem ser respeitados, se adequado, os procedimentos nacionais relativos à participação e à consulta da sociedade civil e das autoridades regionais e locais interessadas num projeto de interesse comum. No caso de projetos de interesse comum abrangidos pelo âmbito de aplicação da Diretiva (UE) 2021/1187, os seus requisitos têm de ser respeitados. A Comissão promove o intercâmbio de boas práticas neste domínio, nomeadamente em matéria de consulta e inclusão de pessoas em situações de vulnerabilidade.

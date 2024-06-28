@@ -1,0 +1,13 @@
+###### Artigo 55.º — Atos de execução
+
+1. Sem prejuízo do disposto no artigo 8.º, n.º 5, do presente regulamento, a Comissão, sob reserva da aprovação dos Estados-Membros interessados nos termos do artigo 172.º, segundo parágrafo, do TFUE, adota atos de execução para a execução de cada corredor europeu de transporte abrangendo os seus principais troços transfronteiriços, bem como um número limitado de outros projetos específicos relativos a troços nacionais que sejam fundamentais para o funcionamento do corredor, a fim de assegurar ligações em falta ou eliminar os principais estrangulamentos. A seleção dos projetos a incluir nos atos de execução baseia-se na análise acordada com os Estados-Membros no primeiro plano de trabalho dos coordenadores europeus elaborado em conformidade com o artigo 54.º do presente regulamento. O objetivo dos atos de execução é assegurar uma definição coerente de prioridades para o planeamento de infraestruturas e investimentos, estabelecendo objetivos intermédios indicativos e o calendário previsto para a execução dos projetos identificados. Os atos de execução são elaborados em estreita cooperação com os Estados-Membros interessados e atualizados de quatro em quatro anos ou a pedido desses Estados-Membros.
+
+Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 61.º, n.º 3.
+
+2. Sem prejuízo do artigo 8.º, n.º 5, do presente regulamento, e sob reserva da aprovação dos Estados-Membros interessados nos termos do artigo 172.º, segundo parágrafo, do TFUE, a Comissão pode adotar atos de execução para a execução de troços transfronteiriços, ou para a implementação das prioridades horizontais. Os atos de execução são elaborados em estreita cooperação com os Estados-Membros interessados e atualizados de quatro em quatro anos ou a pedido desses Estados-Membros.
+
+Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 61.º, n.º 3.
+
+3. A Comissão adota atos de execução para alterar os atos de execução a que se referem os n.^os^ 1 e 2 para ter em conta os progressos alcançados, eventuais atrasos ou a atualização dos programas nacionais. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 61.º, n.º 3.
+
+4. Até à plena execução dos atos de execução a que se refere o presente artigo, e salvo disposição em contrário neles estabelecida, os Estados-Membros interessados apresentam à Comissão, de dois em dois anos, um relatório sobre os progressos realizados, indicando nomeadamente os compromissos financeiros assumidos no quadro do plano orçamental nacional. O relatório pode fazer referência às informações recolhidas em conformidade com o artigo 57.º.
