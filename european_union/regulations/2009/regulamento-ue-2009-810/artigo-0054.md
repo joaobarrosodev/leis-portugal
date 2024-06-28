@@ -6,7 +6,7 @@ O Regulamento (CE) n.º 767/2008 é alterado do seguinte modo:
 
 a) A alínea a) passa a ter a seguinte redacção:
 
-«a) “Visto uniforme”, o definido no ponto 3 do artigo 2.º do Regulamento (CE) n.º 810/2009 do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, que estabelece o Código Comunitário de Vistos (“Código de Vistos”) ([^*1^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0013));
+«a) “Visto uniforme”, o definido no ponto 3 do artigo 2.º do Regulamento (CE) n.º 810/2009 do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, que estabelece o Código Comunitário de Vistos (“Código de Vistos”) ([^*1^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#E0014));
 
 b) É suprimida a alínea b);
 

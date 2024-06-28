@@ -64,8 +64,6 @@
 
 [Artigo 19.º — Admissibilidade](artigo-0019.md)
 
-[Artigo 20.º — Carimbo indicativo da admissibilidade do pedido](artigo-0020.md)
-
 [Artigo 21.º — Verificação das condições de entrada e avaliação de risco](artigo-0021.md)
 
 [Artigo 22.º — Consulta prévia das autoridades centrais dos outros Estados-Membros](artigo-0022.md)
@@ -126,8 +124,6 @@
 
 [Artigo 40.º — Organização e cooperação consulares](artigo-0040.md)
 
-[Artigo 42.º — Recurso aos cônsules honorários](artigo-0042.md)
-
 [Artigo 43.º — Cooperação com prestadores de serviços externos](artigo-0043.md)
 
 [Artigo 44.º — Cifragem e transferência securizada dos dados](artigo-0044.md)
@@ -176,10 +172,6 @@
 
 [Lista não exaustiva de documentos comprovativos](anexo-ii/lista-nao-exaustiva-de-documentos-comprovativos.md)
 
-## ANEXO III
-
-[MODELO UNIFORME E UTILIZAÇÃO DO CARIMBO INDICATIVO DA ADMISSIBILIDADE DE UM PEDIDO](anexo-iii/modelo-uniforme-e-utilizacao-do-carimbo-indicativo-da-admiss.md)
-
 ## ANEXO IV
 
 ### Lista comum dos países terceiros, enumerados no anexo I do Regulamento (CE) n.º 539/2001, cujos nacionais estão sujeitos à obrigação de visto de escala aeroportuária quando atravessam a zona internacional de trânsito dos aeroportos situados no território dos Estados-Membros
@@ -195,6 +187,8 @@
 [JAPÃO:](anexo-v/japao.md)
 
 [SÃO MARINHO:](anexo-v/sao-marinho.md)
+
+[REINO UNIDO:](anexo-v/reino-unido.md)
 
 [ESTADOS UNIDOS DA AMÉRICA:](anexo-v/estados-unidos-da-america.md)
 
@@ -252,50 +246,52 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 81 de 21.3.2001, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0001)) JO L 81 de 21.3.2001, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 164 de 14.7.1995, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Acordo sobre a saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica (JO L 29 de 31.1.2020, p. 7).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Decisão n.º 1105/2011/UE do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativa à lista dos documentos de viagem que autorizam o respetivo titular a atravessar as fronteiras externas e nos quais podem ser apostos vistos, e à criação de um mecanismo para elaborar essa lista (JO L 287 de 4.11.2011, p. 9).
+> ([^3^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0003)) JO L 164 de 14.7.1995, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 53 de 23.2.2002, p. 4.
+> ([^4^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0004)) Decisão n.º 1105/2011/UE do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativa à lista dos documentos de viagem que autorizam o respetivo titular a atravessar as fronteiras externas e nos quais podem ser apostos vistos, e à criação de um mecanismo para elaborar essa lista (JO L 287 de 4.11.2011, p. 9).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativo à identificação eletrónica e aos serviços de confiança para as transações eletrónicas no mercado interno e que revoga a Diretiva 1999/93/CE (JO L 257 de 28.8.2014, p. 73).
+> ([^5^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0005)) JO L 53 de 23.2.2002, p. 4.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 267 de 27.9.2006, p. 41.
+> ([^6^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0006)) Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativo à identificação eletrónica e aos serviços de confiança para as transações eletrónicas no mercado interno e que revoga a Diretiva 1999/93/CE (JO L 257 de 28.8.2014, p. 73).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho, de 9 de março de 2016, que estabelece o código da União relativo ao regime de passagem de pessoas nas fronteiras (Código das Fronteiras Schengen) (JO L 77 de 23.3.2016, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0007)) JO L 267 de 27.9.2006, p. 41.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Diretiva (UE) 2016/801 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, relativa às condições de entrada e de residência de nacionais de países terceiros para efeitos de investigação, de estudos, de formação, de voluntariado, de programas de intercâmbio de estudantes, de projetos educativos e de colocação *au pair* (JO L 132 de 21.5.2016, p. 21).
+> ([^8^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0008)) Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho, de 9 de março de 2016, que estabelece o código da União relativo ao regime de passagem de pessoas nas fronteiras (Código das Fronteiras Schengen) (JO L 77 de 23.3.2016, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0009)) Diretiva (UE) 2016/801 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, relativa às condições de entrada e de residência de nacionais de países terceiros para efeitos de investigação, de estudos, de formação, de voluntariado, de programas de intercâmbio de estudantes, de projetos educativos e de colocação *au pair* (JO L 132 de 21.5.2016, p. 21).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Decisão 2010/427/UE do Conselho, de 26 de julho de 2010, que estabelece a organização e o funcionamento do Serviço Europeu para a Ação Externa (JO L 201 de 3.8.2010, p. 30).
+> ([^10^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0010)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0011)) JO L 123 de 12.5.2016, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0011)) Decisão 2010/427/UE do Conselho, de 26 de julho de 2010, que estabelece a organização e o funcionamento do Serviço Europeu para a Ação Externa (JO L 201 de 3.8.2010, p. 30).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^12^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0012)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0013)) JO L 243 de 15.9.2009, p. 1.»;
+> ([^13^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0013)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0015)) JO L 63 de 13.3.1996, p. 8.
+> ([^*1^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0014)) JO L 243 de 15.9.2009, p. 1.»;
 
-> ([^14^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0016)) JO L 116 de 26.4.2001, p. 2.
+> ([^14^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0016)) JO L 63 de 13.3.1996, p. 8.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0017)) JO L 150 de 6.6.2001, p. 4.
+> ([^15^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0017)) JO L 116 de 26.4.2001, p. 2.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0018)) JO L 64 de 7.3.2003, p. 1.
+> ([^16^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0018)) JO L 150 de 6.6.2001, p. 4.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0019)) JO L 131 de 28.5.2009, p. 1.
+> ([^17^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0019)) JO L 64 de 7.3.2003, p. 1.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0020)) Para a Noruega, a Islândia, o Listenstaine e a Suíça não é necessário logótipo.
+> ([^18^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0020)) JO L 131 de 28.5.2009, p. 1.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0024)) Para a Noruega, a Islândia, o Listenstaine e a Suíça não é necessário logótipo.
+> ([^19^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0021)) Para a Noruega, a Islândia, o Listenstaine e a Suíça não é necessário logótipo.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0025)) A revogação de um visto por este motivo não é passível de recurso.
+> ([^20^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0025)) Para a Noruega, a Islândia, o Listenstaine e a Suíça não é necessário logótipo.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0026)) Quando exigido pelo direito interno.
+> ([^21^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0026)) A revogação de um visto por este motivo não é passível de recurso.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0027)) JO L 158 de 30.4.2004, p. 77.
+> ([^22^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0027)) Quando exigido pelo direito interno.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0028)) Referência ao código ISO do Estado-Membro organizador.
+> ([^23^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0028)) JO L 158 de 30.4.2004, p. 77.
+
+> ([^24^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#src.E0029)) Referência ao código ISO do Estado-Membro organizador.

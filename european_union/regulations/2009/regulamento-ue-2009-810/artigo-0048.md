@@ -2,7 +2,7 @@
 
 1. Os consulados e as delegações da União cooperam em cada jurisdição, a fim de assegurar uma aplicação harmonizada da política comum de vistos, tendo em conta as circunstâncias locais.
 
-Para esse efeito, nos termos do artigo 5.º, n.º 3, da Decisão 2010/427/UE do Conselho ([^10^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0010)), a Comissão dá instruções às delegações da União tendo em vista o exercício das tarefas de coordenação pertinentes previstas no presente artigo.
+Para esse efeito, nos termos do artigo 5.º, n.º 3, da Decisão 2010/427/UE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#E0011)), a Comissão dá instruções às delegações da União tendo em vista o exercício das tarefas de coordenação pertinentes previstas no presente artigo.
 
 Sempre que, na jurisdição em causa, os pedidos submetidos sejam analisados e decididos pelas autoridades centrais, como previsto no artigo 4.º-1A, os Estados-Membros asseguram a participação ativa dessas autoridades centrais na cooperação Schengen local. O pessoal que contribui para a cooperação Schengen local é devidamente formado e participa na análise dos pedidos na jurisdição em causa.
 

@@ -28,7 +28,7 @@ f) Recolher os documentos de viagem, incluindo a notificação de recusa, se for
 
 8. O(s) Estado(s)-Membro(s) em causa devem garantir que o prestador de serviços externo seleccionado cumpra os termos e condições que lhe tenham sido impostos no instrumento jurídico a que se refere o n.º 2.
 
-9. Os Estados-Membros são responsáveis pelo cumprimento das normas de proteção de dados pessoais e asseguram que o prestador de serviços externo esteja sujeito a supervisão das autoridades de controlo em matéria de proteção de dados, nos termos do artigo 51.º, n.º 1, do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0009)).
+9. Os Estados-Membros são responsáveis pelo cumprimento das normas de proteção de dados pessoais e asseguram que o prestador de serviços externo esteja sujeito a supervisão das autoridades de controlo em matéria de proteção de dados, nos termos do artigo 51.º, n.º 1, do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#E0010)).
 
 10. O(s) Estado(s)-Membro(s) em causa devem assegurar a formação do prestador de serviços externo nos domínios necessários para que este possa prestar um serviço adequado e prestar informações suficientes aos requerentes.
 

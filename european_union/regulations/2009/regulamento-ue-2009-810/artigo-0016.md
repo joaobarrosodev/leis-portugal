@@ -14,7 +14,7 @@ a) Crianças com menos de seis anos;
 
 b) Alunos, estudantes, inclusive de cursos de pós-graduação, e professores acompanhantes que realizem viagens de estudo ou de formação;
 
-c) Investigadores, na aceção do artigo 3.º, ponto 2, da Diretiva (UE) 2016/801 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0008)), que se desloquem para efeitos de investigação científica ou que participem num seminário científico ou conferência;
+c) Investigadores, na aceção do artigo 3.º, ponto 2, da Diretiva (UE) 2016/801 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#E0009)), que se desloquem para efeitos de investigação científica ou que participem num seminário científico ou conferência;
 
 d) Representantes de organizações sem fins lucrativos, até 25 anos de idade, que participem em seminários, conferências e eventos desportivos, culturais ou educativos organizados por organizações sem fins lucrativos.
 

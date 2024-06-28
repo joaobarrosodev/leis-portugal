@@ -20,7 +20,7 @@ Além disso, se no momento da apresentação do pedido não for possível confir
 
 As especificações técnicas relativas à fotografia devem cumprir as normas internacionais estabelecidas no documento 9303, 1.ª Parte, 6.ª edição, da Organização da Aviação Civil Internacional (OACI).
 
-5. As impressões digitais devem ser recolhidas de acordo com as normas da OACI e com a Decisão 2006/648/CE da Comissão, de 22 de Setembro de 2006, que estabelece as especificações técnicas das normas para dispositivos biométricos relacionados com o desenvolvimento do Sistema de Informação sobre Vistos ([^6^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0006)).
+5. As impressões digitais devem ser recolhidas de acordo com as normas da OACI e com a Decisão 2006/648/CE da Comissão, de 22 de Setembro de 2006, que estabelece as especificações técnicas das normas para dispositivos biométricos relacionados com o desenvolvimento do Sistema de Informação sobre Vistos ([^7^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#E0007)).
 
 6. Os identificadores biométricos são recolhidos por funcionários qualificados e devidamente autorizados nos termos dos n.^os^ 1, 2 e 3 do artigo 4.º. Sob a supervisão dos consulados, os identificadores biométricos podem igualmente ser recolhidos por pessoal qualificado e devidamente autorizado do cônsul honorário a que se refere o artigo 42.º ou do prestador de serviços externo a que se refere o artigo 43.º. Caso as impressões digitais tenham sido recolhidas por um prestador de serviços externo, o(s) Estado(s)-Membro(s) em causa deve(m) prever a possibilidade de as verificar junto do consulado, em caso de dúvida.
 

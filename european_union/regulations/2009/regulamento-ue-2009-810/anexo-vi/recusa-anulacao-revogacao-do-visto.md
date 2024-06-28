@@ -85,7 +85,7 @@ A decisão tem como fundamento o(s) seguinte(s) motivo(s):
 
 17.
 
-□ O titular do visto solicitou a revogação do visto ([^20^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0025)).
+□ O titular do visto solicitou a revogação do visto ([^21^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#E0026)).
 
 Observações adicionais:
 
@@ -119,4 +119,4 @@ O recurso deve ser interposto no prazo de (indicação do prazo):
 
 Data e carimbo da embaixada/consulado geral/consulado/autoridades responsáveis pelo controlo das pessoas/outras autoridades competentes:
 
-Assinatura do interessado ([^21^](http://publications.europa.eu/resource/cellar/ebbe9041-2d76-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0026)): …
+Assinatura do interessado ([^22^](http://publications.europa.eu/resource/cellar/2356e285-9098-11ef-a130-01aa75ed71a1.0020.03/DOC_1#E0027)): …
