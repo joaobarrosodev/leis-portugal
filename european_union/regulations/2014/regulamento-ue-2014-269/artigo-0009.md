@@ -1,6 +1,6 @@
 ###### Artigo 9.º
 
-1. É proibido participar, com conhecimento de causa e intencionalmente, em atividades cujo objeto ou efeito seja contornar as medidas a que se refere o artigo 2.º.
+1. É proibido participar, com conhecimento de causa e intencionalmente, em atividades cujo objeto ou efeito seja contornar as proibições previstas no presente regulamento, nomeadamente participando nas mesmas sem procurar deliberadamente esse objeto ou efeito mas tendo conhecimento de que a participação pode ter esse objeto ou efeito e aceitando essa possibilidade.
 
 2.
 

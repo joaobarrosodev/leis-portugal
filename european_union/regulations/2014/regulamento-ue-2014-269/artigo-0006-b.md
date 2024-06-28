@@ -64,7 +64,7 @@ b) Assegure que a pessoa singular ou coletiva, entidade ou organismo constante d
 
 Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar o desbloqueamento de determinados fundos ou recursos económicos congelados pertencentes à entidade constante da entrada 270 na rubrica “Entidades” do anexo I, nas condições que considerem adequadas e após terem determinado que:
 
-a) Tal é necessário para permitir o pagamento devido pela entidade constante da entrada 270 na rubrica “Entidades” do anexo I a uma entidade estabelecida na União, num país membro do Espaço Económico Europeu, na Suíça ou num país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/d589153d-2da1-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0009)), ou a um nacional ou residente de um Estado-Membro, de um país membro do Espaço Económico Europeu, da Suíça ou de um país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014; e
+a) Tal é necessário para permitir o pagamento devido pela entidade constante da entrada 270 na rubrica “Entidades” do anexo I a uma entidade estabelecida na União, num país membro do Espaço Económico Europeu, na Suíça ou num país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/8a5642b4-5a5a-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0009)), ou a um nacional ou residente de um Estado-Membro, de um país membro do Espaço Económico Europeu, da Suíça ou de um país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014; e
 
 b) Esse pagamento constitui a indemnização ou prestação concedida na sequência da ocorrência de um risco e não viola o artigo 2.º, n.º 2, do presente regulamento.
 
@@ -77,5 +77,33 @@ a) Os fundos ou recursos económicos são necessários para a venda e transferê
 b) O produto dessa venda e transferência é congelado.
 
 5-G. Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar, nas condições que considerem adequadas, o desbloqueamento de determinados fundos ou recursos económicos congelados pertencentes à entidade constante da entrada 333 na rubrica “Entidades” do anexo I, ou a disponibilização de determinados fundos ou recursos económicos a essa entidade, após terem determinado que esses fundos ou recursos económicos são necessários para pôr termo até 20 de junho de 2024 a contratos celebrados com essa entidade antes de 19 de dezembro de 2023.
+
+5-H.
+
+Em derrogação do artigo 2.º do presente regulamento e sob condição de os fundos em causa terem sido congelados em resultado de uma participação de uma pessoa coletiva, entidade ou organismo enumerado no anexo I do presente regulamento enquanto banco intermediário, durante uma transferência desses fundos da Federação da Rússia para a União, as autoridades competentes de um Estado-Membro podem autorizar, nas condições que considerem adequadas, o desbloqueamento de determinados fundos congelados, após terem determinado que a transferência desses fundos:
+
+a) É efetuada entre duas pessoas singulares ou coletivas, entidades ou organismos não enumerados no anexo I do presente regulamento;
+
+b) É efetuada por meio de contas de instituições de crédito ou de outras instituições financeiras não enumeradas no referido anexo do presente regulamento; e
+
+c) Não viola o disposto no artigo 2.º, n.º 2 nem no artigo 9.º do presente regulamento.
+
+O presente número não se aplica aos fundos ou recursos económicos congelados detidos pelas centrais de valores mobiliários na aceção do Regulamento (UE) n.º 909/2014.
+
+5-I.
+
+Em derrogação do artigo 2.º do presente regulamento, desde que o pagamento em causa tenha sido congelado em resultado de uma transferência da Federação da Rússia para a União iniciada através ou a partir de uma pessoa coletiva, entidade ou organismo enumerado no anexo I do presente regulamento, as autoridades competentes de um Estado-Membro podem, nas condições que considerem adequadas, autorizar o desbloqueamento desse pagamento congelado após terem determinado que a transferência desse pagamento:
+
+a) É efetuada entre duas pessoas singulares ou coletivas, entidades ou organismos não enumerados no anexo I do presente regulamento; e
+
+b) Não viola o disposto no artigo 2.º, n.º 2, nem no artigo 9.º do presente regulamento.
+
+O presente número não se aplica aos fundos ou recursos económicos congelados detidos pelas centrais de valores mobiliários na aceção do Regulamento (UE) n.º 909/2014.
+
+Só podem ser beneficiários da transferência referida no primeiro parágrafo do presente número os nacionais de um Estado-Membro, de um país membro do Espaço Económico Europeu ou da Suíça, ou as pessoas singulares que possuam uma autorização de residência temporária ou permanente num Estado-Membro, num país membro do Espaço Económico Europeu ou na Suíça.
+
+Pode ser concedida uma autorização por requerente ao abrigo do presente número.
+
+O Estado-Membro em causa informa os outros Estados-Membros e a Comissão de qualquer autorização concedida ao abrigo do presente número no prazo de uma semana a contar da mesma.
 
 6. O Estado-Membro em causa informa os outros Estados-Membros e a Comissão de qualquer autorização concedida ao abrigo do presente artigo no prazo de duas semanas a contar da mesma.

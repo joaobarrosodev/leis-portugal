@@ -1,0 +1,3 @@
+###### Artigo 11.º-A
+
+As pessoas referidas no artigo 17.º, alíneas c) ou d), podem obter, no âmbito de um processo judicial junto dos tribunais competentes do Estado-Membro, uma indemnização por perdas e danos, incluindo as custas judiciais, em que incorram na sequência de um processo judicial instaurado junto de tribunais de países terceiros, por pessoas, entidades ou organismos referidos no artigo 11.º, n.º 1, alíneas a) ou b), relacionado com contratos ou transações cuja execução tenha sido afetada, direta ou indiretamente, total ou parcialmente, pelas medidas impostas pelo presente regulamento, sempre que não tenham acesso efetivo a vias de recurso judicial ao abrigo da jurisdição revelante.
