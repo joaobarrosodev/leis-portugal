@@ -14,11 +14,13 @@
 
 7 - A validade das cartas de condução é determinada nos termos do Regulamento (UE) 2021/267 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2021.
 
-8 - Os documentos e vistos relativos à permanência em território nacional, cuja validade expire a partir da data de entrada em vigor do presente decreto-lei ou nos 15 dias imediatamente anteriores, são aceites, nos mesmos termos, até 30 de junho de 2024.
+8 - Os documentos e vistos relativos à permanência em território nacional, cuja validade expire a partir da data de entrada em vigor do presente decreto-lei ou nos 15 dias imediatamente anteriores, são aceites, nos mesmos termos, até 30 de junho de 2025.
 
-9 - Os documentos referidos no número anterior continuam a ser aceites, nos mesmos termos, após 30 de junho de 2024, desde que o seu titular faça prova de que já procedeu ao agendamento da respetiva renovação.
+9 - Os documentos referidos no número anterior continuam a ser aceites, nos mesmos termos, após 30 de junho de 2025, desde que o seu titular faça prova de que já procedeu ao agendamento da respetiva renovação.
 
 10 - O regime previsto nos n.os 8 e 9 não se aplica aos documentos relativos à permanência em território nacional emitidos ao abrigo da Resolução do Conselho de Ministros n.º 29-A/2022, de 1 de março, na sua redação atual, que estabelece os critérios específicos da concessão de proteção temporária a pessoas deslocadas da Ucrânia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 41-A/2024 - Diário da República n.º 124/2024, Suplemento, Série I de 2024-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-a-2024-870297959), em vigor a partir de 2024-06-29
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 109/2023 - Diário da República n.º 228/2023, Série I de 2023-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2023-224728395), em vigor a partir de 2023-11-25, produz efeitos a partir de 2024-01-01
 
