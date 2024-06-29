@@ -30,7 +30,7 @@ i) Criptoativos, tal como definidos nos n.os 17 e 18 do artigo 10.º do Código 
 
 a) O abono de família em dívida à morte do titular, os créditos provenientes de seguros de vida e as pensões e subsídios atribuídos, ainda que a título de subsídio por morte, por sistemas de segurança social;
 
-b) De valores aplicados em fundos de poupança-reforma, fundos de poupança-educação, fundos de poupança-reforma-educação, fundos de poupança-ações ou fundos de pensões;
+b) De valores aplicados em fundos de poupança-reforma, fundos de poupança-educação, fundos de poupança-reforma-educação, fundos de poupança-ações, fundos de pensões, planos poupança-reforma ou produtos individuais de reforma pan-europeus;
 
 c) Donativos efectuados nos termos da Lei do Mecenato;
 
@@ -47,6 +47,8 @@ g) Donativos entre cônjuge ou unido de facto, descendentes e ascendentes, até 
 7 - Os valores e dinheiro depositados em contas conjuntas, guardados em cofres de aluguer ou confiados a qualquer pessoa ou entidade, consideram-se pertencentes em partes iguais aos respectivos titulares, salvo prova em contrário, tanto da Fazenda Nacional como dos interessados.
 
 8 - O disposto no n.º 2 não se aplica às situações previstas na verba n.º 11.2 da Tabela Geral.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 31/2024 - Diário da República n.º 124/2024, Série I de 2024-06-28](https://diariodarepublica.pt/dr/detalhe/lei/31-2024-870265813), em vigor a partir de 2024-06-29
 
 > Alterado pelo/a Artigo 252.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
