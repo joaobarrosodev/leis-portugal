@@ -104,7 +104,9 @@ i) Contrato de seguro financeiro do ramo vida;
 
 ii) Adesão individual a um fundo de pensões aberto; ou
 
-iii) Contribuição para o regime público de capitalização;
+iii) Contribuição para o regime público de capitalização; ou
+
+iv) Produto Individual de Poupança Pan-Europeu.
 
 b) O sujeito passivo ou o respetivo cônjuge ou unido de facto, na data da transmissão do imóvel, se encontre, comprovadamente, em situação de reforma ou tenha, pelo menos, 65 anos de idade;
 
@@ -151,6 +153,8 @@ b) A exigência dos elementos de prova previstos nos n.os 5 e 6 do artigo 78.º 
 21 - O disposto nos n.os 19 e 20 não se aplica aos rendimentos auferidos por sujeitos passivos ou devidos por qualquer pessoa ou entidade quando uns ou outros não forem residentes para efeitos fiscais noutro Estado-Membro da União Europeia ou do Espaço Económico Europeu ou noutro Estado ou jurisdição com o qual esteja em vigor convenção para evitar a dupla tributação internacional, acordo bilateral ou multilateral que preveja a troca de informações para fins fiscais.
 
 22 - Para efeitos do disposto na alínea k) do n.º 1, a perda da qualidade de residente em território português é equiparada a uma alienação onerosa.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2024 - Diário da República n.º 124/2024, Série I de 2024-06-28](https://diariodarepublica.pt/dr/detalhe/lei/31-2024-870265813), em vigor a partir de 2024-06-29
 
 > Alterado pelo/a Artigo 27.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07
 
