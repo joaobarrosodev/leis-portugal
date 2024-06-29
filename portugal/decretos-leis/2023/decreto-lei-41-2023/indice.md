@@ -134,6 +134,8 @@
 
 [Artigo 7.º — Conselho para as Migrações e Asilo](anexo/artigo-0007.md)
 
+[Artigo 7.º-A — Observatório das Migrações](anexo/artigo-0007-a.md)
+
 [Artigo 8.º — Organização interna e instrumentos de gestão de pessoal](anexo/artigo-0008.md)
 
 [Artigo 9.º — Oficial de ligação de imigração](anexo/artigo-0009.md)
