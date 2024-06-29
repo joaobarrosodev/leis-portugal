@@ -8,11 +8,11 @@ i) À taxa prevista no n.º 1 do artigo 71.º do Código do IRS, quando os titul
 
 ii) À taxa prevista no n.º 4 do artigo 94.º do Código do IRC, quando os titulares sejam sujeitos passivos deste imposto, tendo a retenção na fonte a natureza de imposto por conta, exceto quando o titular beneficie de isenção de IRC que exclua os rendimentos de capitais, caso em que tem caráter definitivo;
 
-b) No caso de rendimentos decorrentes do resgate de unidades de participação auferidos por sujeitos passivos de IRS residentes em território português fora do âmbito de uma atividade comercial, industrial ou agrícola, ou que sejam imputáveis a um estabelecimento estável situado neste território, por retenção na fonte a título definitivo à taxa prevista no n.º 1 do artigo 72.º do Código do IRS;
+b) No caso de rendimentos decorrentes do resgate de unidades de participação ou de participações sociais auferidos por sujeitos passivos de IRS residentes em território português fora do âmbito de uma atividade comercial, industrial ou agrícola, ou que sejam imputáveis a um estabelecimento estável situado neste território, por retenção na fonte a título definitivo à taxa prevista no n.º 1 do artigo 72.º do Código do IRS, tendo em conta o disposto no n.º 5 do artigo 43.º do mesmo Código;
 
-c) No caso de rendimentos de unidades de participação em fundos de investimento imobiliário e de participações sociais em sociedades de investimento imobiliário de que sejam titulares sujeitos passivos não residentes, que não possuam um estabelecimento estável em território português ao qual estes rendimentos sejam imputáveis, por retenção na fonte a título definitivo à taxa de 10 %, quando se trate de rendimentos distribuídos ou decorrentes de operações de resgate de unidades de participação ou autonomamente à taxa de 10 %, nas restantes situações;
+c) No caso de rendimentos de unidades de participação ou de participações sociais em organismos de investimento imobiliário de que sejam titulares sujeitos passivos não residentes, que não possuam um estabelecimento estável em território português ao qual estes rendimentos sejam imputáveis, por retenção na fonte a título definitivo à taxa de 10 %, quando se trate de rendimentos distribuídos ou decorrentes de operações de resgate de unidades de participação ou de participações sociais, ou autonomamente à taxa de 10 %, nas restantes situações;
 
-d) No caso de rendimentos de unidades de participação em fundos de investimento mobiliário ou de participações sociais em sociedades de investimento mobiliário a que se aplique o regime previsto no artigo anterior, incluindo as mais-valias que resultem do respetivo resgate ou liquidação, cujos titulares sejam não residentes em território português sem estabelecimento estável aí situado ao qual estes rendimentos sejam imputáveis, os mesmos estão isentos de IRS ou de IRC;
+d) No caso de rendimentos de unidades de participação ou de participações sociais em organismos de investimento mobiliário a que se aplique o regime previsto no artigo anterior, incluindo as mais-valias que resultem do respetivo resgate ou liquidação, cujos titulares sejam não residentes em território português sem estabelecimento estável aí situado ao qual estes rendimentos sejam imputáveis, os mesmos estão isentos de IRS ou de IRC;
 
 e) Nos restantes casos, nos termos previstos no Código do IRS ou no Código do IRC.
 
@@ -53,6 +53,8 @@ b) Acompanhado de documento emitido pelas autoridades competentes do respetivo E
 12 - As entidades responsáveis pela gestão do fundo ou sociedade, ou os próprios quando autogeridos, são responsáveis pelo cumprimento das obrigações declarativas que, nos termos dos artigos 119.º e 125.º do Código do IRS, impendem sobre as entidades registadoras ou depositárias de unidades de participação e de participações sociais, sempre que não existam estas últimas entidades.
 
 13 - Para efeitos da aplicação deste regime, os rendimentos de unidades de participação em fundos de investimento imobiliário e as participações sociais em sociedades de investimento imobiliário, incluindo as mais-valias que resultem da respetiva transmissão onerosa, resgate ou liquidação, são considerados rendimentos de bens imóveis.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2024 - Diário da República n.º 124/2024, Série I de 2024-06-28](https://diariodarepublica.pt/dr/detalhe/lei/31-2024-870265813), em vigor a partir de 2024-06-29
 
 > Alterado pelo/a Artigo 305.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 

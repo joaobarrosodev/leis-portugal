@@ -104,7 +104,7 @@
 
 [Artigo 20.º-A — Incentivo à poupança de longo prazo](anexo/artigo-0020-a.md)
 
-[Artigo 21.º — Fundos de poupança-reforma e planos de poupança-reforma](anexo/artigo-0021.md)
+[Artigo 21.º — Produtos individuais de reforma](anexo/artigo-0021.md)
 
 ### Capítulo III — Benefícios fiscais ao sistema financeiro e mercado de capitais
 
@@ -116,9 +116,11 @@
 
 [Artigo 22.º-A — Rendimentos pagos por organismos de investimento coletivo aos seus participantes](anexo/artigo-0022-a.md)
 
-[Artigo 23.º — Fundos de capital de risco](anexo/artigo-0023.md)
+[Artigo 23.º — Organismos de investimento alternativo de capital de risco e de créditos](anexo/artigo-0023.md)
 
 [Artigo 24.º — Organismos de investimento coletivo em recursos florestais](anexo/artigo-0024.md)
+
+[Artigo 24.º-A — Organismos de investimento coletivo de apoio ao arrendamento](anexo/artigo-0024-a.md)
 
 [Artigo 25.º — Aplicações a prazo](anexo/artigo-0025.md)
 
@@ -143,6 +145,8 @@
 [Artigo 32.º-C — Operações de reporte com instituições financeiras não residentes](anexo/artigo-0032-c.md)
 
 [Artigo 32.º-D — Operações de reporte](anexo/artigo-0032-d.md)
+
+[Artigo 32.º-E — Incentivo à negociação em mercado regulamentado](anexo/artigo-0032-e.md)
 
 ### Capítulo IV — Benefícios fiscais às zonas francas
 

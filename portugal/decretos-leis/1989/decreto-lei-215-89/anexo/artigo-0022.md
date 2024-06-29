@@ -1,6 +1,6 @@
 ###### Artigo 22.º — Organismos de Investimento Coletivo
 
-1 - São tributados em IRC, nos termos previstos neste artigo, os fundos de investimento mobiliário, fundos de investimento imobiliário, sociedades de investimento mobiliário e sociedades de investimento imobiliário que se constituam e operem de acordo com a legislação nacional.
+1 - São tributados em IRC, nos termos previstos neste artigo, os organismos de investimento coletivo que se constituam e operem de acordo com a legislação nacional.
 
 2 - O lucro tributável dos sujeitos passivos de IRC referidos no número anterior corresponde ao resultado líquido do exercício, apurado de acordo com as normas contabilísticas legalmente aplicáveis às entidades referidas no número anterior, sem prejuízo do disposto no número seguinte.
 
@@ -35,6 +35,8 @@ b) No ano da cessação da atividade, em que é constituído pelo período decor
 15 - As entidades gestoras de sociedades ou fundos referidos no n.º 1 são solidariamente responsáveis pelas dívidas de imposto das sociedades ou fundos cuja gestão lhes caiba.
 
 16 - No caso de entidades referidas no n.º 1 divididas em compartimentos patrimoniais autónomos, as regras previstas no presente artigo são aplicáveis, com as necessárias adaptações, a cada um dos referidos compartimentos, sendo-lhes ainda aplicável o disposto no Decreto-Lei n.º 14/2013, de 28 de janeiro.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2024 - Diário da República n.º 124/2024, Série I de 2024-06-28](https://diariodarepublica.pt/dr/detalhe/lei/31-2024-870265813), em vigor a partir de 2024-06-29
 
 > Alterado pelo/a Artigo 224.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 

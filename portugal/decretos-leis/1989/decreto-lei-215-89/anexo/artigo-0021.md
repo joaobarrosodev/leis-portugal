@@ -1,4 +1,4 @@
-###### Artigo 21.º — Fundos de poupança-reforma e planos de poupança-reforma
+###### Artigo 21.º — Produtos individuais de reforma
 
 1 - Ficam isentos de IRC os rendimentos dos fundos de poupança-reforma, poupança-educação e poupança-reforma/educação, que se constituam e operem nos termos da legislação nacional.
 
@@ -35,6 +35,10 @@ c) De acordo com as regras estabelecidas nas alíneas anteriores, nos casos em q
 9 - Para efeitos do n.º 2, considera-se a idade do sujeito passivo à data de 1 de Janeiro do ano em que efectue a aplicação.
 
 10 - Não são dedutíveis à colecta do IRS, nos termos do n.º 2, os valores aplicados pelos sujeitos passivos após a data da passagem à reforma.
+
+11 - O regime previsto nos números anteriores é igualmente aplicável aos produtos individuais de reforma pan-europeus, que se constituam e operem nos termos da legislação nacional ou que, não estando estabelecidos em território português, sejam domiciliados noutro Estado membro da União Europeia ou do Espaço Económico Europeu.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2024 - Diário da República n.º 124/2024, Série I de 2024-06-28](https://diariodarepublica.pt/dr/detalhe/lei/31-2024-870265813), em vigor a partir de 2024-06-29
 
 > Alterado pelo/a Artigo 291.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
