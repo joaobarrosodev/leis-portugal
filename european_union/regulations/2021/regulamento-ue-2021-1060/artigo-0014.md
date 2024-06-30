@@ -14,7 +14,7 @@ Tais contribuições são executadas em conformidade com as regras estabelecidas
 
 O acordo de contribuição para os montantes referidos no n.º 1 atribuídos no pedido de alteração de um programa é celebrado em simultâneo com a adoção da decisão que altera o programa.
 
-5. [**►M3**](http://publications.europa.eu/resource/celex/32024R0795) Nos termos do artigo 10.º, n.º 4, segundo parágrafo, do Regulamento (UE) 2021/523, caso não tenha sido celebrado um acordo de garantia no prazo de 12 meses a contar da celebração do acordo de contribuição, o acordo de contribuição é denunciado ou prorrogado de comum acordo.**◄**
+5. [**►M4**](http://publications.europa.eu/resource/celex/32024R0795) Nos termos do artigo 10.º, n.º 4, segundo parágrafo, do Regulamento (UE) 2021/523, caso não tenha sido celebrado um acordo de garantia no prazo de 12 meses a contar da celebração do acordo de contribuição, o acordo de contribuição é denunciado ou prorrogado de comum acordo.**◄**
 
 Em caso de cessação da participação de um Estado-Membro no Fundo InvestEU, os montantes em causa pagos ao fundo comum de provisionamento a título de provisão são recuperados como receitas afetadas internas nos termos do artigo 21.º, n.º 5, do Regulamento Financeiro. O Estado-Membro em causa apresenta um pedido de alteração de um ou vários programas para utilizar os montantes recuperados e os montantes atribuídos a anos civis futuros nos termos do n.º 2 do presente artigo. A denúncia ou alteração do acordo de contribuição é efetuada em simultâneo com a adoção das decisões que alteram o programa ou os programas em causa.
 

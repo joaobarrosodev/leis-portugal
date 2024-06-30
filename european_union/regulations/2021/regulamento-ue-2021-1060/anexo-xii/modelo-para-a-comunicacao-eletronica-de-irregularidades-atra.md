@@ -27,7 +27,7 @@
 | Localidade |  |  |
 | Unidade territorial em que a pessoa está registada | Estado-Membro |  |
 | Nível NUTS pertinente |  |  |
-| Sinalização com base no Regulamento Financeiro [(^1^)](http://publications.europa.eu/resource/cellar/afde5c8f-e796-11ee-9ea8-01aa75ed71a1.0020.03/DOC_1#E0192) (artigos 135.º a 145.º) |  |  |
+| Sinalização com base no Regulamento Financeiro [(^1^)](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0193) (artigos 135.º a 145.º) |  |  |
 | Justificação para a não divulgação de dados pessoais |  |  |
 |  | Descrição da operação | Número CCI |
 | Objetivo – CCI |  |  |

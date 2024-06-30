@@ -39,6 +39,8 @@ que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolviment
 | Artigo 24.º | Alteração dos programas |
 | Artigo 25.º | Apoio conjunto do FEDER, do FSE+, do Fundo de Coesão e do FTJ |
 | Artigo 26.º | Transferência de recursos |
+| Artigo 26.º-A | Apoio aos objetivos do artigo 21.º-C, n.º 3, do Regulamento (UE) 2021/241 |
+| Artigo 26.º-B | Recursos transferidos do Fundo Social em matéria de Clima |
 | Artigo 27.º | Transferência de recursos do FEDER e do FSE+ para o FTJ |
 | Capítulo II | Desenvolvimento territorial |
 | Artigo 28.º | Desenvolvimento territorial integrado |
