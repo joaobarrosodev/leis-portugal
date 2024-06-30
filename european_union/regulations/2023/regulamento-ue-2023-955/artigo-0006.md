@@ -1,6 +1,8 @@
 ###### Artigo 6.º — Conteúdo dos planos sociais em matéria de clima
 
-1. O plano deve incluir os seguintes elementos:
+1.
+
+O plano deve incluir os seguintes elementos:
 
 a) Medidas concretas e investimentos conformes com o artigo 4.º e o artigo 8.º que visem reduzir os efeitos referidos na alínea d) do presente número, juntamente com uma explicação da forma como essas medidas e investimentos contribuiriam eficazmente para a realização dos objetivos estabelecidos no artigo 3.º, no quadro das políticas globais do Estado-Membro neste domínio;
 
@@ -38,7 +40,9 @@ q) Se aplicável, uma explicação sobre a forma como as medidas e os investimen
 
 2. O plano pode incluir as ações de assistência técnica necessárias para a administração e execução eficazes das medidas e investimentos.
 
-3. O plano deve ser coerente com as informações nele incluídas e com os compromissos assumidos pelo Estado-Membro no âmbito:
+3.
+
+O plano deve ser coerente com as informações nele incluídas e com os compromissos assumidos pelo Estado-Membro no âmbito:
 
 a) Do Plano de Ação sobre o Pilar Europeu dos Direitos Sociais;
 
@@ -52,7 +56,7 @@ e) Do seu plano nacional integrado em matéria de energia e de clima atualizado 
 
 f) Dos seus planos territoriais de transição justa elaborados ao abrigo do Regulamento (UE) 2021/1056.
 
-4. No decurso da preparação dos planos, a Comissão organiza um intercâmbio de boas práticas, nomeadamente no que toca a medidas e investimentos eficazes em termos de custos a incluir nos planos. Os Estados-Membros podem solicitar assistência técnica ao abrigo do mecanismo Assistência Europeia à Energia Local (ELENA, do inglês *European Local Energy Assistance*), criado por um acordo entre a Comissão e o Banco Europeu de Investimento em 2009, ou ao abrigo do instrumento de assistência técnica criado pelo Regulamento (UE) 2021/240 do Parlamento Europeu e do Conselho [([^30])](http://publications.europa.eu/resource/cellar/9dd87fa1-f383-11ed-a05c-01aa75ed71a1.0019.03/DOC_1#ntr30-L_2023130PT.01000101-E0030).
+4. No decurso da preparação dos planos, a Comissão organiza um intercâmbio de boas práticas, nomeadamente no que toca a medidas e investimentos eficazes em termos de custos a incluir nos planos. Os Estados-Membros podem solicitar assistência técnica ao abrigo do mecanismo Assistência Europeia à Energia Local (ELENA, do inglês *European Local Energy Assistance*), criado por um acordo entre a Comissão e o Banco Europeu de Investimento em 2009, ou ao abrigo do instrumento de assistência técnica criado pelo Regulamento (UE) 2021/240 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/a91e6b85-388a-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0007)).
 
 5. Para efeitos do n.º 1, alínea l), do presente artigo, a Comissão fica incumbida de fornecer aos Estados-Membros orientações técnicas, adaptadas ao âmbito de aplicação do Fundo, sobre a conformidade das medidas e dos investimentos com o princípio de «não prejudicar significativamente», na aceção do artigo 17.º do Regulamento (UE) 2020/852.
 

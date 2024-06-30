@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2023-05-16 | Regulamento (UE) 2023/955 do Parlamento Europeu e do Conselho de 10 de maio de 2023 |
+| 2024-06-30 | DIRETIVA (UE) 2023/1791 |

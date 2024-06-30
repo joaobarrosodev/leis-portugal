@@ -1,0 +1,3 @@
+#### 4.6. Prevenção da corrupção, da fraude e dos conflitos de interesses
+
+Um sistema para prevenir, detetar e corrigir situações de corrupção, fraude e conflitos de interesses, ao utilizar os fundos disponibilizados ao abrigo do Fundo, as disposições destinadas a evitar o duplo financiamento proveniente do Fundo e de outros programas da União em conformidade com o artigo 21.º e o anexo III, incluindo fundos disponibilizados através de entidades públicas ou privadas que não sejam famílias vulneráveis, microempresas vulneráveis ou utilizadores vulneráveis de transportes, nos termos do artigo 9.º.
