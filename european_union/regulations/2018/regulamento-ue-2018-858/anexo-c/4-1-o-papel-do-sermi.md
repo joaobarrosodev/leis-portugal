@@ -14,7 +14,7 @@ e) os membros do SERMI são representados pelas partes interessadas envolvidas n
 
 O CC é selecionado pelo SERMI e notificado à Comissão para aprovação.
 
-O CC selecionado deve cumprir a norma ETSI TS 319 411 -3 e satisfazer os requisitos em matéria de assinaturas eletrónicas estabelecidos no Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/67c29c68-281b-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0025)), assim como os requisitos estabelecidos no ponto 4.6 do presente apêndice.
+O CC selecionado deve cumprir a norma ETSI TS 319 411 -3 e satisfazer os requisitos em matéria de assinaturas eletrónicas estabelecidos no Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/2a27c131-5f2d-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#E0025)), assim como os requisitos estabelecidos no ponto 4.6 do presente apêndice.
 
 Além disso, o centro de confiança deve:
 

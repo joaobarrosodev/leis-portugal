@@ -66,7 +66,7 @@ Para efeitos do presente regulamento e dos atos regulamentares enumerados no ane
 
 32) «Modelo de veículo», um grupo específico de veículos que partilha, pelo menos, as características especificadas no anexo I, parte B, incluindo um grupo de veículos que contém variantes e versões referidas nessa parte;
 
-33) «Semirreboque», um veículo rebocado cujo eixo ou eixos estão situados à retaguarda do centro de gravidade do veículo (quando uniformemente carregado), e que está equipado com um dispositivo de engate que permite a transmissão das forças horizontais e verticais ao veículo trator;
+33) «Semirreboque», um reboque cujo eixo ou eixos estão situados à retaguarda do centro de gravidade do veículo (quando uniformemente carregado), e que está equipado com um dispositivo de engate que permite a transmissão das forças horizontais e verticais ao veículo trator;
 
 34) «Fiscalização do mercado», as atividades realizadas e as medidas tomadas pelas autoridades de fiscalização do mercado para garantir que os veículos, os sistemas, os componentes e as unidades técnicas, bem como as peças e o equipamento, disponibilizados no mercado, cumprem os requisitos estabelecidos na legislação de harmonização aplicável da União e não põem em perigo a saúde, a segurança, o ambiente ou outros aspetos relacionados com a proteção do interesse público;
 
@@ -116,4 +116,6 @@ Para efeitos do presente regulamento e dos atos regulamentares enumerados no ane
 
 57) «Avaliação da fiscalização no local», uma avaliação no local, periódica e de rotina, distinta da avaliação no local realizada para a designação inicial do serviço técnico ou de um dos seus subcontratantes ou filiais, e da avaliação no local realizada para a renovação dessa designação;
 
-58) «Data de fabrico do veículo», a data em que o fabrico do veículo foi concluído, de acordo com a homologação obtida pelo fabricante.
+58) «Data de fabrico do veículo», a data em que o fabrico do veículo foi concluído, de acordo com a homologação obtida pelo fabricante;
+
+59) «Reboque elétrico», qualquer tipo de reboque que seja capaz de contribuir para a propulsão do conjunto de veículos utilizando o seu próprio grupo motopropulsor elétrico e que não pode ser utilizado na via pública sem ser rebocado ativamente por um veículo motorizado.
