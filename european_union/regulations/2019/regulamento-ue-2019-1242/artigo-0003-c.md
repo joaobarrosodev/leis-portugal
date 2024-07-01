@@ -1,0 +1,3 @@
+###### Artigo 3.º-C — Medidas adicionais para apoiar a procura de veículos pesados com nível nulo de emissões no mercado da União
+
+Até 30 de junho de 2027, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório que contém uma análise da eventual necessidade, e do impacto, de iniciativas destinadas a aumentar a percentagem de veículos pesados a motor com nível nulo de emissões detidos ou alugados por grandes operadores de frotas. Nesse relatório, a Comissão deve estudar possíveis opções para aumentar a colocação em operação de veículos pesados com nível nulo de emissões detidos ou alugados por grandes operadores de frotas.

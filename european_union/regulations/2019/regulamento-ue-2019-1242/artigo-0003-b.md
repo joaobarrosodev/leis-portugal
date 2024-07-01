@@ -1,0 +1,3 @@
+###### Artigo 3.º-B — Medidas adicionais para apoiar a transição para veículos pesados com nível nulo de emissões no mercado da União
+
+Até 30 de junho de 2025, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório que analisa a necessidade de facilitar a adoção no mercado da União de veículos pesados que tenham sido reconvertidos para se tornarem veículos pesados com nível nulo de emissões inclusive através de regras harmonizadas. Esse relatório deve conter uma análise das opções e do impacto dessas opções. A análise é acompanhada, se for caso disso, de uma iniciativa legislativa ou de outra medida.
