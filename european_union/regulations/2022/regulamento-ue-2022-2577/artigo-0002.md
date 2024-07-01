@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Definições
 
-Para efeitos do presente regulamento, aplicam-se as definições estabelecidas no artigo 2.º da Diretiva (UE) 2018/2001 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/7e41e1ee-c57b-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0001)). Além disso, entende-se por:
+Para efeitos do presente regulamento, aplicam-se as definições estabelecidas no artigo 2.º da Diretiva (UE) 2018/2001 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/cc39ef6e-3300-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0001)). Além disso, entende-se por:
 
 1) «Procedimento de concessão de licenças», o procedimento:
 

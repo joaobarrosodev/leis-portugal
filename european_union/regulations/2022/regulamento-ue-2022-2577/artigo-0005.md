@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Reequipamento de centrais de produção de eletricidade renovável
 
-1. O procedimento de concessão de licenças para o reequipamento de projetos, incluindo as licenças relacionadas com a modernização dos ativos necessários para ligar o projeto à rede nos casos em que o reequipamento dê origem a um aumento da capacidade, não pode exceder seis meses, incluindo-se neste prazo a realização de avaliações de impacto ambiental, sempre que exigidas pela legislação aplicável.
+1. O procedimento de concessão de licenças para o reequipamento de projetos no domínio das energias renováveis, localizados nas zonas específicas de energia renovável ou da rede a que se refere o artigo 6.º, incluindo as licenças relacionadas com a modernização dos ativos necessários para ligar o projeto à rede nos casos em que o reequipamento dê origem a um aumento da capacidade, não pode exceder seis meses, incluindo-se neste prazo a realização de avaliações de impacto ambiental, sempre que exigidas pela legislação aplicável.
 
 2. Se o reequipamento não der origem a um aumento da capacidade da central de produção de energia renovável superior a 15 %, e sem afetar a necessidade de avaliar quaisquer potenciais impactos ambientais nos termos do n.º 3 do presente artigo, as licenças para as ligações à rede de transporte ou de distribuição são concedidas no prazo de três meses a contar da apresentação do pedido à entidade competente, a menos que haja preocupações de segurança justificadas ou uma incompatibilidade técnica dos componentes do sistema.
 
