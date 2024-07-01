@@ -1,4 +1,4 @@
-#### 2. ELEMENTOS ESPECÍFICOS PARA INSTALAÇÕES DE FONTES FIXAS:
+### 2. [►M5](http://publications.europa.eu/resource/celex/32024R2493) ELEMENTOS ESPECÍFICOS PARA INSTALAÇÕES FIXAS◄
 
 1) Título de emissão de gases com efeito de estufa e eventuais atualizações;
 
@@ -12,9 +12,9 @@ b) Uma lista de todos os valores por defeito utilizados como fatores de cálculo
 
 c) O conjunto completo de resultados das amostragens e análises para determinação dos fatores de cálculo;
 
-d) Documentação sobre todos os procedimentos ineficazes corrigidos e medidas de correção adotadas em conformidade com o artigo 64.º;
+d) Documentação sobre todos os procedimentos ineficazes corrigidos e todas as medidas corretivas adotadas em conformidade com o artigo 64.º;
 
-e) Quaisquer resultados da calibração e da manutenção dos instrumentos de medição;
+e) Os resultados da calibração e da manutenção dos instrumentos de medição;
 
 4) No que respeita às metodologias baseadas na medição aplicadas nas instalações, os seguintes elementos adicionais:
 
@@ -30,11 +30,11 @@ e) Dados não tratados e agregados obtidos pelo sistema de medição contínua, 
 
 f) Documentação relativa a eventuais mudanças do sistema de medição contínua;
 
-g) Quaisquer resultados da calibração e da manutenção dos instrumentos de medição;
+g) Os resultados da calibração e da manutenção dos instrumentos de medição;
 
 h) Se aplicável, o modelo de balanço energético ou de massas utilizado para determinar os dados substitutos nos termos do artigo 45.º, n.º 4, e os pressupostos subjacentes;
 
-5) Caso seja aplicada uma metodologia de recurso referida no artigo 22.º, todos os dados necessários para determinar as emissões provenientes de fontes de emissões e fluxos-fonte a que essa metodologia é aplicada, bem como os valores de substituição dos dados da atividade, os fatores de cálculo e outros parâmetros que seriam comunicados no âmbito de uma metodologia de níveis;
+5) Caso seja aplicada uma metodologia de recurso a que se refere o artigo 22.º, todos os dados necessários para determinar as emissões provenientes de fontes de emissões e fluxos-fonte a que essa metodologia é aplicada, bem como os valores de substituição dos dados da atividade, os fatores de cálculo e outros parâmetros que seriam comunicados no âmbito de uma metodologia de níveis;
 
 6) Para a produção de alumínio primário, os seguintes elementos adicionais:
 

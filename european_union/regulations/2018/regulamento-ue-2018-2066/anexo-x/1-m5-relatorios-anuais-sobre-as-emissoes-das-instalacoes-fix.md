@@ -1,4 +1,4 @@
-#### 1. RELATÓRIOS ANUAIS SOBRE AS EMISSÕES DAS INSTALAÇÕES DE FONTES FIXAS
+#### 1. [►M5](http://publications.europa.eu/resource/celex/32024R2493) Relatórios anuais sobre as emissões das instalações fixasV◄
 
 O relatório anual sobre as emissões de uma instalação deve incluir, pelo menos, as seguintes informações:
 
@@ -14,7 +14,7 @@ O relatório anual sobre as emissões de uma instalação deve incluir, pelo men
 
 6) Informações relativas a todas as fontes de emissões e fluxos-fonte, incluindo, pelo menos:
 
-a) As emissões totais expressas em t CO2(e), incluindo o CO2 proveniente de fluxos-fonte de biomassa que não cumpram o disposto no artigo 38.º, n.º 5;
+a) As emissões totais expressas em t CO2(e), incluindo o CO2 proveniente de fluxos-fonte de biomassa que não cumprem o disposto no artigo 38.º, n.º 5, do presente regulamento, de fluxos-fonte de CRONB ou CCR que não cumprem o disposto no artigo 39.º-A, n.º 3, do presente regulamento ou de fluxos-fonte de combustíveis sintéticos hipocarbónicos que não cumprem o disposto no artigo 39.º-A, n.º 4, do presente regulamento;
 
 b) Se foram emitidos outros gases com efeito de estufa para além do CO2, as emissões totais expressas em t;
 
@@ -28,25 +28,25 @@ i) no caso dos combustíveis, a quantidade de combustível (expressa em tonelada
 
 ii) para todos os outros fluxos-fonte, a quantidade expressa em toneladas ou Nm^3^;
 
-f) Fatores de emissão, expressos em conformidade com os requisitos previstos no artigo 36.º, n.º 2; fração de biomassa, fatores de oxidação e de conversão, expressos como frações adimensionais;
+f) Fatores de emissão, expressos em conformidade com os requisitos previstos no artigo 36.º, n.º 2, do presente regulamento, fração de biomassa, fração de biomassa com fator de emissão zero, fração de CRONB ou CCR, fração de CRONB ou CCR com fator de emissão zero, fração sintética hipocarbónica, fração sintética hipocarbónica com fator de emissão zero, fatores de oxidação e de conversão, expressos como frações adimensionais;
 
 g) Caso os fatores de emissão relativos aos combustíveis estejam relacionados com a massa e não com a energia, valores determinados de acordo com o artigo 26.º, n.º 5, relativos ao poder calorífico inferior do respetivo fluxo-fonte;
 
-h) Se um fluxo-fonte for um tipo de resíduo, os códigos de resíduos pertinentes em conformidade com a Decisão 2014/955/UE da Comissão ([^14^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0022));
+h) Se um fluxo-fonte for um tipo de resíduo, os códigos de resíduos pertinentes em conformidade com a Decisão 2014/955/UE da Comissão ([^18^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#E0027));
 
-7) Sempre que seja aplicada uma metodologia de balanço de massas, o fluxo de massa e o teor de carbono de cada fluxo-fonte que entra e sai da instalação; a fração de biomassa e o poder calorífico inferior, quando pertinente;
+7) Sempre que seja aplicada uma metodologia de balanço de massas, o fluxo de massa e o teor de carbono de cada fluxo-fonte que entra e sai da instalação, a fração de biomassa, a fração de biomassa com fator de emissão zero, a fração de CRONB ou CCR, a fração de CRONB ou CCR com fator de emissão zero, a fração sintética hipocarbónica, a fração sintética hipocarbónica com fator de emissão zero e o poder calorífico inferior, quando pertinente;
 
 8) Informações que devem ser comunicadas para memória, incluindo, pelo menos:
 
-a) Quantidades de biomassa queimadas, expressas em TJ, ou utilizadas nos processos, expressas em t ou Nm^3^;
+a) Quantidades de biomassa e de biomassa com fator de emissão zero queimadas, ou quantidades de CRONB ou CCR e de CRONB ou CCR com fator de emissão zero queimadas ou quantidades de combustíveis sintéticos hipocarbónicos e de combustíveis sintéticos hipocarbónicos com fator de emissão zero queimadas, expressas em TJ, ou utilizadas em processos, expressas em t ou Nm^3^;
 
-b) Emissões de CO2 provenientes de biomassa, se determinadas por recurso a uma metodologia baseada na medição, expressas em t CO2;
+b) Emissões de CO2 provenientes de biomassa e biomassa com fator de emissão zero, ou emissões provenientes de CRONB ou CCR e de CRONB ou CCR com fator de emissão zero ou emissões provenientes de combustíveis sintéticos hipocarbónicos e de combustíveis sintéticos hipocarbónicos com fator de emissão zero, expressas em t CO2, se determinadas por recurso a uma metodologia baseada na medição;
 
-c) Um valor de substituição do poder calorífico inferior dos fluxos-fonte de biomassa utilizados como combustível, quando pertinente;
+c) Um valor de substituição do poder calorífico inferior dos fluxos-fonte de biomassa, ou de CRONB ou CCR ou de combustíveis sintéticos hipocarbónicos utilizados como combustível, quando pertinente;
 
-d) Emissões, quantidades e teor energético dos combustíveis de biomassa e biolíquidos queimados, expressos em t e TJ, e informações sobre se esses combustíveis de biomassa e biolíquidos cumprem o disposto no artigo 38.º, n.º 5;
+d) Emissões, quantidades e teor energético dos combustíveis de biomassa e biolíquidos queimados, ou dos CRONB ou CCR queimados ou dos combustíveis sintéticos hipocarbónicos queimados, expressos em t e TJ, assim como a indicação de que os combustíveis de biomassa e biolíquidos, CRONB ou CCR ou combustíveis sintéticos hipocarbónicos com fator de emissão zero cumprem o disposto no artigo 38.º, n.º 5, no artigo 39.º-A, n.º 3, ou no artigo 39.º-A, n.º 4, do presente regulamento;
 
-e) O CO2 ou N2O transferido para uma instalação ou recebido de uma instalação, se o artigo 49.º ou 50.º for aplicável, expresso em t CO2(e);
+e) O CO2 ou N2O transferido para uma instalação ou recebido de uma instalação e qualquer CO2 em trânsito, se o artigo 49.º ou 50.º do presente regulamento for aplicável, expresso em t CO2(e);
 
 f) O CO2 inerente transferido para uma instalação ou recebido de uma instalação, se o artigo 48.º for aplicável, expresso em t CO2;
 
@@ -64,7 +64,7 @@ a) Se o CO2 for medido, as emissões anuais de CO2 fóssil e as emissões anuais
 
 b) O período de funcionamento do sistema de medição contínua das emissões (CEMS), as concentrações medidas de gases com efeito de estufa e o fluxo dos gases de combustão, expressos como média anual das emissões horárias e como valor total anual;
 
-c) Quando aplicável, um valor de substituição do teor energético das matérias e combustíveis fósseis e das matérias e combustíveis de biomassa.
+c) Quando aplicável, um valor de substituição do teor energético das matérias e dos combustíveis fósseis e da biomassa utilizada como combustível e matéria, bem como dos CRONB ou CCR ou dos combustíveis sintéticos hipocarbónicos.
 
 10) Caso seja utilizada uma metodologia como a referida no artigo 22.º, todos os dados necessários para determinar as emissões das fontes de emissões e dos fluxos-fonte a que essa metodologia é aplicada, bem como os valores de substituição dos dados da atividade, fatores de cálculo e outros parâmetros que seriam comunicados no âmbito de uma metodologia de níveis;
 

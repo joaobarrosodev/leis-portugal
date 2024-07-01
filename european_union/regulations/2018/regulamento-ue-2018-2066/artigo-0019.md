@@ -6,11 +6,11 @@
 
 O operador deve classificar cada instalação numa das seguintes categorias:
 
-a) «Instalação da categoria A», se as emissões médias anuais verificadas no período de comércio de emissões imediatamente anterior ao atual período de comércio, excluindo o CO2 proveniente da biomassa e antes da subtração do CO2 transferido, forem iguais ou inferiores a 50 000 toneladas de CO2(e);
+a) «Instalação da categoria A», se as emissões médias anuais verificadas no período de comércio de emissões imediatamente anterior ao atual período de comércio, excluindo o CO2 proveniente [**►M5**](http://publications.europa.eu/resource/celex/32024R2493) de carbono com fator de emissão zero**◄** e antes da subtração do CO2 transferido, forem iguais ou inferiores a 50 000 toneladas de CO2(e);
 
-b) «Instalação da categoria B», se as emissões médias anuais verificadas do período de comércio de emissões imediatamente anterior ao atual período de comércio, excluindo o CO2 proveniente da biomassa e antes da subtração do CO2 transferido, forem superiores a 50 000 toneladas de CO2(e) e iguais ou inferiores a 500 000 toneladas de CO2(e);
+b) «Instalação da categoria B», se as emissões médias anuais verificadas do período de comércio de emissões imediatamente anterior ao atual período de comércio, excluindo o CO2 proveniente da [**►M5**](http://publications.europa.eu/resource/celex/32024R2493) de carbono com fator de emissão zero**◄** e antes da subtração do CO2 transferido, forem superiores a 50 000 toneladas de CO2(e) e iguais ou inferiores a 500 000 toneladas de CO2(e);
 
-c) «Instalação da categoria C», se as emissões médias anuais verificadas no período de comércio de emissões imediatamente anterior ao atual período de comércio, excluindo o CO2 proveniente da biomassa e antes da subtração do CO2 transferido, forem superiores a 500 000 toneladas de CO2(e).
+c) «Instalação da categoria C», se as emissões médias anuais verificadas no período de comércio de emissões imediatamente anterior ao atual período de comércio, excluindo o CO2 proveniente [**►M5**](http://publications.europa.eu/resource/celex/32024R2493) de carbono com fator de emissão zero**◄** e antes da subtração do CO2 transferido, forem superiores a 500 000 toneladas de CO2(e).
 
 Em derrogação do disposto no artigo 14.º, n.º 2, a autoridade competente pode autorizar o operador de instalação a não alterar o plano de monitorização se, com base nas emissões verificadas, o limiar para a classificação da instalação a que se refere o primeiro parágrafo for excedido, mas o operador demonstrar, a contento da autoridade competente, que este limiar não foi excedido nos últimos cinco períodos de informação e não voltará a ser excedido em períodos de informação posteriores.
 
@@ -36,6 +36,4 @@ b) «Fontes de emissões principais», se a fonte de emissões não se classific
 
 Em derrogação do disposto no artigo 14.º, n.º 2, a autoridade competente pode autorizar o operador de instalação a não alterar o plano de monitorização se, com base nas emissões verificadas, o limiar para a classificação de uma fonte de emissões como fonte de emissões menor a que se refere o primeiro parágrafo for excedido, mas o operador demonstrar, a contento da autoridade competente, que este limiar não foi excedido nos últimos cinco períodos de informação e não voltará a ser excedido em períodos de informação posteriores.
 
-5. Se os dados relativos às emissões médias anuais verificadas no período de comércio de licenças de emissão imediatamente anterior ao atual período de comércio não estiverem disponíveis para a instalação, ou já não forem representativos para efeitos do n.º 2, o operador deve utilizar, para determinar a categoria da instalação, uma estimativa prudente das emissões médias anuais, excluindo o CO2 proveniente da biomassa e antes da subtração do CO2 transferido.
-
-6. Para efeitos do presente artigo, aplica-se o artigo 38.º, n.º 5.
+5. Se os dados relativos às emissões médias anuais verificadas no período de comércio de licenças de emissão imediatamente anterior ao atual período de comércio não estiverem disponíveis para a instalação, ou já não forem representativos para efeitos do n.º 2, o operador deve utilizar, para determinar a categoria da instalação, uma estimativa prudente das emissões médias anuais, excluindo o CO2 proveniente [**►M5**](http://publications.europa.eu/resource/celex/32024R2493) de carbono com fator de emissão zero**◄** e antes da subtração do CO2 transferido.

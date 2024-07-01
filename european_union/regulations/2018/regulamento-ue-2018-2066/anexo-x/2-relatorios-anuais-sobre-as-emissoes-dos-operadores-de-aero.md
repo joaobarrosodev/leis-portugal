@@ -16,15 +16,15 @@ O relatório sobre as emissões de um operador de aeronave deve incluir, pelo me
 
 7) O total de voos por par de Estados abrangidos pelo relatório;
 
-8) A massa de combustível (em toneladas) por tipo de combustível, por par de Estados, incluindo informações sobre todos os elementos seguintes:
+8) A massa de combustível puro (em toneladas) por tipo de combustível, por par de Estados, incluindo informações sobre todos os elementos seguintes:
 
-a) A conformidade dos biocombustíveis com o artigo 38.º, n.º 5;
+a) A atribuição de um fator de emissão zero ao combustível de aviação alternativo em conformidade com o artigo 54.º-C do presente regulamento;
 
 b) A elegibilidade do combustível de aviação;
 
 c) No caso dos combustíveis de aviação elegíveis, o tipo de combustível, de acordo com o artigo 3.º-C, n.º 6, da Diretiva 2003/87/CE;
 
-9) As emissões totais de CO2, expressas em toneladas de CO2, utilizando o fator de emissão preliminar, bem como o fator de emissão desagregado por Estado-Membro de partida e de chegada, incluindo o CO2 proveniente de biocombustíveis que não cumpram o disposto no artigo 38.º, n.º 5;
+9) As emissões totais de CO2, expressas em toneladas de CO2, utilizando o fator de emissão preliminar, bem como o fator de emissão desagregado por Estado-Membro de partida e de chegada;
 
 10) Caso as emissões sejam calculadas por meio de um fator de emissão ou teor de carbono relacionado com a massa ou o volume, valores de substituição para o poder calorífico inferior do combustível;
 
@@ -38,10 +38,10 @@ c) As emissões calculadas com base em dados substitutos;
 
 12) Informações para memória:
 
-a) A quantidade de biocombustíveis utilizados durante o ano de informação (em toneladas), especificada por tipo de combustível, e informação sobre a conformidade dos biocombustíveis com o disposto no artigo 38.º, n.º 5;
+a) A quantidade de combustíveis de aviação alternativos utilizados durante o ano de informação (em toneladas), especificada por tipo de combustível, e informação sobre a conformidade dos combustíveis com o disposto no artigo 54.º-C do presente regulamento;
 
-b) o poder calorífico inferior dos biocombustíveis e combustíveis alternativos;
+b) O poder calorífico inferior dos combustíveis alternativos;
 
 12-A) A quantidade total de combustíveis de aviação elegíveis utilizados durante o ano de informação (em toneladas), especificada por tipo de combustível de acordo com o artigo 3.º-C, n.º 6, da Diretiva 2003/87/CE;
 
-13) Em anexo do relatório anual sobre as emissões, o operador de aeronave deve incluir as emissões anuais e número anual de voos por par de aeródromos. Se for caso disso, deve indicar a quantidade de combustível de aviação elegível (em toneladas) por par de aeródromos. A pedido do operador, a autoridade competente deve tratar estas informações como confidenciais.
+13) Em anexo do relatório anual sobre as emissões, o operador de aeronave deve incluir as emissões anuais e o número anual de voos por par de aeródromos. Se for caso disso, deve indicar a quantidade de combustível de aviação alternativo e de combustível de aviação elegível (em toneladas) por par de aeródromos. A pedido do operador, a autoridade competente deve tratar estas informações como confidenciais.

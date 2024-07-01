@@ -22,17 +22,17 @@ i) Quando aplicável, informação sobre ligações significativas a atividades 
 
 j) O número de versão do plano de monitorização e a data a partir da qual essa versão é aplicável;
 
-k) Confirmação de que o operador de aeronave tenciona aplicar o instrumento simplificado, em conformidade com o artigo 28.º-A, n.º 6, da Diretiva 2003/87/CE;
+k) Confirmação das intenções do operador de aeronave quanto à utilização de alguma das ferramentas a que se refere o artigo 55.º, n.º 2, do presente regulamento e à aplicação de um procedimento simplificado nos termos do artigo 28.º-A, n.º 4, da Diretiva 2003/87/CE;
 
-l) Quando aplicável, uma descrição do procedimento seguido para avaliar se o biocombustível cumpre o disposto no artigo 38.º, n.º 5;
+l) Quando aplicável, uma descrição do procedimento utilizado para avaliar se o biocombustível, CRONB, CCR ou combustível sintético hipocarbónico com fator de emissão zero cumpre o disposto no artigo 54.º-C do presente regulamento;
 
-m) Quando aplicável, uma descrição do procedimento seguido para determinar as quantidades de biocombustível e evitar a dupla contagem, em conformidade com o artigo 54.º;
+m) Quando aplicável, uma descrição do procedimento utilizado para determinar as quantidades de combustíveis de aviação alternativos em conformidade com o artigo 53.º, n.º 1, e para assegurar que os combustíveis puros comunicados cumprem as condições estabelecidas no artigo 53.º-A do presente regulamento;
 
 n) Quando aplicável, uma descrição do procedimento seguido para avaliar se o combustível de aviação elegível cumpre o disposto no artigo 54.º-A, n.º 2;
 
-o) Quando aplicável, uma descrição do procedimento seguido para determinar as quantidades de combustível de aviação elegível e evitar a dupla contagem, em conformidade com o artigo 54.º-A.
+o) Quando aplicável, uma descrição do procedimento utilizado para determinar as quantidades de combustíveis de aviação elegíveis em conformidade com o artigo 54.º-A, n.º 3, e para assegurar que os combustíveis comunicados cumprem as condições estabelecidas no artigo 54.º-A, n.^os^ 4 e 5, do presente regulamento;
 
-2. O plano de monitorização deve conter as seguintes informações relativas aos operadores de aeronave que não sejam pequenos emissores na aceção do artigo 55.º, n.º 1, ou que não tencionem utilizar um instrumento para pequenos emissores nos termos do artigo 55.º, n.º 2:
+2. Para efeitos de monitorização das emissões, o plano de monitorização deve conter as seguintes informações relativas aos operadores de aeronave que não sejam pequenos emissores na aceção do artigo 55.º, n.º 1, ou que não tencionem utilizar um instrumento para pequenos emissores nos termos do artigo 55.º, n.º 2:
 
 a) Descrição do procedimento escrito a utilizar para definir a metodologia de monitorização para outros tipos de aeronaves que um operador de aeronave preveja utilizar;
 

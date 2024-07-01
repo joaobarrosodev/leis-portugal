@@ -12,4 +12,4 @@ a) A determinação de um fator de oxidação agregado para o processo de combus
 
 b) A atribuição da oxidação incompleta a um fluxo-fonte principal e a utilização de um valor de 1 para o fator de oxidação dos outros fluxos-fonte.
 
-Caso se utilize biomassa ou combustíveis mistos, o operador deve apresentar provas de que a aplicação do primeiro parágrafo, alínea a) ou b), não leva à subestimação das emissões.
+Caso utilize combustíveis mistos, o operador deve apresentar provas de que a aplicação do primeiro parágrafo, alínea a) ou b), não leva à subestimação das emissões.

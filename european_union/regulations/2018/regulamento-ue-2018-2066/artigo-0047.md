@@ -8,11 +8,9 @@ O primeiro parágrafo não se aplica às instalações que executam atividades q
 
 Para efeitos da aplicação do n.º 1, primeiro parágrafo, uma instalação é considerada instalação com um baixo nível de emissões se cumprir, pelo menos, uma das seguintes condições:
 
-a) Se as emissões médias anuais dessa instalação comunicadas nos relatórios de emissões verificados durante o período de comércio de emissões imediatamente anterior ao atual período de comércio, excluindo o CO2 proveniente da biomassa e antes da subtração do CO2 transferido, forem inferiores a 25 000 toneladas de CO2(e) por ano;
+a) Se as emissões médias anuais dessa instalação comunicadas nos relatórios de emissões verificados durante o período de comércio de emissões imediatamente anterior ao atual período de comércio, excluindo o CO2 proveniente [**►M5**](http://publications.europa.eu/resource/celex/32024R2493) de carbono com fator de emissão zero**◄** e antes da subtração do CO2 transferido, forem inferiores a 25 000 toneladas de CO2(e) por ano;
 
-b) Se as emissões médias anuais referidas na alínea a) não estiverem disponíveis ou já não forem aplicáveis devido a alterações nas fronteiras das instalações ou a alterações nas condições de funcionamento da instalação, mas as emissões anuais dessa instalação para os próximos cinco anos, excluindo o CO2 proveniente da biomassa e antes da subtração do CO2 transferido, forem previsivelmente, com base num método de estimativa prudente, inferiores a 25 000 toneladas de CO2(e) por ano.
-
-Para efeitos do presente número, aplica-se o artigo 38.º, n.º 5.
+b) Se as emissões médias anuais referidas na alínea a) não estiverem disponíveis ou já não forem aplicáveis devido a alterações nas fronteiras das instalações ou a alterações nas condições de funcionamento da instalação, mas as emissões anuais dessa instalação para os próximos cinco anos, excluindo o CO2 proveniente [**►M5**](http://publications.europa.eu/resource/celex/32024R2493) de carbono com fator de emissão zero**◄** e antes da subtração do CO2 transferido, forem previsivelmente, com base num método de estimativa prudente, inferiores a 25 000 toneladas de CO2(e) por ano.
 
 3. O operador de uma instalação com um baixo nível de emissões não é obrigado a apresentar os documentos comprovativos mencionados no artigo 12.º, n.º 1, terceiro parágrafo, e fica isento da obrigação de apresentar o relatório sobre melhorias mencionado no artigo 69.º, n.º 4, no seguimento de recomendações de melhoria apresentadas pelo verificador no relatório de verificação.
 

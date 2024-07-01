@@ -10,7 +10,7 @@ b) Para fatores de emissão expressos em t CO2/t: C = FE/f
 
 Nestas fórmulas, C é o teor de carbono expresso sob a forma de fração (tonelada de carbono por tonelada de produto), FE é o fator de emissão, PCI é o poder calorífico inferior, e f é o fator estabelecido no artigo 36.º, n.º 3.
 
-No caso da determinação da fração de biomassa de um combustível ou matéria misto, os níveis definidos referem-se ao teor de carbono total. A fração de biomassa do carbono é determinada utilizando os níveis definidos no ponto 2.4 do presente anexo.
+No caso da determinação da fração de biomassa, da fração de CRONB ou CCR ou da fração sintética hipocarbónica de combustíveis mistos ou matérias, os níveis definidos referem-se ao teor de carbono total. A fração de biomassa do carbono é determinada utilizando os níveis definidos no subponto 2.4 do presente anexo. A fração de CRONB ou CCR ou a fração sintética hipocarbónica do carbono é determinada utilizando os níveis definidos no subponto 2.5 do presente anexo.
 
 **Nível 1:** O operador deve aplicar um dos seguintes valores:
 
@@ -20,7 +20,7 @@ b) Outros valores constantes, em conformidade com o disposto no artigo 31.º, n.
 
 **Nível 2a:** O operador deve determinar o teor de carbono a partir de fatores de emissão específicos do país em causa relativos ao respetivo combustível ou matéria, em conformidade com o artigo 31.º, n.º 1, alínea b) ou c), ou valores em conformidade com o artigo 31.º, n.º 1, alínea d).
 
-**Nível 2b:** O operador deve determinar o teor de carbono a partir dos fatores de emissão relativos ao combustível com base num dos seguintes valores de substituição estabelecidos, em combinação com uma correlação empírica determinada, pelo menos, uma vez por ano, em conformidade com os artigos 32.º a 35.º:
+Nível 2b: o operador deve determinar o teor de carbono a partir dos fatores de emissão relativos ao combustível com base num dos seguintes valores de substituição estabelecidos, em combinação com uma correlação empírica determinada, pelo menos, uma vez por ano, em conformidade com os artigos 32.º a 35.º do presente regulamento:
 
 a) Medição da densidade de óleos ou gases específicos, comuns, por exemplo, ao setor da refinaria ou do aço;
 
@@ -37,3 +37,5 @@ b) A correlação empírica especificada para o nível 2b, se o operador demonst
 Devem ser utilizados os níveis definidos no ponto 2.2 do presente anexo.
 
 Devem ser utilizados os níveis definidos no ponto 2.4 do presente anexo.
+
+Devem ser utilizados os níveis definidos no subponto 2.5 do presente anexo.

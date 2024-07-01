@@ -4,9 +4,9 @@ As fontes de emissões e os fluxos-fonte de emissões de CO2 das instalações d
 
 a) Combustíveis utilizados em processos de combustão, nomeadamente para fins de produção de água quente ou de vapor;
 
-b) Matérias-primas, nomeadamente gás de ventilação da calcinação de calcário, na medida em que não sejam utilizadas para carbonatação;
+b) Matérias-primas, incluindo gás de ventilação da calcinação de calcário;
 
-c) Gases residuais provenientes das fases de lavagem ou filtração após carbonatação, na medida em que sejam utilizados para fins de carbonatação.
+c) Gases residuais provenientes das fases de lavagem ou filtração após carbonatação.
 
 Para a monitorização das emissões da produção de carbonato de sódio e de bicarbonato de sódio, o operador deve utilizar um balanço de massas em conformidade com o artigo 25.º. No caso das emissões resultantes de processos de combustão, o operador pode optar por incluí-las no balanço de massas ou por utilizar a metodologia normalizada, em conformidade com o artigo 24.º, pelo menos para uma parte dos fluxos-fonte, evitando lacunas de dados ou a dupla contagem de emissões.
 

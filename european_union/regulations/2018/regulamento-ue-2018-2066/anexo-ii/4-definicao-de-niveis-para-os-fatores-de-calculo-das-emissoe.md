@@ -16,6 +16,18 @@ b) **Método B** (Com base nas saídas): O fator de emissão, o fator de convers
 
 Para outras emissões de CO2 do processo, o operador deve aplicar apenas o método A.
 
+Em derrogação do disposto no presente ponto e nos subpontos seguintes, os operadores podem atribuir um fator de emissão zero às emissões de processo respeitantes a matérias, desde que essas matérias satisfaçam cumulativamente as seguintes condições:
+
+i) não satisfazem as definições de CRONB ou CCR ou de combustíveis sintéticos hipocarbónicos,
+
+ii) foram produzidas noutra instalação abrangida pela Diretiva 2003/87/CE,
+
+iii) a produção das matérias envolveu a ligação química de CO2,
+
+iv) a instalação que emitiu o CO2 referido na subalínea iii) incluiu-o no seu relatório anual sobre as emissões,
+
+v) não cumprem a especificação de um produto enumerado no regulamento delegado adotado nos termos do artigo 12.º, n.º 3-B, da Diretiva 2003/87/CE.
+
 **Nível 1:** O operador deve aplicar um dos seguintes valores:
 
 a) os fatores normalizados enumerados no anexo VI, ponto 2, quadro 2, no caso da decomposição de carbonatos, ou nos quadros 1, 4 ou 5, para outras matérias utilizadas no processo;
@@ -47,3 +59,5 @@ b) outros valores constantes, em conformidade com o disposto no artigo 31.º, n.
 Se pertinente, o operador deve determinar o poder calorífico inferior da matéria utilizada processo, utilizando os níveis definidos no ponto 2.2 do presente anexo. O PCI não é considerado pertinente para os fluxos-fonte *de minimis* ou quando a matéria, em si, não é combustível sem a adição de outros combustíveis. Em caso de dúvida quanto à necessidade de monitorizar e comunicar o PCI, o operador deve solicitar a confirmação da autoridade competente.
 
 Se pertinente, o operador deve determinar a fração de biomassa do carbono presente na matéria utilizada processo, utilizando os níveis definidos no ponto 2.4 do presente anexo.
+
+Devem ser utilizados os níveis definidos no subponto 2.5 do presente anexo.

@@ -2,7 +2,7 @@
 
 1. Os operadores de aeronave que operem menos de 243 voos por período durante três períodos consecutivos de quatro meses e os operadores de aeronave que operem voos com emissões anuais totais inferiores a 25 000 toneladas de CO2 são considerados pequenos emissores.
 
-2. Em derrogação do disposto no artigo 53.º, os pequenos emissores podem estimar o consumo de combustível com base na distância por par de aeródromos recorrendo a instrumentos aplicados pelo Eurocontrol ou outro organismo competente que permitam tratar todas as informações de tráfego aéreo pertinentes e evitar qualquer subestimação das emissões.
+2. Em derrogação do disposto no artigo 53.º, os pequenos emissores e os operadores de aeronave com emissões anuais totais inferiores a 3 000 toneladas de CO2 provenientes de outros voos que não os referidos no artigo 28.º-A, n.º 1, alínea a), e no artigo 3.º-C, n.º 8, da Diretiva 2003/87/CE podem estimar o consumo de combustível com base na distância por par de aeródromos recorrendo a instrumentos aplicados pelo Eurocontrol ou outro organismo competente que permitam tratar todas as informações de tráfego aéreo pertinentes e evitar qualquer subestimação das emissões.
 
 Os instrumentos aplicáveis só podem ser utilizados se aprovados pela Comissão, incluindo a aplicação de fatores de correção para compensar eventuais inexatidões nos métodos de modelação.
 

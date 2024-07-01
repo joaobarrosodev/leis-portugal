@@ -36,7 +36,7 @@ j) A aplicação ou adaptação de uma abordagem de quantificação das emissõe
 
 Entre as alterações significativas dos planos de monitorização de um operador de aeronave figuram:
 
-a) No que respeita ao plano de monitorização das emissões:
+a) No que respeita às emissões:
 
 i) uma alteração dos valores dos fatores de emissão estabelecidos no plano de monitorização,
 
@@ -44,4 +44,4 @@ ii) uma mudança entre métodos de cálculo estabelecidos no anexo III, ou a pas
 
 iii) a introdução de novos fluxos-fonte,
 
-iv) alterações do estatuto do operador de aeronave enquanto pequeno emissor na aceção do artigo 55.º, n.º 1, ou em relação a um dos limiares previstos no artigo 28.º-A, n.º 6, da Diretiva 2003/87/CE;
+iv) alterações do estatuto do operador de aeronave enquanto pequeno emissor na aceção do artigo 55.º, n.º 1, do presente regulamento e a eventual intenção do operador de aeronave de aplicar um procedimento simplificado nos termos do artigo 28.º-A, n.º 4, da Diretiva 2003/87/CE.

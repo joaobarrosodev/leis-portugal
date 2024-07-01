@@ -6,7 +6,7 @@ A autoridade competente deve considerar que os custos são excessivos se a estim
 
 2. Ao apreciar a natureza excessiva dos custos no que respeita à escolha do operador dos níveis para os dados da atividade, a autoridade competente deve utilizar como fator de melhoria referido no n.º 1 a diferença entre a incerteza atualmente obtida e o limiar de incerteza do nível que seria obtido por essa melhoria, multiplicada pelas emissões médias anuais causadas por esse fluxo-fonte nos três anos mais recentes.
 
-Na ausência de dados sobre as emissões médias anuais causadas por esse fluxo-fonte durante os três anos mais recentes, o operador de instalação ou de aeronave deve fornecer uma estimativa prudente da média anual de emissões, excluindo o CO2 proveniente da biomassa e antes da subtração do CO2 transferido. No caso dos instrumentos de medição sob controlo metrológico legal nacional, a incerteza atualmente obtida pode ser substituída pelo erro máximo admissível em serviço, permitido pela legislação nacional pertinente.
+Na ausência de dados sobre as emissões médias anuais causadas por esse fluxo-fonte durante os três anos mais recentes, o operador de instalação ou de aeronave deve fornecer uma estimativa prudente da média anual de emissões, excluindo o CO2 proveniente [**►M5**](http://publications.europa.eu/resource/celex/32024R2493) de carbono com fator de emissão zero**◄** e antes da subtração do CO2 transferido. No caso dos instrumentos de medição sob controlo metrológico legal nacional, a incerteza atualmente obtida pode ser substituída pelo erro máximo admissível em serviço, permitido pela legislação nacional pertinente.
 
 Para efeitos do presente número, aplica-se o artigo 38.º, n.º 5, desde que o operador disponha das informações pertinentes sobre os critérios de sustentabilidade e de redução das emissões de gases com efeito de estufa dos biocombustíveis, biolíquidos e combustíveis de biomassa utilizados para combustão.
 
@@ -18,7 +18,7 @@ a) A substituição de valores por defeito por valores baseados em análises, pa
 
 b) Um aumento do número de análises por fluxo-fonte;
 
-c) Caso a função de medição específica não esteja abrangida pelo controlo metrológico legal nacional, a substituição dos instrumentos de medição por outros que cumpram os requisitos aplicáveis do controlo metrológico legal do Estado-Membro em utilizações semelhantes, ou por instrumentos de medição conformes com as regras nacionais adotadas nos termos da Diretiva 2014/31/UE ([^6^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0006)) ou da Diretiva 2014/32/UE do Parlamento Europeu e do Conselho;
+c) Caso a função de medição específica não esteja abrangida pelo controlo metrológico legal nacional, a substituição dos instrumentos de medição por outros que cumpram os requisitos aplicáveis do controlo metrológico legal do Estado-Membro em utilizações semelhantes, ou por instrumentos de medição conformes com as regras nacionais adotadas nos termos da Diretiva 2014/31/UE ([^6^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#E0006)) ou da Diretiva 2014/32/UE do Parlamento Europeu e do Conselho;
 
 d) A redução dos intervalos de calibração e de manutenção dos instrumentos de medição;
 

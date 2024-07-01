@@ -1,6 +1,6 @@
 #### 6. PRODUÇÃO OU TRANSFORMAÇÃO DE METAIS FERROSOS E NÃO FERROSOS ENUMERADA NO ANEXO I DA DIRETIVA 2003/87/CE
 
-O operador não pode aplicar o disposto no presente ponto à monitorização e comunicação das emissões de CO2 resultantes da produção de gusa e aço e de alumínio primário.
+O operador não pode aplicar o disposto no presente ponto à monitorização e comunicação das emissões de CO2 resultantes da produção de ferro e aço e de alumínio primário.
 
 O operador deve ter em conta, pelo menos, as seguintes fontes potenciais de emissões de CO2: combustíveis convencionais; combustíveis alternativos, incluindo matérias plásticas granuladas de instalações de pós-retalhamento; agentes redutores, incluindo o coque, elétrodos de grafite; matérias-primas, incluindo calcário e dolomite; minérios e concentrados metálicos que contêm carbono; matérias-primas secundárias.
 

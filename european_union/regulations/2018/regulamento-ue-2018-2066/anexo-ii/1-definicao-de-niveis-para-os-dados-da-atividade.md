@@ -2,7 +2,7 @@
 
 Os limiares de incerteza indicados no quadro 1 aplicam-se aos níveis pertinentes para o cumprimento dos requisitos em matéria de dados da atividade, em conformidade com o artigo 28.º, n.º 1, alínea a), o artigo 29.º, n.º 2, primeiro parágrafo, e o anexo IV do presente regulamento. Estes limiares devem ser interpretados como incertezas máximas admissíveis para efeitos da determinação de fluxos-fonte ao longo de um período de informação.
 
-No tocante às atividades enumeradas no anexo I da Diretiva 2003/87/CE não incluídas no quadro 1, e caso não seja aplicado o balanço de massas, o operador deve utilizar o nível indicado em «Queima de combustíveis e combustíveis entrados no processo».
+No tocante às atividades enumeradas no anexo I da Diretiva 2003/87/CE não incluídas no quadro 1, e caso não seja aplicado o balanço de massas previsto no artigo 25.º do presente regulamento, o operador deve utilizar os níveis indicados no quadro 1 para a rubrica «Queima de combustíveis e combustíveis entrados no processo».
 
 | Tipo de atividade/fluxo-fonte | Parâmetro a que se aplica a incerteza | Nível 1 | Nível 2 | Nível 3 | Nível 4 |
 | --- | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ No tocante às atividades enumeradas no anexo I da Diretiva 2003/87/CE não incl
 | Depuração: gesso (método B) | Quantidade de gesso produzido [t] | ± 7,5 % |  |  |  |
 | Depuração: ureia | Quantidade de ureia consumida | ± 7,5 % |  |  |  |
 | **Refinação de óleos minerais** |  |  |  |  |  |
-| Regeneração por craqueamento catalítico [(^*1^)](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0013) | Os requisitos de incerteza aplicam-se separadamente a cada fonte de emissões | ± 10 % | ± 7,5 % | ± 5 % | ± 2,5 % |
+| Regeneração por craqueamento catalítico [(^*1^)](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#E0017) | Os requisitos de incerteza aplicam-se separadamente a cada fonte de emissões | ± 10 % | ± 7,5 % | ± 5 % | ± 2,5 % |
 | **Produção de coque** |  |  |  |  |  |
 | Metodologia de balanço de massas | Cada matéria entrada ou saída [t] | ± 7,5 % | ± 5 % | ± 2,5 % | ± 1,5 % |
 | **Ustulação e sinterização de minério metálico** |  |  |  |  |  |
@@ -31,12 +31,12 @@ No tocante às atividades enumeradas no anexo I da Diretiva 2003/87/CE não incl
 | **Produção de clínquer** |  |  |  |  |  |
 | Com base na entrada no forno (método A) | Cada entrada pertinente no forno [t] | ± 7,5 % | ± 5 % | ± 2,5 % |  |
 | Produção de clínquer (método B) | Clínquer produzido [t] | ± 5 % | ± 2,5 % |  |  |
-| Poeiras de forno de cimento | Poeiras de forno de cimento ou poeiras de derivação [t] | n.a. [(^*2^)](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0014) | ± 7,5 % |  |  |
+| Poeiras de forno de cimento | Poeiras de forno de cimento ou poeiras de derivação [t] | n.a. [(^*2^)](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#E0018) | ± 7,5 % |  |  |
 | Carbono em formas não carbonatadas | Cada matéria-prima [t] | ± 15 % | ± 7,5 % |  |  |
 | **Produção de cal e calcinação de dolomite e de magnesite** |  |  |  |  |  |
 | Carbonatos e outras matérias utilizadas no processo (método A) | Cada entrada pertinente no forno [t] | ± 7,5 % | ± 5 % | ± 2,5 % |  |
 | Óxidos alcalino-terrosos (método B) | Cal produzida [t] | ± 5 % | ± 2,5 % |  |  |
-| Poeiras de forno de cimento (método B) | Poeiras de forno de cimento [t] | n.a. [(^*2^)](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0014) | ± 7,5 % |  |  |
+| Poeiras de forno de cimento (método B) | Poeiras de forno de cimento [t] | n.a. [(^*2^)](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#E0018) | ± 7,5 % |  |  |
 | **Fabrico de vidro e de lã mineral** |  |  |  |  |  |
 | Carbonatos e outras matérias utilizadas no processo (entradas) | Cada matéria-prima carbonatada ou aditivos associados a emissões de CO2 [t] | ± 2,5 % | ± 1,5 % |  |  |
 | **Fabrico de produtos cerâmicos** |  |  |  |  |  |

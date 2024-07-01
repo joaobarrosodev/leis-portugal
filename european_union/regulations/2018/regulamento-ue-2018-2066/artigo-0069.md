@@ -1,6 +1,6 @@
 ###### Artigo 69.º — Relatórios sobre melhorias da metodologia de monitorização
 
-1. Cada operador de instalação ou de aeronave deve verificar regularmente se a metodologia de monitorização utilizada pode ser melhorada.
+1. Cada operador deve verificar regularmente se a metodologia de monitorização utilizada pode ser melhorada.
 
 Um operador de instalação deve apresentar à autoridade competente, para aprovação, um relatório que contenha as informações referidas no n.º 2 ou 3, quando pertinente, nos seguintes prazos:
 

@@ -10,13 +10,17 @@ Para efeitos do presente regulamento, entende-se por:
 
 a) Um tipo específico de combustível, matéria-prima ou produto cujo consumo ou produção gera emissões de gases com efeito de estufa pertinentes a partir de uma ou mais fontes de emissões; ou
 
-b) Um tipo específico de combustível, matéria-prima ou produto que contém carbono e é incluído no cálculo das emissões de gases com efeitos de estufa utilizando uma metodologia de balanço de massas;
+b) No caso de uma metodologia de balanço de massas em conformidade com o artigo 25.º do presente regulamento, um dos seguintes:
+
+i) um tipo específico de combustível, matéria-prima ou produto que contém carbono,
+
+ii) CO2 transferido em conformidade com o artigo 49.º do presente regulamento;
 
 5) «Fonte de emissões»: uma parte identificável separadamente numa instalação ou um processo no interior de uma instalação, a partir da qual são emitidos gases com efeito de estufa pertinentes ou, no caso das atividades da aviação, numa aeronave;
 
 6) «Incerteza»: um parâmetro associado ao resultado da determinação de uma quantidade, que caracteriza a dispersão dos valores que poderiam razoavelmente ser atribuídos a essa determinada quantidade, incluindo os efeitos de fatores sistemáticos e aleatórios, expresso em percentagem e que descreve um intervalo de confiança próximo do valor médio compreendendo 95 % dos valores inferidos, tendo em conta uma eventual assimetria da distribuição dos valores;
 
-7) «Fatores de cálculo»: o poder calorífico inferior, o fator de emissão, o fator de emissão preliminar, o fator de oxidação, o fator de conversão, o teor de carbono, a fração de biomassa ou o fator de conversão da unidade;
+7) «Fatores de cálculo»: o poder calorífico inferior, o fator de emissão, o fator de emissão preliminar, o fator de oxidação, o fator de conversão, o teor de carbono, a fração fóssil, a fração de biomassa, a fração de biomassa com fator de emissão zero, a fração de CRONB ou CCR, a fração de CRONB ou CCR com fator de emissão zero, a fração sintética hipocarbónica, a fração sintética hipocarbónica com fator de emissão zero, a fração com fator de emissão zero ou o fator de conversão da unidade;
 
 8) «Nível»: um requisito utilizado para a determinação dos dados da atividade, dos fatores de cálculo, das emissões anuais e da média anual das emissões horárias, bem como da quantidade de combustível introduzido e do fator do âmbito;
 
@@ -32,7 +36,7 @@ b) Um tipo específico de combustível, matéria-prima ou produto que contém ca
 
 14) «Fator de oxidação»: o rácio do carbono oxidado em relação ao CO2, em consequência da combustão do carbono total contido no combustível, expresso sob a forma de fração, considerando o monóxido de carbono (CO) emitido para a atmosfera como a quantidade molar equivalente de CO2;
 
-15) «Fator de conversão»: o rácio do carbono emitido como CO2 em relação ao carbono total contido no fluxo-fonte a montante do processo de emissão, expresso sob a forma de fração, considerando o monóxido de carbono (CO) emitido para a atmosfera como a quantidade molar equivalente de CO2;
+15) «Fator de conversão»: o rácio entre o carbono emitido como CO2 e o carbono total contido no fluxo-fonte a montante do processo de emissão, expresso sob a forma de fração, considerando o monóxido de carbono (CO) emitido para a atmosfera como a quantidade molar equivalente de CO2. No caso das emissões de CO2 que se considera estar quimicamente ligado a um produto de forma permanente, o fator de conversão é o rácio entre o CO2 ligado como carbono a um produto durante um processo e o CO2 total contido como carbono num produto saído desse mesmo processo;
 
 16) «Exatidão»: grau de concordância entre o resultado de uma medição e o verdadeiro valor de uma dada quantidade ou um valor de referência determinado empiricamente utilizando métodos e materiais de calibração normalizados, internacionalmente aceites e rastreáveis, tendo em conta os fatores tanto aleatórios como sistemáticos;
 
@@ -64,9 +68,45 @@ b) Um tipo específico de combustível, matéria-prima ou produto que contém ca
 
 23-A) «Combustível de aviação elegível»: os tipos de combustível elegíveis para apoio ao abrigo do artigo 3.º-C, n.º 6, da Diretiva 2003/87/CE;
 
+23-B) «Combustíveis de aviação alternativos»: combustíveis de aviação puros que contêm outro carbono que não o proveniente dos combustíveis fósseis puros enumerados no quadro 1 do anexo III do presente regulamento;
+
+23-C) «Atribuição de um fator de emissão zero»: o mecanismo pelo qual o fator de emissão de um combustível ou matéria é reduzido para reconhecer:
+
+a) No caso da biomassa, a sua conformidade com os critérios de sustentabilidade ou de redução das emissões de gases com efeito de estufa previstos no artigo 29.º, n.^os^ 2 a 7 e 10, da Diretiva (UE) 2018/2001, tal como especificado no artigo 38.º, n.º 5, do presente regulamento;
+
+b) No caso dos CRONB ou dos CCR, a sua conformidade com os critérios de redução das emissões de gases com efeito de estufa de acordo com o artigo 29.º-A da Diretiva (UE) 2018/2001, tal como especificado no artigo 39.º-A, n.º 3, do presente regulamento;
+
+c) No caso dos combustíveis sintéticos hipocarbónicos, a sua conformidade com os critérios de redução das emissões de gases com efeito de estufa previstos no artigo 2.º, ponto 13, da Diretiva (UE) 2024/1788 relativa a regras comuns para os mercados internos do gás renovável, do gás natural e do hidrogénio, e a devolução prévia de licenças de emissão nos termos da Diretiva 2003/87/CE para o carbono capturado necessário para produzir os combustíveis sintéticos hipocarbónicos, tal como especificado no artigo 39.º-A, n.º 4, do presente regulamento, a menos que esse carbono capturado seja carbono com fator de emissão zero, na aceção do artigo 3.º, ponto 38-F;
+
+23-D) «Combustíveis com fator de emissão zero»: biocombustíveis, biolíquidos, combustíveis de biomassa, combustíveis sintéticos hipocarbónicos, CRONB ou CCR ou frações de combustíveis mistos ou matérias mistas que cumprem os critérios especificados no artigo 38.º, n.º 5, ou no artigo 39.º-A, n.º 3, ou no artigo 39.º-A, n.º 4, do presente regulamento, consoante aplicável;
+
+23-E) «Combustíveis de carbono reciclado» (CCR): combustíveis de carbono reciclado na aceção do artigo 2.º, ponto 35, da Diretiva (UE) 2018/2001;
+
+23-F) «Combustíveis renováveis de origem não biológica» (CRONB): combustíveis renováveis de origem não biológica na aceção do artigo 2.º, ponto 36, da Diretiva (UE) 2018/2001;
+
+23-G) «Combustível puro»: um combustível na sua forma pura que contém apenas uma das seguintes frações:
+
+i) fração fóssil,
+
+ii) fração de biomassa com fator de emissão diferente de zero,
+
+iii) fração de biomassa com fator de emissão zero,
+
+iv) fração de CRONB ou CCR com fator de emissão diferente de zero,
+
+v) fração de CRONB ou CCR com fator de emissão zero,
+
+vi) fração sintética hipocarbónica com fator de emissão diferente de zero,
+
+vii) fração sintética hipocarbónica com fator de emissão zero,
+
+viii) fração de combustíveis que contenham outro carbono que não o proveniente dos combustíveis fósseis enumerados no quadro 1 do anexo III do presente regulamento ou de biomassa, CRONB, CCR ou combustíveis sintéticos hipocarbónicos;
+
+23-H) «Combustíveis sintéticos hipocarbónicos»: combustíveis gasosos e líquidos cujo teor energético é proveniente de hidrogénio hipocarbónico, na aceção do artigo 2.º, ponto 13, da Diretiva (UE) 2024/1788, e que cumprem o limiar de redução das emissões de gases com efeito de estufa de 70 % face ao valor do combustível fóssil de referência para os combustíveis renováveis de origem não biológica estabelecido na metodologia adotada nos termos do artigo 29.º-A, n.º 3, da Diretiva (UE) 2018/2001, conforme certificado nos termos do artigo 9.º da Diretiva (UE) 2024/1788;
+
 24) «Controlo metrológico legal»: o controlo, por razões de interesse público, saúde, ordem e segurança públicas, proteção do ambiente, cobrança de impostos e taxas, defesa dos consumidores e práticas leais de comércio, das funções de medição que se presente que um instrumento de medição realize;
 
-25) «Erro máximo admissível»: o erro de medição permitido, especificado no anexo I e nos anexos relativos a instrumentos específicos da Diretiva 2014/32/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0001)), ou na legislação nacional relativa ao controlo metrológico legal, conforme os casos;
+25) «Erro máximo admissível»: o erro de medição permitido, especificado no anexo I e nos anexos relativos a instrumentos específicos da Diretiva 2014/32/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#E0001)), ou na legislação nacional relativa ao controlo metrológico legal, conforme os casos;
 
 26) «Atividades de fluxo de dados»: atividades de aquisição e tratamento de dados necessárias para elaborar um relatório sobre as emissões com base em dados de fontes primárias;
 
@@ -84,19 +124,43 @@ b) Um tipo específico de combustível, matéria-prima ou produto que contém ca
 
 33) «Lote»: uma quantidade de combustível ou matéria com amostragem e caracterização representativas e objeto de uma transferência única ou contínua durante um período específico;
 
-34) «Combustível misto»: combustível que contém biomassa e carbono fóssil;
+34) «Combustível misto»: um combustível que contém, pelo menos, dois dos seguintes elementos:
 
-34-A) «Combustível de aviação misto»: um combustível que contém combustíveis de aviação elegíveis e combustíveis fósseis;
+i) carbono proveniente de biomassa,
+
+ii) carbono proveniente de CRONB ou CCR,
+
+iii) carbono proveniente de combustíveis sintéticos hipocarbónicos,
+
+iv) outro carbono fóssil,
+
+34-A) «Combustível de aviação misto»: um combustível que contém, pelo menos, dois combustíveis puros diferentes;
 
 35) «Matéria mista»: uma matéria que contém biomassa e carbono fóssil;
 
-36) «Fator de emissão preliminar»: o fator de emissão total presumido de um combustível ou matéria, com base no teor de carbono da sua fração de biomassa e da sua fração fóssil antes de o multiplicar pela fração fóssil para obter o fator de emissão;
+36) «Fator de emissão preliminar»: o fator de emissão total presumido de um combustível ou matéria, com base no seu teor de carbono total, antes de o multiplicar pela fração fóssil para obter o fator de emissão;
 
 37) «Fração fóssil»: o rácio de carbono de origem fóssil em relação ao teor total de carbono de um combustível ou matéria, expresso sob a forma de fração;
 
-38) «Fração de biomassa»: rácio de carbono proveniente da biomassa em relação ao teor de carbono total de um combustível ou matéria, expresso sob a forma de fração;
+38) Fração de biomassa: o rácio entre o carbono proveniente de biomassa e o teor de carbono total de um combustível ou matéria, expresso sob a forma de fração, independentemente de a biomassa cumprir, ou não, os critérios do artigo 38.º, n.º 5, do presente regulamento;;
 
-38-A) «Fração elegível»: o rácio de combustível de aviação elegível misturado no combustível fóssil;
+38-B) «Fração de biomassa com fator de emissão zero»: o rácio entre o carbono proveniente de biomassa que cumpre os critérios do artigo 38.º, n.º 5, do presente regulamento e o teor de carbono total de um combustível ou matéria, expresso sob a forma de fração;
+
+38-C) «Fração de CRONB ou CCR»: o rácio entre o carbono proveniente de um CRONB ou CCR e o teor de carbono total de um combustível, expresso sob a forma de fração, independentemente de o CRONB ou CCR cumprir, ou não, os critérios do artigo 39.º-A, n.º 3, do presente regulamento;
+
+38-D) «Fração de CRONB ou CCR com fator de emissão zero»: o rácio entre o carbono proveniente de um CRONB ou CCR que cumpre os critérios do artigo 39.º-A, n.º 3, do presente regulamento e o teor de carbono total de um combustível, expresso sob a forma de fração;
+
+38-E) «Fração de carbono com fator de emissão zero»:
+
+i) no caso de um combustível, a soma da fração de biomassa com fator de emissão zero, da fração sintética hipocarbónica com fator de emissão zero e da fração de CRONB ou CCR com fator de emissão zero, sem dupla contagem do carbono,
+
+ii) no caso de uma matéria, a fração de biomassa com fator de emissão zero;
+
+38-F) «Carbono com fator de emissão zero»: o carbono contido num combustível ou matéria que pertence à fração de carbono com fator de emissão zero desse combustível ou matéria;
+
+38-G) «Fração sintética hipocarbónica»: o rácio entre o carbono proveniente de combustível sintético hipocarbónico e o teor de carbono total de um combustível, expresso sob a forma de fração, independentemente de o combustível sintético hipocarbónico cumprir, ou não, os critérios do artigo 39.º-A, n.º 4, do presente regulamento;
+
+38-H) «Fração sintética hipocarbónica com fator de emissão zero»: o rácio entre o carbono proveniente de um combustível sintético hipocarbónico que cumpre os critérios do artigo 39.º-A, n.º 4, do presente regulamento e o teor de carbono total de um combustível;
 
 39) «Método do balanço energético»: um método para estimar a quantidade de energia utilizada como combustível numa caldeira, calculada como a soma do calor utilizável e de todas as perdas de energia pertinentes por radiação e transmissão e através dos gases de combustão;
 
@@ -104,11 +168,11 @@ b) Um tipo específico de combustível, matéria-prima ou produto que contém ca
 
 41) «CO2 inerente»: o CO2 presente num fluxo-fonte;
 
-42) «Carbono fóssil»: carbono orgânico e inorgânico que não é biomassa;
+42) «Carbono fóssil»: carbono orgânico e inorgânico que não é carbono com fator de emissão zero;
 
 43) «Ponto de medição»: a fonte de emissões na qual são utilizados sistemas de medição contínua de emissões (CEMS) para fins de medição das emissões, ou a secção de um sistema de condutas no qual o fluxo de CO2 é determinado utilizando sistemas de medição contínua;
 
-44) «Documentação sobre massa e centragem»: a documentação especificada na aplicação nacional e internacional das normas e práticas recomendadas (SARP), prevista no anexo 6 da Convenção sobre a Aviação Civil Internacional, assinada em Chicago em 7 de dezembro de 1944 e especificada no anexo IV, subparte C, secção 3, do Regulamento (UE) n.º 965/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0002)), ou em regulamentação internacional equivalente;
+44) «Documentação sobre massa e centragem»: a documentação especificada na aplicação nacional e internacional das normas e práticas recomendadas (SARP), prevista no anexo 6 da Convenção sobre a Aviação Civil Internacional, assinada em Chicago em 7 de dezembro de 1944 e especificada no anexo IV, subparte C, secção 3, do Regulamento (UE) n.º 965/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#E0002)), ou em regulamentação internacional equivalente;
 
 45) «Distância»: a distância ortodrómica entre o aeródromo de partida e o aeródromo de chegada, à qual se adiciona um fator fixo de 95 km;
 
@@ -128,7 +192,7 @@ b) Um tipo específico de combustível, matéria-prima ou produto que contém ca
 
 54) «Captura de CO2»: a atividade de captura nos fluxos gasosos de CO2 que, de outro modo, seria emitido, para fins de transporte e armazenamento geológico num local de armazenamento autorizado ao abrigo da Diretiva 2009/31/CE;
 
-55) «Transporte de CO2»: o transporte de CO2 por condutas para armazenamento geológico num local de armazenamento autorizado ao abrigo da Diretiva 2009/31/CE;
+55) «Transporte deCO2»: o transporte de CO2 para armazenamento geológico num local de armazenamento autorizado ao abrigo da Diretiva 2009/31/CE;
 
 56) «Armazenamento geológico de CO2»: o armazenamento geológico de CO2 na aceção do artigo 3.º, n.º 1, da Diretiva 2009/31/CE;
 
@@ -144,7 +208,9 @@ b) Um tipo específico de combustível, matéria-prima ou produto que contém ca
 
 62) «Complexo de armazenamento»: um complexo de armazenamento na aceção do artigo 3.º, ponto 6, da Diretiva 2009/31/CE;
 
-63) «Rede de transporte»: uma rede de transporte na aceção do artigo 3.º, ponto 22, da Diretiva 2009/31/CE;
+63) «Infraestrutura de transporte de CO2»: uma infraestrutura na aceção do artigo 3.º, ponto 29, do Regulamento (UE) 2024/1735;
+
+63-B) «CO2 em trânsito»: qualquer quantidade de CO2 transferido numa infraestrutura de transporte de CO2 que não tenha sido transferido para outra instalação ou infraestrutura de transporte de CO2 no mesmo período de informação em que foi recebido;
 
 64) «Fluxo de combustível»: um combustível, na aceção do artigo 3.º, alínea a-F), da Diretiva 2003/87/CE, introduzido no consumo por meios físicos específicos, como condutas, camiões, caminhos de ferro, navios ou estações de combustível, e cujo consumo por categorias de consumidores em setores abrangidos pelo anexo III da Diretiva 2003/87/CE gera emissões de gases com efeito de estufa pertinentes;
 
@@ -156,6 +222,26 @@ b) Um tipo específico de combustível, matéria-prima ou produto que contém ca
 
 68) «Fator de conversão da unidade»: um fator que converte a unidade em que são expressas as quantidades de combustível introduzido em quantidades expressas em termos de energia (terajoules), de massa (toneladas) ou de volume (metros cúbicos normais, ou o equivalente em litros, se for caso disso), compreendendo todos os fatores pertinentes, como a densidade, o poder calorífico inferior ou (no caso dos gases) a conversão do poder calorífico superior em poder calorífico inferior, se for caso disso;
 
-69) «Consumidor final»: qualquer pessoa singular ou coletiva que seja o utilizador final do combustível, na aceção do artigo 3.º, alínea a-F), da Diretiva 2003/87/CE, cujo consumo anual de combustível não exceda uma tonelada de CO2;
+69) «Consumidor final»: para efeitos da aplicação da definição de entidade regulamentada, na aceção do artigo 3.º, alínea a-E), da Diretiva 2003/87/CE, no presente regulamento, qualquer pessoa singular ou coletiva que seja o consumidor do combustível e cujo consumo anual de combustível não exceda uma tonelada de CO2;
 
-70) «Introduzido no consumo»: o momento em que o imposto especial de consumo sobre um combustível, na aceção do artigo 3.º, alínea a-F), da Diretiva 2003/87/CE, se torna exigível de acordo com o artigo 6.º, n.^os^ 2 e 3, da Diretiva (UE) 2020/262 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0003)) ou, se for caso disso, de acordo com o artigo 21.º, n.º 5, da Diretiva 2003/96/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/40228d64-ab00-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0004)), salvo se o Estado-Membro tiver feito uso da flexibilidade prevista no artigo 3.º, alínea a-E), subalínea iv), da Diretiva 2003/87/CE, caso em que se entende como o momento que o Estado-Membro designa como sendo constitutivo de obrigações decorrentes do capítulo IV-A da mesma diretiva.
+70) «Introduzido no consumo»: o momento em que o imposto especial de consumo sobre um combustível, na aceção do artigo 3.º, alínea a-F), da Diretiva 2003/87/CE, se torna exigível de acordo com o artigo 6.º, n.^os^ 2 e 3, da Diretiva (UE) 2020/262 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#E0003)) ou, se for caso disso, de acordo com o artigo 21.º, n.º 5, da Diretiva 2003/96/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#E0004)), salvo se o Estado-Membro tiver feito uso da flexibilidade prevista no artigo 3.º, alínea a-E), subalínea iv), da Diretiva 2003/87/CE, caso em que se entende como o momento que o Estado-Membro designa como sendo constitutivo de obrigações decorrentes do capítulo IV-A da mesma diretiva;
+
+71) «Efeitos da aviação não ligados ao CO2»: os efeitos da aviação não ligados ao CO2 na aceção do artigo 3.º, alínea v), da Diretiva 2003/87/CE;
+
+72) «CO2(e) por voo»: os efeitos da aviação não ligados ao CO2 que aquecem a atmosfera, expressos em quantidade equivalente de emissões de CO2 do voo em causa;
+
+73) «Forçamento radiativo»: uma alteração imposta ao equilíbrio energético planetário, medida em watts por metro quadrado (W/m^2^);
+
+74) «Eficácia»: a alteração da temperatura média mundial por unidade de forçamento radiativo exercido pelo agente climático, em relação à resposta gerada por um forçamento de CO2 normalizado partindo do mesmo estado climático inicial;
+
+75) «Modelo de cálculo do CO2(e)»: um modelo utilizado para calcular o impacto climático total dos efeitos da aviação não ligados ao CO2, em conformidade com o ponto 4 do anexo III-A do presente regulamento;
+
+76) «Método baseado nas condições meteorológicas»: o método C, previsto no ponto 4 do anexo III-A do presente regulamento, que utiliza principalmente dados meteorológicos alargados, bem como a informação de voo, a trajetória, as características da aeronave e as propriedades do combustível;
+
+77) «Método simplificado baseado na localização»: o método D, previsto no ponto 4 do anexo III-A do presente regulamento, que utiliza principalmente dados relacionados com a localização da aeronave em voo, tais como a informação de voo e a trajetória, mas também dados meteorológicos básicos e as características da aeronave;
+
+78) «Sistema de acompanhamento dos efeitos da aviação não ligados ao CO2» (NEATS): uma ferramenta informática fornecida pela Comissão aos operadores de aeronave, aos verificadores acreditados e às autoridades competentes com o objetivo de facilitar e, tanto quanto possível, automatizar a monitorização, a comunicação e a verificação dos efeitos da aviação não ligados ao CO2, em conformidade com o artigo 14.º, n.º 5, da Diretiva 2003/87/CE;
+
+79) «Características da aeronave»: a categoria de informações que agrupa, no mínimo e para cada voo, o tipo de aeronave, o(s) identificador(es) do(s) motor(es) e a massa da aeronave;
+
+80) «Avião»: uma aeronave a motor mais pesada do que o ar, cuja sustentação em voo se deve principalmente a reações aerodinâmicas exercidas sobre superfícies que permanecem fixas em determinadas condições de voo.
