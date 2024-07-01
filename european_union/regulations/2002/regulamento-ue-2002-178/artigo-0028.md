@@ -30,7 +30,9 @@ h) Painel da saúde e bem-estar animal;
 
 i) Painel da fitossanidade;
 
-j) Painel dos materiais em contacto com géneros alimentícios e das enzimas e dos auxiliares tecnológicos.
+j) Painel das enzimas alimentares;
+
+k) Painel dos materiais em contacto com géneros alimentícios.
 
 A Comissão fica habilitada a adotar atos delegados nos termos do artigo 57.º-A no que diz respeito a alterar o disposto no primeiro parágrafo no que respeita ao número e as designações dos painéis científicos, em função da evolução científica e técnica, a pedido da Autoridade.
 

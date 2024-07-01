@@ -1,8 +1,8 @@
 ###### Artigo 41.º — Acesso aos documentos
 
-1. Não obstante as regras de confidencialidade estabelecidas nos artigos 39.º a 39.º-D, do presente regulamento, o Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/2b57d654-f17f-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0010)) é aplicável aos documentos detidos pela Autoridade.
+1. Não obstante as regras de confidencialidade estabelecidas nos artigos 39.º a 39.º-D, do presente regulamento, o Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0010)) é aplicável aos documentos detidos pela Autoridade.
 
-No que se refere a informações ambientais, aplica-se também o Regulamento (CE) n.º 1367/2006 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/2b57d654-f17f-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0011)). Não obstante as regras de confidencialidade estabelecidas nos artigos 39.º a 39.º-D, do presente regulamento, a Diretiva 2003/4/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/2b57d654-f17f-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0012)) é aplicável às informações ambientais detidas pelos Estados-Membros.
+No que se refere a informações ambientais, aplica-se também o Regulamento (CE) n.º 1367/2006 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0011)). Não obstante as regras de confidencialidade estabelecidas nos artigos 39.º a 39.º-D, do presente regulamento, a Diretiva 2003/4/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0012)) é aplicável às informações ambientais detidas pelos Estados-Membros.
 
 2. O Conselho de Administração deve aprovar as regras de execução do Regulamento (CE) n.º 1049/2001 e dos artigos 6.º e 7.º do Regulamento (CE) n.º 1367/2006 até 27 de março de 2020, assegurando o maior acesso possível aos documentos na sua posse.
 
