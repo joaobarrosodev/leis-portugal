@@ -16,4 +16,10 @@ d) (euro) 300,00 (trezentos euros), no caso de pessoas singulares que comprovem 
 
 4 - Os incentivos a que se referem os números anteriores apenas são aplicáveis a veículos automóveis ligeiros cujo preço de venda ao público, com IVA incluído, seja igual ou inferior a (euro) 62 500,00 (sessenta e dois mil e quinhentos euros).
 
+5 - O limite referido no número anterior pode ser ultrapassado, em casos devidamente justificados, relacionados com a atividade da entidade candidata ao incentivo, mediante despacho do membro do Governo Regional com competência em matéria de energia.
+
+> Nota: [Artigo 3.º, Decreto Regulamentar Regional n.º 7/2024/A - Diário da República n.º 125/2024, Série I de 2024-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2024-870449286) As alterações introduzidas ao presente artigo, aplicam-se aos processos de candidatura que se encontrem a decorrer à data de 2 de de julho de 2024.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 7/2024/A - Diário da República n.º 125/2024, Série I de 2024-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2024-870449286), em vigor a partir de 2024-07-02
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 35/2023/A - Diário da República n.º 229/2023, Série I de 2023-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/35-2023-224797146), em vigor a partir de 2023-11-28
