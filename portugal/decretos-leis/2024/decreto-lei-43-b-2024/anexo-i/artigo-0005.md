@@ -1,0 +1,29 @@
+###### Artigo 5.º — Secretário-Geral
+
+1 - A Secretaria-Geral é dirigida por um secretário-geral, coadjuvado por seis secretários-gerais adjuntos, cargos de direção superior de 1.º e 2.º graus, respetivamente.
+
+2 - O secretário-geral é nomeado e exonerado livremente pelo Primeiro-Ministro.
+
+3 - Sem prejuízo das competências que lhe são conferidas por lei ou que nele sejam delegadas ou subdelegadas, para prossecução das atribuições a que se refere o artigo 3.º compete ao secretário-geral do Governo:
+
+a) Representar a Secretaria-Geral, de acordo com as orientações do Primeiro-Ministro ou do membro do Governo com delegação de competências;
+
+b) Exercer as funções de oficial público nos atos e contratos em que participem como outorgantes o Primeiro-Ministro ou outros membros do Governo;
+
+c) Coordenar a atividade dos serviços da Secretaria-Geral, promovendo a elaboração de instruções e acompanhando os procedimentos adequados ao seu normal funcionamento;
+
+d) Apoiar os membros do Governo no relacionamento institucional com outras entidades congéneres, nacionais ou estrangeiras;
+
+e) Assegurar a publicação dos atos normativos do Governo, garantindo o registo, a preparação, o envio, o controlo e o acompanhamento da sua publicação no Diário da República, de acordo com as orientações do membro do Governo responsável pelo procedimento legislativo;
+
+f) Promover, nos termos da lei e de acordo com as orientações do membro do Governo responsável pelo procedimento legislativo, as retificações para correção de erros materiais provenientes de divergências entre o texto original e o texto publicado no Diário da República;
+
+g) Assegurar o arquivo dos originais de atos legislativos e regulamentares do Governo que sejam enviados para publicação no Diário da República.
+
+4 - Os secretários-gerais adjuntos exercem as competências que lhes sejam delegadas ou subdelegadas pelo secretário-geral do Governo, sujeito à aprovação do Primeiro-Ministro ou do membro do Governo competente, nos termos do n.º 2 do artigo 1.º
+
+5 - O secretário-geral do Governo designa quem o substitui nas suas ausências, faltas e impedimentos.
+
+6 - Sem prejuízo do disposto no n.º 2, podem ser delegadas a um dos secretários-gerais adjuntos as competências relativas à organização, funcionamento e gestão das unidades orgânicas afetas à prossecução das atribuições previstas nas alíneas p) e q) do artigo 3.º
+
+> Nota: [Artigo 9.º, Decreto-Lei n.º 130/2025 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2025-992627242) O disposto no n.º 9 do presente artigo, com a redação dada pelo presente decreto-lei, produz efeitos a partir de 1 de janeiro de 2025, considerando-se ratificados os atos entretanto praticados.
