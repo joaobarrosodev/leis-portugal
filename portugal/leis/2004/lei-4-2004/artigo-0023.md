@@ -1,6 +1,6 @@
 ###### Artigo 23.º — Cargos dirigentes
 
-1 - Os dirigentes máximos dos serviços centrais executivos e de controlo e fiscalização ocupam cargos de direcção superior de grau 1 e são coadjuvados por dirigentes em cargos de direcção superior de grau 2, independentemente, em qualquer dos casos, da sua designação.
+1 - Os dirigentes máximos dos serviços centrais executivos, de controlo e fiscalização e de coordenação ocupam cargos de direção superior de primeiro grau e são coadjuvados por dirigentes em cargos de direção superior de segundo grau, independentemente, em qualquer dos casos, da sua designação.
 
 2 - A qualificação do cargo de direcção dos dirigentes máximos dos serviços desconcentrados é definida no diploma que cria o serviço em função do nível de competências e responsabilidades que lhes sejam cometidas.
 
@@ -9,3 +9,5 @@
 4 - As direcções de serviços podem ser colocadas na dependência directa do director-geral ou equiparado, ou dos subdirectores-gerais ou equiparados, neste caso em termos a fixar por despacho do dirigente máximo.
 
 5 - Podem existir divisões dependentes directamente do director-geral ou de um dos subdirectores-gerais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 43-A/2024 - Diário da República n.º 126/2024, Suplemento, Série I de 2024-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-a-2024-870757937), em vigor a partir de 2024-07-03

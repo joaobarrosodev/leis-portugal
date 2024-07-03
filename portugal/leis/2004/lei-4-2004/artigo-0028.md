@@ -2,7 +2,7 @@
 
 1 - A prossecução de missões temporárias que não possam, fundamentadamente, ser desenvolvidas pelos serviços existentes pode ser cometida a estruturas de missão, criadas por resolução do Conselho de Ministros.
 
-2 - As estruturas de missão têm uma duração temporal limitada e objectivos contratualizados e dependem do apoio logístico da secretaria-geral ou de outro serviço executivo.
+2 - As estruturas de missão têm uma duração temporal limitada e objetivos contratualizados e dependem do apoio administrativo e logístico do serviço designado para o efeito na resolução do Conselho de Ministros que proceda à respetiva criação.
 
 3 - A resolução do Conselho de Ministros deve estabelecer obrigatoriamente:
 
@@ -31,6 +31,8 @@ f) Os encargos orçamentais e respectivo cabimento orçamental.
 9 - É aplicável às comissões e aos grupos de trabalho e de projecto, com as necessárias adaptações, o disposto nos n.os 2 a 7.
 
 10 - Os responsáveis das estruturas de missão, das comissões e dos grupos de trabalho ou de projecto são livremente designados e exonerados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 43-A/2024 - Diário da República n.º 126/2024, Suplemento, Série I de 2024-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-a-2024-870757937), em vigor a partir de 2024-07-03
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 64/2011 - Diário da República n.º 244/2011, Série I de 2011-12-22](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), em vigor a partir de 2011-12-23
 

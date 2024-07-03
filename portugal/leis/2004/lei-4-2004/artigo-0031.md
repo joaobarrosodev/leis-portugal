@@ -19,3 +19,5 @@ g) Assegurar o normal funcionamento do ministério nas áreas que não sejam da 
 2 - Para efeitos do disposto nas alíneas b), c) e d) do número anterior, as secretarias-gerais são entidades com uma relação preferencial com o ministério responsável pela Administração Pública, através do respectivo serviço competente.
 
 3 - As leis orgânicas das secretarias-gerais que não contemplem as funções constantes dos números anteriores, desde que aquelas não estejam legalmente cometidas a outros serviços do respectivo ministério, deverão ser revistas no prazo máximo de um ano contado da entrada em vigor do presente diploma.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 43-A/2024 - Diário da República n.º 126/2024, Suplemento, Série I de 2024-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-a-2024-870757937), em vigor a partir de 2024-07-03
