@@ -16,4 +16,6 @@ b) Notificação do dever de dar uso à fração autónoma e, querendo, apresent
 
 6 - O disposto no presente artigo não se aplica às Regiões Autónomas.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 43/2024 - Diário da República n.º 126/2024, Série I de 2024-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2024-870515825), em vigor a partir de 2024-07-03.
+
 > Aditado pelo/a Artigo 24.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07.
