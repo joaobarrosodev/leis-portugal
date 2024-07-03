@@ -38,4 +38,6 @@ q) Exercer as demais atribuições que lhe sejam cometidas por lei.
 
 3 - No âmbito do procedimento legislativo, as atribuições referidas na alínea i) do número anterior são exercidas com autonomia em relação a todas as demais atribuições, ficando subordinadas aos princípios da neutralidade e do respeito pela separação de poderes, devendo os seus procedimentos adequar-se às determinações que, em conformidade com a lei, sejam definidas por conselho de acompanhamento interinstitucional, composto por um representante de cada um dos órgãos de soberania aderentes a convenção de certificação electrónica.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 43-B/2024 - Diário da República n.º 126/2024, Suplemento, Série I de 2024-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-b-2024-870757938), em vigor a partir de 2024-07-03, produz efeitos a partir de 2024-11-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01

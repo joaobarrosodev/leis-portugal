@@ -17,3 +17,5 @@ e) As doações, heranças ou legados de que for beneficiário;
 f) Quaisquer receitas que por lei, contrato ou outro título lhe sejam atribuídas.
 
 3 - As quantias cobradas pelo CEGER são fixadas e periodicamente actualizadas por despacho dos membros do Governo responsáveis pelo CEGER e pela área das finanças, tendo em atenção os meios humanos e materiais mobilizados em cada caso, podendo ainda ser tidos em conta os custos indirectos de funcionamento.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 43-B/2024 - Diário da República n.º 126/2024, Suplemento, Série I de 2024-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-b-2024-870757938), em vigor a partir de 2024-07-03, produz efeitos a partir de 2024-11-01
