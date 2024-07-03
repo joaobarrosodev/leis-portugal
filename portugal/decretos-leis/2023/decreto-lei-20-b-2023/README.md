@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-10-07 | Lei n.º 56/2023 |
 | 2023-10-12 | Decreto-Lei n.º 91/2023 |
 | 2023-11-10 | Decreto-Lei n.º 103-B/2023 |
+| 2024-07-03 | Decreto-Lei n.º 43/2024 |
