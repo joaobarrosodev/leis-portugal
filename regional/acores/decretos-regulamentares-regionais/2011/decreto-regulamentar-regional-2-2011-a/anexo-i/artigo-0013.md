@@ -20,7 +20,7 @@ h) Assegurar a articulação entre os diversos serviços da USIGraciosa;
 
 i) Planear e coordenar as actividades de prestação de cuidados de saúde;
 
-j) Celebrar contratos-programa com a SAUDAÇOR, S. A., protocolos de colaboração ou de apoio e contratos de prestação de serviços com outras instituições, públicas e privadas, no âmbito das suas actividades e visando atingir os seus objectivos;
+j) Celebrar contratos-programa com a direção regional competente em matéria da saúde, protocolos de colaboração ou de apoio e contratos de prestação de serviços com outras instituições, públicas e privadas, no âmbito das suas atividades e visando atingir os seus objetivos;
 
 k) Promover a formação do pessoal;
 
@@ -41,3 +41,5 @@ d) Promover a organização da contabilidade e o cadastro dos bens;
 e) Contratar a prestação de serviços com terceiros.
 
 3 - O conselho de administração pode delegar nos vogais, na direcção clínica e na de enfermagem as competências para orientar e coordenar projectos, programas e sectores de actividade específicos, tendo em conta as respectivas áreas de recrutamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 10/2024/A - Diário da República n.º 129/2024, Série I de 2024-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2024-871074379), em vigor a partir de 2024-07-06

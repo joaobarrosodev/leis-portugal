@@ -6,6 +6,8 @@
 
 [Artigo 2.º](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — Orgânica da Unidade de Saúde da Ilha Graciosa
 
 ### Capítulo I — Natureza e atribuições

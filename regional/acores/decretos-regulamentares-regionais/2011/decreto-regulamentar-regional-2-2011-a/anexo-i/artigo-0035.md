@@ -2,7 +2,7 @@
 
 1 - A USIGraciosa utiliza os seguintes instrumentos de gestão económica e financeira:
 
-a) Os documentos de prestação de contas previstos no Plano Oficial de Contas dos Serviços de Saúde, aprovado pela Portaria n.º 898/2000, de 28 de Setembro;
+a) Os documentos de prestação de contas legalmente previstos;
 
 b) Plano anual de actividades;
 
@@ -21,3 +21,5 @@ c) Programa de formação do pessoal;
 d) Programas específicos de promoção da saúde;
 
 e) Sistemas de qualidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 10/2024/A - Diário da República n.º 129/2024, Série I de 2024-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2024-871074379), em vigor a partir de 2024-07-06
