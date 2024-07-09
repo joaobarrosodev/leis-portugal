@@ -50,4 +50,6 @@ Se um dos Estados-Membros em causa discordar da conclusão com base no segundo p
 
 13. A Comissão presta apoio administrativo ao Estado-Membro coordenador no âmbito do cumprimento das suas tarefas ao abrigo do presente capítulo.
 
-14. O procedimento estabelecido no presente artigo é aplicado, até 25 de maio de 2029, exclusivamente pelos Estados-Membros em que deva ser realizado o estudo de desempenho e que tenham concordado em o aplicar. A partir de 26 de maio de 2029, todos os Estados-Membros devem aplicar aquele procedimento.
+14. Todos os Estados-Membros devem aplicar o procedimento previsto no presente artigo a partir da data correspondente a cinco anos a contar da data de publicação do aviso a que se refere o artigo 34.º, n.º 3, do Regulamento (UE) 2017/745, informando que o sistema eletrónico referido no artigo 30.º, n.º 2, alínea e), do presente regulamento está operacional e cumpre as especificações funcionais elaboradas nos termos do artigo 34.º, n.º 1, do Regulamento (UE) 2017/745.
+
+Antes da data fixada no primeiro parágrafo do presente número e no mínimo seis meses a contar da data de publicação do aviso a que se refere o esse parágrafo, o procedimento previsto no presente artigo é aplicado apenas pelos Estados-Membros em que é realizado o estudo de desempenho e que tenham concordado em aplicá-lo.
