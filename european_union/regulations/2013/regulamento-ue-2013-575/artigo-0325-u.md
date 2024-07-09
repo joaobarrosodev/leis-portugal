@@ -39,3 +39,11 @@ Quando elaborar esses projetos de normas técnicas de regulamentação, a EBA ex
 A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 28 de junho de 2021.
 
 É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+
+6. A EBA elabora projetos de normas técnicas de regulamentação para especificar os critérios que as instituições devem utilizar para identificar as posições elegíveis para a derrogação a que se refere o n.º 4-A. Esses critérios devem incluir, pelo menos, a natureza dos instrumentos a que se refere esse número, os lucros e perdas líquidos das posições combinadas, as sensibilidades das posições combinadas e os riscos que continuam a não estar cobertos nas posições combinadas, tendo em conta, em particular, a possibilidade de a posição inicial poder ser coberta por um montante parcial.
+
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 30 de junho de 2024.
+
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+
+7. Até 31 de dezembro de 2029, a EBA apresenta à Comissão um relatório sobre o impacto da aplicação do tratamento a que se refere o n.º 4-A. Com base nas conclusões desse relatório, a Comissão apresenta, se for caso disso, ao Parlamento Europeu e ao Conselho uma proposta legislativa com vista a prorrogar o tratamento referido no mesmo número.

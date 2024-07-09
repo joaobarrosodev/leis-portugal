@@ -1,6 +1,8 @@
 ###### Artigo 173.º — Integridade do processo de afetação
 
-1. Para as posições em risco sobre empresas, instituições e administrações centrais e bancos centrais, e para as posições em risco sobre ações quando uma instituição utilizar o método PD/LGD estabelecido no artigo 155.º, n.º 3, o processo de afetação deve cumprir os seguintes requisitos de integridade:
+1.
+
+Para as posições em risco sobre empresas, instituições e administrações centrais e bancos centrais, e para as posições em risco sobre ações quando uma instituição utilizar o método PD/LGD estabelecido no artigo 155.º, n.º 3, o processo de afetação deve cumprir os seguintes requisitos de integridade:
 
 a) A afetação das posições e a revisão periódica da mesma são efetuados ou aprovados por uma unidade de estrutura independente que não beneficie diretamente das decisões de concessão de crédito;
 
@@ -10,8 +12,8 @@ c) A instituição deve dispor de um processo eficaz para obter e atualizar as i
 
 2. Para as posições em risco sobre a carteira de retalho, a instituição atualiza pelo menos anualmente a classificação dos seus devedores e facilidades de crédito e ajusta a afetação quando o resultado dessa reanálise não justificar a prossecução da afetação corrente, ou revê as características das perdas e a sinistralidade de cada conjunto de posições em risco, consoante o caso. A instituição reanalisa também, pelo menos anualmente uma amostra representativa a fim de aferir a situação das diferentes posições em risco no âmbito de cada conjunto como meio de assegurar que as mesmas continuam a estar corretamente classificadas, e ajusta a afetação quando o resultado dessa reanálise não justificar a prossecução da afetação corrente.
 
-3. A EBA elabora projetos de normas técnicas de regulamentação para as metodologias das autoridades competentes destinadas a avaliar a integridade do processo de afetação e a avaliação periódica e independente dos riscos.
+3. A EBA elabora projetos de normas técnicas de regulamentação que definam as metodologias das autoridades competentes destinadas a avaliar a integridade do processo de afetação e a avaliação periódica e independente dos riscos.
 
-A EBA apresenta à Comissão esses projetos de normas técnicas de regulamentação até 31 de dezembro de 2014.
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de julho de 2026.
 
-É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

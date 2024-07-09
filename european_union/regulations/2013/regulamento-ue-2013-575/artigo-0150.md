@@ -30,6 +30,24 @@ j) Garantias estatais ou contragarantias do Estado a que se refere o artigo 215.
 
 As autoridades competentes autorizam a aplicação do Método Padrão às posições em risco sobre ações a que se referem as alíneas g) e h), do primeiro parágrafo, para as quais esse tratamento tenha sido autorizado noutros Estados-Membros. A EBA publica no seu sítio web e atualiza regularmente uma lista das posições em risco a que se referem essas alíneas, a serem determinadas pelo Método Padrão.
 
+1-A.
+
+Para além das posições em risco a que se refere o n.º 1, segundo parágrafo, uma instituição pode, mediante autorização prévia da autoridade competente, aplicar o Método Padrão para as seguintes posições em risco, caso o Método IRB seja aplicado para outros tipos de posições em risco da mesma classe de risco:
+
+a) Posições em risco sobre as administrações centrais e os bancos centrais dos Estados-Membros e respetivas administrações regionais, autoridades locais, e entidades do setor público, desde que:
+
+i) não exista qualquer diferença, em termos de risco, entre as posições em risco sobre essas administrações centrais e bancos centrais e as outras posições em risco acima referidas devido a disposições públicas específicas, e
+
+ii) seja aplicado um ponderador de risco de 0 % às posições em risco sobre as administrações centrais e os bancos centrais, ao abrigo do artigo 114.º, n.º 2 ou n.º 4;
+
+b) Posições em risco de uma instituição sobre uma contraparte que seja a sua empresa-mãe, uma sua filial ou uma filial da sua empresa-mãe, desde que a contraparte seja uma instituição ou uma companhia financeira, uma companhia financeira mista, uma instituição financeira, uma sociedade de gestão de ativos ou uma empresa de serviços auxiliares sujeita a requisitos prudenciais adequados, ou uma empresa com a qual exista uma relação na aceção do artigo 22.º, n.º 7, da Diretiva 2013/34/UE;
+
+c) Posições em risco entre instituições que satisfaçam os requisitos estabelecidos no artigo 113.º, n.º 7.
+
+Uma instituição autorizada a utilizar o Método IRB para calcular os montantes das posições ponderadas pelo risco unicamente para alguns tipos de posições em risco dentro de uma classe de risco aplica o Método Padrão aos restantes tipos de posições em risco dessa classe.
+
+Para além das posições em risco a que se referem o n.º 1, segundo parágrafo, do presente artigo e no presente número, as instituições podem aplicar o Método Padrão para as posições em risco sobre igrejas e comunidades religiosas que cumpram os requisitos estabelecidos no artigo 115.º, n.º 3.
+
 2. Para efeitos do n.º 1, a classe de risco sobre ações de uma instituição é considerada significativa se o seu valor agregado, [**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) excluindo as posições em risco sobre ações incorridas ao abrigo dos programas legislativos a que se refere o n.º 1, alínea h),**◄** exceder em média, durante o ano anterior, 10 % dos fundos próprios da instituição. Quando essas posições em risco sobre ações forem inferiores a 10 participações individuais, o limiar é de 5 % dos fundos próprios da instituição.
 
 3. A EBA elabora projetos de normas técnicas de regulamentação para determinar as condições de aplicação do n.º 1, alíneas a), b) e c).

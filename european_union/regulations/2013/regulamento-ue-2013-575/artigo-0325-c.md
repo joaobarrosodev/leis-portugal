@@ -11,3 +11,9 @@ a) O requisito de fundos próprios de acordo com o método baseado nas sensibili
 b) O requisito de fundos próprios para risco de incumprimento definido na secção 5, que é exclusivamente aplicável às posições da carteira de negociação a que se refere essa secção;
 
 c) O requisito de fundos próprios para riscos residuais definido na secção 4, que é exclusivamente aplicável às posições da carteira de negociação a que se refere essa secção.
+
+8. A EBA elabora projetos de normas técnicas de regulamentação para especificar a metodologia de avaliação segundo a qual as autoridades competentes devem realizar a verificação a que se refere o n.º 7;
+
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de julho de 2028.
+
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

@@ -81,6 +81,6 @@ a) De acordo com a evolução regulamentar a nível internacional, a fórmula qu
 
 b) O método para determinar se uma operação constitui uma posição longa ou curta no fator de risco primário ou no fator de risco mais significativo nessa determinada categoria de risco relativamente às operações referidas no artigo 277.º, n.º 3.
 
-A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 28 de dezembro de 2019.
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de julho de 2025.
 
 É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

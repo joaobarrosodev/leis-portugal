@@ -22,3 +22,11 @@ Se uma instituição estiver a funcionar há menos de três anos, pode recorrer 
 | Pagamento e liquidação | Operações de pagamento Emissão e gestão de meios de pagamento | 18 % |
 | Serviços de agência | Guarda e administração de instrumentos financeiros por conta de clientes, nomeadamente a custódia e serviços conexos, tais como a gestão de tesouraria/de cauções | 15 % |
 | Gestão de ativos | Gestão de carteiras Gestão de OICVM Outras formas de gestão de ativos | 12 % |
+
+9. Para efeitos do n.º 7, a EBA elabora projetos de normas técnicas de regulamentação que estabeleçam uma taxonomia de risco para o risco operacional que cumpra as normas internacionais e uma metodologia para classificar, com base nessa taxonomia do risco operacional, os eventos de perda incluídos no conjunto de dados relativos a perdas.
+
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de janeiro de 2026.
+
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+
+10. Para efeitos do n.º 8, a EBA emite orientações, nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010, que expliquem os elementos técnicos necessários para assegurar a solidez, robustez e desempenho dos mecanismos de governação destinados a manter o conjunto de dados relativos a perdas, com especial destaque para os sistemas e infraestruturas informáticos.

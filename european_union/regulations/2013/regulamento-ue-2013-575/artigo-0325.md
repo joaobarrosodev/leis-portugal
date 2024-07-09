@@ -54,8 +54,8 @@ b) Um crédito sobre uma entidade com objeto específico, garantido, direta ou i
 
 8. As instituições podem incluir na ACTP posições que não sejam titularizações nem derivados de crédito do tipo «n-ésimo incumprimento» (n^th^-to-default), mas que sirvam de cobertura a outras posições dessa carteira, desde que exista um mercado de elevada liquidez, consoante descrito no segundo parágrafo do n.º 6, para o instrumento ou respetivos instrumentos subjacentes.
 
-9. A EBA elabora projetos de normas técnicas de regulamentação para especificar o modo como as instituições devem calcular os requisitos de fundos próprios para risco de mercado para posições extra carteira de negociação que estão sujeitas a risco cambial ou a risco de mercadorias de acordo com os métodos estabelecidos no n.º 3, alíneas a) e b).
+9. A EBA elabora projetos de normas técnicas de regulamentação para especificar o modo como as instituições devem calcular os requisitos de fundos próprios para risco de mercado para posições extra carteira de negociação sujeitas a risco cambial ou a risco de mercadorias de acordo com os métodos estabelecidos no n.º 1, alíneas a) e b), do presente artigo, tendo em conta os requisitos estabelecidos no artigo 104.º-B, n.^os^ 5 e 6, se aplicável.
 
-A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 28 de setembro de 2020.
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de julho de 2025.
 
-É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

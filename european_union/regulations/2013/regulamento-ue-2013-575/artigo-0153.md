@@ -64,8 +64,8 @@ Ao aplicarem ponderadores de risco a posições em risco sobre empréstimos espe
 
 8. Quando uma instituição assegurar proteção de crédito relativamente a uma série de posições em risco, desde que o n-^ésimo^ incumprimento nessas posições em risco acione o pagamento e que esse evento de crédito conduza à rescisão do contrato, os ponderadores de risco das posições em risco incluídas no cabaz devem ser agregados, excluindo as posições em risco n-1 em que a soma do montante das perdas esperadas multiplicadas por 12,5 e do montante das posições ponderadas pelo risco não exceda o montante nominal da proteção assegurada pelo derivado de crédito multiplicado por 12,5. As posições em risco n-1 a excluir desta agregação são determinadas com base no facto de incluírem as posições em risco que conduzam, individualmente, a um montante ponderado pelo risco inferior ao de qualquer uma das posições em risco incluídas na agregação. Um ponderador de risco de 1 250 % deve ser aplicado às posições de um cabaz relativamente ao qual a instituição não possa determinar o ponderador de risco nos termos do Método IRB.
 
-9. A EBA elabora projetos de normas técnicas de regulamentação para especificar o modo como as instituições têm em conta os fatores referidos no n.º 5, segundo parágrafo, ao atribuir ponderadores de risco às posições em risco correspondentes a empréstimos especializados.
+9. A EBA elabora projetos de normas técnicas de regulamentação para especificar o modo como as instituições devem ter em conta os fatores referidos no n.º 5, segundo parágrafo, ao aplicarem ponderadores de risco às posições em risco sobre empréstimos especializados.
 
-A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 31 de dezembro de 2014.
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de julho de 2026.
 
-É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

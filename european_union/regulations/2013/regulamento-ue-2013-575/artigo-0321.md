@@ -1,5 +1,7 @@
 ###### Artigo 321.º — Critérios qualitativos
 
+1.
+
 Os critérios qualitativos a que se refere o artigo 312.º, n.º 2, são os seguintes:
 
 a) O sistema interno de medição do risco operacional da instituição está devidamente integrado nos seus processos correntes de gestão do risco;
@@ -15,3 +17,9 @@ e) Os processos de gestão e os sistemas de medição do risco operacional são 
 f) Os processos de validação interna da instituição operam de uma forma sólida e eficaz;
 
 g) Os fluxos de dados e os processos associados ao sistema de medição do risco são transparentes e estão disponíveis.
+
+2. A EBA elabora projetos de normas técnicas de regulamentação para especificar a forma como as instituições devem determinar os ajustamentos do seu conjunto de dados relativos a perdas na sequência da inclusão das perdas decorrentes de entidades ou atividades resultantes de fusão ou aquisição a que se refere o n.º 1.
+
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de janeiro de 2027.
+
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

@@ -1,6 +1,6 @@
 ###### Artigo 434.º-B — Acessibilidade da informação no ponto de acesso único europeu
 
-1. A partir de 10 de janeiro de 2030, sempre que tornem públicas quaisquer informações referidas na parte VIII do presente regulamento, as instituições devem transmitir simultaneamente essas informações ao organismo de recolha competente a que se refere o n.º 3 do presente artigo, para efeitos de tornar essas informações acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/80a23b0c-e1e5-11ee-8b2b-01aa75ed71a1.0020.02/DOC_1#E0026)).
+1. A partir de 10 de janeiro de 2030, sempre que tornem públicas quaisquer informações referidas na parte VIII do presente regulamento, as instituições devem transmitir simultaneamente essas informações ao organismo de recolha competente a que se refere o n.º 3 do presente artigo, para efeitos de tornar essas informações acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^32^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0033)).
 
 As referidas informações devem cumprir os seguintes requisitos:
 

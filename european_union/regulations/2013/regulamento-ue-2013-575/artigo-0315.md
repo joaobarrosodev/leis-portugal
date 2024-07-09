@@ -6,6 +6,18 @@ As instituições calculam a média trienal do indicador relevante com base nas 
 
 2. Se uma instituição estiver a funcionar há menos de três anos, pode recorrer a projeções para calcular o indicador relevante, desde que comece a utilizar os dados históricos logo que estejam disponíveis.
 
-3. Sempre que uma instituição possa provar à respetiva autoridade competente que, devido à fusão, aquisição ou alienação de entidades ou atividades, a utilização da média de três anos para o cálculo do indicador relevante conduziria a uma estimação distorcida dos requisitos de fundos próprios relativamente ao risco operacional, a autoridade competente pode autorizar a instituição a alterar o cálculo para ter em conta tais eventos e informa devidamente a EBA desse facto. Em tais circunstâncias, a autoridade competente pode também, por sua própria iniciativa, exigir à instituição que altere o cálculo.
+3.
+
+A EBA elabora projetos de normas técnicas de regulamentação para especificar o seguinte:
+
+a) A forma como as instituições devem determinar os ajustamentos do indicador de atividade a que se referem os n.^os^ 1 e 2;
+
+b) As condições em que as autoridades competentes podem conceder a autorização a que se refere o n.º 2;
+
+c) O calendário para os ajustamentos a que se refere o n.º 2.
+
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de janeiro de 2026.
+
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
 
 4. Sempre que, para uma dada observação, o indicador relevante seja negativo ou igual a zero, as instituições não têm em conta esse valor no cálculo da média trienal. As instituições calculam a média trienal como a soma dos valores positivos dividida pelo número de valores positivos.

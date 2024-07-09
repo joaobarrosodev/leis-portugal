@@ -45,3 +45,23 @@ a) Os fatores que poderão «afetar negativamente a estabilidade financeira atua
 b) Os parâmetros de referência indicativos a ter em conta pela autoridade designada nos termos do n.º 1-A ao determinar ponderadores de risco mais elevados.
 
 6. As instituições de um Estado-Membro aplicam os ponderadores de risco e os critérios que tenham sido determinados pelas autoridades de outro Estado-Membro nos termos do n.º 2 a todas as suas correspondentes posições em risco garantidas por hipotecas sobre bens imóveis destinados a habitação ou sobre bens imóveis com fins comerciais situados numa ou em várias partes desse Estado-Membro.
+
+11. A EBA, em estreita cooperação com o ESRB, elabora projetos de normas técnicas de regulamentação para especificar os tipos de fatores a ter em conta para avaliar a adequação dos ponderadores de risco a que se refere o n.º 9.
+
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de janeiro de 2026.
+
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+
+12.
+
+O ESRB pode, através de recomendações nos termos do artigo 16.º do Regulamento (UE) n.º 1092/2010 e em estreita cooperação com a EBA, dar orientações às autoridades designadas nos termos do n.º 8 do presente artigo a respeito de ambos os seguintes elementos:
+
+a) Os fatores que poderão «afetar negativamente a estabilidade financeira atual ou futura» a que se refere o n.º 9, segundo parágrafo;
+
+b) Os parâmetros de referência indicativos a ter em conta pela autoridade designada nos termos do n.º 8 ao determinar ponderadores de risco mais elevados.
+
+14. A EBA elabora projetos de normas técnicas de regulamentação para especificar em que consiste um mecanismo jurídico equivalente em vigor para garantir que o bem imóvel em construção seja concluído num prazo razoável, em conformidade com o artigo 3.º, n.º 3, alínea a), subalínea iii), ponto 2.
+
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de julho de 2025.
+
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

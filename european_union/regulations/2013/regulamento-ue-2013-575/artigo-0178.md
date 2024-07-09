@@ -51,3 +51,7 @@ A EBA apresenta esses projetos de normas técnicas de regulamentação à Comiss
 É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
 
 7. A EBA emite orientações sobre a aplicação do presente artigo. Essas orientações devem ser adotadas nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010.
+
+Até 10 de julho de 2025, a EBA emite orientações, nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010, para atualizar as orientações referidas no primeiro parágrafo do presente número. Em particular, essa atualização deve ter devidamente em conta a necessidade de incentivar as instituições a procederem a uma reestruturação proativa, preventiva e significativa da dívida, a fim de apoiar os devedores.
+
+Ao elaborar essas orientações, a EBA deve ter devidamente em conta a necessidade de conceder flexibilidade suficiente às instituições ao especificar o que se entende por «obrigação financeira menor» para efeitos do n.º 3, alínea d).

@@ -19,3 +19,17 @@ Quando uma instituição utiliza o Método Integral sobre Cauções Financeiras 
 2. O valor da posição em risco de um instrumento derivado constante do Anexo II é determinado nos termos do Capítulo 6, considerando os efeitos dos contratos de novação e outros acordos de compensação para efeitos desses métodos, nos termos do Capítulo 6. O valor da posição em risco de operações de recompra, de operações de contração ou concessão de empréstimo de valores mobiliários ou mercadorias, de operações de liquidação longa e de operações de empréstimo com imposição de margens pode ser determinado nos termos do Capítulo 6 ou do Capítulo 4.
 
 3. Sempre que uma posição em risco esteja sujeita a proteção real de crédito, o valor da posição em risco aplicável a esse elemento pode ser alterado nos termos do Capítulo 4.
+
+8.
+
+A EBA elabora projetos de normas técnicas de regulamentação para especificar:
+
+a) Os critérios que as instituições devem utilizar para afetar elementos extrapatrimoniais, com exceção dos elementos já incluídos no anexo I, aos escalões 1 a 5 a que se refere o anexo I;
+
+b) Os fatores que poderão limitar a capacidade das instituições para anularem os compromissos incondicionalmente canceláveis a que se refere o anexo I;
+
+c) O processo de notificação à EBA da classificação, pelas instituições, de outros elementos extrapatrimoniais que acarretam riscos similares aos referidos no anexo I.
+
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de julho de 2025.
+
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

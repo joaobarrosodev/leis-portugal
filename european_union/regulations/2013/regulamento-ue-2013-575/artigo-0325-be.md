@@ -4,8 +4,8 @@
 
 2. No âmbito da avaliação a que se refere o n.º 1 do presente artigo, as instituições calculam os requisitos de fundos próprios para risco de mercado nos termos do artigo 325.º-BK para os fatores de risco que não sejam modelizáveis.
 
-3. A EBA elabora projetos de normas técnicas de regulamentação para especificar os critérios de avaliação do caráter modelizável dos fatores de risco nos termos do n.º 1 e para especificar a frequência dessa avaliação.
+3. A EBA elabora projetos de normas técnicas de regulamentação para especificar os critérios de avaliação do caráter modelizável dos fatores de risco nos termos do n.º 1, inclusive quando são utilizados os dados de mercado disponibilizados por fornecedores terceiros, e a frequência dessa avaliação.
 
-A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 28 de março de 2020.
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de julho de 2025.
 
-É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

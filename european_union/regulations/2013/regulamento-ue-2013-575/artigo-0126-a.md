@@ -1,0 +1,3 @@
+###### Artigo 126.º-A — Posições em risco sobre a aquisição de terrenos, a remodelação e a construção
+
+3. Até 10 de julho de 2025, a EBA emite orientações, nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010, que especifiquem os termos depósito substancial em numerário, «financiamento assegurado de forma equivalente», «parte significativa do total dos contratos» e «contribuição de um montante adequado de capital próprio de montante pelo devedor», tendo em conta as especificidades dos empréstimos concedidos pelas instituições a entidades de habitação pública ou sem fins lucrativos em toda a União que sejam reguladas por lei e que existam para fins sociais e para oferecer habitação a longo prazo aos inquilinos.

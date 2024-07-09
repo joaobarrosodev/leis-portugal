@@ -36,8 +36,8 @@ b) Incluir as despesas com juros resultantes de locações financeiras e operaci
 
 2. Se estiverem sujeitas a um enquadramento contabilístico diferente do estabelecido pela Diretiva 86/635/CEE, as instituições calculam o indicador relevante com base nos dados que melhor correspondem à definição prevista no presente artigo.
 
-3. A EBA elabora projetos de normas técnicas de regulamentação para determinar a metodologia a utilizar no cálculo do indicador relevante a que se refere o n.º 2.
+3. A EBA elabora projetos de normas técnicas de regulamentação para especificar o que se entende por excessivamente oneroso para efeitos do n.º 1.
 
-A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 31 de dezembro de 2017.
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de janeiro de 2026.
 
-É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

@@ -20,6 +20,6 @@ d) Os elementos técnicos a ser incluídos nas variações teóricas e hipotéti
 
 e) A forma como as instituições que utilizem o modelo interno devem agregar o requisito total de fundos próprios para risco de mercado de todas as suas posições da carteira de negociação e posições extra carteira de negociação que estão sujeitas a risco cambial ou a risco de mercadorias, tendo em conta as consequências a que se refere a alínea b).
 
-A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 28 de março de 2020.
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de julho de 2025.
 
 É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

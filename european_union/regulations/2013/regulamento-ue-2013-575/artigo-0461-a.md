@@ -1,5 +1,23 @@
-###### Artigo 461.º-A — Método padrão alternativo para risco de mercado
+###### Artigo 461.º-A — Requisitos de fundos próprios para risco de mercado
 
-[**►C7**](http://publications.europa.eu/resource/celex/32019R0876R%2811%29) Para efeitos dos requisitos de reporte definidos no artigo 430.º-B, n.º 1, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 462.º no que diz respeito a alterar o presente regulamento efetuando ajustamentos técnicos nos artigos 325.º-E, 325.º-G a 325.º-J, 325.º-P, 325.º-Q, 325.º-AE, 325.º-AI, 325.º-AK, 325.º-AM, 325.º-AP a 325.º-AT, 325.º-AV, 325.º-AX, e a especificar**◄** o ponderador de risco do escalão 11 do quadro 4 do artigo 325.º-AH e os ponderadores de risco das obrigações cobertas emitidas por instituições de crédito de países terceiros nos termos do artigo 325.º-AH, e a correlação das obrigações cobertas emitidas por instituições de crédito de países terceiros nos termos do artigo 325.º-AJ do método padrão alternativo definido na parte III, título IV, capítulo 1-A, tendo em conta a evolução das normas de regulamentação internacionais.
+1. A Comissão acompanha as diferenças entre a implementação das normas internacionais relativas aos requisitos de fundos próprios para risco de mercado na União e em países terceiros, nomeadamente no que diz respeito ao impacto das regras em termos de requisitos de fundos próprios e à sua data de aplicação.
 
-A Comissão adota o ato delegado a que se refere o n.º 1 até 31 de dezembro de 2019.
+2.
+
+Caso sejam detetadas diferenças significativas nessa implementação, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 462.º para alterar o presente regulamento:
+
+a) Aplicando, até à data de aplicação do ato legislativo a que se refere o n.º 3 do presente artigo ou durante um período máximo de três anos na ausência de tal ato, e se for necessário para preservar condições de concorrência equitativas e para compensar as diferenças detetadas, medidas operacionais de apoio específicas ou multiplicadores específicos iguais ou superiores a 0 e inferiores a 1 no cálculo dos requisitos de fundos próprios das instituições para risco de mercado, para categorias de risco específicas e fatores de risco específicos, utilizando um dos métodos a que se refere o artigo 325.º, n.º 1, e estabelecidos:
+
+i) nos artigos 325.º-C a 325.º-AY, que especificam o método padrão alternativo,
+
+ii) nos artigos 325.º-AZ a 325.º-BP, que especificam o método alternativo dos modelos internos,
+
+iii) nos artigos 326.º a 361.º, que especificam o método padrão simplificado;
+
+b) Adiando por dois anos, no máximo, a data a partir da qual as instituições devem aplicar os requisitos de fundos próprios para risco de mercado estabelecidos na parte III, título IV, ou qualquer um dos métodos de cálculo dos requisitos de fundos próprios para risco de mercado a que se refere o artigo 325.º, n.º 1.
+
+Caso adote o ato delegado referido no primeiro parágrafo, a Comissão apresenta ao Parlamento Europeu e ao Conselho, se for caso disso, uma proposta legislativa destinada a ajustar a implementação na União das normas internacionais relativas aos requisitos de fundos próprios para risco de mercado, a fim de preservar, de forma mais permanente, condições de concorrência equitativas com os países terceiros, em termos de requisitos de fundos próprios e do impacto desses requisitos.
+
+3. Até 10 de julho de 2026, a EBA apresenta ao Parlamento Europeu, ao Conselho e à Comissão um relatório sobre a implementação das normas internacionais relativas aos requisitos de fundos próprios para risco de mercado em países terceiros.
+
+Com base nesse relatório, a Comissão apresenta, se for caso disso, ao Parlamento Europeu e ao Conselho uma proposta legislativa, a fim de garantir condições de concorrência equitativas.

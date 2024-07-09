@@ -1,5 +1,7 @@
 ###### Artigo 123.º — Posições em risco sobre a carteira de retalho
 
+1.
+
 Às posições em risco sobre a carteira de retalho é aplicado um ponderador de 75 %, desde que satisfaça os seguintes critérios:
 
 a) A posição em risco incida sobre uma pessoa ou pessoas singulares, ou sobre uma pequena ou média empresa (PME);
@@ -23,3 +25,5 @@ b) Os riscos de morte, incapacidade de trabalho, desemprego ou redução da pens
 c) Os pagamentos mensais a efetuar pelo mutuário relativos a todos os empréstimos que reúnam as condições definidas nas alíneas a) e b) não excedem, em termos agregados, 20 % da pensão líquida mensal ou do salário líquido mensal do mutuário;
 
 d) O prazo de vencimento inicial máximo do empréstimo é igual ou inferior a 10 anos.
+
+Até 10 de julho de 2025, a EBA emite orientações, nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010, para especificar métodos de diversificação proporcionais ao abrigo dos quais uma posição em risco deva ser considerada uma de entre um número significativo de posições em risco com caraterísticas semelhantes, tal como especificado no primeiro parágrafo, alínea c), do presente número.

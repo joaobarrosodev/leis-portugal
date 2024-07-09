@@ -37,3 +37,9 @@ c) O OIC recorre à alavancagem até ao máximo permitido nos termos do seu mand
 Os requisitos de fundos próprios para todas as posições no mesmo OIC para o qual são utilizados os cálculos referidos no primeiro parágrafo devem ser calculados numa base individual, como uma carteira separada, segundo a metodologia estabelecida no presente capítulo.
 
 5. As instituições só podem utilizar as metodologias referidas no n.º 1, alíneas a) ou b), se o OIC preencher todas as condições estabelecidas no artigo 132.º, n.º 3, e no artigo 132.º, n.º 4, alínea a).
+
+7. A EBA elabora projetos de normas técnicas de regulamentação para especificar mais pormenorizadamente os elementos técnicos da metodologia para determinar carteiras hipotéticas para efeitos do método estabelecido no n.º 4, incluindo a forma como as instituições devem ter em conta na metodologia, se aplicável, a alavancagem na máxima medida possível.
+
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de janeiro de 2027.
+
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

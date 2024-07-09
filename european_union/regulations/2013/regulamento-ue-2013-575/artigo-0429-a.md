@@ -74,7 +74,7 @@ c) O seu objetivo não é maximizar o lucro ou a quota de mercado;
 
 d) Sob reserva das regras da União em matéria de auxílios estatais, a administração central, a administração regional ou a autoridade local têm a obrigação de proteger a viabilidade da instituição de crédito ou garantem, direta ou indiretamente, pelo menos 90 % dos seus requisitos de fundos próprios, requisitos de financiamento ou empréstimos de fomento concedidos;
 
-e) Não aceita depósitos cobertos na aceção do artigo 2.º, n.º 1, ponto 5, da Diretiva 2014/49/UE ou do direito nacional que transpõe aquela diretiva que possam ser classificados como depósitos a prazo fixo ou depósitos de poupança dos consumidores na aceção do artigo 3.º, alínea a), da Diretiva 2008/48/CE do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/80a23b0c-e1e5-11ee-8b2b-01aa75ed71a1.0020.02/DOC_1#E0024)).
+e) Não aceita depósitos cobertos na aceção do artigo 2.º, n.º 1, ponto 5, da Diretiva 2014/49/UE ou do direito nacional que transpõe aquela diretiva que possam ser classificados como depósitos a prazo fixo ou depósitos de poupança dos consumidores na aceção do artigo 3.º, alínea a), da Diretiva 2008/48/CE do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0031)).
 
 Para efeitos do primeiro parágrafo, alínea b), os objetivos das políticas públicas podem incluir a concessão de financiamento para fins de fomento ou de desenvolvimento a setores económicos ou áreas geográficas específicas do Estado-Membro em questão.
 

@@ -1,6 +1,8 @@
 ###### Artigo 182.º — Requisitos específicos aplicáveis às estimativas próprias dos fatores de conversão
 
-1. Na quantificação dos parâmetros de risco a associar aos graus ou categorias da notação, as instituições devem respeitar os seguintes requisitos específicos no que se refere às suas estimativas próprias de fatores de conversão:
+1.
+
+Na quantificação dos parâmetros de risco a associar aos graus ou categorias da notação, as instituições devem respeitar os seguintes requisitos específicos no que se refere às suas estimativas próprias de fatores de conversão:
 
 a) As instituições devem estimar os fatores de conversão por grau ou categoria de linhas de crédito com base nos fatores de conversão médios observados por grau ou categoria de linhas de crédito, atendendo à média ponderada de todos os casos de incumprimento registados pelas diferentes fontes de dados;
 
@@ -20,7 +22,9 @@ f) Se as instituições utilizarem diferentes estimativas de fatores de convers�
 
 Para as posições em risco sobre a carteira de retalho, as estimativas dos fatores de conversão devem basear-se em dados recolhidos ao longo de um período mínimo de cinco anos. A título de derrogação do n.º 1, alínea a), a instituição não tem de atribuir uma importância idêntica aos dados históricos, se os dados mais recentes constituírem um melhor indicador para efeitos da previsão dos saques. Sob reserva da autorização das autoridades competentes, ao aplicarem o Método IRB as instituições podem utilizar dados relevantes que cubram um período de dois anos, devendo esse período aumentar um ano todos os anos, até que os dados cubram um período de cinco anos.
 
-4. A EBA elabora projetos de normas técnicas de regulamentação para especificar o seguinte:
+4.
+
+A EBA elabora projetos de normas técnicas de regulamentação para especificar o seguinte:
 
 a) A natureza, severidade e duração da recessão económica a que se refere o n.º 1;
 
@@ -29,3 +33,5 @@ b) As condições nas quais a autoridade competente pode autorizar a instituiç�
 A EBA apresenta à Comissão esses projetos de normas técnicas de regulamentação até 31 de dezembro de 2014.
 
 É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+
+5. Até 31 de dezembro de 2026, a EBA emite orientações, nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010, para especificar a metodologia que essas instituições aplicam para estimar a IRB-CCF.

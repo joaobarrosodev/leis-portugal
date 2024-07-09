@@ -47,3 +47,13 @@ a) A natureza, severidade e duração da recessão económica a que se refere o 
 A EBA apresenta à Comissão esses projetos de normas técnicas de regulamentação até 31 de dezembro de 2014.
 
 É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+
+4. A EBA emite, nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010, orientações destinadas a clarificar o tratamento a dar a qualquer tipo de proteção real de crédito e de proteção pessoal de crédito para efeitos do n.º 1, alínea a), do presente artigo e para efeitos da aplicação dos parâmetros de LGD.
+
+5.
+
+Para efeitos do cálculo das perdas, a EBA emite, até 31 de dezembro de 2025, orientações atualizadas, nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010, que:
+
+a) No que diz respeito aos casos de regresso a um estatuto de não incumprimento, especifiquem a forma como o fluxo de caixa artificial deve ser tratado e indiquem se é mais adequado as instituições descontarem o fluxo de caixa artificial durante o período de incumprimento efetivo;
+
+b) Avaliem se a calibração e a aplicação da taxa de desconto são adequadas para o cálculo das perdas económicas em todas as posições em risco.

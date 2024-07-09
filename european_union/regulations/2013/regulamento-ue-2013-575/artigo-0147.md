@@ -30,6 +30,8 @@ b) Posições em risco sobre bancos multilaterais de desenvolvimento a que se re
 
 c) Posições em risco sobre organizações internacionais que envolvam um ponderador de risco de 0 % a título do artigo 118.º.
 
+3-A. Em derrogação do n.º 2 do presente artigo, as posições em risco sobre administrações regionais, autoridades locais e entidades do setor público são afetadas à classe de risco a que se refere o n.º 2, alínea a), do presente artigo, caso essas posições em risco sejam tratadas como posições em risco sobre administrações centrais nos termos dos artigos 115.º ou 116.º.
+
 4.
 
 As posições em risco a seguir indicadas são afetas à classe a que se refere o n.º 2, alínea b):

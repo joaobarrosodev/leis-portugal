@@ -47,3 +47,11 @@ b) A instituição não reúne as condições definidas no n.º 1, alínea a) ou
 8. Caso a instituição tenha deixado de calcular os requisitos de fundos próprios para as atividades da sua carteira de negociação nos termos do presente artigo, só fica autorizada a calcular os requisitos de fundos próprios para as atividades da sua carteira de negociação nos termos do presente artigo se demonstrar à autoridade competente que foram cumpridas ininterruptamente durante o período de um ano todas as condições definidas no n.º 1.
 
 9. As instituições não podem tomar, comprar ou vender uma posição da carteira de negociação com o único propósito de cumprir qualquer uma das condições definidas no n.º 1 durante a avaliação mensal.
+
+10. A EBA elabora projetos de normas técnicas de regulamentação a fim de especificar o método para identificar o principal fator de risco de uma posição e para determinar se uma operação representa uma posição longa ou curta, tal como referido no n.º 3 do presente artigo, no artigo 273.º-A, n.º 3, e no artigo 325.º-A, n.º 2.
+
+Ao elaborar esses projetos de normas técnicas de regulamentação, a EBA tem em consideração o método desenvolvido para as normas técnicas de regulamentação prescritas nos termos do artigo 279.º-A, n.º 3, alínea b).
+
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de julho de 2025.
+
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

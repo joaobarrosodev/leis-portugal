@@ -60,12 +60,12 @@ Na ausência de um ato de execução do Conselho para rejeitar o projeto de medi
 
 5. Os outros Estados-Membros podem reconhecer as medidas adotadas nos termos do presente artigo e aplicá-las a instituições autorizadas a nível nacional que tenham sucursais ou posições em risco situadas no Estado-Membro autorizado a aplicar a medida.
 
-6. Caso os Estados-Membros reconheçam as medidas estabelecidas nos termos do presente artigo, notificam o Conselho, a Comissão, a EBA, o ESRB e o Estado-Membro autorizado a aplicá-las.
+6. Caso reconheçam as medidas estabelecidas nos termos do presente artigo, os Estados-Membros notificam o ESRB. O ESRB transmite sem demora essas notificações ao Conselho, à Comissão, à EBA e ao Estado-Membro autorizado a aplicar as medidas.
 
 7. Quando chamado a decidir sobre o reconhecimento das medidas estabelecidas nos termos do presente artigo, o Estado-Membro tem em conta os critérios estabelecidos no n.º 4.
 
 8. O Estado-Membro autorizado a aplicar as medidas pode solicitar ao ESRB que emita uma recomendação nos termos do artigo 16.º do Regulamento (UE) n.º 1092/2010 dirigida a um ou mais Estados-Membros que não as reconheçam.
 
-9. Antes da caducidade da autorização emitida nos termos do n.º 4, o Estado-Membro em causa revê a situação, em consulta com o ESRB e a EBA, podendo adotar, nos termos do n.º 4, uma nova decisão de prorrogação do período de aplicação das medidas nacionais por um máximo de dois anos suplementares de cada vez. Após a primeira prorrogação, a Comissão revê a situação pelo menos de dois em dois anos, em consulta com o ESRB e a EBA.
+9. Antes da caducidade da autorização emitida nos termos dos n.^os^ 2 e 4, o Estado-Membro em causa revê a situação, em consulta com o ESRB, a EBA e a Comissão, e pode adotar, pelo procedimento a que se referem os n.^os^ 2 e 4, uma nova decisão de prorrogação do período de aplicação das medidas nacionais por um máximo de dois anos suplementares de cada vez.
 
 10. Não obstante o disposto nos n.^os^ 3 a 9 do presente artigo, os Estados-Membros ficam autorizados a aumentar os ponderadores de risco além do que está previsto no presente regulamento até 25 %, para as posições em risco identificadas no n.º 2, alínea d), subalíneas iv) e vii), do presente artigo, e a reduzir o limite dos grandes riscos previsto no artigo 395.º até 15 % por um período máximo de dois anos ou até que deixe de existir o risco macroprudencial ou sistémico, se tal ocorrer mais cedo, desde que estejam reunidas as condições e os requisitos de notificação previstos no n.º 2 do presente artigo.

@@ -2,9 +2,15 @@
 
 1. As autoridades competentes autorizam as instituições a reconhecer o impacto dos seguros, sob reserva das condições previstas nos n.^os^ 2 a 5, bem como de outros mecanismos de transferência de riscos em relação aos quais possam demonstrar que se conseguiu um efeito significativo de redução dos riscos.
 
-2. O prestador de seguros está autorizado a prestar serviços de seguros ou de resseguros e possui uma avaliação de crédito em função da respetiva capacidade de liquidação de sinistros, concedida por uma ECAI e definida pela EBA como estando associada ao grau 3 ou superior da qualidade de crédito, nos termos das regras aplicáveis à ponderação de riscos sobre instituições previstas no Título II, Capítulo 2.
+2. A EBA elabora projetos de normas técnicas de regulamentação para especificar as obrigações previstas no n.º 1, alíneas a) a h), tendo em conta a dimensão e a complexidade da instituição.
 
-3. O seguro e o enquadramento segurador das instituições preenchem cumulativamente as seguintes condições:
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de janeiro de 2027.
+
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+
+3.
+
+O seguro e o enquadramento segurador das instituições preenchem cumulativamente as seguintes condições:
 
 a) A apólice de seguro tem uma vigência inicial não inferior a um ano. Relativamente a apólices com uma vigência residual inferior a um ano, a instituição aplica correções de valor (haircuts) adequadas, que refletem a vigência residual decrescente da apólice, até uma correção máxima de 100 % relativamente a apólices com uma vigência residual igual ou inferior a 90 dias;
 
@@ -18,7 +24,9 @@ e) Os serviços de seguro são prestados por uma entidade terceira. No caso de o
 
 f) O enquadramento relativo ao reconhecimento dos seguros está devidamente fundamentado e documentado.
 
-4. A metodologia de reconhecimento dos seguros abrange cumulativamente os seguintes elementos através da aplicação de deduções ou de correções de valor, no montante de reconhecimento dos seguros:
+4.
+
+A metodologia de reconhecimento dos seguros abrange cumulativamente os seguintes elementos através da aplicação de deduções ou de correções de valor, no montante de reconhecimento dos seguros:
 
 a) O período residual de vigência da apólice de seguro, se inferior a um ano;
 

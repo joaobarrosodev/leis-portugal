@@ -16,7 +16,15 @@ e) Os dados agregados relativamente a cada mercado imobiliário nacional conform
 
 f) Os requisitos e orientações constantes da Diretiva 2013/36/UE em matéria de reporte padronizado, com exceção de eventuais requisitos de reporte de informação adicional previstos no artigo 104.º, n.º 1, alínea j), dessa diretiva;
 
-g) O nível de ónus sobre ativos, incluindo uma desagregação por tipo de ónus sobre ativos, tais como acordos de recompra, concessão de empréstimos de valores mobiliários, posições em risco titularizadas ou empréstimos.
+g) O nível de ónus sobre ativos, incluindo uma desagregação por tipo de ónus sobre ativos, tais como acordos de recompra, concessão de empréstimos de valores mobiliários, posições em risco titularizadas ou empréstimos;
+
+h) As suas posições sujeitas a riscos ASG, incluindo:
+
+i) as suas posições em risco, existentes e novas, sobre entidades do setor dos combustíveis fósseis,
+
+ii) as suas posições sujeitas a riscos físicos e riscos de transição;
+
+i) As suas posições em risco sobre criptoativos.
 
 As instituições isentas nos termos do artigo 6.º, n.º 5, não estão sujeitas ao requisito de reporte do rácio de alavancagem definido no primeiro parágrafo, alínea a), do presente número, em base individual.
 
@@ -38,7 +46,7 @@ b) Uma instituição de crédito que elabore as suas contas consolidadas de acor
 
 6. Os requisitos de reporte estabelecidos no presente artigo são aplicados às instituições de forma proporcionada, tendo em conta o reporte a que se refere o n.º 8, atendendo à sua dimensão e complexidade, bem como à natureza e ao nível de risco das suas atividades.
 
-7. A EBA elabora projetos de normas técnicas de execução para especificar os formatos e modelos uniformes de reporte, as instruções e a metodologia sobre a forma de utilizar esses modelos, a frequência e as datas de reporte, as definições e as soluções informáticas para o reporte a que se referem os n.^os^ 1 a 4.
+7. [**►M17**](http://publications.europa.eu/resource/celex/32024R1623) A EBA elabora projetos de normas técnicas de execução para especificar os formatos de reporte uniformes, a frequência e as datas de reporte, bem como as definições, e desenvolve soluções informáticas, incluindo modelos de reporte e instruções para o reporte a que se referem os n.^os^ 1 a 4.**◄**
 
 Não podem ser aplicados novos requisitos de reporte previstos nessas normas técnicas de execução antes de decorridos seis meses a contar da data da sua entrada em vigor.
 
@@ -52,13 +60,15 @@ A EBA apresenta à Comissão os projetos de normas técnicas de execução, a qu
 
 a) Rácio de alavancagem, que é apresentado até 28 de junho de 2020;
 
-b) Às obrigações estabelecidas nos artigos 92.º-A e 92.º-B, que são apresentadas até 28 de junho de 2020.
+b) Às obrigações estabelecidas nos artigos 92.º-A e 92.º-B, que são apresentadas até 28 de junho de 2020;
+
+c) Posições sujeitas a riscos ASG, que são apresentadas até 10 de julho de 2025.
 
 A Comissão fica habilitada a adotar as normas técnicas de execução a que se refere o primeiro parágrafo nos termos do artigo 15.º do Regulamento (UE) n.º 1093/2010.
 
 8.
 
-A EBA avalia os custos e benefícios dos requisitos de reporte estabelecidos no Regulamento de Execução (UE) n.º 680/2014 da Comissão ([^24^](http://publications.europa.eu/resource/cellar/80a23b0c-e1e5-11ee-8b2b-01aa75ed71a1.0020.02/DOC_1#E0025)) nos termos do presente número e comunica os seus resultados à Comissão até 28 de junho de 2020. Essa avaliação deve ser efetuada em especial no que respeita às instituições de pequena dimensão e não complexas. Para esse efeito, o reporte deve:
+A EBA avalia os custos e benefícios dos requisitos de reporte estabelecidos no Regulamento de Execução (UE) n.º 680/2014 da Comissão ([^31^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0032)) nos termos do presente número e comunica os seus resultados à Comissão até 28 de junho de 2020. Essa avaliação deve ser efetuada em especial no que respeita às instituições de pequena dimensão e não complexas. Para esse efeito, o reporte deve:
 
 a) Classificar as instituições em categorias, com base na sua dimensão, complexidade e natureza e nível de risco das suas atividades;
 

@@ -44,4 +44,4 @@ Para efeitos do n.º 1, primeiro parágrafo, alínea k), as instituições que b
 
 2. No que se refere a grandes instituições, as informações quantitativas sobre a renumeração do órgão de administração colegial das instituições a que se refere o presente artigo também são disponibilizadas ao público, distinguindo entre membros executivos e não executivos.
 
-As instituições cumprem os requisitos estabelecidos no presente artigo de forma adequada à sua dimensão e organização interna, bem como à natureza, âmbito e complexidade das suas atividades, e sem prejuízo do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/80a23b0c-e1e5-11ee-8b2b-01aa75ed71a1.0020.02/DOC_1#E0027)).
+As instituições cumprem os requisitos estabelecidos no presente artigo de forma adequada à sua dimensão e organização interna, bem como à natureza, âmbito e complexidade das suas atividades, e sem prejuízo do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^33^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0034)).

@@ -58,7 +58,7 @@ g) Ativos representativos de créditos sobre bancos centrais sob a forma de rese
 
 h) Ativos representativos de créditos sobre as administrações centrais sob a forma de requisitos legais de liquidez detidos em títulos do Estado, expressos e financiados na moeda nacional do mutuário, desde que, por decisão da autoridade competente, a avaliação de crédito dessas administrações centrais atribuída por uma ECAI reconhecida seja considerada grau de investimento;
 
-i) 50 % dos créditos documentários extrapatrimoniais de risco médio/baixo e das linhas de crédito extrapatrimoniais não utilizadas de risco médio/baixo referidos no Anexo I e, sob reserva do acordo das autoridades competentes, 80 % das garantias com fundamento legal ou regulamentar, exceto garantias de empréstimo, dadas aos seus próprios clientes associados pelas sociedades de garantia mútua que tenham o estatuto de instituição de crédito;
+i) 50 % dos créditos documentários extrapatrimoniais do escalão 4 e das linhas de crédito extrapatrimoniais não utilizadas do escalão 3 referidos no anexo I com prazo de vencimento inicial igual ou superior a um ano, e, sob reserva do acordo das autoridades competentes, 80 % das garantias com fundamento legal ou regulamentar, exceto garantias de empréstimo, dadas aos seus próprios clientes associados pelas sociedades de garantia mútua que tenham o estatuto de instituição de crédito;
 
 j) Garantias legalmente exigidas e utilizadas quando um empréstimo hipotecário financiado pela emissão de títulos hipotecários é pago ao mutuário da hipoteca antes da inscrição definitiva desta última no registo predial, desde que tais garantias não sejam utilizadas para reduzir o risco no cálculo dos montantes das posições ponderadas pelo risco;
 

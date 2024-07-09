@@ -29,3 +29,9 @@ A EBA elabora, em cooperação com a ESMA, projetos de normas técnicas de regul
 A EBA apresenta esses projetos de normas técnicas de regulamentação no prazo de seis meses a contar da data d avaliação a que se refere o primeiro parágrafo.
 
 É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o segundo parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+
+6. A EBA elabora projetos de normas técnicas de regulamentação para especificar as condições e os critérios que as instituições devem utilizar para avaliar se as posições em risco de CVA decorrentes de operações de financiamento através de valores mobiliários avaliadas ao justo valor são significativas, bem como a frequência dessa avaliação.
+
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de julho de 2026.
+
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

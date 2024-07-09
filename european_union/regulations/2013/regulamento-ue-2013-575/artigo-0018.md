@@ -45,3 +45,7 @@ b) Há um risco importante de a instituição decidir prestar apoio financeiro a
 A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 31 de dezembro de 2020.
 
 É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+
+10. Até 10 de julho de 2025, a EBA apresenta à Comissão um relatório sobre a exaustividade e adequação das definições e disposições do presente regulamento relativas à supervisão de todos os tipos de riscos aos quais as instituições estão expostas a nível consolidado. A EBA avalia, em especial, as eventuais discrepâncias que subsistam nessas definições e disposições, juntamente com a sua interação com o quadro contabilístico aplicável, e qualquer outro aspeto que possa colocar restrições indesejadas a uma supervisão consolidada abrangente e adaptável a novas fontes ou tipos de riscos ou estruturas suscetíveis de conduzir a arbitragem regulamentar. A EBA atualiza o seu relatório pelo menos de dois em dois anos.
+
+À luz das conclusões da EBA, a Comissão, se for caso disso, apresenta ao Parlamento Europeu e ao Conselho uma proposta legislativa com vista a ajustar as definições relevantes ou o âmbito da consolidação prudencial.

@@ -1,12 +1,12 @@
 ###### Artigo 493.º — Disposições transitórias em matéria de grandes riscos
 
-1. As disposições relativas aos grandes riscos estabelecidas nos artigos 387.º a 403.º, do presente regulamento, não se aplicam às empresas de investimento cuja atividade principal consista exclusivamente na prestação de serviços ou atividades de investimento relacionados com os instrumentos financeiros indicados no anexo I, secção C, pontos 5, 6, 7, 9, 10 e 11, da Diretiva 2014/65/UE, e aos quais a Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/80a23b0c-e1e5-11ee-8b2b-01aa75ed71a1.0020.02/DOC_1#E0031)) não se aplicava em 31 de dezembro de 2006.
+1. As disposições relativas aos grandes riscos estabelecidas nos artigos 387.º a 403.º, do presente regulamento, não se aplicam às empresas de investimento cuja atividade principal consista exclusivamente na prestação de serviços ou atividades de investimento relacionados com os instrumentos financeiros indicados no anexo I, secção C, pontos 5, 6, 7, 9, 10 e 11, da Diretiva 2014/65/UE, e aos quais a Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^37^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0038)) não se aplicava em 31 de dezembro de 2006.
 
 3.
 
 Em derrogação do artigo 400.º, n.^os^ 2 e 3, [**►C1**](http://publications.europa.eu/resource/celex/32013R0575R%2801%29) durante um período transitório até à entrada em vigor de qualquer diploma na sequência do exame realizado nos termos do no artigo 507.º, mas não após 31 de dezembro de 2028, os Estados-Membros podem dispensar da aplicação total ou parcial**◄** do artigo 395.º, n.º1, as seguintes posições em risco:
 
-a) Obrigações cobertas abrangidas pelo artigo 129.º, n.^os^ 1, 3 e 6;
+a) Obrigações cobertas a que se refere o artigo 129.º;
 
 b) Ativos representativos de créditos sobre administrações regionais ou autoridades locais dos Estados-Membros sempre que seja aplicado a esses créditos um ponderador de risco de 20 % nos termos da Parte III, Título II, Capítulo 2, e outras posições em risco sobre essas administrações regionais ou autoridades locais, ou garantidas pelas mesmas, às quais seja aplicado um ponderador de risco de 20 %, nos termos da Parte III, Título II, Capítulo 2;
 

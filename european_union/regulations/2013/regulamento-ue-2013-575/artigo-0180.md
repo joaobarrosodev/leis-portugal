@@ -42,14 +42,8 @@ f) As instituições devem identificar e analisar as alterações previsíveis d
 
 Para os montantes a receber adquiridos sobre a carteira de retalho, as instituições podem recorrer a dados de referência externos e internos. As instituições utilizam todas as fontes de dados relevantes como pontos de comparação.
 
-3.
+3. A EBA elabora projetos de normas técnicas de regulamentação para especificar as metodologias segundo as quais as autoridades competentes devem avaliar a metodologia seguida pelas instituições para estimar a PD ao abrigo do artigo 143.º.
 
-A EBA elabora projetos de normas técnicas de regulamentação para especificar o seguinte:
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de julho de 2026.
 
-a) As condições nas quais as autoridades competentes podem conceder as autorizações a que se referem o n.º 1, alínea h), e o n.º 2, alínea e);
-
-b) As metodologias segundo as quais as autoridades competentes avaliam a metodologia seguida pelas instituições para estimar as PD ao abrigo do artigo 143.º.
-
-A EBA apresenta à Comissão esses projetos de normas técnicas de regulamentação até 31 de dezembro de 2014.
-
-É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

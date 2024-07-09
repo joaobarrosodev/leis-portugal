@@ -1,6 +1,8 @@
 ###### Artigo 20.º — Decisões conjuntas sobre requisitos prudenciais
 
-1. As autoridades competentes atuam conjuntamente, em plena concertação:
+1.
+
+As autoridades competentes atuam conjuntamente, em plena concertação:
 
 a) No caso de pedidos relativos às autorizações a que se referem o artigo 143.º, n.º 1, o artigo 151.º, n.º 4, e n.º 9, o artigo 283.º, o artigo 312.º, n.º 2, e o artigo 363., respetivamente apresentados por uma instituição-mãe na UE e suas filiais, ou conjuntamente pelas filiais de uma companhia financeira-mãe na UE ou de uma companhia financeira mista-mãe na UE, para decidir se concedem ou não a autorização solicitada e para estabelecer os termos e condições, se for caso disso, a que a autorização deverá ficar sujeita.
 
@@ -10,7 +12,9 @@ Os pedidos são exclusivamente apresentados à autoridade responsável pela supe
 
 O pedido a que se refere o artigo 312.º, n.º 2, inclui uma descrição da metodologia utilizada para a afetação de fundos próprios de risco operacional entre as diferentes entidades do grupo. O pedido indica se e de que modo são tidos em conta os efeitos da diversificação no sistema de medição do risco.
 
-2. As autoridades competentes fazem tudo o que estiver ao seu alcance para tomar uma decisão conjunta no prazo de seis meses sobre:
+2.
+
+As autoridades competentes fazem tudo o que estiver ao seu alcance para tomar uma decisão conjunta no prazo de seis meses sobre:
 
 a) O pedido a que se refere o n.º 1, alínea a);
 
@@ -18,7 +22,9 @@ b) A avaliação dos critérios e a determinação do tratamento específico a q
 
 Essa decisão conjunta fica expressa num documento do qual conste a decisão devidamente fundamentada, que é transmitido ao requerente pela autoridade competente a que se refere o n.º 1.
 
-3. As medidas a que se refere o n.º 2 têm início:
+3.
+
+As medidas a que se refere o n.º 2 têm início:
 
 a) Na data da receção do pedido completo a que se refere o n.º 1, alínea a), pela autoridade responsável pela supervisão em base consolidada. A autoridade responsável pela supervisão em base consolidada transmite sem demora o pedido completo às demais autoridades competentes;
 
@@ -44,8 +50,8 @@ Se, no termo do prazo de seis meses, a autoridade responsável pela supervisão 
 
 7. As decisões a que se referem os n.^os^ 2, 4 e 5 são reconhecidas como determinantes e aplicadas pelas autoridades competentes nos Estados-Membros em causa.
 
-8. A EBA elabora projetos de normas técnicas de execução para especificar o processo de decisão conjunta a que se refere o n.º 1, alínea a), no que respeita aos pedidos de autorização a que se referem o artigo 143.º, n.º 1, o artigo 151.º, n.^os^ 4 e 9, o artigo 283.º, o artigo 312.º, n.º 2, e o artigo 363.º com vista a facilitar decisões conjuntas.
+8. A EBA elabora projetos de normas técnicas de execução para especificar o processo de decisão conjunta a que se refere o n.º 1, primeiro parágrafo, alínea a), do presente artigo, no que respeita aos pedidos de autorização a que se referem o artigo 143.º, n.º 1, o artigo 151.º, n.º 9, e os artigos 283.º e 325.º-AZ, com vista a facilitar decisões conjuntas.
 
-A EBA apresenta esses projetos de normas técnicas de execução à Comissão até 31 de dezembro de 2014.
+A EBA apresenta esses projetos de normas técnicas de execução à Comissão até 10 de julho de 2025.
 
-São conferidas à Comissão competências para adotar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1093/2010.
+São conferidas à Comissão competências para adotar as normas técnicas de execução a que se refere o primeiro parágrafo do presente número nos termos do artigo 15.º do Regulamento (UE) n.º 1093/2010.

@@ -2,7 +2,7 @@
 
 1.
 
-[**►M10**](http://publications.europa.eu/resource/celex/32019R2160) Para serem elegíveis para o tratamento preferencial previsto nos n.^os^ 4 e 5 do presente artigo, as obrigações cobertas na aceção do artigo 3.º, ponto 1, da Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/80a23b0c-e1e5-11ee-8b2b-01aa75ed71a1.0020.02/DOC_1#E0022)) devem preencher os requisitos constantes dos n.^os^ 3, 3-A e 3-B do presente artigo e ser garantidas por qualquer um dos seguintes ativos elegíveis:**◄**
+[**►M10**](http://publications.europa.eu/resource/celex/32019R2160) Para serem elegíveis para o tratamento preferencial previsto nos n.^os^ 4 e 5 do presente artigo, as obrigações cobertas na aceção do artigo 3.º, ponto 1, da Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho ([^27^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0028)) devem preencher os requisitos constantes dos n.^os^ 3, 3-A e 3-B do presente artigo e ser garantidas por qualquer um dos seguintes ativos elegíveis:**◄**
 
 a) Posições em risco sobre – ou garantidas por – administrações centrais, bancos centrais do SEBC, entidades do setor público, administrações regionais ou autoridades locais da União;
 

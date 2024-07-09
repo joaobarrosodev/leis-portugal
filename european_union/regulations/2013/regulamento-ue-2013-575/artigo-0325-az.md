@@ -44,14 +44,12 @@ A EBA apresenta esses projetos de normas técnicas de regulamentação à Comiss
 
 É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
 
-9.
+9. A EBA emite um parecer relativamente à ocorrência das circunstâncias excecionais a que se referem o n.º 5 do presente artigo e o artigo 325.º-BF, n.º 6, segundo parágrafo.
 
-A EBA elabora projetos de normas técnicas de regulamentação para especificar as circunstâncias excecionais em que as autoridades competentes podem permitir que uma instituição:
+Para efeitos de emissão desse parecer, a EBA acompanha as condições do mercado, a fim de avaliar se ocorreram circunstâncias excecionais e, se for esse o caso, notifica imediatamente a Comissão.
 
-a) Continue a utilizar os seus modelos internos alternativos para efeitos do cálculo dos requisitos de fundos próprios para o risco de mercado de uma mesa de negociação que deixe de cumprir as condições a que se refere o n.º 2, alínea c), do presente artigo e o artigo 325.º-BG, n.º 1;
+10. A EBA elabora projetos de normas técnicas de regulamentação para especificar as condições e os indicadores que deve utilizar para determinar se ocorreram circunstâncias excecionais.
 
-b) Limite o acréscimo ao valor resultante dos excessos constatados nas verificações *a posteriori* das variações hipotéticas.
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 30 de junho de 2024.
 
-A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 28 de junho de 2024.
-
-É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
