@@ -1,0 +1,16 @@
+# Diretiva (UE) 2019/1153 do Parlamento Europeu e do Conselho, de 20 de junho de 2019
+
+Diretiva (UE) 2019/1153 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que estabelece normas destinadas
+
+- Identificador: `eu:celex:32019L1153:por`
+- Texto consolidado: [EUR-Lex](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A02019L1153-20240709)
+- Registo no leis-portugal: `data/european_union/directives/2019/diretiva-ue-2019-1153.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Jornal Oficial da União Europeia.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2024-07-09 | leis-portugal (ato por identificar) |

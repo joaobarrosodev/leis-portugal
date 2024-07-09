@@ -1,0 +1,5 @@
+###### Artigo 6.º-A — Registos de transações
+
+1. Os Estados-Membros asseguram que as instituições financeiras e as instituições de crédito, incluindo os prestadores de serviços de criptoativos, cumpram as especificações técnicas estabelecidas nos termos do n.º 2 ao responderem, nos termos do direito nacional, aos pedidos de registos de transações emitidos pelas autoridades competentes no âmbito de uma investigação criminal, incluindo a identificação, a deteção e o congelamento de bens relacionados com essa investigação.
+
+2. A Comissão fica habilitada a adotar, por meio de atos de execução, especificações técnicas a fim de estabelecer o formato eletrónico estruturado e os meios técnicos a utilizar para o fornecimento dos registos de transações. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 22.º, n.º 3. Ao adotar esses atos de execução, a Comissão tem em conta a evolução das normas relevantes de transmissão de mensagens dos serviços financeiros.

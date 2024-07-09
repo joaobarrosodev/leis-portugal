@@ -1,0 +1,3 @@
+###### Artigo 8.º — Pedidos de informações apresentados pelas UIF às autoridades competentes
+
+Sob reserva das garantias processuais nacionais e para além do acesso das UIF às informações previsto no artigo 32.º, n.º 4, da Diretiva (UE) 2015/849, cada Estado-Membro assegura que as suas autoridades competentes designadas estejam obrigadas a responder atempadamente aos pedidos de informações de natureza policial da UIF nacional, numa base caso a caso, sempre que as informações sejam necessárias para a prevenção, deteção e luta contra o branqueamento de capitais, as infrações subjacentes associadas e o financiamento do terrorismo.
