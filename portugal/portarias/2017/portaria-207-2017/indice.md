@@ -194,6 +194,6 @@
 
 [Tabela de Transplantação de Tecidos e Órgãos](anexo-iv/tabela-de-transplantacao-de-tecidos-e-orgaos.md)
 
-[Tabela de produtos e serviços prestados pelo IPST, I. P.](anexo-iv/tabela-de-produtos-e-servicos-prestados-pelo-ipst-i-p.md)
+[Tabela de produtos de sangue e outros serviços prestados pelo IPST, I. P.](anexo-iv/tabela-de-produtos-de-sangue-e-outros-servicos-prestados-pel.md)
 
 [Tabela de Urologia](anexo-iv/tabela-de-urologia.md)
