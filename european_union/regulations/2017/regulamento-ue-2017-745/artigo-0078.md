@@ -50,4 +50,6 @@ Se um dos Estados-Membros em causa discordar da conclusão com base no segundo p
 
 13. A Comissão presta apoio administrativo ao Estado-Membro coordenador no âmbito do cumprimento das suas tarefas ao abrigo do presente capítulo.
 
-14. O procedimento estabelecido no presente artigo é aplicado, até 25 de maio de 2027, exclusivamente pelos Estados-Membros em que deva ser realizada a investigação clínica, e que tenham concordado em o aplicar. A partir de 26 de maio de 2027, todos os Estados-Membros devem aplicar aquele procedimento.
+14. Todos os Estados-Membros devem aplicar o procedimento previsto no presente artigo a partir da data correspondente a cinco anos a contar da data de publicação do aviso a que se refere o artigo 34.º, n.º 3, informando que o sistema eletrónico referido no artigo 33.º, n.º 2, alínea e), está operacional e cumpre as especificações funcionais elaboradas nos termos do artigo 34.º, n.º 1.
+
+Antes da data fixada no primeiro parágrafo do presente número e no mínimo seis meses a contar da data de publicação do aviso a que se refere esse parágrafo, o procedimento previsto no presente artigo é aplicado apenas pelos Estados-Membros em que a investigação clínica será realizada e que tenham concordado em aplicá-lo.
