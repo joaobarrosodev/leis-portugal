@@ -64,7 +64,7 @@ e) A atividade principal das pessoas em causa não é uma das atividades a que s
 
 f) A atividade financeira é exclusivamente prestada aos clientes da atividade principal das pessoas em causa, não sendo geralmente proposta ao público.
 
-O primeiro parágrafo não é aplicável às pessoas que exerçam a atividade de envio de fundos, na aceção do artigo 4.º, ponto 13, da Diretiva 2007/64/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/5dcb3982-d361-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0002)).
+O primeiro parágrafo não é aplicável às pessoas que exerçam a atividade de envio de fundos, na aceção do artigo 4.º, ponto 13, da Diretiva 2007/64/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0002)).
 
 4. Para efeitos do n.º 3, alínea a), os Estados-Membros exigem que o volume de negócios total correspondente à atividade financeira não exceda um limiar que tem de ser suficientemente baixo. Esse limiar é estabelecido a nível nacional e varia em função do tipo de atividade financeira.
 

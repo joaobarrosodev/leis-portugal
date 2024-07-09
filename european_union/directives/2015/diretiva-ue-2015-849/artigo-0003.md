@@ -2,19 +2,19 @@
 
 Para efeitos da presente diretiva, são aplicáveis as seguintes definições:
 
-1) «Instituição de crédito»: uma instituição de crédito na aceção do artigo 4.º, n.º 1, ponto 1, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/5dcb3982-d361-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0003)), incluindo as sucursais, na aceção na aceção do artigo 4.º, n.º 1, ponto 17, desse regulamento, situadas na União, quer a respetiva sede esteja situada na União Europeia ou num país terceiro;
+1) «Instituição de crédito»: uma instituição de crédito na aceção do artigo 4.º, n.º 1, ponto 1, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0003)), incluindo as sucursais, na aceção na aceção do artigo 4.º, n.º 1, ponto 17, desse regulamento, situadas na União, quer a respetiva sede esteja situada na União Europeia ou num país terceiro;
 
 2) «Instituição financeira»:
 
-a) Uma empresa que, não sendo uma instituição de crédito, realiza uma ou mais das operações enumeradas nos pontos 2 a 12, 14 e 15 do Anexo I da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/5dcb3982-d361-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0004)), incluindo as atividades das agências de câmbio;
+a) Uma empresa que, não sendo uma instituição de crédito, realiza uma ou mais das operações enumeradas nos pontos 2 a 12, 14 e 15 do Anexo I da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0004)), incluindo as atividades das agências de câmbio;
 
-b) Uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/5dcb3982-d361-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0005)), na medida em que exerça atividades de seguro de vida abrangidas por essa diretiva;
+b) Uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0005)), na medida em que exerça atividades de seguro de vida abrangidas por essa diretiva;
 
-c) Uma empresa de investimento na aceção do artigo 4.º, n.º 1, ponto 1, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/5dcb3982-d361-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0006));
+c) Uma empresa de investimento na aceção do artigo 4.º, n.º 1, ponto 1, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0006));
 
 d) Um organismo de investimento coletivo que comercialize as suas ações ou unidades de participação;
 
-e) Um mediador de seguros na aceção do artigo 2.º, ponto 5, da Diretiva 2002/92/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/5dcb3982-d361-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0007)), quando atue no âmbito do seguro de vida e de outros seguros relacionados com investimentos, com exceção do mediador de seguros ligado, definido no ponto 7 desse artigo;
+e) Um mediador de seguros na aceção do artigo 2.º, ponto 5, da Diretiva 2002/92/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0007)), quando atue no âmbito do seguro de vida e de outros seguros relacionados com investimentos, com exceção do mediador de seguros ligado, definido no ponto 7 desse artigo;
 
 f) As sucursais, situadas na União, das instituições financeiras a que se referem as alíneas a) a e), quer a respetiva sede esteja situada num Estado-Membro ou num país terceiro;
 
@@ -22,13 +22,13 @@ f) As sucursais, situadas na União, das instituições financeiras a que se ref
 
 4) «Atividade criminosa»: qualquer tipo de participação criminosa na prática de um dos seguintes crimes graves:
 
-a) Infrações terroristas, infrações relacionadas com um grupo terrorista e infrações relacionadas com atividades terroristas, tal como estabelecido nos títulos II e III da Diretiva (UE) 2017/541 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/5dcb3982-d361-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0008));
+a) Infrações terroristas, infrações relacionadas com um grupo terrorista e infrações relacionadas com atividades terroristas, tal como estabelecido nos títulos II e III da Diretiva (UE) 2017/541 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0008));
 
 b) Qualquer das infrações a que se refere o artigo 3.º, n.º 1, alínea a), da Convenção das Nações Unidas contra o Tráfico Ilícito de Estupefacientes e Substâncias Psicotrópicas, de 1988;
 
-c) As atividades de organizações criminosas, tal como definidas no artigo 1.º, ponto 1), da Decisão-Quadro 2008/841/JAI do Conselho ([^9^](http://publications.europa.eu/resource/cellar/5dcb3982-d361-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0009));
+c) As atividades de organizações criminosas, tal como definidas no artigo 1.º, ponto 1), da Decisão-Quadro 2008/841/JAI do Conselho ([^9^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0009));
 
-d) A fraude lesiva dos interesses financeiros da União, pelo menos a fraude grave, na aceção do artigo 1.º, n.º 1, e do artigo 2.º, n.º 1, da Convenção relativa à proteção dos interesses financeiros das Comunidades ([^10^](http://publications.europa.eu/resource/cellar/5dcb3982-d361-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0010));
+d) A fraude lesiva dos interesses financeiros da União, pelo menos a fraude grave, na aceção do artigo 1.º, n.º 1, e do artigo 2.º, n.º 1, da Convenção relativa à proteção dos interesses financeiros das Comunidades ([^10^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0010));
 
 e) A corrupção;
 

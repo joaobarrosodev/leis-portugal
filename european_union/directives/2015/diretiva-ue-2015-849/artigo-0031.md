@@ -34,11 +34,9 @@ a) Às autoridades competentes e às UIF, sem restrições;
 
 b) Às entidades obrigadas, no quadro da diligência quanto à clientela em conformidade com o capítulo II;
 
-c) Às pessoas singulares ou coletivas que possam provar um interesse legítimo;
+c) Às pessoas singulares ou coletivas que possam provar um interesse legítimo em aceder às informações sobre os beneficiários efetivos.
 
-d) Às pessoas singulares ou coletivas que apresentem um pedido escrito em relação a um fundo fiduciário ou outro centro de interesses coletivos sem personalidade jurídica similar que possua ou detenha uma participação de controlo em qualquer entidade societária ou pessoa coletiva diferente das referidas no artigo 30.º, n.º 1, através de participação direta ou indireta, como a detenção de ações ao portador, ou do exercício de um controlo por outros meios.
-
-As informações a que as pessoas singulares ou coletivas referidas no primeiro parágrafo, alíneas c) e d), podem ter acesso consistem no nome, mês e ano de nascimento, país de residência e de nacionalidade do beneficiário efetivo, bem como na natureza e extensão do interesse económico detido.
+As informações acessíveis às pessoas singulares ou coletivas referidas na alínea c) do primeiro parágrafo consistem no nome, no mês e ano de nascimento e no país de residência e nacionalidade do beneficiário efetivo, bem como na natureza e extensão do interesse benéfico detido.
 
 Os Estados-Membros podem, sob determinadas condições a determinar pelo direito nacional, prever o acesso a informações adicionais que permitam identificar o beneficiário efetivo. Essas informações adicionais devem incluir, pelo menos, a data de nascimento ou os dados de contacto, em conformidade com as normas relativas à proteção de dados. Os Estados-Membros podem prever um acesso mais vasto às informações contidas no registo, em conformidade com o respetivo direito nacional.
 
