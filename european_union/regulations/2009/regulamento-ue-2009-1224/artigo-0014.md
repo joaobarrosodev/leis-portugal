@@ -20,11 +20,25 @@ f) Quantidades estimadas de cada espécie expressas em quilogramas de peso vivo 
 
 g) Número de operações de pesca.
 
-3. A margem de tolerância autorizada na estimativa das quantidades de peixe mantidas a bordo, expressas em quilogramas, é de 10 % do valor inscrito no diário de pesca para todas as espécies.
+3. Comparativamente às quantidades desembarcadas ou ao resultado de uma inspeção, a margem de tolerância autorizada nas estimativas das quantidades de peixe mantidas a bordo inscritas no diário de pesca, expressas em quilogramas, é de 10 % para cada espécie.
 
-4. Os capitães dos navios de pesca da União registam nos seus diários de pesca, para as espécies não sujeitas à obrigação de desembarque, todas as devoluções estimadas em mais de 50 kg de equivalente peso vivo em volume.
+A margem de tolerância autorizada para as espécies mantidas a bordo cuja quantidade não exceda 100 kg de equivalente peso vivo é de 20 % por cada espécie.
 
-Os capitães dos navios de pesca da União registam igualmente nos seus diários de pesca todas as devoluções estimadas em volume, para as espécies não sujeitas à obrigação de desembarque nos termos do artigo 15.º, n.^os^ 4 e 5, do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/c37598cc-d5a8-11ee-b9d9-01aa75ed71a1.0001.02/DOC_1#E0002)).
+4.
+
+Em derrogação do n.º 3, no caso das pescarias referidas no artigo 15, n.º 1, alínea a), primeiro e terceiro travessões, do Regulamento (UE) n.º 1380/2013, relativamente às espécies desembarcadas que não são separadas, e no caso das pescas de tunídeos tropicais com rede de cerco com retenida para espécies desembarcadas que não são separadas, são aplicáveis as seguintes margens de tolerância:
+
+a) No caso de desembarques em portos designados e sob reserva de condições adicionais relativas ao desembarque e à pesagem das capturas, a fim de assegurar uma declaração exata das capturas:
+
+i) para as espécies que representem um valor igual ou superior a 2 % em quilogramas de peso vivo de todas as espécies desembarcadas, a margem de tolerância autorizada nas estimativas das quantidades de peixe mantidas a bordo inscritas no diário de pesca, expressas em quilogramas, é de 10 % da quantidade total de todas as espécies inscritas no diário de pesca, para cada espécie,
+
+ii) para as espécies que representem um valor igual ou inferior a 2 % em quilogramas de peso vivo de todas as espécies desembarcadas, a margem de tolerância autorizada nas estimativas das quantidades de peixe mantidas a bordo inscritas no diário de pesca, expressas em quilogramas, é de 200 kg ou 0,5 % da quantidade total de todas as espécies inscritas no diário de pesca, para cada espécie, consoante o que for maior.
+
+b) No caso de desembarques que não os referidos na alínea a):
+
+i) para as espécies que representem um valor igual ou superior a 2 % em quilogramas de peso vivo de todas as espécies desembarcadas, a margem de tolerância autorizada nas estimativas das quantidades de peixe mantidas a bordo inscritas no diário de pesca, expressas em quilogramas, é de 10 % para cada espécie,
+
+ii) para as espécies que representem um valor igual ou inferior a 2 % em quilogramas de peso vivo de todas as espécies desembarcadas, a margem de tolerância autorizada nas estimativas das quantidades de peixe mantidas a bordo inscritas no diário de pesca, expressas em quilogramas, é de 200 kg ou 20 % para cada espécie inscrita no diário de pesca, consoante o que for maior.
 
 5.
 

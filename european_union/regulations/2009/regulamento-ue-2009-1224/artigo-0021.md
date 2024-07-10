@@ -2,7 +2,9 @@
 
 1. Sem prejuízo das disposições específicas contidas nos planos plurianuais, os capitães dos navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de comprimento de fora a fora igual ou superior a 10 metros envolvidos numa operação de transbordo preenchem uma declaração de transbordo, indicando especificamente todas as quantidades de cada espécie transbordadas ou recebidas superiores a 50 kg de equivalente peso vivo.
 
-2. A declaração de transbordo referida no n.º 1 deve conter, pelo menos, as seguintes informações:
+2.
+
+A declaração de transbordo referida no n.º 1 deve conter, pelo menos, as seguintes informações:
 
 a) Número de identificação externa e nome dos navios de pesca transbordador e receptor;
 
@@ -14,9 +16,11 @@ d) Porto de destino do navio receptor;
 
 e) Porto de transbordo designado.
 
-3. A margem de tolerância autorizada na estimativa das quantidades de peixe transbordadas ou recebidas, expressas em quilogramas, é de 10 % do valor inscrito na declaração de transbordo para todas as espécies.
+3. Comparativamente às quantidades desembarcadas ou ao resultado de uma inspeção, a margem de tolerância autorizada nas estimativas das quantidades de peixe mantidas a bordo inscritas na declaração de transbordo, expressas em quilogramas, é a estabelecida no artigo 14.º, n.^os^ 3 e 4.
 
-4. Os capitães dos navios transbordador e receptor apresentam a declaração de transbordo o mais rapidamente possível e o mais tardar 48 horas após o transbordo:
+4.
+
+Os capitães dos navios transbordador e receptor apresentam a declaração de transbordo o mais rapidamente possível e o mais tardar 48 horas após o transbordo:
 
 a) Ao(s) respectivo(s) Estado(s)-Membro(s) de pavilhão; e
 
