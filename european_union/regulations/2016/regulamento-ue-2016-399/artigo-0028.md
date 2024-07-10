@@ -1,13 +1,15 @@
-###### Artigo 28.º — Procedimento específico nos casos que exijam ação imediata
+###### Artigo 28.º
 
-1. Caso uma ameaça grave à ordem pública ou à segurança interna de um Estado-Membro exija uma ação imediata, o Estado-Membro em causa pode reintroduzir, a título excecional e de forma imediata, o controlo nas fronteiras internas por um período limitado até dez dias.
+Mecanismo específico caso uma emergência de saúde pública em grande escala ponha em risco o funcionamento global do espaço sem controlo nas fronteiras internas
 
-2. Caso reintroduza o controlo nas fronteiras internas, o Estado-Membro em causa notifica simultaneamente desse facto os demais Estados-Membros e a Comissão, comunicando-lhes as informações a que se refere o artigo 27.º, n.º 1, e os motivos que justificam a aplicação do procedimento previsto no presente artigo. A Comissão pode consultar os outros Estados-Membros imediatamente após a receção da notificação.
+1. Se a Comissão definir que existe uma emergência de saúde pública em grande escala que afeta vários Estados-Membros, pondo em risco o funcionamento global do espaço sem controlo nas fronteiras internas, pode apresentar uma proposta ao Conselho para que adote uma decisão de execução que autorize a reintrodução do controlo fronteiriço pelos Estados-Membros, incluindo quaisquer medidas de atenuação a estabelecer a nível nacional e da União, caso as medidas disponíveis a que se referem os artigos 21.º-A e 23.º não sejam suficientes para dar resposta à emergência de saúde pública em grande escala. Os Estados-Membros podem solicitar à Comissão que apresente ao Conselho tal proposta.
 
-3. Se a ameaça grave à ordem pública ou à segurança interna se prolongar para além do período previsto no n.º 1 do presente artigo, o Estado-Membro pode decidir prolongar o controlo nas fronteiras internas por períodos renováveis não superiores a 20 dias. Ao fazê-lo, o Estado-Membro em causa deve ter em conta os critérios a que se refere o artigo 26.º, incluindo uma avaliação atualizada da necessidade e da proporcionalidade da medida, e deve ter em conta quaisquer novos elementos.
+2. A decisão de execução do Conselho referida no n.º 1 abrange um período máximo de seis meses e pode ser renovada enquanto a emergência de saúde pública em grande escala persistir, com base numa proposta da Comissão, por períodos adicionais não superiores a seis meses, tendo em conta a revisão a que se refere o n.º 4.
 
-Caso haja uma decisão de prorrogação, aplica-se, com as necessárias adaptações, o disposto no artigo 27.º, n.^os^ 4 e 5, e efetuam-se consultas sem demora após a decisão de prorrogação ter sido notificada à Comissão e aos Estados-Membros.
+3. Caso os Estados-Membros reintroduzam ou prorroguem o controlo fronteiriço devido à emergência de saúde pública em grande escala a que se refere o n.º 1, esse controlo fronteiriço baseia-se na decisão de execução do Conselho referida no n.º 1 a partir da sua data de entrada em vigor.
 
-4. Sem prejuízo do artigo 25.º, n.º 4, a duração total da reintrodução do controlo nas fronteiras internas, com base no período inicial previsto no n.º 1 do presente artigo e suas prorrogações nos termos do n.º 3 do presente artigo, não pode exceder dois meses.
+4. A Comissão analisa regularmente a evolução da emergência de saúde pública em grande escala a que se refere o n.º 1, bem como o impacto das medidas adotadas em conformidade com a decisão de execução do Conselho a que se refere esse número, a fim de avaliar se essas medidas continuam a justificar-se e, em caso negativo, propor a supressão do controlo fronteiriço nas fronteiras internas o mais rapidamente possível.
 
-5. A Comissão informa sem demora o Parlamento Europeu das notificações efetuadas nos termos do presente artigo.
+5. Os Estados-Membros notificam imediatamente o Parlamento Europeu, o Conselho, a Comissão e os demais Estados-Membros de uma reintrodução do controlo fronteiriço, em conformidade com a decisão a que se refere o n.º 1.
+
+6. Os Estados-Membros podem tomar outras medidas, conforme referido no artigo 23.º, para limitar o âmbito do controlo fronteiriço nas fronteiras internas. A Comissão tem essas medidas em conta na análise a que se refere o n.º 4 do presente artigo.

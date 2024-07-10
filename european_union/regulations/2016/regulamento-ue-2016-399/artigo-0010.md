@@ -20,4 +20,8 @@ Não é obrigatório estabelecer corredores separados indicados pelo painel repr
 
 Os Estados-Membros podem modificar as indicações desses painéis, se necessário, em função das circunstâncias locais.
 
+3-A. Sempre que os Estados-Membros decidam utilizar cancelas eletrónicas, sistemas de *self-service* ou sistemas automatizados de controlo nas fronteiras, devem utilizar os painéis de sinalização previstos no anexo III, parte D, para identificar os corredores respetivos.
+
+3-B. Sempre que os Estados-Membros decidam estabelecer programas nacionais de facilitação, em conformidade com o artigo 8.º-D, podem decidir utilizar corredores reservados para os nacionais de países terceiros que beneficiam desses programas nacionais de facilitação. Utilizam os painéis de sinalização previstos no anexo III, parte E, para identificar os respetivos corredores.
+
 4. Em caso de desequilíbrio temporário do fluxo de tráfego num determinado ponto de passagem de fronteira, as regras de utilização dos diferentes corredores podem ser suspensas pelas autoridades competentes durante o período de tempo necessário ao restabelecimento do equilíbrio.

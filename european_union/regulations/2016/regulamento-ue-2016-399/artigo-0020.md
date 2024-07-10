@@ -1,8 +1,10 @@
 ###### Artigo 20.º — Regras específicas de controlo para determinadas categorias de pessoas
 
-1. As regras específicas previstas no anexo VII aplicar-se-ão ao controlo das seguintes categorias de pessoas:
+1.
 
-a) Chefes de Estado e membros das respetivas delegações;
+As regras específicas previstas no anexo VII aplicar-se-ão ao controlo das seguintes categorias de pessoas:
+
+a) Chefes de Estado, Chefes de Governo e membros de governos nacionais e respetivos cônjuges que os acompanham, membros das respetivas delegações oficiais e monarcas e outros membros eminentes de famílias reais;
 
 b) Pilotos e outros tripulantes de aeronaves;
 

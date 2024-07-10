@@ -1,35 +1,9 @@
 ###### Artigo 11.º — Aposição de carimbo nos documentos de viagem
 
-1. Os documentos de viagem dos nacionais de países terceiros são objeto de aposição sistemática de carimbo de entrada e de saída. Um carimbo de entrada ou de saída é aposto nomeadamente:
+1. Sempre que expressamente previsto no seu direito nacional, os Estados-Membros podem carimbar à entrada e à saída os documentos de viagem dos nacionais de países terceiros titulares de um título de residência ou de um visto de longa duração emitidos por esse mesmo Estado-Membro.
 
-a) Nos documentos com visto válido que permitem a passagem da fronteira por nacionais de países terceiros;
+2. Os documentos de viagem de nacionais de países terceiros que sejam titulares de um Documento de Trânsito Ferroviário Facilitado, emitido em conformidade com o Regulamento (CE) n.º 693/2003, devem ser carimbados à entrada e à saída. Além disso, os documentos de viagem de nacionais de países terceiros que sejam titulares de um Documento de Trânsito Facilitado válido, emitido em conformidade com o Regulamento (CE) n.º 693/2003, e que viajem de comboio e não desembarquem no território de um Estado-Membro são carimbados à entrada e à saída.
 
-b) Nos documentos que permitem a passagem da fronteira pelos nacionais de países terceiros para os quais um Estado-Membro emitiu um visto na fronteira;
+3. Os documentos de viagem dos nacionais de países terceiros que entrem ou saiam, com base num visto nacional para estadas de curta duração emitido para uma ou duas entradas, do território dos Estados-Membros que ainda não aplicam integralmente o acervo de Schengen, mas que executam o SES, são carimbados à entrada e à saída.
 
-c) Nos documentos que permitem a passagem da fronteira pelos nacionais de países terceiros que não estão sujeitos a visto.
-
-2. Os documentos de viagem dos nacionais de países terceiros que sejam membros da família de um cidadão da União aos quais se aplique a Diretiva 2004/38/CE, mas que não apresentem o cartão de residência previsto nessa diretiva, são objeto de aposição de carimbo de entrada e de saída.
-
-Os documentos de viagem dos nacionais de países terceiros que sejam membros da família de nacionais de países terceiros que gozem do direito à livre circulação ao abrigo do direito da União, mas que não apresentem o cartão de residência previsto na Diretiva 2004/38/CE, são objeto de aposição de carimbo de entrada e de saída.
-
-3. Não é aposto carimbo de entrada e de saída:
-
-a) Nos documentos de viagem de chefes de Estado ou personalidades cuja chegada tenha sido anunciada oficialmente por via diplomática, com antecedência;
-
-b) Nas licenças de voo ou nos certificados de tripulante dos tripulantes de aeronaves;
-
-c) Nos documentos de viagem de marítimos que apenas permaneçam no território de um Estado-Membro na zona do porto de escala durante a escala do navio;
-
-d) Nos documentos de viagem de tripulantes e passageiros de navios de cruzeiro que não estejam sujeitos a controlos nas fronteiras em conformidade com o ponto 3.2.3 do anexo VI;
-
-e) Nos documentos que permitem a passagem da fronteira dos nacionais de Andorra, do Mónaco e de São Marino;
-
-f) Nos documentos de viagem das tripulações dos comboios internacionais de passageiros e de mercadorias;
-
-g) Nos documentos de viagem dos nacionais de países terceiros que apresentem um cartão de residência previsto na Diretiva 2004/38/CE.
-
-A pedido do nacional de um país terceiro pode ser dispensada, a título excecional, a aposição do carimbo de entrada ou de saída quando tal aposição lhe possa causar graves dificuldades. Nestes casos, a entrada ou saída deve ser comprovada numa folha separada, mencionando o nome e o número do passaporte da pessoa em questão. Essa folha é entregue ao nacional do país terceiro. As autoridades competentes dos Estados-Membros podem manter estatísticas desses casos excecionais e fornecê-las à Comissão.
-
-4. As regras práticas da aposição de carimbo são estabelecidas no anexo IV.
-
-5. Sempre que possível, os nacionais de países terceiros são informados da obrigação do guarda de fronteira de carimbar os seus documentos de viagem à entrada e à saída, mesmo no caso de simplificação dos controlos nos termos do artigo 9.º.
+4. As modalidades práticas da aposição de carimbo figuram no anexo IV.

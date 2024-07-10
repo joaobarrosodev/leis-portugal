@@ -1,9 +1,23 @@
-###### Artigo 25.º — Quadro geral para a reintrodução temporária do controlo nas fronteiras internas
+###### Artigo 25.º
 
-1. Em caso de ameaça grave à ordem pública ou à segurança interna de um Estado-Membro no espaço sem controlos nas fronteiras internas, esse Estado-Membro pode reintroduzir, a título excecional, o controlo em todas ou algumas partes específicas das suas fronteiras internas, por um período limitado não superior a 30 dias, ou pelo período de duração previsível da ameaça grave se a duração desta exceder 30 dias. O alcance e a duração da reintrodução temporária do controlo nas fronteiras internas não devem exceder o estritamente necessário para dar resposta à ameaça grave.
+Quadro geral para a reintrodução temporária ou prorrogação do controlo fronteiriço nas fronteiras internas
 
-2. O controlo nas fronteiras internas só pode ser reintroduzido em último recurso e de acordo com os artigos 27.º, 28.º e 29.º. Os critérios enumerados, respetivamente, nos artigos 26.º e 30.º devem ser tidos em conta caso seja prevista uma decisão sobre a reintrodução do controlo nas fronteiras internas ao abrigo, respetivamente, dos artigos 27.º, 28.º ou 29.º.
+1. Em caso de ameaça grave à ordem pública ou à segurança interna de um Estado-Membro, no espaço sem controlo nas fronteiras internas, esse Estado-Membro pode reintroduzir, a título excecional, o controlo fronteiriço em todas ou algumas partes específicas das suas fronteiras internas.
 
-3. Se a ameaça grave à ordem pública ou à segurança interna no Estado-Membro em causa persistir para além do período previsto no n.º 1 do presente artigo, esse Estado-Membro pode prolongar o controlo nas suas fronteiras internas, no respeito pelos critérios a que se refere o artigo 26 e de acordo com o artigo 27.º, com base nas mesmas razões que as previstas no n.º 1 do presente artigo e, tendo em conta eventuais novos elementos, por períodos renováveis não superiores a 30 dias.
+Uma ameaça grave para a ordem pública ou a segurança interna pode ser considerada como tendo origem, nomeadamente:
 
-4. A duração total da reintrodução do controlo nas fronteiras internas, incluindo quaisquer prorrogações previstas no n.º 3 do presente artigo, não pode exceder seis meses. Em circunstâncias excecionais, como referido no artigo 29.º, esse período total pode ser prorrogado pelo prazo máximo de dois anos nos termos do n.º 1 desse artigo.
+a) Em incidentes ou ameaças terroristas, e ameaças relacionadas com a criminalidade grave e organizada;
+
+b) Em emergências de saúde pública em grande escala;
+
+c) Numa situação excecional caracterizada por movimentos súbitos não autorizados em grande escala de nacionais de países terceiros entre Estados-Membros, que exerça uma pressão significativa sobre os recursos e as capacidades globais de autoridades competentes bem preparadas e que seja suscetível de pôr em risco o funcionamento global do espaço sem controlo nas fronteiras internas, tal como demonstrado pela análise das informações e por todos os dados disponíveis, designadamente os provenientes de agências competentes da União;
+
+d) Em eventos internacionais de grande escala ou visibilidade.
+
+2. Em todos os casos, o controlo fronteiriço nas fronteiras internas é reintroduzido apenas como uma medida de último recurso. O alcance e a duração da reintrodução temporária do controlo fronteiriço não podem exceder o estritamente necessário para dar resposta à ameaça grave detetada.
+
+O controlo fronteiriço só pode ser reintroduzido ou prorrogado nos termos dos artigos 25.º-A e 28.º caso um Estado-Membro tenha determinado que essa medida é necessária e proporcionada, tendo em conta os critérios a que se refere o artigo 26.º, n.º 1, e, caso esse controlo seja prorrogado, tendo também em conta a avaliação dos riscos a que se refere o artigo 26.º, n.º 2. O controlo fronteiriço pode igualmente ser reintroduzido nos termos do artigo 29.º, tendo em conta os critérios a que se refere o artigo 30.º.
+
+3. Caso a mesma ameaça grave persista, o controlo fronteiriço nas fronteiras internas pode ser prorrogado nos termos dos artigos 25.º-A ou 29.º, ou, se a ameaça estiver relacionada com emergências de saúde pública em grande escala, nos termos do artigo 28.º.
+
+Considera-se que persiste a mesma ameaça grave caso a justificação apresentada pelo Estado-Membro para a prorrogação do controlo fronteiriço se baseie nos mesmos motivos que justificaram a reintrodução inicial do controlo fronteiriço.

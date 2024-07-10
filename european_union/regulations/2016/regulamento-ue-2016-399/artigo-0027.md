@@ -1,31 +1,33 @@
-###### Artigo 27.º — Procedimento para a reintrodução temporária do controlo nas fronteiras internas ao abrigo do artigo 25.º
+###### Artigo 27.º
 
-1. Caso um Estado-Membro preveja reintroduzir o controlo nas fronteiras internas ao abrigo do artigo 25.º, notifica do facto os demais Estados-Membros e a Comissão o mais tardar quatro semanas antes da reintrodução prevista, ou num prazo mais curto se as circunstâncias que justificam essa reintrodução forem conhecidas menos de quatro semanas antes da data de reintrodução prevista. Para esse efeito, o Estado-Membro em causa faculta as seguintes informações:
+Notificação da reintrodução temporária ou da prorrogação do controlo fronteiriço nas fronteiras internas e avaliação de riscos
 
-a) Os motivos da reintrodução prevista, incluindo todos os dados pertinentes que especifiquem os factos que constituem uma ameaça grave à ordem pública ou à segurança interna no Estado-Membro;
+1.
 
-b) O alcance da reintrodução prevista, indicando a(s) parte(s) das fronteiras internas em que deve ser restabelecido o controlo nas fronteiras internas;
+As notificações dos Estados-Membros relativas à reintrodução ou à prorrogação do controlo fronteiriço nas fronteiras internas incluem as seguintes informações:
+
+a) Os motivos da reintrodução ou da prorrogação, incluindo todos os dados pertinentes que especifiquem os factos que constituem uma ameaça grave para a ordem pública ou a segurança interna no Estado-Membro;
+
+b) O alcance da reintrodução ou da prorrogação prevista, indicando a(s) parte(s) das fronteiras internas em que deve ser reintroduzido ou prorrogado o controlo fronteiriço;
 
 c) A denominação dos postos de passagem autorizados;
 
-d) A data e a duração da reintrodução prevista;
+d) A data e a duração da reintrodução ou da prorrogação prevista;
 
-e) Se for caso disso, as medidas a tomar pelos demais Estados-Membros.
+e) A avaliação da necessidade e da proporcionalidade a que se refere o artigo 26.º, n.º 1, e, em caso de prorrogação, o artigo 26.º, n.º 2;
 
-Uma notificação ao abrigo do primeiro parágrafo pode igualmente ser apresentada em conjunto por dois ou mais Estados-Membros.
+f) Se for caso disso, as medidas a tomar por outros Estados-Membros.
 
-Se necessário, a Comissão pode solicitar informações adicionais ao Estado(s)-Membro(s) em causa.
+Uma notificação pode ser apresentada em conjunto por dois ou mais Estados-Membros.
 
-2. Em simultâneo com a sua notificação aos outros Estados-Membros e à Comissão nos termos do n.º 1, as informações a que se refere esse número são transmitidas ao Parlamento Europeu e ao Conselho.
+Os Estados-Membros apresentam a notificação com base no modelo a definir pela Comissão nos termos do n.º 6.
 
-3. O Estado-Membro que proceda a uma notificação nos termos do n.º 1 pode decidir, se necessário e em conformidade com o direito nacional, classificar parte das informações.
+2. Caso o controlo fronteiriço esteja em vigor há seis meses nos termos do artigo 25.º-A, n.º 5, qualquer notificação subsequente para a prorrogação desse controlo inclui uma avaliação de riscos. A avaliação de riscos apresenta a escala e a evolução prevista da ameaça grave, em especial a duração prevista da mesma, bem como os troços das fronteiras internas que podem ser afetados e as informações relativas às medidas de coordenação com os outros Estados-Membros afetados ou suscetíveis de serem afetados pelo controlo fronteiriço nas fronteiras internas.
 
-Tal classificação não deve obstar à disponibilização das informações pela Comissão ao Parlamento Europeu. A transmissão e o tratamento de informações e documentos ao Parlamento Europeu nos termos do presente artigo deve respeitar as regras relativas ao envio e tratamento de informações classificadas aplicáveis entre o Parlamento Europeu e a Comissão.
+3. Caso os Estados-Membros reintroduzam ou prorroguem o controlo fronteiriço devido a uma situação a que se refere o artigo 25.º, n.º 1, alínea c), a avaliação exigida no n.º 1, alínea e), do presente artigo inclui igualmente uma avaliação de riscos e informações sobre os movimentos não autorizados e imprevistos em grande escala, incluindo quaisquer informações obtidas junto das agências competentes da União, em consonância com os respetivos mandatos, bem como análises de dados dos sistemas de informação pertinentes.
 
-4. Na sequência de notificação por um Estado-Membro ao abrigo do n.º 1, e tendo em vista a consulta prevista no n.º 5, a Comissão ou um Estado-Membro podem emitir parecer, sem prejuízo do artigo 72.º do TFUE.
+4. O Estado-Membro em causa faculta quaisquer informações adicionais a pedido da Comissão, nomeadamente sobre as medidas de coordenação com os Estados-Membros afetados pela prorrogação prevista do controlo fronteiriço nas fronteiras internas, bem como outras informações necessárias para avaliar a eventual utilização das medidas a que se referem os artigos 23.º e 23.º-A.
 
-Se, com base nas informações contidas na notificação ou em quaisquer informações adicionais que tenha recebido, tiver dúvidas quanto à necessidade ou à proporcionalidade da reintrodução prevista do controlo nas fronteiras internas, ou se considerar apropriada uma consulta sobre qualquer aspeto da notificação, a Comissão emite um parecer para esse efeito.
+5. Os Estados-Membros não são obrigados a facultar todas as informações a que se referem os n.^os^ 1 a 4 do presente artigo em casos justificados por razões que se prendem com a segurança pública, tendo em conta a confidencialidade das investigações em curso. O Estado-Membro que envie uma notificação nos termos do n.º 1 ou 2 pode decidir, se necessário e em conformidade com o direito nacional, classificar a totalidade ou partes das informações notificadas, nomeadamente as avaliações de riscos. Essa classificação não impede o acesso às informações, através de canais adequados e seguros, pelos demais Estados-Membros afetados pela reintrodução temporária do controlo fronteiriço nas fronteiras internas. A classificação de informações não pode obstar à disponibilização das informações pelos Estados-Membros ao Parlamento Europeu. A transmissão e o tratamento de informações e documentos ao Parlamento Europeu nos termos do presente artigo não incluem as avaliações de riscos referidas no n.º 2 e devem respeitar as regras relativas ao envio e tratamento de informações classificadas.
 
-5. As informações referidas no n.º 1 e qualquer parecer da Comissão ou de um Estado-Membro nos termos do n.º 4 são objeto de consulta, incluindo, se necessário, reuniões conjuntas, entre o Estado-Membro que prevê reintroduzir o controlo nas fronteiras internas, os outros Estados-Membros, em especial os Estados-Membros diretamente afetados por essas medidas, e a Comissão, com vista a organizar, se for caso disso, a cooperação mútua entre os Estados-Membros e a examinar a proporcionalidade das medidas em relação aos factos que originaram a reintrodução do controlo nas fronteiras e à ameaça à ordem pública ou à segurança interna.
-
-6. A consulta prevista no n.º 5 deve realizar-se pelo menos dez dias antes da data prevista para a reintrodução do controlo nas fronteiras.
+6. A Comissão adota um ato de execução para estabelecer o modelo a que se refere o n.º 1, terceiro parágrafo, do presente artigo e disponibiliza-o em linha. O referido ato de execução é adotado pelo procedimento de exame a que se refere o artigo 38.º, n.º 2.

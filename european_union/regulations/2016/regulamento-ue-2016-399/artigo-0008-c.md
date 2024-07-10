@@ -1,0 +1,3 @@
+###### Artigo 8.º-C — Normas aplicáveis aos sistemas automatizados de controlo nas fronteiras
+
+Os sistemas automatizados de controlo nas fronteiras devem, na medida do possível, ser concebidos de forma a poderem ser usados por todas as pessoas, com exceção das crianças com menos de 12 anos de idade. Devem também ser concebidos de forma a respeitarem plenamente a dignidade humana, em especial quando estão envolvidas pessoas vulneráveis. Sempre que os Estados-Membros decidam utilizar sistemas automatizados de controlo nas fronteiras, devem assegurar a presença de pessoal em número suficiente para assistir as pessoas na utilização desses sistemas.

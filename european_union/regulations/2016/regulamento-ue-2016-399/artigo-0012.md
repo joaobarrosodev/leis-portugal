@@ -1,19 +1,13 @@
-###### Artigo 12.º — Presunção quanto ao cumprimento das condições de duração da estada
+###### Artigo 12.º — Presunção quanto ao cumprimento das condições de duração da estada de curta duração
 
-1. Se o documento de viagem de um nacional de um país terceiro não ostentar o carimbo de entrada, as autoridades nacionais competentes podem presumir que o titular não preenche ou deixou de preencher as condições de duração da estada aplicáveis no Estado-Membro em questão.
+1. Sem prejuízo do artigo 12.º-A, se não tiver sido criado um processo individual no SES para um nacional de país terceiro presente no território de um Estado-Membro, ou se o registo de entrada/saída desse nacional de país terceiro não indicar uma data de saída posterior à data de expiração da duração da estada autorizada, as autoridades competentes podem presumir que esse nacional de país terceiro não preenche, ou deixou de preencher, as condições relativas à duração da estada autorizada no território dos Estados-Membros.
 
-2. A presunção a que se refere o n.º 1 pode ser ilidida se o nacional de país terceiro apresentar, por qualquer meio, elementos credíveis, como títulos de transporte ou provas da sua presença fora do território dos Estados-Membros, que demonstrem que respeitou as condições relativas à estada de curta duração.
+2. A presunção a que se refere o n.º 1 do presente artigo não se aplica a um nacional de país terceiro que possa fornecer, por qualquer meio, provas fidedignas de que beneficia do direito de livre circulação ao abrigo do direito da União ou de que é titular de uma título de residência ou de um visto de longa duração. Se for caso disso, aplica-se o artigo 35.º do Regulamento (UE) 2017/2226.
 
-Nestes casos:
+3. A presunção a que se refere o n.º 1 pode ser ilidida se o nacional de país terceiro apresentar, por qualquer meio, provas fidedignas, nomeadamente bilhetes de transporte ou provas da presença fora do território do Estados-Membros, da data de expiração de uma anterior título de residência ou de um visto de longa duração, que demonstrem que respeitou as condições relativas à estada de curta duração.
 
-a) Se o nacional de país terceiro se encontrar no território de um Estado-Membro que aplique o acervo de Schengen na íntegra, as autoridades competentes indicam no documento de viagem desse nacional de país terceiro, em conformidade com o direito e a prática nacionais, a data e o local em que o interessado passou a fronteira externa de um dos Estados-Membros que aplicam o acervo de Schengen na íntegra;
+Se a presunção for ilidida, as autoridades competentes criam no SES, se necessário, um processo individual ou indicam no SES a data em que, e o local onde, o nacional de país terceiro atravessou a fronteira externa de um dos Estados-Membros ou a fronteira interna de um Estado-Membro que ainda não aplica integralmente o acervo de Schengen mas que executa o SES em conformidade com o artigo 20.º do Regulamento (UE) 2017/2226.
 
-b) Se o nacional de país terceiro se encontrar no território de um Estado-Membro em relação ao qual ainda não tenha sido tomada a decisão a que se refere o artigo 3.º, n.º 2, do Ato de Adesão de 2003, o artigo 4.º, n.º 2, do Ato de Adesão de 2005 e o artigo 4.º, n.º 2, do Ato de Adesão de 2011, as autoridades competentes indicam no documento de viagem desse nacional de país terceiro, em conformidade com o direito e a prática nacionais, a data e o local em que o interessado passou a fronteira externa de um tal Estado-Membro.
+4. Caso a presunção referida no n.º 1 não seja ilidida, o nacional de um país terceiro presente no território dos Estados-Membros pode ser repatriado, em conformidade com a Diretiva 2008/115/CE do Parlamento Europeu e do Conselho ([^*5^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0019)).
 
-Para além das indicações referidas nas alíneas a) e b), pode ser dado ao nacional de país terceiro um formulário conforme ao modelo constante do anexo VIII.
-
-Os Estados-Membros informam os restantes Estados-Membros, a Comissão e o Secretariado-Geral do Conselho sobre as respetivas práticas nacionais no que respeita às indicações referidas no presente artigo.
-
-3. Caso não seja ilidida a presunção a que se refere o n.º 1, o nacional do país terceiro pode ser repatriado nos termos da Diretiva 2008/115/CE do Parlamento Europeu e do Conselho [([^28])](http://publications.europa.eu/resource/cellar/42fba6c3-f0c5-11e5-8529-01aa75ed71a1.0019.03/DOC_1#ntr28-L_2016077PT.01000101-E0028), e do direito nacional que dê cumprimento a essa diretiva.
-
-4. As disposições pertinentes dos n.^os^ 1 e 2 aplicam-se, com as necessárias adaptações, na falta do carimbo de saída.
+O nacional de um país terceiro que beneficie do direito de livre circulação ao abrigo do direito da União só pode ser repatriado em conformidade com a Diretiva 2004/38/CE.
