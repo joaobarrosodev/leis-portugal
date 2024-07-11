@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-03-28 | REGULAMENTO (UE) 2022/384 DA COMISSÃO de 4 de março de 2022 |
 | 2022-04-17 | M33 |
 | 2023-12-14 | REGULAMENTO (UE) 2023/2613 |
+| 2024-07-11 | M35 |

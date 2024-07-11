@@ -34,7 +34,7 @@ c) os trabalhadores da instalação de combustão devem mudar de roupa exterior 
 
 6. A combustão de subprodutos animais ou produtos derivados deve ser realizada em condições que impeçam a contaminação cruzada dos alimentos para animais.
 
-1. As instalações de combustão devem ser concebidas, construídas, equipadas e utilizadas de forma a que, mesmo em condições desfavoráveis, os subprodutos animais e os produtos derivados sejam tratados durante, pelo menos, 0,2 segundos a uma temperatura de 850 °C ou durante, pelo menos, 0,2 segundos a uma temperatura de 1 100 °C.
+1. As instalações de combustão devem ser concebidas, construídas, equipadas e utilizadas de forma a que, mesmo em condições desfavoráveis, os subprodutos animais e os produtos derivados sejam tratados durante, pelo menos, dois segundos a uma temperatura de 850 °C ou durante, pelo menos, 0,2 segundos a uma temperatura de 1 100 °C.
 
 2. O gás resultante do processo é aquecido de forma controlada e homogénea durante dois segundos uma temperatura de 850 °C ou durante 0,2 segundos uma temperatura de 1 100 °C.
 
