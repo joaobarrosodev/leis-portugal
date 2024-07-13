@@ -126,6 +126,8 @@
 
 [Artigo 43.º — Regime transitório para o pessoal docente](artigo-0043.md)
 
+[Artigo 43.º-A — Mapa de pessoal residual](artigo-0043-a.md)
+
 [Artigo 44.º — Entrada em vigor](artigo-0044.md)
 
 [Assinatura](assinatura.md)
