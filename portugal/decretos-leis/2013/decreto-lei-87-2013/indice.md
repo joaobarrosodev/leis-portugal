@@ -17,3 +17,5 @@
 [Artigo 7.º — Regime de instalação](artigo-0007.md)
 
 [Artigo 8.º — Produção de efeitos](artigo-0008.md)
+
+[Assinatura](assinatura.md)
