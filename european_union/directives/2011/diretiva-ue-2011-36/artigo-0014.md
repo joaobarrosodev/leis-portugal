@@ -1,0 +1,9 @@
+###### Artigo 14.º — Assistência e apoio a vítimas que sejam crianças
+
+1. Os Estados-Membros tomam as medidas necessárias para assegurar que as medidas específicas de assistência e apoio às crianças que sejam vítimas de tráfico de seres humanos, a curto e a longo prazo, para a sua recuperação física e psicossocial, sejam tomadas após uma avaliação individual das circunstâncias específicas de cada uma dessas crianças, atendendo às suas opiniões, necessidades e preocupações, com vista a encontrar uma solução duradoura para a criança, incluindo programas de apoio à sua transição para a emancipação e para a idade adulta, a fim de evitar que volte a ser vítima de tráfico. Num período razoável, os Estados-Membros devem providenciar o acesso à educação para as vítimas que sejam crianças e para os filhos de vítimas que recebam assistência e apoio nos termos do artigo 11.º, ao abrigo do respetivo direito nacional.
+
+2. Os Estados-Membros nomeiam um tutor ou representante para uma criança vítima de tráfico de seres humanos a partir do momento em que a mesma seja identificada pelas autoridades caso, por força do direito nacional, os titulares da responsabilidade parental estejam impedidos de assegurar o superior interesse da criança e/ou de a representar, devido a um conflito de interesses entre eles e a criança. Os Estados-Membros asseguram que, em caso de conflito de interesses entre o tutor ou representante e a criança vítima de tráfico, seja nomeado um outro tutor ou representante.
+
+3. Os Estados-Membros tomam medidas para prestar assistência e apoio às famílias das crianças vítimas de tráfico de seres humanos, se for caso disso e possível, quando a família se encontrar no respetivo território. Em especial, se for caso disso e possível, os Estados-Membros aplicam à família o artigo 4.º da Diretiva 2012/29/UE.
+
+4. O presente artigo é aplicável sem prejuízo do artigo 11.º.

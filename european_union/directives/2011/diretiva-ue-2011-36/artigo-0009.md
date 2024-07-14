@@ -1,0 +1,9 @@
+###### Artigo 9.º — Investigação e acção penal
+
+1. Os Estados-Membros asseguram que a investigação ou o exercício da ação penal relativamente a infrações referidas nos artigos 2.º e 3.º e no artigo 18.º-A, n.º 1, não dependam de queixa ou acusação por parte da vítima e que a ação penal pode prosseguir mesmo que a vítima retire a sua declaração.
+
+2. Os Estados-Membros devem tomar as medidas necessárias para permitir, caso a natureza do acto o exija, o exercício da acção penal relativamente a infracções referidas nos artigos 2.º e 3.º durante um período de tempo suficiente após a vítima ter atingido a maioridade.
+
+3. Os Estados-Membros tomam as medidas necessárias para assegurar que as pessoas, unidades ou serviços responsáveis pela investigação ou pelo exercício da ação penal relativamente a infrações referidas nos artigos 2.º e 3.º recebam a formação adequada. Os Estados-Membros asseguram que as pessoas, unidades ou serviços responsáveis pela investigação ou pelo exercício da ação penal relativamente a infrações referidas nos artigos 2.º e 3.º, se essas infrações forem cometidas ou facilitadas através das tecnologias da informação ou da comunicação, disponham de competências e capacidades tecnológicas adequadas. Os Estados-Membros são incentivados a criar unidades especializadas no âmbito dos serviços responsáveis pela aplicação da lei e pelo exercício da ação penal, se for caso disso e em conformidade com os respetivos sistemas jurídicos nacionais.
+
+4. Os Estados-Membros devem tomar as medidas necessárias para garantir que as pessoas, unidades ou serviços responsáveis pela investigação ou pelo exercício da acção penal relativamente a infracções referidas nos artigos 2.º e 3.º tenham acesso a instrumentos de investigação eficazes, como os que são utilizados nos casos de criminalidade organizada e outros crimes graves.
