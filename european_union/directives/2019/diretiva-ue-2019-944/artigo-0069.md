@@ -4,4 +4,4 @@
 
 2. Até 31 de dezembro de 2025, a Comissão reexamina a aplicação da presente diretiva e apresenta um relatório ao Parlamento Europeu e ao Conselho. Se for caso disso, a Comissão apresenta uma proposta legislativa juntamente com o relatório ou na sequência deste.
 
-O reexame deve avaliar, nomeadamente, se os clientes, especialmente os mais vulneráveis ou em situação de carência energética, se encontram protegidos de forma adequada ao abrigo da presente diretiva.
+O reexame efetuado pela Comissão deve, em particular, avaliar a qualidade do serviço oferecido aos clientes finais, bem como a questão de saber se os clientes, especialmente os clientes vulneráveis e os clientes afetados pela pobreza energética, estão adequadamente protegidos ao abrigo da presente diretiva.

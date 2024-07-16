@@ -6,11 +6,11 @@ As entidades reguladoras têm as seguintes obrigações:
 
 a) Estabelecer ou aprovar, mediante critérios transparentes, as tarifas de transporte ou distribuição, ou as suas metodologias, ou ambas;
 
-a-A) Cumprir as obrigações previstas no artigo 3.º, no artigo 5.º, n.º 7, e nos artigos 14.º a 17.º do Regulamento (UE) 2022/869 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/f56a7e86-f764-11ec-b94a-01aa75ed71a1.0020.02/DOC_1#E0012));
+a-A) Cumprir as obrigações previstas no artigo 3.º, no artigo 5.º, n.º 7, e nos artigos 14.º a 17.º do Regulamento (UE) 2022/869 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0013));
 
 b) Assegurar que os operadores das redes de transporte e distribuição e, se for o caso, os proprietários das redes, assim como as empresas de eletricidade e os outros participantes no mercado, cumprem as obrigações que lhes incumbem por força da presente diretiva, do Regulamento (UE) 2019/943 dos códigos de rede e das orientações adotados nos termos dos artigos 59.º e 60.º do Regulamento (UE) 2019/943, e de outro direito da União aplicável, inclusive no que respeita a questões transfronteiriças e de decisões da ACER;
 
-c) Assegurar, em estreita coordenação com as outras entidades reguladoras, que a REORT para a eletricidade e a entidade ORD da União cumpram as suas obrigações nos termos da presente diretiva, do Regulamento (UE) 2019/943, dos códigos de rede e orientações adotados nos termos dos artigos 59.º, 60.º e 61.º do Regulamento (UE) 2019/943,e de outro direito da União aplicável, nomeadamente no que se refere a questões transfronteiriças, bem como das decisões da ACER, e identificar conjuntamente a não conformidade da REORT para a eletricidade e da entidade ORD da União com as respetivas obrigações; caso as entidades reguladoras não cheguem a acordo no prazo de quatro meses após o início das consultas para efeitos de identificar conjuntamente a não conformidade, a questão é remetida à ACER para decisão, nos termos do artigo 6.º, n.º 10, do Regulamento (UE) 2019/942;
+c) Assegurar, em estreita coordenação com as outras entidades reguladoras, que a plataforma única de atribuição criada em conformidade com o Regulamento (UE) 2016/1719 da Comissão ([^14^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0014)), a REORT para a Eletricidade e a entidade ORDUE cumpram as obrigações que lhes incumbem por força da presente diretiva, do Regulamento (UE) 2019/943, dos códigos de rede e orientações adotados nos termos dos artigos 59.º, 60.º e 61.º do Regulamento (UE) 2019/943, e de outras disposições aplicáveis do direito da União, inclusive no que se refere às questões transfronteiriças, bem como as decisões da ACER, e identificar conjuntamente qualquer não conformidade da plataforma única de atribuição, da REORT para a Eletricidade e da entidade ORDUE com as respetivas obrigações; caso as entidades reguladoras não cheguem a acordo no prazo de quatro meses após o início das consultas para efeitos de identificar conjuntamente uma não conformidade, a questão é remetida à ACER para decisão, nos termos do artigo 6.º, n.º 10, do Regulamento (UE) 2019/942;
 
 d) Aprovar os produtos e os processos de contratação no caso dos serviços de sistema não associados à frequência;
 
@@ -56,7 +56,7 @@ x) Contribuir para a compatibilidade dos processos de intercâmbio de dados rela
 
 y) Monitorizar a disponibilidade de ferramentas de comparação que preenchem os requisitos estabelecidos no artigo 14.º;
 
-z) Monitorizar a eliminação de obstáculos e restrições injustificadas ao desenvolvimento do consumo de eletricidade de produção própria e das comunidades de cidadãos para a energia.
+z) Monitorizar a eliminação de obstáculos e restrições injustificados ao desenvolvimento do consumo de eletricidade de produção própria, da partilha de energia, das comunidades de energia renovável e das comunidades de cidadãos para a energia, incluindo os obstáculos e restrições que impeçam a ligação da produção de energia distribuída flexível num prazo razoável, em conformidade com o artigo 58.º, alínea d).
 
 2. Sempre que um Estado-Membro assim tiver disposto, as obrigações de monitorização referidas no n.º 1 podem ser cumpridas por outras autoridades distintas da entidade reguladora. Nesse caso, as informações resultantes dessa monitorização devem ser disponibilizadas à entidade reguladora com a maior brevidade.
 
@@ -78,7 +78,7 @@ d) Impor sanções efetivas, proporcionadas e dissuasivas às empresas de eletri
 
 e) Exercer o direito próprio de conduzir inquéritos e os competentes poderes de instrução necessários para a resolução de litígios ao abrigo do artigo 60.º, n.^os^ 2 e 3.
 
-4. A entidade reguladora estabelecida no Estado-Membro em que a REORT para a eletricidade ou a entidade ORD da União tem a sua sede tem competência para impor sanções efetivas, proporcionadas e dissuasivas às entidades que não cumpram as obrigações que lhes incumbem por força da presente diretiva, do Regulamento (UE) 2019/943, ou de quaisquer decisões juridicamente vinculativas relevantes da entidade reguladora ou da ACER, ou para propor a um tribunal competente a imposição dessas sanções.
+4. A entidade reguladora estabelecida no Estado-Membro em que a plataforma única de atribuição, a REORT para a Eletricidade ou a entidade ORDUE tem a sua sede tem competência para impor sanções efetivas, proporcionadas e dissuasivas às entidades que não cumpram as obrigações que lhes incumbem por força da presente diretiva, do Regulamento (UE) 2019/943, ou de quaisquer decisões juridicamente vinculativas relevantes da entidade reguladora ou da ACER, ou para propor a um tribunal competente a imposição dessas sanções.
 
 5.
 

@@ -16,11 +16,17 @@ Para efeitos da presente diretiva, entende-se por:
 
 7) «Pequena empresa», uma empresa que emprega menos de 50 pessoas e cujo volume de negócios anual e/ou balanço total anual não excede 10 milhões de euros;
 
-8) «Cliente ativo», o cliente final, ou grupo de clientes finais que atua em conjunto, que consome ou armazena eletricidade produzida nas suas instalações situadas dentro de limites confinados ou, caso autorizado por um Estado-Membro, noutras instalações, ou que vende eletricidade de produção própria ou participa na flexibilidade ou nos planos de eficiência energética, desde que essas atividades não constituam a sua atividade principal, comercial ou profissional;
+8) «Cliente ativo», o cliente final, ou o grupo de clientes finais que atuam em conjunto, que consome ou armazena eletricidade produzida nas suas instalações situadas dentro de limites confinados, ou eletricidade de produção própria ou eletricidade partilhada noutras instalações, ou que vende eletricidade de produção própria ou participa em regimes de flexibilidade ou de eficiência energética, desde que essas atividades não constituam a sua principal atividade comercial ou profissional;
 
 9) «Mercados de eletricidade» os mercados de eletricidade, incluindo os mercados de balcão e as bolsas de eletricidade, mercados de comércio de energia, de capacidades, de serviços de balanço e de serviços de sistema em todos os períodos de operação, incluindo mercados a prazo, de dia seguinte e intradiários;
 
 10) «Participante no mercado», um participante no mercado na aceção do artigo 2.º, ponto 25, do Regulamento (UE) 2019/943;
+
+10-A) «Partilha de energia», o autoconsumo, por clientes ativos, de energia renovável:
+
+a) Produzida ou armazenada fora do local, ou em locais que partilhem entre si, por uma instalação de que sejam proprietários, locatários ou arrendatários, na totalidade ou em parte; ou
+
+b) Cujo direito de utilização lhes tenha sido transferido por outro cliente ativo, a título oneroso ou gratuito;
 
 11) «Comunidade de cidadãos para a energia», uma entidade jurídica:
 
@@ -34,9 +40,11 @@ c) Pode participar em atividades de produção, inclusive de energia de fontes r
 
 13) «Contrato de fornecimento de eletricidade», um contrato de comercialização de eletricidade, excluindo derivados de eletricidade;
 
-14) «Derivado de eletricidade», um instrumento financeiro constante do anexo I, secção C, pontos 5, 6 ou 7, da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/f56a7e86-f764-11ec-b94a-01aa75ed71a1.0020.02/DOC_1#E0001)), sempre que esteja relacionado com a eletricidade;
+14) «Derivado de eletricidade», um instrumento financeiro constante do anexo I, secção C, pontos 5, 6 ou 7, da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0001)), sempre que esteja relacionado com a eletricidade;
 
 15) «Contrato de eletricidade a preços dinâmicos», um contrato de fornecimento de eletricidade entre um comercializador e um cliente final, que reflete a variação de preços nos mercados à vista, incluindo nos mercados de dia seguinte e intradiário, com intervalos pelo menos iguais à frequência de ajustamento do mercado;
+
+15-A) «Contrato de fornecimento de eletricidade a prazo fixo e a preço fixo», um contrato de fornecimento de eletricidade celebrado entre um comercializador e um cliente final que garante que os termos e condições contratuais, incluindo o preço, se mantêm inalterados durante o período de vigência do contrato, embora possa, dentro de um preço fixo, incluir um elemento flexível, por exemplo com variações de preços entre as horas de ponta e as horas fora de ponta, e em que as alterações na fatura resultante só podem provir de elementos que não são determinados pelos comercializadores, tais como impostos e direitos;
 
 16) «Comissão de rescisão de contrato», uma taxa ou uma penalização aplicada aos clientes pelos comercializadores ou participantes no mercado envolvidos na agregação, decorrentes da rescisão de um contrato de fornecimento ou de prestação de serviços de eletricidade;
 
@@ -46,7 +54,7 @@ c) Pode participar em atividades de produção, inclusive de energia de fontes r
 
 19) «Agregador independente», um participante no mercado envolvido na agregação que não se encontra associado ao comercializador do cliente;
 
-20) «Resposta da procura», a alteração, por parte dos clientes finais, dos seus padrões de consumo normais ou correntes em resposta a sinais do mercado, incluindo em resposta à variação periódica dos preços da eletricidade ou dos incentivos financeiros, ou em resposta à aceitação de ofertas dos clientes finais, a fim de vender a redução ou o aumento da procura por um determinado preço num mercado organizado, na aceção do artigo 2.º, n.º4 do Regulamento de Execução (UE) n.º 1348/2014 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/f56a7e86-f764-11ec-b94a-01aa75ed71a1.0020.02/DOC_1#E0002)), de forma isolada ou mediante agregação;
+20) «Resposta da procura», a alteração, por parte dos clientes finais, dos seus padrões de consumo normais ou correntes em resposta a sinais do mercado, incluindo em resposta à variação periódica dos preços da eletricidade ou dos incentivos financeiros, ou em resposta à aceitação de ofertas dos clientes finais, a fim de vender a redução ou o aumento da procura por um determinado preço num mercado organizado, na aceção do artigo 2.º, n.º4 do Regulamento de Execução (UE) n.º 1348/2014 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0002)), de forma isolada ou mediante agregação;
 
 21) «Informações relativas à faturação», as informações fornecidas numa fatura dos clientes finais, com exceção dos pedidos de pagamento;
 
@@ -55,6 +63,12 @@ c) Pode participar em atividades de produção, inclusive de energia de fontes r
 23) «Sistema de contadores inteligentes», um sistema eletrónico preparado para medir o consumo de eletricidade ou a eletricidade introduzida na rede, que fornece mais informações do que um contador convencional, e que pode transmitir e receber dados para efeitos de informação, monitorização e controlo, recorrendo a uma forma de comunicação eletrónica;
 
 24) «Interoperabilidade», no contexto de contadores inteligentes, a capacidade de interação de duas ou mais redes de energia ou de comunicações, sistemas, dispositivos, aplicações ou componentes, para trocar e utilizar informação, de modo que execute as funções necessárias;
+
+24-A) «Comercializador de último recurso», um comercializador designado para assumir o fornecimento de eletricidade aos clientes de um comercializador que tenha cessado a sua atividade;
+
+24-B) «Pobreza energética», a pobreza energética na aceção do artigo 2.º, ponto 52, da Diretiva (UE) 2023/1791 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0003));
+
+24-C) «Acordo de ligação flexível», um conjunto de condições acordadas para a ligação da capacidade elétrica à rede, que inclui condições para limitar e controlar a injeção de eletricidade na rede de transporte ou na rede de distribuição e a retirada de eletricidade a partir dessas redes;
 
 25) «Período de liquidação de desvios», período de liquidação de desvios na aceção do artigo 2.º, ponto 15, do Regulamento (UE) 2019/943;
 
@@ -68,7 +82,7 @@ c) Pode participar em atividades de produção, inclusive de energia de fontes r
 
 30) «Eficiência energética», o rácio entre os resultados obtidos em termos de desempenho, serviços, bens ou energia produzidos e a energia utilizada para o efeito;
 
-31) «Energia de fontes renováveis» ou «energia renovável», a energia de fontes não fósseis renováveis, nomeadamente energia eólica, solar (solar térmica e solar fotovoltaica) e energia geotérmica, energia ambiente, energia das marés, das ondas e outras formas de energia oceânica, energia hídrica, de biomassa, de gases de aterro, de gases de instalações de tratamento de águas residuais e biogás;
+31) «Energia de fontes renováveis» ou «energia renovável», energia de fontes renováveis ou energia renovável, na aceção do artigo 2.º, ponto 1, da Diretiva (UE) 2018/2001;
 
 32) «Produção distribuída», as instalações de produção ligadas à rede de distribuição;
 
@@ -116,7 +130,7 @@ c) Pode participar em atividades de produção, inclusive de energia de fontes r
 
 54) «Empresa horizontalmente integrada», uma empresa de eletricidade que exerce pelo menos, uma das atividades de entre a produção para venda, ou transporte, ou distribuição ou comercialização e, outra atividade não ligada ao setor da eletricidade;
 
-55) «Empresas coligadas», as empresas filiais, na aceção do artigo 2.º, ponto 12, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/f56a7e86-f764-11ec-b94a-01aa75ed71a1.0020.02/DOC_1#E0003)) e as empresas que pertencem aos mesmos titulares de participações sociais;
+55) «Empresas coligadas», as empresas filiais, na aceção do artigo 2.º, ponto 12, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0004)) e as empresas que pertencem aos mesmos titulares de participações sociais;
 
 56) «Controlo», os direitos, contratos ou outros meios que, individual ou conjuntamente e tendo em conta as circunstâncias de facto ou de direito envolvidas, conferem a possibilidade de exercer influência determinante sobre uma empresa, em especial através de:
 

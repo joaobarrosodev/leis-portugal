@@ -19,3 +19,13 @@ Para efeitos do artigo 43.º, n.º 1, alínea b), o conceito de «empresa que de
 4. Até 1 de janeiro de 2025, ou.. data posterior estabelecida numa decisão nos termos do n.º 1 do presente artigo, o artigo 5.º não se aplica a Chipre e à Córsega.
 
 5. O artigo 4.º não se aplica a Malta até 5 de julho de 2027. Esse período pode ser prorrogado por um novo período adicional não superior a oito anos. A prorrogação por um novo período adicional deve ser feita por meio de uma decisão na aceção do n.º 1.
+
+6. Em derrogação do artigo 40.º, n.º 4, os operadores das redes de transporte da Estónia, da Letónia e da Lituânia devem poder recorrer a serviços de balanço prestados por fornecedores de armazenamento de eletricidade nacionais, empresas coligadas a operadores de redes de transporte e outras instalações que sejam propriedade dos operadores de redes de transporte.
+
+Em derrogação do artigo 54.º, n.º 2, a Estónia, a Letónia e a Lituânia podem autorizar os seus operadores de redes de transporte e as suas empresas coligadas a deter a propriedade, desenvolver, gerir e explorar as instalações de armazenamento de energia sem seguirem um processo de concurso aberto, transparente e não discriminatório, e podem autorizar essas instalações de armazenamento de energia a comprar ou vender eletricidade nos mercados de balanço.
+
+As derrogações a que se referem o primeiro e o segundo parágrafos são aplicáveis até terem decorrido três anos após a adesão da Estónia, da Letónia e da Lituânia à Zona Síncrona da Europa Continental. Sempre que necessário para preservar a segurança do abastecimento, a Comissão pode conceder uma prorrogação do período inicial de três anos por um período máximo de cinco anos.
+
+7. Em derrogação do artigo 40.º, n.º 4, e do artigo 54.º, n.º 2, Chipre pode autorizar o seu operador da rede de transporte a deter a propriedade, desenvolver, gerir e explorar instalações de armazenamento de energia sem seguir um processo de concurso aberto, transparente e não discriminatório.
+
+A derrogação a que se refere o primeiro parágrafo é aplicável até que a rede de transporte cipriota esteja ligada às redes de transporte de outros Estados-Membros por meio de interligações.
