@@ -12,7 +12,7 @@ c) Utilizando um valor calculado como a soma dos fatores das fórmulas referidas
 
 d) Utilizando um valor calculado como a soma dos fatores das fórmulas referidas no anexo VI, parte B, ponto 1, caso os valores por defeito discriminados referidos no anexo VI, parte C, possam ser utilizados para alguns dos fatores e valores reais, calculados segundo a metodologia estabelecida no anexo VI, parte B, para todos os outros fatores.
 
-2. Os Estados-Membros podem apresentar à Comissão relatórios incluindo informações sobre as emissões típicas de gases com efeitos de estufa provenientes do cultivo de matérias-primas agrícolas das zonas do seu território classificadas como nível 2 na Nomenclatura Comum das Unidades Territoriais Estatísticas (NUTS), ou um nível NUTS mais discriminado, nos termos do Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0026)). Os referidos relatórios devem ser acompanhados de uma descrição do método e das fontes dos dados utilizados para calcular os níveis de emissões. O referido método deve ter em conta as características do solo, o clima e o rendimento previsto da matéria-prima.
+2. Os Estados-Membros podem apresentar à Comissão relatórios incluindo informações sobre as emissões típicas de gases com efeitos de estufa provenientes do cultivo de matérias-primas agrícolas das zonas do seu território classificadas como nível 2 na Nomenclatura Comum das Unidades Territoriais Estatísticas (NUTS), ou um nível NUTS mais discriminado, nos termos do Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/0754d939-438f-11ef-865a-01aa75ed71a1.0020.02/DOC_3#E0026)). Os referidos relatórios devem ser acompanhados de uma descrição do método e das fontes dos dados utilizados para calcular os níveis de emissões. O referido método deve ter em conta as características do solo, o clima e o rendimento previsto da matéria-prima.
 
 3. Podem ser comunicados à Comissão no caso dos territórios fora da União, relatórios equivalentes aos referidos no n.º 2 e elaborados por organismos competentes.
 
@@ -22,7 +22,7 @@ Esses dados podem, por força das referidas decisões, ser utilizados em vez dos
 
 5. A Comissão revê os anexos V e VI, tendo em vista, sempre que se justifique, o aditamento ou a revisão de valores aplicáveis a modos de produção de biocombustíveis, de biolíquidos e de combustíveis biomássicos. Essa revisão deve ter também em conta a modificação da metodologia prevista no anexo V, parte C, e no anexo VI, parte B.
 
-A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 35.º a fim de alterar, se adequado, os anexos V e VI, no que diz respeito ao aditamento ou à revisão dos valores por defeito ou à alteração da metodologia.
+A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 35.º a fim de alterar, se adequado, os anexos V e VI, no que diz respeito ao aditamento ou à revisão desses valores ou à alteração dessa metodologia.
 
 No caso de adaptações e aditamentos à lista de valores por defeito nos anexos V e VI:
 

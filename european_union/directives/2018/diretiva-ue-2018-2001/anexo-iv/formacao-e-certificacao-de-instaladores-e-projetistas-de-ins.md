@@ -14,7 +14,7 @@ Os sistemas de certificação ou de qualificação equivalentes e os programas d
 
 4. A formação para fins de certificação ou qualificação do instalador deve incluir uma parte teórica e uma parte prática. No final da formação, o instalador deve possuir as competências necessárias para instalar os equipamentos e os sistemas que correspondam às necessidades de desempenho e fiabilidade do cliente, incorporar técnicas de qualidade e cumprir todos os códigos e normas aplicáveis, incluindo em matéria de rotulagem energética e ecológica.
 
-5. O curso de formação termina com um exame após o qual é emitido um certificado ou uma qualificação. O exame inclui uma avaliação prática da correta instalação de caldeiras ou fornos de biomassa, bombas de calor, instalações geotérmicas superficiais, instalações solares fotovoltaicas ou instalações solares térmicas, incluindo a instalação de sistemas de armazenamento de energia ou pontos de carregamento, possibilitando a resposta à procura.
+5. O curso de formação termina com um exame após o qual é emitido um certificado ou uma qualificação. O exame inclui uma avaliação prática da correta instalação de caldeiras ou fornos de biomassa, bombas de calor, instalações geotérmicas superficiais, instalações solares fotovoltaicas ou instalações solares térmicas, incluindo a instalação de sistemas de armazenamento de energia ou pontos de carregamento, possibilitando a resposta da procura.
 
 6. Os sistemas de certificação ou mecanismos de qualificação equivalentes a que se refere o artigo 18.º, n.º 3, devem ter na devida conta as seguintes diretrizes:
 

@@ -118,7 +118,7 @@ ii) dispõe de legislação nacional ou regional em vigor, de acordo com o artig
 
 b) Caso as provas referidas na alínea a) do presente número, não estejam disponíveis, os biocombustíveis, os biolíquidos e os combustíveis biomássicos produzidos a partir de biomassa florestal devem ser tidos em conta para os fins mencionados no n.º 1, primeiro parágrafo, alíneas a), b) e c), se existirem sistemas de gestão ao nível da área de aprovisionamento florestal, a fim de assegurar que são mantidos ou reforçados a longo prazo os sumidouros e as reservas de carbono na floresta.
 
-7-A. A produção de biocombustíveis, biolíquidos e combustíveis biomássicos a partir de biomassa florestal nacional deve ser coerente com os compromissos e metas dos Estados-Membros definidos no artigo 4.º do Regulamento (UE) 2018/841 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0024)) e com as políticas e medidas descritas pelos Estados-Membros nos seus planos nacionais integrados em matéria de energia e de clima apresentados nos termos do artigo 3.º e do artigo 14.º do Regulamento (UE) 2018/1999.
+7-A. A produção de biocombustíveis, biolíquidos e combustíveis biomássicos a partir de biomassa florestal nacional deve ser coerente com os compromissos e metas dos Estados-Membros definidos no artigo 4.º do Regulamento (UE) 2018/841 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/0754d939-438f-11ef-865a-01aa75ed71a1.0020.02/DOC_3#E0024)) e com as políticas e medidas descritas pelos Estados-Membros nos seus planos nacionais integrados em matéria de energia e de clima apresentados nos termos do artigo 3.º e do artigo 14.º do Regulamento (UE) 2018/1999.
 
 7-B.
 
@@ -168,7 +168,7 @@ A eletricidade obtida a partir de combustíveis biomássicos só é tida em cont
 
 a) É produzida em instalações com uma potência térmica nominal total inferior a 50 MW;
 
-b) Para as instalações com uma potência térmica nominal total entre 50 MW e 100 MW, é produzida por aplicação de tecnologias de cogeração de elevada eficiência, ou, para as instalações exclusivamente elétricas, respeitando os níveis de eficiência energética associados às melhores técnicas disponíveis (VEEA-MTD), na aceção da Decisão de Execução (UE) 2017/1442 da Comissão ([^25^](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0025));
+b) Para as instalações com uma potência térmica nominal total entre 50 MW e 100 MW, é produzida por aplicação de tecnologias de cogeração de elevada eficiência, ou, para as instalações exclusivamente elétricas, respeitando os níveis de eficiência energética associados às melhores técnicas disponíveis (VEEA-MTD), na aceção da Decisão de Execução (UE) 2017/1442 da Comissão ([^25^](http://publications.europa.eu/resource/cellar/0754d939-438f-11ef-865a-01aa75ed71a1.0020.02/DOC_3#E0025));
 
 c) Para as instalações com uma potência térmica nominal total superior a 100 MW, é produzida por aplicação de tecnologias de cogeração de elevada eficiência, ou, para as instalações exclusivamente elétricas, alcançando uma eficiência elétrica líquida de pelo menos 36 %;
 

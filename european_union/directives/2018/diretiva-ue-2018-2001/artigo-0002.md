@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Definições
 
-Para efeitos da presente diretiva, aplicam-se as definições pertinentes da Diretiva 2009/72/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0001)).
+Para efeitos da presente diretiva, aplicam-se as definições pertinentes da Diretiva 2009/72/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/0754d939-438f-11ef-865a-01aa75ed71a1.0020.02/DOC_3#E0001)).
 
 Além dessas definições, entende-se por:
 
@@ -18,9 +18,9 @@ Além dessas definições, entende-se por:
 
 6) «Obrigação em matéria de energia renovável»: um regime de apoio que obrigue os produtores de energia a incluírem uma determinada quota de energia de fontes renováveis na sua produção, que obrigue os fornecedores de energia a incluírem uma determinada quota de energia de fontes renováveis no seu aprovisionamento ou que obrigue os consumidores de energia a incluírem uma determinada quota de energia de fontes renováveis no seu consumo, incluindo os regimes ao abrigo dos quais estas obrigações podem ser cumpridas mediante a utilização de certificados verdes;
 
-7) «Instrumento financeiro»: um instrumento financeiro na aceção do artigo 2.º, ponto 29, do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0002));
+7) «Instrumento financeiro»: um instrumento financeiro na aceção do artigo 2.º, ponto 29, do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/0754d939-438f-11ef-865a-01aa75ed71a1.0020.02/DOC_3#E0002));
 
-8) «PME»: uma micro, pequena ou média empresa, na aceção do artigo 2.º do anexo da Recomendação 2003/361/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0003));
+8) «PME»: uma micro, pequena ou média empresa, na aceção do artigo 2.º do anexo da Recomendação 2003/361/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/0754d939-438f-11ef-865a-01aa75ed71a1.0020.02/DOC_3#E0003));
 
 9) «Calor e frio residuais»: o calor ou o frio inevitáveis gerados como subproduto em instalações industriais ou de produção de eletricidade, ou no setor terciário, e que, sem acesso a um sistema de aquecimento ou arrefecimento urbano, não sejam utilizados e sejam dissipados no ar ou na água, caso tenha sido utilizado ou venha a ser utilizado o processo de cogeração ou caso não seja viável a cogeração;
 
@@ -30,7 +30,7 @@ Além dessas definições, entende-se por:
 
 10) «Reequipamento»: a renovação de centrais de produção de energia renovável, incluindo a substituição total ou parcial de instalações ou sistemas e equipamento de funcionamento de forma a substituir ou aumentar a capacidade da instalação ou a aumentar a sua eficiência;
 
-11) «Operador da rede de distribuição»: um operador na aceção do artigo 2.º, ponto 6, da Diretiva 2009/72/CE e do artigo 2.º, ponto 6, da Diretiva 2009/73/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0004));
+11) «Operador da rede de distribuição»: um operador na aceção do artigo 2.º, ponto 6, da Diretiva 2009/72/CE e do artigo 2.º, ponto 6, da Diretiva 2009/73/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/0754d939-438f-11ef-865a-01aa75ed71a1.0020.02/DOC_3#E0004));
 
 12) «Garantia de origem»: um documento eletrónico com a única função de provar ao consumidor final que uma dada quota ou quantidade de energia foi produzida a partir de fontes renováveis;
 
@@ -38,13 +38,13 @@ Além dessas definições, entende-se por:
 
 14) «Autoconsumidor de energia renovável»: um consumidor final que produz eletricidade renovável para consumo próprio, nas suas instalações situadas dentro de limites confinados ou, se tal for permitido por um Estado-Membro, noutras instalações, e que pode armazenar ou vender eletricidade renovável de produção própria, desde que, para os autoconsumidores de energia renovável não domésticos, essas atividades não constituam a sua principal atividade comercial ou profissional;
 
-14-A) «Zona de ofertas», uma zona de ofertas na aceção do artigo 2.º, ponto 65, do Regulamento (UE) 2019/943 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0005));
+14-A) «Zona de ofertas», uma zona de ofertas na aceção do artigo 2.º, ponto 65, do Regulamento (UE) 2019/943 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/0754d939-438f-11ef-865a-01aa75ed71a1.0020.02/DOC_3#E0005));
 
 14-B) «Tecnologia inovadora de aproveitamento de energias renováveis», uma tecnologia de geração de energias renováveis que melhora, pelo menos de uma forma, uma tecnologia renovável de ponta comparável, ou que torna explorável uma tecnologia de energia renovável que não está plenamente comercializada ou que implica um grau de risco claro;
 
-14-C) «Sistema de contadores inteligentes», um sistema de contadores inteligentes na aceção do artigo 2.º, ponto 23, da Diretiva (UE) 2019/944 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0006));
+14-C) «Sistema de contadores inteligentes», um sistema de contadores inteligentes na aceção do artigo 2.º, ponto 23, da Diretiva (UE) 2019/944 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/0754d939-438f-11ef-865a-01aa75ed71a1.0020.02/DOC_3#E0006));
 
-14-D) «Ponto de carregamento», um ponto de carregamento na aceção do artigo 2.º, ponto 48, do Regulamento (UE) 2023/1804 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0007));
+14-D) «Ponto de carregamento», um ponto de carregamento na aceção do artigo 2.º, ponto 48, do Regulamento (UE) 2023/1804 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/0754d939-438f-11ef-865a-01aa75ed71a1.0020.02/DOC_3#E0007));
 
 14-E) «Participante no mercado», um participante no mercado na aceção do artigo 2.º, ponto 25, do Regulamento (UE) 2019/943;
 
@@ -52,7 +52,7 @@ Além dessas definições, entende-se por:
 
 14-G) «Bateria doméstica», uma bateria recarregável autónoma de capacidade nominal superior a 2 kWh, adequada para instalação e utilização em ambiente doméstico;
 
-14-H) «Bateria de veículo elétrico», uma bateria de veículo elétrico na aceção do artigo 3.º, n.º 1, ponto 14, do Regulamento (UE) 2023/1542 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0008));
+14-H) «Bateria de veículo elétrico», uma bateria de veículo elétrico na aceção do artigo 3.º, n.º 1, ponto 14, do Regulamento (UE) 2023/1542 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/0754d939-438f-11ef-865a-01aa75ed71a1.0020.02/DOC_3#E0008));
 
 14-I) «Bateria industrial», uma bateria industrial na aceção do artigo 3.º, n.º 1, ponto 13, do Regulamento (UE) 2023/1542;
 
@@ -86,7 +86,7 @@ c) cujo objetivo principal é propiciar aos seus acionistas ou membros ou às lo
 
 18) «Comercialização entre pares» de energia renovável: a venda de energia renovável entre participantes no mercado mediante um contrato com condições predeterminadas que regem a execução e liquidação automatizadas da transação diretamente entre os participantes no mercado ou indiretamente por intermédio de um terceiro participante no mercado certificado, como por exemplo um agregador. O direito de comercialização entre pares não prejudica os direitos e obrigações das partes envolvidas na qualidade de consumidores finais, produtores, fornecedores ou agregadores;
 
-18-A) «Indústria», empresas e produtos abrangidos pelas secções B, C, e F e pela secção J, divisão (63) da nomenclatura estatística das atividades económicas (NACE REV.2), conforme previsto no Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0009));
+18-A) «Indústria», empresas e produtos abrangidos pelas secções B, C, e F e pela secção J, divisão (63) da nomenclatura estatística das atividades económicas (NACE REV.2), conforme previsto no Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/0754d939-438f-11ef-865a-01aa75ed71a1.0020.02/DOC_3#E0009));
 
 18-B) «Fins não energéticos», a utilização de combustíveis como matérias-primas num processo industrial, em vez de serem utilizados para produzir energia;
 
@@ -146,7 +146,7 @@ c) cujo objetivo principal é propiciar aos seus acionistas ou membros ou às lo
 
 44) «Detritos da agricultura, aquicultura, pescas e silvicultura»: detritos diretamente gerados pela atividade agrícola, aquícola, piscícola e silvícola e não incluem os detritos das indústrias conexas nem da transformação;
 
-44-A) «Plantação florestal», uma plantação florestal na aceção do artigo 2.º, ponto 11, do Regulamento (UE) 2023/1115 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0010));
+44-A) «Plantação florestal», uma plantação florestal na aceção do artigo 2.º, ponto 11, do Regulamento (UE) 2023/1115 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/0754d939-438f-11ef-865a-01aa75ed71a1.0020.02/DOC_3#E0010));
 
 44-B) «Energia osmótica», a energia criada naturalmente a partir da diferença de concentração de sal entre dois fluidos, como água doce e água salgada;
 

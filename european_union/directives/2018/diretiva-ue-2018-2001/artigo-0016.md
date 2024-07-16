@@ -12,7 +12,7 @@
 
 6. Os Estados-Membros devem assegurar que os recursos administrativos e judiciais no contexto de um projeto de desenvolvimento de uma central de energia renovável, da ligação dessa central à rede, e os ativos necessários para o desenvolvimento das redes de infraestruturas energéticas indispensáveis para integrar a energia de fontes renováveis no sistema de energia, incluindo os recursos relacionados com os aspetos ambientais, sejam sujeitos ao procedimento administrativo e judicial mais rápido que estiver disponível ao nível nacional, regional e local pertinente.
 
-7. Os Estados-Membros devem disponibilizar recursos adequados para assegurar a existência de pessoal qualificado, a melhoria de competências e a requalificação das suas autoridades competentes, em consonância com a capacidade instalada de produção de energia renovável prevista nos seus planos nacionais integrados em matéria de energia e de clima apresentados nos termos dos artigos 3.º e 14.° do Regulamento (UE) 2018/1999. Os Estados-Membros devem prestar apoio às autoridades regionais e locais a fim de facilitar o procedimento de concessão de licenças.
+7. Os Estados-Membros devem disponibilizar recursos adequados para assegurar a existência de pessoal qualificado, a melhoria de competências e a requalificação das suas autoridades competentes, em consonância com a capacidade instalada de produção de energia renovável prevista nos seus planos nacionais integrados em matéria de energia e de clima apresentados nos termos dos artigos 3.º e 14.º do Regulamento (UE) 2018/1999. Os Estados-Membros devem prestar apoio às autoridades regionais e locais a fim de facilitar o procedimento de concessão de licenças.
 
 8.
 

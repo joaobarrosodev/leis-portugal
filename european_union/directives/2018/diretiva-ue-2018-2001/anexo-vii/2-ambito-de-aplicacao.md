@@ -8,7 +8,7 @@ a) O arrefecimento passivo; não obstante, quando o ar de ventilação é utiliz
 
 b) As seguintes tecnologias ou processos de arrefecimento:
 
-i) Arrefecimento nos meios de transporte ([^46^](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0083));
+i) Arrefecimento nos meios de transporte ([^46^](http://publications.europa.eu/resource/cellar/0754d939-438f-11ef-865a-01aa75ed71a1.0020.02/DOC_3#E0083));
 
 ii) Sistemas de arrefecimento cuja função principal é produzir ou armazenar matérias perecíveis a temperaturas especificadas (refrigeração e congelamento);
 
@@ -16,7 +16,7 @@ iii) Sistemas de arrefecimento ambiente ou de processos com pontos de referênci
 
 iv) Sistemas de arrefecimento ambiente ou de processos com pontos de referência de temperatura superiores a 30 °C;
 
-v) Arrefecimento do calor residual resultante da produção de energia, de processos industriais e do setor terciário ([^47^](http://publications.europa.eu/resource/cellar/ff5d5c90-2293-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0084)).
+v) Arrefecimento do calor residual resultante da produção de energia, de processos industriais e do setor terciário ([^47^](http://publications.europa.eu/resource/cellar/0754d939-438f-11ef-865a-01aa75ed71a1.0020.02/DOC_3#E0084)).
 
 c) A energia utilizada para arrefecimento nas centrais de produção de energia; nas instalações de produção de cimento, de ferro e de aço; nas estações de tratamento de águas residuais; nas instalações de tecnologias da informação (como centros de dados); nas instalações de transporte e distribuição de energia; e nas infraestruturas de transportes.
 

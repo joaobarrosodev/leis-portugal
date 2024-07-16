@@ -46,7 +46,7 @@ u) Culturas cultivadas em terrenos gravemente degradados, com exceção das cult
 
 v) Cianobactérias.
 
-Parte B. [**►M2**](http://publications.europa.eu/resource/celex/32023L2413) Matérias-primas para a produção de biocombustíveis e biogás para os transportes, cuja contribuição para o objetivo a que se refere o artigo 25.º, n.º 1, primeiro parágrafo, alínea a), deve ser limitada a:**◄**
+Parte B. [**►M2**](http://publications.europa.eu/resource/celex/32023L2413) [**►C3**](http://publications.europa.eu/resource/celex/32023L2413R%2802%29) Matérias-primas para a produção de biocombustíveis e biogás para os transportes, cuja contribuição para o objetivo a que se refere o artigo 25.º, n.º 1, primeiro parágrafo, alínea a), deve ser limitada:**◄** **◄**
 
 a) Óleos alimentares usados.
 
