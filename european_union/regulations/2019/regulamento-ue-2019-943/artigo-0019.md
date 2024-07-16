@@ -6,9 +6,13 @@
 
 No que respeita às receitas provenientes da atribuição de capacidades interzonais são prioritários os seguintes objetivos:
 
-a) Garantia da efetiva disponibilidade da capacidade atribuída, incluindo balanço pela firmeza; ou
+a) Garantir a efetiva disponibilidade da capacidade atribuída, incluindo o balanço pela firmeza;
 
-b) Manter ou aumentar as capacidades interzonais através da otimização do uso de interligações existentes por meio de medidas corretivas coordenadas, se for caso disso; ou cobrindo os custos resultantes de investimentos na rede relevantes para reduzir o congestionamento das interligações.
+b) Manter ou aumentar as capacidades interzonais através da otimização do uso de interligações existentes por meio de medidas corretivas coordenadas, se for caso disso; ou cobrindo os custos resultantes de investimentos na rede relevantes para reduzir o congestionamento das interligações; ou
+
+c) Compensar os operadores de centrais de produção de eletricidade renovável ao largo numa zona de ofertas ao largo diretamente ligados a duas ou mais zonas de ofertas, se o acesso aos mercados interligados tiver sido reduzido de um modo que impeça o operador da central de produção de eletricidade renovável ao largo de exportar a sua capacidade de produção de eletricidade para o mercado e, se for caso disso, resulte numa correspondente redução do preço na zona de ofertas ao largo, em comparação com uma situação sem reduções de capacidade.
+
+A compensação referida na alínea c) do primeiro parágrafo aplica-se quando, nos resultados validados do cálculo da capacidade, um ou mais operadores de redes de transporte não tiverem disponibilizado na interligação a capacidade acordada nos acordos de ligação, ou não tiverem disponibilizado nos elementos críticos da rede a capacidade prevista em conformidade com as regras de cálculo da capacidade previstas no artigo 16.º, n.º 8, ou ambos. Os operadores de redes de transporte responsáveis pela redução do acesso aos mercados interligados são responsáveis pela compensação dos operadores de centrais de produção de eletricidade renovável ao largo. Anualmente, essa compensação não pode exceder o total das receitas provenientes do congestionamento nas interligações entre as zonas de ofertas em causa.
 
 3. Nos casos em que os objetivos prioritários estabelecidos no n.º 2 sejam atingidos adequadamente, as receitas podem ser utilizadas como rendimento a ter em conta pelas entidades reguladoras nacionais quando aprovam a metodologia de cálculo das tarifas de rede ou quando fixam tarifas da rede, ou ambas. As receitas remanescentes devem ser colocadas numa linha de conta interna separada até ao momento de poderem ser utilizadas para as finalidades enunciadas no n.º 2.
 

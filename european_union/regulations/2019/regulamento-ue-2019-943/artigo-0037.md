@@ -4,7 +4,7 @@
 
 Cada centro de coordenação regional deve desempenhar, pelo menos, as seguintes funções de relevância regional em toda a região de exploração da rede em que está estabelecido:
 
-a) Cálculo coordenado da capacidade em consonância com as metodologias elaboradas de acordo com as orientações para a atribuição de capacidade e a gestão de congestionamentos, adotadas com base no artigo 18.º, n.º 5, do Regulamento (CE) n.º 714/2009;
+a) Cálculo coordenado da capacidade em consonância com as metodologias elaboradas de acordo com as orientações sobre a atribuição de capacidade a prazo estabelecidas pelo Regulamento (UE) 2016/1719, as orientações para a atribuição de capacidade e a gestão de congestionamentos estabelecidas pelo Regulamento (UE) 2015/1222 e as orientações relativas ao equilíbrio do sistema elétrico estabelecidas no Regulamento (UE) 2017/2195;
 
 b) Análise coordenada de segurança em consonância com as metodologias elaboradas de acordo com as orientações sobre o funcionamento da rede adotadas com base no artigo 18.º, n.º 5, do Regulamento (CE) n.º 714/2009;
 

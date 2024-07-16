@@ -1,0 +1,5 @@
+###### Artigo 19.º-G — Regimes de apoio à flexibilidade não fóssil
+
+1. Se o investimento na flexibilidade não fóssil não for suficiente para atingir o objetivo nacional indicativo ou, quando aplicável, os objetivos nacionais indicativos provisórios definidos nos termos do artigo 19.º-F, os Estados-Membros podem aplicar regimes de apoio à flexibilidade não fóssil que consistam em pagamentos pela capacidade disponível de flexibilidade não fóssil, sem prejuízo dos artigos 12.º e 13.º. Os Estados-Membros que apliquem mecanismos de capacidade devem ponderar proceder às adaptações necessárias na conceção desses mecanismos a fim de promover a participação de soluções de flexibilidade não fóssil, como a resposta da procura e o armazenamento de energia, sem prejuízo da possibilidade de utilizarem os regimes de apoio à flexibilidade não fóssil referidos no presente número.
+
+2. A possibilidade de os Estados-Membros aplicarem as medidas de apoio à flexibilidade não fóssil previstas no n.º 1 do presente artigo não os impede de prosseguirem por outros meios os seus objetivos nacionais indicativos definidos nos termos do artigo 19.º-F.

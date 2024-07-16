@@ -12,7 +12,7 @@ c) O proprietário da interligação tem de ser uma pessoa singular ou coletiva 
 
 d) Devem ser aplicadas tarifas aos utilizadores dessa interligação;
 
-e) Desde a abertura parcial do mercado referida no artigo 19.º da Diretiva 96/92/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/fe4e1ebb-f766-11ec-b94a-01aa75ed71a1.0020.02/DOC_1#E0009)), nenhuma parte do capital ou dos custos de exploração da interligação foi recuperada por via de qualquer componente das tarifas aplicadas pela utilização das redes de transporte ou distribuição ligadas pela interligação; e
+e) Desde a abertura parcial do mercado referida no artigo 19.º da Diretiva 96/92/CE do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/70071ff1-502d-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0016)), nenhuma parte do capital ou dos custos de exploração da interligação foi recuperada por via de qualquer componente das tarifas aplicadas pela utilização das redes de transporte ou distribuição ligadas pela interligação; e
 
 f) A isenção não pode prejudicar a concorrência nem o funcionamento efetivo do mercado interno da eletricidade ou o funcionamento efetivo do sistema regulado ao qual está ligada a interligação.
 

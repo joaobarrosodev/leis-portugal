@@ -4,7 +4,7 @@
 
 2. A avaliação europeia da adequação dos recursos deve ser realizada pela REORT para a Eletricidade.
 
-3. Até 5 de janeiro de 2020, a REORT para a Eletricidade deve apresentar ao Grupo de Coordenação da Eletricidade, instituído ao abrigo do artigo 1.º da Decisão da Comissão de 15 de novembro de 2012 ([^6^](http://publications.europa.eu/resource/cellar/fe4e1ebb-f766-11ec-b94a-01aa75ed71a1.0020.02/DOC_1#E0006)), e à ACER uma proposta de metodologia para a avaliação europeia da adequação dos recursos, com base nos princípios previstos no n.º 5 do presente artigo.
+3. Até 5 de janeiro de 2020, a REORT para a Eletricidade deve apresentar ao Grupo de Coordenação da Eletricidade, instituído ao abrigo do artigo 1.º da Decisão da Comissão de 15 de novembro de 2012 ([^13^](http://publications.europa.eu/resource/cellar/70071ff1-502d-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0013)), e à ACER uma proposta de metodologia para a avaliação europeia da adequação dos recursos, com base nos princípios previstos no n.º 5 do presente artigo.
 
 4. Os operadores de redes de transporte devem facultar à REORT para a Eletricidade os dados de que necessita para levar a cabo a avaliação europeia da adequação dos recursos.
 

@@ -4,8 +4,6 @@
 
 Os mecanismos de capacidade:
 
-a) Devem ser temporários;
-
 b) Não devem criar distorções desnecessárias no mercado nem limitar o comércio interzonal;
 
 c) Não devem ir além do necessário para resolver o problema de adequação a que se refere o artigo 20.º;

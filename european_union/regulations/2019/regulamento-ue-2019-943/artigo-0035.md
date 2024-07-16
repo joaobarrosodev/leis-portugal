@@ -22,7 +22,7 @@ g) Nos casos em que dois centros de coordenação regionais são mantidos numa b
 
 2. Após a aprovação pelas entidades reguladoras da proposta referida no n.º 1, os centros de coordenação regionais substituem os coordenadores de segurança regional, instituídos de acordo com as orientações sobre o funcionamento da rede adotadas com base no artigo 18.º, n.º 5, do Regulamento (CE) n.º 714/2009, e entram em funcionamento em 1 de julho de 2022.
 
-3. Os centros de coordenação regionais devem revestir-se da forma jurídica a que se refere o Anexo II da Diretiva (UE) 2017/1132 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/fe4e1ebb-f766-11ec-b94a-01aa75ed71a1.0020.02/DOC_1#E0008)).
+3. Os centros de coordenação regionais devem revestir-se da forma jurídica a que se refere o Anexo II da Diretiva (UE) 2017/1132 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/70071ff1-502d-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0015)).
 
 4. No exercício das suas funções ao abrigo do direito da União, os centros de coordenação regionais devem atuar de forma independente dos diferentes interesses nacionais e dos interesses dos operadores de redes de transporte.
 
