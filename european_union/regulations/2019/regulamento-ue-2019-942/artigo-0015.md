@@ -7,3 +7,7 @@
 3. Aquando da publicação do seu relatório anual, a ACER pode apresentar ao Parlamento Europeu e à Comissão um parecer sobre as possíveis medidas para eliminar os entraves referidos no n.º 2.
 
 4. A ACER publica um relatório sobre as melhores práticas em matéria de metodologias de tarifas de transporte e distribuição nos termos do artigo 18.º, n.º 9, do Regulamento (UE) 2019/943.
+
+A ACER emite um relatório sobre o impacto da utilização de produtos de corte de pontas no mercado da eletricidade da União durante uma crise depois da avaliação nos termos do artigo 7.º-A, n.º 7, do Regulamento (UE) 2019/943, e um relatório sobre o impacto do desenvolvimento de produtos de corte de pontas no mercado da eletricidade da União em circunstâncias normais de mercado depois da avaliação nos termos do artigo 7.º-A, n.º 8, do referido regulamento.
+
+5. A ACER publica um relatório nos termos do artigo 19.º-E, n.º 7, do Regulamento (UE) 2019/943, no qual analisa os relatórios nacionais sobre as necessidades de flexibilidade estimadas e formula recomendações sobre questões de relevância transfronteiriça respeitantes às constatações da entidade reguladora ou de outra autoridade ou entidade designada por um Estado-Membro.

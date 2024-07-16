@@ -22,7 +22,7 @@ a) Um ato legislativo da União adotado de acordo com o processo legislativo ord
 
 b) Os códigos de rede e orientações adotados antes de 4 de julho de 2019 e das revisões posteriores desses códigos de redes e orientações; ou
 
-c) Os códigos de rede e orientações adotados como atos de execução nos termos do artigo 5.º do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/ad51471c-0c95-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0003)).
+c) Os códigos de rede e orientações adotados como atos de execução nos termos do artigo 5.º do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/ea6ced23-43a0-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0004)).
 
 3.
 
@@ -47,3 +47,7 @@ O diretor ou o conselho de reguladores pode, por iniciativa própria ou por prop
 7. A ACER desempenha as suas funções no que respeita à revisão das zonas de oferta nos termos do artigo 14.º, n.º 5, do Regulamento (UE) 2019/943.
 
 8. A ACER acompanha a cooperação regional dos operadores das redes de transporte a que se referem o artigo 34.º do Regulamento (UE) 2019/943 e o artigo 12.º do Regulamento (CE) n.º 715/2009 e tem em conta o resultado dessa cooperação quando emitir pareceres, recomendações e decisões.
+
+A ACER acompanha a plataforma única de atribuição criada em conformidade com o Regulamento (UE) 2016/1719.
+
+9. A ACER aprova e, se necessário, altera a proposta conjunta da REORT para a Eletricidade e da entidade ORDUE no que diz respeito ao tipo de dados, ao formato e à metodologia relacionada com a análise a disponibilizar a respeito das necessidades de flexibilidade nos termos do artigo 19.º-E, n.º 6, do Regulamento (UE) 2019/943.
