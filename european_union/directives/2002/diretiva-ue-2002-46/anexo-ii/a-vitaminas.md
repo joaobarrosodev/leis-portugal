@@ -22,13 +22,13 @@ d) acetato de DL-alfa-tocoferilo
 
 e) succinato ácido de D-alfa-tocoferilo
 
-f) tocoferóis mistos ([^4^](http://publications.europa.eu/resource/cellar/ca0c52a0-d045-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0004))
+f) tocoferóis mistos ([^4^](http://publications.europa.eu/resource/cellar/00a50b04-5439-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0004))
 
-g) tocotrienol tocoferol ([^5^](http://publications.europa.eu/resource/cellar/ca0c52a0-d045-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0005))
+g) tocotrienol tocoferol ([^5^](http://publications.europa.eu/resource/cellar/00a50b04-5439-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0005))
 
 a) filoquinona (fitomenadiona)
 
-b) menaquinona ([^6^](http://publications.europa.eu/resource/cellar/ca0c52a0-d045-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0006))
+b) menaquinona ([^6^](http://publications.europa.eu/resource/cellar/00a50b04-5439-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0006))
 
 a) cloridrato de tiamina
 
@@ -84,7 +84,7 @@ a) ácido L-ascórbico
 
 b) L-ascorbato de sódio
 
-c) L-ascorbato de cálcio ([^7^](http://publications.europa.eu/resource/cellar/ca0c52a0-d045-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0007))
+c) L-ascorbato de cálcio ([^7^](http://publications.europa.eu/resource/cellar/00a50b04-5439-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0007))
 
 d) L-ascorbato de potássio
 

@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-03-30 | REGULAMENTO (UE) 2021/418 DA COMISSÃO de 9 de março de 2021 |
 | 2022-09-30 | leis-portugal (ato por identificar) |
 | 2024-02-06 | REGULAMENTO (UE) 2024/248 |
+| 2024-07-17 | REGULAMENTO (UE) 2024/1821 |

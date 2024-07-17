@@ -118,7 +118,9 @@ fosfato de amónio ferroso
 
 EDTA de sódio férrico
 
-tartarato adipato de hidróxido de ferro (nano) ([^8^](http://publications.europa.eu/resource/cellar/ca0c52a0-d045-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0008))
+tartarato adipato de hidróxido de ferro (nano) ([^8^](http://publications.europa.eu/resource/cellar/00a50b04-5439-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0008))
+
+caseinato de ferro de leite ([^9^](http://publications.europa.eu/resource/cellar/00a50b04-5439-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0009))
 
 taurato de ferro (II)
 
@@ -242,7 +244,7 @@ sais de potássio do ácido ortofosfórico
 
 L-selenometionina
 
-levedura enriquecida em selénio ([^9^](http://publications.europa.eu/resource/cellar/ca0c52a0-d045-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0009))
+levedura enriquecida em selénio ([^10^](http://publications.europa.eu/resource/cellar/00a50b04-5439-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0010))
 
 ácido selenioso
 
@@ -254,7 +256,7 @@ selenito de sódio
 
 cloreto de crómio (III)
 
-levedura enriquecida em crómio ([^10^](http://publications.europa.eu/resource/cellar/ca0c52a0-d045-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0010))
+levedura enriquecida em crómio ([^11^](http://publications.europa.eu/resource/cellar/00a50b04-5439-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0011))
 
 lactato de crómio (III) tri-hidratado
 
@@ -286,7 +288,7 @@ borato de sódio
 
 dióxido de silício
 
-ácido silícico ([^11^](http://publications.europa.eu/resource/cellar/ca0c52a0-d045-11ee-b9d9-01aa75ed71a1.0019.02/DOC_1#E0011))
+ácido silícico ([^12^](http://publications.europa.eu/resource/cellar/00a50b04-5439-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0012))
 
 silício orgânico (monometilsilanotriol)
 
