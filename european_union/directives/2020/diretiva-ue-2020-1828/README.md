@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-12-04 | Diretiva (UE) 2020/1828 do Parlamento Europeu e do Conselho de 25 de novembro de 2020 |
 | 2023-05-02 | REGULAMENTO (UE) 2022/1925 |
 | 2024-02-17 | REGULAMENTO (UE) 2022/2065 |
+| 2024-07-18 | M3 |
