@@ -1,11 +1,15 @@
 ###### Artigo 2.º — Definições
 
-1. Para efeitos do presente regulamento, aplicam-se as definições constantes do artigo 2.º da Directiva 2001/14/CE.
+1. Para efeitos do presente regulamento, aplicam-se as definições constantes do artigo 3.º da Diretiva 2012/34/UE do Parlamento Europeu e do Conselho, de 21 de novembro de 2012, que estabelece um espaço ferroviário europeu único ([^1^](http://publications.europa.eu/resource/cellar/36a79a86-6466-11ef-a8ba-01aa75ed71a1.0020.02/DOC_2#E0001)).
 
-2. Para além das definições referidas no n.º 1, aplicam-se as seguintes definições:
+2.
 
-a) «Corredor de transporte de mercadorias», o conjunto das linhas férreas designadas, incluindo as linhas ferroviárias de ferry-boat no território dos Estados-Membros ou entre os Estados-Membros e, se for caso disso, em países terceiros europeus, que ligam dois ou mais terminais ao longo de um traçado principal e, se for caso disso, traçados e secções alternativos de ligação entre si, incluindo a infra-estrutura ferroviária e os elementos que a compõem, bem como os serviços ferroviários relevantes, em conformidade com o artigo 5.º da Directiva 2001/14/CE;
+Para além das definições referidas no n.º 1, aplicam-se as seguintes definições:
 
-b) «Plano de execução», o documento que apresenta os meios e a estratégia através dos quais as partes interessadas contam aplicar, durante um período determinado, as medidas necessárias e suficientes para criar o corredor de transporte de mercadorias;
+a) «Corredor de transporte de mercadorias», as linhas ferroviárias de transporte de mercadorias de um corredor europeu de transporte, tal como especificado no artigo 11.º, n.º 1, do Regulamento (UE) 2024/1679 do Parlamento Europeu e do Conselho, de 13 de julho de 2024, relativo às orientações da União para o desenvolvimento da rede transeuropeia de transportes ([^2^](http://publications.europa.eu/resource/cellar/36a79a86-6466-11ef-a8ba-01aa75ed71a1.0020.02/DOC_2#E0002)) e no anexo III desse regulamento, incluindo a infraestrutura ferroviária e o seu equipamento, bem como os serviços ferroviários relevantes, em conformidade com a Diretiva 2012/34/UE;
 
-c) «Terminal», a instalação disposta ao longo do corredor de transporte de mercadorias especialmente adaptada para permitir quer o embarque e desembarque de mercadorias dos comboios de transporte de mercadorias e a integração dos serviços ferroviários de transporte de mercadorias com os serviços rodoviários, marítimos, fluviais e aéreos, quer a formação ou a alteração da composição dos comboios de transporte de mercadorias; e, se necessário, para cumprir as formalidades de fronteira nas fronteiras com os países terceiros europeus.
+b) «Plano de execução», o documento que apresenta os meios, a estratégia e as medidas que as partes interessadas pretendem aplicar e que são necessários e suficientes para organizar e gerir o corredor de transporte de mercadorias;
+
+c) «Terminal», uma instalação situada no corredor de transporte de mercadorias especialmente adaptada para permitir a carga ou a descarga de mercadorias dos comboios de transporte de mercadorias, a integração dos serviços ferroviários de transporte de mercadorias com os serviços rodoviários, marítimos, fluviais e aéreos, e a formação ou alteração da composição dos comboios de transporte de mercadorias; e, se necessário, para cumprir as formalidades de fronteira nas fronteiras europeias com países terceiros europeus;
+
+d) «Coordenador europeu», o coordenador referido no artigo 52.º do Regulamento (UE) 2024/1679.

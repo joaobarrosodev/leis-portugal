@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2010-10-20 | Regulamento (UE) n. o 913/2010 do Parlamento Europeu e do Conselho, de 22 de Setembro de 2010 |
 | 2014-01-01 | REGULAMENTO (UE) N. o 1316/2013 |
+| 2024-07-18 | REGULAMENTO (UE) 2024/1679 |

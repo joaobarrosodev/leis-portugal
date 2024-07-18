@@ -2,7 +2,7 @@
 
 O conselho de gestão deve elaborar, actualizar e publicar periodicamente um documento que contenha:
 
-a) Todas as informações relativas ao corredor de transporte de mercadorias que constem das especificações de rede das redes nacionais elaboradas nos termos do artigo 3.º da Directiva 2001/14/CE;
+a) Todas as informações relativas ao corredor de transporte de mercadorias que constem das especificações de rede das redes nacionais elaboradas nos termos do artigo 27.º da Diretiva 2012/34/UE;
 
 b) A lista e as características dos terminais, especialmente as informações relativas às condições e modalidades de acesso aos terminais;
 

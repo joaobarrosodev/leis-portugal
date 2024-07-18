@@ -6,27 +6,19 @@
 
 ### GENERALIDADES
 
-[Artigo 1.º — Objecto e âmbito de aplicação](artigo-0001.md)
+[Artigo 1.º — Objeto e âmbito de aplicação](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
 ## CAPÍTULO II
 
-### DESIGNAÇÃO E ADMINISTRAÇÃO DOS CORREDORES FERROVIÁRIOS INTERNACIONAIS PARA UM TRANSPORTE DE MERCADORIAS COMPETITIVO
+### ORGANIZAÇÃO E GOVERNAÇÃO DOS CORREDORES DE TRANSPORTE DE MERCADORIAS
 
-[Artigo 3.º — Designação dos corredores de transporte de mercadorias iniciais](artigo-0003.md)
-
-[Artigo 4.º — Critérios aplicáveis aos corredores de transporte de mercadorias adicionais](artigo-0004.md)
-
-[Artigo 5.º — Selecção dos corredores de transporte de mercadorias adicionais](artigo-0005.md)
-
-[Artigo 6.º — Alteração dos corredores de transporte de mercadorias adicionais](artigo-0006.md)
-
-[Artigo 7.º — Conciliação](artigo-0007.md)
+[Artigo 3.º — Organização e governação dos corredores de transporte de mercadorias](artigo-0003.md)
 
 [Artigo 8.º — Administração dos corredores de transporte de mercadorias](artigo-0008.md)
 
-[Artigo 9.º — Medidas de execução do plano do corredor de transporte de mercadorias](artigo-0009.md)
+[Artigo 9.º — Medidas de desenvolvimento do corredor de transporte de mercadorias](artigo-0009.md)
 
 [Artigo 10.º — Consulta dos candidatos](artigo-0010.md)
 
@@ -62,8 +54,6 @@
 
 ### DISPOSIÇÕES FINAIS
 
-[Artigo 21.º — Procedimento de comité](artigo-0021.md)
-
 [Artigo 22.º — Acompanhamento da execução](artigo-0022.md)
 
 [Artigo 23.º — Relatório](artigo-0023.md)
@@ -72,24 +62,10 @@
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
 
-[ANEXO](anexo/anexo.md)
-
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#src.E0001)) JO C 317 de 23.12.2009, p. 94.
+> ([^1^](http://publications.europa.eu/resource/cellar/36a79a86-6466-11ef-a8ba-01aa75ed71a1.0020.02/DOC_2#src.E0001)) JO L 343 de 14.12.2012, p. 32.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#src.E0002)) JO C 79 de 27.3.2010, p. 45.
+> ([^2^](http://publications.europa.eu/resource/cellar/36a79a86-6466-11ef-a8ba-01aa75ed71a1.0020.02/DOC_2#src.E0002)) JO L, 2024/1679, 28.6.2024, ELI: http://data.europa.eu/eli/reg/2024/1679/oj.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#src.E0003)) Posição do Parlamento Europeu de 23 de Abril de 2009 (JO C 184 E de 8.7.2010, p. 354), posição do Conselho em primeira leitura de 22 de Fevereiro de 2010 (JO C 114 E de 4.5.2010, p. 1), posição do Parlamento Europeu de 15 de Junho de 2010 (ainda não publicada no Jornal oficial) e decisão do Conselho de 13 de Setembro de 2010.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#src.E0004)) JO L 237 de 24.8.1991, p. 25.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#src.E0005)) JO L 75 de 15.3.2001, p. 29.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#src.E0006)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#src.E0007)) Ver o anexo III da Decisão n.º 661/2010/UE do Parlamento Europeu e do Conselho, de 7 de Julho de 2010, sobre as orientações da União para o desenvolvimento da rede transeuropeia de transportes (reformulação) (JO L 204 de 5.8.2010, p. 1).
-
-> ([^8^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#src.E0008)) JO L 199 de 31.7.1985, p. 1.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#src.E0009)) JO L 191 de 18.7.2008, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/36a79a86-6466-11ef-a8ba-01aa75ed71a1.0020.02/DOC_2#src.E0004)) JO L 199 de 31.7.1985, p. 1.

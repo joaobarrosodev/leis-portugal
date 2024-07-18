@@ -1,13 +1,15 @@
 ###### Artigo 11.º — Planeamento dos investimentos
 
-1. O conselho de gestão deve elaborar e rever periodicamente um plano de investimento que inclua informação sobre o investimento indicativo, a médio e longo prazo, em infra-estruturas no corredor de transporte de mercadorias, e submetê-lo à aprovação do conselho executivo. Esse plano deve compreender:
+1. O conselho executivo e o conselho de gestão de um corredor de transporte de mercadorias cooperam com o coordenador europeu responsável pelo corredor de transporte de mercadorias, no que diz respeito às necessidades de infraestrutura e de investimento resultantes do tráfego ferroviário de mercadorias, com vista a apoiar a elaboração do plano de trabalho a que se refere o artigo 54.º do Regulamento (UE) 2024/1679.
 
-a) A lista dos projectos previstos para a extensão, renovação ou adaptação dos elementos que compõem a infra-estrutura ferroviária ao longo do corredor de transporte de mercadorias, bem como das necessidades financeiras e das fontes de financiamento pertinentes;
+2. O conselho de gestão consulta os grupos consultivos referidos no artigo 8.º, n.^os^ 7 e 8, sobre o desenvolvimento da infraestrutura e as necessidades de investimento. A consulta deve basear-se numa documentação adequada e atualizada do planeamento de infraestruturas a nível do corredor e a nível nacional. Os pareceres dos grupos consultivos em matéria de investimento devem ser suficientemente fundamentados. O conselho executivo assegura uma coordenação adequada entre estas atividades de consulta e os mecanismos de coordenação a nível nacional, tal como definidos no artigo 7.º-E da Diretiva 2012/34/UE.
 
-b) Um plano de implantação de sistemas interoperáveis ao longo do corredor de transporte de mercadorias que satisfaça os requisitos essenciais e as especificações técnicas de interoperabilidade aplicáveis às redes definidas na Directiva 2008/57/CE do Parlamento Europeu e do Conselho, de 17 de Junho de 2008, relativa à interoperabilidade do sistema ferroviário na Comunidade (reformulação) ([^9^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#E0009)). Este plano de implantação apoia-se numa análise de custos-benefícios da utilização de sistemas interoperáveis;
+3.
 
-c) Um plano para a gestão da capacidade dos comboios de transporte de mercadorias que podem circular no corredor de transporte de mercadorias, que inclua a supressão dos pontos de estrangulamento identificados. Este plano pode ter como base a melhoria da gestão da velocidade e o aumento do comprimento, do gabarito e da carga transportada ou da carga por eixo autorizados para os comboios que circulam no corredor; e
+A cooperação e a consulta devem incidir, em especial, nos seguintes aspetos:
 
-d) Se for caso disso, uma referência à contribuição da União prevista ao abrigo dos programas financeiros da União.
+a) As necessidades de capacidade do transporte ferroviário de mercadorias relevantes para o planeamento da infraestrutura e do investimento, em especial no que diz respeito aos comboios de mercadorias com um comprimento não inferior a 740 m, tendo em conta a necessidade de capacidade nos termos do artigo 14.º, n.º 2, do presente regulamento e quaisquer infraestruturas declaradas congestionadas nos termos do artigo 47.º da Diretiva 2012/34/UE;
 
-2. A aplicação do presente regulamento não prejudica a competência dos Estados-Membros em matéria de planeamento e financiamento das infra-estruturas ferroviárias.
+b) Os requisitos da infraestrutura da rede transeuropeia de transportes relevantes para o transporte ferroviário de mercadorias, tal como definidos nos capítulos II e III do Regulamento (UE) 2024/1679;
+
+c) A necessidade de investimentos específicos para eliminar estrangulamentos locais, melhorias nos nós e vias de acesso ferroviário ou o equipamento técnico que aumente o desempenho operacional.
