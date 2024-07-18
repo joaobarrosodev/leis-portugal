@@ -49,3 +49,5 @@ a) A necessidade de dispor dessas informações para avaliar o estado e o valor 
 b) A necessidade de dispor dessas informações para efeitos de preparação para a reutilização, preparação para a reorientação, reorientação, remanufatura ou reciclagem da bateria, ou para escolher entre essas operações;
 
 c) A necessidade de assegurar que o acesso e o tratamento de informações comercialmente sensíveis no passaporte de bateria se limitam ao mínimo necessário, em conformidade com o direito da União aplicável.
+
+10. O operador económico que coloca a bateria no mercado ou em serviço deve carregar o identificador único no registo referido no artigo 13.º, n.º 1, do Regulamento (UE) 2024/1781 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/6d4009db-43a6-11ef-865a-01aa75ed71a1.0020.02/DOC_2#E0006)).

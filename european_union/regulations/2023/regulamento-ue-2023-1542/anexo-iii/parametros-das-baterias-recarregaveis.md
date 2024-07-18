@@ -2,7 +2,7 @@
 
 1. «Capacidade nominal»: o valor da capacidade de uma bateria, em condições específicas, como a temperatura e a humidade relativa, e declarado pelo fabricante.
 
-2. «Retenção de carga (capacidade)» ([^6^](http://publications.europa.eu/resource/cellar/62093df0-47cb-11ee-bbdc-01aa75ed71a1.0020.02/DOC_1#E0010)): a capacidade que uma bateria pode fornecer após armazenamento, em condições específicas, como a temperatura e a humidade relativa, durante um período específico, sem uma recarga subsequente e expressa como uma percentagem da capacidade nominal.
+2. «Retenção de carga (capacidade)» ([^7^](http://publications.europa.eu/resource/cellar/6d4009db-43a6-11ef-865a-01aa75ed71a1.0020.02/DOC_2#E0011)): a capacidade que uma bateria pode fornecer após armazenamento, em condições específicas, como a temperatura e a humidade relativa, durante um período específico, sem uma recarga subsequente e expressa como uma percentagem da capacidade nominal.
 
 3. «Recuperação de carga (capacidade)»: a capacidade que uma bateria pode fornecer com uma recarga subsequente após armazenamento, em condições específicas, como a temperatura e a humidade relativa, durante um período específico e expressa como uma percentagem da capacidade nominal.
 
