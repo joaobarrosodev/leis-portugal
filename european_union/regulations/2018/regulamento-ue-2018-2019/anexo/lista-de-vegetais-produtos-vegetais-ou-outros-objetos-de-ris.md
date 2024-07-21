@@ -70,7 +70,7 @@ ex 06 02 *Sorbus* L.
 
 ex 06 02 *Taxus* L.
 
-ex 06 02 *Tilia* L.
+ex 06 02 [**►M27**](http://publications.europa.eu/resource/celex/32024R1958) *Tilia* L., com exceção de vegetais para plantação de *Tilia cordata* L. e *Tilia platyphyllos* L. originários do Reino Unido.**◄**
 
 ex 06 02 *Ulmus* L.
 
