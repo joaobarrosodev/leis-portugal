@@ -14,7 +14,9 @@ iv) Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho, de 21 de
 
 v) Diretiva 2018/2001 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativa à promoção da utilização de energia proveniente de fontes renováveis (JO L 328 de 21.12.2018, p. 82);
 
-vi) Regulamento (UE) 2024/573 do Parlamento Europeu e do Conselho, de 7 de fevereiro de 2024, relativo aos gases fluorados com efeito de estufa, que altera a Diretiva (UE) 2019/1937 e revoga o Regulamento (UE) n.º 517/2014 (OJ L, 2024/573, 20.2.2024, ELI: http://data.europa.eu/eli/reg/2024/573/oj)
+vi) Regulamento (UE) 2024/573 do Parlamento Europeu e do Conselho, de 7 de fevereiro de 2024, relativo aos gases fluorados com efeito de estufa, que altera a Diretiva (UE) 2019/1937 e revoga o Regulamento (UE) n.º 517/2014 (OJ L, 2024/573, 20.2.2024, ELI: http://data.europa.eu/eli/reg/2024/573/oj);
+
+vii) Diretiva (UE) 2024/1760 do Parlamento Europeu e do Conselho, de 13 de maio de 2024, relativa ao dever de diligência das empresas em matéria de sustentabilidade e que altera a Diretiva (UE) 2019/1937 e o Regulamento (UE) 2023/2859 (JO L, 2024/1760, 5.7.2024, ELI: http://data.europa.eu/eli/dir/2024/1760/oj).
 
 3. Regras sobre o desenvolvimento sustentável e a gestão de resíduos, estabelecidas por:
 
