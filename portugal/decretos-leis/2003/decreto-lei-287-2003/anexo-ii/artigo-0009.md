@@ -1,6 +1,18 @@
 ###### Artigo 9.º — Isenção pela aquisição de prédios destinados exclusivamente a habitação
 
-São isentas do IMT as aquisições de prédio urbano ou de fração autónoma de prédio urbano destinado exclusivamente a habitação própria e permanente cujo valor que serviria de base à liquidação não exceda o valor máximo do 1.º escalão a que se refere a alínea a) do n.º 1 do artigo 17.º
+1 - São isentas do IMT as aquisições de prédio urbano ou de fração autónoma de prédio urbano destinado exclusivamente a habitação própria e permanente cujo valor que serviria de base à liquidação não exceda o valor máximo do 1.º escalão a que se refere a alínea a) do n.º 1 do artigo 17.º
+
+2 - É isenta do IMT a primeira aquisição de prédio urbano ou de fração autónoma de prédio urbano destinado exclusivamente a habitação própria e permanente cujo valor que serviria de base à liquidação não exceda o valor máximo do 1.º escalão a que se refere a alínea b) do n.º 1 do artigo 17.º, por sujeitos passivos que tenham idade igual ou inferior a 35 anos de idade à data da transmissão, e que, no ano da transmissão, não sejam considerados dependentes para efeitos do artigo 13.º do Código do IRS.
+
+3 - Ficam excluídos da isenção prevista no número anterior os sujeitos passivos que sejam titulares de direito de propriedade, ou de figura parcelar desse direito, sobre prédio urbano habitacional, à data da transmissão ou em qualquer momento nos três anos anteriores.
+
+4 - A verificação dos pressupostos das isenções e o apuramento do IMT relativos às aquisições previstas no n.º 2, de imóveis que venham a constituir bem comum de um casal, são efetuados individualmente em relação a cada cônjuge em partes iguais, devendo cada um apresentar uma declaração prevista no n.º 1 do artigo 19.º
+
+5 - O disposto no n.º 2 não prejudica a aplicação de um regime mais favorável.
+
+> Nota: [Artigo 4.º, Decreto-Lei n.º 48-A/2024 - Diário da República n.º 143/2024, Suplemento, Série I de 2024-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-a-2024-873616105) Os municípios são objeto de compensação pelas receitas cessantes apuradas pela diferença entre a aplicação das taxas previstas na alínea a) do n.º 1 do artigo 17.º e a aplicação da isenção e da redução de taxas previstas no n.º 2 do presente artigo e na alínea b) do n.º 1 do artigo 17.º, todos do presente diploma, na redação dada pelo Decreto-Lei n.º 48-A/2024. A compensação será feita nos termos dos n.ºs 2 e 3 do artigo 4.º do Decreto-Lei n.º 48-A/2024.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 48-A/2024 - Diário da República n.º 143/2024, Suplemento, Série I de 2024-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-a-2024-873616105), em vigor a partir de 2024-07-26, produz efeitos a partir de 2024-08-01
 
 > Alterado pelo/a Artigo 303.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 

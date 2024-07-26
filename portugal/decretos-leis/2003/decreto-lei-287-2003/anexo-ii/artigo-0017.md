@@ -1,44 +1,39 @@
 ###### Artigo 17.º — Taxas
 
 1 - As taxas do IMT são as seguintes:
-
-a) Aquisição de prédio urbano ou de fracção autónoma de prédio urbano destinado exclusivamente a habitação própria e permanente:
-
+a) Aquisição de prédio urbano ou de fração autónoma de prédio urbano destinado exclusivamente a habitação própria e permanente, exceto as abrangidas na alínea seguinte:
 (ver documento original)
+b) Aquisição de prédio urbano ou de fração autónoma de prédio urbano destinado exclusivamente a habitação própria e permanente abrangida pelos n.os 2 a 5 do artigo 9.º, cujo valor exceda o valor máximo do 1.º escalão da tabela seguinte:
 
-b) Aquisição de prédio urbano ou de fracção autónoma de prédio urbano destinado exclusivamente a habitação, não abrangidas pela alínea anterior:
+| Valor sobre que incide o IMT<br>(em euros) | Taxas percentuais |  |
+| --- | --- | --- |
+| Marginal | Média (*) |  |
+| Até 316 772 | 0 | 0 |
+| De mais de 316 772 até 633 453 | 8 | − |
+| De mais de 633 453 até 1 102 920 | 6 (taxa única) |  |
+| Superior 1 102 920 | 7,5 (taxa única) |  |
 
-(ver documento original)
-
-c) Aquisição de prédios rústicos - 5%;
-
+(*) No limite superior do escalão.
+c) Aquisição de prédio urbano ou de fração autónoma de prédio urbano destinado exclusivamente a habitação, não abrangida pelas alíneas anteriores;
+d) Aquisição de prédios rústicos - 5%;
 (ver tabela no documento original)
-
-d) Aquisição de outros prédios urbanos e outras aquisições onerosas - 6,5%.
-
-2 - À aquisição onerosa de figuras parcelares do direito de propriedade aplica-se a taxa referida no número anterior correspondente à natureza dos bens sobre que incide o direito adquirido, sendo aplicável a taxa referida na alínea a) do número anterior apenas quando estiver em causa a transmissão do usufruto, uso e habitação, direito de superfície ou direito real de habitação duradoura, que incidam sobre prédio urbano ou fração autónoma de prédio urbano destinado exclusivamente a habitação própria e permanente.
-
-3 - Quando, relativamente às aquisições a que se referem as alíneas a) e b) do n.º 1, o valor sobre que incide o imposto for superior ao limite do 1.º escalão, é dividido em duas partes, sendo uma igual ao limite do maior dos escalões que nela couber, à qual se aplica a taxa média correspondente a este escalão, e outra, igual ao excedente, a que se aplica a taxa marginal respeitante ao escalão imediatamente superior.
-
+e) Aquisição de outros prédios urbanos e outras aquisições onerosas - 6,5%.
+2 - À aquisição onerosa de figuras parcelares do direito de propriedade aplica-se a taxa referida no número anterior correspondente à natureza dos bens sobre que incide o direito adquirido, sendo aplicável a taxa referida na alínea a) ou b) do número anterior apenas quando estejam em causa a transmissão do usufruto, uso e habitação, direito de superfície ou direito real de habitação duradoura, que incidam sobre prédio urbano ou fração autónoma de prédio urbano destinado exclusivamente a habitação própria e permanente.
+3 - Relativamente às aquisições a que se referem as alíneas a), b) e c) do n.º 1, quando o valor sobre o qual incide o imposto for superior ao limite do 1.º escalão, é dividido em duas partes, sendo uma igual ao limite do maior dos escalões que nela couber, à qual se aplica a taxa média correspondente a este escalão, e outra, igual ao excedente, a que se aplica a taxa marginal respeitante ao escalão imediatamente superior.
 4 - A taxa é sempre de 10 %, não se aplicando qualquer isenção ou redução sempre que o adquirente:
-
 a) Tenha domicílio fiscal em país, território ou região sujeito a um regime fiscal mais favorável, constante de lista aprovada por portaria do Ministro das Finanças, sem prejuízo da isenção prevista no artigo 7.º do Decreto-Lei n.º 540/76, de 9 de julho;
-
 b) Seja uma entidade dominada ou controlada, direta ou indiretamente, por entidade que tenha domicílio fiscal em país, território ou região sujeito a um regime fiscal mais favorável, constante de lista aprovada por portaria do Ministro das Finanças.
-
-5 - Nos casos previstos nas alíneas a) e b) do n.º 3 do artigo 2.º, a taxa aplicável aos montantes referidos na regra 18.ª do n.º 4 do artigo 12.º é a que corresponder à totalidade do preço acordado no contrato, não lhe sendo aplicável a taxa referida na alínea a) do n.º 1.
-
-6 - Para efeitos das alíneas a) e b) do n.º 1, na transmissão de partes de prédio, de figuras parcelares do direito de propriedade e da propriedade separada dessas figuras parcelares elencadas no artigo 13.º, aplicam-se as seguintes regras:
-
+5 - Nos casos previstos nas alíneas a) e b) do n.º 3 do artigo 2.º, a taxa aplicável aos montantes referidos na regra 18.ª do n.º 4 do artigo 12.º é a que corresponder à totalidade do preço acordado no contrato, não lhe sendo aplicável as taxas referidas nas alíneas a) ou b) do n.º 1.
+6 - Para efeitos das alíneas a), b) e c) do n.º 1, na transmissão de partes de prédio, de figuras parcelares do direito de propriedade e da propriedade separada dessas figuras parcelares elencadas no artigo 13.º, aplicam-se as seguintes regras:
 a) Se no mesmo acto se transmitir a totalidade do prédio, a cada valor aplica-se a taxa correspondente à totalidade da transmissão;
-
 b) Se no ato não se transmitir a totalidade do prédio ou se se transmitirem figuras parcelares do direito de propriedade, ou da propriedade separada dessas figuras parcelares, ao valor tributável aplica-se a taxa correspondente ao valor global do prédio tendo em consideração a parte ou o direito transmitidos.
-
 7 - O disposto no n.º 4 não se aplica quando o adquirente seja pessoa singular.
-
 8 - Para efeitos da alínea b) do n.º 4, considera-se haver uma situação de domínio ou controlo quando se verifique uma relação de domínio nos termos estabelecidos no artigo 486.º do Código das Sociedades Comerciais, aprovado pelo Decreto-Lei n.º 262/86, de 2 de setembro.
+9 - Para efeitos do disposto nas alíneas a), b) e c) do n.º 1, nas permutas de imóveis é aplicável, com as devidas adaptações, o disposto na alínea b) do n.º 6.
 
-9 - Para efeitos do disposto nas alíneas a) e b) do n.º 1, nas permutas de imóveis é aplicável, com as devidas adaptações, o disposto na alínea b) do n.º 6.
+> Nota: [Artigo 4.º, Decreto-Lei n.º 48-A/2024 - Diário da República n.º 143/2024, Suplemento, Série I de 2024-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-a-2024-873616105) Os municípios são objeto de compensação pelas receitas cessantes apuradas pela diferença entre a aplicação das taxas previstas na alínea a) do n.º 1 do presente artigo e a aplicação da isenção e da redução de taxas previstas no n.º 2 do artigo 9.º e na alínea b) do n.º 1 do presente artigo, todos do presente diploma, na redação dada pelo Decreto-Lei n.º 48-A/2024. A compensação será feita nos termos dos n.ºs 2 e 3 do artigo 4.º do Decreto-Lei n.º 48-A/2024.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 48-A/2024 - Diário da República n.º 143/2024, Suplemento, Série I de 2024-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-a-2024-873616105), em vigor a partir de 2024-07-26, produz efeitos a partir de 2024-08-01
 
 > Alterado pelo/a Artigo 257.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 

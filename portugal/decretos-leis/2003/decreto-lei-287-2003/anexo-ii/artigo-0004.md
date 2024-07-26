@@ -10,11 +10,13 @@ c) Nos contratos de troca ou permuta de bens imóveis, qualquer que seja o títu
 
 d) Nos contratos de promessa de troca ou permuta com tradição de bens apenas para um dos permutantes, o imposto será desde logo devido pelo adquirente dos bens, como se de compra e venda se tratasse, sem prejuízo da reforma da liquidação ou da reversão do sujeito passivo, conforme o que resultar do contrato definitivo, procedendo-se, em caso de reversão, à anulação do imposto liquidado ao permutante adquirente;
 
-e) Nas situações previstas nas alíneas a) e b) do n.º 3 do artigo 2.º, o imposto é devido pelo primitivo promitente adquirente e por cada um dos sucessivos promitentes adquirentes, não lhes sendo aplicável qualquer isenção ou redução de taxa, ainda que a parte do preço paga ao promitente vendedor ou ao cedente corresponda a qualquer dos escalões previstos na alínea b) do n.º 1 do artigo 17.º, sem prejuízo do disposto no n.º 5 do artigo 17.º e no n.º 3 do artigo 22.º;
+e) Nas situações previstas nas alíneas a) e b) do n.º 3 do artigo 2.º, o imposto é devido pelo primitivo promitente adquirente e por cada um dos sucessivos promitentes adquirentes, não lhes sendo aplicável qualquer isenção ou redução de taxa, ainda que a parte do preço paga ao promitente vendedor ou ao cedente corresponda a qualquer dos escalões previstos na alínea c) do n.º 1 do artigo 17.º, sem prejuízo do disposto no n.º 5 do artigo 17.º e no n.º 3 do artigo 22.º;
 
 f) Nas situações previstas nas alíneas c) e d) do n.º 3 do artigo 2.º, o imposto é devido pelo procurador ou por quem tiver sido substabelecido, não lhe sendo aplicável qualquer isenção ou redução de taxa, sem prejuízo do disposto no n.º 3 do artigo 22.º;
 
 g) Na situação prevista na alínea e) do n.º 3 do artigo 2.º, o imposto é devido pelo contraente originário, não lhe sendo aplicável qualquer isenção, excluindo-se, porém, a incidência se o mesmo declarar no prazo de 30 dias a contar da cessão da posição contratual ou do ajuste de revenda que não houve lugar ao pagamento ou recebimento de qualquer quantia, para além da que constava como sinal ou princípio de pagamento no contrato promessa, demonstrando-o através de documentos idóneos ou concedendo autorização à administração fiscal para aceder à sua informação bancária.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 48-A/2024 - Diário da República n.º 143/2024, Suplemento, Série I de 2024-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-a-2024-873616105), em vigor a partir de 2024-07-26, produz efeitos a partir de 2024-08-01
 
 > Alterado pelo/a Artigo 167.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
