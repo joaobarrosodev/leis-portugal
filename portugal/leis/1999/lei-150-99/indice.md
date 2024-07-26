@@ -36,6 +36,8 @@
 
 [Artigo 7.º — Outras isenções](anexo-i/artigo-0007.md)
 
+[Artigo 7.º-A — Aquisições de imóveis por jovens](anexo-i/artigo-0007-a.md)
+
 [Artigo 8.º — Averbamento da isenção](anexo-i/artigo-0008.md)
 
 ### Capítulo III — Obrigações acessórias e fiscalização
