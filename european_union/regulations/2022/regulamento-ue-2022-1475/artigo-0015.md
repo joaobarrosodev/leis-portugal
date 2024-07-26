@@ -8,6 +8,8 @@ Em derrogação do primeiro parágrafo do presente número, os dados sobre os be
 
 2. Os Estados-Membros devem comunicar anualmente o rácio de prados permanentes a que se refere o artigo 8.º, alínea b), até 15 de março do ano N, em relação à superfície declarada no ano civil N-1. O primeiro ano de comunicação de informações será 2024.
 
+2-A. Os Estados-Membros devem comunicar anualmente os dados sobre as derrogações temporárias a que se refere o artigo 8.º, alínea b-A), até 15 de março do ano N, no respeitante às derrogações temporárias concedidas no ano civil N–1. O primeiro ano de referência será 2025.
+
 3.
 
 Os Estados-Membros devem comunicar anualmente os dados sobre as intervenções em determinados setores a que se refere o artigo 8.º, alínea c), até:

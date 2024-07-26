@@ -42,6 +42,10 @@ d) Variáveis de acompanhamento para comunicar as unidades pagas (M100 a M160)
 
 i) M100: número de hectares de superfície elegível paga
 
+i-A) M101: número de hectares de superfície de terras aráveis elegíveis pagos decorrente da adoção de práticas de manutenção de zonas não produtivas, como terras em pousio, em conformidade com o artigo 31.º, n.º 1-A, do Regulamento (UE) 2021/2115,
+
+i-B) M102: número de hectares de superfície de terras aráveis elegíveis pagos decorrente da criação de novos elementos paisagísticos, em conformidade com o artigo 31.º, n.º 1-A, do Regulamento (UE) 2021/2115,
+
 ii) M110: número de cabeças de gado pagas,
 
 iii) M120: número de cabeças normais pagas,

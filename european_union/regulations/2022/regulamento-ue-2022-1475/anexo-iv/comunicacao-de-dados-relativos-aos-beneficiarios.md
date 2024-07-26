@@ -34,32 +34,6 @@ o) B142: BCAA 2 – número de hectares de zonas húmidas e turfeiras — terras
 
 p) B143: BCAA 2 – número de hectares de zonas húmidas e turfeiras — culturas permanentes
 
-q) B150: BCAA 8 – número de hectares utilizados para cumprir a percentagem mínima de terras aráveis consagrada a zonas e elementos não produtivos
-
-i) B151: BCAA 8 – número de hectares de terras em pousio,
-
-ii) B152: BCAA 8 – número de hectares de sebes, espécimes ou grupos de árvores, linhas de árvores,
-
-iii) B153: BCAA 8 – número de hectares de orlas dos campos, parcelas ou faixas de proteção,
-
-iv) B154: BCAA 8 – número de hectares de valas e ribeiros,
-
-v) B155: BCAA 8 – número de hectares de pequenos lagos e pequenas zonas húmidas,
-
-vi) B156: BCAA 8 – número de hectares de muros de pedra,
-
-vii) B157: BCAA 8 – número de hectares de antas,
-
-viii) B158: BCAA 8 – número de hectares de socalcos,
-
-ix) B159: BCAA 8 – número de hectares de características culturais,
-
-x) B160: BCAA 8 – número de hectares de outras zonas e elementos não produtivos,
-
-xi) B161: BCAA 8 – número de hectares de culturas secundárias cultivadas sem utilização de produtos fitofarmacêuticos,
-
-xii) B162: BCAA 8 – número de hectares de culturas fixadoras de azoto cultivadas sem utilização de produtos fitofarmacêuticos;
-
 r) B170: BCAA 9 – número de hectares sujeitos à proibição de conversão ou lavoura
 
 i) B171: BCAA 9 – número de hectares de prados permanentes nos sítios da rede Natura 2000,

@@ -108,7 +108,7 @@ vi) quantidade de bagaços destilados,
 
 vii) milhões de hectolitros de álcool obtidos;
 
-f) Para ações empreendidas por organizações interprofissionais do setor vitivinícola reconhecidas pelos Estados-Membros, em conformidade com o Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/af71fa42-84c5-11ee-99ba-01aa75ed71a1.0020.03/DOC_1#E0009)), destinadas a reforçar a reputação das vinhas da União através da promoção do turismo vitivinícola nas regiões de produção:
+f) Para ações empreendidas por organizações interprofissionais do setor vitivinícola reconhecidas pelos Estados-Membros, em conformidade com o Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/15b1686e-5436-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0009)), destinadas a reforçar a reputação das vinhas da União através da promoção do turismo vitivinícola nas regiões de produção:
 
 i) assistência financeira da União (em euros ou moeda nacional),
 
