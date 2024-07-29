@@ -6,7 +6,7 @@
 
 3. Locação financeira.
 
-4. Serviços de pagamento, na aceção do artigo 4.º, ponto 3, da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/0f63a9e1-b0ab-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0024)).
+4. Serviços de pagamento, na aceção do artigo 4.º, ponto 3, da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/2b877efe-3894-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0024)).
 
 5. Emissão e gestão de outros meios de pagamento (por exemplo, cheques de viagem e cartas de crédito) na medida em que a atividade não esteja abrangida pelo ponto 4.
 

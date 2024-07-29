@@ -34,7 +34,7 @@ Uma metodologia de identificação adicional para as G-SII baseia-se nas seguint
 
 a) As categorias referidas no n.º 2, alíneas a) a d), do presente artigo;
 
-b) A atividade transfronteiriça do grupo, excluindo as atividades do grupo nos Estados-Membros participantes, conforme referidas no artigo 4.º do Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/0f63a9e1-b0ab-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0023)).
+b) A atividade transfronteiriça do grupo, excluindo as atividades do grupo nos Estados-Membros participantes, conforme referidas no artigo 4.º do Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/2b877efe-3894-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0023)).
 
 Cada categoria recebe uma ponderação igual e consiste em indicadores quantificáveis. Para as categorias a que se refere o primeiro parágrafo, alínea a), do presente número, os indicadores são os mesmos que os indicadores correspondentes determinados nos termos do n.º 2.
 
@@ -112,7 +112,7 @@ A autoridade competente ou a autoridade designada revê anualmente a identifica�
 
 15. Caso a instituição esteja sujeita a uma reserva para risco sistémico, estabelecida nos termos do artigo 133.º, essa reserva deve ser cumulativa com a reserva de O-SII ou com a reserva de G-SII aplicada nos termos do presente artigo.
 
-Caso a soma da percentagem da reserva para risco sistémico calculada para efeitos do artigo 133.º, n.^os^ 10, 11 ou 12, e da percentagem da reserva de O-SII ou da reserva de G-SII a que está sujeita a mesma instituição seja superior a 5 %, é aplicável o procedimento estabelecido no n.º 5-A do presente artigo.
+Caso a soma da percentagem da reserva para risco sistémico calculada para efeitos do artigo 133.º, n.^os^ 10, 11 ou 12, e da percentagem da reserva de O-SII ou da reserva de G-SII a que está sujeita a mesma instituição seja superior a 5 %, é aplicável o procedimento estabelecido no n.º 5-A do presente artigo. Para efeitos do presente número, caso a decisão de fixar uma reserva para risco sistémico, uma reserva de O-SII ou uma reserva de G-SII resulte numa diminuição ou ausência de alteração de qualquer uma das percentagens anteriormente fixadas, não se aplica o procedimento previsto no n.º 5-A do presente artigo.
 
 18. A EBA elabora projetos de normas técnicas de regulamentação para especificar, para efeitos do presente artigo, as metodologias segundo as quais a autoridade competente ou a autoridade designada identificam uma instituição ou um grupo liderado por uma instituição-mãe na UE, uma companhia financeira-mãe na UE ou por uma companhia financeira mista-mãe na UE como G-SII e para especificar a metodologia para a definição das subcategorias e a afetação de G-SII a subcategorias com base na sua importância sistémica, tendo em conta as normas acordadas a nível internacional.
 

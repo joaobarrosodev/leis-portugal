@@ -14,7 +14,7 @@ e) Organismos intervenientes em processos de liquidação ou insolvência de ins
 
 f) Pessoas encarregadas da revisão oficial das contas de instituições, empresas de seguros e instituições financeiras;
 
-g) Autoridades responsáveis por supervisionar o cumprimento da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/0f63a9e1-b0ab-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0011)) pelas entidades obrigadas enumeradas no artigo 2.º, n.º 1, pontos 1 e 2, daquela diretiva, e unidades de informação financeira;
+g) Autoridades responsáveis por supervisionar o cumprimento da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/2b877efe-3894-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0011)) pelas entidades obrigadas enumeradas no artigo 2.º, n.º 1, pontos 1 e 2, daquela diretiva, e unidades de informação financeira;
 
 h) Autoridades competentes ou organismos responsáveis pela aplicação das regras relativas à separação estrutural dentro de um grupo bancário.
 
