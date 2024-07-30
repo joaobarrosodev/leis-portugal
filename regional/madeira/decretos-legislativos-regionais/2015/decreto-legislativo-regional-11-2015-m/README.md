@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-08-02 | Decreto Legislativo Regional n.º 22/2017/M |
 | 2018-08-07 | Decreto Legislativo Regional n.º 12/2018/M |
 | 2022-11-23 | Decreto Legislativo Regional n.º 23/2022/M |
+| 2024-07-30 | Decreto Legislativo Regional n.º 6/2024/M |
