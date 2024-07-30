@@ -1,7 +1,9 @@
 ###### Artigo 1.º — Revogação
 
-1 - Pelo presente diploma é revogado o Decreto Legislativo Regional n.º 4/90/M, de 18 de janeiro, alterado pelo Decreto Legislativo Regional n.º 3/2002/M, de 1 de março, que cria o subsídio de insularidade ao funcionalismo público da Região Autónoma da Madeira e estabelece o seu regime.
+1 - [Revogado.]
 
-2 - A partir da data de produção de efeitos da norma constante do número anterior, estabelecida no n.º 2 do artigo 5.º do presente diploma, não pode ocorrer o processamento de quaisquer verbas relativas ao subsídio de insularidade ali referido, ainda que se reportem a anos anteriores ao da entrada em vigor deste diploma.
+2 - [Revogado.]
 
 3 - Pelo presente diploma é revogado o Decreto Legislativo Regional n.º 29/98/M, de 29 de dezembro, que estabelece o complemento regional de 30 % nas ajudas de custo para funcionários e agentes da administração regional e local.
+
+> Alterado pelo/a Artigo 76.º do/a [Decreto Legislativo Regional n.º 6/2024/M - Diário da República n.º 145/2024, Série I de 2024-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2024-873755644), em vigor a partir de 2024-07-30, produz efeitos a partir de 2024-01-01
