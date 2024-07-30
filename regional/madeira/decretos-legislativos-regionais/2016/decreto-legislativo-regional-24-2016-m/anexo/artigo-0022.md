@@ -20,7 +20,9 @@ vi) Outros bens de investimento que não estejam afetos à exploração da empre
 
 b) Ativos intangíveis, constituídos por despesas com transferência de tecnologia, nomeadamente através da aquisição de direitos de patentes, licenças, «know-how» ou conhecimentos técnicos não protegidos por patente.
 
-3 - No caso de sujeitos passivos de IRC que não se enquadrem na categoria das micro, pequenas e médias empresas, tal como definidas na Recomendação n.º 2003/361/CE, da Comissão, de 6 de maio de 2003, as aplicações relevantes a que se refere a alínea b) do número anterior não podem exceder 50 % das aplicações relevantes.
+c) Custos salariais decorrentes da criação de postos de trabalho de pessoal com habilitações literárias do nível 7 ou do nível 8 do Quadro Nacional de Qualificações.
+
+3 - No caso de sujeitos passivos de IRC que não se enquadrem na categoria das micro, pequenas e médias empresas, tal como definidas na Recomendação n.º 2003/361/CE, da Comissão, de 6 de maio de 2003, as aplicações relevantes a que se referem as alíneas b) e c) do número anterior não podem exceder 50 % das aplicações relevantes.
 
 4 - Podem beneficiar dos incentivos fiscais previstos no presente capítulo os sujeitos passivos de IRC que preencham, cumulativamente, as seguintes condições:
 
@@ -34,14 +36,16 @@ d) Não sejam devedores ao Estado e à segurança social de quaisquer contribui�
 
 e) Não sejam consideradas empresas em dificuldade nos termos da comunicação da Comissão - Orientações relativas aos auxílios estatais de emergência e à reestruturação concedidos a empresas não financeiras em dificuldade, publicada no Jornal Oficial da União Europeia, n.º C 249, de 31 de julho de 2014;
 
-f) Efetuem investimento relevante que proporcione a criação de postos de trabalho e a sua manutenção até ao final do período mínimo de manutenção dos bens objeto de investimento, nos termos da alínea c).
+f) Efetuem investimento relevante que proporcione a criação de postos de trabalho e a sua manutenção até ao final do período mínimo de manutenção dos bens objeto de investimento, nos termos da alínea c), aqui se incluindo os postos de trabalho criados nos termos da alínea c) do n.º 2.
 
-5 - Considera-se investimento realizado o correspondente às adições, verificadas em cada período de tributação, de ativos fixos tangíveis e ativos intangíveis e bem assim o que, tendo a natureza de ativo fixo tangível e não dizendo respeito a adiantamentos, se traduza em adições aos investimentos em curso.
+5 - Considera-se investimento realizado o correspondente às adições, verificadas em cada período de tributação, de ativos fixos tangíveis e ativos intangíveis e o que, tendo a natureza de ativo fixo tangível e não dizendo respeito a adiantamentos, se traduza em adições aos investimentos em curso, bem como os custos salariais incorridos com a criação dos postos de trabalho nos termos da alínea c) do n.º 2, aqui se incluindo o salário bruto antes de impostos, as contribuições obrigatórias para a segurança social, o seguro de acidentes de trabalho, os encargos com a guarda de crianças e ascendentes e outros encargos de origem legal ou decorrentes de regulamentação coletiva de trabalho.
 
 6 - Para efeitos do disposto no número anterior, não se consideram as adições de ativos que resultem de transferências de investimentos em curso transitado de períodos anteriores, exceto se forem adiantamentos.
 
-7 - Nas regiões elegíveis para auxílios nos termos da alínea c) do n.º 3 do artigo 107.º, do Tratado sobre o Funcionamento da União Europeia constantes do artigo 45.º, no caso de empresas que não se enquadrem na categoria das micro, pequenas e médias empresas, tal como definidas na Recomendação n.º 2003/361/CE, da Comissão, de 6 de maio de 2003, apenas podem beneficiar do RFAI-RAM os investimentos que respeitem a uma nova atividade económica, ou seja, a um investimento em ativos fixos tangíveis e intangíveis relacionados com a criação de um novo estabelecimento, ou com a diversificação da atividade de um estabelecimento, na condição de a nova atividade não ser a mesma ou uma atividade semelhante à anteriormente exercida no estabelecimento.
+7 - Nas regiões elegíveis para auxílios nos termos da alínea c) do n.º 3 do artigo 107.º, do Tratado sobre o Funcionamento da União Europeia constantes da tabela do artigo 45.º, no caso de empresas que não se enquadrem na categoria das micro, pequenas e médias empresas, tal como definidas na Recomendação n.º 2003/361/CE, da Comissão, de 6 de maio de 2003, apenas podem beneficiar do RFAI-RAM os investimentos que respeitem a uma nova atividade económica, ou seja, a um investimento em ativos fixos tangíveis, ativos intangíveis e a criação de postos de trabalho nos termos da alínea c) do n.º 2, relacionados com a criação de um novo estabelecimento, ou com a diversificação da atividade de um estabelecimento, na condição de a nova atividade não ser a mesma ou uma atividade semelhante à anteriormente exercida no estabelecimento.
 
 8 - Para efeito do apuramento da condição referida na alínea f) do n.º 4 são considerados os trabalhadores por conta de outrem admitidos por efeitos do investimento.
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto Legislativo Regional n.º 6/2024/M - Diário da República n.º 145/2024, Série I de 2024-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2024-873755644), em vigor a partir de 2024-07-30, produz efeitos a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 6/2023/M - Diário da República n.º 11/2023, Série I de 2023-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2023-206158537), em vigor a partir de 2023-01-17

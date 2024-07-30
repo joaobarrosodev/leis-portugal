@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-01-01 | Decreto Legislativo Regional n.º 18/2020/M |
 | 2023-01-17 | Decreto Legislativo Regional n.º 6/2023/M |
 | 2023-08-02 | Decreto Legislativo Regional n.º 33/2023/M |
+| 2024-07-30 | Decreto Legislativo Regional n.º 6/2024/M |
