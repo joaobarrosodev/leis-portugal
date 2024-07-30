@@ -1,10 +1,20 @@
-###### Artigo 5.º — Cálculo do subsídio
+###### Artigo 5.º — Casos especiais de atribuição do subsídio
 
-1 - O subsídio de insularidade é calculado em função do vencimento base anual a que os funcionários e agentes tenham direito nesse ano, abrangendo os subsídios de férias e de Natal.
+1 - O valor do subsídio de insularidade é proporcional ao tempo de serviço prestado no ano civil a que se reporta, nas seguintes situações:
 
-2 - No primeiro ano civil em que é prestado serviço em termos que confiram direito a atribuição do subsídio de insularidade, este será de valor correspondente a tantos duodécimos quantos os meses de serviço completos que vierem a perfazer-se até 31 de Dezembro, contando-se, para o efeito, os meses de calendário, e é pago no mês de Dezembro do mesmo ano.
+a) No ano de admissão do trabalhador;
 
-3 - Para efeitos do disposto no número anterior, considera-se como mês completo de serviço o período de duração superior a 15 dias que restar no conjunto, em meses, do tempo de serviço.
+b) No ano da cessação do contrato;
+
+c) Em caso de suspensão do contrato por facto respeitante ao trabalhador, salvo se por motivo de doença;
+
+d) No ano do início ou da cessação das funções nos cargos a que se refere o n.º 2 do artigo 2.º, quando determinem, respetivamente a perda ou a reaquisição do direito ao subsídio.
+
+2 - Nas situações previstas no número anterior, o subsídio de insularidade corresponde a tantos duodécimos quantos os meses de serviço completos prestado até 31 de dezembro.
+
+3 - Considera-se como mês completo de serviço o período de duração superior a 15 dias que restar no conjunto, em meses, do tempo de serviço.
+
+> Alterado pelo/a Artigo 78.º do/a [Decreto Legislativo Regional n.º 6/2024/M - Diário da República n.º 145/2024, Série I de 2024-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2024-873755644), em vigor a partir de 2024-07-30, produz efeitos a partir de 2024-01-01
 
 > Revogado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 1/2012/M - Diário da República n.º 54/2012, Série I de 2012-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2012-553469), em vigor a partir de 2012-03-16, produz efeitos a partir de 2012-02-01
 

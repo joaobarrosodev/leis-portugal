@@ -8,9 +8,9 @@
 
 [Artigo 3.º — Montante do subsídio](artigo-0003.md)
 
-[Artigo 4.º — Pagamento](artigo-0004.md)
+[Artigo 4.º — Direito ao subsídio e forma de pagamento](artigo-0004.md)
 
-[Artigo 5.º — Cálculo do subsídio](artigo-0005.md)
+[Artigo 5.º — Casos especiais de atribuição do subsídio](artigo-0005.md)
 
 [Artigo 6.º — Cabimento orçamental](artigo-0006.md)
 
