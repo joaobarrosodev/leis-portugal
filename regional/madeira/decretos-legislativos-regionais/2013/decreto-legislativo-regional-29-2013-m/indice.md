@@ -86,7 +86,7 @@
 
 [Artigo 26.º — Posições remuneratórias complementares](artigo-0026.md)
 
-[Artigo 27.º — Suplementos de penosidade e risco](artigo-0027.md)
+[Artigo 27.º — Suplemento de penosidade, risco e transporte](artigo-0027.md)
 
 [Artigo 28.º — Disposição transitória](artigo-0028.md)
 

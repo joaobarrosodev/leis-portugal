@@ -1,4 +1,4 @@
-###### Artigo 27.º — Suplementos de penosidade e risco
+###### Artigo 27.º — Suplemento de penosidade, risco e transporte
 
 1 - Por cada dia de permanência sucessiva nos locais a seguir indicados, os trabalhadores da carreira especial de guarda florestal têm direito a um suplemento de penosidade, com os seguintes valores:
 
@@ -10,6 +10,10 @@ c) Zona iii - considerada de baixa penosidade e que abrange os Postos Florestais
 
 2 - Os trabalhadores integrados na carreira especial de guarda florestal, bem como os mestres florestais coordenadores, têm direito a um suplemento de risco, não acumulável diariamente com o suplemento previsto no número anterior, que será pago por cada dia de execução de trabalhos que recorram a métodos e técnicas de alpinismo com cordas, no montante de 30,00 (euro) (trinta euros) por dia.
 
-3 - Os montantes dos suplementos de penosidade e risco referidos nos números anteriores serão atualizados nos termos do diploma que proceder à atualização dos montantes dos suplementos remuneratórios auferidos pelos trabalhadores da administração pública regional.
+3 - Aos trabalhadores de carreira especial da guarda-florestal é atribuído um suplemento de transporte aplicável segundo o regime geral dos trabalhadores da administração pública regional;
+
+4 - Os montantes dos suplementos de penosidade, risco e transporte referidos nos números anteriores, serão atualizados nos termos do diploma que proceder à atualização dos montantes dos suplementos remuneratórios auferidos pelos trabalhadores da administração pública regional.
+
+> Alterado pelo/a Artigo 59.º do/a [Decreto Legislativo Regional n.º 6/2024/M - Diário da República n.º 145/2024, Série I de 2024-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2024-873755644), em vigor a partir de 2024-07-30, produz efeitos a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 19/2022/M - Diário da República n.º 152/2022, Série I de 2022-08-08](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2022-187154280), em vigor a partir de 2022-10-01
