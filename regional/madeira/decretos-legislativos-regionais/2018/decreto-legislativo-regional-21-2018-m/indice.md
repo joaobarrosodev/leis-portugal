@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 4.º)](anexo/anexo.md)
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
@@ -35,5 +37,7 @@
 [Artigo 10.º — Faltas para exercício de atividade operacional](anexo/artigo-0010.md)
 
 [Artigo 11.º — Cumulação de benefícios e direitos](anexo/artigo-0011.md)
+
+[Artigo 11.º-A — Extensão dos benefícios](anexo/artigo-0011-a.md)
 
 [Artigo 12.º — Entrada em vigor](anexo/artigo-0012.md)
