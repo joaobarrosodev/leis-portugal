@@ -2,15 +2,26 @@
 
 1 - A tabela de taxas do imposto aplicável aos sujeitos passivos de IRS residentes na Região Autónoma da Madeira, em substituição da tabela de taxas gerais previstas no artigo 68.º do CIRS, é a seguinte:
 
-(ver documento original)
+| Rendimento coletável(em euros) | Taxas (em percentagem) |  |
+| --- | --- | --- |
+| Normal (A) | Média (B) |  |
+| Até 7 703 | 9,28 | 9,275 |
+| De mais de 7 703 até 11 623 | 12,60 | 10,396 |
+| De mais de 11 623 até 16 472 | 16,10 | 12,075 |
+| De mais de 16 472 até 21 321 | 18,20 | 13,468 |
+| De mais de 21 321 até 27 146 | 22,93 | 15,498 |
+| De mais de 27 146 até 39 791 | 33,67 | 21,272 |
+| De mais de 39 791 até 51 997 | 42,20 | 26,185 |
+| De mais de 51 997 até 81 199 | 43,65 | 32,466 |
+| Superior a 81 199 | 47,52 |  |
 
-2 - O quantitativo do rendimento coletável, quando superior a (euro) 7479, é dividido em duas partes: uma igual ao limite do maior dos escalões que nele couber, à qual se aplica a taxa da coluna (B) correspondente a esse escalão; outra igual ao excedente, a que se aplica a taxa da coluna (A) respeitante ao escalão imediatamente superior.
-
+2 - O quantitativo do rendimento coletável, quando superior a € 7 703, é dividido em duas partes: uma igual ao limite do maior dos escalões que nele couber, à qual se aplica a taxa da coluna (B) correspondente a esse escalão; outra igual ao excedente, a que se aplica a taxa da coluna (A) respeitante ao escalão imediatamente superior.
 3 - A tabela de taxas prevista no n.º 1 é aplicável aos rendimentos obtidos pelos sujeitos passivos de IRS residentes na Região Autónoma da Madeira referidos na alínea a) do artigo 12.º da Lei n.º 13/98, de 24 de Fevereiro.
-
 4 - Na determinação do critério de residência dos sujeitos passivos de imposto em cada uma das circunscrições do território nacional é aplicável o disposto no artigo 17.º do CIRS.
 
 > Nota: [Artigo 20.º, Decreto Legislativo Regional n.º 12/2020/M - Diário da República n.º 154/2020, Série I de 2020-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2020-139918084) As alterações introduzidas pelo Decreto Legislativo Regional n.º 12/2020/M ao presente artigo, produzem efeitos desde 1 de janeiro de 2020, aplicando-se a taxa de Imposto sobre o Rendimento das Pessoas Coletivas aos períodos de tributação que se iniciem em ou após essa data.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto Legislativo Regional n.º 6/2024/M - Diário da República n.º 145/2024, Série I de 2024-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2024-873755644), em vigor a partir de 2024-07-30, produz efeitos a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 26/2022/M - Diário da República n.º 250/2022, Série I de 2022-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2022-205450899), em vigor a partir de 2022-12-30, produz efeitos a partir de 2023-01-01
 
