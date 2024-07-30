@@ -8,9 +8,11 @@
 
 4 - O número de objectivos e competências a fixar nos parâmetros de avaliação e respectivas ponderações devem ser previamente estabelecidos, nos termos da presente lei, designadamente nos termos previstos na alínea c) do n.º 1 do artigo 54.º, tendo em conta a necessidade de assegurar uma adequada diferenciação de desempenhos.
 
-5 - São considerados fatores de exceção ao previsto no n.º 1, designadamente, a atribuição de menções de mérito ou honrosas, a superação de objetivos do QUAR associados à modernização e simplificação administrativa, à transição digital e ao incremento da prestação de serviços por via eletrónica, através ou em articulação com o portal SIMplifica, à avaliação pelos cidadãos dos serviços que tenham atendimento público e ainda outros mecanismos de estímulo de práticas inovadoras de gestão pública, da melhoria da eficiência, da redução de custos de contexto ou da eficácia e qualidade dos serviços públicos, bem como outras condicionantes associadas à pandemia COVID-19 que tenham gerado crescimento anormal do volume de trabalho ou outra sobrecarga ao normal funcionamento do serviço ou organismo.
+5 - A percentagem máxima de diferenciação de desempenhos a que se refere o n.º 1 é acrescida de 10 pontos percentuais relativamente aos serviços que tenham inscrito e cumprido os objetivos do QUAR associados à modernização e simplificação administrativa, à transição digital e ao incremento da prestação de serviços por via eletrónica, em articulação com a entidade com atribuições nas áreas referidas ou, ainda, noutras situações a regulamentar pelo Governo Regional.
 
 6 - Sem prejuízo do disposto no artigo 56.º, ao dirigente máximo do serviço cabe assegurar o cumprimento do que estatui o presente artigo.
+
+> Alterado pelo/a Artigo 97.º do/a [Decreto Legislativo Regional n.º 6/2024/M - Diário da República n.º 145/2024, Série I de 2024-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2024-873755644), em vigor a partir de 2024-07-30, produz efeitos a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 77.º do/a [Decreto Legislativo Regional n.º 18/2020/M - Diário da República n.º 253/2020, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/18-2020-152639812), em vigor a partir de 2021-01-01
 
