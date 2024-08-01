@@ -20,7 +20,7 @@
 
 [Artigo 7.º — Princípios de atuação](artigo-0007.md)
 
-[Artigo 8.º — Elegibilidade e designação](artigo-0008.md)
+[Artigo 8.º — Designação](artigo-0008.md)
 
 [Artigo 9.º — Incompatibilidades](artigo-0009.md)
 
@@ -63,3 +63,5 @@
 [Artigo 26.º — Destino das coimas](artigo-0026.md)
 
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
+
+[Assinatura](assinatura.md)
