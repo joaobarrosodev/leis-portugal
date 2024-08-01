@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Composição
 
-1 - O CNS é composto por 30 membros, nos seguintes termos:
+1 - O CNS é composto pelos membros a seguir identificados, nos seguintes termos:
 
 a) Um presidente e um vice-presidente designados pelo Conselho de Ministros, sob proposta do membro do Governo responsável pela área da saúde;
 
@@ -21,6 +21,10 @@ v) Ordem dos Médicos Dentistas;
 vi) Ordem dos Nutricionistas;
 
 vii) Ordem dos Psicólogos.
+
+viii) Ordem dos Fisioterapeutas;
+
+ix) Ordem dos Médicos Veterinários;
 
 d) Dois representantes das autarquias designados um pela Associação Nacional de Municípios Portugueses e um pela Associação Nacional de Freguesias;
 
@@ -45,3 +49,5 @@ k) Uma personalidade de reconhecido mérito na área da saúde, indicada pelo Co
 4 - Face à natureza das matérias a abordar, o Presidente pode, por iniciativa própria, ou a solicitação de qualquer membro do CNS, convidar entidades ou personalidades não incluídas no n.º 1, e convocar os dirigentes máximos dos serviços da Administração Pública, para participarem nas reuniões do CNS, sem direito a voto.
 
 5 - Relativamente aos representantes indicados nas alíneas b), c) e d) do n.º 1 o respetivo mandado coincide com o termo do mandato das entidades representadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 46/2024 - Diário da República n.º 137/2024, Série I de 2024-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2024-872180332), em vigor a partir de 2024-08-01
