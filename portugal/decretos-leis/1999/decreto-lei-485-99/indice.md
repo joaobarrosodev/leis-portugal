@@ -21,3 +21,5 @@
 [Artigo 9.º — Regulamento da comissão de avaliação](artigo-0009.md)
 
 [Artigo 10.º — Início de vigência](artigo-0010.md)
+
+[Assinatura](assinatura.md)
