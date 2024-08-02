@@ -1,18 +1,18 @@
 ### Estados-Membros ou respetivas zonas com o estatuto de indemnidade de infeção pelo VFCO
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/a61b144c-2da9-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0008) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/a27dd9f1-5f25-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#E0008) | Território |
 | --- | --- |
 | [▼M8](http://publications.europa.eu/resource/celex/32023R2618) ————— |  |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Chéquia | Todo o território |
 | Dinamarca | Todo o território |
-| [▼M9](http://publications.europa.eu/resource/celex/32024R0566) |  |
-| Alemanha | Todo o território, exceto o Bundesland Bremen, o Bundesland Niedersachsen, o Bundesland Nordrhein-Westfalen |
+| [▼M11](http://publications.europa.eu/resource/celex/32024R2032) |  |
+| Alemanha | Todo o território, exceto Bundesland Bremen, Hessen, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Estónia | Todo o território |
 | Irlanda | Todo o território |
-| [▼M10](http://publications.europa.eu/resource/celex/32024R1332) |  |
-| Espanha | Comunidad Autónoma de Aragón Comunidad Autónoma de Canárias Comunidad Autónoma de Castilla-La Mancha: província de Guadalajara Comunidad Autónoma de Castilla y León, exceto as seguintes zonas: Província de Ávila Província de Salamanca Cantalejo, Carbonero El Mayor, Santa María la Real de Nieva, Segovia, Villacastín, na província de Segovia Alcañices, Bermillo de Sayago, Puebla de Sanabria, na província de Zamora Comunidad Autónoma de Cataluña Comunidad Autónoma de La Rioja Comunidad Autónoma de las Islas Baleares Comunidad Autónoma de Navarra Comunidad Autónoma del País Vasco Comunidad Autónoma de Valencia: província de Castellón e província de Valencia |
+| [▼M11](http://publications.europa.eu/resource/celex/32024R2032) |  |
+| Espanha | Comunidad Autónoma de Aragón Comunidad Autónoma de Canarias Comunidad Autónoma de Castilla-La Mancha: provincia de Guadalajara Comunidad Autónoma de Castilla y León, exceto as seguintes áreas: provincia de Ávila provincia de Salamanca Cantalejo, Carbonero El Mayor, Santa María la Real de Nieva, Segovia, Villacastín, na provincia de Segovia Alcañices, Bermillo de Sayago, Puebla de Sanabria, na provincia de Zamora Comunidad Autónoma de La Rioja Comunidad Autónoma de las Islas Baleares Comunidad Autónoma de Navarra Comunidad Autónoma del País Vasco Comunidad Autónoma de Valencia: provincia de Castellón e provincia de Valencia |
 | [▼M1](http://publications.europa.eu/resource/celex/32021R1008) |  |
 | Itália | Provincia Autonoma di Bolzano - Alto Adige Regione Valle d’Aosta Regione Friuli Venezia Giulia |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |

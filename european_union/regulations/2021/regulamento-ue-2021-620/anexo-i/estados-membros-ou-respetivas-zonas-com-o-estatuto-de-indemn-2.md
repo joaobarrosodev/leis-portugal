@@ -1,6 +1,6 @@
 #### Estados-Membros ou respetivas zonas com o estatuto de indemnidade de infeção por Brucella abortus, B. melitensis e B. suis em populações de ovinos e caprinos
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/a61b144c-2da9-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0003) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/a27dd9f1-5f25-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#E0003) | Território |
 | --- | --- |
 | Bélgica | Todo o território |
 | Chéquia | Todo o território |
@@ -11,7 +11,8 @@
 | Espanha | Todo o território |
 | [▼M6](http://publications.europa.eu/resource/celex/32023R1071) |  |
 | França | Todo o território |
-| Itália | Regione Abruzzo Regione Calabria: Province di Catanzaro, Cosenza Regione Campania: Provincia di Benevento, Napoli, Salerno Regione Emilia-Romagna Regione Friuli Venezia Giulia Regione Lazio Regione Liguria Regione Lombardia Regione Marche Regione Molise Regione Piemonte Regione Puglia: Province di Bari, Barletta-Andria-Trani, Brindisi, Lecce, Taranto Regione Sardegna Regione Toscana Regione Trentino — Alto Adige Regione Umbria Regione Valle d’Aosta Regione Veneto |
+| [▼M11](http://publications.europa.eu/resource/celex/32024R2032) |  |
+| Itália | Regione Abruzzo Regione Basilicata: provincia di Matera Regione Calabria: province di Catanzaro, Cosenza Regione Campania: province di Benevento, Napoli, Salerno Regione Emilia-Romagna Regione Friuli Venezia Giulia Regione Lazio Regione Liguria Regione Lombardia Regione Marche Regione Molise Regione Piemonte Regione Puglia: province di Bari, Barletta-Andria-Trani, Brindisi, Lecce, Taranto Regione Sardegna Regione Toscana Regione Trentino — Alto Adige Regione Umbria Regione Valle d’Aosta Regione Veneto |
 | [▼M4](http://publications.europa.eu/resource/celex/32022R1218) |  |
 | Chipre | Todo o território |
 | Letónia | Todo o território |

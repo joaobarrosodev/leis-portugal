@@ -1,14 +1,14 @@
 ### Estados-Membros ou respetivas zonas com um programa de erradicação aprovado para a infeção pelo CMTB
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/a61b144c-2da9-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0004) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/a27dd9f1-5f25-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#E0004) | Território |
 | --- | --- |
 | Bulgária | Todo o território |
 | Croácia | Todo o território |
 | Chipre | Todo o território |
 | Grécia | Todo o território |
 | Irlanda | Todo o território |
-| [▼M6](http://publications.europa.eu/resource/celex/32023R1071) |  |
-| Itália | Regione Basilicata: Provincia di Potenza Regione Calabria: Provincia di Cosenza, Crotone, Reggio Calabria, Vibo Valentia Regione Campania: Provincia d’Avellino, Caserta, Benevento, Salerno Regione Lazio: Provincia di Roma Regione Marche: Provincia di Macerata Regione Puglia: Provincia di Foggia Regione Sardegna: Città metropolitana di Sassari Regione Sicilia |
+| [▼M11](http://publications.europa.eu/resource/celex/32024R2032) |  |
+| Itália | Regione Basilicata: provincia di Potenza Regione Calabria: province di Cosenza, Crotone, Reggio Calabria, Vibo Valentia Regione Campania: province d’Avellino, Caserta, Benevento, Salerno Regione Lazio: provincia di Roma Regione Marche: provincia di Macerata Regione Puglia: provincia di Foggia Regione Sicilia |
 | [▼M4](http://publications.europa.eu/resource/celex/32022R1218) |  |
 | Malta | Todo o território |
 | Portugal | Região Autónoma dos Açores: Ilha de São Miguel Região Autónoma da Madeira Distritos de Aveiro, Beja, Braga, Bragança, Castelo Branco, Coimbra, Évora, Guarda, Leiria, Lisboa, Portalegre, Porto, Santarém, Setúbal, Viana do Castelo, Vila Real, Viseu |
