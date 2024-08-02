@@ -43,6 +43,7 @@
 | *Eriocheir sinensis* H. Milne Edwards, 1854 | ex [**►M1**](http://publications.europa.eu/resource/celex/32017R1263) 0306 33 90 **◄** | — |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32022R1203) |  |  |  |
 | *Faxonius rusticus* (Girard, 1852) | ex 0306 39 10 | — |  |
+| *Fundulus heteroclitus* (Linnaeus, 1766) | ex 0301 11 00 ex 0301 19 00 ex 0301 99 17 ex 0301 99 85 | ex 0511 91 90 (ovos de peixe férteis para incubação) | (4) |
 | *Gambusia affinis* (Baird & Girard, 1853) | ex 0301 11 00 ex 0301 99 17 | ex 0511 91 90 (ovos de peixe férteis para incubação) | (4) |
 | *Gambusia holbrooki* Girard, 1859 | ex 0301 11 00 ex 0301 99 17 | ex 0511 91 90 (ovos de peixe férteis para incubação) | (4) |
 | [▼M1](http://publications.europa.eu/resource/celex/32017R1263) |  |  |  |
@@ -95,7 +96,7 @@
 | [▼B](http://publications.europa.eu/resource/celex/32016R1141) |  |  |  |
 | *Nasua nasua* Linnaeus, 1766 | ex 0106 19 00 | — |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32017R1263) |  |  |  |
-| *Nyctereutes procyonoides* Gray, 1834 [(^*1^)](http://publications.europa.eu/resource/cellar/c80c7921-18ae-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0001) | ex 0106 19 00 | — |  |
+| *Nyctereutes procyonoides* Gray, 1834 [(^*1^)](http://publications.europa.eu/resource/cellar/f167636d-493a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0001) | ex 0106 19 00 | — |  |
 | *Ondatra zibethicus* Linnaeus, 1766 | ex 0106 19 00 | — |  |
 | [▼B](http://publications.europa.eu/resource/celex/32016R1141) |  |  |  |
 | [**►M2**](http://publications.europa.eu/resource/celex/32019R1262) *Orconectes limosus* Rafinesque, 1817 (*Faxonius limosus* Rafinesque, 1817)**◄** | ex [**►M1**](http://publications.europa.eu/resource/celex/32017R1263) 0306 39 10 **◄** | — |  |
@@ -108,6 +109,8 @@
 | [▼B](http://publications.europa.eu/resource/celex/32016R1141) |  |  |  |
 | *Perccottus glenii* Dybowski, 1877 | ex [**►M1**](http://publications.europa.eu/resource/celex/32017R1263) 0301 99 17 **◄** | ex 0511 91 90 (ovos de peixe férteis para incubação) | (1), (2), (3), (4) |
 | *Persicaria perfoliata* (L.) H. Gross (*Polygonum perfoliatum* L.) | ex 0602 90 50 | ex 1209 99 99 (sementes) | (5), (11) |
+| [▼M3](http://publications.europa.eu/resource/celex/32022R1203) |  |  |  |
+| *Pistia stratiotes* L. | ex 0602 90 50 | — |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32019R1262) |  |  |  |
 | *Plotosus lineatus* (Thunberg, 1787) | ex 0301 19 00; ex 0301 99 85 | ex 0511 91 90 (ovos de peixe férteis para incubação) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32016R1141) |  |  |  |
@@ -141,5 +144,6 @@
 | *Vespa velutina nigrithorax* de Buysson, 1905 | ex 0106 49 00 | — | (8), (9), (10) |
 | [▼M3](http://publications.europa.eu/resource/celex/32022R1203) |  |  |  |
 | *Wasmannia auropunctata* (Roger, 1863) | ex 0106 49 00 | — | (5), (7) |
+| *Xenopus laevis* (Daudin, 1802) | ex 0106 90 00 | — |  |
 | [▼B](http://publications.europa.eu/resource/celex/32016R1141) |  |  |  |
 | (^*1^) A inclusão da espécie *Nyctereutes procyonoides* Gray, 1834 é aplicável a partir de 2 de fevereiro de 2019. [▼B](http://publications.europa.eu/resource/celex/32016R1141) |  |  |  |

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-08-02 | REGULAMENTO DE EXECUÇÃO (UE) 2017/1263 |
 | 2019-08-15 | REGULAMENTO DE EXECUÇÃO (UE) 2019/1262 |
 | 2022-08-02 | REGULAMENTO DE EXECUÇÃO (UE) 2022/1203 |
+| 2024-08-02 | leis-portugal (ato por identificar) |
