@@ -1,12 +1,16 @@
 ###### Artigo 23.º — Inspecções ambientais
 
-1. Os Estados-Membros criam um sistema de inspecção ambiental das instalações que inclua a verificação de toda a gama de efeitos ambientais relevantes das instalações em causa.
+1.
+
+Os Estados-Membros criam um sistema de inspecção ambiental das instalações que inclua a verificação de toda a gama de efeitos ambientais relevantes das instalações em causa.
 
 Os Estados-Membros asseguram que os operadores prestem às autoridades competentes toda a assistência necessária para realizarem visitas no local das instalações, para colherem amostras e para recolherem as informações necessárias ao desempenho das suas funções para os efeitos da presente directiva.
 
 2. Os Estados-Membros asseguram que todas as instalações sejam cobertas por um plano de inspecção ambiental a nível nacional, regional ou local, e que esse plano seja revisto periodicamente e, se adequado, actualizado.
 
-3. Cada plano de inspecção ambiental inclui os seguintes elementos:
+3.
+
+Cada plano de inspecção ambiental inclui os seguintes elementos:
 
 a) Uma avaliação geral das questões ambientais relevantes e significativas;
 
@@ -20,7 +24,9 @@ e) Procedimentos para a realização de inspecções ambientais não rotineiras 
 
 f) Quando necessário, disposições relativas à cooperação entre as diferentes autoridades de inspecção.
 
-4. Com base nos planos de inspecção, a autoridade competente elabora periodicamente programas de inspecções ambientais de rotina que incluam a indicação da frequência das visitas no local para os diferentes tipos de instalações.
+4.
+
+Com base nos planos de inspecção, a autoridade competente elabora periodicamente programas de inspecções ambientais de rotina que incluam a indicação da frequência das visitas no local para os diferentes tipos de instalações.
 
 O intervalo entre duas visitas no local baseia-se numa apreciação sistemática dos riscos ambientais das instalações em causa e não pode ser superior a um ano, no caso das instalações que apresentem os riscos mais elevados, e a três anos, no caso das instalações que apresentem os riscos menos elevados.
 
@@ -32,14 +38,16 @@ a) O impacto potencial e efectivo das instalações em causa na saúde humana e 
 
 b) O historial do cumprimento das condições de licenciamento;
 
-c) A participação do operador no sistema de eco-gestão e auditoria da União (EMAS), em conformidade com o Regulamento (CE) n.º 1221/2009 ([^32^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#E0032)).
+c) A participação do operador no sistema de eco-gestão e auditoria da União (EMAS), em conformidade com o Regulamento (CE) n.º 1221/2009 ([^15^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0015)).
 
-A Comissão pode aprovar orientações relativas aos critérios para a apreciação dos riscos ambientais.
+A Comissão adota e, se for caso disso, atualiza regularmente orientações relativas aos critérios para a apreciação dos riscos ambientais.
 
 5. São realizadas inspecções ambientais não rotineiras para investigar logo que possível e, quando apropriado, antes da concessão, do reexame ou da actualização de uma licença, queixas graves e casos graves de acidente, incidente e infracção em matéria de ambiente.
 
-6. Na sequência de cada visita no local, a autoridade competente elabora um relatório em que se descrevam as constatações pertinentes feitas no que respeita à conformidade da instalação com os requisitos da licença e se apresentem conclusões sobre a necessidade de tomar outras medidas.
+6.
 
-O relatório é comunicado ao operador em causa no prazo de dois meses a contar da realização da visita no local. O relatório é colocado à disposição do público pela autoridade competente nos termos da Directiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao acesso do público às informações ambientais ([^33^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#E0033)), no prazo de quatro meses após a realização da visita no local.
+Na sequência de cada visita no local, a autoridade competente elabora um relatório em que se descrevam as constatações pertinentes feitas no que respeita à conformidade da instalação com os requisitos da licença e se apresentem conclusões sobre a necessidade de tomar outras medidas.
+
+O relatório é comunicado ao operador em causa no prazo de dois meses a contar da realização da visita no local. O relatório é colocado à disposição do público pela autoridade competente nos termos da Directiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao acesso do público às informações ambientais ([^16^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0016)), no prazo de quatro meses após a realização da visita no local.
 
 Sem prejuízo do disposto no n.º 2 do artigo 8.º, a autoridade competente assegura que o operador tome todas as medidas necessárias identificadas no relatório num prazo razoável.

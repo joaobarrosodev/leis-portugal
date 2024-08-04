@@ -8,4 +8,6 @@
 
 3.4. Fusão de matérias minerais, incluindo a produção de fibras minerais, com uma capacidade de fusão superior a 20 toneladas por dia.
 
-3.5. Fabrico de produtos cerâmicos por aquecimento, nomeadamente telhas, tijolos, refractários, ladrilhos, produtos de grés ou porcelanas com uma capacidade de produção superior a 75 toneladas por dia; e ou, com uma capacidade de forno superior a 4 m^3^ e uma densidade de carga enfornada por forno superior a 300 kg/m^3^.
+3.5. Fabrico de produtos cerâmicos por aquecimento, nomeadamente telhas, tijolos, refratários, ladrilhos, produtos de grés ou porcelanas: a) Com uma capacidade de produção superior a 75 toneladas por dia; e/ou b) Com uma capacidade de forno superior a 4 m^3^ e uma densidade de carga enfornada por forno superior a 300 kg/m^3^.
+
+3.6. Extração, incluindo operações de tratamento no local, como cominuição, controlo de dimensão, beneficiação e modernização, dos seguintes minérios à escala industrial: Bauxite, crómio, cobalto, cobre, ouro, ferro, chumbo, lítio, manganês, níquel, paládio, platina, estanho, tungsténio e zinco.

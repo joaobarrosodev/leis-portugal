@@ -1,18 +1,20 @@
 ###### Artigo 12.º — Pedidos de licenciamento
 
-1. Os Estados-Membros tomam as medidas necessárias para que os pedidos de licenciamento incluam uma descrição dos seguintes elementos:
+1.
+
+Os Estados-Membros tomam as medidas necessárias para que os pedidos de licenciamento incluam uma descrição dos seguintes elementos:
 
 a) A instalação e as suas actividades;
 
-b) As matérias-primas e as matérias acessórias, as outras substâncias e a energia utilizadas ou produzidas na instalação;
+b) As matérias-primas e as matérias acessórias, outras substâncias, a energia e a água utilizadas ou produzidas na instalação;
 
-c) As fontes de emissões da instalação;
+c) As fontes de emissões da instalação, incluindo as emissões de odores;
 
 d) O estado do local de implantação da instalação;
 
 e) Quando aplicável, um relatório de base em conformidade com o n.º 2 do artigo 22.º;
 
-f) A natureza e o volume das emissões previsíveis da instalação para os diferentes meios físicos e a identificação dos efeitos significativos dessas emissões no ambiente;
+f) A natureza e o volume das emissões previsíveis da instalação, incluindo os odores, para os diferentes meios recetores e a identificação dos efeitos significativos dessas emissões no ambiente;
 
 g) A tecnologia prevista e as outras técnicas destinadas a evitar as emissões provenientes da instalação ou, se tal não for possível, a reduzi-las;
 

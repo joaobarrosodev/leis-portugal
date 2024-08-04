@@ -18,7 +18,7 @@
 
 [Artigo 6.º — Regras vinculativas gerais](artigo-0006.md)
 
-[Artigo 7.º — Acidentes e incidentes](artigo-0007.md)
+[Artigo 7.º — Incidentes e acidentes](artigo-0007.md)
 
 [Artigo 8.º — Incumprimento](artigo-0008.md)
 
@@ -38,7 +38,11 @@
 
 [Artigo 14.º — Condições de licenciamento](artigo-0014.md)
 
-[Artigo 15.º — Valores-limite de emissão, parâmetros equivalentes e medidas técnicas](artigo-0015.md)
+[Artigo 14.º-A — Sistema de gestão ambiental](artigo-0014-a.md)
+
+[Artigo 15.º — Valores-limite de emissão, valores-limite de desempenho ambiental, parâmetros equivalentes e medidas técnicas](artigo-0015.md)
+
+[Artigo 15.º-A — Avaliação da conformidade](artigo-0015-a.md)
 
 [Artigo 16.º — Requisitos de monitorização](artigo-0016.md)
 
@@ -62,7 +66,21 @@
 
 [Artigo 26.º — Efeitos transfronteiriços](artigo-0026.md)
 
+## CAPÍTULO II-A
+
+### FACILITAR E PROMOVER A INOVAÇÃO
+
 [Artigo 27.º — Técnicas emergentes](artigo-0027.md)
+
+[Artigo 27.º-A — Centro de Inovação para a Transformação e as Emissões Industriais](artigo-0027-a.md)
+
+[Artigo 27.º-B — Ensaio de técnicas emergentes](artigo-0027-b.md)
+
+[Artigo 27.º-C — Valores de emissão e valores indicativos de desempenho ambiental associados às técnicas emergentes](artigo-0027-c.md)
+
+[Artigo 27.º-D — Transformação no sentido de uma indústria limpa, circular e com impacto neutro no clima](artigo-0027-d.md)
+
+[Artigo 27.º-E — Transformação industrial profunda](artigo-0027-e.md)
 
 ## CAPÍTULO III
 
@@ -81,6 +99,8 @@
 [Artigo 33.º — Derrogação por tempo de vida limitado](artigo-0033.md)
 
 [Artigo 34.º — Pequenas redes isoladas](artigo-0034.md)
+
+[Artigo 34.º-A — Instalações de combustão que fazem parte de uma pequena rede isolada](artigo-0034-a.md)
 
 [Artigo 35.º — Instalações de aquecimento locais](artigo-0035.md)
 
@@ -166,6 +186,28 @@
 
 [Artigo 70.º — Monitorização das emissões](artigo-0070.md)
 
+## CAPÍTULO VI-A
+
+### DISPOSIÇÕES ESPECIAIS APLICÁVEIS À CRIAÇÃO DE AVES DE CAPOEIRA E SUÍNOS
+
+[Artigo 70.º-A — Âmbito](artigo-0070-a.md)
+
+[Artigo 70.º-B — Regras de cálculo cumulativo](artigo-0070-b.md)
+
+[Artigo 70.º-C — Licenças e registos](artigo-0070-c.md)
+
+[Artigo 70.º-D — Obrigações dos operadores](artigo-0070-d.md)
+
+[Artigo 70.º-E — Monitorização](artigo-0070-e.md)
+
+[Artigo 70.º-F — Incumprimento](artigo-0070-f.md)
+
+[Artigo 70.º-G — Informação e participação do público](artigo-0070-g.md)
+
+[Artigo 70.º-H — Acesso à justiça](artigo-0070-h.md)
+
+[Artigo 70.º-I — Condições uniformes das regras de exploração](artigo-0070-i.md)
+
 ## CAPÍTULO VII
 
 ### COMITOLOGIA, DISPOSIÇÕES TRANSITÓRIAS E FINAIS
@@ -176,17 +218,15 @@
 
 [Artigo 73.º — Revisão](artigo-0073.md)
 
-[Artigo 74.º — Alterações dos anexos](artigo-0074.md)
+[Artigo 74.º — Alteração dos anexos](artigo-0074.md)
 
 [Artigo 75.º — Procedimento de comité](artigo-0075.md)
 
 [Artigo 76.º — Exercício da delegação](artigo-0076.md)
 
-[Artigo 77.º — Revogação da delegação](artigo-0077.md)
-
-[Artigo 78.º — Objecções aos actos delegados](artigo-0078.md)
-
 [Artigo 79.º — Sanções](artigo-0079.md)
+
+[Artigo 79.º-A — Compensação](artigo-0079-a.md)
 
 [Artigo 80.º — Transposição](artigo-0080.md)
 
@@ -214,13 +254,23 @@
 
 [6. Outras actividades](anexo-i/6-outras-actividades.md)
 
+## ANEXO I-A
+
+[Atividades a que se refere o artigo 70.º-A](anexo-i-a/atividades-a-que-se-refere-o-artigo-70-o-a.md)
+
+[Suínos:](anexo-i-a/suinos.md)
+
+[Aves de capoeira:](anexo-i-a/aves-de-capoeira.md)
+
 ## ANEXO II
 
-### Lista das substâncias poluentes
+[Princípios a respeitar aquando da concessão de uma derrogação referida no artigo 15.º, n.º 5](anexo-ii/principios-a-respeitar-aquando-da-concessao-de-uma-derrogaca.md)
 
-[ATMOSFERA](anexo-ii/atmosfera.md)
+[1. Custos](anexo-ii/1-custos.md)
 
-[ÁGUA](anexo-ii/agua.md)
+[2. Benefícios ambientais](anexo-ii/2-beneficios-ambientais.md)
+
+[3. Desproporcionalidade dos custos em comparação com os benefícios ambientais](anexo-ii/3-desproporcionalidade-dos-custos-em-comparacao-com-os-benef.md)
 
 ## ANEXO III
 
@@ -376,84 +426,54 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0001)) JO C 182 de 4.8.2009, p. 46.
+> ([^1^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 159 de 29.6.1996, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0002)) JO C 325 de 19.12.2008, p. 60.
+> ([^2^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 125 de 21.5.2009, p. 75.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0003)) Posição do Parlamento Europeu de 10 de Março 2009 (JO C 87 E de 1.4.2010, p. 191) e posição do Conselho em primeira leitura de 15 de Fevereiro de 2010 (JO C 107 E de 27.4.2010, p. 1). Posição do Parlamento Europeu de 7 de Julho de 2010 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 8 de Novembro de 2010.
+> ([^3^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 106 de 17.4.2001, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0004)) JO L 54 de 25.2.1978, p. 19.
+> ([^4^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 353 de 31.12.2008, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0005)) JO L 378 de 31.12.1982, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 327 de 22.12.2000, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0006)) JO L 409 de 31.12.1992, p. 11.
+> ([^6^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho, de 9 de março de 2016, relativo às doenças animais transmissíveis e que altera e revoga determinados atos no domínio da saúde animal («Lei da Saúde Animal») (JO L 84 de 31.3.2016, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0007)) JO L 85 de 29.3.1999, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Diretiva 2008/120/CE do Conselho, de 18 de dezembro de 2008, relativa às normas mínimas de proteção de suínos (JO L 47 de 18.2.2009, p. 5).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0008)) JO L 332 de 28.12.2000, p. 91.
+> ([^8^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0008)) JO L 176 de 15.7.2003, p. 37.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0009)) JO L 309 de 27.11.2001, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0009)) JO L 312 de 22.11.2008, p. 3.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0010)) JO L 24 de 29.1.2008, p. 8.
+> ([^10^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Decisão 2000/532/CE da Comissão, de 3 de Maio de 2000, que substitui a Decisão 94/3/CE, que estabelece uma lista de resíduos em conformidade com a alínea a) do artigo 1.º da Directiva 75/442/CEE do Conselho relativa aos resíduos, e Decisão 94/904/CE do Conselho, que estabelece uma lista de resíduos perigosos em conformidade com o n.º 4 do artigo 1.º da Directiva 91/689/CEE do Conselho relativa aos resíduos perigosos (JO L 226 de 6.9.2000, p. 3).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0011)) JO L 242 de 10.9.2002, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0011)) JO L 143 de 30.4.2004, p. 87.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0012)) JO L 275 de 25.10.2003, p. 32.
+> ([^12^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Diretiva 2004/35/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa à responsabilidade ambiental em termos de prevenção e reparação de danos ambientais (JO L 143 de 30.4.2004, p. 56).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0013)) JO L 175 de 5.7.1985, p. 40.
+> ([^13^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Diretiva (UE) 2024/1785 do Parlamento Europeu e do Conselho, de 24 de abril de 2024, que altera a Diretiva 2010/75/UE do Parlamento Europeu e do Conselho, relativa às emissões industriais (prevenção e controlo integrados da poluição), e a Diretiva 1999/31/CE do Conselho, relativa à deposição de resíduos em aterros (JO L, 2024/1785, 15.7.2024, ELI: http://data.europa.eu/eli/dir/2024/1785/oj).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0014)) JO L 10 de 14.1.1997, p. 13.
+> ([^14^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0014)) JO L 372 de 27.12.2006, p. 19.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0015)) JO L 124 de 17.5.2005, p. 4.
+> ([^15^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho, de 25 de Novembro de 2009, que permite a participação voluntária de organizações num sistema comunitário de ecogestão e auditoria (EMAS) (JO L 342 de 22.12.2009, p. 1).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0016)) JO L 309 de 27.11.2001, p. 22.
+> ([^16^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0016)) JO L 41 de 14.2.2003, p. 26.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0017)) JO L 33 de 4.2.2006, p. 1.
+> ([^17^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0017)) JO L 140 de 5.6.2009, p. 114.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0018)) JO L 184 de 17.7.1999, p. 23.
+> ([^18^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0018)) JO L 273 de 10.10.2002, p. 1.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0019)) JO C 321 de 31.12.2003, p. 1.
+> ([^19^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0019)) JO L 121 de 11.5.1999, p. 13.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0020)) JO L 159 de 29.6.1996, p. 1.
+> ([^20^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0020)) JO L 190 de 12.7.2006, p. 1.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0021)) JO L 125 de 21.5.2009, p. 75.
+> ([^21^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0021)) JO L 396 de 30.12.2006, p. 1.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0022)) JO L 106 de 17.4.2001, p. 1.
+> ([^22^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0022)) Diretiva 2008/99/CE do Parlamento Europeu e do Conselho, de 19 de novembro de 2008, relativa à proteção do ambiente através do direito penal (JO L 328 de 6.12.2008, p. 28).
 
-> ([^23^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0023)) JO L 353 de 31.12.2008, p. 1.
+> ([^23^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0023)) Diretiva 91/271/CEE do Conselho, de 21 de maio de 1991, relativa ao tratamento de águas residuais urbanas (JO L 135 de 30.5.1991, p. 40).
 
-> ([^24^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0024)) JO L 327 de 22.12.2000, p. 1.
+> ([^24^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0024)) JO L 182 de 16.7.1999, p. 1.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0025)) JO L 303 de 31.10.1990, p. 6.
+> ([^25^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0025)) O fator de ponderação para as galinhas poedeiras foi calculado dividindo o limiar aplicável às outras aves de capoeira (280 CN) pelo limiar para as galinhas poedeiras (300 CN), ou seja: 280/300 = 0,93 (arredondado)..
 
-> ([^26^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0026)) JO L 176 de 15.7.2003, p. 37.
-
-> ([^27^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0027)) JO L 312 de 22.11.2008, p. 3.
-
-> ([^28^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0028)) Decisão 2000/532/CE da Comissão, de 3 de Maio de 2000, que substitui a Decisão 94/3/CE, que estabelece uma lista de resíduos em conformidade com a alínea a) do artigo 1.º da Directiva 75/442/CEE do Conselho relativa aos resíduos, e Decisão 94/904/CE do Conselho, que estabelece uma lista de resíduos perigosos em conformidade com o n.º 4 do artigo 1.º da Directiva 91/689/CEE do Conselho relativa aos resíduos perigosos (JO L 226 de 6.9.2000, p. 3).
-
-> ([^29^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0029)) JO L 143 de 30.4.2004, p. 87.
-
-> ([^30^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0030)) JO L 143 de 30.4.2004, p. 56.
-
-> ([^31^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0031)) JO L 372 de 27.12.2006, p. 19.
-
-> ([^32^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0032)) Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho, de 25 de Novembro de 2009, que permite a participação voluntária de organizações num sistema comunitário de ecogestão e auditoria (EMAS) (JO L 342 de 22.12.2009, p. 1).
-
-> ([^33^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0033)) JO L 41 de 14.2.2003, p. 26.
-
-> ([^34^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0034)) JO L 140 de 5.6.2009, p. 114.
-
-> ([^35^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0035)) JO L 273 de 10.10.2002, p. 1.
-
-> ([^36^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0036)) JO L 121 de 11.5.1999, p. 13.
-
-> ([^37^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0037)) JO L 190 de 12.7.2006, p. 1.
-
-> ([^38^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0038)) JO L 396 de 30.12.2006, p. 1.
-
-> ([^39^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0039)) JO L 135 de 30.5.1991, p. 40.
-
-> ([^40^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0040)) JO L 182 de 16.7.1999, p. 1.
-
-> ([^41^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0050)) JO L 263 de 9.10.2007, p. 1.
+> ([^26^](http://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0035)) JO L 263 de 9.10.2007, p. 1.
