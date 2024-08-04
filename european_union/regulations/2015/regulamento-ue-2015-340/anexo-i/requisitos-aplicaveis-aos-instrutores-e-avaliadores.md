@@ -26,23 +26,23 @@ O requerente de um averbamento OJTI deve:
 
 a) ser titular de uma licença de controlador de tráfego aéreo com um averbamento de órgão de controlo válido;
 
-b) ter exercido as prerrogativas conferidas por uma licença de controlador de tráfego aéreo durante um período mínimo de dois anos imediatamente anterior ao pedido. A pedido da organização de formação, a autoridade competente pode reduzir este período para o mínimo de um ano; e
+b) ter exercido as prerrogativas conferidas por uma licença de controlador de tráfego aéreo durante um período mínimo de dois anos imediatamente anterior ao pedido. a pedido da organização de formação, a autoridade competente pode reduzir este período para o mínimo de um ano; e
 
 c) no ano anterior ao pedido, ter concluído com aproveitamento um curso prático de técnicas de instrução durante o qual as aptidões pedagógicas e os conhecimentos necessários são transmitidos e adequadamente avaliados.
 
 a) O averbamento OJTI é válido por um prazo de três anos.
 
-b) Pode ser revalidado através da conclusão com aproveitamento de uma formação de reciclagem em práticas pedagógicas durante o seu prazo de validade, desde que sejam satisfeitos os requisitos da secção ATCO.C.015, alíneas a) e b).
+b) Pode ser revalidado através da conclusão com aproveitamento de uma formação de reciclagem em práticas pedagógicas durante o seu prazo de validade, desde que seja satisfeito o requisito da secção ATCO.C.015, alínea a).
 
-c) Se o averbamento OJTI tiver expirado, pode ser renovado através de:
+c) Caso tenha expirado, desde que sejam satisfeitos os requisitos da secção ATCO.C.015, alínea a), o averbamento OJTI pode ser renovado se, nos 12 meses que antecedem a apresentação do pedido de renovação, o titular do averbamento OJTI tiver recebido:
 
-1) formação de reciclagem em práticas pedagógicas; e
+(1) formação de reciclagem em práticas pedagógicas; e
 
-2) aprovação numa avaliação das competências de instrutor de formação prática,
+(2) aprovação numa avaliação das competências do instrutor de formação prática.
 
-d) Para efeitos de primeira emissão e renovação, o prazo de validade do averbamento OJTI deve ter início o mais tardar 30 dias a contar da data da conclusão com aproveitamento da avaliação.
+d) Para efeitos de primeira emissão e renovação, o prazo de validade do averbamento OJTI deve ter início o mais tardar 30 dias a contar da data da aprovação na avaliação.
 
-e) Caso os requisitos da secção ATCO.C.015, alíneas a) e b), não sejam satisfeitos, o averbamento OJTI pode ser trocado por um averbamento de instrutor de dispositivos de treino artificial, desde que sejam cumpridos os requisitos da secção ATCO.C.040, alíneas b) e c).
+e) Caso o requisito da secção ATCO.C.015, alínea a), não seja satisfeito, o averbamento OJTI pode ser trocado por um averbamento de instrutor de dispositivos de treino artificial, desde que sejam cumpridos os requisitos da secção ATCO.C.040, alíneas b) e c).
 
 a) Quando não for possível assegurar o cumprimento dos requisitos previstos na secção ATCO.C.010, alínea b), ponto 2, a autoridade competente pode conceder uma autorização temporária de instrutor responsável pela formação no posto de trabalho tomando por base uma análise de segurança apresentada pelo prestador de serviços de navegação aérea.
 
@@ -64,17 +64,19 @@ b) Os titulares de um averbamento STDI só devem exercer as prerrogativas do ave
 
 2) tiverem demonstrado conhecimento das práticas operacionais vigentes;
 
-3) tiverem prática de técnicas de instrução ao nível dos procedimentos sobre os quais deve incidir a instrução.
+3) tiverem experiência de técnicas de instrução ao nível dos procedimentos sobre os quais incide a instrução;
 
-c) Sem prejuízo do disposto na alínea b), ponto 1,
+c) Em derrogação da alínea b), ponto 1:
 
-1) para efeitos de formação de base, qualquer qualificação é adequada;
+1) A pedido da organização de formação, a autoridade competente pode reduzir o período de dois anos para o mínimo de um ano;
 
-2) para efeitos de formação de qualificação, pode ser oferecida formação para tarefas operacionais específicas e selecionadas por um STDI titular de uma qualificação pertinente para essas tarefas operacionais específicas e selecionadas.
+2) para efeitos de formação de base, qualquer qualificação é adequada;
+
+3) para efeitos de formação de qualificação, pode ser oferecida formação para tarefas operacionais específicas e selecionadas por um STDI titular de uma qualificação pertinente para essas tarefas operacionais específicas e selecionadas.
 
 O requerente de um averbamento STDI deve:
 
-a) ter exercido as prerrogativas conferidas por uma licença de controlador de tráfego aéreo em qualquer qualificação durante, pelo menos, dois anos; e
+a) ter exercido as prerrogativas conferidas por uma licença de controlador de tráfego aéreo em qualquer qualificação durante, pelo menos, dois anos. A pedido da organização de formação, a autoridade competente pode reduzir este período para o mínimo de um ano; e
 
 b) no ano anterior ao pedido, ter concluído com aproveitamento um curso prático de técnicas de instrução durante o qual as aptidões pedagógicas e os conhecimentos necessários são transmitidos, com recurso a métodos teóricos e práticos, e adequadamente avaliados.
 
@@ -82,13 +84,13 @@ a) O averbamento STDI é válido por um prazo de três anos.
 
 b) Pode ser revalidado através da conclusão com aproveitamento de uma formação de reciclagem em práticas pedagógicas e em práticas operacionais vigentes durante o seu prazo de validade.
 
-c) Se o averbamento STDI tiver expirado, pode ser renovado através de:
+c) Caso tenha expirado, o averbamento STDI pode ser renovado se, nos 12 meses que antecedem a apresentação do pedido de renovação, o titular do averbamento STDI tiver recebido:
 
 1) formação de reciclagem em práticas pedagógicas e em práticas operacionais vigentes; e
 
-2) aprovação numa avaliação das competências do instrutor de formação prática
+2) aprovação numa avaliação das competências do instrutor de formação prática.
 
-d) Para efeitos de primeira emissão e renovação, o prazo de validade do averbamento OJTI deve ter início o mais tardar 30 dias a contar da data da aprovação na avaliação.
+d) Para efeitos de primeira emissão e renovação, o prazo de validade do averbamento STDI deve ter início o mais tardar 30 dias a contar da data da aprovação na avaliação.
 
 a) As avaliações devem ser efetuadas apenas por titulares de um averbamento de avaliador.
 
@@ -96,13 +98,13 @@ b) Os titulares de um averbamento de avaliador estão autorizados a realizar ava
 
 1) durante a formação inicial para a emissão de uma licença de instruendo de controlo de tráfego aéreo ou de uma nova qualificação e/ou de um novo averbamento de qualificação, se for caso disso;
 
-2) de competências anteriores para efeitos do disposto nas secções ATCO.B.001, alínea d), e ATCO.B.010, alínea b);
+2) de competências anteriores para efeitos do disposto nas secções ATCO.B.001, alínea d), ATCO.B.005, alínea e), e ATCO.B.010, alínea b);
 
 3) de instruendos de controlo de tráfego aéreo para a emissão de um averbamento de órgão de controlo e de averbamentos de qualificação, se for caso disso;
 
 4) de controladores de tráfego aéreo para a emissão de um averbamento de órgão de controlo e de averbamentos de qualificação, se for caso disso, bem como para fins de revalidação e renovação de um averbamento de órgão de controlo;
 
-5) de candidatos a instrutores de formação prática ou de candidatos a avaliadores quando for assegurada a conformidade com os requisitos da alínea d), pontos 2 a 4.
+5) de candidatos a instrutores de formação prática ou de candidatos a avaliadores quando for assegurada a conformidade com os requisitos aplicáveis da alínea d), pontos 2 a 4.
 
 c) Os titulares de um averbamento de avaliador só devem exercer as prerrogativas do averbamento se:
 
@@ -126,19 +128,19 @@ Os avaliadores não devem realizar avaliações sempre que a sua objetividade po
 
 Os requerentes de um averbamento de avaliador devem:
 
-a) ter exercido as prerrogativas conferidas por uma licença de controlador de tráfego aéreo durante, pelo menos, dois anos, e
+a) ter exercido as prerrogativas conferidas por uma licença de controlador de tráfego aéreo durante, pelo menos, dois anos; e
 
-b) no ano anterior ao pedido, ter concluído com aproveitamento um curso de avaliador durante o qual as aptidões e os conhecimentos necessários são transmitidos, com recurso a métodos teóricos e práticos, e adequadamente avaliados.
+b) nos 12 meses anteriores ao pedido, ter concluído com aproveitamento um curso de avaliador durante o qual as aptidões e os conhecimentos necessários são transmitidos, com recurso a métodos teóricos e práticos, e adequadamente avaliados.
 
 a) O averbamento de avaliador é válido por um prazo de três anos.
 
 b) Pode ser revalidado através da conclusão com aproveitamento de uma formação de reciclagem em aptidões de avaliação e em práticas operacionais vigentes durante o seu prazo de validade.
 
-c) Se o averbamento de avaliador tiver expirado, pode ser renovado através de:
+c) Caso tenha expirado, o averbamento de avaliador pode ser renovado se, nos 12 meses que antecedem a apresentação do pedido de renovação, o titular do averbamento de avaliador tiver recebido:
 
 1) formação de reciclagem em aptidões de avaliação e em práticas operacionais vigentes; e
 
-2) aprovação numa avaliação de competências de avaliador
+2) aprovação numa avaliação de competências de avaliador.
 
 d) Para efeitos de primeira emissão e renovação, o prazo de validade do averbamento de avaliador deve ter início o mais tardar 30 dias a contar da data da conclusão com aproveitamento da avaliação.
 

@@ -16,7 +16,7 @@ b) Para os examinadores médicos aeronáuticos (AME):
 
 Esta parte do presente anexo estabelece os requisitos para:
 
-a) a emissão, validade, revalidação e renovação do certificado médico exigido para exercer as prerrogativas de uma licença de controlador de tráfego aéreo ou de uma licença de instruendo de controlo de tráfego aéreo, com exceção do instrutor de dispositivos de treino artificial; e
+a) A emissão, validade, revalidação e renovação do certificado médico exigido para exercer as prerrogativas de uma licença de controlador de tráfego aéreo ou de uma licença de instruendo de controlo de tráfego aéreo; e
 
 b) a certificação dos AME para emitir certificados médicos de classe 3.
 
@@ -50,7 +50,7 @@ a) Os titulares de licenças não devem exercer as prerrogativas da sua licença
 
 3) recebam um tratamento médico, cirúrgico ou outro que possa interferir no exercício seguro das prerrogativas da licença.
 
-b) Além disso, os titulares de um certificado médico de classe 3 devem, sem demora e antes de exercerem as prerrogativas da sua licença, consultar um especialista em medicina aeronáutica sempre que:
+b) Além dos requisitos constantes da alínea a), os titulares de um certificado médico de classe 3 devem, sem demora e antes de exercerem as prerrogativas da sua licença, consultar um especialista em medicina aeronáutica sempre que:
 
 1) tenham sido submetidos a uma operação cirúrgica ou a um procedimento invasivo;
 
@@ -60,7 +60,7 @@ b) Além disso, os titulares de um certificado médico de classe 3 devem, sem de
 
 4) padeçam de uma doença grave que os incapacite para o exercício das prerrogativas da licença;
 
-5) estejam grávidas;
+5) saibam estar grávidas;
 
 6) tenham sido internados num hospital ou numa clínica médica;
 
@@ -96,7 +96,7 @@ d) Os AeMC e os AME devem apresentar ao avaliador médico da autoridade competen
 
 2) funções de supervisão.
 
-a) Os requerentes e os titulares de uma licença de controlador de tráfego aéreo ou de uma licença de instruendo de controlo de tráfego aéreo devem possuir um certificado médico de classe 3.
+a) Os requerentes e os titulares de uma licença de controlador de tráfego aéreo ou de uma licença de instruendo de controlo de tráfego aéreo devem ter um certificado médico de classe 3, salvo em caso de exercício das prerrogativas em ambiente de dispositivo de treino artificial.
 
 b) O titular de uma licença nunca deve ser titular de mais de um certificado médico emitido em conformidade com a presente parte.
 

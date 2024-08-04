@@ -4,7 +4,7 @@ As organizações de formação devem definir:
 
 a) os planos de formação e os cursos de formação associados ao(s) tipo(s) de formação ministrado(s) em conformidade com os requisitos previstos no anexo I (parte ATCO), subparte D;
 
-b) os módulos, objetivos temáticos, tópicos e subtópicos para os averbamentos de qualificação em conformidade com os requisitos previstos no anexo I (parte ATCO);
+b) Os módulos, tópicos e subtópicos para os averbamentos de qualificação em conformidade com os requisitos previstos no anexo I (parte ATCO);
 
 c) os métodos de avaliação nos termos da secção ATCO.D.090, alínea a), ponto 3, e da secção ATCO.D.095, alínea a), ponto 3).
 

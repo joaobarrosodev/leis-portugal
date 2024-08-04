@@ -4,7 +4,7 @@ a) A autoridade competente deve verificar:
 
 1) a conformidade com os requisitos aplicáveis às organizações ou pessoas antes da emissão de um certificado a uma organização ou da concessão de uma licença, certificado, qualificação ou averbamento ao pessoal, conforme aplicável;
 
-2) a conformidade permanente com os requisitos aplicáveis e as condições anexadas ao certificado da organização de formação, bem como com os requisitos aplicáveis aos cursos, planos e programas de formação que aprovou e com os requisitos aplicáveis ao pessoal;
+2) a conformidade permanente com os requisitos aplicáveis e as condições anexadas ao certificado da organização de formação, bem como com os requisitos aplicáveis aos cursos, planos de formação e planos de competências do órgão de controlo que aprovou e com os requisitos aplicáveis ao pessoal;
 
 3) a implementação de medidas de segurança adequadas previstas pela autoridade competente, nos termos da secção ATCO.AR.A.025, alíneas c) e d).
 

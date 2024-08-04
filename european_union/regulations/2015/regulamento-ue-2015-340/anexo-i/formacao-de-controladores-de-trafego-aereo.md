@@ -36,23 +36,21 @@ a) A formação inicial, destinada aos candidatos a uma licença de instruendo d
 
 2) formação de qualificação, que abrange os módulos, tópicos e subtópicos de, pelo menos, uma das seguintes qualificações:
 
-i) Controlo de Aeródromo Visual (ADV), definida no apêndice 3 do anexo I;
+i) Controlo de Aeródromo (ADC), definida no apêndice 3 do anexo I;
 
-ii) Controlo de Aeródromo por Instrumentos para Torre (ADI — TWR), definida no apêndice 4 do anexo I;
+ii) Controlo de Aproximação Convencional (APP), definida no apêndice 4 do anexo I;
 
-iii) Controlo de Aproximação Convencional (APP), definida no apêndice 5 do anexo I;
+iii) Controlo Regional Convencional (ACP), definida no apêndice 5 do anexo I;
 
-iv) Controlo Regional Convencional (ACP), definida no apêndice 6 do anexo I;
+iv) Controlo de Aproximação de Vigilância (APS), definida no apêndice 6 do anexo I;
 
-v) Controlo de Aproximação de Vigilância (APS), definida no apêndice 7 do anexo I;
-
-vi) Controlo Regional de Vigilância (ACS), definida no apêndice 8 do anexo I.
+v) Controlo Regional de Vigilância (ACS), definida no apêndice 7 do anexo I.
 
 b) A formação destinada a uma qualificação adicional deve consistir nos módulos, tópicos e subtópicos aplicáveis a, pelo menos, uma das qualificações previstas na alínea a), ponto 2.
 
 c) A formação destinada à reativação de uma qualificação após uma avaliação negativa de competências anteriores, em conformidade com a secção ATCO.B.010, alínea b), deve ser adaptada em função do resultado dessa avaliação.
 
-d) A formação destinada a um averbamento de qualificação não previsto na secção ATCO.B.015, alínea a), ponto 3, deve consistir nos módulos, tópicos e subtópicos desenvolvidos pela organização de formação e aprovados como parte do curso de formação.
+d) A formação destinada a um averbamento de qualificação deve consistir nos módulos, tópicos e subtópicos desenvolvidos pela organização de formação e aprovados como parte do curso de formação.
 
 e) A formação de base e/ou de qualificação pode ser complementada com módulos, tópicos e subtópicos adicionais ou específicos do bloco funcional de espaço aéreo (FAB) ou do contexto nacional.
 
@@ -102,7 +100,7 @@ b) Será concedida aprovação num exame teórico aos candidatos que alcancem pe
 
 c) A avaliação dos objetivos de desempenho constantes da secção ATCO.D.030 deve ser realizada num treinador de tarefas parciais ou num simulador.
 
-d) Será concedida aprovação numa avaliação aos candidatos que demonstrem de forma consistente o nível de desempenho requerido na secção ATCO.D.030 e a conduta adequada para realizar operações seguras no serviço de controlo de tráfego aéreo.
+d) Será concedida aprovação numa avaliação aos candidatos que demonstrem de forma consistente o nível de desempenho requerido na secção ATCO.D.030 e a conduta adequada a uma prestação segura do serviço de controlo de tráfego aéreo.
 
 As avaliações devem incluir a apreciação dos objetivos de desempenho seguintes:
 
@@ -140,7 +138,7 @@ c) As avaliações devem basear-se nos objetivos de desempenho da formação de 
 
 d) As avaliações devem ser realizadas num simulador.
 
-e) Será concedida aprovação numa avaliação aos candidatos que demonstrem de forma consistente o nível de desempenho requerido na secção ATCO.D.040 e a conduta adequada para realizar operações seguras no serviço de controlo de tráfego aéreo.
+e) Será concedida aprovação numa avaliação aos candidatos que demonstrem de forma consistente o nível de desempenho requerido na secção ATCO.D.040 e a conduta adequada a uma prestação segura do serviço de controlo de tráfego aéreo.
 
 a) Os objetivos de desempenho da formação de qualificação e as tarefas correspondentes devem ser definidos para cada curso de formação de qualificação.
 
@@ -150,7 +148,7 @@ b) Os objetivos de desempenho da formação de qualificação devem exigir que o
 
 2) lide com situações complexas e de grande densidade de tráfego.
 
-c) Além do disposto na alínea b), os objetivos de desempenho da formação de qualificação em matéria de «Controlo de Aeródromo Visual» (ADV) e «Controlo de Aeródromo por Instrumentos» (ADI) devem assegurar que os candidatos:
+c) Além do disposto na alínea b), os objetivos de desempenho da formação de qualificação em matéria de «Controlo de Aeródromo Visual» (ADC) devem assegurar que os candidatos:
 
 1) gerem o volume de trabalho e prestam serviços de tráfego aéreo numa área de responsabilidade definida do aeródromo; e
 
@@ -172,7 +170,7 @@ f) Além do disposto na alínea b), os objetivos de desempenho da formação de 
 
 1) gerem o volume de trabalho e prestam serviços de tráfego aéreo numa área de responsabilidade definida do controlo regional; e
 
-2) aplicam o controlo regional convencional, as técnicas de planeamento e os procedimentos operacionais ao tráfego regional.
+2) aplicam o controlo de área convencional, as técnicas de planeamento e os procedimentos operacionais ao tráfego regional;
 
 g) Além do disposto na alínea b), os objetivos de desempenho da formação de qualificação em matéria de «Controlo Regional de Vigilância» (ACS) devem assegurar que os candidatos:
 
@@ -194,13 +192,11 @@ c) A formação operacional no órgão de controlo deve incluir:
 
 4) fatores humanos.
 
-A formação operacional no órgão de controlo só pode ser iniciada por titulares de:
+Desde que sejam satisfeitos os requisitos estabelecidos nas secções ATCO.B.001, alínea d), ATCO.B.005, alínea e), e ATCO.B.010, alínea b):
 
-a) uma licença de instruendo de controlo de tráfego aéreo com a qualificação adequada e, se for caso disso, um averbamento de qualificação; ou
+a) Só podem encetar a formação no órgão de controlo as pessoas que tenham concluído com aproveitamento a formação inicial pertinente para a qualificação e, se for caso disso, para o averbamento de qualificação;
 
-b) uma licença de controlador de tráfego aéreo com a qualificação adequada e, se for caso disso, um averbamento de qualificação,
-
-desde que sejam satisfeitos os requisitos estabelecidos nas secções ATCO.B.001, alínea d), e ATCO.B.010, alínea b).
+b) Só podem encetar a fase de formação no posto de trabalho no âmbito da formação no órgão de controlo as pessoas que sejam titulares de uma licença de instruendo de controlo de tráfego aéreo ou de uma licença de controlador de tráfego aéreo com a qualificação e, se for caso disso, o averbamento de qualificação adequados.
 
 a) A organização de formação deve estabelecer um plano de formação operacional no órgão de controlo para cada órgão ATC, que deve ser aprovado pela autoridade competente.
 
@@ -248,9 +244,9 @@ c) Os cursos para averbamento de órgão de controlo devem definir o programa e 
 
 d) Os cursos para averbamento de órgão de controlo que incluam formação para averbamentos de qualificação em conformidade com a secção ATCO.B.015 devem ser complementados com formação adicional que possibilite a aquisição das aptidões de averbamento de qualificação em causa.
 
-e) A formação destinada a um averbamento de qualificação não previsto na secção ATCO.B.015, alínea a), ponto 3, deve consistir nos módulos, objetivos temáticos, tópicos e subtópicos elaborados pela organização de formação e aprovados como parte do curso de formação.
+e) A formação destinada a um averbamento de qualificação deve consistir nos módulos, tópicos e subtópicos desenvolvidos pela organização de formação e aprovados como parte do curso de formação.
 
-f) Os cursos para averbamento de órgão de controlo realizados após uma troca de licenças devem ser adaptados para incluírem elementos da formação inicial específicos do bloco funcional de espaço aéreo ou do contexto nacional.
+f) Os cursos para averbamento de órgão de controlo realizados por instruendos de controlo de tráfego aéreo ou por controladores de tráfego aéreo num Estado-Membro cuja autoridade competente não seja a que emitiu a licença devem ser adaptados de modo a incluir elementos da formação inicial específicos do FAB ou do ambiente nacional. É aplicável um requisito idêntico aos casos em que o requerente da licença de instruendo tenha concluído uma formação inicial num Estado-Membro diferente do Estado-Membro que emitirá a licença.
 
 Os conhecimentos teóricos e a compreensão devem ser demonstrados através de exames.
 

@@ -2,13 +2,13 @@
 
 a) Os pedidos de certificado de organização de formação devem ser apresentados atempadamente à autoridade competente para que esta possa avaliá-los. Os pedidos devem ser apresentados em conformidade com o procedimento definido por essa autoridade.
 
-b) Os requerentes de um certificado inicial devem demonstrar à autoridade competente a sua conformidade com os requisitos estabelecidos no Regulamento (CE) n.º 216/2008 e no presente regulamento.
+b) Os requerentes de um certificado inicial devem demonstrar à autoridade competente a sua conformidade com os requisitos estabelecidos no Regulamento (UE) 2018/1139 e no presente regulamento.
 
-c) O pedido de certificado de organização de formação deve incluir as seguintes informações:
+c) O pedido de certificado de organização de formação deve incluir o seguinte:
 
 1) o nome e o endereço do requerente;
 
-2) o(s) endereço(s) do(s) local(is) de operação (incluindo, se for caso disso, a lista de órgãos ATC), caso seja(m) diferente(s) do endereço do requerente especificado na alínea a);
+2) o(s) endereço(s) do(s) local(is) de operação (incluindo, se fo r caso disso, a lista de órgãos ATC), caso seja(m) diferente(s) do endereço do requerente especificado no ponto 1;
 
 3) os nomes e os dados de contacto:
 
@@ -22,39 +22,37 @@ iii) da(s) pessoa(s) nomeada(s) pela organização de formação como ponto(s) d
 
 5) uma lista dos tipos de formação que serão ministrados e, pelo menos, um curso de cada tipo de formação que se pretende ministrar;
 
-6) a declaração de conformidade com os requisitos aplicáveis deve ser assinada pelo administrador responsável, com indicação da conformidade permanente da organização de formação com os requisitos aplicáveis;
+6) a declaração de conformidade com os requisitos aplicáveis que deve ser assinada pelo administrador responsável, com indicação da conformidade permanente da organização de formação com os requisitos aplicáveis;
 
 7) os processos do sistema de gestão; e
 
 8) a data do pedido.
 
-a) A organização pode utilizar meios de conformidade alternativos aos meios de conformidade aceitáveis (AMC) adotados pela Agência, a fim de garantir o cumprimento do disposto no Regulamento (CE) n.º 216/2008 e no presente regulamento.
+a) Uma organização pode utilizar quaisquer meios alternativos de conformidade para estabelecer a conformidade com o presente regulamento.
 
-b) Se pretender utilizar um meio de conformidade alternativo, a organização deve, antes de o fazer, fornecer à autoridade competente uma descrição completa desse meio. A descrição deve incluir todas as revisões eventualmente pertinentes de manuais ou procedimentos, bem como uma avaliação para demonstrar o cumprimento do disposto no Regulamento (CE) n.º 216/2008 e nas suas regras de execução.
-
-c) A organização pode aplicar estes meios de conformidade alternativos sob reserva da sua aprovação prévia pela autoridade competente e após receção da notificação prevista na secção ATCO.AR.A.015, alínea d).
+b) Se pretender utilizar um meio de conformidade alternativo, a organização deve, antes de o fazer, fornecer à autoridade competente uma descrição completa desse meio. Essa descrição deve incluir eventuais revisões de manuais ou procedimentos que possam ser relevantes, bem como uma explicação que indique como é alcançada a conformidade com o presente regulamento.
 
 a) As organizações de formação devem respeitar o âmbito de aplicação e as prerrogativas definidas nos termos de certificação anexos ao certificado da organização.
 
-b) A fim de garantir o cumprimento dos requisitos aplicáveis previstos no anexo I, subparte D (parte ATCO), a prerrogativa de ministrar formação operacional no órgão de controlo e formação contínua deve ser concedido apenas às organizações de formação que:
+b) A fim de garantir o cumprimento dos requisitos aplicáveis previstos no anexo I, subparte D (parte ATCO), a prerrogativa de ministrar formação operacional no órgão de controlo e/ou formação contínua deve ser concedido apenas às organizações de formação que:
 
 1) sejam titulares de um certificado para a prestação do serviço de controlo de tráfego aéreo; ou
 
-2) tenham celebrado um acordo específico com o prestador do serviço de controlo de tráfego aéreo
+2) tenham celebrado um acordo específico com o prestador do serviço de controlo de tráfego aéreo.
 
-a) As alterações efetuadas na organização que afetam o certificado, os termos de certificação da organização de formação ou qualquer elemento pertinente do sistema de gestão da organização de formação requerem aprovação prévia pela autoridade competente.
+a) As alterações seguintes requerem aprovação prévia antes da sua aplicação, salvo se tais alterações forem notificadas e geridas em conformidade com um procedimento aprovado pela autoridade competente nos termos previstos na secção ATCO.AR.E.010, alínea c):
 
-b) As organizações de formação devem acordar com a autoridade competente as alterações que requerem aprovação prévia, para além das especificadas na alínea a).
+1) Uma alteração que afete o âmbito do certificado ou os termos de certificação da organização de formação; ou
 
-c) No caso das alterações que requerem aprovação prévia de acordo com o disposto nas alíneas a) e b), a organização de formação deve solicitar e obter a aprovação da autoridade competente. O pedido deve ser apresentado antes da introdução de qualquer alteração, de modo a permitir à autoridade competente determinar a conformidade permanente com o disposto no presente regulamento e, se necessário, alterar o certificado da organização de formação e os respetivos termos de certificação anexos a este.
+2) Uma alteração que afete qualquer elemento pertinente dos sistemas de gestão da organização de formação;
 
-d) As alterações dos elementos a que se refere a alínea a) devidas a circunstâncias imprevistas devem ser notificadas de imediato à autoridade competente para obtenção da aprovação necessária.
+b) No caso das alterações que requerem aprovação prévia de acordo com o disposto na alínea a), a organização de formação deve solicitar e obter a aprovação da autoridade competente. O pedido deve ser apresentado antes da introdução de qualquer alteração, de modo a permitir à autoridade competente determinar a conformidade permanente com o disposto no presente regulamento e, se necessário, alterar o certificado da organização de formação e os respetivos termos de certificação anexos a este.
 
-e) As alterações que não exijam aprovação prévia devem ser geridas e notificadas à autoridade competente conforme definido no procedimento aprovado pela autoridade competente, nos termos da secção ATCO.AR.E.010.
+c) As alterações dos elementos a que se refere a alínea a) devidas a circunstâncias imprevistas devem ser notificadas de imediato à autoridade competente para obtenção da aprovação necessária.
 
-f) As organizações de formação devem notificar a autoridade competente quando cessarem as suas atividades.
+d) As organizações de formação devem notificar a autoridade competente quando cessarem as suas atividades.
 
-a) A certificação de uma organização de formação permanece válida desde que o certificado não seja objeto de renúncia ou de cancelamento e que a organização de formação mantenha a conformidade com os requisitos do Regulamento (CE) n.º 216/2008 e do presente regulamento, tendo em conta as disposições relativas ao tratamento das constatações em conformidade com a secção ATCO.OR.B.030.
+a) A certificação de uma organização de formação permanece válida desde que o certificado não seja objeto de renúncia ou de cancelamento e que a organização de formação mantenha a conformidade com os requisitos do Regulamento (UE) 2018/1139 e do presente regulamento, tendo em conta as disposições relativas ao tratamento das constatações em conformidade com a secção ATCO.OR.B.030.
 
 b) O certificado deve ser imediatamente devolvido à autoridade competente em caso de cancelamento ou de cessação de todas as atividades.
 
@@ -62,18 +60,38 @@ As organizações de formação e os requerentes de certificados de organizaçã
 
 Após receção da notificação das constatações emitida pela autoridade competente nos termos da secção ATCO.AR.E.015, a organização de formação deve:
 
-a) identificar a causa principal da constatação;
+a) Identificar a causa principal da constatação;
 
-b) definir um plano de medidas corretivas; e
+b) Definir um plano de medidas corretivas que recolha a aprovação da autoridade competente; e
 
-c) demonstrar que foram tomadas as medidas corretivas prescritas pela autoridade competente, no prazo acordado com a mesma, nos termos da secção ATCO.AR.E.015.
+c) Demonstrar que foram tomadas as medidas corretivas prescritas pela autoridade competente, no prazo acordado com a mesma, nos termos da secção ATCO.AR.E.015.
 
-A organização de formação deve aplicar todas as medidas de segurança exigidas pela autoridade competente, nos termos do disposto na secção ATCO.AR.C.001, alínea a), ponto 3, para as atividades da organização de formação.
+A organização de formação deve aplicar todas as medidas de segurança exigidas pela autoridade competente, nos termos do disposto na secção ATCO.AR.A.025, alíneas c) e d), para as atividades da organização de formação.
 
-a) As organizações de formação que ministram formação no posto de trabalho devem comunicar à autoridade competente e a qualquer outra organização que o Estado do operador considere dever ser informada, todos os acidentes, incidentes graves e ocorrências, conforme definidos no Regulamento (UE) n.º 996/2010 ([^3^](http://publications.europa.eu/resource/cellar/3184cda9-85ac-11ee-99ba-01aa75ed71a1.0019.03/DOC_1#E0003)) e no Regulamento (UE) n.º 376/2014, que resultem da sua atividade de formação.
+a) No âmbito do seu sistema de gestão, as organizações de formação que ministram formação no posto de trabalho devem criar e manter um sistema de comunicação de ocorrências, incluindo a comunicação obrigatória e voluntária. Cabe às organizações de formação estabelecidas num Estado-Membro e que ministram formação no posto de trabalho no território a que se aplicam os Tratados assegurar que o sistema cumpre os requisitos do Regulamento (UE) n.º 376/2014 e dos seus atos de execução, bem como do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução;
 
-b) Os relatórios devem ser elaborados tão rapidamente quanto possível e, em qualquer caso, no prazo de 72 horas após a organização de formação ter identificado o problema a que o relatório se reporta, salvo circunstâncias excecionais que o impeçam.
+b) As organizações de formação que ministram formação no posto de trabalho devem enviar à autoridade competente e a outras organizações que devam ser informadas pelo Estado-Membro onde a organização de formação ministra formação no posto de trabalho um relatório sobre qualquer evento ou condição relacionado com a segurança decorrente da sua atividade de formação que ponha ou, se não for corrigido ou resolvido, possa pôr em perigo uma aeronave, os seus ocupantes ou qualquer outra pessoa, nomeadamente qualquer acidente ou incidente grave;
 
-c) Se for caso disso, a organização de formação deve elaborar um relatório de acompanhamento contendo informações pormenorizadas sobre as medidas que tenciona tomar para evitar a ocorrência de futuras situações semelhantes, logo que tais medidas sejam identificadas.
+c) Sem prejuízo do Regulamento (UE) n.º 376/2014 e dos seus atos delegados e de execução, os relatórios enviados nos termos da alínea b) acima devem:
 
-d) Sem prejuízo do disposto no Regulamento (UE) n.º 996/2010 e no Regulamento (UE) n.º 376/2014, os relatórios referidos nas alíneas a), b) e c) devem ser elaborados na forma e do modo estabelecidos pela autoridade competente e incluir todas as informações pertinentes sobre situações que sejam do conhecimento da organização de formação.
+1) ser elaborados tão rapidamente quanto possível e, em qualquer caso, no prazo de 72 horas após a organização ter tomado conhecimento do acontecimento ou problema a que se reportam, salvo circunstâncias excecionais que o impeçam;
+
+2) ser elaborados no formato e nos moldes estabelecidos pela autoridade competente;
+
+3) conter todas as informações pertinentes sobre o problema conhecido da organização.
+
+d) No caso das organizações de formação não estabelecidas num Estado-Membro que ministram formação no posto de trabalho no território a que se aplicam os Tratados, os relatórios obrigatórios iniciais devem:
+
+1) salvaguardar adequadamente a confidencialidade da identidade do autor da comunicação e das pessoas mencionadas no relatório;
+
+2) ser elaborados tão rapidamente quanto possível e, em qualquer caso, no prazo de 72 horas após a organização ter tomado conhecimento da ocorrência, salvo circunstâncias excecionais que o impeçam;
+
+3) ser elaborados no formato e nos moldes estabelecidos pela autoridade competente; e
+
+4) conter todas as informações pertinentes sobre o problema conhecido da organização.
+
+e) Sem prejuízo do Regulamento (UE) n.º 376/2014 e respetivos atos delegados e de execução, sempre que pertinente, será elaborado um relatório de acompanhamento com informações detalhadas das medidas a adotar para evitar a ocorrência de situações similares no futuro, assim que tais medidas forem definidas; esses relatórios de acompanhamento devem:
+
+1) ser enviados às entidades pertinentes às quais foram enviados os relatórios iniciais nos termos das alíneas b) e c); e
+
+2) ser elaborados no formato e nos moldes estabelecidos pela autoridade competente.

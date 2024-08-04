@@ -16,7 +16,7 @@ O presente regulamento é obrigatório em todos os seus elementos e diretamente 
 | SUBPARTE A — | REQUISITOS GERAIS |
 | ATCO.A.001 | Âmbito de aplicação |
 | ATCO.A.005 | Pedido de emissão de licenças, qualificações e averbamentos |
-| ATCO.A.010 | Troca de licenças |
+| ATCO.A.010 | Pedido de alteração da autoridade competente |
 | ATCO.A.015 | Exercício das prerrogativas conferidas pelas licenças e incapacidade temporária |
 | ATCO.A.020 | Cancelamento e suspensão de licenças, qualificações e averbamentos |
 | SUBPARTE B — | LICENÇAS, QUALIFICAÇÕES E AVERBAMENTOS |
@@ -84,72 +84,60 @@ O presente regulamento é obrigatório em todos os seus elementos e diretamente 
 | Módulo 7: | FATORES HUMANOS |
 | Módulo 8: | EQUIPAMENTOS E SISTEMAS |
 | Módulo 9: | AMBIENTE PROFISSIONAL |
-| APÊNDICE 3 do anexo I — | QUALIFICAÇÃO CONTROLO DE AERÓDROMO VISUAL (ADV) |
+| APÊNDICE 3 do anexo I — | QUALIFICAÇÃO DE CONTROLO DE AERÓDROMO (ADC) |
 | Módulo 1: | INTRODUÇÃO AO CURSO |
 | Módulo 2: | DIREITO DA AVIAÇÃO |
 | Módulo 3: | GESTÃO DO TRÁFEGO AÉREO |
 | Módulo 4: | METEOROLOGIA |
 | Módulo 5: | NAVEGAÇÃO |
-| Módulo 6: | AERONAVES |
+| Módulo 6: | AERONAVE |
 | Módulo 7: | FATORES HUMANOS |
 | Módulo 8: | EQUIPAMENTOS E SISTEMAS |
 | Módulo 9: | AMBIENTE PROFISSIONAL |
 | Módulo 10: | SITUAÇÕES ANÓMALAS E DE EMERGÊNCIA |
 | Módulo 11: | AERÓDROMOS |
-| APÊNDICE 4 do anexo I — | QUALIFICAÇÃO CONTROLO DE AERÓDROMO POR INSTRUMENTOS PARA TORRE — ADI (TWR) |
+| APÊNDICE 4 do anexo I — | QUALIFICAÇÃO CONTROLO DE APROXIMAÇÃO CONVENCIONAL (APP) |
 | Módulo 1: | INTRODUÇÃO AO CURSO |
 | Módulo 2: | DIREITO DA AVIAÇÃO |
 | Módulo 3: | GESTÃO DO TRÁFEGO AÉREO |
 | Módulo 4: | METEOROLOGIA |
 | Módulo 5: | NAVEGAÇÃO |
-| Módulo 6: | AERONAVES |
+| Módulo 6: | AERONAVE |
 | Módulo 7: | FATORES HUMANOS |
 | Módulo 8: | EQUIPAMENTOS E SISTEMAS |
 | Módulo 9: | AMBIENTE PROFISSIONAL |
 | Módulo 10: | SITUAÇÕES ANÓMALAS E DE EMERGÊNCIA |
 | Módulo 11: | AERÓDROMOS |
-| APÊNDICE 5 do anexo I — | QUALIFICAÇÃO CONTROLO DE APROXIMAÇÃO CONVENCIONAL (APP) |
+| APÊNDICE 5 do anexo I — | QUALIFICAÇÃO CONTROLO DE ÁREA CONVENCIONAL (ACP) |
 | Módulo 1: | INTRODUÇÃO AO CURSO |
 | Módulo 2: | DIREITO DA AVIAÇÃO |
 | Módulo 3: | GESTÃO DO TRÁFEGO AÉREO |
 | Módulo 4: | METEOROLOGIA |
 | Módulo 5: | NAVEGAÇÃO |
-| Módulo 6: | AERONAVES |
+| Módulo 6: | AERONAVE |
+| Módulo 7: | FATORES HUMANOS |
+| Módulo 8: | EQUIPAMENTOS E SISTEMAS |
+| Módulo 9: | AMBIENTE PROFISSIONAL |
+| Módulo 10: | SITUAÇÕES ANÓMALAS E DE EMERGÊNCIA |
+| APÊNDICE 6 do anexo I — | QUALIFICAÇÃO CONTROLO DE APROXIMAÇÃO DE VIGILÂNCIA (APS) |
+| Módulo 1: | INTRODUÇÃO AO CURSO |
+| Módulo 2: | DIREITO DA AVIAÇÃO |
+| Módulo 3: | GESTÃO DO TRÁFEGO AÉREO |
+| Módulo 4: | METEOROLOGIA |
+| Módulo 5: | NAVEGAÇÃO |
+| Módulo 6: | AERONAVE |
 | Módulo 7: | FATORES HUMANOS |
 | Módulo 8: | EQUIPAMENTOS E SISTEMAS |
 | Módulo 9: | AMBIENTE PROFISSIONAL |
 | Módulo 10: | SITUAÇÕES ANÓMALAS E DE EMERGÊNCIA |
 | Módulo 11: | AERÓDROMOS |
-| APÊNDICE 6 do anexo I — | QUALIFICAÇÃO CONTROLO REGIONAL CONVENCIONAL (ACP) |
+| APÊNDICE 7 do anexo I — | QUALIFICAÇÃO CONTROLO DE ÁREA COM VIGILÂNCIA (ACS) |
 | Módulo 1: | INTRODUÇÃO AO CURSO |
 | Módulo 2: | DIREITO DA AVIAÇÃO |
 | Módulo 3: | GESTÃO DO TRÁFEGO AÉREO |
 | Módulo 4: | METEOROLOGIA |
 | Módulo 5: | NAVEGAÇÃO |
-| Módulo 6: | AERONAVES |
-| Módulo 7: | FATORES HUMANOS |
-| Módulo 8: | EQUIPAMENTOS E SISTEMAS |
-| Módulo 9: | AMBIENTE PROFISSIONAL |
-| Módulo 10: | SITUAÇÕES ANÓMALAS E DE EMERGÊNCIA |
-| APÊNDICE 7 do anexo I — | QUALIFICAÇÃO CONTROLO DE APROXIMAÇÃO DE VIGILÂNCIA (APS) |
-| Módulo 1: | INTRODUÇÃO AO CURSO |
-| Módulo 2: | DIREITO DA AVIAÇÃO |
-| Módulo 3: | GESTÃO DO TRÁFEGO AÉREO |
-| Módulo 4: | METEOROLOGIA |
-| Módulo 5: | NAVEGAÇÃO |
-| Módulo 6: | AERONAVES |
-| Módulo 7: | FATORES HUMANOS |
-| Módulo 8: | EQUIPAMENTOS E SISTEMAS |
-| Módulo 9: | AMBIENTE PROFISSIONAL |
-| Módulo 10: | SITUAÇÕES ANÓMALAS E DE EMERGÊNCIA |
-| Módulo 11: | AERÓDROMOS |
-| APÊNDICE 8 do anexo I — | QUALIFICAÇÃO CONTROLO REGIONAL DE VIGILÂNCIA (ACS) |
-| Módulo 1: | INTRODUÇÃO AO CURSO |
-| Módulo 2: | DIREITO DA AVIAÇÃO |
-| Módulo 3: | GESTÃO DO TRÁFEGO AÉREO |
-| Módulo 4: | METEOROLOGIA |
-| Módulo 5: | NAVEGAÇÃO |
-| Módulo 6: | AERONAVES |
+| Módulo 6: | AERONAVE |
 | Módulo 7: | FATORES HUMANOS |
 | Módulo 8: | EQUIPAMENTOS E SISTEMAS |
 | Módulo 9: | AMBIENTE PROFISSIONAL |
@@ -173,12 +161,13 @@ O presente regulamento é obrigatório em todos os seus elementos e diretamente 
 | ATCO.AR.C.010 | Constatações e medidas executórias aplicáveis ao pessoal |
 | SUBPARTE D — | EMISSÃO, REVALIDAÇÃO, RENOVAÇÃO, SUSPENSÃO E CANCELAMENTO DE LICENÇAS, QUALIFICAÇÕES E AVERBAMENTOS |
 | ATCO.AR.D.001 | Procedimento para a emissão, revalidação e renovação de licenças, qualificações, averbamentos e autorizações |
+| ATCO.AR.D.003 | Alteração da autoridade competente |
 | ATCO.AR.D.005 | Cancelamento e suspensão de licenças, qualificações e averbamentos |
 | SUBPARTE E — | PROCEDIMENTO DE CERTIFICAÇÃO DE ORGANIZAÇÕES DE FORMAÇÃO DE CONTROLADORES DE TRÁFEGO AÉREO E DE HOMOLOGAÇÃO DOS CURSOS DE FORMAÇÃO |
-| ATCO.AR.E.001 | Procedimento de pedido e de certificação de organizações de formação |
+| ATCO.AR.E.001 | Procedimento de certificação das organizações de formação e emissão do certificado |
 | ATCO.AR.E.005 | Homologação de cursos de formação e planos de formação |
 | ATCO.AR.E.010 | Alterações das organizações de formação |
-| ATCO.AR.E.015 | Constatações e medidas corretivas |
+| ATCO.AR.E.015 | Constatações, medidas corretivas e medidas de repressão |
 | SUBPARTE F — | REQUISITOS ESPECÍFICOS RELACIONADOS COM A CERTIFICAÇÃO DE MEDICINA AERONÁUTICA |
 | Secção 1 — | REQUISITOS GERAIS |
 | ATCO.AR.F.001 | Centros de medicina aeronáutica e certificação médica aeronáutica |
@@ -187,7 +176,7 @@ O presente regulamento é obrigatório em todos os seus elementos e diretamente 
 | ATCO.AR.F.010 | Certificado de examinador médico aeronáutico (AME) |
 | ATCO.AR.F.015 | Certificado de centro de medicina aeronáutica (AeMC) |
 | ATCO.AR.F.020 | Formulários médicos aeronáuticos |
-| APÊNDICE 1 do anexo II — | Modelo de licença — LICENÇA DE CONTROLADOR DE TRÁFEGO AÉREO |
+| APÊNDICE 1 do anexo II — | Formato da licença — LICENÇA DE INSTRUENDO DE CONTROLO DE TRÁFEGO AÉREO |
 | APÊNDICE 2 do anexo II — | CERTIFICAÇÃO DE ORGANIZAÇÕES DE FORMAÇÃO DE CONTROLADORES DE TRÁFEGO AÉREO (ATCO TO) |
 | APÊNDICE 3 do anexo II — | CERTIFICAÇÃO DE EXAMINADORES MÉDICOS AERONÁUTICOS (AME) |
 | APÊNDICE 4 do anexo II — | CERTIFICAÇÃO DE CENTROS DE MEDICINA AERONÁUTICA (AeMC) |

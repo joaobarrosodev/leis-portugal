@@ -10,25 +10,23 @@ c) A licença mantém—se propriedade da pessoa a quem é atribuída, a menos q
 
 d) A licença deve especificar todas as informações pertinentes relacionadas com as prerrogativas por esta conferidas e cumprir os requisitos do apêndice 1 do anexo II.
 
-a) Nos casos em que o titular da licença exerce as prerrogativas por esta conferidas num Estado—Membro cuja autoridade competente não é aquela que emitiu a licença, o titular da licença deve apresentar um pedido para trocar a sua licença por outra emitida pela autoridade competente do Estado—Membro em que as prerrogativas serão exercidas, em conformidade com o procedimento estabelecido por esta autoridade, salvo determinação em contrário prevista nos acordos celebrados entre os Estados—Membros. Para este efeito, as autoridades envolvidas devem partilhar todas as informações pertinentes necessárias para efetuar a troca, em conformidade com os procedimentos referidos na secção ATCO.AR.B.001, alínea c).
+a) Nos casos em que o titular da licença exerce as prerrogativas de um averbamento de órgão de controlo num Estado-Membro cuja autoridade competente não é aquela que emitiu a licença, o titular da licença deve apresentar um pedido de alteração da autoridade competente à autoridade competente do Estado-Membro em que as prerrogativas serão exercidas, em conformidade com o procedimento estabelecido por essa autoridade. Para este efeito, as autoridades competentes envolvidas devem partilhar todas as informações pertinentes necessárias para efetuar a alteração da entidade competente e a troca da licença, em conformidade com os procedimentos referidos na secção ATCO.AR.B.001, alínea c), e na secção ATCO.AR.D.003;
 
-b) Para efeitos da troca e do exercício das prerrogativas conferidas pela licença num Estado—Membro que não aquele em que foi emitida, o titular da licença deve cumprir os requisitos em matéria de proficiência linguística referidos na secção ATCO.B.030, estabelecidos pelo respetivo Estado—Membro.
+b) Em derrogação da alínea a) acima, não é necessária uma alteração da autoridade competente quando apenas forem exercidas prerrogativas de instrutor ou avaliador de dispositivos de treino artificial num ambiente de dispositivo de treino artificial ou quando forem exercidas prerrogativas conferidas por uma licença de instruendo de controlo de tráfego aéreo;
 
-c) A nova licença deve incluir as qualificações, os averbamentos de qualificação, os averbamentos da licença e todos os averbamentos válidos de órgão de controlo da licença, incluindo a data da sua primeira emissão e expiração, se aplicável.
+c) Para efeitos do exercício das prerrogativas conferidas pela licença num Estado-Membro que não aquele em que foi emitida, o titular da licença deve cumprir os requisitos em matéria de proficiência linguística referidos na secção ATCO.B.030, estabelecidos pelo Estado-Membro onde as prerrogativas serão exercidas.
 
-d) Após a receção da nova licença, o titular deve apresentar um pedido nos termos da secção ATCO.A.005, em conjunto com a sua licença de controlador de tráfego aéreo, a fim de obter novas qualificações, averbamentos de qualificação, averbamentos da licença ou averbamentos de órgão de controlo.
+a) O exercício das prerrogativas conferidas por uma licença depende das qualificações e dos averbamentos de qualificação, da validade dos averbamentos de órgão de controlo e da licença, bem como do certificado médico, a menos que o certificado médico não seja necessário nos termos da alínea b);
 
-e) Após a troca, a licença anteriormente emitida deve ser devolvida à autoridade que a emitiu.
+b) Não é necessário certificado médico para exercer prerrogativas de instrutor ou avaliador num ambiente de dispositivos de treino artificial;
 
-a) O exercício das prerrogativas conferidas por uma licença depende da validade das qualificações, dos averbamentos e do certificado médico.
+c) Os titulares de licenças não devem exercer as prerrogativas conferidas pelas licenças se tiverem dúvidas sobre a sua capacidade para exercer essas prerrogativas com segurança e, nesses casos, devem informar imediatamente o prestador de serviços de navegação aérea em questão sobre a sua incapacidade temporária para exercer as prerrogativas conferidas pela licença.
 
-b) Os titulares de licenças não devem exercer as prerrogativas conferidas pelas licenças se tiverem dúvidas sobre a sua capacidade para exercer essas prerrogativas com segurança e, nesses casos, devem informar imediatamente o prestador de serviços de navegação aérea em questão sobre a sua incapacidade temporária para exercer as prerrogativas conferidas pela licença.
+d) Os prestadores de serviços de navegação aérea podem declarar a incapacidade temporária do titular da licença caso se deparem com qualquer dúvida respeitante à capacidade do titular da licença para exercer com segurança as prerrogativas conferidas pela licença.
 
-c) Os prestadores de serviços de navegação aérea podem declarar a incapacidade temporária do titular da licença caso se deparem com qualquer dúvida respeitante à capacidade do titular da licença para exercer com segurança as prerrogativas conferidas pela licença.
+e) Os prestadores de serviços de navegação aérea devem elaborar e implementar procedimentos objetivos, transparentes e não discriminatórios que permitam aos titulares de licenças declarar a sua incapacidade temporária para exercer as prerrogativas conferidas pelas licenças em conformidade com o disposto na alínea c), declarar a incapacidade temporária do titular da licença em conformidade com o disposto na alínea d), e informar a autoridade competente, conforme definido nesses procedimentos.
 
-d) Os prestadores de serviços de navegação aérea devem elaborar e implementar procedimentos objetivos, transparentes e não discriminatórios que permitam aos titulares de licenças declarar a sua incapacidade temporária para exercer as prerrogativas conferidas pelas licenças em conformidade com o disposto na alínea b), declarar a incapacidade temporária do titular da licença em conformidade com o disposto na alínea c), gerir o impacto operacional dos casos de incapacidade temporária e informar a autoridade competente, conforme definido nesses procedimentos.
-
-e) Os procedimentos a que se refere a alínea d) devem ser incluídos no plano de competências do órgão de controlo, de acordo com a secção ATCO.B.025, alínea a), ponto 13.
+f) Os procedimentos a que se refere a alínea e) devem ser incluídos no plano de competências do órgão de controlo, de acordo com a secção ATCO.B.025, alínea a), ponto 13.
 
 a) As licenças, qualificações e averbamentos podem ser objeto de suspensão ou cancelamento pela autoridade competente de acordo com a secção ATCO.AR.D.005, quando o titular da licença não cumprir os requisitos da presente parte.
 

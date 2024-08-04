@@ -26,7 +26,7 @@ b) As organizações de formação devem nomear uma pessoa ou grupo de pessoas r
 
 c) As organizações de formação devem dispor de pessoal qualificado em número suficiente para exercer as funções e realizar as atividades planeadas, de acordo com os requisitos aplicáveis.
 
-d) As organizações de formação devem manter um registo dos instrutores de formação teórica e das suas qualificações profissionais pertinentes, conhecimentos e experiência adequados e respetivos comprovativos, bem como da avaliação de técnicas de instrução e das matérias que estão habilitados a ensinar.
+d) As organizações de formação devem manter um registo dos instrutores de formação teórica e das suas qualificações profissionais pertinentes, incluindo comprovativos dos conhecimentos e experiência adequados, bem como da avaliação de técnicas de instrução e das matérias que estão habilitados a ensinar.
 
 e) As organizações de formação devem definir um procedimento para manter a competência dos instrutores de formação teórica.
 
