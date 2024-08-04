@@ -116,18 +116,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ad36e612-2942-4c8c-b3f3-333804f132c0.0015.02/DOC_2#src.E0001)) Diretiva 2008/98/CE do Parlamento Europeu e do Conselho, de 19 de novembro de 2008, relativa aos resíduos e que revoga certas diretivas (JO L 312 de 22.11.2008, p. 3).
+> ([^1^](http://publications.europa.eu/resource/cellar/4041e05d-501c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2008/98/CE do Parlamento Europeu e do Conselho, de 19 de novembro de 2008, relativa aos resíduos e que revoga certas diretivas (JO L 312 de 22.11.2008, p. 3).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ad36e612-2942-4c8c-b3f3-333804f132c0.0015.02/DOC_2#src.E0003)) Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativo a transferências de resíduos (JO L 190 de 12.7.2006, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/4041e05d-501c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativo a transferências de resíduos (JO L 190 de 12.7.2006, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ad36e612-2942-4c8c-b3f3-333804f132c0.0015.02/DOC_2#src.E0004)) JO L 175 de 5.7.1985, p. 40. Directiva alterada pela Directiva 97/11/CE (JO L 73 de 14.3.1997, p. 5).
+> ([^3^](http://publications.europa.eu/resource/cellar/4041e05d-501c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 175 de 5.7.1985, p. 40. Directiva alterada pela Directiva 97/11/CE (JO L 73 de 14.3.1997, p. 5).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ad36e612-2942-4c8c-b3f3-333804f132c0.0015.02/DOC_2#src.E0005)) JO L 158 de 23.6.1990, p. 56.
+> ([^4^](http://publications.europa.eu/resource/cellar/4041e05d-501c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 158 de 23.6.1990, p. 56.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/ad36e612-2942-4c8c-b3f3-333804f132c0.0015.02/DOC_2#src.E0006)) JO L 30 de 6.2.1993, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 120/97 (JO L 22 de 24.1.1997, p. 14).
+> ([^5^](http://publications.europa.eu/resource/cellar/4041e05d-501c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 30 de 6.2.1993, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 120/97 (JO L 22 de 24.1.1997, p. 14).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/ad36e612-2942-4c8c-b3f3-333804f132c0.0015.02/DOC_2#src.E0007)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^6^](http://publications.europa.eu/resource/cellar/4041e05d-501c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/ad36e612-2942-4c8c-b3f3-333804f132c0.0015.02/DOC_2#src.E0008)) JO L 20 de 26.1.1980, p. 43, com a última redacção que lhe foi dada pela Directiva 91/692/CEE (JO L 377 de 31.12.1991, p. 48).
+> ([^7^](http://publications.europa.eu/resource/cellar/4041e05d-501c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0008)) JO L 20 de 26.1.1980, p. 43, com a última redacção que lhe foi dada pela Directiva 91/692/CEE (JO L 377 de 31.12.1991, p. 48).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/ad36e612-2942-4c8c-b3f3-333804f132c0.0015.02/DOC_2#src.E0017)) Parâmetros recomendados: pH, TOC, fenóis, metais pesados, fluoretos, AS, petróleo, hidrocarbonetos.
+> ([^8^](http://publications.europa.eu/resource/cellar/4041e05d-501c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0017)) Parâmetros recomendados: pH, TOC, fenóis, metais pesados, fluoretos, AS, petróleo, hidrocarbonetos.

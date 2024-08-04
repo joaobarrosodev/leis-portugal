@@ -7,6 +7,6 @@ Se os Estados-membros decidirem que os balanços hídricos são um instrumento e
 | 1.1. Volume da precipitação | diariamente | diariamente, além dos valores mensais |
 | 1.2. Temperatura (min., max., 14.00 h TEC) | diariamente | média mensal |
 | 1.3. Direcção e velocidade do vento dominante | diariamente | desnecessário |
-| 1.4. Evaporação (lisímetro) [(^1^)](http://publications.europa.eu/resource/cellar/ad36e612-2942-4c8c-b3f3-333804f132c0.0015.02/DOC_2#E0009) | diariamente | diariamente, além dos valores mensais |
+| 1.4. Evaporação (lisímetro) [(^1^)](http://publications.europa.eu/resource/cellar/4041e05d-501c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0009) | diariamente | diariamente, além dos valores mensais |
 | 1.5. Humidade atmosférica (14.00 h TEC) | diariamente | média mensal |
-| (^1^)Ou outros métodos apropriados |  |  |
+| (^1^) Ou outros métodos apropriados |  |  |
