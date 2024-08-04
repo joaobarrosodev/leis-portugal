@@ -22,7 +22,7 @@ a) Um ato legislativo da União adotado de acordo com o processo legislativo ord
 
 b) Os códigos de rede e orientações adotados antes de 4 de julho de 2019 e das revisões posteriores desses códigos de redes e orientações; ou
 
-c) Os códigos de rede e orientações adotados como atos de execução nos termos do artigo 5.º do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/ea6ced23-43a0-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0004)).
+c) Os códigos de rede e orientações adotados como atos de execução nos termos do artigo 5.º do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/82d016ec-5435-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0004)).
 
 3.
 
