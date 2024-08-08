@@ -8,7 +8,7 @@
 
 4 - Aos rendimentos brutos da categoria H são ainda deduzidas:
 
-a) As quotizações sindicais, na parte em que não constituam contrapartida de benefícios relativos à saúde, educação, apoio à terceira idade, habitação, seguros ou segurança social e desde que não excedam, em relação a cada sujeito passivo, 1 % do rendimento bruto desta categoria, sendo acrescidas em 100 %.
+a) As quotizações sindicais, na parte em que não constituam contrapartida de benefícios relativos à saúde, educação, apoio à terceira idade, habitação, seguros ou segurança social e desde que não excedam, em relação a cada sujeito passivo, 1 % do rendimento bruto desta categoria, sendo acrescidas em 100 %;
 
 b) As contribuições obrigatórias para regimes de proteção social e para subsistemas legais de saúde, na parte que exceda o montante da dedução prevista no n.º 1.
 
@@ -16,6 +16,10 @@ b) As contribuições obrigatórias para regimes de proteção social e para sub
 
 6 - (Revogado.)
 
-7 - Excluem-se do disposto no n.º 1 as rendas temporárias e vitalícias que não se destinem ao pagamento de pensões enquadráveis nas alíneas a), b) ou c) do n.º 1 do artigo 11.º
+7 - Excluem-se do disposto no n.º 1 as rendas temporárias e vitalícias que não se destinem ao pagamento de pensões enquadráveis nas alíneas a), b) ou c) do n.º 1 do artigo 11.º.
+
+8 - O valor referido no n.º 1 é atualizado anualmente à taxa de atualização do IAS.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2024 - Diário da República n.º 152/2024, Série I de 2024-08-07](https://diariodarepublica.pt/dr/detalhe/lei/32-2024-875716576), em vigor a partir de 2024-08-08
 
 > Alterado pelo/a Artigo 230.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01

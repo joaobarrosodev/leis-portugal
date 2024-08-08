@@ -18,4 +18,8 @@ c) As quotizações sindicais, na parte em que não constituam contrapartida de 
 
 6 - (Revogado.)
 
+7 - O valor referido na alínea a) do n.º 1 é atualizado anualmente à taxa de atualização do IAS.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2024 - Diário da República n.º 152/2024, Série I de 2024-08-07](https://diariodarepublica.pt/dr/detalhe/lei/32-2024-875716576), em vigor a partir de 2024-08-08
+
 > Alterado pelo/a Artigo 230.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
