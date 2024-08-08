@@ -1,6 +1,4 @@
-###### Artigo 72.º-A — [cessou vigência]
-
-Sobretaxa extraordinária
+###### Artigo 72.º-A — Sobretaxa extraordinária [cessou vigência]
 
 1 - Sobre a parte do rendimento coletável de IRS que resulte do englobamento nos termos do artigo 22.º, acrescido dos rendimentos sujeitos às taxas especiais constantes dos n.os 3, 4, 6 e 10 do artigo 72.º, auferido por sujeitos passivos residentes em território português, que exceda, por sujeito passivo, o valor anual da retribuição mínima mensal garantida, incide a sobretaxa extraordinária de 3,5 %.
 

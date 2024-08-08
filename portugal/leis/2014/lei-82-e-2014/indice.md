@@ -260,6 +260,8 @@
 
 [Artigo 68.º-A — Taxa adicional de solidariedade](anexo/artigo-0068-a.md)
 
+[Artigo 68.º-B — Atualização de escalões](anexo/artigo-0068-b.md)
+
 [Artigo 69.º — Quociente familiar](anexo/artigo-0069.md)
 
 [Artigo 70.º — Mínimo de existência](anexo/artigo-0070.md)
@@ -268,7 +270,7 @@
 
 [Artigo 72.º — Taxas especiais](anexo/artigo-0072.md)
 
-[Artigo 72.º-A — [cessou vigência]](anexo/artigo-0072-a.md)
+[Artigo 72.º-A — Sobretaxa extraordinária [cessou vigência]](anexo/artigo-0072-a.md)
 
 [Artigo 73.º — Taxas de tributação autónoma](anexo/artigo-0073.md)
 
