@@ -10,4 +10,6 @@
 
 5 - A comparticipação financeira do Governo Regional prevista no n.º 1 será fixada pelo Conselho do Governo Regional consoante a gravidade ou a necessidade das situações objeto de apoio, podendo atingir até 70 % do montante global a investir.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto Legislativo Regional n.º 6/2024/A - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2024-875899348), em vigor a partir de 2024-08-09
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 24/2015/A - Diário da República n.º 220/2015, Série I de 2015-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-2015-70961399), em vigor a partir de 2015-11-11
