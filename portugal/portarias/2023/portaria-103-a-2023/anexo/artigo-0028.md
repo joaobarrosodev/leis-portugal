@@ -8,13 +8,15 @@ a) Para os territórios previstos no mapa de auxílios com finalidade regional p
 
 i) As orientações relativas aos auxílios estatais com finalidade regional para 2022-2027 (Comunicação 2021/C 153/01), para as operações que ultrapassem os limiares de notificação previstos no artigo 4.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual;
 
-ii) Os artigos 13.º e 14.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual, para as operações que não ultrapassem os limiares de notificação previstos no artigo 4.º do mesmo Regulamento, podendo ainda, no caso de operações localizadas nos territórios das NUTS II do Algarve e da Área Metropolitana de Lisboa, respeitar o Regulamento (UE) n.º 1407/2013, da Comissão, de 18 de dezembro, relativo aos auxílios de minimis, na sua redação atual;
+ii) Os artigos 13.º e 14.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual, para as operações que não ultrapassem os limiares de notificação previstos no artigo 4.º do mesmo Regulamento, podendo ainda, no caso de operações localizadas nos territórios das NUTS II do Algarve e da Área Metropolitana de Lisboa, respeitar o Regulamento (UE) 2023/2831, da Comissão, de 13 de dezembro, relativo aos auxílios de minimis;
 
-b) Para os territórios não previstos no mapa de auxílios com finalidade regional, respeitam o artigo 17.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual, ou o Regulamento (UE) n.º 1407/2013, da Comissão, de 18 de dezembro, relativo aos auxílios de minimis, na sua redação atual, sem prejuízo do previsto no artigo 4.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual.
+b) Para os territórios não previstos no mapa de auxílios com finalidade regional, respeitam o artigo 17.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual, ou o Regulamento (UE) 2023/2831, da Comissão, de 13 de dezembro, relativo aos auxílios de minimis, sem prejuízo do previsto no artigo 4.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual.
 
 3 - As despesas previstas na alínea c) do n.º 1 do artigo 25.º respeitam o artigo 18.º do Regulamento (UE) n.º 651/2014, de 17 de junho, na sua redação atual.
 
 4 - As despesas previstas na alínea d) do n.º 1 do artigo 25.º respeitam o artigo 31.º do Regulamento (UE) n.º 651/2014, da Comissão, de 17 de junho, na sua redação atual.
+
+> Alterado pelo/a [Portaria n.º 181/2024/1 - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/181-2024-875899346), em vigor a partir de 2024-08-09
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31
 

@@ -1,12 +1,12 @@
 ## Anexo III — Situação económico-financeira equilibrada
 
-[a que se refere a alínea b) do artigo 6.º]
+[a que se refere a alínea b) do artigo 6.º e a alínea a) do artigo 124.º]
 
 1 - Para efeitos do disposto na alínea b) do artigo 6.º e na alínea a) do artigo 124.º, considera-se que os beneficiários possuem uma situação económico-financeira equilibrada quando, em relação às tipologias de intervenção e/ou de operação dos Sistemas de Incentivos ou Sistemas de Apoio a que sejam candidatos, se verifique:
 
 a) Tratando-se de Grandes Empresas, apresentem um rácio de autonomia financeira não inferior a 0,20;
 
-b) Tratando-se de PME e de Small Mid Caps, apresentem um rácio de autonomia financeira não inferior a 0,15;
+b) Tratando-se de PME e de Small Mid Caps, apresentem um rácio de autonomia financeira não inferior a 0,15 ou situação líquida positiva, esta última apenas no caso de operações em conjunto ou em parceria;
 
 c) Tratando-se de entidades não empresariais do sistema de I&I (ENESII) e de outras entidades sem fins lucrativos:
 
@@ -44,8 +44,12 @@ DE(índice p) - montante da despesa elegível da operação.
 
 6 - Para efeitos da aferição do cumprimento do financiamento adequado com capitais próprios em sede de encerramento financeiro, as novas entradas de capital social, prestações suplementares e empréstimos de sócios e acionistas podem ser substituídas pelo montante dos resultados líquidos gerados pela empresa e retidos durante o período de realização da operação.
 
-7 - No caso das PME que se constituem como Empresários em Nome Individual, no cumprimento da legislação aplicável em matéria de contabilidade simplificada, não reunindo desta forma os requisitos para aferição da situação líquida nos termos fixados na alínea b) do n.º 1, a aferição da capacidade de financiamento da operação resulta do cumprimento da seguinte condição: o somatório de 15 % das vendas de produtos com 75 % das prestações de serviços, por referência ao ano pré-projeto ou à média aritmética simples dos dois últimos anos, é igual ou superior ao valor do custo total da operação, ou da parte desse o valor que cabe à PME, no caso de operações em conjunto ou em parceria.
+7 - No caso das PME que se constituem como Empresários em Nome Individual, no cumprimento da legislação aplicável em matéria de contabilidade simplificada, não reunindo desta forma os requisitos para aferição do fixado na alínea b) do n.º 1, a aferição da capacidade de financiamento da operação resulta do cumprimento da seguinte condição: o somatório de 15 % das vendas de produtos com 75 % das prestações de serviços, por referência ao ano pré-projeto ou à média aritmética simples dos dois últimos anos, é igual ou superior ao valor do custo total da operação, ou da parte desse o valor que cabe à PME, no caso de operações em conjunto ou em parceria.
 
 8 - Para as PME que se constituíram como Empresários em Nome Individual há menos de um ano, por referência à data da candidatura ou à data de adesão à operação, no caso de operações em conjunto ou em parceria, no cumprimento da legislação aplicável em matéria de contabilidade simplificada, não reunindo desta forma os requisitos para aferição dos capitais próprios nos termos fixados no n.º 5, a aferição da capacidade de financiamento da operação resulta do cumprimento da seguinte condição: o volume de negócios (vendas e prestação de serviços) expectável a realizar no ano (recolhido na declaração de início de atividade) é igual ou superior a 20 % do custo elegível financiado da operação, ou da parte desse valor que cabe à PME, no caso de operações em conjunto ou em parceria.
+
+9 - Em alternativa ao disposto nos n.os 5 e 6, no caso do Sistema de Incentivos à Investigação e Desenvolvimento, as empresas que à data da candidatura tenham menos de um ano de atividade, assim como as empresas que apresentem operações de elevada intensidade tecnológica, podem, em sede de encerramento financeiro, demonstrar a sua capacidade de financiamento da operação mediante declaração do Revisor Oficial de Contas ou Contabilista Certificado.
+
+> Alterado pelo/a [Portaria n.º 181/2024/1 - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/181-2024-875899346), em vigor a partir de 2024-08-09
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31

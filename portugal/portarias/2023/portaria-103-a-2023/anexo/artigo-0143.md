@@ -2,7 +2,7 @@
 
 1 - Nas tipologias de operação «IC&DT» e «Provas de Conceito», são consideradas elegíveis as seguintes despesas:
 
-a) Custos com pessoal técnico do beneficiário dedicado a atividades de I&D, incluindo encargos com bolseiros e com colaboradores em regime de cedência e ou destacamento cuja remuneração seja suportada pelo beneficiário;
+a) Custos com pessoal técnico do beneficiário dedicado a atividades de I&D, incluindo encargos com bolseiros e com trabalhadores em regime de cedência e ou destacamento cuja remuneração seja suportada pelo beneficiário, ou ainda cedências e ou destacamentos regulados através de acordo prévio;
 
 b) Custos com a realização de missões no país e no estrangeiro, incluindo viagens, estadas, diretamente imputáveis à operação e comprovadamente necessárias à sua realização, excluindo deslocações para contactos e outros fins de natureza comercial;
 
@@ -45,5 +45,7 @@ c) Custos com pessoal comprovadamente necessário à implementação e desenvolv
 d) Custos com a demonstração, promoção e divulgação dos resultados da operação.
 
 7 - Para além do disposto no artigo 127.º, não são elegíveis os custos com a amortização de equipamento já existente, na componente que haja sido cofinanciada ao abrigo de outros programas nacionais ou internacionais.
+
+> Alterado pelo/a [Portaria n.º 181/2024/1 - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/181-2024-875899346), em vigor a partir de 2024-08-09, produz efeitos a partir de 2023-04-13
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31

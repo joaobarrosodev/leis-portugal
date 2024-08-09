@@ -22,7 +22,9 @@ i) Deslocações e estadas;
 
 j) Aquisição de equipamento informático e respetivo software;
 
-k) Intervenção de contabilistas certificados ou de revisores oficiais de contas, na validação da despesa dos pedidos de pagamento.
+k) Intervenção de contabilistas certificados ou de revisores oficiais de contas, na validação da despesa dos pedidos de pagamento;
+
+l) Custos indiretos, nos termos em que venham a ser definidos em aviso para apresentação de candidaturas.
 
 2 - São ainda elegíveis as despesas com o pessoal do beneficiário nas seguintes condições:
 
@@ -55,5 +57,7 @@ d) Montagem, desmontagem, construção e decoração de espaços promocionais;
 e) Transporte de mostruários e material informativo e promocional.
 
 6 - Para a tipologia de intervenção «Empreendedorismo Qualificado Associado ao Conhecimento», para além do previsto nos n.os 1 a 3, são ainda elegíveis despesas com a atribuição de bolsas destinadas a empreendedores que, beneficiando das ações da operação, pretendam desenvolver um projeto empresarial, em condições a definir nos avisos para apresentação de candidaturas.
+
+> Alterado pelo/a [Portaria n.º 181/2024/1 - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/181-2024-875899346), em vigor a partir de 2024-08-09, produz efeitos a partir de 2023-04-13
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31

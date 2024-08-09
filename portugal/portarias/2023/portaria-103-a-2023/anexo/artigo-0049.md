@@ -1,6 +1,6 @@
 ###### Artigo 49.º — Taxas de financiamento
 
-1 - O incentivo a conceder no âmbito das tipologias de operação «Projetos de ID&T», «Projetos demonstradores», «Programas mobilizadores», «Provas de conceito» e «Internacionalização de I&D», na vertente I&D industrial à escala europeia, é calculado através da aplicação às despesas elegíveis de uma taxa base até:
+1 - O incentivo a conceder no âmbito das tipologias de operação "Projetos de ID&T", "Projetos demonstradores", "Programas mobilizadores", "Provas de conceito" e "Internacionalização de I&D", na vertente I&D industrial à escala europeia, sem prejuízo do disposto no n.º 4, é calculado através da aplicação às despesas elegíveis de uma taxa base até:
 
 a) 50 % para a investigação industrial;
 
@@ -10,13 +10,13 @@ b) 25 % para o desenvolvimento experimental.
 
 a) «Dimensão da empresa»: até 10 p.p. a atribuir a médias empresas ou 20 p.p. a atribuir a micro e pequenas empresas;
 
-b) «Colaboração Efetiva» e «Divulgação Ampla dos Resultados»: até 15 p.p. a atribuir quando a operação verificar uma das seguintes condições:
+b) "Colaboração Efetiva e/ou Divulgação Ampla dos Resultados" até 15 p.p. a atribuir quando a operação verificar, pelo menos, uma das seguintes condições:
 
-i) Ser realizada em colaboração efetiva entre empresas das quais pelo menos uma é PME, ou entre pelo menos dois Estados-Membros, e nenhuma empresa única suporte mais de 70 % dos custos elegíveis;
+i) Ser realizada em colaboração efetiva entre empresas das quais pelo menos uma é PME, ou entre pelo menos dois Estados-Membros, e nenhuma empresa única suporte mais de 70 % dos custos elegíveis, para efeitos de aferição da existência de "Colaboração Efetiva";
 
-ii) Ser realizada em colaboração efetiva entre uma empresa e uma ou mais ENESII, desde que estas suportem pelo menos 10 % dos custos elegíveis e tenham o direito de publicar os seus próprios resultados de investigação;
+ii) Ser realizada em colaboração efetiva entre uma empresa e uma ou mais ENESII, desde que estas suportem pelo menos 10 % dos custos elegíveis e tenham o direito de publicar os seus próprios resultados de investigação, para efeitos de aferição da existência de "Colaboração Efetiva";
 
-iii) Os respetivos resultados são amplamente divulgados através de conferências, publicação em revistas científicas, repositórios de acesso livre ou programas informáticos gratuitos ou públicos;
+iii) Os respetivos resultados são amplamente divulgados através de conferências, publicação em revistas científicas, repositórios de acesso livre ou programas informáticos gratuitos ou públicos, para efeitos de aferição da existência de "Divulgação Ampla dos Resultados".
 
 c) «Localização da operação»: até 15 p.p. a atribuir às operações localizadas nas regiões Norte, Centro ou Alentejo e até 5 p.p. a atribuir às operações localizadas nas zonas c) do mapa de auxílios com finalidade regional 2022-2027 aprovado pela Comissão Europeia (Auxílio Estatal n.º SA 100752 e n.º SA. 106697);
 
@@ -24,7 +24,7 @@ d) «Prioridades de Políticas Setoriais»: até 5 p.p. a atribuir a operações
 
 3 - As majorações referidas nas alíneas b) e c) do número anterior não são de aplicação cumulativa.
 
-4 - As despesas relativas à participação em feiras e exposições, designadamente despesas incorridas com o aluguer, a montagem e o funcionamento dos stands, são financiadas a uma taxa de até 50 % das despesas elegíveis.
+4 - As despesas previstas na alínea h) do n.º 1 do artigo 50.º são financiadas a uma taxa de até 50 % das despesas elegíveis.
 
 5 - No caso de operações apresentadas em copromoção, as ENESII podem beneficiar de uma taxa até 85 %, quando a cooperação não implique auxílios de Estado indiretos às empresas beneficiárias, devendo para tal estar preenchida uma das seguintes condições:
 
@@ -43,5 +43,7 @@ c) Os organismos ou infraestruturas de investigação recebem uma compensação 
 9 - No caso das operações de «Internacionalização de I&D», às quais tenha sido atribuído um Selo de Excelência ao abrigo do programa Horizonte 2020, do programa Horizonte Europa, ou que resultem de outras medidas daqueles programas ou de outros programas europeus, a taxa de financiamento é definida pelas regras dos mencionados programas.
 
 10 - O incentivo a atribuir às operações resulta da aplicação das taxas referidas no presente artigo às despesas elegíveis de cada beneficiário, quando aplicável.
+
+> Alterado pelo/a [Portaria n.º 181/2024/1 - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/181-2024-875899346), em vigor a partir de 2024-08-09, produz efeitos a partir de 2023-04-13
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31

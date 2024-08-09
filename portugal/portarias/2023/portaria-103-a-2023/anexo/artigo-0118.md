@@ -1,8 +1,8 @@
 ###### Artigo 118.º — Enquadramento das operações no RCI
 
-1 - As operações candidatas ao Sistema de Incentivos à Competitividade Empresarial na tipologia de intervenção «Inovação Produtiva», ao Sistema de Incentivos à Investigação e Desenvolvimento, na tipologia de intervenção «Investigação e Desenvolvimento Empresarial», e ao sistema de incentivo à Transição Climática e Energética, nas tipologias de operação «Eficiência energética e Descarbonização», «Investimento Produtivo Verde» e «Produção de energia renovável»), previstos nas alíneas a), b) e d) do n.º 1 do artigo 2.º, e regulamentados no Capítulo II são passíveis de enquadramento no regime contratual de investimento, previsto no Decreto-Lei n.º 191/2014, de 31 de dezembro.
+1 - As operações candidatas ao Sistema de Incentivos à Competitividade Empresarial na tipologia de intervenção "Inovação Produtiva", ao Sistema de Incentivos à Investigação e Desenvolvimento, na tipologia de intervenção "Investigação e Desenvolvimento Empresarial", e ao Sistema de Incentivos à Transição Climática e Energética, nas tipologias de intervenção "Descarbonização das empresas" e "Diversificação da produção de energia a partir de fontes de energia renovável", previstos nas alíneas a), b) e d) do n.º 1 do artigo 2.º, e regulamentados no Capítulo II do Título II são passíveis de enquadramento no regime contratual de investimento, previsto no Decreto-Lei n.º 191/2014, de 31 de dezembro.
 
-2 - As operações promovidas por Grandes Empresas que não sejam enquadráveis no Regulamento (UE) n.º 2021/1058, de 24 de junho, relativo ao FEDER, podem ser financiadas com fundos nacionais, nos termos da Resolução do Conselho de Ministros n.º 34/2023, de 19 de abril.
+2 - As Grandes Empresas que, ao abrigo do presente Regulamento, não sejam beneficiárias dos fundos previstos no n.º 3 do artigo 2.º, podem ser financiadas com fundos nacionais.
 
 3 - Para ser enquadráveis no regime contratual de investimento, as operações devem ser consideradas de interesse especial, verificando-se, para o efeito, as seguintes condições:
 
@@ -23,5 +23,7 @@ a) No caso de visarem uma alteração fundamental no processo de produção, os 
 b) No caso de estarem localizadas nas NUTS II de Lisboa e Algarve, nos territórios previstos no mapa de auxílios com finalidade regional para 2022-2027, aprovado pela Comissão Europeia (Auxílio Estatal n.º SA. 100752 e n.º SA.106697), apenas são elegíveis se consubstanciarem um investimento inicial que crie uma nova atividade económica na região em causa, conforme n.º 3 do artigo 14.º do Regulamento (UE) n.º 651/2014, de 17 de junho, na sua redação atual.
 
 7 - No regime contratual de investimento podem ser aplicadas regras diferentes das previstas no presente diploma quando os beneficiários demonstrem a existência, no âmbito dos fundos europeus, de regime de incentivos ao investimento nas empresas mais favorável noutro país da União Europeia, sem prejuízo do cumprimento das regras de auxílios de Estado, incluindo a respetiva notificação, e das regras de elegibilidade estabelecidas nos programas.
+
+> Alterado pelo/a [Portaria n.º 181/2024/1 - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/181-2024-875899346), em vigor a partir de 2024-08-09
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31

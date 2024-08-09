@@ -2,7 +2,7 @@
 
 1 - Para além dos requisitos de elegibilidade fixados no artigo 19.º do Decreto-Lei n.º 20-A/2023, de 22 de março, as operações devem ainda satisfazer os seguintes requisitos:
 
-a) Inserir-se nos domínios prioritários das estratégias regional e nacional de investigação e inovação para uma especialização inteligente (RIS3), nos termos a definir em aviso para apresentação de candidaturas, devendo as operações de infraestruturas científicas evidenciar ainda o seu alinhamento com as prioridades resultantes do processo de governação das estratégias regionais de especialização inteligente;
+a) Inserir-se nos domínios prioritários das estratégias regional e/ou nacional de investigação e inovação para uma especialização inteligente (RIS3), nos termos a definir em aviso para apresentação de candidaturas, devendo as operações de infraestruturas científicas evidenciar ainda o seu alinhamento com as prioridades resultantes do processo de governação das estratégias regionais de especialização inteligente;
 
 b) Demonstrar, quando os apoios configurarem auxílios de Estado, o cumprimento do efeito de incentivo, conforme alínea d) do artigo 3.º;
 
@@ -23,5 +23,7 @@ c) Identificar um responsável pela operação que deve corresponder ao investig
 3 - As operações de «Provas de Conceito», para serem elegíveis, devem estar suportadas em resultados obtidos em projetos de investigação concluídos com sucesso.
 
 4 - As operações apoiam projetos de investigação aplicada e inovação, incluindo atividades de investigação industrial, atividades de desenvolvimento experimental e estudos de viabilidade e podendo, de modo auxiliar e acessório, abranger atividades de investigação a montante sempre que indispensáveis para a prossecução do projeto de modo integrado, em condições a definir em aviso para apresentação de candidaturas.
+
+> Alterado pelo/a [Portaria n.º 181/2024/1 - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/181-2024-875899346), em vigor a partir de 2024-08-09, produz efeitos a partir de 2023-04-13
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31

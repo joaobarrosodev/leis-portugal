@@ -1,6 +1,6 @@
 ###### Artigo 141.º — Taxas de financiamento
 
-1 - O apoio a conceder no âmbito das tipologias de operação «IC&DT», «Provas de conceito» e «Infraestruturas Científicas» é calculado através da aplicação às despesas elegíveis de uma taxa base até:
+1 - O apoio a conceder no âmbito das tipologias de operação "IC&DT", "Provas de conceito" e "Infraestruturas Científicas" é calculado através da aplicação às despesas elegíveis de uma taxa de até:
 
 a) 85 %, no caso das ENESII;
 
@@ -19,5 +19,7 @@ b) Em até 20 p. p. para micro e pequenas empresas.
 4 - Sem prejuízo do disposto no n.º 1, para poderem beneficiar de uma taxa base de até 85 %, as ENESII devem demonstrar que o apoio concedido não se enquadra no regime de auxílios de Estado nos termos previstos no enquadramento dos auxílios estatais à investigação, desenvolvimento e inovação (Comunicação 2022/C 414/01) relativamente ao financiamento público de atividades não económicas.
 
 5 - No caso das tipologias de operação «Proteção de propriedade intelectual e industrial» e «Internacionalização de I&D», o apoio a conceder é calculado através da aplicação às despesas elegíveis de uma taxa de até 85 %.
+
+> Alterado pelo/a [Portaria n.º 181/2024/1 - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/181-2024-875899346), em vigor a partir de 2024-08-09
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31

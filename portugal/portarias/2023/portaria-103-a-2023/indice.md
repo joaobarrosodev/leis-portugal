@@ -264,6 +264,30 @@
 
 [Artigo 98.º — Enquadramento europeu de auxílios de Estado](anexo/artigo-0098.md)
 
+##### Subsecção IV — Economia Circular
+
+> Aditado pelo/a [Portaria n.º 181/2024/1 - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/181-2024-875899346), em vigor a partir de 2024-08-09
+
+[Artigo 98.º-A — Tipologias de operação](anexo/artigo-0098-a.md)
+
+[Artigo 98.º-B — Operações de regime simplificado](anexo/artigo-0098-b.md)
+
+[Artigo 98.º-C — Modalidades de apresentação de candidaturas](anexo/artigo-0098-c.md)
+
+[Artigo 98.º-D — Natureza e elegibilidade dos beneficiários](anexo/artigo-0098-d.md)
+
+[Artigo 98.º-E — Elegibilidade específica das operações](anexo/artigo-0098-e.md)
+
+[Artigo 98.º-F — Forma de apoio](anexo/artigo-0098-f.md)
+
+[Artigo 98.º-G — Taxas de financiamento](anexo/artigo-0098-g.md)
+
+[Artigo 98.º-H — Elegibilidade das despesas](anexo/artigo-0098-h.md)
+
+[Artigo 98.º-I — Obrigações dos beneficiários](anexo/artigo-0098-i.md)
+
+[Artigo 98.º-J — Enquadramento europeu de auxílios de Estado](anexo/artigo-0098-j.md)
+
 #### Secção V — Sistema de Incentivos à Qualificação de Recursos Humanos
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31
@@ -419,6 +443,34 @@
 [Artigo 155.º — Obrigações dos beneficiários](anexo/artigo-0155.md)
 
 [Artigo 156.º — Receitas geradas](anexo/artigo-0156.md)
+
+#### Secção III — Sistema de Apoio a Infraestruturas Tecnológicas
+
+> Aditado pelo/a [Portaria n.º 181/2024/1 - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/181-2024-875899346), em vigor a partir de 2024-08-09
+
+[Artigo 157.º — Objetivos](anexo/artigo-0157.md)
+
+[Artigo 158.º — Tipologias de intervenção](anexo/artigo-0158.md)
+
+[Artigo 159.º — Tipologias de Operação](anexo/artigo-0159.md)
+
+[Artigo 160.º — Modalidade de apresentação de candidaturas](anexo/artigo-0160.md)
+
+[Artigo 161.º — Elegibilidade específica das operações](anexo/artigo-0161.md)
+
+[Artigo 162.º — Natureza e elegibilidade dos beneficiários](anexo/artigo-0162.md)
+
+[Artigo 163.º — Forma de apoio](anexo/artigo-0163.md)
+
+[Artigo 164.º — Taxas de financiamento](anexo/artigo-0164.md)
+
+[Artigo 165.º — Cumulação de apoios](anexo/artigo-0165.md)
+
+[Artigo 166.º — Elegibilidade das despesas](anexo/artigo-0166.md)
+
+[Artigo 167.º — Obrigações dos beneficiários](anexo/artigo-0167.md)
+
+[Artigo 168.º — Enquadramento europeu de auxílios de Estado](anexo/artigo-0168.md)
 
 [Anexo I — Critérios de delimitação da intervenção dos Programas no âmbito de tipologias de operação comuns](anexo-i/anexo.md)
 

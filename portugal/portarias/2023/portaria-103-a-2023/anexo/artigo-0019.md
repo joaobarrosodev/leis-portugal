@@ -14,8 +14,10 @@ b) O aumento da capacidade de um estabelecimento já existente, nos termos a def
 
 c) A diversificação da produção de um estabelecimento para produtos não produzidos ou serviços não prestados anteriormente nesse estabelecimento; ou
 
-d) A alteração fundamental do processo global de produção ou da prestação global do(s) serviços(s) de um estabelecimento existente, nos termos a definir em aviso para apresentação de candidaturas.
+d) A alteração fundamental do processo global de produção ou da prestação global do(s) serviço(s) de um estabelecimento existente, nos termos a definir em aviso para apresentação de candidaturas.
 
 3 - Para efeitos do disposto na alínea a) do número anterior, entende-se por «mesma atividade ou atividade semelhante», uma atividade que se insere na mesma classe - código numérico de quatro dígitos, da nomenclatura estatística das atividades económicas NACE Rev. 2, nos termos do Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, que estabelece a nomenclatura estatística das atividades económicas NACE Revisão 2 e que altera o Regulamento (CEE) n.º 3037/90 do Conselho, assim como certos regulamentos CE relativos a domínios estatísticos específicos.
+
+> Alterado pelo/a [Portaria n.º 181/2024/1 - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/181-2024-875899346), em vigor a partir de 2024-08-09
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31
