@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-02-26 | REGULAMENTO DE EXECUÇÃO (UE) 2019/133 e mais 2 atos |
 | 2022-09-09 | REGULAMENTO DE EXECUÇÃO (UE) 2022/1254 |
 | 2023-08-26 | leis-portugal (ato por identificar) |
+| 2024-08-09 | leis-portugal (ato por identificar) |

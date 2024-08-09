@@ -26,6 +26,12 @@ a) Os operadores de pequenos helicópteros e de grandes helicópteros obrigados 
 
 b) Os operadores de pequenos helicópteros e de grandes helicópteros que, em conformidade com a secção CAT.IDE.H.320, alínea a), do anexo IV do Regulamento (UE) n.º 965/2012, tenham de ser concebidos para amarar ou certificados para amaragem, devem assegurar que estão previstas disposições de estiva que acomodem um meio de conservação da vida para cada ocupante do helicóptero facilmente ao alcance de cada ocupante quando sentado, a menos que os ocupantes sejam sempre obrigados a usá-los enquanto se encontram a bordo do helicóptero.
 
+c) Os operadores de grandes helicópteros que, nos termos da secção SPA.HOFO.165, alínea d), do anexo V do Regulamento (UE) n.º 965/2012, sejam obrigados a dispor de um ou mais jangadas salva-vidas, devem assegurar que esta(s):
+
+(1) é(são) acionável(is) à distância, e que os meios de acionamento da(s) jangada(s) salva-vidas, se encontram facilmente ao alcance da tripulação de voo, dos ocupantes da cabina de passageiros e de quaisquer sobreviventes na água, estando o helicóptero em posição vertical flutuante ou em posição de capotagem;
+
+(2) possam ser acionadas de forma fiável com o helicóptero em qualquer posição flutuante razoavelmente previsível, incluindo a posição de capotagem, e em condições marítimas substanciadas de resistência à capotagem.
+
 a) O titular de um certificado-tipo para um pequeno helicóptero ou um grande helicóptero deve assegurar que as condições substanciadas para resistência à capotagem bem como quaisquer informações associadas relativas à certificação de amaragem ou às disposições relativas à flutuação de emergência, são incluídas no manual de voo da aeronave de asas rotativas (RFM) e fornecidas a todos os operadores.
 
 b) O titular de um certificado de tipo suplementar para um sistema de flutuação de emergência instalado num pequeno helicóptero ou num helicóptero de grande porte deve assegurar que as condições comprovadas no mar para a resistência à dimensão das capas, bem como quaisquer informações conexas relativas à certificação da amarração por imersão ou às disposições relativas à flutuação de emergência, são incluídas no RFM e fornecidas a todos os operadores.
@@ -53,3 +59,5 @@ c) A pessoa referida na alínea b) deve:
 2) Determinar que os efeitos referidos na alínea c), ponto 1), são tidos em conta no projeto do sistema de flutuação de emergência;
 
 3) Fornecer uma avaliação ao operador.
+
+a) Os operadores de pequenos helicópteros que, em conformidade com a secção CAT.IDE.H.320, alínea a), do anexo IV do Regulamento (UE) n.º 965/2012, sejam concebidos para amarar ou certificados para amaragem, devem assegurar que, em caso de se encontrar instalado e estivado durante o voo um sistema de flutuação de emergência, este deve ser automaticamente acionado ao contacto com a água.
