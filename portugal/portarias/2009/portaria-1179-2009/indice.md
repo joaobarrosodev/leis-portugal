@@ -10,6 +10,18 @@
 
 [Artigo 4.º](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — REGULAMENTO DA MEDALHA DE D. NUNO ÁLVARES PEREIRA - MÉRITO DA GUARDA NACIONAL REPUBLICANA
+
+[Artigo 1.º — Finalidade](anexo/artigo-0001.md)
+
+[Artigo 2.º — Classes](anexo/artigo-0002.md)
+
+[Artigo 3.º — Critérios de concessão](anexo/artigo-0003.md)
+
+[Artigo 4.º — Condições de concessão](anexo/artigo-0004.md)
+
 [Artigo 5.º — Condicionamentos](anexo/artigo-0005.md)
 
 [Artigo 6.º — Forma de concessão](anexo/artigo-0006.md)
