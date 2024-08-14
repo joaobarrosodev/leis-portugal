@@ -58,25 +58,23 @@ a) A base de qualificação para a emissão de um certificado de qualificação 
 
 b) A base de qualificação será aplicável às futuras qualificações recorrentes de FSTD, salvo no caso de este ser reclassificado.
 
-a) A qualificação do simulador integral de voo (FFS), do dispositivo de treino de voo (FTD) ou do dispositivo de treino de procedimentos de voo e navegação (FNPT) permanece válida na condição de:
+a) [**►M18**](http://publications.europa.eu/resource/celex/32024R2076) O certificado de qualificação de FSTD permanece válido nas seguintes condições:**◄**
 
 1. O FSTD e a organização que o opera continuarem a cumprir os requisitos aplicáveis;
 
-2. A autoridade competente continuar a ter acesso à organização, nos termos da Secção ORA.GEN.140, para verificar o cumprimento permanente dos requisitos pertinentes estabelecidos no Regulamento (CE) n.º 216/2008 e nas suas regras de execução; e
+2. A autoridade competente deve ter acesso às instalações da organização, conforme definido na secção ORA.GEN.140, com vista a determinar o cumprimento permanente dos requisitos pertinentes previstos no Regulamento (UE) 2018/1139 e nos seus atos delegados e de execução adotados com base no mesmo;
 
 3. O certificado de qualificação não ser objeto de renúncia ou de cancelamento.
 
-b) O período de 12 meses previsto na Secção ARA.FSTD.120 b) 1. pode ser prorrogado até um máximo de 36 meses, nos seguintes casos:
+b) Se a autoridade competente tiver prorrogado o período de avaliação periódica para um FSTD em conformidade com a secção ARA.FSTD.120, alínea c) do anexo VI (parte ARA), a organização deve designar uma pessoa ou grupo de pessoas com experiência adequada que devem realizar o seguinte num período de 60 dias antes e 30 dias após o início de cada período recorrente de 12 meses, em conformidade com a secção ARA.FSTD.120, alínea b), ponto 1), do anexo VI:
 
-1. Se o FSTD tiver sido objeto de uma avaliação inicial e de, pelo menos, uma avaliação periódica, no âmbito da qual tenha sido confirmada a sua conformidade com a base de qualificação;
+1) Rever a realização periódica da série completa de testes constante do guia de testes de qualificação principal (MQTG);
 
-2. Se o titular do certificado de qualificação de FSTD tiver obtido resultados satisfatórios nas avaliações regulamentares efetuadas nos últimos 36 meses;
+2) Realizar as funções pertinentes e os testes subjetivos;
 
-3. Se a autoridade competente efetuar uma auditoria formal ao sistema de controlo da conformidade da organização todos os 12 meses, conforme definido na ORA.GEN.200 a) 6.; e
+3) Enviar um relatório dos resultados à autoridade competente.
 
-4. Se uma pessoa com experiência adequada designada pela organização examinar as séries normais do guia de testes de qualificação (QTG) e realizar os testes funcionais e os testes subjetivos pertinentes todos os 12 meses, e enviar um relatório com os resultados à autoridade competente.
-
-c) Uma qualificação de BITD permanece válida na condição de a autoridade competente efetuar uma avaliação periódica da observância da base de qualificação aplicável, nos termos da Secção ARA.FSTD.120.
+c) Uma qualificação de BITD permanece válida na condição de a autoridade competente efetuar uma avaliação periódica da observância da base de qualificação aplicável, nos termos da secção ARA.FSTD.120. do anexo VI.
 
 d) Em caso de renúncia ou de cancelamento, o certificado de qualificação de FSTD deve ser devolvido à autoridade competente.
 

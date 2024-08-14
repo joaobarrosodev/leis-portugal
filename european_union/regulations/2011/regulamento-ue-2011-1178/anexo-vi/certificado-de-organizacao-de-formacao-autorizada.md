@@ -24,6 +24,6 @@ Assinatura:
 
 [Autoridade Competente]
 
-* No caso dos Estados não membros da UE, eliminar a designação «União Europeia».
+* Suprimir «União Europeia» no caso de países terceiros ou AESA.
 
-FORMULÁRIO 143 DA AESA, edição 2 – página 1/2
+Formulário 143 da AESA, edição 3 — página 1/2

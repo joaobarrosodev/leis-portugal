@@ -94,11 +94,17 @@ a) Eventuais alterações às informações contidas na declaração especificad
 
 b) Cessação de algumas ou de todas as atividades de formação abrangidas pela declaração.
 
-Uma DTO deixa de poder prestar alguma ou a totalidade da formação especificada na sua declaração com base nessa declaração sempre que ocorre uma das seguintes situações:
+a) Uma DTO deixa de poder prestar alguma ou a totalidade da formação especificada na sua declaração com base nessa declaração sempre que ocorre uma das seguintes situações:
 
-a) A DTO notificou a autoridade competente da cessação de algumas ou de todas as atividades de formação abrangidas pela declaração em conformidade com a secção DTO.GEN.116, alínea b);
+1) A DTO notificou a autoridade competente da cessação de algumas ou de todas as atividades de formação abrangidas pela declaração em conformidade com a secção DTO.GEN.116, alínea b);
 
-b) A DTO não prestou a formação durante mais de 36 meses consecutivos.
+2) A DTO não prestou a formação durante mais de 36 meses consecutivos.
+
+b) A DTO deve devolver sem demora à autoridade competente os certificados de aprovação em conformidade com a secção DTO.GEN.230, alínea c):
+
+1) Em caso de cessação das atividades de formação em conformidade com a alínea a);
+
+2) Em caso de revogação em conformidade com a secção ARA.GEN.350, alínea d-A), ponto 3), do anexo VI (parte ARA).
 
 A fim de determinar se uma DTO está a agir em conformidade com a sua declaração, deve facultar o acesso a qualquer momento a todas as instalações, aeronaves, documentos, registos, dados, procedimentos ou quaisquer outros materiais pertinentes para as suas atividades de formação abrangidas pela declaração a qualquer pessoa autorizada pela autoridade competente.
 

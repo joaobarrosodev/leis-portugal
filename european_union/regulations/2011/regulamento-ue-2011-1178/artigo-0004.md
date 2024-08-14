@@ -40,7 +40,7 @@ i) à totalidade ou a parte do território nacional do Estado-Membro que concede
 
 ii) às aeronaves registadas no Estado-Membro que concede a autorização;
 
-iii) a aviões e helicópteros, ambos enquanto aeronaves monomotor de pistões com uma massa máxima à descolagem não superior a 2 000 kg, planadores e balões;
+iii) aviões SEP e helicópteros SEP, ambos com uma massa máxima à descolagem não superior a 2 000 kg;
 
 c) No que diz respeito à formação realizada ao abrigo da autorização, o titular de uma autorização deste tipo que solicita a emissão de uma LAPL recebe créditos, que são determinados pelo Estado-Membro com base numa recomendação de uma ATO ou de uma DTO;
 
@@ -50,7 +50,7 @@ e) Os Estados-Membros acompanham a utilização das autorizações emitidas ao a
 
 8.
 
-Até [**►M12**](http://publications.europa.eu/resource/celex/32020R0359) 8 de setembro de 2021**◄**, um Estado-Membro pode autorizar um piloto a exercer privilégios limitados específicos para pilotar aviões de acordo com as regras de voo por instrumentos, antes de o piloto cumprir todos os requisitos necessários para a emissão de uma qualificação de voo por instrumentos em conformidade com o presente regulamento, sob reserva das seguintes condições:
+Até [**►M12**](http://publications.europa.eu/resource/celex/32020R0359) 8 de setembro de 2021 **◄**, um Estado-Membro pode autorizar um piloto a exercer privilégios limitados específicos para pilotar aviões de acordo com as regras de voo por instrumentos, antes de o piloto cumprir todos os requisitos necessários para a emissão de uma qualificação de voo por instrumentos em conformidade com o presente regulamento, sob reserva das seguintes condições:
 
 a) O Estado-Membro só pode emitir tais autorizações quando justificado por necessidades locais específicas que não podem ser satisfeitas pelas qualificações previstas no presente regulamento;
 
@@ -66,4 +66,4 @@ f) O Estado-Membro deve acompanhar as atividades associadas à autorização par
 
 g) O Estado-Membro deve proceder a uma análise dos aspetos de segurança inerentes à implementação da autorização e apresentar um relatório à Comissão o mais tardar até 8 de abril de 2017.
 
-9. No que se refere às licenças emitidas antes de 19 de agosto de 2018, os Estados-Membros devem cumprir os requisitos definidos no segundo parágrafo da alínea a), parte ARA.FCL.200, com a redação que lhe foi dada pelo Regulamento (UE) 2018/1065 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/794ddbea-5f88-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0003)), até 31 de dezembro de 2022, o mais tardar.
+9. No que se refere às licenças emitidas antes de 19 de agosto de 2018, os Estados-Membros devem cumprir os requisitos definidos no segundo parágrafo da alínea a), parte ARA.FCL.200, com a redação que lhe foi dada pelo Regulamento (UE) 2018/1065 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/afdf0d74-7ab3-11ef-bbbe-01aa75ed71a1.0019.02/DOC_1#E0004)), até 31 de dezembro de 2022, o mais tardar.

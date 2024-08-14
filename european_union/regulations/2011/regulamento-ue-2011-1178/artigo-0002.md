@@ -6,7 +6,9 @@ Para efeitos do presente regulamento, entende-se por:
 
 2) «JAR» – os requisitos comuns da aviação (Joint Aviation Requirements) adoptados pelas Autoridades Comuns da Aviação aplicáveis em 30 de Junho de 2009;
 
-3) «Licença de piloto de aeronaves ligeiras (Light Aircraft Pilot Licence – LAPL)» – a licença de piloto de recreio a que se refere o artigo 7.º do Regulamento (CE) n.º 216/2008;
+3-A) «Avião complexo» – um avião que satisfaz uma das seguintes características: i) com uma massa máxima certificada à descolagem superior a 5 700 kg; ii) certificado para uma configuração máxima de lugares de passageiros superior a dezanove lugares; iii) certificado para realizar operações com uma tripulação mínima de dois pilotos; iv) equipado com um motor ou motores turbojato ou com mais do que um motor turbo-hélice;
+
+3-B) «Helicóptero complexo» – um helicóptero que satisfaz uma das seguintes características: i) com uma massa máxima certificada à descolagem superior a 3 175 kg; ii) certificado para uma configuração máxima de lugares de passageiros superior a nove lugares; iii) certificado para realizar operações com uma tripulação mínima de dois pilotos;
 
 5) «Licença não conforme com os JAR» – uma licença de piloto emitida ou reconhecida por um Estado-Membro em conformidade com a legislação nacional e que não tenha sido recomendada para reconhecimento mútuo no que respeita aos JAR pertinentes;
 
@@ -15,6 +17,10 @@ Para efeitos do presente regulamento, entende-se por:
 7) «Relatório de crédito» – um relatório com base no qual a experiência ou as habilitações anteriores podem ser reconhecidas;
 
 8) «Relatório de conversão» – um relatório com base no qual uma licença pode ser convertida numa licença Parte FCL;
+
+8-C) «Avião SEP» – um avião monomotor e monopiloto para o qual não é exigida qualificação de tipo e cuja unidade de propulsão monocêntrica é operada por um comando de tração único e conduzida por um dos seguintes tipos de motor: a) Um motor de pistão; b) Um sistema motorizado elétrico que, se especificado na sequência do processo de certificação em conformidade com o Regulamento (UE) n.º 748/2012, pode ser constituído por mais do que um motor elétrico; c) Um sistema motorizado híbrido constituído por motores de pistão e elétricos, se assim especificado na sequência do processo de certificação em conformidade com o Regulamento (UE) n.º 748/2012;
+
+8-D) «Helicóptero SEP» – um helicóptero monomotor e monopiloto movido por um motor de pistão;
 
 11) «Tripulação de cabina» – os tripulantes devidamente qualificados, à exceção dos tripulantes de voo e do pessoal técnico, designados por um operador para desempenharem funções ligadas à segurança dos passageiros e do voo durante as operações;
 
@@ -30,7 +36,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 18) «Especificações de certificação (CS)» – normas técnicas adotadas pela Agência, que estabelecem os meios que podem ser utilizados por uma organização para fins de certificação;
 
-19) «Instrutor de voo (FI)» – um instrutor com privilégios para ministrar formação a bordo de uma aeronave, de acordo com o anexo I, subparte J (parte FCL) do presente regulamento, subparte FI do anexo III (Parte BFCL) do Regulamento (UE) 2018/395 ([^1^](http://publications.europa.eu/resource/cellar/794ddbea-5f88-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0001)), ou subparte FI do anexo III (Parte SFCL) do Regulamento de Execução (UE) 2018/1976 ([^2^](http://publications.europa.eu/resource/cellar/794ddbea-5f88-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0002));
+19) «Instrutor de voo (FI)» – um instrutor com privilégios para ministrar formação a bordo de uma aeronave, de acordo com o anexo I, subparte J (parte FCL) do presente regulamento, subparte FI do anexo III (Parte BFCL) do Regulamento (UE) 2018/395 ([^1^](http://publications.europa.eu/resource/cellar/afdf0d74-7ab3-11ef-bbbe-01aa75ed71a1.0019.02/DOC_1#E0001)), ou subparte FI do anexo III (Parte SFCL) do Regulamento de Execução (UE) 2018/1976 ([^2^](http://publications.europa.eu/resource/cellar/afdf0d74-7ab3-11ef-bbbe-01aa75ed71a1.0019.02/DOC_1#E0002));
 
 20) «Dispositivo de treino de simulação de voo (FSTD)» – um dispositivo de treino que seja: a) No caso das aeronaves, um simulador de voo integral (FFS), um dispositivo de treino de voo (FTD), um dispositivo de treino de procedimentos de voo e navegação (FNPT) ou um dispositivo de treino básico de instrumentos (BITD); b) No caso dos helicópteros, um simulador de voo integral (FFS), um dispositivo de treino de voo (FTD) ou um dispositivo de treino de procedimentos de voo e navegação (FNPT);
 

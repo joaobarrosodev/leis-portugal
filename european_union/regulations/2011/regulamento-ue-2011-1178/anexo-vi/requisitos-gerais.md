@@ -24,7 +24,7 @@ e) Se ela própria utilizar meios de conformidade alternativos para cumprir o di
 
 a) A autoridade competente notifica a Agência em caso de problemas importantes relacionados com a aplicação do Regulamento (UE) 2018/1139 e dos atos delegados e de execução adotados com base no regulamento, no prazo de 30 dias a contar da data em que a autoridade tomou conhecimento dos problemas.
 
-b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/794ddbea-5f88-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0021)) e nos atos delegados e de execução adotados com base no regulamento, a autoridade competente deve fornecer à Agência, o mais rapidamente possível, informações importantes do ponto de vista da segurança, decorrentes dos relatórios de ocorrências carregados na base de dados nacional.
+b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/afdf0d74-7ab3-11ef-bbbe-01aa75ed71a1.0019.02/DOC_1#E0022)) e nos atos delegados e de execução adotados com base no regulamento, a autoridade competente deve fornecer à Agência, o mais rapidamente possível, informações importantes do ponto de vista da segurança, decorrentes dos relatórios de ocorrências carregados na base de dados nacional.
 
 a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e dos atos delegados e de execução adotados com base no regulamento, a autoridade competente deve criar um sistema que assegure a recolha, a análise e a divulgação adequadas das informações relativas à segurança.
 
@@ -166,7 +166,7 @@ c)-a Sem prejuízo do disposto na alínea c), para as organizações que apenas 
 
 (4) Todas as medidas corretivas foram implementadas no prazo aceite ou prorrogado pela autoridade competente, conforme definido na secção ARA.GEN.350, d) 2.
 
-d) Para os titulares de licenças, certificados, qualificações ou atestados emitidos pela autoridade competente, o programa de supervisão deve incluir a realização de inspeções, nomeadamente de inspeções não anunciadas, conforme adequado.
+d) No caso dos titulares de licenças, certificados, qualificações ou atestados emitidos pela autoridade competente, o programa de supervisão deve incluir um volume adequado de inspeções e de inspeções sem aviso prévio.
 
 e) O programa de supervisão deve incluir os registos das datas previstas para a realização das auditorias, inspeções e reuniões e das datas em que as mesmas se realizaram.
 
@@ -265,3 +265,5 @@ b) A autoridade competente de transferência conserva os registos médicos e de 
 c) A autoridade competente recetora deve, sem demora injustificada, reemitir a licença e o certificado médico desde que tenha recebido e processado todos os documentos especificados na alínea a). À reemissão da licença e do certificado médico, a autoridade competente recetora deve solicitar imediatamente ao titular da licença que lhe entregue a licença emitida pela autoridade competente de transferência, bem como o certificado médico associado.
 
 d) A autoridade competente recetora notifica imediatamente a autoridade competente de transferência da reemissão da licença e do certificado médico ao titular da licença e de que este devolveu a sua licença e o seu certificado médico nos termos da alínea c). Até receção desta notificação, a autoridade competente de transferência continua a ser responsável pela licença e pelo certificado médico originalmente emitidos ao titular da licença.
+
+e) Quando uma autoridade competente recebe um pedido de alteração da autoridade competente apresentado pelo titular de um certificado médico, conforme especificado nos requisitos referidos na alínea a), aplica-se o procedimento especificado nas alíneas a) a d).

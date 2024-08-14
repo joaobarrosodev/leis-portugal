@@ -16,7 +16,7 @@ b) Emissão de certificados de instrutor e de examinador. A autoridade competent
 
 c) Averbamentos das licenças confirmados pelos examinadores. Antes de autorizar especificamente um examinador a revalidar ou renovar qualificações ou certificados, a autoridade competente define os procedimentos adequados.
 
-d) Averbamentos das licenças confirmados pelos instrutores. Antes de autorizar especificamente certos instrutores a revalidarem uma qualificação de classe monomotor de pistão ou TMG, a autoridade competente define os procedimentos adequados.
+d) Averbamentos das licenças confirmados pelos instrutores. Antes de autorizar especificamente certos instrutores a revalidar uma qualificação de classe de avião SEP, uma qualificação de classe TMG ou uma qualificação de tipo para um helicóptero monomotor com uma MTOM de até 3 175 kg, a autoridade competente deve desenvolver procedimentos adequados.
 
 e) Instrutores para os certificados FI(B) ou FI(S). A autoridade competente deve desenvolver procedimentos adequados para a realização dos voos de treino sob supervisão especificados:
 
@@ -84,7 +84,7 @@ b) No caso da ATPL, MPL, licença de piloto comercial (CPL) e qualificação de 
 
 2. As perguntas do exame devem ser selecionadas do Banco Central Europeu de Perguntas (ECQB) pela autoridade competente, de acordo com um método comum que permita abarcar o programa completo de cada matéria. O ECQB é uma base de dados com perguntas de escolha múltipla gerida pela Agência;
 
-3. O exame de comunicações pode ser realizado separadamente das outras matérias. Os requerentes que já tenham obtido aprovação num ou nos dois exames de comunicações – regras de voo visual (VFR) e regras de voo por instrumentos (IFR) não devem ser reexaminados nas secções correspondentes.
+3. O exame de comunicações pode ser realizado separadamente das outras matérias.
 
 c) A autoridade competente comunica aos requerentes as línguas em que podem realizar os exames.
 

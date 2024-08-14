@@ -10,7 +10,7 @@ I) país de emissão da licença;
 
 II) título da licença;
 
-III) número de série da licença, começando pelo código ONU do Estado de emissão da licença, seguido de «FCL», «BFCL» ou «SFCL», conforme aplicável, e de um código numérico, alfabético ou alfanumérico em numeração árabe e carateres latinos;
+III) número de série da licença, começando pelo código ONU do Estado de emissão da licença, seguido de «FCL»,«BFCL» ou «SFCL», conforme aplicável, e de um código numérico, alfabético ou alfanumérico em numeração árabe e carateres latinos;
 
 IV) nome do titular (em carateres latinos, mesmo que os carateres da língua nacional não tenham origem latina);
 
@@ -34,7 +34,7 @@ XI) selo ou carimbo da autoridade competente.
 
 XII) qualificações, certificados e, no caso de balões e planadores, privilégios: certificados de classe, tipo, instrutor, etc., com as respetivas validades, conforme aplicável. Os privilégios radiotelefónicos (R/T) podem constar da licença ou de um certificado separado;
 
-XIII) observações: ou seja, averbamentos especiais relativos a restrições e averbamentos de privilégios, incluindo o averbamento da proficiência linguística, as observações relativas à validação automática da licença, e as qualificações para as aeronaves do anexo II, quando usadas no transporte aéreo comercial; e
+XIII) observações: ou seja, averbamentos especiais relativos a restrições e averbamentos de privilégios, incluindo o averbamento da proficiência linguística e as observações relativas à validação automática da licença, e
 
 XIV) quaisquer outros dados exigidos pela autoridade competente (por exemplo, local de nascimento/local de origem).
 

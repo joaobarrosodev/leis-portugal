@@ -1,4 +1,4 @@
-### B. Conteúdo da prova de perícia para a emissão de uma CPL - Aviões
+#### B. Conteúdo da prova de perícia para a emissão de uma CPL - Aviões
 
 1. O avião utilizado para a prova de perícia deve satisfazer os requisitos para os aviões de formação, estar certificado para o transporte de pelo menos 4 pessoas e ser dotado de uma hélice de passo variável e de um trem de aterragem retráctil.
 
@@ -32,11 +32,11 @@ descolagem e aproximação ± 5 nós
 
 todos os outros regimes de voo ± 10 nós
 
-5. Os itens da secção 2, linha c e linha e iv), e a totalidade das secções 5 e 6 podem ser realizados num FNPT II ou num FFS.
+5. [**►M18**](http://publications.europa.eu/resource/celex/32024R2076) Os elementos da secção 2, alíneas c) e e), subalínea iv), da secção 3, alínea g), e a totalidade das secções 5 e 6 podem ser executados num FNPT II ou num FFS. O examinador pode decidir não executar o ponto 6, alínea d).**◄**
 
 | SECÇÃO 1 — OPERAÇÕES ANTES DO VOO E SAÍDA |  |
 | --- | --- |
-| a | Pré-voo, incluindo: Planeamento de voo, documentação, determinação de massa e centragem, «briefing» meteorológico, NOTAMS |
+| a | Pré-voo, incluindo: Planeamento de voo, documentação, determinação de massa e centragem,«briefing» meteorológico, NOTAMS |
 | b | Inspecção e condições de manutenção do avião |
 | c | Rolagem e descolagem |
 | d | Considerações sobre performance e compensador |
@@ -57,7 +57,11 @@ todos os outros regimes de voo ± 10 nós
 | d | Ajuste de altímetros. Coordenação com o ATC – cumprimento, procedimentos de radiotelefonia |
 | e | Monitorização da progressão do voo, registo no plano de voo, consumo de combustível, avaliação de erro de rota e correcções à rota |
 | f | Observação das condições atmosféricas, avaliação das tendências, planeamento de diversão |
-| g | Manutenção da rota, posicionamento (NDB ou VOR), identificação das ajudas à navegação (voo por instrumentos). Execução do plano de diversão para um aeródromo alternativo (voo visual) |
+| [▼M18](http://publications.europa.eu/resource/celex/32024R2076) |  |
+| g | Organização das rotas, posicionamento (NDB, VOR ou encaminhamento entre pontos de passagem), identificação das instalações (voo por instrumentos) |
+| [▼M18](http://publications.europa.eu/resource/celex/32024R2076) |  |
+| h | Execução do plano de diversão para um aeródromo alternativo (voo visual) |
+| [▼B](http://publications.europa.eu/resource/celex/32011R1178) |  |
 | SECÇÃO 4 — PROCEDIMENTOS DE APROXIMAÇÃO E DE ATERRAGEM |  |
 | a | Procedimentos de chegada, ajuste de altímetros, verificações, vigilância do espaço exterior circundante |
 | b | Coordenação com o ATC – cumprimento, procedimentos de radiotelefonia |
@@ -79,7 +83,9 @@ todos os outros regimes de voo ± 10 nós
 | a | Falha de motor simulada durante a descolagem (a uma altitude segura, excepto quando realizada num FFS) |
 | b | Aproximação assimétrica com «borrego» |
 | c | Aproximação assimétrica e aterragem com paragem total |
-| d | Paragem e rearranque do motor |
+| [▼M18](http://publications.europa.eu/resource/celex/32024R2076) |  |
+| d | Paragem e rearranque do motor (se selecionado pelo examinador) |
+| [▼B](http://publications.europa.eu/resource/celex/32011R1178) |  |
 | e | Coordenação com o ATC – cumprimento, procedimentos R/T, perícia de voo |
 | f | Qualquer item pertinente da prova de perícia para qualificação de classe ou de tipo - conforme determinado pelo FE – inclusivamente, se aplicável: i) sistemas do avião, incluindo a utilização do piloto automático ii) utilização do sistema de pressurização iii) utilização do sistema de degelo e antigelo |
 | g | Perguntas orais |

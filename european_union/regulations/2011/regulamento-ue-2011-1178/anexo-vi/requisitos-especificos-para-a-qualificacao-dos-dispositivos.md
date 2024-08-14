@@ -26,19 +26,29 @@ b) No caso dos simuladores integrais de voo (FFS), só pode ser concedida uma qu
 
 c) Esse nível de qualificação provisório é válido até ser possível atribuir um nível de qualificação final, não podendo, em caso algum, ter uma validade superior a 3 anos.
 
-a) A autoridade competente monitoriza continuamente a organização responsável pela operação do FSTD para verificar se:
+a) A autoridade competente deve monitorizar continuamente a organização que opera o FSTD, no âmbito do programa de supervisão, a fim de verificar se estão preenchidas as seguintes condições:
 
-1. A série completa de testes constante do MQTG é novamente realizada de maneira progressiva ao longo de um período de 12 meses;
+1) A série completa de testes constante do QTG é novamente realizada de maneira progressiva ao longo de um período de 12 meses;
 
-2. Os resultados das avaliações periódicas continuam a satisfazer as normas de qualificação e estão datados e registados; e
+2) Os resultados das avaliações periódicas continuam a satisfazer a base de qualificação e estão datados e registados;
 
-3. Foi implantado um sistema de controlo de configuração, de modo a assegurar a integridade permanente do *hardware* e do *software* do FSTD qualificado.
+3) Foi implantado um sistema de controlo de configuração, de modo a assegurar a integridade permanente do hardware e do software do FSTD qualificado.
 
-b) A autoridade competente efetua avaliações periódicas dos FSTD de acordo com os procedimentos detalhados constantes da Secção ARA.FSTD.100. As avaliações devem ter lugar:
+b) A autoridade competente efetua avaliações periódicas dos FSTD de acordo com os procedimentos detalhados constantes da secção ARA.FSTD.100. Essas avaliações devem ter lugar:
 
-1. Todos os anos, no caso dos simuladores integrais de voo (FFS), dos dispositivos de treino de voo (FTD) ou dos dispositivos de treino de procedimentos de voo e de navegação (FNPT); o início de cada período recorrente de 12 meses é a data da qualificação inicial. A avaliação periódica do FSTD deve ter lugar nos 60 dias que antecedem o final desse período recorrente de avaliação de 12 meses;
+1) Todos os anos, no caso de um simulador de voo completo (FFS), um dispositivo de treino de voo (FTD) ou um dispositivo de treino de procedimentos de voo e navegação (FNPT). O início de cada período recorrente de 12 meses é o final do mês da qualificação inicial, a menos que seja acordada outra data entre a autoridade competente e a organização que opera o FSTD. Cada avaliação periódica do FSTD deve ter lugar no prazo de 60 dias antes e de 30 dias após o início de cada período recorrente de 12 meses;
 
-2. De três em três anos, no caso dos BITD.
+2) De três em três anos, no caso dos BITD.
+
+c) A autoridade competente pode prorrogar o período de avaliação periódica de um FSTD especificado na secção ARA.FSTD.120, alínea b), ponto 1), até um máximo de 36 meses, desde que sejam aplicáveis todas as seguintes condições:
+
+1) Durante os 36 meses anteriores, a entidade que opera o FSTD cumpre os critérios especificados na secção ARA.GEN.305, alínea c), pontos 1) a 4);
+
+2) Se o FSTD tiver sido objeto de uma avaliação inicial e de, pelo menos, uma avaliação periódica, no âmbito da qual tenha sido confirmada a sua conformidade continuada com a base de qualificação;
+
+3) A autoridade competente realiza uma auditoria aos elementos do sistema de gestão da organização, tal como especificado na secção ORA.GEN.200, alínea a), pontos 3) a 6), do anexo VII, a cada 12 meses;
+
+4) A organização desenvolveu procedimentos para realizar as tarefas especificadas na secção ORA.FSTD.225, alínea b), do anexo VII.
 
 a) Ao receber um pedido de alterações ao certificado de qualificação de um FSTD, a autoridade competente deve respeitar os elementos aplicáveis dos requisitos para o procedimento de avaliação inicial, conforme descrito na Secção ARA.FSTD.100 a) e b).
 

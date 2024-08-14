@@ -40,14 +40,20 @@ Um requerente de uma CPL deve passar uma prova de perícia, em conformidade com 
 
 Os conhecimentos teóricos e a instrução de voo para a emissão de uma CPL(A) devem incluir treino em prevenção da perda de controlo e recuperação do controlo.
 
-Antes de exercer os privilégios de uma CPL(A), o titular de uma MPL deve ter realizado em aviões:
+a) Os requerentes de uma CPL (A) que sejam titulares de uma MPL devem ter realizado em aviões:
 
-a) 70 horas de voo:
+1) 70 horas de voo numa das seguintes qualidades:
 
-1. Como PIC; ou
+i) enquanto PIC;
 
-2. Ter concluído pelo menos 10 horas como PIC e o tempo de voo restante como PIC sob supervisão (PICUS).
+ii) ter concluído pelo menos 10 horas como PIC e o tempo de voo restante como PIC sob supervisão (PICUS).
 
-b) Os elementos do curso modular de uma CPL(A) especificados no n.º 10, alínea a), e no n.º 11 do Apêndice 3 E da presente parte; e
+2) Os elementos do curso modular CPL (A), conforme especificado no capítulo E, ponto 10), alínea a), e no ponto 11), do apêndice 3;
 
-c) A prova de perícia CPL(A), em conformidade com o preceituado em FCL.320.
+3) A prova de perícia CPL(A), em conformidade com o preceituado na secção FCL.320.
+
+b) Quando lhes for emitida uma CPL em conformidade com a alínea a), os requerentes devem ser sujeitos às seguintes condições:
+
+1) Satisfazer os requisitos da secção FCL.405.A, alínea c), para que os privilégios da sua IR (A) sejam alargados a operações monopiloto em aviões;
+
+2) Que os privilégios das suas qualificações de tipo sejam restringidos ao exercício dos privilégios apenas de um copiloto. Essa restrição deve ser suprimida quando os requerentes concluírem uma verificação da proficiência para o tipo pertinente, em conformidade com o apêndice 9, na qualidade de PIC.
