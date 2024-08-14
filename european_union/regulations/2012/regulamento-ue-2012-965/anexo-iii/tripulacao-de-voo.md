@@ -16,7 +16,7 @@ a) A composição da tripulação de voo e o número de tripulantes de voo nos p
 
 b) Sempre que requerido pelo tipo de operação, a tripulação de voo deve incluir um número adicional de tripulantes, que não poderá ser inferior ao especificado no manual de operações;
 
-c) Os tripulantes de voo devem ser titulares de uma licença e de qualificações emitidas ou reconhecidas em conformidade com o Regulamento (UE) n.º 1178/2011 da Comissão ([^18^](http://publications.europa.eu/resource/cellar/283b9344-1219-11ef-a251-01aa75ed71a1.0019.02/DOC_1#E0044)), adequadas às funções que lhes são atribuídas;
+c) Os tripulantes de voo devem ser titulares de uma licença e de qualificações emitidas ou reconhecidas em conformidade com o Regulamento (UE) n.º 1178/2011 da Comissão ([^18^](http://publications.europa.eu/resource/cellar/8cb6b663-598d-11ef-acbc-01aa75ed71a1.0019.03/DOC_1#E0044)), adequadas às funções que lhes são atribuídas;
 
 d) Os tripulantes de voo podem ser substituídos durante o voo, nas suas funções aos comandos, por outros tripulantes devidamente qualificados para o efeito;
 
@@ -170,7 +170,11 @@ i) licença de piloto comercial (CPL) válida, com uma qualificação de voo por
 
 ii) formação de conversão e controlos, incluindo a formação de qualificação de tipo, de acordo com a secção ORO.FC.220, exceto o requisito para a formação em operações de descolagem e de aterragem,
 
-iii) formação periódica e controlos, de acordo com a secção ORO.FC.230, exceto o requisito para a formação em operações de descolagem e de aterragem;
+iii) formação de refrescamento e verificações em conformidade com a secção ORO.FC.230, sob reserva das seguintes condições:
+
+A) a verificação não deve incluir manobras de descolagem;
+
+B) a verificação deve incluir manobras de aterragem pelo menos na qualidade de piloto-monitor,
 
 c) Um técnico de voo pode ser substituído em voo por um tripulante de voo devidamente qualificado em conformidade com as regras nacionais aplicáveis.
 
