@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-07-21 | Regulamento de Execução (UE) 2020/1070 da Comissão de 20 de julho de 2020 |
+| 2024-08-14 | REGULAMENTO DE EXECUÇÃO (UE) 2024/2000 |

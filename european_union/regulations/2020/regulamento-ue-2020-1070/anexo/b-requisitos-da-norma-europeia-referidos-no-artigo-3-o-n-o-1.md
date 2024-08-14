@@ -1,0 +1,5 @@
+### B. Requisitos da norma europeia referidos no artigo 3.º, n.º 1
+
+1. A implantação de pontos de acesso sem fios de área reduzida deve ser conforme com as classes de instalação E0, E2 e E10 previstas no quadro 2 do ponto 6.2.5 da norma europeia EN 62232:2022 — «Determinação da intensidade do campo de RF, densidade de potência e SAR nas imediações de estações de base com a finalidade de avaliar a exposição humana».
+
+2. Nos casos em que vários sistemas de antena (ou partes dos mesmos) pertencentes a um ou mais pontos de acesso sem fios de área reduzida abrangidos pelo presente regulamento compartilham determinada localização, os critérios para a p.i.r.e. definidos na norma referida no ponto 1 aplicam-se à soma da p.i.r.e. de todos os sistemas de antena (ou partes dos mesmos) que compartilham a localização em causa. No caso de implantação colocalizada de sistemas de antena, ou de partes dos mesmos, a comprovação da conformidade da p.i.r.e. agregada pode ser apresentada conjuntamente pelas entidades que procedem à implantação, salvo disposição em contrário da legislação nacional
