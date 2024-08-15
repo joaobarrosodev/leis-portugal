@@ -30,7 +30,7 @@ ex 4404 20 00 Estacas fendidas de não coníferas; estacas aguçadas, não serra
 
 ex 4407 99 Madeira de não coníferas [com exceção de madeiras tropicais, de carvalho (*Quercus* spp.), faia (*Fagus* spp.), bordo (ácer) (*Acer* spp.), prunóidea (*Prunus* spp.), freixo (*Fraxinus* spp.), bétula (vidoeiro) (*Betula* spp.) ou choupo (álamo) (*Populus* spp.)], serrada ou fendida longitudinalmente, cortada transversalmente ou desenrolada, mesmo aplainada, lixada ou unida pelas extremidades, de espessura superior a 6 mm
 
-4.1 Madeira de *Chionanthus virginicus* L., *Fraxinus* L., *Juglans ailantifolia* Carr., *Juglans mandshurica* Maxim., *Ulmus davidiana* Planch. e *Pterocarya rhoifolia* Siebold & Zucc., tal como referido no ponto 27 do anexo VIII.
+4.1. Madeira de *Chionanthus virginicus* L. e *Fraxinus* L., como referido no ponto 27 do anexo VIII.
 
 5. Sementes, cuja circulação é efetuada no âmbito de aplicação da Diretiva 66/402/CEE e para as quais foram indicados RNQP específicos na lista do anexo IV, em conformidade com o disposto no artigo 37.º, n.º 2, do Regulamento (EU) 2016/2031, de:
 

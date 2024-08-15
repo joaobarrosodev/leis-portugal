@@ -28,7 +28,7 @@
 
 — Material de propagação e de plantação de espécies hortícolas,
 
-— Material de propagação de fruteiras e de fruteiras destinadas à produção de fruto,
+— Material de propagação de fruteiras e fruteiras destinadas à produção de frutos,
 
 — Candidata a planta-mãe pré-base,
 
