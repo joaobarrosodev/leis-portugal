@@ -1,0 +1,5 @@
+Ao findar o mandato de Presidente da Assembleia da República, impõe-se exprimir público louvor ao chefe Orlando Pedro Coelho dos Santos, do Corpo de Segurança Pessoal da Polícia de Segurança Pública, pela forma elevada e dedicada, a competência e a abnegação comprovadas no exercício de funções na minha equipa de segurança pessoal ao longo da legislatura.
+
+Discreto, leal, aprumado, disciplinado, de afabilidade de trato e elevado sentido de responsabilidade, o chefe Orlando dos Santos demonstrou possuir uma sólida formação, elevado sentido de disciplina, obediência e lealdade, pautando a sua conduta pela permanente disponibilidade para o serviço. Sempre voluntarioso e com o intuito de bem servir a entidade, foi muito para além do mero cumprimento da missão que lhe foi confiada.
+
+Por estas razões, considero que o chefe Orlando dos Santos honrou de forma exemplar a corporação a que pertence, merecendo, pelos relevantes e distintos serviços prestados em prol da segurança do Presidente da Assembleia da República, o reconhecimento através de público louvor.
