@@ -3612,6 +3612,8 @@
 
 [Artigo 1422.º-A — Junção e divisão de fracções autónomas](anexo/artigo-1422-a.md)
 
+[Artigo 1422.º-B — Alteração do uso da fração para habitação](anexo/artigo-1422-b.md)
+
 [Artigo 1423.º — (Direitos de preferência e de divisão)](anexo/artigo-1423.md)
 
 [Artigo 1424.º — (Encargos de conservação e fruição)](anexo/artigo-1424.md)
