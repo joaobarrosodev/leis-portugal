@@ -20,10 +20,16 @@ b) Renovação de matrícula.
 
 8 - A frequência de outras modalidades de ensino obedece às respetivas disposições legais em vigor.
 
-9 - A frequência de estabelecimentos de ensino particular e cooperativo com contrato de associação, na parte do apoio financeiro outorgado pelo Estado, é a correspondente à área geográfica de implantação da oferta abrangida pelo respetivo contrato.
+9 - A frequência de estabelecimentos de ensino particular e cooperativo com contrato de associação, na parte do apoio financeiro outorgado pelo Estado, é a correspondente à área geográfica de implantação da oferta abrangida pelo respetivo contrato, sem prejuízo da possibilidade de frequência por alunos de área geográfica diferente, quando não sejam preenchidas todas as vagas das turmas financiadas.
 
-10 - Sem prejuízo do disposto nos números anteriores e nas demais disposições legais em vigor, o membro do Governo competente pode autorizar, a título excecional, a frequência do ensino básico e do ensino secundário por alunos maiores de 18 e 20 anos, respetivamente, ponderado o percurso escolar dos alunos e a inexistência de ofertas de educação e formação aplicáveis destinadas a adultos.
+10 - A frequência de estabelecimentos de ensino particular e cooperativo com contrato de associação por alunos de área geográfica diferente da abrangida pelo respetivo contrato é comunicada à DGEstE nos termos da alínea h) do n.º 1 do artigo 14.º da Portaria n.º 172-A/2015, de 5 de junho.
 
-11 - A matrícula das crianças que completem os seis anos de idade entre 16 de setembro e 31 de dezembro torna-se definitiva quando é disponibilizada vaga no 1.º ciclo num estabelecimento de educação e de ensino pretendido para a frequência pelo encarregado de educação, não sendo possível a sua anulação após o ingresso do candidato na escolaridade obrigatória.
+11 - Da aplicação da parte final do n.º 9 não pode resultar a recusa de matrícula a aluno da área geográfica de implantação da oferta abrangida pelo contrato de associação.
+
+12 - Sem prejuízo do disposto nos números anteriores e nas demais disposições legais em vigor, o membro do Governo competente pode autorizar, a título excecional, a frequência do ensino básico e do ensino secundário por alunos maiores de 18 e 20 anos, respetivamente, ponderado o percurso escolar dos alunos e a inexistência de ofertas de educação e formação aplicáveis destinadas a adultos.
+
+13 - A matrícula das crianças que completem os seis anos de idade entre 16 de setembro e 31 de dezembro torna-se definitiva quando é disponibilizada vaga no 1.º ciclo num estabelecimento de educação e de ensino pretendido para a frequência pelo encarregado de educação, não sendo possível a sua anulação após o ingresso do candidato na escolaridade obrigatória.
+
+> Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 13/2024 - Diário da República n.º 163/2024, Série II de 2024-08-23](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/13-2024-885385212), em vigor a partir de 2024-08-24.
 
 > Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 5/2020 - Diário da República n.º 78/2020, Série II de 2020-04-21](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/5-2020-132136109), em vigor a partir de 2020-04-22.

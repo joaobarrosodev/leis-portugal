@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-04-12 | Despacho Normativo n.º 6/2018 |
 | 2020-04-22 | Despacho Normativo n.º 5/2020 - 2.ª Série |
 | 2021-04-15 | Despacho Normativo n.º 10-B/2021 - 2.ª Série |
+| 2024-08-24 | Despacho Normativo n.º 13/2024 - 2.ª Série |
