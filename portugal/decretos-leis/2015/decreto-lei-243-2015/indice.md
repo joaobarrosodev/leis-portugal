@@ -178,6 +178,22 @@
 
 #### Secção III
 
+##### Subsecção I — Promoção
+
+[Artigo 72.º — Promoção](artigo-0072.md)
+
+[Artigo 73.º — Promoção por distinção](artigo-0073.md)
+
+[Artigo 74.º — Condições de promoção](artigo-0074.md)
+
+[Artigo 75.º — Parâmetros de avaliação](artigo-0075.md)
+
+[Artigo 76.º — Tramitação do procedimento concursal](artigo-0076.md)
+
+[Artigo 77.º — Despachos de promoção](artigo-0077.md)
+
+[Artigo 78.º — Graduação](artigo-0078.md)
+
 ##### Subsecção II — Carreira de oficial de polícia
 
 [Artigo 79.º — Conteúdo funcional da carreira de oficial de polícia](artigo-0079.md)
