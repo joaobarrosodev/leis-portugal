@@ -1,6 +1,6 @@
 ###### Artigo 29.º — Regulamentação
 
-1 - As matérias previstas no n.º 3 do artigo 6.º, nas alíneas a) a c) do n.º 2 e no n.º 5 do artigo 7.º, nos n.os 2 e 3 do artigo 10.º, no n.º 5 do artigo 12.º e no artigo 15.º são objeto de regulamentação por portaria dos membros do Governo responsáveis pelas áreas das finanças, da juventude e da habitação.
+1 - As matérias previstas no n.º 3 do artigo 6.º, nas alíneas a) a c) do n.º 2, no n.º 3 e no n.º 6 do artigo 7.º, no n.º 3 do artigo 10.º, no n.º 5 do artigo 12.º e no artigo 15.º são objeto de regulamentação por portaria dos membros do Governo responsáveis pelas áreas das finanças, da juventude e da habitação.
 
 2 - (Revogado.)
 
@@ -9,6 +9,8 @@
 4 - (Revogado.)
 
 5 - As matérias previstas no título iii são objeto de regulamentação por portaria dos membros do Governo responsáveis pelas áreas dos assuntos fiscais, da segurança social e da habitação.
+
+> Retificado pelo/a [Declaração de Retificação n.º 16/2023 - Diário da República n.º 146/2023, Série I de 2023-07-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/16-2023-216254974), produz efeitos a partir de 2023-05-30
 
 > Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 38/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805), em vigor a partir de 2023-05-30, produz efeitos a partir de 2023-06-01
 

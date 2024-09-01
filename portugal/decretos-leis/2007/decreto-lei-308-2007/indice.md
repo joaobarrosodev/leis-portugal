@@ -28,9 +28,9 @@
 
 [Artigo 6.º — Forma de candidatura](artigo-0006.md)
 
-[Artigo 6.º-A — Pré-candidatura](artigo-0006-a.md)
-
 [Artigo 7.º — Requisitos](artigo-0007.md)
+
+[Artigo 6.º-A — Pré-candidatura](artigo-0006-a.md)
 
 [Artigo 8.º — Não cumulação de apoios](artigo-0008.md)
 
