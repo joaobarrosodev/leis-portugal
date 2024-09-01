@@ -86,7 +86,7 @@ g) A data de emissão do estatuto do equipamento.
 
 12.0.4.1. A pedido dos Estados-Membros ou por sua própria iniciativa, a Comissão pode suspender o estatuto de «Selo UE» e de «Selo UE pendente» do equipamento de segurança sem aviso prévio quando receber informações que indiquem que o equipamento não cumpre a norma para a qual foi aprovado. Ao fazê-lo, a Comissão atualiza o estatuto na «base de dados da União relativa à segurança da cadeia de abastecimento — equipamento de segurança» em conformidade.
 
-12.0.4.2. O equipamento de segurança cujo estatuto de «Selo UE» ou «Selo UE pendente» tenha sido suspenso não pode ser implantado e os elementos já instalados devem ser operados juntamente com medidas compensatórias, conforme adequado.
+12.0.4.2. Os equipamentos de segurança cujo estatuto de «Selo UE» ou de «Selo UE pendente» tenha sido suspenso podem ser utilizados sob reserva da aplicação de medidas compensatórias adicionais, conforme adequado. Ao suspender o estatuto de «Selo UE» ou de «Selo UE pendente», a Comissão pode indicar se novos elementos do equipamento em relação aos quais o estatuto tenha sido suspenso podem ser implantados e sob reserva de aplicação adicional das mesmas medidas compensatórias.
 
 12.0.4.3. A pedido dos Estados-Membros ou por sua própria iniciativa, a Comissão pode retirar o estatuto de «Selo UE» e de «Selo UE pendente» do equipamento de segurança quando considerar que o equipamento já não cumpre a norma para a qual foi aprovado.
 
@@ -99,6 +99,8 @@ g) A data de emissão do estatuto do equipamento.
 12.0.5.2. Os Estados-Membros podem derrogar do princípio do reconhecimento mútuo aplicando o seu próprio mecanismo nacional de aprovação de equipamento. Devem notificar a Comissão desse mecanismo, bem como das suas aprovações de equipamento e das medidas adicionais tomadas para garantir que o equipamento de segurança cumpre as normas estabelecidas no presente capítulo.
 
 12.0.5.3. O equipamento de segurança aprovado a nível nacional com base nos pontos 12.0.5.1 ou 12.0.5.2 não recebe automaticamente o «Selo UE».
+
+12.0.5.4. A Comissão pode conceder o estatuto de «Selo UE» aos equipamentos de segurança referidos no ponto 12.0.5.3 sob reserva de ter recebido os elementos comprovativos apresentados pelo Estado-Membro de que esses equipamentos de segurança cumprem as normas estabelecidas no presente capítulo.
 
 12.1.1.1. Os pórticos de deteção de metais (PDM) devem ser capazes de detetar e assinalar, por meio de um alarme, a presença, no mínimo, de objetos metálicos específicos, tanto isolados como combinados.
 
@@ -197,6 +199,8 @@ d) Categoria IV — outros aeroportos.
 12.4.2.8. Todos os equipamentos SDE concebidos para rastreio da bagagem de cabina que contenha computadores portáteis e outros aparelhos elétricos de grande dimensão e LAG devem cumprir, no mínimo, a norma C3.
 
 12.4.2.9. Todos os equipamentos SDE que cumprem a norma C3 devem ser considerados equivalentes ao equipamento SDEL que cumpre a norma 2 para o rastreio de LAG.
+
+12.4.2.10. O equipamento da norma C3 concebido para rastrear a bagagem de cabina que tenha recebido o «Selo UE» ou o «Selo UE pendente» antes de 1 de agosto de 2024 só pode ser utilizado para rastrear LAG com um limite de rastreio do volume máximo de embalagens individuais de LAG não superior a 100 ml.
 
 A qualidade de imagem dos SDE deve cumprir os requisitos específicos estabelecidos na Decisão de Execução C(2015) 8005 da Comissão.
 
@@ -346,7 +350,7 @@ e) O funcionamento correto dos scâneres de segurança deve ser testado diariame
 
 f) O scâner de segurança deve ser utilizado em conformidade com o conceito de operações definido pelo fabricante.
 
-Os scâneres de segurança para rastreio de passageiros devem ser instalados e utilizados em conformidade com a Recomendação 1999/519/CE do Conselho ([^28^](http://publications.europa.eu/resource/cellar/34fc9af9-32f9-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0031)) e com a Diretiva 2013/35/UE do Parlamento Europeu e do Conselho ([^29^](http://publications.europa.eu/resource/cellar/34fc9af9-32f9-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0032)).
+Os scâneres de segurança para rastreio de passageiros devem ser instalados e utilizados em conformidade com a Recomendação 1999/519/CE do Conselho ([^28^](http://publications.europa.eu/resource/cellar/f791dcd8-6469-11ef-a8ba-01aa75ed71a1.0019.02/DOC_1#E0031)) e com a Diretiva 2013/35/UE do Parlamento Europeu e do Conselho ([^29^](http://publications.europa.eu/resource/cellar/f791dcd8-6469-11ef-a8ba-01aa75ed71a1.0019.02/DOC_1#E0032)).
 
 Os requisitos de desempenho para scâneres de segurança são estabelecidos no apêndice 12-K, que deve ser classificado «CONFIDENTIEL UE/EU CONFIDENTIAL» e tratado em conformidade com a Decisão (UE, Euratom) 2015/444.
 
@@ -450,7 +454,7 @@ A autoridade ou autoridades competentes que prestam apoio ao destacamento de equ
 
 …
 
-Para a identificação das seguintes funções ([^30^](http://publications.europa.eu/resource/cellar/34fc9af9-32f9-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0033)), a fim de assegurar que o destacamento de equipas cinotécnicas para deteção de explosivos cumpre os requisitos da UE:
+Para a identificação das seguintes funções ([^30^](http://publications.europa.eu/resource/cellar/f791dcd8-6469-11ef-a8ba-01aa75ed71a1.0019.02/DOC_1#E0033)), a fim de assegurar que o destacamento de equipas cinotécnicas para deteção de explosivos cumpre os requisitos da UE:
 
 Autoridade competente responsável pela especificação ou aprovação do conteúdo dos cursos de formação:
 
