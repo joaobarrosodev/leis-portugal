@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Designação do quartel-general da Missão](artigo-0003.md)
 
-[Artigo 4.º — Planeamento e lançamento da EUTM Moçambique](artigo-0004.md)
+[Artigo 4.º — Planeamento e lançamento da ►M1 EUMAM Moçambique◄](artigo-0004.md)
 
 [Artigo 5.º — Controlo político e direção estratégica](artigo-0005.md)
 
@@ -30,6 +30,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e1c851a7-2da5-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Decisão 2013/488/UE do Conselho, de 23 de setembro de 2013, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 274 de 15.10.2013, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/3533eb99-8b59-11ef-a67d-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Decisão 2013/488/UE do Conselho, de 23 de setembro de 2013, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 274 de 15.10.2013, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e1c851a7-2da5-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Decisão 2009/937/UE do Conselho, de 1 de dezembro de 2009, que adota o seu Regulamento Interno (JO L 325 de 11.12.2009, p. 35).
+> ([^2^](http://publications.europa.eu/resource/cellar/3533eb99-8b59-11ef-a67d-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Decisão 2009/937/UE do Conselho, de 1 de dezembro de 2009, que adota o seu Regulamento Interno (JO L 325 de 11.12.2009, p. 35).
