@@ -1,0 +1,3 @@
+#### FERRAMENTA PARA ANÁLISE
+
+9.19 Uma das principais vantagens analíticas dos quadros de entradas-saídas é o facto de permitirem medir não só os efeitos de primeira ordem, nomeadamente quando há alterações nos preços da energia ou nos custos de mão de obra, mas também os efeitos de segunda ordem e efeitos mais indiretos. Por exemplo, um aumento significativo dos preços da energia afetará não só os ramos de atividade com um consumo intensivo de energia, mas também os ramos de atividade que utilizam as produções desses produtores. Estes efeitos indiretos podem ser muito importantes, na medida em que, por vezes, são mais significativos que os efeitos diretos.

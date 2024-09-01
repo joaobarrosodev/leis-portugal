@@ -1,0 +1,3 @@
+#### INTRODUÇÃO
+
+6.01 Entende-se por outros fluxos as variações no valor de ativos e de passivos que não resultam de operações. Estes fluxos não são considerados operações porque não respeitam uma ou mais características destas últimas; por exemplo, as unidades institucionais envolvidas podem não estar a agir de comum acordo, como no caso das expropriações sem indemnização, ou as variações podem também dever-se a um acontecimento natural, como um sismo, e não a um evento puramente económico. Noutros casos, a variação de valor de um ativo expresso em moeda estrangeira pode dever-se a uma alteração da taxa de câmbio.

@@ -1,0 +1,7 @@
+#### CONTAS DE PATRIMÓNIO FINANCEIRO
+
+7.91 A conta de património financeiro mostra, do lado esquerdo, os ativos financeiros e, do lado direito, os passivos. O saldo da conta de património financeiro é o património financeiro líquido (BF.90).
+
+7.92 A conta de património financeiro de um setor ou subsetor residente pode ser consolidada ou não consolidada. A conta de património financeiro não consolidada mostra todos os ativos financeiros e passivos das unidades institucionais classificadas no setor ou subsetor, incluindo aquelas em que o ativo ou passivo correspondente é detido por esse mesmo setor ou subsetor. A conta de património financeiro consolidada elimina os ativos financeiros e passivos que têm contrapartidas no mesmo setor ou subsetor. A conta de património financeiro do resto do mundo é consolidada por definição. Em geral, os registos contabilísticos no sistema não são consolidados. Por conseguinte, a conta de património financeiro de um setor ou subsetor residente deve ser apresentada numa base não consolidada.
+
+7.93 A conta de património financeiro "de quem a quem" (conta de património por devedor/credor) é uma extensão da conta de património financeiro que mostra, além disso, uma repartição dos ativos financeiros por setor devedor e uma repartição dos passivos por setor credor. Assim, fornece informações sobre as relações devedor/credor e é consistente com a conta financeira por devedor/credor.

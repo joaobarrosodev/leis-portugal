@@ -1,0 +1,7 @@
+#### EQUIVALÊNCIA A TEMPO COMPLETO
+
+11.32 *Definição:* o emprego equivalente a tempo completo, que é igual ao número de postos de trabalho equivalentes a tempo completo, é definido como o total de horas trabalhadas dividido pela média anual de horas trabalhadas em postos de trabalho a tempo completo no território económico.
+
+11.33 Esta definição não descreve necessariamente o modo como o conceito é estimado: uma vez que a duração do posto de trabalho a tempo completo foi mudando ao longo do tempo e varia de setor para setor, são utilizados métodos que estabelecem a proporção média e o número médio de horas de postos de trabalho a tempo inferior ao completo para cada grupo de postos de trabalho. Para cada grupo de postos de trabalho deve ser previamente estimada uma semana normal a tempo completo. Um grupo de postos de trabalho pode ser definido, no seio de um ramo de atividade, de acordo com o sexo e o tipo de trabalho. As horas contratualmente acordadas constituem, no que respeita aos postos de trabalho por conta de outrem, o critério adequado para determinar esses valores. O equivalente a tempo completo é calculado separadamente em cada grupo de postos de trabalho, sendo depois adicionado.
+
+11.34 Embora o total de horas trabalhadas seja a melhor medida da utilização de mão de obra, na falta desta informação, a equivalência a tempo completo poderá ser o melhor substituto disponível: pode ser estimada mais facilmente, e permite comparações internacionais com países que apenas podem fazer estimativas de emprego equivalente a tempo completo.

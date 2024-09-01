@@ -1,0 +1,33 @@
+#### UNIDADES E CONTAS REGIONAIS
+
+13.13 Na economia nacional, distinguem-se dois tipos de unidades. Em primeiro lugar, os registos relativos à unidade institucional refletem os fluxos que afetam o rendimento, as operações de capital e financeiras, outros fluxos e contas de património. Em segundo lugar, os registos relativos à unidade de atividade económica local (UAE local) refletem os fluxos que ocorrem no processo de produção e na utilização de bens e serviços.
+
+13.14 No que diz respeito às contas regionais, em função do nível regional, podem distinguir-se dois tipos de unidades institucionais:
+
+a) Unidades unirregionais, em que o centro de interesse económico predominante se localiza numa região. Entre as unidades unirregionais contam-se as famílias, as sociedades cujas UAE locais se situam todas na mesma região, a maior parte das administrações locais e regionais, parte da segurança social e ISFLSF.
+
+b) Unidades multirregionais, em que o centro de interesse económico predominante se localiza em mais do que uma região. As sociedades e as ISFLSF são exemplos de unidades que abrangem várias regiões. É este também o caso de unidades institucionais cujas atividades abrangem todo o país, tais como a administração central e um pequeno número de sociedades que exercem monopólios ou quase monopólios.
+
+13.15 Todas as operações das unidades institucionais unirregionais são afetadas à região na qual estas têm o seu centro de interesse económico predominante. No que diz respeito às famílias, o centro de interesse económico predominante está na região onde residem e não na região onde trabalham. As outras unidades unirregionais têm o seu centro de interesse económico predominante na região onde se situam.
+
+13.16 Algumas das operações das unidades multirregionais não podem ser afetadas a regiões. É o caso da maior parte das operações de distribuição e financeiras. Consequentemente, os saldos das unidades multirregionais, como a poupança e a capacidade líquida de financiamento não são registados a nível regional, em relação às unidades multirregionais.
+
+13.17 As empresas podem empreender atividades de produção em mais de um local, pelo que, para efeitos das contas regionais, é necessário afetar as atividades a cada local. Quando as empresas são repartidas por localização, as partes resultantes designam-se por unidades locais.
+
+13.18 As unidades institucionais podem ser classificadas com base nas atividades económicas para descrever a produção da economia por ramo de atividade. Isto dá azo a ramos de atividade económica heterogéneos, porque muitas empresas têm atividades secundárias consideráveis que são distintas da sua atividade principal. Leva também a que, em determinados ramos de atividade económica, o produto principal desse ramo constitua apenas uma pequena percentagem da produção total. A fim de obter grupos de produtores cujas atividades sejam mais homogéneas em termos de produção, estrutura de custos e tecnologia de produção, as empresas são repartidas em unidades mais pequenas e homogéneas. São as chamadas unidades de atividade económica.
+
+13.19 A unidade de atividade económica local (UAE local) é a parte de uma unidade de atividade económica (UAE) que corresponde a uma unidade local. Quando uma UAE realiza atividades de produção em várias regiões, a informação sobre a UAE é repartida por forma a obter contas regionais. Para efeitos desta repartição, é essencial obter informação sobre as remunerações dos empregados ou, se tal não for possível, o emprego, e a formação bruta de capital fixo. No que diz respeito às empresas situadas num único local e cuja atividade principal represente a maior parte do valor acrescentado, a UAE local equivale à empresa.
+
+13.20 Um ramo de atividade numa região agrupa as UAE locais que exercem uma atividade económica idêntica ou similar.
+
+13.21 Quando se define uma UAE local, distinguem-se três casos:
+
+a) Uma atividade produtiva com utilização de mão de obra significativa num local fixo. Neste contexto, a utilização de mão de obra significativa é, no mínimo, o equivalente anual de um indivíduo que trabalhe regularmente meio dia;
+
+b) Uma atividade produtiva sem utilização de mão de obra significativa num local fixo não é, de modo geral, considerada como uma UAE local distinta e a produção deve ser atribuída à unidade local responsável pela gestão dessa produção. Porém, há exceções a esta regra, por exemplo, no que diz respeito a centrais eólicas, à extração de petróleo e gás, a núcleos Internet e a estações de serviço integralmente automatizadas. Essas atividades de produção podem estar localizadas numa região mas ser inteiramente geridas numa região distinta. O registo da produção resultante dessas atividades não é efetuado na região em que estas são geridas, porque a produção se realiza na outra região. A formação bruta de capital fixo deve ser registada na mesma região que a produção e o valor acrescentado correspondentes;
+
+c) No que diz respeito a uma atividade produtiva sem local fixo, aplica-se o conceito de residência (ver o ponto 2.04) a nível nacional. Por exemplo, projetos de construção de grande envergadura empreendidos por adjudicatários de outras regiões são registados como uma UAE local distinta. Entre os projetos de construção de grande envergadura contam-se pontes, barragens e centrais de eletricidade, cuja concretização demora um ano ou mais e cuja gestão fica a cargo de um escritório situado no local. No que respeita aos projetos de construção de duração inferior a um ano, a residência da empresa-mãe desse projeto é utilizada para classificar a produção por região.
+
+13.22 São registadas as operações relativas à produção entre UAE locais que pertençam à mesma unidade institucional e se situem em diferentes regiões. No entanto, não se deve registar o fornecimento de produção auxiliar entre UAE locais, salvo se puder ser observado (ver ponto 1.31). Ou seja, apenas se registam os fornecimentos de produção principais ou secundários entre UAE locais, na medida em que seja esta a prática nas contas nacionais.
+
+13.23 Se um estabelecimento que realiza exclusivamente atividades secundárias puder ser observado em termos estatísticos, na medida em que se encontrem à disposição contas distintas relativas à produção que realiza, ou caso se encontre numa localização geográfica diferente da do estabelecimento que serve, é registado como unidade distinta e classificado por atividade de acordo com a sua atividade principal, tanto nas contas nacionais como regionais. Caso não estejam disponíveis dados de base adequados, estima-se a produção da atividade auxiliar pela soma dos custos.

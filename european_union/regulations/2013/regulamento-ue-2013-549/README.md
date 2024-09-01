@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-06-26 | Regulamento (UE) n. ° 549/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013 |
+| 2024-09-01 | REGULAMENTO DELEGADO (UE) 2015/1342 e mais 1 ato |

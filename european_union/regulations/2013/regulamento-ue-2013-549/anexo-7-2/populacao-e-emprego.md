@@ -1,0 +1,9 @@
+### POPULAÇÃO E EMPREGO
+
+11.01 As comparações entre países, ou entre ramos de atividade ou setores de uma mesma economia, são mais úteis para certos fins quando os agregados das contas nacionais (por exemplo, produto interno bruto, consumo final das famílias, valor acrescentado de um ramo de atividade, remuneração dos empregados) se reportam ao número de habitantes e às variáveis relativas à utilização de mão de obra. Nestes casos, as definições de população e de utilização de mão de obra têm de ser coerentes com os conceitos utilizados nas contas nacionais, e refletir os limites da produção das contas nacionais.
+
+11.02 O objetivo deste capítulo é descrever os quadros e medições das estatísticas da população e emprego, bem como fornecer orientações sobre até que ponto esses sistemas correspondem ao sistema das contas nacionais.
+
+11.03 A utilização de mão de obra é classificada com base nas mesmas unidades estatísticas que as utilizadas na análise da produção, nomeadamente a unidade de atividade económica local e a unidade institucional.
+
+11.04 Os agregados a que os valores relativos à população e à utilização de mão de obra estão ligados são geralmente totais anuais. Nestes casos, deve usar-se os valores médios da população e da mão de obra utilizada ao longo do ano. No caso de inquéritos efetuados várias vezes ao longo do ano, utiliza-se a média dos resultados obtidos nessas diferentes datas. Quando um inquérito é efetuado num determinado período do ano, o período utilizado deve ser representativo; para estimar os dados relativos ao ano inteiro, deve utilizar-se as últimas informações disponíveis sobre as variações verificadas ao longo do ano. Por exemplo, ao estimar o emprego médio, há que ter em conta o facto de algumas pessoas não trabalharem durante todo o ano, como é o caso dos trabalhadores ocasionais e sazonais.
