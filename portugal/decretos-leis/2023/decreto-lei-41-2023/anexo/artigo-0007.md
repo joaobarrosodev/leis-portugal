@@ -93,3 +93,5 @@ g) Exercer quaisquer outras competências que lhe sejam atribuídas por lei.
 8 - O exercício de funções no Conselho não é remunerado.
 
 9 - Em cada ano civil são fixadas, por despacho dos membros do Governo responsáveis pelas áreas das finanças e das migrações, as regras para a autorização do reembolso das despesas de deslocação dos representantes no Conselho residentes fora de Lisboa.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 53/2024 - Diário da República n.º 168/2024, Série I de 2024-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2024-886311870), em vigor a partir de 2024-09-04
