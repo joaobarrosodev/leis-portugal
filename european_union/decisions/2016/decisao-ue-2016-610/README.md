@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-07-30 | DECISÃO (PESC) 2018/1941 e mais 1 ato |
 | 2022-07-28 | DECISÃO (PESC) 2022/1334 DO CONSELHO de 28 de julho de 2022 |
 | 2023-08-03 | DECISÃO (PESC) 2023/1600 DO CONSELHO de 3 de agosto de 2023 |
+| 2024-09-06 | DECISÃO (PESC) 2024/2396 |
