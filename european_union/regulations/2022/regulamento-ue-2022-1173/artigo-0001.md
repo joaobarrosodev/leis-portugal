@@ -2,7 +2,7 @@
 
 O presente regulamento estabelece as regras de aplicação do Regulamento (UE) 2021/2116 no respeitante ao sistema integrado de gestão e de controlo («sistema integrado») previsto no artigo 65.º do Regulamento (UE) 2021/2116, no que se refere:
 
-a) À forma, ao conteúdo e às modalidades de transmissão ou de disponibilização à Comissão: i) dos relatórios de avaliação da qualidade do sistema de identificação das parcelas agrícolas, do sistema de pedido geoespacial e do sistema de vigilância de superfícies, ii) das medidas corretivas a que se referem os artigos 68.º, 69.º e 70.º do Regulamento (UE) 2021/2116;
+a) À forma, ao conteúdo e às modalidades de transmissão ou de disponibilização à Comissão:
 
 i) dos relatórios de avaliação da qualidade do sistema de identificação das parcelas agrícolas, do sistema de pedido geoespacial e do sistema de vigilância de superfícies,
 

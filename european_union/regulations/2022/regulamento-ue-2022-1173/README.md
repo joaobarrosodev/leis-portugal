@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2022-07-08 | Regulamento de Execução (UE) 2022/1173 da Comissão de 31 de maio de 2022 |
+| 2024-09-08 | REGULAMENTO DE EXECUÇÃO (UE) 2024/2202 |
