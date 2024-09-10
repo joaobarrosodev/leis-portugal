@@ -30,4 +30,16 @@ h) Promover a avaliação dos resultados do PRR, articulando com a Agência, I. 
 
 7 - Para as funções de apoio aos trabalhos da CNA pode ser designado, por despacho do membro do Governo responsável pela área do planeamento e nos termos previstos na resolução do Conselho de Ministros referida no n.º 1, um técnico superior da estrutura de missão «Recuperar Portugal» com equiparação para efeitos remuneratórios a dirigente superior de 2.º grau.
 
+8 - No âmbito da coordenação do PRR são criadas as seguintes redes de articulação funcional, coordenadas pelo presidente da estrutura de missão «Recuperar Portugal», sem prejuízo das competências próprias das entidades envolvidas:
+
+a) «Rede de articulação funcional - Reformas PRR», que integra representantes das áreas governativas responsáveis pela implementação das reformas, designados por despacho do membro do Governo competente quanto à matéria, com o objetivo de monitorizar a concretização dos respetivos marcos e metas, bem como promover a definição de procedimentos, práticas harmonizadas e partilha de informação relevante, bem como identificar riscos que possam pôr em causa o cumprimento dos marcos, metas, reformas e investimentos e apresentar soluções alternativas que mitiguem potenciais riscos identificados;
+
+b) «Rede de articulação funcional - Investimentos PRR», que integra os dirigentes máximos dos beneficiários diretos e intermediários, ou seus representantes, com o objetivo de monitorizar a implementação dos investimentos, seus marcos e metas, bem como promover a definição de procedimentos, orientações técnicas, práticas harmonizadas e partilha de boas práticas e informação relevante, conducentes ao cumprimento dos objetivos do PRR.
+
+9 - Em função da matéria, as redes de articulação funcional referidas no número anterior podem integrar outras entidades ou peritos, na qualidade de observadores, a convite do seu coordenador, sendo as suas regras de funcionamento definidas por regulamento interno.
+
+10 - Aos membros das redes de articulação funcional referidas no n.º 8 e aos representantes de entidades ou peritos referidos no número anterior não é devida qualquer remuneração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2024 - Diário da República n.º 174/2024, Série I de 2024-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2024-887175450), em vigor a partir de 2024-09-10.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 61/2023 - Diário da República n.º 142/2023, Série I de 2023-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2023-216055961), em vigor a partir de 2023-07-25.

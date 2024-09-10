@@ -12,4 +12,8 @@
 
 6 - Para o acesso à informação referida no número anterior, a estrutura de missão «Recuperar Portugal» pode proceder à celebração de protocolos com as entidades gestoras dos fundos e dos mecanismos europeus.
 
+7 - A estrutura de missão «Recuperar Portugal» disponibiliza aos beneficiários intermediários no Sistema de Informação do PRR os dados transmitidos por outras entidades coordenadoras e gestoras de fundos europeus, permitindo o cruzamento e análise de dados, tendo em vista mitigar o risco de duplo financiamento nas operações que se encontrem em fase de decisão de aprovação ou de execução.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2024 - Diário da República n.º 174/2024, Série I de 2024-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2024-887175450), em vigor a partir de 2024-09-10.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 61/2023 - Diário da República n.º 142/2023, Série I de 2023-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2023-216055961), em vigor a partir de 2023-07-25.
