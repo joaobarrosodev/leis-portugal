@@ -18,7 +18,7 @@ f) À aprovação de várias medidas fiscais de incentivo e apoio ao arrendament
 
 g) Ao incentivo à transferência de apartamentos em alojamento local para o arrendamento habitacional;
 
-h) À criação de uma contribuição extraordinária sobre apartamentos e estabelecimentos de hospedagem integrados numa fração autónoma de edifício em alojamento local;
+h) [Revogada.]
 
 i) À revogação das autorizações de residência para atividade de investimento imobiliário;
 
@@ -61,3 +61,5 @@ p) À décima terceira alteração à Lei n.º 23/2007, de 4 de julho, que aprov
 q) À décima quarta alteração à Lei de Organização e Processo do Tribunal de Contas, aprovada pela Lei n.º 98/97, de 26 de agosto, alterada pelas Leis n.os 87-B/98, de 31 de dezembro, 1/2001, de 4 de janeiro, 55-B/2004, de 30 de dezembro, 48/2006, de 29 de agosto, 35/2007, de 13 de agosto, 3-B/2010, de 28 de abril, 61/2011, de 7 de dezembro, 2/2012, de 6 de janeiro, 20/2015, de 9 de março, 42/2016, de 28 de dezembro, 2/2020, de 31 de março, 27-A/2020, de 24 de julho, e 12/2022, de 27 de junho;
 
 r) À primeira alteração ao Decreto-Lei n.º 20-B/2023, de 22 de março, que cria apoios extraordinários de apoio às famílias para pagamento da renda e da prestação de contratos de crédito.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 57/2024 - Diário da República n.º 175/2024, Série I de 2024-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2024-887319191), em vigor a partir de 2024-09-11, produz efeitos a partir de 2024-12-31

@@ -7,3 +7,5 @@
 3 - A liquidação prevista no n.º 1 pode ser corrigida oficiosamente pela Autoridade Tributária e Aduaneira, nos prazos previstos na Lei Geral Tributária, aprovada em anexo ao Decreto-Lei n.º 398/98, de 17 de dezembro, caso sejam verificados erros ou omissões que determinem a exigência de um valor de contribuição superior ao liquidado pelo sujeito passivo.
 
 4 - Na falta de liquidação da contribuição nos termos do n.º 1, a mesma é efetuada oficiosamente pela Autoridade Tributária e Aduaneira, com base nos elementos de que esta disponha, ao proprietário do imóvel inscrito na matriz à data do facto tributário.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 57/2024 - Diário da República n.º 175/2024, Série I de 2024-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2024-887319191), em vigor a partir de 2024-09-11, produz efeitos a partir de 2024-12-31
