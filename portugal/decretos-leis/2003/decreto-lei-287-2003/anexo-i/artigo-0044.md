@@ -6,7 +6,9 @@
 
 2 - Nos prédios ampliados as regras estabelecidas no número anterior aplicam-se, respectivamente, de acordo com a idade de cada parte.
 
-3 - Para efeitos da liquidação, o coeficiente de vetustez dos prédios que constituam, total ou parcialmente, estabelecimentos de alojamento local na aceção do n.º 1 do artigo 2.º do Decreto-Lei n.º 128/2014, de 29 de agosto, é sempre 1.
+3 - [Revogado.]
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 57/2024 - Diário da República n.º 175/2024, Série I de 2024-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2024-887319191), em vigor a partir de 2024-09-11, produz efeitos a partir de 2024-12-31
 
 > Alterado pelo/a Artigo 31.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07
 
