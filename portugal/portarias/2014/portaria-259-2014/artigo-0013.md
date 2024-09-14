@@ -11,3 +11,5 @@ c) Sendo o caso, da informação adicional solicitada nos termos do n.º 6 do ar
 2 - Na data da entrevista o candidato deverá entregar junto da comissão de seleção e avaliação, para validação, os documentos originais referidos no n.º1.
 
 3 - A não comprovação dos requisitos nos termos da alínea a) do n.º1 constitui motivo de exclusão do candidato.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 69/2020 - Diário da República n.º 52/2020, Série I de 2020-03-13](https://diariodarepublica.pt/dr/detalhe/portaria/210-2024-887665685), em vigor a partir de 2020-03-01

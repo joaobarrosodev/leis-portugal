@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Informação relativa ao candidato](artigo-0004.md)
 
+[Artigo 4.º-A — Comprovação de requisitos](artigo-0004-a.md)
+
 [Artigo 5.º — Informação relativa aos estágios](artigo-0005.md)
 
 [Artigo 6.º — Métodos de seleção](artigo-0006.md)

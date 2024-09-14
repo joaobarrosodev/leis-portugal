@@ -12,11 +12,13 @@ b) Subsídio de refeição, no valor correspondente ao praticado para a generali
 
 4 - Aos estagiários são ainda concedidos os seguintes apoios:
 
-a) Seguro que cubra os riscos de eventualidades que possam ocorrer e por causa das atividades correspondentes ao estágio profissional, bem como nas deslocações entre a residência e o local de estágio;
+a) Seguro de saúde, quando colocados fora da UE, que cubra a totalidade do tempo de permanência em posto, deslocações entre a residência e o local de estágio e as atividades correspondentes ao estágio profissional;
 
-b) Viagem de ida e volta entre Portugal e o local onde se realiza o estágio;
+b) Viagem de ida e volta entre Portugal e o país de destino, por via aérea e/ou outro transporte público em classe económica;
 
 c) Consulta de medicina para viajantes e vacinas.
+
+d) Emissão e concessão de passaporte especial, nos casos admitidos por lei, quando necessário para assegurar a entrada e permanência no país de colocação.
 
 5 - A bolsa de estágio e o subsídio de refeição não são devidos em caso de:
 
@@ -31,5 +33,7 @@ c) Faltas justificadas por motivo de acidente, desde que a responsabilidade civi
 7 - A negociação centralizada do seguro referido na alínea a) do n.º 4 compete à Secretaria-Geral do Ministério dos Negócios Estrangeiros, nos termos a regulamentar por despacho dos membros do Governo responsáveis pelas áreas das finanças, da administração pública e dos negócios estrangeiros.
 
 8 - A Secretaria-Geral do Ministério dos Negócios Estrangeiros presta apoio aos estagiários na procura de alojamento, quando solicitado, por referência à informação prestada pelos serviços periféricos externos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 210/2024/1 - Diário da República n.º 178/2024, Série I de 2024-09-13](https://diariodarepublica.pt/dr/detalhe/portaria/210-2024-887665685), em vigor a partir de 2024-09-14
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 331-B/2016 - Diário da República n.º 244/2016, 2º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/portaria/331-b-2016-105602342), em vigor a partir de 2016-12-23

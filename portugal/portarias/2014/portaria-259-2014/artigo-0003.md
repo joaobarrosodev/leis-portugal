@@ -14,8 +14,14 @@ b) Declaração de disponibilidade para realizar estágio em qualquer dos servi�
 
 c) A seguinte indicação: «Declaro, sob compromisso de honra, que as informações prestadas são verdadeiras».
 
-5 - A prestação de informações falsas determina a exclusão do candidato de qualquer edição do PEPAC-MNE.
+5 - No ato de submissão da candidatura, o candidato indica obrigatoriamente 10 serviços periféricos externos, ordenados por ordem de preferência e de acordo com as áreas geográficas onde os mesmos se inserem.
 
-6 - O número máximo de estagiários a selecionar anualmente e o prazo durante o qual decorrem as candidaturas são definidos pela portaria prevista no artigo 6.º do Decreto-Lei n.º 18/2010, de 19 de março, alterado pelo Decreto-Lei n.º 214/2012, de 28 de setembro, e pelo Decreto-Lei n.º 134/2014, de 8 de setembro.
+6 - A prestação de informações falsas determina a exclusão do candidato de qualquer edição do PEPAC-MNE.
 
-7 - Após o preenchimento do formulário de candidatura e a sua submissão, o candidato recebe no endereço de correio eletrónico indicado nos termos da alínea d) do n.º 1 do artigo seguinte a confirmação da mesma, bem como dos dados introduzidos.
+7 - O número máximo de estagiários a selecionar anualmente, o prazo durante o qual decorrem as candidaturas e a repartição territorial por NUTS, no caso de o Programa ser objeto de financiamento europeu, são definidos pela portaria prevista no artigo 6.º do Decreto-Lei n.º 18/2010, de 19 de março, alterado pelo Decreto-Lei n.º 214/2012, de 28 de setembro, e pelo Decreto-Lei n.º 134/2014, de 8 de setembro.
+
+8 - Após o preenchimento do formulário de candidatura e a sua submissão, o candidato recebe no endereço de correio eletrónico indicado nos termos da alínea d) do n.º 1 do artigo seguinte a confirmação da mesma, bem como dos dados introduzidos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 210/2024/1 - Diário da República n.º 178/2024, Série I de 2024-09-13](https://diariodarepublica.pt/dr/detalhe/portaria/210-2024-887665685), em vigor a partir de 2024-09-14
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 69/2020 - Diário da República n.º 52/2020, Série I de 2020-03-13](https://diariodarepublica.pt/dr/detalhe/portaria/69-2020-130211648), em vigor a partir de 2020-03-01

@@ -12,7 +12,7 @@ a) Pelo Instituto Diplomático, um membro efetivo de entre trabalhadores do Mini
 
 b) Pela Secretaria-Geral do Ministério dos Negócios Estrangeiros, um membro efetivo e um membro suplente, de entre trabalhadores do Ministério dos Negócios Estrangeiros, com comprovada habilitação e experiência em funções similares no estrangeiro.
 
-5 - Os membros efetivo e suplente da comissão de seleção e avaliação indicados pelo Ministério das Finanças são designados pela Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas (INA) de entre os seus trabalhadores.
+5 - Os membros efetivo e suplente da comissão de seleção e avaliação indicados pelo Ministério das Finanças são designados pela Direção-Geral da Administração e do Emprego Público (DGAEP) de entre os seus trabalhadores.
 
 6 - Compete às comissões de seleção e avaliação:
 
@@ -27,5 +27,7 @@ d) Elaborar o modelo de formulário de avaliação do estágio;
 e) (Revogada.)
 
 7 - Sempre que o número de candidatos o justifique podem ser constituídas comissões de seleção e avaliação adicionais para cada uma das áreas de estágio.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 210/2024/1 - Diário da República n.º 178/2024, Série I de 2024-09-13](https://diariodarepublica.pt/dr/detalhe/portaria/210-2024-887665685), em vigor a partir de 2024-09-14
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 331-B/2016 - Diário da República n.º 244/2016, 2º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/portaria/331-b-2016-105602342), em vigor a partir de 2016-12-23
