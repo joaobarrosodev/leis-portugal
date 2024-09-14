@@ -14,7 +14,7 @@ e) Apresentar, aquando da instrução da candidatura, o parecer favorável de ou
 
 f) Para operações que se enquadrem nas tipologias previstas no n.º 1 do artigo 37.º, localizadas na RAM, apresentar, aquando da instrução da candidatura, os pareceres favoráveis das entidades regionais competentes, em matéria de ambiente, proteção civil e conservação da natureza e florestas, conforme o estipulado a nível nacional para essas mesmas tipologias de operação ou para tipologias semelhantes, nos termos a definir no aviso para apresentação de candidaturas;
 
-g) Para as operações enquadradas na tipologia prevista na subalínea v) da alínea c) do n.º 1 do artigo 37.º, as candidaturas devem cumprir os seguintes requisitos:
+g) Para as operações enquadradas na tipologia prevista na subalínea i) da alínea c) do n.º 1 do artigo 37.º, as candidaturas devem cumprir os seguintes requisitos:
 
 i) As intervenções devem localizar-se em terrenos não privados;
 
@@ -26,4 +26,6 @@ ii) As intervenções devem contribuir para a implementação das orientações/
 
 h) Para as operações enquadradas na tipologia prevista na alínea c) do n.º 1 do artigo 37.º, quando aplicável, as intervenções devem ser realizadas em áreas de muito alta e de média perigosidade a incêndios florestais identificadas na Avaliação Nacional de Risco, nomeadamente na lista oficial de freguesias que apresentam maior suscetibilidade e perigosidade de incêndio rural, áreas integradas no Sistema Nacional de Áreas Classificadas (SNAC), incluindo a Rede Nacional de Áreas Protegidas (RNAP) e a Rede Natura 2000, áreas florestais submetidas a regime florestal, como matas nacionais e perímetros florestais, baldios ou outras áreas sob gestão da Administração Pública;
 
-i) Para as operações enquadradas nas tipologias previstas nas subalíneas iii) e iv) da alínea c) do n.º 1 do artigo 37.º, as obrigações definidas na alínea anterior são enquadradas nos planos setoriais regionais, quando localizadas no continente, e nos instrumentos de gestão territorial da RAM, a identificar no aviso para apresentação de candidaturas.
+i) Para as operações enquadradas nas tipologias previstas nas subalíneas ii) e iii) da alínea c) do n.º 1 do artigo 37.º, as obrigações definidas na alínea anterior são enquadradas nos planos setoriais regionais, quando localizadas no continente, e nos instrumentos de gestão territorial da RAM, a identificar no aviso para apresentação de candidaturas.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 208/2024/1 - Diário da República n.º 178/2024, Série I de 2024-09-13](https://diariodarepublica.pt/dr/detalhe/portaria/208-2024-887665682), em vigor a partir de 2024-09-14
