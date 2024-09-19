@@ -8,9 +8,9 @@
 
 4 - As situações previstas no n.º 2, quando não constem do catálogo de aprovisionamento público da saúde, carecem de autorização prévia da respetiva unidade regional de gestão do acesso (URGA).
 
-5 - Excecionam-se do previsto no n.º 2:
+5 - Excetuam-se do previsto no n.º 2:
 
-a) As situações em que o GDH gerado corresponda ao valor 73, 170, 171, 176, 301, 302, 303, 304, 313, 331 ou 363, vigorando o valor previsto no n.º 4 do artigo 4.º;
+a) As situações em que o GDH gerado corresponda ao valor 73, 170, 171, 176, 301, 302, 303, 304, 310, 313, 321, 331 ou 363, vigorando o valor previsto no n.º 4 do artigo 4.º;
 
 b) As situações previstas no n.º 1.
 
@@ -31,5 +31,7 @@ b) As situações previstas no n.º 1.
 13 - Pela especial complexidade envolvida, o valor referido no n.º 4 do artigo 4.º é acrescido de 20 % quando o procedimento realizado seja algum dos constantes de Circular Normativa a publicar pela Administração Central do Sistema de Saúde, I. P., sobre esta matéria.
 
 14 - Relativamente ao número anterior, não há lugar à acumulação de acréscimos, prevalecendo o valor referido no n.º 12, quando se verifique que o procedimento realizado se refere a patologia neoplásica maligna e que está previsto na referida Circular Normativa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 212/2024/1 - Diário da República n.º 181/2024, Série I de 2024-09-18](https://diariodarepublica.pt/dr/detalhe/portaria/212-2024-888109592), em vigor a partir de 2024-09-19
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 254/2018 - Diário da República n.º 173/2018, Série I de 2018-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/254-2018-116353279), em vigor a partir de 2018-09-08, produz efeitos a partir de 2018-09-01
