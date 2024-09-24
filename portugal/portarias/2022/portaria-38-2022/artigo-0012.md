@@ -11,3 +11,5 @@
 5 - O disposto no número anterior não é aplicável no caso em que a entidade empregadora substitua temporariamente o trabalhador ausente por outro desempregado inscrito no IEFP, I. P., que se encontre nas mesmas condições, no prazo de 30 dias a contar da data em que ocorra uma das situações previstas no n.º 6 do artigo 11.º
 
 6 - Sempre que, após o primeiro ano de vigência do contrato, ocorra uma das situações previstas no n.º 6 do artigo 11.º, a entidade tem direito a receber a totalidade do apoio financeiro.
+
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 220/2024/1 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/portaria/220-2024-888585890), em vigor a partir de 2024-09-24

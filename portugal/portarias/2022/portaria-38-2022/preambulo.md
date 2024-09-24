@@ -17,3 +17,5 @@ Além do reforço dos incentivos à criação de emprego permanente, a medida re
 Foram ouvidos os parceiros sociais com assento na Comissão Permanente de Concertação Social.
 
 Assim, ao abrigo do disposto no Decreto-Lei n.º 13/2015, de 26 de janeiro, manda o Governo, pelo Secretário de Estado Adjunto, do Trabalho e da Formação Profissional, no uso da competência delegada pelo Despacho n.º 892/2020, de 14 de janeiro, publicado no Diário da República, 2.ª série, n.º 15, de 22 de janeiro de 2020, o seguinte:
+
+> Nota: [Artigo 21.º, Portaria n.º 220/2024/1 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/portaria/220-2024-888585890) As candidaturas apresentadas ao abrigo da presente portaria, agora revogada, regem-se pelo respetivo quadro legal e regulamentar até ao final dos respetivos processos.

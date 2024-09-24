@@ -52,4 +52,6 @@ b) Nos casos previstos no n.º 5, os apoios financeiros cessam na totalidade, ef
 
 11 - Não é devido qualquer apoio à entidade empregadora quando o contrato de trabalho apoiado cesse antes de decorrido um mês completo de vigência, independentemente da causa, salvo se ocorrer a substituição do trabalhador apoiado nos casos previstos nos n.os 3 e 4 e na subalínea iii) da alínea a) do n.º 5.
 
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 220/2024/1 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/portaria/220-2024-888585890), em vigor a partir de 2024-09-24
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 109/2023 - Diário da República n.º 77/2023, Série I de 2023-04-19](https://diariodarepublica.pt/dr/detalhe/portaria/109-2023-211996392), em vigor a partir de 2023-04-20

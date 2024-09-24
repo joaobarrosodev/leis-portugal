@@ -24,4 +24,6 @@ c) A cópia dos restantes contratos apoiados, no prazo de 30 dias úteis.
 
 9 - Para efeitos do disposto no n.º 1, cada oferta de emprego é sinalizada apenas para uma candidatura, mediante manifestação expressa da entidade empregadora.
 
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 220/2024/1 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/portaria/220-2024-888585890), em vigor a partir de 2024-09-24
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 109/2023 - Diário da República n.º 77/2023, Série I de 2023-04-19](https://diariodarepublica.pt/dr/detalhe/portaria/109-2023-211996392), em vigor a partir de 2023-04-20, produz efeitos a partir de 2023-03-01
