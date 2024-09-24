@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-12-14 | Resolução do Conselho de Ministros n.º 169/2021 |
 | 2022-10-19 | Resolução do Conselho de Ministros n.º 93/2022 |
 | 2023-12-23 | Resolução do Conselho de Ministros n.º 183/2023 |
+| 2024-09-24 | Resolução do Conselho de Ministros n.º 127/2024 |
