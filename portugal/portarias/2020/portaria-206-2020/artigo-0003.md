@@ -54,6 +54,8 @@ b) Qualificação em área diferente, na qual o novo estágio se enquadra.
 
 10 - Durante o desenvolvimento do estágio, os estagiários não podem exercer qualquer tipo de atividade profissional, por conta própria ou de outrem, salvo no caso de trabalho independente decorrente de regime de estágio para acesso a profissão regulada.
 
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 221/2024/1 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/portaria/221-2024-888585891), em vigor a partir de 2024-09-24
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 293/2022 - Diário da República n.º 237/2022, Série I de 2022-12-12](https://diariodarepublica.pt/dr/detalhe/portaria/293-2022-204552591), em vigor a partir de 2022-12-13, produz efeitos a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 331-A/2021 - Diário da República n.º 253/2021, 2º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/331-a-2021-176907549), em vigor a partir de 2022-01-01

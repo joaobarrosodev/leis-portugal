@@ -38,4 +38,6 @@ d) Iniciar os restantes estágios, no prazo de 90 dias úteis, considerando-se e
 
 13 - Pode ser fixado um limite para aprovação de estágios a cada entidade promotora ou entidade pertencente ao mesmo grupo empresarial, em cada período de candidatura ou ano civil, nos termos a definir no regulamento previsto no n.º 1 do artigo 23.º
 
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 221/2024/1 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/portaria/221-2024-888585891), em vigor a partir de 2024-09-24
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 293/2022 - Diário da República n.º 237/2022, Série I de 2022-12-12](https://diariodarepublica.pt/dr/detalhe/portaria/293-2022-204552591), em vigor a partir de 2022-12-13, produz efeitos a partir de 2022-01-01

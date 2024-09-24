@@ -19,3 +19,5 @@ g) Não ter pagamento de salários em atraso, com a exceção das situações pr
 h) Não ter sido condenada em processo-crime ou contraordenacional por violação de legislação de trabalho, nomeadamente sobre discriminação no trabalho e no acesso ao emprego, nos últimos três anos, salvo se da sanção aplicada no âmbito desse processo resultar prazo superior, caso em que se aplica este último.
 
 2 - A observância dos requisitos previstos nos números anteriores é exigida a partir da data da aprovação da candidatura e durante todo o período de concessão dos apoios financeiros previstos na presente portaria.
+
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 221/2024/1 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/portaria/221-2024-888585891), em vigor a partir de 2024-09-24

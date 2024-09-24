@@ -8,4 +8,6 @@ b) No âmbito de projetos submetidos a candidatura por entidades promotoras que 
 
 2 - São ainda considerados como de interesse estratégico para a economia nacional os projetos reconhecidos como Projetos de Potencial Interesse Nacional, nos termos da legislação aplicável, bem como os projetos no âmbito das operações no domínio da competitividade e internacionalização do sistema de incentivos às empresas, assim reconhecidos, a título excecional, independentemente do seu custo total elegível, nos termos da regulamentação aplicável ao cofinanciamento por fundos comunitários.
 
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 221/2024/1 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/portaria/221-2024-888585891), em vigor a partir de 2024-09-24
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 122-A/2021 - Diário da República n.º 113/2021, 1º Suplemento, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/portaria/122-a-2021-164955365), em vigor a partir de 2021-06-15

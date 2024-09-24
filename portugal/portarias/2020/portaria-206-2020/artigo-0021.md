@@ -11,3 +11,5 @@
 5 - O pagamento das quantias vencidas e não liquidadas previstas no número anterior é concretizado após a restituição ao IEFP, I. P., dos valores em dívida por parte da entidade promotora.
 
 6 - A entidade promotora fica impedida, durante dois anos a contar da notificação referida no n.º 2, de beneficiar de qualquer apoio ou comparticipação do Estado com a mesma natureza e finalidade.
+
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 221/2024/1 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/portaria/221-2024-888585891), em vigor a partir de 2024-09-24

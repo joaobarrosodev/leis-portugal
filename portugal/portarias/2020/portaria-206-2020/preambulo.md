@@ -19,3 +19,7 @@ Assim, em conformidade com os compromissos assumidos no Programa de Estabilizaç
 Foram ouvidos os parceiros sociais com assento na Comissão Permanente de Concertação Social.
 
 Assim, ao abrigo do disposto na alínea c) do n.º 2 do artigo 8.º, no artigo 11.º e no n.º 1 do artigo 14.º do Decreto-Lei n.º 13/2015, de 26 de janeiro, manda o Governo, pelo Secretário de Estado Adjunto, do Trabalho e da Formação Profissional, o seguinte:
+
+> Nota: [Artigo 34.º, Portaria n.º 221/2024/1 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/portaria/221-2024-888585891) As candidaturas apresentadas ao abrigo da presente portaria regem-se pelo seu quadro legal e regulamentar até ao final dos respetivos processos.
+
+> Nota: [Artigo 4.º, Portaria n.º 331-A/2021 - Diário da República n.º 253/2021, 2º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/331-a-2021-176907549) As alterações operadas pela presente portaria, aplicam-se às candidaturas apresentadas após a sua entrada em vigor.
