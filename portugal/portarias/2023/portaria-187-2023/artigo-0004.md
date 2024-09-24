@@ -13,3 +13,5 @@ d) A provisão de formação profissional durante o período de duração do apo
 e) A observância do previsto no respetivo instrumento de regulamentação coletiva de trabalho, nomeadamente na determinação da retribuição oferecida no contrato, quando aplicável, e sem prejuízo do disposto no n.º 1 do artigo 7.º
 
 2 - Para efeitos do disposto na alínea b) do número anterior, o contrato de trabalho pode ser celebrado antes da apresentação da candidatura, desde que em data posterior ao registo da oferta de emprego prevista na alínea a) do número anterior.
+
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 221/2024/1 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/portaria/221-2024-888585891), em vigor a partir de 2024-09-24

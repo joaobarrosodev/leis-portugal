@@ -9,3 +9,5 @@ b) Formação ajustada às competências necessárias ao desempenho das funçõe
 2 - O trabalhador tem direito a uma redução equivalente no período de trabalho quando a formação prevista na alínea b) do número anterior é realizada, total ou parcialmente, fora do período normal de trabalho.
 
 3 - Após o período de formação previsto no n.º 1, a entidade empregadora deve entregar ao IEFP, I. P., o relatório de formação elaborado pelo tutor, em conformidade com o modelo definido no aviso de abertura de candidaturas, ou a cópia do certificado de formação emitido pela entidade formadora certificada.
+
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 221/2024/1 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/portaria/221-2024-888585891), em vigor a partir de 2024-09-24

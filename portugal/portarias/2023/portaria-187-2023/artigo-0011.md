@@ -30,4 +30,6 @@ e) Em 3 vezes o valor do IAS, quando esteja em causa posto de trabalho numa empr
 
 7 - O disposto no número anterior não é aplicável no caso em que a entidade empregadora substitua temporariamente o trabalhador ausente por outro jovem desempregado elegível, nos termos do artigo 6.º, no prazo de 30 dias a contar da data em que ocorra o motivo previsto no número anterior.
 
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 221/2024/1 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/portaria/221-2024-888585891), em vigor a partir de 2024-09-24
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 390/2023 - Diário da República n.º 227/2023, Série I de 2023-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/390-2023-224661315), em vigor a partir de 2024-01-01, produz efeitos a partir de 2023-11-24

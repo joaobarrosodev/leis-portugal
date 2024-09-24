@@ -13,3 +13,5 @@ c) 20 % do valor dos apoios financeiros é pago no 25.º mês de vigência do ú
 3 - Os pagamentos previstos nos números anteriores ficam sujeitos à verificação da manutenção dos requisitos necessários à concessão do apoio financeiro, definidos no n.º 3 do artigo 3.º e na alínea c) do n.º 1 do artigo 4.º, relativamente ao período já decorrido.
 
 4 - O pagamento da última prestação do apoio financeiro, prevista na alínea c) do n.º 1, fica sujeito à entrega, por parte da entidade empregadora, do relatório de formação ou da cópia do certificado de formação previstos no n.º 3 do artigo 10.º
+
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 221/2024/1 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/portaria/221-2024-888585891), em vigor a partir de 2024-09-24

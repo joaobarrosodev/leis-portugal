@@ -35,3 +35,5 @@ b) Qualquer forma de simulação para acesso ao apoio, sem prejuízo do exercíc
 12 - Não é devido qualquer apoio quando o contrato de trabalho apoiado cesse antes de decorrido um mês completo de vigência.
 
 13 - O presente apoio apenas pode ser atribuído uma vez por cada destinatário elegível, pelo período máximo de 12 meses, independentemente do número de contratos de trabalho que venha a celebrar e que sejam apoiados pela presente da medida.
+
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 221/2024/1 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/portaria/221-2024-888585891), em vigor a partir de 2024-09-24

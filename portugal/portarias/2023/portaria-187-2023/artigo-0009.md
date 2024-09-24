@@ -15,3 +15,5 @@
 a) A cessação do contrato apoiado, informando se pretende a substituição do trabalhador, nos casos previstos no n.º 3 e na subalínea iii) da alínea a) do n.º 5 do artigo 16.º;
 
 b) A descida do nível de emprego, quando não ocorra a reposição no prazo previsto no número anterior e sem prejuízo do disposto no n.º 3.
+
+> Revogado pelo/a Artigo 33.º do/a [Portaria n.º 221/2024/1 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/portaria/221-2024-888585891), em vigor a partir de 2024-09-24
