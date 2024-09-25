@@ -38,6 +38,8 @@
 
 [Base VIII-A — Energia de tração](anexo/base-viii-a.md)
 
+[Base VIII-B — Variações da taxa do imposto sobre o rendimento das pessoas coletivas](anexo/base-viii-b.md)
+
 [Base IX — Atualização tarifária](anexo/base-ix.md)
 
 [Base IX-A — Regime tarifário facultativo](anexo/base-ix-a.md)
