@@ -1,3 +1,7 @@
+Decreto Regulamentar Regional n.º 4/2020/M
+
+Sumário: Aprova a Orgânica da Presidência do Governo Regional.
+
 Orgânica da Presidência do Governo Regional
 
 O Decreto Regulamentar Regional n.º 8-A/2019/M, de 19 de novembro, que aprova a organização e funcionamento do XIII Governo Regional, prevê, na alínea a) do artigo 1.º, a Presidência do Governo Regional na estrutura orgânica do Governo Regional.
