@@ -5,3 +5,5 @@
 2 - Os dispositivos 1.1. e 1.2. são operacionalizados nos termos de protocolos a celebrar com as entidades parceiras vocacionadas para a promoção da saúde ou por adjudicação externa de serviços prestados por entidades com ou sem fins lucrativos, nos termos do Código dos Contratos Públicos, destinada a complementar ou a cobrir áreas geográficas onde tal se mostre necessário.
 
 3 - O IPDJ, I. P., pode abrir candidaturas com vista ao desenvolvimento de projetos por Entidades Organizadoras nos dispositivos 1.1., 2.2. e 2.3., de acordo com o estipulado no Capítulo III deste regulamento.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 235/2024/1 - Diário da República n.º 187/2024, Série I de 2024-09-26](https://diariodarepublica.pt/dr/detalhe/portaria/235-2024-888960218), em vigor a partir de 2024-09-27

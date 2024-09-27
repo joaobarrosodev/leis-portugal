@@ -15,3 +15,5 @@ d) Avaliar, anualmente, a execução do Programa.
 3 - O processo de averiguações sumário a que se refere o número anterior deve estar concluído no prazo máximo de dez dias úteis posteriores à respetiva instauração.
 
 4 - O cancelamento de atividades a que se refere o presente artigo determina a impossibilidade de a entidade organizadora ser candidata a qualquer medida do Programa por um período de dois anos a contar da data de decisão.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 235/2024/1 - Diário da República n.º 187/2024, Série I de 2024-09-26](https://diariodarepublica.pt/dr/detalhe/portaria/235-2024-888960218), em vigor a partir de 2024-09-27

@@ -12,9 +12,15 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 235/2024/1 - Diário da República n.º 187/2024, Série I de 2024-09-26](https://diariodarepublica.pt/dr/detalhe/portaria/235-2024-888960218), em vigor a partir de 2024-09-27
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 235/2024/1 - Diário da República n.º 187/2024, Série I de 2024-09-26](https://diariodarepublica.pt/dr/detalhe/portaria/235-2024-888960218), em vigor a partir de 2024-09-27
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
 
@@ -25,6 +31,8 @@
 [Artigo 4.º — Áreas de intervenção](anexo/artigo-0004.md)
 
 ### Capítulo II — Operacionalização do Programa
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 235/2024/1 - Diário da República n.º 187/2024, Série I de 2024-09-26](https://diariodarepublica.pt/dr/detalhe/portaria/235-2024-888960218), em vigor a partir de 2024-09-27
 
 [Artigo 5.º — Deveres do IPDJ, I. P.](anexo/artigo-0005.md)
 
@@ -40,6 +48,8 @@
 
 ### Capítulo III — Candidaturas
 
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 235/2024/1 - Diário da República n.º 187/2024, Série I de 2024-09-26](https://diariodarepublica.pt/dr/detalhe/portaria/235-2024-888960218), em vigor a partir de 2024-09-27
+
 [Artigo 11.º — Candidaturas das Entidades Organizadoras](anexo/artigo-0011.md)
 
 [Artigo 12.º — Avaliação das candidaturas](anexo/artigo-0012.md)
@@ -53,6 +63,8 @@
 [Artigo 16.º — Sanções](anexo/artigo-0016.md)
 
 ### Capítulo IV — Disposições finais
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 235/2024/1 - Diário da República n.º 187/2024, Série I de 2024-09-26](https://diariodarepublica.pt/dr/detalhe/portaria/235-2024-888960218), em vigor a partir de 2024-09-27
 
 [Artigo 17.º — Financiamento do Programa](anexo/artigo-0017.md)
 
