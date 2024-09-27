@@ -12,7 +12,7 @@
 
 [Artigo 2.º — Nomeação de patrono e de defensor](artigo-0002.md)
 
-[Artigo 3.º — Nomeação para diligências urgentes](artigo-0003.md)
+[Artigo 3.º — Nomeação para diligências com assistência obrigatória](artigo-0003.md)
 
 [Artigo 4.º — Escalas de prevenção](artigo-0004.md)
 
