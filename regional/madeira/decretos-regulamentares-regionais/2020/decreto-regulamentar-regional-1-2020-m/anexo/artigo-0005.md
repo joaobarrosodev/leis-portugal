@@ -16,4 +16,6 @@ c) Direção Regional para as Políticas Públicas Integradas e Longevidade.
 
 5 - O serviço referido na alínea c) do n.º 1 é um serviço executivo, que garante a prossecução das políticas referidas na alínea f) do n.º 2 do artigo 2.º do presente diploma.
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto Regulamentar Regional n.º 20/2024/M - Diário da República n.º 188/2024, Série I de 2024-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-889128431), em vigor a partir de 2024-09-28
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2023/M - Diário da República n.º 31/2023, Série I de 2023-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2023-207332030), em vigor a partir de 2023-02-14

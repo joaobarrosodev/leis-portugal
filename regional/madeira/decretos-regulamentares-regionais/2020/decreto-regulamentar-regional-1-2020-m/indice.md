@@ -14,6 +14,8 @@
 
 ### Capítulo I — Natureza, missão, atribuições e competências
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto Regulamentar Regional n.º 20/2024/M - Diário da República n.º 188/2024, Série I de 2024-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-889128431), em vigor a partir de 2024-09-28
+
 [Artigo 1.º — Natureza](anexo/artigo-0001.md)
 
 [Artigo 2.º — Missão e atribuições](anexo/artigo-0002.md)
@@ -21,6 +23,8 @@
 [Artigo 3.º — Competências](anexo/artigo-0003.md)
 
 ### Capítulo II — Estrutura orgânica
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto Regulamentar Regional n.º 20/2024/M - Diário da República n.º 188/2024, Série I de 2024-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-889128431), em vigor a partir de 2024-09-28
 
 [Artigo 4.º — Estrutura geral](anexo/artigo-0004.md)
 
@@ -32,9 +36,15 @@
 
 ### Capítulo III — Dos serviços
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto Regulamentar Regional n.º 20/2024/M - Diário da República n.º 188/2024, Série I de 2024-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-889128431), em vigor a partir de 2024-09-28
+
 #### Secção I — Serviços da administração direta
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto Regulamentar Regional n.º 20/2024/M - Diário da República n.º 188/2024, Série I de 2024-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-889128431), em vigor a partir de 2024-09-28
+
 ##### Subsecção I — Gabinete do Secretário Regional e serviços dependentes
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto Regulamentar Regional n.º 20/2024/M - Diário da República n.º 188/2024, Série I de 2024-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-889128431), em vigor a partir de 2024-09-28
 
 [Artigo 8.º — Gabinete do Secretário Regional](anexo/artigo-0008.md)
 
@@ -48,6 +58,8 @@
 
 ##### Subsecção III — Missão do órgão consultivo
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto Regulamentar Regional n.º 20/2024/M - Diário da República n.º 188/2024, Série I de 2024-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-889128431), em vigor a partir de 2024-09-28
+
 [Artigo 11.º — Conselho Regional de Saúde e Proteção Civil](anexo/artigo-0011.md)
 
 [Secção II — Missão do Serviço de Administração Indireta](anexo/seccao-ii.md)
@@ -58,11 +70,15 @@
 
 ### Capítulo IV — Pessoal
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto Regulamentar Regional n.º 20/2024/M - Diário da República n.º 188/2024, Série I de 2024-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-889128431), em vigor a partir de 2024-09-28
+
 [Artigo 14.º — Regime de pessoal](anexo/artigo-0014.md)
 
 [Artigo 15.º — Carreiras subsistentes](anexo/artigo-0015.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto Regulamentar Regional n.º 20/2024/M - Diário da República n.º 188/2024, Série I de 2024-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-889128431), em vigor a partir de 2024-09-28
 
 [Artigo 16.º — Dotação de cargos de direção](anexo/artigo-0016.md)
 

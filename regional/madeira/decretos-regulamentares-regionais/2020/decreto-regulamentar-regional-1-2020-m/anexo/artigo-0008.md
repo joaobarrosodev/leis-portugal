@@ -21,3 +21,5 @@ f) Exercer as demais funções que lhe forem cometidas e ou delegadas pelo Secre
 4 - O Gabinete é dirigido pelo chefe do Gabinete que representa o Secretário Regional, exceto nos atos de caráter pessoal e exerce ainda as competências que lhe forem delegadas por despacho.
 
 5 - Nas suas ausências e impedimentos o chefe do Gabinete é substituído pelo adjunto para o efeito designado pelo Secretário Regional.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto Regulamentar Regional n.º 20/2024/M - Diário da República n.º 188/2024, Série I de 2024-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-889128431), em vigor a partir de 2024-09-28
