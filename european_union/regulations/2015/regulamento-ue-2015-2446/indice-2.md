@@ -3,12 +3,12 @@
 | *TÍTULO I* |  |
 | --- | --- |
 | **DISPOSIÇÕES GERAIS** |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32024R0249) |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32024R0249) |  |
 | ANEXO A | Requisitos comuns em matéria de dados para os pedidos e as decisões referidos no artigo 2.º, n.º 1 |
 | ANEXO B | Requisitos comuns em matéria de dados para declarações, notificações e prova do estatuto aduaneiro de mercadorias ue referidos no artigo 2.º, n.º 2 |
 | [▼B](http://publications.europa.eu/resource/celex/32015R2446) |  |
 | ANEXO B-01 | Declarações normais em suporte papel — notas e formulários a utilizar |
-| [▼M12](http://publications.europa.eu/resource/celex/32024R0249) |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32024R0249) |  |
 | ANEXO B-02 | Documento de acompanhamento de trânsito a que se refere o artigo 185.º |
 | ANEXO B-03 | Lista de artigos a que se refere o artigo 185.º |
 | [▼M9](http://publications.europa.eu/resource/celex/32021R0234) |  |
@@ -46,6 +46,10 @@
 | *TÍTULO V* |  |
 | **REGRAS GERAIS SOBRE O ESTATUTO ADUANEIRO, A SUJEIÇÃO DAS MERCADORIAS A UM REGIME ADUANEIRO, A CONFERÊNCIA, A AUTORIZAÇÃO DE SAÍDA E A CESSÃO DAS MERCADORIAS** |  |
 | ANEXO 52-01 | Formulário 302 da UE |
+| [▼M12](http://publications.europa.eu/resource/celex/32023R1128) |  |
+| ANEXO 52-02 | Informações a fornecer pelo transportador em conformidade com o artigo 141.º, n.º 1, alínea d), subalínea vi) |
+| ANEXO 52-03 | Elementos de dados fornecer pelo transportador em conformidade com o artigo 141.º, n.º 1, alínea d), subalíneas vii) e viii), primeiro parágrafo |
+| [▼B](http://publications.europa.eu/resource/celex/32015R2446) |  |
 | *TÍTULO VI* |  |
 | **INTRODUÇÃO EM LIVRE PRÁTICA E FRANQUIA DE DIREITOS DE IMPORTAÇÃO** |  |
 | ANEXO 61-01 | Certificados de pesagem de bananas — Requisitos em matéria de dados |

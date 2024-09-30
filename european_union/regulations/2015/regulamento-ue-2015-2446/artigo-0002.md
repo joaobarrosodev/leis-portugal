@@ -6,7 +6,7 @@ Requisitos comuns em matéria de dados
 
 1. O intercâmbio e o armazenamento de informações exigidos para os pedidos e decisões ficam sujeitos aos requisitos comuns em matéria de dados estabelecidos no anexo A.
 
-2. O intercâmbio e o armazenamento de informações exigidos para as declarações, notificações e prova do estatuto aduaneiro ficam sujeitos aos requisitos comuns em matéria de dados estabelecidos no anexo B, a partir das datas de implementação ou de atualização dos sistemas eletrónicos enumerados no anexo C, tal como estabelecido no anexo da Decisão de Execução (UE) 2019/2151 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/4e0b86d1-e634-11ee-8b2b-01aa75ed71a1.0019.02/DOC_2#E0004)).
+2. O intercâmbio e o armazenamento de informações exigidos para as declarações, notificações e prova do estatuto aduaneiro ficam sujeitos aos requisitos comuns em matéria de dados estabelecidos no anexo B, a partir das datas de implementação ou de atualização dos sistemas eletrónicos enumerados no anexo C, tal como estabelecido no anexo da Decisão de Execução (UE) 2019/2151 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/9ecbab01-8b40-11ef-a67d-01aa75ed71a1.0020.02/DOC_1#E0006)).
 
 4.
 
@@ -32,7 +32,7 @@ Sempre que os requisitos em matéria de dados aplicáveis ao intercâmbio e arma
 
 8.
 
-[**►M12**](http://publications.europa.eu/resource/celex/32024R0249) Até às datas da implementação do Sistema Automatizado de Exportação (AES) no âmbito do CAU ou da atualização dos sistemas nacionais de importação estabelecidas no anexo da Decisão de Execução (UE) 2019/2151, sempre que um pedido de autorização se basear numa declaração aduaneira em conformidade com o artigo 163.º, n.º 1, do presente regulamento, a declaração aduaneira deve incluir igualmente os seguintes dados:**◄**
+[**►M13**](http://publications.europa.eu/resource/celex/32024R0249) Até às datas da implementação do Sistema Automatizado de Exportação (AES) no âmbito do CAU ou da atualização dos sistemas nacionais de importação estabelecidas no anexo da Decisão de Execução (UE) 2019/2151, sempre que um pedido de autorização se basear numa declaração aduaneira em conformidade com o artigo 163.º, n.º 1, do presente regulamento, a declaração aduaneira deve incluir igualmente os seguintes dados:**◄**
 
 a) requisitos em matéria de [**►C3**](http://publications.europa.eu/resource/celex/32016R0341R%2802%29) dados comuns a todos os regimes:**◄**
 

@@ -16,4 +16,6 @@ i) Mercadorias transportadas ou utilizadas ao abrigo de um formulário 302 da OT
 
 ii) Resíduos provenientes de navios;
 
+iii) mercadorias referidas no artigo 138.º, alíneas k), l) e m), do presente regulamento;
+
 d) Mercadorias sujeitas a qualquer outra formalidade específica prevista na legislação da União que as autoridades aduaneiras sejam obrigadas a aplicar, com exceção das mercadorias transportadas ou utilizadas ao abrigo de um formulário 302 da OTAN ou de um formulário 302 da UE.
