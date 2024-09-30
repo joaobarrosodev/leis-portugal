@@ -14,7 +14,7 @@ d) Sejam observadas as condições de funcionamento das farmácias.
 
 3 - As distâncias a que se referem as alíneas a) e b) do número anterior são contadas, em linha reta, a partir dos limites exteriores das farmácias, devendo a medição aferir-se entre os dois pontos mais próximos das farmácias, considerados os seus limites exteriores, e não das respetivas entradas.
 
-4 - O disposto na alínea a) do n.º 2 não é aplicável quando a farmácia, nos últimos três anos imediatamente anteriores à data de submissão do pedido de transferência, se encontre ao abrigo do regime excecional de funcionamento, previsto no artigo 57.º-A.
+4 - O disposto na alínea a) do n.º 2 não é aplicável quando a farmácia, nos últimos três anos imediatamente anteriores à data de submissão do pedido de transferência, se encontre ao abrigo do regime excecional de funcionamento, previsto no artigo 57.º-A, ou quando a localização de destino se insira num raio de 750 metros da localização atual da farmácia.
 
 5 - O parecer, a que se refere a alínea c) do n.º 2, requerido pela proprietária da farmácia, tem em consideração os seguintes pressupostos:
 
@@ -29,6 +29,8 @@ b) A melhoria ou aumento dos serviços farmacêuticos de promoção de saúde e 
 8 - O pedido de autorização de transferência de localização da farmácia é instruído com os documentos comprovativos do disposto no n.º 2 e de acordo com o procedimento e documentação previstos na portaria a que se refere o artigo 57.º
 
 9 - São indeferidos todos os pedidos de autorização de transferência de localização da farmácia que não cumpram o disposto nos números anteriores, sendo, desde logo, liminarmente indeferidos os pedidos que não sejam instruídos com toda a documentação exigida na portaria referida no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 58/2024 - Diário da República n.º 186/2024, Série I de 2024-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2024-888861493), em vigor a partir de 2024-09-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 128/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2023-835674293), em vigor a partir de 2023-12-27, produz efeitos a partir de 2024-01-02
 
