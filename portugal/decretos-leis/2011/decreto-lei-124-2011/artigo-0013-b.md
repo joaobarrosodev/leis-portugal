@@ -50,12 +50,14 @@ v) Promover uma cultura organizacional de liderança e inovação em todo o SNS,
 
 w) Reforçar a identidade do SNS como um todo, designadamente definindo e desenvolvendo uma imagem e cultura comuns;
 
-x) Assegurar a representação do SNS;
+x) (Revogada.)
 
 y) Exercer as demais competências que lhe sejam atribuídas por lei, bem como praticar os atos que lhe sejam delegados.
 
 3 - A DE-SNS I. P., é dirigida por um diretor executivo, coadjuvado por um conselho de gestão, ao qual preside, constituído por até cinco outros membros.
 
 > Nota: [Artigo 17.º, Decreto-Lei n.º 61/2022 - Diário da República n.º 185/2022, Série I de 2022-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2022-201414019) o aditamento do presente artigo, produz efeitos com a entrada em vigor da Lei do Orçamento do Estado para 2023.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 54/2024 - Diário da República n.º 173/2024, Série I de 2024-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776), em vigor a partir de 2024-10-01
 
 > Aditado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 61/2022 - Diário da República n.º 185/2022, Série I de 2022-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2022-201414019), em vigor a partir de 2022-10-01

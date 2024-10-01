@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Direcção-Geral da Saúde
 
-1 - A Direção-Geral de Saúde, abreviadamente designada por DGS, tem por missão regulamentar, orientar e coordenar as atividades de promoção da saúde e prevenção da doença, definir as condições técnicas para a adequada prestação de cuidados de saúde, planear e programar a política nacional para a qualidade no sistema de saúde, bem como assegurar a elaboração e execução do Plano Nacional de Saúde (PNS).
+1 - A Direção-Geral da Saúde, abreviadamente designada por DGS, tem por missão regulamentar, orientar e coordenar as atividades de promoção da saúde e prevenção da doença, desenvolver atividades no âmbito da saúde pública, definir as condições técnicas para a adequada prestação de cuidados de saúde, planear e programar a política nacional para a qualidade no sistema de saúde, bem como assegurar a elaboração e execução do Plano Nacional de Saúde (PNS).
 
 2 - A DGS prossegue, designadamente, as seguintes atribuições:
 
@@ -12,7 +12,7 @@ c) Promover o desenvolvimento, implementação, coordenação e avaliação de i
 
 d) Regulamentar e controlar a qualidade e a segurança das actividades relativas à dádiva, colheita, análise, processamento, preservação, armazenamento e distribuição de sangue humano, de componentes sanguíneos de órgãos, tecidos e células de origem humana, sem prejuízo da articulação com a Inspecção-Geral das Actividades em Saúde, em matéria de fiscalização e inspecção;
 
-e) Coordenar e assegurar a vigilância epidemiológica a nível nacional e a respectiva contribuição no quadro internacional;
+e) Coordenar e assegurar a vigilância epidemiológica de determinantes da saúde e de doenças transmissíveis e não transmissíveis, bem como os sistemas de alerta e resposta apropriada a emergências de saúde pública, a nível nacional e regional e a respetiva contribuição no quadro internacional;
 
 f) Coordenar a gestão das crises alimentares em situação de risco grave para a saúde humana que não possa ser assegurada através da actuação isolada das autoridades competentes para o controlo oficial na área alimentar;
 
@@ -22,11 +22,15 @@ h) (Revogada.)
 
 i) Acompanhar a execução das políticas e programas do MS, bem como elaborar, difundir e apoiar a criação de instrumentos de planeamento, acompanhamento e avaliação, sem prejuízo das competências da Administração Central do Sistema de Saúde, I. P., em matéria de planeamento económico-financeiro e de recursos humanos;
 
-j) Assegurar a coordenação nacional da definição e desenvolvimento de programas de saúde, com base num sistema integrado de informação, articulando com os demais serviços e organismos do sistema de saúde, designadamente com o Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., em matéria de investigação científica e laboratorial.
+j) Assegurar a elaboração e a execução do Plano Nacional de Saúde, coordenando, a nível nacional e regional, a definição e o desenvolvimento de programas de saúde, com base num sistema integrado de informação, articulando com os demais serviços e organismos do sistema de saúde, designadamente com o Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., em matéria de investigação científica e laboratorial;
+
+k) Desenvolver e fomentar atividades nacionais e regionais no âmbito da saúde pública, incluindo no que respeita à sanidade internacional, de modo a garantir a proteção e a promoção da saúde das populações.
 
 3 - A DGS é dirigida por um director-geral, coadjuvado por dois subdirectores-gerais, cargos de direcção superior de 1.º e 2.º graus, respectivamente.
 
 > Nota: [Artigo 17.º, Decreto-Lei n.º 61/2022 - Diário da República n.º 185/2022, Série I de 2022-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2022-201414019) a alteração ao presente artigo, produz efeitos com a entrada em vigor da Lei do Orçamento do Estado para 2023.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 54/2024 - Diário da República n.º 173/2024, Série I de 2024-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776), em vigor a partir de 2024-10-01
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 61/2022 - Diário da República n.º 185/2022, Série I de 2022-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2022-201414019), em vigor a partir de 2022-10-01
 
