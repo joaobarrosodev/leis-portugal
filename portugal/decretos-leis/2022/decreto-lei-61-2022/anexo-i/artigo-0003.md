@@ -50,8 +50,10 @@ v) Promover uma cultura organizacional de liderança e inovação em todo o SNS,
 
 w) Reforçar a identidade do SNS como um todo, designadamente definindo e desenvolvendo uma imagem e cultura comuns;
 
-x) Assegurar a representação do SNS;
+x) (Revogado.)
 
 y) Exercer as demais competências que lhe sejam atribuídas por lei, bem como praticar os atos que lhe sejam delegados.
 
 3 - No âmbito das suas atribuições, a DE-SNS, I. P., pode emitir regulamentos, orientações, diretrizes e instruções genéricas e específicas que vinculam os estabelecimentos e serviços do SNS previstos no n.º 1 do artigo 3.º do Estatuto do SNS, devendo estes prestar à DE-SNS, I. P., toda a colaboração e informação necessárias à prossecução das suas atribuições, nomeadamente as relativas à coordenação, monitorização e controlo das atividades do SNS.
+
+> Alterado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 54/2024 - Diário da República n.º 173/2024, Série I de 2024-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776), em vigor a partir de 2024-10-01
