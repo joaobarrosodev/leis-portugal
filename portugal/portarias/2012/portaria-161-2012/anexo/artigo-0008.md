@@ -23,3 +23,5 @@ i) Assegurar as funções inerentes à existência de um Observatório Regional 
 j) Produzir indicadores que permitam avaliar a qualidade dos serviços prestados ao utente final pelos serviços de saúde, designadamente o grau de satisfação e a participação dos cidadãos;
 
 k) Promover ações de formação, em articulação com o DRH, destinadas a responsáveis e profissionais dos gabinetes do utente e do cidadão dos serviços das unidades de saúde do SNS da área de influência da ARLVT, I. P.
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 54/2024 - Diário da República n.º 173/2024, Série I de 2024-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776), em vigor a partir de 2024-10-01
