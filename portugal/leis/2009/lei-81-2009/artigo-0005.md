@@ -20,14 +20,16 @@ d) Mecanismos e procedimentos, existentes ou propostos, para prevenção das doe
 
 a) Director-geral da Saúde, que preside;
 
-b) Director do Instituto Nacional de Saúde Dr. Ricardo Jorge, I. P.;
+b) Presidente do conselho diretivo do INSA, I. P.;
 
 c) Autoridades de saúde das Regiões Autónomas;
 
-d) Directores dos departamentos de saúde pública das administrações regionais de saúde;
+d) Autoridades de saúde regionais;
 
-e) Director-geral de Veterinária;
+e) Diretor-geral de Alimentação e Veterinária;
 
-f) Director do Laboratório Nacional de Investigação Veterinária.
+f) Presidente do conselho diretivo do Laboratório Nacional de Investigação Veterinária.
 
 6 - O presidente da CCVE, por sua iniciativa ou sob proposta de qualquer membro, pode convidar outras entidades para participarem nas reuniões da Comissão e nomear um grupo técnico de vigilância epidemiológica para o coadjuvar nesse âmbito.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 54/2024 - Diário da República n.º 173/2024, Série I de 2024-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776), em vigor a partir de 2024-10-01

@@ -16,16 +16,20 @@ b) Elaborar relatório de análise a submeter ao CNSP, em casos de calamidade p�
 
 a) Membro do Governo responsável pela área da saúde, que preside, com faculdade de delegar no director-geral da Saúde;
 
-b) Presidentes dos conselhos directivos das administrações regionais de saúde;
+b) (Revogada.)
 
 c) Autoridades de saúde das Regiões Autónomas;
 
 d) Presidente do conselho directivo do Instituto Nacional de Emergência Médica, I. P.;
 
-e) Presidente do conselho directivo do Instituto Nacional de Saúde Dr. Ricardo Jorge, I. P.;
+e) Presidente do conselho diretivo do INSA, I. P.;
 
 f) Presidente do conselho directivo do INFARMED -Autoridade Nacional do Medicamento e Produtos de Saúde, I. P.;
 
-g) Presidente da Autoridade Nacional de Protecção Civil.
+g) Presidente da Autoridade Nacional de Emergência e Proteção Civil;
+
+h) Diretor executivo da Direção Executiva do Serviço Nacional de Saúde, I. P.
 
 6 - O presidente da CCE pode, por sua iniciativa ou sob proposta de qualquer membro, convidar outras entidades para participarem nas reuniões da Comissão, para organização das medidas de resposta a adoptar perante situações de emergência em saúde pública.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 54/2024 - Diário da República n.º 173/2024, Série I de 2024-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776), em vigor a partir de 2024-10-01

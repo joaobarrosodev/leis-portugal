@@ -6,14 +6,16 @@
 
 a) Direcção-Geral da Saúde (DGS);
 
-b) Instituto Nacional de Saúde Ricardo Jorge, I. P. (INSRJ, I. P.);
+b) Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P. (INSA, I. P.);
 
 c) Autoridades de saúde;
 
-d) Serviços de saúde pública sedeados nas administrações regionais de saúde;
+d) (Revogada.)
 
-e) Serviços de saúde pública, junto das localidades, sedeados nos agrupamentos de centros de saúde (ACES) ou nas unidades locais de saúde (ULS).
+e) Serviços de saúde pública sediados nas unidades locais de saúde (ULS).
 
 3 - As entidades abrangidas pela portaria prevista no número anterior concorrem para a recolha sistemática, consolidação e avaliação de dados de morbilidade, mortalidade e determinantes da saúde no território nacional, assim como de outros dados essenciais ao cumprimento do objectivo previsto no n.º 1.
 
 4 - Para efeitos da presente lei, os dados essenciais para tratamento de informação de saúde pública incluem descrições clínicas, resultados laboratoriais, fontes e tipos de riscos, número de casos humanos e de mortes, condições que determinem a propagação da doença e medidas aplicadas, bem como quaisquer outras informações que forneçam meios de prova com base em métodos científicos estabelecidos e aceites.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 54/2024 - Diário da República n.º 173/2024, Série I de 2024-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776), em vigor a partir de 2024-10-01
