@@ -1,12 +1,12 @@
 ###### Artigo 8.º — Autoridade de saúde a nível local
 
-1 - A autoridade de saúde de nível local, também designada por delegado de saúde coordenador, está sediada nas unidades de saúde pública dos agrupamentos de centros de saúde e ou nas unidades locais de saúde e exerce as suas competências no âmbito geográfico territorialmente competente.
+1 - A autoridade de saúde de nível local, também designada por delegado de saúde-coordenador, está sediada na unidade de saúde pública das ULS e exerce as suas competências no âmbito geográfico territorialmente competente.
 
-2 - Para cada agrupamento de centros de saúde é designado um delegado de saúde coordenador e no mínimo um delegado de saúde.
+2 - Para cada unidade local de saúde é designado um delegado de saúde-coordenador e um ou mais delegados de saúde, nos termos do número seguinte.
 
-3 - Sem prejuízo do disposto no número anterior, em cada agrupamento de centros de saúde o delegado de saúde coordenador é coadjuvado por delegados de saúde, segundo um rácio de um delegado de saúde por cada 75 mil habitantes residentes na área de intervenção.
+3 - Em cada ULS o delegado de saúde-coordenador é coadjuvado por delegados de saúde, segundo um rácio de um delegado de saúde por cada 75 mil habitantes residentes na área de intervenção.
 
-4 - Nos municípios com mais de um agrupamento de centros de saúde, é designado pelo delegado regional de saúde o delegado de saúde que se articula com as instituições externas ao Serviço Nacional de Saúde, para efeitos de normalização e de aplicação de procedimentos de âmbito municipal.
+4 - Nos municípios com mais de uma ULS, é designado pelo delegado regional de saúde o delegado de saúde que se articula com as instituições externas ao Serviço Nacional de Saúde, para efeitos de normalização e de aplicação de procedimentos de âmbito municipal.
 
 5 - À autoridade de saúde de nível local compete, na sua área de influência:
 
@@ -29,5 +29,7 @@ h) Fazer cumprir as normas do Regulamento Sanitário Internacional.
 6 - A autoridade de saúde local é coadjuvada, no mínimo por um delegado de saúde, a quem compete, na sua área de influência, prosseguir as competências previstas nas alíneas b), e), f), g) e h) do número anterior.
 
 7 - A autoridade de saúde local é substituída nas suas ausências e impedimentos pelo delegado de saúde por ele designado, mediante comunicação prévia à autoridade de saúde regional.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 54/2024 - Diário da República n.º 173/2024, Série I de 2024-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776), em vigor a partir de 2024-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 135/2013 - Diário da República n.º 192/2013, Série I de 2013-10-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2013-500190), em vigor a partir de 2013-10-09
