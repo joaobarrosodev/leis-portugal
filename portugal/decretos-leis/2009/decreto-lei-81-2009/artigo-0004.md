@@ -2,10 +2,12 @@
 
 1 - O desempenho das funções operativas dos serviços de saúde pública observa os seguintes princípios:
 
-a) A nível regional, o departamento de saúde pública respectivo deve garantir o funcionamento e a disponibilidade da informação em saúde, bem como a necessária articulação com os outros departamentos e serviços das administrações regionais de saúde, adiante designadas por ARS;
+a) A nível regional, cada delegação regional de saúde deve garantir o funcionamento e a disponibilidade da informação em saúde, bem como a necessária articulação com as demais delegações regionais de saúde e unidades orgânicas da DGS, bem como com as ULS;
 
-b) A nível local, as unidades de saúde pública devem garantir a funcionalidade do sistema e circuitos de informação, bem como a necessária articulação com as outras unidades funcionais dos agrupamentos de centros de saúde e dos hospitais de referência da sua área geodemográfica.
+b) A nível local, as unidades de saúde pública das ULS devem garantir a funcionalidade do sistema e circuitos de informação, bem como a necessária articulação com as outras unidades funcionais das unidades locais de saúde e outros estabelecimentos e serviços da sua área geodemográfica.
 
 2 - No exercício das funções operativas, os serviços de saúde pública acedem à informação armazenada nos sistemas integrados de informação em saúde, incluindo os hospitais na respectiva área de influência, respeitando as regras nacionais definidas para a segurança, protecção e confidencialidade dos dados pessoais e demais informação.
 
 3 - No exercício das funções operativas, os serviços de saúde pública garantem a necessária cooperação e articulação com instituições públicas relevantes para a saúde, com partilha e divulgação de informação e conhecimento, podendo ainda envolver outras instituições, públicas, privadas ou da área social, relevantes para a saúde da comunidade em geral.
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 54/2024 - Diário da República n.º 173/2024, Série I de 2024-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776), em vigor a partir de 2024-10-01

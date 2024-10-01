@@ -18,7 +18,7 @@
 
 ### Capítulo II — Serviços de âmbito regional
 
-[Artigo 6.º — Director do departamento de saúde pública](artigo-0006.md)
+[Artigo 6.º — Diretores das delegações regionais de saúde](artigo-0006.md)
 
 [Artigo 7.º — Organização e funcionamento](artigo-0007.md)
 
