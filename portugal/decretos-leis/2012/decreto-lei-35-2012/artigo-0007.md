@@ -14,10 +14,14 @@ d) O director-geral da Saúde;
 
 e) O presidente do conselho directivo do INFARMED, I. P.;
 
-f) Os presidentes dos conselhos directivos das Administrações Regionais de Saúde, I. P..
+f) (Revogada.)
+
+g) O diretor executivo da DE-SNS, I. P.
 
 3 - O conselho consultivo pode, ainda, integrar especialistas ou personalidades de reconhecido mérito convidados pelo conselho directivo em função das matérias que constituam a ordem de trabalhos das reuniões.
 
 4 - O conselho consultivo reúne, ordinariamente, duas vezes por ano e, extraordinariamente, sempre que convocado pelo seu presidente.
 
 5 - A participação nas reuniões do conselho consultivo não é remunerada.
+
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 54/2024 - Diário da República n.º 173/2024, Série I de 2024-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776), em vigor a partir de 2024-10-01
