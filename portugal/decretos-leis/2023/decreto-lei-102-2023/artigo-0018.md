@@ -21,3 +21,9 @@ a) ACES, abrangem as unidades funcionais, serviços ou departamentos que sucedam
 b) ARS, I. P., abrangem as ULS nas quais sejam integrados os respetivos ACES ou centros de saúde, nos termos do n.º 1 do artigo 1.º, que nesses casos asseguram os procedimentos necessários à referida transferência.
 
 7 - O despacho onde constam a composição, organização e funcionamento do conselho consultivo da DE-SNS, I. P., é proferido no prazo de 60 dias a contar da entrada em vigor do presente decreto-lei.
+
+8 - Os processos de reestruturação previstos no presente decreto-lei não determinam a cessação das comissões de serviço dos delegados de saúde-coordenadores, com exceção dos casos em que, por virtude daqueles processos, ocorra a integração de mais do que um ACES numa ULS.
+
+9 - Sem prejuízo do disposto na parte final do número anterior, mantém-se em funções, até à designação de novo titular, o delegado de saúde-coordenador que tiver maior antiguidade, sucessivamente, no exercício dessas funções, na categoria ou na carreira ou, em igualdade de circunstâncias, aquele que for fundamentadamente designado pelo delegado de saúde regional respetivo, passando os demais a exercer as funções de delegados de saúde.
+
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 54/2024 - Diário da República n.º 173/2024, Série I de 2024-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776), em vigor a partir de 2024-10-01

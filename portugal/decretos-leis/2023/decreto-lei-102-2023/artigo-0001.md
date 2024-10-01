@@ -18,7 +18,7 @@ g) Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., com integração do
 
 h) Centro Hospitalar de Trás-os-Montes e Alto Douro, E. P. E., com integração dos Agrupamentos de Centros de Saúde de Trás-os-Montes - Alto Tâmega e Barroso, do Douro I - Marão e Douro Norte e do Douro II - Douro Sul, passando a denominar-se Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
 
-i) Centro Hospitalar de Entre o Douro e Vouga, E. P. E., com integração dos Agrupamentos de Centros de Saúde de Entre Douro e Vouga I - Feira e Arouca e de Entre Douro e Vouga II - Aveiro Norte, passando a denominar-se Unidade Local de Saúde de Entre Douro e Vouga, E. P. E.;
+i) Centro Hospitalar de Entre o Douro e Vouga, E. P. E., com integração dos Agrupamentos de Centros de Saúde de Entre Douro e Vouga I - Feira e Arouca, Entre Douro e Vouga II - Aveiro Norte, Cuidados de Saúde de Ovar (ex-Hospital Dr. Francisco Zagalo) e o Agrupamento de Centros de Saúde do Baixo Vouga, passando a denominar-se Unidade Local de Saúde de Entre Douro e Vouga, E. P. E.;
 
 j) Centro Hospitalar Universitário de São João, E. P. E., com integração dos Agrupamentos de Centros de Saúde do Grande Porto III - Maia/Valongo e do Grande Porto VI - Porto Oriental, passando a denominar-se Unidade Local de Saúde de São João, E. P. E.;
 
@@ -58,7 +58,7 @@ aa) Centro Hospitalar de Setúbal, E. P. E., com integração do Agrupamento de 
 
 bb) Centro Hospitalar de Lisboa Ocidental, E. P. E., com integração dos Agrupamentos de Centros de Saúde Lisboa Ocidental e Oeiras e, sem prejuízo da articulação, neste caso, com o Hospital de Cascais, do Agrupamentos de Centros de Saúde de Cascais, passando a denominar-se Unidade Local de Saúde de Lisboa Ocidental, E. P. E.;
 
-cc) Centro Hospitalar Barreiro-Montijo, E. P. E., com integração do Agrupamento de Centros de Saúde Arco Ribeirinho, passando a denominar-se Unidade Local de Saúde do Arco Ribeirinho, E. P. E.;
+cc) Unidade Local de Saúde do Norte Alentejano, E. P. E., com integração do polo de Portalegre Laboratório de Saúde Pública do Alentejo, passando a denominar-se Unidade Local de Saúde do Alto Alentejo, E. P. E.;
 
 dd) Unidade Local de Saúde do Norte Alentejano, E. P. E., com integração do Laboratório de Saúde Pública do Alentejo, atualmente a funcionar na dependência da Administração Regional de Saúde do Alentejo, I. P., passando a denominar-se Unidade Local de Saúde do Alto Alentejo, E. P. E.;
 
@@ -75,3 +75,5 @@ b) À quarta alteração ao Decreto-Lei n.º 23/2019, de 30 de janeiro, alterado
 c) À segunda alteração ao Decreto-Lei n.º 52/2022, de 4 de agosto, que aprova o Estatuto do Serviço Nacional de Saúde (SNS), alterado pelo Decreto-Lei n.º 7-A/2023, de 30 de janeiro;
 
 d) À primeira alteração ao Decreto-Lei n.º 61/2022, de 23 de setembro, que aprova a orgânica da Direção Executiva do Serviço Nacional de Saúde.
+
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 54/2024 - Diário da República n.º 173/2024, Série I de 2024-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776), em vigor a partir de 2024-10-01
