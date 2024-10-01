@@ -20,4 +20,6 @@ h) (Revogada.)
 
 i) Elaborar e acompanhar a carta de instalações e equipamentos de saúde da ARSN, I. P.
 
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 54/2024 - Diário da República n.º 173/2024, Série I de 2024-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776), em vigor a partir de 2024-10-01
+
 > Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 89/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2023-222645049), em vigor a partir de 2023-11-01, produz efeitos a partir de 2024-01-01

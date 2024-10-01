@@ -21,3 +21,5 @@ h) Elaborar, propor e acompanhar as candidaturas, no âmbito dos programas cofin
 i) Assegurar os procedimentos relativos à administração de pessoal designadamente os relativos à constituição, modificação e extinção da relação jurídica de emprego, ao processamento das remunerações e outros abonos, ao registo da assiduidade, à elaboração do mapa de férias e avaliação do desempenho do pessoal e à organização e atualização do cadastro do pessoal da ARSN, I. P.
 
 2 - Compete ainda ao DRH, no âmbito de intervenção, proceder à difusão das normas e orientações técnicas e de outros instrumentos de apoio técnico à atividade dos estabelecimentos de saúde, apoiar a sua implementação e monitorizar a sua execução.
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 54/2024 - Diário da República n.º 173/2024, Série I de 2024-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776), em vigor a partir de 2024-10-01
