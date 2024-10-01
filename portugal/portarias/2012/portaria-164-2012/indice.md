@@ -12,6 +12,8 @@
 
 ## Anexo — ESTATUTOS DA ADMINISTRAÇÃO REGIONAL DE SAÚDE DO CENTRO, I. P.
 
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 54/2024 - Diário da República n.º 173/2024, Série I de 2024-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776), em vigor a partir de 2024-10-01
+
 [Artigo 1.º — Estrutura](anexo/artigo-0001.md)
 
 [Artigo 2.º — Cargos dirigentes intermédios](anexo/artigo-0002.md)

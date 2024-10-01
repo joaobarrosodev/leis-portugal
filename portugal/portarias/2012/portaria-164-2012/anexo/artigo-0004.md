@@ -35,3 +35,5 @@ o) Planear os recursos materiais, nomeadamente a execução dos necessários pro
 p) Garantir um sistema de informação atualizado da execução física e material de investimentos públicos.
 
 2 - Compete ainda ao DPC, no âmbito de intervenção, proceder à difusão das normas e orientações técnicas e de outros instrumentos de apoio técnico à atividade dos estabelecimentos de saúde, apoiar a sua implementação e monitorizar a sua execução.
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 54/2024 - Diário da República n.º 173/2024, Série I de 2024-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776), em vigor a partir de 2024-10-01
