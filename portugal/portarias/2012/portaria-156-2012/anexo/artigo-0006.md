@@ -15,3 +15,5 @@ e) Proceder à elaboração de cadernos de encargos para a adjudicação de empr
 f) Acompanhar e fiscalizar a execução de empreitadas e fornecimentos cuja responsabilidade lhe seja atribuída;
 
 g) Elaborar e acompanhar a carta de instalações e equipamentos de saúde da ARSALGARVE, I. P.
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 54/2024 - Diário da República n.º 173/2024, Série I de 2024-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776), em vigor a partir de 2024-10-01
