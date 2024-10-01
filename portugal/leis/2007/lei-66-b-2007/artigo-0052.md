@@ -12,22 +12,16 @@ d) Melhoria do posto de trabalho e dos processos a ele associados;
 
 e) Alteração de posicionamento remuneratório na carreira do trabalhador e atribuição de prémios de desempenho, nos termos da legislação aplicável.
 
-2 - O reconhecimento de Desempenho excelente em dois ciclos avaliativos consecutivos confere ao trabalhador, alternativamente, o direito a:
+2 - (Revogado).
 
-a) (Revogada).
-
-b) Estágio em organismo de Administração Pública estrangeira ou em organização internacional, devendo apresentar relatório do mesmo ao dirigente máximo;
-
-c) Estágio em outro serviço público, organização não governamental ou entidade empresarial com actividade e métodos de gestão relevantes para a Administração Pública, devendo apresentar relatório do mesmo ao dirigente máximo do serviço;
-
-d) Frequência de acções de formação adequada ao desenvolvimento de competências profissionais.
-
-3 - Os estágios e as ações de formação a que se refere o número anterior consideram-se, para todos os efeitos legais, como serviço efetivo.
+3 - (Revogado).
 
 4 - (Revogado).
 
 5 - (Revogado).
 
 6 - (Revogado).
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 12/2024 - Diário da República n.º 7/2024, Série I de 2024-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 49.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

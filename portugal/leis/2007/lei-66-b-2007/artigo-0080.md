@@ -24,4 +24,6 @@ b) Se trate de trabalhadores a desenvolver actividades ou tarefas caracterizadas
 
 10 - É aplicável à avaliação realizada nos termos do presente artigo, com as necessárias adaptações, o disposto nos títulos iv e v
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 12/2024 - Diário da República n.º 7/2024, Série I de 2024-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684), em vigor a partir de 2025-01-01
+
 > Alterado pelo/a Artigo 34.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01, produz efeitos a partir de 2011-01-01

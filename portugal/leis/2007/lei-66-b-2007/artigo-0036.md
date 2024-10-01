@@ -1,6 +1,6 @@
 ###### Artigo 36.º — Avaliação
 
-1 - Para efeitos do disposto no artigo anterior, os dirigentes intermédios, no início da sua comissão de serviço e no quadro das suas competências legais, negoceiam com o respetivo avaliador a definição dos objetivos, quantificados e calendarizados, a atingir no decurso do exercício de funções, bem como os indicadores de desempenho aplicáveis à avaliação dos resultados.
+1 - Para efeitos do disposto no artigo anterior, os dirigentes intermédios, no início de cada ciclo anual de avaliação ou no início do exercício destas funções, contratualizam com o respetivo avaliador os parâmetros de avaliação, bem como os indicadores de desempenho aplicáveis à avaliação dos resultados.
 
 2 - O parâmetro relativo a «Resultados» assenta nos objetivos, em número não inferior a três, negociados com o dirigente, prevalecendo, em caso de discordância, a posição do superior hierárquico.
 
@@ -18,7 +18,7 @@ c) «Objectivo não atingido», a que corresponde uma pontuação de 1.
 
 6 - As competências referidas no número anterior são escolhidas, mediante acordo entre avaliador e avaliado, prevalecendo a escolha do superior hierárquico se não existir acordo, de entre as constantes em lista aprovada por portaria do membro do Governo responsável pela área da Administração Pública.
 
-7 - O dirigente máximo do serviço, ouvido o Conselho Coordenador da Avaliação, pode estabelecer por despacho as competências a que se subordina a avaliação dos dirigentes intermédios, escolhidas de entre as constantes na lista referida no número anterior.
+7 - O dirigente máximo do serviço, ouvido o conselho coordenador da avaliação, estabelece por despacho duas competências a que se subordina a avaliação dos dirigentes intermédios, a definir nos termos da portaria referida no número anterior.
 
 8 - Cada competência é valorada através de uma escala de três níveis nos seguintes termos:
 
@@ -37,5 +37,7 @@ c) «Competência não demonstrada ou inexistente», a que corresponde uma pontu
 12 - As pontuações finais dos parâmetros e a avaliação final são expressas até às centésimas e, quando possível, milésimas.
 
 13 - Por despacho do membro do Governo responsável pela Administração Pública, devidamente fundamentado, podem ser fixadas ponderações diferentes das previstas no n.º 10 em função das especificidades dos cargos ou das atribuições dos serviços.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 12/2024 - Diário da República n.º 7/2024, Série I de 2024-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 49.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

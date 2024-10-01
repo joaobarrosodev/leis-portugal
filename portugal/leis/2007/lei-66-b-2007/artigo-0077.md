@@ -1,7 +1,23 @@
-###### Artigo 77.º — Publicitação de resultados
+###### Artigo 77.º — Publicitação
 
-1 - O resultado global da aplicação do SIADAP é divulgado em cada serviço, contendo o número das menções qualitativas atribuídas por carreira.
+1 - É objeto de publicitação obrigatória na intranet do serviço ou, caso não exista, nos meios internos considerados mais adequados de livre acesso, como sejam os locais de estilo para afixação das comunicações internas:
 
-2 - Os resultados globais da aplicação do SIADAP são publicitados externamente pela DGAEP, nomeadamente na sua página electrónica.
+a) As orientações do conselho coordenador da avaliação emitidas na fase de planeamento, designadamente as previstas no n.º 1 do artigo 62.º;
+
+b) A ata do conselho coordenador da avaliação que contém os critérios para a ponderação curricular e a respetiva valoração;
+
+c) A atribuição do reconhecimento de desempenho excelente;
+
+d) As menções qualitativas e respetiva quantificação, quando fundamentem a mudança de posição remuneratória não obrigatória ou a atribuição de prémio de desempenho;
+
+e) O resultado global da aplicação do SIADAP, contendo o número das diferentes menções de desempenho atribuídas por carreira e categoria.
+
+2 - Sem prejuízo do disposto no número anterior e de outros casos de publicitação previstos na presente lei, os procedimentos relativos ao SIADAP 3 têm carácter confidencial, sendo os resultados de avaliação de cada trabalhador arquivados no respetivo processo individual.
+
+3 - Com exceção do avaliado, ficam sujeitos ao dever de sigilo todos os intervenientes no processo de avaliação, bem como os que, em virtude do exercício das suas funções, tenham conhecimento do mesmo.
+
+4 - O acesso à documentação relativa ao SIADAP 3 subordina-se ao disposto no Código do Procedimento Administrativo e à legislação relativa ao acesso a documentos administrativos.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 12/2024 - Diário da República n.º 7/2024, Série I de 2024-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 49.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

@@ -4,6 +4,8 @@
 
 2 - O relatório da hetero-avaliação deve também ser entregue às organizações sindicais ou comissões de trabalhadores representativas do pessoal do serviço que o solicitem.
 
-3 - O Conselho Coordenador do SCI emite parecer num prazo não superior a 30 dias após pronúncia do serviço avaliado sobre a qualidade dos relatórios de hetero-avaliação e efectua as recomendações que entender pertinentes, salientando os pontos positivos e os susceptíveis de melhoria.
+3 - O conselho emite parecer no prazo de 30 dias após pronúncia do serviço avaliado sobre a qualidade dos relatórios de heteroavaliação e efetua as recomendações que entender pertinentes, salientando os pontos positivos e os suscetíveis de melhoria.
 
-4 - O Conselho Coordenador do SCI procede ao envio do parecer referido no número anterior aos membros do Governo responsáveis pelas áreas das finanças e da Administração Pública e ao ministro sob cuja direcção ou superintendência se encontre o serviço avaliado.
+4 - O conselho procede ao envio do parecer referido no número anterior ao membro do Governo da tutela respetiva.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 12/2024 - Diário da República n.º 7/2024, Série I de 2024-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684), em vigor a partir de 2025-01-01

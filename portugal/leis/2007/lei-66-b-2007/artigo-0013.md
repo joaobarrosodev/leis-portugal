@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Acompanhamento dos QUAR
 
-Compete ao serviço com atribuições em matéria de planeamento, estratégia e avaliação, em cada ministério:
+1 - Compete ao serviço com atribuições em matéria de planeamento, estratégia e avaliação, em cada ministério:
 
 a) Apoiar a identificação dos indicadores de desempenho e os mecanismos de operacionalização dos parâmetros de avaliação referidos no artigo 11.º;
 
@@ -11,3 +11,7 @@ c) Validar os indicadores de desempenho e os mecanismos de operacionalização r
 d) Monitorizar os sistemas de informação e de indicadores de desempenho e, em especial, os QUAR quanto à fiabilidade e integridade dos dados;
 
 e) Promover a criação de indicadores de resultado e de impacte ao nível dos programas e projectos desenvolvidos por um ou mais serviços de modo a viabilizar comparações nacionais e internacionais.
+
+2 - No caso de serviços com direção, tutela ou superintendência partilhada, a coordenação do processo referido no número anterior fica a cargo do serviço com atribuições de coordenação em matéria de avaliação de desempenho integrado no programa orçamental onde se inscreve o orçamento do serviço.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 12/2024 - Diário da República n.º 7/2024, Série I de 2024-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684), em vigor a partir de 2025-01-01

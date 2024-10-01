@@ -12,8 +12,14 @@ d) Avaliar os trabalhadores diretamente subordinados, assegurando a correta apli
 
 e) Ponderar as expectativas dos trabalhadores no processo de identificação das respectivas necessidades de desenvolvimento;
 
-f) Fundamentar as avaliações de Desempenho relevante e Desempenho inadequado, para os efeitos previstos na presente lei.
+f) Fundamentar as avaliações de desempenho muito bom, bom e inadequado, para os efeitos previstos na presente lei;
+
+g) Remeter os contributos escritos adequados a uma efetiva e justa avaliação ao dirigente máximo ou ao novo avaliador, nos termos previstos no artigo 42.º-B.
 
 2 - O superior hierárquico imediato deve recolher e registar os contributos que reputar adequados e necessários a uma efectiva e justa avaliação, designadamente quando existam trabalhadores com responsabilidade efectiva de coordenação e orientação sobre o trabalho desenvolvido pelos avaliados.
+
+3 - A ausência ou impedimento de avaliador direto não constitui fundamento para não avaliar o trabalhador.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 12/2024 - Diário da República n.º 7/2024, Série I de 2024-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 49.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

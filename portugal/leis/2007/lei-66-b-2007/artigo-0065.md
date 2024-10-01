@@ -4,14 +4,16 @@
 
 2 - No decurso da reunião, avaliador e avaliado devem analisar conjuntamente o perfil de evolução do trabalhador, identificar as suas expectativas de desenvolvimento bem como abordar os demais efeitos previstos no artigo 52.º
 
-3 - Considerando os objetivos fixados para a respetiva unidade orgânica, no decurso da reunião são contratualizados os parâmetros de avaliação nos termos dos artigos seguintes.
+3 - Considerando os objetivos fixados para a respetiva unidade orgânica, no decurso da reunião são contratualizados os parâmetros de avaliação.
 
 4 - A reunião de avaliação é marcada pelo avaliador ou requerida pelo avaliado.
 
-5 - No caso de o requerimento acima referido não obter resposta nos prazos legais, traduzida em marcação de reunião, pode o avaliado requerer ao dirigente máximo a referida marcação.
+5 - (Revogado.)
 
-6 - No caso de não ser marcada reunião nos termos do número anterior, o avaliado pode requerer ao membro do Governo competente que estabeleça as orientações necessárias ao atempado cumprimento do disposto na presente lei.
+6 - (Revogado.)
 
-7 - A situação prevista nos números anteriores é considerada para efeitos de avaliação dos dirigentes envolvidos.
+7 - (Revogado.)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 12/2024 - Diário da República n.º 7/2024, Série I de 2024-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 49.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

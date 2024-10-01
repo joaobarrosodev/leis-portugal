@@ -6,7 +6,7 @@
 
 a) À apreciação, por parte dos utilizadores, da quantidade e qualidade dos serviços prestados, com especial relevo quando se trate de unidades prestadoras de serviços a utilizadores externos;
 
-b) À avaliação do sistema de controlo interno;
+b) (Revogada;)
 
 c) Às causas de incumprimento de acções ou projectos não executados ou com resultados insuficientes;
 
@@ -15,3 +15,5 @@ d) Às medidas que devem ser tomadas para um reforço positivo do seu desempenho
 e) À comparação com o desempenho de serviços idênticos, no plano nacional e internacional, que possam constituir padrão de comparação;
 
 f) À audição de dirigentes intermédios e dos demais trabalhadores na auto-avaliação do serviço.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 12/2024 - Diário da República n.º 7/2024, Série I de 2024-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684), em vigor a partir de 2025-01-01

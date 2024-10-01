@@ -7,3 +7,5 @@
 3 - Com excepção do avaliado, todos os intervenientes no processo de avaliação bem como os que, em virtude do exercício das suas funções, tenham conhecimento do mesmo ficam sujeitos ao dever de sigilo.
 
 4 - O acesso à documentação relativa ao SIADAP 3 subordina-se ao disposto no Código do Procedimento Administrativo e à legislação relativa ao acesso a documentos administrativos.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 12/2024 - Diário da República n.º 7/2024, Série I de 2024-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684), em vigor a partir de 2025-01-01

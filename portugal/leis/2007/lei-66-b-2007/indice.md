@@ -52,6 +52,8 @@
 
 [Artigo 18.º — Expressão qualitativa da avaliação](artigo-0018.md)
 
+[Artigo 18.º-A — Reconhecimento da distinção de excelente](artigo-0018-a.md)
+
 [Artigo 19.º — Distinção de mérito](artigo-0019.md)
 
 [Artigo 20.º — Hetero-avaliação](artigo-0020.md)
@@ -70,6 +72,8 @@
 
 [Artigo 26.º — Efeitos da avaliação](artigo-0026.md)
 
+[Artigo 26.º-A — Efeitos da distinção de excelência](artigo-0026-a.md)
+
 [Artigo 27.º — Efeitos da distinção de mérito](artigo-0027.md)
 
 ### Capítulo IV — Coordenação dos sistemas de avaliação
@@ -82,9 +86,11 @@
 
 [Artigo 29.º — Periodicidade](artigo-0029.md)
 
+[Artigo 29.º-A — Intervenientes](artigo-0029-a.md)
+
 ### Capítulo II — Avaliação do desempenho dos dirigentes superiores
 
-[Artigo 30.º — Parâmetros de avaliação](artigo-0030.md)
+[Artigo 30.º — Avaliação global](artigo-0030.md)
 
 [Artigo 31.º — Monitorização intercalar](artigo-0031.md)
 
@@ -92,7 +98,7 @@
 
 [Artigo 33.º — Avaliadores](artigo-0033.md)
 
-[Artigo 34.º — Efeitos](artigo-0034.md)
+[Artigo 34.º — Avaliação e efeitos do sistema integrado de gestão e avaliação do desempenho na Administração Pública](artigo-0034.md)
 
 ### Capítulo III — Avaliação do desempenho dos dirigentes intermédios
 
@@ -120,6 +126,10 @@
 
 [Artigo 42.º — Requisitos funcionais para avaliação](artigo-0042.md)
 
+[Artigo 42.º-A — Requisitos funcionais para avaliação no ano de ingresso na Administração Pública ou integração em carreira diferente](artigo-0042-a.md)
+
+[Artigo 42.º-B — Sucessão de avaliadores](artigo-0042-b.md)
+
 [Artigo 43.º — Ponderação curricular](artigo-0043.md)
 
 [Artigo 44.º — Publicidade](artigo-0044.md)
@@ -127,6 +137,10 @@
 #### Secção II — Metodologia de avaliação
 
 [Artigo 45.º — Parâmetros de avaliação](artigo-0045.md)
+
+[Artigo 45.º-A — Avaliação por competências](artigo-0045-a.md)
+
+[Artigo 45.º-B — Contratualização dos parâmetros](artigo-0045-b.md)
 
 [Artigo 46.º — Resultados](artigo-0046.md)
 
@@ -140,6 +154,8 @@
 
 [Artigo 51.º — Reconhecimento de excelência](artigo-0051.md)
 
+[Artigo 51.º-A — Critérios de desempate](artigo-0051-a.md)
+
 #### Secção III — Efeitos da avaliação
 
 [Artigo 52.º — Efeitos](artigo-0052.md)
@@ -150,7 +166,7 @@
 
 ### Capítulo II — Intervenientes no processo de avaliação
 
-[Artigo 55.º — Sujeitos](artigo-0055.md)
+[Artigo 55.º — Intervenientes](artigo-0055.md)
 
 [Artigo 56.º — Avaliador](artigo-0056.md)
 
@@ -170,9 +186,11 @@
 
 [Artigo 63.º — Auto-avaliação e avaliação](artigo-0063.md)
 
-[Artigo 64.º — Harmonização de propostas de avaliação](artigo-0064.md)
+[Artigo 64.º — Reunião do conselho coordenador da avaliação](artigo-0064.md)
 
 [Artigo 65.º — Reunião de avaliação](artigo-0065.md)
+
+[Artigo 65.º-A — Controlo do cumprimento da contratualização dos parâmetros de avaliação](artigo-0065-a.md)
 
 [Artigo 66.º — Contratualização dos parâmetros](artigo-0066.md)
 
@@ -194,11 +212,13 @@
 
 [Artigo 75.º — Diferenciação de desempenhos](artigo-0075.md)
 
+[Artigo 75.º-A — Suporte tecnológico](artigo-0075-a.md)
+
 ## Título V — Sistema de informação de suporte à gestão de desempenho e acções de controlo
 
 [Artigo 76.º — Gestão e acompanhamento do SIADAP 3](artigo-0076.md)
 
-[Artigo 77.º — Publicitação de resultados](artigo-0077.md)
+[Artigo 77.º — Publicitação](artigo-0077.md)
 
 [Artigo 78.º — Acções de controlo](artigo-0078.md)
 

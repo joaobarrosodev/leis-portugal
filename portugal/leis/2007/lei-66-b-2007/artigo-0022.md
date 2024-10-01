@@ -15,3 +15,5 @@ c) Prazo para a sua realização;
 d) Critérios de selecção, no caso de a avaliação ser efectuada por operadores externos, e previsão de custos.
 
 4 - Caso a proposta efectuada nos termos do n.º 1 seja aprovada por deliberação do Conselho de Ministros, cabe ao Conselho Coordenador do SCI promover a sua execução, designadamente através de apoio técnico ao processo de selecção dos operadores externos.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 12/2024 - Diário da República n.º 7/2024, Série I de 2024-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684), em vigor a partir de 2025-01-01

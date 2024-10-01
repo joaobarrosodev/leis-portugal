@@ -11,3 +11,5 @@
 5 - O disposto nos números anteriores é igualmente aplicável, com as devidas adaptações, a serviços centrais que desenvolvem o mesmo tipo de actividades, fornecem o mesmo tipo de bens ou prestam o mesmo tipo de serviços dos que são assegurados por unidades homogéneas.
 
 6 - No caso de as unidades homogéneas constituírem serviços periféricos de ministério, compete ao serviço com atribuições em matéria de planeamento, estratégia e avaliação assegurar o cumprimento do disposto no presente artigo.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 12/2024 - Diário da República n.º 7/2024, Série I de 2024-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684), em vigor a partir de 2025-01-01
