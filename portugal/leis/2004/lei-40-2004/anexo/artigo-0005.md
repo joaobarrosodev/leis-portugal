@@ -22,7 +22,17 @@ g) Participação em júris e comissões de avaliação e emissão de pareceres 
 
 h) Prestação de serviço docente pelos bolseiros em instituição de ensino superior quando, com a concordância dos próprios, a autorização prévia da instituição de acolhimento e sem prejuízo da exequibilidade do programa de trabalhos subjacente à bolsa, se realize até um máximo de quatro horas por semana, não excedendo um valor médio de três horas semanais por semestre, não podendo ainda abranger a responsabilidade exclusiva por cursos ou unidades curriculares.
 
-4 - Considera-se, ainda, compatível com o regime de dedicação exclusiva a realização de atividades externas à entidade de acolhimento, mesmo que remuneradas, desde que diretamente relacionadas com o plano de atividades subjacente à bolsa ou desempenhadas sem caráter de permanência, não prejudicando a execução do referido programa de trabalhos.
+i) Prestação de serviço docente pelos bolseiros em estabelecimento de ensino básico, secundário ou básico e secundário quando, com a concordância dos próprios, a autorização prévia da instituição de acolhimento e sem prejuízo da exequibilidade do programa de trabalhos subjacente à bolsa, se realize até um máximo, em média, de 6 horas por semana, não excedendo um total de 150 horas por ano letivo.
+
+4 - A prestação de serviço docente referida nas alíneas h) e i) do número anterior abrange todas as atividades letivas que sejam como tal consideradas nos respetivos estatutos ou normas legais aplicáveis à carreira docente.
+
+5 - A remuneração devida pela prestação de serviço docente referida na alínea i) do n.º 3 é contabilizada por referência ao índice 167 da escala remuneratória do pessoal docente do ensino básico e secundário, calculada na proporção do horário atribuído.
+
+6 - Considera-se, ainda, compatível com o regime de dedicação exclusiva a realização de atividades externas à entidade de acolhimento, mesmo que remuneradas, desde que diretamente relacionadas com o plano de atividades subjacente à bolsa ou desempenhadas sem caráter de permanência, não prejudicando a execução do referido programa de trabalhos.
+
+7 - O exercício das atividades referidas nos números anteriores não pode, em caso algum, implicar qualquer alteração à duração, nem ao valor da bolsa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2024 - Diário da República n.º 190/2024, Série I de 2024-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2024-889495844), em vigor a partir de 2024-10-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2019-124256707), em vigor a partir de 2019-08-29
 
