@@ -1,17 +1,43 @@
 ###### Artigo 7.º — Valor do suplemento de residência
 
-1 - O suplemento de residência tem o valor correspondente a 17,5% da ajuda de custo por deslocações em serviço em território nacional fixada para cada posto.
+1 - O suplemento de residência tem o valor de 329,43 EUR, desde que cumulativamente se verifiquem os seguintes pressupostos:
 
-2 - Não se fazendo o militar acompanhar do seu agregado familiar para o concelho do local em que foi colocado ou para localidade de distância daquele local de menos de 100 km, a percentagem referida no número anterior será de:
+a) O militar seja colocado em local distanciado a mais de 50 km da localidade da sua residência habitual;
 
-a) 15%, quando colocado nas Regiões Autónomas dos Açores ou da Madeira, ou quando, tendo residência habitual em qualquer destas regiões, for colocado no continente;
+b) O militar mude efetivamente de residência; e
 
-b) 12,5%, quando colocado a mais de 120 km da localidade da sua residência habitual;
+c) Se faça acompanhar do seu agregado familiar.
 
-c) 10%, nos restantes casos.
+2 - Não se fazendo o militar acompanhar do seu agregado familiar, o suplemento de residência é reduzido para:
 
-3 - Não tendo o militar agregado familiar, os valores referidos no número anterior serão reduzidos em 25%, nas situações previstas na alínea a), ou em 50%, nos restantes casos.
+a) 282,37 EUR, quando colocado nas Regiões Autónomas dos Açores ou da Madeira, ou, quando tendo residência habitual em qualquer destas regiões, for colocado no continente;
 
-4 - Em casos excepcionais, resultantes do elevado nível dos preços correntes no mercado local de habitação, podem os Ministros da Defesa Nacional e das Finanças, por despacho conjunto, atribuir um valor de suplemento de residência superior ao fixado nos números anteriores.
+b) 235,20 EUR, quando colocado a mais de 100 km da localidade da sua residência habitual;
+
+c) 188,25 EUR, quando colocado a mais de 50 km da localidade da sua residência habitual.
+
+3 - Não tendo o militar agregado familiar, os valores referidos no número anterior são reduzidos em 25 %.
+
+4 - O suplemento mensal de residência não é devido nos seguintes casos:
+
+a) Quando o militar ou cônjuge possua habitação própria até 50 km;
+
+b) Quando e enquanto a deslocação conferir direito a abono de ajudas de custo;
+
+c) Quando o cônjuge beneficie de idêntico subsídio.
+
+5 - A atribuição do subsídio mensal de residência depende da apresentação de um dos seguintes meios de prova:
+
+a) Contrato de arrendamento em nome do militar ou do cônjuge;
+
+b) Recibo comprovativo de pagamento de renda de casa, em nome do militar ou do cônjuge;
+
+c) Documento comprovativo de aquisição de habitação.
+
+6 - Os montantes do suplemento de residência são automaticamente atualizados na mesma percentagem de atualização das ajudas de custo aplicáveis aos demais trabalhadores com funções públicas.
+
+7 - Em casos excecionais, resultantes do elevado nível dos preços correntes no mercado local de habitação, podem os membros do Governo responsáveis pelas áreas das finanças e da defesa nacional, por despacho, atribuir um valor de suplemento de residência superior ao fixado nos números anteriores.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 62/2024 - Diário da República n.º 189/2024, Série I de 2024-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2024-889313167), em vigor a partir de 2024-10-05
 
 > Alterado pelo/a Artigo 8.º do/a [Lei n.º 51/2013 - Diário da República n.º 141/2013, Série I de 2013-07-24](https://diariodarepublica.pt/dr/detalhe/lei/51-2013-498764), em vigor a partir de 2013-07-25
