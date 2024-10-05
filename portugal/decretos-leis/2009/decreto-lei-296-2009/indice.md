@@ -30,6 +30,10 @@
 
 [Artigo 10.º — Suplemento de condição militar](artigo-0010.md)
 
+[Artigo 10.º-A — Suplemento de deteção e inativação de engenhos explosivos](artigo-0010-a.md)
+
+[Artigo 10.º-B — Suplemento para operador de câmara hiperbárica](artigo-0010-b.md)
+
 [Artigo 11.º — Despesas de representação](artigo-0011.md)
 
 #### Secção III — Descontos
