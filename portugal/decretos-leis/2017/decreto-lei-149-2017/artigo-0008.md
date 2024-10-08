@@ -19,3 +19,5 @@ d) A especial habilitação técnica e reconhecida competência profissional do 
 5 - A bolsa de consultores deve ser publicitada no sítio eletrónico da Presidência do Conselho de Ministros.
 
 6 - A decisão de contratação a que se refere o presente artigo fica dispensada da obtenção do parecer e da autorização a que se referem, respetivamente, os n.os 2 e 3 do artigo 32.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela Lei n.º 35/2014, de 20 de junho, na sua redação atual, sem prejuízo do cumprimento dos demais requisitos previstos no mesmo artigo 32.º e respetiva regulamentação, bem como as demais normas da LTFP aplicáveis em matéria de celebração de contratos de prestação de serviços para o exercício de funções públicas.
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 68/2024 - Diário da República n.º 195/2024, Série I de 2024-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2024-890194535), em vigor a partir de 2024-10-08

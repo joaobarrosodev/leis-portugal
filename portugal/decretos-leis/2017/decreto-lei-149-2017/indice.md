@@ -4,11 +4,15 @@
 
 ### Capítulo I — Natureza e missão
 
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 68/2024 - Diário da República n.º 195/2024, Série I de 2024-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2024-890194535), em vigor a partir de 2024-10-08
+
 [Artigo 1.º — Natureza](artigo-0001.md)
 
 [Artigo 2.º — Missão e atribuições](artigo-0002.md)
 
 ### Capítulo II — Organização e recursos
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 68/2024 - Diário da República n.º 195/2024, Série I de 2024-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2024-890194535), em vigor a partir de 2024-10-08
 
 [Artigo 3.º — Organização interna](artigo-0003.md)
 
@@ -32,6 +36,8 @@
 
 ### Capítulo III — Rede de Serviços Jurídicos da Administração Pública
 
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 68/2024 - Diário da República n.º 195/2024, Série I de 2024-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2024-890194535), em vigor a partir de 2024-10-08
+
 [Artigo 13.º — Rede de Serviços Jurídicos da Administração Pública](artigo-0013.md)
 
 [Artigo 14.º — Objetivos](artigo-0014.md)
@@ -44,6 +50,8 @@
 
 ### Capítulo IV — Contratação externa de serviços jurídicos
 
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 68/2024 - Diário da República n.º 195/2024, Série I de 2024-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2024-890194535), em vigor a partir de 2024-10-08
+
 [Artigo 18.º — Procedimento de contratação externa de serviços jurídicos](artigo-0018.md)
 
 [Artigo 19.º — Emissão e efeitos do parecer](artigo-0019.md)
@@ -53,6 +61,8 @@
 [Artigo 21.º — Sanções](artigo-0021.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 68/2024 - Diário da República n.º 195/2024, Série I de 2024-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2024-890194535), em vigor a partir de 2024-10-08
 
 [Artigo 22.º — Planos de concentração da função jurídica](artigo-0022.md)
 

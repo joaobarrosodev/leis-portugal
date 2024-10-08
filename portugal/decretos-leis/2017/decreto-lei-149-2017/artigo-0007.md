@@ -8,4 +8,6 @@
 
 4 - Aos chefes de equipas multidisciplinares é atribuído um estatuto remuneratório equiparado a diretor de serviços, exceto quando a remuneração auferida enquanto consultor seja superior, caso em que é auferida esta remuneração e sem prejuízo das despesas de representação.
 
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 68/2024 - Diário da República n.º 195/2024, Série I de 2024-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2024-890194535), em vigor a partir de 2024-10-08
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 91/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2019-122960394), em vigor a partir de 2019-07-06

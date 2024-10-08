@@ -23,3 +23,5 @@ a) À contratação de serviços jurídicos externos cujo objeto seja o patrocí
 b) À contratação externa de serviços jurídicos por parte do sector empresarial do Estado, devendo essa contratação ser comunicada, no prazo de 10 dias, ao/à diretor/a do JurisAPP, que procede ao respetivo registo;
 
 c) À contratação externa de serviços jurídicos pelos serviços periféricos externos do Ministério dos Negócios Estrangeiros.
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 68/2024 - Diário da República n.º 195/2024, Série I de 2024-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2024-890194535), em vigor a partir de 2024-10-08
