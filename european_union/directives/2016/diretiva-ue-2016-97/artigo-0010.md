@@ -26,7 +26,7 @@ Os Estados-Membros podem não aplicar o requisito referido no primeiro parágraf
 
 No que diz respeito aos mediadores de seguros a título acessório, os Estados-Membros asseguram que as pessoas responsáveis pela distribuição de seguros a título acessório cumpram o requisito referido no primeiro parágrafo.
 
-4. Os mediadores de seguros ou de resseguros devem estar cobertos por um seguro de responsabilidade civil profissional que abranja todo o território da União, ou por qualquer outra garantia equivalente que cubra as responsabilidades resultantes de negligência profissional, pelo menos até ao montante de 1 300 380 euros por sinistro, e, globalmente, de 1 924 560 euros para todos os sinistros que ocorram durante um ano, salvo se esse seguro ou garantia equivalente lhes forem já fornecidos por uma empresa de seguros, por uma empresa de resseguros ou por outra empresa por conta da qual atuem ou pela qual estejam mandatados, ou se essa empresa tiver assumido plena responsabilidade pelos atos dos mediadores.
+4. Os mediadores de seguros ou de resseguros devem estar cobertos por um seguro de responsabilidade civil profissional que abranja todo o território da União, ou por qualquer outra garantia equivalente que cubra as responsabilidades resultantes de negligência profissional, pelo menos até ao montante de 1 564 610 EUR por sinistro, e, globalmente, de 2 315 610 EUR para todos os sinistros que ocorram durante um ano, salvo se esse seguro ou garantia equivalente lhes for já fornecido por uma empresa de seguros, por uma empresa de resseguros ou por outra empresa por conta da qual atuem ou pela qual estejam mandatados, ou se essa empresa tiver assumido plena responsabilidade pelos atos dos mediadores.
 
 5. Os Estados-Membros impõem que os mediadores de seguros a título acessório estejam cobertos por um seguro de responsabilidade civil profissional ou de garantias equivalentes, a um nível determinado pelos Estados-Membros, tendo em conta a natureza dos produtos vendidos e a atividade exercida.
 
@@ -38,7 +38,7 @@ Essas medidas podem revestir uma ou várias das seguintes formas:
 
 a) disposições legais ou contratuais nos termos das quais os montantes pagos pelo cliente ao mediador são tratados como se tivessem sido pagos à empresa, enquanto os montantes pagos pela empresa ao mediador só são tratados como tendo sido pagos ao cliente depois de este ter recebido efetivamente esses montantes;
 
-b) a obrigação de o mediador dispor, permanentemente, de uma capacidade financeira correspondente a 4% da soma dos prémios recebidos por ano, num montante mínimo de 19 510 euros;
+b) a obrigação de o mediador dispor permanentemente de uma capacidade financeira correspondente a 4 % da soma dos prémios recebidos por ano, num montante mínimo de 23 480 EUR;
 
 c) a obrigação de os fundos dos clientes serem transferidos através de contas de clientes rigorosamente separadas e de essas contas não serem utilizadas para reembolsar outros credores em caso de falência;
 
