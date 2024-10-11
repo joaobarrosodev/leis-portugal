@@ -96,12 +96,6 @@
 
 [Artigo 27.º — Condições referentes às especificações de malhagem](artigo-0027.md)
 
-## CAPÍTULO VI
-
-### MEDIDAS TÉCNICAS NA ÁREA DE REGULAMENTAÇÃO DA NEAFC
-
-[Artigo 28.º — Medidas técnicas na área de regulamentação da NEAFC](artigo-0028.md)
-
 ## CAPÍTULO VII
 
 ### DISPOSIÇÕES PROCESSUAIS
@@ -196,7 +190,7 @@
 
 ## ANEXO V
 
-### MAR DO NORTE ([^7^](http://publications.europa.eu/resource/cellar/5551b50c-0887-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0011))
+### MAR DO NORTE ([^6^](http://publications.europa.eu/resource/cellar/3228bf82-cd25-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0011))
 
 #### PARTE A
 
@@ -297,26 +291,6 @@
 #### PARTE B
 
 [Zonas de proibição ou restrição da pesca](anexo-xi/zonas-de-proibicao-ou-restricao-da-pesca.md)
-
-## ANEXO XII
-
-### ÁREA DE REGULAMENTAÇÃO DA NEAFC
-
-#### PARTE A
-
-[Tamanhos mínimos de referência de conservação](anexo-xii/tamanhos-minimos-de-referencia-de-conservacao.md)
-
-#### PARTE B
-
-[Malhagem](anexo-xii/malhagem.md)
-
-#### PARTE C
-
-[Zonas de proibição ou restrição da pesca](anexo-xii/zonas-de-proibicao-ou-restricao-da-pesca.md)
-
-#### PARTE D
-
-[Zonas de proibição da pesca para a proteção dos habitats sensíveis](anexo-xii/zonas-de-proibicao-da-pesca-para-a-protecao-dos-habitats-sen.md)
 
 ## ANEXO XIII
 
