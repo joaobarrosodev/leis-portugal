@@ -1,6 +1,6 @@
 ###### Artigo 1.º — Sujeição a medidas preventivas
 
-1 - Durante o prazo de dois anos fica dependente de prévia autorização da Secretaria Regional de Equipamentos e Infraestruturas, ouvida a Câmara Municipal do Funchal, a prática, na área definida na planta anexa a este diploma, dos atos ou atividades seguintes:
+1 - Durante o prazo de dois anos fica dependente de prévia autorização da Secretaria Regional de Equipamentos e Infraestruturas, a prática, na área definida na planta anexa a este diploma, dos atos ou atividades seguintes:
 
 a) Criação de novos núcleos habitacionais;
 
@@ -10,18 +10,20 @@ c) Instalação de explorações ou ampliação das já existentes;
 
 d) Alterações importantes, por meio de aterros ou escavações, à configuração geral do terreno;
 
-e) Derrube de árvores em maciço com qualquer área;
+e) (Revogado.)
 
-f) Destruição do solo vivo e da cobertura vegetal;
+f) (Revogado.)
 
 g) Abertura de novas vias de comunicação e passagens de linhas elétricas ou telefónicas;
 
-h) Abertura de fossas ou depósitos de lixo ou entulhos;
+h) (Revogado.)
 
 i) Captação de desvios de águas ou quaisquer outras obras de hidráulica;
 
-j) Pinturas e caiações de edifícios ou muros existentes ou a construir, bem como quaisquer alterações dos elementos ornamentais dos mesmos;
+j) (Revogado.)
 
-k) Quaisquer outras atividades ou trabalhos que afetem a integridade e ou as características da área delimitada.
+k) Quaisquer outras atividades ou trabalhos que afetem a integridade e/ou as características da área delimitada.
 
 2 - A autorização a que se refere o número anterior não dispensa quaisquer outros condicionalismos exigidos por lei nem prejudica a competência legalmente atribuída a outras entidades.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 23/2024/M - Diário da República n.º 197/2024, Série I de 2024-10-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2024-890505016), em vigor a partir de 2024-10-11
