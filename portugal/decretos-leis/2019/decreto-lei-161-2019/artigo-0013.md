@@ -1,13 +1,15 @@
-###### Artigo 13.º — Afetação de direitos sobre imóveis em baldios
+###### Artigo 13.º — Afetação de direitos sobre imóveis do Estado localizados em baldios
 
-1 - Os direitos sobre os imóveis identificados no anexo V ao presente decreto-lei e do qual faz parte integrante, podem constituir-se como ativos do Fundo, após acordo com as comunidades locais e cumprimento das formalidades necessárias para o efeito, nos termos previstos na Lei n.º 75/2017, de 17 de agosto.
+1 - Os direitos sobre os imóveis identificados no anexo v ao presente decreto-lei e do qual faz parte integrante, incluindo os respetivos logradouros, podem ser integrados como ativos do Fundo através de deliberação do conselho geral, que confirme a adequação formal e material da integração.
 
-2 - A integração prevista no número anterior é feita a título de aumento de capital, sendo as regras de avaliação as definidas no n.º 4 do artigo 16.º do regulamento do Fundo, constante do anexo I ao presente decreto-lei.
+2 - O Fundo pode contratualizar o direito de exploração de área adicional contígua aos logradouros e edificado referidos no número anterior.
 
-3 - Os termos gerais da negociação com as comunidades locais são aprovados pelo conselho geral, devendo a negociação ser concretizada pela sociedade gestora.
+3 - A área adicional contratualizada não se integra como ativo do Fundo, sendo apenas um direito sob a respetiva gestão, para posterior atribuição do direito de exploração, em conjunto com os imóveis referidos no n.º 1.
 
-4 - A sociedade gestora afere a viabilidade da negociação e integração no Fundo, podendo decidir que não existem condições para a concretização do negócio, informando o conselho geral.
+4 - A contratualização com as comunidades locais deve ser realizada pela sociedade gestora e aprovada pelo conselho geral.
 
-5 - O conselho geral pode decidir que devem ser mantidas as negociações com vista à integração de direitos sobre um imóvel no Fundo, dando, porém, novos parâmetros de negociação à sociedade gestora.
+5 - O negócio jurídico ou ato de disponibilização de área adicional, por parte das comunidades locais, deve conter uma planta de delimitação da área a afetar ao Fundo, que é o único elemento necessário para a respetiva identificação, contendo, também, a duração temporal da afetação.
 
 6 - Caso algum dos imóveis identificados no anexo V ao presente decreto-lei não se integre no âmbito de aplicação da Lei n.º 75/2017, de 17 de agosto, os direitos sobre os referidos imóveis são integrados nos termos do disposto quanto à sua afetação originária, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66/2024 - Diário da República n.º 195/2024, Série I de 2024-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2024-890194533), em vigor a partir de 2024-10-13

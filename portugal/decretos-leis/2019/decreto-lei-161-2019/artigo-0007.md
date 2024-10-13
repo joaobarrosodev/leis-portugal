@@ -1,4 +1,4 @@
-###### Artigo 7.º — Ativo do Fundo Revive Natureza
+###### Artigo 7.º — Ativo e direitos contratuais do Fundo Revive Natureza
 
 1 - O ativo do Fundo é constituído pelos direitos sobre imóveis que nele são integrados, originariamente ou em momento posterior, nos termos previstos no presente decreto-lei.
 
@@ -9,3 +9,7 @@
 4 - O ativo do Fundo pode, ainda, integrar qualquer outro direito cuja titularidade seja adequada ao fim que prossegue.
 
 5 - Sem prejuízo dos direitos relativos a imóveis abrangidos por regimes do domínio público, os direitos sobre imóveis referidos no n.º 1 reportam-se a todo o tipo de prédios, nomeadamente urbanos, rústicos ou mistos.
+
+6 - A prossecução dos objetivos do Fundo pode ainda ser feita através da contratualização de direitos sobre imóveis, que não integram o ativo do Fundo, que sejam propriedade de entidades públicas, incluindo empresas públicas, desde que o direito contratualizado permita alcançar os objetivos e fins do presente decreto-lei e o imóvel não se encontre integrado na bolsa de imóveis do Estado para habitação, regida pelo Decreto-Lei n.º 82/2020, de 2 de outubro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66/2024 - Diário da República n.º 195/2024, Série I de 2024-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2024-890194533), em vigor a partir de 2024-10-13
