@@ -20,9 +20,9 @@
 
 10. Exemplo do procedimento sequencial:
 
-— Um animal de cada sexo por ponto (C,t); 10 animais no total ([^5^](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0012));
+— Um animal de cada sexo por ponto (C,t); 10 animais no total ([^5^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0012));
 
-— Concentração visada ([^6^](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0013)) = concentração-limite;
+— Concentração visada ([^6^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0013)) = concentração-limite;
 
 — Exposição de cinco grupos de animais a esta concentração visada durante 15, 30, 60, 120 e 240 minutos, respetivamente.
 
@@ -30,24 +30,24 @@
 
 — Um animal de cada sexo por ponto (C,t); 10 animais no total;
 
-— Exposição de cinco grupos de animais a uma concentração mais baixa ([^8^](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0015)) (1/2L), aumentando ligeiramente a duração das exposições (espaçamento de √2; ver a figura 1).
+— Exposição de cinco grupos de animais a uma concentração mais baixa ([^8^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0015)) (1/2L), aumentando ligeiramente a duração das exposições (espaçamento de √2; ver a figura 1).
 
 **↓**
 
 — Um animal de cada sexo por ponto (C,t); 10 animais no total;
 
-— Exposição de cinco grupos de animais a uma concentração mais baixa [()](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0030) (1/4L), aumentando ligeiramente a duração das exposições (espaçamento de √2; ver a figura 1).
+— Exposição de cinco grupos de animais a uma concentração mais baixa [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0030) (1/4L), aumentando ligeiramente a duração das exposições (espaçamento de √2; ver a figura 1).
 
 **↓**
 
 — Um animal de cada sexo por ponto (C,t); 10 animais no total;
 
-— Exposição de cinco grupos de animais a uma concentração mais baixa [()](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0030) (1/8 L), aumentando ligeiramente a duração das exposições (espaçamento de √2; ver a figura 1).
+— Exposição de cinco grupos de animais a uma concentração mais baixa [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0030) (1/8 L), aumentando ligeiramente a duração das exposições (espaçamento de √2; ver a figura 1).
 
 **↓ ou**
 
 — Um animal de cada sexo por ponto (C,t); 10 animais no total;
 
-— Exposição de cinco grupos de animais a uma concentração mais elevada ([^9^](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0016)) (2L), diminuindo ligeiramente a duração das exposições (espaçamento de √2; ver a figura 1).
+— Exposição de cinco grupos de animais a uma concentração mais elevada ([^9^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0016)) (2L), diminuindo ligeiramente a duração das exposições (espaçamento de √2; ver a figura 1).
 
 11. O procedimento C × t gerará 20 ou 25 pontos, consoante se utilizem quatro ou cinco concentrações durante cinco períodos de exposição. Com base nesses pontos, pode calcular-se a relação C × t recorrendo à seguinte análise estatística (16):

@@ -1,65 +1,95 @@
 #### DADOS E RELATÓRIOS
 
-34. Os dados devem ser resumidos em quadros, indicando os valores de ULR correspondentes a cada animal, a média de ULR/animal do grupo, o parâmetro estatístico associado (desvio-padrão ou erro-padrão da média, por exemplo) e o índice de estimulação médio para cada grupo de dosagem, comparativamente ao grupo de controlo do solvente/excipiente ensaiado em paralelo.
+34. Devem ser indicados o peso corporal e os resultados da autópsia de cada animal. Deve resumir-se os resultados dos exames clínicos num quadro, indicando, para cada grupo estudado, o número de animais utilizados, o número de animais que apresentaram sinais específicos de toxicidade, o número de animais que morreram durante o ensaio ou que foram eutanasiados e o momento da morte de cada animal, complementados por uma descrição dos efeitos tóxicos e da evolução e reversibilidade destes, bem como pelos resultados das autópsias.
 
-35. O relatório do ensaio deve incluir as seguintes informações:
+35. Elementos a constar, quando pertinente, do relatório dos ensaios:
 
-— dados de identificação (por exemplo, números CAS e CE – caso existam –, origem, grau de pureza, impurezas conhecidas, número de lote),
+— descrição das condições de engaiolamento, nomeadamente: número (ou alteração do número) de animais por gaiola, camas, temperatura e humidade relativa ambientes, fotoperíodo e dieta,
 
-— natureza física e propriedades físico-químicas (por exemplo, volatilidade, estabilidade, solubilidade),
+— espécie e estirpe utilizadas e, caso não sejam utilizados ratos, justificação da utilização de outra espécie,
 
-— no caso de misturas, composição e percentagens relativas dos componentes;
+— número, idade e sexo,
 
-— dados de identificação (grau de pureza, concentração – se adequado –, volume utilizado),
-
-— justificação da escolha do excipiente;
-
-— origem dos ratos CBA,
-
-— estado microbiológico dos animais, caso seja conhecido,
-
-— número e idade dos animais,
-
-— origem dos animais, condições de alojamento, dieta, etc.;
-
-— origem, número de lote e dados de garantia de qualidade/controlo de qualidade do fabricante para o conjunto de medição do ATP,
-
-— elementos sobre a preparação e aplicação da substância em estudo,
-
-— justificação das dosagens escolhidas, incluindo os resultados do ensaio exploratório prévio, caso tenha sido efetuado,
-
-— concentrações do excipiente e da substância em estudo utilizadas e quantidade total desta aplicada,
+— método de aleatorização,
 
 — elementos sobre a qualidade dos alimentos e da água (incluindo o tipo de dieta e a origem desta, bem como a origem da água),
 
-— elementos sobre a organização cronológica dos tratamentos e da colheita das amostras,
+— descrição de eventuais condicionamentos anteriores ao ensaio, nomeadamente ao nível da dieta, de quarentenas e do tratamento de doenças.
 
-— métodos de medição da toxicidade,
+— natureza física, grau de pureza e propriedades físico-químicas pertinentes (incluindo a isomerização),
 
-— critérios definidos para que o estudo seja considerado positivo ou negativo,
+— dados de identificação e, se for conhecido, número de registo CAS (*Chemical Abstract Service*).
 
-— elementos sobre eventuais desvios ao protocolo e explicação do modo como estes afetam a realização e os resultados do estudo;
+— justificação da utilização e da escolha do veículo (se não for água),
 
-— resumo dos resultados da última verificação de fiabilidade, incluindo informações sobre a substância em estudo, a concentração e o excipiente utilizados,
+— dados históricos ou paralelos demonstrativos de que o veículo não interfere nos resultados do estudo.
 
-— dados do laboratório relativos a controlos positivos ensaiados em paralelo e/ou históricos e a controlos negativos (solvente/excipiente) ensaiados em paralelo,
+— descrição – incluindo dimensões e volume – das câmaras de inalação,
 
-— se não tiver sido efetuado em paralelo um controlo positivo, a data do controlo positivo periódico mais recente e o relatório laboratorial correspondente, bem como um relatório que especifique os dados históricos de controlos positivos do laboratório nos quais se baseou a decisão de não efetuar um controlo positivo paralelo;
+— origem e descrição do equipamento utilizado na exposição dos animais e na geração da atmosfera,
 
-— peso de cada rato no início da dosagem e na altura da sua morte programada, bem como a média e o parâmetro estatístico associado (desvio-padrão ou erro-padrão da média, por exemplo), para cada grupo de tratamento,
+— equipamento de medição da temperatura, humidade, granulometria e concentração real,
 
-— surgimento e evolução de sinais de toxicidade, incluindo irritação dérmica no local da aplicação (caso ocorra), para cada animal,
+— fonte de ar, tratamento do ar fornecido/evacuado e sistema de climatização utilizado,
 
-— cronologia da morte e da medição do ATP, para cada animal,
+— métodos utilizados para calibrar o equipamento a fim de garantir a homogeneidade da atmosfera ensaiada,
 
-— quadro de valores de ULR e de índices de estimulação para cada grupo de dosagem, por rato,
+— subpressão ou sobrepressão,
 
-— média e parâmetro estatístico associado (desvio-padrão ou erro-padrão da média, por exemplo) de ULR/rato, para cada grupo de tratamento, e resultados da análise dos pontos aberrantes, também para cada grupo de tratamento,
+— pontos de exposição por câmara (de exposição unicamente nasal); localização dos animais no sistema (câmara de exposição de corpo inteiro),
 
-— índice de estimulação calculado e medida adequada da variabilidade de animal para animal, relativamente à substância em estudo e nos grupos de controlo,
+— homogeneidade/estabilidade no tempo da atmosfera ensaiada,
 
-— resposta à dosagem,
+— localização nas câmaras dos sensores térmicos e higrométricos e dos pontos de colheita de amostras da atmosfera ensaiada,
 
-— análises estatísticas que se justifiquem;
+— caudais de ar, caudal de ar em cada ponto de exposição (exposição unicamente nasal) ou relação entre o volume ocupado pelos animais e o volume da câmara (câmara de exposição de corpo inteiro),
 
-— comentário breve sobre os resultados obtidos; análise da resposta à dosagem, análises estatísticas que se justifiquem e conclusão sobre a classificação, ou não, da substância em estudo como sensibilizante cutânea.
+— informações sobre o equipamento eventualmente utilizado para medir o oxigénio e o dióxido de carbono,
+
+— tempo necessário para as câmaras de inalação atingirem o equilíbrio (t95),
+
+— número horário de substituições de volume,
+
+— medidores (se existirem).
+
+— fundamentação da escolha da concentração visada no estudo principal,
+
+— concentrações nominais (dadas pela divisão da massa do produto químico em estudo introduzido na câmara de inalação pelo volume de ar total que nela circulou),
+
+— concentrações reais do produto químico em estudo obtidas na zona de respiração dos animais; no caso das misturas estudadas que geram formas físicas heterogéneas (gases, vapores, aerossóis), pode analisar-se separadamente cada uma delas,
+
+— as concentrações no ar devem indicar-se em unidades de massa (mg/l, mg/m^3^, etc.); podem igualmente indicar-se unidades de volume (ppm, ppb, etc.) entre parêntesis,
+
+— distribuição granulométrica, diâmetro aerodinâmico mediano da massa (MMAD) e desvio-padrão geométrico (σg), incluindo os métodos de cálculo correspondentes; indicar também o resultado de cada análise granulométrica efetuada.
+
+— elementos sobre a preparação do produto químico estudado, nomeadamente sobre eventuais métodos de redução da granulometria de sólidos ou de preparação de soluções do produto químico. Se o recurso a processos mecânicos for passível de ter alterado a composição do produto químico em estudo, incluir os resultados das análises efetuadas para verificar a composição deste,
+
+— descrição (de preferência complementada por um esquema) do equipamento utilizado para gerar a atmosfera ensaiada e para expor os animais a essa atmosfera,
+
+— elementos sobre o método de análise química utilizado e sobre a validação desse método (incluindo o rendimento da recuperação do produto químico em estudo do meio amostrado),
+
+— Fundamentação da escolha das concentrações utilizadas nos ensaios.
+
+— quadro com a temperatura, a humidade e o caudal de ar nas câmaras,
+
+— quadro com as concentrações nominais e reais nas câmaras,
+
+— quadro com os dados granulométricos, nomeadamente dados analíticos sobre a colheita de amostras, a distribuição granulométrica e os cálculos de MMAD e σg,
+
+— quadro com os dados de resposta e as concentrações correspondentes a cada animal (animais que apresentaram sinais de toxicidade, incluindo mortalidade, e natureza, intensidade e duração dos efeitos),
+
+— pesos corporais de cada animal registados durante os dias do estudo, bem como a data e o momento da morte, se anterior à eutanásia programada; aparecimento, evolução e eventual reversibilidade de sinais de toxicidade em cada animal,
+
+— resultados da autópsia e resultados histopatológicos correspondentes a cada animal, se disponíveis,
+
+— categoria no sistema de classificação, embalagem e rotulagem e valor-limite da CL50.
+
+— deve ser dada especial atenção à descrição dos métodos utilizados para satisfazer os critérios deste método de ensaio, nomeadamente no que respeita à concentração-limite e à granulometria,
+
+— examinar em que medida, com base nos resultados globais, as partículas são respiráveis, em especial se os critérios granulométricos não forem satisfeitos,
+
+— a apreciação global do estudo deve incidir igualmente na coerência dos métodos utilizados para determinar as concentrações nominal e real e deve dar conta da relação entre estas concentrações,
+
+— referir a causa provável da morte e o modo de ação predominante (sistémico ou local),
+
+— explicar por que razão terá sido necessário eutanasiar animais que apresentavam sinais de dor ou de grande sofrimento continuado, com base nos critérios do documento de orientações da OCDE relativo aos parâmetros eticamente mensuráveis (7).

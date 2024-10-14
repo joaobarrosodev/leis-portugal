@@ -79,11 +79,11 @@ A aplicabilidade e a precisão dos diferentes métodos utilizados para a determi
 
 | Método de medição | Precisão estimada | Norma existente |
 | --- | --- | --- |
-| Ebuliómetro | ± 1,4 K (até 373 K) [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0005) [(^2^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0006) ± 2,5 K (até 600 K) [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0005) [(^2^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0006) | ASTM D 1120-72 [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0005) |
-| Método dinâmico | ± 0,5 K (até 600 K) [(^2^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0006) |  |
+| Ebuliómetro | ± 1,4 K (até 373 K) [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0005) [(^2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0006) ± 2,5 K (até 600 K) [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0005) [(^2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0006) | ASTM D 1120-72 [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0005) |
+| Método dinâmico | ± 0,5 K (até 600 K) [(^2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0006) |  |
 | Processo de destilação (intervalo de ebulição) | ± 0,5 K (até 600 K) | ISO/R 918, DIN 53171, BS 4591/71 |
-| Método de Siwoloboff | ± 2 K (até 600 K) [(^2^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0006) |  |
-| Detecção por célula fotoeléctrica | ± 0,3 K (até 373 K) [(^2^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0006) |  |
+| Método de Siwoloboff | ± 2 K (até 600 K) [(^2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0006) |  |
+| Detecção por célula fotoeléctrica | ± 0,3 K (até 373 K) [(^2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0006) |  |
 | Análise térmica diferencial | ± 0,5 K (até 600 K) ± 2,0 K (até 1 273 K) | ASTM E 537-76 |
 | Calorimetria de exploração diferencial | ± 0,5 K (até 600 K) ± 2,0 K (até 1 273 K) | ASTM E 537-76 |
 | (^1^) Esta precisão apenas é válida para um dispositivo simples, como, por exemplo, o descrito na norma ASTM D 1120-72; pode ser melhorada com ebuliómetros mais sofisticados. (^2^) Válido apenas para substâncias puras. A utilização noutras circunstâncias deverá ser justificada. |  |  |

@@ -1,26 +1,39 @@
 #### Apêndice 2
 
-| 1. Espécies recomendadas | Vairão-de-cabeça-grande (*Pimephales promelas*) | Peixe-do-arroz-japonês (*Oryzias latipes*) | Peixe-zebra (*Danio rerio*) |
-| --- | --- | --- | --- |
-| 2. Tipo de ensaio | Fluxo contínuo | Fluxo contínuo | Fluxo contínuo |
-| 3. Temperatura da água | 25 ± 2 °C | 25 ± 2 C | 26 ± 2 °C |
-| 4. Iluminação | Lâmpadas fluorescentes (espetro largo) | Lâmpadas fluorescentes (espetro largo) | Lâmpadas fluorescentes (espetro largo) |
-| 5. Intensidade luminosa | 10-20 μE/m^2^/s, 540-1 000 lux ou 50-100 ft-c (níveis ambientes no laboratório) | 10-20 μE/m^2^/s, 540-1 000 lux ou 50-100 ft-c (níveis ambientes no laboratório) | 10-20 μE/m^2^/s, 540-1 000 lux ou 50-100 ft-c (níveis ambientes no laboratório) |
-| 6. Fotoperíodo (as transições alvorada e crepúsculo não são consideradas necessárias e são facultativas) | 16 horas de luz, seguidas de 8 horas de escuridão | 12-16 horas de luz, seguidas de 12-8 horas de escuridão | 12-16 horas de luz, seguidas de 12-8 horas de escuridão |
-| 7. Taxa de carga | < 5 g por litro | < 5 g por litro | < 5 g por litro |
-| 8. Volume de cada cuba | 10 l (mínimo) | 2 l (mínimo) | 5 l (mínimo) |
-| 9. Volume de solução em cada cuba | 8 l (mínimo) | 1,5 l (mínimo) | 4 l (mínimo) |
-| 10. Substituição total do volume de solução em cada cuba | Mínimo: 6 diárias | Mínimo: 5 diárias | Mínimo: 5 diárias |
-| 11. Idade dos organismos utilizados no ensaio | Ver o ponto 21. | Ver o ponto 21. | Ver o ponto 21. |
-| 12. Peso húmido aproximado de um peixe adulto (g) | Fêmeas: 1,5 ± 20 % Machos: 2,5 ± 20 % | Fêmeas: 0,35 ± 20 % Machos: 0,35 ± 20 % | Fêmeas: 0,65 ± 20 % Machos: 0,4 ± 20 % |
-| 13. Número de peixes por cuba | 6 (2 machos e 4 fêmeas) | 6 (3 machos e 3 fêmeas) | 10 (5 machos e 5 fêmeas) |
-| 14. Número de concentrações de exposição | 3 (mais as cubas de controlo adequadas) | 3 (mais as cubas de controlo adequadas) | 3 (mais as cubas de controlo adequadas) |
-| 15. Número de cubas por concentração de exposição | Mínimo 4 | Mínimo 4 | Mínimo 2 |
-| 16. Número de peixes por concentração ensaiada | 16 fêmeas adultas e 8 machos adultos (4 fêmeas e 2 machos em cada cuba replicada) | 12 fêmeas adultas e 12 machos adultos (3 fêmeas e 3 machos em cada cuba replicada) | 10 fêmeas adultas e 10 machos adultos (5 fêmeas e 5 machos em cada cuba replicada) |
-| 17. Alimentação | Artémias adultas ou náuplios de artémias, vivos ou congelados, duas ou três vezes por dia (*ad libitum*), alimento para peixes disponível no comércio ou uma combinação dos dois | Náuplios de artémias duas ou três vezes por dia (*ad libitum*), alimento para peixes disponível no comércio ou uma combinação dos dois | Náuplios de artémias duas ou três vezes por dia (*ad libitum*), alimento para peixes disponível no comércio ou uma combinação dos dois |
-| 18. Arejamento | Nenhum, salvo se a concentração de oxigénio dissolvido descer abaixo de 60 % do valor da saturação com ar | Nenhum, salvo se a concentração de oxigénio dissolvido descer abaixo de 60 % do valor da saturação com ar | Nenhum, salvo se a concentração de oxigénio dissolvido descer abaixo de 60 % do valor da saturação com ar |
-| 19. Água de diluição | Água de superfície, de poço ou reconstituída, ou água da torneira desclorada, limpa | Água de superfície, de poço ou reconstituída, ou água da torneira desclorada, limpa | Água de superfície, de poço ou reconstituída, ou água da torneira desclorada, limpa |
-| 20. Período de pré-exposição | 7-14 dias (recomendado) | 7-14 dias (recomendado) | 7-14 dias (recomendado) |
-| 21. Duração da exposição ao produto químico | 21 dias | 21 dias | 21 dias |
-| 22. Parâmetros biológicos | — sobrevivência — comportamento — fecundidade — caracteres sexuais secundários — vitelogenina — histopatologia das gónadas (facultativo) | — sobrevivência — comportamento — fecundidade — caracteres sexuais secundários — vitelogenina — histopatologia das gónadas (facultativo) | — sobrevivência — comportamento — fecundidade — vitelogenina — histopatologia das gónadas (facultativo) |
-| 23. Aceitabilidade do ensaio | concentração de oxigénio dissolvido > 60 % do valor de saturação; temperatura média de 25 ± 2 °C; 90 % de peixes sobreviventes nas cubas de controlo; concentrações medidas no ensaio situadas num intervalo de ± 20 % relativamente à média dos valores medidos, para cada nível de exposição. | concentração de oxigénio dissolvido > 60 % do valor de saturação; temperatura média de 25 ± 2 °C; 90 % de peixes sobreviventes nas cubas de controlo; concentrações medidas no ensaio situadas num intervalo de ± 20 % relativamente à média dos valores medidos, para cada nível de exposição. | concentração de oxigénio dissolvido > 60 % do valor de saturação; temperatura média de 26 ± 2 °C; 90 % de peixes sobreviventes nas cubas de controlo; concentrações medidas no ensaio situadas num intervalo de ± 20 % relativamente à média dos valores medidos, para cada nível de exposição. |
+**Biomassa**: peso fresco e/ou seco da matéria viva presente numa população. No presente ensaio, a biomassa é constituída pela soma do rebento principal, de todos os ramos laterais e de todas as raízes.
+
+**Produto químico**: uma substância ou mistura.
+
+**Clorose**: a alteração de cor de verde para o amarelecimento do organismo de ensaio, em especial dos verticilos.
+
+**Ecx**: concentração do produto químico em estudo dissolvido no meio de ensaio que resulta numa redução de x % (por exemplo, 50 %) no crescimento de *Myriophyllum spicatum* num determinado período de exposição (que deverá ser explicitamente mencionado nos casos em que se afaste da duração total ou normal do ensaio). A fim de indicar de forma inequívoca se o valor de EC se refere à taxa de crescimento ou ao rendimento, o símbolo «ErC» é utilizado no primeiro caso e o símbolo «EyC» no segundo, sendo seguidos da designação da variável de medição utilizada, por exemplo, ErC (comprimento do rebento principal).
+
+**Crescimento**: aumento da variável de medição, por exemplo, comprimento do rebento principal, comprimento total dos ramos laterais, comprimento total do rebento, comprimento total da raiz, peso fresco, peso seco ou número de verticilos, no período de ensaio.
+
+**Taxa de crescimento** (taxa média de crescimento específico): aumento logarítmico da variável de medição durante o período de exposição. *Nota*: As variáveis de resposta relacionadas com a taxa de crescimento são independentes da duração do ensaio desde que o padrão de crescimento dos organismos de controlo não expostos seja exponencial.
+
+**Menor concentração com efeito observável** (LOEC): concentração mais baixa à qual se observa que o produto químico em estudo tem um efeito estatisticamente significativo (p < 0,05) de redução do crescimento, quando comparada com o controlo, para um determinado período de exposição. No entanto, todas as concentrações de ensaio superiores à LOEC devem ter um efeito prejudicial igual ou superior ao verificado com a LOEC. Quando estas duas condições não puderem ser satisfeitas, deverá ser fornecida uma explicação pormenorizada sobre a forma como se determinou a LOEC (e, consequentemente, a NOEC).
+
+**Variáveis de medição**: qualquer tipo de variável que seja medida para permitir a determinação do ponto final do ensaio, utilizando uma ou mais variáveis de resposta. No presente método de ensaio, o comprimento do rebento principal, o comprimento total dos ramos laterais; o comprimento total do rebento, o comprimento total da raiz, o peso fresco, o peso seco e o número de verticilos são variáveis de medição.
+
+**Monocultura**: cultura com uma única espécie de planta.
+
+**Necrose**: tecido morto (ou seja, branco ou castanho escuro) do organismo de ensaio.
+
+**Concentração sem efeitos observáveis** (NOEC): a concentração de ensaio imediatamente inferior à LOEC.
+
+**Variável de resposta**: uma variável de estimativa da toxicidade, derivada de qualquer das variáveis medidas que descrevem a biomassa nos diferentes métodos de cálculo. No presente método de ensaio, a taxa de crescimento e o rendimento são variáveis de resposta derivadas de variáveis de medição como o comprimento do rebento principal, o comprimento total do rebento, o peso fresco, o peso seco ou o número de verticilos.
+
+**Ensaio semiestático (com renovação)**: ensaio em que a solução de ensaio é periodicamente substituída, em momentos específicos do ensaio.
+
+**Ensaio estático**: ensaio durante o qual não há renovação da solução de ensaio.
+
+**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
+
+**Ponto final do ensaio**: descreve, em termos gerais, o fator que será alterado pelo produto químico em estudo, por comparação com o controlo, e cuja identificação é o objetivo do ensaio. No presente método, o ponto final é a inibição do crescimento, que pode ser expressa por diferentes variáveis de resposta, baseadas em uma ou mais variáveis de medição.
+
+**Meio de ensaio**: meio sintético completo de crescimento em que as plantas de ensaio são cultivadas quando expostas ao produto químico em estudo. Em geral, o produto químico em estudo é dissolvido no meio de ensaio.
+
+**UVCB**: uma substância de composição desconhecida ou variável, produto de reação complexo ou material biológico.
+
+**Rendimento**: valor de uma variável de medição que exprime a diferença entre a biomassa no final do período de exposição e o valor dessa variável de medição no início do período de exposição. Nota: Quando o padrão de crescimento dos organismos não expostos é exponencial, as variáveis de resposta com base no rendimento diminuirão ao longo do ensaio.

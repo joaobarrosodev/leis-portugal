@@ -1,47 +1,61 @@
 #### Apêndice 1
 
-**Amostra de controlo não tratada**: Cultura não sujeita a qualquer tratamento (com o produto químico em estudo ou solvente), mas processada do mesmo modo que as culturas tratadas com o produto químico em estudo.
+Adequação: descrição da relação de um ensaio com o objeto de interesse e da sua importância e utilidade para um determinado fim. Traduz a medida em que o ensaio mede ou prevê corretamente o efeito biológico em causa. A adequação comporta a exatidão (concordância) de um ensaio (1).
 
-**Aneugénio**: Produto ou processo químico que, por interação com os componentes do aparelho do ciclo mitótico e meiótico de divisão celular, origina aneuploidia em células ou organismos.
+Atividade estrogénica: capacidade de um produto químico reproduzir o 17β-estradiol na sua capacidade de ligação a recetores de estrogénios. O presente método de ensaio permite detetar a ligação ao hERα.
 
-**Aneuploidia**: Desvio, num único ou em mais cromossomas, mas não por séries completas de cromossomas (poliploidia), do número diploide (ou haploide) normal de cromossomas.
+CF: quadro conceptual da OCDE para ensaio e avaliação de perturbadores do sistema endócrino.
 
-**Citotoxicidade**: No âmbito dos ensaios abrangidos pelo presente método de ensaio, a citotoxicidade é identificada como uma redução do crescimento relativo total (RTG) ou da sobrevivência relativa (RS) para, respetivamente, o MLA e o TK6.
+Competência técnica: capacidade comprovada para efetuar um ensaio de forma adequada antes de ensaiar substâncias desconhecidas.
 
-**Clastogénio**: Produto ou processo químico que provoca aberrações cromossómicas estruturais em populações de células ou organismos.
+Critérios de aceitabilidade: normas mínimas para a realização de controlos experimentais e padrões de referência. Para que uma experiência seja considerada válida, devem ser satisfeitos todos os critérios de aceitabilidade.
 
-**Crescimento da suspensão (SG)**: Aumento do número de células durante as fases de tratamento e expressão do MLA. O SG é calculado multiplicando o aumento registado no dia 1, pelo aumento do dia 2 para o tratamento curto (3-4 horas). Se for utilizado um tratamento de 24 horas, o SG é o aumento durante o tratamento de 24 horas multiplicado pelos aumentos dos dias 1 e 2.
+CV: coeficiente de variação.
 
-**Crescimento relativo em suspensão (RSG)**: No caso do MLA, crescimento total relativo da cultura após dois dias em suspensão em comparação com o crescimento total do controlo negativo/de solvente em dois dias (Clive e Spector, 1975). O RSG deve incluir o crescimento relativo da cultura de ensaio em relação ao controlo negativo/de solvente durante o período de exposição.
+DP: desvio-padrão.
 
-**Crescimento total relativo (RTG)**: Utilizado como medida da citotoxicidade do MLA decorrente do tratamento. É uma medida do crescimento relativo (em relação ao controlo do veículo) das culturas de ensaio durante as fases de tratamento, dois dias de expressão, seleção e clonagem de mutantes do ensaio. O RSG de cada cultura de ensaio é multiplicado pela eficiência relativa de clonagem da cultura de ensaio no momento da seleção de mutantes e expresso em relação à eficiência de clonagem da amostra de controlo negativa/solvente (Clive e Spector, 1975).
+E2: 17β-estradiol.
 
-**Controlo do solvente**: Termo geral que define as culturas de controlo tratadas apenas com o solvente utilizado para dissolver o produto químico em estudo.
+ED: desregulação do sistema endócrino.
 
-**Eficiência de clonagem**: Percentagem de células incubadas em placas em baixa densidade que consegue originar uma colónia que pode ser contada.
+Ensaio «me-too»: expressão coloquial para designar um método que é, estrutural e funcionalmente, semelhante a um método de ensaio de referência validado e aceite. O termo é sinónimo de «método de ensaio similar».
 
-**Frações de fígado S9**: Sobrenadante após centrifugação a 9 000 g do homogeneizado hepático (extrato de fígado em bruto).
+ER: Recetor de estrogénio.
 
-**Frequência de mutação (MF)**: Relação entre o número de células mutantes observadas e o número de células viáveis.
+Estrogénio de referência: 17ß-estradiol (E2, CAS 50-28-2).
 
-**Genotóxico**: Termo geral que abrange todos os tipos de danos ao ADN ou aos cromossomas, incluindo quebra do ADN, aduções, rearranjos, mutações, aberrações cromossómicas e aneuploidia. Nem todos os tipos de efeitos genotóxicos originam mutações ou danos cromossómicos estáveis.
+Exatidão (concordância): grau de concordância entre os resultados do ensaio e um valor de referência aceite. Constitui uma medida da eficiência do método e um aspeto da adequação. Este termo e o termo «concordância» são muitas vezes utilizados indistintamente para indicar uma proporção de resultados corretos do método de ensaio (1).
 
-**Mistura S9**: Mistura da fração de fígado S9 e dos cofatores necessários à atividade enzimática metabólica.
+Fiabilidade: indica em que medida um ensaio pode ser reproduzido ao longo do tempo num mesmo laboratório e entre laboratórios utilizando o mesmo protocolo. A fiabilidade é avaliada com base nos valores calculados das reprodutibilidades intralaboratorial e interlaboratorial.
 
-**Mutação para diante**: Uma mutação genética do tipo parental para a forma mutante que causa uma alteração ou perda de atividade enzimática da função da proteína codificada.
+hERα: recetor alfa de estrogénio humano.
 
-**Mutagéneos por deslocação do quadro de leitura**: Produtos químicos que causam a adição ou supressão de um par de bases ou de uma sequência de pares de bases do ADN.
+IC50: concentração semimáxima efetiva de um produto químico em estudo inibidor.
 
-**Mutagéneos por substituição de um par de bases**: Produtos químicos que causam a substituição de pares de bases do ADN.
+ICCVAM: Interagency Coordinating Committee on the Validation of Alternative Methods [Comissão de Coordenação da Validação de Métodos Alternativos].
 
-**Mutagénico**: Que produz uma alteração hereditária de sequências de pares de bases do ADN em genes ou da estrutura dos cromossomas (aberrações cromossómicas).
+LEC: menor concentração eficaz é a menor concentração do produto químico em estudo que produz uma resposta (ou seja, a menor concentração do produto químico em estudo em que o fator de indução é estatisticamente diferente do controlo do veículo concorrente).
 
-**Período de expressão fenotípica**: Período após o tratamento durante o qual a modificação genética é fixada no genoma e os produtos dos genes inalterados se esgotam ao ponto de alterar o caráter fenotípico.
+Método de ensaio validado: método de ensaio relativamente ao qual foram realizados estudos de validação com vista a determinar a sua adequação (incluindo a exatidão) e fiabilidade para um determinado fim. Importa referir que um método de ensaio validado pode não ser suficientemente exato e fiável para ser considerado aceitável para o fim pretendido (1).
 
-**Produto químico**: uma substância ou mistura.
+Métodos de ensaio de referência: ensaios em que se baseia o PBTG 493.
 
-**Produto químico em estudo**: Qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
+Normas de desempenho: normas, associadas a um método de ensaio validado, com base nas quais pode ser avaliada a comparabilidade de um ensaio proposto que seja mecanística e funcionalmente similar. Incluem: (1) componentes essenciais do método de ensaio; (2) uma lista mínima de produtos químicos de referência, escolhidos de entre os produtos químicos utilizados para demonstrar o desempenho aceitável do método de ensaio validado; e (3) níveis de exatidão e fiabilidade comparáveis, baseados no que foi obtido para o método de ensaio validado, que o método de ensaio proposto deve demonstrar quando avaliado pela utilização da lista mínima de produtos químicos de referência (1).
 
-**Recombinação mitótica**: Recombinação entre cromatídeos homólogos durante a mitose, eventualmente resultante na indução de quebras em cadeias duplas do ADN ou numa perda de heterozigotia.
+PBTG: diretriz de ensaio baseada no desempenho.
 
-**Sobrevivência relativa (RS)**: Utilizada para medir a citotoxicidade do TK6 decorrente da exposição. Consiste na eficiência de clonagem (CE) relativa de células colocadas em placas imediatamente após o tratamento, ajustada por qualquer perda de células durante o tratamento, em comparação com a eficiência de clonagem do controlo negativo.
+Produto químico: uma substância ou mistura.
+
+Produto químico em estudo: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
+
+RBA: afinidade de ligação relativa. A RBA de uma substância é calculada como uma percentagem do log(IC50) para a substância relativamente ao log(IC50) para o 17β-estradiol.
+
+Regra dos 10 %: opção de excluir da análise dados em que a média dos replicados para a percentagem de ligação específica do [^3^H]17β-estradiol tenha superior em 10 % ou mais à observada para o valor médio a uma concentração inferior (ver apêndice 4).
+
+Reprodutibilidade interlaboratorial: uma medida do grau em que diferentes laboratórios qualificados que utilizam o mesmo protocolo e testam as mesmas substâncias podem produzir resultados qualitativa e quantitativamente similares. A reprodutibilidade interlaboratorial é determinada durante os processos de pré-validação e validação e indica em que medida um método pode ser transferido com êxito entre laboratórios, igualmente designada «reprodutibilidade entre laboratórios» (1).
+
+Reprodutibilidade intralaboratorial: uma medida do grau em que pessoal qualificado do mesmo laboratório consegue replicar resultados com êxito utilizando o mesmo protocolo, em momentos diferentes. Igualmente designada «reprodutibilidade intralaboratorial» (1).
+
+Substâncias para a demonstração de competência técnica: um subconjunto das substâncias de referência incluídas nas normas de desempenho que pode ser utilizado pelos laboratórios para demonstrar competência técnica com um ensaio normalizado. Os critérios de seleção destas substâncias incluem normalmente o facto de representarem a gama de respostas, estarem comercialmente disponíveis e disporem de dados de referência de elevada qualidade.
+
+Validação: o processo de estabelecimento da fiabilidade e adequação de uma determinada abordagem, método, processo ou avaliação para um determinado fim (1).

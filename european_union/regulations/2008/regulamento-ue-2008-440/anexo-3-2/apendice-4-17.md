@@ -1,13 +1,21 @@
 #### Apêndice 4
 
-| COMPONENTE | CONCENTRAÇÃO |
-| --- | --- |
-| Partículas | < 20 mg/l |
-| Carbono orgânico total | < 2 mg/l |
-| Amoníaco não–ionizado | < 1 μg/l |
-| Dureza, expressa em CaCO3 | < 400 mg/l [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0262) |
-| Cloro residual | < 10 μg/l |
-| Pesticidas organofosforados totais | < 50 ng/l |
-| Soma dos pesticidas organoclorados e dos bifenilos policlorados, totais | < 50 ng/l |
-| Cloro orgânico total | < 25 ng/l |
-| (^*1^) No entanto, caso se suspeite de uma interação entre os iões responsáveis pela dureza e o produto químico em estudo, deve utilizar-se uma água mais macia (nessa eventualidade, não pode utilizar-se o meio M4 descrito por Elendt). |  |
+| Laboratório: | Substância em estudo: | N.º do ensaio: |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Temperatura de ensaio: (°C) | Volume do espaço livre acima da superfície do líquido (*V* h): …(l) | Volume de líquido (*V* l): …(l) |  |  |  |  |  |  |  |  |  |  |
+| Carbono presente na substância em estudo (*C* c,v): …(mg/l) | mv [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0255): …(mg) |  |  |  |  |  |  |  |  |  |  |  |
+| Dia | *p* 1 (subst. em estudo) (mbar) | *p* 2 (subst. em estudo) (mbar) | *p* 3 (subst. em estudo) (mbar) | *p* média (subst. em estudo) (mbar) | *p* 4 (branco) (mbar) | *p* 5 (branco) (mbar) | *p* 6 (branco) (mbar) | *p* média (brancos) (mbar) | *p* (líquida) média da subst. em estudo — média dos brancos (mbar) | *D* p (líquida) acumulada (mbar) | *m* h C no espaço livre [(^2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0256) (mg) | *D* h Biodegradação [(^3^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0257) (%) |
+|  | *C* CI,1 subst. em estudo (mg) | *C* CI,2 subst. em estudo (mg) | *C* CI,3 subst. em estudo (mg) | *C* CI média da subst. em estudo (mg) | *C* CI,4 Branco (mg) | *C* CI,5 Branco (mg) | *C* CI,6 Branco (mg) | *C* CI média dos brancos (mg) | *C* CI,líquida média da subst. em estudo — média dos brancos (mg) | *m* l C no líquido [(^4^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0258) (mg) | *m* t C total [(^5^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0259) (mg) | *D* t Biodegradação [(^6^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0260) (%) |
+| CI (final) |  |  |  |  |  |  |  |  |  |  |  |  |
+| pH (final) |  |  |  |  |  |  |  |  |  |  |  |  |
+| (^1^) Carbono presente no recipiente de ensaio, *m* v (mg): *m* v = *C* C,v × Vl; (^2^) Carbono presente no espaço livre acima da superfície do líquido, *m* h (mg), à temperatura de incubação normal (35 °C): *m* h = 0,468 Δp × Vh; (^3^) Biodegradação calculada a partir dos gases presentes no espaço livre acima da superfície do líquido, *D* h (%): *D* h = (*m* h × 100) / *m* v; (^4^) Carbono no líquido, *m* l (mg): *m* l = *C* CI,líquida × Vl; (^5^) Carbono gaseificado total, mt (mg): mt + *m* l; (^6^) Biodegradação total, Dt (%): Dt = (mt × 100) / *m* v. |  |  |  |  |  |  |  |  |  |  |  |  |
+
+| Laboratório: … | Substância de referência: … | N.º do ensaio: … |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Temperatura de ensaio: (°C) … | Volume do espaço livre acima da superfície do líquido (*V* h): …(l) | Volume de líquido (*V* l): …(l) |  |  |  |  |  |  |  |  |  |  |
+| Carbono presente na substância de referência (*C* c,v): …(mg/l) | mv [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0261): (mg) |  |  |  |  |  |  |  |  |  |  |  |
+| Dia | *p* 1 (ref.ª) (mbar) | *p* 2 (ref.ª) (mbar) | *p* 3 (ref.ª) (mbar) | *p* média (ref.ª) (mbar) | *p* 4 (inib.) (mbar) | *p* 5 (inib.) (mbar) | *p* 6 (inib.) (mbar) | *p* média (inib.) (mbar) | *p* (ref.ª) ref.ª — branco (mbar) | *D* *p* (ref.ª) acumulada (mbar) | *m* h C no espaço livre [(^2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0262) (mg) | *D* h Biodegradação [(^3^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0263) (%) |
+|  | *C* CI,1 ref.ª (mg) | *C* CI,2 ref.ª (mg) | *C* CI,3 ref.ª (mg) | *C* CI média da ref.ª (mg) | *C* CI,4 inib. (mg) | *C* CI,5 inib. (mg) | *C* CI,6 inib. (mg) | *C* CI média da inib. (mg) | *C* CI,líquida ref.ª — inib. (mg) | *m* l C no líquido [(^4^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0264) (mg) | *m* t C total [(^5^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0265) (mg) | *D* t Biodegradação [(^6^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0266) (%) |
+| CI (final) |  |  |  |  |  |  |  |  |  |  |  |  |
+| pH (final) |  |  |  |  |  |  |  |  |  |  |  |  |
+| (^1^) Carbono presente no recipiente de ensaio, *m* v (mg): *m* v = *C* C,v × Vl; (^2^) Carbono presente no espaço livre acima da superfície do líquido, *m* h (mg), à temperatura de incubação normal (35 °C): *m* h = 0,468 Δp × Vh; (^3^) Biodegradação calculada a partir dos gases presentes no espaço livre acima da superfície do líquido, *D* h (%): *D* h = (*m* h × 100) / *m* v; (^4^) Carbono no líquido, *m* l (mg): *m* l = *C* CI,líquida × Vl; (^5^) Carbono gaseificado total, mt (mg): mt + *m* l; (^6^) Biodegradação total, Dt (%): Dt = (mt × 100) / *m* v. |  |  |  |  |  |  |  |  |  |  |  |  |

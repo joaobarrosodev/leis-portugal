@@ -1,19 +1,10 @@
 #### Apêndice 1
 
-**Produto químico**: Substância ou mistura.
-
-**CV**: Coeficiente de variação.
-
-**ELISA (Enzyme-Linked Immunosorbent Assay)**: Ensaio de imunossorção com ligação enzimática.
-
-**Eixo HHG**: Eixo hipotálamo-hipófise-gónadas.
-
-**Taxa de carga**: Peso húmido de peixe por volume de água.
-
-**CMT**: Concentração máxima tolerada; representa cerca de 10 % da CL50.
-
-**Densidade de ocupação**: Número de peixes por volume de água.
-
-**Produto químico em estudo**: Qualquer substância ou mistura à qual seja aplicado este método de ensaio.
-
-**VTG (vitelogenina)**: Fosfolipoglicoproteína precursora das proteínas do vitelo, que normalmente ocorre nas fêmeas sexualmente ativas de todas as espécies ovíparas.
+| Componente | Quantidade de reagente adicionada à água [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0293) (mg/l) |
+| --- | --- |
+| CaCl2 · 2 H2O | 91,7 |
+| MgSO4 · 7 H2O | 69,0 |
+| NaHCO3 | 58,4 |
+| KHCO3 | 15,4 |
+| pH (em equilíbrio com o ar) | 7,9 |
+| (^*1^) água desmineralizada (destilada ou desionizada) |  |

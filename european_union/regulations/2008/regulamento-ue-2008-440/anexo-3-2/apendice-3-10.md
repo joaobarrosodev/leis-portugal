@@ -1,10 +1,10 @@
 #### Apêndice 3
 
-| Espécies recomendadas | Gama de temperaturas de ensaio recomendadas (°C) | Comprimento recomendado dos animais de ensaio (cm) [(^2^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0170) |
+| Espécies recomendadas | Gama de temperaturas de ensaio recomendadas (°C) | Comprimento recomendado dos animais de ensaio (cm) [(^2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0154) |
 | --- | --- | --- |
-| *Danio rerio* [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0169) (Teleostei, Cyprinidae) (Hamilton-Buchanan) Peixe-zebra | 20 - 25 | 3,0 ± 0,5 |
+| *Danio rerio* [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0153) (Teleostei, Cyprinidae) (Hamilton-Buchanan) Peixe-zebra | 20 - 25 | 3,0 ± 0,5 |
 | *Pimephales promelas* (Teleostei, Cyprinidae) (Rafinesque) Vairão-de-cabeça-grande | 20 - 25 | 5,0 ± 2,0 |
-| *Cyprinus carpio* (Teleostei, Cyprinidae) (Linnaeus) Carpa comum | 20 - 25 | 8,0 ± 4,0 [(^3^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0171) |
+| *Cyprinus carpio* (Teleostei, Cyprinidae) (Linnaeus) Carpa comum | 20 - 25 | 8,0 ± 4,0 [(^3^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0155) |
 | *Oryzias latipes* (Teleostei, Poecilliidae) (Temminck e Schlegel) Peixinho-dos-arrozais | 20 - 25 | 4,0 ± 1,0 |
 | *Poecilia reticulata* (Teleostei, Poeciliidae) (Peters) Gupi | 20 - 25 | 3,0 ± 1,0 |
 | *Lepomis macrochirus* (Teleostei Centrarchidae) (Rafinesque) Perca-azul | 20 - 25 | 5,0 ± 2,0 |

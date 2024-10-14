@@ -1,83 +1,132 @@
 #### DADOS E RELATÓRIOS
 
-60. As principais variáveis de resposta a que devem obrigatoriamente ser objeto de avaliação estatística são a biomassa e o número total de vermes por replicado. A título facultativo, podem também avaliar-se a reprodução (aumento do número de vermes) e o crescimento (aumento de biomassa seca). Neste caso, importa obter uma estimativa do peso seco dos vermes no início da exposição, nomeadamente por medição do peso seco de uma subamostra representativa do lote de vermes sincronizados utilizado no ensaio.
+42. Este ensaio de ciclo de vida visa determinar o efeito do produto químico em estudo na reprodução e, em duas gerações, na taxa de desenvolvimento e no número de insetos machos e fêmeas totalmente emergidos e vivos. Para a determinação da taxa de emergência, agregam-se os dados correspondentes a machos e fêmeas. Caso não haja diferenças de sensibilidade com significância estatística entre os dois sexos ao nível de taxa de desenvolvimento, os resultados correspondentes a machos e fêmeas podem ser agregados para análise estatística.
 
-61. Embora a mortalidade não constitua um ponto final do ensaio, deve ser estimada sempre que possível. Para tal, consideram-se mortos os vermes que não reagirem a um ligeiro estímulo mecânico ou revelem sinais de decomposição, bem como os vermes ausentes. A mortalidade deve, no mínimo, ser registada e tida em conta na interpretação dos resultados dos ensaios.
+43. Em geral, calculam-se as concentrações com efeitos, expressas em concentração na água sobrenadante (protocolo da água enriquecida) ou nos sedimentos (protocolo dos sedimentos enriquecidos), com base nas concentrações medidas no início da exposição (ver o ponto 38). Portanto, no caso do protocolo da água enriquecida, determina-se a média correspondente a cada concentração de exposição das concentrações normalmente medidas no início da exposição na água sobrenadante dos recipientes de ambas as gerações e das placas de cristalização. No caso do protocolo dos sedimentos enriquecidos, determina-se a média correspondente a cada concentração de exposição das concentrações normalmente medidas no início da exposição nos recipientes de ambas as gerações (e, facultativamente, nas placas de cristalização).
 
-62. As concentrações com efeitos são expressas em mg/kg de massa seca de sedimento. Se a recuperação do produto químico determinada nos sedimentos, ou nos sedimentos e da água sobrenadante, no início da exposição se situar entre 80 e 120 % da concentração nominal, as concentrações com efeitos (ECx, LOEC, NOEC) podem ser expressas em concentrações nominais. Se a recuperação se desviar da concentração nominal em mais de ± 20 %, as concentrações sem efeitos (ECx, NOEC, LOEC) devem basear-se nas as concentrações medidas no início da exposição, tendo em conta, nomeadamente, o balanço de massas do produto químico em estudo no sistema de ensaio (ver ponto 30). Nestes casos, podem obter-se informações complementares a partir da análise da solução de reserva e/ou das soluções aplicadas, para confirmar que os sedimentos de ensaio foram preparados de forma correta.
+44. Para efetuar uma estimativa pontual, ou seja, para determinar uma CEx, os dados estatísticos por recipiente e por gaiola de criação podem equiparar-se a replicados reais. No cálculo de um intervalo de confiança para qualquer valor CEx, é necessário ter em conta a variabilidade entre recipientes, ou deve demonstrar-se que essa variabilidade é tão reduzida que pode ser ignorada. Se o modelo for ajustado pelo método dos mínimos quadrados, deve aplicar-se uma transformação aos dados estatísticos por recipiente, para melhorar a homogeneidade da variância. Contudo, os valores de CEx só devem ser calculados após retransformação da resposta no valor original (31).
 
-63. Os valores dos parâmetros ECx, descritos no ponto 60 são calculados por recurso a métodos estatísticos adequados (análise da função probit, função logística ou de Weibull, método abreviado de Spearman-Karber ou simples interpolação). Para mais orientações a avaliação estatística, consultar as referências bibliográficas (15) (50). Determina-se a ECx inserindo o valor correspondente a x % da média do grupo de controlo na equação obtida. Para calcular a EC50 ou qualquer outra ECx, procede-se a uma análise de regressão da média das séries ( ).
+45. Se a análise estatística tiver por objetivo determinar a NOEC recorrendo a testes de hipóteses, é necessário ter em conta a variabilidade entre recipientes, o que fica garantido pelo recurso a métodos de análise de variância (por exemplo os testes de Williams e de Dunnett). O teste de Williams é adequado quando, teoricamente, é de esperar uma relação dose-resposta monótona; caso contrário, é adequado um teste de Dunnett. Se não se verificarem os pressupostos habituais da análise de variância, testes mais robustos (27) podem constituir uma alternativa adequada (31).
 
-64. Caso se pretenda determinar a NOEC ou LOEC por análise estatística, é necessário dispor de dados estatísticos por recipiente (sendo cada recipiente considerado um replicado). Devem utilizar-se métodos estatísticos adequados. Em geral, investigam-se os efeitos nocivos do produto químico em estudo, comparativamente ao grupo de controlo, testando a hipótese unilateral (mais reduzida) para p ≤ 0,05. Os pontos que se seguem apresentam vários exemplos. As referências bibliográficas (15) (50) fornecem orientações para a seleção dos métodos estatísticos adequados.
+46. Os dados relativos às taxas de emergência são dados quantais, que podem ser analisados através de um teste de Cochran-Armitage aplicado de forma regressiva, nos casos em que se prevê uma relação dose-resposta monótona e os dados são compatíveis com a previsão. Caso contrário, pode recorrer-se a um teste exato de Fisher ou a um teste de Mantel-Haentzal com valores p ajustados segundo o método de Bonferroni-Holm. Se, para a mesma concentração, houver indícios de uma maior variabilidade entre replicados do que a sugerida por uma distribuição binomial (frequentemente referida como variação «extrabinomial»), deve utilizar-se um teste exato de Fisher ou um teste de Cochran-Armitage robusto, como proposto na referência (27).
 
-65. A distribuição normal dos dados pode ser sujeita, por exemplo, ao teste de ajustamento de Kolmogorov-Smirnov, ao teste de rácio gama-desvio padrão (teste R/s) ou ao teste dual de Shapiro-Wilk (p ≤ 0,05). Para avaliar a homogeneidade da variância, pode recorrer-se aos testes de Cochran, de Levene ou de Bartlett (dual, p ≤ 0,05). Se forem cumpridos as requisitos dos testes paramétricos (normalidade homogeneidade da variância), podem realizar-se uma análise ANOVA e os testes multicomparativos subsequentes. Para averiguar se existem diferenças significativas (p < 0,05) entre os controlos e a várias concentrações de ensaio do produto, podem utilizar-se, comparações par-a-par (por exemplo, teste de Dunnett) ou testes de tendência regressiva (epor exemplo, teste de Williams). Alternativamente, pode recorrer-se a métodos não paramétricos (por exemplo, teste U de Bonferroni na versão de Holm ou teste de tendências de Jonckheere-Terpstra) para determinar a NOEC ou a LOEC.
+| TE | = | taxa de emergência, |
+| --- | --- | --- |
 
-66. Se for realizado um ensaio do limite (comparação de apenas uma amostra de controlo e uma amostra tratada com o produto) e forem cumpridos os requisitos dos testes paramétricos (normalidade homogeneidade), as respostas métricas (número total de vermes e biomassa, expressa na massa seca de vermes) podem ser avaliadas por um teste t de Student. Se estes requisitos não forem preenchidos, pode recorrer-se a um teste t de variância desigual (teste de Welch) ou a um teste não paramétrico, como o teste U de Mann-Whitney. O apêndice 6 apresenta algumas informações sobre a representatividade estatística observada nos testes de hipóteses no contexto do estudo interlaboratorial comparativo do método de ensaio.
+| ne | = | número de insetos vivos emergidos no recipiente, |
+| --- | --- | --- |
 
-67. Para detetar diferenças significativas entre os controlos (ensaio de controlo e controlo do solvente), os replicados de cada controlo podem ser testados da forma descrita para o ensaio do limite. Se esses testes não detetarem diferenças significativas, podem agrupar-se todos replicados. Caso contrário, todas as amostras tratadas com o produto devem ser comparadas com o controlo com solvente.
+| na | = | número de larvas introduzidas no recipiente (normalmente 20). |
+| --- | --- | --- |
 
-68. Os resultados devem ser interpretados com precaução caso se tenham registado desvios ao presente método de ensaio e sempre que as concentrações determinadas das soluções de ensaio sejam próximas do limite de deteção do método analítico utilizado. Devem indicar-se quaisquer desvios em relação ao presente método de ensaio.
+47. Uma alternativa mais adequada a amostras grandes, quando se regista variância extrabinomial, consiste em tratar a taxa de emergência como uma resposta contínua e aplicar métodos compatíveis com os dados de taxa de emergência em causa. Neste contexto, uma amostra «grande» é definida como aquela em que o número total de insetos emergidos e não emergidos é, cada um deles, superior a cinco por replicado (recipiente).
 
-69. O relatório de ensaio deve incluir pelo menos as seguintes informações:
+48. A aplicação de métodos de análise de variância implica a aplicação prévia aos valores de taxa de emergência de uma transformada de arco-seno da raiz quadrada ou de uma transformada de Tukey-Freeman, de forma a obter uma distribuição aproximadamente normal e uniformizar as variâncias. Quando se utilizam as frequências absolutas, podem ser aplicados os testes de Cochran-Armitage, exato de Fisher (com ajustamento de Bonferroni) e de Mantel-Haentzal. A transformação arco-seno da raiz quadrada consiste em calcular o inverso do seno (sin^-1^) da raiz quadrada do valor da taxa de emergência.
 
-— *Produto químico em estudo:*
+49. No respeitante às taxas de emergência, calculam-se os valores CEx por análise de regressão — por exemplo por recurso aos modelos *probit*, *logit* ou Weibull (28). Se a análise de regressão não resultar (por exemplo se o número de respostas parciais for inferior a dois), utilizam-se outros métodos não-paramétricos, como a média móvel ou interpolação simples.
 
-— dados de identificação química (denominação comum, denominação química, fórmula estrutural, número CAS, etc.), incluindo o grau de pureza e o método analítico de quantificação do produto químico em estudo; proveniência do produto químico em estudo, identidade e concentração dos solventes eventualmente utilizados;
+50. O tempo de desenvolvimento médio representa o tempo médio decorrido entre a introdução das larvas (dia 0 do ensaio) e a emergência dos insetos correspondentes (para o cálculo do tempo de desenvolvimento real, é necessário ter em conta a idade das larvas no momento da introdução). A taxa de desenvolvimento é o inverso do tempo de desenvolvimento (unidade: 1/dia) e representa a quantidade de desenvolvimento larvar que ocorre por dia. A taxa de desenvolvimento é o parâmetro preferido para a avaliação destes estudos de toxicidade de sedimentos, dado que a sua variância é mais baixa que a do tempo de desenvolvimento, sendo também mais homogénea e mais próxima da distribuição normal. Os testes paramétricos mais potentes adaptam-se, portanto, à taxa de desenvolvimento, mas não ao tempo de desenvolvimento. Tratando a taxa de desenvolvimento como uma resposta contínua, os valores de CEx podem ser estimados por recurso a uma análise de regressão — por exemplo como descrito em (29)(30). Os métodos de análise de variância (por exemplo o teste de Williams ou o teste de Dunnett) permitem determinar uma NOEC correspondente à taxa de desenvolvimento média. Dado que os insetos machos emergem antes das fêmeas, isto é, têm uma taxa de desenvolvimento maior, é conveniente calcular uma taxa de desenvolvimento para cada sexo, além da correspondente a todos os insetos.
 
-— quaisquer informações disponíveis sobre a natureza física e as propriedades físico-químicas, obtidas antes do início do ensaio — por exemplo, hidrossolubilidade, pressão de vapor, coeficiente de partição no solo (ou nos sedimentos, se disponível), log Kow, estabilidade na água, etc.;
+51. Para efeitos dos testes estatísticos, considera-se que o número de insetos observados no dia de inspeção x emergiu no ponto médio do intervalo de tempo compreendido entre o dia x e o dia x–d (d = duração do intervalo de inspeção, em geral 1 dia). A taxa de desenvolvimento média por recipiente ( ) é calculada com base na seguinte equação:
 
-— *Espécies sujeitas a ensaio:*
+|  | : | taxa de desenvolvimento média por recipiente, |
+| --- | --- | --- |
 
-— denominação científica, origem, pré-tratamentos eventuais, aclimatação, condições de cultura, etc.
+| i | : | índice do intervalo de inspeção, |
+| --- | --- | --- |
 
-— *Condições de ensaio:*
+| m | : | número máximo de intervalos de inspeção, |
+| --- | --- | --- |
 
-— procedimento de ensaio utilizado (estático, semiestático ou contínuo);
+| fi | : | número de insetos emergidos no intervalo de inspeção i, |
+| --- | --- | --- |
 
-— conceção do ensaio (número, material constituinte e dimensões das células de ensaio, volume de água por recipiente, massa e volume de sedimento por recipiente; no caso dos ensaios dinâmicos ou semiestáticos, taxa de renovação do volume de água), eventual arejamento utilizado antes e durante o ensaio, número de replicados, número de vermes por replicado no início da exposição, número de concentrações de ensaio, duração do condicionamento, períodos de equilibração e de exposição, frequência da colheita de amostras);
+| ne | : | número de insetos emergidos no final do ensaio (), |
+| --- | --- | --- |
 
-— espessura dos sedimentos e da água sobrenadante;
+| xi | : | taxa de desenvolvimento dos insetos emergidos no intervalo i, |
+| --- | --- | --- |
 
-— método de pré-tratamento e de enriquecimento ou aplicação do produto químico em estudo;
+| diai | : | dia de inspeção (dias decorridos desde a introdução das larvas), |
+| --- | --- | --- |
 
-— concentrações de ensaio nominais, pormenores sobre a colheita de amostras para análise química, métodos analíticos através dos quais foram obtidas as concentrações do produto químico em estudo;
+| di | : | duração do intervalo de inspeção i (número de dias, normalmente 1 dia). |
+| --- | --- | --- |
 
-— características dos sedimentos, como descrito nos ponto 24-25, e quaisquer outras medições efetuadas; preparação dos sedimentos formulados;
+52. Os rácios sexuais são dados quantais, pelo que devem ser avaliados por recurso ao teste exato de Fisher ou a outro método adequado. O rácio sexual natural da *Chironomus riparius* tem o valor um, o que significa que a abundância dos machos é igual à das fêmeas. O tratamento dos dados de rácio sexual deve ser o mesmo para as duas gerações. Uma vez que o número máximo de insetos por recipiente (ou seja, 20) é demasiado pequeno para possibilitar análises com significância estatística, determina-se o número total de insetos de cada sexo totalmente emergidos e vivos em todos os recipientes correspondentes à mesma concentração. Comparam-se numa tabela de contingência 2 × 2 esses dados não-transformados com os dados correspondentes ao grupo de controlo (do solvente) ou com os dados de controlo agregados.
 
-— preparação da água para o ensaio — caso seja utilizada água reconstituída — e respetivas características (concentração de oxigénio, pH, condutividade, dureza e quaisquer outros parâmetros medidos) antes do início do ensaio;
+53. Calcula-se a reprodução, expressa em fecundidade, como o número de aglomerados de ovos por fêmea. Mais concretamente, divide-se o número de aglomerados de ovos produzidos numa gaiola de criação pelo número de fêmeas vivas não-lesionadas nela introduzidas. Os métodos de análise de variância (por exemplo o teste de Williams ou o teste de Dunnett) permitem determinar uma NOEC correspondente à fecundidade.
 
-— informações pormenorizadas sobre a alimentação dos organismos, incluindo o tipo de alimentos, a preparação, a quantidade e o regime alimentar;
+54. A fertilidade dos aglomerados de ovos serve para quantificar o número de aglomerados de ovos férteis por fêmea. Divide-se o número de aglomerados de ovos férteis produzidos numa gaiola de criação pelo número de fêmeas vivas não-lesionadas nela introduzidas. Os métodos de análise de variância (por exemplo o teste de Williams ou o teste de Dunnett) permitem determinar uma NOEC correspondente à fertilidade.
 
-— intensidade luminosa e período(s) de iluminação;
+55. Elementos a constar do relatório do ensaio:
 
-— métodos utilizados para a determinação de todos os parâmetros biológicos (por exemplo, para a amostragem, inspeção e pesagem dos organismos de ensaio) e de todos os parâmetros abióticos (por exemplo, os parâmetros de qualidade da água e dos sedimentos);
+— estado físico e propriedades físico-químicas (hidrossolubilidade, pressão de vapor, log *K* ow, coeficiente de partição no solo — ou nos sedimentos, se disponível –, estabilidade na água e nos sedimentos etc.);
 
-— volume e/ou peso de todas as amostras para análise química;
+— dados de identificação química (denominação comum, denominação química, fórmula estrutural, número CAS etc.), incluindo o grau de pureza e o método analítico de determinação quantitativa do produto químico.
 
-— explicação detalhada do tratamento de todas as amostras para análise química, incluindo pormenores sobre a preparação, a armazenagem, os procedimentos de enriquecimento do solo com o produto químico em estudo, a extração, os procedimentos de análise do produto químico (com a respetiva precisão) e a recuperação do mesmo.
+— organismos utilizados no ensaio: espécie, nome científico, origem e condições de criação;
 
-— *Resultados:*
+— informações sobre o modo de manipulação dos aglomerados de ovos e das larvas;
 
-— qualidade da água nos recipientes de ensaio (pH, temperatura, concentração de oxigénio dissolvido, dureza, concentração de amoníaco e quaisquer outros parâmetros medidos);
+— informações sobre a manipulação dos adultos emergidos da 1.ª geração com um exaustor etc. (ver o apêndice 5);
 
-— teor de carbono orgânico total (COT), rácio massa seca/massa húmida, pH dos sedimentos e quaisquer outros parâmetros medidos;
+— idade dos organismos ao serem introduzidos nos recipientes de ensaio da 1.ª e 2.ª gerações.
 
-— número total e, se determinado, número de vermes completos e incompletos em cada câmara de ensaio, no final do mesmo;
+— sedimentos utilizados — de origem natural ou formulados (artificiais);
 
-— peso seco dos vermes em cada câmara de ensaio no final do ensaio, e caso tenha sido medido, o peso seco de uma subamostra dos vermes no início do ensaio;
+— sedimentos naturais: localização e descrição do local de colheita dos sedimentos, incluindo, se possível, o historial de contaminação; características dos sedimentos: pH, teor de carbono orgânico, razão C/N e granulometria (se pertinente);
 
-— qualquer comportamento anómalo em comparação com os controlos (por exemplo, fuga dos sedimentos, presença ou ausência de péletes fecais);
+— sedimentos formulados: preparação, ingredientes e características (teor de carbono orgânico, pH, humidade etc. medidos no início do ensaio);
 
-— mortalidade observada;
+— preparação da água para os ensaios, caso seja utilizada água reconstituída, e características da mesma (concentração de oxigénio, pH, dureza etc. medidos no início do ensaio);
 
-— estimativas de parâmetros de toxicidade, (por exemplo ECx, NOEC e/ou LOEC) e métodos estatísticos utilizados para a sua determinação;
+— espessura dos sedimentos e da camada de água sobrenadante nos recipientes de ensaio e nas placas de cristalização;
 
-— concentrações de ensaio nominais, concentrações de ensaio medidas e resultados de todas as análises efetuadas para determinar a concentração do produto químico em estudo nos recipientes de ensaio;
+— volume da água sobrenadante e da água dos poros; peso dos sedimentos húmidos (com e sem a água dos poros) dos recipientes de ensaio e das placas de cristalização;
 
-— quaisquer desvios aos critérios de validade.
+— recipientes de ensaio (material e dimensões);
 
-— *Avaliação dos resultados:*
+— placas de cristalização (material e dimensões);
 
-— coerência dos resultados com os critérios de validade referidos no ponto 13;
+— gaiolas de criação (material e dimensões);
 
-— discussão dos resultados, incluindo qualquer influência sobre os resultado do ensaio que decorra das alterações em relação ao presente método de ensaio.
+— método de preparação das soluções de reserva e concentrações ensaiadas nos recipientes de ensaio e nas placas de cristalização;
+
+— aplicação do produto químico em estudo nos recipientes de ensaio e nas placas de cristalização: concentrações ensaiadas, número de replicados e (se necessários) solventes;
+
+— condições de incubação nos recipientes de ensaio: temperatura, ciclo de iluminação e intensidade luminosa, arejamento (bolhas por segundo);
+
+— condições de incubação nas gaiolas de criação e nas placas de cristalização: temperatura, ciclo de iluminação e intensidade luminosa;
+
+— condições de incubação dos aglomerados de ovos nas placas de microtitulação (ou noutros recipientes): temperatura, ciclo de iluminação e intensidade luminosa;
+
+— informações pormenorizadas sobre a alimentação dos organismos, incluindo o tipo de alimentos, a preparação destes e a quantidade e frequência da alimentação.
+
+— concentrações de ensaio nominais, concentrações de ensaio medidas e resultados de todas as análises efetuadas para determinar a concentração do produto químico em estudo nos recipientes de ensaio e nas placas de cristalização;
+
+— qualidade da água nos recipientes de ensaio e nas placas de cristalização (pH, temperatura, oxigénio dissolvido, dureza e amoníaco);
+
+— água evaporada no ensaio eventualmente reposta nos recipientes de ensaio;
+
+— número de insetos machos e fêmeas emergidos diariamente por recipiente (1.ª e 2.ª gerações separadamente);
+
+— rácio sexual de insetos totalmente emergidos e vivos por nível de exposição (1.ª e 2.ª gerações separadamente);
+
+— número de larvas, por recipiente, que não emergiram como insetos adultos (1.ª e 2.ª gerações separadamente);
+
+— percentagem/fração de emergência por replicado e por concentração ensaiada (insetos machos e fêmeas agregados) (1.ª e 2.ª gerações separadamente);
+
+— taxa de desenvolvimento média dos insetos totalmente emergidos e vivos por replicado e por concentração ensaiada (insetos machos e fêmeas separados e também agregados) (1.ª e 2.ª gerações separadamente);
+
+— número de aglomerados de ovos depositados diariamente nas placas de cristalização, por gaiola de criação;
+
+— características dos aglomerados de ovos (dimensão, forma e fertilidade de cada um);
+
+— fecundidade — número de aglomerados de ovos dividido pelo número de fêmeas introduzidas na gaiola de criação;
+
+— fertilidade — número de aglomerados de ovos férteis dividido pelo número de fêmeas introduzidas na gaiola de criação;
+
+— estimativas de parâmetros de toxicidade, por exemplo CEx (e os intervalos de confiança associados) e NOEC, e métodos estatísticos utilizados para a determinação dos mesmos;
+
+— discussão dos resultados, incluindo qualquer influência nos resultados do ensaio decorrente de alterações efetuadas ao método de ensaio.

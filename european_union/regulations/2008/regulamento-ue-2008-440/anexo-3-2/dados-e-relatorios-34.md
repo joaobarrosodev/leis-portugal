@@ -1,163 +1,61 @@
 #### DADOS E RELATÓRIOS
 
-42. Por razões práticas, mede-se a pressão gasosa em milibares (1 mbar = 1 hPa = 10^2^ Pa; 1 Pa = 1 N/m^2^), o volume em litros e a temperatura em graus Celsius.
+70. Obtém-se a curva de absorção da substância em estudo exprimindo em função do tempo, numa escala aritmética, a concentração da substância nos vermes durante a fase de absorção. Se a curva tiver atingido um patamar, calcula-se do seguinte modo o fator de bioacumulação em estado estacionário (FBAEE):
 
-43. Dado que uma mole de metano e uma mole de dióxido de carbono contêm, cada uma, 12 g de carbono, pode exprimir-se do seguinte modo a massa de carbono num determinado volume de gases libertado:
+71. Determina-se o fator de bioacumulação cinético (FBAk) como o quociente ks/ke. Normalmente, determina-se a constante de velocidade de eliminação (ke) a partir da curva de eliminação (ou seja, da linha que representa a concentração da substância em estudo nos vermes durante a fase de eliminação). Em seguida, calcula-se a constante de velocidade de absorção, ks, a partir da cinética da curva de absorção. Para obter o fator FBAk e as constantes de velocidade ks e ke, é preferível recorrer a métodos informáticos de estimativa de parâmetros não-linear (ver o apêndice 2). Se, manifestamente, a curva de eliminação não obedecer a uma cinética de primeira ordem, devem ser utilizados modelos mais complexos (25)(27)(52).
 
-*m* = 12 × 10^3^ × *n* Equação [1]
+72. Determina-se o fator de acumulação biota-sedimentos (FABS) por normalização do FBAk em função do teor de lípidos dos vermes e do teor de carbono orgânico total dos sedimentos.
 
-| m | = | massa de carbono (mg) num dado volume de gases libertado; |
-| --- | --- | --- |
+73. Sempre que os valores determinados para as concentrações de ensaio sejam próximos do limite de deteção do método analítico utilizado, os resultados devem ser interpretados com precaução.
 
-| 12 | = | massa atómica relativa do carbono; |
-| --- | --- | --- |
+74. A obtenção de curvas de absorção e de eliminação bem definidas constitui um indicador de boa qualidade dos dados de bioacumulação. Em geral, em estudos bem concebidos, os limites de confiança dos valores do FBA não excedem 25 % (5).
 
-| n | = | número de moles de gases no volume em causa. |
-| --- | --- | --- |
+75. Elementos a constar do relatório do ensaio:
 
-44. De acordo com a lei dos gases perfeitos, pode exprimir-se *n* do seguinte modo:
+— estado físico e propriedades físico-químicas, por exemplo log Kow e hidrossolubilidade;
 
-Equação [2]
+— dados de identificação química; proveniência da substância em estudo, identidade e concentração dos solventes eventualmente utilizados;
 
-| p | = | pressão gasosa (em pascal); |
-| --- | --- | --- |
+— em caso de marcação radioativa, localização exata dos átomos marcadores, radioatividade específica e percentagem de radioatividade associada a impurezas.
 
-| V | = | volume dos gases (m^3^); |
-| --- | --- | --- |
+— denominação científica, estirpe, origem, pré-tratamentos eventuais, aclimatação, idade, gama de dimensões etc.
 
-| R | = | constante universal dos gases perfeitos [8,314 J/(molK)]; |
-| --- | --- | --- |
+— tipo de ensaio (estático, semiestático ou de fluxo contínuo);
 
-| T | = | temperatura de incubação (kelvin). |
-| --- | --- | --- |
+— tipo e características da iluminação utilizada e fotoperíodo(s);
 
-Equação [3]
+— protocolo do ensaio [por exemplo número, matéria e dimensão das câmaras de ensaio, volume de água, massa e volume de sedimentos, taxa de renovação da água (ensaios de fluxo contínuo ou semiestático), eventual arejamento antes do ensaio e durante o ensaio, número de replicados, número de vermes por replicado, número de concentrações ensaiadas, duração da fase de absorção e da fase de eliminação, frequência de colheita de amostras];
 
-| mh | = | massa líquida de carbono gasoso no espaço livre acima da superfície do líquido (mg); |
-| --- | --- | --- |
+— método de preparação e de aplicação da substância em estudo e razões da escolha desse método;
 
-| D*p* | = | resultado da subtração, à média da diferença entre as pressões inicial e final nos recipientes de ensaio, da média correspondente nos recipientes do branco (milibar); |
-| --- | --- | --- |
+— concentrações nominais ensaiadas;
 
-| Vh | = | volume do espaço livre acima da superfície do líquido (l); |
-| --- | --- | --- |
+— origem dos componentes da água e dos sedimentos artificiais ou — caso se utilizem meios naturais — origem da água e dos sedimentos, descrição dos eventuais tratamentos prévios, resultados de eventuais demonstrações da capacidade dos animais sujeitos ao ensaio de viverem e/ou de se reproduzirem nos meios utilizados, características dos sedimentos [pH e teor de amoníaco da água dos poros (no caso dos sedimentos naturais), teor de carbono orgânico total, distribuição granulométrica (percentagem de areias, de limos e de argilas), percentagem de humidade e outras medições efetuadas] e características da água [pH, dureza, condutividade, temperatura, concentração de oxigénio dissolvido, teores de cloro residual (se for medido) e outras medições efetuadas];
 
-| 0,1 | = | fator de conversão de newton/m^2^ em milibar e de m^3^ em litro. |
-| --- | --- | --- |
+— peso seco nominal e medido, em percentagem do peso húmido (ou razão peso seco/peso húmido), dos sedimentos artificiais; peso seco medido, em percentagem do peso húmido (ou razão peso seco/peso húmido), dos sedimentos naturais;
 
-*mh*=0,468(Δ*p*·*Vh*) Equação [4]
+— qualidade da água nas câmaras de ensaio, caracterizada pela temperatura, pelo pH, pelo teor de amónio, pela dureza total e pela concentração de oxigénio dissolvido;
 
-*Nota:* Cálculo alternativo do volume — Conversão das leituras manométricas em mililitros de gases produzidos utilizando a curva de referência obtida por representação das leituras manométricas em função do volume injetado (ml) (apêndice 2). Calcula-se o número de moles (n) de gases presentes no espaço livre acima da superfície do líquido de cada recipiente dividindo a produção gasosa acumulada (ml) por 25 286 ml/mole, que representa o volume ocupado por uma mole de gases à pressão atmosférica normal e 35 °C. Dado que uma mole de CH4 e uma mole de CO2 contêm, cada uma, 12 g de carbono, pode exprimir-se pela equação [5] a quantidade de carbono (*mh*, em miligrama) presente no espaço livre acima da superfície do líquido:
+— informações pormenorizadas sobre o tratamento das amostras de água, de sedimentos e de vermes, nomeadamente elementos sobre a preparação, a conservação, o enriquecimento com a substância em estudo, a extração e as análises (incluindo a precisão destas) da substância em estudo e do teor de lípidos, bem como as recuperações da substância em estudo.
 
-*mh*=12×10^3^×*n* Equação [5]
+— mortalidade dos vermes de controlo e dos vermes de cada câmara de ensaio e eventuais efeitos subletais observados, incluindo comportamentos anormais (por exemplo afastamento dos vermes relativamente aos sedimentos, presença ou ausência de excrementos, ausência de reprodução);
 
-Equação [6]
+— peso seco medido, em percentagem do peso húmido (ou razão peso seco/peso húmido), dos sedimentos e dos organismos sujeitos ao ensaio (útil para a normalização);
 
-| mh | = | massa líquida de carbono gasoso no espaço livre acima da superfície do líquido (mg); |
-| --- | --- | --- |
+— teor de lípidos dos vermes;
 
-| D*V* | = | média da diferença entre o volume de gases no espaço livre acima da superfície do líquido nos recipientes de ensaio e nos recipientes do branco; |
-| --- | --- | --- |
+— curvas que evidenciem a cinética da absorção e da eliminação da substância em estudo nos vermes e tempo decorrido até ao estado estacionário;
 
-| 25 286 | = | volume ocupado por uma mole de gases a 35 °C e a uma atmosfera. |
-| --- | --- | --- |
+— Ca, Cs e Cw (com o desvio-padrão e o intervalo de variação, se for caso disso) para todos os momentos de colheita de amostras (Ca expressa em g/kg de peso húmido e peso seco de todo o corpo, Cs expressa em g/kg de peso húmido e peso seco de sedimentos e Cw em mg/l). Se (por exemplo para comparação dos resultados de dois ou mais ensaios realizados em animais com teores de lípidos diferentes) for necessário um fator de acumulação biota-sedimentos (FABS, ver a definição no apêndice 1), Ca deve igualmente ser expressa em g/kg de lípidos do organismo e Cs em g/kg de carbono orgânico dos sedimentos;
 
-45. Pode acompanhar-se a biodegradação representando o aumento de pressão acumulado, Dp (milibar), em função do tempo. A partir desta curva, identifica-se e regista-se a fase de latência (dias). A fase de latência é a que decorre desde o início do ensaio até começar uma degradação significativa (ver exemplo no apêndice 3). Caso tenham sido colhidas e analisadas amostras intermédias do líquido sobrenadante (ver os pontos 40, 46 e 47), pode representar-se graficamente a função do carbono total produzido (acumulado na fase gasosa e na fase líquida), em vez da pressão acumulada unicamente.
+— FBA (expresso em kg de sedimentos húmidos/kg de vermes húmidos), constante de velocidade de absorção a partir dos sedimentos, ks (expressa em g de sedimentos húmidos/kg de vermes húmidos/dia) e constante de velocidade de eliminação, ke (expressa em dia^-1^); adicionalmente, pode indicar-se no relatório o fator de acumulação biota-sedimentos (FABS, expresso em kg de carbono orgânico dos sedimentos/kg de lípidos dos vermes);
 
-46. Despreza-se a quantidade de metano no líquido, pois sabe-se que a hidrossolubilidade deste gás é muito baixa. Calcula-se a massa de carbono inorgânico no líquido dos recipientes de ensaio por meio da seguinte equação:
+— resíduos não-eliminados no final da fase de eliminação;
 
-*ml*=*Cnet*×*Vl* Equação [7]
+— caso tenham sido medidas: percentagens da substância parental, dos produtos de degradação desta e dos resíduos ligados (ou seja, percentagem da substância em estudo que não pode ser extraída por métodos de extração correntes) detetadas nos animais sujeitos ao ensaio;
 
-| ml | = | massa de carbono inorgânico no líquido (mg); |
-| --- | --- | --- |
+— métodos utilizados na análise estatística dos dados.
 
-| Cnet | = | diferença entre a concentração de carbono inorgânico nos recipientes de ensaio e a concentração de carbono inorgânico nos recipientes de controlo, no final do ensaio (mg/l); |
-| --- | --- | --- |
+— coerência dos resultados com os critérios de validade enumerados no ponto 21;
 
-| Vl | = | volume de líquido no recipiente (l). |
-| --- | --- | --- |
-
-47. Calcula-se a massa total de carbono gaseificado em cada recipiente por meio da seguinte equação:
-
-*mt*=*mh*+*ml* Equação [8]
-
-48. Calcula-se a massa de carbono em cada recipiente de ensaio, proveniente da substância em estudo adicionada, por meio da seguinte equação:
-
-*mv*=*Cc*×*Vl* Equação [9]
-
-| mv | = | massa de carbono proveniente da substância em estudo (mg); |
-| --- | --- | --- |
-
-| Cc | = | concentração de carbono proveniente da substância em estudo no recipiente de ensaio (mg/l); |
-| --- | --- | --- |
-
-| Vl | = | volume de líquido no recipiente de ensaio (l). |
-| --- | --- | --- |
-
-49. Por meio da equação [10], calcula-se a percentagem de biodegradação a partir dos gases presentes no espaço livre acima da superfície do líquido; por meio da equação [11], calcula-se a percentagem total de biodegradação:
-
-*Dh*= (*mh*/*mv*) × 100 Equação [10]
-
-*Dt*= (*mt*/*mv*) × 100 Equação [11]
-
-*Dp*= (1 –*Se*/*Si*) × 100 Equação [12]
-
-| Dp | = | degradação primária da substância em estudo ( %); |
-| --- | --- | --- |
-
-| Si | = | concentração inicial da substância em estudo (mg/l); |
-| --- | --- | --- |
-
-| Sf | = | concentração final da substância em estudo (mg/l). |
-| --- | --- | --- |
-
-*Dp ^1^*= [1 – (*Se*–*Seb*)/(*Si*–*Sib*)] × 100 Equação [13]
-
-| *Dp* ^1^ | = | degradação primária corrigida da substância em estudo ( %); |
-| --- | --- | --- |
-
-| Sib | = | concentração inicial «aparente» da substância em estudo nos brancos (mg/l); |
-| --- | --- | --- |
-
-| Sfb | = | concentração final «aparente» da substância em estudo nos brancos (mg/l). |
-| --- | --- | --- |
-
-50. Apenas se podem utilizar leituras de pressão relativas a recipientes que não evidenciem coloração rosa (ver o ponto 33). Minimiza-se a contaminação por oxigénio recorrendo a técnicas adequadas de manipulação anaeróbia.
-
-51. Pode considerar-se o ensaio válido se a substância de referência atingir um patamar que represente mais de 60 % de biodegradação ([^110^](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0276)).
-
-52. Se, no final do ensaio, o pH não estiver compreendido no intervalo 7 ± 1 e a percentagem de biodegradação verificada for insuficiente, repete-se o ensaio aumentando o poder de tamponamento do meio.
-
-53. A produção de gases nos recipientes que contêm a substância em estudo e a substância de referência tem de ser, pelo menos, igual à produção de gases nos recipientes que contêm apenas a substância de referência. A situação contrária indicia inibição da produção gasosa. Em alguns casos, a produção de gases nos recipientes que contêm a substância em estudo, mas não a substância de referência, pode ser inferior à produção de gases dos brancos, constituindo isso indício de poder inibidor da substância em estudo.
-
-54. Elementos a constar do relatório do ensaio:
-
-— denominação comum, denominação química, número CAS, fórmula estrutural e propriedades físico-químicas pertinentes;
-
-— grau de pureza da substância (presença de impurezas);
-
-— volume do líquido diluído do digestor (*Vl*) e volume do espaço livre acima da superfície do líquido (*Vh*) em cada recipiente;
-
-— descrição dos recipientes de ensaio, das principais características da medição do biogás (por exemplo o tipo de manómetro) e do analisador de carbono inorgânico;
-
-— aplicação da substância em estudo e da substância de referência ao sistema de ensaio: concentrações utilizadas no ensaio e eventual utilização de solventes;
-
-— caracterização do inóculo utilizado: nome da estação de tratamento de águas residuais, descrição da fonte de águas residuais tratada (por exemplo temperatura de funcionamento, tempo de retenção das lamas, origem predominantemente doméstica ou não etc.), concentração, informações necessárias para fundamentar o que precede e informações sobre eventuais tratamentos prévios do inóculo (por exemplo digestão ou exposição prévias);
-
-— temperatura de incubação;
-
-— número de replicados.
-
-— valores de pH e do carbono inorgânico no final do ensaio;
-
-— caso tenham sido efetuadas medições específicas, concentração da substância em estudo no início e no final do ensaio;
-
-— quadros com todos os dados medidos nos recipientes de ensaio, dos brancos e da substância de referência e, se for caso disso, nos recipientes de verificação do poder inibidor (por exemplo pressão em milibar e concentração de carbono inorgânico em mg/l); os dados relativos ao espaço livre acima da superfície do líquido indicam-se separadamente dos dados relativos ao líquido;
-
-— tratamento estatístico dos dados, duração do ensaio e diagrama da biodegradação da substância em estudo, da substância de referência e na experiência de verificação do poder inibidor;
-
-— percentagem de biodegradação da substância em estudo e da substância de referência;
-
-— motivos das eventuais rejeições de resultados do ensaio;
-
-— discussão dos resultados.
+— resultados inesperados ou inabituais, por exemplo eliminação incompleta da substância em estudo pelos animais sujeitos ao ensaio; nesses casos, os resultados de estudos preliminares podem fornecer informações úteis.

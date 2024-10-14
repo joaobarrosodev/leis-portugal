@@ -1,11 +1,9 @@
 #### VALIDADE DO ENSAIO
 
-10. Um ensaio é considerado válido se forem cumpridas as seguintes condições:
+13. Um ensaio é considerado válido quando satisfaz os seguintes critérios:
 
-— a emergência nos controlos deve ser de, pelo menos, 70 % no final do ensaio (1)(6),
+— Um estudo interlaboratorial comparativo (13) demonstrou que, no caso da espécie *Lumbriculus variegatus*, o número médio de indivíduos vivos por replicado nos controlos deve ter aumentado, no final da exposição, num fator mínimo de 1,8 relativamente ao número de indivíduos por replicado no início da exposição.
 
-— a emergência de indivíduos adultos das espécies *C. riparius* e *C. yoshimatsui* nos recipientes de controlo deve ocorrer 12 a 23 dias após a inserção destas espécies nos recipientes; no caso da *C. tentans*, é necessário um período de 20 a 65 dias,
+— O pH da água sobrenadante está compreendido entre 6 e 9, durante todo o ensaio.
 
-— no final do ensaio, devem determinar-se o pH e a concentração de oxigénio dissolvido em cada recipiente. A concentração de oxigénio deve ser de, pelo menos, 60 % do valor da saturação com ar (VSA) à temperatura utilizada e o pH da água sobrenadante deve estar compreendido entre 6 e 9, em todos os recipientes de ensaio,
-
-— a temperatura da água não deve variar mais de ± 1,0 °C. Esta temperatura pode ser controlada numa sala isotérmica, caso em que a temperatura ambiente deve ser confirmada a intervalos adequados.
+— A concentração de oxigénio na água sobrenadante não é inferior a 30 % do valor da saturação no ar (VSA), à temperatura de ensaio, durante o mesmo.

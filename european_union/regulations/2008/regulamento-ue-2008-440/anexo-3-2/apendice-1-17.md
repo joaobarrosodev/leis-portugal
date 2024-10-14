@@ -1,61 +1,31 @@
 #### Apêndice 1
 
-Adequação: descrição da relação de um ensaio com o objeto de interesse e da sua importância e utilidade para um determinado fim. Traduz a medida em que o ensaio mede ou prevê corretamente o efeito biológico em causa. A adequação comporta a exatidão (concordância) de um ensaio (1).
+Para efeitos do presente método de ensaio, utilizam-se as seguintes definições e abreviaturas:
 
-Atividade estrogénica: capacidade de um produto químico reproduzir o 17β-estradiol na sua capacidade de ligação a recetores de estrogénios. O presente método de ensaio permite detetar a ligação ao hERα.
+**Biomassa**: peso seco de matéria viva presente numa população, expresso por unidade de volume; por exemplo, mg de algas/litro de solução de ensaio. Normalmente, a biomassa é definida como uma massa, mas no presente ensaio o termo é utilizado na aceção de massa por unidade de volume. Ainda no presente ensaio, são normalmente medidos alguns valores alternativos de biomassa, como as contagens de células, a fluorescência, etc., sendo o termo «biomassa» utilizado também para essas medições alternativas.
 
-CF: quadro conceptual da OCDE para ensaio e avaliação de perturbadores do sistema endócrino.
+**Produto químico**: uma substância ou mistura.
 
-Competência técnica: capacidade comprovada para efetuar um ensaio de forma adequada antes de ensaiar substâncias desconhecidas.
+medida adimensional da variabilidade de um parâmetro, definida como a relação entre o desvio-padrão e a média. Esta medida pode igualmente ser expressa em termos de percentagem. No respeitante ao coeficiente de variação médio da taxa de crescimento específica média em culturas de controlo replicadas:
 
-Critérios de aceitabilidade: normas mínimas para a realização de controlos experimentais e padrões de referência. Para que uma experiência seja considerada válida, devem ser satisfeitos todos os critérios de aceitabilidade.
+1. Calcular o CV, em percentagem, da taxa média de crescimento específico de cada replicado a partir das taxas de crescimento diárias/em cada secção do ensaio.
 
-CV: coeficiente de variação.
+2. Calcular o valor médio de todos os valores calculados de acordo com o ponto 1, a fim de obter o coeficiente de variação médio das taxas de crescimento específico diárias/em cada secção do ensaio dos replicados das culturas de controlo.
 
-DP: desvio-padrão.
+**ECx**: concentração do produto químico em estudo que, dissolvida no meio de ensaio, resulta numa redução de x % (por exemplo: 50 %) do crescimento do organismo de ensaio, após um determinado período de exposição (que deverá ser explicitamente mencionado nos casos em que se afaste da duração total ou normal do ensaio). A fim de indicar de forma inequívoca se o valor de EC se refere à taxa de crescimento ou ao rendimento, o símbolo «ErC» é utilizado no primeiro caso e o símbolo «EyC» no segundo.
 
-E2: 17β-estradiol.
+**Meio de cultura**: meio de cultura sintético completo em que as algas de ensaio são cultivadas quando expostas ao produto químico em estudo. Em geral, o produto químico em estudo é dissolvido no meio de ensaio.
 
-ED: desregulação do sistema endócrino.
+**Taxa de crescimento** (taxa média de crescimento específico): aumento logarítmico da biomassa durante o período de exposição.
 
-Ensaio «me-too»: expressão coloquial para designar um método que é, estrutural e funcionalmente, semelhante a um método de ensaio de referência validado e aceite. O termo é sinónimo de «método de ensaio similar».
+**Menor concentração com efeito observável (LOEC)**: concentração mais baixa à qual se observa que o produto químico em estudo tem um efeito estatisticamente significativo (p < 0,05) de redução do crescimento, quando comparada com o controlo, para um determinado período de exposição. No entanto, todas as concentrações de ensaio superiores à LOEC devem ter um efeito prejudicial igual ou superior ao verificado com a LOEC. Se estas duas condições não puderem ser satisfeitas, deve fornecer-se uma explicação circunstanciada sobre a forma como se determinou a LOEC (e, consequentemente, a NOEC).
 
-ER: Recetor de estrogénio.
+**Concentração sem efeitos observáveis (NOEC)**: concentração de ensaio imediatamente inferior à LOEC.
 
-Estrogénio de referência: 17ß-estradiol (E2, CAS 50-28-2).
+**Variável de resposta**: variável de estimação da toxicidade, derivada de qualquer dos parâmetros medidos que descrevem a biomassa por diferentes métodos de cálculo. No caso do presente método de ensaio, as taxas de crescimento e os rendimentos são variáveis de resposta derivadas da medição direta da biomassa ou de qualquer dos métodos alternativos mencionados.
 
-Exatidão (concordância): grau de concordância entre os resultados do ensaio e um valor de referência aceite. Constitui uma medida da eficiência do método e um aspeto da adequação. Este termo e o termo «concordância» são muitas vezes utilizados indistintamente para indicar uma proporção de resultados corretos do método de ensaio (1).
+**Taxa de crescimento específico**: variável de resposta definida como o quociente da diferença entre os logaritmos naturais de um parâmetro de observação (no presente método, a biomassa) e o respetivo período.
 
-Fiabilidade: indica em que medida um ensaio pode ser reproduzido ao longo do tempo num mesmo laboratório e entre laboratórios utilizando o mesmo protocolo. A fiabilidade é avaliada com base nos valores calculados das reprodutibilidades intralaboratorial e interlaboratorial.
+**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
 
-hERα: recetor alfa de estrogénio humano.
-
-IC50: concentração semimáxima efetiva de um produto químico em estudo inibidor.
-
-ICCVAM: Interagency Coordinating Committee on the Validation of Alternative Methods [Comissão de Coordenação da Validação de Métodos Alternativos].
-
-LEC: menor concentração eficaz é a menor concentração do produto químico em estudo que produz uma resposta (ou seja, a menor concentração do produto químico em estudo em que o fator de indução é estatisticamente diferente do controlo do veículo concorrente).
-
-Método de ensaio validado: método de ensaio relativamente ao qual foram realizados estudos de validação com vista a determinar a sua adequação (incluindo a exatidão) e fiabilidade para um determinado fim. Importa referir que um método de ensaio validado pode não ser suficientemente exato e fiável para ser considerado aceitável para o fim pretendido (1).
-
-Métodos de ensaio de referência: ensaios em que se baseia o PBTG 493.
-
-Normas de desempenho: normas, associadas a um método de ensaio validado, com base nas quais pode ser avaliada a comparabilidade de um ensaio proposto que seja mecanística e funcionalmente similar. Incluem: (1) componentes essenciais do método de ensaio; (2) uma lista mínima de produtos químicos de referência, escolhidos de entre os produtos químicos utilizados para demonstrar o desempenho aceitável do método de ensaio validado; e (3) níveis de exatidão e fiabilidade comparáveis, baseados no que foi obtido para o método de ensaio validado, que o método de ensaio proposto deve demonstrar quando avaliado pela utilização da lista mínima de produtos químicos de referência (1).
-
-PBTG: diretriz de ensaio baseada no desempenho.
-
-Produto químico: uma substância ou mistura.
-
-Produto químico em estudo: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
-
-RBA: afinidade de ligação relativa. A RBA de uma substância é calculada como uma percentagem do log(IC50) para a substância relativamente ao log(IC50) para o 17β-estradiol.
-
-Regra dos 10 %: opção de excluir da análise dados em que a média dos replicados para a percentagem de ligação específica do [^3^H]17β-estradiol tenha superior em 10 % ou mais à observada para o valor médio a uma concentração inferior (ver apêndice 4).
-
-Reprodutibilidade interlaboratorial: uma medida do grau em que diferentes laboratórios qualificados que utilizam o mesmo protocolo e testam as mesmas substâncias podem produzir resultados qualitativa e quantitativamente similares. A reprodutibilidade interlaboratorial é determinada durante os processos de pré-validação e validação e indica em que medida um método pode ser transferido com êxito entre laboratórios, igualmente designada «reprodutibilidade entre laboratórios» (1).
-
-Reprodutibilidade intralaboratorial: uma medida do grau em que pessoal qualificado do mesmo laboratório consegue replicar resultados com êxito utilizando o mesmo protocolo, em momentos diferentes. Igualmente designada «reprodutibilidade intralaboratorial» (1).
-
-Substâncias para a demonstração de competência técnica: um subconjunto das substâncias de referência incluídas nas normas de desempenho que pode ser utilizado pelos laboratórios para demonstrar competência técnica com um ensaio normalizado. Os critérios de seleção destas substâncias incluem normalmente o facto de representarem a gama de respostas, estarem comercialmente disponíveis e disporem de dados de referência de elevada qualidade.
-
-Validação: o processo de estabelecimento da fiabilidade e adequação de uma determinada abordagem, método, processo ou avaliação para um determinado fim (1).
+**Rendimento**: valor de uma variável de medição no final do período de exposição menos o valor da variável de medição no início do período de exposição, que exprime o aumento da biomassa durante o ensaio.

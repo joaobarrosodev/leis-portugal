@@ -1,3 +1,0 @@
-#### PRODUTOS QUÍMICOS DE REFERÊNCIA
-
-9. Para ter a certeza de que a sensibilidade da população do laboratório não sofreu alterações, pode proceder-se ao ensaio periódico de produtos químicos de referência. Tal como no caso das dáfnias, seria suficiente um ensaio de toxicidade aguda às 48 horas (17). Todavia, enquanto não se dispõe de orientações validadas para o ensaio de toxicidade aguda, é de ponderar a realização de um ensaio de toxicidade crónica de acordo com o capítulo C.28 deste anexo. São exemplos de produtos químicos tóxicos de referência utilizados com êxito em estudos interlaboratoriais comparativos e estudos de validação o lindano, a trifluralina, o pentaclorofenol, o cloreto de cádmio e o cloreto de potássio (1)(3)(6)(7)(18).

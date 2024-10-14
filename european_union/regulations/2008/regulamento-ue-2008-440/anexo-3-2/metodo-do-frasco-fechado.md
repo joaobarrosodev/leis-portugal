@@ -105,7 +105,7 @@ b) concentração de x mg por litro da substância em estudo (x tem normalmente 
 
 c) concentração de 2 mg por litro de uma substância facilmente degradável e de x mg por litro da substância em estudo.
 
-28. Caso se opte por realizar análises específicas, pode realizar-se uma experiência físico-química para verificar se a substância em estudo é removida por mecanismos abióticos, por exemplo hidrólise ou adsorção. Pode realizar-se um ensaio de controlo físico-químico adicionando cloreto de mercúrio (II) (HgCl2) ([^105^](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0268)) (50-100 mg/l), a fim de suspender a atividade microbiana, a frascos em duplicado que contenham a substância em estudo. Uma diminuição significativa, neste ensaio de controlo físico-químico, da concentração da substância específica indicia mecanismos de remoção abióticos.
+28. Caso se opte por realizar análises específicas, pode realizar-se uma experiência físico-química para verificar se a substância em estudo é removida por mecanismos abióticos, por exemplo hidrólise ou adsorção. Pode realizar-se um ensaio de controlo físico-químico adicionando cloreto de mercúrio (II) (HgCl2) ([^101^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0246)) (50-100 mg/l), a fim de suspender a atividade microbiana, a frascos em duplicado que contenham a substância em estudo. Uma diminuição significativa, neste ensaio de controlo físico-químico, da concentração da substância específica indicia mecanismos de remoção abióticos.
 
 29. Utilizam-se normalmente num ensaio os seguintes frascos:
 

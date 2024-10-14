@@ -1,29 +1,43 @@
 #### Apêndice 2
 
-Este modelo utiliza, no mínimo, 5 machos e 5 fêmeas para cada concentração, totalizando, no mínimo, 40 animais (20 machos e 20 fêmeas, além dos controlos positivos pertinentes).
+*Para ambas as versões do MLA (ágar e micropoço)*
 
-O modelo, que constitui uma das conceções multifatoriais mais simples, equivale a uma análise de variância bidirecional, em que o sexo e a concentração são os principais efeitos. Os dados podem ser analisadas por vários pacotes normalizados de *software* estatístico, como SPSS, SAS, STATA e Genstat, bem como por recurso ao parâmetro R.
+A citotoxicidade é definida como o crescimento total relativo (RTG), que abrange o crescimento relativo em suspensão (RSG) durante o período de expressão de 2 dias e a eficiência de clonagem relativa (RCE) obtida no momento da seleção de mutantes. O RTG, a RSG e a RCE são expressos em percentagem.
 
-A análise discrimina, no conjunto de dados, a variabilidade entre os sexos, a variabilidade entre as concentrações e a variabilidade ligada à interação entre os sexos e as concentrações. Cada um dos termos é testado em função da variabilidade entre os animais replicados nos grupos do mesmo sexo, para a mesma concentração. Estão disponíveis em muitos manuais de estatística (ver referências), bem como na função «ajuda» dos pacotes estatísticos, dados pormenorizados relativos à metodologia em causa.
+**Cálculo da RSG:** O crescimento em suspensão 1 (SG1) é a taxa de crescimento entre o dia 0 e o dia 1 (concentração celular no dia 1 / concentração celular no dia 0); o crescimento em suspensão dois (SG2) é a taxa de crescimento entre o dia 1 e o dia 2 (concentração celular no dia 2 / concentração celular no dia 1). O RSG é o SG total (SG1 × SG2) da cultura tratada em relação ao controlo sem tratamento/do solvente. Ou seja: RSG = [SG1(ensaio) × SG2(ensaio)] / [SG1(controlo) × SG2(controlo)] O SG1 deve ser calculado a partir da concentração inicial de células utilizada no início do tratamento celular. Quantifica qualquer citotoxicidade diferencial que ocorra na(s) cultura(s) de ensaio durante o tratamento das células.
 
-A análise consiste em confrontar o termo da interação sexo-concentração no quadro ANOVA ([^24^](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0067)). Na ausência de um termo de interação significativo, os valores combinados entre os sexos ou as concentrações proporcionam provas estatísticas válidas entre as concentrações, com base nas que são agrupadas no termo de variabilidade dos grupos ANOVA.
+A RCE é a eficiência relativa de clonagem da cultura de ensaio comparada com a eficiência relativa de clonagem da amostra de controlo não tratada/de solvente obtida no momento da seleção de mutantes.
 
-A análise prossegue repartindo a estimativa da variabilidade entre as concentrações por contrastes, o que proporciona uma melhor abordagem dos contrastes lineares e quadráticos das respostas às concentrações. Quando existe uma interação significativa sexo-concentração, este termo pode igualmente ser cindido no contraste de interação linear em função do sexo e no contraste de interação quadrática em função do sexo. Ambos os termos em causa permitem determinar se as respostas às concentrações são paralelas para ambos os sexos ou se há resposta diferencial entre estes.
+***Crescimento total relativo (RTG):*** RTG=RSG × RCE
 
-A estimativa do agrupamento no contexto da variabilidade do grupo pode ser utilizada como teste par-a-par da diferença entre as médias. As comparações podem ser feitas entre as médias para ambos os sexos e as médias para a concentração diferente, bem como entre as concentrações do controlo negativo. Caso haja uma interação significativa, podem fazer-se comparações entre as médias de várias concentrações, com um só sexo, ou entre as médias dos sexos para a mesma concentração.
+A citotoxicidade é avaliada pela sobrevivência relativa, ou seja, a eficiência de clonagem (CE) de células colocadas em placas imediatamente após o tratamento, ajustada por eventuais perdas de células durante este, em comparação com a eficiência de clonagem nos controlos negativos (sobrevivência de 100 %). O ajustamento pela perda de células durante o tratamento é calculado do seguinte modo:
 
-Muitos manuais de estatística abordam a teoria, a conceção, a metodologia, a análise e a interpretação de abordagens fatoriais, que vão desde a forma mais simples (bifatorial) às formas mais complexas utilizadas na metodologia de ensaio. Apresenta-se a seguir uma lista não exaustiva. Algumas publicações dão exemplos concretos de abordagens comparáveis, incluindo, por vezes, o código para efetuar as análises por recurso a vários pacotes de *software*.
+A RS de uma cultura tratada pelo produto químico em estudo é calculada do seguinte modo:
 
-1) Box, G.E.P, Hunter, W.G. and Hunter, J.S. (1978). Statistics for Experimenters. An Introduction to Design, Data Analysis, and Model Building. New York: John Wiley & Sons.
+A frequência de mutação (MF) é a eficiência de clonagem de colónias mutantes em meio seletivo (CEM) ajustada pela eficiência de clonagem em meio não seletivo no momento da seleção de mutantes (CEV). Ou seja, MF=CEM/CEV. O cálculo destas duas eficiências de clonagem para os métodos de clonagem do ágar e dos micropoços é descrito a seguir.
 
-2) Box G.E.P. & Draper, N.R. Empirical model-building and response surfaces. John Wiley & Sons Inc.
+***MLA versão ágar:*** Na versão de ágar macio do MLA, o número de colónias na placa de seleção de mutantes (CM) e o número de colónias na placa de não seleção ou de eficiência da clonagem (contagem viável) (CV) são obtidos através da contagem direta dos clones. Quando houver 600 células em placas para eficiência de clonagem (CE) para a seleção de mutantes (CEM) e as placas não selecionadas ou de eficiência de clonagem (contagem viável) (CEV) e 3 × 10^6^ células forem utilizadas para a seleção de mutantes,
 
-3) Doncaster, C.P. & Davey, A.J.H. Analysis of Variance and Covariance: How to Choose and Construct Models for the Life Sciences. Cambridge University Press.
+CEM = CM / (3 × 10^6^) = (CM / 3) × 10^-6^
 
-4) Mead, R. (1990) The Design of Experiments. Statistical principles for practical application. Cambridge University Press.
+CEV = CV / 600
 
-5) Montgomery D.C. (1997) Design and Analysis of Experiments. John Wiley & Sons Inc.
+***MLA e TK6 versão micropoços:*** Na versão micropoços dos MLA, a CM e a CV são definidas como o produto do número total de micropoços (TW) e o número provável de colónias por poço (P) nas placas de micropoços.
 
-6) Winer, B.J. Statistical Principles in Experimental Design. McGraw Hill.
+CM = PM × TWM
 
-7) Wu, C.F.J & Hamada, M.S. (2009). Planning, Analysis and Optimization. John Wiley & Sons Inc.
+CV = PV × TWV
+
+A partir do termo zero da distribuição de Poisson (Furth *et al*., 1981), o P é dado por
+
+P = - ln (EW / TW)
+
+Em que EW são os poços vazios e TW são os poços totais. Portanto,
+
+CEM = CM / TM = (PM × TWM) / TM
+
+CEV = CV / TV = (PV × TWV) / TV
+
+Para a versão micropoços do MLA, as frequências de mutação das colónias pequenas e grandes serão calculadas de modo idêntico, utilizando o número de poços vazios tanto para as pequenas como para as grandes colónias.
+
+No caso do TK6, as frequências de mutação das pequenas e grandes colónias baseiam-se nos mutantes precoces e tardios.

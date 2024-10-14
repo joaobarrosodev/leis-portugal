@@ -1,15 +1,5 @@
 #### VALIDADE DO ENSAIO
 
-8. Para que os resultados do ensaio possam considerar-se válidos, têm de ser cumpridos os seguintes critérios:
+11. Para que os resultados do ensaio sejam válidos, o comprimento total médio dos rebentos e o peso fresco total médio dos rebentos nas plantas de controlo devem, pelo menos, duplicar durante a fase de exposição. Além disso, as plantas de controlo não devem apresentar quaisquer sintomas visuais de clorose e devem encontrar-se visivelmente livres de contaminação por outros organismos como algas e/ou películas bacterianas nas plantas, na superfície do sedimento e no meio de ensaio.
 
-a) A taxa de fertilização global de todos os ovos recolhidos deve ser ≥ 70 % no lote testado.
-
-b) Em qualquer momento do ensaio, a temperatura da água nas câmaras de ensaio deve ser mantida a 26 ±1 °C.
-
-c) A taxa de sobrevivência global de embriões no controlo negativo (água destilada), e, se for caso disso, no controlo do solvente, deve ser ≥ 90 % até ao final do período de 96 horas de exposição.
-
-d) A exposição ao controlo positivo (por exemplo, 4,0 mg/l de 3,4-dicloroanilina para peixe-zebra) deverá ter como resultado um mínimo de 30 % de mortalidade no final do período de 96 horas de exposição.
-
-e) A taxa de eclosão no controlo negativo (e controlo do solvente, se for caso disso) deve ser ≥ 80 % no final do período de 96 horas de exposição.
-
-f) No final do período de 96 horas de exposição, a concentração de oxigénio dissolvido no controlo negativo e a concentração mais elevada do ensaio devem ser ≥ 80 % de saturação.
+12. O coeficiente médio de variação do rendimento, com base em medições do peso fresco do rebento (ou seja, do início ao fim do ensaio), nas culturas de controlo, não deve exceder 35 % entre os replicados.

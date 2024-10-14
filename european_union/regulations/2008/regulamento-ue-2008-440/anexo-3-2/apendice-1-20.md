@@ -1,11 +1,9 @@
 #### Apêndice 1
 
-Para efeitos do presente método, entende-se por:
+1) Gobas F.A.P.C., de Wolf W., Burkhard L.P., Verbruggen E. e Plotzke K. (2009), Revisiting bioaccumulation criteria for POPs and PBT assessments. Integr. Environ. Assess. Manag. 5: 624-637.
 
-**Produto químico**: uma substância ou mistura.
+2) Capítulo A.8 do presente anexo, *Coeficiente de partição (n-octanol/água): Método de agitação do recipiente*
 
-**ECx (concentração com x % de efeitos)**: concentração que causa efeitos em x % dos organismos ensaiados num determinado período de exposição, comparativamente ao grupo de controlo. Por exemplo, a EC50 é a concentração que se estima que, num ponto final do ensaio, terá efeito em 50 % da população exposta, num período de exposição definido.
+3) Capítulo A.24 do presente anexo, *Coeficiente de partição (n-octanol/água), Método de HPLC*.
 
-**NOEC (concentração sem efeitos observáveis)**: concentração do produto químico em estudo à qual não se observa nenhum efeito do mesmo. Neste ensaio, a concentração NOEC não tem nenhum efeito com significância estatística (p < 0,05) num determinado período de exposição, comparativamente ao grupo de controlo.
-
-**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
+4) Capítulo A.23 do presente anexo, *Coeficiente de partição (1-octanol/água): Método de agitação lenta*.

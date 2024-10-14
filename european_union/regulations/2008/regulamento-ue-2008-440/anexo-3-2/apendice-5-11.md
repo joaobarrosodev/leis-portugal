@@ -1,66 +1,54 @@
 #### Apêndice 5
 
-Exemplo de gaiola de criação:
+1. **LABORATÓRIO:**
 
-| A | : | tela na face superior e, pelo menos, num dos lados da gaiola (malha de aproximadamente 1 mm); |
+2. **DATA DE INÍCIO DO ENSAIO:**
+
+3. **SUBSTÂNCIA EM ESTUDO:**
+
+Concentração da solução de reserva: mg/l
+
+Concentração inicial do meio de água do mar: mg/l
+
+CTO ou CQO: mg de 02/mg de substância em estudo
+
+4. **ÁGUA DO MAR:**
+
+Salinidade no momento da colheita: ‰
+
+Temperatura no momento da colheita: °C
+
+Carbono orgânico dissolvido «x» horas após a colheita: mg/l
+
+| Contagem de colónias microbianas | — amostra original: | colónias/ml |
 | --- | --- | --- |
+|  | — no início do ensaio: | colónias/ml |
+| Outras características: |  |  |
 
-| B | : | abertura para introdução, na gaiola de criação, dos adultos emergidos e para remoção dos aglomerados de ovos das placas de cristalização (não representadas na figura); |
-| --- | --- | --- |
+5. **MEIO DE ENSAIO:**
 
-| C | : | dimensões mínimas da gaiola de criação: 30 cm de comprimento, 30 cm de altura e 30 cm de largura. |
-| --- | --- | --- |
+Temperatura após arejamento: °C
 
-Exemplo de recipiente de ensaio:
+Concentração de O2 após o arejamento e antes do início do ensaio: mg O2/l
 
-| A | : | pipeta de Pasteur para arejamento da água sobrenadante; |
-| --- | --- | --- |
+6. **DETERMINAÇÃO DO OXIGÉNIO DISSOLVIDO:**
 
-| B | : | tampa de vidro para evitar fugas de insetos emergidos; |
-| --- | --- | --- |
+|  | N.º do frasco |  | mg de O2/l após n dias |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 5 | 15 | 28 |  |  |  |
+| Ensaio de: água do mar com a substância em estudo, enriquecida com nutrientes | 1 | a1 |  |  |  |  |
+| 2 | a2 |  |  |  |  |  |
+| Média dos ensaios |  |  |  |  |  |  |
+| Branco de: água do mar sem a substância em estudo, enriquecida com nutrientes | 1 | c1 |  |  |  |  |
+| 2 | c2 |  |  |  |  |  |
+| Média dos brancos |  |  |  |  |  |  |
 
-| C | : | superfície da água; |
-| --- | --- | --- |
+*Nota*: Podem ser utilizados quadros semelhantes para a substância de referência e a experiência de verificação da toxicidade.
 
-| D | : | recipiente de ensaio (copo de vidro com, pelo menos, 600 ml de capacidade); |
-| --- | --- | --- |
+7. **DIMINUIÇÃO DO OXIGÉNIO DISSOLVIDO: % DE DEGRADAÇÃO ( % D):**
 
-| E | : | camada de sedimentos. |
-| --- | --- | --- |
-
-Exemplo de exaustor de captura de insetos adultos (as setas indicam o sentido do fluxo de ar):
-
-| A | : | tubo de vidro (diâmetro interno de aproximadamente 5 mm) ligado a uma bomba autoferrante; |
-| --- | --- | --- |
-
-| B | : | rolha de borracha vulcanizada, atravessada pelo tubo A; para não lesionar os insetos sugados para o exaustor, a abertura interior do tubo de vidro A está coberta com algodão e uma tela (malha de aproximadamente 1 mm); |
-| --- | --- | --- |
-
-| C | : | recipiente transparente (de plástico ou de vidro, com cerca de 15 cm de altura) para os insetos capturados; |
-| --- | --- | --- |
-
-| D | : | rolha de borracha vulcanizada, atravessada pelo tubo E; para transferir os insetos para a gaiola de criação, retira-se a rolha D do recipiente C; |
-| --- | --- | --- |
-
-| E | : | tubo (de plástico ou de vidro, com diâmetro interno de aproximadamente 8 mm) para recolha de insetos adultos dos recipientes. |
-| --- | --- | --- |
-
-Representação esquemática de um ensaio de ciclo de vida:
-
-| A | : | 1.ª geração — recipientes de ensaio com um sistema sedimentos-água; oito replicados; 20 larvas no primeiro estádio larvar por recipiente; |
-| --- | --- | --- |
-
-| B | : | associação de quatro recipientes de ensaio a cada gaiola de criação (A e B); |
-| --- | --- | --- |
-
-| C | : | gaiolas de criação A e B, para enxameação, acasalamento e postura de ovos; |
-| --- | --- | --- |
-
-| D | : | placas de cristalização para deposição dos aglomerados de ovos; |
-| --- | --- | --- |
-
-| E | : | placas de microtitulação; um aglomerado de ovos por alvéolo; |
-| --- | --- | --- |
-
-| F | : | 2.ª geração — recipientes de ensaio com um sistema sedimentos-água; oito replicados; 20 larvas no primeiro estádio larvar por recipiente. |
-| --- | --- | --- |
+|  | Diminuição do oxigénio dissolvido após n dias |  |  |
+| --- | --- | --- | --- |
+| 5 | 15 | 28 |  |
+| (*mb* – *mt*) [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0248) |  |  |  |
+| (^1^) Presume-se neste caso que mb(o) = ms(o), sendo: mb(o) = valor do branco no dia 0, ms(o) = valor da substância em estudo no dia 0. Se mb(o) não for igual a ms(o), utiliza-se (ms(o) – ms(x)) – (mb(o) – mb(x)), sendo: mb(x) = valor do branco no dia x, ms(x) = valor da substância em estudo no dia x. |  |  |  |

@@ -1,29 +1,35 @@
 #### DADOS E RELATÓRIOS
 
-56. É importante recorrer ao teste estatístico válido mais poderoso para determinar o valor do parâmetro em causa. A unidade experimental é o replicado, mas é necessário ter em conta no teste estatístico a variabilidade interna dos replicados. O fluxograma de decisão do apêndice 8 visa facilitar a escolha do teste estatístico mais adequado a utilizar, com base nas características dos dados obtidos no ensaio. O nível de significância estatística é de 0,05 para todos os parâmetros contemplados.
+40. Analisam-se quimicamente as amostras de água colhidas e exprimem-se os resultados dessas análises em unidades adequadas, por exemplo μg/l.
 
-57. Se a resposta à dosagem for uma função monótona, recorre-se ao teste de Jonckheere-Terpstra (teste de tendência) para ajuizar da existência de efeitos com significância (abordagem NOEC/LOEC) da exposição na proporção dos sexos. Se a relação não for monótona, utiliza-se um teste de comparações par a par: em caso de normalidade e de variância homogénea, utiliza-se o teste de Dunnett; em caso de variância heterogénea, utiliza-se o teste de Tamhane-Dunnett; nos outros casos, utiliza-se um teste exato de Mann-Whitney com ajustamento de Bonferroni-Holm. O apêndice 8 contém um fluxograma para a análise estatística das proporções dos sexos. Estas apresentam-se em quadros de proporção de concentração ± desvio-padrão de machos, fêmeas, peixes intersexuais e peixes de sexo indiferenciado. Deve destacar-se a significância estatística. Apresentam-se exemplos no relatório de validação da fase 2 do Ensaio de Desenvolvimento Sexual em Peixes (42). O sexo genético é referido no relatório em percentagem de inversão do sexo fenotípico em machos, fêmeas, peixes intersexuais e peixes indiferenciados.
+41. Registam-se todos os resultados. Sugerem-se em apêndice um modelo de registo para o ensaio de uma série de provetes tratados e um quadro de síntese para cálculo dos valores médios de emissão correspondentes a cada período transcorrido até à colheita das amostras.
 
-58. Analisam-se as concentrações de vitelogenina para ajuizar da existência de efeitos com significância (abordagem NOEC/LOEC) da exposição. É preferível o teste de Dunnett ao teste t com correção de Bonferroni. Caso se utilize uma correção de Bonferroni, é preferível a correção de Bonferroni-Holm. Tendo em vista a normalidade e uma variância homogénea, admite-se uma transformação logarítmica da concentração de vitelogenina. Se a resposta à concentração for coerente com uma função monótona, é preferível o teste de Jonckheere-Terpstra a qualquer dos já referidos. Caso se utilize um teste t ou o teste de Dunnett, é desnecessário um teste F de significância (análise de variância) para prosseguir. Ver mais pormenores no fluxograma do apêndice 8. Os resultados apresentam-se em quadros de média de concentração ± desvio-padrão de machos, fêmeas, peixes intersexuais e peixes de sexo indiferenciado, separadamente. Deve destacar-se a significância estatística associada às fêmeas fenotípicas e aos machos fenotípicos. Apresentam-se exemplos no relatório de validação da fase 2 do Ensaio de Desenvolvimento Sexual em Peixes (42).
+42. Calcula-se o fluxo emissivo diário em mg/m^2^/dia determinando a média das três medições correspondentes aos três replicados e dividindo pelo número de dias de imersão.
 
-59. As frequências de análise da concentração real, nas cubas, do produto químico em estudo são indicadas no ponto 34. Os resultados apresentam-se em quadros de concentração média ± desvio-padrão por replicado e por concentração, destacando o número de amostras e os resultados aberrantes relativamente à concentração média de exposição ± 20 %. Apresentam-se exemplos no relatório de validação da fase 2 do Ensaio de Desenvolvimento Sexual em Peixes (42).
+43. Elementos mínimos a constar do relatório do ensaio:
 
-60. Os resultados do ensaio devem ser interpretados com prudência quando as concentrações do produto químico em estudo medidas nas soluções de ensaio são próximas do limite de deteção do método analítico.
+— nome do fornecedor do produto de preservação em estudo;
 
-61. Elementos a constar do relatório do ensaio:
+— nome ou código específico e único do produto de preservação em estudo;
 
-— propriedades físico-químicas pertinentes, dados de identificação química, incluindo o grau de pureza e o método analítico de determinação quantitativa do produto químico em estudo.
+— nome comercial ou comum do(s) ingrediente(s) ativo(s), descrição genérica dos coformulantes (por exemplo cossolvente ou resina) e percentagem mássica dos ingredientes na composição do produto;
 
-— protocolo experimental utilizado (fluxo contínuo, semiestático/com renovação); planeamento do ensaio, incluindo as concentrações ensaiadas, o método de preparação das soluções de reserva (em anexo) e a frequência de renovação (indicar o agente de solubilização e a concentração deste, quando utilizado);
+— valor pertinente de retenção ou de aplicação (em kg/m^3^ ou l/m^2^, respetivamente) especificado para madeiras utilizadas em contacto com água;
 
-— concentrações nominais ensaiadas, médias dos valores medidos nas cubas de ensaio e desvios-padrão correspondentes, bem como o método utilizado para os obter (o método analítico utilizado deve ser descrito em anexo); elementos comprovativos de que as medições dizem respeito às concentrações reais em solução do produto químico em estudo;
+— espécie de madeira utilizada, com indicação da sua densidade e da velocidade de crescimento em anéis por 10 mm;
 
-— qualidade da água nas cubas de ensaio: pH, dureza, temperatura e concentração de oxigénio dissolvido;
+— valor da taxa de aplicação ou de retenção do produto de preservação ensaiado, expressa em l/m^2^ ou kg/m^3^, e fórmula de cálculo dessa taxa;
 
-— informações pormenorizadas sobre a alimentação dos peixes — por exemplo, tipo(s) de alimento, proveniência do(s) mesmo(s), quantidade e frequência do fornecimento de alimento e, se for caso disso, resultados das análises de contaminantes (por exemplo bifenilos policlorados, hidrocarbonetos aromáticos policíclicos e pesticidas organoclorados).
+— método de aplicação do produto de preservação, especificando o programa de tratamento utilizado, no caso de um processo de penetração, ou o método de tratamento à superfície, se tiver sido este o tipo de aplicação;
 
-— elementos comprovativos de que os grupos de controlo satisfizeram os critérios de validade do ensaio: os dados relativos à eclosão são apresentados em quadros de percentagem por replicado e por concentração, destacando os resultados aberrantes relativamente aos critérios de aceitação (nos grupos de controlo); os dados relativos à sobrevivência são apresentados em percentagem por replicado e por concentração, destacando os resultados aberrantes relativamente aos critérios de validação (nos grupos de controlo);
+— data de aplicação do produto de preservação e estimativa do teor de humidade dos provetes ensaiados, expresso em percentagem;
 
-— indicação clara dos resultados obtidos para os diversos parâmetros examinados: sobrevivência dos embriões e êxito da eclosão; anomalias externas; comprimento e peso; medições da vitelogenina (ng/g de homogeneizado, ng/ml de plasma ou ng/mg de fígado); dados relativos à histologia das gónadas, ao rácio sexual e ao sexo genético; incidência de quaisquer reações inabituais dos peixes e de quaisquer efeitos visíveis gerados pelo produto químico em estudo.
+— protocolo de condicionamento seguido, especificando o tipo, as condições e a duração;
 
-62. Apresentam-se os resultados sob a forma de valor médio ± desvio-padrão ou valor médio ± erro-padrão. Os resultados estatísticos mínimos são o NOEC (concentração sem efeitos observáveis), o LOEC (menor concentração com efeitos observáveis) e os intervalos de confiança. Deve utilizar-se o fluxograma estatístico do apêndice 8.
+— agente selante utilizado nas extremidades e número de aplicações deste;
+
+— indicação de qualquer tratamento subsequente da madeira, por exemplo precisando o fornecedor, o tipo, as características e a taxa de aplicação de uma tinta;
+
+— data e hora de cada imersão, quantidade de água utilizada em cada imersão de provetes ensaiados e quantidade de água absorvida pela madeira durante a imersão;
+
+— qualquer alteração do método descrito e quaisquer fatores suscetíveis de terem influenciado os resultados.

@@ -1,31 +1,31 @@
 #### Apêndice 1
 
-CI: carbono inorgânico.
+No âmbito do presente método de ensaio, aplicam-se as seguintes definições:
 
-CO2Te: o dióxido de carbono teórico (mg) é a quantidade calculada do dióxido de carbono que seria produzido a partir do teor de carbono medido ou conhecido do produto químico em estudo, quando totalmente mineralizado; também pode ser expresso em mg de dióxido de carbono libertado por mg de produto químico em estudo.
+**Produto químico**: uma substância ou mistura.
 
-COD: o carbono orgânico dissolvido é o carbono orgânico presente na solução ou que passa através de um filtro de 0,45 micra ou que permanece no sobrenadante após centrifugação a cerca de 4 000 g (aproximadamente 40 000 ms^-2^) durante 15 minutos.
+**Período de acondicionamento**: período utilizado para estabilizar a componente microbiana do sedimento e eliminar, por exemplo, o amoníaco proveniente dos componentes deste; tem lugar antes do enriquecimento do sedimento com o produto químico em estudo. Geralmente, a água sobrenadante é eliminada após o condicionamento.
 
-CID: carbono inorgânico dissolvido.
+**ECx**: concentração do produto químico em estudo no sedimento que resulta num efeito de x % (por exemplo: 50 %) num parâmetro biológico, num determinado período de exposição.
 
-CITe: carbono inorgânico teórico.
+**Período de equilibração**: período utilizado para permitir a distribuição do produto químico em estudo entre a fase sólida, a água dos poros e a água sobrenadante; tem lugar após o enriquecimento dos sedimentos com o produto químico em estudo e antes da introdução dos organismos de ensaio.
 
-CIT: carbono inorgânico total.
+**Fase de exposição**: período durante o qual os organismos de ensaio são expostos ao produto químico em estudo.
 
-Facilmente biodegradável: classificação arbitrária atribuída aos produtos químicos que satisfazem os critérios de determinados ensaios específicos de verificação da biodegradabilidade total; dado o grau de exigência destes ensaios, presume-se que esses produtos químicos são fácil e completamente biodegradados num ambiente aquático, em condições aeróbias.
+**Sedimentos formulados** (também conhecidos por reconstituídos, artificiais ou sintéticos): mistura de matérias utilizadas para simular os componentes físicos de sedimentos naturais.
 
-Período de dez dias: período de dez dias imediatamente após ter sido alcançado o nível de biodegradação de 10 %.
+**Menor concentração com efeitos observáveis (LOEC)**: menor concentração de ensaio do produto químico em estudo para a qual se observa um efeito significativo (a p ≤ 0,05), comparativamente com o controlo. No entanto, todas as concentrações de ensaio superiores à LOEC devem ter um efeito igual ou superior ao verificado com a LOEC. Se estas duas condições não puderem ser satisfeitas, deve fornecer-se uma explicação pormenorizada sobre a forma como se determinou a LOEC (e, consequentemente, a NOEC).
 
-Biodegradabilidade inerente: classificação atribuída aos produtos químicos para os quais existem provas inequívocas de biodegradação (primária ou total) num ensaio de biodegradabilidade.
+**Concentração sem efeitos observáveis (NOEC)**: a mais elevada concentração ensaiada que, quando comparada com o controlo, não tem qualquer efeito estatisticamente significativo (p ≤ 0,05), durante um determinado período de exposição.
 
-Biodegradação aeróbia total: nível de degradação alcançado quando o produto químico em estudo é totalmente consumido pelos microrganismos, produzindo dióxido de carbono, água, sais minerais e novos componentes celulares microbianos (biomassa).
+**Coeficiente de partição octanol/água** (Kow; também representado por Pow): quociente entre a solubilidade de um produto químico em *n*-octanol e em água, em condições de equilíbrio, representando a lipofilia desse produto químico (capítulo A.24 do presente anexo). O valor Kow ou o logaritmo de Kow (log Kow) é utilizado como indicador do potencial de bioacumulação de um produto químico em organismos aquáticos.
 
-Mineralização: degradação completa de um produto químico orgânico em CO2 e H2O, em condições aeróbias, ou em CH4, CO2 e H2O, em condições anaeróbias.
+**Coeficiente de partição carbono orgânico-água** (Koc): quociente entre a concentração de um produto químico no interior ou à superfície da fração de carbono orgânico de um sedimento e a concentração do mesmo produto químico na água, em condições de equilíbrio.
 
-Fase de latência: período que decorre do início do ensaio até à aclimatação e/ou adaptação dos microrganismos responsáveis pela degradação e ao surgimento de um grau detetável de biodegradação do produto químico ou matéria orgânica em estudo (p. ex.: 10 % da biodegradação teórica máxima, ou menos, consoante a precisão da técnica de medição).
+**Água sobrenadante**: água que cobre o sedimento, no recipiente de ensaio.
 
-Fase de degradação: período que decorre do final da fase de latência até ao momento em que se atinge 90 % da degradação máxima.
+**Água intersticial** ou água dos poros: água que ocupa o espaço entre as partículas do sedimento ou do solo.
 
-Fase de patamar: fase na qual já se atingiu a degradação máxima e a curva de biodegração estabiliza.
+**Sedimento enriquecido**: sedimento ao qual foi adicionado o produto químico em estudo.
 
-Produto químico em estudo: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
+**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.

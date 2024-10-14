@@ -1,51 +1,31 @@
 #### Apêndice 1
 
-Para efeitos do presente método de ensaio, utilizam-se as seguintes definições e abreviaturas:
+CI: carbono inorgânico.
 
-**Biomassa**: peso seco da matéria viva presente numa população. No presente ensaio, utilizam-se algumas formas alternativas de medição da biomassa, como o número ou a área das frondes, sendo o termo «biomassa» utilizado também para essas medições alternativas.
+CO2Te: o dióxido de carbono teórico (mg) é a quantidade calculada do dióxido de carbono que seria produzido a partir do teor de carbono medido ou conhecido do produto químico em estudo, quando totalmente mineralizado; também pode ser expresso em mg de dióxido de carbono libertado por mg de produto químico em estudo.
 
-**Produto químico**: substância ou mistura.
+COD: o carbono orgânico dissolvido é o carbono orgânico presente na solução ou que passa através de um filtro de 0,45 micra ou que permanece no sobrenadante após centrifugação a cerca de 4 000 g (aproximadamente 40 000 ms^-2^) durante 15 minutos.
 
-**Clorose**: amarelecimento do tecido das frondes.
+CID: carbono inorgânico dissolvido.
 
-**Clone**: organismo ou célula obtido a partir de um único indivíduo por reprodução assexuada. Os indivíduos de um mesmo clone são, portanto, geneticamente idênticos.
+CITe: carbono inorgânico teórico.
 
-**Colónia**: agregado de frondes (geralmente 2 a 4) progenitoras e descendentes, ligadas entre si. As colónias são por vezes designadas por «planta».
+CIT: carbono inorgânico total.
 
-**ECx**: concentração do produto químico em estudo que, dissolvida no meio de ensaio, resulta numa redução de x % (por exemplo, 50 %) do crescimento da *Lemna*, após um determinado período de exposição (que deve ser explicitamente mencionado nos casos em que se afaste da duração total ou normal do ensaio). A fim de indicar de forma inequívoca se o valor de EC se refere à taxa de crescimento ou ao rendimento, utiliza-se o símbolo «ErC» no primeiro caso e o símbolo «EyC» no segundo, seguidos da designação da variável de medição utilizada: por exemplo, ErC (número de frondes).
+Facilmente biodegradável: classificação arbitrária atribuída aos produtos químicos que satisfazem os critérios de determinados ensaios específicos de verificação da biodegradabilidade total; dado o grau de exigência destes ensaios, presume-se que esses produtos químicos são fácil e completamente biodegradados num ambiente aquático, em condições aeróbias.
 
-**Ensaio em contínuo**: ensaio em que a solução em estudo é continuamente substituída.
+Período de dez dias: período de dez dias imediatamente após ter sido alcançado o nível de biodegradação de 10 %.
 
-**Fronde**: estrutura individual/única, em forma de «folha», de um espécime de lentilha-d'água. Trata-se da menor unidade, ou seja, indivíduo, capaz de reprodução.
+Biodegradabilidade inerente: classificação atribuída aos produtos químicos para os quais existem provas inequívocas de biodegradação (primária ou total) num ensaio de biodegradabilidade.
 
-**Giba**: fronde que apresenta um aspeto irregular ou inchado.
+Biodegradação aeróbia total: nível de degradação alcançado quando o produto químico em estudo é totalmente consumido pelos microrganismos, produzindo dióxido de carbono, água, sais minerais e novos componentes celulares microbianos (biomassa).
 
-**Crescimento**: aumento da variável de medição, que pode ser o número, o peso seco, o peso húmido ou a área das frondes, ao longo do período de ensaio.
+Mineralização: degradação completa de um produto químico orgânico em CO2 e H2O, em condições aeróbias, ou em CH4, CO2 e H2O, em condições anaeróbias.
 
-**Taxa de crescimento** (taxa média de crescimento específico): aumento logarítmico da biomassa durante o período de exposição.
+Fase de latência: período que decorre do início do ensaio até à aclimatação e/ou adaptação dos microrganismos responsáveis pela degradação e ao surgimento de um grau detetável de biodegradação do produto químico ou matéria orgânica em estudo (p. ex.: 10 % da biodegradação teórica máxima, ou menos, consoante a precisão da técnica de medição).
 
-**Menor concentração com efeito observável (LOEC)**: concentração mais baixa à qual se observa que o produto químico em estudo tem um efeito estatisticamente significativo (p < 0,05) de redução do crescimento, quando comparada com o controlo, para um determinado período de exposição. No entanto, todas as concentrações de ensaio superiores à LOEC devem ter um efeito prejudicial igual ou superior ao verificado com a LOEC. Se estas duas condições não puderem ser satisfeitas, deve fornecer-se uma explicação circunstanciada sobre a forma como se determinou a LOEC (e, consequentemente, a NOEC).
+Fase de degradação: período que decorre do final da fase de latência até ao momento em que se atinge 90 % da degradação máxima.
 
-**Variável de medição**: qualquer tipo de variável que seja medida para permitir a determinação do ponto final do ensaio, utilizando uma ou mais variáveis de resposta. No presente método, o número, a área, o peso fresco e o peso seco das frondes são variáveis de medição.
+Fase de patamar: fase na qual já se atingiu a degradação máxima e a curva de biodegração estabiliza.
 
-**Monocultura**: cultura com uma única espécie de planta.
-
-**Necrose**: tecido de fronde morto (ou seja, branco ou empapado em água).
-
-**Concentração sem efeitos observáveis (NOEC)**: concentração de ensaio imediatamente inferior à LOEC.
-
-**Fenótipo**: características observáveis de um organismo, determinadas pela interação dos seus genes com o ambiente em que vive.
-
-**Variáveis de resposta**: variáveis de estimação da toxicidade, derivadas de qualquer dos parâmetros medidos que descrevem a biomassa nos diferentes métodos de cálculo. No presente método, as taxas de crescimento e o rendimento são variáveis de resposta derivadas de variáveis de medição como o número, a área, o peso fresco ou o peso seco das frondes.
-
-**Ensaio semiestático (com renovação)**: ensaio em que a solução de ensaio é periodicamente substituída, em momentos específicos do ensaio.
-
-**Ensaio estático**: método de ensaio durante o qual não há renovação da solução de ensaio.
-
-**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
-
-**Ponto final do ensaio**: descreve, em termos gerais, o fator que será alterado pelo produto químico em estudo, por comparação com o controlo, e cuja identificação é o objetivo do ensaio. No presente método, o ponto final é a inibição do crescimento, que pode ser expressa por diferentes variáveis de resposta, baseadas em uma ou mais variáveis de medição.
-
-**Meio de ensaio**: meio sintético completo de crescimento em que as plantas de ensaio são cultivadas quando expostas ao produto químico em estudo. Em geral, o produto químico em estudo é dissolvido no meio de ensaio.
-
-**Rendimento**: valor de uma variável de medição que exprime a diferença entre a biomassa no final do período de exposição e o valor dessa variável de medição no início do período de exposição.
+Produto químico em estudo: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.

@@ -92,11 +92,11 @@
 | S | F10 | 4 | Tampão de controlo | BC | BC4 | — | — | 100 | — | — | 100 | — |
 | S | F11 | 5 | Tampão de controlo | BC | BC5 | — | — | 100 | — | — | 100 | — |
 | S | F12 | 6 | Tampão de controlo | BC | BC6 | — | — | 100 | — | — | 100 | — |
-| S | G10 [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0111) | 1 | Vazio (para quente) | Quente | H1 | — | 90 | — | 10 | — | 100 | — |
-| S | G11 [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0111) | 2 | Vazio (para quente) | Quente | H2 | — | 90 | — | 10 | — | 100 | — |
-| S | G12 [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0111) | 3 | Vazio (para quente) | Quente | H3 | — | 90 | — | 10 | — | 100 | — |
-| S | H10 [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0111) | 4 | Vazio (para quente) | Quente | H4 | — | 90 | — | 10 | — | 100 | — |
-| S | H11 [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0111) | 5 | Vazio (para quente) | Quente | H5 | — | 90 | — | 10 | — | 100 | — |
+| S | G10 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0095) | 1 | Vazio (para quente) | Quente | H1 | — | 90 | — | 10 | — | 100 | — |
+| S | G11 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0095) | 2 | Vazio (para quente) | Quente | H2 | — | 90 | — | 10 | — | 100 | — |
+| S | G12 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0095) | 3 | Vazio (para quente) | Quente | H3 | — | 90 | — | 10 | — | 100 | — |
+| S | H10 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0095) | 4 | Vazio (para quente) | Quente | H4 | — | 90 | — | 10 | — | 100 | — |
+| S | H11 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0095) | 5 | Vazio (para quente) | Quente | H5 | — | 90 | — | 10 | — | 100 | — |
 | S | H12 | 6 | Vazio (para quente) | Quente | H6 | — | 90 | — | 10 | — | 100 | — |
 | P1 | A1 | 1 | Desconhecido 1 | U1 | 1 | 1,00E-09 | 30 | 50 | 10 | 10 | 100 | 1,0E-10 |
 | P1 | A2 | 2 | Desconhecido 1 | U1 | 1 | 1,,00E-09 | 30 | 50 | 10 | 10 | 100 | 1,0E-10 |

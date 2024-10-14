@@ -1,95 +1,11 @@
 #### DADOS E RELATÓRIOS
 
-34. Devem ser indicados o peso corporal e os resultados da autópsia de cada animal. Deve resumir-se os resultados dos exames clínicos num quadro, indicando, para cada grupo estudado, o número de animais utilizados, o número de animais que apresentaram sinais específicos de toxicidade, o número de animais que morreram durante o ensaio ou que foram eutanasiados e o momento da morte de cada animal, complementados por uma descrição dos efeitos tóxicos e da evolução e reversibilidade destes, bem como pelos resultados das autópsias.
+46. Os dados devem ser individualizados e também resumidos em quadros, indicando, para cada grupo estudado, os tipos de alterações e o número de progenitoras, progenitura, por sexo, e ninhadas que apresentam cada tipo de alteração. Caso se tenha procedido à exposição pós-natal direta da progenitura, devem indicar-se a via, a duração e o período de exposição.
 
-35. Elementos a constar, quando pertinente, do relatório dos ensaios:
+47. O objetivo dos estudos de neurotoxicidade durante o desenvolvimento é fornecer informações sobre os efeitos da exposição repetida ao produto químico durante o desenvolvimento intrauterino e pós-natal. Uma vez que o estudo incide tanto na toxicidade geral como na neurotoxicidade durante o desenvolvimento, os resultados obtidos permitem estabelecer uma distinção entre efeitos neurotóxicos durante o desenvolvimento não associados a toxicidade materna em geral e efeitos neurotóxicos durante o desenvolvimento apenas induzidos a níveis também tóxicos para as progenitoras. Em virtude da complexidade das interdependências entre o modelo do estudo, a análise estatística e o significado biológico dos dados, a interpretação correta de dados de neurotoxicidade durante o desenvolvimento exige a apreciação de um especialista na matéria (107)(109). A interpretação dos resultados dos ensaios deve basear-se na ponderação da suficiência da prova (20)(92)(93)(94). Devem discutir-se os tipos de efeitos comportamentais ou morfológicos eventualmente observados, bem como os indícios de uma relação entre a dose e a resposta. Esta caracterização deve ter em conta os dados de todos os estudos disponíveis pertinentes para a avaliação da neurotoxicidade durante o desenvolvimento, nomeadamente estudos epidemiológicos no ser humano ou relatórios de casos paradigmáticos, bem como estudos experimentais em animais (por exemplo, dados toxicocinéticos, informações de relações estrutura-atividade e dados de outros estudos de toxicidade). Deve igualmente ser contemplada a relação entre as doses do produto químico em estudo e a presença, ausência, incidência e intensidade dos eventuais efeitos neurotóxicos em cada sexo (20)(95).
 
-— descrição das condições de engaiolamento, nomeadamente: número (ou alteração do número) de animais por gaiola, camas, temperatura e humidade relativa ambientes, fotoperíodo e dieta,
+48. A avaliação dos dados deve compreender uma discussão do significado biológico e do significado estatístico. A análise estatística deve ser entendida como um instrumento mais orientador do que determinante na interpretação dos dados. A falta de significado estatístico não deve ser o único fundamento para concluir pela ausência de efeitos ligados à exposição, tal como a existência de significado estatístico não deve constituir a única justificação para concluir pela ocorrência de efeitos ligados à exposição. Para evitar resultados falsos negativos e as dificuldades inerentes à demonstração de resultados negativos, devem incluir-se na discussão dados históricos de controlo e dados de controlo positivos, sobretudo se não ocorrerem efeitos relacionados com a exposição (102)(106). A probabilidade da obtenção de resultados falsos positivos deve ser discutida no âmbito da avaliação estatística geral dos resultados (96). A avaliação deve abranger a relação eventualmente existente entre as alterações neuropatológicas e comportamentais observadas.
 
-— espécie e estirpe utilizadas e, caso não sejam utilizados ratos, justificação da utilização de outra espécie,
+49. Os resultados devem ser todos analisados com base em modelos estatísticos adaptados ao modelo experimental (108). A opção por uma análise paramétrica ou não-paramétrica deve fundamentar-se na ponderação de fatores como a natureza dos dados (transformados ou não) e a distribuição dos mesmos, assim como na robustez relativa da análise estatística escolhida. O objetivo e o modelo do estudo devem orientar a escolha de uma análises estatística que minimize os erros do tipo I (falsos positivos) e do tipo II (falsos negativos) (96)(97)(104)(105). Nos estudos do desenvolvimento em espécies multíparas nos quais se estudem várias crias por ninhada, o modelo estatístico deve incluir a ninhada, para evitar uma inflação de erros do tipo I (98)(99)(100)(101). A unidade de medida estatística deve ser a ninhada e não a cria e as experiências devem ser concebidas de modo que crias da mesma ninhada não sejam consideradas observações independentes. Os parâmetros que sejam medidos várias vezes no mesmo sujeito devem ser analisados por recurso a modelos estatísticos que tenham em conta o facto de essas medições não serem independentes.
 
-— número, idade e sexo,
-
-— método de aleatorização,
-
-— elementos sobre a qualidade dos alimentos e da água (incluindo o tipo de dieta e a origem desta, bem como a origem da água),
-
-— descrição de eventuais condicionamentos anteriores ao ensaio, nomeadamente ao nível da dieta, de quarentenas e do tratamento de doenças.
-
-— natureza física, grau de pureza e propriedades físico-químicas pertinentes (incluindo a isomerização),
-
-— dados de identificação e, se for conhecido, número de registo CAS (*Chemical Abstract Service*).
-
-— justificação da utilização e da escolha do veículo (se não for água),
-
-— dados históricos ou paralelos demonstrativos de que o veículo não interfere nos resultados do estudo.
-
-— descrição – incluindo dimensões e volume – das câmaras de inalação,
-
-— origem e descrição do equipamento utilizado na exposição dos animais e na geração da atmosfera,
-
-— equipamento de medição da temperatura, humidade, granulometria e concentração real,
-
-— fonte de ar, tratamento do ar fornecido/evacuado e sistema de climatização utilizado,
-
-— métodos utilizados para calibrar o equipamento a fim de garantir a homogeneidade da atmosfera ensaiada,
-
-— subpressão ou sobrepressão,
-
-— pontos de exposição por câmara (de exposição unicamente nasal); localização dos animais no sistema (câmara de exposição de corpo inteiro),
-
-— homogeneidade/estabilidade no tempo da atmosfera ensaiada,
-
-— localização nas câmaras dos sensores térmicos e higrométricos e dos pontos de colheita de amostras da atmosfera ensaiada,
-
-— caudais de ar, caudal de ar em cada ponto de exposição (exposição unicamente nasal) ou relação entre o volume ocupado pelos animais e o volume da câmara (câmara de exposição de corpo inteiro),
-
-— informações sobre o equipamento eventualmente utilizado para medir o oxigénio e o dióxido de carbono,
-
-— tempo necessário para as câmaras de inalação atingirem o equilíbrio (t95),
-
-— número horário de substituições de volume,
-
-— medidores (se existirem).
-
-— fundamentação da escolha da concentração visada no estudo principal,
-
-— concentrações nominais (dadas pela divisão da massa do produto químico em estudo introduzido na câmara de inalação pelo volume de ar total que nela circulou),
-
-— concentrações reais do produto químico em estudo obtidas na zona de respiração dos animais; no caso das misturas estudadas que geram formas físicas heterogéneas (gases, vapores, aerossóis), pode analisar-se separadamente cada uma delas,
-
-— as concentrações no ar devem indicar-se em unidades de massa (mg/l, mg/m^3^, etc.); podem igualmente indicar-se unidades de volume (ppm, ppb, etc.) entre parêntesis,
-
-— distribuição granulométrica, diâmetro aerodinâmico mediano da massa (MMAD) e desvio-padrão geométrico (σg), incluindo os métodos de cálculo correspondentes; indicar também o resultado de cada análise granulométrica efetuada.
-
-— elementos sobre a preparação do produto químico estudado, nomeadamente sobre eventuais métodos de redução da granulometria de sólidos ou de preparação de soluções do produto químico. Se o recurso a processos mecânicos for passível de ter alterado a composição do produto químico em estudo, incluir os resultados das análises efetuadas para verificar a composição deste,
-
-— descrição (de preferência complementada por um esquema) do equipamento utilizado para gerar a atmosfera ensaiada e para expor os animais a essa atmosfera,
-
-— elementos sobre o método de análise química utilizado e sobre a validação desse método (incluindo o rendimento da recuperação do produto químico em estudo do meio amostrado),
-
-— Fundamentação da escolha das concentrações utilizadas nos ensaios.
-
-— quadro com a temperatura, a humidade e o caudal de ar nas câmaras,
-
-— quadro com as concentrações nominais e reais nas câmaras,
-
-— quadro com os dados granulométricos, nomeadamente dados analíticos sobre a colheita de amostras, a distribuição granulométrica e os cálculos de MMAD e σg,
-
-— quadro com os dados de resposta e as concentrações correspondentes a cada animal (animais que apresentaram sinais de toxicidade, incluindo mortalidade, e natureza, intensidade e duração dos efeitos),
-
-— pesos corporais de cada animal registados durante os dias do estudo, bem como a data e o momento da morte, se anterior à eutanásia programada; aparecimento, evolução e eventual reversibilidade de sinais de toxicidade em cada animal,
-
-— resultados da autópsia e resultados histopatológicos correspondentes a cada animal, se disponíveis,
-
-— categoria no sistema de classificação, embalagem e rotulagem e valor-limite da CL50.
-
-— deve ser dada especial atenção à descrição dos métodos utilizados para satisfazer os critérios deste método de ensaio, nomeadamente no que respeita à concentração-limite e à granulometria,
-
-— examinar em que medida, com base nos resultados globais, as partículas são respiráveis, em especial se os critérios granulométricos não forem satisfeitos,
-
-— a apreciação global do estudo deve incidir igualmente na coerência dos métodos utilizados para determinar as concentrações nominal e real e deve dar conta da relação entre estas concentrações,
-
-— referir a causa provável da morte e o modo de ação predominante (sistémico ou local),
-
-— explicar por que razão terá sido necessário eutanasiar animais que apresentavam sinais de dor ou de grande sofrimento continuado, com base nos critérios do documento de orientações da OCDE relativo aos parâmetros eticamente mensuráveis (7).
+50. Elementos a constar do relatório dos ensaios: *Produto químico em estudo:* — natureza física e propriedades físico-químicas pertinentes; — dados de identificação, incluindo a proveniência; — grau de pureza da preparação e impurezas conhecidas e/ou previsíveis. *Veículo (se for o caso):* — justificação da escolha do veículo, se não for água nem soro fisiológico. *Animais estudados:* — espécie e estirpe utilizadas e, caso não sejam utilizados ratos, justificação da utilização de outra espécie; — fornecedor dos animais; — número, idade no início do estudo e sexo dos animais; — proveniência, condições de alojamento, dieta, água de beber, etc.; — peso de cada animal no início do ensaio. *Condições de realização dos ensaios:* — fundamentação da escolha das doses; — fundamentação da via e do período de administração; — caracterização das doses administradas, incluindo elementos sobre o veículo, o volume e a forma física do administrado; — elementos relativos à formulação do produto químico em estudo/à incorporação do mesmo na dieta dos animais; concentração atingida, estabilidade e homogeneidade da preparação; — método utilizado para identificar individualmente as progenitoras e a progenitura; — descrição pormenorizada do(s) protocolo(s) de aleatorização utilizados para integrar as progenitoras nos grupos expostos, selecionar as crias a eliminar das ninhadas e integrar as crias restantes nos grupos estudados; — elementos relativos à administração do produto químico em estudo; — se aplicável, equivalência entre a concentração do produto químico em estudo na dieta/na água de beber ou inalado, expressa em ppm, e a dose real, expressa em mg/kg de peso corporal/dia; — condições ambientais; — elementos relativos à qualidade dos alimentos e da água (por exemplo, da torneira ou destilada); — datas de início e termo do estudo. *Protocolos de exame e protocolos experimentais:* — descrição pormenorizada dos protocolos utilizados para normalizar exames e protocolos; definições utilizadas na pontuação das observações; — lista dos protocolos experimentais utilizados e justificação da escolha dos mesmos; — elementos relativos aos protocolos comportamentais/funcionais, patológicos, neuroquímicos e eletrofisiológicos utilizados, incluindo informações e demais elementos sobre os aparelhos automáticos; — protocolos de calibração e de verificação da equivalência dos aparelhos utilizados; protocolos utilizados para garantir o equilíbrio dos grupos expostos na execução experimental; — breve justificação das eventuais decisões fundamentadas na experiência profissional. *Resultados (individualizados e resumidos, incluindo a média e a variância, quando se justifique):* — número de animais no início do estudo e número de animais no final do estudo; — número de animais e de ninhadas utilizados em cada método de ensaio; — número de identificação de cada animal e da ninhada de que provém; — número de animais e peso médio por sexo à nascença, de cada ninhada; — peso corporal e alterações de peso corporal, incluindo o peso corporal das progenitoras e da progenitura no termo dos ensaios; — dados do consumo de alimentos e, se pertinente, do consumo de água (por exemplo se o produto químico em estudo for administrado pela água de beber); — dados das respostas tóxicas por sexo e por nível de dosagem, incluindo sinais de toxicidade ou mortalidade (e, se for o caso, o momento e a causa da morte); — natureza, gravidade, duração, dia do aparecimento, hora do dia e evolução ulterior das observações dos exames clínicos aprofundados; — pontuação de cada indicador de desenvolvimento (peso, maturidade sexual e ontogenia comportamental) em cada ocasião de observação; — descrição pormenorizada das observações comportamentais, funcionais, neuropatológicas, neuroquímicas e eletrofisiológicas efetuadas, por sexo, incluindo os acréscimos e as reduções em relação ao(s) grupo(s) de controlo; — resultados das autópsias; — pesos cerebrais; — diagnósticos decorrentes dos sinais e lesões neurológicos, incluindo doenças ou estados naturais; — imagens de observações representativas; — imagens pouco aumentadas que permitiram aferir da homologia dos cortes utilizados para a morfometria; — dados de absorção e metabólicos, incluindo dados complementares de estudos toxicocinéticos realizados separadamente, se disponíveis; — tratamento estatístico dos resultados (incluindo os modelos estatísticos utilizados para analisar os dados) e resultados, sejam estes significativos ou não; — lista do pessoal participante no estudo, incluindo a respetiva formação profissional. *Discussão dos resultados:* — informações relativas à relação entre a dose e a resposta, por sexo e por grupo; — relação entre quaisquer outros efeitos tóxicos e as conclusões acerca do potencial neurotóxico do produto químico em estudo, por sexo e por grupo; — influência de eventuais informações toxicocinéticas nas conclusões; — similitude de efeitos com os de qualquer neurotóxico conhecido; — dados corroborantes da fiabilidade e sensibilidade do método de ensaio (dados históricos de controlo e dados de controlo positivos); — eventuais relações entre efeitos neuropatológicos e funcionais; — nível sem observação de efeitos adversos (NOAEL) ou doses de referência para as progenitoras e a progenitura, por sexo e por grupo. *Conclusões:* — discussão da interpretação geral dos dados com base nos resultados, incluindo o NOAEL e uma conclusão sobre a neurotoxicidade, ou não, durante o desenvolvimento, do produto químico em estudo.

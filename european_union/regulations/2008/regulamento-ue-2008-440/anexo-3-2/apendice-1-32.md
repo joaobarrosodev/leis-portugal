@@ -1,15 +1,21 @@
 #### Apêndice 1
 
-Aplicam-se neste método de ensaio as seguintes definições:
+| 1 | — | Manómetro; |
+| --- | --- | --- |
 
-**Produto químico**: substância ou mistura.
+| 2 | — | Válvula de três vias estanque a gases; |
+| --- | --- | --- |
 
-**Sedimentos formulados** ou reconstituídos ou artificiais ou sintéticos: mistura de matérias utilizadas para simular os componentes de sedimentos naturais.
+| 3 | — | Agulha de seringa; |
+| --- | --- | --- |
 
-**Água sobrenadante**: água à superfície dos sedimentos, no recipiente de ensaio.
+| 4 | — | Tampa estanque a gases (septo e sobrecápsula de aperto); |
+| --- | --- | --- |
 
-**Água intersticial** ou água dos poros: água que ocupa o espaço entre as partículas de sedimentos e de solo.
+| 5 | — | Espaço livre acima da superfície do líquido (*Vh*); |
+| --- | --- | --- |
 
-**Água enriquecida**: água utilizada no ensaio, à qual foi adicionado o produto químico em estudo.
+| 6 | — | Inóculo de lamas digeridas (*Vl*). |
+| --- | --- | --- |
 
-**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado este método de ensaio.
+Mantêm-se os recipientes de ensaio a 35 °C ± 2 °C.

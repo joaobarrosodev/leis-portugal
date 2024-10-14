@@ -1,25 +1,51 @@
 #### REFERÊNCIAS
 
-1) OCDE (2004). Report of the Validation of the Amphibian Metamorphosis Assay for the detection of thyroid active substances: Phase 1 — Optimisation of the Test Protocol. Environmental Health and Safety Publications. Series on Testing and Assessment, No. 77. Paris.
+1) Guth, J.A., Burkhard, N., Eberle, D.O. (1976). Experimental Models for Studying the Persistence of Pesticides in Soil. Proc. BCPC Symposium: Persistence of Insecticides and Herbicides.
 
-2) OCDE (2007). Final Report of the Validation of the Amphibian Metamorphosis Assay: Phase 2 — Multi-chemical Interlaboratory Study. Environmental Health and Safety Publications. Series on Testing and Assessment, No. 76. Paris.
+2) Russel, M.H. (1995). Recommended approaches to assess pesticide mobility in soil. *In* Progress in Pesticide Biochemistry and Toxicology, volume 9 (Environmental Behaviour of Agrochemicals — Roberts, T.R., Kearney, P.C., editores). J. Wiley & Sons.
 
-3) OCDE (2008). Report of the Validation Peer Review for the Amphibian Metamorphosis Assay and Agreement of the Working Group of the National Coordinators of the Test Guidelines Programme on the Follow-up of this Report. Environmental Health and Safety Publications. Series on Testing and Assessment, No. 92. Paris.
+3) Briggs, G.G. (1981). Theoretical and experimental relationships between soil adsorption, octanol-water partition coefficient, water solubilities, bioconcentration factors, and the parachor. *J. Agric. Food Chem.*, 29, 1050-1059.
 
-4) OCDE (2000). Guidance Document on Aquatic Toxicity Testing of Difficult Substances and Mixtures. Environmental Health and Safety Publications. Series on Testing and Assessment, No. 23. Paris.
+4) Chiou, C.T., Porter, P.E., Schmedding, D.W. (1983). Partition equilibria of non-ionic organic compounds between soil organic matter and water. *Environ. Sci. Technol.*, 17, 227-231.
 
-5) ASTM (2002). Standard Guide for Conducting Acute Toxicity Tests on Test Materials with Fishes, Macroinvertebrates, and Amphibians. American Society for Testing and Materials. ASTM E729-96(2002). Philadelphia, PA.
+5) Guth, J.A. (1983). Untersuchungen zum Verhalten von Pflanzenschutzmitteln im Boden. *Bull. Bodenkundliche Gesellschaft Schweiz*, 7, 26-33.
 
-6) ASTM (2004). Standard Guide for Conducting the Frog Embryo Teratogenesis Assay — *Xenopus* (FETAX). E 1439-98.
+6) US Environmental Protection Agency (1982). Pesticide Assessment Guidelines, Subdivision N. Chemistry: Environmental Fate.
 
-7) Kahl, M.D., Russom, C.L., DeFoe, D.L., Hammermeister, D.E. (1999). Saturation units for use in aquatic bioassays. *Chemosphere*, 39, pp. 539-551.
+7) Agriculture Canada (1987). Environmental Chemistry and Fate Guidelines for registration of pesticides in Canada.
 
-8) Nieuwkoop, P.D., Faber, J. (1994). Normal Table of *Xenopus laevis*. Garland Publishing. New York.
+8) Anexo I da Diretiva 95/36/CE da Comissão, de 14 de julho de 1995, que altera a Diretiva 91/414/CEE relativa à colocação dos produtos fitofarmacêuticos no mercado (JO L 172 de 22.7.1995, p. 8).
 
-9) OCDE (2007). Guidance Document on Amphibian Thyroid Histology. Environmental Health and Safety Publications. Series on Testing and Assessment, No. 82. Paris.
+9) Dutch Commission for Registration of Pesticides (1991). Application for registration of a pesticide. Secção G: Behaviour of the product and its metabolites in soil, water and air.
 
-10) Dodd, M.H.I., Dodd, J.M. (1976). Physiology of Amphibia. Lofts, B. (ed.). Academic Press, New York, pp. 467-599.
+10) BBA (1986). Richtlinie für die amtliche Prüfung von Pflanzenschutzmitteln, parte IV, 4-2. Versickerungsverhalten von Pflanzenschutzmitteln.
 
-11) OCDE (2006). Current Approaches in the Statistical Analysis of Ecotoxicity Data: A Guidance to Application. Environmental Health and Safety Publications. Series on Testing and Assessment, No. 54. Paris.
+11) SETAC (1995). Procedures for Assessing the Environmental Fate and Ecotoxicity of Pesticides. Mark R. Lynch, editor.
 
-12) Hutchinson, T.H., Shillabeer, N., Winter, M.J., Pickford, D.B. (2006). Acute and chronic effects of carrier solvents in aquatic organisms: A critical review. Review. *Aquatic Toxicology*, 76; pp. 69–92.
+12) OCDE (1995). Final Report of the OECD Workshop on Selection of Soils/Sediments. Belgirate, Itália, 18-20 de janeiro de 1995.
+
+13) Os seguintes capítulos deste anexo:
+
+14) Soil Texture Classification (US and FAO systems). *Weed Science*, 33, suplemento 1 (1985) e *Soil Sci. Soc. Amer. Proc.*, 26, 305 (1962).
+
+15) Methods of Soil Analysis (1986). Parte 1, Physical and Mineralogical Methods (Klute, A., editor). Agronomy Series, n.º 9, 2.ª edição.
+
+16) Methods of Soil Analysis (1982). Parte 2, Chemical and Microbiological Properties (Page, A.L., Miller, R.H., Kelney, D.R., editores). Agronomy Series, n.º 9, 2.ª edição.
+
+17) ISO Standard Compendium Environment (1994). Soil Quality — General aspects; chemical and physical methods of analysis; biological methods of analysis. Primeira Edição.
+
+18) Mückenhausen, E. (1975). Die Bodenkunde und ihre geologischen, geomorphologischen, mineralogischen und petrologischen Grundlagen. DLG-Verlag, Frankfurt am Main.
+
+19) Scheffer, F., Schachtschabel, P. (1998). Lehrbuch der Bodenkunde. F. Enke Verlag, Estugarda.
+
+20) Weber, J.B., Peeper, T.F. (1977). *In* Research Methods in Weed Science, 2.ª edição (Truelove, B., editor). *Soc. Weed Sci.*, Auburn, Alabama, 73-78.
+
+21) Weber, J.B., Swain, L.R., Strek, H.J., Sartori, J.L. (1986). *In* Research Methods in Weed Science, 3.ª edição (Camper, N.D., editor). *Soc. Weed Sci.*, Champaign, IL, 190-200.
+
+22) Oliveira, *et al.* (1996). Packing of sands for the production of homogeneous porous media. *Soil Sci. Soc. Amer. J.*, 60(1):49-53.
+
+23) Shackelford, C.D. (1991). Laboratory diffusion testing for waste disposal — A review. *J. Contam. Hydrol.*, 7, 177-217.
+
+24) Hamaker, J.W. (1975). Interpretation of soil leaching experiments. *In* Environmental Dynamics of Pesticides (Haque, R., Freed, V.H., editores), 115-133. Plenum Press, Nova Iorque.
+
+25) OCDE (1981). Dissociation constants in water. OECD Guideline for Testing of Chemicals, No. 4112. OCDE, Paris.

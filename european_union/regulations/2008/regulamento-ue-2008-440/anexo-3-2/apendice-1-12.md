@@ -1,25 +1,15 @@
 #### Apêndice 1
 
-**Androgénico**: termo usado para designar uma influência positiva no crescimento de tecidos dependentes dos androgénios.
+**Eletroforese em gel de células isoladas, em meio alcalino**: Técnica sensível para a deteção de lesões primárias do ADN em células individuais ou núcleos.
 
-**Antiandrogénico**: produto químico capaz de suprimir a ação do propionato de testosterona num mamífero.
+**Produto químico**: Substância ou mistura.
 
-**Produto químico**: substância ou mistura.
+**«Cometa»**: Forma adquirida pelos nucleoides após serem sujeitos a um campo electroforético; a designação deve-se à semelhança com os cometas (a «cabeça» é o núcleo e a «cauda» é constituída pelo ADN que se deslocou para fora do núcleo, por ação do campo elétrico).
 
-**Data de nascimento**: dia 0 após o nascimento.
+**Variável crítica/parâmetro crítico**: Protocolo variável em cujo contexto uma pequena alteração pode ter grande impacto na conclusão do ensaio. As variáveis críticas podem ser específicas dos tecidos. Não devem ser alteradas, em especial no contexto de um ensaio, sem ter em conta as eventuais consequências da alteração no resultado do ensaio, expressas, p. ex., na amplitude e na variabilidade dos controlos positivos e negativos. O relatório de ensaio deve incluir a lista de alterações das variáveis críticas efetuadas durante o ensaio ou em comparação com o protocolo normalizado aplicado pelo laboratório, com uma justificação para cada alteração.
 
-**Dose**: quantidade de produto químico em estudo administrada. No bioensaio de Hershberger, exprime-se em peso diário do produto químico em estudo por unidade de peso corporal do animal ensaiado (por exemplo, mg/kg de peso corporal/dia).
+**Intensidade da «cauda» ou percentagem de ADN de «cauda»**: Corresponde à intensidade da «cauda» em relação à intensidade do «cometa» total («cabeça» e «cauda»). Reflete a extensão da quebra de ADN, expressa em percentagem.
 
-**Dosagem**: termo geral que abrange a dose, a frequência desta e a duração da administração da mesma.
+**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
 
-**Moribundo**: termo usado para designar um animal que está quase a morrer.
-
-**X dias após o nascimento**: número X de dias de vida após o dia de nascimento.
-
-**Sensibilidade**: capacidade de um método de ensaio de identificar corretamente produtos químicos que possuam a propriedade em estudo.
-
-**Especificidade**: capacidade de um método de ensaio de identificar corretamente produtos químicos que não possuam a propriedade em estudo.
-
-**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado este método de ensaio.
-
-**Validação**: processo científico concebido para caracterizar as limitações e as condições operatórias dos métodos de ensaio e para demonstrar a fiabilidade e a pertinência dos mesmos para determinado fim.
+**UVCB**: Substâncias de composição desconhecida ou variável, produtos de reação complexos ou materiais biológicos.

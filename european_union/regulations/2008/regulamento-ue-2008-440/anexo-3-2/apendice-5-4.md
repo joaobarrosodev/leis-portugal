@@ -69,7 +69,7 @@ O presente apêndice inclui, com base nestas equações de primeira ordem, os c�
 
 Antes de realizar o ensaio, pode obter-se uma estimativa de *k* 2 e, consequentemente, do tempo necessário para atingir o estado estacionário, com base em relações empíricas entre *k* 2 e o coeficiente de partição *n*-octanol/água (*K* OW) ou entre *k* 1 e o BCF. Contudo, é necessário ter consciência de que as equações apresentadas na presente secção são aplicáveis apenas quando a fixação e a depuração seguem uma cinética de primeira ordem. Caso seja evidente que tal não se verifica, recomenda-se que se solicite o parecer de um perito em bioestatística e/ou farmacocinética, caso se pretendam estimativas da fase de fixação.
 
-É possível obter uma estimativa de *k* 2 (dia^-1^) através de vários métodos. No primeiro caso, podem utilizar-se, por exemplo, as seguintes relações empíricas ([^66^](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0183)):
+É possível obter uma estimativa de *k* 2 (dia^-1^) através de vários métodos. No primeiro caso, podem utilizar-se, por exemplo, as seguintes relações empíricas ([^62^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0167)):
 
 log *k* 2 = 1,47 – 0,414*logK* OW (r^2^=0,95) [(3); Equação A5.5]
 
@@ -81,7 +81,7 @@ Em que, k1 = 520 × W ^– 0,32^ (para substâncias com log *K* OW > 3) (*r* ^2^
 
 E (*r* ^2^=0,90)[(5); Equação A5.8]
 
-*W* = peso médio dos peixes tratados (massa húmida em gramas) no final da fixação/início da depuração ([^67^](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0184))
+*W* = peso médio dos peixes tratados (massa húmida em gramas) no final da fixação/início da depuração ([^63^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0168))
 
 Para outras relações conexas, ver (6). Pode ser vantajoso utilizar modelos mais complexos para obter a estimativa de *k2* caso, por exemplo, seja provável a ocorrência de metabolismo numa extensão significativa (7) (8). Porém, à medida que a complexidade do modelo aumenta, é necessária maior prudência na interpretação das estimativas. Por exemplo, a presença de grupos nitro pode indicar um metabolismo rápido, mas nem sempre é esse o caso. Portanto, na calendarização de um estudo, o utilizador deve ponderar os resultados do método de estimativa em função da estrutura química e de quaisquer outras informações relevantes (por exemplo, estudos preliminares).
 
@@ -167,7 +167,7 @@ Considera-se que a maioria dos dados referentes à bioconcentração são razoav
 
 De sublinhar que os desvios a uma linha reta podem indicar um perfil de depuração mais complexo do que uma cinética de primeira ordem. Para abordar tipos de depuração que se desviem de uma cinética de primeira ordem, pode aplicar-se o método gráfico.
 
-Para calcular o valor *k* 2 para vários pontos de amostragem, deve realizar-se uma regressão linear do logaritmo natural da concentração em função do tempo. O declive da linha obtida constitui uma estimativa da constante de velocidade de depuração *k* 2 ([^68^](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0185)). A partir da ordenada na origem, a concentração média nos peixes no início da fase de depuração (*C* 0,d; que é igual à concentração média nos peixes no final da fase de fixação) pode ser facilmente calculada (incluindo margens de erro) [(68)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0185):
+Para calcular o valor *k* 2 para vários pontos de amostragem, deve realizar-se uma regressão linear do logaritmo natural da concentração em função do tempo. O declive da linha obtida constitui uma estimativa da constante de velocidade de depuração *k* 2 ([^64^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0169)). A partir da ordenada na origem, a concentração média nos peixes no início da fase de depuração (*C* 0,d; que é igual à concentração média nos peixes no final da fase de fixação) pode ser facilmente calculada (incluindo margens de erro) [(64)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0169):
 
 *C* 0, *d* = *e^ord,origem^* [Equação A5.21]
 
@@ -175,7 +175,7 @@ Para calcular o valor *k* 2 quando se encontram disponíveis apenas dois pontos 
 
 [Equação A5.22]
 
-Em que ln(*C* f1) e ln(*C* f2) são os logaritmos naturais das concentrações nos pontos *t* 1 e *t* 2, respetivamente, e *t* 2 e *t* 1 são os pontos em que as duas amostras foram recolhidas em relação ao início da depuração ([^69^](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0186)).
+Em que ln(*C* f1) e ln(*C* f2) são os logaritmos naturais das concentrações nos pontos *t* 1 e *t* 2, respetivamente, e *t* 2 e *t* 1 são os pontos em que as duas amostras foram recolhidas em relação ao início da depuração ([^65^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0170)).
 
 Para determinar um valor de *k1* a partir de uma série sequencial de dados tempo/concentração para a fase de fixação, deve recorrer-se a um programa informático que utilize o seguinte modelo:
 
@@ -187,7 +187,7 @@ Para calcular o valor de *k* 1 quando se dispõe apenas de dois pontos de amostr
 
 [Equação A5.24]
 
-Em que *k* 2 é dado pelo cálculo anterior, *C* f é a concentração nos peixes no início da fase de depuração e *C* w é a concentração média na água durante a fase de fixação ([^70^](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0187)).
+Em que *k* 2 é dado pelo cálculo anterior, *C* f é a concentração nos peixes no início da fase de depuração e *C* w é a concentração média na água durante a fase de fixação ([^66^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0171)).
 
 Pode proceder-se à inspeção visual dos declives *k* 1 e *k* 2 representados num gráfico em função dos dados relativos aos pontos de amostragem medidos para avaliar a adequação do ajustamento. Caso se verifique que o método sequencial não produziu uma boa estimativa do valor *k* 1, deve aplicar-se a metodologia simultânea para calcular os valores *k* 1 e *k* 2 (ver a secção 6 infra). Novamente, os declives resultantes devem ser comparados com a representação gráfica dos dados medidos para efeitos de inspeção visual da adequação do ajustamento. Caso o ajustamento ainda não seja adequado, isso pode indiciar que a cinética não é de primeira ordem e que se devem utilizar outros modelos mais complexos.
 
@@ -204,7 +204,7 @@ em que
 
 Esta metodologia fornece diretamente os erros-padrão das estimativas de *k* 1 e *k* 2. Se, nas equações A5.25 e A5.26, *k* 1/*k* 2 for substituído pelo BCF (*cf.* equação A5.4), é possível estimar igualmente o erro-padrão e o IC de 95 % do BCF. O que precede é de especial utilidade na comparação de diferentes estimativas devido à transformação dos dados. A variável dependente (concentração nos peixes) pode ser ajustada com ou sem o logaritmo natural e é possível avaliar a incerteza do BCF daí resultante.
 
-Uma vez que existe uma forte correlação entre os dois parâmetros *k* 1 e *k* 2, se os mesmos forem estimados simultaneamente pode ser recomendável calcular em primeiro lugar o valor *k* 2 apenas a partir dos dados de depuração (ver supra); este valor pode, na maioria dos casos, ser estimado a partir da curva de depuração com uma precisão relativamente elevada. O valor *k* 1 pode ser subsequentemente calculado a partir dos dados de fixação, por regressão não linear ([^71^](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0188)). Recomenda-se o recurso à mesma transformação dos dados no ajustamento sequencial.
+Uma vez que existe uma forte correlação entre os dois parâmetros *k* 1 e *k* 2, se os mesmos forem estimados simultaneamente pode ser recomendável calcular em primeiro lugar o valor *k* 2 apenas a partir dos dados de depuração (ver supra); este valor pode, na maioria dos casos, ser estimado a partir da curva de depuração com uma precisão relativamente elevada. O valor *k* 1 pode ser subsequentemente calculado a partir dos dados de fixação, por regressão não linear ([^67^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0172)). Recomenda-se o recurso à mesma transformação dos dados no ajustamento sequencial.
 
 Pode proceder-se à inspeção visual dos declives resultantes se representados num gráfico em função dos dados relativos aos pontos de amostragem medidos para avaliar a adequação do ajustamento. Caso se verifique que este método não produziu uma boa estimativa do valor *k1*, pode aplicar-se a metodologia simultânea para calcular os valores *k* 1 e *k* 2. Também aqui, o modelo ajustado deve ser comparado com a representação gráfica dos dados medidos com vista à inspeção visual da adequação do ajustamento e das estimativas de parâmetros resultantes para *k* 1, *k* 2; o BCF resultante e os respetivos erros-padrão e/ou intervalos de confiança devem ser comparados entre os diferentes tipos de ajustamento.
 
@@ -234,7 +234,7 @@ As concentrações nos tecidos na fase de depuração (massa da substância em e
 
 De seguida, representa-se graficamente o logaritmo natural resultante dos dados relativos à massa da substância em função do tempo, para a fase de depuração da experiência tal como seria normalmente realizada.
 
-No que respeita ao método de exposição por via aquosa, deve obter-se normalmente a constante de velocidade de fixação (ver secções 4 e 6; importa salientar que se deve utilizar o valor *k* 2«normal» nas equações de ajustamento das curvas para *k* 1) e a constante de velocidade de depuração a partir dos dados supra. Uma vez que — por ter sido obtido com base na massa por peixe inteiro — o valor resultante para a constante de velocidade de depuração é independente do crescimento, deve denominar-se *k* 2g e não *k* 2.
+No que respeita ao método de exposição por via aquosa, deve obter-se normalmente a constante de velocidade de fixação (ver secções 4 e 6; importa salientar que se deve utilizar o valor *k* 2 «normal» nas equações de ajustamento das curvas para *k* 1) e a constante de velocidade de depuração a partir dos dados supra. Uma vez que — por ter sido obtido com base na massa por peixe inteiro — o valor resultante para a constante de velocidade de depuração é independente do crescimento, deve denominar-se *k* 2g e não *k* 2.
 
 Os resultados do BCF (cinético e em estado estacionário) dos ensaios de exposição aquosa também devem ser registados em relação a um teor normalizado de lípidos de 5 % da massa húmida, por peixe, a menos que seja possível argumentar que a substância em estudo não se acumula principalmente nos lípidos (por exemplo, algumas substâncias perfluoradas podem ligar-se às proteínas). É necessário converter os dados relativos à concentração nos peixes, ou o BCF, num um teor de lípidos de 5 % em relação à massa húmida. Caso se utilizem os mesmos peixes para medir as concentrações da substância e o teor de lípidos em todos os pontos de amostragem, é necessário corrigir todas as concentrações individuais medidas em função do teor de lípidos desse peixe.
 

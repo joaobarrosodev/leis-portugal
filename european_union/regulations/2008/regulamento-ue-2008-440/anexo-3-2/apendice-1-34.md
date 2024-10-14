@@ -1,39 +1,63 @@
 #### Apêndice 1
 
-Para determinar o carbono orgânico de uma amostra de água, oxidam-se os compostos orgânicos da amostra a dióxido de carbono. Em geral, utiliza-se uma das seguintes técnicas:
+| **Local do ensaio** |  |
+| --- | --- |
+| **Produto de preservação da madeira** |  |
+| Fornecedor do produto |  |
+| Nome ou código específico e único do produto |  |
+| Nome comercial ou comum do produto |  |
+| Coformulantes |  |
+| Retenção para madeira utilizada em contacto com água |  |
+| **Aplicação** |  |
+| Método de aplicação |  |
+| Data da aplicação |  |
+| Fórmula utilizada para calcular a retenção |  |
+| Protocolo de condicionamento |  |
+| Duração do condicionamento |  |
+| Selante das extremidades e número de aplicações |  |
+| Tratamento subsequente | se for caso disso |
+| **Provetes ensaiados** |  |
+| Espécie de madeira |  |
+| Densidade da madeira | (mínimo … valor médio … máximo) |
+| Velocidade de crescimento (anéis por 10 mm) | (mínimo … valor médio … máximo) |
+| Teor de humidade |  |
+| **Conjuntos ensaiados** [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0280) | **Retenção (por exemplo em kg/m^3^)** |
+| Com tratamento «x» | Valor médio e desvio-padrão, ou intervalo, correspondentes aos 5 provetes |
+| Com tratamento «y» | Valor médio e desvio-padrão, ou intervalo, correspondentes aos 5 provetes |
+| Com tratamento «z» | Valor médio e desvio-padrão, ou intervalo, correspondentes aos 5 provetes |
+| Sem tratamento |  |
+| **Alterações de parâmetros do método de ensaio** | Por exemplo, qualidade da água, dimensão dos provetes ensaiados etc. |
+| (^*1^) x, y, z representam os três replicados de amostras. |  |
 
-— oxidação por via húmida com persulfatos/irradiação UV;
+| Cronologia | Substituição da água | Massa do provete | Absorção de água | Amostras de água |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Com tratamento (média) | Sem tratamento | Com tratamento (média) | Sem tratamento |  | Água utilizada no ensaio | x | y | z |  |  |  |  |  |  |  |
+|  | Data | g | g | g | g | n.º | pH | pH | pH | pH |  |  |  |  |  |
+| início |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 6 h |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |
+| 24 h |  |  |  |  |  | 2 |  |  |  |  |  |  |  |  |  |
+| 2 dias |  |  |  |  |  | 3 |  |  |  |  |  |  |  |  |  |
+| 4 dias |  |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |
+| 8 dias |  |  |  |  |  | 5 |  |  |  |  |  |  |  |  |  |
+| 15 dias |  |  |  |  |  | 6 |  |  |  |  |  |  |  |  |  |
+| 22 dias |  |  |  |  |  | 7 |  |  |  |  |  |  |  |  |  |
+| 29 dias |  |  |  |  |  | 8 |  |  |  |  |  |  |  |  |  |
 
-— oxidação por via húmida com persulfatos/temperatura elevada (116-130 °C);
+**Um quadro para cada ingrediente ativo**
 
-— combustão.
+| Cronologia | Substituição da água | Resultados analíticos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Provetes sem tratamento | Provetes com tratamento |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Concentração do ingrediente ativo na água mg/l | Quantidade emitida mg/m^2^ | Taxa de emissão mg/m^2^/dia | Concentração do ingrediente ativo na água | Quantidade emitida | Taxa de emissão |  |  |  |  |  |  |  |  |  |  |  |
+| x | y | z | Média | x | y | z | Média | x | y | z | Média |  |  |  |  |  |
+|  | Data | mg/l | mg/l | mg/l | mg/l | mg/m^2^ | mg/m^2^ | mg/m^2^ | mg/m^2^ | mg/m^2^/dia | mg/m^2^/dia | mg/m^2^/dia | mg/m^2^/dia |  |  |  |
+| 6 h |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 24 h |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 2 dias |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 4 dias |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 8 dias |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 15 dias |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 22 dias |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 29 dias |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-Mede-se a quantidade libertada de CO2 por espetrometria de infravermelhos ou titulação. Outra possibilidade consiste na redução do CO2 a metano e na determinação quantitativa deste com um detetor de ionização de chama.
-
-Recorre-se habitualmente ao método dos persulfatos/UV para analisar águas «limpas», com baixo teor de partículas. Os outros dois métodos são aplicáveis à maior parte das amostras de água: o método de oxidação pela via dos persulfatos/temperatura elevada é mais adequado para amostras com baixo teor de carbono orgânico; a técnica de combustão é aplicável a amostras com teor de carbono orgânico não-volátil bem acima de 1 mg de C/l.
-
-Em qualquer dos três métodos é necessário eliminar ou contrabalançar o carbono inorgânico presente da amostra. O método mais frequentemente utilizado para eliminar o carbono inorgânico consiste na purga do CO2 da amostra acidificada, embora neste processo também se verifiquem perdas de compostos orgânicos voláteis (1). É necessário eliminar ou contrabalançar completamente o carbono inorgânico em todas as matrizes de amostras e, consoante o tipo de amostra, determinar o carbono orgânico volátil além do carbono orgânico não-volátil.
-
-Concentrações elevadas de cloretos reduzem a eficiência oxidativa do método persulfatos/UV (2). Este interferência pode, no entanto, ser eliminada utilizando um reagente de oxidação modificado pela adição de nitrato de mercúrio (II). Quando se avaliem amostras que contenham cloretos, recomenda-se a utilização do máximo volume de amostra possível. No método de combustão, a presença de concentrações elevadas de sais nas amostras analisadas pode provocar a formação de depósitos salinos no catalisador e uma corrosão excessiva do tubo de combustão. É necessário tomar as precauções recomendadas no manual do fabricante.
-
-No método dos persulfatos/UV, a oxidação de amostras muito turvas ou com partículas pode revelar-se incompleta.
-
-Determina-se o carbono orgânico não-volátil por oxidação com persulfatos/irradiação UV e quantifica-se o CO2 libertado por espetrometria de infravermelhos não-dispersiva.
-
-Modifica-se o reagente de oxidação de acordo com as sugestões constantes da referência (2) e o referido no manual do fabricante:
-
-a) Dissolvem-se 8,2 g de HgCl2 e 9,6 g de Hg(NO3)2.H2O em algumas centenas de mililitros de água com baixo teor de carbono;
-
-b) Dissolvem-se 20 g de K2S2O8 na solução de sais de mercúrio;
-
-c) Adicionam-se à mistura 5 ml de HNO3 (concentrado);
-
-d) Completa-se o volume do reagente com água até 1 000 ml.
-
-Elimina-se a interferência dos cloretos utilizando um volume de amostra de 40 μl para 10 % de cloretos e um volume de amostra de 200 μl para 1,9 % de cloretos. É possível analisar por este método amostras com concentrações elevadas de cloretos e/ou maiores volumes de amostra, desde que se impeça a acumulação de cloretos no recipiente de oxidação. Caso se justifique para o tipo de amostra em causa, pode, em seguida, determinar-se o carbono orgânico volátil.
-
-1) ISO, Water quality — determination of total organic carbon. Draft International Standard ISO/DIS 8245, 16 de janeiro de 1986.
-
-2) American Public Health Association. Standard Methods for the Estimation of Water and Wastewater. American Water Works Association & Water Pollution Control Federation, 16.ª edição, 1985.
-
-3) Schreurs, W. (1978). An automated colorimetric method for the determination of dissolved organic carbon in seawater by UV destruction. *Hydrobiological Bulletin*, 12, 137-142.
+*Nota:* Dado que os valores correspondentes aos provetes sem tratamento podem ter de ser utilizados para corrigir as emissões das amostras tratadas, os resultados correspondentes aos provetes sem tratamento devem ser indicados em primeiro lugar, sendo «valores corrigidos» todos os valores correspondentes às amostras com tratamento. Pode haver também uma correção decorrente da análise inicial da água.

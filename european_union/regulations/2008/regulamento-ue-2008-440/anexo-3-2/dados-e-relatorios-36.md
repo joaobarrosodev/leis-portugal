@@ -1,35 +1,55 @@
 #### DADOS E RELATÓRIOS
 
-40. Analisam-se quimicamente as amostras de água colhidas e exprimem-se os resultados dessas análises em unidades adequadas, por exemplo μg/l.
+49. A fim de identificar atividade potencial do produto químico em estudo, comparam-se as reações obtidas para os grupos expostos e para os grupos de controlo por meio de uma análise de variância (ANOVA). Caso se utilize uma cuba de controlo do solvente, é necessário efetuar, para cada parâmetro, um teste estatístico adequado de comparação entre a cuba de controlo da água de diluição e a cuba de controlo do solvente. A referência (28) [OCDE (2006c)] fornece orientações sobre o tratamento de análise estatística a dar aos dados relativos à cuba de controlo da água de diluição e à cuba de controlo do solvente. Os dados relativos às reações biológicas analisam-se e apresentam-se no relatório, separadamente, por sexo. Se as exigências dos métodos paramétricos não forem satisfeitas — distribuição não-normal (teste de Shapiro-Wilk, por exemplo) ou variância heterogénea (teste de Bartlett ou teste de Levene) –, deve equacionar-se a possibilidade de proceder a uma transformação dos dados, para homogeneizar as variâncias antes da análise de variância, ou de optar por uma análise de variância ponderada. Se a relação entre a dose fornecida e a reação obtida não for monótona, pode aplicar-se o teste (paramétrico) de Dunnett a múltiplas comparações par a par ou recorrer-se ao teste (não-paramétrico) de Mann-Whitney com ajustamento de Bonferroni. Se a relação entre a dose fornecida e a reação obtida for aproximadamente monótona, pode recorrer-se a outros testes estatísticos: por exemplo o teste de Jonckheere-Terpstra ou o teste de Williams. O fluxograma do apêndice 8 visa facilitar a escolha do teste estatístico mais adequado. O documento da OCDE sobre as abordagens atuais na análise estatística de dados de ecotoxicidade (28) contém informações complementares.
 
-41. Registam-se todos os resultados. Sugerem-se em apêndice um modelo de registo para o ensaio de uma série de provetes tratados e um quadro de síntese para cálculo dos valores médios de emissão correspondentes a cada período transcorrido até à colheita das amostras.
+50. Dados do estudo a fornecer:
 
-42. Calcula-se o fluxo emissivo diário em mg/m^2^/dia determinando a média das três medições correspondentes aos três replicados e dividindo pelo número de dias de imersão.
+— pessoal responsável e responsabilidades de cada um no estudo;
 
-43. Elementos mínimos a constar do relatório do ensaio:
+— competência técnica do laboratório, previamente demonstrada para uma gama de produtos químicos representativos.
 
-— nome do fornecedor do produto de preservação em estudo;
+— caracterização do produto químico;
 
-— nome ou código específico e único do produto de preservação em estudo;
+— estado físico e propriedades físico-químicas relevantes;
 
-— nome comercial ou comum do(s) ingrediente(s) ativo(s), descrição genérica dos coformulantes (por exemplo cossolvente ou resina) e percentagem mássica dos ingredientes na composição do produto;
+— método e frequência de preparação das concentrações utilizadas no ensaio;
 
-— valor pertinente de retenção ou de aplicação (em kg/m^3^ ou l/m^2^, respetivamente) especificado para madeiras utilizadas em contacto com água;
+— informações sobre estabilidade e biodegradabilidade.
 
-— espécie de madeira utilizada, com indicação da sua densidade e da velocidade de crescimento em anéis por 10 mm;
+— caracterização do solvente (natureza, concentração utilizada);
 
-— valor da taxa de aplicação ou de retenção do produto de preservação ensaiado, expressa em l/m^2^ ou kg/m^3^, e fórmula de cálculo dessa taxa;
+— justificação da escolha do solvente (se não for água).
 
-— método de aplicação do produto de preservação, especificando o programa de tratamento utilizado, no caso de um processo de penetração, ou o método de tratamento à superfície, se tiver sido este o tipo de aplicação;
+— espécie e estirpe;
 
-— data de aplicação do produto de preservação e estimativa do teor de humidade dos provetes ensaiados, expresso em percentagem;
+— fornecedor e instalações específicas do fornecedor;
 
-— protocolo de condicionamento seguido, especificando o tipo, as condições e a duração;
+— idade dos peixes no início do ensaio e estado reprodutivo ou estado de desova dos peixes;
 
-— agente selante utilizado nas extremidades e número de aplicações deste;
+— elementos relativos ao processo de aclimatação dos peixes;
 
-— indicação de qualquer tratamento subsequente da madeira, por exemplo precisando o fornecedor, o tipo, as características e a taxa de aplicação de uma tinta;
+— peso corporal dos peixes no início da exposição (determinado a partir de uma subamostra do lote de peixes).
 
-— data e hora de cada imersão, quantidade de água utilizada em cada imersão de provetes ensaiados e quantidade de água absorvida pela madeira durante a imersão;
+— protocolo de ensaio utilizado (tipo de ensaio, taxa de carga, densidade de ocupação etc.);
 
-— qualquer alteração do método descrito e quaisquer fatores suscetíveis de terem influenciado os resultados.
+— método de preparação das soluções de reserva e caudal;
+
+— concentrações de ensaio nominais, concentrações das soluções utilizadas no ensaio (medidas semanalmente) e métodos analíticos para esse efeito, médias dos valores medidos nas cubas de ensaio e desvios-padrão correspondentes e elementos comprovativos de que as medições dizem respeito às concentrações reais do produto químico em solução;
+
+— características da água de diluição (pH, dureza, alcalinidade, temperatura, concentração de oxigénio dissolvido, níveis de cloro residuais, carbono orgânico total, sólidos em suspensão e outras medições efetuadas);
+
+— qualidade da água nas cubas de ensaio: pH, dureza, temperatura e concentração de oxigénio dissolvido;
+
+— informações pormenorizadas sobre a alimentação dos peixes — por exemplo, tipo(s) e proveniência do alimento, quantidade e frequência do fornecimento de alimento e resultados das análises de contaminantes relevantes (por exemplo, bifenilos policlorados, hidrocarbonetos aromáticos policíclicos e pesticidas organoclorados), se disponíveis.
+
+— elementos comprovativos de que as cubas de controlo respeitaram os critérios de aceitação do ensaio;
+
+— dados relativos à mortalidade ocorrida para cada concentração ensaiada e nas cubas de controlo;
+
+— técnicas de análise estatística utilizadas, tratamento dos dados e justificação das técnicas;
+
+— dados relativos ao exame biológico da morfologia macroscópica (incluindo caracteres sexuais secundários), à produção de ovos e à vitelogenina;
+
+— resultados das análises dos dados, de preferência reunidos em quadros e sob a forma de gráficos;
+
+— incidência de reações inabituais manifestadas pelos peixes e de efeitos visíveis do produto químico em estudo.

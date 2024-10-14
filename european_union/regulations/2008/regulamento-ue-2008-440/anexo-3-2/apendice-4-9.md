@@ -54,9 +54,9 @@ Para o meio 20X–AAP, preparam-se cinco soluções de reserva de nutrientes (A1
 
 O meio de cultura para os ensaios deve ser preparado com 1 ou 2 dias de antecedência, de modo a permitir a estabilização do pH. O pH do meio de cultura deve ser verificado antes da sua utilização e, se necessário, reajustado com HCl ou NaOH 0,1 mol ou 1,0 mol, como acima se descreve.
 
-| Solução de reserva n.º | Substância | Concentração na solução de reserva (g/·l) [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0234) | Concentração no meio preparado (mg/·l) [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0234) | Meio preparado |  |
+| Solução de reserva n.º | Substância | Concentração na solução de reserva (g/·l) [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0218) | Concentração no meio preparado (mg/·l) [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0218) | Meio preparado |  |
 | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | Elemento | Concentração (mg/·l) [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0234) |
+|  |  |  |  | Elemento | Concentração (mg/·l) [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0218) |
 | A1 | NaNO3 | 26 | 510 | Na; N | 190; 84 |
 | MgCl2.6H2O | 12 | 240 | Mg | 58,08 |  |
 | CaCl2.2H2O | 4,4 | 90 | Ca | 24,04 |  |

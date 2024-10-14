@@ -1,117 +1,163 @@
 #### DADOS E RELATÓRIOS
 
-42. Todos os sistemas (manuais ou eletrónicos) de recolha de dados devem ser conformes com as boas práticas de laboratório. Os dados a obter no estudo são os seguintes:
+42. Por razões práticas, mede-se a pressão gasosa em milibares (1 mbar = 1 hPa = 10^2^ Pa; 1 Pa = 1 N/m^2^), o volume em litros e a temperatura em graus Celsius.
 
-— caracterização do produto químico: propriedades físico-químicas; informações sobre estabilidade e biodegradabilidade;
+43. Dado que uma mole de metano e uma mole de dióxido de carbono contêm, cada uma, 12 g de carbono, pode exprimir-se do seguinte modo a massa de carbono num determinado volume de gases libertado:
 
-— informações e dados sobre o produto químico: método e frequência de preparação das diluições. Entre estas informações contam-se as concentrações reais e nominais do produto químico em estudo e, nos casos em que se justifique, de produtos químicos não-parentais. As medições do produto químico em estudo podem incidir tanto nas soluções de reserva como nas soluções ensaiadas;
+*m* = 12 × 10^3^ × *n* Equação [1]
 
-— solvente (se não for água): justificação da escolha e caracterização do solvente (natureza, concentração utilizada).
+| m | = | massa de carbono (mg) num dado volume de gases libertado; |
+| --- | --- | --- |
 
-— registos operacionais: trata-se de observações relativas ao funcionamento do sistema de ensaio, bem como à infraestrutura e ao ambiente de apoio. Os registos abrangem, habitualmente, a temperatura ambiente, a temperatura de ensaio, o fotoperíodo, o estado dos componentes cruciais do sistema de exposição (por exemplo bombas, contadores de ciclos e manómetros), os caudais, os níveis de água, a renovação dos frascos de soluções de reserva e a alimentação fornecida. Os parâmetros gerais de qualidade de água incluem o pH, o oxigénio dissolvido, a condutividade, o iodo total, a alcalinidade e a dureza;
+| 12 | = | massa atómica relativa do carbono; |
+| --- | --- | --- |
 
-— desvios do método de ensaio: contempla todas as informações sobre desvios do método de ensaio e a descrição dos mesmos.
+| n | = | número de moles de gases no volume em causa. |
+| --- | --- | --- |
 
-— exames e dados biológicos: compreendem o exame diário da mortalidade, do consumo de alimentos, de comportamentos anormais de natação, dos casos de letargia, das perdas de equilíbrio, das malformações, das lesões etc. Exames a intervalos predefinidos e dados coligidos nesse âmbito: compreendem o estádio de desenvolvimento, o comprimento das patas traseiras, a distância entre a boca e a cloaca e o peso húmido;
+44. De acordo com a lei dos gases perfeitos, pode exprimir-se *n* do seguinte modo:
 
-— técnicas de análise estatística utilizadas e justificação da escolha; resultados da análise estatística, de preferência sob a forma de quadros;
+Equação [2]
 
-— dados histológicos: compreendem a descrição dos mesmos, assim como o grau de intensidade e a taxa de incidência das observações, como se explica no documento de orientações sobre histopatologia;
+| p | = | pressão gasosa (em pascal); |
+| --- | --- | --- |
 
-— observações *ad hoc*: compreendem as descrições do estudo que não se enquadram nas outras categorias referidas.
+| V | = | volume dos gases (m^3^); |
+| --- | --- | --- |
 
-43. O apêndice 2 compreende quadros de recolha diária de dados que podem servir de orientação para a recolha de dados brutos e para o cálculo dos parâmetros estatísticos de síntese. Inclui igualmente quadros destinados a facilitar a comunicação de resumos dos dados correspondentes aos diversos parâmetros. Compreende ainda quadros para as avaliações histológicas.
+| R | = | constante universal dos gases perfeitos [8,314 J/(molK)]; |
+| --- | --- | --- |
 
-44. Em geral, grandes desvios do método de ensaio geram dados inaceitáveis, que não cabe interpretar nem deles redigir relatório. Elaboraram-se, portanto, os critérios de orientação enunciados no quadro 4 para determinar a qualidade do ensaio realizado e dos resultados gerais obtidos para os organismos de controlo.
+| T | = | temperatura de incubação (kelvin). |
+| --- | --- | --- |
 
-| Critério | Limite de aceitabilidade |
-| --- | --- |
-| Concentrações ensaiadas | Variabilidade, ao longo dos 21 dias do ensaio, da concentração de ensaio medida ≤ 20 % |
-| Mortalidade no grupo de controlo | ≤ 10 %; em nenhum dos replicados de controlo morrem mais de 2 girinos |
-| Valor mínimo da mediana dos estádios de desenvolvimento em que se encontram os girinos de controlo no final do ensaio | 57 |
-| Dispersão do estádio de desenvolvimento no grupo de controlo | Os indivíduos do décimo e do nonagésimo percentil da distribuição do estádio de desenvolvimento não diferem de mais de 4 estádios |
-| Oxigénio dissolvido | ≥ 40 % da saturação com ar [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0258) |
-| pH | Mantém-se entre 6,5 e 8,5. As diferenças entre replicados e entre níveis de exposição não excedem 0,5 |
-| Temperatura da água | 22 °C ± 1 °C; as diferenças entre replicados e entre níveis de exposição não excedem 0,5 °C. |
-| Concentrações ensaiadas que não geram toxicidade manifesta | ≥ 2 |
-| Função dos replicados | Fica comprometida a função no ensaio de não mais de dois replicados |
-| Condições especiais relativas à utilização de um solvente | Caso se utilize um solvente, constitui-se um grupo de controlo do solvente e um grupo de controlo da água limpa, sendo os resultados correspondentes inseridos no relatório |
-| As diferenças com significância estatística entre o grupo de controlo do solvente e o grupo de controlo da água têm um tratamento específico. Figuram adiante mais informações. |  |
-| Condições especiais relativas à utilização de um sistema de renovação estático | Figuram no relatório os resultados de análises químicas representativas efetuadas antes e depois da renovação |
-| Mede-se o teor de amoníaco imediatamente antes da renovação |  |
-| Medem-se imediatamente antes da renovação todos os parâmetros de qualidade da água indicados no quadro 1 do apêndice 1 |  |
-| O período de renovação não se prolonga por mais de 72 horas |  |
-| Programa de alimentação adequado (50 % da ração diária constituídos por alimento comercial para girinos) |  |
-| (^*1^) Para arejar a água podem ser utilizados borbulhadores. Recomenda-se que sejam regulados a níveis que não gerem tensões desnecessárias nos girinos. |  |
+Equação [3]
 
-45. Para que um teste possa ser considerado aceitável/válido, é necessário que estejam preenchidos os seguintes requisitos:
+| mh | = | massa líquida de carbono gasoso no espaço livre acima da superfície do líquido (mg); |
+| --- | --- | --- |
 
-1) A mortalidade não excede 10 % em nenhum grupo exposto ao produto químico em estudo (nem no grupo de controlo). Em nenhum replicado a mortalidade excede três girinos; caso contrário, considera-se que o replicado ficou comprometido.
+| D*p* | = | resultado da subtração, à média da diferença entre as pressões inicial e final nos recipientes de ensaio, da média correspondente nos recipientes do branco (milibar); |
+| --- | --- | --- |
 
-2) Estão disponíveis para as análises pelo menos dois níveis de exposição, não estando comprometido nenhum dos quatro replicados (de cada um deles).
+| Vh | = | volume do espaço livre acima da superfície do líquido (l); |
+| --- | --- | --- |
 
-3) Estão disponíveis para as análises pelo menos dois níveis de exposição que não geram toxicidade manifesta.
+| 0,1 | = | fator de conversão de newton/m^2^ em milibar e de m^3^ em litro. |
+| --- | --- | --- |
 
-1) A mortalidade máxima admissível no grupo de controlo é de dois girinos por replicado.
+*mh*=0,468(Δ*p*·*Vh*) Equação [4]
 
-46. Elaborou-se para o Ensaio de Metamorfose em Anfíbios um fluxograma de decisão destinado a facilitar a condução do bioensaio e a interpretação dos resultados deste (ver o fluxograma que constitui a figura 3). Essencialmente, a lógica de decisão baseia-se numa ponderação dos parâmetros, sendo esta elevada no caso do desenvolvimento acelerado, do desenvolvimento assíncrono e da histopatologia da tiroide e mais reduzida no caso do desenvolvimento retardado, da distância entre a boca e a cloaca e do peso corporal húmido (estes últimos parâmetros suscetíveis de também serem afetados pela toxicidade generalizada).
+*Nota:* Cálculo alternativo do volume — Conversão das leituras manométricas em mililitros de gases produzidos utilizando a curva de referência obtida por representação das leituras manométricas em função do volume injetado (ml) (apêndice 2). Calcula-se o número de moles (n) de gases presentes no espaço livre acima da superfície do líquido de cada recipiente dividindo a produção gasosa acumulada (ml) por 25 286 ml/mole, que representa o volume ocupado por uma mole de gases à pressão atmosférica normal e 35 °C. Dado que uma mole de CH4 e uma mole de CO2 contêm, cada uma, 12 g de carbono, pode exprimir-se pela equação [5] a quantidade de carbono (*mh*, em miligrama) presente no espaço livre acima da superfície do líquido:
 
-47. Tanto quanto se sabe, só ocorre desenvolvimento acelerado devido a efeitos relacionados com as hormonas da tiroide. Pode tratar-se de efeitos nos tecidos periféricos, nomeadamente devido a interação direta com os recetores das hormonas tiróideas (como a T4), ou de efeitos que alteram os níveis de hormonas tiróideas em circulação. Em qualquer dos casos, considera-se existir indício suficiente de atividade do produto químico na tiroide. Avalia-se o desenvolvimento acelerado de uma de duas maneiras. A primeira passa pela avaliação do estádio de desenvolvimento geral segundo o método normalizado de Nieuwkoop e Faber (8). A segunda passa pela quantificação de determinadas características morfológicas, como o comprimento das patas traseiras, ao sétimo e ao vigésimo primeiro dias, critério que reage positivamente a efeitos agonistas nos recetores das hormonas tiróideas. Caso se detete uma aceleração com significância estatística do desenvolvimento ou do comprimento das patas traseiras, conclui-se que o ensaio revela atividade do produto químico na tiroide.
+*mh*=12×10^3^×*n* Equação [5]
 
-48. A avaliação da ocorrência de desenvolvimento acelerado, em relação à população de controlo, nos animais ensaiados baseia-se nos resultados de análises estatísticas realizadas aos seguintes quatro parâmetros:
+Equação [6]
 
-— comprimento das patas traseiras (normalizado em função da distância entre a boca e a cloaca) ao dia 7 do ensaio;
+| mh | = | massa líquida de carbono gasoso no espaço livre acima da superfície do líquido (mg); |
+| --- | --- | --- |
 
-— comprimento das patas traseiras (normalizado em função da distância entre a boca e a cloaca) ao dia 21 do ensaio;
+| D*V* | = | média da diferença entre o volume de gases no espaço livre acima da superfície do líquido nos recipientes de ensaio e nos recipientes do branco; |
+| --- | --- | --- |
 
-— estádio de desenvolvimento ao dia 7 do ensaio;
+| 25 286 | = | volume ocupado por uma mole de gases a 35 °C e a uma atmosfera. |
+| --- | --- | --- |
 
-— estádio de desenvolvimento ao dia 21 do ensaio.
+45. Pode acompanhar-se a biodegradação representando o aumento de pressão acumulado, Dp (milibar), em função do tempo. A partir desta curva, identifica-se e regista-se a fase de latência (dias). A fase de latência é a que decorre desde o início do ensaio até começar uma degradação significativa (ver exemplo no apêndice 3). Caso tenham sido colhidas e analisadas amostras intermédias do líquido sobrenadante (ver os pontos 40, 46 e 47), pode representar-se graficamente a função do carbono total produzido (acumulado na fase gasosa e na fase líquida), em vez da pressão acumulada unicamente.
 
-49. Realizam-se as análises estatísticas do comprimento das patas traseiras com base em comprimentos medidos na pata esquerda. Normaliza-se o comprimento das patas traseiras tomando em consideração a razão entre esse comprimento e a distância entre a boca e a cloaca de cada indivíduo. Comparam-se em seguida as médias dos valores normalizados obtidos para os diversos níveis de exposição. Um aumento com significância estatística do valor médio do comprimento das patas traseiras (normalizado) num grupo exposto ao produto químico em estudo, comparativamente ao grupo de controlo, ao dia 7 e/ou ao dia 21 do ensaio, revela aceleração do desenvolvimento (ver o apêndice 3).
+46. Despreza-se a quantidade de metano no líquido, pois sabe-se que a hidrossolubilidade deste gás é muito baixa. Calcula-se a massa de carbono inorgânico no líquido dos recipientes de ensaio por meio da seguinte equação:
 
-50. Realizam-se as análises estatísticas do estádio de desenvolvimento com base na determinação desses estádios de acordo com os critérios morfológicos descritos por Nieuwkoop e Faber (8). A deteção, numa análise multiquantal, de um aumento com significância estatística dos valores do estádio de desenvolvimento num grupo exposto ao produto químico em estudo, comparativamente ao grupo de controlo, ao dia 7 e/ou ao dia 21 do ensaio, revela aceleração do desenvolvimento.
+*ml*=*Cnet*×*Vl* Equação [7]
 
-51. No Ensaio de Metamorfose em Anfíbios, considera-se que um efeito com significância estatística em qualquer dos quatro parâmetros referidos é suficiente para se concluir pela ocorrência de desenvolvimento acelerado. Ou seja, a deteção de efeitos com significância estatística no comprimento das patas traseiras num determinado momento não tem de ser corroborada por efeitos com significância estatística no comprimento das patas traseiras noutro momento do ensaio nem por efeitos com significância estatística no estádio de desenvolvimento no mesmo momento determinado. Analogamente, a deteção de efeitos com significância estatística no estádio de desenvolvimento num determinado momento não tem de ser corroborada por efeitos com significância estatística no estádio de desenvolvimento noutro momento do ensaio nem por efeitos com significância estatística no comprimento das patas traseiras no mesmo momento determinado. Todavia, a deteção de efeitos com significância estatística em mais do que um parâmetro reforça as provas reunidas a favor da ocorrência de desenvolvimento acelerado.
+| ml | = | massa de carbono inorgânico no líquido (mg); |
+| --- | --- | --- |
 
-52. Um desenvolvimento assíncrono caracteriza-se por um desfasamento relativo da morfogénese ou do desenvolvimento entre os diferentes tecidos do girino examinado. A impossibilidade de determinar claramente o estádio de desenvolvimento de um organismo com base na série de parâmetros morfológicos considerados típicos de cada estádio é reveladora de desenvolvimento assíncrono dos tecidos no processo de metamorfose. O desenvolvimento assíncrono constitui um indicador de atividade na tiroide. Os únicos modos de ação conhecidos causadores de desenvolvimento assíncrono manifestam-se através dos efeitos do produto químico na ação periférica das hormonas tiróideas e/ou no metabolismo dessas hormonas nos tecidos em desenvolvimento, como se observa com os inibidores da desiodinase.
+| Cnet | = | diferença entre a concentração de carbono inorgânico nos recipientes de ensaio e a concentração de carbono inorgânico nos recipientes de controlo, no final do ensaio (mg/l); |
+| --- | --- | --- |
 
-53. A avaliação da ocorrência de desenvolvimento assíncrono nos animais sujeitos ao ensaio baseia-se no exame morfológico macroscópico dos mesmos nos dias 7 e 21 do estudo, comparativamente à população de controlo.
+| Vl | = | volume de líquido no recipiente (l). |
+| --- | --- | --- |
 
-54. A descrição do desenvolvimento normal do *Xenopus laevis* segundo Nieuwkoop e Faber (8) permite identificar a ordem sequencial normal de remodelação dos tecidos. O termo «desenvolvimento assíncrono» refere-se, especificamente, aos desvios no desenvolvimento morfológico macroscópico dos girinos que impedem a determinação definitiva de um estádio de desenvolvimento com base nos critérios de Nieuwkoop e Faber (8), devido ao facto de haver referenciais morfológicos fundamentais que revelam características indicadoras de estádios diferentes.
+47. Calcula-se a massa total de carbono gaseificado em cada recipiente por meio da seguinte equação:
 
-55. Como está implícito no termo «desenvolvimento assíncrono», apenas se consideram os casos que evidenciem desvios no progresso da remodelação de determinados tecidos comparativamente ao progresso evidenciado na remodelação de outros tecidos. Entre os fenótipos clássicos, contam-se atrasos ou ausência total na emergência das patas dianteiras, em contraste com o desenvolvimento normal ou acelerado dos tecidos das patas traseiras e da cauda, ou a reabsorção precoce das guelras, comparativamente ao estádio de morfogénese das patas traseiras ou de reabsorção da cauda. Considera-se que um animal evidencia desenvolvimento assíncrono se não for possível classificá-lo em nenhum estádio, por não satisfazer a maior parte dos critérios de referenciais de desenvolvimento correspondentes a cada estádio definido por Nieuwkoop e Faber (8), ou se uma ou mais características fundamentais evidenciarem um atraso ou uma aceleração extremos (por exemplo cauda completamente absorvida, mas patas dianteiras ausentes). Esta avaliação é qualitativa e assenta no exame da totalidade dos referenciais caracterizadores enumerados por Nieuwkoop e Faber (8). Não é necessário conservar registo do estádio de desenvolvimento correspondente aos vários referenciais caracterizadores dos animais examinados. Aos animais registados com desenvolvimento assíncrono não é atribuído nenhum estádio de desenvolvimento segundo Nieuwkoop e Faber (8).
+*mt*=*mh*+*ml* Equação [8]
 
-56. Por conseguinte, um critério central para a atribuição da classificação «desenvolvimento assíncrono» a casos de desenvolvimento morfológico anormal é a ocorrência de desfasamentos relativos na remodelação e morfogénese dos tecidos, sem que a morfologia dos tecidos afetados seja abertamente anómala. Um exemplo ilustrativo desta interpretação das anomalias morfológicas macroscópicas é que um atraso na morfogénese das patas traseiras, comparativamente ao desenvolvimento de outros tecidos, satisfaz o critério de «desenvolvimento assíncrono», ao passo que casos em que o animal simplesmente não possua patas traseiras, evidencie anomalias digitais (por exemplo ectrodactilia ou polidactilia) ou tenha qualquer outra malformação manifesta das patas não são considerados «desenvolvimento assíncrono».
+48. Calcula-se a massa de carbono em cada recipiente de ensaio, proveniente da substância em estudo adicionada, por meio da seguinte equação:
 
-57. Neste contexto, os principais referenciais morfológicos cuja coordenação, em termos de progresso metamórfico, importa avaliar compreendem a morfogénese das patas traseiras, a morfogénese das patas dianteiras, a emergência das patas dianteiras, o estádio de reabsorção da cauda (em especial a reabsorção da barbatana caudal) e a morfologia da cabeça (tamanho das guelras, estádio de reabsorção das guelras, morfologia da mandíbula, protrusão da cartilagem de Meckel etc.).
+*mv*=*Cc*×*Vl* Equação [9]
 
-58. Podem ocorrer diversos fenótipos morfológicos macroscópicos, consoante o modo de ação do produto químico em causa. Entre os fenótipos clássicos, contam-se atrasos ou ausência total na emergência das patas dianteiras, em contraste com o desenvolvimento normal ou acelerado dos tecidos das patas traseiras e da cauda, ou a reabsorção precoce das guelras, comparativamente à remodelação das patas traseiras e da cauda.
+| mv | = | massa de carbono proveniente da substância em estudo (mg); |
+| --- | --- | --- |
 
-59. Se o produto químico em estudo não apresentar toxicidade manifesta e não acelerar o desenvolvimento nem causar desenvolvimento assíncrono, procede-se à avaliação histopatológica da tiroide com base no documento de orientações adequado (9). Na ausência de toxicidade, os atrasos de desenvolvimento constituem forte indicador de atividade antitiróidea, pese embora a análise do estádio de desenvolvimento ser menos sensível, e menos eficaz na orientação do diagnóstico, do que a análise histopatológica da tiroide. Neste caso, é, portanto, necessário efetuar análises histopatológicas à tiroide. Foi demonstrada a ocorrência de efeitos na histologia da tiroide sem correspondência em efeitos no desenvolvimento. Caso se detetem alterações na histopatologia da tiroide, considera-se que o produto químico tem atividade na tiroide. Caso não se observem atrasos de desenvolvimento nem lesões histológicas na tiroide, considera-se que o produto químico não tem atividade na tiroide. A razão desta decisão é que a tiroide está sob a influência da TSH e que qualquer produto químico que altere as hormonas tiróideas em circulação em grau suficiente para alterar a secreção de TSH provocará alterações histopatológicas na tiroide. Há vários modos e mecanismos de alteração das hormonas tiróideas em circulação. Por conseguinte, embora o nível de hormonas tiróideas constitua um indicador de efeitos na tiroide, é insuficiente para determinar o modo ou mecanismo de reação subjacente.
+| Cc | = | concentração de carbono proveniente da substância em estudo no recipiente de ensaio (mg/l); |
+| --- | --- | --- |
 
-60. Uma vez que este parâmetro não se presta à aplicação de métodos estatísticos básicos, a associação de um efeito à exposição a um produto químico assenta necessariamente no parecer especializado de um patologista.
+| Vl | = | volume de líquido no recipiente de ensaio (l). |
+| --- | --- | --- |
 
-61. Podem ocorrer atrasos de desenvolvimento através de mecanismos antitiróideos ou de toxicidade indireta. A conjugação de atrasos de desenvolvimento moderados com sinais manifestos de toxicidade constitui provavelmente indício de um efeito tóxico inespecífico. Para reduzir a probabilidade de falsos positivos, a avaliação da toxicidade não associada à tiroide é elemento essencial do ensaio. Uma mortalidade excessiva constitui indicação óbvia da ocorrência de outros mecanismos tóxicos. Analogamente, uma redução moderada do crescimento, determinada com base no peso corporal e/ou na distância entre a boca e a cloaca, também sugere toxicidade não associada à tiroide. Observa-se frequentemente um aumento evidente do crescimento por ação de produtos químicos que perturbam o desenvolvimento normal, pelo que a presença de animais de maior porte não constitui necessariamente um indicador de toxicidade não associada à tiroide. A ocorrência de toxicidade na tiroide não pode, portanto, ser determinada unicamente com base no crescimento. A existência de atividade na tiroide deve, sim, ser determinada com base na conjugação do crescimento com o estádio de desenvolvimento e a histopatologia da tiroide. Para se determinar a existência de toxicidade manifesta recorre-se igualmente a outros parâmetros, como a ocorrência de edemas, lesões hemorrágicas ou letargia, um consumo reduzido de alimentos, comportamentos natatórios erráticos ou alterados etc. Se todas as concentrações ensaiadas gerarem sinais de toxicidade manifesta, reavalia-se a concentrações inferiores o produto químico em estudo, antes de tirar conclusões sobre a potencial atividade ou inatividade do mesmo na tiroide.
+49. Por meio da equação [10], calcula-se a percentagem de biodegradação a partir dos gases presentes no espaço livre acima da superfície do líquido; por meio da equação [11], calcula-se a percentagem total de biodegradação:
 
-62. Na ausência de outros sinais de toxicidade manifesta, a ocorrência de atrasos de desenvolvimento com significância estatística é reveladora de que o produto químico tem atividade (antagonista) na tiroide. Na ausência de uma resposta estatística inequívoca, esta conclusão pode ser corroborada pelos resultados da histopatologia da tiroide.
+*Dh*= (*mh*/*mv*) × 100 Equação [10]
 
-63. De preferência, as análises estatísticas dos dados realizam-se pelos processos descritos no documento *Current Approaches in the Statistical Analysis of Ecotoxicity Data: A Guidance to Application* (11). No que respeita aos parâmetros quantitativos contínuos (comprimento das patas traseiras, distância entre a boca e a cloaca e peso húmido) cuja relação dose-resposta seja monótona, aplica-se o teste de Jonckheere-Terpstra de forma regressiva para determinar se existe algum efeito com significância estatística da exposição ao produto químico.
+*Dt*= (*mt*/*mv*) × 100 Equação [11]
 
-64. No caso dos parâmetros contínuos cuja relação dose-resposta não seja monótona, avalia-se a normalidade (de preferência por meio do teste de Shapiro-Wilk ou do teste de Anderson-Darling) e a homogeneidade da variância (recorrendo preferencialmente ao teste de Levene) dos dados. Os dados a utilizar em ambos os testes são os resíduos de uma análise de variância (ANOVA). Embora seja preferível realizar os testes formais de normalidade e de homogeneidade da variância, estes podem substituir-se pela apreciação de um especialista na matéria. Em caso de não-normalidade ou de heterogeneidade da variância, deve recorrer-se a uma transformação normalizadora e estabilizadora da variância. Se a distribuição dos dados for normal com variância homogénea (eventualmente após a transformação a que se aludiu), recorre-se ao teste de Dunnett para determinar se existe algum efeito com significância estatística da exposição ao produto químico. Se a distribuição dos dados for normal com variância heterogénea (eventualmente após a transformação a que se aludiu), recorre-se ao teste de Tamhane-Dunnett (ou T3) ou ao teste U de Mann-Whitney-Wilcoxon para determinar se existe algum efeito com significância estatística da exposição ao produto químico. Caso não se consiga realizar nenhuma transformação normalizadora, recorre-se ao teste U de Mann-Whitney-Wilcoxon, com aplicação do ajustamento de Bonferroni-Holm aos valores p, para determinar se existe algum efeito com significância estatística da exposição ao produto químico. Aplica-se o teste de Dunnett independentemente de qualquer teste F de análise de variância e o teste de Mann-Whitney independentemente de qualquer teste global de Kruskall-Wallis.
+*Dp*= (1 –*Se*/*Si*) × 100 Equação [12]
 
-65. Não é de esperar mortalidade com significância estatística. Porém, se os dados traduzirem uma relação dose-resposta monótona, recorre-se ao teste de Cochran-Armitage regressivo para avaliar a mortalidade. Caso contrário, recorre-se ao teste exato de Fisher com ajustamento de Bonferroni-Holm.
+| Dp | = | degradação primária da substância em estudo ( %); |
+| --- | --- | --- |
 
-66. Para determinar se existe algum efeito com significância estatística no estádio de desenvolvimento, resultante da exposição ao produto químico, aplica-se o teste de Jonckheere-Terpstra de forma regressiva às medianas dos replicados. Uma técnica alternativa para determinar se existe algum efeito desse tipo — e preferível, pois tem em conta variações do perfil de distribuição — consiste em aplicar o teste de Jonckheere com análise multiquantal entre o 20.º e o 80.º percentis.
+| Si | = | concentração inicial da substância em estudo (mg/l); |
+| --- | --- | --- |
 
-67. A unidade de análise adequada é o replicado. Por conseguinte, aplicam-se o teste de Jonckheere-Terpstra e o teste U de Mann-Whitney às medianas dos replicados e o teste de Dunnett às médias dos replicados. Pode avaliar-se se existe ou não uma relação monótona dose-resposta examinando simplesmente as médias ou medianas dos replicados e dos níveis de exposição ou então realizando os testes formais já referidos (11). Caso o número de replicados por nível de exposição ou por grupo de controlo seja inferior a cinco, deve recorrer-se, se possível, às versões de permutação exata do teste de Jonckheere-Terpstra e do teste de Mann-Whitney. Em todos os testes referidos, o nível de significância a considerar para ajuizar da significância estatística é 0,05.
+| Sf | = | concentração final da substância em estudo (mg/l). |
+| --- | --- | --- |
 
-68. O fluxograma da figura 4 serve para determinar que testes estatísticos aplicar a dados contínuos.
+*Dp ^1^*= [1 – (*Se*–*Seb*)/(*Si*–*Sib*)] × 100 Equação [13]
 
-69. Há vários fatores a ponderar para determinar se um replicado ou todo um nível de exposição gera toxicidade manifesta e deve ser excluído da análise. Considera-se que existe toxicidade manifesta num replicado se a mortalidade unicamente explicável por toxicidade — e não por erro técnico — nele for superior a 2 indivíduos. As hemorragias, comportamentos anómalos, natação anómala, anorexia e quaisquer outros sinais clínicos de doença são indícios adicionais de toxicidade manifesta. No tocante a sinais de toxicidade subletais, pode ser necessário efetuar uma avaliação qualitativa, comparativamente ao grupo de controlo da água limpa.
+| *Dp* ^1^ | = | degradação primária corrigida da substância em estudo ( %); |
+| --- | --- | --- |
 
-70. A utilização de um solvente deve ser sempre considerada uma solução de último recurso, quando todas as outras possibilidades de distribuição do produto químico já tiverem sido ponderadas. Caso se utilize um solvente, é necessário incluir no ensaio um grupo de controlo da água limpa. No termo de ensaio, avaliam-se os efeitos potenciais do solvente. Para isso, efetua-se uma comparação estatística do grupo de controlo do solvente com o grupo de controlo da água limpa. Uma vez que podem ser afetados por toxicidades não associadas à tiroide, os parâmetros mais importantes a ter em conta neste âmbito são o estádio de desenvolvimento, a distância entre a boca e a cloaca e o peso húmido. Caso se detetem diferenças com significância estatística nestes parâmetros, por comparação entre o grupo de controlo da água limpa e o grupo de controlo do solvente, determinam-se os valores dos parâmetros de resposta medidos no estudo utilizando o grupo de controlo da água limpa. Caso não se detetem diferenças com significância estatística entre o grupo de controlo da água limpa e o grupo de controlo do solvente em nenhuma das variáveis de resposta medidas, determinam-se os valores dos parâmetros de resposta medidos no estudo utilizando os grupos de controlo da água de diluição e do solvente reunidos.
+| Sib | = | concentração inicial «aparente» da substância em estudo nos brancos (mg/l); |
+| --- | --- | --- |
 
-71. Após o estádio 60, o tamanho e o peso dos girinos diminuem, devido à reabsorção de tecidos e à redução da massa de água total que contêm. Por conseguinte, não é adequado utilizar medições de peso húmido e de distância entre a boca e a cloaca na análise estatística de diferenças de taxas de crescimento. O peso húmido e os dados dimensionais dos organismos cujo estádio de desenvolvimento segundo Nieuwkoop e Faber seja maior que 60 devem, portanto, ser excluídos e deixam de poder ser utilizados na análise de médias ou medianas de replicados. Nesse caso, há duas maneiras de analisar estes parâmetros relacionados com o crescimento.
+| Sfb | = | concentração final «aparente» da substância em estudo nos brancos (mg/l). |
+| --- | --- | --- |
 
-72. Uma delas consiste em considerar nas análises estatísticas do peso húmido e/ou da distância entre a boca e a cloaca apenas os girinos cujo estádio de desenvolvimento não exceda 60. Considera-se que esta abordagem permite gerar informações suficientemente robustas acerca da intensidade dos eventuais efeitos no crescimento, desde que seja pequena (≤ 20 %) a proporção de animais sujeitos ao ensaio que são excluídos das análises. Se o número de girinos num estádio de desenvolvimento superior a 60 for maior do que 20 % para uma ou mais concentrações nominais, é necessário efetuar uma análise de variância bifatorial hierarquizada que abranja todos os girinos para avaliar os efeitos da exposição ao produto químico no crescimento, tendo neste caso em conta o efeito dos estádios de desenvolvimento avançados no crescimento. O apêndice 3 contém orientações relativas à análise de variância bifatorial do peso e do comprimento.
+50. Apenas se podem utilizar leituras de pressão relativas a recipientes que não evidenciem coloração rosa (ver o ponto 33). Minimiza-se a contaminação por oxigénio recorrendo a técnicas adequadas de manipulação anaeróbia.
+
+51. Pode considerar-se o ensaio válido se a substância de referência atingir um patamar que represente mais de 60 % de biodegradação ([^106^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0254)).
+
+52. Se, no final do ensaio, o pH não estiver compreendido no intervalo 7 ± 1 e a percentagem de biodegradação verificada for insuficiente, repete-se o ensaio aumentando o poder de tamponamento do meio.
+
+53. A produção de gases nos recipientes que contêm a substância em estudo e a substância de referência tem de ser, pelo menos, igual à produção de gases nos recipientes que contêm apenas a substância de referência. A situação contrária indicia inibição da produção gasosa. Em alguns casos, a produção de gases nos recipientes que contêm a substância em estudo, mas não a substância de referência, pode ser inferior à produção de gases dos brancos, constituindo isso indício de poder inibidor da substância em estudo.
+
+54. Elementos a constar do relatório do ensaio:
+
+— denominação comum, denominação química, número CAS, fórmula estrutural e propriedades físico-químicas pertinentes;
+
+— grau de pureza da substância (presença de impurezas);
+
+— volume do líquido diluído do digestor (*Vl*) e volume do espaço livre acima da superfície do líquido (*Vh*) em cada recipiente;
+
+— descrição dos recipientes de ensaio, das principais características da medição do biogás (por exemplo o tipo de manómetro) e do analisador de carbono inorgânico;
+
+— aplicação da substância em estudo e da substância de referência ao sistema de ensaio: concentrações utilizadas no ensaio e eventual utilização de solventes;
+
+— caracterização do inóculo utilizado: nome da estação de tratamento de águas residuais, descrição da fonte de águas residuais tratada (por exemplo temperatura de funcionamento, tempo de retenção das lamas, origem predominantemente doméstica ou não etc.), concentração, informações necessárias para fundamentar o que precede e informações sobre eventuais tratamentos prévios do inóculo (por exemplo digestão ou exposição prévias);
+
+— temperatura de incubação;
+
+— número de replicados.
+
+— valores de pH e do carbono inorgânico no final do ensaio;
+
+— caso tenham sido efetuadas medições específicas, concentração da substância em estudo no início e no final do ensaio;
+
+— quadros com todos os dados medidos nos recipientes de ensaio, dos brancos e da substância de referência e, se for caso disso, nos recipientes de verificação do poder inibidor (por exemplo pressão em milibar e concentração de carbono inorgânico em mg/l); os dados relativos ao espaço livre acima da superfície do líquido indicam-se separadamente dos dados relativos ao líquido;
+
+— tratamento estatístico dos dados, duração do ensaio e diagrama da biodegradação da substância em estudo, da substância de referência e na experiência de verificação do poder inibidor;
+
+— percentagem de biodegradação da substância em estudo e da substância de referência;
+
+— motivos das eventuais rejeições de resultados do ensaio;
+
+— discussão dos resultados.

@@ -1,67 +1,69 @@
 #### REFERÊNCIAS BIBLIOGRÁFICAS
 
-(1) OECD (2012a). Fish Toxicity Testing Framework, Environment, Health and Safety Publications, Series on Testing and Assessment (No. 171), Organisation for Economic Cooperation and Development, Paris.
+(1) U.S. Environmental Protection Agency (2013). Validation of the Larval Amphibian Growth and Development Assay: Integrated Summary Report.
 
-(2) Padilla S, Cowden J, Hinton DE, Yuen B, Law S, Kullman SW, Johnson R, Hardman RC, Flynn K and Au DWT. (2009). Use of Medaka in Toxicity Testing. Current Protocols in Toxicology 39: 1-36.
+(2) OECD (2012a). Guidance Document on Standardised Test Guidelines for Evaluating Endocrine Disrupters. Environment, Health and Safety Publications, Series on testing and assessment (No 150) Organisation for Economic Cooperation and Development, Paris.
 
-(3) OECD (2012b). Guidance Document on Standardised Test Guidelines for Evaluating Endocrine Disrupters. Environment, Health and Safety Publications, Series on Testing and Assessment (No. 150), Organisation for Economic Cooperation and Development, Paris.
+(3) Nieuwkoop PD and Faber J. (1994). Normal Table of *Xenopus laevis* (Daudin). Garland Publishing, Inc, Nova Iorque, NY, EUA.
 
-(4) Benoit DA, Mattson VR, Olson DL. (1982). A Continuous-Flow Mini-Diluter System for Toxicity Testing. Water Research 16: 457–464.
+(4) Kloas W and Lutz I. (2006). Amphibians as Model to Study Endocrine Disrupters. Journal of Chromatography A 1130: 16-27.
 
-(5) Yokota H, Tsuruda Y, Maeda M, Oshima Y, Tadokoro H, Nakazono A, Honjo T and Kobayashi K. (2000). Effect of Bisphenol A on the Early Life Stage in Japanese Medaka (*Oryzias Latipes*). Environmental Toxicology and Chemistry 19: 1925-1930.
+(5) Chang C, Witschi E. (1956). Genic Control and Hormonal Reversal of Sex Differentiation in *Xenopus*. Journal of the Royal Society of Medicine 93: 140-144.
 
-(6) Yokota H, Seki M, Maeda M, Oshima Y, Tadokoro H, Honjo T and Kobayashi K. (2001). Life-Cycle Toxicity of 4-Nonylphenol to Medaka (*Oryzias Latipes*). Environmental Toxicology and Chemistry 20: 2552-2560.
+(6) Gallien L. (1953). Total Inversion of Sex in *Xenopus laevis* Daud, Following Treatment with Estradiol Benzoate Administered During Larval Stage. Comptes Rendus Hebdomadaires des Séances de l'Académie des Sciences 237: 1565.
 
-(7) Kang IJ, Yokota H, Oshima Y, Tsuruda Y, Yamaguchi T, Maeda M, Imada N, Tadokoro H and Honjo T. (2002). Effects of 17β-Estradiol on the Reproduction of Japanese Medaka (*Oryzias Latipes*). Chemosphere 47: 71–80.
+(7) Villalpando I and Merchant-Larios H. (1990). Determination of the Sensitive Stages for Gonadal Sex-Reversal in *Xenopus Laevis* Tadpoles. International Journal of Developmental Biology 34: 281-285.
 
-(8) Seki M, Yokota H, Matsubara H, Tsuruda Y, Maeda M, Tadokoro H and Kobayashi K. (2002). Effect of Ethinylestradiol on the Reproduction and Induction of Vitellogenin and Testis-Ova in Medaka (*Oryzias Latipes*). Environmental Toxicology and Chemistry 21: 1692-1698.
+(8) Miyata S, Koike S and Kubo T. (1999). Hormonal Reversal and the Genetic Control of Sex Differentiation in *Xenopus*. Zoological Science 16: 335-340.
 
-(9) Seki M, Yokota H, Matsubara H, Maeda M, Tadokoro H and Kobayashi K. (2003). Fish Full Life-Cycle Testing for the Weak Estrogen 4-T*ert*-Pentylphenol on Medaka (*Oryzias Latipes*). Environmental Toxicology and Chemistry 22: 1487-1496.
+(9) Mikamo K and Witschi E. (1963). Functional Sex-Reversal in Genetic Females of *Xenopus laevis*, Induced by Implanted Testes. Genetics 48: 1411.
 
-(10) Hirai N, Nanba A, Koshio M, Kondo T, Morita M and Tatarazako N. (2006a). Feminization of Japanese Medaka (*Oryzias latipes*) Exposed to 17β-Estradiol: Effect of Exposure Period on Spawning Performance in Sex-Transformed Females. Aquatic Toxicology 79: 288-295.
+(10) Olmstead AW, Kosian PA, Korte JJ, Holcombe GW, Woodis K and Degitz SJ. (2009)a. Sex reversal of the Amphibian, *Xenopus tropicalis*, Following Larval Exposure to an Aromatase Inhibitor. Aquatic Toxicology 91: 143-150.
 
-(11) Hirai N, Nanba A, Koshio M, Kondo T, Morita M and Tatarazako N. (2006b). Feminization of Japanese Medaka (*Oryzias latipes*) Exposed to 17β-Estradiol: Formation of Testis-Ova and Sex-Transformation During Early-Ontogeny. Aquatic Toxicology 77: 78-86.
+(11) Yoshimoto S, Okada E, Umemoto H, Tamura K, Uno Y, Nishida-Umehara C, Matsuda Y, Takamatsu N, Shiba T and Ito M. (2008). A W-linked DM-Domain Gene, DM-W, Participates in Primary Ovary Development in *Xenopus Laevis*. Proceedings of the National Academy of Sciences of the United States of America 105: 2469-2474.
 
-(12) Nakamaura A, Tamura I, Takanobu H, Yamamuro M, Iguchi T and Tatarazako N. (2015). Fish Multigeneration Test with Preliminary Short-Term Reproduction Assay for Estrone Using Japanese Medaka (*Oryzias Latipes).* Journal of Applied Toxicology 35:11-23.
+(12) Olmstead AW, Korte JJ, Woodis KK, Bennett BA, Ostazeski S and Degitz SJ. (2009)b. Reproductive Maturation of the Tropical Clawed Frog: *Xenopus tropicalis*. General and Comparative Endocrinology 160: 117-123.
 
-(13) U.S. Environmental Protection Agency (2013). Validation of the Medaka Multigeneration Test: Integrated Summary Report. Disponível em: http://www.epa.gov/scipoly/sap/meetings/2013/062513meeting.html.
+(13) Tobias ML, Tomasson J and Kelley DB. (1998). Attaining and Maintaining Strong Vocal Synapses in Female *Xenopus laevis*. Journal of Neurobiology 37: 441-448.
 
-(14) Adolfsson-Erici M, Åkerman G, Jahnke A, Mayer P and McLachlan M. (2012). A Flow-Through Passive Dosing System for Continuously Supplying Aqueous Solutions of Hydrophobic Chemicals to Bioconcentration and Aquatic Toxicity Tests. Chemosphere 86: 593-599.
+(14) Qin ZF, Qin XF, Yang L, Li HT, Zhao XR and Xu XB. (2007). Feminizing/Demasculinizing Effects of Polychlorinated Biphenyls on the Secondary Sexual Development of *Xenopus Laevis*. Aquatic Toxicology 84: 321-327.
 
-(15) OECD (2000). Guidance Document on Aquatic Toxicity Testing of Difficult Substances and Mixtures. OECD Environment, Health and Safety Publications, Series on Testing and Assessment (No. 23.), Organisation for Economic Cooperation and Development, Paris.
+(15) Porter KL, Olmstead AW, Kumsher DM, Dennis WE, Sprando RL, Holcombe GW, Korte JJ, Lindberg-Livingston A and Degitz SJ. (2011). Effects of 4-*Tert*-Octylphenol on *Xenopus Tropicalis* in a Long Term Exposure. Aquatic Toxicology 103: 159-169.
 
-(16) Hutchinson TH., Shillabeer N., Winter MJ and Pickford DB. (2006). Acute and Chronic Effects of Carrier Solvents in Aquatic Organisms: A Critical Review. Review. Aquatic Toxicology 76: 69–92.
+(16) ASTM. (2002). Standard Guide for Conducting Acute Toxicity Tests on Test Materials with Fishes, Macroinvertebrates, and Amphibians. ASTM E729-96, Filadélfia, PA, EUA.
 
-(17) Denny JS, Spehar RL, Mead KE and Yousuff SC. (1991). Guidelines for Culturing the Japanese Medaka, *Oryzias latipes*. US EPA/600/3-91/064.
+(17) Capítulo C.4 do presente anexo: Ensaio de biodegradabilidade fácil.
 
-(18) Koger CS, Teh SJ and Hinton DE. (1999). Variations of Light and Temperature Regimes and Resulting Effects on Reproductive Parameters in Medaka (*Oryzias Latipes*). Biology of Reproduction 61: 1287-1293.
+(18) Capítulo C.29 do presente anexo: Biodegradabilidade fácil — CO2 em recipientes estanques (ensaio pela técnica de «headspace»).
 
-(19) Kinoshita M, Murata K, Naruse K and Tanaka M. (2009). Medaka: Biology, Management, and Experimental Protocols, Wiley- Blackwell.
+(19) Kahl MD, Russom CL, DeFoe DL and Hammermeister DE (1999). Saturation Units for Use in Aquatic Bioassays. Chemosphere 39: 539-551.
 
-(20) Gormley K and Teather K. (2003). Developmental, Behavioral, and Reproductive Effects Experienced by Japanese Medaka in Response to Short-Term Exposure to Endosulfan. Ecotoxicology and Environmental Safety 54: 330-338.
+(20) Adolfsson-Erici M, Åkerman G, Jahnke A, Mayer P, McLachlan MS (2012). A flow-through passive dosing system for continuously supplying aqueous solutions of hydrophobic chemicals to bioconcentration and aquatic toxicity tests. Chemosphere, 86(6): 593-9.
 
-(21) Capítulo C.15 do presente anexo: Ensaio de toxicidade de curto prazo nos peixes em estado embrionário e recém-nascidos.
+(21) OECD (2000). Guidance Document on Aquatic Toxicity Testing of Difficult Substances and Mixtures. Environment, Health and Safety Publications, Series on testing and assessment (No 23), Organisation for Economic Cooperation and Development, Paris.
 
-(22) Capítulo C.37 do presente anexo: Ensaio a 21 dias em peixes: Despistagem a curto prazo de atividade estrogénica e androgénica e de inibição da aromatase.
+(22) Hutchinson TH, Shillabeer N, Winter MJ and Pickford DB. (2006). Acute and Chronic Effects of Carrier Solvents in Aquatic Organisms: A Critical Review. Review. Aquatic Toxicology 76: 69–92.
 
-(23) Capítulo C.41 do presente anexo, Ensaio de desenvolvimento sexual em peixes.
+(23) ASTM (2004). Standard Guide for Conducting the Frog Embryo Teratogenesis Assay - *Xenopus* (FETAX). ASTM E1439 - 98, Filadélfia, PA, EUA.
 
-(24) Capítulo C.48 do presente anexo, Ensaio de reprodução a curto prazo em peixes.
+(24) Read BT (2005). Guidance on the Housing and Care of the African Clawed Frog *Xenopus Laevis*. Royal Society for the Prevention of Cruelty to Animals (RSPCA), Horsham, Sussex, U.K., 84 pp.
 
-(25) Capítulo C.47 do presente anexo, Ensaio de toxicidade nos primeiros estádios de vida em peixes.
+(25) Capítulo C.38 do presente anexo, Ensaio da Metamorfose dos Anfíbios.
 
-(26) Capítulo C.49 do presente anexo, Ensaio de toxicidade aguda em embriões de peixe (FET).
+(26) Capítulo C.48 do presente anexo, Ensaio de reprodução a curto prazo em peixes.
 
-(27) Wheeler JR, Panter GH, Weltje L and Thorpe KL. (2013). Test Concentration Setting for Fish *In Viv*o Endocrine Screening Assays. Chemosphere 92: 1067-1076.
+(27) Capítulo C.41 do presente anexo, Ensaio de desenvolvimento sexual em peixes.
 
-(28) Tatarazako N, Koshio M, Hori H, Morita M and Iguchi T. (2004). Validation of an Enzyme-Linked Immunosorbent Assay Method for Vitellogenin in the Medaka. Journal of Health Science 50: 301-308.
+(28) Capítulo C.49 do presente anexo, Ensaio de toxicidade aguda em embriões de peixe (FET).
 
-(29) OECD (2015). Guidance Document on Medaka Histopathology Techniques and Evaluation. Environment, Health and Safety Publications, Series on Testing and Assessment (No. 227). Organisation for Economic Cooperation and Development, Paris.
+(29) OECD (2007). Guidance Document on Amphibian Thyroid Histology.Environment, Health and Safety Publications, Series on Testing and Assessment. (No 82) Organisation for Economic Cooperation and Development, Paris.
 
-(30) Nanda I, Hornung U, Kondo M, Schmid M and Schartl M. (2003). Common Spontaneous Sex-Reversed XX Males of the Medaka *Oryzias Latipes*. Genetics 163: 245–251.
+(30) Grim KC, Wolfe M, Braunbeck T, Iguchi T, Ohta Y, Tooi O, Touart L, Wolf DC and Tietge J. (2009). Thyroid Histopathology Assessments for the Amphibian Metamorphosis Assay to Detect Thyroid-Active Substances, Toxicological Pathology 37: 415-424.
 
-(31) Shinomiya, A, Otake H. Togashi K. Hamaguchi S and Sakaizumi M. (2004). Field Survey of Sex-Reversals in the Medaka, *Oryzias Latipes*: Genotypic Sexing of Wild Populations, Zoological Science 21: 613-619.
+(31) Luna LG and Coady K.(2014). Identification of *X. laevis* Vitellogenin Peptide Biomarkers for Quantification by Liquid Chromatography Tandem Mass Spectrometry. Analytical and Bioanalytical Techniques 5(3): 194.
 
-(32) OECD (2014). Current Approaches in the Statistical Analysis of Ecotoxicity Data: A guidance to application (annexes to this publication exist as a separate document), OECD Publishing, Paris.
+(32) OECD (2015). Guidance on histopathology techniques and evaluation. Environment, Health and Safety Publications, Series on Testing and Assessment (No 228), Organisation for Economic Cooperation and Development, Paris.
 
-(33) Green JW, Springer TA, Saulnier AN and Swintek J. (2014). Statistical Analysis of Histopathology Endpoints. Environmental Toxicology and Chemistry 33: 1108-1116.
+(33) OECD (2006). Current Approaches in the Statistical Analysis of Ecotoxicity Data: A Guidance to Application. Environment, Health and Safety Publications, Series on testing and assessment (No 54), Organisation for Economic Cooperation and Development, Paris.
+
+(34) Hutchinson TH, Bögi C, Winter MJ, Owens JW, 2009. Benefits of the Maximum Tolerated Dose (MTD) and Maximum Tolerated concentration (MTC) Concept in Aquatic Toxicology. Aquatic Toxicology 91(3): 197-202.

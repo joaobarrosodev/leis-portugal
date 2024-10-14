@@ -1,3 +1,3 @@
 #### PRODUTOS QUÍMICOS DE REFERÊNCIA
 
-9. Pode testar-se periodicamente produtos químicos de referência com o objetivo de garantir a fiabilidade do protocolo e das condições de ensaio. As seguintes substâncias constituem exemplos de substâncias tóxicas de referência utilizadas com êxito em ensaios interlaboratoriais e em estudos de validação: lindano, trifluralina, pentaclorofenol, cloreto de cádmio e cloreto de potássio (1)(2)(5)(6)(13).
+12. A fim de verificar o procedimento, deve submeter-se a ensaio, em paralelo, uma substância de referência de biodegradabilidade conhecida. Para o efeito, a anilina, o benzoato de sódio e o etilenoglicol podem ser utilizados com produtos químicos solúveis em água, podendo utilizar-se o 1-octanol no caso de produtos químicos pouco solúveis (13). A biodegradação destes produtos químicos deve ser superior a 60 % do carbono inorgânico teórico, em 14 dias.

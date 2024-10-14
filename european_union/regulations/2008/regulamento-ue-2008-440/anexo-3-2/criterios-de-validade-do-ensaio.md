@@ -1,19 +1,23 @@
 #### CRITÉRIOS DE VALIDADE DO ENSAIO
 
-8. São aplicáveis os seguintes critérios de validade do ensaio:
+12. São aplicáveis os seguintes critérios de validade do ensaio:
 
-— A concentração de oxigénio dissolvido deve ser ≥ 60 % do valor da saturação no ar durante todo o ensaio;
+— A concentração de oxigénio dissolvido deve ser ≥ 40 % do valor da saturação no ar, durante todo o ensaio;
 
-— A temperatura média da água ao longo de todo o estudo deve situar-se entre 24 e 26 °C. Eventuais afastamentos de curta duração relativamente à média em determinados aquários não devem ser superiores a 2 °C;
+— A temperatura da água deve situar-se no intervalo de 21 ± 1 °C e os diferenciais entre replicados e entre tratamentos não devem exceder 1,0 °C;
 
-— A fecundidade média dos controlos em cada geração (F0 e F1) deve ser superior a 20 ovos por casal e por dia. A fertilidade de todos os ovos produzidos durante a avaliação deve ser superior a 80 %. Além disso, 16 dos 24 casais reprodutores de controlo recomendados (> 65 %) devem produzir mais de 20 ovos por casal e por dia;
+— O pH da solução de ensaio deve ser mantido entre 6,5 e 8,5, e os diferenciais entre replicados e entre tratamentos não devem exceder 0,5;
 
-— A taxa de eclosão dos ovos deve ser ≥ 80 % (em média) nos controlos (em cada uma das gerações F1 e F2);
+— Os dados disponíveis devem demonstrar que as concentrações do produto químico em estudo em solução foram corretamente mantidas num intervalo de ± 20 % em relação à média dos valores medidos;
 
-— A sobrevivência após a eclosão até 3 spf e a partir de 3 spf até à eutanásia, para a geração F1 (ou seja, 15 spf), deve ser ≥ 80 % (em média) e ≥ 90 % (em média), respetivamente, nos controlos (F1);
+— A mortalidade durante o período de exposição deve ser ≤ 20 % em cada replicado, no que diz respeito aos controlos;
 
-— Os dados disponíveis devem demonstrar que as concentrações do produto químico em estudo dissolvido foram corretamente mantidas num intervalo de ± 20 % em relação à média dos valores medidos.
+— A viabilidade deve ser ≥ 70 % na desova escolhida para dar início ao estudo;
 
-9. Embora se possa observar uma diminuição da reprodução nos grupos expostos às concentrações mais elevadas, a reprodução deve ser suficiente, para encher as eclosoras, pelo menos no terceiro grupo mais exposto e em todos os grupos menos expostos da geração F0. Além disso, a sobrevivência embrionária no terceiro grupo mais exposto e nos grupos menos expostos da geração F1 deve permitir avaliar os parâmetros medidos aquando da amostragem subadulta (ver pontos 36 e 38 do apêndice 9). Além disso, deve-se observar pelo menos uma taxa mínima de sobrevivência pós-eclosão (~20 %) no segundo grupo de exposição mais exposto de F1. Não se trata de critérios de validade *per se*, mas de recomendações destinadas a permitir o cálculo de NOEC sólidas.
+— O tempo mediano até à fase NF62 nos controlos deve ser ≤ 45 dias.
 
-10. Caso se observe um desvio em relação aos critérios de validade, devem analisar-se as consequências em relação à fiabilidade dos resultados do ensaio, devendo os desvios e a sua apreciação ser referidos no relatório de ensaio.
+— O peso médio dos organismos de ensaio na fase NF62 e no fim do ensaio, no âmbito dos controlos e dos controlos com solvente (se utilizado), deve atingir, respetivamente, 1,0 ± 0,2 e 11,5 ± 3 g.
+
+13. Embora não seja um critério de validade, recomenda-se que estejam disponíveis para análise, pelo menos, três níveis de tratamento, com três replicados não comprometidos. Uma mortalidade excessiva, que compromete um tratamento, é definida como a ocorrência de mais de quatro mortes (> 20 %) que não possam ser explicadas por um erro técnico em, pelo menos, dois replicados. A análise deve incluir, pelo menos, três níveis de tratamento isentos de toxicidade manifesta. Os sinais de toxicidade manifesta podem incluir, entre outros, a flutuação à superfície, a imobilização no fundo do viveiro, natação invertida ou irregular, falta de atividade à superfície e ausência de reação aos estímulos, anomalias morfológicas (por exemplo, deformidades nos membros), lesões hemorrágicas e edema abdominal.
+
+14. Caso se observem desvios em relação aos critérios de validade do ensaio, devem ponderar-se as consequências no respeitante à fiabilidade dos resultados do ensaio, devendo esses desvios e a respetiva apreciação ser incluídos no relatório de ensaio.

@@ -22,7 +22,7 @@
 
 — Realizar um ensaio de ligação competitiva com recurso às substâncias de controlo [estrogénio de referência (17β-estradiol)], um ligante fraco (por exemplo, noretinodrel ou norentinodrona), e um não ligante (octiltrietoxissilano, OTES). Cada laboratório deve estabelecer uma base de dados histórica para documentar a coerência do IC50 e os valores relevantes para os estrogénios de referência e de um ligante fraco entre as experiências e os diferentes lotes de hrERα. Além disso, os parâmetros das curvas de ligação competitiva para as substâncias de controlo devem situar-se dentro dos limites do intervalo de confiança de 95 % (ver quadro 1) que foram desenvolvidos com recurso a dados de laboratórios que participaram no estudo de validação deste ensaio (2).
 
-| Substância | Parâmetro | Média [()](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0099): | Desvio-padrão (n) | Intervalos de confiança de 95 % [()](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0100) |  |
+| Substância | Parâmetro | Média [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0083): | Desvio-padrão (n) | Intervalos de confiança de 95 % [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0084) |  |
 | --- | --- | --- | --- | --- | --- |
 | Limite inferior | Limite superior |  |  |  |  |
 | 17β-estradiol | Topo | 104,74 | 13,12 (70) | 101,6 | 107,9 |
@@ -33,7 +33,7 @@
 | Base | 2,39 | 5,01 (68) | 1,18 | 3,60 |  |
 | Curva de Hill | –1,04 | 0,21 (68) | –1,09 | –0,99 |  |
 | log(IC50) | –6,19 | 0,40 (68) | –6,29 | –6,10 |  |
-| Noretindrona [()](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0101) | Topo | 92,27 | 7,79 (23) | 88,90 | 95,63 |
+| Noretindrona [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0085) | Topo | 92,27 | 7,79 (23) | 88,90 | 95,63 |
 | Base | 16,52 | 10,59 (23) | 11,94 | 21,10 |  |
 | Curva de Hill | –1,18 | 0,32 (23) | –1,31 | –1,04 |  |
 | log(IC50) | –6,01 | 0,54 (23) | –6,25 | –5,78 |  |
@@ -63,7 +63,7 @@ c. Ausência de 17β-estradiol não marcado e ausência de ER (determinação da
 
 18. As placas de microtitulação de 96 poços são preparadas de acordo com o quadro 2, com 3 replicados por concentração de [^3^H]17β-estradiol. O quadro 3 apresenta exemplos da distribuição de volumes do [^3^H]17β-estradiol, 17β-estradiol não marcado, tampão e recetor.
 
-|  | 1 [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0102) | 2 [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0102) | 3 [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0102) | 4 [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0102) | 5 [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0102) | 6 [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0102) | 7 [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0102) | 8 [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0102) | 9 [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0102) | 10 | 11 [(^*2^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0103) | 12 [(^*2^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0103) |
+|  | 1 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0086) | 2 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0086) | 3 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0086) | 4 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0086) | 5 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0086) | 6 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0086) | 7 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0086) | 8 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0086) | 9 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0086) | 10 | 11 [(^*2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0087) | 12 [(^*2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0087) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Para medição de TB | Para medição de NSB | Apenas para determinação do ligando quente |  | Diluições de E2 não rotuladas para as colunas de placas 4-6 | Diluições de [^3^H]E2 para as colunas de placas 1-9 |  |  |  |  |  |  |  |
 | A | 0,0313 nM [^3^H] E2+ ER | 0,0313 nM [^3^H] E2+ 0,0625 μM E2+ ER | 0,0313 nM |  | 0,625 μM | 0,313 nM |  |  |  |  |  |  |
@@ -76,7 +76,7 @@ c. Ausência de 17β-estradiol não marcado e ausência de ER (determinação da
 | H | 4,00 nM [^3^H] E2+ ER | 4,00 nM [^3^H] E2+ 8 μM E2+ ER | 4,00 nM |  | 80 μM | 40 nM |  |  |  |  |  |  |
 | (^*1^) As concentrações indicadas neste caso são as concentrações finais em cada poço. (^*2^) As diluições de E2 e [^3^H]E2 não marcados podem ser preparadas numa placa diferente. TB: ligação total NSB: ligação não específica [^3^H] E2: [^3^H]17β-estradiol E2: 17β-estradiol não marcado |  |  |  |  |  |  |  |  |  |  |  |  |
 
-| Número da coluna | 1 | 2 | 3 | 4 | 5 | 6 | 7 [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0104) | 8 [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0104) | 9 [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0104) |
+| Número da coluna | 1 | 2 | 3 | 4 | 5 | 6 | 7 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0088) | 8 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0088) | 9 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0088) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Etapas de preparação | Poços TB | Poços NSB | Apenas ligando |  |  |  |  |  |  |
 | Volume dos componentes para os poços de reação acima e ordem de adição | Tampão | 60 μl | 50 μl | 90 μl |  |  |  |  |  |
@@ -89,7 +89,7 @@ c. Ausência de 17β-estradiol não marcado e ausência de ER (determinação da
 | Volume de 0,4 % DCC | 100 μl | 100 μl | - |  |  |  |  |  |  |
 | Filtração | Sim | Sim | N.º |  |  |  |  |  |  |
 | MEDIÇÃO DO DPMS |  |  |  |  |  |  |  |  |  |
-| Quantificação do volume adicionado ao cocktail de cintilação | 100 μl [(^*2^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0105) | 100 μl [(^*2^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0105) | 50 μl |  |  |  |  |  |  |
+| Quantificação do volume adicionado ao cocktail de cintilação | 100 μl [(^*2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0089) | 100 μl [(^*2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0089) | 50 μl |  |  |  |  |  |  |
 | (^*1^) Se um LSC para microplacas for utilizado para medição de dpms, não é adequado preparar o ligando quente isolado na mesma placa de ensaio dos poços de TB e NSB. O ligando quente isolado deve ser preparado numa placa diferente. (^*2^) Se a centrifugação for utilizada para separar o DCC, 50 μl do sobrenadante devem ser medidos pelo LSC, a fim de evitar a contaminação do DCC. |  |  |  |  |  |  |  |  |  |
 
 19. As placas de microtitulação para determinação da ligação total e não específicas devem ser incubadas à temperatura ambiente (22 °C a 28 °C) durante duas horas.
@@ -131,13 +131,13 @@ c. Ausência de 17β-estradiol não marcado e ausência de ER (determinação da
 |  | *1* | *2* | *3* | *4* | *5* | *6* | *7* | *8* | *9* | *10* | *11* | *12* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Controlo do tampão e controlo positivo (E2) | Fracamente positivo Noretinodrel | Controlo negativo (OTES) | TB e NSB |  |  |  |  |  |  |  |  |  |
-| A | Vazio [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0108) | 1×10^–9^ M | 1×10^–10^ M | TB (controlo de solvente) (2,05 % DMSO) |  |  |  |  |  |  |  |  |
+| A | Vazio [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0092) | 1×10^–9^ M | 1×10^–10^ M | TB (controlo de solvente) (2,05 % DMSO) |  |  |  |  |  |  |  |  |
 | B | E2 (1×10^–11^ M) | 1×10^–8^ M | 1×10^–9^ M |  |  |  |  |  |  |  |  |  |
 | C | E2 (1×10^–10^ M) | 1×10^–7,5^ M | 1×10^–8^ M | NSB (E2 10^–6^ M) |  |  |  |  |  |  |  |  |
 | D | E2 (1×10^–9,5^ M) | 1×10^–7^ M | 1×10^–7^ M |  |  |  |  |  |  |  |  |  |
 | E | E2 (1×10^–9^ M) | 1×10^–6,5^ M | 1×10^–6^ M | Tampão de controlo |  |  |  |  |  |  |  |  |
 | F | E2 (1×10^–8,5^ M) | 1×10^–6^ M | 1×10^–5^ M |  |  |  |  |  |  |  |  |  |
-| G | E2 (1×10^–8^ M) | 1×10^–5,5^ M | 1×10^–4^ M | Vazio (para quente) [(^*2^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0109) |  |  |  |  |  |  |  |  |
+| G | E2 (1×10^–8^ M) | 1×10^–5,5^ M | 1×10^–4^ M | Vazio (para quente) [(^*2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0093) |  |  |  |  |  |  |  |  |
 | H | E2 (1×10^–7^ M) | 1×10^–4,5^ M | 1×10^–3^ M |  |  |  |  |  |  |  |  |  |
 | (^1^) Amostra preparada para a placa de microtitulação normal, a utilizar em todas as experiências. (^2^) Note que esta placa de microtitulação é feita utilizando as diluições feitas na placa de diluição descrita para as normas referidas nas secções anteriores. Neste exemplo, o ligando fraco é o noretinodrel (NE) (^*1^) Vazio verdadeiro, poço não utilizado (^*2^) Vazio, não utilizado durante a incubação, mas utilizado para confirmar a radioatividade total acrescentada. |  |  |  |  |  |  |  |  |  |  |  |  |
 
@@ -159,7 +159,7 @@ c. Ausência de 17β-estradiol não marcado e ausência de ER (determinação da
 | Etapas de preparação | Outros que não os poços de TB | Poços de TB | Vazio (para quente) |  |
 | --- | --- | --- | --- | --- |
 | Volume dos componentes para os poços de reação acima e ordem de adição | Tampão de ensaio à temperatura ambiente | 50 μl | 60 μl | 90 μl |
-| E2 não marcado, ligante fraco não ligante, solventes e produtos químicos de ensaio [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0110) | 10 μl | — | — |  |
+| E2 não marcado, ligante fraco não ligante, solventes e produtos químicos de ensaio [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0094) | 10 μl | — | — |  |
 | [3H]17β-estradiol para concentração final de 0,5 nM (i.e. 5 nM) | 10 μl | 10 μl | 10 μl |  |
 | Concentração de hrERα conforme determinada (ver pontos 12-13) | 30 μl | 30 μl | — |  |
 | Volume total em cada poço | 100 μl | 100 μl | 100 μl |  |

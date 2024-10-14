@@ -1,35 +1,11 @@
 #### Apêndice 1
 
-Unidade de Husmann
+Para efeitos do presente método, entende-se por:
 
-A. Tanque de armazenagem
+**Produto químico**: uma substância ou mistura.
 
-B. Bomba doseadora
+**ECx (concentração com x % de efeitos)**: concentração que causa efeitos em x % dos organismos ensaiados num determinado período de exposição, comparativamente ao grupo de controlo. Por exemplo, a EC50 é a concentração que se estima que, num ponto final do ensaio, terá efeito em 50 % da população exposta, num período de exposição definido.
 
-C. Câmara de arejamento (capacidade 3 l)
+**NOEC (concentração sem efeitos observáveis)**: concentração do produto químico em estudo à qual não se observa nenhum efeito do mesmo. Neste ensaio, a concentração NOEC não tem nenhum efeito com significância estatística (p < 0,05) num determinado período de exposição, comparativamente ao grupo de controlo.
 
-D. Tanque de decantação
-
-E. Bomba de ar comprimido
-
-F. Tanque de recolha
-
-G. Arejador
-
-H. Medidor do caudal de ar
-
-Vaso poroso
-
-A. Tanque de armazenagem
-
-B. Bomba de dosagem
-
-C. Tanque poroso de arejamento
-
-D. Recipiente exterior impermeável
-
-E. Tanque de recolha
-
-F. Difusor
-
-G. Caudalímetro de ar
+**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.

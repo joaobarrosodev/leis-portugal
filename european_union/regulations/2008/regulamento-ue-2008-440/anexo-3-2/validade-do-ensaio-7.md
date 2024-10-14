@@ -1,9 +1,7 @@
 #### VALIDADE DO ENSAIO
 
-13. Um ensaio é considerado válido quando satisfaz os seguintes critérios:
+21. Para que um ensaio possa considerar-se válido, têm de ser cumpridas as seguintes condições:
 
-— Um estudo interlaboratorial comparativo (13) demonstrou que, no caso da espécie *Lumbriculus variegatus*, o número médio de indivíduos vivos por replicado nos controlos deve ter aumentado, no final da exposição, num fator mínimo de 1,8 relativamente ao número de indivíduos por replicado no início da exposição.
+— Mortalidade acumulada de vermes (vermes de controlo e vermes expostos) até ao final do ensaio não superior a 20 % dos efetivos iniciais de vermes;
 
-— O pH da água sobrenadante está compreendido entre 6 e 9, durante todo o ensaio.
-
-— A concentração de oxigénio na água sobrenadante não é inferior a 30 % do valor da saturação no ar (VSA), à temperatura de ensaio, durante o mesmo.
+— Enterramento comprovado dos vermes nos sedimentos, para garantir a exposição máxima. Para mais informações, ver o ponto 28.

@@ -1,15 +1,35 @@
 #### Apêndice 1
 
-**Eletroforese em gel de células isoladas, em meio alcalino**: Técnica sensível para a deteção de lesões primárias do ADN em células individuais ou núcleos.
+Atividade anfrogénica: capacidade de um produto químico de agir como uma hormona androgénica natural (por exemplo, a testosterona), num mamífero.
 
-**Produto químico**: Substância ou mistura.
+Atividade antiandrogénica: capacidade de um produto químico de suprimir a ação de uma hormona androgénica natural (por exemplo, a testosterona), num mamífero.
 
-**«Cometa»**: Forma adquirida pelos nucleoides após serem sujeitos a um campo electroforético; a designação deve-se à semelhança com os cometas (a «cabeça» é o núcleo e a «cauda» é constituída pelo ADN que se deslocou para fora do núcleo, por ação do campo elétrico).
+Atividade antiestrogénica: capacidade de um produto químico de suprimir a ação de uma hormona estrogénica natural (por exemplo, o 17ß-estradiol), num mamífero.
 
-**Variável crítica/parâmetro crítico**: Protocolo variável em cujo contexto uma pequena alteração pode ter grande impacto na conclusão do ensaio. As variáveis críticas podem ser específicas dos tecidos. Não devem ser alteradas, em especial no contexto de um ensaio, sem ter em conta as eventuais consequências da alteração no resultado do ensaio, expressas, p. ex., na amplitude e na variabilidade dos controlos positivos e negativos. O relatório de ensaio deve incluir a lista de alterações das variáveis críticas efetuadas durante o ensaio ou em comparação com o protocolo normalizado aplicado pelo laboratório, com uma justificação para cada alteração.
+Atividade antitiroideia: capacidade de um produto químico de suprimir a ação de uma hormona da tiroide natural (por exemplo, a T3), num mamífero.
 
-**Intensidade da «cauda» ou percentagem de ADN de «cauda»**: Corresponde à intensidade da «cauda» em relação à intensidade do «cometa» total («cabeça» e «cauda»). Reflete a extensão da quebra de ADN, expressa em percentagem.
+Atividade estrogénica: capacidade de um produto químico de agir como hormona estrogénica natural (por exemplo o 17ß-estradiol), num mamífero.
 
-**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
+Atividade tiroideia: capacidade de um produto químico de agir como uma hormona da tiroide natural (por exemplo a T3) num mamífero.
 
-**UVCB**: Substâncias de composição desconhecida ou variável, produtos de reação complexos ou materiais biológicos.
+Diminuição da fertilidade: reflete perturbações de funções ou capacidades reprodutoras masculinas ou femininas.
+
+Dosagem: termo geral que abrange a dose, a frequência desta e o tempo de aplicação da mesma.
+
+Dose: quantidade de produto químico em estudo administrada. Exprime-se em peso diário do produto químico por unidade de peso corporal do animal em estudo (por exemplo, mg/kg de peso corporal/dia), ou sob a forma de uma concentração constante na dieta.
+
+NOAEL: abreviatura de « *No Observed Adverse Effect Level* » («nível sem observação de efeitos nocivos»); constitui a dose máxima cuja exposição não produz efeitos nocivos observáveis.
+
+Produto químico: uma substância ou mistura.
+
+Produto químico em estudo: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
+
+Toxicidade para o desenvolvimento: manifestação de toxicidade reprodutiva, sob a forma de perturbações estruturais pré-natal, peri-natal e pós-natal ou perturbações funcionais nos descendentes.
+
+Toxicidade evidente: termo geral que descreve a existência de sinais claros de toxicidade após a administração do produto químico em estudo. Os sinais em causa devem ser suficientes para a avaliação dos perigos e devem permitir prever que o aumento da dose administrada provoque o aparecimento de sinais intensos de toxicidade e provável mortalidade.
+
+Toxicidade materna: efeitos nocivos em fêmeas grávidas, quer ocorram especificamente (efeitos diretos) ou não especificamente (efeitos indiretos).
+
+Toxicidade para a reprodução: designa efeitos prejudiciais na descendência e/ou perturbações de funções ou capacidades reprodutoras masculinas ou femininas.
+
+Validação: processo científico concebido para caracterizar as limitações e os imperativos operacionais de um método de ensaio e demonstrar a fiabilidade e pertinência do mesmo para um determinado fim.

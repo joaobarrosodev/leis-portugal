@@ -25,7 +25,7 @@
 | Solução de reserva do produto químico em estudo | 10 g/l |  |  |  |  |
 | Solução de reserva de meio sintético | Ver ponto 16 |  |  |  |  |
 | Suspensão de reserva de lamas ativadas | 3 g/l de sólidos suspensos |  |  |  |  |
-| Componentes das misturas | Dosagem para os recipientes de ensaio [()](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0131) |  |  |  |  |
+| Componentes das misturas | Dosagem para os recipientes de ensaio [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0115) |  |  |  |  |
 | FT1 | FT2 | FT3-5 | FB1-2 | FA |  |
 | Solução de reserva do produto químico em estudo (ml) (pontos 19 a 21) | 0,5 | 5 | 50 | 0 | 50 |
 | Solução de reserva de águas residuais sintéticas (ml) (ponto 16) | 16 | 16 | 16 | 16 | 16 |

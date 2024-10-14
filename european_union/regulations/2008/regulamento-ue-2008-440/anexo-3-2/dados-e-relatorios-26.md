@@ -1,61 +1,83 @@
 #### DADOS E RELATÓRIOS
 
-54. A curva de absorção do produto químico em estudo é obtida exprimindo em função do tempo a concentração do produto no interior ou à superfície dos vermes durante a fase de absorção, em escalas aritméticas. Quando a curva atinge um patamar ou estado estacionário (ver definições no apêndice 1), calcula-se o fator de bioacumulação em estado estacionário BAFss pela seguinte fração:
+60. As principais variáveis de resposta a que devem obrigatoriamente ser objeto de avaliação estatística são a biomassa e o número total de vermes por replicado. A título facultativo, podem também avaliar-se a reprodução (aumento do número de vermes) e o crescimento (aumento de biomassa seca). Neste caso, importa obter uma estimativa do peso seco dos vermes no início da exposição, nomeadamente por medição do peso seco de uma subamostra representativa do lote de vermes sincronizados utilizado no ensaio.
 
-55. Se não for atingido estado estacionário (ou seja, se a curva não atingir um patamar), deve ser determinado o BAFK, baseado nas constantes de velocidade, em vez do BAFss, como se segue:
+61. Embora a mortalidade não constitua um ponto final do ensaio, deve ser estimada sempre que possível. Para tal, consideram-se mortos os vermes que não reagirem a um ligeiro estímulo mecânico ou revelem sinais de decomposição, bem como os vermes ausentes. A mortalidade deve, no mínimo, ser registada e tida em conta na interpretação dos resultados dos ensaios.
 
-— determina-se o fator de acumulação (BAFK) como quociente ks/ke,
+62. As concentrações com efeitos são expressas em mg/kg de massa seca de sedimento. Se a recuperação do produto químico determinada nos sedimentos, ou nos sedimentos e da água sobrenadante, no início da exposição se situar entre 80 e 120 % da concentração nominal, as concentrações com efeitos (ECx, LOEC, NOEC) podem ser expressas em concentrações nominais. Se a recuperação se desviar da concentração nominal em mais de ± 20 %, as concentrações sem efeitos (ECx, NOEC, LOEC) devem basear-se nas as concentrações medidas no início da exposição, tendo em conta, nomeadamente, o balanço de massas do produto químico em estudo no sistema de ensaio (ver ponto 30). Nestes casos, podem obter-se informações complementares a partir da análise da solução de reserva e/ou das soluções aplicadas, para confirmar que os sedimentos de ensaio foram preparados de forma correta.
 
-— de preferência, as velocidades de absorção e de eliminação calculam-se simultaneamente (cf. equação 11 no apêndice 2),
+63. Os valores dos parâmetros ECx, descritos no ponto 60 são calculados por recurso a métodos estatísticos adequados (análise da função probit, função logística ou de Weibull, método abreviado de Spearman-Karber ou simples interpolação). Para mais orientações a avaliação estatística, consultar as referências bibliográficas (15) (50). Determina-se a ECx inserindo o valor correspondente a x % da média do grupo de controlo na equação obtida. Para calcular a EC50 ou qualquer outra ECx, procede-se a uma análise de regressão da média das séries ( ).
 
-— a constante de velocidade de eliminação (ke) é normalmente determinada a partir da curva de eliminação (ou seja, da linha que representa a concentração do produto químico nos vermes durante a fase de eliminação). A constante de velocidade de absorção (ks) é então calculada em função de ke e de um valor de Ca derivado da curva de absorção — ver no apêndice 2 uma descrição destes métodos. Para obter o fator BAFK e as constantes de velocidade ks e ke, é preferível recorrer a métodos informáticos de estimativa de parâmetros não lineares. Se, manifestamente, a curva de eliminação não obedecer a uma cinética de primeira ordem, devem ser utilizados modelos mais complexos.
+64. Caso se pretenda determinar a NOEC ou LOEC por análise estatística, é necessário dispor de dados estatísticos por recipiente (sendo cada recipiente considerado um replicado). Devem utilizar-se métodos estatísticos adequados. Em geral, investigam-se os efeitos nocivos do produto químico em estudo, comparativamente ao grupo de controlo, testando a hipótese unilateral (mais reduzida) para p ≤ 0,05. Os pontos que se seguem apresentam vários exemplos. As referências bibliográficas (15) (50) fornecem orientações para a seleção dos métodos estatísticos adequados.
 
-56. Elementos a constar do relatório dos ensaios:
+65. A distribuição normal dos dados pode ser sujeita, por exemplo, ao teste de ajustamento de Kolmogorov-Smirnov, ao teste de rácio gama-desvio padrão (teste R/s) ou ao teste dual de Shapiro-Wilk (p ≤ 0,05). Para avaliar a homogeneidade da variância, pode recorrer-se aos testes de Cochran, de Levene ou de Bartlett (dual, p ≤ 0,05). Se forem cumpridos as requisitos dos testes paramétricos (normalidade homogeneidade da variância), podem realizar-se uma análise ANOVA e os testes multicomparativos subsequentes. Para averiguar se existem diferenças significativas (p < 0,05) entre os controlos e a várias concentrações de ensaio do produto, podem utilizar-se, comparações par-a-par (por exemplo, teste de Dunnett) ou testes de tendência regressiva (epor exemplo, teste de Williams). Alternativamente, pode recorrer-se a métodos não paramétricos (por exemplo, teste U de Bonferroni na versão de Holm ou teste de tendências de Jonckheere-Terpstra) para determinar a NOEC ou a LOEC.
 
-— todas as informações disponíveis sobre toxicidade aguda e a longo prazo (p. ex., CEx, CLx, NOEC) para oligoquetas que vivem no solo,
+66. Se for realizado um ensaio do limite (comparação de apenas uma amostra de controlo e uma amostra tratada com o produto) e forem cumpridos os requisitos dos testes paramétricos (normalidade homogeneidade), as respostas métricas (número total de vermes e biomassa, expressa na massa seca de vermes) podem ser avaliadas por um teste t de Student. Se estes requisitos não forem preenchidos, pode recorrer-se a um teste t de variância desigual (teste de Welch) ou a um teste não paramétrico, como o teste U de Mann-Whitney. O apêndice 6 apresenta algumas informações sobre a representatividade estatística observada nos testes de hipóteses no contexto do estudo interlaboratorial comparativo do método de ensaio.
 
-— grau de pureza, estado físico e propriedades físico-químicas — p. ex., log Kow, hidrossolubilidade,
+67. Para detetar diferenças significativas entre os controlos (ensaio de controlo e controlo do solvente), os replicados de cada controlo podem ser testados da forma descrita para o ensaio do limite. Se esses testes não detetarem diferenças significativas, podem agrupar-se todos replicados. Caso contrário, todas as amostras tratadas com o produto devem ser comparadas com o controlo com solvente.
 
-— dados de identificação química: proveniência do produto químico em estudo, identidade e concentração dos solventes eventualmente utilizados,
+68. Os resultados devem ser interpretados com precaução caso se tenham registado desvios ao presente método de ensaio e sempre que as concentrações determinadas das soluções de ensaio sejam próximas do limite de deteção do método analítico utilizado. Devem indicar-se quaisquer desvios em relação ao presente método de ensaio.
 
-— se o produto químico tiver marcação radioativa, a posição precisa dos átomos marcados, a radioatividade específica e a pureza radioquímica.
+69. O relatório de ensaio deve incluir pelo menos as seguintes informações:
 
-— denominação científica, estirpe, origem, pré-tratamentos eventuais, aclimatação, idade, gama de dimensões, etc.
+— *Produto químico em estudo:*
 
-— procedimento de ensaio utilizado,
+— dados de identificação química (denominação comum, denominação química, fórmula estrutural, número CAS, etc.), incluindo o grau de pureza e o método analítico de quantificação do produto químico em estudo; proveniência do produto químico em estudo, identidade e concentração dos solventes eventualmente utilizados;
 
-— tipo e características da iluminação utilizada e fotoperíodo(s),
+— quaisquer informações disponíveis sobre a natureza física e as propriedades físico-químicas, obtidas antes do início do ensaio — por exemplo, hidrossolubilidade, pressão de vapor, coeficiente de partição no solo (ou nos sedimentos, se disponível), log Kow, estabilidade na água, etc.;
 
-— protocolo do ensaio (por exemplo, número e tamanho dos recipientes, massa de solo e espessura da camada de solo, número de replicados, número de vermes por replicado, número de concentrações de ensaio, duração da fase de absorção e da fase de eliminação, frequência da colheita de amostras),
+— *Espécies sujeitas a ensaio:*
 
-— justificação da escolha do material dos recipientes de ensaio,
+— denominação científica, origem, pré-tratamentos eventuais, aclimatação, condições de cultura, etc.
 
-— método de preparação e aplicação do produto químico em estudo e razões da escolha desse método,
+— *Condições de ensaio:*
 
-— concentrações de ensaio nominais, bem como as médias e os desvios-padrão dos valores medidos nos recipientes de ensaio e o método de obtenção desses valores,
+— procedimento de ensaio utilizado (estático, semiestático ou contínuo);
 
-— origem dos componentes do solo artificial ou — se se utilizar um meio natural — origem do solo, descrição de eventuais pré-tratamentos, resultados dos controlos (sobrevivência, evolução da biomassa, reprodução), características do solo — pH, teor de carbono orgânico total, distribuição granulométrica (percentagem de areia, de limo e de argila), capacidade máxima de retenção de água, teor percentual de água no início e no final do ensaio e quaisquer outras medições efetuadas,
+— conceção do ensaio (número, material constituinte e dimensões das células de ensaio, volume de água por recipiente, massa e volume de sedimento por recipiente; no caso dos ensaios dinâmicos ou semiestáticos, taxa de renovação do volume de água), eventual arejamento utilizado antes e durante o ensaio, número de replicados, número de vermes por replicado no início da exposição, número de concentrações de ensaio, duração do condicionamento, períodos de equilibração e de exposição, frequência da colheita de amostras);
 
-— explicação do tratamento das amostras de solo e de vermes, incluindo elementos sobre a preparação, a armazenagem, os procedimentos de enriquecimento do solo com o produto químico em estudo, a extração, os procedimentos de análise (e sua precisão) do produto químico nos vermes e no solo, o teor de lípidos (se for medido) e as recuperações do produto químico em estudo.
+— espessura dos sedimentos e da água sobrenadante;
 
-— mortalidade dos vermes de controlo e dos vermes de cada recipiente de ensaio e eventuais comportamentos anormais observados (por exemplo, os vermes evitam o solo, não se verifica a reprodução de vermes da família *Enchytraeidae* num ensaio de bioacumulação, etc.),
+— método de pré-tratamento e de enriquecimento ou aplicação do produto químico em estudo;
 
-— quociente entre massa seca e massa húmida, quer do solo quer dos organismos sujeitos ao ensaio (útil para a normalização),
+— concentrações de ensaio nominais, pormenores sobre a colheita de amostras para análise química, métodos analíticos através dos quais foram obtidas as concentrações do produto químico em estudo;
 
-— massa húmida dos vermes em cada tempo de colheita de amostras; no caso das minhocas, a massa húmida no início do ensaio e em cada tempo de colheita de amostras antes e depois da purga do trato digestivo,
+— características dos sedimentos, como descrito nos ponto 24-25, e quaisquer outras medições efetuadas; preparação dos sedimentos formulados;
 
-— teor de lípidos dos organismos sujeitos ao ensaio (se for medido),
+— preparação da água para o ensaio — caso seja utilizada água reconstituída — e respetivas características (concentração de oxigénio, pH, condutividade, dureza e quaisquer outros parâmetros medidos) antes do início do ensaio;
 
-— curvas indicando a cinética de absorção e de eliminação do produto químico nos vermes e o intervalo de tempo até ao estado estacionário,
+— informações pormenorizadas sobre a alimentação dos organismos, incluindo o tipo de alimentos, a preparação, a quantidade e o regime alimentar;
 
-— Ca e Cs (com desvio-padrão e intervalo, se for caso disso) para cada tempo de colheita de amostras (Ca expressa em g por kg de massa húmida e de massa seca do corpo inteiro; Cs expressa em g por kg de massa húmida e por kg de massa seca do solo). Se for necessário um fator de acumulação biota-solo (BSAF) (por exemplo, para comparação dos resultados de dois ou mais ensaios realizados em animais com diferentes teores de lípidos), Ca pode também ser expressa em g por kg de lípidos do organismo e Cs pode ser expressa em g por kg de carbono orgânico do solo,
+— intensidade luminosa e período(s) de iluminação;
 
-— BAF (expresso em kg de solo por kg de vermes), constante de velocidade de absorção do solo (ks, expressa em g de solo por kg de vermes por dia) e constante de velocidade de eliminação (ke, expressa em dia^–1^); adicionalmente, pode indicar-se o BSAF (expresso em kg de carbono orgânico do solo por kg de lípidos dos vermes),
+— métodos utilizados para a determinação de todos os parâmetros biológicos (por exemplo, para a amostragem, inspeção e pesagem dos organismos de ensaio) e de todos os parâmetros abióticos (por exemplo, os parâmetros de qualidade da água e dos sedimentos);
 
-— se tiverem sido medidas: percentagens do produto químico parental, dos metabolitos deste e dos resíduos ligados (ou seja, percentagem do produto químico em estudo que não pode ser extraído por métodos de extração comuns) detetadas no solo e nos animais sujeitos ao ensaio,
+— volume e/ou peso de todas as amostras para análise química;
 
-— métodos utilizados para as análises estatísticas dos dados.
+— explicação detalhada do tratamento de todas as amostras para análise química, incluindo pormenores sobre a preparação, a armazenagem, os procedimentos de enriquecimento do solo com o produto químico em estudo, a extração, os procedimentos de análise do produto químico (com a respetiva precisão) e a recuperação do mesmo.
 
-— coerência dos resultados com os critérios de validade referidos no ponto 17,
+— *Resultados:*
 
-— resultados inesperados ou inabituais — por exemplo, eliminação incompleta do produto químico pelos animais sujeitos ao ensaio.
+— qualidade da água nos recipientes de ensaio (pH, temperatura, concentração de oxigénio dissolvido, dureza, concentração de amoníaco e quaisquer outros parâmetros medidos);
+
+— teor de carbono orgânico total (COT), rácio massa seca/massa húmida, pH dos sedimentos e quaisquer outros parâmetros medidos;
+
+— número total e, se determinado, número de vermes completos e incompletos em cada câmara de ensaio, no final do mesmo;
+
+— peso seco dos vermes em cada câmara de ensaio no final do ensaio, e caso tenha sido medido, o peso seco de uma subamostra dos vermes no início do ensaio;
+
+— qualquer comportamento anómalo em comparação com os controlos (por exemplo, fuga dos sedimentos, presença ou ausência de péletes fecais);
+
+— mortalidade observada;
+
+— estimativas de parâmetros de toxicidade, (por exemplo ECx, NOEC e/ou LOEC) e métodos estatísticos utilizados para a sua determinação;
+
+— concentrações de ensaio nominais, concentrações de ensaio medidas e resultados de todas as análises efetuadas para determinar a concentração do produto químico em estudo nos recipientes de ensaio;
+
+— quaisquer desvios aos critérios de validade.
+
+— *Avaliação dos resultados:*
+
+— coerência dos resultados com os critérios de validade referidos no ponto 13;
+
+— discussão dos resultados, incluindo qualquer influência sobre os resultado do ensaio que decorra das alterações em relação ao presente método de ensaio.

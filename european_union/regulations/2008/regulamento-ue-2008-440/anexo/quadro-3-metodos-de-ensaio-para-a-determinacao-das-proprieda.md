@@ -30,7 +30,7 @@
 | OECD Test Guideline 310: Ready Biodegradability - CO2 in sealed vessels (Headspace Test) (2014) | C.29 |  |
 | OECD Test Guideline 311: Anaerobic Biodegradability of Organic Compounds in Digested Sludge: by Measurement of Gas Production (2006) | C.43 |  |
 | OECD Test Guideline 314: Simulation Tests to Assess the Biodegradability of Chemicals Discharged in Wastewater (2008) |  |  |
-| OECD Test Guideline 316: Phototransformation of Chemicals in Water – Direct Photolysis (2008) |  |  |
+| [**►M10**](http://publications.europa.eu/resource/celex/32024R2492) OECD Test Guideline 316: Phototransformation of Chemicals in Water — Direct Photolysis (2023)**◄** |  |  |
 | EU test method C.5. Degradation – Biochemical Oxygen Demand | C.5 |  |
 | EU test method C.6. Degradation – Chemical Oxygen Demand | C.6 |  |
 | Destino e comportamento no ambiente | OECD Test Guideline 305: Bioaccumulation in Fish: Aqueous and Dietary Exposure (2012) | C.13 |
@@ -53,8 +53,8 @@
 | OECD Test Guideline 232: Collembolan Reproduction Test in Soil (2016) | (C.39) |  |
 | OECD Test Guideline 208: Terrestrial Plant Test: Seedling Emergence and Seedling Growth Test (2006) | C.31 |  |
 | OECD Test Guideline 227: Terrestrial Plant Test: Vegetative Vigour Test (2006) |  |  |
-| Efeitos nos organismos dos sedimentos | OECD Test Guideline 218: Sediment-Water Chironomid Toxicity Using Spiked Sediment (2004) | C.27 |
-| OECD Test Guideline 219: Sediment-Water Chironomid Toxicity Using Spiked Water (2004) | C.28 |  |
+| Efeitos nos organismos dos sedimentos | [**►M10**](http://publications.europa.eu/resource/celex/32024R2492) OECD Test Guideline 218: Sediment-Water Lumbriculus Toxicity Test Using Spiked Sediment (2023)**◄** | [**►M10**](http://publications.europa.eu/resource/celex/32024R2492) (C.27)**◄** |
+| [**►M10**](http://publications.europa.eu/resource/celex/32024R2492) OECD Test Guideline 219: Sediment-Water Chironomid Toxicity Test Using Spiked Water (2023)**◄** | [**►M10**](http://publications.europa.eu/resource/celex/32024R2492) (C.28)**◄** |  |
 | OECD Test Guideline 233: Sediment-Water Chironomid Life-Cycle Toxicity Test Using Spiked Water or Spiked Sediment (2010) | C.40 |  |
 | OECD Test Guideline 235: *Chironomus* sp., Acute Immobilisation Test (2011) |  |  |
 | OECD Test Guideline 225: Sediment-Water *Lumbriculus* Toxicity Test Using Spiked Sediment (2007) | C.35 |  |
@@ -74,7 +74,7 @@
 | OECD Test Guideline 229: Fish Short Term Reproduction Assay (2012) | C.48 |  |
 | OECD Test Guideline 231: Amphibian Metamorphosis Assay (2009) | C.38 |  |
 | OECD Test Guideline 234: Fish Sexual Development Test (2011) | C.41 |  |
-| OECD Test Guideline 240: Medaka Extended OneGeneration Reproduction Test (MEOGRT) (2015) | C.52 |  |
+| [**►M10**](http://publications.europa.eu/resource/celex/32024R2492) OECD Test Guideline 240: Medaka Extended OneGeneration Reproduction Test (MEOGRT) (2023)**◄** | [**►M10**](http://publications.europa.eu/resource/celex/32024R2492) (C.52)**◄** |  |
 | OECD Test Guideline 241: The Larval Amphibian Growth and Development Assay (LAGDA) (2015) | C.53» |  |
 | OECD Test Guideline 248: *Xenopus* Eleutheroembryonic Thyroid Assay (XETA) (2019) |  |  |
 | OECD Test Guideline 250: EASZY assay - Detection of Endocrine Active Substances, Acting Through Estrogen Receptors, Using Transgenic tg(cyp19a1b:GFP) Zebrafish embrYos (2021) |  |  |

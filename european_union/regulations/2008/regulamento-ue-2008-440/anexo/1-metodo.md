@@ -64,7 +64,7 @@ A aplicabilidade e a precisão dos diversos métodos utilizados para a determina
 
 A. **Métodos capilares**
 
-| Método de medição | Substâncias que podem ser pulverizadas | Substâncias dificilmente pulverizadas | Intervalo de temperaturas | Precisão estimada [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0001) | Norma existente |
+| Método de medição | Substâncias que podem ser pulverizadas | Substâncias dificilmente pulverizadas | Intervalo de temperaturas | Precisão estimada [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0001) | Norma existente |
 | --- | --- | --- | --- | --- | --- |
 | Dispositivos com banho líquido | Sim | Só para algumas | 273 a 573 K | ± 0,3 K | JIS K 0064 |
 | Dispositivos com bloco metálico | Sim | Só para algumas | 293 a > 573 K | ± 0,5 K | ISO 1218 (E) |
@@ -73,7 +73,7 @@ A. **Métodos capilares**
 
 B. **Métodos das fases quentes e de congelação**
 
-| Método de medição | Substâncias que podem ser pulverizadas | Substâncias dificilmente pulverizadas | Intervalo de temperaturas | Precisão estimada [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0002) | Norma existente |
+| Método de medição | Substâncias que podem ser pulverizadas | Substâncias dificilmente pulverizadas | Intervalo de temperaturas | Precisão estimada [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0002) | Norma existente |
 | --- | --- | --- | --- | --- | --- |
 | Barra quente de Kofler | Sim | Não | 283 a > 573 K | ± 1,0 K | ANSI/ASTM D 3451-76 |
 | Microscópio de fusão | Sim | Só para algumas | 273 a > 573 K | ± 0,5 K | DIN 53736 |
@@ -83,7 +83,7 @@ B. **Métodos das fases quentes e de congelação**
 
 C. **Análise térmica**
 
-| Método de medição | Substâncias que podem ser pulverizadas | Substâncias dificilmente pulverizadas | Intervalo de temperaturas | Precisão estimada [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0003) | Norma existente |
+| Método de medição | Substâncias que podem ser pulverizadas | Substâncias dificilmente pulverizadas | Intervalo de temperaturas | Precisão estimada [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0003) | Norma existente |
 | --- | --- | --- | --- | --- | --- |
 | Análise térmica diferencial | Sim | Sim | 173 a 1 273 K | até 600 K ± 0,5 K até 1 273 K ± 2,0 K | ASTM E 537-76 |
 | Calorimetria de exploração diferencial | Sim | Sim | 173 a 1 273 K | até 600 K ± 0,5 K até 1 273 K ± 2,0 K | ASTM E 537-76 |
@@ -91,7 +91,7 @@ C. **Análise térmica**
 
 D. **Ponto de fluidez**
 
-| Método de medição | Substâncias que podem ser pulverizadas | Substâncias dificilmente pulverizadas | Intervalo de temperaturas | Precisão estimada [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0004) | Norma existente |
+| Método de medição | Substâncias que podem ser pulverizadas | Substâncias dificilmente pulverizadas | Intervalo de temperaturas | Precisão estimada [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0004) | Norma existente |
 | --- | --- | --- | --- | --- | --- |
 | Ponto de fluidez | Para derivados oleosos do petróleo e para substâncias oleosas | Para derivados oleosos do petróleo e para substâncias oleosas | 223 a 323 K | ± 3,0 K | ASTM D 97-66 |
 | (^1^) Dependente do tipo de instrumento e do grau de pureza da substância. |  |  |  |  |  |

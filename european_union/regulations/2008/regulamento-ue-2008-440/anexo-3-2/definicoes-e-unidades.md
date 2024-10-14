@@ -23,7 +23,7 @@ em função do passo determinante da velocidade. Uma vez que a água se encontra
 
 kobs = k [H2O] [2]
 
-e pode ser determinada por recurso à expressão ([^*1^](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0127))
+e pode ser determinada por recurso à expressão ([^*1^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0111))
 
 ln [3]
 
@@ -37,9 +37,9 @@ A constante tem dimensões de (tempo)^-1^; o tempo de semitransformação (tempo
 
 [4]
 
-**Tempo de semitransformação:** (t0,5 ) tempo necessário à hidrólise de 50 % da substância em estudo, no caso de uma reacção com cinética de primeira ordem. É independente da concentração.
+**Tempo de semitransformação:** (t 0,5 ) tempo necessário à hidrólise de 50 % da substância em estudo, no caso de uma reacção com cinética de primeira ordem. É independente da concentração.
 
-**DT** **50** **(Tempo de semi-reacção):** tempo necessário a uma redução de 50 % da concentração da substância em estudo. É diferente do tempo de semitransformação, t0,5, se a reacção não apresentar uma cinética de primeira ordem.
+**DT** **50** **(Tempo de semi-reacção):** tempo necessário a uma redução de 50 % da concentração da substância em estudo. É diferente do tempo de semitransformação, t 0,5, se a reacção não apresentar uma cinética de primeira ordem.
 
 **Estimativa de k a uma temperatura diferente**
 

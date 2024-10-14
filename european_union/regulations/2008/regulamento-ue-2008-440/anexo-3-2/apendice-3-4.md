@@ -8,7 +8,7 @@
 | Fêmeas que apresentam indícios de copulação (N) |  |  |  |  |  |
 | Fêmeas que engravidaram (N) |  |  |  |  |  |
 | Conceção nos dias 1-5 (N) |  |  |  |  |  |
-| Conceção nos dias 6 -... [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0068) (N) |  |  |  |  |  |
+| Conceção nos dias 6 -... [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0052) (N) |  |  |  |  |  |
 | Gestação ≤ 21 dias (N) |  |  |  |  |  |
 | Gestação = 22 dias (N) |  |  |  |  |  |
 | Gestação ≥ 23 dias (N) |  |  |  |  |  |

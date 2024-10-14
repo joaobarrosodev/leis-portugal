@@ -1,23 +1,37 @@
 #### Apêndice 4
 
-| Coluna (número de concentrações entre 100 e 10 ou entre 10 e 1) [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0263) |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| 100 | 100 | 100 | 100 | 100 | 100 | 100 |
-| 32 | 46 | 56 | 63 | 68 | 72 | 75 |
-| 10 | 22 | 32 | 40 | 46 | 52 | 56 |
-| 3,2 | 10 | 18 | 25 | 32 | 37 | 42 |
-| 1,0 | 4,6 | 10 | 16 | 22 | 27 | 32 |
-|  | 2,2 | 5,6 | 10 | 15 | 19 | 24 |
-|  | 1,0 | 3,2 | 6,3 | 10 | 14 | 18 |
-|  |  | 1,8 | 4,0 | 6,8 | 10 | 13 |
-|  |  | 1,0 | 2,5 | 4,6 | 7,2 | 10 |
-|  |  |  | 1,6 | 3,2 | 5,2 | 7,5 |
-|  |  |  | 1,0 | 2,2 | 3,7 | 5,6 |
-|  |  |  |  | 1,5 | 2,7 | 4,2 |
-|  |  |  |  | 1,0 | 1,9 | 3,2 |
-|  |  |  |  |  | 1,4 | 2,4 |
-|  |  |  |  |  | 1,0 | 1,8 |
-|  |  |  |  |  |  | 1,3 |
-|  |  |  |  |  |  | 1,0 |
-| (^*1^) Pode escolher-se uma série de três (ou mais) concentrações sucessivas de uma coluna. Os pontos intermédios entre as concentrações de uma coluna x encontram-se na coluna 2x + 1. Os valores listados podem representar concentrações expressas em percentagem por volume ou em peso (mg/l ou μg/l). Os valores podem ser multiplicados ou divididos por qualquer potência de 10, conforme seja apropriado. Caso exista uma incerteza considerável relativamente ao nível de toxicidade, pode usar-se a coluna 1. |  |  |  |  |  |  |
+COMPONENTE CONCENTRAÇÃO
+
+Partículas < 20 mg/l
+
+Carbono orgânico total < 2 μg/l
+
+Amoníaco não-ionizado < 1 μg/l
+
+Cloro residual < 10 μg/l
+
+Pesticidas organofosforados totais < 50 ng/l
+
+Soma dos pesticidas organoclorados e dos bifenilos policlorados, totais < 50 ng/l
+
+Cloro orgânico total < 25 ng/l
+
+a) Solução de cloreto de cálcio
+
+b) Solução de sulfato de magnésio
+
+c) Solução de bicarbonato de sódio
+
+d) Solução de cloreto de potássio
+
+Os produtos químicos devem ser todos de qualidade analítica.
+
+A condutividade da água destilada ou desionizada não deve exceder 10 μScm^– 1^.
+
+Misturam-se 25 ml de cada uma das soluções a) a d) e completa-se o volume até 1 litro com água desionizada. A soma da concentração dos iões cálcio e da concentração dos iões magnésio nesta solução é de 2,5 mmol/l.
+
+A relação entre os iões Ca e Mg é de 4:1; entre os iões Na e K, é de 10:1. A capacidade ácida KS 4,3 desta solução é de 0,8 mmol/l.
+
+Areja-se a água de diluição até esta ficar saturada de oxigénio; em seguida, conserva-se durante aproximadamente dois dias, sem mais arejamento, até ser utilizada.
+
+Para uma água de diluição ser aceitável, o seu pH tem de estar compreendido entre 6 e 9.

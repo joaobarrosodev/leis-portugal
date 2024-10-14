@@ -1,23 +1,15 @@
 #### Apêndice 3
 
-| Intervalo do FMR | Produto químico (FMR) | Classe de mobilidade |
-| --- | --- | --- |
-| ≤ 0,15 | Paratião (< 0,15), flurodifena (0,15) | I imóvel |
-| 0,15 — 0,8 | Profenofos (0,18), propiconazol (0,23), diazinão (0,28), diurão (0,38), terbutilazina (0,52), metidatião (0,56), prometrina (0,59), propazina (0,64), alacloro (0,66), metolacloro (0,68) | II ligeiramente móvel |
-| 0,8 — 1,3 | Monurão [(^*2^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0300) (1,00), atrazina (1,03), simazina (1,04), fluometurão (1,18) | III moderadamente móvel |
-| 1,3 — 2,5 | Prometão (1,67), cianazina (1,85), bromacil (1,91), carbutilato (1,98) | IV bastante móvel |
-| 2,5 — 5,0 | Carbofurão (3,00), dioxacarbe (4,33) | V móvel |
-| > 5,0 | Monocrotofos (> 5,0), dicrotofos (> 5,0) | VI muito móvel |
-| (^*1^) O fator de mobilidade relativa calcula-se do seguinte modo: (^*2^) Produto químico de referência. (^1^) + Outros sistemas de classificação da mobilidade de produtos químicos no solo baseiam-se em valores de Rf de cromatografia em camada fina de solo (4) e valores de Kco (5)(6). |  |  |
-
-1) Guth, J.A. (1985). Adsorção/dessorção *In* Joint International Symposium «Physicochemical Properties and their Role in Environmental Hazard Assessment». Canterbury, Reino Unido, 1-3 de julho de 1985.
-
-2) Guth, J.A., Hörmann, W.D. (1987). Problematik und Relevanz von Pflanzenschutzmittel-Spuren im Grund (Trink-) Wasser. *Schr. Reihe Verein WaBoLu*, 68, 91-106.
-
-3) Harris, C.I. (1967). Movement of herbicides in soil. *Weeds*,15, 214-216.
-
-4) Helling, C.S. (1971). Pesticide mobility in soils. *Soil Sci. Soc. Am. Proc.*, 35, 743-748.
-
-5) McCall, P.J., Laskowski, D.A., Swann, R.L., Dishburger, H.J. (1981). Measurements of sorption coefficients of organic chemicals and their use in environmental fate analysis. *In* Test Protocols for Environmental Fate and Movement of Toxicants. Proceedings of AOAC Symposium, AOAC, Washington D.C.
-
-6) Hollis, J.M. (1991). Mapping the vulnerability of aquifers and surface waters to pesticide contamination at the national/regional scale. BCPC Monograph No. 47, Pesticides in Soil and Water, 165-174.
+| ESPÉCIE | ALIMENTAÇÃO [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0286) | MOMENTO DA TRANSFERÊNCIA, APÓS A ECLOSÃO | MOMENTO DO PRIMEIRO FORNECIMENTO DE ALIMENTOS |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Peixes reprodutores | Larvas recém-eclodidas | Juvenis |  |  |  |  |
+| Tipo | Frequência |  |  |  |  |  |
+| **De água doce:** |  |  |  |  |  |  |
+| ***Oncorhynchus mykiss*** Truta arco-íris | alimento para trutas | nenhuma [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0287) | alimento inicial para trutas, NA | 2-4 vezes por dia | 14-16 dias após a eclosão ou quando da ascensão (facultativo) | 19 dias após a eclosão ou quando da ascensão |
+| ***Pimephales promelas*** Vairão-de-cabeça-grande | NA, alimento floculado, AC | NA | NA48, alimento floculado | 2-3 vezes por dia | após eclosão de 90 % | 2 dias após a eclosão |
+| ***Danio rerio*** Peixe-zebra | NA, alimento floculado | alimento comercial para larvas, protozoários [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0288), proteínas [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0289) | NA48, alimento floculado | NA uma vez por dia; alimento floculado duas vezes por dia | após eclosão de 90 % | 2 dias após a eclosão |
+| ***Oryzias latipes*** Peixe-do-arroz-japonês | alimento floculado | NA, alimento floculado (ou protozoários ou rotíferos) | NA48, alimento floculado (ou rotíferos) | NA uma vez por dia; alimento floculado duas vezes por dia ou alimento floculado e rotíferos uma vez por dia | inaplicável | 6-7 dias após a eclosão |
+| **Estuarina ou marinha:** |  |  |  |  |  |  |
+| ***Cyprinodon variegatus*** Sargo-choupa | NA, alimento floculado, AC | NA | NA48 | 2-3 vezes por dia | inaplicável | 1 dia após a eclosão/ascensão |
+| **Menidia sp.** Peixe-rei | NA48, alimento floculado | NA | NA48 | 2-3 vezes por dia | inaplicável | 1 dia após a eclosão/ascensão |
+| (^*1^) Alimentação a fornecer *ad libitum*. Para evitar a acumulação de resíduos, removem-se, sempre que necessário, o excesso de alimento e as fezes. (^1^) As larvas com saco vitelino não necessitam de ser alimentadas. (^2^) Filtrados de uma cultura mista. (^3^) Grânulos de processo fermentativo. AC: Artémias congeladas; adultos de espécies do género *Artemia*. NA: Náuplios de artémias; recém-eclodidos. NA48: Náuplios de artémias; com 48 horas. |  |  |  |  |  |  |

@@ -1,31 +1,31 @@
 #### Apêndice 1
 
-**Parâmetro apical**: Indicador de efeitos ao nível de toda a população.
+**CEx**: (Concentração efetiva com x % de efeito) concentração que causa efeitos em x % dos organismos sujeitos a ensaio num determinado período de exposição, comparativamente a um grupo de controlo. Por exemplo, a CE50 é a concentração estimada que produz efeitos num parâmetro do ensaio em 50 % de uma população exposta durante um determinado período de exposição.
 
-**Blástula**: Formação celular em torno do polo animal que abrange uma parte determinada do saco vitelino.
+**Concentração mínima com efeito observável (LOEC)**: A menor concentração de ensaio de um produto químico em estudo para a qual se observa um efeito significativo (a p < 0,05), comparativamente com o controlo. No entanto, todas as concentrações de ensaio superiores à LOEC devem ter um efeito prejudicial igual ou superior aos observados com a LOEC. Quando estas duas condições não puderem ser satisfeitas, deverá ser fornecida uma explicação pormenorizada sobre a forma como se determinou a LOEC (e, consequentemente, a NOEC). O apêndice 7 fornece orientações nesta matéria.
 
-**Produto químico**: Substância ou mistura.
+**Concentração letal média (CL50)**: Concentração de um produto químico em estudo que se estima ser letal para 50 % dos organismos sujeitos ao ensaio durante o ensaio.
 
-**Epíbole**: Enorme proliferação de, predominantemente, células epidérmicas na fase de gastrulação do embrião e o seu movimento da zona dorsal para a zona ventral, através do qual, as camadas celulares endodérmicas são integradas num processo tipo de invaginação e o saco vitelino é incorporado no embrião.
+**Concentração sem efeito observável (NOEC)**: Concentração de ensaio imediatamente abaixo da LOEC que, comparativamente ao grupo de controlo, não tem qualquer efeito estatisticamente significativo (p < 0,05), durante um determinado período de exposição.
 
-**Ensaio de fluxo contínuo**: Um ensaio com fluxo contínuo de soluções de ensaio através do sistema de ensaio, durante o período de exposição.
+**dpf**: Dias pós-fecundação.
 
-**Controlo Interno da Placa**: Controlo interno com 4 poços cheios com água de diluição por placa de 24 poços, com vista a identificar potencias contaminações das placas pelo fabricante ou pelo investigador durante o processo e qualquer efeito da placa que possa influenciar o resultado do ensaio (p. ex., gradiente de temperatura).
+**Eixo HHG**: Eixo hipotálamo-hipófise-gonadal.
+
+**ELISA**: Ensaio de imunoabsorção enzimática.
+
+**Ensaio de fluxo contínuo**: Um ensaio com fluxo contínuo de soluções de ensaio através do sistema de ensaio durante o período de exposição.
 
 **IUPAC**: União Internacional de Química Pura e Aplicada.
 
-**Água de manutenção**: Água onde a criação dos peixes adultos é realizada.
+**Parâmetro apical**: Provoca efeitos ao nível da população.
 
-**Concentração Letal Média (CL 50)**: Concentração do produto químico em estudo que se estima ser letal para 50 % dos organismos de ensaio durante o ensaio.
+**Produto químico**: Substância ou mistura.
 
-**Ensaio semiestático com renovação**: Ensaio com renovação frequente das soluções de ensaio após períodos de tempo determinados (por exemplo, a cada 24 horas).
+**Produto químico em estudo**: Qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
 
-**SMILES**: *Simplified Molecular Input Line Entry Specification*
-
-**Somito**: No desenvolvimento do embrião vertebrado, os somitos são massas de mesoderme distribuídos lateralmente ao tubo neural, que acabará por desenvolver derme (dermátomo), músculo esquelético (miótomo) e vértebras (esclerótomo).
-
-**Ensaio estático**: Ensaio em que as soluções de ensaio permanecem inalteradas durante o período do ensaio.
-
-**Produto químico de ensaio**: Qualquer substância ou mistura à qual seja aplicado este método de ensaio.
+**SMILES**: Simplified Molecular Input Line Entry Specification.
 
 **UVCB**: Substâncias de composição desconhecida ou variável, produtos de reação complexos ou materiais biológicos.
+
+**VTG**: Vitelogenina. É uma fosfolipoglicoproteína precursora das proteínas do vitelo, que ocorre normalmente nas fêmeas sexualmente ativas de todas as espécies ovíparas.

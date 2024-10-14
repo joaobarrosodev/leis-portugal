@@ -115,7 +115,7 @@ Método: Winkler/eléctrodo.
 | Frasco 2: (mto - mtx) - (mbo - mbx) |  |  |  |  |
 | Frasco 1: |  |  |  |  |
 | Frasco 2: |  |  |  |  |
-| % D média [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0122) = |  |  |  |  |
+| % D média [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0106) = |  |  |  |  |
 | (^*1^) Não retomar o valor médio, se existirem diferenças consideráveis entre os duplicados. |  |  |  |  |
 
 | mto | = | valor no frasco de ensaio no tempo 0, |

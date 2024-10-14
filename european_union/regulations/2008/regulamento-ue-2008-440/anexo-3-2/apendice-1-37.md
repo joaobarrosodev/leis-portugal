@@ -1,63 +1,31 @@
 #### Apêndice 1
 
-| **Local do ensaio** |  |
-| --- | --- |
-| **Produto de preservação da madeira** |  |
-| Fornecedor do produto |  |
-| Nome ou código específico e único do produto |  |
-| Nome comercial ou comum do produto |  |
-| Coformulantes |  |
-| Retenção para madeira utilizada em contacto com água |  |
-| **Aplicação** |  |
-| Método de aplicação |  |
-| Data da aplicação |  |
-| Fórmula utilizada para calcular a retenção |  |
-| Protocolo de condicionamento |  |
-| Duração do condicionamento |  |
-| Selante das extremidades e número de aplicações |  |
-| Tratamento subsequente | se for caso disso |
-| **Provetes ensaiados** |  |
-| Espécie de madeira |  |
-| Densidade da madeira | (mínimo … valor médio … máximo) |
-| Velocidade de crescimento (anéis por 10 mm) | (mínimo … valor médio … máximo) |
-| Teor de humidade |  |
-| **Conjuntos ensaiados** [(^*1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0302) | **Retenção (por exemplo em kg/m^3^)** |
-| Com tratamento «x» | Valor médio e desvio-padrão, ou intervalo, correspondentes aos 5 provetes |
-| Com tratamento «y» | Valor médio e desvio-padrão, ou intervalo, correspondentes aos 5 provetes |
-| Com tratamento «z» | Valor médio e desvio-padrão, ou intervalo, correspondentes aos 5 provetes |
-| Sem tratamento |  |
-| **Alterações de parâmetros do método de ensaio** | Por exemplo, qualidade da água, dimensão dos provetes ensaiados etc. |
-| (^*1^) x, y, z representam os três replicados de amostras. |  |
+**Parâmetro apical**: Indicador de efeitos ao nível de toda a população.
 
-| Cronologia | Substituição da água | Massa do provete | Absorção de água | Amostras de água |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Com tratamento (média) | Sem tratamento | Com tratamento (média) | Sem tratamento |  | Água utilizada no ensaio | x | y | z |  |  |  |  |  |  |  |
-|  | Data | g | g | g | g | n.º | pH | pH | pH | pH |  |  |  |  |  |
-| início |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 6 h |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |
-| 24 h |  |  |  |  |  | 2 |  |  |  |  |  |  |  |  |  |
-| 2 dias |  |  |  |  |  | 3 |  |  |  |  |  |  |  |  |  |
-| 4 dias |  |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |
-| 8 dias |  |  |  |  |  | 5 |  |  |  |  |  |  |  |  |  |
-| 15 dias |  |  |  |  |  | 6 |  |  |  |  |  |  |  |  |  |
-| 22 dias |  |  |  |  |  | 7 |  |  |  |  |  |  |  |  |  |
-| 29 dias |  |  |  |  |  | 8 |  |  |  |  |  |  |  |  |  |
+**Blástula**: Formação celular em torno do polo animal que abrange uma parte determinada do saco vitelino.
 
-**Um quadro para cada ingrediente ativo**
+**Produto químico**: Substância ou mistura.
 
-| Cronologia | Substituição da água | Resultados analíticos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Provetes sem tratamento | Provetes com tratamento |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Concentração do ingrediente ativo na água mg/l | Quantidade emitida mg/m^2^ | Taxa de emissão mg/m^2^/dia | Concentração do ingrediente ativo na água | Quantidade emitida | Taxa de emissão |  |  |  |  |  |  |  |  |  |  |  |
-| x | y | z | Média | x | y | z | Média | x | y | z | Média |  |  |  |  |  |
-|  | Data | mg/l | mg/l | mg/l | mg/l | mg/m^2^ | mg/m^2^ | mg/m^2^ | mg/m^2^ | mg/m^2^/dia | mg/m^2^/dia | mg/m^2^/dia | mg/m^2^/dia |  |  |  |
-| 6 h |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 24 h |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 2 dias |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 4 dias |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 8 dias |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 15 dias |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 22 dias |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 29 dias |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+**Epíbole**: Enorme proliferação de, predominantemente, células epidérmicas na fase de gastrulação do embrião e o seu movimento da zona dorsal para a zona ventral, através do qual, as camadas celulares endodérmicas são integradas num processo tipo de invaginação e o saco vitelino é incorporado no embrião.
 
-*Nota:* Dado que os valores correspondentes aos provetes sem tratamento podem ter de ser utilizados para corrigir as emissões das amostras tratadas, os resultados correspondentes aos provetes sem tratamento devem ser indicados em primeiro lugar, sendo «valores corrigidos» todos os valores correspondentes às amostras com tratamento. Pode haver também uma correção decorrente da análise inicial da água.
+**Ensaio de fluxo contínuo**: Um ensaio com fluxo contínuo de soluções de ensaio através do sistema de ensaio, durante o período de exposição.
+
+**Controlo Interno da Placa**: Controlo interno com 4 poços cheios com água de diluição por placa de 24 poços, com vista a identificar potencias contaminações das placas pelo fabricante ou pelo investigador durante o processo e qualquer efeito da placa que possa influenciar o resultado do ensaio (p. ex., gradiente de temperatura).
+
+**IUPAC**: União Internacional de Química Pura e Aplicada.
+
+**Água de manutenção**: Água onde a criação dos peixes adultos é realizada.
+
+**Concentração Letal Média (CL 50)**: Concentração do produto químico em estudo que se estima ser letal para 50 % dos organismos de ensaio durante o ensaio.
+
+**Ensaio semiestático com renovação**: Ensaio com renovação frequente das soluções de ensaio após períodos de tempo determinados (por exemplo, a cada 24 horas).
+
+**SMILES**: *Simplified Molecular Input Line Entry Specification*
+
+**Somito**: No desenvolvimento do embrião vertebrado, os somitos são massas de mesoderme distribuídos lateralmente ao tubo neural, que acabará por desenvolver derme (dermátomo), músculo esquelético (miótomo) e vértebras (esclerótomo).
+
+**Ensaio estático**: Ensaio em que as soluções de ensaio permanecem inalteradas durante o período do ensaio.
+
+**Produto químico de ensaio**: Qualquer substância ou mistura à qual seja aplicado este método de ensaio.
+
+**UVCB**: Substâncias de composição desconhecida ou variável, produtos de reação complexos ou materiais biológicos.

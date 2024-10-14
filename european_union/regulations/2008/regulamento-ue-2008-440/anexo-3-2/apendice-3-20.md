@@ -1,7 +1,17 @@
 #### Apêndice 3
 
-Se o número de girinos num estádio de desenvolvimento superior a 60 for maior do que 20 % para uma ou mais concentrações nominais, é necessário efetuar uma análise de variância bifatorial hierarquizada que abranja todos os girinos para avaliar os efeitos da exposição ao produto químico no crescimento, tendo neste caso em conta o efeito dos estádios de desenvolvimento avançados no crescimento.
+COMPONENTE CONCENTRAÇÃO
 
-Trata-se de utilizar todos os dados, tendo em conta o efeito dos estádios de desenvolvimento avançados. Para isso, pode recorrer-se a uma análise de variância bifatorial hierarquizada. Define-se o critério Estádio avançado = «Sim» para os animais cujo estádio de desenvolvimento seja igual ou superior a 61. Caso contrário, define-se Estádio avançado = «Não». Em seguida, realiza-se uma análise de variância bifatorial da concentração e do estádio avançado e da interação destes, utilizando Rep(Conc) como fator aleatório e girino(Rep) como outro efeito aleatório. Esta metodologia continua a tratar o replicado como unidade de análise e gera essencialmente os mesmos resultados que uma análise das médias replicado*estádio avançado ponderada pelo número de animais considerados na média. Se os dados não satisfizerem os requisitos da análise de variância no tocante a normalidade ou a homogeneidade da variância, pode resolver-se o problema por meio de uma transformada de ordenamento normalizada.
+Partículas < 20 mg/l
 
-Além do teste F de análise de variância clássico dos efeitos da concentração, do estádio avançado e das interações destes, pode cindir-se o teste F das interações em dois testes F de análise de variância suplementares, o primeiro aplicado às respostas médias correspondentes às diversas concentrações para Estádio Avançado = «Não» e o segundo aplicado às respostas médias correspondentes às diversas concentrações para Estádio Avançado = «Sim». Realizam-se para cada nível de Estádio Avançado comparações suplementares das médias correspondentes às diversas concentrações de exposição e ao grupo de controlo. Caso se evidencie uma relação dose-resposta não-monótona em algum dos níveis da variável Estádio Avançado, pode efetuar-se uma análise de tendência utilizando os contrastes adequados ou comparações par a par simples. Procede-se a um ajustamento de Bonferroni-Holm dos valores p apenas se a parte correspondente do teste F resultante da referida cisão não tiver significância. Estas operações podem ser realizadas por SAS e, presumivelmente, por outros *softwares* estatísticos. A situação pode complicar-se se, para algumas concentrações, nenhum animal estiver num estádio avançado. Porém, esses casos podem resolver-se sem dificuldade.
+Carbono orgânico total < 2 mg/l
+
+Amoníaco não-ionizado < 1 μg/l
+
+Cloro residual < 10 μg/l
+
+Pesticidas organofosforados totais < 50 ng/l
+
+Soma dos pesticidas organoclorados e dos bifenilos policlorados, totais < 50 ng/l
+
+Cloro orgânico total < 25 ng/l

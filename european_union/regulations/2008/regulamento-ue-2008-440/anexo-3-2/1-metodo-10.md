@@ -12,7 +12,7 @@ A solubilidade em água e a pressão de vapor da substância a ensaiar deverão 
 
 *Nota:* Na referência (4) são dadas orientações para o ensaio de substâncias cujas propriedades físico-químicas dificultam o respectivo ensaio.
 
-Pode fazer-se a determinação da CE50 duma substância de referência, para garantia da fiabilidade das condições de ensaio. Recomendam-se, para este efeito, os tóxicos utilizados em ensaios interlaboratoriais (1) (5) ([^28^](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0112)). Recomenda-se repetir o ensaio das substâncias de referência mensalmente ou, no mínimo, duas vezes por ano.
+Pode fazer-se a determinação da CE50 duma substância de referência, para garantia da fiabilidade das condições de ensaio. Recomendam-se, para este efeito, os tóxicos utilizados em ensaios interlaboratoriais (1) (5) ([^24^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0096)). Recomenda-se repetir o ensaio das substâncias de referência mensalmente ou, no mínimo, duas vezes por ano.
 
 Um ensaio é considerado válido quando satisfaz os seguintes critérios:
 

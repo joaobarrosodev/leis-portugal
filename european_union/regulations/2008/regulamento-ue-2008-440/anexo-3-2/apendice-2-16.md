@@ -1,70 +1,111 @@
 #### Apêndice 2
 
-1. As larvas de *Chironomus* podem ser criadas em caixas de cristalização ou recipientes de maiores dimensões. Espalha-se no fundo do recipiente areia quartzítica fina de modo a constituir uma camada fina com 5 a 10 mm de espessura. Verificou-se que o *kieselguhr* (p. ex. Merck 8117) é também um substrato adequado; neste caso, pode utilizar-se uma camada mais fina, da ordem de poucos milímetros. Adiciona-se de seguida uma coluna de vários centímetros de uma água adequada. Se necessário, os níveis de água podem ser repostos para compensar a evaporação e evitar a dessecação. A água pode ser substituída, se necessário. Deve efetuar-se um arejamento ligeiro. Os recipientes de criação das larvas devem ser mantidos em gaiolas adequadas, de forma a evitar fugas de adultos emergentes. A gaiola deve ser suficientemente grande (no mínimo, cerca de 30 x 30 x 30 cm), para permitir a enxameação dos adultos emergidos, sem o que poderá não ocorrer copulação.
+O principal parâmetro final de um ensaio de bioacumulação é o fator de bioacumulação — BAF. O BAF pode ser calculado dividindo a concentração no organismo sujeito ao ensaio, Ca, pela concentração no solo, Cs, em estado estacionário. Se não se atingir o estado estacionário durante a fase de absorção, calcula-se o BAFK a partir das constantes de velocidade, em vez do BAFss. Deve, porém, indicar-se se o BAF é ou não baseado nas concentrações em estado estacionário.
 
-2. As gaiolas devem ser mantidas à temperatura ambiente ou a uma temperatura constante de 20 ± 2 °C, com um período de luminosidade (cerca de 1 000 lux) de 16 horas e oito horas de escuridão. Existem referências documentais de que um teor de humidade relativa do ar inferior a 60 % pode impedir a reprodução.
+O meio habitual para obter o fator de bioacumulação cinético (BAFK), a constante de velocidade de absorção do solo (ks) e a constante de velocidade de eliminação (ke) são métodos informáticos de estimativa de parâmetros não lineares — por exemplo, com base nos modelos descritos na referência (68). Dado um conjunto de dados sequenciais de concentração em função do tempo e as equações de modelo:
 
-3. Pode utilizar-se qualquer água natural ou reconstituída adequada. Utiliza-se em geral água de poços, água da rede de abastecimento desclorada e meios artificiais (por exemplo, meio Elendt M4 ou M7; ver abaixo). A água tem de ser arejada antes da utilização. Se necessário, a água das culturas pode ser renovada por vazamento ou sifonagem cuidadoso da água dos recipientes de cultura, para não destruir os tubos das larvas.
+|  | 0 < t < tc | (equação 1) |
+| --- | --- | --- |
 
-4. As larvas de *Chironomus* são alimentadas com cerca de 250 mg por recipiente e por dia de um alimento floculado para peixes (Tetra Min®, Tetra Phyll® ou outra marca semelhante). Os alimentos podem ser administrados na forma de um pó seco finamente moído ou de uma suspensão em água: adicionar 1,0 g de alimento floculado a 20 ml de água de diluição e misturar de modo a obter uma mistura homogénea. Esta preparação pode ser administrada ao caudal aproximado de 5 ml por recipiente e por dia (agitar antes da utilização). Pode administrar-se às larvas de idade superior uma maior quantidade de alimento.
+ou
 
-5. A alimentação é ajustada em função da qualidade da água. Se o meio de cultura se tornar turvo, deve reduzir-se a alimentação. A administração de alimentos deve ser objeto de um registo minucioso. A escassez de alimentos causaria migração das larvas para a coluna de água, enquanto uma alimentação demasiado rica aumentaria a atividade microbiana e reduziria a concentração de oxigénio. Ambas estas condições podem resultar numa redução das taxas de crescimento.
+|  | t > tc | (equação 2) |
+| --- | --- | --- |
 
-6. Ao preparar novos recipientes de cultura, podem também adicionar-se algumas células de algas verdes (por exemplo, *Scenedesmus subspicatus* e *Chlorella vulgaris*).
+em que
 
-7. Alguns experimentadores sugeriram que um tampão de algodão embebido numa solução saturada de sacarose pode servir de alimento para os adultos emergidos.
+| Ca | = | concentração do produto químico nos vermes [g por kg de massa húmida ou seca] |
+| --- | --- | --- |
 
-8. À temperatura de 20 ± 2 °C, os adultos começam a emergir dos recipientes de criação das larvas decorridos 13 a 15 dias. Os machos são facilmente distinguidos pelas suas antenas plumosas.
+| ks | = | constante de velocidade de absorção nos tecidos [g de solo por kg de verme por dia] |
+| --- | --- | --- |
 
-9. Quando se encontrarem presentes adultos nas gaiolas de criação, deve verificar-se três vezes por semana se ocorre a deposição de aglomerados gelatinosos de ovos nos recipientes de criação das larvas. Se tal suceder, devem ser removidos com cuidado e transferidos para uma pequena cápsula com uma amostra da água de incubação. Os aglomerados de ovos são utilizados para iniciar novas culturas noutros recipientes (p. ex., 2-4 aglomerados de ovos por recipiente) ou em ensaios de toxicidade.
+| Cs | = | concentração do produto químico no solo [g por kg de massa húmida ou seca] |
+| --- | --- | --- |
 
-10. As larvas do primeiro estádio larvar devem eclodir decorridos 2-3 dias.
+| ke | = | constante de velocidade de eliminação [dia^-1^] |
+| --- | --- | --- |
 
-11. Quando as culturas estiverem estabelecidas, deverá ser possível preparar um novo recipiente de cultura de larvas por semana, ou com uma frequência menor (consoante os requisitos dos ensaios), removendo os recipientes mais antigos após a emergência dos insetos adultos. O recurso a este sistema permite obter um aprovisionamento regular de insetos adultos com uma gestão mínima.
+| tc | = | tempo decorrido até ao final da fase de absorção, |
+| --- | --- | --- |
 
-12. O meio M4 foi descrito por Elendt (1990). O meio M7 é preparado do mesmo modo que o M4, exceto no que respeita às substâncias indicadas no quadro 1, cujas concentrações são quatro vezes inferiores às do meio M4. Encontra-se em preparação um artigo sobre o meio M7 (Elendt, comunicação pessoal). A solução de ensaio não deve ser preparada em conformidade com as indicações de Elendt e Bias (1990), dado as concentrações de NaSiO3.5H2O, NaNO3, KH2PO4 e K2HPO4 apresentadas para a preparação das soluções-mãe não serem adequadas.
+esses programas informáticos calculam os valores de BAFK, ks e ke.
 
-13. Cada solução-mãe (I) é preparada individualmente, sendo preparada uma solução-mãe combinada (II) a partir dessas soluções (I) (ver o quadro 1). O meio M7 é preparado diluindo para 1 l, com água desionizada, 50 ml da solução-mãe combinada (II) e as quantidades de cada solução-mãe de macronutrientes indicadas no quadro 2. Prepara-se uma solução-mãe de vitaminas juntando três vitaminas a água desionizada, como indicado no quadro 3; adiciona-se 0,1 ml da solução-mãe combinada de vitaminas ao meio M7 final pouco antes da utilização (a solução-mãe de vitaminas é armazenada por congelação, em pequenas alíquotas). O meio é arejado e estabilizado.
+Se a concentração de fundo nos vermes não expostos — por exemplo, no dia 0 — diferir significativamente de zero (pode, por exemplo, ser o caso relativamente aos metais), essa concentração de fundo (Ca,0) deve ser incluída nas equações, transformando-as em:
 
-BBA (1995). Long-term toxicity test with *Chironomus riparius*: Development and validation of a new test system. Editado por M. Streloke e H.Köpp. Berlim, 1995.
+|  | 0 < t < tc | (equação 3) |
+| --- | --- | --- |
 
-| Soluções-mãe (I) | Quantidade (mg) diluída para 1 litro com água desionizada | Para preparar a solução-mãe combinada (II), misturar as seguintes quantidades (ml) de soluções-mãe (I) e diluir para 1 litro com água desionizada | Concentrações finais nas soluções de ensaio (mg/l) |  |  |
-| --- | --- | --- | --- | --- | --- |
-| M4 | M7 | M4 | M7 |  |  |
-| H3BO3 [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0235) | 57 190 | 1,0 | 0,25 | 2,86 | 0,715 |
-| MnCl2 · 4 H2O [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0235) | 7 210 | 1,0 | 0,25 | 0,361 | 0,090 |
-| LiCl [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0235) | 6 120 | 1,0 | 0,25 | 0,306 | 0,077 |
-| RbCl [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0235) | 1 420 | 1,0 | 0,25 | 0,071 | 0,018 |
-| SrCl2 · 6 H2O [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0235) | 3 040 | 1,0 | 0,25 | 0,152 | 0,038 |
-| NaBr [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0235) | 320 | 1,0 | 0,25 | 0,016 | 0,004 |
-| Na2MoO4 · 2 H2O [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0235) | 1 260 | 1,0 | 0,25 | 0,063 | 0,016 |
-| CuCl2 · 2 H2O [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0235) | 335 | 1,0 | 0,25 | 0,017 | 0,004 |
-| ZnCl2 | 260 | 1,0 | 1,0 | 0,013 | 0,013 |
-| CaCl2 · 6 H2O | 200 | 1,0 | 1,0 | 0,010 | 0,010 |
-| KI | 65 | 1,0 | 1,0 | 0,0033 | 0,0033 |
-| Na2SeO3 | 43,8 | 1,0 | 1,0 | 0,0022 | 0,0022 |
-| NH4VO3 | 11,5 | 1,0 | 1,0 | 0,00058 | 0,00058 |
-| Na2EDTA · 2 H2O [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0235) [(^2^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0236) | 5 000 | 20,0 | 5,0 | 2,5 | 0,625 |
-| FeSO4 · 7 H2O [(^1^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0235) [(^2^)](http://publications.europa.eu/resource/cellar/e7c54d54-3d4c-11ee-a97e-01aa75ed71a1.0019.02/DOC_1#E0236) | 1 991 | 20,0 | 5,0 | 1,0 | 0,249 |
-| (^1^) Estas substâncias são diferentes nos meios M4 e M7, como se indica no quadro. (^2^) Estas soluções são preparadas individualmente, misturadas e colocadas de imediato numa autoclave. |  |  |  |  |  |
+e
 
-|  | Quantidade (mg) diluída para 1 litro com água desionizada | Quantidade de soluções-mãe de macronutrientes adicionada para preparar os meios M4 e M7 (ml/l) | Concentrações finais nas soluções de ensaio M4 e M7 (mg/l) |
-| --- | --- | --- | --- |
-| CaCl2 · 2 H2O | 293 800 | 1,0 | 293,8 |
-| MgSO4 · 7 H2O | 246 600 | 0,5 | 123,3 |
-| KCl | 58 000 | 0,1 | 5,8 |
-| NaHCO3 | 64 800 | 1,0 | 64,8 |
-| NaSiO3 · 9 H2O | 50 000 | 0,2 | 10,0 |
-| NaNO3 | 2 740 | 0,1 | 0,274 |
-| KH2PO4 | 1 430 | 0,1 | 0,143 |
-| K2HPO4 | 1 840 | 0,1 | 0,184 |
+|  | t > tc | (equação 4) |
+| --- | --- | --- |
 
-|  | Quantidade (mg) diluída para 1 litro com água desionizada | Quantidade de solução-mãe de vitaminas adicionada para preparar os meios M4 e M7 (ml/l) | Concentrações finais nas soluções de ensaio M4 e M7 (mg/l) |
-| --- | --- | --- | --- |
-| Cloridrato de tiamina | 750 | 0,1 | 0,075 |
-| Cianocobalamina (B12) | 10 | 0,1 | 0,0010 |
-| Biotina | 7,5 | 0,1 | 0,00075 |
+Nos casos em que, durante a fase de absorção, se observa ao longo do tempo um decréscimo significativo da concentração do produto químico no solo, podem utilizar-se os seguintes modelos — p. ex., 67 e 79:
 
-Elendt B.P. (1990). Selenium Deficiency in Crustacean. *Protoplasma* 154: 25-33.
+(equação 5)
 
-Elendt B.P., Bias W.-R. (1990). Trace Nutrient Deficiency in *Daphnia magna* Cultured in Standard Medium for Toxicity Testing. Effects on the Optimization of Culture Conditions on Life History Parameters of *D. magna*. *Water Research* 24 (9): 1157-1167.
+em que
+
+| Cs | = | concentração do produto químico no solo [g por kg de massa húmida ou seca] |
+| --- | --- | --- |
+
+| k0 | = | constante de velocidade de degradação no solo [dia^-1^] |
+| --- | --- | --- |
+
+| C0 | = | concentração inicial do produto químico no solo [g por kg de massa húmida ou seca] |
+| --- | --- | --- |
+
+|  | 0 < t < tc | (equação 6) |
+| --- | --- | --- |
+|  | t > tc | (equação 7) |
+
+em que
+
+| Ca | = | concentração do produto químico nos vermes [g por kg de massa húmida ou seca] |
+| --- | --- | --- |
+
+| ks | = | constante de velocidade de absorção nos tecidos [g de solo por kg de verme por dia] |
+| --- | --- | --- |
+
+| k0 | = | constante de velocidade de degradação no solo [dia^-1^] |
+| --- | --- | --- |
+
+| ke | = | constante de velocidade de eliminação [dia^-1^] |
+| --- | --- | --- |
+
+| tc | = | tempo decorrido até ao final da fase de absorção. |
+| --- | --- | --- |
+
+Se durante a fase de absorção for atingido o estado estacionário (ou seja, se t = ∞), a equação 1
+
+|  | 0 < t < tc | (equação 1) |
+| --- | --- | --- |
+
+pode ser reduzida a:
+
+ou
+
+(equação 8)
+
+Então ks/ke x Cs é uma aproximação à concentração do produto químico nos tecidos dos vermes em estado estacionário (Ca,ss).
+
+O fator de acumulação biota-solo (BSAF) pode ser calculado pela seguinte fórmula:
+
+(equação 9)
+
+em que foc é a fração de carbono orgânico do solo e flip é a fração de lípidos dos vermes, ambas preferencialmente determinadas em amostras colhidas no âmbito do ensaio e baseadas, ambas, na massa seca ou na massa húmida.
+
+As constantes cinéticas de eliminação podem ser modelizadas utilizando os dados da fase de eliminação e aplicando a equação de modelo *infra* e um método informático de estimativa de parâmetros não lineares. Se o gráfico dos dados em função do tempo indicar um decréscimo exponencial constante da concentração do produto químico nos animais, pode utilizar-se um modelo monocompartimental (equação 9) para descrever a eliminação ao longo do tempo.
+
+(equação 10)
+
+Os processos de eliminação revelam-se por vezes bifásicos, com rápido decréscimo de Ca durante as primeiras fases da eliminação e perda mais lenta do produto químico em estudo nas fases posteriores — p. ex., 27 e 68. As duas fases podem ser interpretadas admitindo que há dois compartimentos distintos no organismo, que eliminam a velocidades diferentes o produto químico em estudo. Nestes casos, deve consultar-se literatura específica — p. ex., 38, 39, 40 e 78.
+
+Por meio das equações de modelo *supra,* os parâmetros cinéticos (ks e ke) podem também ser calculados de uma só vez aplicando o modelo de cinética de primeira ordem simultaneamente a todos os dados da fase de absorção e da fase de eliminação. Para a descrição de um método que permita esse cálculo combinado das constantes de velocidade de absorção e de eliminação, consultar, por exemplo, as referências 41, 73 e 70.
+
+(equação 11)
+
+*Nota:* Se os parâmetros de absorção e de eliminação forem estimados simultaneamente a partir dos dados combinados de absorção e de eliminação, o "m" que aparece na equação 11 é um descritor que permite ao programa informático associar os subtermos da equação aos conjuntos de dados da fase respetiva e efetuar corretamente os cálculos (m = 1 para a fase de absorção, m = 2 para a fase de eliminação).
+
+Estas equações de modelo devem, porém, ser utilizadas com precaução, em especial se, durante o ensaio, ocorrerem alterações da biodisponibilidade ou da (bio)degradação do produto químico em estudo — p. ex., (79).

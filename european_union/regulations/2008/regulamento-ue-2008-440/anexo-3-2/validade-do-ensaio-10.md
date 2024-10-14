@@ -1,13 +1,7 @@
 #### VALIDADE DO ENSAIO
 
-7. Para que um ensaio possa considerar-se válido, têm de ser cumpridas as seguintes condições:
+8. Para que o ensaio seja válido, o tempo de duplicação do comprimento do rebento principal no grupo de controlo deve ser inferior a 14 dias. Utilizando os meios e as condições de ensaio descritos no presente método, este critério pode ser cumprido através de um regime de ensaio estático ou semiestático.
 
-— concentração de oxigénio dissolvido, ao longo de todo o ensaio, superior a 60 % do valor da saturação com ar;
+9. O coeficiente médio de variação do rendimento, com base em medições do peso fresco dos rebentos (ou seja, do início ao fim do ensaio) e em outras variáveis de medição (ver ponto 37), nas culturas de controlo, não deve exceder 35 % entre os replicados.
 
-— diferença de temperatura da água entre as diversas cubas de ensaio ou entre dias consecutivos não superior a ± 1,5 °C em qualquer momento do ensaio, mantendo-se ainda a temperatura da água na gama de temperaturas especificada para a espécie utilizada (apêndice 2);
-
-— determinação analítica das concentrações experimentais;
-
-— taxa global de sobrevivência dos ovos fertilizados e após a eclosão, do grupo de controlo e, quando aplicável, do grupo de controlo do solvente, igual ou superior aos limites definidos no apêndice 2.
-
-8. Caso se observe um pequeno desvio dos critérios de validade, analisam-se as consequências na fiabilidade dos dados do ensaio e inclui-se essa análise no relatório. Os efeitos na sobrevivência, na eclosão ou no crescimento verificados no grupo de controlo do solvente, comparativamente ao grupo de controlo negativo, devem ser discutidos numa perspetiva de fiabilidade dos dados do ensaio e incluídos no relatório.
+10. Mais de 50 % dos replicados do grupo de controlo são mantidos esterilizados durante o período de exposição de 14 dias, o que significa que, visivelmente, não estão contaminados por outros organismos, como algas, fungos e bactérias (solução límpida). *Nota*: As orientações sobre a forma de avaliar a esterilidade são apresentadas no relatório do estudo interlaboratorial (4).

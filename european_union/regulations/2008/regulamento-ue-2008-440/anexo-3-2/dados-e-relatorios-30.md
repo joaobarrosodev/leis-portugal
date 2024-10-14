@@ -1,55 +1,29 @@
 #### DADOS E RELATÓRIOS
 
-46. A fim de identificar a atividade endócrina potencial do produto químico em estudo, comparam-se as reações obtidas para os grupos expostos e para os grupos de controlo por meio de uma análise de variância (ANOVA). Caso se utilize uma cuba de controlo do solvente, é necessário efetuar, para cada parâmetro, um teste estatístico adequado de comparação entre a cuba de controlo da água de diluição e a cuba de controlo do solvente. A referência (27) [OCDE (2006c)] fornece orientações sobre o tratamento de análise estatística a dar aos dados relativos à cuba de controlo da água de diluição e à cuba de controlo do solvente. Os dados relativos às reações biológicas analisam-se e apresentam-se no relatório separadamente por sexo. Se as exigências dos métodos paramétricos não forem satisfeitas — distribuição não-normal (teste de Shapiro-Wilk, por exemplo) ou variância heterogénea (teste de Bartlett ou teste de Levene) –, deve equacionar-se a possibilidade de proceder a uma transformação dos dados, para homogeneizar as variâncias antes da análise de variância, ou de optar por uma análise de variância ponderada. Se a relação entre a dose fornecida e a reação obtida não for monótona, pode aplicar-se o teste (paramétrico) de Dunnett a múltiplas comparações par a par ou recorrer-se ao teste (não-paramétrico) de Mann-Whitney com ajustamento de Bonferroni. Se a relação entre a dose fornecida e a reação obtida for aproximadamente monótona, pode recorrer-se a outros testes, por exemplo o teste de Jonckheere-Terpstra ou o teste de Williams. O fluxograma do apêndice 8 visa facilitar a escolha do teste estatístico mais adequado. O documento da OCDE sobre as abordagens atuais na análise estatística de dados de ecotoxicidade (27) contém informações complementares.
+56. É importante recorrer ao teste estatístico válido mais poderoso para determinar o valor do parâmetro em causa. A unidade experimental é o replicado, mas é necessário ter em conta no teste estatístico a variabilidade interna dos replicados. O fluxograma de decisão do apêndice 8 visa facilitar a escolha do teste estatístico mais adequado a utilizar, com base nas características dos dados obtidos no ensaio. O nível de significância estatística é de 0,05 para todos os parâmetros contemplados.
 
-47. Dados do estudo a fornecer:
+57. Se a resposta à dosagem for uma função monótona, recorre-se ao teste de Jonckheere-Terpstra (teste de tendência) para ajuizar da existência de efeitos com significância (abordagem NOEC/LOEC) da exposição na proporção dos sexos. Se a relação não for monótona, utiliza-se um teste de comparações par a par: em caso de normalidade e de variância homogénea, utiliza-se o teste de Dunnett; em caso de variância heterogénea, utiliza-se o teste de Tamhane-Dunnett; nos outros casos, utiliza-se um teste exato de Mann-Whitney com ajustamento de Bonferroni-Holm. O apêndice 8 contém um fluxograma para a análise estatística das proporções dos sexos. Estas apresentam-se em quadros de proporção de concentração ± desvio-padrão de machos, fêmeas, peixes intersexuais e peixes de sexo indiferenciado. Deve destacar-se a significância estatística. Apresentam-se exemplos no relatório de validação da fase 2 do Ensaio de Desenvolvimento Sexual em Peixes (42). O sexo genético é referido no relatório em percentagem de inversão do sexo fenotípico em machos, fêmeas, peixes intersexuais e peixes indiferenciados.
 
-— pessoal responsável e responsabilidades de cada um no estudo;
+58. Analisam-se as concentrações de vitelogenina para ajuizar da existência de efeitos com significância (abordagem NOEC/LOEC) da exposição. É preferível o teste de Dunnett ao teste t com correção de Bonferroni. Caso se utilize uma correção de Bonferroni, é preferível a correção de Bonferroni-Holm. Tendo em vista a normalidade e uma variância homogénea, admite-se uma transformação logarítmica da concentração de vitelogenina. Se a resposta à concentração for coerente com uma função monótona, é preferível o teste de Jonckheere-Terpstra a qualquer dos já referidos. Caso se utilize um teste t ou o teste de Dunnett, é desnecessário um teste F de significância (análise de variância) para prosseguir. Ver mais pormenores no fluxograma do apêndice 8. Os resultados apresentam-se em quadros de média de concentração ± desvio-padrão de machos, fêmeas, peixes intersexuais e peixes de sexo indiferenciado, separadamente. Deve destacar-se a significância estatística associada às fêmeas fenotípicas e aos machos fenotípicos. Apresentam-se exemplos no relatório de validação da fase 2 do Ensaio de Desenvolvimento Sexual em Peixes (42).
 
-— competência técnica do laboratório, previamente demonstrada para uma gama de produtos químicos representativos.
+59. As frequências de análise da concentração real, nas cubas, do produto químico em estudo são indicadas no ponto 34. Os resultados apresentam-se em quadros de concentração média ± desvio-padrão por replicado e por concentração, destacando o número de amostras e os resultados aberrantes relativamente à concentração média de exposição ± 20 %. Apresentam-se exemplos no relatório de validação da fase 2 do Ensaio de Desenvolvimento Sexual em Peixes (42).
 
-— caracterização do produto químico;
+60. Os resultados do ensaio devem ser interpretados com prudência quando as concentrações do produto químico em estudo medidas nas soluções de ensaio são próximas do limite de deteção do método analítico.
 
-— estado físico e propriedades físico-químicas pertinentes;
+61. Elementos a constar do relatório do ensaio:
 
-— método e frequência de preparação das concentrações utilizadas no ensaio;
+— propriedades físico-químicas pertinentes, dados de identificação química, incluindo o grau de pureza e o método analítico de determinação quantitativa do produto químico em estudo.
 
-— informações sobre estabilidade e biodegradabilidade.
+— protocolo experimental utilizado (fluxo contínuo, semiestático/com renovação); planeamento do ensaio, incluindo as concentrações ensaiadas, o método de preparação das soluções de reserva (em anexo) e a frequência de renovação (indicar o agente de solubilização e a concentração deste, quando utilizado);
 
-— caracterização do solvente (natureza, concentração utilizada);
-
-— justificação da escolha do solvente (se não for água).
-
-— espécie e estirpe;
-
-— fornecedor e instalações específicas do fornecedor;
-
-— idade dos peixes no início do ensaio e estado reprodutivo/de procriação dos peixes;
-
-— elementos relativos ao processo de aclimatação dos peixes;
-
-— peso corporal dos peixes no início da exposição (determinado a partir de uma subamostra do lote de peixes).
-
-— protocolo experimental utilizado (tipo de ensaio, taxa de carga, densidade de ocupação etc.);
-
-— método de preparação das soluções de reserva e caudal;
-
-— concentrações de ensaio nominais, concentrações medidas semanalmente das soluções utilizadas no ensaio e métodos analíticos utilizados para isso, médias dos valores medidos nas cubas e desvios-padrão correspondentes e elementos comprovativos de que as medições dizem respeito às concentrações reais em solução do produto químico em estudo;
-
-— características da água de diluição (pH, dureza, alcalinidade, temperatura, concentração de oxigénio dissolvido, níveis de cloro residuais, carbono orgânico total, sólidos em suspensão e outras medições efetuadas);
+— concentrações nominais ensaiadas, médias dos valores medidos nas cubas de ensaio e desvios-padrão correspondentes, bem como o método utilizado para os obter (o método analítico utilizado deve ser descrito em anexo); elementos comprovativos de que as medições dizem respeito às concentrações reais em solução do produto químico em estudo;
 
 — qualidade da água nas cubas de ensaio: pH, dureza, temperatura e concentração de oxigénio dissolvido;
 
-— informações pormenorizadas sobre a alimentação dos peixes — por exemplo, tipo(s) de alimento, proveniência do(s) mesmo(s), quantidade e frequência do fornecimento de alimento e resultados das análises de contaminantes relevantes (por exemplo, bifenilos policlorados, hidrocarbonetos aromáticos policíclicos e pesticidas organoclorados), se disponíveis.
+— informações pormenorizadas sobre a alimentação dos peixes — por exemplo, tipo(s) de alimento, proveniência do(s) mesmo(s), quantidade e frequência do fornecimento de alimento e, se for caso disso, resultados das análises de contaminantes (por exemplo bifenilos policlorados, hidrocarbonetos aromáticos policíclicos e pesticidas organoclorados).
 
-— elementos comprovativos de que as cubas de controlo respeitaram os critérios de aceitação do ensaio;
+— elementos comprovativos de que os grupos de controlo satisfizeram os critérios de validade do ensaio: os dados relativos à eclosão são apresentados em quadros de percentagem por replicado e por concentração, destacando os resultados aberrantes relativamente aos critérios de aceitação (nos grupos de controlo); os dados relativos à sobrevivência são apresentados em percentagem por replicado e por concentração, destacando os resultados aberrantes relativamente aos critérios de validação (nos grupos de controlo);
 
-— dados relativos à mortalidade ocorrida para cada concentração ensaiada e nas cubas de controlo;
+— indicação clara dos resultados obtidos para os diversos parâmetros examinados: sobrevivência dos embriões e êxito da eclosão; anomalias externas; comprimento e peso; medições da vitelogenina (ng/g de homogeneizado, ng/ml de plasma ou ng/mg de fígado); dados relativos à histologia das gónadas, ao rácio sexual e ao sexo genético; incidência de quaisquer reações inabituais dos peixes e de quaisquer efeitos visíveis gerados pelo produto químico em estudo.
 
-— técnicas de análise estatística utilizadas, tratamento dos dados e justificação das técnicas utilizadas;
-
-— dados relativos ao exame biológico da morfologia macroscópica, incluindo os caracteres sexuais secundários, e à vitelogenina;
-
-— resultados das análises dos dados, de preferência reunidos em quadros e sob a forma de gráficos;
-
-— incidência de quaisquer reações inabituais manifestadas pelos peixes e de quaisquer efeitos visíveis do produto químico em estudo.
+62. Apresentam-se os resultados sob a forma de valor médio ± desvio-padrão ou valor médio ± erro-padrão. Os resultados estatísticos mínimos são o NOEC (concentração sem efeitos observáveis), o LOEC (menor concentração com efeitos observáveis) e os intervalos de confiança. Deve utilizar-se o fluxograma estatístico do apêndice 8.

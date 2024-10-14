@@ -1,21 +1,7 @@
 #### Apêndice 5
 
-Os copos de ensaio são munidos de armadilhas de emergência. Estas armadilhas são necessárias a partir do vigésimo dia, até ao final do ensaio. A título de exemplo, pode utilizar-se o dispositivo abaixo ilustrado:
+No âmbito do presente método de ensaio, aplicam-se as seguintes definições:
 
-| A | : | tela de nylon |
-| --- | --- | --- |
+**Produto químico**: uma substância ou mistura.
 
-| B | : | copo de plástico invertido |
-| --- | --- | --- |
-
-| C | : | copo de exposição sem bico |
-| --- | --- | --- |
-
-| D | : | aberturas recobertas, para renovação da água |
-| --- | --- | --- |
-
-| E | : | água |
-| --- | --- | --- |
-
-| F | : | sedimentos |
-| --- | --- | --- |
+**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.

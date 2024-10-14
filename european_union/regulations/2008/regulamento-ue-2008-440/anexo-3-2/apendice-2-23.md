@@ -1,26 +1,25 @@
 #### Apêndice 2
 
-| 1. Espécies recomendadas | **Vairão-de-cabeça-gorda** (*Pimephales promelas*) | **Peixe-do-arroz-japonês** (*Oryzias latipes*) | **Peixe-zebra** (*Danio rerio*) |
+| 1. Espécies recomendadas | Peixe-do-arroz-japonês (*Oryzias latipes*) | Peixe-zebra (*Danio rerio*) | Esgana-gata (*Gasterostreus aculeatus*) |
 | --- | --- | --- | --- |
-| 2. Tipo de ensaio | Fluxo contínuo | Fluxo contínuo | Fluxo contínuo |
-| 3. Temperatura da água | 25 ± 2 °C | 25 ± 2 °C | 26 ± 2 °C |
+| 2. Tipo de ensaio | Fluxo contínuo ou ensaio semiestático | Fluxo contínuo ou ensaio semiestático | Fluxo contínuo ou ensaio semiestático |
+| 3. Temperatura da água | 25 ± 2 °C | 27 ± 2 °C | 20 ± 2 °C |
 | 4. Iluminação | Lâmpadas fluorescentes (espetro largo) | Lâmpadas fluorescentes (espetro largo) | Lâmpadas fluorescentes (espetro largo) |
-| 5. Intensidade luminosa | 10-20 μE/m^2^/s, 540-1 000 lux ou 50-100 ft-c (níveis ambientes no laboratório) | 10-20 μE/m^2^/s, 540-1 000 lux ou 50-100 ft-c (níveis ambientes no laboratório) | 10-20 μE/m^2^/s, 540-1 000 lux ou 50-100 ft-c (níveis ambientes no laboratório) |
-| 6. Fotoperíodo (as transições alvorada e crepúsculo não são consideradas necessárias e são facultativas) | 16 horas de luz seguidas de 8 horas de escuridão | 12-16 horas de luz seguidas de 12-8 horas de escuridão | 12-16 horas de luz seguidas de 12-8 horas de escuridão |
-| 7. Taxa de carga | <5 g por litro | <5 g por litro | <5 g por litro |
-| 8. Volume de cada cuba | 10 l (mínimo) | 2 l (mínimo) | 5 l (mínimo) |
-| 9. Volume de solução em cada cuba | 8 l (mínimo) | 1,5 l (mínimo) | 4 l (mínimo) |
-| 10. Substituição total do volume de solução em cada cuba | Mínimo 6 diárias | Mínimo 5 diárias | Mínimo 5 diárias |
-| 11. Idade dos organismos utilizados no ensaio | Ver o ponto 20. | Ver o ponto 20. | Ver o ponto 20. |
-| 12. Peso húmido aproximado de um peixe adulto (g) | Fêmeas: 1,5 ± 20 % Machos: 2,5 ± 20 % | Fêmeas: 0,35 ± 20 % Machos: 0,35 ± 20 % | Fêmeas: 0,65 ± 20 % Machos: 0,4 ± 20 % |
-| 13. Número de peixes por cuba | 6 (2 machos e 4 fêmeas) | 10 (5 machos e 5 fêmeas) | 10 (5 machos e 5 fêmeas) |
-| 14. Número de concentrações de exposição | 3 (mais as cubas de controlo adequadas) | 3 (mais as cubas de controlo adequadas) | 3 (mais as cubas de controlo adequadas) |
-| 15. Número de cubas por concentração de exposição | Mínimo 4 | Mínimo 2 | Mínimo 2 |
-| 16. Número de peixes por concentração ensaiada | 16 fêmeas adultas e 8 machos adultos (4 fêmeas e 2 machos em cada cuba replicada) | 10 fêmeas adultas e 10 machos adultos (5 fêmeas e 5 machos em cada cuba replicada) | 10 fêmeas adultas e 10 machos adultos (5 fêmeas e 5 machos em cada cuba replicada) |
-| 17. Alimentação | Artémias adultas ou náuplios de artémias, vivos ou congelados, duas ou três vezes por dia (*ad libitum*), alimento para peixes disponível no comércio ou uma combinação dos dois | Náuplios de artémias duas ou três vezes por dia (*ad libitum*), alimento para peixes disponível no comércio ou uma combinação dos dois | Náuplios de artémias duas ou três vezes por dia (*ad libitum*), alimento para peixes disponível no comércio ou uma combinação dos dois |
-| 18. Arejamento | Nenhum, salvo se a concentração de oxigénio dissolvido descer abaixo de 60 % do valor da saturação com ar | Nenhum, salvo se a concentração de oxigénio dissolvido descer abaixo de 60 % do valor da saturação com ar | Nenhum, salvo se a concentração de oxigénio dissolvido descer abaixo de 60 % do valor da saturação com ar |
-| 19. Água de diluição | Água de superfície, de poço ou reconstituída, ou água da torneira desclorada, limpa | Água de superfície, de poço ou reconstituída, ou água da torneira desclorada, limpa | Água de superfície, de poço ou reconstituída, ou água da torneira desclorada, limpa |
-| 20. Período de pré-exposição | 7 dias (recomendado) | 7 dias (recomendado) | 7 dias (recomendado) |
-| 21. Duração da exposição ao produto químico | 21 dias | 21 dias | 21 dias |
-| 22. Parâmetros biológicos | sobrevivência comportamento caracteres sexuais secundários vitelogenina | sobrevivência comportamento caracteres sexuais secundários vitelogenina | sobrevivência comportamento vitelogenina |
-| 23. Aceitabilidade do ensaio | concentração de oxigénio dissolvido >60 % do valor de saturação; temperatura média de 25 ± 2 °C; 90 % de peixes sobreviventes nas cubas de controlo; concentrações medidas no ensaio situadas num intervalo de ±20 % relativamente à média dos valores medidos para cada nível de exposição. | concentração de oxigénio dissolvido >60 % do valor de saturação; temperatura média de 24 ± 2 °C; 90 % de peixes sobreviventes nas cubas de controlo; concentrações medidas no ensaio situadas num intervalo de ±20 % relativamente à média dos valores medidos para cada nível de exposição. | concentração de oxigénio dissolvido >60 % do valor de saturação; temperatura média de 26 ± 2 °C; 90 % de peixes sobreviventes nas cubas de controlo; concentrações medidas no ensaio situadas num intervalo de ±20 % relativamente à média dos valores medidos para cada nível de exposição. |
+| 5. Intensidade luminosa | 10-20 μE/m^2^/s, 540-1 080 lux ou 50-100 ft-c (níveis ambientes no laboratório) | 10-20 μE/m^2^/s, 540-1 080 lux ou 50-100 ft-c (níveis ambientes no laboratório) | 10-20 μE/m^2^/s, 540-1 080 lux ou 50-100 ft-c (níveis ambientes no laboratório) |
+| 6. Fotoperíodo | 12-16 horas de luz seguidas de 8-12 horas de escuridão | 12-16 horas de luz seguidas de 8-12 horas de escuridão | 16 horas de luz seguidas de 8 horas de escuridão |
+| 7. Volume mínimo das cubas | 7 litros de água por cuba | 7 litros de água por cuba | 7 litros de água por cuba |
+| 8. Substituição total do volume de solução em cada cuba | Mínimo 5 diárias | Mínimo 5 diárias | Mínimo 5 diárias |
+| 9. Idade dos organismos utilizados no ensaio, no início da exposição | Ovos recentemente fertilizados (estádio de blástula inicial) | Ovos recentemente fertilizados (estádio de blástula inicial) | Ovos recentemente fertilizados |
+| 10. Número de ovos por concentração de exposição | Mínimo 120 | Mínimo 120 | Mínimo 120 |
+| 11. Número de concentrações de exposição | Mínimo 3 (mais as cubas de controlo adequadas) | Mínimo 3 (mais as cubas de controlo adequadas) | Mínimo 3 (mais as cubas de controlo adequadas) |
+| 12. Número de replicados por concentração de exposição | Mínimo 4 (exceto atribuição por raiz quadrada ao grupo de controlo) | Mínimo 4 (exceto atribuição por raiz quadrada ao grupo de controlo) | Mínimo 4 (exceto atribuição por raiz quadrada ao grupo de controlo) |
+| 13. Alimentação | Artémias vivas, artémias adultas congeladas, alimento em flocos para peixes etc. Recomenda-se que os peixes sejam alimentados duas vezes por dia. | Alimento especial para alevins, artémias vivas, artémias adultas congeladas, alimento em flocos para peixes etc. Recomenda-se que os peixes sejam alimentados duas vezes por dia. | Artémias vivas, artémias adultas congeladas, alimento em flocos para peixes etc. Recomenda-se que os peixes sejam alimentados duas vezes por dia. |
+| 14. Arejamento | Nenhum, salvo se a concentração de oxigénio dissolvido descer abaixo de 60 % do valor de saturação | Nenhum, salvo se a concentração de oxigénio dissolvido descer abaixo de 60 % do valor de saturação | Nenhum, salvo se a concentração de oxigénio dissolvido descer abaixo de 70 % do valor de saturação |
+| 15. Água de diluição | Água de superfície, de poço ou reconstituída, limpa | Água de superfície, de poço ou reconstituída, limpa | Água de superfície, de poço ou reconstituída, limpa |
+| 16. Duração da exposição ao produto químico em estudo | 60 dias após a eclosão | 60 dias após a eclosão | 60 dias após a eclosão |
+| 17. Parâmetros biológicos | Êxito da eclosão, sobrevivência, morfologia macroscópica, vitelogenina, histologia das gónadas, sexo genético, rácio sexual | Êxito da eclosão, sobrevivência, morfologia macroscópica, vitelogenina, histologia das gónadas, rácio sexual | Êxito da eclosão, sobrevivência, morfologia macroscópica, vitelogenina, histologia das gónadas, rácio sexual |
+| 18. Critérios de aceitabilidade do ensaio aplicados aos replicados de controlo reunidos | Êxito da eclosão > 80 % | Êxito da eclosão > 80 % | Êxito da eclosão > 80 % |
+| Sobrevivência após a eclosão ≥ 70 % | Sobrevivência após a eclosão ≥ 70 % | Sobrevivência após a eclosão ≥ 70 % |  |
+| Crescimento (peso húmido de peixe enxuto) > 150 mg | Crescimento (peso húmido de peixe enxuto) > 75 mg | Crescimento (peso húmido de peixe enxuto) > 120 mg |  |
+| Comprimento (padrão) > 20 mm | Comprimento (padrão) > 14 mm | Comprimento (padrão) > 20 mm |  |
+| Rácio sexual (percentagem de machos ou de fêmeas): 30-70 % | Rácio sexual (percentagem de machos ou de fêmeas): 30-70 % | Rácio sexual (percentagem de machos ou de fêmeas): 30-70 % |  |

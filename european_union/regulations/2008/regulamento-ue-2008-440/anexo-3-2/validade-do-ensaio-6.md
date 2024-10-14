@@ -1,11 +1,17 @@
 #### VALIDADE DO ENSAIO
 
-10. Um ensaio é considerado válido se forem cumpridas as seguintes condições:
+10. Para que um ensaio possa considerar-se válido, têm de ser cumpridas as seguintes condições:
 
-— a emergência nos controlos deve ser de, pelo menos, 70 % no final do ensaio (1)(6),
+— a emergência média no grupo de controlo no final do período de exposição é, pelo menos, de 70 % para ambas as gerações (1)(7);
 
-— a emergência de indivíduos adultos das espécies *C. riparius* e *C. yoshimatsui* nos recipientes de controlo deve ocorrer 12 a 23 dias após a inserção destas espécies nos recipientes; no caso da *C. tentans*, é necessário um período de 20 a 65 dias,
+— no caso da *Chironomus riparius* e da *Chironomus yoshimatsui*, 85 % do total de emersões de insetos adultos no grupo de controlo ocorrem, em ambas as gerações, 12 a 23 dias após a introdução, nos recipientes de ensaio, das larvas do primeiro estádio larvar; no caso da *Chironomus dilutus*, é aceitável um período de 20 a 65 dias;
 
-— no final do ensaio, devem determinar-se o pH e a concentração de oxigénio dissolvido em cada recipiente. A concentração de oxigénio deve ser de, pelo menos, 60 % do valor da saturação com ar (VSA) à temperatura utilizada e o pH da água sobrenadante deve estar compreendido entre 6 e 9, em todos os recipientes de ensaio,
+— o rácio sexual médio dos indivíduos adultos totalmente emergidos e vivos (proporção de fêmeas ou de machos) no grupo de controlo é, pelo menos, de 0,4, mas não superior a 0,6, em ambas as gerações;
 
-— a temperatura da água não deve variar mais de ± 1,0 °C. Esta temperatura pode ser controlada numa sala isotérmica, caso em que a temperatura ambiente deve ser confirmada a intervalos adequados.
+— em cada gaiola de criação dos grupos de controlo da 1.ª geração, o número de aglomerados de ovos é, pelo menos, de 0,6 por fêmea nela introduzida;
+
+— em cada gaiola de criação dos grupos de controlo da 1.ª geração, a fração de aglomerados de ovos férteis é, pelo menos, de 0,6;
+
+— no termo do período de exposição de ambas as gerações, medem-se em cada recipiente de ensaio o pH e a concentração de oxigénio dissolvido; em todos os recipientes de ensaio, a concentração de oxigénio é, pelo menos, de 60 % do valor da saturação com ar (VSA ([^98^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0237))) e o pH da água sobrenadante está compreendido entre 6 e 9;
+
+— a temperatura da água não varia mais de ±1,0 °C.

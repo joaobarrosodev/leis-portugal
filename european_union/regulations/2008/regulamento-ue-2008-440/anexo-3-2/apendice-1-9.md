@@ -1,3 +1,3 @@
-#### Apêndice 1
+### Apêndice 1
 
-Produto químico em estudo: qualquer substância ou mistura à qual seja aplicado este método de ensaio.
+1. Descrevem-se a seguir e resumem-se em quadros alguns exemplos de repartição dos animais. Estes exemplos visam ilustrar que os animais estudados podem ser integrados de diversas maneiras nos vários modelos de ensaio.

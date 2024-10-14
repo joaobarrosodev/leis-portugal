@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-03-22 | REGULAMENTO (CE) N. o 761/2009 e mais 3 atos |
 | 2019-10-16 | leis-portugal (ato por identificar) |
 | 2023-03-26 | leis-portugal (ato por identificar) |
+| 2024-10-14 | REGULAMENTO (UE) 2024/2492 |
