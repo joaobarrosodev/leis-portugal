@@ -10,10 +10,12 @@ a) Assegurar que os seus fornecedores disponibilizam, no ato de entrega, as resp
 
 b) No ato de venda, fornecer a ficha de dados de segurança do produto sempre que solicitada;
 
-c) Disponibilizar às autoridades de controlo e fiscalização os registos de venda a que se refere o número seguinte, sempre que solicitados.
+c) Disponibilizar às autoridades de controlo e fiscalização os registos de venda a que se refere o n.º 5, sempre que solicitados.
 
-4 - Os estabelecimentos de venda que comercializem produtos fitofarmacêuticos autorizados para uso não profissional devem possuir um registo, atualizado até ao último dia útil de cada mês, onde conste, por cada ato de venda, a data, o nome comercial, o número de autorização de venda do produto, as quantidades e os lotes, e manter estes registos por um período mínimo de cinco anos.
+4 - (Revogado.)
 
 5 - As regras relativas aos registos e sua conservação e aos controlos oficiais, previstos, respetivamente, nos n.os 1 a 3 do artigo 5.º e no artigo 7.º do Decreto-Lei n.º 145/2015, de 31 de julho, na sua redação atual, são aplicáveis à venda de produtos fitofarmacêuticos autorizados para uso não profissional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 70/2024 - Diário da República n.º 198/2024, Série I de 2024-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2024-890674831), em vigor a partir de 2024-10-16
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 82/2023 - Diário da República n.º 185/2023, Série I de 2023-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2023-221937427), em vigor a partir de 2023-10-22
