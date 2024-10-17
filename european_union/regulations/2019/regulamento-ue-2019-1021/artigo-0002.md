@@ -20,7 +20,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 9) «Eliminação», eliminação na aceção do artigo 3.º, ponto 19, da Diretiva 2008/98/CE;
 
-10) «Recuperação», recuperação na aceção do artigo 3.º, ponto 15, da Diretiva 2008/98/CE;
+10) «Valorização», valorização na aceção do artigo 3.º, ponto 15, da Diretiva 2008/98/CE;
 
 11) «Substância intermédia em sistema fechado num local determinado», uma substância que é fabricada e consumida ou utilizada num processo químico, tendo em vista a sua transformação noutra substância («síntese»), e cujos fabrico e síntese de outra(s) substância(s) dessa substância intermédia se realizam nas mesmas instalações por uma ou mais entidades jurídicas, em condições estritamente controladas que garantem que está rigorosamente confinada, por meios técnicos, durante a totalidade do seu ciclo de vida;
 
