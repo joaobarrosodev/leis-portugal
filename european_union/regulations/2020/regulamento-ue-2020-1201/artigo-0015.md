@@ -1,14 +1,18 @@
 ###### Artigo 15.º — Vigilância anual das zonas infetadas enumeradas no anexo III
 
-1. O Estado-Membro em causa deve, pelo menos nas partes da zona infetada referida no n.º 2, proceder de imediato à amostragem e análise dos seguintes vegetais num raio de 50 m em redor dos vegetais que foram detetados como infetados pela praga especificada:
+1.
+
+O Estado-Membro em causa deve, pelo menos nas partes da zona infetada referida no n.º 2, proceder de imediato à amostragem e análise dos seguintes vegetais num raio de 50 m em redor dos vegetais que foram detetados como infetados pela praga especificada:
 
 a) Todos os vegetais especificados que pertençam às espécies dos vegetais especificados que foram detetados como infetados na mesma área demarcada; e
 
 b) Todos os outros vegetais com sintomas de possível infeção por essa praga ou de que se suspeite estarem infetados por essa praga.
 
-2. O Estado-Membro em causa deve monitorizar, nas épocas mais adequadas, a presença da praga especificada através de prospeções anuais, tendo em conta as informações referidas na ficha de prospeção de pragas relativa à *Xylella fastidiosa* da Autoridade. Essa monitorização deve ser realizada, pelo menos, nas seguintes partes da zona infetada enumerada no anexo III:
+2.
 
-a) Numa área de, pelo menos, 5 km a partir da fronteira entre a zona infetada e a zona-tampão;
+O Estado-Membro em causa deve monitorizar, nas épocas mais adequadas, a presença da praga especificada através de prospeções anuais, tendo em conta as informações referidas na ficha de prospeção de pragas relativa à *Xylella fastidiosa* da Autoridade. Essa monitorização deve ser realizada, pelo menos, nas seguintes partes da zona infetada enumerada no anexo III:
+
+a) Numa área de pelo menos 2 km a partir da fronteira entre a zona infetada e a zona-tampão;
 
 b) Na proximidade dos locais com vegetais com especial valor cultural e social situados fora da área referida na alínea a) e designados em conformidade pelo Estado-Membro.
 

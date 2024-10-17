@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros devem efetuar controlos oficiais sistemáticos dos vegetais especificados que circulem para fora de uma área demarcada, ou que circulem de uma zona infetada para uma zona-tampão.
 
-2. Esses controlos devem ser efetuados pelo menos nos locais, incluindo estradas, aeroportos e portos, em que os vegetais hospedeiros são transferidos de zonas infetadas para zonas-tampão ou para outras partes do território da União.
+2. Esses controlos devem ser efetuados pelo menos nos locais, incluindo estradas, aeroportos e portos, em que os vegetais especificados são transferidos de zonas infetadas para zonas-tampão ou para outras partes do território da União.
 
 3. Esses controlos devem incluir um controlo documental e um controlo de identidade dos vegetais especificados.
 

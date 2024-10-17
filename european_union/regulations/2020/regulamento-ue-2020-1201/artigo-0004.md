@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Estabelecimento de áreas demarcadas
 
-1. Se a presença da praga especificada for oficialmente confirmada, o Estado-Membro em causa deve estabelecer sem demora uma área demarcada.
+1. [**►M5**](http://publications.europa.eu/resource/celex/32024R2507) Se a presença da praga especificada for oficialmente confirmada em vegetais, o Estado-Membro em causa deve estabelecer sem demora uma área demarcada.**◄**
 
 Se se confirmar apenas a presença de uma ou mais subespécies particulares da praga especificada, o Estado-Membro em causa pode delimitar uma área apenas no que diz respeito a essas subespécies.
 

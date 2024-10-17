@@ -2,11 +2,11 @@
 
 Os vegetais hospedeiros originários de um país terceiro onde seja conhecida a presença da praga especificada só podem ser introduzidos na União se estiverem preenchidas todas as seguintes condições:
 
-a) Os vegetais hospedeiros são originários de uma área declarada indemne da praga especificada pela organização nacional de proteção fitossanitária em causa, em conformidade com as normas internacionais pertinentes para as medidas fitossanitárias, e com base em prospeções oficiais através de amostragem e análises, utilizando uma análise enumerada no anexo IV. Tendo em conta as orientações da Autoridade para prospeções de *Xylella fastidiosa* estatisticamente fundamentadas e baseadas no risco, a conceção da prospeção e o plano de amostragem utilizados permitem identificar, com um grau de confiança de, pelo menos, 80%, um nível de presença de vegetais infetados de 1%;
+a) Os vegetais hospedeiros são originários de uma área declarada indemne da praga especificada pela organização nacional de proteção fitossanitária em causa, em conformidade com a NIMF n.º 4 e com base em prospeções oficiais através de amostragem e de análises utilizando uma análise enumerada no anexo IV, e, tendo em conta as orientações da Autoridade «Guidelines for statistically sound and risk-based surveys of *Xylella fastidiosa*», a conceção da prospeção e o plano de amostragem utilizados são capazes de identificar, com um grau de confiança suficiente, um baixo nível de presença da praga especificada;
 
 b) A organização nacional de proteção fitossanitária do país terceiro em causa comunicou por escrito à Comissão o nome dessa área;
 
-c) Os vegetais hospedeiros são acompanhados de um certificado fitossanitário, especificando, na rubrica «Local de origem», que os vegetais hospedeiros em causa passaram todo o seu ciclo de vida na área referida na alínea a), com uma referência específica ao nome dessa área;
+c) Os vegetais hospedeiros são acompanhados de um certificado fitossanitário, especificando que passaram todo o seu ciclo de vida na área referida na alínea a), com uma referência específica ao nome dessa área;
 
 d) Os vegetais hospedeiros foram cultivados num local que é submetido a inspeções anuais pela autoridade competente e, em função do nível de risco, a amostragem e análises enumeradas no anexo IV, efetuadas nesses vegetais em épocas adequadas para a deteção da presença da praga especificada;
 

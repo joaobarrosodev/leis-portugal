@@ -2,7 +2,7 @@
 
 A circulação dentro das zonas infetadas, dentro das zonas-tampão e a partir das zonas-tampão para as respetivas zonas infetadas, de vegetais especificados que tenham sido cultivados durante, pelo menos, uma parte do seu ciclo de vida numa área demarcada só pode ser autorizada se estiverem preenchidas todas as seguintes condições:
 
-a) Os vegetais especificados foram cultivados num local que pertence a um operador registado nos termos do artigo 65.º do Regulamento (UE) 2016/2031;
+a) Os vegetais especificados foram cultivados num local que pertence a um operador registado em conformidade com o artigo 65.º do Regulamento (UE) 2016/2031, e, no caso de uma zona infetada, o local cumpre os requisitos do artigo 18.º;
 
 b) Esse local é submetido a amostragem e análises anuais pela autoridade competente para detetar a presença da praga especificada, tendo em conta as informações referidas na ficha de prospeção de pragas relativa à *Xylella fastidiosa* da Autoridade;
 

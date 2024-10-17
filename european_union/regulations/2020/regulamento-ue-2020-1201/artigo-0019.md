@@ -2,7 +2,7 @@
 
 A circulação para fora de uma área demarcada, e a partir das respetivas zonas infetadas para as zonas-tampão, de vegetais especificados que tenham sido cultivados numa unidade de produção situada nessa área demarcada só pode ser autorizada se estiverem preenchidas todas as seguintes condições:
 
-a) Os vegetais especificados foram cultivados durante todo o seu ciclo de produção num local que foi autorizado em conformidade com o artigo 24.º ou estiveram presentes nesse local pelo menos durante os últimos três anos;
+a) Os vegetais especificados foram cultivados durante todo o seu ciclo de produção num local que foi autorizado em conformidade com o artigo 24.º ou estiveram presentes nesse local durante pelo menos um ano;
 
 b) Durante o período de crescimento dos vegetais especificados, não foi detetada no local a presença da praga especificada nem a dos seus vetores;
 
