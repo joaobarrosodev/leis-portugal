@@ -1,6 +1,4 @@
-###### Artigo 2.º
-
-Definições
+###### Artigo 2.º — Definições
 
 Para efeitos da presente diretiva, entende-se por:
 
@@ -90,6 +88,6 @@ c) Os serviços que consistem total ou principalmente no envio de sinais, tais c
 
 40) «Informação sobre a localização da pessoa que efetua a chamada», os dados tratados numa rede pública móvel provenientes da infraestrutura da rede ou do dispositivo móvel, que indicam a posição geográfica do equipamento terminal móvel de um utilizador final e, numa rede pública fixa, os dados sobre o endereço físico do ponto terminal da rede;
 
-41) «Equipamento terminal», o equipamento terminal na aceção do artigo 1.º, ponto 1, da Diretiva 2008/63/CE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/5b2b46f5-649c-11ea-b735-01aa75ed71a1.0020.03/DOC_1#E0001));
+41) «Equipamento terminal», o equipamento terminal na aceção do artigo 1.º, ponto 1, da Diretiva 2008/63/CE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/f01589bd-856c-11ef-a67d-01aa75ed71a1.0021.02/DOC_1#E0001));
 
 42) «Incidente de segurança», um evento com um efeito adverso real na segurança das redes ou serviços de comunicações eletrónicas;
