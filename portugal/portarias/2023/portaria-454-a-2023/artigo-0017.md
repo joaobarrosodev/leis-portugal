@@ -16,4 +16,8 @@ b) USF modelo A e UCSP que à data de entrada em vigor do Regime tenham apresent
 
 6 - A lista das unidades funcionais a que se refere o n.º 2 é elaborada e remetida pela ACSS, I. P., mensalmente, ao membro do Governo responsável pela área da saúde.
 
+7 - A lista das unidades funcionais a que se refere o número anterior é divulgada no sítio eletrónico da Administração Central do Sistema de Saúde, I. P., e é objeto de atualização mensal, após homologação pelo membro do Governo responsável pela área da saúde.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 270/2024/1 - Diário da República n.º 202/2024, Série I de 2024-10-17](https://diariodarepublica.pt/dr/detalhe/portaria/270-2024-891337591), em vigor a partir de 2024-10-18
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 127-A/2024/1 - Diário da República n.º 64/2024, Suplemento, Série I de 2024-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/127-a-2024-858522279), em vigor a partir de 2024-04-02, produz efeitos a partir de 2024-01-01

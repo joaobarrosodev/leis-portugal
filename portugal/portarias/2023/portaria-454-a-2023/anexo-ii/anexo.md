@@ -1,6 +1,6 @@
 ## Anexo II — (a que se refere n.º 5 do artigo 17.º)
 
-|  | Nome da USF modelo B |
+|  | **Nome da USF modelo B** |
 | --- | --- |
 | 1 | Águas Livres |
 | 2 | Aire e Candeeiros |
@@ -64,5 +64,12 @@
 | 60 | Vale do Arunca |
 | 61 | Vale do Tâmega |
 | 62 | Vouzela |
+| 63 | Arcos d´Ouro |
+| 64 | Campos do Mondego |
+| 65 | Claridade |
+| 66 | Mosteiro |
+| 67 | Louzada Nascente |
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 270/2024/1 - Diário da República n.º 202/2024, Série I de 2024-10-17](https://diariodarepublica.pt/dr/detalhe/portaria/270-2024-891337591), em vigor a partir de 2024-10-18, produz efeitos a partir de 2024-01-01
 
 > Aditado pelo/a Anexo II do/a [Portaria n.º 127-A/2024/1 - Diário da República n.º 64/2024, Suplemento, Série I de 2024-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/127-a-2024-858522279), em vigor a partir de 2024-04-02, produz efeitos a partir de 2024-01-01
