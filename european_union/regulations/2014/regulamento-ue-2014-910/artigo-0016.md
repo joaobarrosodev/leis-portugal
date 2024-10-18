@@ -1,6 +1,6 @@
 ###### Artigo 16.º — Sanções
 
-1. Sem prejuízo do disposto no artigo 31.º da Diretiva (UE) 2022/2555 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/27075751-387b-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0008)), os Estados-Membros estabelecem o regime de sanções aplicável às infrações ao presente regulamento. Essas sanções devem ser efetivas, proporcionadas e dissuasivas.
+1. Sem prejuízo do disposto no artigo 31.º da Diretiva (UE) 2022/2555 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/6a1e14d9-907e-11ef-a130-01aa75ed71a1.0020.02/DOC_2#E0008)), os Estados-Membros estabelecem o regime de sanções aplicável às infrações ao presente regulamento. Essas sanções devem ser efetivas, proporcionadas e dissuasivas.
 
 2.
 

@@ -6,4 +6,4 @@
 
 3. O presente regulamento não prejudica o direito da União ou nacional em matéria de celebração e validade de contratos, outras obrigações legais ou de natureza processual relacionadas com a forma ou requisitos setoriais específicos relativos à forma.
 
-4. O presente regulamento não prejudica o Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/27075751-387b-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0001)).
+4. O presente regulamento não prejudica o Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/6a1e14d9-907e-11ef-a130-01aa75ed71a1.0020.02/DOC_2#E0001)).

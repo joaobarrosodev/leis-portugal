@@ -144,7 +144,7 @@ A Comissão disponibiliza ao público as informações notificadas nos termos do
 
 20. O artigo 24.º, n.º 2, alíneas b), e, d) a h), aplica-se *mutatis mutandis* aos fornecedores de carteiras europeias de identidade digital.
 
-21. As carteiras europeias de identidade digital são disponibilizadas para utilização por pessoas com deficiência, em condições iguais às dos restantes utentes, em conformidade com a Diretiva (UE) 2019/882 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/27075751-387b-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0003)).
+21. As carteiras europeias de identidade digital são disponibilizadas para utilização por pessoas com deficiência, em condições iguais às dos restantes utentes, em conformidade com a Diretiva (UE) 2019/882 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/6a1e14d9-907e-11ef-a130-01aa75ed71a1.0020.02/DOC_2#E0003)).
 
 22. Para efeitos do fornecimento de carteiras europeias de identidade digital, as carteiras europeias de identidade digital e os sistemas de identificação eletrónica ao abrigo dos quais são fornecidas não estão sujeitos aos requisitos estabelecidos nos artigos 7.º, 9.º, 10.º, 12.º e 12.º-A.
 

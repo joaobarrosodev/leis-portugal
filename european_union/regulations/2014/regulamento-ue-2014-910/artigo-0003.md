@@ -18,7 +18,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 7) «Organismo público»: uma entidade estatal nacional, regional ou local, um organismo de direito público ou uma associação formada por uma ou mais dessas entidades ou por um ou mais organismos de direito público, ou uma entidade privada mandatada por, pelo menos, uma dessas autoridades, organismos ou associações como sendo de interesse público, ao abrigo de tal mandato;
 
-8) «Organismo de direito público»: o organismo definido no artigo 2.º, n.º 1, ponto 4), da Diretiva 2014/24/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/27075751-387b-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0002));
+8) «Organismo de direito público»: o organismo definido no artigo 2.º, n.º 1, ponto 4), da Diretiva 2014/24/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/6a1e14d9-907e-11ef-a130-01aa75ed71a1.0020.02/DOC_2#E0002));
 
 9) «Signatário»: a pessoa singular que cria uma assinatura eletrónica;
 
@@ -50,7 +50,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 23) «Dispositivo qualificado de criação de assinaturas eletrónicas»: o dispositivo para a criação de assinaturas eletrónicas que cumpra os requisitos estabelecidos no anexo II;
 
-23-A) «Dispositivo qualificado de criação de selos eletrónicos à distância»: um dispositivo qualificado de criação de assinaturas eletrónicas gerido por um prestador qualificado de serviços de confiança nos termos do artigo 29.º-A em nome de um signatário;
+23-A) «Dispositivo qualificado de criação de assinaturas eletrónicas à distância»: um dispositivo qualificado de criação de assinaturas eletrónicas gerido por um prestador qualificado de serviços de confiança nos termos do artigo 29.º-A em nome de um signatário;
 
 23-B) «Dispositivo qualificado de criação de selos eletrónicos à distância»: um dispositivo qualificado de criação de selos eletrónicos gerido por um prestador qualificado de serviços de confiança nos termos do artigo 39.º-A em nome de um criador de selos;
 

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2014-08-28 | Regulamento (UE) n. ° 910/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014 |
 | 2024-05-20 | REGULAMENTO (UE) 2024/1183 |
+| 2024-10-18 | DIRETIVA (UE) 2022/2555 |
