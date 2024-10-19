@@ -510,31 +510,11 @@ b) Prova prática, com exposição prática a cenários para execução de taref
 
 4.2 - Avaliação final.
 
-4.2.1 - Prova de discussão curricular: consiste na apreciação e discussão do curriculum apresentado. A duração máxima é de 120 minutos, metade do tempo atribuído ao júri e metade ao candidato. A classificação de cada elemento do júri é fundamentada pela utilização de um suporte onde constam os elementos a valorizar e que são, entre outros, os seguintes:
+4.3 - As provas teórica e prática são elaboradas por um júri, constituído por 13 (treze) elementos, 11 (onze) efetivos e 2 (dois) suplentes, nomeados pela ACSS, I. P., sob proposta do colégio da especialidade de ginecologia/obstetrícia, por um período de três anos, renovável.
 
-a) Evolução da formação, com incidência sobre os registos de avaliação contínua (Portaria n.º 79/2018 de 16 de março, artigo 60.º, n.º 3, resultados da avaliação contínua) - 0 a 8 valores;
+4.4 - As regras relativas à organização das provas teórica e prática e à constituição e funcionamento do júri das provas constam de regulamentos, os quais são aprovados pela ACSS, I. P., ouvida a Ordem dos Médicos e o Conselho Nacional do Internato Médico, e publicados na página eletrónica da ACSS, I. P.
 
-b) Contributo para o funcionamento do serviço - 0 a 3 valores;
-
-c) Cursos, de acordo com recomendações do colégio - 0 a 4 valores;
-
-d) Publicação e apresentação pública de trabalhos - 0 a 4 valores;
-
-e) Contributo na formação de outros profissionais - 0 a 0,5 valores;
-
-f) Outros elementos de valorização profissional, tais como obtenção de bolsas e prémios, participação em projetos relevantes de investigação clínica e participação em programa doutoral e pós-graduações - 0 a 0,5 valores.
-
-4.2.2 - Prova prática: inclui, sempre que possível, recurso a modelos de simulação e realiza-se de acordo com o seguinte:
-
-a) Rotação por quatro cenários distintos, com 2 a 5 minutos entre cenários;
-
-b) Cada cenário inclui execução de tarefas e discussão e terá a duração máxima de 20 minutos;
-
-c) Cada cenário tem dois elementos de júri, responsáveis pelo cenário e pela aplicação de grelha predefinida a cada candidato;
-
-d) A duração total da prova deve ter uma duração máxima de 100 minutos.
-
-4.2.3 - Prova teórica nacional: prova constituída por perguntas de escolha múltipla, de caráter nacional e a realizar em simultâneo por todos os candidatos, conforme o estabelecido no programa de formação. A prova deverá ter a duração máxima de 150 minutos.
+4.5 - A ACSS, I. P., presta apoio logístico à realização da prova teórica.
 
 5 - Aplicabilidade.
 
@@ -549,3 +529,5 @@ d) A duração total da prova deve ter uma duração máxima de 100 minutos.
 5.5 - A avaliação final de internato será feita nos moldes previstos neste diploma para os internos que a realizarem após três anos da sua entrada em vigor.
 
 114707198
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 271/2024/1 - Diário da República n.º 203/2024, Série I de 2024-10-18](https://diariodarepublica.pt/dr/detalhe/portaria/271-2024-891541245), em vigor a partir de 2024-10-19
