@@ -636,6 +636,14 @@
 
 [Artigo 284.º — Entrada em vigor](artigo-0284.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Mapa de alterações e transferências orçamentais](anexo-i/anexo.md)
 
 [Anexo II — Transferências para áreas metropolitanas e associações de municípios](anexo-ii/anexo.md)
+
+[MAPA — Fundo de Financiamento da Descentralização](mapa/anexo.md)
+
+[MAPA — Transferências para as freguesias no âmbito do Decreto-Lei n.º 57/2019, de 30 de abril](mapa-2/anexo.md)
+
+[Anexo — MAPAS](anexo/anexo.md)
