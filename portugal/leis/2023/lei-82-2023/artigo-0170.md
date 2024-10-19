@@ -21,3 +21,5 @@ f) Tunes-Loulé-Faro.
 4 - O contrato de serviço público entre o Estado Português e a CP - Comboios de Portugal, E. P. E. (CP, E. P. E.), é revisto e atualizado de modo a compensar a CP, E. P. E., pela perda de receita e do aumento do custo operacional em virtude do alargamento do passe ferroviário nacional.
 
 5 - Em 2024, o Governo, juntamente com a Autoridade da Mobilidade e dos Transportes, o Instituto da Mobilidade e dos Transportes, as diversas autoridades de transportes, as áreas metropolitanas e as comunidades intermunicipais, estuda os moldes para a criação do passe de mobilidade nacional que dê acesso ao transporte urbano, suburbano, regional, de médio curso e flexível nos modos rodoviário, ferroviário, fluvial e de mobilidade suave através do alargamento dos programas Incentiva +TP e da plataforma «1Bilhete.pt».
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 73/2024 - Diário da República n.º 203/2024, Série I de 2024-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2024-891541243), em vigor a partir de 2024-10-19, produz efeitos a partir de 2024-10-21

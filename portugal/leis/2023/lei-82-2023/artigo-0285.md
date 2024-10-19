@@ -4,7 +4,7 @@
 
 2 - O disposto no artigo 4.º da Lei n.º 10-A/2022, de 28 de abril, que aprova medidas excecionais e temporárias de resposta ao aumento dos preços dos combustíveis, vigora até 31 de dezembro de 2024.
 
-3 - O disposto no artigo 4.º da Lei n.º 19/2022, de 21 de outubro, produz efeitos até 31 de dezembro de 2024.
+3 - (Revogado.)
 
 4 - O disposto no artigo 242.º da Lei n.º 24-D/2022, de 30 de dezembro, é prorrogado até 31 de dezembro de 2024.
 
@@ -17,3 +17,5 @@ a) 50 %, durante o ano de 2024;
 b) 75 %, durante o ano de 2025;
 
 c) 100 %, a partir do ano de 2026.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 38/2024 - Diário da República n.º 152/2024, Série I de 2024-08-07](https://diariodarepublica.pt/dr/detalhe/lei/38-2024-875716582), em vigor a partir de 2025-01-01

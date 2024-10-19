@@ -708,6 +708,38 @@
 
 [Artigo 320.º — Entrada em vigor](artigo-0320.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Mapa de alterações e transferências orçamentais](anexo-i/anexo.md)
 
 ## Anexo II
+
+[Mapa (Fundo de Financiamento da Descentralização)](mapa-fundo-de-financiamento-da-descentralizacao/anexo.md)
+
+[Mapa (Transferências para as freguesias no âmbito do Decreto-Lei n.º 57/2019, de 30 de abril)](mapa-transferencias-para-as-freguesias-no-ambito-do-decreto/anexo.md)
+
+[Mapa 1 — Mapa das despesas por missão de base orgânica, desagregadas por programas dos subsetores da Administração Central e da Segurança Social](mapa-1/anexo.md)
+
+[Mapa 2 — Mapa relativo à classificação funcional das despesas do subsetor da Administração Central](mapa-2/anexo.md)
+
+[Mapa 3 — Mapa relativo à classificação económica das despesas do subsetor da Administração Central](mapa-3/anexo.md)
+
+[Mapa 4 — Mapa relativo à classificação orgânica das despesas do subsetor da Administração Central](mapa-4/anexo.md)
+
+[Mapa 5 — Mapa relativo à classificação económica das receitas públicas do subsetor da Administração Central](mapa-5/anexo.md)
+
+[Mapa 6 — Mapa relativo às despesas com vinculações externas e despesas obrigatórias](mapa-6/anexo.md)
+
+[Mapa 7 — Mapa relativo à classificação funcional das despesas de cada sistema e subsistema e do total do subsetor da Segurança Social](mapa-7/anexo.md)
+
+[Mapa 8 — Mapa relativo à classificação económica das despesas de cada sistema e subsistema e do total do subsetor da Segurança Social](mapa-8/anexo.md)
+
+[Mapa 10 — Receitas tributárias cessantes dos subsectores da Administração Central e da Segurança Social](mapa-10/anexo.md)
+
+[Mapa 11 — Transferências para as regiões autónomas](mapa-11/anexo.md)
+
+[Mapa 12 — Transferências para os Municípios](mapa-12/anexo.md)
+
+[Mapa 13 — Transferências para as Freguesias](mapa-13/anexo.md)
+
+[Mapa 14 — Mapa relativo às responsabilidades contratuais plurianuais das entidades dos subsetores da Administração Central](mapa-14/anexo.md)
