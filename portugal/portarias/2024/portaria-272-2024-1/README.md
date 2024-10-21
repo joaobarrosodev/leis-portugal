@@ -1,0 +1,16 @@
+# Portaria n.º 272/2024/1
+
+Estabelece o regime específico do apoio a conceder, ao abrigo do artigo 70.º do Regulamento (UE) 2021/2115, do Parlamento
+
+- Identificador: `pt:dre:891867282:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2024-915790867)
+- Registo no leis-portugal: `data/portugal/portarias/2024/portaria-272-2024-1.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2024-10-21 | Portaria n.º 272/2024/1 |
