@@ -10,7 +10,7 @@ c) 25 transferências realizadas no período de um mês.
 
 2 - Caso as operações excedam os limites fixados no número anterior, os prestadores de serviços de pagamento não podem cobrar ao consumidor um valor de comissão superior a:
 
-a) 0,2 % sobre o valor da operação, para as operações com cartão de débito; e
+a) 0,2 % sobre o valor da operação, para operações com cartão de débito ou transferências imediatas; e
 
 b) 0,3 % sobre o valor da operação, para as operações com cartões de crédito.
 
@@ -25,5 +25,7 @@ b) A receção imediata de fundos transferidos, por um ordenante aderente à mes
 c) A realização de pagamentos em sítio da Internet ou em loja de comerciantes aderentes à mesma solução;
 
 d) A emissão de cartões virtuais para compras seguras em sítios da Internet e a emissão de códigos para levantamento de numerário, pelo próprio ou por pessoa autorizada, em caixas automáticas da rede Multibanco.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2024 - Diário da República n.º 201/2024, Série I de 2024-10-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2024-891107796), em vigor a partir de 2024-10-21
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 53/2020 - Diário da República n.º 166/2020, Série I de 2020-08-26](https://diariodarepublica.pt/dr/detalhe/lei/53-2020-141214377), em vigor a partir de 2021-01-01

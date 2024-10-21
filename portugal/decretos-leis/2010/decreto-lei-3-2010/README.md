@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2010-01-05 | Decreto-Lei n.º 3/2010 |
 | 2021-01-01 | Lei n.º 53/2020 |
+| 2024-10-21 | Decreto-Lei n.º 72/2024 |
