@@ -1,6 +1,6 @@
 ### zonas ou compartimentos de Estados-Membros com o estatuto de indemnidade de NHI em que a bacia hidrográfica que abastece essas zonas ou compartimentos do Estado-Membro é partilhada com outro Estado-Membro ou com um país terceiro
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/a27dd9f1-5f25-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#E0010) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/666fb7b3-9b6e-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0010) | Território |
 | --- | --- |
 | [▼M3](http://publications.europa.eu/resource/celex/32022R0214) ————— |  |
 | [▼M10](http://publications.europa.eu/resource/celex/32024R1332) |  |
