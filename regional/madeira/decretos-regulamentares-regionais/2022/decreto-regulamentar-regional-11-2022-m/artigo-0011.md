@@ -2,4 +2,6 @@
 
 São republicados, nos anexos iii, iv e v ao presente decreto regulamentar regional, do qual fazem parte integrante, o Decreto Regulamentar Regional n.º 10/2020/M, de 21 de janeiro, o Decreto Regulamentar Regional n.º 23/2020/M, de 18 de março, e o Decreto Regulamentar Regional n.º 8/2021/M, de 4 de agosto, com a redação atual.
 
+> Reposto em Vigor pelo/a Artigo 26.º do/a [Decreto Regulamentar Regional n.º 26/2024/M - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/26-2024-891867288), em vigor a partir de 2024-10-22
+
 > Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23

@@ -140,6 +140,8 @@
 
 ### Capítulo I — Natureza, missão, atribuições e órgãos
 
+> Reposto em Vigor pelo/a Artigo 26.º do/a [Decreto Regulamentar Regional n.º 26/2024/M - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/26-2024-891867288), em vigor a partir de 2024-10-22
+
 > Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
 
 [Artigo 1.º — Objeto](anexo-iv/artigo-0001.md)
@@ -154,6 +156,8 @@
 
 ### Capítulo II — Estrutura orgânica
 
+> Reposto em Vigor pelo/a Artigo 26.º do/a [Decreto Regulamentar Regional n.º 26/2024/M - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/26-2024-891867288), em vigor a partir de 2024-10-22
+
 > Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
 
 [Artigo 6.º — Organização interna](anexo-iv/artigo-0006.md)
@@ -161,6 +165,8 @@
 [Artigo 7.º — Dotação de cargos de direção](anexo-iv/artigo-0007.md)
 
 ### Capítulo III — Disposições finais e transitórias
+
+> Reposto em Vigor pelo/a Artigo 26.º do/a [Decreto Regulamentar Regional n.º 26/2024/M - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/26-2024-891867288), em vigor a partir de 2024-10-22
 
 > Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
 
@@ -176,6 +182,8 @@
 
 ### Capítulo I — Natureza, missão, atribuições e órgãos
 
+> Reposto em Vigor pelo/a Artigo 26.º do/a [Decreto Regulamentar Regional n.º 26/2024/M - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/26-2024-891867288), em vigor a partir de 2024-10-22
+
 > Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
 
 [Artigo 1.º — Natureza](anexo-v/artigo-0001.md)
@@ -187,6 +195,8 @@
 [Artigo 4.º — Diretor regional](anexo-v/artigo-0004.md)
 
 ### Capítulo II — Estrutura e funcionamento geral
+
+> Reposto em Vigor pelo/a Artigo 26.º do/a [Decreto Regulamentar Regional n.º 26/2024/M - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/26-2024-891867288), em vigor a partir de 2024-10-22
 
 > Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
 
@@ -201,6 +211,8 @@
 [Artigo 8.º — Despesas](anexo-v/artigo-0008.md)
 
 ### Capítulo III — Disposições finais
+
+> Reposto em Vigor pelo/a Artigo 26.º do/a [Decreto Regulamentar Regional n.º 26/2024/M - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/26-2024-891867288), em vigor a partir de 2024-10-22
 
 > Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
 

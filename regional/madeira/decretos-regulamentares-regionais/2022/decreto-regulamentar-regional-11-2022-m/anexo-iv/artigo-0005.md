@@ -24,4 +24,6 @@ h) Executar o mais que lhe for expressamente cometido por diploma regional ou qu
 
 4 - O diretor regional é substituído, nas suas ausências, faltas e impedimentos, pelo titular de cargo de direção intermédia de 1.º grau.
 
+> Reposto em Vigor pelo/a Artigo 26.º do/a [Decreto Regulamentar Regional n.º 26/2024/M - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/26-2024-891867288), em vigor a partir de 2024-10-22
+
 > Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 4/2024/M - Diário da República n.º 15/2024, Série I de 2024-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049), em vigor a partir de 2024-01-23
