@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — REGULAMENTO ELEITORAL DA CASA DO DOURO](anexo/anexo.md)
 
 ### Capítulo I — NORMAS GERAIS
