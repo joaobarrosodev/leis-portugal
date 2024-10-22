@@ -28,6 +28,8 @@ a) As culturas nas subparcelas;
 
 b) O número de animais identificados por espécie e por classe etária, quando aplicável.
 
-4 - Os pedidos de apoio abrangidos pelo PU devem incluir, quando exigido nos respetivos regimes, os documentos que comprovem que à data da apresentação do PU os beneficiários cumpriam as condições de elegibilidade e outros requisitos aplicáveis à intervenção.
+4 - Os pedidos de apoio abrangidos pelo PU devem incluir, quando exigido nos respetivos regimes, os documentos que comprovem que à data da apresentação do PU os beneficiários cumprem as condições de elegibilidade e outros requisitos aplicáveis à intervenção, sob pena de lhes serem aplicáveis as reduções e exclusões estabelecidas no âmbito desses mesmos regimes.
 
 5 - O PU pode ainda abranger outras ajudas ou apoios, por decisão do conselho diretivo do IFAP, I. P., divulgada na área pública do portal do IFAP, I. P., em www.ifap.pt, ou no portal do MAA, em www.agricultura.gov.pt.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 275/2024/1 - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/portaria/275-2024-891867285), em vigor a partir de 2024-10-22, produz efeitos a partir de 2023-02-28
