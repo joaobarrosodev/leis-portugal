@@ -42,6 +42,8 @@ b) Remuneração de acordo com o disposto no artigo 7.º do Estatuto do Pessoal 
 c) Remuneração de acordo com a alínea a) do n.º 2 do artigo 6.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Regional, aprovado pelo Decreto Legislativo Regional n.º 2/2005/A, de 9 de maio, na sua redação em vigor, que aplica à Região Autónoma dos Açores o Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovado pela Lei n.º 2/2004, de 15 de janeiro, na sua redação em vigor.
 d) Suplemento remuneratório fixado nos termos do Decreto-Lei n.º 112/2001, de 6 de abril, com a adaptação à Região Autónoma dos Açores efetuada pelo Decreto Legislativo Regional n.º 22/2001/A, de 13 de novembro.
 
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 27/2023/A - Diário da República n.º 180/2023, Série I de 2023-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/27-2023-221691584), em vigor a partir de 2023-09-16
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 20/2022/A - Diário da República n.º 192/2022, Série I de 2022-10-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2022-201838713), em vigor a partir de 2022-10-05

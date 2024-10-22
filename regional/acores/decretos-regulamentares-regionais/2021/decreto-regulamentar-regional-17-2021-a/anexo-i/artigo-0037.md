@@ -63,3 +63,5 @@ i) Solicitar a colaboração das forças policiais, quando necessária, para gar
 j) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
 4 - O pessoal referido nos números anteriores aufere um suplemento de função inspetiva fixado no Decreto-Lei n.º 112/2001, de 6 de abril, com a adaptação à Região Autónoma dos Açores efetuada pelo Decreto Legislativo Regional n.º 22/2001/A, de 13 de novembro.
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22

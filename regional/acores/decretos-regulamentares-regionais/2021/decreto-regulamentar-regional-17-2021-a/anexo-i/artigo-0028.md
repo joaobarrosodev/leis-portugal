@@ -35,3 +35,5 @@ b) Coordenar o funcionamento do corpo técnico e do restante pessoal;
 c) Aprovar as propostas, os estudos e os pareceres da responsabilidade do GTPCVIP;
 
 d) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22

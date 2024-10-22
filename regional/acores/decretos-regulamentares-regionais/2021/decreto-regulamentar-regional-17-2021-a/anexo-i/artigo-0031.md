@@ -23,3 +23,5 @@ i) Verificar a legalidade das despesas e autorizar a sua realização e pagament
 j) Promover e coordenar os procedimentos de contratação de pessoal;
 
 k) Exercer as demais competências que lhe sejam cometidas por lei e por outros atos normativos.
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22

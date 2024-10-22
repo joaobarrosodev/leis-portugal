@@ -24,7 +24,11 @@
 
 ## Anexo I — Orgânica da Secretaria Regional do Ambiente e Alterações Climáticas
 
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22
+
 ### Capítulo I — Missão, atribuições e competências
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22
 
 [Artigo 1.º — Missão](anexo-i/artigo-0001.md)
 
@@ -34,17 +38,27 @@
 
 ### Capítulo II — Estrutura Orgânica
 
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22
+
 #### Secção I — Serviços e organismos
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22
 
 [Artigo 4.º — Estrutura geral](anexo-i/artigo-0004.md)
 
 #### Secção II — Órgão consultivo
 
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22
+
 [Artigo 5.º — Conselho Regional do Ambiente e do Desenvolvimento Sustentável](anexo-i/artigo-0005.md)
 
 #### Secção III — Serviços executivos centrais
 
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22
+
 ##### Subsecção I — Gabinete de Planeamento e Promoção Ambiental
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22
 
 [Artigo 6.º — Missão](anexo-i/artigo-0006.md)
 
@@ -59,6 +73,8 @@
 [Artigo 11.º — Divisão de Gestão de Centros Ambientais](anexo-i/artigo-0011.md)
 
 ##### Subsecção II — direção regional do ambiente e Alterações Climáticas
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22
 
 [Artigo 12.º — Missão](anexo-i/artigo-0012.md)
 
@@ -78,6 +94,8 @@
 
 ##### Subsecção III — direção regional do Ordenamento do Território e dos Recursos Hídricos
 
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22
+
 [Artigo 19.º — Missão](anexo-i/artigo-0019.md)
 
 [Artigo 20.º — Competências](anexo-i/artigo-0020.md)
@@ -96,15 +114,21 @@
 
 #### Secção IV — Serviços executivos periféricos
 
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22
+
 [Artigo 26.º — Serviços de Ambiente e Alterações Climáticas de ilha](anexo-i/artigo-0026.md)
 
 [Artigo 27.º — Parques Naturais de Ilha](anexo-i/artigo-0027.md)
 
 ##### Subsecção I — Gabinete Técnico da Paisagem da Cultura da Vinha da Ilha do Pico
 
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22
+
 [Artigo 28.º — Gabinete Técnico da Paisagem da Cultura da Vinha da Ilha do Pico](anexo-i/artigo-0028.md)
 
 #### Secção V — Serviços de controlo, auditoria e fiscalização
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22
 
 [Artigo 29.º — Inspeção Regional do Ambiente](anexo-i/artigo-0029.md)
 
@@ -118,9 +142,13 @@
 
 #### Secção VI — Entidade Administrativa de Regulação e Supervisão
 
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22
+
 [Artigo 34.º — Entidade Reguladora dos serviços de águas e resíduos dos açores](anexo-i/artigo-0034.md)
 
 ### Capítulo III — Pessoal
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22
 
 [Artigo 35.º — Carreira de vigilante da natureza](anexo-i/artigo-0035.md)
 

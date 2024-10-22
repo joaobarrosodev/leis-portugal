@@ -33,3 +33,5 @@ b) Divisão de Projetos e Sistemas de Informação;
 c) Divisão de Cidadania e Educação Ambiental;
 
 d) Divisão de Gestão de Centros Ambientais.
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2024/A - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2024-891867286), em vigor a partir de 2024-10-22
