@@ -455,7 +455,7 @@ b) As lãs minerais cujo teor de sílica (SiO2), em peso, seja inferior a 60 %, 
 |  | – – Imitações de pedras preciosas ou semipreciosas: |  |  |
 | **7018 10 51** | – – – Lapidadas e polidas mecanicamente | Isenção | — |
 | **7018 10 59** | – – – Outras | 3 | — |
-| **7018 10 90** | – – Outros | 3 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0186) | — |
+| **7018 10 90** | – – Outros | 3 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0186) | — |
 | **7018 20 00** | – **Microsferas de vidro, de diâmetro não superior a 1 mm** | 3 | — |
 | **7018 90** | – **Outros:** |  |  |
 | **7018 90 10** | – – Olhos de vidro; vidrilhos | 3 | — |

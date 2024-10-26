@@ -17,50 +17,50 @@ c) Animais da posição 9508.
 | 1 | 2 | 3 | 4 |
 | **0101** | **Cavalos, asininos e muares, vivos:** |  |  |
 |  | – **Cavalos:** |  |  |
-| **0101 21 00** | – – **Reprodutores de raça pura** [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0013) | Isenção | p/st |
+| **0101 21 00** | – – **Reprodutores de raça pura** [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0013) | Isenção | p/st |
 | **0101 29** | – – **Outros:** |  |  |
-| **0101 29 10** | – – – Destinados a abate [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0014) | Isenção | p/st |
+| **0101 29 10** | – – – Destinados a abate [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0014) | Isenção | p/st |
 | **0101 29 90** | – – – Outros | 11,5 | p/st |
 | **0101 30 00** | – **Asininos** | 7,7 | p/st |
 | **0101 90 00** | – **Outros** | 10,9 | p/st |
 | **0102** | **Animais vivos da espécie bovina:** |  |  |
 |  | – **Bovinos domésticos:** |  |  |
-| **0102 21** | – – **Reprodutores de raça pura** [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0015) **:** |  |  |
+| **0102 21** | – – **Reprodutores de raça pura** [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0015) **:** |  |  |
 | **0102 21 10** | – – – Novilhas (bovinos fêmeas que nunca tenham parido) | Isenção | p/st |
 | **0102 21 30** | – – – Vacas | Isenção | p/st |
 | **0102 21 90** | – – – Outros | Isenção | p/st |
 | **0102 29** | – – **Outros:** |  |  |
 | **0102 29 05** | – – – Dos subgéneros *Bibos* ou *Poephagus* | Isenção | p/st |
 |  | – – – Outros: |  |  |
-| **0102 29 10** | – – – – De peso não superior a 80 kg | 10,2 + 93,1 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0016) | p/st |
+| **0102 29 10** | – – – – De peso não superior a 80 kg | 10,2 + 93,1 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0016) | p/st |
 |  | – – – – De peso superior a 80 kg, mas não superior a 160 kg: |  |  |
 | **0102 29 21** | – – – – – Destinados a abate | 10,2 + 93,1 €/100 kg/net | p/st |
-| **0102 29 29** | – – – – – Outros | 10,2 + 93,1 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0016) | p/st |
+| **0102 29 29** | – – – – – Outros | 10,2 + 93,1 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0016) | p/st |
 |  | – – – – De peso superior a 160 kg, mas não superior a 300 kg: |  |  |
 | **0102 29 41** | – – – – – Destinados a abate | 10,2 + 93,1 €/100 kg/net | p/st |
-| **0102 29 49** | – – – – – Outros | 10,2 + 93,1 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0016) | p/st |
+| **0102 29 49** | – – – – – Outros | 10,2 + 93,1 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0016) | p/st |
 |  | – – – – De peso superior a 300 kg: |  |  |
 |  | – – – – – Novilhas (bovinos fêmeas que nunca tenham parido): |  |  |
 | **0102 29 51** | – – – – – – Destinadas a abate | 10,2 + 93,1 €/100 kg/net | p/st |
-| **0102 29 59** | – – – – – – Outras | 10,2 + 93,1 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0016) | p/st |
+| **0102 29 59** | – – – – – – Outras | 10,2 + 93,1 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0016) | p/st |
 |  | – – – – – Vacas: |  |  |
 | **0102 29 61** | – – – – – – Destinadas a abate | 10,2 + 93,1 €/100 kg/net | p/st |
-| **0102 29 69** | – – – – – – Outras | 10,2 + 93,1 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0016) | p/st |
+| **0102 29 69** | – – – – – – Outras | 10,2 + 93,1 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0016) | p/st |
 |  | – – – – – Outros: |  |  |
 | **0102 29 91** | – – – – – – Destinados a abate | 10,2 + 93,1 €/100 kg/net | p/st |
-| **0102 29 99** | – – – – – – Outros | 10,2 + 93,1 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0016) | p/st |
+| **0102 29 99** | – – – – – – Outros | 10,2 + 93,1 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0016) | p/st |
 |  | – **Búfalos:** |  |  |
-| **0102 31 00** | – – **Reprodutores de raça pura** [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0015) | Isenção | p/st |
+| **0102 31 00** | – – **Reprodutores de raça pura** [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0015) | Isenção | p/st |
 | **0102 39** | – – **Outros:** |  |  |
 | **0102 39 10** | – – – Das espécies domésticas | 10,2 + 93,1 €/100 kg/net | p/st |
 | **0102 39 90** | – – – Outros | Isenção | p/st |
 | **0102 90** | – **Outros:** |  |  |
-| **0102 90 20** | – – Reprodutores de raça pura [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0015) | Isenção | p/st |
+| **0102 90 20** | – – Reprodutores de raça pura [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0015) | Isenção | p/st |
 |  | – – Outros: |  |  |
 | **0102 90 91** | – – – Das espécies domésticas | 10,2 + 93,1 €/100 kg/net | p/st |
 | **0102 90 99** | – – – Outros | Isenção | p/st |
 | **0103** | **Animais vivos da espécie suína:** |  |  |
-| **0103 10 00** | – **Reprodutores de raça pura** [(^5^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0017) | Isenção | p/st |
+| **0103 10 00** | – **Reprodutores de raça pura** [(^5^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0017) | Isenção | p/st |
 |  | – **Outros:** |  |  |
 | **0103 91** | – – **De peso inferior a 50 kg:** |  |  |
 | **0103 91 10** | – – – Das espécies domésticas | 41,2 €/100 kg/net | p/st |
@@ -72,13 +72,13 @@ c) Animais da posição 9508.
 | **0103 92 90** | – – – Outros | Isenção | p/st |
 | **0104** | **Animais vivos das espécies ovina e caprina:** |  |  |
 | **0104 10** | – **Ovinos:** |  |  |
-| **0104 10 10** | – – Reprodutores de raça pura [(^6^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0018) | Isenção | p/st |
+| **0104 10 10** | – – Reprodutores de raça pura [(^6^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0018) | Isenção | p/st |
 |  | – – Outros: |  |  |
-| **0104 10 30** | – – – Borregos (até um ano de idade) | 80,5 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0016) | p/st |
-| **0104 10 80** | – – – Outros | 80,5 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0016) | p/st |
+| **0104 10 30** | – – – Borregos (até um ano de idade) | 80,5 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0016) | p/st |
+| **0104 10 80** | – – – Outros | 80,5 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0016) | p/st |
 | **0104 20** | – **Caprinos:** |  |  |
-| **0104 20 10** | – – Reprodutores de raça pura [(^6^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0018) | 3,2 | p/st |
-| **0104 20 90** | – – Outros | 80,5 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0016) | p/st |
+| **0104 20 10** | – – Reprodutores de raça pura [(^6^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0018) | 3,2 | p/st |
+| **0104 20 90** | – – Outros | 80,5 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0016) | p/st |
 | **0105** | **Aves da espécie *Gallus domesticus*, patos, gansos, perus, peruas e pintadas (galinhas-d’angola), das espécies domésticas, vivos:** |  |  |
 |  | – **De peso não superior a 185 g:** |  |  |
 | **0105 11** | – – **Aves da espécie *Gallus domesticus*:** |  |  |
@@ -172,199 +172,199 @@ b) *Nos outros casos, essa taxa é a do direito aplicável ao componente sujeito
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
 | **0201** | **Carnes de animais da espécie bovina, frescas ou refrigeradas:** |  |  |
-| **0201 10 00** | – **Carcaças e meias-carcaças** | 12,8 + 176,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0201 10 00** | – **Carcaças e meias-carcaças** | 12,8 + 176,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0201 20** | – **Outras peças não desossadas:** |  |  |
-| **0201 20 20** | – – Quartos denominados “compensados” | 12,8 + 176,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0201 20 30** | – – Quartos dianteiros separados ou não | 12,8 + 141,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0201 20 50** | – – Quartos traseiros separados ou não | 12,8 + 212,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0201 20 90** | – – Outros | 12,8 + 265,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0201 30 00** | – **Desossadas** | 12,8 + 303,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0201 20 20** | – – Quartos denominados “compensados” | 12,8 + 176,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0201 20 30** | – – Quartos dianteiros separados ou não | 12,8 + 141,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0201 20 50** | – – Quartos traseiros separados ou não | 12,8 + 212,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0201 20 90** | – – Outros | 12,8 + 265,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0201 30 00** | – **Desossadas** | 12,8 + 303,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0202** | **Carnes de animais da espécie bovina, congeladas:** |  |  |
-| **0202 10 00** | – **Carcaças e meias-carcaças** | 12,8 + 176,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0202 10 00** | – **Carcaças e meias-carcaças** | 12,8 + 176,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0202 20** | – **Outras peças não desossadas:** |  |  |
-| **0202 20 10** | – – Quartos denominados “compensados” | 12,8 + 176,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0202 20 30** | – – Quartos dianteiros separados ou não | 12,8 + 141,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0202 20 50** | – – Quartos traseiros separados ou não | 12,8 + 221,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0202 20 90** | – – Outras | 12,8 + 265,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0202 20 10** | – – Quartos denominados “compensados” | 12,8 + 176,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0202 20 30** | – – Quartos dianteiros separados ou não | 12,8 + 141,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0202 20 50** | – – Quartos traseiros separados ou não | 12,8 + 221,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0202 20 90** | – – Outras | 12,8 + 265,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0202 30** | – **Desossadas:** |  |  |
-| **0202 30 10** | – – Quartos dianteiros, inteiros ou cortados em cinco pedaços no máximo, sendo cada quarto dianteiro apresentado num único bloco de congelação; quartos denominados “compensados” apresentados em dois blocos de congelação que contenha, um deles, o quarto dianteiro inteiro ou cortado em cinco pedaços no máximo e o outro, o quarto traseiro, com exclusão do lombo, num só pedaço | 12,8 + 221,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0202 30 50** | – – Cortes de quartos dianteiros e de peitos denominados “australianos” [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0020) | 12,8 + 221,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0202 30 90** | – – Outras | 12,8 + 304,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0202 30 10** | – – Quartos dianteiros, inteiros ou cortados em cinco pedaços no máximo, sendo cada quarto dianteiro apresentado num único bloco de congelação; quartos denominados “compensados” apresentados em dois blocos de congelação que contenha, um deles, o quarto dianteiro inteiro ou cortado em cinco pedaços no máximo e o outro, o quarto traseiro, com exclusão do lombo, num só pedaço | 12,8 + 221,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0202 30 50** | – – Cortes de quartos dianteiros e de peitos denominados “australianos” [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0020) | 12,8 + 221,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0202 30 90** | – – Outras | 12,8 + 304,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0203** | **Carnes de animais da espécie suína, frescas, refrigeradas ou congeladas:** |  |  |
 |  | – **Frescas ou refrigeradas:** |  |  |
 | **0203 11** | – – **Carcaças e meias-carcaças:** |  |  |
-| **0203 11 10** | – – – Dos animais da espécie suína doméstica | 53,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0203 11 10** | – – – Dos animais da espécie suína doméstica | 53,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0203 11 90** | – – – Outras | Isenção | — |
 | **0203 12** | – – **Pernas, pás e respetivos pedaços, não desossados:** |  |  |
 |  | – – – Dos animais da espécie suína doméstica: |  |  |
-| **0203 12 11** | – – – – Pernas e pedaços de pernas | 77,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0203 12 19** | – – – – Pás e pedaços de pás | 60,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0203 12 11** | – – – – Pernas e pedaços de pernas | 77,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0203 12 19** | – – – – Pás e pedaços de pás | 60,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0203 12 90** | – – – Outras | Isenção | — |
 | **0203 19** | – – **Outras:** |  |  |
 |  | – – – Dos animais da espécie suína doméstica: |  |  |
-| **0203 19 11** | – – – – Partes dianteiras e pedaços de partes dianteiras | 60,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0203 19 13** | – – – – Lombos e pedaços de lombos | 86,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0203 19 15** | – – – – Barrigas (entremeadas), e seus pedaços | 46,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0203 19 11** | – – – – Partes dianteiras e pedaços de partes dianteiras | 60,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0203 19 13** | – – – – Lombos e pedaços de lombos | 86,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0203 19 15** | – – – – Barrigas (entremeadas), e seus pedaços | 46,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 |  | – – – – Outras: |  |  |
-| **0203 19 55** | – – – – – Desossadas | 86,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0203 19 59** | – – – – – Outras | 86,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0203 19 55** | – – – – – Desossadas | 86,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0203 19 59** | – – – – – Outras | 86,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0203 19 90** | – – – Outras | Isenção | — |
 |  | – **Congeladas:** |  |  |
 | **0203 21** | – – **Carcaças e meias-carcaças:** |  |  |
-| **0203 21 10** | – – – Dos animais da espécie suína doméstica | 53,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0203 21 10** | – – – Dos animais da espécie suína doméstica | 53,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0203 21 90** | – – – Outras | Isenção | — |
 | **0203 22** | – – **Pernas, pás e respetivos pedaços, não desossados:** |  |  |
 |  | – – – Dos animais da espécie suína doméstica: |  |  |
-| **0203 22 11** | – – – – Pernas e pedaços de pernas | 77,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0203 22 19** | – – – – Pás e pedaços de pás | 60,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0203 22 11** | – – – – Pernas e pedaços de pernas | 77,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0203 22 19** | – – – – Pás e pedaços de pás | 60,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0203 22 90** | – – – Outras | Isenção | — |
 | **0203 29** | – – **Outras:** |  |  |
 |  | – – – Dos animais da espécie suína doméstica: |  |  |
-| **0203 29 11** | – – – – Partes dianteiras e pedaços de partes dianteiras | 60,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0203 29 13** | – – – – Lombos e pedaços de lombos | 86,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0203 29 15** | – – – – Barrigas (entremeadas), e seus pedaços | 46,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0203 29 11** | – – – – Partes dianteiras e pedaços de partes dianteiras | 60,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0203 29 13** | – – – – Lombos e pedaços de lombos | 86,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0203 29 15** | – – – – Barrigas (entremeadas), e seus pedaços | 46,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 |  | – – – – Outras: |  |  |
-| **0203 29 55** | – – – – – Desossadas | 86,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0203 29 59** | – – – – – Outras | 86,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0203 29 55** | – – – – – Desossadas | 86,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0203 29 59** | – – – – – Outras | 86,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0203 29 90** | – – – Outras | Isenção | — |
 | **0204** | **Carnes de animais das espécies ovina ou caprina, frescas, refrigeradas ou congeladas:** |  |  |
-| **0204 10 00** | – **Carcaças e meias-carcaças de cordeiro, frescas ou refrigeradas** | 12,8 + 171,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 10 00** | – **Carcaças e meias-carcaças de cordeiro, frescas ou refrigeradas** | 12,8 + 171,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 |  | – **Outras carnes de animais da espécie ovina, frescas ou refrigeradas:** |  |  |
-| **0204 21 00** | – – **Carcaças e meias-carcaças** | 12,8 + 171,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 21 00** | – – **Carcaças e meias-carcaças** | 12,8 + 171,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0204 22** | – – **Outras peças não desossadas:** |  |  |
-| **0204 22 10** | – – – Cofre ou meio-cofre | 12,8 + 119,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0204 22 30** | – – – Lombo e/ou sela ou meio-lombo e/ou meia-sela | 12,8 + 188,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0204 22 50** | – – – Quartos traseiros | 12,8 + 222,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0204 22 90** | – – – Outras | 12,8 + 222,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0204 23 00** | – – **Desossadas** | 12,8 + 311,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0204 30 00** | – **Carcaças e meias-carcaças de cordeiro, congeladas** | 12,8 + 128,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 22 10** | – – – Cofre ou meio-cofre | 12,8 + 119,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 22 30** | – – – Lombo e/ou sela ou meio-lombo e/ou meia-sela | 12,8 + 188,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 22 50** | – – – Quartos traseiros | 12,8 + 222,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 22 90** | – – – Outras | 12,8 + 222,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 23 00** | – – **Desossadas** | 12,8 + 311,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 30 00** | – **Carcaças e meias-carcaças de cordeiro, congeladas** | 12,8 + 128,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 |  | – **Outras carnes de animais da espécie ovina, congeladas:** |  |  |
-| **0204 41 00** | – – **Carcaças e meias-carcaças** | 12,8 + 128,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 41 00** | – – **Carcaças e meias-carcaças** | 12,8 + 128,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0204 42** | – – **Outras peças não desossadas:** |  |  |
-| **0204 42 10** | – – – Cofre ou meio-cofre | 12,8 + 90,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0204 42 30** | – – – Lombo e/ou sela ou meio-lombo e/ou meia-sela | 12,8 + 141,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0204 42 50** | – – – Quartos traseiros | 12,8 + 167,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0204 42 90** | – – – Outras | 12,8 + 167,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 42 10** | – – – Cofre ou meio-cofre | 12,8 + 90,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 42 30** | – – – Lombo e/ou sela ou meio-lombo e/ou meia-sela | 12,8 + 141,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 42 50** | – – – Quartos traseiros | 12,8 + 167,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 42 90** | – – – Outras | 12,8 + 167,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0204 43** | – – **Desossadas:** |  |  |
-| **0204 43 10** | – – – De cordeiro | 12,8 + 234,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0204 43 90** | – – – Outras | 12,8 + 234,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 43 10** | – – – De cordeiro | 12,8 + 234,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 43 90** | – – – Outras | 12,8 + 234,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0204 50** | – **Carnes de animais da espécie caprina:** |  |  |
 |  | – – Frescas ou refrigeradas: |  |  |
-| **0204 50 11** | – – – Carcaças ou meias-carcaças | 12,8 + 171,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0204 50 13** | – – – Cofre ou meio-cofre | 12,8 + 119,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0204 50 15** | – – – Lombo e/ou sela ou meio-lombo e/ou meia-sela | 12,8 + 188,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0204 50 19** | – – – Quartos traseiros | 12,8 + 222,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 50 11** | – – – Carcaças ou meias-carcaças | 12,8 + 171,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 50 13** | – – – Cofre ou meio-cofre | 12,8 + 119,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 50 15** | – – – Lombo e/ou sela ou meio-lombo e/ou meia-sela | 12,8 + 188,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 50 19** | – – – Quartos traseiros | 12,8 + 222,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 |  | – – – Outras: |  |  |
-| **0204 50 31** | – – – – Pedaços não desossados | 12,8 + 222,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0204 50 39** | – – – – Pedaços desossados | 12,8 + 311,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 50 31** | – – – – Pedaços não desossados | 12,8 + 222,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 50 39** | – – – – Pedaços desossados | 12,8 + 311,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 |  | – – Congeladas: |  |  |
-| **0204 50 51** | – – – Carcaças ou meias-carcaças | 12,8 + 128,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0204 50 53** | – – – Cofre ou meio-cofre | 12,8 + 90,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0204 50 55** | – – – Lombo e/ou sela ou meio-lombo e/ou meia-sela | 12,8 + 141,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0204 50 59** | – – – Quartos traseiros | 12,8 + 167,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 50 51** | – – – Carcaças ou meias-carcaças | 12,8 + 128,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 50 53** | – – – Cofre ou meio-cofre | 12,8 + 90,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 50 55** | – – – Lombo e/ou sela ou meio-lombo e/ou meia-sela | 12,8 + 141,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 50 59** | – – – Quartos traseiros | 12,8 + 167,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 |  | – – – Outras: |  |  |
-| **0204 50 71** | – – – – Pedaços não desossados | 12,8 + 167,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0204 50 79** | – – – – Pedaços desossados | 12,8 + 234,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 50 71** | – – – – Pedaços não desossados | 12,8 + 167,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0204 50 79** | – – – – Pedaços desossados | 12,8 + 234,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0205 00** | **Carnes de animais das espécies cavalar, asinina e muar, frescas, refrigeradas ou congeladas:** |  |  |
 | **0205 00 20** | – Frescas ou refrigeradas | 5,1 | — |
 | **0205 00 80** | – Congeladas | 5,1 | — |
 | **0206** | **Miudezas comestíveis de animais das espécies bovina, suína, ovina, caprina, cavalar, asinina e muar, frescas, refrigeradas ou congeladas:** |  |  |
 | **0206 10** | – **Da espécie bovina, frescas ou refrigeradas:** |  |  |
-| **0206 10 10** | – – Destinadas à fabricação de produtos farmacêuticos [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0021) | Isenção | — |
+| **0206 10 10** | – – Destinadas à fabricação de produtos farmacêuticos [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0021) | Isenção | — |
 |  | – – Outras: |  |  |
-| **0206 10 95** | – – – Pilares do diafragma e diafragmas | 12,8 + 303,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0206 10 95** | – – – Pilares do diafragma e diafragmas | 12,8 + 303,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0206 10 98** | – – – Outras | Isenção | — |
 |  | – **Da espécie bovina, congeladas:** |  |  |
 | **0206 21 00** | – – **Línguas** | Isenção | — |
 | **0206 22 00** | – – **Fígados** | Isenção | — |
 | **0206 29** | – – **Outras:** |  |  |
-| **0206 29 10** | – – – Destinadas à fabricação de produtos farmacêuticos [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0021) | Isenção | — |
+| **0206 29 10** | – – – Destinadas à fabricação de produtos farmacêuticos [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0021) | Isenção | — |
 |  | – – – Outras: |  |  |
-| **0206 29 91** | – – – – Pilares do diafragma e diafragmas | 12,8 + 304,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0206 29 91** | – – – – Pilares do diafragma e diafragmas | 12,8 + 304,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0206 29 99** | – – – – Outras | Isenção | — |
 | **0206 30 00** | – **Da espécie suína, frescas ou refrigeradas** | Isenção | — |
 |  | – **Da espécie suína, congeladas:** |  |  |
 | **0206 41 00** | – – **Fígados** | Isenção | — |
 | **0206 49 00** | – – **Outras** | Isenção | — |
 | **0206 80** | – **Outras, frescas ou refrigeradas:** |  |  |
-| **0206 80 10** | – – Destinadas à fabricação de produtos farmacêuticos [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0021) | Isenção | — |
+| **0206 80 10** | – – Destinadas à fabricação de produtos farmacêuticos [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0021) | Isenção | — |
 |  | – – Outras: |  |  |
 | **0206 80 91** | – – – Das espécies cavalar, asinina ou muar | 6,4 | — |
 | **0206 80 99** | – – – Das espécies ovina ou caprina | Isenção | — |
 | **0206 90** | – **Outras, congeladas:** |  |  |
-| **0206 90 10** | – – Destinadas à fabricação de produtos farmacêuticos [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0021) | Isenção | — |
+| **0206 90 10** | – – Destinadas à fabricação de produtos farmacêuticos [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0021) | Isenção | — |
 |  | – – Outras: |  |  |
 | **0206 90 91** | – – – Das espécies cavalar, asinina ou muar | 6,4 | — |
 | **0206 90 99** | – – – Das espécies ovina ou caprina | Isenção | — |
 | **0207** | **Carnes e miudezas, comestíveis, frescas, refrigeradas ou congeladas, das aves da posição 0105:** |  |  |
 |  | – **De aves da espécie *Gallus domesticus*:** |  |  |
 | **0207 11** | – – **Não cortadas em pedaços, frescas ou refrigeradas:** |  |  |
-| **0207 11 10** | – – – Depenados, sem tripas, com cabeça e patas, denominados “frangos 83 %” | 26,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 11 30** | – – – Depenados, eviscerados, sem cabeça nem patas, mas com pescoço, coração, fígado e moela, denominados “frangos 70 %” | 29,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 11 90** | – – – Depenados, eviscerados, sem cabeça nem patas e sem pescoço, coração, fígado e moela, denominados “frangos 65 %”, ou apresentados de outro modo | 32,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 11 10** | – – – Depenados, sem tripas, com cabeça e patas, denominados “frangos 83 %” | 26,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 11 30** | – – – Depenados, eviscerados, sem cabeça nem patas, mas com pescoço, coração, fígado e moela, denominados “frangos 70 %” | 29,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 11 90** | – – – Depenados, eviscerados, sem cabeça nem patas e sem pescoço, coração, fígado e moela, denominados “frangos 65 %”, ou apresentados de outro modo | 32,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0207 12** | – – **Não cortadas em pedaços, congeladas:** |  |  |
-| **0207 12 10** | – – – Depenados, eviscerados, sem cabeça nem patas, mas com pescoço, coração, fígado e moela, denominados “frangos 70 %” | 29,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 12 90** | – – – Depenados, eviscerados, sem cabeça nem patas e sem pescoço, coração, fígado e moela, denominados “frangos 65 %”, ou apresentados de outro modo | 32,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 12 10** | – – – Depenados, eviscerados, sem cabeça nem patas, mas com pescoço, coração, fígado e moela, denominados “frangos 70 %” | 29,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 12 90** | – – – Depenados, eviscerados, sem cabeça nem patas e sem pescoço, coração, fígado e moela, denominados “frangos 65 %”, ou apresentados de outro modo | 32,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0207 13** | – – **Pedaços e miudezas, frescos ou refrigerados:** |  |  |
 |  | – – – Pedaços: |  |  |
-| **0207 13 10** | – – – – Desossados | 102,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 13 10** | – – – – Desossados | 102,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 |  | – – – – Não desossados: |  |  |
-| **0207 13 20** | – – – – – Metades ou quartos | 35,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 13 30** | – – – – – Asas inteiras, mesmo sem a ponta | 26,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 13 40** | – – – – – Dorsos, pescoços, dorsos com pescoço, uropígios, pontas de asas | 18,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 13 50** | – – – – – Peitos e pedaços de peitos | 60,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 13 60** | – – – – – Coxas e pedaços de coxas | 46,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 13 70** | – – – – – Outros | 100,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 13 20** | – – – – – Metades ou quartos | 35,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 13 30** | – – – – – Asas inteiras, mesmo sem a ponta | 26,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 13 40** | – – – – – Dorsos, pescoços, dorsos com pescoço, uropígios, pontas de asas | 18,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 13 50** | – – – – – Peitos e pedaços de peitos | 60,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 13 60** | – – – – – Coxas e pedaços de coxas | 46,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 13 70** | – – – – – Outros | 100,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 |  | – – – Miudezas: |  |  |
 | **0207 13 91** | – – – – Fígados | 6,4 | — |
 | **0207 13 99** | – – – – Outros | 18,7 €/100 kg/net | — |
 | **0207 14** | – – **Pedaços e miudezas, congelados:** |  |  |
 |  | – – – Pedaços: |  |  |
-| **0207 14 10** | – – – – Desossados | 102,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 14 10** | – – – – Desossados | 102,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 |  | – – – – Não desossados: |  |  |
-| **0207 14 20** | – – – – – Metades ou quartos | 35,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 14 30** | – – – – – Asas inteiras, mesmo sem a ponta | 26,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 14 40** | – – – – – Dorsos, pescoços, dorsos com pescoço, uropígios, pontas de asas | 18,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 14 50** | – – – – – Peitos e pedaços de peitos | 60,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 14 60** | – – – – – Coxas e pedaços de coxas | 46,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 14 70** | – – – – – Outros | 100,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 14 20** | – – – – – Metades ou quartos | 35,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 14 30** | – – – – – Asas inteiras, mesmo sem a ponta | 26,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 14 40** | – – – – – Dorsos, pescoços, dorsos com pescoço, uropígios, pontas de asas | 18,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 14 50** | – – – – – Peitos e pedaços de peitos | 60,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 14 60** | – – – – – Coxas e pedaços de coxas | 46,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 14 70** | – – – – – Outros | 100,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 |  | – – – Miudezas: |  |  |
 | **0207 14 91** | – – – – Fígados | 6,4 | — |
 | **0207 14 99** | – – – – Outros | 18,7 €/100 kg/net | — |
 |  | – **De peruas e de perus:** |  |  |
 | **0207 24** | – – **Não cortadas em pedaços, frescas ou refrigeradas:** |  |  |
-| **0207 24 10** | – – – Depenados, eviscerados, sem cabeça nem patas, com pescoço, coração, fígado e moela, denominados “perus 80 %” | 34 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 24 90** | – – – Depenados, eviscerados, sem cabeça nem pescoço, sem patas, coração, fígado e moela, denominados “perus 73 %”, ou apresentados de outro modo | 37,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 24 10** | – – – Depenados, eviscerados, sem cabeça nem patas, com pescoço, coração, fígado e moela, denominados “perus 80 %” | 34 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 24 90** | – – – Depenados, eviscerados, sem cabeça nem pescoço, sem patas, coração, fígado e moela, denominados “perus 73 %”, ou apresentados de outro modo | 37,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0207 25** | – – **Não cortadas em pedaços, congeladas:** |  |  |
-| **0207 25 10** | – – – Depenados, eviscerados, sem cabeça nem patas, com pescoço, coração, fígado e moela, denominados “perus 80 %” | 34 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 25 90** | – – – Depenados, eviscerados, sem cabeça nem pescoço, sem patas, coração, fígado e moela, denominados “perus 73 %”, ou apresentados de outro modo | 37,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 25 10** | – – – Depenados, eviscerados, sem cabeça nem patas, com pescoço, coração, fígado e moela, denominados “perus 80 %” | 34 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 25 90** | – – – Depenados, eviscerados, sem cabeça nem pescoço, sem patas, coração, fígado e moela, denominados “perus 73 %”, ou apresentados de outro modo | 37,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 | **0207 26** | – – **Pedaços e miudezas, frescos ou refrigerados:** |  |  |
 |  | – – – Pedaços: |  |  |
-| **0207 26 10** | – – – – Desossados | 85,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 26 10** | – – – – Desossados | 85,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 |  | – – – – Não desossados: |  |  |
-| **0207 26 20** | – – – – – Metades ou quartos | 41 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 26 30** | – – – – – Asas inteiras, mesmo sem a ponta | 26,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 26 40** | – – – – – Dorsos, pescoços, dorsos com pescoço, uropígios, pontas de asas | 18,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 26 50** | – – – – – Peitos e pedaços de peitos | 67,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 26 20** | – – – – – Metades ou quartos | 41 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 26 30** | – – – – – Asas inteiras, mesmo sem a ponta | 26,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 26 40** | – – – – – Dorsos, pescoços, dorsos com pescoço, uropígios, pontas de asas | 18,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 26 50** | – – – – – Peitos e pedaços de peitos | 67,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 |  | – – – – – Coxas e pedaços de coxas: |  |  |
-| **0207 26 60** | – – – – – – Partes inferiores das coxas e seus pedaços | 25,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 26 70** | – – – – – – Outros | 46 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 26 80** | – – – – – Outros | 83 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 26 60** | – – – – – – Partes inferiores das coxas e seus pedaços | 25,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 26 70** | – – – – – – Outros | 46 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 26 80** | – – – – – Outros | 83 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 |  | – – – Miudezas: |  |  |
 | **0207 26 91** | – – – – Fígados | 6,4 | — |
 | **0207 26 99** | – – – – Outros | 18,7 €/100 kg/net | — |
 | **0207 27** | – – **Pedaços e miudezas, congelados:** |  |  |
 |  | – – – Pedaços: |  |  |
-| **0207 27 10** | – – – – Desossados | 85,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 27 10** | – – – – Desossados | 85,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 |  | – – – – Não desossados: |  |  |
-| **0207 27 20** | – – – – – Metades ou quartos | 41 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 27 30** | – – – – – Asas inteiras, mesmo sem a ponta | 26,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 27 40** | – – – – – Dorsos, pescoços, dorsos com pescoço, uropígios, pontas de asas | 18,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 27 50** | – – – – – Peitos e pedaços de peitos | 67,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 27 20** | – – – – – Metades ou quartos | 41 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 27 30** | – – – – – Asas inteiras, mesmo sem a ponta | 26,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 27 40** | – – – – – Dorsos, pescoços, dorsos com pescoço, uropígios, pontas de asas | 18,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 27 50** | – – – – – Peitos e pedaços de peitos | 67,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 |  | – – – – – Coxas e pedaços de coxas: |  |  |
-| **0207 27 60** | – – – – – – Partes inferiores das coxas e seus pedaços | 25,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 27 70** | – – – – – – Outros | 46 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
-| **0207 27 80** | – – – – – Outros | 83 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 27 60** | – – – – – – Partes inferiores das coxas e seus pedaços | 25,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 27 70** | – – – – – – Outros | 46 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0207 27 80** | – – – – – Outros | 83 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 |  | – – – Miudezas: |  |  |
 | **0207 27 91** | – – – – Fígados | 6,4 | — |
 | **0207 27 99** | – – – – Outros | 18,7 €/100 kg/net | — |
@@ -534,7 +534,7 @@ b) *Nos outros casos, essa taxa é a do direito aplicável ao componente sujeito
 | **0210 99 21** | – – – – – Não desossadas | 222,7 €/100 kg/net | — |
 | **0210 99 29** | – – – – – Desossadas | 311,8 €/100 kg/net | — |
 | **0210 99 31** | – – – – De renas | 15,4 | — |
-| **0210 99 39** | – – – – Outras | 130 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
+| **0210 99 39** | – – – – Outras | 130 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0019) | — |
 |  | – – – Miudezas: |  |  |
 |  | – – – – Da espécie suína doméstica: |  |  |
 | **0210 99 41** | – – – – – Fígados | 64,9 €/100 kg/net | — |
@@ -623,38 +623,38 @@ d) *Tubarões oceânicos (*Hexanchus griseus*, *Cetorhinus maximus*, *Rhincodon 
 | **0302 29 80** | – – – Outros | 15 | — |
 |  | – **Atuns (do género *Thunnus*), gaiado (bonito-listrado) (*Katsuwonus pelamis*), exceto subprodutos comestíveis de peixes das subposições 0302 91 a 0302 99:** |  |  |
 | **0302 31** | – – **Atum (Albacora-branca) (*Thunnus alalunga*):** |  |  |
-| **0302 31 10** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0302 31 10** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0302 31 90** | – – – Outros | 22 | — |
 | **0302 32** | – – **Atum (Albacora-laje) (*Thunnus albacares*):** |  |  |
-| **0302 32 10** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0302 32 10** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0302 32 90** | – – – Outros | 22 | — |
 | **0302 33** | – – **Gaiado (Bonito-listrado) (*Katsuwonus pelamis*):** |  |  |
-| **0302 33 10** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0302 33 10** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0302 33 90** | – – – Outros | 22 | — |
 | **0302 34** | – – **Atum (Albacora-bandolim) (*Thunnus obesus*):** |  |  |
-| **0302 34 10** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0302 34 10** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0302 34 90** | – – – Outros | 22 | — |
 | **0302 35** | – – **Atuns (Atuns-azuis) (*Thunnus thynnus*, *Thunnus orientalis*):** |  |  |
 |  | – – – Atum (Atum-azul) (*Thunnus thynnus*): |  |  |
-| **0302 35 11** | – – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0302 35 11** | – – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0302 35 19** | – – – – Outros | 22 | — |
 |  | – – – Atum (Atum-azul) (*Thunnus orientalis*): |  |  |
-| **0302 35 91** | – – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0302 35 91** | – – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0302 35 99** | – – – – Outros | 22 | — |
 | **0302 36** | – – **Atum (Atum-azul do sul) (*Thunnus maccoyii*):** |  |  |
-| **0302 36 10** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0302 36 10** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0302 36 90** | – – – Outros | 22 | — |
 | **0302 39** | – – **Outros:** |  |  |
-| **0302 39 20** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0302 39 20** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0302 39 80** | – – – Outros | 22 | — |
 |  | – **Arenques (*Clupea harengus, Clupea pallasii*), biqueirões (anchovas) (*Engraulis* spp.), sardinha (*Sardina pilchardus*) e sardinelas (*Sardinops* spp., *Sardinella* spp.) (sardinhas (*Sardina pilchardus*, *Sardinops* spp., *Sardinella* spp.)), espadilha (anchoveta) (*Sprattus sprattus*), sardas e cavalas (cavalinhas) (*Scomber scombrus*, *Scomber australasicus*, *Scomber japonicus*), cavalas-do-índico (*Rastrelliger* spp.), serras (*Scomberomorus* spp.), carapaus (*Trachurus* spp.), xaréus (*Caranx* spp.), cobia (bijupirá) (*Rachycentron canadum*), pampos-prateado (*Pampus* spp.), agulhão-do-japão (*Cololabis saira*), charros (*Decapterus* spp.), capelim (*Mallotus villosus*), espadarte (*Xiphias gladius*), merma-oriental (*Euthynnus affinis*), bonitos (*Sarda* spp.), espadins, marlins, veleiros (*Istiophoridae*), exceto subprodutos comestíveis de peixes das subposições 0302 91 a 0302 99:** |  |  |
-| **0302 41 00** | – – **Arenques (*Clupea harengus*, *Clupea pallasii*)** | [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0025) | — |
+| **0302 41 00** | – – **Arenques (*Clupea harengus*, *Clupea pallasii*)** | [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0025) | — |
 | **0302 42 00** | – – **Biqueirões (Anchovas) (*Engraulis* spp.)** | 15 | — |
 | **0302 43** | – – **Sardinha (*Sardina pilchardus*) e sardinelas (*Sardinops* spp., *Sardinella* spp.) (Sardinhas (*Sardina pilchardus*, *Sardinops* spp., *Sardinella* spp.)), espadilha (anchoveta) (*Sprattus sprattus*):** |  |  |
 | **0302 43 10** | – – – Sardinha da espécie *Sardina pilchardus* | 23 | — |
 | **0302 43 30** | – – – Sardinelas do género *Sardinops*; sardinelas (*Sardinella* spp.) | 15 | — |
-| **0302 43 90** | – – – Espadilha (anchoveta) (*Sprattus sprattus*) | [(^5^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0026) | — |
-| **0302 44 00** | – – **Sardas e cavalas (Cavalinhas) (*Scomber scombrus*, *Scomber australasicus*, *Scomber japonicus*)** | [(^6^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0027) | — |
+| **0302 43 90** | – – – Espadilha (anchoveta) (*Sprattus sprattus*) | [(^5^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0026) | — |
+| **0302 44 00** | – – **Sardas e cavalas (Cavalinhas) (*Scomber scombrus*, *Scomber australasicus*, *Scomber japonicus*)** | [(^6^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0027) | — |
 | **0302 45** | – – **Carapaus (*Trachurus* spp.):** |  |  |
 | **0302 45 10** | – – – Carapau (*Trachurus trachurus*) | 15 | — |
 | **0302 45 30** | – – – Carapau-chileno (*Trachurus murphyi*) | 15 | — |
@@ -663,7 +663,7 @@ d) *Tubarões oceânicos (*Hexanchus griseus*, *Cetorhinus maximus*, *Rhincodon 
 | **0302 47 00** | – – **Espadarte (*Xiphias gladius*)** | 15 | — |
 | **0302 49** | – – **Outros:** |  |  |
 |  | – – – Merma-oriental (*Euthynnus affinis)*: |  |  |
-| **0302 49 11** | – – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0302 49 11** | – – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0302 49 19** | – – – – Outros | 22 | — |
 | **0302 49 90** | – – – Outros | 15 | — |
 |  | – **Peixes das famílias Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae e Muraenolepididae, exceto subprodutos comestíveis de peixes das subposições 0302 91 a 0302 99:** |  |  |
@@ -676,7 +676,7 @@ d) *Tubarões oceânicos (*Hexanchus griseus*, *Cetorhinus maximus*, *Rhincodon 
 |  | – – – Pescadas (Merluzas) do género *Merluccius*: |  |  |
 | **0302 54 11** | – – – – Pescada-da-áfrica do sul (Merluza) (*Merluccius capensis*) e pescada–da-namíbia (Merluza) (*Merluccius paradoxus*) | 15 | — |
 | **0302 54 15** | – – – – Pescada–da-nova zelândia (Merluza) (*Merluccius australis*) | 15 | — |
-| **0302 54 19** | – – – – Outros | 15 [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0302 54 19** | – – – – Outros | 15 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0302 54 90** | – – – Abróteas do género *Urophycis* | 15 | — |
 | **0302 55 00** | – – **Escamudo-do-alasca (Polaca-do-alasca) (*Theragra chalcogramma*)** | 7,5 | — |
 | **0302 56 00** | – – **Verdinhos (*Micromesistius poutassou*, *Micromesistius australis*)** | 7,5 | — |
@@ -711,7 +711,7 @@ d) *Tubarões oceânicos (*Hexanchus griseus*, *Cetorhinus maximus*, *Rhincodon 
 | **0302 89 10** | – – – De água doce | 8 | — |
 |  | – – – Outros: |  |  |
 |  | – – – – Peixes do género *Euthynnus*, exceto o merma-oriental *(Euthynnus affinis)*abrangido pela subposição 0302 49: |  |  |
-| **0302 89 21** | – – – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0302 89 21** | – – – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0302 89 29** | – – – – – Outros | 22 | — |
 |  | – – – – Cantarilhos (*Sebastes* spp.): |  |  |
 | **0302 89 31** | – – – – – Da espécie *Sebastes marinus* | 7,5 | — |
@@ -733,7 +733,7 @@ d) *Tubarões oceânicos (*Hexanchus griseus*, *Cetorhinus maximus*, *Rhincodon 
 | **0303 14 10** | – – – Das espécies *Oncorhynchus apache* ou *Oncorhynchus chrysogaster* | 9 | — |
 | **0303 14 20** | – – – Da espécie *Oncorhynchus mykiss*, com cabeça e guelras, evisceradas, pesando mais de 1,2 kg cada, ou descabeçadas, sem guelras, evisceradas, pesando mais de 1 kg cada | 12 | — |
 | **0303 14 90** | – – – Outros | 12 | — |
-| **0303 19 00** | – – **Outros** | 9 [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0303 19 00** | – – **Outros** | 9 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 |  | – **Tilápias (*Oreochromis* spp.), peixes-gato (bagres) (*Pangasius* spp., *Silurus* spp., *Clarias* spp., *Ictalurus* spp.), carpas (*Cyprinus* spp., *Carassius* spp., *Ctenopharyngodon idellus*, *Hypophthalmichthys* spp., *Cirrhinus* spp., *Mylopharyngodon piceus*, *Catla catla*, *Labeo* spp., *Osteochilus hasselti*, *Leptobarbus hoeveni*, *Megalobrama* spp.), enguias (*Anguilla* spp.), perca-do-nilo (*Lates niloticus*) e peixes cabeça-de-serpente (*Channa* spp.), exceto subprodutos comestíveis de peixes das subposições 0303 91 a 0303 99:** |  |  |
 | **0303 23 00** | – – **Tilápias (*Oreochromis* spp.)** | 8 | — |
 | **0303 24 00** | – – **Peixes-gato (Bagres) (*Pangasius* spp., *Silurus* spp., *Clarias* spp., *Ictalurus* spp.)** | 8 | — |
@@ -755,38 +755,38 @@ d) *Tubarões oceânicos (*Hexanchus griseus*, *Cetorhinus maximus*, *Rhincodon 
 | **0303 39 85** | – – – Outros | 15 | — |
 |  | – **Atuns (do género *Thunnus*), gaiado (bonito-listrado) (*Katsuwonus pelamis*), exceto subprodutos comestíveis de peixes das subposições 0303 91 a 0303 99:** |  |  |
 | **0303 41** | – – **Atum (Albacora-branca) (*Thunnus alalunga*):** |  |  |
-| **0303 41 10** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0303 41 10** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0303 41 90** | – – – Outros | 22 | — |
 | **0303 42** | – – **Atum (Albacora-laje) (*Thunnus albacares*):** |  |  |
-| **0303 42 20** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 20 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0303 42 20** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 20 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0303 42 90** | – – – Outros | 22 | — |
 | **0303 43** | – – **Gaiado (Bonito-listrado) (*Katsuwonus pelamis*):** |  |  |
-| **0303 43 10** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0303 43 10** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0303 43 90** | – – – Outros | 22 | — |
 | **0303 44** | – – **Atum (Albacora-bandolim) (*Thunnus obesus*):** |  |  |
-| **0303 44 10** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0303 44 10** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0303 44 90** | – – – Outros | 22 | — |
 | **0303 45** | – – **Atuns (Atuns-azuis) (*Thunnus thynnus*, *Thunnus orientalis*):** |  |  |
 |  | – – – Atum (Atum-azul) (*Thunnus thynnus*): |  |  |
-| **0303 45 12** | – – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0303 45 12** | – – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0303 45 18** | – – – – Outros | 22 | — |
 |  | – – – Atum (Atum-azul) (*Thunnus orientalis*): |  |  |
-| **0303 45 91** | – – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0303 45 91** | – – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0303 45 99** | – – – – Outros | 22 | — |
 | **0303 46** | – – **Atum (Atum-azul do sul) (*Thunnus maccoyii*):** |  |  |
-| **0303 46 10** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0303 46 10** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0303 46 90** | – – – Outros | 22 | — |
 | **0303 49** | – – **Outros:** |  |  |
-| **0303 49 20** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0303 49 20** | – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0303 49 85** | – – – Outros | 22 | — |
 |  | – **Arenques (*Clupea harengus*, *Clupea pallasii),* biqueirões (anchovas) (*Engraulis* spp.), sardinha (*Sardina pilchardus*) e sardinelas (*Sardinops* spp., *Sardinella* spp.) (sardinhas (*Sardina pilchardus, Sardinops* spp*., Sardinella* spp.)), espadilha (anchoveta) (*Sprattus sprattus*), sardas e cavalas (cavalinhas) (*Scomber scombrus*, *Scomber australasicus*, *Scomber japonicus*), cavalas-do-índico (*Rastrelliger* spp.), serras (*Scomberomorus* spp.), carapaus (*Trachurus* spp.), xaréus (*Caranx* spp.), cobia (bijupirá) (*Rachycentron canadum*), pampos-prateado (*Pampus* spp.), agulhão-do-japão (*Cololabis saira*), charros (*Decapterus* spp.), capelim (*Mallotus villosus*), espadarte (*Xiphias gladius*), merma-oriental (*Euthynnus affinis*), bonitos (*Sarda* spp.), espadins, marlins, veleiros (*Istiophoridae*), exceto subprodutos comestíveis de peixes das subposições 0303 91 a 0303 99:** |  |  |
-| **0303 51 00** | – – **Arenques (*Clupea harengus*, *Clupea pallasii*)** | [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0025) | — |
+| **0303 51 00** | – – **Arenques (*Clupea harengus*, *Clupea pallasii*)** | [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0025) | — |
 | **0303 53** | – – **Sardinha (*Sardina pilchardus*) e sardinelas (*Sardinops* spp., *Sardinella* spp.) (Sardinhas (*Sardina pilchardus*, *Sardinops* spp., *Sardinella* spp.)), espadilha (anchoveta) (*Sprattus sprattus*):** |  |  |
 | **0303 53 10** | – – – Sardinha da espécie *Sardina pilchardus* | 23 | — |
 | **0303 53 30** | – – – Sardinelas do género *Sardinops*; sardinelas (*Sardinella* spp.) | 15 | — |
-| **0303 53 90** | – – – Espadilha (Anchoveta) (*Sprattus sprattus*) | [(^5^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0026) | — |
+| **0303 53 90** | – – – Espadilha (Anchoveta) (*Sprattus sprattus*) | [(^5^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0026) | — |
 | **0303 54** | – – **Sardas e cavalas (Cavalinhas) (*Scomber scombrus, Scomber australasicus, Scomber japonicus*):** |  |  |
-| **0303 54 10** | – – – Das espécies *Scomber scombrus* ou *Scomber japonicus* | [(^6^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0027) | — |
+| **0303 54 10** | – – – Das espécies *Scomber scombrus* ou *Scomber japonicus* | [(^6^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0027) | — |
 | **0303 54 90** | – – – Da espécie *Scomber australasicus* | 15 | — |
 | **0303 55** | – – **Carapaus (*Trachurus* spp.):** |  |  |
 | **0303 55 10** | – – – Carapau (*Trachurus trachurus*) | 15 | — |
@@ -797,7 +797,7 @@ d) *Tubarões oceânicos (*Hexanchus griseus*, *Cetorhinus maximus*, *Rhincodon 
 | **0303 59** | – – **Outros:** |  |  |
 | **0303 59 10** | – – – Biqueirões (Anchovas) (*Engraulis* spp.) | 15 | — |
 |  | – – – Merma-oriental (*Euthynnus affinis*): |  |  |
-| **0303 59 21** | – – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0303 59 21** | – – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0303 59 29** | – – – – Outros | 22 | — |
 | **0303 59 90** | – – – Outros | 15 | — |
 |  | – **Peixes das famílias Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae e Muraenolepididae, exceto subprodutos comestíveis de peixes das subposições 0303 91 a 0303 99:** |  |  |
@@ -812,7 +812,7 @@ d) *Tubarões oceânicos (*Hexanchus griseus*, *Cetorhinus maximus*, *Rhincodon 
 | **0303 66 11** | – – – – Pescada-da-áfrica do sul (Merluza) (*Merluccius capensis*) e pescada-da-namíbia (Merluza) (*Merluccius paradoxus*) | 15 | — |
 | **0303 66 12** | – – – – Pescada-da-argentina (Merluza) (*Merluccius hubbsi*) | 15 | — |
 | **0303 66 13** | – – – – Pescada-da-nova zelândia (Merluza) (*Merluccius australis*) | 15 | — |
-| **0303 66 19** | – – – – Outros | 15 [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0303 66 19** | – – – – Outros | 15 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0303 66 90** | – – – Abróteas do género *Urophycis* | 15 | — |
 | **0303 67 00** | – – **Escamudo-do-alasca (Polaca-do-alasca) (*Theragra chalcogramma*)** | 15 | — |
 | **0303 68** | – – **Verdinhos (*Micromesistius poutassou*, *Micromesistius australis*):** |  |  |
@@ -840,12 +840,12 @@ d) *Tubarões oceânicos (*Hexanchus griseus*, *Cetorhinus maximus*, *Rhincodon 
 | **0303 89 10** | – – – De água doce | 8 | — |
 |  | – – – Outros: |  |  |
 |  | – – – – Peixes do género *Euthynnus*, exceto o merma-oriental *(Euthynnus affinis)* compreendido pela subposição 0303 59: |  |  |
-| **0303 89 21** | – – – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0303 89 21** | – – – – – Destinados à fabricação industrial dos produtos da posição 1604 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | 22 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0023) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0303 89 29** | – – – – – Outros | 22 | — |
 |  | – – – – Cantarilhos (*Sebastes* spp.): |  |  |
 | **0303 89 31** | – – – – – Da espécie *Sebastes marinus* | 7,5 | — |
 | **0303 89 39** | – – – – – Outros | 7,5 | — |
-| **0303 89 40** | – – – – Peixes da espécie *Orcynopsis unicolor* | [(^7^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0028) | — |
+| **0303 89 40** | – – – – Peixes da espécie *Orcynopsis unicolor* | [(^7^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0028) | — |
 | **0303 89 50** | – – – – Das espécies *Dentex dentex* e *Pagellus* spp | 15 | — |
 | **0303 89 55** | – – – – Dourada (*Sparus aurata*) | 15 | — |
 | **0303 89 60** | – – – – Xaputas (*Brama* spp.) | 15 | — |
@@ -854,7 +854,7 @@ d) *Tubarões oceânicos (*Hexanchus griseus*, *Cetorhinus maximus*, *Rhincodon 
 | **0303 89 90** | – – – – Outros | 15 | — |
 |  | – **Fígados, ovas, gónadas masculinas, barbatanas, cabeças, caudas, bexigas-natatórias e outros subprodutos comestíveis de peixes:** |  |  |
 | **0303 91** | – – **Fígados, ovas e gónadas masculinas:** |  |  |
-| **0303 91 10** | – – – Ovas e gónadas masculinas de peixe, destinado à produção de ácido desoxiribonucleico ou de sulfato de protamina [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0022) | Isenção | — |
+| **0303 91 10** | – – – Ovas e gónadas masculinas de peixe, destinado à produção de ácido desoxiribonucleico ou de sulfato de protamina [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0022) | Isenção | — |
 | **0303 91 90** | – – – Outros | 10 | — |
 | **0303 92 00** | – – **Barbatanas de tubarão** | 8 | — |
 | **0303 99 00** | – – **Outros** | 10 | — |
@@ -903,8 +903,8 @@ d) *Tubarões oceânicos (*Hexanchus griseus*, *Cetorhinus maximus*, *Rhincodon 
 | **0304 59** | – – **Outros:** |  |  |
 | **0304 59 10** | – – – Peixes de água doce | 8 | — |
 |  | – – – Outros: |  |  |
-| **0304 59 50** | – – – – Lombos de arenque | [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0025) | — |
-| **0304 59 90** | – – – – Outros | 15 [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0304 59 50** | – – – – Lombos de arenque | [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0025) | — |
+| **0304 59 90** | – – – – Outros | 15 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 |  | – **Filetes (filés) de tilápias (*Oreochromis* spp.), peixes-gato (bagres) (*Pangasius* spp., *Silurus* spp., *Clarias* spp., *Ictalurus* spp.), carpas (*Cyprinus* spp., *Carassius* spp., *Ctenopharyngodon idellus*, *Hypophthalmichthys* spp., *Cirrhinus* spp., *Mylopharyngodon piceus*, *Catla catla*, *Labeo* spp., *Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama* spp.), enguias (*Anguilla* spp.), perca-do-nilo (*Lates niloticus*) e peixes cabeça-de-serpente (*Channa* spp.), congelados:** |  |  |
 | **0304 61 00** | – – **Tilápias (*Oreochromis* spp.)** | 9 | — |
 | **0304 62 00** | – – **Peixes-gato (Bagres) (*Pangasius* spp., *Silurus* spp., *Clarias* spp., *Ictalurus* spp.)** | 9 | — |
@@ -962,7 +962,7 @@ d) *Tubarões oceânicos (*Hexanchus griseus*, *Cetorhinus maximus*, *Rhincodon 
 | **0304 89 41** | – – – – – Da espécie *Scomber australasicus* | 15 | — |
 | **0304 89 49** | – – – – – Outros | 15 | — |
 | **0304 89 60** | – – – – Tamboris (*Lophius* spp.) | 15 | — |
-| **0304 89 90** | – – – – Outros | 15 [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0304 89 90** | – – – – Outros | 15 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 |  | – **Outros, congelados:** |  |  |
 | **0304 91 00** | – – **Espadarte (*Xiphias gladius*)** | 7,5 | — |
 | **0304 92 00** | – – **Marlongas (Merluza negra e merluza antártica) (*Dissostichus* spp.)** | 7,5 | — |
@@ -995,7 +995,7 @@ d) *Tubarões oceânicos (*Hexanchus griseus*, *Cetorhinus maximus*, *Rhincodon 
 |  | – – – Outros: |  |  |
 | **0304 99 21** | – – – – Peixes de água doce | 8 | — |
 |  | – – – – Outros: |  |  |
-| **0304 99 23** | – – – – – Arenques (*Clupea harengus*, *Clupea pallasii*) | [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0025) | — |
+| **0304 99 23** | – – – – – Arenques (*Clupea harengus*, *Clupea pallasii*) | [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0025) | — |
 | **0304 99 29** | – – – – – Cantarilhos (*Sebastes* spp.) | 8 | — |
 | **0304 99 55** | – – – – – Areeiros (*Lepidorhombus* spp.) | 15 | — |
 | **0304 99 61** | – – – – – Xaputas (*Brama* spp.) | 15 | — |
@@ -1028,11 +1028,11 @@ d) *Tubarões oceânicos (*Hexanchus griseus*, *Cetorhinus maximus*, *Rhincodon 
 | **0305 49 80** | – – – Outros | 14 | — |
 |  | – **Peixes secos, exceto subprodutos comestíveis de peixes, mesmo salgados, mas não fumados (defumados):** |  |  |
 | **0305 51** | – – **Bacalhau-do-atlântico (*Gadus morhua*), bacalhau-da-gronelândia (*Gadus ogac*) e bacalhau-do-pacífico (*Gadus macrocephalus*):** |  |  |
-| **0305 51 10** | – – – Secos, não salgados | 13 [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
-| **0305 51 90** | – – – Secos e salgados | 13 [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0305 51 10** | – – – Secos, não salgados | 13 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0305 51 90** | – – – Secos e salgados | 13 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0305 52 00** | – – **Tilápias (*Oreochromis* spp.), peixes-gato (bagres) (*Pangasius* spp., *Silurus* spp., *Clarias* spp., *Ictalurus* spp.), carpas (*Cyprinus* spp., *Carassius* spp., *Ctenopharyngodon idellus*, *Hypophthalmichthys* spp., *Cirrhinus* spp., *Mylopharyngodon piceus*, *Catla catla*, *Labeo* spp., *Osteochilus hasselti*, *Leptobarbus hoeveni*, *Megalobrama* spp.), enguias (*Anguilla* spp.), perca-do-nilo (*Lates niloticus*) e peixes cabeça-de-serpente (*Channa* spp.)** | 12 | — |
 | **0305 53** | – – **Peixes das famílias Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae e Muraenolepididae, exceto bacalhau (*Gadus morhua*, *Gadus ogac*, *Gadus macrocephalus*):** |  |  |
-| **0305 53 10** | – – – Bacalhau-polar (*Boreogadus saida)* | 13 [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0305 53 10** | – – – Bacalhau-polar (*Boreogadus saida)* | 13 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0305 53 90** | – – – Outros | 12 | — |
 | **0305 54** | – – **Arenques (*Clupea harengus*, *Clupea pallasii),* biqueirões (anchovas) (*Engraulis* spp.), sardinha (*Sardina pilchardus*) e sardinelas (*Sardinops* spp., *Sardinella* spp.) (sardinhas (*Sardina pilchardus, Sardinops* spp*., Sardinella* spp.)), espadilha (anchoveta) (*Sprattus sprattus*), sardas e cavalas (cavalinhas) (*Scomber scombrus*, *Scomber australasicus*, *Scomber japonicus*), cavalas-do-índico (*Rastrelliger* spp.), serras (*Scomberomorus* spp.), carapaus (*Trachurus* spp.), xaréus (*Caranx* spp.), cobia (bijupirá) (*Rachycentron canadum*), pampos-prateado (*Pampus* spp.), agulhão-do-japão (*Cololabis saira*), charros (*Decapterus* spp.), capelim (*Mallotus villosus*), espadarte (*Xiphias gladius*), merma-oriental (*Euthynnus affinis*), bonitos (*Sarda* spp.), espadins, marlins, veleiros (*Istiophoridae*):** |  |  |
 | **0305 54 30** | – – – Arenques (*Clupea harengus*, *Clupea pallasii*) | 12 | — |
@@ -1043,18 +1043,18 @@ d) *Tubarões oceânicos (*Hexanchus griseus*, *Cetorhinus maximus*, *Rhincodon 
 | **0305 59 85** | – – – Outros | 12 | — |
 |  | – **Peixes salgados, não secos nem fumados (defumados) e peixes em salmoura, exceto subprodutos comestíveis de peixes:** |  |  |
 | **0305 61 00** | – – **Arenques (*Clupea harengus*, *Clupea pallasii*)** | 12 | — |
-| **0305 62 00** | – – **Bacalhau-do-atlântico (*Gadus morhua)*, bacalhau-da-gronelândia (*Gadus ogac)* e bacalhau-do-pacífico (*Gadus macrocephalus*)** | 13 [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0305 62 00** | – – **Bacalhau-do-atlântico (*Gadus morhua)*, bacalhau-da-gronelândia (*Gadus ogac)* e bacalhau-do-pacífico (*Gadus macrocephalus*)** | 13 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0305 63 00** | – – **Biqueirões (Anchovas) (*Engraulis* spp.)** | 10 | — |
 | **0305 64 00** | – – **Tilápias (*Oreochromis* spp.), peixes-gato (bagres) (*Pangasius* spp., *Silurus* spp., *Clarias* spp., *Ictalurus* spp.), carpas (*Cyprinus* spp., *Carassius* spp., *Ctenopharyngodon idellus*, *Hypophthalmichthys* spp., *Cirrhinus* spp., *Mylopharyngodon piceus*, *Catla catla*, *Labeo* spp., *Osteochilus hasselti*, *Leptobarbus hoeveni*, *Megalobrama* spp.), enguias (*Anguilla* spp.), perca-do-nilo (*Lates niloticus*) e peixes cabeça-de-serpente (*Channa* spp.)** | 12 | — |
 | **0305 69** | – – **Outros:** |  |  |
-| **0305 69 10** | – – – Bacalhau-polar (*Boreogadus saida)* | 13 [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0305 69 10** | – – – Bacalhau-polar (*Boreogadus saida)* | 13 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0305 69 30** | – – – Alabote-do-atlântico (Linguado-gigante) (*Hippoglossus hippoglossus*) | 15 | — |
 | **0305 69 50** | – – – Salmões-do-pacífico (*Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou e Oncorhynchus rhodurus*), salmão-do-atlântico (*Salmo salar*) e salmão-do-danúbio (*Hucho hucho*) | 11 | — |
 | **0305 69 80** | – – – Outros | 12 | — |
 |  | – **Barbatanas, cabeças, caudas, bexigas-natatórias e outros subprodutos comestíveis de peixes:** |  |  |
 | **0305 71 00** | – – **Barbatanas de tubarão** | 12 | — |
 | **0305 72 00** | – – **Cabeças, caudas e bexigas-natatórias, de peixes** | 13 | — |
-| **0305 79 00** | – – **Outros** | 13 [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
+| **0305 79 00** | – – **Outros** | 13 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0024) | — |
 | **0306** | **Crustáceos, mesmo com casca, vivos, frescos, refrigerados, congelados, secos, salgados ou em salmoura; crustáceos, mesmo com casca, fumados (defumados), mesmo cozidos antes ou durante a defumação; crustáceos com casca, cozidos em água ou vapor, mesmo refrigerados, congelados, secos, salgados ou em salmoura:** |  |  |
 |  | – **Congelados:** |  |  |
 | **0306 11** | – – **Lagostas (*Palinurus* spp., *Panulirus* spp., *Jasus* spp.):** |  |  |
@@ -1304,10 +1304,10 @@ ii) *o sal ou os produtos químicos não estejam a ser utilizados em níveis sup
 | **0402 10** | – **Em pó, grânulos ou outras formas sólidas, com um teor, em peso, de matérias gordas, não superior a 1,5 %:** |  |  |
 |  | – – Sem adição de açúcar ou de outros edulcorantes: |  |  |
 | **0402 10 11** | – – – Em embalagens imediatas de conteúdo líquido não superior a 2,5 kg | 125,4 €/100 kg/net | — |
-| **0402 10 19** | – – – Outros | 118,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0402 10 19** | – – – Outros | 118,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
 |  | – – Outros: |  |  |
-| **0402 10 91** | – – – Em embalagens imediatas de conteúdo líquido não superior a 2,5 kg | 1,19 €/kg + 27,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0402 10 99** | – – – Outros | 1,19 €/kg + 21 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0402 10 91** | – – – Em embalagens imediatas de conteúdo líquido não superior a 2,5 kg | 1,19 €/kg + 27,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0402 10 99** | – – – Outros | 1,19 €/kg + 21 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
 |  | – **Em pó, grânulos ou outras formas sólidas, com um teor, em peso, de matérias gordas, superior a 1,5 %:** |  |  |
 | **0402 21** | – – **Sem adição de açúcar ou de outros edulcorantes:** |  |  |
 |  | – – – De teor, em peso, de matérias gordas, não superior a 27 %: |  |  |
@@ -1318,13 +1318,13 @@ ii) *o sal ou os produtos químicos não estejam a ser utilizados em níveis sup
 | **0402 21 99** | – – – – Outros | 161,9 €/100 kg/net | — |
 | **0402 29** | – – **Outros:** |  |  |
 |  | – – – De teor, em peso, de matérias gordas, não superior a 27 %: |  |  |
-| **0402 29 11** | – – – – Leites especiais, denominados “para lactentes”, em recipientes hermeticamente fechados, de conteúdo líquido não superior a 500 g, de teor, em peso, de matérias gordas, superior a 10 % | 1,31 €/kg + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0402 29 11** | – – – – Leites especiais, denominados “para lactentes”, em recipientes hermeticamente fechados, de conteúdo líquido não superior a 500 g, de teor, em peso, de matérias gordas, superior a 10 % | 1,31 €/kg + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
 |  | – – – – Outros: |  |  |
-| **0402 29 15** | – – – – – Em embalagens imediatas de conteúdo líquido não superior a 2,5 kg | 1,31 €/kg + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0402 29 19** | – – – – – Outros | 1,31 €/kg + 16,8 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0402 29 15** | – – – – – Em embalagens imediatas de conteúdo líquido não superior a 2,5 kg | 1,31 €/kg + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0402 29 19** | – – – – – Outros | 1,31 €/kg + 16,8 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
 |  | – – – De teor, em peso, de matérias gordas, superior a 27 %: |  |  |
-| **0402 29 91** | – – – – Em embalagens imediatas de conteúdo líquido não superior a 2,5 kg | 1,62 €/kg + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0402 29 99** | – – – – Outros | 1,62 €/kg + 16,8 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0402 29 91** | – – – – Em embalagens imediatas de conteúdo líquido não superior a 2,5 kg | 1,62 €/kg + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0402 29 99** | – – – – Outros | 1,62 €/kg + 16,8 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
 |  | – **Outros:** |  |  |
 | **0402 91** | – – **Sem adição de açúcar ou de outros edulcorantes:** |  |  |
 | **0402 91 10** | – – – De teor, em peso, de matérias gordas, não superior a 8 % | 34,7 €/100 kg/net | — |
@@ -1338,11 +1338,11 @@ ii) *o sal ou os produtos químicos não estejam a ser utilizados em níveis sup
 | **0402 99** | – – **Outros:** |  |  |
 | **0402 99 10** | – – – De teor, em peso, de matérias gordas, não superior a 9,5 % | 57,2 €/100 kg/net | — |
 |  | – – – De teor, em peso, de matérias gordas, superior a 9,5 %, mas não superior a 45 %: |  |  |
-| **0402 99 31** | – – – – Em embalagens imediatas de conteúdo líquido não superior a 2,5 kg | 1,08 €/kg + 19,4 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0402 99 39** | – – – – Outros | 1,08 €/kg + 18,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0402 99 31** | – – – – Em embalagens imediatas de conteúdo líquido não superior a 2,5 kg | 1,08 €/kg + 19,4 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0402 99 39** | – – – – Outros | 1,08 €/kg + 18,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
 |  | – – – De teor, em peso, de matérias gordas, superior a 45 %: |  |  |
-| **0402 99 91** | – – – – Em embalagens imediatas de conteúdo líquido não superior a 2,5 kg | 1,81 €/kg + 19,4 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0402 99 99** | – – – – Outros | 1,81 €/kg + 18,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0402 99 91** | – – – – Em embalagens imediatas de conteúdo líquido não superior a 2,5 kg | 1,81 €/kg + 19,4 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0402 99 99** | – – – – Outros | 1,81 €/kg + 18,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
 | **0403** | **Iogurte; leitelho, leite e nata (creme de leite) coalhados, quefir e outros leites e natas (cremes de leite) fermentados ou acidificados, mesmo concentrados ou adicionados de açúcar ou de outros edulcorantes, ou aromatizados ou adicionados de fruta ou de cacau:** |  |  |
 | **0403 20** | – **Iogurte:** |  |  |
 |  | – – Não aromatizado, nem adicionado de fruta, cacau, chocolate, especiarias, café ou extrato de café, plantas, partes de plantas, cereais ou produtos de padaria: |  |  |
@@ -1351,12 +1351,12 @@ ii) *o sal ou os produtos químicos não estejam a ser utilizados em níveis sup
 | **0403 20 13** | – – – – Superior a 3 %, mas não superior a 6 % | 24,4 €/100 kg/net | — |
 | **0403 20 19** | – – – – Superior a 6 % | 59,2 €/100 kg/net | — |
 |  | – – – Outros, de teor, em peso, de matérias gordas: |  |  |
-| **0403 20 31** | – – – – Não superior a 3 % | 0,17 €/kg + 21,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0403 20 33** | – – – – Superior a 3 %, mas não superior a 6 % | 0,20 €/kg + 21,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0403 20 39** | – – – – Superior a 6 % | 0,54 €/kg + 21,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0403 20 31** | – – – – Não superior a 3 % | 0,17 €/kg + 21,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0403 20 33** | – – – – Superior a 3 %, mas não superior a 6 % | 0,20 €/kg + 21,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0403 20 39** | – – – – Superior a 6 % | 0,54 €/kg + 21,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
 |  | – – Com adição de chocolate, especiarias, café ou extrato de café, plantas, partes de plantas, cereais ou produtos de padaria: |  |  |
 | **0403 20 41** | – – – Que contenham, em peso, menos de 1,5 % de matérias gordas provenientes do leite, 5 % de sacarose (incluído o açúcar invertido) ou de isoglicose, 5 % de glicose ou amido ou fécula | 12,8 | — |
-| **0403 20 49** | – – – Outros | 7,6 + EA [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0032) | — |
+| **0403 20 49** | – – – Outros | 7,6 + EA [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0032) | — |
 |  | – – Outros, aromatizados ou adicionados de frutas ou de cacau: |  |  |
 |  | – – – Em pó, grânulos ou outras formas sólidas, de teor, em peso, de matérias gordas provenientes do leite: |  |  |
 | **0403 20 51** | – – – – Não superior a 1,5 % | 8,3 + 95 €/100 kg/net | — |
@@ -1374,18 +1374,18 @@ ii) *o sal ou os produtos químicos não estejam a ser utilizados em níveis sup
 | **0403 90 13** | – – – – – Superior a 1,5 %, mas não superior a 27 % | 135,7 €/100 kg/net | — |
 | **0403 90 19** | – – – – – Superior a 27 % | 167,2 €/100 kg/net | — |
 |  | – – – – Outros, de teor, em peso, de matérias gordas: |  |  |
-| **0403 90 31** | – – – – – Não superior a 1,5 % | 0,95 €/kg + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0403 90 33** | – – – – – Superior a 1,5 %, mas não superior a 27 % | 1,31 €/kg + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0403 90 39** | – – – – – Superior a 27 % | 1,62 €/kg + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0403 90 31** | – – – – – Não superior a 1,5 % | 0,95 €/kg + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0403 90 33** | – – – – – Superior a 1,5 %, mas não superior a 27 % | 1,31 €/kg + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0403 90 39** | – – – – – Superior a 27 % | 1,62 €/kg + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
 |  | – – – Outros: |  |  |
 |  | – – – – Sem adição de açúcar ou de outros edulcorantes e de teor, em peso, de matérias gordas: |  |  |
 | **0403 90 51** | – – – – – Não superior a 3 % | 20,5 €/100 kg/net | — |
 | **0403 90 53** | – – – – – Superior a 3 %, mas não superior a 6 % | 24,4 €/100 kg/net | — |
 | **0403 90 59** | – – – – – Superior a 6 % | 59,2 €/100 kg/net | — |
 |  | – – – – Outros, de teor, em peso, de matérias gordas: |  |  |
-| **0403 90 61** | – – – – – Não superior a 3 % | 0,17 €/kg + 21,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0403 90 63** | – – – – – Superior a 3 %, mas não superior a 6 % | 0,20 €/kg + 21,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0403 90 69** | – – – – – Superior a 6 % | 0,54 €/kg + 21,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0403 90 61** | – – – – – Não superior a 3 % | 0,17 €/kg + 21,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0403 90 63** | – – – – – Superior a 3 %, mas não superior a 6 % | 0,20 €/kg + 21,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0403 90 69** | – – – – – Superior a 6 % | 0,54 €/kg + 21,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
 |  | – – Aromatizados ou adicionados de frutas ou de cacau: |  |  |
 |  | – – – Em pó, grânulos ou outras formas sólidas, de teor, em peso, de matérias gordas provenientes do leite: |  |  |
 | **0403 90 71** | – – – – Não superior a 1,5 % | 8,3 + 95 €/100 kg/net | — |
@@ -1409,17 +1409,17 @@ ii) *o sal ou os produtos químicos não estejam a ser utilizados em níveis sup
 | **0404 10 16** | – – – – – Superior a 27 % | 167,2 €/100 kg/net | — |
 |  | – – – Outros, de teor, em peso, de proteínas (teor em azoto × 6,38): |  |  |
 |  | – – – – Não superior a 15 % e de teor, em peso, de matérias gordas: |  |  |
-| **0404 10 26** | – – – – – Não superior a 1,5 % | 0,07 €/kg/net + 16,8 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0404 10 28** | – – – – – Superior a 1,5 %, mas não superior a 27 % | 1,31 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0404 10 32** | – – – – – Superior a 27 % | 1,62 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0404 10 26** | – – – – – Não superior a 1,5 % | 0,07 €/kg/net + 16,8 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0404 10 28** | – – – – – Superior a 1,5 %, mas não superior a 27 % | 1,31 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0404 10 32** | – – – – – Superior a 27 % | 1,62 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
 |  | – – – – Superior a 15 % e de teor, em peso, de matérias gordas: |  |  |
-| **0404 10 34** | – – – – – Não superior a 1,5 % | 0,95 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0404 10 36** | – – – – – Superior a 1,5 %, mas não superior a 27 % | 1,31 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0404 10 38** | – – – – – Superior a 27 % | 1,62 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0404 10 34** | – – – – – Não superior a 1,5 % | 0,95 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0404 10 36** | – – – – – Superior a 1,5 %, mas não superior a 27 % | 1,31 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0404 10 38** | – – – – – Superior a 27 % | 1,62 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
 |  | – – Outros: |  |  |
 |  | – – – Sem adição de açúcar ou de outros edulcorantes e de teor, em peso, de proteínas (teor em azoto × 6,38): |  |  |
 |  | – – – – Não superior a 15 % e de teor, em peso, de matérias gordas: |  |  |
-| **0404 10 48** | – – – – – Não superior a 1,5 % | 0,07 €/kg/net [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0033) | — |
+| **0404 10 48** | – – – – – Não superior a 1,5 % | 0,07 €/kg/net [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0033) | — |
 | **0404 10 52** | – – – – – Superior a 1,5 %, mas não superior a 27 % | 135,7 €/100 kg/net | — |
 | **0404 10 54** | – – – – – Superior a 27 % | 167,2 €/100 kg/net | — |
 |  | – – – – Superior a 15 % e de teor, em peso, de matérias gordas: |  |  |
@@ -1428,129 +1428,129 @@ ii) *o sal ou os produtos químicos não estejam a ser utilizados em níveis sup
 | **0404 10 62** | – – – – – Superior a 27 % | 167,2 €/100 kg/net | — |
 |  | – – – Outros, de teor, em peso, de proteínas (teor em azoto × 6,38): |  |  |
 |  | – – – – Não superior a 15 % e de teor, em peso, de matérias gordas: |  |  |
-| **0404 10 72** | – – – – – Não superior a 1,5 % | 0,07 €/kg/net + 16,8 €/100 kg/net [(^5^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0034) | — |
-| **0404 10 74** | – – – – – Superior a 1,5 %, mas não superior a 27 % | 1,31 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0404 10 76** | – – – – – Superior a 27 % | 1,62 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0404 10 72** | – – – – – Não superior a 1,5 % | 0,07 €/kg/net + 16,8 €/100 kg/net [(^5^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0034) | — |
+| **0404 10 74** | – – – – – Superior a 1,5 %, mas não superior a 27 % | 1,31 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0404 10 76** | – – – – – Superior a 27 % | 1,62 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
 |  | – – – – Superior a 15 % e de teor, em peso, de matérias gordas: |  |  |
-| **0404 10 78** | – – – – – Não superior a 1,5 % | 0,95 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0404 10 82** | – – – – – Superior a 1,5 %, mas não superior a 27 % | 1,31 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0404 10 84** | – – – – – Superior a 27 % | 1,62 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0404 10 78** | – – – – – Não superior a 1,5 % | 0,95 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0404 10 82** | – – – – – Superior a 1,5 %, mas não superior a 27 % | 1,31 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0404 10 84** | – – – – – Superior a 27 % | 1,62 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
 | **0404 90** | – **Outros:** |  |  |
 |  | – – Sem adição de açúcar ou de outros edulcorantes e de teor, em peso, de matérias gordas: |  |  |
 | **0404 90 21** | – – – Não superior a 1,5 % | 100,4 €/100 kg/net | — |
 | **0404 90 23** | – – – Superior a 1,5 %, mas não superior a 27 % | 135,7 €/100 kg/net | — |
 | **0404 90 29** | – – – Superior a 27 % | 167,2 €/100 kg/net | — |
 |  | – – Outros, de teor, em peso, de matérias gordas: |  |  |
-| **0404 90 81** | – – – Não superior a 1,5 % | 0,95 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0404 90 83** | – – – Superior a 1,5 %, mas não superior a 27 % | 1,31 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
-| **0404 90 89** | – – – Superior a 27 % | 1,62 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0404 90 81** | – – – Não superior a 1,5 % | 0,95 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0404 90 83** | – – – Superior a 1,5 %, mas não superior a 27 % | 1,31 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
+| **0404 90 89** | – – – Superior a 27 % | 1,62 €/kg/net + 22 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0031) | — |
 | **0405** | **Manteiga e outras matérias gordas provenientes do leite; pasta de barrar (espalhar) de produtos provenientes do leite:** |  |  |
 | **0405 10** | – **Manteiga:** |  |  |
 |  | – – De teor, em peso, de matérias gordas, não superior a 85 %: |  |  |
 |  | – – – Manteiga natural: |  |  |
-| **0405 10 11** | – – – – Em embalagens imediatas de conteúdo líquido não superior a 1 kg | 189,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0405 10 19** | – – – – Outro | 189,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0405 10 30** | – – – Manteiga recombinada | 189,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0405 10 50** | – – – Manteiga de soro de leite | 189,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0405 10 90** | – – Outro | 231,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0405 10 11** | – – – – Em embalagens imediatas de conteúdo líquido não superior a 1 kg | 189,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0405 10 19** | – – – – Outro | 189,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0405 10 30** | – – – Manteiga recombinada | 189,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0405 10 50** | – – – Manteiga de soro de leite | 189,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0405 10 90** | – – Outro | 231,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
 | **0405 20** | – **Pasta de barrar (espalhar) de produtos provenientes do leite:** |  |  |
-| **0405 20 10** | – – De teor, em peso, de matérias gordas, igual ou superior a 39 %, mas inferior a 60 % | 9 + EA [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0032) | — |
-| **0405 20 30** | – – De teor, em peso, de matérias gordas, igual ou superior a 60 %, mas não superior a 75 % | 9 + EA [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0032) | — |
+| **0405 20 10** | – – De teor, em peso, de matérias gordas, igual ou superior a 39 %, mas inferior a 60 % | 9 + EA [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0032) | — |
+| **0405 20 30** | – – De teor, em peso, de matérias gordas, igual ou superior a 60 %, mas não superior a 75 % | 9 + EA [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0032) | — |
 | **0405 20 90** | – – De teor, em peso, de matérias gordas, superior a 75 %, mas inferior a 80 % | 189,6 €/100 kg/net | — |
 | **0405 90** | – **Outras:** |  |  |
-| **0405 90 10** | – – De teor, em peso, de matérias gordas, igual ou superior a 99,3 % e de teor, em peso, de água, não superior a 0,5 % | 231,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0405 90 90** | – – Outras | 231,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0405 90 10** | – – De teor, em peso, de matérias gordas, igual ou superior a 99,3 % e de teor, em peso, de água, não superior a 0,5 % | 231,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0405 90 90** | – – Outras | 231,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
 | **0406** | **Queijos e requeijão:** |  |  |
 | **0406 10** | – **Queijos frescos (não curados), incluindo o queijo de soro de leite e o requeijão:** |  |  |
 |  | – – De teor, em peso, de matérias gordas, não superior a 40 %: |  |  |
-| **0406 10 30** | – – – Mozarela, mesmo num líquido | 185,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 10 50** | – – – Outros | 185,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 10 80** | – – Outros | 221,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 20 00** | – **Queijos ralados ou em pó, de qualquer tipo** | 188,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 10 30** | – – – Mozarela, mesmo num líquido | 185,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 10 50** | – – – Outros | 185,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 10 80** | – – Outros | 221,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 20 00** | – **Queijos ralados ou em pó, de qualquer tipo** | 188,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
 | **0406 30** | – **Queijos fundidos, exceto ralados ou em pó:** |  |  |
-| **0406 30 10** | – – Em cuja fabricação apenas entrem os queijos Emmental, Gruyère, Appenzell e, eventualmente, a título adicional, Glaris com ervas (denominado Shabziger), acondicionados para venda a retalho, de teor de matérias gordas, em peso da matéria seca, inferior ou igual a 56 % | 144,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 30 10** | – – Em cuja fabricação apenas entrem os queijos Emmental, Gruyère, Appenzell e, eventualmente, a título adicional, Glaris com ervas (denominado Shabziger), acondicionados para venda a retalho, de teor de matérias gordas, em peso da matéria seca, inferior ou igual a 56 % | 144,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
 |  | – – Outros: |  |  |
 |  | – – – De teor, em peso, de matérias gordas, não superior a 36 % e de teor de matérias gordas, em peso, da matéria seca: |  |  |
-| **0406 30 31** | – – – – Não superior a 48 % | 139,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 30 39** | – – – – Superior a 48 % | 144,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 30 90** | – – – De teor, em peso, de matérias gordas, superior a 36 % | 215 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 30 31** | – – – – Não superior a 48 % | 139,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 30 39** | – – – – Superior a 48 % | 144,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 30 90** | – – – De teor, em peso, de matérias gordas, superior a 36 % | 215 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
 | **0406 40** | – **Queijos de pasta azul (mofada) e outros queijos que apresentem veios obtidos utilizando *Penicillium roqueforti*:** |  |  |
-| **0406 40 10** | – – Roquefort | 140,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 40 50** | – – Gorgonzola | 140,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 40 90** | – – Outros | 140,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 40 10** | – – Roquefort | 140,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 40 50** | – – Gorgonzola | 140,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 40 90** | – – Outros | 140,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
 | **0406 90** | – **Outros queijos:** |  |  |
-| **0406 90 01** | – – Destinados à transformação [(^6^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0035) | 167,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 01** | – – Destinados à transformação [(^6^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0035) | 167,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
 |  | – – Outros: |  |  |
-| **0406 90 13** | – – – Emmental | 171,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 15** | – – – Gruyère, Sbrinz | 171,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 17** | – – – Bergkäse, Appenzell | 171,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 18** | – – – Fromage Fribourgeois, Vacherin Mont d'Or e Tête de Moine | 171,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 21** | – – – Cheddar | 167,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 23** | – – – Edam | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 25** | – – – Tilsit | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 29** | – – – Kashkaval | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 32** | – – – Feta | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 35** | – – – Kefalo-Tyri | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 37** | – – – Finlandia | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 39** | – – – Jarlsberg | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 13** | – – – Emmental | 171,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 15** | – – – Gruyère, Sbrinz | 171,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 17** | – – – Bergkäse, Appenzell | 171,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 18** | – – – Fromage Fribourgeois, Vacherin Mont d'Or e Tête de Moine | 171,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 21** | – – – Cheddar | 167,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 23** | – – – Edam | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 25** | – – – Tilsit | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 29** | – – – Kashkaval | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 32** | – – – Feta | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 35** | – – – Kefalo-Tyri | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 37** | – – – Finlandia | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 39** | – – – Jarlsberg | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
 |  | – – – Outros: |  |  |
-| **0406 90 50** | – – – – Queijos de ovelha ou búfala, em recipientes com salmoura ou noutros de pele de ovelha ou de cabra | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 50** | – – – – Queijos de ovelha ou búfala, em recipientes com salmoura ou noutros de pele de ovelha ou de cabra | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
 |  | – – – – Outros: |  |  |
 |  | – – – – – De teor, em peso, de matérias gordas, não superior a 40 % e de teor, em peso, de água, na matéria não gorda: |  |  |
 |  | – – – – – – Não superior a 47 %: |  |  |
 | **0406 90 61** | – – – – – – – Grana Padano, Parmigiano Reggiano | 188,2 €/100 kg/net | — |
-| **0406 90 63** | – – – – – – – Fiore Sardo, Pecorino | 188,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 69** | – – – – – – – Outros | 188,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 63** | – – – – – – – Fiore Sardo, Pecorino | 188,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 69** | – – – – – – – Outros | 188,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
 |  | – – – – – – Superior a 47 %, mas não superior a 72 %: |  |  |
-| **0406 90 73** | – – – – – – – Provolone | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 74** | – – – – – – – Maasdam | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 75** | – – – – – – – Asiago, Caciocavallo, Montasio, Ragusano | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 76** | – – – – – – – Danbo, Fontal, Fontina, Fynbo, Havarti, Maribo, Samsø | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 78** | – – – – – – – Gouda | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 79** | – – – – – – – Esrom, Italico, Kernhem, Saint-Nectaire, Saint-Paulin, Taleggio | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 81** | – – – – – – – Cantal, Cheshire, Wensleydale, Lancashire, Double Gloucester, Blarney, Colby, Monterey | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 82** | – – – – – – – Camembert | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 84** | – – – – – – – Brie | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 73** | – – – – – – – Provolone | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 74** | – – – – – – – Maasdam | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 75** | – – – – – – – Asiago, Caciocavallo, Montasio, Ragusano | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 76** | – – – – – – – Danbo, Fontal, Fontina, Fynbo, Havarti, Maribo, Samsø | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 78** | – – – – – – – Gouda | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 79** | – – – – – – – Esrom, Italico, Kernhem, Saint-Nectaire, Saint-Paulin, Taleggio | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 81** | – – – – – – – Cantal, Cheshire, Wensleydale, Lancashire, Double Gloucester, Blarney, Colby, Monterey | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 82** | – – – – – – – Camembert | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 84** | – – – – – – – Brie | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
 | **0406 90 85** | – – – – – – – Kefalograviera, Kasseri | 151 €/100 kg/net | — |
 |  | – – – – – – – Outros queijos, de teor, em peso, de água, na matéria não gorda: |  |  |
-| **0406 90 86** | – – – – – – – – Superior a 47 %, mas não superior a 52 % | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 89** | – – – – – – – – Superior a 52 %, mas não superior a 62 % | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 92** | – – – – – – – – Superior a 62 %, mas não superior a 72 % | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 93** | – – – – – – Superior a 72 % | 185,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0406 90 99** | – – – – – Outros | 221,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 86** | – – – – – – – – Superior a 47 %, mas não superior a 52 % | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 89** | – – – – – – – – Superior a 52 %, mas não superior a 62 % | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 92** | – – – – – – – – Superior a 62 %, mas não superior a 72 % | 151 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 93** | – – – – – – Superior a 72 % | 185,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0406 90 99** | – – – – – Outros | 221,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
 | **0407** | **Ovos de aves, com casca, frescos, conservados ou cozidos:** |  |  |
 |  | – **Ovos fertilizados destinados à incubação:** |  |  |
-| **0407 11 00** | – – **De aves da espécie *Gallus domesticus*** [(^7^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0036) | 35 €/1 000 p/st | p/st |
+| **0407 11 00** | – – **De aves da espécie *Gallus domesticus*** [(^7^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0036) | 35 €/1 000 p/st | p/st |
 | **0407 19** | – – **Outros:** |  |  |
-|  | – – – De aves domésticas, exceto da espécie *Gallus domesticus* [(^7^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0036): |  |  |
+|  | – – – De aves domésticas, exceto da espécie *Gallus domesticus* [(^7^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0036): |  |  |
 | **0407 19 11** | – – – – De peruas ou de gansas | 105 €/1 000 p/st | p/st |
 | **0407 19 19** | – – – – Outros | 35 €/1 000 p/st | p/st |
 | **0407 19 90** | – – – Outros | 7,7 | p/st |
 |  | – **Outros ovos frescos:** |  |  |
-| **0407 21 00** | – – **De aves da espécie *Gallus domesticus*** | 30,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | 1 000 p/st |
+| **0407 21 00** | – – **De aves da espécie *Gallus domesticus*** | 30,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | 1 000 p/st |
 | **0407 29** | – – **Outros:** |  |  |
-| **0407 29 10** | – – – De aves domésticas, exceto da espécie *Gallus domesticus* | 30,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | 1 000 p/st |
+| **0407 29 10** | – – – De aves domésticas, exceto da espécie *Gallus domesticus* | 30,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | 1 000 p/st |
 | **0407 29 90** | – – – Outros | 7,7 | p/st |
 | **0407 90** | – **Outros:** |  |  |
-| **0407 90 10** | – – De aves domésticas | 30,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | 1 000 p/st |
+| **0407 90 10** | – – De aves domésticas | 30,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | 1 000 p/st |
 | **0407 90 90** | – – Outros | 7,7 | p/st |
 | **0408** | **Ovos de aves, sem casca, e gemas de ovos, frescos, secos, cozidos em água ou vapor, moldados, congelados ou conservados de outro modo, mesmo adicionados de açúcar ou de outros edulcorantes:** |  |  |
 |  | – **Gemas de ovos:** |  |  |
 | **0408 11** | – – **Secas:** |  |  |
-| **0408 11 20** | – – – Impróprias para usos alimentares [(^8^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0037) | Isenção | — |
-| **0408 11 80** | – – – Outras | 142,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0408 11 20** | – – – Impróprias para usos alimentares [(^8^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0037) | Isenção | — |
+| **0408 11 80** | – – – Outras | 142,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
 | **0408 19** | – – **Outras:** |  |  |
-| **0408 19 20** | – – – Impróprias para usos alimentares [(^8^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0037) | Isenção | — |
+| **0408 19 20** | – – – Impróprias para usos alimentares [(^8^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0037) | Isenção | — |
 |  | – – – Outras: |  |  |
-| **0408 19 81** | – – – – Líquidas | 62 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
-| **0408 19 89** | – – – – Outras, incluindo congeladas | 66,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0408 19 81** | – – – – Líquidas | 62 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0408 19 89** | – – – – Outras, incluindo congeladas | 66,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
 |  | – **Outros:** |  |  |
 | **0408 91** | – – **Secos:** |  |  |
-| **0408 91 20** | – – – Impróprios para usos alimentares [(^8^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0037) | Isenção | — |
-| **0408 91 80** | – – – Outros | 137,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0408 91 20** | – – – Impróprios para usos alimentares [(^8^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0037) | Isenção | — |
+| **0408 91 80** | – – – Outros | 137,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
 | **0408 99** | – – **Outros:** |  |  |
-| **0408 99 20** | – – – Impróprios para usos alimentares [(^8^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0037) | Isenção | — |
-| **0408 99 80** | – – – Outros | 35,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
+| **0408 99 20** | – – – Impróprios para usos alimentares [(^8^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0037) | Isenção | — |
+| **0408 99 80** | – – – Outros | 35,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0030) | — |
 | **0409 00 00** | **Mel natural** | 17,3 | — |
 | **0410** | **Insetos e outros produtos comestíveis de origem animal, não especificados nem compreendidos noutras posições:** |  |  |
 | **0410 10** | – **Insetos:** |  |  |
@@ -1603,7 +1603,7 @@ d) As cabeças preparadas para escovas, pincéis e artigos semelhantes (posiçã
 | [**0509 ]** |  |  |  |
 | **0510 00 00** | **Âmbar-cinzento, castóreo, algália e almíscar; cantáridas; bílis, mesmo seca; glândulas e outras substâncias de origem animal utilizadas na preparação de produtos farmacêuticos, frescas, refrigeradas, congeladas ou provisoriamente conservadas de outro modo** | Isenção | — |
 | **0511** | **Produtos de origem animal, não especificados nem compreendidos noutras posições; animais mortos dos Capítulos 1 ou 3, impróprios para alimentação humana:** |  |  |
-| **0511 10 00** | – **Sémen de bovino** | Isenção | p/st [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0038) |
+| **0511 10 00** | – **Sémen de bovino** | Isenção | p/st [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0038) |
 |  | – **Outros:** |  |  |
 | **0511 91** | – – **Produtos de peixes ou crustáceos, moluscos ou de outros invertebrados aquáticos; animais mortos do Capítulo 3:** |  |  |
 | **0511 91 10** | – – – Desperdícios de peixes | Isenção | — |
@@ -1613,5 +1613,5 @@ d) As cabeças preparadas para escovas, pincéis e artigos semelhantes (posiçã
 |  | – – – Esponjas naturais de origem animal: |  |  |
 | **0511 99 31** | – – – – Em bruto | Isenção | — |
 | **0511 99 39** | – – – – Outras | 5,1 | — |
-| **0511 99 85** | – – – Outros [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0039) | Isenção | — |
+| **0511 99 85** | – – – Outros [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0039) | Isenção | — |
 | (^1^) Palheta (corresponde à quantidade necessária para uma inseminação). (^2^) Códigos TARIC estatísticos: ver anexo 10. |  |  |  |

@@ -170,7 +170,7 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8406 90 10** | – – Aletas, pás e rotores | 2,7 | — |
 | **8406 90 90** | – – Outros | 2,7 | — |
 | **8407** | **Motores de pistão, alternativo ou rotativo, de ignição por faísca (centelha) (motores de explosão):** |  |  |
-| **8407 10 00** | – **Motores para aviação** | 1,7 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0196) | p/st |
+| **8407 10 00** | – **Motores para aviação** | 1,7 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0196) | p/st |
 |  | – **Motores para propulsão de embarcações:** |  |  |
 | **8407 21** | – – **Do tipo fora-de-borda:** |  |  |
 | **8407 21 10** | – – – De cilindrada não superior a 325 cm^3^ | 6,2 | p/st |
@@ -187,7 +187,7 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8407 33 20** | – – – De cilindrada superior a 250 cm^3^, mas não superior a 500 cm^3^ | 2,7 | p/st |
 | **8407 33 80** | – – – De cilindrada superior a 500 cm^3^, mas não superior a 1 000 cm^3^ | 2,7 | p/st |
 | **8407 34** | – – **De cilindrada superior a 1 000 cm^3^:** |  |  |
-| **8407 34 10** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de cilindrada inferior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0197) | 2,7 | p/st |
+| **8407 34 10** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de cilindrada inferior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0197) | 2,7 | p/st |
 |  | – – – Outros: |  |  |
 | **8407 34 30** | – – – – Usados | 4,2 | p/st |
 |  | – – – – Novos, de cilindrada: |  |  |
@@ -196,42 +196,42 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8407 90** | – **Outros motores:** |  |  |
 | **8407 90 10** | – – De cilindrada não superior a 250 cm^3^ | 2,7 | p/st |
 |  | – – De cilindrada superior a 250 cm^3^: |  |  |
-| **8407 90 50** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de cilindrada inferior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0197) | 2,7 | p/st |
+| **8407 90 50** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de cilindrada inferior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0197) | 2,7 | p/st |
 |  | – – – Outros: |  |  |
 | **8407 90 80** | – – – – De potência não superior a 10 kW | 4,2 | p/st |
 | **8407 90 90** | – – – – De potência superior a 10 kW | 4,2 | p/st |
 | **8408** | **Motores de pistão, de ignição por compressão (motores diesel ou semidiesel):** |  |  |
 | **8408 10** | – **Motores para propulsão de embarcações:** |  |  |
 |  | – – Usados: |  |  |
-| **8408 10 11** | – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0197) | Isenção | p/st |
+| **8408 10 11** | – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0197) | Isenção | p/st |
 | **8408 10 19** | – – – Outros | 2,7 | p/st |
 |  | – – Novos, de potência: |  |  |
 |  | – – – Não superior a 50 kW: |  |  |
-| **8408 10 23** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0197) | Isenção | p/st |
+| **8408 10 23** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0197) | Isenção | p/st |
 | **8408 10 27** | – – – – Outros | 2,7 | p/st |
 |  | – – – Superior a 50 kW, mas não superior a 100 kW: |  |  |
-| **8408 10 31** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0197) | Isenção | p/st |
+| **8408 10 31** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0197) | Isenção | p/st |
 | **8408 10 39** | – – – – Outros | 2,7 | p/st |
 |  | – – – Superior a 100 kW, mas não superior a 200 kW: |  |  |
-| **8408 10 41** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0197) | Isenção | p/st |
+| **8408 10 41** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0197) | Isenção | p/st |
 | **8408 10 49** | – – – – Outros | 2,7 | p/st |
 |  | – – – Superior a 200 kW, mas não superior a 300 kW: |  |  |
-| **8408 10 51** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0197) | Isenção | p/st |
+| **8408 10 51** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0197) | Isenção | p/st |
 | **8408 10 59** | – – – – Outros | 2,7 | p/st |
 |  | – – – Superior a 300 kW, mas não superior a 500 kW: |  |  |
-| **8408 10 61** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0197) | Isenção | p/st |
+| **8408 10 61** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0197) | Isenção | p/st |
 | **8408 10 69** | – – – – Outros | 2,7 | p/st |
 |  | – – – Superior a 500 kW, mas não superior a 1 000 kW: |  |  |
-| **8408 10 71** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0197) | Isenção | p/st |
+| **8408 10 71** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0197) | Isenção | p/st |
 | **8408 10 79** | – – – – Outros | 2,7 | p/st |
 |  | – – – Superior a 1 000 kW, mas não superior a 5 000 kW: |  |  |
-| **8408 10 81** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0197) | Isenção | p/st |
+| **8408 10 81** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0197) | Isenção | p/st |
 | **8408 10 89** | – – – – Outros | 2,7 | p/st |
 |  | – – – Superior a 5 000 kW: |  |  |
-| **8408 10 91** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0197) | Isenção | p/st |
+| **8408 10 91** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0197) | Isenção | p/st |
 | **8408 10 99** | – – – – Outros | 2,7 | p/st |
 | **8408 20** | – **Motores do tipo utilizado para propulsão de veículos do Capítulo 87:** |  |  |
-| **8408 20 10** | – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de cilindrada inferior a 2 500 cm^3^, de veículos automóveis da posição 8705 [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0197) | 2,7 | p/st |
+| **8408 20 10** | – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de cilindrada inferior a 2 500 cm^3^, de veículos automóveis da posição 8705 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0197) | 2,7 | p/st |
 |  | – – Outros: |  |  |
 |  | – – – Para tratores agrícolas e florestais de rodas, de potência: |  |  |
 | **8408 20 31** | – – – – Não superior a 50 kW | 4,2 | p/st |
@@ -258,7 +258,7 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8408 90 85** | – – – – Superior a 1 000 kW, mas não superior a 5 000 kW | 4,2 | p/st |
 | **8408 90 89** | – – – – Superior a 5 000 kW | 4,2 | p/st |
 | **8409** | **Partes reconhecíveis como exclusiva ou principalmente destinadas aos motores das posições 8407 ou 8408:** |  |  |
-| **8409 10 00** | – **De motores para aviação** | 1,7 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0196) | — |
+| **8409 10 00** | – **De motores para aviação** | 1,7 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0196) | — |
 |  | – **Outras:** |  |  |
 | **8409 91 00** | – – **Reconhecíveis como exclusiva ou principalmente destinadas aos motores de pistão, de ignição por faísca (centelha)** | 2,7 | — |
 | **8409 99 00** | – – **Outras** | 2,7 | — |
@@ -270,16 +270,16 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8410 90 00** | – **Partes, incluindo os reguladores** | 4,5 | — |
 | **8411** | **Turborreatores, turbopropulsores e outras turbinas a gás:** |  |  |
 |  | – **Turborreatores:** |  |  |
-| **8411 11 00** | – – **De impulso (empuxo) não superior a 25 kN** | 3,2 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0196) | p/st |
+| **8411 11 00** | – – **De impulso (empuxo) não superior a 25 kN** | 3,2 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0196) | p/st |
 | **8411 12** | – – **De impulso (empuxo) superior a 25 kN:** |  |  |
-| **8411 12 10** | – – – De impulso superior a 25 kN, mas não superior a 44 kN | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0196) | p/st |
-| **8411 12 30** | – – – De impulso superior a 44 kN, mas não superior a 132 kN | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0196) | p/st |
-| **8411 12 80** | – – – De impulso superior a 132 kN | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0196) | p/st |
+| **8411 12 10** | – – – De impulso superior a 25 kN, mas não superior a 44 kN | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0196) | p/st |
+| **8411 12 30** | – – – De impulso superior a 44 kN, mas não superior a 132 kN | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0196) | p/st |
+| **8411 12 80** | – – – De impulso superior a 132 kN | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0196) | p/st |
 |  | – **Turbopropulsores:** |  |  |
-| **8411 21 00** | – – **De potência não superior a 1 100 kW** | 3,6 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0196) | p/st |
+| **8411 21 00** | – – **De potência não superior a 1 100 kW** | 3,6 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0196) | p/st |
 | **8411 22** | – – **De potência superior a 1 100 kW:** |  |  |
-| **8411 22 20** | – – – De potência superior a 1 100 kW, mas não superior a 3 730 kW | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0196) | p/st |
-| **8411 22 80** | – – – De potência superior a 3 730 kW | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0196) | p/st |
+| **8411 22 20** | – – – De potência superior a 1 100 kW, mas não superior a 3 730 kW | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0196) | p/st |
+| **8411 22 80** | – – – De potência superior a 3 730 kW | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0196) | p/st |
 |  | – **Outras turbinas a gás:** |  |  |
 | **8411 81 00** | – – **De potência não superior a 5 000 kW** | 4,1 | p/st |
 | **8411 82** | – – **De potência superior a 5 000 kW:** |  |  |
@@ -287,10 +287,10 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8411 82 60** | – – – De potência superior a 20 000 kW, mas não superior a 50 000 kW | 4,1 | p/st |
 | **8411 82 80** | – – – De potência superior a 50 000 kW | 4,1 | p/st |
 |  | – **Partes:** |  |  |
-| **8411 91 00** | – – **De turborreatores ou de turbopropulsores** | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0196) | — |
+| **8411 91 00** | – – **De turborreatores ou de turbopropulsores** | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0196) | — |
 | **8411 99 00** | – – **Outras** | 4,1 | — |
 | **8412** | **Outros motores e máquinas motrizes:** |  |  |
-| **8412 10 00** | – **Propulsores a reação, excluindo os turborreatores** | 2,2 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0196) | p/st |
+| **8412 10 00** | – **Propulsores a reação, excluindo os turborreatores** | 2,2 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0196) | p/st |
 |  | – **Motores hidráulicos:** |  |  |
 | **8412 21** | – – **De movimento retilíneo (cilindros):** |  |  |
 | **8412 21 20** | – – – Sistemas hidráulicos | 2,7 | — |
@@ -307,7 +307,7 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8412 80 10** | – – Máquinas a vapor de água ou a outros vapores | 2,7 | — |
 | **8412 80 80** | – – Outros | 4,2 | — |
 | **8412 90** | – **Partes:** |  |  |
-| **8412 90 20** | – – De propulsores a reação, excluindo os turborreatores | 1,7 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0196) | — |
+| **8412 90 20** | – – De propulsores a reação, excluindo os turborreatores | 1,7 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0196) | — |
 | **8412 90 40** | – – De motores hidráulicos | 2,7 | — |
 | **8412 90 80** | – – Outras | 2,7 | — |
 | **8413** | **Bombas para líquidos, mesmo com dispositivo medidor; elevadores de líquidos:** |  |  |
@@ -412,14 +412,14 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8414 90 00** | – **Partes** | 2,2 | — |
 | **8415** | **Máquinas e aparelhos de ar condicionado que contenham um ventilador motorizado e dispositivos próprios para modificar a temperatura e a humidade, incluindo as máquinas e aparelhos em que a humidade não seja regulável separadamente:** |  |  |
 | **8415 10** | – **Do tipo concebido para ser fixado numa janela, parede, teto ou pavimento (piso), formando um corpo único ou do tipo *split-system* (sistema com elementos separados):** |  |  |
-| **8415 10 10** | – – Que formem um corpo único [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0198) | 2,2 | — |
+| **8415 10 10** | – – Que formem um corpo único [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0198) | 2,2 | — |
 | **8415 10 90** | – – Sistema com elementos separados (*split-system*) | 2,5 | — |
-| **8415 20 00** | – **Do tipo utilizado para o conforto dos passageiros nos veículos automóveis** [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0198) | 2,7 | — |
+| **8415 20 00** | – **Do tipo utilizado para o conforto dos passageiros nos veículos automóveis** [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0198) | 2,7 | — |
 |  | – **Outros:** |  |  |
-| **8415 81 00** | – – **Com dispositivo de refrigeração e válvula de inversão do ciclo térmico (bombas de calor reversíveis)** [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0198) | 2,7 | — |
-| **8415 82 00** | – – **Outros, com dispositivo de refrigeração** [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0198) | 2,7 | — |
+| **8415 81 00** | – – **Com dispositivo de refrigeração e válvula de inversão do ciclo térmico (bombas de calor reversíveis)** [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0198) | 2,7 | — |
+| **8415 82 00** | – – **Outros, com dispositivo de refrigeração** [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0198) | 2,7 | — |
 | **8415 83 00** | – – **Sem dispositivo de refrigeração** | 2,7 | — |
-| **8415 90 00** | – **Partes** [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0198) | 2,7 | — |
+| **8415 90 00** | – **Partes** [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0198) | 2,7 | — |
 | **8416** | **Queimadores para alimentação de fornalhas de combustíveis líquidos, combustíveis sólidos pulverizados ou de gás; fornalhas automáticas, incluindo as antefornalhas, grelhas mecânicas, descarregadores mecânicos de cinzas e dispositivos semelhantes:** |  |  |
 | **8416 10** | – **Queimadores de combustíveis líquidos:** |  |  |
 | **8416 10 10** | – – Com dispositivo de controlo automático montado | 1,7 | p/st |
@@ -467,13 +467,13 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8418 50 19** | – – – Outros | 2,2 | p/st |
 | **8418 50 90** | – – Outros móveis frigoríficos | 2,2 | p/st |
 |  | – **Outros materiais, máquinas e aparelhos, para a produção de frio; bombas de calor:** |  |  |
-| **8418 61 00** | – – **Bombas de calor, excluindo as máquinas e aparelhos de ar condicionado da posição 8415** [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0198) | 2,2 | — |
-| **8418 69 00** | – – **Outros** [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0198) | 2,2 | — |
+| **8418 61 00** | – – **Bombas de calor, excluindo as máquinas e aparelhos de ar condicionado da posição 8415** [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0198) | 2,2 | — |
+| **8418 69 00** | – – **Outros** [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0198) | 2,2 | — |
 |  | – **Partes:** |  |  |
 | **8418 91 00** | – – **Móveis concebidos para receber um equipamento para a produção de frio** | 2,2 | — |
 | **8418 99** | – – **Outras:** |  |  |
-| **8418 99 10** | – – – Evaporadores e condensadores, exceto para aparelhos do tipo doméstico [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0198) | 2,2 | — |
-| **8418 99 90** | – – – Outras [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0198) | 2,2 | — |
+| **8418 99 10** | – – – Evaporadores e condensadores, exceto para aparelhos do tipo doméstico [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0198) | 2,2 | — |
+| **8418 99 90** | – – – Outras [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0198) | 2,2 | — |
 | **8419** | **Aparelhos, dispositivos ou equipamentos de laboratório, mesmo aquecidos eletricamente (exceto os fornos e outros aparelhos da posição 8514 ), para tratamento de matérias por meio de operações que impliquem mudança de temperatura, tais como aquecimento, cozimento, torrefação, destilação, retificação, esterilização, pasteurização, estufagem, secagem, evaporação, vaporização, condensação ou arrefecimento, exceto os de uso doméstico; aquecedores de água não elétricos, de aquecimento instantâneo ou de acumulação:** |  |  |
 |  | – **Aquecedores de água não elétricos, de aquecimento instantâneo ou de acumulação:** |  |  |
 | **8419 11 00** | – – **De aquecimento instantâneo, a gás** | 2,6 | — |
@@ -858,7 +858,7 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8443 17 00** | – – **Máquinas e aparelhos de impressão, heliográficos** | 1,7 | p/st |
 | **8443 19** | – – **Outros:** |  |  |
 | **8443 19 20** | – – – Para impressão de matérias têxteis | 1,7 | p/st |
-| **8443 19 40** | – – – Utilizados na produção de semicondutores [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0197) | 1,7 [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0199) | p/st |
+| **8443 19 40** | – – – Utilizados na produção de semicondutores [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0197) | 1,7 [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0199) | p/st |
 | **8443 19 70** | – – – Outros | 1,7 | p/st |
 |  | – **Outras impressoras, aparelhos de copiar e aparelhos de telecopiar (fax), mesmo combinados entre si:** |  |  |
 | **8443 31 00** | – – **Máquinas que executem pelo menos duas das seguintes funções: impressão, cópia ou transmissão de telecópia (fax), capazes de ser conectadas a uma máquina automática para processamento de dados ou a uma rede** | Isenção | p/st |
@@ -1999,8 +1999,8 @@ d) Os “osciladores à base de silício” são componentes ativos que consiste
 | **8528 52** | – – **Capazes de serem conectados diretamente a uma máquina automática para processamento de dados da posição 8471 e concebidos para serem utilizados com esta máquina:** |  |  |
 | **8528 52 10** | – – – Do tipo utilizado exclusiva ou principalmente num sistema automático para processamento de dados da posição 8471 | Isenção | p/st |
 |  | – – – Outros: |  |  |
-| **8528 52 91** | – – – – Com monitor da tecnologia de ecrã de cristais líquidos (LCD) | 14 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0200) | p/st |
-| **8528 52 99** | – – – – Outros | 14 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0200) | p/st |
+| **8528 52 91** | – – – – Com monitor da tecnologia de ecrã de cristais líquidos (LCD) | 14 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0200) | p/st |
+| **8528 52 99** | – – – – Outros | 14 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0200) | p/st |
 | **8528 59 00** | – – **Outros** | 14 | p/st |
 |  | – **Projetores:** |  |  |
 | **8528 62 00** | – – **Capazes de serem conectados diretamente a uma máquina automática para processamento de dados da posição 8471 e concebidos para serem utilizados com esta máquina** | Isenção | p/st |
@@ -2157,8 +2157,8 @@ d) Os “osciladores à base de silício” são componentes ativos que consiste
 | **8538 10 00** | – **Quadros, painéis, consolas, cabinas, armários e outros suportes, da posição 8537, desprovidos dos seus aparelhos** | Isenção | — |
 | **8538 90** | – **Outras:** |  |  |
 |  | – – Para estações de teste de *wafers* semicondutores: |  |  |
-| **8538 90 11** | – – – Montagens eletrónicas | 3,2 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0200) | — |
-| **8538 90 19** | – – – Outras | 1,7 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0200) | — |
+| **8538 90 11** | – – – Montagens eletrónicas | 3,2 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0200) | — |
+| **8538 90 19** | – – – Outras | 1,7 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0200) | — |
 |  | – – Outras: |  |  |
 | **8538 90 91** | – – – Montagens eletrónicas | 3,2 | — |
 | **8538 90 99** | – – – Outras | 1,7 | — |

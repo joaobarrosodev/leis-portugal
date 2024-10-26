@@ -533,18 +533,18 @@ c) *Uma camada exterior (por exemplo, plástico) para evitar qualquer fuga dos f
 | **9617 00 00** | **Garrafas térmicas e outros recipientes isotérmicos, montados, com isolamento produzido pelo vácuo, e suas partes (exceto ampolas de vidro)** | 6,7 | — |
 | **9618 00 00** | **Manequins e artigos semelhantes; autómatos e cenas animadas, para vitrinas e mostruários** | 1,7 | — |
 | **9619 00** | **Pensos (Absorventes) e tampões higiénicos, cueiros, fraldas e artigos higiénicos semelhantes, de qualquer matéria:** |  |  |
-| **9619 00 30** | – De pastas (*ouates*) de matérias têxteis | [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0205) | — |
+| **9619 00 30** | – De pastas (*ouates*) de matérias têxteis | [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0205) | — |
 |  | – De outras matérias têxteis: |  |  |
-| **9619 00 40** | – – Pensos, tampões higiénicos e artigos semelhantes | [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0206) | — |
-| **9619 00 50** | – – Fraldas e artigos semelhantes | [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0207) | — |
+| **9619 00 40** | – – Pensos, tampões higiénicos e artigos semelhantes | [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0206) | — |
+| **9619 00 50** | – – Fraldas e artigos semelhantes | [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0207) | — |
 |  | – De outras matérias: |  |  |
 |  | – – Pensos, tampões higiénicos e artigos semelhantes: |  |  |
-| **9619 00 71** | – – – Pensos higiénicos | [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0208) | — |
-| **9619 00 75** | – – – Tampões higiénicos | [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0208) | — |
-| **9619 00 79** | – – – Outros | [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0208) | — |
+| **9619 00 71** | – – – Pensos higiénicos | [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0208) | — |
+| **9619 00 75** | – – – Tampões higiénicos | [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0208) | — |
+| **9619 00 79** | – – – Outros | [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0208) | — |
 |  | – – Fraldas e artigos semelhantes: |  |  |
-| **9619 00 81** | – – – Fraldas para bebés | [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0208) | — |
-| **9619 00 89** | – – – Outros (por exemplo, artigos para incontinência) | [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0208) | — |
+| **9619 00 81** | – – – Fraldas para bebés | [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0208) | — |
+| **9619 00 89** | – – – Outros (por exemplo, artigos para incontinência) | [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0208) | — |
 | **9620 00** | **Monopés, bipés, tripés e artigos semelhantes:** |  |  |
 | **9620 00 10** | – Do tipo utilizado com as câmaras fotográficas ou de vídeo, digitais, as câmaras e projetores cinematográficos; do tipo utilizado com outros aparelhos do Capítulo 90 | 3,7 | — |
 |  | – Outros: |  |  |

@@ -152,7 +152,7 @@ c) “Pelos grosseiros”, os pelos dos animais não mencionados anteriormente, 
 | **5106 10 10** | – – Crus | 3,8 | — |
 | **5106 10 90** | – – Outros | 3,8 | — |
 | **5106 20** | – **Que contenham menos de 85 %, em peso, de lã:** |  |  |
-| **5106 20 10** | – – Que contenham pelo menos 85 %, em peso, de lã e de pelos finos | 4 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0182) | — |
+| **5106 20 10** | – – Que contenham pelo menos 85 %, em peso, de lã e de pelos finos | 4 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0182) | — |
 |  | – – Outros: |  |  |
 | **5106 20 91** | – – – Crus | 4 | — |
 | **5106 20 99** | – – – Outros | 4 | — |
@@ -456,8 +456,8 @@ c) “Pelos grosseiros”, os pelos dos animais não mencionados anteriormente, 
 | **5306** | **Fios de linho:** |  |  |
 | **5306 10** | – **Simples:** |  |  |
 |  | – – Não acondicionados para venda a retalho: |  |  |
-| **5306 10 10** | – – – Com 833,3 decitex ou mais (número métrico não superior a 12) | 4 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0183) | — |
-| **5306 10 30** | – – – Com menos de 833,3 decitex, mas não menos de 277,8 decitex (número métrico superior a 12, mas não superior a 36) | 4 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0183) | — |
+| **5306 10 10** | – – – Com 833,3 decitex ou mais (número métrico não superior a 12) | 4 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0183) | — |
+| **5306 10 30** | – – – Com menos de 833,3 decitex, mas não menos de 277,8 decitex (número métrico superior a 12, mas não superior a 36) | 4 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0183) | — |
 | **5306 10 50** | – – – Com menos de 277,8 decitex (número métrico superior a 36) | 3,8 | — |
 | **5306 10 90** | – – Acondicionados para venda a retalho | 5 | — |
 | **5306 20** | – **Retorcidos ou retorcidos múltiplos:** |  |  |
@@ -1284,7 +1284,7 @@ b) Os artigos têxteis (com exceção dos incluídos nas posições 5908 a 5910 
 | **5910 00 00** | **Correias transportadoras ou de transmissão, de matérias têxteis, mesmo impregnadas, revestidas ou recobertas, de plástico, ou estratificadas com plástico ou reforçadas com metal ou com outras matérias** | 5,1 | — |
 | **5911** | **Produtos e artigos, de matérias têxteis, para usos técnicos, indicados na Nota 8 do presente Capítulo:** |  |  |
 | **5911 10 00** | – **Tecidos, feltros e tecidos forrados de feltro, combinados com uma ou mais camadas de borracha, couro ou de outras matérias, do tipo utilizado na fabricação de guarnições de cardas, e produtos análogos para outros usos técnicos, incluindo as fitas de veludo, impregnadas de borracha, para recobrimento de cilindros de teares** | 5,3 | — |
-| **5911 20 00** | – **Gazes e telas para peneirar, mesmo confecionadas** [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0184) | 4,6 | — |
+| **5911 20 00** | – **Gazes e telas para peneirar, mesmo confecionadas** [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0184) | 4,6 | — |
 |  | – **Tecidos e feltros, sem-fim ou com dispositivos de união, do tipo utilizado nas máquinas para fabricação de papel ou máquinas semelhantes (por exemplo, para pasta ou fibrocimento):** |  |  |
 | **5911 31** | – – **De peso inferior a 650 g/m^2^:** |  |  |
 |  | – – – De seda, de fibras sintéticas ou artificiais: |  |  |
@@ -2183,8 +2183,8 @@ b) Calçado, chapéus e artigos de uso semelhante, de qualquer matéria, exceto 
 |  | – – – Outros: |  |  |
 | **6307 90 92** | – – – – Lençóis descartáveis confecionados com matérias da posição 5603, do tipo utilizado durante as intervenções cirúrgicas | 6,3 | — |
 |  | – – – – Máscaras de proteção: |  |  |
-| **6307 90 93** | – – – – – Peças faciais filtrantes (FFP), de acordo com a norma EN149; outras máscaras em conformidade com norma semelhante para máscaras como aparelhos de proteção respiratória para proteção de partículas [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0185) | 6,3 | p/st |
-| **6307 90 95** | – – – – – Outros [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0185) | 6,3 | p/st |
+| **6307 90 93** | – – – – – Peças faciais filtrantes (FFP), de acordo com a norma EN149; outras máscaras em conformidade com norma semelhante para máscaras como aparelhos de proteção respiratória para proteção de partículas [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0185) | 6,3 | p/st |
+| **6307 90 95** | – – – – – Outros [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0185) | 6,3 | p/st |
 | **6307 90 98** | – – – – Outros | 6,3 | — |
 |  | **II. SORTIDOS** |  |  |
 | **6308 00 00** | **Sortidos constituídos por cortes de tecido e fios, mesmo com acessórios, para confeção de tapetes, tapeçarias, toalhas de mesa ou guardanapos, bordados, ou artigos têxteis semelhantes, em embalagens para venda a retalho** | 12 | — |

@@ -16,10 +16,10 @@ Ao calcular o teor de sacarose/açúcar invertido/isoglicose para a determinaç�
 
 O elemento agrícola (em euros por 100 quilogramas de peso líquido) aplicável à mercadoria em questão figura na coluna 2 do quadro 2. Os direitos adicionais sobre os açúcares diversos (“AD S/Z” ) (em euros por 100 quilogramas de peso líquido), constantes da coluna 3 do quadro 2, só se aplicam ao valor máximo de cobrança quando a pauta remeter para o anexo 1, através da menção “AD S/Z”, os direitos adicionais sobre a farinha (“AD F/M” ) (em euros por 100 quilogramas de peso líquido), constantes da coluna 4, só se aplicam ao valor máximo de cobrança quando a pauta remeter para o anexo 1, através da menção “AD F/M”.
 
-| Matérias gordas provenientes do leite (% em peso) | Proteínas do leite (% em peso) [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0212) | Amido-fécula/glicose (% em peso) [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0213) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Matérias gordas provenientes do leite (% em peso) | Proteínas do leite (% em peso) [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0212) | Amido-fécula/glicose (% em peso) [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0213) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | ≥0<5 | ≥5<25 | ≥25<50 | ≥50<75 | ≥75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  | Sacarose/açúcar invertido/isoglicose (% em peso) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0214) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | Sacarose/açúcar invertido/isoglicose (% em peso) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0214) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | ≥0<5 | ≥5<30 | ≥30<50 | ≥50<70 | ≥70 | ≥0<5 | ≥5<30 | ≥30<50 | ≥50<70 | ≥70 | ≥0<5 | ≥5<30 | ≥30<50 | ≥50 | ≥0<5 | ≥5<30 | ≥30 | ≥0<5 | ≥5 |
 | ≥0<1,5 | ≥0<2,5 | 7000 | 7001 | 7002 | 7003 | 7004 | 7005 | 7006 | 7007 | 7008 | 7009 | 7010 | 7011 | 7012 | 7013 | 7015 | 7016 | 7017 | 7758 | 7759 |
 |  | ≥2,5<6 | 7020 | 7021 | 7022 | 7023 | 7024 | 7025 | 7026 | 7027 | 7028 | 7029 | 7030 | 7031 | 7032 | 7033 | 7035 | 7036 | 7037 | 7768 | 7769 |
@@ -569,122 +569,122 @@ O elemento agrícola (em euros por 100 quilogramas de peso líquido) aplicável 
 | **0702 00 00** | Tomates, frescos ou refrigerados: |  |
 |  | – De 1 de janeiro a 31 de março: |  |
 |  | – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – De 84,6 € ou mais | 8,8 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 82,9 € ou mais, mas inferior a 84,6 € | 8,8 + 1,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 81,2 € ou mais, mas inferior a 82,9 € | 8,8 + 3,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 79,5 € ou mais, mas inferior a 81,2 € | 8,8 + 5,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 77,8 € ou mais, mas inferior a 79,5 € | 8,8 + 6,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – Inferior a 77,8 € | 8,8 + 29,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 84,6 € ou mais | 8,8 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 82,9 € ou mais, mas inferior a 84,6 € | 8,8 + 1,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 81,2 € ou mais, mas inferior a 82,9 € | 8,8 + 3,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 79,5 € ou mais, mas inferior a 81,2 € | 8,8 + 5,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 77,8 € ou mais, mas inferior a 79,5 € | 8,8 + 6,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – Inferior a 77,8 € | 8,8 + 29,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – De 1 de abril a 30 de abril: |  |
 |  | – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – De 112,6 € ou mais | 8,8 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 110,3 € ou mais, mas inferior a 112,6 € | 8,8 + 2,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 108,1 € ou mais, mas inferior a 110,3 € | 8,8 + 4,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 105,8 € ou mais, mas inferior a 108,1 € | 8,8 + 6,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 103,6 € ou mais, mas inferior a 105,8 € | 8,8 + 9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – Inferior a 103,6 € | 8,8 + 29,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 112,6 € ou mais | 8,8 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 110,3 € ou mais, mas inferior a 112,6 € | 8,8 + 2,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 108,1 € ou mais, mas inferior a 110,3 € | 8,8 + 4,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 105,8 € ou mais, mas inferior a 108,1 € | 8,8 + 6,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 103,6 € ou mais, mas inferior a 105,8 € | 8,8 + 9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – Inferior a 103,6 € | 8,8 + 29,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – De 1 de maio a 14 de maio: |  |
 |  | – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – De 72,6 € ou mais | 8,8 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 71,1 € ou mais, mas inferior a 72,6 € | 8,8 + 1,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 69,7 € ou mais, mas inferior a 71,1 € | 8,8 + 2,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 68,2 € ou mais, mas inferior a 69,7 € | 8,8 + 4,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 66,8 € ou mais, mas inferior a 68,2 € | 8,8 + 5,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – Inferior a 66,8 € | 8,8 + 29,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 72,6 € ou mais | 8,8 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 71,1 € ou mais, mas inferior a 72,6 € | 8,8 + 1,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 69,7 € ou mais, mas inferior a 71,1 € | 8,8 + 2,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 68,2 € ou mais, mas inferior a 69,7 € | 8,8 + 4,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 66,8 € ou mais, mas inferior a 68,2 € | 8,8 + 5,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – Inferior a 66,8 € | 8,8 + 29,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – De 15 de maio a 31 de maio: |  |
 |  | – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – De 72,6 € ou mais | 14,4 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 71,1 € ou mais, mas inferior a 72,6 € | 14,4 + 1,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 69,7 € ou mais, mas inferior a 71,1 € | 14,4 + 2,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 68,2 € ou mais, mas inferior a 69,7 € | 14,4 + 4,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 66,8 € ou mais, mas inferior a 68,2 € | 14,4 + 5,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – Inferior a 66,8 € | 14,4 + 29,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 72,6 € ou mais | 14,4 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 71,1 € ou mais, mas inferior a 72,6 € | 14,4 + 1,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 69,7 € ou mais, mas inferior a 71,1 € | 14,4 + 2,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 68,2 € ou mais, mas inferior a 69,7 € | 14,4 + 4,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 66,8 € ou mais, mas inferior a 68,2 € | 14,4 + 5,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – Inferior a 66,8 € | 14,4 + 29,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – De 1 de junho a 30 de setembro: |  |
 |  | – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – De 52,6 € ou mais | 14,4 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 51,5 € ou mais, mas inferior a 52,6 € | 14,4 + 1,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 50,5 € ou mais, mas inferior a 51,5 € | 14,4 + 2,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 49,4 € ou mais, mas inferior a 50,5 € | 14,4 + 3,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 48,4 € ou mais, mas inferior a 49,4 € | 14,4 + 4,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – Inferior a 48,4 € | 14,4 + 29,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 52,6 € ou mais | 14,4 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 51,5 € ou mais, mas inferior a 52,6 € | 14,4 + 1,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 50,5 € ou mais, mas inferior a 51,5 € | 14,4 + 2,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 49,4 € ou mais, mas inferior a 50,5 € | 14,4 + 3,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 48,4 € ou mais, mas inferior a 49,4 € | 14,4 + 4,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – Inferior a 48,4 € | 14,4 + 29,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – De 1 de outubro a 31 de outubro: |  |
 |  | – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – De 62,6 € ou mais | 14,4 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 61,3 € ou mais, mas inferior a 62,6 € | 14,4 + 1,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 60,1 € ou mais, mas inferior a 61,3 € | 14,4 + 2,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 58,8 € ou mais, mas inferior a 60,1 € | 14,4 + 3,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 57,6 € ou mais, mas inferior a 58,8 € | 14,4 + 5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – Inferior a 57,6 € | 14,4 + 29,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 62,6 € ou mais | 14,4 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 61,3 € ou mais, mas inferior a 62,6 € | 14,4 + 1,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 60,1 € ou mais, mas inferior a 61,3 € | 14,4 + 2,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 58,8 € ou mais, mas inferior a 60,1 € | 14,4 + 3,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 57,6 € ou mais, mas inferior a 58,8 € | 14,4 + 5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – Inferior a 57,6 € | 14,4 + 29,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – De 1 de novembro a 20 de dezembro: |  |
 |  | – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – De 62,6 € ou mais | 8,8 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 61,3 € ou mais, mas inferior a 62,6 € | 8,8 + 1,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 60,1 € ou mais, mas inferior a 61,3 € | 8,8 + 2,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 58,8 € ou mais, mas inferior a 60,1 € | 8,8 + 3,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 57,6 € ou mais, mas inferior a 58,8 € | 8,8 + 5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – Inferior a 57,6 € | 8,8 + 29,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 62,6 € ou mais | 8,8 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 61,3 € ou mais, mas inferior a 62,6 € | 8,8 + 1,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 60,1 € ou mais, mas inferior a 61,3 € | 8,8 + 2,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 58,8 € ou mais, mas inferior a 60,1 € | 8,8 + 3,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 57,6 € ou mais, mas inferior a 58,8 € | 8,8 + 5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – Inferior a 57,6 € | 8,8 + 29,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – De 21 de dezembro a 31 de dezembro: |  |
 |  | – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – De 67,6 € ou mais | 8,8 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 66,2 € ou mais, mas inferior a 67,6 € | 8,8 + 1,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 64,9 € ou mais, mas inferior a 66,2 € | 8,8 + 2,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 63,5 € ou mais, mas inferior a 64,9 € | 8,8 + 4,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – De 62,2 € ou mais, mas inferior a 63,5 € | 8,8 + 5,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – Inferior a 62,2 € | 8,8 + 29,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 67,6 € ou mais | 8,8 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 66,2 € ou mais, mas inferior a 67,6 € | 8,8 + 1,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 64,9 € ou mais, mas inferior a 66,2 € | 8,8 + 2,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 63,5 € ou mais, mas inferior a 64,9 € | 8,8 + 4,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – De 62,2 € ou mais, mas inferior a 63,5 € | 8,8 + 5,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – Inferior a 62,2 € | 8,8 + 29,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 | **0707 00** | Pepinos e pepininhos (*cornichons*), frescos ou refrigerados: |  |
 | **0707 00 05** | – Pepinos: |  |
 |  | – – De 1 de janeiro ao fim de fevereiro: |  |
 |  | – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – De 67,5 € ou mais | 12,8 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 66,2 € ou mais, mas inferior a 67,5 € | 12,8 + 1,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 64,8 € ou mais, mas inferior a 66,2 € | 12,8 + 2,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 63,5 € ou mais, mas inferior a 64,8 € | 12,8 + 4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 62,1 € ou mais, mas inferior a 63,5 € | 12,8 + 5,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – Inferior a 62,1 € | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 67,5 € ou mais | 12,8 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 66,2 € ou mais, mas inferior a 67,5 € | 12,8 + 1,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 64,8 € ou mais, mas inferior a 66,2 € | 12,8 + 2,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 63,5 € ou mais, mas inferior a 64,8 € | 12,8 + 4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 62,1 € ou mais, mas inferior a 63,5 € | 12,8 + 5,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – Inferior a 62,1 € | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – De 1 de março a 30 de abril: |  |
 |  | – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – De 110,5 € ou mais | 12,8 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 108,3 € ou mais, mas inferior a 110,5 € | 12,8 + 2,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 106,1 € ou mais, mas inferior a 108,3 € | 12,8 + 4,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 103,9 € ou mais, mas inferior a 106,1 € | 12,8 + 6,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 101,7 € ou mais, mas inferior a 103,9 € | 12,8 + 8,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – Inferior a 101,7 € | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 110,5 € ou mais | 12,8 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 108,3 € ou mais, mas inferior a 110,5 € | 12,8 + 2,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 106,1 € ou mais, mas inferior a 108,3 € | 12,8 + 4,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 103,9 € ou mais, mas inferior a 106,1 € | 12,8 + 6,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 101,7 € ou mais, mas inferior a 103,9 € | 12,8 + 8,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – Inferior a 101,7 € | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – De 1 de maio a 15 de maio: |  |
-|  | – – – Destinados a transformação [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0217): |  |
+|  | – – – Destinados a transformação [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0217): |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – – De 48,1 € ou mais | 12,8 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 47,1 € ou mais, mas inferior a 48,1 € | 12,8 + 1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0218) |
-|  | – – – – – De 46,2 € ou mais, mas inferior a 47,1 € | 12,8 + 1,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0218) |
-|  | – – – – – De 45,2 € ou mais, mas inferior a 46,2 € | 12,8 + 2,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0218) |
-|  | – – – – – De 44,3 € ou mais, mas inferior a 45,2 € | 12,8 + 3,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0218) |
-|  | – – – – – De 35 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 44,3 € | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) [(^3^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0218) |
-|  | – – – – – De 34,3 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 35 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) [(^5^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0220) |
-|  | – – – – – De 33,6 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 34,3 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) [(^6^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0221) |
-|  | – – – – – De 32,9 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 33,6 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) [(^7^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0222) |
-|  | – – – – – De 32,2 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 32,9 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) [(^8^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0223) |
-|  | – – – – – Inferior a 32,2 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 48,1 € ou mais | 12,8 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 47,1 € ou mais, mas inferior a 48,1 € | 12,8 + 1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0218) |
+|  | – – – – – De 46,2 € ou mais, mas inferior a 47,1 € | 12,8 + 1,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0218) |
+|  | – – – – – De 45,2 € ou mais, mas inferior a 46,2 € | 12,8 + 2,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0218) |
+|  | – – – – – De 44,3 € ou mais, mas inferior a 45,2 € | 12,8 + 3,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0218) |
+|  | – – – – – De 35 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 44,3 € | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0218) |
+|  | – – – – – De 34,3 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 35 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) [(^5^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0220) |
+|  | – – – – – De 33,6 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 34,3 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) [(^6^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0221) |
+|  | – – – – – De 32,9 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 33,6 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) [(^7^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0222) |
+|  | – – – – – De 32,2 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 32,9 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) [(^8^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0223) |
+|  | – – – – – Inferior a 32,2 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – Outros: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – – De 48,1 € ou mais | 12,8 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 47,1 € ou mais, mas inferior a 48,1 € | 12,8 + 1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 46,2 € ou mais, mas inferior a 47,1 € | 12,8 + 1,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 45,2 € ou mais, mas inferior a 46,2 € | 12,8 + 2,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 44,3 € ou mais, mas inferior a 45,2 € | 12,8 + 3,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – Inferior a 44,3 € | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 48,1 € ou mais | 12,8 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 47,1 € ou mais, mas inferior a 48,1 € | 12,8 + 1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 46,2 € ou mais, mas inferior a 47,1 € | 12,8 + 1,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 45,2 € ou mais, mas inferior a 46,2 € | 12,8 + 2,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 44,3 € ou mais, mas inferior a 45,2 € | 12,8 + 3,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – Inferior a 44,3 € | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – De 16 de maio a 30 de setembro: |  |
-|  | – – – Destinados a transformação [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0217): |  |
+|  | – – – Destinados a transformação [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0217): |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – De 48,1 € ou mais | 16 |
-|  | – – – – – De 47,1 € ou mais, mas inferior a 48,1 € | 16 + 1 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0224) |
-|  | – – – – – De 46,2 € ou mais, mas inferior a 47,1 € | 16 + 1,9 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0224) |
-|  | – – – – – De 45,2 € ou mais, mas inferior a 46,2 € | 16 + 2,9 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0224) |
-|  | – – – – – De 44,3 € ou mais, mas inferior a 45,2 € | 16 + 3,8 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0224) |
-|  | – – – – – De 35 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 44,3 € | 16 + 37,8 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0224) |
-|  | – – – – – De 34,3 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 35 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net [(^10^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0225) |
-|  | – – – – – De 33,6 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 34,3 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net [(^11^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0226) |
-|  | – – – – – De 32,9 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 33,6 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net [(^12^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0227) |
-|  | – – – – – De 32,2 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 32,9 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net [(^13^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0228) |
-|  | – – – – – Inferior a 32,2 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net |
+|  | – – – – – De 47,1 € ou mais, mas inferior a 48,1 € | 16 + 1 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0224) |
+|  | – – – – – De 46,2 € ou mais, mas inferior a 47,1 € | 16 + 1,9 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0224) |
+|  | – – – – – De 45,2 € ou mais, mas inferior a 46,2 € | 16 + 2,9 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0224) |
+|  | – – – – – De 44,3 € ou mais, mas inferior a 45,2 € | 16 + 3,8 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0224) |
+|  | – – – – – De 35 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 44,3 € | 16 + 37,8 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0224) |
+|  | – – – – – De 34,3 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 35 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net [(^10^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0225) |
+|  | – – – – – De 33,6 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 34,3 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net [(^11^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0226) |
+|  | – – – – – De 32,9 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 33,6 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net [(^12^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0227) |
+|  | – – – – – De 32,2 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 32,9 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net [(^13^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0228) |
+|  | – – – – – Inferior a 32,2 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net |
 |  | – – – Outros: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – De 48,1 € ou mais | 16 |
@@ -694,19 +694,19 @@ O elemento agrícola (em euros por 100 quilogramas de peso líquido) aplicável 
 |  | – – – – – De 44,3 € ou mais, mas inferior a 45,2 € | 16 + 3,8 €/100 kg/net |
 |  | – – – – – Inferior a 44,3 € | 16 + 37,8 €/100 kg/net |
 |  | – – De 1 de outubro a 31 de outubro: |  |
-|  | – – – Destinados a transformação [(^2^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0217): |  |
+|  | – – – Destinados a transformação [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0217): |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – De 68,3 € ou mais | 16 |
-|  | – – – – – De 66,9 € ou mais, mas inferior a 68,3 € | 16 + 1,4 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0224) |
-|  | – – – – – De 65,6 € ou mais, mas inferior a 66,9 € | 16 + 2,7 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0224) |
-|  | – – – – – De 64,2 € ou mais, mas inferior a 65,6 € | 16 + 4,1 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0224) |
-|  | – – – – – De 62,8 € ou mais, mas inferior a 64,2 € | 16 + 5,5 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0224) |
-|  | – – – – – De 35 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 62,8 € | 16 + 37,8 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0224) |
-|  | – – – – – De 34,3 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 35 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net [(^10^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0225) |
-|  | – – – – – De 33,6 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 34,3 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net [(^11^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0226) |
-|  | – – – – – De 32,9 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 33,6 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net [(^12^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0227) |
-|  | – – – – – De 32,2 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 32,9 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net [(^13^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0228) |
-|  | – – – – – Inferior a 32,2 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net |
+|  | – – – – – De 66,9 € ou mais, mas inferior a 68,3 € | 16 + 1,4 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0224) |
+|  | – – – – – De 65,6 € ou mais, mas inferior a 66,9 € | 16 + 2,7 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0224) |
+|  | – – – – – De 64,2 € ou mais, mas inferior a 65,6 € | 16 + 4,1 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0224) |
+|  | – – – – – De 62,8 € ou mais, mas inferior a 64,2 € | 16 + 5,5 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0224) |
+|  | – – – – – De 35 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 62,8 € | 16 + 37,8 €/100 kg/net [(^9^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0224) |
+|  | – – – – – De 34,3 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 35 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net [(^10^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0225) |
+|  | – – – – – De 33,6 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 34,3 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net [(^11^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0226) |
+|  | – – – – – De 32,9 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 33,6 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net [(^12^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0227) |
+|  | – – – – – De 32,2 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 32,9 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net [(^13^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0228) |
+|  | – – – – – Inferior a 32,2 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 16 + 37,8 €/100 kg/net |
 |  | – – – Outros: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – De 68,3 € ou mais | 16 |
@@ -717,20 +717,20 @@ O elemento agrícola (em euros por 100 quilogramas de peso líquido) aplicável 
 |  | – – – – – Inferior a 62,8 € | 16 + 37,8 €/100 kg/net |
 |  | – – De 1 de novembro a 10 de novembro: |  |
 |  | – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – De 68,3 € ou mais | 12,8 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 66,9 € ou mais, mas inferior a 68,3 € | 12,8 + 1,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 65,6 € ou mais, mas inferior a 66,9 € | 12,8 + 2,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 64,2 € ou mais, mas inferior a 65,6 € | 12,8 + 4,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 62,8 € ou mais, mas inferior a 64,2 € | 12,8 + 5,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – Inferior a 62,8 € | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 68,3 € ou mais | 12,8 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 66,9 € ou mais, mas inferior a 68,3 € | 12,8 + 1,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 65,6 € ou mais, mas inferior a 66,9 € | 12,8 + 2,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 64,2 € ou mais, mas inferior a 65,6 € | 12,8 + 4,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 62,8 € ou mais, mas inferior a 64,2 € | 12,8 + 5,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – Inferior a 62,8 € | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – De 11 de novembro a 31 de dezembro: |  |
 |  | – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – De 60,5 € ou mais | 12,8 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 59,3 € ou mais, mas inferior a 60,5 € | 12,8 + 1,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 58,1 € ou mais, mas inferior a 59,3 € | 12,8 + 2,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 56,9 € ou mais, mas inferior a 58,1 € | 12,8 + 3,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 55,7 € ou mais, mas inferior a 56,9 € | 12,8 + 4,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – Inferior a 55,7 € | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 60,5 € ou mais | 12,8 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 59,3 € ou mais, mas inferior a 60,5 € | 12,8 + 1,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 58,1 € ou mais, mas inferior a 59,3 € | 12,8 + 2,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 56,9 € ou mais, mas inferior a 58,1 € | 12,8 + 3,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 55,7 € ou mais, mas inferior a 56,9 € | 12,8 + 4,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – Inferior a 55,7 € | 12,8 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 | **0709** | Outros produtos hortícolas, frescos ou refrigerados: |  |
 |  | – Outros: |  |
 | **0709 91 00** | – – Alcachofras: |  |
@@ -807,20 +807,20 @@ O elemento agrícola (em euros por 100 quilogramas de peso líquido) aplicável 
 | **0805 10 22** | – – – Laranjas-da-baía: |  |
 |  | – – – – De 1 de janeiro a 31 de março: |  |
 |  | – – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – – – De 35,4 € ou mais | 16 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 34,7 € ou mais, mas inferior a 35,4 € | 16 + 0,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 34 € ou mais, mas inferior a 34,7 € | 16 + 1,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 33,3 € ou mais, mas inferior a 34 € | 16 + 2,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 32,6 € ou mais, mas inferior a 33,3 € | 16 + 2,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – Inferior a 32,6 € | 16 + 7,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 35,4 € ou mais | 16 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 34,7 € ou mais, mas inferior a 35,4 € | 16 + 0,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 34 € ou mais, mas inferior a 34,7 € | 16 + 1,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 33,3 € ou mais, mas inferior a 34 € | 16 + 2,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 32,6 € ou mais, mas inferior a 33,3 € | 16 + 2,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – Inferior a 32,6 € | 16 + 7,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – – De 1 de abril a 30 de abril: |  |
 |  | – – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – – – De 35,4 € ou mais | 10,4 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 34,7 € ou mais, mas inferior a 35,4 € | 10,4 + 0,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 34 € ou mais, mas inferior a 34,7 € | 10,4 + 1,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 33,3 € ou mais, mas inferior a 34 € | 10,4 + 2,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 32,6 € ou mais, mas inferior a 33,3 € | 10,4 + 2,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – Inferior a 32,6 € | 10,4 + 7,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 35,4 € ou mais | 10,4 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 34,7 € ou mais, mas inferior a 35,4 € | 10,4 + 0,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 34 € ou mais, mas inferior a 34,7 € | 10,4 + 1,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 33,3 € ou mais, mas inferior a 34 € | 10,4 + 2,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 32,6 € ou mais, mas inferior a 33,3 € | 10,4 + 2,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – Inferior a 32,6 € | 10,4 + 7,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – – De 1 de maio a 15 de maio: |  |
 |  | – – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – – De 35,4 € ou mais | 4,8 |
@@ -850,20 +850,20 @@ O elemento agrícola (em euros por 100 quilogramas de peso líquido) aplicável 
 | **0805 10 24** | – – – Laranjas brancas: |  |
 |  | – – – – De 1 de janeiro a 31 de março: |  |
 |  | – – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – – – De 35,4 € ou mais | 16 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 34,7 € ou mais, mas inferior a 35,4 € | 16 + 0,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 34 € ou mais, mas inferior a 34,7 € | 16 + 1,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 33,3 € ou mais, mas inferior a 34 € | 16 + 2,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 32,6 € ou mais, mas inferior a 33,3 € | 16 + 2,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – Inferior a 32,6 € | 16 + 7,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 35,4 € ou mais | 16 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 34,7 € ou mais, mas inferior a 35,4 € | 16 + 0,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 34 € ou mais, mas inferior a 34,7 € | 16 + 1,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 33,3 € ou mais, mas inferior a 34 € | 16 + 2,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 32,6 € ou mais, mas inferior a 33,3 € | 16 + 2,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – Inferior a 32,6 € | 16 + 7,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – – De 1 de abril a 30 de abril: |  |
 |  | – – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – – – De 35,4 € ou mais | 10,4 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 34,7 € ou mais, mas inferior a 35,4 € | 10,4 + 0,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 34 € ou mais, mas inferior a 34,7 € | 10,4 + 1,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 33,3 € ou mais, mas inferior a 34 € | 10,4 + 2,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 32,6 € ou mais, mas inferior a 33,3 € | 10,4 + 2,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – Inferior a 32,6 € | 10,4 + 7,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 35,4 € ou mais | 10,4 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 34,7 € ou mais, mas inferior a 35,4 € | 10,4 + 0,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 34 € ou mais, mas inferior a 34,7 € | 10,4 + 1,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 33,3 € ou mais, mas inferior a 34 € | 10,4 + 2,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 32,6 € ou mais, mas inferior a 33,3 € | 10,4 + 2,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – Inferior a 32,6 € | 10,4 + 7,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – – De 1 de maio a 15 de maio: |  |
 |  | – – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – – De 35,4 € ou mais | 4,8 |
@@ -893,20 +893,20 @@ O elemento agrícola (em euros por 100 quilogramas de peso líquido) aplicável 
 | **0805 10 28** | – – – Outras: |  |
 |  | – – – – De 1 de janeiro a 31 de março: |  |
 |  | – – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – – – De 35,4 € ou mais | 16 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 34,7 € ou mais, mas inferior a 35,4 € | 16 + 0,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 34 € ou mais, mas inferior a 34,7 € | 16 + 1,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 33,3 € ou mais, mas inferior a 34 € | 16 + 2,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 32,6 € ou mais, mas inferior a 33,3 € | 16 + 2,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – Inferior a 32,6 € | 16 + 7,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 35,4 € ou mais | 16 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 34,7 € ou mais, mas inferior a 35,4 € | 16 + 0,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 34 € ou mais, mas inferior a 34,7 € | 16 + 1,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 33,3 € ou mais, mas inferior a 34 € | 16 + 2,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 32,6 € ou mais, mas inferior a 33,3 € | 16 + 2,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – Inferior a 32,6 € | 16 + 7,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – – De 1 de abril a 30 de abril: |  |
 |  | – – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – – – De 35,4 € ou mais | 10,4 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 34,7 € ou mais, mas inferior a 35,4 € | 10,4 + 0,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 34 € ou mais, mas inferior a 34,7 € | 10,4 + 1,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 33,3 € ou mais, mas inferior a 34 € | 10,4 + 2,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 32,6 € ou mais, mas inferior a 33,3 € | 10,4 + 2,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – Inferior a 32,6 € | 10,4 + 7,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 35,4 € ou mais | 10,4 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 34,7 € ou mais, mas inferior a 35,4 € | 10,4 + 0,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 34 € ou mais, mas inferior a 34,7 € | 10,4 + 1,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 33,3 € ou mais, mas inferior a 34 € | 10,4 + 2,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 32,6 € ou mais, mas inferior a 33,3 € | 10,4 + 2,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – Inferior a 32,6 € | 10,4 + 7,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – – De 1 de maio a 15 de maio: |  |
 |  | – – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – – De 35,4 € ou mais | 4,8 |
@@ -1030,13 +1030,13 @@ O elemento agrícola (em euros por 100 quilogramas de peso líquido) aplicável 
 |  | – – – Outras: |  |
 |  | – – – – De 1 de janeiro ao fim de fevereiro: |  |
 |  | – – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – – – De 28,6 € ou mais | 16 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 28 € ou mais, mas inferior a 28,6 € | 16 + 0,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 27,5 € ou mais, mas inferior a 28 € | 16 + 1,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 26,9 € ou mais, mas inferior a 27,5 € | 16 + 1,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 26,3 € ou mais, mas inferior a 26,9 € | 16 + 2,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – Inferior a 26,3 € | 16 + 10,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 1 de março a 31 de outubro | 16 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 28,6 € ou mais | 16 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 28 € ou mais, mas inferior a 28,6 € | 16 + 0,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 27,5 € ou mais, mas inferior a 28 € | 16 + 1,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 26,9 € ou mais, mas inferior a 27,5 € | 16 + 1,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 26,3 € ou mais, mas inferior a 26,9 € | 16 + 2,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – Inferior a 26,3 € | 16 + 10,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 1 de março a 31 de outubro | 16 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – – De 1 de novembro a 31 de dezembro: |  |
 |  | – – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – – De 28,6 € ou mais | 16 |
@@ -1049,36 +1049,36 @@ O elemento agrícola (em euros por 100 quilogramas de peso líquido) aplicável 
 | **0805 50 10** | – – Limões (*Citrus limon*, *Citrus limonum*): |  |
 |  | – – – De 1 de janeiro a 30 de abril: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – – De 46,2 € ou mais | 6,4 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 45,3 € ou mais, mas inferior a 46,2 € | 6,4 + 0,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 44,4 € ou mais, mas inferior a 45,3 € | 6,4 + 1,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 43,4 € ou mais, mas inferior a 44,4 € | 6,4 + 2,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 42,5 € ou mais, mas inferior a 43,4 € | 6,4 + 3,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – Inferior a 42,5 € | 6,4 + 25,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 46,2 € ou mais | 6,4 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 45,3 € ou mais, mas inferior a 46,2 € | 6,4 + 0,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 44,4 € ou mais, mas inferior a 45,3 € | 6,4 + 1,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 43,4 € ou mais, mas inferior a 44,4 € | 6,4 + 2,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 42,5 € ou mais, mas inferior a 43,4 € | 6,4 + 3,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – Inferior a 42,5 € | 6,4 + 25,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – De 1 de maio a 31 de maio: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – – De 46,2 € ou mais | 6,4 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 45,3 € ou mais, mas inferior a 46,2 € | 6,4 + 0,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 44,4 € ou mais, mas inferior a 45,3 € | 6,4 + 1,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 43,4 € ou mais, mas inferior a 44,4 € | 6,4 + 2,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 42,5 € ou mais, mas inferior a 43,4 € | 6,4 + 3,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 41,6 € ou mais, mas inferior a 42,5 € | 6,4 + 4,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 40,7 € ou mais, mas inferior a 41,6 € | 6,4 + 5,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 39,7 € ou mais, mas inferior a 40,7 € | 6,4 + 6,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 38,8 € ou mais, mas inferior a 39,7 € | 6,4 + 7,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – Inferior a 38,8 € | 6,4 + 25,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 46,2 € ou mais | 6,4 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 45,3 € ou mais, mas inferior a 46,2 € | 6,4 + 0,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 44,4 € ou mais, mas inferior a 45,3 € | 6,4 + 1,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 43,4 € ou mais, mas inferior a 44,4 € | 6,4 + 2,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 42,5 € ou mais, mas inferior a 43,4 € | 6,4 + 3,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 41,6 € ou mais, mas inferior a 42,5 € | 6,4 + 4,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 40,7 € ou mais, mas inferior a 41,6 € | 6,4 + 5,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 39,7 € ou mais, mas inferior a 40,7 € | 6,4 + 6,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 38,8 € ou mais, mas inferior a 39,7 € | 6,4 + 7,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – Inferior a 38,8 € | 6,4 + 25,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – De 1 de junho a 31 de julho: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – – De 55,8 € ou mais | 6,4 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 54,7 € ou mais, mas inferior a 55,8 € | 6,4 + 1,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 53,6 € ou mais, mas inferior a 54,7 € | 6,4 + 2,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 52,5 € ou mais, mas inferior a 53,6 € | 6,4 + 3,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 51,3 € ou mais, mas inferior a 52,5 € | 6,4 + 4,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 50,2 € ou mais, mas inferior a 51,3 € | 6,4 + 5,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 49,1 € ou mais, mas inferior a 50,2 € | 6,4 + 6,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 48 € ou mais, mas inferior a 49,1 € | 6,4 + 7,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 46,9 € ou mais, mas inferior a 48 € | 6,4 + 8,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – Inferior a 46,9 € | 6,4 + 25,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 55,8 € ou mais | 6,4 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 54,7 € ou mais, mas inferior a 55,8 € | 6,4 + 1,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 53,6 € ou mais, mas inferior a 54,7 € | 6,4 + 2,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 52,5 € ou mais, mas inferior a 53,6 € | 6,4 + 3,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 51,3 € ou mais, mas inferior a 52,5 € | 6,4 + 4,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 50,2 € ou mais, mas inferior a 51,3 € | 6,4 + 5,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 49,1 € ou mais, mas inferior a 50,2 € | 6,4 + 6,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 48 € ou mais, mas inferior a 49,1 € | 6,4 + 7,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 46,9 € ou mais, mas inferior a 48 € | 6,4 + 8,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – Inferior a 46,9 € | 6,4 + 25,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – De 1 de agosto a 15 de agosto: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – De 55,8 € ou mais | 6,4 |
@@ -1110,17 +1110,17 @@ O elemento agrícola (em euros por 100 quilogramas de peso líquido) aplicável 
 | **0806 10** | – Frescas: |  |
 | **0806 10 10** | – – De mesa: |  |
 |  | – – – De 1 de janeiro a 14 de julho: |  |
-|  | – – – – Da variedade *Imperador* (*Vitis vinifera* c.v.) de 1 de janeiro a 31 de janeiro [(^14^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0229) | 8 |
+|  | – – – – Da variedade *Imperador* (*Vitis vinifera* c.v.) de 1 de janeiro a 31 de janeiro [(^14^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0229) | 8 |
 |  | – – – – Outras | 11,5 |
 |  | – – – De 15 de julho a 20 de julho | 14,1 |
 |  | – – – De 21 de julho a 31 de outubro: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – – De 54,6 € ou mais | 14,1 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 53,5 € ou mais, mas inferior a 54,6 € | 17,6 + 1,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 52,4 € ou mais, mas inferior a 53,5 € | 17,6 + 2,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 51,3 € ou mais, mas inferior a 52,4 € | 17,6 + 3,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 50,2 € ou mais, mas inferior a 51,3 € | 17,6 + 4,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – Inferior a 50,2 € | 17,6 + 9,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 54,6 € ou mais | 14,1 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 53,5 € ou mais, mas inferior a 54,6 € | 17,6 + 1,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 52,4 € ou mais, mas inferior a 53,5 € | 17,6 + 2,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 51,3 € ou mais, mas inferior a 52,4 € | 17,6 + 3,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 50,2 € ou mais, mas inferior a 51,3 € | 17,6 + 4,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – Inferior a 50,2 € | 17,6 + 9,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – De 1 de novembro a 20 de novembro: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – De 47,6 € ou mais | 11,5 |
@@ -1130,7 +1130,7 @@ O elemento agrícola (em euros por 100 quilogramas de peso líquido) aplicável 
 |  | – – – – – De 43,8 € ou mais, mas inferior a 44,7 € | 14,4 + 3,8 €/100 kg/net |
 |  | – – – – – Inferior a 43,8 € | 14,4 + 9,6 €/100 kg/net |
 |  | – – – De 21 de novembro a 31 de dezembro: |  |
-|  | – – – – Da variedade *Imperador* (*Vitis vinifera* c.v.) de 1 de dezembro a 31 de dezembro [(^14^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0229) | 8 |
+|  | – – – – Da variedade *Imperador* (*Vitis vinifera* c.v.) de 1 de dezembro a 31 de dezembro [(^14^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0229) | 8 |
 |  | – – – – Outras | 11,5 |
 | **0808** | Maçãs, peras e marmelos, frescos: |  |
 | **0808 10** | – Maçãs: |  |
@@ -1156,33 +1156,33 @@ O elemento agrícola (em euros por 100 quilogramas de peso líquido) aplicável 
 |  | – – – De 1 de abril a 30 de junho: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – De 56,8 € ou mais | Isenção |
-|  | – – – – – De 55,7 € ou mais, mas inferior a 56,8 € | 4,8 + 1,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) [(^15^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0230) |
-|  | – – – – – De 54,5 € ou mais, mas inferior a 55,7 € | 4,8 + 2,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) [(^16^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0231) |
-|  | – – – – – De 53,4 € ou mais, mas inferior a 54,5 € | 4,8 + 3,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) [(^17^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0232) |
-|  | – – – – – De 52,3 € ou mais, mas inferior a 53,4 € | 4,8 + 4,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) [(^18^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0233) |
-|  | – – – – – De 51,1 € ou mais, mas inferior a 52,3 € | 4,8 + 5,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) [(^19^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0234) |
-|  | – – – – – De 50 € ou mais, mas inferior a 51,1 € | 4,8 + 6,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) [(^20^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0235) |
-|  | – – – – – De 48,8 € ou mais, mas inferior a 50 € | 4,8 + 8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) [(^21^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0236) |
-|  | – – – – – Inferior a 48,8 € | 4,8 + 23,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) [(^22^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0237) |
+|  | – – – – – De 55,7 € ou mais, mas inferior a 56,8 € | 4,8 + 1,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) [(^15^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0230) |
+|  | – – – – – De 54,5 € ou mais, mas inferior a 55,7 € | 4,8 + 2,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) [(^16^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0231) |
+|  | – – – – – De 53,4 € ou mais, mas inferior a 54,5 € | 4,8 + 3,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) [(^17^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0232) |
+|  | – – – – – De 52,3 € ou mais, mas inferior a 53,4 € | 4,8 + 4,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) [(^18^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0233) |
+|  | – – – – – De 51,1 € ou mais, mas inferior a 52,3 € | 4,8 + 5,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) [(^19^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0234) |
+|  | – – – – – De 50 € ou mais, mas inferior a 51,1 € | 4,8 + 6,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) [(^20^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0235) |
+|  | – – – – – De 48,8 € ou mais, mas inferior a 50 € | 4,8 + 8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) [(^21^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0236) |
+|  | – – – – – Inferior a 48,8 € | 4,8 + 23,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) [(^22^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0237) |
 |  | – – – De 1 de julho a 15 de julho: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – De 45,7 € ou mais | Isenção |
-|  | – – – – – De 44,8 € ou mais, mas inferior a 45,7 € | 4,8 + 0,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 43,9 € ou mais, mas inferior a 44,8 € | 4,8 + 1,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 43 € ou mais, mas inferior a 43,9 € | 4,8 + 2,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 42 € ou mais, mas inferior a 43 € | 4,8 + 3,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 41,1 € ou mais, mas inferior a 42 € | 4,8 + 4,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 40,2 € ou mais, mas inferior a 41,1 € | 4,8 + 5,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 39,3 € ou mais, mas inferior a 40,2 € | 4,8 + 6,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – Inferior a 39,3 € | 4,8 + 23,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 44,8 € ou mais, mas inferior a 45,7 € | 4,8 + 0,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 43,9 € ou mais, mas inferior a 44,8 € | 4,8 + 1,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 43 € ou mais, mas inferior a 43,9 € | 4,8 + 2,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 42 € ou mais, mas inferior a 43 € | 4,8 + 3,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 41,1 € ou mais, mas inferior a 42 € | 4,8 + 4,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 40,2 € ou mais, mas inferior a 41,1 € | 4,8 + 5,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 39,3 € ou mais, mas inferior a 40,2 € | 4,8 + 6,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – Inferior a 39,3 € | 4,8 + 23,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – De 16 de julho a 31 de julho: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – De 45,7 € ou mais | Isenção |
-|  | – – – – – De 44,8 € ou mais, mas inferior a 45,7 € | 4,8 + 0,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 43,9 € ou mais, mas inferior a 44,8 € | 4,8 + 1,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 43 € ou mais, mas inferior a 43,9 € | 4,8 + 2,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 42 € ou mais, mas inferior a 43 € | 4,8 + 3,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – Inferior a 42 € | 4,8 + 23,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 44,8 € ou mais, mas inferior a 45,7 € | 4,8 + 0,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 43,9 € ou mais, mas inferior a 44,8 € | 4,8 + 1,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 43 € ou mais, mas inferior a 43,9 € | 4,8 + 2,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 42 € ou mais, mas inferior a 43 € | 4,8 + 3,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – Inferior a 42 € | 4,8 + 23,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – De 1 de agosto a 31 de dezembro: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – De 45,7 € ou mais | 9 |
@@ -1212,14 +1212,14 @@ O elemento agrícola (em euros por 100 quilogramas de peso líquido) aplicável 
 |  | – – – De 1 de abril a 30 de abril: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – De 51 € ou mais | Isenção |
-|  | – – – – – De 50 € ou mais, mas inferior a 51 € | 4 + 1 €/100 kg/net [(^23^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0238) |
-|  | – – – – – De 49 € ou mais, mas inferior a 50 € | 4 + 2 €/100 kg/net [(^24^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0239) |
-|  | – – – – – De 47,9 € ou mais, mas inferior a 49 € | 4 + 3,1 €/100 kg/net [(^25^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0240) |
-|  | – – – – – De 46,9 € ou mais, mas inferior a 47,9 € | 4 + 4,1 €/100 kg/net [(^26^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0241) |
-|  | – – – – – De 45,9 € ou mais, mas inferior a 46,9 € | 4 + 5,1 €/100 kg/net [(^27^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0242) |
-|  | – – – – – De 44,9 € ou mais, mas inferior a 45,9 € | 4 + 6,1 €/100 kg/net [(^28^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0243) |
-|  | – – – – – De 43,9 € ou mais, mas inferior a 44,9 € | 4 + 7,1 €/100 kg/net [(^29^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0244) |
-|  | – – – – – Inferior a 43,9 € | 4 + 23,8 €/100 kg/net [(^30^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0245) |
+|  | – – – – – De 50 € ou mais, mas inferior a 51 € | 4 + 1 €/100 kg/net [(^23^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0238) |
+|  | – – – – – De 49 € ou mais, mas inferior a 50 € | 4 + 2 €/100 kg/net [(^24^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0239) |
+|  | – – – – – De 47,9 € ou mais, mas inferior a 49 € | 4 + 3,1 €/100 kg/net [(^25^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0240) |
+|  | – – – – – De 46,9 € ou mais, mas inferior a 47,9 € | 4 + 4,1 €/100 kg/net [(^26^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0241) |
+|  | – – – – – De 45,9 € ou mais, mas inferior a 46,9 € | 4 + 5,1 €/100 kg/net [(^27^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0242) |
+|  | – – – – – De 44,9 € ou mais, mas inferior a 45,9 € | 4 + 6,1 €/100 kg/net [(^28^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0243) |
+|  | – – – – – De 43,9 € ou mais, mas inferior a 44,9 € | 4 + 7,1 €/100 kg/net [(^29^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0244) |
+|  | – – – – – Inferior a 43,9 € | 4 + 23,8 €/100 kg/net [(^30^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0245) |
 |  | – – – De 1 de maio a 30 de junho | 2,5 MIN 1 €/100 kg/net |
 |  | – – – De 1 de julho a 15 de julho: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
@@ -1242,48 +1242,48 @@ O elemento agrícola (em euros por 100 quilogramas de peso líquido) aplicável 
 |  | – – – – – Inferior a 42,8 € | 8 + 23,8 €/100 kg/net |
 |  | – – – De 1 de agosto a 31 de outubro: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – – De 38,8 € ou mais | 10,4 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 38 € ou mais, mas inferior a 38,8 € | 10,4 + 0,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 37,2 € ou mais, mas inferior a 38 € | 10,4 + 1,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 36,5 € ou mais, mas inferior a 37,2 € | 10,4 + 2,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 35,7 € ou mais, mas inferior a 36,5 € | 10,4 + 3,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – Inferior a 35,7 € | 10,4 + 23,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 38,8 € ou mais | 10,4 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 38 € ou mais, mas inferior a 38,8 € | 10,4 + 0,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 37,2 € ou mais, mas inferior a 38 € | 10,4 + 1,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 36,5 € ou mais, mas inferior a 37,2 € | 10,4 + 2,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 35,7 € ou mais, mas inferior a 36,5 € | 10,4 + 3,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – Inferior a 35,7 € | 10,4 + 23,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – De 1 de novembro a 31 de dezembro: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – – De 51 € ou mais | 10,4 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 50 € ou mais, mas inferior a 51 € | 10,4 + 1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 49 € ou mais, mas inferior a 50 € | 10,4 + 2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 47,9 € ou mais, mas inferior a 49 € | 10,4 + 3,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 46,9 € ou mais, mas inferior a 47,9 € | 10,4 + 4,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – Inferior a 46,9 € | 10,4 + 23,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 51 € ou mais | 10,4 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 50 € ou mais, mas inferior a 51 € | 10,4 + 1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 49 € ou mais, mas inferior a 50 € | 10,4 + 2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 47,9 € ou mais, mas inferior a 49 € | 10,4 + 3,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 46,9 € ou mais, mas inferior a 47,9 € | 10,4 + 4,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – Inferior a 46,9 € | 10,4 + 23,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 | **0809** | Damascos, cerejas, pêssegos (incluindo as nectarinas), ameixas e abrunhos, frescos: |  |
 | **0809 10 00** | – Damascos: |  |
-|  | – – De 1 de janeiro a 31 de maio | 20 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – De 1 de janeiro a 31 de maio | 20 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – De 1 de junho a 20 de junho: |  |
 |  | – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – De 107,1 € ou mais | 20 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 105 € ou mais, mas inferior a 107,1 € | 20 + 2,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 102,8 € ou mais, mas inferior a 105 € | 20 + 4,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 100,7 € ou mais, mas inferior a 102,8 € | 20 + 6,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 98,5 € ou mais, mas inferior a 100,7 € | 20 + 8,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – Inferior a 98,5 € | 20 + 22,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 107,1 € ou mais | 20 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 105 € ou mais, mas inferior a 107,1 € | 20 + 2,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 102,8 € ou mais, mas inferior a 105 € | 20 + 4,3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 100,7 € ou mais, mas inferior a 102,8 € | 20 + 6,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 98,5 € ou mais, mas inferior a 100,7 € | 20 + 8,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – Inferior a 98,5 € | 20 + 22,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – De 21 de junho a 30 de junho: |  |
 |  | – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – De 87,3 € ou mais | 20 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 85,6 € ou mais, mas inferior a 87,3 € | 20 + 1,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 83,8 € ou mais, mas inferior a 85,6 € | 20 + 3,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 82,1 € ou mais, mas inferior a 83,8 € | 20 + 5,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 80,3 € ou mais, mas inferior a 82,1 € | 20 + 7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – Inferior a 80,3 € | 20 + 22,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 87,3 € ou mais | 20 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 85,6 € ou mais, mas inferior a 87,3 € | 20 + 1,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 83,8 € ou mais, mas inferior a 85,6 € | 20 + 3,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 82,1 € ou mais, mas inferior a 83,8 € | 20 + 5,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 80,3 € ou mais, mas inferior a 82,1 € | 20 + 7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – Inferior a 80,3 € | 20 + 22,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – De 1 de julho a 31 de julho: |  |
 |  | – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – De 77,1 € ou mais | 20 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 75,6 € ou mais, mas inferior a 77,1 € | 20 + 1,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 74 € ou mais, mas inferior a 75,6 € | 20 + 3,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 72,5 € ou mais, mas inferior a 74 € | 20 + 4,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – De 70,9 € ou mais, mas inferior a 72,5 € | 20 + 6,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – Inferior a 70,9 € | 20 + 22,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – De 1 de agosto a 31 de dezembro | 20 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 77,1 € ou mais | 20 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 75,6 € ou mais, mas inferior a 77,1 € | 20 + 1,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 74 € ou mais, mas inferior a 75,6 € | 20 + 3,1 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 72,5 € ou mais, mas inferior a 74 € | 20 + 4,6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – De 70,9 € ou mais, mas inferior a 72,5 € | 20 + 6,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – Inferior a 70,9 € | 20 + 22,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – De 1 de agosto a 31 de dezembro | 20 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – Cerejas: |  |
 | **0809 21 00** | – – Ginjas (*Prunus cerasus*): |  |
 |  | – – – De 1 de janeiro a 30 de abril | 12 |
@@ -1291,83 +1291,83 @@ O elemento agrícola (em euros por 100 quilogramas de peso líquido) aplicável 
 |  | – – – De 21 de maio a 31 de maio: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – De 149,4 € ou mais | 12 |
-|  | – – – – – De 146,4 € ou mais, mas inferior a 149,4 € | 12 + 3 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 143,4 € ou mais, mas inferior a 146,4 € | 12 + 6 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 140,4 € ou mais, mas inferior a 143,4 € | 12 + 9 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 137,4 € ou mais, mas inferior a 140,4 € | 12 + 12 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 50,7 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 137,4 € | 12 + 27,4 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 49,7 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 50,7 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^32^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0247) |
-|  | – – – – – De 48,7 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 49,7 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^33^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0248) |
-|  | – – – – – De 47,7 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 48,7 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^34^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0249) |
-|  | – – – – – De 46,6 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 47,7 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^35^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0250) |
-|  | – – – – – Inferior a 46,6 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net |
+|  | – – – – – De 146,4 € ou mais, mas inferior a 149,4 € | 12 + 3 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 143,4 € ou mais, mas inferior a 146,4 € | 12 + 6 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 140,4 € ou mais, mas inferior a 143,4 € | 12 + 9 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 137,4 € ou mais, mas inferior a 140,4 € | 12 + 12 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 50,7 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 137,4 € | 12 + 27,4 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 49,7 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 50,7 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^32^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0247) |
+|  | – – – – – De 48,7 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 49,7 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^33^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0248) |
+|  | – – – – – De 47,7 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 48,7 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^34^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0249) |
+|  | – – – – – De 46,6 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 47,7 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^35^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0250) |
+|  | – – – – – Inferior a 46,6 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net |
 |  | – – – De 1 de junho a 15 de julho: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – De 125,4 € ou mais | 12 |
-|  | – – – – – De 122,9 € ou mais, mas inferior a 125,4 € | 12 + 2,5 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 120,4 € ou mais, mas inferior a 122,9 € | 12 + 5 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 117,9 € ou mais, mas inferior a 120,4 € | 12 + 7,5 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 115,4 € ou mais, mas inferior a 117,9 € | 12 + 10 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 50,7 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 115,4 € | 12 + 27,4 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 49,7 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 50,7 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^32^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0247) |
-|  | – – – – – De 48,7 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 49,7 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^33^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0248) |
-|  | – – – – – De 47,7 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 48,7 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^34^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0249) |
-|  | – – – – – De 46,6 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 47,7 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^35^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0250) |
-|  | – – – – – Inferior a 46,6 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net |
+|  | – – – – – De 122,9 € ou mais, mas inferior a 125,4 € | 12 + 2,5 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 120,4 € ou mais, mas inferior a 122,9 € | 12 + 5 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 117,9 € ou mais, mas inferior a 120,4 € | 12 + 7,5 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 115,4 € ou mais, mas inferior a 117,9 € | 12 + 10 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 50,7 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 115,4 € | 12 + 27,4 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 49,7 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 50,7 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^32^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0247) |
+|  | – – – – – De 48,7 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 49,7 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^33^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0248) |
+|  | – – – – – De 47,7 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 48,7 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^34^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0249) |
+|  | – – – – – De 46,6 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 47,7 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^35^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0250) |
+|  | – – – – – Inferior a 46,6 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net |
 |  | – – – De 16 de julho a 31 de julho: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – De 125,4 € ou mais | 12 |
-|  | – – – – – De 122,9 € ou mais, mas inferior a 125,4 € | 12 + 2,5 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 120,4 € ou mais, mas inferior a 122,9 € | 12 + 5 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 117,9 € ou mais, mas inferior a 120,4 € | 12 + 7,5 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 115,4 € ou mais, mas inferior a 117,9 € | 12 + 10 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 45,9 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 115,4 € | 12 + 27,4 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 45 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 45,9 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^36^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0251) |
-|  | – – – – – De 44,1 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 45 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^37^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0252) |
-|  | – – – – – De 43,1 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 44,1 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^38^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0253) |
-|  | – – – – – De 42,2 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 43,1 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^39^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0254) |
-|  | – – – – – Inferior a 42,2 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net |
+|  | – – – – – De 122,9 € ou mais, mas inferior a 125,4 € | 12 + 2,5 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 120,4 € ou mais, mas inferior a 122,9 € | 12 + 5 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 117,9 € ou mais, mas inferior a 120,4 € | 12 + 7,5 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 115,4 € ou mais, mas inferior a 117,9 € | 12 + 10 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 45,9 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 115,4 € | 12 + 27,4 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 45 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 45,9 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^36^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0251) |
+|  | – – – – – De 44,1 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 45 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^37^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0252) |
+|  | – – – – – De 43,1 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 44,1 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^38^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0253) |
+|  | – – – – – De 42,2 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 43,1 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^39^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0254) |
+|  | – – – – – Inferior a 42,2 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net |
 |  | – – – De 1 de agosto a 10 de agosto: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – De 91,6 € ou mais | 12 |
-|  | – – – – – De 89,8 € ou mais, mas inferior a 91,6 € | 12 + 1,8 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 87,9 € ou mais, mas inferior a 89,8 € | 12 + 3,7 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 86,1 € ou mais, mas inferior a 87,9 € | 12 + 5,5 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 84,1 € ou mais, mas inferior a 86,1 € | 12 + 7,3 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 45,9 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 84,1 € | 12 + 27,4 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0246) |
-|  | – – – – – De 45 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 45,9 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^36^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0251) |
-|  | – – – – – De 44,1 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 45 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^37^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0252) |
-|  | – – – – – De 43,1 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 44,1 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^38^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0253) |
-|  | – – – – – De 42,2 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 43,1 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^39^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0254) |
-|  | – – – – – Inferior a 42,2 € [(^4^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net |
+|  | – – – – – De 89,8 € ou mais, mas inferior a 91,6 € | 12 + 1,8 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 87,9 € ou mais, mas inferior a 89,8 € | 12 + 3,7 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 86,1 € ou mais, mas inferior a 87,9 € | 12 + 5,5 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 84,1 € ou mais, mas inferior a 86,1 € | 12 + 7,3 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 45,9 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 84,1 € | 12 + 27,4 €/100 kg/net [(^31^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0246) |
+|  | – – – – – De 45 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 45,9 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^36^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0251) |
+|  | – – – – – De 44,1 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 45 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^37^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0252) |
+|  | – – – – – De 43,1 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 44,1 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^38^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0253) |
+|  | – – – – – De 42,2 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) ou mais, mas inferior a 43,1 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net [(^39^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0254) |
+|  | – – – – – Inferior a 42,2 € [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0219) | 12 + 27,4 €/100 kg/net |
 |  | – – – De 11 de agosto a 31 de dezembro | 12 |
 | **0809 29 00** | – – Outras: |  |
 |  | – – – De 1 de janeiro a 30 de abril | 12 |
 |  | – – – De 1 de maio a 20 de maio | 12 MIN 2,4 €/100 kg/net |
 |  | – – – De 21 de maio a 31 de maio: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – – De 149,4 € ou mais | 12 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 146,4 € ou mais, mas inferior a 149,4 € | 12 + 3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 143,4 € ou mais, mas inferior a 146,4 € | 12 + 6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 140,4 € ou mais, mas inferior a 143,4 € | 12 + 9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 137,4 € ou mais, mas inferior a 140,4 € | 12 + 12 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – Inferior a 137,4 € | 12 + 27,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 149,4 € ou mais | 12 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 146,4 € ou mais, mas inferior a 149,4 € | 12 + 3 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 143,4 € ou mais, mas inferior a 146,4 € | 12 + 6 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 140,4 € ou mais, mas inferior a 143,4 € | 12 + 9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 137,4 € ou mais, mas inferior a 140,4 € | 12 + 12 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – Inferior a 137,4 € | 12 + 27,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – De 1 de junho a 15 de junho: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – – De 125,4 € ou mais | 12 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 122,9 € ou mais, mas inferior a 125,4 € | 12 + 2,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 120,4 € ou mais, mas inferior a 122,9 € | 12 + 5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 117,9 € ou mais, mas inferior a 120,4 € | 12 + 7,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 115,4 € ou mais, mas inferior a 117,9 € | 12 + 10 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – Inferior a 115,4 € | 12 + 27,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 125,4 € ou mais | 12 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 122,9 € ou mais, mas inferior a 125,4 € | 12 + 2,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 120,4 € ou mais, mas inferior a 122,9 € | 12 + 5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 117,9 € ou mais, mas inferior a 120,4 € | 12 + 7,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 115,4 € ou mais, mas inferior a 117,9 € | 12 + 10 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – Inferior a 115,4 € | 12 + 27,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – De 16 de junho a 15 de julho: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
-|  | – – – – – De 125,4 € ou mais | 6 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 122,9 € ou mais, mas inferior a 125,4 € | 12 + 2,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 120,4 € ou mais, mas inferior a 122,9 € | 12 + 5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 117,9 € ou mais, mas inferior a 120,4 € | 12 + 7,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – De 115,4 € ou mais, mas inferior a 117,9 € | 12 + 10 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – Inferior a 115,4 € | 12 + 27,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 125,4 € ou mais | 6 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 122,9 € ou mais, mas inferior a 125,4 € | 12 + 2,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 120,4 € ou mais, mas inferior a 122,9 € | 12 + 5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 117,9 € ou mais, mas inferior a 120,4 € | 12 + 7,5 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – De 115,4 € ou mais, mas inferior a 117,9 € | 12 + 10 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – Inferior a 115,4 € | 12 + 27,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – De 16 de julho a 31 de julho: |  |
 |  | – – – – Com um preço de entrada por 100 kg de peso líquido: |  |
 |  | – – – – – De 125,4 € ou mais | 12 |
@@ -1502,22 +1502,22 @@ O elemento agrícola (em euros por 100 quilogramas de peso líquido) aplicável 
 |  | – – – Com valor Brix superior a 67: |  |
 | **2009 69 19** | – – – – Outros: |  |
 |  | – – – – – Com um preço de entrada por hl: |  |
-|  | – – – – – – De 212,4 € ou mais | 40 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 208,2 € ou mais, mas inferior a 212,4 € | 40 + 4,2 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 203,9 € ou mais, mas inferior a 208,2 € | 40 + 8,5 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 199,7 € ou mais, mas inferior a 203,9 € | 40 + 12,7 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – De 195,4 € ou mais, mas inferior a 199,7 € | 40 + 17 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – Inferior a 195,4 € | 40 + 121 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 212,4 € ou mais | 40 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 208,2 € ou mais, mas inferior a 212,4 € | 40 + 4,2 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 203,9 € ou mais, mas inferior a 208,2 € | 40 + 8,5 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 199,7 € ou mais, mas inferior a 203,9 € | 40 + 12,7 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – De 195,4 € ou mais, mas inferior a 199,7 € | 40 + 17 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – Inferior a 195,4 € | 40 + 121 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 |  | – – – Com valor Brix superior a 30, mas não superior a 67: |  |
 |  | – – – – De valor superior a 18 € por 100 kg de peso líquido: |  |
 | **2009 69 51** | – – – – – Concentrado: |  |
 |  | – – – – – – Com um preço de entrada por hl: |  |
-|  | – – – – – – – De 209,4 € ou mais | 22,4 [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – – De 205,2 € ou mais, mas inferior a 209,4 € | 22,4 + 4,2 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – – De 201 € ou mais, mas inferior a 205,2 € | 22,4 + 8,4 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – – De 196,8 € ou mais, mas inferior a 201 € | 22,4 + 12,6 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – – De 192,6 € ou mais, mas inferior a 196,8 € | 22,4 + 16,8 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
-|  | – – – – – – – Inferior a 192,6 € | 22,4 + 131 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – – De 209,4 € ou mais | 22,4 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – – De 205,2 € ou mais, mas inferior a 209,4 € | 22,4 + 4,2 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – – De 201 € ou mais, mas inferior a 205,2 € | 22,4 + 8,4 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – – De 196,8 € ou mais, mas inferior a 201 € | 22,4 + 12,6 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – – De 192,6 € ou mais, mas inferior a 196,8 € | 22,4 + 16,8 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
+|  | – – – – – – – Inferior a 192,6 € | 22,4 + 131 €/hl [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0216) |
 | **2009 69 59** | – – – – – Outro: |  |
 |  | – – – – – – Com um preço de entrada por hl: |  |
 |  | – – – – – – – De 42,5 € ou mais | 22,4 |

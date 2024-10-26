@@ -260,11 +260,11 @@ b) Beneficiam da isenção de direitos aduaneiros:
 
 3. As mercadorias a seguir enumeradas são classificadas nas subposições adequadas relativas a produtos destinados a sementeira desde que preencham as condições previstas pelas disposições da União Europeia em vigor na matéria:
 
-— o milho doce, a espelta, o milho híbrido de semente, o arroz e o sorgo destinados a sementeira: Diretiva 66/402/CEE do Conselho ([^8^](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0008)),
+— o milho doce, a espelta, o milho híbrido de semente, o arroz e o sorgo destinados a sementeira: Diretiva 66/402/CEE do Conselho ([^8^](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0008)),
 
-— a batata destinada a sementeira: Diretiva 2002/56/CE do Conselho, de 13 de junho de 2002 ([^9^](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0009)),
+— a batata destinada a sementeira: Diretiva 2002/56/CE do Conselho, de 13 de junho de 2002 ([^9^](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0009)),
 
-— as sementes e frutos oleaginosos destinados a sementeira: Diretiva 2002/57/CE do Conselho, de 13 de junho de 2002 ([^10^](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0010)).
+— as sementes e frutos oleaginosos destinados a sementeira: Diretiva 2002/57/CE do Conselho, de 13 de junho de 2002 ([^10^](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0010)).
 
 4. Será concedido um tratamento pautal favorável às gazes e telas para peneirar, não confecionadas, na condição de que estas mercadorias sejam marcadas de forma indelével de um modo que as identifique como tratando-se de gazes e telas para peneirar ou como destinando-se a uma utilização industrial idêntica.
 
@@ -320,7 +320,7 @@ c/k Número de quilates (1 quilate métrico = 2 × 10^–4^ kg)
 
 ce/el Número de elementos
 
-ct/l Capacidade de carga útil em toneladas métricas ([^11^](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0011))
+ct/l Capacidade de carga útil em toneladas métricas ([^11^](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0011))
 
 g Grama
 
@@ -370,6 +370,6 @@ p/st Número de unidades
 
 TJ Terajoule (poder calorífico superior)
 
-t. CO2 Tonelada equivalente de CO2 (dióxido de carbon) ([^12^](http://publications.europa.eu/resource/cellar/8249d6e2-3e1f-11ef-ab8f-01aa75ed71a1.0020.02/DOC_1#E0012))
+t. CO2 Tonelada equivalente de CO2 (dióxido de carbon) ([^12^](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0012))
 
 — Sem unidade suplementar
