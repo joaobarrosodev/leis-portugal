@@ -376,14 +376,17 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 280-283 | Ácido propiónico – propionatos | *quantum satis* |  | Unicamente no tratamento da superfície de produtos curados |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 2 000 | (1) (4) | Unicamente produtos não curados |  |
-| E 460 | Celulose em pó | *quantum satis* |  | Unicamente produtos curados e não curados em fatias ou ralados |  |
+| [▼M116](http://publications.europa.eu/resource/celex/32024R2608) |  |  |  |  |  |
+| E 460(ii) | Celulose em pó | *quantum satis* |  | Unicamente produtos curados e não curados ralados ou em fatias; produtos à base de queijo de pasta mole não curados para barrar |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 504 | Carbonatos de magnésio | *quantum satis* |  | Unicamente produtos curados |  |
 | E 509 | Cloreto de cálcio | *quantum satis* |  | Unicamente produtos curados |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | E 551-559 | Dióxido de silício, silicato de cálcio, silicato de magnésio, talco | 10 000 | (1) | Unicamente produtos de pasta dura e semidura em fatias ou ralados Período de aplicação: até 31 de janeiro de 2014 |  |
 | E 551-553 | Dióxido de silício – silicatos | 10 000 | (1) | Unicamente produtos de pasta dura e semidura em fatias ou ralados Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M116](http://publications.europa.eu/resource/celex/32024R2608) |  |  |  |  |  |
+| E 575 | Glucono-delta-lactona | *quantum satis* |  | Unicamente produtos curados; produtos à base de queijo de pasta mole não curados para barrar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 575 | Glucono-delta-lactona | *quantum satis* |  | Unicamente produtos curados |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
@@ -510,7 +513,7 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  |  |  |
 | [▼M91](http://publications.europa.eu/resource/celex/32020R0355) |  |  |  |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/083de3ae-2d72-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0038), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0038), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 10 000 |  | Unicamente emulsões gordas para panificação |  |
 | E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos | 5 000 |  | Unicamente emulsões gordas para fritura |  |
@@ -3902,7 +3905,7 @@
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M112](http://publications.europa.eu/resource/celex/32024R0374) |  |  |  |  |  |
 | **14.2.2** | **Vinho e outros produtos definidos no anexo VII, parte II, do Regulamento (UE) n.º 1308/2013** |  |  |  |  |
-| A utilização de aditivos é autorizada nos termos do Regulamento (UE) n.º 1308/2013, das decisões do Conselho relativas à celebração de acordos entre a União Europeia e determinados países terceiros sobre o comércio de vinho e do Regulamento Delegado (UE) 2019/934 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/083de3ae-2d72-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0039) e das respetivas medidas de execução |  |  |  |  |  |
+| A utilização de aditivos é autorizada nos termos do Regulamento (UE) n.º 1308/2013, das decisões do Conselho relativas à celebração de acordos entre a União Europeia e determinados países terceiros sobre o comércio de vinho e do Regulamento Delegado (UE) 2019/934 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0039) e das respetivas medidas de execução |  |  |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) | Unicamente produtos sem álcool |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32012R0570) |  |  |  |  |  |
@@ -4389,8 +4392,9 @@
 | E 160b ii) | Norbixina de anato | 7,5 | (94) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R2597) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico — sorbato de potássio | 1 000 | (1) (2) | Unicamente *Frugtgrød*, *Rote Grütze* e *Pasha*; sobremesas aquosas gelificadas com aromas de frutos |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
-| E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente *Frugtgrød, Rote Grütze* e *Pasha* |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente *Ostkaka* |  |
 | E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 300 | (1) (2) | Unicamente sobremesas à base de produtos lácteos não submetidos a tratamento térmico |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
