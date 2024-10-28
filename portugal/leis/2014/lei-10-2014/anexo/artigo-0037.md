@@ -8,6 +8,8 @@ a) Emitir parecer sobre a proposta do regulamento tarifário e das suas revisõe
 
 b) Emitir, anualmente, parecer sobre o balanço do ciclo de regulação económica;
 
+c) Acompanhar e pronunciar-se sobre o exercício, pelo Conselho de Administração, do poder de emissão de instruções vinculativas, nas situações previstas na alínea d) do n.º 3 do artigo 5.º dos presentes Estatutos.
+
 3 - O conselho tarifário é presidido pelo presidente do conselho consultivo e tem a seguinte composição:
 
 a) Um representante da Direção-Geral das Autarquias Locais;
@@ -41,3 +43,5 @@ k) Dois representantes de associações de consumidores de âmbito nacional.
 7 - Os membros do conselho de administração podem participar, sem direito de voto, nas reuniões do conselho tarifário.
 
 8 - O conselho tarifário aprova o seu regulamento interno.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 77/2024 - Diário da República n.º 206/2024, Série I de 2024-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2024-892301178), em vigor a partir de 2024-10-28
