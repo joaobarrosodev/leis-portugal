@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Alteração à Portaria n.º 54-E/2023](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Incumprimento de compromissos da intervenção «Apoio Zonal Peneda-Gerês - Gestão do pastoreio em áreas de baldio»](anexo-i/anexo.md)
 
 [Anexo II — Incumprimentos de compromissos da intervenção «Apoio Zonal Peneda-Gerês - Manutenção de socalcos»](anexo-ii/anexo.md)
