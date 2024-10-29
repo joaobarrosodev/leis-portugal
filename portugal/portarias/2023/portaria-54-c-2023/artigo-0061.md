@@ -1,16 +1,16 @@
 ###### Artigo 61.º — Alteração da candidatura
 
-1 - Os beneficiários podem, aquando da apresentação do pedido de pagamento anual, até ao terceiro ano do compromisso, proceder ao aumento da superfície objeto de apoio, desde que o aumento não ultrapasse 25 % da superfície candidata, até ao limite de 50 hectares e sem alteração do período de compromisso.
+1 - (Revogado.)
 
-2 - Em derrogação do disposto no número anterior, os beneficiários com superfícies sob compromisso até 10 hectares podem, sem alteração do período de compromisso, aquando da apresentação do pedido de pagamento anual, até ao terceiro ano do compromisso, proceder ao aumento da superfície objeto de apoio, desde que do aumento não resulte uma superfície sob compromisso superior a 13 hectares.
+2 - (Revogado.)
 
-3 - Para aumentos superiores aos limites referidos nos números anteriores, o beneficiário deve apresentar nova candidatura relativa à totalidade da superfície candidata, iniciando-se, caso venha a ser admitido, um novo período de compromisso de cinco anos, que determina a extinção automática dos compromissos anteriores.
+3 - (Revogado.)
 
 4 - Salvo o disposto no número seguinte, os beneficiários candidatos à intervenção «Manutenção das raças autóctones», aquando da apresentação do pedido de pagamento anual, podem proceder à redução do efetivo pecuário objeto de apoio até ao limite máximo de 20 % do efetivo sob compromisso, sem lugar à devolução dos apoios já recebidos.
 
 5 - Para efeitos do número anterior, caso o efetivo pecuário objeto de apoio seja inferior a quatro CN, o limite máximo do efetivo sob compromisso pode ser reduzido em 50 %.
 
-6 - Os beneficiários da intervenção «Manutenção das raças autóctones» podem, aquando da apresentação do pedido de pagamento anual, no segundo ano do compromisso, proceder ao aumento do efetivo pecuário objeto de apoio até ao limite máximo de 20 % do efetivo sob compromisso.
+6 - (Revogado.)
 
 7 - Fora do período de candidatura, os beneficiários podem proceder à respetiva alteração, sem que haja lugar à devolução dos apoios já recebidos, designadamente nas seguintes situações:
 
@@ -25,3 +25,5 @@ d) Destruição de instalações pecuárias não imputável ao beneficiário;
 e) Epizootia que afete parte dos efetivos ou razões sanitárias de ordem zootécnica que não resultem de incúria do beneficiário;
 
 f) Furto ou razões imputáveis a circunstâncias naturais da vida da manada ou do rebanho, designadamente morte dos animais em consequência de doença ou na sequência de acidente, cuja responsabilidade não possa ser imputada ao beneficiário, quando não seja possível manter os animais nem proceder à sua substituição.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 83-A/2024/1 - Diário da República n.º 46/2024, Suplemento, Série I de 2024-03-05](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2024-854483071), em vigor a partir de 2024-01-06, produz efeitos a partir de 2024-01-01
