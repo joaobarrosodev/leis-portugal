@@ -34,6 +34,8 @@ f) As ações de controlo de invasoras lenhosas.
 
 As regras e procedimentos dos apoios do PRR a atribuir às OIGP, nomeadamente ao nível das elegibilidades e formas de apoio, são divulgados nos avisos e orientações técnicas, publicados nos sítios institucionais do Fundo Ambiental e da Estrutura de Missão ‘Recuperar Portugal’, de acordo com o estabelecido na Decisão de Execução do Conselho que aprova a avaliação do PRR português.
 
+g) As tarefas associadas ao investimento, que conduzirão ao reconhecimento por partes terceiras dos serviços de ecossistemas efetivamente prestados nas AIGP.
+
 B. Apoios a 20 anos, financiados pelo Fundo Ambiental, com vista a garantir a gestão e a manutenção conjunta e integrada das OIGP e promover sistemas culturais que contribuam ativamente para o aumento da resiliência e a diminuição da vulnerabilidade do território aos incêndios rurais e, desse modo, assegurar a prestação dos serviços dos ecossistemas.
 
 Estes apoios, sob forma de uma remuneração-base, compreendem:
@@ -45,6 +47,8 @@ b) Apoios dirigidos aos sistemas culturais que contribuam para o aumento da resi
 Os apoios são assim disponibilizados em função do sistema cultural associado à transformação realizada e à dimensão da área gerida, e majorados em função do seu contributo para a resiliência ao fogo e, por essa via, para aumentar as condições de prestação de serviços dos ecossistemas relacionados com o aumento da biodiversidade, com a proteção da água e do solo e com o contributo para o sequestro de carbono, de forma a assegurar aos produtores florestais e agrícolas rentabilidades previsíveis e estáveis a médio prazo.
 
 Os sistemas culturais elegíveis, montantes e respetiva majoração, são publicados em orientação técnica, no sítio institucional do Fundo Ambiental, definindo os apoios à gestão e manutenção conjunta e integrada das OIGP e os apoios aos sistemas culturais que contribuam para o aumento da resiliência e diminuição da vulnerabilidade dos territórios aos incêndios rurais.
+
+> Alterado pelo/a 10.º do/a [Resolução do Conselho de Ministros n.º 152/2024 - Diário da República n.º 211/2024, Série I de 2024-10-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/152-2024-893982650), em vigor a partir de 2024-10-31
 
 > Alterado pelo/a Anexo do/a [Resolução do Conselho de Ministros n.º 36/2024 - Diário da República n.º 45/2024, Série I de 2024-03-04](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/36-2024-854054391), em vigor a partir de 2024-03-05
 
