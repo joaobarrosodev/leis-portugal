@@ -4,10 +4,12 @@
 
 2 - Antes da celebração do protocolo referido no número anterior o seu conteúdo deve ser comunicado à Comissão Nacional de Proteção de Dados para efeitos de emissão de parecer prévio.
 
-3 - A câmara municipal territorialmente competente garante ao titular de dados o exercício dos direitos de acesso, retificação e eliminação, bem como o dever de velar pela legalidade da consulta ou da comunicação de informação, nos termos e para os efeitos do artigo 11.º da Lei n.º 67/98, de 26 de outubro.
+3 - A câmara municipal territorialmente competente garante ao titular de dados o exercício dos direitos de acesso, retificação e eliminação, bem como o dever de velar pela legalidade da consulta ou da comunicação de informação, nos termos e para os efeitos da Lei n.º 58/2019, de 8 de agosto.
 
 4 - A troca de informação referida nos números anteriores é efetuada via Plataforma de Interoperabilidade da Administração Pública.
 
-5 - O Turismo de Portugal, I. P., disponibiliza no seu sítio na Internet informação sobre os estabelecimentos de alojamento local.
+5 - O Turismo de Portugal, I. P., disponibiliza no seu sítio na Internet informação sobre os estabelecimentos de alojamento local, nomeadamente a informação discriminada no n.º 1, bem como o endereço eletrónico do titular da exploração do estabelecimento e a data de validade do seguro obrigatório contratado nos termos previstos no artigo 13.º-A.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76/2024 - Diário da República n.º 206/2024, Série I de 2024-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2024-892301177), em vigor a partir de 2024-11-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 63/2015 - Diário da República n.º 79/2015, Série I de 2015-04-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2015-67059141), em vigor a partir de 2015-06-22

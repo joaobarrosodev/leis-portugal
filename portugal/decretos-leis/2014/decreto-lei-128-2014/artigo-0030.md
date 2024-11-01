@@ -21,3 +21,5 @@ b) A oferta e reserva de serviços em empreendimentos turísticos sem título v�
 5 - [...].
 
 6 - [...].»
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 76/2024 - Diário da República n.º 206/2024, Série I de 2024-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2024-892301177), em vigor a partir de 2024-11-01

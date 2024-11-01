@@ -12,6 +12,10 @@
 
 6 - A falta de seguros válidos previstos nos n.os 2 e 4 é fundamento de cancelamento do registo.
 
+7 - É da responsabilidade do titular da exploração a cobertura, através de contratos de seguro, dos riscos previstos no presente decreto-lei e na Portaria n.º 248/2021, de 29 de junho, inerentes à exploração de estabelecimento de alojamento local objeto do registo e o município pode exigir, sempre que o entender conveniente, prova documental da celebração do contrato de seguro referido nos números anteriores, devendo o segurado fornecê-la no prazo máximo de três dias, sob pena de cancelamento do registo e demais consequências previstas na lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76/2024 - Diário da República n.º 206/2024, Série I de 2024-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2024-892301177), em vigor a partir de 2024-11-01
+
 > Alterado pelo/a Artigo 347.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 62/2018 - Diário da República n.º 161/2018, Série I de 2018-08-22](https://diariodarepublica.pt/dr/detalhe/lei/62-2018-116152179), em vigor a partir de 2018-10-21

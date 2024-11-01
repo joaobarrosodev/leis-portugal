@@ -10,7 +10,7 @@
 
 [Artigo 3.º — Modalidades](artigo-0003.md)
 
-[Artigo 4.º — Prestação de serviços de alojamento](artigo-0004.md)
+[Artigo 4.º — Prestação de serviços de alojamento e aprovação de regulamento](artigo-0004.md)
 
 ### Capítulo II — Registo de estabelecimentos
 
@@ -19,6 +19,8 @@
 [Artigo 6.º — Comunicação prévia com prazo](artigo-0006.md)
 
 [Artigo 6.º-A — Renovação do registo de estabelecimento de alojamento local](artigo-0006-a.md)
+
+[Artigo 6.º-B — Utilizações válidas e compatíveis com alojamento local](artigo-0006-b.md)
 
 [Artigo 7.º — Título de abertura ao público](artigo-0007.md)
 
@@ -42,7 +44,11 @@
 
 [Artigo 15.º — Estabelecimentos comerciais e de prestação de serviços](artigo-0015.md)
 
-[Artigo 15.º-A — Áreas de contenção](artigo-0015-a.md)
+[Artigo 15.º-A — Áreas de contenção e de crescimento sustentável](artigo-0015-a.md)
+
+[Artigo 15.º-B — Regime das áreas de contenção](artigo-0015-b.md)
+
+[Artigo 15.º-C — Regime das áreas de crescimento sustentável](artigo-0015-c.md)
 
 ### Capítulo IV — Exploração e funcionamento
 
