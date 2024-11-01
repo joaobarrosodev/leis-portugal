@@ -9,3 +9,5 @@
 4 - O disposto no presente artigo não se aplica à exploração de imóveis integrados no Fundo Revive Natureza, nos termos do Decreto-Lei n.º 161/2019, de 25 de outubro.
 
 5 - O disposto no presente artigo não se aplica às Regiões Autónomas.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 76/2024 - Diário da República n.º 206/2024, Série I de 2024-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2024-892301177), em vigor a partir de 2024-11-01

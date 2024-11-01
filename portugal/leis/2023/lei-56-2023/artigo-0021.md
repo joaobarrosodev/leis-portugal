@@ -5,3 +5,5 @@
 2 - O incumprimento do disposto no número anterior implica o cancelamento dos respetivos registos, por decisão do presidente da câmara municipal territorialmente competente.
 
 3 - O disposto nos números anteriores não é aplicável à exploração de unidades de alojamento local em habitação própria e permanente, desde que essa exploração não ultrapasse 120 dias por ano.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 76/2024 - Diário da República n.º 206/2024, Série I de 2024-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2024-892301177), em vigor a partir de 2024-11-01
