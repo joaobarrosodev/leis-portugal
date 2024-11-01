@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-10-25 | Regulamento de Execução (UE) 2019/1780 da Comissão de 23 de setembro de 2019 |
 | 2022-12-15 | REGULAMENTO DE EXECUÇÃO (UE) 2022/2303 |
 | 2024-06-01 | REGULAMENTO DE EXECUÇÃO (UE) 2023/2884 |
+| 2024-11-01 | leis-portugal (ato por identificar) |
