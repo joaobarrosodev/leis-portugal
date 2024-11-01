@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Actualização de pensões
 
-1 - As pensões de aposentação, reforma e invalidez são actualizadas anualmente, a partir do 2.º ano seguinte ao da sua atribuição, com efeitos a partir do dia 1 de Janeiro de cada ano, em função do seu montante, de acordo com o anexo iv, tendo em conta o valor do IAS e os seguintes indicadores de referência:
+1 - O valor das pensões de aposentação, reforma e invalidez é atualizado anualmente, a partir do ano seguinte ao da sua atribuição, com efeitos a partir do dia 1 de janeiro de cada ano, em função do seu montante, de acordo com o anexo iv, tendo em conta o valor do IAS e os seguintes indicadores de referência:
 
 a) O crescimento real do produto interno bruto (PIB) correspondente à média da taxa do crescimento médio anual dos últimos dois anos, terminados no 3.º trimestre do ano anterior àquele a que se reporta a actualização ou no trimestre imediatamente anterior, se aquele não estiver disponível à data de 10 de Dezembro;
 
@@ -15,5 +15,9 @@ b) A variação média dos últimos 12 meses do índice de preços no consumidor
 5 - A aplicação das regras definidas no n.º 1 não pode prejudicar o princípio de estabilidade orçamental estabelecido no artigo 10.º da Lei n.º 151/2015, de 11 de setembro.
 
 6 - As pensões de aposentação, reforma e invalidez fixadas com base em fórmula de cálculo anterior à introduzida pela presente lei de montante superior a 12 vezes o IAS não são objecto de actualização até que o seu valor seja ultrapassado por aquele limite.
+
+> Nota: [Artigo 5.º, Decreto-Lei n.º 74/2024 - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2024-891867280) A redação introduzida pelo Decreto-Lei n.º 74/2024, de 21 de outubro, aplica-se a todas as pessoas que passaram à situação de reformado ou pensionista no ano de 2024.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 74/2024 - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2024-891867280), em vigor a partir de 2024-11-01
 
 > Alterado pelo/a Artigo 127.º do/a [Decreto-Lei n.º 25/2017 - Diário da República n.º 45/2017, Série I de 2017-03-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2017-106549661), em vigor a partir de 2017-03-04
