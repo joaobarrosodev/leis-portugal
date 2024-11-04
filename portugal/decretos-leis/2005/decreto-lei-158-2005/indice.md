@@ -92,6 +92,8 @@
 
 [Artigo 32.º — Regulamentação](artigo-0032.md)
 
+[Artigo 32.º-A — Cooperação](artigo-0032-a.md)
+
 [Artigo 33.º — Regime convencionado transitório](artigo-0033.md)
 
 [Artigo 34.º — Avaliação da gestão](artigo-0034.md)

@@ -7,3 +7,7 @@ a) Por portaria do ministro responsável pela área da administração interna, 
 b) Por portaria conjunta dos ministros responsáveis pelas áreas da administração interna, das finanças e da Administração Pública nos restantes casos.
 
 2 - Os regulamentos previstos no n.º 1 do artigo 15.º e no n.º 3 do artigo 17.º são aprovados no prazo máximo de 6 meses após a entrada em vigor do presente diploma.
+
+3 - É aplicável, com as necessárias adaptações, o disposto nos artigos 62.º e 63.º do Decreto-Lei n.º 118/83, de 25 de fevereiro, na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 80/2024 - Diário da República n.º 211/2024, Série I de 2024-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2024-893982646), em vigor a partir de 2024-11-04
