@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-05-21 | Diretiva 2014/62/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014 |
+| 2024-11-04 | DIRETIVA (UE) 2024/2808 |

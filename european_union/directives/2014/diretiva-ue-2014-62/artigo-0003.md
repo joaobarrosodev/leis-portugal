@@ -1,6 +1,8 @@
 ###### Artigo 3.º — Infrações penais
 
-1. Os Estados-Membros devem tomar as medidas necessárias para assegurar que os seguintes atos sejam puníveis como infrações penais, quando cometidos intencionalmente:
+1.
+
+Os Estados-Membros devem tomar as medidas necessárias para assegurar que os seguintes atos sejam puníveis como infrações penais, quando cometidos intencionalmente:
 
 a) O fabrico ou alteração fraudulentos de moeda, independentemente dos meios utilizados;
 
@@ -8,7 +10,7 @@ b) A colocação fraudulenta em circulação de moeda contrafeita;
 
 c) A importação, a exportação, o transporte, a receção ou a obtenção de moeda contrafeita a fim de a pôr em circulação com conhecimento de que a mesma é contrafeita;
 
-d) O fabrico, a receção, a obtenção ou a posse fraudulentos de: i) instrumentos, objetos, programas e dados informáticos, bem como de quaisquer outros meios que se prestem, pela sua natureza, à contrafação ou alteração de moeda, ou ii) elementos de segurança, como hologramas, marcas de água ou outros elementos da moeda que sirvam de proteção contra a contrafação.
+d) O fabrico, a receção, a obtenção ou a posse fraudulentos de:
 
 i) instrumentos, objetos, programas e dados informáticos, bem como de quaisquer outros meios que se prestem, pela sua natureza, à contrafação ou alteração de moeda, ou
 
