@@ -1,8 +1,8 @@
 ###### Artigo 73.º — Medidas transitórias
 
-1. O alto representante, o secretário-geral do Conselho e a Comissão organizam conjuntamente, se for necessário, a transição harmoniosa do mecanismo Athena e do Mecanismo de Apoio à Paz em África, estabelecido pelo Regulamento (UE) 2015/322 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/896178ca-fc00-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0009)), respetivamente. O Comité é informado de tais disposições.
+1. O alto representante, o secretário-geral do Conselho e a Comissão organizam conjuntamente, se for necessário, a transição harmoniosa do mecanismo Athena e do Mecanismo de Apoio à Paz em África, estabelecido pelo Regulamento (UE) 2015/322 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/60df9f49-ac6f-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0009)), respetivamente. O Comité é informado de tais disposições.
 
-2. O montante máximo de 113 000 000 EUR referido na Decisão (UE) 2020/1422 do Conselho ([^10^](http://publications.europa.eu/resource/cellar/896178ca-fc00-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0010)), ou parte desse montante, que seja objeto de contrato com início até 30 de junho de 2021, inclusive, não está disponível para ações financiadas ao abrigo do Mecanismo em 2021 ou posteriormente.
+2. O montante máximo de 113 000 000 EUR referido na Decisão (UE) 2020/1422 do Conselho ([^10^](http://publications.europa.eu/resource/cellar/60df9f49-ac6f-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0010)), ou parte desse montante, que seja objeto de contrato com início até 30 de junho de 2021, inclusive, não está disponível para ações financiadas ao abrigo do Mecanismo em 2021 ou posteriormente.
 
 3. As regras financeiras aplicáveis às despesas financiadas através do mecanismo Athena são aplicáveis à execução das despesas das operações financiadas pelo Mecanismo até à data de entrada em vigor das regras a adotar pelo Comité nos termos do artigo 11.º, n.º 6.
 

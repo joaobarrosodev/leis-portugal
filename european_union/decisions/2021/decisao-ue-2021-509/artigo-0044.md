@@ -20,4 +20,4 @@ c) Os custos comuns enumerados no anexo IV, parte C, mediante pedido do comandan
 
 6. Nas decisões que estabelecem ou prorrogam operações, o Conselho pode determinar que certos custos incrementais, para além dos que nesse momento são considerados custos comuns, sejam considerados custos comuns de uma dada operação.
 
-7. Além do poder que lhe é conferido ao abrigo do n.º 2, alínea b), o Comité pode decidir caso a caso que, em determinadas circunstâncias, certos custos incrementais para além dos enumerados nos anexos II a V sejam considerados custos comuns de uma dada operação.
+7. Além do poder que lhe é conferido ao abrigo do n.º 2, alínea c), o Comité pode decidir caso a caso que, em determinadas circunstâncias, certos custos incrementais para além dos enumerados nos anexos II a V sejam considerados custos comuns de uma dada operação.

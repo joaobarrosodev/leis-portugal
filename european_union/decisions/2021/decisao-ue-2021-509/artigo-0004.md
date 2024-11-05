@@ -14,4 +14,4 @@ e) «Responsável pela execução», um interveniente a quem tenha sido confiada
 
 f) «Beneficiário», um Estado terceiro ou uma organização regional ou internacional que recebe o apoio de uma medida de assistência;
 
-g) «Exercício», um exercício militar da União no âmbito da PCSD ou a componente militar de um exercício civil no âmbito da PCSD, conduzido em conformidade com a Política de Exercícios da União Europeia ao abrigo da PESC.
+g) «Exercício», um exercício militar da União no âmbito da PCSD ou a componente militar de um exercício civil no âmbito da PCSD, acordado no âmbito do Programa da UE de Exercícios e de Atividades Relacionadas com os Exercícios no âmbito da PESC e conduzido em conformidade com a Política de Exercícios da União Europeia ao abrigo da PESC.

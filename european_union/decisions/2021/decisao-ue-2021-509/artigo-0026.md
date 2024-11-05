@@ -8,7 +8,7 @@
 
 4. As dotações de pagamento da parte geral do orçamento relativas às despesas de apoio e de preparação de medidas de assistência a que se refere o artigo 18.º, n.º 3, alínea c), são cobertas pelas contribuições dos Estados-Membros.
 
-5. A repartição das contribuições entre os Estados-Membros contribuintes é determinada de acordo com a chave de repartição baseada no produto nacional bruto referida no artigo 41.º, n.º 2, do TUE, e em conformidade com a Decisão 2014/335/UE, Euratom do Conselho ([^5^](http://publications.europa.eu/resource/cellar/896178ca-fc00-11ee-a251-01aa75ed71a1.0020.02/DOC_1#E0005)), ou com qualquer outra decisão do Conselho que a substitua.
+5. A repartição das contribuições entre os Estados-Membros contribuintes é determinada de acordo com a chave de repartição baseada no produto nacional bruto referida no artigo 41.º, n.º 2, do TUE, e em conformidade com a Decisão 2014/335/UE, Euratom do Conselho ([^5^](http://publications.europa.eu/resource/cellar/60df9f49-ac6f-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0005)), ou com qualquer outra decisão do Conselho que a substitua.
 
 6. Os dados a utilizar para o cálculo das contribuições são os indicados na coluna denominada «recursos próprios baseados no RNB» do quadro «Recapitulação do financiamento do orçamento geral por tipo de recurso próprio e por Estado-Membro» anexo ao último orçamento geral adotado pela União. A contribuição de cada Estado-Membro que seja devedor de uma contribuição é proporcional à parte do rendimento nacional bruto (RNB) desse Estado-Membro no agregado total dos RNB dos Estados-Membros que sejam devedores de uma contribuição.
 
