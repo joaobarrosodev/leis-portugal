@@ -19,3 +19,5 @@ c) Elaborar uma proposta de estatutos, a submeter à assembleia estatutária;
 d) Convocar a assembleia estatutária.
 
 3 - A comissão cessa as suas funções com a entrada em funcionamento da respectiva escola.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 83/2024 - Diário da República n.º 212/2024, Série I de 2024-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2024-894487443), em vigor a partir de 2024-11-05

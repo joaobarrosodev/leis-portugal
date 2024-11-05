@@ -33,3 +33,5 @@
 [Artigo 12.º — Património](artigo-0012.md)
 
 [Artigo 13.º — Disposição revogatória](artigo-0013.md)
+
+[Assinatura](assinatura.md)

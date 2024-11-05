@@ -19,3 +19,5 @@ e) Um funcionário não docente.
 4 - Compete ao director ou presidente do conselho directivo de cada estabelecimento de ensino promover a eleição a que se refere o número anterior.
 
 5 - A aprovação dos estatutos carece de maioria absoluta de votos dos membros da assembleia estatutária.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 83/2024 - Diário da República n.º 212/2024, Série I de 2024-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2024-894487443), em vigor a partir de 2024-11-05
