@@ -29,3 +29,5 @@ a) As instalações a substituir não comportem áreas adequadas ao funcionament
 b) Prever área adequada ao funcionamento do agrupamento, mediante acordo expresso de todas as AHB integrantes do mesmo;
 
 c) Serem acompanhadas de parecer prévio das câmaras municipais onde se inscreve a área de atuação de cada corpo de bombeiros.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 287/2024/1 - Diário da República n.º 215/2024, Série I de 2024-11-06](https://diariodarepublica.pt/dr/detalhe/portaria/287-2024-895646293), em vigor a partir de 2024-11-07

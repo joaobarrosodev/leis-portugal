@@ -68,9 +68,9 @@ a) Localização: próximo do parque de veículos e anexas aos balneários, com 
 
 b) Em situações excecionais, se se situar noutro piso deve ter ligação rápida e fácil ao vestiário e parque de veículos e ser servida por instalações sanitárias de apoio;
 
-c) Deve ser repartida por duas áreas, uma de fogo e outra de saúde;
+c) Pode ser repartida por duas áreas, uma de fogo e outra de saúde;
 
-d) A capacidade da camarata do piquete de saúde é apenas de duas camas;
+d) A capacidade da camarata do piquete de saúde é no mínimo de duas camas e no máximo de seis;
 
 e) A capacidade das camaratas do piquete de fogo depende do número de camas reservada ao setor masculino e ao feminino devendo ser fruto, não só da realidade verificada na ocasião da elaboração do projeto, mas também, e tanto quanto possível, na previsão de um futuro médio prazo;
 
@@ -124,7 +124,7 @@ b) O sistema de produção de água quente deve recorrer a soluções que conduz
 
 c) Não são aceites sistemas baseados, exclusivamente, na utilização de resistências elétricas para aquecimento de água;
 
-d) Este espaço deve ser exclusivamente destinado ao equipamento do sistema de produção de água quente, designadamente depósitos, quadro elétrico e restantes órgãos de controlo, medida e segurança.
+d) Este espaço deve ser destinado ao sistema de produção de água quente, o acréscimo de outra área técnica pode duplicar a área prevista.
 
 6.9 - Administração.
 
@@ -174,7 +174,7 @@ vi) Os vãos devem ter 1,20 m de largura;
 
 vii) As sacadas devem ter 0,45 m de balanço e as guardas devem ser feitas em betão armado ou em perfis metálicos;
 
-viii) Ser dotada interiormente de escada, de largura suficiente para exercícios de macas e outros - 1 m;
+viii) Ser dotada interiormente de escada, de largura suficiente para exercícios de macas e outros - 1,20 m;
 
 ix) A bomba da escada deve ter uma largura mínima de 0,80 m, a fim de possibilitar a secagem das mangueiras;
 
@@ -191,3 +191,7 @@ d) Deve prever-se uma coluna seca, até ao 3.º piso.
 8 - Todas as instalações e redes instaladas na área de aparcamento, oficinas e arrumos, designadamente as de eletricidade, água, comunicações e de informática, não devem ser embebidas em lajes e paredes de forma a facilitar a sua manutenção.
 
 > Nota: [Declaração de Retificação n.º 12/2016 - Diário da República n.º 130/2016, Série I de 2016-07-08](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-2016-74889523) As seguintes retificações produzem efeitos a partir do dia 17 de maio de 2016: Na estrutura 4 do quadro do ponto 3 do Anexo I, onde se lê: «ANEXO I [...] 3 - ... ... 4 - Superior a 120 elementos.» deve ler-se: «ANEXO I [...] 3 - ... ... 4 - Superior a 120 e menor que 150 elementos.» No n.º 4 do quadro do ponto 5 do Anexo I, onde se lê: «ANEXO I [...] 5 - ... ... 4 - Gabinetes do comando e apoio logístico» deve ler-se: «ANEXO I [...] 5 - ... ... 4 - Comando e gestão operacional»
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 287/2024/1 - Diário da República n.º 215/2024, Série I de 2024-11-06](https://diariodarepublica.pt/dr/detalhe/portaria/287-2024-895646293), em vigor a partir de 2024-11-07
+
+> Retificado pelo/a [Declaração de Retificação n.º 12/2016 - Diário da República n.º 130/2016, Série I de 2016-07-08](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-2016-74889523), produz efeitos a partir de 2016-05-17

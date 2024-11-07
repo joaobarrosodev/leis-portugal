@@ -11,3 +11,5 @@ c) Os prazos das alíneas anteriores são contados a partir da data de conclusã
 2 - Podem ser analisadas iniciativas que não observem os prazos referidos, quando se verifique a existência de falhas estruturais nos edifícios operacionais, ou de riscos naturais ou riscos tecnológicos associados ao território que ameacem os edifícios, pondo em causa a segurança de pessoas e bens ou a capacidade de prestação do socorro.
 
 3 - Caso a solução economicamente mais adequada à resolução das situações de risco estrutural referidas no número anterior seja a realização de obras de reabilitação, tais obras são equiparadas a obras do grupo I.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 287/2024/1 - Diário da República n.º 215/2024, Série I de 2024-11-06](https://diariodarepublica.pt/dr/detalhe/portaria/287-2024-895646293), em vigor a partir de 2024-11-07
