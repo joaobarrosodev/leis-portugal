@@ -20,6 +20,8 @@ b) Categoria B.
 
 1. Os ovos da categoria A são marcados com o código do produtor.
 
-2. A marcação dos ovos de acordo com o n.º 1 é efetuada na unidade de produção ou no primeiro centro de embalagem onde os ovos forem entregues.
+2. A marcação dos ovos de acordo com o n.º 1 é efetuada na unidade de produção.
+
+2-A. Os Estados-Membros podem, com base em critérios objetivos, isentar da obrigação prevista no n.º 2 os ovos cuja marcação seja efetuada no primeiro centro de embalagem em que são entregues.
 
 3. Os ovos vendidos pelo produtor ao consumidor final, num mercado público local da região de produção do Estado-Membro em causa, são marcados de acordo com o n.º 1.

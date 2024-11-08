@@ -26,7 +26,7 @@ i) Lúpulo.
 
 3.
 
-Sem prejuízo do artigo 26.º do Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/dd6420cd-1213-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0010)), as normas de comercialização a que se refere o n.º 1 podem abranger um ou mais das a seguir indicadas, a determinar em função de cada setor ou produto e das características de cada setor, da necessidade de regular a colocação no mercado e das condições definidas no n.º 5 do presente artigo:
+Sem prejuízo do artigo 26.º do Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/baf11c56-907d-11ef-a130-01aa75ed71a1.0020.02/DOC_2#E0010)), as normas de comercialização a que se refere o n.º 1 podem abranger um ou mais das a seguir indicadas, a determinar em função de cada setor ou produto e das características de cada setor, da necessidade de regular a colocação no mercado e das condições definidas no n.º 5 do presente artigo:
 
 a) Definições técnicas, designações e denominações de venda para setores que não sejam os estabelecidos no artigo 78.º;
 
