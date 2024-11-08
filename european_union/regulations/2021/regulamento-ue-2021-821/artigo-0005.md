@@ -1,6 +1,6 @@
 ###### Artigo 5.º
 
-1. É exigida uma autorização para a exportação de produtos de cibervigilância não listados no anexo I se o exportador tiver sido informado pela autoridade competente de que os produtos em questão se destinam ou se podem destinar, total ou parcialmente, a ser utilizados no contexto da repressão e/ou da prática de graves violações dos direitos humanos ou do direito humanitário.
+1. É exigida uma autorização para a exportação de produtos de cibervigilância não listados no anexo I se o exportador tiver sido informado pela autoridade competente de que os produtos em questão se destinam ou se podem destinar, total ou parcialmente, a ser utilizados no contexto da repressão interna e/ou da prática de graves violações dos direitos humanos e do direito internacional humanitário.
 
 2. Se um exportador tiver conhecimento, com base nos resultados da diligência devida, de que os produtos de cibervigilância, não listados no anexo I que o exportador tenciona exportar se destinam, total ou parcialmente, a qualquer das utilizações a que se refere o n.º 1 do presente artigo, o exportador notifica a autoridade competente. Essa autoridade competente decide se sujeita ou não a exportação em causa a uma autorização. A Comissão e o Conselho disponibilizarão diretrizes aos exportadores, tal como referido no artigo 26.º, n.º 1.
 

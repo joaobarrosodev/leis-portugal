@@ -1,6 +1,6 @@
-#### Categoria 6
+#### CATEGORIA 6 — SENSORES E LASERS
 
-6A001Sistemas, equipamentos e componentes acústicos, como se segue:
+6A001 Sistemas, equipamentos e componentes acústicos, como se segue:
 
 a. Sistemas e equipamentos acústicos marítimos, e componentes especialmente concebidos para os mesmos, como se segue:
 
@@ -8,7 +8,7 @@ a. Sistemas e equipamentos acústicos marítimos, e componentes especialmente co
 
 *Nota:* *6A001.a.1. não abrange os seguintes equipamentos:*
 
-a. *Sondas de profundidade que operem na vertical abaixo do aparelho, não possuam uma função de varrimento com capacidade superior a ± 20º e estejam limitadas à medição da profundidade da água ou da distância a objetos submersos ou enterrados ou à deteção de cardumes;*
+a. *Sondas de profundidade que operem na vertical abaixo do aparelho, não possuam uma função de varrimento com capacidade superior a ±20 ° e estejam limitadas à medição da profundidade da água ou da distância a objetos submersos ou enterrados ou à deteção de cardumes;*
 
 b. *Balizas acústicas, como se segue:*
 
@@ -20,7 +20,7 @@ a. Equipamentos acústicos de observação dos fundos marinhos, como se segue:
 
 1. Equipamentos de observação de navios de superfície concebidos para o levantamento topográfico dos fundos marinhos e com todas as seguintes características:
 
-a. Concebidos para efetuar medições em ângulos superiores a 20º relativamente à vertical;
+a. Concebidos para efetuar medições em ângulos superiores a 20 ° relativamente à vertical;
 
 b. Concebidos para medir a topografia dos fundos marinhos a profundidades superiores a 600 m;
 
@@ -54,7 +54,7 @@ b. Equipamentos de observação não especificados em 6A001.a.1.a.2.a., com toda
 
 1. Concebidos ou modificados para funcionar a profundidades superiores a 100 m;
 
-2. Concebidos para efetuar medições em ângulos superiores a 20º relativamente à vertical;
+2. Concebidos para efetuar medições em ângulos superiores a 20 ° relativamente à vertical;
 
 3. Com qualquer das seguintes características:
 
@@ -94,7 +94,7 @@ b. Sistemas ou agregados de transmissão e receção, concebidos para deteção 
 
 3. Nível de pressão sonora superior a 235 dB (referência: 1 μPa a 1 m), no que se refere aos equipamentos com frequência de funcionamento na banda compreendida entre 24 kHz e 30 kHz;
 
-4. Formação de feixes inferiores a 1º em qualquer eixo e frequência de funcionamento inferior a 100 kHz;
+4. Formação de feixes inferiores a 1 ° em qualquer eixo e frequência de funcionamento inferior a 100 kHz;
 
 5. Concebidos para funcionar com um alcance de visualização não ambígua superior a 5 120 m; ou
 
@@ -124,7 +124,7 @@ b. Concebidos para funcionamento contínuo a 100 % do ciclo de utilização e co
 
 3. Supressão dos lobos laterais superior a 22 dB;
 
-d. Sistemas e equipamentos acústicos concebidos para determinar a posição de navios de superfície ou de veículos subaquáticos, e componentes especialmente concebidos para os mesmos, com todas as seguintes características:
+d. Sistemas e equipamentos acústicos concebidos para determinar a posição de navios de superfície ou de veículos submersíveis, e componentes especialmente concebidos para os mesmos, com todas as seguintes características:
 
 1. Alcance de deteção superior a 1 000 m; e
 
@@ -132,7 +132,7 @@ d. Sistemas e equipamentos acústicos concebidos para determinar a posição de 
 
 *Nota:* *6A001.a.1.d. abrange:*
 
-a. *Os equipamentos que utilizem um "processamento de sinais" coerente entre duas ou mais balizas e a unidade hidrofónica transportada no navio de superfície ou no veículo subaquático;*
+a. *Os equipamentos que utilizem um "processamento de sinais" coerente entre duas ou mais balizas e a unidade hidrofónica transportada no navio de superfície ou no veículo submersível;*
 
 b. *Os equipamentos que corrijam automaticamente os erros de propagação da velocidade do som no cálculo de pontos.*
 
@@ -178,17 +178,17 @@ d. Monocristais piezoelétricos de niobato de chumbo e magnésio/titanato de chu
 
 e. Monocristais piezoelétricos de niobato de chumbo e índio/niobato de chumbo e magnésio/titanato de chumbo (i.e., Pb(In1/2Nb1/2)O3-Pb(Mg1/3Nb2/3)O3-PbTiO3, ou PIN-PMN-PT) obtidos a partir de uma solução sólida;
 
-4. 'Sensibilidade do hidrofone' superior a -180 dB a qualquer profundidade, sem compensação da aceleração;
+4. 'Sensibilidade do hidrofone' superior a (melhor que) -180 dB a qualquer profundidade, sem compensação da aceleração;
 
 5. Concebidos para funcionar a profundidades superiores a 35 m, com compensação da aceleração; ou
 
-6. Concebidos para funcionar a profundidades superiores a 1 000 m, com 'sensibilidade do hidrofone' melhor do que -230 dB abaixo de 4 kHz;
+6. Concebidos para funcionar a profundidades superiores a 1 000 m, com 'sensibilidade do hidrofone' superior a (melhor que) -230 dB abaixo de 4 kHz;
 
 *1.* *Para efeitos de 6A001.a.2.a.3.b., os elementos sensores de uma 'película de polímeros piezoelétricos' consistem numa película de polímeros polarizados estendida sobre e fixada a uma estrutura de apoio ou carreto (mandril).*
 
 *2.* *Para efeitos de 6A001.a.2.a.3.c., os elementos sensores de um 'compósito piezoelétrico flexível' consistem em partículas ou fibras de cerâmica piezoelétrica combinada com um composto de borracha, de polímero ou epóxico que proporcione isolamento elétrico e seja acusticamente transparente, em que o composto seja parte integrante dos elementos sensores.*
 
-*3.* *Para efeitos de 6A001.a.2.a., a 'sensibilidade do hidrofone' é definida como sendo vinte vezes o logaritmo decimal do quociente entre a tensão eficaz de saída e uma tensão eficaz de referência de 1 V, estando o sensor do hidrofone, sem pré-amplificador, situado num campo acústico de ondas planas com uma pressão eficaz de 1 μΡa. Por exemplo, um hidrofone de – 160 dB (referência: 1 V por μΡa) produzirá nesse campo uma tensão de saída de 10^–8^ V, enquanto um hidrofone com – 180 dB de sensibilidade produzirá apenas uma saída de 10^–9^ V. Assim, – 160 dB é melhor que – 180 dB.*
+*3.* *Para efeitos de 6A001.a.2.a., a 'sensibilidade do hidrofone' é definida como sendo vinte vezes o logaritmo decimal do quociente entre a tensão eficaz de saída e uma tensão eficaz de referência de 1 V, estando o sensor do hidrofone, sem pré-amplificador, situado num campo acústico de ondas planas com uma pressão eficaz de 1 μPa. Por exemplo, um hidrofone de -160 dB (referência: 1 V por μPa) produzirá nesse campo uma tensão de saída de 10^-8^ V, enquanto um hidrofone com -180 dB de sensibilidade produzirá apenas uma saída de 10^-9^ V. Assim, -160 dB é melhor que -180 dB.*
 
 b. Agregados de hidrofones acústicos rebocados com qualquer das seguintes características:
 
@@ -197,8 +197,6 @@ b. Agregados de hidrofones acústicos rebocados com qualquer das seguintes carac
 1. Intervalo entre os grupos de hidrofones inferior a 12,5 m ou 'podendo ser modificados' para passar a ter um intervalo entre os grupos de hidrofones inferior a 12,5 m;
 
 2. Concebidos ou 'podendo ser modificados' para funcionar a profundidades superiores a 35 m;
-
-*Para efeitos de 6A001.a.2.b.2., a expressão 'podendo ser modificados' utilizada em 6A001.a.2.b.1. e 2. significa que dispõem de meios que permitem mudar os cabos de ligação ou as interligações, de modo a alterar o intervalo entre os grupos de hidrofones ou os limites de profundidade de funcionamento. Esses meios são: cabos sobresselentes em quantidade superior a 10 % do número total de cabos, blocos de ajustamento do intervalo entre os grupos de hidrofones ou dispositivos internos de limitação da profundidade ajustáveis ou que comandem mais do que um grupo de hidrofones.*
 
 3. Sensores de rumo especificados em 6A001.a.2.d.;
 
@@ -212,11 +210,13 @@ b. Agregados de hidrofones acústicos rebocados com qualquer das seguintes carac
 
 8. Sensores hidroacústicos baseados em acelerómetros especificados em 6A001.a.2.g.;
 
+*Para efeitos de 6A001.a.2.b., a expressão 'podendo ser modificados' significa que dispõem de meios que permitem mudar os cabos de ligação ou as interligações, de modo a alterar o intervalo entre os grupos de hidrofones ou os limites de profundidade de funcionamento. Esses meios são: cabos sobresselentes em quantidade superior a 10 % do número total de cabos, blocos de ajustamento do intervalo entre os grupos de hidrofones ou dispositivos internos de limitação da profundidade ajustáveis ou que comandem mais do que um grupo de hidrofones.*
+
 c. Equipamentos de processamento, especialmente concebidos para agregados de hidrofones acústicos rebocados, com "programabilidade acessível ao utilizador" e processamento e correlação do domínio tempo ou frequência, incluindo análise espetral, filtragem digital e formação de feixe por intermédio da transformada rápida de Fourier, ou de outras transformações ou processos;
 
 d. Sensores de rumo que possuam todas as seguintes características:
 
-1. "Precisão" superior a 0,5 º; e
+1. "Precisão" superior a (melhor que) 0,5 °; e
 
 2. Estarem concebidos para funcionar a profundidades superiores a 35 m ou possuírem um sensor de profundidade ajustável ou amovível que lhes permita funcionar a profundidades superiores a 35 m;
 
@@ -240,7 +240,7 @@ g. Sensores hidroacústicos baseados em acelerómetros com todas as seguintes ca
 
 1. Compostos por três acelerómetros dispostos ao longo de três eixos distintos;
 
-2. Com 'sensibilidade de aceleração' global superior a 48 dB (referência 1 000 mV rms por 1 g);
+2. Com 'sensibilidade de aceleração' global superior a (melhor que) 48 dB (referência 1 000 mV rms por 1 g);
 
 3. Concebidos para funcionar a profundidades superiores a 35 metros; e
 
@@ -258,15 +258,15 @@ b. Equipamentos de registo com sonar de correlação da velocidade e de velocida
 
 a. Concebidos para operar a distâncias superiores a 500 m entre o transportador e o fundo do mar; ou
 
-b. Com "precisão" da velocidade melhor que 1 % da velocidade;
+b. Com "precisão" da velocidade inferior a (melhor que) 1 % da velocidade;
 
-2. Equipamentos de registo com sonar de velocidade de Doppler com "precisão" da velocidade melhor que 1 % da velocidade.
+2. Equipamentos de registo com sonar de velocidade de Doppler com "precisão" da velocidade inferior a (melhor que) 1 % da velocidade.
 
 *Nota 1:* *6A001.b. não abrange sondas de profundidade que se limitem a qualquer das seguintes funções:*
 
 a. *Medição da profundidade da água;*
 
-b. *Medição da distância de objetos submersos ou enterrados; ou*
+b. *Medição da distância de objetos submersos ou enterrados;* *ou*
 
 c. *Deteção de cardumes.*
 
@@ -274,7 +274,7 @@ c. *Deteção de cardumes.*
 
 c. Não utilizado.
 
-6A002Sensores óticos ou equipamento e componentes dos mesmos, como se segue:
+6A002 Sensores óticos ou equipamento e componentes dos mesmos, como se segue:
 
 *N.B.* *VER TAMBÉM 6A102.*
 
@@ -298,17 +298,15 @@ b. Detetores semicondutores "qualificados para uso espacial" com todas as seguin
 
 c. Detetores semicondutores "qualificados para uso espacial" com um pico de resposta na gama de comprimentos de onda superiores a 1 200 nm, mas não superiores a 30 000 nm;
 
-d. "Matrizes de plano focal""qualificadas para uso espacial" que possuam mais de 2 048 elementos por matriz e um pico de resposta na gama de comprimentos de onda superiores a 300 nm mas não superiores a 900 nm;
+d. "Matrizes de plano focal" "qualificadas para uso espacial" que possuam mais de 2 048 elementos por matriz e um pico de resposta na gama de comprimentos de onda superiores a 300 nm mas não superiores a 900 nm;
 
 2. Tubos intensificadores de imagem e componentes especialmente concebidos para esses tubos, como se segue:
 
 *Nota:* *6A002.a.2. não abrange os tubos fotomultiplicadores não geradores de imagem com sensor de eletrões no vácuo que consistam unicamente em qualquer dos seguintes componentes:*
 
-a. *Um único ânodo metálico; ou*
+a. *Um único ânodo metálico;* *ou*
 
 b. *Ânodos metálicos cuja distância entre centros seja superior a 500 μm.*
-
-*Para efeitos de 6A002.a.2., 'multiplicação de carga' é uma forma de amplificação eletrónica de imagem e define-se como a geração de portadores de carga como consequência de um processo de ganho de ionização por impacto. Os sensores de 'multiplicação de carga' podem assumir a forma de tubos intensificadores de imagem, detetores semicondutores ou "matrizes de plano focal".*
 
 a. Tubos intensificadores de imagem com todas as características seguintes:
 
@@ -318,11 +316,11 @@ a. Tubos intensificadores de imagem com todas as características seguintes:
 
 a. Uma placa de microcanais com espaçamento dos furos (distância entre centros) igual ou inferior a 12 μm; ou
 
-b. Um dispositivo sensor de eletrões com uma distância entre píxeis sem compressão igual ou inferior a 500 μm, especialmente concebido ou modificado para obter uma 'multiplicação de carga' por outros meios que não a placa de microcanais; e
+b. Um dispositivo sensor de eletrões com uma distância entre píxeis sem compressão igual ou inferior a 500 μm, especialmente concebido ou modificado para obter uma "multiplicação de carga" por outros meios que não a placa de microcanais; e
 
 3. Qualquer dos fotocátodos seguintes:
 
-a. Fotocátodos multialcalinos (p. ex. S-20 e S-25) com uma sensibilidade luminosa superior a 350 μΑ/lm;
+a. Fotocátodos multialcalinos (p. ex. S-20 e S-25) com uma sensibilidade luminosa superior a 350 μA/lm;
 
 b. Fotocátodos de GaAs ou de GaInAs; ou
 
@@ -336,7 +334,7 @@ b. Tubos intensificadores de imagem com todas as características seguintes:
 
 a. Uma placa de microcanais com espaçamento dos furos (distância entre centros) igual ou inferior a 12 μm; ou
 
-b. Um dispositivo sensor de eletrões com uma distância entre píxeis sem compressão igual ou inferior a 500 μm, especialmente concebido ou modificado para obter uma 'multiplicação de carga' por outros meios que não a placa de microcanais; e
+b. Um dispositivo sensor de eletrões com uma distância entre píxeis sem compressão igual ou inferior a 500 μm, especialmente concebido ou modificado para obter uma "multiplicação de carga" por outros meios que não a placa de microcanais; e
 
 3. Fotocátodos semicondutores (p. ex. GaAs ou GaInAs) "compostos III/V" e fotocátodos de transferência de eletrões com uma "sensibilidade radiante" máxima superior a 15 mA/W;
 
@@ -344,13 +342,13 @@ c. Componentes especialmente concebidos, como se segue:
 
 1. Placas de microcanais com espaçamento dos furos (distância entre centros) igual ou inferior a 12 μm;
 
-2. Um dispositivo sensor de eletrões com uma distância entre píxeis sem compressão igual ou inferior a 500 μm, especialmente concebido ou modificado para obter uma 'multiplicação de carga' por outros meios que não a placa de microcanais;
+2. Um dispositivo sensor de eletrões com uma distância entre píxeis sem compressão igual ou inferior a 500 μm, especialmente concebido ou modificado para obter uma "multiplicação de carga" por outros meios que não a placa de microcanais;
 
 3. Fotocátodos semicondutores (p. ex. GaAs ou GaInAs) "compostos III/V" e fotocátodos de transferência de eletrões;
 
 *Nota:* *6A002.a.2.c.3. não abrange fotocátodos semicondutores compostos concebidos para obter uma "sensibilidade radiante" máxima:*
 
-a. *igual ou inferior a 10 mA/W no pico de resposta na gama de comprimentos de onda superiores a 400 nm, mas não superiores a 1 050 nm; ou*
+a. *igual ou inferior a 10 mA/W no pico de resposta na gama de comprimentos de onda superiores a 400 nm, mas não superiores a 1 050 nm;* *ou*
 
 b. *igual ou inferior a 15 mA/W no pico de resposta na gama de comprimentos de onda superiores a 1 050 nm, mas não superiores a 1 800 nm.*
 
@@ -374,25 +372,23 @@ b. *Detetores piroelétricos que utilizem qualquer dos seguintes materiais:*
 
 3. *Tantalato de lítio;*
 
-4. *Poli(fluoreto de vinilideno) e variantes; ou*
+4. *Poli(fluoreto de vinilideno) e variantes;* *ou*
 
 5. *Niobato de estrôncio e bário e variantes;*
 
-c. *"Matrizes de plano focal" especialmente concebidas ou modificadas para obter uma 'multiplicação de carga' e que pela sua conceção estão limitadas a possuir uma "sensibilidade radiante" máxima igual ou inferior a 10 mA/W para comprimentos de onda superiores a 760 nm que tenham todas as seguintes características:*
+c. *"Matrizes de plano focal" especialmente concebidas ou modificadas para obter uma "multiplicação de carga" e que pela sua conceção estão limitadas a possuir uma "sensibilidade radiante" máxima igual ou inferior a 10 mA/W para comprimentos de onda superiores a 760 nm que tenham todas as seguintes características:*
 
-1. *Incorporam um mecanismo limitador de resposta concebido para não ser retirado nem modificado; e*
+1. *Incorporam um mecanismo limitador de resposta concebido para não ser retirado nem modificado;* *e*
 
 2. *Qualquer das seguintes características:*
 
-a. *O mecanismo limitador de resposta está integrado ou combinado com o elemento detetor; ou*
+a. *O mecanismo limitador de resposta está integrado ou combinado com o elemento detetor;* *ou*
 
 b. *A "matriz de plano focal" só funciona quando o mecanismo limitador de resposta está instalado.*
 
 *Para efeitos da Nota 2.c.2.a. de 6A002.a.3., um mecanismo limitador de resposta integrado no elemento detetor é concebido para que não seja possível retirá-lo ou modificá-lo sem inutilizar o detetor.*
 
 d. *Matrizes de termopilhas com menos de 5 130 elementos.*
-
-*'Multiplicação de carga' é uma forma de amplificação eletrónica de imagem e define-se como a geração de portadores de carga como consequência de um processo de ganho de ionização por impacto. Os sensores de 'multiplicação de carga' podem assumir a forma de tubos intensificadores de imagem, detetores semicondutores ou "matrizes de plano focal".*
 
 a. "Matrizes de plano focal" não "qualificadas para uso espacial" com todas as seguintes características:
 
@@ -402,7 +398,7 @@ a. "Matrizes de plano focal" não "qualificadas para uso espacial" com todas as 
 
 a. "Constante de tempo" de resposta inferior a 0,5 ns; ou
 
-b. Especialmente concebidas ou modificadas para obter uma 'multiplicação de carga' e com uma "sensibilidade radiante" máxima superior a 10 mA/W;
+b. Especialmente concebidas ou modificadas para obter uma "multiplicação de carga" e com uma "sensibilidade radiante" máxima superior a 10 mA/W;
 
 b. "Matrizes de plano focal" não "qualificadas para uso espacial" com todas as seguintes características:
 
@@ -412,11 +408,11 @@ b. "Matrizes de plano focal" não "qualificadas para uso espacial" com todas as 
 
 a. "Constante de tempo" de resposta igual ou inferior a 95 ns; ou
 
-b. Especialmente concebidas ou modificadas para obter uma 'multiplicação de carga' e com uma "sensibilidade radiante" máxima superior a 10 mA/W;
+b. Especialmente concebidas ou modificadas para obter uma "multiplicação de carga" e com uma "sensibilidade radiante" máxima superior a 10 mA/W;
 
 c. "Matrizes de plano focal" não lineares (bidimensionais) não "qualificadas para uso espacial" que possuam elementos individuais com pico de resposta na gama de comprimentos de onda superiores a 1 200 nm, mas não superiores a 30 000 nm;
 
-*N.B.* *As "matrizes de plano focal" de 'microbolómetro' não "qualificadas para uso espacial" baseadas em silício ou em outros materiais só se encontram especificadas em 6A002.a.3.f.*
+*N.B*. *As "matrizes de plano focal" de 'microbolómetro' não "qualificadas para uso espacial" baseadas em silício ou em outros materiais só se encontram especificadas em 6A002.a.3.f.*
 
 d. "Matrizes de plano focal" lineares (unidimensionais) não "qualificadas para uso espacial" que possuam todas as seguintes características:
 
@@ -462,9 +458,9 @@ b. Com qualquer das seguintes características:
 
 *Nota:* *6A002.b.1. não abrange "sensores de imagem monoespetrais" com pico de resposta na gama de comprimentos de onda superiores a 300 nm mas não superiores a 900 nm e que incorporem qualquer dos seguintes detetores não "qualificados para uso espacial" ou das "matrizes de plano focal" não "qualificadas para uso espacial":*
 
-1. *Dispositivos de acoplamento por carga (CCD) não concebidos ou modificados para obter 'multiplicação de carga'; ou*
+1. *Dispositivos de acoplamento por carga (CCD) não concebidos ou modificados para obter "multiplicação de carga";* *ou*
 
-2. *Dispositivos semicondutores de óxido metálico complementar (CMOS) não concebidos ou modificados para obter 'multiplicação de carga'.*
+2. *Dispositivos semicondutores de óxido metálico complementar (CMOS) não concebidos ou modificados para obter "multiplicação de carga".*
 
 c. Equipamentos de imagem de 'visão direta' com qualquer das seguintes características:
 
@@ -492,7 +488,7 @@ d. Componentes auxiliares especiais para sensores óticos, como se segue:
 
 1. Sistemas de refrigeração criogénicos "qualificados para uso espacial";
 
-2. Sistemas de refrigeração criogénicos não "qualificados para uso espacial" com a temperatura da fonte frigorífica inferior a 218 K (– 55 °C), como se segue:
+2. Sistemas de refrigeração criogénicos não "qualificados para uso espacial" com a temperatura da fonte frigorífica inferior a 218 K (-55 °C), como se segue:
 
 a. De ciclo fechado, com um tempo médio sem falhas (MTTF) especificado, ou um tempo médio entre falhas (MTBF) superior a 2 500 horas;
 
@@ -510,7 +506,7 @@ f. 'Circuitos integrados de leitura' ('ROIC') especialmente concebidos para as "
 
 *Para efeitos de 6A002.f., um 'circuito integrado de leitura' ('ROIC') é um circuito integrado concebido para subjazer ou estar ligado a uma "matriz de plano focal" e utilizado para ler (ou seja, extrair e registar) sinais produzidos pelos elementos detetores. No mínimo, o 'ROIC' lê a carga dos elementos detetores extraindo-a e aplicando uma função de multiplexagem de forma a conservar a informação relativa de posicionamento e de orientação dos elementos detetores para processamento dentro ou fora do 'ROIC'.*
 
-6A003Câmaras, sistemas ou equipamentos, e componentes dos mesmos, como se segue:
+6A003 Câmaras, sistemas ou equipamentos, e componentes dos mesmos, como se segue:
 
 *N.B.* *VER TAMBÉM 6A203.*
 
@@ -522,7 +518,7 @@ a. Aparelhos de captação e registo de imagens e componentes especialmente conc
 
 2. Não utilizado;
 
-3. Câmaras eletrónicas de registo contínuo com resolução temporal superior a 50 ns;
+3. Câmaras eletrónicas de registo contínuo com resolução temporal inferior a (melhor que) 50 ns;
 
 4. Câmaras eletrónicas de imagens separadas com velocidade de registo superior a 1 000 000 de imagens/s;
 
@@ -546,11 +542,11 @@ b. Câmaras de imagem, como se segue:
 
 a. Com qualquer das seguintes características:
 
-1. No que se refere às câmaras monocromáticas (preto e branco), mais de 4 × 10^6^"píxeis ativos" por matriz de semicondutores;
+1. No que se refere às câmaras monocromáticas (preto e branco), mais de 4 × 10^6^ "píxeis ativos" por matriz de semicondutores;
 
-2. No que se refere às câmaras a cores com três matrizes de semicondutores, mais de 4 × 10^6^"píxeis ativos" por matriz de semicondutores; ou
+2. No que se refere às câmaras a cores com três matrizes de semicondutores, mais de 4 × 10^6^ "píxeis ativos" por matriz de semicondutores; ou
 
-3. No que se refere às câmaras a cores com uma matriz de semicondutores, mais de 12 × 10^6^"píxeis ativos"; e
+3. No que se refere às câmaras a cores com uma matriz de semicondutores, mais de 12 × 10^6^ "píxeis ativos"; e
 
 b. Com qualquer das seguintes características:
 
@@ -560,7 +556,7 @@ b. Com qualquer das seguintes características:
 
 3. Capacidade para anotar 'dados de orientação da câmara' gerados internamente;
 
-*1.* *Para efeitos de 6A003.b.1.„ as câmaras de vídeo digitais devem ser avaliadas pelo número máximo de "píxeis ativos" utilizados para captar imagens em movimento.*
+*1.* *Para efeitos de 6A003.b.1.,, as câmaras de vídeo digitais devem ser avaliadas pelo número máximo de "píxeis ativos" utilizados para captar imagens em movimento.*
 
 *2.* *Para efeitos de 6A003.b.1.b.3., 'dados de orientação da câmara' são as informações necessárias para definir a orientação da linha de visão da câmara em relação à Terra. Tal inclui: 1) o ângulo horizontal da linha de visão da câmara em relação à direção do campo magnético da Terra; 2) o ângulo vertical entre a linha de visão da câmara e o horizonte da Terra.*
 
@@ -576,7 +572,7 @@ c. Varrimento mecânico numa direção;
 
 a. *Fotocopiadoras industriais ou civis;*
 
-b. *Equipamentos de digitalização de imagens concebidos para aplicações de digitalização civis, estacionárias e de grande proximidade (ex. reprodução de imagens ou impressões contidas em documentos, obras de arte ou fotografias); ou*
+b. *Equipamentos de digitalização de imagens concebidos para aplicações de digitalização civis, estacionárias e de grande proximidade (ex. reprodução de imagens ou impressões contidas em documentos, obras de arte ou fotografias);* *ou*
 
 c. *Equipamento médico.*
 
@@ -614,13 +610,13 @@ b. *Com todas as seguintes características:*
 
 2. *Com uma lente com distância focal fixa, que não seja removível;*
 
-3. *Sem um painel de 'visão direta', e*
+3. *Sem um painel de 'visão direta',* *e*
 
 4. *Com qualquer das seguintes características:*
 
-a. *Inexistência de uma função que permita obter uma imagem visualizável do campo de visão detetado, ou*
+a. *Inexistência de uma função que permita obter uma imagem visualizável do campo de visão detetado,* *ou*
 
-b. *A câmara foi concebida para um único tipo de aplicação e de modo a não poder ser modificada pelo utilizador; ou*
+b. *A câmara foi concebida para um único tipo de aplicação e de modo a não poder ser modificada pelo utilizador;* *ou*
 
 c. *A câmara foi especialmente concebida para ser instalada num veículo terrestre civil de transporte de passageiros e com todas as seguintes características:*
 
@@ -628,9 +624,9 @@ c. *A câmara foi especialmente concebida para ser instalada num veículo terres
 
 2. *Só é utilizável quando instalada em qualquer dos equipamentos seguintes:*
 
-a. *No veículo terrestre civil de transporte de passageiros para o qual foi concebida e o veículo tiver um peso inferior a 4 500 kg (peso bruto); ou*
+a. *No veículo terrestre civil de transporte de passageiros para o qual foi concebida e o veículo tiver um peso inferior a 4 500 kg (peso bruto);* *ou*
 
-b. *Uma instalação especialmente concebida para ensaios de manutenção autorizada; e*
+b. *Uma instalação especialmente concebida para ensaios de manutenção autorizada;* *e*
 
 3. *Incorpora um mecanismo ativo que impede o funcionamento da câmara se esta for retirada do veículo para o qual foi concebida.*
 
@@ -650,13 +646,13 @@ b. *Equipamento de laboratório especialmente concebido para fins de investigaç
 
 c. *Equipamento médico;*
 
-d. *Equipamento de deteção de fraudes financeiras; e*
+d. *Equipamento de deteção de fraudes financeiras;* *e*
 
 2. *Só é utilizável quando instalada em qualquer dos equipamentos seguintes:*
 
-a. *O ou os sistemas ou equipamentos a que se destina; ou*
+a. *O ou os sistemas ou equipamentos a que se destina;* *ou*
 
-b. *Uma instalação especialmente concebida de manutenção autorizada; e*
+b. *Uma instalação especialmente concebida de manutenção autorizada;* *e*
 
 3. *Incorpora um mecanismo ativo que impede o funcionamento da câmara se esta for retirada do ou dos sistemas ou equipamentos para os quais foi concebida;*
 
@@ -668,9 +664,9 @@ b. *Se a câmara é especialmente concebida para ser instalada num veículo terr
 
 a. *No veículo terrestre civil de transporte de passageiros para o qual foi concebida e o veículo tiver um peso inferior a 4 500 kg (peso bruto);*
 
-b. *O ferry para passageiros e veículos para o qual foi concebida com um comprimento fora a fora (LOA) igual ou superior a 65 m; ou*
+b. *O ferry para passageiros e veículos para o qual foi concebida com um comprimento fora a fora (LOA) igual ou superior a 65 m;* *ou*
 
-c. *Uma instalação especialmente concebida para ensaios de manutenção autorizada; e*
+c. *Uma instalação especialmente concebida para ensaios de manutenção autorizada;* *e*
 
 3. *Incorpora um mecanismo ativo que impede o funcionamento da câmara se esta for retirada do veículo para o qual foi concebida;*
 
@@ -678,9 +674,9 @@ c. *Está limitada pela sua conceção a possuir uma "sensibilidade radiante" m�
 
 1. *Incorporam um mecanismo limitador de resposta concebido para não ser retirado nem modificado;*
 
-2. *Incorpora um mecanismo ativo que impede o funcionamento da câmara se for retirado o mecanismo limitador de resposta; e*
+2. *Incorpora um mecanismo ativo que impede o funcionamento da câmara se for retirado o mecanismo limitador de resposta;* *e*
 
-3. *Não foi especialmente concebida ou modificada para utilização subaquática; ou*
+3. *Não foi especialmente concebida ou modificada para utilização subaquática;* *ou*
 
 d. *Com todas as seguintes características:*
 
@@ -688,13 +684,13 @@ d. *Com todas as seguintes características:*
 
 2. *Sem meios que permitam obter uma imagem visualizável do campo de visão detetado;*
 
-3. *A "matriz de plano focal" só funciona quando instalada na câmara para a qual foi concebida; e*
+3. *A "matriz de plano focal" só funciona quando instalada na câmara para a qual foi concebida;* *e*
 
 4. *A "matriz de plano focal" incorpora um mecanismo ativo que impede o seu funcionamento de forma permanente ao ser retirada da câmara para a qual foi concebida.*
 
 5. Câmaras de imagem que integrem detetores semicondutores especificados em 6A002.a.1.
 
-6A004Equipamento e componentes óticos, como se segue:
+6A004 Equipamento e componentes óticos, como se segue:
 
 a. Espelhos óticos (refletores), como se segue:
 
@@ -722,7 +718,7 @@ b. Um dos limiares de danos induzidos por *laser* seguintes:
 
 1.
 
-a. *Uma única superfície ótica refletora contínua que é deformada de forma dinâmica pela aplicação de binários ou forças individuais para compensar distorções na onda ótica incidente no espelho; ou*
+a. *Uma única superfície ótica refletora contínua que é deformada de forma dinâmica pela aplicação de binários ou forças individuais para compensar distorções na onda ótica incidente no espelho;* *ou*
 
 b. *Elementos óticos refletores múltiplos que podem ser individual e dinamicamente reposicionados pela aplicação de binários ou forças para compensar distorções na onda ótica incidente no espelho.*
 
@@ -730,7 +726,7 @@ b. *Elementos óticos refletores múltiplos que podem ser individual e dinamicam
 
 2. Espelhos monolíticos leves de "densidade equivalente" média inferior a 30 kg/m^2^ e massa total superior a 10 kg;
 
-*Nota:* *6A004.a.2. não abrange os espelhos especialmente concebidos para a radiação solar direta de instalações heliostáticas terrestres.*
+*Nota:* 6A004.a.2. não abrange os espelhos especialmente concebidos para a radiação solar direta de instalações heliostáticas terrestres.
 
 3. Estruturas especulares "compósitas" ou celulares leves de "densidade equivalente" média inferior a 30 kg/m^2^ e massa total superior a 2 kg;
 
@@ -764,7 +760,7 @@ c. Componentes de sistemas óticos "qualificados para uso espacial", como se seg
 
 3. Segmentos ou conjuntos de espelhos concebidos para serem montados no espaço de forma a constituírem um sistema ótico de abertura coletora equivalente ou superior ao de uma ótica única com 1 metro de diâmetro;
 
-4. Componentes fabricados a partir de materiais "compósitos" de coeficiente de dilatação térmica linear, em qualquer direção de coordenadas, igual ou inferior a 5 × 10^–6^/K;
+4. Componentes fabricados a partir de materiais "compósitos" de coeficiente de dilatação térmica linear, em qualquer direção de coordenadas, igual ou inferior a 5 × 10^-6^/K;
 
 d. Equipamentos óticos de controlo, como se segue:
 
@@ -774,7 +770,7 @@ d. Equipamentos óticos de controlo, como se segue:
 
 a. Suportes de espelhos direcionadores de feixes concebidos para espelhos de diâmetro ou comprimento do eixo principal superior a 50 mm e com todas as seguintes características, e os equipamentos de controlo eletrónicos especialmente concebidos para os mesmos:
 
-1. Deslocação angular máxima igual ou superior a ± 26 mrad;
+1. Deslocação angular máxima igual ou superior a ±26 mrad;
 
 2. Frequência de ressonância mecânica igual ou superior a 500 Hz; e
 
@@ -784,7 +780,7 @@ b. Equipamentos de alinhamento de ressoadores com larguras de banda iguais ou su
 
 3. Suspensões por cardãs com todas as seguintes características:
 
-a. Movimento giratório máximo superior a 5º;
+a. Movimento giratório máximo superior a 5 °;
 
 b. Largura de banda igual ou superior a 100 Hz;
 
@@ -804,7 +800,7 @@ e. 'Elementos óticos asféricos' com todas as seguintes características:
 
 2. Rugosidade da superfície inferior a 1 nm (rms) para comprimentos da amostra iguais ou superiores a 1 mm; e
 
-3. Valor absoluto do coeficiente de dilatação térmica linear inferior a 3 × 10^–6^/K a 25 °C.
+3. Valor absoluto do coeficiente de dilatação térmica linear inferior a 3 × 10^-6^/K a 25 °C.
 
 *1.* *Para efeitos de 6A004.e., um 'elemento ótico asférico' é qualquer elemento utilizado num sistema ótico cuja superfície ou superfícies de formação de imagens tenham sido concebidas para se afastarem da forma de uma esfera ideal.*
 
@@ -818,7 +814,7 @@ b. *Dimensão máxima da abertura ótica igual ou superior a 1 m e relação dis
 
 c. *Concebidos como elementos óticos Fresnel, tipo olho de mosca, de faixa, de prisma ou de difração;*
 
-d. *Fabricados a partir de vidro borossilicatado com um coeficiente de dilatação térmica linear superior a 2,5 × 10^–6^/K a 25 °C; ou*
+d. *Fabricados a partir de vidro borossilicatado com um coeficiente de dilatação térmica linear superior a 2,5 × 10^-6^/K a 25 °C;* *ou*
 
 e. *Elementos óticos de raios X com capacidade refletora interna (por exemplo, espelhos de tipo tubular).*
 
@@ -832,7 +828,7 @@ f. Equipamentos de medição dinâmica da frente de onda com todas as seguintes 
 
 *Para efeitos de 6A004.f., 'frequência de registo' é uma frequência à qual todos os "píxeis ativos" na "matriz de plano focal" estão integrados para gravar imagens projetadas pela ótica dos sensores de frente de onda.*
 
-6A005"*Lasers*", exceto os especificados em 0B001.g.5. ou 0B001.h.6., componentes e equipamentos óticos, como se segue:
+6A005 "*Lasers*", exceto os especificados em 0B001.g.5. ou 0B001.h.6., componentes e equipamentos óticos, como se segue:
 
 *N.B.* *VER TAMBÉM 6A205.*
 
@@ -846,7 +842,7 @@ f. Equipamentos de medição dinâmica da frente de onda com todas as seguintes 
 
 *Nota 4:* *O estatuto dos "lasers" que incorporam conversores de frequências (ou seja, alterações do comprimento de onda) por outros meios que não o bombeamento de um "laser" por outro "laser" é determinado pela aplicação dos parâmetros de controlo tanto à saída do "laser" de bombeamento como à saída ótica após a conversão de frequência.*
 
-*Nota 5:* *6A005 não abrange os seguintes*"lasers":
+*Nota 5:* *6A005 não abrange os seguintes "lasers":*
 
 a. *de rubis com uma energia de saída inferior a 20 J;*
 
@@ -854,7 +850,7 @@ b. *de azoto;*
 
 c. *de crípton.*
 
-*Nota 6:* *Para efeitos de 6A005.a. e 6A005.b., 'modo transversal único' refere-se a*"lasers" com um perfil de feixe integrando um fator M ^2^ inferior a 1,3, ao passo que o 'modo transversal múltiplo' se refere aos "lasers" com um perfil de feixe integrando um fator M ^2^ igual ou superior a 1,3.
+*Nota 6:* *Para efeitos de 6A005.a. e 6A005.b., 'modo transversal único' refere-se a "lasers" com um perfil de feixe integrando um fator M ^2^ inferior a 1,3, ao passo que o 'modo transversal múltiplo' se refere aos "lasers" com um perfil de feixe integrando um fator M ^2^ igual ou superior a 1,3.*
 
 *Para efeitos de 6A005, 'eficiência de tomada' é definida como a razão entre a potência de saída do "laser" (ou "potência de saída média") e a potência elétrica total de alimentação exigida para o funcionamento do "laser", incluindo a alimentação/transformação da energia e o condicionamento térmico/permuta de calor.*
 
@@ -916,7 +912,7 @@ f. *Não utilizado;*
 
 g. *Não utilizado;*
 
-h. *Potência de saída superior a 6 kW mas não superior a 8 kW e com um BPP superior a 12 mm•mrad; ou*
+h. *Potência de saída superior a 6 kW mas não superior a 8 kW e com um BPP superior a 12 mm•mrad;* *ou*
 
 i. *Potência de saída superior a 8 kW mas não superior a 10 kW e com um BPP superior a 24 mm•mrad.*
 
@@ -1108,7 +1104,7 @@ a. Energia de saída superior a 100 mJ por impulso e "potência de pico" superio
 
 b. "Potência de saída média" superior a 1 W;
 
-c. "*Lasers*""sintonizáveis" com qualquer das seguintes características:
+c. "*Lasers*" "sintonizáveis" com qualquer das seguintes características:
 
 1. Comprimento de onda de saída inferior a 600 nm e qualquer das seguintes características:
 
@@ -1118,7 +1114,7 @@ b. Potência de saída média ou em ondas contínuas superior a 1 W;
 
 *Nota:* *6A005.c.1. não abrange os "lasers" de corantes ou outros "lasers" líquidos com saída multimodal e comprimento de onda igual ou superior a 150 nm mas não superior a 600 nm e com todas as seguintes características:*
 
-1. *Energia de saída inferior a 1,5 J por impulso ou "potência de pico" inferior a 20 W; e*
+1. *Energia de saída inferior a 1,5 J por impulso ou "potência de pico" inferior a 20 W;* *e*
 
 2. *Potência de saída média ou em ondas contínuas inferior a 20 W.*
 
@@ -1220,7 +1216,7 @@ e. 'Pilhas de agregados' de "*lasers*" de semicondutores, exceto as especificada
 
 *Para efeitos de 6A005.d.1.e.:*
 
-1. *Os "lasers" de semicondutores são vulgarmente designados por díodos*"laser".
+1. *Os "lasers" de semicondutores são vulgarmente designados por díodos "laser".*
 
 2. *Cada 'barra' (também designada por 'barra' de "laser" de semicondutores, 'barra' de díodos "laser" ou 'barra' de díodos) é constituída por múltiplos "lasers" de semicondutores reunidos num agregado unidimensional.*
 
@@ -1290,7 +1286,7 @@ c. '*Lasers* de transferência', como se segue:
 
 *Para efeitos de 6A005.d.5.c., "lasers de transferência" são "lasers" excitados por uma transferência de energia obtida pela colisão de átomos ou de moléculas que não produzem efeito laser com átomos ou moléculas que produzem esse efeito.*
 
-6. "*Lasers*" de Nd:vidro 'pulsados não repetitivos' com qualquer das seguintes características:
+6. "*Lasers*" de Nd:vidro ‘pulsados não repetitivos’ com qualquer das seguintes características:
 
 a. "Duração de impulso" não superior a 1 μs e energia de saída superior a 50 J por impulso; ou
 
@@ -1336,7 +1332,7 @@ c. MLD com todas as seguintes características:
 
 f. Equipamentos óticos, como se segue:
 
-*N.B.* *No que se refere aos elementos óticos de abertura comum que possam ser utilizados em aplicações de*"lasers de superalta potência" ("SHPL") ver a Lista de Material de Guerra.
+*N.B.* *No que se refere aos elementos óticos de abertura comum que possam ser utilizados em aplicações de "lasers de superalta potência" ("SHPL") ver a Lista de Material de Guerra.*
 
 1. Não utilizado;
 
@@ -1344,7 +1340,7 @@ f. Equipamentos óticos, como se segue:
 
 3. Equipamentos e componentes óticos especialmente concebidos para a combinação coerente dos feixes em sistemas agregados "SHPL" em fase, com qualquer das seguintes características:
 
-a. "Precisão" igual ou inferior a 0,1 μm, nos comprimentos de onda superiores a 1 μm; ou
+a. "Precisão" igual ou inferior a (melhor que) 0,1 μm, nos comprimentos de onda superiores a 1 μm; ou
 
 b. "Precisão" igual ou inferior a (melhor que) λ/10 no comprimento de onda pretendido, nos comprimentos de onda iguais ou inferiores a 1 μm;
 
@@ -1354,17 +1350,17 @@ g. 'Equipamentos de deteção acústica *laser*' com todas as seguintes caracter
 
 1. Potência de saída "*laser*" em ondas contínuas igual ou superior a 20 mW;
 
-2. Estabilidade de frequência "*laser*" igual a ou melhor que (inferior a) 10 MHz;
+2. Estabilidade de frequência "*laser*" igual ou inferior a (melhor que) 10 MHz;
 
 3. Comprimentos de onda "*laser*" iguais ou superiores a 1 000 nm mas não superiores a 2 000 nm;
 
-4. Resolução do sistema ótico melhor que (inferior a) 1 nm; e
+4. Resolução do sistema ótico inferior a (melhor que) 1 nm; e
 
 5. Razão Sinal Ótico/Ruído igual ou superior a 10^3^.
 
-*Para efeitos de 6A005.g., os 'equipamentos de deteção acústica laser'são por vezes designados por Microfones "Laser" ou por Microfones de Deteção de Fluxo de Partículas.*
+*Para efeitos de 6A005.g., os 'equipamentos de deteção acústica laser' são por vezes designados por Microfones "Laser" ou por Microfones de Deteção de Fluxo de Partículas.*
 
-6A006"Magnetómetros", "gradiómetros magnéticos", "gradiómetros magnéticos intrínsecos", sensores do campo elétrico subaquático, "sistemas de compensação", e componentes especialmente concebidos para os mesmos, como se segue:
+6A006 "Magnetómetros", "gradiómetros magnéticos", "gradiómetros magnéticos intrínsecos", sensores do campo elétrico subaquático, "sistemas de compensação", e componentes especialmente concebidos para os mesmos, como se segue:
 
 *N.B.* *VER TAMBÉM 7A103.d.*
 
@@ -1378,17 +1374,17 @@ a. Sistemas SQUID concebidos para funcionamento estacionário, sem subsistemas e
 
 b. Sistemas SQUID com 'sensibilidade' de um magnetómetro em movimento inferior a (melhor que) 20 pT (rms) por raiz quadrada de Hz a uma frequência de 1 Hz e especialmente concebido para reduzir o ruído em movimento;
 
-2. "Magnetómetros" que utilizem "tecnologia" de bombeamento ótico ou precessão nuclear (do protão/de Overhauser), com 'sensibilidade' inferior a (melhor que) 20 pT (rms) por raiz quadrada de Hz para uma frequência de 1 Hz;
+2. "Magnetómetros" que utilizem "tecnologia" de bombeamento ótico ou precessão nuclear (do protão/de Overhauser), com 'sensibilidade' inferior a (melhor que) 20 pT (rms) por raiz quadrada de Hz a uma frequência de 1 Hz;
 
-3. "Magnetómetros" que utilizem "tecnologia" do fluxo com 'sensibilidade' igual a ou inferior a (melhor que) 10 pT (rms) por raiz quadrada de Hz a uma frequência de 1 Hz;
+3. "Magnetómetros" que utilizem "tecnologia" do fluxo com 'sensibilidade' igual ou inferior a (melhor que) 10 pT (rms) por raiz quadrada de Hz a uma frequência de 1 Hz;
 
 4. "Magnetómetros" de bobina de indução com 'sensibilidade' inferior a (melhor que) qualquer dos seguintes valores:
 
 a. 0,05 nT (rms) por raiz quadrada de Hz a frequências inferiores a 1 Hz;
 
-b. 1 × 10^–3^ nT (rms) por raiz quadrada de Hz a frequências iguais ou superiores a 1 Hz, mas não superiores a 10 Hz; ou
+b. 1 × 10^-3^ nT (rms) por raiz quadrada de Hz a frequências iguais ou superiores a 1 Hz, mas não superiores a 10 Hz; ou
 
-c. 1 × 10^–4^ nT (rms) por raiz quadrada de Hz a frequências superiores a 10 Hz;
+c. 1 × 10^-4^ nT (rms) por raiz quadrada de Hz a frequências superiores a 10 Hz;
 
 5. "Magnetómetros" de fibras óticas com 'sensibilidade' inferior a (melhor que) 1 nT (rms) por raiz quadrada de Hz;
 
@@ -1408,13 +1404,13 @@ e. Recetores eletromagnéticos subaquáticos que incorporem sensores de campo ma
 
 *Para efeitos de 6A006, a 'sensibilidade' (nível de ruído) é a média quadrática do ruído de fundo limitado aos dispositivos, que é o sinal mais fraco que pode ser medido.*
 
-6A007Medidores de gravidade (gravímetros) e gradiómetros de gravidade, como se segue:
+6A007 Medidores de gravidade (gravímetros) e gradiómetros de gravidade, como se segue:
 
 *N.B.* *VER TAMBÉM 6A107.*
 
 a. Gravímetros concebidos ou modificados para utilização terrestre e com "precisão" estática inferior a (melhor que) 10 μGal;
 
-*Nota:* *6A007.a. não abrange os gravímetros para utilização terrestre com elemento de quartzo (tipo Worden).*
+*Nota*: *6A007.a. não abrange os gravímetros para utilização terrestre com elemento de quartzo (tipo Worden).*
 
 b. Gravímetros concebidos para plataformas móveis, com todas as seguintes características:
 
@@ -1424,7 +1420,7 @@ b. Gravímetros concebidos para plataformas móveis, com todas as seguintes cara
 
 c. Gradiómetros de gravidade.
 
-6A008Sistemas, equipamentos e conjuntos de radar com qualquer das seguintes características, bem como componentes especialmente concebidos para os mesmos:
+6A008 Sistemas, equipamentos e conjuntos de radar com qualquer das seguintes características, bem como componentes especialmente concebidos para os mesmos:
 
 *N.B.* *VER TAMBÉM 6A108.*
 
@@ -1446,7 +1442,7 @@ a. Funcionamento a frequências compreendidas entre 40 GHz e 230 GHz e com qualq
 
 2. "Rigor" de localização igual ou inferior a (melhor que) 1 m em distância e igual ou inferior a (melhor que) 0,2 graus em azimute;
 
-b. Banda sintonizável de largura superior a ± 6,25 % da 'frequência central de funcionamento';
+b. Banda "sintonizável" de largura superior a ±6,25 % da 'frequência central de funcionamento';
 
 *Para efeitos de 6A008.b., a 'frequência central de funcionamento' é igual a metade da soma das frequências de funcionamento mais elevada e mais baixa especificadas.*
 
@@ -1480,7 +1476,7 @@ b. *Os equipamentos de radar terrestres especialmente concebidos para o controlo
 
 2. *Equipamento configurado de tal modo que os dados dos alvos do radar só possam ser transmitidos num sentido, do equipamento de radar para um ou mais centros civis de controlo do tráfego aéreo;*
 
-3. *Sem possibilidade de controlo remoto da velocidade de varrimento do radar a partir do centro de controlo do tráfego aéreo em voo; e*
+3. *Sem possibilidade de controlo remoto da velocidade de varrimento do radar a partir do centro de controlo do tráfego aéreo em voo;* *e*
 
 4. *Instalação fixa;*
 
@@ -1522,7 +1518,7 @@ b. *Duração do impulso comprimido superior a 30 ns;*
 
 c. *Antena única e rotativa com varrimento mecânico;*
 
-d. *Potência de saída de pico não superior a 250 W; e*
+d. *Potência de saída de pico não superior a 250 W;* *e*
 
 e. *Sem capacidade de "salto de frequência".*
 
@@ -1550,17 +1546,17 @@ l. Equipados com subsistemas de processamento de dados com qualquer das seguinte
 
 *2.* *Para efeitos de 6A008, por 'serviço de tráfego marítimo' entende-se um serviço de monitorização e de controlo de tráfego de navios semelhante ao controlo do tráfego aéreo para "aeronaves".*
 
-6A102'Detetores' resistentes às radiações, exceto os especificados em 6A002, especialmente concebidos ou modificados para a proteção contra efeitos nucleares [por exemplo, impulsos eletromagnéticos (EMP), raios X, efeitos de sopro e térmico combinados] e utilizáveis em "mísseis", concebidos ou dimensionados para suportarem níveis de radiação iguais ou superiores a uma dose total de irradiação de 5 × 10^5^ rad (silício).
+6A102 'Detetores' resistentes às radiações, exceto os especificados em 6A002, especialmente concebidos ou modificados para a proteção contra efeitos nucleares [por exemplo, impulsos eletromagnéticos (EMP), raios X, efeitos de sopro e térmico combinados] e utilizáveis em "mísseis", concebidos ou dimensionados para suportarem níveis de radiação iguais ou superiores a uma dose total de irradiação de 5 × 10^5^ rad (silício).
 
 *Em 6A102, por 'detetor' entende-se um dispositivo mecânico, elétrico, ótico ou químico que identifique e memorize, ou registe, automaticamente estímulos como variações da pressão ou da temperatura ambientes, sinais elétricos ou eletromagnéticos ou radiações provenientes de materiais radioativos. Tal inclui os dispositivos que detetam por operação única ou falta.*
 
-6A107Medidores de gravidade (gravímetros) e respetivos componentes e gradiómetros de gravidade, como se segue:
+6A107 Medidores de gravidade (gravímetros) e respetivos componentes e gradiómetros de gravidade, como se segue:
 
 a. Gravímetros, exceto os especificados em 6A007.b., concebidos ou modificados para utilização aeronáutica ou marítima, com uma precisão estática ou em serviço igual ou inferior a (melhor que) 0,7 miligal (mgal) e um tempo para atingir a estabilidade de dois minutos ou menos;
 
 b. Componentes especialmente concebidos para os gravímetros especificados em 6A007.b. ou 6A107.a. e para os gradiómetros de gravidade especificados em 6A007.c.
 
-6A108Sistemas de radar, sistemas de seguimento e radomes, exceto os especificados em 6A008, como se segue:
+6A108 Sistemas de radar, sistemas de seguimento e radomes, exceto os especificados em 6A008, como se segue:
 
 a. Sistemas de radar e sistemas de radar a *laser* concebidos ou modificados para utilização em veículos lançadores espaciais especificados em 9A004 ou em foguetes-sonda especificados em 9A104;
 
@@ -1592,13 +1588,13 @@ c. Resolução de velocidade melhor que 3 m/s;
 
 c. Radomes concebidos para resistir a um choque térmico superior a 4,184 × 10^6^ J/m^2^ combinado com um pico de sobrepressão superior a 50 kPa e utilizáveis em "mísseis" para proteção contra efeitos nucleares (por exemplo, impulsos eletromagnéticos (EMP), raios X, efeitos de sopro e térmico combinados).
 
-6A202Tubos fotomultiplicadores com ambas as seguintes características:
+6A202 Tubos fotomultiplicadores com ambas as seguintes características:
 
 a. Superfície do fotocátodo superior a 20 cm^2^; e
 
 b. Tempo de subida do impulso anódico inferior a 1 ns.
 
-6A203Câmaras e componentes, exceto os especificados em 6A003, como se segue:
+6A203 Câmaras e componentes, exceto os especificados em 6A003, como se segue:
 
 *N.B.1.* *O "software" especialmente concebido para melhorar ou libertar o desempenho de câmaras ou dispositivos de imagem para satisfazer as características de 6A203.a., 6A203.b. ou 6A203.c. está especificado em 6D203.*
 
@@ -1608,7 +1604,7 @@ b. Tempo de subida do impulso anódico inferior a 1 ns.
 
 1. *Devem ser devolvidos ao fabricante original para proceder a melhorias ou libertar os condicionamentos;*
 
-2. *Necessitam de "software" como especificado em 6D203 para melhorar ou libertar o desempenho a fim de satisfazer as características de 6A203; ou*
+2. *Necessitam de* "software" *como especificado em 6D203 para melhorar ou libertar o desempenho a fim de satisfazer as características de 6A203;* *ou*
 
 3. *Necessitam de "tecnologia" sob a forma de códigos ou chaves como especificado em 6E203 para melhorar ou libertar o desempenho a fim de satisfazer as características de 6A203.*
 
@@ -1652,7 +1648,7 @@ d. Câmaras de TV resistentes a radiações, ou respetivas lentes, especialmente
 
 *O termo Gy (silício) refere-se à energia, em Joules por kg, absorvida por uma amostra de silício não protegida exposta a radiações ionizantes.*
 
-6A205"*Lasers*", amplificadores e osciladores para "*lasers*" não especificados em 0B001.g.5., 0B001.h.6. e 6A005, como se segue:
+6A205 "*Lasers*", amplificadores e osciladores para "*lasers*" não especificados em 0B001.g.5., 0B001.h.6. e 6A005, como se segue:
 
 *N.B.* *Para os lasers de vapor de cobre, ver 6A005.b.*
 
@@ -1716,37 +1712,37 @@ g. "*Lasers*" pulsados de monóxido de carbono (CO), exceto os especificados em 
 
 4. Duração do impulso inferior a 200 ns.
 
-6A225Interferómetros de velocidade para medição de velocidades superiores a 1 km/s durante períodos inferiores a 10 microssegundos.
+6A225 Interferómetros de velocidade para medição de velocidades superiores a 1 km/s durante períodos inferiores a 10 microssegundos.
 
 *Nota:* *6A225 abrange interferómetros de velocidade como os VISAR (Velocity Interferometer System for Any Reflector), DLI (Doppler Laser Interferometers) PDV (Photonic Doppler Velocimeters), também conhecidos como Het-V (Heterodyne Velocimeters).*
 
-6A226Sensores de pressão, como se segue:
+6A226 Sensores de pressão, como se segue:
 
-a. Manómetros de pressão de choque capazes de medir pressões superiores a 10 GPa, incluindo manómetros de manganina, itérbio e fluoreto de polivinilideno (PVDF)/difluoreto de polivinilideno (PVF2);
+a. Manómetros de pressão de choque capazes de medir pressões superiores a 10 GPa, incluindo manómetros de manganina, itérbio e fluoreto de polivinilideno (PVDF) / difluoreto de polivinilideno (PVF2);
 
 b. Transdutores de pressão de quartzo para pressões superiores a 10 GPa.
 
-6B002Máscaras e retículas especialmente concebidas para os sensores óticos especificados em 6A002.a.1.b. ou 6A002.a.1.d.
+6B002 Máscaras e retículas especialmente concebidas para os sensores óticos especificados em 6A002.a.1.b. ou 6A002.a.1.d.
 
-6B004Equipamentos óticos, como se segue:
+6B004 Equipamentos óticos, como se segue:
 
-a. Equipamentos para a medição de refletâncias absolutas com uma "precisão" igual a ou melhor do que 0,1 % do valor da refletância;
+a. Equipamentos para a medição de refletâncias absolutas com uma "precisão" igual ou inferior a (melhor que) 0,1 % do valor da refletância;
 
 b. Equipamentos, exceto os equipamentos de medição da dispersão luminosa em superfícies óticas, com uma abertura de passagem de luz superior a 10 cm e especialmente concebidos para efetuar a medição ótica, sem contacto, da qualidade (perfil) de superfícies óticas não planas com uma "precisão" igual ou inferior a (melhor que) 2 nm em relação ao perfil requerido.
 
 *Nota:* *6B004 não abrange os microscópios.*
 
-6B007Equipamentos para produzir, alinhar ou calibrar gravímetros para utilização terrestre com "precisão" estática inferior a (melhor que) 0,1 mGal.
+6B007 Equipamentos para produzir, alinhar ou calibrar gravímetros para utilização terrestre com "precisão" estática inferior a (melhor que) 0,1 mGal.
 
-6B008Sistemas de medição da secção transversal de radar de impulsos, que emitam impulsos de duração igual ou inferior a 100 ns, bem como componentes especialmente concebidos para esses sistemas.
+6B008 Sistemas de medição da secção transversal de radar de impulsos, que emitam impulsos de duração igual ou inferior a 100 ns, bem como componentes especialmente concebidos para esses sistemas.
 
 *N.B.* *VER TAMBÉM 6B108.*
 
-6B108Sistemas, exceto os especificados em 6B008, especialmente concebidos para a medição da secção transversal de radares, utilizáveis para 'mísseis' e respetivos subsistemas.
+6B108 Sistemas, exceto os especificados em 6B008, especialmente concebidos para a medição da secção transversal de radares, utilizáveis para 'mísseis' e respetivos subsistemas.
 
 *Em 6B108, por 'mísseis' entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
-6C002Materiais sensores óticos, como se segue:
+6C002 Materiais sensores óticos, como se segue:
 
 a. Telúrio (Te) elementar com um grau de pureza igual ou superior a 99,9995 %;
 
@@ -1760,11 +1756,11 @@ b. Monocristais (incluindo placas epitaxiais) de qualquer dos seguintes materiai
 
 *Para efeitos de 6C002.b.1., 'fração molar' é definida como a razão entre o número de moles de ZnTe e o número total de moles de CdTe e ZnTe presentes no cristal.*
 
-6C004Materiais óticos, como se segue:
+6C004 Materiais óticos, como se segue:
 
 a. "Substratos em bruto" de selenieto de zinco (ZnSe) e de sulfureto de zinco (ZnS) obtidos por deposição química em fase vapor, com qualquer das seguintes características:
 
-1. Volume superior a 100 cm^3^;ou
+1. Volume superior a 100 cm^3^; ou
 
 2. Diâmetro superior a 80 mm e espessura igual ou superior a 20 mm;
 
@@ -1784,25 +1780,25 @@ c. Materiais óticos não lineares, exceto os especificados em 6C004.b., com qua
 
 1. Com todas as seguintes características:
 
-a. Suscetibilidade não linear de terceira ordem dinâmica (também conhecida como não estacionária) (χ^(3)^, chi 3) de 10^–6^ m^2^/V^2^ ou mais; e
+a. Suscetibilidade não linear de terceira ordem dinâmica (também conhecida como não estacionária) (χ^(3)^, chi 3) de 10^-6^ m^2^/V^2^ ou mais; e
 
 b. Tempo de resposta inferior a 1 ms; ou
 
-2. Suscetibilidade não linear de segunda ordem (χ^(2)^, chi 2) de 3,3 × 10^–11^ m/V ou mais;
+2. Suscetibilidade não linear de segunda ordem (χ^(2)^, chi 2) de 3,3×10^-11^ m/V ou mais;
 
 d. "Substratos em bruto" de carboneto de silício ou depósitos berílio/berílio (Be/Be) de diâmetro ou comprimento do eixo principal superior a 300 mm;
 
 e. Vidro, incluindo sílica fundida, vidro fosfatado, vidro fluorofosfatado, fluoreto de zircónio (ZrF4) (CAS 7783-64-4) e fluoreto de háfnio (HfF4) (CAS 13709-52-9), com todas as seguintes características:
 
-1. Concentração do ião hidroxilo (OH-) inferior a 5 ppm;
+1. Concentração do ião hidroxilo (OH^-^) inferior a 5 ppm;
 
 2. Teor de impurezas metálicas inferior a 1 ppm; e
 
-3. Grande homogeneidade (em termos de variação do índice de refração), inferior a 5 × 10^–6^;
+3. Grande homogeneidade (em termos de variação do índice de refração), inferior a 5 × 10^-6^;
 
-f. Diamantes artificiais, com taxa de absorção inferior a 10^–5^ cm^–1^ nos comprimentos de onda superiores a 200 nm, mas não superiores a 14 000 nm.
+f. Diamantes artificiais, com taxa de absorção inferior a 10^-5^ cm^-1^ nos comprimentos de onda superiores a 200 nm, mas não superiores a 14 000 nm.
 
-6C005Materiais para "*laser*", como se segue:
+6C005 Materiais para "*laser*", como se segue:
 
 a. Materiais cristalinos artificiais para "*lasers*" em formas brutas, como se segue:
 
@@ -1826,15 +1822,15 @@ a. Diâmetro médio do núcleo igual ou superior a 20 μm; e
 
 b. 'Abertura numérica' do núcleo ('NA') inferior a 0,1;
 
-*1.* *Para efeitos de 6C005.b.1.b., a 'abertura numérica' ('NA') é medida nos comprimentos de onda de emissão da fibra.*
+*Nota:* *6C005.b. abrange fibras montadas com ponteiras.*
 
-*2.* *6C005.b. abrange fibras montadas com ponteiras.*
+*Para efeitos de 6C005.b., a 'abertura numérica' ('NA') é medida nos comprimentos de onda de emissão da fibra.*
 
-6D001"*Software*" especialmente concebido para o "desenvolvimento" ou a "produção" dos equipamentos especificados em 6A004, 6A005, 6A008 ou 6B008.
+6D001 "*Software*" especialmente concebido para o "desenvolvimento" ou a "produção" dos equipamentos especificados em 6A004, 6A005, 6A008 ou 6B008.
 
-6D002"*Software*" especialmente concebido para a "utilização" dos equipamentos especificados em 6A002.b., 6A008 ou 6B008.
+6D002 "*Software*" especialmente concebido para a "utilização" dos equipamentos especificados em 6A002.b., 6A008 ou 6B008.
 
-6D003Outro "*software*", como se segue:
+6D003 Outro "*software*", como se segue:
 
 a. "*Software*", como se segue:
 
@@ -1886,40 +1882,40 @@ b. De que resulte um diagrama de antena com um 'nível médio dos lobos laterais
 
 *Para efeitos de 6D003.h.2.b., o 'nível médio dos lobos laterais' mede-se em todo o conjunto, com exceção da parte angular do feixe principal e dos dois primeiros lobos laterais de cada lado do feixe principal.*
 
-6D102"*Software*" especialmente concebido ou modificado para a "utilização" dos produtos especificados em 6A108.
+6D102 "*Software*" especialmente concebido ou modificado para a "utilização" dos produtos especificados em 6A108.
 
-6D103"*Software*" para o processamento de dados registados após o voo que permitam determinar a posição de um veículo ao longo da sua trajetória de voo, especialmente concebidos ou modificados para 'mísseis'.
+6D103 "*Software*" para o processamento de dados registados após o voo que permitam determinar a posição de um veículo ao longo da sua trajetória de voo, especialmente concebidos ou modificados para 'mísseis'.
 
 *Em 6D103, 'mísseis' são os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
-6D203"*Software*" especialmente concebido para melhorar ou libertar o desempenho de câmaras ou dispositivos de imagem para satisfazer as características de 6A203.a. a 6A203.c.
+6D203 "*Software*" especialmente concebido para melhorar ou libertar o desempenho de câmaras ou dispositivos de imagem para satisfazer as características de 6A203.a. a 6A203.c.
 
-6E001"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" dos equipamentos, materiais ou "*software*" especificados em 6A, 6B, 6C ou 6D.
+6E001 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" dos equipamentos, materiais ou "*software*" especificados em 6A, 6B, 6C ou 6D.
 
-6E002"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "produção" dos equipamentos ou materiais especificados em 6A, 6B ou 6C.
+6E002 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "produção" dos equipamentos ou materiais especificados em 6A, 6B ou 6C.
 
-6E003Outra "tecnologia", como se segue:
+6E003 Outra "tecnologia", como se segue:
 
 a. "Tecnologia", como se segue:
 
-1. "Tecnologia""necessária" para o revestimento e o tratamento de superfícies óticas com vista a se atingirem uniformidades de 'espessura ótica' iguais ou superiores a 99,5 %, aplicável a revestimentos óticos de diâmetro ou comprimento do eixo principal igual ou superior a 500 mm e com perda total (absorção e dispersão) inferior a 5 × 10^–3^;
+1. "Tecnologia" "necessária" para o revestimento e o tratamento de superfícies óticas com vista a se atingirem uniformidades de 'espessura ótica' iguais ou superiores a 99,5 %, aplicável a revestimentos óticos de diâmetro ou comprimento do eixo principal igual ou superior a 500 mm e com perda total (absorção e dispersão) inferior a 5 × 10^-3^;
 
 *N.B.* *Ver também 2E003.f.*
 
 *Para efeitos de 6E003.a.1., 'espessura ótica' é o produto matemático do índice de refração pela espessura física do revestimento.*
 
-2. "Tecnologia" para o fabrico de óticas utilizando técnicas de torneamento com ponta de diamante única para produzir acabamentos de superfície de "precisão" melhor que 10 nm rms em superfícies não planas de área superior a 0,5 m^2^;
+2. "Tecnologia" para o fabrico de óticas utilizando técnicas de torneamento com ponta de diamante única para produzir acabamentos de superfície de "precisão" inferior a (melhor que) 10 nm rms em superfícies não planas de área superior a 0,5 m^2^;
 
-b. "Tecnologia""necessária" para o "desenvolvimento", a "produção" ou a "utilização", em instalações de ensaio, de alvos ou instrumentos de diagnóstico especialmente concebidos para ensaio de "SHPL" ou para ensaio ou avaliação de materiais irradiados por feixes de "SHPL";
+b. "Tecnologia" "necessária" para o "desenvolvimento", a "produção" ou a "utilização", em instalações de ensaio, de alvos ou instrumentos de diagnóstico especialmente concebidos para ensaio de "SHPL" ou para ensaio ou avaliação de materiais irradiados por feixes de "SHPL";
 
-6E101"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "utilização" dos equipamentos ou do "*software*" especificados em 6A002, 6A007.b., 6A007.c., 6A008, 6A102, 6A107, 6A108, 6B108, 6D102 ou 6D103.
+6E101 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "utilização" dos equipamentos ou do "*software*" especificados em 6A002, 6A007.b., 6A007.c., 6A008, 6A102, 6A107, 6A108, 6B108, 6D102 ou 6D103.
 
 *Nota:* *6E101 só abrange a "tecnologia" para produtos especificados em 6A002, 6A007 e 6A008 no caso de os produtos serem concebidos para aplicações a bordo de aeronaves e serem utilizáveis em "mísseis".*
 
-6E201"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "utilização" dos equipamentos especificados em 6A003, 6A005.a.2., 6A005.b.2., 6A005.b.3., 6A005.b.4., 6A005.b.6., 6A005.c.2., 6A005.d.3.c., 6A005.d.4.c., 6A202, 6A203, 6A205, 6A225 ou 6A226.
+6E201 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "utilização" dos equipamentos especificados em 6A003, 6A005.a.2., 6A005.b.2., 6A005.b.3., 6A005.b.4., 6A005.b.6., 6A005.c.2., 6A005.d.3.c., 6A005.d.4.c., 6A202, 6A203, 6A205, 6A225 ou 6A226.
 
 *Nota 1:* *6E201 só abrange a "tecnologia" para as câmaras especificadas em 6A003 se as câmaras também estiverem especificadas por qualquer um dos parâmetros de controlo de 6A203.*
 
 *Nota 2:* *6E201 só abrange a "tecnologia" para lasers em 6A005.b.6. que são dopados com neodímio e especificados por qualquer dos parâmetros de controlo de 6A205.f.*
 
-6E203"Tecnologia" sob a forma de códigos ou chaves, para melhorar ou libertar o desempenho de câmaras ou dispositivos de imagem para satisfazer as características de 6A203.a. a 6A203.c.
+6E203 "Tecnologia" sob a forma de códigos ou chaves, para melhorar ou libertar o desempenho de câmaras ou dispositivos de imagem para satisfazer as características de 6A203.a. a 6A203.c.

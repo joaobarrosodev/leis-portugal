@@ -1,6 +1,6 @@
-#### Categoria 8
+#### CATEGORIA 8 — ENGENHARIA NAVAL
 
-8A001Veículos submersíveis e navios de superfície, como se segue:
+8A001 Veículos submersíveis e navios de superfície, como se segue:
 
 *N.B.* *No que se refere ao estatuto dos equipamentos destinados a veículos submersíveis, ver:*
 
@@ -70,7 +70,7 @@ h. Não utilizado;
 
 i. Não utilizado.
 
-8A002Engenharia naval — Sistemas, equipamentos e componentes, como se segue:
+8A002 Engenharia naval — Sistemas, equipamentos e componentes, como se segue:
 
 *Nota:* *No que se refere aos sistemas de comunicações subaquáticas, ver categoria 5, parte 1 — Telecomunicações.*
 
@@ -84,8 +84,6 @@ a. Sistemas, equipamentos e componentes especialmente concebidos ou modificados 
 
 4. Componentes fabricados a partir de materiais especificados em 8C001;
 
-*Para efeitos de 8A002.a.4., esta entrada não deve ser tornada inoperante pela exportação de 'espumas sintáticas' especificadas em 8C001 quando tenha sido efetuada uma etapa intermédia do processo de fabrico e o componente não se encontre ainda na sua forma final.*
-
 b. Sistemas especialmente concebidos ou modificados para o controlo automático dos movimentos de veículos submersíveis especificados em 8A001 que utilizem dados de navegação, disponham de servocomandos em circuito fechado e possuam qualquer das seguintes características:
 
 1. Permitam movimentar o veículo num raio de 10 m em relação a um ponto predeterminado da coluna de água;
@@ -98,7 +96,7 @@ c. Dispositivos de fibras óticas para penetração de cascos pressurizados;
 
 d. Sistemas de visão subaquáticos com todas as seguintes características:
 
-1. Especialmente concebidos ou modificados para comando à distância com um veículo subaquático; e
+1. Especialmente concebidos ou modificados para comando à distância com um veículo submersível; e
 
 2. Utilizam uma das seguintes técnicas para minimizar os efeitos da retrodifusão:
 
@@ -120,7 +118,7 @@ h. "Robôs" especialmente concebidos para utilização subaquática, comandados 
 
 1. Sistemas de comando do "robô" fazendo uso de informações provenientes de sensores que meçam a força ou o binário aplicados a um objeto exterior, a distância a um objeto exterior ou a perceção tátil de um objeto exterior pelo "robô"; ou
 
-2. Possibilidade de exercerem uma força igual ou superior a 250 N ou um binário igual ou superior a 250 Nm e que utilizem ligas de titânio ou "materiais fibrosos ou filamentosos""compósitos" nos seus elementos estruturais;
+2. Possibilidade de exercerem uma força igual ou superior a 250 N ou um binário igual ou superior a 250 Nm e que utilizem ligas de titânio ou "materiais fibrosos ou filamentosos" "compósitos" nos seus elementos estruturais;
 
 i. Manipuladores articulados comandados à distância especialmente concebidos ou modificados para serem utilizados com veículos submersíveis e com qualquer das seguintes características:
 
@@ -188,7 +186,7 @@ m. Não utilizado;
 
 n. Não utilizado;
 
-o. Hélices, sistemas de transmissão de potência, sistemas de geração de potência e sistemas de redução do ruído, como se segue:
+o. Hélices, sistemas de transmissão de potência, sistemas de geração de potência e sistemas de redução do ruído, e equipamento conexo, como se segue:
 
 1. Não utilizado.
 
@@ -200,11 +198,11 @@ b. Motores de propulsão elétricos com arrefecimento interno por líquidos e po
 
 c. Motores de propulsão elétricos "supercondutores" com arrefecimento interno por líquidos e potências superiores a 0,1 MW;
 
-d. Sistemas de veios de transmissão de potência com componentes de materiais "compósitos" e capazes de transmitir potências superiores a 2 MW;
+d. Sistemas de transmissão de potência com veios "compósitos" concebidos para transmitir potências superiores a 10 MW;
 
 e. Sistemas de hélices ventilados ou de base ventilada para potências nominais superiores a 2,5 MW;
 
-3. Sistemas de redução do ruído concebidos para utilização em navios com um deslocamento igual ou superior a 1 000 toneladas, como se segue:
+3. Sistemas de redução do ruído e equipamento conexo concebidos para utilização em navios com um deslocamento igual ou superior a 1 000 toneladas, como se segue:
 
 a. Sistemas que atenuem os ruídos subaquáticos de frequência inferior a 500 Hz, constituídos por apoios acústicos compostos para o isolamento acústico de motores diesel, grupos geradores com motores diesel, turbinas a gás, grupos geradores com turbinas a gás, motores de propulsão ou engrenagens de redução da propulsão, especialmente concebidos para o isolamento acústico ou das vibrações e com uma massa intermédia superior a 30 % da massa do equipamento a montar;
 
@@ -232,15 +230,15 @@ q. Equipamento de mergulho e natação subaquática, como se segue:
 
 *N.B.* *Para os equipamentos e os dispositivos especialmente concebidos para uso militar, VER A LISTA DE MATERIAL DE GUERRA.*
 
-r. Sistemas acústicos com efeito dissuasivo sobre mergulhadores especificamente concebidos ou modificados para perturbar os mergulhadores e com um nível de pressão sonora igual ou superior a 190 dB (referida a 1 μΡa a 1 m) a frequências iguais ou inferiores a 200 Hz.
+r. Sistemas acústicos com efeito dissuasivo sobre mergulhadores especificamente concebidos ou modificados para perturbar os mergulhadores e com um nível de pressão sonora igual ou superior a 190 dB (referida a 1 μPa a 1 m) a frequências iguais ou inferiores a 200 Hz.
 
 *Nota 1:* *8A002.r. não abrange os sistemas de dissuasão de mergulhadores baseados em engenhos explosivos subaquáticos, pistolas de ar comprimido ou fontes combustíveis.*
 
 *Nota 2:* *8A002.r. inclui os sistemas acústicos com efeito dissuasivo sobre mergulhadores que utilizam fontes do tipo centelhador, também conhecidas por fontes sonoras de plasma.*
 
-8B001Túneis de água concebidos para ter um ruído de fundo inferior a 100 dB (referência: 1 μΡA, 1 Hz) na gama de frequências superiores a 0 Hz e que não excedam 500 Hz e concebidos para medir os campos acústicos gerados por um fluxo hidráulico em torno de modelos de sistemas de propulsão.
+8B001 Túneis de água concebidos para ter um ruído de fundo inferior a 100 dB (referência: 1 μPA, 1 Hz) na gama de frequências superiores a 0 Hz e que não excedam 500 Hz e concebidos para medir os campos acústicos gerados por um fluxo hidráulico em torno de modelos de sistemas de propulsão.
 
-8C001'Espumas sintáticas' concebidas para utilização subaquática e com todas as seguintes características:
+8C001 'Espumas sintáticas' concebidas para utilização subaquática e com todas as seguintes características:
 
 *N.B.* *Ver também 8A002.a.4.*
 
@@ -250,13 +248,13 @@ b. De densidade inferior a 561 kg/m^3^.
 
 *Para efeitos de 8C001, as 'espumas sintáticas' são constituídas por esferas ocas de plástico ou de vidro embebidas numa "matriz" de resina.*
 
-8D001"*Software*" especialmente concebido ou modificado para o "desenvolvimento", a "produção" ou a "utilização" dos equipamentos ou materiais especificados em 8A, 8B ou 8C.
+8D001 "*Software*" especialmente concebido ou modificado para o "desenvolvimento", a "produção" ou a "utilização" dos equipamentos ou materiais especificados em 8A, 8B ou 8C.
 
-8D002"*Software*" específico, especialmente concebido ou modificado para o "desenvolvimento", a "produção", a reparação, a revisão geral ou a retificação (nova maquinagem) de hélices especialmente concebidas para a redução do ruído subaquático.
+8D002 "*Software*" específico, especialmente concebido ou modificado para o "desenvolvimento", a "produção", a reparação, a revisão geral ou a retificação (nova maquinagem) de hélices especialmente concebidas para a redução do ruído subaquático.
 
-8E001"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" ou a "produção" dos equipamentos ou materiais especificados em 8A, 8B ou 8C.
+8E001 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" ou a "produção" dos equipamentos ou materiais especificados em 8A, 8B ou 8C.
 
-8E002Outra "tecnologia", como se segue:
+8E002 Outra "tecnologia", como se segue:
 
 a. "Tecnologia" para o "desenvolvimento", a "produção", a reparação, a revisão geral ou a retificação (nova maquinagem) de hélices especialmente concebidas para a redução do ruído subaquático;
 

@@ -1,6 +1,6 @@
-#### Categoria 0
+#### CATEGORIA 0 — MATERIAIS, INSTALAÇÕES E EQUIPAMENTOS NUCLEARES
 
-0A001"Reatores nucleares" e equipamento e componentes especialmente concebidos ou preparados para os mesmos, como se segue:
+0A001 "Reatores nucleares" e equipamento e componentes especialmente concebidos ou preparados para os mesmos, como se segue:
 
 a. "Reatores nucleares";
 
@@ -18,9 +18,9 @@ f. Tubos metálicos de zircónio ou tubos (ou conjuntos de tubos) de ligas de zi
 
 g. Bombas de arrefecimento ou de circulação especialmente concebidas ou preparadas para fazer circular o fluido de arrefecimento primário dos "reatores nucleares";
 
-h. ‘Componentes internos de um reator nuclear’ especialmente concebidos ou preparados para serem utilizados num "reator nuclear", incluindo colunas de suporte do núcleo, condutas de combustível, tubos da calandra, blindagens térmicas, chicanas, placas superiores do núcleo e placas do difusor;
+h. 'Componentes internos de um reator nuclear' especialmente concebidos ou preparados para serem utilizados num "reator nuclear", incluindo colunas de suporte do núcleo, condutas de combustível, tubos da calandra, blindagens térmicas, chicanas, placas superiores do núcleo e placas do difusor;
 
-*Em 0A001.h., a expressão ‘componentes internos de um reator nuclear’ abrange qualquer estrutura importante no interior de uma cuba de reator que possua uma ou mais funções, tais como suportar o núcleo, manter o alinhamento do combustível, dirigir o fluido de arrefecimento primário, oferecer proteção antirradiações para a cuba do reator e comandar instrumentação no interior do núcleo.*
+*Em 0A001.h., a expressão 'componentes internos de um reator nuclear' abrange qualquer estrutura importante no interior de uma cuba de reator que possua uma ou mais funções, tais como suportar o núcleo, manter o alinhamento do combustível, dirigir o fluido de arrefecimento primário, oferecer proteção antirradiações para a cuba do reator e comandar instrumentação no interior do núcleo.*
 
 i. Permutadores de calor, como se segue:
 
@@ -32,11 +32,11 @@ i. Permutadores de calor, como se segue:
 
 j. Detetores de neutrões especialmente concebidos ou preparados para determinar os níveis dos fluxos de neutrões no interior do núcleo de um "reator nuclear";
 
-k. ‘Blindagens térmicas exteriores’ especialmente concebidas ou preparadas para serem utilizadas num "reator nuclear" para a redução das perdas de calor e também para a proteção do invólucro de contenção.
+k. 'Blindagens térmicas exteriores' especialmente concebidas ou preparadas para serem utilizadas num "reator nuclear" para a redução das perdas de calor e também para a proteção do invólucro de contenção.
 
-*Em 0A001.k., ‘blindagens térmicas exteriores’ são grandes estruturas colocadas sobre a cuba do reator que reduzem as perdas térmicas do reator e reduzem a temperatura dentro do invólucro de contenção.*
+*Em 0A001.k., 'blindagens térmicas exteriores' são grandes estruturas colocadas sobre a cuba do reator que reduzem as perdas térmicas do reator e reduzem a temperatura dentro do invólucro de contenção.*
 
-0B001Instalações de separação de isótopos de "urânio natural", "urânio empobrecido" ou "materiais cindíveis especiais" e ainda equipamento e componentes especialmente concebidos ou preparados para as mesmas, como se segue:
+0B001 Instalações de separação de isótopos de "urânio natural", "urânio empobrecido" ou "materiais cindíveis especiais" e ainda equipamento e componentes especialmente concebidos ou preparados para as mesmas, como se segue:
 
 a. Instalações especialmente concebidas para a separação de isótopos de "urânio natural", "urânio empobrecido" ou "materiais cindíveis especiais", como se segue:
 
@@ -60,11 +60,11 @@ a. Instalações especialmente concebidas para a separação de isótopos de "ur
 
 b. Centrifugadoras de gás, conjuntos e componentes especialmente concebidos ou preparados para o processo de separação por centrifugação gasosa, como se segue:
 
-*Em 0B001.b., a expressão ‘material com uma elevada relação resistência/densidade’ abrange qualquer dos seguintes materiais:*
+*Em 0B001.b., a expressão 'material com uma elevada relação resistência/densidade' abrange qualquer dos seguintes materiais:*
 
 1. *Aço maraging dotado de uma tensão de rotura à tração igual ou superior a 1,95 GPa;*
 
-2. *Ligas de alumínio dotadas de uma tensão de rotura à tração igual ou superior a 0,46 GPa; ou*
+2. *Ligas de alumínio dotadas de uma tensão de rotura à tração igual ou superior a 0,46 GPa;* *ou*
 
 3. *"Materiais fibrosos ou filamentosos" com um "módulo de elasticidade específico" superior a 3,18 × 10^6^ m e uma "resistência específica à tração" superior a 7,62 × 10^4^ m;*
 
@@ -72,13 +72,13 @@ b. Centrifugadoras de gás, conjuntos e componentes especialmente concebidos ou 
 
 2. Conjuntos de rotor completos;
 
-3. Cilindros de tubos de rotor com uma espessura de paredes igual ou inferior a 12 mm, diâmetros compreendidos entre 75 mm e 650 mm, feitos de ‘materiais com uma elevada relação resistência/densidade’;
+3. Cilindros de tubos de rotor com uma espessura de paredes igual ou inferior a 12 mm, diâmetros compreendidos entre 75 mm e 650 mm, feitos de 'materiais com uma elevada relação resistência/densidade';
 
-4. Anéis ou foles com uma espessura de paredes igual ou inferior a 3 mm e diâmetros compreendidos entre 75 mm e 650 mm, concebidos para dar apoio localizado a um tubo de rotor ou para reunir vários desses tubos, feitos de ‘materiais com uma elevada relação resistência/densidade’;
+4. Anéis ou foles com uma espessura de paredes igual ou inferior a 3 mm e diâmetros compreendidos entre 75 mm e 650 mm, concebidos para dar apoio localizado a um tubo de rotor ou para reunir vários desses tubos, feitos de 'materiais com uma elevada relação resistência/densidade';
 
-5. Chicanas com diâmetros compreendidos entre 75 mm e 650 mm, concebidas para serem montadas no interior de um tubo de rotor, feitas de ‘materiais com uma elevada relação resistência/densidade’;
+5. Chicanas com diâmetros compreendidos entre 75 mm e 650 mm, concebidas para serem montadas no interior de um tubo de rotor, feitas de 'materiais com uma elevada relação resistência/densidade';
 
-6. Tampas superior e inferior, com diâmetros compreendidos entre 75 mm e 650 mm, concebidas para se adaptarem às extremidades dos tubos do rotor, feitas de ‘materiais com uma elevada relação resistência/densidade’;
+6. Tampas superior e inferior, com diâmetros compreendidos entre 75 mm e 650 mm, concebidas para se adaptarem às extremidades dos tubos do rotor, feitas de 'materiais com uma elevada relação resistência/densidade';
 
 7. Suportes de suspensão magnética, como se segue:
 
@@ -138,9 +138,9 @@ d. Equipamento e componentes especialmente concebidos ou preparados para o proce
 
 7. Sistemas de processo para a separação do UF6 do gás portador (hidrogénio ou hélio) até um teor igual ou inferior a 1 ppm de UF6, incluindo:
 
-a. Permutadores de calor criogénicos e criosseparadores capazes de atingir temperaturas iguais ou inferiores a 153 K (– 120 °C);
+a. Permutadores de calor criogénicos e criosseparadores capazes de atingir temperaturas iguais ou inferiores a 153 K (-120 °C);
 
-b. Unidades de refrigeração criogénicas capazes de atingir temperaturas iguais ou inferiores a 153 K (– 120 °C);
+b. Unidades de refrigeração criogénicas capazes de atingir temperaturas iguais ou inferiores a 153 K (-120 °C);
 
 c. Unidades com bicos de separação ou tubos de vórtice para a separação do UF6 do gás portador;
 
@@ -168,7 +168,7 @@ f. Equipamento e componentes especialmente concebidos ou preparados para o proce
 
 3. Sistemas de refluxo de permuta iónica (sistemas de oxidação ou redução química ou eletroquímica) para a regeneração dos agentes redutores ou oxidantes químicos utilizados nas cascatas de enriquecimento por permuta iónica;
 
-g. Equipamento e componentes especialmente concebidos ou preparados para processos de separação por *laser* que utilizam a separação de isótopos por *laser* de vapor atómico, como se segue:
+g. Equipamento e componentes especialmente concebidos ou preparados para processos de separação por *laser* que utilizam a separação de isótopos por laser de vapor atómico, como se segue:
 
 1. Sistemas de vaporização de urânio metálico destinados a obter uma potência de saída de 1 kW ou superior no alvo para utilização no enriquecimento por *laser*;
 
@@ -184,9 +184,9 @@ g. Equipamento e componentes especialmente concebidos ou preparados para process
 
 *N.B.* *VER TAMBÉM 6A005 E 6A205.*
 
-h. Equipamento e componentes especialmente concebidos ou preparados para processos de separação por *laser* que utilizam a separação de isótopos por *laser* de moléculas, como se segue:
+h. Equipamento e componentes especialmente concebidos ou preparados para processos de separação por *laser* que utilizam a separação de isótopos por laser de moléculas, como se segue:
 
-1. Bicos de expansão supersónica concebidos para arrefecer misturas de UF6 e gás portador a 150 K (– 123 °C) ou menos e feitos de "materiais resistentes à corrosão pelo UF6";
+1. Bicos de expansão supersónica concebidos para arrefecer misturas de UF6 e gás portador a 150 K (-123 °C) ou menos e feitos de "materiais resistentes à corrosão pelo UF6";
 
 2. Componentes ou dispositivos de coletor de produtos ou resíduos especialmente concebidos ou preparados para a recolha de material de urânio ou material de resíduos de urânio na sequência de iluminação com luz *laser*, feitos de "materiais resistentes à corrosão pelo UF6";
 
@@ -196,9 +196,9 @@ h. Equipamento e componentes especialmente concebidos ou preparados para process
 
 5. Sistemas de processo para a separação do UF6 do gás portador (p.ex., azoto, árgon ou outro gás) incluindo:
 
-a. Permutadores de calor criogénicos e criosseparadores capazes de atingir temperaturas iguais ou inferiores a 153 K (– 120 °C);
+a. Permutadores de calor criogénicos e criosseparadores capazes de atingir temperaturas iguais ou inferiores a 153 K (-120 °C);
 
-b. Unidades de refrigeração criogénicas capazes de atingir temperaturas iguais ou inferiores a 153 K (– 120 °C);
+b. Unidades de refrigeração criogénicas capazes de atingir temperaturas iguais ou inferiores a 153 K (-120 °C);
 
 c. Armadilhas frias de UF6 adequadas para congelação de UF6;
 
@@ -250,7 +250,7 @@ b. Regulação da corrente ou da tensão com uma variação inferior a 0,01 % du
 
 *N.B.* *VER TAMBÉM 3A226.*
 
-0B002Sistemas auxiliares, equipamento e componentes especialmente concebidos ou preparados para fábricas de separação de isótopos especificadas em 0B001, seguidamente enumerados, feitos de ou protegidos com "materiais resistentes à corrosão pelo UF6":
+0B002 Sistemas auxiliares, equipamento e componentes especialmente concebidos ou preparados para fábricas de separação de isótopos especificadas em 0B001, seguidamente enumerados, feitos de ou protegidos com "materiais resistentes à corrosão pelo UF6":
 
 a. Autoclaves de alimentação, fornos ou sistemas utilizados para a passagem do UF6 para o processo de enriquecimento;
 
@@ -280,7 +280,7 @@ g. Espetrómetros de massa/fontes de iões de UF6 capazes de colher amostras em 
 
 4. Com um sistema coletor adequado para análise isotópica.
 
-0B003Instalações para a conversão de urânio e equipamento especialmente concebido ou preparado para o efeito, como se segue:
+0B003 Instalações para a conversão de urânio e equipamento especialmente concebido ou preparado para o efeito, como se segue:
 
 a. Sistemas para a conversão de concentrados de minério de urânio em UO3;
 
@@ -300,7 +300,7 @@ h. Sistemas para a conversão de UF6 em UF4;
 
 i. Sistemas para a conversão de UO2 em UCl4.
 
-0B004Instalações de produção ou concentração de água pesada, deutério ou compostos de deutério, e equipamento e componentes especialmente concebidos ou preparados para as mesmas, a seguir enumerados:
+0B004 Instalações de produção ou concentração de água pesada, deutério ou compostos de deutério, e equipamento e componentes especialmente concebidos ou preparados para as mesmas, a seguir enumerados:
 
 a. Instalações de produção de água pesada, deutério ou compostos de deutério, como se segue:
 
@@ -308,27 +308,43 @@ a. Instalações de produção de água pesada, deutério ou compostos de deuté
 
 2. Instalações de permuta amoníaco-hidrogénio;
 
+3. Instalações de eletrólise combinada com permuta catalítica (ECPC);
+
+4. Instalações de reformação e permuta catalítica industriais combinadas (RPCIC);
+
+5. Instalações de permuta bitérmica hidrogénio-água (PBHA);
+
 b. Equipamento e componentes, como se segue:
 
 1. Colunas de permuta de água-sulfureto de hidrogénio de diâmetro igual ou superior a 1,5 m, capazes de funcionar a pressões iguais ou superiores a 2 MPa;
 
-2. Ventiladores ou compressores centrífugos de um só andar, a baixa pressão (ou seja, 0,2 MPa), para circulação de gás de sulfureto de hidrogénio (ou seja, gás contendo mais de 70 %, em massa, de ácido sulfídrico, H2S) com uma capacidade de débito igual ou superior a 56 m^3^/s ao funcionarem a pressões de sucção iguais ou superiores a 1,8 MPa e dotados de vedantes concebidos para funcionar em meio húmido com H2S;
+2. Ventiladores ou compressores centrífugos de um só andar, a baixa pressão (ou seja, 0,2 MPa), para circulação de gás de sulfureto de hidrogénio (ou seja, gás contendo mais de 70 %, em massa, de ácido sulfídrico, H2S) com uma capacidade de débito igual ou superior a 5 m^3^/s ao funcionarem a pressões de sucção iguais ou superiores a 1,8 MPa e dotados de vedantes concebidos para funcionar em meio húmido com H2S;
 
-3. Colunas de permuta amoníaco-hidrogénio de altura igual ou superior a 35 m e diâmetros entre 1,5 e 2,5 m, capazes de funcionar a pressões superiores a 15 MPa;
+3. Colunas de permuta amoníaco-hidrogénio de altura igual ou superior a 35 m e diâmetros de 1,5 m ou superiores, capazes de funcionar a pressões superiores a 15 MPa;
 
 4. Componentes internos das colunas, incluindo contactores de andares e bombas de andares, incluindo as bombas submergíveis, para a produção de água pesada utilizando o processo de permuta amoníaco-hidrogénio;
 
 5. Fracionadores de amoníaco, com pressões de serviço iguais ou superiores a 3 MPa, para produção de água pesada utilizando o processo de permuta amoníaco-hidrogénio;
 
-6. Analisadores de absorção de infravermelhos, capazes de analisar a relação hidrogénio-deutério em contínuo quando as concentrações de deutério, em massa, forem iguais ou superiores a 90 %;
+6. Não utilizado;
 
 7. Queimadores catalíticos para a conversão de deutério gasoso enriquecido em água pesada utilizando o processo de permuta amoníaco-hidrogénio;
 
-8. Sistemas completos de enriquecimento de água pesada, ou respetivas colunas, para o enriquecimento de água pesada até à concentração em deutério necessária ao funcionamento do reator;
+8. Unidades de acabamento completas ou sistemas de enriquecimento de água pesada completos, ou respetivas colunas, de diâmetro igual ou superior a 0,1 m, para o enriquecimento de água pesada até à concentração em deutério necessária ao funcionamento do reator;
 
 9. Conversores para a síntese do amoníaco ou unidades para a síntese de amoníaco especialmente concebidas ou preparadas para a produção de água pesada utilizando o processo de permuta amoníaco-hidrogénio.
 
-0B005Instalações especialmente concebidas para o fabrico de elementos de combustível para "reatores nucleares" e equipamento especialmente concebido ou preparado para essas instalações.
+10. Colunas ou torres completas especialmente concebidas ou preparadas para a permuta isotópica do hidrogénio com todas as seguintes características:
+
+1. Com enchimento aleatório ou estruturado de catalisadores platinados hidrófugos;
+
+2. Construídas em aço-carbono ou aço inoxidável;
+
+3. Capazes de funcionar a pressões compreendidas entre 0,1 e 4 MPa; e
+
+4. Capazes de funcionar a temperaturas compreendidas entre 293 K (20 °C) e 473 K (200 °C);
+
+0B005 Instalações especialmente concebidas para o fabrico de elementos de combustível para "reatores nucleares" e equipamento especialmente concebido ou preparado para essas instalações.
 
 *O equipamento especialmente concebido ou preparado para o fabrico de elementos de combustível para "reatores nucleares" inclui equipamento que:*
 
@@ -338,11 +354,11 @@ b. Equipamento e componentes, como se segue:
 
 3. *Verifica a integridade da blindagem ou do confinamento;*
 
-4. *Verifica o tratamento final do combustível confinado; ou*
+4. *Verifica o tratamento final do combustível confinado;* *ou*
 
 5. *É utilizado para reunir elementos de reatores.*
 
-0B006Instalações de reprocessamento de elementos de combustível irradiados de "reatores nucleares" e equipamento e componentes especialmente concebidos ou preparados para essas instalações.
+0B006 Instalações de reprocessamento de elementos de combustível irradiados de "reatores nucleares" e equipamento e componentes especialmente concebidos ou preparados para essas instalações.
 
 *Nota:* *0B006 abrange:*
 
@@ -360,19 +376,19 @@ e. *Cubas de retenção ou de armazenagem especialmente concebidas de forma a se
 
 1. *Paredes ou estruturas internas com um equivalente de boro de pelo menos 2 %, (calculado para todos os elementos constituintes de acordo com a definição contida na nota a 0C004);*
 
-2. *Diâmetro máximo de 175 mm para as cubas cilíndricas; ou*
+2. *Diâmetro máximo de 175 mm para as cubas cilíndricas;* *ou*
 
 3. *Largura máxima de 75 mm no caso das cubas de pouca altura ou anulares.*
 
 f. *Sistemas de medição de neutrões especialmente concebidos ou preparados para a integração e a utilização com sistemas de controlo de processos automatizados numa instalação de reprocessamento de "urânio natural", "urânio empobrecido" ou "materiais cindíveis especiais" irradiados.*
 
-0B007Instalações para a conversão de plutónio e equipamento especialmente concebido ou preparado para essas instalações, como se segue:
+0B007 Instalações para a conversão de plutónio e equipamento especialmente concebido ou preparado para essas instalações, como se segue:
 
 a. Sistemas para a conversão de nitrato de plutónio em óxido de plutónio;
 
 b. Sistemas para a produção de plutónio metálico.
 
-0C001"Urânio natural" ou "urânio empobrecido" ou tório sob a forma de metal, liga, composto químico ou concentrado e qualquer outro material que contenha um ou mais dos elementos anteriores;
+0C001 "Urânio natural" ou "urânio empobrecido" ou tório sob a forma de metal, liga, composto químico ou concentrado e qualquer outro material que contenha um ou mais dos elementos anteriores;
 
 *Nota:* *0C001 não abrange o seguinte:*
 
@@ -392,22 +408,22 @@ c. *Ligas com menos de 5 % de tório;*
 
 d. *Produtos cerâmicos que contenham tório, fabricados para usos não nucleares.*
 
-0C002"Materiais cindíveis especiais"
+0C002 "Materiais cindíveis especiais"
 
 *Nota:* *0C002 não abrange quantidades iguais ou inferiores a quatro "gramas efetivos", quando contidas num componente sensor de um instrumento.*
 
-0C003Deutério, água pesada (óxido de deutério) e outros compostos de deutério, e misturas e soluções que contenham deutério, em que a relação isotópica entre o deutério e o hidrogénio exceda 1:5 000.
+0C003 Deutério, água pesada (óxido de deutério) e outros compostos de deutério, e misturas e soluções que contenham deutério, em que a relação isotópica entre o deutério e o hidrogénio exceda 1:5 000.
 
-0C004Grafite com um grau de pureza superior a 5 partes por milhão de ‘equivalente de boro’ e com uma densidade superior a 1,50 g/cm^3^ para utilização num "reator nuclear", em quantidades superiores a 1 kg.
+0C004 Grafite com um grau de pureza superior a 5 partes por milhão de 'equivalente de boro' e com uma densidade superior a 1,50 g/cm^3^ para utilização num "reator nuclear", em quantidades superiores a 1 kg.
 
 *N.B.* *VER TAMBÉM 1C107.*
 
 *Nota 1:* *Para efeitos do controlo das exportações, as autoridades competentes do Estado-Membro da UE onde o exportador está estabelecido determinarão se as exportações de grafite que satisfazem as especificações acima referidas são ou não para utilização em "reator nuclear". 0C004 não abrange grafite com um grau de pureza superior a 5 ppm (partes por milhão) de equivalente de boro e com uma densidade superior a 1,50 g/cm^3^ não destinada a utilização num "reator nuclear".*
 
-*Nota 2:* *Em 0C004, ‘equivalente de boro’ (BE) é definido como a soma de BEz para as impurezas (excluindo BEcarbono, uma vez que o carbono não é considerado uma impureza) incluindo o boro, em que:*
+*Nota 2:* *Em 0C004, 'equivalente de boro' (BE) é definido como a soma de BEz para as impurezas (excluindo BEcarbono, uma vez que o carbono não é considerado uma impureza) incluindo o boro, em que:*
 
-0C005Outros compostos ou pós especialmente preparados, resistentes à corrosão pelo UF6 (por exemplo, níquel ou ligas que contenham 60 %, em massa, ou mais, de níquel, óxido de alumínio ou polímeros de hidrocarbonetos totalmente fluorados), para fabrico de barreiras de difusão gasosa, com uma pureza igual ou superior a 99,9 %, em massa, e uma granulometria média inferior a 10 μm medida de acordo com a norma B330 da ASTM e com um elevado grau de uniformidade no tamanho das partículas.
+0C005 Outros compostos ou pós especialmente preparados, resistentes à corrosão pelo UF6 (por exemplo, níquel ou ligas que contenham 60 %, em massa, ou mais, de níquel, óxido de alumínio ou polímeros de hidrocarbonetos totalmente fluorados), para fabrico de barreiras de difusão gasosa, com uma pureza igual ou superior a 99,9 %, em massa, e uma granulometria média inferior a 10 μm medida de acordo com a norma B330 da ASTM e com um elevado grau de uniformidade no tamanho das partículas.
 
-0D001"*Software*" especialmente concebido ou modificado para o "desenvolvimento", a "produção" ou a "utilização" dos produtos especificados na presente categoria.
+0D001 "*Software*" especialmente concebido ou modificado para o "desenvolvimento", a "produção" ou a "utilização" dos produtos especificados na presente categoria.
 
-0E001"Tecnologia" nos termos da Nota sobre Tecnologia Nuclear para o "desenvolvimento", a "produção" ou a "utilização" dos produtos especificados na presente categoria.
+0E001 "Tecnologia" nos termos da Nota sobre Tecnologia Nuclear para o "desenvolvimento", a "produção" ou a "utilização" dos produtos especificados na presente categoria.

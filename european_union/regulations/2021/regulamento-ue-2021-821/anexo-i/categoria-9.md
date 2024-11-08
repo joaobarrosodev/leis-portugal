@@ -1,8 +1,8 @@
-#### Categoria 9
+#### CATEGORIA 9 — AEROSPAÇO E PROPULSÃO
 
 *N.B.* *Para os sistemas de propulsão concebidos ou classificados contra radiações de neutrões ou contra radiações ionizantes transitórias, VER A LISTA DE MATERIAL DE GUERRA.*
 
-9A001Motores aeronáuticos de turbina a gás com qualquer das seguintes características:
+9A001 Motores aeronáuticos de turbina a gás com qualquer das seguintes características:
 
 *N.B.* *VER TAMBÉM 9A101.*
 
@@ -10,11 +10,11 @@ a. Que incorporem qualquer das "tecnologias" especificadas em 9E003.a., 9E003.h.
 
 *Nota 1:* *9A001 não abrange os motores aeronáuticos de turbina a gás que satisfaçam todos os seguintes requisitos:*
 
-a. *Certificados pelas autoridades da aviação civil de um ou mais Estados-Membros da UE ou de Estados participantes no acordo de Wassenaar; e*
+a. *Certificados pelas autoridades da aviação civil de um ou mais Estados-Membros da UE ou de Estados participantes no acordo de Wassenaar;* *e*
 
 b. *Destinados a propulsar "aeronaves" com tripulação não militar para as quais um dos documentos seguintes tenha sido emitido pelas autoridades da aviação civil de um ou mais Estados-Membros da UE ou de um dos Estados participantes no Acordo de Wassenaar para a "aeronave" com este tipo específico de motor:*
 
-1. *Um certificado de tipo civil; ou*
+1. *Um certificado de tipo civil;* *ou*
 
 2. *Um documento equivalente reconhecido pela Organização da Aviação Civil Internacional (OACI).*
 
@@ -22,7 +22,7 @@ b. *Destinados a propulsar "aeronaves" com tripulação não militar para as qua
 
 b. Não utilizado.
 
-9A002'Motores marítimos de turbina a gás' concebidos para utilizar combustível líquido com todas as seguintes características e os conjuntos e componentes especialmente concebidos para os mesmos:
+9A002 'Motores marítimos de turbina a gás' concebidos para utilizar combustível líquido com todas as seguintes características e os conjuntos e componentes especialmente concebidos para os mesmos:
 
 a. Potência máxima contínua a funcionar em "modo estacionário" em condições de referência normalizadas especificadas na norma ISO 3977-2:1997 (ou equivalente nacional) de 24 245 kW ou mais; e
 
@@ -32,13 +32,13 @@ b. 'Consumo específico de combustível corrigido' não superior a 0,219 kg/kWh 
 
 *Para efeitos de 9A002, 'consumo específico de combustível corrigido' é o consumo específico de combustível do motor corrigido para um combustível líquido destilado marítimo com um poder calorífico inferior de 42 MJ/kg (ISO 3977-2:1997).*
 
-9A003Conjuntos e componentes especialmente concebidos, incorporando uma das "tecnologias" especificadas em 9E003.a., 9E003.h., 9E003.i. ou 9E003.k., para qualquer dos seguintes motores aeronáuticos de turbina a gás:
+9A003 Conjuntos e componentes especialmente concebidos, incorporando uma das "tecnologias" especificadas em 9E003.a., 9E003.h., 9E003.i. ou 9E003.k., para qualquer dos seguintes motores aeronáuticos de turbina a gás:
 
 a. Especificados em 9A001; ou
 
 b. Cuja conceção ou produção não sejam de Estados-Membros da UE ou de Estados participantes no Acordo de Wassenaar; ou tenham origem desconhecida do fabricante.
 
-9A004Veículos lançadores espaciais, "espaçonaves", "plataformas de espaçonave", "cargas úteis de espaçonaves", sistemas ou equipamentos de bordo de "espaçonaves", equipamentos terrestres, plataformas de lançamento aéreo e "naves suborbitais", como se segue;
+9A004 Veículos lançadores espaciais, "espaçonaves", "plataformas de espaçonave", "cargas úteis de espaçonaves", sistemas ou equipamentos de bordo de "espaçonaves", equipamentos terrestres, plataformas de lançamento aéreo e "naves suborbitais", como se segue;
 
 *N.B.* *VER TAMBÉM 9A104.*
 
@@ -82,7 +82,7 @@ b. Processamento dos dados de comando para a formatação dos dados de comando e
 
 2. *Formação operacional;*
 
-3. *Ensaios operacionais; ou*
+3. *Ensaios operacionais;* *ou*
 
 4. *Análise operacional.*
 
@@ -90,17 +90,17 @@ g. "Aeronaves" especialmente concebidas ou modificadas para serem plataformas de
 
 h. "Nave suborbital".
 
-9A005Sistemas de propulsão constituídos por foguetes de propelente líquido que contenham um dos sistemas ou componentes especificados em 9A006.
+9A005 Sistemas de propulsão constituídos por foguetes de propelente líquido que contenham um dos sistemas ou componentes especificados em 9A006.
 
 *N.B.* *VER TAMBÉM 9A105 e 9A119.*
 
-9A006Sistemas e componentes, especialmente concebidos para sistemas de propulsão constituídos por foguetes de propelente líquido, como se segue:
+9A006 Sistemas e componentes, especialmente concebidos para sistemas de propulsão constituídos por foguetes de propelente líquido, como se segue:
 
 *N.B.* *VER TAMBÉM 9A106, 9A108 E 9A120.*
 
-a. Refrigeradores criogénicos, vasos de Dewar embarcados, condutas de calor criogénicas ou sistemas criogénicos especialmente concebidos para serem utilizados em veículos espaciais e capazes de limitar as perdas de fluido criogénico a menos de 30 % por ano;
+a. Refrigeradores criogénicos, vasos de Dewar embarcados, condutas de calor criogénicas ou sistemas criogénicos concebidos para limitar as perdas de fluido criogénico a menos de 30 % por ano;
 
-b. Reservatórios criogénicos ou sistemas de refrigeração de ciclo fechado capazes de assegurar temperaturas iguais ou inferiores a 100 K (– 173 °C) para "aeronaves" que possam voar prolongadamente a velocidades superiores a Mach 3, veículos lançadores ou "espaçonaves";
+b. Reservatórios criogénicos ou sistemas de refrigeração de ciclo fechado concebidos para manter ou produzir temperaturas iguais ou inferiores a 100 K (173,15 °C);
 
 c. Sistemas de armazenamento ou transferência de hidrogénio pastoso;
 
@@ -110,11 +110,11 @@ e. Câmaras de impulso de alta pressão (superior a 10,6 MPa) e suas tubeiras;
 
 f. Sistemas de armazenamento do propelente, funcionando segundo o princípio da retenção capilar ou expulsão efetiva (i.e., com membranas flexíveis);
 
-g. Injetores de propelente líquido, com orifícios de diâmetro igual ou inferior a 0,381 mm (uma área de 1,14 × 10^–3^ cm^2^ ou inferior para os orifícios não circulares) e especialmente concebidos para propulsores de foguetes de propelente líquido;
+g. Injetores de propelente líquido, com orifícios de diâmetro igual ou inferior a 0,381 mm (uma área de 1,14 × 10^-3^ cm^2^ ou inferior para os orifícios não circulares) e especialmente concebidos para propulsores de foguetes de propelente líquido;
 
 h. Câmaras de impulso carbono-carbono monobloco ou cones de saída carbono-carbono monobloco com densidades superiores a 1,4 g/cm^3^ e uma resistência à tração superior a 48 MPa.
 
-9A007Sistemas de propulsão constituídos por foguetes de propelente sólido, com qualquer das seguintes características:
+9A007 Sistemas de propulsão constituídos por foguetes de propelente sólido, com qualquer das seguintes características:
 
 *N.B.* *VER TAMBÉM 9A107 e 9A119.*
 
@@ -130,7 +130,7 @@ e. Sistemas de isolamento e sistemas de ligação do propelente que utilizem mot
 
 *Para efeitos de 9A007.e., uma 'forte ligação mecânica' é uma força de ligação igual ou superior à força do propelente.*
 
-9A008Componentes especialmente concebidos para os sistemas de propulsão constituídos por foguetes de propelente sólido, como se segue:
+9A008 Componentes especialmente concebidos para os sistemas de propulsão constituídos por foguetes de propelente sólido, como se segue:
 
 *N.B.* *VER TAMBÉM 9A108.*
 
@@ -146,13 +146,13 @@ c. Tubeiras com níveis de impulso que excedam 45 kN ou velocidades de erosão d
 
 d. Tubeiras móveis ou sistemas de controlo do vetor de impulso por injeção secundária de fluido, capazes de:
 
-1. Movimentos omniaxiais superiores a ± 5°;
+1. Movimentos omniaxiais superiores a ±5 °;
 
-2. Velocidades angulares do vetor de 20°/s ou mais; ou
+2. Velocidades angulares do vetor de 20 °/s ou mais; ou
 
-3. Acelerações angulares do vetor de 40°/s^2^ ou mais.
+3. Acelerações angulares do vetor de 40 °/s^2^ ou mais.
 
-9A009Sistemas de propulsão constituídos por foguetes híbridos que possuam qualquer das seguintes características:
+9A009 Sistemas de propulsão constituídos por foguetes híbridos que possuam qualquer das seguintes características:
 
 *N.B.* *VER TAMBÉM 9A109 e 9A119.*
 
@@ -160,7 +160,7 @@ a. Capacidade total de impulso superior a 1,1 MNs; ou
 
 b. Níveis de impulso superiores a 220 kN em condições de descarga no vácuo.
 
-9A010Componentes, sistemas e estruturas especialmente concebidos para veículos lançadores, seus sistemas de propulsão ou "espaçonaves", como se segue:
+9A010 Componentes, sistemas e estruturas especialmente concebidos para veículos lançadores, seus sistemas de propulsão ou "espaçonaves", como se segue:
 
 *N.B.* *VER TAMBÉM 1A002 e 9A110.*
 
@@ -200,7 +200,7 @@ d. Propulsores de foguete de propelente líquido por impulsos com relações imp
 
 *Para efeitos de 9A010.d., 'tempo de resposta' é o tempo necessário após o arranque para atingir 90 % do impulso total previsto.*
 
-9A011Estatorreatores, estatorreatores de combustão supersónica ou 'motores de ciclo combinado' e componentes especialmente concebidos para os mesmos.
+9A011 Estatorreatores, estatorreatores de combustão supersónica ou 'motores de ciclo combinado' e componentes especialmente concebidos para os mesmos.
 
 *N.B.* *VER TAMBÉM 9A111 e 9A118.*
 
@@ -212,7 +212,7 @@ d. Propulsores de foguete de propelente líquido por impulsos com relações imp
 
 — *Propulsor ou motor de foguete (propelente líquido/gel/sólido e híbrido).*
 
-9A012"Veículos aéreos não tripulados" ("UAV"), "dirigíveis" não tripulados, equipamento e componentes conexos, como se segue:
+9A012 "Veículos aéreos não tripulados" ("UAV"), "dirigíveis" não tripulados, equipamento e componentes conexos, como se segue:
 
 *N.B.1.* *VER TAMBÉM 9A112.*
 
@@ -244,13 +244,13 @@ b. Equipamento e componentes conexos, como se segue:
 
 4. Motores de combustão interna rotativos ou alternativos aeróbios, especialmente concebidos ou modificados para propulsar "UAV" ou "dirigíveis" não tripulados, a altitudes superiores a 15 240 metros (50 000 pés).
 
-9A101Motores turbojato e turboventilador, exceto os especificados em 9A001, como se segue;
+9A101 Motores turbojato e turboventilador, exceto os especificados em 9A001, como se segue;
 
 a. Motores com todas as seguintes características:
 
 1. 'Valor máximo de impulso' superior a 400 N, excluindo motores certificados para aplicações civis com um 'valor máximo de impulsão' superior a 8 890 N;
 
-2. Consumo específico de combustível de 0,15 kg N-^1^ h-^1^ ou inferior;
+2. Consumo específico de combustível de 0,15 kg N^-1^ h^-1^ ou inferior;
 
 3. 'Peso em seco' inferior a 750 kg; e
 
@@ -266,23 +266,23 @@ a. Motores com todas as seguintes características:
 
 b. Motores concebidos ou modificados para utilização em "mísseis" ou veículos aéreos não tripulados especificados em 9A012 ou 9A112.a.
 
-9A102'Sistemas de motor turbo-hélice' especialmente concebidos para veículos aéreos não tripulados especificados em 9A012 ou 9A112.a. e componentes especialmente concebidos para os mesmos, com uma 'potência máxima' superior a 10 kW.
+9A102 'Sistemas de motor turbo-hélice' especialmente concebidos para veículos aéreos não tripulados especificados em 9A012 ou 9A112.a. e componentes especialmente concebidos para os mesmos, com uma 'potência máxima' superior a 10 kW.
 
 *Nota:* *9A102 não abrange os motores certificados para aplicações civis.*
 
 *1.* *Para efeitos de 9A102, um 'sistema de motor turbo-hélice' incorpora todos os seguintes elementos:*
 
-a. *Um motor turboeixo; e*
+a. *Um motor turboeixo;* *e*
 
 b. *Um sistema de transmissão de potência para transmitir potência à hélice.*
 
 *2.* *Para efeitos de 9A102, a 'potência máxima' é atingida com o componente não instalado em condições estáticas ao nível do mar e com a atmosfera standard da OACI.*
 
-9A104Foguetes-sonda, capazes de um alcance igual ou superior a 300 km.
+9A104 Foguetes-sonda, capazes de um alcance igual ou superior a 300 km.
 
 *N.B.* *VER TAMBÉM 9A004.*
 
-9A105Propulsores de foguete de propelente líquido ou propulsores de foguete de propelente gel, como se segue:
+9A105 Propulsores de foguete de propelente líquido ou propulsores de foguete de propelente gel, como se segue:
 
 *N.B.* *VER TAMBÉM 9A119.*
 
@@ -290,7 +290,7 @@ a. Propulsores de foguete de propelente líquido ou propulsores de foguete de pr
 
 b. Propulsores de foguete de propelente líquido ou propulsores de foguete de propelente gel utilizáveis em sistemas completos de foguetes ou veículos aéreos não tripulados, capazes de um alcance de 300 km, exceto os especificados em 9A005 ou 9A105.a., integrados, ou concebidos ou modificados para serem integrados, num sistema de propulsão de propelente líquido ou gel com uma capacidade total de impulso igual ou superior a 0,841 MNs.
 
-9A106Sistemas ou componentes, exceto os especificados em 9A006, como se segue, especialmente concebidos para sistemas de propulsão constituídos por foguetes de propulsão líquida ou por foguetes de propelente gel:
+9A106 Sistemas ou componentes, exceto os especificados em 9A006, como se segue, especialmente concebidos para sistemas de propulsão constituídos por foguetes de propulsão líquida ou por foguetes de propelente gel:
 
 a. Não utilizado;
 
@@ -306,7 +306,7 @@ c. Subsistemas de controlo do vetor de impulso, utilizáveis em "mísseis";
 
 3. *Motor ou tubeira orientáveis;*
 
-4. *Deflexão do fluxo de gases de escape (palhetas ou sondas); ou*
+4. *Deflexão do fluxo de gases de escape (palhetas ou sondas);* *ou*
 
 5. *Compensadores de impulso.*
 
@@ -322,13 +322,17 @@ c. *Turbinas a gás, para turbobombas de propelentes líquidos, com velocidades 
 
 e. Câmaras de combustão e tubeiras para propulsores de foguete de propelente líquido ou propulsores de foguete de propelente gel especificados em 9A005 ou 9A105.
 
-9A107Propulsores de foguete de propelente sólido, utilizáveis em sistemas completos de foguetes ou em veículos aéreos não tripulados, capazes de um alcance de 300 km, exceto os especificados em 9A007, com uma capacidade total de impulso igual ou superior a 0,841 MNs.
+9A107 Propulsores de foguete de propelente sólido, utilizáveis em sistemas completos de foguetes ou em veículos aéreos não tripulados, capazes de um alcance de 300 km, exceto os especificados em 9A007, com uma capacidade total de impulso igual ou superior a 0,841 MNs.
 
 *N.B.* *VER TAMBÉM 9A119.*
 
-9A108Componentes, exceto os especificados em 9A008, como se segue, especialmente concebidos para sistemas de propulsão constituídos por foguetes de propelente sólido e híbridos:
+9A108 Componentes, exceto os especificados em 9A008, como se segue, especialmente concebidos para sistemas de propulsão constituídos por foguetes de propelente sólido e híbridos:
 
-a. Corpos de propulsor de foguete, e componentes "isolantes" para os mesmos, utilizáveis nos subsistemas especificados em 9A007, 9A009, 9A107 ou 9A109.a.;
+a. Corpos de propulsor de foguete, e componentes isolantes para os mesmos, utilizáveis nos subsistemas especificados em 9A007, 9A009, 9A107 ou 9A109.a.;
+
+*N.B.* *Para o material de isolamento a granel ou em folhas, VER TAMBÉM 9C108.*
+
+*Em 9A108, o isolamento a aplicar aos componentes de um propulsor de foguete, isto é, cárter, tubeiras, entradas, fechos do cárter, inclui componentes de folhas de borracha endurecida ou semiendurecida contendo material isolante ou refratário. Pode também ser incorporado como manga ou elemento de alívio da tensão.*
 
 b. Tubeiras de foguete, utilizáveis nos subsistemas especificados em 9A007, 9A009, 9A107 ou 9A109.a.;
 
@@ -342,11 +346,11 @@ c. Subsistemas de controlo do vetor de impulso, utilizáveis em "mísseis".
 
 3. *Motor ou tubeira orientáveis;*
 
-4. *Deflexão do fluxo de gases de escape (palhetas ou sondas); ou*
+4. *Deflexão do fluxo de gases de escape (palhetas ou sondas);* *ou*
 
 5. *Compensadores de impulso.*
 
-9A109Propulsores de foguete híbridos e componentes especialmente concebidos para os mesmos, como se segue:
+9A109 Propulsores de foguete híbridos e componentes especialmente concebidos para os mesmos, como se segue:
 
 a. Propulsores de foguete híbridos utilizáveis em sistemas completos de foguetes ou em veículos aéreos não tripulados, capazes de um alcance de 300 km, exceto os especificados em 9A009, com uma capacidade total de impulso igual ou superior a 0,841 MNs, e componentes especialmente concebidos para os mesmos;
 
@@ -354,19 +358,19 @@ b. Componentes especialmente concebidos para propulsores de foguete híbridos es
 
 *N.B.* *VER TAMBÉM 9A009 e 9A119.*
 
-9A110Estruturas e laminados compósitos e respetivos produtos, exceto os especificados em 9A010, especialmente concebidos para utilização em 'mísseis' ou nos subsistemas especificados em 9A005, 9A007, 9A105, 9A106.c., 9A107, 9A108.c., 9A116 ou 9A119.
+9A110 Estruturas e laminados compósitos e respetivos produtos, exceto os especificados em 9A010, especialmente concebidos para utilização em 'mísseis' ou nos subsistemas especificados em 9A005, 9A007, 9A105, 9A106.c., 9A107, 9A108.c., 9A116 ou 9A119.
 
 *N.B.* *VER TAMBÉM 1A002.*
 
 *Em 9A110, por 'mísseis' entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
-9A111Pulsorreatores ou motores de detonação, utilizáveis em "mísseis" ou veículos aéreos não tripulados especificados em 9A012 ou 9A112.a., e componentes especialmente concebidos para os mesmos.
+9A111 Pulsorreatores ou motores de detonação, utilizáveis em "mísseis" ou veículos aéreos não tripulados especificados em 9A012 ou 9A112.a., e componentes especialmente concebidos para os mesmos.
 
 *N.B.* *VER TAMBÉM 9A011 e 9A118.*
 
 *Em 9A111, os motores de detonação utilizam a detonação para produzir um aumento da pressão efetiva na câmara de combustão. São exemplos de motores de detonação os motores de detonação pulsada, os motores de detonação rotativa ou os motores de ondas de detonação contínuas.*
 
-9A112"Veículos aéreos não tripulados" ("UAV"), exceto os especificados em 9A012, como se segue:
+9A112 "Veículos aéreos não tripulados" ("UAV"), exceto os especificados em 9A012, como se segue:
 
 a. "Veículos aéreos não tripulados" ("UAV"), capazes de um alcance de 300 km;
 
@@ -388,7 +392,7 @@ b. Concebidos ou modificados de forma a incluir um sistema/mecanismo de pulveriz
 
 *2.* *Um sistema/mecanismo de pulverização de aerossóis contém todos os dispositivos (mecânicos, elétricos, hidráulicos, etc.) necessários para o armazenamento e a dispersão do aerossol na atmosfera. Inclui-se aqui a possibilidade de injetar aerossol no vapor de combustão de escape e no sopro da hélice (slipstream).*
 
-9A115Equipamentos de apoio ao lançamento, como se segue:
+9A115 Equipamentos de apoio ao lançamento, como se segue:
 
 a. Aparelhos e dispositivos para movimentação, controlo, ativação ou lançamento, concebidos ou modificados para os veículos lançadores espaciais especificados em 9A004, foguetes-sonda especificados em 9A104 ou 'mísseis';
 
@@ -398,7 +402,7 @@ a. Aparelhos e dispositivos para movimentação, controlo, ativação ou lançam
 
 b. Veículos para transporte, movimentação, controlo, ativação ou lançamento concebidos ou modificados para veículos lançadores espaciais especificados em 9A004, foguetes-sonda especificados em 9A104 ou "mísseis".
 
-9A116Veículos de reentrada, utilizáveis em "mísseis", e equipamentos concebidos ou modificados para os mesmos, como se segue:
+9A116 Veículos de reentrada, utilizáveis em "mísseis", e equipamentos concebidos ou modificados para os mesmos, como se segue:
 
 a. Veículos de reentrada;
 
@@ -408,23 +412,23 @@ c. Dissipadores de calor e seus componentes, fabricados com materiais ligeiros, 
 
 d. Equipamentos eletrónicos especialmente concebidos para os veículos de reentrada.
 
-9A117Mecanismos de separação de andares, mecanismos de separação e dispositivos interandares, utilizáveis em "mísseis".
+9A117 Mecanismos de separação de andares, mecanismos de separação e dispositivos interandares, utilizáveis em "mísseis".
 
-*N.B.:* *VER TAMBÉM 9A121.*
+*N.B.* *: VER TAMBÉM 9A121.*
 
-9A118Dispositivos de regulação da combustão utilizáveis nos motores especificados em 9A011 ou 9A111 que podem ser utilizados nos "mísseis" ou nos veículos aéreos não tripulados especificados em 9A012 ou 9A112.a.
+9A118 Dispositivos de regulação da combustão utilizáveis nos motores especificados em 9A011 ou 9A111 que podem ser utilizados nos "mísseis" ou nos veículos aéreos não tripulados especificados em 9A012 ou 9A112.a.
 
-9A119Andares de foguete, utilizáveis em sistemas completos de foguetes ou em veículos aéreos não tripulados, capazes de um alcance de 300 km, diferentes dos especificados em 9A005, 9A007, 9A009, 9A105, 9A107 e 9A109.
+9A119 Andares de foguete, utilizáveis em sistemas completos de foguetes ou em veículos aéreos não tripulados, capazes de um alcance de 300 km, diferentes dos especificados em 9A005, 9A007, 9A009, 9A105, 9A107 e 9A109.
 
-9A120Tanques de propelente líquido ou gel, exceto os especificados em 9A006, especialmente concebidos para propelentes especificados em 1C111 ou 'outros propelentes líquidos ou gel' utilizados em sistemas de foguetes capazes de transportar pelo menos uma carga útil de 500 kg a uma distância de, pelo menos, 300 km.
+9A120 Tanques de propelente líquido ou gel, exceto os especificados em 9A006, especialmente concebidos para propelentes especificados em 1C111 ou 'outros propelentes líquidos ou gel' utilizados em sistemas de foguetes capazes de transportar pelo menos uma carga útil de 500 kg a uma distância de, pelo menos, 300 km.
 
 *Nota:* *Em 9A120, a expressão 'outros propelentes líquidos ou gel' inclui, mas não se limita a, propelentes especificados na LISTA DE MATERIAL DE GUERRA.*
 
-9A121Conectores elétricos umbilicais e interandares especialmente concebidos para "mísseis", veículos lançadores espaciais especificados em 9A004 ou foguetes-sonda especificados em 9A104.
+9A121 Conectores elétricos umbilicais e interandares especialmente concebidos para "mísseis", veículos lançadores espaciais especificados em 9A004 ou foguetes-sonda especificados em 9A104.
 
-*Os conectores interandares referidos em 9A121 incluem também os conectores elétricos instalados entre o "míssil", o veículo lançador espacial ou o foguete-sonda e a respetiva carga útil.*
+*Em 9A121, os conectores interandares incluem também os conectores elétricos instalados entre o "míssil", o veículo lançador espacial ou o foguete-sonda e a respetiva carga útil.*
 
-9A350Sistemas de pulverização ou de vaporização, especialmente concebidos ou modificados para instalação em aeronaves, "veículos mais leves do que o ar" ou veículos aéreos não tripulados, e componentes especialmente concebidos para os mesmos, como se segue:
+9A350 Sistemas de pulverização ou de vaporização, especialmente concebidos ou modificados para instalação em aeronaves, "veículos mais leves do que o ar" ou veículos aéreos não tripulados, e componentes especialmente concebidos para os mesmos, como se segue:
 
 a. Sistemas completos de pulverização ou de vaporização capazes de emitir, a partir de uma suspensão líquida, uma gotícula inicial de 'DMV' inferior a 50 μm com um débito superior a dois litros por minuto;
 
@@ -444,7 +448,7 @@ b. *Difração por laser frontal.*
 
 *2.* *Em 9A350, 'DMV' significa Diâmetro Mediano Volumétrico, que para os sistemas de base aquosa é equivalente ao Diâmetro Mediano Mássico (DMM).*
 
-9B001Equipamento de fabrico, ferramentas ou dispositivos de fixação, como se segue:
+9B001 Equipamento de fabrico, ferramentas ou dispositivos de fixação, como se segue:
 
 *N.B.* *VER TAMBÉM 2B226*
 
@@ -460,17 +464,17 @@ b. Ferramentas para fundição especialmente concebidas para o fabrico de pás, 
 
 c. Equipamentos de fabrico aditivo para solidificação dirigida ou estruturas monocristalinas, concebidos para "superligas".
 
-9B002Sistemas de controlo em linha (tempo real), instrumentação (incluindo sensores) ou equipamentos automatizados de aquisição e tratamento de dados com todas as seguintes características:
+9B002 Sistemas de controlo em linha (tempo real), instrumentação (incluindo sensores) ou equipamentos automatizados de aquisição e tratamento de dados com todas as seguintes características:
 
 a. Especialmente concebidos para o "desenvolvimento" de motores de turbina a gás ou dos seus conjuntos ou componentes; e
 
 b. Que incorporem qualquer das "tecnologias" especificadas em 9E003.h. ou 9E003.i.
 
-9B003Equipamentos especialmente concebidos para a "produção" ou ensaio de vedantes de escovas de turbinas a gás, concebidos para funcionar a velocidades periféricas superiores a 335 m/s e a temperaturas superiores a 773 K (500 °C) e componentes ou acessórios especialmente concebidos para os mesmos.
+9B003 Equipamentos especialmente concebidos para a "produção" ou ensaio de vedantes de escovas de turbinas a gás, concebidos para funcionar a velocidades periféricas superiores a 335 m/s e a temperaturas superiores a 773 K (500 °C) e componentes ou acessórios especialmente concebidos para os mesmos.
 
-9B004Ferramentas, matrizes ou dispositivos de fixação para a união em estado sólido de combinações de "superligas", titânio, ou perfis aerodinâmicos intermetálicos descritos em 9E003.a.3. ou 9E003.a.6. para turbinas a gás.
+9B004 Ferramentas, matrizes ou dispositivos de fixação para a união em estado sólido de combinações de "superligas", titânio, ou perfis aerodinâmicos intermetálicos descritos em 9E003.a.3. ou 9E003.a.6. para turbinas a gás.
 
-9B005Sistemas de controlo em linha (tempo real), instrumentação (incluindo sensores) ou equipamentos automatizados de aquisição e tratamento de dados, especialmente concebidos para utilização com qualquer dos seguintes dispositivos:
+9B005 Sistemas de controlo em linha (tempo real), instrumentação (incluindo sensores) ou equipamentos automatizados de aquisição e tratamento de dados, especialmente concebidos para utilização com qualquer dos seguintes dispositivos:
 
 *N.B.* *VER TAMBÉM 9B105.*
 
@@ -484,37 +488,37 @@ b. Dispositivos para simular ambientes de escoamento a velocidades superiores a 
 
 c. Túneis ou dispositivos aerodinâmicos, exceto os bidimensionais, capazes de simular escoamentos com números de Reynolds superiores a 25 × 10^6^.
 
-9B006Equipamentos de ensaio de vibrações acústicas capazes de produzir níveis de pressão sonora iguais ou superiores a 160 dB (com referência a 20 μΡa), com uma potência de saída nominal igual ou superior a 4 kW a uma temperatura da célula de ensaio superior a 1 273 K (1 000 °C), e dispositivos de aquecimento a quartzo especialmente concebidos para os mesmos.
+9B006 Equipamentos de ensaio de vibrações acústicas capazes de produzir níveis de pressão sonora iguais ou superiores a 160 dB (com referência a 20 μPa), com uma potência de saída nominal igual ou superior a 4 kW a uma temperatura da célula de ensaio superior a 1 273 K (1 000 °C), e dispositivos de aquecimento a quartzo especialmente concebidos para os mesmos.
 
 *N.B.* *VER TAMBÉM 9B106.*
 
-9B007Equipamentos especialmente concebidos para a inspeção da integridade de propulsores de foguete através de técnicas de ensaio não destrutivo que não a análise planar por raios X ou a análise física ou química básicas.
+9B007 Equipamentos especialmente concebidos para a inspeção da integridade de propulsores de foguete através de técnicas de ensaio não destrutivo que não a análise planar por raios X ou a análise física ou química básicas.
 
-9B008Transdutores de medição direta do atrito no revestimento da parede especialmente concebidos para funcionar a uma temperatura total de fluxo de ensaio (estagnação) superior a 833 K (560 °C).
+9B008 Transdutores de medição direta do atrito no revestimento da parede especialmente concebidos para funcionar a uma temperatura total de fluxo de ensaio (estagnação) superior a 833 K (560 °C).
 
-9B009Ferramentas especialmente concebidas para a produção de componentes rotativos para motores de turbina a gás obtidos através de processos da metalurgia dos pós, com todas as seguintes características:
+9B009 Ferramentas especialmente concebidas para a produção de componentes rotativos para motores de turbina a gás obtidos através de processos da metalurgia dos pós, com todas as seguintes características:
 
-a. Concebidas para funcionar a níveis de tensão iguais ou superiores a 60 % da Tensão de Rotura à Tração (UTS), medida à temperatura de 873 K (600 °C);e
+a. Concebidas para funcionar a níveis de tensão iguais ou superiores a 60 % da Tensão de Rotura à Tração (UTS), medida à temperatura de 873 K (600 °C); e
 
 b. Concebidas para funcionar a uma temperatura igual ou superior a 873 K (600 °C).
 
-*Nota:* *9B009 não abrange as ferramentas para a produção de pós.*
+*Nota:* *9B009 não abrange as ferramentas para a "produção" de pós.*
 
-9B010Equipamentos especialmente concebidos para a produção de produtos especificados em 9A012.
+9B010 Equipamentos especialmente concebidos para a "produção" de produtos especificados em 9A012.
 
-9B105'Instalações de ensaio de aerodinâmica' para velocidades iguais ou superiores a Mach 0,9, utilizáveis em 'mísseis' e seus subsistemas.
+9B105 Instalações de ensaio de aerodinâmica para velocidades iguais ou superiores a Mach 0,9, utilizáveis em 'mísseis' e seus subsistemas.
 
 *N.B.* *VER TAMBÉM 9B005.*
 
-*Nota:* *9B105 não abrange os túneis aerodinâmicos para velocidades iguais ou inferiores a Mach 3 com 'dimensão da secção transversal de ensaio' igual ou inferior a 250 mm.*
+*1.* *9B105 abrange os túneis aerodinâmicos e os túneis de ondas de choque para o estudo do caudal de ar sobre os objetos.*
 
-*1.* *Em 9B105, as 'instalações de ensaio de aerodinâmica' incluem os túneis aerodinâmicos e os túneis de ondas de choque para o estudo do caudal de ar sobre os objetos.*
+*2.* *9B105 não abrange os túneis aerodinâmicos para velocidades iguais ou inferiores a Mach 3 com 'dimensão da secção transversal de ensaio' igual ou inferior a 250 mm.*
 
-*2.* *Na nota a 9B105, por 'dimensão da secção transversal de ensaio' entende-se o diâmetro do círculo ou o lado do quadrado ou o comprimento do retângulo ou eixo principal da elipse, medidos no local da maior 'secção transversal de ensaio'. A 'secção transversal de ensaio' é a secção perpendicular à direção do fluxo.*
+*1.* *Na nota a 9B105, por 'dimensão da secção transversal de ensaio' entende-se o diâmetro do círculo ou o lado do quadrado ou o comprimento do retângulo ou eixo principal da elipse, medidos no local da maior 'secção transversal de ensaio'. A 'secção transversal de ensaio' é a secção perpendicular à direção do fluxo.*
 
-*3.* *Em 9B105, por 'mísseis' entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
+*2.* *Em 9B105, por 'mísseis' entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
-9B106Câmaras com ambiente condicionado e câmaras anecoicas, como se segue:
+9B106 Câmaras com ambiente condicionado e câmaras anecoicas, como se segue:
 
 a. Câmaras com ambiente condicionado com todas as seguintes características:
 
@@ -522,7 +526,7 @@ a. Câmaras com ambiente condicionado com todas as seguintes características:
 
 a. Altitude igual ou superior a 15 km; ou
 
-b. Gama de temperaturas de abaixo de 223 K (– 50 °C) a acima de 398 K (125 °C). e
+b. Gama de temperaturas de abaixo de 223 K (-50 °C) a acima de 398 K (125 °C). e
 
 2. Que incorporem, ou estejam 'concebidas ou modificadas' para incorporar, uma unidade agitadora ou outro equipamento para ensaio de vibrações para produzir ambientes vibratórios de 10 g rms ou mais, medidos em 'mesa nua', entre 20 Hz e 2 kHz e comunicando forças iguais ou superiores a 5 kN;
 
@@ -534,49 +538,51 @@ b. Gama de temperaturas de abaixo de 223 K (– 50 °C) a acima de 398 K (125 °
 
 b. Câmaras com ambiente condicionado capazes de simular as seguintes condições de voo:
 
-1. Ambientes acústicos a um nível de pressão sonora total igual ou superior a 140 dB (com referência a 20 μΡa) ou com uma potência sonora de saída nominal total igual ou superior a 4 kW; e
+1. Ambientes acústicos a um nível de pressão sonora total igual ou superior a 140 dB (com referência a 20 μPa) ou com uma potência sonora de saída nominal total igual ou superior a 4 kW; e
 
 2. Altitude igual ou superior a 15 km; ou
 
-3. Gama de temperaturas de abaixo de 223 K (– 50 °C) a acima de 398 K (125 °C).
+3. Gama de temperaturas de abaixo de 223 K (-50 °C) a acima de 398 K (125 °C).
 
-9B107'Instalações para ensaios aerotermodinâmicos', utilizáveis para 'mísseis', sistemas de propulsão por foguete para 'mísseis' e por veículos de reentrada e equipamentos especificados em 9A116, com qualquer das seguintes características:
+9B107 Instalações para ensaios aerotermodinâmicos, utilizáveis para 'mísseis', sistemas de propulsão por foguete para 'mísseis' e por veículos de reentrada e equipamentos especificados em 9A116, com qualquer das seguintes características:
 
 a. Uma fonte de alimentação elétrica de potência igual ou superior a 5 MW; ou
 
 b. Uma pressão total de alimentação de gás igual ou superior a 3 MPa.
 
-*1.* *As 'instalações para ensaios aerotermodinâmicos' incluem instalações de jato de plasma em arco e túneis aerodinâmicos de plasma para o estudo dos efeitos térmicos e mecânicos do caudal de ar sobre os objetos.*
+*1.* *9B107 abrange instalações de jato de plasma em arco e túneis aerodinâmicos de plasma para o estudo dos efeitos térmicos e mecânicos do caudal de ar sobre os objetos.*
 
 *2.* *Em 9B107, por 'mísseis' entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
-9B115"Equipamento de produção" especialmente concebido para os sistemas, subsistemas e componentes especificados em 9A005 a 9A009, 9A011, 9A101, 9A102, 9A105 a 9A109, 9A111, 9A116 a 9A120.
+9B115 "Equipamento de produção" especialmente concebido para os sistemas, subsistemas e componentes especificados em 9A005 a 9A009, 9A011, 9A101, 9A102, 9A105 a 9A109, 9A111, 9A116 a 9A120.
 
-9B116"Instalações de produção" especialmente concebidas para os veículos lançadores espaciais especificados em 9A004, ou os sistemas, subsistemas e componentes especificados em 9A005 a 9A009, 9A011, 9A101, 9A102, 9A104 a 9A109, 9A111, 9A116 a 9A120 ou 'mísseis'.
+9B116 "Instalações de produção" especialmente concebidas para os veículos lançadores espaciais especificados em 9A004, ou os sistemas, subsistemas e componentes especificados em 9A005 a 9A009, 9A011, 9A101, 9A102, 9A104 a 9A109, 9A111, 9A116 a 9A120 ou 'mísseis'.
 
 *Em 9B116, por 'mísseis' entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
-9B117Bancos de ensaio para foguetes ou propulsores de foguete de propelente sólido ou líquido, com uma das seguintes características:
+9B117 Bancos de ensaio para foguetes ou propulsores de foguete de propelente sólido ou líquido, com uma das seguintes características:
 
 a. Capacidade para suportar um impulso superior a 68 kN; ou
 
 b. Aptos a medir simultaneamente as três componentes axiais do impulso.
 
-9C108Material "isolante" a granel e "revestimento interior", exceto os especificados em 9A008, para corpos de propulsor de foguete utilizáveis em "mísseis" ou especialmente concebidos para os propulsores de foguete de propelente sólido especificados em 9A007 ou 9A107.
+9C108 Material de isolamento a granel e "revestimento interior", exceto os especificados em 9A008, para corpos de propulsor de foguete utilizáveis em "mísseis" ou especialmente concebidos para os propulsores de foguete de propelente sólido especificados em 9A007 ou 9A107.
 
-9C110Pré-impregnados de fibras impregnadas de resinas e pré-formas de fibras revestidas de metais para os mesmos, destinados a estruturas, laminados e produtos compósitos especificados em 9A110, feitos com matrizes orgânicas ou com matrizes metálicas utilizando reforços fibrosos ou filamentosos com uma "resistência específica à tração" superior a 7,62 × 10^4^ e um "módulo de elasticidade específico" superior a 3,18 × 10^6^ m.
+*Em 9C108, isolamento destinado a ser aplicado nos componentes de um propulsor de foguete, isto é, cárter, tubeiras, entradas, fechos do cárter, inclui folhas de borracha endurecida ou semiendurecida contendo material isolante ou refratário. Pode também ser incorporado enquanto manga ou elemento de alívio da tensão especificados em 9A108.*
+
+9C110 Pré-impregnados de fibras impregnadas de resinas e pré-formas de fibras revestidas de metais para os mesmos, destinados a estruturas, laminados e produtos compósitos especificados em 9A110, feitos com matrizes orgânicas ou com matrizes metálicas utilizando reforços fibrosos ou filamentosos com uma "resistência específica à tração" superior a 7,62 × 10^4^ e um "módulo de elasticidade específico" superior a 3,18 × 10^6^ m.
 
 *N.B.* *VER TAMBÉM 1C010 e 1C210.*
 
 *Nota:* *Os únicos pré-impregnados de fibras impregnadas de resinas abrangidos por 9C110 são os que utilizam resinas com uma temperatura de transição vítrea (Tg), após cura, superior a 418 K (145 °C) conforme determinado pela norma ASTM D4065 ou equivalente.*
 
-9D001"*Software*", não especificado em 9D003 ou 9D004, especialmente concebido ou modificado para o "desenvolvimento" dos equipamentos ou da "tecnologia" especificados em 9A001 a 9A119, 9B ou 9E003.
+9D001 "*Software*", não especificado em 9D003 ou 9D004, especialmente concebido ou modificado para o "desenvolvimento" dos equipamentos ou da "tecnologia" especificados em 9A001 a 9A119, 9B ou 9E003.
 
-9D002"*Software*", não especificado em 9D003 ou 9D004, especialmente concebido ou modificado para a "produção" dos equipamentos especificados em 9A001 a 9A119 ou 9B.
+9D002 "*Software*", não especificado em 9D003 ou 9D004, especialmente concebido ou modificado para a "produção" dos equipamentos especificados em 9A001 a 9A119 ou 9B.
 
-9D003"*Software*" que incorpora "tecnologias" especificadas em 9E003.h. e utilizado em "sistemas FADEC" para sistemas especificados em 9A ou equipamentos especificados em 9B.
+9D003 "*Software*" que incorpora "tecnologias" especificadas em 9E003.h. e utilizado em "sistemas FADEC" para sistemas especificados em 9A ou equipamentos especificados em 9B.
 
-9D004Outro "*software*", como se segue:
+9D004 Outro "*software*", como se segue:
 
 a. "*Software*" para escoamentos viscosos bi- e tridimensionais, validado com os dados de ensaio obtidos em túneis aerodinâmicos ou em voo, necessários à modelização detalhada dos escoamentos nos motores;
 
@@ -594,7 +600,7 @@ a. Aquisição e processamento de dados em tempo real; e
 
 b. Controlo por retroalimentação do material submetido a ensaio ou das condições de ensaio (por exemplo, temperatura, pressão ou caudal) durante a realização do ensaio;
 
-*Nota:* *9D004.b. não abrange os programas informáticos para o funcionamento da instalação de ensaio ou a segurança do operador (por exemplo, paragem em caso de excesso de velocidade, deteção e extinção de incêndios) ou para os ensaios de aceitação da produção, de reparações ou da manutenção limitados a determinar se o produto foi corretamente montado ou reparado.*
+*Nota:* *9D004.b. não abrange os programas informáticos para o funcionamento da instalação de ensaio ou a segurança do operador (por exemplo, paragem em caso de excesso de velocidade, deteção e extinção de incêndios) ou para os ensaios de aceitação da "produção", de reparações ou da manutenção limitados a determinar se o produto foi corretamente montado ou reparado.*
 
 c. "*Software*" especialmente concebido para controlar a solidificação dirigida ou o crescimento de materiais monocristalinos em equipamentos especificados em 9B001.a. ou 9B001.c.;
 
@@ -610,27 +616,27 @@ g. "*Software*" com todas as seguintes características:
 
 2. Que dispõem de modelos teóricos de cálculo das condições aerotérmicas, aeromecânicas e de combustão validados com dados de desempenho reais de motores de turbina a gás (experimentais ou em produção).
 
-9D005"*Software*" especialmente concebido ou modificado para operar os produtos especificados em 9A004.e. ou 9A004.f.
+9D005 "*Software*" especialmente concebido ou modificado para operar os produtos especificados em 9A004.e. ou 9A004.f.
 
 *N.B.* *No que se refere ao "software" para produtos enumerados em 9A004.d. incorporados em "cargas úteis de espaçonaves", ver as categorias correspondentes.*
 
-9D101"*Software*" especialmente concebido ou modificado para a "utilização" dos produtos especificados em 9B105, 9B106, 9B116 ou 9B117.
+9D101 "*Software*" especialmente concebido ou modificado para a "utilização" dos produtos especificados em 9B105, 9B106, 9B116 ou 9B117.
 
-9D103"*Software*" especialmente concebido para a modelização, simulação ou integração da conceção dos veículos lançadores espaciais especificados em 9A004 ou dos foguetes-sonda especificados em 9A104 ou dos "mísseis" ou dos subsistemas especificados em 9A005, 9A007, 9A105, 9A106.c., 9A107, 9A108.c., 9A116 ou 9A119.
+9D103 "*Software*" especialmente concebido para a modelização, simulação ou integração da conceção dos veículos lançadores espaciais especificados em 9A004 ou dos foguetes-sonda especificados em 9A104 ou dos "mísseis" ou dos subsistemas especificados em 9A005, 9A007, 9A105, 9A106.c., 9A107, 9A108.c., 9A116 ou 9A119.
 
 *Nota:* *O "software" especificado em 9D103 continua sujeito a controlo quando combinado com o hardware especialmente concebido especificado em 4A102.*
 
-9D104"*Software*", como se segue:
+9D104 "*Software*", como se segue:
 
 a. "*Software*" especialmente concebido ou modificado para a "utilização" dos produtos especificados em 9A001, 9A005, 9A006.d., 9A006.g., 9A007.a., 9A009.a., 9A010.d., 9A011, 9A101, 9A102, 9A105, 9A106.d., 9A107, 9A109, 9A111, 9A115.a., 9A117 ou 9A118.
 
 b. "*Software*" especialmente concebido ou modificado para a operação ou a manutenção de subsistemas ou equipamentos especificados em 9A008.d., 9A106.c., 9A108.c. ou 9A116.d.
 
-9D105"*Software*" especialmente concebido ou modificado para coordenar o funcionamento de mais do que um subsistema, com exceção dos especificados em 9D004.e., em veículos lançadores espaciais especificados em 9A004 ou foguetes-sonda especificados em 9A104 ou em 'mísseis'.
+9D105 "*Software*" especialmente concebido ou modificado para coordenar o funcionamento de mais do que um subsistema, com exceção dos especificados em 9D004.e., em veículos lançadores espaciais especificados em 9A004 ou foguetes-sonda especificados em 9A104 ou em 'mísseis'.
 
 *Nota:* *9D105 inclui "software" especialmente concebido para uma "aeronave" tripulada convertida para funcionar como "veículo aéreo não tripulado", como se segue:*
 
-a. *"Software" especialmente concebido ou modificado para integrar o equipamento de conversão nas funções dos sistemas da "aeronave"; e*
+a. *"*Software" *especialmente concebido ou modificado para integrar o equipamento de conversão nas funções dos sistemas da "aeronave";* *e*
 
 b. *"Software" especialmente concebido ou modificado para operar a "aeronave" como "veículo aéreo não tripulado".*
 
@@ -638,17 +644,17 @@ b. *"Software" especialmente concebido ou modificado para operar a "aeronave" co
 
 *Nota:* *A "tecnologia" de "desenvolvimento" ou de "produção" especificada em 9E001 a 9E003 para motores de turbina a gás continua abrangida quando utilizada para reparação ou revisão geral. Não são abrangidos: os dados, desenhos ou documentos técnicos destinados às atividades de manutenção diretamente associadas à calibragem, remoção ou substituição de unidades substituíveis na linha da frente danificadas ou irreparáveis, incluindo a substituição de motores completos ou de módulos de motores.*
 
-9E001"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" dos equipamentos ou do "*software*" especificados em 9A004 a 9A012, 9A350, 9B ou 9D.
+9E001 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" dos equipamentos ou do "*software*" especificados em 9A004 a 9A012, 9A350, 9B ou 9D.
 
-9E002"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "produção" dos equipamentos especificados em 9A004 a 9A011, 9A350 ou 9B.
+9E002 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "produção" dos equipamentos especificados em 9A004 a 9A011, 9A350 ou 9B.
 
 *N.B.* *Para a "tecnologia" de reparação das estruturas, laminados ou materiais abrangidos, ver 1E002.f.*
 
-9E003Outra "tecnologia", como se segue:
+9E003 Outra "tecnologia", como se segue:
 
 a. "Tecnologia""necessária" para o "desenvolvimento" ou a "produção" de qualquer dos seguintes componentes ou sistemas de motores de turbina a gás:
 
-1. Lâminas ou palhetas de turbinas a gás ou "proteções das extremidades", obtidas a partir de ligas de solidificação dirigida (DS) ou monocristalinas (SC), que tenham (na direção 001 do Índice de Miller) uma vida útil à rotura sob tensão superior a 400 horas a 1 273 K (1 000 °C) com uma tensão de 200 MPa, com base nos valores médios das características dos materiais;
+1. Lâminas ou palhetas de turbinas a gás ou "proteções das extremidades", obtidas a partir de ligas de solidificação dirigida (DS) ou monocristalinas (SC), que tenham (na direção 001 do Índice de Miller) uma vida útil à rotura sob tensão superior a 400 horas a 1,273 K (1 000 °C) com uma tensão de 200 MPa, com base nos valores médios das características dos materiais;
 
 *Para efeitos de 9E003.a.1., os ensaios de vida útil à rotura sob tensão, são, regra geral, efetuados numa amostra.*
 
@@ -666,13 +672,13 @@ e. Utilização de 'combustão com ganho em pressão';
 
 *Para efeitos de 9E003.a.2.e., na 'combustão com ganho em pressão', a pressão de estagnação global média à saída da câmara de combustão é superior à pressão de estagnação global média à entrada da câmara de combustão, principalmente devido ao processo de combustão, quando o motor está a funcionar em "estado estacionário".*
 
-*Nota:* *A "tecnologia""necessária" para os furos em 9E003.a.2. limita-se à derivação da geometria e localização dos furos.*
+*Nota:* *A "tecnologia" "necessária" para os furos em 9E003.a.2. limita-se à derivação da geometria e localização dos furos.*
 
 *1.* *Para efeitos de 9E003.a.2.a., as 'camisas termicamente desacopladas' comportam, pelo menos, uma estrutura de apoio concebida para suportar cargas mecânicas e uma estrutura exposta à combustão concebida para proteger a estrutura de apoio do calor da combustão. A estrutura exposta à combustão e a estrutura de apoio têm deslocamentos térmicos (deslocamentos mecânicos devidos à carga térmica) relativos independente, ou seja, estão termicamente desacopladas.*
 
 *2.* *Para efeitos de 9E003.a.2.d., a 'temperatura de saída da câmara de combustão' é a temperatura total global média do fluxo de gases (estagnação) entre o plano de saída da câmara de combustão e o bordo de ataque das pás de entrada da turbina (ou seja, medida na estação de motor T40, conforme definido em SAE ARP 755A) quando o motor funciona em "modo estacionário" à temperatura de funcionamento máxima contínua certificada.*
 
-*N.B.* *Ver 9E003.c. para "tecnologia""necessária" para realizar furos de arrefecimento.*
+*N.B.* *Ver 9E003.c. para "tecnologia" "necessária" para realizar furos de arrefecimento.*
 
 3. Quaisquer dos componentes seguintes:
 
@@ -726,13 +732,13 @@ b. Uma ou mais cavidades fechadas com um volume igual ou superior a 5 cm^3^;
 
 *Para efeitos de 9E003.a.11., uma 'pá de ventilador' é a parte do elemento rotativo ou dos elementos rotativos do sistema que asseguram simultaneamente o fluxo de ar comprimido e ar derivado num motor de turbina a gás.*
 
-b. "Tecnologia""necessária" ao "desenvolvimento" ou à "produção" do seguinte:
+b. "Tecnologia" "necessária" ao "desenvolvimento" ou à "produção" do seguinte:
 
 1. Modelos aeronáuticos para túneis aerodinâmicos, equipados com sensores não intrusivos e capazes de transmitir dados dos sensores para o sistema de aquisição de dados; ou
 
 2. Pás de hélices ou propfans "compósitos" capazes de absorver mais de 2 000 kW a velocidades de voo superiores a Mach 0,55;
 
-c. "Tecnologia""necessária" para realizar furos de arrefecimento em componentes de motores de turbina a gás que incorporem qualquer das "tecnologias" especificadas em 9E003.a.1., 9E003.a.2. ou 9E003.a.5., com qualquer das seguintes características:
+c. "Tecnologia" "necessária" para realizar furos de arrefecimento em componentes de motores de turbina a gás que incorporem qualquer das "tecnologias" especificadas em 9E003.a.1., 9E003.a.2. ou 9E003.a.5., com qualquer das seguintes características:
 
 1. Com todas as seguintes características:
 
@@ -740,7 +746,7 @@ a. 'Área de secção transversal' mínima inferior a 0,45 mm^2^;
 
 b. 'Índice de forma do furo' superior a 4,52; e
 
-c. 'Ângulo de incidência' igual ou inferior a 25 º; ou
+c. 'Ângulo de incidência' igual ou inferior a 25 °; ou
 
 2. Com todas as seguintes características:
 
@@ -748,7 +754,7 @@ a. 'Área de secção transversal' mínima inferior a 0,12 mm^2^;
 
 b. 'Índice de forma do furo' superior a 5,65; e
 
-c. 'Ângulo de incidência' superior a 25º;
+c. 'Ângulo de incidência' superior a 25 °;
 
 *Nota:* *9E003.c. não abrange a "tecnologia" para a realização de furos cilíndricos de raio constante que atravessam o componente, entrando e saindo nas superfícies externas.*
 
@@ -760,7 +766,7 @@ c. 'Ângulo de incidência' superior a 25º;
 
 *4.* *Para efeitos de 9E003.c., os métodos para a realização de furos incluem a maquinagem por feixe "laser", a maquinagem por jato de água, a maquinagem eletroquímica (ECM) ou maquinagem por eletroerosão (EDM).*
 
-d. "Tecnologia""necessária" para o "desenvolvimento" ou a "produção" de sistemas de transferência de potência de helicópteros ou de "aeronaves" de rotores ou de asas basculantes;
+d. "Tecnologia" "necessária" para o "desenvolvimento" ou a "produção" de sistemas de transferência de potência de helicópteros ou de "aeronaves" de rotores ou de asas basculantes;
 
 e. "Tecnologia" para o "desenvolvimento" ou a "produção" de sistemas de propulsão de veículos terrestres constituídos por motores diesel alternativos, com todas as seguintes características:
 
@@ -772,18 +778,25 @@ e. "Tecnologia" para o "desenvolvimento" ou a "produção" de sistemas de propul
 
 *Para efeitos de 9E003.e., o 'volume paralelepipédico' em 9E003.e. é o produto de três dimensões perpendiculares medidas da seguinte forma:*
 
-| *Comprimento* | : | *O comprimento da cambota, medido entre a flange dianteira e a face do volante;* |
-| --- | --- | --- |
+*Comprimento:* *O comprimento da cambota, medido entre a flange dianteira e a face do volante;*
 
-| *Largura* | : | *A maior de qualquer das dimensões seguintes:* *a.* *A distância exterior entre tampas das válvulas;* *b.* *A distância entre as arestas exteriores das cabeças dos cilindros; ou* *c.* *O diâmetro do cárter do volante;* |
-| --- | --- | --- |
+*Largura:* *A maior de qualquer das dimensões seguintes:*
 
-| *Altura* | : | *A maior de qualquer das dimensões seguintes:* *a.* *A distância do eixo da cambota à superfície da tampa das válvulas (ou da cabeça do motor) adicionada do dobro do curso; ou* *b.* *O diâmetro do cárter do volante.* |
-| --- | --- | --- |
+a. *A distância exterior entre tampas das válvulas;*
 
-f. "Tecnologia""necessária" à "produção" de componentes especialmente concebidos para motores diesel de grande potência, como se segue:
+b. *A distância entre as arestas exteriores das cabeças dos cilindros;* *ou*
 
-1. "Tecnologia""necessária" à "produção" de sistemas motores, com todos os componentes seguintes, que utilizem materiais cerâmicos especificados em 1C007:
+c. *O diâmetro do cárter do volante;*
+
+*Altura:* *A maior de qualquer das dimensões seguintes:*
+
+a. *A distância do eixo da cambota à superfície da tampa das válvulas (ou da cabeça do motor) adicionada do dobro do curso;* *ou*
+
+b. *O diâmetro do cárter do volante.*
+
+f. "Tecnologia" "necessária" à "produção" de componentes especialmente concebidos para "motores diesel de grande potência", como se segue:
+
+1. "Tecnologia" "necessária" à "produção" de sistemas motores, com todos os componentes seguintes, que utilizem materiais cerâmicos especificados em 1C007:
 
 a. Camisas de cilindros;
 
@@ -793,7 +806,7 @@ c. Cabeças de cilindros; e
 
 d. Um ou mais componentes (incluindo janelas de escape, turbocompressores, guias de válvulas, conjuntos de válvulas ou injetores de combustível isolados);
 
-2. "Tecnologia""necessária" à "produção" de sistemas turbocompressores com um andar de compressão e com todas as seguintes características:
+2. "Tecnologia" "necessária" à "produção" de sistemas turbocompressores com um andar de compressão e com todas as seguintes características:
 
 a. Funcionamento a taxas de compressão iguais ou superiores a 4:1;
 
@@ -801,15 +814,13 @@ b. Caudais mássicos na gama dos 30 a 130 kg/minuto; e
 
 c. Superfície de escoamento variável nas secções do compressor ou da turbina;
 
-3. "Tecnologia""necessária" à "produção" de sistemas de injeção de combustível com capacidade especialmente concebida para utilizar vários combustíveis (p. ex., gasóleo ou combustível para motores de reação) cobrindo uma gama de viscosidades desde a do gasóleo [2,5 cSt a 310,8 K (37,8 °C)] até à da gasolina [0,5 cSt a 310,8 K (37,8 °C)] e com todas as seguintes características:
+3. "Tecnologia" "necessária" à "produção" de sistemas de injeção de combustível com capacidade especialmente concebida para utilizar vários combustíveis (p. ex., gasóleo ou combustível para motores de reação) cobrindo uma gama de viscosidades desde a do gasóleo [2,5 cSt a 310,8 K (37,8 °C)] até à da gasolina [0,5 cSt a 310,8 K (37,8 °C)] e com todas as seguintes características:
 
 a. Quantidade injetada superior a 230 mm^3^ por injeção e por cilindro; e
 
 b. Meios de controlo eletrónicos especialmente concebidos para alterar automaticamente as características do regulador conforme as propriedades do combustível, de modo a fornecer as mesmas características de binário, utilizando sensores adequados;
 
-g. "Tecnologia""necessária" ao "desenvolvimento" ou à "produção" de 'motores diesel de grande potência' para a lubrificação das paredes dos cilindros, por película líquida, sólida ou em fase gasosa (ou em combinação) e que permitam funcionar a temperaturas superiores a 723 K (450 °C), medidas na parede do cilindro, na extremidade superior do curso do segmento mais alto do êmbolo.
-
-*Para efeitos de 9E003.g., 'motores diesel de grande potência' são motores diesel com uma pressão efetiva média ao freio igual ou superior a 1,8 MPa, a uma velocidade de rotação de 2 300 rpm na condição de a velocidade nominal ser igual ou superior a 2 300 rpm*
+g. "Tecnologia" "necessária" ao "desenvolvimento" ou à "produção" de "motores diesel de grande potência" para a lubrificação das paredes dos cilindros, por película líquida, sólida ou em fase gasosa (ou em combinação) e que permitam funcionar a temperaturas superiores a 723 K (450 °C), medidas na parede do cilindro, na extremidade superior do curso do segmento mais alto do êmbolo.
 
 h. "Tecnologia" para "sistemas FADEC" de motores de turbina a gás, como se segue:
 
@@ -837,13 +848,13 @@ b. *Ventiladores de passo variável ou propfans;*
 
 c. *Palhetas de compressor variáveis;*
 
-d. *Válvulas de sangria para compressores; ou*
+d. *Válvulas de sangria para compressores;* *ou*
 
 e. *Geometria ajustável do percurso de escoamento para o impulso invertido.*
 
-j. "Tecnologia""necessária" para o "desenvolvimento" de sistemas de asa dobrável concebidos para "aeronaves" de asa fixa equipadas com motores de turbina a gás.
+j. "Tecnologia" "necessária" para o "desenvolvimento" de sistemas de asa dobrável concebidos para "aeronaves" de asa fixa equipadas com motores de turbina a gás;
 
-*N.B.* *Para a "tecnologia""necessária" para o "desenvolvimento" de sistemas de asa dobrável concebidos para "aeronaves" de asa fixa, VER TAMBÉM A LISTA DE MATERIAL DE GUERRA.*
+*N.B.* *Para a "tecnologia" "necessária" para o "desenvolvimento" de sistemas de asa dobrável concebidos para "aeronaves" de asa fixa, VER TAMBÉM A LISTA DE MATERIAL DE GUERRA.*
 
 k. "Tecnologia", não especificada em 9E003.a., 9E003.h. ou 9E003.i., "necessária" para o "desenvolvimento" de qualquer dos seguintes componentes ou sistemas, especialmente concebidos para motores aeronáuticos de turbina a gás para permitir que as "aeronaves" voem a uma velocidade de cruzeiro de Mach 1 ou mais durante mais de 30 minutos:
 
@@ -851,7 +862,7 @@ k. "Tecnologia", não especificada em 9E003.a., 9E003.h. ou 9E003.i., "necessár
 
 2. Sistemas de escape da propulsão;
 
-3. "Sistemas de reaquecimento";
+3. 'Sistemas de reaquecimento';
 
 4. 'Sistemas de gestão térmica ativa' para condicionar os fluidos utilizados para lubrificar ou arrefecer os 'suportes de rotor de motor';
 
@@ -871,11 +882,11 @@ k. "Tecnologia", não especificada em 9E003.a., 9E003.h. ou 9E003.i., "necessár
 
 5. *Um 'suporte de rotor de motor' é o rolamento que suporta o veio principal do motor que aciona o sistema de compressão ou os rotores da turbina.*
 
-*N.B. 1* *Ver 9E003.h. para a tecnologia de controlo dos motores.*
+*N.B. 1* *Ver 9E003.h. Para efeitos de 1B001 para a tecnologia de controlo dos motores.*
 
 *N.B. 2* *Ver 9E003.i. para a tecnologia dos sistemas de percurso de escoamento ajustável.*
 
-9E101"Tecnologia", como se segue:
+9E101 "Tecnologia", como se segue:
 
 a. "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" de produtos especificados em 9A101, 9A102, 9A104 a 9A111, 9A112.a. ou 9A115 a 9A121.
 
@@ -883,6 +894,6 @@ b. "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "produção"
 
 *Em 9E101.b., por 'UAV' entende-se os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
-9E102"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "utilização" de veículos lançadores espaciais especificados em 9A004, produtos especificados em 9A005 a 9A011, 'UAV' especificados em 9A012 ou produtos especificados em 9A101, 9A102, 9A104 a 9A111, 9A112.a., 9A115 a 9A121, 9B105, 9B106, 9B115, 9B116, 9B117, 9D101 ou 9D103.
+9E102 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "utilização" de veículos lançadores espaciais especificados em 9A004, produtos especificados em 9A005 a 9A011, 'UAV' especificados em 9A012 ou produtos especificados em 9A101, 9A102, 9A104 a 9A111, 9A112.a., 9A115 a 9A121, 9B105, 9B106, 9B115, 9B116, 9B117, 9D101 ou 9D103.
 
 *Em 9E102, por 'UAV' entende-se os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*

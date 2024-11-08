@@ -1,6 +1,6 @@
-#### Categoria 1
+#### CATEGORIA 1 — MATERIAIS ESPECIAIS E EQUIPAMENTO CONEXO
 
-1A001Componentes fabricados a partir de compostos fluorados, como se segue:
+1A001 Componentes fabricados a partir de compostos fluorados, como se segue:
 
 a. Vedantes, juntas ou reservatórios flexíveis de combustível especialmente concebidos para aplicações "aeronáuticas" ou espaciais e constituídos em mais de 50 %, em massa, de qualquer dos materiais especificados em 1C009.b. ou 1C009.c.;
 
@@ -8,7 +8,7 @@ b. Não utilizado;
 
 c. Não utilizado.
 
-1A002Estruturas ou laminados "compósitos", como se segue:
+1A002 Estruturas ou laminados "compósitos", como se segue:
 
 *N.B.* *VER TAMBÉM 1A202, 9A010 E 9A110.*
 
@@ -32,7 +32,7 @@ b. "Resistência específica à tração" superior a 17,7 × 10^4^ m; ou
 
 a. *Área não superior a 1 m^2^;*
 
-b. *Comprimento não superior a 2,5 m; e*
+b. *Comprimento não superior a 2,5 m;* *e*
 
 c. *Largura superior a 15 mm.*
 
@@ -56,17 +56,17 @@ b. *Equipamentos de produção de bolas de silício.*
 
 *Nota 5:* *1A002.b.1. não abrange os "materiais fibrosos ou filamentosos" de carbono triturados, moídos ou cortados mecanicamente, de comprimento igual ou inferior a 25,0 mm.*
 
-1A003Produtos fabricados com poli-imidas aromáticas não "fusíveis", sob a forma de película, folha, banda ou fita, com qualquer das seguintes características:
+1A003 Produtos fabricados com poli-imidas aromáticas não "fusíveis", sob a forma de película, folha, banda ou fita, com qualquer das seguintes características:
 
 a. Espessura superior a 0,254 mm; ou
 
 b. Revestidos ou laminados com carbono, grafite, metais ou substâncias magnéticas.
 
-*Nota:* *1A003 não abrange os produtos revestidos ou laminados com cobre destinados à produção de placas de circuitos impressos eletrónicos.*
+*Nota:* *1A003 não abrange os produtos revestidos ou laminados com cobre destinados à "produção" de placas de circuitos impressos eletrónicos.*
 
 *N.B.* *Para poli-imidas aromáticas "fusíveis", sob qualquer forma, ver 1C008.a.3.*
 
-1A004Equipamento de proteção e deteção e seus componentes não especialmente concebidos para uso militar, como se segue:
+1A004 Equipamento de proteção e deteção e seus componentes não especialmente concebidos para uso militar, como se segue:
 
 *N.B.* *VER TAMBÉM A LISTA DE MATERIAL DE GUERRA, 2B351 E 2B352.*
 
@@ -94,9 +94,9 @@ b. [(2-clorofenil)metileno] propanodinitrilo, (ortoclorobenzilidenomalononitrilo
 
 c. 2-cloro-1-feniletanona, cloreto de fenilacilo (ω-cloroacetofenona) (CN) (CAS 532-27-4);
 
-d. Dibenzo-(b, f)-1,4-oxazefina (CR) (CAS 257-07-8);
+d. Dibenzo-(b, f)1,4 -oxazefina (CR) (CAS 257-07-8);
 
-e. 10-cloro-5,10-di-hidrofenarsazina, (Cloreto de fenarsazina), (Adamsita), (DM) (CAS 578-94-9);
+e. 10-cloro5,10 -di-hidrofenarsazina, (Cloreto de fenarsazina), (Adamsita), (DM) (CAS 578-94-9);
 
 f. N-Nonanoilmorfolina, (MPA) (CAS 5299-64-9);
 
@@ -122,7 +122,7 @@ d. Equipamentos eletrónicos concebidos para detetar ou identificar automaticame
 
 *Nota 1:* *1A004.d. não abrange equipamentos de controlo especialmente concebidos para uso laboratorial.*
 
-*Nota 2:* *1A004.d. não abrange pórticos de segurança sem contacto.*
+*Nota 2:* 1A004.d. não abrange pórticos de segurança sem contacto.
 
 *Nota:* *1A004 não abrange:*
 
@@ -154,13 +154,13 @@ b. *Equipamento de medicina no trabalho e segurança limitado, por projeto ou fu
 
 *3.* *Para efeitos de 1A004, 'materiais radioativos' são materiais selecionados ou modificados de modo a aumentar a sua capacidade para causar vítimas humanas ou animais, degradar equipamento, destruir colheitas ou danificar o ambiente.*
 
-1A005Fatos blindados e componentes para os mesmos, como se segue:
+1A005 Fatos blindados e componentes para os mesmos, como se segue:
 
 *N.B.* *VER TAMBÉM A LISTA DE MATERIAL DE GUERRA.*
 
 a. Fatos blindados maleáveis não fabricados segundo normas ou especificações militares, ou equivalentes, e componentes especialmente concebidos para os mesmos;
 
-b. Chapas rígidas para os fatos blindados que confiram uma proteção balística de nível IIIA ou inferior (norma NIJ 0101.06, de julho de 2008) ou "normas equivalentes".
+b. Chapas rígidas para os fatos blindados que confiram uma proteção balística de nível IIIA ou inferior (norma NIJ 0101,06, de julho de 2008) ou "normas equivalentes".
 
 *N.B.* *Para "materiais fibrosos ou filamentosos" utilizados no fabrico de fatos blindados, ver 1C010.*
 
@@ -170,7 +170,7 @@ b. Chapas rígidas para os fatos blindados que confiram uma proteção balístic
 
 *Nota 3:* *1A005 não abrange os fatos blindados concebidos para assegurar a proteção apenas contra facas, pregos, agulhas ou traumatismos contundentes.*
 
-1A006Equipamento especialmente concebido ou modificado para a eliminação de engenhos explosivos improvisados (EEI), como se segue, e componentes e acessórios especialmente concebidos para esse equipamento:
+1A006 Equipamento especialmente concebido ou modificado para a eliminação de engenhos explosivos improvisados (EEI), como se segue, e componentes e acessórios especialmente concebidos para esse equipamento:
 
 *N.B.* *VER TAMBÉM A LISTA DE MATERIAL DE GUERRA.*
 
@@ -182,9 +182,11 @@ b. 'Disruptores'.
 
 *Nota:* *1A006 não abrange o equipamento quando este acompanha o seu operador.*
 
-1A007Equipamento e dispositivos especialmente concebidos para detonar cargas e engenhos explosivos contendo "materiais energéticos", por meios elétricos, como se segue:
+1A007 Equipamento e dispositivos especialmente concebidos para detonar cargas e engenhos explosivos contendo "materiais energéticos", por meios elétricos, como se segue:
 
 *N.B.* *VER TAMBÉM A LISTA DE MATERIAL DE GUERRA, 3A229 E 3A232.*
+
+*Para efeitos de 1A007, utilizam-se por vezes os termos iniciador ou ignidor em vez do termo detonador.*
 
 a. Dispositivos de ignição de detonadores de explosivos concebidos para ativar detonadores de explosivos especificados em 1A007.b.;
 
@@ -198,11 +200,9 @@ b. Detonadores de explosivos controlados eletricamente, como se segue:
 
 4. Desencadeadores de folha fina explosiva (EFI).
 
-*1.* *Em lugar do termo detonador utiliza-se por vezes iniciador ou ignidor.*
+*Para efeitos de 1A007.b., os detonadores em causa utilizam um pequeno condutor elétrico (ponte, fio de ponte ou folha fina) que se vaporiza explosivamente quando percorrido por um impulso elétrico rápido de alta intensidade. Nos tipos desprovidos de percussor, o condutor explosivo dá início a uma detonação química num material de contacto altamente explosivo como o PETN (tetranitrato de pentaeritritol). Nos detonadores com percussor, a vaporização explosiva do condutor elétrico aciona um gatilho ou percussor através de uma abertura e o impacto do percussor sobre um explosivo dá início a uma detonação química. O percussor é acionado, em alguns modelos, por uma força magnética. O termo detonador de folha fina explosiva pode referir-se tanto a um detonador EB como a um detonador com percussor.*
 
-*2.* *Para efeitos de 1A007.b., os detonadores em causa utilizam um pequeno condutor elétrico (ponte, fio de ponte ou folha fina) que se vaporiza explosivamente quando percorrido por um impulso elétrico rápido de alta intensidade. Nos tipos desprovidos de percussor, o condutor explosivo dá início a uma detonação química num material de contacto altamente explosivo como o PETN (tetranitrato de pentaeritritol). Nos detonadores com percussor, a vaporização explosiva do condutor elétrico aciona um gatilho ou percussor através de uma abertura e o impacto do percussor sobre um explosivo dá início a uma detonação química. O percussor é acionado, em alguns modelos, por uma força magnética. O termo detonador de folha fina explosiva pode referir-se tanto a um detonador EB como a um detonador com percussor.*
-
-1A008Cargas, dispositivos e componentes, como se segue:
+1A008 Cargas, dispositivos e componentes, como se segue:
 
 a. 'Cargas moldadas' com todas as seguintes características:
 
@@ -222,25 +222,29 @@ d. Instrumentos de corte, exceto os especificados em 1A008.b., e ferramentas de 
 
 *Para efeitos de 1A008.a, 'cargas moldadas' são cargas explosivas moldadas para concentrar os efeitos da explosão.*
 
-1A102Componentes de carbono-carbono pirolisado ressaturado concebidos para os veículos lançadores espaciais especificados em 9A004 ou para os foguetes-sonda especificados em 9A104.
+1A102 Componentes de carbono-carbono pirolisado ressaturado concebidos para os veículos lançadores espaciais especificados em 9A004 ou para os foguetes-sonda especificados em 9A104.
 
-1A202Estruturas compósitas, exceto as especificadas em 1A002, na forma de tubos e com ambas as seguintes características:
+1A202 Estruturas compósitas, exceto as especificadas em 1A002, na forma de tubos de paredes finas e com todas as seguintes características:
 
 *N.B.* *VER TAMBÉM 9A010 e 9A110.*
 
-a. Diâmetro interior compreendido entre 75 mm e 400 mm; e
+a. Diâmetro interior compreendido entre 75 mm e 650 mm;
 
-b. Fabricadas com os "materiais fibrosos ou filamentosos" especificados em 1C010.a. ou b. ou 1C210.a. ou com materiais de carbono pré-impregnados especificados em 1C210.c.
+b. Espessura igual ou inferior a 12 mm. e
 
-1A225Catalisadores platinados especialmente concebidos ou preparados para promover a reação de permuta isotópica do hidrogénio entre o hidrogénio e a água, para a recuperação de trítio da água pesada ou para a produção de água pesada.
+c. Fabricadas com os "materiais fibrosos ou filamentosos" especificados em 1C010.a. ou b. ou 1C210.a. ou com materiais de carbono pré-impregnados especificados em 1C210.c.
 
-1A226Enchimentos especiais que possam ser utilizados na separação de água pesada da água natural e que tenham ambas as seguintes características:
+1A225 Catalisadores platinados hidrófugos especialmente concebidos ou preparados para promover a reação de permuta isotópica do hidrogénio entre o hidrogénio e a água, para a recuperação de trítio da água ou para a produção ou o enriquecimento de água pesada.
+
+*Nos reatores moderados por água pesada, os enriquecedores mantêm a concentração de água pesada no núcleo do reator. Os catalisadores platinados hidrófugos também podem ser utilizados para enriquecer a água pesada.*
+
+1A226 Enchimentos especiais que possam ser utilizados na separação de água pesada da água natural e que tenham ambas as seguintes características:
 
 a. Serem constituídos por malhas de bronze fosforoso tratado quimicamente para melhorar a molhabilidade; e
 
 b. Estarem concebidos para ser utilizados em colunas de destilação de vácuo.
 
-1A227Janelas de alta densidade (vidro de chumbo ou outro) de proteção contra radiações, com todas as seguintes características, e caixilhos especialmente concebidos para essas janelas:
+1A227 Janelas de alta densidade (vidro de chumbo ou outro) de proteção contra radiações, com todas as seguintes características, e caixilhos especialmente concebidos para essas janelas:
 
 a. 'Zona fria' de dimensão superior a 0,09 m^2^;
 
@@ -250,7 +254,7 @@ c. Espessura igual ou superior a 100 mm.
 
 *Em 1A227, o termo 'zona fria' designa a zona de observação da janela exposta ao menor nível de radiações no caso da aplicação de projeto.*
 
-1B001Equipamentos para a produção ou inspeção de estruturas ou laminados "compósitos" especificados em 1A002 ou "materiais fibrosos ou filamentosos" especificados em 1C010 e componentes e acessórios especialmente concebidos para esses equipamentos:
+1B001 Equipamentos concebidos para a "produção" de estruturas ou laminados "compósitos" ou de "materiais fibrosos ou filamentosos", como se segue, e componentes e acessórios especialmente concebidos para esses equipamentos:
 
 *N.B.* *VER TAMBÉM 1B101 e 1B201.*
 
@@ -266,7 +270,7 @@ c. Máquinas de tecer multidirecionais e multidimensionais ou máquinas de entre
 
 *Para efeitos de 1B001.c., a técnica de entrelaçamento inclui a tricotagem.*
 
-d. Equipamentos especialmente concebidos ou adaptados para o fabrico de fibras de reforço, como se segue:
+d. Equipamentos especialmente concebidos ou modificados para a "produção" de "materiais fibrosos ou filamentosos" especificados em 1C010, como se segue:
 
 1. Equipamentos para a conversão de fibras poliméricas (por exemplo, poliacrilonitrilo, rayon, breu ou policarbossilano) em fibras de carbono ou de carboneto de silício, incluindo equipamentos especiais para a estiragem das fibras durante o aquecimento;
 
@@ -276,7 +280,9 @@ d. Equipamentos especialmente concebidos ou adaptados para o fabrico de fibras d
 
 4. Equipamentos para a conversão de fibras precursoras com alumínio em fibras de alumina, por tratamento térmico;
 
-e. Equipamentos para a produção dos pré-impregnados especificados em 1C010.e. pelo método da fusão a quente;
+e. Equipamentos especialmente concebidos ou modificados para a produção de pré-impregnados pelo 'método da fusão a quente';
+
+*Para efeitos de 1B001.e., o 'método da fusão a quente' é o processo de aplicação de pressão e calor para impregnar "materiais fibrosos ou filamentosos" com resina que foi aplicada na fase de pré-laminação a um substrato portador, como película ou papel.*
 
 f. Equipamentos para a inspeção não destrutiva especialmente concebidos para materiais "compósitos", como se segue:
 
@@ -292,7 +298,7 @@ g. 'Máquinas para a colocação de cabos de fibras (*tows*)' em que os moviment
 
 *2.* *Para efeitos de 1B001, uma 'banda de filamentos' é uma largura contínua única de bandas, cabos de fibras ou fibras total ou parcialmente impregnados de resina. As 'bandas de filamentos' total ou parcialmente impregnadas de resina incluem as que são revestidas com pó seco termoadesivo.*
 
-1B002Equipamentos concebidos para produzir materiais a partir de pós ou partículas de ligas metálicas, com todas as seguintes características:
+1B002 Equipamentos concebidos para produzir materiais a partir de pós ou partículas de ligas metálicas, com todas as seguintes características:
 
 a. Especialmente concebidos para evitar a contaminação; e
 
@@ -300,7 +306,7 @@ b. Especialmente concebidos para um dos processos especificados em 1C002.c.2.
 
 *N.B.* *VER TAMBÉM 1B102.*
 
-1B003Ferramentas, matrizes, moldes ou dispositivos de fixação, para "enformação superplástica" ou "soldadura por difusão" de titânio, alumínio ou ligas destes metais, especialmente concebidos para o fabrico de qualquer dos seguintes elementos:
+1B003 Ferramentas, matrizes, moldes ou dispositivos de fixação, para "enformação superplástica" ou "soldadura por difusão" de titânio, alumínio ou ligas destes metais, especialmente concebidos para o fabrico de qualquer dos seguintes elementos:
 
 a. Células ou estruturas aeroespaciais;
 
@@ -308,7 +314,7 @@ b. Motores "aeronáuticos" ou aeroespaciais; ou
 
 c. Componentes especialmente concebidos para as estruturas especificadas em 1B003.a. ou para os motores especificados em 1B003.b.
 
-1B101Equipamentos, que não os especificados em 1B001, para a "produção" de materiais compósitos estruturais; e componentes e acessórios especialmente concebidos para esses equipamentos:
+1B101 Equipamentos, que não os especificados em 1B001, para a "produção" de materiais compósitos estruturais; e componentes e acessórios especialmente concebidos para esses equipamentos:
 
 *N.B.* *VER TAMBÉM 1B201.*
 
@@ -330,7 +336,7 @@ d. Equipamentos concebidos ou modificados para tratamentos especiais da superfí
 
 *Nota:* *1B101.d. abrange cilindros, estiradores, equipamentos de revestimento, equipamentos de corte e clicker dies.*
 
-1B102"Equipamento de produção" de pós metálicos, salvo o especificado em 1B002, e respetivos componentes, como se segue:
+1B102 "Equipamento de produção" de pós metálicos, salvo o especificado em 1B002, e respetivos componentes, como se segue:
 
 *N.B.* *VER TAMBÉM 1B115.b.*
 
@@ -346,7 +352,7 @@ b. *Equipamento de eletroexplosão utilizável para a obtenção de pós metáli
 
 c. *Equipamento utilizável para a "produção" de pó de alumínio esferulado por pulverização de massa fundida em atmosfera inerte (por exemplo, azoto).*
 
-1B115Equipamentos, que não os especificados em 1B002 ou 1B102, para a produção de propelentes e seus constituintes e componentes especialmente concebidos para esses equipamentos, como se segue:
+1B115 Equipamentos, que não os especificados em 1B002 ou 1B102, para a produção de propelentes e seus constituintes e componentes especialmente concebidos para esses equipamentos, como se segue:
 
 a. "Equipamento de produção" para a "produção", o manuseamento ou ensaios de receção dos propelentes líquidos ou seus constituintes especificados em 1C011.a., 1C011.b., 1C111 ou na Lista de Material de Guerra;
 
@@ -358,9 +364,9 @@ b. "Equipamento de produção" para "produção", manuseamento, mistura, cura, v
 
 *Nota 2:* *1B115 não abrange o equipamento para a "produção", o manuseamento e os ensaios de receção do carboneto de boro.*
 
-1B116Tubeiras especialmente concebidas para a produção de materiais por processos pirolíticos, formados em moldes, mandris ou outros substratos, a partir de gases precursores que se decomponham a temperaturas entre 1 573 K (1 300 °C) e 3 173 K (2 900 °C), sob pressões de 130 Pa a 20 kPa.
+1B116 Tubeiras especialmente concebidas para a produção de materiais por processos pirolíticos, formados em moldes, mandris ou outros substratos, a partir de gases precursores que se decomponham a temperaturas entre 1 573 K (1 300 °C) e 3 173 K (2 900 °C), sob pressões de 130 Pa a 20 kPa.
 
-1B117Misturadores descontínuos com todas as características a seguir indicadas, e componentes especialmente concebidos para os mesmos:
+1B117 Misturadores descontínuos com todas as características a seguir indicadas, e componentes especialmente concebidos para os mesmos:
 
 a. Concebidos ou modificados para efetuar misturas sob vácuo entre 0 e 13,326 kPa:
 
@@ -372,7 +378,7 @@ d. Pelo menos uma 'pá misturadora/malaxadora' excêntrica.
 
 *Nota:* *Em 1B117.d., o termo 'pá misturadora/malaxadora' não se refere a desaglomeradores ou molinetes.*
 
-1B118Misturadores contínuos com todas as características a seguir indicadas, e componentes especialmente concebidos para os mesmos:
+1B118 Misturadores contínuos com todas as características a seguir indicadas, e componentes especialmente concebidos para os mesmos:
 
 a. Concebidos ou modificados para efetuar misturas sob vácuo entre 0 e 13,326 kPa;
 
@@ -388,9 +394,9 @@ a. Uma única pá rotativa e veio oscilante com dentes/pinos malaxadores; e
 
 b. Dentes/pinos malaxadores no interior da câmara de mistura.
 
-1B119Moinhos de jato de fluido utilizáveis para moer ou triturar substâncias especificadas em 1C011.a., 1C011.b., 1C111 ou na Lista de Material de Guerra, e componentes especialmente concebidos para os mesmos.
+1B119 Moinhos de jato de fluido utilizáveis para moer ou triturar substâncias especificadas em 1C011.a., 1C011.b., 1C111 ou na Lista de Material de Guerra, e componentes especialmente concebidos para os mesmos.
 
-1B201Máquinas de bobinar filamentos, exceto as especificadas em 1B001 ou 1B101, e equipamento conexo, como se segue:
+1B201 Máquinas de bobinar filamentos, exceto as especificadas em 1B001 ou 1B101, e equipamento conexo, como se segue:
 
 a. Máquinas de bobinar filamentos com todas as seguintes características:
 
@@ -404,9 +410,9 @@ b. Comandos de coordenação e programação para as máquinas de bobinar filame
 
 c. Mandris de precisão para as máquinas de bobinar filamentos especificadas em 1B201.a.
 
-1B225Células eletrolíticas para a produção de flúor com uma capacidade de produção superior a 250 g de flúor por hora.
+1B225 Células eletrolíticas para a produção de flúor com uma capacidade de produção superior a 250 g de flúor por hora.
 
-1B226Separadores eletromagnéticos de isótopos concebidos para ou equipados com fontes de iões simples ou múltiplas, capazes de produzir um feixe iónico de intensidade de corrente total igual ou superior a 50 mA.
+1B226 Separadores eletromagnéticos de isótopos concebidos para ou equipados com fontes de iões simples ou múltiplas, capazes de produzir um feixe iónico de intensidade de corrente total igual ou superior a 50 mA.
 
 *Nota:* *1B226 abrange os separadores:*
 
@@ -414,23 +420,35 @@ a. *Capazes de enriquecer isótopos estáveis;*
 
 b. *Cujas fontes e coletores de iões se situem no interior do campo magnético, bem como as configurações em que estes sejam exteriores ao campo.*
 
-1B228Colunas de destilação criogénica do hidrogénio com todas as seguintes características:
+1B228 Colunas de destilação criogénica do hidrogénio com todas as seguintes características:
 
-a. Concebidas para funcionamento a temperaturas interiores iguais ou inferiores a 35 K (– 238 °C);
+a. Concebidas para funcionamento a temperaturas internas compreendidas entre 15 K (-258 °C) e 35 K (238 °C);
 
-b. Concebidas para funcionamento a pressões interiores compreendidas entre 0,5 e 5 MPa;
+b. Concebidas para funcionamento a pressões internas compreendidas entre 0,1 e 1 MPa;
 
 c. Construídas:
 
-1. Em aço inoxidável austenítico de grão fino da série 300 da Society of Automotive Engineers International (SAE) com baixo teor de enxofre e com uma granulometria ASTM (ou norma equivalente) igual ou superior a 5; ou
+1. Aço inoxidável austenítico; ou
 
-2. Em materiais equivalentes que sejam simultaneamente criogénicos e compatíveis com o hidrogénio (H2); e
+2. Materiais equivalentes que sejam simultaneamente criogénicos e compatíveis com o hidrogénio (H2) a temperaturas compreendidas entre 15 K (-258 °C) e 35 K (238 °C); e
 
 d. De diâmetro interior igual ou superior a 30 cm e 'comprimento efetivo' igual ou superior a 4 m.
 
 *Em 1B228, por 'comprimento efetivo' entende-se a altura ativa do material de enchimento numa coluna de enchimento ou a altura ativa das placas internas do contactor numa coluna do tipo de placas.*
 
-1B230Bombas capazes de garantir a circulação de soluções concentradas ou diluídas do catalisador amida de potássio em amoníaco líquido (KNH2/NH3), com todas as seguintes características:
+*Os materiais equivalentes podem incluir, entre outros, os seguintes materiais:*
+
+a. *alumínio,*
+
+b. *ligas de alumínio,*
+
+c. *ligas de cobre,*
+
+d. *ligas de níquel,* *e*
+
+e. *ligas de titânio.*
+
+1B230 Bombas capazes de garantir a circulação de soluções concentradas ou diluídas do catalisador amida de potássio em amoníaco líquido (KNH2/NH3), com todas as seguintes características:
 
 a. Estanques ao ar (isto é, hermeticamente fechadas);
 
@@ -442,23 +460,23 @@ c. Uma das seguintes características:
 
 2. Para soluções diluídas de amida de potássio (menos de 1 %), pressão de serviço de 20 a 60 MPa.
 
-1B231Instalações para trítio e equipamento a elas destinado, como se segue:
+1B231 Instalações para trítio e equipamento a elas destinado, como se segue:
 
 a. Instalações para a produção, recuperação, extração, concentração ou manuseamento de trítio;
 
 b. Equipamento para instalações de trítio, como se segue:
 
-1. Unidades de refrigeração a hidrogénio ou hélio capazes de arrefecer até temperaturas iguais ou inferiores a 23 K (– 250 °C), com capacidade de refrigeração superior a 150 W;
+1. Unidades de refrigeração a hidrogénio ou hélio capazes de arrefecer até temperaturas iguais ou inferiores a 23 K (-250 °C), com capacidade de refrigeração superior a 150 W;
 
 2. Sistemas de armazenagem ou de purificação de isótopos de hidrogénio que utilizem hidretos metálicos como meio de armazenagem ou de purificação.
 
-1B232Turboexpansores ou conjuntos turboexpansor-compressor com ambas as seguintes características:
+1B232 Turboexpansores ou conjuntos turboexpansor-compressor com ambas as seguintes características:
 
-a. Concebidos para funcionamento com uma temperatura de saída igual ou inferior a 35 K (– 238 °C); e
+a. Concebidos para funcionamento com uma temperatura de saída igual ou inferior a 35 K (-238 °C); e
 
 b. Concebidos para um caudal de hidrogénio gasoso igual ou superior a 1 000 kg/h.
 
-1B233Instalações para a separação de isótopos de lítio e sistemas e equipamento a elas destinado, como se segue:
+1B233 Instalações para a separação de isótopos de lítio e sistemas e equipamento a elas destinado, como se segue:
 
 a. Instalações para a separação de isótopos de lítio;
 
@@ -476,7 +494,7 @@ c. Sistemas de permuta iónica especialmente concebidos para a separação de is
 
 d. Sistemas de permuta química (que utilizam éteres-coroa, criptandos ou éteres-laço), especialmente concebidos para a separação de isótopos de lítio, e componentes especialmente concebidos para os mesmos.
 
-1B234Invólucros, câmaras, contentores e outros dispositivos de contenção semelhantes para conteúdos altamente explosivos concebidos para o ensaio de produtos ou engenhos altamente explosivos, com ambas as seguintes características:
+1B234 Invólucros, câmaras, contentores e outros dispositivos de contenção semelhantes para conteúdos altamente explosivos concebidos para o ensaio de produtos ou engenhos altamente explosivos, com ambas as seguintes características:
 
 *N.B.* *VER TAMBÉM A LISTA DE MATERIAL DE GUERRA.*
 
@@ -484,7 +502,7 @@ a. Concebidos para conter plenamente uma explosão equivalente a 2 kg ou mais de
 
 b. Com elementos ou características de conceção que permitem a transferência, em tempo real ou diferida, de informações de diagnóstico ou de medição.
 
-1B235Alvos e componentes para a produção de trítio, como se segue:
+1B235 Alvos e componentes para a produção de trítio, como se segue:
 
 a. Alvos feitos de ou contendo lítio enriquecido no isótopo lítio-6, especialmente concebidos para a produção de trítio por irradiação, incluindo a inserção num reator nuclear;
 
@@ -508,7 +526,7 @@ b. *Material moldado produzido por vazamento em moldes de areia, cunhos, metal, 
 
 *O objetivo dos controlos não deve ser contrariado pela exportação de formas não incluídas na lista declaradas como produtos acabados mas que são na realidade formas em bruto ou semimanufaturadas.*
 
-1C001Materiais especialmente concebidos para absorver radiação eletromagnética ou polímeros intrinsecamente condutores, como se segue:
+1C001 Materiais especialmente concebidos para absorver radiação eletromagnética ou polímeros intrinsecamente condutores, como se segue:
 
 *N.B.* *VER TAMBÉM 1C101.*
 
@@ -524,19 +542,19 @@ c. *Absorventes planos com todas as seguintes características:*
 
 1. *Fabricados com:*
 
-a. *Espumas plásticas (flexíveis ou não flexíveis) com carga de carbono, ou materiais orgânicos, incluindo ligantes, que produzam um eco superior a 5 %, relativamente aos metais, numa banda de frequências de largura superior a ± 15 %, da frequência central da energia incidente, e que sejam incapazes de resistir a temperaturas superiores a 450 K (177 °C); ou*
+a. *Espumas plásticas (flexíveis ou não flexíveis) com carga de carbono, ou materiais orgânicos, incluindo ligantes, que produzam um eco superior a 5 %, relativamente aos metais, numa banda de frequências de largura superior a ±15 %, da frequência central da energia incidente, e que sejam incapazes de resistir a temperaturas superiores a 450 K (177 °C);* *ou*
 
-b. *Materiais cerâmicos que produzam um eco superior a 20 %, relativamente aos metais, numa banda de frequências de largura superior a ± 15 % da frequência central da energia incidente, e que sejam incapazes de resistir a temperaturas superiores a 800 K (527 °C);*
+b. *Materiais cerâmicos que produzam um eco superior a 20 %, relativamente aos metais, numa banda de frequências de largura superior a ±15 % da frequência central da energia incidente, e que sejam incapazes de resistir a temperaturas superiores a 800 K (527 °C);*
 
 *Para efeitos da Nota 1.c.1. de 1C001.a., as amostras para os ensaios de absorção devem ter a forma de um quadrado de lado igual ou superior a cinco vezes o comprimento de onda da frequência central e situado no campo longínquo da fonte radiante.*
 
-2. *Resistência à tração inferior a 7 ×10^6^ N/m^2^; e*
+2. *Resistência à tração inferior a 7 × 10^6^ N/m^2^;* *e*
 
-3. *Resistência à compressão inferior a 14 ×10^6^ N/m^2^;*
+3. *Resistência à compressão inferior a 14 × 10^6^ N/m^2^;*
 
 d. *Absorventes planos fabricados em ferrite sinterizada com todas as seguintes características:*
 
-1. *Densidade superior a 4,4; e*
+1. *Densidade superior a 4,4;* *e*
 
 2. *Temperatura máxima de funcionamento de 548 K (275 °C) ou inferior;*
 
@@ -550,7 +568,7 @@ b. Materiais não transparentes à luz visível e especialmente concebidos para 
 
 *Nota:* *1C001.b. não abrange os materiais especialmente concebidos ou formulados para qualquer das seguintes aplicações:*
 
-a. *Marcação a "laser" de polímeros; ou*
+a. *Marcação a"*laser" *de polímeros;* *ou*
 
 b. *Soldadura a "laser" de polímeros.*
 
@@ -570,7 +588,7 @@ c. Materiais poliméricos intrinsecamente condutores, de 'condutividade elétric
 
 *Para efeitos de 1C001.c., a 'condutividade elétrica global' e a 'resistividade superficial' devem ser determinadas de acordo com a norma ASTM D-257 ou equivalentes nacionais.*
 
-1C002Ligas metálicas, pós de ligas metálicas ou materiais ligados, como se segue:
+1C002 Ligas metálicas, pós de ligas metálicas ou materiais ligados, como se segue:
 
 *N.B.* *VER TAMBÉM 1C202.*
 
@@ -674,27 +692,27 @@ c. 'Solidificação em extração com enregelamento'.
 
 *Para efeitos de 1C002:*
 
-1. *'Atomização sob vácuo' — Processo de redução de um fluxo de metal fundido a gotículas de diâmetro igual ou inferior a 500 μm, pela evolução rápida de um gás dissolvido após exposição ao vácuo.*
+*1.* *'Atomização sob vácuo' — Processo de redução de um fluxo de metal fundido a gotículas de diâmetro igual ou inferior a 500 μm, pela evolução rápida de um gás dissolvido após exposição ao vácuo.*
 
-2. *'Atomização por gás' — Processo destinado a transformar o vazamento de uma liga metálica fundida em gotículas de diâmetro igual ou inferior a 500 μm, por meio de uma corrente gasosa a alta pressão.*
+*2.* *'Atomização por gás' — Processo destinado a transformar o vazamento de uma liga metálica fundida em gotículas de diâmetro igual ou inferior a 500 μm, por meio de uma corrente gasosa a alta pressão.*
 
-3. *'Atomização centrífuga' — Processo destinado a reduzir um fluxo ou um banho de metal fundido em gotículas de diâmetro igual ou inferior a 500 μm, por ação de força centrífuga.*
+*3.* *'Atomização centrífuga' — Processo destinado a reduzir um fluxo ou um banho de metal fundido em gotículas de diâmetro igual ou inferior a 500 μm, por ação de força centrífuga.*
 
-4. *'Solidificação rápida' — Processo destinado a 'solidificar rapidamente' um fluxo de metal fundido que colide com um bloco refrigerado para obter um produto sob a forma de flocos.*
+*4.* *'Solidificação rápida' — Processo destinado a 'solidificar rapidamente' um fluxo de metal fundido que colide com um bloco refrigerado para obter um produto sob a forma de flocos.*
 
-5. *'Solidificação em rotação com enregelamento' — Processo destinado a 'solidificar rapidamente' um fluxo de metal fundido que colide com um bloco rotativo refrigerado, para obter um produto sob a forma de flocos, tiras ou varas.*
+*5.* *'Solidificação em rotação com enregelamento' — Processo destinado a 'solidificar rapidamente' um fluxo de metal fundido que colide com um bloco rotativo refrigerado, para obter um produto sob a forma de flocos, tiras ou varas.*
 
-6. *'Cominuição' — Processo de redução de um material a partículas, por trituração ou moagem.*
+*6.* *'Cominuição' — Processo de redução de um material a partículas, por trituração ou moagem.*
 
-7. *'Solidificação em extração com enregelamento' — Processo destinado a 'solidificar rapidamente' e a extrair um produto ligado em forma de tira pela introdução de um pequeno segmento de um bloco rotativo refrigerado no banho de uma liga metálica fundida.*
+*7.* *'Solidificação em extração com enregelamento' — Processo destinado a 'solidificar rapidamente' e a extrair um produto ligado em forma de tira pela introdução de um pequeno segmento de um bloco rotativo refrigerado no banho de uma liga metálica fundida.*
 
-8. *'Obtenção de ligas por meios mecânicos' — Processo de obtenção de ligas resultante da ligação, fratura e nova ligação de pós elementares e de pós de ligas-mãe, por impacto mecânico. Podem incorporar-se partículas não metálicas na liga recorrendo à adição de pós apropriados.*
+*8.* *'Obtenção de ligas por meios mecânicos' — Processo de obtenção de ligas resultante da ligação, fratura e nova ligação de pós elementares e de pós de ligas-mãe, por impacto mecânico. Podem incorporar-se partículas não metálicas na liga recorrendo à adição de pós apropriados.*
 
-9. *'Atomização por plasma' — Processo destinado a transformar um vazamento ou metal sólido em gotículas com um diâmetro igual ou inferior a 500 μm mediante a utilização de tochas de plasma num ambiente de gás inerte.*
+*9.* *'Atomização por plasma' — Processo destinado a transformar um vazamento ou metal sólido em gotículas com um diâmetro igual ou inferior a 500 μm mediante a utilização de tochas de plasma num ambiente de gás inerte.*
 
-10. *Para efeitos das Notas Técnicas de 1C002, 'solidificar rapidamente' é um processo que envolve a solidificação de um material fundido a velocidades de arrefecimento superiores a 1 000 K/s.*
+*10.* *Para efeitos das Notas Técnicas de 1C002, 'solidificar rapidamente' é um processo que envolve a solidificação de um material fundido a velocidades de arrefecimento superiores a 1 000 K/s.*
 
-1C003Metais magnéticos, de todos os tipos e em todas as formas, com qualquer das seguintes características:
+1C003 Metais magnéticos, de todos os tipos e em todas as formas, com qualquer das seguintes características:
 
 a. Permeabilidade relativa inicial igual ou superior a 120 000 e espessura igual ou inferior a 0,05 mm;
 
@@ -702,7 +720,7 @@ a. Permeabilidade relativa inicial igual ou superior a 120 000 e espessura igual
 
 b. Ligas magnetostritivas com qualquer das seguintes características:
 
-1. Magnetostrição de saturação superior a 5 × 10^–4^; ou
+1. Magnetostrição de saturação superior a 5 × 10^-4^; ou
 
 2. Fator de acoplamento magnetomecânico (k) superior a 0,8; ou
 
@@ -716,11 +734,11 @@ c. Bandas de liga amorfa ou 'nanocristalina' com todas as seguintes característ
 
 a. Espessura igual ou inferior a 0,02 mm; ou
 
-b. Resistividade elétrica igual ou superior a 2 × 10^–4^ ohm cm.
+b. Resistividade elétrica igual ou superior a 2 × 10^-4^ ohm cm.
 
 *Para efeitos de 1C003.c., por materiais 'nanocristalinos' entendem-se os materiais com cristais de granulometria igual ou inferior a 50 nm, determinada por difração aos raios X.*
 
-1C004Ligas de urânio e titânio ou ligas de tungsténio com "matriz" à base de ferro, níquel ou cobre, com todas as seguintes características:
+1C004 Ligas de urânio e titânio ou ligas de tungsténio com "matriz" à base de ferro, níquel ou cobre, com todas as seguintes características:
 
 a. Densidade superior a 17,5 g/cm^3^;
 
@@ -730,25 +748,25 @@ c. Tensão de rotura à tração superior a 1 270 MPa; e
 
 d. Alongamento superior a 8 %.
 
-1C005Condutores de materiais "compósitos""supercondutores", com comprimentos superiores a 100 m ou massa superior a 100 g, como se segue:
+1C005 Condutores de materiais "compósitos" "supercondutores", com comprimentos superiores a 100 m ou massa superior a 100 g, como se segue:
 
-a. "Compósitos""supercondutores" com um ou mais 'filamentos' de nióbio-titânio, com todas as seguintes características:
+a. "Compósitos" "supercondutores" com um ou mais 'filamentos' de nióbio-titânio, com todas as seguintes características:
 
 1. Integrados numa "matriz" que não seja de cobre ou de uma mistura à base de cobre; e
 
-2. Com uma secção transversal de área inferior a 0,28 × 10^–4^ mm^2^ (6 μm de diâmetro no caso de 'filamentos' de secção circular);
+2. Com uma secção transversal de área inferior a 0,28 × 10^-4^ mm^2^ (6 μm de diâmetro no caso de 'filamentos' de secção circular);
 
-b. Condutores de materiais "compósitos""supercondutores", constituídos por um ou mais 'filamentos'"supercondutores" que não sejam de nióbio-titânio, com todas as seguintes características:
+b. Condutores de materiais "compósitos" "supercondutores", constituídos por um ou mais 'filamentos' "supercondutores" que não sejam de nióbio-titânio, com todas as seguintes características:
 
-1. "Temperatura crítica", a indução magnética nula, superior a 9,85 K (– 263,31 °C); e
+1. "Temperatura crítica", a indução magnética nula, superior a 9,85 K (263,31 °C); e
 
-2. Que permaneçam no estado "supercondutor" à temperatura de 4,2 K (– 268,96 °C), quando expostos a um campo magnético orientado em qualquer direção perpendicular ao eixo longitudinal do condutor e correspondente a uma indução magnética de 12 T com uma densidade de corrente crítica superior a 1 750 A/mm^2^ na secção transversal do condutor;
+2. Que permaneçam no estado "supercondutor" à temperatura de 4,2 K (268,96 °C), quando expostos a um campo magnético orientado em qualquer direção perpendicular ao eixo longitudinal do condutor e correspondente a uma indução magnética de 12 T com uma densidade de corrente crítica superior a 1 750 A/mm^2^ na secção transversal do condutor;
 
-c. Condutores de materiais "compósitos""supercondutores", constituídos por um ou mais 'filamentos'"supercondutores" que permaneçam no estado "supercondutor" a uma temperatura superior a 115 K (– 158,16 °C).
+c. Condutores de materiais "compósitos" "supercondutores", constituídos por um ou mais 'filamentos' "supercondutores" que permaneçam no estado "supercondutor" a uma temperatura superior a 115 K (158,16 °C).
 
 *Para efeitos de 1C005, os 'filamentos' podem ter a forma de fio, cilindro, película, fita ou banda.*
 
-1C006Fluidos e produtos lubrificantes, como se segue:
+1C006 Fluidos e produtos lubrificantes, como se segue:
 
 a. Não utilizado;
 
@@ -788,7 +806,7 @@ d. Perfluoroalcanos;
 
 *Nota:* *1C006.d. não abrange materiais especificados e embalados como medicamentos.*
 
-1C007Pós cerâmicos, materiais "compósitos" de "matriz" cerâmica e 'materiais precursores', como se segue:
+1C007 Pós cerâmicos, materiais "compósitos" de "matriz" cerâmica e 'materiais precursores', como se segue:
 
 *N.B.* *VER TAMBÉM 1C107.*
 
@@ -838,7 +856,7 @@ f. Não utilizado.
 
 *Para efeitos de 1C007, os 'materiais precursores' são materiais poliméricos ou metalo-orgânicos para fins especiais utilizados para a "produção" de carboneto de silício, nitreto de silício, ou de materiais cerâmicos com silício, carbono e azoto.*
 
-1C008Polímeros não fluorados, como se segue:
+1C008 Polímeros não fluorados, como se segue:
 
 a. Imidas, como se segue:
 
@@ -868,7 +886,7 @@ f. Poli(bifenilenoetersulfona) com uma 'temperatura de transição vítrea (Tg)'
 
 *2.* *Para efeitos dos materiais termoendurecíveis especificados em 1C008.a.2. e dos materiais especificados em 1C008.a.3., determina-se a 'temperatura de transição vítrea (Tg)' pelo método de flexão em 3 pontos descrito na norma ASTM D 7028-07 ou em norma nacional equivalente. O ensaio deve ser realizado utilizando um espécime de ensaio seco que tenha atingido um mínimo de 90 % do grau de cura, tal como especificado na norma ASTM E 2160-04 ou em norma nacional equivalente, e tenha sido curado através da combinação de processos normais de cura e pós-cura que produzem a maior Tg.*
 
-1C009Compostos fluorados não tratados, como se segue:
+1C009 Compostos fluorados não tratados, como se segue:
 
 a. Não utilizado;
 
@@ -876,7 +894,7 @@ b. Poli-imidas fluoradas com 10 % em massa, ou mais, de flúor combinado;
 
 c. Elastómeros de fosfazenos fluorados com 30 % em massa, ou mais, de flúor combinado.
 
-1C010"Materiais fibrosos ou filamentosos", como se segue:
+1C010 "Materiais fibrosos ou filamentosos", como se segue:
 
 *N.B.* *VER TAMBÉM 1C210 e 9C110.*
 
@@ -904,7 +922,7 @@ a. *Os "materiais fibrosos ou filamentosos" destinados à reparação de estrutu
 
 1. *Área não superior a 1 m^2^;*
 
-2. *Comprimento não superior a 2,5 m; e*
+2. *Comprimento não superior a 2,5 m;* *e*
 
 3. *Largura superior a 15 mm.*
 
@@ -970,7 +988,7 @@ a. *Os "materiais fibrosos ou filamentosos" de carbono impregnados em "matrizes"
 
 1. *Área não superior a 1 m^2^;*
 
-2. *Comprimento não superior a 2,5 m; e*
+2. *Comprimento não superior a 2,5 m;* *e*
 
 3. *Largura superior a 15 mm.*
 
@@ -980,13 +998,13 @@ b. *Os "materiais fibrosos ou filamentosos" de carbono triturados, moídos ou co
 
 *2.* *Para efeitos dos materiais especificados em 1C010.e.2., a 'temperatura de transição vítrea por Análise Mecânica Dinâmica (DMA Tg)' é determinada pelo método descrito na norma ASTM D 7028-07, ou em norma nacional equivalente, num espécime de ensaio seco. No caso dos materiais termoendurecidos, o grau de cura do espécime de ensaio seco deve ser de pelo menos 90 %, como definido na norma ASTM E 2160-04 ou em norma nacional equivalente.*
 
-1C011Metais e compostos, como se segue:
+1C011 Metais e compostos, como se segue:
 
 *N.B.* *VER TAMBÉM A LISTA DE MATERIAL DE GUERRA E 1C111.*
 
 a. Metais em partículas de granulometria inferior a 60 μm, esféricas, atomizadas, esferoidais, em palhetas ou moídas, fabricados a partir de material constituído por 99 % ou mais de zircónio, magnésio ou ligas destes metais;
 
-*Para efeitos de 1C011.a., o teor natural de háfnio no zircónio (normalmente de 2 % a 7 %) conta como zircónio.*
+*Nota Técnica:* *Para efeitos de 1C011.a., o teor natural de háfnio no zircónio (normalmente de 2 % a 7 %) conta como zircónio.*
 
 *Nota:* *Os metais ou ligas especificados em 1C011.a. são sempre controlados, quer se encontrem ou não encapsulados em alumínio, magnésio, zircónio ou berílio.*
 
@@ -1000,11 +1018,13 @@ b. Boro ou ligas de boro com uma granulometria igual ou inferior a 60 μm, como 
 
 c. Nitrato de guanidina (CAS 506-93-4);
 
-d. Nitroguanidina (NQ) (CAS 556-88-7).
+d. Nitroguanidina (NQ) (CAS 556-88-7);
+
+e. Pentafluoreto de iodo (CAS 7783-66-6);
 
 *N.B.* *Ver também a Lista de Material de Guerra para os pós metálicos misturados com outras substâncias para formar uma mistura formulada para fins militares.*
 
-1C012Materiais, como se segue:
+1C012 Materiais, como se segue:
 
 *Para efeitos de 1C012., estes materiais são normalmente utilizados para fontes de calor nucleares.*
 
@@ -1020,7 +1040,7 @@ b. Neptúnio-237 "previamente separado", sob qualquer forma.
 
 *Nota:* *1C012.b. não abrange exportações com um teor de neptúnio-237 igual ou inferior a 1 g.*
 
-1C101Materiais e dispositivos que reduzam parâmetros de deteção, como a refletividade ao radar e as assinaturas no ultravioleta/infravermelho e acústicas, não especificados em 1C001 e utilizáveis em 'mísseis', subsistemas de "mísseis", ou veículos aéreos não tripulados especificados em 9A012 ou 9A112.a.
+1C101 Materiais e dispositivos que reduzam parâmetros de deteção, como a refletividade ao radar e as assinaturas no ultravioleta/infravermelho e acústicas, não especificados em 1C001 e utilizáveis em 'mísseis', subsistemas de "mísseis", ou veículos aéreos não tripulados especificados em 9A012 ou 9A112.a.
 
 *Nota 1:* *1C101 abrange:*
 
@@ -1032,9 +1052,9 @@ b. *Revestimentos, incluindo tintas, especialmente concebidos para uma refletivi
 
 *Em 1C101, por 'mísseis' entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
-1C102Materiais de carbono-carbono pirolisado ressaturado concebidos para os veículos lançadores espaciais especificados em 9A004 ou para os foguetes-sonda especificados em 9A104.
+1C102 Materiais de carbono-carbono pirolisado ressaturado concebidos para os veículos lançadores espaciais especificados em 9A004 ou para os foguetes-sonda especificados em 9A104.
 
-1C107Grafite e materiais cerâmicos com exceção dos especificados em 1C007, como se segue:
+1C107 Grafite e materiais cerâmicos com exceção dos especificados em 1C007, como se segue:
 
 a. Grafites de grão fino, com uma densidade aparente igual ou superior a 1,72 g/cm^3^, medida a 288 K (15 °C), e com uma granulometria igual ou inferior a 100 μm, utilizáveis em tubeiras de foguetes e em pontas de ogiva de veículos de reentrada, que possam ser utilizados para o fabrico de qualquer dos seguintes produtos:
 
@@ -1084,7 +1104,7 @@ f. Materiais compósitos cerâmicos maquináveis de base, consistindo numa matri
 
 10. *Carboneto de tântalo (TaC).*
 
-1C111Propelentes e produtos químicos constituintes de propelentes, exceto os especificados em 1C011, como se segue:
+1C111 Propelentes e produtos químicos constituintes de propelentes, exceto os especificados em 1C011, como se segue:
 
 a. Substâncias propulsoras:
 
@@ -1158,7 +1178,7 @@ n. Diperclorato de hidrazínio (CAS 13812-39-0);
 
 o. Nitrato de metil-hidrazina (MHN) (CAS 29674-96-2);
 
-p. 1,1-Nitrato de dietil-hidrazina (DEHN)/1,2-Nitrato de dietil-hidrazina (DEHN) (CAS 363453-17-2);
+p. 1,1-Nitrato de dietil-hidrazina (DEHN) / 1,2-Nitrato de dietil-hidrazina (DEHN) (CAS 363453-17-2);
 
 q. Nitrato de 3,6-di-hidrazino tetrazina (nitrato de 1,4-di-hidrazina) (DHTN);
 
@@ -1248,7 +1268,7 @@ d. 'Propelentes gel', exceto os especificados na Lista de Material de Guerra, es
 
 *Nota:* *No que se refere aos propelentes e aos produtos químicos constituintes de propelentes não especificados em 1C111, ver a Lista de Material de Guerra.*
 
-1C116Aços maraging, utilizáveis em 'mísseis', com todas as seguintes características:
+1C116 Aços maraging, utilizáveis em 'mísseis', com todas as seguintes características:
 
 *N.B.* *VER TAMBÉM 1C216.*
 
@@ -1266,17 +1286,17 @@ b. Em qualquer das seguintes formas:
 
 *Os aços maraging são ligas de ferro:*
 
-1. *Normalmente caracterizadas por um elevado teor de níquel e baixo teor de carbono e pela utilização de outros elementos de liga ou de precipitados para promover o reforço e o endurecimento por envelhecimento da liga; e*
+*1.* *Normalmente caracterizadas por um elevado teor de níquel e baixo teor de carbono e pela utilização de outros elementos de liga ou de precipitados para promover o reforço e o endurecimento por envelhecimento da liga; e*
 
-2. *Submetidas a ciclos de tratamento térmico para facilitar o processo de transformação martensítica (fase de recozimento da solução) e, subsequentemente, endurecidas por envelhecimento (fase endurecida de precipitação).*
+*2.* *Submetidas a ciclos de tratamento térmico para facilitar o processo de transformação martensítica (fase de recozimento da solução) e, subsequentemente, endurecidas por envelhecimento (fase endurecida de precipitação).*
 
 *Em 1C116, por 'mísseis' entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
-1C117Materiais para o fabrico de componentes de 'mísseis', como se segue:
+1C117 Materiais para o fabrico de componentes de 'mísseis', como se segue:
 
-a. Tungsténio e ligas na forma de partículas com teor de tungsténio igual ou superior a 97 %, em massa, e granulometria igual ou inferior a 50 × 10^–6^ m (50 μm);
+a. Tungsténio e ligas na forma de partículas com teor de tungsténio igual ou superior a 97 %, em massa, e granulometria igual ou inferior a 50 × 10^-6^ m (50 μm);
 
-b. Molibdénio e ligas na forma de partículas com teor de molibdénio igual ou superior a 97 %, em massa, e granulometria igual ou inferior a 50 × 10^–6^ m (50 μm);
+b. Molibdénio e ligas na forma de partículas com teor de molibdénio igual ou superior a 97 %, em massa, e granulometria igual ou inferior a 50 × 10^-6^ m (50 μm);
 
 c. Materiais de tungsténio sob a forma sólida com todas as seguintes características:
 
@@ -1298,7 +1318,7 @@ c. Blocos de dimensões iguais ou superiores a 120 × 120 × 50 mm.
 
 *Em 1C117, por 'mísseis' entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
-1C118Aço inoxidável duplex estabilizado ao titânio (Ti-DSS), com todas as seguintes características:
+1C118 Aço inoxidável duplex estabilizado ao titânio (Ti-DSS), com todas as seguintes características:
 
 a. Com todas as seguintes características:
 
@@ -1316,7 +1336,7 @@ b. Em qualquer das seguintes formas:
 
 3. Tubos de diâmetro exterior igual ou superior a 600 mm e espessura igual ou inferior a 3 mm.
 
-1C202Ligas não especificadas em 1C002.b.3. ou b.4., como se segue:
+1C202 Ligas não especificadas em 1C002.b.3. ou b.4., como se segue:
 
 a. Ligas de alumínio com ambas as seguintes características:
 
@@ -1332,7 +1352,7 @@ b. Ligas de titânio com ambas as seguintes características:
 
 *A expressão ligas 'capazes de' aplica-se às ligas antes ou depois do tratamento térmico.*
 
-1C210'Materiais fibrosos ou filamentosos' ou pré-impregnados, exceto os especificados em 1C010.a.,.b. ou.e., como se segue:
+1C210 'Materiais fibrosos ou filamentosos' ou pré-impregnados, exceto os especificados em 1C010.a.,.b. ou.e., como se segue:
 
 a. 'Materiais fibrosos ou filamentosos' de carbono ou de aramida com uma das seguintes características:
 
@@ -1354,19 +1374,19 @@ c. "Fios", "mechas", "bandas" ou "cabos de fibras (*tows*)" contínuos impregnad
 
 *Nota:* *Em 1C210, os 'materiais fibrosos ou filamentosos' restringem-se a "monofilamentos", "fios", "mechas", "bandas" ou "cabos de fibras (tows)" contínuos.*
 
-1C216Aços maraging não abrangidos por 1C116, 'capazes de' uma tensão de rotura à tração igual ou superior a 1 950 MPa a 293 K (20 °C).
+1C216 Aços maraging não abrangidos por 1C116, 'capazes de' uma tensão de rotura à tração igual ou superior a 1 950 MPa a 293 K (20 °C).
 
 *Nota:* *1C216 não abrange formas em que todas as dimensões lineares sejam iguais ou inferiores a 75 mm.*
 
 *A expressão aços maraging 'capazes de' aplica-se aos aços maraging antes ou depois do tratamento térmico.*
 
-1C225Boro enriquecido no isótopo boro-10 (^10^B) de modo a apresentar uma abundância isotópica superior à natural, sob as seguintes formas: boro elementar, compostos e misturas com boro, e produtos, resíduos ou sucata de qualquer destes materiais.
+1C225 Boro enriquecido no isótopo boro-10 (^10^B) de modo a apresentar uma abundância isotópica superior à natural, sob as seguintes formas: boro elementar, compostos e misturas com boro, e produtos, resíduos ou sucata de qualquer destes materiais.
 
 *Nota:* *Em 1C225, as misturas com boro incluem os materiais com adição de boro.*
 
 *A abundância isotópica natural do boro-10 é de aproximadamente 18,5 %, em massa (20 átomos em cada cem).*
 
-1C226Tungsténio, carboneto de tungsténio e ligas com mais de 90 %, em massa, de tungsténio, exceto os especificados em 1C117, com ambas as seguintes características:
+1C226 Tungsténio, carboneto de tungsténio e ligas com mais de 90 %, em massa, de tungsténio, exceto os especificados em 1C117, com ambas as seguintes características:
 
 a. Em formas de simetria cilíndrica oca (incluindo segmentos cilíndricos) de diâmetro interior compreendido entre 100 mm e 300 mm; e
 
@@ -1374,25 +1394,25 @@ b. Massa superior a 20 kg.
 
 *Nota:* *1C226 não abrange peças especialmente concebidas para utilização como pesos ou colimadores de raios gama.*
 
-1C227Cálcio com ambas as seguintes características:
+1C227 Cálcio com ambas as seguintes características:
 
 a. Menos de 1 000 ppm, em massa, de impurezas metálicas que não magnésio; e
 
 b. Menos de 10 ppm, em massa, de boro.
 
-1C228Magnésio com ambas as seguintes características:
+1C228 Magnésio com ambas as seguintes características:
 
 a. Menos de 200 ppm, em massa, de impurezas metálicas que não cálcio; e
 
 b. Menos de 10 ppm, em massa, de boro.
 
-1C229Bismuto com ambas as seguintes características:
+1C229 Bismuto com ambas as seguintes características:
 
 a. Grau de pureza de 99,99 %, em massa, ou superior; e
 
 b. Menos de 10 ppm, em massa, de prata.
 
-1C230Berílio metálico, ligas com mais de 50 %, em massa, de berílio, compostos de berílio e produtos, resíduos ou sucata destes materiais, exceto os especificados na Lista de Material de Guerra.
+1C230 Berílio metálico, ligas com mais de 50 %, em massa, de berílio, compostos de berílio e produtos, resíduos ou sucata destes materiais, exceto os especificados na Lista de Material de Guerra.
 
 *N.B.* *VER TAMBÉM A LISTA DE MATERIAL DE GUERRA.*
 
@@ -1404,27 +1424,27 @@ b. *Peças de óxidos em formas manufaturadas ou semimanufaturadas, especialment
 
 c. *Berilo (silicato de berílio e alumínio) sob a forma de esmeraldas ou águas-marinhas.*
 
-1C231Háfnio metálico, ligas de háfnio com mais de 60 %, em massa, de háfnio, compostos de háfnio com mais de 60 %, em massa, de háfnio e produtos, resíduos ou sucata destes materiais.
+1C231 Háfnio metálico, ligas de háfnio com mais de 60 %, em massa, de háfnio, compostos de háfnio com mais de 60 %, em massa, de háfnio e produtos, resíduos ou sucata destes materiais.
 
-1C232Hélio-3 (^3^He), misturas que contenham hélio-3 e produtos ou dispositivos com qualquer destes materiais.
+1C232 Hélio3 (^3^He), misturas que contenham hélio-3 e produtos ou dispositivos com qualquer destes materiais.
 
 *Nota:* *1C232 não abrange produtos ou dispositivos que contenham menos de 1 g de hélio-3.*
 
-1C233Lítio enriquecido no isótopo lítio-6 (^6^Li) de modo a apresentar uma abundância isotópica superior à natural e produtos ou dispositivos que contenham lítio enriquecido, sob as seguintes formas: lítio elementar, ligas, compostos e misturas com lítio, e produtos, resíduos ou sucata de qualquer destes materiais.
+1C233 Lítio enriquecido no isótopo lítio-6 (^6^Li) de modo a apresentar uma abundância isotópica superior à natural e produtos ou dispositivos que contenham lítio enriquecido, sob as seguintes formas: lítio elementar, ligas, compostos e misturas com lítio, e produtos, resíduos ou sucata de qualquer destes materiais.
 
 *Nota:* *1C233 não abrange os dosímetros de termoluminescência.*
 
 *A abundância isotópica natural do lítio-6 é de aproximadamente 6,5 %, em massa (7,5 átomos em cada cem).*
 
-1C234Zircónio com um teor de háfnio inferior a 1 parte de háfnio para 500 partes de zircónio, em massa, sob as seguintes formas: metal, ligas com mais de 50 %, em massa, de zircónio, compostos de zircónio, e produtos, resíduos ou sucata de qualquer destes materiais, não especificados em 0A001.f.
+1C234 Zircónio com um teor de háfnio inferior a 1 parte de háfnio para 500 partes de zircónio, em massa, sob as seguintes formas: metal, ligas com mais de 50 %, em massa, de zircónio, compostos de zircónio, e produtos, resíduos ou sucata de qualquer destes materiais, não especificados em 0A001.f.
 
 *Nota:* *1C234 não abrange o zircónio sob a forma de folhas de espessura igual ou inferior a 0,10 mm.*
 
-1C235Trítio, compostos de trítio e misturas com trítio nas quais a razão entre o trítio e o hidrogénio, em termos de número de átomos, exceda 1:1 000, e produtos ou dispositivos que contenham qualquer destes materiais.
+1C235 Trítio, compostos de trítio e misturas com trítio nas quais a razão entre o trítio e o hidrogénio, em termos de número de átomos, exceda 1:1 000, e produtos ou dispositivos que contenham qualquer destes materiais.
 
 *Nota:* *1C235 não abrange produtos ou dispositivos que contenham menos de 1,48 × 10^3^ GBq (40 Ci) de trítio.*
 
-1C236'Radionuclídeos' adequados para fazer fontes neutrónicas com base em reação alpha-n, não especificados em 0C001 e 1C012.a., sob as seguintes formas:
+1C236 'Radionuclídeos' adequados para fazer fontes neutrónicas com base em reação alpha-n, não especificados em 0C001 e 1C012.a., sob as seguintes formas:
 
 a. Elementar;
 
@@ -1464,7 +1484,7 @@ d. Produtos ou dispositivos que contenham qualquer destes materiais.
 
 — *Plutónio-238 (^238^Pu)*
 
-— *Polónio-208 (^208^Po)*
+— *Polónio-208 ( ^208^Po)*
 
 — *Polónio-209 (^209^Po)*
 
@@ -1480,7 +1500,7 @@ d. Produtos ou dispositivos que contenham qualquer destes materiais.
 
 — *Urânio-232 (^232^U)*
 
-1C237Rádio-226 (^226^Ra), ligas de rádio-226, compostos de rádio-226, misturas com rádio-226 ou produtos ou dispositivos que contenham qualquer destes materiais.
+1C237 Rádio226 (^226^Ra), ligas de rádio-226, compostos de rádio-226, misturas com rádio-226 ou produtos ou dispositivos que contenham qualquer destes materiais.
 
 *Nota:* *1C237 não abrange:*
 
@@ -1488,11 +1508,11 @@ a. *Aplicadores médicos;*
 
 b. *Produtos ou dispositivos que contenham menos de 0,37 GBq (10 milicuries) de rádio-226.*
 
-1C238Trifluoreto de cloro (ClF3).
+1C238 Trifluoreto de cloro (ClF3).
 
-1C239Produtos altamente explosivos não especificados na Lista de Material de Guerra, ou substâncias ou misturas com mais de 2 %, em massa, desses explosivos, de densidade cristalina superior a 1,8 g/cm^3^ e com uma velocidade de detonação superior a 8 000 m/s.
+1C239 Produtos altamente explosivos não especificados na Lista de Material de Guerra, ou substâncias ou misturas com mais de 2 %, em massa, desses explosivos, de densidade cristalina superior a 1,8 g/cm^3^ e com uma velocidade de detonação superior a 8 000 m/s.
 
-1C240Pó de níquel e níquel metálico poroso, salvo os especificados em 0C005, como se segue:
+1C240 Pó de níquel e níquel metálico poroso, salvo os especificados em 0C005, como se segue:
 
 a. Pó de níquel com ambas as seguintes características:
 
@@ -1510,13 +1530,13 @@ b. *Folhas simples de níquel poroso com uma área igual ou inferior a 1 000 cm^
 
 *1C240.b. refere-se a metal poroso formado por compactação e sinterização dos materiais especificados em 1C240.a. por forma a obter um material metálico com poros finos interligados em toda a estrutura.*
 
-1C241Rénio e ligas com 90 % ou mais, em massa, de rénio; e ligas de rénio e tungsténio contendo 90 % ou mais, em massa, de qualquer combinação de rénio e tungsténio, exceto as especificadas em 1C226, com ambas as seguintes características:
+1C241 Rénio e ligas com 90 % ou mais, em massa, de rénio; e ligas de rénio e tungsténio contendo 90 % ou mais, em massa, de qualquer combinação de rénio e tungsténio, exceto as especificadas em 1C226, com ambas as seguintes características:
 
 a. Em formas de simetria cilíndrica oca (incluindo segmentos cilíndricos) de diâmetro interior compreendido entre 100 e 300 mm; e
 
 b. Massa superior a 20 kg.
 
-1C350Produtos químicos que podem ser utilizados como precursores de agentes químicos tóxicos, dos seguintes tipos, bem como as "misturas químicas" que contenham um ou vários desses produtos:
+1C350 Produtos químicos que podem ser utilizados como precursores de agentes químicos tóxicos, dos seguintes tipos, bem como as "misturas químicas" que contenham um ou vários desses produtos:
 
 *N.B.* *VER TAMBÉM A LISTA DE MATERIAL DE GUERRA E 1C450.*
 
@@ -1564,7 +1584,7 @@ b. Massa superior a 20 kg.
 
 22. Dicloreto de etilfosfonilo (CAS 1066-50-8);
 
-23. No que se refere ao difluoreto de etilfosfonilo (CAS 753-98-0), VER A LISTA DE MATERIAL DE GUERRA;
+23. No que se refere ao difluoreto de etilfosfonilo (CAS 753-980), VER A LISTA DE MATERIAL DE GUERRA;
 
 24. Fluoreto de hidrogénio (CAS 7664-39-3);
 
@@ -1572,7 +1592,7 @@ b. Massa superior a 20 kg.
 
 26. Dicloreto de metilfosfinilo (CAS 676-83-5);
 
-27. N,N-Di-isopropil-ß-aminoetanol (2-(N,N-Di-isopropilamino)etanol) (CAS 96-80-0);
+27. N,N-Di-isopropil-ß-aminoetanol (2-(N,N-Di-isopropilamino)etanol) (CAS 96-800);
 
 28. Álcool pinacolílico (CAS 464-07-3);
 
@@ -1584,7 +1604,7 @@ b. Massa superior a 20 kg.
 
 32. Ácido benzílico (CAS 76-93-7);
 
-33. Metilfosfonito de dietilo (CAS 15715-41-0);
+33. Metilfosfonito de dietilo (CAS 15715-410);
 
 34. Etilfosfonato de dimetilo (CAS 6163-75-3);
 
@@ -1622,7 +1642,7 @@ b. Massa superior a 20 kg.
 
 51. Monocloreto de enxofre (CAS 10025-67-9);
 
-52. Dicloreto de enxofre (CAS 10545-99-0);
+52. Dicloreto de enxofre (CAS 10545-990);
 
 53. Cloridrato de trietanolamina (CAS 637-39-8);
 
@@ -1632,7 +1652,7 @@ b. Massa superior a 20 kg.
 
 56. Metilfosfonato de dietilo (CAS 683-08-9);
 
-57. Dicloreto de N,N-Dimetilaminofosforilo (CAS 677-43-0);
+57. Dicloreto de N,N-Dimetilaminofosforilo (CAS 677-430);
 
 58. Fosfito de tri-isopropilo (CAS 116-17-6);
 
@@ -1696,17 +1716,19 @@ b. Massa superior a 20 kg.
 
 88. N,N-Dietil-isobutanamidina (CAS 1342789-47-2);
 
-89. N,N-Dipropil-isobutanamidina (CAS 1342700-45-1).
+89. N,N-Dipropil-isobutanamidina (CAS 1342700-45-1);
+
+90. Metildietanolamina (CAS 142-84-7).
 
 *Nota 1:* *Para as exportações para os "Estados não Partes na Convenção sobre as Armas Químicas", 1C350 não abrange as "misturas químicas" que contenham uma ou várias das substâncias químicas especificadas em 1C350.1,.3,.5,.11,.12,.13,.17,.18,.21,.22,.26,.27,.28,.31,.32,.33,.34,.35,.36,.54,.55,.56,.57,.63 e.65 em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 10 %, em massa, da mistura.*
 
 *Nota 2:* *Para as exportações para os "Estados Partes na Convenção sobre as Armas Químicas", 1C350 não abrange as "misturas químicas" que contenham uma ou várias das substâncias químicas especificadas em 1C350.1,.3,.5,.11,.12,.13,.17,.18,.21,.22,.26,.27,.28,.31,.32,.33,.34,.35,.36,.54,.55,.56,.57,.63 e.65 em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 30 %, em massa, da mistura.*
 
-*Nota 3:* *1C350 não abrange as "misturas químicas" que contenham uma ou várias das substâncias químicas especificadas em 1C350.2,.6,.7,.8,.9,.10,.14,.15,.16,.19,.20,.24,.25,.30,.37,.38,.39,.40,.41,.42,.43,.44,.45,.46,.47,.48,.49,.50,.51,.52,.53,.58,.59,.60,.61,.62,.64,.66,.67,.68,.69,.70,.71,.72,.73,.74,.75,.76,.77,.78,.79,.80,.81,.82,.83,.84,.85,.86,.87,.88 e.89 em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 30 %, em massa, da mistura.*
+*Nota 3:* *1C350 não abrange as "misturas químicas" que contenham uma ou várias das substâncias químicas especificadas em 1C350.2,.6,.7,.8,.9,.10,.14,.15,.16,.19,.20,.24,.25,.30,.37,.38,.39,.40,.41,.42,.43,.44,.45,.46,.47,.48,.49,.50,.51,.52,.53,.58,.59,.60,.61,.62,.64,.66,.67,.68,.69,.70,.71,.72,.73,.74,.75,.76,.77,.78,.79,.80,.81,.82,.83,.84,.85,.86,.87,.88,.89 e.90 em que nenhuma das substâncias especificadas tomada isoladamente constitua mais de 30 %, em massa, da mistura.*
 
 *Nota 4:* *1C350 não abrange os produtos identificados como bens de consumo acondicionados para venda a retalho para uso pessoal ou acondicionados para uso individual.*
 
-1C351Agentes patogénicos para o homem e para os animais e "toxinas", como se segue:
+1C351 Agentes patogénicos para o homem e para os animais e "toxinas", como se segue:
 
 a. Vírus, naturais, melhorados ou modificados, quer sob a forma de "culturas vivas isoladas", quer sob a forma de materiais, incluindo materiais vivos, deliberadamente inoculados ou contaminados com essas culturas, como se segue:
 
@@ -1840,13 +1862,13 @@ b. Não utilizado;
 
 c. Bactérias, naturais, melhoradas ou modificadas, quer sob a forma de "culturas vivas isoladas", quer sob a forma de materiais, incluindo materiais vivos, deliberadamente inoculados ou contaminados com essas culturas, como se segue:
 
-1. Bacillus anthracis;
+1. *Bacillus anthracis*;
 
-2. Brucella abortus;
+2. *Brucella abortus*;
 
-3. Brucella melitensis;
+3. *Brucella melitensis*;
 
-4. Brucella suis;
+4. *Brucella suis*;
 
 5. *Burkholderia mallei* (*Pseudomonas mallei*);
 
@@ -1858,33 +1880,33 @@ c. Bactérias, naturais, melhoradas ou modificadas, quer sob a forma de "cultura
 
 9. *Clostridium baratii*, estirpes produtoras de neurotoxina botulínica;
 
-10. Clostridium botulinum;
+10. *Clostridium botulinum;*
 
 11. *Clostridium butyricum*, estirpes produtoras de neurotoxina botulínica;
 
 12. Tipos produtores da toxina *clostridium perfringens epsilon*;
 
-13. Coxiella burnetii;
+13. *Coxiella burnetii*;
 
-14. Francisella tularensis;
+14. *Francisella tularensis*;
 
 15. *Mycoplasma capricolum* subespécie *capripneumoniae* (estirpe F38);
 
 16. *Mycoplasma mycoides* subespécie *mycoides SC* (pequena colónia);
 
-17. Rickettsia prowazekii;
+17. *Rickettsia prowazekii*;
 
 18. *Salmonella enterica* subespécie *enterica serovar Typhi* (*Salmonella typhi*);
 
 19. Escherichia coli produtora de toxina Shiga (STEC) dos serogrupos O26, O45, O103, O104, O111, O121, O145, O157 e outros serogrupos produtores de toxina Shiga;
 
-*Nota:* *A Escherichia coli produtora de toxina Shiga (STEC) inclui a E. coli entero-hemorrágica (EHEC), a E. Coli produtora de verotoxina (VTEC) e a E. Coli produtora de verocitotoxina (VTEC).*
+*A Escherichia coli produtora de toxina Shiga (STEC) inclui a E. coli entero-hemorrágica (EHEC), a E. Coli produtora de verotoxina (VTEC) e a E. Coli produtora de verocitotoxina (VTEC).*
 
-20. Shigella dysenteriae;
+20. *Shigella dysenteriae*;
 
-21. Vibrio cholerae;
+21. *Vibrio cholerae*;
 
-22. Yersinia pestis;
+22. *Yersinia pestis*;
 
 d. "Toxinas" e respetivas "subunidades de toxina", como se segue:
 
@@ -1932,7 +1954,9 @@ d. "Toxinas" e respetivas "subunidades de toxina", como se segue:
 
 22. Nodularinas;
 
-23. Palitoxinas.
+23. Palitoxinas;
+
+24. Neossaxitoxina (NEO).
 
 *Nota:* *1C351.d. não abrange as toxinas ou conotoxinas botulínicas sob a forma de produtos que satisfaçam todos os seguintes critérios:*
 
@@ -1950,7 +1974,7 @@ e. Fungos, naturais, melhorados ou modificados, quer sob a forma de "culturas vi
 
 *Nota:* *1C351 não abrange as "vacinas" nem as "imunotoxinas".*
 
-1C353'Elementos genéticos' e 'organismos geneticamente modificados', como se segue:
+1C353 'Elementos genéticos' e 'organismos geneticamente modificados', como se segue:
 
 a. Qualquer 'organismo geneticamente modificado' que contenha ou qualquer 'elemento genético' que codifique para qualquer um dos seguintes elementos:
 
@@ -1976,7 +2000,7 @@ b. Não utilizado.
 
 *Nota 2:* *1C353 não abrange as "vacinas".*
 
-1C354Agentes patogénicos para as plantas, como se segue:
+1C354 Agentes patogénicos para as plantas, como se segue:
 
 a. Vírus, naturais, melhorados ou modificados, quer sob a forma de "culturas vivas isoladas", quer sob a forma de materiais, incluindo materiais vivos, deliberadamente inoculados ou contaminados com essas culturas, como se segue:
 
@@ -1986,7 +2010,7 @@ a. Vírus, naturais, melhorados ou modificados, quer sob a forma de "culturas vi
 
 b. Bactérias, naturais, melhoradas ou modificadas, quer sob a forma de "culturas vivas isoladas", quer sob a forma de materiais deliberadamente inoculados ou contaminados com essas culturas, como se segue:
 
-1. Xanthomonas albilineans;
+1. *Xanthomonas albilineans*;
 
 2. *Xanthomonas citri pv. citri* (*Xanthomonas axonopodis pv. citri*, *Xanthomonas campestris pv. citri*);
 
@@ -2004,7 +2028,7 @@ c. Fungos, naturais, melhorados ou modificados, quer sob a forma de "culturas vi
 
 3. *Pseudocercospora ulei* (*Microcyclus ulei*, *Dothidella ulei*);
 
-4. *Puccinia graminis ssp. graminis var. graminis*/*Puccinia graminis ssp. graminis var. stakmanii* (*Puccinia graminis* [sinónimo: *Puccinia graminis f. sp. tritici*]);
+4. *Puccinia graminis ssp. graminis var. graminis* / *Puccinia graminis ssp. graminis var. stakmanii* (*Puccinia graminis* [sinónimo: *Puccinia graminis f. sp. tritici*]);
 
 5. *Puccinia striiformis* (sinónimo: *Puccinia glumarum*);
 
@@ -2012,15 +2036,15 @@ c. Fungos, naturais, melhorados ou modificados, quer sob a forma de "culturas vi
 
 7. *Peronosclerospora philippinensis* (*Peronosclerospora sacchari*);
 
-8. Sclerophthora rayssiae var. zeae;
+8. *Sclerophthora rayssiae var. zeae*;
 
-9. Synchytrium endobioticium;
+9. *Synchytrium endobioticium*;
 
-10. Tilletia indica;
+10. *Tilletia indica*;
 
-11. Thecaphora solani.
+11. *Thecaphora solani*.
 
-1C450Produtos químicos tóxicos e precursores de produtos químicos tóxicos, como se segue, e "misturas químicas" que contenham um ou vários desses produtos e precursores:
+1C450 Produtos químicos tóxicos e precursores de produtos químicos tóxicos, como se segue, e "misturas químicas" que contenham um ou vários desses produtos e precursores:
 
 *N.B.* *VER TAMBÉM 1C350, 1C351.d. E A LISTA DE MATERIAL DE GUERRA.*
 
@@ -2028,7 +2052,7 @@ a. Produtos químicos tóxicos, como se segue:
 
 1. Amitão: O,O-dietilo S-[2-(dietilamino)etilo] fosforotiolato (CAS 78-53-5) e correspondentes sais alquilados ou protonados;
 
-2. PFIB: 1,1,3,3,3-Pentafluoro-2(trifluorometil)-1-propeno (CAS 382-21-8);
+2. PFIB: 1,1,3,3,3-Pentafluoro2(trifluorometil)1-propeno (CAS 382-21-8);
 
 3. VER A LISTA DE MATERIAL DE GUERRA PARA BZ: Benzilato de 3-Quinoclidinilo (CAS 6581-06-2);
 
@@ -2060,17 +2084,17 @@ b. Precursores de produtos químicos tóxicos, como se segue:
 
 3. N,N-Dialquilo[metil, etil, ou propil (normal ou iso)] fosforamidatos de dialquilo[metil, etil, ou propil (normal ou iso)], com exceção do N,N-Dimetilfosforamidato de dietilo, que é especificado em 1C350;
 
-4. Cloretos de N,N-Dialquilo [metil, etil, ou propil (normal ou iso)]-2-aminoetilo e sais protonados correspondentes, com exceção do cloreto de N,N-Di-isopropil-(beta)-aminoetilo ou do cloreto de N,N-Di-isopropil-(beta)-aminoetilo na forma de cloridrato, que são especificados em 1C350;
+4. Cloretos de N,N-Dialquilo [metil, etil, ou propil (normal ou iso)]2-aminoetilo e sais protonados correspondentes, com exceção do cloreto de N,N-Di-isopropil-(beta)-aminoetilo ou do cloreto de N,N-Di-isopropil-(beta)-aminoetilo na forma de cloridrato, que são especificados em 1C350;
 
-5. N,N-Dialquilo [metil, etil ou propil (normal ou iso)]-2-aminoetanóis e correspondentes sais protonados, com exceção do N,N-Di-isopropil-(beta)-aminoetanol (CAS 96-80-0) e N,N-Dietilaminoetanol (CAS 100-37-8), que são especificados em 1C350;
+5. N,N-Dialquilo [metil, etil ou propil (normal ou iso)]2-aminoetanóis e correspondentes sais protonados, com exceção do N,N-Di-isopropil-(beta)-aminoetanol (CAS 96-80-0) e N,N-Dietilaminoetanol (CAS 100-37-8), que são especificados em 1C350;
 
 *Nota:* *1C450.b.5. não abrange:*
 
-a. *N,N-Dimetilaminoetanol (CAS 108-01-0) e correspondentes sais protonados;*
+a. *N,N-Dimetilaminoetanol (CAS 108-010) e correspondentes sais protonados;*
 
 b. *Sais protonados de N,N-Dietilaminoetanol (CAS 100-37-8);*
 
-6. N,N-Dialquilo [metil, etil, ou propil (normal ou iso)]-aminoetano-2-tiol e correspondentes sais protonados, com exceção do N,N-Di-isopropil-(beta)-aminoetanotiol (CAS 5842-07-9) e do cloridrato de N,N-Di-isopropilaminoetanotiol (CAS 41480-75-5), que são especificados em 1C350;
+6. N,N-Dialquilo [metil, etil, ou propil (normal ou iso)]-aminoetano2-tiol e correspondentes sais protonados, com exceção do N,N-Di-isopropil-(beta)-aminoetanotiol (CAS 5842-07-9) e do cloridrato de N,N-Di-isopropilaminoetanotiol (CAS 41480-75-5), que são especificados em 1C350;
 
 7. Ver 1C350 para a etildietanolamina (CAS 139-87-7);
 
@@ -2084,21 +2108,21 @@ b. *Sais protonados de N,N-Dietilaminoetanol (CAS 100-37-8);*
 
 *Nota 4:* *1C450 não abrange os produtos identificados como bens de consumo acondicionados para venda a retalho para uso pessoal ou acondicionados para uso individual.*
 
-1D001"*Software*" especialmente concebido ou modificado para o "desenvolvimento", a "produção" ou a "utilização" dos equipamentos especificados em 1B001 a 1B003.
+1D001 "*Software*" especialmente concebido ou modificado para o "desenvolvimento", a "produção" ou a "utilização" dos equipamentos especificados em 1B001 a 1B003.
 
-1D002"*Software*" para o "desenvolvimento" de laminados ou "compósitos" com "matriz" orgânica, metálica ou de carbono.
+1D002 "*Software*" para o "desenvolvimento" de laminados ou "compósitos" com "matriz" orgânica, metálica ou de carbono.
 
-1D003"*Software*" especialmente concebido ou modificado para permitir que equipamentos desempenhem as funções do equipamento especificado em 1A004.c. ou 1A004.d.
+1D003 "*Software*" especialmente concebido ou modificado para permitir que equipamentos desempenhem as funções do equipamento especificado em 1A004.c. ou 1A004.d.
 
-1D101"*Software*" especialmente concebido ou modificado para operação ou manutenção dos produtos especificados em 1B101, 1B102, 1B115, 1B117, 1B118 ou 1B119.
+1D101 "*Software*" especialmente concebido ou modificado para operação ou manutenção dos produtos especificados em 1B101, 1B102, 1B115, 1B117, 1B118 ou 1B119.
 
-1D103"*Software*" especialmente concebido para a análise de parâmetros de deteção reduzidos, como a refletividade ao radar e as assinaturas no ultravioleta/infravermelho e acústicas.
+1D103 "*Software*" especialmente concebido para a análise de parâmetros de deteção reduzidos, como a refletividade ao radar e as assinaturas no ultravioleta/infravermelho e acústicas.
 
-1D201"*Software*" especialmente concebido para a "utilização" dos produtos especificados em 1B201.
+1D201 "*Software*" especialmente concebido para a "utilização" dos produtos especificados em 1B201.
 
-1E001"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" ou a "produção" dos equipamentos ou materiais especificados em 1A002 a 1A005, 1A006.b., 1A007, 1B ou 1C.
+1E001 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" ou a "produção" dos equipamentos ou materiais especificados em 1A002 a 1A005, 1A006.b., 1A007, 1B ou 1C.
 
-1E002Outra "tecnologia", como se segue:
+1E002 Outra "tecnologia", como se segue:
 
 a. "Tecnologia" para o "desenvolvimento" ou a "produção" de polibenzotiazolos ou de polibenzoxazolos;
 
@@ -2144,18 +2168,18 @@ f. "Tecnologia" para a reparação das estruturas, laminados ou materiais "comp�
 
 g. "Bibliotecas" especialmente concebidas ou modificadas para permitir que equipamentos desempenhem as funções do equipamento especificado em 1A004.c. ou 1A004.d.
 
-1E101"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "utilização" dos produtos especificados em 1A102, 1B001, 1B101, 1B102, 1B115 a 1B119, 1C001, 1C101, 1C107, 1C111 a 1C118, 1D101 ou 1D103.
+1E101 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "utilização" dos produtos especificados em 1A102, 1B001, 1B101, 1B102, 1B115 a 1B119, 1C001, 1C101, 1C107, 1C111 a 1C118, 1D101 ou 1D103.
 
-1E102"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" do "*software*" especificado em 1D001, 1D101 ou 1D103.
+1E102 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" do "*software*" especificado em 1D001, 1D101 ou 1D103.
 
-1E103"Tecnologia" para a regulação da temperatura, da pressão ou da atmosfera em autoclaves ou hidroclaves utilizados na "produção" de materiais "compósitos" ou de materiais "compósitos" parcialmente transformados.
+1E103 "Tecnologia" para a regulação da temperatura, da pressão ou da atmosfera em autoclaves ou hidroclaves utilizados na "produção" de materiais "compósitos" ou de materiais "compósitos" parcialmente transformados.
 
-1E104"Tecnologia" para a "produção" de materiais obtidos por processos pirolíticos, formados em moldes, mandris ou outros substratos, a partir de gases precursores que se decomponham a temperaturas entre 1 573 K (1 300 °C) e 3 173 K (2 900 °C), sob pressões de 130 Pa a 20 kPa.
+1E104 "Tecnologia" para a "produção" de materiais obtidos por processos pirolíticos, formados em moldes, mandris ou outros substratos, a partir de gases precursores que se decomponham a temperaturas entre 1 573 K (1 300 °C) e 3 173 K (2 900 °C), sob pressões de 130 Pa a 20 kPa.
 
 *Nota:* *1E104 abrange a "tecnologia" utilizada na composição de gases precursores, e os programas e parâmetros de comando de caudais e de processos.*
 
-1E201"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "utilização" dos produtos especificados em 1A002, 1A007, 1A202, 1A225 a 1A227, 1B201, 1B225 a 1B235, 1C002.b.3. ou b.4., 1C010.b., 1C202, 1C210, 1C216, 1C225 a 1C241 ou 1D201.
+1E201 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "utilização" dos produtos especificados em 1A002, 1A007, 1A202, 1A225 a 1A227, 1B201, 1B225 a 1B235, 1C002.b.3. ou b.4., 1C010.b., 1C202, 1C210, 1C216, 1C225 a 1C241 ou 1D201.
 
-1E202"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" ou a "produção" dos produtos especificados em 1A007, 1A202 ou 1A225 a 1A227.
+1E202 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" ou a "produção" dos produtos especificados em 1A007, 1A202 ou 1A225 a 1A227.
 
-1E203"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" do "*software*" especificado em 1D201.
+1E203 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" do "*software*" especificado em 1D201.

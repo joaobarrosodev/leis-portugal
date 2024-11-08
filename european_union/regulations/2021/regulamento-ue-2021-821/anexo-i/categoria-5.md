@@ -1,4 +1,6 @@
-#### Categoria 5
+#### CATEGORIA 5 — TELECOMUNICAÇÕES E "SEGURANÇA DA INFORMAÇÃO"
+
+Parte 1 — **TELECOMUNICAÇÕES**
 
 *Nota 1:* *O estatuto de componentes, equipamentos de ensaio e de "produção" e "software" para os mesmos, especialmente concebidos para equipamentos ou sistemas de telecomunicações está definido na categoria 5, parte 1.*
 
@@ -6,7 +8,7 @@
 
 *Nota 2:* *Os "computadores digitais", equipamentos conexos ou "software", desde que essenciais para o funcionamento e suporte dos equipamentos de telecomunicações referidos nesta categoria, são considerados componentes de conceção especial, caso sejam os modelos normais habitualmente fornecidos pelo fabricante. Incluem-se aqui os sistemas informáticos para exploração, administração, manutenção, engenharia ou faturação.*
 
-**5A001Sistemas, equipamentos e componentes e acessórios de telecomunicações, como se segue:**
+5A001 Sistemas, equipamentos e componentes e acessórios de telecomunicações, como se segue:
 
 a. Quaisquer tipos de equipamentos de telecomunicações com qualquer das seguintes características, funções ou elementos:
 
@@ -14,7 +16,7 @@ a. Quaisquer tipos de equipamentos de telecomunicações com qualquer das seguin
 
 2. Especialmente reforçados para resistir a radiações gama, de neutrões ou de iões;
 
-3. Especialmente concebidos para funcionar a temperaturas abaixo de 218 K (– 55 °C); ou
+3. Especialmente concebidos para funcionar a temperaturas abaixo de 218 K (-55 °C); ou
 
 4. Especialmente concebidos para funcionar a temperaturas acima de 397 K (124 °C);
 
@@ -38,7 +40,7 @@ d. Utilizarem "*lasers*" ou díodos emissores de luz (LED) com um comprimento de
 
 a. Previsão e seleção automáticas de frequências e "débitos totais de transferência digital" por canal para otimização da transmissão; e
 
-b. Inclusão da configuração de um amplificador linear de potência com capacidade de tratamento simultâneo de sinais múltiplos, com uma potência de saída igual ou superior a 1 kW em bandas de frequências iguais ou superiores a 1,5 MHz mas inferiores a 30 MHz, ou igual ou superior a 250 W em bandas de frequências iguais ou superiores a 30 MHz mas não superiores a 87,5 MHz, sobre uma "largura de banda instantânea" de uma oitava ou mais e com uma taxa de harmónicas e distorção na saída melhor que -80 dB;
+b. Inclusão da configuração de um amplificador linear de potência com capacidade de tratamento simultâneo de sinais múltiplos, com uma potência de saída igual ou superior a 1 kW em bandas de frequências iguais ou superiores a 1,5 MHz mas inferiores a 30 MHz, ou igual ou superior a 250 W em bandas de frequências iguais ou superiores a 30 MHz mas não superiores a 87,5 MHz, sobre uma "largura de banda instantânea" de uma oitava ou mais e com uma taxa de harmónicas e distorção na saída inferior a (melhor que) -80 dB;
 
 3. Serem equipamentos de radiocomunicações que utilizem técnicas de "espetro alargado", incluindo técnicas de "saltos de frequência", não especificadas em 5A001.b.4. e com qualquer das seguintes características:
 
@@ -48,7 +50,7 @@ b. Largura de banda total de transmissão igual ou superior a 100 vezes a largur
 
 *Nota:* *5A001.b.3.b. não abrange os equipamentos de rádio especialmente concebidos para utilização com qualquer dos seguintes equipamentos:*
 
-a. *Sistemas de radiocomunicações celulares para uso civil; ou*
+a. *Sistemas de radiocomunicações celulares para uso civil;* *ou*
 
 b. *Estações terrestres do serviço fixo ou móvel por satélite para telecomunicações civis comerciais.*
 
@@ -72,7 +74,7 @@ d. Identificação dos sinais recebidos ou do tipo de emissor; ou
 
 *Nota:* *5A001.b.5. não abrange os equipamentos de rádio especialmente concebidos para utilização em sistemas de radiocomunicações celulares para uso civil.*
 
-*Para efeitos de 5A001.b.5.b., 'tempo de comutação de canais' é o tempo (isto é, demora) para mudar de uma frequência de receção para outra, para atingir a frequência de receção final especificada ou um valor situado entre ± 0,05 % da mesma. Os produtos com uma gama de frequências especificada inferior a ± 0,05 % da sua frequência central são definidos como incapazes de comutação de frequência de canal.*
+*Para efeitos de 5A001.b.5.b., 'tempo de comutação de canais' é o tempo (isto é, demora) para mudar de uma frequência de receção para outra, para atingir a frequência de receção final especificada ou um valor situado entre ±0,05 % da mesma. Os produtos com uma gama de frequências especificada inferior a ± 0,05 % da sua frequência central são definidos como incapazes de comutação de frequência de canal.*
 
 6. Utilizarem funções de "processamento de sinais" digital para fornecerem 'codificação vocal' com débitos inferiores a 700 bits/s.
 
@@ -82,9 +84,9 @@ d. Identificação dos sinais recebidos ou do tipo de emissor; ou
 
 c. Fibras óticas de comprimento superior a 500 m, especificadas pelo fabricante como capazes de suportar uma tensão à tração, em 'ensaios de avaliação', igual ou superior a 2 × 10^9^ N/m^2^;
 
-*N.B.:* *Para os cabos umbilicais subaquáticos, ver 8A002.a.3.*
+*N.B.*: *Para os cabos umbilicais subaquáticos, ver 8A002.a.3.*
 
-*Para efeitos de 5A001.c., 'ensaio de avaliação' são os ensaios de produção em linha ou fora de linha que aplicam dinamicamente uma tensão à tração previamente definida sobre uma fibra com comprimento de 0,5 a 3 m a uma velocidade de 2 a 5 m/s, aquando da sua passagem entre cabrestantes com cerca de 150 mm de diâmetro. A temperatura ambiente nominal é de 293 K (20 °C) e a humidade relativa é de 40 %. Podem ser utilizadas normas nacionais equivalentes na execução dos ensaios de avaliação.*
+*Para efeitos de 5A001.c., ‘ensaio de avaliação’ são os ensaios de produção em linha ou fora de linha que aplicam dinamicamente uma tensão à tração previamente definida sobre uma fibra com comprimento de 0,5 a 3 m a uma velocidade de 2 a 5 m/s, aquando da sua passagem entre cabrestantes com cerca de 150 mm de diâmetro. A temperatura ambiente nominal é de 293 K (20 °C) e a humidade relativa é de 40 %. Podem ser utilizadas normas nacionais equivalentes na execução dos ensaios de avaliação.*
 
 d. 'Antenas multielementos em fase eletronicamente orientáveis' como se segue:
 
@@ -102,7 +104,7 @@ d. 'Antenas multielementos em fase eletronicamente orientáveis' como se segue:
 
 a. *Sistemas de radiocomunicações celulares ou WLAN para uso civil;*
 
-b. *IEEE 802.15 ou HDMI sem fios; ou*
+b. *IEEE 802.15 ou HDMI sem fios;* *ou*
 
 c. *Estações terrestres do serviço fixo ou móvel por satélite para telecomunicações civis comerciais.*
 
@@ -134,7 +136,7 @@ c. Exploração das características específicas do protocolo de telecomunicaç
 
 a. *Equipamento especialmente concebido para a interceção de radiocomunicações móveis privadas analógicas (PMR), IEEE 802.11 WLAN;*
 
-b. *Equipamento concebido para os operadores de redes de telecomunicações móveis; ou*
+b. *Equipamento concebido para os operadores de redes de telecomunicações móveis;* *ou*
 
 c. *Equipamento concebido para o "desenvolvimento" ou a "produção" de equipamento ou sistemas de telecomunicações móveis.*
 
@@ -148,7 +150,7 @@ g. Sistemas de Localização Coerente Passiva (PCL) ou equipamentos especialment
 
 *Nota:* *5A001.g. não abrange nenhum dos seguintes equipamentos:*
 
-a. *Equipamento radioastronómico; ou*
+a. *Equipamento radioastronómico;* *ou*
 
 b. *Sistemas ou equipamento que exijam qualquer tipo de transmissão rádio a partir do alvo.*
 
@@ -182,11 +184,11 @@ b. Mapeamento da rede de relações de um indivíduo ou de um grupo de pessoas.
 
 a. *Efeitos de comercialização;*
 
-b. *Qualidade de serviço da rede (QoS); ou*
+b. *Qualidade de serviço da rede (QoS);* *ou*
 
 c. *Qualidade da experiência (QoE).*
 
-5A101Equipamentos de telemetria e telecomando, incluindo equipamentos utilizados no solo, concebidos ou modificados para 'mísseis'.
+5A101 Equipamentos de telemetria e telecomando, incluindo equipamentos utilizados no solo, concebidos ou modificados para 'mísseis'.
 
 *Em 5A101, por 'mísseis' entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
@@ -196,9 +198,9 @@ a. *Equipamentos concebidos ou modificados para veículos aéreos tripulados ou 
 
 b. *Equipamento instalado no solo concebido ou modificado para aplicações terrestres ou marítimas;*
 
-c. *Equipamento concebido para serviços de GNSS comerciais, civis ou de 'salvaguarda da vida' (por exemplo, integridade dos dados, segurança de voo).*
+c. *Equipamento concebido para serviços de navegação por satélite comerciais, civis ou de 'salvaguarda da vida' (por exemplo, integridade dos dados, segurança de voo).*
 
-5B001Equipamentos, componentes e acessórios para ensaio, inspeção e produção de telecomunicações, como se segue:
+5B001 Equipamentos, componentes e acessórios para ensaio, inspeção e produção de telecomunicações, como se segue:
 
 a. Equipamentos, bem como componentes e acessórios especialmente concebidos para os mesmos, especialmente concebidos para o "desenvolvimento" ou a "produção" dos equipamentos, funções ou elementos especificados em 5A001.
 
@@ -228,7 +230,7 @@ d. Utilizarem técnicas analógicas e terem uma largura de banda superior a 2,5 
 
 Nada
 
-5D001"*Software*", como se segue:
+5D001 "*Software*", como se segue:
 
 a. "*Software*" especialmente concebido ou modificado para o "desenvolvimento", a "produção" ou a "utilização" dos equipamentos, funções ou elementos especificados em 5A001;
 
@@ -252,11 +254,11 @@ b. Utilizarem técnicas analógicas e terem uma largura de banda superior a 2,5 
 
 4. Equipamentos de radiocomunicações que utilizem técnicas de Modulação de Amplitude em Quadratura (QAM) acima do nível 1 024.
 
-e. "*Software*" diferente do especificado em 5D001.a. ou 5D001.c., especialmente concebido ou modificado para a vigilância ou a análise pelas autoridades fiscalizadoras, com todas as seguintes características:
+e. "*Software*" diferente do especificado em 5D001.a. ou 5D001.c., especialmente concebido ou modificado para a vigilância ou a análise para efeitos de fiscalização do cumprimento da lei, com todas as seguintes características:
 
 1. Execução de pesquisas com base em "seletores concretos" tanto do conteúdo da comunicação como dos metadados obtidos de um prestador de serviços de comunicações através de uma 'interface de transferência'; e
 
-2. Mapeamento da rede de relações ou rastreamento do movimento de indivíduos visados com base nos resultados de pesquisas sobre o conteúdo de comunicações, metadados ou pesquisas tal como descritas em 5D001.e.1.
+2. Mapeamento da rede de relações ou rastreamento do movimento ou da localização de indivíduos visados com base nos resultados de pesquisas sobre o conteúdo de comunicações, metadados ou pesquisas tal como descritas em 5D001.e.1.
 
 *1.* *Para efeitos de 5D001.e., uma 'interface de transferência' é uma interface física e lógica, concebida para ser utilizada por uma autoridade fiscalizadora competente, através da qual são solicitadas medidas de interceção específicas a um prestador de serviços de comunicações e os resultados da interceção são fornecidos por um prestador de serviços de comunicações à autoridade requerente. A 'interface de transferência' é implantada em sistemas ou equipamentos (p. ex., dispositivos de mediação) que recebem e validam o pedido de interceção e entregam à autoridade requerente apenas os resultados da interceção que cumprem os critérios do pedido validado.*
 
@@ -270,19 +272,19 @@ b. *Qualidade de serviço da rede (QoS);*
 
 c. *Qualidade da experiência (QoE);*
 
-d. *Dispositivos de mediação; ou*
+d. *Dispositivos de mediação;* *ou*
 
 e. *Pagamentos móveis ou uso bancário.*
 
-5D101"*Software*" especialmente concebido ou modificado para a "utilização" de equipamentos especificados em 5A101.
+5D101 "*Software*" especialmente concebido ou modificado para a "utilização" de equipamentos especificados em 5A101.
 
-5E001"Tecnologia", como se segue:
+5E001 "Tecnologia", como se segue:
 
 a. "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento", a "produção" ou a "utilização" (excluindo a exploração) de equipamentos, funções ou elementos especificados em 5A001 ou "*software*" especificado em 5D001.a. ou 5D001.e.;
 
 b. "Tecnologia" específica, como se segue:
 
-1. "Tecnologia""necessária" ao "desenvolvimento" ou à "produção" de equipamentos de telecomunicações especialmente concebidos para utilização a bordo de satélites;
+1. "Tecnologia" "necessária" ao "desenvolvimento" ou à "produção" de equipamentos de telecomunicações especialmente concebidos para utilização a bordo de satélites;
 
 2. "Tecnologia" para o "desenvolvimento" ou a "utilização" de técnicas de comunicação por "*laser*" que possibilitem a aquisição e o seguimento automáticos de sinais e a manutenção de comunicações através da exoatmosfera ou abaixo da superfície (água);
 
@@ -292,7 +294,7 @@ b. "Tecnologia" específica, como se segue:
 
 *Nota:* *5E001.b.4. não abrange a "tecnologia" para o "desenvolvimento" de qualquer dos seguintes equipamentos:*
 
-a. *Sistemas de radiocomunicações celulares para uso civil; ou*
+a. *Sistemas de radiocomunicações celulares para uso civil;* *ou*
 
 b. *Estações terrestres do serviço fixo ou móvel por satélite para telecomunicações civis comerciais.*
 
@@ -358,7 +360,7 @@ b. Um pico de potência saturada de saída superior a 5 W (37 dBm) a quaisquer f
 
 3. Classificados para funcionamento com um pico de potência saturada de saída superior a 3 W (34,77 dBm) a quaisquer frequências superiores a 16 GHz até 31,8 GHz, inclusive, e com uma "largura de banda fracionada" superior a 10 %;
 
-4. Classificados para funcionamento com um pico de potência saturada de saída superior a 0,1 nW (– 70 dBm) a quaisquer frequências superiores a 31,8 GHz até 37 GHz, inclusive;
+4. Classificados para funcionamento com um pico de potência saturada de saída superior a 0,1 nW (-70 dBm) a quaisquer frequências superiores a 31,8 GHz até 37 GHz, inclusive;
 
 5. Classificados para funcionamento com um pico de potência saturada de saída superior a 1 W (30 dBm) a quaisquer frequências superiores a 37 GHz até 43,5 GHz, inclusive, e com uma "largura de banda fracionada" superior a 10 %;
 
@@ -366,15 +368,17 @@ b. Um pico de potência saturada de saída superior a 5 W (37 dBm) a quaisquer f
 
 7. Classificados para funcionamento com um pico de potência saturada de saída superior a 10 mW (10 dBm) a quaisquer frequências superiores a 75 GHz até 90 GHz, inclusive, e com uma "largura de banda fracionada" superior a 5 %; ou
 
-8. Classificados para funcionamento com um pico de potência saturada de saída superior a 0,1 nW (– 70 dBm) a quaisquer frequências superiores a 90 GHz;
+8. Classificados para funcionamento com um pico de potência saturada de saída superior a 0,1 nW (-70 dBm) a quaisquer frequências superiores a 90 GHz;
 
 e. "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" ou a "produção" de dispositivos e circuitos eletrónicos especialmente concebidos para as telecomunicações e contendo componentes fabricados a partir de materiais "supercondutores", especialmente concebidos para funcionamento a temperaturas abaixo da "temperatura crítica" ou pelo menos um dos constituintes "supercondutores", com qualquer das funções seguintes:
 
-1. Comutação de corrente para circuitos digitais que utilizam portas lógicas "supercondutoras" com um produto do tempo de propagação por porta lógica (em segundos) pela dissipação de potência por porta lógica (em watts) inferior a 10^–14^ J; ou
+1. Comutação de corrente para circuitos digitais que utilizam portas lógicas "supercondutoras" com um produto do tempo de propagação por porta lógica (em segundos) pela dissipação de potência por porta lógica (em watts) inferior a 10^-14^ J; ou
 
 2. Seleção de frequência a todas as frequências utilizando circuitos ressonantes que tenham um fator Q superior a 10 000.
 
-5E101"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento", a "produção" ou a "utilização" dos equipamentos especificados em 5A101.
+5E101 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento", a "produção" ou a "utilização" dos equipamentos especificados em 5A101.
+
+Parte 2 — **"SEGURANÇA DA INFORMAÇÃO"**
 
 *Nota 1:* *Não utilizado.*
 
@@ -390,13 +394,13 @@ a. *Venda direta;*
 
 b. *Venda por correspondência;*
 
-c. *Transação eletrónica; ou*
+c. *Transação eletrónica;* *ou*
 
 d. *Encomenda por telefone;*
 
 2. *A respetiva funcionalidade criptográfica não poder ser facilmente alterada pelo utilizador;*
 
-3. *Serem concebidos para serem instalados pelo utilizador sem necessidade de assistência técnica importante por parte do fornecedor; e*
+3. *Serem concebidos para serem instalados pelo utilizador sem necessidade de assistência técnica importante por parte do fornecedor;* *e*
 
 4. *As suas particularidades poderem, se necessário, ser fornecidas, a pedido, às autoridades competentes do Estado-Membro da UE em que o exportador se encontra estabelecido, para que verifiquem se as mesmas correspondem ou não às características enumeradas nos pontos 1. a 3. supra;*
 
@@ -406,272 +410,6 @@ b. *Componentes de hardware ou 'software executável' de produtos existentes des
 
 2. *O componente ou o 'software executável' não altera qualquer funcionalidade criptográfica dos produtos existentes, nem acrescenta uma nova funcionalidade criptográfica a esses produtos;*
 
-3. *O conjunto de características do componente ou do*'software executável' é fixo e não é concebido ou modificado de acordo com a especificação do cliente; e
+3. *O conjunto de características do componente ou do '*software *executável' é fixo e não é concebido ou modificado de acordo com a especificação do cliente;* *e*
 
-4. *Quando necessário, tal como determinado pelas autoridades competentes do Estado-Membro da UE onde o exportador está estabelecido, os dados relativos ao componente ou ao*'software executável' e os dados relativos aos produtos finais relevantes estão acessíveis e serão fornecidos, a pedido, à autoridade competente, a fim de determinar a conformidade com as condições acima descritas.
-
-*Para efeitos da nota sobre criptografia, por 'software executável' entende-se o "software", em forma executável, a partir de um componente de hardware existente excluído de 5A002 pela nota sobre criptografia.*
-
-*Nota:* O 'software executável' não inclui imagens binárias completas do "software"*que corre num produto final.*
-
-*1.* *Para satisfazer o ponto a. da nota 3, devem aplicar-se todas as seguintes características:*
-
-a. *O produto é de potencial interesse para uma vasta gama de indivíduos e empresas; e*
-
-b. *O preço e a informação sobre a principal funcionalidade do produto estão disponíveis antes da compra, sem necessidade de consultar o vendedor ou o fornecedor. Um simples inquérito de preços não é considerado uma consulta.*
-
-*2.* *Ao determinar a elegibilidade do ponto a. da nota 3, as autoridades competentes podem ter em conta fatores relevantes como quantidade, preço, qualificações técnicas exigidas, canais de venda existentes, clientes típicos, utilização típica ou quaisquer práticas restritivas do fornecedor.*
-
-5A002Sistemas de "segurança da informação" e respetivos equipamentos e componentes, como se segue:
-
-*N.B.* *Para o controlo de equipamentos de receção para sistemas de navegação por satélite que contenham ou utilizem decifragem, ver 7A005 e, para "software" e "tecnologia" de decifragem relacionados, ver 7D005 e 7E001.*
-
-a. Concebidos ou modificados para utilizar 'criptografia para a confidencialidade dos dados' com um 'algoritmo de segurança descrito', se essa capacidade criptográfica for utilizável, tiver sido ativada ou possa ser ativada por qualquer outro meio que não uma "ativação criptográfica" segura, como se segue:
-
-1. Produtos em que a "segurança da informação" é uma função primária;
-
-2. Sistemas, equipamentos ou componentes digitais de comunicação ou de rede não especificados em 5A002.a.1.;
-
-3. Computadores, outros produtos em que o armazenamento ou o processamento de informação seja uma função primária, e componentes para os mesmos, não especificados em 5A002.a.1. ou 5A002.a.2.;
-
-*N.B.* *Para os sistemas operativos, ver também 5D002.a.1. e 5D002.c.1.*
-
-4. Produtos, não especificados em 5A002.a.1. a 5A002.a.3., em que a 'criptografia para a confidencialidade dos dados' com um 'algoritmo de segurança descrito' cumpre todas as condições seguintes:
-
-a. Suporta uma função não primária do produto; e
-
-b. É executada por equipamento ou "*software*" incorporado que seria classificado, enquanto produto autónomo, na categoria 5, parte 2.
-
-*1.* *Para efeitos de 5A002.a., a 'criptografia para a confidencialidade dos dados' é a "criptografia" que recorre a técnicas digitais e executa qualquer função criptográfica diferente das seguintes:*
-
-a. *"Autenticação";*
-
-b. *Assinatura digital;*
-
-c. *Integridade dos dados;*
-
-d. *Não repudiação;*
-
-e. *Gestão de direitos digitais, incluindo a execução de "software" protegido contra cópia;*
-
-f. *Cifragem e decifragem para apoiar entretenimento, emissões comerciais de massa ou gestão de processos médicos; ou*
-
-g. *Gestão de chaves em apoio de qualquer função descrita nos pontos a. a f. supra.*
-
-*2.* *Para efeitos de 5A002.a., por 'algoritmo de segurança descrito', entende-se qualquer um dos seguintes algoritmos:*
-
-a. *Um "algoritmo simétrico" com um tamanho de chave superior a 56 bits, não incluindo os bits de paridade;*
-
-b. *Um "algoritmo assimétrico" em que a segurança do algoritmo se baseie em qualquer das seguintes características:*
-
-1. *Fatorização de inteiros superior a 512 bits (p. ex., RSA);*
-
-2. *Computação de logaritmos discretos num grupo multiplicativo de um campo finito de dimensão superior a 512 bits (p. ex., Diffie-Hellman sobre Z/pZ); ou*
-
-3. *Logaritmos discretos num grupo diferente dos mencionados no ponto b.2. acima de 112 bits (p. ex., Diffie-Hellman sobre uma curva elíptica); ou*
-
-c. *Um "algoritmo assimétrico" em que a segurança do algoritmo se baseie em qualquer das seguintes características:*
-
-1. *Problemas do vetor mais curto ou do vetor mais próximo associados a reticulados (por exemplo, NewHope, Frodo, NTRUEncrypt, Kyber, Titanium);*
-
-2. *Encontrar isogenias entre as curvas elípticas supersingulares (por exemplo, Encapsulação de chaves de isogenia supersingulares); ou*
-
-3. *Descodificação de códigos aleatórios (por exemplo, McEliece, Niederreiter).*
-
-*Um algoritmo descrito na nota técnica 2.c. pode ser designado por pós-quântico, à prova de computação quântica ou resistente à computação quântica.*
-
-*Nota 1:* *Quando necessário, tal como determinado pela autoridade competente do país do exportador, a informação pormenorizada sobre os produtos deve estar acessível e ser facultada à autoridade quando esta a solicite, a fim de determinar se é aplicável um dos seguintes pontos:*
-
-a. *Se o produto cumpre os critérios de 5A002.a.1. a 5A002.a.4.; ou*
-
-b. *Se a capacidade criptográfica para confidencialidade de dados especificada em 5A002.a. é utilizável sem "ativação criptográfica".*
-
-*Nota 2:* *5A002.a. não abrange nenhum dos seguintes produtos ou respetivos componentes especialmente concebidos para a "segurança da informação":*
-
-a. *Cartões inteligentes e 'leitores/gravadores' de cartões inteligentes, como se segue:*
-
-1. *Cartão inteligente ou documento pessoal de leitura eletrónica (por exemplo token, passaporte eletrónico), com qualquer das seguintes características:*
-
-a. *A capacidade criptográfica cumpre todos os critérios seguintes:*
-
-1. *Está reservada para utilização em qualquer dos seguintes equipamentos:*
-
-a. *Equipamentos ou sistemas não descritos em 5A002.a.1. a 5A002.a.4.;*
-
-b. *Equipamentos ou sistemas que não utilizam 'criptografia para a confidencialidade dos dados' e possuem um 'algoritmo de segurança descrito'; ou*
-
-c. *Equipamentos ou sistemas excluídos de 5A002.a. pelos pontos b. a f. da presente nota; e*
-
-2. *Não podem ser reprogramados para qualquer outra utilização; ou:*
-
-b. *Com todas as seguintes características:*
-
-1. *Especialmente concebido e limitado para permitir a proteção dos 'dados pessoais' nele armazenados;*
-
-2. *Foram, ou só podem ser, personalizados para efeitos de transações públicas ou comerciais ou identificação individual; e*
-
-3. *A capacidade criptográfica não é acessível ao utilizador;*
-
-*Para efeitos da Nota a.1.b.1. de 5A002.a., os 'dados pessoais' incluem todos os dados específicos de determinada pessoa ou entidade, tais como o montante de dinheiro armazenado e os dados necessários à "autenticação".*
-
-2. *'Leitores/gravadores' especialmente concebidos ou modificados, e limitados, para os produtos especificados no ponto a.1 da presente nota.*
-
-*Para efeitos da Nota a.1.b.2. de 5A002.a., os 'leitores/gravadores' incluem os equipamentos que comunicam com cartões inteligentes ou documentos de leitura eletrónica através de uma rede.*
-
-b. *Equipamentos criptográficos especialmente concebidos e limitados a utilização bancária ou 'transações financeiras';*
-
-*Para efeitos da Nota b. de 5A002.a., as 'transações financeiras' incluem a cobrança e o pagamento de taxas ou funções de crédito.*
-
-c. *Radiotelefones portáteis ou móveis para utilização civil (p. ex., para utilização em sistemas de radiocomunicações celulares civis comerciais) que não tenham capacidade de transmitir dados cifrados diretamente para outro radiotelefone ou equipamento [exceto o equipamento de rede de acesso rádio (RAN)] nem de passar dados cifrados através de equipamento RAN [p. ex. controladores de rede radioelétrica (RNC) ou controladores de estações de base (BSC)];*
-
-d. *Equipamento de telefones sem fios sem capacidade de cifragem de extremo a extremo sempre que o raio de ação máximo efetivo de funcionamento sem fios e sem amplificação (ou seja, um único salto sem retransmissão entre o terminal e a estação de base) seja inferior a 400 metros, segundo as especificações do fabricante;*
-
-e. *Radiotelefones portáteis ou móveis e dispositivos cliente sem fios similares para utilização civil, que apliquem unicamente normas criptográficas publicadas ou comerciais (salvo no que diz respeito às funções antipiratagem, que podem não estar publicadas) e que cumpram também o disposto nos pontos a.2. a a.4. da Nota sobre criptografia (nota 3 em categoria 5, parte 2), que tenham sido personalizados para uma aplicação industrial civil específica com características que não afetem a funcionalidade criptográfica dos dispositivos originais não personalizados;*
-
-f. *Produtos em que a funcionalidade de "segurança da informação" está limitada à funcionalidade de "rede pessoal" sem fios, aplicando apenas normas criptográficas publicadas ou comerciais;*
-
-g. *Equipamento de rede de acesso rádio (RAN) para telecomunicações móveis, concebido para utilização civil, que satisfaz igualmente as disposições dos pontos a.2. a a.4. da nota sobre criptografia (nota 3 em categoria 5, parte 2), com uma potência de saída RF limitada a 0,1 W (20 dBm) ou menos, e suportando 16 ou menos utilizadores concomitantes;*
-
-h. *Encaminhadores, comutadores, portas de acesso ou relés, se a funcionalidade de "segurança da informação" for limitada às funções de "exploração, administração ou manutenção" ("OAM") aplicando apenas normas criptográficas publicadas ou comerciais; ou*
-
-i. *Equipamento informático ou servidores de uso geral, se a funcionalidade de "segurança da informação" cumprir todas as condições seguintes:*
-
-1. *Utiliza exclusivamente normas criptográficas publicadas ou comerciais; e*
-
-2. *Com qualquer das seguintes características:*
-
-a. *Faz parte integrante de uma unidade de processamento central que cumpre as condições da nota 3 para a categoria 5, parte 2;*
-
-b. *Está integrada num sistema operativo não especificado em 5D002.; ou*
-
-c. *Está limitada às operações "OAM" do equipamento.*
-
-j. *Elementos especialmente concebidos para uma 'aplicação industrial civil conectada' com todas as seguintes características:*
-
-1. *Constituídos por:*
-
-a. *Um dispositivo terminal suscetível de ligação em rede que cumpra qualquer uma das seguintes condições:*
-
-1. *A funcionalidade "segurança da informação" limita-se a garantir 'dados não arbitrários' ou as tarefas de "exploração, administração ou manutenção" ("OAM"); ou*
-
-2. *O dispositivo está limitado a uma 'aplicação industrial civil conectada'; ou*
-
-b. *Equipamentos de rede com todas as seguintes características:*
-
-1. *Ser especialmente concebido para comunicar com os dispositivos especificados no ponto j.1.a. supra; e*
-
-2. *A funcionalidade "segurança da informação" limita-se a apoiar a 'aplicação industrial civil conectada' de dispositivos especificados no ponto j.1.a. supra, ou as tarefas de "OAM" deste equipamento de ligação em rede ou de outros elementos especificados no ponto j. da presente nota; e*
-
-2. *Quando a funcionalidade de "segurança da informação" aplica apenas normas criptográficas publicadas ou comerciais e a funcionalidade criptográfica não pode ser facilmente alterada pelo utilizador.*
-
-*1.* *Para efeitos da Nota j. de 5A002.a., uma 'aplicação industrial civil conectada' é uma aplicação de um consumidor ou de uma indústria civil ligada a uma rede diferente da "segurança da informação", da comunicação digital, da ligação em rede geral ou da computação.*
-
-*2.* *Para efeitos da Nota j.1.a.1. de 5A002.a., 'dados não arbitrários' são dados provenientes de sensores ou de medições diretamente relacionados com a estabilidade, o desempenho ou a medição física de um sistema (por exemplo, temperatura, pressão, caudal, massa, volume, tensão, localização física, etc.) que não podem ser alterados pelo utilizador do dispositivo.*
-
-b. Ser um 'dispositivo de ativação criptográfica';
-
-*Para efeitos de 5A002.b., um 'dispositivo de ativação criptográfica' é um elemento concebido ou modificado para qualquer um das seguintes tarefas:*
-
-1. *Conversão, mediante "ativação criptográfica", de um produto não especificado na categoria 5, parte 2, num produto especificado em 5A002.a. ou 5D002.c.1., e não isentado pela nota sobre criptografia (nota 3 na categoria 5, parte 2); ou*
-
-2. *Ativar, mediante "ativação criptográfica", uma funcionalidade adicional especificada em 5A002.a. de um produto já especificado na categoria 5, parte 2.*
-
-c. Concebido ou modificado para utilizar ou executar a "criptografia quântica".
-
-*Para efeitos de 5A002.c., a "criptografia quântica" é também conhecida por Distribuição de Chaves Quânticas (QKD).*
-
-d. Concebidos ou modificados para a utilização de técnicas criptográficas para gerar códigos de encaminhamento, códigos de cifragem ou códigos de identificação de redes, para sistemas que utilizem técnicas de modulação de banda ultralarga e com qualquer das seguintes características:
-
-1. Largura de banda superior a 500 MHz; ou
-
-2. "Largura de banda fracionada" de 20 % ou mais;
-
-e. Concebidos ou modificados para a utilização de técnicas criptográficas para gerar o código de alargamento para sistemas de "espetro alargado", exceto os especificados em 5A002.d., incluindo o código de salto para sistemas de "salto de frequência".
-
-5A003Sistemas, equipamentos e componentes que asseguram a "segurança da informação" não criptográfica, como se segue:
-
-a. Sistemas de comunicações por cabo concebidos ou modificados por meios mecânicos, elétricos ou eletrónicos, para detetar intrusões sub-reptícias;
-
-*Nota:* *5A003.a. abrange apenas a segurança da camada física. Para efeitos de 5A003.a., a camada física inclui a Camada 1 do Modelo de Referência da Interconexão de Sistemas Abertos (OSI) (ISO/IEC 7498-1).*
-
-b. Especialmente concebidos ou modificados para reduzir as emanações comprometedoras dos sinais portadores de informação para além do exigido pelas normas relativas à saúde, à segurança ou às interferências eletromagnéticas.
-
-5A004Sistemas, equipamentos e componentes para anular, debilitar ou contornar a "segurança da informação", como se segue:
-
-a. Concebidos ou modificados para desempenhar 'funções criptanalíticas'.
-
-*Nota:* *5A004.a. inclui sistemas ou equipamentos concebidos ou modificados para desempenhar 'funções criptanalíticas' por meio de engenharia reversa.*
-
-*Para efeitos de 5A004.a., as 'funções criptanalíticas' são funções concebidas para contornar mecanismos criptográficos a fim de obter variáveis confidenciais ou dados sensíveis, incluindo texto transparente, senhas ou chaves criptográficas.*
-
-b. Produtos não especificados em 4A005 ou 5A004.a., concebidos para executar todas as seguintes operações:
-
-1. 'Extrair dados brutos' de um dispositivo de computação ou de comunicação; e
-
-2. Contornar os controlos de "autenticação" ou de autorização do dispositivo, a fim de executar a função descrita em 5A004.b.1.
-
-*Para efeitos de 5A004.b.1., 'extrair dados brutos' de um dispositivo de computação ou de comunicação significa recuperar dados binários de um suporte de armazenamento (p. ex., RAM, memória flash ou disco rígido) do dispositivo sem interpretação pelo sistema operativo ou sistema de ficheiros do dispositivo.*
-
-*Nota 1:* *5A004.b. não abrange os sistemas ou equipamentos especialmente concebidos para o "desenvolvimento" ou a "produção" de um dispositivo de computação ou de comunicação.*
-
-*Nota 2:* *5A004.b. não abrange:*
-
-a. *Programas de depuração, hipervisores;*
-
-b. *Produtos limitados à extração de dados lógicos;*
-
-c. *Produtos para extração de dados por meio de técnicas como chip-off or JTAG; ou*
-
-d. *Produtos especialmente concebidos para jail-breaking ou rooting e limitados a essas funções.*
-
-5B002Equipamentos de ensaio, de inspeção e de "produção" de "segurança da informação", como se segue:
-
-a. Equipamentos especialmente concebidos para o "desenvolvimento" ou a "produção" de equipamentos especificados em 5A002, 5A003, 5A004 ou 5B002.b.;
-
-b. Equipamentos de medição especialmente concebidos para avaliar e validar as funções de "segurança da informação" dos equipamentos especificados em 5A002, 5A003 ou 5A004 ou do "*software*" especificado em 5D002.a. ou 5D002.c.
-
-Nada.
-
-5D002"*Software*", como se segue:
-
-a. "*Software*" especialmente concebido ou modificado para o "desenvolvimento", a "produção" ou a "utilização" de qualquer dos elementos seguintes:
-
-1. Equipamentos especificados em 5A002 ou "*software*" especificado em 5D002.c.1.;
-
-2. Equipamentos especificados em 5A003 ou "*software*" especificado em 5D002.c.2.; ou
-
-3. Equipamentos ou "*software*", como se segue:
-
-a. Equipamentos especificados em 5A004.a. ou "*software*" especificado em 5D002.c.3.a.;
-
-b. Equipamentos especificados em 5A004.b. ou "*software*" especificado em 5D002.c.3.b.;
-
-b. "*Software*" com as características de um 'dispositivo de ativação criptográfica' especificado em 5A002.b.;
-
-c. "*Software*" que apresente as características ou realize ou simule as funções de qualquer dos seguintes equipamentos:
-
-1. Equipamentos especificados em 5A002.a., 5A002.c., 5A002.d. ou 5A002.e.;
-
-*Nota:* *5D002.c.1. não abrange o "software" limitado às tarefas de "OAM" que aplicam exclusivamente normas criptográficas publicadas ou comerciais.*
-
-2. Equipamentos especificados em 5A003; ou
-
-3. Os seguintes equipamentos:
-
-a. Equipamentos especificados em 5A004.a.;
-
-b. Equipamentos especificados em 5A004.b.;
-
-*Nota:* *5D002.c.3.b. não abrange o*"software de intrusão".
-
-d. Não utilizado.
-
-5E002"Tecnologia", como se segue:
-
-a. "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento", a "produção" ou a "utilização" de equipamentos especificados em 5A002, 5A003, 5A004 ou 5B002 ou de "*software*" especificado em 5D002.a. ou 5D002.c.
-
-*Nota:* *5E002.a. não abrange a "tecnologia" para os produtos especificados em 5A004.b., 5D002.a.3.b. ou 5D002.c.3.b.*
-
-b. "Tecnologia" com as características de um 'dispositivo de ativação criptográfica' especificado em 5A002.b.
-
-*Nota:* *5E002 inclui os dados técnicos da "segurança da informação" resultantes de procedimentos efetuados para avaliar ou determinar a implementação de funções, características ou técnicas especificadas na categoria 5, parte 2.*
+4. *Quando necessário, tal como determinado pelas autoridades competentes do Estado-Membro da UE onde o exportador está estabelecido, os dados relativos ao componente ou ao 'software executável' e os dados relativos aos produtos finais relevantes estão acessíveis e serão fornecidos, a pedido, à autoridade competente, a fim de determinar a conformidade com as condições acima descritas.*

@@ -34,7 +34,7 @@ e) Dados respeitantes a utilizadores finais sensíveis, agentes envolvidos em aq
 
 4. Os Estados-Membros e a Comissão examinam regularmente a aplicação do artigo 15.º com base nas informações apresentadas nos termos do presente regulamento e nas análises desses dados. Todos os participantes nesses intercâmbios devem respeitar a confidencialidade dos debates.
 
-5. O Regulamento (CE) n.º 515/97 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/f1294542-b46e-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0002)), e em especial as disposições relativas à confidencialidade das informações, é aplicável com as devidas adaptações.
+5. O Regulamento (CE) n.º 515/97 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/f6802503-b15e-11ef-acb1-01aa75ed71a1.0020.02/DOC_2#E0002)), e em especial as disposições relativas à confidencialidade das informações, é aplicável com as devidas adaptações.
 
 6. A Comissão, em consulta com o Grupo de Coordenação da Dupla Utilização criado ao abrigo do artigo 24.º, desenvolve um sistema seguro e codificado para apoiar a cooperação direta e o intercâmbio de informações entre as autoridades competentes dos Estados-Membros e a Comissão, se for caso disso. Sempre que possível, o sistema deve ser ligado pela Comissão aos sistemas de licenciamento eletrónicos das autoridades competentes dos Estados-Membros, na medida do necessário para facilitar esta cooperação direta e o intercâmbio de informações. O Parlamento Europeu é mantido informado da situação relativa ao orçamento, ao desenvolvimento e ao funcionamento do sistema.
 

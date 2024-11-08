@@ -20,7 +20,7 @@ a) Qualquer pessoa singular ou coletiva ou qualquer parceria que, no momento do 
 
 b) Qualquer pessoa singular ou coletiva ou parceria que decida transmitir *software* ou tecnologia por meios eletrónicos, inclusive por fax, telefone, correio eletrónico ou outros meios eletrónicos para um destino fora do território aduaneiro da União ou disponibilizar, em formato eletrónico, tal *software* e tecnologia a pessoas singulares ou coletivas ou a parcerias fora do território aduaneiro da União.
 
-c) Se as alíneas a) ou b) não forem aplicáveis, qualquer pessoa singular que transporte os produtos de dupla utilização a exportar, quando esses produtos de dupla utilização estejam contidos na bagagem pessoal da pessoa singular, na aceção do artigo 1.º, n.º 19, alínea a), do Regulamento Delegado (UE) 2015/2446 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/f1294542-b46e-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0001));
+c) Se as alíneas a) ou b) não forem aplicáveis, qualquer pessoa singular que transporte os produtos de dupla utilização a exportar, quando esses produtos de dupla utilização estejam contidos na bagagem pessoal da pessoa singular, na aceção do artigo 1.º, n.º 19, alínea a), do Regulamento Delegado (UE) 2015/2446 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/f6802503-b15e-11ef-acb1-01aa75ed71a1.0020.02/DOC_2#E0001));
 
 4) «Declaração de exportação», um ato pelo qual uma pessoa singular ou coletiva ou qualquer parceria manifesta, na forma e modalidades previstas, a sua vontade de submeter um produto de dupla utilização na aceção do ponto 1 a um regime de exportação;
 
