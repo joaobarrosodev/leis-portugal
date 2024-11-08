@@ -2,6 +2,8 @@
 
 1. As pessoas que, a título profissional, preparam transações sobre produtos energéticos grossistas devem notificar sem demora, e, o mais tardar, no prazo de quatro semanas a contar do dia em que tomem conhecimento do evento suspeito, a Agência e a entidade reguladora nacional relevante se tiverem suspeitas razoáveis de que uma ordem de negociação ou uma transação, incluindo qualquer cancelamento ou alteração da mesma, imposta dentro ou fora de um MO, possa constituir uma violação do disposto no artigo 3.º, no artigo 4.º ou no artigo 5.º.
 
+2. As pessoas que, a título profissional, executam transações nos termos do artigo 16.º do Regulamento (UE) n.º 596/2014 e também executam transações sobre produtos energéticos grossistas que não sejam instrumentos financeiros, devem notificar sem demora, e, o mais tardar, no prazo de quatro semanas a contar do dia em que tomem conhecimento do evento suspeito, a Agência e a entidade reguladora nacional relevante se tiverem suspeitas razoáveis de que uma ordem de negociação ou uma transação, incluindo qualquer cancelamento ou alteração da mesma, imposta dentro ou fora de um MO, possa constituir uma violação do disposto no artigos 3.º, no artigo 4.º ou no artigo 5.º do presente regulamento.
+
 3.
 
 As pessoas a que se referem os n.^os^ 1 e 2 instituem e mantêm mecanismos, sistemas e procedimentos eficazes para:

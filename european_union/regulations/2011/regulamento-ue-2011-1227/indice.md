@@ -84,28 +84,28 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/faa2e5f6-178a-11ef-a251-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativo aos derivados do mercado de balcão, às contrapartes centrais e aos repositórios de transações (JO L 201 de 27.7.2012, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/69f39ea9-a100-11ef-85f0-01aa75ed71a1.0001.02/DOC_1#src.E0001)) Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativo aos derivados do mercado de balcão, às contrapartes centrais e aos repositórios de transações (JO L 201 de 27.7.2012, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/faa2e5f6-178a-11ef-a251-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) n.º 596/2014 do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativo ao abuso de mercado (Regulamento Abuso de Mercado) e que revoga a Diretiva 2003/6/CE do Parlamento Europeu e do Conselho e as Diretivas 2003/124/CE, 2003/125/CE e 2004/72/CE da Comissão (JO L 173 de 12.6.2014, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/69f39ea9-a100-11ef-85f0-01aa75ed71a1.0001.02/DOC_1#src.E0002)) Regulamento (UE) n.º 596/2014 do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativo ao abuso de mercado (Regulamento Abuso de Mercado) e que revoga a Diretiva 2003/6/CE do Parlamento Europeu e do Conselho e as Diretivas 2003/124/CE, 2003/125/CE e 2004/72/CE da Comissão (JO L 173 de 12.6.2014, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/faa2e5f6-178a-11ef-a251-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros e que altera o Regulamento (UE) n.º 648/2012 (JO L 173 de 12.6.2014, p. 84).
+> ([^3^](http://publications.europa.eu/resource/cellar/69f39ea9-a100-11ef-85f0-01aa75ed71a1.0001.02/DOC_1#src.E0003)) Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros e que altera o Regulamento (UE) n.º 648/2012 (JO L 173 de 12.6.2014, p. 84).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/faa2e5f6-178a-11ef-a251-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
+> ([^4^](http://publications.europa.eu/resource/cellar/69f39ea9-a100-11ef-85f0-01aa75ed71a1.0001.02/DOC_1#src.E0004)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/faa2e5f6-178a-11ef-a251-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) 2019/942 do Parlamento Europeu e do Conselho, de 5 de junho de 2019, que institui a Agência da União Europeia de Cooperação dos Reguladores da Energia (JO L 158 de 14.6.2019, p. 22).
+> ([^5^](http://publications.europa.eu/resource/cellar/69f39ea9-a100-11ef-85f0-01aa75ed71a1.0001.02/DOC_1#src.E0005)) Regulamento (UE) 2019/942 do Parlamento Europeu e do Conselho, de 5 de junho de 2019, que institui a Agência da União Europeia de Cooperação dos Reguladores da Energia (JO L 158 de 14.6.2019, p. 22).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/faa2e5f6-178a-11ef-a251-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 211 de 14.8.2009, p. 55.
+> ([^6^](http://publications.europa.eu/resource/cellar/69f39ea9-a100-11ef-85f0-01aa75ed71a1.0001.02/DOC_1#src.E0006)) JO L 211 de 14.8.2009, p. 55.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/faa2e5f6-178a-11ef-a251-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 211 de 14.8.2009, p. 94.
+> ([^7^](http://publications.europa.eu/resource/cellar/69f39ea9-a100-11ef-85f0-01aa75ed71a1.0001.02/DOC_1#src.E0007)) JO L 211 de 14.8.2009, p. 94.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/faa2e5f6-178a-11ef-a251-01aa75ed71a1.0020.02/DOC_1#src.E0008)) JO L 193 de 18.7.1983, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/69f39ea9-a100-11ef-85f0-01aa75ed71a1.0001.02/DOC_1#src.E0008)) JO L 193 de 18.7.1983, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/faa2e5f6-178a-11ef-a251-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (UE) 2016/1011 do Parlamento Europeu e do Conselho, de 8 de junho de 2016, relativo aos índices utilizados como índices de referência no quadro de instrumentos e contratos financeiros ou para aferir o desempenho de fundos de investimento e que altera as Diretivas 2008/48/CE e 2014/17/UE e o Regulamento (UE) n.º 596/2014 (JO L 171 de 29.6.2016, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/69f39ea9-a100-11ef-85f0-01aa75ed71a1.0001.02/DOC_1#src.E0009)) Regulamento (UE) 2016/1011 do Parlamento Europeu e do Conselho, de 8 de junho de 2016, relativo aos índices utilizados como índices de referência no quadro de instrumentos e contratos financeiros ou para aferir o desempenho de fundos de investimento e que altera as Diretivas 2008/48/CE e 2014/17/UE e o Regulamento (UE) n.º 596/2014 (JO L 171 de 29.6.2016, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/faa2e5f6-178a-11ef-a251-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (UE) 2019/943 do Parlamento Europeu e do Conselho, de 5 de junho de 2019, relativo ao mercado interno da eletricidade (JO L 158 de 14.6.2019, p. 54).
+> ([^10^](http://publications.europa.eu/resource/cellar/69f39ea9-a100-11ef-85f0-01aa75ed71a1.0001.02/DOC_1#src.E0010)) Regulamento (UE) 2019/943 do Parlamento Europeu e do Conselho, de 5 de junho de 2019, relativo ao mercado interno da eletricidade (JO L 158 de 14.6.2019, p. 54).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/faa2e5f6-178a-11ef-a251-01aa75ed71a1.0020.02/DOC_1#src.E0011)) JO L 345 de 23.12.2008, p. 75.
+> ([^11^](http://publications.europa.eu/resource/cellar/69f39ea9-a100-11ef-85f0-01aa75ed71a1.0001.02/DOC_1#src.E0011)) JO L 345 de 23.12.2008, p. 75.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/faa2e5f6-178a-11ef-a251-01aa75ed71a1.0020.02/DOC_1#src.E0012)) JO L 281 de 23.11.1995, p. 31.
+> ([^12^](http://publications.europa.eu/resource/cellar/69f39ea9-a100-11ef-85f0-01aa75ed71a1.0001.02/DOC_1#src.E0012)) JO L 281 de 23.11.1995, p. 31.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/faa2e5f6-178a-11ef-a251-01aa75ed71a1.0020.02/DOC_1#src.E0013)) JO L 8 de 12.1.2001, p. 1.
+> ([^13^](http://publications.europa.eu/resource/cellar/69f39ea9-a100-11ef-85f0-01aa75ed71a1.0001.02/DOC_1#src.E0013)) JO L 8 de 12.1.2001, p. 1.

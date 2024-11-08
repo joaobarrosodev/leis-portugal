@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2011-12-08 | Regulamento (UE) n. ° 1227/2011 do Parlamento Europeu e do Conselho, de 25 de Outubro de 2011 |
 | 2024-05-07 | REGULAMENTO (UE) 2024/1106 |
+| 2024-11-08 | leis-portugal (ato por identificar) |
