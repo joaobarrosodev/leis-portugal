@@ -10,6 +10,22 @@ b) Durante as operações de refrigeração, deve existir uma ventilação adequ
 
 2. A carne deve atingir a temperatura especificada no ponto 1 e ser mantida a essa temperatura durante a armazenagem.
 
+2-A. Para efeitos do presente ponto, entende-se por «maturação a seco» a armazenagem em condições aeróbias de carne fresca na forma de carcaças ou peças penduradas, não embaladas ou embaladas em sacos permeáveis ao vapor de água, numa câmara ou armário frigorífico, e deixadas a maturar durante várias semanas em condições ambientais controladas de temperatura, humidade relativa e fluxo de ar.
+
+i) a maturação a seco deve ter início imediatamente após o período de estabilização depois do abate e a desmancha e/ou transporte sem demoras injustificadas para um estabelecimento que efetue a maturação a seco,
+
+ii) a carne não pode ser carregada para a câmara ou armário até que a temperatura e a humidade relativa referidas no segundo parágrafo tenham sido atingidas,
+
+iii) a carne deve ser pendurada pelo osso ou, se for utilizada uma prateleira, deve ser assegurada uma perfuração suficiente para facilitar o fluxo de ar, com viragem regular através de métodos higiénicos,
+
+iv) pode ser aplicado um fluxo de ar mais elevado no início do processo de maturação a seco, a fim de facilitar o desenvolvimento precoce da crosta e reduzir a atividade da água à superfície,
+
+v) devem ser utilizados termómetros, sensores da humidade relativa e outros equipamentos para monitorizar com precisão as condições da câmara ou do armário e facilitar o seu controlo,
+
+vi) o ar que sai do evaporador, que regressa ao evaporador e que entra em contacto com a carne de bovino deve ser filtrado ou tratado com UV,
+
+vii) quando a crosta é aparada, essa aparagem deve ser efetuada de forma higiénica.
+
 3. A carne deve atingir a temperatura especificada no ponto 1 antes do transporte e ser mantida a essa temperatura durante o transporte.
 
 a) se a autoridade competente assim o autorizar, o transporte de carne para a produção de produtos específicos pode ser realizado antes de a temperatura especificada no ponto 1 ser atingida, desde que:
@@ -38,18 +54,18 @@ vii) o operador da empresa do setor alimentar de destino deve notificar a autori
 
 viii) a carne deve ser transportada em conformidade com os seguintes parâmetros:
 
-— Para um tempo de transporte máximo ([^14^](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0014)) de seis horas:
+— Para um tempo de transporte máximo ([^14^](http://publications.europa.eu/resource/cellar/193c4d15-7ff2-11ef-a67d-01aa75ed71a1.0019.02/DOC_1#E0014)) de seis horas:
 
-| Espécie | Temperatura da superfície [(^1^)](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0015) | Período máximo de refrigeração até atingir a temperatura da superfície [(^2^)](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0016) | Temperatura máxima do ar durante o transporte [(^3^)](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0017) | Limite máximo da média diária do número de colónias aeróbias nas carcaças [(^4^)](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0018) |
+| Espécie | Temperatura da superfície [(^1^)](http://publications.europa.eu/resource/cellar/193c4d15-7ff2-11ef-a67d-01aa75ed71a1.0019.02/DOC_1#E0015) | Período máximo de refrigeração até atingir a temperatura da superfície [(^2^)](http://publications.europa.eu/resource/cellar/193c4d15-7ff2-11ef-a67d-01aa75ed71a1.0019.02/DOC_1#E0016) | Temperatura máxima do ar durante o transporte [(^3^)](http://publications.europa.eu/resource/cellar/193c4d15-7ff2-11ef-a67d-01aa75ed71a1.0019.02/DOC_1#E0017) | Limite máximo da média diária do número de colónias aeróbias nas carcaças [(^4^)](http://publications.europa.eu/resource/cellar/193c4d15-7ff2-11ef-a67d-01aa75ed71a1.0019.02/DOC_1#E0018) |
 | --- | --- | --- | --- | --- |
 | Ovinos e caprinos | 7 °C | 8 horas | 6 °C | log10 3,5 ufc/cm^2^ |
 | Bovinos | 20 horas | log10 3,5 ufc/cm^2^ |  |  |
 | Suínos | 16 horas | log10 4 ufc/cm^2^ |  |  |
 | (^1^) Temperatura máxima da superfície autorizada aquando do carregamento e posteriormente, medida na parte mais espessa das carcaças, meias carcaças, quartos ou meias carcaças cortadas em três grandes peças. (^2^) Tempo máximo permitido a partir do momento do abate até se atingir a temperatura máxima da superfície autorizada aquando do carregamento. (^3^) A temperatura máxima do ar a que a carne pode estar sujeita a partir do momento em que se inicia o carregamento e ao longo de todo o período de transporte. (^4^) Limite máximo da média logarítmica diária do número de colónias aeróbias em carcaças no matadouro determinada com base em sessões de amostragem consecutivas num período contínuo deslizante (*rolling window*) de 10 semanas, autorizado para as carcaças da espécie em causa, tal como avaliado pelo operador a contento da autoridade competente, de acordo com os procedimentos de amostragem e análise estabelecidos no anexo I, capítulo 2, pontos 2.1.1 e 2.1.2, e capítulo 3, ponto 3.2, do Regulamento (CE) n.º 2073/2005 da Comissão, de 15 de novembro de 2005, relativo a critérios microbiológicos aplicáveis aos géneros alimentícios (JO L 338 de 22.12.2005, p. 1). |  |  |  |  |
 
-— Para um tempo de transporte máximo [(14)](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0014) de 60 horas:
+— Para um tempo de transporte máximo [(14)](http://publications.europa.eu/resource/cellar/193c4d15-7ff2-11ef-a67d-01aa75ed71a1.0019.02/DOC_1#E0014) de 60 horas:
 
-| Espécie | Temperatura da superfície [(^1^)](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0019) | Período máximo de refrigeração até atingir a temperatura da superfície [(^2^)](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0020) | Temperatura central [(^3^)](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0021) | Temperatura máxima do ar durante o transporte [(^4^)](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0022) | Limite máximo da média diária do número de colónias aeróbias nas carcaças [(^5^)](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0023) |
+| Espécie | Temperatura da superfície [(^1^)](http://publications.europa.eu/resource/cellar/193c4d15-7ff2-11ef-a67d-01aa75ed71a1.0019.02/DOC_1#E0019) | Período máximo de refrigeração até atingir a temperatura da superfície [(^2^)](http://publications.europa.eu/resource/cellar/193c4d15-7ff2-11ef-a67d-01aa75ed71a1.0019.02/DOC_1#E0020) | Temperatura central [(^3^)](http://publications.europa.eu/resource/cellar/193c4d15-7ff2-11ef-a67d-01aa75ed71a1.0019.02/DOC_1#E0021) | Temperatura máxima do ar durante o transporte [(^4^)](http://publications.europa.eu/resource/cellar/193c4d15-7ff2-11ef-a67d-01aa75ed71a1.0019.02/DOC_1#E0022) | Limite máximo da média diária do número de colónias aeróbias nas carcaças [(^5^)](http://publications.europa.eu/resource/cellar/193c4d15-7ff2-11ef-a67d-01aa75ed71a1.0019.02/DOC_1#E0023) |
 | --- | --- | --- | --- | --- | --- |
 | Ovinos e caprinos | 4 °C | 12 horas | 15 °C | 3 °C | log10 3 ufc/cm^2^ |
 | Bovinos | 24 horas, |  |  |  |  |
@@ -71,7 +87,7 @@ b) Da perna, no caso dos bovinos, ovinos e caprinos, ou da perna ou superfície 
 
 4. A carne destinada à congelação tem de ser congelada sem demoras injustificadas, tendo em conta, sempre que necessário, um período de estabilização antes da congelação.
 
-i) no caso de carne para a qual é aplicada uma data-limite de consumo em conformidade com o artigo 24.º do Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0024)), antes do termo dessa data,
+i) no caso de carne para a qual é aplicada uma data-limite de consumo em conformidade com o artigo 24.º do Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/193c4d15-7ff2-11ef-a67d-01aa75ed71a1.0019.02/DOC_1#E0024)), antes do termo dessa data,
 
 ii) sem demoras injustificadas, a uma temperatura igual ou inferior a -18 °C,
 

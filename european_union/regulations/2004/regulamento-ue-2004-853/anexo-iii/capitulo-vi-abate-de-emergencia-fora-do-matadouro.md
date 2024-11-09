@@ -12,7 +12,7 @@ Os operadores das empresas do sector alimentar devem garantir que a carne de ung
 
 5. O animal abatido deve ser enviado para o matadouro juntamente com uma declaração do operador da empresa do sector alimentar que criou o animal, estabelecendo a identidade do animal e indicando quaisquer medicamentos veterinários ou outros tratamentos administrados ao animal, datas de administração e intervalos de segurança.
 
-6. [**►M23**](http://publications.europa.eu/resource/celex/32021R1374) O certificado oficial estabelecido no anexo IV, capítulo 5, do Regulamento de Execução (UE) 2020/2235 da Comissão ([^12^](http://publications.europa.eu/resource/cellar/be51404e-2292-11ef-a251-01aa75ed71a1.0018.02/DOC_1#E0012)) deve acompanhar o animal abatido até ao matadouro ou ser enviado antecipadamente em qualquer formato.**◄**
+6. [**►M23**](http://publications.europa.eu/resource/celex/32021R1374) O certificado oficial estabelecido no anexo IV, capítulo 5, do Regulamento de Execução (UE) 2020/2235 da Comissão ([^12^](http://publications.europa.eu/resource/cellar/193c4d15-7ff2-11ef-a67d-01aa75ed71a1.0019.02/DOC_1#E0012)) deve acompanhar o animal abatido até ao matadouro ou ser enviado antecipadamente em qualquer formato.**◄**
 
 7. O animal abatido deve ter sido declarado próprio para consumo humano na sequência de uma inspecção *post mortem* levada a cabo no matadouro em conformidade com o Regulamento (CE) n.º 854/2004, incluindo quaisquer análises adicionais exigidas em caso de abate de emergência.
 
