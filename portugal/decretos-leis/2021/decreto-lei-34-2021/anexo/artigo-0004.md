@@ -46,7 +46,7 @@ a) Entrega na secretaria judicial, valendo como data da sua prática a da respet
 
 b) Remessa pelo correio, sob registo, valendo como data da sua prática a da efetivação do respetivo registo postal;
 
-c) Envio através de telecópia, valendo como data da sua prática a da expedição;
+c) (Revogado).
 
 d) Submissão por via eletrónica.
 
@@ -57,3 +57,5 @@ d) Submissão por via eletrónica.
 12 - Na submissão eletrónica dos requerimentos devem ser utilizados mecanismos de autenticação segura, incluindo os do cartão de cidadão e chave móvel digital, com recurso ao Sistema de Certificação de Atributos Profissionais (SCAP), bem como os meios de identificação eletrónica emitidos noutros Estados-Membros reconhecidos para o efeito nos termos do artigo 6.º do Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho.
 
 13 - Os requerimentos submetidos por via eletrónica devem ser assinados com recurso a assinaturas eletrónicas qualificadas, incluindo as do cartão de cidadão e chave móvel digital, com possibilidade de recurso ao SCAP, ou outras que constem da Lista Europeia de Serviços de Confiança, sem prejuízo do disposto no artigo 4.º da Lei n.º 37/2014, de 26 de junho, na sua redação atual.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 87/2024 - Diário da República n.º 216/2024, Série I de 2024-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2024-895836368), em vigor a partir de 2024-11-10
