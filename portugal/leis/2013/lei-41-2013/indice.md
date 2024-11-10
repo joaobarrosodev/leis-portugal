@@ -572,6 +572,10 @@
 
 [Artigo 230.º — Data e valor da citação por via postal](anexo/artigo-0230.md)
 
+[Artigo 230.º-A — Citação de pessoa singular por via eletrónica](anexo/artigo-0230-a.md)
+
+[Artigo 230.º-B — Data, valor e lugar da citação por via eletrónica](anexo/artigo-0230-b.md)
+
 [Artigo 231.º — Citação por agente de execução ou funcionário judicial](anexo/artigo-0231.md)
 
 [Artigo 232.º — Citação com hora certa](anexo/artigo-0232.md)

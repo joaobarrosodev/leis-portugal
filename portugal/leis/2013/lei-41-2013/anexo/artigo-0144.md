@@ -22,7 +22,7 @@ a) Entrega na secretaria judicial, valendo como data da prática do ato processu
 
 b) Remessa pelo correio, sob registo, valendo como data da prática do ato processual a da efetivação do respetivo registo postal;
 
-c) Envio através de telecópia, valendo como data da prática do ato processual a da expedição.
+c) (Revogada.)
 
 d) Entrega por via eletrónica, nos termos definidos na portaria prevista no n.º 2 do artigo 132.º, valendo como data da prática do ato a da respetiva expedição.
 
@@ -43,5 +43,7 @@ b) Em caso de desconformidade entre o conteúdo dos formulários e o conteúdo d
 13 - Quando a apresentação de peças processuais e documentos for efetuada nos termos previstos na alínea a) do n.º 7, após a digitalização, as peças processuais e os documentos são devolvidos ao apresentante, aplicando-se, com as necessárias adaptações, o disposto nos n.os 4 e 5.
 
 14 - Nos casos previstos no número anterior, se a secretaria constatar que a digitalização não permite um adequado exame da peça processual ou documento, arquiva e conserva o seu original no suporte físico do processo.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 87/2024 - Diário da República n.º 216/2024, Série I de 2024-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2024-895836368), em vigor a partir de 2024-11-10
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 97/2019 - Diário da República n.º 142/2019, Série I de 2019-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2019-123513819), em vigor a partir de 2019-09-16

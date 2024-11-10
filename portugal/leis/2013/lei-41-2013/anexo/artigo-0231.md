@@ -1,6 +1,6 @@
 ###### Artigo 231.º — Citação por agente de execução ou funcionário judicial
 
-1 - Frustrando-se a via postal, a citação é efetuada mediante contacto pessoal do agente de execução com o citando.
+1 - Frustrando-se a via postal ou a via eletrónica, a citação é efetuada mediante contacto pessoal do agente de execução com o citando.
 
 2 - Os elementos a comunicar ao citando, nos termos do artigo 227.º, são especificados pelo próprio agente de execução, que elabora nota com essas indicações para ser entregue ao citando.
 
@@ -21,3 +21,5 @@
 10 - Quando a diligência se configure útil, pode o citando ser previamente convocado por aviso postal registado, para comparecer na secretaria judicial, a fim de aí se proceder à citação.
 
 11 - Aplica-se à citação por agente de execução o disposto no n.º 2 do artigo 226.º.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 87/2024 - Diário da República n.º 216/2024, Série I de 2024-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2024-895836368), em vigor a partir de 2024-11-10
