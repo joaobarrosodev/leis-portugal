@@ -703,3 +703,27 @@
 > Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
 
 [Artigo 201.º — Remissão](anexo/artigo-0201.md)
+
+## Título I — Da acção
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
+
+### Capítulo I — Acção penal
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
+
+### Capítulo II — Acção cível em processo penal
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
+
+## Título II — Do processo
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
+
+### Capítulo I — Distribuição
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
+
+### Capítulo II — Instrução e julgamento
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
