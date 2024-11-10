@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1999-05-11 | Decreto-Lei n.º 159/99 |
 | 1999-09-27 | Decreto-Lei n.º 382-A/99 |
+| 2024-11-10 | Decreto-Lei n.º 87/2024 |
