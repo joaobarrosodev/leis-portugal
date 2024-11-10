@@ -4,4 +4,6 @@
 
 2 - O prazo para a participação é de oito dias a partir da data do acidente ou do seu conhecimento.
 
-3 - No caso de morte, o acidente é participado de imediato ao tribunal competente, por correio electrónico ou por telecópia, sem prejuízo do disposto nos números anteriores.
+3 - No caso de morte, o acidente é participado de imediato ao tribunal competente, por correio eletrónico, sem prejuízo do disposto nos números anteriores.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 87/2024 - Diário da República n.º 216/2024, Série I de 2024-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2024-895836368), em vigor a partir de 2024-11-10
