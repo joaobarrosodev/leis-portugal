@@ -8,13 +8,15 @@
 
 4 - Os credores conhecidos que tenham a residência habitual, o domicílio ou a sede estatutária num Estado-membro diferente daquele em foi aberto o processo, incluindo as autoridades fiscais e os organismos da segurança social desses Estados-membros, são citados por carta registada, sem demora, em conformidade com o artigo 54.º do Regulamento (UE) n.º 2015/848 do Parlamento Europeu e do Conselho, de 20 de maio de 2015.
 
-5 - Havendo créditos do Estado, de institutos públicos sem a natureza de empresas públicas ou de instituições da segurança social, a citação dessas entidades é feita por carta registada.
+5 - Havendo créditos do Estado, de institutos públicos sem a natureza de empresas públicas ou de instituições da segurança social, sempre que não for possível o envio da citação por via eletrónica, nos termos previstos nos n.os 9 e 13 do artigo 246.º do Código de Processo Civil, a citação destas entidades faz-se apenas por carta registada.
 
-6 - O disposto nos números anteriores não prejudica a possibilidade de notificação e citação por via electrónica, nos termos previstos em portaria do Ministro da Justiça.
+6 - (Revogado).
 
 7 - Os demais credores e outros interessados são citados por edital, com prazo de dilação de cinco dias, afixado na sede ou na residência do devedor, nos seus estabelecimentos e no próprio tribunal e por anúncio publicado no portal Citius.
 
 8 - Os editais e anúncios referidos no número anterior devem indicar o número do processo, a dilação e a possibilidade de recurso ou dedução de embargos e conter os elementos e informações previstos nas alíneas a) a e) e i) a n) do artigo anterior, advertindo-se que o prazo para o recurso, os embargos e a reclamação dos créditos só começa a correr depois de finda a dilação e que esta se conta da publicação do anúncio referido no número anterior.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 87/2024 - Diário da República n.º 216/2024, Série I de 2024-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2024-895836368), em vigor a partir de 2024-11-10, produz efeitos a partir de 2024-10-15
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684), em vigor a partir de 2017-07-01
 
