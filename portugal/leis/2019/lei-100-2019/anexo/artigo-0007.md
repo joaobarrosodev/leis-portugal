@@ -40,7 +40,7 @@ c) Acesso ao regime de seguro social voluntário;
 
 d) Promoção da integração no mercado de trabalho, findos os cuidados prestados à pessoa cuidada.
 
-5 - O cuidador informal não principal pode, ainda, beneficiar de medidas que promovam a conciliação entre a atividade profissional e a prestação de cuidados, nos termos a definir na lei.
+5 - O cuidador informal não principal beneficia das medidas que promovem a conciliação entre a atividade profissional e a prestação de cuidados, nos termos definidos na lei.
 
 6 - Para efeitos do disposto no número anterior, durante os períodos de trabalho a tempo parcial do cuidador informal não principal há lugar a registo adicional de remunerações por equivalência à entrada de contribuições por valor igual ao das remunerações registadas a título de trabalho a tempo parcial efetivamente prestado, com o limite do valor da remuneração média registada a título de trabalho a tempo completo, mediante comunicação do facto, por parte do trabalhador, à instituição de segurança social que o abranja, nos termos a definir em diploma próprio.
 
@@ -55,3 +55,5 @@ d) Promoção da integração no mercado de trabalho, findos os cuidados prestad
 11 - Na medida de apoio ao cuidador informal, com o objetivo específico de assegurar o seu descanso, o valor a pagar pelo utente nas unidades de internamento da RNCCI é positivamente diferenciado, através da aplicação de uma percentagem sobre o rendimento per capita do seu agregado familiar inferior à legalmente em vigor.
 
 12 - O disposto no n.º 1 é concretizado em portaria dos membros do Governo responsáveis pelas áreas da solidariedade e segurança social e da saúde.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 86/2024 - Diário da República n.º 215/2024, Série I de 2024-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2024-895646291), em vigor a partir de 2024-11-11

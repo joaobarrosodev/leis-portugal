@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2019-09-06 | Lei n.º 100/2019 |
 | 2024-03-01 | Lei n.º 20/2024 |
+| 2024-11-11 | Decreto-Lei n.º 86/2024 |

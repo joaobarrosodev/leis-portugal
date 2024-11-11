@@ -62,6 +62,8 @@
 
 [Artigo 5.º — Direitos do cuidador informal](anexo/artigo-0005.md)
 
+[Artigo 5.º-A — Descanso do cuidador informal](anexo/artigo-0005-a.md)
+
 [Artigo 6.º — Deveres do cuidador informal](anexo/artigo-0006.md)
 
 [Artigo 7.º — Medidas de apoio ao cuidador informal](anexo/artigo-0007.md)

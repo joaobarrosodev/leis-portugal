@@ -28,4 +28,8 @@ a) Comunicar à equipa de saúde as alterações verificadas no estado de saúde
 
 b) Participar nas ações de capacitação e formação que lhe forem destinadas;
 
-c) Informar, no prazo de 10 dias úteis, os competentes serviços da segurança social de qualquer alteração à situação que determinou o reconhecimento a que se refere o artigo 4.º
+c) Informar, no prazo de 10 dias úteis, os competentes serviços da segurança social de qualquer alteração à situação que determinou o reconhecimento a que se refere o artigo 4.º;
+
+d) Colaborar com as ações de fiscalização do ISS, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 86/2024 - Diário da República n.º 215/2024, Série I de 2024-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2024-895646291), em vigor a partir de 2024-11-11
