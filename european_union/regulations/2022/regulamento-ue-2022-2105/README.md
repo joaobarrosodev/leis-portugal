@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2022-11-04 | leis-portugal (ato por identificar) |
+| 2024-11-11 | REGULAMENTO DE EXECUÇÃO (UE) 2024/2707 |

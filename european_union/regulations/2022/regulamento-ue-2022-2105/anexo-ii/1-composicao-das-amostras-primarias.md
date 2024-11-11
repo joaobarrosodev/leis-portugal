@@ -6,15 +6,14 @@ A constituição das amostras primárias para embalagens de capacidade inferior 
 
 Quantidade mínima das amostras primárias:
 
-Capacidade das embalagens Proveniência do azeite da amostra primária
-
-a) 750 ml ou mais a) uma embalagem;
-
-b) menos de 750 ml b) número mínimo de embalagens cuja capacidade total seja de, pelo menos, 750 ml
+| Capacidade das embalagens | Proveniência do azeite da amostra primária |  |  |
+| --- | --- | --- | --- |
+| a) | 750 ml ou mais | a) | pelo menos, uma embalagem; |
+| b) | menos de 750 ml | b) | número mínimo de embalagens cuja capacidade total seja de, pelo menos, 750 ml |
 
 O conteúdo da amostra primária deve ser homogeneizado antes de se efetuarem as diferentes avaliações e análises.
 
-A constituição de amostras primárias para embalagens de capacidade superior a 5 litros deve ser feita a partir do número total de incrementos extraídos do número mínimo de embalagens estabelecido no quadro 2. A seleção das embalagens a partir do lote deve ser aleatória. Uma vez constituída, a amostra primária deve ter volume suficiente para ser divisível em múltiplos exemplos.
+A constituição de «amostras primárias» para embalagens de capacidade superior a 5 litros deve ser feita a partir do número total de incrementos extraídos do número mínimo de embalagens estabelecido no quadro 2. A seleção das embalagens a partir do lote deve ser aleatória. Uma vez constituída, a amostra primária deve ter volume suficiente para ser divisível em múltiplas unidades.
 
 *Quadro 2*
 

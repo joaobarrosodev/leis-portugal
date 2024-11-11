@@ -1,8 +1,8 @@
 #### 2. AUMENTO DO NÚMERO DE AMOSTRAS PRIMÁRIAS
 
-2.1. O Estado-Membro pode aumentar, em função das suas necessidades (por exemplo, realização da avaliação organolética por um laboratório diferente do que realiza as análises químicas, contra-análises, etc.), o número de amostras primárias.
+2.1. O número de amostras primárias pode ser aumentado por cada Estado-Membro, consoante as suas necessidades.
 
-2.2. A autoridade competente pode aumentar o número de amostras primárias, de acordo com o seguinte quadro:
+2.2. [**►M1**](http://publications.europa.eu/resource/celex/32024R2707) Ao verificar a homogeneidade de um lote, a autoridade competente pode aumentar o número de amostras primárias, de acordo com o seguinte quadro:**◄**
 
 *Quadro 3*
 

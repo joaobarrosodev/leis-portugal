@@ -12,4 +12,4 @@ b) Comprometerem-se a recolher e a conservar a documentação referida no artigo
 
 c) Disporem de um sistema de armazenamento que permita verificar a proveniência dos azeites cuja rotulagem do local de origem é obrigatória em conformidade com o artigo 8.º, n.º 1, do Regulamento Delegado (UE) 2022/2104.
 
-3. Sempre que decidam fazer uso do disposto no n.º 1, os Estados-Membros devem comunicar à Comissão as modalidades pertinentes, em conformidade com a Diretiva (UE) 2015/1535 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/d8285b5c-85ed-11ed-9887-01aa75ed71a1.0020.02/DOC_1#E0003)).
+3. Sempre que decidam fazer uso do disposto no n.º 1, os Estados-Membros devem comunicar à Comissão as modalidades pertinentes, em conformidade com a Diretiva (UE) 2015/1535 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/bc72c912-ac13-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0003)).
