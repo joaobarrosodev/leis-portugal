@@ -6,8 +6,10 @@
 
 3 - Nas situações previstas no n.º 4 do artigo anterior, a declaração médica prevista no número anterior é emitida pelos serviços de verificação de incapacidade permanente do ISS, I. P.
 
-4 - No caso de a pessoa cuidada maior não se encontrar no pleno uso das suas faculdades, tem ainda legitimidade para manifestar consentimento provisório pela pessoa cuidada aquele que preste ou se disponha a prestar cuidados à pessoa cuidada, devendo para o efeito instruir o requerimento para reconhecimento do estatuto de cuidador informal com comprovativo do pedido efetuado junto do tribunal para intentar a ação de acompanhamento de maior relativamente à pessoa cuidada, nos termos previstos no Código Civil.
+4 - Quando a pessoa cuidada não se encontrar no pleno uso das suas faculdades, têm legitimidade para manifestar consentimento provisório o cônjuge ou unido de facto, parente ou afim até ao 4.º grau da linha reta ou da linha colateral.
 
-5 - O cuidador deve comunicar ao ISS, I. P., a decisão proferida pelo tribunal no âmbito da ação prevista no número anterior, no prazo de 10 dias úteis a contar da data da notificação do tribunal.
+5 - Para efeitos do número anterior deve o requerimento para reconhecimento do estatuto de cuidador informal ser instruído com o comprovativo do pedido efetuado junto do tribunal para intentar ação judicial de suprimento de consentimento, nos termos do disposto no artigo 1001.º do Código de Processo Civil pela Lei n.º 41/2013, de 26 de junho, na sua redação atual.
 
-6 - Na situação em que o tribunal conclua pela improcedência da ação, o consentimento da pessoa cuidada é recolhido pelo profissional de referência da segurança social, no prazo de 20 dias úteis a contar da data do conhecimento da decisão judicial por parte do ISS, I. P.
+6 - Nas situações em que a pessoa cuidada não se encontrar no pleno uso das suas faculdades têm legitimidade para prestar a declaração de comunhão de habitação, quando exigível, o cônjuge ou unido de facto, parente ou afim até ao 4.º grau da linha reta ou da linha colateral.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 5/2024 - Diário da República n.º 215/2024, Série I de 2024-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/5-2024-895646292), em vigor a partir de 2024-11-11

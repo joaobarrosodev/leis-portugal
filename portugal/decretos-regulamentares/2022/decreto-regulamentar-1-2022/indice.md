@@ -34,6 +34,8 @@
 
 [Artigo 11.º — Profissionais de referência](artigo-0011.md)
 
+[Artigo 11.º-A — Acompanhamento dos profissionais de referência durante a decisão provisória de reconhecimento do estatuto de cuidador informal](artigo-0011-a.md)
+
 [Artigo 12.º — Plano de Intervenção Específico](artigo-0012.md)
 
 [Artigo 13.º — Grupos de autoajuda](artigo-0013.md)
@@ -113,3 +115,5 @@
 [Artigo 46.º — Norma revogatória](artigo-0046.md)
 
 [Artigo 47.º — Entrada em vigor](artigo-0047.md)
+
+[Assinatura](assinatura.md)
