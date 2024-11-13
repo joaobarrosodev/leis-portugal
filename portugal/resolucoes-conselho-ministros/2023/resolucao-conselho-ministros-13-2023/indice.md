@@ -2,4 +2,6 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se referem os n.os 1 e 5)](anexo/anexo.md)
