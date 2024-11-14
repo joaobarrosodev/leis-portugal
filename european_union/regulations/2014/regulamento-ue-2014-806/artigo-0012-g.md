@@ -94,7 +94,7 @@ c) A garantia é prestada pelo menos por um montante equivalente ao montante do 
 
 d) A garantia é acionada quando a filial não estiver em condições de pagar as suas dívidas ou outras obrigações na data de vencimento ou quando tiver sido efetuada uma determinação, nos termos do artigo 21.º, n.º 3, em relação à filial, consoante o que ocorrer primeiro;
 
-e) A garantia é coberta por um acordo de garantia financeira, na aceção do artigo 2.º, n.º 1, alínea a), da Diretiva 2002/47/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/51adb86f-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0006)), de, pelo menos, 50 % do seu montante;
+e) A garantia é coberta por um acordo de garantia financeira, na aceção do artigo 2.º, n.º 1, alínea a), da Diretiva 2002/47/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/3e7f200f-9242-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0006)), de, pelo menos, 50 % do seu montante;
 
 f) A garantia financeira que cobre a garantia preenche os requisitos estabelecidos no artigo 197.º do Regulamento (UE) n.º 575/2013, o que, na sequência de margens de avaliação suficientemente prudentes, é suficiente para cobrir o montante coberto por garantia financeira a que se refere a alínea e);
 

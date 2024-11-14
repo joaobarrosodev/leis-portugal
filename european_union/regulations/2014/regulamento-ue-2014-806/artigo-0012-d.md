@@ -22,9 +22,21 @@ a) As perdas em que se prevê que a entidade irá incorrer sejam totalmente abso
 
 b) A entidade de resolução e as suas filiais que sejam instituições ou entidades a que se refere o artigo 12.º, n.º 1 ou n.º 3, mas não entidades de resolução, sejam recapitalizadas no nível necessário para que possam continuar a satisfazer as condições de autorização e a exercer as atividades para as quais foram autorizadas nos termos da Diretiva 2013/36/UE, da Diretiva 2014/65/UE ou de um ato legislativo equivalente durante um período adequado não superior a um ano («recapitalização»).
 
-Se o plano de resolução previr a liquidação da entidade ao abrigo de um processo normal de insolvência ou de outro processo nacional equivalente, o CUR analisa se se justifica limitar o requisito referido no artigo 12.º-A, n.º 1, para essa entidade por forma que não exceda um montante suficiente para absorver as perdas em conformidade com o primeiro parágrafo, alínea a).
+2-A. O CUR não determina o requisito a que se refere o artigo 12.º-A, n.º 1, para as entidades de liquidação.
 
-No âmbito dessa análise, o CUR avalia, em especial, o limite a que se refere o segundo parágrafo, tendo em conta o eventual impacto na estabilidade financeira e no risco de contágio ao sistema financeiro.
+Em derrogação do primeiro parágrafo, o CUR pode avaliar se se justifica determinar a aplicação do requisito referido no artigo 12.º-A, n.º 1, a uma entidade de liquidação em base individual num montante superior ao montante suficiente para absorver as perdas nos termos do n.º 2, alínea a), do presente artigo. Na sua avaliação, o CUR tem em conta, em especial, o eventual impacto na estabilidade financeira e no risco de contágio ao sistema financeiro, inclusive no que se refere à capacidade de financiamento dos sistemas de garantia de depósitos. Se o CUR determinar o requisito a que se refere o artigo 12.º-A, n.º 1, a entidade de liquidação cumpre esse requisito utilizando um ou mais dos seguintes elementos:
+
+a) Fundos próprios;
+
+b) Passivos que cumprem os critérios de elegibilidade a que se refere o artigo 72.º-A do Regulamento (UE) n.º 575/2013, com exceção do artigo 72.º-B, n.º 2, alíneas b) e d), desse regulamento;
+
+c) Os passivos a que se refere o artigo 12.º-C, n.º 2.
+
+O artigo 77.º, n.º 2, e o artigo 78.º-A do Regulamento (UE) n.º 575/2013 não se aplicam às entidades de liquidação em relação às quais o CUR não tenha determinado o requisito a que se refere o artigo 12.º-A, n.º 1, do presente regulamento.
+
+As participações em instrumentos de fundos próprios e em passivos elegíveis emitidos por instituições filiais que sejam entidades de liquidação para as quais o CUR não tenha determinado o requisito a que se refere o artigo 12.º-A, n.º 1, não podem ser deduzidas nos termos do artigo 72.º-E, n.º 5, do Regulamento (UE) n.º 575/2013.
+
+Em derrogação do quarto parágrafo, uma instituição ou entidade a que se refere o artigo 2.º que não seja, ela própria, uma entidade de resolução, mas que seja filial de uma entidade de resolução ou de uma entidade de um país terceiro que seria uma entidade de resolução se estivesse estabelecida na União deduz as suas participações em instrumentos de fundos próprios de instituições filiais que pertençam ao mesmo grupo de resolução e que sejam entidades de liquidação para as quais o CUR não tenha determinado o requisito a que se refere o artigo 12.º-A, n.º 1, caso o montante agregado dessas participações seja igual ou superior a 7 % do montante total dos seus fundos próprios ou passivos que cumpram os critérios de elegibilidade especificados no artigo 12.º-G, n.º 2, calculado anualmente em 31 de dezembro, como a média dos 12 meses anteriores.
 
 3.
 

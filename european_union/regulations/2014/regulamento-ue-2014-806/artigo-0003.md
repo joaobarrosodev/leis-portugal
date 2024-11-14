@@ -56,6 +56,8 @@ Para efeitos do presente regulamento, aplicam-se as seguintes definições:
 
 24-A) «Entidade de resolução», uma pessoa coletiva estabelecida num Estado-Membro participante, que, em conformidade com o artigo 8.º, é identificada pelo CUR como uma entidade em relação à qual o plano de resolução prevê medidas de resolução;
 
+24-AA) «Entidade de liquidação», uma pessoa coletiva estabelecida num Estado-Membro participante em relação à qual o plano de resolução do grupo ou, no caso de entidades que não fazem parte de um grupo, o plano de resolução prevê que a entidade seja liquidada ao abrigo de um processo normal de insolvência, ou uma entidade no seio de um grupo de resolução que não seja uma entidade de resolução, em relação à qual o plano de resolução do grupo não prevê o exercício dos poderes de redução e de conversão;
+
 24-B) «Grupo de resolução»,
 
 a) uma entidade de resolução, em conjunto com as suas filiais que não sejam:
@@ -130,11 +132,11 @@ b) instituições de crédito que estejam associadas de modo permanente a um org
 
 51) «Instrumentos de capital relevantes», os instrumentos de fundos próprios adicionais de nível 1 e os instrumentos de fundos próprios de nível 2;
 
-52) «Obrigação coberta», um instrumento tal como referido no artigo 52.º, n.º 4, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/51adb86f-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0001));
+52) «Obrigação coberta», um instrumento tal como referido no artigo 52.º, n.º 4, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/3e7f200f-9242-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 53) «Depositante», um depositante na aceção do artigo 2.º, n.º 1, ponto 6, da Diretiva 2014/49/UE;
 
-54) «Investidor», um investidor na aceção do artigo 1.º, ponto 4, da Diretiva 97/9/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/51adb86f-1214-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0002));
+54) «Investidor», um investidor na aceção do artigo 1.º, ponto 4, da Diretiva 97/9/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/3e7f200f-9242-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 55) «Requisito combinado de reservas de fundos próprios», o requisito combinado de reservas de fundos próprios, na aceção do artigo 128.º, ponto 6, da Diretiva 2013/36/UE.
 
