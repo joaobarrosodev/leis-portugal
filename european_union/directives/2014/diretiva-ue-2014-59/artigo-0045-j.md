@@ -1,6 +1,6 @@
 ###### Artigo 45.º-J — Comunicação de informações à EBA
 
-1. As autoridades de resolução informam a EBA do requisito mínimo de fundos próprios e passivos elegíveis que tenha sido estabelecido para cada entidade, em conformidade com o artigo 45.º-E ou o artigo 45.º-F, sob a jurisdição das autoridades de resolução.
+1. As autoridades de resolução informam a EBA do requisito mínimo de fundos próprios e passivos elegíveis estabelecido para cada entidade sob a sua jurisdição, em conformidade com o artigo 45.º-E ou o artigo 45.º-F, incluindo as decisões tomadas nos termos do artigo 45.º-F, n.º 1, quarto parágrafo.
 
 2. A EBA elabora projetos de normas técnicas de execução para especificar os modelos uniformes de reporte, as instruções e a metodologia sobre a forma de utilização desses modelos, a frequência e as datas de reporte, as definições e as soluções informáticas para a identificação e transmissão de informações à EBA pelas autoridades de resolução, em coordenação com as autoridades competentes, para efeitos do disposto no n.º 1.
 

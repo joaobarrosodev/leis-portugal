@@ -38,7 +38,7 @@ b) A composição dos elementos referidos na alínea a), incluindo o seu perfil 
 
 c) O requisito aplicável a que se refere o artigo 45.º-E ou o artigo 45.º-F expresso em conformidade com o artigo 45.º, n.º 2.
 
-4. Os n.^os^ 1 e 3 do presente artigo não se aplicam a entidades cujo plano de resolução preveja a liquidação da entidade ao abrigo de processos normais de insolvência.
+4. Os n.^os^ 1 e 3 não se aplicam a entidades de liquidação, salvo se a autoridade de resolução tiver determinado o requisito a que se refere o artigo 45.º, n.º 1, para a entidade de liquidação em causa, em conformidade com o artigo 45.º-C, n.º 2-A, segundo parágrafo. Nesse caso, a autoridade de resolução determina para essa entidade o conteúdo e a frequência das obrigações de reporte e divulgação a que se referem os n.^os^ 5 e 6 do presente artigo. A autoridade de resolução comunica essas obrigações de reporte e divulgação à entidade de liquidação em causa. Essas obrigações não podem exceder o necessário para controlar o cumprimento do requisito determinado nos termos do artigo 45.º-C, n.º 2-A, segundo parágrafo.
 
 5. A EBA elabora projetos de normas técnicas de execução para especificar os modelos uniformes de reporte, as instruções e a metodologia sobre a forma de utilização dos modelos, a frequência e as datas de reporte, as definições e as soluções informáticas para os relatórios de supervisão a que se referem os n.^os^ 1 e 2.
 

@@ -6,6 +6,30 @@ Uma autoridade de resolução, após consultar a autoridade competente, pode dec
 
 Em derrogação do primeiro parágrafo do presente número, as empresas-mãe na União que não sejam, elas próprias, entidades de resolução, mas sejam filiais de entidades de países terceiros, cumprem os requisitos estabelecidos nos artigos 45.º-C e 45.º-D em base consolidada.
 
+Em derrogação do disposto no primeiro e segundo parágrafos, uma autoridade de resolução pode decidir determinar o requisito estabelecido no artigo 45.º-C em base consolidada para uma filial tal como referido no presente número se concluir que estão preenchidas todas as seguintes condições:
+
+a) A filial cumpre uma das seguintes condições:
+
+i) a filial é detida diretamente pela entidade de resolução e:
+
+— a entidade de resolução é uma companhia financeira-mãe na União ou uma companhia financeira mista-mãe na União,
+
+— a filial e a entidade de resolução estão estabelecidas no mesmo Estado-Membro e fazem parte do mesmo grupo de resolução,
+
+— a entidade de resolução não detém diretamente qualquer instituição filial ou qualquer entidade filial referida no artigo 1.º, n.º 1, alíneas b), c) ou d), sujeita aos requisitos estabelecidos no presente artigo ou ao requisito a que se refere o artigo 45.º-C, à exceção da filial em causa;
+
+— a filial seria desproporcionadamente afetada pelas deduções exigidas nos termos do artigo 72.º-E, n.º 5, do Regulamento (UE) n.º 575/2013,
+
+ii) a filial está sujeita ao requisito a que se refere o artigo 104.º-A da Diretiva 2013/36/UE apenas em base consolidada e a determinação do requisito estabelecido no artigo 45.º-C da presente diretiva em base consolidada não conduziria a uma sobreestimativa das necessidades de recapitalização do subgrupo, para efeitos do artigo 45.º-C, n.º 1, alínea b), da presente diretiva, constituído por entidades dentro do perímetro de consolidação em causa, em especial se existir uma prevalência de entidades de liquidação dentro do mesmo perímetro de consolidação;
+
+b) O cumprimento do requisito estabelecido no artigo 45.º-C em base consolidada, em substituição do cumprimento desse requisito em base individual, não prejudica de forma significativa nenhum dos seguintes:
+
+i) a credibilidade e a exequibilidade da estratégia de resolução do grupo,
+
+ii) a capacidade da filial para cumprir os seus requisitos de fundos próprios após o exercício dos poderes de redução e de conversão, nem
+
+iii) a adequação do mecanismo interno de transferência de perdas e de recapitalização, incluindo a redução ou conversão, nos termos do artigo 59.º, dos instrumentos de capital relevantes e dos passivos elegíveis da filial em causa ou de outras entidades do grupo de resolução.
+
 Para os grupos de resolução identificados nos termos do artigo 2.º, n.º 1, ponto 83-B, alínea b), as instituições de crédito associadas de modo permanente a um organismo central, mas que não sejam, elas próprias, entidades de resolução, e um organismo central que não seja, ele próprio, uma entidade de resolução, e quaisquer entidades de resolução que não estejam sujeitas a um requisito nos termos do artigo 45.º-E, n.º 3, cumprem o artigo 45.º-C, n.º 7, em base individual.
 
 Para as entidades referidas no presente número, o requisito a que se refere o artigo 45.º, n.º 1, é determinado em conformidade com os artigos 45.º-H e 89.º, se aplicáveis, com base nos requisitos estabelecidos no artigo 45.º-C.
@@ -41,6 +65,22 @@ ii) outros fundos próprios que:
 — sejam emitidos a entidades que estejam incluídas no mesmo grupo de resolução e sejam por elas comprados, ou
 
 — sejam emitidos a entidades que não estejam incluídas no mesmo grupo de resolução e sejam por elas comprados, desde que o exercício dos poderes de redução ou de conversão em conformidade com os artigos 59.º a 62.º não afete o controlo da filial pela entidade de resolução.
+
+2-A.
+
+Caso uma entidade referida no n.º 1 cumpra o requisito a que se refere o artigo 45.º, n.º 1, em base consolidada, o montante de fundos próprios e passivos elegíveis dessa entidade inclui os seguintes passivos emitidos, em conformidade com o n.º 2, alínea a), do presente artigo, por uma filial estabelecida na União incluída na consolidação dessa entidade:
+
+a) Passivos emitidos à entidade de resolução e por esta comprados, diretamente ou indiretamente, através de outras entidades do mesmo grupo de resolução que não estão incluídas na consolidação da entidade que cumpre o requisito a que se refere o artigo 45.º, n.º 1, em base consolidada;
+
+b) Passivos emitidos a um acionista existente que não faça parte do mesmo grupo de resolução.
+
+2-B.
+
+Os passivos a que se refere o n.º 2-A, alíneas a) e b), do presente artigo não podem exceder o montante que se obtém subtraindo do montante do requisito a que se refere o artigo 45.º, n.º 1, aplicável à filial incluída na consolidação, a soma de todos os seguintes elementos:
+
+a) Os passivos emitidos pela entidade que cumpre o requisito a que se refere o artigo 45.º, n.º 1, em base consolidada, e por esta comprados diretamente ou indiretamente, através de outras entidades do mesmo grupo de resolução incluídas na consolidação dessa entidade;
+
+b) O montante dos fundos próprios emitidos nos termos do n.º 2, alínea b), do presente artigo.
 
 3.
 
