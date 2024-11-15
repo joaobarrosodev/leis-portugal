@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2023-10-25 | Resolução do Conselho de Ministros n.º 133/2023 |
+| 2024-11-15 | Resolução do Conselho de Ministros n.º 163/2024 |
