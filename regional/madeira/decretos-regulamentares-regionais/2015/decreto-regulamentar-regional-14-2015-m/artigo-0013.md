@@ -11,3 +11,5 @@ b) Módulos de formação destinados aos trabalhadores que sejam potenciais cand
 c) Cursos destinados à preparação para o desempenho de cargos dirigentes e de chefia tributária.
 
 3 - Sem prejuízo do disposto no número anterior serão igualmente ministradas ações formativas que visem a reciclagem, o aperfeiçoamento profissional e a especialização dos trabalhadores.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto Regulamentar Regional n.º 31/2024/M - Diário da República n.º 221/2024, Série I de 2024-11-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/31-2024-896613431), em vigor a partir de 2024-11-15

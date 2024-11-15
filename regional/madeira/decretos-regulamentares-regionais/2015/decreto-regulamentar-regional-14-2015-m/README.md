@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-03-11 | Decreto Regulamentar Regional n.º 4/2017/M |
 | 2019-03-20 | Decreto Regulamentar Regional n.º 3/2019/M |
 | 2021-07-28 | Decreto Regulamentar Regional n.º 7/2021/M |
+| 2024-11-15 | Decreto Regulamentar Regional n.º 31/2024/M |

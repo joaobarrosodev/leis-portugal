@@ -58,4 +58,6 @@ m) Realizar e promover a investigação técnica no domínio tributário, tendo 
 
 5 - No desempenho das suas atividades, a AT-RAM atua em coordenação institucional com a AT e coopera com outros serviços públicos que intervenham na área fiscal e ainda com outras administrações tributárias.
 
+> Revogado pelo/a Artigo 18.º do/a [Decreto Regulamentar Regional n.º 31/2024/M - Diário da República n.º 221/2024, Série I de 2024-11-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/31-2024-896613431), em vigor a partir de 2024-11-15
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2019/M - Diário da República n.º 55/2019, Série I de 2019-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2019-121260111), em vigor a partir de 2019-03-20
