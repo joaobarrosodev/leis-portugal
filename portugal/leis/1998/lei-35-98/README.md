@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-07-18 | Lei n.º 35/98 |
 | 2015-01-05 | Lei n.º 82-D/2014 |
 | 2021-07-01 | Lei n.º 36/2021 |
+| 2024-11-15 | Lei n.º 42/2024 |

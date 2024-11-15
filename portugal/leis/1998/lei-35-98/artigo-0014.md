@@ -14,7 +14,7 @@ c) Responsabilidade civil e criminal nos termos gerais.
 
 4 - O IPAMB procede, semestralmente, à publicação no Diário da República da lista dos apoios financeiros concedidos, nos termos da Lei n.º 26/94, de 29 de Agosto.
 
-5 - Uma quota equivalente a 0,5 % do imposto sobre o rendimento das pessoas singulares, liquidado com base nas declarações anuais, pode ser destinada pelo contribuinte, para fins ambientais, a uma entidade referida no artigo 1.º à qual tenha sido atribuído o estatuto de utilidade pública, através da indicação dessa entidade na declaração de rendimentos, e desde que essa entidade tenha requerido o respetivo benefício fiscal.
+5 - Uma quota equivalente a 1 % do imposto sobre o rendimento das pessoas singulares, liquidado com base nas declarações anuais, pode ser destinada pelo contribuinte, para fins ambientais, a uma entidade referida no artigo 1.º à qual tenha sido atribuído o estatuto de utilidade pública, indicando-a na declaração de rendimentos, desde que essa entidade tenha requerido o respetivo benefício fiscal.
 
 6 - As verbas destinadas, nos termos do número anterior, às ONGA são entregues pelo Tesouro às mesmas, que apresentam à Autoridade Tributária e Aduaneira um relatório anual do destino dado aos montantes recebidos.
 
@@ -33,6 +33,10 @@ c) Responsabilidade civil e criminal nos termos gerais.
 13 - As verbas referidas nos n.os 5 e 7, respeitantes a imposto sobre o rendimento das pessoas singulares liquidado com base nas declarações de rendimentos entregues dentro do prazo legal, devem ser transferidas para as entidades beneficiárias até 31 de março do ano seguinte ao da entrega da referida declaração.
 
 14 - A consignação fiscal prevista no presente artigo não é cumulável com a consignação fiscal prevista na Lei n.º 16/2001, de 22 de junho, sendo alternativa face a essa consignação.
+
+> Nota: [Artigo 5.º, Lei n.º 42/2024 - Diário da República n.º 221/2024, Série I de 2024-11-14](https://diariodarepublica.pt/dr/detalhe/lei/42-2024-896613426) As alterações introduzidas ao presente artigo, aplicam-se ao imposto sobre o rendimento das pessoas singulares liquidado relativamente aos rendimentos auferidos nos anos de 2024 e seguintes.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 42/2024 - Diário da República n.º 221/2024, Série I de 2024-11-14](https://diariodarepublica.pt/dr/detalhe/lei/42-2024-896613426), em vigor a partir de 2024-11-15
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
 
