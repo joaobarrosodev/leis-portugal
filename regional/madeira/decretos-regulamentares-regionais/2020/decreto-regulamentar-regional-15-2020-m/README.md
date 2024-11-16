@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-03-02 | Decreto Regulamentar Regional n.º 15/2020/M |
+| 2024-11-16 | Decreto Regulamentar Regional n.º 32/2024/M |

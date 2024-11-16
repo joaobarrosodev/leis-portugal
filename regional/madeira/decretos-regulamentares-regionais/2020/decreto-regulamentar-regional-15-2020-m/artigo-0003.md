@@ -12,7 +12,7 @@ d) Exercer na RAM as competências atribuídas às entidades nacionais com funç
 
 e) Apoiar a definição e execução das políticas governamentais na área do desporto, de modo a incrementar o desenvolvimento desportivo integrado;
 
-f) Promover o apoio técnico, logístico, material e financeiro, a nível individual e coletivo, nomeadamente às entidades e estruturas do movimento associativo desportivo, numa ótica de desenvolvimento desportivo regional;
+f) Promover o apoio financeiro às entidades do movimento associativo desportivo, numa ótica de desenvolvimento desportivo regional;
 
 g) Apoiar a participação desportiva nacional e internacional, no quadro regulamentar de apuramento às respetivas competições desportivas;
 
@@ -26,8 +26,12 @@ k) Fomentar e dinamizar a prática de atividades físicas adaptadas, incrementan
 
 l) Manter atualizado o atlas desportivo da Região;
 
-m) Acompanhar a aplicação das normas de segurança desportivas, com vista a promover o zelo e a integridade física dos utilizadores de todas as instalações desportivas na RAM;
+m) Acompanhar a aplicação das normas de segurança desportivas, com vista a promover o zelo e a integridade física dos utilizadores de todas as infraestruturas desportivas da RAM, sob a égide da DRD e no âmbito das suas atribuições;
 
 n) Incentivar a realização de eventos desportivos na Região, maximizando as infraestruturas artificiais e os espaços naturais;
 
-o) Exercer as demais competências previstas na lei.
+o) Assegurar a emissão de pareceres no âmbito dos projetos à construção e grandes manutenções das infraestruturas desportivas;
+
+p) Exercer as demais competências previstas na lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 32/2024/M - Diário da República n.º 222/2024, Série I de 2024-11-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/32-2024-896791627), em vigor a partir de 2024-11-16

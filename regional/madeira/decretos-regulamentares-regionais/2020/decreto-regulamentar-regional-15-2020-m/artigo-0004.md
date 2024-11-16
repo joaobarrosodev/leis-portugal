@@ -34,10 +34,12 @@ n) Elaborar pareceres, estudos e informações que lhe sejam solicitados pelo me
 
 o) Assegurar as relações da DRD com entidades e organismos nacionais e internacionais, públicos ou privados, que concorram para o cumprimento da sua missão;
 
-p) Autorizar a cedência ou exploração das instalações e serviços a organizações ou entidades, públicas ou privadas, para a realização de atividades que se enquadrem no âmbito da DRD.
+p) Autorizar a cedência das instalações e serviços a organizações ou entidades, públicas ou privadas, para a realização de atividades que se enquadrem no âmbito da DRD.
 
 3 - O diretor regional exerce as competências que lhe forem conferidas por lei ou que nele sejam delegadas, para além das referidas no número anterior.
 
-4 - O diretor regional é substituído, nas suas ausências e impedimentos, pelo diretor de serviços para o efeito designado.
+4 - O diretor regional é substituído, na sua ausência ou impedimento, pelo diretor de serviços para o efeito designado.
 
 5 - O diretor regional pode, nos termos da lei, delegar ou subdelegar competências em titulares de cargos de direção e chefia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 32/2024/M - Diário da República n.º 222/2024, Série I de 2024-11-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/32-2024-896791627), em vigor a partir de 2024-11-16
