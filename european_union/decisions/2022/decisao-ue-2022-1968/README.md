@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2022-10-18 | Decisão (PESC) 2022/1968 do Conselho de 17 de outubro de 2022 |
+| 2024-11-16 | DECISÃO (PESC) 2024/2876 |
