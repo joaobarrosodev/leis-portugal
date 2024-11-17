@@ -6,4 +6,6 @@ No que respeita à função dos organismos notificados envolvidos na avaliação
 
 (2) O organismo de certificação do controlo da produção em fábrica: um organismo notificado, em conformidade com o capítulo VII, para realizar a certificação do controlo da produção em fábrica;
 
-(3) Laboratório: um organismo notificado, em conformidade com o capítulo VII, para medir, analisar, ensaiar, calcular ou avaliar de qualquer outro modo o desempenho dos produtos de construção.
+(3) Laboratório: um organismo notificado, em conformidade com o capítulo VII, para medir, analisar, ensaiar, calcular ou avaliar de qualquer outro modo o desempenho dos produtos de construção;
+
+(4) Organismo de validação da avaliação: um organismo notificado, em conformidade com o capítulo VII, para validar a avaliação do desempenho dos produtos de construção.

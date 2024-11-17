@@ -14,7 +14,7 @@ Caso o considerem apropriado para assegurar a precisão, a fiabilidade e a estab
 
 4. Os fabricantes devem assegurar que os seus produtos de construção ostentem [**►C1**](http://publications.europa.eu/resource/celex/32011R0305R%2805%29) o tipo, lote ou número da série, ou**◄** quaisquer outros elementos que permitam a respectiva identificação, ou, se as dimensões ou a natureza do produto não o permitirem, que a informação exigida conste da embalagem ou de um documento que acompanhe o produto de construção.
 
-5. Os fabricantes devem indicar o seu nome, a sua designação comercial ou marca comercial registada e o seu endereço de contacto no produto de construção, ou, caso tal não seja possível, na embalagem ou num documento que acompanhe o produto de construção. O endereço deve indicar um único ponto onde o fabricante pode ser contactado.
+5. Os fabricantes devem indicar o seu nome, a sua designação comercial ou marca comercial registada e o seu endereço de contacto no produto de construção, ou, caso tal não seja possível, na embalagem ou num documento que acompanhe o produto de construção. [**►C1**](http://publications.europa.eu/resource/celex/32011R0305R%2805%29) O endereço deve indicar um único ponto onde o fabricante pode ser contactado.**◄**
 
 6. Ao disponibilizarem um produto de construção no mercado, os fabricantes devem assegurar que o produto seja acompanhado por instruções e informações de segurança numa língua determinada pelo Estado-Membro em causa, facilmente compreensível pelos utilizadores.
 

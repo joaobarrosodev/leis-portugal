@@ -244,6 +244,8 @@
 
 [1.4. Sistema 3](anexo-v/1-4-sistema-3.md)
 
+[1.4-A. Sistema 3+](anexo-v/1-4-a-sistema-3.md)
+
 [1.5. Sistema 4](anexo-v/1-5-sistema-4.md)
 
 [1.6. Produtos de construção para os quais tenha sido emitida uma Avaliação Técnica Europeia](anexo-v/1-6-produtos-de-construcao-para-os-quais-tenha-sido-emitida.md)
@@ -254,14 +256,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/7ccf1f1d-db74-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 124 de 20.5.2003, p. 36.
+> ([^1^](http://publications.europa.eu/resource/cellar/6a27f5b9-a69b-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 124 de 20.5.2003, p. 36.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/7ccf1f1d-db74-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 357 de 31.12.2002, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/6a27f5b9-a69b-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 357 de 31.12.2002, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/7ccf1f1d-db74-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 248 de 16.9.2002, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/6a27f5b9-a69b-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 248 de 16.9.2002, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/7ccf1f1d-db74-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 312 de 23.12.1995, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/6a27f5b9-a69b-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 312 de 23.12.1995, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/7ccf1f1d-db74-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 292 de 15.11.1996, p. 2.
+> ([^5^](http://publications.europa.eu/resource/cellar/6a27f5b9-a69b-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 292 de 15.11.1996, p. 2.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/7ccf1f1d-db74-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 136 de 31.5.1999, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/6a27f5b9-a69b-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 136 de 31.5.1999, p. 1.
