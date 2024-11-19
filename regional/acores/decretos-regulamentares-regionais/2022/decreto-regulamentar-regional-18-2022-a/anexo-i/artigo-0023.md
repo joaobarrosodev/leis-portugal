@@ -45,3 +45,5 @@ t) Participar na elaboração dos instrumentos de planeamento, designadamente o 
 u) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
 2 - A DPOJ é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19

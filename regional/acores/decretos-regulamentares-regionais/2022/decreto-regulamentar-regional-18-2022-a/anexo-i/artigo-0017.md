@@ -37,3 +37,5 @@ o) Organizar e manter atualizada a contabilidade do FRE e, de um modo geral, ass
 p) Tramitar todas as matérias relacionadas com as candidaturas e pedidos de reembolsos no âmbito do Fundo Social Europeu.
 
 3 - Os STA funcionam na direta dependência do presidente do conselho diretivo do FRE.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19

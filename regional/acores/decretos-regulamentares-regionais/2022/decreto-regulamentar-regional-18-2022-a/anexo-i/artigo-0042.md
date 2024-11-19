@@ -33,3 +33,5 @@ n) Emitir parecer sobre os projetos de diplomas com incidência nas atividades e
 o) Elaborar estudos de natureza jurídica que visem a coerência e a racionalidade dos vários diplomas com incidência nas atividades económicas.
 
 2 - No desempenho das suas competências, e sempre que se mostre necessário, a IRAE pode solicitar a cooperação de outras entidades ou organismos, nomeadamente das forças de segurança pública.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19

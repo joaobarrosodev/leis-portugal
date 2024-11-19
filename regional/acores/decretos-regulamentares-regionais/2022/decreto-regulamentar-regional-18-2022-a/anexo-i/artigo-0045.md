@@ -47,3 +47,5 @@ s) Assegurar a realização de outras tarefas que, no âmbito da sua área de co
 4 - O chefe de divisão é coadjuvado no desempenho das competências previstas nas alíneas a) a c) do n.º 1 por inspetores, superiores ou técnicos, designados para o efeito.
 
 5 - Os inspetores indicados na alínea anterior exercem, ainda, as competências que nos termos da lei lhe sejam delegadas ou subdelegadas.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19

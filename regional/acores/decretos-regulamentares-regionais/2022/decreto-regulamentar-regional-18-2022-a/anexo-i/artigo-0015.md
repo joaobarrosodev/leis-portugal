@@ -11,3 +11,5 @@
 5 - Sem prejuízo do diploma previsto no número anterior, aplica-se, subsidiariamente, aos membros do conselho diretivo o disposto no Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Regional.
 
 6 - O apoio logístico e administrativo de funcionamento do FRE compete aos respetivos serviços técnicos e de apoio.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19

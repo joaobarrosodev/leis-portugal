@@ -35,3 +35,5 @@ o) Executar ou ordenar a execução das medidas destinadas a assegurar o abastec
 p) Promover a divulgação dos resultados da atividade operacional de inspeção, fiscalização e investigação, sem prejuízo das regras inerentes ao segredo de justiça.
 
 2 - O inspetor regional é substituído nas suas faltas e impedimentos por quem ele designar para esse efeito.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19

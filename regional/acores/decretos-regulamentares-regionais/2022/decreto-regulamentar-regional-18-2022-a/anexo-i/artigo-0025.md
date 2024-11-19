@@ -4,7 +4,7 @@
 
 a) Coadjuvar e apoiar o secretário regional na formulação e concretização das políticas de emprego, trabalho, formação e qualificação profissional, acompanhando a execução das medidas delas decorrentes;
 
-b) Implementar mecanismos de coordenação regional e intersetorial para as políticas de emprego, formação e qualificação profissional, reabilitação profissional e trabalho;
+b) Implementar mecanismos de coordenação regional e intersetorial para as políticas de emprego, formação, qualificação profissional, reabilitação profissional e trabalho;
 
 c) Participar nos estudos preparatórios, elaboração ou reformulação da legislação sobre emprego, formação e qualificação profissional e trabalho;
 
@@ -46,8 +46,8 @@ u) Exercer as competências previstas na lei em matéria de despedimentos coleti
 
 v) Autorizar a abertura e o funcionamento dos centros de reconhecimento e validação de competências;
 
-w) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade;
+w) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
-x) Coordenar a participação da Região Autónoma dos Açores nos campeonatos das profissões.
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 17/2023/A - Diário da República n.º 143/2023, Série I de 2023-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2023-216154393), em vigor a partir de 2023-07-26

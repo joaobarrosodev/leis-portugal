@@ -9,3 +9,5 @@ b) Do direito a possuir e usar arma de todas as classes previstas na Lei n.º 5/
 c) De receber auxílio de quaisquer autoridades ou agentes de autoridade para o desempenho das missões que lhe forem confiadas.
 
 2 - O pessoal referido no número anterior é investido em poderes de autoridade pública, não lhe podendo ser impedida a entrada nos lugares, sujeitos à competência de intervenção inspetiva, desde que identificado pela exibição do cartão de livre-trânsito.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19

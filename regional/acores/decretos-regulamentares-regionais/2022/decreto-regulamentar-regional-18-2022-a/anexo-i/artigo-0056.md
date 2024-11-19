@@ -29,3 +29,5 @@ l) Autorizar, nos termos da lei, o exercício da atividade de segurança no trab
 m) Exercer as atribuições em matéria de licenciamento que lhe sejam cometidas pela lei;
 
 n) Exercer as demais atribuições legalmente cometidas ao serviço com competência inspetiva do ministério responsável pela área laboral.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19

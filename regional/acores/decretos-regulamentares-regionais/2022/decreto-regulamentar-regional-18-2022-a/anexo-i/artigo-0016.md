@@ -43,3 +43,5 @@ d) Autorizar as despesas, dentro dos limites legais.
 4 - Os membros do conselho diretivo são solidariamente responsáveis pelos atos praticados no exercício das suas funções.
 
 5 - São isentos de responsabilidade os membros do conselho diretivo que, tendo estado presentes na reunião em que foi tomada a deliberação, tiverem manifestado o seu desacordo, em declaração registada na respetiva ata, bem como os membros ausentes que tenham declarado por escrito o seu desacordo, que igualmente será registado na ata.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19

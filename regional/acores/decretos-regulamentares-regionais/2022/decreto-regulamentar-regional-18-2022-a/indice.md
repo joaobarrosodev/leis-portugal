@@ -24,6 +24,8 @@
 
 ### Capítulo I — Atribuições e competências
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
+
 [Artigo 1.º — Objeto](anexo-i/artigo-0001.md)
 
 [Artigo 2.º — Atribuições](anexo-i/artigo-0002.md)
@@ -32,19 +34,31 @@
 
 ### Capítulo II — Estrutura orgânica
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
+
 [Artigo 4.º — Estrutura geral](anexo-i/artigo-0004.md)
 
 ### Capítulo III — Órgãos e serviços
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
+
 #### Secção I — Serviços Consultivos
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
+
 ##### Subsecção I — Conselho de Juventude dos Açores
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
 
 [Artigo 5.º — Natureza, missão e competências](anexo-i/artigo-0005.md)
 
 #### Secção II — Serviços Executivos
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
+
 ##### Subsecção I — Direção de Serviços Administrativos e Financeiros
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
 
 [Artigo 6.º — Competências](anexo-i/artigo-0006.md)
 
@@ -52,9 +66,13 @@
 
 ##### Subsecção II — Gabinete de Assuntos Jurídicos
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
+
 [Artigo 8.º — Competências](anexo-i/artigo-0008.md)
 
 ##### Subsecção III — Gabinete de Recursos Digitais e da Comunicação
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
 
 [Artigo 9.º — Missão e competências](anexo-i/artigo-0009.md)
 
@@ -64,17 +82,25 @@
 
 ##### Subsecção IV — Centro de Artesanato e Design dos Açores
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
+
 [Artigo 12.º — Missão e competências](anexo-i/artigo-0012.md)
 
 ##### Subsecção V — Observatório do Emprego e Qualificação Profissional
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
 
 [Artigo 13.º — Missão e competências](anexo-i/artigo-0013.md)
 
 ##### Subsecção VI — Gabinete de Defesa do Consumidor
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
+
 [Artigo 14.º — Missão e competências](anexo-i/artigo-0014.md)
 
 ##### Subsecção VII — Fundo Regional do Emprego
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
 
 [Artigo 15.º — Natureza e estatuto](anexo-i/artigo-0015.md)
 
@@ -83,6 +109,8 @@
 [Artigo 17.º — Serviços técnicos e de apoio](anexo-i/artigo-0017.md)
 
 ##### Subsecção VIII — Direção Regional da Juventude
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
 
 [Artigo 18.º — Natureza e missão](anexo-i/artigo-0018.md)
 
@@ -97,6 +125,8 @@
 [Artigo 23.º — Divisão da Participação e Ocupação dos Jovens](anexo-i/artigo-0023.md)
 
 ##### Subsecção IX — Direção Regional de Qualificação Profissional e Emprego
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
 
 [Artigo 24.º — Natureza e missão](anexo-i/artigo-0024.md)
 
@@ -136,7 +166,11 @@
 
 #### Secção III — Serviços Inspetivos
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
+
 ##### Subsecção I — Inspeção Regional das Atividades Económicas
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
 
 [Artigo 41.º — Natureza e missão](anexo-i/artigo-0041.md)
 
@@ -168,6 +202,8 @@
 
 ##### Subsecção II — Inspeção Regional do Trabalho
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
+
 [Artigo 55.º — Natureza, missão e âmbito](anexo-i/artigo-0055.md)
 
 [Artigo 56.º — Competências](anexo-i/artigo-0056.md)
@@ -189,6 +225,8 @@
 [Artigo 64.º — Regimes jurídicos da atividade inspetiva e do pessoal](anexo-i/artigo-0064.md)
 
 ### Capítulo IV
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
 
 [Artigo 65.º — Quadros de pessoal](anexo-i/artigo-0065.md)
 

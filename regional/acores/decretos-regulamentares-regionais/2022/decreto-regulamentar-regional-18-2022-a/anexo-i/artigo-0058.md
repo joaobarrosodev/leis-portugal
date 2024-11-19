@@ -27,3 +27,5 @@ k) Impor, sempre que necessário, a comparência nos serviços de qualquer traba
 l) Promover a celebração de protocolos de colaboração com outras instituições públicas ou privadas, regionais, nacionais ou internacionais, no âmbito das relações de trabalho, da segurança e saúde no trabalho;
 
 m) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
