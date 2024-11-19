@@ -32,6 +32,10 @@
 
 [Artigo 15.º — Portal de dados abertos](artigo-0015.md)
 
+[Artigo 15.º-A — Regulamentação](artigo-0015-a.md)
+
 [Artigo 16.º — Entrada em vigor e produção de efeitos](artigo-0016.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (a que se refere o n.º 4 do artigo 10.º)](anexo/anexo.md)
