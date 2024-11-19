@@ -79,3 +79,5 @@ kk) Exercer as demais competências que lhe sejam cometidas por lei e por outros
 2 - Para a prossecução das competências genericamente referidas no número anterior, e quando o caráter multidisciplinar das atividades a desenvolver o justifique, podem ser criados grupos de trabalho constituídos por trabalhadores afetos à DRH.
 
 3 - O diretor regional a que se refere o n.º 3 do artigo anterior pode, nos termos da legislação aplicável, delegar competências nos dirigentes da DRH.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19

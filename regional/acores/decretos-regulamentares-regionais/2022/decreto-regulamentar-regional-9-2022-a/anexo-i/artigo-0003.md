@@ -16,7 +16,7 @@ iv) Direção Regional da Solidariedade Social;
 
 v) Direção Regional para a Promoção da Igualdade e Inclusão Social;
 
-vi) Direção Regional da Habitação;
+vi) [Revogada.]
 
 vii) Direção Regional da Ciência e Tecnologia;
 
@@ -47,3 +47,5 @@ b) O Fundo Regional da Ciência e Tecnologia, doravante designado FRCT, criado p
 5 - O Vice-Presidente do Governo Regional exerce as competências do Governo Regional na NONAGON - Parque de Ciência e Tecnologia de São Miguel e na PCTTER - Parque de Ciência e Tecnologia da Ilha Terceira, TERINOV.
 
 6 - Podem ser criados grupos de trabalho e equipas de projetos, nos termos da legislação aplicável, sempre que a natureza dos objetivos a alcançar o aconselhe e o Vice-Presidente do Governo Regional o julgue necessário.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19

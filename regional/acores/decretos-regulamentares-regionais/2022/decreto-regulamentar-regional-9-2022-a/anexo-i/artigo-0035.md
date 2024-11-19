@@ -47,3 +47,5 @@ u) Assegurar a realização de outras tarefas que, no âmbito da sua área de co
 2 - A DSPGP é dirigida por um diretor de serviços, cargo de direção intermédia de 1.º grau.
 
 3 - A DSPGP integra a Divisão de Infraestruturas e Planeamento.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19

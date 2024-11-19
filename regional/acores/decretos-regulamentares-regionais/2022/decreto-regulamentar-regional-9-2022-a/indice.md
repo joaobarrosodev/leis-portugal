@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [ANEXO I — Orgânica da Vice-Presidência do Governo Regional](anexo-i/anexo.md)
 
 ### Capítulo I — Atribuições e competências
@@ -85,6 +87,8 @@
 [Artigo 23.º — Núcleo de Apoio Financeiro e Administrativo](anexo-i/artigo-0023.md)
 
 ##### Subsecção VI — Direção Regional da Habitação
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 20/2024/A - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2024-896834906), em vigor a partir de 2024-11-19
 
 [Artigo 24.º — Natureza e missão](anexo-i/artigo-0024.md)
 
