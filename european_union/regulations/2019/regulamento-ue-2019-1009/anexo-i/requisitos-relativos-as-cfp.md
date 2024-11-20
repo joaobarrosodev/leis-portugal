@@ -8,11 +8,11 @@
 
 4. Sempre que a conformidade com um dado requisito (como a inexistência de um determinado contaminante) decorrer certa e incontestavelmente da natureza ou do processo de fabrico de um produto fertilizante UE, essa conformidade pode ser presumida na avaliação do processo de conformidade, sem necessidade de verificação (por exemplo, mediante teste), sob responsabilidade do fabricante.
 
-5. Só podem estar presentes resíduos de uma substância farmacologicamente ativa, na aceção do Regulamento (CE) n.º 470/2009 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/ad76ef1b-ac62-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0002)), num produto fertilizante UE se essa substância:
+5. Só podem estar presentes resíduos de uma substância farmacologicamente ativa, na aceção do Regulamento (CE) n.º 470/2009 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0002)), num produto fertilizante UE se essa substância:
 
-— constar do quadro 1 do anexo do Regulamento (UE) n.º 37/2010 ([^2^](http://publications.europa.eu/resource/cellar/ad76ef1b-ac62-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0003)) da Comissão, ou
+— constar do quadro 1 do anexo do Regulamento (UE) n.º 37/2010 ([^2^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0003)) da Comissão, ou
 
-— tiver tido um valor de referência para a tomada de medidas estabelecido em conformidade com o Regulamento (UE) 2019/1871 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/ad76ef1b-ac62-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0004)), e a substância ou os respetivos resíduos estiverem presentes no produto fertilizante UE num nível inferior a esse valor de referência.
+— tiver tido um valor de referência para a tomada de medidas estabelecido em conformidade com o Regulamento (UE) 2019/1871 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0004)), e a substância ou os respetivos resíduos estiverem presentes no produto fertilizante UE num nível inferior a esse valor de referência.
 
 5-A. Um produto fertilizante UE só pode conter uma substância ativa na aceção do artigo 2.º, n.º 2, do Regulamento (CE) n.º 1107/2009 se esse produto fertilizante UE não tiver uma função fitofarmacêutica na aceção do artigo 2.º, n.º 1, desse regulamento.
 
@@ -70,7 +70,7 @@ f) Arsénio inorgânico (As): 40 mg/kg de matéria seca.
 | --- | --- | --- | --- | --- |
 | n | c | m | M |  |
 | *Salmonella* spp. | 5 | 0 | 0 | Ausência em 25 g ou 25 ml |
-| *Escherichia coli* ou *Enterococcaceae* | 5 | 5 | 0 | 1 000 em 1 g ou 1 ml |
+| [**►M10**](http://publications.europa.eu/resource/celex/32024R2786) *Escherichia coli* ou enterococos**◄** | 5 | 5 | 0 | 1 000 em 1 g ou 1 ml |
 
 | n | = | número de amostras a testar, |
 | --- | --- | --- |
@@ -156,7 +156,7 @@ g) Biureto (C2H5N3O2): 12 g/kg de matéria seca.
 | --- | --- | --- | --- | --- |
 | n | c | m | M |  |
 | *Salmonella* spp. | 5 | 0 | 0 | Ausência em 25 g ou 25 ml |
-| *Escherichia coli* ou *Enterococcaceae* | 5 | 5 | 0 | 1 000 em 1 g ou 1 ml |
+| [**►M10**](http://publications.europa.eu/resource/celex/32024R2786) *Escherichia coli* ou enterococos**◄** | 5 | 5 | 0 | 1 000 em 1 g ou 1 ml |
 
 | n | = | número de amostras a testar, |
 | --- | --- | --- |
@@ -226,7 +226,7 @@ c) 2 %, em massa, de óxido de potássio (K2O) total.
 | --- | --- | --- | --- | --- |
 | n | c | m | M |  |
 | *Salmonella* spp. | 5 | 0 | 0 | Ausência em 25 g ou 25 ml |
-| *Escherichia coli* ou *Enterococcaceae* | 5 | 5 | 0 | 1 000 em 1 g ou 1 ml |
+| [**►M10**](http://publications.europa.eu/resource/celex/32024R2786) *Escherichia coli* ou enterococos**◄** | 5 | 5 | 0 | 1 000 em 1 g ou 1 ml |
 
 | n | = | número de amostras a testar, |
 | --- | --- | --- |
@@ -457,7 +457,7 @@ Níquel (Ni) 2 000
 | Adubo de micronutrientes em suspensão | Uma suspensão de diferentes formas de adubo inorgânico elementar de micronutrientes | 2 %, em massa, de um adubo de micronutrientes em suspensão é constituído por um micronutriente |
 | Adubo de micronutrientes quelatado | Um adubo inorgânico elementar sólido de micronutrientes solúvel em água em que o micronutriente declarado é combinado quimicamente com um ou vários agentes quelatantes que satisfaçam os requisitos da CMC 1, anexo II, parte II | — 5 %, em massa, de um adubo de micronutrientes quelatado é constituído por um micronutriente solúvel em água, e — pelo menos 80 % do micronutriente solúvel em água deve ser quelatado por um agente quelatante que satisfaça os requisitos da CMC 1, anexo II, parte II |
 | [▼M1](http://publications.europa.eu/resource/celex/32021R1768) |  |  |
-| Quelatos de micronutrientes de UVCB [(^1^)](http://publications.europa.eu/resource/cellar/ad76ef1b-ac62-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0005) | Um adubo inorgânico elementar sólido de micronutrientes solúvel em água em que o micronutriente declarado é combinado quimicamente com um ou vários agentes quelatantes que satisfaçam os requisitos da CMC 1, anexo II, parte II | — 5 %, em massa, de quelatos de micronutrientes de UVCB constituído por um micronutriente solúvel em água, e pelo menos 80 % do micronutriente solúvel em água deve ser quelatado (fração quelatada) e pelo menos 50 % do micronutriente solúvel em água deve ser quelatado por agentes quelatantes específicos que satisfaçam os requisitos da CMC 1, anexo II, parte II |
+| Quelatos de micronutrientes de UVCB [(^1^)](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0005) | Um adubo inorgânico elementar sólido de micronutrientes solúvel em água em que o micronutriente declarado é combinado quimicamente com um ou vários agentes quelatantes que satisfaçam os requisitos da CMC 1, anexo II, parte II | — 5 %, em massa, de quelatos de micronutrientes de UVCB constituído por um micronutriente solúvel em água, e pelo menos 80 % do micronutriente solúvel em água deve ser quelatado (fração quelatada) e pelo menos 50 % do micronutriente solúvel em água deve ser quelatado por agentes quelatantes específicos que satisfaçam os requisitos da CMC 1, anexo II, parte II |
 | [▼B](http://publications.europa.eu/resource/celex/32019R1009) |  |  |
 | Adubo de micronutriente complexado | Um adubo inorgânico elementar sólido de micronutrientes solúvel em água em que o micronutriente declarado é combinado quimicamente com um ou vários agentes complexantes que satisfaçam os requisitos da CMC 1, anexo II, parte II | — 5 %, em massa, de um adubo micronutriente complexado é constituído por um micronutriente solúvel em água, e — pelo menos 80 % do micronutriente solúvel em água deve estar complexado por um agente complexante que satisfaça os requisitos da CMC 1, anexo II, parte II |
 | (^1^) UVBC: substâncias de composição desconhecida ou variável, produtos de reação complexos ou materiais biológicos. |  |  |
@@ -522,7 +522,7 @@ f) Arsénio inorgânico (As): 40 mg/kg de matéria seca.
 | --- | --- | --- | --- | --- |
 | n | c | m | M |  |
 | *Salmonella* spp. | 5 | 0 | 0 | Ausência em 25 g ou 25 ml |
-| *Escherichia coli* ou *Enterococcacea*I | 5 | 5 | 0 | 1 000 em 1 g ou 1 ml |
+| [**►M10**](http://publications.europa.eu/resource/celex/32024R2786) *Escherichia coli* ou enterococos**◄** | 5 | 5 | 0 | 1 000 em 1 g ou 1 ml |
 
 | n | = | número de amostras a testar, |
 | --- | --- | --- |
@@ -564,7 +564,7 @@ f) Arsénio inorgânico (As): 40 mg/kg de matéria seca.
 | --- | --- | --- | --- | --- |
 | **n** | **c** | **m** | **M** |  |
 | *Salmonella* spp. | 5 | 0 | 0 | Ausência em 25 g ou 25 ml |
-| *Escherichia coli* ou *EnterococcaceaI* | 5 | 5 | 0 | 1 000 em 1 g ou 1 ml |
+| [**►M10**](http://publications.europa.eu/resource/celex/32024R2786) *Escherichia coli* ou enterococos**◄** | 5 | 5 | 0 | 1 000 em 1 g ou 1 ml |
 
 Em que:
 
@@ -606,7 +606,7 @@ Arsénio inorgânico (As) 40 mg/kg de matéria seca.
 | --- | --- | --- | --- | --- |
 | n | c | m | M |  |
 | *Salmonella* spp. | 5 | 0 | 0 | Ausência em 25 g ou 25 ml |
-| *Escherichia coli* ou *Enterococcaceae* | 5 | 5 | 0 | 1 000 em 1 g ou 1 ml |
+| [**►M10**](http://publications.europa.eu/resource/celex/32024R2786) *Escherichia coli* ou enterococos**◄** | 5 | 5 | 0 | 1 000 em 1 g ou 1 ml |
 
 | n | = | número de amostras a testar, |
 | --- | --- | --- |
@@ -679,7 +679,7 @@ f) Arsénio inorgânico (As): 40 mg/kg de matéria seca.
 | *Vibrio* spp. | 5 | 0 | Ausência em 25 g ou 25 ml |
 | *Shigella* spp. | 5 | 0 | Ausência em 25 g ou 25 ml |
 | *Staphyloccocus aureus* | 5 | 0 | Ausência em 25 g ou 25 ml |
-| *Enterococcaceae* | 5 | 2 | 10 UFC/g |
+| [**►M10**](http://publications.europa.eu/resource/celex/32024R2786) *Enterococos* **◄** | 5 | 2 | 10 UFC/g |
 | Contagem em placas de microrganismos anaeróbios, a menos que o bioestimulante microbiano para plantas seja uma bactéria aeróbia | 5 | 2 | 10^5^ UFC/g ou ml |
 | Contagem de bolores e leveduras, a menos que o bioestimulante microbiano para plantas seja um fungo | 5 | 2 | 1 000 UFC/g ou ml |
 
@@ -699,7 +699,7 @@ f) Arsénio inorgânico (As): 40 mg/kg de matéria seca.
 | --- | --- | --- | --- | --- |
 | n | c | m | M |  |
 | *Salmonella* spp. | 5 | 0 | 0 | Ausência em 25 g ou 25 ml |
-| *Escherichia coli* ou *Enterococcaceae* | 5 | 5 | 0 | 1 000 em 1 g ou 1 ml |
+| [**►M10**](http://publications.europa.eu/resource/celex/32024R2786) *Escherichia coli* ou enterococos**◄** | 5 | 5 | 0 | 1 000 em 1 g ou 1 ml |
 
 | n | = | número de amostras a testar, |
 | --- | --- | --- |

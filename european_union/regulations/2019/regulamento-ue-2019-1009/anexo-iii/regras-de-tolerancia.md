@@ -62,25 +62,18 @@ Concentração superior a 2 % e inferior ou igual a 10 % ± 20 % do valor declar
 
 Concentração superior a 10 % ± 1,0 pontos percentuais em termos absolutos
 
-**Formas do nutriente declarado e outros parâmetros declarados** **Tolerância admissível do teor declarado de macronutrientes e de outros parâmetros declarados**
-
-Formas declaradas de azoto (N) Desvio relativo de ± 25 % em relação ao valor declarado, até um máximo de 2 pontos percentuais em termos absolutos
-
-Formas declaradas de pentóxido de fósforo (P2O5) Desvio relativo de ± 25 % em relação ao valor declarado, até um máximo de 2 pontos percentuais em termos absolutos
-
-Formas declaradas de óxido de potássio (K2O) Desvio relativo de ± 25 % em relação ao valor declarado, até um máximo de 2 pontos percentuais em termos absolutos
-
-Formas declaradas de azoto (N), de pentóxido de fósforo (P2O5) ou de óxido de potássio (K2O), em adubos binários ± 1,5 pontos percentuais em termos absolutos
-
-Formas declaradas de azoto (N), de pentóxido de fósforo (P2O5) ou de óxido de potássio (K2O), em adubos terciários ± 1,9 pontos percentuais em termos absolutos
-
-Óxido de magnésio (MgO), óxido de cálcio (CaO), trióxido de enxofre (SO3) totais e solúveis em água Desvio relativo de – 50 e + 100 % em relação ao valor declarado desses nutrientes, até um máximo de – 2 e + 4 pontos percentuais em termos absolutos
-
-Óxido de sódio (Na2O) total e solúvel em água – 25 % do teor declarado, até um máximo de 0,9 pontos percentuais em termos absolutos + 50 % do teor declarado, até um máximo de 1,8 pontos percentuais em termos absolutos
-
-Granulometria Desvio relativo de ± 20 % em relação à percentagem declarada de material que passa num determinado peneiro
-
-Quantidade Desvio relativo de ± 1 % em relação ao valor declarado
+| **Formas do nutriente declarado e outros parâmetros declarados** | **Tolerância admissível do teor declarado de macronutrientes e de outros parâmetros declarados** |
+| --- | --- |
+| Formas declaradas de azoto (N) | Desvio relativo de ± 25 % em relação ao valor declarado, até um máximo de 2 pontos percentuais em termos absolutos |
+| Formas declaradas de pentóxido de fósforo (P2O5) | Desvio relativo de ± 25 % em relação ao valor declarado, até um máximo de 2 pontos percentuais em termos absolutos |
+| Formas declaradas de óxido de potássio (K2O) | Desvio relativo de ± 25 % em relação ao valor declarado, até um máximo de 2 pontos percentuais em termos absolutos |
+| Formas declaradas de azoto (N), de pentóxido de fósforo (P2O5) ou de óxido de potássio (K2O), em adubos binários | ± 1,5 pontos percentuais em termos absolutos |
+| Formas declaradas de azoto (N), de pentóxido de fósforo (P2O5) ou de óxido de potássio (K2O), em adubos terciários | ± 1,9 pontos percentuais em termos absolutos |
+| Óxido de magnésio (MgO), óxido de cálcio (CaO), trióxido de enxofre (SO3) totais e solúveis em água | Desvio relativo de – 50 e + 100 % em relação ao valor declarado desses nutrientes, até um máximo de – 2 e + 4 pontos percentuais em termos absolutos |
+| Óxido de sódio (Na2O) total e solúvel em água | – 25 % do teor declarado, até um máximo de 0,9 pontos percentuais em termos absolutos + 50 % do teor declarado, até um máximo de 1,8 pontos percentuais em termos absolutos |
+| Granulometria | Desvio relativo de ± 20 % em relação à percentagem declarada de material que passa num determinado peneiro |
+| [▼M10](http://publications.europa.eu/resource/celex/32024R2786) |  |
+| Quantidade | Desvio relativo de ± 1 % em relação ao valor declarado para produtos da CFP 1(C)(I) Desvio relativo de ± 5 % em relação ao valor declarado para produtos da CFP 1(C)(II) |
 
 **Micronutriente** **Tolerância admissível do teor declarado das formas do micronutriente**
 
@@ -89,8 +82,6 @@ Concentração inferior ou igual a 2 % ± 50 % do valor declarado
 Concentração superior a 2 % e inferior ou igual a 10 % ± 50 % do valor declarado e até ao máximo de 1,0 ponto percentual em termos absolutos
 
 Concentração superior a 10 % ± 1,0 ponto percentual em termos absolutos
-
-Quantidade: Desvio relativo de ± 5 % em relação ao valor declarado
 
 Formas do nutriente declarado e outros parâmetros declarados Tolerâncias admissíveis do parâmetro declarado
 
@@ -138,11 +129,12 @@ Quantidade Desvio relativo de ± 1 % em relação ao valor declarado
 | Pentóxido de fósforo (P2O5) extraível com CaCl2/DTPA (cloreto de cálcio/ácido dietilenotriaminopentacético; «Solúvel em CAT») | Desvio relativo de ± 75 % em relação ao valor declarado |
 | Óxido de potássio (K2O) extraível com CaCl2/DTPA (cloreto de cálcio/ácido dietilenotriaminopentacético; «Solúvel em CAT») | Desvio relativo de ± 75 % em relação ao valor declarado |
 
-Composto inibidor Tolerância admissível do teor declarado de compostos inibidores
-
-Concentração inferior ou igual a 2 % ± 20 % do valor declarado
-
-Concentração superior a 2 % ± 0,3 pontos percentuais em termos absolutos
+| Composto inibidor | Tolerância admissível do teor declarado de compostos inibidores |
+| --- | --- |
+| Concentração inferior ou igual a 2 % | ± 20 % do valor declarado |
+| [▼M10](http://publications.europa.eu/resource/celex/32024R2786) |  |
+| Concentração superior a 2 % | ± 10 % do valor declarado e até ao máximo de ± 2 % em termos absolutos |
+| [▼B](http://publications.europa.eu/resource/celex/32019R1009) |  |
 
 Quantidade: Desvio relativo de ± 5 % em relação ao valor declarado
 
