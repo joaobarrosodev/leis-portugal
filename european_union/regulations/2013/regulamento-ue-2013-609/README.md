@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-07-11 | leis-portugal (ato por identificar) |
 | 2021-04-28 | REGULAMENTO DELEGADO (UE) 2021/571 |
 | 2023-03-21 | REGULAMENTO DELEGADO (UE) 2023/439 |
+| 2024-11-20 | REGULAMENTO DELEGADO (UE) 2024/2791 |

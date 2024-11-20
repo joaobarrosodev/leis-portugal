@@ -21,7 +21,7 @@
 | succinato de D-alfa-tocoferil-polietilenoglicol-1000 (TPGS) |  |  | X |  |  |  |
 | Vitamina K |  |  |  |  |  |  |
 | filoquinona (fitomenadiona) | X | X | X | X |  |  |
-| menaquinona [(^1^)](http://publications.europa.eu/resource/cellar/c8ecead3-d369-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0002) |  |  | X | X |  |  |
+| menaquinona [(^1^)](http://publications.europa.eu/resource/cellar/dd86b6b0-a681-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0002) |  |  | X | X |  |  |
 | Vitamina C |  |  |  |  |  |  |
 | Ácido L-ascórbico | X | X | X | X |  |  |
 | L-ascorbato de sódio | X | X | X | X |  |  |
@@ -122,6 +122,9 @@
 | bisglicinato ferroso | X | X | X | X |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32013R0609) |  |  |  |  |  |  |
 | L-pidolato ferroso |  |  | X | X |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32024R2791) |  |  |  |  |  |  |
+| caseinato de ferro de leite [(^5^)](http://publications.europa.eu/resource/cellar/dd86b6b0-a681-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0006) |  |  | X (em produtos não destinados a lactentes e crianças pequenas) | X |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32013R0609) |  |  |  |  |  |  |
 | Zinco |  |  |  |  |  |  |
 | acetato de zinco | X | X | X | X |  |  |
 | cloreto de zinco | X | X | X | X |  |  |
@@ -152,7 +155,7 @@
 | selenato de sódio | X |  | X | X |  |  |
 | hidrogenosselenito de sódio |  |  | X | X |  |  |
 | selenito de sódio | X |  | X | X |  |  |
-| levedura enriquecida em selénio [(^2^)](http://publications.europa.eu/resource/cellar/c8ecead3-d369-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0003) |  |  | X | X |  |  |
+| levedura enriquecida em selénio [(^2^)](http://publications.europa.eu/resource/cellar/dd86b6b0-a681-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0003) |  |  | X | X |  |  |
 | Crómio |  |  |  |  |  |  |
 | cloreto de crómio (III) e a sua forma hexa-hidratada |  |  | X | X |  |  |
 | sulfato de crómio (III) e a sua forma hexa-hidratada |  |  | X | X |  |  |
@@ -177,13 +180,13 @@
 | Boro |  |  |  |  |  |  |
 | borato de sódio |  |  | X | X |  |  |
 | ácido bórico |  |  | X | X |  |  |
-| Aminoácidos [(^3^)](http://publications.europa.eu/resource/cellar/c8ecead3-d369-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0004) |  |  |  |  |  |  |
+| Aminoácidos [(^3^)](http://publications.europa.eu/resource/cellar/dd86b6b0-a681-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0004) |  |  |  |  |  |  |
 | L-alanina |  |  | X | X |  |  |
 | L-arginina | X e respetivo cloridrato | X e respetivo cloridrato | X | X |  |  |
 | ácido L-aspártico |  |  | X |  |  |  |
 | L-citrulina |  |  | X |  |  |  |
 | L-cisteína | X e respetivo cloridrato | X e respetivo cloridrato | X | X |  |  |
-| Cistina [(^4^)](http://publications.europa.eu/resource/cellar/c8ecead3-d369-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0005) | X e respetivo cloridrato | X e respetivo cloridrato | X | X |  |  |
+| Cistina [(^4^)](http://publications.europa.eu/resource/cellar/dd86b6b0-a681-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0005) | X e respetivo cloridrato | X e respetivo cloridrato | X | X |  |  |
 | L-histidina | X e respetivo cloridrato | X e respetivo cloridrato | X | X |  |  |
 | ácido L-glutâmico |  |  | X | X |  |  |
 | L-glutamina |  |  | X | X |  |  |
@@ -228,6 +231,6 @@
 | bitartarato de colina | X | X | X | X |  |  |
 | citrato de colina | X | X | X | X |  |  |
 | inositol | X | X | X | X |  |  |
-| (^1^) Menaquinona essencialmente sob a forma de menaquinona-7 e, em menor grau, menaquinona-6. (^2^) Leveduras enriquecidas em selénio produzidas por fermentação na presença de selenito de sódio como fonte de selénio e contendo, na forma seca tal como é comercializada, 2,5 mg Se/g, no máximo. A espécie orgânica com selénio predominantemente presente na levedura é a selenometionina (entre 60 e 85 % do selénio total extraído do produto). O teor de outros compostos orgânicos com selénio, incluindo a selenocisteína, não deve exceder 10 % do selénio total extraído. Os níveis do selénio inorgânico não devem normalmente exceder 1 % do selénio total extraído. (^3^) No que se refere aos aminoácidos utilizados em fórmulas para lactentes, fórmulas de transição, alimentos transformados à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens só pode ser utilizado o cloridrato especificamente mencionado. No que se refere aos aminoácidos utilizados em alimentos destinados a fins medicinais específicos e substitutos integrais da dieta para controlo do peso, podem também ser utilizados, se for o caso, os respetivos sais de sódio, potássio, cálcio e magnésio, bem como os respetivos cloridratos. (^4^) Em caso de utilização em fórmulas para lactentes, fórmulas de transição, alimentos transformados à base de cereais e alimentos para bebés destinados a lactentes e crianças pequenas, só pode ser utilizada a forma L-cistina. |  |  |  |  |  |  |
+| (^1^) Menaquinona essencialmente sob a forma de menaquinona-7 e, em menor grau, menaquinona-6. (^2^) Leveduras enriquecidas em selénio produzidas por fermentação na presença de selenito de sódio como fonte de selénio e contendo, na forma seca tal como é comercializada, 2,5 mg Se/g, no máximo. A espécie orgânica com selénio predominantemente presente na levedura é a selenometionina (entre 60 e 85 % do selénio total extraído do produto). O teor de outros compostos orgânicos com selénio, incluindo a selenocisteína, não deve exceder 10 % do selénio total extraído. Os níveis do selénio inorgânico não devem normalmente exceder 1 % do selénio total extraído. (^3^) No que se refere aos aminoácidos utilizados em fórmulas para lactentes, fórmulas de transição, alimentos transformados à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens só pode ser utilizado o cloridrato especificamente mencionado. No que se refere aos aminoácidos utilizados em alimentos destinados a fins medicinais específicos e substitutos integrais da dieta para controlo do peso, podem também ser utilizados, se for o caso, os respetivos sais de sódio, potássio, cálcio e magnésio, bem como os respetivos cloridratos. (^4^) Em caso de utilização em fórmulas para lactentes, fórmulas de transição, alimentos transformados à base de cereais e alimentos para bebés destinados a lactentes e crianças pequenas, só pode ser utilizada a forma L-cistina. (^5^) Tal como consta na lista da União de novos alimentos do Regulamento de Execução (UE) 2017/2470 da Comissão. |  |  |  |  |  |  |
 
 ---
