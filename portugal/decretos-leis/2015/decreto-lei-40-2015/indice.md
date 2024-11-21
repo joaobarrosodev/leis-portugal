@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — ESTATUTOS DA AUTORIDADE NACIONAL DA AVIAÇÃO CIVIL](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais

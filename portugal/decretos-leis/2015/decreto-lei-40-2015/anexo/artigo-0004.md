@@ -26,7 +26,7 @@ i) Defender os direitos e interesses legítimos dos utentes do setor da aviaçã
 
 j) Promover a segurança aérea, regulamentando, supervisionando, auditando, inspecionando e fiscalizando as organizações, as atividades, os equipamentos, os sistemas e as instalações do setor da aviação civil;
 
-k) Estabelecer objetivos de segurança na sua vertente safety para a operação de meios aéreos ou de infraestruturas de apoio à operação de meios aéreos, para a produção ou manutenção de meios aéreos e para a prestação dos serviços de gestão do tráfego aéreo, de informação e comunicações aeronáuticas, de navegação e vigilância, e de gestão do espaço aéreo e dos fluxos do tráfego aéreo, garantindo o seu cumprimento através da sua supervisão permanente;
+k) Estabelecer objetivos de segurança na sua vertente safety para a operação de meios aéreos ou de infraestruturas de apoio à operação de meios aéreos, para a produção ou manutenção de meios aéreos e para a prestação dos serviços de gestão do tráfego aéreo, de informação e comunicações aeronáuticas, de navegação aérea e vigilância, de meteorologia aeronáutica e de gestão do espaço aéreo e dos fluxos do tráfego aéreo, garantido o seu cumprimento através da sua supervisão permanente;
 
 l) Colaborar na definição das políticas de planeamento civil de emergência;
 
@@ -34,7 +34,7 @@ m) Supervisionar e garantir o cumprimento das normas europeias que regulam o cé
 
 n) Supervisionar e garantir o cumprimento das normas europeias relativas à produção e à aeronavegabilidade permanente das aeronaves e dos produtos, peças e equipamentos conexos, bem como à certificação das entidades e do pessoal envolvido nestas tarefas, enquanto autoridade competente;
 
-o) Regulamentar, certificar e supervisionar as aeronaves, a operação, as pistas e entidades de projeto, de produção, de gestão de aeronavegabilidade, de formação e de manutenção, referente às aeronaves mencionadas no anexo II do Regulamento (CE) n.º 216/2008, do Parlamento Europeu e do Conselho, de 20 de fevereiro de 2008, relativo a regras comuns no domínio da aviação civil e que cria a Agência Europeia para a Segurança da Aviação;
+o) Regulamentar, certificar e supervisionar as aeronaves, a operação, as pistas e entidades de projeto, de produção, de gestão de aeronavegabilidade, de formação e de manutenção, referente às aeronaves mencionadas no anexo i do Regulamento (UE) 2018/1139, do Parlamento Europeu e do Conselho, de 4 de julho de 2018, relativo a regras comuns no domínio da aviação civil que cria a Agência da União Europeia para a Segurança da Aviação (Regulamento Base);
 
 p) Aprovar, enquanto entidade designada para o efeito pelo Governo, as altitudes mínimas de voo para cada rota dos serviços de tráfego aéreo, no espaço aéreo sob jurisdição do Estado português e o tipo de desempenho de navegação exigido para a operação em rota;
 
@@ -92,26 +92,28 @@ pp) Autorizar, após consulta ao Ministério dos Negócios Estrangeiros, a entra
 
 4 - A ANAC assegura diretamente a representação técnica do Estado Português nos órgãos, entidades e organismos europeus e internacionais na área da aviação civil, enquanto autoridade nacional da aviação civil.
 
-5 - A ANAC é a autoridade responsável pela implementação das regras de execução do Regulamento (CE) n.º 216/2008, do Parlamento Europeu e do Conselho, de 20 de fevereiro de 2008, relativo a regras comuns no domínio da aviação civil e que cria a Agência Europeia para a Segurança da Aviação (Regulamento Base), ficando designada concretamente, e no âmbito da implementação de tais regras, como:
+5 - A ANAC é a autoridade designada pela implementação das regras de execução do Regulamento (UE) 2018/1139, do Parlamento Europeu e do Conselho, de 4 de julho de 2018, relativo a regras comuns no domínio da aviação civil que cria a Agência da União Europeia para a Segurança da Aviação (Regulamento Base), ficando designada concretamente, e no âmbito da implementação de tais regras, como:
 
-a) Autoridade supervisora nacional para efeitos do disposto no Regulamento (CE) n.º 549/2004, do Parlamento Europeu e do Conselho, de 10 de março de 2004, alterado pelo Regulamento (CE) n.º 1070/2009, do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, que estabelece o quadro para a realização do céu único europeu, com exceção da matéria relativa à meteorologia para navegação aérea; e
+a) Autoridade supervisora nacional para efeitos do disposto no Regulamento (CE) n.º 549/2004, do Parlamento Europeu e do Conselho, de 10 de março de 2004, alterado pelo Regulamento (CE) n.º 1070/2009, do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, que estabelece o quadro para a realização do céu único europeu; e
 
-b) Autoridade aeronáutica nacional para efeitos do Regulamento (CE) n.º 216/2008, do Parlamento Europeu e do Conselho, de 20 de fevereiro de 2008, relativo a regras comuns no domínio da aviação civil e que cria a Agência Europeia para a Segurança da Aviação, alterado pelo Regulamento (CE) n.º 1108/2009, do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, exclusivamente no âmbito da aviação civil.
+b) Autoridade aeronáutica nacional para efeitos do Regulamento (UE) 2018/1139, do Parlamento Europeu e do Conselho, de 4 de julho de 2018, exclusivamente no âmbito da aviação civil.
 
 6 - A ANAC é ainda, nos termos e no âmbito do Regulamento Base referido no número anterior, a autoridade competente, designadamente:
 
-a) Para efeitos do Regulamento (UE) n.º 805/2011, da Comissão, de 10 de agosto de 2011, que estabelece regras detalhadas para as licenças de controlador de tráfego aéreo e certos certificados;
+a) Para efeitos do Regulamento (UE) 2015/340, da Comissão, de 20 de fevereiro de 2015, que estabelece os requisitos técnicos e os procedimentos administrativos relativos às licenças e aos certificados dos controladores de tráfego aéreo, em conformidade com o Regulamento (UE) 2018/1139, do Parlamento Europeu e do Conselho, de 4 de julho de 2018;
 
-b) Para efeitos do disposto no Regulamento (CE) n.º 2042/2003, da Comissão, de 20 de novembro de 2003, relativo à aeronavegabilidade permanente das aeronaves e dos produtos, peças e equipamentos aeronáuticos, bem como à certificação das entidades e do pessoal envolvido nestas tarefas;
+b) Para efeitos do Regulamento (UE) n.º 1321/2014, da Comissão, de 26 de novembro de 2014, relativo à aeronavegabilidade permanente das aeronaves e dos produtos, peças e equipamentos aeronáuticos, bem como à certificação das entidades e do pessoal envolvidos nestas tarefas;
 
 c) Para efeitos do disposto no Regulamento (UE) n.º 748/2012, de 3 de agosto de 2012, alterado pelo Regulamento (UE) n.º 7/2013, da Comissão, de 8 de janeiro de 2013, e pelo Regulamento (UE) n.º 69/2014, da Comissão, de 27 de janeiro de 2014, que estabelece as normas de execução relativas à aeronavegabilidade e à certificação ambiental das aeronaves e dos produtos, peças e equipamentos conexos, bem como à certificação das entidades de projeto e produção;
 
-d) Para efeitos do Regulamento (UE) n.º 1178/2011, da Comissão, de 3 de novembro de 2011, alterado pelo Regulamento (UE) n.º 290/2012, da Comissão, de 30 de março de 2012, e pelo Regulamento (UE) n.º 70/2014, da Comissão, de 27 de janeiro de 2014, que estabelece os requisitos técnicos e os procedimentos administrativos para as tripulações da aviação civil, em conformidade com o Regulamento (CE) n.º 216/2008, do Parlamento Europeu e do Conselho;
+d) Para efeitos do Regulamento (UE) n.º 1178/2011, da Comissão, de 3 de novembro de 2011, na sua redação atual, que estabelece os requisitos técnicos e os procedimentos administrativos para as tripulações da aviação civil, em conformidade com o Regulamento (UE) n.º 2018/1139, do Parlamento Europeu e do Conselho, de 4 de julho de 2018;
 
-e) Para efeitos do disposto no Regulamento (UE) n.º 965/2012, da Comissão, de 5 de outubro de 2012, alterado pelo Regulamento (UE) n.º 800/2013, da Comissão, de 14 de agosto de 2013, e pelo Regulamento (UE) n.º 71/2014, da Comissão, de 27 de janeiro de 2014, que estabelece os requisitos técnicos e os procedimentos administrativos para as operações aéreas, em conformidade com o Regulamento (CE) n.º 216/2008, do Parlamento Europeu e do Conselho;
+e) Para efeitos do disposto no Regulamento (UE) n.º 965/2012, da Comissão, de 5 de outubro de 2012, na sua redação atual, que estabelece os requisitos técnicos e os procedimentos administrativos para as operações aéreas, em conformidade com o Regulamento (UE) n.º 2018/1139, do Parlamento Europeu e do Conselho, de 4 de julho de 2018;
 
-f) Para efeitos de recolha, de avaliação, de tratamento e de armazenamento, proteção e divulgação das comunicações de ocorrências no âmbito da aviação civil, previstas no Decreto-Lei n.º 218/2005, de 14 de dezembro;
+f) Para efeitos do Regulamento (UE) n.º 376/2014, do Parlamento Europeu e do Conselho, de 3 de abril de 2014, relativo à comunicação, à análise e ao seguimento de ocorrências na aviação civil;
 
 g) Para efeitos de comunicação e notificação à Comissão Europeia e à Agência Europeia para a Segurança da Aviação, das derrogações e isenções, de natureza estritamente técnica, referentes à aplicabilidade da legislação europeia no Estado Português e ainda dos problemas de segurança imprevistos.
 
 7 - A ANAC é a autoridade nacional responsável pela coordenação técnica de todas as atividades relacionadas com a aviação civil, colaborando com as demais autoridades com competências diretas ou indiretas no setor da aviação civil.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 75/2024 - Diário da República n.º 205/2024, Série I de 2024-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2024-892125865), em vigor a partir de 2024-11-21

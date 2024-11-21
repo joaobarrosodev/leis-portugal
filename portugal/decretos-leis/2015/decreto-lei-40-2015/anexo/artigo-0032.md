@@ -34,7 +34,7 @@ h) Os dispositivos de treino artificial e respetivos operadores;
 
 i) Os operadores de transporte aéreo e os operadores de trabalho aéreo;
 
-j) Os prestadores de serviços de navegação aérea, com exceção dos prestadores de serviços de meteorologia aeronáutica;
+j) Os prestadores de serviços de navegação aérea;
 
 k) Os sistemas de apoio à navegação aérea, sujeitos a certificação nos termos da lei.
 
@@ -60,7 +60,7 @@ f) A atividade de instrutor em dispositivo de treino artificial;
 
 g) O exercício da atividade de trabalho aéreo por operadores não estabelecidos em Portugal;
 
-h) A introdução de novos sistemas funcionais ou de alterações aos sistemas funcionais existentes, em matéria de segurança, nos termos do Regulamento de Execução (UE) n.º 1034/2011, da Comissão, de 17 de outubro de 2011, relativo à supervisão da segurança nos serviços de gestão do tráfego aéreo e de navegação aérea;
+h) A introdução de novos sistemas funcionais ou de alterações aos sistemas funcionais existentes, em matéria de segurança, nos termos do Regulamento de Execução (UE) 2017/373, da Comissão, de 1 de março de 2017, que estabelece requisitos comuns para os prestadores de serviços de gestão do tráfego aéreo/de navegação aérea e de outras funções de rede da gestão do tráfego aéreo e respetiva supervisão;
 
 i) As organizações de fabrico nacional de aeronaves ultraleves para fins comerciais.
 
@@ -96,10 +96,12 @@ n) As condições de segurança relativas à aviação geral;
 
 o) Os programas e os cursos do pessoal aeronáutico e outro pessoal da aviação civil, para habilitação para o exercício de funções aeronáuticas;
 
-p) Os projetos e modificações de aeronaves constantes do anexo II do Regulamento (CE) n.º 216/2008, do Parlamento Europeu e do Conselho, de 20 de fevereiro de 2008, na sua redação atual e na demais legislação aplicável;
+p) Os projetos e modificações de aeronaves constantes do anexo i do Regulamento (UE) 2018/1139, do Parlamento Europeu e do Conselho, de 4 de julho de 2018, relativo a regras comuns no domínio da aviação civil que cria a Agência da União Europeia para a Segurança da Aviação e na demais legislação aplicável;
 
 q) Os certificados de conformidade emitidos por uma entidade detentora de uma Carta de Acordo para produção sem certificação de organização de produção.
 
 7 - Estão sujeitas a credenciação as entidades públicas ou privadas para o exercício de funções técnicas no âmbito das suas atribuições, nos termos da regulamentação internacional e da União Europeia.
 
 8 - Estão sujeitas a reconhecimento pela ANAC as autorizações para exercer a atividade de trabalho aéreo emitidas a operadores de outro Estado-Membro da União Europeia ou Estado do Espaço Económico Europeu, com vista ao exercício dessa mesma atividade no território e espaço aéreo sob jurisdição nacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 75/2024 - Diário da República n.º 205/2024, Série I de 2024-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2024-892125865), em vigor a partir de 2024-11-21
