@@ -4,16 +4,16 @@
 
 2 - Cada trabalhador com funções técnicas deve ser portador de um documento individual emitido pelo GAMA, constituído por um cartão de identificação, o qual inclui os elementos de identificação constantes do anexo I ao presente decreto-lei, do qual faz parte integrante.
 
-3 - O trabalhador responsável pela inspeção e pela investigação técnicas deve assegurar-se que as ações necessárias às mesmas são conduzidas de acordo com a metodologia comum europeia aplicável, incluindo o cumprimento do disposto no Regulamento de Execução (UE) n.º 1034/2011, da Comissão, de 17 de outubro de 2011, e no artigo 8.º da Lei n.º 18/2012, de 7 de maio.
+3 - O trabalhador responsável pela inspeção e pela investigação técnicas deve assegurar que as ações necessárias às mesmas são conduzidas de acordo com a metodologia comum europeia aplicável, incluindo o cumprimento do disposto no artigo 8.º da Lei n.º 18/2012, de 7 de maio.
 
-4 - O diretor, no exercício dos seus poderes de autoridade, pode encarregar os trabalhadores do GAMA, que desempenhem funções inspetivas no domínio da meteorologia aeronáutica civil, das seguintes tarefas:
+4 - [Revogado.]
 
-a) Aceder, a qualquer hora e sem necessidade de aviso prévio, às instalações, equipamentos, aplicações informáticas e serviços de meteorologia aeronáutica civil das entidades sujeitas a inspeção e controlo, quando portadores de documento de identificação próprio, de modelo a fixar por portaria do membro do Governo responsável pela área do mar, sem prejuízo da necessidade de possuírem cartão de identificação e poderem aceder às áreas restritas dos aeródromos emitido pela ANAC;
+5 - [Revogado.]
 
-b) Requisitar para análise os equipamentos, materiais, documentos e elementos de informação, em suporte físico ou digital, que sejam indispensáveis ao exercício das suas competências;
+6 - Os trabalhadores com funções de investigação são providos por despacho do diretor, em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos, de entre profissionais de reconhecido mérito e comprovada experiência nas matérias atinentes à investigação de segurança de acidentes e incidentes marítimos, sendo remunerados pelo nível 47 da tabela remuneratória única.
 
-c) Recomendar aos prestadores de serviços a correção de deficiências.
+7 - O exercício de funções no GAMA é considerado, para todos os efeitos legais, como tempo de serviço efetivo prestado na categoria de origem.
 
-5 - Os trabalhadores referidos no número anterior devem propor ao diretor as medidas previstas na alínea e) do n.º 2 do artigo 7.º, quando verifiquem o incumprimento de obrigações legais, a violação de padrões de qualidade regulamentarmente definidos ou a recusa do acesso a informação relevante.
+8 - A dotação de investigadores é aprovada por despacho dos membros do Governo responsáveis pelas áreas das finanças e do mar.
 
-6 - O exercício de funções no GAMA é considerado, para todos os efeitos legais, como tempo de serviço efetivo prestado na categoria de origem.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 75/2024 - Diário da República n.º 205/2024, Série I de 2024-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2024-892125865), em vigor a partir de 2024-11-21

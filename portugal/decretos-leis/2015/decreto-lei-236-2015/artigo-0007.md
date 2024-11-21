@@ -6,10 +6,12 @@
 
 a) Constituir mandatários e designar representantes do GAMA junto de outras entidades;
 
-b) Liquidar e cobrar as taxas que sejam devidas ao GAMA, nos termos da lei, bem como exigir pagamentos resultantes de proveitos da sua atividade ou devidos pelo prestador de serviços de meteorologia aeronáutica civil;
+b) Liquidar e cobrar as taxas que sejam devidas ao GAMA, nos termos da lei, bem como exigir pagamentos resultantes de proveitos da sua atividade;
 
 c) Instaurar processos que visem punir ou prevenir a prática de infrações às normas cujo cumprimento esteja sob supervisão do GAMA;
 
 d) Iniciar e decidir os processos de contraordenação da competência do GAMA e aplicar as correspondentes sanções;
 
-e) Suspender ou cancelar as autorizações e certificações concedidas, nos termos estabelecidos nos regimes aplicáveis, e ordenar a cessação de atividades ou o encerramento de instalações, até que deixe de se verificar a situação de incumprimento que motivou tal cessação ou encerramento.
+e) [Revogada.]
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 75/2024 - Diário da República n.º 205/2024, Série I de 2024-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2024-892125865), em vigor a partir de 2024-11-21

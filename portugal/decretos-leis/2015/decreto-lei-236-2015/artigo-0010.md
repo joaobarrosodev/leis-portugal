@@ -9,3 +9,9 @@ a) As taxas e outras receitas devidas em resultado do exercício da sua atividad
 b) As comparticipações e subsídios concedidos por organismos nacionais, comunitários ou extracomunitários, no âmbito de programas e projetos estruturais;
 
 c) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou outro título.
+
+3 - As importâncias a que se refere o número anterior constituem receita própria do GAMA, a inscrever no Orçamento do Estado, consignada à despesa com as atribuições do GAMA.
+
+4 - As receitas próprias não aplicadas em cada ano transitam para o ano seguinte.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 75/2024 - Diário da República n.º 205/2024, Série I de 2024-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2024-892125865), em vigor a partir de 2024-11-21

@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Jurisdição territorial e sede](artigo-0003.md)
 
-[Artigo 4.º — Autoridade supervisora nacional e órgão de investigação](artigo-0004.md)
+[Artigo 4.º — Órgão de investigação de acidentes marítimos](artigo-0004.md)
 
 [Artigo 5.º — Missão](artigo-0005.md)
 
@@ -30,7 +30,7 @@
 
 [Artigo 14.º — Trabalhadores](artigo-0014.md)
 
-[Artigo 15.º — Perfil do corpo técnico do GAMA](artigo-0015.md)
+[Artigo 15.º — Exercício de funções técnicas no GAMA](artigo-0015.md)
 
 [Artigo 16.º — Sucessão](artigo-0016.md)
 
@@ -45,6 +45,8 @@
 [Artigo 21.º — Norma revogatória](artigo-0021.md)
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Elementos do cartão de identificação](anexo-i/anexo.md)
 

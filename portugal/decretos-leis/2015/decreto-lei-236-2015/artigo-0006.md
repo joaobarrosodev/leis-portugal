@@ -1,20 +1,6 @@
 ###### Artigo 6.º — Atribuições
 
-1 - Na qualidade de autoridade supervisora nacional em matéria de meteorologia aeronáutica civil, o GAMA prossegue as seguintes atribuições:
-
-a) Contribuir para a segurança, regularidade e eficiência da aviação civil, supervisionando e inspecionando as organizações, as atividades, os equipamentos e as instalações do setor da meteorologia aeronáutica civil, assegurando o cumprimento das normas internacionais e europeias aplicáveis;
-
-b) Certificar os procedimentos, as organizações, os serviços, as infraestruturas, os equipamentos, os sistemas e demais meios afetos à prestação de serviços de meteorologia à aviação civil e as condições de prestação de serviços de meteorologia aeronáutica civil;
-
-c) Instaurar e instruir os processos de contraordenação resultantes da violação das disposições legais e regulamentares em matéria de meteorologia aeronáutica civil, bem como aplicar as respetivas sanções;
-
-d) Cooperar com as demais entidades públicas em matéria de meteorologia aeronáutica, produzindo e prestando informação ao Governo e ao público na área da meteorologia aeronáutica civil;
-
-e) Assegurar a representação técnica do Estado português nos organismos europeus e internacionais na área da meteorologia aeronáutica civil;
-
-f) Elaborar o relatório anual de supervisão da segurança operacional, na área da meteorologia aeronáutica civil, incluído no relatório anual do Estado enviado à Comissão Europeia, conforme previsto no artigo 15.º do Regulamento de Execução (UE) n.º 1034/2011, da Comissão, de 17 de outubro de 2011;
-
-g) Comunicar à Autoridade Nacional da Aviação Civil (ANAC) as ocorrências que possam determinar a suspensão ou o cancelamento das autorizações e certificações concedidas, nos termos previstos nos regimes aplicáveis, bem como a cessação de atividades ou o encerramento de instalações, até que deixe de se verificar a situação de incumprimento que motivou tal cessação ou encerramento.
+1 - [Revogado.]
 
 2 - Na qualidade de órgão de investigação de acidentes no setor do transporte marítimo, o GAMA prossegue as seguintes atribuições:
 
@@ -22,7 +8,7 @@ a) Desenvolver, de modo autónomo e independente, as atividades de investigaçã
 
 b) Determinar, nos casos em que atue como Estado-Membro investigador principal, em colaboração com os órgãos congéneres de investigação dos outros Estados legitimamente interessados, o âmbito da investigação e os aspetos práticos da sua realização;
 
-c) Respeitar a metodologia comum para a investigação de acidentes e incidentes marítimos, aprovada pelo Regulamento (UE) n.º 1286/2011, da Comissão, de 9 de dezembro de 2011;
+c) Respeitar a metodologia comum para a investigação de acidentes e incidentes marítimos, aprovada pelo Regulamento (UE) n.º 1286/2011, da Comissão, de 9 de dezembro de 2011, bem como o Código de Investigação de Acidentes Marítimos da OMI (Casualty Investigation Code), anexo à Resolução MSC. 255 (84) de 16 de maio de 2008, na sua redação atual;
 
 d) Assegurar que a investigação técnica é iniciada logo após a verificação do acidente ou incidente marítimo, ou, não sendo possível, no prazo de dois meses após a ocorrência do mesmo;
 
@@ -63,3 +49,5 @@ vii) Organizar ações de formação relevantes para os investigadores;
 viii) Promover a cooperação com os órgãos de investigação de países terceiros e com as organizações internacionais de investigação de acidentes marítimos, nos domínios abrangidos pela Lei n.º 18/2012, de 7 de maio;
 
 ix) Prestar todas as informações pertinentes aos órgãos de investigação técnica.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 75/2024 - Diário da República n.º 205/2024, Série I de 2024-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2024-892125865), em vigor a partir de 2024-11-21
