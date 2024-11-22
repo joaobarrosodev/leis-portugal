@@ -41,5 +41,3 @@ b) O desdobrável referido na alínea anterior é acompanhado de uma capa de pro
 7.º O termo de passagem do certificado de encarte é assinado pelo Chefe do Estado-Maior da Armada.
 
 (ver modelo no documento original)
-
-> Alterado pelo/a [Portaria n.º 108/2023 - Diário da República n.º 77/2023, Série I de 2023-04-19](https://diariodarepublica.pt/dr/detalhe/portaria/108-2023-211996391), em vigor a partir de 2023-04-24, produz efeitos a partir de 2023-01-01
