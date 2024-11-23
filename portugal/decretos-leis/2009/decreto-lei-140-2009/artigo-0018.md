@@ -1,7 +1,15 @@
 ###### Artigo 18.º — Autoria do relatório prévio para bens culturais móveis
 
-1 - O relatório prévio relativo a obras ou intervenções de conservação e restauro em bens culturais móveis é da responsabilidade de um técnico habilitado com formação superior de cinco anos em conservação e restauro e cinco anos de experiência profissional após a obtenção do título académico.
+1 - O relatório prévio relativo a obras ou intervenções de conservação e restauro em bens culturais móveis e património móvel integrado é da responsabilidade de um técnico com qualificação legalmente reconhecida e com cinco anos de experiência profissional após obtenção do título académico.
 
-2 - A formação superior e a experiência profissional referidas no número anterior devem ser relevantes na respectiva área de especialidade e no âmbito das obras ou intervenções em causa.
+2 - Entende-se por técnicos com qualificação legalmente reconhecida os conservadores-restauradores com licenciatura e mestrado pós-Bolonha em conservação e restauro, e os demais conservadores-restauradores com as seguintes qualificações:
 
-3 - A administração do património cultural competente pode, a título excepcional e de forma fundamentada, admitir técnicos com qualificações académicas inferiores às exigidas no presente decreto-lei para a elaboração do relatório prévio relativo a obras ou intervenções em bens culturais móveis desde que adequadas para o efeito e sem prejuízo de um mínimo de cinco anos de experiência profissional na respectiva área de especialidade.
+a) Licenciatura em Conservação e Restauro anterior ao processo de Bolonha;
+
+b) Bacharelato em Conservação e Restauro com ingresso até 1997;
+
+c) Cursos superiores em Conservação e Restauro ministrados por estabelecimento de ensino superior estrangeiro reconhecidos por uma instituição pública de ensino superior nacional, nos termos dos artigos 20.º a 22.º do Decreto-Lei n.º 66/2018, de 16 de agosto.
+
+3 - A formação superior referida no número anterior e a experiência profissional devem ser relevantes na respetiva área de especialidade e no âmbito das obras ou intervenções em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2024 - Diário da República n.º 227/2024, Série I de 2024-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2024-897548401), em vigor a partir de 2024-11-23

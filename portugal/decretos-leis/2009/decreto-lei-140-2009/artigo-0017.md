@@ -6,8 +6,10 @@ a) Identificação do proprietário, do possuidor e demais detentores de direito
 
 b) Relatório prévio;
 
-c) Comprovativo das qualificações exigidas ao responsável pela direcção das obras ou intervenções;
+c) Comprovativo das qualificações e currículo profissional do responsável pela direção e coordenação das obras ou intervenções;
 
-d) Composição e currículos profissionais dos elementos da equipa técnica;
+d) Composição, comprovativos das qualificações e currículos profissionais dos elementos da equipa técnica;
 
 e) Prazo de execução e orçamento previstos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2024 - Diário da República n.º 227/2024, Série I de 2024-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2024-897548401), em vigor a partir de 2024-11-23

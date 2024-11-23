@@ -38,6 +38,8 @@
 
 [Artigo 15.º — Elementos do relatório prévio para bens culturais imóveis](artigo-0015.md)
 
+[Artigo 15.º-A — Obras e intervenções de conservação e restauro em imóveis classificados](artigo-0015-a.md)
+
 ### Capítulo IV — Bens culturais móveis
 
 [Artigo 16.º — Autorização](artigo-0016.md)
