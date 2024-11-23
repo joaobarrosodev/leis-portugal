@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Regime da Gestão de Ativos](anexo/anexo.md)
 
 ## Título I — Disposições gerais

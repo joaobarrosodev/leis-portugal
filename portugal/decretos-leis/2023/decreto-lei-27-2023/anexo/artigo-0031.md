@@ -29,3 +29,7 @@ b) Celebra um seguro de responsabilidade civil profissional suficiente que cubra
 a) São investidos em ativos líquidos ou prontamente convertíveis em numerário no curto prazo;
 
 b) Não incluem posições especulativas.
+
+8 - A sociedade gestora pode investir os montantes que excedam os fundos próprios, exigíveis nos termos da lei, desde que o investimento seja, a todo o tempo, acessório em relação à atividade principal, e sejam prevenidos os conflitos de interesses, competindo à CMVM regulamentar os termos em que essa atividade pode ocorrer.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 89/2024 - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2024-896834901), em vigor a partir de 2024-11-23
