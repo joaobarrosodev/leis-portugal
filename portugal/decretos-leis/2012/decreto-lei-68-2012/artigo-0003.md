@@ -1,8 +1,8 @@
 ###### Artigo 3.º — Missão e atribuições
 
-1 - O IPMA, I. P., é o laboratório de Estado que tem por missão assegurar a prossecução das estratégias e políticas nacionais nos domínios do mar e da atmosfera promovendo e coordenando a investigação, o desenvolvimento tecnológico, a inovação e a prestação de serviços.
+1 - O IPMA, I. P., é o laboratório do Estado que tem por missão assegurar a prossecução das estratégias e políticas nacionais nos domínios do mar e da atmosfera promovendo e coordenando a investigação, o desenvolvimento tecnológico, a inovação e a prestação de serviços.
 
-2 - O IPMA, I. P., é investido nas funções de autoridade nacional de meteorologia, com exceção da meteorologia aeronáutica civil.
+2 - O IPMA, I. P., é investido nas funções de autoridade nacional do clima, da sismologia, do geomagnetismo e da meteorologia, com exceção da meteorologia aeronáutica civil.
 
 3 - São atribuições do IPMA, I. P.:
 
@@ -51,5 +51,7 @@ a) Colaborar, nos termos da lei, com empresas, instituições, associações e f
 b) Acolher investigadores no âmbito de programas cooperativos de investigação, assegurando as condições para a execução das atividades no âmbito desses programas;
 
 c) Estabelecer ou colaborar em programas de formação.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 75/2024 - Diário da República n.º 205/2024, Série I de 2024-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2024-892125865), em vigor a partir de 2024-11-24
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 236/2015 - Diário da República n.º 201/2015, Série I de 2015-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-2015-70686130), em vigor a partir de 2015-10-15
