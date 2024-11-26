@@ -96,8 +96,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/fd736d46-b769-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 228 de 9.9.1996, p. 1. Decisão com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006 (JO L 363 de 20.12.2006, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/4c15da8c-a680-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 228 de 9.9.1996, p. 1. Decisão com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006 (JO L 363 de 20.12.2006, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/fd736d46-b769-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 327 de 22.12.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Decisão n.º 2455/2001/CE (JO L 331 de 15.12.2001, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/4c15da8c-a680-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 327 de 22.12.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Decisão n.º 2455/2001/CE (JO L 331 de 15.12.2001, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/fd736d46-b769-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 257 de 10.10.1996, p. 26. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 166/2006 do Parlamento Europeu e do Conselho (JO L 33 de 4.2.2006, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/4c15da8c-a680-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 257 de 10.10.1996, p. 26. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 166/2006 do Parlamento Europeu e do Conselho (JO L 33 de 4.2.2006, p. 1).
