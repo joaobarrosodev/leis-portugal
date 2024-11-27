@@ -2,7 +2,9 @@
 
 1. Os fabricantes devem assegurar que os veículos são concebidos, construídos e montados a fim de minimizar o risco de lesões nos ocupantes do veículo e demais pessoas na área envolvente do veículo.
 
-2. Os fabricantes devem assegurar que os veículos, componentes e unidades técnicas cumprem os requisitos aplicáveis enunciados no presente regulamento, incluindo os requisitos relativos aos seguintes elementos:
+2.
+
+Os fabricantes devem assegurar que os veículos, componentes e unidades técnicas cumprem os requisitos aplicáveis enunciados no presente regulamento, incluindo os requisitos relativos aos seguintes elementos:
 
 a) Integridade da estrutura do veículo;
 
@@ -48,7 +50,7 @@ u) Lagartas;
 
 v) Acoplamentos mecânicos, incluindo proteção contra erros de adaptação.
 
-3. Os componentes de veículos, cujos riscos de natureza elétrica sejam abrangidos pelos atos delegados ou de execução adotados por força do presente regulamento, não estão sujeitos à Diretiva 2006/95/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa à harmonização das legislações dos Estados-Membros no domínio do material elétrico destinado a ser utilizado dentro de certos limites de tensão ([^1^](http://publications.europa.eu/resource/cellar/03457697-7298-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0001)).
+3. Os componentes de veículos, cujos riscos de natureza elétrica sejam abrangidos pelos atos delegados ou de execução adotados por força do presente regulamento, não estão sujeitos à Diretiva 2006/95/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa à harmonização das legislações dos Estados-Membros no domínio do material elétrico destinado a ser utilizado dentro de certos limites de tensão ([^1^](http://publications.europa.eu/resource/cellar/01b54cc8-ac73-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0001)).
 
 4. Os requisitos referidos nos n.^os^ 1 e 2 aplicam-se a veículos e a sistemas, componentes e unidades técnicas a destinados a esses veículos, desde que sejam aplicáveis nos termos do Anexo I.
 
