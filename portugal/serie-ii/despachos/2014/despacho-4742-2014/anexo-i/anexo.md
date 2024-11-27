@@ -408,6 +408,10 @@ Grupo 8 - Hormonas e medicamentos usados no tratamento das doenças endócrinas
 
 8.5.1.3 - Progestagénios.
 
+8.5.1.3.1 - Medicamentos para o tratamento da endometriose
+
+> Aditado pelo/a [Despacho n.º 13958/2024](https://diariodarepublica.pt/dr/detalhe/despacho/13958-2024-897796669), publicado em 2024-11-26.
+
 8.5.2 - Androgénios e anabolizantes.
 
 8.6 - Estimulantes da ovulação e gonadotropinas.

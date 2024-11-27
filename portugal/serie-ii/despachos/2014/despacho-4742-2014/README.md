@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-04-02 | Despacho n.º 4742/2014 |
+| 2024-11-27 | Despacho n.º 13958/2024 |
