@@ -2,7 +2,7 @@
 
 As organizações de produtores da pesca e da aquicultura podem receber apoio financeiro para armazenagem dos produtos enumerados no anexo II ou dos produtos abrangidos pelo código NC 0302 enumerados no anexo I, alínea a), do presente regulamento, desde que:
 
-a) As condições para a ajuda ao armazenamento estabelecidas no Regulamento (UE) n.º 508/2014 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/caee862d-90ae-11ea-aac4-01aa75ed71a1.0018.03/DOC_1#E0008)) sejam cumpridas;
+a) As condições para a ajuda ao armazenamento estabelecidas no Regulamento (UE) n.º 508/2014 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/f520a498-ac6b-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0008)) sejam cumpridas;
 
 b) Os produtos tenham sido colocados no mercado por organizações de produtores sem que tenha sido encontrado um comprador ao preço de desencadeamento referido no artigo 31.º;
 
