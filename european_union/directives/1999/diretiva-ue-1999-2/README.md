@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-03-13 | Directiva 1999/2/CE do Parlamento Europeu e do Conselho de 22 de Fevereiro de 1999 |
+| 2024-11-27 | M1 e mais 2 atos |

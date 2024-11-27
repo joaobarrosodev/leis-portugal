@@ -1,8 +1,8 @@
-## ANEXO II — FONTES DE RADIAÇÃO IONIZANTE
+### FONTES DE RADIAÇÃO IONIZANTE
 
 Os géneros alimentícios apenas podem ser tratados pelas seguintes fontes de radiação ionizante:
 
-a) Raios gama emitidos por radionuclídeos 60Co ou 137Cs;
+a) Raios gama emitidos por radionuclídeos ^60^Co ou ^137^Cs;
 
 b) Raios X produzidos por aparelhos que funcionem com uma energia nominal (energia quântica máxima) igual ou inferior a 5 MeV;
 

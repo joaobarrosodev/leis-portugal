@@ -1,10 +1,10 @@
-###### Artigo 15.°
+###### Artigo 15.º
 
 Os Estados-membros aplicarão as respectivas disposições legislativas, regulamentares e administrativas para darem cumprimento à presente directiva de forma a:
 
-- autorizar, até, 20 de Setembro de 2000, a comercialização e a utilização de géneros alimentícios irradiados,
+— autorizar, até, 20 de Setembro de 2000, a comercialização e a utilização de géneros alimentícios irradiados,
 
-- proibir, até 20 de Março de 2001, a comercialização e a utilização de géneros alimentícios irradiados que não observem o disposto na presente directiva.
+— proibir, até 20 de Março de 2001, a comercialização e a utilização de géneros alimentícios irradiados que não observem o disposto na presente directiva.
 
 Desse facto informarão a Comissão.
 

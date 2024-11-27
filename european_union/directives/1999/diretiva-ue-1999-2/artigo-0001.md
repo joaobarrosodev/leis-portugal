@@ -1,8 +1,10 @@
-###### Artigo 1.°
+###### Artigo 1.º
 
 1. A presente directiva aplica-se ao fabrico, à comercialização e à importação de alimentos e ingredientes alimentares, adiante denominados «géneros alimentícios», tratados por radiação ionizante.
 
-2. A presente directiva não se aplica:
+2.
+
+A presente directiva não se aplica:
 
 a) Aos géneros alimentícios expostos a radiações ionizantes emitidas por instrumentos de medida ou de inspecção, desde que a dose absorvida não seja superior a 0,01 Gy para os instrumentos de inspecção que utilizam neutrões e a 0,5 Gy noutros casos, a um nível máximo de radiação de 10 MeV no caso dos raios X, de 14 MeV no caso dos neutrões e de 5 MeV noutros casos;
 

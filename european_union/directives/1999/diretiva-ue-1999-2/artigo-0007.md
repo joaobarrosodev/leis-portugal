@@ -1,33 +1,25 @@
-###### Artigo 7.°
+###### Artigo 7.º
 
-1. Os Estados-membros comunicarão à Comissão os nomes da autoridade ou autoridades competentes responsáveis:
+1.
 
-- pela aprovação prévia das instalações de irradiação,
+Os Estados-membros comunicarão à Comissão os nomes da autoridade ou autoridades competentes responsáveis:
 
-- pela atribuição de um número de referência oficial às instalações de irradiação aprovadas,
+— pela aprovação prévia das instalações de irradiação,
 
-- pelo controlo e inspecção de carácter oficial,
+— pela atribuição de um número de referência oficial às instalações de irradiação aprovadas,
 
-- pela revogação ou alteração da aprovação.
+— pelo controlo e inspecção de carácter oficial,
 
-2. A aprovação só será dada se a instalação:
+— pela revogação ou alteração da aprovação.
 
-- satisfizer o Código de Prática Internacional recomendado pela Comissão conjunta do Codex Alimentarius FAO/OMS (ref. FAO/OMS/CAC/Vol.XV Ed. 1) para a exploração de instalações de irradiação utilizadas para o tratamento de alimentos, e outras exigências adicionais que possam ser adoptadas de acordo com o procedimento previsto no artigo 12.° da presente directiva,
+2.
 
-- designar uma pessoa responsável pela observância de todas as condições necessárias à aplicação do processo.
+A aprovação só será dada se a instalação:
 
-3. Cada Estado-membro comunicará à Comissão:
+— satisfizer o Código de Prática Internacional recomendado pela Comissão conjunta do Codex Alimentarius FAO/OMS (ref. FAO/OMS/CAC/Vol. XV Ed. 1) para a exploração de instalações de irradiação utilizadas para o tratamento de alimentos, e outras exigências adicionais que possam ser aprovadas pela Comissão. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 12.º,
 
-- os nomes, endereços e números de referência das instalações de irradiação por si aprovadas, o texto do documento de aprovação, bem como qualquer decisão que suspenda ou revogue a aprovação.
+— designar uma pessoa responsável pela observância de todas as condições necessárias à aplicação do processo.
 
-Além disso, os Estados-membros comunicarão anualmente à Comissão:
+3. Cada Estado-Membro comunicará à Comissão os nomes, endereços e números de referência das instalações de irradiação por si aprovadas, o texto do documento de aprovação, bem como qualquer decisão que suspenda ou revogue a aprovação.
 
-- os resultados dos controlos efectuados nas instalações de irradiação, em especial no que diz respeito às categorias e quantidades de produtos tratados e às doses administradas,
-
-- os resultados dos controlos efectuados na fase de comercialização do produto. Os Estados-membros assegurarão que os métodos utilizados para detectar o tratamento por radiação ionizante cumpram o disposto nos pontos 1 e 2 do anexo da Directiva 85/591/CEE (11) e que os mesmos já estejam validados ou normalizados ou o sejam, logo que possível, até 1 de Janeiro de 2003, o mais tardar. Os Estados-membros informarão a Comissão dos métodos utilizados e esta avaliará a utilização e o desenvolvimento desses métodos, tomando em consideração um parecer do Comité Científico para a Alimentação Humana.
-
-4. Com base nas informações fornecidas nos termos do n.° 3, a Comissão fará publicar no Jornal Oficial das Comunidades Europeias:
-
-- indicações pormenorizadas sobre as instalações, bem como qualquer alteração da sua situação,
-
-- um relatório elaborado com base nas informações fornecidas anualmente pelas autoridades nacionais responsáveis pelo controlo.
+4. Com base nas informações fornecidas nos termos do n.º 3, a Comissão fará publicar no *Jornal Oficial da União Europeia* indicações pormenorizadas sobre as instalações, bem como qualquer alteração da sua situação.
