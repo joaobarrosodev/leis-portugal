@@ -22,7 +22,11 @@
 
 ## Anexo
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 21/2024/A - Diário da República n.º 229/2024, Série I de 2024-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2024-897816391), em vigor a partir de 2024-11-27
+
 ### Capítulo I — Missão, atribuições e competências
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 21/2024/A - Diário da República n.º 229/2024, Série I de 2024-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2024-897816391), em vigor a partir de 2024-11-27
 
 [Artigo 1.º — Missão](anexo/artigo-0001.md)
 
@@ -32,6 +36,8 @@
 
 ### Capítulo II — Estrutura orgânica
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 21/2024/A - Diário da República n.º 229/2024, Série I de 2024-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2024-897816391), em vigor a partir de 2024-11-27
+
 [Artigo 4.º — Estrutura](anexo/artigo-0004.md)
 
 [Artigo 5.º — Cooperação funcional](anexo/artigo-0005.md)
@@ -40,13 +46,21 @@
 
 ### Capítulo III — Órgãos e serviços
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 21/2024/A - Diário da República n.º 229/2024, Série I de 2024-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2024-897816391), em vigor a partir de 2024-11-27
+
 #### Secção I — Órgãos consultivos
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 21/2024/A - Diário da República n.º 229/2024, Série I de 2024-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2024-897816391), em vigor a partir de 2024-11-27
 
 [Artigo 7.º — Conselho Regional das Pescas](anexo/artigo-0007.md)
 
 #### Secção II — Serviços executivos centrais
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 21/2024/A - Diário da República n.º 229/2024, Série I de 2024-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2024-897816391), em vigor a partir de 2024-11-27
+
 ##### Subsecção I — Gabinete de Planeamento
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 21/2024/A - Diário da República n.º 229/2024, Série I de 2024-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2024-897816391), em vigor a partir de 2024-11-27
 
 [Artigo 8.º — Natureza](anexo/artigo-0008.md)
 
@@ -62,9 +76,13 @@
 
 ##### Subsecção II — Direções regionais
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 21/2024/A - Diário da República n.º 229/2024, Série I de 2024-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2024-897816391), em vigor a partir de 2024-11-27
+
 [Artigo 14.º — Competências dos diretores regionais](anexo/artigo-0014.md)
 
 ##### Subsecção III — Direção Regional das Pescas
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 21/2024/A - Diário da República n.º 229/2024, Série I de 2024-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2024-897816391), em vigor a partir de 2024-11-27
 
 [Artigo 15.º — Missão](anexo/artigo-0015.md)
 
@@ -82,6 +100,8 @@
 
 ##### Subsecção IV — Direção Regional de Políticas Marítimas
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 21/2024/A - Diário da República n.º 229/2024, Série I de 2024-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2024-897816391), em vigor a partir de 2024-11-27
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01
 
 [Artigo 22.º — Missão](anexo/artigo-0022.md)
@@ -96,11 +116,15 @@
 
 #### Secção III — Serviços executivos periféricos
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 21/2024/A - Diário da República n.º 229/2024, Série I de 2024-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2024-897816391), em vigor a partir de 2024-11-27
+
 [Artigo 27.º — Serviços de ilha](anexo/artigo-0027.md)
 
 [Artigo 28.º — Competências](anexo/artigo-0028.md)
 
 #### Secção IV — Inspeção Regional das Pescas e de Usos Marítimos
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 21/2024/A - Diário da República n.º 229/2024, Série I de 2024-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2024-897816391), em vigor a partir de 2024-11-27
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01
 

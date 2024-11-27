@@ -29,3 +29,5 @@ l) Assegurar a realização de outras tarefas que, no âmbito da sua área de co
 2 - A DSPEP é dirigida por um diretor de serviços, cargo de direção intermédia de 1.º grau.
 
 3 - A DSPEP integra a Divisão de Gestão de Apoios Financeiros.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 21/2024/A - Diário da República n.º 229/2024, Série I de 2024-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2024-897816391), em vigor a partir de 2024-11-27

@@ -56,4 +56,6 @@ z) Assegurar a realização de outras tarefas que, no âmbito da sua área de co
 
 2 - O diretor regional de Políticas Marítimas é, por inerência, o diretor do Parque Marinho dos Açores, nos termos previstos no Decreto Legislativo Regional n.º 28/2011/A, de 11 de novembro, com as alterações introduzidas pelo Decreto Legislativo Regional n.º 13/2016/A, de 19 de julho, e retificado pela Declaração de Retificação n.º 1/2016/A, de 21 de setembro, cabendo à DRPM garantir o apoio técnico, logístico e administrativo ao seu funcionamento.
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 21/2024/A - Diário da República n.º 229/2024, Série I de 2024-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2024-897816391), em vigor a partir de 2024-11-27
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 21/2022/A - Diário da República n.º 213/2022, Série I de 2022-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2022-203029570), em vigor a partir de 2022-12-01

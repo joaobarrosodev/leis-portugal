@@ -15,3 +15,5 @@ e) Proceder ao controlo de assiduidade e pontualidade do pessoal e zelar pelo cu
 f) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
 2 - A SRH é dirigida por um coordenador técnico, da carreira de assistente técnico.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 21/2024/A - Diário da República n.º 229/2024, Série I de 2024-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2024-897816391), em vigor a partir de 2024-11-27
