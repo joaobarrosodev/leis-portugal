@@ -20,7 +20,7 @@ ii) veículo L2e-U (ciclomotor de três rodas concebido para fins comerciais);
 
 c) Veículos da categoria L3e (motociclo de duas rodas), que se subdividem nas seguintes subcategorias:
 
-i) desempenho de motociclo ([^4^](http://publications.europa.eu/resource/cellar/5f88085d-3415-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0004)), que se subdivide nas seguintes subcategorias:
+i) desempenho de motociclo ([^4^](http://publications.europa.eu/resource/cellar/82a97874-ac6a-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0004)), que se subdivide nas seguintes subcategorias:
 
 — veículo L3e-A1 (motociclo de baixo desempenho),
 

@@ -230,11 +230,7 @@
 
 [Artigo 77.º — Disposições transitórias](artigo-0077.md)
 
-[Artigo 78.º — Relatórios](artigo-0078.md)
-
 [Artigo 79.º — Reexame da questão dos sistemas avançados de travagem](artigo-0079.md)
-
-[Artigo 80.º — Reexame da questão das homologações de veículos individuais](artigo-0080.md)
 
 [Artigo 81.º — Revogação](artigo-0081.md)
 
@@ -284,16 +280,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5f88085d-3415-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Ver página 1 do presente Jornal Oficial.
+> ([^1^](http://publications.europa.eu/resource/cellar/82a97874-ac6a-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Ver página 1 do presente Jornal Oficial.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5f88085d-3415-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 59 de 27.2.1998, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/82a97874-ac6a-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 59 de 27.2.1998, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5f88085d-3415-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 157 de 9.6.2006, p. 24.
+> ([^3^](http://publications.europa.eu/resource/cellar/82a97874-ac6a-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 157 de 9.6.2006, p. 24.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5f88085d-3415-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2006/126/CE do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, relativa à carta de condução (JO L 403 de 30.12.2006, p. 18); ver definições de desempenho, categorias A1 e A2, no artigo 4.º, n.º 3, alíneas a) e b).
+> ([^4^](http://publications.europa.eu/resource/cellar/82a97874-ac6a-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2006/126/CE do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, relativa à carta de condução (JO L 403 de 30.12.2006, p. 18); ver definições de desempenho, categorias A1 e A2, no artigo 4.º, n.º 3, alíneas a) e b).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/5f88085d-3415-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 390 de 31.12.2004, p. 24.
+> ([^5^](http://publications.europa.eu/resource/cellar/82a97874-ac6a-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 390 de 31.12.2004, p. 24.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/5f88085d-3415-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 374 de 27.12.2006, p. 10.
+> ([^6^](http://publications.europa.eu/resource/cellar/82a97874-ac6a-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 374 de 27.12.2006, p. 10.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/5f88085d-3415-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 199 de 28.7.2008, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/82a97874-ac6a-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 199 de 28.7.2008, p. 1.
