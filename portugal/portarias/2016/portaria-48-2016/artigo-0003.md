@@ -22,4 +22,6 @@ c) O fornecedor de software garante que o registo de prescrições e dispensas �
 
 8 - O médico prescritor deve cumprir o disposto nas normas de orientação clínica da Direção-Geral da Saúde e orientações da Comissão Nacional de Farmácia e Terapêutica (CNFT), prestando toda a informação complementar relativamente ao ato de prescrição que lhe seja solicitada pelas Comissões de Farmácia e Terapêutica (CFT).
 
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 261/2024/1 - Diário da República n.º 199/2024, Série I de 2024-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/261-2024-890820681), em vigor a partir de 2024-11-28
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 99/2022 - Diário da República n.º 36/2022, Série I de 2022-02-21](https://diariodarepublica.pt/dr/detalhe/portaria/99-2022-179327540), em vigor a partir de 2022-02-22, produz efeitos a partir de 2022-04-22
