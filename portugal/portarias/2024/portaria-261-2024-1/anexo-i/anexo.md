@@ -39,3 +39,7 @@ q) Upadacitinib;
 r) Ustecinumab;
 
 s) Vedolizumab.
+
+t) Guselcumab.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 290/2024/1 - Diário da República n.º 218/2024, Série I de 2024-11-11](https://diariodarepublica.pt/dr/detalhe/portaria/290-2024-895990769), em vigor a partir de 2024-11-28
