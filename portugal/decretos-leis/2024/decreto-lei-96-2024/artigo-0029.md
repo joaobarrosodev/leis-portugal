@@ -1,0 +1,7 @@
+###### Artigo 29.º — Norma revogatória
+
+São revogadas:
+
+a) A alínea h) do n.º 2 do artigo 2.º do Decreto-Lei n.º 47/2012, de 28 de fevereiro, na sua redação atual;
+
+b) A Portaria n.º 95/2021, de 30 de abril.
