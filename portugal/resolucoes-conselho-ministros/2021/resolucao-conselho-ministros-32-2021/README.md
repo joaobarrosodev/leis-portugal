@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-03-24 | Resolução do Conselho de Ministros n.º 32/2021 |
+| 2024-11-28 | leis-portugal (ato por identificar) |
