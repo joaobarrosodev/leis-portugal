@@ -10,7 +10,7 @@
 
 [Artigo 4.º — Entidades competentes](artigo-0004.md)
 
-[Artigo 5.º — Condições de atribuição dos passes gratuitos para jovens estudantes](artigo-0005.md)
+[Artigo 5.º — Condições de atribuição dos passes gratuitos para jovens](artigo-0005.md)
 
 [Artigo 6.º — Cartão de suporte](artigo-0006.md)
 
@@ -27,3 +27,5 @@
 [Artigo 12.º — Norma revogatória](artigo-0012.md)
 
 [Artigo 13.º — Entrada em vigor e produção de efeitos](artigo-0013.md)
+
+[Assinatura](assinatura.md)

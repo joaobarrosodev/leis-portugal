@@ -29,3 +29,7 @@ e) Prestar toda a colaboração necessária no âmbito do disposto na presente p
 4 - A disponibilização de informação referida nos n.os 1 e 2 é efetuada por via eletrónica para as AM ou CIM, até ao 15.º dia do mês seguinte a que diz respeito, e é da responsabilidade de cada uma das entidades emissoras de títulos de transporte, podendo ser requerido que a mesma seja enviada mediante formato e procedimento normalizado a definir pelas AM ou CIM em articulação com o IMT, I. P.
 
 5 - As AM e CIM reportam ao IMT, I. P., os dados relativos à implementação dos passes gratuitos para jovens estudantes nos respetivos territórios, para efeitos de monitorização nacional.
+
+6 - A CP - Comboios de Portugal, E. P. E., reporta diretamente ao IMT, I. P., no prazo indicado no n.º 2 do artigo 9.º, os dados relativos a títulos próprios não comparticipados pelas AM e CIM, e onde a presente gratuitidade se aplique.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 307-A/2024/1 - Diário da República n.º 231/2024, Suplemento, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/portaria/307-a-2024-898320378), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-12-01
