@@ -6,7 +6,7 @@
 
 a) GNS;
 
-b) Centro de Gestão da Rede Informática do Governo (CEGER);
+b) (Revogada.)
 
 c) AMA, I. P.;
 
@@ -16,7 +16,9 @@ e) Autoridade Nacional de Comunicações;
 
 f) Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.;
 
-g) Um representante de cada entidade certificadora do Estado que não esteja representada por nenhuma das entidades referidas nas alíneas anteriores.
+g) A Secretaria-Geral do Governo;
+
+h) Um representante de cada entidade certificadora do Estado que não esteja representada por nenhuma das entidades referidas nas alíneas anteriores.
 
 3 - Para efeitos do disposto na alínea g) do número anterior, caso exista mais do que uma entidade certificadora pública no âmbito da mesma área governativa, pode o respetivo membro do Governo determinar que apenas um representante das mesmas integra o Conselho Gestor do SCEE.
 
@@ -29,3 +31,5 @@ g) Um representante de cada entidade certificadora do Estado que não esteja rep
 7 - O apoio técnico, logístico e administrativo ao Conselho Gestor do SCEE, bem como os encargos inerentes ao seu funcionamento, são da responsabilidade da entidade à qual é atribuída a função de operação da entidade certificadora eletrónica do Estado.
 
 8 - Os membros do Conselho Gestor do SCEE não têm direito a auferir suplemento remuneratório pelo desempenho das suas funções, sem prejuízo da possibilidade do percebimento de abonos ou ajudas de custo, nos termos gerais.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 94/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2024-898201691), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-11-01
