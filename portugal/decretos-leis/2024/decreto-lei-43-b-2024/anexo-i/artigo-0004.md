@@ -4,12 +4,14 @@ A Secretaria-Geral prossegue, ainda, as seguintes atribuições específicas em 
 
 a) Promover a produção e distribuição de ferramentas e técnicas de apoio à monitorização e harmonização dos instrumentos de suporte à atividade governativa, em articulação com o Centro de Estudos, Planeamento e Avaliação de Políticas Públicas (PlanAPP);
 
-b) Exercer as funções de coordenação em matéria orçamental, avaliação de desempenho e, em articulação com o Ministério dos Negócios Estrangeiros, apoio às relações internacionais setoriais, promovendo o alinhamento e a articulação dos instrumentos de gestão, financeiros e não financeiros, incluindo fundos autónomos e fundos europeus, dos serviços e organismos das áreas governativas, quando tais competências não sejam igualmente cometidas, por diploma próprio, a um outro serviço com responsabilidades de direção-geral ou em matéria de estudos e planeamento;
+b) Exercer as funções de coordenação em matéria orçamental, avaliação de desempenho e, em articulação com o Ministério dos Negócios Estrangeiros, assegurar a coordenação e apoio às relações internacionais setoriais, promovendo o alinhamento e a articulação dos instrumentos de gestão, financeiros e não financeiros, incluindo fundos autónomos e fundos europeus, dos serviços e organismos das áreas governativas, quando tais competências não sejam igualmente cometidas, por diploma próprio, a um outro serviço ou entidade com responsabilidades de direção-geral ou em matéria de estudos e planeamento;
 
-c) Acompanhar, no plano instrutório e informativo, os processos de reconhecimento de fundações e concessão e cancelamento do estatuto de utilidade pública, bem como outros processos na área das fundações e do estatuto de utilidade pública que estejam previstos na lei, exercendo ainda funções de controlo sobre o cumprimento regular das respetivas obrigações legais;
+c) (Revogada.)
 
-d) Realizar inquéritos, sindicâncias, inspeções e auditorias às fundações, no sentido de verificar a existência de causas de extinção, nos termos do disposto no n.º 2 do artigo 35.º da Lei n.º 24/2012, de 9 de julho, na sua redação atual;
+d) (Revogada.)
 
 e) Proceder, quando solicitado para o efeito, à elaboração de estudos e propostas legislativas e regulamentares, de âmbito nacional, na área da sociedade de informação e prestar a necessária assessoria técnica;
 
 f) Proceder à recolha de informação relevante com vista à definição e aperfeiçoamento das políticas públicas na área da sociedade de informação.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 94/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2024-898201691), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-11-01

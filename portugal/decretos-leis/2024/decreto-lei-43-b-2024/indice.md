@@ -44,6 +44,10 @@
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo I — Orgânica da Secretaria-Geral do Governo](anexo-i/anexo.md)
+
 ### Capítulo I — NATUREZA, MISSÃO E ATRIBUIÇÕES
 
 [Artigo 1.º — Natureza](anexo-i/artigo-0001.md)
@@ -54,7 +58,9 @@
 
 [Artigo 4.º — Atribuições específicas de apoio setorial](anexo-i/artigo-0004.md)
 
-### Capítulo II — ÓRGÃOS DA SECRETARIA-GERAL DO GOVERNO
+### Capítulo II — Organização e funcionamento da Secretaria-Geral do Governo
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 94/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2024-898201691), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-11-01
 
 [Artigo 5.º — Secretário-Geral](anexo-i/artigo-0005.md)
 
@@ -85,6 +91,24 @@
 [Artigo 17.º — Receitas](anexo-i/artigo-0017.md)
 
 [Artigo 18.º — Despesas](anexo-i/artigo-0018.md)
+
+[Mapa I — Mapa de pessoal dirigente](mapa-i/anexo.md)
+
+[Mapa II — Estatuto remuneratório do pessoal dirigente](mapa-ii/anexo.md)
+
+[Anexo II — Modelo organizativo a adotar pelas entidades com responsabilidade em matéria de estudos e planeamento das áreas governativas](anexo-ii/anexo.md)
+
+[Artigo 1.º — Objeto](anexo-ii/artigo-0001.md)
+
+[Artigo 2.º — Natureza](anexo-ii/artigo-0002.md)
+
+[Artigo 3.º — Missão e atribuições](anexo-ii/artigo-0003.md)
+
+[Artigo 4.º — Articulação com o Centro de Estudos, Planeamento e Avaliação de Políticas Públicas](anexo-ii/artigo-0004.md)
+
+[Artigo 5.º — Receitas](anexo-ii/artigo-0005.md)
+
+[Artigo 6.º — Despesas](anexo-ii/artigo-0006.md)
 
 [Anexo III — Transferência de atribuições e competências](anexo-iii/anexo.md)
 

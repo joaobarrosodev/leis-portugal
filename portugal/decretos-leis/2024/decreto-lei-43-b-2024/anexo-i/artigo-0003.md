@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Atribuições
 
-Sem prejuízo de outras atribuições que lhe sejam conferidas por lei, a Secretaria-Geral prossegue as seguintes atribuições em matéria de apoio transversal à atividade do Governo nas dimensões técnica, administrativa e logística:
+1 - Sem prejuízo de outras atribuições que lhe sejam conferidas por lei, a Secretaria-Geral prossegue as seguintes atribuições em matéria de apoio transversal à atividade do Governo nas dimensões técnica, administrativa e logística:
 
 a) Garantir o apoio técnico, administrativo e logístico ao Conselho de Ministros, ao Primeiro-Ministro e aos demais membros do Governo;
 
@@ -35,3 +35,33 @@ o) Administrar o Campus XXI, em coordenação com a ESTAMO - Participações Imo
 p) Garantir a gestão da rede informática do Governo, velando pela sua segurança e pela segurança de informações e de bases de dados, bem como das suas ligações, promovendo a formação dos seus utilizadores, tendo em vista uma eficiente e eficaz exploração dos meios e serviços disponíveis;
 
 q) Gerir o parque de equipamentos e software da rede do Governo e dar apoio aos utilizadores sob a sua responsabilidade, bem como gerir as infraestruturas tecnológicas e desenvolver os sistemas e tecnologias de informação dos serviços, organismos e entidades públicas, quando tal lhe seja solicitado.
+
+2 - São atribuições da SG-Gov, no âmbito da certificação do Estado e sistemas informáticos:
+
+a) Assegurar o estudo, a conceção, o desenvolvimento, a implantação e a exploração de sistemas de informação de utilização comum para os gabinetes dos membros do Governo, nomeadamente novos serviços adaptados ao governo eletrónico (e-government) e Internet, comunicações, segurança e sistemas avançados de apoio à decisão do Governo;
+
+b) Prestar apoio de consultoria aos membros do Governo e aos seus gabinetes, bem como a outros organismos, em matérias de tecnologias de informação, de comunicações, de sistemas de informação e de segurança eletrónica;
+
+c) Promover, acompanhar e coordenar a utilização de tecnologias de informação e de comunicações pelos gabinetes governamentais;
+
+d) Colaborar em trabalhos de estudo e na implementação de processos e procedimentos organizativos e funcionais nos gabinetes dos membros do Governo;
+
+e) Promover e realizar estudos e projetos de investigação e desenvolvimento tecnológico seguindo as melhores práticas internacionais, nos domínios da segurança e das comunicações eletrónicas do Governo;
+
+f) Promover a implementação de projetos de redes de comunicações eletrónicas que permitam a integração e racionalização das comunicações no âmbito da rede do Governo e, quando justificável, em articulação com outros serviços e organismos da Administração Pública, e em cooperação com a Agência para a Modernização Administrativa, I. P.;
+
+g) Atuar como entidade certificadora do Governo no âmbito do Sistema de Certificação Eletrónica do Estado - Infraestrutura de Chaves Públicas (SCEE);
+
+h) Assegurar as demais funções que lhe sejam cometidas no âmbito do SCEE;
+
+i) Assegurar serviços eletrónicos de gestão e de apoio técnico, mediante contrapartida financeira sempre que tal seja justificável, orientados para a utilização de redes globais externas, nomeadamente das infraestruturas eletrónicas comuns ao Governo e a serviços e organismos públicos, decorrentes da evolução tecnológica da Internet;
+
+j) Assegurar a gestão do Portal do Governo, promovendo a permanente atualização de informação e de conteúdos, garantindo os meios necessários e adequados à modernização da sua infraestrutura tecnológica;
+
+k) Atuar como entidade certificadora de outros serviços, organismos e entidades públicas, nos casos em que essas funções lhe sejam especialmente cometidas por lei ou convenção;
+
+l) Certificação e pagamento dos montantes devidos aos beneficiários e aos operadores postais, a título de incentivos à comunicação social, previstos no Decreto-Lei n.º 98/2007, na sua redação atual, e no Decreto-Lei n.º 23/2015, de 6 de fevereiro, bem como do reembolso dos encargos de expedição para as regiões autónomas de publicações periódicas de informação geral, nos termos previstos no Decreto-Lei n.º 43/2006, de 24 de fevereiro;
+
+m) Assegurar a gestão dos equipamentos e do parque de veículos automóveis afetos ao Primeiro-Ministro, ministros e demais membros do Governo integrados na PCM e nas áreas governativas apoiadas.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 94/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2024-898201691), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-11-01
