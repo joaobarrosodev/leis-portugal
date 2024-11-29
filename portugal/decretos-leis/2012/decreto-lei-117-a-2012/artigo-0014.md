@@ -8,8 +8,10 @@ a) Configurar os modelos operacionais a adotar nos domínios correspondentes ao 
 
 b) Definir um programa de implementação geral dos modelos operacionais;
 
-c) Implementar, gradual e controladamente, os modelos operacionais, e mobilizar, em articulação com os serviços-clientes, os meios e recursos necessários ao funcionamento dos serviços partilhados e à prestação de serviços no âmbito das suas atribuições;
+c) Implementar, gradual e controladamente, os modelos operacionais, e mobilizar, em articulação com os serviços-clientes, os meios e recursos necessários à prestação de serviços no âmbito das suas atribuições;
 
-d) Criar e mobilizar as estruturas definitivas que assegurem a prestação de serviços partilhados.
+d) Criar e mobilizar as estruturas definitivas que assegurem a prestação de serviços partilhados e comuns.
 
 3 - A ESPAP, I. P., pode ainda prestar serviços no âmbito das administrações regionais e autárquicas e às restantes entidades do sector público administrativo, independentemente da sua natureza e forma, tal como definido na Lei de Enquadramento Orçamental, designadamente nos termos do artigo seguinte.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 95/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2024-898201692), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-11-01

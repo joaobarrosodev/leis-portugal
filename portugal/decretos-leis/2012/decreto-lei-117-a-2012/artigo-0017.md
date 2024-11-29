@@ -12,11 +12,11 @@ b) Direção-Geral da Administração e do Emprego Público;
 
 c) Autoridade Tributária e Aduaneira;
 
-d) Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas;
+d) Instituto Nacional de Administração, I. P.;
 
-e) Instituto de Gestão da Tesouraria e do Crédito Público, I. P.;
+e) Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E.;
 
-f) Direção-Geral de Proteção Social dos Trabalhadores em Funções Públicas;
+f) Instituto de Proteção e Assistência na Doença, I. P.;
 
 g) Caixa Geral de Aposentações, I. P.;
 
@@ -24,6 +24,10 @@ h) Instituto da Segurança Social, I. P.;
 
 i) Agência para a Modernização Administrativa, I. P.;
 
-j) Secretarias-gerais dos ministérios.
+j) Secretaria-Geral do Governo;
+
+k) Secretarias-Gerais dos Negócios Estrangeiros, da Defesa Nacional e da Administração Interna.
 
 4 - Os termos da articulação a que se refere o número anterior, bem como os deveres de colaboração dos serviços-clientes com a ESPAP, I. P., podem ser estabelecidos por portaria dos membros do Governo responsáveis pelas áreas das finanças e da administração pública e da tutela do serviço ou organismo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 95/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2024-898201692), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-11-01

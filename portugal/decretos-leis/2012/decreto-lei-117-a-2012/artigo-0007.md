@@ -1,8 +1,8 @@
 ###### Artigo 7.º — Comissão interministerial de compras
 
-1 - Junto da ESPAP, I. P., funciona a comissão interministerial de compras (CIC), cuja presidência é assegurada pelo presidente do conselho diretivo da ESPAP, I. P., ou por quem este designar.
+1 - Junto da ESPAP, I. P., funciona a comissão interministerial de compras (CIC), mantendo articulação com o Fórum da Administração Pública, previsto no Decreto-Lei n.º 43-B/2024, de 2 de julho, cuja presidência é assegurada pelo presidente do conselho diretivo da ESPAP, I. P., ou por quem este designar.
 
-2 - A CIC é integrada, por inerência, pelo diretor-geral do orçamento, pelos responsáveis pelas unidades ministeriais de compras e por representantes de quaisquer outras entidades, públicas ou privadas, designados por despacho do membro do Governo da tutela da ESPAP, I. P., sempre que este o entenda conveniente.
+2 - A CIC é integrada, por inerência, pelo diretor-geral do Orçamento, pelo secretário-geral do Governo, pelos secretários-gerais dos Ministérios dos Negócios Estrangeiros, da Defesa Nacional e da Administração Interna e por um representante a indicar por cada área governativa.
 
 3 - Os restantes membros do conselho diretivo e o fiscal único da ESPAP, I. P., podem participar nas reuniões da CIC, sem direito a voto.
 
@@ -27,3 +27,5 @@ f) Dar parecer sobre quaisquer assuntos relacionados com as aquisições públic
 7 - As reuniões são convocadas pelo presidente com a antecedência mínima de cinco dias úteis, devendo ser indicados na convocatória a data, a hora e o local em que se realizam, bem como a ordem de trabalhos.
 
 8 - O exercício das funções na CIC não é remunerado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 95/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2024-898201692), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-11-01

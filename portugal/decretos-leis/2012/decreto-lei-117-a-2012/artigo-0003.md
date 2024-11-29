@@ -1,8 +1,8 @@
 ###### Artigo 3.º — Missão e atribuições
 
-1 - A ESPAP, I. P., tem por missão assegurar o desenvolvimento e a prestação de serviços partilhados no âmbito da Administração Pública, bem como conceber, gerir e avaliar o sistema nacional de compras e assegurar a gestão do PVE, apoiando a definição de políticas estratégicas nas áreas das tecnologias de informação e comunicação (TIC) do Ministério das Finanças, garantindo o planeamento, conceção, execução e avaliação das iniciativas de informatização tecnológica dos respetivos serviços e organismos.
+1 - A ESPAP, I. P., tem por missão assegurar o desenvolvimento e a prestação de serviços partilhados no âmbito da Administração Pública, conceber, gerir e avaliar o Sistema Nacional de Compras Públicas (SNCP) e assegurar a gestão do PVE, apoiando a definição de políticas estratégicas nas áreas das tecnologias de informação e comunicação (TIC), garantindo o planeamento, conceção, execução e avaliação das iniciativas de informatização tecnológica, bem como assegurar a prestação de serviços comuns e de suporte administrativo e especializado.
 
-2 - São atribuições da ESPAP, I. P., a prestação de serviços partilhados no âmbito da gestão de recursos humanos, mediante disponibilização de instrumentos de suporte e ou execução das seguintes atividades de apoio técnico ou administrativo:
+2 - São atribuições da ESPAP, I. P., a prestação de serviços partilhados ou comuns no âmbito da gestão de recursos humanos, mediante disponibilização de instrumentos de suporte e ou execução das seguintes atividades de apoio técnico ou administrativo:
 
 a) Planeamento de necessidades de pessoal;
 
@@ -18,7 +18,7 @@ f) Registo e atualização de dados profissionais e pessoais necessários para a
 
 g) Mobilidade de trabalhadores;
 
-h) Assiduidade e trabalho extraordinário;
+h) Assiduidade e trabalho suplementar;
 
 i) Deslocações em serviço;
 
@@ -32,7 +32,7 @@ m) Avaliação do desempenho de trabalhadores e serviços;
 
 n) Informação, operacional e analítica, de apoio à gestão, incluindo mapas legais obrigatórios.
 
-3 - São atribuições da ESPAP, I. P., a prestação de serviços partilhados no âmbito da gestão orçamental e de recursos financeiros, mediante disponibilização de instrumentos de suporte e ou execução das seguintes atividades de apoio técnico ou administrativo:
+3 - São atribuições da ESPAP, I. P., a prestação de serviços partilhados ou comuns no âmbito da gestão orçamental e de recursos financeiros, mediante disponibilização de instrumentos de suporte e ou execução das seguintes atividades de apoio técnico ou administrativo:
 
 a) Contabilidade orçamental, através da gestão, monitorização e controlo do orçamento e respetiva execução orçamental;
 
@@ -82,6 +82,8 @@ k) Adotar práticas e privilegiar a aquisição de bens e serviços que promovam
 
 l) Avaliar permanentemente o desempenho do Sistema Nacional de Compras Públicas (SNCP), designadamente mediante a promoção da realização de auditorias pelos serviços de inspeção e controlo competentes para o efeito.
 
+m) Assegurar as funções de Unidade Ministerial de Compras, sempre que esta atribuição não esteja acometida a outro serviço ou organismo.
+
 5 - São atribuições da ESPAP, I. P., no âmbito do PVE:
 
 a) Gerir o PVE, assegurando a aquisição e locação, em qualquer das suas modalidades, e a afetação, manutenção, assistência, reparação, abate e alienação de veículos, bem como dos bens e serviços necessários para o efeito;
@@ -116,4 +118,10 @@ g) Assegurar a definição, gestão e administração de bases de dados do Minis
 
 h) Prestar outros serviços que venham a ser determinados pelos membros do Governo com poderes de tutela ou superintendência ou solicitados por serviços e organismos do Ministério das Finanças ou de outros ministérios e outras entidades.
 
-7 - Pode ainda ser determinada à ESPAP, I. P., por despacho do membro do Governo da tutela, a atribuição de prestação de serviços partilhados noutros domínios nos quais se considere existir oportunidade de reutilização e partilha de dados, recursos ou soluções comuns à Administração Pública.
+7 - A ESPAP, I. P., tem ainda como atribuição processar, financiar e pagar as despesas resultantes de reconstituição de bens do Estado ou de indemnizações devidas a trabalhadores ou terceiros, nos termos definidos na lei.
+
+8 - Pode ainda ser determinada à ESPAP, I. P., por despacho do membro do Governo da tutela, a atribuição de prestação de serviços partilhados noutros domínios nos quais se considere existir oportunidade de reutilização e partilha de dados, recursos ou soluções comuns à Administração Pública.
+
+> Nota: [Artigo 6.º, Decreto-Lei n.º 95/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2024-898201692) O disposto no n.º 7 do presente artigo, produz efeitos a 1 de junho de 2025.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 95/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2024-898201692), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-11-01

@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Conselho diretivo
 
-1 - O conselho diretivo é composto por um presidente, por um vice-presidente e por dois vogais.
+1 - O conselho diretivo é composto por um presidente, por um vice-presidente e por quatro vogais.
 
 2 - Sem prejuízo das competências conferidas por lei ou que nele sejam delegadas ou subdelegadas, compete ao conselho diretivo, no âmbito da orientação e gestão da ESPAP, I. P.:
 
@@ -21,3 +21,5 @@ g) Promover a necessária articulação com os serviços e organismos da Adminis
 3 - O conselho diretivo pode delegar em qualquer dos seus membros as competências que lhe são cometidas, bem como delegar competências em matéria administrativa e financeira em dirigentes e coordenadores de equipas ou projetos da ESPAP, I. P., estabelecendo, em cada caso, os respetivos limites e condições.
 
 4 - O presidente do conselho diretivo pode delegar ou subdelegar competências próprias no vice-presidente, em qualquer dos vogais ou em trabalhadores da ESPAP, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 95/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2024-898201692), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-11-01
