@@ -48,10 +48,16 @@ m) Promover o funcionamento da estrutura de cooperação e de partilha intermini
 
 n) Colaborar com a INCM - Imprensa Nacional-Casa da Moeda, S. A. (INCM), na definição de boas práticas na divulgação e consolidação da informação legislativa, incluindo com recurso a ferramentas informáticas inovadoras, com vista à simplificação do acesso dos cidadãos aos normativos em vigor;
 
-o) Exercer as demais atribuições que lhe sejam cometidas por lei ou por regulamento.
+o) Acompanhar, no plano instrutório e informativo, os processos de reconhecimento de fundações e concessão e cancelamento do estatuto de utilidade pública, bem como outros processos na área das fundações e do estatuto de utilidade pública que estejam previstos na lei, exercendo ainda funções de controlo sobre o cumprimento regular das respetivas obrigações legais;
+
+p) Realizar inquéritos, sindicâncias, inspeções e auditorias às fundações, no sentido de verificar a existência de causas de extinção, nos termos do disposto no n.º 2 do artigo 35.º da Lei n.º 24/2012, de 9 de julho, na sua redação atual;
+
+q) Exercer as demais atribuições que lhe sejam cometidas por lei ou por regulamento.
 
 3 - Para efeitos do exercício das atribuições previstas na alínea f) do número anterior, com exceção das forças armadas, dos serviços periféricos externos e de matéria tributária e contributiva, nas alíneas e) e h) do mesmo número, as citações ou notificações recebidas pelos membros do Governo ou serviços e entidades a representar devem ser remetidas, de imediato, ao CEJURE.
 
 4 - Para efeitos do exercício das atribuições previstas nas subalíneas ii) e iii) da alínea a) e nas subalíneas iv) e v) da alínea f) do n.º 2, a intervenção do CEJURE não substitui a regular apreciação de questões jurídicas por esses órgãos e serviços no âmbito da sua atividade em matérias específicas e setoriais dos respetivos ministérios, restringindo-se a questões de especial complexidade, do ponto de vista jurídico, político ou social, nomeadamente no âmbito do direito constitucional, administrativo ou financeiro, ou em que estejam em causa direitos fundamentais, conflitos normativos ou questões de responsabilidade do Estado.
 
 5 - A avaliação do grau de complexidade e posterior remessa dos processos judiciais e de consulta jurídica entre o CEJURE e os serviços jurídicos setoriais cabe à direção do CEJURE.
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 96/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2024-898201693), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-11-01
