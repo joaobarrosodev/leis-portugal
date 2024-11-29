@@ -12,6 +12,10 @@
 
 [Artigo 5.º — Prazos e condições de juro](artigo-0005.md)
 
+[Artigo 5.º-A — Comercialização](artigo-0005-a.md)
+
+[Artigo 5.º-B — Suspensão da emissão](artigo-0005-b.md)
+
 [Artigo 6.º — Reembolso](artigo-0006.md)
 
 [Artigo 7.º — Prescrição](artigo-0007.md)
@@ -21,6 +25,8 @@
 [Artigo 9.º — Processamento](artigo-0009.md)
 
 [Artigo 9.º-A — Registo central de certificados de aforro](artigo-0009-a.md)
+
+[Artigo 9.º-B — Cooperação](artigo-0009-b.md)
 
 [Artigo 10.º — Instruções e avisos do IGCP](artigo-0010.md)
 

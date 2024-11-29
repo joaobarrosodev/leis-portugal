@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Instruções e avisos do IGCP
 
-1 - O IGCP estabelecerá por instruções, a publicar na 2.ª série do Diário da República:
+1 - O IGCP estabelece por instrução:
 
 a) Os procedimentos relativos à abertura e movimentação das contas a que se refere o artigo 3.º;
 
@@ -10,8 +10,10 @@ c) O montante das taxas a cobrar aos interessados pela prestação de serviços 
 
 d) Os procedimentos relativos à subscrição e reembolso antecipado de certificados de aforro e à consulta da respectiva posição financeira através da Internet.
 
-2 - O IGCP estabelecerá por aviso, a publicar na 2.ª série do Diário da República, as datas de início e de fecho de subscrição das séries de certificados de aforro.
+2 - O IGCP estabelece, por aviso, as datas de início e de fecho de subscrição das séries de certificados de aforro.
 
 3 - O IGCP deve organizar os procedimentos adequados a controlar a titularidade dos certificados de aforro e os prazos de prescrição da transmissão da totalidade das unidades que os constituem, ou do respectivo reembolso em caso de morte do titular, nos termos da lei.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 79/2024 - Diário da República n.º 211/2024, Série I de 2024-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2024-893982645), em vigor a partir de 2024-11-29
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 47/2008 - Diário da República n.º 52/2008, Série I de 2008-03-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2008-247030), em vigor a partir de 2008-03-14
