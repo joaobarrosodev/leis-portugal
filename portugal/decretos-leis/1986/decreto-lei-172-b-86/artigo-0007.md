@@ -1,12 +1,14 @@
 ###### Artigo 7.º
 
-1 - Por morte do titular de um certificado de aforro, podem os herdeiros requerer, dentro do prazo de 10 anos:
+1 - No caso de falecimento do titular de um certificado de aforro, os seus herdeiros podem requerer, no prazo de 20 anos a contar da data do falecimento:
 
-a) A transmissão da totalidade das unidades que o constituem; ou
+a) A transmissão do certificado; ou
 
-b) O respectivo reembolso, pelo valor que o certificado tenha à data em que o reembolso seja autorizado.
+b) A amortização do certificado, pelo valor que o certificado tiver à data em que a mesma for efetuada.
 
-2 - Findo o prazo a que se refere o número anterior, consideram-se prescritos a favor do Fundo de Regularização da Dívida Pública os valores de reembolso dos respectivos certificados, sendo, no entanto, aplicáveis as demais disposições em vigor relativas à prescrição.
+2 - Não sendo exercida a faculdade prevista no número anterior, no prazo nele referido, os valores de reembolso dos respetivos certificados consideram-se prescritos a favor do Fundo de Regularização da Dívida Pública.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 79/2024 - Diário da República n.º 211/2024, Série I de 2024-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2024-893982645), em vigor a partir de 2024-11-29
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 47/2008 - Diário da República n.º 52/2008, Série I de 2008-03-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2008-247030), em vigor a partir de 2008-03-14
 
