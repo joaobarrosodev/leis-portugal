@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1968-01-27 | Decreto-Lei n.º 48214 |
 | 2002-05-05 | Decreto-Lei n.º 122/2002 |
 | 2008-03-14 | Decreto-Lei n.º 47/2008 |
+| 2024-11-29 | Decreto-Lei n.º 79/2024 |
