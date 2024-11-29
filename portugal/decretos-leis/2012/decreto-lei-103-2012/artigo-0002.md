@@ -38,7 +38,11 @@ g) Exercer, em representação do Estado, o direito de preferência em caso de a
 
 h) Exercer, em representação do Estado, os demais direitos patrimoniais relativos ao acervo de que é depositário;
 
-i) Aceitar, em representação do Estado, doações, heranças e legados desde que previamente autorizados pelo membro do Governo responsável pela área da cultura, bem como aceitar dação, depósito, incorporação, permuta ou reintegração de documentos de arquivo.
+i) Aceitar, em representação do Estado, doações, heranças e legados desde que previamente autorizados pelo membro do Governo responsável pela área da cultura, bem como aceitar dação, depósito, incorporação, permuta ou reintegração de documentos de arquivo;
+
+j) Efetuar a gestão integrada do arquivo histórico e gerir e disponibilizar o acervo de objetos e documentos relativos a factos históricos, nomeadamente da Secretaria-Geral do Governo;
+
+k) Proceder à recolha, tratamento e conservação dos arquivos que deixem de ser de uso corrente por parte dos serviços produtores, designadamente da Secretaria-Geral do Governo, assegurando a otimização dos custos globais de ocupação e funcionamento e a sua preservação, sempre que esta atribuição não esteja acometida a outro serviço ou entidade.
 
 4 - São atribuições da DGLAB na área das bibliotecas:
 
@@ -58,4 +62,4 @@ f) Representar o setor do livro, dos arquivos e das bibliotecas em organismos e 
 
 6 - A DGLAB presta serviços de acesso, reprodução e apoio à pesquisa aos fundos documentais que possui.
 
-> Nota: [Artigo 6.º, Decreto-Lei n.º 62/2025 - Diário da República n.º 67/2025, Série I de 2025-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2025-913816379) A alteração às alíneas d) e l) a w) do n.º 3 do presente artigo, produzem efeitos a partir da extinção do mandato da equipa de instalação do Arquivo Nacional do Som, nos termos do n.º 11 da Resolução do Conselho de Ministros n.º 36/2019, de 18 de fevereiro. A alteração à alínea j) do n.º 3 e à alínea g) do n.º 4 do presente artigo, produz efeitos a partir de 1 de novembro de 2024.
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 96/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2024-898201693), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-11-01
