@@ -12,7 +12,9 @@ i) Que facilitem a comercialização das capturas indesejadas desembarcadas de u
 
 ii) Executadas por organizações de produtores ou associações de organizações de produtores;
 
-c) 100 % em operações:
+c) 85 % em operações localizadas na região autónoma dos Açores;
+
+d) 100 % em operações:
 
 i) Que se relacionem com a pequena pesca costeira;
 
@@ -21,5 +23,7 @@ ii) Em que o beneficiário seja um organismo público; ou
 iii) Que sejam de interesse coletivo, tenham um beneficiário coletivo ou tenham características inovadoras, se for caso disso, a nível local, e assegurem o acesso público aos seus resultados.
 
 3 - Sempre que uma operação possa ser enquadrada em mais do que uma das alíneas do número anterior, aplica-se a taxa máxima de apoio mais elevada.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 307/2024/1 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/portaria/307-2024-898201694), em vigor a partir de 2024-11-29, produz efeitos a partir de 2023-07-04
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-A/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-a-2023-223573620), em vigor a partir de 2023-10-31

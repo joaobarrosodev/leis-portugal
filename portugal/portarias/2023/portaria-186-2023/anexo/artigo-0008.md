@@ -20,6 +20,8 @@ g) Investimentos não comprovados documentalmente;
 
 h) Trabalhos da empresa para si própria.
 
-3 - Sem prejuízo do disposto no número anterior, apenas é elegível a despesa declarada pelo beneficiário que seja considerada adequada, tendo em conta a sua razoabilidade, incluindo face às condições de mercado, e que resulte de aquisições a terceiros não relacionados com o adquirente.
+3 - Sem prejuízo do disposto no número anterior, apenas é elegível a despesa declarada pelo beneficiário que seja considerada adequada, tendo em conta a sua razoabilidade, incluindo face às condições de mercado, e que resulte de aquisições a terceiros não relacionados com o adquirente, excetuadas, neste caso, e em situações devidamente justificadas, as operações enquadráveis na secção vi do presente Regulamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 307/2024/1 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/portaria/307-2024-898201694), em vigor a partir de 2024-11-29, produz efeitos a partir de 2023-07-04
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 328-A/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-a-2023-223573620), em vigor a partir de 2023-10-31

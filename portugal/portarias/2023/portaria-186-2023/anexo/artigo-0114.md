@@ -12,7 +12,13 @@ iii) As Direções Regionais do Governo Regional da Madeira responsáveis pelas 
 
 iv) O IPMA, I. P., responsável pela recolha, arquivo, gestão e tratamento dos dados biológicos, ambientais, dos ecossistemas e pela realização de campanhas de investigação e estudos para a estimação dos parâmetros necessários à avaliação das unidades populacionais;
 
-b) No âmbito de ações enquadráveis na subalínea i) da alínea b) do artigo 112.º, os proprietários ou armadores de navios de pesca registados na frota nacional, cuja atividade se enquadre no código de atividade da Classificação Portuguesa das Atividades Económicas, Revisão 3 (CAE Rev.3), Subclasse 03111 'Pesca marítima';
+v) Entidades do setor público ou do setor privado sem fins lucrativos, desde que em regime de parceria, em ações coordenadas pela DGRM;
+
+b) No âmbito de ações enquadráveis na subalínea i) da alínea b) do artigo 112.º:
+
+i) Quando se trate de iniciativas individuais de empresa de pesca, os proprietários ou armadores de navios de pesca registados na frota nacional, cuja atividade se enquadre no código de atividade da Classificação Portuguesa das Atividades Económicas, Revisão 3 (CAE Rev.3), Subclasse 03111 «Pesca marítima»;
+
+ii) Quando se trate de ações coletivas, organizações de produtores da pesca ou associações de armadores e pescadores, sem fins lucrativos;
 
 c) No âmbito de ações enquadráveis nas subalíneas ii) a xv) da alínea b) do artigo 112.º:
 
@@ -29,5 +35,7 @@ v) A Força Aérea Portuguesa (FAP);
 vi) A Guarda Nacional Republicana - Unidade de Controlo Costeiro (GNR);
 
 vii) A Secretaria Regional do Mar e das Pescas - Inspeção Regional das Pescas e de Usos Marítimas da Região Autónoma dos Açores.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 307/2024/1 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/portaria/307-2024-898201694), em vigor a partir de 2024-11-29
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-A/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-a-2023-223573620), em vigor a partir de 2023-10-31

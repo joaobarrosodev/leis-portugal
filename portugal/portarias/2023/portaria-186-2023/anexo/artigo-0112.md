@@ -28,7 +28,7 @@ xi) Outras ações e investimentos previstos no plano plurianual de recolha de d
 
 b) No âmbito do controlo e inspeção:
 
-i) Investimento a bordo para efeitos de controlo, identificados pela DGRM, realizados por empresas da pesca;
+i) Investimentos a bordo suscetíveis de contribuir para a melhoria do controlo e execução eficientes da pesca no quadro da Política Comum de Pescas, identificados como tal pela DGRM, realizados individualmente por empresas da pesca ou enquadrados em ações coletivas de associações ou organizações de pescadores dirigidas a um conjunto de empresas de pesca;
 
 ii) A aquisição e/ou desenvolvimento de tecnologias destinadas a melhorar a coordenação do controlo, incluindo equipamento informático e software, nomeadamente Sistemas de Deteção de Embarcações (VDS) e Sistemas de Monitorização Eletrónica Remota (REM), incluindo sensores e câmaras de circuito fechado de televisão (sistemas CCTV) para assegurar que a implementação da obrigação de desembarque é efetivamente monitorizada e aplicada, bem como de outras obrigações relativas à PCP, quando justificável;
 
@@ -57,5 +57,7 @@ xiii) Modernização da rede de comunicação e tratamento de dados e interopera
 xiv) Desenvolvimento de ações e investimentos nos portos de pesca para melhorar o sistema de pesagem;
 
 xv) Ações para reforçar o controlo da pequena pesca costeira e o controlo dos canais de venda e a rastreabilidade do pescado, incluindo ao nível do transporte.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 307/2024/1 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/portaria/307-2024-898201694), em vigor a partir de 2024-11-29
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-A/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-a-2023-223573620), em vigor a partir de 2023-10-31

@@ -8,10 +8,12 @@ a) 11 % do valor anual médio da produção colocada no mercado, para o apoio re
 
 b) 10 %, para o apoio relativo a 2024;
 
-c) 9 %, para o apoio relativo a 2024;
+c) 9 %, para o apoio relativo a 2025;
 
 d) 8 %, para os restantes apoios anuais.
 
 3 - No caso das organizações de produtores recentemente reconhecidas, o apoio anual a conceder a cada organização de produtores não pode exceder os limites definidos no número anterior, aferidos com base no valor anual médio da produção colocada no mercado pelos seus membros durante os três anos civis anteriores.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 307/2024/1 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/portaria/307-2024-898201694), em vigor a partir de 2024-11-29, produz efeitos a partir de 2023-07-04
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-A/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-a-2023-223573620), em vigor a partir de 2023-10-31
