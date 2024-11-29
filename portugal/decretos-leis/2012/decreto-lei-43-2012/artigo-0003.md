@@ -26,7 +26,13 @@ j) Propor a criação e dirigir equipas de projeto, de natureza transitória e i
 
 k) Assegurar a gestão e operacionalização das estratégias integradas para o desenvolvimento de competências digitais, no âmbito da transição digital da sociedade e do Estado, bem como assegurar a ação articulada no âmbito da transição digital da economia.
 
+l) Assegurar serviços de certificação temporal que permitam a validação cronológica de transações e documentos eletrónicos;
+
+m) Emitir, no âmbito da atividade de certificação eletrónica, certificados digitais identificadores da qualidade de titular de alto cargo, ou outros de especial relevo, da Administração Pública, nos termos definidos pelo conselho gestor do Sistema de Certificação Eletrónica do Estado - Infraestrutura de Chaves Públicas.
+
 3 - A AMA, I. P., é equiparada a entidade pública empresarial, para efeitos de desenvolvimento e gestão de redes de lojas para os cidadãos e para empresas, bem como para o desenvolvimento e operação de serviços de tecnologias de informação e comunicação.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 94/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2024-898201691), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-11-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 139-A/2023 - Diário da República n.º 250/2023, 4º Suplemento, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-a-2023-835994077), em vigor a partir de 2023-12-30, produz efeitos a partir de 2023-12-31
 
