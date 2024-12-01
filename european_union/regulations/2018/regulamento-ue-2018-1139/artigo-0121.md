@@ -2,7 +2,7 @@
 
 1. O diretor-executivo executa o orçamento da Agência.
 
-2. Até ao dia 1 de março subsequente a cada exercício financeiro, o contabilista da Agência comunica as contas provisórias ao contabilista da Comissão e ao Tribunal de Contas. O mais tardar até ao dia 1 de março subsequente a cada exercício financeiro, o contabilista da Agência envia também ao contabilista da Comissão um relatório sobre a gestão orçamental e financeira relativo a esse exercício. O contabilista da Comissão consolida as contas provisórias das instituições e dos organismos descentralizados, em conformidade com o artigo 147.º do Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/33045d1f-f45a-11eb-aeb9-01aa75ed71a1.0020.02/DOC_2#E0013)).
+2. Até ao dia 1 de março subsequente a cada exercício financeiro, o contabilista da Agência comunica as contas provisórias ao contabilista da Comissão e ao Tribunal de Contas. O mais tardar até ao dia 1 de março subsequente a cada exercício financeiro, o contabilista da Agência envia também ao contabilista da Comissão um relatório sobre a gestão orçamental e financeira relativo a esse exercício. O contabilista da Comissão consolida as contas provisórias das instituições e dos organismos descentralizados, em conformidade com o artigo 147.º do Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/e2806681-bcb6-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0012)).
 
 3. Até ao dia 31 de março subsequente a cada exercício financeiro, o diretor-executivo transmite o relatório sobre a gestão orçamental e financeira desse exercício ao Parlamento Europeu, ao Conselho, à Comissão, e ao Tribunal de Contas.
 

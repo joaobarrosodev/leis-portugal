@@ -24,6 +24,14 @@
 
 2.3.6. Devem ser disponibilizados meios para detetar possíveis emergências e, quando necessário, para pôr em marcha ações eficazes de busca e salvamento. Esses meios devem incluir, no mínimo, mecanismos de alerta adequados, medidas e procedimentos de coordenação e meios e pessoal para cobrir eficientemente a área de responsabilidade.
 
+2.3-A.1. Os dados recolhidos sobre o tráfego aéreo devem ser de qualidade suficiente, completos, atuais, de uma fonte legítima e fornecidos em tempo útil.
+
+2.3-A.2. Os serviços de dados de tráfego aéreo devem apresentar e manter um nível de desempenho suficiente no que respeita à disponibilidade, integridade, continuidade e prontidão para satisfazer as necessidades dos utilizadores.
+
+2.3-A.3. Os sistemas e as ferramentas de prestação de serviços de dados de tráfego aéreo devem ser concebidos, produzidos e mantidos de forma adequada, de modo a assegurar que são adequados aos fins a que se destinam.
+
+2.3-A.4. A disseminação desses dados deve fazer-se em tempo útil e utilizando meios de comunicação suficientemente fiáveis e expeditos, protegidos contra as interferências ou alterações intencionais ou não intencionais.
+
 Os serviços de comunicação devem apresentar e manter um nível de desempenho suficiente no que respeita à disponibilidade, integridade, continuidade e prontidão. Esses serviços devem ser expeditos e estar protegidos contra alterações e interferências.
 
 Os serviços de navegação devem apresentar e manter um nível de desempenho suficiente no que respeita às informações sobre a orientação, à determinação da posição e, quando previsto, às informações horárias. Os critérios de desempenho incluem a exatidão, a integridade, a legitimidade da fonte, a disponibilidade e a continuidade do serviço.
@@ -48,6 +56,6 @@ c) A utilização das rotas pelo tráfego aéreo geral, incluindo:
 
 d) A coerência dos planos de voo com as faixas horárias do aeroporto e a necessária coordenação com as regiões adjacentes, conforme adequado.
 
-A designação de volumes específicos de espaço aéreo para determinada utilização deve ser monitorizada, coordenada e publicada em tempo útil, a fim de reduzir o risco de perda de separação entre aeronaves em todas as circunstâncias. Tendo em conta a organização de atividades militares, e os aspetos conexos, sob a responsabilidade dos Estados-Membros, a gestão do espaço aéreo deve também sustentar a aplicação uniforme do conceito de utilização flexível do espaço aéreo, conforme descrito pela OACI e aplicado no âmbito do Regulamento (CE) n.º 551/2004, de modo a facilitar a gestão do espaço e do tráfego aéreos no contexto da política comum de transportes.
+A designação de volumes específicos de espaço aéreo para determinada utilização deve ser monitorizada, coordenada e publicada em tempo útil, a fim de reduzir o risco de perda de separação entre aeronaves em todas as circunstâncias. Tendo em conta a organização de atividades militares, e os aspetos conexos, sob a responsabilidade dos Estados-Membros, a gestão do espaço aéreo deve também sustentar a aplicação uniforme do conceito de utilização flexível do espaço aéreo, conforme descrito pela OACI e aplicado no âmbito do Regulamento (UE) 2024/2803, de modo a facilitar a gestão do espaço e do tráfego aéreos no contexto da política comum de transportes.
 
 Os procedimentos de voo devem ser adequadamente concebidos, verificados e validados antes de serem operacionalizados e utilizados pelas aeronaves.

@@ -36,7 +36,7 @@ n) Adotar regras adequadas para dar execução ao Estatuto dos Funcionários e a
 
 o) Adotar regras de prevenção e de gestão dos conflitos de interesses no que respeita aos seus membros e aos membros da Instância de Recurso;
 
-p) Assegurar um seguimento adequado das conclusões e recomendações resultantes dos relatórios de auditoria e de avaliações, internas ou externas, bem como das investigações do Organismo Europeu de Luta Antifraude («OLAF») ([^11^](http://publications.europa.eu/resource/cellar/33045d1f-f45a-11eb-aeb9-01aa75ed71a1.0020.02/DOC_2#E0011));
+p) Assegurar um seguimento adequado das conclusões e recomendações resultantes dos relatórios de auditoria e de avaliações, internas ou externas, bem como das investigações do Organismo Europeu de Luta Antifraude («OLAF») ([^10^](http://publications.europa.eu/resource/cellar/e2806681-bcb6-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0010));
 
 q) Adotar as regras financeiras aplicáveis à Agência, nos termos do artigo 125.º;
 

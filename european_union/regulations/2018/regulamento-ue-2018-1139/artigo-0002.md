@@ -30,7 +30,7 @@ f) Sem prejuízo da legislação da União e nacional aplicáveis em matéria de
 
 g) À prestação de serviços ATM/ANS no espaço aéreo do céu único europeu e ao projeto, ao fabrico, à manutenção e à operação dos sistemas e dos componentes utilizados para a prestação desses serviços ATM/ANS;
 
-h) Sem prejuízo do disposto no Regulamento (CE) n.º 551/2004 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/33045d1f-f45a-11eb-aeb9-01aa75ed71a1.0020.02/DOC_2#E0001)) e das responsabilidades dos Estados-Membros no que respeita ao espaço aéreo sob a sua jurisdição, à conceção de estruturas de espaço aéreo no céu único europeu.
+h) Sem prejuízo do disposto no Regulamento (UE) 2024/2803 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e2806681-bcb6-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0001)) e das responsabilidades dos Estados-Membros no que respeita ao espaço aéreo sob a sua jurisdição, à conceção de estruturas de espaço aéreo no Céu Único Europeu.
 
 2. O presente regulamento é também aplicável ao pessoal e às organizações envolvidas nas atividades a que se refere o n.º 1.
 
@@ -64,11 +64,11 @@ O presente regulamento e os atos delegados e de execução nele baseados são ap
 
 5.
 
-Sem prejuízo dos requisitos nacionais em matéria de segurança e de defesa e do disposto no artigo 7.º, n.º 5, do Regulamento (CE) n.º 550/2004 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/33045d1f-f45a-11eb-aeb9-01aa75ed71a1.0020.02/DOC_2#E0002)), os Estados-Membros asseguram que:
+Sem prejuízo dos requisitos nacionais em matéria de segurança e de defesa e do disposto no artigo 1.º, n.º 2, do Regulamento (UE) 2024/2803, os Estados-Membros asseguram que:
 
-a) as instalações a que se refere o primeiro parágrafo, alínea b), do presente artigo que estejam abertas ao uso público; e
+a) As instalações a que se refere o n.º 3, primeiro parágrafo, alínea b), do presente artigo que estejam abertas ao uso público; e
 
-b) os serviços ATM/ANS a que se refere o n.º 3, primeiro parágrafo, alínea c), do presente artigo que sejam prestados ao tráfego aéreo a que se aplica o Regulamento (CE) n.º 549/2004,
+b) Os serviços ATM/ANS a que se refere o n.º 3, primeiro parágrafo, alínea c), do presente artigo que sejam prestados ao tráfego aéreo a que se aplica o Regulamento (UE) 2024/2803,
 
 ofereçam um nível de segurança e de interoperabilidade com os sistemas civis tão eficaz como o que resulta da aplicação dos requisitos essenciais estabelecidos nos anexos VII e VIII do presente regulamento.
 

@@ -4,7 +4,7 @@ O Regulamento (CE) n.º 1008/2008 é alterado do seguinte modo:
 
 1) No artigo 4.º, a alínea b) passa a ter a seguinte redação:
 
-«b) For titular de um COA válido emitido de acordo com o Regulamento (UE) n.º 2018/1139 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/33045d1f-f45a-11eb-aeb9-01aa75ed71a1.0020.02/DOC_2#E0019)) por uma autoridade nacional de um Estado-Membro, por várias autoridades nacionais de Estados-Membros que atuem conjuntamente em conformidade com o artigo 62.º, n.º 5, desse mesmo regulamento, ou pela Agência da União Europeia para a Segurança da Aviação.
+«b) For titular de um COA válido emitido de acordo com o Regulamento (UE) n.º 2018/1139 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/e2806681-bcb6-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0018)) por uma autoridade nacional de um Estado-Membro, por várias autoridades nacionais de Estados-Membros que atuem conjuntamente em conformidade com o artigo 62.º, n.º 5, desse mesmo regulamento, ou pela Agência da União Europeia para a Segurança da Aviação.
 
 2) O artigo 6.º passa a ter a seguinte redação:
 

@@ -10,13 +10,13 @@ Para efeitos do presente regulamento, entende-se por:
 
 4) «Peça»: um elemento de um produto, tal como definido no projeto do tipo desse produto;
 
-5) «ATM/ANS»: os serviços de gestão do tráfego aéreo e os serviços de navegação aérea seguintes: as funções e os serviços de gestão do tráfego aéreo, na aceção do artigo 2.º, ponto 10, do Regulamento (CE) n.º 549/2004; os serviços de navegação aérea, na aceção do artigo 2.º, ponto 4, do mesmo regulamento, incluindo as funções e serviços de gestão da rede a que se refere o artigo 6.º do Regulamento (CE) n.º 551/2004, bem como os serviços que amplificam os sinais emitidos por satélites de constelações essenciais do GNSS para efeitos de navegação aérea; a conceção de procedimentos de voo; e os serviços de produção, tratamento, formatação e fornecimento de dados ao tráfego aéreo geral para efeitos de navegação aérea;
+5) «ATM/ANS»: gestão do tráfego aéreo, na aceção do artigo 2.º, ponto 9, do Regulamento (UE) 2024/2803 e serviços de navegação aérea, na aceção do artigo 2.º, ponto 5, do mesmo regulamento, bem como as funções da rede a que se refere o artigo 37.º do mesmo regulamento, e serviços de produção e tratamento, formatação e fornecimento de dados ao tráfego aéreo geral para efeitos de navegação aérea;
 
 6) «Componente ATM/ANS»: os objetos corpóreos, como os equipamentos, e os objetos incorpóreos, como os programas informáticos, dos quais depende a interoperabilidade da REGTA;
 
 7) «Sistema ATM/ANS»: a conjugação dos componentes de bordo e no solo, bem como o equipamento espacial, que prestam apoio aos serviços de navegação aérea em todas as fases de voo;
 
-8) «Plano diretor de ATM»: o plano aprovado pela Decisão 2009/320/CE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/33045d1f-f45a-11eb-aeb9-01aa75ed71a1.0020.02/DOC_2#E0003)), nos termos do artigo 1.º, n.º 2, do Regulamento (CE) n.º 219/2007 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/33045d1f-f45a-11eb-aeb9-01aa75ed71a1.0020.02/DOC_2#E0004));
+8) «Plano diretor de ATM»: o plano aprovado pela Decisão 2009/320/CE do Conselho ([^2^](http://publications.europa.eu/resource/cellar/e2806681-bcb6-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0002)), nos termos do artigo 1.º, n.º 2, do Regulamento (CE) n.º 219/2007 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/e2806681-bcb6-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0003));
 
 9) «Certificação»: uma forma de reconhecimento, em conformidade com o presente regulamento, com base numa avaliação adequada, de que uma pessoa singular ou coletiva, produto, peça, equipamento não instalado, equipamento de controlo remoto de aeronave não tripulada, aeródromo, equipamento de aeródromo relacionado com a segurança, sistema ou componente ATM/ANS ou dispositivo de treino de simulação de voo cumprem os requisitos aplicáveis do presente regulamento e dos atos delegados e de execução nele baseados, mediante a emissão de um certificado que atesta essa conformidade;
 
@@ -66,6 +66,6 @@ Para efeitos do presente regulamento, entende-se por:
 
 32) «Equipamento de controlo remoto de uma aeronave não tripulada»: um instrumento, equipamento, mecanismo, aparelho, componente, programa informático ou acessório que é necessário para a operação segura de uma aeronave não tripulada, que não é uma peça da mesma e que não é transportado a bordo da aeronave não tripulada;
 
-33) «Espaço aéreo do céu único europeu»: o espaço aéreo por cima do território a que se aplicam os Tratados e qualquer outro espaço aéreo em que os Estados-Membros aplicam o Regulamento (CE) n.º 551/2004, nos termos do artigo 1.º, n.º 3, do mesmo regulamento;
+33) «Espaço aéreo do céu único europeu»: o espaço aéreo por cima do território a que se aplicam os Tratados e qualquer outro espaço aéreo em que os Estados-Membros aplicam o Regulamento (UE) 2024/2803, nos termos do artigo 1.º, n.º 4, do mesmo regulamento;
 
-34) «Autoridade nacional competente»: uma ou mais entidades designadas por um Estado-Membro, às quais foram conferidos os poderes necessários e atribuídas responsabilidades para realizar as atividades relacionadas com a certificação, a supervisão e o regime sancionatório, em conformidade com o presente regulamento e com os atos delegados e de execução nele baseados, e com o Regulamento (CE) n.º 549/2004.
+34) «Autoridade nacional competente»: uma ou mais entidades designadas por um Estado-Membro, às quais foram conferidos os poderes necessários e atribuídas responsabilidades para realizar as atividades relacionadas com a certificação, a supervisão e o regime sancionatório, em conformidade com o presente regulamento e com os atos delegados e de execução nele baseados.

@@ -6,6 +6,18 @@
 
 3. Do certificado a que se refere o n.º 1 do presente artigo devem constar as prerrogativas concedidas. Esse certificado pode ser alterado para acrescentar ou suprimir prerrogativas, de acordo com os atos de execução a que se refere o artigo 43.º, n.º 1, primeiro parágrafo, alínea b).
 
+3-A.
+
+O certificado a que se refere o n.º 1 do presente artigo pode estar sujeito a condições objetivamente justificadas, não discriminatórias, proporcionadas e transparentes. Essas condições poderão, se for caso disso, dizer respeito:
+
+a) À delimitação ou restrição de operações de serviços diversos dos relacionados com a prestação de serviços de navegação aérea;
+
+b) Aos contratos, acordos ou outros convénios entre o prestador de serviços ATM/ANS e um terceiro e que sejam relativos aos serviços em questão;
+
+c) À prestação de informações que seja razoavelmente necessária para a verificação dos requisitos relativos ao certificado estabelecidos no presente artigo; e
+
+d) Quaisquer outras condições jurídicas não específicas dos serviços de navegação aérea, como as condições para a suspensão ou a retirada do certificado.
+
 4. O certificado a que se refere o n.º 1 pode ser limitado, suspenso ou revogado se o titular deixar de cumprir as regras e os procedimentos de emissão ou de manutenção do certificado, de acordo com os atos de execução adotados nos termos do artigo 43.º, n.º 1, primeiro parágrafo, alínea b).
 
 5. Em derrogação do disposto no n.º 1 do presente artigo, nos termos dos atos de execução a que se refere o artigo 43.º, os Estados-Membros podem decidir que os prestadores de serviços de informação de voo sejam autorizados a apresentar uma declaração sobre a sua capacidade e sobre os meios que dispõem para assumir as suas responsabilidades associadas aos serviços prestados, em conformidade com os requisitos essenciais a que se refere o artigo 40.º Nesse caso, o Estado-Membro em causa deve informar a Comissão, a Agência e os outros Estados-Membros da sua decisão.
