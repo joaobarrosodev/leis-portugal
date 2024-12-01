@@ -2,13 +2,13 @@
 
 1.1. O logótipo de produção biológica da União Europeia deve respeitar o modelo seguinte:
 
-1.2. A cor de referência em Pantone deve ser o verde Pantone n.º 376 e o verde (50 % ciano +100 % amarelo) sempre que seja utilizada quadricromia.
+1.2. A cor de referência é o verde 50/0/100/0 no processo CMYK, o n.º 376 no gráfico de cores Pantone e a ref.ª 169/201/56 no modelo cromático RGB.
 
-1.3. O logótipo de produção biológica da União Europeia pode também ser utilizado a preto e branco, como ilustrado, unicamente quando não seja praticável aplicá-lo a cores:
+1.3. O logótipo de produção biológica da União Europeia pode também ser utilizado a preto e branco, como ilustrado, ou a branco e preto totalmente invertido (formato negativo), mas apenas quando não for possível utilizar o modelo a cores:
 
 1.4. Se a cor de fundo da embalagem ou do rótulo for escura, os símbolos podem ser utilizados em negativo, na mesma cor de fundo empregue para a embalagem ou rótulo.
 
-1.5. Se um logótipo de cor for utilizado num fundo de cor que torne a sua visão difícil, pode ser isolado por uma linha exterior de delimitação, a fim de contrastar melhor com a cor de fundo.
+1.5. Se um logótipo for utilizado num fundo que dificulte a sua visualização, deve ser delimitado por uma linha exterior em seu redor, a fim de melhorar o contraste com o fundo.
 
 1.6. Caso haja indicações numa cor única na embalagem, o logótipo de produção biológica da União Europeia pode ser utilizado na mesma cor.
 

@@ -6,7 +6,7 @@ Sempre que os produtos exibam os termos a que se refere o artigo 30.º, n.º 1, 
 
 a) Consta igualmente do rótulo o número de código da autoridade de controlo ou do organismo de controlo a que está sujeito o operador que tiver efetuado a última operação de produção ou de preparação; e
 
-b) No caso dos géneros alimentícios pré-embalados, consta igualmente da embalagem o logótipo de produção biológica da União Europeia a que se refere o artigo 33.º, exceto nos casos referidos no artigo 30.º, n.º 3, e n.º 5, alíneas b) e c).
+b) No caso dos géneros alimentícios pré-embalados, consta igualmente da embalagem o logótipo de produção biológica da União Europeia a que se refere o artigo 33.º, exceto nos casos referidos no i artigo 30.º, n.º 3, e n.º 5, alíneas b) e c).
 
 2.
 

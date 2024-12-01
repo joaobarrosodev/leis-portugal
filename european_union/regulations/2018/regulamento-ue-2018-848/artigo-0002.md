@@ -20,6 +20,6 @@ Os Estados-Membros podem aplicar regras nacionais ou, na sua ausência, normas p
 
 4. Salvo disposição em contrário, o presente regulamento é aplicável sem prejuízo do disposto na legislação pertinente da União, em especial em legislação nos domínios da segurança da cadeia alimentar, da saúde e do bem-estar dos animais, da fitossanidade e do material de reprodução vegetal.
 
-5. O presente regulamento é aplicável sem prejuízo de outra legislação específica da União relativa à colocação de produtos no mercado e, em especial, do Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/f654236d-d35a-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0001)) e do Regulamento (UE) n.º 1169/2011 do Conselho.
+5. O presente regulamento é aplicável sem prejuízo de outra legislação específica da União relativa à colocação de produtos no mercado e, em especial, do Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0001)) e do Regulamento (UE) n.º 1169/2011 do Conselho.
 
 6. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 54.º no que diz respeito a alterar a lista dos produtos enumerados no anexo I, aditando à lista novos produtos ou alterando as entradas que tenham sido aditadas. Só os produtos que estejam estreitamente ligados aos produtos agrícolas são elegíveis para a inclusão nessa lista.

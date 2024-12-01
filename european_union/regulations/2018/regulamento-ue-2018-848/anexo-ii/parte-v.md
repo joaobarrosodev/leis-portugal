@@ -36,6 +36,6 @@ f) Efetuar as operações relativas a produtos biológicos ou em conversão apen
 
 2.3. Só podem ser utilizados na transformação de alimentos para animais matérias-primas não biológicas provenientes de plantas, de algas, de animais ou de leveduras, matérias-primas para a alimentação animal de origem mineral, e aditivos para a alimentação animal e auxiliares tecnológicos autorizados nos termos do artigo 24.º para utilização na produção biológica.
 
-2.4. Só os produtos de limpeza e desinfeção autorizados nos termos do artigo 24.º para utilização na transformação podem ser utilizados para esse fim. [**►M9**](http://publications.europa.eu/resource/celex/32021R1691) Os operadores devem manter registos da utilização desses produtos, incluindo as datas em que cada produto foi utilizado, o nome e as substâncias ativas do produto e o local da utilização.**◄**
+2.4. Só os produtos de limpeza e desinfeção autorizados nos termos do artigo 24.º para utilização na transformação podem ser utilizados para esse fim.
 
 2.5. Os operadores devem manter registos de todos os fatores de produção utilizados na produção de alimentos para animais. No caso da produção de produtos compostos, devem ser mantidas à disposição da autoridade competente ou do organismo de controlo receitas/fórmulas completas que mostrem as quantidades entradas e saídas.

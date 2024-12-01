@@ -18,7 +18,7 @@ d) No caso dos organismos de controlo, estes estão acreditados, para efeitos do
 
 e) Dispõem dos conhecimentos especializados, do equipamento e das infraestruturas necessários para realizar as tarefas de controlo e dispõem de pessoal qualificado e experiente adequado em número suficiente;
 
-f) Têm a capacidade e a competência para efetuar as suas atividades de certificação e de controlo em conformidade com os requisitos do presente regulamento e do Regulamento Delegado (UE) 2021/1698 da Comissão ([^25^](http://publications.europa.eu/resource/cellar/f654236d-d35a-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0025)) relativamente a cada tipo de operador (operador único ou grupo de operadores), país terceiro e categoria de produtos para os quais pretendem ser reconhecidos;
+f) Têm a capacidade e a competência para efetuar as suas atividades de certificação e de controlo em conformidade com os requisitos do presente regulamento e do Regulamento Delegado (UE) 2021/1698 da Comissão ([^25^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0025)) relativamente a cada tipo de operador (operador único ou grupo de operadores), país terceiro e categoria de produtos para os quais pretendem ser reconhecidos;
 
 g) Implantaram procedimentos e tomaram disposições para garantir a imparcialidade, qualidade, coerência, eficácia e adequação dos controlos e das outras ações que realizam;
 

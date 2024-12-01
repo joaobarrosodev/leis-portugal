@@ -2,7 +2,7 @@
 
 1.1. Além das regras de produção gerais estabelecidas nos artigos 9.º, 10.º, 11.º, 16.º e 18.º, as regras estabelecidas na presente parte são aplicáveis à produção biológica dos produtos do setor vitivinícola, conforme referido no artigo 1.º, n.º 2, alínea l), do Regulamento (UE) n.º 1308/2013.
 
-1.2. Salvo disposição explícita em contrário da presente parte, são aplicáveis os Regulamentos (CE) n.º 606/2009 ([^34^](http://publications.europa.eu/resource/cellar/f654236d-d35a-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0034)) e (CE) n.º 607/2009 ([^35^](http://publications.europa.eu/resource/cellar/f654236d-d35a-11ed-a05c-01aa75ed71a1.0020.02/DOC_1#E0035)) da Comissão.
+1.2. Salvo disposição explícita em contrário da presente parte, são aplicáveis os Regulamentos (CE) n.º 606/2009 ([^34^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0034)) e (CE) n.º 607/2009 ([^35^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0035)) da Comissão.
 
 2.1. Os produtos do setor vitivinícola devem ser produzidos a partir de matérias-primas biológicas.
 
