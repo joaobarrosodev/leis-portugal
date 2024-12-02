@@ -61,3 +61,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-09-01 | REGULAMENTO DE EXECUÇÃO (UE) 2024/1749 |
 | 2024-09-29 | REGULAMENTO DE EXECUÇÃO (UE) 2024/2221 |
 | 2024-11-01 | REGULAMENTO DE EXECUÇÃO (UE) 2024/2186 e mais 2 atos |
+| 2024-12-02 | REGULAMENTO DE EXECUÇÃO (UE) 2024/2777 e mais 4 atos |
