@@ -66,4 +66,4 @@ f) O Estado-Membro deve acompanhar as atividades associadas à autorização par
 
 g) O Estado-Membro deve proceder a uma análise dos aspetos de segurança inerentes à implementação da autorização e apresentar um relatório à Comissão o mais tardar até 8 de abril de 2017.
 
-9. No que se refere às licenças emitidas antes de 19 de agosto de 2018, os Estados-Membros devem cumprir os requisitos definidos no segundo parágrafo da alínea a), parte ARA.FCL.200, com a redação que lhe foi dada pelo Regulamento (UE) 2018/1065 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/afdf0d74-7ab3-11ef-bbbe-01aa75ed71a1.0019.02/DOC_1#E0004)), até 31 de dezembro de 2022, o mais tardar.
+9. No que se refere às licenças emitidas antes de 19 de agosto de 2018, os Estados-Membros devem cumprir os requisitos definidos no segundo parágrafo da alínea a), parte ARA.FCL.200, com a redação que lhe foi dada pelo Regulamento (UE) 2018/1065 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/ec4714b8-b161-11ef-acb1-01aa75ed71a1.0019.02/DOC_1#E0004)), até 31 de dezembro de 2022, o mais tardar.
