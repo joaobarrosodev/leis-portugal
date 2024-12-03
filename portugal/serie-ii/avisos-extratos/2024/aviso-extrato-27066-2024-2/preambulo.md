@@ -1,0 +1,3 @@
+Aviso (extrato)  n.º 27066/2024/2
+
+Em conformidade com o disposto na alínea d) do n.º 1 do artigo 4.º da Lei n.º 35/2014 de 20 de junho, conjugado com o n.º 6 do artigo 27.º da Lei n.º 2/2004, de 15 de janeiro na sua atual redação, adaptada à Administração Local pela Lei n.º 49/2012, de 29 de agosto, na sua redação atual, torna-se público que a trabalhadora Alexandra Filomena Silva Daniel, cessou a comissão de serviço, em regime de substituição, no cargo de direção intermédia de 3.º grau - Coordenadora do Gabinete de Controlo Interno, Qualidade e Auditoria, com efeitos a 14 de novembro de 2024.
