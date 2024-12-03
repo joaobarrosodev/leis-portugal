@@ -1,3 +1,5 @@
 ###### Artigo 23.º — Assinatura dos autos e termos pelas partes, seus representantes ou testemunhas
 
-Quando não for possível apor a assinatura eletrónica aos autos e termos que, de acordo com os n.os 1 e 2 do artigo 160.º do Código de Processo Civil, devem ser assinados pelas partes, seus representantes ou testemunhas, estes são impressos e é-lhes aposta assinatura autógrafa, devendo a secretaria arquivar e conservar os originais no processo correspondente.
+Quando não for possível apor a assinatura eletrónica aos autos e termos que devem ser assinados pelas partes, seus representantes ou testemunhas, estes são impressos e é-lhes aposta assinatura autógrafa, devendo a respetiva secretaria arquivar e conservar os originais no processo correspondente.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 266/2024/1 - Diário da República n.º 200/2024, Série I de 2024-10-15](https://diariodarepublica.pt/dr/detalhe/portaria/266-2024-890961427), em vigor a partir de 2024-12-03

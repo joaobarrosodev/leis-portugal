@@ -50,9 +50,11 @@
 
 [Artigo 18.º — Pauta e ata](artigo-0018.md)
 
-### Capítulo IV — Atos processuais de magistrados e funcionários judiciais
+### Capítulo IV — Atos de magistrados e funcionários judiciais
 
-[Artigo 19.º — Atos processuais de magistrados](artigo-0019.md)
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 266/2024/1 - Diário da República n.º 200/2024, Série I de 2024-10-15](https://diariodarepublica.pt/dr/detalhe/portaria/266-2024-890961427), em vigor a partir de 2024-12-03
+
+[Artigo 19.º — Atos de magistrados](artigo-0019.md)
 
 [Artigo 20.º — Requisito adicional de segurança](artigo-0020.md)
 
@@ -66,15 +68,17 @@
 
 [Artigo 24.º — Citação edital](artigo-0024.md)
 
-[Artigo 25.º — Notificações eletrónicas](artigo-0025.md)
+[Artigo 25.º — Notificações eletrónicas dirigidas a mandatários e ao Ministério Público](artigo-0025.md)
 
 [Artigo 26.º — Notificações eletrónicas entre mandatários](artigo-0026.md)
 
 ### Capítulo VI — Consulta eletrónica de processos
 
+[Artigo 26.º-A — Consulta de processos](artigo-0026-a.md)
+
 [Artigo 27.º — Consulta de processos por advogados e solicitadores](artigo-0027.md)
 
-[Artigo 27.º-A — Consulta de processos pelas partes e por quem revele interesse atendível](artigo-0027-a.md)
+[Artigo 27.º-A — Consulta de processos por não mandatários](artigo-0027-a.md)
 
 ### Capítulo VII — Organização do processo
 

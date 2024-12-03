@@ -1,6 +1,6 @@
 ###### Artigo 16.º — Distribuição por meios eletrónicos
 
-1 - A distribuição dos atos processuais é efetuada de forma eletrónica, através do sistema informático de suporte à atividade dos tribunais.
+1 - A distribuição dos atos processuais a que se refere a alínea f) do n.º 6 do artigo 1.º é efetuada de forma eletrónica, através do sistema informático de suporte à atividade dos tribunais.
 
 2 - A distribuição através do sistema informático não obsta a que se proceda a uma classificação manual prévia dos atos processuais quando não seja possível efetuar tal classificação de forma automática.
 
@@ -35,5 +35,7 @@ b) Se verificar alguma irregularidade ou erro.
 11 - Nos casos previstos do número anterior, a nova operação de distribuição abrange os processos e juízes relativamente aos quais se verificou a situação que a justifica e, no caso da alínea a), o sistema informático não permite que os processos sejam novamente distribuídos aos juízes impedidos.
 
 12 - Cabe ao juiz que preside declarar a conclusão das operações de distribuição.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 266/2024/1 - Diário da República n.º 200/2024, Série I de 2024-10-15](https://diariodarepublica.pt/dr/detalhe/portaria/266-2024-890961427), em vigor a partir de 2024-12-03
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 86/2023 - Diário da República n.º 61/2023, Série I de 2023-03-27](https://diariodarepublica.pt/dr/detalhe/portaria/86-2023-210982935), em vigor a partir de 2023-05-11
