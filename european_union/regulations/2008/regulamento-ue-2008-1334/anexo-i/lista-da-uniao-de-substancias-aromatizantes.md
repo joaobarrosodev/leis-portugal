@@ -118,16 +118,16 @@ O quadro 1 contém as seguintes informações:
 | 12.9 | Produtos proteicos, exceto produtos abrangidos pela categoria 1.8 |
 | **13.** | **Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE** |
 | 13.1 | Alimentos destinados a lactentes e crianças jovens |
-| 13.1.1 | Fórmulas para lactentes, tal como definidas na Diretiva 2006/141/CE da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/a23f0aa0-ca7c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0005) |
+| 13.1.1 | Fórmulas para lactentes, tal como definidas na Diretiva 2006/141/CE da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/40a57d2c-ac16-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0005) |
 | 13.1.2 | Fórmulas de transição, tal como definidas na Diretiva 2006/141/CE |
-| 13.1.3 | Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Diretiva 2006/125/CE da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/a23f0aa0-ca7c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0006) |
+| 13.1.3 | Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Diretiva 2006/125/CE da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/40a57d2c-ac16-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0006) |
 | 13.1.4 | Outros alimentos destinados a crianças jovens |
-| 13.1.5 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Diretiva 1999/21/CE da Comissão [(^3^)](http://publications.europa.eu/resource/cellar/a23f0aa0-ca7c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0007), e fórmulas especiais para lactentes |
+| 13.1.5 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Diretiva 1999/21/CE da Comissão [(^3^)](http://publications.europa.eu/resource/cellar/40a57d2c-ac16-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0007), e fórmulas especiais para lactentes |
 | 13.1.5.1 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e fórmulas especiais para lactentes |
 | 13.1.5.2 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Diretiva 1999/21/CE |
 | 13.2 | Alimentos dietéticos destinados a fins medicinais específicos, tal como definidos na Diretiva 1999/21/CE (exceto os produtos da categoria 13.1.5) |
 | 13.3 | Alimentos dietéticos para dietas de controlo do peso destinados a substituir a ingestão diária total de alimentos ou uma refeição (a totalidade do regime alimentar diário ou parte dele) |
-| 13.4 | Géneros alimentícios destinados a pessoas com intolerância ao glúten, tal como definidos no Regulamento (CE) n.º 41/2009 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/a23f0aa0-ca7c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0008) |
+| 13.4 | Géneros alimentícios destinados a pessoas com intolerância ao glúten, tal como definidos no Regulamento (CE) n.º 41/2009 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/40a57d2c-ac16-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0008) |
 | **14.** | **Bebidas** |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.1.1 | Água, incluindo águas minerais naturais, tal como definidas na Diretiva 2009/54/CE, águas de nascente e todas as outras águas engarrafadas ou embaladas |
@@ -497,7 +497,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 04.026 | 3-Metilfenol | 108-39-4 | 692 | 617 |  |  |  | AESA |
 | 04.027 | 2-Metilfenol | 95-48-7 | 691 | 618 |  |  |  | AESA |
 | 04.028 | 4-Metilfenol | 106-44-5 | 693 | 619 |  |  |  | AESA |
-| 04.029 | Benzeno-1,2-diol | 120-80-9 |  | 680 |  |  |  | CCAH/CdE |
+| [▼M34](http://publications.europa.eu/resource/celex/32024R2856) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 04.031 | Carvacrol | 499-75-2 | 710 | 2055 |  |  |  | AESA |
 | 04.032 | Anisole | 100-66-3 | 1241 | 2056 |  |  |  | AESA |
 | 04.033 | Éter etílico e beta-naftílico | 93-18-5 | 1258 | 2058 |  |  |  | AESA |
