@@ -62,6 +62,8 @@
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Matriz de indicadores para os serviços locais de saúde mental](anexo-i/anexo.md)
 
 [Anexo II — Índice de Desempenho da Equipa](anexo-ii/anexo.md)

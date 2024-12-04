@@ -35,3 +35,7 @@ m) Unidade Local de Saúde da Região de Aveiro, E. P. E.;
 n) Unidade Local de Saúde de Santo António, E. P. E.;
 
 o) Unidade Local de Saúde do Tâmega e Sousa, E. P. E.
+
+4 - Nos casos em que não seja possível criar um ou mais dos projetos-piloto de CRI-SU referidos no número anterior, pode o membro do Governo responsável pela área da saúde, mediante despacho, autorizar que a sua criação recaia sobre outro estabelecimento ou serviço, desde que não ultrapasse o número máximo de 15 CRI.
+
+> Alterado pelo/a Artigo 17.º do/a [Portaria n.º 310/2024/1 - Diário da República n.º 234/2024, Série I de 2024-12-03](https://diariodarepublica.pt/dr/detalhe/portaria/310-2024-898705897), em vigor a partir de 2024-12-04
