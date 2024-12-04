@@ -1,0 +1,1 @@
+O Ministro das Finanças, Fernando Medina Maciel Almeida Correia, em 23 de janeiro de 2024. - A Secretária de Estado da Administração Pública, Inês Pacheco Ramires Ferreira, em 25 de janeiro de 2024. - O Secretário de Estado da Saúde, Ricardo Jorge Almeida Perdigão Seleiro Mestre, em 25 de janeiro de 2024.

@@ -66,6 +66,8 @@
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Matriz de indicadores para os serviços de urgência e emergência](anexo-i/anexo.md)
 
 [Anexo II — Índice de desempenho da equipa](anexo-ii/anexo.md)
