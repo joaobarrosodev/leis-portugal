@@ -1,6 +1,6 @@
 ###### Artigo 38.º-J — Divulgação, natureza, execução e afetação das coimas e sanções pecuniárias compulsórias
 
-1. A ESMA divulga ao público todas as coimas e sanções pecuniárias compulsórias que tenha aplicado ao abrigo dos artigos 38.º-H e 38.º-I, salvo se tal divulgação puder afetar gravemente os mercados financeiros ou causar danos desproporcionados aos interessados. A divulgação não deve conter dados pessoais na aceção do Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/34e952c1-018c-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0013)).
+1. A ESMA divulga ao público todas as coimas e sanções pecuniárias compulsórias que tenha aplicado ao abrigo dos artigos 38.º-H e 38.º-I, salvo se tal divulgação puder afetar gravemente os mercados financeiros ou causar danos desproporcionados aos interessados. A divulgação não deve conter dados pessoais na aceção do Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/1029011e-ac18-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0013)).
 
 2. As coimas e sanções pecuniárias compulsórias aplicadas por força dos artigos 38.º-H e 38.º-I têm caráter administrativo.
 
