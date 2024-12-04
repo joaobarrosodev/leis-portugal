@@ -1,6 +1,4 @@
-###### Artigo 7.º
-
-O sumário do prospeto
+###### Artigo 7.º — O sumário do prospeto
 
 1.
 
@@ -177,3 +175,11 @@ A ESMA elabora projetos de normas técnicas de regulamentação para especificar
 A ESMA apresenta à Comissão esses projetos de normas técnicas de regulamentação até 21 de julho de 2018.
 
 É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+14. A ESMA elabora orientações sobre a compreensibilidade e a utilização de linguagem simples nos sumários, a fim de assegurar que as informações neles disponibilizadas são concisas, claras e conviviais.
+
+15. Para garantir condições uniformes de aplicação do presente artigo, a ESMA elabora projetos de normas técnicas de execução com vista a especificar o modelo e a configuração dos sumários, incluindo o tamanho dos carateres e os requisitos de estilo.
+
+A ESMA apresenta à Comissão os referidos projetos de normas técnicas de execução até 5 de dezembro de 2025.
+
+É delegado na Comissão o poder de completar o presente regulamento mediante a adoção das normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

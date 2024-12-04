@@ -1,12 +1,10 @@
-###### Artigo 21.º
-
-Publicação do prospeto
+###### Artigo 21.º — Publicação do prospeto
 
 1.
 
 Uma vez aprovado, o prospeto é colocado à disposição do público pelo emitente, pelo oferente ou pela pessoa que solicita a admissão à negociação num mercado regulamentado com uma antecedência razoável e o mais tardar no início da oferta ao público ou da admissão à negociação dos valores mobiliários em causa.
 
-No caso de uma oferta inicial ao público de uma categoria de ações admitida à negociação num mercado regulamentado pela primeira vez, o prospeto é disponibilizado ao público pelo menos seis dias úteis antes do encerramento da oferta.
+No caso de uma oferta pública inicial de uma categoria de ações admitida à negociação num mercado regulamentado pela primeira vez, o prospeto é disponibilizado ao público pelo menos três dias úteis antes do encerramento da oferta.
 
 2.
 
@@ -36,7 +34,9 @@ Ao mesmo tempo que notifica a ESMA da aprovação de um prospeto ou das eventuai
 
 A autoridade competente do Estado-Membro de acolhimento publica no seu sítio *web* informações sobre todas as notificações recebidas nos termos do artigo 25.º.
 
-5-A. Um prospeto UE Recuperação é classificado no sistema de armazenamento a que se refere o n.º 6 do presente artigo. Os dados utilizados para efeitos de classificação de prospetos elaborados em conformidade com o artigo 14.º podem ser utilizados na classificação de prospetos UE Recuperação elaborados em conformidade com o artigo 14.º-A, desde que os dois tipos de prospetos sejam objeto de distinção no referido sistema de armazenamento.
+5-A. Um prospeto UE Complementar é classificado separadamente no sistema de armazenamento a que se refere o n.º 6 de uma forma que o diferencie dos outros tipos de prospetos.
+
+5-B. O prospeto de emissão UE Crescimento deve ser classificado no sistema de armazenamento a que se refere o n.º 6 de uma forma que o diferencie dos outros tipos de prospetos.
 
 6. A ESMA, sem demora injustificada, publica no seu sítio *web* todos os prospetos recebidos das autoridades competentes, incluindo as respetivas adendas, condições finais e traduções, se aplicável, bem como a informação relativa ao(s) Estado(s)-Membro(s) de acolhimento em que os prospetos são notificados nos termos do artigo 25.º. A publicação é assegurada através de um sistema de armazenamento que ofereça ao público acesso gratuito e ferramentas de pesquisa.
 
@@ -52,7 +52,7 @@ Caso sejam utilizadas hiperligações para as informações inseridas no prospet
 
 10. O texto e o formato do prospeto e das eventuais adendas disponibilizados ao público devem ser sempre idênticos à versão original aprovada pela autoridade competente do Estado-Membro de origem.
 
-11. É entregue uma cópia do prospeto em suporte duradouro a qualquer potencial investidor, mediante pedido e gratuitamente, pelo emitente, pelo oferente, pela pessoa que solicita a admissão à negociação num mercado regulamentado ou pelos intermediários financeiros responsáveis pela colocação ou venda dos valores mobiliários. Caso um potencial investidor solicite especificamente uma cópia em suporte papel, o emitente, o oferente, a pessoa que solicita a admissão à negociação num mercado regulamentado ou o intermediário financeiro responsável pela colocação ou venda dos valores mobiliários entrega uma versão impressa do prospeto. A entrega está limitada às jurisdições onde é efetuada a oferta de valores mobiliários ao público ou onde tem lugar a admissão à negociação num mercado regulamentado nos termos do presente regulamento.
+11. O emitente, o oferente, a pessoa que solicita a admissão à negociação num mercado regulamentado ou os intermediários financeiros responsáveis pela colocação ou venda dos valores mobiliários disponibilizam uma cópia do prospeto em formato eletrónico a qualquer investidor potencial, mediante pedido e a título gratuito.
 
 12.
 

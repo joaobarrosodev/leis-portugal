@@ -1,0 +1,3 @@
+### V. Informações pormenorizadas sobre a oferta/admissão à negociação
+
+O objetivo da presente secção consiste em disponibilizar informações sobre a oferta e a admissão à negociação num mercado regulamentado ou num sistema de negociação multilateral (MTF), incluindo o preço definitivo da oferta e o volume definitivo dos valores mobiliários (expresso em número de valores mobiliários ou em montante nominal agregado) que serão objeto de oferta, as razões da oferta, o plano de distribuição dos valores mobiliários, a utilização das receitas da oferta, os custos da emissão e da oferta, e a diluição (apenas para valores mobiliários representativos de capital).

@@ -1,6 +1,4 @@
-###### Artigo 20.º
-
-Verificação e aprovação do prospeto
+###### Artigo 20.º — Verificação e aprovação do prospeto
 
 1. Um prospeto não pode ser publicado a menos que a autoridade competente tenha procedido à sua aprovação, ou à aprovação de todas as suas partes integrantes nos termos do artigo 10.º.
 
@@ -8,7 +6,11 @@ Verificação e aprovação do prospeto
 
 A autoridade competente notifica o emitente, o oferente ou a pessoa que solicita a admissão à negociação num mercado regulamentado da sua decisão quanto à aprovação do prospeto no prazo de 10 dias úteis a contar da submissão do projeto de prospeto.
 
-Caso a autoridade competente não tome uma decisão sobre o prospeto dentro dos prazos fixados no primeiro parágrafo do presente número e nos n.^os^ 3 e 6, esse facto não pode ser considerado uma aprovação do pedido.
+Caso não tome uma decisão sobre o prospeto dentro dos prazos fixados no primeiro parágrafo do presente número e nos n.^os^ 3, 6 e 6-A, a autoridade competente notifica o emitente, o oferente ou a pessoa que solicita a admissão à negociação num mercado regulamentado e a ESMA dos motivos para não tomar uma decisão. Esse facto não pode ser considerado uma aprovação do pedido.
+
+Os Estados-Membros asseguram a adoção de medidas adequadas nos casos em que as autoridades competentes não cumpram os prazos fixados no primeiro parágrafo do presente número e nos n.^os^ 3, 6 e 6-A.
+
+A ESMA publica anualmente um relatório agregado sobre o cumprimento, por parte das autoridades competentes, dos prazos referidos no primeiro parágrafo do presente número e nos n.^os^ 3, 6 e 6-A.
 
 A autoridade competente notifica a ESMA da aprovação do prospeto e das eventuais adendas ao mesmo o mais rapidamente possível e em todo o caso o mais tardar até ao final do primeiro dia útil após a notificação dessa aprovação ao emitente, ao oferente ou à pessoa que solicita a admissão à negociação num mercado regulamentado.
 
@@ -36,7 +38,9 @@ Em derrogação do n.º 2, primeiro parágrafo, e do n.º 4, os prazos fixados n
 
 Os emitentes frequentes submetem à autoridade competente um pedido que contenha as alterações necessárias ao documento de registo universal, se aplicável, à nota sobre os valores mobiliários e ao sumário submetidos para aprovação.
 
-6-A. Em derrogação dos n.^os^ 2 e 4, os prazos fixados no primeiro parágrafo dos n.^os^ 2 e 4 são reduzidos para sete dias úteis para os prospetos UE Recuperação. O emitente informa a autoridade competente pelo menos cinco dias úteis antes da data prevista para a submissão de um pedido de aprovação.
+6-A. Em derrogação dos n.^os^ 2 e 4 do presente artigo, os prazos fixados no n.º 2, primeiro parágrafo, e no n.º 4 são reduzidos para sete dias úteis para os prospetos UE Complementares que devem respeitar o número máximo de páginas a que se refere o artigo 14.º-A, n.^os^ 5 e 6. O emitente informa a autoridade competente pelo menos cinco dias úteis antes da data prevista para a apresentação de um pedido de aprovação.
+
+O prazo reduzido fixado no primeiro parágrafo do presente número não se aplica aos prospetos UE Complementares elaborados pelos emitentes a que se refere o artigo 14.º-A, n.º 1, alínea c).
 
 7. As autoridades competentes disponibilizam nos seus sítios *web* orientações relativas ao processo de verificação e aprovação, de modo a facilitar a aprovação eficiente e atempada dos prospetos. Essas orientações incluem indicação dos contactos para efeitos do processo de aprovação. O emitente, o oferente, a pessoa que solicita a admissão à negociação num mercado regulamentado ou a pessoa responsável pela elaboração do prospeto tem a possibilidade de comunicar e interagir diretamente com o pessoal da autoridade competente ao longo de todo o processo de aprovação do prospeto.
 
@@ -50,8 +54,18 @@ Os Estados-Membros asseguram que as suas disposições nacionais relativas à re
 
 10. O nível das taxas cobradas pela autoridade competente do Estado-Membro de origem para a aprovação de prospetos, de documentos destinados a fazer parte integrante de prospetos nos termos do artigo 10.º, ou de adendas a prospetos, bem como para a notificação de documentos de registo universal, das respetivas alterações e condições finais, deve ser razoável e proporcionado e divulgado ao público pelo menos no sítio *web* da autoridade competente.
 
-11. A Comissão adota, até 21 de janeiro de 2019, atos delegados nos termos do artigo 44.º que completem o presente regulamento mediante a especificação dos critérios de verificação dos prospetos, em especial a completude, compreensibilidade e coerência da informação neles contida, e dos procedimentos de aprovação do prospeto.
+11.
+
+Após consultar a ESMA, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 44.º, que completem o presente regulamento mediante especificação dos critérios de verificação dos prospetos, em especial a completude, compreensibilidade e coerência da informação neles contida, e dos procedimentos de aprovação do prospeto, bem como dos seguintes aspetos:
+
+a) As circunstâncias em que uma autoridade competente é autorizada a aplicar critérios adicionais para a verificação do prospeto, caso tal seja considerado necessário para a proteção dos investidores;
+
+b) As circunstâncias em que uma autoridade competente é autorizada, caso tal seja considerado necessário para a proteção dos investidores, a exigir informações para além das exigidas nos termos dos artigos 6.º, 13.º, 14.º-A e 15.º-A para a elaboração de um prospeto, de um prospeto UE Complementar ou de um prospeto de emissão UE Crescimento, incluindo o tipo de quaisquer informações adicionais divulgadas ao abrigo dos critérios adicionais a que se refere a alínea a) do presente número;
+
+c) O prazo máximo a respeitar pela autoridade competente para concluir a verificação do prospeto e tomar uma decisão sobre a aprovação ou a recusa de aprovação desse prospeto, pondo termo ao processo de análise, bem como as condições para eventuais derrogações do referido prazo.
+
+O prazo máximo a que se refere a alínea c) do primeiro parágrafo do presente número deve ter em conta a alínea a) desse parágrafo, o número médio de iterações entre o emitente, o oferente ou a pessoa que solicita a admissão à negociação num mercado regulamentado e a autoridade competente no âmbito do mesmo pedido de aprovação de um projeto de prospeto, bem como os prazos fixados nos n.^os^ 2, 3, 4, 6 e 6-A.
+
+Caso a autoridade competente não tome uma decisão sobre o prospeto dentro do prazo máximo a que se refere o primeiro parágrafo, alínea c), do presente número, esse facto não pode ser considerado uma aprovação do prospeto.
 
 12. A ESMA exerce os poderes que lhe são atribuídas pelo Regulamento (UE) n.º 1095/2010 a fim de promover a convergência da supervisão no que respeita aos processos de verificação e aprovação das autoridades competentes quando avaliam a completude, coerência e compreensibilidade da informação contida num prospeto. Para esse efeito, a ESMA elabora orientações dirigidas às autoridades competentes relativas à supervisão e aplicação da lei no que diz respeito aos prospetos, abrangendo o exame da conformidade com o presente regulamento e com os atos delegados e de execução adotados por força do mesmo. Em particular, a ESMA promove a convergência relativamente à eficiência, aos métodos e ao prazo de verificação pelas autoridades competentes da informação dada num prospeto, recorrendo em particular às avaliações entre pares nos termos do n.º 13.
-
-13. Sem prejuízo do artigo 30.º do Regulamento (UE) n.º 1095/2010, a ESMA organiza e conduz pelo menos uma avaliação entre pares dos procedimentos de verificação e aprovação das autoridades competentes, incluindo as notificações de aprovação entre autoridades competentes. A avaliação entre pares avalia também o impacto das diferentes abordagens em termos de verificação e aprovação pelas autoridades competentes da capacidade dos emitentes para obter capital na União. O relatório da avaliação entre pares é publicado até 21 de julho de 2022. No contexto da avaliação entre pares, a ESMA tem em conta o parecer ou aconselhamento do Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados referido no artigo 37.º do Regulamento (UE) n.º 1095/2010.

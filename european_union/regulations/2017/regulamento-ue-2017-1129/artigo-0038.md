@@ -1,10 +1,10 @@
-###### Artigo 38.º
+###### Artigo 38.º — Sanções administrativas e outras medidas administrativas
 
-Sanções administrativas e outras medidas administrativas
+1.
 
-1. Sem prejuízo dos poderes de supervisão e investigação das autoridades competentes previstos no artigo 32.º, e do direito que assiste aos Estados-Membros de preverem e aplicarem sanções penais, os Estados-Membros habilitam as autoridades competentes, nos termos do direito nacional, com poderes para aplicar sanções administrativas e tomar medidas administrativas adequadas que sejam efetivas, proporcionadas e dissuasivas. Essas sanções administrativas e outras medidas administrativas são aplicáveis, pelo menos em caso de:
+Sem prejuízo dos poderes de supervisão e investigação das autoridades competentes previstos no artigo 32.º, e do direito que assiste aos Estados-Membros de preverem e aplicarem sanções penais, os Estados-Membros habilitam as autoridades competentes, nos termos do direito nacional, com poderes para aplicar sanções administrativas e tomar medidas administrativas adequadas que sejam efetivas, proporcionadas e dissuasivas. Essas sanções administrativas e outras medidas administrativas são aplicáveis, pelo menos em caso de:
 
-a) Infrações ao artigo 3.º, ao artigo 5.º, ao artigo 6.º, ao artigo 7.º, n.^os^ 1 a 11, ao artigo 8.º, ao artigo 9.º, ao artigo 10.º, ao artigo 11.º, n.^os^ 1 e 3, ao artigo 14.º, n.^os^ 1 e 2, ao artigo 15.º, n.º 1, ao artigo 16.º, n.^os^ 1, 2 e 3, ao artigo 17.º, ao artigo 18.º, ao artigo 19.º, n.^os^ 1 a 3, ao artigo 20.º, n.º 1, ao artigo 21.º, n.^os^ 1 a 4 e 7 a 11, ao artigo 22.º, n.^os^ 2, 3 4 e 5 ao artigo 23.º, n.^os^ 1, 2, 3 e 5, e ao artigo 27.º;
+a) Infrações aos artigos 3.º, 5.º e 6.º, ao artigo 7.º, n.^os^ 1 a 11 e n.º 12-A, aos artigos 8.º, 9.º e 10.º, ao artigo 11.º, n.^os^ 1 e 3, ao artigo 14.º-A, n.º 1, ao artigo 15.º-A, n.º 1, ao artigo 16.º, n.^os^ 1, 2 e 3, aos artigos 17.º e 18.º, ao artigo 19.º, n.^os^ 1, 2 e 3, ao artigo 20.º, n.º 1, ao artigo 21.º, n.^os^ 1 a 4 e n.^os^ 7 a 11, ao artigo 22.º, n.^os^ 2 a 5, ao artigo 23.º, n.^os^ 1, 2, 3, 4-A e 5, e ao artigo 27.º;
 
 b) Falta de cooperação ou incumprimento numa investigação, inspeção ou pedido abrangido pelo artigo 32.º.
 
@@ -12,7 +12,9 @@ Os Estados-Membros podem decidir não estabelecer regras em matéria de sançõe
 
 Até 21 de julho de 2018, os Estados-Membros notificam detalhadamente a Comissão e a ESMA das disposições a que se referem o primeiro e o segundo parágrafos. Os Estados-Membros notificam sem demora a Comissão e a ESMA de qualquer alteração subsequente dessas disposições.
 
-2. Os Estados-Membros asseguram, nos termos do direito nacional, que as autoridades competentes estão habilitadas a aplicar pelo menos as seguintes sanções administrativas e outras medidas administrativas relativamente às infrações indicadas no n.º 1, alínea a):
+2.
+
+Os Estados-Membros asseguram, nos termos do direito nacional, que as autoridades competentes estão habilitadas a aplicar pelo menos as seguintes sanções administrativas e outras medidas administrativas relativamente às infrações indicadas no n.º 1, alínea a):
 
 a) Um comunicado público que identifique a pessoa singular ou coletiva responsável e a natureza da infração, nos termos do artigo 42.º;
 

@@ -1,10 +1,8 @@
-###### Artigo 6.º
-
-O prospeto
+###### Artigo 6.º — O prospeto
 
 1.
 
-Sem prejuízo do artigo 14.º, n.º 2, artigo 14.º-A, n.º 2, e artigo 18.º, n.º 1, o prospeto contém as informações necessárias e relevantes para que os investidores façam uma avaliação informada:
+[**►M5**](http://publications.europa.eu/resource/celex/32024R2809) Sem prejuízo do artigo 14.º-A, n.º 2, do artigo 15.º-A, n.º 2, e do artigo 18.º, n.º 1, o prospeto contém as informações necessárias e relevantes para que os investidores façam uma avaliação informada:**◄**
 
 a) Do ativo e passivo, dos lucros e perdas, da situação financeira, e das perspetivas do emitente e do eventual garante;
 

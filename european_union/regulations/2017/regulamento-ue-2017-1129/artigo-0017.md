@@ -1,10 +1,10 @@
-###### Artigo 17.º
+###### Artigo 17.º — Preço definitivo da oferta e montante definitivo de valores mobiliários
 
-Preço definitivo da oferta e montante definitivo de valores mobiliários
+1.
 
-1. Caso o preço definitivo da oferta e/ou o montante definitivo dos valores mobiliários que serão objeto da oferta ao público expresso em número de valores mobiliários ou como montante nominal agregado, não possa ser incluído no prospeto:
+Caso o preço definitivo da oferta e/ou o montante definitivo dos valores mobiliários que serão objeto da oferta ao público expresso em número de valores mobiliários ou como montante nominal agregado, não possa ser incluído no prospeto:
 
-a) A aceitação da aquisição ou subscrição de valores mobiliários pode ser revogada durante um prazo não inferior a dois dias úteis após a notificação do preço definitivo da oferta e/ou do montante definitivo dos valores mobiliários objeto da oferta ao público; ou
+a) A aceitação da aquisição ou subscrição de valores mobiliários pode ser revogada durante um prazo não inferior a três dias úteis após a notificação do preço definitivo da oferta ou do volume definitivo dos valores mobiliários objeto da oferta ao público; ou
 
 b) É divulgado o seguinte no prospeto:
 

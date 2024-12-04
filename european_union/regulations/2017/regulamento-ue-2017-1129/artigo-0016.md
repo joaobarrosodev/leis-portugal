@@ -1,12 +1,14 @@
 ###### Artigo 16.º — Fatores de risco
 
-1. Os fatores de risco apresentados num prospeto devem limitar-se aos riscos que sejam específicos do emitente e/ou dos valores mobiliários e que sejam relevantes para tomar uma decisão de investimento informada, tal como corroborados pelo conteúdo do documento de registo e da nota sobre os valores mobiliários.
+1. Os fatores de risco apresentados num prospeto devem limitar-se aos riscos que sejam específicos ao emitente e aos valores mobiliários, bem como relevantes para tomar uma decisão de investimento informada, tal como corroborados pelo conteúdo do prospeto.
 
-Ao elaborar o prospeto, o emitente, o oferente ou a pessoa que solicita a admissão à negociação num mercado regulamentado, avalia a relevância dos fatores de risco com base na probabilidade da sua ocorrência e na dimensão prevista do seu impacto negativo.
+O prospeto não pode incluir fatores de risco que sejam de natureza genérica, que sirvam apenas a título de cláusulas de exoneração ou que não forneçam uma imagem suficientemente clara dos fatores de risco específicos de que os investidores devem ter conhecimento.
 
-Cada fator de risco deve ser descrito de forma adequada, explicando-se de que modo afeta o emitente ou os valores mobiliários que estão a ser oferecidos ou de que modo afeta a sua admissão à negociação. A avaliação da relevância dos fatores de risco, prevista no segundo parágrafo, também pode ser divulgada, utilizando uma escala qualitativa de três níveis — risco baixo, médio ou elevado.
+Ao elaborar o prospeto, os emitentes, os oferentes ou as pessoas que solicitam a admissão à negociação num mercado regulamentado, avaliam a relevância dos fatores de risco com base na probabilidade da sua ocorrência e na dimensão prevista do seu impacto negativo.
 
-Os fatores de risco são apresentados num número limitado de categorias, em função da sua natureza. Em cada categoria, são mencionados em primeiro lugar os fatores de risco mais relevantes, de acordo com a avaliação prevista no segundo parágrafo.
+O emitente, o oferente ou a pessoa que solicita a admissão à negociação num mercado regulamentado deve descrever de forma adequada cada fator de risco e explicar como o mesmo afeta o emitente ou os valores mobiliários objeto de oferta pública ou que se destinem a ser admitidos à negociação. Os emitentes, os oferentes ou as pessoas que solicitam a admissão à negociação num mercado regulamentado podem também divulgar como procedem à avaliação da relevância dos fatores de risco a que se refere o terceiro parágrafo, utilizando uma escala qualitativa de níveis à sua escolha - baixo, médio ou elevado.
+
+Os fatores de risco são apresentados num número limitado de categorias, em função da sua natureza. Em cada categoria, os fatores de risco mais relevantes são elencados de forma coerente com a avaliação prevista no terceiro parágrafo.
 
 2. Os fatores de risco incluem também os riscos associados ao nível de subordinação de um valor mobiliário e ao impacto no montante e/ou momento previsto dos pagamentos aos titulares dos valores mobiliários em caso de insolvência, ou qualquer outro procedimento semelhante, incluindo, se aplicável, a insolvência de uma instituição de crédito ou a sua resolução ou reestruturação nos termos da Diretiva 2014/59/UE.
 

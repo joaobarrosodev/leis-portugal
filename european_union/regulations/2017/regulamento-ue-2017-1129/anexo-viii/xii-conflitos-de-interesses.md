@@ -1,0 +1,3 @@
+### XII. Conflitos de interesses
+
+Informações sobre eventuais interesses relacionados com a emissão, incluindo conflitos de interesses, e informações pormenorizadas sobre as pessoas envolvidas e a natureza dos interesses em causa.
