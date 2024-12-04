@@ -68,4 +68,6 @@ b) Existe uma coerência global entre os dados agregados do consumo de combustí
 
 15 - O verificador certificar-se-á, em especial, de que no pedido apresentado pelo operador, ao abrigo dos n.os 1 e 2 do artigo 9.º e do n.º 4 do artigo 10.º, apenas sejam tidos em conta os voos efectivamente realizados e abrangidos por uma das actividades de aviação enumeradas no anexo i em relação aos quais o operador de aeronave é responsável. Para tal, servir-se-á dos dados relativos ao tráfego do operador de aeronave, incluindo dados do Eurocontrol solicitados pelo mesmo. Além disso, o verificador certificar-se-á de que a carga comunicada pelo operador de aeronave corresponde aos registos de carga mantidos pelo mesmo para fins de segurança.
 
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 98/2024 - Diário da República n.º 232/2024, Série I de 2024-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2024-898378509), em vigor a partir de 2024-12-04
+
 > Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 195/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2015-70280720), em vigor a partir de 2015-09-19

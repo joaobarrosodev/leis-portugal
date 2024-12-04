@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 98/2024 - Diário da República n.º 232/2024, Série I de 2024-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2024-898378509), em vigor a partir de 2024-12-04
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
@@ -12,11 +14,15 @@
 
 ### Capítulo II — Entidades e competências
 
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 98/2024 - Diário da República n.º 232/2024, Série I de 2024-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2024-898378509), em vigor a partir de 2024-12-04
+
 [Artigo 4.º — Autoridade competente](artigo-0004.md)
 
 [Artigo 5.º — Competências de outras entidades](artigo-0005.md)
 
 ### Capítulo III — Licenças de emissão
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 98/2024 - Diário da República n.º 232/2024, Série I de 2024-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2024-898378509), em vigor a partir de 2024-12-04
 
 [Artigo 6.º — Quantidade total de licenças de emissão](artigo-0006.md)
 
@@ -38,11 +44,15 @@
 
 ### Capítulo IV — Monitorização e comunicação de informações
 
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 98/2024 - Diário da República n.º 232/2024, Série I de 2024-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2024-898378509), em vigor a partir de 2024-12-04
+
 [Artigo 15.º — Orientações para monitorização e comunicação de informações relativas a emissões](artigo-0015.md)
 
 [Artigo 16.º — Verificação](artigo-0016.md)
 
 ### Capítulo V — Fiscalização, penalidades e contra-ordenações
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 98/2024 - Diário da República n.º 232/2024, Série I de 2024-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2024-898378509), em vigor a partir de 2024-12-04
 
 [Artigo 17.º — Fiscalização](artigo-0017.md)
 
@@ -61,6 +71,8 @@
 [Artigo 24.º — Destino das receitas cobradas](artigo-0024.md)
 
 ### Capítulo VI — Disposições finais
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 98/2024 - Diário da República n.º 232/2024, Série I de 2024-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2024-898378509), em vigor a partir de 2024-12-04
 
 [Artigo 25.º — Acesso à informação](artigo-0025.md)
 

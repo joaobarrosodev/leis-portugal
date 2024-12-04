@@ -10,6 +10,8 @@
 
 5 - Compete à Comissão do Mercado de Valores Mobiliários o exercício das competências previstas no artigo 43.º do Regulamento (UE) n.º 1031/2010, da Comissão, de 12 de novembro de 2010, bem como a supervisão das entidades previstas nos n.os 2 e 3 do artigo 18.º do mesmo regulamento e no âmbito das atividades aí referidas, nos termos fixados em legislação própria, sem prejuízo das competências atribuídas ao Banco de Portugal e a outras autoridades.
 
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 98/2024 - Diário da República n.º 232/2024, Série I de 2024-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2024-898378509), em vigor a partir de 2024-12-04
+
 > Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 42-A/2016 - Diário da República n.º 155/2016, 1º Suplemento, Série I de 2016-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 195/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2015-70280720), em vigor a partir de 2015-09-19

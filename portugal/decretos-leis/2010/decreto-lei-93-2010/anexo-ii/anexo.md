@@ -36,4 +36,6 @@ As regras de utilização de Unidade de redução de emissões (URE) e redução
 
 17 - Qualquer Estado membro que autorize a participação de entidades privadas ou públicas nas atividades de projeto permanece responsável pelo cumprimento das suas obrigações por força da Convenção-Quadro das Nações Unidas sobre as Alterações Climáticas e do Protocolo de Quioto e deve garantir que essa participação seja compatível com as orientações, modalidades e procedimentos pertinentes, adotados por força daquela Convenção-Quadro ou deste protocolo.
 
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 98/2024 - Diário da República n.º 232/2024, Série I de 2024-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2024-898378509), em vigor a partir de 2024-12-04
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 195/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2015-70280720), em vigor a partir de 2015-09-19
