@@ -2,7 +2,7 @@
 
 1. Um emitente informa o público, o mais rapidamente possível, da informação privilegiada que diga diretamente respeito a esse emitente.
 
-O emitente assegura que a informação privilegiada é divulgada ao público de forma a permitir um acesso rápido e uma avaliação completa, correta e oportuna da informação pelo público e, se for caso disso, no mecanismo oficialmente nomeado, referido no artigo 21.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/0b641913-b465-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0009)). O emitente não deve combinar a divulgação de informação privilegiada ao público com a promoção das suas atividades. O emitente publica e mantém no seu sítio *web* durante um período de, pelo menos, cinco anos, todas as informações privilegiadas que devem ser tornadas públicas.
+O emitente assegura que a informação privilegiada é divulgada ao público de forma a permitir um acesso rápido e uma avaliação completa, correta e oportuna da informação pelo público e, se for caso disso, no mecanismo oficialmente nomeado, referido no artigo 21.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/668ce555-b724-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0009)). O emitente não deve combinar a divulgação de informação privilegiada ao público com a promoção das suas atividades. O emitente publica e mantém no seu sítio *web* durante um período de, pelo menos, cinco anos, todas as informações privilegiadas que devem ser tornadas públicas.
 
 [**►C1**](http://publications.europa.eu/resource/celex/32014R0596R%2801%29) O presente artigo aplica-se aos emitentes que solicitaram ou aprovaram a admissão dos seus instrumentos financeiros**◄** à negociação num mercado regulamentado de um Estado-Membro ou, caso se trate de instrumentos negociados exclusivamente num MTF ou OTF [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29), aos emitentes que aprovaram a negociação dos seus instrumentos financeiros num MTF ou num OTF, ou que solicitaram a admissão dos seus instrumentos financeiros à negociação num MTF num Estado-Membro.**◄**
 
@@ -32,7 +32,7 @@ Em derrogação do terceiro parágrafo do presente número, um emitente cujos in
 
 5.
 
-A fim de preservar a estabilidade do sistema financeiro, um emitente que seja uma instituição de crédito ou outra instituição financeira, pode, sob sua responsabilidade, diferir a divulgação pública de uma informação privilegiada, incluindo informação relacionada com um problema temporário de liquidez e, em especial, a necessidade de receber assistência temporária sob a forma de liquidez de um banco central ou entidade financiadora de última instância, desde que estejam verificadas todas as seguintes condições:
+[**►M5**](http://publications.europa.eu/resource/celex/32024R2809) Um emitente que seja uma instituição de crédito ou uma instituição financeira ou um emitente que seja uma empresa-mãe de tal instituição pode, sob a sua própria responsabilidade, diferir a divulgação pública de uma informação privilegiada, nomeadamente informação relacionada com um problema temporário de liquidez e, em especial, a necessidade de receber assistência temporária em matéria de liquidez de um banco central ou prestamista de última instância, desde que estejam preenchidas todas as seguintes condições:**◄**
 
 a) A divulgação da informação privilegiada comporta o risco de comprometer a estabilidade financeira do emitente e do sistema financeiro;
 
@@ -46,7 +46,7 @@ d) A autoridade competente especificada ao abrigo do n.º 3 consentiu no diferim
 
 Para efeitos das alíneas a) a d) do n.º 5, o emitente deve notificar a autoridade competente, especificada ao abrigo do n.º 3, da sua intenção de diferir a divulgação da informação privilegiada e deve facultar elementos que demonstrem a verificação das condições previstas nas alíneas a), b) e c) do n.º 5. A autoridade competente, especificada ao abrigo do n.º 3, deve consultar, consoante o caso, o banco central nacional, a autoridade macroprudencial, se existir, ou, em alternativa, as seguintes autoridades:
 
-a) Se o emitente for uma instituição de crédito ou uma empresa de investimento, a autoridade designada nos termos do artigo 133.º, n.º 1, da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/0b641913-b465-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0010));
+a) Se o emitente for uma instituição de crédito ou uma empresa de investimento, a autoridade designada nos termos do artigo 133.º, n.º 1, da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/668ce555-b724-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0010));
 
 b) Nos restantes casos, qualquer outra autoridade nacional responsável pela supervisão do emitente.
 
@@ -78,4 +78,12 @@ A ESMA apresenta à Comissão esses projetos de normas técnicas de execução a
 
 É atribuída à Comissão competência para adotar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.
 
-11. A ESMA deve emitir orientações que estabeleçam uma lista indicativa não exaustiva dos interesses legítimos do emitente, conforme referido no n.º 4, alínea a), e das situações em que o diferimento da divulgação de informação privilegiada seja suscetível de induzir o público em erro, conforme referido no n.º 4, alínea b).
+11. A ESMA deve emitir orientações que determinem uma lista indicativa e não exaustiva dos interesses legítimos do emitente, conforme referido no n.º 4, primeiro parágrafo, alínea a).
+
+12.
+
+A Comissão fica habilitada a adotar um ato delegado para prever e reexaminar, quando necessário, uma lista não exaustiva de:
+
+a) Acontecimentos finais ou circunstâncias finais em processos continuados no tempo e, para cada acontecimento ou circunstância, o momento em que se considera ter ocorrido e em que deva ser divulgado nos termos do n.º 1;
+
+b) Situações em que a informação privilegiada, que o emitente ou o participante no mercado das licenças de emissão tenciona diferir, contraria o mais recente anúncio público ou outro tipo de comunicação do emitente ou do participante no mercado das licenças de emissão sobre a mesma matéria a que se refere a informação privilegiada, conforme referido no n.º 4, primeiro parágrafo, alínea b).

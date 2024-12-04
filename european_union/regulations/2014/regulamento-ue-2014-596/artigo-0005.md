@@ -1,16 +1,20 @@
 ###### Artigo 5.º — Isenções para os programas de recompra e para as operações de estabilização
 
-1. As proibições previstas nos artigos 14.º e 15.º do presente regulamento não são aplicáveis à negociação de ações próprias efetuadas no âmbito de programas de recompra quando:
+1.
+
+As proibições previstas nos artigos 14.º e 15.º do presente regulamento não são aplicáveis à negociação de ações próprias efetuadas no âmbito de programas de recompra quando:
 
 a) Todos os pormenores do programa são objeto de divulgação antes do início da negociação;
 
-b) As transações são notificadas às autoridades competentes da plataforma de negociação como parte integrante do programa de recompra nos termos do n.º 3 e, posteriormente, divulgadas ao público;
+b) As transações são notificadas às autoridades competentes da plataforma de negociação como parte integrante do programa de recompra nos termos do n.º 3 e, posteriormente, divulgadas ao público de forma agregada;
 
 c) São respeitados limites adequados em matéria de preços e volumes; e
 
 d) É efetuada em conformidade com os objetivos referidos no n.º 2 e com as condições previstas no presente artigo e nas normas técnicas de regulamentação referidas no n.º 6.
 
-2. A fim de beneficiar da isenção prevista no n.º 1, um programa de «recompra» deve ter como único objetivo:
+2.
+
+A fim de beneficiar da isenção prevista no n.º 1, um programa de «recompra» deve ter como único objetivo:
 
 a) A redução do capital de um emitente;
 
@@ -18,9 +22,11 @@ b) O cumprimento de obrigações decorrentes de instrumentos de dívida convert�
 
 c) O cumprimento de obrigações decorrentes de programas de opções sobre ações ou outras formas de distribuição de ações a trabalhadores ou a membros dos órgãos de administração ou supervisão do emitente ou de uma empresa associada.
 
-3. Para beneficiar da isenção prevista no n.º 1, o emitente deve informar a autoridade competente da plataforma de negociação em que as ações foram admitidas à negociação ou sejam negociadas de cada uma das operações relativas a programas de recompra, incluindo a informação especificada no artigo 25.º, n.^os^ 1 e 2, e no artigo 26.º, n.^os^ 1, 2 e 3, do Regulamento (UE) n.º 600/2014.
+3. A fim de beneficiar da isenção prevista no n.º 1, o emitente deve comunicar todas as operações relacionadas com o programa de recompra à autoridade competente do mercado mais relevante em termos de liquidez, tal como referido no artigo 26.º, n.º 1, do Regulamento (UE) n.º 600/2014. A autoridade competente destinatária transmite, mediante pedido, as informações às autoridades competentes da plataforma de negociação onde as ações foram admitidas à negociação e são negociadas.
 
-4. As proibições previstas nos artigos 14.º e 15.º do presente regulamento não se aplicam à negociação de valores mobiliários ou instrumentos associados para efeitos da estabilização de valores mobiliários, quando:
+4.
+
+As proibições previstas nos artigos 14.º e 15.º do presente regulamento não se aplicam à negociação de valores mobiliários ou instrumentos associados para efeitos da estabilização de valores mobiliários, quando:
 
 a) A estabilização seja realizada durante um período de tempo limitado;
 

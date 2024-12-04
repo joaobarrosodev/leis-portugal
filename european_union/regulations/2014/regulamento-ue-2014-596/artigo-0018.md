@@ -42,15 +42,9 @@ Cada atualização deve especificar a data e hora da mudança que está na orige
 
 6. Os emitentes cujos instrumentos financeiros estejam admitidos à negociação num mercado de PME em crescimento têm o direito de incluir nas suas listas de pessoas com acesso a informação privilegiada apenas as pessoas que, devido à natureza da sua função ou posição no emitente, tenham acesso regular a informação privilegiada.
 
-Em derrogação do primeiro parágrafo do presente número e quando motivos específicos de integridade do mercado nacional o justifiquem, os Estados-Membros podem solicitar aos emitentes cujos instrumentos financeiros estejam admitidos à negociação num mercado de PME em crescimento que incluam nas suas listas de pessoas com a cesso a informação privilegiada todas as pessoas a que se refere o n.º 1, alínea a). Essas listas devem abranger as informações especificadas no formato determinado pela ESMA, nos termos do quarto parágrafo do presente número.
+Em derrogação do primeiro parágrafo do presente número e quando motivos específicos de integridade do mercado nacional o justifiquem, os Estados-Membros podem solicitar aos emitentes cujos instrumentos financeiros estejam admitidos à negociação num mercado de PME em crescimento que incluam nas suas listas de pessoas com acesso a informação privilegiada todas as pessoas a que se refere o n.º 1, alínea a).
 
 As listas de pessoas com acesso a informação privilegiada referidas no primeiro e no segundo parágrafos do presente número são fornecidas à autoridade competente, a pedido desta, o mais rapidamente possível.
-
-A ESMA elabora projetos de normas técnicas de execução para determinar o formato exato das listas de pessoas com acesso a informação privilegiada referidas no segundo parágrafo do presente número. O formato das listas de pessoas com acesso a informação privilegiada deve ser proporcionado e representar um encargo administrativo mais leve em comparação com o formato das listas de pessoas com acesso a informação privilegiada a que se refere o n.º 9.
-
-A ESMA apresenta os referidos projetos de normas técnicas de execução à Comissão até 1 de setembro de 2020.
-
-A Comissão fica habilitada a adotar as normas técnicas de execução a que se refere o quarto parágrafo do presente número nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.
 
 7. O presente artigo aplica-se aos emitentes que solicitaram ou aprovaram a admissão dos seus instrumentos financeiros à negociação num mercado regulamentado de um Estado-Membro ou, caso se trate de um instrumento negociado exclusivamente num MTF ou OTF [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29), que aprovaram a negociação dos seus instrumentos financeiros num MTF ou num OTF, ou solicitaram a admissão dos seus instrumentos financeiros à negociação num MTF num Estado-Membro.**◄**
 
@@ -62,8 +56,8 @@ a) Aos participantes no mercado das licenças de emissão, no que respeita a inf
 
 b) A qualquer plataforma de leilões, leiloeiro e supervisor de leilões no que diz respeito a leilões de licenças de emissão ou de outros produtos leiloados que neles se baseiem realizados em conformidade com o Regulamento (UE) n.º 1031/2010.
 
-9. Para garantir condições uniformes de aplicação do presente artigo, a ESMA elabora projetos de normas técnicas de execução destinadas a determinar o formato exato das listas de pessoas com acesso a informação privilegiada e o formato para a atualização das listas de pessoas com acesso a informação privilegiada a que se faz referência no presente artigo.
+9. A ESMA deve reexaminar as normas técnicas de execução para o formato simplificado das listas de pessoas com acesso a informação privilegiada destinadas aos emitentes admitidos à negociação em mercados de PME em crescimento, a fim de alargar a utilização desse formato a todas as listas de pessoas com acesso a informação privilegiada a que se referem o n.º 1 e o n.º 6, primeiro e segundo parágrafos.
 
-A ESMA apresenta à Comissão os projetos de normas técnicas de execução até 3 de julho de 2016.
+A ESMA apresenta à Comissão os referidos projetos de normas técnicas de execução até 5 de setembro de 2025.
 
-É atribuída à Comissão competência para adotar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.
+É conferido à Comissão o poder de adotar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

@@ -72,7 +72,7 @@ a) O penhor ou o empréstimo de instrumentos financeiros por um dirigente, ou po
 
 b) As operações realizadas por uma pessoa que, a título profissional, prepare ou execute operações, ou por terceiros que atuem por conta de um dirigente ou de uma pessoa estreitamente relacionada com ele, conforme referido no n.º 1, inclusive no âmbito da gestão discricionária;
 
-c) As operações efetuadas ao abrigo de uma apólice de seguro de vida, definidas em conformidade com a Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/0b641913-b465-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0011)), quando:
+c) As operações efetuadas ao abrigo de uma apólice de seguro de vida, definidas em conformidade com a Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/668ce555-b724-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0011)), quando:
 
 i) o titular da apólice seja um dirigente ou uma pessoa [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) estreitamente relacionada com este**◄**, tal como referido no n.º 1,
 
@@ -86,9 +86,9 @@ Para efeitos do disposto na alínea b), as transações executadas em ações ou
 
 Na medida em que um titular de uma apólice de um contrato de seguro tenha a obrigação de notificar as operações de acordo com o presente número, a companhia de seguros está isenta da obrigação de notificação.
 
-8. O n.º 1 é aplicável a qualquer operação subsequente, uma vez atingido um valor total de 5 000 EUR num ano civil. O limiar de 5 000 EUR deve ser calculado, adicionando, sem compensação, todas as operações referidas no n.º 1.
+8. O n.º 1 é aplicável a qualquer operação subsequente, uma vez atingido um montante total de 20 000 EUR num ano civil. O limiar de 20 000 EUR deve ser calculado, adicionando, sem compensação, todas as operações referidas no n.º 1.
 
-9. Uma autoridade competente pode decidir aumentar o limiar estabelecido no n.º 8 para 20 000 EUR e deve informar a ESMA da sua decisão e da justificação da sua decisão de adotar o limiar superior, referindo especificamente as condições de mercado, antes da sua aplicação. A ESMA deve publicar no seu sítio *web* a lista de limiares aplicáveis em conformidade com o presente artigo e as justificações apresentadas pelas autoridades competentes para esses limiares.
+9. A autoridade competente pode decidir aumentar o limiar fixado no n.º 8 para 50 000 EUR ou diminuí-lo para 10 000 EUR e deve informar a ESMA da sua decisão e da justificação da sua decisão de adotar o limiar superior ou o inferior, referindo especificamente as condições de mercado, antes de proceder à sua aplicação. A ESMA deve publicar no seu sítio Web a lista de limiares aplicáveis em conformidade com o presente artigo e as justificações apresentadas pelas autoridades competentes quanto a esses limiares.
 
 10. O presente artigo é igualmente aplicável a operações de dirigentes de qualquer plataforma de leilões, leiloeiro e supervisor de leilões, envolvidas nos leilões realizados em conformidade com o Regulamento (UE) n.º 1031/2010, bem como a pessoas [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) estreitamente relacionadas com eles**◄**, na medida em que as suas operações envolvam licenças de emissão, seus derivados ou produtos leiloados com base nelas. Essas pessoas devem notificar as respetivas operações às plataformas de leilões, leiloeiros e supervisores de leilões, consoante o caso, e à autoridade competente em que está registada a plataforma de leilões, o leiloeiro ou o supervisor de leilões. A informação que é notificada desta forma é publicada pela plataforma de leilões, pelo leiloeiro, pelo supervisor de leilões ou pela autoridade competente nos termos do n.º 3.
 
@@ -102,11 +102,13 @@ b) A legislação nacional.
 
 12.
 
-Sem prejuízo dos artigos 14.º e 15.º, um emitente pode permitir que um dirigente seu efetue operações por conta própria ou de terceiros durante um período de negociação limitada, nos termos referidos no n.º 11:
+Sem prejuízo dos artigos 14.º e 15.º, o emitente pode autorizar os seus dirigentes a negociar ou a efetuar operações por conta própria ou de terceiros durante um período de negociação limitada, referido no n.º 11 do presente artigo:
 
-a) Caso a caso, devido à existência de circunstâncias excecionais, como graves problemas financeiros, que exijam a venda imediata das ações; ou
+a) Numa base casuística, devido à existência de circunstâncias excecionais, como graves problemas financeiros, que exijam a venda imediata de ações ou instrumentos financeiros que não sejam ações; ou
 
-b) Devido às características da negociação em causa nas operações realizadas no âmbito de um regime de participação ou de poupança dos trabalhadores, ou de regimes de garantia ou de direito a ações, ou em operações com eles relacionadas, ou em operações em que não existe alteração da titularidade do valor mobiliário relevante.
+b) Devido às características da negociação em causa no âmbito das operações realizadas ao abrigo de um regime de participação no capital ou de aforro dos trabalhadores e regimes dos trabalhadores relativos a instrumentos financeiros que não sejam ações, regimes de garantia ou de direito a ações e regimes de garantia ou de direito a instrumentos financeiros que não sejam ações, ou em operações com eles relacionadas, ou ainda operações em que não é alterada a titularidade do valor mobiliário relevante;
+
+12-A. Sem prejuízo dos artigos 14.º e 15.º, um emitente pode autorizar os seus dirigentes a negociar ou a efetuar operações por conta própria ou de terceiros durante um período de negociação limitado referido no n.º 11 do presente artigo, no caso de operações ou atividades de negociação que não estejam relacionadas com decisões de investimento ativas tomadas pelos dirigentes, ou que resultem exclusivamente de fatores externos ou de ações de terceiros, ou que sejam operações ou atividades de negociação, incluindo o exercício de direitos inerentes a derivados, com base em condições pré-determinadas.
 
 13. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 35.º, especificando as circunstâncias [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) em que a negociação durante um período de negociação limitada pode ser autorizada pelo emitente, conforme referido no n.º 12,**◄** inclusive as circunstâncias consideradas excecionais e os tipos de operações que justifiquem a autorização de negociação.
 

@@ -2,7 +2,7 @@
 
 1.
 
-Uma sondagem de mercado inclui a comunicação de informação, antes do anúncio de uma operação, de modo a avaliar o interesse de investidores potenciais numa possível operação e as condições relacionadas com esta como a sua potencial dimensão ou fixação de preço, a um ou mais investidores potenciais por:
+[**►M5**](http://publications.europa.eu/resource/celex/32024R2809) Uma sondagem de mercado inclui a comunicação de informação, antes do anúncio de uma operação, a um ou vários investidores potenciais para avaliar o seu interesse numa operação eventual e as condições com ela relacionadas, como a sua possível dimensão ou preço, por parte de:**◄**
 
 a) Um emitente;
 
@@ -12,7 +12,7 @@ c) Um participante no mercado das licenças de emissão; ou
 
 d) Um terceiro atuando em seu nome ou por conta de qualquer das pessoas referidas nas alíneas a), b) ou c).
 
-1-A. Caso uma oferta de valores mobiliários seja exclusivamente dirigida a investidores qualificados na aceção do artigo 2.º, alínea e), do Regulamento (UE) 2017/1129 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/0b641913-b465-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0007)), a comunicação de informação a esses investidores qualificados para efeitos da negociação dos termos e condições contratuais da sua participação numa emissão de obrigações por um emitente que tenha instrumentos financeiros admitidos à negociação numa plataforma de negociação, ou por qualquer pessoa que atue em seu nome ou por sua conta, não constitui uma sondagem de mercado. Essa comunicação considera-se como tendo sido efetuada no exercício normal da atividade, da profissão ou das funções de uma pessoa nos termos do artigo 10.º, n.º 1, do presente regulamento, pelo que não constitui uma transmissão ilícita de informação privilegiada. Esse emitente ou a pessoa que atue em seu nome ou por sua conta deve garantir que os investidores qualificados que recebem a informação têm conhecimento e reconhecem por escrito as obrigações legais e regulamentares conexas e estão conscientes das sanções aplicáveis em caso de abuso de informação privilegiada e de transmissão ilícita de informação privilegiada.
+1-A. Caso uma oferta de valores mobiliários seja exclusivamente dirigida a investidores qualificados na aceção do artigo 2.º, alínea e), do Regulamento (UE) 2017/1129 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/668ce555-b724-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0007)), a comunicação de informação a esses investidores qualificados para efeitos da negociação dos termos e condições contratuais da sua participação numa emissão de obrigações por um emitente que tenha instrumentos financeiros admitidos à negociação numa plataforma de negociação, ou por qualquer pessoa que atue em seu nome ou por sua conta, não constitui uma sondagem de mercado. Essa comunicação considera-se como tendo sido efetuada no exercício normal da atividade, da profissão ou das funções de uma pessoa nos termos do artigo 10.º, n.º 1, do presente regulamento, pelo que não constitui uma transmissão ilícita de informação privilegiada. Esse emitente ou a pessoa que atue em seu nome ou por sua conta deve garantir que os investidores qualificados que recebem a informação têm conhecimento e reconhecem por escrito as obrigações legais e regulamentares conexas e estão conscientes das sanções aplicáveis em caso de abuso de informação privilegiada e de transmissão ilícita de informação privilegiada.
 
 2.
 
@@ -24,27 +24,27 @@ b) A vontade das partes com direito aos valores mobiliários de oferecer os seus
 
 3. Um participante no mercado que transmite a informação, antes de efetuar uma sondagem de mercado, deve ponderar, especificamente, se a sondagem de mercado implicará a transmissão de informação privilegiada. O participante no mercado que transmite a informação deve efetuar um registo escrito da sua conclusão e dos motivos dessa conclusão. Deve facultar os registos escritos à autoridade competente, quando tal lhe for solicitado. Esta obrigação aplica-se a cada transmissão de informação no decurso da sondagem de mercado. [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) O participante no mercado que transmite a informação deve atualizar em conformidade os registos escritos referidos no presente número.**◄**
 
-4. Para os efeitos do artigo 10.º, n.º 1, deve considerar-se que uma transmissão de informação privilegiada realizada no decurso de [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) uma sondagem de mercado foi efetuada no exercício normal da atividade, profissão ou função de uma pessoa quando o participante no mercado que transmite a informação cumpre o disposto nos n.^os^ 3 e 5 do presente artigo.**◄**
+4.
 
-5.
+Considera-se que existe divulgação de informação privilegiada quando o participante no mercado que divulga a informação no decurso de uma sondagem de mercado, no exercício normal da atividade, profissão ou função profissional para efeitos do artigo 10.º, n.º 1, se esse participante no mercado optar por cumprir as seguintes condições:
 
-Para efeitos da aplicação do n.º 4, o participante no mercado que transmite a informação deve, antes de a transmitir:
+a) Obteve o consentimento da pessoa destinatária da sondagem de mercado para receber informação privilegiada;
 
-a) Obter o consentimento da pessoa objeto da sondagem de mercado no sentido de receber informação privilegiada;
+b) Informou a pessoa destinatária da sondagem de mercado de que está proibida de utilizar essa informação, ou de tentar utilizar essa informação, adquirindo ou alienando direta ou indiretamente, por conta própria ou por conta de terceiros, instrumentos financeiros relacionados com essa informação;
 
-b) Informar a pessoa objeto da sondagem de mercado de que está proibida de utilizar essa informação, ou de tentar utilizar essa informação, adquirindo ou alienando, por sua conta ou por conta de terceiros, direta ou indiretamente instrumentos financeiros relacionados com essa informação;
+c) Informou a pessoa destinatária da sondagem de mercado de que está proibida de utilizar essa informação, ou de tentar utilizar essa informação, cancelando ou alterando uma ordem que já tenha sido colocada relativamente a um instrumento financeiro a que a informação diga respeito;
 
-c) Informar a pessoa objeto da sondagem de mercado de que está proibida de utilizar essa informação, ou tentar utilizar essa informação, cancelando ou alterando uma ordem que já foi colocada relativamente a um instrumento financeiro a que a informação diga respeito; e
+d) Informou a pessoa destinatária da sondagem de mercado de que, se aceitar receber essa informação, está igualmente obrigada a manter a mesma confidencial;
 
-d) Informar a pessoa objeto da sondagem de mercado de que, ao concordar em receber a informação, está igualmente obrigada a manter a informação confidencial.
+e) Elaborou e manteve um registo de toda a informação facultada à pessoa destinatária da sondagem de mercado, incluindo a informação dada em conformidade com as alíneas a) a d), e a identidade dos investidores potenciais a quem a informação foi divulgada, incluindo entre outros as pessoas coletivas e singulares que atuem em nome do investidor potencial, bem como a data e hora de cada transmissão;
 
-O participante no mercado que transmite a informação deve fazer e manter um registo de toda a informação facultada à pessoa objeto da sondagem de mercado [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29), incluindo a informação dada em conformidade com as alíneas a) a d) do primeiro parágrafo,**◄** e a identidade dos investidores potenciais a quem a informação foi transmitida, incluindo mas não se limitando às pessoas coletivas e singulares que atuem em nome do investidor potencial, e a data e hora de cada transmissão. O participante no mercado que transmite a informação deve facultar a lista à autoridade competente, quando tal lhe for solicitado.
+f) Facultou este registo à autoridade competente, mediante pedido.
 
-6. Quando a informação transmitida no decurso de uma sondagem de mercado deixar de ser informação privilegiada de acordo com a avaliação do participante no mercado que transmite a informação, este último deve dar conta disso ao recipiente com a maior brevidade possível.
+6. Quando a informação divulgada no decurso de uma sondagem de mercado deixar de ser informação privilegiada segundo a avaliação do participante no mercado que divulga essa informação, este último deve informar sem demora o respetivo destinatário desse facto. Essa obrigação não se aplica quando a informação tiver sido publicamente divulgada de outro modo.
 
-O participante no mercado que transmite a informação deve manter um registo da informação dada em conformidade com o presente número e deve facultá-la à autoridade competente quando tal lhe for solicitado.
+O participante no mercado que divulga a informação deve manter um registo das informações prestadas em conformidade com o presente número, apresentando o mesmo à autoridade competente quando tal lhe for solicitado.
 
-7. Sem prejuízo das disposições do presente artigo, a pessoa objeto da sondagem de mercado deve determinar, por si só, se detém informação privilegiada ou quando deixa de dispor de informação privilegiada.
+7. Sem prejuízo do disposto no presente artigo, as pessoas destinatárias da sondagem de mercado devem avaliar, a título individual, se possuem ou não informação privilegiada.
 
 8. Os registos referidos no presente artigo devem ser mantidos pelo participante no mercado que transmite a informação durante um período de, pelo menos, cinco anos.
 

@@ -52,13 +52,13 @@ As práticas de mercado aceites a que se refere o primeiro parágrafo do present
 
 Sem prejuízo das práticas de mercado aceites estabelecidas nos termos dos n.º ^s^ 1 a 11 do presente artigo, um emitente de instrumentos financeiros admitidos à negociação num mercado de PME em crescimento pode celebrar um contrato de liquidez para as suas ações, desde que sejam satisfeitas todas as seguintes condições:
 
-a) os termos e as condições do contrato de liquidez cumprem os critérios estabelecidos no n.º 2 do presente artigo e no Regulamento Delegado (UE) 2016/908 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/0b641913-b465-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0008));
+a) os termos e as condições do contrato de liquidez cumprem os critérios estabelecidos no n.º 2 do presente artigo e no Regulamento Delegado (UE) 2016/908 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/668ce555-b724-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0008));
 
 b) o contrato de liquidez é elaborado de acordo com o modelo da União referido no n.º 13 do presente artigo;
 
 c) o prestador de liquidez está devidamente autorizado pela autoridade competente, de acordo com a Diretiva 2014/65/UE, e está registado como membro do mercado junto do operador do mercado ou da empresa de investimento que opera o mercado de PME em crescimento;
 
-d) o operador do mercado ou a empresa de investimento que opera o mercado de PME em crescimento confirma por escrito ao emitente, a receção de uma cópia do contrato de liquidez e a aceitação dos termos e das condições do mesmo.
+d) O operador de mercado ou a empresa de investimento que opera no mercado de PME em crescimento notifica o emitente por escrito de que recebeu uma cópia do contrato de liquidez.
 
 O emitente a que se refere o primeiro parágrafo do presente número deve poder demonstrar, em qualquer momento, que as condições em que o contrato foi celebrado são cumpridas em permanência. Esse emitente e operador de mercado ou a empresa de investimento que opera o mercado de PME em crescimento devem fornecer às autoridades competentes relevantes, a pedido destas, uma cópia do contrato de liquidez.
 

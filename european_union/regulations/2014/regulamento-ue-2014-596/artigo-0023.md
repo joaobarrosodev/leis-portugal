@@ -1,6 +1,8 @@
 ###### Artigo 23.º — Poderes das autoridades competentes
 
-1. As autoridades competentes exercem as suas funções e poderes de qualquer uma das seguintes formas:
+1.
+
+As autoridades competentes exercem as suas funções e poderes de qualquer uma das seguintes formas:
 
 a) Diretamente;
 
@@ -10,7 +12,9 @@ c) Sob a sua responsabilidade, por delegação nas referidas autoridades ou nas 
 
 d) Mediante pedido às autoridades judiciais competentes.
 
-2. Para o desempenho das suas funções ao abrigo do presente regulamento, as autoridades competentes dispõem, em conformidade com a legislação nacional, dos seguintes poderes mínimos de supervisão e investigação:
+2.
+
+Para o desempenho das suas funções ao abrigo do presente regulamento, as autoridades competentes dispõem, em conformidade com a legislação nacional, dos seguintes poderes mínimos de supervisão e investigação:
 
 a) Ter acesso a quaisquer documentos e dados, independentemente da sua forma, e receber ou fazer uma cópia dos mesmos;
 
@@ -24,7 +28,7 @@ e) Sob reserva dos disposto no segundo parágrafo, entrar em instalações de pe
 
 f) Remeter elementos para investigação criminal;
 
-g) Solicitar os registos existentes de conversas telefónicas, comunicações eletrónicas ou registos de tráfego de dados na posse de empresas de investimento, instituições de crédito ou instituições financeiras;
+g) Solicitar os registos existentes de conversas telefónicas, comunicações eletrónicas ou registos de tráfego de dados detidos pelas empresas de investimento, instituições de crédito ou instituições financeiras, bem como pelos administradores de índices de referência ou contribuidores supervisionados;
 
 h) Solicitar, na medida em que a legislação nacional o permita, os registos de tráfego de dados existentes na posse de um operador de telecomunicações, se houver motivos razoáveis para suspeitar de uma infração e que esses registos possam ser pertinentes para a investigação de uma violação do artigo 14.º, alíneas a) ou b), ou no artigo 15.º;
 

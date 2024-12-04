@@ -1,6 +1,8 @@
 ###### Artigo 7.º — Informação privilegiada
 
-1. Para efeitos do presente regulamento, a informação privilegiada engloba os seguintes tipos de informação:
+1.
+
+Para efeitos do presente regulamento, a informação privilegiada engloba os seguintes tipos de informação:
 
 a) A informação com caráter preciso, que não tenha sido tornada pública e diga respeito, direta ou indiretamente, [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) a um ou mais emitentes ou a um ou mais instrumentos financeiros e que, caso fosse tornada pública,**◄** seria idónea para influenciar de maneira sensível o preço desses instrumentos financeiros ou dos instrumentos financeiros derivados com eles relacionados;
 
@@ -8,7 +10,7 @@ b) Em relação aos instrumentos derivados sobre mercadorias, toda a informaçã
 
 c) Em relação às licenças de emissão ou aos produtos leiloados com base nas mesmas, toda a informação com caráter preciso, que não tenha sido tornada pública e diga respeito, direta ou indiretamente, a um ou mais desses instrumentos e que, caso fosse tornada pública, seria idónea para influenciar de maneira sensível o preço desses instrumentos ou dos instrumentos financeiros derivados com eles relacionados;
 
-d) No caso das pessoas encarregadas da execução de ordens relativas a instrumentos financeiros, a expressão «informação privilegiada» significa também a informação veiculada por clientes e relativa a ordens pendentes dos mesmos respeitantes a instrumentos financeiros, de caráter preciso, direta ou indiretamente relacionada com um ou mais emitentes ou com um ou mais instrumentos financeiros e que, caso fosse tornada pública, seria idónea para influenciar de maneira sensível o preço desses instrumentos financeiros, dos contratos de mercadorias à vista conexos, ou dos instrumentos financeiros derivados com eles relacionados.
+d) Informações transmitidas por um cliente ou por outras pessoas que atuem em nome do cliente ou informações conhecidas devido à gestão de uma conta própria ou de um fundo gerido e relativas a ordens pendentes de instrumentos financeiros, de natureza precisa, relacionadas, direta ou indiretamente, com um ou mais emitentes ou com um ou mais instrumentos financeiros e que, caso fossem tornadas públicas, seriam suscetíveis de ter um efeito significativo nos preços desses instrumentos financeiros, no preço dos contratos de mercadorias à vista com eles relacionados ou no preço dos instrumentos financeiros derivados a eles associados.
 
 2. Para efeitos do disposto no n.º 1, considera-se que uma informação possui um caráter preciso se fizer referência a um conjunto de circunstâncias existentes ou razoavelmente previsíveis ou a um acontecimento já ocorrido ou razoavelmente previsível e se essa informação for suficientemente específica para permitir retirar uma conclusão quanto ao eventual efeito desse conjunto de circunstâncias ou acontecimentos a nível dos preços dos instrumentos financeiros ou dos instrumentos financeiros derivados com eles relacionados, dos contratos de mercadorias à vista com eles relacionados ou dos produtos leiloados com base nas licenças de emissão. Neste contexto, no caso de um processo continuado no tempo destinado a concretizar ou provocar uma determinada circunstância ou acontecimento, não só essa circunstância ou acontecimento futuros podem constituir informação com um caráter preciso como também os passos intermédios desse processo que estão relacionados com a concretização dessa circunstância ou acontecimento futuros.
 

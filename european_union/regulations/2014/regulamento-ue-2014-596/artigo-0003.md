@@ -8,7 +8,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 2) «Empresa de investimento», uma empresa de investimento na aceção do artigo 4.º, n.º 1, ponto 1, da Diretiva 2014/65/UE;
 
-3) «Instituição de crédito», uma instituição de crédito na aceção do artigo 4.º, n.º 1, ponto 1, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/0b641913-b465-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0001));
+3) «Instituição de crédito», uma instituição de crédito na aceção do artigo 4.º, n.º 1, ponto 1, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/668ce555-b724-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 4) «Instituição Financeira», uma instituição financeira na aceção do artigo 4.º, n.º 1, ponto 26, do Regulamento (UE) n.º 575/2013;
 
@@ -30,13 +30,13 @@ Para efeitos do presente regulamento, entende-se por:
 
 13) «Pessoa», qualquer pessoa singular ou coletiva;
 
-14) «Mercadoria», uma mercadoria na aceção do artigo 2.º, n.º 1, do Regulamento (CE) n.º 1287/2006 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/0b641913-b465-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0002));
+14) «Mercadoria», uma mercadoria na aceção do artigo 2.º, n.º 1, do Regulamento (CE) n.º 1287/2006 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/668ce555-b724-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 15) «Contrato de mercadorias à vista», um contrato de fornecimento de uma mercadoria negociada num mercado à vista que é imediatamente entregue quando a transação é liquidada, bem como um contrato para o fornecimento de [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) uma mercadoria que não seja um instrumento financeiro, incluindo um contrato a prazo liquidado mediante uma entrega física**◄**;
 
 16) «Mercado à vista», qualquer mercado de mercadorias em que estas são vendidas contra pagamento em numerário e imediatamente entregues quando a transação é liquidada, bem como outros mercados não financeiros, como os mercados a prazo de mercadorias;
 
-17) «Programa de recompra», a negociação sobre ações próprias, nos termos dos artigos 21.º a 27.º da Diretiva 2012/30/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/0b641913-b465-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0003));
+17) «Programa de recompra», a negociação sobre ações próprias, nos termos dos artigos 21.º a 27.º da Diretiva 2012/30/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/668ce555-b724-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0003));
 
 18) «Negociação algorítmica», a negociação algorítmica na aceção do artigo 4.º, n.º 1, ponto 39, da Diretiva 2014/65/UE;
 
@@ -50,7 +50,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 23) «Autoridade reguladora nacional», uma autoridade reguladora nacional na aceção do artigo 2.º, n.º 10, do Regulamento (UE) n.º 1227/2011;
 
-24) «Instrumentos derivados sobre mercadorias», instrumentos derivados sobre mercadorias na aceção do artigo 2.º, n.º 1, ponto 30, do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/0b641913-b465-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0004));
+24) «Instrumentos derivados sobre mercadorias», instrumentos derivados sobre mercadorias na aceção do artigo 2.º, n.º 1, ponto 30, do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/668ce555-b724-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0004));
 
 25) «Dirigente», uma pessoa no seio de um emitente, um participante no mercado de licenças de emissão ou outra entidade referida no artigo 19.º, n.º 10, que seja:
 
@@ -68,7 +68,7 @@ c) Outros familiares da pessoa, que coabitem com essa pessoa durante, pelo menos
 
 d) Uma pessoa coletiva, um fundo fiduciário ou uma sociedade de pessoas, cujas responsabilidades de gestão sejam exercidas por um dirigente ou por uma pessoa referida nas alíneas a), b) ou c), ou que sejam, direta ou indiretamente, controlados por essa pessoa, ou que sejam constituídos em benefício dessa pessoa, ou cujos interesses económicos sejam substancialmente equivalentes aos dessa pessoa;
 
-27) «Registos de tráfego de dados», os registos de «tráfego de dados» na aceção do artigo 2.º, segundo parágrafo, alínea b), da Diretiva 2002/58/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/0b641913-b465-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0005));
+27) «Registos de tráfego de dados», os registos de «tráfego de dados» na aceção do artigo 2.º, segundo parágrafo, alínea b), da Diretiva 2002/58/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/668ce555-b724-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0005));
 
 28) «Pessoas que, a título profissional, preparem ou executem operações», uma pessoa envolvida, a título profissional, na receção e transmissão de ordens ou na execução de operações sobre instrumentos financeiros;
 
@@ -88,7 +88,9 @@ i) emitida por um analista independente, uma empresa de investimento, uma instit
 
 ii) elaborada por outras pessoas para além das referidas na subalínea i), na qual seja diretamente proposta uma decisão de investimento específica sobre um instrumento financeiro;
 
-35) «Recomendações de investimento», qualquer informação recomendando ou sugerindo uma estratégia de investimento, de forma explícita ou implícita, em relação a um ou vários instrumentos financeiros ou aos emitentes, incluindo qualquer parecer sobre o valor ou preço atual ou futuro desses instrumentos, e que se destine aos canais de distribuição ou ao público.
+35) «Recomendações de investimento», qualquer informação recomendando ou sugerindo uma estratégia de investimento, de forma explícita ou implícita, em relação a um ou vários instrumentos financeiros ou aos emitentes, incluindo qualquer parecer sobre o valor ou preço atual ou futuro desses instrumentos, e que se destine aos canais de distribuição ou ao público;
+
+36) «Internalizador sistemático», um internalizador sistemático na aceção do artigo 4.º, n.º 1, ponto 20, da Diretiva 2014/65/UE.
 
 2.
 

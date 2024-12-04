@@ -1,6 +1,6 @@
 ###### Artigo 21.º-A — Acessibilidade da informação no ponto de acesso único europeu
 
-1. A partir de 10 de janeiro de 2028, sempre que tornem públicas quaisquer informações referidas no artigo 17.º, n.^os^ 1 e 2, e no artigo 19.º, n.º 3, do presente regulamento, os emitentes ou os participantes no mercado de licenças de emissão devem transmitir simultaneamente essas informações ao organismo de recolha competente a que se refere o n.º 3 do presente artigo, para efeitos de essas informações serem tornadas acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/0b641913-b465-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0012)).
+1. A partir de 10 de janeiro de 2028, sempre que tornem públicas quaisquer informações referidas no artigo 17.º, n.^os^ 1 e 2, e no artigo 19.º, n.º 3, do presente regulamento, os emitentes ou os participantes no mercado de licenças de emissão devem transmitir simultaneamente essas informações ao organismo de recolha competente a que se refere o n.º 3 do presente artigo, para efeitos de essas informações serem tornadas acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/668ce555-b724-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0012)).
 
 Essas informações devem cumprir os seguintes requisitos:
 
