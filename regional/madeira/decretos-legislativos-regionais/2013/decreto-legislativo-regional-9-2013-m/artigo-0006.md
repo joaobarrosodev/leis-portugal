@@ -1,7 +1,9 @@
 ###### Artigo 6.º — Regulamentação
 
-1 - O Governo Regional da Madeira adotará as medidas regulamentares necessárias à boa execução do disposto no presente diploma.
+1 - O Governo Regional deve adotar as medidas regulamentares necessárias à execução do presente diploma.
 
-2 - As competências e o funcionamento das autoridades de saúde de âmbito municipal poderão ser exercidas pelos delegados de saúde e delegados de saúde adjuntos em mais do que um município, em termos a definir por despacho do membro do Governo com a tutela da área da saúde.
+2 - (Revogado.)
 
-3 - Por despacho do membro do Governo com a tutela da área da saúde, poderão ser indicados municípios que disponham apenas do delegado de saúde.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2024/M - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2024-898867723), em vigor a partir de 2024-12-05, produz efeitos a partir de 2024-12-05
