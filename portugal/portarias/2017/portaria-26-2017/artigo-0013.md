@@ -2,7 +2,7 @@
 
 1 - Sem prejuízo de disposições específicas estabelecidas nos cadernos de especificações dos produtos com direito a DO ou IG, podem ser utilizadas na rotulagem do vinho com direito a DO ou IG, as seguintes menções tradicionais:
 
-a) «Colheita tardia», «Vindima tardia» ou «Late Harvest», menção reservada para vinho produzido a partir de uvas com sobrematuração, sobre as quais se desenvolveu a Botrytiscineria spp. em condições que provocam a podridão nobre ou que tenham sofrido outro processo de sobrematuração, com um título alcoométrico volúmico natural mínimo de 15 % vol.;
+a) ‘Colheita tardia’, ‘vindima tardia’ ou ‘late harvest’, menção reservada para vinho produzido a partir de uvas com sobrematuração, sobre as quais se desenvolveu a Botrytis cinerea spp. em condições que provocam a podridão nobre ou que tenham sofrido outro processo de sobrematuração, com um título alcoométrico volúmico natural mínimo de 15 % vol. e para a categoria de produto vinho de uvas sobreamadurecidas;
 
 b) «Colheita selecionada», menção reservada para vinho que apresente características organoléticas destacadas e um título alcoométrico volúmico adquirido superior, pelo menos, em 1 % vol. ao limite mínimo legalmente fixado, devendo constar de uma conta-corrente específica, sendo obrigatória a indicação do ano de colheita;
 
@@ -55,5 +55,7 @@ c) «Extra» ou «Extra Old/XO», menção reservada para aguardentes vínicas s
 5 - As menções tradicionais previstas no n.º 4 do presente artigo, que constem de marcas registadas previamente à entrada em vigor da presente portaria, podem ser utilizadas nos casos em que a bebida espirituosa não beneficie de DO ou IG, desde que o tempo de envelhecimento não seja inferior a mais de um ano relativamente às regras nela estabelecidas.
 
 6 - O disposto no número anterior é aplicável aos casos em que menções tradicionais referidas no n.º 4 do presente artigo sejam utilizadas, comprovadamente, pelo menos, desde 1 de janeiro de 1996, quando associadas a uma determinada bebida espirituosa e marca registada.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 314/2024/1 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/314-2024-898867722), em vigor a partir de 2024-12-05
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 325/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/325-2019-124879311), em vigor a partir de 2019-09-21, produz efeitos a partir de 2017-01-14

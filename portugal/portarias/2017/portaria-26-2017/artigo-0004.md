@@ -14,7 +14,9 @@
 
 7 - Todas as notificações posteriores à comunicação prevista no n.º 1, relacionadas com o respetivo procedimento, nomeadamente em sede de controlo, são efetuadas por via eletrónica, através da plataforma designada 'Sistema de Informação da Vinha e do Vinho' (SIVV).
 
-8 - Nas Regiões Autónomas, as competências previstas para o IVV, I. P., no número anterior são asseguradas pelas autoridades competentes das respetivas regiões.
+8 - Nas Regiões Autónomas, as competências previstas para o IVV, I. P., no n.º 1, são asseguradas pelas autoridades competentes das respetivas Regiões.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 314/2024/1 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/314-2024-898867722), em vigor a partir de 2024-12-05
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 312/2022 - Diário da República n.º 250/2022, Série I de 2022-12-29](https://diariodarepublica.pt/dr/detalhe/portaria/312-2022-205450898), em vigor a partir de 2023-01-01
 

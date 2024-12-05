@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Designações complementares dos vinhos
 
-Além das menções «Branco», «Tinto», «Rosado» ou «Rosé», podem ser utilizados na sua rotulagem dos vinhos os seguintes designativos:
+Além das menções ‘branco’, ‘tinto’, ‘rosado’ ou ‘rosé’, podem ser utilizados na rotulagem dos vinhos com indicação de proveniência de Portugal os seguintes designativos:
 
 a) «Abafado», menção prevista para vinho, em que se procedeu a uma interrupção da fermentação por recurso a processos tecnológicos de vinificação, e para vinho licoroso, em que se procedeu a uma interrupção da fermentação por adição de aguardente de vinho, no decurso da fermentação, em quantidade tal que esta não se possa desenvolver ou persistir, ou ainda, no caso específico do Vinho da Madeira, por adição de álcool vínico ao mosto de uva;
 
@@ -17,3 +17,5 @@ f) «Palhete ou palheto», menção prevista para vinho tinto, obtido da curtime
 g) «Vinho com agulha», menção reservada para vinho que contenha anidrido carbónico e que possua uma sobrepressão inferior a 1 bar, quando conservado à temperatura de 20ºC e em recipiente fechado;
 
 h) «Vinho de missa», menção prevista para vinho elaborado a pedido de uma autoridade eclesiástica.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 314/2024/1 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/314-2024-898867722), em vigor a partir de 2024-12-05
