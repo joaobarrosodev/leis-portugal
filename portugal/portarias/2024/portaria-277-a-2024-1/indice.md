@@ -10,6 +10,10 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo I — Regulamento da linha de apoio destinada a financiar as necessidades de tesouraria ou de fundo de maneio
+
 [Artigo 1.º — Objeto](anexo-i/artigo-0001.md)
 
 [Artigo 2.º — Dotação orçamental](anexo-i/artigo-0002.md)
@@ -41,6 +45,12 @@
 [Artigo 15.º — Enquadramento europeu de auxílios de Estado](anexo-i/artigo-0015.md)
 
 [Artigo 16.º — Acompanhamento, controlo e auditoria](anexo-i/artigo-0016.md)
+
+[LISTA I — Lista de CAE elegíveis para o IAPMEI, I. P.](lista-i/anexo.md)
+
+[LISTA II — Lista de CAE elegíveis para o Turismo de Portugal, I. P.](lista-ii/anexo.md)
+
+## Anexo II — Regulamento da linha de apoio à regeneração, valorização turística e promoção dos territórios atingidos pelos incêndios
 
 [Artigo 1.º — Objeto](anexo-ii/artigo-0001.md)
 
