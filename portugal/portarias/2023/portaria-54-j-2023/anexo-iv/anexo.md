@@ -34,3 +34,5 @@ vi) Em 10 % no caso de plantação apenas com utilização de garfos em pé-fran
 5 - Entende-se por «alteração do perfil do terreno» a realização de grandes movimentações de terras, prévias ao trabalho de surriba, que modifiquem o declive natural das encostas através da abertura sistemática de terraços, permitam mecanizar as operações culturais ou combater os riscos de erosão, não decorram apenas de correções pontuais do declive das encostas e:
 i) Sejam efetuadas em parcelas com um declive igual ou superior a 15 % em pelo menos 50 % da sua área total; ou
 ii) Quando a parcela possua mais de 50 % da sua superfície com declive inferior a 15 %, a ajuda será calculada em função da respetiva repartição, «com» e «sem» alteração do perfil.
+
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 315/2024/1 - Diário da República n.º 236/2024, Série I de 2024-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/315-2024-898989649), em vigor a partir de 2024-12-06

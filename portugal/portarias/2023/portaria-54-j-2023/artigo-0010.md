@@ -9,3 +9,5 @@ b) Manter a parcela que tenha sido objeto de pagamento de apoio no âmbito da in
 2 - No caso de candidaturas agrupadas, previstas na alínea c) do n.º 3 do artigo 13.º, os beneficiários ficam obrigados a proceder à entrega da sua produção a uma estrutura associativa ou empresa comercial, representante da agrupada, pelo prazo mínimo de cinco anos após a campanha vitivinícola da plantação.
 
 3 - O beneficiário deve manter as condições de admissibilidade e de aprovação da candidatura.
+
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 315/2024/1 - Diário da República n.º 236/2024, Série I de 2024-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/315-2024-898989649), em vigor a partir de 2024-12-06

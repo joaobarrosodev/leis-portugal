@@ -18,4 +18,6 @@ a) No caso das candidaturas agrupadas apresentadas no âmbito da intervenção '
 
 b) No caso das candidaturas agrupadas apresentadas no âmbito da intervenção 'B.3.4 - Reestruturação e conversão de vinhas', em que a produção seja fornecida a uma adega cooperativa do setor vitivinícola.
 
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 315/2024/1 - Diário da República n.º 236/2024, Série I de 2024-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/315-2024-898989649), em vigor a partir de 2024-12-06
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 350/2023 - Diário da República n.º 219/2023, Série I de 2023-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/350-2023-224139050), em vigor a partir de 2023-11-14

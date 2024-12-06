@@ -25,3 +25,5 @@ j) Declararem respeitar as disposições de incidência ambiental previstas na l
 k) Serem detentores do título de reconhecimento do Estatuto da Agricultura Familiar, obtido nos termos da Portaria n.º 73/2019, de 7 de março, quando aplicável.
 
 2 - No caso da intervenção «reestruturação e conversão de vinhas (biológica)», os beneficiários devem, ainda, deter, à data de apresentação da candidatura, notificação efetuada à Direção-Geral de Agricultura e Desenvolvimento Rural (DGADR), que comprove o início do processo de conversão ou de certificação em modo de produção biológico da exploração vitícola.
+
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 315/2024/1 - Diário da República n.º 236/2024, Série I de 2024-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/315-2024-898989649), em vigor a partir de 2024-12-06

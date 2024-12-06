@@ -13,3 +13,5 @@
 6 - A decisão de aprovação ou de não aprovação da candidatura é notificada aos beneficiários através dos respetivos endereços eletrónicos inscritos no sistema de informação do IFAP, I. P.
 
 7 - No caso das candidaturas não aprovadas, a notificação prevista no número anterior é realizada nos termos e para os efeitos do disposto nos artigos 121.º e seguintes do Código Procedimento Administrativo, devendo conter os fundamentos, de facto e de direito, da não aprovação.
+
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 315/2024/1 - Diário da República n.º 236/2024, Série I de 2024-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/315-2024-898989649), em vigor a partir de 2024-12-06

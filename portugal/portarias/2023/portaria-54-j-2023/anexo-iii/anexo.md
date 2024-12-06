@@ -50,6 +50,8 @@ a) A alteração de perfil com terraceamento ou manutenção dos socalcos do Dou
 b) Vinha ao alto, vinha em que os bardos de videiras se dispõem segundo as linhas de maior declive da encosta (com declive maior que 5 %), em plataformas inclinadas com declive uniforme, com acesso direto às parcelas pelos seus topos superior e inferior;
 c) Parcelas de vinhas históricas, com manutenção dos terraços pré e pós-filoxéricos, suportados por muros de 'pedra posta'.
 
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 315/2024/1 - Diário da República n.º 236/2024, Série I de 2024-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/315-2024-898989649), em vigor a partir de 2024-12-06
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 350/2023 - Diário da República n.º 219/2023, Série I de 2023-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/350-2023-224139050), em vigor a partir de 2023-11-14
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 147/2023 - Diário da República n.º 104/2023, Série I de 2023-05-30](https://diariodarepublica.pt/dr/detalhe/portaria/147-2023-213707001), em vigor a partir de 2023-05-31, produz efeitos a partir de 2023-01-01

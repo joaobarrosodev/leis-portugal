@@ -21,3 +21,5 @@ Não obstante, o pagamento das candidaturas aprovadas só ocorrer a partir de 16
 Assim:
 
 Manda o Governo, pela Ministra da Agricultura e da Alimentação, ao abrigo da alínea b) do n.º 3 do artigo 3.º do Decreto-Lei n.º 12/2023, de 24 de fevereiro, o seguinte:
+
+> Nota: [Artigo 26.º, Portaria n.º 315/2024/1 - Diário da República n.º 236/2024, Série I de 2024-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/315-2024-898989649) As candidaturas aprovadas no âmbito da presente portaria, na sua redação atual, permanecem sujeitas ao aí previsto.

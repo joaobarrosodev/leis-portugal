@@ -29,3 +29,5 @@ c) Reconversão de vinhas abandonadas;
 d) Gestão corrente da vinha.
 
 4 - Não são admitidas candidaturas que apresentem investimentos sobrepostos com candidaturas aprovadas e não executadas no âmbito do Programa Nacional de Apoio ao Setor Vitivinícola (PNASV) 2019-2023, salvo situações excecionais devidamente fundamentadas e comprovadas, autorizadas pelo IVV, I. P.
+
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 315/2024/1 - Diário da República n.º 236/2024, Série I de 2024-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/315-2024-898989649), em vigor a partir de 2024-12-06

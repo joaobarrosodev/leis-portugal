@@ -42,4 +42,6 @@ s) «Vinhas históricas», vinhas que não tenham chegado ao fim do seu ciclo de
 
 t) «Sistema de suporte», a estrutura fixa de sustentação da vegetação, constituída por esteios e arames, em número variável, de acordo com o sistema de condução utilizado.
 
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 315/2024/1 - Diário da República n.º 236/2024, Série I de 2024-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/315-2024-898989649), em vigor a partir de 2024-12-06
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 350/2023 - Diário da República n.º 219/2023, Série I de 2023-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/350-2023-224139050), em vigor a partir de 2023-11-14

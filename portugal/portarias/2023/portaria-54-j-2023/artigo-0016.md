@@ -21,3 +21,5 @@ a) A alteração das castas, sem prejuízo do disposto na alínea o) do artigo 3
 b) A alteração dos porta-enxertos;
 
 c) A alteração do compasso.
+
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 315/2024/1 - Diário da República n.º 236/2024, Série I de 2024-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/315-2024-898989649), em vigor a partir de 2024-12-06

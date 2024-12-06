@@ -16,4 +16,6 @@ b) Após o início da execução do investimento, mediante a prestação de uma 
 
 4 - Sempre que circunstâncias especiais o determinem, e sem prejuízo do disposto no número anterior, o prazo de apresentação dos pedidos de pagamento pode ser prorrogado pelo IFAP, I. P., após consulta ao IVV, I. P.
 
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 315/2024/1 - Diário da República n.º 236/2024, Série I de 2024-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/315-2024-898989649), em vigor a partir de 2024-12-06
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 350/2023 - Diário da República n.º 219/2023, Série I de 2023-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/350-2023-224139050), em vigor a partir de 2023-11-14

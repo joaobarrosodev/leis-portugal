@@ -40,4 +40,6 @@ c) Se a candidatura perder pontuação e ficar numa classe que não teve dotaç�
 
 12 - Em caso de não cumprimento da obrigação prevista no n.º 2, do artigo 10.º, por parte de algum viticultor da candidatura agrupada, fica o mesmo obrigado a devolver, por campanha vitivinícola em incumprimento, um terço do valor acrescido nos termos dos montantes fixados nos anexos III e IV da presente portaria, da qual faz parte integrante.
 
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 315/2024/1 - Diário da República n.º 236/2024, Série I de 2024-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/315-2024-898989649), em vigor a partir de 2024-12-06
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 350/2023 - Diário da República n.º 219/2023, Série I de 2023-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/350-2023-224139050), em vigor a partir de 2023-11-14

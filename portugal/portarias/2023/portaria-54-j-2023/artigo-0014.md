@@ -32,4 +32,6 @@ b) O montante máximo a atribuir a título da ajuda à perda de receita.
 
 6 - Os novos prazos e o novo aviso de abertura referidos no n.º 2 são objeto de publicação nos sítios da Internet identificados no n.º 1.
 
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 315/2024/1 - Diário da República n.º 236/2024, Série I de 2024-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/315-2024-898989649), em vigor a partir de 2024-12-06
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 147/2023 - Diário da República n.º 104/2023, Série I de 2023-05-30](https://diariodarepublica.pt/dr/detalhe/portaria/147-2023-213707001), em vigor a partir de 2023-05-31, produz efeitos a partir de 2023-01-01

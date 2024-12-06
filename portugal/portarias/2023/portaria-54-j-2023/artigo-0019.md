@@ -13,3 +13,5 @@
 a) Ambas as parcelas de referência sejam contíguas ou constem da candidatura e se situem na mesma região vitícola;
 
 b) Se a superfície não coincidente se localizar dentro de uma área protegida é exigível parecer favorável das entidades competentes.
+
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 315/2024/1 - Diário da República n.º 236/2024, Série I de 2024-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/315-2024-898989649), em vigor a partir de 2024-12-06

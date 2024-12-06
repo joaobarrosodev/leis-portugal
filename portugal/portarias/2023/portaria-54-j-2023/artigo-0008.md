@@ -31,3 +31,5 @@ f) Materiais em segunda mão, exceto os utilizados no sistema de suporte.
 4 - No caso da intervenção «reestruturação e conversão de vinhas», as plantações de vinha a efetuar podem ser realizadas com recurso a qualquer autorização de replantação elegível, independentemente de estas terem como origem ou destino outras parcelas ou regiões vitícolas do território continental.
 
 5 - O número anterior não se aplica às plantações de vinha na Região Demarcada do Douro, que só podem ser efetuadas ao abrigo de autorizações de replantação que tenham como origem e destino parcelas da mesma Região.
+
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 315/2024/1 - Diário da República n.º 236/2024, Série I de 2024-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/315-2024-898989649), em vigor a partir de 2024-12-06
