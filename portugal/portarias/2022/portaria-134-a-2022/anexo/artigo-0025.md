@@ -14,4 +14,8 @@ d) 25 000,00 (euro) por cada novo lugar de cuidados continuados integrados de sa
 
 3 - Para efeitos do disposto nos números anteriores, considera-se valor global elegível a soma dos valores das despesas consideradas elegíveis, nos termos do disposto no artigo 11.º e no artigo seguinte.
 
+4 - Os limites máximos previstos no n.º 2 serão majorados até 15 %, mediante decisão da ACSS, I. P., quando o beneficiário evidencie que o valor contratual é insuficiente para assegurar o cumprimento dos requisitos legais aplicáveis à tipologia que contratou.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 316/2024/1 - Diário da República n.º 237/2024, Série I de 2024-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/316-2024-899204483), em vigor a partir de 2024-12-07
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 155-A/2023 - Diário da República n.º 109/2023, 1º Suplemento, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/portaria/155-a-2023-214119138), em vigor a partir de 2023-06-07
