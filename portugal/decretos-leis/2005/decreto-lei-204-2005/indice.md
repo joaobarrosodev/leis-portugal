@@ -16,7 +16,7 @@
 
 [Artigo 7.º — Introdução das prescrições específicas de estabilidade](artigo-0007.md)
 
-[Artigo 8.º — Exploração sazonal e de curta duração](artigo-0008.md)
+[Artigo 8.º — Exploração sazonal e outra exploração de curta duração](artigo-0008.md)
 
 [Artigo 9.º — Certificados](artigo-0009.md)
 
@@ -32,8 +32,14 @@
 
 [Anexo I — Prescrições específicas de estabilidade para os navios ro-ro de passageiros](anexo-i/anexo.md)
 
+[Parte I](anexo-i/parte-i.md)
+
+[Parte II](anexo-i/parte-ii.md)
+
 [Anexo II — Orientações para as administrações nacionais](anexo-ii/anexo.md)
 
 [Parte I — Aplicação](anexo-ii/parte-i.md)
 
 [Parte II — Ensaios com modelo](anexo-ii/parte-ii.md)
+
+[Anexo III — Conteúdo da notificação](anexo-iii/anexo.md)

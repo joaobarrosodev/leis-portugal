@@ -1,6 +1,6 @@
 ## Parte I — Aplicação
 
-Em conformidade com as disposições do n.º 3 do artigo 6.º do presente diploma, o IPTM guiar-se-á pelas presentes orientações na aplicação das prescrições específicas de estabilidade estabelecidas no anexo I, na medida do que é possível e compatível com o arranjo do navio considerado. A numeração dos pontos seguintes corresponde à numeração dos parágrafos do anexo I.
+Em conformidade com o disposto no n.º 4 do artigo 6.º do presente decreto-lei, a DGRM guia-se pelas presentes orientações na aplicação das prescrições específicas de estabilidade constantes da parte i do anexo i, na medida em que tal seja exequível e compatível com a conceção do navio em questão. A numeração dos pontos seguintes corresponde aos dos parágrafos da parte i do anexo i.
 
 Ponto 1. - Numa primeira fase, todos os navios ro-ro de passageiros a que se refere o n.º 1 do artigo 3.º do presente diploma deverão satisfazer a regra SOLAS 90 sobre estabilidade residual, aplicável aos navios de passageiros construídos em ou após 29 de Abril de 1990. É a aplicação desta prescrição que permite definir o bordo livre residual (f(índice r)) necessário para os cálculos previstos no ponto 1.1.
 
@@ -67,3 +67,5 @@ Ponto 2.6:
 2 - Todas as anteparas/barreiras transversais e longitudinais que limitem o volume de água supostamente acumulado no pavimento devem estar instaladas e fixadas nos seus lugares quando o navio se encontra no mar.
 
 3 - Quando uma antepara/barreira transversal sofra avaria, a superfície da água acumulada no pavimento deve ter o mesmo nível de ambos os lados da antepara/barreira em avaria à altura h(índice w) (v. figura 9).
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 100/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2024-898867716), em vigor a partir de 2024-12-09
