@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Pedido de atribuição de licenças de emissão a título gratuito por novas instalações
 
-1 - A quantidade de licenças de emissão a título gratuito reservada a novas instalações é gerida a nível da União Europeia.
+1 - A quantidade de licenças de emissão a título gratuito reservada a novas instalações é gerida a nível da União.
 
 2 - O pedido de atribuição de licenças de emissão a título gratuito pelo operador deve ser submetido à APA, I. P., de acordo com as disposições previstas no artigo 5.º do Regulamento Delegado (UE) n.º 2019/331.
 
@@ -10,4 +10,6 @@
 
 5 - A APA, I. P., após confirmação da boa instrução do pedido, procede à notificação dos elementos relevantes do pedido à Comissão Europeia para aprovação.
 
-6 - As licenças de emissão reservadas a novos operadores são atribuídas pela Comissão Europeia atendendo à ordem de chegada dos pedidos a contar da data da notificação prevista no número anterior.
+6 - As licenças de emissão reservadas a novas instalações são atribuídas pela Comissão Europeia atendendo à ordem de chegada dos pedidos a contar da data da notificação prevista no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2024-898867717), em vigor a partir de 2024-12-09.

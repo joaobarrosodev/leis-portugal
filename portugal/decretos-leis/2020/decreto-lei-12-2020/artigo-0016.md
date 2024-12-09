@@ -4,6 +4,8 @@
 
 2 - O PMM deve ser apresentado pelo operador à APA, I. P., com a submissão do pedido de atribuição de licenças de emissão a título gratuito.
 
-3 - O PMM de uma instalação existente, nos termos da subalínea i) da alínea e) do artigo 3.º, é emitido pela APA, I. P., até 31 de dezembro de 2020.
+3 - [Revogado.]
 
 4 - O PMM deve respeitar as regras estabelecidas nos artigos 6.º a 8.º do Regulamento Delegado (UE) n.º 2019/331.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 101/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2024-898867717), em vigor a partir de 2024-12-09.

@@ -1,10 +1,10 @@
 ###### Artigo 10.º — Alterações nas instalações e no seu funcionamento
 
-1 - Os operadores comunicam, à entidade coordenadora pelo respetivo procedimento de licenciamento da atividade, as alterações da natureza ou do funcionamento da instalação que possam exigir a atualização do TEGEE pela APA, I. P.
+1 - O operador comunica, através do módulo LUA da plataforma SILiAmb - Sistema Integrado de Licenciamento do Ambiente ou da plataforma da entidade coordenadora pelo respetivo procedimento de licenciamento da atividade económica, as alterações da natureza ou do funcionamento da instalação que possam exigir a atualização do TEGEE pela APA, I. P.
 
 2 - Consideram-se alterações nas instalações que conduzem à atualização do TEGEE:
 
-a) As alterações que se enquadrem na lista de alterações significativas nos termos do artigo 15.º do Regulamento (UE) n.º 601/2012;
+a) As alterações que se enquadrem na lista de alterações significativas nos termos do artigo 15.º do Regulamento de Execução (UE) n.º 2018/2066, da Comissão, de 19 de dezembro de 2018;
 
 b) A transmissão, a qualquer título, da exploração ou da propriedade da instalação.
 
@@ -16,10 +16,12 @@ b) A transmissão, a qualquer título, da exploração ou da propriedade da inst
 
 6 - A apreciação por parte da APA, I. P., do pedido de atualização do TEGEE, não obsta à continuidade, durante esse período, de funcionamento das instalações existentes e que não se encontrem em situação de inatividade.
 
-7 - Quando se verifiquem alterações não significativas da instalação, nos termos do Regulamento (UE) n.º 601/2012, o operador procede à necessária alteração do plano de monitorização referido na alínea e) do n.º 3 do artigo 8.º do presente decreto-lei.
+7 - Quando se verifiquem alterações não significativas da instalação, nos termos do Regulamento de Execução (UE) n.º 2018/2066, da Comissão, de 19 de dezembro de 2018, o operador procede à necessária alteração do plano de monitorização referido na alínea e) do n.º 3 do artigo 8.º
 
 8 - As alterações ao plano de monitorização efetuadas nos termos do número anterior são comunicadas à APA, I. P., durante os meses de junho e dezembro, consoante ocorram, respetivamente, no primeiro ou no segundo semestre do ano a que dizem respeito.
 
 9 - A alteração da denominação social do operador da instalação deve ser comunicada à APA, I. P., juntamente com o comprovativo do averbamento do licenciamento efetuado pela entidade coordenadora pelo respetivo procedimento de licenciamento da atividade.
 
 10 - A APA, I. P., comunica a atualização do TEGEE à entidade coordenadora do procedimento de licenciamento da atividade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2024-898867717), em vigor a partir de 2024-12-09.

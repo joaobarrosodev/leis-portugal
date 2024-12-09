@@ -5,3 +5,7 @@
 2 - A APA, I. P., em estreita articulação com a Direção-Geral das Atividades Económicas e a Direção-Geral de Energia e Geologia, e sem prejuízo da colaboração com outras entidades competentes, promove ações de divulgação e presta a informação e os esclarecimentos necessários à aplicação correta, previsível, eficaz e harmonizada das regras constantes do regime CELE.
 
 3 - A publicação, divulgação e disponibilização, para consulta ou outro fim, de informações, documentos e outros conteúdos que, pela sua natureza e nos termos do presente decreto-lei, possam ou devam ser disponibilizados ao público, sem prejuízo do uso simultâneo de outros meios, deve estar disponível em formatos abertos, que permitam a leitura por máquina, para ser indexada no Portal Nacional de Dados Abertos em www.dados.gov.pt.
+
+4 - O Fundo Ambiental assegura a publicitação e divulgação da fonte de financiamento das ações e projetos, sempre que a mesma provenha das receitas das vendas em leilão de licenças de emissão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2024-898867717), em vigor a partir de 2024-12-09.

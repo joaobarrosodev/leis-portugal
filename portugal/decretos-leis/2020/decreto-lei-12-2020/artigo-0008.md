@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Condições e conteúdo do título de emissão de gases com efeito de estufa
 
-1 - A APA, I. P., emite o TEGEE, que permite a emissão dos gases referidos no anexo I ao presente decreto-lei, para uma parte ou para a totalidade da instalação, mediante prova de que o operador é capaz de monitorizar e comunicar as informações relativas a emissões de acordo com o Regulamento (UE) n.º 601/2012.
+1 - A APA, I. P., emite o TEGEE, integrado no TUA, que permite a emissão dos gases referidos no anexo i ao presente decreto-lei, para uma parte ou para a totalidade da instalação, mediante prova de que o operador é capaz de monitorizar e comunicar as informações relativas a emissões de acordo com o Regulamento de Execução (UE) n.º 2018/2066, da Comissão, de 19 de dezembro de 2018.
 
 2 - O TEGEE pode abranger uma ou mais instalações no mesmo local, exploradas pelo mesmo operador.
 
@@ -12,6 +12,8 @@ b) Descrição das atividades e emissões da instalação;
 
 c) Indicação das regras de comunicação de informações;
 
-d) Indicação da obrigação de devolver à APA, I. P., as licenças de emissão correspondentes ao total das emissões da instalação em cada ano civil, verificadas em conformidade com o artigo 33.º, no prazo de quatro meses a contar do termo do ano em causa;
+d) Indicação da obrigação de devolver as licenças de emissão correspondentes ao total das emissões da instalação em cada ano civil, verificadas nos termos do artigo 33.º, até ao final do prazo fixado no n.º 4 do artigo 24.º;
 
-e) Plano de monitorização que cumpra os requisitos definidos no Regulamento (UE) n.º 601/2012.
+e) Plano de monitorização que cumpra os requisitos definidos no Regulamento de Execução (UE) n.º 2018/2066, da Comissão, de 19 de dezembro de 2018.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2024-898867717), em vigor a partir de 2024-12-09.

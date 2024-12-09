@@ -1,23 +1,33 @@
 ###### Artigo 12.º — Regras para atribuição de licenças de emissão a título gratuito
 
-1 - Para o período com início a 1 de janeiro de 2021, o método de cálculo para efeitos de atribuição de licenças de emissão gratuitas às instalações abrangidas pelo regime CELE tem por base as medidas de execução plenamente harmonizadas que estabelecem parâmetros de referência (benchmark) ex ante, a nível da União Europeia, estabelecidas no Regulamento Delegado (UE) n.º 2019/331, sobre a determinação das regras transitórias da União relativas à atribuição harmonizada de licenças de emissão a título gratuito.
+1 - Para o período com início a 1 de janeiro de 2021, o método de cálculo para efeitos de atribuição de licenças de emissão gratuitas às instalações abrangidas pelo regime CELE tem por base as medidas de execução plenamente harmonizadas que estabelecem parâmetros de referência (benchmark) ex ante, a nível da União, estabelecidas no Regulamento Delegado (UE) n.º 2019/331, da Comissão, de 19 de dezembro de 2018.
 
-2 - Os valores dos parâmetros de referência mencionados no número anterior são revistos e publicados pela Comissão Europeia para o período 2021-2025, e para os períodos subsequentes de cinco anos, com base nas informações apresentadas nos termos do artigo seguinte.
+2 - Os valores dos parâmetros de referência mencionados no número anterior são revistos e publicados no Regulamento de Execução (UE) n.º 2021/447, da Comissão, de 12 de março de 2021, para o período 2021-2025, e para os períodos subsequentes de cinco anos, com base nas informações apresentadas nos termos do artigo 13.º
 
-3 - É vedada a atribuição de licenças de emissão a título gratuito aos produtores de eletricidade, a instalações de captura de CO(índice 2), a condutas para transporte de CO(índice 2) ou a locais de armazenamento de CO(índice 2), salvo nas situações previstas no número seguinte.
+3 - Não são atribuídas licenças de emissão a título gratuito:
 
-4 - No que respeita à produção de calor ou de frio, a atribuição de licenças a título gratuito deve beneficiar o aquecimento urbano e a cogeração de elevado nível de eficiência, nos termos do Decreto-Lei n.º 68-A/2015, de 30 de abril, na sua redação atual.
+a) À produção de eletricidade, salvo no caso da eletricidade produzida a partir de gases residuais;
 
-5 - Para efeitos do disposto no número anterior, a atribuição total de licenças, no que respeita à produção do calor, é anualmente ajustada pelo fator referido no n.º 2 do artigo anterior, exceto para os anos em que essas licenças de emissão sejam ajustadas de modo uniforme pela aplicação do fator de correção transetorial a determinar pela Comissão Europeia, tal como previsto no n.º 6 do artigo 14.º do Regulamento Delegado (UE) n.º 2019/331.
+b) À produção das mercadorias enumeradas no anexo i do Regulamento (UE) 2023/956, do Parlamento Europeu e do Conselho, de 10 de maio de 2023, que cria um mecanismo de ajustamento carbónico fronteiriço, sem prejuízo do disposto no n.º 6.
 
-6 - A quantidade de licenças de emissão atribuídas a título gratuito a partir de 2021 e até 2026 corresponde a 30 % da quantidade preliminar determinada ao abrigo do artigo 16.º e dos artigos 18.º a 22.º do Regulamento Delegado (UE) n.º 2019/331, e deve diminuir anualmente em quantidades iguais até atingir 0 % de atribuição a título gratuito em 2030, conforme previsto no n.º 3 do artigo 16.º do referido regulamento.
+4 - A quantidade de licenças de emissão atribuídas a título gratuito a partir de 2021 e até 2026 corresponde a 30 % da quantidade preliminar determinada ao abrigo do artigo 16.º e dos artigos 18.º a 22.º do Regulamento Delegado (UE) n.º 2019/331, da Comissão, de 19 de dezembro de 2018, e deve diminuir anualmente em quantidades iguais até atingir 0 % de atribuição a título gratuito em 2030, conforme previsto no n.º 3 do artigo 16.º do referido regulamento.
 
-7 - Excetuam-se do disposto no número anterior as instalações de setores ou subsetores expostos a um risco significativo de fuga de carbono, nos termos da Decisão Delegada (UE) n.º 2019/708, da Comissão, de 15 de fevereiro de 2019, para as quais devem ser atribuídas anual-mente até 100 % da quantidade de licenças de emissão a título gratuito, conforme previsto no n.º 4 do artigo 16.º do Regulamento Delegado (UE) n.º 2019/331.
+5 - Excetuam-se do disposto no número anterior as seguintes situações:
 
-8 - Para além da atribuição de licenças de emissão a título gratuito, nos termos dos números anteriores, podem ser adotadas medidas a favor de setores e subsetores expostos a riscos de fuga de carbono devido aos custos indiretos incorridos pelo facto dos custos de emissões de GEE se repercutirem nos preços da eletricidade, mediante portaria do membro do Governo responsável pela área do ambiente, na sequência da publicação das orientações da Comissão Europeia relativas a determinadas medidas de auxílio estatal no âmbito do regime CELE após 2020.
+a) As subinstalações de setores ou subsetores em risco de fuga de carbono, nos termos da Decisão Delegada (UE) n.º 2019/708, da Comissão, de 15 de fevereiro de 2019, para as quais devem ser atribuídas anualmente até 100 % da quantidade de licenças de emissão a título gratuito, conforme previsto no n.º 4 do artigo 16.º do Regulamento Delegado (UE) n.º 2019/331, da Comissão, de 19 de dezembro de 2018;
 
-9 - Excetua-se do estabelecido no n.º 6 o aquecimento urbano, para o qual a atribuição de licenças de emissão no período 2021-2030 corresponde a 30 % da quantidade preliminar determinada ao abrigo do artigo 16.º e dos artigos 18.º a 22.º do Regulamento Delegado (UE) n.º 2019/331, conforme previsto no 2.º parágrafo do n.º 3 do artigo 16.º do referido regulamento.
+b) As subinstalações de aquecimento urbano, para as quais a atribuição de licenças de emissão no período 2021-2030 corresponde a 30 % da quantidade preliminar determinada ao abrigo do artigo 16.º e dos artigos 18.º a 22.º do Regulamento Delegado (UE) n.º 2019/331, da Comissão, de 19 de dezembro de 2018, conforme previsto no 2.º parágrafo do n.º 3 do artigo 16.º do referido regulamento.
 
-10 - A quantidade anual final de licenças de emissão a atribuir a título gratuito corresponde à quantidade anual preliminar de licenças de emissão a título gratuito multiplicada por um fator de correção transetorial a determinar pela Comissão Europeia.
+6 - Durante os primeiros anos de aplicação do Regulamento (UE) 2023/956, do Parlamento Europeu e do Conselho, de 10 de maio de 2023, a produção de mercadorias enumeradas no anexo i desse regulamento beneficia da atribuição de licenças de emissão a título gratuito em quantidades reduzidas.
 
-> Nota: [Artigo 9.º, Decreto-Lei n.º 101/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2024-898867717) Este artigo apenas é aplicável à atribuição de licenças de emissão no período de 2026-2030 e períodos subsequentes de cinco anos.
+7 - Para efeitos do número anterior, é aplicado um fator de redução à atribuição de licenças de emissão a título gratuito para a produção dessas mercadorias (fator CBAM), tal como definido no anexo ii-A ao presente decreto-lei e do qual faz parte integrante.
+
+8 - No período de atribuição 2026-2030, e nos períodos subsequentes de cinco anos, a quantidade de licenças de emissão atribuídas a título gratuito pode ser reduzida em 20 %, nos termos do disposto nos artigos 12.º-A e 12.º-B.
+
+9 - Para além da atribuição de licenças de emissão a título gratuito, nos termos dos números anteriores, podem ser adotadas medidas a favor de setores e subsetores em risco de fuga de carbono devido aos custos indiretos incorridos pelo facto dos custos de emissões de GEE se repercutirem nos preços da eletricidade, ao abrigo da Portaria n.º 203/2021, de 28 de setembro, alterada pela Portaria n.º 231/2021, de 2 de novembro.
+
+10 - [Revogado.]
+
+> Nota: [Artigo 6.º, Decreto-Lei n.º 101/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2024-898867717) O disposto nos n.ºs 3, 4 e 5 do presente artigo mantém-se em vigor até 31 de dezembro de 2025.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2024-898867717), em vigor a partir de 2024-12-09.

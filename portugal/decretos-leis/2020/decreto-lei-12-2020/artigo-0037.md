@@ -8,7 +8,7 @@ b) A violação pelo operador da obrigação de ser titular de uma conta no RPLE
 
 2 - Constituem contraordenação ambiental grave, punível nos termos da lei-quadro das contraordenações ambientais as seguintes condutas:
 
-a) A omissão ou falsificação da informação solicitada no âmbito dos procedimentos referidos no n.º 1 do artigo 7.º e nos artigos 10.º, 13.º, 14.º, 16.º, 17.º, 18.º, 21.º e 26.º;
+a) A omissão ou falsificação da informação solicitada no âmbito dos procedimentos referidos nos artigos 7.º, 10.º, 13.º, 14.º, 16.º, 17.º, 18.º, 21.º e 26.º;
 
 b) A violação da obrigação de comunicação das alterações que conduzem à atualização do TEGEE, ao abrigo do n.º 1 do artigo 10.º;
 
@@ -24,7 +24,7 @@ g) A violação da obrigação de envio do relatório contendo as informações 
 
 h) A violação da obrigação de devolução da quantidade de licenças de emissão equivalente às emissões excedentárias, nos termos do n.º 2 do artigo 36.º;
 
-i) A violação da obrigação de manter atualizada a informação relativa aos dados do operador e da instalação nos termos do Regulamento (UE) n.º 389/2013.
+i) A violação da obrigação de manter atualizada a informação relativa aos dados do operador e da instalação nos termos do Regulamento Delegado (UE) n.º 2019/1122, da Comissão, de 12 de março de 2019.
 
 3 - Constituem contraordenação ambiental leve, punível nos termos da lei-quadro das contraordenações ambientais as seguintes condutas:
 
@@ -32,10 +32,14 @@ a) O incumprimento dos requisitos de monitorização constantes do TEGEE, de aco
 
 b) O incumprimento do prazo para envio do relatório contendo as informações relativas às emissões da instalação, de acordo com o previsto no n.º 3 do artigo 32.º;
 
-c) A violação da obrigação de envio do relatório de melhoria, nos termos do artigo 69.º do Regulamento (UE) n.º 601/2012, sem prejuízo do disposto no n.º 3 do artigo 47.º do mesmo regulamento;
+c) A violação da obrigação de envio do relatório de melhoria, nos termos do artigo 69.º do Regulamento de Execução (UE) n.º 2018/2066, da Comissão, de 19 de dezembro de 2018, sem prejuízo do disposto no n.º 3 do artigo 47.º do mesmo regulamento;
 
-d) Incumprimento do dever de facultar os elementos previstos no n.º 1 do artigo 10.º do Regulamento de Execução (UE) n.º 2018/2067.
+d) Incumprimento do dever de facultar os elementos previstos no n.º 1 do artigo 10.º do Regulamento de Execução (UE) n.º 2018/2067;
+
+e) A violação da obrigação do operador ter um plano de monitorização e de comunicação das alterações que conduzem à sua atualização, nos termos dos artigos 10.º-A e 10.º-B, respetivamente.
 
 4 - A tentativa e a negligência são puníveis nos termos do disposto na lei-quadro das contraordenações ambientais.
 
 5 - Pode ser objeto de publicidade, nos termos do disposto no artigo 38.º da lei-quadro das contraordenações ambientais, a condenação pela prática das infrações muito graves e graves previstas nos n.os 1 e 2, quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstratamente aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2024-898867717), em vigor a partir de 2024-12-09.

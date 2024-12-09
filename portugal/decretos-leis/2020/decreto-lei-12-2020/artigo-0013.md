@@ -1,8 +1,14 @@
 ###### Artigo 13.º — Pedido de atribuição de licenças de emissão a título gratuito por operadores de instalações existentes
 
-1 - Os operadores das instalações existentes, que pretendam solicitar a atribuição de licenças de emissão a título gratuito, devem submeter à APA, I. P., o relatório de dados de referência, juntamente com o PMM referido no artigo 16.º, previamente sujeitos a um processo de verificação por um verificador acreditado de acordo com o Regulamento de Execução (UE) n.º 2018/2067.
+1 - Os operadores das instalações existentes e os operadores das instalações excluídas ao abrigo do capítulo iv, que pretendam solicitar a atribuição de licenças de emissão a título gratuito, devem submeter à APA, I. P., o relatório de dados de referência, previamente sujeito a um processo de verificação por um verificador acreditado de acordo com o Regulamento de Execução (UE) n.º 2018/2067, da Comissão, de 19 de dezembro de 2018, juntamente com o PMM referido no artigo 16.º e, caso aplicável, o PNC referido no artigo 12.º-C.
 
-2 - Os operadores das instalações existentes, que não pretendam efetuar o pedido referido no número anterior, bem como as instalações não elegíveis para beneficiar de atribuição de licenças de emissão a título gratuito referidas no n.º 3 do artigo anterior, devem apresentar à APA, I. P., o relatório de dados de referência com os dados gerais sobre as mesmas.
+2 - Os operadores das seguintes instalações devem apresentar à APA, I. P., o relatório de dados de referência com os dados gerais sobre as:
+
+a) Instalações existentes, que não pretendam efetuar o pedido referido no número anterior;
+
+b) Instalações não elegíveis para beneficiar de atribuição de licenças de emissão a título gratuito nos termos da alínea a) do n.º 3 do artigo 12.º;
+
+c) Instalações de incineração de resíduos urbanos com uma potência térmica nominal total superior a 20 MW, abrangidas pela atividade n.º 1 do anexo ii ao presente decreto-lei referente à combustão de combustíveis, para efeitos dos artigos 10.º-A, 10.º-B e 32.º e dos n.os 1 e 2 do artigo 33.º
 
 3 - Para efeitos do disposto nos números anteriores, devem ser utilizados os modelos fornecidos pela Comissão Europeia e disponibilizados pela APA, I. P., no respetivo sítio na Internet.
 
@@ -15,3 +21,5 @@
 7 - A APA, I. P., após confirmação da boa instrução do pedido, procede à notificação dos elementos relevantes do pedido à Comissão Europeia nos termos do artigo 15.º
 
 8 - Apenas podem ser atribuídas licenças de emissão a título gratuito aos operadores das instalações que tenham apresentado à APA, I. P., os elementos referidos no n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2024-898867717), em vigor a partir de 2024-12-09.

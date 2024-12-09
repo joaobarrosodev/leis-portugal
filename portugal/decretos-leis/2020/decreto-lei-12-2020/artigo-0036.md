@@ -1,6 +1,6 @@
 ###### Artigo 36.º — Penalização por emissões excedentárias
 
-1 - O operador que não devolva, até 30 de abril de cada ano civil, as licenças de emissão correspondentes às emissões verificadas no ano anterior, fica sujeito ao pagamento de uma penalização pelas emissões excedentárias de (euro) 100,00 por cada tonelada de CO(índice 2) equivalente emitida pela instalação relativamente à qual não devolveu licenças.
+1 - O operador que não devolva, até 30 de setembro de cada ano civil, as licenças de emissão correspondentes às emissões verificadas no ano anterior, tal como comunicadas nos termos do n.º 3 do artigo 32.º, ou estimadas nos termos dos n.os 1 ou 7 do artigo 33.º-A, consoante aplicável, fica sujeito ao pagamento de uma penalização, pelas emissões excedentárias, de € 100,00 por cada tonelada de CO2 equivalente emitida, pela instalação relativamente à qual não devolveu as licenças.
 
 2 - O pagamento da penalização prevista no número anterior não dispensa o operador da obrigação de devolver uma quantidade de licenças de emissão equivalente às emissões excedentárias por ocasião da devolução das licenças de emissão relativas ao ano civil subsequente.
 
@@ -15,3 +15,5 @@
 7 - Caso o pagamento não seja efetuado no prazo previsto no número anterior, compete à AT, nos termos do Código de Procedimento e de Processo Tributário, promover a cobrança coerciva da dívida, servindo de título executivo a certidão passada para o efeito pela APA, I. P., submetida através da plataforma eletrónica da AT.
 
 8 - O produto da penalização prevista no presente artigo é repartido nos termos do n.º 4 do artigo 22.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2024-898867717), em vigor a partir de 2024-12-09.

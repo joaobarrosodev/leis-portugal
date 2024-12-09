@@ -1,10 +1,10 @@
 ###### Artigo 3.º — Definições
 
-Para efeitos do presente decreto-lei, entende-se por:
+Sem prejuízo do disposto no artigo 33.º-B, para efeitos do presente decreto-lei, entende-se por:
 
 a) «Combustão», qualquer oxidação de combustíveis, independentemente da forma de utilização da energia térmica, elétrica ou mecânica produzida por esse processo e quaisquer outras atividades diretamente associadas, incluindo a depuração de efluentes gasosos;
 
-b) «Emissão», a libertação de GEE na atmosfera a partir de fontes existentes numa instalação;
+b) «Emissão», a libertação de GEE a partir de fontes existentes numa instalação;
 
 c) «Gases com efeito de estufa (GEE)», os gases referidos no anexo I ao presente decreto-lei, e outros constituintes gasosos da atmosfera, tanto naturais como antropogénicos, que absorvem e reemitem radiação infravermelha;
 
@@ -30,7 +30,7 @@ i) «Período de atribuição», o período de cinco anos, com início a 1 de ja
 
 j) «Plano Metodológico de Monitorização (PMM)», o plano metodológico de monitorização dos níveis de atividade emitido de acordo com o disposto nos artigos 16.º e 17.º;
 
-k) «Produtor de eletricidade», uma instalação que, a partir de 1 de janeiro de 2005, produza eletricidade para venda a terceiros e na qual não seja desenvolvida qualquer atividade enumerada no anexo II ao presente decreto-lei para além da «combustão de combustíveis»;
+k) [Revogada.]
 
 l) «Público», uma ou mais pessoas singulares ou coletivas, incluindo associações, organizações ou grupos de pessoas;
 
@@ -40,8 +40,12 @@ n) «Sobrecusto da produção da cogeração renovável na sua fração renováv
 
 o) «Subinstalação», os fatores de produção, resultados e emissões correspondentes, aos quais se aplica uma abordagem específica para a determinação da quantidade de licenças de emissão a título gratuito;
 
-p) «Título de emissão de gases com efeito de estufa (TEGEE)», o título emitido de acordo com o disposto no capítulo II e que faz parte integrante do Título Único Ambiental;
+p) «Título de emissão de gases com efeito de estufa (TEGEE)», o título emitido de acordo com o disposto no capítulo ii e que faz parte integrante do Título Único Ambiental (TUA);
 
-q) «Tonelada equivalente de dióxido de carbono», uma tonelada métrica de CO(índice 2) ou uma quantidade de outro gás com efeito de estufa referido no anexo I ao presente decreto-lei, com um potencial de aquecimento global equivalente.
+q) «Tonelada equivalente de dióxido de carbono», uma tonelada métrica de CO(índice 2) ou uma quantidade de outro gás com efeito de estufa referido no anexo I ao presente decreto-lei, com um potencial de aquecimento global equivalente;
 
-> Nota: [Artigo 9.º, Decreto-Lei n.º 101/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2024-898867717) O disposto na alínea k) do presente artigo produz efeitos até 31 de dezembro de 2025.
+r) «Plano de Neutralidade Climática (PNC)», o plano de neutralidade climática estabelecido pelo operador de acordo com o disposto no artigo 12.º-C.
+
+> Nota: [Artigo 9.º, Decreto-Lei n.º 101/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2024-898867717) O disposto na alínea k) do presente artigo, na sua redação atual, produz efeitos até 31 de dezembro de 2025.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2024-898867717), em vigor a partir de 2024-12-09.
