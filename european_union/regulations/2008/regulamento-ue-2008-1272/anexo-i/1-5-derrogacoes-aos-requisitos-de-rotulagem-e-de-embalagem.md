@@ -1,14 +1,8 @@
 #### 1.5. Derrogações aos requisitos de rotulagem e de embalagem
 
-1.5.1.1. Nos casos em que se aplica o n.º 1 do artigo 29.º, podem ser facultados por uma das seguintes formas os elementos do rótulo a que se refere o artigo 17.º:
+1.5.1.1. Nos casos em que se aplica o artigo 29.º, n.º 1, os elementos do rótulo a que se refere o artigo 17.º podem ser facultados numa etiqueta solta ou numa embalagem exterior.
 
-a) Em rótulos desdobráveis; ou
-
-b) Em etiquetas soltas; ou
-
-c) Numa embalagem exterior.
-
-1.5.1.2. O rótulo de qualquer embalagem interior deve conter pelo menos os pictogramas de perigo, o identificador do produto referido no artigo 18.º e o nome e número de telefone do fornecedor da substância ou mistura.
+1.5.1.2. Nos casos em que se aplica o ponto 1.5.1.1, o rótulo de qualquer embalagem interior deve conter, pelo menos, os pictogramas de perigo, a palavra-sinal, o identificador do produto a que se refere o artigo 18.º, n.º 2, no caso das substâncias, ou o nome comercial ou designação referido no artigo 18.º, n.º 3, alínea a), no caso das misturas, e o nome e número de telefone dos fornecedores da substância ou mistura.
 
 1.5.2.1.1. As advertências de perigo e as recomendações de prudência associadas às categorias de perigo a seguir enumeradas podem ser omitidas dos elementos do rótulo exigidos pelo artigo 17.º quando:
 
@@ -80,13 +74,35 @@ c) A embalagem solúvel esteja contida numa embalagem exterior que preencha inte
 
 1.5.2.3. O ponto 1.5.2.2 não se aplica às substâncias ou misturas abrangidas pelo âmbito de aplicação das Directivas 91/414/CEE ou 98/8/CE.
 
-1.5.2.4.1. Os elementos do rótulo exigidos pelo artigo 17.º podem ser omitidos da embalagem interior, nos casos em que:
+1.5.2.4.1. Os elementos do rótulo exigidos pelo artigo 17.º podem ser omitidos da embalagem interior nos casos em que o conteúdo da embalagem interior não ultrapasse 10 ml e se verifique qualquer uma das seguintes condições:
 
-a) O conteúdo da embalagem interior não ultrapasse 10 ml;
+a) A substância ou mistura é colocada no mercado para fornecimento a um distribuidor ou utilizador a jusante para fins de investigação científica e desenvolvimento ou para análise de controlo da qualidade e a embalagem interior está contida numa embalagem exterior que preenche os requisitos previstos no artigo 17.º;
 
-b) A substância ou mistura é colocada no mercado para fornecimento a um distribuidor ou a um utilizador a jusante para investigação e desenvolvimento científicos ou para análise de controlo de qualidade; e
+b) A substância ou mistura não necessita de rotulagem em conformidade com a parte 1 ou 2 do anexo II, nem está classificada em nenhuma das seguintes classes e categorias de perigo:
 
-c) A embalagem interior esteja contida numa embalagem exterior que preencha os requisitos do artigo 17.º.
+i) toxicidade aguda, todas as categorias,
+
+ii) toxicidade para órgãos-alvo específicos — exposição única, categorias 1 e 2,
+
+iii) toxicidade para órgãos-alvo específicos — exposição repetida, todas as categorias,
+
+iv) corrosão cutânea, categoria 1, todas as subcategorias,
+
+v) lesões oculares graves, categoria 1,
+
+vi) sensibilização respiratória, todas as categorias,
+
+vii) perigo de aspiração.
+
+viii) mutagenicidade em células germinativas, todas as categorias,
+
+ix) carcinogenicidade, todas as categorias,
+
+x) toxicidade reprodutiva, todas as categorias,
+
+xi) desregulação endócrina para a saúde humana, todas as categorias;
+
+c) A substância ou mistura exige uma rotulagem em conformidade com a parte 1 ou 2 do anexo II, mas não está classificada em nenhuma das classes e categorias de perigo referidas na alínea b) do presente ponto e tem uma embalagem interior contida numa embalagem exterior que preenche os requisitos previstos no artigo 17.º.
 
 1.5.2.4.2. Não obstante o disposto nos pontos 1.5.1.2 e 1.5.2.4.1, o rótulo da embalagem interior deve conter o identificador do produto e, se for caso disso, os pictogramas de perigo «GHS01», «GHS05», «GHS06» e/ou «GHS08». Sempre que forem indicados mais de dois pictogramas, «GHS06» e «GHS08» poderão prevalecer sobre «GHS01» e «GHS05».
 

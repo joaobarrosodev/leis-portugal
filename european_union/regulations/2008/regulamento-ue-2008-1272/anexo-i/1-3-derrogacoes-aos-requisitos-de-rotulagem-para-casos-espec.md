@@ -23,3 +23,5 @@ Quanto à aplicação do ponto 3.10.4, não é necessário que este perigo const
 Os explosivos, referidos no ponto 2.1, colocados no mercado com o objectivo de produzir um efeito explosivo ou pirotécnico devem ser rotulados e embalados em conformidade com os requisitos aplicáveis unicamente a explosivos.
 
 Para as substâncias ou misturas classificadas como corrosivas para os metais, mas não classificadas como corrosão cutânea ou lesões oculares graves (Categoria 1), que se encontrem em estado acabado e embaladas para utilização pelos consumidores, não é exigido no rótulo o pictograma de perigo GHS05.
+
+No caso de munições que sejam substâncias ou misturas e que sejam disparadas por arma de fogo, os elementos do rótulo podem ser facultados na embalagem intermédia, em vez da embalagem interior, ou, na ausência de embalagem intermédia, na embalagem exterior.

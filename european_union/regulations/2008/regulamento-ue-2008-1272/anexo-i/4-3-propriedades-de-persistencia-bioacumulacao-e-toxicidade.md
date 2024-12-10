@@ -1,4 +1,4 @@
-#### 4.3. Propriedades persistentes, bioacumuláveis e tóxicas ou muito persistentes e muito bioacumuláveis
+#### 4.3. Propriedades de persistência, bioacumulação e toxicidade ou muita persistência e muita bioacumulação
 
 4.3.1.1. Para efeitos do ponto 4.3, entende-se por:
 
@@ -52,19 +52,19 @@ As informações utilizadas na avaliação das propriedades PBT/mPmB devem basea
 
 No processo de identificação, devem ter-se igualmente em conta as propriedades PBT/mPmB dos constituintes, dos aditivos ou das impurezas pertinentes da substância e dos produtos de transformação ou degradação pertinentes.
 
-Esta classe de perigo [propriedades persistentes, bioacumuláveis e tóxicas (PBT) ou muito persistentes e muito bioacumuláveis (mPmB)] aplica-se a todas as substâncias orgânicas, incluindo as organometálicas.
+Esta classe de perigo [ [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) propriedades de persistência, bioacumulação e toxicidade (PBT) ou muita persistência e muita bioacumulação**◄** (mPmB)] aplica-se a todas as substâncias orgânicas, incluindo as organometálicas.
 
 As informações indicadas nos pontos 4.3.2.3.1, 4.3.2.3.2 e 4.3.2.3.3 devem ser tidas em conta na avaliação das propriedades P, mP, B, mB e T.
 
 Para a avaliação das propriedades P ou mP, devem ser tidas em conta as seguintes informações:
 
-a) Resultados de simulação da degradação em águas de superfície;
+a) [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) Resultados de ensaios de simulação;**◄** da degradação em águas de superfície;
 
-b) Resultados de simulação da degradação no solo;
+b) [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) Resultados de ensaios de simulação;**◄** da degradação no solo;
 
-c) Resultados de simulação da degradação em sedimentos;
+c) [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) Resultados de ensaios de simulação;**◄** da degradação em sedimentos;
 
-d) Outros dados, por exemplo provenientes de estudos de campo ou de estudos de monitorização, desde que as suas adequação e fiabilidade possam ser demonstradas com razoabilidade.
+d) Outros dados, por exemplo provenientes de estudos de campo ou de estudos de monitorização, [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) desde que a sua adequação e a sua fiabilidade**◄** possam ser demonstradas com razoabilidade.
 
 Para a avaliação das propriedades B ou mB, devem ser tidas em conta as seguintes informações:
 
@@ -110,15 +110,15 @@ a) Estudos *in vivo* ou outros estudos (por exemplo, estudos *in vitro* ou *in s
 
 b) Informações obtidas com a aplicação da abordagem por categorias (agrupamento, referências cruzadas);
 
-c) Dados de substâncias análogas com relações estrutura-atividade (SAR) que forneçam informações sobre as propriedades P, mP, B, mB e T;
+c) Dados de [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) substâncias análogas com base em relações estrutura-atividade (SAR)**◄** que forneçam informações sobre as propriedades P, mP, B, mB e T;
 
 d) Resultados da monitorização e modelização;
 
-e) Experiência com seres humanos, como dados profissionais e provenientes de bases de dados sobre acidentes;
+e) Experiência sobre efeitos em seres humanos, como dados ocupacionais e provenientes de bases de dados sobre acidentes;
 
 f) Estudos epidemiológicos e clínicos;
 
-g) Observações, estudos publicados e revistos por pares e relatórios de casos bem documentados;
+g) Relatórios de casos bem documentados, estudos publicados e revistos por pares e observações;
 
 h) Quaisquer outros dados aceitáveis.
 
@@ -128,7 +128,7 @@ a) Indício de propriedades de persistência ou muita persistência:
 
 i) resultados de ensaios de biodegradabilidade rápida;
 
-ii) resultados de outros ensaios de despistagem da degradação (ensaio melhorado de biodegradabilidade elevada, ensaios de biodegradabilidade intrínseca);
+ii) resultados de outros ensaios de despistagem da degradação [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) (por exemplo, ensaio melhorado de biodegradabilidade rápida, ensaios de biodegradabilidade intrínseca);**◄**
 
 iii) resultados obtidos a partir de modelos de biodegradação (Q)SAR bem desenvolvidos e fiáveis;
 
@@ -142,7 +142,7 @@ ii) outros dados cuja adequação e fiabilidade possam ser demonstradas com razo
 
 c) Indício de propriedades de toxicidade:
 
-i) toxicidade a curto prazo em ambiente aquático (por exemplo, resultados de ensaios de toxicidade aguda em invertebrados, plantas aquáticas ou peixes, ensaios de toxicidade aguda *in vitro* em linhagens celulares de peixes);
+i) toxicidade a curto prazo em ambiente aquático [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) (por exemplo, resultados de ensaios de toxicidade aguda em invertebrados, algas ou plantas aquáticas ou peixes, ensaios de toxicidade aguda *in vitro* em linhagens celulares de peixes)**◄**;
 
 ii) outros dados cuja adequação e fiabilidade possam ser demonstradas com razoabilidade.
 

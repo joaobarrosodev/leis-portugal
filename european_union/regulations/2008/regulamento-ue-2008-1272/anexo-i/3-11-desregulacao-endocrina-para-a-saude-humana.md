@@ -48,13 +48,13 @@ b) a relevância da conceção dos estudos, no que se refere à apreciação dos
 
 c) A qualidade e a coerência dos dados, tendo em conta o padrão e a consistência dos resultados num mesmo estudo e entre estudos de conceção semelhante, assim como entre espécies diferentes;
 
-d) Os estudos sobre a via de exposição e os estudos toxicocinéticos e de metabolismo;
+d) A via de exposição e estudos toxicocinéticos e de metabolismo;
 
-e) O conceito de dose(concentração)-limite, bem como as orientações internacionais sobre doses (concentrações) máximas recomendadas e sobre a apreciação dos efeitos de confundimento decorrentes da toxicidade excessiva.
+e) O conceito de dose(concentração)-limite, bem como as orientações internacionais sobre doses (concentrações) máximas recomendadas e sobre [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) a apreciação dos efeitos pouco claros decorrentes da toxicidade excessiva.**◄**
 
 3.11.2.3.3. Utilizando uma ponderação da suficiência da prova, a ligação entre a atividade endócrina e os efeitos adversos deve ser estabelecida com base na plausibilidade biológica, que deve ser determinada à luz dos conhecimentos científicos disponíveis. A relação biologicamente plausível não precisa de ser demonstrada com dados específicos da substância.
 
-3.11.2.3.4. Recorrendo a uma ponderação da suficiência da prova, as provas tidas em conta para a classificação de uma substância como desregulador endócrino para o ambiente referido no ponto 4.2 devem ser tidas em conta ao avaliar a classificação da substância como desregulador endócrino para a saúde humana nos termos do ponto 3.11.
+3.11.2.3.4. Recorrendo a uma ponderação da suficiência da prova, [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) as provas tidas em conta para a classificação de uma substância como desregulador endócrino para o ambiente referidas no ponto 4.2**◄** devem ser tidas em conta ao avaliar a classificação da substância como desregulador endócrino para a saúde humana nos termos do ponto 3.11.
 
 A partir de 1 de maio de 2025, o mais tardar, as substâncias devem ser classificadas de acordo com os critérios estabelecidos nos pontos 3.11.2.1 a 3.11.2.3.
 
@@ -70,7 +70,7 @@ No entanto, não é obrigatório reclassificar em conformidade com os critérios
 
 Nota: Os limites de concentração constantes do quadro aplicam-se a sólidos e líquidos (p/p) e a gases (v/v).
 
-Nota 1: Se um desregulador endócrino para a saúde humana da categoria 2 estiver presente na mistura, enquanto ingrediente, numa concentração ≥ 0,1 %, será disponibilizada, a pedido, uma FDS.
+Nota 1: Se um desregulador endócrino para a saúde humana da categoria 2 estiver presente na mistura, enquanto ingrediente, numa concentração ≥ 0,1 %, será disponibilizada, a pedido, [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) uma FDS da mistura.**◄**
 
 3.11.3.2.1. A classificação de misturas deve basear-se nos dados de ensaios disponíveis relativos aos componentes individuais da mistura, sendo utilizados limites de concentração no caso dos componentes classificados como desreguladores endócrinos para a saúde humana. Caso-a-caso, podem utilizar-se para a classificação dados de ensaios sobre a mistura como um todo, se permitirem demonstrar uma perturbação endócrina para a saúde humana que a avaliação baseada nos componentes individuais não tenha permitido estabelecer. Nesses casos, deve demonstrar-se que os resultados dos ensaios respeitantes à mistura como um todo são concludentes, tendo em conta a dose (concentração) e outros fatores, tais como duração, observações, sensibilidade e análise estatística dos sistemas de ensaio. Deverá conservar-se a documentação adequada de apoio, que será disponibilizada, a pedido, para efeitos de revisão.
 

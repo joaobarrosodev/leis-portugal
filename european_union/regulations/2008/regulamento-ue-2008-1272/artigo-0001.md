@@ -20,13 +20,15 @@ c) A previsão da obrigação de os fabricantes e importadores de substâncias n
 
 d) O estabelecimento de uma lista de substâncias com as respectivas classificações e elementos de rotulagem harmonizados ao nível comunitário, na Parte 3 do Anexo VI;
 
-e) O estabelecimento de um inventário da classificação e rotulagem das substâncias, composto por todas as notificações, apresentações e classificações e elementos de rotulagem harmonizados referidos nas alíneas c) e d).
+e) O estabelecimento de um inventário da classificação e rotulagem das substâncias, composto por todas as notificações, apresentações e classificações e elementos de rotulagem harmonizados referidos nas alíneas c) e d);
+
+f) A previsão da obrigação de os utilizadores a jusante, importadores e distribuidores a que se refere o artigo 45.º, n.^os^ 1-B e 1-C, apresentarem informações relevantes para uma resposta de emergência adequada na área da saúde aos organismos nomeados em conformidade com o anexo VIII.
 
 2.
 
 O presente regulamento não se aplica:
 
-a) Às substâncias e misturas radioactivas abrangidas pelo âmbito de aplicação da Directiva 96/29/Euratom do Conselho, de 13 de Maio de 1996, que fixa as normas de segurança de base relativas à protecção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes ([^1^](http://publications.europa.eu/resource/cellar/c6b6a31d-8359-11ee-99ba-01aa75ed71a1.0017.02/DOC_2#E0001));
+a) Às substâncias e misturas radioactivas abrangidas pelo âmbito de aplicação da Directiva 96/29/Euratom do Conselho, de 13 de Maio de 1996, que fixa as normas de segurança de base relativas à protecção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes ([^1^](http://publications.europa.eu/resource/cellar/cb1564d6-dd9f-11ef-be2a-01aa75ed71a1.0005.02/DOC_1#E0001));
 
 b) Às substâncias e misturas que sejam objecto de controlo aduaneiro, desde que não sejam objecto de qualquer tratamento ou transformação, e que se encontrem em armazenagem temporária, numa zona franca ou num entreposto franco tendo em vista a sua reexportação, ou em trânsito;
 
@@ -34,7 +36,7 @@ c) Às substâncias intermédias não isoladas;
 
 d) Às substâncias e misturas destinadas a actividades de investigação e desenvolvimento não colocadas no mercado, desde que sejam utilizadas em condições controladas de acordo com a legislação comunitária relativa ao ambiente e ao local de trabalho.
 
-3. Os resíduos, tal como definidos na Directiva 2006/12/CE do Parlamento Europeu e do Conselho, de 5 de Abril de 2006, relativa aos resíduos ([^2^](http://publications.europa.eu/resource/cellar/c6b6a31d-8359-11ee-99ba-01aa75ed71a1.0017.02/DOC_2#E0002)), não constituem substâncias, misturas nem artigos na acepção do artigo 2.º do presente regulamento.
+3. Os resíduos, tal como definidos na Directiva 2006/12/CE do Parlamento Europeu e do Conselho, de 5 de Abril de 2006, relativa aos resíduos ([^2^](http://publications.europa.eu/resource/cellar/cb1564d6-dd9f-11ef-be2a-01aa75ed71a1.0005.02/DOC_1#E0002)), não constituem substâncias, misturas nem artigos na acepção do artigo 2.º do presente regulamento.
 
 4. Os Estados-Membros podem prever derrogações do presente regulamento em casos específicos, no que se refere a determinadas substâncias ou misturas, quando necessário para os seus interesses em matéria de defesa.
 

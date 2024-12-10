@@ -2,17 +2,17 @@
 
 A submissão de informações aos organismos nomeados em conformidade com o artigo 45.º deve respeitar o formato a fornecer pela Agência. O formato de submissão deve considerar os seguintes elementos:
 
-*Identificador do produto*
-
-— O nome ou nomes comerciais completos do produto (no caso de uma submissão agrupada, todos os identificadores do produto devem ser enumerados)
-
-— Outros nomes, sinónimos
+— Nome ou nomes comerciais completos do produto, incluindo, se for caso disso, o(s) nome(s) de marca, o nome do produto e as variantes do nome, conforme constem do rótulo, sem abreviaturas nem símbolos não alfanuméricos, de modo a permitir a identificação específica do produto
 
 — Identificador(es) único(s) de fórmula (UFI)
 
-— Outros identificadores (número de autorização, códigos de produtos da empresa)
+— Outros identificadores (número da autorização, códigos de produto da empresa)
 
-*Dados do transmitente e do ponto de contacto*
+— No caso de submissão agrupada, devem ser enumerados todos os identificadores de produto.
+
+— Nome e descrição do produto da fórmula-padrão, conforme especificados na parte D (se aplicável)
+
+— Nome do combustível, conforme especificado na parte B, quadro 3 (se aplicável)
 
 — Nome
 
@@ -22,13 +22,11 @@ A submissão de informações aos organismos nomeados em conformidade com o arti
 
 — Endereço de correio eletrónico
 
-*Dados de contacto para acesso rápido a informações adicionais sobre o produto (24 horas por dia/7 dias por semana). Apenas para submissões reduzidas.*
-
 — Nome
 
-— Número de telefone (acessível 24 horas por dia/7 dias por semana)
+— Número de telefone (acessível 24 horas por dia/sete dias por semana)
 
-— Endereço eletrónico
+— Endereço de correio eletrónico
 
 *Classificação da mistura e elementos do rótulo*
 
@@ -60,8 +58,6 @@ A submissão de informações aos organismos nomeados em conformidade com o arti
 
 — Utilizações (pelos consumidores, profissional, industrial)
 
-*Identificação dos componentes de misturas*
-
 — Nome químico/comercial dos componentes
 
 — Número CAS (quando aplicável)
@@ -70,16 +66,12 @@ A submissão de informações aos organismos nomeados em conformidade com o arti
 
 — UFI (quando aplicável)
 
-*Nome dos grupos de componentes intermutáveis (quando aplicável)*
-
-*Concentração e gamas de concentração dos componentes de misturas*
+— Nome e descrição do produto da fórmula-padrão (quando aplicável)
 
 — Concentração exata ou gama de concentração
 
-*Classificação dos componentes de misturas*
-
 — Classificação de perigo (quando aplicável)
 
-— Elementos de identificação adicionais (quando aplicável e se for pertinente para a resposta de emergência na área da saúde)
+— Identificadores adicionais (quando aplicável e se for pertinente para a resposta de emergência na área da saúde)
 
-*Lista de acordo com a parte B, ponto 3.1, quinto parágrafo (quando aplicável)*
+*Lista prevista na parte B, ponto 3.1, quinto parágrafo (quando aplicável)*

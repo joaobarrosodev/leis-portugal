@@ -1,10 +1,10 @@
-#### 4.4. Propriedades persistentes, móveis e tóxicas ou muito persistentes e muito móveis
+#### 4.4. Propriedades de persistência, mobilidade e toxicidade ou muita persistência e muita mobilidade
 
 «PMT», uma substância ou mistura persistente, móvel e tóxica que satisfaz os critérios de classificação estabelecidos no ponto 4.4.2.1.
 
 «mPmM», uma substância ou mistura muito persistente e muito móvel que satisfaz os critérios de classificação estabelecidos no ponto 4.4.2.2.
 
-«log Koc», o logaritmo comum do coeficiente de partição carbono orgânico/água (isto é, Koc).
+«log Koc », o logaritmo comum do coeficiente de partição carbono orgânico/água (isto é, Koc).
 
 — Propriedades PMT e,
 
@@ -60,19 +60,19 @@ As informações indicadas nos pontos 4.4.2.3.1, 4.4.2.3.2 e 4.4.2.3.3 devem ser
 
 Para a avaliação das propriedades de persistência ou muita persistência, devem ser tidas em conta as seguintes informações:
 
-a) Resultados de simulação da degradação em águas de superfície;
+a) [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) Resultados de ensaios de simulação;**◄** da degradação em águas de superfície;
 
-b) Resultados de simulação da degradação no solo;
+b) [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) Resultados de ensaios de simulação;**◄** da degradação no solo;
 
-c) Resultados de simulação da degradação em sedimentos;
+c) [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) Resultados de ensaios de simulação;**◄** da degradação em sedimentos;
 
 d) Outros dados – por exemplo provenientes de estudos de campo ou de estudos de monitorização – cuja adequação e fiabilidade possam ser demonstradas com razoabilidade.
 
 Para a avaliação das propriedades M ou mM, devem ser tidas em conta as seguintes informações:
 
-a) Resultados dos ensaios de adsorção/dessorção;
+a) Resultados de ensaios de adsorção/dessorção;
 
-b) Outros dados — por exemplo provenientes de estudos de campo ou de estudos de monitorização — cuja adequação e fiabilidade possam ser demonstradas com razoabilidade.
+b) Outros dados — [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) por exemplo provenientes de estudos de lixiviação, de campo ou de monitorização**◄** — cuja adequação e fiabilidade possam ser demonstradas com razoabilidade.
 
 Para a avaliação das propriedades T, devem ser tidas em conta as seguintes informações:
 
@@ -118,7 +118,7 @@ a) Indício de propriedades de persistência ou muita persistência:
 
 i) resultados de ensaios de biodegradabilidade rápida;
 
-ii) resultados de outros ensaios de despistagem da degradação (ensaio melhorado de biodegradabilidade elevada, ensaios de biodegradabilidade intrínseca);
+ii) resultados de outros ensaios de despistagem da degradação [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) (por exemplo, ensaio melhorado de biodegradabilidade rápida, ensaios de biodegradabilidade intrínseca)**◄**;
 
 iii) resultados obtidos a partir de modelos de biodegradação (Q)SAR bem desenvolvidos e fiáveis;
 
@@ -132,7 +132,7 @@ ii) outros dados cuja adequação e fiabilidade possam ser demonstradas com razo
 
 c) Informações pertinentes para as propriedades T:
 
-i) toxicidade a curto prazo em ambiente aquático (por exemplo, resultados de ensaios de toxicidade aguda em invertebrados, plantas aquáticas ou peixes, ensaios de toxicidade aguda *in vitro* em linhagens celulares de peixes);
+i) toxicidade a curto prazo em ambiente aquático [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) (por exemplo, resultados de ensaios de toxicidade aguda em invertebrados, algas ou plantas aquáticas ou peixes, ensaios de toxicidade aguda *in vitro* em linhagens celulares de peixes)**◄**;
 
 ii) outros dados cuja adequação e fiabilidade possam ser demonstradas com razoabilidade.
 

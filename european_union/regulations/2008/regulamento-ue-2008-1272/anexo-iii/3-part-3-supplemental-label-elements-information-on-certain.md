@@ -1,4 +1,4 @@
-### 3. Part 3: supplemental label elements/information on certain [►M2](http://publications.europa.eu/resource/celex/32011R0286) substances and ◄ mixtures
+### 3. Part 3: supplemental label elements/information on certain [►M2](http://publications.europa.eu/resource/celex/32011R0286) —————◄ mixtures
 
 | EUH 201/ 201A | Língua |  |
 | --- | --- | --- |

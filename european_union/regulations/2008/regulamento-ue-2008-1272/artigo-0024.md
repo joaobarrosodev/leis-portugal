@@ -1,10 +1,14 @@
-###### Artigo 24.º — Pedido de utilização de um nome químico alternativo
+###### Artigo 24.º
+
+Pedido de utilização de um nome químico alternativo
 
 1. O fabricante, importador ou utilizador a jusante de uma substância contida numa mistura pode apresentar à Agência um pedido de utilização de um nome químico alternativo que se refira à substância contida na mistura quer por um nome que identifique os principais grupos químicos funcionais, quer por uma designação alternativa, se puder demonstrar que a revelação, no rótulo ou na ficha de dados de segurança, da identidade química dessa substância compromete a confidencialidade da sua actividade profissional, em especial os seus direitos de propriedade intelectual, e se a substância preencher os critérios previstos na parte 1 do anexo I.
 
-2. Todos os pedidos referidos no n.º 1 do presente artigo são efectuados no formato a que se refere o artigo 111.º do Regulamento (CE) n.º 1907/2006 e são acompanhados de uma taxa.
+2.
 
-A importância da taxa é determinada pela Comissão nos termos do n.º 2 do artigo 54.º do presente regulamento.
+Todos os pedidos referidos no n.º 1 do presente artigo são efectuados no formato a que se refere o artigo 111.º do Regulamento (CE) n.º 1907/2006 e são acompanhados de uma taxa.
+
+A importância da taxa é determinada pela Comissão por meio de atos de execução. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 54.º, n.º 2, do presente regulamento.
 
 Deve ser fixada uma taxa reduzida para as PME.
 

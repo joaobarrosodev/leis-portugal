@@ -84,4 +84,12 @@ b) Menos que a maioria ponderal simples de moléculas com a mesma massa molecula
 
 36) «Embalagem», um ou mais receptáculos e outros componentes ou materiais necessários para que os receptáculos desempenhem a sua função de contenção e outras funções de segurança;
 
-37) «Embalagem intermédia», a embalagem colocada entre a embalagem interior ou os artigos e a embalagem exterior.
+37) «Embalagem intermédia», a embalagem colocada entre a embalagem interior ou os artigos e a embalagem exterior;
+
+38. «Estimativa de toxicidade aguda», valores numéricos utilizados para classificar substâncias e misturas numa das quatro categorias de perigo de toxicidade aguda com base na exposição por via oral, cutânea ou inalatória;
+
+39. «Suporte de dados», um símbolo de código de barras linear, um símbolo bidimensional ou outro meio de captura automática de dados de identificação que possa ser lido por um dispositivo;
+
+40. «Recarga», uma operação pela qual um consumidor ou um utilizador profissional enche uma embalagem com uma substância ou mistura perigosa disponibilizada por um fornecedor no decurso de uma atividade comercial, a título oneroso ou gratuito;
+
+41. «Estação de recarga», um local onde o fornecedor disponibiliza aos consumidores ou utilizadores profissionais substâncias ou misturas perigosas que podem ser adquiridas através de uma recarga, seja manualmente ou mediante equipamento automático ou semiautomático.

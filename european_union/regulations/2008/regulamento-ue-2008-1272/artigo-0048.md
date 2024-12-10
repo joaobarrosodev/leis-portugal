@@ -2,10 +2,10 @@
 
 Publicidade
 
-1. A publicidade às substâncias classificadas como perigosas deve mencionar as classes ou categorias de perigo em causa.
+1. A publicidade às substâncias classificadas como perigosas deve indicar, conforme aplicável, os pictogramas de perigo, as palavras-sinal, as advertências de perigo e as advertências EUH suplementares constantes do anexo II. A publicidade a essas substâncias destinadas à venda ao público em geral deve ainda indicar: “Siga sempre as informações constantes do rótulo do produto.”.
 
-2.
+2. A publicidade às misturas classificadas como perigosas ou abrangidas pelo artigo 25.º, n.º 6, deve indicar os pictogramas de perigo, as palavras-sinal, as advertências de perigo e as advertências EUH suplementares constantes do anexo II. A publicidade a essas misturas destinadas à venda ao público em geral deve ainda indicar: “Siga sempre as informações constantes do rótulo do produto.”.
 
-Toda a publicidade em relação a misturas classificadas como perigosas ou abrangidas pelo n.º 6 do artigo 25.º que permita à população em geral celebrar um contrato de compra sem que antes tenha visto o rótulo deve mencionar o tipo ou os tipos de perigos indicados no rótulo.
+3. A publicidade às substâncias ou misturas classificadas como perigosas não deve conter menções que não devam figurar no rótulo ou na embalagem dessas substâncias ou misturas em conformidade com o artigo 25.º, n.º 4.
 
-O primeiro parágrafo não prejudica as disposições da Directiva 97/7/CE do Parlamento Europeu e do Conselho, de 20 de Maio de 1997, relativa à protecção dos consumidores em matéria de contratos à distância ([^4^](http://publications.europa.eu/resource/cellar/c6b6a31d-8359-11ee-99ba-01aa75ed71a1.0017.02/DOC_2#E0005)).
+4. Em derrogação dos n.^os^ 1 e 2, os pictogramas de perigo e as palavras-sinal podem ser omitidos se a publicidade não for visual.

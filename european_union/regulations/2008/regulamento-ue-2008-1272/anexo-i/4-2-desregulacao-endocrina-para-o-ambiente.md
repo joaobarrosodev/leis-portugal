@@ -32,7 +32,7 @@ Sempre que existam provas concludentes de que os efeitos adversos identificados 
 
 4.2.2.3.1. A classificação como desregulador endócrino para o ambiente faz-se com base numa avaliação da ponderação total da suficiência da prova utilizando os pareceres de peritos (ver ponto 1.1.1). Isto significa que são ponderadas em conjunto todas as informações disponíveis sobre a determinação da desregulação endócrina para o ambiente, nomeadamente:
 
-a) Estudos *in vivo* ou outros estudos (por exemplo, estudos *in vitro* ou *in silico*) preditivos de efeitos adversos, de atividade endócrina ou de uma ligação biologicamente plausível em ou animais;
+a) Estudos *in vivo* ou outros estudos (por exemplo, estudos *in vitro* ou *in silico*) preditivos de efeitos adversos, de atividade endócrina ou de uma [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) ligação biologicamente plausível em animais**◄**;
 
 b) Dados de substâncias análogas que utilizam relações estrutura-atividade (SAR);
 
@@ -50,9 +50,9 @@ c) Os efeitos adversos sobre a reprodução e o crescimento/desenvolvimento e ou
 
 d) A qualidade e a coerência dos dados, tendo em conta o padrão e a consistência dos resultados num mesmo estudo e entre estudos de conceção semelhante, assim como entre espécies diferentes;
 
-e) Os estudos sobre a via de exposição e os estudos toxicocinéticos e de metabolismo;
+e) A via de exposição e estudos toxicocinéticos e de metabolismo;
 
-f) O conceito de dose(concentração)-limite, bem como as orientações internacionais sobre doses (concentrações) máximas recomendadas e sobre a apreciação dos efeitos de confundimento decorrentes da toxicidade excessiva;
+f) O conceito de dose(concentração)-limite, bem como as orientações internacionais sobre doses (concentrações) máximas recomendadas e sobre [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) a apreciação dos efeitos pouco claros decorrentes da toxicidade excessiva**◄**;
 
 g) Quando disponíveis, dados de campo ou de monitorização adequados, fiáveis e representativos, ou resultados de modelos populacionais.
 
@@ -74,7 +74,7 @@ No entanto, não é obrigatório reclassificar em conformidade com os critérios
 
 Nota: Os limites de concentração constantes do quadro aplicam-se a sólidos e líquidos (p/p) e a gases (v/v).
 
-Nota 1: Se um desregulador endócrino para o ambiente da categoria 2 estiver presente na mistura, enquanto ingrediente, numa concentração ≥ 0,1 %, será disponibilizada, a pedido, uma FDS.
+Nota 1: Se um desregulador endócrino para o ambiente da categoria 2 estiver presente na mistura, enquanto ingrediente, numa concentração ≥ 0,1 %, será disponibilizada, a pedido, [**►C8**](http://publications.europa.eu/resource/celex/32023R0707R%2801%29) uma FDS da mistura.**◄**
 
 A classificação de misturas deve basear-se nos dados de ensaios disponíveis relativos aos componentes individuais da mistura, sendo utilizados limites de concentração no caso dos componentes classificados como desreguladores endócrinos para o ambiente. Caso-a-caso, podem utilizar-se para a classificação dados de ensaios sobre a mistura como um todo, se permitirem demonstrar uma perturbação endócrina para o ambiente que a avaliação baseada nos componentes individuais não tenha permitido estabelecer. Nesses casos, deve demonstrar-se que os resultados dos ensaios respeitantes à mistura como um todo são concludentes, tendo em conta a dose (concentração) e outros fatores, tais como duração, observações, sensibilidade e análise estatística dos sistemas de ensaio. Deverá conservar-se a documentação adequada de apoio, que será disponibilizada, a pedido, para efeitos de revisão.
 

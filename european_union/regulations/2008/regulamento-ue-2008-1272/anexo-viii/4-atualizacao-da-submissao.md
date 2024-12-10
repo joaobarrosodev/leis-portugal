@@ -16,6 +16,8 @@ b) alteração da concentração de um componente da mistura para além da gama 
 
 c) a concentração exata de um componente foi fornecida em conformidade com os pontos 3.4.1. ou 3.4.2. e sofreu uma alteração para além dos limites de concentração indicados no quadro 4.
 
+— se ocorrerem outras alterações a uma mistura colocada no mercado que sejam pertinentes para a resposta de emergência na área da saúde referida no artigo 45.º
+
 Em derrogação do disposto no quarto travessão do primeiro parágrafo, aplica-se o seguinte:
 
 a) a atualização da submissão de misturas com uma composição conforme com qualquer uma das fórmulas-padrão especificadas na parte D só é exigida quando a composição da mistura variar de tal modo que deixe de estar conforme com a fórmula-padrão;

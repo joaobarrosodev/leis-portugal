@@ -51,13 +51,13 @@ e) Qualquer peróxido orgânico que, nos ensaios em laboratório, não detone ne
 
 f) Qualquer peróxido orgânico que, nos ensaios em laboratório, não detone no estado de cavitação, não deflagre e reaja pouco ou nada ao aquecimento em ambiente fechado e só manifeste uma potência explosiva fraca ou nula deve definir-se como peróxido orgânico do TIPO F;
 
-g) Qualquer peróxido orgânico que, nos ensaios em laboratório, não detone no estado de cavitação, não deflagre e não reaja ao aquecimento em ambiente fechado, nem manifeste nenhuma potência explosiva, desde que seja termicamente estável, isto é, a TDAA seja de, pelo menos, 60 ºC para um pacote de 50 kg ([^9^](http://publications.europa.eu/resource/cellar/c6b6a31d-8359-11ee-99ba-01aa75ed71a1.0017.02/DOC_2#E0022)), e, no caso de misturas líquidas, seja utilizado para dessensibilização um diluente com um ponto de ebulição não inferior a 150 ºC deve definir-se como peróxido orgânico do TIPO G. Se o peróxido orgânico não for termicamente estável ou se for utilizado para dessensibilização um diluente com um ponto de ebulição inferior a 150 ºC, o peróxido orgânico deve definir-se como peróxido orgânico do TIPO F.
+g) Qualquer peróxido orgânico que, nos ensaios em laboratório, não detone no estado de cavitação, não deflagre e não reaja ao aquecimento em ambiente fechado, nem manifeste nenhuma potência explosiva, desde que seja termicamente estável, isto é, a TDAA seja de, pelo menos, 60 ºC para um pacote de 50 kg ([^12^](http://publications.europa.eu/resource/cellar/cb1564d6-dd9f-11ef-be2a-01aa75ed71a1.0005.02/DOC_1#E0025)), e, no caso de misturas líquidas, seja utilizado para dessensibilização um diluente com um ponto de ebulição não inferior a 150 ºC deve definir-se como peróxido orgânico do TIPO G. Se o peróxido orgânico não for termicamente estável ou se for utilizado para dessensibilização um diluente com um ponto de ebulição inferior a 150 ºC, o peróxido orgânico deve definir-se como peróxido orgânico do TIPO F.
 
 Não é necessário submeter ao controlo de temperatura os peróxidos orgânicos seguintes:
 
 a) Peróxidos orgânicos dos Tipos B e C com uma TDAA ≤ 50 ºC;
 
-b) Peróxidos orgânicos do tipo D que manifestem uma reacção média durante o aquecimento em ambiente fechado ([^10^](http://publications.europa.eu/resource/cellar/c6b6a31d-8359-11ee-99ba-01aa75ed71a1.0017.02/DOC_2#E0023)) e com uma TDAA ≤ 50 ºC ou que manifestem uma reacção reduzida ou nula durante o aquecimento em ambiente fechado com uma Tdaa ≤ 45 ºC; e
+b) Peróxidos orgânicos do tipo D que manifestem uma reacção média durante o aquecimento em ambiente fechado ([^13^](http://publications.europa.eu/resource/cellar/cb1564d6-dd9f-11ef-be2a-01aa75ed71a1.0005.02/DOC_1#E0026)) e com uma TDAA ≤ 50 ºC ou que manifestem uma reacção reduzida ou nula durante o aquecimento em ambiente fechado com uma Tdaa ≤ 45 ºC; e
 
 c) Peróxidos orgânicos dos tipos E e F com uma TDAA ≤ 45 ºC.
 
@@ -71,7 +71,7 @@ Os elementos do rótulo devem ser utilizados para substâncias ou misturas que p
 | Palavra-sinal | Perigo | Perigo | Perigo | Atenção |  |
 | Advertência de perigo | H240: Risco de explosão sob a ação do calor | H241: Risco de explosão ou de incêndio sob a ação do calor | H242: Risco de incêndio sob a ação do calor | H242: Risco de incêndio sob a ação do calor |  |
 | Recomendação de prudência — Prevenção | P210 P234 P235 P240 P280 | P210 P234 P235 P240 P280 | P210 P234 P235 P240 P280 | P210 P234 P235 P240 P280 |  |
-| Recomendação de prudência — Resposta | P370 + P372 + P380 + P373 | P370 + P380 + P375[+ P378] [(^1^)](http://publications.europa.eu/resource/cellar/c6b6a31d-8359-11ee-99ba-01aa75ed71a1.0017.02/DOC_2#E0024) | P370 + P378 | P370 + P378 |  |
+| Recomendação de prudência — Resposta | P370 + P372 + P380 + P373 | P370 + P380 + P375[+ P378] [(^1^)](http://publications.europa.eu/resource/cellar/cb1564d6-dd9f-11ef-be2a-01aa75ed71a1.0005.02/DOC_1#E0027) | P370 + P378 | P370 + P378 |  |
 | Recomendação de prudência — Armazenamento | P403 P410 P411 P420 | P403 P410 P411 P420 | P403 P410 P411 P420 | P403 P410 P411 P420 |  |
 | Recomendação de prudência — Eliminação | P501 | P501 | P501 | P501 |  |
 | (^1^) Consultar a introdução do anexo IV para detalhes sobre a utilização de parênteses retos. |  |  |  |  |  |

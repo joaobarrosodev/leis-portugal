@@ -2,7 +2,7 @@
 
 As entradas da Parte 3 estão organizadas em função do número atómico do elemento mais característico das propriedades de cada substância. Dada a sua diversidade, os compostos orgânicos estão organizados por classes. O número de índice de cada substância é uma sequência numérica do tipo: ABC-RST-VW-Y. ABC corresponde ao número atómico do elemento mais característico ou do grupo orgânico mais característico da molécula. RST é o número de ordem da substância na série ABC. VW dá conta da forma na qual a substância é produzida ou colocada no mercado. Y é o algarismo de controlo, calculado segundo o método ISBN. Este número é indicado na coluna intitulada «Número de índice».
 
-O número CE, ou seja EINECS, ELINCS ou de «ex-polímeros», é o número oficial da substância na União Europeia. O número EINECS figura no inventário europeu das substâncias químicas existentes no mercado [(EINECS ([^18^](http://publications.europa.eu/resource/cellar/c6b6a31d-8359-11ee-99ba-01aa75ed71a1.0017.02/DOC_2#E0046))]. O número ELINCS figura na lista europeia das substâncias químicas notificadas (alterada) (EUR 22543 EN, Serviço das Publicações Oficiais das Comunidades Europeias, 2006, ISSN 1018-5593). O número de «ex-polímero» figura na lista de «ex-polímeros» (documento do Serviço das Publicações Oficiais das Comunidades Europeias, 1997, ISBN 92-827-8995-0). O número CE decorre de um sistema de sete algarismos do tipo XXX-XXX-X, que se inicia em 200-001-8 (EINECS), em 400-010-9 (ELINCS) e em 500-001-0 («ex-polímeros»). Este número é indicado na coluna intitulada «Número CE».
+O número CE, ou seja EINECS, ELINCS ou de «ex-polímeros», é o número oficial da substância na União Europeia. O número EINECS figura no inventário europeu das substâncias químicas existentes no mercado [(EINECS ([^21^](http://publications.europa.eu/resource/cellar/cb1564d6-dd9f-11ef-be2a-01aa75ed71a1.0005.02/DOC_1#E0049))]. O número ELINCS figura na lista europeia das substâncias químicas notificadas (alterada) (EUR 22543 EN, Serviço das Publicações Oficiais das Comunidades Europeias, 2006, ISSN 1018-5593). O número de «ex-polímero» figura na lista de «ex-polímeros» (documento do Serviço das Publicações Oficiais das Comunidades Europeias, 1997, ISBN 92-827-8995-0). O número CE decorre de um sistema de sete algarismos do tipo XXX-XXX-X, que se inicia em 200-001-8 (EINECS), em 400-010-9 (ELINCS) e em 500-001-0 («ex-polímeros»). Este número é indicado na coluna intitulada «Número CE».
 
 Como complemento da identificação da entrada, também é incluído o número do *Chemical Abstracts Service* (CAS). Note-se que o número EINECS abrange as formas anidra e hidratada das substâncias, sendo frequente que existam números CAS diferentes para cada uma destas formas. Em todos os casos, o número CAS incluído é o correspondente à forma anidra, pelo que este número nem sempre identifica a entrada tão rigorosamente como o número EINECS. Este número é indicado na coluna intitulada «Número CAS».
 
@@ -41,7 +41,7 @@ No Quadro 1.1 apresentam-se os códigos das classes e categorias de perigo usado
 | Aerossol | Aerosol 1 Aerosol 2 Aerosol 3 |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |
 | Gás comburente | Ox. Gas 1 |
-| Gases sob pressão | Press. Gas [(^*1^)](http://publications.europa.eu/resource/cellar/c6b6a31d-8359-11ee-99ba-01aa75ed71a1.0017.02/DOC_2#E0047) |
+| Gases sob pressão | Press. Gas [(^*1^)](http://publications.europa.eu/resource/cellar/cb1564d6-dd9f-11ef-be2a-01aa75ed71a1.0005.02/DOC_1#E0050) |
 | Líquido inflamável | Flam. Liq. 1 Flam. Liq. 2 Flam. Liq. 3 |
 | Sólido inflamável | Flam. Sol. 1 Flam. Sol. 2 |
 | Substância ou mistura auto-reactiva | Self-react. A Self-react. B Self-react. CD Self-react. EF Self-react. G |
@@ -166,7 +166,7 @@ Aplica-se a classificação harmonizada de cancerígeno, salvo se for satisfeita
 
 — um ensaio de longa duração por inalação adequado não revelou efeitos patogénicos nem alterações neoplásicas relevantes.
 
-Aplica-se a classificação harmonizada de cancerígeno, salvo no caso de fibras de diâmetro médio geométrico ponderado em função do comprimento, menos dois desvios-padrão geométricos, superior a 6 μm, medida segundo o método de ensaio A.22 constante do anexo do Regulamento (CE) n.º 440/2008 da Comissão ([^*4^](http://publications.europa.eu/resource/cellar/c6b6a31d-8359-11ee-99ba-01aa75ed71a1.0017.02/DOC_2#E0048)).
+Aplica-se a classificação harmonizada de cancerígeno, salvo no caso de fibras de diâmetro médio geométrico ponderado em função do comprimento, menos dois desvios-padrão geométricos, superior a 6 μm, medida segundo o método de ensaio A.22 constante do anexo do Regulamento (CE) n.º 440/2008 da Comissão ([^*4^](http://publications.europa.eu/resource/cellar/cb1564d6-dd9f-11ef-be2a-01aa75ed71a1.0005.02/DOC_1#E0051)).
 
 Esta substância pode não necessitar de rotulagem em conformidade com o artigo 17.º (ver ponto 1.3 do anexo I) (quadro 3).
 
