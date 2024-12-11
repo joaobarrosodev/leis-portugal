@@ -22,7 +22,7 @@ a) A Agência para o Desenvolvimento e Coesão, I. P.;
 
 b) O Fundo de Apoio Municipal.
 
-7 - O Ministro Adjunto e da Coesão Territorial exerce, ainda, os poderes de superintendência e tutela sobre as seguintes entidades, sem prejuízo da coordenação com os ministros competentes nas matérias setoriais por aquelas prosseguidas no respetivo âmbito territorial:
+7 - O Ministro Adjunto e da Coesão Territorial exerce, ainda, os poderes de superintendência e tutela, sobre as seguintes entidades, sem prejuízo da coordenação com os ministros competentes nas matérias setoriais por aquelas prosseguidas no respetivo âmbito territorial, salvo nas áreas da agricultura e pescas em que a superintendência e tutela pertence ao Ministro da Agricultura e Pescas:
 
 a) A Comissão de Coordenação e Desenvolvimento Regional do Norte, I. P.;
 
@@ -53,3 +53,5 @@ e) A Comissão de Coordenação e Desenvolvimento Regional do Algarve, I. P..
 16 - Encontra-se na dependência do Ministro Adjunto e da Coesão Territorial o grupo de projeto para a Jornada Mundial da Juventude 2023, designadamente no que respeita ao projeto de recuperação de edificado da área da Manutenção Militar Norte.
 
 17 - O Ministro Adjunto e da Coesão Territorial exerce ainda os poderes que lhe são conferidos pelo n.º 5 do artigo 12.º, pelo n.º 7 do artigo 14.º, pelo n.º 7 do artigo 18.º, pelo n.º 8 do artigo 23.º, pelos n.<sup>os </sup>5 e 6 do artigo 25.º e pelos n.<sup>os </sup>6, 8 e 13 do artigo 27.º.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 103/2024 - Diário da República n.º 237/2024, Série I de 2024-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2024-899204480), em vigor a partir de 2024-12-11
